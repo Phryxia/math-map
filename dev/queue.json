@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-28T16:54:51.510Z",
-  "nextSeq": 3411,
+  "savedAt": "2026-11-28T21:03:18.728Z",
+  "nextSeq": 3417,
   "items": [
     {
       "id": "1640d40b",
@@ -2660,14 +2660,6 @@
       "seq": 3003
     },
     {
-      "id": "51abc6f2",
-      "title": "chorin-projection-method 의 후속 간선",
-      "priority": 11,
-      "note": "2026-11-24 회차에 chorin-projection-method 를 helmholtz-decomposition 과 navier-stokes-equations 아래 새로 썼고 리프다(functional-analysis-overview 의 Navier–Stokes 줄 아래 곁가지). 옛 8605228a 의 남은 후보: 엇갈린 격자의 MAC 방법(Harlow–Welch 1965), 회전 압력 보정법(Timmermans–Minev–van de Vosse), 인공 압축성 방법(Chorin 1967). 압축성 Euler 방정식은 euler-equations-fluid 로 이미 있다. 넣기 전에 2절 12.5단계 검색을 한다.",
-      "createdAt": "2026-11-24T12:45:52.734Z",
-      "seq": 3302
-    },
-    {
       "id": "63f76019",
       "title": "kahler-einstein-metrics·kahler-ricci-solitons·miyaoka-yau-inequality 의 남은 후속 간선",
       "priority": 11,
@@ -4620,28 +4612,36 @@
       "seq": 3406
     },
     {
-      "id": "72795c6c",
-      "title": "Lie 구 기하의 후속: 등매개 초곡면, Laguerre 기하",
-      "priority": 10,
-      "note": "#differential_geometry #algebra. 부모 lie-sphere-geometry. 구 안의 등매개 초곡면(Cartan, Münzner 의 g 제한, 주곡률이 모두 상수인 초곡면의 평행족)과 평면을 고정하는 Lie 구 변환의 부분군인 Laguerre 기하. lie-sphere-geometry 의 활용 절과 곡률구 개수 절이 이름만 쓴다. 12.5 단계 검색 먼저, 출처 Cecil, Lie Sphere Geometry 와 Cecil–Ryan, Geometry of Hypersurfaces.",
-      "createdAt": "2026-11-28T16:43:55.935Z",
-      "seq": 3407
-    },
-    {
-      "id": "7b3db818",
-      "title": "Gröbner 기저·영점 정리·Positivstellensatz·Gröbner 부채의 남은 후속 (2026-11-28)",
-      "priority": 10,
-      "note": "#ring_theory #algebra #algorithms #optimization. 옛 723c7121, 3ec7e8a8. 남은 후보: F4 와 F5 알고리즘(groebner-bases 아래), 영점 정리 증명 체계와 Positivstellensatz 증명 체계(hilbert-nullstellensatz 와 lasserre-hierarchy 의 활용 절이 이름만 적는다), 열대 다양체(groebner-fans 활용 절이 이름만 적는다; 부모 groebner-fans), 상태 다면체(groebner-fans 의 한 문장). 2026-11-28 판정: 제곱합 다항식의 Gram 행렬과 반정부호 계획법, Motzkin 다항식, Hilbert 1888 정리는 positivstellensatz 의 세 절로 다 있어 따로 떼지 않는다.",
-      "createdAt": "2026-11-28T16:48:37.969Z",
-      "seq": 3409
-    },
-    {
       "id": "5ccebd44",
       "title": "tutte-embedding·원 채움 축의 남은 후속 (2026-11-28 둘째)",
       "priority": 10,
       "note": "#graph_theory #combinatorics #complex_analysis. 옛 98cb963e, 4704310e, 04c03110. 2026-11-28 회차에 fiber-polytopes(부모 secondary-polytopes)와 he-schramm-theorem(부모 circle-packing-theorem, random-walks)을 썼다. 남은 후보: 이산 Schwarz–Pick 보조정리(rodin-sullivan-theorem 활용 절, 출처 Beardon–Stephenson 확인 먼저). fiber-polytopes 의 보강 거리: 일반화된 Baues 문제의 반례(Rambau–Ziegler, 출처 확인 먼저), 순환 다면체의 사영과 고차 Stasheff–Tamari 순서. he-schramm-theorem 의 보강 거리: 정점 극값 길이의 정의를 식으로, 유계 차수가 아닐 때의 VEL 판정.",
       "createdAt": "2026-11-28T16:51:48.783Z",
       "seq": 3410
+    },
+    {
+      "id": "9b876528",
+      "title": "Laguerre 기하·등매개 초곡면의 후속 (2026-11-28)",
+      "priority": 10,
+      "note": "#differential_geometry #algebra. 옛 72795c6c, 1d56479c(id 가 laguerre-geometry, isoparametric-hypersurfaces 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-28 회차에 laguerre-geometry(부모 apollonius-problem, lie-sphere-geometry)와 isoparametric-hypersurfaces(부모 lie-sphere-geometry)를 썼다. 남은 후보: Laguerre 반전과 이중수로 적는 평면 Laguerre 기하, PN 곡선과 유리 오프셋(laguerre-geometry 활용 절), g=4 등매개 초곡면의 OT-FKM 족과 Clifford 대수(isoparametric-hypersurfaces; 부모 후보 clifford-algebras), 등매개 초곡면의 초점 부분다양체 절 보강. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-11-28T20:45:42.994Z",
+      "seq": 3412
+    },
+    {
+      "id": "f1a5273a",
+      "title": "Gröbner 기저·영점 정리·Positivstellensatz·열대 다양체의 남은 후속 (2026-11-28 셋째)",
+      "priority": 10,
+      "note": "#ring_theory #algebra #algorithms #optimization. 옛 723c7121, 3ec7e8a8, 7b3db818(id 가 tropical-varieties 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-28 회차에 tropical-varieties(부모 groebner-fans, max-plus-algebra)를 썼다. 남은 후보: F4 와 F5 알고리즘(groebner-bases 아래), 영점 정리 증명 체계와 Positivstellensatz 증명 체계(hilbert-nullstellensatz 와 lasserre-hierarchy 의 활용 절이 이름만 적는다), 상태 다면체(groebner-fans 의 한 문장), 열대 곡선의 Bézout 정리와 안정 교차, 비아르키메데스 아메바(tropical-varieties 아래), Mikhalkin 대응 정리(tropical-varieties 활용 절이 이름만 적는다). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-11-28T20:50:45.405Z",
+      "seq": 3413
+    },
+    {
+      "id": "7a0f7684",
+      "title": "chorin-projection-method·staggered-grid·yee-scheme·PML 의 후속 (2026-11-28)",
+      "priority": 10,
+      "note": "#functional_analysis #analysis. 옛 8605228a, 51abc6f2. 2026-11-28 회차에 staggered-grid(부모 chorin-projection-method), yee-scheme(부모 maxwell-equations, staggered-grid), perfectly-matched-layer(부모 yee-scheme, wave-equation)를 썼다. 남은 후보: 회전 압력 보정법(Timmermans–Minev–van de Vosse), 인공 압축성 방법(Chorin 1967), 유한요소의 inf-sup 조건(mixed-finite-element-method 와 stokes-equations 에 이미 있는지 먼저 확인), 소멸파를 줄이는 복소 주파수 이동 PML(CFS-PML; perfectly-matched-layer 보강 거리), 수치 분산을 줄이는 고차 엇갈린 차분(yee-scheme 보강 거리). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-11-28T21:02:38.525Z",
+      "seq": 3416
     },
     {
       "id": "dfb3e493",
