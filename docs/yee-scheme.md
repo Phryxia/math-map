@@ -79,7 +79,7 @@ Yee 칸에서 면마다 둘레의 순환으로 정의한 이산 회전의 이산
 
 # 활용
 
-- 시간 영역 전자기 계산. 안테나, 도파관, 산란체 주위의 전자기파를 시간에 따라 계산하는 유한차분 시간 영역법(finite-difference time-domain method)의 기본 갱신이 Yee 방법이다[^2]. 한 걸음의 계산량이 칸 수에 비례하고 연립방정식을 풀지 않는다.
+- 시간 영역 전자기 계산. 안테나, 도파관, 산란체 주위의 전자기파를 시간에 따라 계산하는 유한차분 시간 영역법(finite-difference time-domain method)의 기본 갱신이 Yee 방법이다[^2]. 한 걸음의 계산량이 칸 수에 비례하고 연립방정식을 풀지 않는다. 열린 공간을 계산할 때는 영역을 [완전 정합층](perfectly-matched-layer.md)으로 둘러싼다.
 - 탄성파와 음파. 압력과 속도, 응력과 변위 속도처럼 한 장의 시간 변화가 다른 장의 공간 미분으로 주어지는 [파동방정식](wave-equation.md) 계열에 같은 엇갈린 배치가 쓰인다.
 
 [^1]: Kane S. Yee, "Numerical solution of initial boundary value problems involving Maxwell's equations in isotropic media", *IEEE Transactions on Antennas and Propagation* **14** (1966), 302–307.
@@ -94,6 +94,6 @@ Yee 칸에서 면마다 둘레의 순환으로 정의한 이산 회전의 이산
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [완전 정합층](perfectly-matched-layer.md)
 
 #analysis #algorithms #linear_algebra

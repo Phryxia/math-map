@@ -122,5 +122,6 @@ $$
 
 - [Klein–Gordon 방정식](klein-gordon-equation.md)
 - [Boussinesq 방정식](boussinesq-equation.md)
+- [완전 정합층](perfectly-matched-layer.md)
 
 #analysis #functional_analysis #differential_geometry
