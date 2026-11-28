@@ -123,6 +123,6 @@ $\mathbb R^3$ 의 Dupin 사이클라이드는 모두 서로 Lie 동치다[^1]. �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Laguerre 기하](laguerre-geometry.md)
 
 #differential_geometry #algebra #linear_algebra

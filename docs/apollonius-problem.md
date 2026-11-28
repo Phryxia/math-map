@@ -70,6 +70,6 @@ $s\_3$ 을 정하면 위의 풀이에서 공통접선 네 개가 $(s\_1,s\_2)$ �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Laguerre 기하](laguerre-geometry.md)
 
 #complex_analysis #algebra
