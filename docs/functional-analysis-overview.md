@@ -160,6 +160,7 @@ graph TD
 - [Stokes 방정식](stokes-equations.md) — 비압축 점성 유체의 속도와 압력. 압력을 Lagrange 승수로 둔 안장점 문제, 발산 연산자의 전사성에서 나오는 inf-sup 조건
   - [Navier–Stokes 방정식](navier-stokes-equations.md) — 대류항을 더한 시간 의존 유체 방정식. 에너지 등식, 정상 해의 존재와 작은 자료의 유일성, Leray–Hopf 약해
     - [Chorin 투영법](chorin-projection-method.md) — 압력 없이 한 걸음 계산한 속도를 Leray 정사영으로 발산 없는 장에 옮기는 두 단계 해법. 압력의 Poisson 방정식, 정사영의 에너지 등식, 인공 경계 조건과 증분 압력 보정법
+      - [엇갈린 격자](staggered-grid.md) — 압력은 칸 가운데에, 속도 성분은 변 가운데에 두는 배치와 MAC 방법. 체스판 압력이 사라지지 않는 기울기, 기울기와 발산의 수반 관계, 5 점 차분 압력 방정식과 이산 Helmholtz 분해
 - [타원형 정칙성](elliptic-regularity.md) — 자료가 $H^k$ 에 들면 약해가 $H^{k+2}$ 에 든다. 차분몫 방법과 측정가능 계수의 Hölder 추정
   - [유일 연속 정리](unique-continuation.md) — 열린집합에서 0 인 타원형 방정식의 해는 연결 영역 전체에서 0 이다. 진동수 함수와 두배 부등식, Carleman 추정, Hölder 계수의 반례
 - [Schauder 추정](schauder-estimates.md) — 자료와 계수가 $C^{0,\alpha}$ 에 들면 해가 $C^{2,\alpha}$ 에 든다. 계수 동결과 연속법

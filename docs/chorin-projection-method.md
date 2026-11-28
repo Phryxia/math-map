@@ -98,6 +98,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [엇갈린 격자](staggered-grid.md)
 
 #functional_analysis #analysis #linear_algebra
