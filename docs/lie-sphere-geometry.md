@@ -89,7 +89,7 @@ $$
 
 ## Möbius 변환과 평행 변환
 
-모든 Lie 구 변환은 Möbius 변환 $\varphi$, $\psi$ 와 평행 변환 $P\_t$ 로 $\varphi\circ P\_t\circ\psi$ 꼴로 쓸 수 있다[^1]. 그래서 Lie 구 기하의 정리는 Möbius 변환과 반지름을 고르게 바꾸는 조작에 대한 불변성으로 확인하면 된다.
+모든 Lie 구 변환은 Möbius 변환 $\varphi$, $\psi$ 와 평행 변환 $P\_t$ 로 $\varphi\circ P\_t\circ\psi$ 꼴로 쓸 수 있다[^1]. 그래서 Lie 구 기하의 정리는 Möbius 변환과 반지름을 고르게 바꾸는 조작에 대한 불변성으로 확인하면 된다. 평행 변환과 평면의 닮음변환이 생성하는 부분군, 곧 무한원점을 고정하는 Lie 구 변환 전체를 다루는 기하가 [Laguerre 기하](laguerre-geometry.md)다.
 
 ## Dupin 성질의 불변성
 
