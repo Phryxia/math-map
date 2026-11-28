@@ -80,6 +80,7 @@ graph TD
 - [Noether 환](noetherian-rings.md): 아이디얼의 오름사슬 조건과 Hilbert 기저정리
   - [Gröbner 기저](groebner-bases.md): 나눗셈의 나머지가 하나로 정해지는 아이디얼의 생성원, S 다항식과 Buchberger 알고리즘, 사전식 순서의 소거 정리
     - [Gröbner 부채](groebner-fans.md): 가중치 공간을 축소 Gröbner 기저마다 뿔로 나눈 부채, 초기형식과 Gröbner 뿔, 축소 기저의 유한성, 주 아이디얼의 Newton 다면체 법선 부채, 벽을 지나며 기저를 바꾸는 Gröbner 걷기. 먼저 볼록 다면체를 읽는다
+      - [열대 다양체](tropical-varieties.md): 해 집합을 좌표 크기의 로그로 본 꺾인 선, 초기 아이디얼에 단항식이 없는 가중치, 열대 기저, 값매김과 Kapranov 정리, 균형 조건. 먼저 계산 개관의 max-plus 대수를 읽는다
 - [Krull 차원](krull-dimension.md): 소 아이디얼 사슬의 길이로 잰 차원과 높이 정리
   - [Hilbert 함수](hilbert-functions.md): 차수마다 남는 동차 다항식의 수, 유리 Hilbert 급수와 큰 차수의 Hilbert 다항식, 극의 차수로 읽는 차원과 분자의 값으로 읽는 차수
 

@@ -66,7 +66,7 @@ $$
 
 - 순서 변환. 해를 구하려면 사전식 순서의 기저가 필요하지만 계산은 차수 순서에서 빠르다. 해가 유한 개이면 FGLM 알고리즘을, 일반 아이디얼이면 Gröbner 걷기를 쓴다.
 - [토릭 아이디얼](toric-ideals.md). 정수계획 문제의 비용 벡터를 가중치로 두면 비용마다 다른 축소 Gröbner 기저가 쓰이고, 그 전체가 토릭 아이디얼의 Gröbner 부채다[^2].
-- 열대 기하(tropical geometry). $\mathrm{in}\_w(I)$ 에 단항식이 들어가지 않는 $w$ 의 집합이 $I$ 의 열대 다양체이고, Gröbner 부채의 부분 부채로 계산된다.
+- 열대 기하(tropical geometry). $\mathrm{in}\_w(I)$ 에 단항식이 들어가지 않는 $w$ 의 집합이 $I$ 의 [열대 다양체](tropical-varieties.md)이고, Gröbner 부채의 부분 부채로 계산된다.
 
 [^1]: T. Mora, L. Robbiano, "The Gröbner fan of an ideal", *Journal of Symbolic Computation* 6 (1988), 183–208.
 [^2]: B. Sturmfels, *Gröbner Bases and Convex Polytopes*, University Lecture Series 8, American Mathematical Society, 1996, 1장과 2장.
@@ -81,6 +81,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [열대 다양체](tropical-varieties.md)
 
 #ring_theory #algebra #algorithms #combinatorics

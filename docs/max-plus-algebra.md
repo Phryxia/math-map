@@ -71,7 +71,7 @@ $$
 
 - 열차와 생산 일정. 각 작업이 앞 작업들이 끝나기를 기다리는 주기적 일정은 $x(k+1)=A\otimes x(k)$ 꼴이고, 고윳값이 처리 주기, 평균이 $\lambda$ 인 순환이 주기를 정하는 병목이다. 네덜란드 철도의 시간표 분석이 이 계산을 썼다[^3].
 - 이산 사건 시스템. 동기화만 있는 Petri 망(event graph)의 발화 시각이 max-plus 선형 식을 따른다.
-- 열대 기하(tropical geometry). 다항식의 합과 곱을 max-plus 연산으로 바꾼 열대 다항식은 조각마다 일차인 함수이고, 그 함수가 꺾이는 점들이 열대 초곡면이다. 다항식 아이디얼의 열대 다양체는 [Gröbner 부채](groebner-fans.md)의 부분 부채로 계산된다.
+- 열대 기하(tropical geometry). 다항식의 합과 곱을 max-plus 연산으로 바꾼 열대 다항식은 조각마다 일차인 함수이고, 그 함수가 꺾이는 점들이 열대 초곡면이다. 다항식 아이디얼의 [열대 다양체](tropical-varieties.md)는 [Gröbner 부채](groebner-fans.md)의 부분 부채로 계산된다.
 
 [^1]: R. A. Cuninghame-Green, *Minimax Algebra*, Lecture Notes in Economics and Mathematical Systems 166, Springer (1979).
 [^2]: G. Cohen, D. Dubois, J. P. Quadrat, M. Viot, "A linear-system-theoretic view of discrete-event processes and its use for performance evaluation in manufacturing", *IEEE Transactions on Automatic Control* 30 (1985), 210–220.
@@ -85,6 +85,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [열대 다양체](tropical-varieties.md)
 
 #algorithms #linear_algebra #graph_theory #optimization
