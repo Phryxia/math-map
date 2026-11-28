@@ -103,7 +103,7 @@ $\mathbb R^3$ 의 Dupin 사이클라이드는 모두 서로 Lie 동치다[^1]. �
 
 ## 곡률구 개수의 제한
 
-구 $S^n$ 안의 콤팩트 연결 고유 Dupin 초곡면에서 서로 다른 주곡률의 개수 $g$ 는 $1, 2, 3, 4, 6$ 가운데 하나다[^3]. 주곡률이 모두 상수인 **등매개 초곡면(isoparametric hypersurface)** 에 대해 Münzner 가 먼저 같은 제한을 증명했고, Thorbergsson 이 이것을 고유 Dupin 초곡면으로 넓혔다.
+구 $S^n$ 안의 콤팩트 연결 고유 Dupin 초곡면에서 서로 다른 주곡률의 개수 $g$ 는 $1, 2, 3, 4, 6$ 가운데 하나다[^3]. 주곡률이 모두 상수인 [등매개 초곡면](isoparametric-hypersurfaces.md)에 대해 Münzner 가 먼저 같은 제한을 증명했고, Thorbergsson 이 이것을 고유 Dupin 초곡면으로 넓혔다.
 
 # 활용
 
@@ -124,5 +124,6 @@ $\mathbb R^3$ 의 Dupin 사이클라이드는 모두 서로 Lie 동치다[^1]. �
 ## 더 알아보기
 
 - [Laguerre 기하](laguerre-geometry.md)
+- [등매개 초곡면](isoparametric-hypersurfaces.md)
 
 #differential_geometry #algebra #linear_algebra
