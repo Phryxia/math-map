@@ -80,7 +80,7 @@ $$
 # 활용
 
 - 비압축 유체 계산. MAC 방법은 직사각형 영역의 비압축 유체 계산과 자유 표면이 있는 물의 계산에 쓰인다[^1]. 정사영 단계의 압력 방정식은 5 점 차분이므로 [빠른 Poisson 풀이](fast-poisson-solver.md)나 [다중격자법](multigrid.md)으로 푼다.
-- 전자기장 계산. [Maxwell 방정식](maxwell-equations.md)을 풀 때 전기장과 자기장을 반 칸씩 엇갈려 두는 Yee 격자는 같은 배치다. 이산 회전의 이산 발산이 $0$ 이므로 처음에 발산이 $0$ 인 자기장은 계산 내내 이산 발산이 $0$ 이다[^2].
+- 전자기장 계산. [Maxwell 방정식](maxwell-equations.md)을 풀 때 전기장과 자기장을 반 칸씩 엇갈려 두는 [Yee 방법](yee-scheme.md)의 격자는 같은 배치다. 이산 회전의 이산 발산이 $0$ 이므로 처음에 발산이 $0$ 인 자기장은 계산 내내 이산 발산이 $0$ 이다[^2].
 
 [^1]: Francis H. Harlow, J. Eddie Welch, "Numerical calculation of time-dependent viscous incompressible flow of fluid with free surface", *Physics of Fluids* **8** (1965), 2182–2189.
 [^2]: Kane S. Yee, "Numerical solution of initial boundary value problems involving Maxwell's equations in isotropic media", *IEEE Transactions on Antennas and Propagation* **14** (1966), 302–307.
@@ -92,6 +92,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Yee 방법](yee-scheme.md)
 
 #functional_analysis #analysis #linear_algebra #algorithms
