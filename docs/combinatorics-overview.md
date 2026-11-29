@@ -144,6 +144,7 @@ graph TD
         - [두 그래프](two-graphs.md): 네 점마다 짝수 개가 골라지는 세 점의 모임, 그래프의 전환류와의 대응, 정칙 두 그래프와 Seidel 행렬의 두 고윳값, 상대 상한을 달성하는 등각 직선
       - [거리 정칙 그래프](distance-regular-graphs.md)(그래프 개관): 어느 정점에서 보아도 거리별 층 사이의 이웃 수가 같은 그래프, 교차 배열과 고윳값
       - [연관 체계](association-schemes.md): 원소 쌍을 교차수가 일정한 관계로 나눈 구조, Bose–Mesner 대수와 두 고윳값 행렬, 거리 정칙 그래프와 P-다항식 체계, 내부 분포의 Delsarte 부등식
+        - [Eberlein 다항식](eberlein-polynomials.md): k 원소 부분집합을 공통 원소의 수로 나눈 관계마다 고윳값을 고유공간의 번호로 적은 다항식, 직교 관계, Kneser 그래프의 고윳값
   - [차분집합](difference-sets.md): 차가 모든 원소를 고르게 덮는 군의 부분집합, 평행이동이 이루는 대칭 설계, 지표 판정, Paley 와 Singer 차분집합, 승수 정리
   - [Bruck–Ryser–Chowla 정리](bruck-ryser-chowla.md): 대칭 설계의 존재 조건, v 가 짝수이면 k − λ 가 제곱수, v 가 홀수이면 세 변수 이차방정식의 정수해, 결합행렬의 행렬식과 이차형식의 동치, 차수 6 의 사영평면과 대칭 (29,8,2) 설계의 비존재
 - [Latin 방진](latin-squares.md): 행과 열마다 기호가 한 번씩 오는 방진, 직교하는 방진의 최대 개수

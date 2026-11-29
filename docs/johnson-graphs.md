@@ -65,5 +65,6 @@ $J(n,k)$ 에서 거리가 $k$ 인 두 정점, 곧 서로 만나지 않는 두 �
 ## 더 알아보기
 
 - [Grassmann 그래프](grassmann-graphs.md)
+- [Eberlein 다항식](eberlein-polynomials.md)
 
 #graph_theory #combinatorics #linear_algebra

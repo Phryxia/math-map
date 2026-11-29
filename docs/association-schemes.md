@@ -76,7 +76,7 @@ $a=(a_0,\dots,a_d)$ 는 모든 $j$ 에서 $(aQ)\_j\ge 0$ 을 만족한다[^3]. �
 
 ## Hamming 체계와 Johnson 체계
 
-길이 $n$ 의 $q$ 진 문자열에서 다른 자리의 수로 관계를 나눈 것이 Hamming 체계(Hamming scheme) $H(n,q)$ 이고, $P_{ij}$ 는 Krawtchouk 다항식의 값이다. $n$ 원소 집합의 $k$ 원소 부분집합에서 교집합의 크기로 관계를 나눈 것이 Johnson 체계(Johnson scheme) $J(n,k)$ 이고, $P_{ij}$ 는 Eberlein 다항식(Eberlein polynomial), $Q_{ij}$ 는 Hahn 다항식(Hahn polynomial)의 값이다[^3]. 두 체계는 모두 P-다항식 체계이고, $E_j$ 도 $E_1$ 의 성분별 곱의 다항식인 Q-다항식 체계(Q-polynomial scheme)다.
+길이 $n$ 의 $q$ 진 문자열에서 다른 자리의 수로 관계를 나눈 것이 Hamming 체계(Hamming scheme) $H(n,q)$ 이고, $P_{ij}$ 는 Krawtchouk 다항식의 값이다. $n$ 원소 집합의 $k$ 원소 부분집합에서 교집합의 크기로 관계를 나눈 것이 Johnson 체계(Johnson scheme) $J(n,k)$ 이고, $P_{ij}$ 는 [Eberlein 다항식](eberlein-polynomials.md)(Eberlein polynomial), $Q_{ij}$ 는 Hahn 다항식(Hahn polynomial)의 값이다[^3]. 두 체계는 모두 P-다항식 체계이고, $E_j$ 도 $E_1$ 의 성분별 곱의 다항식인 Q-다항식 체계(Q-polynomial scheme)다.
 
 # 활용
 
@@ -96,6 +96,6 @@ $a=(a_0,\dots,a_d)$ 는 모든 $j$ 에서 $(aQ)\_j\ge 0$ 을 만족한다[^3]. �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Eberlein 다항식](eberlein-polynomials.md)
 
 #combinatorics #graph_theory #linear_algebra
