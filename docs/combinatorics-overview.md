@@ -186,6 +186,7 @@ graph TD
   - [Kahn–Kalai–Linial 정리](kkl-theorem.md): 균형 잡힌 부울 함수에는 영향력이 log n/n 이상인 좌표가 있다. 초축약성을 쓴 증명, Tribes 함수, Friedgut 정리
     - [Friedgut junta 정리](friedgut-junta-theorem.md): 총 영향력이 K 이하인 부울 함수는 좌표 2^O(K/ε) 개짜리 함수와 ε-가깝다. 초축약성으로 낮은 준위를 누르는 증명, 지수의 필요성, Bourgain 의 일반화
   - [다항식의 불변 원리](invariance-principle-polynomials.md): 영향력이 작은 저차 다항식의 값 분포가 ±1 입력과 Gauss 입력에서 가깝다는 정리, Lindeberg 치환과 Borell 의 등주정리로 얻는 Majority is Stablest
+- [고차원 Expander](high-dimensional-expanders.md): 꼭짓점 주변의 연결 고리가 모두 잘 연결된 단체 복합체, 사면체 겉면의 고윳값 −1/2 과 −1/3, 내림 정리 λ/(1−λ), 내림-올림 걷기의 곱 공식 하한, 스핀계의 복합체와 Glauber 동역학
 
 ## 위상적 조합론
 

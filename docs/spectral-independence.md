@@ -60,7 +60,7 @@ $$
 
 고윳값은 $\pm\frac12$ 다. 정점 $3$ 을 빼는 고정도 같은 행렬을 주고, 다른 고정에서는 영향 행렬이 영행렬이므로 $\eta_1=\frac12$ 이다. 하한은 $\frac13\cdot\frac23\cdot\frac12=\frac19$ 이고, 다섯 독립집합 위의 Glauber 동역학의 실제 스펙트럼 간격은 약 $0.138$ 이다.
 
-$\mu$ 가 상수 $\eta$ 로 스펙트럼 독립이면 이 정리의 따름정리로 스펙트럼 간격이 $n^{-O(1+\eta)}$ 이상이고, [혼합시간](mixing-time.md)이 $n$ 의 다항식이다[^1]. 증명은 정점의 부분집합들을 단체 복합체로 보고, 각 고정에서의 영향 행렬을 그 복합체의 국소 연결 고리의 확대 정도로 읽어, Alev–Lau 의 국소에서 전역으로 가는 정리(local-to-global theorem)를 쓴다.
+$\mu$ 가 상수 $\eta$ 로 스펙트럼 독립이면 이 정리의 따름정리로 스펙트럼 간격이 $n^{-O(1+\eta)}$ 이상이고, [혼합시간](mixing-time.md)이 $n$ 의 다항식이다[^1]. 증명은 배치들을 면으로 둔 단체 복합체를 만들고, 각 고정에서의 영향 행렬로 그 연결 고리의 두 번째 고윳값을 계산한 뒤, [고차원 Expander](high-dimensional-expanders.md)의 국소에서 전역으로 가는 정리(local-to-global theorem)를 쓴다.
 
 ## 상관 감쇠에서 얻는 스펙트럼 독립성
 
@@ -92,6 +92,7 @@ $$
 
 - [Glauber 동역학](glauber-dynamics.md)
 - [Weitz 알고리즘](weitz-algorithm.md)
+- [고차원 Expander](high-dimensional-expanders.md)
 
 ## 더 알아보기
 
