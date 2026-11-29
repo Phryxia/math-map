@@ -88,7 +88,7 @@ $$
 \vert\mathrm{tr}(A)\vert\le\Vert A\Vert\_1
 $$
 
-$A$ 의 고윳값을 대수적 중복도까지 세어 $\lambda_n$ 이라 하면 $\mathrm{tr}(A)=\sum_n\lambda_n$ 이다. 자기수반이 아닌 작용소에서도 성립하는 이 등식이 Lidskii 정리(Lidskii's theorem)다[^1].
+$A$ 의 고윳값을 대수적 중복도까지 세어 $\lambda_n$ 이라 하면 $\mathrm{tr}(A)=\sum_n\lambda_n$ 이다. 자기수반이 아닌 작용소에서도 성립하는 이 등식이 [Lidskii 정리](lidskii-theorem.md)다[^1].
 
 ## Hilbert–Schmidt 작용소
 
@@ -124,6 +124,7 @@ $1\lt p\lt\infty$ 에서 $\mathcal S_p$ 의 [쌍대 공간](dual-space.md)은 $\
 
 ## 더 알아보기
 
+- [Lidskii 정리](lidskii-theorem.md)
 - [Fredholm 행렬식](fredholm-determinant.md)
 - [비가환 Khintchine 부등식](noncommutative-khintchine-inequality.md)
 

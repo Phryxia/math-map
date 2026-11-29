@@ -102,6 +102,7 @@ graph TD
   - [콤팩트 작용소](compact-operators.md) — 유계집합의 상이 상대콤팩트인 작용소. 자기수반이면 고유벡터 기저가 있고 Fredholm 대안이 성립한다
   - [Nyström 법](nystrom-method.md) — 적분방정식의 적분을 구적 합으로 바꾸어 마디의 연립방정식으로 푸는 방법. 오차가 피적분함수의 구적 오차와 같은 차수로 준다
   - [Schatten 아이디얼](schatten-ideals.md) — 특이값의 감소 속도로 가른 콤팩트 작용소의 아이디얼. 대각합과 행렬식이 정의되는 범위를 정한다
+  - [Lidskii 정리](lidskii-theorem.md) — 대각합류 작용소의 대각합이 대수적 중복도로 센 고윳값의 합이라는 정리. 고윳값이 없는 가중 이동, Weyl 부등식, Hadamard 인수분해로 하는 증명, Volterra 작용소
   - [Fredholm 행렬식](fredholm-determinant.md) — 대각합 유한 작용소의 행렬식. 적분방정식의 해와 결정점과정에 쓴다
   - [von Neumann 부등식](von-neumann-inequality.md) — 노름 1 이하인 작용소에 넣은 다항식의 노름이 단위원판 위의 최댓값 이하라는 부등식. Sz.-Nagy 유니터리 팽창으로 증명하고, 교환하는 축약 둘에서는 Andô 정리로 성립하고 셋에서는 깨진다
     - [Sarason 정리](sarason-theorem.md) — 모형 공간의 압축 이동과 교환하는 작용소가 노름이 같은 유계 정칙함수로 적힌다는 정리. 교환자 들어올리기, Pick 보간과 Carathéodory–Fejér 문제의 증명, φ(0)=1/2, φ′(0)=1 의 최소 상한 (1+√2)/2. 복소해석 개관의 Hardy 공간과 Nevanlinna–Pick 보간을 먼저 읽는다
