@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T09:00:25.132Z",
-  "nextSeq": 3435,
+  "savedAt": "2026-11-29T12:55:47.719Z",
+  "nextSeq": 3445,
   "items": [
     {
       "id": "1640d40b",
@@ -610,6 +610,14 @@
       "note": "2026-11-25 회차에 GitHub 렌더 검사로 algebraic-riccati-equation 의 인라인 $\\begin{pmatrix}I\\cr X\\end{pmatrix}$ 두 자리가 글자로 남은 것을 찾아 문장으로 풀었다(628dbcb). 규칙 #14 는 & 가 든 인라인 수식만 금지하지만 & 없는 인라인 \\begin 환경도 깨졌다. 전수 awk(코드블록과 $$ 블록 제외, 인라인 수식 안 \\begin)로 남은 자리 0 건을 확인했다. 규칙화하려면 이슈로 4절 #14 항목에 '인라인 수식에 \\begin 환경을 쓰지 않는다' 를 더하는 판단이 필요하다.",
       "createdAt": "2026-11-25T00:53:18.008Z",
       "seq": 3313
+    },
+    {
+      "id": "50c75da6",
+      "title": "spectral-independence 보강: 국소에서 전역으로 가는 곱 공식과 색칠의 스펙트럼 독립성",
+      "priority": 50,
+      "note": "#probability #algorithms. 2026-11-29 회차에 spectral-independence 를 쓰며 Anari–Liu–Oveis Gharan 의 스펙트럼 간격 하한을 n^(-O(1+eta)) 꼴로만 적었다. 원 논문의 곱 공식(고정한 정점 수 k 마다 eta_k 를 쓰는 꼴)을 확인해 성질 절에 더하고, 여러 상태 스핀계로 넓힌 영향 행렬과 색의 수가 최대 차수의 상수배 이상인 색칠의 결과(Chen–Galanis–Štefankovič–Vigoda, Feng–Guo–Wang–Wang–Yin; 출처 확인 먼저)를 활용 절에 더한다. 단체 복합체의 국소 연결 고리 확대를 다루는 고차원 확대 그래프(high-dimensional expander) 문서가 있는지 12.5 단계 검색 먼저.",
+      "createdAt": "2026-11-29T12:54:56.700Z",
+      "seq": 3443
     },
     {
       "id": "08e59419",
@@ -4444,14 +4452,6 @@
       "seq": 3263
     },
     {
-      "id": "0a9e75ca",
-      "title": "그래프 준동형, 스핀계, 제약 만족 문제의 남은 후속 (2026-11-23 넷째)",
-      "priority": 10,
-      "note": "#graph_theory #probability #complexity. 옛 90aafb92, 4506a467, 4e9978a3, 48aa1ecc, cdd78208, 81a36947. 2026-11-23 회차에 counting-csp-dichotomy(부모 constraint-satisfaction-problems, counting-complexity)를 썼다. 남은 후보: 스펙트럼 독립성(부모 glauber-dynamics, mixing-time, weitz-algorithm), CSP 의 국소 일관성과 유계 폭(Barto–Kozik; 부모 constraint-satisfaction-problems), Holant 문제와 정합 게이트(부모 counting-csp-dichotomy, kasteleyn-theorem). counting-csp-dichotomy 보강 거리: Dyer–Richerby 의 강한 균형 조건을 예 하나로 보이기(원 논문 확인 먼저). ls docs 로 먼저 확인. 같은 회차에 raghavendra-theorem(부모 unique-games, constraint-satisfaction-problems, max-cut)도 썼다.",
-      "createdAt": "2026-11-23T05:00:01.414Z",
-      "seq": 3265
-    },
-    {
       "id": "c1090b19",
       "title": "nowhere-zero 흐름·순환 이중 덮개의 남은 후속 (2026-11-23 둘째 갱신)",
       "priority": 10,
@@ -4474,14 +4474,6 @@
       "note": "#complex_analysis #algebra. 부모 schottky-problem 의 삼중할선 정리 절과 kummer-surfaces. 곡선 위 네 점마다 Kummer 다양체의 삼중할선이 생기는 theta 함수 항등식, Gunning 정리, KP 위계의 Hirota 방정식과의 관계. 만들기 전에 schottky-problem 의 절로 충분한지 판정.",
       "createdAt": "2026-11-25T12:54:59.360Z",
       "seq": 3324
-    },
-    {
-      "id": "f6d0dffc",
-      "title": "sylvester-equation·algebraic-riccati-equation·구조 특이값 축의 남은 후속 (2026-11-26 둘째)",
-      "priority": 10,
-      "note": "#linear_algebra #optimization #algorithms. 옛 95b72b94. 2026-11-26 회차에 structured-singular-value(부모 h-infinity-control, singular-value-decomposition)를 썼다. 남은 후보: 행렬 방정식의 벡터화와 Kronecker 곱 꼴(kronecker-product 와 sylvester-equation 사이 간선 판단), 실수 구조 특이값과 혼합 μ(structured-singular-value 보강 거리, 실수 μ 의 불연속성 출처 확인 먼저), D–K 반복을 따로 문서로 뗄지 판정. 적응 역진 설계와 조율 함수는 adaptive-control 에 있다.",
-      "createdAt": "2026-11-26T17:00:25.116Z",
-      "seq": 3344
     },
     {
       "id": "135d19f1",
@@ -4540,22 +4532,6 @@
       "seq": 3380
     },
     {
-      "id": "6ab51a10",
-      "title": "kronecker-product 의 남은 후속 (2026-11-28 갱신)",
-      "priority": 10,
-      "note": "#linear_algebra #algorithms #signal_processing. 옛 3823655e. 2026-11-28 회차에 fast-poisson-solver 에 순환 축소, Buneman 변형, FACR 절을 더했다. 남은 후보: 블록 Toeplitz 전처리의 Kronecker 근사(Kamm–Nagy; nearest-kronecker-product 보강 거리).",
-      "createdAt": "2026-11-28T16:41:09.426Z",
-      "seq": 3404
-    },
-    {
-      "id": "37663436",
-      "title": "고전 제어 축의 남은 후속 (2026-11-28 둘째)",
-      "priority": 10,
-      "note": "#optimization #complex_analysis #signal_processing. 옛 36eafb8c, 43106676, 4ced9d5d. 2026-11-28 둘째 회차에 확인: Zubov 방정식은 converse-lyapunov-theorems 의 절, Coron 의 시변 되먹임은 brockett-condition 활용 절로 이미 있다. kalman-filter 와 luenberger-observer 는 서로 본문 링크만 두고 간선은 긋지 않는다(Kalman 필터는 조건부 기댓값으로 유도되어 관측기 없이 읽힌다). 남은 후보: 모형 기준 적응 제어를 adaptive-control 에서 뗄지 판정, 지수 제어 장벽 함수(control-barrier-functions 절), 기술 함수의 오차 한계(Bergen–Franks, Mees; 출처 확인 필요). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-11-28T16:43:49.085Z",
-      "seq": 3406
-    },
-    {
       "id": "5ccebd44",
       "title": "tutte-embedding·원 채움 축의 남은 후속 (2026-11-28 둘째)",
       "priority": 10,
@@ -4588,28 +4564,12 @@
       "seq": 3418
     },
     {
-      "id": "1a58b432",
-      "title": "귀 분해·Nash-Williams 방향·Lovász 떼어내기·극소 k 연결·증강·부분모듈 흐름의 남은 후속 (2026-11-29 셋째)",
-      "priority": 10,
-      "note": "#graph_theory #combinatorics #optimization. 옛 08f1c85b, e3a652ef, 1e96f6b2, 21bb8968. 2026-11-29 회차에 minimally-k-connected-graphs, edge-connectivity-augmentation, submodular-flows(부모 total-dual-integrality, submodular-functions; 자식 lucchesi-younger-theorem)를 썼다. 보강 거리: 극소 k 연결 그래프의 차수 k 정점 개수 하한과 간선 수 상한(Mader 1972, 1979; 출처 확인 먼저), 정점 연결도 증강(Jackson–Jordán; 출처 확인 먼저), 국소 연결도 요구의 증강(Frank 1992), 부분모듈 흐름의 실행 가능성 정리(Frank 1984; 출처 확인 먼저)와 Cunningham–Frank 최소 비용 알고리즘, polymatroids 문서의 교집합 정리를 부분모듈 흐름으로 유도하는 절. 남은 후보: 잘 균형 잡힌 방향의 홀수 정점 짝짓기 증명.",
-      "createdAt": "2026-11-29T00:49:21.471Z",
-      "seq": 3421
-    },
-    {
       "id": "1ec1b183",
       "title": "다전선 방법·희소 Cholesky 분해·열 소거 나무의 남은 후속 (2026-11-29 갱신)",
       "priority": 10,
       "note": "#graph_theory #linear_algebra #algorithms. 옛 87d3c51c, 7f40a427, 761a616f, c1c9b282, 621bfe99. 2026-11-29 회차에 sparse-cholesky-factorization(부모 elimination-trees; 초절점과 위로 보기 방식은 그 문서의 절)과 column-elimination-trees(부모 sparse-cholesky-factorization)를 썼다. 보강 거리: 완화 초절점(sparse-cholesky-factorization), 강한 Hall 성질에서 George–Ng 한계가 정확하다는 Gilbert–Ng 정리(column-elimination-trees; 출처 확인 먼저), 희소 QR 의 Householder 표현 구조(George–Heath). ls docs 로 먼저 확인.",
       "createdAt": "2026-11-29T00:55:06.808Z",
       "seq": 3423
-    },
-    {
-      "id": "a93962e9",
-      "title": "계산기하 Voronoi·LP 형 문제·미술관 정리·직선 골격의 남은 후속 (2026-11-29 둘째 갱신)",
-      "priority": 10,
-      "note": "#algorithms #computation. 옛 c5bd6ec3, a596deb7, 5abf7857. 2026-11-29 둘째 회차에 straight-skeleton(부모 medial-axis), clarkson-algorithm(부모 lp-type-problems), semi-discrete-optimal-transport(부모 optimal-transport, power-diagrams)를 썼다. 남은 후보: 구멍 있는 다각형의 미술관 문제(orthogonal-art-gallery-theorem 보강 거리; 출처 확인 먼저), 직선 골격의 분할 사건을 처리하는 일반 다각형 알고리즘과 가중 직선 골격(straight-skeleton 보강 거리; 출처 확인 먼저), 위반 공간(violator space)을 따로 뗄지(clarkson-algorithm 활용 절이 한 줄로 적는다), 용량 제약 Lloyd 반복과 청색 잡음 표본(semi-discrete-optimal-transport 활용 절; centroidal-voronoi-tessellations 와 겹치는지 먼저 본다).",
-      "createdAt": "2026-11-29T04:50:20.738Z",
-      "seq": 3427
     },
     {
       "id": "f366c56a",
@@ -4620,20 +4580,60 @@
       "seq": 3429
     },
     {
-      "id": "8cc4a970",
-      "title": "거리 정칙 그래프·Johnson·Grassmann·Hamming·Doob 그래프의 남은 후속 (2026-11-29 둘째)",
+      "id": "0b95ba21",
+      "title": "거리 정칙 그래프·Johnson·Hamming·Doob 그래프·Leonard 쌍·Terwilliger 대수의 남은 후속 (2026-11-29 다섯째)",
       "priority": 10,
-      "note": "#graph_theory #combinatorics #linear_algebra. 옛 49a9ae05, 4d8fb141, 597772fd, 0e122dda. 2026-11-29 회차에 eberlein-polynomials(부모 johnson-graphs, association-schemes)와 hahn-polynomials(부모 orthogonal-polynomials)를 썼다. 초입방체 위 무작위 걸음과 ehrenfest-model 의 혼합 시간 연결은 ehrenfest-model 23줄과 활용 절이 이미 hypercube-graphs, mixing-time 으로 링크하므로 닫았다. 남은 후보: Q-다항식 체계와 Leonard 쌍, Terwilliger 대수, 쌍대 Hahn 다항식과 Askey 도식(hahn-polynomials 의 극한 절), Doob 그래프의 완전 부호 존재(Koolen–Munemasa, Krotov; 출처 확인 먼저), n=2k 에서 벡터 공간 EKR 의 등호가 별과 초평면 두 꼴뿐이라는 Godsil–Newman 의 특성화(출처 확인 먼저).",
-      "createdAt": "2026-11-29T08:59:51.980Z",
-      "seq": 3433
+      "note": "#graph_theory #combinatorics #linear_algebra. 옛 17a96026, 8cc4a970, 49a9ae05, 4d8fb141, 597772fd, 0e122dda. 2026-11-29 회차에 leonard-pairs(부모 association-schemes, orthogonal-polynomials)와 terwilliger-algebra(부모 association-schemes, leonard-pairs)를 썼다. 쌍대 Hahn 다항식은 eberlein-polynomials 의 Hahn 쌍대성 절이 다루므로 따로 세우지 않는다. 남은 후보: q-Racah 다항식과 Askey 도식(leonard-pairs 의 Leonard 정리 절, 부모 hahn-polynomials, leonard-pairs; 출처 Koekoek–Lesky–Swarttouw 14.2 절), Doob 그래프의 완전 부호 존재(Koolen–Munemasa, Krotov; 출처 확인 먼저), n=2k 에서 벡터 공간 EKR 의 등호가 별과 초평면 두 꼴뿐이라는 Godsil–Newman 의 특성화(출처 확인 먼저).",
+      "createdAt": "2026-11-29T12:46:17.313Z",
+      "seq": 3436
     },
     {
-      "id": "8fcbf00f",
-      "title": "세분 곡면의 남은 후속: 세분 행렬 고윳값 분석, 쌍직교 웨이블릿의 후속 (2026-11-29 셋째)",
+      "id": "6589b1bd",
+      "title": "algebraic-riccati-equation·구조 특이값 축의 남은 후속 (2026-11-29)",
       "priority": 10,
-      "note": "#analysis #algorithms #differential_geometry #signal_processing. 옛 533e700c, ac0169a7, 27026b9f, fe66c2af, f407cc56. 2026-11-29 회차에 lifting-scheme(부모 wavelet-transform, four-point-subdivision), biorthogonal-wavelets(부모 lifting-scheme)를 쓰고 subdivision-surfaces 에 Catmull–Clark 와 Loop 의 날카로운 모서리 규칙과 그 극한을 더했다. 남은 후보: 세분 행렬의 고윳값과 특성 사상을 따로 뗄지 판정(subdivision-surfaces 의 Reif 판정법 절), 쌍직교 웨이블릿의 쌍대 척도 함수 정칙성(12.5 단계 검색 먼저).",
-      "createdAt": "2026-11-29T09:00:18.770Z",
-      "seq": 3434
+      "note": "#linear_algebra #optimization #algorithms. 옛 f6d0dffc, 95b72b94. 2026-11-29 회차에 Sylvester 방정식의 벡터화는 kronecker-product 의 절이 다루므로 간선을 두지 않고 sylvester-equation 의 유일성 절에 벡터화 문장과 본문 링크를 더했다. 남은 후보: 실수 구조 특이값과 혼합 μ(structured-singular-value 보강 거리, 실수 μ 의 불연속성 출처 확인 먼저), D–K 반복을 따로 문서로 뗄지 판정.",
+      "createdAt": "2026-11-29T12:50:30.167Z",
+      "seq": 3438
+    },
+    {
+      "id": "3197e048",
+      "title": "고전 제어 축의 남은 후속 (2026-11-29)",
+      "priority": 10,
+      "note": "#optimization #complex_analysis #signal_processing. 옛 37663436, 36eafb8c, 43106676, 4ced9d5d. 2026-11-28 둘째 회차에 확인: Zubov 방정식은 converse-lyapunov-theorems 의 절, Coron 의 시변 되먹임은 brockett-condition 활용 절로 이미 있다. kalman-filter 와 luenberger-observer 는 서로 본문 링크만 두고 간선은 긋지 않는다(Kalman 필터는 조건부 기댓값으로 유도되어 관측기 없이 읽힌다). 남은 후보: 모형 기준 적응 제어를 adaptive-control 에서 뗄지 판정, 지수 제어 장벽 함수는 control-barrier-functions 의 높은 상대 차수 절로 이미 있다(2026-11-29 확인). 기술 함수의 오차 한계(Bergen–Franks, Mees; 출처 확인 필요). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-11-29T12:51:01.609Z",
+      "seq": 3439
+    },
+    {
+      "id": "37c0b75e",
+      "title": "쌍직교 웨이블릿과 세분 행렬의 후속 (2026-11-29 다섯째)",
+      "priority": 10,
+      "note": "#analysis #algorithms #signal_processing. 옛 61a374b9, 8fcbf00f, 533e700c, ac0169a7, 27026b9f, fe66c2af, f407cc56. 2026-11-29 회차에 subdivision-matrices(부모 subdivision-surfaces)를 쓰고 Loop 무게 beta(n) 가 셋째 고윳값을 버금 고윳값의 제곱으로 맞춘 값이라는 절을 더했다. 남은 후보: 쌍직교 웨이블릿의 쌍대 척도 함수 정칙성(12.5 단계 검색 먼저), 보간 세분(4점 세분)의 세분 행렬 고윳값 1, 1/2, 1/4, 1/8 과 C1 판정(four-point-subdivision 보강 거리; 출처 Dyn–Levin–Gregory 1987 확인 먼저).",
+      "createdAt": "2026-11-29T12:51:51.871Z",
+      "seq": 3440
+    },
+    {
+      "id": "3f725c1b",
+      "title": "그래프 준동형, 스핀계, 제약 만족 문제의 남은 후속 (2026-11-29)",
+      "priority": 10,
+      "note": "#graph_theory #probability #complexity. 옛 0a9e75ca, 90aafb92, 4506a467, 4e9978a3, 48aa1ecc, cdd78208, 81a36947. 2026-11-23 회차에 counting-csp-dichotomy(부모 constraint-satisfaction-problems, counting-complexity)를 썼다. 2026-11-29 회차에 spectral-independence(부모 glauber-dynamics, weitz-algorithm)를 썼다. 남은 후보: CSP 의 국소 일관성과 유계 폭(Barto–Kozik; 부모 constraint-satisfaction-problems), Holant 문제와 정합 게이트(부모 counting-csp-dichotomy, kasteleyn-theorem). counting-csp-dichotomy 보강 거리: Dyer–Richerby 의 강한 균형 조건을 예 하나로 보이기(원 논문 확인 먼저). ls docs 로 먼저 확인. 같은 회차에 raghavendra-theorem(부모 unique-games, constraint-satisfaction-problems, max-cut)도 썼다.",
+      "createdAt": "2026-11-29T12:54:38.461Z",
+      "seq": 3441
+    },
+    {
+      "id": "24a9b052",
+      "title": "계산기하 Voronoi·LP 형 문제·미술관 정리·직선 골격의 남은 후속 (2026-11-29 셋째 갱신)",
+      "priority": 10,
+      "note": "#algorithms #computation. 2026-11-29 판정: 위반 공간은 clarkson-algorithm 활용 절의 한 줄로 두고 따로 세우지 않는다. 옛 a93962e9, c5bd6ec3, a596deb7, 5abf7857. 2026-11-29 둘째 회차에 straight-skeleton(부모 medial-axis), clarkson-algorithm(부모 lp-type-problems), semi-discrete-optimal-transport(부모 optimal-transport, power-diagrams)를 썼다. 남은 후보: 구멍 있는 다각형의 미술관 문제(orthogonal-art-gallery-theorem 보강 거리; 출처 확인 먼저), 직선 골격의 분할 사건을 처리하는 일반 다각형 알고리즘과 가중 직선 골격(straight-skeleton 보강 거리; 출처 확인 먼저), 용량 제약 Lloyd 반복과 청색 잡음 표본(semi-discrete-optimal-transport 활용 절; centroidal-voronoi-tessellations 와 겹치는지 먼저 본다).",
+      "createdAt": "2026-11-29T12:54:38.564Z",
+      "seq": 3442
+    },
+    {
+      "id": "e891515c",
+      "title": "귀 분해·Nash-Williams 방향·Lovász 떼어내기·극소 k 연결·증강·부분모듈 흐름의 남은 후속 (2026-11-29 넷째)",
+      "priority": 10,
+      "note": "#graph_theory #combinatorics #optimization. 2026-11-29 회차에 polymatroids 교집합 절에 부분모듈 흐름 특수화 문장을 더했다(유도는 submodular-flows 활용 절). 옛 1a58b432, 08f1c85b, e3a652ef, 1e96f6b2, 21bb8968. 2026-11-29 회차에 minimally-k-connected-graphs, edge-connectivity-augmentation, submodular-flows(부모 total-dual-integrality, submodular-functions; 자식 lucchesi-younger-theorem)를 썼다. 보강 거리: 극소 k 연결 그래프의 차수 k 정점 개수 하한과 간선 수 상한(Mader 1972, 1979; 출처 확인 먼저), 정점 연결도 증강(Jackson–Jordán; 출처 확인 먼저), 국소 연결도 요구의 증강(Frank 1992), 부분모듈 흐름의 실행 가능성 정리(Frank 1984; 출처 확인 먼저)와 Cunningham–Frank 최소 비용 알고리즘. 남은 후보: 잘 균형 잡힌 방향의 홀수 정점 짝짓기 증명.",
+      "createdAt": "2026-11-29T12:55:21.387Z",
+      "seq": 3444
     },
     {
       "id": "dfb3e493",
