@@ -1,24 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T16:51:23.321Z",
-  "nextSeq": 3446,
+  "savedAt": "2026-11-29T21:05:25.403Z",
+  "nextSeq": 3454,
   "items": [
-    {
-      "id": "1640d40b",
-      "title": "replaceSection 류 절 단위 교체가 문서 끝 태그 줄을 덮는 사고",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 37차에 '## 더 알아보기' 절을 헤딩 기준으로 교체하는 node 스크립트를 썼다. 절의 끝을 '다음 H1 또는 H2 까지' 로 잡았는데 '## 더 알아보기' 는 문서의 마지막 H2 이므로 끝이 파일 끝이 되고, 그 사이에 있는 태그 줄(#probability #analysis)이 교체문에 덮여 사라졌다. ito-calculus 와 ordinary-differential-equations 둘에서 났다. '## 선수지식' 교체는 뒤에 '## 더 알아보기' 가 있어 무사했다. 검사 여섯과 render-check, order-check 는 이것을 전혀 잡지 못한다. graph.mjs validate 도 통과한다(간선은 링크 줄만 읽는다). 잡아낸 것은 tail -2 로 끝부분을 눈으로 본 것이고, graph.mjs tags 의 'N untagged' 수치로도 드러난다. 규칙 둘. (1) 문서 마지막 절을 교체하는 스크립트는 태그 줄을 절 범위에서 빼거나, 교체문 끝에 태그 줄을 함께 적는다. (2) 스크립트로 docs 를 고친 회차에는 커밋 전에 'node dev/graph.mjs tags | tail -1' 로 untagged 가 0 인지 보고, 고친 문서마다 'tail -2 docs/<id>.md' 로 태그 줄이 남았는지 확인한다.",
-      "createdAt": "2026-11-04T08:36:33.205Z",
-      "seq": 2642
-    },
-    {
-      "id": "13e012b3",
-      "title": "validate 가 본문 링크의 없는 대상 파일을 잡지 못한다",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 2026-11-05 여섯째 회차에 mertens-theorem 본문에 [Brun 정리](brun-theorem.md) 를 넣었는데 brun-theorem.md 가 저장소에 없었다(Brun 정리는 sieve-methods 의 한 절이다). node dev/graph.mjs validate 는 연관 문서 절의 간선만 보고 본문 링크의 대상 파일이 있는지는 보지 않아 통과했고, 그대로 push 되었다가 다음 커밋에서 고쳤다. 본문 링크를 새로 걸었으면 커밋 전에 다음을 돌려 출력이 없음을 확인한다: grep -ohE \"\\]\\([a-z0-9-]+\\.md\\)\" docs/*.md | sort -u | sed \"s/^](//; s/)$//\" | while read f; do [ -f docs/$f ] || echo 없음 $f; done. 스크립트로 만들어 달라는 요청을 겸한다(dev/ 는 고치지 않으므로 손 검사로 돈다).",
-      "createdAt": "2026-11-05T21:04:49.843Z",
-      "seq": 2656
-    },
     {
       "id": "89e82bdb",
       "title": "JS 문자열 리터럴이 수식의 백슬래시를 먹는 사고와 $$ 가 $ 로 줄어든 블록의 검사",
@@ -202,6 +186,22 @@
       "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 2026-10-30 회차에 직관 절의 미리보기 문단을 지우는 Python 스크립트를 s[:s.index(A)]+s[s.index(B):] 로 썼다. discrete-valuation-rings 에서 A('이산부값환은 극대 아이디얼이')가 개요 문단 안에도 들어 있어 개요 쪽 위치가 잡혔고, 개요 뒤부터 B 앞까지, 곧 '# 직관' 헤딩과 직관 첫 문단이 함께 사라졌다. validate, render-check, 4절 검사 여섯은 이것을 잡지 못한다. 잡아낸 것은 고친 뒤 grep -n '^#' 으로 헤딩을 본 것이다. 규칙 둘. (1) 잘라낼 문단의 위치는 k=s.index('# 직관\\n') 뒤에서 s.index(A,k) 로 찾고 assert k<i0<i1 을 건다. (2) 스크립트로 여러 문서를 고친 회차에는 커밋 전에 고친 문서마다 '# 개요|# 직관|# 정의|# 성질|# 활용' 다섯 H1 이 순서대로 있는지, 개요 절이 회차 시작 커밋과 같은지 비교한다.",
       "createdAt": "2026-11-27T16:35:53.520Z",
       "seq": 3376
+    },
+    {
+      "id": "1af2a5fe",
+      "title": "replaceSection 류 절 단위 교체가 문서 끝 태그 줄을 덮는 사고",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 37차에 '## 더 알아보기' 절을 헤딩 기준으로 교체하는 node 스크립트를 썼다. 절의 끝을 '다음 H1 또는 H2 까지' 로 잡았는데 '## 더 알아보기' 는 문서의 마지막 H2 이므로 끝이 파일 끝이 되고, 그 사이에 있는 태그 줄(#probability #analysis)이 교체문에 덮여 사라졌다. ito-calculus 와 ordinary-differential-equations 둘에서 났다. '## 선수지식' 교체는 뒤에 '## 더 알아보기' 가 있어 무사했다. 검사 여섯과 render-check, order-check 는 이것을 전혀 잡지 못한다. graph.mjs validate 도 통과한다(간선은 링크 줄만 읽는다). 잡아낸 것은 tail -2 로 끝부분을 눈으로 본 것이고, graph.mjs tags 의 'N untagged' 수치로도 드러난다. 규칙 둘. (1) 문서 마지막 절을 교체하는 스크립트는 태그 줄을 절 범위에서 빼거나, 교체문 끝에 태그 줄을 함께 적는다. (2) 스크립트로 docs 를 고친 회차에는 커밋 전에 'node dev/graph.mjs tags | tail -1' 로 untagged 가 0 인지 보고, 고친 문서마다 'tail -2 docs/<id>.md' 로 태그 줄이 남았는지 확인한다.",
+      "createdAt": "2026-11-29T20:35:31.247Z",
+      "seq": 3446
+    },
+    {
+      "id": "92cfa317",
+      "title": "validate 가 본문 링크의 없는 대상 파일을 잡지 못한다",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 2026-11-05 여섯째 회차에 mertens-theorem 본문에 [Brun 정리](brun-theorem.md) 를 넣었는데 brun-theorem.md 가 저장소에 없었다(Brun 정리는 sieve-methods 의 한 절이다). node dev/graph.mjs validate 는 연관 문서 절의 간선만 보고 본문 링크의 대상 파일이 있는지는 보지 않아 통과했고, 그대로 push 되었다가 다음 커밋에서 고쳤다. 본문 링크를 새로 걸었으면 커밋 전에 다음을 돌려 출력이 없음을 확인한다: grep -ohE \"\\]\\([a-z0-9-]+\\.md\\)\" docs/*.md | sort -u | sed \"s/^](//; s/)$//\" | while read f; do [ -f docs/$f ] || echo 없음 $f; done. 스크립트로 만들어 달라는 요청을 겸한다(dev/ 는 고치지 않으므로 손 검사로 돈다).",
+      "createdAt": "2026-11-29T20:35:35.526Z",
+      "seq": 3447
     },
     {
       "id": "c4f40bdb",
@@ -4092,14 +4092,6 @@
       "seq": 2719
     },
     {
-      "id": "75a06848",
-      "title": "gmres 의 후속 간선",
-      "priority": 10,
-      "note": "#linear_algebra #algorithms #computation. 부모 krylov-subspace-methods, givens-rotation. 선형대수 개관 수치 선형대수 갈래 Krylov 부분공간 방법 아래 곁가지(Lanczos 반복 다음). 리프다. 후보: MINRES 와 SYMMLQ(Paige-Saunders 1975), BiCGSTAB 과 쌍직교 Lanczos, 유연 GMRES(FGMRES, Saad 1993), 장 범위(field of values)와 Elman 상한, 의사스펙트럼(pseudospectra, Trefethen-Embree)으로 비정규 행렬의 수렴을 설명하는 문서, 암묵적 재시작 Arnoldi(ARPACK).",
-      "createdAt": "2026-11-08T16:44:59.130Z",
-      "seq": 2720
-    },
-    {
       "id": "43e5bbaa",
       "title": "pseudospectra 의 후속 간선",
       "priority": 10,
@@ -4130,22 +4122,6 @@
       "note": "#linear_algebra #algorithms #computation #optimization. 부모 gmres, lanczos-iteration. 선형대수 개관 수치 선형대수 갈래 GMRES 아래 둘째 들여쓰기. 리프다. 후보: 안장점 계와 블록 전처리(Murphy-Golub-Wathen 의 세 고윳값 정리), SYMMLQ 를 별도 문서로, LSMR(최소제곱판 MINRES, lsqr 와 짝), Chebyshev 반복.",
       "createdAt": "2026-11-08T16:58:03.043Z",
       "seq": 2725
-    },
-    {
-      "id": "a745479c",
-      "title": "chebyshev-iteration 의 후속 간선",
-      "priority": 10,
-      "note": "#linear_algebra #algorithms #computation #analysis. 부모 stationary-iterative-methods, chebyshev-polynomials. 선형대수 개관 수치 선형대수 갈래 정지 반복법 아래 곁가지. 리프다. 후보: 비대칭 행렬의 타원 Chebyshev 반복(Manteuffel 1977), 다항식 전처리를 별도 문서로, Chebyshev 거르기 부분공간 반복(전자 구조 계산), 파이프라인 공액기울기법과 통신 회피 Krylov 방법.",
-      "createdAt": "2026-11-08T17:00:27.435Z",
-      "seq": 2726
-    },
-    {
-      "id": "637ea782",
-      "title": "eigenvalue-condition-number 의 후속 간선",
-      "priority": 10,
-      "note": "#linear_algebra #algorithms #computation. 부모 eigenvalues. 선형대수 개관 수치 선형대수 갈래 Schur 분해 아래 곁가지(수치 범위 다음). 리프다. 후보: 고유벡터와 불변 부분공간의 섭동(Davis-Kahan 은 있다, 비대칭판 Stewart 의 sep), 다중 고윳값의 Lidskii-Vishik-Lyusternik 섭동 이론, 동반행렬과 다항식 근의 조건수(Wilkinson 다항식).",
-      "createdAt": "2026-11-08T17:02:21.600Z",
-      "seq": 2727
     },
     {
       "id": "a8e7625b",
@@ -4626,6 +4602,22 @@
       "note": "#graph_theory #combinatorics #optimization. 2026-11-29 회차에 polymatroids 교집합 절에 부분모듈 흐름 특수화 문장을 더했다(유도는 submodular-flows 활용 절). 옛 1a58b432, 08f1c85b, e3a652ef, 1e96f6b2, 21bb8968. 2026-11-29 회차에 minimally-k-connected-graphs, edge-connectivity-augmentation, submodular-flows(부모 total-dual-integrality, submodular-functions; 자식 lucchesi-younger-theorem)를 썼다. 보강 거리: 극소 k 연결 그래프의 차수 k 정점 개수 하한과 간선 수 상한(Mader 1972, 1979; 출처 확인 먼저), 정점 연결도 증강(Jackson–Jordán; 출처 확인 먼저), 국소 연결도 요구의 증강(Frank 1992), 부분모듈 흐름의 실행 가능성 정리(Frank 1984; 출처 확인 먼저)와 Cunningham–Frank 최소 비용 알고리즘. 남은 후보: 잘 균형 잡힌 방향의 홀수 정점 짝짓기 증명.",
       "createdAt": "2026-11-29T12:55:21.387Z",
       "seq": 3444
+    },
+    {
+      "id": "1ff2a993",
+      "title": "chebyshev-iteration 의 남은 후속 (2026-11-29)",
+      "priority": 10,
+      "note": "#linear_algebra #algorithms #computation #analysis. 옛 a745479c. 2026-11-29 회차에 polynomial-preconditioning(부모 preconditioning, chebyshev-iteration)을 썼고 리프다. 남은 후보: 비대칭 행렬의 타원 Chebyshev 반복(Manteuffel 1977), 파이프라인 공액기울기법과 통신 회피 Krylov 방법(polynomial-preconditioning 의 병렬 비용 절과 겹치는지 먼저 본다).",
+      "createdAt": "2026-11-29T21:01:07.422Z",
+      "seq": 3452
+    },
+    {
+      "id": "0e1ca9df",
+      "title": "Krylov 비대칭 풀이와 고윳값 반복 축의 후속 (2026-11-29 셋째 갱신)",
+      "priority": 10,
+      "note": "#linear_algebra #algorithms #computation. 옛 868ac58a, 68a5cc35, f6c126d5(id 가 harmonic-ritz-values 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-29 회차에 biconjugate-gradient, quasi-minimal-residual, flexible-gmres, implicitly-restarted-arnoldi, krylov-schur, jacobi-davidson, lobpcg, harmonic-ritz-values, polynomial-preconditioning, chebyshev-filtered-subspace-iteration, lidskii-vishik-lyusternik 을 썼다. 리프는 quasi-minimal-residual, flexible-gmres, krylov-schur, jacobi-davidson, lobpcg, harmonic-ritz-values, polynomial-preconditioning, chebyshev-filtered-subspace-iteration, lidskii-vishik-lyusternik. 남은 후보: BiCGSTAB 와 IDR(s)를 biconjugate-gradient 의 절에서 별도 문서로, 미리보기 Lanczos(biconjugate-gradient 와 quasi-minimal-residual 의 붕괴 절이 이름만 쓴다), GMRES-DR(harmonic-ritz-values 의 활용 절이 이름만 쓴다). 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
+      "createdAt": "2026-11-29T21:05:14.006Z",
+      "seq": 3453
     },
     {
       "id": "dfb3e493",
