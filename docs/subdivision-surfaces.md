@@ -181,6 +181,8 @@ $$
 
 삼각형 그물에서는 차수 $6$ 이 정칙이고, 이때 $\beta=1/16$ 이다. 정칙 부분의 극한은 4차 [상자 스플라인](box-splines.md) 곡면이고 두 번 연속 미분 가능하다.
 
+Loop 세분에도 같은 꼴의 날카로운 모서리 규칙이 있다[^8]. 날카로운 모서리의 새 점은 두 끝점의 가운데 점이고, 날카로운 모서리가 둘 붙은 점은 $\frac18(Q_1+6P+Q_2)$ 로, 셋 이상 붙은 점은 그대로 둔다. 그래서 날카로운 모서리의 사슬은 Catmull–Clark 세분에서와 같이 3차 B-스플라인 곡선으로 수렴한다.
+
 # 활용
 
 - 애니메이션의 인물 모델. 얼굴과 손처럼 사각형 격자 한 장으로 덮을 수 없는 모양을 거친 그물로 만들고 Catmull–Clark 세분으로 매끄럽게 그린다. DeRose, Kass, Truong 은 표시한 모서리에서 곡선 규칙을 쓰는 날카로운 모서리 규칙을 더해 인물 애니메이션에 썼다[^6].
@@ -200,6 +202,8 @@ $$
 [^6]: T. DeRose, M. Kass, T. Truong, "Subdivision surfaces in character animation", Proceedings of SIGGRAPH 98 (1998), 85–94.
 
 [^7]: J. Stam, "Exact evaluation of Catmull–Clark subdivision surfaces at arbitrary parameter values", Proceedings of SIGGRAPH 98 (1998), 395–404.
+
+[^8]: H. Hoppe, T. DeRose, T. Duchamp, M. Halstead, H. Jin, J. McDonald, J. Schweitzer, W. Stuetzle, "Piecewise smooth surface reconstruction", Proceedings of SIGGRAPH 94 (1994), 295–302.
 
 # 연관 문서
 
