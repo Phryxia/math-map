@@ -80,5 +80,6 @@ $X\cup Y\ne V$ 이면 첫 부등식에서 $2k\ge d(X\cap Y)+d(X\cup Y)$ 이고 �
 ## 더 알아보기
 
 - [Nash-Williams 방향 정리](nash-williams-orientation-theorem.md)
+- [간선 연결도 증강](edge-connectivity-augmentation.md)
 
 #graph_theory #combinatorics

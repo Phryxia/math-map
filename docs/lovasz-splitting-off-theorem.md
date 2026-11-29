@@ -60,7 +60,7 @@ Mader 는 두 정점 사이의 간선 연결도를 모든 쌍에서 따로 지�
 # 활용
 
 - [Nash-Williams 방향 정리](nash-williams-orientation-theorem.md). 극소 간선 $2k$ 연결 그래프의 차수 $2k$ 인 정점에서 완전 떼어내기를 하고, 귀납법으로 얻은 방향을 떼어낸 간선을 따라 원래 그래프로 옮긴다.
-- 간선 연결도 증강(edge-connectivity augmentation). 그래프에 간선을 가장 적게 더해 간선 $k$ 연결로 만드는 문제다. 새 정점 $s$ 를 가장 적은 간선으로 이어 $V$ 에서 간선 $k$ 연결로 만들고 완전 떼어내기를 하면, 떼어내기로 생긴 간선이 더할 간선이다[^2]. $k\ge 2$ 이면 더할 간선의 최소 수는 $V$ 의 서로소인 부분집합 $X_1,\dots,X_t$ 를 모두 훑은 다음 값이다.
+- [간선 연결도 증강](edge-connectivity-augmentation.md). 그래프에 간선을 가장 적게 더해 간선 $k$ 연결로 만드는 문제다. 새 정점 $s$ 를 가장 적은 간선으로 이어 $V$ 에서 간선 $k$ 연결로 만들고 완전 떼어내기를 하면, 떼어내기로 생긴 간선이 더할 간선이다[^2]. $k\ge 2$ 이면 더할 간선의 최소 수는 $V$ 의 서로소인 부분집합 $X_1,\dots,X_t$ 를 모두 훑은 다음 값이다.
 
 $$
 \Bigl\lceil\frac12\max\sum_{i=1}^t\bigl(k-d(X_i)\bigr)\Bigr\rceil
@@ -81,5 +81,6 @@ $$
 ## 더 알아보기
 
 - [Nash-Williams 방향 정리](nash-williams-orientation-theorem.md)
+- [간선 연결도 증강](edge-connectivity-augmentation.md)
 
 #graph_theory #combinatorics #optimization

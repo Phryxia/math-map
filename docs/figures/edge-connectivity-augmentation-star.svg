@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240">
+  <rect x="0" y="0" width="560" height="240" fill="#ffffff"/>
+  <g stroke="#555555" stroke-width="2">
+    <line x1="130" y1="130" x2="50" y2="190"/>
+    <line x1="130" y1="130" x2="130" y2="210"/>
+    <line x1="130" y1="130" x2="210" y2="190"/>
+    <line x1="410" y1="130" x2="330" y2="190"/>
+    <line x1="410" y1="130" x2="410" y2="210"/>
+    <line x1="410" y1="130" x2="490" y2="190"/>
+  </g>
+  <g stroke="#d9822b" stroke-width="2" stroke-dasharray="6 4" fill="none">
+    <path d="M130 30 Q 60 90 50 190"/>
+    <path d="M130 30 Q 30 60 50 190"/>
+    <path d="M130 30 Q 110 120 130 210"/>
+    <path d="M130 30 Q 200 90 210 190"/>
+  </g>
+  <g stroke="#2b6fd9" stroke-width="3" fill="none">
+    <path d="M330 190 Q 360 235 410 210"/>
+    <path d="M330 190 Q 410 250 490 190"/>
+  </g>
+  <g stroke="#333333" stroke-width="1.5">
+    <circle cx="130" cy="30" r="13" fill="#f6c89a"/>
+    <circle cx="130" cy="130" r="13" fill="#dddddd"/>
+    <circle cx="50" cy="190" r="13" fill="#dddddd"/>
+    <circle cx="130" cy="210" r="13" fill="#dddddd"/>
+    <circle cx="210" cy="190" r="13" fill="#dddddd"/>
+    <circle cx="410" cy="130" r="13" fill="#dddddd"/>
+    <circle cx="330" cy="190" r="13" fill="#dddddd"/>
+    <circle cx="410" cy="210" r="13" fill="#dddddd"/>
+    <circle cx="490" cy="190" r="13" fill="#dddddd"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" text-anchor="middle" fill="#000000">
+    <text x="130" y="35">s</text>
+    <text x="130" y="135">c</text>
+    <text x="50" y="195">l1</text>
+    <text x="130" y="215">l2</text>
+    <text x="210" y="195">l3</text>
+    <text x="410" y="135">c</text>
+    <text x="330" y="195">l1</text>
+    <text x="410" y="215">l2</text>
+    <text x="490" y="195">l3</text>
+  </g>
+</svg>
