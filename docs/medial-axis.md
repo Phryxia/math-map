@@ -67,6 +67,6 @@ $\Omega$ 가 단순 다각형이면 중심축은 유한 개의 선분과 포물�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [직선 골격](straight-skeleton.md)
 
 #algorithms #computation #data_structures
