@@ -152,6 +152,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [쌍직교 웨이블릿](biorthogonal-wavelets.md)
 
 #signal_processing #analysis #algorithms
