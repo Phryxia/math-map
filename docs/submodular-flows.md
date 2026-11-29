@@ -63,7 +63,7 @@ $\mathcal C$ 를 공집합도 전체도 아닌 집합 전부, $b=0$ 으로 두�
 
 - [Lucchesi–Younger 정리](lucchesi-younger-theorem.md). 유향 절단 덮개의 부등식계는 부분모듈 흐름의 특수한 경우이고, Edmonds–Giles 정리로 전체 쌍대 정수성을 얻는다.[^1]
 - 방향 정하기. 무향 그래프에 임의의 방향을 준 뒤 직관 절처럼 뒤집을 간선을 부분모듈 흐름으로 고르면, 집합마다 들어오는 간선 수의 하한을 만족하는 방향을 찾는다. [Nash-Williams 방향 정리](nash-williams-orientation-theorem.md)의 $k$ 호 연결 방향이 이 꼴이다.
-- 다모듈 다면체의 교집합. 두 [다모듈 다면체](polymatroids.md)의 공통 정수점에 관한 Edmonds 의 교집합 정리는 두 부분모듈 함수를 이분 그래프 꼴의 유향 그래프 위의 한도로 놓은 부분모듈 흐름에서 나온다.
+- 다모듈 다면체의 교집합. $E$ 의 두 벌 $E\_1$, $E\_2$ 를 정점으로 두고 원소 $e$ 마다 $e\_2$ 에서 $e\_1$ 로 가는 간선을 긋는다. $X\subseteq E$ 의 첫 벌 $X\_1$ 에 한도 $f\_1(X)$ 를, 둘째 벌 $Y\_2$ 의 여집합에 한도 $f\_2(Y)$ 를 주면 두 부등식은 $x(X)\le f\_1(X)$, $x(Y)\le f\_2(Y)$ 가 되고, 이 모임은 교차 모임이다. 그래서 $x\ge 0$ 인 부분모듈 흐름 다면체가 두 [다모듈 다면체](polymatroids.md)의 교집합이고, Edmonds 의 교집합 정리의 정수성이 Edmonds–Giles 정리에서 나온다.
 - 최소 비용 계산. 간선마다 비용을 준 최소 비용 부분모듈 흐름은 부분모듈 함수 최소화를 부분 단계로 쓰는 다항 시간 알고리즘으로 풀린다.[^2]
 
 [^1]: Jack Edmonds, Rick Giles, "A min-max relation for submodular functions on graphs", *Annals of Discrete Mathematics* 1 (1977), 185–204.
