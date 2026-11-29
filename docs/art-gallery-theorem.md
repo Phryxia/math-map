@@ -46,7 +46,7 @@ S. Fisk 는 다음과 같이 증명했다.[^2] 다각형을 삼각분할하면 �
 
 ## 변형
 
-- 직교 다각형. 모든 변이 수평이나 수직인 다각형은 경비원 $\lfloor n/4\rfloor$ 명으로 충분하고, 이 수가 필요한 경우가 있다(Kahn, Klawe, Kleitman).[^3]
+- [직교 미술관 정리](orthogonal-art-gallery-theorem.md). 모든 변이 수평이나 수직인 다각형은 경비원 $\lfloor n/4\rfloor$ 명으로 충분하고, 이 수가 필요한 경우가 있다(Kahn, Klawe, Kleitman).[^3]
 - 구멍이 있는 다각형. 바깥 경계와 구멍들의 꼭짓점이 모두 $n$ 개이고 구멍이 $h$ 개이면 경비원 $\lfloor(n+h)/3\rfloor$ 명으로 충분하다.[^4]
 - 최소 경비원 계산. 주어진 다각형을 지키는 최소 경비원 수를 구하는 문제는 NP-난해(NP-hard, NP 는 nondeterministic polynomial time)다(Lee, Lin).[^5] 경비원이 아무 점에나 설 수 있으면 실수 존재 이론(existential theory of the reals)의 문제들과 같은 난도다.[^6]
 
@@ -71,6 +71,6 @@ S. Fisk 는 다음과 같이 증명했다.[^2] 다각형을 삼각분할하면 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [직교 미술관 정리](orthogonal-art-gallery-theorem.md)
 
 #algorithms #computation #combinatorics #graph_theory
