@@ -68,7 +68,7 @@ $$
 # 활용
 
 - 점을 지나는 곡선 설계. 손으로 찍은 점이나 측정점을 반드시 지나는 곡선을 몇 단계의 덧셈과 상수배로 그린다. [세분 곡면](subdivision-surfaces.md)의 Catmull–Clark 세분처럼 점을 옮기는 방법과 달리 원래 점이 화면에 그대로 남는다.
-- 보간 웨이블릿. 기본 함수 $\varphi$ 의 정수 평행이동과 절반 크기 평행이동으로 자료를 거친 값과 세부로 나누는 리프팅 구성의 예측 단계가 4점 세분의 새 점 규칙이다.
+- 보간 웨이블릿. 기본 함수 $\varphi$ 의 정수 평행이동과 절반 크기 평행이동으로 자료를 거친 값과 세부로 나누는 [리프팅 구성](lifting-scheme.md)의 예측 단계가 4점 세분의 새 점 규칙이다.
 - 삼각형 그물의 보간. 3차원 측정으로 얻은 꼭짓점을 그대로 두고 그물을 잘게 나눌 때 butterfly 세분을 쓴다.
 
 [^1]: N. Dyn, D. Levin, J. A. Gregory, "A 4-point interpolatory subdivision scheme for curve design", Computer Aided Geometric Design 4 (1987), 257–268.
@@ -88,6 +88,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [리프팅 구성](lifting-scheme.md)
 
 #analysis #algorithms

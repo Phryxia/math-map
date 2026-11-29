@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 240" width="820" height="240" font-family="sans-serif" font-size="13">
+<rect x="0" y="0" width="820" height="240" fill="#ffffff"/>
+<line x1="40" y1="153.88888888888889" x2="340" y2="153.88888888888889" stroke="#333"/>
+<line x1="40" y1="40" x2="40" y2="185" stroke="#333"/>
+<line x1="36" y1="185" x2="40" y2="185" stroke="#333"/><text x="33" y="189" text-anchor="end" fill="#333">−2</text>
+<line x1="36" y1="153.88888888888889" x2="40" y2="153.88888888888889" stroke="#333"/><text x="33" y="157.88888888888889" text-anchor="end" fill="#333">0</text>
+<line x1="36" y1="122.77777777777777" x2="40" y2="122.77777777777777" stroke="#333"/><text x="33" y="126.77777777777777" text-anchor="end" fill="#333">2</text>
+<line x1="36" y1="91.66666666666667" x2="40" y2="91.66666666666667" stroke="#333"/><text x="33" y="95.66666666666667" text-anchor="end" fill="#333">4</text>
+<line x1="36" y1="45" x2="40" y2="45" stroke="#333"/><text x="33" y="49" text-anchor="end" fill="#333">7</text>
+<text x="190" y="28" text-anchor="middle" fill="#111" font-weight="bold">입력 x</text>
+<line x1="58.75" y1="153.88888888888889" x2="58.75" y2="122.77777777777777" stroke="#1f5fbf" stroke-width="2"/><circle cx="58.75" cy="122.77777777777777" r="4" fill="#1f5fbf"/>
+<text x="58.75" y="203" text-anchor="middle" fill="#333" font-size="11">0</text>
+<line x1="96.25" y1="153.88888888888889" x2="96.25" y2="107.22222222222221" stroke="#1f5fbf" stroke-width="2"/><circle cx="96.25" cy="107.22222222222221" r="4" fill="#1f5fbf"/>
+<text x="96.25" y="203" text-anchor="middle" fill="#333" font-size="11">1</text>
+<line x1="133.75" y1="153.88888888888889" x2="133.75" y2="91.66666666666667" stroke="#1f5fbf" stroke-width="2"/><circle cx="133.75" cy="91.66666666666667" r="4" fill="#1f5fbf"/>
+<text x="133.75" y="203" text-anchor="middle" fill="#333" font-size="11">2</text>
+<line x1="171.25" y1="153.88888888888889" x2="171.25" y2="45" stroke="#1f5fbf" stroke-width="2"/><circle cx="171.25" cy="45" r="4" fill="#1f5fbf"/>
+<text x="171.25" y="203" text-anchor="middle" fill="#333" font-size="11">3</text>
+<line x1="208.75" y1="153.88888888888889" x2="208.75" y2="60.55555555555556" stroke="#1f5fbf" stroke-width="2"/><circle cx="208.75" cy="60.55555555555556" r="4" fill="#1f5fbf"/>
+<text x="208.75" y="203" text-anchor="middle" fill="#333" font-size="11">4</text>
+<line x1="246.25" y1="153.88888888888889" x2="246.25" y2="91.66666666666667" stroke="#1f5fbf" stroke-width="2"/><circle cx="246.25" cy="91.66666666666667" r="4" fill="#1f5fbf"/>
+<text x="246.25" y="203" text-anchor="middle" fill="#333" font-size="11">5</text>
+<line x1="283.75" y1="153.88888888888889" x2="283.75" y2="122.77777777777777" stroke="#1f5fbf" stroke-width="2"/><circle cx="283.75" cy="122.77777777777777" r="4" fill="#1f5fbf"/>
+<text x="283.75" y="203" text-anchor="middle" fill="#333" font-size="11">6</text>
+<line x1="321.25" y1="153.88888888888889" x2="321.25" y2="122.77777777777777" stroke="#1f5fbf" stroke-width="2"/><circle cx="321.25" cy="122.77777777777777" r="4" fill="#1f5fbf"/>
+<text x="321.25" y="203" text-anchor="middle" fill="#333" font-size="11">7</text>
+<text x="346" y="203" fill="#333" font-style="italic">n</text>
+<line x1="420" y1="153.88888888888889" x2="570" y2="153.88888888888889" stroke="#333"/>
+<line x1="420" y1="40" x2="420" y2="185" stroke="#333"/>
+<line x1="416" y1="185" x2="420" y2="185" stroke="#333"/><text x="413" y="189" text-anchor="end" fill="#333">−2</text>
+<line x1="416" y1="153.88888888888889" x2="420" y2="153.88888888888889" stroke="#333"/><text x="413" y="157.88888888888889" text-anchor="end" fill="#333">0</text>
+<line x1="416" y1="138.33333333333334" x2="420" y2="138.33333333333334" stroke="#333"/><text x="413" y="142.33333333333334" text-anchor="end" fill="#333">1</text>
+<line x1="416" y1="107.22222222222221" x2="420" y2="107.22222222222221" stroke="#333"/><text x="413" y="111.22222222222221" text-anchor="end" fill="#333">3</text>
+<text x="495" y="28" text-anchor="middle" fill="#111" font-weight="bold">Haar 예측의 세부 d</text>
+<line x1="438.75" y1="153.88888888888889" x2="438.75" y2="138.33333333333334" stroke="#c0392b" stroke-width="2"/><circle cx="438.75" cy="138.33333333333334" r="4" fill="#c0392b"/>
+<text x="438.75" y="203" text-anchor="middle" fill="#333" font-size="11">0</text>
+<line x1="476.25" y1="153.88888888888889" x2="476.25" y2="107.22222222222221" stroke="#c0392b" stroke-width="2"/><circle cx="476.25" cy="107.22222222222221" r="4" fill="#c0392b"/>
+<text x="476.25" y="203" text-anchor="middle" fill="#333" font-size="11">1</text>
+<line x1="513.75" y1="153.88888888888889" x2="513.75" y2="185" stroke="#c0392b" stroke-width="2"/><circle cx="513.75" cy="185" r="4" fill="#c0392b"/>
+<text x="513.75" y="203" text-anchor="middle" fill="#333" font-size="11">2</text>
+<line x1="551.25" y1="153.88888888888889" x2="551.25" y2="153.88888888888889" stroke="#c0392b" stroke-width="2"/><circle cx="551.25" cy="153.88888888888889" r="4" fill="#c0392b"/>
+<text x="551.25" y="203" text-anchor="middle" fill="#333" font-size="11">3</text>
+<text x="576" y="203" fill="#333" font-style="italic">k</text>
+<line x1="640" y1="153.88888888888889" x2="790" y2="153.88888888888889" stroke="#333"/>
+<line x1="640" y1="40" x2="640" y2="185" stroke="#333"/>
+<line x1="636" y1="185" x2="640" y2="185" stroke="#333"/><text x="633" y="189" text-anchor="end" fill="#333">−2</text>
+<line x1="636" y1="153.88888888888889" x2="640" y2="153.88888888888889" stroke="#333"/><text x="633" y="157.88888888888889" text-anchor="end" fill="#333">0</text>
+<line x1="636" y1="122.77777777777777" x2="640" y2="122.77777777777777" stroke="#333"/><text x="633" y="126.77777777777777" text-anchor="end" fill="#333">2</text>
+<text x="715" y="28" text-anchor="middle" fill="#111" font-weight="bold">직선 예측의 세부 d</text>
+<line x1="658.75" y1="153.88888888888889" x2="658.75" y2="153.88888888888889" stroke="#1e8449" stroke-width="2"/><circle cx="658.75" cy="153.88888888888889" r="4" fill="#1e8449"/>
+<text x="658.75" y="203" text-anchor="middle" fill="#333" font-size="11">0</text>
+<line x1="696.25" y1="153.88888888888889" x2="696.25" y2="122.77777777777777" stroke="#1e8449" stroke-width="2"/><circle cx="696.25" cy="122.77777777777777" r="4" fill="#1e8449"/>
+<text x="696.25" y="203" text-anchor="middle" fill="#333" font-size="11">1</text>
+<line x1="733.75" y1="153.88888888888889" x2="733.75" y2="153.88888888888889" stroke="#1e8449" stroke-width="2"/><circle cx="733.75" cy="153.88888888888889" r="4" fill="#1e8449"/>
+<text x="733.75" y="203" text-anchor="middle" fill="#333" font-size="11">2</text>
+<line x1="771.25" y1="153.88888888888889" x2="771.25" y2="153.88888888888889" stroke="#1e8449" stroke-width="2"/><circle cx="771.25" cy="153.88888888888889" r="4" fill="#1e8449"/>
+<text x="771.25" y="203" text-anchor="middle" fill="#333" font-size="11">3</text>
+<text x="796" y="203" fill="#333" font-style="italic">k</text>
+</svg>
