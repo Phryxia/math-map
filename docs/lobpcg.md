@@ -2,21 +2,21 @@
 
 # 개요
 
-**LOBPCG(locally optimal block preconditioned conjugate gradient)** 는 대칭행렬의 가장 큰(또는 가장 작은) [고윳값](eigenvalues.md) 몇 개를, 근사 고유벡터와 전처리한 잔차와 바로 앞 걸음의 방향이 펼치는 작은 공간에서 [Rayleigh 몫](rayleigh-quotient.md)을 최적화해 찾는 반복법이다. Rayleigh 몫을 기울기 방향으로만 키우면 [경사하강법](gradient-descent.md)처럼 지그재그로 느리게 다가가고, [Lanczos 반복](lanczos-iteration.md)은 빠르지만 기저 전체의 직교성을 관리해야 하고 [전처리](preconditioning.md)를 바로 넣을 수 없다. LOBPCG 는 [공액기울기법](conjugate-gradient.md)처럼 앞 방향 하나를 더 붙여 Lanczos 와 비슷한 속도를 내면서, 저장하는 벡터는 세 묶음뿐이다.
+**LOBPCG(locally optimal block preconditioned conjugate gradient)** 는 대칭행렬의 가장 큰 [고윳값](eigenvalues.md)이나 가장 작은 고윳값 몇 개를 벡터 세 묶음만 저장하며 찾는 반복법이다. 다리의 가장 낮은 진동수 몇 개처럼 큰 행렬의 끝 고윳값만 필요할 때, 벡터 하나를 [Rayleigh 몫](rayleigh-quotient.md)이 커지는 방향으로만 고치면 지그재그로 느리게 다가간다. LOBPCG 는 바로 앞 걸음에서 움직인 방향을 하나 더 붙인 3차원 공간에서 Rayleigh 몫을 최대화해, 저장량을 늘리지 않고 빨리 다가간다.
 
 # 직관
 
 $A=\mathrm{diag}(1,2,\dots,10)$ 의 가장 큰 고윳값 $10$ 을 $x_0=(1,\dots,1)/\sqrt{10}$ 에서 찾는다. Rayleigh 몫 $\rho(x)=x^{\mathsf T}Ax/x^{\mathsf T}x$ 의 기울기는 잔차 $r=Ax-\rho(x)x$ 의 상수배이므로, $x$ 와 $r$ 이 펼치는 평면에서 $\rho$ 를 최대화하는 점으로 옮기는 일을 되풀이한다. 여섯 걸음 동안 $\rho$ 는 $8.372$, $9.230$, $9.563$, $9.739$, $9.838$, $9.898$ 이고 오차가 걸음마다 $0.6$ 배 정도로만 준다.
 
-공액기울기법이 앞 방향을 붙여 지그재그를 없앴던 것처럼, 바로 앞 걸음에서 움직인 방향 $p$ 를 공간에 더해 $x$, $r$, $p$ 가 펼치는 3차원 공간에서 $\rho$ 를 최대화한다. 그러면 $\rho$ 는 $8.372$, $9.328$, $9.717$, $9.890$, $9.964$, $9.991$ 로 가고, 여섯째 걸음의 오차가 $0.102$ 에서 $0.009$ 로 준다.
+[공액기울기법](conjugate-gradient.md)이 앞 방향을 붙여 지그재그를 없앴던 것처럼, 바로 앞 걸음에서 움직인 방향 $p$ 를 공간에 더해 $x$, $r$, $p$ 가 펼치는 3차원 공간에서 $\rho$ 를 최대화한다. 그러면 $\rho$ 는 $8.372$, $9.328$, $9.717$, $9.890$, $9.964$, $9.991$ 로 가고, 여섯째 걸음의 오차가 $0.102$ 에서 $0.009$ 로 준다.
 
-같은 수의 곱셈을 쓴 Krylov 부분공간에서 Rayleigh 몫의 최댓값은 $8.372$, $9.328$, $9.717$, $9.891$, $9.965$, $9.992$ 다. 차원이 3인 공간만 들고 다니면서 걸음마다 차원이 늘어나는 Krylov 공간과 거의 같은 값을 얻는다.
+같은 수의 곱셈을 쓴 [Krylov 부분공간](krylov-subspace-methods.md)에서 Rayleigh 몫의 최댓값은 $8.372$, $9.328$, $9.717$, $9.891$, $9.965$, $9.992$ 다. 차원이 3인 공간만 들고 다니면서 걸음마다 차원이 늘어나는 Krylov 공간과 거의 같은 값을 얻는다.
 
 # 정의
 
 ## 단일 벡터 판본
 
-$A$ 는 $n\times n$ 대칭행렬, $T$ 는 대칭 양정부호 전처리 행렬이다. $x_0$ 에서 시작해 $k=0,1,2,\dots$ 에서 다음을 되풀이하는 반복을 LOBPCG 라 한다[^1].
+$A$ 는 $n\times n$ 대칭행렬, $T$ 는 대칭 양정부호 [전처리](preconditioning.md) 행렬이다. $x_0$ 에서 시작해 $k=0,1,2,\dots$ 에서 다음을 되풀이하는 반복을 LOBPCG 라 한다[^1].
 
 $$
 r_k=Ax_k-\rho(x_k)x_k,\qquad x_{k+1}=\mathop{\mathrm{argmax}}\_{x\in\mathrm{span}\lbrace x_k,\thinspace Tr_k,\thinspace p_k\rbrace}\rho(x)
@@ -57,7 +57,7 @@ function lobpcg(matVec, precond, X, tol, maxIter) {
 
 ## Ritz 값의 단조성
 
-$x_k$ 가 다음 걸음의 공간에 들어 있으므로 $\rho(x_{k+1})\ge\rho(x_k)$ 이다. 블록 판본에서도 각 Ritz 값이 단조로 움직이고, Courant–Fischer 최소최대 원리(Courant–Fischer min-max principle)에 따라 $k$ 번째 Ritz 값은 $A$ 의 $k$ 번째 고윳값을 넘지 않는다.
+$x_k$ 가 다음 걸음의 공간에 들어 있으므로 $\rho(x_{k+1})\ge\rho(x_k)$ 이다. 블록 판본에서도 각 Ritz 값이 단조로 움직이고, Courant–Fischer 정리(Courant–Fischer theorem)에 따라 $k$ 번째 Ritz 값은 $A$ 의 $k$ 번째 고윳값을 넘지 않는다.
 
 ## 전처리 고유 반복과의 비교
 
