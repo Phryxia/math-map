@@ -163,6 +163,7 @@ graph TD
     - [쌍공액기울기법](biconjugate-gradient.md): Aᵀ 로 만든 그림자 벡터열에 잔차를 직교시키는 비대칭 계의 짧은 점화식, 쌍직교성, 비대칭 Lanczos 반복, 붕괴, CGS 와 BiCGSTAB
   - [전처리](preconditioning.md): 스펙트럼을 모아 반복 횟수를 줄이는 행렬의 선택
     - [불완전 LU 분해](incomplete-lu.md): 채움을 버려 저장량을 고정한 근사 분해, M-행렬에서의 존재와 무늬 선택
+    - [유연 GMRES](flexible-gmres.md): 걸음마다 바뀌는 전처리로 만든 벡터를 저장해 그 결합으로 해를 만드는 GMRES, 잔차의 최소성, 고정 전처리와의 일치, 붕괴, 안쪽-바깥 반복
   - [Schur 보수](schur-complement.md): 블록 소거가 남기는 작은 계, 행렬식과 양의 정부호성의 분리
   - [Sherman–Morrison 공식](sherman-morrison.md): 랭크 $1$ 갱신의 역행렬을 벡터 둘로 적는 식, 행렬식 보조정리와 Woodbury 항등식
 - [Kaczmarz 방법](kaczmarz-method.md): 식 하나가 정하는 초평면으로 차례로 사영하는 반복, 무작위 판본의 선형 수렴률과 확률적 경사하강법과의 관계
