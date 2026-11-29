@@ -132,5 +132,6 @@ $A$ 가 양의 정부호이고 $q_1=b/\vert b\vert$ 이면, [공액기울기법]
 
 - [MINRES](minres.md)
 - [암묵적 재시작 Arnoldi 방법](implicitly-restarted-arnoldi.md)
+- [Jacobi–Davidson 방법](jacobi-davidson.md)
 
 #linear_algebra #algorithms #computation
