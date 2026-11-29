@@ -60,6 +60,26 @@ $A$ 가 대칭이고 $m\_1=n\_1$, $m\_2=n\_2$ 이면 $B$ 와 $C$ 를 대칭으�
 
 $R(A)$ 의 특이값 분해에서 앞의 $r$ 항을 남기면 $A$ 에 가장 가까운 $\sum\_{k=1}^rB\_k\otimes C\_k$ 가 나온다. 직관 절의 $A$ 는 $R(A)$ 의 계수가 $2$ 이므로 두 항으로 정확히 적힌다.
 
+## 블록 Toeplitz 행렬
+
+$A$ 가 $n\times n$ 블록 $n^2$ 개로 되어 있고, 블록 $(i,j)$ 의 $(k,l)$ 성분이 $p\_{i-j,\thinspace k-l}$ 로 두 차에만 의존한다고 하자. 블록이 [Toeplitz 행렬](toeplitz-matrices.md)이고 블록의 배열도 Toeplitz 인 꼴이다. $A$ 는 $-n\lt s,t\lt n$ 인 $(2n-1)\times(2n-1)$ 배열 $P=(p\_{st})$ 로 정해진다. $B$ 와 $C$ 를 각각 벡터 $b=(b_s)$, $c=(c_t)$ 로 정해지는 Toeplitz 행렬로 두면 $B\otimes C$ 의 같은 자리 성분은 $b_sc_t$ 다.
+
+$p\_{st}$ 는 $A$ 에 $(n-\vert s\vert)(n-\vert t\vert)$ 번 나타난다. $w_s=\sqrt{n-\vert s\vert}$ 를 대각에 놓은 행렬을 $W$ 라 하면 다음이 성립한다.
+
+$$
+\Vert A-B\otimes C\Vert\_F=\bigl\Vert W(P-bc^{\mathsf T})W\bigr\Vert\_F=\bigl\Vert WPW-(Wb)(Wc)^{\mathsf T}\bigr\Vert\_F
+$$
+
+그래서 Toeplitz 인 $B$, $C$ 가운데 가장 가까운 것은 $n^2\times n^2$ 행렬 $R(A)$ 대신 $(2n-1)\times(2n-1)$ 배열 $WPW$ 의 특이값 분해 첫 항에서 나온다[^2]. $Wb$ 와 $Wc$ 를 구한 뒤 $W^{-1}$ 을 곱해 $b$ 와 $c$ 를 얻는다.
+
+직관 절의 $A$ 에서는 $n=2$ 이고 $W=\mathrm{diag}(1,\sqrt2,1)$ 이다.
+
+$$
+P=\begin{pmatrix}0&-1&0\cr -1&4&-1\cr 0&-1&0\end{pmatrix},\qquad WPW=\begin{pmatrix}0&-\sqrt2&0\cr -\sqrt2&8&-\sqrt2\cr 0&-\sqrt2&0\end{pmatrix}
+$$
+
+$WPW$ 의 고윳값은 $\lambda^2-8\lambda-4=0$ 의 근 $4\pm 2\sqrt5$ 이고, $R(A)$ 의 특이값과 같다. 큰 고윳값의 단위 고유벡터에 $\sqrt{4+2\sqrt5}$ 를 곱하면 $Wb=Wc=(-0.473,2.833,-0.473)$ 이고, 가운데 성분을 $\sqrt2$ 로 나누면 대각 성분 $2.003$, 비대각 성분 $-0.473$ 인 직관 절의 $B=C$ 가 다시 나온다.
+
 # 활용
 
 - 전처리. 블록 구조가 있는 큰 행렬을 $B\otimes C$ 로 근사하면 $(B\otimes C)^{-1}=B^{-1}\otimes C^{-1}$ 이라 작은 행렬 둘의 역행렬로 전처리를 만든다. 흐린 그림을 되살리는 영상 복원에서 흐림 행렬을 이렇게 근사한다[^2].
