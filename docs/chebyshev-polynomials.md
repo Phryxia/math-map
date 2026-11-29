@@ -120,6 +120,7 @@ $n+1$ 개의 극값점에서 연속함수를 [다항식 보간](polynomial-inter
 - [최량 균등 근사](best-uniform-approximation.md)
 - [Clenshaw–Curtis 구적](clenshaw-curtis-quadrature.md)
 - [Chebyshev 반복](chebyshev-iteration.md)
+- [Chebyshev 거르기 부분공간 반복](chebyshev-filtered-subspace-iteration.md)
 - [Colleague 행렬](colleague-matrix.md)
 
 ### 퍼텐셜 이론

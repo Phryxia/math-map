@@ -91,6 +91,7 @@ $\lambda_l$ 은 그다음으로 가까운 고윳값이다. 반복마다 $(A-\sig
 - [Bernoulli 법](bernoulli-method.md)
 - [Jenkins–Traub 알고리즘](jenkins-traub-algorithm.md)
 - [QR 알고리즘](qr-algorithm.md)
+- [Chebyshev 거르기 부분공간 반복](chebyshev-filtered-subspace-iteration.md)
 - [무작위 특이값 분해](randomized-svd.md)
 
 #linear_algebra #algorithms #computation
