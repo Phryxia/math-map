@@ -162,7 +162,7 @@ Kottwitz 의 계획은 [Shimura 다양체](shimura-varieties.md)의 Hasse–Weil
 
 ## 다른 결과들
 
-- Sato–Tate 추측(Sato–Tate conjecture). 대칭 거듭제곱 $L$ 함수의 potential 자기동형성 증명이 고전군 쪽 결과를 거쳐 가고, 그 사슬에 안정화가 들어 있다.
+- [Sato–Tate 추측](sato-tate.md). 대칭 거듭제곱 $L$ 함수의 potential 자기동형성 증명이 고전군 쪽 결과를 거쳐 가고, 그 사슬에 안정화가 들어 있다.
 - 국소 Langlands 대응(local Langlands correspondence). 고전군에 대한 국소 대응이 Arthur 의 대역 결과에서 국소화로 얻어진다.
 - 상대 대각합 공식(relative trace formula). 주기 적분과 $L$ 값을 잇는 계열(Gan–Gross–Prasad 등)에서도 같은 구조의 기본 보조정리가 필요하다.
 

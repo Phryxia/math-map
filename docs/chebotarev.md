@@ -93,7 +93,7 @@ Chebotarev 정리를 쓰면 충분히 많은 소수에서의 국소 정보로 �
 
 - Galois 군 계산: 다항식의 분해형을 여러 소수에서 모아 사이클형의 분포를 보면 Galois 군의 후보가 좁혀진다. 계산 대수 시스템이 쓰는 방법이다.
 - 표현의 구별: 두 [Galois 표현](galois-representations.md)의 Frobenius 대각합이 밀도 1 의 소수에서 같으면 두 표현이 같다. 모듈러성 증명에서 충분히 많은 $a_p$ 가 같으면 두 표현이 같다는 논증이 이 사실을 사용한다.
-- Sato–Tate 추측(Sato–Tate conjecture)과의 대비: Chebotarev 는 유한군 안에서의 [등분포](equidistribution.md)이고 Sato–Tate 는 콤팩트군 안에서의 등분포다. 후자는 $\ell$ 진 표현의 상이 무한군이라 대각합이 연속적으로 퍼지는 경우이며 증명에 대칭 거듭제곱 L 함수의 잠재적 자기동형성(potential automorphy)을 사용한다. 이것은 [Langlands 강령](langlands-program.md)의 함자성의 한 경우다.
+- [Sato–Tate 추측](sato-tate.md)과의 대비: Chebotarev 는 유한군 안에서의 [등분포](equidistribution.md)이고 Sato–Tate 는 콤팩트군 안에서의 등분포다. 후자는 $\ell$ 진 표현의 상이 무한군이라 대각합이 연속적으로 퍼지는 경우이며 증명에 대칭 거듭제곱 L 함수의 잠재적 자기동형성(potential automorphy)을 사용한다. 이것은 [Langlands 강령](langlands-program.md)의 함자성의 한 경우다.
 
 # 활용
 
