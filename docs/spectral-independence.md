@@ -32,11 +32,35 @@ $\Psi\_\mu$ 는 대각행렬 $D=\mathrm{diag}\bigl(\mu(\sigma_u=1)\mu(\sigma_u=0
 
 정점 몇 개의 상태를 정하는 것을 고정(pinning)이라 하고, 고정한 뒤의 조건부 분포를 $\mu^\tau$ 라 한다. 정점 $k$ 개를 고정한 모든 $\mu^\tau$ 에서 $\Psi\_{\mu^\tau}$ 의 가장 큰 고윳값이 $\eta_k$ 이하이면 $\mu$ 를 수열 $(\eta_0,\dots,\eta\_{n-2})$ 에 대해 **스펙트럼 독립(spectrally independent)** 이라 한다[^1]. 모든 $\eta_k$ 가 같은 $\eta$ 이면 상수 $\eta$ 로 스펙트럼 독립이라 한다. 직관 절의 분포에서 $\eta_0=\frac23$ 이다.
 
+## 여러 상태의 영향 행렬
+
+정점마다 상태가 $q$ 가지인 배치 $\sigma\in\lbrack q\rbrack^V$ 의 분포에서는 행과 열을 정점과 상태의 쌍 $(u,i)$ 로 둔다. $\mu(\sigma_u=i)\gt 0$ 인 쌍들에 대해 $u\ne v$ 이면 성분을 다음으로 정하고, $u=v$ 인 성분은 $0$ 으로 둔다[^3].
+
+$$
+\Psi\_\mu\bigl((u,i),(v,j)\bigr)=\mu(\sigma_v=j\mid\sigma_u=i)-\mu(\sigma_v=j)
+$$
+
+스펙트럼 독립성은 이 행렬의 가장 큰 고윳값으로 같은 방식으로 정의한다. 그래프의 정점에 색 $q$ 개를 칠하되 이웃한 두 정점의 색이 달라야 하는 배치, 곧 [그래프 색칠](graph-coloring.md)의 균등분포가 대표적인 예다.
+
 # 성질
 
 ## 국소에서 전역으로
 
-$\mu$ 가 상수 $\eta$ 로 스펙트럼 독립이면 정점 $n$ 개 위의 Glauber 동역학의 스펙트럼 간격이 $n^{-O(1+\eta)}$ 이상이고, 그래서 [혼합시간](mixing-time.md)이 $n$ 의 다항식이다[^1]. 증명은 정점의 부분집합들을 단체 복합체로 보고, 각 고정에서의 영향 행렬을 그 복합체의 국소 연결 고리의 확대 정도로 읽어, Alev–Lau 의 국소에서 전역으로 가는 정리(local-to-global theorem)를 쓴다.
+$\mu$ 가 수열 $(\eta_0,\dots,\eta\_{n-2})$ 에 대해 스펙트럼 독립이고 모든 $k$ 에서 $\eta_k\lt n-k-1$ 이면, 정점 $n$ 개 위의 Glauber 동역학의 스펙트럼 간격 $\gamma$ 가 다음을 만족한다[^1].
+
+$$
+\gamma\ge\frac1n\prod\_{k=0}^{n-2}\left(1-\frac{\eta_k}{n-k-1}\right)
+$$
+
+직관 절의 경로에서 정점 $1$ 을 집합에서 빼도록 고정하면 남은 독립집합은 $\varnothing,\lbrace 2\rbrace,\lbrace 3\rbrace$ 이고, 정점 $2,3$ 의 영향 행렬은 다음과 같다.
+
+$$
+\begin{pmatrix}0&-1/2\cr -1/2&0\end{pmatrix}
+$$
+
+고윳값은 $\pm\frac12$ 다. 정점 $3$ 을 빼는 고정도 같은 행렬을 주고, 다른 고정에서는 영향 행렬이 영행렬이므로 $\eta_1=\frac12$ 이다. 하한은 $\frac13\cdot\frac23\cdot\frac12=\frac19$ 이고, 다섯 독립집합 위의 Glauber 동역학의 실제 스펙트럼 간격은 약 $0.138$ 이다.
+
+$\mu$ 가 상수 $\eta$ 로 스펙트럼 독립이면 이 정리의 따름정리로 스펙트럼 간격이 $n^{-O(1+\eta)}$ 이상이고, [혼합시간](mixing-time.md)이 $n$ 의 다항식이다[^1]. 증명은 정점의 부분집합들을 단체 복합체로 보고, 각 고정에서의 영향 행렬을 그 복합체의 국소 연결 고리의 확대 정도로 읽어, Alev–Lau 의 국소에서 전역으로 가는 정리(local-to-global theorem)를 쓴다.
 
 ## 상관 감쇠에서 얻는 스펙트럼 독립성
 
@@ -56,8 +80,11 @@ $$
 
 - 단단한 알갱이 모형의 표본추출. 위 두 절로 유일성 문턱 $\lambda_c(\Delta)$ 아래 전체에서 독립집합을 근사적으로 고르게 뽑는 시간이 $O(n\log n)$ 이다.
 - [Ising 모형](ising-model.md)과 두 상태 스핀계. 반강자성 Ising 모형도 정칙 나무의 유일성 범위에서 같은 방법으로 스펙트럼 독립성과 빠른 혼합이 증명된다[^2].
+- 색칠의 표본추출. 최대 차수 $\Delta$ 가 상수인 삼각형 없는 그래프에서, 어떤 상수 $\alpha^\ast\approx 1.763$ 보다 큰 $\alpha$ 에 대해 색의 수가 $q\ge\alpha\Delta+1$ 이면 색칠의 균등분포가 상수 $\eta$ 로 스펙트럼 독립이고 Glauber 동역학의 혼합시간이 $n$ 의 다항식이다[^3].
+
 [^1]: N. Anari, K. Liu, S. Oveis Gharan, Spectral independence in high-dimensional expanders and applications to the hardcore model, *Proceedings of FOCS 2020* (2020).
 [^2]: Z. Chen, K. Liu, E. Vigoda, Optimal mixing of Glauber dynamics: entropy factorization via high-dimensional expansion, *Proceedings of STOC 2021* (2021).
+[^3]: Z. Chen, A. Galanis, D. Štefankovič, E. Vigoda, Rapid mixing for colorings via spectral independence, *Proceedings of SODA 2021* (2021).
 
 # 연관 문서
 
