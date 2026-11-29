@@ -100,7 +100,7 @@ $$
 
 - Q-다항식 거리 정칙 그래프의 분류. 위 절의 Leonard 쌍에 Leonard 정리를 쓰면 그래프의 고윳값과 교차 배열이 q-Racah 꼴과 그 극한 가운데 하나로 정해진다. [Hamming 그래프](hamming-graphs.md)는 Krawtchouk 꼴, [Johnson 그래프](johnson-graphs.md)는 Hahn 과 쌍대 Hahn 의 짝이다[^3].
 - 직교다항식의 선형대수적 특성화. Askey 도식(Askey scheme)에서 유한 개로 끝나는 다항식 꼴들이 Leonard 쌍의 매개변수 배열로 한꺼번에 기술되고, 극한 관계는 매개변수의 극한이 된다[^4].
-- Terwilliger 대수(Terwilliger algebra). 연관 체계의 인접행렬들과 쌍대 인접행렬들이 생성하는 대수의 기약 가군마다 위 절과 같은 방식으로 Leonard 쌍이 생긴다[^5]. 가군의 구조를 Leonard 쌍의 매개변수로 기술한다.
+- [Terwilliger 대수](terwilliger-algebra.md). 연관 체계의 인접행렬들과 쌍대 인접행렬들이 생성하는 대수의 얇은 기약 가군마다 위 절과 같은 방식으로 Leonard 쌍이 생긴다[^5]. 가군의 구조를 Leonard 쌍의 매개변수로 기술한다.
 
 [^1]: P. Terwilliger, Two linear transformations each tridiagonal with respect to an eigenbasis of the other, *Linear Algebra Appl.* **330** (2001), 149–203.
 [^2]: D. A. Leonard, Orthogonal polynomials, duality and association schemes, *SIAM J. Math. Anal.* **13** (1982), 656–663.
@@ -117,6 +117,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Terwilliger 대수](terwilliger-algebra.md)
 
 #combinatorics #linear_algebra #graph_theory

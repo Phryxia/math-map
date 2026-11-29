@@ -98,5 +98,6 @@ $a=(a_0,\dots,a_d)$ 는 모든 $j$ 에서 $(aQ)\_j\ge 0$ 을 만족한다[^3]. �
 
 - [Eberlein 다항식](eberlein-polynomials.md)
 - [Leonard 쌍](leonard-pairs.md)
+- [Terwilliger 대수](terwilliger-algebra.md)
 
 #combinatorics #graph_theory #linear_algebra
