@@ -64,7 +64,7 @@ $A_jA_l$ 의 대각합을 두 방법으로 센다. 고유공간으로 나누면 
 
 ## Hahn 다항식과의 관계
 
-연관 체계의 둘째 고윳값 행렬 $Q$ 의 성분은 Hahn 다항식(Hahn polynomial)의 값이다. 두 고윳값 행렬 사이의 관계 $m_iP_{ij}=v_jQ_{ji}$ 에 의해 Eberlein 다항식의 값에서 Hahn 다항식의 값이 나온다[^1].
+연관 체계의 둘째 고윳값 행렬 $Q$ 의 성분은 [Hahn 다항식](hahn-polynomials.md)의 값이다. 두 고윳값 행렬 사이의 관계 $m_iP_{ij}=v_jQ_{ji}$ 에 의해 Eberlein 다항식의 값에서 Hahn 다항식의 값이 나온다[^1].
 
 # 활용
 

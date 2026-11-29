@@ -89,6 +89,7 @@ graph TD
 - [Stone–Weierstrass 정리](stone-weierstrass.md): 점을 분리하는 부분대수의 균등근사, Weierstrass 근사정리
 - [Korovkin 정리](korovkin-theorem.md): 양작용소 열의 균등수렴을 세 검정함수에서 판정, Bernstein 다항식의 수렴
 - [직교다항식](orthogonal-polynomials.md): 가중 내적의 직교 기저, 삼항 점화식과 영점의 실근 분리, 영점을 절점으로 쓰면 차수 $2n-1$ 까지 정확한 구적 공식
+  - [Hahn 다항식](hahn-polynomials.md): 정수 0, …, N 위의 가중 내적에 대한 직교다항식, 무게가 베타이항분포에 비례하고 Jacobi 와 Krawtchouk 다항식이 극한으로 나온다
 - [Chebyshev 다항식](chebyshev-polynomials.md): 구간에서 균등노름이 가장 작은 최고차 계수 $1$ 의 다항식, 등진동과 절점 보간
   - [최량 균등 근사](best-uniform-approximation.md): 차이의 최댓값이 가장 작은 다항식, n + 2 개 교대점으로 하는 Chebyshev 교대 정리와 유일성, de la Vallée Poussin 하한과 Remez 알고리즘
     - [Jackson 근사 정리](jackson-approximation-theorem.md): 차수 n 의 최량 오차가 연속률 ω(f, 1/n) 의 상수배 이하라는 정리, Jackson 핵의 합성곱, Bernstein 역정리와 |x| 의 Bernstein 상수
@@ -320,7 +321,7 @@ graph TD
     - [Korteweg–de Vries 방정식](korteweg-de-vries-equation.md): 얕은 물의 긴 물결을 적는 3계 분산 방정식, sech² 고립파와 보존량, Miura 변환, 솔리톤으로 갈라지는 초기값
       - [수정 Korteweg–de Vries 방정식](modified-korteweg-de-vries-equation.md): 비선형 항을 v²vₓ 로 바꿔 부호 뒤집기에 불변인 방정식, 집속형과 발산형, ±√c sech 고립파, KdV 로 가는 Miura 변환
       - [KdV 위계](kdv-hierarchy.md): 보존량마다 하나씩 나오는 서로 가환인 흐름의 모음, 의사미분연산자 L 의 분수 거듭제곱, 유한 간격 해, Witten 추측
-      - [Kadomtsev–Petviashvili 방정식](kadomtsev-petviashvili-equation.md): 수직 방향의 느린 변화를 더한 2차원 KdV, 기울어진 선 고립파, KP-I 의 lump 해, [Schottky 문제](schottky-problem.md)
+      - [Kadomtsev–Petviashvili 방정식](kadomtsev-petviashvili-equation.md): 수직 방향의 느린 변화를 더한 2차원 KdV, 기울어진 선 고립파, KP-I 의 lump 해, 주기 행렬이 곡선에서 왔는지 가르는 판정
         - [KP 위계](kp-hierarchy.md): 1계 의사미분연산자의 거듭제곱으로 만든 가환 흐름의 모음, KdV 와 Gelfand–Dickey 위계로의 환원, tau 함수와 Hirota 쌍선형 꼴, Schur 다항식 계수의 Plücker 관계
       - [Boussinesq 방정식](boussinesq-equation.md): 파동방정식에 비선형 항과 분산 항을 더한 두 방향 얕은 물 방정식, good 과 bad 의 잘 놓임, 두 방향 고립파, 3계 Lax 연산자
   - [분수 Laplace 연산자](fractional-laplacian.md): Fourier 곱 |ξ| 의 2s 제곱과 거리 가중 특이 적분으로 정의한 비국소 연산, 대칭 안정 과정의 생성원과 조화 확장
