@@ -120,5 +120,6 @@ $d=3$ 에서 매끄럽고 빨리 줄어드는 모든 초기 속도에 대해 $f=
 ## 더 알아보기
 
 - [Chorin 투영법](chorin-projection-method.md)
+- [인공 압축성 방법](artificial-compressibility-method.md)
 
 #functional_analysis #analysis
