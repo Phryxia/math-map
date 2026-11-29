@@ -113,6 +113,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [열 소거 나무](column-elimination-trees.md)
 
 #graph_theory #linear_algebra #algorithms
