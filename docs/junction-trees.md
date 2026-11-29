@@ -106,7 +106,7 @@ $$\sum_{C_iC_j\in T}\lvert C_i\cap C_j\rvert\le\sum_{v}(n_v-1)$$
 - 가장 그럴듯한 배정. 메시지의 합을 최댓값으로 바꾸면 같은 나무에서 결합확률이 가장 큰 배정이 나온다.
 - 비순환 데이터베이스 질의. 관계 여러 개를 결합하는 질의에서 관계들의 속성 집합을 클릭처럼 보고 접합 나무를 만들면, 나무를 따라 반조인(semijoin)을 양방향으로 보내 중간 결과가 최종 결과보다 커지지 않게 계산한다[^6].
 - [제약 만족 문제](constraint-satisfaction-problems.md). 메시지의 합과 곱을 "해가 있는가" 의 논리합과 논리곱으로 바꾸면, 제약 그래프의 나무폭이 $k$ 일 때 변수 개수에 선형이고 $q^{k+1}$ 에 비례하는 시간에 해의 존재를 판정한다.
-- 희소 Cholesky 분해. 소거로 생긴 현 그래프의 접합 나무가 다전선(multifrontal) 방법에서 밀집 부분행렬들을 처리하는 순서를 정한다.
+- [희소 Cholesky 분해](sparse-cholesky-factorization.md). 소거로 생긴 현 그래프의 접합 나무가 다전선(multifrontal) 방법에서 밀집 부분행렬들을 처리하는 순서를 정한다.
 
 [^1]: P. Buneman, "A characterisation of rigid circuit graphs", *Discrete Mathematics* **9** (1974), 205–212.
 [^2]: F. Gavril, "The intersection graphs of subtrees in trees are exactly the chordal graphs", *Journal of Combinatorial Theory, Series B* **16** (1974), 47–56.

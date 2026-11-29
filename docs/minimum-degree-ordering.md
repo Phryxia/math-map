@@ -40,7 +40,7 @@
 
 # 활용
 
-- 희소 Cholesky 분해와 LU(lower–upper) 분해의 순서 정하기. 희소 행렬 프로그램이 기본으로 쓰는 순서이고, 큰 2 차원·3 차원 격자에서는 중첩 분할과 견주어 고른다.
+- [희소 Cholesky 분해](sparse-cholesky-factorization.md)와 LU(lower–upper) 분해의 순서 정하기. 희소 행렬 프로그램이 기본으로 쓰는 순서이고, 큰 2 차원·3 차원 격자에서는 중첩 분할과 견주어 고른다.
 - 전력망 해석. 송전망의 마디 방정식을 직접 소거로 풀 때 차수가 작은 마디부터 소거하는 순서가 처음 쓰였다[^3].
 - [선형계획법](linear-programming.md). [단체법](simplex-method.md)에서 기저 행렬의 LU 분해를 갱신할 때 Markowitz 규칙으로 축을 골라 채움을 줄인다.
 
