@@ -79,5 +79,6 @@ $$
 ## 더 알아보기
 
 - [Swendsen–Wang 알고리즘](swendsen-wang-algorithm.md)
+- [스펙트럼 독립성](spectral-independence.md)
 
 #probability #computation #algorithms

@@ -1,0 +1,73 @@
+# 스펙트럼 독립성
+
+# 개요
+
+**스펙트럼 독립성(spectral independence)** 은 정점마다 상태를 준 분포에서 한 정점의 상태가 다른 정점들의 확률을 얼마나 바꾸는지를 행렬로 모으고, 그 행렬의 가장 큰 고윳값이 작다는 조건이다. 세 정점 경로 위 독립집합의 균등분포에서 가운데 정점이 받는 영향을 더하면 $1$ 이 되어, 영향의 합이 $1$ 보다 작아야 쓸 수 있는 [Glauber 동역학](glauber-dynamics.md)의 Dobrushin 조건이 성립하지 않는다. 영향의 합 대신 영향 행렬의 가장 큰 고윳값을 보면 $\frac23$ 이고, 이 고윳값이 모든 조건부 분포에서 작으면 Glauber 동역학의 혼합시간이 정점 수의 다항식으로 줄어든다.
+
+# 직관
+
+경로 $1-2-3$ 의 독립집합은 $\varnothing,\lbrace 1\rbrace,\lbrace 2\rbrace,\lbrace 3\rbrace,\lbrace 1,3\rbrace$ 다섯 개이고, 이들을 같은 확률로 뽑는다. 정점 $u$ 가 집합에 들어 있다는 조건과 들어 있지 않다는 조건에서 정점 $v$ 가 들어 있을 확률의 차를 $\Psi(u,v)$ 라 한다.
+
+$1$ 이 들어 있으면 $2$ 는 들어갈 수 없고, $1$ 이 빠진 세 집합 $\varnothing,\lbrace 2\rbrace,\lbrace 3\rbrace$ 가운데 $2$ 를 가진 것은 하나다. 그래서 $\Psi(1,2)=0-\frac13=-\frac13$ 이다. $1$ 이 들어 있는 두 집합 가운데 $3$ 을 가진 것은 하나이므로 $\Psi(1,3)=\frac12-\frac13=\frac16$ 이다. 같은 계산으로 다음 행렬이 나온다.
+
+$$
+\Psi=\begin{pmatrix}0&-1/3&1/6\cr -1/2&0&-1/2\cr 1/6&-1/3&0\end{pmatrix}
+$$
+
+둘째 행의 절댓값의 합이 $1$ 이다. 가운데 정점의 상태가 두 끝 정점의 확률을 각각 $\frac12$ 씩 바꾼다. 그런데 $\Psi$ 의 고윳값은 $\frac23,-\frac16,-\frac12$ 이고, $\frac23$ 의 고유벡터는 $(2,-3,2)$ 다. 끝 정점과 가운데 정점이 서로 반대 방향으로 밀어서, 영향이 한 방향으로 쌓이는 정도는 행의 합보다 작다.
+
+# 정의
+
+## 영향 행렬
+
+$V$ 위의 배치 $\sigma\in\lbrace 0,1\rbrace^V$ 의 분포 $\mu$ 에서 $\mu(\sigma_u=1)$ 이 $0$ 과 $1$ 사이인 정점 $u$ 들을 본다. $u\ne v$ 이면 **영향 행렬(influence matrix)** 의 성분을 다음으로 정하고, 대각 성분은 $0$ 으로 둔다[^1].
+
+$$
+\Psi\_\mu(u,v)=\mu(\sigma_v=1\mid\sigma_u=1)-\mu(\sigma_v=1\mid\sigma_u=0)
+$$
+
+$\Psi\_\mu$ 는 대각행렬 $D=\mathrm{diag}\bigl(\mu(\sigma_u=1)\mu(\sigma_u=0)\bigr)$ 에 대해 $D\Psi\_\mu$ 가 공분산 행렬에서 대각을 뺀 것이므로, 대칭행렬과 닮음이고 고윳값이 모두 실수다. 직관 절의 행렬은 독립집합의 균등분포, 곧 활동도 $1$ 인 [단단한 알갱이 모형](hard-core-model.md)의 영향 행렬이다.
+
+## 스펙트럼 독립성
+
+정점 몇 개의 상태를 정하는 것을 고정(pinning)이라 하고, 고정한 뒤의 조건부 분포를 $\mu^\tau$ 라 한다. 정점 $k$ 개를 고정한 모든 $\mu^\tau$ 에서 $\Psi\_{\mu^\tau}$ 의 가장 큰 고윳값이 $\eta_k$ 이하이면 $\mu$ 를 수열 $(\eta_0,\dots,\eta\_{n-2})$ 에 대해 **스펙트럼 독립(spectrally independent)** 이라 한다[^1]. 모든 $\eta_k$ 가 같은 $\eta$ 이면 상수 $\eta$ 로 스펙트럼 독립이라 한다. 직관 절의 분포에서 $\eta_0=\frac23$ 이다.
+
+# 성질
+
+## 국소에서 전역으로
+
+$\mu$ 가 상수 $\eta$ 로 스펙트럼 독립이면 정점 $n$ 개 위의 Glauber 동역학의 스펙트럼 간격이 $n^{-O(1+\eta)}$ 이상이고, 그래서 [혼합시간](mixing-time.md)이 $n$ 의 다항식이다[^1]. 증명은 정점의 부분집합들을 단체 복합체로 보고, 각 고정에서의 영향 행렬을 그 복합체의 국소 연결 고리의 확대 정도로 읽어, Alev–Lau 의 국소에서 전역으로 가는 정리(local-to-global theorem)를 쓴다.
+
+## 상관 감쇠에서 얻는 스펙트럼 독립성
+
+가장 큰 고윳값은 행의 절댓값의 합 이하이므로, 한 정점이 다른 모든 정점에 주는 영향의 합을 고정에 관계없이 상수로 누르면 스펙트럼 독립성이 나온다. 단단한 알갱이 모형에서 [Weitz 알고리즘](weitz-algorithm.md)의 자기 회피 걸음 나무로 그 합을 계산하면, 최대 차수 $\Delta$ 와 $0\lt\delta\lt 1$ 에 대해 다음 범위에서 $\eta=O(1/\delta)$ 다[^1].
+
+$$
+\lambda\le(1-\delta)\lambda_c(\Delta),\qquad\lambda_c(\Delta)=\frac{(\Delta-1)^{\Delta-1}}{(\Delta-2)^{\Delta}}
+$$
+
+그래서 이 범위 전체에서 Glauber 동역학의 혼합시간이 $n^{O(1/\delta)}$ 다. Dobrushin 조건은 $\lambda\lt 1/(\Delta-1)$ 까지만 쓸 수 있고, $\lambda_c(\Delta)$ 는 $\Delta\to\infty$ 에서 $e/\Delta$ 정도다.
+
+## 최적 혼합
+
+최대 차수가 상수이고 $\mu$ 가 상수 $\eta$ 로 스펙트럼 독립이면, Glauber 동역학의 혼합시간이 $O(n\log n)$ 이다[^2]. Chen, Liu, Vigoda 는 스펙트럼 독립성에서 엔트로피의 분해 부등식을 얻어 이것을 증명했고, 상수는 $\eta$ 와 $\Delta$ 에 따라 정해진다.
+
+# 활용
+
+- 단단한 알갱이 모형의 표본추출. 위 두 절로 유일성 문턱 $\lambda_c(\Delta)$ 아래 전체에서 독립집합을 근사적으로 고르게 뽑는 시간이 $O(n\log n)$ 이다.
+- [Ising 모형](ising-model.md)과 두 상태 스핀계. 반강자성 Ising 모형도 정칙 나무의 유일성 범위에서 같은 방법으로 스펙트럼 독립성과 빠른 혼합이 증명된다[^2].
+[^1]: N. Anari, K. Liu, S. Oveis Gharan, Spectral independence in high-dimensional expanders and applications to the hardcore model, *Proceedings of FOCS 2020* (2020).
+[^2]: Z. Chen, K. Liu, E. Vigoda, Optimal mixing of Glauber dynamics: entropy factorization via high-dimensional expansion, *Proceedings of STOC 2021* (2021).
+
+# 연관 문서
+
+## 선수지식
+
+- [Glauber 동역학](glauber-dynamics.md)
+- [Weitz 알고리즘](weitz-algorithm.md)
+
+## 더 알아보기
+
+아직 연결한 문서가 없다.
+
+#probability #algorithms #graph_theory #combinatorics

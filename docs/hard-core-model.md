@@ -130,7 +130,7 @@ $$
 - 무선망의 무작위 접근. 이웃한 송신기가 동시에 송신하지 않는 규약(carrier sense multiple access, CSMA)을 이상화하면, 동시에 송신하는 송신기 집합의 정상분포가 충돌 그래프 위의 단단한 알갱이 모형이다[^6]. 활동도는 송신 시도율과 송신 길이의 비다.
 - 격자 기체. 격자의 칸에 놓인 분자가 이웃 칸을 막는 흡착 모형이다. [Ising 모형](ising-model.md)과 같이 칸마다 두 상태를 두되, 이웃한 두 칸이 함께 차는 무게가 $0$ 이다.
 - [Lovász 국소 보조정리](lovasz-local-lemma.md). 의존 그래프의 독립집합 다항식에 음의 활동도를 넣어 값이 양수로 남는 범위가 국소 보조정리의 가장 넓은 성립 범위인 Shearer 경계(Shearer's bound)다.
-- 근사 세기 알고리즘의 시험대. [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)(Markov chain Monte Carlo)의 혼합 증명 기법(경로 결합, 상관 감쇠, 스펙트럼 독립성)이 이 모형에서 먼저 시험되었다.
+- 근사 세기 알고리즘의 시험대. [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)(Markov chain Monte Carlo)의 혼합 증명 기법(경로 결합, 상관 감쇠, [스펙트럼 독립성](spectral-independence.md))이 이 모형에서 먼저 시험되었다.
 - [Galvin–Tetali 정리](galvin-tetali-theorem.md). 준동형 수의 상한을 $H$ 에 정점 무게를 준 꼴로 넓히면 이 모형의 분배함수 상한이 그 특수한 경우다.
 
 [^1]: F. P. Kelly, "Stochastic models of computer communication systems", *Journal of the Royal Statistical Society B* 47 (1985), 379–395.

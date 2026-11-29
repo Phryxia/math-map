@@ -83,7 +83,7 @@ $\lambda\gt\lambda_c(\Delta)$ 이면 $\Delta$ 정칙 그래프에서 $Z_G(\lambd
 
 - [근사 세기](approximate-counting.md)의 결정적 알고리즘. [Markov 연쇄](markov-chains.md)로 표본을 뽑지 않고 개수를 근사하는 방법이고, 무작위성 없이 상대오차를 보장한다.
 - 다른 두 상태 스핀계. [Ising 모형](ising-model.md)의 반강자성 판본과 일반 두 상태 스핀계에서도 자기 회피 걸음 나무와 상관 감쇠로 유일성 문턱까지 FPTAS 를 얻는다.
-- 표본 추출의 혼합 증명. 자기 회피 걸음 나무에서 영향이 줄어드는 것을 [Glauber 동역학](glauber-dynamics.md)의 혼합시간으로 옮긴 것이 스펙트럼 독립성(spectral independence)의 논증이고, 이것으로 유일성 문턱 전체에서 혼합시간이 다항식임이 증명되었다.
+- 표본 추출의 혼합 증명. 자기 회피 걸음 나무에서 영향이 줄어드는 것을 [Glauber 동역학](glauber-dynamics.md)의 혼합시간으로 옮긴 것이 [스펙트럼 독립성](spectral-independence.md)의 논증이고, 이것으로 유일성 문턱 전체에서 혼합시간이 다항식임이 증명되었다.
 - 부호 있는 활동도와 다항식의 영점. 나무 재귀를 복소수 활동도로 넓혀 분배함수가 $0$ 이 되지 않는 영역을 찾고, 그 영역에서 다항식 보간으로 근사하는 Barvinok 의 방법과 이어진다.
 
 [^1]: D. Weitz, "Counting independent sets up to the tree threshold", *Proceedings of the 38th ACM Symposium on Theory of Computing* (2006), 140–149.
@@ -98,6 +98,6 @@ $\lambda\gt\lambda_c(\Delta)$ 이면 $\Delta$ 정칙 그래프에서 $Z_G(\lambd
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [스펙트럼 독립성](spectral-independence.md)
 
 #probability #algorithms #graph_theory #complexity
