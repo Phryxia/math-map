@@ -58,6 +58,18 @@ $$
 
 바깥 벽에서 되튀어 입구로 돌아오면 이 지수가 두 배가 된다. 비스듬히 스치는 파동은 $\cos\theta$ 가 작아 덜 준다.
 
+## 소멸파와 복소 진동수 이동
+
+경계에 수직인 방향으로 진동하지 않고 $e^{-\beta x}$ $(\beta\gt 0)$ 로 줄어드는 파동을 **소멸파(evanescent wave)** 라 한다. 층 안에서 이 파동은 $e^{-\beta\tilde x}$ 가 되는데, $\tilde x$ 의 허수부는 위상만 바꾸므로 크기는 층 밖과 같은 $e^{-\beta x}$ 다. 완전 정합층은 소멸파를 더 줄이지 않는다.
+
+늘이는 비율 $1+i\sigma/\omega$ 를 다음으로 바꾼 층을 **복소 진동수 이동 완전 정합층(complex frequency shifted PML)** 이라 한다.[^4]
+
+$$
+s(\omega)=\kappa+\frac{\sigma}{\alpha-i\omega},\qquad\kappa\ge 1,\quad\alpha\ge 0
+$$
+
+$\kappa=1$, $\alpha=0$ 이면 원래의 층이다. $s$ 의 실수부 $\kappa+\sigma\alpha/(\alpha^2+\omega^2)$ 가 $1$ 보다 크면 소멸파가 $e^{-\beta\thinspace\mathrm{Re}\thinspace s\thinspace x}$ 로 더 빨리 준다. 대신 $\alpha\gt 0$ 이면 진행파의 감쇠 지수가 $\omega\to 0$ 에서 $0$ 으로 가므로, 낮은 진동수의 진행파는 덜 흡수된다. Yee 방법에서는 $1/s$ 를 시간 영역의 합성곱으로 바꾸고 그 합성곱을 보조 변수 하나의 점화식으로 계산한다.[^5]
+
 ## 격자에서의 반사
 
 격자에서는 $\sigma$ 가 한 칸 사이에 크게 바뀌면 그 자리에서 반사가 생긴다. 그래서 $\sigma(x)=\sigma\_{\max}(x/L)^m$ 처럼 천천히 키우고 $m$ 은 보통 $2$ 에서 $4$ 로 잡는다. 이때 바깥 벽에서 되튀어 돌아오는 파동의 이론 반사 계수는 다음이다[^3].
@@ -77,6 +89,8 @@ $\theta=0$, $m=3$ 에서 $\sigma\_{\max}L/c=12$ 로 잡으면 $R=e^{-6}\approx 0
 [^1]: Jean-Pierre Bérenger, "A perfectly matched layer for the absorption of electromagnetic waves", *Journal of Computational Physics* **114** (1994), 185–200.
 [^2]: Weng Cho Chew, William H. Weedon, "A 3D perfectly matched medium from modified Maxwell's equations with stretched coordinates", *Microwave and Optical Technology Letters* **7** (1994), 599–604.
 [^3]: Allen Taflove, Susan C. Hagness, *Computational Electrodynamics: The Finite-Difference Time-Domain Method*, 3rd ed., Artech House, 2005.
+[^4]: Mustafa Kuzuoglu, Raj Mittra, "Frequency dependence of the constitutive parameters of causal perfectly matched anisotropic absorbers", *IEEE Microwave and Guided Wave Letters* **6** (1996), 447–449.
+[^5]: J. Alan Roden, Stephen D. Gedney, "Convolution PML (CPML): an efficient FDTD implementation of the CFS–PML for arbitrary media", *Microwave and Optical Technology Letters* **27** (2000), 334–339.
 
 # 연관 문서
 
