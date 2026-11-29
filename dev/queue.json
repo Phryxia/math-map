@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T04:54:39.156Z",
-  "nextSeq": 3430,
+  "savedAt": "2026-11-29T09:00:25.132Z",
+  "nextSeq": 3435,
   "items": [
     {
       "id": "1640d40b",
@@ -610,14 +610,6 @@
       "note": "2026-11-25 회차에 GitHub 렌더 검사로 algebraic-riccati-equation 의 인라인 $\\begin{pmatrix}I\\cr X\\end{pmatrix}$ 두 자리가 글자로 남은 것을 찾아 문장으로 풀었다(628dbcb). 규칙 #14 는 & 가 든 인라인 수식만 금지하지만 & 없는 인라인 \\begin 환경도 깨졌다. 전수 awk(코드블록과 $$ 블록 제외, 인라인 수식 안 \\begin)로 남은 자리 0 건을 확인했다. 규칙화하려면 이슈로 4절 #14 항목에 '인라인 수식에 \\begin 환경을 쓰지 않는다' 를 더하는 판단이 필요하다.",
       "createdAt": "2026-11-25T00:53:18.008Z",
       "seq": 3313
-    },
-    {
-      "id": "f8f54c43",
-      "title": "clifford-circle-theorem 보강: Clifford 사슬의 짝수 단계 증명",
-      "priority": 50,
-      "note": "Clifford 사슬 절이 일반 n 을 귀납법이라고만 적는다. 짝수 단계(원 n 개가 한 점에서 만남)의 논증을 n=6 예와 함께 적는다. Clifford 1871 원 논문 확인 필요",
-      "createdAt": "2026-11-28T04:51:32.766Z",
-      "seq": 3396
     },
     {
       "id": "08e59419",
@@ -4524,14 +4516,6 @@
       "seq": 3355
     },
     {
-      "id": "27026b9f",
-      "title": "세분 곡면의 남은 후속: 날카로운 모서리 규칙, 세분 행렬 고윳값 분석",
-      "priority": 10,
-      "note": "#analysis #algorithms #differential_geometry. 옛 533e700c, ac0169a7(id 가 four-point-subdivision, box-splines 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-27 회차에 subdivision-surfaces, box-splines, four-point-subdivision 을 썼다. 남은 후보: DeRose–Kass–Truong 의 날카로운 모서리 규칙(subdivision-surfaces 활용 절이 한 줄로 적는다), 세분 행렬의 고윳값과 특성 사상을 따로 뗄지 판정(subdivision-surfaces 의 Reif 판정법 절), 보간 웨이블릿과 리프팅(four-point-subdivision 활용 절; 웨이블릿 문서가 있는지 12.5 단계 검색 먼저)",
-      "createdAt": "2026-11-27T12:52:37.182Z",
-      "seq": 3372
-    },
-    {
       "id": "5f0d1d08",
       "title": "Nehari·Sarason·균형 절단 축의 남은 후속 (2026-11-27)",
       "priority": 10,
@@ -4562,14 +4546,6 @@
       "note": "#linear_algebra #algorithms #signal_processing. 옛 3823655e. 2026-11-28 회차에 fast-poisson-solver 에 순환 축소, Buneman 변형, FACR 절을 더했다. 남은 후보: 블록 Toeplitz 전처리의 Kronecker 근사(Kamm–Nagy; nearest-kronecker-product 보강 거리).",
       "createdAt": "2026-11-28T16:41:09.426Z",
       "seq": 3404
-    },
-    {
-      "id": "597772fd",
-      "title": "거리 정칙 그래프·Johnson·Grassmann·Hamming·Doob 그래프의 남은 후속 (2026-11-28)",
-      "priority": 10,
-      "note": "#graph_theory #combinatorics #linear_algebra. 옛 49a9ae05, 4d8fb141. 2026-11-28 회차에 grassmann-graphs 에 벡터 공간 Erdős–Ko–Rado 정리를 Hoffman 비율 한계로 보이는 절을 더했다. 남은 후보: Q-다항식 체계와 Leonard 쌍, Terwilliger 대수, Johnson 체계의 고유행렬(Eberlein·Hahn 다항식; association-schemes 79 줄 부근 확인), 초입방체 위 무작위 걸음과 ehrenfest-model 의 혼합 시간 연결 확인, Doob 그래프의 완전 부호 존재(Koolen–Munemasa, Krotov; 출처 확인 먼저), n=2k 에서 벡터 공간 EKR 의 등호가 별과 초평면 두 꼴뿐이라는 Godsil–Newman 의 특성화(출처 확인 먼저).",
-      "createdAt": "2026-11-28T16:43:48.966Z",
-      "seq": 3405
     },
     {
       "id": "37663436",
@@ -4642,6 +4618,22 @@
       "note": "#number_theory #analysis #probability. 옛 71ea4ced, d13670f2, f68304d6. 2026-11-29 둘째 회차에 owen-scrambling(부모 sobol-sequences)과 lattice-rules(부모 koksma-hlawka-inequality, fourier-series)를 썼다. 남은 후보: 고차원 작은 공 부등식(roth-discrepancy-bound 활용 절), 일반화 Faure 수열(Tezuka, faure-sequences 활용 절이 한 줄로 적는다), 가중 Korobov 공간과 차원에 무관한 오차 한계(lattice-rules 보강 거리; Sloan–Woźniakowski, 출처 확인 먼저).",
       "createdAt": "2026-11-29T04:54:26.333Z",
       "seq": 3429
+    },
+    {
+      "id": "8cc4a970",
+      "title": "거리 정칙 그래프·Johnson·Grassmann·Hamming·Doob 그래프의 남은 후속 (2026-11-29 둘째)",
+      "priority": 10,
+      "note": "#graph_theory #combinatorics #linear_algebra. 옛 49a9ae05, 4d8fb141, 597772fd, 0e122dda. 2026-11-29 회차에 eberlein-polynomials(부모 johnson-graphs, association-schemes)와 hahn-polynomials(부모 orthogonal-polynomials)를 썼다. 초입방체 위 무작위 걸음과 ehrenfest-model 의 혼합 시간 연결은 ehrenfest-model 23줄과 활용 절이 이미 hypercube-graphs, mixing-time 으로 링크하므로 닫았다. 남은 후보: Q-다항식 체계와 Leonard 쌍, Terwilliger 대수, 쌍대 Hahn 다항식과 Askey 도식(hahn-polynomials 의 극한 절), Doob 그래프의 완전 부호 존재(Koolen–Munemasa, Krotov; 출처 확인 먼저), n=2k 에서 벡터 공간 EKR 의 등호가 별과 초평면 두 꼴뿐이라는 Godsil–Newman 의 특성화(출처 확인 먼저).",
+      "createdAt": "2026-11-29T08:59:51.980Z",
+      "seq": 3433
+    },
+    {
+      "id": "8fcbf00f",
+      "title": "세분 곡면의 남은 후속: 세분 행렬 고윳값 분석, 쌍직교 웨이블릿의 후속 (2026-11-29 셋째)",
+      "priority": 10,
+      "note": "#analysis #algorithms #differential_geometry #signal_processing. 옛 533e700c, ac0169a7, 27026b9f, fe66c2af, f407cc56. 2026-11-29 회차에 lifting-scheme(부모 wavelet-transform, four-point-subdivision), biorthogonal-wavelets(부모 lifting-scheme)를 쓰고 subdivision-surfaces 에 Catmull–Clark 와 Loop 의 날카로운 모서리 규칙과 그 극한을 더했다. 남은 후보: 세분 행렬의 고윳값과 특성 사상을 따로 뗄지 판정(subdivision-surfaces 의 Reif 판정법 절), 쌍직교 웨이블릿의 쌍대 척도 함수 정칙성(12.5 단계 검색 먼저).",
+      "createdAt": "2026-11-29T09:00:18.770Z",
+      "seq": 3434
     },
     {
       "id": "dfb3e493",
