@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T12:55:47.719Z",
-  "nextSeq": 3445,
+  "savedAt": "2026-11-29T16:51:23.321Z",
+  "nextSeq": 3446,
   "items": [
     {
       "id": "1640d40b",
@@ -610,14 +610,6 @@
       "note": "2026-11-25 회차에 GitHub 렌더 검사로 algebraic-riccati-equation 의 인라인 $\\begin{pmatrix}I\\cr X\\end{pmatrix}$ 두 자리가 글자로 남은 것을 찾아 문장으로 풀었다(628dbcb). 규칙 #14 는 & 가 든 인라인 수식만 금지하지만 & 없는 인라인 \\begin 환경도 깨졌다. 전수 awk(코드블록과 $$ 블록 제외, 인라인 수식 안 \\begin)로 남은 자리 0 건을 확인했다. 규칙화하려면 이슈로 4절 #14 항목에 '인라인 수식에 \\begin 환경을 쓰지 않는다' 를 더하는 판단이 필요하다.",
       "createdAt": "2026-11-25T00:53:18.008Z",
       "seq": 3313
-    },
-    {
-      "id": "50c75da6",
-      "title": "spectral-independence 보강: 국소에서 전역으로 가는 곱 공식과 색칠의 스펙트럼 독립성",
-      "priority": 50,
-      "note": "#probability #algorithms. 2026-11-29 회차에 spectral-independence 를 쓰며 Anari–Liu–Oveis Gharan 의 스펙트럼 간격 하한을 n^(-O(1+eta)) 꼴로만 적었다. 원 논문의 곱 공식(고정한 정점 수 k 마다 eta_k 를 쓰는 꼴)을 확인해 성질 절에 더하고, 여러 상태 스핀계로 넓힌 영향 행렬과 색의 수가 최대 차수의 상수배 이상인 색칠의 결과(Chen–Galanis–Štefankovič–Vigoda, Feng–Guo–Wang–Wang–Yin; 출처 확인 먼저)를 활용 절에 더한다. 단체 복합체의 국소 연결 고리 확대를 다루는 고차원 확대 그래프(high-dimensional expander) 문서가 있는지 12.5 단계 검색 먼저.",
-      "createdAt": "2026-11-29T12:54:56.700Z",
-      "seq": 3443
     },
     {
       "id": "08e59419",
