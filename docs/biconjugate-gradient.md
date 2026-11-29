@@ -121,7 +121,7 @@ $$
 r_k=\psi_k(A)\varphi_k(A)r_0,\qquad \psi_k(z)=(1-\omega_1z)(1-\omega_2z)\cdots(1-\omega_kz)
 $$
 
-$\omega_k$ 는 그 걸음에서 잔차의 길이를 최소화하는 값이다. 두 방법 모두 한 걸음에 $A$ 와의 곱이 두 번 들고 $A^{\mathsf T}$ 를 쓰지 않는다. $T_m$ 위의 최소제곱으로 잔차의 오르내림을 줄이는 방법은 QMR(quasi-minimal residual method)이다[^6].
+$\omega_k$ 는 그 걸음에서 잔차의 길이를 최소화하는 값이다. 두 방법 모두 한 걸음에 $A$ 와의 곱이 두 번 들고 $A^{\mathsf T}$ 를 쓰지 않는다. $T_m$ 위의 최소제곱으로 잔차의 오르내림을 줄이는 방법은 [준최소 잔차법](quasi-minimal-residual.md)(quasi-minimal residual method, QMR)이다[^6].
 
 # 활용
 
@@ -146,6 +146,6 @@ $\omega_k$ 는 그 걸음에서 잔차의 길이를 최소화하는 값이다. �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [준최소 잔차법](quasi-minimal-residual.md)
 
 #linear_algebra #algorithms #computation
