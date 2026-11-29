@@ -73,5 +73,6 @@ $\lambda$ 가 크기 $m$ 인 Jordan 블록에 있으면 크기 $\varepsilon$ 의
 ## 더 알아보기
 
 - [Wilkinson 다항식](wilkinson-polynomial.md)
+- [Lidskii–Vishik–Lyusternik 섭동 이론](lidskii-vishik-lyusternik.md)
 
 #linear_algebra #algorithms #computation

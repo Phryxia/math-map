@@ -121,5 +121,6 @@ $$
 
 - [유리 표준형](rational-canonical-form.md)
 - [행렬 지수](matrix-exponential.md)
+- [Lidskii–Vishik–Lyusternik 섭동 이론](lidskii-vishik-lyusternik.md)
 
 #linear_algebra #algebra #ring_theory

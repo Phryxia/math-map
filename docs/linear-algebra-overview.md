@@ -137,6 +137,7 @@ graph TD
     - [결합 수치 범위](joint-numerical-range.md): 에르미트 행렬 여럿에 같은 단위벡터를 넣은 값의 집합, Pauli 행렬의 단위구면, 두 행렬의 볼록성과 n ≥ 3 에서 세 행렬의 볼록성, 밀도 행렬로 얻는 볼록 껍질, 최소 고윳값과 받침 함수, Dines 정리와 [S 보조정리](s-lemma.md)
   - [고윳값 조건수](eigenvalue-condition-number.md): 단순 고윳값이 섭동의 몇 배만큼 움직이는지, 왼쪽과 오른쪽 고유벡터의 각, 1 차 섭동 식, 정규행렬과 겹친 고윳값
     - [Wilkinson 다항식](wilkinson-polynomial.md): 근이 1 부터 20 인 다항식의 계수 하나를 2⁻²³ 바꾸면 근 열 개가 복소수가 되는 것, 근의 섭동 공식과 동반행렬
+    - [Lidskii–Vishik–Lyusternik 섭동 이론](lidskii-vishik-lyusternik.md): 크기 m 인 Jordan 블록의 고윳값이 섭동 ε 에서 ε¹ᐟᵐ 의 크기로 정 m 각형을 이루며 갈라지는 첫 항, 여러 블록과 Newton 다각형
     - [Colleague 행렬](colleague-matrix.md): Chebyshev 계수를 마지막 행에 놓은 행렬로 Chebyshev 급수의 근을 고윳값으로 구하는 방법, 특성다항식 p/(2ⁿ⁻¹aₙ) 과 comrade 행렬
   - [Sylvester 방정식](sylvester-equation.md): 행렬 방정식 AX−XB=C, 공통 고윳값이 없을 때의 유일한 해, Schur 형에서 열마다 삼각계를 푸는 Bartels–Stewart 알고리즘, 분리도 sep 과 적분 표현
     - [Stein 방정식](stein-equation.md): 이산 Lyapunov 방정식 X−AXA*=C, 급수 해와 스펙트럼 반지름 1 미만의 동치 판정, 항을 두 배씩 더하는 Smith 반복, 정상 공분산과 가제어성 Gram 행렬
