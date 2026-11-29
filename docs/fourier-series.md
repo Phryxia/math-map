@@ -200,6 +200,7 @@ $t\gt 0$ 이면 계수가 지수적으로 줄어들므로 해는 즉시 무한�
 ### 다른 분야에서의 쓰임
 
 - [등분포](equidistribution.md)
+- [격자 규칙](lattice-rules.md)
 - [Lobachevsky 함수](lobachevsky-function.md)
 - [HiPPO-FouT](hippo-fout.md)
 
