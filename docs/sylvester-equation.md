@@ -60,6 +60,8 @@ $$
 
 를 만족하고, $t\_{kk}$ 는 $B$ 의 고윳값이다. $t\_{kk}$ 가 $A$ 의 고윳값이 아니면 $T\_A-t\_{kk}I$ 가 대각성분이 $0$ 아닌 위삼각행렬이라 $y_1,y_2,\dots$ 가 차례로 하나씩 정해진다. 공통 고윳값 $\lambda$ 가 있으면 $Av=\lambda v$, $w^\ast B=\lambda w^\ast$ 인 $v,w\ne 0$ 에 대해 $\mathcal S(vw^\ast)=\lambda vw^\ast-\lambda vw^\ast=0$ 이므로 $\mathcal S$ 가 단사가 아니다.
 
+$X$ 의 열을 차례로 쌓은 벡터 $\mathrm{vec}(X)$ 로 쓰면 방정식은 $(I_n\otimes A-B^{\mathsf T}\otimes I_m)\thinspace\mathrm{vec}(X)=\mathrm{vec}(C)$ 다. 이 [Kronecker 곱](kronecker-product.md)들의 합은 고윳값이 $\lambda_i-\mu_j$ 이므로, 같은 동치가 계수행렬의 가역성으로도 증명된다. 여기서 $\lambda_i$ 와 $\mu_j$ 는 $A$ 와 $B$ 의 고윳값이다.
+
 ## Bartels–Stewart 알고리즘
 
 위 증명이 그대로 계산법이다. $A$ 와 $B$ 의 Schur 분해를 [QR 알고리즘](qr-algorithm.md)으로 구하고, 열마다 위삼각계를 뒤에서부터 풀고, $X=Q\_AYQ\_B^\ast$ 로 되돌린다. 이것을 **Bartels–Stewart 알고리즘(Bartels–Stewart algorithm)** 이라 한다[^2]. Schur 분해가 $O(m^3+n^3)$ 번, 삼각계 $n$ 개가 $O(m^2n)$ 번의 연산이다.
