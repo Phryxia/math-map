@@ -133,6 +133,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [쌍공액기울기법](biconjugate-gradient.md)
 
 #linear_algebra #optimization #algorithms #computation
