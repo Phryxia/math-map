@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T00:58:57.068Z",
-  "nextSeq": 3425,
+  "savedAt": "2026-11-29T04:54:39.156Z",
+  "nextSeq": 3430,
   "items": [
     {
       "id": "1640d40b",
@@ -4540,14 +4540,6 @@
       "seq": 3375
     },
     {
-      "id": "f68304d6",
-      "title": "불일치도 축의 남은 후속: 뒤섞은 준몬테카를로, 고차원 작은 공 부등식 (2026-11-27 셋째)",
-      "priority": 10,
-      "note": "#number_theory #analysis #probability. 옛 71ea4ced, d13670f2(id 가 faure-sequences 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-27 셋째 회차에 faure-sequences(부모 sobol-sequences)를 썼고 Niederreiter 수열은 그 문서의 절이다. 남은 후보: Owen 뒤섞기와 무작위 이동 준몬테카를로(sobol-sequences 의 뒤섞은 그물 절이 요약만 있다), 고차원 작은 공 부등식(roth-discrepancy-bound 활용 절), 일반화 Faure 수열(Tezuka, faure-sequences 활용 절이 한 줄로 적는다). 12.5 단계 검색 먼저",
-      "createdAt": "2026-11-27T16:45:09.319Z",
-      "seq": 3378
-    },
-    {
       "id": "da70f843",
       "title": "Bianchi·Hilbert 모듈러 형식의 후속 (2026-11-27 셋째)",
       "priority": 10,
@@ -4636,12 +4628,20 @@
       "seq": 3423
     },
     {
-      "id": "5abf7857",
-      "title": "계산기하 Voronoi·LP 형 문제·미술관 정리의 남은 후속 (2026-11-29)",
+      "id": "a93962e9",
+      "title": "계산기하 Voronoi·LP 형 문제·미술관 정리·직선 골격의 남은 후속 (2026-11-29 둘째 갱신)",
       "priority": 10,
-      "note": "옛 c5bd6ec3, a596deb7. 2026-11-17 회차에 centroidal-voronoi-tessellations, power-diagrams, farthest-point-voronoi-diagrams, apollonius-diagrams, medial-axis, lp-type-problems, john-ellipsoid, trapezoidal-maps, polygon-triangulation, art-gallery-theorem 을 썼고, 2026-11-29 회차에 orthogonal-art-gallery-theorem(부모 art-gallery-theorem)을 썼다. 남은 후보: 반이산 최적 수송을 따로 다룰지(부모 power-diagrams, optimal-transport), Clarkson 의 표본 추출 알고리즘(부모 lp-type-problems), 곧은 뼈대(straight skeleton, 부모 medial-axis), 구멍 있는 다각형의 미술관 문제(orthogonal-art-gallery-theorem 보강 거리; 출처 확인 먼저).",
-      "createdAt": "2026-11-29T00:58:23.364Z",
-      "seq": 3424
+      "note": "#algorithms #computation. 옛 c5bd6ec3, a596deb7, 5abf7857. 2026-11-29 둘째 회차에 straight-skeleton(부모 medial-axis), clarkson-algorithm(부모 lp-type-problems), semi-discrete-optimal-transport(부모 optimal-transport, power-diagrams)를 썼다. 남은 후보: 구멍 있는 다각형의 미술관 문제(orthogonal-art-gallery-theorem 보강 거리; 출처 확인 먼저), 직선 골격의 분할 사건을 처리하는 일반 다각형 알고리즘과 가중 직선 골격(straight-skeleton 보강 거리; 출처 확인 먼저), 위반 공간(violator space)을 따로 뗄지(clarkson-algorithm 활용 절이 한 줄로 적는다), 용량 제약 Lloyd 반복과 청색 잡음 표본(semi-discrete-optimal-transport 활용 절; centroidal-voronoi-tessellations 와 겹치는지 먼저 본다).",
+      "createdAt": "2026-11-29T04:50:20.738Z",
+      "seq": 3427
+    },
+    {
+      "id": "f366c56a",
+      "title": "불일치도 축의 남은 후속: 고차원 작은 공 부등식, 일반화 Faure 수열 (2026-11-29 갱신)",
+      "priority": 10,
+      "note": "#number_theory #analysis #probability. 옛 71ea4ced, d13670f2, f68304d6. 2026-11-29 둘째 회차에 owen-scrambling(부모 sobol-sequences)과 lattice-rules(부모 koksma-hlawka-inequality, fourier-series)를 썼다. 남은 후보: 고차원 작은 공 부등식(roth-discrepancy-bound 활용 절), 일반화 Faure 수열(Tezuka, faure-sequences 활용 절이 한 줄로 적는다), 가중 Korobov 공간과 차원에 무관한 오차 한계(lattice-rules 보강 거리; Sloan–Woźniakowski, 출처 확인 먼저).",
+      "createdAt": "2026-11-29T04:54:26.333Z",
+      "seq": 3429
     },
     {
       "id": "dfb3e493",
