@@ -109,7 +109,7 @@ Sobol 수열은 밑 $2$ 의 (t, s) 수열이다. $t$ 는 차원 $s$ 와 고른 �
 
 ## 뒤섞은 그물
 
-그물의 자릿수를 무작위로 뒤집는 Owen 뒤섞기(Owen scrambling)를 하면 점마다의 분포가 $\lbrack 0,1)^s$ 위의 균등분포이면서 그물 성질이 남는다. 그러면 평균이 적분의 불편추정량이 되고, 함수가 충분히 매끄러우면 분산이 다음 차수다[^3].
+그물의 자릿수를 무작위로 뒤집는 [Owen 뒤섞기](owen-scrambling.md)를 하면 점마다의 분포가 $\lbrack 0,1)^s$ 위의 균등분포이면서 그물 성질이 남는다. 그러면 평균이 적분의 불편추정량이 되고, 함수가 충분히 매끄러우면 분산이 다음 차수다[^3].
 
 $$
 O\left(\frac{(\log N)^{s-1}}{N^3}\right)
@@ -139,5 +139,6 @@ $$
 ## 더 알아보기
 
 - [Faure 수열](faure-sequences.md)
+- [Owen 뒤섞기](owen-scrambling.md)
 
 #number_theory #analysis #probability #algorithms

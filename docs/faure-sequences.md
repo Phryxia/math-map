@@ -114,7 +114,7 @@ Pascal 행렬의 점 $c_j\in\mathbb Z/b$ 대신 $\mathbb F_b$ 위의 서로 다�
 # 활용
 
 - 준몬테카를로 적분(quasi-Monte Carlo integration). [Koksma–Hlawka 부등식](koksma-hlawka-inequality.md)에 위 불일치도를 넣으면 적분 오차가 $c_s(\log N)^s/N$ 의 차수다. 차원이 수십인 금융 파생상품의 기댓값 계산에 Faure 수열과 그 생성 행렬에 정칙 행렬을 곱한 일반화 Faure 수열을 쓴다.
-- 뒤섞은 그물. Sobol 수열 문서의 Owen 뒤섞기는 밑 $b$ 의 (0, m, s) 그물에도 그대로 적용되어, 평균이 불편추정량이면서 그물 성질이 남는다.
+- 뒤섞은 그물. [Owen 뒤섞기](owen-scrambling.md)는 밑 $b$ 의 (0, m, s) 그물에도 그대로 적용되어, 평균이 불편추정량이면서 그물 성질이 남는다.
 - 직교 배열과 실험 설계. 밑 $b$ 의 (0, 2, s) 그물 $b^2$ 개 점의 첫 자릿수들은 강도 $2$ 인 직교 배열(orthogonal array)이다. 직관 절에서 세 좌표의 첫 자릿수는 어느 두 열을 골라도 아홉 쌍이 모두 한 번씩 나온다.
 
 [^1]: H. Faure, "Discrépance de suites associées à un système de numération (en dimension s)", Acta Arithmetica 41 (1982), 337–351.
