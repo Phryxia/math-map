@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-28T21:03:18.728Z",
-  "nextSeq": 3417,
+  "savedAt": "2026-11-29T00:58:57.068Z",
+  "nextSeq": 3425,
   "items": [
     {
       "id": "1640d40b",
@@ -4316,14 +4316,6 @@
       "seq": 3015
     },
     {
-      "id": "a596deb7",
-      "title": "계산기하 Voronoi·LP 형 문제의 남은 후속",
-      "priority": 10,
-      "note": "옛 c5bd6ec3 외. 2026-11-17 회차에 centroidal-voronoi-tessellations, power-diagrams, farthest-point-voronoi-diagrams, apollonius-diagrams, medial-axis, lp-type-problems, john-ellipsoid, trapezoidal-maps, polygon-triangulation, art-gallery-theorem 을 썼다. 남은 후보: 반이산 최적 수송을 따로 다룰지(부모 power-diagrams, optimal-transport), Clarkson 의 표본 추출 알고리즘(부모 lp-type-problems), 직교 다각형의 미술관 문제(부모 art-gallery-theorem), 곧은 뼈대(straight skeleton, 부모 medial-axis).",
-      "createdAt": "2026-11-17T13:02:20.960Z",
-      "seq": 3021
-    },
-    {
       "id": "ebcb1585",
       "title": "강연속 반군·해석 반군의 후속",
       "priority": 10,
@@ -4354,14 +4346,6 @@
       "note": "#optimization #graph_theory #combinatorics. 2026-11-10 회차에 fourier-motzkin-elimination(부모 gaussian-elimination, farkas-lemma, 최적화 개관 Farkas 아래 곁가지)과 steinitz-theorem(부모 planar-graphs, convex-polytopes, 그래프 개관 기본 구조 갈래 평면 그래프 아래 곁가지)을 썼고 둘 다 리프다. 그래프 개관 갈래 첫 줄에 볼록 다면체를 분야 밖 선수 문서로 적으면 graphs 가 그 조상이라 갈래 순서 검사가 걸려 적지 않았다(큐 0bb8e7fb 와 같은 꼴). 후보: Balinski 정리의 별도 문서, 원 채움과 Koebe-Andreev-Thurston 정리, Tutte 용수철 그림, Maxwell-Cremona 들어올림, 실현 공간과 Mnëv 보편성 정리, Omega 검사와 정수 소거. 2026-11-19 회차에 Tutte 용수철 그림을 tutte-embedding(부모 steinitz-theorem, graph-laplacian)으로 썼다. Maxwell-Cremona 와 원 채움은 aa16c9c2 로 옮겼다. 남은 후보: Balinski 는 balinski-theorem 으로 이미 있다. 실현 공간과 Mnëv 보편성 정리, Omega 검사와 정수 소거.",
       "createdAt": "2026-11-19T00:49:12.459Z",
       "seq": 3102
-    },
-    {
-      "id": "c1c9b282",
-      "title": "다전선 방법의 후속: 초절점, 열 소거 나무, 희소 Cholesky",
-      "priority": 10,
-      "note": "#linear_algebra #graph_theory #algorithms. 옛 87d3c51c, 7f40a427, 761a616f. 2026-11-19 회차에 junction-trees, elimination-trees, multifrontal-method(부모 elimination-trees, schur-complement)를 썼다. 남은 후보: 초절점과 초절점 소거 나무(supernode, 열 합치기와 BLAS3, 부모 multifrontal-method), 비대칭 LU 의 열 소거 나무(A^T A 의 소거 나무, Gilbert-Ng, 부모 elimination-trees), 희소 Cholesky 분해 문서(기호 분해와 수치 분해, 부모 elimination-trees). ls docs 로 먼저 확인.",
-      "createdAt": "2026-11-19T04:46:43.966Z",
-      "seq": 3113
     },
     {
       "id": "6705a20a",
@@ -4474,14 +4458,6 @@
       "note": "#graph_theory #probability #complexity. 옛 90aafb92, 4506a467, 4e9978a3, 48aa1ecc, cdd78208, 81a36947. 2026-11-23 회차에 counting-csp-dichotomy(부모 constraint-satisfaction-problems, counting-complexity)를 썼다. 남은 후보: 스펙트럼 독립성(부모 glauber-dynamics, mixing-time, weitz-algorithm), CSP 의 국소 일관성과 유계 폭(Barto–Kozik; 부모 constraint-satisfaction-problems), Holant 문제와 정합 게이트(부모 counting-csp-dichotomy, kasteleyn-theorem). counting-csp-dichotomy 보강 거리: Dyer–Richerby 의 강한 균형 조건을 예 하나로 보이기(원 논문 확인 먼저). ls docs 로 먼저 확인. 같은 회차에 raghavendra-theorem(부모 unique-games, constraint-satisfaction-problems, max-cut)도 썼다.",
       "createdAt": "2026-11-23T05:00:01.414Z",
       "seq": 3265
-    },
-    {
-      "id": "1e96f6b2",
-      "title": "귀 분해·Nash-Williams 방향 정리·Lovász 떼어내기의 남은 후속 (2026-11-23 갱신)",
-      "priority": 10,
-      "note": "#graph_theory #combinatorics #optimization. 옛 08f1c85b, e3a652ef(id 가 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-23 회차에 lovasz-splitting-off-theorem(부모 menger-theorem, 자식 nash-williams-orientation-theorem)을 썼다. Mader 떼어내기 정리는 그 문서의 '국소 판본' 절로 있다. 남은 후보: Mader 의 극소 간선 k 연결 그래프 정리(nash-williams-orientation-theorem 증명 절이 이름만 쓴다), 부분모듈 흐름과 Edmonds–Giles 정리(total-dual-integrality 확인), 간선 연결도 증강을 따로 문서로(lovasz-splitting-off-theorem 활용 절; Watanabe–Nakamura, Frank 1992), 잘 균형 잡힌 방향의 홀수 정점 짝짓기 증명.",
-      "createdAt": "2026-11-23T12:41:34.177Z",
-      "seq": 3271
     },
     {
       "id": "c1090b19",
@@ -4636,12 +4612,36 @@
       "seq": 3413
     },
     {
-      "id": "7a0f7684",
-      "title": "chorin-projection-method·staggered-grid·yee-scheme·PML 의 후속 (2026-11-28)",
+      "id": "837b019d",
+      "title": "chorin-projection-method·staggered-grid·yee-scheme·PML·인공 압축성의 후속 (2026-11-29 갱신)",
       "priority": 10,
-      "note": "#functional_analysis #analysis. 옛 8605228a, 51abc6f2. 2026-11-28 회차에 staggered-grid(부모 chorin-projection-method), yee-scheme(부모 maxwell-equations, staggered-grid), perfectly-matched-layer(부모 yee-scheme, wave-equation)를 썼다. 남은 후보: 회전 압력 보정법(Timmermans–Minev–van de Vosse), 인공 압축성 방법(Chorin 1967), 유한요소의 inf-sup 조건(mixed-finite-element-method 와 stokes-equations 에 이미 있는지 먼저 확인), 소멸파를 줄이는 복소 주파수 이동 PML(CFS-PML; perfectly-matched-layer 보강 거리), 수치 분산을 줄이는 고차 엇갈린 차분(yee-scheme 보강 거리). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-11-28T21:02:38.525Z",
-      "seq": 3416
+      "note": "#functional_analysis #analysis. 옛 8605228a, 51abc6f2, 7a0f7684, 843c4521. 2026-11-29 회차에 artificial-compressibility-method(부모 navier-stokes-equations, wave-equation)를 쓰고, chorin-projection-method 에 회전 증분 압력 보정법, perfectly-matched-layer 에 복소 진동수 이동 PML, yee-scheme 에 4 차 공간 차분 절을 더했다. 남은 후보: 유한요소의 inf-sup 조건(mixed-finite-element-method 와 stokes-equations 에 이미 있으므로 별도 문서로 만들지 말 것), 이중 시간 진행(artificial-compressibility-method 활용 절이 이름만 쓴다), 영역 분해의 압력 Schur 보수. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-11-29T00:40:49.879Z",
+      "seq": 3418
+    },
+    {
+      "id": "1a58b432",
+      "title": "귀 분해·Nash-Williams 방향·Lovász 떼어내기·극소 k 연결·증강·부분모듈 흐름의 남은 후속 (2026-11-29 셋째)",
+      "priority": 10,
+      "note": "#graph_theory #combinatorics #optimization. 옛 08f1c85b, e3a652ef, 1e96f6b2, 21bb8968. 2026-11-29 회차에 minimally-k-connected-graphs, edge-connectivity-augmentation, submodular-flows(부모 total-dual-integrality, submodular-functions; 자식 lucchesi-younger-theorem)를 썼다. 보강 거리: 극소 k 연결 그래프의 차수 k 정점 개수 하한과 간선 수 상한(Mader 1972, 1979; 출처 확인 먼저), 정점 연결도 증강(Jackson–Jordán; 출처 확인 먼저), 국소 연결도 요구의 증강(Frank 1992), 부분모듈 흐름의 실행 가능성 정리(Frank 1984; 출처 확인 먼저)와 Cunningham–Frank 최소 비용 알고리즘, polymatroids 문서의 교집합 정리를 부분모듈 흐름으로 유도하는 절. 남은 후보: 잘 균형 잡힌 방향의 홀수 정점 짝짓기 증명.",
+      "createdAt": "2026-11-29T00:49:21.471Z",
+      "seq": 3421
+    },
+    {
+      "id": "1ec1b183",
+      "title": "다전선 방법·희소 Cholesky 분해·열 소거 나무의 남은 후속 (2026-11-29 갱신)",
+      "priority": 10,
+      "note": "#graph_theory #linear_algebra #algorithms. 옛 87d3c51c, 7f40a427, 761a616f, c1c9b282, 621bfe99. 2026-11-29 회차에 sparse-cholesky-factorization(부모 elimination-trees; 초절점과 위로 보기 방식은 그 문서의 절)과 column-elimination-trees(부모 sparse-cholesky-factorization)를 썼다. 보강 거리: 완화 초절점(sparse-cholesky-factorization), 강한 Hall 성질에서 George–Ng 한계가 정확하다는 Gilbert–Ng 정리(column-elimination-trees; 출처 확인 먼저), 희소 QR 의 Householder 표현 구조(George–Heath). ls docs 로 먼저 확인.",
+      "createdAt": "2026-11-29T00:55:06.808Z",
+      "seq": 3423
+    },
+    {
+      "id": "5abf7857",
+      "title": "계산기하 Voronoi·LP 형 문제·미술관 정리의 남은 후속 (2026-11-29)",
+      "priority": 10,
+      "note": "옛 c5bd6ec3, a596deb7. 2026-11-17 회차에 centroidal-voronoi-tessellations, power-diagrams, farthest-point-voronoi-diagrams, apollonius-diagrams, medial-axis, lp-type-problems, john-ellipsoid, trapezoidal-maps, polygon-triangulation, art-gallery-theorem 을 썼고, 2026-11-29 회차에 orthogonal-art-gallery-theorem(부모 art-gallery-theorem)을 썼다. 남은 후보: 반이산 최적 수송을 따로 다룰지(부모 power-diagrams, optimal-transport), Clarkson 의 표본 추출 알고리즘(부모 lp-type-problems), 곧은 뼈대(straight skeleton, 부모 medial-axis), 구멍 있는 다각형의 미술관 문제(orthogonal-art-gallery-theorem 보강 거리; 출처 확인 먼저).",
+      "createdAt": "2026-11-29T00:58:23.364Z",
+      "seq": 3424
     },
     {
       "id": "dfb3e493",
