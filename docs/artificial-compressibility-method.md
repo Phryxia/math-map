@@ -47,6 +47,19 @@ $$
 
 인공 압축성 방정식을 시간에 대해 진행해 정상 상태 $\partial_tu=0$, $\partial_tp=0$ 에 이를 때까지 푸는 방법을 인공 압축성 방법이라 한다. 직관 절의 관에서는 $t\to\infty$ 의 극한 $u=0$, $p=0$ 이 정상 상태다.
 
+## 이중 시간 진행
+
+시간에 따른 흐름에서는 물리 시간 $t$ 와 따로 가상 시간 $\tau$ 를 둔다. 물리 시간의 한 걸음 $t\_n\to t\_{n+1}$ 마다 $u^{n+1}$, $p^{n+1}$ 을 미지수로 놓고, 2 차 후진 차분을 쓰면 다음 식을 $\tau$ 에 대해 정상 상태까지 진행한다.
+
+$$
+\begin{aligned}
+\partial_\tau u+\frac{3u-4u^n+u^{n-1}}{2\delta t}+(u\cdot\nabla)u-\nu\Delta u+\nabla p&=f,\cr
+\partial_\tau p+c^2\thinspace\mathrm{div}\thinspace u&=0
+\end{aligned}
+$$
+
+이 방법을 **이중 시간 진행(dual time stepping)** 이라 한다. $\tau$ 에 대한 정상 상태에서는 $\mathrm{div}\thinspace u=0$ 이고 첫 식이 Navier–Stokes 방정식의 2 차 후진 차분 한 걸음이 되므로, 그 걸음의 답에는 $c$ 가 들어가지 않는다.
+
 # 성질
 
 ## 정상 상태의 일치
@@ -96,7 +109,7 @@ Navier–Stokes 방정식에서는 $\mathrm{div}\thinspace u=0$ 이라 이 항�
 # 활용
 
 - 정상 비압축 흐름의 계산. 인공 압축성 방정식은 압축성 유체의 방정식과 꼴이 같은 쌍곡형 방정식이므로, 압축성 흐름에 쓰던 명시적 시간 진행과 바람 위쪽 차분을 그대로 쓰고 Poisson 방정식은 풀지 않는다. Chorin 의 원 논문은 이 방법으로 정상 대류 흐름을 계산했다.[^1]
-- 이중 시간 진행(dual time stepping). 시간에 따른 흐름에서는 물리 시간의 한 걸음마다 가상 시간을 따로 두고, 그 가상 시간에 대해 인공 압축성 방정식을 정상 상태까지 진행해 그 걸음의 $\mathrm{div}\thinspace u=0$ 을 맞춘다.
+- 시간에 따른 비압축 흐름. 정의 절의 이중 시간 진행으로 물리 시간의 걸음마다 $\mathrm{div}\thinspace u=0$ 을 맞추고, 가상 시간의 진행에는 정상 흐름과 같은 명시적 방법을 쓴다.
 - 약압축성 입자법. 입자로 유체를 나타내는 방법에서는 실제 음속보다 훨씬 작은 인공 음속으로 압력을 밀도의 함수로 두어 Poisson 방정식을 피한다. 밀도의 상대 변화가 대략 흐름 속력과 $c$ 의 비의 제곱이므로, $c$ 를 최대 속력의 열 배쯤으로 잡아 밀도 변화를 1% 안팎으로 둔다.
 
 [^1]: Alexandre J. Chorin, "A numerical method for solving incompressible viscous flow problems", *Journal of Computational Physics* **2** (1967), 12–26.
