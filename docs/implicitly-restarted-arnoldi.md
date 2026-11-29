@@ -112,7 +112,7 @@ $A$ 를 곱하지 않고 작은 행렬의 고유벡터 마지막 성분만으로
 
 ## 잠금과 수축
 
-잔차가 허용 오차보다 작아진 Ritz 쌍은 **잠금(locking)** 해 이후 QR 걸음에서 건드리지 않고, 남은 이동과 직교화는 나머지 열에만 쓴다. 원하지 않는 방향으로 이미 수렴한 Ritz 벡터는 기저에서 지우는데 이것을 **제거(purging)** 라 한다[^2]. [Schur 분해](schur-decomposition.md) 꼴 $AV_m=V_mS_m+f_mb^{\mathsf T}$ 를 써서 재시작을 Ritz 값의 재배열과 자르기로 바꾼 것이 Krylov–Schur 방법(Krylov–Schur method)이고, 정확한 이동의 암묵적 재시작과 같은 부분공간을 준다[^3].
+잔차가 허용 오차보다 작아진 Ritz 쌍은 **잠금(locking)** 해 이후 QR 걸음에서 건드리지 않고, 남은 이동과 직교화는 나머지 열에만 쓴다. 원하지 않는 방향으로 이미 수렴한 Ritz 벡터는 기저에서 지우는데 이것을 **제거(purging)** 라 한다[^2]. [Schur 분해](schur-decomposition.md) 꼴 $AV_m=V_mS_m+f_mb^{\mathsf T}$ 를 써서 재시작을 Ritz 값의 재배열과 자르기로 바꾼 것이 [Krylov–Schur 방법](krylov-schur.md)이고, 정확한 이동의 암묵적 재시작과 같은 부분공간을 준다[^3].
 
 # 활용
 
@@ -134,6 +134,6 @@ $A$ 를 곱하지 않고 작은 행렬의 고유벡터 마지막 성분만으로
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Krylov–Schur 방법](krylov-schur.md)
 
 #linear_algebra #algorithms #computation
