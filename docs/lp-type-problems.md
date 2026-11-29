@@ -72,7 +72,7 @@ $\delta$ 가 고정되면 이 알고리즘은 기대 $O(n)$ 번의 위반 검사
 
 증명의 요지. $h$ 는 $G\setminus C$ 에서 고르게 뽑히고, $h$ 가 $G\setminus\lbrace h\rbrace$ 의 기저를 어기려면 $h$ 가 $G$ 의 한 기저에 들어 있어야 한다. 기저의 원소는 $\delta$ 개 이하이므로 그 확률은 $\delta/\lvert G\setminus C\rvert$ 이하다. 기저에 고정된 원소가 늘 때마다 남은 차원이 줄어드는 점화식을 풀면 $\delta$ 에만 의존하는 상수 곱의 $n$ 이 나온다.
 
-R. Seidel 은 같은 무작위 점진 방법으로 변수가 $d$ 개인 선형계획법을 기대 $O(d!\thinspace n)$ 시간에 풀었다.[^2] J. Matoušek, M. Sharir, E. Welzl 은 이 알고리즘의 기대 기저 계산 횟수가 $\delta$ 에 대해 지수보다 작음을 보였고, K. L. Clarkson 의 표본 추출 방법과 합쳐 선형계획법을 기대 $O(d^2n)+e^{O(\sqrt{d\log d})}$ 시간에 푼다.[^3][^4]
+R. Seidel 은 같은 무작위 점진 방법으로 변수가 $d$ 개인 선형계획법을 기대 $O(d!\thinspace n)$ 시간에 풀었다.[^2] J. Matoušek, M. Sharir, E. Welzl 은 이 알고리즘의 기대 기저 계산 횟수가 $\delta$ 에 대해 지수보다 작음을 보였고, K. L. Clarkson 의 표본 추출 방법인 [Clarkson 알고리즘](clarkson-algorithm.md)과 합쳐 선형계획법을 기대 $O(d^2n)+e^{O(\sqrt{d\log d})}$ 시간에 푼다.[^3][^4]
 
 # 활용
 
@@ -94,6 +94,6 @@ R. Seidel 은 같은 무작위 점진 방법으로 변수가 $d$ 개인 선형�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Clarkson 알고리즘](clarkson-algorithm.md)
 
 #algorithms #optimization #computation
