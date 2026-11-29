@@ -135,5 +135,6 @@ $0$ 아닌 성분을 둘 자리의 집합을 정하고 [Gauss 소거](gaussian-e
 - [다중격자](multigrid.md)
 - [유연 GMRES](flexible-gmres.md)
 - [Jacobi–Davidson 방법](jacobi-davidson.md)
+- [다항식 전처리](polynomial-preconditioning.md)
 
 #linear_algebra #algorithms #computation
