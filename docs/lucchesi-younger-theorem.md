@@ -40,7 +40,7 @@ $$
 x\ge 0,\qquad \sum_{e\in C}x_e\ge 1\quad(C\text{ 는 유향 절단})
 $$
 
-이 [전체 쌍대 정수성](total-dual-integrality.md)을 갖는다는 것과 같다. Edmonds 와 Giles 는 이 계를 부분모듈 흐름(submodular flow)의 특수한 경우로 놓고 TDI(totally dual integral) 성질을 증명했다[^2].
+이 [전체 쌍대 정수성](total-dual-integrality.md)을 갖는다는 것과 같다. Edmonds 와 Giles 는 이 계를 [부분모듈 흐름](submodular-flows.md)의 특수한 경우로 놓고 TDI(totally dual integral) 성질을 증명했다[^2].
 
 증명의 요지. 유향 절단의 모임은 교차하는 두 절단 $\delta^{+}(S)$, $\delta^{+}(T)$ 에 대해 $\delta^{+}(S\cap T)$ 와 $\delta^{+}(S\cup T)$ 도 유향 절단이 되는 교차 모임이다. 쌍대 최적해를 교차하지 않는 절단들 위로 옮기는 정리 과정을 거치면 남은 절단의 제약 행렬이 [완전 단일모듈 행렬](totally-unimodular-matrices.md)이 된다. ∎
 
@@ -65,6 +65,7 @@ Woodall 추측(Woodall's conjecture)은 유향 절단의 최소 크기가 서로
 ## 선수지식
 
 - [전체 쌍대 정수성](total-dual-integrality.md)
+- [부분모듈 흐름](submodular-flows.md)
 
 ## 더 알아보기
 

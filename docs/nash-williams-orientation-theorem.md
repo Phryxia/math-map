@@ -52,7 +52,7 @@ Nash-Williams 는 더 강한 진술을 증명했다. 모든 그래프에 방향�
 
 - 일방통행 설계. 개요의 물음처럼 도로망의 경계 간선 수만 보고, 도로 $k-1$ 개가 막혀도 모든 지점이 서로 닿는 일방통행 배치가 있는지 판정한다.
 - [Matroid 합 정리](matroid-union.md). 간선 $2k$ 연결 그래프에는 간선을 공유하지 않는 신장트리가 $k$ 개 있다. 정점을 $p$ 덩어리로 나누면 덩어리마다 경계 간선이 $2k$ 이상이라 덩어리 사이의 간선이 $kp$ 이상이므로, Nash-Williams–Tutte 정리의 조건 $k(p-1)$ 이 만족된다.
-- 부분모듈 흐름(submodular flow). 방향의 존재를 $d^+(S)$ 에 대한 부등식계로 보면, 하한이 있는 방향 문제를 부분모듈 흐름의 실행 가능성 문제로 풀 수 있다[^4].
+- [부분모듈 흐름](submodular-flows.md). 방향의 존재를 $d^+(S)$ 에 대한 부등식계로 보면, 하한이 있는 방향 문제를 부분모듈 흐름의 실행 가능성 문제로 풀 수 있다[^4].
 
 [^1]: C. St. J. A. Nash-Williams, "On orientations, connectivity and odd-vertex-pairings in finite graphs", *Canadian Journal of Mathematics* 12 (1960), 555–567.
 [^2]: W. Mader, "Minimale n-fach kantenzusammenhängende Graphen", *Mathematische Annalen* 191 (1971), 21–28.
