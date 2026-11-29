@@ -103,5 +103,6 @@ $$
 
 - [LR 알고리즘](lr-algorithm.md)
 - [Toda 흐름](toda-flow.md)
+- [암묵적 재시작 Arnoldi 방법](implicitly-restarted-arnoldi.md)
 
 #linear_algebra #algorithms #computation
