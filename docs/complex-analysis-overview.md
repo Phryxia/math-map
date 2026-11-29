@@ -168,6 +168,7 @@ graph TD
     - [Albanese 다양체](albanese-variety.md): 정칙 1 형식의 적분이 주는 복소 원환면과 사상, 쌍타원 곡면의 첫째 올 구조, 원환면으로 가는 사상의 보편 성질, Pic⁰ 와의 쌍대, 곡선·선직곡면·K3 곡면의 예
     - [Hopf 곡면](hopf-surfaces.md): 원점을 뺀 ℂ² 를 z ↦ 2z 로 나눈 콤팩트 복소곡면, S¹ × S³ 과의 미분동형과 b₁ = 1, Kähler 도 사영 다양체도 아닌 예, 깨진 Hodge 대칭, 타원 올 구조
   - [곡선의 모듈라이 공간](moduli-of-curves.md): 종수 $g$ 곡선의 동형류가 이루는 차원 $3g-3$ 의 공간, 안정곡선을 더한 Deligne–Mumford 콤팩트화와 Torelli 사상
+    - [Witten 추측](witten-conjecture.md): 표시점의 여접선류 교차수를 모은 생성함수가 KdV 위계를 만족한다는 Kontsevich 의 정리, 1 과 1/24 에서 시작하는 문자열·팽창 방정식, 종수 0 의 다항계수 공식, Virasoro 제약, 행렬 Airy 적분
 - [Riemann–Hilbert 대응](riemann-hilbert-correspondence.md): 특이점을 뺀 평면 위의 정칙 특이 선형 미분방정식과 기본군 표현의 일대일 대응, Hilbert 21번 문제와 초기하 방정식의 강성
   - [Schlesinger 방정식](schlesinger-equations.md): 특이점을 움직여도 모노드로미가 바뀌지 않게 하는 Fuchs 형 계 계수의 편미분방정식, tau 함수와 Painlevé VI
 

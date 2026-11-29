@@ -151,7 +151,7 @@ $\mathcal T_g$ 위의 작용으로 사상류군의 원소는 유한 위수, 어�
 
 ## 모듈라이 공간의 교차수
 
-$\overline{\mathcal M}\_g$ 위의 교차수를 세는 문제가 Witten 추측(Witten conjecture)이고, Kontsevich 가 [행렬](matrices.md) 적분으로 이를 증명했다. Mirzakhani 는 경계 길이를 변수로 한 Weil–Petersson 부피의 재귀식을 세워 같은 결과를 다시 증명했고, 쌍곡 곡면 위 단순 닫힌 측지선 개수의 점근식도 얻었다.[^1]
+$\overline{\mathcal M}\_g$ 위의 교차수를 세는 문제가 [Witten 추측](witten-conjecture.md)이고, Kontsevich 가 [행렬](matrices.md) 적분으로 이를 증명했다. Mirzakhani 는 경계 길이를 변수로 한 Weil–Petersson 부피의 재귀식을 세워 같은 결과를 다시 증명했고, 쌍곡 곡면 위 단순 닫힌 측지선 개수의 점근식도 얻었다.[^1]
 
 ## 복소해석에서의 기술
 
