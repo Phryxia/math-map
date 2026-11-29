@@ -159,6 +159,7 @@ graph TD
   - [Lanczos 반복](lanczos-iteration.md): 세 항 점화식으로 Krylov 기저와 삼중대각행렬을 만드는 반복, Ritz 값의 단조 수렴과 Chebyshev 상한, 직교성 손실, [Gauss 구적](gaussian-quadrature.md)
     - [암묵적 재시작 Arnoldi 방법](implicitly-restarted-arnoldi.md): 작은 Hessenberg 행렬의 이동 QR 걸음으로 원하지 않는 Ritz 값 쪽 성분을 지우고 다시 시작하는 고윳값 반복, 다항식 거르기, 정확한 이동, 잔차 판정, 잠금과 제거
       - [Krylov–Schur 방법](krylov-schur.md): Schur 분해의 재배열과 자르기로 재시작하는 고윳값 반복, Krylov 분해, 두꺼운 재시작 Lanczos, 암묵적 재시작과의 동치, 잔차와 잠금
+    - [조화 Ritz 값](harmonic-ritz-values.md): (A−σI)⁻¹ 의 Ritz 값의 역수로 정한 내부 고윳값 근사, 잔차 상한, 목표값 근처부터의 수렴, GMRES 잔차 다항식의 근
   - [행렬 함수의 Krylov 근사](krylov-approximation-of-matrix-functions.md): Krylov 기저 위에서 A 를 작은 Hessenberg 행렬로 줄여 f(A)b 를 계산하는 방법, Ritz 값에서의 보간 다항식, 대칭 행렬 지수의 오차 상한, 사후 오차 추정
   - [GMRES](gmres.md): Arnoldi 기저 위에서 잔차의 길이를 최소화하는 비대칭 계의 반복, Givens 회전으로 갱신하는 Hessenberg 최소제곱 문제, 고윳값과 κ(V) 의 상한, 재시작의 정체
     - [MINRES](minres.md): Lanczos 기저 위에서 잔차를 최소화하는 대칭 부정부호 계의 반복, 두 구간 스펙트럼의 수렴률, 양정부호 전처리, SYMMLQ 와 MINRES-QLP

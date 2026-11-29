@@ -81,7 +81,7 @@ function jacobiDavidson(matVec, v0, solveCorrection, tol, maxDim) {
 
 ## 여러 고윳값과 재시작
 
-수렴한 고유벡터들을 $Q$ 에 모으고 보정 방정식의 $I-uu^{\mathsf T}$ 를 $I-\tilde Q\tilde Q^{\mathsf T}$, $\tilde Q=(Q,u)$ 로 바꾸면 다음 고윳값으로 넘어간다. 탐색 공간이 정한 크기에 닿으면 원하는 Ritz 벡터 몇 개만 남기고 다시 시작한다. 내부 고윳값은 Ritz 값 대신 $(A-\sigma I)^{-1}$ 의 Ritz 값에 해당하는 조화 Ritz 값(harmonic Ritz value)으로 고른다. 대칭이 아닌 행렬과 일반화 고윳값 문제 $Ax=\lambda Bx$ 에는 부분 [Schur 분해](schur-decomposition.md)를 쓰는 JDQR(Jacobi–Davidson QR)과 JDQZ(Jacobi–Davidson QZ)가 있다[^4].
+수렴한 고유벡터들을 $Q$ 에 모으고 보정 방정식의 $I-uu^{\mathsf T}$ 를 $I-\tilde Q\tilde Q^{\mathsf T}$, $\tilde Q=(Q,u)$ 로 바꾸면 다음 고윳값으로 넘어간다. 탐색 공간이 정한 크기에 닿으면 원하는 Ritz 벡터 몇 개만 남기고 다시 시작한다. 내부 고윳값은 Ritz 값 대신 $(A-\sigma I)^{-1}$ 의 Ritz 값에 해당하는 [조화 Ritz 값](harmonic-ritz-values.md)으로 고른다. 대칭이 아닌 행렬과 일반화 고윳값 문제 $Ax=\lambda Bx$ 에는 부분 [Schur 분해](schur-decomposition.md)를 쓰는 JDQR(Jacobi–Davidson QR)과 JDQZ(Jacobi–Davidson QZ)가 있다[^4].
 
 # 활용
 
