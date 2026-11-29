@@ -167,9 +167,10 @@ graph TD
 
 ## 최적 수송
 
-먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [약수렴](weak-convergence.md)(확률 개관), [KL divergence](kl-divergence.md)(정보이론 개관), [Itô 적분](ito-integral.md)(확률 개관). 시작 문서: [최적 수송](optimal-transport.md).
+먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [약수렴](weak-convergence.md)(확률 개관), [KL divergence](kl-divergence.md)(정보이론 개관), [Itô 적분](ito-integral.md)(확률 개관), [멱 도형](power-diagrams.md)(계산 개관). 시작 문서: [최적 수송](optimal-transport.md).
 
 - [최적 수송](optimal-transport.md): 분포를 옮기는 최소 비용과 Kantorovich 쌍대성
+  - [반이산 최적 수송](semi-discrete-optimal-transport.md): 밀도를 점들로 옮기는 최적 사상이 몫을 맞춘 멱 도형이라는 것, 오목 쌍대 함수, 볼록 조각별 일차 Brenier 퍼텐셜, Laplace 행렬인 질량의 미분과 감쇠 Newton 법
 - [Sinkhorn 알고리즘](sinkhorn.md): 엔트로피 항을 더해 행렬 스케일링으로 푼다
   - [불균형 최적 수송](unbalanced-optimal-transport.md): 질량이 보존되지 않는 경우로의 확장
 - [Wasserstein 기울기 흐름](wasserstein-gradient-flow.md): 확률분포 공간 위의 기울기 흐름과 [Fokker–Planck 방정식](fokker-planck.md)
