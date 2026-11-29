@@ -102,6 +102,7 @@ $n$ 개의 노드와 $n$ 개의 가중치로 $2n$ 개의 자유도가 있고 차
 - [Gauss 구적](gaussian-quadrature.md)
 - [Krawtchouk 다항식](krawtchouk-polynomials.md)
 - [Hahn 다항식](hahn-polynomials.md)
+- [Leonard 쌍](leonard-pairs.md)
 
 ### 적률과 점근
 
