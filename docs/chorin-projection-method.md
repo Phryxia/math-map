@@ -80,6 +80,18 @@ $$
 
 첫 단계에 앞 시각의 압력 기울기 $\nabla p^n$ 을 넣고, 둘째 단계에서 압력의 변화량 $p^{n+1}-p^n$ 만 같은 Poisson 방정식으로 구하는 방법을 **증분 압력 보정법(incremental pressure-correction scheme)** 이라 한다. 둘째 단계가 바꾸는 양이 $\delta t$ 의 크기로 줄어들므로 인공 경계 조건이 만드는 오차도 줄어든다.[^3]
 
+## 회전 판
+
+증분 판의 둘째 단계에서 얻은 변화량을 $\phi^{n+1}$ 이라 하고, 압력을 다음 식으로 갱신하는 방법을 **회전 증분 압력 보정법(rotational incremental pressure-correction scheme)** 이라 한다.[^4]
+
+$$
+p^{n+1}=p^n+\phi^{n+1}-\nu\thinspace\mathrm{div}\thinspace u^\ast
+$$
+
+두 단계와 이 갱신을 더하면 점성 항이 $-\nu\Delta u^\ast+\nu\nabla\mathrm{div}\thinspace u^\ast=\nu\thinspace\nabla\times\nabla\times u^\ast$ 로 바뀐다. $u^{n+1}$ 과 $u^\ast$ 는 기울기만큼 다르므로 회전이 같고, 이 항은 $\nu\thinspace\nabla\times\nabla\times u^{n+1}$ 이다. $\mathrm{div}\thinspace u^{n+1}=0$ 이면 이것이 $-\nu\Delta u^{n+1}$ 과 같아, 경계에서 법선 성분을 보면 압력이 참 압력과 같은 경계 조건 $\partial p^{n+1}/\partial\mathbf n=(f-\nu\thinspace\nabla\times\nabla\times u^{n+1})\cdot\mathbf n$ 을 만족한다.
+
+정리. 해가 충분히 매끄럽고 시간에 2차 후진 차분을 쓰면, 압력의 $L^2$ 오차와 속도의 $H^1$ 오차가 표준 증분 판의 $O(\delta t)$ 에서 회전 판의 $O(\delta t^{3/2})$ 로 줄어든다.[^3]
+
 # 활용
 
 - 주기 영역의 스펙트럼 방법. 주기 상자에서 [Fourier 변환](fourier-transform.md)을 하면 Leray 정사영은 진동수 $\xi\ne 0$ 마다 $\hat u(\xi)$ 에서 $\xi$ 방향 성분을 빼는 것이므로, 둘째 단계에 방정식 풀이가 필요 없다.
@@ -88,6 +100,7 @@ $$
 [^1]: Alexandre J. Chorin, "Numerical solution of the Navier–Stokes equations", *Mathematics of Computation* **22** (1968), 745–762.
 [^2]: Roger Temam, "Sur l'approximation de la solution des équations de Navier–Stokes par la méthode des pas fractionnaires (II)", *Archive for Rational Mechanics and Analysis* **33** (1969), 377–385.
 [^3]: Jean-Luc Guermond, Peter Minev, Jie Shen, "An overview of projection methods for incompressible flows", *Computer Methods in Applied Mechanics and Engineering* **195** (2006), 6011–6045.
+[^4]: L. J. P. Timmermans, P. D. Minev, F. N. van de Vosse, "An approximate projection scheme for incompressible flow using spectral elements", *International Journal for Numerical Methods in Fluids* **22** (1996), 673–688.
 
 # 연관 문서
 
