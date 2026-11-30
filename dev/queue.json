@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-29T21:05:25.403Z",
-  "nextSeq": 3454,
+  "savedAt": "2026-11-30T00:54:31.234Z",
+  "nextSeq": 3458,
   "items": [
     {
       "id": "89e82bdb",
@@ -4604,20 +4604,20 @@
       "seq": 3444
     },
     {
-      "id": "1ff2a993",
-      "title": "chebyshev-iteration 의 남은 후속 (2026-11-29)",
+      "id": "0c855734",
+      "title": "chebyshev-iteration 의 남은 후속 (2026-11-30)",
       "priority": 10,
-      "note": "#linear_algebra #algorithms #computation #analysis. 옛 a745479c. 2026-11-29 회차에 polynomial-preconditioning(부모 preconditioning, chebyshev-iteration)을 썼고 리프다. 남은 후보: 비대칭 행렬의 타원 Chebyshev 반복(Manteuffel 1977), 파이프라인 공액기울기법과 통신 회피 Krylov 방법(polynomial-preconditioning 의 병렬 비용 절과 겹치는지 먼저 본다).",
-      "createdAt": "2026-11-29T21:01:07.422Z",
-      "seq": 3452
+      "note": "#linear_algebra #algorithms #computation. 옛 1ff2a993(id 가 nonsymmetric-chebyshev-iteration 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-30 회차에 nonsymmetric-chebyshev-iteration(부모 chebyshev-iteration)을 썼고 리프다. 남은 후보: 파이프라인 공액기울기법과 통신 회피 Krylov 방법(polynomial-preconditioning 의 병렬 비용 절과 겹치는지 먼저 본다), GMRES 와 Chebyshev 반복을 잇는 혼합 방법(nonsymmetric-chebyshev-iteration 활용 절이 이름 없이 쓴다).",
+      "createdAt": "2026-11-30T00:46:33.982Z",
+      "seq": 3456
     },
     {
-      "id": "0e1ca9df",
-      "title": "Krylov 비대칭 풀이와 고윳값 반복 축의 후속 (2026-11-29 셋째 갱신)",
+      "id": "97f44bed",
+      "title": "Krylov 비대칭 풀이와 고윳값 반복 축의 후속 (2026-11-30 갱신)",
       "priority": 10,
-      "note": "#linear_algebra #algorithms #computation. 옛 868ac58a, 68a5cc35, f6c126d5(id 가 harmonic-ritz-values 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-29 회차에 biconjugate-gradient, quasi-minimal-residual, flexible-gmres, implicitly-restarted-arnoldi, krylov-schur, jacobi-davidson, lobpcg, harmonic-ritz-values, polynomial-preconditioning, chebyshev-filtered-subspace-iteration, lidskii-vishik-lyusternik 을 썼다. 리프는 quasi-minimal-residual, flexible-gmres, krylov-schur, jacobi-davidson, lobpcg, harmonic-ritz-values, polynomial-preconditioning, chebyshev-filtered-subspace-iteration, lidskii-vishik-lyusternik. 남은 후보: BiCGSTAB 와 IDR(s)를 biconjugate-gradient 의 절에서 별도 문서로, 미리보기 Lanczos(biconjugate-gradient 와 quasi-minimal-residual 의 붕괴 절이 이름만 쓴다), GMRES-DR(harmonic-ritz-values 의 활용 절이 이름만 쓴다). 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
-      "createdAt": "2026-11-29T21:05:14.006Z",
-      "seq": 3453
+      "note": "#linear_algebra #algorithms #computation. 옛 0e1ca9df, ad374f37. 2026-11-30 회차에 bicgstab(부모 biconjugate-gradient)과 newton-krylov-methods(부모 newton-method, gmres)를 썼고 둘 다 리프다. IDR(s) 와 BiCGSTAB(l) 은 bicgstab 의 절로 두었다. 남은 후보: 미리보기 Lanczos(biconjugate-gradient 와 quasi-minimal-residual 의 붕괴 절이 이름만 쓴다), GMRES-DR(harmonic-ritz-values 의 활용 절이 이름만 쓴다). GMRES-DR 은 2026-11-30 에 diag(0.1,1,2,3) 과 diag(0.02,1,1.5,2,2.5) 에서 GMRES(2) 와 비교했으나 처음 몇 주기는 GMRES(2) 보다 느리고 넷째 주기 뒤에야 앞서서 직관 절의 예로 쓰기 어려웠다. 작은 고윳값이 정체를 만드는 예(재시작 길이보다 고윳값 묶음이 많은 행렬)를 먼저 찾는다. 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
+      "createdAt": "2026-11-30T00:54:30.526Z",
+      "seq": 3457
     },
     {
       "id": "dfb3e493",
