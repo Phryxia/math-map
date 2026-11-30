@@ -144,6 +144,7 @@ $U\to T$, $U\to Y$, $T\to Y$ 만 있고 $U$ 를 측정하지 않은 그래프에
 
 ## 더 알아보기
 
+- [c 성분](c-components.md)
 - [전이 가능성](transportability.md)
 
 #statistics #probability #machine_learning
