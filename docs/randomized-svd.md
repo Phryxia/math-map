@@ -135,5 +135,6 @@ $\Omega$ 가 Gauss 행렬일 필요는 없다. $A$ 의 상위 $k$ 개 오른쪽 
 
 - [무작위 블록 Krylov 방법](randomized-block-krylov.md)
 - [무작위 Nyström 근사](randomized-nystrom-approximation.md)
+- [단일 통과 저계수 근사](single-pass-low-rank-approximation.md)
 
 #linear_algebra #algorithms #probability #statistics
