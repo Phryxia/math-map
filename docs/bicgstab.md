@@ -132,7 +132,7 @@ $$
 # 활용
 
 - 전처리한 비대칭 희소 계. 이류-확산 방정식(advection–diffusion equation)을 이산화한 계를 [불완전 LU 분해](incomplete-lu.md) $M$ 으로 [전처리](preconditioning.md)하고 $AM^{-1}y=b$ 에 BiCGSTAB 을 쓴 뒤 $x=M^{-1}y$ 로 되찾는다. 걸음마다 $M^{-1}$ 을 두 번 적용하고 $M^{-\mathsf T}$ 는 쓰지 않는다.
-- 행렬 없는 Newton–Krylov 방법(Jacobian-free Newton–Krylov method). [Newton 법](newton-method.md)의 각 걸음에서 Jacobi 행렬 $J$ 와의 곱을 차분 $(F(x+\varepsilon v)-F(x))/\varepsilon$ 으로 계산하면 $J^{\mathsf T}$ 와의 곱은 얻을 수 없다. 이 선형계를 GMRES 나 BiCGSTAB 으로 푼다.
+- [행렬 없는 Newton–Krylov 방법](newton-krylov-methods.md)(Jacobian-free Newton–Krylov method). [Newton 법](newton-method.md)의 각 걸음에서 Jacobi 행렬 $J$ 와의 곱을 차분 $(F(x+\varepsilon v)-F(x))/\varepsilon$ 으로 계산하면 $J^{\mathsf T}$ 와의 곱은 얻을 수 없다. 이 선형계를 GMRES 나 BiCGSTAB 으로 푼다.
 - 격자 양자 색역학(lattice quantum chromodynamics)의 Wilson–Dirac 작용소 계. 행렬이 비대칭이고 크기가 커서, 저장량이 일정한 BiCGSTAB 이 쓰인다.
 
 [^1]: H. A. van der Vorst, "Bi-CGSTAB: A fast and smoothly converging variant of Bi-CG for the solution of nonsymmetric linear systems", *SIAM Journal on Scientific and Statistical Computing* 13 (1992), 631–644.
