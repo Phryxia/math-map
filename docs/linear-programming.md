@@ -142,5 +142,6 @@ $$
 - [Frank–Wolfe 알고리즘](frank-wolfe.md)
 - [Delsarte 선형계획 상한](delsarte-lp-bound.md)
 - [확장 복잡도](extension-complexity.md)
+- [Balke–Pearl 경계](balke-pearl-bounds.md)
 
 #optimization #linear_algebra #combinatorics #algorithms

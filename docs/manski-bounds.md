@@ -56,7 +56,7 @@ $E\lbrack Y(0)\rbrack$ 의 경계는 같은 방법으로 $\lbrack E\lbrack Y(1-T
 
 - 결측 자료. 설문에 답하지 않은 사람의 응답을 $0$ 과 $1$ 로 채운 경계는 같은 셈이다. 무응답 비율이 경계의 폭이다.
 - 정책 평가. 한 가정에 기대어 효과를 한 값으로 내는 대신, 가정마다 경계를 내어 어느 가정이 결론을 바꾸는지 보인다. Manski 와 Pepper 는 교육 연수가 임금에 주는 효과에 단조성 가정을 두어 경계를 구했다[^2].
-- 순응하지 않는 실험. 배정을 도구변수로 둔 Balke–Pearl 경계는 국소 평균 처리 효과 대신 전체 평균 처리 효과의 범위를 준다.
+- 순응하지 않는 실험. 배정을 도구변수로 둔 [Balke–Pearl 경계](balke-pearl-bounds.md)는 국소 평균 처리 효과 대신 전체 평균 처리 효과의 범위를 준다.
 
 [^1]: C. F. Manski, "Nonparametric bounds on treatment effects", *American Economic Review* 80 (1990), 319–323.
 [^2]: C. F. Manski, J. V. Pepper, "Monotone instrumental variables: with an application to the returns to schooling", *Econometrica* 68 (2000), 997–1010.
@@ -70,6 +70,6 @@ $E\lbrack Y(0)\rbrack$ 의 경계는 같은 방법으로 $\lbrack E\lbrack Y(1-T
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Balke–Pearl 경계](balke-pearl-bounds.md)
 
 #statistics #probability #optimization

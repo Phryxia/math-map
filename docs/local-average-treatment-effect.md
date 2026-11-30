@@ -90,5 +90,6 @@ $Z=1$ 집단의 복용자는 늘 먹는 사람과 순응자이고 $Z=0$ 집단�
 ## 더 알아보기
 
 - [한계 처리 효과](marginal-treatment-effect.md)
+- [Balke–Pearl 경계](balke-pearl-bounds.md)
 
 #statistics #probability
