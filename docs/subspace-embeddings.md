@@ -88,6 +88,6 @@ $n=10^7$, $d=100$, $\varepsilon=1/2$ 에서 QR 분해는 $nd^2=10^{11}$ 정도�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [레버리지 점수 표본추출](leverage-score-sampling.md)
 
 #linear_algebra #algorithms #probability #statistics

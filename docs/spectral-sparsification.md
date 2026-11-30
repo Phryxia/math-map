@@ -93,7 +93,7 @@ $x$ 를 정점 집합 $S$ 의 지시벡터로 잡으면 $x^{\mathsf T}L_Gx$ 가 
 # 활용
 
 - Laplacian 계산의 [전처리](preconditioning.md). Laplacian 선형계, [고윳값](eigenvalues.md) 근사, 확산 계산에서 먼저 희소화하면 간선 수가 $O(n \log n)$ 으로 줄고 오차는 $\varepsilon$ 이하다. 반복적 Laplacian 해법의 시간이 간선 수에 비례하므로 이 감소가 그대로 시간 감소가 된다.
-- 무작위 알고리즘의 표본 설계. 항들의 합으로 쓰인 행렬에서 각 항의 레버리지 점수(leverage score)에 비례해 뽑으면 합 전체를 근사할 수 있고, 유효저항은 그래프에서의 레버리지 점수다. 무작위 수치선형대수의 열 샘플링이 같은 원리를 쓴다.
+- 무작위 알고리즘의 표본 설계. 항들의 합으로 쓰인 행렬에서 각 항의 레버리지 점수(leverage score)에 비례해 뽑으면([레버리지 점수 표본추출](leverage-score-sampling.md)) 합 전체를 근사할 수 있고, 유효저항은 그래프에서의 레버리지 점수다. 무작위 수치선형대수의 열 샘플링이 같은 원리를 쓴다.
 - 간선 수의 개선. Batson, Spielman, Srivastava 는 $O(n/\varepsilon^2)$ 개의 간선으로 충분함을 보였다. 그 구성은 결정론적이고 $O(mn^3/\varepsilon^2)$ 시간이 든다.
 
 [^1]: Spielman, Srivastava, *Graph Sparsification by Effective Resistances*, arXiv 2008 / SIAM J. Comput. 2011, https://arxiv.org/abs/0803.0929. Theorem 1 의 조건, Section 3 의 행렬 집중 논증, Section 4 의 유효저항 근사 계산.

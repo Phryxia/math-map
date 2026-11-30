@@ -125,6 +125,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [레버리지 점수 표본추출](leverage-score-sampling.md)
 
 #probability #linear_algebra #algorithms #graph_theory
