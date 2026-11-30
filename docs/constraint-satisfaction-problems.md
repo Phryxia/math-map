@@ -69,7 +69,7 @@ $D=\lbrace 0,1\rbrace$ 인 틀 $\Gamma$ 에 대해 $\mathrm{CSP}(\Gamma)$ 는 �
 
 $\Gamma$ 와 $\Delta$ 가 같은 정의역 위의 틀이고 $\Gamma$ 의 다형사상이 모두 $\Delta$ 의 다형사상이면, $\mathrm{CSP}(\Delta)$ 는 $\mathrm{CSP}(\Gamma)$ 로 다항시간에 환원된다[^3]. 증명의 요지. 이 조건 아래 $\Delta$ 의 관계는 $\Gamma$ 의 관계들의 연언과 존재 한정사로 정의되고, 그 정의를 인스턴스에 풀어 쓰면 새 변수가 몇 개 늘 뿐이다. 그러므로 복잡도는 다형사상의 모음으로 정해지고, 다형사상이 많을수록 문제가 쉽다.
 
-- 다수결 같은 $3$ 항 다수 연산(majority operation)이 다형사상이면, 변수 둘씩 묶어 허용 값을 줄여 가는 국소 일관성(local consistency) 검사가 해의 존재를 판정한다.
+- 다수결 같은 $3$ 항 다수 연산(majority operation)이 다형사상이면, 변수 둘씩 묶어 허용 값을 줄여 가는 [국소 일관성](local-consistency.md) 검사가 해의 존재를 판정한다.
 - $f(x,y,z)=x-y+z$ 꼴의 Mal'tsev 연산이 다형사상이면 [Gauss 소거법](gaussian-elimination.md)을 넓힌 방법으로 푼다.
 - $K\_3$ 의 다형사상은 사영에 $\lbrace 0,1,2\rbrace$ 의 순열을 합성한 것뿐이다.
 
@@ -105,6 +105,7 @@ Feder 와 Vardi 는 모든 유한 틀 $\Gamma$ 에 대해 $\mathrm{CSP}(\Gamma)$
 
 ## 더 알아보기
 
+- [국소 일관성](local-consistency.md)
 - [셈 CSP 이분법 정리](counting-csp-dichotomy.md)
 - [Raghavendra 정리](raghavendra-theorem.md)
 
