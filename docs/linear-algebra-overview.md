@@ -174,7 +174,7 @@ graph TD
     - [유연 GMRES](flexible-gmres.md): 걸음마다 바뀌는 전처리로 만든 벡터를 저장해 그 결합으로 해를 만드는 GMRES, 잔차의 최소성, 고정 전처리와의 일치, 붕괴, 안쪽-바깥 반복
     - [Jacobi–Davidson 방법](jacobi-davidson.md): 근사 고유벡터에 수직인 보정 방정식을 대강 풀어 탐색 공간을 넓히는 고윳값 반복, Rayleigh 몫 반복과의 관계, Davidson 방법과 사영, 여러 고윳값과 재시작
   - [Schur 보수](schur-complement.md): 블록 소거가 남기는 작은 계, 행렬식과 양의 정부호성의 분리
-    - [안장점 전처리](saddle-point-preconditioning.md): 제약 최소화의 블록 계를 변수 블록과 Schur 보수 블록으로 나누는 블록 대각 전처리, 고윳값이 1 과 (1±√5)/2 셋뿐이라는 Murphy–Golub–Wathen 정리, 블록 삼각 전처리, 근사 블록의 고윳값 구간, Stokes 방정식과 내점법
+    - [안장점 전처리](saddle-point-preconditioning.md): 제약 최소화의 블록 계를 변수 블록과 Schur 보수 블록으로 나누는 블록 대각 전처리, 고윳값이 1 과 (1±√5)/2 셋뿐이라는 Murphy–Golub–Wathen 정리, 블록 삼각 전처리, 영공간 위의 고윳값만 남기는 제약 전처리, 근사 블록의 고윳값 구간, Stokes 방정식과 내점법
   - [Sherman–Morrison 공식](sherman-morrison.md): 랭크 $1$ 갱신의 역행렬을 벡터 둘로 적는 식, 행렬식 보조정리와 Woodbury 항등식
 - [Kaczmarz 방법](kaczmarz-method.md): 식 하나가 정하는 초평면으로 차례로 사영하는 반복, 무작위 판본의 선형 수렴률과 확률적 경사하강법과의 관계
 - [유한요소법](finite-element-method.md): 약한 꼴 방정식을 조각마다 다항식인 부분공간에서 푸는 방법, Céa 보조정리와 강성행렬의 희소성

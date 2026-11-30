@@ -78,6 +78,24 @@ $$
 P_{-}^{-1}K=\begin{pmatrix}2&b/a\cr -a/b&0\end{pmatrix}
 $$
 
+## 제약 전처리
+
+$A$ 대신 다루기 쉬운 대칭 행렬 $G$ 를 넣고 $B$ 는 그대로 둔 다음 행렬을 **제약 전처리(constraint preconditioner)** 라 한다.
+
+$$
+P_c=\begin{pmatrix}G&B^{\mathsf T}\cr B&0\end{pmatrix}
+$$
+
+$B$ 의 영공간의 기저를 열로 둔 행렬을 $Z$ 라 한다. $Z^{\mathsf T}GZ$ 가 양정부호이면 $P_c^{-1}K$ 는 고윳값 $1$ 을 중복도 $2m$ 으로 갖고, 나머지 $n-m$ 개의 고윳값은 $(Z^{\mathsf T}GZ)^{-1}Z^{\mathsf T}AZ$ 의 고윳값이다[^4]. Krylov 방법은 많아야 $n-m+2$ 걸음에 끝난다.
+
+직관 절의 $A$, $B$ 에 $G=I$ 를 쓰면 $Z$ 의 열을 $(1,-1,0)$, $(1,0,-1)$ 로 잡을 수 있다. 다음 두 행렬에서 $\lambda^2-74\lambda+370=0$ 이 나오고, 나머지 고윳값은 $37\pm\sqrt{999}$, 곧 $5.39$ 와 $68.6$ 이다.
+
+$$
+Z^{\mathsf T}GZ=\begin{pmatrix}2&1\cr 1&2\end{pmatrix},\qquad Z^{\mathsf T}AZ=\begin{pmatrix}11&1\cr 1&101\end{pmatrix}
+$$
+
+$P_c$ 는 양정부호가 아니어서 MINRES 의 전처리로 쓰지 못한다. 대신 $Bx=g$ 를 만족하는 점에서 시작해 $B$ 의 영공간 안에서만 움직이는 사영 공액기울기법(projected conjugate gradient method)에 쓰고, 그 반복의 걸음마다 $P_c$ 의 계를 푼다[^3].
+
 ## 근사 전처리의 고윳값 구간
 
 $\hat A$ 와 $\hat S$ 가 상수 $c_1,c_2,d_1,d_2\gt 0$ 에서 다음 부등식을 만족하면, $\hat P^{-1}K$ 의 고윳값은 원점 양쪽의 두 구간에 들어가고 그 끝점은 네 상수만으로 정해진다[^2].
@@ -98,6 +116,7 @@ $\preceq$ 는 차가 양의 준정부호라는 뜻이다. 격자를 잘게 나�
 [^1]: M. F. Murphy, G. H. Golub and A. J. Wathen, "A note on preconditioning for indefinite linear systems", *SIAM Journal on Scientific Computing* 21 (2000), 1969–1972.
 [^2]: H. C. Elman, D. J. Silvester and A. J. Wathen, *Finite Elements and Fast Iterative Solvers*, 2nd ed., Oxford University Press, 2014, 4 장.
 [^3]: M. Benzi, G. H. Golub and J. Liesen, "Numerical solution of saddle point problems", *Acta Numerica* 14 (2005), 1–137.
+[^4]: C. Keller, N. I. M. Gould and A. J. Wathen, "Constraint preconditioning for indefinite linear systems", *SIAM Journal on Matrix Analysis and Applications* 21 (2000), 1300–1317.
 
 # 연관 문서
 
