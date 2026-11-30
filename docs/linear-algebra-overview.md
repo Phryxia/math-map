@@ -208,6 +208,7 @@ graph TD
     - [레버리지 점수 표본추출](leverage-score-sampling.md): 행을 레버리지에 비례하는 확률로 뽑아 만든 부분공간 매장, d log d 개의 행, 결맞음과 균등 표본추출의 실패, 근사 레버리지 점수, CUR 분해와 스펙트럼 희소화. 확률 개관의 행렬 Chernoff 부등식을 먼저 읽는다
 - [이산 Fourier 변환](fourier.md): 순환 이동을 대각화하는 기저와 그 계수
   - [Toeplitz 행렬](toeplitz-matrices.md): 대각선마다 성분이 같은 행렬, 순환행렬에 넣어 계산하는 빠른 곱, 기호와 Szegő 정리
+  - [부분표본 무작위 Hadamard 변환](subsampled-randomized-hadamard-transform.md)(subsampled randomized Hadamard transform, SRHT): 부호 바꾸기와 Walsh–Hadamard 변환으로 레버리지를 고르게 한 뒤 똑같은 확률로 성분을 고르는 스케치, 평탄화 상한, d log d 개의 행, Gauss 스케치·CountSketch 와의 비용 비교. 위의 레버리지 점수 표본추출과 계산 개관의 Walsh–Hadamard 변환을 먼저 읽는다
 - [Hutchinson 대각합 추정량](hutchinson-trace-estimator.md): ±1 벡터의 이차형식 평균으로 행렬-벡터 곱만 써서 대각합을 추정하는 방법, 대각 밖 성분이 정하는 분산과 Hutch++
 
 ## 그래프의 스펙트럼

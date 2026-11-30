@@ -82,6 +82,6 @@ $AR^{-1}$ 의 특이값이 $1$ 근처에 있고 $G$ 가 [Johnson–Lindenstrauss
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [부분표본 무작위 Hadamard 변환](subsampled-randomized-hadamard-transform.md)
 
 #linear_algebra #algorithms #probability #statistics
