@@ -57,4 +57,4 @@ Castelnuovo 판정법은 정칙 $2$ 형식 대신 $2$ 형식 두 개를 곱한 �
 
 아직 연결한 문서가 없다.
 
-#algebra #complex_analysis
+#complex_analysis #algebra
