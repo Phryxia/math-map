@@ -68,7 +68,7 @@ $(k+1)$ 은 줄일 수 없다. 어느 $\varepsilon\gt 0$ 에서도 열 $k$ 개�
 
 # 활용
 
-- 저계수 근사의 해석 가능성. [무작위 특이값 분해](randomized-svd.md)가 주는 방향은 열들의 섞음이지만, 열 부분집합은 원래 자료의 열 자체여서 고른 열이 무엇을 뜻하는지 읽을 수 있다. 열과 행을 함께 고르는 CUR 분해(CUR decomposition)가 같은 틀이다.
+- 저계수 근사의 해석 가능성. [무작위 특이값 분해](randomized-svd.md)가 주는 방향은 열들의 섞음이지만, 열 부분집합은 원래 자료의 열 자체여서 고른 열이 무엇을 뜻하는지 읽을 수 있다. 열과 행을 함께 고르는 [CUR 분해](cur-decomposition.md)가 같은 틀이다.
 - [Bourgain–Tzafriri 제한 가역성 정리](restricted-invertibility.md). 오차 대신 고른 열의 가장 작은 특이값을 아래로 누르는 쪽의 선택 문제이고, 두 문제 모두 부피와 퍼텐셜을 쓰는 탐욕적 선택으로 다룬다.
 - [결정점과정](determinantal-point-process.md). 체적 표본추출은 $A^{\mathsf T}A$ 를 핵으로 하는 결정점과정을 크기 $k$ 로 제한한 것이다.
 
@@ -83,6 +83,6 @@ $(k+1)$ 은 줄일 수 없다. 어느 $\varepsilon\gt 0$ 에서도 열 $k$ 개�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [CUR 분해](cur-decomposition.md)
 
 #linear_algebra #algorithms #statistics
