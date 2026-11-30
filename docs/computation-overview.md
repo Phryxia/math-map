@@ -218,6 +218,7 @@ graph TD
   - [Bourgain 매장 정리](bourgain-embedding-theorem.md): 점 n 개의 거리 공간을 무작위 점 집합까지의 거리를 좌표로 삼아 ℓ₁ 과 ℓ₂ 에 왜곡 O(log n) 으로 옮기는 정리, Fréchet 좌표, O(log² n) 차원, Expander 그래프의 Ω(log n) 하한
     - [확률적 나무 매장](probabilistic-tree-embedding.md): 거리를 줄이지 않는 나무들 위의 분포로 평균 왜곡 O(log n) 을 얻는 FRT 정리, 무작위 순서와 반지름의 계층 분해, 고리의 간선 하나를 지우는 예, 근사 알고리즘과 망각 경로 배정
   - [음형 거리](negative-type-metrics.md): 거리의 제곱이 Euclid 거리의 제곱으로 적히는 거리, 둔각이 없는 점 배치, ℓ₁ 거리의 포함, Goemans–Linial 추측의 반례, Arora–Lee–Naor 매장과 ARV 구조 정리
+- [빠른 다중극 방법](fast-multipole-method.md): 입자 N 개의 퍼텐셜 합을 사분 나무의 다중극 전개와 국소 전개로 O(N) 에 근사하는 알고리즘, 전개의 오차 상한, 전개의 이동, Barnes–Hut 알고리즘과의 관계. 선형대수 개관의 계층 행렬과 해석 개관의 Green 함수를 먼저 읽는다
 
 ## 자료구조
 

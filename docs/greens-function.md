@@ -111,5 +111,6 @@ $x\ne y$ 에서 $G(x,y)\gt 0$ 이고, $U\subset V$ 이면 $G_U(x,y)\le G_V(x,y)$
 - [퍼텐셜 이론](potential-theory.md)
 - [Poisson 방정식](poisson-equation.md)
 - [Helmholtz 분해](helmholtz-decomposition.md)
+- [빠른 다중극 방법](fast-multipole-method.md)
 
 #analysis #functional_analysis #complex_analysis

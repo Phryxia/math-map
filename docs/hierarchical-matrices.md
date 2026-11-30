@@ -83,7 +83,7 @@ $$
 - 경계요소법과 적분방정식. [Green 함수](greens-function.md)를 커널로 한 적분방정식을 이산화하면 꽉 찬 행렬이 나오고, 이 행렬을 적응형 교차 근사로 계층 행렬로 만들어 반복법으로 푼다.
 - [전처리](preconditioning.md). [유한요소법](finite-element-method.md)의 강성행렬의 근사 역행렬이나 근사 LU 인수를 계층 행렬 산술로 만들어 반복법의 전처리 행렬로 쓴다.
 - [Gauss 과정](gaussian-processes.md). 공분산 행렬이 거리로 정해지는 커널 행렬이어서, 계층 행렬로 저장하면 행렬식과 선형계 풀이를 근사적으로 빠르게 한다.
-- 빠른 다중극 방법(fast multipole method). 같은 Taylor 전개 대신 다중극 전개를 쓰고, 자식 마디의 기저를 부모 마디에서 다시 쓰는 중첩 기저로 비용을 $O(n)$ 으로 낮춘다. 계층 행렬에 이 중첩 기저를 더한 형식을 ℋ² 행렬(H² matrix)이라 한다.
+- [빠른 다중극 방법](fast-multipole-method.md). 같은 Taylor 전개 대신 다중극 전개를 쓰고, 자식 마디의 기저를 부모 마디에서 다시 쓰는 중첩 기저로 비용을 $O(n)$ 으로 낮춘다. 계층 행렬에 이 중첩 기저를 더한 형식을 ℋ² 행렬(H² matrix)이라 한다.
 
 [^1]: W. Hackbusch, "A sparse matrix arithmetic based on H-matrices. Part I: Introduction to H-matrices", *Computing* 62 (1999), 89–108.
 [^2]: M. Bebendorf and W. Hackbusch, "Existence of H-matrix approximants to the inverse FE-matrix of elliptic operators with L∞-coefficients", *Numerische Mathematik* 95 (2003), 1–28.
@@ -98,6 +98,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [빠른 다중극 방법](fast-multipole-method.md)
 
 #linear_algebra #algorithms #analysis
