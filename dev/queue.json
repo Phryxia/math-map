@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T12:45:26.646Z",
-  "nextSeq": 3473,
+  "savedAt": "2026-11-30T16:49:44.914Z",
+  "nextSeq": 3478,
   "items": [
     {
       "id": "3e6e98f8",
@@ -4276,22 +4276,6 @@
       "seq": 3049
     },
     {
-      "id": "47f72787",
-      "title": "Hilbert 함수·syzygy·정칙성의 남은 후속",
-      "priority": 10,
-      "note": "#ring_theory #algebra #combinatorics. 2026-11-11 회차에 hilbert-syzygy-theorem(부모 hilbert-functions, koszul-complex)과 castelnuovo-mumford-regularity(부모 hilbert-syzygy-theorem)를 썼다. 남은 후보: 점 집합의 Hilbert 함수와 Cayley-Bacharach 정리, 국소환의 Hilbert-Samuel 함수와 중복도, Auslander-Buchsbaum 공식 문서, Schreyer 알고리즘(groebner-bases 아래), Gotzmann 정칙성 정리와 지속 정리(hilbert-scheme 아래), Green 의 N_p 조건과 Koszul 코호몰로지, ehrhart-polynomial 과 hilbert-scheme 의 부모로 hilbert-functions 를 둘지 판정. 2026-11-17 회차에 국소환의 Hilbert–Samuel 함수와 중복도를 hilbert-samuel-multiplicity(부모 hilbert-functions, regular-local-rings)로 썼다.",
-      "createdAt": "2026-11-17T20:58:57.902Z",
-      "seq": 3051
-    },
-    {
-      "id": "f7206256",
-      "title": "선형계획 쪽 신규 문서들의 남은 후속",
-      "priority": 10,
-      "note": "706c44dc 의 남은 판. 2026-11-18 회차에 (f) 네트워크 단체법을 network-simplex-method 로, (g) 자산 가격 결정의 기본 정리를 fundamental-theorem-of-asset-pricing(부모 farkas-lemma)으로, (h) Graver 기저를 graver-basis(부모 gordan-lemma)로, (b) 균형 행렬을 balanced-matrices(부모 totally-unimodular-matrices)로, (c) Lucchesi–Younger 정리를 lucchesi-younger-theorem(부모 total-dual-integrality)으로 썼다. 남은 후보: (a) Seymour 분해와 정규 matroid(부모 matroids, totally-unimodular-matrices).",
-      "createdAt": "2026-11-18T00:57:39.365Z",
-      "seq": 3061
-    },
-    {
       "id": "fa448067",
       "title": "Fourier–Motzkin 소거법과 Steinitz 정리의 후속 간선",
       "priority": 10,
@@ -4588,12 +4572,36 @@
       "seq": 3463
     },
     {
-      "id": "2451cebf",
-      "title": "do 계산법과 도구변수의 남은 후속 (2026-11-30 둘째 갱신)",
+      "id": "26a9d9af",
+      "title": "do 계산법과 도구변수의 남은 후속 (2026-11-30 셋째 갱신)",
       "priority": 10,
-      "note": "옛 394adeca, a83999d5. 2026-11-30 회차에 transportability, c-components(부모 do-calculus), marginal-treatment-effect(부모 local-average-treatment-effect)를 썼다. 남은 후보: Balke–Pearl 경계를 따로 쓸지(부모 manski-bounds), 메타 전이 가능성과 표본 선택 편향 회복을 transportability 에서 뗄지 판정(출처 Bareinboim–Pearl AISTATS 2013, Bareinboim–Tian–Pearl AAAI 2014), 정책 관련 처리 효과를 marginal-treatment-effect 에서 뗄지 판정.",
-      "createdAt": "2026-11-30T12:45:18.269Z",
-      "seq": 3472
+      "note": "#statistics #probability. 옛 394adeca, a83999d5, 2451cebf. 2026-11-30 회차에 transportability, c-components, marginal-treatment-effect 를 썼고, 셋째 회차에 balke-pearl-bounds(부모 manski-bounds, local-average-treatment-effect, linear-programming)를 썼다(리프). 남은 후보: 메타 전이 가능성과 표본 선택 편향 회복을 transportability 에서 뗄지 판정(출처 Bareinboim–Pearl AISTATS 2013, Bareinboim–Tian–Pearl AAAI 2014), 정책 관련 처리 효과를 marginal-treatment-effect 에서 뗄지 판정, 이진이 아닌 변수의 반응 유형 선형계획과 기호 경계 도출(Sachs 등)을 balke-pearl-bounds 의 후속으로 둘지 판정. 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
+      "createdAt": "2026-11-30T16:41:42.724Z",
+      "seq": 3473
+    },
+    {
+      "id": "594df247",
+      "title": "Hilbert 함수·syzygy·정칙성의 남은 후속 (2026-11-30 갱신)",
+      "priority": 10,
+      "note": "#ring_theory #algebra #combinatorics. 옛 47f72787. 2026-11-30 확인: Cayley–Bacharach 정리는 cayley-bacharach-theorem 으로 있고, Auslander–Buchsbaum 공식은 hilbert-syzygy-theorem 과 cohen-macaulay-rings 의 절, Gotzmann 지속 정리는 macaulay-theorem 의 절, Schreyer 알고리즘은 hilbert-syzygy-theorem 활용 절의 한 줄이다. Hilbert–Samuel 중복도는 hilbert-samuel-multiplicity 로 있다. 남은 후보: Green 의 N_p 조건과 Koszul 코호몰로지(부모 castelnuovo-mumford-regularity, koszul-complex), ehrhart-polynomial 과 hilbert-scheme 의 부모로 hilbert-functions 를 둘지 판정.",
+      "createdAt": "2026-11-30T16:45:38.724Z",
+      "seq": 3474
+    },
+    {
+      "id": "b141b77d",
+      "title": "정칙 matroid 의 후속",
+      "priority": 10,
+      "note": "#combinatorics #linear_algebra. 2026-11-30 회차에 regular-matroids(부모 matroids, totally-unimodular-matrices)를 썼다(옛 f7206256 의 마지막 후보 (a)). 리프다. 후보: 이진 matroid 를 따로 둘지(Tutte 의 U_{2,4} 금지 마이너는 matroids 의 금지된 마이너 절에 있다), Seymour 의 matroid 흐름과 정칙 matroid 의 nowhere-zero 흐름(seymour-6-flow-theorem 과의 관계), totally-unimodular-matrices 98 줄의 Seymour 분해 정리 문장에서 regular-matroids 로 본문 링크를 걸지 판정. 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
+      "createdAt": "2026-11-30T16:45:38.812Z",
+      "seq": 3475
+    },
+    {
+      "id": "ad8cd647",
+      "title": "모형 예측 제어의 후속",
+      "priority": 10,
+      "note": "#optimization #linear_algebra. 2026-11-30 회차에 model-predictive-control(부모 linear-quadratic-regulator, quadratic-programming)을 썼다(리프, 옛 5f0d1d08 의 후보 하나). 후보: 명시적 MPC 와 다매개변수 이차 계획을 따로 둘지(Bemporad–Morari–Dua–Pistikopoulos 2002), 관 기반 강건 MPC(Mayne–Seron–Raković 2005), 경제적 MPC. 5f0d1d08 의 note 에서 모형 예측 제어 후보는 닫혔다. 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
+      "createdAt": "2026-11-30T16:49:29.319Z",
+      "seq": 3477
     },
     {
       "id": "dfb3e493",
