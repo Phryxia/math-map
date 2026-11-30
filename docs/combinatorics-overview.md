@@ -142,6 +142,7 @@ graph TD
     - [회의 행렬](conference-matrices.md): 대각이 0 이고 나머지가 ±1 인 직교 행렬, q≡1 (mod 4) 의 Paley 구성, 두 배 늘리기로 얻는 Hadamard 행렬, 차수의 조건과 등각 직선
       - [등각 직선](equiangular-lines.md): 어느 두 직선의 각도 같은 원점 직선족, Seidel 행렬과 Gram 판정, 대칭행렬 공간의 차원으로 얻는 Gerzon 상한 d(d+1)/2, 대각합으로 얻는 상대 상한, 직선이 2d 개를 넘을 때 각의 코사인의 역수가 홀수인 조건, 작은 차원의 최대 개수
         - [두 그래프](two-graphs.md): 네 점마다 짝수 개가 골라지는 세 점의 모임, 그래프의 전환류와의 대응, 정칙 두 그래프와 Seidel 행렬의 두 고윳값, 상대 상한을 달성하는 등각 직선
+        - [고정 각의 등각 직선](equiangular-lines-fixed-angle.md): 각을 고정하고 차원을 키울 때의 최대 개수, 내적이 음인 쌍의 그래프와 스펙트럼 반지름 차수, 작은 그래프를 되풀이한 구성, 최대 개수를 정하는 Jiang–Tidor–Yao–Zhang–Zhao 정리, 두 번째 고윳값 중복도의 상한
       - [거리 정칙 그래프](distance-regular-graphs.md)(그래프 개관): 어느 정점에서 보아도 거리별 층 사이의 이웃 수가 같은 그래프, 교차 배열과 고윳값
       - [연관 체계](association-schemes.md): 원소 쌍을 교차수가 일정한 관계로 나눈 구조, Bose–Mesner 대수와 두 고윳값 행렬, 거리 정칙 그래프와 P-다항식 체계, 내부 분포의 Delsarte 부등식
         - [Eberlein 다항식](eberlein-polynomials.md): k 원소 부분집합을 공통 원소의 수로 나눈 관계마다 고윳값을 고유공간의 번호로 적은 다항식, 직교 관계, Kneser 그래프의 고윳값

@@ -108,5 +108,6 @@ $x$ 를 전부 1 인 벡터로 두면 $(Ax)\_i/x_i=r_i$ 이므로, $r(x)\le\rho(
 ## 더 알아보기
 
 - [유한형 이동](shifts-of-finite-type.md)
+- [고정 각의 등각 직선](equiangular-lines-fixed-angle.md)
 
 #linear_algebra #graph_theory #probability

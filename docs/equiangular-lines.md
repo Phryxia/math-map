@@ -91,5 +91,6 @@ $$
 
 - [두 그래프](two-graphs.md)
 - [Welch 상한](welch-bound.md)
+- [고정 각의 등각 직선](equiangular-lines-fixed-angle.md)
 
 #combinatorics #linear_algebra #signal_processing
