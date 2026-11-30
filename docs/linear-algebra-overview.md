@@ -43,7 +43,7 @@ graph TD
 
 ## 고윳값과 스펙트럼
 
-먼저 읽을 것: [그래프](graphs.md)(그래프 개관). 먼저 읽을 갈래: 공간과 사상. 시작 문서: [행렬식](determinants.md).
+먼저 읽을 것: [그래프](graphs.md)(그래프 개관), [완비성](completeness.md)(해석학 개관). 먼저 읽을 갈래: 공간과 사상. 시작 문서: [행렬식](determinants.md).
 
 - [행렬식](determinants.md): 열에 다중선형이고 교대적인 유일한 함수, 부피 배율과 가역성 판정
   - [Cauchy–Binet 공식](cauchy-binet-formula.md): 직사각행렬 곱의 행렬식을 소행렬식 곱의 합으로 쓰는 공식, Gram 행렬식과 Lagrange 항등식
@@ -88,7 +88,7 @@ graph TD
 
 ## 무한차원 작용소
 
-먼저 읽을 것: [완비성](completeness.md). 먼저 읽을 갈래: 고윳값과 스펙트럼. 시작 문서: [Hilbert 공간](hilbert-spaces.md).
+먼저 읽을 것: 완비성(해석학 개관). 먼저 읽을 갈래: 고윳값과 스펙트럼. 시작 문서: [Hilbert 공간](hilbert-spaces.md).
 
 - [Hilbert 공간](hilbert-spaces.md): 내적이 만드는 거리에 완비인 공간, 정규직교기저의 전개
 - [유계 작용소](bounded-operators.md): 연속인 선형사상과 그 스펙트럼
