@@ -56,7 +56,7 @@ $$
 \mu(U)=\frac{n_1}{r}\max_{1\le i\le n_1}\Vert U^{\mathsf T}e_i\Vert_2^2
 $$
 
-을 열공간의 **coherence** 라 한다. $1\le\mu(U)\le n_1/r$ 이고, 열공간이 표준기저 방향 하나에 몰리면 $n_1/r$, 고르게 퍼지면 $1$ 에 가깝다. $\mu(U),\mu(V)\le\mu_0$ 일 때 $M$ 이 **비간섭(incoherent)** 이라 한다. 직관 절의 왼쪽 위 성분만 $1$ 인 행렬은 $\mu=n$ 으로 가장 나쁜 경우다.
+을 열공간의 **coherence** 라 한다. $1\le\mu(U)\le n_1/r$ 이고, 열공간이 표준기저 방향 하나에 몰리면 $n_1/r$, 고르게 퍼지면 $1$ 에 가깝다. $\mu(U),\mu(V)\le\mu_0$ 일 때 $M$ 이 **비간섭(incoherent)** 이라 한다. 직관 절의 왼쪽 위 성분만 $1$ 인 행렬은 $\mu=n$ 으로 가장 나쁜 경우다. $\Vert U^{\mathsf T}e_i\Vert_2^2$ 은 $U$ 의 행 $i$ 의 [레버리지 점수](leverage-score-sampling.md)이므로, coherence 는 가장 큰 레버리지 점수에 $n_1/r$ 을 곱한 값이다.
 
 # 성질
 
