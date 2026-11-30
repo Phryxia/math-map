@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T00:54:31.234Z",
-  "nextSeq": 3458,
+  "savedAt": "2026-11-30T04:59:09.337Z",
+  "nextSeq": 3465,
   "items": [
     {
       "id": "89e82bdb",
@@ -4084,14 +4084,6 @@
       "seq": 2717
     },
     {
-      "id": "e5906d45",
-      "title": "randomized-svd 의 후속 간선",
-      "priority": 10,
-      "note": "#linear_algebra #algorithms #probability #statistics. 부모 singular-value-decomposition, matrix-factorizations, power-iteration. 선형대수 개관 수치 선형대수 갈래 행렬 분해 아래 곁가지. 리프다. 후보: 무작위 Nyström 근사(양의 준정부호 행렬, nystrom-method 는 적분방정식의 Nyström 법이라 다른 문서), 단일 통과 스케치(Tropp-Yurtsever-Udell-Cevher), CUR 분해와 열 부분집합 선택(leverage score), 부분공간 매장(oblivious subspace embedding)과 CountSketch(count-min-sketch 와 다르다), 블록 Krylov 판본(Musco-Musco 2015). principal-component-analysis 와 matrix-completion 본문에서 이 문서로 가는 링크를 걸 자리를 확인한다.",
-      "createdAt": "2026-11-08T16:41:14.977Z",
-      "seq": 2719
-    },
-    {
       "id": "43e5bbaa",
       "title": "pseudospectra 의 후속 간선",
       "priority": 10,
@@ -4114,14 +4106,6 @@
       "note": "#machine_learning #optimization #analysis. 부모 convolutional-neural-networks. 기계학습 개관 최적화 갈래 합성곱 신경망 아래 곁가지. 리프다. 후보: 신경 상미분방정식(수반 방법, ordinary-differential-equations 와 automatic-differentiation 이 부모 후보), 가역 잔차 신경망과 정규화 흐름, 배치 정규화와 층 정규화, 트랜스포머의 잔차 연결.",
       "createdAt": "2026-11-08T16:55:33.364Z",
       "seq": 2724
-    },
-    {
-      "id": "4a3c471a",
-      "title": "minres 의 후속 간선",
-      "priority": 10,
-      "note": "#linear_algebra #algorithms #computation #optimization. 부모 gmres, lanczos-iteration. 선형대수 개관 수치 선형대수 갈래 GMRES 아래 둘째 들여쓰기. 리프다. 후보: 안장점 계와 블록 전처리(Murphy-Golub-Wathen 의 세 고윳값 정리), SYMMLQ 를 별도 문서로, LSMR(최소제곱판 MINRES, lsqr 와 짝), Chebyshev 반복.",
-      "createdAt": "2026-11-08T16:58:03.043Z",
-      "seq": 2725
     },
     {
       "id": "a8e7625b",
@@ -4604,20 +4588,28 @@
       "seq": 3444
     },
     {
-      "id": "0c855734",
-      "title": "chebyshev-iteration 의 남은 후속 (2026-11-30)",
-      "priority": 10,
-      "note": "#linear_algebra #algorithms #computation. 옛 1ff2a993(id 가 nonsymmetric-chebyshev-iteration 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-30 회차에 nonsymmetric-chebyshev-iteration(부모 chebyshev-iteration)을 썼고 리프다. 남은 후보: 파이프라인 공액기울기법과 통신 회피 Krylov 방법(polynomial-preconditioning 의 병렬 비용 절과 겹치는지 먼저 본다), GMRES 와 Chebyshev 반복을 잇는 혼합 방법(nonsymmetric-chebyshev-iteration 활용 절이 이름 없이 쓴다).",
-      "createdAt": "2026-11-30T00:46:33.982Z",
-      "seq": 3456
-    },
-    {
       "id": "97f44bed",
       "title": "Krylov 비대칭 풀이와 고윳값 반복 축의 후속 (2026-11-30 갱신)",
       "priority": 10,
       "note": "#linear_algebra #algorithms #computation. 옛 0e1ca9df, ad374f37. 2026-11-30 회차에 bicgstab(부모 biconjugate-gradient)과 newton-krylov-methods(부모 newton-method, gmres)를 썼고 둘 다 리프다. IDR(s) 와 BiCGSTAB(l) 은 bicgstab 의 절로 두었다. 남은 후보: 미리보기 Lanczos(biconjugate-gradient 와 quasi-minimal-residual 의 붕괴 절이 이름만 쓴다), GMRES-DR(harmonic-ritz-values 의 활용 절이 이름만 쓴다). GMRES-DR 은 2026-11-30 에 diag(0.1,1,2,3) 과 diag(0.02,1,1.5,2,2.5) 에서 GMRES(2) 와 비교했으나 처음 몇 주기는 GMRES(2) 보다 느리고 넷째 주기 뒤에야 앞서서 직관 절의 예로 쓰기 어려웠다. 작은 고윳값이 정체를 만드는 예(재시작 길이보다 고윳값 묶음이 많은 행렬)를 먼저 찾는다. 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
       "createdAt": "2026-11-30T00:54:30.526Z",
       "seq": 3457
+    },
+    {
+      "id": "83a2b20b",
+      "title": "chebyshev-iteration·minres 축의 남은 후속 (2026-11-30 넷째)",
+      "priority": 10,
+      "note": "#linear_algebra #algorithms #computation. 옛 0c855734, 03c5ef91, 4a3c471a, 9895724d. 2026-11-30 회차에 pipelined-conjugate-gradient, s-step-conjugate-gradient(둘 다 부모 conjugate-gradient), saddle-point-preconditioning(부모 minres, schur-complement, preconditioning)을 썼다. Chronopoulos-Gear 판, 잔차 바꾸기, 행렬 거듭제곱 핵, 블록 삼각 전처리, 제약 전처리는 그 문서들의 절이다. SYMMLQ 는 minres 의 'SYMMLQ 와 특이 행렬' 절로 두고 따로 세우지 않는다(2026-11-30 판정). 남은 후보: GMRES 와 Chebyshev 반복을 잇는 혼합 방법(nonsymmetric-chebyshev-iteration 활용 절이 이름 없이 쓴다), 깊은 파이프라인 p(l)-CG(출처 확인 필요). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-11-30T04:58:57.146Z",
+      "seq": 3463
+    },
+    {
+      "id": "a5eea44f",
+      "title": "무작위 수치선형대수 축의 남은 후속 (2026-11-30 둘째)",
+      "priority": 10,
+      "note": "#linear_algebra #algorithms #probability #statistics. 옛 e5906d45, 8f78e699, dd672f89, 5c366f75. 2026-11-30 회차에 randomized-nystrom-approximation, subspace-embeddings, leverage-score-sampling, subsampled-randomized-hadamard-transform, randomized-block-krylov 를 썼고, principal-component-analysis 에서 randomized-svd 로, matrix-completion 의 coherence 정의에서 leverage-score-sampling 으로 본문 링크를 걸었다. CountSketch 와 스케치하고 풀기는 subspace-embeddings 의 절, CUR 분해는 leverage-score-sampling 의 활용 항목이다. 남은 후보: 단일 통과 스케치로 일반 행렬을 근사하는 방법(Tropp-Yurtsever-Udell-Cevher), CUR 분해를 별도 문서로 둘지 판정, Blendenpik 과 LSRN 같은 스케치 전처리 최소제곱 풀이(subspace-embeddings 와 subsampled-randomized-hadamard-transform 의 활용 항목과 겹치는지 판정), Hutch++ 와 블록 Krylov 공간을 쓰는 대각합 추정(hutchinson-trace-estimator 아래, 출처 확인 필요). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-11-30T04:58:57.239Z",
+      "seq": 3464
     },
     {
       "id": "dfb3e493",
