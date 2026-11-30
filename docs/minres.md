@@ -54,7 +54,7 @@ MINRES 의 점화식은 $A$ 의 대칭성에 기대므로 전처리 행렬 $M$ �
 
 # 활용
 
-- 안장점 계. 등식 제약 이차계획의 Karush–Kuhn–Tucker 계와 [혼합 유한요소법](mixed-finite-element-method.md)의 이산화는 대각 블록이 $A$, $0$ 이고 비대각 블록이 $B^{\mathsf T}$, $B$ 인 대칭 부정부호 행렬이고, 블록 대각 양정부호 전처리와 MINRES 로 푼다[^4]. 고윳값이 원점 양쪽의 두 구간에 모이므로 위의 수렴률이 쓰인다.
+- 안장점 계. 등식 제약 이차계획의 Karush–Kuhn–Tucker 계와 [혼합 유한요소법](mixed-finite-element-method.md)의 이산화는 대각 블록이 $A$, $0$ 이고 비대각 블록이 $B^{\mathsf T}$, $B$ 인 대칭 부정부호 행렬이고, 블록 대각 양정부호 전처리와 MINRES 로 푼다[^4]. 정확한 블록으로 만든 전처리에서는 고윳값이 셋뿐이다([안장점 전처리](saddle-point-preconditioning.md)). 고윳값이 원점 양쪽의 두 구간에 모이므로 위의 수렴률이 쓰인다.
 - 이동된 고윳값 문제. $A-\mu I$ 는 $\mu$ 가 고윳값 사이에 있으면 부정부호이고, 역반복과 [Rayleigh 몫](rayleigh-quotient.md) 반복의 걸음마다 이 계를 MINRES 로 근사해 푼다.
 - 대칭 Hessian 의 Newton 걸음. 볼록이 아닌 함수의 [Hessian 행렬](hessian.md)은 부정부호일 수 있어, Newton 계를 Hessian-벡터 곱만으로 푸는 데 MINRES 를 쓴다.
 
@@ -72,6 +72,7 @@ MINRES 의 점화식은 $A$ 의 대칭성에 기대므로 전처리 행렬 $M$ �
 
 ## 더 알아보기
 
+- [안장점 전처리](saddle-point-preconditioning.md)
 - [LSMR](lsmr.md)
 
 #linear_algebra #algorithms #computation #optimization

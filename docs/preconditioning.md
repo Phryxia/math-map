@@ -131,10 +131,16 @@ $0$ 아닌 성분을 둘 자리의 집합을 정하고 [Gauss 소거](gaussian-e
 
 ## 더 알아보기
 
+### 전처리 행렬의 구성
+
 - [불완전 LU 분해](incomplete-lu.md)
 - [다중격자](multigrid.md)
+- [다항식 전처리](polynomial-preconditioning.md)
+- [안장점 전처리](saddle-point-preconditioning.md)
+
+### 전처리를 쓰는 반복
+
 - [유연 GMRES](flexible-gmres.md)
 - [Jacobi–Davidson 방법](jacobi-davidson.md)
-- [다항식 전처리](polynomial-preconditioning.md)
 
 #linear_algebra #algorithms #computation

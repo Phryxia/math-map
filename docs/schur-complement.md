@@ -96,5 +96,6 @@ $M$ 이 대칭이고 $A$ 가 가역이면, $M\succ0$ 인 것과 $A\succ0$ 이면
 - [Sherman–Morrison 공식](sherman-morrison.md)
 - [다전선 방법](multifrontal-method.md)
 - [영역 분할법](domain-decomposition.md)
+- [안장점 전처리](saddle-point-preconditioning.md)
 
 #linear_algebra #algorithms #optimization
