@@ -133,6 +133,6 @@ $\Omega$ 가 Gauss 행렬일 필요는 없다. $A$ 의 상위 $k$ 개 오른쪽 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [무작위 Nyström 근사](randomized-nystrom-approximation.md)
 
 #linear_algebra #algorithms #probability #statistics
