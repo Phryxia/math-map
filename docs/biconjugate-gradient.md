@@ -115,7 +115,7 @@ $$
 
 ## 전치를 쓰지 않는 변형
 
-$\tilde r_k$ 는 $\varphi_k$ 의 계수를 정하는 데만 쓰이므로, $\tilde r_k^{\mathsf T}r_k=\tilde r_0^{\mathsf T}\varphi_k(A)^2r_0$ 처럼 $A$ 의 다항식만으로 다시 쓸 수 있다. 이 식을 그대로 써서 잔차를 $\varphi_k(A)^2r_0$ 로 두는 것이 **CGS(conjugate gradient squared)** 이고, 수렴하면 빠르지만 오르내림도 제곱으로 커진다[^4]. **BiCGSTAB(biconjugate gradient stabilized)** 은 잔차를 다음 꼴로 둔다[^5].
+$\tilde r_k$ 는 $\varphi_k$ 의 계수를 정하는 데만 쓰이므로, $\tilde r_k^{\mathsf T}r_k=\tilde r_0^{\mathsf T}\varphi_k(A)^2r_0$ 처럼 $A$ 의 다항식만으로 다시 쓸 수 있다. 이 식을 그대로 써서 잔차를 $\varphi_k(A)^2r_0$ 로 두는 것이 **CGS(conjugate gradient squared)** 이고, 수렴하면 빠르지만 오르내림도 제곱으로 커진다[^4]. [BiCGSTAB](bicgstab.md)(biconjugate gradient stabilized)은 잔차를 다음 꼴로 둔다[^5].
 
 $$
 r_k=\psi_k(A)\varphi_k(A)r_0,\qquad \psi_k(z)=(1-\omega_1z)(1-\omega_2z)\cdots(1-\omega_kz)
@@ -147,5 +147,6 @@ $\omega_k$ 는 그 걸음에서 잔차의 길이를 최소화하는 값이다. �
 ## 더 알아보기
 
 - [준최소 잔차법](quasi-minimal-residual.md)
+- [BiCGSTAB](bicgstab.md)
 
 #linear_algebra #algorithms #computation
