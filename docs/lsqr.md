@@ -73,5 +73,6 @@ $\lambda\gt 0$ 에 대해 $\min_x\Vert Ax-b\Vert^2+\lambda^2\Vert x\Vert^2$ 는 
 ## 더 알아보기
 
 - [LSMR](lsmr.md)
+- [스케치 전처리](sketch-and-precondition.md)
 
 #linear_algebra #algorithms #optimization

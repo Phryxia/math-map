@@ -70,7 +70,7 @@ $n=10^7$, $d=100$, $\varepsilon=1/2$ 에서 QR 분해는 $nd^2=10^{11}$ 정도�
 
 # 활용
 
-- 큰 최소제곱 문제. [선형회귀](linear-regression.md)의 계획행렬이 행이 아주 많을 때 스케치하고 풀기로 근사 해를 얻는다. 더 정확한 해가 필요하면 $SA$ 의 QR 분해에서 얻은 $R$ 을 전처리로 써서 [LSQR](lsqr.md)을 돌린다. $AR^{-1}$ 의 조건수가 $\sqrt{(1+\varepsilon)/(1-\varepsilon)}$ 이하라서 반복 수가 $n$ 과 상관없이 작다[^3].
+- 큰 최소제곱 문제. [선형회귀](linear-regression.md)의 계획행렬이 행이 아주 많을 때 스케치하고 풀기로 근사 해를 얻는다. 더 정확한 해가 필요하면 [스케치 전처리](sketch-and-precondition.md)로 $SA$ 의 QR 분해에서 얻은 $R$ 을 전처리로 써서 [LSQR](lsqr.md)을 돌린다. $AR^{-1}$ 의 조건수가 $\sqrt{(1+\varepsilon)/(1-\varepsilon)}$ 이하라서 반복 수가 $n$ 과 상관없이 작다[^3].
 - 저계수 근사. [무작위 특이값 분해](randomized-svd.md)의 시험 행렬 $\Omega$ 자리에 CountSketch 나 무작위 [Walsh–Hadamard 변환](walsh-hadamard-transform.md)을 쓰면 $A\Omega$ 의 계산이 빨라진다[^3].
 - 자료 흐름. CountSketch 는 들어오는 성분마다 한 행에 부호를 붙여 더하기만 하므로, [Count-Min 스케치](count-min-sketch.md)처럼 행렬을 저장하지 않고 $SA$ 를 갱신한다.
 
@@ -89,5 +89,6 @@ $n=10^7$, $d=100$, $\varepsilon=1/2$ 에서 QR 분해는 $nd^2=10^{11}$ 정도�
 ## 더 알아보기
 
 - [레버리지 점수 표본추출](leverage-score-sampling.md)
+- [스케치 전처리](sketch-and-precondition.md)
 
 #linear_algebra #algorithms #probability #statistics
