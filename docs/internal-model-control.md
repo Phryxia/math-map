@@ -78,7 +78,7 @@ $\theta=0$ 이면 직관 절의 PI 제어기다. Skogestad 는 $\lambda=\theta$ 
 
 - 공정 제어의 PI·PID 조율. 계단 응답에서 이득 $K$, 시정수 $\tau$, 지연 $\theta$ 를 읽고 위 규칙에 원하는 $\lambda$ 를 넣어 이득을 정한다[^3].
 - 지연이 긴 공정. 지연을 뒤집지 않고 $T$ 에 남기는 설계가 Smith 예측기와 같은 구조를 준다.
-- 모형 예측 제어와의 비교. 측정값과 모형 출력의 차이를 외란으로 보고 예측에 더하는 처리가 모형 예측 제어(model predictive control)의 외란 모형과 같다.
+- [모형 예측 제어](model-predictive-control.md)와의 비교. 측정값과 모형 출력의 차이를 외란으로 보고 예측에 더하는 처리가 모형 예측 제어(model predictive control)의 외란 모형과 같다.
 
 [^1]: M. Morari, E. Zafiriou, Robust Process Control, Prentice Hall, 1989.
 

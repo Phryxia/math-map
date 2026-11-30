@@ -72,7 +72,7 @@ $$
 
 - [서포트 벡터 머신](support-vector-machine.md)의 쌍대 문제는 상자 제약과 등식 하나가 있는 볼록 이차 계획이다.
 - [평균-분산 포트폴리오](mean-variance-portfolio.md). 자산 수익률의 공분산행렬이 $Q$ 이고, 기대수익의 하한과 비중의 합이 $1$ 이라는 제약 아래 분산을 최소화한다.
-- [선형 이차 조절기](linear-quadratic-regulator.md)에 입력의 상한을 더한 모형 예측 제어는 시점마다 이차 계획을 푼다.
+- [선형 이차 조절기](linear-quadratic-regulator.md)에 입력의 상한을 더한 [모형 예측 제어](model-predictive-control.md)는 시점마다 이차 계획을 푼다.
 - [선형 상보성 문제](linear-complementarity.md)는 볼록 이차 계획의 KKT 조건을 $x$ 와 $\lambda$ 의 상보성으로 다시 쓴 꼴이다.
 - 비선형 제약 최적화의 [순차 이차 계획법](sequential-quadratic-programming.md)은 현재 점에서 목적함수를 이차식으로, 제약을 일차식으로 근사한 이차 계획을 매 걸음 푼다.
 
@@ -90,5 +90,6 @@ $$
 - [순차 이차 계획법](sequential-quadratic-programming.md)
 - [등위 회귀](isotonic-regression.md)
 - [제어 장벽 함수](control-barrier-functions.md)
+- [모형 예측 제어](model-predictive-control.md)
 
 #optimization #linear_algebra
