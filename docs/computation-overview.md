@@ -218,7 +218,7 @@ graph TD
   - [Bourgain 매장 정리](bourgain-embedding-theorem.md): 점 n 개의 거리 공간을 무작위 점 집합까지의 거리를 좌표로 삼아 ℓ₁ 과 ℓ₂ 에 왜곡 O(log n) 으로 옮기는 정리, Fréchet 좌표, O(log² n) 차원, Expander 그래프의 Ω(log n) 하한
     - [확률적 나무 매장](probabilistic-tree-embedding.md): 거리를 줄이지 않는 나무들 위의 분포로 평균 왜곡 O(log n) 을 얻는 FRT 정리, 무작위 순서와 반지름의 계층 분해, 고리의 간선 하나를 지우는 예, 근사 알고리즘과 망각 경로 배정
   - [음형 거리](negative-type-metrics.md): 거리의 제곱이 Euclid 거리의 제곱으로 적히는 거리, 둔각이 없는 점 배치, ℓ₁ 거리의 포함, Goemans–Linial 추측의 반례, Arora–Lee–Naor 매장과 ARV 구조 정리
-- [빠른 다중극 방법](fast-multipole-method.md): 입자 N 개의 퍼텐셜 합을 사분 나무의 다중극 전개와 국소 전개로 O(N) 에 근사하는 알고리즘, 전개의 오차 상한, 전개의 이동, Barnes–Hut 알고리즘과의 관계. 선형대수 개관의 계층 행렬과 해석 개관의 Green 함수를 먼저 읽는다
+- [빠른 다중극 방법](fast-multipole-method.md): 입자 N 개의 퍼텐셜 합을 사분 나무의 다중극 전개와 국소 전개로 O(N) 에 근사하는 알고리즘, 전개의 오차 상한, 전개의 이동. 선형대수 개관의 계층 행렬과 해석 개관의 Green 함수를 먼저 읽는다
 
 ## 자료구조
 
@@ -229,6 +229,7 @@ graph TD
 - [서로소 집합 자료구조](union-find.md): 경로 압축과 랭크 병합, 역 Ackermann 함수 상한
 - [균형 이진 탐색 트리](balanced-binary-search-trees.md): 회전으로 높이를 로그로 유지하는 조건과 분할상환 분석
   - [k-d 트리](k-d-trees.md): 좌표를 번갈아 기준으로 삼아 점을 반씩 가르는 이진 트리, 직교 범위 질의 $O(n^{1-1/k}+m)$ 과 최근접 이웃 질의
+    - [Barnes–Hut 알고리즘](barnes-hut-algorithm.md): 먼 별 무리를 질량중심 한 점으로 바꾸는 사분 나무 위의 중력 근사, 여는 조건, 질량중심 근사의 제곱 오차, O(N log N) 계산량, 빠른 다중극 방법과의 비교
   - [범위 트리](range-trees.md): x 순 탐색 트리의 마디마다 y 순 배열을 붙여 직교 범위 질의를 $O(\log^2 n+m)$ 에 한다. 분수 연쇄로 $O(\log n+m)$
   - [구간 트리](interval-trees.md): 왼쪽 끝점을 키로 한 탐색 트리의 마디마다 부분 트리의 가장 큰 오른쪽 끝점을 적어 겹치는 구간을 찾는다
   - [Bentley–Ottmann 알고리즘](bentley-ottmann.md): 세로선을 쓸며 이웃한 선분끼리만 교차를 확인해 교점 k 개를 O((n+k) log n) 에 모두 찾는다. 사건 큐와 상태 트리, 교점 존재 판정과 단순 다각형 판정

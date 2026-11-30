@@ -78,7 +78,7 @@ $$
 
 # 활용
 
-- 입자 시뮬레이션. 중력의 $N$ 체 문제와 분자동역학의 Coulomb 힘을 시간 단계마다 $O(N)$ 으로 계산한다. 전개의 첫 항만 쓰고 상자의 중심 하나로 모으는 방법이 Barnes–Hut 알고리즘(Barnes–Hut algorithm)이고 계산량은 $O(N\log N)$ 이다.
+- 입자 시뮬레이션. 중력의 $N$ 체 문제와 분자동역학의 Coulomb 힘을 시간 단계마다 $O(N)$ 으로 계산한다. 전개의 첫 항만 쓰고 상자의 중심 하나로 모으는 방법이 [Barnes–Hut 알고리즘](barnes-hut-algorithm.md)이고 계산량은 $O(N\log N)$ 이다.
 - 적분방정식. [Green 함수](greens-function.md)를 커널로 하는 경계 적분방정식을 반복법으로 풀 때, 반복마다 필요한 행렬-벡터 곱을 빠른 다중극 방법으로 한다.
 - 3차원 문제. 커널이 $1/\vert x-y\vert$ 이면 다중극 전개가 [구면조화함수](spherical-harmonics.md)의 전개가 되고, 항의 수가 $p^2$ 개로 는다.
 - [Gauss 과정](gaussian-processes.md)과 커널 방법. 매끄러운 커널 행렬과 벡터의 곱을 같은 나무 구조로 빠르게 한다.

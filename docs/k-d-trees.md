@@ -130,6 +130,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Barnes–Hut 알고리즘](barnes-hut-algorithm.md)
 
 #data_structures #algorithms #computation
