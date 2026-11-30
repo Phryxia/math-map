@@ -95,7 +95,7 @@ $$
 
 ## 판정의 복잡도
 
-완전 단일모듈성은 다항시간에 판정된다. Seymour 분해 정리(Seymour decomposition theorem)에 따르면 완전 단일모듈 행렬은 모두 네트워크 행렬(network matrix), 그 전치, 두 예외 행렬에서 1-합, 2-합, 3-합을 되풀이해 얻어진다. 이 분해를 찾는 알고리즘이 다항시간에 돈다.[^3]
+완전 단일모듈성은 다항시간에 판정된다. Seymour 분해 정리(Seymour decomposition theorem)는 [정칙 matroid](regular-matroids.md)의 분해 정리이고, 행렬로 쓰면 완전 단일모듈 행렬은 모두 네트워크 행렬(network matrix), 그 전치, 두 예외 행렬에서 1-합, 2-합, 3-합을 되풀이해 얻어진다. 이 분해를 찾는 알고리즘이 다항시간에 돈다.[^3]
 
 # 활용
 
