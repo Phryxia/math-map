@@ -72,7 +72,7 @@ $$
 
 ## 구간 추정의 오차
 
-고윳값이 $\lbrack a,b\rbrack$ 밖에 있으면 그 방향에서 $\vert p_k(\lambda)\vert$ 는 $1$ 보다 커질 수 있다. $\lambda\gt b$ 이면 $(b+a-2\lambda)/(b-a)\lt -1$ 이고 Chebyshev 다항식은 $\lbrack -1,1\rbrack$ 밖에서 지수적으로 커지므로, 큰 고윳값을 작게 잡으면 반복이 발산한다. $b$ 는 [거듭제곱법](power-iteration.md)이나 [Gershgorin 원판 정리](gershgorin-circle-theorem.md)로 위에서 어림한다. 비대칭 행렬에서는 구간 대신 고윳값을 둘러싼 타원을 쓴다[^2].
+고윳값이 $\lbrack a,b\rbrack$ 밖에 있으면 그 방향에서 $\vert p_k(\lambda)\vert$ 는 $1$ 보다 커질 수 있다. $\lambda\gt b$ 이면 $(b+a-2\lambda)/(b-a)\lt -1$ 이고 Chebyshev 다항식은 $\lbrack -1,1\rbrack$ 밖에서 지수적으로 커지므로, 큰 고윳값을 작게 잡으면 반복이 발산한다. $b$ 는 [거듭제곱법](power-iteration.md)이나 [Gershgorin 원판 정리](gershgorin-circle-theorem.md)로 위에서 어림한다. 비대칭 행렬에서는 구간 대신 고윳값을 둘러싼 타원을 쓰는 [비대칭 Chebyshev 반복](nonsymmetric-chebyshev-iteration.md)이 있다[^2].
 
 # 활용
 
@@ -94,5 +94,6 @@ $$
 ## 더 알아보기
 
 - [다항식 전처리](polynomial-preconditioning.md)
+- [비대칭 Chebyshev 반복](nonsymmetric-chebyshev-iteration.md)
 
 #linear_algebra #algorithms #computation #analysis
