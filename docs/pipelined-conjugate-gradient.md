@@ -134,6 +134,7 @@ $Ap_{k-1}=(r_{k-1}-r_k)/\alpha_{k-1}$ 이고 잔차끼리 직교하므로 $r_k^{
 - 분산 메모리 계산기의 큰 대칭 양정부호 계. [유한요소법](finite-element-method.md)으로 만든 강성행렬처럼 프로세서 수천 개에 나눠 푸는 계에서 쓴다. 과학 계산 라이브러리 PETSc(Portable, Extensible Toolkit for Scientific Computation)의 Krylov 풀이 모음에 잔차 바꾸기 판과 함께 들어 있다.
 - 전처리와의 결합. [전처리](preconditioning.md) 행렬 $M$ 을 쓰는 판에서는 $M^{-1}r_k$ 와 $M^{-1}w_k$ 를 점화식으로 갱신하고, 전처리 적용과 곱을 축약과 동시에 한다[^2]. 반복 하나의 시간은 축약 시간과, 곱과 전처리 적용을 더한 시간 가운데 긴 쪽이다.
 - [다항식 전처리](polynomial-preconditioning.md)와의 비교. 다항식 전처리는 곱 여러 번마다 축약을 한 번만 하도록 축약의 횟수를 줄이고, 파이프라인 판은 축약을 곱과 동시에 진행한다. 두 방법은 함께 쓸 수 있다.
+- [s 단계 공액기울기법](s-step-conjugate-gradient.md)과의 비교. s 단계 판은 반복 s 번의 축약을 한 번으로 묶어 축약의 횟수를 줄이고, 파이프라인 판은 반복마다 축약을 한 번 하되 곱과 동시에 진행한다.
 - 비대칭 계. [GMRES](gmres.md)(generalized minimal residual method)의 Arnoldi 직교화에도 같은 방법으로 곱과 축약을 겹친 파이프라인 GMRES 가 있다[^5].
 
 [^1]: A. T. Chronopoulos and C. W. Gear, "s-step iterative methods for symmetric linear systems", *Journal of Computational and Applied Mathematics* 25 (1989), 153–168.
