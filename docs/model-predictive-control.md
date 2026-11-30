@@ -83,6 +83,6 @@ $\mathcal U$, $\mathcal X$, $\mathcal X_f$ 가 다면체이면 첫 입력 $w_0$ 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [관 기반 모형 예측 제어](tube-based-mpc.md)
 
 #optimization #linear_algebra #signal_processing
