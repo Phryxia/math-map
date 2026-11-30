@@ -88,6 +88,6 @@ $\ell_1$ 노름에서는 같은 정리가 성립하지 않는다. 왜곡 $D\gt 1
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [부분공간 매장](subspace-embeddings.md)
 
 #algorithms #probability #machine_learning

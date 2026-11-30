@@ -218,6 +218,10 @@ $$
 - [분산분석](analysis-of-variance.md)
 - [도구변수](instrumental-variables.md)
 
+### 큰 자료의 계산
+
+- [부분공간 매장](subspace-embeddings.md)
+
 ### 예측오차의 평가
 
 - [편향-분산 분해](bias-variance-decomposition.md)

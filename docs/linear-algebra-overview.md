@@ -204,6 +204,7 @@ graph TD
   - [확률적 PCA](probabilistic-pca.md)(principal component analysis): 같은 부분공간을 잠재변수 모형의 최대가능도해로 얻는 구성
   - [커널 PCA](kernel-pca.md): 특징사상의 내적만으로 곡면 위의 데이터를 다루는 확장
 - [선형회귀](linear-regression.md): 사영으로 푸는 최소제곱 추정과 정규방정식
+  - [부분공간 매장](subspace-embeddings.md): 부분공간 안의 모든 벡터의 길이를 거의 지키며 행을 줄이는 무작위 행렬, Gauss 스케치와 CountSketch, 스케치하고 풀기의 오차, 필요한 행의 수, 최소제곱 전처리. Johnson–Lindenstrauss 보조정리(계산 개관)를 먼저 읽는다
 - [이산 Fourier 변환](fourier.md): 순환 이동을 대각화하는 기저와 그 계수
   - [Toeplitz 행렬](toeplitz-matrices.md): 대각선마다 성분이 같은 행렬, 순환행렬에 넣어 계산하는 빠른 곱, 기호와 Szegő 정리
 - [Hutchinson 대각합 추정량](hutchinson-trace-estimator.md): ±1 벡터의 이차형식 평균으로 행렬-벡터 곱만 써서 대각합을 추정하는 방법, 대각 밖 성분이 정하는 분산과 Hutch++
