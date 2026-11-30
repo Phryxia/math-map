@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T16:49:44.914Z",
-  "nextSeq": 3478,
+  "savedAt": "2026-11-30T21:02:15.967Z",
+  "nextSeq": 3484,
   "items": [
     {
       "id": "3e6e98f8",
@@ -4444,14 +4444,6 @@
       "seq": 3379
     },
     {
-      "id": "73de0513",
-      "title": "Paley 토너먼트·준무작위 군·지표합 축의 남은 후속 (2026-11-27 셋째)",
-      "priority": 10,
-      "note": "#graph_theory #combinatorics #number_theory #group_theory. 옛 cff9fd7f, 391f3b18, a7bf0678. 2026-11-27 회차에 least-quadratic-nonresidue(부모 burgess-bound)를, 셋째 회차에 least-primitive-root(부모 primitive-roots, least-quadratic-nonresidue)를 썼다. 남은 후보: 준무작위 토너먼트(Chung–Graham 1991), Paley 그래프의 클릭 수 하한, Landazuri–Seitz 의 최소 차수 표(quasirandom-groups 활용 절), 합성수 법의 Burgess 한계(r ≤ 3 제한, 출처 확인 먼저), 원시근인 소수 원시근의 상한(least-primitive-root 의 확장, 출처 확인 먼저).",
-      "createdAt": "2026-11-27T16:48:09.229Z",
-      "seq": 3380
-    },
-    {
       "id": "5ccebd44",
       "title": "tutte-embedding·원 채움 축의 남은 후속 (2026-11-28 둘째)",
       "priority": 10,
@@ -4532,14 +4524,6 @@
       "seq": 3440
     },
     {
-      "id": "3f725c1b",
-      "title": "그래프 준동형, 스핀계, 제약 만족 문제의 남은 후속 (2026-11-29)",
-      "priority": 10,
-      "note": "#graph_theory #probability #complexity. 옛 0a9e75ca, 90aafb92, 4506a467, 4e9978a3, 48aa1ecc, cdd78208, 81a36947. 2026-11-23 회차에 counting-csp-dichotomy(부모 constraint-satisfaction-problems, counting-complexity)를 썼다. 2026-11-29 회차에 spectral-independence(부모 glauber-dynamics, weitz-algorithm)를 썼다. 남은 후보: CSP 의 국소 일관성과 유계 폭(Barto–Kozik; 부모 constraint-satisfaction-problems), Holant 문제와 정합 게이트(부모 counting-csp-dichotomy, kasteleyn-theorem). counting-csp-dichotomy 보강 거리: Dyer–Richerby 의 강한 균형 조건을 예 하나로 보이기(원 논문 확인 먼저). ls docs 로 먼저 확인. 같은 회차에 raghavendra-theorem(부모 unique-games, constraint-satisfaction-problems, max-cut)도 썼다.",
-      "createdAt": "2026-11-29T12:54:38.461Z",
-      "seq": 3441
-    },
-    {
       "id": "24a9b052",
       "title": "계산기하 Voronoi·LP 형 문제·미술관 정리·직선 골격의 남은 후속 (2026-11-29 셋째 갱신)",
       "priority": 10,
@@ -4588,20 +4572,36 @@
       "seq": 3474
     },
     {
-      "id": "b141b77d",
-      "title": "정칙 matroid 의 후속",
+      "id": "824bd176",
+      "title": "정칙·이진·삼진 matroid 의 남은 후속",
       "priority": 10,
-      "note": "#combinatorics #linear_algebra. 2026-11-30 회차에 regular-matroids(부모 matroids, totally-unimodular-matrices)를 썼다(옛 f7206256 의 마지막 후보 (a)). 리프다. 후보: 이진 matroid 를 따로 둘지(Tutte 의 U_{2,4} 금지 마이너는 matroids 의 금지된 마이너 절에 있다), Seymour 의 matroid 흐름과 정칙 matroid 의 nowhere-zero 흐름(seymour-6-flow-theorem 과의 관계), totally-unimodular-matrices 98 줄의 Seymour 분해 정리 문장에서 regular-matroids 로 본문 링크를 걸지 판정. 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
-      "createdAt": "2026-11-30T16:45:38.812Z",
-      "seq": 3475
+      "note": "#combinatorics #linear_algebra. 옛 b141b77d. 2026-11-30 회차에 binary-matroids 와 ternary-matroids(둘 다 부모 matroids, finite-fields)를 썼고 totally-unimodular-matrices 의 Seymour 분해 문장에서 regular-matroids 로 링크했다. 남은 후보: Seymour 의 matroid 흐름과 정칙 matroid 의 nowhere-zero 흐름(seymour-6-flow-theorem 과의 관계), ternary-matroids 를 regular-matroids 의 부모로 둘지(그러면 부모가 넷이 되어 matroids 를 빼야 한다). 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
+      "createdAt": "2026-11-30T20:44:09.661Z",
+      "seq": 3479
     },
     {
-      "id": "ad8cd647",
-      "title": "모형 예측 제어의 후속",
+      "id": "e814d1e6",
+      "title": "Paley 토너먼트·준무작위 군·지표합 축의 남은 후속 (2026-11-30)",
       "priority": 10,
-      "note": "#optimization #linear_algebra. 2026-11-30 회차에 model-predictive-control(부모 linear-quadratic-regulator, quadratic-programming)을 썼다(리프, 옛 5f0d1d08 의 후보 하나). 후보: 명시적 MPC 와 다매개변수 이차 계획을 따로 둘지(Bemporad–Morari–Dua–Pistikopoulos 2002), 관 기반 강건 MPC(Mayne–Seron–Raković 2005), 경제적 MPC. 5f0d1d08 의 note 에서 모형 예측 제어 후보는 닫혔다. 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
-      "createdAt": "2026-11-30T16:49:29.319Z",
-      "seq": 3477
+      "note": "#graph_theory #combinatorics #number_theory #group_theory. 옛 73de0513, cff9fd7f, 391f3b18, a7bf0678(id 가 quasirandom-tournaments 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-30 회차에 quasirandom-tournaments(부모 tournaments, quasirandom-graphs)를 썼다. 남은 후보: Paley 그래프의 클릭 수 하한, Landazuri–Seitz 의 최소 차수 표(quasirandom-groups 활용 절), 합성수 법의 Burgess 한계(r ≤ 3 제한, 출처 확인 먼저), 원시근인 소수 원시근의 상한(least-primitive-root 의 확장, 출처 확인 먼저), 한 부분 토너먼트의 수로 준무작위성이 강제되는 토너먼트(Coregliano–Razborov, Bucić–Long–Shapira–Sudakov; 출처 확인 먼저).",
+      "createdAt": "2026-11-30T20:48:35.606Z",
+      "seq": 3480
+    },
+    {
+      "id": "7668f4eb",
+      "title": "그래프 준동형, 스핀계, 제약 만족 문제의 남은 후속 (2026-11-30)",
+      "priority": 10,
+      "note": "#graph_theory #probability #complexity. 옛 3f725c1b, 0a9e75ca, 90aafb92, 4506a467, 4e9978a3, 48aa1ecc, cdd78208, 81a36947(id 가 local-consistency 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-30 회차에 local-consistency(부모 constraint-satisfaction-problems; 경로 일관성, (k, l)-일관성, Barto–Kozik 정리, 법 2 일차방정식)를 썼다. 남은 후보: Holant 문제와 정합 게이트(부모 counting-csp-dichotomy, kasteleyn-theorem). counting-csp-dichotomy 보강 거리: Dyer–Richerby 의 강한 균형 조건을 예 하나로 보이기(원 논문 확인 먼저). local-consistency 보강 거리: Larose–Zádori 의 필요조건 방향(형 1, 2 생략)을 출처와 함께. ls docs 로 먼저 확인.",
+      "createdAt": "2026-11-30T20:56:10.578Z",
+      "seq": 3482
+    },
+    {
+      "id": "bb79f03a",
+      "title": "모형 예측 제어의 남은 후속 (2026-11-30 둘째)",
+      "priority": 10,
+      "note": "#optimization #linear_algebra. 옛 ad8cd647, e2501973(id 가 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-30 회차에 tube-based-mpc(부모 model-predictive-control)와 moving-horizon-estimation(부모 kalman-filter, quadratic-programming)을 썼다. 명시적 MPC 는 model-predictive-control 의 명시적 해 절로 있다. 남은 후보: 경제적 MPC(소산성과 회전 비용, Diehl–Amrit–Rawlings 2011; 출처 확인 먼저), 확률적 MPC 와 기회 제약. moving-horizon-estimation 보강 거리: 도착 비용을 Kalman 공분산으로 갱신하는 방식과 평활 갱신의 차이.",
+      "createdAt": "2026-11-30T21:01:33.122Z",
+      "seq": 3483
     },
     {
       "id": "dfb3e493",
