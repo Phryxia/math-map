@@ -68,6 +68,8 @@ $\mathcal U$, $\mathcal X$, $\mathcal X_f$ 가 다면체이면 첫 입력 $w_0$ 
 - 공정 제어. 화학 공장과 정유 공장에서 밸브 개도와 온도의 상한을 지키며 여러 입출력을 함께 다루는 데 쓰인다[^3].
 - 차량과 로봇. 조향각, 가속도, 차선 경계를 조건으로 두고 경로를 따라가게 한다. 시각마다 푸는 이차 계획은 [내점법](interior-point-method.md)이나 활성 집합법(active set method)으로 푼다.
 - [내부 모형 제어](internal-model-control.md)와의 관계. 측정값과 모형 출력의 차이를 외란으로 보고 예측에 더하는 처리가 두 방법에 같이 들어 있다.
+- 유계 외란. 외란이 상태를 계속 밀면 예측대로 제약 경계에 둔 상태가 경계를 넘는다. [관 기반 모형 예측 제어](tube-based-mpc.md)는 외란이 만들 수 있는 어긋남만큼 제약을 조여 이 문제를 푼다.
+- 상태 추정. 측정한 상태 대신 추정값을 쓸 때, 지난 $N$ 걸음의 측정값으로 같은 꼴의 이차 계획을 푸는 [이동 구간 추정](moving-horizon-estimation.md)을 짝으로 쓴다.
 - 명시적 해는 조각과 이득을 미리 계산해 표로 저장하므로, 계산 자원이 적은 장치에서 최적화 없이 표를 찾아 입력을 낸다.
 
 [^1]: D. Q. Mayne, J. B. Rawlings, C. V. Rao, P. O. M. Scokaert, "Constrained model predictive control: stability and optimality", *Automatica* 36 (2000), 789–814.
