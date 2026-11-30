@@ -48,9 +48,9 @@ function estimate(M: Uint8Array): number {
 
 예. $m=4$ 이고 레지스터가 $(3,2,4,2)$ 이면 합은 다음과 같다.
 
-$
+$$
 \sum_{j=0}^{3}2^{-M\lbrack j\rbrack}=\frac18+\frac14+\frac1{16}+\frac14=\frac{11}{16}
-$
+$$
 
 $\alpha\_m$ 을 곱하기 전의 값은 $16\cdot\frac{16}{11}\approx 23$ 이다.
 
