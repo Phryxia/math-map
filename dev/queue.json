@@ -1,24 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T04:59:09.337Z",
-  "nextSeq": 3465,
+  "savedAt": "2026-11-30T09:03:14.553Z",
+  "nextSeq": 3471,
   "items": [
-    {
-      "id": "89e82bdb",
-      "title": "JS 문자열 리터럴이 수식의 백슬래시를 먹는 사고와 $$ 가 $ 로 줄어든 블록의 검사",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 2026-11-09 회차에 두 사고를 찾아 고쳤다. (1) 10-31 부터 11-05 사이 rule #7 직관 재작성 커밋들이 교정문을 백슬래시 이스케이프가 해석되는 JS 문자열 리터럴로 넣어, \\ne 가 줄바꿈+e, \\to 와 \\tfrac 와 \\thinspace 가 탭, \\vert 가 수직탭, \\rbrace 가 CR 이 되고 \\mathbb \\lambda \\chi \\le 같은 명령은 백슬래시만 사라졌다(picard-theorems, kl-divergence, artin-l-functions, euler-characteristic, laplace-transform). (2) 10-30 부터 11-09 사이 커밋들이 블록 구분자 $$ 를 $ 하나로 줄였다(class-field-theory, euler-systems, expander-graphs, fields, finite-fields, modular-forms, z-transform, 메모 b699c20d 의 String.replace 사고 재발). render-check, validate, 검사 여섯이 둘 다 잡지 못했다. 검사 셋. 제어문자: grep -lP \"[\\t\\r\\x0b\\x0c\\x08]\" docs/*.md. 홀로 선 $ 줄: awk 로 코드블록 밖에서 ^\\s*\\$\\s*$ 인 줄. 줄 안 $ 개수 홀수: $$ 와 \\$ 를 지운 뒤 $ 수가 홀수인 줄. 교정문은 String.raw 나 따옴표 친 heredoc 파일로 넣고, 넣은 뒤 git diff -U0 의 + 줄에서 백슬래시 수가 - 줄보다 줄지 않았는지 본다. 같은 회차에 post-correspondence-problem 의 a\\cdot b\\cdot ca 가 acdot bcdot ca 로 남은 것을 늦게 찾았다. 명령 이름 앞에 글자가 붙으면 (?<![\\\\a-zA-Z]) 꼴 검사가 놓치므로, 수식 구간에서 \\text{..} \\mathrm{..} \\begin{..} \\end{..} 인자를 지운 뒤 (?<!\\\\[a-zA-Z]*)(cdot|frac|mathbb|lbrace|thinspace|...) 로 찾는다. 또 Node 템플릿 리터럴(String.raw 포함) 안의 ${ 는 보간이므로 ${\\det} 같은 수식은 따옴표 문자열로 이어 붙인다.",
-      "createdAt": "2026-11-09T16:48:40.735Z",
-      "seq": 2759
-    },
-    {
-      "id": "8c19dae3",
-      "title": "수식에 라틴 문자와 혼동되는 키릴·그리스 문자가 섞이는 사고",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 29차 회차에 jones-wenzl-idempotents 를 쓰다 개요의 $$ 블록에서 e_i 의 e 가 키릴 소문자 е(U+0435)로 들어갔다. 원문을 눈으로 보면 라틴 e 와 구별되지 않고 MathJax 는 이 글자를 명령으로도 변수로도 읽지 못해 식이 깨진다. 기존 검사 여섯 가지가 이것을 잡지 못한다. 검사법은 라틴과 모양이 같은 글자만 코드포인트로 거르는 것이다. 키릴 소문자 а е о р с у х і(U+0430 0435 043E 0440 0441 0443 0445 0456), 키릴 대문자 А В Е К М Н О Р С Т У Х(U+0410 0412 0415 041A 041C 041D 041E 0420 0421 0422 0423 0425), 그리스 ο Α Β Ε Η Ι Κ Μ Ν Ο Ρ Τ Χ(U+03BF 0391 0392 0395 0397 0399 039A 039C 039D 039F 03A1 03A4 03A7). 범위를 키릴 전체로 넓히면 안 된다. Tate-Shafarevich 군의 기호 Ш(U+0428)가 문서 9 개에서 정상 사용되고 transcendental-numbers 의 러시아어 학술지명도 정상이다. 새 문서나 보강한 문서를 쓴 회차에는 그 문서들에 좁힌 검사를 돌린다. 34차와 41차에 pop 이 이 항목을 꺼냈다. p100 상시 메모가 큐 머리에 모여 있어 2절 3단계의 pop 이 작업 아닌 항목을 집는다. 꺼냈으면 같은 제목과 note 로 다시 push 해 되돌리고, 작업은 list 에서 p50 이하의 실제 항목을 골라 remove 로 꺼낸다.",
-      "createdAt": "2026-11-13T08:42:11.553Z",
-      "seq": 2889
-    },
     {
       "id": "3e6e98f8",
       "title": "원격 claude/math 히스토리가 재작성되어 세션 시작 pull 이 실패하는 사고",
@@ -202,6 +186,22 @@
       "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 2026-11-05 여섯째 회차에 mertens-theorem 본문에 [Brun 정리](brun-theorem.md) 를 넣었는데 brun-theorem.md 가 저장소에 없었다(Brun 정리는 sieve-methods 의 한 절이다). node dev/graph.mjs validate 는 연관 문서 절의 간선만 보고 본문 링크의 대상 파일이 있는지는 보지 않아 통과했고, 그대로 push 되었다가 다음 커밋에서 고쳤다. 본문 링크를 새로 걸었으면 커밋 전에 다음을 돌려 출력이 없음을 확인한다: grep -ohE \"\\]\\([a-z0-9-]+\\.md\\)\" docs/*.md | sort -u | sed \"s/^](//; s/)$//\" | while read f; do [ -f docs/$f ] || echo 없음 $f; done. 스크립트로 만들어 달라는 요청을 겸한다(dev/ 는 고치지 않으므로 손 검사로 돈다).",
       "createdAt": "2026-11-29T20:35:35.526Z",
       "seq": 3447
+    },
+    {
+      "id": "480b5bc8",
+      "title": "JS 문자열 리터럴이 수식의 백슬래시를 먹는 사고와 $$ 가 $ 로 줄어든 블록의 검사",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 2026-11-09 회차에 두 사고를 찾아 고쳤다. (1) 10-31 부터 11-05 사이 rule #7 직관 재작성 커밋들이 교정문을 백슬래시 이스케이프가 해석되는 JS 문자열 리터럴로 넣어, \\ne 가 줄바꿈+e, \\to 와 \\tfrac 와 \\thinspace 가 탭, \\vert 가 수직탭, \\rbrace 가 CR 이 되고 \\mathbb \\lambda \\chi \\le 같은 명령은 백슬래시만 사라졌다(picard-theorems, kl-divergence, artin-l-functions, euler-characteristic, laplace-transform). (2) 10-30 부터 11-09 사이 커밋들이 블록 구분자 $$ 를 $ 하나로 줄였다(class-field-theory, euler-systems, expander-graphs, fields, finite-fields, modular-forms, z-transform, 메모 b699c20d 의 String.replace 사고 재발). render-check, validate, 검사 여섯이 둘 다 잡지 못했다. 검사 셋. 제어문자: grep -lP \"[\\t\\r\\x0b\\x0c\\x08]\" docs/*.md. 홀로 선 $ 줄: awk 로 코드블록 밖에서 ^\\s*\\$\\s*$ 인 줄. 줄 안 $ 개수 홀수: $$ 와 \\$ 를 지운 뒤 $ 수가 홀수인 줄. 교정문은 String.raw 나 따옴표 친 heredoc 파일로 넣고, 넣은 뒤 git diff -U0 의 + 줄에서 백슬래시 수가 - 줄보다 줄지 않았는지 본다. 같은 회차에 post-correspondence-problem 의 a\\cdot b\\cdot ca 가 acdot bcdot ca 로 남은 것을 늦게 찾았다. 명령 이름 앞에 글자가 붙으면 (?<![\\\\a-zA-Z]) 꼴 검사가 놓치므로, 수식 구간에서 \\text{..} \\mathrm{..} \\begin{..} \\end{..} 인자를 지운 뒤 (?<!\\\\[a-zA-Z]*)(cdot|frac|mathbb|lbrace|thinspace|...) 로 찾는다. 또 Node 템플릿 리터럴(String.raw 포함) 안의 ${ 는 보간이므로 ${\\det} 같은 수식은 따옴표 문자열로 이어 붙인다. 2026-11-30 회차에 hyperloglog, reservoir-sampling 의 $$ 가 $ 로 줄어든 블록을 다시 찾아 고쳤다.",
+      "createdAt": "2026-11-30T08:35:49.973Z",
+      "seq": 3465
+    },
+    {
+      "id": "0f9776e0",
+      "title": "수식에 라틴 문자와 혼동되는 키릴·그리스 문자가 섞이는 사고",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 29차 회차에 jones-wenzl-idempotents 를 쓰다 개요의 $$ 블록에서 e_i 의 e 가 키릴 소문자 е(U+0435)로 들어갔다. 원문을 눈으로 보면 라틴 e 와 구별되지 않고 MathJax 는 이 글자를 명령으로도 변수로도 읽지 못해 식이 깨진다. 기존 검사 여섯 가지가 이것을 잡지 못한다. 검사법은 라틴과 모양이 같은 글자만 코드포인트로 거르는 것이다. 키릴 소문자 а е о р с у х і(U+0430 0435 043E 0440 0441 0443 0445 0456), 키릴 대문자 А В Е К М Н О Р С Т У Х(U+0410 0412 0415 041A 041C 041D 041E 0420 0421 0422 0423 0425), 그리스 ο Α Β Ε Η Ι Κ Μ Ν Ο Ρ Τ Χ(U+03BF 0391 0392 0395 0397 0399 039A 039C 039D 039F 03A1 03A4 03A7). 범위를 키릴 전체로 넓히면 안 된다. Tate-Shafarevich 군의 기호 Ш(U+0428)가 문서 9 개에서 정상 사용되고 transcendental-numbers 의 러시아어 학술지명도 정상이다. 새 문서나 보강한 문서를 쓴 회차에는 그 문서들에 좁힌 검사를 돌린다. 34차와 41차에 pop 이 이 항목을 꺼냈다. p100 상시 메모가 큐 머리에 모여 있어 2절 3단계의 pop 이 작업 아닌 항목을 집는다. 꺼냈으면 같은 제목과 note 로 다시 push 해 되돌리고, 작업은 list 에서 p50 이하의 실제 항목을 골라 remove 로 꺼낸다.",
+      "createdAt": "2026-11-30T08:36:01.682Z",
+      "seq": 3466
     },
     {
       "id": "c4f40bdb",
@@ -4602,14 +4602,6 @@
       "note": "#linear_algebra #algorithms #computation. 옛 0c855734, 03c5ef91, 4a3c471a, 9895724d. 2026-11-30 회차에 pipelined-conjugate-gradient, s-step-conjugate-gradient(둘 다 부모 conjugate-gradient), saddle-point-preconditioning(부모 minres, schur-complement, preconditioning)을 썼다. Chronopoulos-Gear 판, 잔차 바꾸기, 행렬 거듭제곱 핵, 블록 삼각 전처리, 제약 전처리는 그 문서들의 절이다. SYMMLQ 는 minres 의 'SYMMLQ 와 특이 행렬' 절로 두고 따로 세우지 않는다(2026-11-30 판정). 남은 후보: GMRES 와 Chebyshev 반복을 잇는 혼합 방법(nonsymmetric-chebyshev-iteration 활용 절이 이름 없이 쓴다), 깊은 파이프라인 p(l)-CG(출처 확인 필요). 12.5 단계 검색 먼저.",
       "createdAt": "2026-11-30T04:58:57.146Z",
       "seq": 3463
-    },
-    {
-      "id": "a5eea44f",
-      "title": "무작위 수치선형대수 축의 남은 후속 (2026-11-30 둘째)",
-      "priority": 10,
-      "note": "#linear_algebra #algorithms #probability #statistics. 옛 e5906d45, 8f78e699, dd672f89, 5c366f75. 2026-11-30 회차에 randomized-nystrom-approximation, subspace-embeddings, leverage-score-sampling, subsampled-randomized-hadamard-transform, randomized-block-krylov 를 썼고, principal-component-analysis 에서 randomized-svd 로, matrix-completion 의 coherence 정의에서 leverage-score-sampling 으로 본문 링크를 걸었다. CountSketch 와 스케치하고 풀기는 subspace-embeddings 의 절, CUR 분해는 leverage-score-sampling 의 활용 항목이다. 남은 후보: 단일 통과 스케치로 일반 행렬을 근사하는 방법(Tropp-Yurtsever-Udell-Cevher), CUR 분해를 별도 문서로 둘지 판정, Blendenpik 과 LSRN 같은 스케치 전처리 최소제곱 풀이(subspace-embeddings 와 subsampled-randomized-hadamard-transform 의 활용 항목과 겹치는지 판정), Hutch++ 와 블록 Krylov 공간을 쓰는 대각합 추정(hutchinson-trace-estimator 아래, 출처 확인 필요). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-11-30T04:58:57.239Z",
-      "seq": 3464
     },
     {
       "id": "dfb3e493",
