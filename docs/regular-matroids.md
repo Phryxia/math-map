@@ -18,7 +18,7 @@
 
 ## 표현
 
-$E$ 위의 matroid $M$ 과 체 $\mathbb F$ 가 있다. 각 원소 $e\in E$ 에 벡터 $v_e\in\mathbb F^r$ 을 대응시켜, $E$ 의 부분집합이 $M$ 에서 독립인 것과 그 벡터들이 일차독립인 것이 동치이면 이 대응을 $M$ 의 $\mathbb F$ 위 **표현(representation)** 이라 한다. 벡터들을 열로 놓은 $r\times\lvert E\rvert$ 행렬로도 적는다. 두 원소 [유한체](finite-fields.md) $\mathbb F_2$ 위에서 표현되는 matroid 를 **이진 matroid(binary matroid)** 라 한다.
+$E$ 위의 matroid $M$ 과 체 $\mathbb F$ 가 있다. 각 원소 $e\in E$ 에 벡터 $v_e\in\mathbb F^r$ 을 대응시켜, $E$ 의 부분집합이 $M$ 에서 독립인 것과 그 벡터들이 일차독립인 것이 동치이면 이 대응을 $M$ 의 $\mathbb F$ 위 **표현(representation)** 이라 한다. 벡터들을 열로 놓은 $r\times\lvert E\rvert$ 행렬로도 적는다. 두 원소 [유한체](finite-fields.md) $\mathbb F_2$ 위에서 표현되는 matroid 가 [이진 matroid](binary-matroids.md)다.
 
 직관 절의 일곱 벡터가 정하는 matroid 를 **Fano matroid(Fano matroid)** $F_7$ 이라 한다. 원소 일곱 개에 계수는 $3$ 이고, 세 원소짜리 종속집합이 일곱 개다. 그 가운데 하나가 $\lbrace(1,1,0),(0,1,1),(1,0,1)\rbrace$ 이다.
 
@@ -92,6 +92,7 @@ $$
 ## 선수지식
 
 - [Matroid](matroids.md)
+- [이진 matroid](binary-matroids.md)
 - [완전 단일모듈 행렬](totally-unimodular-matrices.md)
 
 ## 더 알아보기

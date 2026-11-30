@@ -122,6 +122,7 @@ $M^\ast$ 의 계수는 $r^\ast(S)=\lvert S\rvert-r(E)+r(E\setminus S)$ 이고 $(
 
 ### 구조와 표현
 
+- [이진 matroid](binary-matroids.md)
 - [정칙 matroid](regular-matroids.md)
 - [Tutte 다항식](tutte-polynomial.md)
 - [Lorentzian 다항식](lorentzian-polynomials.md)
