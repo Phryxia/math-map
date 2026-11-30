@@ -156,6 +156,7 @@ graph TD
 - [Krylov 부분공간 방법](krylov-subspace-methods.md): 행렬-벡터 곱만 쓰는 반복법, 공액기울기법과 Lanczos 반복
   - [공액기울기법](conjugate-gradient.md): 서로 A-공액인 방향을 따라 이차함수를 최소화하는 반복, 확대 부분공간 정리와 Krylov 부분공간, √κ 수렴률, 비선형 판본
     - [LOBPCG](lobpcg.md): 근사 고유벡터, 전처리한 잔차, 앞 걸음 방향이 펼치는 공간에서 Rayleigh 몫을 최적화하는 고윳값 반복, Ritz 값의 단조성, 전처리 역반복과의 비교, 블록 판본
+    - [파이프라인 공액기울기법](pipelined-conjugate-gradient.md): 두 내적을 한 번의 전역 축약으로 모으고 그 축약을 다음 행렬-벡터 곱과 동시에 하는 공액기울기법, Chronopoulos–Gear 판, 정확한 산술에서의 동치, 반복 하나의 비용, 잔차 간극과 잔차 바꾸기
   - [Lanczos 반복](lanczos-iteration.md): 세 항 점화식으로 Krylov 기저와 삼중대각행렬을 만드는 반복, Ritz 값의 단조 수렴과 Chebyshev 상한, 직교성 손실, [Gauss 구적](gaussian-quadrature.md)
     - [암묵적 재시작 Arnoldi 방법](implicitly-restarted-arnoldi.md): 작은 Hessenberg 행렬의 이동 QR 걸음으로 원하지 않는 Ritz 값 쪽 성분을 지우고 다시 시작하는 고윳값 반복, 다항식 거르기, 정확한 이동, 잔차 판정, 잠금과 제거
       - [Krylov–Schur 방법](krylov-schur.md): Schur 분해의 재배열과 자르기로 재시작하는 고윳값 반복, Krylov 분해, 두꺼운 재시작 Lanczos, 암묵적 재시작과의 동치, 잔차와 잠금

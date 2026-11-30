@@ -134,6 +134,7 @@ $$
 ## 더 알아보기
 
 - [쌍공액기울기법](biconjugate-gradient.md)
+- [파이프라인 공액기울기법](pipelined-conjugate-gradient.md)
 - [LOBPCG](lobpcg.md)
 
 #linear_algebra #optimization #algorithms #computation
