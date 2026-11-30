@@ -139,6 +139,7 @@ $$
 - [앙상블 Kalman 필터](ensemble-kalman-filter.md)
 - [Kalman–Bucy 필터](kalman-bucy-filter.md)
 - [확장 Kalman 필터](extended-kalman-filter.md)
+- [이동 구간 추정](moving-horizon-estimation.md)
 
 ### 평활과 시계열
 

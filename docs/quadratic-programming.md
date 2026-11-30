@@ -91,5 +91,6 @@ $$
 - [등위 회귀](isotonic-regression.md)
 - [제어 장벽 함수](control-barrier-functions.md)
 - [모형 예측 제어](model-predictive-control.md)
+- [이동 구간 추정](moving-horizon-estimation.md)
 
 #optimization #linear_algebra
