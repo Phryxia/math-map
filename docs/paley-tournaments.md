@@ -67,7 +67,7 @@ $T_q$ 의 화살표 $x\to y$ 에 $1$, $y\to x$ 에 $-1$ 을 놓은 행렬 $Q$ �
 
 # 활용
 
-- [준무작위 그래프](quasirandom-graphs.md)의 토너먼트판. 어느 정점 집합에서나 화살표가 거의 고르게 나뉘는 토너먼트를 준무작위 토너먼트라 하고, Paley 토너먼트가 그 명시적인 예다[^6].
+- [준무작위 그래프](quasirandom-graphs.md)의 토너먼트판. 어느 정점 집합에서나 화살표가 거의 고르게 나뉘는 토너먼트를 [준무작위 토너먼트](quasirandom-tournaments.md)라 하고, Paley 토너먼트가 그 명시적인 예다[^6].
 - [Rosenfeld 추측](rosenfeld-conjecture.md). 정점 $n$ 개의 토너먼트가 방향을 정한 정점 $n$ 개의 경로를 모두 포함한다는 정리의 예외 셋 가운데 하나가 $T_7$ 이다.
 - [Hadamard 행렬](hadamard-matrices.md). $q\equiv 3\pmod 4$ 인 소수 거듭제곱 $q$ 마다 Paley 토너먼트가 차수 $q+1$ 의 반대칭 Hadamard 행렬을 준다.
 

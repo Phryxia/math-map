@@ -84,5 +84,6 @@ $o(1)$ 은 $n\to\infty$ 에서 $0$ 으로 가는 양이다. 개요의 이분 그
 ## 더 알아보기
 
 - [준무작위 군](quasirandom-groups.md)
+- [준무작위 토너먼트](quasirandom-tournaments.md)
 
 #combinatorics #graph_theory #probability

@@ -181,6 +181,7 @@ graph TD
   - [구성 모형](configuration-model.md): 차수열을 정해 반쪽 간선을 무작위로 짝짓는 그래프, 단순할 확률과 고른 분포, Molloy–Reed 거대 성분 판정과 두꺼운 꼬리 차수
   - [편향 Maker–Breaker 게임](biased-maker-breaker-games.md): Breaker 가 한 번에 b 개를 차지하는 게임의 문턱 편향, Beck 판정과 연결성·Hamilton 게임의 n/ln n, 랜덤 그래프 직관과 삼각형 게임의 √n
   - [준무작위 그래프](quasirandom-graphs.md): 간선 밀도와 네 칸 순환의 수가 무작위 그래프와 같은 그래프 열, 고윳값·불일치·부분 그래프 수와의 동치인 Chung–Graham–Wilson 정리
+    - [준무작위 토너먼트](quasirandom-tournaments.md): 어느 두 무리 사이의 승패도 거의 반반인 토너먼트 열, 일치 수의 합과 승패 행렬의 고윳값으로 하는 Chung–Graham 동치, Paley 토너먼트, 순위의 역전 수 하한
   - [Potts 모형](potts-model.md): 그래프의 정점에 색을 배정하는 분포, 무작위 클러스터 표현과 분배함수의 전개
   - [부울 함수의 Fourier 해석](boolean-fourier.md): 초입방체 위 함수의 Fourier 전개, 영향력과 잡음 민감도
     - [굽은 함수](bent-functions.md): Walsh 계수의 절댓값이 모두 2^(m/2) 인 함수, 비선형성의 상한, 미분의 균형과 Hadamard 차분집합, Maiorana–McFarland 구성

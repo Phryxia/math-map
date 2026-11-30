@@ -116,10 +116,16 @@ J. W. Moon 은 같은 논법으로 강연결 토너먼트의 모든 정점이 �
 
 ## 더 알아보기
 
+### 추측
+
 - [Seymour 두 번째 이웃 추측](seymour-second-neighborhood-conjecture.md)
 - [Sumner 보편 토너먼트 추측](sumner-universal-tournament-conjecture.md)
 - [Rosenfeld 추측](rosenfeld-conjecture.md)
+
+### 구성과 응용
+
 - [토너먼트 해](tournament-solutions.md)
 - [Paley 토너먼트](paley-tournaments.md)
+- [준무작위 토너먼트](quasirandom-tournaments.md)
 
 #graph_theory #combinatorics #algorithms
