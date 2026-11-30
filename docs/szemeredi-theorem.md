@@ -32,7 +32,7 @@ $$
 
 ## 정리와 van der Waerden 정리
 
-E. Szemerédi 가 1975 년에 이 정리를 증명했다[^1]. 길이 $3$ 의 경우는 K. F. Roth 가 1953 년에 먼저 증명했다[^2].
+E. Szemerédi 가 1975 년에 이 정리를 증명했다[^1]. 길이 $3$ 의 경우인 [등차수열의 Roth 정리](roth-theorem-arithmetic-progressions.md)는 K. F. Roth 가 1953 년에 먼저 증명했다[^2].
 
 [van der Waerden 정리](van-der-waerden-theorem.md)는 양의 정수를 유한 개의 색으로 칠하면 어느 한 색이 길이가 얼마든지 긴 등차수열을 포함한다는 정리다. 색이 유한 개이므로 상밀도가 양수인 색이 적어도 하나 있고, 이 정리가 그 색에 등차수열이 있음을 준다. 그래서 van der Waerden 정리가 따름정리로 나온다.
 
