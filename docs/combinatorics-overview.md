@@ -93,6 +93,7 @@ graph TD
   - [Heron–Rota–Welsh 추측](heron-rota-welsh-conjecture.md): matroid 특성다항식 계수의 로그 오목성, 채색 다항식과 축소 특성다항식, matroid 의 Chow 환에서 증명한 Hodge–Riemann 관계, Read 추측과 초평면 배열의 Betti 수
   - [이진 matroid](binary-matroids.md): 두 원소 체 위에서 표현되는 matroid, U₂,₄ 마이너와 회로·쌍대회로의 짝수 교차로 하는 판정, 기본 회로로 정해지는 표준 표현, 순환 공간과 이진 선형 부호
     - [정칙 matroid](regular-matroids.md): 모든 체 위에서 표현되는 matroid, 완전 단일모듈 행렬과 Fano matroid 로 하는 Tutte 의 특성화, 그래프와 쌍대그래프 matroid, Seymour 분해 정리, 행렬식으로 하는 기저 세기
+  - [삼진 matroid](ternary-matroids.md): 세 원소 체 위에서 표현되는 matroid, U₂,₅, U₃,₅, F₇ 과 그 쌍대를 금지 마이너로 하는 Reid–Bixby–Seymour 정리, 표현의 유일성, 이진이면서 삼진인 것과 정칙의 동치, Rota 추측
 - [Matroid 합 정리](matroid-union.md): 여러 matroid 의 독립집합을 합친 집합들의 계수 공식, 겹치지 않는 기저 k 개와 독립집합 k 개로 덮기의 판정, Nash-Williams–Tutte 정리와 수목도
   - [Shannon 전환 게임](shannon-switching-game.md): 간선을 차지하는 사람과 지우는 사람이 두 단자의 연결을 다투는 게임, 간선을 공유하지 않는 신장트리 두 개로 판정하는 Lehman 정리와 Bridg-It
   - [Matroid 교집합 정리](matroid-intersection.md): 두 matroid 의 공통 독립집합의 최대 크기를 주는 최소최대 공식, 쌍대와의 합으로 하는 증명과 증가 경로 알고리즘, König 정리와 무지개 신장트리
