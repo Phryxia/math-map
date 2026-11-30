@@ -119,5 +119,6 @@ $$
 
 - [전체 쌍대 정수성](total-dual-integrality.md)
 - [균형 행렬](balanced-matrices.md)
+- [정칙 matroid](regular-matroids.md)
 
 #optimization #linear_algebra #combinatorics #algorithms
