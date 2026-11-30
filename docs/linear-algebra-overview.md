@@ -164,6 +164,7 @@ graph TD
       - [Krylov–Schur 방법](krylov-schur.md): Schur 분해의 재배열과 자르기로 재시작하는 고윳값 반복, Krylov 분해, 두꺼운 재시작 Lanczos, 암묵적 재시작과의 동치, 잔차와 잠금
     - [조화 Ritz 값](harmonic-ritz-values.md): (A−σI)⁻¹ 의 Ritz 값의 역수로 정한 내부 고윳값 근사, 잔차 상한, 목표값 근처부터의 수렴, GMRES 잔차 다항식의 근
   - [행렬 함수의 Krylov 근사](krylov-approximation-of-matrix-functions.md): Krylov 기저 위에서 A 를 작은 Hessenberg 행렬로 줄여 f(A)b 를 계산하는 방법, Ritz 값에서의 보간 다항식, 대칭 행렬 지수의 오차 상한, 사후 오차 추정
+  - [무작위 블록 Krylov 방법](randomized-block-krylov.md): 무작위 특이값 분해의 거듭제곱 판본에서 중간 곱의 결과까지 모은 블록 Krylov 공간으로 상위 특이값을 근사하는 방법, 간격과 무관한 (1+ε) 상한, 정확도의 제곱근에 반비례하는 곱의 횟수, Chebyshev 다항식 논증
   - [GMRES](gmres.md): Arnoldi 기저 위에서 잔차의 길이를 최소화하는 비대칭 계의 반복, Givens 회전으로 갱신하는 Hessenberg 최소제곱 문제, 고윳값과 κ(V) 의 상한, 재시작의 정체
     - [MINRES](minres.md): Lanczos 기저 위에서 잔차를 최소화하는 대칭 부정부호 계의 반복, 두 구간 스펙트럼의 수렴률, 양정부호 전처리, SYMMLQ 와 MINRES-QLP
       - [LSMR](lsmr.md): 이중대각화 기저 위에서 정규방정식의 잔차 ‖Aᵀr‖ 를 최소화하는 최소제곱 반복, 정규방정식의 MINRES, 두 잔차의 단조 감소, LSQR 과의 비교

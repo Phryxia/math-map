@@ -158,10 +158,16 @@ $H_m$ 의 고윳값을 **Ritz 값(Ritz value)** 이라 하고 $A$ 의 고윳값 
 
 ## 더 알아보기
 
+### 연립일차방정식
+
 - [공액기울기법](conjugate-gradient.md)
-- [Lanczos 반복](lanczos-iteration.md)
 - [GMRES](gmres.md)
 - [전처리](preconditioning.md)
+
+### 고윳값, 특이값, 행렬 함수
+
+- [Lanczos 반복](lanczos-iteration.md)
 - [행렬 함수의 Krylov 근사](krylov-approximation-of-matrix-functions.md)
+- [무작위 블록 Krylov 방법](randomized-block-krylov.md)
 
 #linear_algebra #algorithms #optimization #computation
