@@ -120,5 +120,6 @@ $$
 - [편향 Maker–Breaker 게임](biased-maker-breaker-games.md)
 - [숨긴 클릭 문제](planted-clique.md)
 - [준무작위 그래프](quasirandom-graphs.md)
+- [1차 논리의 0-1 법칙](first-order-zero-one-law.md)
 
 #combinatorics #probability #graph_theory

@@ -73,6 +73,7 @@ graph TD
 - [모형론](model-theory.md): 구조와 논리식의 관계, 양화사 소거와 범주성
 - [초곱](ultraproducts.md): 초필터로 묶은 구조, Łoś 정리와 콤팩트성의 모형 구성
   - [Fraïssé 극한](fraisse-limits.md): 유한 구조의 족에서 얻는 가산 균질 구조, 확장 성질과 Rado 그래프
+    - [1차 논리의 0-1 법칙](first-order-zero-one-law.md): 무작위 그래프에서 1차 문장의 성립 확률이 0 이나 1 로 간다는 정리, 확장 공리와 Rado 그래프의 완전한 이론
   - [구성가능 집합](constructible-sets.md): 대수적 집합의 Boole 조합, Chevalley 정리와 양화사 소거의 동치
   - [Ax–Grothendieck 정리](ax-grothendieck.md): 단사 다항식 사상은 전사, 유한체에서 표수 $0$ 으로의 이전
   - [o-최소성](o-minimality.md): 정의 가능 집합이 구간과 점의 유한 합집합이라는 조건, 셀 분해와 차원
