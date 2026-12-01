@@ -85,5 +85,6 @@ $$
 
 - [내부 모형 원리](internal-model-principle.md)
 - [Smith 예측기](smith-predictor.md)
+- [반복 학습 제어](iterative-learning-control.md)
 
 #optimization #analysis
