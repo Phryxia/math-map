@@ -116,6 +116,7 @@ $$
 - [선형 이차 조절기](linear-quadratic-regulator.md)
 - [Luenberger 관측기](luenberger-observer.md)
 - [최소 실현](minimal-realization.md)
+- [되먹임 선형화](feedback-linearization.md)
 - [균형 절단](balanced-truncation.md)
 
 #linear_algebra #optimization #signal_processing
