@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200">
+  <rect x="0" y="0" width="420" height="200" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#333333" stroke-width="2">
+    <path d="M 184,95 C 150,70 110,70 84,92" marker-end="url(#arr)"/>
+    <path d="M 84,118 C 110,140 150,140 186,113" marker-end="url(#arr)"/>
+    <path d="M 236,95 C 270,70 310,70 336,92" marker-end="url(#arr)"/>
+    <path d="M 336,118 C 310,140 270,140 236,113" marker-end="url(#arr)"/>
+    <path d="M 52,82 C 20,40 100,40 70,80" marker-end="url(#arr)"/>
+    <path d="M 352,82 C 320,40 400,40 370,80" marker-end="url(#arr)"/>
+  </g>
+  <rect x="38" y="82" width="44" height="44" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <circle cx="210" cy="104" r="24" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <rect x="338" y="82" width="44" height="44" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <g font-family="sans-serif" font-size="16" fill="#111111" text-anchor="middle">
+    <text x="60" y="109">b</text>
+    <text x="210" y="109">a</text>
+    <text x="360" y="109">c</text>
+    <text x="60" y="160">우선순위 2</text>
+    <text x="210" y="160">우선순위 1</text>
+    <text x="360" y="160">우선순위 3</text>
+    <text x="210" y="190" font-size="13" fill="#555555">원: 0번이 옮긴다   네모: 1번이 옮긴다</text>
+  </g>
+</svg>

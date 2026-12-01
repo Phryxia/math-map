@@ -72,6 +72,6 @@ $\mathsf{ZF}+\mathsf{AD}$ 에서 $\mathbb R$ 의 모든 부분집합이 Lebesgue
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [패리티 게임](parity-games.md)
 
 #set_theory #logic #foundations

@@ -77,7 +77,7 @@ graph TD
 
 ## 계산 모형과 의미론
 
-먼저 읽을 갈래: 계산 가능성과 계층. 먼저 읽을 것: [Galois 연결](galois-connections.md)(순서론 개관). 시작 문서: [유한 오토마타](finite-automata.md).
+먼저 읽을 갈래: 계산 가능성과 계층. 먼저 읽을 것: [Galois 연결](galois-connections.md)(순서론 개관), [결정성](determinacy.md)(기초론 개관). 시작 문서: [유한 오토마타](finite-automata.md).
 
 - [유한 오토마타](finite-automata.md): 유한 상태 모형, Myhill–Nerode 정리, 펌핑 보조정리
   - [문맥 자유 문법](context-free-grammars.md): 변수 하나를 바꾸는 규칙으로 생성하는 언어, 푸시다운 오토마타와의 동치, CYK(Cocke–Younger–Kasami) 판정과 결정 불가능한 문제
@@ -88,7 +88,8 @@ graph TD
   - [Büchi 오토마타](buchi-automata.md): 수용 상태를 무한히 자주 지나면 받아들이는 무한 문자열의 오토마타, 결정적 판본의 약함, 여집합과 S1S 의 결정 가능성, LTL(linear temporal logic) 모델 검사
     - [선형 시제 논리](linear-temporal-logic.md): 다음, 언젠가, 항상, ~할 때까지로 실행을 적는 논리, 1차 논리와 같다는 Kamp 정리, Büchi 오토마타로의 번역과 PSPACE-완전한 모델 검사
       - [계산 나무 논리](computation-tree-logic.md): 어떤 경로와 모든 경로를 시제 연산자 앞에 붙이는 논리, 상태를 표시해 가는 선형 시간 모델 검사와 고정점 표현, LTL 과의 표현력 비교
-        - [양상 μ 계산](modal-mu-calculus.md): 다음 상태 연산과 최소·최대 고정점으로 성질을 적는 논리, 교대 깊이, 시제 논리의 번역과 패리티 게임으로의 모델 검사
+        - [양상 μ 계산](modal-mu-calculus.md): 다음 상태 연산과 최소·최대 고정점으로 성질을 적는 논리, 교대 깊이, 시제 논리의 번역과 두 사람 게임으로의 모델 검사
+          - [패리티 게임](parity-games.md): 가장 큰 우선순위의 홀짝으로 승자를 정하는 그래프 위의 무한 게임, 위치 결정성, 끌개를 떼어 내는 Zielonka 알고리즘과 준다항 시간 판정
     - [Rabin 나무 정리](rabin-tree-theorem.md): 무한 이진 나무를 읽는 Rabin 조건의 오토마타, 여집합 닫힘과 두 후속자 단항 2차 이론의 결정 가능성
 - [Lambda calculus](lambda-calculus.md): 함수 적용만으로 세운 계산 모형, $\beta$ 축약과 Church–Rosser 정리
   - [Curry–Howard 대응](curry-howard.md): 증명과 프로그램, 명제와 타입의 대응
