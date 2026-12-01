@@ -50,6 +50,7 @@ $\mathrm{RS}(n)=o(n^2)$ 이면 $r_3(N)=o(N)$ 이다. $r_3(N)$ 은 $\lbrace 1,\do
 
 - 성질 검사. 삼각형이 없는지 아니면 간선 $\varepsilon n^2$ 개를 지워야 하는지를 정점 몇 개를 뽑아 가르는 검사에서, 뽑는 개수는 $1/\varepsilon$ 의 다항식으로 줄일 수 없다. Behrend 그래프는 삼각형이 간선 수의 $1/3$ 개뿐이라 정점 몇 개를 뽑아서는 삼각형이 거의 걸리지 않고, 삼각형을 없애려면 간선의 $1/3$ 을 지워야 한다. N. Alon 은 이 하한이 이분그래프가 아닌 모든 부분그래프에서 성립함을 증명했다[^3].
 - 정규성 방법의 한계. 삼각형 제거 보조정리의 $\delta$ 가 $\varepsilon$ 의 다항식이 될 수 없음이 같은 그래프에서 나온다.
+- [Ajtai–Szemerédi 모서리 정리](corners-theorem.md)는 격자의 가로줄, 세로줄, 대각선을 정점으로 둔 그래프가 Ruzsa–Szemerédi 그래프가 된다는 것으로 증명된다.
 - [Szemerédi 정리](szemeredi-theorem.md)의 초그래프 증명은 $(6,3)$ 정리에서 [등차수열의 Roth 정리](roth-theorem-arithmetic-progressions.md)를 얻는 위의 논법을 $k$ 균등 초그래프로 넓힌다.
 
 [^1]: I. Z. Ruzsa, E. Szemerédi, "Triple systems with no six points carrying three triangles", Combinatorics (Keszthely, 1976), Colloquia Mathematica Societatis János Bolyai 18, North-Holland (1978), 939–945.
@@ -64,6 +65,6 @@ $\mathrm{RS}(n)=o(n^2)$ 이면 $r_3(N)=o(N)$ 이다. $r_3(N)$ 은 $\lbrace 1,\do
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Ajtai–Szemerédi 모서리 정리](corners-theorem.md)
 
 #combinatorics #graph_theory #number_theory #computation

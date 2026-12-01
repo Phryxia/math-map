@@ -60,7 +60,7 @@ Babai, Nisan, Szegedy 는 $\mathrm{GIP}\_{k,n}$ 의 결정적 비용과 무작�
 
 - 회로 하한. 깊이가 상수이고 크기가 다항식이며 법 $m$ 의 계수 게이트를 쓰는 [불 회로](boolean-circuits.md)의 함수는, 이 회로를 깊이 2 의 대칭 게이트 회로로 바꾼 뒤 다항 로그 명의 참가자가 다항 로그 비트로 계산한다[^4]. 그래서 그 범위의 참가자 수에서 큰 하한을 갖는 명시적 함수는 그런 회로로 계산되지 않는다.
 - 로그 공간 의사난수 생성기와 시간–공간 교환. Babai, Nisan, Szegedy 는 일반화 내적의 하한으로 이 둘을 얻었다[^2].
-- 가산 조합론. 정확히 N 문제의 하한과 [Szemerédi 정리](szemeredi-theorem.md)의 다차원 판본으로서 모서리에 관한 Ajtai–Szemerédi 정리(corners theorem)가 같은 내용이고, 상한은 등차수열 없는 큰 집합의 구성과 같은 내용이다.
+- 가산 조합론. 정확히 N 문제의 하한과 [Szemerédi 정리](szemeredi-theorem.md)의 다차원 판본인 [Ajtai–Szemerédi 모서리 정리](corners-theorem.md)가 같은 내용이고, 상한은 등차수열 없는 큰 집합의 구성과 같은 내용이다.
 
 [^1]: A. K. Chandra, M. L. Furst, R. J. Lipton, "Multi-party protocols", *Proceedings of the 15th ACM Symposium on Theory of Computing* (1983), 94–99.
 [^2]: L. Babai, N. Nisan, M. Szegedy, "Multiparty protocols, pseudorandom generators for logspace, and time-space trade-offs", *Journal of Computer and System Sciences* 45 (1992), 204–232.
