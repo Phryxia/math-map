@@ -82,7 +82,7 @@ $G=1/s$ 가 이미 원하는 모양이면 $W=1$ 이고, $C_\infty=1$ 이 여유 
 
 ## 최대 안정 여유
 
-정리. $G$ 의 최소 실현을 $\dot x=Ax+Bu$, $y=Hx$ 라 하고 $X$, $Z$ 를 다음 두 [대수 Riccati 방정식](algebraic-riccati-equation.md)의 안정화 해라 하자.
+정리. $G$ 의 [최소 실현](minimal-realization.md)을 $\dot x=Ax+Bu$, $y=Hx$ 라 하고 $X$, $Z$ 를 다음 두 [대수 Riccati 방정식](algebraic-riccati-equation.md)의 안정화 해라 하자.
 
 $$
 \begin{aligned}

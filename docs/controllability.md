@@ -101,6 +101,7 @@ $$
 - [Kalman 필터](kalman-filter.md)의 정상 상태 조건. 가관측성과 가제어성이 있으면 오차 [공분산](covariance.md)이 [대수 Riccati 방정식](algebraic-riccati-equation.md)의 유일한 해로 수렴한다. [선형 이차 조절기](linear-quadratic-regulator.md)에서는 두 조건이 자리를 바꿔 같은 수렴을 준다.
 - [Krylov 부분공간 방법](krylov-subspace-methods.md)의 Krylov 부분공간 $\mathrm{span}\lbrace b,Ab,\dots,A^{k-1}b\rbrace$ 이 입력이 하나인 계에서 $k$ 걸음에 도달하는 상태의 집합이다.
 - [Lyapunov 안정성](lyapunov-stability.md)과 함께 써서, 극배치로 만든 되먹임 계 $x\_{k+1}=(A-BK)x_k$ 의 안정성을 판정한다.
+- [최소 실현](minimal-realization.md). 입력–출력 관계를 내는 모형의 상태가 가장 적은 것은 가제어이고 가관측일 때다.
 
 [^1]: Eduardo D. Sontag, *Mathematical Control Theory*, 2nd ed., Springer (1998), 3 장. Kalman 계수 조건, Hautus 판정, 극배치 정리.
 
@@ -114,6 +115,7 @@ $$
 
 - [선형 이차 조절기](linear-quadratic-regulator.md)
 - [Luenberger 관측기](luenberger-observer.md)
+- [최소 실현](minimal-realization.md)
 - [균형 절단](balanced-truncation.md)
 
 #linear_algebra #optimization #signal_processing
