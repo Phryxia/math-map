@@ -81,5 +81,6 @@ $\Sigma_k^{\mathrm p}$ 는 $\Sigma_k$ 기계의 부류와 같다[^1].
 ## 더 알아보기
 
 - [일반화 지리 게임](generalized-geography.md)
+- [교대 오토마타](alternating-automata.md)
 
 #complexity #computation #logic

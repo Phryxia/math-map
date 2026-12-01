@@ -85,5 +85,6 @@ $$
 ## 더 알아보기
 
 - [계산 나무 논리](computation-tree-logic.md)
+- [교대 오토마타](alternating-automata.md)
 
 #computation #logic
