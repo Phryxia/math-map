@@ -122,6 +122,7 @@ Sturm 진동정리(Sturm oscillation theorem)는 다음이다. $n$ 번째 고유
 
 ## 더 알아보기
 
+- [Prüfer 변환](prufer-transformation.md)
 - [Bessel 함수](bessel-functions.md)
 - [극한점·극한원 분류](limit-point-limit-circle.md)
 - [역산란 변환](inverse-scattering-transform.md)

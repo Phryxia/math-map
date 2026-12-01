@@ -213,6 +213,7 @@ graph TD
 - [약한 Hilbert 16 번째 문제](weak-hilbert-sixteenth-problem.md): Hamilton 벡터장의 섭동에서 극한 순환을 세는 Abel 적분의 영점 수, Poincaré–Pontryagin 정리와 Varchenko–Khovanskii 정리
 - [Bogdanov–Takens 분기](bogdanov-takens-bifurcation.md): 고윳값 0 이 두 번인 평형점에서 안장점 마디점, Hopf, 호모클리닉 곡선이 만나는 여차원 2 분기, Abel 적분으로 본 극한 순환의 유일성
 - [Sturm–Liouville 이론](sturm-liouville.md): 2 계 고윳값 문제의 직교성과 완전성, Sturm 진동정리
+  - [Prüfer 변환](prufer-transformation.md): 해를 각도와 크기로 바꿔 영점 수를 각도로 세는 좌표, 진동정리와 비교정리의 증명, 고윳값의 점근식
 
 ## 측도와 복소평면으로의 확장
 
