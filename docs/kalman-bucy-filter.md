@@ -75,7 +75,7 @@ $$
 # 활용
 
 - 관성 항법. 가속도계와 자이로의 연속 신호로 위치와 자세를 적분하고 위성 측위로 오차를 고치는 체계를 연속시간 모형으로 설계하고, 이득은 정상 상태 해로 고정한다.
-- 선형 이차 Gauss 제어(linear–quadratic–Gaussian control). 상태를 직접 볼 수 없는 선형 체계에서 이 필터의 추정값에 선형 이차 조절기의 이득을 곱해 입력으로 쓰면 최적 제어가 된다. 추정과 제어를 따로 설계해도 되는 이 사실을 분리 원리(separation principle)라 한다.
+- [선형 이차 Gauss 제어](linear-quadratic-gaussian-control.md). 상태를 직접 볼 수 없는 선형 체계에서 이 필터의 추정값에 선형 이차 조절기의 이득을 곱해 입력으로 쓰면 최적 제어가 된다. 추정과 제어를 따로 설계해도 되는 이 사실을 분리 원리(separation principle)라 한다.
 - 이산 측정의 표본 간격이 체계의 시간상수보다 훨씬 짧은 센서 융합에서, 정상 상태 이득과 필터의 대역폭을 이 미분방정식으로 미리 계산한다.
 
 [^1]: R. E. Kalman, R. S. Bucy, "New results in linear filtering and prediction theory", *Journal of Basic Engineering* 83 (1961), 95–108.

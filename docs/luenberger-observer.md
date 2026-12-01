@@ -77,7 +77,7 @@ $\dot x=Ax+Bu$, $y=Cx$ 에서는 관측기가 $\dot{\hat x}=A\hat x+Bu+L(y-C\hat
 # 활용
 
 - [Kalman 필터](kalman-filter.md). 계와 측정에 잡음이 있으면, 오차 공분산을 가장 작게 하는 관측기 이득이 Kalman 이득이다. Kalman 필터는 걸음마다 이득이 바뀌는 Luenberger 관측기의 꼴이다.
-- 출력 되먹임 설계. [선형 이차 조절기](linear-quadratic-regulator.md)의 이득 $K$ 와 Kalman 이득 $L$ 을 분리 원리로 합친 것이 선형 이차 Gauss 제어(linear-quadratic-Gaussian control, LQG)다. Doyle 은 이렇게 합친 제어기에는 선형 이차 조절기가 가지는 이득 여유가 보장되지 않음을 예로 보였다[^2].
+- 출력 되먹임 설계. [선형 이차 조절기](linear-quadratic-regulator.md)의 이득 $K$ 와 Kalman 이득 $L$ 을 분리 원리로 합친 것이 [선형 이차 Gauss 제어](linear-quadratic-gaussian-control.md)다. Doyle 은 이렇게 합친 제어기에는 선형 이차 조절기가 가지는 이득 여유가 보장되지 않음을 예로 보였다[^2].
 - 고장 검출. 잰 출력과 관측기 출력의 차이 $y\_k-C\hat x\_k$ 는 모형이 맞으면 $0$ 으로 가므로, 이 차이가 커지는 것으로 센서나 구동기의 고장을 찾는다.
 
 [^1]: D. G. Luenberger, "Observing the state of a linear system", *IEEE Transactions on Military Electronics* 8 (1964), 74–80.

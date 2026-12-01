@@ -146,4 +146,8 @@ $$
 - [Rauch–Tung–Striebel 평활기](rauch-tung-striebel-smoother.md)
 - [ARMA 모형의 상태공간 표현](arma-state-space.md)
 
+### 제어
+
+- [선형 이차 Gauss 제어](linear-quadratic-gaussian-control.md)
+
 #statistics #probability #linear_algebra
