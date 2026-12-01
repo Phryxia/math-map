@@ -66,6 +66,14 @@ Gauss 구적의 정확도 차수는 $2n-1$ 이고, 노드 $n$ 개를 쓰는 어�
 
 $f=\ell_i^2$ 는 차수 $2n-2$ 이므로 공식이 정확하고, 좌변이 양수이며 우변이 $w_i$ 다. 따라서 모든 $w_i\gt0$ 이다. 가중치가 양수이므로 함숫값의 오차가 상쇄 없이 더해지고 공식이 수치적으로 안정하다.
 
+## Gauss–Radau 구적과 Gauss–Lobatto 구적
+
+$\lbrack -1,1\rbrack$, $w=1$ 에서 노드 하나를 끝점 $1$ 에 고정하고 나머지 $n-1$ 개를 고르면 정확도 차수 $2n-2$ 까지 얻는다. 이 공식을 **Gauss–Radau 구적(Gauss–Radau quadrature)** 이라 하고, $P_k$ 를 $P_k(1)=1$ 로 맞춘 Legendre 다항식이라 하면 노드는 $P_n-P\_{n-1}$ 의 영점이다. 두 끝점 $\pm 1$ 을 모두 고정하고 나머지 $n-2$ 개를 $P'\_{n-1}$ 의 영점에 두면 정확도 차수 $2n-3$ 이고, 이 공식을 **Gauss–Lobatto 구적(Gauss–Lobatto quadrature)** 이라 한다.[^2]
+
+$n=2$ 인 Gauss–Radau 구적은 노드가 $-\tfrac13$, $1$ 이고 가중치가 $\tfrac32$, $\tfrac12$ 다. $1$, $x$, $x^2$ 를 넣으면 양변이 각각 $2$, $0$, $\tfrac23$ 으로 같다. $n=3$ 인 Gauss–Lobatto 구적은 노드가 $-1$, $0$, $1$ 이고 가중치가 $\tfrac13$, $\tfrac43$, $\tfrac13$ 이라 Simpson 공식과 같다.
+
+증명의 요지. 차수 $2n-2$ 이하의 $f$ 를 $f(x)=f(1)+(x-1)g(x)$ 로 쓰면 $\deg g\le 2n-3$ 이다. 나머지 노드를 가중함수 $1-x$ 에 대한 $n-1$ 차 직교다항식의 영점에 두면, 앞 절의 Gauss 구적이 $g$ 를 정확히 적분한다. Gauss–Lobatto 구적은 가중함수 $1-x^2$ 에 같은 논법을 쓴다.
+
 ## Golub–Welsch 절차
 
 Golub–Welsch 절차(Golub–Welsch algorithm)는 다음 정리로 노드와 가중치를 구한다. $J_n$ 의 [고윳값](eigenvalues.md)이 Gauss 노드이고, 고윳값 $x_i$ 에 대한 단위 고유벡터의 첫 성분 $v_{i,1}$ 에서 $w_i=\mu_0v_{i,1}^2$ 이다. 여기서 $\mu_0=\int_a^bw$ 다[^1]. Legendre 의 $J_2$ 는 고윳값이 $\pm1/\sqrt3$ 이고 단위 고유벡터 $(1,\pm1)/\sqrt2$ 의 첫 성분 제곱이 $1/2$ 이므로 $w_i=2\cdot\tfrac12=1$ 이다.
@@ -101,7 +109,10 @@ $$
 - 가중함수에 특이성이 있는 적분. $(1-x^2)^{-1/2}$ 나 $x^\alpha e^{-x}$ 를 가중함수로 흡수하면 특이점이 노드 선택에 들어가므로 변수변환 없이 적분한다.
 - [확률변수](random-variables.md)의 모멘트 계산. 분포의 가중함수에 딸린 직교다항식을 쓰면 적은 노드로 기댓값 적분을 대신하고, 노드와 가중치가 모멘트를 정해진 차수까지 보존한다.
 
+- [상미분방정식](ordinary-differential-equations.md)의 [배치 Runge–Kutta 방법](collocation-runge-kutta-methods.md). 배치점을 Gauss, Gauss–Radau, Gauss–Lobatto 구적의 노드에 두면 각각 Gauss 방법, Radau IIA 방법, Lobatto IIIA 방법이고, 방법의 차수가 구적의 정확도 차수보다 $1$ 크다.
+
 [^1]: G. Golub, J. Welsch, "Calculation of Gauss quadrature rules", Math. Comp. 23 (1969), 221–230.
+[^2]: G. H. Golub, "Some modified matrix eigenvalue problems", *SIAM Review* 15 (1973), 318–334. 끝점을 고정한 구적의 노드를 수정한 Jacobi 행렬의 고윳값으로 구한다.
 
 # 연관 문서
 
