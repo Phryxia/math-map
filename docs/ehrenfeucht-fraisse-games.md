@@ -53,7 +53,7 @@ Spoiler 와 Duplicator 가 판을 끝없이 이어 가는 게임 $G_\omega(\math
 
 # 활용
 
-- 유한 모형론(finite model theory)의 표현력 증명. 유한 구조 위의 성질이 1차 문장으로 적히지 않음을 보이는 표준 방법이다. 선형순서의 홀짝 외에, 유한 그래프의 연결성과 이분 그래프인지가 1차 문장으로 적히지 않는다는 것이 같은 방법으로 증명된다.[^3]
+- 유한 모형론(finite model theory)의 표현력 증명. 유한 구조 위의 성질이 1차 문장으로 적히지 않음을 보이는 표준 방법이다. 선형순서의 홀짝 외에, 유한 그래프의 연결성과 이분 그래프인지가 1차 문장으로 적히지 않는다는 것이 같은 방법으로 증명된다.[^3] 이 증명들에서 Duplicator 의 전략은 원소 주변 근방의 모양을 맞추는 것이고, 그 전략을 정리로 만든 것이 [Gaifman 국소성 정리](gaifman-locality-theorem.md)와 Hanf 국소성이다.
 - 데이터베이스 질의. 관계 대수(relational algebra)의 질의는 1차 논리식과 표현력이 같으므로, 원소 개수의 홀짝이나 그래프의 도달 가능성을 묻는 질의를 관계 대수로 적을 수 없다.
 - 무작위 구조. [1차 논리의 0-1 법칙](first-order-zero-one-law.md)의 확장 공리가 성립하는 두 그래프에서는 Duplicator 가 확장 공리가 주는 점으로 답해 $k$ 판 게임을 이기므로, 같은 결론을 게임으로도 얻는다.
 - 다른 논리. 판마다 원소 대신 집합을 고르게 하면 단항 2차 논리(monadic second-order logic)의 게임이 되고, 변수 개수를 제한하면 유한 변수 논리의 pebble 게임이 된다.
@@ -72,6 +72,6 @@ Spoiler 와 Duplicator 가 판을 끝없이 이어 가는 게임 $G_\omega(\math
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Gaifman 국소성 정리](gaifman-locality-theorem.md)
 
 #logic #foundations #computation #combinatorics
