@@ -57,7 +57,7 @@ $$
 \end{array}
 $$
 
-이 표는 $C(2)$ 를 만족하고 $C(3)$ 을 만족하지 않는다. 차수는 4 이고 단 차수는 2 다. $s$ 단 Gauss 방법과 $s$ 단 Radau IIA 방법은 단 차수가 $s$ 다.[^2]
+이 표는 $C(2)$ 를 만족하고 $C(3)$ 을 만족하지 않는다. 차수는 4 이고 단 차수는 2 다. [배치 Runge–Kutta 방법](collocation-runge-kutta-methods.md)인 $s$ 단 Gauss 방법과 $s$ 단 Radau IIA 방법은 단 차수가 $s$ 다.[^2]
 
 ## 차수 감소
 
@@ -73,7 +73,13 @@ $$
 \Delta_i=g(t_n+c_ih)-g(t_n)-h\sum\_{j=1}^s a\_{ij}G'\_j
 $$
 
-$C(q)$ 가 성립하면 $\Delta_i=O(h^{q+1})$ 이다. 단 값의 오차 $E=Y-G$ 는 $(I-zA)E=-\Delta$ 를 만족하고, $x\_{n+1}=g(t_n)+hb^{\mathsf T}(\lambda E+G')$ 이므로 다음이 나온다.
+$C(q)$ 가 성립하면 $\Delta_i=O(h^{q+1})$ 이다. 단 값의 오차 $E=Y-G$ 는 $(I-zA)E=-\Delta$ 를 만족하고, 걸음 끝의 값은 다음과 같다.
+
+$$
+x\_{n+1}=g(t_n)+h\thinspace b^{\mathsf T}(\lambda E+G')
+$$
+
+그러므로 한 걸음 오차는 다음과 같다.
 
 $$
 \delta_n=\Bigl(g(t_n)+h\sum\_{i=1}^s b_iG'\_i-g(t\_{n+1})\Bigr)-z\thinspace b^{\mathsf T}(I-zA)^{-1}\Delta

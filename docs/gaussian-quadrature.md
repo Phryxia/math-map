@@ -113,5 +113,6 @@ $$
 ## 더 알아보기
 
 - [Nyström 법](nystrom-method.md)
+- [배치 Runge–Kutta 방법](collocation-runge-kutta-methods.md)
 
 #algorithms #analysis #linear_algebra

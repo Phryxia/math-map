@@ -164,6 +164,7 @@ $\vert 1+z/2\vert\le\vert 1-z/2\vert$ 는 $\mathrm{Re}\thinspace z\le 0$ 과 동
 
 - [적응 걸음 크기 조절](adaptive-step-size-control.md)
 - [B 급수](b-series.md)
+- [배치 Runge–Kutta 방법](collocation-runge-kutta-methods.md)
 
 ### 성질을 보존하는 방법
 
