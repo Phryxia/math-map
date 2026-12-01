@@ -193,6 +193,7 @@ graph TD
   - [Runge–Kutta 방법의 차수 감소](runge-kutta-order-reduction.md): 강성 문제에서 음함수 방법의 오차가 고전적 차수보다 느리게 주는 현상, Prothero–Robinson 시험 방정식, 단 차수 C(q), R(∞) 에 따른 차수 q 와 q+1, B-수렴
   - [후진 차분 공식](backward-differentiation-formulas.md): 지나온 값과 새 값을 지나는 보간 다항식의 새 점 기울기로 만든 음함수 다단계 공식. 차수 k 와 k≤6 의 영안정성, A(α)-안정의 각, 무한대에서의 감쇠, Newton 반복
     - [미분대수방정식](differential-algebraic-equations.md): 도함수가 없는 제약식이 섞인 연립 미분방정식, 미분 지표와 무모순 처음 값, Weierstrass–Kronecker 표준형, 진자의 지표 3 과 이탈, 후진 차분 공식의 수렴
+      - [미분대수방정식의 Runge–Kutta 방법](runge-kutta-methods-for-daes.md): 단마다 대수 제약식을 함께 푸는 음함수 Runge–Kutta 방법, 직접 방법과 사영 방법, 강성 정확 방법, 대수 변수의 차수 min(p, q+1) 과 min(p−1, q), 지표 2 계의 Radau IIA
 - [Lyapunov 안정성](lyapunov-stability.md): 해를 구하지 않고 평형점 근처에 머무는지 판정하는 Lyapunov 함수와 선형화
   - [역 Lyapunov 정리](converse-lyapunov-theorems.md): 점근 안정이면 엄격한 Lyapunov 함수가 존재한다는 Massera 정리, 해를 따라 평평한 함수를 적분하는 구성, 지수 안정의 이차 상하한, 섭동에 대한 강건성, Zubov 방정식
   - [수축 해석](contraction-analysis.md): Jacobi 행렬의 로그 노름이 음수인 영역에서 해들이 지수적으로 모이는 것, 일반화된 Jacobi 행렬, 평형점의 유일성과 주기 입력에의 동조, 직렬과 되먹임 결합

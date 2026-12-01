@@ -129,6 +129,6 @@ $k\le 6$ 단계 후진 차분 공식을 걸음 크기를 고정해 반양함수 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [미분대수방정식의 Runge–Kutta 방법](runge-kutta-methods-for-daes.md)
 
 #analysis #computation #algorithms

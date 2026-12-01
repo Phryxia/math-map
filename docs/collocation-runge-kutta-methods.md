@@ -119,6 +119,6 @@ Radau IIA 방법은 $c_s=1$ 이라 마지막 단 값이 $u(t_n+h)$ 이고, Butch
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [미분대수방정식의 Runge–Kutta 방법](runge-kutta-methods-for-daes.md)
 
 #analysis #computation #algorithms
