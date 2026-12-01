@@ -83,6 +83,6 @@ $\mathcal C$ 가 부분그래프에 대해 닫힌 모임이라 한다. $\mathcal
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [나무 깊이](tree-depth.md)
 
 #graph_theory #computation #logic #combinatorics

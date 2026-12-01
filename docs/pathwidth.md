@@ -108,6 +108,6 @@ $\mathrm{bw}(G)\ge 2$ 이면 $\mathrm{bw}(G)\le\mathrm{tw}(G)+1\le\lfloor\tfrac3
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [나무 깊이](tree-depth.md)
 
 #graph_theory #algorithms #complexity #combinatorics

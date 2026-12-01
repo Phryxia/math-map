@@ -64,9 +64,10 @@ graph TD
             - [열 소거 나무](column-elimination-trees.md): 대칭이 아닌 행렬의 열 교차 그래프, 곧 AᵀA 의 소거 나무. 부분 피벗 LU 의 구조 한계, 열 사이의 의존, 행마다 경로로 바꿔 행렬 곱 없이 구하는 방법, QR 분해의 R
   - [Sylvester 네 점 문제](sylvester-four-point.md): 무작위 네 점이 볼록 위치일 확률, Blaschke 의 극값과 직선 교차수의 점근 상수
 - [그래프 마이너](graph-minors.md): 정렬 준순서와 유한 금지 마이너
-  - [Nowhere dense 그래프 모임](nowhere-dense-graph-classes.md): 반지름 r 이하 덩어리를 합쳐 만들 수 있는 완전 그래프의 크기가 유계인 모임, 얕은 마이너와 유계 확장, 1차 논리 모델 검사의 경계
+- [Nowhere dense 그래프 모임](nowhere-dense-graph-classes.md): 반지름 r 이하 덩어리를 합쳐 만들 수 있는 완전 그래프의 크기가 유계인 모임, 얕은 마이너와 유계 확장, 1차 논리 모델 검사의 경계
 - [나무폭](treewidth.md): 주머니로 묶은 나무 분해, 마이너 단조성, 주머니 단위 동적 계획법
   - [경로폭](pathwidth.md): 주머니를 한 줄로 늘어놓은 분해의 폭, 구간 그래프와 정점 탐색 수와의 일치
+    - [나무 깊이](tree-depth.md): 간선이 조상과 자손 사이에만 오는 뿌리 있는 숲의 가장 작은 높이, 경로의 로그 값, 경로폭과의 부등식, 유계 확장 모임의 낮은 나무 깊이 색칠
   - [가지폭](branchwidth.md): 간선 집합의 가르기로 재는 폭, 나무폭과의 상수배 관계와 평면 그래프의 쌍대성
 - [Hamilton 순환](hamiltonian-cycles.md): Dirac 과 Ore 의 차수 조건, 닫힘, 판정의 NP-완전성
   - [그래프 강인성](graph-toughness.md): 지운 정점 수와 남은 조각 수의 비의 최솟값, Hamilton 그래프의 1 강인성과 Chvátal 의 강인성 추측, 완전 매칭과 k 인자의 충분조건
