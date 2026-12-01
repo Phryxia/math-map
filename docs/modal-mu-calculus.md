@@ -123,5 +123,6 @@ $M$ 과 $\varphi$ 에서 위치가 (상태, 부분식) 의 쌍인 패리티 게�
 ## 더 알아보기
 
 - [패리티 게임](parity-games.md)
+- [Bisimulation](bisimulation.md)
 
 #computation #logic #order_theory

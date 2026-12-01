@@ -92,6 +92,7 @@ graph TD
         - [양상 μ 계산](modal-mu-calculus.md): 다음 상태 연산과 최소·최대 고정점으로 성질을 적는 논리, 교대 깊이, 시제 논리의 번역과 두 사람 게임으로의 모델 검사
           - [패리티 게임](parity-games.md): 가장 큰 우선순위의 홀짝으로 승자를 정하는 그래프 위의 무한 게임, 위치 결정성, 끌개를 떼어 내는 Zielonka 알고리즘과 준다항 시간 판정
             - [Büchi–Landweber 정리](buchi-landweber-theorem.md): 입력마다 출력을 내는 무한 게임에서 Büchi 오토마타로 적은 요구를 지키는 프로그램의 존재 판정과 유한 상태 필승 전략, 결정적 오토마타와 패리티 게임을 거치는 합성
+          - [Bisimulation](bisimulation.md): 같은 명제를 가지고 한 걸음씩 서로 따라가는 상태 짝짓기, 양상 μ 계산 식의 불변성, Hennessy–Milner 정리와 분할 세분 계산
     - [Rabin 나무 정리](rabin-tree-theorem.md): 무한 이진 나무를 읽는 Rabin 조건의 오토마타, 여집합 닫힘과 두 후속자 단항 2차 이론의 결정 가능성
 - [Lambda calculus](lambda-calculus.md): 함수 적용만으로 세운 계산 모형, $\beta$ 축약과 Church–Rosser 정리
   - [Curry–Howard 대응](curry-howard.md): 증명과 프로그램, 명제와 타입의 대응

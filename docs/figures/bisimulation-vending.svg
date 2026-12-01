@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" width="480" height="250">
+  <rect x="0" y="0" width="480" height="250" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#333333" stroke-width="2">
+    <line x1="120" y1="48" x2="120" y2="92" marker-end="url(#arr)"/>
+    <line x1="108" y1="128" x2="72" y2="172" marker-end="url(#arr)"/>
+    <line x1="132" y1="128" x2="168" y2="172" marker-end="url(#arr)"/>
+    <line x1="348" y1="44" x2="312" y2="92" marker-end="url(#arr)"/>
+    <line x1="372" y1="44" x2="408" y2="92" marker-end="url(#arr)"/>
+    <line x1="300" y1="130" x2="300" y2="172" marker-end="url(#arr)"/>
+    <line x1="420" y1="130" x2="420" y2="172" marker-end="url(#arr)"/>
+    <path d="M 52,206 C 20,240 40,250 60,214" marker-end="url(#arr)"/>
+    <path d="M 172,206 C 140,240 160,250 180,214" marker-end="url(#arr)"/>
+    <path d="M 282,206 C 250,240 270,250 290,214" marker-end="url(#arr)"/>
+    <path d="M 402,206 C 370,240 390,250 410,214" marker-end="url(#arr)"/>
+  </g>
+  <g fill="#ffffff" stroke="#333333" stroke-width="2">
+    <circle cx="120" cy="30" r="18"/>
+    <circle cx="120" cy="110" r="18"/>
+    <circle cx="60" cy="190" r="18"/>
+    <circle cx="180" cy="190" r="18"/>
+    <circle cx="360" cy="30" r="18"/>
+    <circle cx="300" cy="110" r="18"/>
+    <circle cx="420" cy="110" r="18"/>
+    <circle cx="300" cy="190" r="18"/>
+    <circle cx="420" cy="190" r="18"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#111111" text-anchor="middle">
+    <text x="120" y="35">s0</text>
+    <text x="120" y="115">s1</text>
+    <text x="60" y="195">s2</text>
+    <text x="180" y="195">s3</text>
+    <text x="360" y="35">t0</text>
+    <text x="300" y="115">t1</text>
+    <text x="420" y="115">t2</text>
+    <text x="300" y="195">t3</text>
+    <text x="420" y="195">t4</text>
+  </g>
+  <g font-family="sans-serif" font-size="12" fill="#1f4fa0" text-anchor="start">
+    <text x="142" y="114">paid</text>
+    <text x="84" y="226">tea</text>
+    <text x="204" y="194">coffee</text>
+    <text x="250" y="114">paid</text>
+    <text x="444" y="114">paid</text>
+    <text x="324" y="226">tea</text>
+    <text x="444" y="194">coffee</text>
+  </g>
+  <g font-family="sans-serif" font-size="13" fill="#555555" text-anchor="middle">
+    <text x="40" y="30">기계 A</text>
+    <text x="250" y="30">기계 B</text>
+  </g>
+</svg>
