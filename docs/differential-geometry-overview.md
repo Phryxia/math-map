@@ -105,6 +105,7 @@ graph TD
 먼저 읽을 갈래: Lie 군과 다발. 먼저 읽을 것: [내적 공간](inner-product-spaces.md)(선형대수 개관), [곡선의 길이](arc-length.md)(해석 개관), [Soddy 육구](soddy-hexlet.md)(복소해석 개관). 시작 문서: [곡률](curvature.md).
 
 - [곡률](curvature.md): 곡선과 곡면의 휘어짐, Gauss 곡률과 평균 곡률
+  - [네 꼭짓점 정리](four-vertex-theorem.md): 단순 닫힌 평면 곡선의 곡률이 극대와 극소를 두 번씩 갖는다는 정리, 볼록 곡선의 적분 증명, 곡률 반지름의 Fourier 계수, 꼭짓점이 둘인 달팽이꼴, 역과 공간 곡선의 판본
   - [Dupin 사이클라이드](dupin-cyclides.md): 원환면을 구 반전한 곡면, 두 가족의 곡률선이 모두 원이고 곡률구가 곡률선을 따라 일정함, 세 구에 접하는 구들의 포락면, 표준형과 초점 타원과 쌍곡선
     - [Lie 구 기하](lie-sphere-geometry.md): 유향 구를 부호 (n+1,2) 이차형식의 영벡터로 적는 좌표, 접촉이 직교가 되는 것, 반지름을 고르게 바꾸는 평행 변환, Dupin 성질의 불변성과 사이클라이드의 Lie 동치
       - [Laguerre 기하](laguerre-geometry.md): 유향 원과 유향 직선의 유향 접촉, 사이클을 Minkowski 공간의 점으로 적는 모형, 접선 거리, Laguerre 변환과 Minkowski 닮음의 대응, 세 사이클에 접하는 사이클이 많아야 둘인 것
