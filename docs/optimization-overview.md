@@ -47,6 +47,7 @@ graph TD
   - [기하 중앙값](geometric-median.md): 점까지의 거리 합을 최소화하는 점, 단위벡터 합이 0 인 최적성 조건과 Fermat 점, Weiszfeld 반복의 단조 감소, 붕괴점 1/2
   - [John 타원체](john-ellipsoid.md): 볼록체에 포함되는 부피 최대의 타원체, 존재와 유일성, 볼록체를 n 배 안에 가두는 John 정리와 대칭일 때의 √n, 접점 분해 조건, Löwner 타원체와의 쌍대, log det 최대화로 하는 계산
 - [Helly 정리](helly-theorem.md): 볼록집합 모임의 공통점을 $d+1$ 개씩의 교집합으로 판정하는 정리, Radon 분할과 Carathéodory 정리
+  - [시나리오 방법](scenario-approach.md): 불확실한 제약의 표본을 모두 만족하는 볼록 최적화의 해, 지지 제약이 결정 변수의 수 이하라는 Helly 정리의 증명, 분포와 상관없는 이항분포 꼴의 위반 확률 상계, 59 개 표본의 예, 제약 버리기
 - [다색 Carathéodory 정리](colorful-caratheodory.md): 색마다 원점을 둘러싸는 점 집합에서 하나씩 골라 원점을 둘러싸는 단체, 첫째 선택 보조정리
 - [Tverberg 정리](tverberg-theorem.md): 점 $(r-1)(d+1)+1$ 개를 볼록 껍질이 공통점을 갖는 $r$ 부분으로 나누는 분할, 위상적 판본
   - [중심점 정리](centerpoint-theorem.md): 어느 닫힌 반공간이 포함하든 점을 $n/(d+1)$ 개 이상 함께 포함하게 되는 점의 존재, Tukey 깊이
