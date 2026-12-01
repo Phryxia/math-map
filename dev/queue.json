@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T12:50:08.896Z",
-  "nextSeq": 3501,
+  "savedAt": "2026-12-01T16:59:04.284Z",
+  "nextSeq": 3503,
   "items": [
     {
       "id": "3e6e98f8",
@@ -4626,30 +4626,6 @@
       "note": "#analysis #computation #algorithms. 옛 6ed3b000, c3ded513, 0c57fb73. 2026-12-01 회차에 runge-kutta-order-reduction(부모 stiff-equations), collocation-runge-kutta-methods(부모 runge-kutta-methods, gaussian-quadrature), runge-kutta-methods-for-daes(부모 differential-algebraic-equations, collocation-runge-kutta-methods), diagonally-implicit-runge-kutta-methods(부모 stiff-equations), imex-runge-kutta-methods(부모 diagonally-implicit-runge-kutta-methods)를 쓰고 gaussian-quadrature 에 Gauss-Radau, Gauss-Lobatto 절을 더했다. 남은 후보: 저장량이 적은 SSP 방법(부모 ssp-runge-kutta-methods), 선의 방법에서 시간 의존 경계값의 차수 감소와 경계값 수정(부모 runge-kutta-order-reduction, method-of-lines), 점근 보존 방법(부모 imex-runge-kutta-methods; 저장소 확인). ls docs 로 먼저 확인.",
       "createdAt": "2026-12-01T05:00:26.109Z",
       "seq": 3492
-    },
-    {
-      "id": "0d4ab57c",
-      "title": "양상 μ 계산",
-      "priority": 10,
-      "note": "신규 주제(computation, logic). 부모 computation-tree-logic. 최소·최대 고정점 연산자를 더한 양상 논리(modal mu-calculus, Kozen 1983), CTL 과 LTL 의 번역, 교대 깊이와 패리티 게임으로의 모델 검사 환원. 2026-12-01 확인: 제목·헤딩·원어(mu-calculus) 모두 없음, computation-tree-logic 의 고정점 표현 절만 있다",
-      "createdAt": "2026-12-01T12:50:02.598Z",
-      "seq": 3498
-    },
-    {
-      "id": "6ea038d7",
-      "title": "Rabin 나무 정리와 S2S 의 결정 가능성",
-      "priority": 10,
-      "note": "신규 주제(computation, logic). 부모 buchi-automata 와 tree-automata. 무한 이진 나무 위의 Rabin 오토마타, 여집합 닫힘, 두 후속자 단항 2차 이론의 결정 가능성(Rabin 1969). 2026-12-01 확인: 제목·헤딩에 없고 tree-automata 활용 절과 buchi-automata 활용 절에 이름만 있다",
-      "createdAt": "2026-12-01T12:50:02.667Z",
-      "seq": 3499
-    },
-    {
-      "id": "f129d6d2",
-      "title": "nowhere dense 그래프 모임",
-      "priority": 10,
-      "note": "신규 주제(graph_theory, computation). 부모 seese-theorem 과 graph-minors. Nešetřil–Ossona de Mendez 의 얕은 마이너로 정의한 성김, 유계 확장 모임과의 관계, 1차 모형 검사의 고정 매개변수 다루기 쉬움 경계(Grohe–Kreutzer–Siebertz). 2026-12-01 확인: 그래프 쪽 nowhere dense 는 seese-theorem 한 곳뿐(baire-category 등은 위상의 조밀하지 않은 집합)",
-      "createdAt": "2026-12-01T12:50:02.733Z",
-      "seq": 3500
     },
     {
       "id": "dfb3e493",
