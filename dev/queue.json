@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-11-30T21:02:15.967Z",
-  "nextSeq": 3484,
+  "savedAt": "2026-12-01T01:03:29.804Z",
+  "nextSeq": 3489,
   "items": [
     {
       "id": "3e6e98f8",
@@ -2644,14 +2644,6 @@
       "seq": 2885
     },
     {
-      "id": "4877f72a",
-      "title": "communication-complexity 의 남은 후속 간선",
-      "priority": 11,
-      "note": "정보 복잡도는 information-complexity, 확장 표현은 extension-complexity(부모 linear-programming, convex-polytopes, communication-complexity), Hellinger 거리는 hellinger-distance(부모 total-variation-distance, kl-divergence)로 닫았다(2026-11-17). 남은 후보: 다자간 통신과 이마 위의 수(number-on-forehead), Karchmer–Wigderson 정리 분리 판정(c673bf10), XOR 함수의 로그 계수 추측(Tsang–Wong–Xie–Zhang), 근사 계수와 하한(부모 log-rank-conjecture). information-complexity, extension-complexity, hellinger-distance 는 리프다. extension-complexity 의 후보: 반정부호 확장과 psd 계수(부모 extension-complexity, semidefinite-programming), 정다각형의 O(log n) 확장(Ben-Tal–Nemirovski).",
-      "createdAt": "2026-11-17T08:47:12.648Z",
-      "seq": 3003
-    },
-    {
       "id": "63f76019",
       "title": "kahler-einstein-metrics·kahler-ricci-solitons·miyaoka-yau-inequality 의 남은 후속 간선",
       "priority": 11,
@@ -4596,12 +4588,44 @@
       "seq": 3482
     },
     {
-      "id": "bb79f03a",
-      "title": "모형 예측 제어의 남은 후속 (2026-11-30 둘째)",
+      "id": "cce00e7e",
+      "title": "모형 예측 제어의 남은 후속 (2026-12-01)",
       "priority": 10,
-      "note": "#optimization #linear_algebra. 옛 ad8cd647, e2501973(id 가 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-11-30 회차에 tube-based-mpc(부모 model-predictive-control)와 moving-horizon-estimation(부모 kalman-filter, quadratic-programming)을 썼다. 명시적 MPC 는 model-predictive-control 의 명시적 해 절로 있다. 남은 후보: 경제적 MPC(소산성과 회전 비용, Diehl–Amrit–Rawlings 2011; 출처 확인 먼저), 확률적 MPC 와 기회 제약. moving-horizon-estimation 보강 거리: 도착 비용을 Kalman 공분산으로 갱신하는 방식과 평활 갱신의 차이.",
-      "createdAt": "2026-11-30T21:01:33.122Z",
-      "seq": 3483
+      "note": "#optimization #analysis #probability. 옛 bb79f03a, ad8cd647, e2501973. 2026-12-01 회차에 economic-mpc 와 stochastic-mpc(둘 다 부모 model-predictive-control), scenario-approach(부모 helly-theorem)를 썼다. economic-mpc 보강 거리: 최적 주기 운전과 주기 종단 조건, 종단 조건 없는 경우의 turnpike 성질(Grüne 2013). stochastic-mpc 보강 거리: 외란 되먹임 매개화로 K 도 최적화하는 방식. 기회 제약 최적화 일반(Prékopa)은 문서가 없다. moving-horizon-estimation 보강 거리: 도착 비용을 Kalman 공분산으로 갱신하는 방식과 평활 갱신의 차이.",
+      "createdAt": "2026-12-01T01:03:22.025Z",
+      "seq": 3484
+    },
+    {
+      "id": "c57b3e35",
+      "title": "communication-complexity 의 남은 후속 간선 (2026-12-01)",
+      "priority": 10,
+      "note": "#complexity #computation #combinatorics. 옛 4877f72a. 2026-12-01 회차에 number-on-forehead(부모 communication-complexity)와 corners-theorem(부모 ruzsa-szemeredi-problem)을 썼다. psd-rank 는 이미 있다. 남은 후보: Karchmer–Wigderson 정리 분리 판정(c673bf10), XOR 함수의 로그 계수 추측(Tsang–Wong–Xie–Zhang), 근사 계수와 하한(부모 log-rank-conjecture), 정다각형의 O(log n) 확장(Ben-Tal–Nemirovski, extension-complexity 보강 거리). corners-theorem 보강 거리: 최근의 준다항 상한, 다차원 Szemerédi 정리(Furstenberg–Katznelson) 문서 여부 판정.",
+      "createdAt": "2026-12-01T01:03:22.097Z",
+      "seq": 3485
+    },
+    {
+      "id": "06037263",
+      "title": "미끄럼 모드 제어의 남은 후속 (2026-12-01)",
+      "priority": 10,
+      "note": "#optimization #analysis. 2026-12-01 회차에 sliding-mode-control(부모 lyapunov-stability)과 filippov-solutions(부모 peano-existence-theorem)을 썼다. 남은 후보: 미끄럼 모드 관측기(부모 sliding-mode-control, luenberger-observer), 초꼬임 알고리즘의 수렴 조건(Levant 1993, Moreno–Osorio 2012; 출처 확인 먼저). filippov-solutions 보강 거리: 비매끄러운 Lyapunov 함수와 Clarke 일반화 기울기.",
+      "createdAt": "2026-12-01T01:03:22.191Z",
+      "seq": 3486
+    },
+    {
+      "id": "c21d2214",
+      "title": "선형계 이론 축의 후속 (2026-12-01)",
+      "priority": 10,
+      "note": "#linear_algebra #optimization #signal_processing. 2026-12-01 회차에 linear-quadratic-gaussian-control(부모 linear-quadratic-regulator, kalman-filter), minimal-realization(부모 controllability), feedback-linearization(부모 controllability), differential-flatness(부모 feedback-linearization)를 썼다. 후보: 전달 함수 문서(z-transform, laplace-transform 의 절로 충분한지 먼저 판정), 고유 시스템 실현 알고리즘(ERA, Juang–Pappa 1985; 출처 확인 먼저), Frobenius 정리(분포의 적분 가능성; 부모 vector-fields), 다입력 되먹임 선형화, LQG 의 루프 전달 회복(Doyle–Stein 1979; 출처 확인 먼저).",
+      "createdAt": "2026-12-01T01:03:22.253Z",
+      "seq": 3487
+    },
+    {
+      "id": "10bbd9bd",
+      "title": "고전 제어 축의 후속 (2026-12-01)",
+      "priority": 10,
+      "note": "#optimization #analysis. 2026-12-01 회차에 extremum-seeking-control(부모 gradient-descent), iterative-learning-control, anti-windup(둘 다 부모 pid-control), lead-lag-compensator(부모 bode-plot)를 썼다. 후보: 반복 제어(repetitive control, 부모 internal-model-principle; 출처 확인 먼저), 노름 최적 반복 학습 제어(Amann–Owens–Rogers 1996; 출처 확인 먼저), 모형 기반 와인드업 방지(Zaccarian–Teel 2011), 극값 탐색의 다변수판.",
+      "createdAt": "2026-12-01T01:03:22.311Z",
+      "seq": 3488
     },
     {
       "id": "dfb3e493",
