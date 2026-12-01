@@ -107,6 +107,7 @@ graph TD
 - [곡률](curvature.md): 곡선과 곡면의 휘어짐, Gauss 곡률과 평균 곡률
   - [네 꼭짓점 정리](four-vertex-theorem.md): 단순 닫힌 평면 곡선의 곡률이 극대와 극소를 두 번씩 갖는다는 정리, 볼록 곡선의 적분 증명, 곡률 반지름의 Fourier 계수, 꼭짓점이 둘인 달팽이꼴, 역과 공간 곡선의 판본
   - [곡선의 전곡률](total-curvature-of-curves.md): 진행 방향이 돈 각의 합과 접선 지표의 길이, 닫힌 곡선의 하한 2π 인 Fenchel 정리, 매듭진 곡선의 하한 4π 인 Fáry–Milnor 정리, 교량수
+  - [Willmore 에너지](willmore-energy.md): 평균곡률 제곱의 적분, 구면의 최솟값 4π, Möbius 변환에 대한 불변성, 원환면의 2π² 인 Willmore 추측, Li–Yau 부등식
   - [Dupin 사이클라이드](dupin-cyclides.md): 원환면을 구 반전한 곡면, 두 가족의 곡률선이 모두 원이고 곡률구가 곡률선을 따라 일정함, 세 구에 접하는 구들의 포락면, 표준형과 초점 타원과 쌍곡선
     - [Lie 구 기하](lie-sphere-geometry.md): 유향 구를 부호 (n+1,2) 이차형식의 영벡터로 적는 좌표, 접촉이 직교가 되는 것, 반지름을 고르게 바꾸는 평행 변환, Dupin 성질의 불변성과 사이클라이드의 Lie 동치
       - [Laguerre 기하](laguerre-geometry.md): 유향 원과 유향 직선의 유향 접촉, 사이클을 Minkowski 공간의 점으로 적는 모형, 접선 거리, Laguerre 변환과 Minkowski 닮음의 대응, 세 사이클에 접하는 사이클이 많아야 둘인 것
