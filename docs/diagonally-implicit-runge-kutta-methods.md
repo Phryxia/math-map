@@ -63,7 +63,7 @@ $s$ 단 SDIRK 방법의 차수는 $s+1$ 을 넘지 못한다.[^3] 안정성 함�
 # 활용
 
 - 큰 강성 계. 공간을 이산화한 확산 방정식처럼 미지수가 많고 Jacobi 행렬이 성긴 계에서, 행렬 $I-h\gamma J$ 하나만 분해하거나 전처리해 반복법으로 푼다. 단 차수가 1 이라 경계값이 시간에 따라 바뀌는 문제에서는 차수 감소가 나타난다.
-- 양함수–음함수 결합. 강성인 항은 ESDIRK 방법으로, 강성이 아닌 항은 같은 $c_i$ 의 양함수 방법으로 처리하는 IMEX(implicit–explicit) Runge–Kutta 방법이 대류–확산 방정식에 쓰인다.
+- 양함수–음함수 결합. 강성인 항은 ESDIRK 방법으로, 강성이 아닌 항은 같은 $c_i$ 의 양함수 방법으로 처리하는 [IMEX Runge–Kutta 방법](imex-runge-kutta-methods.md)(implicit–explicit)이 대류–확산 방정식에 쓰인다.
 - 걸음 크기 조절. 같은 단 값으로 차수가 다른 해를 하나 더 만드는 내장 쌍을 붙여 [적응 걸음 크기 조절](adaptive-step-size-control.md)에 쓴다.
 - [Rosenbrock 방법](rosenbrock-methods.md)은 SDIRK 방법의 단마다 Newton 반복을 한 번에서 멈춘 것이라 같은 계수 행렬 $I-h\gamma J$ 를 쓴다.
 
@@ -79,6 +79,6 @@ $s$ 단 SDIRK 방법의 차수는 $s+1$ 을 넘지 못한다.[^3] 안정성 함�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [IMEX Runge–Kutta 방법](imex-runge-kutta-methods.md)
 
 #analysis #computation #algorithms
