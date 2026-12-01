@@ -112,6 +112,6 @@ Calude, Jain, Khoussainov, Li, Stephan 은 $n^{\lceil\log d\rceil+6}$ 꼴의 준
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Büchi–Landweber 정리](buchi-landweber-theorem.md)
 
 #computation #logic #complexity #graph_theory
