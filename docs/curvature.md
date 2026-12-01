@@ -136,5 +136,6 @@ $$
 - [극소곡면](minimal-surfaces.md)
 - [Dupin 사이클라이드](dupin-cyclides.md)
 - [네 꼭짓점 정리](four-vertex-theorem.md)
+- [곡선의 전곡률](total-curvature-of-curves.md)
 
 #differential_geometry #topology #computation
