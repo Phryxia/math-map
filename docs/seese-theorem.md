@@ -50,7 +50,7 @@ $\Delta$ 와 1차 문장 $\varphi$ 를 고정하면, 차수가 $\Delta$ 로 유�
 
 # 활용
 
-- 더 넓은 그래프 모임. 근방이 작은 나무폭을 갖는 그래프(국소적으로 나무폭이 유계인 그래프)에서는 근방마다 [Courcelle 정리](courcelle-theorem.md)의 방법을 써서 거의 선형 시간에 판정된다.[^3] 평면 그래프가 이 모임에 든다. 성김의 조건인 nowhere dense 그래프 모임으로 넓히면 $f(\vert\varphi\vert)\cdot n^{1+\varepsilon}$ 시간에 판정된다.[^4]
+- 더 넓은 그래프 모임. 근방이 작은 나무폭을 갖는 그래프(국소적으로 나무폭이 유계인 그래프)에서는 근방마다 [Courcelle 정리](courcelle-theorem.md)의 방법을 써서 거의 선형 시간에 판정된다.[^3] 평면 그래프가 이 모임에 든다. 성김의 조건인 [nowhere dense 그래프 모임](nowhere-dense-graph-classes.md)으로 넓히면 $f(\vert\varphi\vert)\cdot n^{1+\varepsilon}$ 시간에 판정된다.[^4]
 - 데이터베이스 질의. 1차 문장은 관계 대수(relational algebra)의 질의와 표현력이 같으므로, 각 원소가 맺는 관계의 수가 유계인 데이터에서는 질의 하나를 고정했을 때 그 답을 데이터 크기에 선형인 시간에 구한다.
 [^1]: R. Fagin, L. J. Stockmeyer, M. Y. Vardi, "On monadic NP vs monadic co-NP", Information and Computation 120 (1995), 78–92.
 
@@ -68,6 +68,6 @@ $\Delta$ 와 1차 문장 $\varphi$ 를 고정하면, 차수가 $\Delta$ 로 유�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Nowhere dense 그래프 모임](nowhere-dense-graph-classes.md)
 
 #computation #logic #graph_theory

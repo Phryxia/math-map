@@ -101,5 +101,6 @@ Robertson–Seymour 정리와 합치면 마이너에 대해 닫힌 모든 성질
 
 - [나무폭](treewidth.md)
 - [Hadwiger 추측](hadwiger-conjecture.md)
+- [Nowhere dense 그래프 모임](nowhere-dense-graph-classes.md)
 
 #graph_theory #combinatorics #complexity

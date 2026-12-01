@@ -39,7 +39,7 @@ graph TD
 
 ## 기본 구조
 
-먼저 읽을 것: [집합](sets.md)(기초 개관), [동치관계](equivalence-relations.md)(기초 개관), [부분순서](partial-orders.md)(순서론 개관). 시작 문서: [그래프](graphs.md).
+먼저 읽을 것: [집합](sets.md)(기초 개관), [동치관계](equivalence-relations.md)(기초 개관), [부분순서](partial-orders.md)(순서론 개관), [Seese 정리](seese-theorem.md)(계산 개관). 시작 문서: [그래프](graphs.md).
 
 - [그래프](graphs.md): 정점과 간선, 차수, 경로와 연결성
   - [König 보조정리](konig-lemma.md): 자식이 유한 개인 무한 나무에 끝없는 가지가 있다는 정리, 유한 부분의 칠하기를 마디로 하는 나무, 차수가 유한한 연결 무한 그래프의 무한한 길, 곱공간의 콤팩트성, ACA₀ 와의 동치
@@ -64,6 +64,7 @@ graph TD
             - [열 소거 나무](column-elimination-trees.md): 대칭이 아닌 행렬의 열 교차 그래프, 곧 AᵀA 의 소거 나무. 부분 피벗 LU 의 구조 한계, 열 사이의 의존, 행마다 경로로 바꿔 행렬 곱 없이 구하는 방법, QR 분해의 R
   - [Sylvester 네 점 문제](sylvester-four-point.md): 무작위 네 점이 볼록 위치일 확률, Blaschke 의 극값과 직선 교차수의 점근 상수
 - [그래프 마이너](graph-minors.md): 정렬 준순서와 유한 금지 마이너
+  - [Nowhere dense 그래프 모임](nowhere-dense-graph-classes.md): 반지름 r 이하 덩어리를 합쳐 만들 수 있는 완전 그래프의 크기가 유계인 모임, 얕은 마이너와 유계 확장, 1차 논리 모델 검사의 경계
 - [나무폭](treewidth.md): 주머니로 묶은 나무 분해, 마이너 단조성, 주머니 단위 동적 계획법
   - [경로폭](pathwidth.md): 주머니를 한 줄로 늘어놓은 분해의 폭, 구간 그래프와 정점 탐색 수와의 일치
   - [가지폭](branchwidth.md): 간선 집합의 가르기로 재는 폭, 나무폭과의 상수배 관계와 평면 그래프의 쌍대성
