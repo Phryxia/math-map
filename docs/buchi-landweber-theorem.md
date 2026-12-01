@@ -42,7 +42,7 @@ Büchi 오토마타가 인식하는 $L$ 로 정한 Church 게임에서는 다음
 
 ## 증명의 요지
 
-$L$ 을 인식하는 Büchi 오토마타를 같은 언어를 인식하는 결정적 패리티 오토마타 $\mathcal D=(Q,\Sigma_I\times\Sigma_O,\delta,q_0,\Omega)$ 로 바꾼다. 결정적 Büchi 오토마타로는 바꿀 수 없는 언어가 있으므로 판정 조건을 우선순위의 홀짝으로 바꾼다.
+[McNaughton 정리](mcnaughton-theorem.md)에 따라 $L$ 을 인식하는 Büchi 오토마타를 같은 언어를 인식하는 결정적 패리티 오토마타 $\mathcal D=(Q,\Sigma_I\times\Sigma_O,\delta,q_0,\Omega)$ 로 바꾼다. 결정적 Büchi 오토마타로는 바꿀 수 없는 언어가 있으므로 판정 조건을 우선순위의 홀짝으로 바꾼다.
 
 [패리티 게임](parity-games.md)을 다음과 같이 만든다. 환경의 칸은 $q\in Q$ 이고 $x$ 를 골라 칸 $(q,x)$ 로 간다. 프로그램의 칸은 $(q,x)$ 이고 $y$ 를 골라 칸 $\delta(q,(x,y))$ 로 간다. 칸 $q$ 의 우선순위는 $\Omega(q)$ 이고, 칸 $(q,x)$ 에는 판의 승패를 바꾸지 않게 가장 작은 우선순위를 준다.
 
@@ -68,6 +68,7 @@ $L$ 을 인식하는 Büchi 오토마타를 같은 언어를 인식하는 결정
 
 ## 선수지식
 
+- [McNaughton 정리](mcnaughton-theorem.md)
 - [패리티 게임](parity-games.md)
 
 ## 더 알아보기

@@ -62,7 +62,7 @@ $a$ 가 유한 번만 나오는 무한 문자열의 언어는 어떤 결정적 B
 
 - [선형 시제 논리](linear-temporal-logic.md)(linear temporal logic, LTL)의 모델 검사. 명세 $\varphi$ 의 부정을 상태 $2^{O(\vert\varphi\vert)}$ 개의 Büchi 오토마타로 바꾸고, 검사할 시스템의 상태 그래프와 곱을 만든 뒤 공백성을 판정한다.[^3] 공백이 아니면 공백성 판정이 찾은 경로와 순환이 명세를 어기는 실행의 예다.
 - 무한 나무로의 확장. Rabin 은 무한 나무를 읽는 오토마타로 같은 논법을 세워 두 후속자 함수에 대한 단항 2차 이론의 결정 가능성을 증명했다. 이것이 [Rabin 나무 정리](rabin-tree-theorem.md)다. 유한 나무 쪽은 [나무 오토마타](tree-automata.md)가 다룬다.
-- 반응형 시스템의 합성. 환경과 번갈아 글자를 고르는 게임에서 결과 문자열이 ω-정규언어에 들도록 하는 전략을 찾는 문제가, Büchi 오토마타를 결정적 판본으로 바꾸는 구성과 그 위의 게임 풀이로 풀린다.
+- 반응형 시스템의 합성. 환경과 번갈아 글자를 고르는 게임에서 결과 문자열이 ω-정규언어에 들도록 하는 전략을 찾는 문제가, Büchi 오토마타를 결정적 판본으로 바꾸는 구성과 그 위의 게임 풀이로 풀린다. 이것이 [Büchi–Landweber 정리](buchi-landweber-theorem.md)다.
 
 [^1]: J. R. Büchi, "On a decision method in restricted second order arithmetic", in *Logic, Methodology and Philosophy of Science, Proceedings of the 1960 International Congress*, Stanford University Press (1962), 1–11.
 
@@ -80,5 +80,6 @@ $a$ 가 유한 번만 나오는 무한 문자열의 언어는 어떤 결정적 B
 
 - [선형 시제 논리](linear-temporal-logic.md)
 - [Rabin 나무 정리](rabin-tree-theorem.md)
+- [McNaughton 정리](mcnaughton-theorem.md)
 
 #computation #logic
