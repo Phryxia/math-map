@@ -102,7 +102,7 @@ MSO 에서 집합 한정사를 빼고 1차 논리만 쓰면 정의되는 언어�
 - 검증 도구. WS1S 의 결정 절차가 하드웨어 회로와 자료구조의 성질을 MSO 문장으로 적고 오토마타로 번역해 확인하는 데 쓰인다. 번역의 크기는 최악에 지수 탑이지만 실제 명세에서는 중간 오토마타를 최소화하며 진행한다.
 - 나무와 그래프로의 확장. 같은 번역을 순위 나무에 적용하면 [나무 오토마타](tree-automata.md)의 단항 2차 논리 대응이 되고, 나무 분해가 있는 그래프로 옮기면 [Courcelle 정리](courcelle-theorem.md)가 된다.
 - 기술 복잡도. [Fagin 정리](fagin-theorem.md)는 아무 항수의 관계를 고르는 존재 2차 문장이 NP(nondeterministic polynomial time)와 같다고 말한다. 문자열 위에서 고르는 관계를 단항으로 제한하면 정의되는 언어가 정규언어로 줄어든다.
-- 무한 문자열. Büchi 는 무한 문자열을 읽는 [Büchi 오토마타](buchi-automata.md)로 같은 대응을 세워 후속자 함수에 대한 단항 2차 이론(S1S)의 결정 가능성을 증명했고, 선형 시제 논리(linear temporal logic, LTL)의 모델 검사가 이 오토마타를 쓴다.
+- 무한 문자열. Büchi 는 무한 문자열을 읽는 [Büchi 오토마타](buchi-automata.md)로 같은 대응을 세워 후속자 함수에 대한 단항 2차 이론(S1S)의 결정 가능성을 증명했고, [선형 시제 논리](linear-temporal-logic.md)(linear temporal logic, LTL)의 모델 검사가 이 오토마타를 쓴다.
 
 [^1]: J. R. Büchi, "Weak second-order arithmetic and finite automata", Zeitschrift für mathematische Logik und Grundlagen der Mathematik 6 (1960), 66–92.
 
