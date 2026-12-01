@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T01:03:29.804Z",
-  "nextSeq": 3489,
+  "savedAt": "2026-12-01T05:00:32.471Z",
+  "nextSeq": 3493,
   "items": [
     {
       "id": "3e6e98f8",
@@ -4292,14 +4292,6 @@
       "seq": 3152
     },
     {
-      "id": "6ed3b000",
-      "title": "Runge–Kutta 와 다단계 방법 축의 남은 후속 (2026-11-20 갱신)",
-      "priority": 10,
-      "note": "#analysis #computation #algorithms. 옛 0c57fb73 외. 2026-11-19 회차들에 modified-equations, symplectic-runge-kutta-methods, partitioned-runge-kutta-methods 를 썼고, 2026-11-20 회차에 ssp-runge-kutta-methods(부모 runge-kutta-methods, tvd-schemes, 함수해석 개관 전체 변동 감소 방법 아래), rattle-method(부모 partitioned-runge-kutta-methods, 미분기하 개관), partial-contraction(부모 contraction-analysis, graph-laplacian, 해석학 개관 수축 해석 아래)을 썼다. 남은 후보: 음함수 Runge-Kutta 의 단 차수 감소(order reduction)와 Prothero-Robinson 시험 방정식(부모 stiff-equations), 미분대수방정식에 쓰는 Runge-Kutta 방법(부모 differential-algebraic-equations), 저장량이 적은 SSP 방법(부모 ssp-runge-kutta-methods). ls docs 로 먼저 확인.",
-      "createdAt": "2026-11-20T00:59:46.495Z",
-      "seq": 3159
-    },
-    {
       "id": "2f5436d8",
       "title": "주제 모형과 베이즈 비모수의 남은 후속 (2026-11-20 갱신)",
       "priority": 10,
@@ -4626,6 +4618,14 @@
       "note": "#optimization #analysis. 2026-12-01 회차에 extremum-seeking-control(부모 gradient-descent), iterative-learning-control, anti-windup(둘 다 부모 pid-control), lead-lag-compensator(부모 bode-plot)를 썼다. 후보: 반복 제어(repetitive control, 부모 internal-model-principle; 출처 확인 먼저), 노름 최적 반복 학습 제어(Amann–Owens–Rogers 1996; 출처 확인 먼저), 모형 기반 와인드업 방지(Zaccarian–Teel 2011), 극값 탐색의 다변수판.",
       "createdAt": "2026-12-01T01:03:22.311Z",
       "seq": 3488
+    },
+    {
+      "id": "bf6b237b",
+      "title": "Runge–Kutta 와 다단계 방법 축의 남은 후속 (2026-12-01 갱신)",
+      "priority": 10,
+      "note": "#analysis #computation #algorithms. 옛 6ed3b000, c3ded513, 0c57fb73. 2026-12-01 회차에 runge-kutta-order-reduction(부모 stiff-equations), collocation-runge-kutta-methods(부모 runge-kutta-methods, gaussian-quadrature), runge-kutta-methods-for-daes(부모 differential-algebraic-equations, collocation-runge-kutta-methods), diagonally-implicit-runge-kutta-methods(부모 stiff-equations), imex-runge-kutta-methods(부모 diagonally-implicit-runge-kutta-methods)를 쓰고 gaussian-quadrature 에 Gauss-Radau, Gauss-Lobatto 절을 더했다. 남은 후보: 저장량이 적은 SSP 방법(부모 ssp-runge-kutta-methods), 선의 방법에서 시간 의존 경계값의 차수 감소와 경계값 수정(부모 runge-kutta-order-reduction, method-of-lines), 점근 보존 방법(부모 imex-runge-kutta-methods; 저장소 확인). ls docs 로 먼저 확인.",
+      "createdAt": "2026-12-01T05:00:26.109Z",
+      "seq": 3492
     },
     {
       "id": "dfb3e493",
