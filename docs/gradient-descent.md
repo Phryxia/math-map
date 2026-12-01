@@ -181,5 +181,6 @@ $$
 
 - [다층 퍼셉트론](multilayer-perceptron.md)
 - [변분 오토인코더](variational-autoencoder.md)
+- [극값 탐색 제어](extremum-seeking-control.md)
 
 #optimization #machine_learning #statistics

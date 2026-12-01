@@ -77,6 +77,7 @@ graph TD
   - [온라인 볼록 최적화](online-convex-optimization.md): 손실을 모르는 채 점을 고르는 반복 게임의 후회, 선도자 따르기의 실패와 온라인 경사하강법의 √T 한계, 강볼록 손실의 로그 후회
   - [거울 하강법](mirror-descent.md): 거리의 제곱 대신 Bregman divergence 로 걸음을 재는 1 차 방법, 확률 단체에서 차원 의존이 log n 인 수렴률
   - [엑스트라그레이디언트 방법](extragradient-method.md): 시험 걸음 자리의 기울기로 다시 걸어 안장점 문제의 회전을 수렴으로 바꾸는 반복, 단조 Lipschitz 변분 부등식의 수렴과 평균 반복의 O(1/k) 간격, Popov 방법. 단조 작용소(함수해석 개관)를 먼저 읽는다
+  - [극값 탐색 제어](extremum-seeking-control.md): 식을 모르는 성능의 값만 재며 조절 변수를 사인파로 흔들고 복조한 평균을 기울기로 쓰는 제어, 기울기의 a/2 배 추정, 평균화와 Krstić–Wang 수렴 정리, 떨림이 만드는 손실, 최대 전력점 추종
 - [근접 경사법](proximal-gradient-method.md): 미분 불가능한 볼록 항을 근접 연산자로 처리하는 반복, 연성 문턱과 ISTA(iterative shrinkage-thresholding algorithm)
   - [Moreau 포락](moreau-envelope.md): 꺾인 볼록 함수를 근접 연산자의 최솟값으로 매끄럽게 만든 함수, 기울기 공식과 Moreau 분해
     - [근접점 방법](proximal-point-method.md): 근접 연산자만 되풀이하는 반복, 도착점의 부분기울기로 밟는 음해적 걸음, 보폭에 상한이 없는 O(1/k) 수렴률과 증강 Lagrangian 방법
