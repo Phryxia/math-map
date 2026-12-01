@@ -146,6 +146,7 @@ $$
 - [Gödel 불완전성 정리](godel-incompleteness.md)
 - [산술적 계층](arithmetical-hierarchy.md)
 - [Fagin 정리](fagin-theorem.md)
+- [Trakhtenbrot 정리](trakhtenbrot-theorem.md)
 
 ### 기초 프로그램
 
