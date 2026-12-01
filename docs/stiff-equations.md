@@ -90,10 +90,16 @@ $$
 
 ## 더 알아보기
 
+### 강성 문제의 해법
+
 - [θ 방법](theta-method.md)
 - [후진 차분 공식](backward-differentiation-formulas.md)
 - [지수 적분기](exponential-integrators.md)
 - [Rosenbrock 방법](rosenbrock-methods.md)
+
+### 정확도와 응용
+
+- [Runge–Kutta 방법의 차수 감소](runge-kutta-order-reduction.md)
 - [선의 방법](method-of-lines.md)
 
 #analysis #computation #algorithms

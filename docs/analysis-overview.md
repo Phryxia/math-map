@@ -189,6 +189,7 @@ graph TD
   - [θ 방법](theta-method.md): 걸음 양끝의 기울기를 1−θ 와 θ 로 섞는 한 걸음 방법, θ = 1/2 에서만 차수 2, θ ≥ 1/2 의 A-안정성과 θ = 1 의 L-안정성
   - [지수 적분기](exponential-integrators.md): 선형 부분을 행렬 지수로 정확히 풀고 나머지만 다항식으로 근사하는 방법, φ 함수, 지수 Euler 방법과 ETDRK2, 강성 문제에서의 감쇠
   - [Rosenbrock 방법](rosenbrock-methods.md): Newton 반복을 한 번에서 멈춘 선형 음함수 방법, 단마다 같은 계수행렬 I − hγJ, L-안정 2 차 방법, 근사 Jacobi 행렬을 허용하는 W 방법
+  - [Runge–Kutta 방법의 차수 감소](runge-kutta-order-reduction.md): 강성 문제에서 음함수 방법의 오차가 고전적 차수보다 느리게 주는 현상, Prothero–Robinson 시험 방정식, 단 차수 C(q), R(∞) 에 따른 차수 q 와 q+1, B-수렴
   - [후진 차분 공식](backward-differentiation-formulas.md): 지나온 값과 새 값을 지나는 보간 다항식의 새 점 기울기로 만든 음함수 다단계 공식. 차수 k 와 k≤6 의 영안정성, A(α)-안정의 각, 무한대에서의 감쇠, Newton 반복
     - [미분대수방정식](differential-algebraic-equations.md): 도함수가 없는 제약식이 섞인 연립 미분방정식, 미분 지표와 무모순 처음 값, Weierstrass–Kronecker 표준형, 진자의 지표 3 과 이탈, 후진 차분 공식의 수렴
 - [Lyapunov 안정성](lyapunov-stability.md): 해를 구하지 않고 평형점 근처에 머무는지 판정하는 Lyapunov 함수와 선형화
