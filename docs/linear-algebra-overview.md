@@ -57,6 +57,7 @@ graph TD
       - [Luenberger 관측기](luenberger-observer.md): 출력과 모형 출력의 차이로 고쳐 가며 재지 않는 상태를 추정하는 장치, 오차가 따르는 A−LC, 쌍대성으로 얻는 관측기 고윳값 배치, 데드비트 관측기, 검출 가능성, 분리 원리
       - [최소 실현](minimal-realization.md): 임펄스 응답을 내는 상태공간 모형 가운데 상태가 가장 적은 것, 가제어이고 가관측인 것과의 동치, Hankel 행렬의 계수와 Ho–Kalman 알고리즘, 닮음 변환에 의한 유일성, Kalman 분해, 극과 영점의 소거
       - [되먹임 선형화](feedback-linearization.md): 비선형 항을 입력으로 지워 닫힌 계를 선형계로 만드는 설계, 진자의 중력 항 지우기, Lie 미분과 상대 차수, 입출력 선형화와 영 동역학, 정규형, 최소 위상과 국소 안정화, Lie 괄호로 쓴 상태 선형화 조건
+        - [미분 평탄성](differential-flatness.md): 상태와 입력이 한 출력과 그 도함수로 적히는 성질, 진자를 1 초에 옮기는 삼차식 궤적과 입력, 궤적 계획, 입력 하나일 때 되먹임 선형화와의 동치, 바퀴 달린 수레의 평탄 출력
   - [Perron–Frobenius 정리](perron-frobenius.md): 음이 아닌 행렬의 최대 고윳값이 단순하고 고유벡터가 양이라는 정리
   - [거듭제곱법](power-iteration.md): 행렬을 거듭 곱해 절댓값이 가장 큰 고윳값의 고유벡터로 가는 반복, 고윳값 비의 수렴률, 이동 역반복과 부분공간 반복
   - [Gershgorin 원판 정리](gershgorin-circle-theorem.md): 고윳값이 대각성분 중심, 비대각 절댓값 합 반지름의 원판들 안에 있다는 정리, Levy–Desplanques 정리와 성분별 개수, 대각 닮음

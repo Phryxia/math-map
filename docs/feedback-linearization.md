@@ -100,6 +100,7 @@ $$
 # 활용
 
 - 로봇 팔. 관성 행렬과 원심력 항을 입력으로 지우는 계산 토크 제어(computed torque control)가 상태 선형화다.
+- 궤적 계획. 상대 차수 $n$ 인 출력은 [미분 평탄성](differential-flatness.md)의 평탄 출력이어서, 그 출력의 궤적을 정하면 상태와 입력이 미분으로 나온다.
 - 항공기와 헬리콥터. 출력이 둘 이상인 계에서 출력마다 상대 차수를 맞추는 다입력판을 쓴다.
 - [역진 설계](backstepping.md). 엄격 되먹임 꼴의 계에서 비선형 항을 모두 지우는 대신 Lyapunov 함수를 줄이는 항만 남겨, 같은 계를 더 작은 입력으로 안정화한다.
 - [미끄럼 모드 제어](sliding-mode-control.md). 정규형의 $\xi$ 로 미끄럼 곡면을 정하고, 모형 오차를 부호 입력으로 지운다.
@@ -114,6 +115,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [미분 평탄성](differential-flatness.md)
 
 #optimization #differential_geometry #linear_algebra
