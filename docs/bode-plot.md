@@ -76,5 +76,6 @@ $\log\coth(\vert u\vert/2)$ 의 적분이 $\pi^2/2$ 이므로, 크기 기울기�
 ## 더 알아보기
 
 - [Bode 감도 적분](bode-sensitivity-integral.md)
+- [앞섬–뒤짐 보상기](lead-lag-compensator.md)
 
 #complex_analysis #signal_processing #optimization
