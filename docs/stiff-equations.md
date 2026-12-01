@@ -93,6 +93,7 @@ $$
 ### 강성 문제의 해법
 
 - [θ 방법](theta-method.md)
+- [대각 음함수 Runge–Kutta 방법](diagonally-implicit-runge-kutta-methods.md)
 - [후진 차분 공식](backward-differentiation-formulas.md)
 - [지수 적분기](exponential-integrators.md)
 - [Rosenbrock 방법](rosenbrock-methods.md)

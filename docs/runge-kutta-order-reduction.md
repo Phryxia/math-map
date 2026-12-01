@@ -112,7 +112,7 @@ $$
 R(z)=\frac{1+z/2+z^2/12}{1-z/2+z^2/12}
 $$
 
-2 단 Radau IIA 방법은 $q+1=p$ 라 차수 감소가 없다. 대각 음함수 Runge–Kutta 방법(singly diagonally implicit Runge–Kutta, SDIRK)은 첫 단이 $a\_{11}\ne 0$, $c_1=a\_{11}$ 이라 $C(2)$ 의 첫 식 $a\_{11}c_1=c_1^2/2$ 를 만족하지 못해 단 차수가 1 이다.
+2 단 Radau IIA 방법은 $q+1=p$ 라 차수 감소가 없다. [대각 음함수 Runge–Kutta 방법](diagonally-implicit-runge-kutta-methods.md) 가운데 대각 성분이 모두 같은 SDIRK(singly diagonally implicit Runge–Kutta) 방법은 첫 단이 $a\_{11}\ne 0$, $c_1=a\_{11}$ 이라 $C(2)$ 의 첫 식 $a\_{11}c_1=c_1^2/2$ 를 만족하지 못해 단 차수가 1 이다.
 
 ## B-수렴
 
