@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-01T08:50:39.692Z",
-  "nextSeq": 3495,
+  "savedAt": "2026-12-01T12:50:08.896Z",
+  "nextSeq": 3501,
   "items": [
     {
       "id": "3e6e98f8",
@@ -4628,20 +4628,28 @@
       "seq": 3492
     },
     {
-      "id": "386b940c",
-      "title": "Gaifman 국소성 정리와 Hanf 국소성",
+      "id": "0d4ab57c",
+      "title": "양상 μ 계산",
       "priority": 10,
-      "note": "신규 주제(logic). 부모 ehrenfeucht-fraisse-games. 1차 논리식이 반지름 r 공 안의 국소 성질의 Boole 조합으로 적힌다는 Gaifman 정리와 Hanf 국소성, 연결성과 비순환성이 1차 문장으로 적히지 않음의 국소성 증명. 2026-12-01 저장소에 제목, 헤딩, 원어(Gaifman, Hanf) 모두 없음 확인. foundations-overview 모형론 갈래의 Ehrenfeucht–Fraïssé 게임 아래",
-      "createdAt": "2026-12-01T08:50:30.520Z",
-      "seq": 3493
+      "note": "신규 주제(computation, logic). 부모 computation-tree-logic. 최소·최대 고정점 연산자를 더한 양상 논리(modal mu-calculus, Kozen 1983), CTL 과 LTL 의 번역, 교대 깊이와 패리티 게임으로의 모델 검사 환원. 2026-12-01 확인: 제목·헤딩·원어(mu-calculus) 모두 없음, computation-tree-logic 의 고정점 표현 절만 있다",
+      "createdAt": "2026-12-01T12:50:02.598Z",
+      "seq": 3498
     },
     {
-      "id": "6d8c2225",
-      "title": "단항 2차 논리와 Büchi–Elgot–Trakhtenbrot 정리",
+      "id": "6ea038d7",
+      "title": "Rabin 나무 정리와 S2S 의 결정 가능성",
       "priority": 10,
-      "note": "신규 주제(logic, computation). 부모 finite-automata 와 first-order-logic. 문자열 위의 단항 2차 논리(MSO)로 정의되는 언어가 정규언어와 같다는 정리, 오토마타에서 MSO 로 상태를 집합 변수로 고르는 방향과 MSO 에서 오토마타로 한정사를 투영으로 바꾸는 방향. finite-automata 활용 절에 이름만 있고 문서 없음(2026-12-01 확인, Büchi 는 finite-automata 한 곳뿐). Fagin 정리 문서의 활용 절에서 링크할 것",
-      "createdAt": "2026-12-01T08:50:30.609Z",
-      "seq": 3494
+      "note": "신규 주제(computation, logic). 부모 buchi-automata 와 tree-automata. 무한 이진 나무 위의 Rabin 오토마타, 여집합 닫힘, 두 후속자 단항 2차 이론의 결정 가능성(Rabin 1969). 2026-12-01 확인: 제목·헤딩에 없고 tree-automata 활용 절과 buchi-automata 활용 절에 이름만 있다",
+      "createdAt": "2026-12-01T12:50:02.667Z",
+      "seq": 3499
+    },
+    {
+      "id": "f129d6d2",
+      "title": "nowhere dense 그래프 모임",
+      "priority": 10,
+      "note": "신규 주제(graph_theory, computation). 부모 seese-theorem 과 graph-minors. Nešetřil–Ossona de Mendez 의 얕은 마이너로 정의한 성김, 유계 확장 모임과의 관계, 1차 모형 검사의 고정 매개변수 다루기 쉬움 경계(Grohe–Kreutzer–Siebertz). 2026-12-01 확인: 그래프 쪽 nowhere dense 는 seese-theorem 한 곳뿐(baire-category 등은 위상의 조밀하지 않은 집합)",
+      "createdAt": "2026-12-01T12:50:02.733Z",
+      "seq": 3500
     },
     {
       "id": "dfb3e493",
