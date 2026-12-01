@@ -81,7 +81,7 @@ $\Sigma_2=\lbrace f\rbrace$ 와 $\Sigma_0=\lbrace a,b\rbrace$ 위의 언어 $\lb
 - [Courcelle 정리](courcelle-theorem.md)의 증명이 나무 분해를 항으로 보고 MSO 논리식을 나무 오토마타로 번역한다. 사영과 여집합을 번갈아 쓰므로 번역의 상수가 논리식의 한정사 교대 수에 대해 지수 탑으로 커진다.
 - 문서 스키마 검증에서 허용되는 문서를 정규 나무 언어로 적고, 주어진 문서가 그 언어에 드는지를 오토마타 한 번 돌리기로 판정한다.
 - 항 재작성에서 재작성 규칙의 왼쪽과 맞는 부분항을 찾는 일이 상향 오토마타의 실행이고, 여러 규칙을 한 오토마타로 합쳐 한 번에 훑는다.
-- 무한 나무로 옮긴 판본에서 수용 조건을 Rabin 조건으로 두면 오토마타의 공백성이 결정 가능하고, 거기서 두 후속자 이론의 결정 가능성이 나온다[^2].
+- 무한 나무로 옮긴 판본에서 수용 조건을 Rabin 조건으로 두면 오토마타의 공백성이 결정 가능하고, 거기서 두 후속자 이론의 결정 가능성이 나온다[^2]. 이것이 [Rabin 나무 정리](rabin-tree-theorem.md)다.
 
 [^1]: James W. Thatcher, Jesse B. Wright, "Generalized finite automata theory with an application to a decision problem of second-order logic", Mathematical Systems Theory 2 (1968), 57–81.
 
@@ -96,5 +96,6 @@ $\Sigma_2=\lbrace f\rbrace$ 와 $\Sigma_0=\lbrace a,b\rbrace$ 위의 언어 $\lb
 ## 더 알아보기
 
 - [Courcelle 정리](courcelle-theorem.md)
+- [Rabin 나무 정리](rabin-tree-theorem.md)
 
 #computation #logic #algorithms #graph_theory
