@@ -84,6 +84,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [계산 나무 논리](computation-tree-logic.md)
 
 #computation #logic
