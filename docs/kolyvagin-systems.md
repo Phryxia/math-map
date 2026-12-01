@@ -187,7 +187,7 @@ Euler 계에 Kolyvagin 유도 연산자를 쓰면 유도류 $\kappa_n$ 이 나�
 
 ## 타원곡선의 Selmer 군
 
-$T=T_p(E)$ 에서 $p$ 를 완화한 구조의 핵심계수가 $1$ 이고, Kato 의 zeta 원소(Kato's zeta elements)의 Euler 계가 그 구조의 Kolyvagin 계를 준다. 결론은 타원곡선의 원분 Iwasawa 주추측의 한쪽 나눔이고, 반대쪽 나눔은 Skinner–Urban 이 Eisenstein 합동으로 증명했다. [Heegner 점](heegner-points.md)의 Euler 계에서 나오는 Kolyvagin 계와 Gross–Zagier 공식을 합치면, 해석적 순위가 $1$ 이하일 때 $E(\mathbb Q)$ 의 순위가 해석적 순위와 같고 $\text{Ш}(E/\mathbb Q)$ 가 유한하다는 Kolyvagin 의 정리이 나온다. 이것이 [Birch–Swinnerton-Dyer 추측](birch-swinnerton-dyer.md)(Birch and Swinnerton-Dyer conjecture, BSD)의 순위 $1$ 이하 경우다.
+$T=T_p(E)$ 에서 $p$ 를 완화한 구조의 핵심계수가 $1$ 이고, Kato 의 zeta 원소(Kato's zeta elements)의 Euler 계가 그 구조의 Kolyvagin 계를 준다. 결론은 타원곡선의 원분 Iwasawa 주추측의 한쪽 나눔이고, 반대쪽 나눔은 Skinner–Urban 이 [Eisenstein 합동](herbrand-ribet.md)으로 증명했다. [Heegner 점](heegner-points.md)의 Euler 계에서 나오는 Kolyvagin 계와 Gross–Zagier 공식을 합치면, 해석적 순위가 $1$ 이하일 때 $E(\mathbb Q)$ 의 순위가 해석적 순위와 같고 $\text{Ш}(E/\mathbb Q)$ 가 유한하다는 Kolyvagin 의 정리가 나온다. 이것이 [Birch–Swinnerton-Dyer 추측](birch-swinnerton-dyer.md)(Birch and Swinnerton-Dyer conjecture, BSD)의 순위 $1$ 이하 경우다.
 
 ## 이분 Euler 계
 
