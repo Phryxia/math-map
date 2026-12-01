@@ -141,7 +141,7 @@ NFA 의 동치성·전체성 판정은 PSPACE(polynomial space)-완전이다. [N
 ## 이론적 연결
 
 - 동치관계. Myhill–Nerode 정리의 최소 DFA 는 기계 없이 언어 $L$ 만으로 정의되는 동치관계 $\equiv_L$ 의 동치류로 구성된다.
-- 대수와 논리. 정규언어는 문자열 위의 단항 2차 논리(monadic second-order logic, MSO)로 정의 가능한 언어와 일치한다(Büchi–Elgot–Trakhtenbrot 정리). [1차 논리](first-order-logic.md)로만 정의 가능한 언어는 스타 없는 정규언어와 일치한다.
+- 대수와 논리. 정규언어는 문자열 위의 단항 2차 논리(monadic second-order logic, MSO)로 정의 가능한 언어와 일치한다([Büchi–Elgot–Trakhtenbrot 정리](buchi-elgot-trakhtenbrot-theorem.md)). [1차 논리](first-order-logic.md)로만 정의 가능한 언어는 스타 없는 정규언어와 일치한다.
 - 학습 이론. Angluin 의 L* 알고리즘은 소속 질의와 동치 질의만으로 최소 DFA 를 다항시간에 학습한다. 관측표의 행이 곧 Myhill–Nerode 동치류의 근사다[^2].
 
 [^1]: J. E. Hopcroft, R. Motwani, J. D. Ullman, Introduction to Automata Theory, Languages, and Computation, https://archive.org/details/introductiontoau0000hopc
@@ -158,6 +158,7 @@ NFA 의 동치성·전체성 판정은 PSPACE(polynomial space)-완전이다. [N
 
 - [문맥 자유 문법](context-free-grammars.md)
 - [나무 오토마타](tree-automata.md)
+- [Büchi–Elgot–Trakhtenbrot 정리](buchi-elgot-trakhtenbrot-theorem.md)
 - [Knuth–Morris–Pratt 알고리즘](knuth-morris-pratt.md)
 - [Thue–Morse 수열](thue-morse-sequence.md)
 

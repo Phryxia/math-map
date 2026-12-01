@@ -72,6 +72,7 @@ $$
 - 기술 복잡도(descriptive complexity). 복잡도 부류를 그 부류의 문제를 적는 논리로 정하는 분야이고, Fagin 정리가 그 첫 결과다. 선형순서가 주어진 유한 구조에서 P 는 1차 논리에 최소 고정점 연산을 더한 논리와 같다([Immerman–Vardi 정리](immerman-vardi-theorem.md)).[^3]
 - NP-완전성의 논리적 증명. 존재 2차 문장의 1차 부분을 명제 변수로 펼치면 구조마다 SAT(satisfiability) 식이 하나 나오고, 이 변환이 모든 NP 문제를 SAT 로 보내는 환원이 된다.
 - 제약 만족 문제의 분류. [제약 만족 문제](constraint-satisfaction-problems.md)는 단항 관계 변수를 골라 금지된 패턴이 없음을 확인하는 존재 2차 문장의 특수한 꼴이다. Feder 와 Vardi 는 이 꼴의 문장으로 정의되는 부류가 제약 만족 문제와 계산적으로 같음을 보이고 이분법 추측을 세웠고, 이 추측은 Bulatov 와 Zhuk 가 증명했다.
+- 단항 관계로의 제한. 고르는 관계를 단항으로 제한하고 구조를 문자열로 좁히면, 정의되는 언어는 NP 전체가 아니라 정규언어다([Büchi–Elgot–Trakhtenbrot 정리](buchi-elgot-trakhtenbrot-theorem.md)).
 
 [^1]: R. Fagin, *Generalized first-order spectra and polynomial-time recognizable sets*, in R. Karp (ed.), *Complexity of Computation*, SIAM–AMS Proceedings **7** (1974), 43–73.
 
