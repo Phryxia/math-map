@@ -71,6 +71,7 @@ graph TD
 먼저 읽을 갈래: 논리의 체계. 시작 문서: [모형론](model-theory.md). 먼저 읽을 것: [거리 공간](metric-spaces.md)과 [필터와 그물](filters-and-nets.md)(위상 개관).
 
 - [모형론](model-theory.md): 구조와 논리식의 관계, 양화사 소거와 범주성
+  - [Ehrenfeucht–Fraïssé 게임](ehrenfeucht-fraisse-games.md): 두 구조에서 원소를 번갈아 고르는 게임으로 한정사 깊이별 동치를 판정, 유한 선형순서의 홀짝이 1차 문장으로 적히지 않음
 - [초곱](ultraproducts.md): 초필터로 묶은 구조, Łoś 정리와 콤팩트성의 모형 구성
   - [Fraïssé 극한](fraisse-limits.md): 유한 구조의 족에서 얻는 가산 균질 구조, 확장 성질과 Rado 그래프
     - [1차 논리의 0-1 법칙](first-order-zero-one-law.md): 무작위 그래프에서 1차 문장의 성립 확률이 0 이나 1 로 간다는 정리, 확장 공리와 Rado 그래프의 완전한 이론

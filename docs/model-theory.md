@@ -95,6 +95,10 @@ $T$ 가 완전하지 않으면 $\sigma$ 와 $\neg\sigma$ 의 모형이 따로 �
 - [초곱](ultraproducts.md)
 - [Fraïssé 극한](fraisse-limits.md)
 
+### 구조의 비교
+
+- [Ehrenfeucht–Fraïssé 게임](ehrenfeucht-fraisse-games.md)
+
 ### 이론의 분류
 
 - [o-최소성](o-minimality.md)
