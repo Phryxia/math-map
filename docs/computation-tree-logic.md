@@ -79,6 +79,6 @@ CTL 과 LTL(linear temporal logic)은 서로 다른 성질을 적는다.[^2] 직
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [양상 μ 계산](modal-mu-calculus.md)
 
 #computation #logic #graph_theory

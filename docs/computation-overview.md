@@ -88,6 +88,7 @@ graph TD
   - [Büchi 오토마타](buchi-automata.md): 수용 상태를 무한히 자주 지나면 받아들이는 무한 문자열의 오토마타, 결정적 판본의 약함, 여집합과 S1S 의 결정 가능성, LTL(linear temporal logic) 모델 검사
     - [선형 시제 논리](linear-temporal-logic.md): 다음, 언젠가, 항상, ~할 때까지로 실행을 적는 논리, 1차 논리와 같다는 Kamp 정리, Büchi 오토마타로의 번역과 PSPACE-완전한 모델 검사
       - [계산 나무 논리](computation-tree-logic.md): 어떤 경로와 모든 경로를 시제 연산자 앞에 붙이는 논리, 상태를 표시해 가는 선형 시간 모델 검사와 고정점 표현, LTL 과의 표현력 비교
+        - [양상 μ 계산](modal-mu-calculus.md): 다음 상태 연산과 최소·최대 고정점으로 성질을 적는 논리, 교대 깊이, 시제 논리의 번역과 패리티 게임으로의 모델 검사
 - [Lambda calculus](lambda-calculus.md): 함수 적용만으로 세운 계산 모형, $\beta$ 축약과 Church–Rosser 정리
   - [Curry–Howard 대응](curry-howard.md): 증명과 프로그램, 명제와 타입의 대응
 - [Church–Turing 논제](church-turing-thesis.md): 효과적 계산 가능성을 Turing 기계로 정의하는 주장, 세 정의의 동치와 Turing 의 분석
