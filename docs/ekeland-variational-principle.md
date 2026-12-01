@@ -90,6 +90,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [산길 정리](mountain-pass-theorem.md)
 
 #analysis #optimization #functional_analysis
