@@ -115,6 +115,7 @@ graph TD
   - [숨긴 클릭 문제](planted-clique.md): 무작위 그래프에 심은 크기 k 의 클릭 찾기, 정보 이론적 문턱 2log₂n 과 다항시간의 √n, 차수와 스펙트럼 방법, 희소 주성분 분석으로 가는 환원
 - [매개변수 복잡도](parameterized-complexity.md): 실행 시간을 f(k)·n^c 로 막는 고정 매개변수 다루기 쉬움, 커널과의 동치, 정점 덮개의 분기와 커널, W 계층과 지수 시간 가설
   - [지수 시간 가설](exponential-time-hypothesis.md): 3-SAT 의 2^{o(n)} 알고리즘이 없다는 ETH 와 k-SAT 의 밑이 2 로 가는 SETH, 희소화 보조정리, 직교 벡터와 편집 거리의 세분된 하한
+  - [Seese 정리](seese-theorem.md): 차수가 유계인 구조에서 고정된 1차 문장을 근방 유형의 개수로 선형 시간에 판정, 문턱 Hanf 정리와 클릭 문장의 W[1]-난해성
 - [Ladner 정리](ladner-theorem.md): P ≠ NP 이면 P 에도 NP-완전에도 들지 않는 NP 언어가 있다는 정리, 느리게 자라는 덧붙이기와 중간 차수의 조밀성
 - [셈 복잡도](counting-complexity.md): 해의 수를 세는 함수의 부류 #P, 해 보존 환원과 #SAT 의 완전성, 판정이 쉬운 문제의 세기와 근사 세기
   - [PP](probabilistic-polynomial-time.md): 정답 확률이 1/2 보다 조금이라도 크면 되는 무작위 다항시간 부류, 과반 충족 문제의 완전성과 차이 함수, NP 의 포함과 교집합 닫힘, P^PP = P^#P
