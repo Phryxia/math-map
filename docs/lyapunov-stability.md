@@ -85,6 +85,7 @@ $$
 - 보존계. [Hamilton 역학](hamiltonian-mechanics.md)에서 에너지는 해를 따라 보존되므로 $\dot V=0$ 이다. 에너지가 극소인 평형점은 안정하지만 점근 안정하지는 않다.
 - 경사 흐름(gradient flow). $x'=-\nabla F(x)$ 에서 $V=F-F(x^\ast)$ 는 $\dot V=-\vert\nabla F\vert^2\le 0$ 을 만족한다. [경사하강법](gradient-descent.md)의 수렴 증명은 이 계산을 이산 시간에서 하는 것이다.
 - 선형 행렬 부등식(linear matrix inequality). 조건 $P\succ 0$, $A^{\mathsf T}P+PA\prec 0$ 을 만족하는 $P$ 를 찾는 문제는 [반정부호 계획법](semidefinite-programming.md)의 실현가능성 문제다. 매개변수가 불확실한 선형계에서 모든 $A$ 에 공통인 $P$ 를 찾아 안정성을 보이는 데 쓴다.
+- 불연속 되먹임. [미끄럼 모드 제어](sliding-mode-control.md)는 $V=s^2/2$ 가 단위 시간마다 일정량 이상 줄도록 입력의 부호를 바꿔, 상태를 유한 시간에 곡면으로 보낸다.
 
 [^1]: H. K. Khalil, *Nonlinear Systems*, 3rd ed., Prentice Hall, 2002, 4 장 1 절(Lyapunov 직접법), 4 장 3 절(선형화와 Lyapunov 방정식).
 [^2]: J. P. LaSalle, *Some extensions of Liapunov's second method*, IRE Transactions on Circuit Theory **7** (1960), 520–527.
@@ -104,6 +105,7 @@ $$
 - [Kalman–Yakubovich–Popov 보조정리](kalman-yakubovich-popov-lemma.md)
 - [역진 설계](backstepping.md)
 - [적응 제어](adaptive-control.md)
+- [미끄럼 모드 제어](sliding-mode-control.md)
 - [역 Lyapunov 정리](converse-lyapunov-theorems.md)
 
 ### 동역학 모형
