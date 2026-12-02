@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T01:06:12.099Z",
-  "nextSeq": 3510,
+  "savedAt": "2026-12-02T05:00:06.316Z",
+  "nextSeq": 3519,
   "items": [
     {
       "id": "3e6e98f8",
@@ -4580,52 +4580,52 @@
       "seq": 3482
     },
     {
-      "id": "cce00e7e",
-      "title": "모형 예측 제어의 남은 후속 (2026-12-01)",
-      "priority": 10,
-      "note": "#optimization #analysis #probability. 옛 bb79f03a, ad8cd647, e2501973. 2026-12-01 회차에 economic-mpc 와 stochastic-mpc(둘 다 부모 model-predictive-control), scenario-approach(부모 helly-theorem)를 썼다. economic-mpc 보강 거리: 최적 주기 운전과 주기 종단 조건, 종단 조건 없는 경우의 turnpike 성질(Grüne 2013). stochastic-mpc 보강 거리: 외란 되먹임 매개화로 K 도 최적화하는 방식. 기회 제약 최적화 일반(Prékopa)은 문서가 없다. moving-horizon-estimation 보강 거리: 도착 비용을 Kalman 공분산으로 갱신하는 방식과 평활 갱신의 차이.",
-      "createdAt": "2026-12-01T01:03:22.025Z",
-      "seq": 3484
-    },
-    {
-      "id": "c57b3e35",
-      "title": "communication-complexity 의 남은 후속 간선 (2026-12-01)",
-      "priority": 10,
-      "note": "#complexity #computation #combinatorics. 옛 4877f72a. 2026-12-01 회차에 number-on-forehead(부모 communication-complexity)와 corners-theorem(부모 ruzsa-szemeredi-problem)을 썼다. psd-rank 는 이미 있다. 남은 후보: Karchmer–Wigderson 정리 분리 판정(c673bf10), XOR 함수의 로그 계수 추측(Tsang–Wong–Xie–Zhang), 근사 계수와 하한(부모 log-rank-conjecture), 정다각형의 O(log n) 확장(Ben-Tal–Nemirovski, extension-complexity 보강 거리). corners-theorem 보강 거리: 최근의 준다항 상한, 다차원 Szemerédi 정리(Furstenberg–Katznelson) 문서 여부 판정.",
-      "createdAt": "2026-12-01T01:03:22.097Z",
-      "seq": 3485
-    },
-    {
-      "id": "06037263",
-      "title": "미끄럼 모드 제어의 남은 후속 (2026-12-01)",
-      "priority": 10,
-      "note": "#optimization #analysis. 2026-12-01 회차에 sliding-mode-control(부모 lyapunov-stability)과 filippov-solutions(부모 peano-existence-theorem)을 썼다. 남은 후보: 미끄럼 모드 관측기(부모 sliding-mode-control, luenberger-observer), 초꼬임 알고리즘의 수렴 조건(Levant 1993, Moreno–Osorio 2012; 출처 확인 먼저). filippov-solutions 보강 거리: 비매끄러운 Lyapunov 함수와 Clarke 일반화 기울기.",
-      "createdAt": "2026-12-01T01:03:22.191Z",
-      "seq": 3486
-    },
-    {
-      "id": "c21d2214",
-      "title": "선형계 이론 축의 후속 (2026-12-01)",
-      "priority": 10,
-      "note": "#linear_algebra #optimization #signal_processing. 2026-12-01 회차에 linear-quadratic-gaussian-control(부모 linear-quadratic-regulator, kalman-filter), minimal-realization(부모 controllability), feedback-linearization(부모 controllability), differential-flatness(부모 feedback-linearization)를 썼다. 후보: 전달 함수 문서(z-transform, laplace-transform 의 절로 충분한지 먼저 판정), 고유 시스템 실현 알고리즘(ERA, Juang–Pappa 1985; 출처 확인 먼저), Frobenius 정리(분포의 적분 가능성; 부모 vector-fields), 다입력 되먹임 선형화, LQG 의 루프 전달 회복(Doyle–Stein 1979; 출처 확인 먼저).",
-      "createdAt": "2026-12-01T01:03:22.253Z",
-      "seq": 3487
-    },
-    {
-      "id": "10bbd9bd",
-      "title": "고전 제어 축의 후속 (2026-12-01)",
-      "priority": 10,
-      "note": "#optimization #analysis. 2026-12-01 회차에 extremum-seeking-control(부모 gradient-descent), iterative-learning-control, anti-windup(둘 다 부모 pid-control), lead-lag-compensator(부모 bode-plot)를 썼다. 후보: 반복 제어(repetitive control, 부모 internal-model-principle; 출처 확인 먼저), 노름 최적 반복 학습 제어(Amann–Owens–Rogers 1996; 출처 확인 먼저), 모형 기반 와인드업 방지(Zaccarian–Teel 2011), 극값 탐색의 다변수판.",
-      "createdAt": "2026-12-01T01:03:22.311Z",
-      "seq": 3488
-    },
-    {
       "id": "bf6b237b",
       "title": "Runge–Kutta 와 다단계 방법 축의 남은 후속 (2026-12-01 갱신)",
       "priority": 10,
       "note": "#analysis #computation #algorithms. 옛 6ed3b000, c3ded513, 0c57fb73. 2026-12-01 회차에 runge-kutta-order-reduction(부모 stiff-equations), collocation-runge-kutta-methods(부모 runge-kutta-methods, gaussian-quadrature), runge-kutta-methods-for-daes(부모 differential-algebraic-equations, collocation-runge-kutta-methods), diagonally-implicit-runge-kutta-methods(부모 stiff-equations), imex-runge-kutta-methods(부모 diagonally-implicit-runge-kutta-methods)를 쓰고 gaussian-quadrature 에 Gauss-Radau, Gauss-Lobatto 절을 더했다. 남은 후보: 저장량이 적은 SSP 방법(부모 ssp-runge-kutta-methods), 선의 방법에서 시간 의존 경계값의 차수 감소와 경계값 수정(부모 runge-kutta-order-reduction, method-of-lines), 점근 보존 방법(부모 imex-runge-kutta-methods; 저장소 확인). ls docs 로 먼저 확인.",
       "createdAt": "2026-12-01T05:00:26.109Z",
       "seq": 3492
+    },
+    {
+      "id": "2b4db938",
+      "title": "모형 예측 제어의 남은 후속 (2026-12-02)",
+      "priority": 10,
+      "note": "#optimization #analysis #probability. 옛 cce00e7e. 2026-12-02 회차에 chance-constrained-programming(부모 linear-programming, normal-distribution)을 썼다. stochastic-mpc 와 scenario-approach 의 기회 제약 정의 자리에서 그 문서로 본문 링크를 걸지, 간선을 그을지 판정할 것. economic-mpc 보강 거리: 최적 주기 운전과 주기 종단 조건, 종단 조건 없는 경우의 turnpike 성질(Grüne 2013). stochastic-mpc 보강 거리: 외란 되먹임 매개화로 K 도 최적화하는 방식. moving-horizon-estimation 보강 거리: 도착 비용을 Kalman 공분산으로 갱신하는 방식과 평활 갱신의 차이.",
+      "createdAt": "2026-12-02T04:50:02.099Z",
+      "seq": 3513
+    },
+    {
+      "id": "f8f821ff",
+      "title": "선형계 이론 축의 후속 (2026-12-02 둘째)",
+      "priority": 10,
+      "note": "#linear_algebra #optimization #signal_processing. 옛 c21d2214, 50b47fb9. 2026-12-02 회차에 eigensystem-realization-algorithm(부모 minimal-realization, singular-value-decomposition)과 loop-transfer-recovery(부모 linear-quadratic-gaussian-control)를 썼다. Frobenius 정리는 frobenius-integrability-theorem 으로 있다. 남은 후보: 전달 함수 문서(z-transform, laplace-transform 의 절로 충분한지 먼저 판정), 다입력 되먹임 선형화, 부분공간 식별(N4SID, Van Overschee–De Moor 1994; 출처 확인 먼저, 부모 eigensystem-realization-algorithm). loop-transfer-recovery 보강 거리: 증명의 요지에 쓴 L_q/q 의 극한(Kwakernaak–Sivan 의 점근 결과; 출처 확인 먼저).",
+      "createdAt": "2026-12-02T04:57:45.444Z",
+      "seq": 3515
+    },
+    {
+      "id": "7c569ca0",
+      "title": "미끄럼 모드 제어의 남은 후속 (2026-12-02 둘째)",
+      "priority": 10,
+      "note": "#optimization #analysis. 옛 06037263. 2026-12-02 회차에 sliding-mode-observer(부모 sliding-mode-control, luenberger-observer)를 쓰고 filippov-solutions 에 비매끄러운 Lyapunov 함수 절을 더했다. 남은 후보: 초꼬임 알고리즘의 수렴 조건(Levant 1993, Moreno–Osorio 2012; 출처 확인 먼저, sliding-mode-control 과 sliding-mode-observer 의 초꼬임 절을 이을 자리), 고차 미끄럼 모드 미분기(Levant 2003).",
+      "createdAt": "2026-12-02T04:58:48.319Z",
+      "seq": 3516
+    },
+    {
+      "id": "7eadaf74",
+      "title": "고전 제어 축의 후속 (2026-12-02 둘째)",
+      "priority": 10,
+      "note": "#optimization #analysis. 옛 10bbd9bd, cc8dbc41. 2026-12-02 회차에 repetitive-control(부모 internal-model-principle, iterative-learning-control)을 쓰고 iterative-learning-control 에 노름 최적 학습 법칙 절을 더했다. 남은 후보: 모형 기반 와인드업 방지(Zaccarian–Teel 2011), 극값 탐색의 다변수판.",
+      "createdAt": "2026-12-02T04:59:50.855Z",
+      "seq": 3517
+    },
+    {
+      "id": "2ac6f6a9",
+      "title": "communication-complexity 의 남은 후속 간선 (2026-12-02 둘째)",
+      "priority": 10,
+      "note": "#complexity #computation #combinatorics. 옛 c57b3e35, d9a36d0f. 2026-12-02 회차에 approximate-rank(부모 log-rank-conjecture)를 쓰고 Newman 정리로 하는 공개 동전 하한을 더했다. 남은 후보: Karchmer–Wigderson 정리 분리 판정(c673bf10), XOR 함수의 로그 계수 추측(Tsang–Wong–Xie–Zhang), 정다각형의 O(log n) 확장(Ben-Tal–Nemirovski, extension-complexity 보강 거리). approximate-rank 보강 거리: 근사 감마 2 노름(Lee–Shraibman; 출처 확인 먼저). corners-theorem 보강 거리: 최근의 준다항 상한, 다차원 Szemerédi 정리(Furstenberg–Katznelson) 문서 여부 판정.",
+      "createdAt": "2026-12-02T04:59:55.397Z",
+      "seq": 3518
     },
     {
       "id": "dfb3e493",
