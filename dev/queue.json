@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T17:01:49.446Z",
-  "nextSeq": 3553,
+  "savedAt": "2026-12-02T21:01:06.100Z",
+  "nextSeq": 3561,
   "items": [
     {
       "id": "170231cb",
@@ -610,6 +610,38 @@
       "note": "2026-11-25 회차에 GitHub 렌더 검사로 algebraic-riccati-equation 의 인라인 $\\begin{pmatrix}I\\cr X\\end{pmatrix}$ 두 자리가 글자로 남은 것을 찾아 문장으로 풀었다(628dbcb). 규칙 #14 는 & 가 든 인라인 수식만 금지하지만 & 없는 인라인 \\begin 환경도 깨졌다. 전수 awk(코드블록과 $$ 블록 제외, 인라인 수식 안 \\begin)로 남은 자리 0 건을 확인했다. 규칙화하려면 이슈로 4절 #14 항목에 '인라인 수식에 \\begin 환경을 쓰지 않는다' 를 더하는 판단이 필요하다.",
       "createdAt": "2026-11-25T00:53:18.008Z",
       "seq": 3313
+    },
+    {
+      "id": "5c299ca8",
+      "title": "닫는 $$ 바로 다음 줄이 빈 줄이 아니면 GitHub 이 블록을 수식으로 읽지 않는다",
+      "priority": 50,
+      "note": "2026-12-02 여섯째 회차 사고. discontinuous-galerkin-method 의 보존 블록을 Edit 로 인라인에서 블록으로 떼면서 닫는 $$ 다음 줄에 빈 줄 없이 ' 칸 평균이 ...' 가 이어졌다. render-check 와 4절 검사 여섯, 인라인 길이 검사가 모두 통과했고 9절 GitHub 렌더 검사만 $$ 두 줄을 보고했다. 빈 줄을 넣어 고쳤다(커밋 'separate the conservation block'). 검사법: awk '/^\\$\\$$/{n++; if(n%2==0){getline nx; if(nx!=\"\") print FILENAME\":\"FNR}}' docs/<id>.md 가 아무것도 내놓지 않아야 한다. render-check 에 이 검사를 넣는 것을 검토한다(dev/ 수정은 스크립트 요청 항목으로).",
+      "createdAt": "2026-12-02T20:48:52.153Z",
+      "seq": 3555
+    },
+    {
+      "id": "0fd7da04",
+      "title": "interior-penalty-method 보강: 2 차원 이상에서 벌점 계수 하한",
+      "priority": 50,
+      "note": "2026-12-02 여섯째 회차에 쓴 interior-penalty-method 는 1 차원 1 차 원소의 σ>3 만 계산했다. 다차원에서 역부등식 상수로 벌점 하한을 주는 식(Shahbazi 2005, 'An explicit expression for the penalty parameter of the interior penalty method', J. Comput. Phys.; 출처 확인 먼저)을 성질 절에 더할지 판단한다.",
+      "createdAt": "2026-12-02T20:52:29.386Z",
+      "seq": 3557
+    },
+    {
+      "id": "8b97445c",
+      "title": "모형 기준 적응 제어 보강: 복합 적응",
+      "priority": 50,
+      "note": "2026-12-02 여섯째 회차에 쓴 model-reference-adaptive-control 에 추적 오차와 예측 오차를 함께 쓰는 복합 적응(composite adaptation, Slotine–Li 1989; 출처 확인 먼저)을 절로 더할지 판단한다. 3197e048 후속 항목에서 옮겼다.",
+      "createdAt": "2026-12-02T20:52:29.503Z",
+      "seq": 3558
+    },
+    {
+      "id": "ad7133d4",
+      "title": "Hankel 행렬을 굵게 정의한 세 문서의 링크 판정",
+      "priority": 50,
+      "note": "2026-12-02 여섯째 회차에 hankel-matrices 를 만들고 첫 언급 일곱 곳을 링크했다. balanced-truncation:103, hamburger-moment-problem:25, minimal-realization:47 은 각 문서가 '**Hankel 행렬(Hankel matrix)** 이라 한다' 로 그 문서의 맥락(계의 Hankel 행렬, 적률 행렬, 블록 Hankel 행렬)에서 굵게 정의한다. 굵은 정의를 링크로 바꿀지, 정의 앞 문장에 링크를 둘지 판단한다. mentions.mjs hankel-matrices 가 이 셋을 계속 보고한다.",
+      "createdAt": "2026-12-02T20:59:36.137Z",
+      "seq": 3560
     },
     {
       "id": "08e59419",
@@ -3276,14 +3308,6 @@
       "seq": 2258
     },
     {
-      "id": "e640013d",
-      "title": "finite-element-method 축의 남은 자식 후보 둘 (74차 갱신)",
-      "priority": 10,
-      "note": "74차(2026-10-20)에 큐 4f124acb 가 꼽은 자식 후보 (1) 혼합 유한요소법을 mixed-finite-element-method 로 썼다. 부모는 finite-element-method 하나다. lax-milgram 은 그 문서의 부모여서 조상이므로 5절대로 뺐다. 태그는 FEM 과 같은 #linear_algebra #analysis #functional_analysis #algorithms 이고 linear-algebra-overview 의 수치 선형대수 갈래에서 유한요소법의 곁가지로 한 단계 들여썼다. 다중격자 이하 주 경로가 이 문서를 필요로 하지 않아 곁가지가 맞다. 담은 것: 1차원 -u 두번미분 = f 의 유속을 미지수로 올리는 직관, 안장점 문제와 혼합 유한요소공간 정의, 블록 행렬의 오른쪽 아래 영블록, Babuska-Brezzi 정리와 증명 요지(닫힌 치역 정리로 B 전사, 핵에서 Lax-Milgram, 소멸자로 u), 이산 안정성과 부분공간이 조건을 물려받지 않는 이유, 혼합 Cea 추정, 차원 조건과 1차원 체커보드 모드의 손계산, Raviart-Thomas 요소. 본문 링크를 lax-milgram 활용 넷째와 finite-element-method 활용에 걸었다. 남은 자식 후보 둘. (2) 후처리 오차 추정자와 적응 격자 세분 - 저장소에 없다. Cea 보조정리의 상한을 계산 가능한 양으로 바꾸는 자리라 finite-element-method 의 자식이 맞다. (3) 불연속 Galerkin 법 - 없다. V_h 의 연속성을 버리는 변형이라 특수화가 아니고 부모 판정이 필요하다. 혼합 유한요소법이 생겼으므로 하이브리드화한 혼합법과의 관계도 함께 본다.",
-      "createdAt": "2026-10-20T04:46:46.959Z",
-      "seq": 2269
-    },
-    {
       "id": "dbfd93d1",
       "title": "mixed-finite-element-method 의 후속 간선",
       "priority": 10,
@@ -4412,14 +4436,6 @@
       "seq": 3438
     },
     {
-      "id": "3197e048",
-      "title": "고전 제어 축의 남은 후속 (2026-11-29)",
-      "priority": 10,
-      "note": "#optimization #complex_analysis #signal_processing. 옛 37663436, 36eafb8c, 43106676, 4ced9d5d. 2026-11-28 둘째 회차에 확인: Zubov 방정식은 converse-lyapunov-theorems 의 절, Coron 의 시변 되먹임은 brockett-condition 활용 절로 이미 있다. kalman-filter 와 luenberger-observer 는 서로 본문 링크만 두고 간선은 긋지 않는다(Kalman 필터는 조건부 기댓값으로 유도되어 관측기 없이 읽힌다). 남은 후보: 모형 기준 적응 제어를 adaptive-control 에서 뗄지 판정, 지수 제어 장벽 함수는 control-barrier-functions 의 높은 상대 차수 절로 이미 있다(2026-11-29 확인). 기술 함수의 오차 한계(Bergen–Franks, Mees; 출처 확인 필요). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-11-29T12:51:01.609Z",
-      "seq": 3439
-    },
-    {
       "id": "24a9b052",
       "title": "계산기하 Voronoi·LP 형 문제·미술관 정리·직선 골격의 남은 후속 (2026-11-29 셋째 갱신)",
       "priority": 10,
@@ -4570,6 +4586,22 @@
       "note": "#analysis #computation #algorithms. 옛 6bf25370(id 가 ssp-runge-kutta-methods 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-02 다섯째 회차에 asymptotic-preserving-schemes 를 쓰고 ssp-runge-kutta-methods 에 저장량이 적은 방법 절(Ketcheson 2008 의 SSP(s,2))을 더했다. 남은 후보: 선의 방법에서 시간 의존 경계값의 차수 감소와 경계값 수정(부모 runge-kutta-order-reduction, method-of-lines), asymptotic-preserving-schemes 의 확산 극한 짝홀 분해(Jin–Pareschi–Toscani 2000; 출처 확인 먼저), Ketcheson 의 SSP(10,4) 저장량 두 레지스터 구현. ls docs 로 먼저 확인.",
       "createdAt": "2026-12-02T17:00:56.900Z",
       "seq": 3552
+    },
+    {
+      "id": "bb5bcfe9",
+      "title": "고전 제어 축의 남은 후속 (2026-12-02 여섯째)",
+      "priority": 10,
+      "note": "#optimization #complex_analysis #signal_processing. 옛 3197e048(id 가 model-reference-adaptive-control 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-02 여섯째 회차에 model-reference-adaptive-control(부모 adaptive-control)을 썼다. 남은 후보: 기술 함수의 오차 한계(Bergen–Franks, Mees; 출처 확인 필요, describing-function 보강 거리). 자기 동조 조절기(self-tuning regulator, Åström–Wittenmark 1973)는 저장소에 없다. 부모 후보 adaptive-control 과 least-squares 계열, 12.5 단계 검색 먼저. 모형 기준 적응 제어 보강 거리: 복합 적응(composite adaptation, Slotine–Li).",
+      "createdAt": "2026-12-02T20:39:13.732Z",
+      "seq": 3553
+    },
+    {
+      "id": "2f2ee2e2",
+      "title": "Jacobi 행렬(Jacobian matrix) 문서 신설",
+      "priority": 10,
+      "note": "#analysis #linear_algebra. 2026-12-02 여섯째 회차 문서 없는 이름 검사(다항식·함수·행렬 꼴로 넓힌 것)에서 'Jacobi 행렬' 이 54 문서에 111 번 나오고 제목 문서가 없었다. 정의는 inverse-function-theorem 정의 절의 굵은 용어(전미분, Jacobi 행렬)로만 있다. 부모 후보 chain-rule 이나 derivative 와 linear-maps. 8.5 단계 링크에서 gaussian-quadrature 의 '## Jacobi 행렬'(삼중대각 Jacobi 행렬)과 contraction-analysis 의 '일반화된 Jacobi 행렬' 은 동명이의라 링크하지 않는다. Jacobi 행렬식(area-formula, pushforward-measure, div-curl-lemma 의 절)은 같은 문서의 절로 둘지 판단.",
+      "createdAt": "2026-12-02T20:57:26.223Z",
+      "seq": 3559
     },
     {
       "id": "dfb3e493",
