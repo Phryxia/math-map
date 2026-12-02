@@ -43,6 +43,8 @@ matroid $M$ 에 대해 다음은 동치다[^1].
 
 1 에서 4 는 세 사실에서 나온다. 표현되는 matroid 의 마이너와 쌍대도 같은 체 위에서 표현되고, $F_7$ 은 표수 $2$ 인 체에서만 표현되며, 따라서 $F_7^\ast$ 도 그렇다. 4 에서 2 가 어려운 방향이고, Tutte 는 이를 matroid 의 호모토피 정리로 증명했다.
 
+3 의 체를 세 원소 체로 잡으면, matroid 가 정칙인 것은 이진이면서 [삼진 matroid](ternary-matroids.md)인 것과 같다.
+
 ## Fano matroid 의 표수
 
 $F_7$ 이 체 $\mathbb F$ 위에서 표현되면 $\mathbb F$ 의 표수는 $2$ 다.
