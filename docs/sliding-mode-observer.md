@@ -148,7 +148,7 @@ $\lvert d\rvert\le\Delta$ 이면 $\alpha\gt\Delta$ 이고 $\lambda$ 가 $\alpha$
 # 활용
 
 - 고장 검출과 복원. 구동기나 센서의 고장을 모르는 입력으로 두면, 모르는 입력의 복원 절의 $\nu\_{\mathrm{eq}}$ 가 고장 신호의 모양을 준다[^2].
-- 미분기. 신호 $f$ 를 위치 $x\_1$ 로 두면 초꼬임 관측기는 $\lvert f''\rvert$ 의 상한만 알 때 $f'$ 을 유한 시간에 정확히 내놓는다. 이것이 Levant 의 견고한 정확 미분기(robust exact differentiator)다[^5].
+- 미분기. 신호 $f$ 를 위치 $x\_1$ 로 두면 초꼬임 관측기는 $\lvert f''\rvert$ 의 상한만 알 때 $f'$ 을 유한 시간에 정확히 내놓는다. 이것이 Levant 의 [견고한 정확 미분기](robust-exact-differentiator.md)다[^5].
 - 센서 없는 전동기 제어. 전류만 재고 회전 속도와 역기전력을 추정한다. 하중 토크는 모르는 입력으로 다룬다.
 - 출력 되먹임. 추정한 상태와 외란을 [미끄럼 모드 제어](sliding-mode-control.md)의 입력에 넣는다. 정합 외란의 추정값을 빼면 부호 입력의 크기를 줄일 수 있다.
 
@@ -167,6 +167,6 @@ $\lvert d\rvert\le\Delta$ 이면 $\alpha\gt\Delta$ 이고 $\lambda$ 가 $\alpha$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [견고한 정확 미분기](robust-exact-differentiator.md)
 
 #optimization #analysis #linear_algebra
