@@ -70,7 +70,7 @@ $R(D)$ 는 감소하고 볼록이다. 볼록성은 두 시험 채널의 혼합�
 
 ## 이진 정보원
 
-$X$ 가 Bernoulli$(p)$ 를 따르고 왜곡이 Hamming 왜곡이면
+$X$ 가 $\mathrm{Bernoulli}(p)$ 를 따르고 왜곡이 Hamming 왜곡이면
 
 $$
 R(D)=\begin{cases}H(p)-H(D)&0\le D\lt\min(p,1-p)\cr 0&D\ge\min(p,1-p)\end{cases}
