@@ -38,7 +38,7 @@ $$
 
 ## H∞ 노름과 H∞ 문제
 
-안정한 전달 함수 $T$ 의 **H∞ 노름(H-infinity norm)** 은 다음 값이다.
+안정한 [전달 함수](transfer-functions.md) $T$ 의 **H∞ 노름(H-infinity norm)** 은 다음 값이다.
 
 $$
 \Vert T\Vert\_\infty=\sup\_{\omega\in\mathbb R}\sigma\_{\max}\bigl(T(i\omega)\bigr)

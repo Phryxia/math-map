@@ -26,7 +26,7 @@ PI(proportional–integral) 제어기이고, $\lambda=0.5$ 이면 $K\_p=K\_i=2$ 
 
 # 정의
 
-안정한 장치 $G$ 와 그 모형 $\tilde G$, 안정하고 분자 차수가 분모 차수 이하인 전달 함수 $Q$ 가 있다. 입력을 다음과 같이 정하는 제어기를 내부 모형 제어기라 하고, $Q$ 를 IMC 제어기라 한다[^1].
+안정한 장치 $G$ 와 그 모형 $\tilde G$, 안정하고 분자 차수가 분모 차수 이하인 [전달 함수](transfer-functions.md) $Q$ 가 있다. 입력을 다음과 같이 정하는 제어기를 내부 모형 제어기라 하고, $Q$ 를 IMC 제어기라 한다[^1].
 
 $$
 u=Q\thinspace\bigl(r-(y-\tilde Gu)\bigr)

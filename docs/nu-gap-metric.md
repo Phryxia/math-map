@@ -22,7 +22,7 @@ $$
 
 ## 구면 거리
 
-실계수 유리 전달 함수 $G_1$, $G_2$ 의 **구면 거리(chordal distance)** 는 직관 절의 $\kappa$ 를 모든 주파수에 걸쳐 본 것이다.
+실계수 유리 [전달 함수](transfer-functions.md) $G_1$, $G_2$ 의 **구면 거리(chordal distance)** 는 직관 절의 $\kappa$ 를 모든 주파수에 걸쳐 본 것이다.
 
 $$
 \sup_\omega\kappa\bigl(G_1(i\omega),G_2(i\omega)\bigr)

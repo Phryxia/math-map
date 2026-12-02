@@ -6,7 +6,7 @@
 
 # 직관
 
-[PID 제어](pid-control.md)(proportional–integral–derivative control) 문서의 장치 $G\_0(s)=1/(s+1)$ 에 PI(proportional–integral) 제어기 $C(s)=3+4/s$ 를 쓰면 닫힌 고리의 극이 $-2$ 에 겹치고, 계단 목표값에 대한 오차가 $(1-t)e^{-2t}$ 다. 이제 입력이 $1$ 초 늦게 장치에 닿는다고 한다. 전달 함수는 다음이다.
+[PID 제어](pid-control.md)(proportional–integral–derivative control) 문서의 장치 $G\_0(s)=1/(s+1)$ 에 PI(proportional–integral) 제어기 $C(s)=3+4/s$ 를 쓰면 닫힌 고리의 극이 $-2$ 에 겹치고, 계단 목표값에 대한 오차가 $(1-t)e^{-2t}$ 다. 이제 입력이 $1$ 초 늦게 장치에 닿는다고 한다. [전달 함수](transfer-functions.md)는 다음이다.
 
 $$
 G(s)=\frac{e^{-s}}{s+1}

@@ -2,7 +2,7 @@
 
 # 개요
 
-**Kalman–Yakubovich–Popov 보조정리(Kalman–Yakubovich–Popov lemma)** 는 선형 시불변 시스템의 전달 함수가 모든 진동수에서 만족하는 이차 부등식이, 행렬 $P$ 하나에 대한 선형 행렬 부등식과 동치라는 정리다. 입력 $u$ 를 받아 $\dot x=-x+u$ 로 움직이고 $y=x$ 를 내보내는 장치가 받은 에너지보다 많이 내보내지 않는지 보려면, 진동수 $\omega$ 마다 응답을 계산해 무한히 많은 부등식을 확인해야 할 것 같다.
+**Kalman–Yakubovich–Popov 보조정리(Kalman–Yakubovich–Popov lemma)** 는 선형 시불변 시스템의 [전달 함수](transfer-functions.md)가 모든 진동수에서 만족하는 이차 부등식이, 행렬 $P$ 하나에 대한 선형 행렬 부등식과 동치라는 정리다. 입력 $u$ 를 받아 $\dot x=-x+u$ 로 움직이고 $y=x$ 를 내보내는 장치가 받은 에너지보다 많이 내보내지 않는지 보려면, 진동수 $\omega$ 마다 응답을 계산해 무한히 많은 부등식을 확인해야 할 것 같다.
 
 이 보조정리는 그 무한히 많은 부등식을 대칭행렬 $P$ 하나를 찾는 [반정부호 계획법](semidefinite-programming.md) 문제로 바꾼다. 찾은 $P$ 는 $x^{\mathsf T}Px$ 꼴의 에너지 함수를 준다.
 

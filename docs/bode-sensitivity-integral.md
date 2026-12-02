@@ -6,7 +6,7 @@
 
 # 직관
 
-[Bode 선도](bode-plot.md)의 고리에서 출력에 더해지는 외란 $d$ 를 생각한다. 열린 고리 전달 함수가 $L(s)$ 이면 출력은 $d$ 에 $S=1/(1+L)$ 을 곱한 것이 된다. 주파수 $\omega$ 의 사인파 외란은 $\vert S(i\omega)\vert$ 배가 되므로, $\vert S\vert\lt 1$ 인 주파수에서 되먹임이 외란을 줄이고 $\vert S\vert\gt 1$ 인 주파수에서 키운다.
+[Bode 선도](bode-plot.md)의 고리에서 출력에 더해지는 외란 $d$ 를 생각한다. 열린 고리 [전달 함수](transfer-functions.md)가 $L(s)$ 이면 출력은 $d$ 에 $S=1/(1+L)$ 을 곱한 것이 된다. 주파수 $\omega$ 의 사인파 외란은 $\vert S(i\omega)\vert$ 배가 되므로, $\vert S\vert\lt 1$ 인 주파수에서 되먹임이 외란을 줄이고 $\vert S\vert\gt 1$ 인 주파수에서 키운다.
 
 $L(s)=3/(s+1)^2$ 이면 닫힌 고리의 극은 $s^2+2s+4=0$ 의 근 $-1\pm i\sqrt3$ 이라 안정하다. $x=\omega^2$ 으로 두면 다음이 나온다.
 

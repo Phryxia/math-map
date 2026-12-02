@@ -132,7 +132,7 @@ $\ge$ 쪽은 직접 보인다. $MQ$ 의 고윳값 $\lambda\ne 0$ 에 대해 $\De
 
 ## 강건 안정성 정리
 
-$M(s)$ 가 안정한 전달 함수 행렬이고 $\beta\gt 0$ 이라 하자. 각 블록이 안정한 전달 함수이고 $\Delta(i\omega)\in\boldsymbol\Delta$ 이며 $\Vert\Delta\Vert\_\infty\lt 1/\beta$ 인 모든 $\Delta$ 에 대해 되먹임 연결 $z=Mw$, $w=\Delta z$ 가 잘 정의되고 내부 안정일 필요충분조건은 다음이다[^4].
+$M(s)$ 가 안정한 [전달 함수](transfer-functions.md) 행렬이고 $\beta\gt 0$ 이라 하자. 각 블록이 안정한 전달 함수이고 $\Delta(i\omega)\in\boldsymbol\Delta$ 이며 $\Vert\Delta\Vert\_\infty\lt 1/\beta$ 인 모든 $\Delta$ 에 대해 되먹임 연결 $z=Mw$, $w=\Delta z$ 가 잘 정의되고 내부 안정일 필요충분조건은 다음이다[^4].
 
 $$
 \sup\_{\omega\in\mathbb R}\mu\_{\boldsymbol\Delta}\bigl(M(i\omega)\bigr)\le\beta

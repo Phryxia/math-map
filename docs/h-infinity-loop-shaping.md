@@ -78,7 +78,7 @@ $G=1/s$ 가 이미 원하는 모양이면 $W=1$ 이고, $C_\infty=1$ 이 여유 
 1. $\Vert\lbrack\Delta_N\quad \Delta_M\rbrack\Vert_\infty\lt\varepsilon$ 인 모든 오차에서 $C$ 가 $G_\Delta$ 를 내부 안정하게 한다.
 2. $b_{G,C}\ge\varepsilon$ 이다.
 
-증명의 요지. 오차가 들어간 고리는 오차 $\lbrack\Delta_N\quad \Delta_M\rbrack$ 와 공칭 고리의 전달 함수 $\lbrack C\quad 1\rbrack^{\mathsf T}M^{-1}/(1+GC)$ 를 잇는 되먹임이다. [작은 이득 정리](small-gain-theorem.md)로 이 전달 함수의 H∞ 노름이 $1/\varepsilon$ 이하인 것이 1 과 동치다. 정규화 조건 $\lvert M\rvert^2(1+\lvert G\rvert^2)=1$ 을 쓰면 그 노름이 $1/b_{G,C}$ 다.
+증명의 요지. 오차가 들어간 고리는 오차 $\lbrack\Delta_N\quad \Delta_M\rbrack$ 와 공칭 고리의 [전달 함수](transfer-functions.md) $\lbrack C\quad 1\rbrack^{\mathsf T}M^{-1}/(1+GC)$ 를 잇는 되먹임이다. [작은 이득 정리](small-gain-theorem.md)로 이 전달 함수의 H∞ 노름이 $1/\varepsilon$ 이하인 것이 1 과 동치다. 정규화 조건 $\lvert M\rvert^2(1+\lvert G\rvert^2)=1$ 을 쓰면 그 노름이 $1/b_{G,C}$ 다.
 
 ## 최대 안정 여유
 

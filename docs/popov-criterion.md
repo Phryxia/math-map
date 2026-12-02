@@ -32,7 +32,7 @@ $$
 \dot x=Ax+bu,\qquad y=c^{\mathsf T}x,\qquad u=-\psi(y)
 $$
 
-$\psi$ 는 연속이고 모든 $y$ 에서 $0\le\psi(y)\thinspace y\le ky^2$ 를 만족한다. 전달 함수는 $G(s)=c^{\mathsf T}(sI-A)^{-1}b$ 다.
+$\psi$ 는 연속이고 모든 $y$ 에서 $0\le\psi(y)\thinspace y\le ky^2$ 를 만족한다. [전달 함수](transfer-functions.md)는 $G(s)=c^{\mathsf T}(sI-A)^{-1}b$ 다.
 
 진동수 $\omega\ge 0$ 마다 점 $\bigl(\mathrm{Re}\thinspace G(i\omega),\thinspace\omega\thinspace\mathrm{Im}\thinspace G(i\omega)\bigr)$ 를 찍어 얻은 곡선을 **Popov 곡선(Popov plot)** 이라 한다. 직관 절의 장치에서 Popov 곡선은 $\omega=0$ 의 $(1,0)$ 에서 출발해 아래로 내려갔다가 $\omega\to\infty$ 에서 원점으로 돌아온다. 가장 낮은 점은 $\omega=1$ 의 $(0,-\frac12)$ 다.
 

@@ -76,7 +76,7 @@ Plancherel 정리(Plancherel theorem)로 진동수 쪽으로 옮기면 $\int\mat
 
 ## 안정성 판정
 
-**정리(Zames–Falb, 1968).** $G$ 가 안정한 유리 전달 함수이고 $\psi$ 의 기울기가 $\lbrack 0,k\rbrack$ 로 제한된다고 하자. $\int\vert h\vert\lt 1$ 인 $h\ge 0$ 과 $\delta\gt 0$ 이 있어 모든 $\omega$ 에서 다음이 성립하면, $y=Gu$, $u=-\psi(y)$ 로 이은 닫힌 계는 $L^2$ 안정하다[^1][^2].
+**정리(Zames–Falb, 1968).** $G$ 가 안정한 유리 [전달 함수](transfer-functions.md)이고 $\psi$ 의 기울기가 $\lbrack 0,k\rbrack$ 로 제한된다고 하자. $\int\vert h\vert\lt 1$ 인 $h\ge 0$ 과 $\delta\gt 0$ 이 있어 모든 $\omega$ 에서 다음이 성립하면, $y=Gu$, $u=-\psi(y)$ 로 이은 닫힌 계는 $L^2$ 안정하다[^1][^2].
 
 $$
 \mathrm{Re}\Bigl(M(i\omega)\bigl(1+kG(i\omega)\bigr)\Bigr)\ge\delta

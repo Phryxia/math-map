@@ -38,7 +38,7 @@ $u(k)$ 가 처음 바꾸는 출력이 $y(k+1)$ 이므로, 더하는 오차는 �
 
 주기 $N$ 인 이산시간 신호 $r$ 는 $r(k)-r(k-N)=0$ 을 만족하므로, [z 변환](z-transform.md)으로 쓰면 신호 생성 다항식이 $z^N-1$ 을 나눈다. $z^N-1$ 의 근은 $1$ 의 $N$ 제곱근 $e^{2\pi ij/N}$ 이고, 각각 주기 $N$ 신호의 $j$ 번째 고조파의 진동수다.
 
-다음 전달 함수를 주기 $N$ 의 **반복 보상기(repetitive compensator)** 라 한다.
+다음 [전달 함수](transfer-functions.md)를 주기 $N$ 의 **반복 보상기(repetitive compensator)** 라 한다.
 
 $$
 \frac{1}{1-z^{-N}}

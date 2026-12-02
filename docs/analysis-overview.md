@@ -337,6 +337,7 @@ graph TD
 - [Poisson 합 공식](poisson-summation.md): 격자 합과 쌍대격자 합의 등식
 - [Mellin 변환](mellin-transform.md): 곱셈적 구조 위의 적분변환
 - [Laplace 변환](laplace-transform.md): 미분을 s 의 곱셈으로 바꿔 초기값 문제를 대수방정식으로 푸는 변환, 합성곱 정리와 Bromwich 반전 공식
+  - [전달 함수](transfer-functions.md): 선형 시불변 장치에서 출력의 변환을 입력의 변환으로 나눈 함수, 임펄스 응답, 극과 영점, 직렬·병렬·되먹임 연결, 극의 실수부로 하는 BIBO 안정성 판정, 정현파 입력의 정상 응답, 상태 공간 실현
 - [완전 단조 함수](completely-monotone-functions.md): 모든 도함수의 부호가 번갈아 나오는 함수, 지수적 감소의 혼합이라는 Bernstein 정리
   - [Schoenberg 정리](schoenberg-theorem.md): 거리의 함수로 정한 핵이 모든 차원에서 양의 준정부호인 것과 완전 단조인 것의 동치, 거리 공간의 Hilbert 매장
 - [표본화 정리](sampling-theorem.md): 대역제한 함수를 균일한 표본으로 복원하는 공식과 Nyquist 조건

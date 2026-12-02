@@ -44,7 +44,7 @@ $\Pi\_{\mathrm{P}}$ 는 등식으로 성립하므로 $\pm\Pi\_{\mathrm{P}}$ 가 
 
 ## 안정성 정리
 
-**정리(Megretski–Rantzer, 1997).** $G$ 는 안정한 유리 전달 함수이고 $\Delta$ 는 유계이고 인과적인 작용소다. 다음 셋이 성립하면 $v=Gw+f$, $w=\Delta(v)+e$ 로 이은 닫힌 계는 안정하다[^1].
+**정리(Megretski–Rantzer, 1997).** $G$ 는 안정한 유리 [전달 함수](transfer-functions.md)이고 $\Delta$ 는 유계이고 인과적인 작용소다. 다음 셋이 성립하면 $v=Gw+f$, $w=\Delta(v)+e$ 로 이은 닫힌 계는 안정하다[^1].
 
 1. 모든 $\tau\in\lbrack 0,1\rbrack$ 에서 $G$ 와 $\tau\Delta$ 를 이은 계가 잘 정의된다.
 2. 모든 $\tau\in\lbrack 0,1\rbrack$ 에서 $\tau\Delta$ 가 $\Pi$ 로 정의되는 제약을 만족한다.

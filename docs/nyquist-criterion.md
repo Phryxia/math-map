@@ -8,7 +8,7 @@ Nyquist 판정법은 근을 구하는 대신 고리를 끊은 장치의 주파�
 
 # 직관
 
-장치의 전달 함수가 $G(s)=1/(s+1)^3$ 이고 출력에 $k$ 를 곱해 입력에서 빼는 고리를 만든다. 닫힌 고리의 극은 $1+kG(s)=0$, 곧 다음 방정식의 근이다.
+장치의 [전달 함수](transfer-functions.md)가 $G(s)=1/(s+1)^3$ 이고 출력에 $k$ 를 곱해 입력에서 빼는 고리를 만든다. 닫힌 고리의 극은 $1+kG(s)=0$, 곧 다음 방정식의 근이다.
 
 $$
 (s+1)^3+k=0
@@ -34,7 +34,7 @@ $k=4$ 이면 점 $-1/4$ 는 곡선 바깥에 있어 감기지 않고, 닫힌 고
 
 ## 전달 함수와 고리
 
-**전달 함수(transfer function)** 는 선형 시불변 장치에서 출력의 [Laplace 변환](laplace-transform.md)을 입력의 Laplace 변환으로 나눈 유리함수 $G(s)$ 다. 분모의 차수가 분자의 차수 이상이라 $\vert s\vert\to\infty$ 에서 $G$ 가 유계라고 둔다. 직관 절의 $G=1/(s+1)^3$ 이 그 예다.
+전달 함수는 선형 시불변 장치에서 출력의 [Laplace 변환](laplace-transform.md)을 입력의 Laplace 변환으로 나눈 유리함수 $G(s)$ 다. 분모의 차수가 분자의 차수 이상이라 $\vert s\vert\to\infty$ 에서 $G$ 가 유계라고 둔다. 직관 절의 $G=1/(s+1)^3$ 이 그 예다.
 
 출력에 이득 $k$ 를 곱해 입력에서 빼면 닫힌 고리의 전달 함수는 $kG/(1+kG)$ 이고, 그 극은 $1+kG(s)$ 의 영점이다. $kG$ 를 **열린 고리 전달 함수(open-loop transfer function)** 라 한다.
 
@@ -83,7 +83,7 @@ $\vert kG(i\omega)\vert=1$ 인 $\omega$ 에서 $kG(i\omega)$ 의 편각에 $180^
 ## 선수지식
 
 - [Rouché 정리](rouche-theorem.md)
-- [Laplace 변환](laplace-transform.md)
+- [전달 함수](transfer-functions.md)
 
 ## 더 알아보기
 
