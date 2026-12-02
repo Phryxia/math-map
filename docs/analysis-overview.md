@@ -118,6 +118,7 @@ graph TD
     - [Budan–Fourier 정리](budan-fourier-theorem.md): 두 끝점에서 도함수열의 부호 변화의 차가 구간 안 근의 개수의 상한이고 차가 짝수라는 정리, Descartes 부호 법칙의 위치 이동
   - [다항식 보간](polynomial-interpolation.md): 주어진 점들의 값을 지나는 유일한 다항식, Lagrange 꼴과 Newton 꼴, 오차 공식과 Runge 현상
     - [Neville 알고리즘](neville-algorithm.md): 보간 다항식의 식 없이 한 점의 값만 직선 섞기를 되풀이해 내는 방법, 2ˣ 의 세 값에서 x=3 의 4, 6, 7, Neville 표의 정당성과 O(n²) 계산량, 오차의 어림, Richardson 외삽과 Romberg 적분
+    - [Leja 점](leja-points.md): 이미 고른 마디까지의 거리의 곱이 가장 큰 자리에 다음 보간 마디를 놓는 수열, 평형 측도로의 수렴, 지수보다 느린 Lebesgue 상수, Newton 꼴의 안정성
     - [Hermite 보간](hermite-interpolation.md): 함숫값과 도함숫값을 함께 맞추는 다항식, 출발 속력 1 로 떠나 멈추는 자동차의 −t³+t²+t, 3차 Hermite 기저, 겹친 점의 분할 차분, 중복도를 센 오차 공식, 3차 Bézier 제어점과의 대응
       - [Catmull–Rom 스플라인](catmull-rom-splines.md): 앞뒤 점의 차의 절반을 기울기로 삼아 모든 점을 지나는 조각별 3차 곡선, 네 점으로 쓴 조각의 식, 도함수 연속과 국소성, Bézier 제어점, 평평한 자료에서 −2/27 까지 처지는 넘침
       - [단조 3차 보간](monotone-cubic-interpolation.md): 증가하는 자료를 증가하는 조각별 3차 곡선으로 잇는 기울기 선택, 누적량 0, 1, 10 에서 0.074 까지 올랐다 내려오는 곡선과 기울기 3 으로 자른 곡선, Fritsch–Carlson 방법, 평균 기울기의 3 배라는 단조 조건
