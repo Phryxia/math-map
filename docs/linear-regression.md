@@ -220,6 +220,7 @@ $$
 
 ### 큰 자료의 계산
 
+- [재귀 최소제곱](recursive-least-squares.md)
 - [부분공간 매장](subspace-embeddings.md)
 
 ### 예측오차의 평가

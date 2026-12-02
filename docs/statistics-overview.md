@@ -92,6 +92,7 @@ graph TD
 먼저 읽을 갈래: 추정. 먼저 읽을 것: 내적 공간(선형대수 개관). 시작 문서: [선형회귀](linear-regression.md).
 
 - [선형회귀](linear-regression.md): 정규방정식과 사영으로 적은 최소제곱 추정, Gauss–Markov 정리
+  - [재귀 최소제곱](recursive-least-squares.md): 관측이 하나 올 때마다 예측 오차와 이득으로 최소제곱 추정값을 고치는 계산, Sherman–Morrison 공식으로 보이는 일괄 최소제곱과의 동치, 초기값과 능형회귀, 망각 인자와 추적, 공분산 폭주
   - [등위 회귀](isotonic-regression.md): 자료에 가장 가까운 증가 수열, 이웃 위반 묶기 알고리즘과 앞부분 합의 최적성 조건, 누적합 도표의 볼록 하계
     - [Grenander 추정량](grenander-estimator.md): 감소하는 밀도의 최대가능도 추정, 경험분포함수의 가장 작은 오목 상계와 n^(1/3) 속도의 Chernoff 극한
   - [자본자산 가격결정 모형](capital-asset-pricing-model.md): 자산의 기대 초과수익이 시장과의 공분산을 시장 분산으로 나눈 베타에 비례한다는 모형, 접점 조건에서의 유도와 회귀 추정
