@@ -190,6 +190,7 @@ graph TD
   - [혼합 유한요소법](mixed-finite-element-method.md): 해와 그 도함수를 서로 다른 공간에서 동시에 근사하는 이산화, Babuška–Brezzi 조건과 Raviart–Thomas 요소
   - [후처리 오차 추정자](a-posteriori-error-estimator.md): 근사해와 자료만으로 오차의 상한을 계산하는 양, 잔차형 추정자와 Dörfler 표시
   - [불연속 Galerkin 방법](discontinuous-galerkin-method.md): 칸마다 따로 다항식을 두고 경계 양쪽 값으로 정한 수치 플럭스로 칸을 잇는 방법, 수송 방정식에서 바람 위쪽 차분이 되는 0 차 경우, 1 차 경우의 두 식과 일차식 해의 재현, 칸마다의 보존, 바람 위쪽 플럭스의 에너지 안정성, 오차의 차수, 블록 대각 질량 행렬. 함수해석 개관의 Godunov 방법을 먼저 읽는다
+    - [내부 벌점 방법](interior-penalty-method.md): 칸 경계의 도약에 벌점을 매겨 불연속 다항식으로 타원형 방정식을 푸는 방법, 0 차에서 세 점 차분이 되는 예, 도약과 평균, 대칭과 비대칭 형식, 일관성, 1 차 원소에서 σ>3 이면 강제인 계산, 오차의 차수
 - [정지 반복법](stationary-iterative-methods.md): 분할 A=M−N 으로 정한 고정 반복 행렬의 반복, Jacobi·Gauss–Seidel·SOR, 스펙트럼 반지름 판정과 Young 의 관계식
   - [Chebyshev 반복](chebyshev-iteration.md): 고윳값 구간을 알 때 보폭을 걸음마다 바꾸어 오차를 Chebyshev 다항식의 비율로 줄이는 반복, 최소최대 성질과 √κ 수렴률, 내적 없는 계산, 다중격자 평활자
     - [다항식 전처리](polynomial-preconditioning.md): A 의 다항식을 전처리 행렬로 쓰는 방법, 잔차 다항식과 Chebyshev 전처리 다항식, Krylov 부분공간의 포함, 병렬 계산의 통신 비용

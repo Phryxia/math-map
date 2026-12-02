@@ -78,7 +78,7 @@ $$
 # 활용
 
 - 쌍곡형 보존 법칙. 시간은 [강한 안정성 보존 Runge–Kutta 방법](ssp-runge-kutta-methods.md)으로, 공간은 이 방법으로 풀고 충격파 근처에 기울기 제한자를 거는 Cockburn–Shu 의 RKDG(Runge–Kutta discontinuous Galerkin) 방법이 있다. 안정한 Courant 수는 대략 $1/(2k+1)$ 이다[^2].
-- 타원형 문제. 칸 경계에서 값의 도약에 벌점을 더하는 내부 벌점 방법(interior penalty method)이 $-u''=f$ 를 $V_h^k$ 에서 푼다.
+- 타원형 문제. 칸 경계에서 값의 도약에 벌점을 더하는 [내부 벌점 방법](interior-penalty-method.md)이 $-u''=f$ 를 $V_h^k$ 에서 푼다.
 - [혼합 유한요소법](mixed-finite-element-method.md)과의 연결. 칸 경계의 값을 따로 미지수로 두는 혼성화 불연속 Galerkin 방법(hybridizable discontinuous Galerkin method)은 칸 안의 미지수를 지워 경계 미지수만의 연립방정식을 푼다.
 - 전자기파와 얕은 물 방정식. 칸마다 차수를 바꾸고 칸 경계가 맞지 않는 격자를 쓸 수 있어 복잡한 영역에 쓴다.
 
@@ -94,6 +94,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [내부 벌점 방법](interior-penalty-method.md)
 
 #linear_algebra #analysis #functional_analysis #algorithms
