@@ -92,5 +92,6 @@ $r\to0$ 에서 비가 $1$ 이므로 $\mathrm{vol}\thinspace B(p,r)\le V_\kappa(r
 ## 더 알아보기
 
 - [Synge 정리](synge-theorem.md)
+- [Toponogov 비교 정리](toponogov-theorem.md)
 
 #differential_geometry #analysis #topology

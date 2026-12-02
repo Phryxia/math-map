@@ -147,6 +147,7 @@ graph TD
   - [Jacobi 장](jacobi-fields.md): 측지선의 변분을 미분한 벡터장과 Jacobi 방정식, 켤레점과 지수사상의 특이점, 지표 형식과 Morse 지표 정리
     - [측지선의 비교정리](geodesic-comparison-theorems.md): 곡률의 상한과 하한으로 Jacobi 장을 상수곡률 모형과 견준다, Rauch 와 Cartan–Hadamard 와 Bonnet–Myers
       - [Synge 정리](synge-theorem.md): 양의 단면곡률을 갖는 짝수 차원 콤팩트 가향 다양체는 단순연결, 홀수 차원은 가향, 닫힌 측지선의 홀로노미와 2차 변분, 실사영공간과 원환면의 예
+      - [Toponogov 비교 정리](toponogov-theorem.md): 단면곡률의 하한이 측지선 삼각형의 각과 경첩의 거리를 상수곡률 모형과 견주게 한다, 지름 구면 정리와 영혼 정리의 도구
   - [공간형](space-forms.md): 단면곡률이 상수인 완비 다양체, 세 모형 공간의 이산 등거리변환군에 의한 몫과 Bieberbach 정리
     - [Bieberbach 정리](bieberbach-theorems.md): 결정군의 평행이동 격자와 유한 점군, 차원마다 유한 개인 결정군과 콤팩트 평탄 다양체의 분류
 - [Gauss–Bonnet 정리](gauss-bonnet.md): 곡률 적분이 Euler 지표를 준다
