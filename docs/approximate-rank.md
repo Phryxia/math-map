@@ -42,6 +42,8 @@ $$
 
 [로그 계수 추측](log-rank-conjecture.md)이 결정적 통신과 $\log\mathrm{rank}(M_f)$ 를 잇듯, 이 부등식은 확률 통신과 $\log\mathrm{rank}\_\varepsilon(M_f)$ 를 잇는다. [통신 복잡도](communication-complexity.md)의 하한 방법 가운데 계수 방법을 동전을 쓰는 규약으로 넓힌 것이다.
 
+두 사람이 같은 동전을 보는 공개 동전(public coin) 규약에는 이 증명이 바로 쓰이지 않는다. 잎에 이를 확률이 곱 꼴로 갈라지지 않기 때문이다. Newman 정리(Newman's theorem)로 오답 확률 $\varepsilon$ 인 공개 동전 규약은 비트 $O(\log n+\log(1/\delta))$ 개를 더 써서 오답 확률 $\varepsilon+\delta$ 인 사적 동전 규약으로 바뀌므로, 공개 동전 비용은 $\log\mathrm{rank}\_{\varepsilon+\delta}(M_f)$ 에서 이만큼을 뺀 값 이상이다[^4].
+
 ## 단위행렬의 근사 계수
 
 직관 절의 무작위 벡터 구성은 [Johnson–Lindenstrauss 보조정리](johnson-lindenstrauss-lemma.md)의 증명과 같은 집중 부등식을 쓴다. 이것으로 $\mathrm{rank}\_\varepsilon(I_N)=O(\log N/\varepsilon^2)$ 이다. Alon 은 $1/(2\sqrt N)\le\varepsilon\lt 1/2$ 에서 하한도 거의 같은 꼴임을 보였다[^1].
@@ -64,6 +66,7 @@ $c$ 는 절대상수다. 같음 판정 함수에서 $N=2^n$ 이면 $\log\mathrm{
 [^1]: N. Alon, "Perturbed identity matrices have high rank: proof and applications", *Combinatorics, Probability and Computing* 18 (2009), 3–15.
 [^2]: A. Chattopadhyay, N. S. Mande, S. Sherif, "The log-approximate-rank conjecture is false", *Journal of the ACM* 67 (2020), Article 23.
 [^3]: H. Buhrman, R. de Wolf, "Communication complexity lower bounds by polynomials", *Proceedings of the 16th IEEE Conference on Computational Complexity* (2001), 120–130.
+[^4]: I. Newman, "Private vs. common random bits in communication complexity", *Information Processing Letters* 39 (1991), 67–71.
 
 # 연관 문서
 
