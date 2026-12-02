@@ -70,6 +70,7 @@ graph TD
 먼저 읽을 갈래: 공간. 먼저 읽을 것: [Tychonoff 정리](tychonoff-theorem.md)(위상 개관), [볼록성](convexity.md)(최적화 개관), [부분미분](subdifferential.md)(최적화 개관). 시작 문서: [Hahn–Banach 정리](hahn-banach-theorem.md).
 
 - [Hahn–Banach 정리](hahn-banach-theorem.md) — 부분공간 위의 선형범함수를 노름을 키우지 않고 전체로 확장한다. 쌍대공간의 비자명성과 볼록집합의 분리가 따라온다
+- [약한 위상](weak-topology.md) — 모든 유계 선형범함수를 연속으로 만드는 가장 거친 위상. 노름의 하반연속성, 볼록집합에서 약한 닫힘과 노름 닫힘이 같다는 Mazur 정리, 무한차원에서 노름 위상과의 차이
 - [Banach–Alaoglu 정리](banach-alaoglu.md) — 쌍대공간의 단위구가 약 $\ast$ 위상에서 콤팩트하다. 유계인 열에서 극한을 뽑는 존재논증의 바탕이다
 - [반사 공간](reflexive-spaces.md) — 이중쌍대로 가는 표준 매장이 전사인 Banach 공간. 단위구의 약콤팩트성과 동치다
 - [균일 볼록 공간](uniformly-convex-spaces.md) — 단위구의 두 점이 떨어지면 중점이 안쪽으로 들어가는 공간. Clarkson 부등식과 Milman–Pettis 정리

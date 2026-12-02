@@ -87,7 +87,7 @@ $T\in\mathcal B(X,Y)$ 가 전사이면 $T$ 는 열린 사상이고, 특히 전�
 
 표준 매장(canonical embedding) $J:X\to X^{\ast\ast}$ 가 전사이면 $X$ 를 [반사적](reflexive-spaces.md)이라 한다. $1\lt p\lt\infty$ 의 $L^p$ 는 반사적이고 $L^1$ 과 $L^\infty$ 와 $C\lbrack 0,1\rbrack$ 은 아니다.
 
-노름 위상에서 단위구는 콤팩트하지 않지만, 반사적이면 약한 위상(weak topology)에서 콤팩트하다. 최소화 문제에서 유계인 수열이 약수렴하는 부분열을 가지므로 [변분법의 직접법](direct-method.md)이 작동한다.
+노름 위상에서 단위구는 콤팩트하지 않지만, 반사적이면 [약한 위상](weak-topology.md)에서 콤팩트하다. 최소화 문제에서 유계인 수열이 약수렴하는 부분열을 가지므로 [변분법의 직접법](direct-method.md)이 작동한다.
 
 [Banach–Alaoglu 정리](banach-alaoglu.md)로 $X^\ast$ 의 단위구는 약별 위상에서 항상 콤팩트하다. 증명이 [콤팩트성](compactness.md)의 [Tychonoff 정리](tychonoff-theorem.md)를 거치므로 이 정리도 [선택공리](axiom-of-choice.md)에 의존한다.
 

@@ -56,7 +56,7 @@ $\mathbb R^d$ 의 유계 수열에서 첫 좌표가 수렴하는 부분수열을
 
 ## 무한차원에서의 실패
 
-$\ell^2$ 의 표준기저 $(e_n)$ 은 $\Vert e_n\Vert=1$ 로 유계이지만 $n\neq m$ 에서 $\Vert e_n-e_m\Vert=\sqrt2$ 이므로 어느 부분수열도 Cauchy 수열이 아니다. 무한차원 노름공간의 닫힌 단위공은 수열 콤팩트가 아니고, 쌍대공간의 약한 위상으로 바꾸면 콤팩트성이 성립한다는 것이 [Banach–Alaoglu 정리](banach-alaoglu.md)다.
+$\ell^2$ 의 표준기저 $(e_n)$ 은 $\Vert e_n\Vert=1$ 로 유계이지만 $n\neq m$ 에서 $\Vert e_n-e_m\Vert=\sqrt2$ 이므로 어느 부분수열도 Cauchy 수열이 아니다. 무한차원 노름공간의 닫힌 단위공은 수열 콤팩트가 아니고, 쌍대공간의 약별 위상으로 바꾸면 콤팩트성이 성립한다는 것이 [Banach–Alaoglu 정리](banach-alaoglu.md)다.
 
 # 활용
 

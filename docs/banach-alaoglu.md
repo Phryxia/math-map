@@ -85,7 +85,7 @@ $X$ 가 분리가능이 아니면 점열 형태는 보장되지 않는다. 덮�
 
 $X$ 자신의 단위구에 대해서는 자연 매장 $J:X\to X^{\ast\ast}$ 가 전사인 것, 곧 $X$ 가 [반사적](reflexive-spaces.md)인 것이 기준이다.
 
-Kakutani 정리(Kakutani's theorem)에 따르면 $X$ 의 닫힌 단위구가 약한 위상에서 콤팩트한 것과 $X$ 가 반사적인 것은 동치다[^2].
+Kakutani 정리(Kakutani's theorem)에 따르면 $X$ 의 닫힌 단위구가 [약한 위상](weak-topology.md)에서 콤팩트한 것과 $X$ 가 반사적인 것은 동치다[^2].
 
 반사적이면 $J$ 가 단위구를 단위구로 보내므로 $X^{\ast\ast}$ 쪽에 Banach–Alaoglu 정리를 적용한다. $L^1$ 과 $C\lbrack 0,1\rbrack$ 은 반사적이 아니므로 그 단위구는 약한 위상에서도 콤팩트하지 않다.
 
