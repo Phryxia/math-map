@@ -131,6 +131,12 @@ $$
 
 소산적이지 않은 계에서는 정상 상태 대신 주기적으로 오르내리는 운전의 평균 비용이 더 작을 수 있다[^2].
 
+## 최적 주기 운전
+
+계 $x\_{k+1}=u_k$, 제약 $\lvert x\rvert\le 1$, $\lvert u\rvert\le 1$, 비용 $\ell(x,u)=xu$ 를 둔다. 정상 운전은 $u=x$ 이고 비용이 $x^2$ 이므로 최적 정상 상태는 $(0,0)$, 비용은 $0$ 이다. 그런데 $x$ 가 $1,-1,1,-1,\dots$ 로 오가는 운전은 매 걸음 비용이 $1\cdot(-1)=-1$ 이라 평균 비용이 $-1$ 이다. 정상 운전의 최적성 절에 따라 이 계는 유계인 저장 함수로 소산적일 수 없다.
+
+이런 계에서는 종단 조건을 최적 주기 궤적의 점으로 바꾼다. 주기 $p$ 의 최적 궤적 $x^p_0,\dots,x^p\_{p-1}$ 을 미리 구하고, 시각 $k$ 의 예측 문제에서 $z_N=x^p\_{(k+N)\bmod p}$ 를 조건으로 둔다. 그러면 평균 비용 절과 같은 밀어 붙이기 논증으로 폐루프의 평균 비용이 주기 궤적의 평균 비용을 넘지 않는다[^2]. 예에서는 $p=2$ 이고 평균 비용의 상한이 $-1$ 이다. 주기 궤적에 대한 소산성을 가정하면 폐루프가 주기 궤적으로 수렴함도 증명된다[^4].
+
 # 활용
 
 - 화학 공정. 목표 설정점을 따로 계산해 추종하는 대신, 생산 수입과 원료·에너지 비용으로 된 이윤을 목적함수에 직접 넣는다. 설정점으로 가는 과도 구간의 비용까지 최적화된다.
@@ -141,6 +147,7 @@ $$
 [^1]: M. Diehl, R. Amrit, J. B. Rawlings, "A Lyapunov function for economic optimizing model predictive control", *IEEE Transactions on Automatic Control* 56 (2011), 703–707.
 [^2]: D. Angeli, R. Amrit, J. B. Rawlings, "On average performance and stability of economic model predictive control", *IEEE Transactions on Automatic Control* 57 (2012), 1615–1626.
 [^3]: L. Grüne, "Economic receding horizon control without terminal constraints", *Automatica* 49 (2013), 725–734.
+[^4]: M. Zanon, L. Grüne, M. Diehl, "Periodic optimal control, dissipativity and MPC", *IEEE Transactions on Automatic Control* 62 (2017), 2943–2949.
 
 # 연관 문서
 
