@@ -63,11 +63,11 @@ $$
 L^{\ast}\_v=\bigl(L_v\bigr)^{\perp}\subset H^1(K_v,M^{\ast})
 $$
 
-다. $\perp$ 는 아래 국소 Tate 짝에 대한 소멸자다. 타원곡선에서 $M=E\lbrack m\rbrack$, $L_v=\mathrm{im}\bigl(E(K_v)/mE(K_v)\bigr)$ 로 고르면 $\mathrm{Sel}\_L$ 이 $m$ Selmer 군이고, 이 $L$ 은 $L^{\ast}=L$ 을 만족한다. $M=\mu_2$, $K=\mathbb Q$ 에서 홀수 소수 $p$ 에서는 비분기, $2$ 에서는 $H^1$ 전체, $\infty$ 에서는 $0$ 인 조건을 고르면 Selmer 군은 양의 제곱 없는 수 가운데 모든 홀수 소수에서 위수가 짝수인 것, 곧 $\lbrace 1,2\rbrace$ 의 류다.
+다. $\perp$ 는 아래 Tate 국소 쌍대성의 짝에 대한 소멸자다. 타원곡선에서 $M=E\lbrack m\rbrack$, $L_v=\mathrm{im}\bigl(E(K_v)/mE(K_v)\bigr)$ 로 고르면 $\mathrm{Sel}\_L$ 이 $m$ Selmer 군이고, 이 $L$ 은 $L^{\ast}=L$ 을 만족한다. $M=\mu_2$, $K=\mathbb Q$ 에서 홀수 소수 $p$ 에서는 비분기, $2$ 에서는 $H^1$ 전체, $\infty$ 에서는 $0$ 인 조건을 고르면 Selmer 군은 양의 제곱 없는 수 가운데 모든 홀수 소수에서 위수가 짝수인 것, 곧 $\lbrace 1,2\rbrace$ 의 류다.
 
 # 성질
 
-## 국소 Tate 쌍대성
+## Tate 국소 쌍대성
 
 $K_v$ 가 국소체이면 컵곱과 불변량 사상
 
@@ -75,7 +75,7 @@ $$
 H^{i}(K_v,M)\times H^{2-i}(K_v,M^{\ast})\xrightarrow{\cup}H^{2}(K_v,\mu_{\char35{}M})=\mathrm{Br}(K_v)\lbrack\char35{}M\rbrack\xrightarrow{\mathrm{inv}\_v}\tfrac1{\char35{}M}\mathbb Z/\mathbb Z
 $$
 
-이 $i=0,1,2$ 에서 완전 짝이다(국소 Tate 쌍대성, local Tate duality). $\mathrm{inv}\_v$ 는 [국소 유체론](local-class-field-theory.md)이 주는 [Brauer 군](brauer-groups.md)의 불변량이다. $M=\mu_2$ 이면 이 짝이 직관 절의 짝, 곧 Hilbert 기호(Hilbert symbol)다. 비아르키메데스 $v$ 에서 국소 Euler 표수 공식(local Euler characteristic formula)
+이 $i=0,1,2$ 에서 완전 짝이다. 이것이 [Galois 코호몰로지](galois-cohomology.md)의 Tate 국소 쌍대성(Tate local duality)을 $M$ 의 위수에 맞춰 쓴 것이다. $\mathrm{inv}\_v$ 는 [국소 유체론](local-class-field-theory.md)이 주는 [Brauer 군](brauer-groups.md)의 불변량이다. $M=\mu_2$ 이면 이 짝이 직관 절의 짝, 곧 Hilbert 기호(Hilbert symbol)다. 비아르키메데스 $v$ 에서 국소 Euler 표수 공식(local Euler characteristic formula)
 
 $$
 \frac{\char35{}H^{0}(K_v,M)\cdot\char35{}H^{2}(K_v,M)}{\char35{}H^{1}(K_v,M)}=\Vert\char35{}M\Vert_v
