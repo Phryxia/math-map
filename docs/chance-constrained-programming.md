@@ -92,6 +92,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [확률적 모형 예측 제어](stochastic-mpc.md)
 
 #optimization #probability #statistics

@@ -48,7 +48,7 @@ $$
 \Pr\bigl(x\_{k+i}\in\mathcal X\bigr)\ge 1-\varepsilon
 $$
 
-직관 절에서 $\mathcal X=(-\infty,1\rbrack$, $\varepsilon=0.05$ 이다.
+직관 절에서 $\mathcal X=(-\infty,1\rbrack$, $\varepsilon=0.05$ 이다. 이 조건을 제약으로 두는 최적화 일반이 [기회 제약 계획법](chance-constrained-programming.md)이다.
 
 ## 확률적 모형 예측 제어
 
@@ -123,6 +123,7 @@ $\varepsilon=0.05$ 에서 이 값은 $\sqrt{19}=4.36$ 이고, 정규분포의 $1
 ## 선수지식
 
 - [모형 예측 제어](model-predictive-control.md)
+- [기회 제약 계획법](chance-constrained-programming.md)
 
 ## 더 알아보기
 
