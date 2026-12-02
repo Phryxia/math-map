@@ -52,7 +52,7 @@ $\mathfrak g$ 의 차원에 대한 귀납법이다.
 
 ## 가해 Lie 대수의 판본
 
-복소수 위에서 가해 Lie 대수 $\mathfrak g\subset\mathfrak{gl}(V)$ 는 공통 고유벡터를 가지고, 한 기저에서 모든 원소가 상삼각행렬이 된다. 이것을 Lie 정리(Lie's theorem)라 한다.[^1] Engel 정리는 대각성분이 모두 $0$ 인 경우이고 체에 대한 조건이 없다.
+복소수 위에서 가해 Lie 대수 $\mathfrak g\subset\mathfrak{gl}(V)$ 는 공통 고유벡터를 가지고, 한 기저에서 모든 원소가 상삼각행렬이 된다. 이것이 [Lie 정리](lies-theorem.md)다.[^1] Engel 정리는 대각성분이 모두 $0$ 인 경우이고 체에 대한 조건이 없다.
 
 [^1]: James E. Humphreys, *Introduction to Lie Algebras and Representation Theory*, Graduate Texts in Mathematics 9, Springer, 1972. Engel 정리는 3.3 절, Lie 정리는 4.1 절이다.
 
@@ -68,6 +68,6 @@ $\mathfrak g$ 의 차원에 대한 귀납법이다.
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Lie 정리](lies-theorem.md)
 
 #algebra #linear_algebra
