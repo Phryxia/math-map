@@ -80,7 +80,7 @@ $$
 - 로봇 팔과 공작 기계. 같은 궤적을 되풀이하는 작업에서 마찰과 관성 모형의 오차가 만드는 추종 오차를 줄인다.
 - 반도체 노광 장비와 디스크 구동기. 웨이퍼 위치와 헤드 위치의 같은 꼴 오차를 시행마다 지운다.
 - [PID 제어](pid-control.md)(proportional–integral–derivative control)와 결합. 되먹임 제어기는 시행 안의 외란을 줄이고, 학습 법칙은 시행마다 되풀이되는 오차를 앞먹임 입력으로 지운다.
-- [내부 모형 원리](internal-model-principle.md)와의 관계. 주기가 정해진 목표와 외란을 지우는 반복 제어(repetitive control)는 제어기 안에 주기 $N$ 의 지연 고리를 두고, 반복 학습 제어는 시행 사이에 처음 상태를 되돌린다.
+- [내부 모형 원리](internal-model-principle.md)와의 관계. 주기가 정해진 목표와 외란을 지우는 [반복 제어](repetitive-control.md)(repetitive control)는 제어기 안에 주기 $N$ 의 지연 고리를 두고, 반복 학습 제어는 시행 사이에 처음 상태를 되돌린다.
 
 [^1]: S. Arimoto, S. Kawamura, F. Miyazaki, "Bettering operation of robots by learning", *Journal of Robotic Systems* 1 (1984), 123–140.
 
@@ -92,6 +92,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [반복 제어](repetitive-control.md)
 
 #optimization #linear_algebra
