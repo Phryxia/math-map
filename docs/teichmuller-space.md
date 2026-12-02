@@ -147,7 +147,7 @@ Thurston 은 Haken 다양체(Haken manifold)의 쌍곡화를 증명할 때 Teich
 
 ## 사상류군의 분류
 
-$\mathcal T_g$ 위의 작용으로 사상류군의 원소는 유한 위수, 어떤 곡선족을 보존하는 가약, 그리고 **유사 Anosov(pseudo-Anosov)** 셋 가운데 하나로 갈린다(Nielsen–Thurston 분류, Nielsen–Thurston classification). 유사 Anosov 사상은 늘이는 방향과 줄이는 방향의 엽층 두 장을 갖고, 그 팽창률은 대수적 정수다. Thurston 의 정리로 사상류 $\varphi$ 의 사상원환면(mapping torus)이 쌍곡 3 다양체인 것과 $\varphi$ 가 유사 Anosov 인 것은 동치다.
+$\mathcal T_g$ 위의 작용으로 사상류군의 원소는 유한 위수, 어떤 곡선족을 보존하는 가약, 그리고 **유사 Anosov(pseudo-Anosov)** 셋 가운데 하나로 갈린다(Nielsen–Thurston 분류, Nielsen–Thurston classification). 유사 Anosov 사상은 늘이는 방향과 줄이는 방향의 [엽층](foliations.md) 두 장을 갖고, 그 팽창률은 대수적 정수다. Thurston 의 정리로 사상류 $\varphi$ 의 사상원환면(mapping torus)이 쌍곡 3 다양체인 것과 $\varphi$ 가 유사 Anosov 인 것은 동치다.
 
 ## 모듈라이 공간의 교차수
 

@@ -72,7 +72,7 @@ $X,Y$ 가 $D$ 에 속하면 앞의 두 항이 $0$ 이므로, $D$ 가 대합적�
 
 ## 엽층
 
-대합적 분포의 극대 연결 적분다양체들은 $M$ 을 겹치지 않게 나눈다. 이 분할을 **엽층(foliation)** 이라 하고, 각 극대 적분다양체를 잎(leaf)이라 한다.[^1] 잎은 단사로 몰입된 부분다양체이지만 닫힌 부분집합이 아닐 수 있다. 원환면 $\mathbb R^2/\mathbb Z^2$ 위에서 기울기가 무리수 $\alpha$ 인 벡터장 $\partial\_x+\alpha\thinspace\partial\_y$ 가 생성하는 1차원 분포의 잎은 원환면에서 조밀한 직선이다.
+대합적 분포의 극대 연결 적분다양체들은 $M$ 을 겹치지 않게 나눈다. 이 분할이 [엽층](foliations.md)이고, 각 극대 적분다양체를 잎(leaf)이라 한다.[^1] 잎은 단사로 몰입된 부분다양체이지만 닫힌 부분집합이 아닐 수 있다. 원환면 $\mathbb R^2/\mathbb Z^2$ 위에서 기울기가 무리수 $\alpha$ 인 벡터장 $\partial\_x+\alpha\thinspace\partial\_y$ 가 생성하는 1차원 분포의 잎은 원환면에서 조밀한 직선이다.
 
 [^1]: John M. Lee, *Introduction to Smooth Manifolds*, 2판, Springer, 2013, 19 장. 국소 정리, 미분형식으로 쓴 판정, 전역 정리(엽층)가 이 장에 있다.
 
@@ -92,6 +92,7 @@ $X,Y$ 가 $D$ 에 속하면 앞의 두 항이 $0$ 이므로, $D$ 가 대합적�
 
 ## 더 알아보기
 
+- [엽층](foliations.md)
 - [접촉 구조](contact-structures.md)
 
 #differential_geometry #analysis #topology

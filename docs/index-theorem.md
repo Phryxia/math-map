@@ -99,7 +99,7 @@ de Rham 복합체의 지표는 $\chi(M)$ 이고, 같은 수를 [벡터장](vecto
 
 - 콤팩트군이 작용하면 지표가 표현이 되고, 이것이 동변 지표 정리(equivariant index theorem)다. 그 지표에 대한 국소화 공식이 Atiyah–Bott 고정점 정리(Atiyah–Bott fixed-point theorem)다. [Lefschetz 고정점 공식](lefschetz-fixed-point.md)이 특수한 경우다.
 - 작용소가 매개변수 공간을 따라 움직이면 지표가 정수가 아니라 $K$ 이론 류가 되고, 이것이 족 지표 정리(families index theorem)다. 게이지 이론의 변칙(anomaly) 계산에 쓰인다.
-- 비가환 기하(noncommutative geometry)에서 Connes 는 엽층의 잎 공간처럼 다양체가 아닌 공간에서도 지표 정리를 세웠다. 공간을 $C^\ast$ 대수로 대체하고 $K$ 이론을 순환 코호몰로지(cyclic cohomology)와 짝지운다.
+- 비가환 기하(noncommutative geometry)에서 Connes 는 [엽층](foliations.md)의 잎 공간처럼 다양체가 아닌 공간에서도 지표 정리를 세웠다. 공간을 $C^\ast$ 대수로 대체하고 $K$ 이론을 순환 코호몰로지(cyclic cohomology)와 짝지운다.
 - 물리에서 지표는 초대칭 양자역학의 Witten 지표(Witten index)이고 장론의 변칙이 지표 정리로 계산된다. 열핵 증명이 경로적분 논증과 대응한다.
 
 # 활용

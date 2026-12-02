@@ -105,7 +105,7 @@ $X$ 가 경계 원환면 하나를 가진 유한 부피 [쌍곡 3 다양체](hyp
 - 렌즈 공간 $L(p,q)\cong L(p,q^\prime)$ 인 것은 $q^\prime\equiv\pm q^{\pm 1}\bmod p$ 와 동치이고, 이 판정에 [Reidemeister 비틀림](reidemeister-torsion.md)을 쓴다.
 - 쌍곡 3 다양체의 부피 집합이 순서형 $\omega^\omega$ 인 정렬집합이라는 Jørgensen–Thurston 정리(Jørgensen–Thurston theorem)의 증명에서, 채우는 기울기를 길게 하면 채움의 부피가 원래 부피에 아래에서 수렴한다.
 - 주어진 대칭 정수행렬을 교차형식으로 갖는 단일연결 4 다양체를 만들 때 틀 지은 고리 도형과 교차형식의 대응을 쓴다.
-- 매듭의 $0$ 수술이 $S^1\times S^2$ 이면 매듭이 풀린 것이라는 Property R 은 Gabai 가 엽층(foliation) 이론으로 증명했다.
+- 매듭의 $0$ 수술이 $S^1\times S^2$ 이면 매듭이 풀린 것이라는 Property R 은 Gabai 가 [엽층](foliations.md) 이론으로 증명했다.
 
 [^1]: W. B. R. Lickorish, *A representation of orientable combinatorial 3-manifolds*, Ann. of Math. 76 (1962), 531–540.
 [^2]: R. Kirby, *A calculus for framed links in S³*, Invent. Math. 45 (1978), 35–56.
