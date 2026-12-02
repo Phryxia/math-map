@@ -52,7 +52,7 @@ $\mathrm{sec}\le\kappa$ 인 쪽은 부등식이 뒤집혀 삼각형이 비교 �
 - 지름 구면 정리. $\mathrm{sec}\ge1$ 이고 지름이 $\pi/2$ 보다 큰 닫힌 다양체는 구면과 위상동형이라는 Grove–Shiohama 정리(Grove–Shiohama diameter sphere theorem)는, 가장 먼 두 점에서 나가는 거리함수에 임계점이 없음을 경첩 판본으로 보여 증명된다.
 - 분해 정리. $\mathrm{sec}\ge0$ 인 완비 다양체가 양쪽으로 끝없이 최단인 측지선을 가지면 $N\times\mathbb R$ 로 등거리 분해된다는 정리를 Toponogov 가 이 비교로 증명했고, Cheeger 와 Gromoll 이 조건을 $\mathrm{Ric}\ge0$ 으로 약하게 했다.
 - 영혼 정리. $\mathrm{sec}\ge0$ 인 완비 비콤팩트 다양체가 닫힌 전측지 부분다양체 하나의 법다발과 미분동형이라는 Cheeger–Gromoll 의 영혼 정리(soul theorem) 증명에서, 거리함수의 오목성을 경첩 판본으로 얻는다.
-- Alexandrov 공간. 각 판본을 다양체가 아닌 거리 공간의 정의로 쓴 것이 곡률이 아래로 유계인 Alexandrov 공간(Alexandrov space)이고, 곡률이 아래로 유계인 다양체 열의 Gromov–Hausdorff 극한이 이런 공간이다.
+- [Alexandrov 공간](alexandrov-spaces.md). 각 판본을 다양체가 아닌 거리 공간의 정의로 쓴 것이 곡률이 아래로 유계인 Alexandrov 공간이고, 곡률이 아래로 유계인 다양체 열의 Gromov–Hausdorff 극한이 이런 공간이다.
 
 # 연관 문서
 
@@ -63,5 +63,6 @@ $\mathrm{sec}\le\kappa$ 인 쪽은 부등식이 뒤집혀 삼각형이 비교 �
 ## 더 알아보기
 
 - [CAT(0) 공간](cat0-spaces.md)
+- [Alexandrov 공간](alexandrov-spaces.md)
 
 #differential_geometry #topology

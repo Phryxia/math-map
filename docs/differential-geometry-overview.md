@@ -149,6 +149,7 @@ graph TD
       - [Synge 정리](synge-theorem.md): 양의 단면곡률을 갖는 짝수 차원 콤팩트 가향 다양체는 단순연결, 홀수 차원은 가향, 닫힌 측지선의 홀로노미와 2차 변분, 실사영공간과 원환면의 예
       - [Toponogov 비교 정리](toponogov-theorem.md): 단면곡률의 하한이 측지선 삼각형의 각과 경첩의 거리를 상수곡률 모형과 견주게 한다, 지름 구면 정리와 영혼 정리의 도구
         - [CAT(0) 공간](cat0-spaces.md): 삼각형이 평면 비교 삼각형보다 홀쭉한 거리 공간, 측지선의 유일성과 Bruhat–Tits 고정점 정리, 나무와 곡률이 0 이하인 다양체의 예
+        - [Alexandrov 공간](alexandrov-spaces.md): 삼각형이 비교 삼각형보다 뚱뚱한 거리 공간으로 정의한 곡률 하한, 볼록 다면체 겉면의 예, 극한에 대한 닫힘과 Perelman 안정성 정리
   - [공간형](space-forms.md): 단면곡률이 상수인 완비 다양체, 세 모형 공간의 이산 등거리변환군에 의한 몫과 Bieberbach 정리
     - [Bieberbach 정리](bieberbach-theorems.md): 결정군의 평행이동 격자와 유한 점군, 차원마다 유한 개인 결정군과 콤팩트 평탄 다양체의 분류
 - [Gauss–Bonnet 정리](gauss-bonnet.md): 곡률 적분이 Euler 지표를 준다
