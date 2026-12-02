@@ -53,6 +53,20 @@ $\mathcal X$ 와 $\mathcal W$ 가 전체 공간이고 잡음이 Gauss 분포이�
 
 증명의 요지. 비용은 구간의 상태들에 대한 사후 밀도의 음의 로그에 상수를 더한 것이다. 사후 분포가 Gauss 분포이므로 최솟점은 사후 평균이고, 그 끝점이 [조건부 기댓값](conditional-expectation.md) $E\lbrack x_k\mid z_1,\dots,z_k\rbrack$ 이다.
 
+## 도착 비용의 갱신
+
+도착 비용은 보통 이차식 $\Gamma\_{k-N}(x)=(x-\bar x)^{\mathsf T}\Pi^{-1}(x-\bar x)$ 로 두고, 구간을 밀 때마다 $\bar x$ 와 $\Pi$ 를 갱신한다. 두 방식이 쓰인다[^2].
+
+**필터 갱신(filtering update)** 은 $\Pi$ 를 Kalman 필터의 예측 공분산 점화식으로 갱신한다.
+
+$$
+\Pi\_{+}=F\bigl(\Pi-\Pi H^{\mathsf T}(H\Pi H^{\mathsf T}+R)^{-1}H\Pi\bigr)F^{\mathsf T}+Q
+$$
+
+$\bar x$ 는 구간에서 막 빠져나간 측정 하나로 Kalman 갱신과 예측을 한 값이다. 스칼라 $F=H=Q=R=1$ 에서 $\Pi=1$ 로 시작하면 $\Pi$ 는 $1.5$, $1.6$, $1.615$ 로 가고, 극한은 $\Pi^2=\Pi+1$ 의 양의 근 $1.618$ 이다.
+
+**평활 갱신(smoothing update)** 은 한 시각 앞의 구간 문제에서 이미 구한 $x\_{k-N}$ 의 추정값을 $\bar x$ 로 쓴다. 이 추정값은 구간에 남아 있는 측정값까지 써서 구한 것이므로, 그 측정값들이 도착 비용과 측정 항에 두 번 들어간다. 평활 갱신은 그 측정값들의 몫을 도착 비용에서 빼는 항을 더해 이 중복을 지운다[^2]. 조건이 있을 때는 평활 갱신이 조건으로 잘린 지난 추정값을 그대로 이어 쓰므로, 필터 갱신보다 조건의 정보를 더 많이 남긴다.
+
 ## 이차 계획
 
 $\mathcal X$ 와 $\mathcal W$ 가 일차부등식으로 정해지면 시각마다 푸는 문제는 [이차 계획법](quadratic-programming.md) 문제다. 비용은 미지수의 이차식이고 조건은 일차식이다. 미지수의 수는 구간 길이 $N$ 에 비례하므로 $N$ 을 고정하면 시각마다 같은 크기의 문제를 푼다.
@@ -68,6 +82,7 @@ $\mathcal X$ 와 $\mathcal W$ 가 일차부등식으로 정해지면 시각마�
 - 비선형 계. 전이와 관측이 비선형이면 시각마다 비선형 최소제곱 문제를 푼다. [확장 Kalman 필터](extended-kalman-filter.md)가 한 번의 일차 근사로 갱신하는 것과 달리 구간 안에서 여러 번 다시 일차 근사한다.
 
 [^1]: C. V. Rao, J. B. Rawlings, D. Q. Mayne, "Constrained state estimation for nonlinear discrete-time systems: stability and moving horizon approximations", *IEEE Transactions on Automatic Control* 48 (2003), 246–258.
+[^2]: C. V. Rao, J. B. Rawlings, J. H. Lee, "Constrained linear state estimation—a moving horizon approach", *Automatica* 37 (2001), 1619–1628.
 
 # 연관 문서
 
