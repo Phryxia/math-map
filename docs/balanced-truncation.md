@@ -116,6 +116,23 @@ $$
 
 하한의 증명의 요지. 차수가 $r$ 인 어느 계든 Hankel 행렬의 계수가 $r$ 이하다. 특이값 분해의 Eckart–Young–Mirsky 정리(Eckart–Young–Mirsky theorem)에 따라 계수 $r$ 이하의 행렬과 $H$ 의 거리는 $\sigma_{r+1}$ 이상이다. $H$ 는 전체 입출력 사상의 일부를 떼어 낸 것이라 그 노름이 $\Vert G\Vert\_\infty$ 이하이고, 이것을 $G-G_r$ 에 쓰면 하한이 나온다[^3]. 그래서 차수 $r$ 인 어떤 계도 오차를 $\sigma_{r+1}$ 아래로 줄이지 못한다.
 
+## 균형 특이 섭동 근사
+
+버리는 좌표를 $0$ 으로 두는 대신, 그 좌표가 한 걸음 사이에 변하지 않는다고 두고 $x_2=A_{21}x_1+A_{22}x_2+B_2u$ 를 풀어 지울 수도 있다. $x_2=(I-A_{22})^{-1}(A_{21}x_1+B_2u)$ 를 나머지 식에 넣으면 다음 $r$ 차 계가 나오고, 이것을 **균형 특이 섭동 근사(balanced singular perturbation approximation)** 라 한다[^4].
+
+$$
+\begin{aligned}
+\tilde A&=A_{11}+A_{12}(I-A_{22})^{-1}A_{21},\qquad\tilde B=B_1+A_{12}(I-A_{22})^{-1}B_2,\cr
+\tilde C&=C_1+C_2(I-A_{22})^{-1}A_{21},\qquad\tilde D=C_2(I-A_{22})^{-1}B_2
+\end{aligned}
+$$
+
+근사한 계의 전달함수는 $z=1$ 에서 원래 계와 같고, 오차는 균형 절단과 같은 상한 $2\sum_{i\gt r}\sigma_i$ 을 만족한다[^4].
+
+직관 절의 균형 실현은 $A_{11}=A_{22}=0$, $A_{12}=A_{21}=1/2$, $B_1=C_1=\sqrt2$, $B_2=C_2=0$ 이다. 그래서 $\tilde A=1/4$, $\tilde B=\tilde C=\sqrt2$, $\tilde D=0$ 이고 근사 전달함수는 $2/(z-1/4)$ 다. $z=1$ 에서 값은 원래 계와 같은 $8/3$ 이고, 균형 절단의 $G_1(1)=2$ 와 다르다.
+
+오차는 $z=-1$ 에서 가장 커서 $16/15=2\sigma_2$ 이므로, 균형 절단의 $2/3$ 보다 크다. 균형 절단은 오차를 진동수 전체에 고르게 두고, 특이 섭동 근사는 낮은 진동수에서 오차를 없애는 대신 높은 진동수에 몰아 둔다.
+
 # 활용
 
 - 모형 축소(model reduction). 유한요소나 회로망에서 나온 상태 수천 개의 계를 Hankel 특이값이 급히 줄어드는 자리에서 잘라 수십 개로 줄이고, 버린 특이값의 합의 두 배로 오차를 미리 보장한다. 줄인 계의 오차는 [유계 실수 보조정리](bounded-real-lemma.md)로 다시 확인한다.
@@ -126,6 +143,7 @@ $$
 [^1]: L. Pernebo, L. M. Silverman, "Model reduction via balanced state space representations", *IEEE Transactions on Automatic Control* 27 (1982), 382–387.
 [^2]: U. M. Al-Saggaf, G. F. Franklin, "An error bound for a discrete reduced order model of a linear multivariable system", *IEEE Transactions on Automatic Control* 32 (1987), 815–819.
 [^3]: K. Glover, "All optimal Hankel-norm approximations of linear multivariable systems and their L∞-error bounds", *International Journal of Control* 39 (1984), 1115–1193.
+[^4]: Y. Liu, B. D. O. Anderson, "Singular perturbation approximation of balanced systems", *International Journal of Control* 50 (1989), 1379–1405.
 
 # 연관 문서
 
