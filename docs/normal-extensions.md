@@ -74,6 +74,7 @@ $$
 
 ## 더 알아보기
 
+- [Galois 이론](galois-theory.md)
 - [Artin 의 고정체 정리](artin-fixed-field-theorem.md)
 
 #field_theory #algebra

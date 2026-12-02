@@ -157,7 +157,8 @@ $\mathbb{Q}$ 의 Galois 확대에서 Galois 군의 부분군이 [소수](primes.
 
 ## 선수지식
 
-- [체의 확대](field-extensions.md)
+- [분리 확대](separable-extensions.md)
+- [정규 확대](normal-extensions.md)
 - [군 작용](group-actions.md)
 
 ## 더 알아보기

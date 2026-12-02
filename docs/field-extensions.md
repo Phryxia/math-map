@@ -144,11 +144,10 @@ $\mathbb{Q}$ 의 유한 확대를 수체(number field)라 하고 정수론의 �
 - [정규 확대](normal-extensions.md)
 - [원시원소 정리](primitive-element-theorem.md)
 
-### 유한체와 Galois 이론
+### 유한체와 대수적 폐포
 
 - [유한체](finite-fields.md)
 - [대수적 폐포](algebraic-closure.md)
-- [Galois 이론](galois-theory.md)
 
 ### 초월 원소
 

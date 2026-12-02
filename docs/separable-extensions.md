@@ -90,5 +90,6 @@ $$
 ## 더 알아보기
 
 - [원시원소 정리](primitive-element-theorem.md)
+- [Galois 이론](galois-theory.md)
 
 #field_theory #algebra
