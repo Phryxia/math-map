@@ -171,6 +171,7 @@ graph TD
     - [근사 계수](approximate-rank.md): 성분마다 정해 둔 오차 안에서 행렬을 맞추는 행렬의 가장 작은 계수, 같음 판정의 단위행렬과 2×2 행렬식 계산, 사적 동전 규약 비용의 하한, 무작위 단위벡터로 얻는 O(log N/ε²) 상한과 Alon 의 하한, 로그 근사 계수 추측의 반례
   - [이마 위의 수 모형](number-on-forehead.md): 각자 자기 입력만 못 보는 세 사람 이상의 통신, 2 비트로 끝나는 세 사람의 동등 판정, 원통 교집합 분할, 일반화 내적의 Ω(n/4ᵏ) 하한, 정확히 N 문제와 모서리 색칠, 상수 깊이 회로 하한
   - [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md): 회로 깊이가 값이 다른 두 입력의 다른 자리를 찾는 대화의 비트 수와 같다는 정리, 공식 크기와 규칙 나무의 잎 수, 단조판과 연결성의 Θ(log² n), 완전 매칭의 Ω(n) 단조 깊이 하한, Karchmer–Raz–Wigderson 추측
+    - [Khrapchenko 하한](khrapchenko-bound.md): 값이 다르고 한 비트만 다른 입력 쌍의 수로 정한 De Morgan 공식 크기 하한, 패리티의 n² 과 그 등호, 측도의 상한 n²
 - [NC 계층](nc-hierarchy.md): 다항 크기 polylog 깊이 균일 회로로 본 병렬 계산, NC¹ ⊆ L ⊆ NL ⊆ AC¹ 의 포함, 회로 값 문제의 P-완전성
   - [Barrington 정리](barrington-theorem.md): NC¹ 이 폭 5 의 다항 길이 분지 프로그램과 같다는 정리, S₅ 의 교환자로 계산하는 논리곱과 가해군의 한계
   - [병렬 접두 합](parallel-prefix-sum.md): 결합적 연산의 누적을 깊이 log n 에 구하는 계산. Hillis–Steele 와 Blelloch 의 두 방법, 일과 깊이, 하한, Brent 정리, 받아올림 미리 계산과 일차 점화식

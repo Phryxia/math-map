@@ -104,7 +104,7 @@ $f$ 의 회로의 입력마다 $g$ 의 회로를 넣으면 $\mathrm{depth}(f\dia
 
 - [NC 계층](nc-hierarchy.md)(Nick's class)의 NC¹. 깊이 $O(\log n)$ 인 회로 족으로 계산되는 함수 족은 KW 관계의 통신 비용이 $O(\log n)$ 인 함수 족과 같다. 그래서 어떤 함수 족이 비균일 NC¹ 밖에 있음을 보이는 일은 KW 관계의 통신 하한 $\omega(\log n)$ 을 보이는 일과 같다.
 - [단조 회로](monotone-circuits.md)의 깊이 하한. 성질 절의 연결성 하한 $\Omega(\log^2 n)$ 과 완전 매칭 하한 $\Omega(n)$ 이 단조 KW 게임의 통신 하한으로 증명되었다.
-- 공식 크기 하한. $n$ 비트 패리티를 계산하는 De Morgan 공식의 잎이 $n^2$ 개 이상이라는 Khrapchenko 하한(Khrapchenko's bound)은 KW 규칙 나무의 잎 수 하한으로 증명된다[^5].
+- 공식 크기 하한. $n$ 비트 패리티를 계산하는 De Morgan 공식의 잎이 $n^2$ 개 이상이라는 [Khrapchenko 하한](khrapchenko-bound.md)은 KW 규칙 나무의 잎 수 하한으로 증명된다[^5].
 
 [^1]: M. Karchmer, A. Wigderson, "Monotone circuits for connectivity require super-logarithmic depth", SIAM Journal on Discrete Mathematics 3 (1990), 255–265.
 [^2]: P. M. Spira, "On time-hardware complexity tradeoffs for Boolean functions", Proceedings of the 4th Hawaii International Symposium on System Sciences (1971), 525–527.
@@ -120,6 +120,6 @@ $f$ 의 회로의 입력마다 $g$ 의 회로를 넣으면 $\mathrm{depth}(f\dia
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Khrapchenko 하한](khrapchenko-bound.md)
 
 #complexity #computation #combinatorics
