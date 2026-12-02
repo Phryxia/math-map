@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-02T08:44:18.440Z",
-  "nextSeq": 3525,
+  "savedAt": "2026-12-02T12:59:00.969Z",
+  "nextSeq": 3534,
   "items": [
     {
       "id": "8c74f894",
@@ -1308,14 +1308,6 @@
       "seq": 2137
     },
     {
-      "id": "249a7d66",
-      "title": "holder-spaces 와 holder-inequality 의 간선 판정",
-      "priority": 20,
-      "note": "54차(2026-10-17)에 holder-inequality(Hölder 부등식)를 새로 쓰면서 부모를 lp-spaces 하나로 두었다. 저장소에 holder-spaces(Hölder 공간, 주 분야 #analysis)가 따로 있는데 두 문서 사이에 간선을 긋지 않았다. Hölder 공간은 Hölder 연속성으로 정의하는 함수공간이고 Hölder 부등식과는 사람 이름만 같지 내용이 다르므로 간선이 없는 것이 맞다고 판단했다. 다만 독자가 제목만 보면 둘을 같은 계열로 읽을 수 있다. 두 문서의 개요 첫 문단에 서로를 구분하는 한 문장이 필요한지 판단할 자리다. convexity 를 holder-inequality 의 부모로 두지 않은 판단도 같이 본다. Young 부등식 증명에 볼록성을 한 번 쓰므로 5절의 '그저 부모를 도구로 한 번 쓰는가' 기준에 따라 본문 링크로만 두었다.",
-      "createdAt": "2026-10-17T00:57:55.542Z",
-      "seq": 2147
-    },
-    {
       "id": "9cc51325",
       "title": "손 검사의 '문서 없는 이름' 후보 가운데 기존 문서가 전담하는 것",
       "priority": 20,
@@ -1364,14 +1356,6 @@
       "seq": 2293
     },
     {
-      "id": "93096150",
-      "title": "poitou-tate 와 local-class-field-theory 의 Tate 국소 쌍대성 중복 판정",
-      "priority": 20,
-      "note": "number_theory. 85차에 galois-cohomology 성질 절에 Tate 국소 쌍대성과 Euler 지표 공식을 넣었다. poitou-tate 도 같은 진술을 쓰는지 보고, 같으면 poitou-tate 쪽을 galois-cohomology 링크로 줄인다.",
-      "createdAt": "2026-10-20T17:00:58.497Z",
-      "seq": 2302
-    },
-    {
       "id": "0c852acf",
       "title": "개요 굵은 정의 중복 검사 (78차 전수: 실제 잔량 0)",
       "priority": 20,
@@ -1402,14 +1386,6 @@
       "note": "peter-weyl 83 줄의 'Plancherel 측도' 는 반단순 Lie 군의 직적분 분해의 측도이고 plancherel-measure 문서는 대칭군의 분할 위 측도다. 2026-11-10 회차에 링크하지 않았다. 같은 이름의 일반 개념(국소콤팩트군의 Plancherel 정리)으로 볼지, 오탐 목록에 넣을지 판정한다.",
       "createdAt": "2026-11-10T05:03:32.930Z",
       "seq": 2772
-    },
-    {
-      "id": "e5316c64",
-      "title": "galois-theory 의 선수지식에 separable-extensions 와 normal-extensions 를 둘지 판정",
-      "priority": 20,
-      "note": "2026-11-11 회차에 galois-theory 정의 절과 성질 절에서 두 문서로 본문 링크만 걸었다. galois-theory 는 분리가능을 자기 정의 절에서 따로 정의하고 정규성은 분해체 조건으로만 쓴다. 두 문서를 부모로 올리면 galois-theory 의 정의 절에서 분리가능 정의를 지울 수 있다. 부모 수(지금 둘)와 개관 갈래 순서(두 문서는 체의 확대 곁가지)를 함께 본다.",
-      "createdAt": "2026-11-11T04:53:50.270Z",
-      "seq": 2811
     },
     {
       "id": "7eb66240",
@@ -2932,14 +2908,6 @@
       "seq": 1580
     },
     {
-      "id": "fe2efac8",
-      "title": "약 * 위상 자체를 별도 문서로 분리할지 판단",
-      "priority": 10,
-      "note": "functional_analysis. 28차에 banach-alaoglu 를 만들면서 약 * 위상의 정의(평가 사상 전부를 연속으로 만드는 가장 거친 위상, 기저 근방, 노름 위상보다 거침)를 그 문서 정의 절에 넣었다(부모 banach-spaces, tychonoff-theorem, 110줄, 커밋 36b583d). 판단할 것은 약한 위상과 약 * 위상을 담는 문서를 따로 둘지다. 지금 약한 위상은 banach-spaces 98줄 한 문단(반사적이면 단위구가 약한 위상에서 콤팩트)과 banach-alaoglu 의 Kakutani 정리 절에만 있다. 8절 기준으로 banach-alaoglu 가 110줄이라 분할 기준에 닿지 않으므로 지금은 합쳐 두는 것이 맞고, 약위상 일반론(국소볼록 위상, 쌍대쌍, Mackey 위상)을 담는 문서가 생길 때 옮긴다. weak-convergence 는 확률론의 측도 약수렴 문서라 다른 주제다.",
-      "createdAt": "2026-10-03T16:55:45.024Z",
-      "seq": 1583
-    },
-    {
       "id": "7e50b816",
       "title": "내점법의 후속 간선",
       "priority": 10,
@@ -3562,14 +3530,6 @@
       "note": "#complexity #combinatorics #algorithms. 리프: traveling-salesman-problem, isolation-lemma, lyndon-words, de-bruijn-sequences, linear-feedback-shift-registers, randomized-complexity-classes, toda-theorem, kasteleyn-theorem, boolean-circuits. 후보: Held-Karp 1-트리 하한과 부분순회 제거 LP(부모 linear-programming, traveling-salesman-problem), 2-opt 와 Lin-Kernighan 국소 탐색; Tutte 행렬과 Pfaffian 을 별도 문서로(부모 matchings, kasteleyn-theorem); 자유 Lie 대수와 Witt 공식(부모 lie-algebras, lyndon-words); #P 와 해의 수 세기 복잡도를 별도 문서로(지금은 permanent 와 toda-theorem 이 정의 절에 적는다, 부모 np-completeness); 이합체 모형(부모 kasteleyn-theorem, ising-model); 중국인 우편배달부 문제(eulerian-circuits 활용 절에 한 항목); 상수 깊이 회로와 Håstad 전환 보조정리(부모 boolean-circuits); 대수적 복잡도 VP 와 VNP(부모 permanent, boolean-circuits).",
       "createdAt": "2026-10-24T17:07:22.513Z",
       "seq": 2448
-    },
-    {
-      "id": "c673bf10",
-      "title": "Karchmer–Wigderson 정리를 별도 문서로 둘지 판정",
-      "priority": 10,
-      "note": "communication-complexity 의 절과 monotone-circuits 의 절이 같은 정리를 다룬다. 연결성의 단조 깊이 하한까지 담으면 별도 문서 후보. 부모 후보 communication-complexity, monotone-circuits.",
-      "createdAt": "2026-10-25T00:57:41.019Z",
-      "seq": 2458
     },
     {
       "id": "8e835f8f",
@@ -4540,28 +4500,12 @@
       "seq": 3463
     },
     {
-      "id": "26a9d9af",
-      "title": "do 계산법과 도구변수의 남은 후속 (2026-11-30 셋째 갱신)",
-      "priority": 10,
-      "note": "#statistics #probability. 옛 394adeca, a83999d5, 2451cebf. 2026-11-30 회차에 transportability, c-components, marginal-treatment-effect 를 썼고, 셋째 회차에 balke-pearl-bounds(부모 manski-bounds, local-average-treatment-effect, linear-programming)를 썼다(리프). 남은 후보: 메타 전이 가능성과 표본 선택 편향 회복을 transportability 에서 뗄지 판정(출처 Bareinboim–Pearl AISTATS 2013, Bareinboim–Tian–Pearl AAAI 2014), 정책 관련 처리 효과를 marginal-treatment-effect 에서 뗄지 판정, 이진이 아닌 변수의 반응 유형 선형계획과 기호 경계 도출(Sachs 등)을 balke-pearl-bounds 의 후속으로 둘지 판정. 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
-      "createdAt": "2026-11-30T16:41:42.724Z",
-      "seq": 3473
-    },
-    {
       "id": "594df247",
       "title": "Hilbert 함수·syzygy·정칙성의 남은 후속 (2026-11-30 갱신)",
       "priority": 10,
       "note": "#ring_theory #algebra #combinatorics. 옛 47f72787. 2026-11-30 확인: Cayley–Bacharach 정리는 cayley-bacharach-theorem 으로 있고, Auslander–Buchsbaum 공식은 hilbert-syzygy-theorem 과 cohen-macaulay-rings 의 절, Gotzmann 지속 정리는 macaulay-theorem 의 절, Schreyer 알고리즘은 hilbert-syzygy-theorem 활용 절의 한 줄이다. Hilbert–Samuel 중복도는 hilbert-samuel-multiplicity 로 있다. 남은 후보: Green 의 N_p 조건과 Koszul 코호몰로지(부모 castelnuovo-mumford-regularity, koszul-complex), ehrhart-polynomial 과 hilbert-scheme 의 부모로 hilbert-functions 를 둘지 판정.",
       "createdAt": "2026-11-30T16:45:38.724Z",
       "seq": 3474
-    },
-    {
-      "id": "824bd176",
-      "title": "정칙·이진·삼진 matroid 의 남은 후속",
-      "priority": 10,
-      "note": "#combinatorics #linear_algebra. 옛 b141b77d. 2026-11-30 회차에 binary-matroids 와 ternary-matroids(둘 다 부모 matroids, finite-fields)를 썼고 totally-unimodular-matrices 의 Seymour 분해 문장에서 regular-matroids 로 링크했다. 남은 후보: Seymour 의 matroid 흐름과 정칙 matroid 의 nowhere-zero 흐름(seymour-6-flow-theorem 과의 관계), ternary-matroids 를 regular-matroids 의 부모로 둘지(그러면 부모가 넷이 되어 matroids 를 빼야 한다). 넣기 전에 titles.tsv 와 원어로 다시 확인한다.",
-      "createdAt": "2026-11-30T20:44:09.661Z",
-      "seq": 3479
     },
     {
       "id": "e814d1e6",
@@ -4604,28 +4548,44 @@
       "seq": 3521
     },
     {
-      "id": "166ec6a9",
-      "title": "선형계 이론 축의 후속 (2026-12-02 셋째)",
-      "priority": 10,
-      "note": "#linear_algebra #optimization #signal_processing. 옛 f8f821ff. 2026-12-02 셋째 회차에 transfer-functions(부모 laplace-transform, 자식 nyquist-criterion)를 쓰고 feedback-linearization 에 다입력 절을 더했다. 남은 후보: 부분공간 식별(N4SID, Van Overschee–De Moor 1994; 출처 확인 먼저, 부모 eigensystem-realization-algorithm). transfer-functions 를 bode-plot, pid-control 의 선수지식으로 올릴지 판정(지금은 nyquist-criterion 을 거쳐 조상이다). transfer-functions 보강 거리: 계단 응답과 임펄스 응답 SVG 그림. loop-transfer-recovery 보강 거리: L_q/q 의 극한(Kwakernaak–Sivan; 출처 확인 먼저).",
-      "createdAt": "2026-12-02T08:44:10.311Z",
-      "seq": 3522
-    },
-    {
-      "id": "e4b4154f",
-      "title": "communication-complexity 의 남은 후속 (2026-12-02 셋째)",
-      "priority": 10,
-      "note": "#complexity #computation #combinatorics. 옛 2ac6f6a9. 2026-12-02 셋째 회차에 extension-complexity 의 작은 확장 절에 정다각형의 O(log n) 확장과 면 수 하한을 더했다. 남은 후보: Karchmer–Wigderson 정리 분리 판정(c673bf10), XOR 함수의 로그 계수 추측(Tsang–Wong–Xie–Zhang). approximate-rank 보강 거리: 근사 감마 2 노름(Lee–Shraibman; 출처 확인 먼저). corners-theorem 보강 거리: 최근의 준다항 상한, 다차원 Szemerédi 정리(Furstenberg–Katznelson) 문서 여부 판정.",
-      "createdAt": "2026-12-02T08:44:10.393Z",
-      "seq": 3523
-    },
-    {
       "id": "bb99716f",
       "title": "모형 예측 제어의 남은 후속 (2026-12-02 셋째)",
       "priority": 10,
       "note": "#optimization #analysis #probability. 옛 2b4db938. 2026-12-02 셋째 회차 확인: stochastic-mpc 는 chance-constrained-programming 을 선수지식으로 두고 정의 절에서 링크하며, scenario-approach 도 정의 절에서 본문 링크한다. 판정 끝. economic-mpc 보강 거리: 최적 주기 운전과 주기 종단 조건, 종단 조건 없는 경우의 turnpike 성질(Grüne 2013). stochastic-mpc 보강 거리: 외란 되먹임 매개화로 K 도 최적화하는 방식. moving-horizon-estimation 보강 거리: 도착 비용을 Kalman 공분산으로 갱신하는 방식과 평활 갱신의 차이.",
       "createdAt": "2026-12-02T08:44:17.955Z",
       "seq": 3524
+    },
+    {
+      "id": "46e5497b",
+      "title": "선형계 이론 축의 후속 (2026-12-02 넷째 갱신)",
+      "priority": 10,
+      "note": "#linear_algebra #optimization #signal_processing. 옛 166ec6a9. 2026-12-02 넷째 회차에 transfer-functions 에 계단 응답과 임펄스 응답 SVG 그림을 더했고, transfer-functions 를 bode-plot 의 직접 부모로 올렸다. pid-control 에는 올리지 않았다: 전달 함수를 제어기 식 한 줄에서 도구로 쓸 뿐이라 본문 링크로 둔다. 남은 후보: 부분공간 식별(N4SID, Van Overschee–De Moor 1994; 출처 확인 먼저, 부모 eigensystem-realization-algorithm). loop-transfer-recovery 보강 거리: L_q/q 의 극한(Kwakernaak–Sivan; 출처 확인 먼저).",
+      "createdAt": "2026-12-02T12:49:38.143Z",
+      "seq": 3530
+    },
+    {
+      "id": "e1147ace",
+      "title": "communication-complexity 의 남은 후속 (2026-12-02 넷째)",
+      "priority": 10,
+      "note": "#complexity #computation #combinatorics. 옛 e4b4154f(id 가 multidimensional-szemeredi-theorem 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-02 넷째 회차에 karchmer-wigderson-theorem, khrapchenko-bound, formula-shrinkage, query-to-communication-lifting(부모 communication-complexity), multidimensional-szemeredi-theorem(부모 corners-theorem, furstenberg-multiple-recurrence)을 썼다. 남은 후보: XOR 함수의 로그 계수 추측(Tsang–Wong–Xie–Zhang). approximate-rank 보강 거리: 근사 감마 2 노름(Lee–Shraibman; 출처 확인 먼저). corners-theorem 보강 거리: 최근의 준다항 상한(출처 확인 먼저). karchmer-wigderson-theorem 보강 거리: 연결성 Ω(log² n) 하한의 증명 요지(출처 확인 먼저).",
+      "createdAt": "2026-12-02T12:55:34.691Z",
+      "seq": 3531
+    },
+    {
+      "id": "f1a0c752",
+      "title": "do 계산법과 도구변수의 남은 후속 (2026-12-02 넷째 판정)",
+      "priority": 10,
+      "note": "#statistics #probability. 옛 26a9d9af. 2026-12-02 넷째 회차 판정: 메타 전이 가능성과 표본 선택 편향 회복은 transportability(96줄) 활용 절의 두 항목으로, 정책 관련 처리 효과는 marginal-treatment-effect(100줄) 활용 절의 한 항목으로 두고 떼지 않는다. 두 문서가 300줄을 넘거나 그 항목을 쓰는 다른 문서가 생기면 다시 판정한다. 남은 후보: 이진이 아닌 변수의 반응 유형 선형계획과 기호 경계 도출(Sachs 등; 출처 확인 먼저, 부모 balke-pearl-bounds).",
+      "createdAt": "2026-12-02T12:57:49.206Z",
+      "seq": 3532
+    },
+    {
+      "id": "9beae3f3",
+      "title": "정칙·이진·삼진 matroid 의 남은 후속 (2026-12-02 넷째)",
+      "priority": 10,
+      "note": "#combinatorics #linear_algebra. 옛 824bd176(id 가 regular-matroids 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-02 넷째 회차 판정: ternary-matroids 는 regular-matroids 의 부모로 두지 않는다. 정칙의 정의가 삼진을 쓰지 않으므로 Tutte 정리 절의 본문 링크로 두었다. 남은 후보: Seymour 의 matroid 흐름과 정칙 matroid 의 nowhere-zero 흐름(seymour-6-flow-theorem 과의 관계; 출처 확인 먼저).",
+      "createdAt": "2026-12-02T12:58:19.084Z",
+      "seq": 3533
     },
     {
       "id": "dfb3e493",
