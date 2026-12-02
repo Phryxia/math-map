@@ -91,6 +91,6 @@ $\dot x=Ax+Bu$, $y=Cx$ 에서는 관측기가 $\dot{\hat x}=A\hat x+Bu+L(y-C\hat
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [미끄럼 모드 관측기](sliding-mode-observer.md)
 
 #linear_algebra #optimization #signal_processing
