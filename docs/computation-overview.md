@@ -173,6 +173,7 @@ graph TD
   - [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md): 회로 깊이가 값이 다른 두 입력의 다른 자리를 찾는 대화의 비트 수와 같다는 정리, 공식 크기와 규칙 나무의 잎 수, 단조판과 연결성의 Θ(log² n), 완전 매칭의 Ω(n) 단조 깊이 하한, Karchmer–Raz–Wigderson 추측
     - [Khrapchenko 하한](khrapchenko-bound.md): 값이 다르고 한 비트만 다른 입력 쌍의 수로 정한 De Morgan 공식 크기 하한, 패리티의 n² 과 그 등호, 측도의 상한 n²
       - [공식의 수축 지수](formula-shrinkage.md): 무작위 제한 뒤 공식의 잎 수가 p^Γ 배로 주는 지수, Subbotovskaya 의 3/2 와 Håstad 의 2, 패리티와 Andreev 함수의 공식 크기 하한
+  - [질의–통신 들어올림 정리](query-to-communication-lifting.md): 색인 장치로 숨긴 입력의 통신 비용이 결정 나무 깊이에 log m 을 곱한 것과 같다는 정리, Raz–McKenzie 의 탐색 문제 판본과 단조 깊이 계층
 - [NC 계층](nc-hierarchy.md): 다항 크기 polylog 깊이 균일 회로로 본 병렬 계산, NC¹ ⊆ L ⊆ NL ⊆ AC¹ 의 포함, 회로 값 문제의 P-완전성
   - [Barrington 정리](barrington-theorem.md): NC¹ 이 폭 5 의 다항 길이 분지 프로그램과 같다는 정리, S₅ 의 교환자로 계산하는 논리곱과 가해군의 한계
   - [병렬 접두 합](parallel-prefix-sum.md): 결합적 연산의 누적을 깊이 log n 에 구하는 계산. Hillis–Steele 와 Blelloch 의 두 방법, 일과 깊이, 하한, Brent 정리, 받아올림 미리 계산과 일차 점화식

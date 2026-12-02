@@ -98,5 +98,6 @@ $1$ 의 값을 갖는 단색 직사각형은 계수가 $1$ 인 행렬이고, $M_
 - [확장 복잡도](extension-complexity.md)
 - [이마 위의 수 모형](number-on-forehead.md)
 - [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)
+- [질의–통신 들어올림 정리](query-to-communication-lifting.md)
 
 #complexity #computation #combinatorics
