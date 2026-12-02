@@ -54,7 +54,8 @@ $v$ 를 칸 $I_j$ 에서 $1$, 다른 칸에서 $0$ 으로 두면 다음이 나�
 $$
 \frac{d}{dt}\int_{I_j}u_h\thinspace dx=-\left(\hat f_{j+1/2}-\hat f_{j-1/2}\right)
 $$
- 칸 평균이 경계 플럭스로만 바뀌므로 모든 칸을 더하면 $\int u_h\thinspace dx$ 가 보존된다.
+
+칸 평균이 경계 플럭스로만 바뀌므로 모든 칸을 더하면 $\int u_h\thinspace dx$ 가 보존된다.
 
 ## 에너지 안정성
 
