@@ -148,6 +148,7 @@ $$
 ## 더 알아보기
 
 - [Lie 미분](lie-derivative.md)
+- [Frobenius 적분가능성 정리](frobenius-integrability-theorem.md)
 - [Poincaré 보조정리](poincare-lemma.md)
 - [de Rham 코호몰로지](de-rham-cohomology.md)
 - [심플렉틱 다양체](symplectic-manifolds.md)

@@ -89,7 +89,7 @@ $$
 상대 차수가 $n$ 인 출력을 고를 수 있으면 영 동역학이 없고 상태 전체가 선형계로 바뀐다. 입력이 하나일 때 그런 출력이 존재하는 것은 다음 두 조건과 동치다[^1].
 
 - 벡터장 $g,\thinspace\mathrm{ad}\_fg,\dots,\mathrm{ad}\_f^{n-1}g$ 가 $x_0$ 에서 일차독립이다. 여기서 $\mathrm{ad}\_fg=\lbrack f,g\rbrack$ 는 Lie 괄호다.
-- 분포 $\mathrm{span}\lbrace g,\dots,\mathrm{ad}\_f^{n-2}g\rbrace$ 가 대합적(involutive)이다. 곧 그 안의 두 벡터장의 Lie 괄호가 다시 그 안에 든다.
+- 분포 $\mathrm{span}\lbrace g,\dots,\mathrm{ad}\_f^{n-2}g\rbrace$ 가 대합적(involutive)이다. 곧 그 안의 두 벡터장의 Lie 괄호가 다시 그 안에 든다. 이 조건에서 [Frobenius 적분가능성 정리](frobenius-integrability-theorem.md)로 분포의 적분다양체가 존재하고, 그것을 등위집합으로 갖는 함수가 출력이 된다.
 
 선형계 $f=Ax$, $g=b$ 에서는 $\mathrm{ad}\_f^kg=(-1)^kA^kb$ 이므로 첫 조건이 가제어성의 Kalman 계수 조건이 되고, 둘째 조건은 상수 벡터장이라 자동으로 성립한다. 직관 절의 진자는 $g=(0,1)$, $\mathrm{ad}\_fg=(-1,0)$ 이 일차독립이므로 상태 선형화가 된다.
 
