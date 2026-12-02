@@ -166,9 +166,15 @@ Dini 정리(Dini's theorem)는 다음이다. $K$ 가 콤팩트, $f_n$ 과 $f$ �
 
 ## 더 알아보기
 
+### 실함수와 근사
+
 - [멱급수](power-series.md)
 - [Stone–Weierstrass 정리](stone-weierstrass.md)
 - [Egorov 정리](egorov-theorem.md)
+- [공간 채움 곡선](space-filling-curves.md)
+
+### 복소해석
+
 - [Morera 정리](morera-theorem.md)
 - [Runge 정리](runge-theorem.md)
 

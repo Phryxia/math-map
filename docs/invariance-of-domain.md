@@ -44,7 +44,7 @@ $\mathbb R^m$ 과 $\mathbb R^n$ 이 위상동형이면 $m=n$ 이다. 이것을 *
 
 증명의 요지. $m\lt n$ 이고 $h:\mathbb R^n\to\mathbb R^m$ 이 위상동형사상이라 하자. $\mathbb R^m$ 을 $\mathbb R^n$ 의 처음 $m$ 개 좌표로 넣는 포함사상 $\iota$ 와 합성한 $\iota\circ h$ 는 $\mathbb R^n$ 에서 $\mathbb R^n$ 으로 가는 단사 연속사상이다. 영역 불변성으로 상 $\iota(\mathbb R^m)$ 은 $\mathbb R^n$ 에서 열려 있어야 하지만, 마지막 좌표가 $0$ 인 점들의 집합은 열린 집합이 아니다.
 
-Cantor 는 $\mathbb R$ 에서 $\mathbb R^2$ 로 가는 전단사를 만들었고, Peano 곡선은 구간에서 정사각형으로 가는 연속 전사다. 두 사상 가운데 어느 것도 위상동형사상이 아니므로 차원 불변성과 모순되지 않는다.
+Cantor 는 $\mathbb R$ 에서 $\mathbb R^2$ 로 가는 전단사를 만들었고, [공간 채움 곡선](space-filling-curves.md)인 Peano 곡선은 구간에서 정사각형으로 가는 연속 전사다. 두 사상 가운데 어느 것도 위상동형사상이 아니므로 차원 불변성과 모순되지 않는다.
 
 ## 구면의 단사 연속사상
 

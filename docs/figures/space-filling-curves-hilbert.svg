@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 250" width="470" height="250">
+  <rect x="0" y="0" width="470" height="250" fill="#ffffff"/>
+  <g transform="translate(10,10)">
+    <g stroke="#bbbbbb" stroke-width="1" fill="none">
+      <rect x="0" y="0" width="200" height="200"/>
+      <line x1="100" y1="0" x2="100" y2="200"/>
+      <line x1="0" y1="100" x2="200" y2="100"/>
+    </g>
+    <polyline points="50,150 50,50 150,50 150,150" fill="none" stroke="#1f5fbf" stroke-width="3"/>
+    <circle cx="50" cy="150" r="4" fill="#1f5fbf"/>
+    <text x="100" y="225" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#222222">H₁</text>
+  </g>
+  <g transform="translate(260,10)">
+    <g stroke="#bbbbbb" stroke-width="1" fill="none">
+      <rect x="0" y="0" width="200" height="200"/>
+      <line x1="50" y1="0" x2="50" y2="200"/>
+      <line x1="100" y1="0" x2="100" y2="200"/>
+      <line x1="150" y1="0" x2="150" y2="200"/>
+      <line x1="0" y1="50" x2="200" y2="50"/>
+      <line x1="0" y1="100" x2="200" y2="100"/>
+      <line x1="0" y1="150" x2="200" y2="150"/>
+    </g>
+    <polyline points="25,175 75,175 75,125 25,125 25,75 25,25 75,25 75,75 125,75 125,25 175,25 175,75 175,125 125,125 125,175 175,175" fill="none" stroke="#1f5fbf" stroke-width="3"/>
+    <circle cx="25" cy="175" r="4" fill="#1f5fbf"/>
+    <text x="100" y="225" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#222222">H₂</text>
+  </g>
+</svg>

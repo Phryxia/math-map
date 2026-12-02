@@ -43,6 +43,7 @@ graph TD
 - [콤팩트성](compactness.md): 모든 열린 덮개에서 유한 부분덮개를 뽑을 수 있다는 성질
   - [Heine–Borel 정리](heine-borel.md): 유클리드 공간에서 콤팩트성이 닫힘과 유계로 판정된다는 정리
   - [연결성](connectedness.md): 겹치지 않는 두 열린집합으로 나눌 수 없다는 성질
+  - [공간 채움 곡선](space-filling-curves.md): 구간에서 정사각형 위로 가는 연속 전사, 칸을 네 개씩 나눠 그린 꺾은선의 균등 극한과 단사가 될 수 없는 이유
   - [필터와 그물](filters-and-nets.md): 수열이 모자라는 공간에서 수렴을 적는 두 언어와 그 번역
 - [Tychonoff 정리](tychonoff-theorem.md): 콤팩트 공간의 임의 곱이 콤팩트하다는 정리, 선택공리와 동치
 - [분리공리](separation-axioms.md): 점과 닫힌집합을 열린집합으로 갈라 놓을 수 있는 정도를 재는 조건들
