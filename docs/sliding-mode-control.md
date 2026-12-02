@@ -82,7 +82,7 @@ $$
 u=-\lambda\lvert s\rvert^{1/2}\mathrm{sign}(s)+v,\qquad v'=-\alpha\thinspace\mathrm{sign}(s)
 $$
 
-불연속인 $\mathrm{sign}(s)$ 는 적분을 거쳐서만 입력에 들어가므로 입력 자체는 연속이다. 외란의 도함수에 상한이 있으면 $\lambda$, $\alpha$ 를 충분히 크게 잡아 수렴시킨다.
+불연속인 $\mathrm{sign}(s)$ 는 적분을 거쳐서만 입력에 들어가므로 입력 자체는 연속이다. 외란의 도함수에 상한이 있으면 $\lambda$, $\alpha$ 를 충분히 크게 잡아 수렴시킨다. $s$ 와 그 도함수 여럿을 함께 $0$ 으로 만드는 이런 제어를 [고차 미끄럼 모드 제어](higher-order-sliding-mode-control.md)라 한다.
 
 # 활용
 
@@ -105,5 +105,6 @@ $$
 ## 더 알아보기
 
 - [미끄럼 모드 관측기](sliding-mode-observer.md)
+- [고차 미끄럼 모드 제어](higher-order-sliding-mode-control.md)
 
 #optimization #analysis
