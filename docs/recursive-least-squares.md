@@ -81,7 +81,7 @@ $\lambda\lt 1$ 이고 $\varphi_k=0$ 인 구간이 이어지면 갱신식은 $P_k
 # 활용
 
 - 적응 필터. 반향 제거와 채널 등화에서 필터 계수를 표본마다 고친다. [LMS 알고리즘](lms-algorithm.md)(least mean squares)보다 표본당 계산이 $p$ 배 많지만, 입력의 상관행렬 고윳값이 크게 벌어져 있어도 수렴 속도가 거의 그대로다[^1].
-- 계통 식별. 과거 입력과 출력을 회귀 벡터로 쓰는 차분방정식의 계수를 운전 중에 추정한다. 추정한 계수로 되먹임 이득을 다시 정하는 자기 동조 조절기(self-tuning regulator)가 이 추정기를 쓴다[^2].
+- 계통 식별. 과거 입력과 출력을 회귀 벡터로 쓰는 차분방정식의 계수를 운전 중에 추정한다. 추정한 계수로 되먹임 이득을 다시 정하는 [자기 동조 조절기](self-tuning-regulator.md)가 이 추정기를 쓴다[^2].
 - 바뀌는 계수의 추정. 계수가 무작위로 걷는다고 보고 상태 잡음을 더하면 Kalman 필터의 갱신식이 되고, 망각 인자 대신 그 잡음의 공분산으로 추적 속도를 정한다.
 
 [^1]: S. Haykin, *Adaptive Filter Theory*, 4th ed., Prentice Hall, 2002.
@@ -96,6 +96,6 @@ $\lambda\lt 1$ 이고 $\varphi_k=0$ 인 구간이 이어지면 갱신식은 $P_k
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [자기 동조 조절기](self-tuning-regulator.md)
 
 #statistics #linear_algebra #signal_processing

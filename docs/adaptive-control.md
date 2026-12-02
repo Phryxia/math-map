@@ -109,5 +109,6 @@ Rohrs 등은 모형화하지 않은 빠른 동역학과 작은 외란이 함께 
 ## 더 알아보기
 
 - [모형 기준 적응 제어](model-reference-adaptive-control.md)
+- [자기 동조 조절기](self-tuning-regulator.md)
 
 #optimization #analysis
