@@ -26,7 +26,7 @@ $$c_1'(t)=\frac1t\Bigl(-\sqrt3\thinspace c_0(t)-2\thinspace c_1(t)+\sqrt3\thinsp
 
 ## 투영
 
-시각 $t$ 에서 구간 $\lbrack 0,t\rbrack$ 위의 확률측도 $dx/t$ 에 대한 내적을 쓴다. 이 내적에 대해 정규직교인 다항식은 Legendre 다항식 $P_n$ 을 옮긴 다음 함수다.
+시각 $t$ 에서 구간 $\lbrack 0,t\rbrack$ 위의 확률측도 $dx/t$ 에 대한 내적을 쓴다. 이 내적에 대해 정규직교인 다항식은 [Legendre 다항식](legendre-polynomials.md) $P_n$ 을 옮긴 다음 함수다.
 
 $$g_n^{(t)}(x)=\sqrt{2n+1}\thinspace P_n\Bigl(\frac{2x}{t}-1\Bigr),\qquad n=0,1,\dots,N-1$$
 

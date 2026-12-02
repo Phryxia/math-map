@@ -40,7 +40,7 @@ $1,x,x^2,\dots$ 를 Gram–Schmidt 직교화하면 열이 존재하고, 선행�
 
 ## 고전 직교다항식
 
-다음 다섯 가중함수의 직교다항식 열을 **고전 직교다항식(classical orthogonal polynomials)** 이라 한다. 위의 $1$, $x$, $x^2-\tfrac13$, $x^3-\tfrac35x$ 는 모닉 Legendre 다항식이다.
+다음 다섯 가중함수의 직교다항식 열을 **고전 직교다항식(classical orthogonal polynomials)** 이라 한다. 위의 $1$, $x$, $x^2-\tfrac13$, $x^3-\tfrac35x$ 는 모닉 [Legendre 다항식](legendre-polynomials.md)이다.
 
 | 이름 | 구간 | 가중함수 |
 | --- | --- | --- |
@@ -99,6 +99,7 @@ $n$ 개의 노드와 $n$ 개의 가중치로 $2n$ 개의 자유도가 있고 차
 ### 고전 다항식과 구적
 
 - [Chebyshev 다항식](chebyshev-polynomials.md)
+- [Legendre 다항식](legendre-polynomials.md)
 - [Gauss 구적](gaussian-quadrature.md)
 - [Krawtchouk 다항식](krawtchouk-polynomials.md)
 - [Hahn 다항식](hahn-polynomials.md)

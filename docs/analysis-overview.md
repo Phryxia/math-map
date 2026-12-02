@@ -91,6 +91,7 @@ graph TD
 - [Korovkin 정리](korovkin-theorem.md): 양작용소 열의 균등수렴을 세 검정함수에서 판정, Bernstein 다항식의 수렴
 - [직교다항식](orthogonal-polynomials.md): 가중 내적의 직교 기저, 삼항 점화식과 영점의 실근 분리, 영점을 절점으로 쓰면 차수 $2n-1$ 까지 정확한 구적 공식
   - [Hahn 다항식](hahn-polynomials.md): 정수 0, …, N 위의 가중 내적에 대한 직교다항식, 무게가 베타이항분포에 비례하고 Jacobi 와 Krawtchouk 다항식이 극한으로 나온다
+  - [Legendre 다항식](legendre-polynomials.md): 구간 [−1, 1] 에서 가중치 없이 직교하고 1 에서 값이 1 인 다항식, x³ 의 최량 일차 근사 3x/5 와 오차 8/175, Rodrigues 공식, 노름 2/(2n+1) 과 근사 계수, Bonnet 점화식, 생성함수, Legendre 방정식, 크기와 영점
 - [Chebyshev 다항식](chebyshev-polynomials.md): 구간에서 균등노름이 가장 작은 최고차 계수 $1$ 의 다항식, 등진동과 절점 보간
   - [최량 균등 근사](best-uniform-approximation.md): 차이의 최댓값이 가장 작은 다항식, n + 2 개 교대점으로 하는 Chebyshev 교대 정리와 유일성, de la Vallée Poussin 하한과 Remez 알고리즘
     - [Jackson 근사 정리](jackson-approximation-theorem.md): 차수 n 의 최량 오차가 연속률 ω(f, 1/n) 의 상수배 이하라는 정리, Jackson 핵의 합성곱, Bernstein 역정리와 |x| 의 Bernstein 상수

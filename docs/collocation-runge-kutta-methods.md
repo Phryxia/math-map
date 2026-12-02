@@ -59,7 +59,7 @@ $$
 
 ## Gauss, Radau IIA, Lobatto IIIA 방법
 
-배치점이 구간 $\lbrack 0,1\rbrack$ 로 옮긴 Legendre 다항식 $P_s(2\tau-1)$ 의 근이면 **$s$ 단 Gauss 방법(Gauss method)** 이다. 이 점들은 $s$ 점 Gauss 구적의 마디다. $s=1$ 이면 $c=(\tfrac12)$ 라 음함수 중점 방법이고, $s=2$ 이면 $c=(\tfrac12-\tfrac{\sqrt3}{6},\thinspace\tfrac12+\tfrac{\sqrt3}{6})$ 이다.
+배치점이 구간 $\lbrack 0,1\rbrack$ 로 옮긴 [Legendre 다항식](legendre-polynomials.md) $P_s(2\tau-1)$ 의 근이면 **$s$ 단 Gauss 방법(Gauss method)** 이다. 이 점들은 $s$ 점 Gauss 구적의 마디다. $s=1$ 이면 $c=(\tfrac12)$ 라 음함수 중점 방법이고, $s=2$ 이면 $c=(\tfrac12-\tfrac{\sqrt3}{6},\thinspace\tfrac12+\tfrac{\sqrt3}{6})$ 이다.
 
 배치점이 $P_s(2\tau-1)-P\_{s-1}(2\tau-1)$ 의 근이면 **$s$ 단 Radau IIA 방법(Radau IIA method)** 이다. 이 점들은 오른쪽 끝점 $1$ 을 마디로 포함하는 Radau 구적의 마디이고, $c_s=1$ 이다. $s=1$ 이면 음함수 Euler 방법이고, $s=2$ 이면 $c=(\tfrac13,1)$ 이라 직관 절과 위 Butcher 표의 방법이다.
 

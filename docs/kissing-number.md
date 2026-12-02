@@ -24,7 +24,7 @@ $\mathbb R^n$ 에서 단위 공 하나에 겹치지 않게 동시에 닿는 단�
 
 ## Gegenbauer 다항식
 
-$S^{n-1}$ 위에서 차수 $k$ 인 구면조화함수의 정규직교기저 $Y\_1,\dots,Y\_m$ 에 대해 $\sum\_lY\_l(x)Y\_l(y)$ 는 $\langle x,y\rangle$ 에만 의존한다. 이 함수를 $t=\langle x,y\rangle$ 의 함수로 보고 $G\_k(1)=1$ 이 되게 나눈 다항식 $G\_k^{(n)}(t)$ 를 **Gegenbauer 다항식(Gegenbauer polynomial)** 이라 한다. $n=3$ 이면 구면조화함수의 덧셈정리에 나오는 Legendre 다항식 $P\_k$ 이고, $G\_1(t)=t$, $G\_2(t)=\tfrac12(3t^2-1)$ 이다.
+$S^{n-1}$ 위에서 차수 $k$ 인 구면조화함수의 정규직교기저 $Y\_1,\dots,Y\_m$ 에 대해 $\sum\_lY\_l(x)Y\_l(y)$ 는 $\langle x,y\rangle$ 에만 의존한다. 이 함수를 $t=\langle x,y\rangle$ 의 함수로 보고 $G\_k(1)=1$ 이 되게 나눈 다항식 $G\_k^{(n)}(t)$ 를 **Gegenbauer 다항식(Gegenbauer polynomial)** 이라 한다. $n=3$ 이면 구면조화함수의 덧셈정리에 나오는 [Legendre 다항식](legendre-polynomials.md) $P\_k$ 이고, $G\_1(t)=t$, $G\_2(t)=\tfrac12(3t^2-1)$ 이다.
 
 # 성질
 

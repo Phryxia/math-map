@@ -61,7 +61,7 @@ $$
 \sum_{m=-\ell}^\ell Y_{\ell m}(\hat x)\overline{Y_{\ell m}(\hat y)}=\frac{2\ell+1}{4\pi}P_\ell(\hat x\cdot\hat y)
 $$
 
-좌변은 $\mathcal H_\ell$ 로의 사영을 주는 핵이고 우변은 두 방향의 내적에만 의존한다. 사영이 회전불변 작용소이므로 그 핵은 불변량 $\hat x\cdot\hat y$ 의 함수이고, 그 함수가 $\ell$ 번째 Legendre 다항식이다.
+좌변은 $\mathcal H_\ell$ 로의 사영을 주는 핵이고 우변은 두 방향의 내적에만 의존한다. 사영이 회전불변 작용소이므로 그 핵은 불변량 $\hat x\cdot\hat y$ 의 함수이고, 그 함수가 $\ell$ 번째 [Legendre 다항식](legendre-polynomials.md)이다.
 
 ## 기약성
 
