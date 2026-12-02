@@ -126,6 +126,7 @@ $j$ 번째 걸음은 행렬-벡터 곱 한 번과 내적 $j+1$ 번이 들고, $m
 - [MINRES](minres.md)
 - [쌍공액기울기법](biconjugate-gradient.md)
 - [유연 GMRES](flexible-gmres.md)
+- [혼합 GMRES 방법](hybrid-gmres.md)
 - [Newton–Krylov 방법](newton-krylov-methods.md)
 
 #linear_algebra #algorithms #computation
