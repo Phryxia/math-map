@@ -37,7 +37,7 @@ Nachtigal, Reichel, Trefethen 의 혼합 GMRES 방법은 다음 두 단계로 �
 1. GMRES 를 $k$ 걸음 돌려 $x_k$ 와 $p_k$ 의 근 $\rho_1,\dots,\rho_k$ 를 얻는다.
 2. 근을 정해진 순서로 돌며 $x\leftarrow x+r/\rho_i$, $r\leftarrow r-A r/\rho_i$ 를 되풀이한다. $k$ 걸음을 한 주기라 하면, 주기마다 잔차에 $p_k(A)$ 가 곱해진다.
 
-둘째 단계는 고정된 걸음 크기 $1/\rho_i$ 를 차례로 쓰는 Richardson 반복(Richardson iteration)이다. 근이 복소수이면 켤레 근의 쌍을 실수 계수 이차식 한 번으로 처리해 실수 산술로 계산한다.
+둘째 단계는 [정지 반복법](stationary-iterative-methods.md)의 Richardson 반복(Richardson iteration)에서 걸음 크기를 $1/\rho_i$ 로 차례로 바꾸어 쓴 것이다. 근이 복소수이면 켤레 근의 쌍을 실수 계수 이차식 한 번으로 처리해 실수 산술로 계산한다.
 
 # 성질
 

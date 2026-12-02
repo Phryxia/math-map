@@ -53,7 +53,7 @@ $$
 # 활용
 
 - 차수를 올려 가는 보간과 구적. 오차가 목표보다 작아질 때까지 Leja 점을 하나씩 더하며 Newton 꼴 보간 다항식과 그 적분을 갱신한다. 앞서 계산한 함숫값은 버리지 않고 그대로 쓴다.
-- [혼합 GMRES 방법](hybrid-gmres.md)과 Richardson 반복. 잔차 다항식의 근을 Leja 순서로 늘어놓아 근 하나씩 곱하는 중간 단계의 다항식이 고윳값 영역에서 너무 커지지 않게 한다.
+- [혼합 GMRES 방법](hybrid-gmres.md)과 Richardson 반복([정지 반복법](stationary-iterative-methods.md)). 잔차 다항식의 근을 Leja 순서로 늘어놓아 근 하나씩 곱하는 중간 단계의 다항식이 고윳값 영역에서 너무 커지지 않게 한다.
 - 고차원 희소 격자. 한 변수의 Leja 점은 차수를 하나 올릴 때 점이 하나만 늘어나므로, 이것을 변수마다 쓴 희소 격자는 수준을 올릴 때 새로 계산할 점이 적다.
 
 [^1]: F. Leja, "Sur certaines suites liées aux ensembles plans et leur application à la représentation conforme", *Annales Polonici Mathematici* 4 (1957), 8–13.

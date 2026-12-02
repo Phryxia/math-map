@@ -46,7 +46,7 @@ $\sigma=0$ 이고 $V$ 가 Krylov 부분공간 $\mathcal K_m(A,r_0)$ 의 기저�
 
 - 내부 고윳값. [Jacobi–Davidson 방법](jacobi-davidson.md)으로 스펙트럼 가운데의 고윳값을 찾을 때, 탐색 공간에서 다음 근사를 Ritz 쌍 대신 목표값에 가장 가까운 조화 Ritz 쌍으로 고른다[^1].
 - 축소 재시작 GMRES. 재시작할 때 원점에 가까운 조화 Ritz 벡터 몇 개를 남기면 작은 고윳값이 만드는 정체가 줄고, 이 방법을 GMRES-DR(GMRES with deflated restarting)이라 한다[^3].
-- [혼합 GMRES 방법](hybrid-gmres.md). GMRES 몇 걸음으로 얻은 조화 Ritz 값을 걸음 크기의 역수로 써서 Richardson 반복을 내적 없이 되풀이한다.
+- [혼합 GMRES 방법](hybrid-gmres.md). GMRES 몇 걸음으로 얻은 조화 Ritz 값을 걸음 크기의 역수로 써서 [정지 반복법](stationary-iterative-methods.md)의 Richardson 반복을 내적 없이 되풀이한다.
 - 고윳값 구간의 판정. 대칭행렬에서 조화 Ritz 값과 잔차 상한으로 목표값 근처의 구간에 고윳값이 있는지 반복 중에 판정한다.
 
 [^1]: R. B. Morgan, "Computing interior eigenvalues of large matrices", *Linear Algebra and its Applications* 154–156 (1991), 289–309.

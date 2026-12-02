@@ -50,6 +50,16 @@ $$
 
 SOR 은 Gauss–Seidel 의 새 값과 이전 값을 $\omega:(1-\omega)$ 로 섞으며, $\omega=1$ 이면 Gauss–Seidel 이다.
 
+## Richardson 반복
+
+$M=\frac1\omega I$ 로 둔 반복 $x_{k+1}=x_k+\omega(b-Ax_k)$ 를 **Richardson 반복(Richardson iteration)** 이라 하고, 반복 행렬은 $I-\omega A$ 다. $A$ 가 대칭 양정부호이고 고윳값이 $\lbrack\lambda\_{\min},\lambda\_{\max}\rbrack$ 에 있으면 $\rho(I-\omega A)=\max(\lvert 1-\omega\lambda\_{\min}\rvert,\lvert 1-\omega\lambda\_{\max}\rvert)$ 이다. 이 값은 다음 $\omega$ 에서 가장 작다.
+
+$$
+\omega^\ast=\frac{2}{\lambda\_{\min}+\lambda\_{\max}},\qquad\rho(I-\omega^\ast A)=\frac{\kappa-1}{\kappa+1},\qquad\kappa=\frac{\lambda\_{\max}}{\lambda\_{\min}}
+$$
+
+$A=\mathrm{diag}(1,2,3)$ 이면 $\omega^\ast=1/2$ 이고 $I-\frac12A$ 의 고윳값은 $1/2$, $0$, $-1/2$ 라 $\rho=1/2=(3-1)/(3+1)$ 이다. 걸음마다 다른 $\omega_k$ 를 쓰면 정지 반복이 아니고, $k$ 걸음 뒤의 오차는 $\prod_k(I-\omega_kA)e_0$ 이다.
+
 ## 스펙트럼 반지름
 
 정사각행렬 $G$ 의 **스펙트럼 반지름(spectral radius)** 은 고윳값의 절댓값 가운데 가장 큰 것 $\rho(G)=\max_i\vert\lambda_i(G)\vert$ 다. 직관 절에서 $\rho(G_J)=1/4$, $\rho(G_{GS})=1/16$ 이다.
