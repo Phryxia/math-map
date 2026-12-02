@@ -81,7 +81,7 @@ $$
 # 활용
 
 - [균형 절단](balanced-truncation.md). 최소 실현은 출력에 전혀 나타나지 않는 상태를 지우고, 균형 절단은 출력에 조금만 나타나는 상태까지 지워 차수를 더 줄인다.
-- 계 식별. 측정한 임펄스 응답으로 Hankel 행렬을 만들고 특이값 분해로 계수를 정해 모형의 차수와 행렬을 얻는다.
+- 계 식별. 측정한 임펄스 응답으로 Hankel 행렬을 만들고 특이값 분해로 계수를 정해 모형의 차수와 행렬을 얻는다. 이 방법이 [고유시스템 실현 알고리즘](eigensystem-realization-algorithm.md)이다.
 - 숨은 불안정. 전달 함수에서 소거된 극이 단위원 밖에 있으면, 입력–출력은 안정해 보여도 지운 상태가 커진다. [Luenberger 관측기](luenberger-observer.md)와 되먹임 설계는 이 상태가 검출 가능하고 안정화 가능한지 따로 확인한다.
 
 [^1]: R. E. Kalman, "Mathematical description of linear dynamical systems", *SIAM Journal on Control* 1 (1963), 152–192.
@@ -95,6 +95,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [고유시스템 실현 알고리즘](eigensystem-realization-algorithm.md)
 
 #linear_algebra #signal_processing #optimization
