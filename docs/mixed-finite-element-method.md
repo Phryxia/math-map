@@ -147,5 +147,6 @@ $\mathrm{div}\thinspace V_h=Q_h$ 가 성립하고, 이 등식과 보간 작용�
 ## 더 알아보기
 
 - [Stokes 방정식](stokes-equations.md)
+- [혼성화 불연속 Galerkin 방법](hybridizable-discontinuous-galerkin-method.md)
 
 #linear_algebra #analysis #functional_analysis #algorithms
