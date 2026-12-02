@@ -107,6 +107,18 @@ $\varepsilon=0.05$ 에서 이 값은 $\sqrt{19}=4.36$ 이고, 정규분포의 $1
 
 외란에 상한이 없으면 측정한 $x_k$ 가 어떤 입력으로도 다음 기회 제약을 만족할 수 없는 곳에 떨어질 확률이 $0$ 이 아니다. 그러면 그 시각의 문제는 해가 없다. 계획의 시작점 $z_0$ 을 측정값 $x_k$ 와 앞 시각 계획의 $z_1$ 가운데서 고르게 하거나, 제약 위반에 벌점을 주는 방식으로 이 문제를 피한다[^1][^2].
 
+## 외란 되먹임 매개화
+
+고정한 $K$ 대신 지난 외란에 대한 일차식을 입력으로 쓸 수 있다.
+
+$$
+u\_{k+i}=v_i+\sum\_{j\lt i}M\_{ij}w\_{k+j}
+$$
+
+이것을 **외란 되먹임 매개화(disturbance feedback parametrization)** 라 한다. 선형계에서 예측 상태는 $w$ 에 대한 일차식이고 그 계수가 $(M,v)$ 에 대해 일차이므로, 정규 외란의 기회 제약은 $(M,v)$ 에 대한 이차 원뿔 제약이 되어 $M$ 과 $v$ 를 함께 볼록 최적화로 고른다. 지난 상태에 대한 일차 되먹임의 집합과 이 매개화가 만드는 입력 규칙의 집합은 같다[^3]. 상태 되먹임 그대로 이득을 미지수로 두면 문제가 볼록이 아니고, 이 매개화로 바꾸면 볼록이 된다.
+
+직관 절의 수레에서 둘째 걸음의 입력을 $u\_{k+1}=v_1+M\_{10}w_k$ 로 두면 둘째 위치의 어긋남은 $(1+M\_{10})w_k+w\_{k+1}$ 이다. $M\_{10}=-1$ 이면 표준편차가 $0.1$ 이 되어, 고정한 $K=-0.5$ 의 $0.112$ 보다 작다. 두 걸음 뒤의 벽은 $0.816$ 대신 $1-1.645\cdot 0.1=0.836$ 까지만 당겨진다. 그 대신 입력이 바람을 그대로 되받아 입력의 분산이 커지므로, 목적함수의 입력 비용과 함께 $M$ 을 정한다.
+
 # 활용
 
 - 공정 제어. 제약을 거의 항상 지키면 되는 품질 사양과 온도 상한에서, 최악의 외란에 맞춘 여유보다 작은 여유로 운전한다.
@@ -117,6 +129,7 @@ $\varepsilon=0.05$ 에서 이 값은 $\sqrt{19}=4.36$ 이고, 정규분포의 $1
 
 [^1]: A. Mesbah, "Stochastic model predictive control: an overview and perspectives for future research", *IEEE Control Systems Magazine* 36(6) (2016), 30–44.
 [^2]: M. Farina, L. Giulioni, R. Scattolini, "Stochastic linear model predictive control with chance constraints – a review", *Journal of Process Control* 44 (2016), 53–67.
+[^3]: P. J. Goulart, E. C. Kerrigan, J. M. Maciejowski, "Optimization over state feedback policies for robust control with constraints", *Automatica* 42 (2006), 523–533.
 
 # 연관 문서
 
