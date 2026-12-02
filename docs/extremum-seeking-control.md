@@ -50,6 +50,32 @@ $\hat\theta$ 의 변화가 떨림 한 주기보다 충분히 느리면, $\hat\th
 
 떨림 때문에 $\theta$ 는 최댓값에 멈추지 않고 진폭 $a$ 로 계속 흔들려, 성능이 평균 $\lvert J''(\theta^\ast)\rvert a^2/4$ 만큼 낮다. 직관 절에서 $J''=-2$ 이므로 손실은 $0.005$ 다. $a$ 를 줄이면 손실이 줄지만 기울기 추정이 $a$ 에 비례해 작아져 수렴이 느려진다.
 
+## 다변수 극값 탐색
+
+조절 변수가 $\theta\in\mathbb R^n$ 이면 성분마다 다른 진동수로 흔들고, 성분 $i$ 의 갱신에는 그 성분의 사인파를 곱한다[^2].
+
+$$
+\theta\_i=\hat\theta\_i+a\_i\sin\omega\_it,\qquad\hat\theta\_i'=k\thinspace\sin(\omega\_it)\thinspace\bigl(J-\eta\bigr)
+$$
+
+진동수가 서로 다르면 $\sin\omega\_it\thinspace\sin\omega\_jt$ 의 평균은 $i\ne j$ 에서 $0$, $i=j$ 에서 $1/2$ 이다. 그래서 $J$ 의 일차 항에서 성분 $i$ 의 갱신에 남는 것은 $\frac{a\_i}2\partial\_iJ(\hat\theta)$ 뿐이다.
+
+$J$ 의 이차 항은 사인파 세 개의 곱을 만든다. 세 사인파의 곱은 한 진동수가 다른 두 진동수의 합이나 차일 때만 평균이 $0$ 이 아닐 수 있다. 그러므로 진동수를 다음과 같이 고른다.
+
+$$
+\omega\_i\ne\omega\_j,\qquad\omega\_i\ne\omega\_j+\omega\_k
+$$
+
+$j=k$ 인 경우도 포함한다. 이 조건 아래에서 평균한 갱신은 $\hat\theta\_i'=\frac{ka\_i}2\partial\_iJ(\hat\theta)$ 이고, $J$ 가 이차식이면 오차가 없다.
+
+예를 들어 $J(\theta)=5-(\theta\_1-2)^2-(\theta\_2+1)^2$ 에 $a\_1=a\_2=0.1$, $k=10$, $\omega\_1=1$, $\omega\_2=3$ 을 쓴다. $3$ 은 $1$ 과 다르고 $1+1=2$ 와도 다르므로 조건이 성립한다. 평균한 갱신은 $\hat\theta\_1'=2-\hat\theta\_1$, $\hat\theta\_2'=-1-\hat\theta\_2$ 이고, $\hat\theta(0)=(0,0)$ 에서 다음 해가 나온다.
+
+$$
+\hat\theta(t)=\bigl(2(1-e^{-t}),\thinspace -(1-e^{-t})\bigr)
+$$
+
+최댓값의 위치 $(2,-1)$ 로 간다. 진폭 $a\_i$ 가 성분마다 다르면 평균한 갱신은 기울기에 대각 행렬 $\mathrm{diag}(a\_i)/2$ 를 곱한 방향을 따른다.
+
 # 활용
 
 - 풍력과 태양광 발전. 날개 각도나 전력 변환기의 동작점을 바꾸며 최대 전력점을 따라간다.
@@ -57,6 +83,7 @@ $\hat\theta$ 의 변화가 떨림 한 주기보다 충분히 느리면, $\hat\th
 - [Kiefer–Wolfowitz 절차](kiefer-wolfowitz.md)와의 관계. 두 방법 모두 함숫값만으로 기울기를 추정하는데, Kiefer–Wolfowitz 는 두 점의 차분을 쓰고 극값 탐색은 연속한 떨림과의 곱을 평균한다.
 
 [^1]: M. Krstić, H.-H. Wang, "Stability of extremum seeking feedback for general nonlinear dynamic systems", *Automatica* 36 (2000), 595–601.
+[^2]: K. B. Ariyur, M. Krstić, *Real-Time Optimization by Extremum-Seeking Control*, Wiley (2003).
 
 # 연관 문서
 
