@@ -145,7 +145,7 @@ $$
 
 - [ENO 방법](eno-schemes.md)(essentially non-oscillatory scheme)의 시간 적분. Shu 와 Osher 는 ENO 공간 차분과 SSP(3,3) 을 함께 제안했다.[^1]
 - [WENO 방법](weno-schemes.md)(weighted essentially non-oscillatory scheme)의 시간 적분. 압축성 흐름에서 5 차 WENO 공간 차분과 SSP(3,3) 을 함께 쓴다.
-- 불연속 Galerkin 방법(discontinuous Galerkin method). 칸마다 다항식을 두는 공간 차분에 기울기 제한자를 걸고 시간은 강한 안정성 보존 방법으로 푼다.
+- [불연속 Galerkin 방법](discontinuous-galerkin-method.md). 칸마다 다항식을 두는 공간 차분에 기울기 제한자를 걸고 시간은 강한 안정성 보존 방법으로 푼다.
 - 양성 보존. 밀도와 압력이 Euler 걸음에서 양으로 남는 공간 차분을 강한 안정성 보존 방법으로 풀면, Shu–Osher 정리의 볼록 집합 판으로 높은 차수에서도 양으로 남는다.
 
 [^1]: C.-W. Shu, S. Osher, "Efficient implementation of essentially non-oscillatory shock-capturing schemes", *Journal of Computational Physics* 77 (1988), 439–471.
