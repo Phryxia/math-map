@@ -156,5 +156,6 @@ $(sI-A)^{-1}$ 의 분모가 $\det(sI-A)$ 이므로 $G$ 의 극은 모두 $A$ 의
 ## 더 알아보기
 
 - [Nyquist 판정법](nyquist-criterion.md)
+- [Bode 선도](bode-plot.md)
 
 #analysis #signal_processing #optimization #complex_analysis

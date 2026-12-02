@@ -71,6 +71,7 @@ $\log\coth(\vert u\vert/2)$ 의 적분이 $\pi^2/2$ 이므로, 크기 기울기�
 
 ## 선수지식
 
+- [전달 함수](transfer-functions.md)
 - [Nyquist 판정법](nyquist-criterion.md)
 
 ## 더 알아보기
