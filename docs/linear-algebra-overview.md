@@ -55,7 +55,7 @@ graph TD
     - [유리 표준형](rational-canonical-form.md): 고윳값이 체 밖에 있을 때 쓰는 유사 불변량
     - [가제어성](controllability.md): 입력으로 선형계의 상태를 어디로든 옮길 수 있는 성질, Kalman 계수 조건과 Hautus 판정, 가관측성과의 쌍대성, 극배치
       - [Luenberger 관측기](luenberger-observer.md): 출력과 모형 출력의 차이로 고쳐 가며 재지 않는 상태를 추정하는 장치, 오차가 따르는 A−LC, 쌍대성으로 얻는 관측기 고윳값 배치, 데드비트 관측기, 검출 가능성, 분리 원리
-      - [최소 실현](minimal-realization.md): 임펄스 응답을 내는 상태공간 모형 가운데 상태가 가장 적은 것, 가제어이고 가관측인 것과의 동치, Hankel 행렬의 계수와 Ho–Kalman 알고리즘, 닮음 변환에 의한 유일성, Kalman 분해, 극과 영점의 소거
+      - [최소 실현](minimal-realization.md): 임펄스 응답을 내는 상태공간 모형 가운데 상태가 가장 적은 것, 가제어이고 가관측인 것과의 동치, [Hankel 행렬](hankel-matrices.md)의 계수와 Ho–Kalman 알고리즘, 닮음 변환에 의한 유일성, Kalman 분해, 극과 영점의 소거
       - [되먹임 선형화](feedback-linearization.md): 비선형 항을 입력으로 지워 닫힌 계를 선형계로 만드는 설계, 진자의 중력 항 지우기, Lie 미분과 상대 차수, 입출력 선형화와 영 동역학, 정규형, 최소 위상과 국소 안정화, Lie 괄호로 쓴 상태 선형화 조건
         - [미분 평탄성](differential-flatness.md): 상태와 입력이 한 출력과 그 도함수로 적히는 성질, 진자를 1 초에 옮기는 삼차식 궤적과 입력, 궤적 계획, 입력 하나일 때 되먹임 선형화와의 동치, 바퀴 달린 수레의 평탄 출력
   - [Perron–Frobenius 정리](perron-frobenius.md): 음이 아닌 행렬의 최대 고윳값이 단순하고 고유벡터가 양이라는 정리
@@ -222,6 +222,7 @@ graph TD
     - [스케치 전처리](sketch-and-precondition.md): 스케치의 QR 분해에서 얻은 R 로 최소제곱 문제를 전처리해 LSQR 반복 수를 행렬의 조건수와 상관없게 만드는 방법, 전처리한 행렬의 조건수 상한, Blendenpik 과 LSRN. 수치 선형대수 갈래의 LSQR 을 먼저 읽는다
 - [이산 Fourier 변환](fourier.md): 순환 이동을 대각화하는 기저와 그 계수
   - [Toeplitz 행렬](toeplitz-matrices.md): 대각선마다 성분이 같은 행렬, 순환행렬에 넣어 계산하는 빠른 곱, 기호와 Szegő 정리
+  - [Hankel 행렬](hankel-matrices.md): 반대각선마다 성분이 같은 행렬, 수열을 밀어 쌓은 행렬의 계수와 최소 점화식, Kronecker 정리, 적률 행렬의 양의 준정부호성, Hilbert 행렬의 조건수, FFT 곱셈. 조합론 개관의 생성함수를 먼저 읽는다
   - [부분표본 무작위 Hadamard 변환](subsampled-randomized-hadamard-transform.md)(subsampled randomized Hadamard transform, SRHT): 부호 바꾸기와 Walsh–Hadamard 변환으로 레버리지를 고르게 한 뒤 똑같은 확률로 성분을 고르는 스케치, 평탄화 상한, d log d 개의 행, Gauss 스케치·CountSketch 와의 비용 비교. 위의 레버리지 점수 표본추출과 계산 개관의 Walsh–Hadamard 변환을 먼저 읽는다
 - [Hutchinson 대각합 추정량](hutchinson-trace-estimator.md): ±1 벡터의 이차형식 평균으로 행렬-벡터 곱만 써서 대각합을 추정하는 방법, 대각 밖 성분이 정하는 분산과 Hutch++
 

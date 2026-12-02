@@ -187,6 +187,7 @@ $$
 
 ### 수열의 점화식 계산
 
+- [Hankel 행렬](hankel-matrices.md)
 - [Berlekamp–Massey 알고리즘](berlekamp-massey.md)
 - [z 변환](z-transform.md)
 - [Bernoulli 법](bernoulli-method.md)

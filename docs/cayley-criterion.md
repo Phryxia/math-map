@@ -70,7 +70,7 @@ n=2m:&\quad \det\begin{pmatrix}A_3&\cdots&A_{m+1}\cr \vdots&&\vdots\cr A_{m+1}&\
 \end{aligned}
 $$
 
-각 행렬은 $i+j$ 가 같은 자리에 같은 수가 오는 Hankel 행렬이다. 처음 몇 개는 다음과 같다.
+각 행렬은 $i+j$ 가 같은 자리에 같은 수가 오는 [Hankel 행렬](hankel-matrices.md)이다. 처음 몇 개는 다음과 같다.
 
 | 단계 | 조건 |
 | --- | --- |
