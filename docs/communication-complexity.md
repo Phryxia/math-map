@@ -66,7 +66,7 @@ $1$ 의 값을 갖는 단색 직사각형은 계수가 $1$ 인 행렬이고, $M_
 
 불 함수 $g:\lbrace 0,1\rbrace^n\to\lbrace 0,1\rbrace$ 에 대해, Alice 가 $g(x)=1$ 인 $x$ 를, Bob 이 $g(y)=0$ 인 $y$ 를 받고 $x_i\ne y_i$ 인 좌표 $i$ 를 찾는 문제를 $g$ 의 KW(Karchmer–Wigderson) 관계라 한다.
 
-입력이 둘인 AND, OR 게이트와 입력의 부정으로 $g$ 를 계산하는 회로의 최소 깊이는 $g$ 의 KW 관계의 결정적 통신 복잡도와 같다. 이것이 Karchmer–Wigderson 정리다[^7].
+입력이 둘인 AND, OR 게이트와 입력의 부정으로 $g$ 를 계산하는 회로의 최소 깊이는 $g$ 의 KW 관계의 결정적 통신 복잡도와 같다. 이것이 [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)다[^7].
 
 회로의 출력에서 시작해 내려간다. OR 게이트에서는 $x$ 쪽 값이 $1$ 인 입력을 Alice 가 1 비트로 알리고, AND 게이트에서는 $y$ 쪽 값이 $0$ 인 입력을 Bob 이 알린다. 입력 변수에 닿으면 그 좌표에서 $x$ 와 $y$ 가 다르다. 거꾸로 규칙 나무의 Alice 정점을 OR, Bob 정점을 AND 로 바꾸면 회로가 된다.
 
@@ -97,5 +97,6 @@ $1$ 의 값을 갖는 단색 직사각형은 계수가 $1$ 인 행렬이고, $M_
 - [정보 복잡도](information-complexity.md)
 - [확장 복잡도](extension-complexity.md)
 - [이마 위의 수 모형](number-on-forehead.md)
+- [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)
 
 #complexity #computation #combinatorics

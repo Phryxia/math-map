@@ -40,7 +40,7 @@ Razborov 는 같은 방법으로 이분그래프의 완전 [매칭](matchings.md
 
 ## 단조 회로의 깊이
 
-Karchmer–Wigderson 정리(Karchmer–Wigderson theorem)는 단조 함수 $f$ 의 단조 회로 최소 깊이가, $f(x)=1$ 인 $x$ 와 $f(y)=0$ 인 $y$ 를 나눠 받은 두 사람이 $x_i=1$, $y_i=0$ 인 좌표 $i$ 를 찾는 [통신 복잡도](communication-complexity.md)와 같다는 정리다. 이로부터 그래프의 두 꼭짓점이 경로로 이어지는지 판정하는 단조 회로의 깊이가 $\Omega(\log^2 n)$ 임이 증명되었다[^5].
+[Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)는 단조 함수 $f$ 의 단조 회로 최소 깊이가, $f(x)=1$ 인 $x$ 와 $f(y)=0$ 인 $y$ 를 나눠 받은 두 사람이 $x_i=1$, $y_i=0$ 인 좌표 $i$ 를 찾는 [통신 복잡도](communication-complexity.md)와 같다는 정리다. 이로부터 그래프의 두 꼭짓점이 경로로 이어지는지 판정하는 단조 회로의 깊이가 $\Omega(\log^2 n)$ 임이 증명되었다[^5].
 
 # 활용
 
