@@ -81,7 +81,7 @@ $$
 
 ## Lumer–Phillips 정리
 
-[Hilbert 공간](hilbert-spaces.md)에서 정의역의 모든 $x$ 에 대해 $\mathrm{Re}\langle Ax,x\rangle\le0$ 이면 $A$ 를 **소산 작용소(dissipative operator)** 라 한다.
+[Hilbert 공간](hilbert-spaces.md)에서 정의역의 모든 $x$ 에 대해 $\mathrm{Re}\langle Ax,x\rangle\le0$ 이면 $A$ 를 **소산 작용소(dissipative operator)** 라 한다. 행렬에서는 [수치 범위](numerical-range.md)가 닫힌 왼쪽 반평면에 드는 것과 같다.
 
 정리. Hilbert 공간 위의 조밀하게 정의된 작용소 $A$ 가 축약 반군의 생성원인 것은 $A$ 가 소산 작용소이고 어떤 $\lambda\gt0$ 에서 $\lambda-A$ 가 전사인 것과 동치다. 이것을 Lumer–Phillips 정리(Lumer–Phillips theorem)라 한다[^4].
 
