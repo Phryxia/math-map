@@ -60,7 +60,7 @@ $$
 
 ## 근사 계수 추측의 반례
 
-행렬 $M$ 의 **근사 계수(approximate rank)** 는 모든 성분이 $M$ 의 성분과 $1/3$ 이하로 차이 나는 실행렬 가운데 가장 작은 계수다. 무작위 통신 복잡도 $R(f)$ 가 근사 계수의 로그의 다항식 이하라는 진술을 로그 근사 계수 추측(log-approximate-rank conjecture)이라 한다. A. Chattopadhyay, N. S. Mande, S. Sherif 가 이 진술을 만족하지 않는 함수족을 구성했다[^5].
+행렬 $M$ 의 [근사 계수](approximate-rank.md)(approximate rank)는 모든 성분이 $M$ 의 성분과 $1/3$ 이하로 차이 나는 실행렬 가운데 가장 작은 계수다. 무작위 통신 복잡도 $R(f)$ 가 근사 계수의 로그의 다항식 이하라는 진술을 로그 근사 계수 추측(log-approximate-rank conjecture)이라 한다. A. Chattopadhyay, N. S. Mande, S. Sherif 가 이 진술을 만족하지 않는 함수족을 구성했다[^5].
 
 # 활용
 
@@ -81,6 +81,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [근사 계수](approximate-rank.md)
 
 #complexity #computation #linear_algebra #combinatorics
