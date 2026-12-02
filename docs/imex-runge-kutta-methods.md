@@ -87,7 +87,7 @@ $\mathrm{Re}\thinspace z_I\le 0$ 이면 분모의 절댓값이 $1$ 이상이므�
 
 - 반응–확산 방정식. [선의 방법](method-of-lines.md)으로 [열방정식](heat-equation.md)에 반응 항이 붙은 식을 이산화하면 확산 행렬은 선형이고 강성이며 반응 항은 비선형이고 강성이 아니다. 확산을 음함수로 풀어 걸음마다 성긴 선형 연립방정식 하나만 푼다.
 - 대류–확산과 유체. [Navier–Stokes 방정식](navier-stokes-equations.md)의 점성 항을 음함수로, 비선형 대류 항을 양함수로 처리한다. 걸음 크기는 대류의 Courant–Friedrichs–Lewy 조건(Courant–Friedrichs–Lewy condition)으로만 정해진다.
-- 완화 계와 점근 보존. 이완 시간 $\varepsilon$ 이 작은 운동 방정식에서 이완 항을 음함수로 두면, $\varepsilon\to 0$ 에서 수치 방법이 극한 방정식의 수치 방법이 된다. 이 성질을 점근 보존(asymptotic preserving)이라 한다.[^2]
+- 완화 계와 점근 보존. 이완 시간 $\varepsilon$ 이 작은 운동 방정식에서 이완 항을 음함수로 두면, $\varepsilon\to 0$ 에서 수치 방법이 극한 방정식의 수치 방법이 된다. 이 성질을 가진 방법을 [점근 보존 방법](asymptotic-preserving-schemes.md)이라 한다.[^2]
 
 [^1]: U. M. Ascher, S. J. Ruuth, R. J. Spiteri, "Implicit-explicit Runge–Kutta methods for time-dependent partial differential equations", *Applied Numerical Mathematics* 25 (1997), 151–167.
 [^2]: L. Pareschi, G. Russo, "Implicit-explicit Runge–Kutta schemes and applications to hyperbolic systems with relaxation", *Journal of Scientific Computing* 25 (2005), 129–155.
@@ -100,6 +100,6 @@ $\mathrm{Re}\thinspace z_I\le 0$ 이면 분모의 절댓값이 $1$ 이상이므�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [점근 보존 방법](asymptotic-preserving-schemes.md)
 
 #analysis #computation #algorithms

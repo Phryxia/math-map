@@ -194,6 +194,7 @@ graph TD
   - [Rosenbrock 방법](rosenbrock-methods.md): Newton 반복을 한 번에서 멈춘 선형 음함수 방법, 단마다 같은 계수행렬 I − hγJ, L-안정 2 차 방법, 근사 Jacobi 행렬을 허용하는 W 방법
   - [대각 음함수 Runge–Kutta 방법](diagonally-implicit-runge-kutta-methods.md): 하삼각 계수로 단을 하나씩 푸는 음함수 방법, 같은 계수 행렬 I − hγJ 를 쓰는 SDIRK 와 ESDIRK, 2 단 L-안정 방법, 차수 상한 s+1 과 단 차수 1
     - [IMEX Runge–Kutta 방법](imex-runge-kutta-methods.md): 강성인 항만 음함수로 풀고 나머지는 양함수로 처리하는 짝 Butcher 표, IMEX Euler, 2 차 짝과 결합 차수 조건, 걸음이 양함수 부분에만 묶이는 안정성
+      - [점근 보존 방법](asymptotic-preserving-schemes.md): 작은 매개변수가 0 으로 갈 때 극한 방정식의 수치 방법이 되고 걸음 크기가 매개변수에 묶이지 않는 방법, 음함수 표가 가역인 IMEX 방법의 극한, 강성 정확성과 처음 층
   - [Runge–Kutta 방법의 차수 감소](runge-kutta-order-reduction.md): 강성 문제에서 음함수 방법의 오차가 고전적 차수보다 느리게 주는 현상, Prothero–Robinson 시험 방정식, 단 차수 C(q), R(∞) 에 따른 차수 q 와 q+1, B-수렴
   - [후진 차분 공식](backward-differentiation-formulas.md): 지나온 값과 새 값을 지나는 보간 다항식의 새 점 기울기로 만든 음함수 다단계 공식. 차수 k 와 k≤6 의 영안정성, A(α)-안정의 각, 무한대에서의 감쇠, Newton 반복
     - [미분대수방정식](differential-algebraic-equations.md): 도함수가 없는 제약식이 섞인 연립 미분방정식, 미분 지표와 무모순 처음 값, Weierstrass–Kronecker 표준형, 진자의 지표 3 과 이탈, 후진 차분 공식의 수렴
