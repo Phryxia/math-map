@@ -129,6 +129,7 @@ graph TD
             - [세분 행렬](subdivision-matrices.md): 세분 한 단계가 한 점 둘레의 조종점을 바꾸는 행렬, 3차 B-스플라인 곡선의 고윳값 1, 1/2, 1/4 과 극한 위치 (P₋₁ + 4P₀ + P₁)/6, 왼쪽 고유벡터로 얻는 접선과 접평면, 특성 사상과 Reif 판정법, Catmull–Clark 의 버금 고윳값, 곡률 판정
           - [4점 세분](four-point-subdivision.md): 점은 두고 변마다 이웃 네 점의 3차 보간값을 끼워 넣어 점을 지나는 곡선을 얻는 방법, 정사각형 변 밖으로 0.125 부푼 새 점, 장력 w 와 (√5−1)/8 까지의 매끄러움, 3차 다항식의 재생, Deslauriers–Dubuc 기본 함수, butterfly 세분
         - [상자 스플라인](box-splines.md): 방향마다의 단위 선분을 더한 다각형 위 균등분포의 밀도로 만든 조각별 다항식, 정사각형을 대각선으로 평균한 삼각형 격자의 모자 함수, 차수 n−d 와 m(Ξ)−2 번의 매끄러움, 방향마다 갈라지는 Fourier 변환, 정수 평행이동과 세분 다항식, Loop 세분의 극한
+      - [Pythagorean-hodograph 곡선](pythagorean-hodograph-curves.md): 속력이 다항식인 다항식 곡선, 호도그래프의 (u²−v², 2uv) 꼴, 3차 곡선의 제어 다각형 조건, 다항식 길이와 유리 평행 곡선
   - [역함수 정리](inverse-function-theorem.md): 전미분과 연쇄법칙, 역함수 정리와 음함수 정리
 - [연쇄법칙](chain-rule.md): 합성함수의 미분이 각 미분의 곱이라는 규칙, Jacobi 행렬의 곱으로 쓴 여러 변수판, 역함수의 미분과 곱의 계산 순서
   - [자동미분](automatic-differentiation.md): 프로그램의 단계마다 연쇄법칙을 적용하는 전진 모드와 역전 모드, Baur–Strassen 의 기울기 비용과 검사점

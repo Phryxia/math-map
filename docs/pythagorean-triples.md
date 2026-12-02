@@ -65,5 +65,6 @@ Pythagoras 세 쌍의 넓이 $ab/2$ 는 제곱수가 될 수 없다. Fermat 가 
 ## 더 알아보기
 
 - [Fermat 마지막 정리](fermats-last-theorem.md)
+- [Pythagorean-hodograph 곡선](pythagorean-hodograph-curves.md)
 
 #number_theory #algebra

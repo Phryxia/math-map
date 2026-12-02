@@ -143,5 +143,6 @@ $\lbrack 0,1\rbrack$ 의 함수 $f$ 에 대해 제어점을 $P_k=(k/n,\thinspace
 ## 더 알아보기
 
 - [B-스플라인](b-splines.md)
+- [Pythagorean-hodograph 곡선](pythagorean-hodograph-curves.md)
 
 #analysis #algorithms
