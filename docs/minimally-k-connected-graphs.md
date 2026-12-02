@@ -63,6 +63,14 @@ $X\cup Y\ne V$ 이면 첫 부등식에서 $2k\ge d(X\cap Y)+d(X\cup Y)$ 이고 �
 
 정점 연결도에서는 경계 간선의 수 $d$ 대신 두 부분을 가르는 정점의 수를 다루므로 위의 두 부등식을 그대로 쓸 수 없고, 증명은 정점 분리 집합의 교차를 따로 다룬다.
 
+## 차수 k 정점의 수와 간선 수
+
+정리. 정점이 $n$ 개인 극소 $k$ 연결 그래프에는 차수가 $k$ 인 정점이 $((k-1)n+2)/(2k-1)$ 개 이상 있다.[^3]
+
+정리. 정점이 $n\ge 3k-2$ 개인 극소 $k$ 연결 그래프의 간선은 $k(n-k)$ 개 이하이고, 같은 것은 완전 이분 그래프(complete bipartite graph) $K\_{k,n-k}$ 뿐이다.[^4]
+
+직관 절의 그래프는 $K\_{2,3}$ 이고 $k=2$, $n=5$ 다. 차수 $2$ 인 정점은 $x$, $y$, $z$ 셋이고 하한 $7/3$ 을 올림한 값과 같다. 간선은 $6=2\cdot 3$ 개라 둘째 정리의 등호가 성립한다.
+
 # 활용
 
 - [Nash-Williams 방향 정리](nash-williams-orientation-theorem.md)의 증명. 간선 $2k$ 연결 그래프에서 간선을 지워도 간선 $2k$ 연결이면 그 간선을 지우고, 극소가 되면 Mader 정리로 차수가 $2k$ 인 정점을 찾아 [Lovász 떼어내기 정리](lovasz-splitting-off-theorem.md)로 그 정점을 없앤다.
@@ -70,6 +78,8 @@ $X\cup Y\ne V$ 이면 첫 부등식에서 $2k\ge d(X\cap Y)+d(X\cup Y)$ 이고 �
 
 [^1]: W. Mader, "Minimale n-fach kantenzusammenhängende Graphen", *Mathematische Annalen* 191 (1971), 21–28.
 [^2]: R. Halin, "A theorem on n-connected graphs", *Journal of Combinatorial Theory* 7 (1969), 150–154.
+[^3]: W. Mader, "Ecken vom Grad n in minimalen n-fach zusammenhängenden Graphen", *Archiv der Mathematik* 23 (1972), 219–224.
+[^4]: W. Mader, "Zur Struktur minimal n-fach zusammenhängender Graphen", *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg* 49 (1979), 49–69.
 
 # 연관 문서
 
