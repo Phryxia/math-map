@@ -68,7 +68,7 @@ $$
 
 $X,Y$ 가 $D$ 에 속하면 앞의 두 항이 $0$ 이므로, $D$ 가 대합적인 것은 $D$ 위에서 모든 $d\theta^j$ 가 $0$ 인 것과 동치다. 여차원이 $1$ 이어서 $D=\ker\theta$ 이면 이 조건은 $\theta\wedge d\theta=0$ 이다.
 
-직관 절의 둘째 분포는 $\theta=dz-y\thinspace dx$ 의 핵이다. $d\theta=dx\wedge dy$ 이므로 $\theta\wedge d\theta=dz\wedge dx\wedge dy\ne0$ 이고 적분가능이 아니다. 첫째 분포는 $\theta=dz-2x\thinspace dx-2y\thinspace dy$ 의 핵이고 $d\theta=0$ 이다.
+직관 절의 둘째 분포는 $\theta=dz-y\thinspace dx$ 의 핵이다. $d\theta=dx\wedge dy$ 이므로 $\theta\wedge d\theta=dz\wedge dx\wedge dy\ne0$ 이고 적분가능이 아니다. 이처럼 $\theta\wedge d\theta$ 가 어디서도 $0$ 이 아닌 분포가 [접촉 구조](contact-structures.md)다. 첫째 분포는 $\theta=dz-2x\thinspace dx-2y\thinspace dy$ 의 핵이고 $d\theta=0$ 이다.
 
 ## 엽층
 
@@ -92,6 +92,6 @@ $X,Y$ 가 $D$ 에 속하면 앞의 두 항이 $0$ 이므로, $D$ 가 대합적�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [접촉 구조](contact-structures.md)
 
 #differential_geometry #analysis #topology

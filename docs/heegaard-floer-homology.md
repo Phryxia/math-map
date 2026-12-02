@@ -109,7 +109,7 @@ Heegaard Floer 호몰로지는 [Seiberg–Witten 이론](seiberg-witten-theory.m
 
 - 렌즈 공간 수술. Greene 은 위 $d$ 불변량 조건과 격자 이론으로 $S^3$ 의 정수 수술로 얻는 렌즈 공간이 Berge 매듭(Berge knot)의 수술로 얻는 렌즈 공간뿐임을 증명했다.[^4]
 - 매듭의 종수. $\widehat{\mathrm{HFK}}(K)$ 가 $0$ 이 아닌 최대 Alexander 등급은 매듭의 Seifert 종수(Seifert genus)와 같다. [Alexander 다항식](alexander-polynomial.md)의 차수는 종수의 하한만 주고, [매듭 불변량](knot-invariants.md) 가운데 $\tau$ 불변량은 slice 종수(slice genus)의 하한 $\vert\tau(K)\vert\le g_4(K)$ 를 준다.
-- 접촉 구조. 접촉 3 다양체 $(Y,\xi)$ 마다 $\widehat{\mathrm{HF}}(-Y)$ 의 원소 $c(\xi)$ 가 정해진다. $\xi$ 가 강하게 채울 수 있으면(strongly fillable) $c(\xi)\ne 0$ 이고, $c(\xi)\ne 0$ 이면 $\xi$ 는 꼬이지 않았다(tight).
+- [접촉 구조](contact-structures.md). 접촉 3 다양체 $(Y,\xi)$ 마다 $\widehat{\mathrm{HF}}(-Y)$ 의 원소 $c(\xi)$ 가 정해진다. $\xi$ 가 강하게 채울 수 있으면(strongly fillable) $c(\xi)\ne 0$ 이고, $c(\xi)\ne 0$ 이면 $\xi$ 는 꼬이지 않았다(tight).
 
 [^1]: P. Ozsváth, Z. Szabó, *Holomorphic disks and topological invariants for closed three-manifolds*, Ann. of Math. 159 (2004), 1027–1158.
 [^2]: P. Ozsváth, Z. Szabó, *Absolutely graded Floer homologies and intersection forms for four-manifolds with boundary*, Adv. Math. 173 (2003), 179–261.

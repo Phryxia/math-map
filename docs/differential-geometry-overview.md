@@ -85,6 +85,7 @@ graph TD
 먼저 읽을 갈래: Lie 군과 다발. 먼저 읽을 것: [변분법](calculus-of-variations.md)(해석 개관). 시작 문서: [심플렉틱 다양체](symplectic-manifolds.md).
 
 - [심플렉틱 다양체](symplectic-manifolds.md): 닫힌 비퇴화 2 형식, Hamilton 벡터장과 Darboux 정리
+  - [접촉 구조](contact-structures.md): θ∧dθ 가 어디서도 0 이 아닌 초평면 분포, 표준형 dz − y dx, Legendre 부분다양체와 Reeb 벡터장
 - [여접다발](cotangent-bundle.md): 좌표 없이 정의되는 표준 1 형식과 그 외미분이 주는 심플렉틱 구조, 정준변환
 - [Lagrangian 부분다양체](lagrangian-submanifolds.md): 심플렉틱 형식이 소멸하는 절반 차원 부분다양체, 생성함수와 Weinstein 근방 정리
   - [모멘트 사상](moment-map.md): 심플렉틱 작용의 보존량을 Lie 대수 쌍대공간에 모은 사상, Marsden–Weinstein 축소와 모멘트 다면체
