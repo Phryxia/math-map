@@ -26,6 +26,8 @@ $$
 \min\_{x\in\mathcal X}\ c^{\mathsf T}x\qquad\text{조건}\quad\Pr\bigl(f(x,\delta)\le 0\bigr)\ge 1-\varepsilon
 $$
 
+이 문제는 [기회 제약 계획법](chance-constrained-programming.md)에서 제약이 하나인 경우다.
+
 $\delta$ 의 독립 표본 $\delta_1,\dots,\delta_N$ 을 **시나리오(scenario)** 라 하고, 다음 문제를 **시나리오 문제(scenario program)** 라 한다.
 
 $$
