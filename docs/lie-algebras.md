@@ -186,6 +186,7 @@ $$
 
 - [Lie 군](lie-groups.md)
 - [Baker–Campbell–Hausdorff 공식](baker-campbell-hausdorff.md)
+- [Engel 정리](engel-theorem.md)
 - [근계](root-systems.md)
 - [보편포락대수](universal-enveloping-algebra.md)
 
