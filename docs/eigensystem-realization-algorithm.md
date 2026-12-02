@@ -94,6 +94,7 @@ $$
 
 - 구조물의 진동 시험. 가진기로 두드린 구조물의 가속도를 재고, ERA 로 고유진동수, 감쇠비, 진동 모양을 얻는다[^1].
 - 모형 축소. 큰 수치 모형의 임펄스 응답을 계산해 ERA 에 넣으면, 균형 절단에 필요한 Gram 행렬을 풀지 않고 작은 모형을 얻는다.
+- 임의 입력의 자료. 임펄스 대신 운전 중의 입력과 출력 기록이 있으면 [부분공간 식별](subspace-identification.md)이 입력의 영향을 사영으로 지운 뒤 같은 이동 관계로 $A$ 를 읽는다.
 - 제어 설계. 식별한 $(A,B,C)$ 로 [Luenberger 관측기](luenberger-observer.md)와 [선형 이차 조절기](linear-quadratic-regulator.md)를 설계한다.
 
 [^1]: J.-N. Juang, R. S. Pappa, "An eigensystem realization algorithm for modal parameter identification and model reduction", *Journal of Guidance, Control, and Dynamics* 8 (1985), 620–627.
@@ -108,6 +109,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [부분공간 식별](subspace-identification.md)
 
 #linear_algebra #signal_processing #optimization
