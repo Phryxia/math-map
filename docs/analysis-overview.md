@@ -69,6 +69,7 @@ graph TD
   - [Fekete 보조정리](fekete-lemma.md): 부분가법 수열을 n 으로 나눈 극한의 존재와 그 값이 하한이라는 것, 엔트로피와 증가율
 - [연속함수](continuity.md): $\varepsilon\text{-}\delta$ 정의와 열린집합 정의의 동치
   - [중간값 정리](intermediate-value-theorem.md): 구간 위의 연속함수가 두 끝값 사이의 모든 값을 갖는다는 정리, 이분법 증명과 구성적 근사형
+    - [Sharkovskii 정리](sharkovskii-theorem.md): 구간 위 연속함수의 주기점이 3, 5, 7, …, 4, 2, 1 의 순서로 서로를 강제한다는 정리, 주기 3 이면 모든 주기, 덮는 구간의 고리로 만드는 주기점
     - [Sturm 정리](sturm-theorem.md): 다항식과 도함수에서 나머지를 이어 만든 열의 부호 변화로 구간 안의 서로 다른 실근을 세는 정리, 중근과 전체 실근의 개수
 - [완비성](completeness.md): 극한값을 모르고도 수렴을 판정하는 조건
   - [Bolzano–Weierstrass 정리](bolzano-weierstrass.md): 유계 수열에서 수렴하는 부분수열을 뽑는 구간 반분 논증
