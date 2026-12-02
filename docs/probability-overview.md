@@ -78,6 +78,7 @@ graph TD
 - [지수분포](exponential-distribution.md): 지난 시간이 앞으로의 확률을 바꾸지 않는 대기시간, 최솟값과 합의 분포
   - [감마분포](gamma-distribution.md): 지수 대기시간 여러 개의 합, 합의 가법성과 비의 베타분포
     - [베타분포](beta-distribution.md): 모르는 확률에 대한 분포, 이항 관측의 켤레 사전분포와 균등분포의 순서통계량
+  - [Pareto 분포](pareto-distribution.md): 문턱의 두 배를 넘을 확률이 문턱과 무관한 거듭제곱 꼬리 분포, 로그가 지수분포를 따르는 것, 문턱 위의 분포, 꼬리 지수와 적률, 상위 비율의 몫과 80/20, 최댓값과 꼬리 지수의 추정
 - [순서통계량](order-statistics.md): 표본을 늘어놓은 k 번째 값의 분포, 역변환에 의한 환원, 지수 간격, 표본 분위수의 정규 극한과 최댓값의 Gumbel 극한
   - [극값 분포](extreme-value-distributions.md): 최댓값의 극한으로 나오는 Gumbel, Fréchet, Weibull 세 꼴, 최대 안정성과 Poisson 근사, 끌림 영역
     - [일반화 Pareto 분포](generalized-pareto-distribution.md): 높은 문턱을 넘은 양의 극한분포, 문턱 안정성과 일차 평균 초과량, Pickands–Balkema–de Haan 정리와 문턱 초과 방법

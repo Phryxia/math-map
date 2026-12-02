@@ -6,7 +6,7 @@
 
 # 직관
 
-꼬리 확률이 $x\ge 1$ 에서 정확히 $P(X\gt x)=x^{-\alpha}$ 인 Pareto 분포라면 $\alpha$ 를 쉽게 추정한다. $Y=\log X$ 로 두면 $P(Y\gt y)=e^{-\alpha y}$ 이므로 $Y$ 는 평균이 $1/\alpha$ 인 [지수분포](exponential-distribution.md)를 따른다. 지수분포의 [최대가능도 추정](maximum-likelihood.md)은 표본평균이므로 $1/\alpha$ 는 $\log X_i$ 의 평균으로 추정한다.
+꼬리 확률이 $x\ge 1$ 에서 정확히 $P(X\gt x)=x^{-\alpha}$ 인 [Pareto 분포](pareto-distribution.md)라면 $\alpha$ 를 쉽게 추정한다. $Y=\log X$ 로 두면 $P(Y\gt y)=e^{-\alpha y}$ 이므로 $Y$ 는 평균이 $1/\alpha$ 인 [지수분포](exponential-distribution.md)를 따른다. 지수분포의 [최대가능도 추정](maximum-likelihood.md)은 표본평균이므로 $1/\alpha$ 는 $\log X_i$ 의 평균으로 추정한다.
 
 실제 청구액은 작은 값에서 Pareto 분포를 따르지 않고 큰 값에서만 $x^{-\alpha}$ 처럼 줄어든다. 그래서 큰 값만 쓴다. 문턱 $u$ 를 넘은 값을 $u$ 로 나누면 다음과 같다.
 

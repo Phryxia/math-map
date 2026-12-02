@@ -101,5 +101,6 @@ $$
 - [Poisson 과정](poisson-process.md)
 - [연속시간 Markov 연쇄](continuous-time-markov-chains.md)
 - [감마분포](gamma-distribution.md)
+- [Pareto 분포](pareto-distribution.md)
 
 #probability #statistics #analysis

@@ -72,7 +72,7 @@ $$
 \psi(u)\sim\frac1{\theta\mu}\int\_u^\infty P(Y\_1\gt y)\thinspace dy
 $$
 
-Pareto 분포처럼 $P(Y\_1\gt y)=y^{-\alpha}$, $\alpha\gt1$ 이면 $\psi(u)$ 는 $u^{1-\alpha}$ 의 상수배로 줄어든다.
+[Pareto 분포](pareto-distribution.md)처럼 $P(Y\_1\gt y)=y^{-\alpha}$, $\alpha\gt1$ 이면 $\psi(u)$ 는 $u^{1-\alpha}$ 의 상수배로 줄어든다.
 
 # 활용
 

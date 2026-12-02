@@ -14,7 +14,7 @@ $$
 P(X-u\gt y\mid X\gt u)=e^{-y}
 $$
 
-Pareto 분포 $P(X\gt x)=x^{-\alpha}$ ($x\ge 1$) 에서는 넘은 양의 꼬리가 다음과 같다. 문턱이 높을수록 넘은 양의 척도가 $u$ 에 비례해 커진다.
+[Pareto 분포](pareto-distribution.md) $P(X\gt x)=x^{-\alpha}$ ($x\ge 1$) 에서는 넘은 양의 꼬리가 다음과 같다. 문턱이 높을수록 넘은 양의 척도가 $u$ 에 비례해 커진다.
 
 $$
 P(X-u\gt y\mid X\gt u)=\left(1+\frac{y}{u}\right)^{-\alpha}
