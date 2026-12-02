@@ -103,6 +103,6 @@ $\Gamma_n$ 을 귀납식 그대로 만들면 크기가 $\vert A\vert\thinspace\v
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [쌍대 제어](dual-control.md)
 
 #probability #machine_learning #computation #optimization

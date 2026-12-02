@@ -98,6 +98,6 @@ $a=0.5$, $b=1$, $k=0.2$ 이면 자료는 $\hat a-0.2\hat b=0.3$ 만 정한다. $
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [쌍대 제어](dual-control.md)
 
 #optimization #statistics
