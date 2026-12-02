@@ -95,6 +95,12 @@ $$
 
 초절점의 열들은 하나의 밀집 블록으로 저장하고, 앞 열들이 이 블록에 주는 갱신을 행렬 곱셈 한 번으로 계산한다. 같은 곱셈 횟수라도 밀집 행렬 곱셈은 캐시를 잘 쓰므로 열 하나씩 계산할 때보다 빠르다.
 
+## 완화 초절점
+
+행 구조가 조금 다른 이웃 열도 0 을 몇 칸 저장하기로 하고 한 초절점에 넣은 것을 **완화 초절점(relaxed supernode)** 이라 한다.[^4] 직관 절의 열 $5$ 는 구조가 $\lbrace 5,6\rbrace$ 이라 초절점 $\lbrace 6,7\rbrace$ 에 들지 않는다. 칸 $(7,5)$ 에 0 을 저장하기로 하면 열 $5,6,7$ 의 대각 블록이 $3\times 3$ 아래삼각 전체가 되어 한 초절점으로 묶인다.
+
+저장하는 0 이 한 칸 늘고 그 칸에 대한 곱셈도 늘지만, 초절점의 수가 줄고 블록이 커진다. 작은 초절점이 많으면 블록마다 드는 고정 비용과 작은 행렬 곱셈의 낮은 효율이 커지므로, 늘어나는 0 의 수에 상한을 두고 소거 나무의 부모와 자식 초절점을 합친다. 대개 0 이 조금 늘어도 전체 분해 시간이 준다.[^4]
+
 # 활용
 
 - 순서 고르기. 저장량 $\sum\_jc\_j$ 는 순서에 따라 달라지므로, [최소 차수 순서](minimum-degree-ordering.md)나 [중첩 분할](nested-dissection.md)로 순서를 정한 뒤 기호 분해를 한다. 막대를 왼쪽 끝부터 소거하면 채움이 없지만 소거 나무가 한 줄이 되어 열들을 동시에 계산할 수 없다.
@@ -104,6 +110,7 @@ $$
 [^1]: Joseph W. H. Liu, "The role of elimination trees in sparse factorization", *SIAM Journal on Matrix Analysis and Applications* 11 (1990), 134–172.
 [^2]: John R. Gilbert, Esmond G. Ng, Barry W. Peyton, "An efficient algorithm to compute row and column counts for sparse Cholesky factorization", *SIAM Journal on Matrix Analysis and Applications* 15 (1994), 1075–1091.
 [^3]: Timothy A. Davis, *Direct Methods for Sparse Linear Systems*, SIAM, 2006.
+[^4]: Cleve Ashcraft, Roger Grimes, "The influence of relaxed supernode partitions on the multifrontal method", *ACM Transactions on Mathematical Software* 15 (1989), 291–309.
 
 # 연관 문서
 
