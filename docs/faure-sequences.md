@@ -111,6 +111,20 @@ $b$ 를 $s$ 이상인 가장 작은 소수로 잡으면 $b$ 는 $2s$ 보다 작�
 
 Pascal 행렬의 점 $c_j\in\mathbb Z/b$ 대신 $\mathbb F_b$ 위의 서로 다른 일계수 기약다항식 $p_1,\dots,p_s$ 를 쓰면 **Niederreiter 수열(Niederreiter sequence)** 을 얻는다[^2]. $p_j$ 의 차수를 $e_j$ 라 하면 이 수열은 밑 $b$ 의 (t, s) 수열이고 $t=\sum_j(e_j-1)$ 이다. $p_j=x-c_j$ 로 일차다항식만 쓰면 $t=0$ 이고 Faure 수열과 같은 그물 성질을 갖는다. 밑 $2$ 에서 차원이 커지면 일차다항식이 둘뿐이라 차수가 큰 기약다항식이 필요하고, 그만큼 $t$ 가 커진다.
 
+## 일반화 Faure 수열
+
+좌표마다 $\mathbb F_b$ 위의 하삼각 행렬 $A_j$ 를 대각 성분이 모두 $0$ 이 아니게 고르고 생성 행렬을 $C_j=A_jP^{j-1}$ 로 바꾼 수열을 **일반화 Faure 수열(generalized Faure sequence)** 이라 한다[^3]. 이 수열도 밑 $b$ 의 (0, s) 수열이다.
+
+증명의 요지. $A_j$ 가 하삼각이므로 $A_jP^{j-1}$ 의 첫 $d_j$ 행은 $P^{j-1}$ 의 첫 $d_j$ 행에 $A_j$ 의 왼쪽 위 $d_j\times d_j$ 블록을 곱한 것이다. 이 블록은 대각 성분이 $0$ 이 아닌 하삼각 행렬이라 가역이므로 첫 $d_j$ 행이 펼치는 공간이 바뀌지 않고, (0, s) 수열 절의 일차독립 조건이 그대로 성립한다.
+
+직관 절에서 둘째 좌표에 다음 행렬을 쓴다.
+
+$$
+A_2=\begin{pmatrix}1&0\cr 1&1\end{pmatrix}
+$$
+
+그러면 둘째 좌표의 자릿수는 $(a_0+a_1,\ a_0+2a_1)$ 이 되고, 아홉 점은 여전히 어느 두 좌표로 자른 칸 아홉 개에 한 점씩 든다. $A_j$ 를 무작위로 고르면 그물 성질을 지키는 무작위 선형 뒤섞기가 되어, 같은 점 집합으로 여러 번 독립하게 적분해 오차를 추정한다[^4].
+
 # 활용
 
 - 준몬테카를로 적분(quasi-Monte Carlo integration). [Koksma–Hlawka 부등식](koksma-hlawka-inequality.md)에 위 불일치도를 넣으면 적분 오차가 $c_s(\log N)^s/N$ 의 차수다. 차원이 수십인 금융 파생상품의 기댓값 계산에 Faure 수열과 그 생성 행렬에 정칙 행렬을 곱한 일반화 Faure 수열을 쓴다.
@@ -120,6 +134,10 @@ Pascal 행렬의 점 $c_j\in\mathbb Z/b$ 대신 $\mathbb F_b$ 위의 서로 다�
 [^1]: H. Faure, "Discrépance de suites associées à un système de numération (en dimension s)", Acta Arithmetica 41 (1982), 337–351.
 
 [^2]: H. Niederreiter, Random Number Generation and Quasi-Monte Carlo Methods, CBMS-NSF Regional Conference Series in Applied Mathematics 63, SIAM, 1992, Chapter 4.
+
+[^3]: S. Tezuka, Uniform Random Numbers: Theory and Practice, Kluwer, 1995.
+
+[^4]: J. Matoušek, "On the L2-discrepancy for anchored boxes", Journal of Complexity 14 (1998), 527–556.
 
 # 연관 문서
 
