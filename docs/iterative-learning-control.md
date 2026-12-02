@@ -75,6 +75,22 @@ $$
 
 스펙트럼 반지름 조건은 오차가 결국 $0$ 이 된다는 것만 보장하고, 그 전에 오차가 커지지 않는다는 것은 보장하지 않는다. $A$ 의 고윳값이 $1$ 에 가깝고 $N$ 이 크면 $I-\gamma P$ 의 아래쪽 성분이 커서, 오차의 크기가 시행마다 크게 늘었다가 줄 수 있다. 노름 조건 $\lVert I-PL\rVert\lt 1$ 을 만족하게 $L$ 을 고르면 오차의 크기가 시행마다 줄어든다. $P$ 를 안다면 $L=P^{-1}$ 이 한 번의 시행으로 오차를 없앤다.
 
+## 노름 최적 학습 법칙
+
+다음 시행의 오차를 줄이되 입력을 크게 바꾸지 않도록, 다음 값을 최소로 하는 $u\_{j+1}$ 을 고른다[^2].
+
+$$
+\lVert e\_{j+1}\rVert^2+\lVert u\_{j+1}-u_j\rVert^2
+$$
+
+$e\_{j+1}=e_j-P(u\_{j+1}-u_j)$ 를 넣고 최소화하면 $u\_{j+1}-u_j=(I+P^{\mathsf T}P)^{-1}P^{\mathsf T}e_j$ 이고, 오차는 다음을 따른다.
+
+$$
+e\_{j+1}=(I+PP^{\mathsf T})^{-1}e_j
+$$
+
+$I+PP^{\mathsf T}$ 의 고윳값이 모두 $1$ 보다 크므로, $e_j\ne 0$ 이면 모든 $P$ 에서 $\lVert e\_{j+1}\rVert\lt\lVert e_j\rVert$ 다. 직관 절의 $P$ 와 처음 오차 $(1,1,1)$ 에서 오차의 노름은 $1.732$, $0.572$, $0.207$, $0.090$ 으로 준다.
+
 # 활용
 
 - 로봇 팔과 공작 기계. 같은 궤적을 되풀이하는 작업에서 마찰과 관성 모형의 오차가 만드는 추종 오차를 줄인다.
@@ -83,6 +99,7 @@ $$
 - [내부 모형 원리](internal-model-principle.md)와의 관계. 주기가 정해진 목표와 외란을 지우는 [반복 제어](repetitive-control.md)(repetitive control)는 제어기 안에 주기 $N$ 의 지연 고리를 두고, 반복 학습 제어는 시행 사이에 처음 상태를 되돌린다.
 
 [^1]: S. Arimoto, S. Kawamura, F. Miyazaki, "Bettering operation of robots by learning", *Journal of Robotic Systems* 1 (1984), 123–140.
+[^2]: N. Amann, D. H. Owens, E. Rogers, "Iterative learning control for discrete-time systems with exponential rate of convergence", *IEE Proceedings – Control Theory and Applications* 143 (1996), 217–224.
 
 # 연관 문서
 
