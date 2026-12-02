@@ -81,6 +81,20 @@ $$
 
 [미끄럼 모드 제어](sliding-mode-control.md)의 초꼬임 알고리즘(super-twisting algorithm)은 상대 차수가 $1$ 인 $s$ 에 대해 $s=s'=0$ 을 유한 시간에 만드는 $2$ 차 미끄럼 모드 제어다. 불연속인 $\mathrm{sign}(s)$ 가 적분을 거쳐 입력에 들어가므로 입력이 연속이다.
 
+외란이 없는 $s'=u$ 에서 입력이 $u=-\lambda\lvert s\rvert^{1/2}\mathrm{sign}(s)+v$, $v'=-\alpha\thinspace\mathrm{sign}(s)$ 이면, $\zeta=(\lvert s\rvert^{1/2}\mathrm{sign}(s),\ v)$ 는 $s\ne 0$ 에서 다음을 따른다.
+
+$$
+\zeta'=\lvert s\rvert^{-1/2}M\zeta,\qquad M=\begin{pmatrix}-\lambda/2&1/2\cr -\alpha&0\end{pmatrix}
+$$
+
+$\lambda,\alpha\gt 0$ 이면 $M$ 의 대각합이 음수이고 행렬식이 양수라 $M$ 의 고윳값의 실수부가 모두 음수다. 그래서 $M^{\mathsf T}P+PM=-I$ 인 양의 정부호 $P$ 가 있고, Moreno 와 Osorio 는 $V=\zeta^{\mathsf T}P\zeta$ 를 Lyapunov 함수로 썼다[^4]. $\lambda=2$, $\alpha=1$ 이면 다음과 같다.
+
+$$
+P=\begin{pmatrix}1.5&-1\cr -1&1.75\end{pmatrix}
+$$
+
+이때 $V'=-\lvert s\rvert^{-1/2}\lvert\zeta\rvert^2$ 이다. $\lvert s\rvert^{1/2}\le\lvert\zeta\rvert$ 이고 $V\le\mu\lvert\zeta\rvert^2$ 이므로 $V'\le-\lvert\zeta\rvert\le-(V/\mu)^{1/2}$ 이다. 여기서 $\mu\approx 2.633$ 은 $P$ 의 가장 큰 고윳값이다. 따라서 $V^{1/2}$ 는 $1/(2\sqrt\mu)$ 이상의 빠르기로 줄어 시각 $2\sqrt{\mu V(0)}$ 안에 $0$ 이 된다. 외란의 도함수가 유계인 경우도 같은 꼴의 $P$ 로 $\lambda$, $\alpha$ 의 조건이 나온다[^4].
+
 입력의 도함수 $u'$ 을 새 입력으로 보면 $s$ 의 상대 차수가 하나 늘어난다. 이렇게 늘린 계에 $2$ 차 미끄럼 모드 제어를 쓰면 실제 입력 $u$ 는 연속이 되어 떨림이 줄어든다.
 
 ## 미끄럼 정확도
@@ -106,6 +120,7 @@ Levant 는 모든 $r$ 에 대해, $s,\dots,s^{(r-1)}$ 의 부호와 거듭제곱
 [^1]: A. Levant, "Sliding order and sliding accuracy in sliding mode control", *International Journal of Control* 58 (1993), 1247–1263.
 [^2]: A. Levant, "Higher-order sliding modes, differentiation and output-feedback control", *International Journal of Control* 76 (2003), 924–941.
 [^3]: Y. Shtessel, C. Edwards, L. Fridman, A. Levant, *Sliding Mode Control and Observation*, Birkhäuser (2014).
+[^4]: J. A. Moreno, M. Osorio, "Strict Lyapunov functions for the super-twisting algorithm", *IEEE Transactions on Automatic Control* 57 (2012), 1035–1040.
 
 # 연관 문서
 
