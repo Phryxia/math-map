@@ -14,7 +14,7 @@ $\sqrt N$ 으로 나눈 고윳값의 밀도는 끝점 $2$ 에서 제곱근으로
 
 동전 행렬처럼 실 대칭이면 $\beta=1$ 이다. $\lambda_{\max}$ 가 위로 올라가는 데는 그 하나만 움직이면 되고, 아래로 내려가려면 아래 고윳값 전체가 함께 눌려야 한다. 그래서 두 꼬리의 감쇠 속도가 다르고 분포가 좌우 비대칭이다.
 
-끝점은 고윳값이 있는 영역과 없는 영역의 경계다. [WKB 근사](wkb-approximation.md)(Wentzel–Kramers–Brillouin)에서 이런 경계는 파동이 진동하는 영역과 지수적으로 감쇠하는 영역이 만나는 회전점(turning point)이고, 그 근방에서 Hermite 다항식의 점근이 [Airy 함수](airy-functions.md)를 준다. 그래서 극한분포가 Airy 함수로 적히고, 이 극한분포가 Tracy–Widom 분포다.
+끝점은 고윳값이 있는 영역과 없는 영역의 경계다. [WKB 근사](wkb-approximation.md)(Wentzel–Kramers–Brillouin)에서 이런 경계는 파동이 진동하는 영역과 지수적으로 감쇠하는 영역이 만나는 회전점(turning point)이고, 그 근방에서 [Hermite 다항식](hermite-polynomials.md)의 점근이 [Airy 함수](airy-functions.md)를 준다. 그래서 극한분포가 Airy 함수로 적히고, 이 극한분포가 Tracy–Widom 분포다.
 
 # 정의
 

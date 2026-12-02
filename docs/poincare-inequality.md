@@ -94,7 +94,7 @@ $$
 \int f^2d\gamma_n-\Bigl(\int f\thinspace d\gamma_n\Bigr)^2\le\int\vert\nabla f\vert^2d\gamma_n
 $$
 
-상수 $1$ 은 차원 $n$ 에 의존하지 않고, $f(x)=x_1$ 에서 양변이 모두 $1$ 이 되어 등호가 성립한다. 증명은 $n=1$ 에서 $f$ 를 $\gamma_1$ 에 대해 정규직교인 Hermite 다항식(Hermite polynomial) $h_k$ 로 전개하는 것이다. $h_k'=\sqrt k\thinspace h_{k-1}$ 이므로 분산 쪽 계수에 $k\ge 1$ 이 곱해진 것이 기울기 쪽이다. 직관 절의 사인 전개와 같은 계산이다.
+상수 $1$ 은 차원 $n$ 에 의존하지 않고, $f(x)=x_1$ 에서 양변이 모두 $1$ 이 되어 등호가 성립한다. 증명은 $n=1$ 에서 $f$ 를 $\gamma_1$ 에 대해 정규직교인 [Hermite 다항식](hermite-polynomials.md) $h_k$ 로 전개하는 것이다. $h_k'=\sqrt k\thinspace h_{k-1}$ 이므로 분산 쪽 계수에 $k\ge 1$ 이 곱해진 것이 기울기 쪽이다. 직관 절의 사인 전개와 같은 계산이다.
 
 ## 이산 판본
 

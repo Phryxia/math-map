@@ -100,6 +100,7 @@ $n$ 개의 노드와 $n$ 개의 가중치로 $2n$ 개의 자유도가 있고 차
 
 - [Chebyshev 다항식](chebyshev-polynomials.md)
 - [Legendre 다항식](legendre-polynomials.md)
+- [Hermite 다항식](hermite-polynomials.md)
 - [Gauss 구적](gaussian-quadrature.md)
 - [Krawtchouk 다항식](krawtchouk-polynomials.md)
 - [Hahn 다항식](hahn-polynomials.md)
