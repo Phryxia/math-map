@@ -76,6 +76,8 @@ $S=\sum_{k=1}^r U_kV^k$ 에서 $U_k$ 는 $U$ 의 $k$ 번째 열, $V^k$ 는 $V$ �
 
 - 순열다면체(permutahedron)는 $(1,2,\dots,n)$ 의 좌표를 섞은 $n!$ 개 점의 볼록 껍질이고 극대면이 $2^n-2$ 개다. M. X. Goemans 는 정렬 회로(sorting network)를 써서 크기 $O(n\log n)$ 인 확장을 만들고, 상수배를 빼면 이것이 최소임을 보였다[^2].
 - $n$ 개 정점 그래프의 생성나무 다면체는 극대면이 지수적으로 많지만, R. K. Martin 이 크기 $O(n^3)$ 인 확장을 만들었다[^3].
+- 정 $n$ 각형은 극대면이 $n$ 개지만 확장 복잡도는 $O(\log n)$ 이다. $n=2^k$ 이면 A. Ben-Tal 과 A. Nemirovski 의 접기로 만든다[^6]. 원점을 지나는 직선의 단위 법선 $a$ 에 대해, $x$ 가 $y$ 와 $y$ 의 거울상을 잇는 선분 위에 있다는 조건은 $x=y-ta$, $0\le t\le 2a\cdot y$ 로 적힌다. 대칭축에 대한 접기를 $k$ 번 이하로 되풀이하면 다각형이 원점과 변 하나로 된 삼각형으로 줄고, 접기마다 부등식이 상수 개 들어간다. S. Fiorini, T. Rothvoß, H. R. Tiwary 는 모든 $n$ 에서 $O(\log n)$ 을 보였다[^7].
+- $P$ 의 면 $F$ 마다 사영으로 $F$ 에 가는 $Q$ 의 점 전체는 $Q$ 의 면이고, 다른 $F$ 에서는 다른 면이 나온다. 크기 $r$ 인 $Q$ 의 면은 부등식 가운데 등호로 바꿀 것을 고르는 방법 $2^r$ 개 이하이므로, $\mathrm{xc}(P)$ 는 $P$ 의 면의 수의 $\log\_2$ 이상이다[^2]. 정 $n$ 각형은 $n$ 개의 변이 있으므로 $O(\log n)$ 은 상수배를 빼면 최소다.
 
 ## 지수적 하한
 
@@ -94,6 +96,8 @@ $S=\sum_{k=1}^r U_kV^k$ 에서 $U_k$ 는 $U$ 의 $k$ 번째 열, $V^k$ 는 $V$ �
 [^3]: R. K. Martin, "Using separation algorithms to generate mixed integer model reformulations", Operations Research Letters 10 (1991), 119–128.
 [^4]: S. Fiorini, S. Massar, S. Pokutta, H. R. Tiwary, R. de Wolf, "Exponential lower bounds for polytopes in combinatorial optimization", Journal of the ACM 62 (2015), Article 17.
 [^5]: T. Rothvoss, "The matching polytope has exponential extension complexity", Journal of the ACM 64 (2017), Article 41.
+[^6]: A. Ben-Tal, A. Nemirovski, "On polyhedral approximations of the second-order cone", Mathematics of Operations Research 26 (2001), 193–205.
+[^7]: S. Fiorini, T. Rothvoß, H. R. Tiwary, "Extended formulations for polygons", Discrete & Computational Geometry 48 (2012), 658–668.
 
 # 연관 문서
 
