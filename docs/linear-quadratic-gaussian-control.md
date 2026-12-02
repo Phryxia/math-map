@@ -97,6 +97,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [루프 전달 회복](loop-transfer-recovery.md)
 
 #optimization #statistics #linear_algebra
