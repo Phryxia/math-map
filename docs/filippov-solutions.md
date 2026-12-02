@@ -70,6 +70,20 @@ Filippov 해는 하나가 아닐 수 있다. $x'=\mathrm{sign}(x)$, $x(0)=0$ 에
 
 증명의 요지. 두 해 $x,y$ 에 대해 $\frac{d}{dt}\lvert x-y\rvert^2\le 2L\lvert x-y\rvert^2$ 이고, [Grönwall 부등식](gronwall-inequality.md)으로 처음에 같으면 계속 같다.
 
+## 비매끄러운 Lyapunov 함수
+
+[Lyapunov 안정성](lyapunov-stability.md)의 판정은 $V$ 의 기울기와 우변의 내적을 쓰는데, 불연속인 계에서는 $\lvert x\rvert$ 처럼 미분할 수 없는 점이 있는 $V$ 가 자주 필요하다. 그런 점에서는 기울기 대신 [Clarke 준미분](clarke-subdifferential.md) $\partial V(x)$ 를 쓴다.
+
+$V$ 가 국소 Lipschitz 이고 Clarke 의 뜻으로 정칙(regular)이라 하자. 볼록함수는 정칙이다. 그러면 Filippov 해 $x(t)$ 에 대해 $V(x(t))$ 는 절대연속이고, 거의 모든 $t$ 에서 다음이 성립한다[^2].
+
+$$
+\frac{d}{dt}V\bigl(x(t)\bigr)\in\bigcap\_{\xi\in\partial V(x(t))}\xi^{\mathsf T}F\lbrack f\rbrack\bigl(x(t)\bigr)
+$$
+
+$V$ 가 원점에서 $0$ 이고 원점 밖에서 양수이며, 원점 밖에서 우변의 집합의 원소가 모두 음수이면 원점은 점근 안정이다.
+
+직관 절의 $x'=-\mathrm{sign}(x)$ 에 $V(x)=\lvert x\rvert$ 를 쓴다. $x\ne 0$ 에서 우변의 집합은 $\lbrace -1\rbrace$ 이다. $x=0$ 에서는 $\partial V(0)=\lbrack -1,1\rbrack$ 이고 $\xi$ 마다 $\xi\lbrack -1,1\rbrack=\lbrack -\lvert\xi\rvert,\lvert\xi\rvert\rbrack$ 이라 교집합이 $\lbrace 0\rbrace$ 이다. 그래서 $V$ 는 단위 시간마다 $1$ 씩 줄다가 시각 $V(x(0))$ 에 $0$ 이 되고 그 뒤로 $0$ 에 머문다.
+
 # 활용
 
 - [미끄럼 모드 제어](sliding-mode-control.md). 부호 입력을 쓴 폐루프의 해를 Filippov 해로 정하고, 곡면 위의 미끄럼 속도가 등가 입력을 넣은 계의 속도와 같다는 것을 위의 볼록 결합 공식으로 확인한다.
@@ -78,6 +92,7 @@ Filippov 해는 하나가 아닐 수 있다. $x'=\mathrm{sign}(x)$, $x(0)=0$ 에
 - [Kakutani 고정점 정리](kakutani-fixed-point.md). 미분 포함식의 주기해와 평형점의 존재를 집합값 사상의 고정점으로 얻는다.
 
 [^1]: A. F. Filippov, *Differential Equations with Discontinuous Righthand Sides*, Kluwer (1988), 2 장.
+[^2]: D. Shevitz, B. Paden, "Lyapunov stability theory of nonsmooth systems", *IEEE Transactions on Automatic Control* 39 (1994), 1910–1914.
 
 # 연관 문서
 
