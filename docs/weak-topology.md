@@ -60,7 +60,7 @@ $$
 \Vert x\Vert\le\liminf_{n\to\infty}\Vert x_n\Vert
 $$
 
-Hahn–Banach 정리로 $\Vert f\Vert=1$, $f(x)=\Vert x\Vert$ 인 $f$ 를 잡으면 $\Vert x\Vert=\lim f(x_n)\le\liminf\Vert x_n\Vert$ 다. 직관 절의 수열은 $0\lt\sqrt\pi$ 로 등호가 성립하지 않는다. 약하게 수렴하는 수열은 유계이고, 이것은 균등 유계성 원리(uniform boundedness principle)로 증명된다.
+Hahn–Banach 정리로 $\Vert f\Vert=1$, $f(x)=\Vert x\Vert$ 인 $f$ 를 잡으면 $\Vert x\Vert=\lim f(x_n)\le\liminf\Vert x_n\Vert$ 다. 직관 절의 수열은 $0\lt\sqrt\pi$ 로 등호가 성립하지 않는다. 약하게 수렴하는 수열은 유계이고, 이것은 [균등유계성 원리](uniform-boundedness.md)로 증명된다.
 
 ## Mazur 정리
 
