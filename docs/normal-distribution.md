@@ -156,5 +156,6 @@ $$
 
 - [James–Stein 추정량](james-stein-estimator.md)
 - [Stein 방법](stein-method.md)
+- [기회 제약 계획법](chance-constrained-programming.md)
 
 #probability #statistics #analysis
