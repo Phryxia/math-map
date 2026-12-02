@@ -71,7 +71,7 @@ $$
 
 ## 일반화
 
-- 서로 가환인 변환 $T_1,\dots,T_k$ 에서 $\mu(E\cap T_1^{-n}E\cap\cdots\cap T_k^{-n}E)\gt 0$ 인 $n$ 이 존재한다(Furstenberg–Katznelson)[^5]. 대응 원리로 옮기면 $\mathbb Z^d$ 의 양의 상밀도 집합이 모든 유한 모양의 닮은꼴을 포함한다는 다차원 Szemerédi 정리(multidimensional Szemerédi theorem)가 된다.
+- 서로 가환인 변환 $T_1,\dots,T_k$ 에서 $\mu(E\cap T_1^{-n}E\cap\cdots\cap T_k^{-n}E)\gt 0$ 인 $n$ 이 존재한다(Furstenberg–Katznelson)[^5]. 대응 원리로 옮기면 $\mathbb Z^d$ 의 양의 상밀도 집합이 모든 유한 모양의 닮은꼴을 포함한다는 [다차원 Szemerédi 정리](multidimensional-szemeredi-theorem.md)가 된다.
 - 정수 계수이고 상수항이 $0$ 인 다항식 $p_1,\dots,p_k$ 에서 $\mu(E\cap T^{-p_1(n)}E\cap\cdots\cap T^{-p_k(n)}E)\gt 0$ 인 $n$ 이 존재한다(Bergelson–Leibman)[^6].
 
 # 활용
@@ -97,6 +97,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [다차원 Szemerédi 정리](multidimensional-szemeredi-theorem.md)
 
 #measure_theory #combinatorics #number_theory #theorem

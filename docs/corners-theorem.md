@@ -46,7 +46,7 @@ Ajtai–Szemerédi 정리는 등차수열의 Roth 정리를 함의한다.
 
 - [이마 위의 수 모형](number-on-forehead.md). 세 사람의 정확히 N 문제의 비용은 격자를 모서리 없이 색칠하는 데 필요한 색의 수의 로그로 정해지고, Ajtai–Szemerédi 정리에서 그 비용이 $N$ 과 함께 무한히 커진다는 것이 나온다.
 - [Szemerédi 정리](szemeredi-theorem.md)의 다차원 판본. 모서리는 $\mathbb Z^2$ 에서 점 세 개로 된 가장 단순한 모양이고, Furstenberg 와 Katznelson 은 $\mathbb Z^k$ 의 임의의 유한 모양으로 넓혔다.
-- 초그래프 제거 보조정리. 모서리에서 삼각형으로 가는 위의 대응을 $k$ 차원 모양과 $k$ 균등 초그래프로 넓히면 다차원 Szemerédi 정리가 증명된다.
+- 초그래프 제거 보조정리. 모서리에서 삼각형으로 가는 위의 대응을 $k$ 차원 모양과 $k$ 균등 초그래프로 넓히면 [다차원 Szemerédi 정리](multidimensional-szemeredi-theorem.md)가 증명된다.
 
 [^1]: M. Ajtai, E. Szemerédi, "Sets of lattice points that form no squares", *Studia Scientiarum Mathematicarum Hungarica* 9 (1974), 9–11.
 [^2]: J. Solymosi, "Note on a generalization of Roth's theorem", in *Discrete and Computational Geometry*, Algorithms and Combinatorics 25, Springer (2003), 825–827.
@@ -60,6 +60,6 @@ Ajtai–Szemerédi 정리는 등차수열의 Roth 정리를 함의한다.
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [다차원 Szemerédi 정리](multidimensional-szemeredi-theorem.md)
 
 #combinatorics #number_theory #graph_theory
