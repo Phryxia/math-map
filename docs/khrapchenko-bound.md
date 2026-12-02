@@ -66,7 +66,7 @@ $n=2^k$ 이면 이 하한에 등호가 성립한다. $n$ 비트를 반씩 나눈
 
 # 활용
 
-- 공식 크기 하한. 패리티 하한 $n^2$ 은 같은 함수의 상한과 맞는다. J. Håstad 는 Andreev 함수(Andreev's function)의 De Morgan 공식 크기가 $n^{3-o(1)}$ 이상임을, 변수 일부를 무작위로 고정할 때 공식이 줄어드는 비율로 증명했다[^2].
+- 공식 크기 하한. 패리티 하한 $n^2$ 은 같은 함수의 상한과 맞는다. J. Håstad 는 Andreev 함수(Andreev's function)의 De Morgan 공식 크기가 $n^{3-o(1)}$ 이상임을, 변수 일부를 무작위로 고정할 때 공식이 줄어드는 비율인 [공식의 수축 지수](formula-shrinkage.md)로 증명했다[^2].
 - [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)의 공식 크기 판본. 대화 나무의 잎 수 하한을 단색 직사각형 분할의 하한으로 바꾸어 세는 방법의 첫 예다.
 - 양자 적대자 측도. S. Laplante, T. Lee, M. Szegedy 는 이 측도를 양자 질의 하한의 적대자 측도로 넓히고, 같은 직사각형 분할 논법으로 그 제곱이 공식 크기의 하한임을 증명했다[^3].
 
@@ -82,6 +82,6 @@ $n=2^k$ 이면 이 하한에 등호가 성립한다. $n$ 비트를 반씩 나눈
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [공식의 수축 지수](formula-shrinkage.md)
 
 #complexity #computation #combinatorics
