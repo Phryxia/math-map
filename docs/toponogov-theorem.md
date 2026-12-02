@@ -43,7 +43,7 @@ $M$ 이 완비이고 단면곡률이 $\mathrm{sec}\ge\kappa$ 이면 다음 두 �
 
 ## 곡률의 상한
 
-$\mathrm{sec}\le\kappa$ 인 쪽은 부등식이 뒤집혀 삼각형이 비교 삼각형보다 홀쭉하지만, 대역적으로는 단순연결 조건이 필요하다. 단순연결이고 완비이며 $\mathrm{sec}\le0$ 인 다양체에서 모든 측지선 삼각형이 평면 비교 삼각형보다 홀쭉하다는 것은 Cartan–Hadamard 정리의 상황에서 성립하고, 이 성질을 공리로 삼은 거리 공간이 **CAT**(0) 공간(Cartan–Alexandrov–Toponogov space)이다.
+$\mathrm{sec}\le\kappa$ 인 쪽은 부등식이 뒤집혀 삼각형이 비교 삼각형보다 홀쭉하지만, 대역적으로는 단순연결 조건이 필요하다. 단순연결이고 완비이며 $\mathrm{sec}\le0$ 인 다양체에서 모든 측지선 삼각형이 평면 비교 삼각형보다 홀쭉하다는 것은 Cartan–Hadamard 정리의 상황에서 성립하고, 이 성질을 공리로 삼은 거리 공간이 [CAT(0) 공간](cat0-spaces.md)(Cartan–Alexandrov–Toponogov space)이다.
 
 [^1]: Jeff Cheeger, David G. Ebin, *Comparison Theorems in Riemannian Geometry*, North-Holland, 1975, 2 장.
 
@@ -62,6 +62,6 @@ $\mathrm{sec}\le\kappa$ 인 쪽은 부등식이 뒤집혀 삼각형이 비교 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [CAT(0) 공간](cat0-spaces.md)
 
 #differential_geometry #topology
