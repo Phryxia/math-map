@@ -61,7 +61,7 @@ $k_F$ 는 면 $F$ 의 변의 수이고, 변이 $k_F$ 개인 면의 모퉁이에�
 # 활용
 
 - [강성 이론](rigidity-theory.md). 볼록 단체 다면체의 그래프는 3 차원에서 막대-관절 틀로서 강성이고, Gluck 의 일반 강성 정리가 이것을 볼록하지 않은 단체 다면체의 일반 배치로 넓힌다.
-- 다면체의 복원. 전개도에서 접어 만든 볼록 다면체는 면을 붙이는 방식이 정해지면 하나뿐이다. Alexandrov 정리(Alexandrov's theorem)는 붙이는 방식이 주어졌을 때 볼록 다면체가 있는 조건을 준다.
+- 다면체의 복원. 전개도에서 접어 만든 볼록 다면체는 면을 붙이는 방식이 정해지면 하나뿐이다. [Alexandrov 다면체 정리](alexandrov-polyhedron-theorem.md)는 붙이는 방식이 주어졌을 때 볼록 다면체가 있는 조건을 준다.
 
 [^1]: A.-L. Cauchy, "Sur les polygones et polyèdres. Second mémoire", *Journal de l'École Polytechnique* 9 (1813), 87–98.
 [^2]: M. Aigner, G. M. Ziegler, *Proofs from THE BOOK*, 6th ed., Springer, 2018, "Cauchy's rigidity theorem" 장.
@@ -76,6 +76,6 @@ $k_F$ 는 면 $F$ 의 변의 수이고, 변이 $k_F$ 개인 면의 모퉁이에�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Alexandrov 다면체 정리](alexandrov-polyhedron-theorem.md)
 
 #optimization #combinatorics #graph_theory
