@@ -84,6 +84,6 @@ $\mathbb F\_n$ 과 $\mathbb F\_m$ 이 미분동형일 필요충분조건은 $n\e
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Horikawa 곡면](horikawa-surfaces.md)
 
 #algebra #differential_geometry #combinatorics

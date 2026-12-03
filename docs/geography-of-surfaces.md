@@ -58,7 +58,7 @@ $$
 
 사상의 차수가 $2$ 이상이면 $K^2\ge 2(p_g-2)$ 이다. 사상이 쌍유리이면 Castelnuovo 의 부등식으로 $K^2\ge 3p_g-7$ 이고, $p_g\ge 3$ 에서 이 값은 $2p_g-4$ 이상이다. 상이 곡선인 경우에도 같은 부등식이 성립한다[^1].
 
-등호 $K^2=2p_g-4$ 를 만족하는 곡면은 표준 사상이 유리곡면 위의 이중 덮개이고, Horikawa 가 이 곡면들을 분류했다[^2].
+등호 $K^2=2p_g-4$ 를 만족하는 곡면은 표준 사상이 유리곡면 위의 이중 덮개이고, Horikawa 가 이 곡면들을 분류했다[^2]. 이 곡면들을 [Horikawa 곡면](horikawa-surfaces.md)이라 한다.
 
 ## Bogomolov–Miyaoka–Yau 부등식
 
@@ -105,6 +105,6 @@ Persson 은 $2\chi-6\le K^2\le 8\chi$ 를 만족하는 정수 쌍의 대부분�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Horikawa 곡면](horikawa-surfaces.md)
 
 #complex_analysis #algebra #topology #differential_geometry
