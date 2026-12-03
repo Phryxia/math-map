@@ -62,6 +62,7 @@ $n=q^m-1$ 이면 $\mathbb F\_{q^m}$ 위에서 $c(\beta^j)=0$ ($j=b,\dots,b+\delt
 ## 선수지식
 
 - [Reed–Solomon 부호](reed-solomon-codes.md)
+- [Vandermonde 행렬](vandermonde-matrices.md)
 
 ## 더 알아보기
 

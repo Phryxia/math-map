@@ -106,5 +106,6 @@ Vandermonde 연립방정식은 일반 [Gauss 소거법](gaussian-elimination.md)
 ## 더 알아보기
 
 - [선형 점화식](linear-recurrences.md)
+- [BCH 부호](bch-codes.md)
 
 #linear_algebra #algebra #algorithms

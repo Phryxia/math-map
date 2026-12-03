@@ -118,7 +118,7 @@ $$
 
 ### Schur 다항식
 
-$\mathfrak{gl}\_n$ 에서 $e^{\varepsilon_i}=x_i$ 로 두면 $W=S_n$ 이고 분모가 Vandermonde [행렬식](determinants.md)이 되어 지표 공식이 [Schur 다항식](schur-polynomials.md)의 bialternant 공식이 된다.
+$\mathfrak{gl}\_n$ 에서 $e^{\varepsilon_i}=x_i$ 로 두면 $W=S_n$ 이고 분모가 [Vandermonde 행렬식](vandermonde-matrices.md)이 되어 지표 공식이 [Schur 다항식](schur-polynomials.md)의 bialternant 공식이 된다.
 
 $$
 s_\lambda(x_1,\dots,x_n)=\frac{\det\negthinspace\big(x_i^{\lambda_j+n-j}\big)}{\det\negthinspace\big(x_i^{n-j}\big)}
