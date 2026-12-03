@@ -84,6 +84,8 @@ $$
 
 - 최소제곱. [선형회귀](linear-regression.md)의 정규방정식 $A^{\mathsf T}Ax=A^{\mathsf T}b$ 의 계수 행렬은 설계 행렬의 열들의 Gram 행렬이고, 열이 일차독립이면 가역이라 해가 하나다.
 - 핵 방법. [재생핵 Hilbert 공간](reproducing-kernel-hilbert-space.md)의 양의 정부호 핵은 모든 유한 점 집합에서 핵 값을 늘어놓은 행렬이 Gram 행렬인 함수다.
+- 방사형 핵. [Schoenberg 정리](schoenberg-theorem.md)는 거리의 함수로 정한 핵의 Gram 행렬이 모든 차원과 모든 점 배치에서 양의 준정부호일 조건을 완전 단조성으로 정한다.
+- 통신을 줄인 반복법. [s 단계 공액기울기법](s-step-conjugate-gradient.md)은 내적 여러 개를 Krylov 기저의 Gram 행렬 하나로 모아 전역 축약을 한 번만 한다.
 - 격자의 부피. [격자](lattices.md)의 기저로 만든 Gram 행렬의 행렬식의 제곱근이 기본 영역의 부피다.
 - 가제어성. [가제어성](controllability.md)의 가제어성 Gram 행렬은 행렬 $\lbrack B\quad AB\quad\cdots\rbrack$ 의 행벡터들의 Gram 행렬이고, 가역인 것이 가제어성과 동치다.
 - 등각 직선. [등각 직선](equiangular-lines.md)의 개수 상한은 단위 벡터들의 Gram 행렬의 계수가 공간의 차원 이하라는 데서 나온다.
@@ -98,6 +100,8 @@ $$
 ## 더 알아보기
 
 - [유한 프레임](finite-frames.md)
+- [Schoenberg 정리](schoenberg-theorem.md)
+- [s 단계 공액기울기법](s-step-conjugate-gradient.md)
 - [등각 직선](equiangular-lines.md)
 
 #linear_algebra #analysis #functional_analysis

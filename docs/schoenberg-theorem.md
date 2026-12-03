@@ -62,6 +62,7 @@ Schoenberg 는 거리 공간 $(X,\rho)$ 가 [Hilbert 공간](hilbert-spaces.md)�
 
 - [완전 단조 함수](completely-monotone-functions.md)
 - [재생핵 Hilbert 공간](reproducing-kernel-hilbert-space.md)
+- [Gram 행렬](gram-matrix.md)
 
 ## 더 알아보기
 

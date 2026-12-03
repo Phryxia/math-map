@@ -120,6 +120,7 @@ $A^jr$ 은 $j$ 가 커지면 절댓값이 가장 큰 [고윳값](eigenvalues.md)
 ## 선수지식
 
 - [공액기울기법](conjugate-gradient.md)
+- [Gram 행렬](gram-matrix.md)
 
 ## 더 알아보기
 
