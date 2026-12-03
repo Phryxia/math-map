@@ -82,7 +82,7 @@ $i$ 가 있으므로 $A$ 와 반대대수가 동형이고 왼쪽 가군의 분�
 
 ## Hecke 대수
 
-$A$ 형 Hecke 대수의 Kazhdan–Lusztig 기저가 세포 기저이고, 이 사실이 세포대수라는 이름의 유래다[^1]. 매개변수가 $1$ 의 거듭제곱근일 때 기약 가군의 수가 줄어드는 것을 $\Lambda_0$ 가 작아지는 것으로 센다.
+$A$ 형 [Hecke 대수](iwahori-hecke-algebras.md)의 Kazhdan–Lusztig 기저가 세포 기저이고, 이 사실이 세포대수라는 이름의 유래다[^1]. 매개변수가 $1$ 의 거듭제곱근일 때 기약 가군의 수가 줄어드는 것을 $\Lambda_0$ 가 작아지는 것으로 센다.
 
 [^1]: 원논문은 J. Graham, G. Lehrer, *Cellular algebras*, Invent. Math. **123** (1996), 1–34. 도형 대수의 세포 구조와 Hecke 대수의 예가 같은 논문에 있다.
 
