@@ -97,6 +97,7 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [유한 프레임](finite-frames.md)
+- [등각 직선](equiangular-lines.md)
 
 #linear_algebra #analysis #functional_analysis

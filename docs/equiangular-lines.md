@@ -86,6 +86,7 @@ $$
 
 - [스펙트럼 정리](spectral-theorem.md)
 - [회의 행렬](conference-matrices.md)
+- [Gram 행렬](gram-matrix.md)
 
 ## 더 알아보기
 

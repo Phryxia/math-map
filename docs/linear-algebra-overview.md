@@ -63,7 +63,7 @@ graph TD
   - [Gershgorin 원판 정리](gershgorin-circle-theorem.md): 고윳값이 대각성분 중심, 비대각 절댓값 합 반지름의 원판들 안에 있다는 정리, Levy–Desplanques 정리와 성분별 개수, 대각 닮음
 - [내적 공간](inner-product-spaces.md): 길이와 각도를 정하는 양의 정부호 쌍선형 형식
   - [Cauchy–Schwarz 부등식](cauchy-schwarz.md): 내적의 절댓값이 노름의 곱을 넘지 않는다는 부등식, 각의 정의와 삼각부등식의 근거
-  - [Gram 행렬](gram-matrix.md): 벡터들의 내적을 늘어놓은 행렬, 양의 반정부호성과 일차독립 판정, 행렬식이 평행체 부피의 제곱이라는 것과 Hadamard 부등식
+- [Gram 행렬](gram-matrix.md): 벡터들의 내적을 늘어놓은 행렬, 양의 반정부호성과 일차독립 판정, 행렬식이 평행체 부피의 제곱이라는 것과 Hadamard 부등식
 - [벡터곱](cross-product.md): 3 차원 벡터 둘에 수직이고 길이가 평행사변형의 넓이인 벡터, Lagrange 항등식과 오른손 방향, 스칼라 삼중곱과 부피, Jacobi 항등식과 so(3)
 - [직교행렬](orthogonal-matrices.md): 전치가 역행렬인 행렬, 내적과 길이의 보존, 행렬식 ±1, 평면의 회전과 반사, 공간 회전의 축, 유니터리 행렬
   - [Euler 회전 정리](euler-rotation-theorem.md): 공간의 회전이 한 축 둘레의 회전이라는 정리, 대각합으로 구하는 각, Rodrigues 공식, 합성의 비가환성, 사원수 표현
