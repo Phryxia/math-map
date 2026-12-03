@@ -135,7 +135,7 @@ function fib(n: number): [bigint, bigint] {
 
 ## 선수지식
 
-- [생성함수](generating-functions.md)
+- [선형 점화식](linear-recurrences.md)
 
 ## 더 알아보기
 

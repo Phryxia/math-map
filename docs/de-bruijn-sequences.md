@@ -74,7 +74,7 @@ function deBruijn(k: number, n: number): number[] {
 
 ## 최대 길이 선형 귀환 수열
 
-[유한체](finite-fields.md) $\mathbb F_2$ 위의 차수 $n$ 원시 다항식으로 다음 선형 점화식을 정한다.
+[유한체](finite-fields.md) $\mathbb F_2$ 위의 차수 $n$ 원시 다항식으로 다음 [선형 점화식](linear-recurrences.md)을 정한다.
 
 $$
 s_{i+n}=c_{n-1}s_{i+n-1}+\cdots+c_0s_i

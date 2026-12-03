@@ -89,7 +89,7 @@ $$
 # 활용
 
 - 지수평활. 통계의 지수평활(exponential smoothing)은 직관 절의 1차 IIR 필터다. 무작위 보행에 측정 잡음이 붙은 모형에서 [Kalman 필터](kalman-filter.md)의 정상 상태가 이 필터다.
-- 선형 점화식. [Fibonacci 수](fibonacci-numbers.md)의 점화식 $F_n=F_{n-1}+F_{n-2}$ 는 $a_1=a_2=-1$ 인 IIR 필터에 단위 임펄스를 넣은 것이고, 극 $(1\pm\sqrt5)/2$ 가운데 하나가 단위원 밖에 있어 출력이 커진다.
+- [선형 점화식](linear-recurrences.md). [Fibonacci 수](fibonacci-numbers.md)의 점화식 $F_n=F_{n-1}+F_{n-2}$ 는 $a_1=a_2=-1$ 인 IIR 필터에 단위 임펄스를 넣은 것이고, 극 $(1\pm\sqrt5)/2$ 가운데 하나가 단위원 밖에 있어 출력이 커진다.
 - 오디오. 등화기(equalizer), 공진기, 잔향 처리를 2차 구간의 직렬 연결로 구현한다.
 - 제어. 디지털 제어기는 연속시간 제어기를 쌍일차 변환으로 옮긴 IIR 필터로 구현한다.
 

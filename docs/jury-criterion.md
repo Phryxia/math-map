@@ -18,7 +18,7 @@ Jury 판정법은 다항식의 차수를 하나씩 줄이는 계산을 되풀이
 
 ## Schur 안정
 
-실계수 다항식의 근이 모두 열린 단위원판 $\vert z\vert\lt 1$ 안에 있으면 **Schur 안정(Schur stable)** 이라 한다. 선형 점화식과 이산시간 계 $x\_{k+1}=Ax\_k$ 가 $0$ 으로 가는 것은 특성다항식이 Schur 안정인 것이다.
+실계수 다항식의 근이 모두 열린 단위원판 $\vert z\vert\lt 1$ 안에 있으면 **Schur 안정(Schur stable)** 이라 한다. [선형 점화식](linear-recurrences.md)과 이산시간 계 $x\_{k+1}=Ax\_k$ 가 $0$ 으로 가는 것은 특성다항식이 Schur 안정인 것이다.
 
 ## 뒤집은 다항식과 줄인 다항식
 

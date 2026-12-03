@@ -70,7 +70,7 @@ $a/(x-c)^j$ 의 원시함수는 $j=1$ 이면 로그, $j\ge 2$ 이면 $(x-c)^{1-j
 
 - [생성함수](generating-functions.md)의 계수 추출. [Fibonacci 수](fibonacci-numbers.md)의 생성함수 $x/(1-x-x^2)$ 의 분모를 $(1-\varphi x)(1-\psi x)$ 로 인수분해해 두 항으로 나누면, 각 항이 등비급수이므로 $F_n=(\varphi^n-\psi^n)/\sqrt5$ 가 나온다.
 - [z 변환](z-transform.md)과 [Laplace 변환](laplace-transform.md)의 역변환. 유리함수를 부분분수로 나누면 각 항의 역변환이 지수 수열이나 지수함수다.
-- 선형 점화식과 상수계수 선형 미분방정식의 해. 특성다항식의 근마다 해의 한 항이 대응하고, 중근은 거듭제곱의 항으로 나타난다.
+- [선형 점화식](linear-recurrences.md)과 상수계수 선형 미분방정식의 해. 특성다항식의 근마다 해의 한 항이 대응하고, 중근은 거듭제곱의 항으로 나타난다.
 
 [^1]: M. Spivak, *Calculus*, 4th ed., Publish or Perish, 2008, 19 장.
 
