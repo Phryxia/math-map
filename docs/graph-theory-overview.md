@@ -44,6 +44,7 @@ graph TD
 - [그래프](graphs.md): 정점과 간선, 차수, 경로와 연결성
   - [König 보조정리](konig-lemma.md): 자식이 유한 개인 무한 나무에 끝없는 가지가 있다는 정리, 유한 부분의 칠하기를 마디로 하는 나무, 차수가 유한한 연결 무한 그래프의 무한한 길, 곱공간의 콤팩트성, ACA₀ 와의 동치
   - [Cayley 공식](cayley-formula.md): 이름 붙은 나무가 nⁿ⁻² 개라는 정리, Prüfer 부호와 차수 분포
+  - [강성 이론](rigidity-theory.md): 막대-관절 틀이 막대 길이를 지킨 채 움직이는지 정하는 이론, 무한소 운동과 강성 행렬의 계수 dn − C(d+1, 2), 평면의 2n − 3 셈 조건을 쓰는 Laman 정리, 3 차원의 두 바나나 반례, 단체 다면체 그래프의 강성. 선형대수 개관의 선형사상을 먼저 읽는다
 - [그래프 탐색](graph-search.md): DFS(depth-first search)와 BFS(breadth-first search), 탐색 트리와 간선 분류, 강연결성분
 - [위상정렬](topological-sort.md): 방향 비순환 그래프(directed acyclic graph, DAG)의 정점을 간선 방향과 맞는 한 줄로 놓는 순서
   - [강연결성분](strongly-connected-components.md): 서로 오갈 수 있는 정점의 동치류와 그 응축이 DAG 라는 정리, 종료 시각으로 성분의 순서를 정하는 Kosaraju 알고리즘과 DFS 한 번의 Tarjan 알고리즘, 2-SAT 판정

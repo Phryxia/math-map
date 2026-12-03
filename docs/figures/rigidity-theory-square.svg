@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 210" width="460" height="210">
+  <rect x="0" y="0" width="460" height="210" fill="#ffffff"/>
+  <g stroke="#999999" stroke-width="2" stroke-dasharray="6 4" fill="none">
+    <line x1="40" y1="170" x2="160" y2="170"/>
+    <line x1="160" y1="170" x2="210" y2="60"/>
+    <line x1="210" y1="60" x2="90" y2="60"/>
+    <line x1="90" y1="60" x2="40" y2="170"/>
+  </g>
+  <g stroke="#222222" stroke-width="3" fill="none">
+    <line x1="40" y1="170" x2="160" y2="170"/>
+    <line x1="160" y1="170" x2="160" y2="50"/>
+    <line x1="160" y1="50" x2="40" y2="50"/>
+    <line x1="40" y1="50" x2="40" y2="170"/>
+    <line x1="290" y1="170" x2="410" y2="170"/>
+    <line x1="410" y1="170" x2="410" y2="50"/>
+    <line x1="410" y1="50" x2="290" y2="50"/>
+    <line x1="290" y1="50" x2="290" y2="170"/>
+    <line x1="290" y1="170" x2="410" y2="50"/>
+  </g>
+  <g fill="#222222">
+    <circle cx="40" cy="170" r="5"/>
+    <circle cx="160" cy="170" r="5"/>
+    <circle cx="160" cy="50" r="5"/>
+    <circle cx="40" cy="50" r="5"/>
+    <circle cx="290" cy="170" r="5"/>
+    <circle cx="410" cy="170" r="5"/>
+    <circle cx="410" cy="50" r="5"/>
+    <circle cx="290" cy="50" r="5"/>
+  </g>
+  <g fill="#999999">
+    <circle cx="210" cy="60" r="4"/>
+    <circle cx="90" cy="60" r="4"/>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#222222">
+    <text x="22" y="192">1</text>
+    <text x="162" y="192">2</text>
+    <text x="166" y="44">3</text>
+    <text x="22" y="44">4</text>
+    <text x="272" y="192">1</text>
+    <text x="414" y="192">2</text>
+    <text x="414" y="44">3</text>
+    <text x="272" y="44">4</text>
+  </g>
+</svg>

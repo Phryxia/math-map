@@ -117,6 +117,7 @@ $$
 - [이산 Fourier 변환](fourier.md)
 - [Markov 연쇄](markov-chains.md)
 - [그래프 Laplacian](graph-laplacian.md)
+- [강성 이론](rigidity-theory.md)
 - [선형계획법](linear-programming.md)
 
 ### 구조로 확장
