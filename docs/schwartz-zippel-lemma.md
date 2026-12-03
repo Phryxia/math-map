@@ -26,7 +26,7 @@ $$
 
 이다. 확률은 [유한 확률 공간](probability.md) $S^n$ 위의 [균등분포](uniform-distribution.md)로 잰다. 세는 꼴로 쓰면 $S^n$ 안의 $f$ 의 근은 많아야 $d\lvert S\rvert^{n-1}$ 개다. J. T. Schwartz 와 R. Zippel 이 각각 발표했고[^1][^2], R. A. DeMillo 와 R. J. Lipton 이 그보다 앞서 같은 꼴의 상한을 증명했다[^3].
 
-$f=x_1-x_2$, $S=\lbrace 1,\dots,100\rbrace$ 이면 $d=1$ 이고, $f(r_1,r_2)=0$ 은 $r_1=r_2$ 일 때뿐이라 확률이 정확히 $1/100$ 이다. 직관의 $n=2$ 인 Vandermonde 행렬에서는 $\det V=x_2-x_1$ 이 오른쪽 곱과 같아 $f$ 가 영다항식이다.
+$f=x_1-x_2$, $S=\lbrace 1,\dots,100\rbrace$ 이면 $d=1$ 이고, $f(r_1,r_2)=0$ 은 $r_1=r_2$ 일 때뿐이라 확률이 정확히 $1/100$ 이다. 직관의 $n=2$ 인 [Vandermonde 행렬](vandermonde-matrices.md)에서는 $\det V=x_2-x_1$ 이 오른쪽 곱과 같아 $f$ 가 영다항식이다.
 
 ## 다항식 항등 판정
 

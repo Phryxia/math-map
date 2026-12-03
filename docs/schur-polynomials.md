@@ -50,7 +50,7 @@ $$
 s_\lambda(x_1,\dots,x_n)=\frac{\det\negthinspace\big(x_i^{\lambda_j+n-j}\big)\_{1\le i,j\le n}}{\det\negthinspace\big(x_i^{n-j}\big)\_{1\le i,j\le n}}
 $$
 
-이다. 분모는 Vandermonde 행렬식(Vandermonde determinant)이고, 분자와 분모가 모두 교대다항식이라 이 식을 bialternant 공식(bialternant formula)이라 한다. $\ell(\lambda)\lt n$ 이면 $\lambda_j=0$ 을 채운다. $\lambda=(2,1)$, $n=2$ 이면 분자가 $x_1^3x_2-x_1x_2^3$ 이고 분모가 $x_1-x_2$ 라서 $s_{(2,1)}=x_1^2x_2+x_1x_2^2$ 이다.
+이다. 분모는 [Vandermonde 행렬식](vandermonde-matrices.md)이고, 분자와 분모가 모두 교대다항식이라 이 식을 bialternant 공식(bialternant formula)이라 한다. $\ell(\lambda)\lt n$ 이면 $\lambda_j=0$ 을 채운다. $\lambda=(2,1)$, $n=2$ 이면 분자가 $x_1^3x_2-x_1x_2^3$ 이고 분모가 $x_1-x_2$ 라서 $s_{(2,1)}=x_1^2x_2+x_1x_2^2$ 이다.
 
 ## Kostka 수
 
