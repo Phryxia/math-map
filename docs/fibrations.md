@@ -95,5 +95,6 @@ $$
 - [스펙트럼 수열](spectral-sequences.md)
 - [Leray–Hirsch 정리](leray-hirsch-theorem.md)
 - [Milnor 올화](milnor-fibration.md)
+- [올이 있는 매듭](fibered-knots.md)
 
 #algebraic_topology #topology

@@ -139,7 +139,7 @@ graph TD
   - [Hopf 불변량](hopf-invariant.md): 차원이 다른 구면 사이의 사상에 붙는 정수
   - [스펙트럼 수열](spectral-sequences.md): 페이지를 차례로 고쳐 가며 코호몰로지를 계산하는 도구
   - [Leray–Hirsch 정리](leray-hirsch-theorem.md): 올의 코호몰로지류가 전체공간으로 늘어나면 다발의 코호몰로지가 밑공간과 올의 텐서곱과 가군으로 같다는 정리, 사영다발 공식
-  - [Milnor 올화](milnor-fibration.md): 고립 특이점의 매듭 여집합을 함숫값의 편각으로 가른 올다발, Milnor 올과 모노드로미, 구 μ 개의 한 점 합과의 호모토피 동치, 모노드로미의 특성다항식인 Alexander 다항식, 올이 있는 매듭, Brieskorn 구면. 먼저 평면 곡선 특이점(대수 개관)을 읽는다
+  - [Milnor 올화](milnor-fibration.md): 고립 특이점의 매듭 여집합을 함숫값의 편각으로 가른 올다발, Milnor 올과 모노드로미, 구 μ 개의 한 점 합과의 호모토피 동치, 모노드로미의 특성다항식인 Alexander 다항식, Brieskorn 구면. 먼저 평면 곡선 특이점(대수 개관)을 읽는다
 - [단순 집합](simplicial-sets.md): 차수마다 단체의 집합과 면 사상을 적은 조합적 자료
   - [Kan 복합체](kan-complexes.md): 모든 뿔이 채워지는 단순 집합, 호모토피를 자료 안에서 끝낸다
 - [Steenrod 연산](steenrod-operations.md): 현수를 지나도 남는 코호몰로지 연산, Adem 관계
@@ -186,6 +186,7 @@ graph TD
   - [Teichmüller 공간](teichmuller-space.md): 같은 곡면 위 복소구조의 모듈라이
 - [매듭 불변량](knot-invariants.md): 도식 조작에 변하지 않는 양, 매듭군과 Jones 다항식
   - [Alexander 다항식](alexander-polynomial.md): Seifert 곡면 위 곡선의 꼬임수로 만든 행렬의 행렬식, Conway 관계와 종수의 하한
+    - [올이 있는 매듭](fibered-knots.md): 여집합이 원 위의 곡면다발인 매듭, 올 곡면과 모노드로미, 모노드로미의 특성다항식인 Alexander 다항식과 5₂ 의 판정, Stallings 올화 정리, 8자 매듭, Nielsen–Thurston 분류와 여집합의 기하
   - [원환면 매듭](torus-knots.md): 원환면 위 류 (p, q) 의 곧은 고리가 만드는 매듭, 삼엽매듭 T₂,₃, Seifert–van Kampen 으로 계산한 매듭군, Alexander 다항식의 닫힌 식, 종수와 풀기 수 (p−1)(q−1)/2
   - [땋임군](braid-groups.md): 가닥을 꼬는 조작이 이루는 유한표시군
   - [Khovanov 호몰로지](khovanov-homology.md): 상태합을 사슬복합체로 올려 얻는 매듭 불변량
