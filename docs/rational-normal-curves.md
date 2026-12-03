@@ -64,7 +64,7 @@ $d=2$ 이면 일반적인 위치의 다섯 점을 지나는 원뿔곡선이 하�
 
 # 활용
 
-- 최소 차수 다양체. 초평면에 들지 않는 기약 다양체 $X\subset\mathbb P^n$ 은 $\deg X\ge\mathrm{codim}\thinspace X+1$ 이고, 등호인 것은 이차 초곡면, 유리 정규 두루마리, Veronese 곡면과 그 원뿔이다. 유리 정규 곡선이 곡선의 경우다.
+- [최소 차수 다양체](varieties-of-minimal-degree.md). 초평면에 들지 않는 기약 다양체 $X\subset\mathbb P^n$ 은 $\deg X\ge\mathrm{codim}\thinspace X+1$ 이고, 등호인 것은 이차 초곡면, 유리 정규 두루마리, Veronese 곡면과 그 원뿔이다. 유리 정규 곡선이 곡선의 경우다.
 - [Horikawa 곡면](horikawa-surfaces.md). 표준 사상의 상이 최소 차수 곡면이고, 유리 정규 두루마리의 단면이 유리 정규 곡선이다.
 - 모멘트 곡선. 실수 $t$ 에 $(t,t^2,\dots,t^d)$ 를 대응시킨 곡선은 이 곡선의 아핀 부분이고, 이 곡선 위의 점들의 볼록 껍질이 순환 다면체다.
 
@@ -79,6 +79,6 @@ $d=2$ 이면 일반적인 위치의 다섯 점을 지나는 원뿔곡선이 하�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [최소 차수 다양체](varieties-of-minimal-degree.md)
 
 #algebra #ring_theory #combinatorics
