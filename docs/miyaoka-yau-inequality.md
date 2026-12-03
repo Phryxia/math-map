@@ -56,7 +56,7 @@ $$
 
 # 활용
 
-- 곡면의 Chern 수 분포. 극소 일반형 곡면의 Chern 수는 $c_1^2\gt 0$ 과 Noether 부등식(Noether inequality)과 Miyaoka–Yau 부등식이 둘러싼 영역 안에 있다. 이 영역의 어느 점에 곡면이 있는지 묻는 문제를 곡면의 지리(geography of surfaces)라 한다.
+- 곡면의 Chern 수 분포. 극소 일반형 곡면의 Chern 수는 $c_1^2\gt 0$ 과 Noether 부등식(Noether inequality)과 Miyaoka–Yau 부등식이 둘러싼 영역 안에 있다. 이 영역의 어느 점에 곡면이 있는지 묻는 문제를 [곡면의 지리](geography-of-surfaces.md)라 한다.
 - 가짜 사영평면. $c_1^2=9$, $c_2=3$ 이고 $\mathbb{CP}^2$ 와 Betti 수가 같은 일반형 곡면을 가짜 사영평면(fake projective plane)이라 한다. 등호 조건에 따라 가짜 사영평면은 공의 몫이고, Mumford 가 첫 예를 만들었고 Prasad–Yeung 이 분류했다.[^3][^4]
 
 [^1]: Shing-Tung Yau, "Calabi's conjecture and some new results in algebraic geometry", *Proceedings of the National Academy of Sciences USA* **74** (1977), 1798–1799.
@@ -73,6 +73,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [곡면의 지리](geography-of-surfaces.md)
 
 #differential_geometry #complex_analysis #topology

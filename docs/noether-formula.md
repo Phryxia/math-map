@@ -79,7 +79,7 @@ $D=0$ 이면 등식이 자명하고, Noether 공식은 이 식의 상수항을 �
 # 활용
 
 - 곡면의 불변량 계산. K3 곡면, Enriques 곡면, [타원 곡면](elliptic-surfaces.md)에서 $\chi$ 와 $e$ 사이를 오갈 때 쓴다. 타원 곡면에서는 $K^2=0$ 이라 $e=12\chi$ 이다.
-- 곡면의 지리. 일반형 극소 곡면의 $(K^2,e)$ 가 놓일 수 있는 범위를 [Miyaoka–Yau 부등식](miyaoka-yau-inequality.md) $K^2\le 3e$ 와 함께 정한다. Noether 공식이 $K^2+e$ 를 $12$ 의 배수로 묶는다.
+- [곡면의 지리](geography-of-surfaces.md). 일반형 극소 곡면의 $(K^2,e)$ 가 놓일 수 있는 범위를 [Miyaoka–Yau 부등식](miyaoka-yau-inequality.md) $K^2\le 3e$ 와 함께 정한다. Noether 공식이 $K^2+e$ 를 $12$ 의 배수로 묶는다.
 - 산술 곡면. [Arakelov 기하](arakelov-geometry.md)에서 Faltings 가 산술 곡면 위에 같은 꼴의 공식을 증명했다.
 
 [^1]: W. Barth, K. Hulek, C. Peters and A. Van de Ven, *Compact Complex Surfaces*, 2nd ed., Springer, 2004, Chapter I.
@@ -92,6 +92,6 @@ $D=0$ 이면 등식이 자명하고, Noether 공식은 이 식의 상수항을 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [곡면의 지리](geography-of-surfaces.md)
 
 #complex_analysis #algebraic_topology #algebra
