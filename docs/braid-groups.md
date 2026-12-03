@@ -142,6 +142,18 @@ Lawrence–Krammer 표현(Lawrence–Krammer representation)은 모든 $n$ 에 �
 
 $B_n$ 의 낱말 문제(word problem)는 [Garside 정규형](garside-normal-form.md), 곧 양의 땋임 반군과 기본 땋임 $\Delta$ 로 다항시간에 풀린다. 켤레 문제(conjugacy problem)도 초정상 집합(super summit set)으로 풀리지만 복잡도가 크다. 이 난이도가 한때 땋임군 기반 암호의 근거로 제안되었으나, 이후 길이 기반 공격이 개발되어 실용적 안전성은 부정적으로 평가된다.
 
+## Dehornoy 순서
+
+$\sigma_1^{\pm1},\dots,\sigma\_{n-1}^{\pm1}$ 로 된 낱말에서 나타나는 생성원 가운데 번호가 가장 작은 것이 $\sigma_i$ 이고 $\sigma_i$ 가 양의 지수로만 나타나면, 그 낱말을 $\sigma_i$ 양(σᵢ-positive)이라 한다. 땋임 $\beta$ 를 나타내는 낱말 가운데 어떤 $i$ 에 대해 $\sigma_i$ 양인 것이 있으면 $\beta$ 를 **σ 양(σ-positive)** 이라 한다.
+
+$B_3$ 에서 $\sigma_2\sigma_1\sigma_2^{-1}$ 은 $\sigma_1$ 이 양의 지수로만 나타나므로 $\sigma_1$ 양이다. 땋임 관계로 같은 땋임을 $\sigma_1^{-1}\sigma_2\sigma_1$ 로도 쓸 수 있고, 이 낱말에는 $\sigma_1$ 이 두 부호로 나타난다. 그래서 σ 양인지는 낱말 하나만 보고 정할 수 없다.
+
+> **정리.** 모든 땋임은 항등원, σ 양, 역원이 σ 양인 것 가운데 정확히 하나다[^3].
+
+$\beta^{-1}\gamma$ 가 σ 양일 때 $\beta\lt\gamma$ 로 두면 이 정리로 $B_n$ 위의 전순서가 되고, 왼쪽 곱으로 보존된다. 이것을 **Dehornoy 순서(Dehornoy ordering)** 라 한다. 그래서 $B_n$ 은 [좌순서 군](left-orderable-groups.md)이고, 위수가 유한한 원소는 항등원뿐이며 군환 $\mathbb Z\lbrack B_n\rbrack$ 에 영인자가 없다.
+
+$n\ge 3$ 이면 이 순서는 오른쪽 곱으로 보존되지 않고, $B_n$ 에는 양쪽 곱으로 보존되는 순서가 없다. $\Delta=\sigma_1\sigma_2\sigma_1$ 은 $\Delta\sigma_1\Delta^{-1}=\sigma_2$ 를 만족하므로 $x=\sigma_1\sigma_2^{-1}$ 의 켤레 $\Delta x\Delta^{-1}=\sigma_2\sigma_1^{-1}$ 이 $x^{-1}$ 이다. $x$ 는 $\sigma_1$ 양인 낱말이라 항등원이 아니다. 양쪽 순서에서는 $1$ 보다 큰 원소의 켤레도 $1$ 보다 큰데, $x$ 와 $x^{-1}$ 가운데 $1$ 보다 큰 쪽의 켤레가 다른 쪽이므로 모순이다.
+
 ## Yang–Baxter 방정식
 
 다음 관계는 Yang–Baxter 방정식(Yang–Baxter equation)의 군론적 형태다.
@@ -175,6 +187,7 @@ $B_n$ 이 구멍 뚫린 원판의 사상류군이므로 [곡면의 분류](class
 
 [^1]: J. Birman, *Braids, Links, and Mapping Class Groups*, Ann. of Math. Studies 82 (1974) 가 표준 참고서다. Markov 정리의 현대적 증명은 P. Traczyk 과 N. Weinberg 의 짧은 논법이 널리 쓰인다. 선형성은 S. Bigelow, *Braid groups are linear*, J. Amer. Math. Soc. **14** (2001) 와 D. Krammer, *Braid groups are linear*, Ann. of Math. **155** (2002).
 [^2]: S. Bigelow, *The Burau representation is not faithful for n = 5*, Geometry & Topology **3** (1999), 397–404. 이 논문이 다섯 가닥의 경우를 해결하면서 네 가닥은 미해결로 남는다고 적었다.
+[^3]: P. Dehornoy, "Braid groups and left distributive operations", *Transactions of the American Mathematical Society* 345 (1994), 115–150. 개관은 P. Dehornoy, I. Dynnikov, D. Rolfsen, B. Wiest, *Ordering Braids*, Mathematical Surveys and Monographs 148, American Mathematical Society, 2008.
 
 # 연관 문서
 
