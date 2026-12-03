@@ -30,15 +30,15 @@ $$
 
 ## 다변수 Newton 법
 
-$F$ 가 $n$ 차원 벡터값 함수일 때 접선 근사는 Jacobian [행렬](matrices.md)로 주어진다.
+$F$ 가 $n$ 차원 벡터값 함수일 때 접선 근사는 [Jacobi 행렬](jacobian-matrix.md)로 주어진다.
 
 $$
 J(x)\_{ij} = \frac{\partial F_i}{\partial x_j}(x),\qquad J(x_k)\thinspace\Delta_k = -F(x_k),\qquad x_{k+1} = x_k + \Delta_k .
 $$
 
-역행렬을 명시적으로 구하지 않고 매 단계 선형계를 푼다. [행렬식](determinants.md)이 0에 가까우면(즉 Jacobian 이 특이에 가까우면) 이 단계가 불안정해진다.
+역행렬을 명시적으로 구하지 않고 매 단계 선형계를 푼다. [행렬식](determinants.md)이 0에 가까우면(즉 Jacobi 행렬이 특이에 가까우면) 이 단계가 불안정해진다.
 
-최적화 문제 $\min f(x)$ 에 적용할 때는 $F=\nabla f$ 로 두므로 Jacobian 이 [Hessian](hessian.md) 이 된다.
+최적화 문제 $\min f(x)$ 에 적용할 때는 $F=\nabla f$ 로 두므로 Jacobi 행렬이 [Hessian](hessian.md) 이 된다.
 
 $$
 x_{k+1} = x_k - H(x_k)^{-1} \nabla f(x_k).
@@ -122,7 +122,7 @@ Lipschitz 상수 대신 초기점 한 곳의 고계 도함수로 같은 결론�
 
 ## 준Newton 법
 
-Jacobian 이나 Hessian 을 계산하고 분해하는 비용이 큰 경우 근사 행렬을 걸음마다 갱신한다. 갱신은 직전 두 점의 기울기 차가 주는 할선 조건(secant condition)을 만족하도록 정하고, 수렴 차수는 이차에서 초선형으로 떨어진다. 한 변수에서는 도함수를 두 점의 차분으로 바꾼 [할선법](secant-method.md)이 되고 수렴 차수가 $(1+\sqrt5)/2$ 다. 다변수의 Broyden 법, BFGS(Broyden–Fletcher–Goldfarb–Shanno) 와 L-BFGS, 최소제곱의 Gauss–Newton 과 Levenberg–Marquardt 가 [준Newton 법](quasi-newton-methods.md)에 있다.
+Jacobi 행렬이나 Hessian 을 계산하고 분해하는 비용이 큰 경우 근사 행렬을 걸음마다 갱신한다. 갱신은 직전 두 점의 기울기 차가 주는 할선 조건(secant condition)을 만족하도록 정하고, 수렴 차수는 이차에서 초선형으로 떨어진다. 한 변수에서는 도함수를 두 점의 차분으로 바꾼 [할선법](secant-method.md)이 되고 수렴 차수가 $(1+\sqrt5)/2$ 다. 다변수의 Broyden 법, BFGS(Broyden–Fletcher–Goldfarb–Shanno) 와 L-BFGS, 최소제곱의 Gauss–Newton 과 Levenberg–Marquardt 가 [준Newton 법](quasi-newton-methods.md)에 있다.
 
 # 활용
 
@@ -149,7 +149,7 @@ $$
 ## 수치해석에서의 쓰임
 
 - 비선형 [상미분방정식](ordinary-differential-equations.md)의 암시적 시간 적분, 곧 후진 Euler 나 BDF(backward differentiation formula)에서는 매 시간 단계마다 비선형 방정식이 나오고, 이를 Newton 법으로 푼다.
-- 유한요소법으로 이산화한 비선형 편미분방정식도 같은 구조다. 이때 선형계는 직접 분해 대신 반복법으로 풀며, Jacobian 벡터 곱만 필요로 하는 [Newton–Krylov 방법](newton-krylov-methods.md)이 쓰인다.
+- 유한요소법으로 이산화한 비선형 편미분방정식도 같은 구조다. 이때 선형계는 직접 분해 대신 반복법으로 풀며, Jacobi 행렬과 벡터의 곱만 필요로 하는 [Newton–Krylov 방법](newton-krylov-methods.md)이 쓰인다.
 - 통계에서 [최대가능도 추정](maximum-likelihood.md)의 정규방정식을 풀 때 [Fisher 정보](fisher-information.md)행렬을 Hessian 대신 쓰면 Fisher 점수법(Fisher scoring)이 된다. [일반화선형모형](generalized-linear-models.md)의 표준 적합 절차인 IRLS(iteratively reweighted least squares)가 그 구체형이다.
 - 다항식의 근을 구할 때는 동반행렬(companion matrix)의 [고윳값](eigenvalues.md)을 쓰는 방법이 더 안정적이지만, 근을 정밀하게 다듬는 마지막 단계는 여전히 Newton 법이다.
 
