@@ -119,6 +119,7 @@ $d=4$ 이면 $C(n,4)$ 는 모든 꼭짓점 쌍이 모서리로 이어져 $f\_1=\
 
 ### 그래프와 면
 
+- [면 격자](face-lattice.md)
 - [Balinski 정리](balinski-theorem.md)
 - [Steinitz 정리](steinitz-theorem.md)
 
