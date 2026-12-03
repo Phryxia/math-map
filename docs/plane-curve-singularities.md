@@ -82,7 +82,7 @@ $$
 g=\frac{(d-1)(d-2)}{2}-\sum_P\delta_P
 $$
 
-- 매듭 이론. 특이점에서 나오는 매듭은 반복 원환면 매듭이고, Milnor 올화(Milnor fibration)의 올은 그 매듭이 경계가 되는 곡면이다. 원환면 매듭의 Alexander 다항식이 Milnor 올화의 모노드로미(monodromy)의 특성다항식으로 계산된다.
+- 매듭 이론. 특이점에서 나오는 매듭은 반복 원환면 매듭이고, [Milnor 올화](milnor-fibration.md)의 올은 그 매듭이 경계가 되는 곡면이다. 원환면 매듭의 Alexander 다항식이 Milnor 올화의 모노드로미(monodromy)의 특성다항식으로 계산된다.
 - 특이점 풀기. 곡면 위의 곡선을 부풀림으로 풀 때 몇 번 부풀려야 하는지가 Puiseux 특성으로 정해진다.
 
 [^1]: O. Zariski, "On the topology of algebroid singularities", American Journal of Mathematics 54 (1932), 453–465.
@@ -100,6 +100,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Milnor 올화](milnor-fibration.md)
 
 #algebra #complex_analysis #topology
