@@ -67,6 +67,7 @@ graph TD
 
 - [환](rings.md): 덧셈과 곱셈 두 연산을 함께 규정하는 공리계와 정역, 단원, 준동형
   - [군환](group-rings.md): 군의 원소의 형식적 일차결합과 합성곱, 표현과 가군의 대응, 류합이 기저인 중심, 평균 멱등원과 Wedderburn 분해, 첨가 아이디얼과 아벨화, 위수 유한 원소가 주는 영인자
+    - [Kaplansky 추측](kaplansky-conjectures.md): 꼬임이 없는 군의 군환에 영인자, 자명하지 않은 단위원, 0 과 1 밖의 멱등원이 없다는 세 진술, 최고차항 비교와 유일곱 군, Promislow 군과 단위원 추측의 Gardam 반례, 멱등원의 대각합
 - [아이디얼과 몫환](ideals-quotient-rings.md): 곱셈으로 닫힌 부분군과 그것으로 나눈 환
 - [소 아이디얼](prime-ideals.md): 몫이 정역인 아이디얼과 극대 아이디얼의 관계
 - [환의 국소화](localization-rings.md): 곱셈 집합의 원소를 가역으로 만드는 분수환

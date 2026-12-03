@@ -105,7 +105,7 @@ $$
 (1-g)(1+g+\cdots+g^{n-1})=1-g^n=0
 $$
 
-직관 절의 $e(1-e)=0$ 도 같은 꼴이다. 꼬임이 없는 군에 대해 $k\lbrack G\rbrack$ 에 영인자가 없다는 진술이 Kaplansky 영인자 추측(Kaplansky zero divisor conjecture)이다.
+직관 절의 $e(1-e)=0$ 도 같은 꼴이다. 꼬임이 없는 군에 대해 $k\lbrack G\rbrack$ 에 영인자가 없다는 진술이 [Kaplansky 추측](kaplansky-conjectures.md) 가운데 영인자 추측(Kaplansky zero divisor conjecture)이다.
 
 # 활용
 
@@ -124,6 +124,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Kaplansky 추측](kaplansky-conjectures.md)
 
 #algebra #group_theory #ring_theory
