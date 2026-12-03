@@ -96,7 +96,7 @@ $D\Phi(a,b)$ 는 블록 삼각행렬이고 그 가역성이 $D_yF(a,b)$ 의 가�
 
 ## 선수지식
 
-- [미분](derivative.md)
+- [Jacobi 행렬](jacobian-matrix.md)
 
 ## 더 알아보기
 

@@ -106,6 +106,7 @@ $f$ 가 $C^1$ 이고 $\det J_f(a)\ne 0$ 이면 $a$ 근처에서 $f$ 의 역함�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [역함수 정리](inverse-function-theorem.md)
+- [치환적분](integration-by-substitution.md)
 
 #analysis #linear_algebra #differential_geometry #optimization
