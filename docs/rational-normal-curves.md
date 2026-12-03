@@ -48,7 +48,7 @@ $S/I$ 의 $k$ 차 부분은 $\mathbb P^1$ 위의 $dk$ 차 형식과 같으므로
 
 ## 선형 분해
 
-$I$ 의 최소 자유 분해는 첫 사상 뒤의 모든 사상이 일차식 행렬인 Eagon–Northcott 복합체(Eagon–Northcott complex)이고, Betti 수는 다음과 같다[^1].
+$I$ 의 최소 자유 분해는 첫 사상 뒤의 모든 사상이 일차식 행렬인 [Eagon–Northcott 복합체](eagon-northcott-complex.md)이고, Betti 수는 다음과 같다[^1].
 
 $$
 \beta_{i,i+1}(S/I)=i\binom{d}{i+1}\qquad(1\le i\le d-1)
@@ -75,7 +75,7 @@ $d=2$ 이면 일반적인 위치의 다섯 점을 지나는 원뿔곡선이 하�
 ## 선수지식
 
 - [Veronese 매장](veronese-embedding.md)
-- [Hilbert–Burch 정리](hilbert-burch-theorem.md)
+- [Eagon–Northcott 복합체](eagon-northcott-complex.md)
 
 ## 더 알아보기
 

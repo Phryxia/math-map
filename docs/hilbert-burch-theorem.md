@@ -54,7 +54,7 @@ $n=1$ 이면 $M$ 은 $2\times 1$ 행렬 $(g,h)^{\mathsf T}$ 이고 $I=(h,-g)$ �
 
 - 평면 점 집합. 사영평면의 점 집합의 아이디얼은 행렬 $M$ 의 성분 차수만으로 [Hilbert 함수](hilbert-functions.md)와 생성원의 차수가 정해진다. 점의 개수는 이 차수들로 계산된다.
 - 높이 3 의 비교. 높이 $3$ 의 Gorenstein 아이디얼을 교대 행렬의 Pfaffian 으로 적는 [Buchsbaum–Eisenbud 구조 정리](buchsbaum-eisenbud-structure-theorem.md)가 같은 꼴의 정리다.
-- 행렬식 아이디얼. 최대 소행렬식 아이디얼의 분해를 일반 크기로 넓힌 것이 Eagon–Northcott 복합체(Eagon–Northcott complex)이고, $(n+1)\times n$ 인 경우가 이 정리의 분해다.
+- 행렬식 아이디얼. 최대 소행렬식 아이디얼의 분해를 일반 크기로 넓힌 것이 [Eagon–Northcott 복합체](eagon-northcott-complex.md)이고, $(n+1)\times n$ 인 경우가 이 정리의 분해다.
 
 [^1]: D. Eisenbud, *Commutative Algebra with a View Toward Algebraic Geometry*, Graduate Texts in Mathematics 150, Springer, 1995, 20.4 절. 원논문은 D. Hilbert, "Über die Theorie der algebraischen Formen", *Mathematische Annalen* 36 (1890), 473–534 와 L. Burch, "On ideals of finite homological dimension in local rings", *Proceedings of the Cambridge Philosophical Society* 64 (1968), 941–948.
 
@@ -66,6 +66,6 @@ $n=1$ 이면 $M$ 은 $2\times 1$ 행렬 $(g,h)^{\mathsf T}$ 이고 $I=(h,-g)$ �
 
 ## 더 알아보기
 
-- [유리 정규 곡선](rational-normal-curves.md)
+- [Eagon–Northcott 복합체](eagon-northcott-complex.md)
 
 #ring_theory #algebra #linear_algebra
