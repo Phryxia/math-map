@@ -44,7 +44,7 @@ $$
 
 ## Hankel 행렬
 
-수열 $h_1,h_2,\dots$ 의 **Hankel 행렬(Hankel matrix)** 은 $(i,j)$ 블록이 $h\_{i+j-1}$ 인 무한 블록 행렬 $\mathcal H$ 다. 직관 절의 표는 그 왼쪽 위 $3\times 3$ 부분이다.
+수열 $h_1,h_2,\dots$ 의 [Hankel 행렬](hankel-matrices.md)은 $(i,j)$ 블록이 $h\_{i+j-1}$ 인 무한 블록 행렬 $\mathcal H$ 다. 직관 절의 표는 그 왼쪽 위 $3\times 3$ 부분이다.
 
 # 성질
 

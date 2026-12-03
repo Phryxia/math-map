@@ -22,7 +22,7 @@ $s_0=1$, $s_1=1$, $s_2=0$ 이면 $c_0=1$, $c_1=-1$ 에서 좌변이 $1-2+0=-1$ �
 
 실수 위의 확률측도 $\mu$ 의 모든 적률 $s_n=\int x^n\thinspace d\mu(x)$ 이 유한할 때 $(s_n)$ 을 $\mu$ 의 **적률 수열(moment sequence)** 이라 한다.
 
-수열 $(s_n)$ 에서 $(i,j)$ 성분이 $s_{i+j}$ 인 $(n+1)\times(n+1)$ 행렬 $H_n$ 을 **Hankel 행렬(Hankel matrix)** 이라 한다. $n=1$ 에서는 다음과 같다.
+수열 $(s_n)$ 에서 $(i,j)$ 성분이 $s_{i+j}$ 인 $(n+1)\times(n+1)$ 행렬 $H_n$ 을 [Hankel 행렬](hankel-matrices.md)이라 한다. $n=1$ 에서는 다음과 같다.
 
 $$
 H_1=\begin{pmatrix}s_0&s_1\cr s_1&s_2\end{pmatrix}

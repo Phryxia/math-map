@@ -100,7 +100,7 @@ $P$ 가 양의 정부호이면, 먼 과거에 $0$ 이던 상태를 시각 $0$ �
 
 ## Hankel 행렬
 
-$(i,j)$ 성분이 $h_{i+j-1}$ 인 무한 행렬 $H$ 를 계의 **Hankel 행렬(Hankel matrix)** 이라 한다. 직관 절의 계에서 첫 행은 $2,0,1/2,0,\dots$, 둘째 행은 $0,1/2,0,1/8,\dots$ 이다. $H$ 는 과거 입력을 미래 출력으로 보내는 행렬이다.
+$(i,j)$ 성분이 $h_{i+j-1}$ 인 무한 행렬 $H$ 를 계의 [Hankel 행렬](hankel-matrices.md)이라 한다. 직관 절의 계에서 첫 행은 $2,0,1/2,0,\dots$, 둘째 행은 $0,1/2,0,1/8,\dots$ 이다. $H$ 는 과거 입력을 미래 출력으로 보내는 행렬이다.
 
 $C,CA,CA^2,\dots$ 를 위에서 아래로 쌓은 가관측성 행렬 $\mathcal O$ 로 $H=\mathcal O\mathcal R$ 이고 $\mathcal O^{\mathsf T}\mathcal O=Q$ 다. 그래서 $H^{\mathsf T}H=\mathcal R^{\mathsf T}Q\mathcal R$ 의 $0$ 아닌 고윳값은 $Q\mathcal R\mathcal R^{\mathsf T}=QP$ 의 고윳값과 같고, Hankel 특이값은 $H$ 의 [특이값](singular-value-decomposition.md)이다.
 
