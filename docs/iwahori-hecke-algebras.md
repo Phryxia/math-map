@@ -75,6 +75,7 @@ $n=2$ 이면 $G/B$ 는 $\mathbb F_q^2$ 의 직선 $q+1$ 개이고, 궤도는 "�
 
 ## 더 알아보기
 
+- [Temperley–Lieb 대수](temperley-lieb-algebras.md)
 - [Kazhdan–Lusztig 다항식](kazhdan-lusztig.md)
 
 #algebra #group_theory #combinatorics

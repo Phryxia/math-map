@@ -18,6 +18,8 @@ $$
 
 교차를 전부 풀어 쓸 수 있으므로 교차하지 않는 도형만 남겨도 같은 공간을 생성한다. 교차하지 않는 $2k$ 점의 짝짓기는 $C_k$ 개이고, $k=2$ 에서 $C_2=2$ 가 위 차원과 맞는다. 도형을 쌓을 때 생기는 닫힌 고리는 $\dim V=2$ 를 곱해 치우므로 매개변수 $\delta$ 가 $2$ 로 특수화된 것이 이 경우다.
 
+같은 대수를 대칭군 쪽에서도 얻는다. $S_k$ 는 $V^{\otimes k}$ 의 텐서 자리를 바꿔 작용하고, [Schur–Weyl 쌍대성](schur-weyl-duality.md)에 따라 이 작용이 $\mathrm{End}\_{\mathrm{SL}\_2}(V^{\otimes k})$ 를 생성한다. $\dim V=2$ 라서 세 자리의 반대칭 텐서는 $0$ 이고, $S_3$ 의 반대칭화 원소 $\sum_{w\in S_3}\mathrm{sgn}(w)\thinspace w$ 가 $0$ 으로 작용한다. 군대수 대신 매개변수 $q$ 가 들어간 [Iwahori–Hecke 대수](iwahori-hecke-algebras.md)에서 같은 원소로 나눈 것이 $TL_k(\delta)$ 다.
+
 # 정의
 
 ## 평면 도형
@@ -58,6 +60,28 @@ $TL_k(\delta)$ 는 $e_1,\dots,e_{k-1}$ 로 생성되고 위 세 관계가 완전
 
 평면 도형은 Brauer 도형 가운데 교차가 없는 것이므로 $TL_k(\delta)\subset B_k(\delta)$ 가 부분대수다. 곱셈 규칙이 양쪽에서 같은 식이고 평면 도형의 곱이 다시 평면 도형이라 닫힘이 성립한다. 차원은 $C_k$ 와 $(2k-1)!!$ 로 $k=3$ 에서 $5$ 와 $15$ 다.
 
+## Iwahori–Hecke 대수의 몫
+
+이 절의 $q$ 는 Iwahori–Hecke 대수의 매개변수이고, 뒤의 반단순성과 땋임군 절에서 쓰는 $q$ 의 제곱이다. $\mathcal H\_q(S_k)$ 의 생성원을 $T_i=T\_{(i\thinspace i+1)}$ 로 쓰고 다음을 둔다.
+
+$$
+E_i=q^{-1/2}(q-T_i)
+$$
+
+이차 관계 $T_i^2=(q-1)T_i+q$ 에서 $(q-T_i)^2=(q+1)(q-T_i)$ 이므로 $E_i^2=(q^{1/2}+q^{-1/2})E_i$ 다. 이차 관계로 전개하면 다음이 나온다.
+
+$$
+E_1E_2E_1-E_1=q^{-3/2}\thinspace Y,\qquad Y=\sum_{w\in S_3}(-1)^{\ell(w)}q^{3-\ell(w)}\thinspace T_w
+$$
+
+$T_1T_2T_1=T_2T_1T_2$ 이므로 $E_2E_1E_2-E_2$ 도 같은 $q^{-3/2}Y$ 다.
+
+> **정리.** $\delta=q^{1/2}+q^{-1/2}$ 이면 $e_i\mapsto E_i$ 가 동형 $TL_k(\delta)\cong\mathcal H\_q(S_k)/\langle Y\rangle$ 를 준다[^4].
+
+증명의 요지. $E_i$ 는 $e_i^2=\delta e_i$ 와 떨어진 첨자의 교환 관계를 만족하고, $e_ie\_{i\pm 1}e_i=e_i$ 는 위 계산으로 $Y=0$ 과 동치다. 생성원과 관계의 완전성에 따라 몫이 $TL_k(\delta)$ 다.
+
+$k=3$ 에서 확인한다. 각 $T_s$ 에 대해 $T_sY=YT_s=-Y$ 이므로 $\langle Y\rangle$ 는 $Y$ 하나로 펼쳐지는 $1$ 차원 이데알이고, 몫의 차원은 $3!-1=5=C_3$ 이다. $q=1$ 이면 $\delta=2$ 이고 $Y$ 는 직관 절의 반대칭화 원소 $\sum_{w}\mathrm{sgn}(w)\thinspace w$ 다.
+
 ## 반단순성의 조건
 
 > **정리.** $\delta\notin\lbrace 2\cos(\pi j/\ell):2\le\ell\le k,\thinspace 1\le j\lt \ell\rbrace$ 이면 $TL_k(\delta)$ 는 반단순이다[^1].
@@ -82,7 +106,7 @@ $$
 \sigma_i\sigma\_{i+1}\sigma_i=\sigma\_{i+1}\sigma_i\sigma\_{i+1}
 $$
 
-이 표현을 Jones 표현이라 한다.
+이 표현을 Jones 표현이라 한다. 땋임군에서 Iwahori–Hecke 대수로 가는 표현 $\sigma_i\mapsto T_i$ 를 앞 절의 몫으로 보낸 것과 상수배만 다르다.
 
 # 활용
 
@@ -108,12 +132,15 @@ $\mathrm{End}\_{\mathrm{SL}\_2}(V^{\otimes k})$ 의 기저가 평면 도형이�
 
 [^3]: 격자 모형과 분할 대수로의 확장은 P. Martin, *Temperley–Lieb algebras for nonplanar statistical mechanics — the partition algebra construction*, J. Knot Theory Ramifications **3** (1994), 51–82.
 
+[^4]: Hecke 대수의 몫으로 보는 기술은 V. F. R. Jones, *Hecke algebra representations of braid groups and link polynomials*, Ann. of Math. **126** (1987), 335–388.
+
 # 연관 문서
 
 ## 선수지식
 
 - [Catalan 수](catalan-numbers.md)
 - [Brauer 대수](brauer-algebras.md)
+- [Iwahori–Hecke 대수](iwahori-hecke-algebras.md)
 
 ## 더 알아보기
 
