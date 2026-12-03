@@ -132,6 +132,7 @@ graph TD
     - [Macaulay 정리](macaulay-theorem.md): 동차 아이디얼로 나눈 다항식환에서 차수마다 남는 단항식 수의 증가 한계, Macaulay 전개와 사전식 아이디얼, Gotzmann 지속 정리
       - [Stanley–Reisner 환](stanley-reisner-rings.md): 면이 아닌 꼭짓점 집합의 곱을 0 으로 둔 몫환, 면의 수로 정해지는 Hilbert 급수와 h 벡터, Cohen–Macaulay 복합체의 h 벡터에 대한 Stanley 정리와 Reisner 판정법
         - [g 정리](g-theorem.md): 단체 다면체의 h 벡터가 대칭이고 g 벡터가 M 수열인 것으로 면의 수를 특성화하는 정리, 강한 Lefschetz 성질로 보이는 필요성과 Billera–Lee 의 구성
+          - [하계 정리](lower-bound-theorem.md): 꼭짓점이 n 개인 단체 다면체의 면의 수가 쌓은 다면체의 수 이상이라는 Barnette 정리, 4 차원의 4n − 10 개 모서리, 등호와 쌓은 다면체, h₁ ≤ h₂ 꼴, 자유도를 세는 Kalai 의 강성 증명
 - [Erdős–Ko–Rado 정리](erdos-ko-rado.md): 서로 만나는 $k$ 집합족의 최대 크기, Katona 의 순환 배열 세기
   - [Frankl–Wilson 정리](frankl-wilson-theorem.md): 교집합 크기가 법 p 로 s 가지 값만 갖는 k 균등족이 C(n, s) 개 이하라는 정리, 다항식의 일차독립성 증명, 단위 거리 그래프의 채색수와 Borsuk 추측의 반례와 명시적 Ramsey 그래프
 - [해바라기 보조정리](sunflower-lemma.md): 원소가 k 개 이하인 집합이 k!(p − 1)ᵏ 개보다 많으면 교집합이 모두 같은 집합 p 개가 있다는 Erdős–Rado 상한, 귀납과 비둘기집 원리의 증명과 해바라기 추측

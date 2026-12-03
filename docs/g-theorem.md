@@ -53,7 +53,7 @@ Billera 와 Lee 는 M 수열 $g$ 가 주어지면, 순환 다면체 $C(n,d+1)$ �
 
 ## 하계와 상계
 
-g 정리의 조건 $g\_i\ge0$ 은 $h\_1\le h\_2\le\dots\le h\_{\lfloor d/2\rfloor}$ 이다. 이것을 일반화된 하계 정리(generalized lower bound theorem)라 한다. $d\ge4$ 에서 $g\_2=0$ 인 다면체는 직관 절처럼 단체의 극대면 바깥에 점을 하나씩 더해 얻는 쌓은 다면체(stacked polytope)다.
+g 정리의 조건 $g\_i\ge0$ 은 $h\_1\le h\_2\le\dots\le h\_{\lfloor d/2\rfloor}$ 이다. 이것을 일반화된 하계 정리(generalized lower bound theorem)라 한다. 그 가운데 $h\_1\le h\_2$ 는 모서리 수의 [하계 정리](lower-bound-theorem.md)와 동치다. $d\ge4$ 에서 $g\_2=0$ 인 다면체는 직관 절처럼 단체의 극대면 바깥에 점을 하나씩 더해 얻는 쌓은 다면체(stacked polytope)다.
 
 조건 $g\_{i+1}\le g\_i^{\langle i\rangle}$ 에서 $h\_i\le\binom{n-d+i-1}{i}$ 가 나오고, 이것이 순환 다면체 문서의 상계 정리다.
 
@@ -80,6 +80,6 @@ g 정리의 조건 $g\_i\ge0$ 은 $h\_1\le h\_2\le\dots\le h\_{\lfloor d/2\rfloo
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [하계 정리](lower-bound-theorem.md)
 
 #combinatorics #optimization #ring_theory #algebra
