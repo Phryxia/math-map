@@ -52,6 +52,26 @@ $h\in G$ 를 왼쪽에 곱하는 사상 $g\mapsto hg$ 는 변 $\lbrace g,gs\rbra
 
 정점 추이 그래프가 모두 Cayley 그래프인 것은 아니다. [Petersen 그래프](petersen-graph.md)는 정점 추이이지만 어떤 군의 Cayley 그래프도 아니다[^1].
 
+## 아벨 군의 Cayley 그래프의 고윳값
+
+$G$ 가 유한 아벨 군이면 인접행렬의 고유벡터를 군에서 바로 얻는다. 준동형 $\chi:G\to\mathbb C^\times$ 를 $G$ 의 **지표(character)** 라 한다. 인접행렬 $A$ 는 $(Af)(g)=\sum_{s\in S}f(gs)$ 로 작용하므로 다음이 성립한다.
+
+$$
+(A\chi)(g)=\sum_{s\in S}\chi(g)\chi(s)=\Big(\sum_{s\in S}\chi(s)\Big)\chi(g)
+$$
+
+곧 지표 $\chi$ 는 고윳값 $\sum_{s\in S}\chi(s)$ 의 고유벡터다. 유한 아벨 군의 지표는 $\vert G\vert$ 개이고 서로 직교하므로[^3], 이것이 고윳값 전부다.
+
+[초입방체 그래프](hypercube-graphs.md) $Q_n$ 은 $G=(\mathbb Z/2)^n$ 과 표준 단위 벡터 $n$ 개의 Cayley 그래프다. 지표는 $\chi_u(x)=(-1)^{u\cdot x}$ 이고 고윳값은 $u$ 의 $1$ 이 $i$ 개일 때 $n-2i$ 다.
+
+[Shrikhande 그래프](shrikhande-graph.md)는 $G=\mathbb Z/4\times\mathbb Z/4$ 와 $S=\lbrace\pm(1,0),\pm(0,1),\pm(1,1)\rbrace$ 의 Cayley 그래프다. 지표 $\chi\_{(a,b)}(x,y)=i^{ax+by}$ 의 고윳값은 다음과 같다.
+
+$$
+\lambda\_{(a,b)}=2\cos\frac{\pi a}{2}+2\cos\frac{\pi b}{2}+2\cos\frac{\pi(a+b)}{2}
+$$
+
+$(a,b)=(0,0)$ 에서 $6$, $(1,0)$, $(3,0)$, $(0,1)$, $(0,3)$, $(1,3)$, $(3,1)$ 의 여섯에서 $2$, 나머지 아홉에서 $-2$ 다.
+
 ## 생성집합의 교체
 
 $S$ 와 $S'$ 이 둘 다 $G$ 를 생성하는 유한집합이면, $S$ 의 원소마다 $S'$ 에 대한 낱말 길이의 최댓값을 $C$ 로 두어 모든 $g,h$ 에서 $d_{S'}(g,h)\le C\thinspace d_S(g,h)$ 다. $S$ 로 쓴 가장 짧은 표현의 글자마다 $S'$ 으로 쓴 길이 $C$ 이하의 표현을 넣으면 된다. 반대쪽 부등식도 같은 방법으로 나오므로, 두 낱말 거리는 서로 상수배 안에 있다. [쌍곡군](hyperbolic-groups.md)의 정의가 생성집합에 의존하지 않는 것이 이 부등식에서 출발한다.
@@ -59,12 +79,13 @@ $S$ 와 $S'$ 이 둘 다 $G$ 를 생성하는 유한집합이면, $S$ 의 원소
 # 활용
 
 - 쌍곡군. 쌍곡군은 Cayley 그래프의 측지삼각형이 얇은 유한생성군으로 정의된다.
-- 초입방체. [초입방체 그래프](hypercube-graphs.md) $Q_n$ 은 $(\mathbb Z/2)^n$ 과 표준 단위 벡터 $n$ 개로 만든 Cayley 그래프다.
+- 초입방체. 초입방체 그래프 $Q_n$ 은 $(\mathbb Z/2)^n$ 과 표준 단위 벡터 $n$ 개로 만든 Cayley 그래프이고, 지표로 고윳값과 중복도 $\binom ni$ 가 나온다.
 - Expander 그래프. [Expander 그래프](expander-graphs.md)의 명시적 구성 가운데 Lubotzky–Phillips–Sarnak 의 [Ramanujan 그래프](ramanujan-graphs.md)는 유한체 위의 행렬군의 Cayley 그래프다.
 - 퍼즐의 최소 수. 퍼즐의 배치가 군을 이루면 최소 수는 Cayley 그래프의 거리이고, 모든 배치를 푸는 데 필요한 수는 그래프의 지름이다. Rubik 큐브는 면을 $90^\circ$ 나 $180^\circ$ 돌리는 것을 한 수로 셀 때 지름이 $20$ 이다[^2].
 
 [^1]: C. Godsil, G. Royle, *Algebraic Graph Theory*, Springer, 2001, 3 장.
 [^2]: T. Rokicki, H. Kociemba, M. Davidson, J. Dethridge, "The diameter of the Rubik's Cube group is twenty", *SIAM Journal on Discrete Mathematics* 27 (2013), 1082–1105.
+[^3]: L. Babai, "Spectra of Cayley graphs", *Journal of Combinatorial Theory, Series B* 27 (1979), 180–189.
 
 # 연관 문서
 
