@@ -166,6 +166,7 @@ $$
 
 ### 기하와 대수
 
+- [원주각 정리](inscribed-angle-theorem.md)
 - [Ptolemy 부등식](ptolemy-inequality.md)
 - [Euler 직선](euler-line.md)
 - [Heron 공식](heron-formula.md)

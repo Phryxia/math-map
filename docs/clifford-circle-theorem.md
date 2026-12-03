@@ -67,7 +67,7 @@ C_{34}\cap C_{41}&=\lbrace M_4,Q_{25}\rbrace
 \end{aligned}
 $$
 
-네 점 $Q_{15},Q_{25},Q_{35},Q_{45}$ 는 모두 $\ell_5$ 위에 있다. Miquel 정리 문서의 유향각(directed angle)으로 원주각 정리를 $C_{12}$ 와 $C_{23}$ 에 쓰면 다음이 나온다.
+네 점 $Q_{15},Q_{25},Q_{35},Q_{45}$ 는 모두 $\ell_5$ 위에 있다. Miquel 정리 문서의 유향각(directed angle)으로 [원주각 정리](inscribed-angle-theorem.md)를 $C_{12}$ 와 $C_{23}$ 에 쓰면 다음이 나온다.
 
 $$
 \begin{aligned}

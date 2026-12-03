@@ -34,7 +34,7 @@ $$
 \angle(\ell,m)+\angle(m,n)=\angle(\ell,n)
 $$
 
-유향각으로 원주각 정리(inscribed angle theorem)를 쓰면, 세 점씩 한 직선 위에 있지 않은 네 점 $P,Q,X,Y$ 가 한 원 위에 있는 것은 $\angle(XP,XQ)=\angle(YP,YQ)$ 와 동치다. 각의 크기 대신 유향각을 쓰면 $X$ 와 $Y$ 가 $PQ$ 의 같은 쪽에 있는지 반대쪽에 있는지 나눠 따지지 않아도 된다.
+유향각으로 [원주각 정리](inscribed-angle-theorem.md)를 쓰면, 세 점씩 한 직선 위에 있지 않은 네 점 $P,Q,X,Y$ 가 한 원 위에 있는 것은 $\angle(XP,XQ)=\angle(YP,YQ)$ 와 동치다. 각의 크기 대신 유향각을 쓰면 $X$ 와 $Y$ 가 $PQ$ 의 같은 쪽에 있는지 반대쪽에 있는지 나눠 따지지 않아도 된다.
 
 ## Miquel 점
 
