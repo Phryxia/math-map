@@ -81,7 +81,7 @@ $$
 
 ## 다면체의 강성
 
-볼록 다면체의 면이 각각 단단한 판이면 다면체 전체가 움직이지 않는다는 것이 Cauchy 강성 정리(Cauchy rigidity theorem)다. Gluck 은 단체 3 차원 다면체의 꼭짓점과 모서리로 된 그래프가 $\mathbb R^3$ 에서 일반 강성임을 보였다[^3].
+볼록 다면체의 면이 각각 단단한 판이면 다면체 전체가 움직이지 않는다는 것이 [Cauchy 강성 정리](cauchy-rigidity-theorem.md)다. Gluck 은 단체 3 차원 다면체의 꼭짓점과 모서리로 된 그래프가 $\mathbb R^3$ 에서 일반 강성임을 보였다[^3].
 
 이 그래프는 꼭짓점이 $n$ 개일 때 모서리가 $3n-6=3n-\binom42$ 개이므로, 계수 판정의 행 수와 계수가 같고 막대를 하나도 뺄 수 없다.
 
@@ -104,6 +104,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Cauchy 강성 정리](cauchy-rigidity-theorem.md)
 
 #graph_theory #combinatorics #linear_algebra

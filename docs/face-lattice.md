@@ -140,5 +140,6 @@ $$
 ## 더 알아보기
 
 - [Blind–Mani 정리](blind-mani-theorem.md)
+- [Cauchy 강성 정리](cauchy-rigidity-theorem.md)
 
 #optimization #combinatorics #order_theory
