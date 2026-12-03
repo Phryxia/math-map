@@ -8,7 +8,7 @@
 
 측정점 $(t_i,y_i)$ 에 지수함수 $y=ae^{bt}$ 를 맞춘다. 잔차 $r_i=ae^{bt_i}-y_i$ 의 제곱합을 $a$ 와 $b$ 에 대해 최소화하는 문제이고, $b$ 가 지수 안에 있어 잔차가 $b$ 의 선형함수가 아니다. 그래서 선형회귀처럼 정규방정식을 세워 한 번의 [행렬](matrices.md) 풀이로 끝낼 수 없다.
 
-잔차를 현재 추정값 $x_k=(a_k,b_k)$ 에서 1차로 펼치면 $r(x_k+p)\approx r(x_k)+J_kp$ 이고, $J_k$ 는 잔차의 Jacobian 이다. 이 근사식의 제곱합 $\Vert r_k+J_kp\Vert^2$ 는 $p$ 의 2차식이므로 선형 최소제곱 문제이고, 정규방정식 $J_k^{\mathsf T}J_kp=-J_k^{\mathsf T}r_k$ 로 한 번에 풀린다. 그 해를 밟고 다시 펼치는 것을 되풀이한다.
+잔차를 현재 추정값 $x_k=(a_k,b_k)$ 에서 1차로 펼치면 $r(x_k+p)\approx r(x_k)+J_kp$ 이고, $J_k$ 는 잔차의 [Jacobi 행렬](jacobian-matrix.md)이다. 이 근사식의 제곱합 $\Vert r_k+J_kp\Vert^2$ 는 $p$ 의 2차식이므로 선형 최소제곱 문제이고, 정규방정식 $J_k^{\mathsf T}J_kp=-J_k^{\mathsf T}r_k$ 로 한 번에 풀린다. 그 해를 밟고 다시 펼치는 것을 되풀이한다.
 
 $J_k$ 의 열이 거의 종속이면 $J_k^{\mathsf T}J_k$ 가 특이에 가깝고 걸음이 아주 커진다. 지수 맞춤에서 $b$ 를 조금 바꾼 효과와 $a$ 를 조금 바꾼 효과가 비슷해지는 경우가 그렇다. 그러면 1차 근사가 맞는 범위를 벗어나므로, 밟은 뒤의 제곱합이 오히려 커진다.
 
@@ -26,13 +26,13 @@ $$
 
 직관 절의 지수 맞춤은 $x=(a,b)$, $\varphi(t;x)=ae^{bt}$ 다. 자료가 $(0,1),(1,3),(2,8)$ 이고 $x_0=(1,1)$ 이면 잔차는 $(0,\thinspace e-3,\thinspace e^2-8)\approx(0,-0.282,-0.611)$ 이고 $f(x_0)\approx 0.226$ 이다.
 
-$J(x)\in\mathbb R^{m\times n}$ 을 $r$ 의 Jacobian 이라 하면 기울기와 [Hessian](hessian.md) 은 다음이다.
+$J(x)\in\mathbb R^{m\times n}$ 을 $r$ 의 Jacobi 행렬이라 하면 기울기와 [Hessian](hessian.md) 은 다음이다.
 
 $$
 \nabla f(x)=J(x)^{\mathsf T}r(x), \qquad \nabla^2 f(x)=J(x)^{\mathsf T}J(x)+\sum\_{i=1}^m r_i(x)\nabla^2 r_i(x)
 $$
 
-기울기가 Jacobian 과 잔차의 곱만으로 계산되는 점이 일반 최적화 문제와 다르다.
+기울기가 Jacobi 행렬과 잔차의 곱만으로 계산되는 점이 일반 최적화 문제와 다르다.
 
 ## Gauss–Newton 법
 
@@ -42,7 +42,7 @@ $$
 J_k^{\mathsf T}J_k\thinspace p_k = -J_k^{\mathsf T}r_k
 $$
 
-를 풀어 $x_{k+1}=x_k+p_k$ 로 가는 반복이다. $J_k$ 의 열 계수가 $n$ 이면(full column rank) $J_k^{\mathsf T}J_k$ 가 양정부호여서 $p_k$ 가 하강방향이다. 이 식은 선형화한 잔차의 제곱합 $\tfrac12\Vert r_k+J_kp\Vert^2$ 를 최소화하는 정규방정식과 같고, 실제로는 $J_k$ 의 QR 분해(QR decomposition)나 [특이값 분해](singular-value-decomposition.md)로 푼다. 위의 지수 맞춤에서 Jacobian 의 행은 $(e^{bt_i},\thinspace at_ie^{bt_i})$ 이고, 첫 걸음은 $p_0\approx(0.0799,\thinspace 0.0021)$ 이며 $f(x_0+p_0)\approx 0.0050$ 이다.
+를 풀어 $x_{k+1}=x_k+p_k$ 로 가는 반복이다. $J_k$ 의 열 계수가 $n$ 이면(full column rank) $J_k^{\mathsf T}J_k$ 가 양정부호여서 $p_k$ 가 하강방향이다. 이 식은 선형화한 잔차의 제곱합 $\tfrac12\Vert r_k+J_kp\Vert^2$ 를 최소화하는 정규방정식과 같고, 실제로는 $J_k$ 의 QR 분해(QR decomposition)나 [특이값 분해](singular-value-decomposition.md)로 푼다. 위의 지수 맞춤에서 Jacobi 행렬의 행은 $(e^{bt_i},\thinspace at_ie^{bt_i})$ 이고, 첫 걸음은 $p_0\approx(0.0799,\thinspace 0.0021)$ 이며 $f(x_0+p_0)\approx 0.0050$ 이다.
 
 ## Levenberg–Marquardt 법
 
@@ -90,12 +90,12 @@ Levenberg–Marquardt 법은 신뢰영역 방법의 특수 경우이므로 그 �
 
 ## 모수의 식별 가능성
 
-$J(x^\ast)$ 의 rank 가 $n$ 보다 작으면 극소점이 점이 아니라 다양체이고, 잔차를 같게 두는 모수의 방향이 있다. 지수합 $\sum_j a_je^{b_jt}$ 를 맞출 때 두 지수 $b_1$ 과 $b_2$ 가 가까워지면 Jacobian 의 해당 두 열이 종속에 가까워지는 것이 그 예다. 이때 Gauss–Newton 걸음은 정의되지 않거나 아주 길고, Levenberg–Marquardt 의 $\lambda D_k$ 항이 유일한 걸음을 준다.
+$J(x^\ast)$ 의 rank 가 $n$ 보다 작으면 극소점이 점이 아니라 다양체이고, 잔차를 같게 두는 모수의 방향이 있다. 지수합 $\sum_j a_je^{b_jt}$ 를 맞출 때 두 지수 $b_1$ 과 $b_2$ 가 가까워지면 Jacobi 행렬의 해당 두 열이 종속에 가까워지는 것이 그 예다. 이때 Gauss–Newton 걸음은 정의되지 않거나 아주 길고, Levenberg–Marquardt 의 $\lambda D_k$ 항이 유일한 걸음을 준다.
 
 # 활용
 
 - 곡선 맞춤(curve fitting). 반응이 모수에 비선형으로 의존하는 모형(지수 감쇠, Michaelis–Menten 식, Gauss 봉우리의 합)의 계수 추정이 비선형 최소제곱 문제다. 잔차가 독립 등분산 [정규분포](normal-distribution.md)를 따르면 이 해가 [최대가능도 추정](maximum-likelihood.md)의 해다.
-- 번들 조정(bundle adjustment). 여러 시점의 영상에서 카메라의 자세와 점의 3차원 좌표를 함께 추정할 때, 영상 좌표의 재투영 오차가 잔차다. Jacobian 이 희소하므로 $J^{\mathsf T}J$ 의 블록 구조를 써서 [Schur 보수](schur-complement.md)로 변수를 소거한다.
+- 번들 조정(bundle adjustment). 여러 시점의 영상에서 카메라의 자세와 점의 3차원 좌표를 함께 추정할 때, 영상 좌표의 재투영 오차가 잔차다. Jacobi 행렬이 희소하므로 $J^{\mathsf T}J$ 의 블록 구조를 써서 [Schur 보수](schur-complement.md)로 변수를 소거한다.
 - 신경망의 2차 방법. 제곱오차를 쓰는 회귀 신경망에서 $J^{\mathsf T}J$ 는 Gauss–Newton 행렬이고 준양정부호다. 전체 Hessian 과 달리 안장점에서도 준양정부호여서, 이 근사 위에서 자연기울기(natural gradient) 방법과 K-FAC(Kronecker-factored approximate curvature)이 구성된다.
 - 역문제의 정칙화. 관측에서 계수를 복원하는 문제에서 $\lambda$ 를 수렴 보조 수단이 아니라 정칙화 모수로 둔다. 감쇠항 $\lambda\Vert p\Vert^2$ 가 Tikhonov 정칙화(Tikhonov regularization)와 같은 형태이고, $\lambda$ 를 관측 잡음 수준으로 고정하면 해가 잡음에 안정해진다.
 

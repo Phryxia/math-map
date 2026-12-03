@@ -63,7 +63,7 @@ $A$ 의 큰 [고윳값](eigenvalues.md) 몇 개가 대각합의 대부분이면,
 # 활용
 
 - 행렬 함수의 대각합. $\mathrm{tr}\thinspace f(A)$ 에서 $z^{\mathsf T}f(A)z$ 를 [Lanczos 반복](lanczos-iteration.md)의 [Gauss 구적](gaussian-quadrature.md)으로 계산한다. $f=\log$ 이면 $\log\det A$ 이고, [Gauss 과정](gaussian-processes.md)의 가능도 계산에 쓴다.
-- 연속 정규화 흐름. [흐름 정합](flow-matching.md)과 연속 시간 흐름 모형에서 로그밀도의 변화율은 속도장 Jacobian 의 대각합이고, [자동미분](automatic-differentiation.md)이 주는 Jacobian–벡터 곱 하나로 $z^{\mathsf T}Jz$ 를 계산해 이 추정량을 쓴다.
+- 연속 정규화 흐름. [흐름 정합](flow-matching.md)과 연속 시간 흐름 모형에서 로그밀도의 변화율은 속도장 [Jacobi 행렬](jacobian-matrix.md)의 대각합이고, [자동미분](automatic-differentiation.md)이 주는 Jacobi 행렬–벡터 곱 하나로 $z^{\mathsf T}Jz$ 를 계산해 이 추정량을 쓴다.
 - 평활 매개변수 선택. Hutchinson 은 평활 스플라인의 영향 행렬 $H$ 의 대각합 $\mathrm{tr}\thinspace H$ 를 이 방법으로 추정했다[^1]. 일반화 교차검증(generalized cross-validation)의 분모가 $\mathrm{tr}(I-H)$ 다.
 - 그래프의 삼각형 수. 인접행렬 $A$ 에서 $\mathrm{tr}(A^3)$ 은 삼각형 수의 $6$ 배이므로, $z^{\mathsf T}A(A(Az))$ 의 평균으로 삼각형 수를 추정한다.
 

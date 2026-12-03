@@ -98,9 +98,9 @@ graph TD
   - [Smale α 이론](smale-alpha-theory.md): 한 점에서의 값과 도함수로 Newton 걸음의 길이 β 와 휘는 정도 γ 를 곱한 α 를 계산해 그 점이 근사 영점임을 증명하는 판정, α 정리와 γ 정리
   - [Halley 법](halley-method.md): 값, 기울기, 이계도함수를 맞춘 쌍곡선의 영점으로 움직이는 반복, 삼차 수렴과 Householder 법, 극분해 반복
   - [신뢰영역 방법](trust-region.md): 2 차 모형을 믿을 반경 안에서 최소화하는 반복, 감소 비율로 반경을 갱신하는 전역 수렴
-  - [비선형 최소제곱](nonlinear-least-squares.md): 잔차 제곱합의 최소화, Jacobian 으로 Hessian 을 근사하는 Gauss–Newton 과 감쇠를 더한 Levenberg–Marquardt
+  - [비선형 최소제곱](nonlinear-least-squares.md): 잔차 제곱합의 최소화, Jacobi 행렬로 Hessian 을 근사하는 Gauss–Newton 과 감쇠를 더한 Levenberg–Marquardt
   - [준Newton 법](quasi-newton-methods.md): secant 조건으로 Hessian 근사를 갱신하는 BFGS(Broyden–Fletcher–Goldfarb–Shanno)와 그 제한 기억 판 L-BFGS, 초선형 수렴
-  - [Newton–Krylov 방법](newton-krylov-methods.md): Newton 걸음의 선형계를 Jacobian 과 벡터의 곱만 쓰는 반복법으로 대강 푸는 방법, 강제항과 선형·초선형·이차 수렴, Eisenstat–Walker 강제항, 차분 곱과 그 오차, 전역화와 전처리. 선형대수 개관의 GMRES 를 먼저 읽는다
+  - [Newton–Krylov 방법](newton-krylov-methods.md): Newton 걸음의 선형계를 Jacobi 행렬과 벡터의 곱만 쓰는 반복법으로 대강 푸는 방법, 강제항과 선형·초선형·이차 수렴, Eisenstat–Walker 강제항, 차분 곱과 그 오차, 전역화와 전처리. 선형대수 개관의 GMRES 를 먼저 읽는다
   - [순차 이차 계획법](sequential-quadratic-programming.md): 제약 문제의 KKT 조건에 Newton 법을 쓴 반복, 이차 계획 부분문제, 국소 이차 수렴과 벌점 함수에 의한 전역화
 
 ## 선형·반정부호 계획법

@@ -81,7 +81,7 @@ $$
 # 활용
 
 - 전자 구조 계산의 자기 일관 반복. 밀도에서 퍼텐셜을 만들고 다시 밀도를 구하는 고정점 반복이 진동하거나 느릴 때, 앞선 밀도들을 섞는 이 방법을 쓰고 이 분야에서는 Pulay 혼합(Pulay mixing)이라 부른다.
-- 미분방정식의 비선형 풀이. 고정점 꼴의 Picard 반복에 붙여 Jacobian 없이 [Newton 법](newton-method.md)에 가까운 속도를 얻는다.
+- 미분방정식의 비선형 풀이. 고정점 꼴의 Picard 반복에 붙여 [Jacobi 행렬](jacobian-matrix.md) 없이 [Newton 법](newton-method.md)에 가까운 속도를 얻는다.
 - 최적화와 반복 알고리즘. 교대 방향 승수법(alternating direction method of multipliers)이나 기댓값 최대화(expectation–maximization)처럼 한 걸음이 고정점 사상으로 적히는 알고리즘의 수렴을 가속한다.
 
 [^1]: H. F. Walker, P. Ni, "Anderson acceleration for fixed-point iterations", SIAM Journal on Numerical Analysis 49 (2011), 1715–1735.

@@ -107,7 +107,7 @@ $j$ 번째 걸음은 행렬-벡터 곱 한 번과 내적 $j+1$ 번이 들고, $m
 # 활용
 
 - 비대칭 희소 계의 표준 풀이. [유한요소법](finite-element-method.md)으로 대류 항이 있는 방정식을 이산화하면 강성행렬이 대칭이 아니고, [불완전 LU 분해](incomplete-lu.md)로 [전처리](preconditioning.md)한 GMRES 로 푼다. 오른쪽 전처리는 원래 계의 잔차를 최소화하므로 멈춤 기준이 그대로 쓰인다.
-- [Jacobian 없는 Newton–Krylov 방법](newton-krylov-methods.md)(Jacobian-free Newton–Krylov method). [Newton 법](newton-method.md)의 걸음마다 Jacobian 계 $J\delta=-F(x)$ 를 GMRES 로 풀고, $Jv$ 는 $(F(x+\varepsilon v)-F(x))/\varepsilon$ 으로 계산해 $J$ 를 만들지 않는다.
+- [Jacobi 행렬 없는 Newton–Krylov 방법](newton-krylov-methods.md)(Jacobian-free Newton–Krylov method). [Newton 법](newton-method.md)의 걸음마다 [Jacobi 행렬](jacobian-matrix.md) 계 $J\delta=-F(x)$ 를 GMRES 로 풀고, $Jv$ 는 $(F(x+\varepsilon v)-F(x))/\varepsilon$ 으로 계산해 $J$ 를 만들지 않는다.
 - [영역 분할법](domain-decomposition.md)의 승법 Schwarz 전처리(multiplicative Schwarz preconditioner). 부분영역을 차례로 푸는 전처리는 대칭이 아니므로 공액기울기법 대신 GMRES 와 함께 쓴다.
 
 [^1]: Y. Saad and M. H. Schultz, "GMRES: a generalized minimal residual algorithm for solving nonsymmetric linear systems", *SIAM Journal on Scientific and Statistical Computing* 7 (1986), 856–869.

@@ -26,7 +26,7 @@ $$
 
 ## Broyden 법
 
-**Broyden 법(Broyden's method)** 은 비선형 방정식 $F(x)=0$ 에서 Jacobian 근사 $J\_k$ 를 다음 계수 1 갱신(rank-one update)으로 고치는 반복이다.
+**Broyden 법(Broyden's method)** 은 비선형 방정식 $F(x)=0$ 에서 [Jacobi 행렬](jacobian-matrix.md) 근사 $J\_k$ 를 다음 계수 1 갱신(rank-one update)으로 고치는 반복이다.
 
 $$
 J\_{k+1}=J\_k+\frac{(y\_k-J\_ks\_k)s\_k^{\mathsf T}}{s\_k^{\mathsf T}s\_k},\qquad y\_k=F(x\_{k+1})-F(x\_k)

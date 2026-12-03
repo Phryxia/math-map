@@ -92,7 +92,7 @@ $$
 
 ## 재모수화
 
-$\theta=h(\eta)$ 로 모수를 바꾸고 $J=\partial h/\partial\eta$ 를 Jacobian 행렬이라 하면 정보가 다음으로 변한다.
+$\theta=h(\eta)$ 로 모수를 바꾸고 $J=\partial h/\partial\eta$ 를 [Jacobi 행렬](jacobian-matrix.md)이라 하면 정보가 다음으로 변한다.
 
 $$
 I\_\eta(\eta)=J^{\mathsf T}I\_\theta\big(h(\eta)\big)\thinspace J

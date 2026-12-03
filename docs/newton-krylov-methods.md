@@ -2,7 +2,7 @@
 
 # 개요
 
-**Newton–Krylov 방법(Newton–Krylov method)** 은 [Newton 법](newton-method.md)의 각 걸음에서 Jacobian 계를 [GMRES](gmres.md) 같은 반복법으로 대강 풀어 비선형 연립방정식 $F(x)=0$ 을 푸는 방법이다. 비선형 편미분방정식을 격자에서 이산화하면 미지수가 수백만 개이고, Jacobian 행렬을 만들어 걸음마다 분해할 수 없다. 반복법은 Jacobian 과 벡터의 곱만 쓰므로 그 곱을 $F$ 의 차분으로 계산하고, 선형계를 푸는 정확도를 비선형 잔차에 맞추어 계산량을 줄인다.
+**Newton–Krylov 방법(Newton–Krylov method)** 은 [Newton 법](newton-method.md)의 각 걸음에서 [Jacobi 행렬](jacobian-matrix.md) 계를 [GMRES](gmres.md) 같은 반복법으로 대강 풀어 비선형 연립방정식 $F(x)=0$ 을 푸는 방법이다. 비선형 편미분방정식을 격자에서 이산화하면 미지수가 수백만 개이고, Jacobi 행렬을 만들어 걸음마다 분해할 수 없다. 반복법은 Jacobi 행렬과 벡터의 곱만 쓰므로 그 곱을 $F$ 의 차분으로 계산하고, 선형계를 푸는 정확도를 비선형 잔차에 맞추어 계산량을 줄인다.
 
 # 직관
 
@@ -12,7 +12,7 @@ $$
 F(x,y)=\begin{pmatrix}x^2+y-3\cr x+y^2-5\end{pmatrix}=0
 $$
 
-Newton 법은 $x_k$ 에서 Jacobian $J_k=F'(x_k)$ 로 $J_ks_k=-F(x_k)$ 를 풀고 $x_{k+1}=x_k+s_k$ 로 간다. $x_0=(1,1)$ 에서 $F(x_0)=(-1,-3)$ 이고 다음과 같다.
+Newton 법은 $x_k$ 에서 Jacobi 행렬 $J_k=F'(x_k)$ 로 $J_ks_k=-F(x_k)$ 를 풀고 $x_{k+1}=x_k+s_k$ 로 간다. $x_0=(1,1)$ 에서 $F(x_0)=(-1,-3)$ 이고 다음과 같다.
 
 $$
 J_0=\begin{pmatrix}2&1\cr 1&2\end{pmatrix}
@@ -44,7 +44,7 @@ $\eta_k=0$ 이면 Newton 법이다. 직관 절의 GMRES 한 걸음은 $\eta_0=0.
 
 ## 차분 곱
 
-Jacobian 과 벡터의 곱을 다음 차분으로 바꾼 Newton–Krylov 방법을 **행렬 없는 Newton–Krylov 방법(Jacobian-free Newton–Krylov method)** 이라 한다[^2].
+Jacobi 행렬과 벡터의 곱을 다음 차분으로 바꾼 Newton–Krylov 방법을 **행렬 없는 Newton–Krylov 방법(Jacobian-free Newton–Krylov method)** 이라 한다[^2].
 
 $$
 F'(x)v\approx\frac{F(x+\varepsilon v)-F(x)}{\varepsilon}
@@ -104,13 +104,13 @@ $F$ 가 두 번 미분가능하면 차분 곱의 오차는 $\varepsilon\Vert v\V
 
 ## 전역화와 전처리
 
-$x_0$ 이 해에서 멀면 국소 수렴 정리가 적용되지 않는다. 걸음 $s_k$ 를 줄여 $\Vert F\Vert$ 가 충분히 감소하게 하는 선 탐색(line search)이나 [신뢰영역 방법](trust-region.md)을 함께 쓴다. GMRES 의 걸음 수를 줄이는 [전처리](preconditioning.md) 행렬은 Jacobian 을 만들지 않으므로 따로 정한다. 대개 물리 모형을 단순하게 한 근사 Jacobian 의 [불완전 LU 분해](incomplete-lu.md)나 다중격자를 쓴다[^2].
+$x_0$ 이 해에서 멀면 국소 수렴 정리가 적용되지 않는다. 걸음 $s_k$ 를 줄여 $\Vert F\Vert$ 가 충분히 감소하게 하는 선 탐색(line search)이나 [신뢰영역 방법](trust-region.md)을 함께 쓴다. GMRES 의 걸음 수를 줄이는 [전처리](preconditioning.md) 행렬은 Jacobi 행렬을 만들지 않으므로 따로 정한다. 대개 물리 모형을 단순하게 한 근사 Jacobi 행렬의 [불완전 LU 분해](incomplete-lu.md)나 다중격자를 쓴다[^2].
 
 # 활용
 
 - [강성 방정식](stiff-equations.md)의 음적 시간 적분. 후진 Euler 걸음(backward Euler step)은 $u_n$ 에서 $G(u)=u-u_n-hf(u)=0$ 을 풀어 $u_{n+1}$ 을 얻고, $G'(u)v$ 를 $f$ 의 차분으로 계산해 걸음마다 Newton–Krylov 방법으로 푼다.
-- 유체와 플라스마의 정상 상태 계산. 이산화한 [Navier–Stokes 방정식](navier-stokes-equations.md)의 잔차 함수만 있는 코드에 Jacobian 을 손으로 유도하지 않고 Newton 법을 붙인다.
-- 비대칭 Jacobian 계. Jacobian 이 대칭이 아니면 GMRES 대신 [BiCGSTAB](bicgstab.md)을 쓸 수 있고, 차분 곱은 $F'(x)^{\mathsf T}$ 와의 곱을 주지 않으므로 전치가 없는 반복법만 쓴다.
+- 유체와 플라스마의 정상 상태 계산. 이산화한 [Navier–Stokes 방정식](navier-stokes-equations.md)의 잔차 함수만 있는 코드에 Jacobi 행렬을 손으로 유도하지 않고 Newton 법을 붙인다.
+- 비대칭 Jacobi 행렬 계. Jacobi 행렬이 대칭이 아니면 GMRES 대신 [BiCGSTAB](bicgstab.md)을 쓸 수 있고, 차분 곱은 $F'(x)^{\mathsf T}$ 와의 곱을 주지 않으므로 전치가 없는 반복법만 쓴다.
 
 [^1]: R. S. Dembo, S. C. Eisenstat, T. Steihaug, "Inexact Newton methods", *SIAM Journal on Numerical Analysis* 19 (1982), 400–408.
 [^2]: D. A. Knoll and D. E. Keyes, "Jacobian-free Newton–Krylov methods: a survey of approaches and applications", *Journal of Computational Physics* 193 (2004), 357–397.

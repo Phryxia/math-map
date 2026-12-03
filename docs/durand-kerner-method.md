@@ -68,7 +68,7 @@ $$
 
 ## Newton 법으로서의 해석
 
-근삿값 $z=(z_1,\dots,z_n)$ 에 $\prod_j(x-z_j)$ 의 계수 $n$ 개를 대응시키는 사상을 $E$ 라 하면, $p$ 의 근 전체를 구하는 문제는 연립방정식 $E(z)=(a_{n-1},\dots,a_0)$ 이다. 이 연립방정식에 다변수 [Newton 법](newton-method.md)을 쓰면 한 걸음이 Durand–Kerner 걸음과 같다. 위 보간 등식이 $E$ 의 Jacobian 으로 선형계를 푼 결과다.
+근삿값 $z=(z_1,\dots,z_n)$ 에 $\prod_j(x-z_j)$ 의 계수 $n$ 개를 대응시키는 사상을 $E$ 라 하면, $p$ 의 근 전체를 구하는 문제는 연립방정식 $E(z)=(a_{n-1},\dots,a_0)$ 이다. 이 연립방정식에 다변수 [Newton 법](newton-method.md)을 쓰면 한 걸음이 Durand–Kerner 걸음과 같다. 위 보간 등식이 $E$ 의 [Jacobi 행렬](jacobian-matrix.md)로 선형계를 푼 결과다.
 
 따라서 $p$ 의 근이 모두 단순근이고 초깃값이 근에 충분히 가까우면 Durand–Kerner 반복은 이차 수렴한다. 중근이 있으면 그 근으로 가는 근삿값들의 수렴이 선형으로 떨어진다.
 

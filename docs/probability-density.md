@@ -90,7 +90,7 @@ $$
 \rho\_Y(y)=\rho\_X\big(g^{-1}(y)\big)\left\vert\det Dg^{-1}(y)\right\vert
 $$
 
-증명의 요지. $P(Y\in B)=P(X\in g^{-1}(B))$ 를 $\rho\_X$ 의 적분으로 쓰고 [치환적분](integration-by-substitution.md) 공식을 적용하면 Jacobian [행렬식](determinants.md)의 절댓값이 인자로 나온다.[^3]
+증명의 요지. $P(Y\in B)=P(X\in g^{-1}(B))$ 를 $\rho\_X$ 의 적분으로 쓰고 [치환적분](integration-by-substitution.md) 공식을 적용하면 Jacobi [행렬식](determinants.md)의 절댓값이 인자로 나온다.[^3]
 
 $n=1$ 이고 $g$ 가 단조증가일 때는 $\rho\_Y(y)=\rho\_X(g^{-1}(y))/g'(g^{-1}(y))$ 다. 직관 절의 $X=U^2$ 가 이 경우이고 $g^{-1}(t)=\sqrt t$ , $g'(u)=2u$ 를 넣으면 $\rho\_X(t)=1/(2\sqrt t)$ 가 나온다.
 
@@ -113,7 +113,7 @@ $X$ 가 $\mathbb R^n$ 의 $\lambda$ 측도 $0$ 인 집합에 값을 가지면 $\
 - [최대가능도 추정](maximum-likelihood.md). 관측 $x\_1,\dots,x\_n$ 의 결합밀도를 모수 $\theta$ 의 함수로 본 것이 가능도이고, 이를 최대화해 $\theta$ 를 고른다. 독립일 때 결합밀도가 곱이 되어 로그가능도가 합이 된다.
 - [지수족](exponential-families.md). 밀도를 $h(x)\exp(\langle\theta,T(x)\rangle-A(\theta))$ 꼴로 적은 분포족이다. 기준측도를 바꾸면 $h$ 가 달라지므로 이 표현은 기준측도에 의존한다.
 - [KL divergence](kl-divergence.md)(Kullback–Leibler divergence). 두 분포가 공통 기준측도에 대해 밀도 $p,q$ 를 가지면 $\int p\log(p/q)\thinspace d\mu$ 가 KL divergence 이고, 기준측도의 선택과 무관하다.
-- [Shannon 엔트로피](entropy.md). 이산분포의 질량함수로 쓴 엔트로피를 밀도로 바꿔 쓴 것이 미분 엔트로피 $-\int\rho\log\rho\thinspace d\lambda$ 다. 변수변환에서 Jacobian 항만큼 달라지므로 이산 엔트로피와 달리 좌표에 의존한다.
+- [Shannon 엔트로피](entropy.md). 이산분포의 질량함수로 쓴 엔트로피를 밀도로 바꿔 쓴 것이 미분 엔트로피 $-\int\rho\log\rho\thinspace d\lambda$ 다. 변수변환에서 Jacobi 행렬식 항만큼 달라지므로 이산 엔트로피와 달리 좌표에 의존한다.
 - [측도변환](change-of-measure.md). 기준측도를 다른 확률측도로 잡으면 밀도가 우도비이고, 중요도 표본추출과 우도비 검정이 이를 쓴다.
 
 [^1]: Walter Rudin, *Real and Complex Analysis*, 3rd ed., McGraw–Hill, 1987, Chapter 6. Lebesgue 분해정리와 Radon–Nikodym 정리.

@@ -118,7 +118,7 @@ $A$ 를 곱하지 않고 작은 행렬의 고유벡터 마지막 성분만으로
 
 - 희소 고윳값 라이브러리. ARPACK(Arnoldi package)은 이 방법을 구현하고, 수치 계산 환경의 희소 행렬 고윳값 함수가 대부분 이것을 부른다[^2]. 대칭 행렬에서는 $H_m$ 이 삼중대각이라 암묵적 재시작 Lanczos 방법이 된다.
 - 그래프의 작은 고윳값. [Laplacian 행렬](graph-laplacian.md)의 가장 작은 고윳값 몇 개와 고유벡터를 스펙트럼 군집에 쓴다. 작은 고윳값은 서로 붙어 있어 수렴이 느리므로 $(A-\sigma I)^{-1}$ 에 이 방법을 쓰는 이동-역(shift-invert) 변환과 함께 쓴다.
-- 흐름의 선형 안정성. 정상 유동 주위에서 선형화한 Jacobian 행렬은 대칭이 아니고, 실수부가 가장 큰 고윳값 몇 개가 유동의 안정성을 정한다[^4]. 원하는 Ritz 값을 실수부 순서로 골라 같은 절차를 쓴다.
+- 흐름의 선형 안정성. 정상 유동 주위에서 선형화한 [Jacobi 행렬](jacobian-matrix.md)은 대칭이 아니고, 실수부가 가장 큰 고윳값 몇 개가 유동의 안정성을 정한다[^4]. 원하는 Ritz 값을 실수부 순서로 골라 같은 절차를 쓴다.
 
 [^1]: D. C. Sorensen, "Implicit application of polynomial filters in a k-step Arnoldi method", *SIAM Journal on Matrix Analysis and Applications* 13 (1992), 357–385.
 [^2]: R. B. Lehoucq, D. C. Sorensen, C. Yang, *ARPACK Users' Guide: Solution of Large-Scale Eigenvalue Problems with Implicitly Restarted Arnoldi Methods*, SIAM (1998).
