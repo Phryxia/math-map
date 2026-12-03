@@ -55,6 +55,25 @@ $$
 
 둘째 단계의 한 걸음은 행렬-벡터 곱 한 번과 벡터 덧셈 두 번이다. 내적이 없으므로 병렬 계산에서 전역 통신이 없고, 저장하는 벡터는 $x$, $r$, $Ar$ 셋뿐이다. GMRES 를 같은 걸음 수만큼 돌리면 걸음마다 내적의 수와 저장하는 벡터의 수가 하나씩 는다.
 
+## 켤레 근의 실수 이차 인수
+
+실수 행렬 $A$ 의 잔차 다항식은 계수가 실수라서 복소 근이 켤레 쌍 $\rho$, $\bar\rho$ 로 나온다. $\rho=\alpha+i\beta$ 이면 두 인수의 곱은 다음 실수 계수 이차식이다.
+
+$$
+\Bigl(1-\frac z\rho\Bigr)\Bigl(1-\frac z{\bar\rho}\Bigr)=1-\frac{2\alpha}{\lvert\rho\rvert^2}z+\frac1{\lvert\rho\rvert^2}z^2
+$$
+
+두 근을 한 번에 처리하는 갱신은 다음과 같다. 잔차에는 위 이차식에 $A$ 를 넣은 행렬이 곱해지고, 행렬-벡터 곱은 $Ar$ 과 $A(Ar)$ 의 두 번이다.
+
+$$
+\begin{aligned}
+x&\leftarrow x+\frac{2\alpha}{\lvert\rho\rvert^2}r-\frac1{\lvert\rho\rvert^2}Ar\cr
+r&\leftarrow r-\frac{2\alpha}{\lvert\rho\rvert^2}Ar+\frac1{\lvert\rho\rvert^2}A^2r
+\end{aligned}
+$$
+
+고윳값이 $1\pm i$ 인 $2\times 2$ 실수 행렬에서는 GMRES 두 걸음의 잔차 다항식이 특성다항식 $z^2-2z+2$ 를 $p(0)=1$ 로 맞춘 $1-z+z^2/2$ 다. $\alpha=1$, $\lvert\rho\rvert^2=2$ 이므로 위 식의 계수 $2\alpha/\lvert\rho\rvert^2=1$ 과 $1/\lvert\rho\rvert^2=1/2$ 가 이 다항식의 계수와 같다.
+
 ## 근의 순서
 
 $p_k$ 를 근 하나씩 곱하면 중간 단계의 잔차는 $p_k$ 의 일부 인수만 곱한 것이다. 작은 근부터 차례로 곱하면 큰 고윳값 방향의 성분이 중간에 크게 불어나 반올림 오차가 커진다. [Leja 점](leja-points.md)을 고르는 규칙을 근들에 쓴 Leja 순서는 이미 고른 근들까지의 거리의 곱이 가장 큰 근을 다음 근으로 고르는 순서이고, 중간 단계의 다항식이 고윳값 영역에서 너무 커지지 않게 한다[^2].
