@@ -90,6 +90,7 @@ $$
 ## 더 알아보기
 
 - [Macaulay 정리](macaulay-theorem.md)
+- [Hilbert 스킴](hilbert-scheme.md)
 - [Hilbert syzygy 정리](hilbert-syzygy-theorem.md)
 - [Hilbert–Samuel 중복도](hilbert-samuel-multiplicity.md)
 
