@@ -91,6 +91,7 @@ $\mathbb P^2$ 에서 차수 $m$ 과 $n$ 인 두 곡선이 공통 성분을 갖�
 ### 다양체의 예
 
 - [Veronese 매장](veronese-embedding.md)
+- [Segre 매장](segre-embedding.md)
 - [토릭 다양체](toric-varieties.md)
 - [아벨 다양체](abelian-varieties.md)
 

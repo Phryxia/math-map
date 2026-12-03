@@ -28,7 +28,7 @@ $X\subset\mathbb P^n$ 의 원뿔 $\widehat X\subset\mathbb C^{n+1}$ 을 $X$ 의 
 
 ## 정칙사상의 대수성
 
-사영다양체 사이의 정칙사상은 그래프가 $\mathbb P^n\times\mathbb P^m$ 의 해석적 부분집합이다. Segre 매장으로 이 곱을 사영공간에 넣고 Chow 정리를 쓰면 그래프가 대수적 집합이므로 정칙사상은 다항식으로 주어지는 사상이다.
+사영다양체 사이의 정칙사상은 그래프가 $\mathbb P^n\times\mathbb P^m$ 의 해석적 부분집합이다. [Segre 매장](segre-embedding.md)으로 이 곱을 사영공간에 넣고 Chow 정리를 쓰면 그래프가 대수적 집합이므로 정칙사상은 다항식으로 주어지는 사상이다.
 
 같은 이유로 사영공간에 매장된 콤팩트 [Riemann 곡면](riemann-surfaces.md)은 대수곡선이다.
 

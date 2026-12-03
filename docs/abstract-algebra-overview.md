@@ -202,6 +202,7 @@ graph TD
     - [유리 정규 곡선](rational-normal-curves.md): 사영직선을 d 차 단항식으로 보낸 곡선, 꼬인 삼차곡선과 세 이차식, 2×d 행렬의 소행렬식, 초평면에 들지 않는 곡선의 최소 차수, Eagon–Northcott 선형 분해, d+3 개의 점을 지나는 유일한 곡선
       - [최소 차수 다양체](varieties-of-minimal-degree.md): 초평면에 들지 않는 기약 다양체의 차수 하한 codim + 1, 유리 정규 두루마리, 이차 초곡면·Veronese 곡면·두루마리로 나누는 del Pezzo–Bertini 분류, 2×2 소행렬식 방정식과 선형 분해
     - [할선 다양체](secant-varieties.md): 다양체 위 r 개 점이 펼치는 부분공간의 합집합, 기대 차원과 결손, 삼차 초곡면인 Veronese 곡면의 할선 다양체, Terracini 보조정리, Waring 계수와 Alexander–Hirschowitz, Severi 정리
+  - [Segre 매장](segre-embedding.md): 두 사영공간의 곱을 좌표의 곱으로 묻는 사상, 이차곡면 xw = yz, 계수 1 행렬과 2×2 소행렬식 방정식, 차수 C(m+n, m), 곱공간의 사영성과 텐서의 계수
   - [Chow 정리](chow-theorem.md): 사영공간의 해석적 부분집합이 동차다항식의 영점이라는 정리, y = eˣ 가 대수곡선이 아닌 이유, 원뿔로 하는 증명, 정칙사상의 대수성, GAGA. 복소해석 개관의 정칙함수를 먼저 읽는다
   - [아벨 다양체](abelian-varieties.md): 군 구조를 갖춘 완비 다양체와 강체성에서 따라 나오는 교환성
     - [Kummer 곡면](kummer-surfaces.md): 아벨 곡면을 x 와 −x 로 묶은 몫, 2 등분점 16 개가 주는 보통 이중점, 종수 2 Jacobi 다양체의 2Θ 사상으로 얻는 사차곡면과 16₆ 배치, 부풀림이 주는 Euler 표수 24 의 K3 곡면과 Nikulin 정리. 복소해석 개관의 Jacobi 다양체를 먼저 읽는다
