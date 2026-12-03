@@ -75,6 +75,7 @@ $$
 # 활용
 
 - Fibonacci 수. [Fibonacci 수](fibonacci-numbers.md)는 $\chi(x)=x^2-x-1$ 인 점화식의 해이고, 서로 다른 두 근으로 Binet 공식이 나온다.
+- 다항식의 근. [Bernoulli 법](bernoulli-method.md)은 다항식의 계수로 세운 선형 점화식을 돌려, 이웃한 항의 비로 절댓값이 가장 큰 근을 구한다.
 - 짧은 점화식 찾기. [Berlekamp–Massey 알고리즘](berlekamp-massey.md)은 수열의 처음 $2k$ 항에서 그 수열을 만족하는 가장 짧은 선형 점화식을 찾는다.
 - 선형 되먹임 자리이동 레지스터. [선형 되먹임 자리이동 레지스터](linear-feedback-shift-registers.md)의 출력은 유한체 위의 선형 점화식의 해다.
 - 디지털 필터. [IIR 필터](iir-filters.md)(infinite impulse response filter)는 입력이 더해진 선형 점화식으로 출력을 계산한다.
@@ -91,5 +92,8 @@ $$
 ## 더 알아보기
 
 - [Fibonacci 수](fibonacci-numbers.md)
+- [Bernoulli 법](bernoulli-method.md)
+- [선형 되먹임 자리이동 레지스터](linear-feedback-shift-registers.md)
+- [Berlekamp–Massey 알고리즘](berlekamp-massey.md)
 
 #combinatorics #linear_algebra #algorithms

@@ -188,8 +188,6 @@ $$
 
 - [선형 점화식](linear-recurrences.md)
 - [Hankel 행렬](hankel-matrices.md)
-- [Berlekamp–Massey 알고리즘](berlekamp-massey.md)
 - [z 변환](z-transform.md)
-- [Bernoulli 법](bernoulli-method.md)
 
 #combinatorics #analysis #probability

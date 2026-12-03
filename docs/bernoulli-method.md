@@ -105,8 +105,8 @@ $$
 
 ## 선수지식
 
+- [선형 점화식](linear-recurrences.md)
 - [거듭제곱법](power-iteration.md)
-- [생성함수](generating-functions.md)
 
 ## 더 알아보기
 

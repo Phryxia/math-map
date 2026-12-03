@@ -81,6 +81,7 @@ $q=2$ 이고 주기를 $N=2^n-1$ 이라 한다. 다음은 S. W. Golomb 이 정�
 ## 선수지식
 
 - [유한체](finite-fields.md)
+- [선형 점화식](linear-recurrences.md)
 
 ## 더 알아보기
 
