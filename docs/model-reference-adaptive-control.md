@@ -107,6 +107,31 @@ $$
 
 직관 절에서 $\hat k_x=-3$ 으로 두고 $\hat k_r$ 만 고치면, $\partial x/\partial\hat k_r$ 은 $\dot y=-2y+r$ 의 해 $x_m/2$ 이므로 MIT 규칙은 $\dot{\hat k}\_r=-\gamma ex_m/2$ 다. Lyapunov 함수로 얻은 규칙은 $e$ 에 $x_m$ 대신 $r$ 을 곱한다. MIT 규칙은 이득을 천천히 바꾼다는 가정 위에서 유도되어, $\gamma$ 나 $r$ 의 크기가 크면 닫힌 계가 불안정해질 수 있다[^2].
 
+## 복합 적응
+
+추적 오차만 보는 갱신 규칙은 $e$ 가 작으면 이득을 거의 고치지 않는다. 장치의 입출력에서 계수를 직접 맞춰 보는 오차를 함께 쓰는 갱신 규칙을 **복합 적응(composite adaptation)** 이라 한다[^4].
+
+$b=1$ 을 알고 $a$ 만 모르는 장치 $\dot x=ax+u$ 에 $u=(a_m-\hat a)x+b_mr$ 을 쓴다. $\tilde a=\hat a-a$ 로 두면 $\dot e=a_me-\tilde ax$ 이다. $\dot x$ 를 재지 않으므로 $x$ 와 $u$ 를 $\dot w=-\lambda w+x$, $\dot u_f=-\lambda u_f+u$ 로 걸러 $z=x-\lambda w-u_f$ 를 만든다. 초기값에서 오는 $e^{-\lambda t}$ 항을 빼면 $z=aw$ 이고, **예측 오차(prediction error)** $\varepsilon=\hat aw-z$ 는 $\tilde aw$ 다.
+
+복합 적응의 갱신 규칙은 다음과 같다.
+
+$$
+\dot{\hat a}=\gamma\left(ex-w\varepsilon\right)
+$$
+
+$V=e^2/2+\tilde a^2/(2\gamma)$ 에 넣으면 $ex$ 항이 $\dot e$ 의 $-\tilde ax$ 항을 지우고 $\dot V=a_me^2-\varepsilon^2$ 이 남는다. $\dot V$ 에 $-\varepsilon^2$ 이 더해져, $e$ 가 작아도 $w\ne 0$ 이면 $\tilde a$ 가 줄어든다.
+
+직관 절의 $a=1$, $a_m=-2$, $b_m=2$, $r=1$ 에서 $x$ 가 $1$ 근처에 있으면 $\lambda=1$ 일 때 $w$ 도 $1$ 근처이고, $e$ 와 $\tilde a$ 에 대해 다음 일차 근사가 나온다. $\gamma=10$ 으로 둔다.
+
+$$
+\begin{aligned}
+&\text{추적 오차만:}\quad \dot e=-2e-\tilde a,\quad \dot{\tilde a}=10e \cr
+&\text{복합 적응:}\quad \dot e=-2e-\tilde a,\quad \dot{\tilde a}=10e-10\tilde a
+\end{aligned}
+$$
+
+앞의 계는 특성방정식이 $s^2+2s+10=0$ 이라 근이 $-1\pm 3i$ 이고, 오차가 진동하며 $e^{-t}$ 로 줄어든다. 뒤의 계는 $s^2+12s+30=0$ 이라 근이 $-6\pm\sqrt 6$, 곧 약 $-3.55$ 와 $-8.45$ 이고, 진동 없이 $e^{-3.55t}$ 보다 빨리 줄어든다.
+
 ## 출력 되먹임과 상대 차수
 
 상태 대신 출력 $y$ 만 재는 $n$ 차 장치에서는 입력과 출력을 거른 신호로 회귀 벡터를 만들고 이득 $2n$ 개를 고친다. 이때 장치의 영점이 모두 왼쪽 반평면에 있는 최소 위상(minimum phase)이고, 차수와 상대 차수(relative degree)와 고주파 이득의 부호를 안다고 가정한다[^3].
@@ -122,6 +147,7 @@ $$
 [^1]: P. A. Ioannou, J. Sun, *Robust Adaptive Control*, Prentice Hall, 1996, 6 장.
 [^2]: K. J. Åström, B. Wittenmark, *Adaptive Control*, 2nd ed., Addison-Wesley, 1995, 5 장.
 [^3]: K. S. Narendra, A. M. Annaswamy, *Stable Adaptive Systems*, Prentice Hall, 1989.
+[^4]: J.-J. E. Slotine, W. Li, *Applied Nonlinear Control*, Prentice Hall, 1991, 8 장.
 
 # 연관 문서
 
