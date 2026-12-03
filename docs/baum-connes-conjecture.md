@@ -59,7 +59,7 @@ Higson–Kasparov 의 증명은 Kasparov 의 Dirac–쌍대 Dirac 방법(Dirac�
 
 ## 계수가 있는 판의 반례
 
-Gromov 의 무작위 군에서 계수가 있는 Baum–Connes 추측은 성립하지 않는다(Higson–Lafforgue–Skandalis)[^4]. 이 군은 [Expander 그래프](expander-graphs.md)의 열을 Cayley 그래프 안에 담고, 반례의 계수 대수는 그 그래프 열에서 만든다.
+Gromov 의 무작위 군에서 계수가 있는 Baum–Connes 추측은 성립하지 않는다(Higson–Lafforgue–Skandalis)[^4]. 이 군은 [Expander 그래프](expander-graphs.md)의 열을 [Cayley 그래프](cayley-graphs.md) 안에 담고, 반례의 계수 대수는 그 그래프 열에서 만든다.
 
 ## 알려진 열린 문제
 

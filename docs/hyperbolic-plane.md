@@ -96,7 +96,7 @@ $$
 - [모듈러 형식](modular-forms.md): $\mathrm{SL}\_2(\mathbb Z)$ 가 쌍곡평면에 등거리변환으로 작용하고, 그 기본 영역은 넓이 $\pi/3$ 인 삼각형이다.
 - [Maass 형식](maass-forms.md): 쌍곡평면의 [Laplace–Beltrami 연산자](laplace-beltrami-operator.md) $y^2(\partial\_x^2+\partial\_y^2)$ 의 고유함수로 정의된다.
 - [Teichmüller 공간](teichmuller-space.md): 종수 $2$ 이상의 닫힌 곡면은 쌍곡평면을 $\mathrm{PSL}\_2(\mathbb R)$ 의 이산 부분군으로 나눈 것으로 얻는다. 곡면의 넓이는 Gauss–Bonnet 정리로 $4\pi(g-1)$ 이다.
-- [쌍곡군](hyperbolic-groups.md): 쌍곡평면의 측지 삼각형이 가늘다는 성질을 군의 Cayley 그래프로 옮긴 것이 쌍곡군의 정의다.
+- [쌍곡군](hyperbolic-groups.md): 쌍곡평면의 측지 삼각형이 가늘다는 성질을 군의 [Cayley 그래프](cayley-graphs.md)로 옮긴 것이 쌍곡군의 정의다.
 
 # 연관 문서
 

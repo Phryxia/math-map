@@ -155,6 +155,7 @@ $$
 ### 대수와 위상
 
 - [그래프 동형](graph-isomorphism.md)
+- [Cayley 그래프](cayley-graphs.md)
 - [그래프 Laplacian](graph-laplacian.md)
 - [강정칙 그래프](strongly-regular-graphs.md)
 - [초입방체 그래프](hypercube-graphs.md)

@@ -56,6 +56,7 @@ graph TD
 - [준무작위 군](quasirandom-groups.md): 자명하지 않은 기약 표현의 차원이 모두 D 이상인 유한군, 곱이 없는 집합이 n/D^(1/3) 보다 작다는 Gowers 정리, PSL₂(Fₚ) 와 Babai–Sós 물음, 곱 집합 ABC=G. 먼저 준무작위 그래프를 읽는다
 - [군 확대](group-extensions.md): 주어진 몫과 핵으로 군을 복원하는 문제와 분해 조건
   - [Schur 곱셈자](schur-multipliers.md): 중심 확대를 분류하는 둘째 호몰로지군
+- [Cayley 그래프](cayley-graphs.md): 군의 원소를 정점으로, 생성원을 오른쪽에 곱하는 관계를 변으로 둔 그래프, 낱말 거리, 연결성과 정칙성, 정점 추이성과 Sabidussi 정리, 생성집합을 바꿔도 상수배 안에 있는 거리
 - [군의 표시](group-presentations.md): 생성원과 관계자로 군을 적는 방법과 낱말 문제
   - [쌍곡군](hyperbolic-groups.md): Cayley 그래프의 측지삼각형이 일정한 폭 안에서 얇은 군
   - [Garside 정규형](garside-normal-form.md): 땋임군의 원소를 기본 땋임의 거듭제곱과 단순 땋임의 곱으로 유일하게 적는 표준형, 낱말 문제와 켤레 문제의 알고리즘

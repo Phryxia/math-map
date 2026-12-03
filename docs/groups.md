@@ -177,5 +177,6 @@ $$
 - [기본군](fundamental-group.md)
 - [단체 호몰로지](homology.md)
 - [그래프 동형](graph-isomorphism.md)
+- [Cayley 그래프](cayley-graphs.md)
 
 #group_theory #algebra #number_theory #cryptography

@@ -22,7 +22,7 @@ $$
 D=\lbrace\pm(1,0),\thinspace\pm(0,1),\thinspace\pm(1,1)\rbrace
 $$
 
-$D=-D$ 이므로 이웃 관계가 대칭이다. 직관 절의 $ab$ 는 원소 $(a,b)$ 다. 차의 집합으로 정한 그래프이므로 Cayley 그래프이고, $x\mapsto x+c$ 가 자기동형이라 어느 정점에서 보아도 모양이 같다.
+$D=-D$ 이므로 이웃 관계가 대칭이다. 직관 절의 $ab$ 는 원소 $(a,b)$ 다. 차의 집합으로 정한 그래프이므로 [Cayley 그래프](cayley-graphs.md)이고, $x\mapsto x+c$ 가 자기동형이라 어느 정점에서 보아도 모양이 같다.
 
 # 성질
 
