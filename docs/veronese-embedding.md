@@ -52,7 +52,7 @@ Veronese 곡면의 두 점을 잇는 직선들의 합집합은 위 행렬의 계
 
 - 차수를 일차로 바꾸기. $d$ 차 초곡면에 관한 진술을 $\nu_d$ 로 초평면에 관한 진술로 옮긴다. 일반적인 위치의 점을 지나는 초곡면의 개수 세기가 그 예다.
 - [Horikawa 곡면](horikawa-surfaces.md). $p_g=6$ 인 Horikawa 곡면의 표준 사상의 상이 Veronese 곡면이다.
-- 텐서와 대칭 행렬. 대칭 텐서의 계수 $1$ 인 것들이 Veronese 다양체이고, 할선 다양체가 대칭 텐서의 계수 분해 문제에 나타난다.
+- 텐서와 대칭 행렬. 대칭 텐서의 계수 $1$ 인 것들이 Veronese 다양체이고, [할선 다양체](secant-varieties.md)가 대칭 텐서의 계수 분해 문제에 나타난다.
 
 [^1]: J. Harris, *Algebraic Geometry: A First Course*, Graduate Texts in Mathematics 133, Springer, 1992, 2 강과 9 강.
 
@@ -65,5 +65,6 @@ Veronese 곡면의 두 점을 잇는 직선들의 합집합은 위 행렬의 계
 ## 더 알아보기
 
 - [유리 정규 곡선](rational-normal-curves.md)
+- [할선 다양체](secant-varieties.md)
 
 #algebra #combinatorics

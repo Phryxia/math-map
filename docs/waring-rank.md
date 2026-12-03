@@ -51,7 +51,7 @@ $XYZ$ 는 $8/2=4$ 이고, $XY$ 는 $4/2=2$ 로 직관 절과 맞는다.
 # 활용
 
 - 텐서 분해. 대칭 텐서를 계수 $1$ 텐서의 합으로 쓰는 문제가 Waring 계수이고, 신호 처리와 통계의 혼합 모형 추정에 쓰인다.
-- [Veronese 매장](veronese-embedding.md). $F$ 의 계수가 $r$ 이하인 것은 $F$ 가 Veronese 다양체의 $r$ 점 할선 공간에 있는 것과 같고, Alexander–Hirschowitz 정리는 할선 다양체의 차원을 정한다.
+- [Veronese 매장](veronese-embedding.md). $F$ 의 계수가 $r$ 이하인 것은 $F$ 가 Veronese 다양체의 $r$ 점 할선 공간에 있는 것과 같고, Alexander–Hirschowitz 정리는 [할선 다양체](secant-varieties.md)의 차원을 정한다.
 
 [^1]: A. Iarrobino, V. Kanev, *Power Sums, Gorenstein Algebras, and Determinantal Loci*, Lecture Notes in Mathematics 1721, Springer, 1999, 1 장.
 [^2]: E. Carlini, M. V. Catalisano, A. V. Geramita, "The solution to the Waring problem for monomials and the sum of coprime monomials", *Journal of Algebra* 370 (2012), 5–14. 하한은 K. Ranestad, F.-O. Schreyer, "On the rank of a symmetric form", *Journal of Algebra* 346 (2011), 340–342.
