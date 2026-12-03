@@ -14,7 +14,7 @@
 
 ## 형식적 유수
 
-유한 개의 음수 차수 항을 허용한 형식적 Laurent 급수(formal Laurent series) $F(z)=\sum_k f_k z^k$ 에서 $f_{-1}$ 을 **유수(residue)** 라 하고 $\mathop{\mathrm{Res}}F$ 로 쓴다. $\mathop{\mathrm{Res}}(z^{-2}+3z^{-1}+5)=3$ 이다. 계수 뽑기는 유수로 적힌다.
+유한 개의 음수 차수 항을 허용한 [형식적 Laurent 급수](formal-laurent-series.md) $F(z)=\sum_k f_k z^k$ 에서 $f_{-1}$ 을 **유수(residue)** 라 하고 $\mathop{\mathrm{Res}}F$ 로 쓴다. $\mathop{\mathrm{Res}}(z^{-2}+3z^{-1}+5)=3$ 이다. 계수 뽑기는 유수로 적힌다.
 
 $$
 \lbrack z^n\rbrack F(z)=\mathop{\mathrm{Res}}\thinspace F(z)z^{-n-1}

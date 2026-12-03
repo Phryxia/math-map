@@ -75,6 +75,7 @@ graph TD
   - [종결식](resultant.md): Sylvester 행렬의 행렬식으로 두 다항식의 공통근을 판정하는 값, 근의 곱 공식과 변수 소거
   - [부분분수 분해](partial-fraction-decomposition.md): 분모의 기약인수 거듭제곱마다 분수 하나로 나누는 분해의 존재와 유일성, 단순근 계수 p(c)/q′(c), 유리함수의 적분
   - [Laurent 다항식](laurent-polynomials.md): 음의 지수를 허용한 다항식의 환, 다항식환의 국소화와 정수의 군환, 정역 위에서 가역원이 단항식뿐이라는 것, x + x⁻¹ 의 다항식인 대칭 Laurent 다항식
+    - [형식적 Laurent 급수](formal-laurent-series.md): 음의 지수 항을 유한 개 허용한 급수의 체, 차수가 이산부값이라는 것과 k[[t]] 의 분수체, 로그 미분의 유수가 차수라는 것, p 진수와의 대응. 먼저 멱급수를 읽는다
 - [유일분해정역](unique-factorization-domains.md): 기약원 분해가 순서를 빼고 하나인 정역과 Gauss 보조정리
   - [유클리드 정역](euclidean-domains.md): 나머지가 줄어드는 나눗셈이 되는 정역과 Bézout 항등식
   - [유리근 정리](rational-root-theorem.md): 정수 계수 다항식의 유리수 근을 계수의 약수로 줄이는 정리, 삼차 이하 기약성과 정수적으로 닫힌 정역

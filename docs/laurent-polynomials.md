@@ -63,6 +63,7 @@ $x=e^{i\theta}$ 를 넣으면 $\cos n\theta$ 가 $\cos\theta$ 의 다항식이�
 - 매듭 불변량. [Alexander 다항식](alexander-polynomial.md)은 $\mathbb Z\lbrack t,t^{-1}\rbrack$ 의 원소이고, 가역원 $\pm t^n$ 을 곱하는 것만큼의 차이를 빼고 정해진다.
 - 클러스터 변수. [클러스터 대수](cluster-algebras.md)의 Laurent 현상(Laurent phenomenon)은 변이로 얻는 모든 변수가 처음 변수들의 Laurent 다항식이라는 정리다.
 - 해의 개수. [Bernstein–Kushnirenko 정리](bernstein-kushnirenko.md)는 계수가 일반적인 $n$ 변수 Laurent 다항식 $n$ 개의 공통 해의 개수를 지지집합의 볼록 껍질의 혼합 부피로 센다.
+- 무한 급수. 양의 지수 쪽으로 무한히 많은 항을 허용하면 [형식적 Laurent 급수](formal-laurent-series.md)의 체가 되고, Laurent 다항식은 그 체에서 $t$ 진 거리로 조밀하다.
 - 유한 길이 신호. 유한 개의 표본만 $0$ 이 아닌 신호의 [z 변환](z-transform.md)은 $z$ 의 Laurent 다항식이다.
 
 # 연관 문서
@@ -76,5 +77,6 @@ $x=e^{i\theta}$ 를 넣으면 $\cos n\theta$ 가 $\cos\theta$ 의 다항식이�
 
 - [클러스터 대수](cluster-algebras.md)
 - [Bernstein–Kushnirenko 정리](bernstein-kushnirenko.md)
+- [형식적 Laurent 급수](formal-laurent-series.md)
 
 #ring_theory #algebra #combinatorics
