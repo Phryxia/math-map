@@ -74,7 +74,7 @@ $d=2$ 이면 일반적인 위치의 다섯 점을 지나는 원뿔곡선이 하�
 
 ## 선수지식
 
-- [사영다양체](projective-varieties.md)
+- [Veronese 매장](veronese-embedding.md)
 - [Hilbert–Burch 정리](hilbert-burch-theorem.md)
 
 ## 더 알아보기

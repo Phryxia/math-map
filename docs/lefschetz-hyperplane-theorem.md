@@ -42,7 +42,7 @@ $2n-i\gt n$, 곧 $i\lt n$ 이면 Andreotti–Frankel 정리로 우변이 $0$ 이
 
 ## 초곡면의 코호몰로지
 
-$\mathbb P^{n+1}$ 안의 매끄러운 초곡면 $Y$ 를 차수 $d$ 의 Veronese 매장으로 보면 초평면 단면이다. 그래서 $i\lt n$ 에서 $H^i(Y;\mathbb Z)\cong H^i(\mathbb P^{n+1};\mathbb Z)$ 이고, $i\gt n$ 에서는 Poincaré 쌍대성으로 정해진다. 남은 $H^n(Y)$ 의 계수는 Euler 지표에서 나온다. $n\ge 2$ 이면 $Y$ 는 단일 연결이다.
+$\mathbb P^{n+1}$ 안의 매끄러운 초곡면 $Y$ 를 차수 $d$ 의 [Veronese 매장](veronese-embedding.md)으로 보면 초평면 단면이다. 그래서 $i\lt n$ 에서 $H^i(Y;\mathbb Z)\cong H^i(\mathbb P^{n+1};\mathbb Z)$ 이고, $i\gt n$ 에서는 Poincaré 쌍대성으로 정해진다. 남은 $H^n(Y)$ 의 계수는 Euler 지표에서 나온다. $n\ge 2$ 이면 $Y$ 는 단일 연결이다.
 
 직관 절의 $d^3-4d^2+6d$ 는 $Y$ 의 접다발에 대한 [특성류](characteristic-classes.md) 계산에서 나온다. $c(T_Y)=(1+H)^4/(1+dH)$ 의 $2$ 차 항은 $(d^2-4d+6)H^2$ 이고, $H^2$ 의 차수가 $d$ 이므로 Euler 지표가 $d(d^2-4d+6)$ 이다.
 

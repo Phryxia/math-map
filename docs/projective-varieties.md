@@ -90,7 +90,7 @@ $\mathbb P^2$ 에서 차수 $m$ 과 $n$ 인 두 곡선이 공통 성분을 갖�
 
 ### 다양체의 예
 
-- [유리 정규 곡선](rational-normal-curves.md)
+- [Veronese 매장](veronese-embedding.md)
 - [토릭 다양체](toric-varieties.md)
 - [아벨 다양체](abelian-varieties.md)
 
