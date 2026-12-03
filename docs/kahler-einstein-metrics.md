@@ -110,5 +110,6 @@ $$
 - [Kähler–Ricci 흐름](kahler-ricci-flow.md)
 - [Miyaoka–Yau 부등식](miyaoka-yau-inequality.md)
 - [K-안정성](k-stability.md)
+- [극값 Kähler 계량](extremal-kahler-metrics.md)
 
 #differential_geometry #complex_analysis #analysis
