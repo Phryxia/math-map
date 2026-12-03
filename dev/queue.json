@@ -1,16 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T04:52:17.861Z",
-  "nextSeq": 3583,
+  "savedAt": "2026-12-03T08:59:19.539Z",
+  "nextSeq": 3591,
   "items": [
-    {
-      "id": "9fcc800b",
-      "title": "Node 스크립트의 String.replace 치환문에서 $$ 가 수식 구분자를 먹는 사고",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 46차에 개요 첫 문단 앞에 정의 문장을 끼우는 Node 스크립트를 s.replace(anchor, text + anchor) 로 썼다. anchor 가 '$$ 로 시작하는 블록이어서 치환문에 $$ 가 들어갔고, String.replace 는 치환문의 $$ 를 리터럴 $ 하나로 바꾼다. 그 결과 airy-functions 와 mellin-transform 의 블록 구분자 '$$' 가 '$' 한 글자가 되어 블록 수식이 깨졌다. $& $' $` $1~$9 도 같은 치환 패턴이다(문자열 패턴에는 포획 그룹이 없어 $1 은 리터럴로 남는 것을 46차에 확인했다). render-check 와 4절 검사 여섯 가지가 이것을 전혀 잡지 못한다. 깨진 결과도 $ 하나로 둘러싼 인라인 수식으로 읽히기 때문이다. 잡아낸 것은 git diff -U0 으로 바뀐 줄을 눈으로 본 것이다. 규칙. docs 를 고치는 Node 스크립트에서 String.replace 와 String.replaceAll 을 쓰지 않는다. s.split(from) 으로 가르고 parts[0]+to+parts[1] 로 이어 붙이면 치환 패턴 해석이 없다(일치 횟수 확인도 함께 된다). 앞서 같은 자리에서 perl -i -pe 의 $ 보간 사고가 있었다(메모 bb29a567). 스크립트로 docs 를 고친 회차에는 커밋 전에 반드시 git diff -U0 으로 바뀐 줄 전부를 보고, 수식 구분자 $$ 가 $ 로 줄어든 줄이 없는지 확인한다.",
-      "createdAt": "2026-11-15T00:35:57.028Z",
-      "seq": 2929
-    },
     {
       "id": "7bb92f7d",
       "title": "수식 안 글자 연산자가 명령이 아닌 사고의 검사",
@@ -210,6 +202,14 @@
       "note": "5c299ca8 를 정리하며 넣은 스크립트 요청. 2026-12-03 회차에 docs 전체를 awk '/^\\$\\$ *$/{n++; if(n%2==0){getline nx; if(nx!=\"\") print FILENAME\":\"FNR}}' 와 한 줄 $$...$$ 블록 뒤 줄 검사로 돌려 0 건이었다. 재발을 막으려면 render-check 가 이 꼴을 보고해야 한다.",
       "createdAt": "2026-12-03T00:37:57.167Z",
       "seq": 3562
+    },
+    {
+      "id": "1dec5b34",
+      "title": "Node 스크립트의 String.replace 치환문에서 $$ 가 수식 구분자를 먹는 사고",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 46차에 개요 첫 문단 앞에 정의 문장을 끼우는 Node 스크립트를 s.replace(anchor, text + anchor) 로 썼다. anchor 가 '$$ 로 시작하는 블록이어서 치환문에 $$ 가 들어갔고, String.replace 는 치환문의 $$ 를 리터럴 $ 하나로 바꾼다. 그 결과 airy-functions 와 mellin-transform 의 블록 구분자 '$$' 가 '$' 한 글자가 되어 블록 수식이 깨졌다. $& $' $` $1~$9 도 같은 치환 패턴이다(문자열 패턴에는 포획 그룹이 없어 $1 은 리터럴로 남는 것을 46차에 확인했다). render-check 와 4절 검사 여섯 가지가 이것을 전혀 잡지 못한다. 깨진 결과도 $ 하나로 둘러싼 인라인 수식으로 읽히기 때문이다. 잡아낸 것은 git diff -U0 으로 바뀐 줄을 눈으로 본 것이다. 규칙. docs 를 고치는 Node 스크립트에서 String.replace 와 String.replaceAll 을 쓰지 않는다. s.split(from) 으로 가르고 parts[0]+to+parts[1] 로 이어 붙이면 치환 패턴 해석이 없다(일치 횟수 확인도 함께 된다). 앞서 같은 자리에서 perl -i -pe 의 $ 보간 사고가 있었다(메모 bb29a567). 스크립트로 docs 를 고친 회차에는 커밋 전에 반드시 git diff -U0 으로 바뀐 줄 전부를 보고, 수식 구분자 $$ 가 $ 로 줄어든 줄이 없는지 확인한다.",
+      "createdAt": "2026-12-03T08:36:03.060Z",
+      "seq": 3583
     },
     {
       "id": "c4f40bdb",
@@ -4540,14 +4540,6 @@
       "seq": 3572
     },
     {
-      "id": "0651579c",
-      "title": "laurent-polynomials 의 남은 후속 (2026-12-03 둘째)",
-      "priority": 10,
-      "note": "#ring_theory #algebra. 옛 aa5a8adb(id 가 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-03 둘째 회차에 laurent-polynomials 를 cluster-algebras(polynomial-rings 대신)와 bernstein-kushnirenko 의 부모로 두었다. alexander-polynomial, tropical-varieties 는 Laurent 다항식을 도구로 쓰는 정도라 간선을 두지 않았다. sparse-resultant 는 bernstein-kushnirenko 를 거쳐 후손이다. 남은 후보: 군환 Z[Z^n] 과 토러스 지표, Laurent 급수(형식적 Laurent 급수체).",
-      "createdAt": "2026-12-03T04:37:31.142Z",
-      "seq": 3575
-    },
-    {
       "id": "ab01ab5b",
       "title": "jacobian-matrix 의 남은 후속 (2026-12-03 둘째)",
       "priority": 10,
@@ -4602,6 +4594,22 @@
       "note": "#graph_theory #probability #complexity. 옛 7668f4eb(id 가 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-03 둘째 회차에 holant-problems(부모 counting-csp-dichotomy, kasteleyn-theorem)를 썼다. 남은 후보: holant-problems 의 후속으로 6 꼭짓점 모형(six-vertex model, Cai–Fu–Xia 이분법; 출처 확인 먼저), Holant 문제의 matchgate 항등식(Valiant 의 matchgate identities)과 Pfaffian 꼴의 실현 조건. counting-csp-dichotomy 보강 거리: Dyer–Richerby 의 강한 균형 조건을 예 하나로 보이기(원 논문 확인 먼저). local-consistency 보강 거리: Larose–Zádori 의 필요조건 방향을 출처와 함께.",
       "createdAt": "2026-12-03T04:51:44.078Z",
       "seq": 3582
+    },
+    {
+      "id": "69fd2b95",
+      "title": "puiseux-series 의 후속 (2026-12-03 셋째)",
+      "priority": 10,
+      "note": "#field_theory #algebra #complex_analysis. 2026-12-03 셋째 회차에 puiseux-series(부모 formal-laurent-series, newton-polygon, algebraic-closure)를 리프로 썼다. 후보: 평면 곡선 특이점의 Puiseux 특성과 Zariski 의 위상형 분류(활용 절에 이름만 있다), Hahn 급수체(일반화된 멱급수, 표수 p 의 Artin–Schreier 근이 사는 체; Kedlaya 의 표수 p 대수적 폐포 기술), 행렬 고윳값의 Puiseux 섭동(Lidskii 이론, invariant-subspace-perturbation 과의 관계 확인 먼저). 문서 없는 개념 Hahn 급수는 titles 에 없음을 확인했다.",
+      "createdAt": "2026-12-03T08:44:35.996Z",
+      "seq": 3586
+    },
+    {
+      "id": "a68b3d96",
+      "title": "group-rings·semisimple-rings·jacobson-radical 의 남은 후속 (2026-12-03 셋째, 갱신)",
+      "priority": 10,
+      "note": "#algebra #group_theory #ring_theory. 옛 ee6d2fb7(id 가 커밋 메시지에 남아 새 id 로 다시 넣는다). lagrange-inversion 은 formal-laurent-series 의 자식으로 두었다. 남은 후보: Artin 환(Hopkins–Levitzki 정리; jacobson-radical 에 정의만 있다), Kaplansky 추측들(영인자, 단위원, 멱등원; Gardam 2021 반례는 출처 확인 후), 토러스 지표와 Z[Z^n]. 판단할 것: discrete-valuation-rings 의 형식적 멱급수환 언급을 formal-laurent-series 로 링크할지, division-algebras 의 'Wedderburn–Artin 정리' 절 본문에서 semisimple-rings 를 링크할지.",
+      "createdAt": "2026-12-03T08:58:50.995Z",
+      "seq": 3590
     },
     {
       "id": "dfb3e493",
