@@ -60,7 +60,7 @@ $B$ 가 [행렬](matrices.md) 대수 $M_2(F)$ 와 동형이면 $B$ 가 **분해�
 4. $ax^2+by^2=z^2$ 이 $0$ 아닌 해를 갖는다.
 5. $b$ 가 $F(\sqrt a)$ 에서 오는 노름이다($a$ 가 제곱이면 항상 성립한다).
 
-1 과 2 의 동치는 4 차원 중심단순대수(central simple algebra)가 $M_2(F)$ 이거나 나눗셈 대수라는 Wedderburn 정리(Wedderburn's theorem)에서 나온다. $(1,b)\_F$ 와 $(a,-a)\_F$ 는 항상 분해된다.
+1 과 2 의 동치는 4 차원 중심단순대수(central simple algebra)가 $M_2(F)$ 이거나 나눗셈 대수라는 [Wedderburn 정리](semisimple-rings.md)에서 나온다. $(1,b)\_F$ 와 $(a,-a)\_F$ 는 항상 분해된다.
 
 ## 동형 판정
 

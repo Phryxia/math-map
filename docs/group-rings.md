@@ -77,7 +77,7 @@ $$
 \mathbb C\lbrack G\rbrack\cong M_{d_1}(\mathbb C)\times\cdots\times M_{d_r}(\mathbb C)
 $$
 
-$r$ 은 켤레류의 개수, $d_i$ 는 기약표현의 차원이다. 차원을 세면 $\sum d_i^2=\lvert G\rvert$ 이고, 중심의 차원을 세면 $r$ 이 켤레류의 개수다. 증명은 Maschke 정리로 $\mathbb C\lbrack G\rbrack$ 가 기약표현의 직합이 된다는 것에서 시작해, 각 기약표현 위의 자기준동형환이 $\mathbb C$ 라는 Schur 보조정리(Schur's lemma)로 행렬환을 얻는다.
+$r$ 은 켤레류의 개수, $d_i$ 는 기약표현의 차원이다. 차원을 세면 $\sum d_i^2=\lvert G\rvert$ 이고, 중심의 차원을 세면 $r$ 이 켤레류의 개수다. 증명은 Maschke 정리로 $\mathbb C\lbrack G\rbrack$ 가 기약표현의 직합이 된다는 것에서 시작해, 각 기약표현 위의 자기준동형환이 $\mathbb C$ 라는 Schur 보조정리(Schur's lemma)로 행렬환을 얻는다. 이 분해는 [반단순환](semisimple-rings.md)의 Wedderburn–Artin 정리에서 나눗셈환이 모두 $\mathbb C$ 인 경우다.
 
 $\mathbb C\lbrack\mathbb Z/3\rbrack$ 에서는 $\omega=e^{2\pi i/3}$ 로 다음 세 원소가 서로 곱해 $0$ 이 되는 멱등원이다.
 

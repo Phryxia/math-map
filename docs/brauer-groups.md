@@ -58,7 +58,7 @@ $$
 
 ## Wedderburn 정리와 코호몰로지
 
-Wedderburn 정리(Wedderburn's theorem)에 따라 중심단순대수는 $A\cong M_n(D)$ 이고 $D$ 는 $K$ 위의 [나눗셈 대수](division-algebras.md)로 유일하게 정해진다. 그래서 Brauer 동치는 같은 $D$ 를 갖는다는 것과 같고, $\mathrm{Br}(K)$ 의 원소는 $K$ 위의 중심 나눗셈대수와 일대일로 대응한다. 사원수대수는 4 차원이므로 $M_2(K)$ 와 동형이거나 나눗셈대수다. $(a,b)\_K\otimes(a,b)\_K\cong M_4(K)$ 라 $\mathrm{Br}(K)$ 에서 위수가 많아야 $2$ 다.
+[Wedderburn 정리](semisimple-rings.md)에 따라 중심단순대수는 $A\cong M_n(D)$ 이고 $D$ 는 $K$ 위의 [나눗셈 대수](division-algebras.md)로 유일하게 정해진다. 그래서 Brauer 동치는 같은 $D$ 를 갖는다는 것과 같고, $\mathrm{Br}(K)$ 의 원소는 $K$ 위의 중심 나눗셈대수와 일대일로 대응한다. 사원수대수는 4 차원이므로 $M_2(K)$ 와 동형이거나 나눗셈대수다. $(a,b)\_K\otimes(a,b)\_K\cong M_4(K)$ 라 $\mathrm{Br}(K)$ 에서 위수가 많아야 $2$ 다.
 
 [코호몰로지](cohomology.md)로는 $\mathrm{Br}(K)\cong H^2(\mathrm{Gal}(\bar K/K),\bar K^\times)$ 이고, 이 동형으로 유체론의 계산이 대수의 분류에 적용된다.
 

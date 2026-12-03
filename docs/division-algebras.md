@@ -116,6 +116,7 @@ $V$ 에 $\langle a,b\rangle=-\tfrac12(ab+ba)$ 로 내적을 주면 직교기저�
 
 ## 더 알아보기
 
+- [반단순환](semisimple-rings.md)
 - [Brauer 군](brauer-groups.md)
 - [사원수 대수](quaternion-algebras.md)
 

@@ -218,6 +218,7 @@ $$
 
 ### 표현론에서의 쓰임
 
+- [반단순환](semisimple-rings.md)
 - [세포대수](cellular-algebras.md)
 
 #ring_theory #algebra #linear_algebra #group_theory
