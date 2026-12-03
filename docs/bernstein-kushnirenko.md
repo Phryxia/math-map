@@ -90,6 +90,7 @@ $$
 
 - [혼합부피](mixed-volumes.md)
 - [0 차원 아이디얼](zero-dimensional-ideals.md)
+- [Laurent 다항식](laurent-polynomials.md)
 
 ## 더 알아보기
 

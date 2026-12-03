@@ -130,7 +130,6 @@ $$
 - [Laurent 다항식](laurent-polynomials.md)
 - [대수다양체](algebraic-varieties.md)
 - [대칭함수](symmetric-functions.md)
-- [클러스터 대수](cluster-algebras.md)
 - [Vandermonde 행렬](vandermonde-matrices.md)
 - [다항식 보간](polynomial-interpolation.md)
 

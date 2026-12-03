@@ -115,7 +115,7 @@ $$
 
 ## 선수지식
 
-- [다항식환](polynomial-rings.md)
+- [Laurent 다항식](laurent-polynomials.md)
 - [근계](root-systems.md)
 
 ## 더 알아보기

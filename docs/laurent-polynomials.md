@@ -74,6 +74,7 @@ $x=e^{i\theta}$ 를 넣으면 $\cos n\theta$ 가 $\cos\theta$ 의 다항식이�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [클러스터 대수](cluster-algebras.md)
+- [Bernstein–Kushnirenko 정리](bernstein-kushnirenko.md)
 
 #ring_theory #algebra #combinatorics
