@@ -81,6 +81,7 @@ $n=1,2,3$ 에서 $1,2,5$ 이고 [Catalan 수](catalan-numbers.md)가 나온다. 
 ## 선수지식
 
 - [생성함수](generating-functions.md)
+- [형식적 Laurent 급수](formal-laurent-series.md)
 
 ## 더 알아보기
 

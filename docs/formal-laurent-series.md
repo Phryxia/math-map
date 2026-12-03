@@ -128,5 +128,6 @@ $\mathbb C((t))$ 에는 $t$ 의 제곱근이 없다. $f^2=t$ 이면 $2v(f)=v(t)=
 ## 더 알아보기
 
 - [Puiseux 급수](puiseux-series.md)
+- [Lagrange 반전 공식](lagrange-inversion.md)
 
 #ring_theory #algebra #number_theory #complex_analysis
