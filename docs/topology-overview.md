@@ -187,10 +187,11 @@ graph TD
 - [매듭 불변량](knot-invariants.md): 도식 조작에 변하지 않는 양, 매듭군과 Jones 다항식
   - [Alexander 다항식](alexander-polynomial.md): Seifert 곡면 위 곡선의 꼬임수로 만든 행렬의 행렬식, Conway 관계와 종수의 하한
     - [올이 있는 매듭](fibered-knots.md): 여집합이 원 위의 곡면다발인 매듭, 올 곡면과 모노드로미, 모노드로미의 특성다항식인 Alexander 다항식과 5₂ 의 판정, Stallings 올화 정리, 8자 매듭, Nielsen–Thurston 분류와 여집합의 기하
-  - [원환면 매듭](torus-knots.md): 원환면 위 류 (p, q) 의 곧은 고리가 만드는 매듭, 삼엽매듭 T₂,₃, Seifert–van Kampen 으로 계산한 매듭군, Alexander 다항식의 닫힌 식, 종수와 풀기 수 (p−1)(q−1)/2
   - [땋임군](braid-groups.md): 가닥을 꼬는 조작이 이루는 유한표시군
   - [Khovanov 호몰로지](khovanov-homology.md): 상태합을 사슬복합체로 올려 얻는 매듭 불변량
   - [매듭 콩코던스](knot-concordance.md): 4 차원 공 안의 고리면으로 매듭을 묶는 동치관계와 그 군, 부호수와 Fox–Milnor 조건, 위상적 슬라이스와 매끄러운 슬라이스의 차이
+- [원환면 매듭](torus-knots.md): 원환면 위 류 (p, q) 의 곧은 고리가 만드는 매듭, 삼엽매듭 T₂,₃, Seifert–van Kampen 으로 계산한 매듭군, Alexander 다항식의 닫힌 식, 종수와 풀기 수 (p−1)(q−1)/2
+- [Seifert 올뭉치](seifert-fibered-spaces.md): 겹치지 않는 원들로 채워진 3 다양체, 올이 있는 꽉 찬 원환면과 예외 올, 밑 orbifold 의 Euler 표수, Seifert 불변량과 Euler 수, 정칙 올이 생성하는 정규부분군, 여섯 기하의 표, Brieskorn 구면과 Poincaré 호몰로지 구면
 - [Dehn 수술](dehn-surgery.md): 매듭 근방을 떼고 다시 붙여 새 3 다양체를 얻는 조작
   - [렌즈 공간](lens-spaces.md): 3 구면을 순환군의 자유 작용으로 나눈 몫
   - [Kirby 계산법](kirby-calculus.md): 4 차원 다양체를 틀 지은 고리 도형으로 적고 같은 다양체를 주는 도형을 손잡이 미끄러짐과 상쇄로 잇는 방법

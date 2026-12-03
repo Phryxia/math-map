@@ -139,7 +139,7 @@ cusp 를 메우면 부피가 줄고, 복잡하게 메울수록 원래 부피에 
 
 모든 닫힌 방향 가능 3 다양체는 소수 분해와 원환면 분해를 거쳐 8 개 모형 기하 중 하나를 갖는 조각으로 잘린다. 이것이 Thurston 이 추측하고 Perelman 이 증명한 [기하화 정리](geometrization.md)다.
 
-8 개는 $\mathbb H^3$, $\mathbb E^3$, $S^3$, $S^2\times\mathbb R$, $\mathbb H^2\times\mathbb R$, $\widetilde{\mathrm{SL}\_2\mathbb R}$, $\mathrm{Nil}$, $\mathrm{Sol}$ 이다. $\mathbb H^3$ 을 뺀 일곱 기하의 조각은 Seifert 올뭉치(Seifert fibered space)이거나 원환면 다발로 분류되어 있다. 강직성으로 쌍곡 조각은 그 기본군으로 정해지므로, 쌍곡 조각의 분류가 Kleinian 군의 분류와 같다.
+8 개는 $\mathbb H^3$, $\mathbb E^3$, $S^3$, $S^2\times\mathbb R$, $\mathbb H^2\times\mathbb R$, $\widetilde{\mathrm{SL}\_2\mathbb R}$, $\mathrm{Nil}$, $\mathrm{Sol}$ 이다. $\mathbb H^3$ 을 뺀 일곱 기하의 조각은 [Seifert 올뭉치](seifert-fibered-spaces.md)이거나 원환면 다발로 분류되어 있다. 강직성으로 쌍곡 조각은 그 기본군으로 정해지므로, 쌍곡 조각의 분류가 Kleinian 군의 분류와 같다.
 
 # 활용
 

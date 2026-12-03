@@ -43,7 +43,7 @@ $\mathrm{Nil}$ 은 3 차원 Heisenberg 군이고, $\mathrm{Sol}$ 은 두 방향�
 
 ## 소수 분해와 원환면 분해
 
-닫힌 방향 가능 3 다양체 $M$ 이 $M=A\char35{} B$ 이면 $A$ 나 $B$ 가 $S^3$ 일 때 $M$ 을 **소수 다양체(prime manifold)** 라 한다. 3 다양체 안의 원환면 $T$ 에서 $\pi_1(T)\to\pi_1(M)$ 이 단사이면 $T$ 를 **비압축(incompressible)** 원환면이라 하고, 비압축 원환면이 경계와 평행한 것밖에 없으면 $M$ 을 **atoroidal** 이라 한다. 원으로 겹치지 않게 채워지고 각 원 근방이 표준 모양인 3 다양체를 **Seifert 올뭉치(Seifert fibered space)** 라 한다.
+닫힌 방향 가능 3 다양체 $M$ 이 $M=A\char35{} B$ 이면 $A$ 나 $B$ 가 $S^3$ 일 때 $M$ 을 **소수 다양체(prime manifold)** 라 한다. 3 다양체 안의 원환면 $T$ 에서 $\pi_1(T)\to\pi_1(M)$ 이 단사이면 $T$ 를 **비압축(incompressible)** 원환면이라 하고, 비압축 원환면이 경계와 평행한 것밖에 없으면 $M$ 을 **atoroidal** 이라 한다. 원으로 겹치지 않게 채워지고 각 원 근방이 표준 모양인 3 다양체가 [Seifert 올뭉치](seifert-fibered-spaces.md)다.
 
 - 직관의 $M_1\char35{} M_2$ 는 소수 다양체가 아니고, $M_1$ 과 $M_2$ 는 소수 다양체다.
 - 3 차원 원환면 $T^3=T^2\times S^1$ 안의 $T^2\times\lbrace p\rbrace$ 는 비압축 원환면이다. $T^3$ 은 원 $\lbrace q\rbrace\times S^1$ 들로 채워진 Seifert 올뭉치이기도 하다.
@@ -141,6 +141,7 @@ $$
 
 - [Ricci 흐름](ricci-flow.md)
 - [쌍곡 3 다양체](hyperbolic-3-manifolds.md)
+- [Seifert 올뭉치](seifert-fibered-spaces.md)
 
 ## 더 알아보기
 

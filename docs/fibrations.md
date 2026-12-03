@@ -91,10 +91,16 @@ $$
 
 ## 더 알아보기
 
+### 호모토피와 코호몰로지의 계산
+
 - [Hopf 불변량](hopf-invariant.md)
 - [스펙트럼 수열](spectral-sequences.md)
 - [Leray–Hirsch 정리](leray-hirsch-theorem.md)
+
+### 다양체와 매듭
+
 - [Milnor 올화](milnor-fibration.md)
 - [올이 있는 매듭](fibered-knots.md)
+- [Seifert 올뭉치](seifert-fibered-spaces.md)
 
 #algebraic_topology #topology
