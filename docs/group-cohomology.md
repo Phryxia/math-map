@@ -12,7 +12,7 @@ $$
 N=1+t+t^2+\cdots+t^{m-1}
 $$
 
-두 사상을 번갈아 놓은 다음 줄이 $Q$ 의 군환 위에서 그 일을 한다.
+두 사상을 번갈아 놓은 다음 줄이 $Q$ 의 [군환](group-rings.md) 위에서 그 일을 한다.
 
 $$\cdots\xrightarrow{N}\mathbb Z Q\xrightarrow{t-1}\mathbb Z Q\xrightarrow{N}\mathbb Z Q\xrightarrow{t-1}\mathbb Z Q\xrightarrow{\varepsilon}\mathbb Z\to 0$$
 

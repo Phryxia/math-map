@@ -75,7 +75,7 @@ $$
 
 ## 군환 위의 가군
 
-표현 $(\rho,V)$ 를 주는 것과 $V$ 를 군환 $k[G]$ 위의 [가군](modules.md)으로 만드는 것은 동치다. $g$ 의 작용을 $\rho(g)$ 로 두고 선형으로 넓히면 된다. 그래서 표현론의 정리들은 군환 위 가군의 정리로 옮겨진다.
+표현 $(\rho,V)$ 를 주는 것과 $V$ 를 [군환](group-rings.md) $k[G]$ 위의 [가군](modules.md)으로 만드는 것은 동치다. $g$ 의 작용을 $\rho(g)$ 로 두고 선형으로 넓히면 된다. 그래서 표현론의 정리들은 군환 위 가군의 정리로 옮겨진다.
 
 ## 지표의 기본 성질
 
@@ -224,6 +224,7 @@ $$
 
 ### 구조와 분류
 
+- [군환](group-rings.md)
 - [지표표](character-table.md)
 - [Peter–Weyl 정리](peter-weyl.md)
 - [Tannaka 쌍대성](tannaka-duality.md)

@@ -16,7 +16,7 @@ $\Delta$ 에는 [Galois 표현](galois-representations.md) $\rho_\Delta$ 가 붙
 
 ## 지표 성분
 
-$A$ 를 $\mathbb Q(\mu_p)$ 의 아이디얼류군의 $p$ 부분, $\Delta_p=\mathrm{Gal}(\mathbb Q(\mu_p)/\mathbb Q)\cong(\mathbb Z/p)^{\times}$ 라 하자. **Teichmüller 지표(Teichmüller character)** $\omega\colon\Delta_p\to\mathbb Z_p^\times$ 는 $\zeta\mapsto\zeta^a$ 인 원소 $\sigma_a$ 를 $\omega(\sigma_a)\equiv a\pmod p$ 인 $1$ 의 $(p-1)$ 제곱근으로 보내는 지표다. $\char35{}\Delta_p=p-1$ 이 $p$ 와 서로소이므로 군환 $\mathbb Z_p\lbrack\Delta_p\rbrack$ 의 멱등원 $\varepsilon_i$ 로 $A$ 가 쪼개진다.
+$A$ 를 $\mathbb Q(\mu_p)$ 의 아이디얼류군의 $p$ 부분, $\Delta_p=\mathrm{Gal}(\mathbb Q(\mu_p)/\mathbb Q)\cong(\mathbb Z/p)^{\times}$ 라 하자. **Teichmüller 지표(Teichmüller character)** $\omega\colon\Delta_p\to\mathbb Z_p^\times$ 는 $\zeta\mapsto\zeta^a$ 인 원소 $\sigma_a$ 를 $\omega(\sigma_a)\equiv a\pmod p$ 인 $1$ 의 $(p-1)$ 제곱근으로 보내는 지표다. $\char35{}\Delta_p=p-1$ 이 $p$ 와 서로소이므로 [군환](group-rings.md) $\mathbb Z_p\lbrack\Delta_p\rbrack$ 의 멱등원 $\varepsilon_i$ 로 $A$ 가 쪼개진다.
 
 $$
 A=\bigoplus_{i=0}^{p-2}A^{(\omega^{i})},

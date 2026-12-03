@@ -62,7 +62,7 @@ $$
 \mathcal S(f)(\lambda)=\delta_B(\lambda(\varpi))^{1/2}\int_N f(\lambda(\varpi)n)\thinspace dn
 $$
 
-이다. $\mathbb C\lbrack X_\ast(T)\rbrack$ 는 쌍대지표 격자의 군환이고, $\mathrm{GL}\_n$ 이면 $\lambda=(\lambda_1,\dots,\lambda_n)$ 을 단항식 $x_1^{\lambda_1}\cdots x_n^{\lambda_n}$ 으로 적어 Laurent 다항식환 $\mathbb C\lbrack x_1^{\pm1},\dots,x_n^{\pm1}\rbrack$ 이 된다.
+이다. $\mathbb C\lbrack X_\ast(T)\rbrack$ 는 쌍대지표 격자의 [군환](group-rings.md)이고, $\mathrm{GL}\_n$ 이면 $\lambda=(\lambda_1,\dots,\lambda_n)$ 을 단항식 $x_1^{\lambda_1}\cdots x_n^{\lambda_n}$ 으로 적어 Laurent 다항식환 $\mathbb C\lbrack x_1^{\pm1},\dots,x_n^{\pm1}\rbrack$ 이 된다.
 
 $\mathrm{GL}\_2(\mathbb Q_p)$ 에서 $f=T(p)$ 의 변환을 계산한다. $\delta_B(\mathrm{diag}(t_1,t_2))=\lvert t_1/t_2\rvert$ 이고 $n$ 은 대각 성분이 $1$, 오른쪽 위 성분이 $x$ 인 행렬이다.
 

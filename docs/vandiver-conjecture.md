@@ -69,7 +69,7 @@ $E_\infty$ 는 단수의 극한, $C_\infty$ 는 순환체 단수의 극한이다
 
 ## 난점
 
-$+$ 쪽에는 Stickelberger 원소 같은 $L$ 값 소멸자가 없다. Thaine 정리(Thaine's theorem)는 $E/C$ 의 $p$ 부분을 소멸시키는 군환 원소가 $A^{+}$ 도 소멸시킨다는 정리이고, 순환체 단수가 주는 [Euler 계](euler-systems.md)가 이 정리에서 시작한다. 이 방법은 $A^{+}$ 와 $E/C$ 의 크기를 묶을 뿐 $A^{+}=0$ 을 주지는 않는다. Eisenstein 합동은 $-$ 쪽 성분이 $0$ 이 아님을 보이는 원소를 만들고, $+$ 쪽에서 같은 일을 하는 합동은 Vandiver 추측의 반례가 된다.
+$+$ 쪽에는 Stickelberger 원소 같은 $L$ 값 소멸자가 없다. Thaine 정리(Thaine's theorem)는 $E/C$ 의 $p$ 부분을 소멸시키는 [군환](group-rings.md) 원소가 $A^{+}$ 도 소멸시킨다는 정리이고, 순환체 단수가 주는 [Euler 계](euler-systems.md)가 이 정리에서 시작한다. 이 방법은 $A^{+}$ 와 $E/C$ 의 크기를 묶을 뿐 $A^{+}=0$ 을 주지는 않는다. Eisenstein 합동은 $-$ 쪽 성분이 $0$ 이 아님을 보이는 원소를 만들고, $+$ 쪽에서 같은 일을 하는 합동은 Vandiver 추측의 반례가 된다.
 
 # 활용
 

@@ -54,7 +54,7 @@ $$
 V_L=S\big(\mathfrak h^-\big)\otimes\mathbb C[L],\qquad \mathfrak h=L\otimes_{\mathbb Z}\mathbb C
 $$
 
-앞쪽은 Heisenberg 대수의 Fock 공간(자유 보손)으로 진공 $\mathbf 1$ 이 생성하는 [최고무게 가군](highest-weight-modules.md)이고, 뒤쪽은 격자의 군환이다. 격자벡터 $\alpha$ 에 대응하는 장이 정점작용소이고 구조 전체의 이름이 여기서 나왔다.
+앞쪽은 Heisenberg 대수의 Fock 공간(자유 보손)으로 진공 $\mathbf 1$ 이 생성하는 [최고무게 가군](highest-weight-modules.md)이고, 뒤쪽은 격자의 [군환](group-rings.md)이다. 격자벡터 $\alpha$ 에 대응하는 장이 정점작용소이고 구조 전체의 이름이 여기서 나왔다.
 
 $$
 Y(e^\alpha,z)=e^{\alpha}z^{\alpha_{(0)}}\exp\negthinspace\left(\sum_{k\gt 0}\frac{\alpha_{(-k)}}{k}z^k\right)\exp\negthinspace\left(-\sum_{k\gt 0}\frac{\alpha_{(k)}}{k}z^{-k}\right)

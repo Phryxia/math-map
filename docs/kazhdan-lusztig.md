@@ -8,7 +8,7 @@
 
 [Borel–Weil–Bott 정리](borel-weil-bott.md)는 표수 $0$ 에서 기약표현의 지표를 결정한다. [깃발다양체](flag-varieties.md) 위 직선다발의 [코호몰로지](cohomology.md)가 한 자리에만 살고 그 자리에서 [Weyl 지표 공식](weyl-character-formula.md)이 나온다. 표수 $p$ 에서는 코호몰로지가 여러 차수에 흩어지고 기약가군의 지표가 닫힌 공식으로 주어지지 않는다.
 
-Weyl 군 $W$ 의 군환에서 단순반사 $s$ 는 $s^2=1$ 을 만족한다. 이 관계를 한 매개변수 풀어 준다.
+Weyl 군 $W$ 의 [군환](group-rings.md)에서 단순반사 $s$ 는 $s^2=1$ 을 만족한다. 이 관계를 한 매개변수 풀어 준다.
 
 $$
 (T_s-q)(T_s+1)=0\quad\Longleftrightarrow\quad T_s^2=(q-1)T_s+q

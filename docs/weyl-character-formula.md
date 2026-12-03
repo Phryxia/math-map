@@ -44,7 +44,7 @@ $\mathfrak{sl}\_2$ 에서는 $\langle\lambda,\alpha^\vee\rangle=\lambda(h)$ 이�
 
 ## 지표
 
-군환의 형식기저 $\lbrace e^\mu\rbrace\_{\mu\in P}$ 를 $e^\mu e^\nu=e^{\mu+\nu}$ 로 곱해 놓고
+[군환](group-rings.md)의 형식기저 $\lbrace e^\mu\rbrace\_{\mu\in P}$ 를 $e^\mu e^\nu=e^{\mu+\nu}$ 로 곱해 놓고
 
 $$
 \mathrm{ch}V=\sum_{\mu\in P}\dim(V_\mu)\thinspace e^\mu

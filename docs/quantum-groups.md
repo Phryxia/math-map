@@ -27,7 +27,7 @@ $\sigma^2\neq\mathrm{id}$ 인 사상을 얻으려면 교환 사상 자리에 다
 - 쌍대결합법칙 $(\Delta\otimes\mathrm{id})\Delta=(\mathrm{id}\otimes\Delta)\Delta$ 와 쌍대단위법칙.
 - 반대합 $S$ 에 대해 $m(S\otimes\mathrm{id})\Delta=\eta\varepsilon=m(\mathrm{id}\otimes S)\Delta$ , 여기서 $m$ 은 곱이고 $\eta$ 는 단위다.
 
-$\Delta$ 가 두 표현의 [텐서곱](tensor-products.md) 위의 작용을 정하고 $S$ 가 쌍대표현 위의 작용을 정한다. 군환 $kG$ 는 $\Delta(g)=g\otimes g$, $S(g)=g^{-1}$ 로 Hopf 대수이고, 보편포락대수 $U(\mathfrak g)$ 는 $\Delta(x)=x\otimes 1+1\otimes x$, $S(x)=-x$ 로 Hopf 대수다.
+$\Delta$ 가 두 표현의 [텐서곱](tensor-products.md) 위의 작용을 정하고 $S$ 가 쌍대표현 위의 작용을 정한다. [군환](group-rings.md) $kG$ 는 $\Delta(g)=g\otimes g$, $S(g)=g^{-1}$ 로 Hopf 대수이고, 보편포락대수 $U(\mathfrak g)$ 는 $\Delta(x)=x\otimes 1+1\otimes x$, $S(x)=-x$ 로 Hopf 대수다.
 
 ## Uq(sl₂)
 

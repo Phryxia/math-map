@@ -66,6 +66,7 @@ graph TD
 먼저 읽을 갈래: 군론. 먼저 읽을 것: [합동 산술](modular-arithmetic.md)(정수론 개관). 시작 문서: [환](rings.md).
 
 - [환](rings.md): 덧셈과 곱셈 두 연산을 함께 규정하는 공리계와 정역, 단원, 준동형
+  - [군환](group-rings.md): 군의 원소의 형식적 일차결합과 합성곱, 표현과 가군의 대응, 류합이 기저인 중심, 평균 멱등원과 Wedderburn 분해, 첨가 아이디얼과 아벨화, 위수 유한 원소가 주는 영인자
 - [아이디얼과 몫환](ideals-quotient-rings.md): 곱셈으로 닫힌 부분군과 그것으로 나눈 환
 - [소 아이디얼](prime-ideals.md): 몫이 정역인 아이디얼과 극대 아이디얼의 관계
 - [환의 국소화](localization-rings.md): 곱셈 집합의 원소를 가역으로 만드는 분수환
@@ -74,7 +75,7 @@ graph TD
   - [판별식](discriminant.md): 근의 차의 제곱의 곱을 계수로 적은 값, 중근과 실근 개수의 판정, Galois 군이 교대군에 드는 조건
   - [종결식](resultant.md): Sylvester 행렬의 행렬식으로 두 다항식의 공통근을 판정하는 값, 근의 곱 공식과 변수 소거
   - [부분분수 분해](partial-fraction-decomposition.md): 분모의 기약인수 거듭제곱마다 분수 하나로 나누는 분해의 존재와 유일성, 단순근 계수 p(c)/q′(c), 유리함수의 적분
-  - [Laurent 다항식](laurent-polynomials.md): 음의 지수를 허용한 다항식의 환, 다항식환의 국소화와 정수의 군환, 정역 위에서 가역원이 단항식뿐이라는 것, x + x⁻¹ 의 다항식인 대칭 Laurent 다항식
+  - [Laurent 다항식](laurent-polynomials.md): 음의 지수를 허용한 다항식의 환, 다항식환의 국소화와 정수의 [군환](group-rings.md), 정역 위에서 가역원이 단항식뿐이라는 것, x + x⁻¹ 의 다항식인 대칭 Laurent 다항식
     - [형식적 Laurent 급수](formal-laurent-series.md): 음의 지수 항을 유한 개 허용한 급수의 체, 차수가 이산부값이라는 것과 k[[t]] 의 분수체, 로그 미분의 유수가 차수라는 것, p 진수와의 대응. 먼저 멱급수를 읽는다
 - [유일분해정역](unique-factorization-domains.md): 기약원 분해가 순서를 빼고 하나인 정역과 Gauss 보조정리
   - [유클리드 정역](euclidean-domains.md): 나머지가 줄어드는 나눗셈이 되는 정역과 Bézout 항등식

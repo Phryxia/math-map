@@ -6,7 +6,7 @@
 
 # 직관
 
-$\mathbb Z_p$ 확대는 체의 탑 $K=K_0\subset K_1\subset\cdots$ 으로 주어지고 $\mathrm{Gal}(K_n/K)$ 가 $\mathbb Z/p^n$ 이다. 각 층의 아이디얼 류군 $A_n$ 에는 군환 $\mathbb Z_p\lbrack\mathbb Z/p^n\rbrack=\mathbb Z_p\lbrack t\rbrack/(t^{p^n}-1)$ 이 작용한다. 층마다 다른 환이 작용하므로 $A_0,A_1,A_2,\dots$ 의 크기를 함께 다룰 환이 없다.
+$\mathbb Z_p$ 확대는 체의 탑 $K=K_0\subset K_1\subset\cdots$ 으로 주어지고 $\mathrm{Gal}(K_n/K)$ 가 $\mathbb Z/p^n$ 이다. 각 층의 아이디얼 류군 $A_n$ 에는 [군환](group-rings.md) $\mathbb Z_p\lbrack\mathbb Z/p^n\rbrack=\mathbb Z_p\lbrack t\rbrack/(t^{p^n}-1)$ 이 작용한다. 층마다 다른 환이 작용하므로 $A_0,A_1,A_2,\dots$ 의 크기를 함께 다룰 환이 없다.
 
 $t=1+T$ 로 바꾸면 $n$ 번째 군환이 $\mathbb Z_p\lbrack T\rbrack/((1+T)^{p^n}-1)$ 이고, 이 환들이 $n$ 에 대해 사영계를 이룬다. 역극한을 취하면 $\mathbb Z_p\lbrack\lbrack T\rbrack\rbrack$ 이 나오고, 모든 층의 류군이 이 한 환 위의 모듈 $X=\varprojlim A_n$ 하나로 묶인다. $X$ 를 분해하면 층마다 세던 크기가 분해에 쓰인 멱급수의 차수와 $p$ 지수로 읽힌다.
 

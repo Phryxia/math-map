@@ -82,7 +82,7 @@ $$
 
 - [지표표](character-table.md). $S_n$ 의 지표표의 행은 $\chi^\lambda$ 이고, 열은 순환 꼴 $\mu$ 다. Frobenius 지표 공식으로 각 칸이 계산된다.
 - [Schur–Weyl 쌍대성](schur-weyl-duality.md). $(\mathbb C^m)^{\otimes n}$ 에서 $S_n$ 쪽의 기약 성분이 $S^\lambda$ 이고, 그 짝이 $\mathrm{GL}\_m$ 의 기약표현이다.
-- [세포대수](cellular-algebras.md). 군환 $\mathbb Z\lbrack S_n\rbrack$ 의 세포 가군이 정수 위의 Specht 가군이다.
+- [세포대수](cellular-algebras.md). [군환](group-rings.md) $\mathbb Z\lbrack S_n\rbrack$ 의 세포 가군이 정수 위의 Specht 가군이다.
 - 양의 표수의 표현. 표수 $p$ 의 체 위에서는 $S^\lambda$ 가 기약이 아닐 수 있다. 표수 $3$ 에서 $S^{(2,1)}$ 의 원소 $(x_1-x_3)+(x_2-x_3)=x_1+x_2-2x_3$ 은 $x_1+x_2+x_3$ 과 같아 $S_3$ 이 고정하므로 자명표현을 부분표현으로 가진다. James 는 같은 행이 $p$ 개 이상 반복되지 않는 분할 $\lambda$ 마다 $S^\lambda$ 의 몫으로 기약표현 하나를 만들었고, 표수 $p$ 의 기약표현은 이것이 전부다[^2].
 
 [^1]: W. Specht, Die irreduziblen Darstellungen der symmetrischen Gruppe, *Math. Z.* **39** (1935), 696–711.

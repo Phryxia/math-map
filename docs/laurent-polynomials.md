@@ -38,7 +38,7 @@ $$
 x^{-2}+3+5x=\frac{1+3x^2+5x^3}{x^2}
 $$
 
-같은 이유로 $R\lbrack x,x^{-1}\rbrack$ 은 정수의 덧셈군 $\mathbb Z$ 의 군환이다.
+같은 이유로 $R\lbrack x,x^{-1}\rbrack$ 은 정수의 덧셈군 $\mathbb Z$ 의 [군환](group-rings.md)이다.
 
 체 $k$ 위의 $k\lbrack x,x^{-1}\rbrack$ 은 주 아이디얼 정역의 국소화이므로 주 아이디얼 정역이다.
 

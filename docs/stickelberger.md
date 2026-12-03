@@ -2,7 +2,7 @@
 
 # 개요
 
-**Stickelberger 원소(Stickelberger element)** 는 [원분체](cyclotomic-fields.md)의 Galois 군의 원소들을 분수 계수로 더한 것으로, [Gauss 합](gauss-sums.md)이 소 아이디얼로 분해되는 모양을 적는다. $\bmod 7$ 의 삼차 지표로 만든 Gauss 합 $g$ 는 절댓값이 $\sqrt7$ 이고, $g^3$ 은 $\mathbb Z\lbrack\omega\rbrack$ 에서 $7=(1+3\omega)(1+3\bar\omega)$ 의 한 인수로 두 번, 다른 인수로 한 번 나뉜다. 두 지수가 왜 $2$ 와 $1$ 로 갈리는지가 문제다. Stickelberger 원소의 계수가 그 지수를 정하고, 이 원소에 정수 계수가 되도록 군환 원소를 곱한 것은 원분체의 아이디얼 류군을 소멸시킨다.
+**Stickelberger 원소(Stickelberger element)** 는 [원분체](cyclotomic-fields.md)의 Galois 군의 원소들을 분수 계수로 더한 것으로, [Gauss 합](gauss-sums.md)이 소 아이디얼로 분해되는 모양을 적는다. $\bmod 7$ 의 삼차 지표로 만든 Gauss 합 $g$ 는 절댓값이 $\sqrt7$ 이고, $g^3$ 은 $\mathbb Z\lbrack\omega\rbrack$ 에서 $7=(1+3\omega)(1+3\bar\omega)$ 의 한 인수로 두 번, 다른 인수로 한 번 나뉜다. 두 지수가 왜 $2$ 와 $1$ 로 갈리는지가 문제다. Stickelberger 원소의 계수가 그 지수를 정하고, 이 원소에 정수 계수가 되도록 [군환](group-rings.md) 원소를 곱한 것은 원분체의 아이디얼 류군을 소멸시킨다.
 
 # 직관
 

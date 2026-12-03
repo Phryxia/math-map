@@ -88,7 +88,7 @@ $n\equiv0$ 에서 $\mathbb Z$ 는 [교차형식](intersection-form.md)의 부호
 - 고차원 다양체의 분류. [s-코보디즘 정리](s-cobordism.md)가 호모토피 정보에서 미분동형으로 건너가는 단계를 주고, 수술 [완전열](exact-sequences.md)이 그 앞 단계인 호모토피 구조의 개수를 준다. 차원 $5$ 이상의 분류는 두 정리를 이어 쓴다.
 - 구면의 매끄러운 구조. $X=S^n$ 에 수술 완전열을 적용하면 $\mathcal S(S^n)$ 가 $S^n$ 과 호모토피 동치인 매끄러운 다양체를 센다. $\mathcal N(S^n)=\pi_n(G/\mathrm O)$ 는 [J 준동형](j-homomorphism.md)을 거쳐 구면의 안정 [호모토피군](homotopy-groups.md)과 이어지고, 장애 사상은 Kervaire 불변량과 부호수다. 그 계산의 결과가 [이색 구면](exotic-spheres.md)의 개수다.
 - 위상 강직성(topological rigidity). 비구면(aspherical) 다양체에서 위상 범주의 $\mathcal S(X)$ 가 한 점인지 묻는 것이 [Borel 추측](borel-conjecture.md)이다. $L$ 군과 정상 불변량을 군의 호몰로지로 계산하는 조립 사상(assembly map)이 그 물음을 군론 문제로 바꾼다.
-- 군환의 이차형식. $L_n(\mathbb Z\pi)$ 의 계산은 군환 위의 이차형식 이론이고, 유한군의 경우 표현론의 자료로 환원된다.
+- [군환](group-rings.md)의 이차형식. $L_n(\mathbb Z\pi)$ 의 계산은 군환 위의 이차형식 이론이고, 유한군의 경우 표현론의 자료로 환원된다.
 
 [^1]: C. T. C. Wall, *Surgery on Compact Manifolds*, Academic Press (1970). 제 5 장이 장애 정리, 제 9 장이 수술 완전열이다.
 
