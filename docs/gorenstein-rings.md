@@ -108,5 +108,6 @@ $$
 
 - [완전교차환](complete-intersection-rings.md)
 - [Buchsbaum–Eisenbud 구조 정리](buchsbaum-eisenbud-structure-theorem.md)
+- [Macaulay 역계](macaulay-inverse-systems.md)
 
 #ring_theory #algebra #combinatorics #topology
