@@ -58,6 +58,34 @@ $$
 
 이 하한에서 $a_h$ 가 도약까지 넣은 노름에 대해 [Lax–Milgram 정리](lax-milgram.md)의 강제(coercive) 조건을 만족하고, 해가 하나로 정해진다. 벌점 계수가 너무 작으면 가운데 합이 첫 합을 이겨 $a_h(v,v)\lt 0$ 인 $v$ 가 생길 수 있다.
 
+## 다차원의 벌점 하한
+
+$d$ 차원에서는 $u'$ 대신 기울기 $\nabla u$ 를, 칸 경계점 대신 칸의 면 $F$ 를 쓴다. 면마다 단위 법선 $n$ 을 정해 $n$ 이 가리키는 쪽 값을 $v^+$ 로 두고 $\partial_nv=\nabla v\cdot n$ 으로 쓴다. 쌍선형 형식의 세 합은 칸 위 적분 $\int_K\nabla u\cdot\nabla v\thinspace dx$, 면 위 적분 $\int_F\lbrace\partial_nu\rbrace\lbrack v\rbrack\thinspace ds$, 벌점 항 $\int_F\eta_F\lbrack u\rbrack\lbrack v\rbrack\thinspace ds$ 로 바뀐다. 1 차원에서는 $\eta_F=\sigma/h$ 다.
+
+칸이 $d$ 차원 단체(simplex) $K$ 이고 $w$ 가 차수 $p$ 이하의 다항식이면, $K$ 의 면 $F$ 에서 다음 **역 trace 부등식(inverse trace inequality)** 이 성립한다[^2].
+
+$$
+\int_Fw^2\thinspace ds\le\frac{(p+1)(p+d)}{d}\frac{\vert F\vert}{\vert K\vert}\int_Kw^2\thinspace dx
+$$
+
+$\vert F\vert$ 와 $\vert K\vert$ 는 면의 넓이와 칸의 부피다. 1 차원에서 $p=1$ 이면 상수가 $4/h$ 이고, $(0,h)$ 의 $w=1-3x/(2h)$ 에서 $w(0)^2=1$, $\int_0^hw^2\thinspace dx=h/4$ 라 등호가 성립한다.
+
+$\nabla v$ 의 성분은 차수 $k-1$ 이므로 $p=k-1$ 을 넣어 칸 $K$ 와 그 면 $F$ 마다 다음 수를 둔다.
+
+$$
+t_{K,F}^2=\frac{k(k+d-1)}{d}\frac{\vert F\vert}{\vert K\vert}
+$$
+
+내부 면에서 $\gamma_F=\frac{d+1}{2}\left(t_{K_1,F}^2+t_{K_2,F}^2\right)$, 경계 면에서 $\gamma_F=2(d+1)t_{K,F}^2$ 로 둔다. 모든 면에서 $\eta_F\gt\gamma_F$ 이면 모든 $v\in V_h^k$ 에서 다음이 성립한다.
+
+$$
+a_h(v,v)\ge\frac12\sum_K\int_K\vert\nabla v\vert^2\thinspace dx+\sum_F(\eta_F-\gamma_F)\int_F\lbrack v\rbrack^2\thinspace ds
+$$
+
+증명의 요지는 다음과 같다. 면 적분에 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)을 쓰고, $\partial_nv$ 의 면 노름을 역 trace 부등식으로 $t_{K,F}$ 와 칸 노름의 곱으로 누른다. 그 곱마다 칸 쪽 몫이 $\int_K\vert\nabla v\vert^2$ 의 $1/(2(d+1))$ 배가 되도록 [산술-기하 평균 부등식](am-gm-inequality.md)을 쓴다. 단체의 면은 $d+1$ 개이므로 한 칸의 기울기 항은 많아야 절반만 쓰인다.
+
+$d=1$, $k=1$ 이면 $t_{K,F}^2=1/h$ 라 내부 경계에서 $\gamma_F=2/h$, 양 끝에서 $4/h$ 이고, $\sigma\gt 4$ 면 충분하다. 앞 절에서 직접 센 $\sigma\gt 3$ 보다 거친 조건이다. 하한은 차수 $k$ 에 대해 $k^2$ 처럼 자라고, 납작한 칸에서는 $\vert F\vert/\vert K\vert$ 가 커져 함께 자란다. 역 trace 부등식의 상수로 면마다 벌점 계수를 정하는 식은 Shahbazi 가 처음 제시했다[^3].
+
 ## 오차의 차수
 
 참해가 매끄럽고 $\sigma$ 가 충분히 크면 대칭 내부 벌점 방법의 오차는 도약까지 넣은 에너지 노름에서 $O(h^k)$, $L^2$ 노름에서 $O(h^{k+1})$ 이다[^1]. 비대칭 방법은 $a_h(v,v)$ 에서 가운데 합이 지워져 모든 $\sigma\gt 0$ 에서 강제이지만, 쌍선형 형식이 대칭이 아니어서 $L^2$ 오차의 차수가 하나 낮아질 수 있다[^1].
@@ -69,6 +97,8 @@ $$
 - 대칭 양의 정부호 연립방정식. $\sigma$ 가 충분히 크면 대칭 방법의 강성 행렬이 대칭 양의 정부호라 [켤레기울기법](conjugate-gradient.md)으로 푼다.
 
 [^1]: D. N. Arnold, F. Brezzi, B. Cockburn, L. D. Marini, "Unified analysis of discontinuous Galerkin methods for elliptic problems", *SIAM Journal on Numerical Analysis* 39 (2002), 1749–1779.
+[^2]: T. Warburton, J. S. Hesthaven, "On the constants in hp-finite element trace inverse inequalities", *Computer Methods in Applied Mechanics and Engineering* 192 (2003), 2765–2773.
+[^3]: K. Shahbazi, "An explicit expression for the penalty parameter of the interior penalty method", *Journal of Computational Physics* 205 (2005), 401–407.
 
 # 연관 문서
 
