@@ -112,6 +112,7 @@ Riemann–Roch 는 [유한체](finite-fields.md) 위의 곡선에서도 성립�
 - [Riemann 특이점 정리](riemann-singularity-theorem.md)
 - [Weierstrass 점](weierstrass-points.md)
 - [Clifford 정리](clifford-theorem.md)
+- [Nₚ 성질](property-np.md)
 
 ### 곡면과 고차원 다양체
 

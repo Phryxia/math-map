@@ -108,7 +108,7 @@ graph TD
 
 ## 가환환론
 
-먼저 읽을 갈래: 가군과 호몰로지 대수. 시작 문서: [정칙 국소환](regular-local-rings.md).
+먼저 읽을 갈래: 가군과 호몰로지 대수. 먼저 읽을 것: [Riemann–Roch 정리](riemann-roch.md)(복소해석 개관). 시작 문서: [정칙 국소환](regular-local-rings.md).
 
 - [정칙 국소환](regular-local-rings.md): 차원과 접공간 차원이 같은 국소환과 Serre 의 호몰로지 판정
   - [Hilbert–Samuel 중복도](hilbert-samuel-multiplicity.md): 국소환을 극대 아이디얼의 거듭제곱으로 나눈 몫의 길이가 차원만큼의 차수로 느는 다항식의 최고차 계수, 초곡면에서 가장 낮은 항의 차수, Nagata 의 정칙성 판정과 Cohen–Macaulay 판정
@@ -120,7 +120,8 @@ graph TD
 - [완전교차환](complete-intersection-rings.md): 정칙 국소환을 정칙열로 나눈 몫과 Betti 수의 증가
 - [Koszul 복합체](koszul-complex.md): 원소열로 만든 사슬 복합체와 정칙열 판정
 - [Hilbert syzygy 정리](hilbert-syzygy-theorem.md): 다항식환 위 차수 붙은 가군의 길이 n 이하 자유 분해, 차수 붙은 Betti 수와 Hilbert 급수의 분자, Auslander–Buchsbaum 공식
-  - [Castelnuovo–Mumford 정칙성](castelnuovo-mumford-regularity.md): Betti 수의 차수에서 단계를 뺀 값의 최댓값, Hilbert 함수가 다항식이 되는 차수, 점 집합의 상한과 국소 코호몰로지에 의한 기술
+- [Castelnuovo–Mumford 정칙성](castelnuovo-mumford-regularity.md): Betti 수의 차수에서 단계를 뺀 값의 최댓값, Hilbert 함수가 다항식이 되는 차수, 점 집합의 상한과 국소 코호몰로지에 의한 기술
+  - [Nₚ 성질](property-np.md): 곡선의 아이디얼이 이차식으로 생성되고 분해의 처음 p 단계가 선형이라는 조건, 차수 2g+1+p 이상이면 성립한다는 Green 의 정리, Koszul 코호몰로지와 Betti 수, 표준 곡선의 Green 추측과 Petri 정리
 - [국소 코호몰로지](local-cohomology.md): 아이디얼로 소멸되는 부분의 유도 함자와 소멸 차수
 - [Hartshorne–Lichtenbaum 소멸 정리](hartshorne-lichtenbaum.md): 최고차 국소 코호몰로지의 소멸 판정과 산술 랭크의 하한
 - [Artin–Rees 보조정리](artin-rees-lemma.md): 부분가군 위에서 아이디얼 진 거름 둘이 몇 단계 차이로 같다는 보조정리, Rees 대수를 쓴 증명, Krull 교차정리와 매끄러운 함수 싹의 반례

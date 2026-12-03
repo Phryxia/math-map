@@ -90,6 +90,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Nₚ 성질](property-np.md)
 
 #ring_theory #algebra #combinatorics
