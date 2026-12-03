@@ -103,7 +103,7 @@ $$
 
 ## 부피와 방향
 
-실행렬 $A$ 에 대해 단위입방체의 상은 부피가 $\lvert\det A\rvert$ 인 평행육면체이고, 더 일반적으로 Lebesgue [측도](measure.md)는 선형사상 $A$ 아래에서 $\lvert\det A\rvert$ 배로 변한다. $\det A$ 가 양수면 방향을 보존한다. $m\le n$ 인 벡터 $m$ 개가 만드는 $m$ 차원 부피는 Gram 행렬의 행렬식으로 주어지며, 여기서 괄호는 [내적](inner-product-spaces.md)이다.
+실행렬 $A$ 에 대해 단위입방체의 상은 부피가 $\lvert\det A\rvert$ 인 평행육면체이고, 더 일반적으로 Lebesgue [측도](measure.md)는 선형사상 $A$ 아래에서 $\lvert\det A\rvert$ 배로 변한다. $\det A$ 가 양수면 방향을 보존한다. $m\le n$ 인 벡터 $m$ 개가 만드는 $m$ 차원 부피는 [Gram 행렬](gram-matrix.md)의 행렬식으로 주어지며, 여기서 괄호는 [내적](inner-product-spaces.md)이다.
 
 $$
 \mathrm{vol}\_m(a_1,\dots,a_m)=\sqrt{\det G},
@@ -160,6 +160,7 @@ Kirchhoff 의 [행렬-트리 정리](matrix-tree-theorem.md)로 연결 [그래�
 - [혼합 판별식](mixed-discriminants.md)
 - [종결식](resultant.md)
 - [Cauchy–Binet 공식](cauchy-binet-formula.md)
+- [Gram 행렬](gram-matrix.md)
 - [Lindström–Gessel–Viennot 보조정리](lindstrom-gessel-viennot-lemma.md)
 - [교대 부호 행렬](alternating-sign-matrices.md)
 

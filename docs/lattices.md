@@ -73,7 +73,7 @@ $$
 
 $\mathbb R^n$ 의 부분집합이 완전계수 격자일 필요충분조건은 덧셈에 대한 이산 부분군(discrete subgroup)이고 $\mathbb R^n$ 을 생성하는 것이다. $(1,0)$ 과 $(\sqrt2,0)$ 이 생성하는 덧셈 부분군은 $x$ 축 위에서 조밀하므로 이산이 아니고 격자가 아니다.
 
-두 기저 $B,B'$ 가 같은 격자를 만들 필요충분조건은 $B'=UB$ 인 단모듈러 행렬 $U$ 가 존재하는 것이다. $\det U=\pm1$ 이므로 $\det L$ 은 기저에 의존하지 않는다. Gram 행렬(Gram matrix) $G=BB^{\mathsf T}$ 에 대해 $\det L=\sqrt{\det G}$ 이므로, $\det L$ 은 기저벡터들의 [내적](inner-product-spaces.md)만으로 정해진다.
+두 기저 $B,B'$ 가 같은 격자를 만들 필요충분조건은 $B'=UB$ 인 단모듈러 행렬 $U$ 가 존재하는 것이다. $\det U=\pm1$ 이므로 $\det L$ 은 기저에 의존하지 않는다. [Gram 행렬](gram-matrix.md) $G=BB^{\mathsf T}$ 에 대해 $\det L=\sqrt{\det G}$ 이므로, $\det L$ 은 기저벡터들의 [내적](inner-product-spaces.md)만으로 정해진다.
 
 연속 최소를 이루는 벡터들이 기저가 되지 않을 수 있다. $\mathbb Z^4$ 에 $(\tfrac12,\tfrac12,\tfrac12,\tfrac12)$ 를 더해 생성한 격자에서 $\lambda_1=\dots=\lambda_4=1$ 이고 표준기저벡터 넷이 이를 이루지만, 그 넷은 $(\tfrac12,\tfrac12,\tfrac12,\tfrac12)$ 를 생성하지 않는다.
 

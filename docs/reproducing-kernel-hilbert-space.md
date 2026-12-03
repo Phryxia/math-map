@@ -51,7 +51,7 @@ $$
 
 ## Gram 행렬
 
-$K$ 가 양의 준정부호 핵인 것은 모든 유한 점 $x_1,\dots,x_n$ 에서 Gram 행렬(Gram matrix) $\lbrack K(x_i,x_j)\rbrack\_{i,j}$ 가 양의 준정부호 행렬인 것과 동치다. 정의의 이중합이 이 행렬의 이차형식이다.
+$K$ 가 양의 준정부호 핵인 것은 모든 유한 점 $x_1,\dots,x_n$ 에서 [Gram 행렬](gram-matrix.md) $\lbrack K(x_i,x_j)\rbrack\_{i,j}$ 가 양의 준정부호 행렬인 것과 동치다. 정의의 이중합이 이 행렬의 이차형식이다.
 
 ## Moore–Aronszajn 정리
 

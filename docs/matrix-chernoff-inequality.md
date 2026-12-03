@@ -111,7 +111,7 @@ $$
 
 - [스펙트럼 희소화](spectral-sparsification.md). 간선을 유효저항에 비례하는 확률로 뽑으면 정규화한 간선 항이 양의 준정부호이고 노름이 일정하게 눌리므로, 이 부등식으로 정점이 $n$ 개인 그래프에서 간선 $O(n\log n/\varepsilon^2)$ 개면 모든 이차형식이 $1\pm\varepsilon$ 배 안에 든다는 것이 나온다.
 - [Erdős–Rényi 랜덤 그래프](erdos-renyi-graphs.md). 간선마다 확률 $p$ 로 넣은 그래프의 [그래프 Laplacian](graph-laplacian.md)은 간선 하나의 Laplacian 을 독립으로 더한 것이고, 기댓값은 상수 벡터에 수직인 방향에서 고윳값이 모두 $pn$ 이다. 그 방향으로 제한하면 $R=2$ 이므로 둘째로 작은 고윳값이 $(1-\delta)pn$ 아래일 확률은 $(n-1)e^{-\delta^2pn/4}$ 이하이고, $p\ge C\log n/n$ 이고 상수 $C$ 가 충분히 크면 그래프가 높은 확률로 연결된다.
-- [무작위 특이값 분해](randomized-svd.md)와 무작위 행 추출. 행렬의 행을 무작위로 골라 줄일 때, 고른 행으로 만든 Gram 행렬의 가장 작은 고윳값이 원래의 절반 아래로 내려가지 않는다는 것을 이 부등식으로 보인다. Tropp 은 무작위 Hadamard 변환 뒤 행을 고르는 방법을 이렇게 분석했다[^3].
+- [무작위 특이값 분해](randomized-svd.md)와 무작위 행 추출. 행렬의 행을 무작위로 골라 줄일 때, 고른 행으로 만든 [Gram 행렬](gram-matrix.md)의 가장 작은 고윳값이 원래의 절반 아래로 내려가지 않는다는 것을 이 부등식으로 보인다. Tropp 은 무작위 Hadamard 변환 뒤 행을 고르는 방법을 이렇게 분석했다[^3].
 
 [^1]: J. A. Tropp, "User-friendly tail bounds for sums of random matrices", *Foundations of Computational Mathematics* 12 (2012), 389–434. Theorem 1.1.
 [^2]: R. Ahlswede, A. Winter, "Strong converse for identification via quantum channels", *IEEE Transactions on Information Theory* 48 (2002), 569–579.

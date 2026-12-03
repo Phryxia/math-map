@@ -71,7 +71,7 @@ $\omega=e^{2\pi i/d}$ 이고 $x\in\mathbb Z/d$ 일 때, $\mathbb C^d$ 의 표준
 
 정리. $\mathbb C^d$ 의 단위 벡터들이 서로 다른 쌍마다 같은 겹침 $\alpha\lt 1$ 을 가지면 벡터는 $d^2$ 개 이하다.
 
-증명의 요지. $\Pi\_k$ 는 실수 차원이 $d^2$ 인 Hermite 행렬(Hermitian matrix)의 공간에 있다. 내적 $\mathrm{tr}(AB)$ 로 잰 $\Pi\_k$ 들의 Gram 행렬은 대각이 $1$, 나머지가 $\alpha$ 인 행렬 $(1-\alpha)I+\alpha J$ 이고 양의 정부호다. 그래서 $\Pi\_k$ 들은 일차독립이다.
+증명의 요지. $\Pi\_k$ 는 실수 차원이 $d^2$ 인 Hermite 행렬(Hermitian matrix)의 공간에 있다. 내적 $\mathrm{tr}(AB)$ 로 잰 $\Pi\_k$ 들의 [Gram 행렬](gram-matrix.md)은 대각이 $1$, 나머지가 $\alpha$ 인 행렬 $(1-\alpha)I+\alpha J$ 이고 양의 정부호다. 그래서 $\Pi\_k$ 들은 일차독립이다.
 
 이 상한은 [등각 직선](equiangular-lines.md)의 Gerzon 상한(Gerzon bound)의 복소판이고, 대칭 정보 완전 측정은 상한에 이르는 직선족이다.
 

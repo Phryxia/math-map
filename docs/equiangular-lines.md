@@ -28,7 +28,7 @@ $$
 
 를 만족하면 이 직선들을 각 $\arccos\alpha$ 의 **등각 직선** 이라 한다[^1]. $\mathbb R^d$ 의 등각 직선의 최대 개수를 $N(d)$, 각을 $\arccos\alpha$ 로 고정했을 때의 최대 개수를 $N\_\alpha(d)$ 로 적는다. 직관 절에서 $N(3)\ge 6$ 이다.
 
-$S\_{ij}=\langle v_i,v_j\rangle/\alpha$ ($i\ne j$), $S\_{ii}=0$ 인 $N\times N$ 행렬 $S$ 를 이 직선들의 **Seidel 행렬(Seidel matrix)** 이라 한다. 성분은 대각에서 $0$, 나머지에서 $\pm 1$ 이고, $v_i$ 들의 Gram 행렬은 $I+\alpha S$ 다.
+$S\_{ij}=\langle v_i,v_j\rangle/\alpha$ ($i\ne j$), $S\_{ii}=0$ 인 $N\times N$ 행렬 $S$ 를 이 직선들의 **Seidel 행렬(Seidel matrix)** 이라 한다. 성분은 대각에서 $0$, 나머지에서 $\pm 1$ 이고, $v_i$ 들의 [Gram 행렬](gram-matrix.md)은 $I+\alpha S$ 다.
 
 $v_i$ 를 $-v_i$ 로 바꾸어도 직선은 같고 $S$ 의 $i$ 행과 $i$ 열의 부호가 바뀐다. 이 조작을 Seidel 전환(Seidel switching)이라 한다. 직관 절의 여섯 직선의 Seidel 행렬은 [회의 행렬](conference-matrices.md) 문서의 차수 $6$ 의 대칭 회의 행렬과 전환으로 같다.
 

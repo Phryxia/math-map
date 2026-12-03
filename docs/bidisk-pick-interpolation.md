@@ -58,7 +58,7 @@ $$
 
 충분성은 숨은 등거리(lurking isometry) 논법으로 증명한다.
 
-$\Gamma\_1$, $\Gamma\_2$ 를 Gram 행렬로 쓴다. $(\Gamma\_1)\_{ij}=\langle u\_j,u\_i\rangle$, $(\Gamma\_2)\_{ij}=\langle v\_j,v\_i\rangle$ 인 벡터를 잡고 $x\_j=u\_j\oplus v\_j$, $E\_\lambda=\alpha P\_1+\beta P\_2$ 로 둔다. $P\_1$, $P\_2$ 는 두 성분으로의 사영이다. Agler 분해를 옮겨 적으면 다음이 된다.
+$\Gamma\_1$, $\Gamma\_2$ 를 [Gram 행렬](gram-matrix.md)로 쓴다. $(\Gamma\_1)\_{ij}=\langle u\_j,u\_i\rangle$, $(\Gamma\_2)\_{ij}=\langle v\_j,v\_i\rangle$ 인 벡터를 잡고 $x\_j=u\_j\oplus v\_j$, $E\_\lambda=\alpha P\_1+\beta P\_2$ 로 둔다. $P\_1$, $P\_2$ 는 두 성분으로의 사영이다. Agler 분해를 옮겨 적으면 다음이 된다.
 
 $$
 1+\langle E\_{\lambda\_j}x\_j,E\_{\lambda\_i}x\_i\rangle=w\_i\bar w\_j+\langle x\_j,x\_i\rangle

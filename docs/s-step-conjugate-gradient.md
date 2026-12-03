@@ -30,7 +30,7 @@ $$
 V=\bigl\lbrack\thinspace p,\ Ap,\ \dots,\ A^sp,\ r,\ Ar,\ \dots,\ A^{s-1}r\thinspace\bigr\rbrack
 $$
 
-$G=V^{\mathsf T}V$ 를 **Gram 행렬(Gram matrix)** 이라 한다. 직관 절의 첫 반복에서는 $p=r$ 이라 앞의 세 열만 남고, 그 Gram 행렬은 다음과 같다.
+$G=V^{\mathsf T}V$ 를 [Gram 행렬](gram-matrix.md) 이라 한다. 직관 절의 첫 반복에서는 $p=r$ 이라 앞의 세 열만 남고, 그 Gram 행렬은 다음과 같다.
 
 $$
 G=\begin{pmatrix}1&2&5\cr 2&5&15\cr 5&15&50\end{pmatrix}

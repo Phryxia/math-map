@@ -171,6 +171,7 @@ $$
 - [Heron 공식](heron-formula.md)
 - [삼각형의 Stewart 정리](stewart-theorem.md)
 - [곡률](curvature.md)
+- [Gram 행렬](gram-matrix.md)
 - [격자](lattices.md)
 - [이차형식](quadratic-forms.md)
 - [근계](root-systems.md)

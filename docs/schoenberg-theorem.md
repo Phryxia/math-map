@@ -2,7 +2,7 @@
 
 # 개요
 
-**Schoenberg 정리(Schoenberg's theorem)** 는 두 점 사이의 거리만으로 정한 함수가 모든 차원에서 양의 준정부호 핵인 것을, 거리에 걸린 함수 하나의 도함수 부호로 판정하는 정리다. 핵 방법이나 [Gauss 과정](gaussian-processes.md)에서 $e^{-\Vert x-y\Vert^2}$ 같은 함수를 핵으로 쓰려면, 점을 몇 개 어디에 놓든 Gram 행렬의 고윳값이 음수가 되지 않아야 한다. 이것을 점의 배치마다 확인할 수는 없다.
+**Schoenberg 정리(Schoenberg's theorem)** 는 두 점 사이의 거리만으로 정한 함수가 모든 차원에서 양의 준정부호 핵인 것을, 거리에 걸린 함수 하나의 도함수 부호로 판정하는 정리다. 핵 방법이나 [Gauss 과정](gaussian-processes.md)에서 $e^{-\Vert x-y\Vert^2}$ 같은 함수를 핵으로 쓰려면, 점을 몇 개 어디에 놓든 [Gram 행렬](gram-matrix.md)의 고윳값이 음수가 되지 않아야 한다. 이것을 점의 배치마다 확인할 수는 없다.
 
 이 정리는 핵 $f(\Vert x-y\Vert^2)$ 의 조건을 $f$ 가 [완전 단조 함수](completely-monotone-functions.md)라는 조건으로 바꾸어, 한 변수 함수의 미분으로 확인하게 한다.
 

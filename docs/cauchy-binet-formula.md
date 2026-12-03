@@ -55,7 +55,7 @@ $$
 
 ## Gram 행렬식
 
-$n\times k$ 행렬 $A$ 의 열을 $a_1,\dots,a_k$ 라 하면 $A^{\mathsf T}A$ 는 $\langle a_i,a_j\rangle$ 를 늘어놓은 Gram 행렬이다. 공식을 $A^{\mathsf T}$ 와 $A$ 에 적용하면 다음이 나온다.
+$n\times k$ 행렬 $A$ 의 열을 $a_1,\dots,a_k$ 라 하면 $A^{\mathsf T}A$ 는 $\langle a_i,a_j\rangle$ 를 늘어놓은 [Gram 행렬](gram-matrix.md)이다. 공식을 $A^{\mathsf T}$ 와 $A$ 에 적용하면 다음이 나온다.
 
 $$
 \det A^{\mathsf T}A=\sum_{S}\bigl(\det A\_{S\ast}\bigr)^2

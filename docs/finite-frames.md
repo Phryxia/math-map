@@ -74,7 +74,7 @@ $$
 
 정리. $N\ge d$ 이면 $\mathrm{FP}\ge N^2/d$ 이고, 등호는 단단한 프레임일 때만 성립한다[^2].
 
-증명의 요지. $\mathrm{FP}$ 는 Gram 행렬 $F^\ast F$ 의 성분 제곱의 합이고 $S=FF^\ast$ 의 고윳값 $\lambda\_1,\dots,\lambda\_d$ 의 제곱의 합과 같다. 고윳값의 합은 대각합 $N$ 이므로 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 $\sum\_k\lambda\_k^2\ge N^2/d$ 이고, 등호는 고윳값이 모두 $N/d$ 일 때다.
+증명의 요지. $\mathrm{FP}$ 는 [Gram 행렬](gram-matrix.md) $F^\ast F$ 의 성분 제곱의 합이고 $S=FF^\ast$ 의 고윳값 $\lambda\_1,\dots,\lambda\_d$ 의 제곱의 합과 같다. 고윳값의 합은 대각합 $N$ 이므로 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 $\sum\_k\lambda\_k^2\ge N^2/d$ 이고, 등호는 고윳값이 모두 $N/d$ 일 때다.
 
 직관 절의 프레임에서 대각 성분 $3$ 개가 $1$ 이고 나머지 $6$ 개가 $\tfrac14$ 이므로 $\mathrm{FP}=3+\tfrac32=\tfrac92=3^2/2$ 다.
 
