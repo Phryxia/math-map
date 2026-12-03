@@ -22,7 +22,7 @@ $q=1$ 을 넣으면 $T_s^2=1$ 이라 군환으로 돌아오고, $q$ 를 소수 �
 
 ## Iwahori–Hecke 대수
 
-$(W,S)$ 를 [Coxeter 군](coxeter-groups.md)의 Coxeter 계, $\ell$ 을 길이 함수라 하자. **Iwahori–Hecke 대수(Iwahori–Hecke algebra)** $\mathcal H$ 는 $\mathbb Z[q^{1/2},q^{-1/2}]$ 위 자유가군으로 기저 $\lbrace T_w\rbrace_{w\in W}$ 를 갖고 곱셈이
+$(W,S)$ 를 [Coxeter 군](coxeter-groups.md)의 Coxeter 계, $\ell$ 을 길이 함수라 하자. [Iwahori–Hecke 대수](iwahori-hecke-algebras.md) $\mathcal H$ 는 $\mathbb Z[q^{1/2},q^{-1/2}]$ 위 자유가군으로 기저 $\lbrace T_w\rbrace_{w\in W}$ 를 갖고 곱셈이
 
 $$
 T_sT_w=\begin{cases}T_{sw} & \ell(sw)\gt\ell(w)\cr qT_{sw}+(q-1)T_w & \ell(sw)\lt\ell(w)\end{cases}
@@ -152,7 +152,7 @@ Soergel 쌍가군의 범주는 $P_{x,w}$ 를 수의 열이 아니라 벡터공�
 
 ## 선수지식
 
-- [Coxeter 군](coxeter-groups.md)
+- [Iwahori–Hecke 대수](iwahori-hecke-algebras.md)
 - [Borel–Weil–Bott 정리](borel-weil-bott.md)
 
 ## 더 알아보기

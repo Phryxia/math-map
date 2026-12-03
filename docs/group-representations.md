@@ -229,6 +229,7 @@ $$
 - [Tannaka 쌍대성](tannaka-duality.md)
 - [Schur–Weyl 쌍대성](schur-weyl-duality.md)
 - [Specht 가군](specht-modules.md)
+- [Iwahori–Hecke 대수](iwahori-hecke-algebras.md)
 - [유한 단순군 분류](finite-simple-groups.md)
 - [Jordan 의 유한 선형군 정리](jordan-finite-linear-groups.md)
 
