@@ -110,9 +110,15 @@ $$
 
 ## 더 알아보기
 
+### 표시로 정의되는 군
+
 - [Coxeter 군](coxeter-groups.md)
 - [쌍곡군](hyperbolic-groups.md)
 - [땋임군](braid-groups.md)
+- [좌순서 군](left-orderable-groups.md)
+
+### 계산과 위상
+
 - [Todd–Coxeter 알고리즘](todd-coxeter.md)
 - [Seifert–van Kampen 정리](seifert-van-kampen.md)
 

@@ -60,6 +60,7 @@ graph TD
 - [군의 표시](group-presentations.md): 생성원과 관계자로 군을 적는 방법과 낱말 문제
   - [쌍곡군](hyperbolic-groups.md): Cayley 그래프의 측지삼각형이 일정한 폭 안에서 얇은 군
   - [Garside 정규형](garside-normal-form.md): 땋임군의 원소를 기본 땋임의 거듭제곱과 단순 땋임의 곱으로 유일하게 적는 표준형, 낱말 문제와 켤레 문제의 알고리즘
+  - [좌순서 군](left-orderable-groups.md): 왼쪽 곱셈으로 대소가 유지되는 전순서, 양의 원뿔, 꼬임이 없음, 유일곱 성질과 군환의 영인자, Klein 병 군, 실직선 위의 작용, Burns–Hale 정리. 먼저 부분순서를 읽는다
 
 ## 환과 아이디얼
 
