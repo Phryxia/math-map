@@ -88,8 +88,14 @@ $\mathbb P^2$ 에서 차수 $m$ 과 $n$ 인 두 곡선이 공통 성분을 갖�
 
 ## 더 알아보기
 
-- [아벨 다양체](abelian-varieties.md)
+### 다양체의 예
+
+- [유리 정규 곡선](rational-normal-curves.md)
 - [토릭 다양체](toric-varieties.md)
+- [아벨 다양체](abelian-varieties.md)
+
+### 도구와 정리
+
 - [교차 이론](intersection-theory.md)
 - [모듈라이 공간](moduli-space.md)
 - [Chow 정리](chow-theorem.md)

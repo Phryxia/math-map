@@ -66,6 +66,6 @@ $n=1$ 이면 $M$ 은 $2\times 1$ 행렬 $(g,h)^{\mathsf T}$ 이고 $I=(h,-g)$ �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [유리 정규 곡선](rational-normal-curves.md)
 
 #ring_theory #algebra #linear_algebra
