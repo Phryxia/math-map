@@ -24,7 +24,7 @@ $$
 
 # 정의
 
-$A_0,\dots,A_n$ 을 $\mathbb Z^n$ 의 유한 부분집합이라 하고, $f_i=\sum\_{a\in A_i}c\_{i,a}x^a$ 를 지지집합이 $A_i$ 인 Laurent 다항식이라 한다. 계수 $c\_{i,a}$ 를 미지수로 본다.
+$A_0,\dots,A_n$ 을 $\mathbb Z^n$ 의 유한 부분집합이라 하고, $f_i=\sum\_{a\in A_i}c\_{i,a}x^a$ 를 지지집합이 $A_i$ 인 [Laurent 다항식](laurent-polynomials.md)이라 한다. 계수 $c\_{i,a}$ 를 미지수로 본다.
 
 연립방정식 $f_0=\dots=f_n=0$ 이 $(\mathbb C^\ast)^n$ 에서 해를 갖는 계수 $(c\_{i,a})$ 의 집합을 생각한다. 이 집합의 Zariski 폐포가 여차원 $1$ 이면, 그것을 정하는 기약다항식을 $A_0,\dots,A_n$ 의 **희소 종결식(sparse resultant)** 이라 하고 $\mathrm{Res}\_{A_0,\dots,A_n}$ 으로 쓴다. 상수배를 빼면 유일하다.[^1]
 

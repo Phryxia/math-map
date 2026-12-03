@@ -127,6 +127,7 @@ $$
 
 ### 기하와 조합
 
+- [Laurent 다항식](laurent-polynomials.md)
 - [대수다양체](algebraic-varieties.md)
 - [대칭함수](symmetric-functions.md)
 - [클러스터 대수](cluster-algebras.md)

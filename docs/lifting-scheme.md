@@ -52,7 +52,7 @@ $s$ 를 **거친 값(coarse coefficients)**, $d$ 를 **세부(detail coefficient
 
 ## 다위상 행렬 꼴
 
-수열을 [z 변환](z-transform.md) $E(z)=\sum_ke_kz^{-k}$ 로 적으면 $e_{k+1}$ 은 $zE(z)$ 에, $d_{k-1}$ 은 $z^{-1}D(z)$ 에 대응한다. 예측과 갱신의 무게를 Laurent 다항식(Laurent polynomial) $P(z)$, $U(z)$ 로 적으면 한 번의 예측과 갱신은 다음 행렬 곱이다.
+수열을 [z 변환](z-transform.md) $E(z)=\sum_ke_kz^{-k}$ 로 적으면 $e_{k+1}$ 은 $zE(z)$ 에, $d_{k-1}$ 은 $z^{-1}D(z)$ 에 대응한다. 예측과 갱신의 무게를 [Laurent 다항식](laurent-polynomials.md) $P(z)$, $U(z)$ 로 적으면 한 번의 예측과 갱신은 다음 행렬 곱이다.
 
 $$
 \begin{pmatrix}S(z)\cr D(z)\end{pmatrix}=\begin{pmatrix}1&U(z)\cr 0&1\end{pmatrix}\begin{pmatrix}1&0\cr -P(z)&1\end{pmatrix}\begin{pmatrix}E(z)\cr O(z)\end{pmatrix}

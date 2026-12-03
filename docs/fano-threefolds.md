@@ -68,7 +68,7 @@ $\mathbb P^3$ 의 쌍유리 자기사상 전체는 무한 차원이므로 $X$ �
 # 활용
 
 - Kähler–Einstein 계량. 105 족 각각의 일반적인 원소가 [Kähler–Einstein 계량](kahler-einstein-metrics.md)을 갖는지, 곧 [K-안정성](k-stability.md)의 판정이 족마다 이루어졌다[^6]. 직관 절의 네 초곡면은 모두 계량을 갖는다.
-- 거울 대칭. Coates, Corti, Galkin, Kasprzyk 는 105 족마다 양자 주기(quantum period)가 같은 Laurent 다항식을 찾아 목록을 거울 쪽에서 다시 얻었다.
+- 거울 대칭. Coates, Corti, Galkin, Kasprzyk 는 105 족마다 양자 주기(quantum period)가 같은 [Laurent 다항식](laurent-polynomials.md)을 찾아 목록을 거울 쪽에서 다시 얻었다.
 - 쌍유리 기하. 극소 모형 프로그램에서 음의 표준다발을 가진 삼차원 다양체는 Fano 다양체, 원뿔다발, del Pezzo 다발로 끝나고, 사차 초곡면의 쌍유리 강성은 이 끝 대상들이 서로 쌍유리 동치인지를 묻는 Sarkisov 프로그램(Sarkisov program)의 첫 예다.
 
 [^1]: V. A. Iskovskikh, Yu. G. Prokhorov, *Fano Varieties*, Algebraic Geometry V, Encyclopaedia of Mathematical Sciences 47, Springer, 1999, 12 장.

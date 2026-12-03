@@ -18,7 +18,7 @@
 
 ## 열대화
 
-$k$ 는 체이고 $f=\sum\_{\alpha\in A}c\_\alpha x^\alpha$ 는 $k\lbrack x\_1^{\pm1},\dots,x\_n^{\pm1}\rbrack$ 의 Laurent 다항식이다. $A\subset\mathbb Z^n$ 은 유한 집합이고 모든 $c\_\alpha$ 는 $0$ 이 아니다. 다음 함수를 $f$ 의 **열대화(tropicalization)** 라 한다.
+$k$ 는 체이고 $f=\sum\_{\alpha\in A}c\_\alpha x^\alpha$ 는 $k\lbrack x\_1^{\pm1},\dots,x\_n^{\pm1}\rbrack$ 의 [Laurent 다항식](laurent-polynomials.md)이다. $A\subset\mathbb Z^n$ 은 유한 집합이고 모든 $c\_\alpha$ 는 $0$ 이 아니다. 다음 함수를 $f$ 의 **열대화(tropicalization)** 라 한다.
 
 $$
 \mathrm{trop}(f)(w)=\max_{\alpha\in A}\thinspace w\cdot\alpha\qquad(w\in\mathbb R^n)

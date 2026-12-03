@@ -52,7 +52,7 @@ W^\circ(\varpi^\lambda)=
 \end{cases}
 $$
 
-이다. $s_\lambda$ 는 Schur 다항식이고 $\lambda_n\lt 0$ 이어도 된다. 그때는 $\det$ 의 거듭제곱으로 나누어 Laurent 다항식이 된다.
+이다. $s_\lambda$ 는 Schur 다항식이고 $\lambda_n\lt 0$ 이어도 된다. 그때는 $\det$ 의 거듭제곱으로 나누어 [Laurent 다항식](laurent-polynomials.md)이 된다.
 
 $n=2$, $\lambda=(m,0)$ 이면
 

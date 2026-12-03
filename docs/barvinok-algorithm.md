@@ -34,7 +34,7 @@ $$
 f(P;z) = \sum\_{m\in P\cap\mathbb Z^n} z^m, \qquad z^m=z_1^{m_1}\cdots z_n^{m_n}
 $$
 
-이다. $P$ 가 유계이면 Laurent 다항식(Laurent polynomial)이고, 뿔이면 어떤 영역에서 수렴하는 유리함수로 연장된다. 직관 절의 구간에서는 $f(\lbrack 0,N\rbrack;z)=1+z+\dots+z^N$ 이다.
+이다. $P$ 가 유계이면 [Laurent 다항식](laurent-polynomials.md)이고, 뿔이면 어떤 영역에서 수렴하는 유리함수로 연장된다. 직관 절의 구간에서는 $f(\lbrack 0,N\rbrack;z)=1+z+\dots+z^N$ 이다.
 
 뿔 $C=\lbrace \lambda_1u_1+\dots+\lambda_nu_n:\lambda_i\ge 0\rbrace$ 이 **단일모듈(unimodular)** 이라는 것은 생성벡터 $u_1,\dots,u_n\in\mathbb Z^n$ 이 $\mathbb Z^n$ 의 기저인 것이다. 이때
 

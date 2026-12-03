@@ -26,7 +26,7 @@ $x=(-1\pm\sqrt5)/2$ 이고, 두 값 모두 $1+2x\ne 0$, $1+x\ne 0$ 이므로 $x$
 
 # 정의
 
-$x^a=x_1^{a_1}\cdots x_n^{a_n}$ 에서 $a\in\mathbb Z^n$ 이면 지수가 음수여도 된다. 이런 단항식의 유한 일차결합 $f=\sum_a c_ax^a$ 를 Laurent 다항식(Laurent polynomial)이라 하고, $c_a\ne 0$ 인 $a$ 의 집합을 $f$ 의 지지집합(support)이라 한다. 지지집합의 볼록 껍질을 $f$ 의 **Newton 다면체(Newton polytope)** 라 하고 $\mathrm{New}(f)$ 로 쓴다.
+$x^a=x_1^{a_1}\cdots x_n^{a_n}$ 에서 $a\in\mathbb Z^n$ 이면 지수가 음수여도 된다. 이런 단항식의 유한 일차결합 $f=\sum_a c_ax^a$ 를 [Laurent 다항식](laurent-polynomials.md)이라 하고, $c_a\ne 0$ 인 $a$ 의 집합을 $f$ 의 지지집합(support)이라 한다. 지지집합의 볼록 껍질을 $f$ 의 **Newton 다면체(Newton polytope)** 라 하고 $\mathrm{New}(f)$ 로 쓴다.
 
 직관 절의 첫 방정식의 왼쪽 다항식은 지지집합이 $\lbrace(0,0),(1,0),(0,1),(1,1)\rbrace$ 이고 Newton 다면체가 단위정사각형이다.
 
