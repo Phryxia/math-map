@@ -77,8 +77,8 @@ $$
 
 ## 선수지식
 
-- [미분](derivative.md)
 - [Kalman 필터](kalman-filter.md)
+- [Jacobi 행렬](jacobian-matrix.md)
 
 ## 더 알아보기
 
