@@ -42,7 +42,7 @@ $F=X^2+Y^2+Z^2$ 이면 $s=2$ 이고, 이차 연산자 가운데 $F$ 를 $0$ 으�
 
 # 활용
 
-- 형식의 거듭제곱 합 분해. $F$ 를 일차식의 $s$ 제곱의 합으로 쓰는 최소 개수를 정할 때, $\mathrm{Ann}(F)$ 에 들어 있는 점 집합의 아이디얼을 찾는 문제로 바꾼다. 이것을 Apolarity 보조정리(apolarity lemma)라 한다.
+- [Waring 계수](waring-rank.md). $F$ 를 일차식의 $s$ 제곱의 합으로 쓰는 최소 개수를 정할 때, $\mathrm{Ann}(F)$ 에 들어 있는 점 집합의 아이디얼을 찾는 문제로 바꾼다. 이것을 Apolarity 보조정리(apolarity lemma)라 한다.
 - Gorenstein 환의 분류. 작은 차원의 Artin Gorenstein 환을 $F$ 의 사영변환 류로 분류하고, Hilbert 함수가 될 수 있는 수열을 조사한다.
 - 강한 Lefschetz 성질. $A_F$ 에서 일차식 곱의 사상이 최대 계수인지를 $F$ 의 Hessian 행렬식으로 판정한다.
 
@@ -56,6 +56,6 @@ $F=X^2+Y^2+Z^2$ 이면 $s=2$ 이고, 이차 연산자 가운데 $F$ 를 $0$ 으�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Waring 계수](waring-rank.md)
 
 #ring_theory #algebra #combinatorics

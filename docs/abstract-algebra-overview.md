@@ -119,6 +119,7 @@ graph TD
 - [Cohen–Macaulay 환](cohen-macaulay-rings.md): 깊이와 차원이 같은 국소환과 박힌 성분의 부재
 - [Gorenstein 환](gorenstein-rings.md): 유형이 1 인 환과 표준 가군의 자유성
   - [Macaulay 역계](macaulay-inverse-systems.md): 다항식 하나를 소멸시키는 미분 연산자의 아이디얼, XYZ 와 (x², y², z²), 차수 붙은 Artin Gorenstein 몫환과 형식의 대응, Hilbert 함수의 대칭, 생성원이 다섯인 X² + Y² + Z² 의 예, Apolarity 보조정리
+    - [Waring 계수](waring-rank.md): 형식을 일차식 거듭제곱의 합으로 쓰는 최소 항 수, XY 의 두 제곱, Apolarity 보조정리, 이진 형식의 Sylvester 정리, 단항식의 계수, 일반 형식의 Alexander–Hirschowitz 정리
 - [완전교차환](complete-intersection-rings.md): 정칙 국소환을 정칙열로 나눈 몫과 Betti 수의 증가
 - [Koszul 복합체](koszul-complex.md): 원소열로 만든 사슬 복합체와 정칙열 판정
 - [Hilbert syzygy 정리](hilbert-syzygy-theorem.md): 다항식환 위 차수 붙은 가군의 길이 n 이하 자유 분해, 차수 붙은 Betti 수와 Hilbert 급수의 분자, Auslander–Buchsbaum 공식
