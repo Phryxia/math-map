@@ -72,7 +72,7 @@ $$
 
 # 활용
 
-- 평면 곡선의 특이점. 복소 곡선 $z^p=w^q$ 를 원점 둘레의 작은 구 $S^3$ 으로 자르면 $T\_{p,q}$ 가 나온다. $z^2=w^3$ 의 뾰족점에서 나오는 매듭이 삼엽매듭이다.
+- [평면 곡선 특이점](plane-curve-singularities.md). 복소 곡선 $z^p=w^q$ 를 원점 둘레의 작은 구 $S^3$ 으로 자르면 $T\_{p,q}$ 가 나온다. $z^2=w^3$ 의 뾰족점에서 나오는 매듭이 삼엽매듭이다.
 - [Dehn 수술](dehn-surgery.md). $T\_{p,q}$ 의 기울기 $pq\pm 1$ 수술은 [렌즈 공간](lens-spaces.md)을 준다.
 - [기하화 정리](geometrization.md). 매듭의 여집합은 쌍곡 구조를 갖거나, 원환면 매듭이거나, 여집합에 압축되지 않는 원환면이 들어 있는 위성 매듭(satellite knot)이다. 원환면 매듭의 여집합은 Seifert 올다양체(Seifert fibered space)다.
 - [볼륨 추측](volume-conjecture.md). 원환면 매듭의 여집합은 쌍곡 부피가 $0$ 이고, colored Jones 다항식의 크기도 거듭제곱 정도로만 자란다.

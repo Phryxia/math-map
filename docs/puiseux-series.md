@@ -80,7 +80,7 @@ $$
 
 # 활용
 
-- 평면 곡선의 특이점. 곡선 $y^2=x^3$ 은 원점 근처에서 $y=\pm x^{3/2}$ 로 적히고, Puiseux 전개의 지수들이 평면 곡선 특이점의 위상형을 분류한다. 이 지수들을 Puiseux 특성(Puiseux characteristic)이라 한다.
+- [평면 곡선 특이점](plane-curve-singularities.md). 곡선 $y^2=x^3$ 은 원점 근처에서 $y=\pm x^{3/2}$ 로 적히고, Puiseux 전개의 지수들이 평면 곡선 특이점의 위상형을 분류한다. 이 지수들을 Puiseux 특성(Puiseux characteristic)이라 한다.
 - 고윳값의 섭동. 대각화되지 않는 행렬에 크기 $t$ 의 섭동을 주면 고윳값이 $t^{1/k}$ 의 급수로 움직인다. 크기 $2$ 의 Jordan 블록의 왼쪽 아래 성분에 $t$ 를 넣으면 특성다항식이 $\lambda^2-t$ 이고 고윳값이 $\pm t^{1/2}$ 다.
 - 열대기하. [열대 다양체](tropical-varieties.md)는 Puiseux 급수체 위의 다양체를 차수 $v$ 로 옮긴 상의 폐포로 정의된다.
 - 해의 개수. [Bernstein–Kushnirenko 정리](bernstein-kushnirenko.md)의 증명은 계수에 매개변수를 넣어 해를 Puiseux 급수로 전개한다.
@@ -95,6 +95,7 @@ $$
 
 ## 더 알아보기
 
+- [평면 곡선 특이점](plane-curve-singularities.md)
 - [Hahn 급수](hahn-series.md)
 
 #field_theory #algebra #complex_analysis

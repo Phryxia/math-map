@@ -132,6 +132,7 @@ $$
 ## 더 알아보기
 
 - [Hirzebruch 곡면](hirzebruch-surfaces.md)
+- [평면 곡선 특이점](plane-curve-singularities.md)
 - [삼차곡면](cubic-surfaces.md)
 - [Cremona 군](cremona-group.md)
 
