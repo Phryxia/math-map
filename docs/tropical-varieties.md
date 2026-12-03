@@ -54,7 +54,7 @@ $$
 \mathrm{trop}(f)(w)=\max_{\alpha\in A}\bigl(w\cdot\alpha-\mathrm{val}(c_\alpha)\bigr)
 $$
 
-$K$ 가 $t$ 의 Puiseux 급수(Puiseux series)의 체이고 $\mathrm{val}(t^a)=a$ 일 때 $f=(x-1)(x-t)=x^2-(1+t)x+t$ 이면 $\mathrm{trop}(f)(w)=\max(2w,\thinspace w,\thinspace -1)$ 이다. 최댓값이 두 번 나오는 점은 $w=0$ 과 $w=-1$ 이다. $w=-1/2$ 에서는 $2w=-1$ 이지만 $w=-1/2$ 가 더 크므로 최댓값이 한 번만 나온다.
+$K$ 가 $t$ 의 [Puiseux 급수](puiseux-series.md)의 체이고 $\mathrm{val}(t^a)=a$ 일 때 $f=(x-1)(x-t)=x^2-(1+t)x+t$ 이면 $\mathrm{trop}(f)(w)=\max(2w,\thinspace w,\thinspace -1)$ 이다. 최댓값이 두 번 나오는 점은 $w=0$ 과 $w=-1$ 이다. $w=-1/2$ 에서는 $2w=-1$ 이지만 $w=-1/2$ 가 더 크므로 최댓값이 한 번만 나온다.
 
 # 성질
 

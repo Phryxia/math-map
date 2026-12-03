@@ -104,7 +104,7 @@ $f=t^ng$ 이고 $g$ 의 상수항이 $0$ 이 아니면 $f'/f=n/t+g'/g$ 이고, $
 
 ## 대수적으로 닫혀 있지 않음
 
-$\mathbb C((t))$ 에는 $t$ 의 제곱근이 없다. $f^2=t$ 이면 $2v(f)=v(t)=1$ 이어야 하는데 $v(f)$ 는 정수다. $t^{1/n}$ 을 더한 체 $\mathbb C((t^{1/n}))$ 들의 합집합이 $\mathbb C((t))$ 의 대수적 폐포라는 것이 Newton–Puiseux 정리(Newton–Puiseux theorem)이고, 그 원소를 Puiseux 급수(Puiseux series)라 한다.
+$\mathbb C((t))$ 에는 $t$ 의 제곱근이 없다. $f^2=t$ 이면 $2v(f)=v(t)=1$ 이어야 하는데 $v(f)$ 는 정수다. $t^{1/n}$ 을 더한 체 $\mathbb C((t^{1/n}))$ 들의 합집합이 $\mathbb C((t))$ 의 대수적 폐포라는 것이 Newton–Puiseux 정리(Newton–Puiseux theorem)이고, 그 원소를 [Puiseux 급수](puiseux-series.md)라 한다.
 
 ## p 진수와의 대응
 
@@ -127,6 +127,6 @@ $\mathbb C((t))$ 에는 $t$ 의 제곱근이 없다. $f^2=t$ 이면 $2v(f)=v(t)=
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Puiseux 급수](puiseux-series.md)
 
 #ring_theory #algebra #number_theory #complex_analysis

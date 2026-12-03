@@ -86,6 +86,6 @@ $\mathbb F_p$ 위의 차수 $d$ 인 기약다항식의 근은 $\mathbb F_{p^d}$ 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Puiseux 급수](puiseux-series.md)
 
 #field_theory #algebra #set_theory

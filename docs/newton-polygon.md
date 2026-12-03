@@ -121,5 +121,6 @@ Eisenstein 다항식 $x^n+pa_{n-1}x^{n-1}+\dots+pa_0$ ( $p\nmid a_0$ ) 의 다�
 
 - [Coleman 적분](coleman-integration.md)
 - [Dwork 의 유리성 정리](dwork-rationality.md)
+- [Puiseux 급수](puiseux-series.md)
 
 #number_theory #analysis #field_theory #computation
