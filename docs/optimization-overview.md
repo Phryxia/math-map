@@ -56,6 +56,7 @@ graph TD
 - [볼록 공액](convex-conjugate.md): 함수를 받침 아핀 함수의 모임으로 바꾸는 변환, Fenchel–Moreau 정리
 - [Farkas 보조정리](farkas-lemma.md): 원뿔에 들지 않는 벡터를 가르는 증거 벡터, 대안 정리와 선형계획 강쌍대성의 증명
   - [볼록 다면체](convex-polytopes.md): 꼭짓점의 볼록 껍질과 반공간의 교집합이 같다는 Minkowski–Weyl 정리, 면과 f 벡터, Euler–Poincaré 관계식과 Dehn–Sommerville 관계식, 순환 다면체와 상계 정리
+  - [Dehn 불변량](dehn-invariant.md): 모서리의 길이와 이면각을 텐서곱으로 짝지어 더한 양, 잘라 붙여도 바뀌지 않음, 정육면체의 0 과 정사면체의 6a ⊗ arccos(1/3), 부피가 같아도 잘라 붙일 수 없다는 Dehn 정리와 Sydler 정리
   - [면 격자](face-lattice.md): 다면체의 면을 포함관계로 놓은 격자, 조합적 동치, 다이아몬드 성질, 쌍대 다면체에서 뒤집히는 순서, 구간마다 짝수 등급과 홀수 등급의 수가 같은 Euler 순서집합
     - [Cauchy 강성 정리](cauchy-rigidity-theorem.md): 대응하는 면이 합동인 두 볼록 다면체가 합동이라는 정리, 이면각의 부호와 팔 보조정리, Euler 공식으로 부호 변화를 세는 증명, Dehn 의 무한소 강성과 Connelly 의 움직이는 다면체. 그래프 개관의 강성 이론을 먼저 읽는다
       - [Alexandrov 다면체 정리](alexandrov-polyhedron-theorem.md): 다각형을 붙인 구면 꼴 곡면이 모든 점에서 각 결손이 0 이상이면 하나뿐인 볼록 다면체의 겉면이라는 정리, 정육면체 꼭짓점의 결손 π/2, 합이 4π 인 Descartes 결손 정리, Cauchy 강성 정리에서 나오는 유일성

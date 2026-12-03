@@ -134,6 +134,10 @@ $d=4$ 이면 $C(n,4)$ 는 모든 꼭짓점 쌍이 모서리로 이어져 $f\_1=\
 
 - [Gröbner 부채](groebner-fans.md)
 
+### 분해와 불변량
+
+- [Dehn 불변량](dehn-invariant.md)
+
 ### 표현의 크기
 
 - [확장 복잡도](extension-complexity.md)
