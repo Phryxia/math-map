@@ -123,6 +123,7 @@ graph TD
 - [Hilbert syzygy 정리](hilbert-syzygy-theorem.md): 다항식환 위 차수 붙은 가군의 길이 n 이하 자유 분해, 차수 붙은 Betti 수와 Hilbert 급수의 분자, Auslander–Buchsbaum 공식
 - [Castelnuovo–Mumford 정칙성](castelnuovo-mumford-regularity.md): Betti 수의 차수에서 단계를 뺀 값의 최댓값, Hilbert 함수가 다항식이 되는 차수, 점 집합의 상한과 국소 코호몰로지에 의한 기술
   - [Nₚ 성질](property-np.md): 곡선의 아이디얼이 이차식으로 생성되고 분해의 처음 p 단계가 선형이라는 조건, 차수 2g+1+p 이상이면 성립한다는 Green 의 정리, Koszul 코호몰로지와 Betti 수, 표준 곡선의 Green 추측과 Petri 정리
+  - [Buchsbaum–Eisenbud 구조 정리](buchsbaum-eisenbud-structure-theorem.md): 높이 3 의 Gorenstein 아이디얼이 홀수 크기 교대 행렬의 Pfaffian 으로 생성된다는 정리, (x², y², z²) 와 xyz 를 더한 아이디얼의 소클, 자기 쌍대 분해, 교대 행렬의 계수로 보는 생성원 개수의 홀수성, Hilbert–Burch 정리와의 비교, 타원 정규 오차곡선
 - [국소 코호몰로지](local-cohomology.md): 아이디얼로 소멸되는 부분의 유도 함자와 소멸 차수
 - [Hartshorne–Lichtenbaum 소멸 정리](hartshorne-lichtenbaum.md): 최고차 국소 코호몰로지의 소멸 판정과 산술 랭크의 하한
 - [Artin–Rees 보조정리](artin-rees-lemma.md): 부분가군 위에서 아이디얼 진 거름 둘이 몇 단계 차이로 같다는 보조정리, Rees 대수를 쓴 증명, Krull 교차정리와 매끄러운 함수 싹의 반례

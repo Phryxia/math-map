@@ -139,5 +139,6 @@ $$
 ## 더 알아보기
 
 - [Castelnuovo–Mumford 정칙성](castelnuovo-mumford-regularity.md)
+- [Buchsbaum–Eisenbud 구조 정리](buchsbaum-eisenbud-structure-theorem.md)
 
 #ring_theory #algebra #combinatorics

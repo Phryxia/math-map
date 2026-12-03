@@ -107,5 +107,6 @@ $$
 ## 더 알아보기
 
 - [완전교차환](complete-intersection-rings.md)
+- [Buchsbaum–Eisenbud 구조 정리](buchsbaum-eisenbud-structure-theorem.md)
 
 #ring_theory #algebra #combinatorics #topology
