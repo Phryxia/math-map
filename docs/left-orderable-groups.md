@@ -62,7 +62,7 @@ Klein 병의 기본군 $K=\langle a,b\mid bab^{-1}=a^{-1}\rangle$ 은 좌순서 
 
 ## Burns–Hale 정리
 
-Burns–Hale 정리(Burns–Hale theorem)에 따르면 $G$ 가 좌순서 군인 것과, 항등원만이 아닌 $G$ 의 모든 유한생성 부분군이 자명하지 않은 좌순서 군으로 가는 전사 준동형을 갖는 것이 동치다[^2]. 모든 유한생성 부분군이 $\mathbb Z$ 로 가는 전사를 갖는 군, 곧 국소적으로 지시 가능한 군(locally indicable group)은 이 정리로 좌순서 군이다.
+Burns–Hale 정리(Burns–Hale theorem)에 따르면 $G$ 가 좌순서 군인 것과, 항등원만이 아닌 $G$ 의 모든 유한생성 부분군이 자명하지 않은 좌순서 군으로 가는 전사 준동형을 갖는 것이 동치다[^2]. 모든 유한생성 부분군이 $\mathbb Z$ 로 가는 전사를 갖는 군, 곧 [국소적으로 지시 가능한 군](locally-indicable-groups.md)은 이 정리로 좌순서 군이다.
 
 # 활용
 
@@ -84,6 +84,6 @@ Burns–Hale 정리(Burns–Hale theorem)에 따르면 $G$ 가 좌순서 군인 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [국소적으로 지시 가능한 군](locally-indicable-groups.md)
 
 #group_theory #algebra #topology
