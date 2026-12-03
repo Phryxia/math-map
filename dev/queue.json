@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T08:59:19.539Z",
-  "nextSeq": 3591,
+  "savedAt": "2026-12-03T12:51:52.186Z",
+  "nextSeq": 3598,
   "items": [
     {
       "id": "7bb92f7d",
@@ -4596,20 +4596,20 @@
       "seq": 3582
     },
     {
-      "id": "69fd2b95",
-      "title": "puiseux-series 의 후속 (2026-12-03 셋째)",
+      "id": "04c8c209",
+      "title": "group-rings·artinian-rings·kaplansky-conjectures·left-orderable-groups 의 남은 후속 (2026-12-03 넷째)",
       "priority": 10,
-      "note": "#field_theory #algebra #complex_analysis. 2026-12-03 셋째 회차에 puiseux-series(부모 formal-laurent-series, newton-polygon, algebraic-closure)를 리프로 썼다. 후보: 평면 곡선 특이점의 Puiseux 특성과 Zariski 의 위상형 분류(활용 절에 이름만 있다), Hahn 급수체(일반화된 멱급수, 표수 p 의 Artin–Schreier 근이 사는 체; Kedlaya 의 표수 p 대수적 폐포 기술), 행렬 고윳값의 Puiseux 섭동(Lidskii 이론, invariant-subspace-perturbation 과의 관계 확인 먼저). 문서 없는 개념 Hahn 급수는 titles 에 없음을 확인했다.",
-      "createdAt": "2026-12-03T08:44:35.996Z",
-      "seq": 3586
+      "note": "#algebra #group_theory #ring_theory. 남은 후보: 토러스 지표와 Z[Z^n], Kadison–Kaplansky 추측(baum-connes-conjecture 활용 절에 있다, 별도 문서인지 판단), Promislow 군과 Hantzsche–Wendt 다양체(bieberbach-theorems 와의 관계 확인 먼저), 국소적으로 지시 가능한 군(left-orderable-groups 의 Burns–Hale 절에 정의만 있다), Dehornoy 순서(braid-groups 보강 후보), L-공간 추측(titles 확인 먼저). 판단할 것: discrete-valuation-rings 의 형식적 멱급수환 언급을 formal-laurent-series 로 링크할지.",
+      "createdAt": "2026-12-03T12:48:09.460Z",
+      "seq": 3595
     },
     {
-      "id": "a68b3d96",
-      "title": "group-rings·semisimple-rings·jacobson-radical 의 남은 후속 (2026-12-03 셋째, 갱신)",
+      "id": "c2e9bb47",
+      "title": "puiseux-series·hahn-series·plane-curve-singularities·milnor-fibration·fibered-knots 의 후속 (2026-12-03 넷째)",
       "priority": 10,
-      "note": "#algebra #group_theory #ring_theory. 옛 ee6d2fb7(id 가 커밋 메시지에 남아 새 id 로 다시 넣는다). lagrange-inversion 은 formal-laurent-series 의 자식으로 두었다. 남은 후보: Artin 환(Hopkins–Levitzki 정리; jacobson-radical 에 정의만 있다), Kaplansky 추측들(영인자, 단위원, 멱등원; Gardam 2021 반례는 출처 확인 후), 토러스 지표와 Z[Z^n]. 판단할 것: discrete-valuation-rings 의 형식적 멱급수환 언급을 formal-laurent-series 로 링크할지, division-algebras 의 'Wedderburn–Artin 정리' 절 본문에서 semisimple-rings 를 링크할지.",
-      "createdAt": "2026-12-03T08:58:50.995Z",
-      "seq": 3590
+      "note": "#field_theory #algebra #topology. 남은 후보: 행렬 고윳값의 Puiseux 섭동(Lidskii 이론, invariant-subspace-perturbation 과의 관계 확인 먼저), 극대 완비 부값체(Kaplansky 1942), 초급수(transseries), 곡선 가지의 값 반군, Brieskorn 구면(exotic-spheres 와의 관계 확인 먼저), 8자 매듭(fibered-knots 성질 절에 있다, 별도 문서인지 판단), Stallings 올화 정리(fibered-knots 에 진술만 있다), Seifert 올다양체(titles 확인 먼저).",
+      "createdAt": "2026-12-03T12:51:51.756Z",
+      "seq": 3597
     },
     {
       "id": "dfb3e493",
