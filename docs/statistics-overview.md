@@ -148,7 +148,7 @@ graph TD
   - [앙상블 Kalman 필터](ensemble-kalman-filter.md): 모형을 여러 번 돌린 표본 공분산으로 이득을 계산하는 고차원 필터, 관측 섭동과 공분산 국소화
   - [Kalman–Bucy 필터](kalman-bucy-filter.md): 연속 관측에서 오차 공분산의 Riccati 미분방정식과 이득 PHᵀR⁻¹ 로 상태를 추정하는 연속시간 필터, 대수 Riccati 방정식의 정상 상태와 Wiener 필터
   - [이동 구간 추정](moving-horizon-estimation.md): 최근 N 걸음의 측정값으로 궤적을 최소제곱으로 다시 맞추는 추정, 상태 조건을 넣은 이차 계획, 도착 비용, 조건이 없을 때 Kalman 필터와 같아지는 것
-- [확장 Kalman 필터](extended-kalman-filter.md): 비선형 전이와 관측을 현재 추정값에서 Jacobi 행렬로 선형화해 같은 공식을 쓰는 필터, 반복 갱신과 Gauss–Newton 법
+- [확장 Kalman 필터](extended-kalman-filter.md): 비선형 전이와 관측을 현재 추정값에서 편미분을 늘어놓은 행렬로 선형화해 같은 공식을 쓰는 필터, 반복 갱신과 Gauss–Newton 법
   - [무향 Kalman 필터](unscented-kalman-filter.md): 평균과 공분산이 같은 시그마 점의 함수값으로 비선형 변환의 모멘트를 근사하는 필터, 3 차까지 맞는 평균
 - [은닉 Markov 모형](hidden-markov-model.md): 유한 상태 뒤에 숨은 열의 추정, 전향 후향 재귀와 Viterbi 복호
 - [이웃 결합법](neighbor-joining.md): 거리표에서 (n-2)d(i,j)-Rᵢ-Rⱼ 가 가장 작은 쌍을 묶어 계통수를 세우는 절차, 가법 거리의 복원과 네 점 조건, 오차 안정성
