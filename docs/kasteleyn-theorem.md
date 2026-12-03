@@ -80,5 +80,6 @@ $K_{3,3}$ 을 [그래프 마이너](graph-minors.md)로 포함하지 않는 그�
 ## 더 알아보기
 
 - [Aztec 다이아몬드](aztec-diamond.md)
+- [Holant 문제](holant-problems.md)
 
 #combinatorics #graph_theory #algorithms

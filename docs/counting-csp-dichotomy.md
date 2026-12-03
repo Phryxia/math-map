@@ -83,6 +83,6 @@ Dyer 와 Richerby 는 같은 이분법을 관계에서 세는 행렬의 조건�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Holant 문제](holant-problems.md)
 
 #complexity #computation #combinatorics #graph_theory
