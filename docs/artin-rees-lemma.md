@@ -48,7 +48,7 @@ $R^\ast$ 가 Noether 이므로 $N^\ast$ 는 유한생성이다. 생성원의 차
 
 증명의 요지. $N\subseteq I^nM$ 이 모든 $n$ 에서 성립하므로 Artin–Rees 보조정리에서 $n=c+1$ 로 두면 $N=I^{c+1}M\cap N=I(I^cM\cap N)\subseteq IN$ 이다.
 
-[Nakayama 보조정리](nakayama-lemma.md)를 쓰면 두 따름정리가 나온다. $I$ 가 Jacobson 근기(Jacobson radical)에 들면 $N=0$ 이다. 특히 Noether 국소환 $(R,\mathfrak m)$ 에서 $\bigcap_n\mathfrak m^n=0$ 이다. $R$ 가 Noether 정역이고 $I\ne R$ 이면 $\bigcap_nI^n=0$ 이다. $IN=N$ 에서 어떤 $a\in I$ 로 $(1+a)N=0$ 이 되고, $1+a\ne 0$ 이기 때문이다.
+[Nakayama 보조정리](nakayama-lemma.md)를 쓰면 두 따름정리가 나온다. $I$ 가 [Jacobson 근기](jacobson-radical.md)에 들면 $N=0$ 이다. 특히 Noether 국소환 $(R,\mathfrak m)$ 에서 $\bigcap_n\mathfrak m^n=0$ 이다. $R$ 가 Noether 정역이고 $I\ne R$ 이면 $\bigcap_nI^n=0$ 이다. $IN=N$ 에서 어떤 $a\in I$ 로 $(1+a)N=0$ 이 되고, $1+a\ne 0$ 이기 때문이다.
 
 ## Noether 조건이 없는 경우
 

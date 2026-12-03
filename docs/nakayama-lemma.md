@@ -12,7 +12,7 @@
 
 # 정의
 
-$R$ 를 가환환이라 하자. $R$ 의 **Jacobson 근기(Jacobson radical)** $\mathrm{rad}(R)$ 는 모든 극대 [아이디얼](ideals-quotient-rings.md)의 교집합이다.
+$R$ 를 가환환이라 하자. $R$ 의 **[Jacobson 근기](jacobson-radical.md)(Jacobson radical)** $\mathrm{rad}(R)$ 는 모든 극대 [아이디얼](ideals-quotient-rings.md)의 교집합이다.
 
 $$
 \mathrm{rad}(R)=\bigcap_{\mathfrak m \text{ 극대}} \mathfrak m
@@ -91,5 +91,6 @@ $R\subseteq S$ 가 환의 확대이고 $S$ 가 $R$ 가군으로 유한생성이�
 - [정칙 국소환](regular-local-rings.md)
 - [Artin–Rees 보조정리](artin-rees-lemma.md)
 - [사영가군](projective-modules.md)
+- [Jacobson 근기](jacobson-radical.md)
 
 #ring_theory #algebra #linear_algebra

@@ -97,6 +97,6 @@ $M_n(D)$ 에서 열 하나만 남긴 열벡터 공간 $D^n$ 이 단순가군이�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Jacobson 근기](jacobson-radical.md)
 
 #ring_theory #algebra #group_theory

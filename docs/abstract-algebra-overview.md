@@ -131,6 +131,7 @@ graph TD
 - [체의 확대](field-extensions.md): 확대를 벡터 공간으로 보는 차수와 대수적 원소의 최소다항식
   - [나눗셈 대수](division-algebras.md): 체의 비가환 일반화와 실수 위의 분류
     - [반단순환](semisimple-rings.md): 모든 가군이 단순가군의 직합으로 갈라지는 환, 보충 부분가군, Schur 보조정리, 나눗셈환 위 행렬환의 곱이라는 Wedderburn–Artin 정리, Maschke 정리와 군환. 먼저 가군을 읽는다
+      - [Jacobson 근기](jacobson-radical.md): 모든 단순가군을 소멸시키는 원소의 아이디얼, 1−sr 의 가역성 판정, 멱영 아이디얼과 Artin 환에서의 멱영성, Artin 환이 반단순인 것과 근기가 0 인 것의 동치. 먼저 Nakayama 보조정리를 읽는다
   - [Witt 환](witt-ring.md): 이차형식을 쌍곡형식을 법으로 모은 환과 기본 아이디얼의 여과
   - [초월차수](transcendence-degree.md): 대수적으로 독립인 원소의 최대 개수, 교환 정리와 대수적으로 닫힌 체의 분류, 다양체의 차원
     - [Lüroth 정리](luroth-theorem.md): k 와 k(t) 사이의 체가 유리함수 하나로 생성된다는 정리, 유리함수의 차수와 확대 차수, k(t) 의 자기동형군 PGL₂(k), 유한군의 고정체, 두 변수와 세 변수의 차이
