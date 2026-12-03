@@ -52,7 +52,7 @@ $p=(p_1,\dots,p_n)$ 이다. 직관 절의 $(x^2,y^2,z^2)$ 는 $n=3$ 이고, 이 
 
 ## 여차원 2 와의 비교
 
-높이 $2$ 의 완전 아이디얼은 $n\times(n+1)$ 행렬의 $n$ 차 소행렬식으로 생성된다는 Hilbert–Burch 정리(Hilbert–Burch theorem)가 있다. 높이 $2$ 의 Gorenstein 아이디얼은 완전교차, 곧 생성원이 $2$ 개인 것뿐이다. 높이 $3$ 에서는 Gorenstein 아이디얼이 완전교차가 아닐 수 있고, 생성원이 $5,7,9,\dots$ 개인 것이 있다.
+높이 $2$ 의 완전 아이디얼은 $n\times(n+1)$ 행렬의 $n$ 차 소행렬식으로 생성된다는 [Hilbert–Burch 정리](hilbert-burch-theorem.md)가 있다. 높이 $2$ 의 Gorenstein 아이디얼은 완전교차, 곧 생성원이 $2$ 개인 것뿐이다. 높이 $3$ 에서는 Gorenstein 아이디얼이 완전교차가 아닐 수 있고, 생성원이 $5,7,9,\dots$ 개인 것이 있다.
 
 # 활용
 
