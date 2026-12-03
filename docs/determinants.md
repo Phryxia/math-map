@@ -165,6 +165,7 @@ Kirchhoff 의 [행렬-트리 정리](matrix-tree-theorem.md)로 연결 [그래�
 
 ### 해석과 위상
 
+- [Jacobi 행렬](jacobian-matrix.md)
 - [치환적분](integration-by-substitution.md)
 - [Wronski 행렬식](wronskian.md)
 - [Fredholm 행렬식](fredholm-determinant.md)

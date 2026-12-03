@@ -46,7 +46,7 @@ $\rho v$ 가 무한원에서 빨리 줄어들면 적분꼴에서 $V$ 를 키워 
 
 ## 흐름으로 쓴 해
 
-$v$ 가 $x$ 에 대해 Lipschitz 이면 특성곡선 $X'(t)=v(X(t),t)$ 가 점마다 하나씩 있다. 시각 $0$ 의 점 $x_0$ 를 시각 $t$ 의 점으로 보내는 사상을 $\Phi_t$, 그 Jacobi 행렬을 $D\Phi_t$ 라 하면 해는 다음을 만족한다.
+$v$ 가 $x$ 에 대해 Lipschitz 이면 특성곡선 $X'(t)=v(X(t),t)$ 가 점마다 하나씩 있다. 시각 $0$ 의 점 $x_0$ 를 시각 $t$ 의 점으로 보내는 사상을 $\Phi_t$, 그 [Jacobi 행렬](jacobian-matrix.md)을 $D\Phi_t$ 라 하면 해는 다음을 만족한다.
 
 $$
 \rho\big(\Phi_t(x_0),t\big)\thinspace\det D\Phi_t(x_0)=\rho_0(x_0)

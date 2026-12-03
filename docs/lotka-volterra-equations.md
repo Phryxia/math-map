@@ -74,7 +74,7 @@ $H-H(x^\ast,y^\ast)$ 는 [Lyapunov 안정성](lyapunov-stability.md)의 Lyapunov
 
 ## 선형화의 실패
 
-내부 평형점에서 Jacobi 행렬과 그 고윳값은 다음과 같다.
+내부 평형점에서 [Jacobi 행렬](jacobian-matrix.md)과 그 고윳값은 다음과 같다.
 
 $$
 \begin{pmatrix}0&-\beta\gamma/\delta\cr \alpha\delta/\beta&0\end{pmatrix},\qquad \lambda=\pm i\sqrt{\alpha\gamma}

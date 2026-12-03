@@ -66,7 +66,7 @@ $z=h\lambda\to-\infty$ 이면 $\rho(\zeta)-z\sigma(\zeta)=0$ 의 근은 $\sigma(
 
 $$x\_{n+k}-h\beta_kf(t\_{n+k},\thinspace x\_{n+k})=r_n$$
 
-강성 방정식에서는 $h\beta_k\Vert\partial f/\partial x\Vert$ 가 커서 고정점 반복이 수렴하지 않으므로, Jacobi 행렬 $I-h\beta_k\thinspace\partial f/\partial x$ 로 [Newton 법](newton-method.md)을 쓴다. Newton 반복의 시작점은 [예측자–수정자 방법](predictor-corrector-methods.md)처럼 지나온 값의 외삽으로 정한다.
+강성 방정식에서는 $h\beta_k\Vert\partial f/\partial x\Vert$ 가 커서 고정점 반복이 수렴하지 않으므로, [Jacobi 행렬](jacobian-matrix.md) $I-h\beta_k\thinspace\partial f/\partial x$ 로 [Newton 법](newton-method.md)을 쓴다. Newton 반복의 시작점은 [예측자–수정자 방법](predictor-corrector-methods.md)처럼 지나온 값의 외삽으로 정한다.
 
 # 활용
 

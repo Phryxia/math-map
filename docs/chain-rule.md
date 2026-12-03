@@ -38,7 +38,7 @@ $$
 D(g\circ f)(a)=Dg\bigl(f(a)\bigr)\thinspace Df(a)
 $$
 
-$D$ 는 [미분](derivative.md)을 선형사상으로 본 것이고, 좌변과 우변은 선형사상의 합성이다. 성분으로 쓰면 Jacobi 행렬(Jacobian matrix)의 곱이다.
+$D$ 는 [미분](derivative.md)을 선형사상으로 본 것이고, 좌변과 우변은 선형사상의 합성이다. 성분으로 쓰면 [Jacobi 행렬](jacobian-matrix.md)의 곱이다.
 
 $$
 \frac{\partial(g\circ f)\_i}{\partial x_j}(a)=\sum_{l=1}^m\frac{\partial g_i}{\partial y_l}\bigl(f(a)\bigr)\frac{\partial f_l}{\partial x_j}(a)

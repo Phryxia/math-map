@@ -24,7 +24,7 @@ $p\_1$ 은 $q\_1$ 에 수직이고 크기가 $1$ 이라, 처음 운동 에너지
 
 ## 제약이 있는 Hamilton 계
 
-위치 $q\in\mathbb R^d$ 가 제약 $g(q)=0$, $g:\mathbb R^d\to\mathbb R^m$ 을 지키고, Hamilton 함수가 $H(q,p)=\tfrac12p^{\mathsf T}M^{-1}p+V(q)$ 인 계를 생각한다. $G(q)=g'(q)$ 는 $g$ 의 Jacobi 행렬이다. 운동방정식은 다음과 같다.
+위치 $q\in\mathbb R^d$ 가 제약 $g(q)=0$, $g:\mathbb R^d\to\mathbb R^m$ 을 지키고, Hamilton 함수가 $H(q,p)=\tfrac12p^{\mathsf T}M^{-1}p+V(q)$ 인 계를 생각한다. $G(q)=g'(q)$ 는 $g$ 의 [Jacobi 행렬](jacobian-matrix.md)이다. 운동방정식은 다음과 같다.
 
 $$
 \begin{aligned}

@@ -22,7 +22,7 @@ $$
 \lim_{h\to0}\frac{\Vert f(a+h)-f(a)-Df(a)h\Vert}{\Vert h\Vert}=0
 $$
 
-이 선형사상을 **전미분(total derivative)** 이라 하고, 표준기저에서의 행렬이 편미분으로 이루어진 **Jacobi 행렬(Jacobian matrix)** 이다.
+이 선형사상을 **전미분(total derivative)** 이라 하고, 표준기저에서의 행렬이 편미분으로 이루어진 [Jacobi 행렬](jacobian-matrix.md) 이다.
 
 $$
 Df(a)=\Bigl(\frac{\partial f_i}{\partial x_j}(a)\Bigr)\_{1\le i\le m,\ 1\le j\le n}

@@ -6,7 +6,7 @@
 
 # 직관
 
-[강성 방정식](stiff-equations.md)은 음함수 방법으로 풀고, 음함수 방법은 걸음마다 단 값에 대한 방정식을 [Newton 법](newton-method.md)으로 푼다. 미지수가 $n$ 개이고 Jacobi 행렬이 $J$ 일 때, $s$ 단 방법의 단 값은 $sn$ 개의 미지수이고 Newton 법의 계수 행렬은 $sn\times sn$ 이다. 2 단 Radau IIA 방법이면 단 두 개가 서로의 값에 기대므로 이 큰 행렬을 피할 수 없다.
+[강성 방정식](stiff-equations.md)은 음함수 방법으로 풀고, 음함수 방법은 걸음마다 단 값에 대한 방정식을 [Newton 법](newton-method.md)으로 푼다. 미지수가 $n$ 개이고 [Jacobi 행렬](jacobian-matrix.md)이 $J$ 일 때, $s$ 단 방법의 단 값은 $sn$ 개의 미지수이고 Newton 법의 계수 행렬은 $sn\times sn$ 이다. 2 단 Radau IIA 방법이면 단 두 개가 서로의 값에 기대므로 이 큰 행렬을 피할 수 없다.
 
 계수 $a\_{ij}$ 가 $j\gt i$ 에서 $0$ 이면 첫째 단은 자기 자신만 포함한다. 첫째 단을 먼저 풀고, 그 값을 넣으면 둘째 단도 자기 자신만 포함한다. 그러면 크기 $n$ 인 방정식 $s$ 개를 차례로 풀고, $i$ 번째 방정식의 계수 행렬은 $I-ha\_{ii}J$ 다. $a\_{ii}$ 를 모두 $\gamma$ 로 같게 두면 행렬 $I-h\gamma J$ 를 한 번 분해해 모든 단에 쓴다.
 

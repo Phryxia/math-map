@@ -81,7 +81,7 @@ $$
 R(z_E,z_I)=\frac{1+z_E}{1-z_I}
 $$
 
-$\mathrm{Re}\thinspace z_I\le 0$ 이면 분모의 절댓값이 $1$ 이상이므로, $\vert 1+z_E\vert\le 1$ 이기만 하면 $z_I$ 가 아무리 커도 $\vert R\vert\le 1$ 이다. 걸음 크기는 양함수 부분의 안정 영역으로만 묶인다. 단, $g$ 의 Jacobi 행렬과 $f$ 의 Jacobi 행렬이 교환하지 않는 계에서는 이 스칼라 분석이 그대로 성립하지 않는다.
+$\mathrm{Re}\thinspace z_I\le 0$ 이면 분모의 절댓값이 $1$ 이상이므로, $\vert 1+z_E\vert\le 1$ 이기만 하면 $z_I$ 가 아무리 커도 $\vert R\vert\le 1$ 이다. 걸음 크기는 양함수 부분의 안정 영역으로만 묶인다. 단, $g$ 의 [Jacobi 행렬](jacobian-matrix.md)과 $f$ 의 Jacobi 행렬이 교환하지 않는 계에서는 이 스칼라 분석이 그대로 성립하지 않는다.
 
 # 활용
 

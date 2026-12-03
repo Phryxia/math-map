@@ -50,7 +50,7 @@ $$
 
 ## 행렬식 계산
 
-변환의 Jacobi 행렬은 다음이다.
+변환의 [Jacobi 행렬](jacobian-matrix.md)은 다음이다.
 
 $$
 \begin{pmatrix}\sin\varphi\cos\theta&\rho\cos\varphi\cos\theta&-\rho\sin\varphi\sin\theta\cr\sin\varphi\sin\theta&\rho\cos\varphi\sin\theta&\rho\sin\varphi\cos\theta\cr\cos\varphi&-\rho\sin\varphi&0\end{pmatrix}

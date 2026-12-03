@@ -90,7 +90,7 @@ $t=0$ 에서 $f$ 의 오른쪽 미분계수가 $\mu(A)$ 와 같으므로 $t$ 가
 
 ## 두 해 사이의 거리
 
-$f:\mathbb R^n\to\mathbb R^n$ 이 볼록 영역에서 미분 가능하고 Jacobi 행렬(Jacobian matrix) $J\_f(x)$ 가 모든 $x$ 에서 $\mu(J\_f(x))\le\nu$ 를 만족한다고 하자. 그러면 $x'=f(x)$ 의 두 해는
+$f:\mathbb R^n\to\mathbb R^n$ 이 볼록 영역에서 미분 가능하고 [Jacobi 행렬](jacobian-matrix.md) $J\_f(x)$ 가 모든 $x$ 에서 $\mu(J\_f(x))\le\nu$ 를 만족한다고 하자. 그러면 $x'=f(x)$ 의 두 해는
 
 $$
 \Vert x(t)-y(t)\Vert\le e^{\nu t}\Vert x(0)-y(0)\Vert\qquad(t\ge 0)

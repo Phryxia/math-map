@@ -65,7 +65,7 @@ $n=1$, $\kappa=2$ 의 세 점과 무게는 [정규분포](normal-distribution.md
 
 ## 계산량
 
-Jacobi 행렬이 필요 없고 함수값 $2n+1$ 번과 $n\times n$ 행렬의 Cholesky 분해 한 번으로 한 단계가 끝난다. 그래서 $f$ 나 $h$ 가 미분 가능하지 않거나 미분을 손으로 구하기 어려울 때도 쓴다.
+[Jacobi 행렬](jacobian-matrix.md)이 필요 없고 함수값 $2n+1$ 번과 $n\times n$ 행렬의 Cholesky 분해 한 번으로 한 단계가 끝난다. 그래서 $f$ 나 $h$ 가 미분 가능하지 않거나 미분을 손으로 구하기 어려울 때도 쓴다.
 
 # 활용
 

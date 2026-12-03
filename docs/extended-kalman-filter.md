@@ -26,7 +26,7 @@ $w_k\sim N(0,Q)$ 와 $v_k\sim N(0,R)$ 은 서로 독립인 Gauss 잡음이다. �
 
 ## 예측과 갱신
 
-**확장 Kalman 필터** 는 다음 두 단계를 번갈아 돌리는 절차다. $Df(a)$ 는 $f$ 의 $a$ 에서의 [미분](derivative.md)을 나타내는 Jacobi 행렬이다.
+**확장 Kalman 필터** 는 다음 두 단계를 번갈아 돌리는 절차다. $Df(a)$ 는 $f$ 의 $a$ 에서의 [미분](derivative.md)을 나타내는 [Jacobi 행렬](jacobian-matrix.md)이다.
 
 $$
 \hat x\_{k\mid k-1}=f(\hat x\_{k-1\mid k-1}),\qquad F_k=Df(\hat x\_{k-1\mid k-1}),\qquad P\_{k\mid k-1}=F_kP\_{k-1\mid k-1}F_k^{\mathsf T}+Q

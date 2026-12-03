@@ -30,7 +30,7 @@ $x\_1^{(0)}=0$ 에서 시작하면 $x\_2^{(1)}=\sin 0.1/0.1=0.9983$ 이고 참�
 
 ## 미분대수방정식
 
-$F:\mathbb R\times\mathbb R^n\times\mathbb R^n\to\mathbb R^n$ 에 대해 다음 꼴의 방정식을 미분대수방정식이라 한다. 단, $x'$ 에 대한 Jacobi 행렬 $\partial F/\partial x'$ 는 특이행렬이다.
+$F:\mathbb R\times\mathbb R^n\times\mathbb R^n\to\mathbb R^n$ 에 대해 다음 꼴의 방정식을 미분대수방정식이라 한다. 단, $x'$ 에 대한 [Jacobi 행렬](jacobian-matrix.md) $\partial F/\partial x'$ 는 특이행렬이다.
 
 $$
 F(t,x,x')=0

@@ -56,7 +56,7 @@ $\mu=\beta s^\ast i^\ast+\mu s^\ast$ 와 $\gamma+\mu=\beta s^\ast$ 를 써서 �
 
 ## 진동의 주기
 
-풍토병 평형에서 Jacobi 행렬의 고윳값 $\lambda$ 는 다음 방정식의 근이다.
+풍토병 평형에서 [Jacobi 행렬](jacobian-matrix.md)의 고윳값 $\lambda$ 는 다음 방정식의 근이다.
 
 $$
 \lambda^2+\mu R_0\lambda+\mu(\gamma+\mu)(R_0-1)=0

@@ -42,7 +42,7 @@ $$
 
 ## 다변수 델타 방법
 
-$T_n$ 이 $\mathbb R^k$ 값이고 $\sqrt n(T_n-\theta)\xrightarrow{d}N(0,\Sigma)$ 이며 $g:\mathbb R^k\to\mathbb R^m$ 이 $\theta$ 에서 미분가능하고 Jacobi 행렬이 $J$ 이면 다음이 성립한다.
+$T_n$ 이 $\mathbb R^k$ 값이고 $\sqrt n(T_n-\theta)\xrightarrow{d}N(0,\Sigma)$ 이며 $g:\mathbb R^k\to\mathbb R^m$ 이 $\theta$ 에서 미분가능하고 [Jacobi 행렬](jacobian-matrix.md)이 $J$ 이면 다음이 성립한다.
 
 $$
 \sqrt n\bigl(g(T_n)-g(\theta)\bigr)\xrightarrow{d}N\bigl(0,\thinspace J\Sigma J^{\mathsf T}\bigr)

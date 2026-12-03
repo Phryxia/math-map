@@ -26,7 +26,7 @@ $$
 
 # 정의
 
-$x'=f(x)$ 에서 $J=f'(x\_n)$ 을 Jacobi 행렬(Jacobian matrix)이라 한다. $s$ 단 **Rosenbrock 방법** 은 계수 $\alpha\_{ij}$, $\gamma\_{ij}$, $b\_i$ 와 $\gamma\gt 0$ 에 대해 $i=1,\dots,s$ 의 순서로 다음 연립일차방정식을 풀어 $k\_i$ 를 구하는 방법이다[^1].
+$x'=f(x)$ 에서 $J=f'(x\_n)$ 을 [Jacobi 행렬](jacobian-matrix.md)이라 한다. $s$ 단 **Rosenbrock 방법** 은 계수 $\alpha\_{ij}$, $\gamma\_{ij}$, $b\_i$ 와 $\gamma\gt 0$ 에 대해 $i=1,\dots,s$ 의 순서로 다음 연립일차방정식을 풀어 $k\_i$ 를 구하는 방법이다[^1].
 
 $$
 (I-h\gamma J)\thinspace k_i=hf\Bigl(x_n+\sum_{j\lt i}\alpha_{ij}k_j\Bigr)+hJ\sum_{j\lt i}\gamma_{ij}k_j

@@ -91,7 +91,7 @@ $$
 
 ## Newton 법과의 비교
 
-Newton 법을 바깥에 두고 각 선형계를 다중격자로 푸는 방법과 견주면 다음과 같다. Newton 법은 반복마다 Jacobi 행렬(Jacobian matrix)을 만든다.
+Newton 법을 바깥에 두고 각 선형계를 다중격자로 푸는 방법과 견주면 다음과 같다. Newton 법은 반복마다 [Jacobi 행렬](jacobian-matrix.md)을 만든다.
 
 | 항목 | FAS | Newton 을 바깥에 둔 방법 |
 | --- | --- | --- |

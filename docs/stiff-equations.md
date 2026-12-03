@@ -20,7 +20,7 @@ $$
 
 ## 강성
 
-$x'=f(t,x)$ 의 해 근처에서 Jacobi 행렬(Jacobian matrix) $\partial f/\partial x$ 의 [고윳값](eigenvalues.md) $\lambda_i$ 가 모두 실수부가 음수이고, 그 가운데 $\vert\mathrm{Re}\thinspace\lambda_i\vert$ 가 해를 보려는 시간 길이의 역수보다 훨씬 큰 것이 있으면 방정식을 **강성(stiff)** 이라 한다. 직관 절의 방정식은 고윳값이 $-50$ 이고 해가 변하는 시간 척도가 $1$ 이다. 고윳값의 실수부 절댓값의 최댓값과 최솟값의 비를 강성비(stiffness ratio)라 부르기도 하지만, 강성은 수 하나로 정해지는 성질이 아니라 양함수 방법의 걸음이 정확도보다 안정성으로 먼저 묶이는 현상을 가리킨다.[^1]
+$x'=f(t,x)$ 의 해 근처에서 [Jacobi 행렬](jacobian-matrix.md) $\partial f/\partial x$ 의 [고윳값](eigenvalues.md) $\lambda_i$ 가 모두 실수부가 음수이고, 그 가운데 $\vert\mathrm{Re}\thinspace\lambda_i\vert$ 가 해를 보려는 시간 길이의 역수보다 훨씬 큰 것이 있으면 방정식을 **강성(stiff)** 이라 한다. 직관 절의 방정식은 고윳값이 $-50$ 이고 해가 변하는 시간 척도가 $1$ 이다. 고윳값의 실수부 절댓값의 최댓값과 최솟값의 비를 강성비(stiffness ratio)라 부르기도 하지만, 강성은 수 하나로 정해지는 성질이 아니라 양함수 방법의 걸음이 정확도보다 안정성으로 먼저 묶이는 현상을 가리킨다.[^1]
 
 ## L-안정성
 

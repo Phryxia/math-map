@@ -34,7 +34,7 @@ $$
 
 ## 선형 근사
 
-$f : \mathbb R^n \to \mathbb R^m$ 와 점 $a$ 에 대해 다음을 만족하는 [선형사상](linear-maps.md) $A:\mathbb R^n\to\mathbb R^m$ 이 있으면 $f$ 는 $a$ 에서 미분 가능하고 $A$ 를 $f$ 의 $a$ 에서의 미분이라 한다. $A$ 를 나타내는 [행렬](matrices.md)을 Jacobi 행렬(Jacobian matrix)이라 한다.
+$f : \mathbb R^n \to \mathbb R^m$ 와 점 $a$ 에 대해 다음을 만족하는 [선형사상](linear-maps.md) $A:\mathbb R^n\to\mathbb R^m$ 이 있으면 $f$ 는 $a$ 에서 미분 가능하고 $A$ 를 $f$ 의 $a$ 에서의 미분이라 한다. $A$ 를 나타내는 [행렬](matrices.md)을 [Jacobi 행렬](jacobian-matrix.md)이라 한다.
 
 $$
 \lim_{h\to0}\frac{\lVert f(a+h)-f(a)-Ah\rVert}{\lVert h\rVert}=0

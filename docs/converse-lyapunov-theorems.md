@@ -48,7 +48,7 @@ Kurzweil 은 $f$ 가 연속이기만 해도 해가 유일하지 않을 수 있�
 
 ## 지수 안정의 경우
 
-원점이 $\vert\varphi\_t(x)\vert\le C\vert x\vert e^{-\lambda t}$ 로 지수 안정이고 $f$ 의 Jacobi 행렬이 유계이면, $G(s)=s^2$ 으로도 적분이 수렴한다. $T$ 를 충분히 크게 잡은 다음 함수는 상수 $c\_1,c\_2,c\_3,c\_4\gt 0$ 에 대해 네 부등식을 만족한다[^3].
+원점이 $\vert\varphi\_t(x)\vert\le C\vert x\vert e^{-\lambda t}$ 로 지수 안정이고 $f$ 의 [Jacobi 행렬](jacobian-matrix.md)이 유계이면, $G(s)=s^2$ 으로도 적분이 수렴한다. $T$ 를 충분히 크게 잡은 다음 함수는 상수 $c\_1,c\_2,c\_3,c\_4\gt 0$ 에 대해 네 부등식을 만족한다[^3].
 
 $$
 V(x)=\int\_0^T\vert\varphi\_t(x)\vert^2\thinspace dt

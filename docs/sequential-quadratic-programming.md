@@ -22,7 +22,7 @@ $$
 
 ## 이차 계획 부분문제
 
-$f:\mathbb R^n\to\mathbb R$, $c:\mathbb R^n\to\mathbb R^m$ 이 두 번 미분 가능하고 문제는 $c(x)=0$ 에서 $f(x)$ 의 최소화다. Lagrange 함수는 $L(x,\nu)=f(x)+\nu^{\mathsf T}c(x)$ 이고, $J(x)$ 는 $c$ 의 Jacobi 행렬, $\nabla^2\_{xx}L$ 은 $L$ 의 $x$ 에 대한 [Hessian 행렬](hessian.md)이다. 현재 점 $(x_k,\nu_k)$ 에서
+$f:\mathbb R^n\to\mathbb R$, $c:\mathbb R^n\to\mathbb R^m$ 이 두 번 미분 가능하고 문제는 $c(x)=0$ 에서 $f(x)$ 의 최소화다. Lagrange 함수는 $L(x,\nu)=f(x)+\nu^{\mathsf T}c(x)$ 이고, $J(x)$ 는 $c$ 의 [Jacobi 행렬](jacobian-matrix.md), $\nabla^2\_{xx}L$ 은 $L$ 의 $x$ 에 대한 [Hessian 행렬](hessian.md)이다. 현재 점 $(x_k,\nu_k)$ 에서
 
 $$
 \min_p\ \nabla f(x_k)^{\mathsf T}p+\tfrac12p^{\mathsf T}\nabla^2\_{xx}L(x_k,\nu_k)\thinspace p\qquad\text{subject to}\qquad c(x_k)+J(x_k)p=0
