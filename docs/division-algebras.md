@@ -96,7 +96,7 @@ $V$ 에 $\langle a,b\rangle=-\tfrac12(ab+ba)$ 로 내적을 주면 직교기저�
 
 ## Wedderburn–Artin 정리
 
-체 $K$ 위의 유한차원 중심단순대수(central simple algebra) $A$ 마다 $K$ 위의 나눗셈 대수 $D$ 와 정수 $n$ 이 유일하게 있어 $A\cong M_n(D)$ 다.
+체 $K$ 위의 유한차원 중심단순대수(central simple algebra) $A$ 마다 $K$ 위의 나눗셈 대수 $D$ 와 정수 $n$ 이 유일하게 있어 $A\cong M_n(D)$ 다. 중심단순대수는 [반단순환](semisimple-rings.md)이고, 이 진술은 반단순환이 나눗셈환 위 행렬환의 곱이라는 정리에서 곱의 성분이 하나인 경우다.
 
 그러므로 $K$ 위의 유한차원 나눗셈 대수는 [Brauer 군](brauer-groups.md)의 원소와 일대일로 대응한다. $K=\mathbb R$ 에서 Brauer 군은 $\mathbb Z/2$ 이고 두 원소가 $\mathbb R$ 과 $\mathbb H$ 다. $K$ 가 유한체이거나 대수적으로 닫혀 있으면 Brauer 군이 자명하고, 이것이 Wedderburn 작은 정리의 다른 표현이다.
 
