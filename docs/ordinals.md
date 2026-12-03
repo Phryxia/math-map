@@ -192,5 +192,6 @@ $7$ 은 $\omega\cdot 2$ 에 흡수되어 지워진다. $1+\omega=\omega$ 도 같
 ### 수 체계의 확장
 
 - [초현실수](surreal-numbers.md)
+- [Hahn 급수](hahn-series.md)
 
 #set_theory #logic #analysis

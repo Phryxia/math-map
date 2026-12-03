@@ -143,6 +143,7 @@ graph TD
 - [유한체](finite-fields.md): 원소 개수가 소수 거듭제곱인 체의 존재와 유일성, 곱셈군의 순환성
   - [대수적 폐포](algebraic-closure.md): 모든 다항식의 근을 담는 가장 작은 대수적 확대, Zorn 보조정리에 의한 존재와 동형을 빼고의 유일성
     - [Puiseux 급수](puiseux-series.md): 분수 지수 급수의 체가 표수 0 에서 k((t)) 의 대수적 폐포라는 Newton–Puiseux 정리, Newton 다각형으로 근의 첫 항을 고르는 알고리즘, 순환 Galois 군, 표수 p 의 Artin–Schreier 반례. 먼저 형식적 Laurent 급수와 Newton 다각형(정수론 개관)을 읽는다
+      - [Hahn 급수](hahn-series.md): 지주가 정렬된 실수·유리수 지수 급수의 체, 곱셈 계수의 유한성, Neumann 보조정리로 만드는 역원, 대수적으로 닫힌 체와 나눗셈이 되는 값군에서의 대수적 닫힘, 표수 p 의 Artin–Schreier 근, 실폐체가 되는 순서. 먼저 서수를 읽는다
 - [오류정정부호](error-correcting-codes.md): 유한체 위의 선형 부호와 최소 거리
   - [Mathieu 군](mathieu-groups.md): 길이 24 의 이진 부호가 갖는 자기동형군, 다중추이 산재 단순군 다섯
 - [Galois 이론](galois-theory.md): 중간체와 Galois 군의 부분군이 짝지어지는 대응

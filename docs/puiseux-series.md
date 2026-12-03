@@ -95,6 +95,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Hahn 급수](hahn-series.md)
 
 #field_theory #algebra #complex_analysis
