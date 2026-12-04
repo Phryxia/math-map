@@ -95,10 +95,16 @@ $C$ 에서 $D$ 로 가는 함자들을 대상으로, 자연변환들을 사상�
 
 ## 더 알아보기
 
+### 범주론의 기본 구성
+
 - [Yoneda lemma](yoneda-lemma.md)
 - [수반](adjunctions.md)
 - [극한과 쌍대극한](limits-colimits.md)
+
+### 구조와 응용
+
 - [모노이드 범주](monoidal-categories.md)
 - [무한 범주](infinity-categories.md)
+- [Morita 동치](morita-equivalence.md)
 
 #category_theory #algebra #linear_algebra #computation
