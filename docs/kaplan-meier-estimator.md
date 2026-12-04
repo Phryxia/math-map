@@ -103,6 +103,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [경쟁 위험](competing-risks.md)
 
 #statistics #probability
