@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-03T20:57:54.160Z",
-  "nextSeq": 3622,
+  "savedAt": "2026-12-04T00:59:00.833Z",
+  "nextSeq": 3625,
   "items": [
     {
       "id": "0432e58a",
@@ -1738,14 +1738,6 @@
       "note": "35차에 새로 쓴 문서로 더 알아보기가 비어 있다. 후속 후보는 IP 집합과 중심 집합(문서 없음), Rado 정리(문서 없음), van der Waerden 정리의 동역학 증명. ramsey-theory 의 Schur 정리 절이 Rado 정리를 한 줄로 언급한다",
       "createdAt": "2026-10-06T00:46:44.907Z",
       "seq": 1748
-    },
-    {
-      "id": "deb475e9",
-      "title": "szemeredi-regularity-lemma 의 후속 간선",
-      "priority": 11,
-      "note": "35차에 새로 쓴 문서로 더 알아보기가 비어 있다. 후속 후보는 Erdos-Stone 정리(문서 없음, 활용 첫 항목이 이름만 쓴다), 그래프 극한과 graphon(문서 없음), 초그래프 제거 보조정리와 Szemeredi 정리(문서 없음). 안정 정규성 보조정리는 stable-theories 쪽에 붙일지 판단이 필요하다",
-      "createdAt": "2026-10-06T00:52:57.115Z",
-      "seq": 1752
     },
     {
       "id": "1ce34ca0",
@@ -4586,30 +4578,6 @@
       "note": "#ring_theory #algebra. 옛 e79c2593(id 가 segre-embedding 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-03 셋째 회차에 property-np, buchsbaum-eisenbud-structure-theorem, hilbert-burch-theorem, eagon-northcott-complex, veronese-embedding, segre-embedding, rational-normal-curves, varieties-of-minimal-degree, macaulay-inverse-systems, waring-rank, secant-varieties 를 썼다. 남은 후보: Severi 다양체(Zak), Artin 환의 강한 Lefschetz 성질(titles 확인 먼저), del Pezzo 다양체(Fujita 분류; 출처 확인 먼저), Porteous 공식, Grassmann 다양체의 Plücker 매장과 Segre·Veronese 의 관계(grassmannian 문서 확인 먼저).",
       "createdAt": "2026-12-03T17:07:15.912Z",
       "seq": 3615
-    },
-    {
-      "id": "533b5532",
-      "title": "볼록 다면체·순환 다면체·g 정리의 남은 후속 (2026-12-03 둘째)",
-      "priority": 10,
-      "note": "#optimization #combinatorics. 옛 42716e2f, 4765ea43. 2026-12-03 회차에 face-lattice(부모 convex-polytopes, order-lattices)와 lower-bound-theorem(부모 g-theorem)을 썼다. 남은 후보: Ehrhart 다항식·매칭 다면체·안정집합 다면체의 부모로 convex-polytopes 를 둘지 판정, 이웃 다면체의 수(Shemer), 다면체 실현 문제와 Mnëv 보편성 정리(face-lattice 활용 절이 이름만 쓴다; 12.5 단계 검색 먼저).",
-      "createdAt": "2026-12-03T20:44:54.399Z",
-      "seq": 3617
-    },
-    {
-      "id": "f03f6c08",
-      "title": "Connelly 의 움직이는 다면체와 풀무 정리",
-      "priority": 10,
-      "note": "#optimization #algebra. 2026-12-03 회차에 cauchy-rigidity-theorem 의 볼록하지 않은 다면체 절이 한 문장으로만 쓴다. Steffen 다면체(꼭짓점 9 개), Sabitov 의 부피 다항식과 풀무 추측(bellows conjecture)의 증명(Connelly–Sabitov–Walz 1997; 출처 확인 먼저). 부모 후보: cauchy-rigidity-theorem. 12.5 단계: titles.tsv 와 bellows 원어 검색 없음.",
-      "createdAt": "2026-12-03T20:51:55.057Z",
-      "seq": 3620
-    },
-    {
-      "id": "a03a9884",
-      "title": "Wallace–Bolyai–Gerwien 정리",
-      "priority": 10,
-      "note": "#combinatorics #optimization. 2026-12-03 회차에 dehn-invariant 직관 절이 이름만 쓴다. 넓이가 같은 두 다각형은 잘라 붙이기 합동이라는 정리, 삼각형을 직사각형으로, 직사각형을 폭 1 인 직사각형으로 바꾸는 구성. dehn-invariant 와의 간선 방향(평면판이 먼저인지) 판정 먼저. 12.5 단계: titles.tsv 와 원어 Gerwien 은 dehn-invariant 에만 있다.",
-      "createdAt": "2026-12-03T20:57:42.935Z",
-      "seq": 3621
     },
     {
       "id": "dfb3e493",
