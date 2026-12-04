@@ -101,7 +101,7 @@ graph TD
 
 ## 극단 조합론
 
-먼저 읽을 갈래: 매칭과 매트로이드. 먼저 읽을 것: [초입방체 그래프](hypercube-graphs.md)(그래프 개관), [Hilbert 함수](hilbert-functions.md)(추상대수 개관), [순환 다면체](cyclic-polytopes.md), [면 격자](face-lattice.md)(최적화 개관). 시작 문서: [Ramsey 이론](ramsey-theory.md).
+먼저 읽을 갈래: 매칭과 매트로이드. 먼저 읽을 것: [초입방체 그래프](hypercube-graphs.md)(그래프 개관), [Hilbert 함수](hilbert-functions.md), [Hilbert syzygy 정리](hilbert-syzygy-theorem.md)(추상대수 개관), [순환 다면체](cyclic-polytopes.md), [면 격자](face-lattice.md)(최적화 개관). 시작 문서: [Ramsey 이론](ramsey-theory.md).
 
 - [Ramsey 이론](ramsey-theory.md): 충분히 큰 구조를 색칠하면 단색 부분구조가 강제된다
   - [Hindman 정리](hindman-theorem.md): 유한합이 단색인 무한집합의 존재, 멱등 초필터로 넘는 증명
@@ -133,6 +133,7 @@ graph TD
     - [Macaulay 정리](macaulay-theorem.md): 동차 아이디얼로 나눈 다항식환에서 차수마다 남는 단항식 수의 증가 한계, Macaulay 전개와 사전식 아이디얼, Gotzmann 지속 정리
       - [Stanley–Reisner 환](stanley-reisner-rings.md): 면이 아닌 꼭짓점 집합의 곱을 0 으로 둔 몫환, 면의 수로 정해지는 Hilbert 급수와 h 벡터, Cohen–Macaulay 복합체의 h 벡터에 대한 Stanley 정리와 Reisner 판정법
         - [껍질 벗기기 가능성](shellability.md): 새 극대면이 앞의 것들과 한 차원 낮은 면들을 따라 만나는 순서, 제한의 크기로 세는 h 벡터, 구면의 한 점 합인 호모토피 유형과 Cohen–Macaulay 성질, 다면체 경계에 대한 Bruggesser–Mani 정리와 Dehn–Sommerville 관계식
+        - [Hochster 공식](hochster-formula.md): 최소 자유 분해의 Betti 수를 꼭짓점 부분집합으로 제한한 복합체의 축약 호몰로지로 적는 공식, Koszul 복합체로 보는 증명, 표수에 따른 차이, Alexander 쌍대로 선형 분해와 Cohen–Macaulay 성질을 잇는 Eagon–Reiner 정리
         - [g 정리](g-theorem.md): 단체 다면체의 h 벡터가 대칭이고 g 벡터가 M 수열인 것으로 면의 수를 특성화하는 정리, 강한 Lefschetz 성질로 보이는 필요성과 Billera–Lee 의 구성
           - [하계 정리](lower-bound-theorem.md): 꼭짓점이 n 개인 단체 다면체의 면의 수가 쌓은 다면체의 수 이상이라는 Barnette 정리, 4 차원의 4n − 10 개 모서리, 등호와 쌓은 다면체, h₁ ≤ h₂ 꼴, 자유도를 세는 Kalai 의 강성 증명
 - [Erdős–Ko–Rado 정리](erdos-ko-rado.md): 서로 만나는 $k$ 집합족의 최대 크기, Katona 의 순환 배열 세기
