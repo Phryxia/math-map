@@ -100,6 +100,7 @@ graph TD
 - [매칭](matchings.md): 이분그래프의 완전매칭 조건
   - [Tutte 정리](tutte-theorem.md): 정점을 지운 뒤 남는 홀수 성분의 수로 완전 매칭의 존재를 판정하는 정리, 최대 매칭 크기의 Tutte–Berge 공식과 Petersen 정리
   - [안정 매칭](stable-matching.md): 서로를 지금 짝보다 좋아하는 두 사람이 없는 짝짓기, Gale–Shapley 의 지연 수락 알고리즘과 청혼하는 쪽의 최적성, 안정 매칭의 격자
+    - [병원–수련의 문제](hospitals-residents-problem.md): 정원이 있는 병원과 수련의의 안정 배정, 병원 복제로 바꾸는 안정 매칭 문제, 어느 안정 배정에서나 배정받는 수련의와 채우는 자리 수가 같다는 시골 병원 정리, 부부 지원과 병원의 조작
   - [Vizing 정리](vizing-theorem.md): 간선 채색수가 최대 차수이거나 그보다 하나 많다는 정리, 1 종과 2 종, 부채와 교대 경로의 증명, 이분그래프의 König 간선 색칠 정리, 홀수 완전그래프와 Petersen 그래프, Δ=3 판정의 NP-완전성, 중복 간선의 Shannon 상한
     - [Snark](snarks.md): 간선 3 색칠이 없고 둘레 5 이상, 순환 4 간선 연결인 3 정칙 그래프, 홀짝 보조정리와 작은 절단의 환원, 꽃 snark, Tutte 의 간선 색칠 추측
       - [Fulkerson 추측](fulkerson-conjecture.md): 다리 없는 3 정칙 그래프의 간선을 정확히 두 번 덮는 완전 매칭 여섯 개가 있다는 추측, Petersen 그래프의 여섯 매칭, Edmonds 정리로 얻는 분수판, Berge 추측과의 동치

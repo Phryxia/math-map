@@ -81,7 +81,7 @@ function deferredAcceptance(prefM: number[][], rankW: number[][]): number[] {
 
 # 활용
 
-- 의사 수련 배정(residency matching). 미국의 수련의 배정(National Resident Matching Program)은 지연 수락 알고리즘의 병원 정원 판본을 쓴다. 병원 하나가 여러 명을 받는 경우에도 같은 알고리즘이 안정 매칭을 낸다[^6].
+- 의사 수련 배정(residency matching). 미국의 수련의 배정(National Resident Matching Program)은 [병원–수련의 문제](hospitals-residents-problem.md)의 지연 수락 알고리즘을 쓴다. 병원 하나가 여러 명을 받는 경우에도 같은 알고리즘이 안정 매칭을 낸다[^6].
 - 학교 배정(school choice). 학생이 청혼하는 판본은 학생에게 거짓 선호의 이득이 없으므로 학생 지망을 받아 배정하는 제도에 쓰인다.
 - [목록 색칠](list-coloring.md)의 Galvin 정리. 이분그래프의 간선 사이에 순서를 주고 안정 매칭의 존재를 써서 목록 색칠을 만든다.
 
@@ -100,6 +100,6 @@ function deferredAcceptance(prefM: number[][], rankW: number[][]): number[] {
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [병원–수련의 문제](hospitals-residents-problem.md)
 
 #graph_theory #algorithms #combinatorics
