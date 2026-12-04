@@ -119,6 +119,7 @@ $I=(x^2,xy)$ 는 2 차로 생성되고 $h(3)=4^{\langle 2\rangle}$ 이므로, �
 
 ## 더 알아보기
 
+- [Green 초평면 제한 정리](green-hyperplane-restriction.md)
 - [Stanley–Reisner 환](stanley-reisner-rings.md)
 
 #combinatorics #ring_theory #algebra

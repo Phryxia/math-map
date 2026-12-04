@@ -131,6 +131,7 @@ graph TD
   - [Kruskal–Katona 정리](kruskal-katona-theorem.md): k 집합 m 개의 그림자 크기의 최솟값, 이항 전개와 쌍대사전식 순서, 단체 복합체의 면의 수
     - [Harper 정리](harper-theorem.md): 초입방체에서 크기가 같은 정점 집합 가운데 Hamming 공이 정점 경계를 가장 작게 둔다는 정리, 단체 순서와 측도의 집중
     - [Macaulay 정리](macaulay-theorem.md): 동차 아이디얼로 나눈 다항식환에서 차수마다 남는 단항식 수의 증가 한계, Macaulay 전개와 사전식 아이디얼, Gotzmann 지속 정리
+      - [Green 초평면 제한 정리](green-hyperplane-restriction.md): 일반적인 일차식으로 나눈 몫의 Hilbert 함수 상한을 Macaulay 전개의 위 숫자에서 1 을 빼 적는 정리, 곱셈 완전열로 다시 얻는 Macaulay 정리와 Gotzmann 지속 정리
       - [Stanley–Reisner 환](stanley-reisner-rings.md): 면이 아닌 꼭짓점 집합의 곱을 0 으로 둔 몫환, 면의 수로 정해지는 Hilbert 급수와 h 벡터, Cohen–Macaulay 복합체의 h 벡터에 대한 Stanley 정리와 Reisner 판정법
         - [껍질 벗기기 가능성](shellability.md): 새 극대면이 앞의 것들과 한 차원 낮은 면들을 따라 만나는 순서, 제한의 크기로 세는 h 벡터, 구면의 한 점 합인 호모토피 유형과 Cohen–Macaulay 성질, 다면체 경계에 대한 Bruggesser–Mani 정리와 Dehn–Sommerville 관계식
         - [Hochster 공식](hochster-formula.md): 최소 자유 분해의 Betti 수를 꼭짓점 부분집합으로 제한한 복합체의 축약 호몰로지로 적는 공식, Koszul 복합체로 보는 증명, 표수에 따른 차이, Alexander 쌍대로 선형 분해와 Cohen–Macaulay 성질을 잇는 Eagon–Reiner 정리
