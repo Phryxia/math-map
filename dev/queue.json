@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T12:44:05.634Z",
-  "nextSeq": 3636,
+  "savedAt": "2026-12-04T16:43:58.474Z",
+  "nextSeq": 3639,
   "items": [
     {
       "id": "0432e58a",
@@ -618,6 +618,14 @@
       "note": "2026-11-25 회차에 GitHub 렌더 검사로 algebraic-riccati-equation 의 인라인 $\\begin{pmatrix}I\\cr X\\end{pmatrix}$ 두 자리가 글자로 남은 것을 찾아 문장으로 풀었다(628dbcb). 규칙 #14 는 & 가 든 인라인 수식만 금지하지만 & 없는 인라인 \\begin 환경도 깨졌다. 전수 awk(코드블록과 $$ 블록 제외, 인라인 수식 안 \\begin)로 남은 자리 0 건을 확인했다. 규칙화하려면 이슈로 4절 #14 항목에 '인라인 수식에 \\begin 환경을 쓰지 않는다' 를 더하는 판단이 필요하다.",
       "createdAt": "2026-11-25T00:53:18.008Z",
       "seq": 3313
+    },
+    {
+      "id": "76ea81ef",
+      "title": "GitHub 이 괄호 안에 든 인라인 수식 하나를 글자로 낸 사례 (local-time)",
+      "priority": 50,
+      "note": "2026-12-04 회차 local-time 의 Itô–Tanaka 공식 절에서, 여는 괄호 바로 뒤에 여는 달러가 오고 닫는 달러 바로 뒤에 닫는 괄호와 조사가 붙은 꼴(것(수식)이면)의 인라인 수식이 GitHub 렌더에서 글자로 나왔다. 수식 안에는 nu, rbrack, prime 과 이스케이프한 밑줄이 있었다. 4절 수식 검사 여섯과 render-check 는 통과했다. 수식을 괄호 밖의 독립 문장으로 옮겨 고쳤다(커밋 484b2a5). 원인이 괄호인지 수식 내용인지 가르지 못했다. 큐 259bccb6 의 GitHub 에서 깨지는 꼴 목록에 더해 판정한다.",
+      "createdAt": "2026-12-04T16:39:18.052Z",
+      "seq": 3636
     },
     {
       "id": "08e59419",
@@ -2626,6 +2634,14 @@
       "note": "2026-12-04 회차에 doob-decomposition 과 uniform-integrability 의 자식으로 새로 썼고 리프다. 후보: 반마팅게일(semimartingale, 문서 없음), 계수과정과 Nelson-Aalen 추정량(문서 없음, 활용 절에서 이름만), Girsanov 정리(있는지 먼저 확인). ito-integral 이 연속 martingale 적분에서 이 문서의 2차 변동을 링크할지 판단할 것",
       "createdAt": "2026-12-04T12:43:57.580Z",
       "seq": 3635
+    },
+    {
+      "id": "5fbbf3f8",
+      "title": "local-time, bessel-processes, martingale-representation-theorem 의 후속 간선",
+      "priority": 11,
+      "note": "2026-12-04 회차에 세 문서를 새로 썼고 셋 다 리프다. local-time(국소 시간)과 martingale-representation-theorem 은 ito-integral 의 자식, bessel-processes 는 stochastic-differential-equations 의 자식이다. 모두 probability-overview 연속시간 갈래에 곁가지로 넣었다. 후속 후보: 반사 Brown 운동과 Skorokhod 문제, 반마팅게일 일반의 국소 시간, Malliavin 미분(stein-method 와 martingale-representation-theorem 의 Clark–Ocone 절이 이름만 쓴다), 후방 확률미분방정식, Cox–Ingersoll–Ross 모형(bessel-processes 활용 절), Doob h 변환. 저장소에 문서가 없음을 이 회차에 grep 으로 확인했다. 새 문서로 세우기 전에 12.5단계 검색을 다시 한다.",
+      "createdAt": "2026-12-04T16:43:58.011Z",
+      "seq": 3638
     },
     {
       "id": "09c81cac",
