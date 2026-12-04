@@ -100,7 +100,7 @@ $g=\mathbf 1_A$ 이면 좌변은 $\mu_t(A)$ 다. 점유 측도는 Lebesgue 측�
 
 ## Itô–Tanaka 공식
 
-$f$ 가 볼록함수이고 $f^\prime\_-$ 가 왼쪽 도함수, $\nu$ 가 $f$ 의 2계 도함수를 측도로 본 것($\nu((x,y\rbrack)=f^\prime\_-(y)-f^\prime\_-(x)$)이면 다음이 성립한다. 이 등식을 **Itô–Tanaka 공식(Itô–Tanaka formula)** 이라 한다.
+$f$ 가 볼록함수이고 $f^\prime\_-$ 가 왼쪽 도함수, $\nu$ 가 $f$ 의 2계 도함수를 측도로 본 것이라 하자. 곧 $\nu$ 는 $\nu((x,y\rbrack)=f^\prime\_-(y)-f^\prime\_-(x)$ 를 만족하는 측도다. 그러면 다음이 성립한다. 이 등식을 **Itô–Tanaka 공식(Itô–Tanaka formula)** 이라 한다.
 
 $$
 f(B_t)=f(0)+\int_0^tf^\prime\_-(B_s)\thinspace dB_s+\frac12\int_{-\infty}^{\infty}L_t^a\thinspace\nu(da)
