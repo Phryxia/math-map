@@ -94,5 +94,6 @@ $\mathcal B_n$ 의 차원은 $(n-1)^2$ 이다. 왼쪽 위 $(n-1)\times(n-1)$ 부
 ## 더 알아보기
 
 - [다수화](majorization.md)
+- [안정 매칭 다면체](stable-matching-polytope.md)
 
 #combinatorics #optimization #linear_algebra #theorem
