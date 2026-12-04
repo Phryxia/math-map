@@ -88,7 +88,7 @@ $$
 # 활용
 
 - 생존 곡선과 중앙 생존시간. 임상시험은 $\hat S$ 의 계단 그림을 보고하고, $\hat S(t)\le 1/2$ 인 가장 작은 $t$ 를 중앙 생존시간으로 쓴다. 개요의 자료에서는 $\hat S(5)=0.533$, $\hat S(6)=0.267$ 이므로 6 개월이다.
-- 두 집단 비교. 로그순위 검정(log-rank test)은 두 집단의 Kaplan–Meier 곡선이 같다는 가설을 각 사망 시각의 위험집합으로 검정한다.
+- 두 집단 비교. [로그순위 검정](log-rank-test.md)은 두 집단의 Kaplan–Meier 곡선이 같다는 가설을 각 사망 시각의 위험집합으로 검정한다.
 - 신뢰성 공학(reliability engineering). 시험이 끝날 때 고장 나지 않은 부품을 중도절단으로 두고 부품의 수명 분포를 추정한다.
 
 [^1]: E. L. Kaplan, P. Meier, Nonparametric estimation from incomplete observations, Journal of the American Statistical Association 53 (1958), 457–481.

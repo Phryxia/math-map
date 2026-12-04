@@ -88,6 +88,7 @@ graph TD
   - [추세 제거 요동 분석](detrended-fluctuation-analysis.md): 누적 곡선을 토막마다 다항식으로 맞춘 뒤 남는 요동이 토막 길이에 따라 자라는 지수, Hurst 지수와의 관계, 다항식 추세 제거
 - [Nelson–Aalen 추정량](nelson-aalen-estimator.md): 중도절단 자료에서 사망 시각마다 사망 수를 위험집합 크기로 나눠 더한 누적 위험률 추정, 계수과정의 보정항으로 얻는 martingale 과 분산 추정, 점근정규성
   - [Kaplan–Meier 추정량](kaplan-meier-estimator.md): 사망 시각마다 그 시각을 넘길 비율을 곱한 생존함수 추정, 오른쪽으로 재분배, 비모수 최대가능도, Greenwood 공식과 martingale 표현
+  - [로그순위 검정](log-rank-test.md): 사망 시각마다 위험집합으로 구한 기대 사망 수와 실제 수의 차를 더한 두 집단 비교, 시각별 2×2 표의 초기하분포, martingale 표현, 가중 판본과 비례위험에서의 검정력
 
 ## 회귀와 모형 선택
 

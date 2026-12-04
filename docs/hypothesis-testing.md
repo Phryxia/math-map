@@ -171,6 +171,7 @@ $$
 - [Fisher 정확 검정](fisher-exact-test.md)
 - [Wilcoxon 순위합 검정](wilcoxon-rank-sum-test.md)
 - [Kolmogorov–Smirnov 검정](kolmogorov-smirnov-test.md)
+- [로그순위 검정](log-rank-test.md)
 - [순차확률비 검정](sequential-probability-ratio-test.md)
 - [Chernoff–Stein 보조정리](chernoff-stein-lemma.md)
 
