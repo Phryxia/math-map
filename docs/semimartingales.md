@@ -94,7 +94,7 @@ $$
 
 ## Semimartingale 이 아닌 과정
 
-평균이 $0$ 이고 공분산이 다음과 같은 [Gauss 과정](gaussian-processes.md) $X$ 를 Hurst 지수(Hurst index) $H\in(0,1)$ 의 분수 Brown 운동(fractional Brownian motion)이라 한다.
+평균이 $0$ 이고 공분산이 다음과 같은 [Gauss 과정](gaussian-processes.md) $X$ 를 Hurst 지수(Hurst index) $H\in(0,1)$ 의 분수 Brown 운동(fractional Brownian motion)이라 한다. [자기유사 과정](self-similar-processes.md)의 대표적인 예다.
 
 $$
 \mathbb E\lbrack X_tX_s\rbrack=\frac12\big(t^{2H}+s^{2H}-\lvert t-s\rvert^{2H}\big)
