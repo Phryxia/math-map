@@ -102,7 +102,7 @@ $\hat A$ 의 증분 $d_j/Y(t_j)$ 마다 $1-x$ 를 곱한 것이므로 $\hat S$ �
 
 - 생존분석(survival analysis). 누적 위험률 그림은 위험률이 상수인지(직선), 시간에 따라 커지는지(아래로 볼록)를 보는 데 쓰인다. Nelson 이 고장 자료의 위험률 그림으로 처음 제안했다[^1].
 - [로그순위 검정](log-rank-test.md). 두 집단의 위험률이 같다는 가설에서, 각 사망 시각의 집단 1 사망 수에서 위험집합 크기 비율로 기대한 수를 뺀 값을 더한다. 이 합은 같은 꼴의 martingale 적분이어서 앞의 점근정규성으로 분포가 정해진다.
-- Cox 비례위험 모형(Cox proportional hazards model). 회귀계수를 추정한 뒤 기준 누적 위험률을 추정하는 Breslow 추정량은 $Y(t_j)$ 를 공변량 가중합으로 바꾼 Nelson–Aalen 추정량이다[^3].
+- [Cox 비례위험 모형](cox-proportional-hazards.md). 회귀계수를 추정한 뒤 기준 누적 위험률을 추정하는 Breslow 추정량은 $Y(t_j)$ 를 공변량 가중합으로 바꾼 Nelson–Aalen 추정량이다[^3].
 - [Poisson 과정](poisson-process.md)의 강도 추정. 도착률이 시각에 따라 바뀌는 계수과정에서 $Y\equiv 1$ 로 두면 $\hat A(t)=N(t)$ 가 누적 강도의 추정량이다.
 
 [^1]: W. Nelson, Hazard plotting for incomplete failure data, Journal of Quality Technology 1 (1969), 27–52.

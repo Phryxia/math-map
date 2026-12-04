@@ -60,7 +60,7 @@ $$
 
 ## Cox 모형과의 관계
 
-동시 사망이 없으면 로그순위 통계량은 집단을 나타내는 이진 공변량 하나를 둔 Cox 비례위험 모형(Cox proportional hazards model)에서 회귀계수가 $0$ 이라는 가설의 점수 검정(score test)과 같다[^3].
+동시 사망이 없으면 로그순위 통계량은 집단을 나타내는 이진 공변량 하나를 둔 [Cox 비례위험 모형](cox-proportional-hazards.md)에서 회귀계수가 $0$ 이라는 가설의 점수 검정(score test)과 같다[^3].
 
 # 활용
 
@@ -82,6 +82,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Cox 비례위험 모형](cox-proportional-hazards.md)
 
 #statistics #probability
