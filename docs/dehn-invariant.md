@@ -72,7 +72,7 @@ $$
 
 # 활용
 
-- 부피의 정의. 평면에서는 넓이를 잘라 붙여 직사각형으로 옮겨 정의할 수 있다. 공간에서는 Dehn 정리 때문에 각뿔의 부피 공식 $V=\frac13 Sh$ 를 잘라 붙이기만으로 얻을 수 없고, 극한을 쓰는 [Riemann 적분](riemann-integral.md)이나 Cavalieri 원리(Cavalieri's principle)가 필요하다.
+- 부피의 정의. 평면에서는 넓이를 잘라 붙여 직사각형으로 옮겨 정의할 수 있다. 공간에서는 Dehn 정리 때문에 각뿔의 부피 공식 $V=\frac13 Sh$ 를 잘라 붙이기만으로 얻을 수 없고, 극한을 쓰는 [Riemann 적분](riemann-integral.md)이나 [Cavalieri 원리](cavalieri-principle.md)가 필요하다.
 - 공간 채우기. 합동인 복사본으로 공간을 빈틈없이 채우는 다면체는 Dehn 불변량이 $0$ 이다. 정육면체는 공간을 채우고, 정사면체는 채우지 못한다.
 
 [^1]: M. Aigner, G. M. Ziegler, *Proofs from THE BOOK*, 6th ed., Springer, 2018, "Hilbert's third problem: decomposing polyhedra" 장.

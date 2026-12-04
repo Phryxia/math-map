@@ -83,5 +83,6 @@ Lebesgue 측도를 완비화하면 $\mathcal L(\mathbb R)\otimes\mathcal L(\math
 
 - [합성곱](convolution.md)
 - [Minkowski 적분 부등식](minkowski-integral-inequality.md)
+- [Cavalieri 원리](cavalieri-principle.md)
 
 #measure_theory #analysis #probability

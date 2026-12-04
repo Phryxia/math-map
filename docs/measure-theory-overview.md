@@ -65,6 +65,7 @@ graph TD
 - [지배 수렴 정리](dominated-convergence.md): 적분가능한 지배함수 아래에서의 교환
 - [곱측도](product-measure.md): 직사각형의 규칙을 단면의 적분으로 넓힌 측도, 완비화와 무한 곱
 - [Fubini–Tonelli 정리](fubini-tonelli.md): 곱측도 적분과 반복적분이 일치하는 조건
+  - [Cavalieri 원리](cavalieri-principle.md): 높이마다 단면 넓이가 같은 두 입체의 부피가 같다는 원리, 단면 넓이의 적분으로 쓴 부피, 뿔의 Sh/3, 원기둥에서 원뿔을 뺀 입체와 비교한 구의 부피, n 차원 공의 부피 점화식
 - [균등적분가능성](uniform-integrability.md): $L^1$ 수렴을 개별 수렴에서 끌어내는 조건, Vitali 수렴정리
 
 ## 측도 사이의 비교
