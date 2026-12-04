@@ -71,5 +71,6 @@ $f(\theta)=\mathcal T\theta-\theta$ 이고 $\mathcal T$ 가 어떤 노름에서 
 - [Kiefer–Wolfowitz 절차](kiefer-wolfowitz.md)
 - [Q 학습](q-learning.md)
 - [정책 경사](policy-gradient.md)
+- [Robbins–Siegmund 정리](robbins-siegmund-theorem.md)
 
 #probability #optimization #statistics #machine_learning
