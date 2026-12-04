@@ -8,7 +8,7 @@ Dehn 불변량은 정육면체에서 $0$ 이고 정사면체에서 $0$ 이 아�
 
 # 직관
 
-다각형 두 개의 넓이가 같으면 한쪽을 잘라 붙여 다른 쪽을 만들 수 있다는 것이 Wallace–Bolyai–Gerwien 정리(Wallace–Bolyai–Gerwien theorem)다. 그래서 평면에서는 넓이 하나가 잘라 붙이기의 유일한 장애다.
+다각형 두 개의 넓이가 같으면 한쪽을 잘라 붙여 다른 쪽을 만들 수 있다는 것이 [Wallace–Bolyai–Gerwien 정리](wallace-bolyai-gerwien.md)다. 그래서 평면에서는 넓이 하나가 잘라 붙이기의 유일한 장애다.
 
 공간에서 정육면체를 잘라 붙여 정사면체를 만들려 한다고 하자. 조각을 붙이면 조각들의 모서리가 맞닿고, 맞닿은 자리의 이면각이 다시 모인다. 다면체 안쪽의 모서리에서는 각이 모여 $2\pi$ 가 되고, 겉면 위의 모서리에서는 $\pi$ 가 된다.
 
@@ -83,6 +83,7 @@ $$
 ## 선수지식
 
 - [볼록 다면체](convex-polytopes.md)
+- [Wallace–Bolyai–Gerwien 정리](wallace-bolyai-gerwien.md)
 
 ## 더 알아보기
 

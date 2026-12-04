@@ -76,5 +76,6 @@ R. Seidel 은 [사다리꼴 분할](trapezoidal-maps.md)을 무작위 점진 방
 ## 더 알아보기
 
 - [미술관 정리](art-gallery-theorem.md)
+- [Wallace–Bolyai–Gerwien 정리](wallace-bolyai-gerwien.md)
 
 #algorithms #computation #combinatorics
