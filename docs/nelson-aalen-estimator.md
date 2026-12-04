@@ -90,7 +90,7 @@ $n\to\infty$ 에서 $Y(s)/n$ 이 양수 함수 $y(s)$ 로 확률수렴하면 $\s
 
 ## Kaplan–Meier 추정량
 
-생존함수 $S(t)$ 의 Kaplan–Meier 추정량(Kaplan–Meier estimator)은 다음이다[^4].
+생존함수 $S(t)$ 의 [Kaplan–Meier 추정량](kaplan-meier-estimator.md)은 다음이다[^4].
 
 $$
 \hat S(t)=\prod_{t_j\le t}\Big(1-\frac{d_j}{Y(t_j)}\Big)
@@ -118,6 +118,6 @@ $\hat A$ 의 증분 $d_j/Y(t_j)$ 마다 $1-x$ 를 곱한 것이므로 $\hat S$ �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Kaplan–Meier 추정량](kaplan-meier-estimator.md)
 
 #statistics #probability #measure_theory
