@@ -74,7 +74,19 @@ $$
 
 $C_3$ 의 자명표현을 $S_3$ 로 유도하면 두 잉여류 위의 순열표현이 된다. 부호표현은 회전에서 $1$ 이므로 $C_3$ 로 제한하면 자명표현이고, 상호법칙으로 유도 표현이 부호표현을 한 번 포함한다. $2$ 차 표현의 제한은 $\omega$ 와 $\omega^2$ 의 직선뿐이라 자명표현을 포함하지 않는다. 그래서 $\mathrm{Ind}\_{C_3}^{S_3}1$ 은 자명표현과 부호표현의 직합이다.
 
+## Mackey 공식
+
+$H$, $K$ 가 $G$ 의 부분군이고 $(\sigma,W)$ 가 $H$ 의 표현이라 한다. $s\in G$ 에 대해 $H\_s=sHs^{-1}\cap K$ 로 두고, $H\_s$ 의 원소 $x$ 에 $\sigma(s^{-1}xs)$ 를 주는 표현을 $W^s$ 라 한다. $KsH$ 꼴의 집합을 이중 잉여류(double coset)라 하고, 이중 잉여류마다 대표 $s$ 를 하나씩 고르면 다음이 성립한다. 이것이 **Mackey 공식(Mackey formula)** 이다.[^1]
+
+$$
+\mathrm{Res}\_K^G\thinspace\mathrm{Ind}\_H^G W\cong\bigoplus_{s\in K\backslash G/H}\mathrm{Ind}\_{H\_s}^K W^s
+$$
+
+유도 표현의 복사본 $g_iW$ 들을 $K$ 가 섞는 방식대로 묶으면, 한 묶음이 이중 잉여류 하나이고 그 묶음이 우변의 한 항이다. 직관 절에서 $H=K=C_3$ 이면 이중 잉여류는 $C_3$ 와 $fC_3$ 둘이고, 두 항은 $r\mapsto\omega$ 와 $r\mapsto\omega^2$ 인 직선이다. 제한 절에서 본 분해가 이것이다.
+
 ## Mackey 기약성 판정
+
+Mackey 공식과 Frobenius 상호법칙을 합치면 $\mathrm{Ind}\_H^G W$ 가 기약인 조건이 나온다. $W$ 가 기약이고, $s\notin H$ 인 모든 $s$ 에서 $W^s$ 와 $W$ 를 $sHs^{-1}\cap H$ 로 제한한 두 표현이 공통인 기약 성분을 갖지 않는 것이 그 조건이다.
 
 $H$ 가 $G$ 의 정규부분군이고 $W$ 가 $H$ 의 기약표현이라 한다. $s\in G$ 에 대해 $\sigma^s(h)=\sigma(s^{-1}hs)$ 를 $W$ 의 켤레라 한다. $\mathrm{Ind}\_H^G W$ 가 기약인 것은 $s\notin H$ 인 모든 $s$ 에 대해 $\sigma^s$ 가 $\sigma$ 와 동형이 아닌 것과 동치다. 이것이 **Mackey 기약성 판정(Mackey's irreducibility criterion)** 의 정규부분군 판본이다.[^1]
 
