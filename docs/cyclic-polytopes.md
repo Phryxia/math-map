@@ -62,6 +62,8 @@ $C(6,4)$ 에서 $S$ 의 여집합 $\lbrace i,j\rbrace$ 는 $j-i$ 가 홀수일 �
 
 $d=2$ 이면 $\lfloor d/2\rfloor=1$ 이고 모든 꼭짓점이 꼭짓점이라는 말뿐이다. $d=4$ 이면 모든 쌍이 모서리이므로 그래프가 완전그래프 $K\_n$ 이다.
 
+$\lfloor d/2\rfloor$ 이웃 다면체는 순환 다면체만이 아니다. 짝수 차원 $d=2m$ 에서 꼭짓점이 $n$ 개인 $m$ 이웃 다면체의 조합적 종류의 수는 $n$ 이 커질 때 지수함수보다 빠르게 늘어난다(Shemer, 1982)[^4].
+
 ## 극대면의 수
 
 Gale 짝수 조건으로 극대면을 세면 다음이 나온다[^2].
@@ -87,6 +89,7 @@ $d=3$ 이면 $2(n-2)=2n-4$ 로, Euler–Poincaré 관계식이 주는 $3$ 차원
 [^1]: D. Gale, "Neighborly and cyclic polytopes", *Convexity* (Proceedings of Symposia in Pure Mathematics 7), American Mathematical Society, 1963, 225–232.
 [^2]: G. M. Ziegler, *Lectures on Polytopes*, Graduate Texts in Mathematics 152, Springer, 1995, 0 장과 8 장.
 [^3]: P. McMullen, "The maximum numbers of faces of a convex polytope", *Mathematika* 17 (1970), 179–184.
+[^4]: I. Shemer, "Neighborly polytopes", *Israel Journal of Mathematics* 43 (1982), 291–314.
 
 # 연관 문서
 
