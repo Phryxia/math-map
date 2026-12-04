@@ -104,6 +104,7 @@ Hilbert 함수는 음수가 될 수 없으므로 이 h 벡터는 Stanley 정리�
 
 ## 더 알아보기
 
+- [껍질 벗기기 가능성](shellability.md)
 - [g 정리](g-theorem.md)
 
 #combinatorics #ring_theory #algebra #algebraic_topology

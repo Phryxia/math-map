@@ -141,5 +141,6 @@ $$
 
 - [Blind–Mani 정리](blind-mani-theorem.md)
 - [Cauchy 강성 정리](cauchy-rigidity-theorem.md)
+- [껍질 벗기기 가능성](shellability.md)
 
 #optimization #combinatorics #order_theory
