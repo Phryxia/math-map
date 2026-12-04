@@ -73,7 +73,7 @@ $$
 # 활용
 
 - [Hilbert 스킴](hilbert-scheme.md). Hilbert 다항식이 같은 부분스킴의 아이디얼이 모두 같은 차수 이하에서 정칙이라는 Gotzmann 정칙성 정리(Gotzmann's regularity theorem)로, 그 차수의 [Grassmann 다양체](grassmannian.md) 안에 Hilbert 스킴을 만든다.
-- [Gröbner 기저](groebner-bases.md). 표수 $0$ 에서 좌표를 일반적으로 바꾼 뒤 역사전식 순서의 선두항 아이디얼은 원래 아이디얼과 정칙성이 같다는 Bayer–Stillman 정리(Bayer–Stillman theorem)가 있어, Gröbner 기저 계산의 차수를 정칙성으로 잰다[^3].
+- [Gröbner 기저](groebner-bases.md). 표수 $0$ 에서 좌표를 일반적으로 바꾼 뒤 역사전식 순서의 선두항 아이디얼은 원래 아이디얼과 정칙성이 같다는 [일반 초기 아이디얼](generic-initial-ideals.md)의 Bayer–Stillman 정리(Bayer–Stillman theorem)가 있어, Gröbner 기저 계산의 차수를 정칙성으로 잰다[^3].
 - 사영 곡선. $\mathbb P^r$ 안의 차수 $e$ 인 비퇴화 기약 곡선의 아이디얼 $I$ 는 $\mathrm{reg}\thinspace I\le e-r+2$ 이다. Gruson, Lazarsfeld, Peskine 이 증명했다[^4]. 고차원 다양체로 넓힌 Eisenbud–Goto 추측(Eisenbud–Goto conjecture)에는 McCullough 와 Peeva 가 반례를 냈다[^5].
 
 [^1]: D. Eisenbud, *The Geometry of Syzygies*, Graduate Texts in Mathematics 229, Springer, 2005, 4 장.
@@ -91,5 +91,6 @@ $$
 ## 더 알아보기
 
 - [Nₚ 성질](property-np.md)
+- [일반 초기 아이디얼](generic-initial-ideals.md)
 
 #ring_theory #algebra #combinatorics

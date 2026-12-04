@@ -158,5 +158,6 @@ function buchberger(F, order) {
 - [0 차원 아이디얼](zero-dimensional-ideals.md)
 - [토릭 아이디얼](toric-ideals.md)
 - [Gröbner 부채](groebner-fans.md)
+- [일반 초기 아이디얼](generic-initial-ideals.md)
 
 #ring_theory #algebra #algorithms #computation
