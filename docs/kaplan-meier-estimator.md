@@ -104,5 +104,6 @@ $$
 ## 더 알아보기
 
 - [경쟁 위험](competing-risks.md)
+- [가속 수명 모형](accelerated-failure-time.md)
 
 #statistics #probability
