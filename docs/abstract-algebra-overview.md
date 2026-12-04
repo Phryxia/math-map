@@ -48,6 +48,7 @@ graph TD
   - [순종군](amenable-groups.md): 불변 평균을 갖는 군, Følner 조건과 역설적 분해의 부재
   - [Haagerup 성질](haagerup-property.md): 무한원에서 0 으로 가는 양의 정부호 함수로 1 을 근사하는 군, 고유 아핀 등거리 작용과 성질 (T) 와의 배타
 - [Sylow 정리](sylow-theorems.md): 소수 거듭제곱 차수 부분군의 존재와 개수
+  - [Frattini 부분군](frattini-subgroup.md): 극대 부분군의 교집합이자 비생성원의 모임, 유한군에서의 멱영성, p 군의 최소 생성원 수를 주는 Burnside 기저 정리
 - [군의 표현](group-representations.md): 군을 가역행렬의 군으로 보내는 준동형과 기약분해
   - [Jordan 의 유한 선형군 정리](jordan-finite-linear-groups.md): GLₙ(C) 의 유한 부분군이 n 으로만 정해지는 지수 안에 교환 정규 부분군을 갖는다는 정리, 지수 2 인 이면체군과 지수 60 인 이진 정이십면체군, 유니타리 군의 교환자 증명, J(3) = 360 과 n ≥ 71 의 (n+1)!, 양의 표수의 실패와 Larsen–Pink 정리, Cremona 군의 Jordan 성질
   - [유도 표현](induced-representations.md): 부분군의 표현을 잉여류 수만큼 복사해 만든 군 전체의 표현, 유도 지표의 공식, Frobenius 상호법칙과 Mackey 기약성 판정
