@@ -94,6 +94,6 @@ $$c_p\thinspace\mathbb E\bigl\lbrack\langle M\rangle_T^{p/2}\bigr\rbrack\le\math
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Rosenthal 부등식](rosenthal-inequality.md)
 
 #probability #measure_theory #analysis
