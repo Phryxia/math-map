@@ -59,7 +59,8 @@ graph TD
   - [Wallace–Bolyai–Gerwien 정리](wallace-bolyai-gerwien.md): 넓이가 같은 두 다각형은 유한 개의 조각으로 잘라 옮겨 붙이면 서로 맞는다는 정리, 삼각형을 직사각형으로 바꾸는 반 바퀴 회전, 같은 밑변과 높이의 평행사변형, 폭 1 인 직사각형으로 쌓는 증명, 평행이동만 쓸 때의 장애. 계산 개관의 다각형 삼각분할을 먼저 읽는다
     - [Dehn 불변량](dehn-invariant.md): 모서리의 길이와 이면각을 텐서곱으로 짝지어 더한 양, 잘라 붙여도 바뀌지 않음, 정육면체의 0 과 정사면체의 6a ⊗ arccos(1/3), 부피가 같아도 잘라 붙일 수 없다는 Dehn 정리와 Sydler 정리
   - [면 격자](face-lattice.md): 다면체의 면을 포함관계로 놓은 격자, 조합적 동치, 다이아몬드 성질, 쌍대 다면체에서 뒤집히는 순서, 구간마다 짝수 등급과 홀수 등급의 수가 같은 Euler 순서집합
-    - [Cauchy 강성 정리](cauchy-rigidity-theorem.md): 대응하는 면이 합동인 두 볼록 다면체가 합동이라는 정리, 이면각의 부호와 팔 보조정리, Euler 공식으로 부호 변화를 세는 증명, Dehn 의 무한소 강성과 Connelly 의 움직이는 다면체. 그래프 개관의 강성 이론을 먼저 읽는다
+    - [Cauchy 강성 정리](cauchy-rigidity-theorem.md): 대응하는 면이 합동인 두 볼록 다면체가 합동이라는 정리, 이면각의 부호와 팔 보조정리, Euler 공식으로 부호 변화를 세는 증명, Dehn 의 무한소 강성, 볼록하지 않은 다면체의 반례. 그래프 개관의 강성 이론을 먼저 읽는다
+      - [움직이는 다면체](flexible-polyhedra.md): 면 모양을 지킨 채 연속으로 모양이 바뀌는 닫힌 다면체, 모서리 3V−6 개의 자유도 계산과 Gluck 의 일반 강성, 자기 자신과 만나는 Bricard 팔면체, 매장인 Connelly 다면체와 꼭짓점 9 개의 Steffen 다면체, 부피가 바뀌지 않는다는 풀무 정리와 Sabitov 다항식, Dehn 불변량의 보존
       - [Alexandrov 다면체 정리](alexandrov-polyhedron-theorem.md): 다각형을 붙인 구면 꼴 곡면이 모든 점에서 각 결손이 0 이상이면 하나뿐인 볼록 다면체의 겉면이라는 정리, 정육면체 꼭짓점의 결손 π/2, 합이 4π 인 Descartes 결손 정리, Cauchy 강성 정리에서 나오는 유일성
   - [자산 가격 결정의 기본 정리](fundamental-theorem-of-asset-pricing.md): 한 기간 시장에서 차익 거래가 없는 것과 모든 성분이 양수인 상태 가격 벡터가 있는 것의 동치, Stiemke 보조정리, 위험 중립 확률과 완비 시장의 가격 유일성
   - [Fourier–Motzkin 소거법](fourier-motzkin-elimination.md): 변수 하나의 위 한계와 아래 한계를 짝지어 지우는 부등식 연립의 사영, 모든 변수를 지워 얻는 Farkas 보조정리, 부등식 수의 증가와 정수해의 Omega 검사
