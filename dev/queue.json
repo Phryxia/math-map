@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T00:59:00.833Z",
-  "nextSeq": 3625,
+  "savedAt": "2026-12-04T05:03:29.109Z",
+  "nextSeq": 3630,
   "items": [
     {
       "id": "0432e58a",
@@ -3588,14 +3588,6 @@
       "seq": 2475
     },
     {
-      "id": "4cd8cb07",
-      "title": "stable-matching 의 후속 간선",
-      "priority": 10,
-      "note": "#graph_theory #algorithms. 부모 matchings, 그래프 개관 색칠과 매칭 갈래 매칭 아래 곁가지. 리프다. 후보: 병원-수련의 문제와 시골 병원 정리(rural hospitals theorem), 안정 매칭 다면체(Vande Vate, Rothblum), 룸메이트 문제의 Irving 알고리즘, 분배 격자와 Birkhoff 표현 정리(order-theory 쪽 문서가 있는지 확인).",
-      "createdAt": "2026-10-25T08:51:22.527Z",
-      "seq": 2476
-    },
-    {
       "id": "3b4d673e",
       "title": "moser-tardos-algorithm 의 후속 간선",
       "priority": 10,
@@ -4578,6 +4570,22 @@
       "note": "#ring_theory #algebra. 옛 e79c2593(id 가 segre-embedding 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-03 셋째 회차에 property-np, buchsbaum-eisenbud-structure-theorem, hilbert-burch-theorem, eagon-northcott-complex, veronese-embedding, segre-embedding, rational-normal-curves, varieties-of-minimal-degree, macaulay-inverse-systems, waring-rank, secant-varieties 를 썼다. 남은 후보: Severi 다양체(Zak), Artin 환의 강한 Lefschetz 성질(titles 확인 먼저), del Pezzo 다양체(Fujita 분류; 출처 확인 먼저), Porteous 공식, Grassmann 다양체의 Plücker 매장과 Segre·Veronese 의 관계(grassmannian 문서 확인 먼저).",
       "createdAt": "2026-12-03T17:07:15.912Z",
       "seq": 3615
+    },
+    {
+      "id": "00ea035e",
+      "title": "stable-matching 축의 남은 후속 (2026-12-04 둘)",
+      "priority": 10,
+      "note": "#graph_theory #algorithms #combinatorics. 옛 4cd8cb07. 2026-12-04 회차에 hospitals-residents-problem, stable-matching-rotations, stable-matching-polytope 를 썼다(모두 부모 stable-matching). 남은 후보: 룸메이트 문제의 Irving 알고리즘을 stable-matching 의 절에서 별도 문서로 뗄지(회전이 룸메이트 문제에서도 쓰인다), Tan 의 안정 분할(stable partition).",
+      "createdAt": "2026-12-04T04:56:20.426Z",
+      "seq": 3627
+    },
+    {
+      "id": "7b9d2e71",
+      "title": "shellability·Hochster 공식·Green 초평면 제한·gin·꼭짓점 분해 축의 후속 (2026-12-04)",
+      "priority": 10,
+      "note": "#combinatorics #ring_theory #algebraic_topology. 2026-12-04 회차에 shellability(부모 face-lattice, stanley-reisner-rings), vertex-decomposability(부모 shellability), hochster-formula(부모 stanley-reisner-rings, hilbert-syzygy-theorem), green-hyperplane-restriction(부모 macaulay-theorem), generic-initial-ideals(부모 groebner-bases, castelnuovo-mumford-regularity)를 썼다. 큐 1666e0bf 와 dc3b1808 의 후보 가운데 Hochster 공식, Green 초평면 제한 정리, Alexander 쌍대성과 Eagon-Reiner 정리(hochster-formula 의 절), shellability 는 이 회차에 처리했다. 남은 후보: Kalai 의 대수적 이동(algebraic shifting), 2 차원 구면 삼각분할의 꼭짓점 분해 가능성(출처 확인 먼저), Rudin 공의 상세, 순환 다면체 Stanley–Reisner 환의 Betti 수(Terai–Hibi, 출처 확인 먼저). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-04T05:03:15.010Z",
+      "seq": 3629
     },
     {
       "id": "dfb3e493",
