@@ -110,6 +110,7 @@ $$
 - [최대·최소 정리](extreme-value-theorem.md)
 - [균등연속](uniform-continuity.md)
 - [균등수렴](uniform-convergence.md)
+- [Cauchy 함수방정식](cauchy-functional-equation.md)
 
 ### 미분과 적분
 

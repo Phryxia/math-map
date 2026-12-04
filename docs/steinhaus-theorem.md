@@ -74,7 +74,7 @@ $G$ 가 국소 콤팩트 군이고 $\mu$ 가 [Haar 측도](haar-measure.md)일 �
 
 ## 가측인 가법 함수
 
-모든 $x,y$ 에 대해 $f(x+y)=f(x)+f(y)$ 를 만족하는 $f:\mathbb R\to\mathbb R$ 를 가법 함수(additive function)라 하고, 이 식을 Cauchy 함수방정식(Cauchy's functional equation)이라 한다. [가측함수](measurable-functions.md)인 가법 함수는 $f(x)=f(1)x$ 꼴이다.
+모든 $x,y$ 에 대해 $f(x+y)=f(x)+f(y)$ 를 만족하는 $f:\mathbb R\to\mathbb R$ 를 가법 함수(additive function)라 하고, 이 식을 [Cauchy 함수방정식](cauchy-functional-equation.md)이라 한다. [가측함수](measurable-functions.md)인 가법 함수는 $f(x)=f(1)x$ 꼴이다.
 
 $\mathbb R$ 은 집합 $A\_m=\lbrace x\mid\vert f(x)\vert\le m\rbrace$ ($m=1,2,\dots$) 의 합집합이므로 어떤 $A\_m$ 의 측도가 양수다. Steinhaus 정리로 $A\_m-A\_m$ 이 $(-\delta,\delta)$ 를 포함하고, $f(x-y)=f(x)-f(y)$ 이므로 $(-\delta,\delta)$ 에서 $\vert f\vert\le 2m$ 이다. $\vert t\vert\lt\delta/k$ 이면 $\vert f(t)\vert=\vert f(kt)\vert/k\le 2m/k$ 이므로 $f$ 는 $0$ 에서 연속이고, 가법성으로 모든 점에서 연속이다. 유리수 $q$ 에서는 $f(q)=qf(1)$ 이므로 연속성으로 모든 실수에서 $f(x)=f(1)x$ 다.
 
