@@ -236,6 +236,7 @@ graph TD
   - [Schramm–Loewner 진화](schramm-loewner-evolution.md): Löwner 방정식의 구동 함수를 Brown 운동의 상수배로 둔 평면 무작위 곡선, 등각 불변성과 영역 Markov 성질에 의한 특징짓기, κ 에 따른 세 상과 차원, 침투와 고리 지운 걷기의 축척 극한
   - [Skorokhod 매장](skorokhod-embedding.md): 평균 0 인 분포를 Brown 운동의 정지시간에서의 값으로 실현하는 구성. 무작위 걷기 전체를 한 경로 위에 놓아 Brown 운동의 정리를 부분합에 옮긴다
 - [Itô 적분](ito-integral.md): 유계변동이 없는 경로 위의 적분과 Itô 공식
+  - [Semimartingale](semimartingales.md): 국소 martingale 과 유계변동 과정의 합으로 쓰이는 과정, 연속 분해의 유일성과 2차 변동, Itô 공식, 분수 Brown 운동이 아닌 이유와 Bichteler–Dellacherie 정리
   - [국소 시간](local-time.md): 한 점 근처 띠에 머문 시간을 띠의 폭으로 나눈 극한, 반사된 Brown 운동을 확률적분과 국소 시간으로 나누는 Tanaka 공식, 점유 시간 공식과 Lévy 정리
   - [Martingale 표현 정리](martingale-representation-theorem.md): Brown 여과의 제곱적분 확률변수가 상수와 확률적분의 합이라는 정리, Clark–Ocone 공식과 Wiener 혼돈 전개, 완비 시장의 복제
 - [확률미분방정식](stochastic-differential-equations.md): 잡음 항이 들어간 미분방정식의 해와 그 밀도

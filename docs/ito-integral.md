@@ -143,10 +143,19 @@ $M_t = \exp(\int_0^t \theta\thinspace dB - \tfrac12 \int_0^t \theta^2\thinspace 
 
 ## 더 알아보기
 
-- [확률미분방정식](stochastic-differential-equations.md)
+### 적분자의 확장
+
+- [Semimartingale](semimartingales.md)
 - [국소 시간](local-time.md)
+
+### Brown 운동 위의 정리
+
 - [Martingale 표현 정리](martingale-representation-theorem.md)
 - [Girsanov 정리](girsanov.md)
+
+### 방정식
+
+- [확률미분방정식](stochastic-differential-equations.md)
 - [Wasserstein 기울기 흐름](wasserstein-gradient-flow.md)
 
 #probability #analysis

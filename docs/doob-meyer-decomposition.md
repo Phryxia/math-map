@@ -80,6 +80,6 @@ $\lbrack 0,T\rbrack$ 를 $2^n$ 칸으로 나눈 시각에서만 $X$ 를 보고 D
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Semimartingale](semimartingales.md)
 
 #probability #measure_theory #statistics
