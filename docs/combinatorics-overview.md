@@ -112,6 +112,7 @@ graph TD
 - [Turán 정리](turan-theorem.md): $K_{r+1}$ 을 포함하지 않는 그래프의 최대 간선 수와 그 값을 주는 Turán 그래프
 - [Szemerédi 정규성 보조정리](szemeredi-regularity-lemma.md): 조각 쌍마다 간선 밀도가 고른 분할의 존재, 삼각형 제거 보조정리와 길이 3 등차수열의 Roth 정리
   - [Erdős–Stone 정리](erdos-stone-theorem.md): 금지 부분그래프의 극단 간선 수가 그 그래프의 채색수로 정해진다
+  - [안정 정규성 보조정리](stable-regularity-lemma.md): 큰 반그래프가 없는 그래프에서 정규가 아닌 쌍이 없고 조각 수가 1/ε 의 다항식이며 밀도가 0 이나 1 에 가까운 분할, 반그래프가 정규가 아닌 쌍을 강제하는 예. 기초 개관의 안정 이론을 먼저 읽는다
 - [Szemerédi 정리](szemeredi-theorem.md): 양의 상밀도를 갖는 정수 집합이 모든 길이의 등차수열을 포함한다는 정리, 조합적·에르고딕·Fourier·초그래프 제거의 네 증명과 길이 3 의 Behrend 하한과 Kelley–Meka 상한
 - [등차수열의 Roth 정리](roth-theorem-arithmetic-progressions.md): 밀도 양수인 집합이 길이 3 의 등차수열을 포함한다는 정리, Fourier 계수로 세는 공식과 밀도 증가 논법, F₃ⁿ 판본의 Meshulam 상한, Behrend 구성과 상한의 변천
   - [Gowers 균등 노름](gowers-norms.md): 평행체 꼭짓점에서의 곱을 평균한 노름, 길이 k 등차수열 개수를 제어하는 일반화 von Neumann 정리와 역정리, Gowers 의 Szemerédi 정리 상한

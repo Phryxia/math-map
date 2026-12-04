@@ -103,5 +103,6 @@ $\omega$ 안정 이론에서 각 타입에 서수 값의 **Morley 위수(Morley 
 ## 더 알아보기
 
 - [Morley 범주성 정리](morley-categoricity.md)
+- [안정 정규성 보조정리](stable-regularity-lemma.md)
 
 #logic #foundations #algebra

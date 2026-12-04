@@ -110,5 +110,6 @@ $$
 - [Erdős–Stone 정리](erdos-stone-theorem.md)
 - [그래폰](graphons.md)
 - [Szemerédi 정리](szemeredi-theorem.md)
+- [안정 정규성 보조정리](stable-regularity-lemma.md)
 
 #combinatorics #graph_theory #number_theory
