@@ -118,6 +118,6 @@ $R(F\_j)\ne F\_j$ 인 단계는 공 하나를 경계의 한 조각을 따라 붙
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [꼭짓점 분해 가능성](vertex-decomposability.md)
 
 #combinatorics #optimization #algebraic_topology #ring_theory

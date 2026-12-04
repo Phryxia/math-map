@@ -134,6 +134,7 @@ graph TD
       - [Green 초평면 제한 정리](green-hyperplane-restriction.md): 일반적인 일차식으로 나눈 몫의 Hilbert 함수 상한을 Macaulay 전개의 위 숫자에서 1 을 빼 적는 정리, 곱셈 완전열로 다시 얻는 Macaulay 정리와 Gotzmann 지속 정리
       - [Stanley–Reisner 환](stanley-reisner-rings.md): 면이 아닌 꼭짓점 집합의 곱을 0 으로 둔 몫환, 면의 수로 정해지는 Hilbert 급수와 h 벡터, Cohen–Macaulay 복합체의 h 벡터에 대한 Stanley 정리와 Reisner 판정법
         - [껍질 벗기기 가능성](shellability.md): 새 극대면이 앞의 것들과 한 차원 낮은 면들을 따라 만나는 순서, 제한의 크기로 세는 h 벡터, 구면의 한 점 합인 호모토피 유형과 Cohen–Macaulay 성질, 다면체 경계에 대한 Bruggesser–Mani 정리와 Dehn–Sommerville 관계식
+          - [꼭짓점 분해 가능성](vertex-decomposability.md): 꼭짓점을 지운 부분과 링크로 되풀이해 나누는 성질, shellable 이라는 것과 쌍대 그래프 지름의 n − D 상한, Hirsch 추측과 matroid 독립 복합체
         - [Hochster 공식](hochster-formula.md): 최소 자유 분해의 Betti 수를 꼭짓점 부분집합으로 제한한 복합체의 축약 호몰로지로 적는 공식, Koszul 복합체로 보는 증명, 표수에 따른 차이, Alexander 쌍대로 선형 분해와 Cohen–Macaulay 성질을 잇는 Eagon–Reiner 정리
         - [g 정리](g-theorem.md): 단체 다면체의 h 벡터가 대칭이고 g 벡터가 M 수열인 것으로 면의 수를 특성화하는 정리, 강한 Lefschetz 성질로 보이는 필요성과 Billera–Lee 의 구성
           - [하계 정리](lower-bound-theorem.md): 꼭짓점이 n 개인 단체 다면체의 면의 수가 쌓은 다면체의 수 이상이라는 Barnette 정리, 4 차원의 4n − 10 개 모서리, 등호와 쌓은 다면체, h₁ ≤ h₂ 꼴, 자유도를 세는 Kalai 의 강성 증명
