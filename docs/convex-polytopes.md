@@ -137,6 +137,7 @@ $d=4$ 이면 $C(n,4)$ 는 모든 꼭짓점 쌍이 모서리로 이어져 $f\_1=\
 ### 분해와 불변량
 
 - [Dehn 불변량](dehn-invariant.md)
+- [Ehrhart 다항식](ehrhart-polynomial.md)
 
 ### 표현의 크기
 
@@ -144,6 +145,8 @@ $d=4$ 이면 $C(n,4)$ 는 모든 꼭짓점 쌍이 모서리로 이어져 $f\_1=\
 
 ### 최적화에서의 쓰임
 
+- [매칭 다면체](matching-polytope.md)
+- [안정집합 다면체](stable-set-polytope.md)
 - [Dantzig–Wolfe 분해](dantzig-wolfe-decomposition.md)
 
 #optimization #combinatorics #topology

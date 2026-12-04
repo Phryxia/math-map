@@ -49,7 +49,6 @@ graph TD
 - [생성함수](generating-functions.md): 수열을 멱급수의 계수로 두어 점화식을 함수의 식으로 바꾼다
   - [Catalan 수](catalan-numbers.md): 괄호 배열, 이진트리, 다각형의 삼각분할을 한꺼번에 세는 수열
   - [Lagrange 반전 공식](lagrange-inversion.md): $w=z\varphi(w)$ 의 해의 계수를 $\varphi$ 의 거듭제곱에서 읽는 공식
-  - [Ehrhart 다항식](ehrhart-polynomial.md): 격자 다면체를 정수배로 팽창했을 때의 격자점 개수
   - [Laplace 방법](laplace-method.md): 적분의 점근을 최대점 근처의 Gauss 근사로 구하는 방법
 - [선형 점화식](linear-recurrences.md): 앞 몇 항의 상수배 합으로 정한 수열, 특성다항식의 근으로 쓴 일반항 3ⁿ − 2ⁿ, 중근, 동반행렬의 거듭제곱, 유리 생성함수, Skolem–Mahler–Lech 정리
 - [Fibonacci 수](fibonacci-numbers.md): 두 앞 항의 합으로 정해지는 수열, Binet 공식과 Cassini 항등식, Zeckendorf 정리와 최대공약수 성질
@@ -262,6 +261,7 @@ graph TD
   - [Dyson 의 rank 와 crank](dyson-rank-crank.md): 분할수의 합동식을 설명하는 두 통계량
 - [구면 설계](spherical-designs.md): 차수 t 이하 다항식의 구면 평균을 유한 점의 평균으로 맞추는 점 모임, 정팔면체와 정이십면체, Delsarte–Goethals–Seidel 하한과 단단한 설계, E₈ 와 Leech 격자의 최소 벡터. 구면조화함수(대수 개관)를 먼저 읽는다
   - [접촉수 문제](kissing-number.md): 한 공에 닿는 공의 최대 개수, Gegenbauer 다항식의 Schoenberg 양성과 선형계획 상한, 8 차원 240 과 24 차원 196560, 3 차원 12 와 4 차원 24
+- [Ehrhart 다항식](ehrhart-polynomial.md): 격자 다면체를 정수배로 팽창했을 때의 격자점 개수. 최적화 개관의 볼록 다면체를 먼저 읽는다
 
 # 연관 문서
 

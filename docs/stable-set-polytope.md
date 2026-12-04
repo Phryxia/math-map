@@ -78,6 +78,7 @@ $$
 
 ## 선수지식
 
+- [볼록 다면체](convex-polytopes.md)
 - [정수계획법](integer-programming.md)
 - [완벽그래프와 강한 완벽그래프 정리](perfect-graphs.md)
 

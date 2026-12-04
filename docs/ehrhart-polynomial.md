@@ -106,6 +106,7 @@ R. Stanley 에 따르면 $h^\ast$ 다항식의 계수는 모두 음이 아닌 �
 
 ## 선수지식
 
+- [볼록 다면체](convex-polytopes.md)
 - [생성함수](generating-functions.md)
 - [혼합부피](mixed-volumes.md)
 

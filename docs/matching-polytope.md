@@ -75,6 +75,7 @@ $$
 
 ## 선수지식
 
+- [볼록 다면체](convex-polytopes.md)
 - [매칭](matchings.md)
 - [전체 쌍대 정수성](total-dual-integrality.md)
 
