@@ -75,6 +75,6 @@ $M_0=0$ 인 martingale 에 대해 $\mathbb E\lbrack M_n^2\rbrack=\mathbb E\lbrac
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Burkholder–Davis–Gundy 부등식](burkholder-davis-gundy-inequality.md)
 
 #probability #measure_theory #optimization
