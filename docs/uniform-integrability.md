@@ -171,5 +171,6 @@ UI 는 $L^1$ 이 [반사적](banach-spaces.md)이지 않아 유계 집합이 약
 ## 더 알아보기
 
 - [약수렴](weak-convergence.md)
+- [Doob–Meyer 분해](doob-meyer-decomposition.md)
 
 #measure_theory #probability

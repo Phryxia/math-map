@@ -68,7 +68,7 @@ $$c_p\thinspace\mathbb E\bigl\lbrack\lbrack M\rbrack_\tau^{p/2}\bigr\rbrack\le\m
 
 ## 연속시간
 
-경로가 연속인 국소 martingale $(M_t)$ 이 $M_0=0$ 이면 $0\lt p\lt\infty$ 전체에서 같은 꼴의 부등식이 2차 변동 $\langle M\rangle_T$ 로 성립한다[^3].
+경로가 연속인 국소 martingale $(M_t)$ 이 $M_0=0$ 이면 $0\lt p\lt\infty$ 전체에서 같은 꼴의 부등식이 [Doob–Meyer 분해](doob-meyer-decomposition.md)로 정의되는 2차 변동 $\langle M\rangle_T$ 로 성립한다[^3].
 
 $$c_p\thinspace\mathbb E\bigl\lbrack\langle M\rangle_T^{p/2}\bigr\rbrack\le\mathbb E\Bigl\lbrack\sup_{t\le T}\lvert M_t\rvert^p\Bigr\rbrack\le C_p\thinspace\mathbb E\bigl\lbrack\langle M\rangle_T^{p/2}\bigr\rbrack$$
 
