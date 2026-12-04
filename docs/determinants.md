@@ -164,6 +164,7 @@ Kirchhoff 의 [행렬-트리 정리](matrix-tree-theorem.md)로 연결 [그래�
 - [Vandermonde 행렬](vandermonde-matrices.md)
 - [Lindström–Gessel–Viennot 보조정리](lindstrom-gessel-viennot-lemma.md)
 - [교대 부호 행렬](alternating-sign-matrices.md)
+- [유향 matroid](oriented-matroids.md)
 
 ### 해석과 위상
 
