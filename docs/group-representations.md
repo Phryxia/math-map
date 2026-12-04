@@ -226,6 +226,7 @@ $$
 
 - [군환](group-rings.md)
 - [지표표](character-table.md)
+- [유도 표현](induced-representations.md)
 - [Peter–Weyl 정리](peter-weyl.md)
 - [Tannaka 쌍대성](tannaka-duality.md)
 - [Schur–Weyl 쌍대성](schur-weyl-duality.md)

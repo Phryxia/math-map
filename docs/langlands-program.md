@@ -85,7 +85,7 @@ $H$ 를 자명군으로 두면 ${}^LH=G_K$ 이고 $G_K\to\mathrm{GL}\_n(\mathbb 
 
 - 밑변경(base change). 확대 $K'/K$ 를 따라 자기동형 표현을 올린다. Wiles 의 증명에서 쓰였다.
 - 대칭 거듭제곱(symmetric power). $\mathrm{GL}\_2$ 의 $\pi$ 에서 $\mathrm{Sym}^k\pi$ 를 $\mathrm{GL}\_{k+1}$ 의 자기동형 표현으로 만든다. 모든 $k$ 에서 이것이 성립하면 Sato–Tate 추측이 따라 나온다.
-- 자기동형 유도(automorphic induction). 확대 $K'/K$ 에 대해 $\mathrm{GL}\_n(\mathbb A_{K'})$ 의 표현에서 $\mathrm{GL}\_{n\lbrack K':K\rbrack}(\mathbb A_K)$ 의 표현을 만든다. Galois 쪽의 유도 표현에 대응한다.
+- 자기동형 유도(automorphic induction). 확대 $K'/K$ 에 대해 $\mathrm{GL}\_n(\mathbb A_{K'})$ 의 표현에서 $\mathrm{GL}\_{n\lbrack K':K\rbrack}(\mathbb A_K)$ 의 표현을 만든다. Galois 쪽의 [유도 표현](induced-representations.md)에 대응한다.
 
 # 성질
 
