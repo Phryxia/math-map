@@ -76,7 +76,7 @@ graph TD
 
 ## 경험 분포와 재표본
 
-먼저 읽을 갈래: 추정. 먼저 읽을 것: [VC 차원](vc-dimension.md)(머신러닝 개관), [정칙 변동](regular-variation.md)(확률 개관). 시작 문서: [Glivenko–Cantelli 정리](glivenko-cantelli.md).
+먼저 읽을 갈래: 추정. 먼저 읽을 것: [VC 차원](vc-dimension.md)(머신러닝 개관), [정칙 변동](regular-variation.md)(확률 개관), [Doob–Meyer 분해](doob-meyer-decomposition.md)(확률 개관). 시작 문서: [Glivenko–Cantelli 정리](glivenko-cantelli.md).
 
 - [Glivenko–Cantelli 정리](glivenko-cantelli.md): 경험 분포함수가 참 분포함수로 균등수렴한다, Kolmogorov–Smirnov 거리와 Dvoretzky–Kiefer–Wolfowitz 부등식
   - [Kolmogorov–Smirnov 검정](kolmogorov-smirnov-test.md): 경험 분포함수와 가설 분포함수의 최대 차이로 세우는 적합도 검정, Kolmogorov 분포의 분위수와 이표본 판본
@@ -86,6 +86,7 @@ graph TD
 - [Hill 추정량](hill-estimator.md): 가장 큰 k 개 값과 문턱의 로그 비 평균으로 꼬리 지수를 추정, 정확한 Pareto 표본의 감마분포, 일치성과 점근 정규성, Hill 그림과 높은 분위수의 외삽
 - [재조정 범위 분석](rescaled-range.md): 누적 편차의 범위를 표준편차로 나눈 값이 토막 길이에 따라 자라는 지수로 Hurst 지수를 추정하는 방법, 독립 표본의 √n 과 유한 표본 치우침, 수정 R/S 통계량
   - [추세 제거 요동 분석](detrended-fluctuation-analysis.md): 누적 곡선을 토막마다 다항식으로 맞춘 뒤 남는 요동이 토막 길이에 따라 자라는 지수, Hurst 지수와의 관계, 다항식 추세 제거
+- [Nelson–Aalen 추정량](nelson-aalen-estimator.md): 중도절단 자료에서 사망 시각마다 사망 수를 위험집합 크기로 나눠 더한 누적 위험률 추정, 계수과정의 보정항으로 얻는 martingale 과 분산 추정, 점근정규성, Kaplan–Meier 추정량과의 관계
 
 ## 회귀와 모형 선택
 

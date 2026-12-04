@@ -64,7 +64,7 @@ $\lbrack 0,T\rbrack$ 를 $2^n$ 칸으로 나눈 시각에서만 $X$ 를 보고 D
 
 - [Itô 적분](ito-integral.md). Brown 운동 대신 연속 martingale $M$ 에 대해 적분할 때 등거리 등식 $\mathbb E\lbrack(\int_0^T H\thinspace dM)^2\rbrack=\mathbb E\lbrack\int_0^T H^2\thinspace d\langle M\rangle\rbrack$ 의 오른쪽 측도가 보정항 $\langle M\rangle$ 이다.
 - [Burkholder–Davis–Gundy 부등식](burkholder-davis-gundy-inequality.md)의 연속시간 판은 최대함수를 보정항 $\langle M\rangle_T$ 로 위아래에서 막는다.
-- [Poisson 과정](poisson-process.md)과 계수과정(counting process). 도착률이 시각과 과거에 따라 바뀌는 계수과정 $N_t$ 의 보정항 $\int_0^t\lambda_s\thinspace ds$ 가 도착률을 정의한다. 생존분석(survival analysis)의 Nelson–Aalen 추정량(Nelson–Aalen estimator)과 로그순위 검정(log-rank test)의 점근 분포가 $N_t$ 에서 보정항을 뺀 martingale 에 [중심극한정리](central-limit-theorem.md)를 써서 유도된다.
+- [Poisson 과정](poisson-process.md)과 계수과정(counting process). 도착률이 시각과 과거에 따라 바뀌는 계수과정 $N_t$ 의 보정항 $\int_0^t\lambda_s\thinspace ds$ 가 도착률을 정의한다. 생존분석(survival analysis)의 [Nelson–Aalen 추정량](nelson-aalen-estimator.md)과 로그순위 검정(log-rank test)의 점근 분포가 $N_t$ 에서 보정항을 뺀 martingale 에 [중심극한정리](central-limit-theorem.md)를 써서 유도된다.
 
 [^1]: P.-A. Meyer, A decomposition theorem for supermartingales, Illinois Journal of Mathematics 6 (1962), 193–205.
 [^2]: P.-A. Meyer, Decomposition of supermartingales: the uniqueness theorem, Illinois Journal of Mathematics 7 (1963), 1–17.
@@ -81,5 +81,6 @@ $\lbrack 0,T\rbrack$ 를 $2^n$ 칸으로 나눈 시각에서만 $X$ 를 보고 D
 ## 더 알아보기
 
 - [Semimartingale](semimartingales.md)
+- [Nelson–Aalen 추정량](nelson-aalen-estimator.md)
 
 #probability #measure_theory #statistics
