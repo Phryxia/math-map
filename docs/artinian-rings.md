@@ -100,6 +100,6 @@ $\mathbb Z/12$ 에서는 $\mathbb Z/12\cong\mathbb Z/4\times\mathbb Z/3$ 이다.
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Krull–Schmidt 정리](krull-schmidt-theorem.md)
 
 #ring_theory #algebra
