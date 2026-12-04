@@ -118,7 +118,7 @@ $M_t=\max_{s\le t}B_s$ 라 하자. **Lévy 정리(Lévy's theorem)** 는 두 과
 
 ## Ray–Knight 정리
 
-$\tau$ 를 $B$ 가 $1$ 에 처음 닿는 시각이라 하자. **Ray–Knight 정리(Ray–Knight theorem)** 는 $a\mapsto L_\tau^{1-a}$ ($0\le a\le 1$) 가 $0$ 에서 출발한 2차원 Brown 운동 $W_a$ 의 거리 제곱 $\lVert W_a\rVert^2$ 과 같은 분포의 과정이라는 정리다[^2]. 국소 시간을 시간이 아니라 공간의 점 $a$ 를 따라 읽으면 다시 확산 과정이 나온다.
+$\tau$ 를 $B$ 가 $1$ 에 처음 닿는 시각이라 하자. **Ray–Knight 정리(Ray–Knight theorem)** 는 $a\mapsto L_\tau^{1-a}$ ($0\le a\le 1$) 가 $0$ 에서 출발한 2차원 Brown 운동 $W_a$ 의 거리 제곱 $\lVert W_a\rVert^2$ 과 같은 분포의 과정, 곧 2차원 [제곱 Bessel 과정](bessel-processes.md)이라는 정리다[^2]. 국소 시간을 시간이 아니라 공간의 점 $a$ 를 따라 읽으면 다시 확산 과정이 나온다.
 
 # 활용
 

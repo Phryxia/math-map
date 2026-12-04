@@ -175,6 +175,7 @@ Langevin 방정식은 퍼텐셜 $V$ 안의 입자에 열잡음을 더한 SDE 다
 
 - [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md)
 - [기하 Brown 운동](geometric-brownian-motion.md)
+- [Bessel 과정](bessel-processes.md)
 
 ### 응용과 점근
 
