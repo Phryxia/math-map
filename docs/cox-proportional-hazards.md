@@ -93,5 +93,6 @@ $$
 
 - [가속 수명 모형](accelerated-failure-time.md)
 - [취약성 모형](frailty-models.md)
+- [Fine–Gray 모형](fine-gray-model.md)
 
 #statistics #probability
