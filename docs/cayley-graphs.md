@@ -98,5 +98,6 @@ $S$ 와 $S'$ 이 둘 다 $G$ 를 생성하는 유한집합이면, $S$ 의 원소
 
 - [Ramanujan 그래프의 명시적 구성](ramanujan-graphs.md)
 - [쌍곡군](hyperbolic-groups.md)
+- [군의 증가](growth-of-groups.md)
 
 #group_theory #graph_theory #combinatorics

@@ -98,7 +98,7 @@ $$
 
 ## 이산 군의 증가
 
-$H(\mathbb Z)$ 의 원소 가운데 $A^{\pm1}$, $B^{\pm1}$ 을 $n$ 개 이하 곱해 얻는 것의 개수를 $\beta(n)$ 이라 한다. 상수 $0\lt c\lt C$ 가 있어 모든 $n\ge 1$ 에서 $cn^4\le\beta(n)\le Cn^4$ 이다.
+$H(\mathbb Z)$ 의 원소 가운데 $A^{\pm1}$, $B^{\pm1}$ 을 $n$ 개 이하 곱해 얻는 것의 개수를 $\beta(n)$ 이라 한다. 이것이 [군의 증가](growth-of-groups.md) 문서의 증가 함수다. 상수 $0\lt c\lt C$ 가 있어 모든 $n\ge 1$ 에서 $cn^4\le\beta(n)\le Cn^4$ 이다.
 
 위로의 한계. 길이 $n$ 인 낱말의 곱을 $M(a,b,c)$ 로 적으면 $\vert a\vert,\vert b\vert\le n$ 이다. $B^{\pm1}$ 을 하나 곱할 때마다 $c$ 가 그때의 $a$ 만큼 바뀌므로 $\vert c\vert\le n^2$ 이다. 그래서 $\beta(n)\le(2n+1)^2(2n^2+1)$ 이다.
 
