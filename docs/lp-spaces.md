@@ -138,4 +138,8 @@ $1\le p\lt\infty$ 이고 $\mu$ 가 $\sigma$ 유한이면 사상 $g\mapsto\bigl(f
 - [Fourier 변환](fourier-transform.md)
 - [Sobolev 공간](sobolev-spaces.md)
 
+### 기저
+
+- [Schauder 기저](schauder-bases.md)
+
 #functional_analysis #measure_theory #analysis #probability

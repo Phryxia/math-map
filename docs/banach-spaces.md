@@ -146,5 +146,6 @@ Banach 공간에는 직교성, 사영 정리, 쌍대공간과 자기 자신의 �
 
 - [Rademacher type](rademacher-type.md)
 - [Banach–Mazur 거리](banach-mazur-distance.md)
+- [Schauder 기저](schauder-bases.md)
 
 #functional_analysis #analysis #topology

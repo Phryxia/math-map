@@ -64,6 +64,7 @@ graph TD
 
 - [균등수렴](uniform-convergence.md) — 점별수렴과 달리 연속성과 적분을 보존한다. 상한 노름의 수렴과 같다
 - [Fourier 급수](fourier-series.md) — 삼각함수계가 주기함수의 $L^2$ 공간에서 정규직교기저를 이룬다
+  - [Schauder 기저](schauder-bases.md) — 원소를 노름으로 수렴하는 급수로 한 가지로 적게 하는 벡터열. 좌표 범함수의 연속성, Enflo 의 기저 없는 공간, Haar 계가 1 보다 큰 유한한 p 의 Lᵖ 에서 무조건 기저라는 Burkholder 의 결과
 
 ## 쌍대성과 볼록성
 
