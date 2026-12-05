@@ -1,16 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T09:00:46.157Z",
-  "nextSeq": 3667,
+  "savedAt": "2026-12-05T13:01:35.077Z",
+  "nextSeq": 3676,
   "items": [
-    {
-      "id": "c36b8d84",
-      "title": "문서 분할이 개관 지도 mermaid 의 간선을 어긋나게 하는 사고",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 36차에 golay-codes 를 mathieu-groups 에서 분할하며 error-correcting-codes -> mathieu-groups 간선을 빼고 error-correcting-codes -> golay-codes -> mathieu-groups 로 꿰었다. 그런데 information-theory-overview 의 '# 지도' mermaid 에 'ECC --> MAT' 가 남아 있었다. 4.5절은 지도가 실제 간선의 부분그래프여야 한다고 하는데, 간선을 뺀 뒤 지도를 고치지 않으면 지도가 없는 간선을 그린다.\n\nvalidate, cycles, render-check, order-check 와 4절 검사 여섯 가지가 이것을 전혀 잡지 못한다. 간선은 '# 연관 문서' 절에만 있고 지도의 화살표는 코드블록 안이라 파서가 보지 않는다. 36차에는 같은 회차 안에서 눈으로 잡아 'ECC --> GOL --> MAT' 로 고쳤다.\n\n검사법. 개관의 mermaid 블록만 뽑아 바꾼 문서의 제목이 들어간 줄을 본다. for f in docs/*-overview.md; do awk '/^```mermaid/{m=1} m{print FILENAME\": \"$0} /^```$/{if(m){m=0}}' $f; done | grep -iE '<바뀐 문서들의 제목>' 로 충분하다. 36차에는 이 grep 이 두 줄을 내놓아 한 곳만 고치면 됨이 드러났다.\n\n규칙. 8절의 통합·분할 절차(새 id 정하기, 부모와 자식 옮기기, 본문 링크 바꾸기, 옛 파일 git rm)에 '개관 지도 mermaid 맞추기' 를 더해 생각한다. 간선을 뺀 회차에는 반드시 위 grep 을 돌린다. 간선을 더한 경우는 지도가 부분그래프이면 되므로 더하지 않아도 규격 위반이 아니지만, 핵심 문서라면 넣는다.",
-      "createdAt": "2026-11-16T16:35:34.921Z",
-      "seq": 2969
-    },
     {
       "id": "c594bc27",
       "title": "이슈 #4 '~의 언어로' 은유 규칙 적용 완료와 예외 17 곳",
@@ -194,6 +186,14 @@
       "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 34차 회차 시작에서 세션 시작 pull 이 divergent 로 실패해(큐의 shallow clone 메모) 원격 브랜치를 스크래치패드에 따로 클론하고 거기서 1절 명령을 돌렸다. 그때 node dev/queue.mjs list 가 큐 서버를 그 클론 경로로 기동했다. 뒤에 --unshallow 로 원래 작업 트리를 정상화하고 그 클론을 지웠지만, 서버는 포트 7777 에 그대로 살아 있었다. 그래서 회차 내내 /home/user/math-map 에서 돌린 push 와 remove 가 전부 그 서버로 갔고, 종료 단계의 queue.mjs stop 이 'stopped. saved=true committed=false (git 저장소가 아니다)' 를 냈다. dev/queue.json 은 세션 시작 상태 그대로였고 git status 는 깨끗했다. 메모 넷과 통독 항목 교체가 커밋되지 않을 뻔했다.\n\n복구. 서버는 저장할 때 지운 디렉터리를 다시 만들었으므로 파일이 남아 있었다. find /tmp -name queue.json -newermt '<회차 시작 시각>' 로 찾아 스크래치패드 클론 경로의 queue.json 을 작업 트리의 dev/queue.json 으로 복사하고, JSON 유효성과 항목 수와 이 회차 메모의 존재를 확인한 뒤 'queue: N items (날짜)' 로 따로 커밋했다.\n\n규칙. 큐 서버는 작업 트리에서만 기동한다. 세션 시작 pull 이 실패하면 저장소를 다른 곳에 클론하지 말고 --unshallow 와 rev-list 로 정상화한다(shallow clone 메모). 어떤 이유로 작업 트리 밖에서 queue.mjs 를 한 번이라도 돌렸으면, 이어서 작업 트리에서 node dev/queue.mjs status 로 서버가 어디 것인지 확인하고 stop 으로 끊은 뒤 다시 기동한다. 종료 단계에서는 stop 의 출력에 committed=true 가 있는지 반드시 읽는다. committed=false 면 git log 로 'queue:' 커밋이 생겼는지 보고, 없으면 위 복구를 한다.",
       "createdAt": "2026-12-05T08:36:09.671Z",
       "seq": 3658
+    },
+    {
+      "id": "da21a2aa",
+      "title": "문서 분할이 개관 지도 mermaid 의 간선을 어긋나게 하는 사고",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 36차에 golay-codes 를 mathieu-groups 에서 분할하며 error-correcting-codes -> mathieu-groups 간선을 빼고 error-correcting-codes -> golay-codes -> mathieu-groups 로 꿰었다. 그런데 information-theory-overview 의 '# 지도' mermaid 에 'ECC --> MAT' 가 남아 있었다. 4.5절은 지도가 실제 간선의 부분그래프여야 한다고 하는데, 간선을 뺀 뒤 지도를 고치지 않으면 지도가 없는 간선을 그린다.\n\nvalidate, cycles, render-check, order-check 와 4절 검사 여섯 가지가 이것을 전혀 잡지 못한다. 간선은 '# 연관 문서' 절에만 있고 지도의 화살표는 코드블록 안이라 파서가 보지 않는다. 36차에는 같은 회차 안에서 눈으로 잡아 'ECC --> GOL --> MAT' 로 고쳤다.\n\n검사법. 개관의 mermaid 블록만 뽑아 바꾼 문서의 제목이 들어간 줄을 본다. for f in docs/*-overview.md; do awk '/^```mermaid/{m=1} m{print FILENAME\": \"$0} /^```$/{if(m){m=0}}' $f; done | grep -iE '<바뀐 문서들의 제목>' 로 충분하다. 36차에는 이 grep 이 두 줄을 내놓아 한 곳만 고치면 됨이 드러났다.\n\n규칙. 8절의 통합·분할 절차(새 id 정하기, 부모와 자식 옮기기, 본문 링크 바꾸기, 옛 파일 git rm)에 '개관 지도 mermaid 맞추기' 를 더해 생각한다. 간선을 뺀 회차에는 반드시 위 grep 을 돌린다. 간선을 더한 경우는 지도가 부분그래프이면 되므로 더하지 않아도 규격 위반이 아니지만, 핵심 문서라면 넣는다.",
+      "createdAt": "2026-12-05T12:35:13.097Z",
+      "seq": 3667
     },
     {
       "id": "c4f40bdb",
@@ -2612,22 +2612,6 @@
       "seq": 2885
     },
     {
-      "id": "5f1e3e6d",
-      "title": "robbins-siegmund-theorem 의 후속 간선",
-      "priority": 11,
-      "note": "2026-12-04 회차에 stochastic-approximation 의 자식으로 새로 썼고 리프다. 후보: 확률근사의 상미분방정식 방법(ODE method, Kushner-Clark, Benaim). 확률근사의 수렴 절과 stochastic-gradient-descent 가 이 정리를 본문 링크로 가리키게 할지도 판단할 것",
-      "createdAt": "2026-12-04T12:43:57.515Z",
-      "seq": 3634
-    },
-    {
-      "id": "5adfe56c",
-      "title": "local-time, bessel-processes, martingale-representation-theorem, martin-boundary 의 남은 후속",
-      "priority": 11,
-      "note": "옛 ac1a5d48(id 가 poisson-boundary 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 poisson-boundary(부모 martin-boundary, growth-of-groups)를 썼다. 옛 5fbbf3f8. 2026-12-05 회차에 malliavin-calculus, doob-h-transform, martin-boundary 를 썼다. skorokhod-problem 은 이미 있다. 남은 후보: semimartingale 일반의 국소 시간, 후방 확률미분방정식(martingale-representation-theorem 의 한 절로 있다, 별도 문서로 세울지 판단). Cox–Ingersoll–Ross 모형은 bessel-processes 활용 절에 문단으로 있다. 새 문서로 세우기 전에 12.5단계 검색을 다시 한다.",
-      "createdAt": "2026-12-05T08:48:58.836Z",
-      "seq": 3662
-    },
-    {
       "id": "09c81cac",
       "title": "계산·알고리즘 분야 개관을 만들지 판단",
       "priority": 10,
@@ -4532,14 +4516,6 @@
       "seq": 3582
     },
     {
-      "id": "dd24b688",
-      "title": "iwahori-hecke-algebras 의 남은 후속 (2026-12-03 셋째)",
-      "priority": 10,
-      "note": "#algebra #group_theory. 옛 091db4cd(id 가 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-03 셋째 회차에 iwahori-hecke-algebras 를 temperley-lieb-algebras 의 부모로 두고 Hecke 몫 절을 더했다. 남은 후보: 아핀 Hecke 대수와 satake-isomorphism 의 비분기 Hecke 대수(다른 대수)와의 관계, HOMFLY 다항식과 Ocneanu 자취(knot-invariants 확인 먼저). hecke-operators 의 Hecke 대수는 모듈러 형식 쪽의 다른 개념이다.",
-      "createdAt": "2026-12-03T16:37:08.363Z",
-      "seq": 3599
-    },
-    {
       "id": "ed98e94f",
       "title": "puiseux·hahn·plane-curve-singularities·milnor·fibered-knots·seifert 축의 남은 후속 (2026-12-03 셋째)",
       "priority": 10,
@@ -4588,14 +4564,6 @@
       "seq": 3627
     },
     {
-      "id": "7b9d2e71",
-      "title": "shellability·Hochster 공식·Green 초평면 제한·gin·꼭짓점 분해 축의 후속 (2026-12-04)",
-      "priority": 10,
-      "note": "#combinatorics #ring_theory #algebraic_topology. 2026-12-04 회차에 shellability(부모 face-lattice, stanley-reisner-rings), vertex-decomposability(부모 shellability), hochster-formula(부모 stanley-reisner-rings, hilbert-syzygy-theorem), green-hyperplane-restriction(부모 macaulay-theorem), generic-initial-ideals(부모 groebner-bases, castelnuovo-mumford-regularity)를 썼다. 큐 1666e0bf 와 dc3b1808 의 후보 가운데 Hochster 공식, Green 초평면 제한 정리, Alexander 쌍대성과 Eagon-Reiner 정리(hochster-formula 의 절), shellability 는 이 회차에 처리했다. 남은 후보: Kalai 의 대수적 이동(algebraic shifting), 2 차원 구면 삼각분할의 꼭짓점 분해 가능성(출처 확인 먼저), Rudin 공의 상세, 순환 다면체 Stanley–Reisner 환의 Betti 수(Terai–Hibi, 출처 확인 먼저). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-04T05:03:15.010Z",
-      "seq": 3629
-    },
-    {
       "id": "8c48956f",
       "title": "생존분석 축의 후속 (2026-12-04 넷째)",
       "priority": 10,
@@ -4620,20 +4588,52 @@
       "seq": 3657
     },
     {
-      "id": "4132b493",
-      "title": "poisson-boundary·kesten-criterion 의 후속",
-      "priority": 10,
-      "note": "#probability #group_theory. 2026-12-05 회차에 poisson-boundary 와 kesten-criterion 을 썼다. 후보: 무작위 걷기의 점근 엔트로피와 탈출 속도(Guivarc'h 부등식 h ≤ ℓ·v), Følner 함수와 동형 불변량. 등불지기 군은 lamplighter-groups 로 확인할 것. 붙일 부모 poisson-boundary, kesten-criterion",
-      "createdAt": "2026-12-05T08:50:59.245Z",
-      "seq": 3664
-    },
-    {
       "id": "4ee6ef91",
       "title": "semimartingales 의 후속 간선",
       "priority": 10,
       "note": "옛 8d74811e(id 가 stochastic-exponential 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 stochastic-exponential(Doléans-Dade 지수, 부모 semimartingales)을 썼다. #probability #analysis. 2026-12-04 넷째 회차에 ito-integral 과 doob-meyer-decomposition 의 자식으로 썼고 리프다. 후보: Lévy 과정(levy-processes)이 semimartingale 이라는 Lévy–Itô 분해 쪽 간선 판단, 도약 있는 semimartingale 의 Itô 공식(Doléans-Dade 지수), 특수 semimartingale 과 예측 가능 2차 공변동. 옛 05c6316c 의 남은 후보인 계수과정과 Nelson–Aalen 추정량은 문서 없음(제목, 헤딩 확인)",
       "createdAt": "2026-12-05T08:56:53.076Z",
       "seq": 3665
+    },
+    {
+      "id": "7e8a05e9",
+      "title": "shellability·Hochster·gin·대수적 이동 축의 남은 후속 (2026-12-05)",
+      "priority": 10,
+      "note": "#combinatorics #ring_theory #algebraic_topology. 옛 7b9d2e71(id 가 algebraic-shifting 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 algebraic-shifting(부모 kruskal-katona-theorem, exterior-algebra, homology)을 썼다. 남은 후보: 2 차원 구면 삼각분할의 꼭짓점 분해 가능성(출처 확인 먼저), Rudin 공의 상세, 순환 다면체 Stanley–Reisner 환의 Betti 수(Terai–Hibi, 출처 확인 먼저), Björner–Kalai 의 면의 수와 Betti 수 특성화(algebraic-shifting 활용 절의 항목을 문서로, 정확한 부등식은 Acta Math 161 원문 확인 먼저). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-05T12:42:19.361Z",
+      "seq": 3668
+    },
+    {
+      "id": "edf1671c",
+      "title": "rate-of-escape·folner-functions 의 후속 (2026-12-05)",
+      "priority": 10,
+      "note": "#probability #group_theory. 2026-12-05 회차에 rate-of-escape(부모 poisson-boundary, kingman-subadditive-ergodic)와 folner-functions(부모 amenable-groups, growth-of-groups)를 썼다. 남은 후보: 쌍곡군 걷기의 낱말 길이 중심극한정리(Benoist–Quint, 출처 확인 먼저), Følner 함수의 준등거리 불변성과 감싸곱의 Følner 함수(Erschler, 출처 확인 먼저), 등주 윤곽으로 제자리 확률을 어림하는 Coulhon–Grigor'yan 형 부등식(출처 확인 먼저). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-05T12:50:18.035Z",
+      "seq": 3670
+    },
+    {
+      "id": "b00d62a0",
+      "title": "backward-sdes 의 남은 후속 (2026-12-05 둘)",
+      "priority": 10,
+      "note": "#probability #analysis. 옛 39be9733(id 가 local-time 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 backward-sdes 를 쓰고 local-time 에 연속 semimartingale 의 국소 시간과 Meyer–Itô 공식 절을 더했다. 남은 후보: 반사 BSDE 와 미국형 옵션(american-options 보강 거리, El Karoui 외 1997 출처 확인 먼저), 2차 증가 생성자의 BSDE(Kobylanski 2000, 출처 확인 먼저). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-05T12:52:55.119Z",
+      "seq": 3672
+    },
+    {
+      "id": "4b980c41",
+      "title": "iwahori-hecke-algebras·homfly-polynomial 의 남은 후속 (2026-12-05)",
+      "priority": 10,
+      "note": "#algebra #group_theory #topology. 옛 dd24b688(id 가 homfly-polynomial 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 homfly-polynomial(부모 knot-invariants, iwahori-hecke-algebras)을 썼다. 남은 후보: 아핀 Hecke 대수와 satake-isomorphism 의 비분기 Hecke 대수(다른 대수)와의 관계, Kauffman 다항식(직교·심플렉틱 계열의 2 변수 불변량, Birman–Murakami–Wenzl 대수; 12.5 단계 검색 먼저), Khovanov–Rozansky 호몰로지(khovanov-homology 의 한 줄, 출처 확인 먼저).",
+      "createdAt": "2026-12-05T12:55:20.332Z",
+      "seq": 3673
+    },
+    {
+      "id": "1f054f90",
+      "title": "kesten-stigum-theorem·ode-method 축의 후속 (2026-12-05 둘)",
+      "priority": 10,
+      "note": "#probability. 2026-12-05 회차에 ode-method, two-timescale-stochastic-approximation, kesten-stigum-theorem, multitype-branching-processes 를 썼다. 후보: 분지 무작위 걷기의 덧셈 martingale 과 Biggins 정리(출처 확인 먼저), 나무 위의 재구성 문제와 Kesten–Stigum 경계(Evans–Kenyon–Peres–Schulman 2000, 출처 확인 먼저), 확률적 가상 플레이와 미분 포함(Benaïm–Hofbauer–Sorin 2005, ode-method 의 자식 후보). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-05T12:59:34.534Z",
+      "seq": 3675
     },
     {
       "id": "dfb3e493",
