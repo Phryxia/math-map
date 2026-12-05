@@ -85,7 +85,7 @@ Shapley 의 게임에서 최적반응 동역학은 유일한 균형 둘레에 �
 
 ## 매끄러운 가상 플레이의 수렴
 
-정리(Hofbauer–Sandholm)[^6]. 영합 게임과 잠재 게임(potential game)에서 매끄러운 가상 플레이의 빈도는 거의 확실하게 logit 반응의 고정점 집합으로 수렴한다.
+정리(Hofbauer–Sandholm)[^6]. 영합 게임과 [잠재 게임](potential-games.md)(potential game)에서 매끄러운 가상 플레이의 빈도는 거의 확실하게 logit 반응의 고정점 집합으로 수렴한다.
 
 $\beta\to\infty$ 이면 logit 반응이 최적반응에 가까워지고 고정점이 Nash 균형에 가까워진다.
 

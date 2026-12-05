@@ -123,6 +123,7 @@ $\varepsilon$ 오차를 허용한 근사 균형도 상수 $\varepsilon$ 에서 P
 - [상관균형](correlated-equilibrium.md)
 - [복제자 방정식](replicator-equation.md)
 - [가상 플레이](fictitious-play.md)
+- [잠재 게임](potential-games.md)
 - [평균장 게임](mean-field-games.md)
 
 ### 계산과 분석
