@@ -101,5 +101,6 @@ $$
 
 - [Gärtner–Ellis 정리](gartner-ellis.md)
 - [Freidlin–Wentzell 이론](freidlin-wentzell.md)
+- [분지 무작위 걷기](branching-random-walk.md)
 
 #probability #information_theory #statistics #analysis
