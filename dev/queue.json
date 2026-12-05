@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-04T20:51:08.655Z",
-  "nextSeq": 3645,
+  "savedAt": "2026-12-05T00:57:27.240Z",
+  "nextSeq": 3648,
   "items": [
     {
       "id": "0432e58a",
@@ -3386,14 +3386,6 @@
       "note": "2026-10-22 회차에 새로 썼다(부모 polynomial-rings, root-systems, 조합론 개관 '대수적 조합론' 갈래). 리프다. 후속 후보: (1) 스펙트럼 네트워크(큐 3f7be672, exact-wkb 와 이 문서 아래). (2) 곡면의 삼각분할과 클러스터 대수(Fomin-Shapiro-Thurston, teichmuller-space 와 이 문서 아래). (3) Zamolodchikov 주기성과 Y 계(직관 절의 주기 5 가 A2 의 경우). (4) 계수 있는 클러스터 대수와 g 벡터, 산란 도형.",
       "createdAt": "2026-10-22T12:47:32.018Z",
       "seq": 2363
-    },
-    {
-      "id": "6ccd81f9",
-      "title": "james-stein-estimator 의 후속 간선",
-      "priority": 10,
-      "note": "2026-10-22 회차에 새로 썼다. 리프다. 후속 후보: (1) 경험 Bayes(Robbins 공식, Tweedie 공식, Efron-Morris), statistics 갈래 '추정' 의 bayesian-inference 아래. (2) Stein 의 비편향 위험 추정(SURE), regularization 과 이 문서 아래. (3) Stein 방법(정규근사의 Stein 방정식, central-limit-theorem 아래, 이 문서의 Stein 항등식이 출발점).",
-      "createdAt": "2026-10-22T12:54:43.562Z",
-      "seq": 2365
     },
     {
       "id": "0263dd0a",
