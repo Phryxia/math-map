@@ -60,9 +60,27 @@ $0\le Z_n\le 1$ 이므로 martingale 수렴 정리로 거의 확실한 극한이
 
 ## 다음 공의 예측
 
-$n$ 번 가운데 빨강이 $k$ 번 나왔을 때 다음이 빨강일 확률은 $(a+kc)/(a+b+nc)$ 이다. $a=b=c=1$ 이면 $(k+1)/(n+2)$ 이고, [Laplace 계승 규칙](rule-of-succession.md)과 같은 값이다. 균등 사전분포를 둔 [Bayes 추론](bayesian-inference.md)의 예측과 Pólya 항아리의 추출 규칙이 같은 확률을 준다.
+$n$ 번 가운데 빨강이 $k$ 번 나왔을 때 다음이 빨강일 확률은 다음과 같다.
+
+$$
+\frac{a+kc}{a+b+nc}
+$$
+
+$a=b=c=1$ 이면 $(k+1)/(n+2)$ 이고, [Laplace 계승 규칙](rule-of-succession.md)과 같은 값이다. 균등 사전분포를 둔 [Bayes 추론](bayesian-inference.md)의 예측과 Pólya 항아리의 추출 규칙이 같은 확률을 준다.
 
 색이 $m$ 가지이면 극한 비율 벡터는 [Dirichlet 분포](dirichlet-distribution.md)를 따른다.
+
+## 넣는 규칙을 바꾼 항아리
+
+꺼낸 공이 빨강이면 빨강 $\alpha$ 개와 파랑 $\beta$ 개를, 파랑이면 파랑 $\alpha$ 개와 빨강 $\beta$ 개를 넣는다고 하자. $\alpha=c$, $\beta=0$ 이면 Pólya 항아리다. 공의 총수가 대략 $(\alpha+\beta)n$ 이므로 빨강의 비율 $Z_n$ 은 보폭이 대략 $1/((\alpha+\beta)n)$ 인 [확률근사](stochastic-approximation.md)이고, 평균 변화량은 다음과 같다.
+
+$$
+h(z)=z\alpha+(1-z)\beta-(\alpha+\beta)z=\beta(1-2z)
+$$
+
+$\beta\gt 0$ 이면 [확률근사의 상미분방정식 방법](ode-method.md)의 방정식 $\dot z=\beta(1-2z)$ 가 모든 해를 $1/2$ 로 보내므로 $Z_n\to 1/2$ 이 거의 확실하게 성립한다. $\beta=0$ 이면 $h\equiv 0$ 이라 방정식이 극한을 정하지 못하고, 앞 절대로 극한이 베타분포를 따르는 확률변수다.
+
+꺼낼 확률을 빨간 공 수 $R$, 파란 공 수 $B$ 에 대해 $R^\gamma/(R^\gamma+B^\gamma)$ 로 바꾸고 꺼낸 색의 공을 하나씩 넣으면, 평균 변화량은 $h(z)=p(z)-z$, $p(z)=z^\gamma/(z^\gamma+(1-z)^\gamma)$ 다. $p^\prime(1/2)=\gamma$ 이므로 $\gamma\gt 1$ 이면 평형점 $1/2$ 은 불안정하고, Pemantle 의 불안정 평형점 회피 정리로 $Z_n$ 은 $0$ 이나 $1$ 로 간다. 한 색이 결국 거의 모든 공을 차지한다.
 
 # 활용
 
