@@ -67,10 +67,16 @@ $f(\theta)=\mathcal T\theta-\theta$ 이고 $\mathcal T$ 가 어떤 노름에서 
 
 ## 더 알아보기
 
+### 알고리즘
+
 - [확률적 경사하강법](stochastic-gradient-descent.md)
 - [Kiefer–Wolfowitz 절차](kiefer-wolfowitz.md)
 - [Q 학습](q-learning.md)
 - [정책 경사](policy-gradient.md)
+
+### 수렴 이론
+
 - [Robbins–Siegmund 정리](robbins-siegmund-theorem.md)
+- [확률근사의 상미분방정식 방법](ode-method.md)
 
 #probability #optimization #statistics #machine_learning

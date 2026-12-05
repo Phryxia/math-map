@@ -107,6 +107,7 @@ $$
 - [적응 제어](adaptive-control.md)
 - [미끄럼 모드 제어](sliding-mode-control.md)
 - [역 Lyapunov 정리](converse-lyapunov-theorems.md)
+- [확률근사의 상미분방정식 방법](ode-method.md)
 
 ### 동역학 모형
 

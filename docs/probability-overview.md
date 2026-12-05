@@ -157,6 +157,7 @@ graph TD
     - [Rosenthal 부등식](rosenthal-inequality.md): 평균 0 인 독립 합의 p 차 적률이 분산 합의 몫과 각 항의 p 차 적률 합의 몫 가운데 큰 쪽과 상수배 안에서 같다는 부등식, 대칭화와 음이 아닌 합의 적률 재귀, p/log p 상수, martingale 판
   - [확률근사](stochastic-approximation.md): 잡음 섞인 관측으로 $f(\theta)=0$ 을 푸는 반복법, Robbins–Monro 보폭 조건
     - [Robbins–Siegmund 정리](robbins-siegmund-theorem.md): 한 걸음마다 늘어나는 몫의 합이 유한한 음이 아닌 과정의 수렴과 줄어드는 몫의 합의 유한성, 표본평균의 오차 제곱, 확률근사의 수렴 증명
+    - [확률근사의 상미분방정식 방법](ode-method.md): 반복의 보간 경로가 평균 미분방정식의 점근 유사 궤적이라는 Benaïm 정리, 극한 집합의 내부 사슬 추이성, 불안정 평형점의 회피
   - [Pólya 항아리](polya-urn.md): 꺼낸 색의 공을 더해 넣는 추출, 교환가능성과 베타 혼합 표현, 비율 martingale 의 베타 극한
 - [Markov 연쇄](markov-chains.md): 전이행렬, 정상분포, 수렴정리
   - [가역 Markov 연쇄](reversible-markov-chains.md): 상세균형과 시간 역전 연쇄, 고리마다 확률의 곱을 비교하는 Kolmogorov 기준, 가중 그래프 위의 걷기와 실수 스펙트럼
