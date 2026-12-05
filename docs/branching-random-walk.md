@@ -81,11 +81,11 @@ $\theta=\theta^\ast$ 에서는 $W(\theta^\ast)=0$ 이고, $M_n$ 은 $vn$ 보다 
 
 $$M_n=vn-\frac{3}{2\theta^\ast}\log n+O_P(1)$$
 
-이동 거리의 분포가 격자에 놓이지 않으면 $M_n-vn+\frac{3}{2\theta^\ast}\log n$ 은 무작위로 옮긴 Gumbel 분포로 분포수렴한다[^7].
+이동 거리의 분포가 격자에 놓이지 않으면 $M_n-vn+\frac{3}{2\theta^\ast}\log n$ 은 무작위로 옮긴 Gumbel 분포([극값 분포](extreme-value-distributions.md))로 분포수렴한다[^7].
 
 # 활용
 
-- 분지 Brown 운동(branching Brownian motion). 이동을 [Brown 운동](brownian-motion.md)으로 바꾼 연속 시간판이다. 가장 오른쪽 입자의 위치의 분포가 F-KPP 방정식(Fisher–Kolmogorov–Petrovsky–Piskunov equation)의 진행파 해를 따르고[^8], 속도가 $\sqrt 2$ 이고 로그 보정이 $\frac{3}{2\sqrt 2}\log t$ 다[^9].
+- [분지 Brown 운동](branching-brownian-motion.md). 이동을 [Brown 운동](brownian-motion.md)으로 바꾼 연속 시간판이다. 가장 오른쪽 입자의 위치의 분포가 F-KPP 방정식(Fisher–Kolmogorov–Petrovsky–Piskunov equation)의 진행파 해를 따르고[^8], 속도가 $\sqrt 2$ 이고 로그 보정이 $\frac{3}{2\sqrt 2}\log t$ 다[^9].
 - 무작위 이진 탐색 나무의 높이. 무작위 순서로 $n$ 개의 키를 넣은 이진 탐색 나무의 높이는 확률적으로 $c\log n$ 이고, $c\approx 4.311$ 은 $c\log(2e/c)=1$ 의 해다. 각 마디의 깊이를 분지 무작위 걷기의 위치로 보고 가장 오른쪽 개체의 속도 정리를 적용해 얻는다[^10].
 - 무작위 나무 위의 방향 중합체(directed polymer on a disordered tree). $W_n(\theta)$ 는 역온도 $\theta$ 의 정규화된 분배함수이고, $\theta^\ast$ 에서 극한이 양수에서 $0$ 으로 바뀌는 상전이가 Biggins 정리의 둘째 조건이다[^11].
 - [다형 분지과정](multitype-branching-processes.md). 개체의 형을 위치 대신 붙인 모형이고, 여러 형의 Kesten–Stigum 정리가 같은 줄기 측도변환으로 증명된다.
@@ -121,6 +121,6 @@ $$M_n=vn-\frac{3}{2\theta^\ast}\log n+O_P(1)$$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [분지 Brown 운동](branching-brownian-motion.md)
 
 #probability #combinatorics #analysis
