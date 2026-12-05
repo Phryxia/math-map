@@ -67,6 +67,7 @@ graph TD
 - [Lie 미분](lie-derivative.md): 흐름으로 끌어온 텐서장의 미분, Cartan 공식과 불변성 판정
   - [Frobenius 적분가능성 정리](frobenius-integrability-theorem.md): 점마다 지정한 부분공간에 접하는 부분다양체가 있을 조건이 Lie 괄호로 닫히는 것이라는 정리, 1형식으로 쓴 판정과 극대 적분다양체
     - [엽층](foliations.md): 국소적으로 평행한 판으로 나눈 분할, 원환면의 무리수 기울기 엽층, Reeb 성분과 Novikov 정리, Euler 지표 장애
+    - [Chow–Rashevskii 정리](chow-rashevskii-theorem.md): 허용된 방향의 Lie 괄호가 모든 방향을 채우면 수평 곡선으로 어느 두 점도 이어진다는 정리, 네 걸음 고리의 변위, 부분 Riemann 거리
 - [Morse 이론](morse-theory.md): 매끄러운 함수의 임계점이 주는 세포 구조와 Betti 수의 하한
   - [소멸 사이클](vanishing-cycles.md): 정칙 함수의 임계점에서 줄어드는 호몰로지류, Picard–Lefschetz 공식
 

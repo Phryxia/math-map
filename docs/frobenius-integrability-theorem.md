@@ -93,6 +93,7 @@ $X,Y$ 가 $D$ 에 속하면 앞의 두 항이 $0$ 이므로, $D$ 가 대합적�
 ## 더 알아보기
 
 - [엽층](foliations.md)
+- [Chow–Rashevskii 정리](chow-rashevskii-theorem.md)
 - [접촉 구조](contact-structures.md)
 
 #differential_geometry #analysis #topology

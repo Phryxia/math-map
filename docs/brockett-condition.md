@@ -60,7 +60,7 @@ $$
 \dot x\_1=u\_1,\qquad\dot x\_2=u\_2,\qquad\dot x\_3=x\_1u\_2-x\_2u\_1
 $$
 
-속도 $(0,0,\varepsilon)$ 은 $u\_1=u\_2=0$ 을 요구하고 그러면 셋째 성분이 $0$ 이므로, 조건을 어긴다. 두 입력 벡터장 $g\_1=(1,0,-x\_2)$, $g\_2=(0,1,x\_1)$ 의 Lie 괄호(Lie bracket)는 $\lbrack g\_1,g\_2\rbrack=(0,0,2)$ 이고, $g\_1$, $g\_2$ 와 함께 모든 점에서 $\mathbb R^3$ 을 생성한다. Chow–Rashevskii 정리(Chow–Rashevskii theorem)로 이 계는 임의의 두 상태를 잇는 입력을 가진다. 직관 절의 수레는 좌표와 입력을 바꾸면 원점 근처에서 이 꼴이 된다.
+속도 $(0,0,\varepsilon)$ 은 $u\_1=u\_2=0$ 을 요구하고 그러면 셋째 성분이 $0$ 이므로, 조건을 어긴다. 두 입력 벡터장 $g\_1=(1,0,-x\_2)$, $g\_2=(0,1,x\_1)$ 의 Lie 괄호(Lie bracket)는 $\lbrack g\_1,g\_2\rbrack=(0,0,2)$ 이고, $g\_1$, $g\_2$ 와 함께 모든 점에서 $\mathbb R^3$ 을 생성한다. [Chow–Rashevskii 정리](chow-rashevskii-theorem.md)로 이 계는 임의의 두 상태를 잇는 입력을 가진다. 직관 절의 수레는 좌표와 입력을 바꾸면 원점 근처에서 이 꼴이 된다.
 
 ## 제어 Lyapunov 함수가 없음
 

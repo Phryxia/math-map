@@ -49,7 +49,7 @@ Stratonovich 꼴 [확률미분방정식](stochastic-differential-equations.md) $
 # 활용
 
 - 운동론 방정식. [Langevin 동역학](langevin-dynamics.md)의 과정에 속도를 더해 속도에만 잡음을 넣은 운동론적 Langevin 방정식(kinetic Langevin equation)의 밀도가 매끄럽다는 것을 이 정리로 얻는다. 정상분포로의 수렴을 증명할 때 이 성질을 쓴다.
-- 부분 Riemann 기하. 몇 방향으로만 움직일 수 있는 계에서 Lie 괄호가 모든 방향을 채우면 어느 두 점도 허용된 방향의 곡선으로 이어진다. 이것이 Chow–Rashevskii 정리(Chow–Rashevskii theorem)이고, 그 계의 열 작용소 $\sum_iX_i^2$ 는 Hörmander 정리로 저타원이다.
+- 부분 Riemann 기하. 몇 방향으로만 움직일 수 있는 계에서 Lie 괄호가 모든 방향을 채우면 어느 두 점도 허용된 방향의 곡선으로 이어진다. 이것이 [Chow–Rashevskii 정리](chow-rashevskii-theorem.md)이고, 그 계의 열 작용소 $\sum_iX_i^2$ 는 Hörmander 정리로 저타원이다.
 
 [^1]: L. Hörmander, "Hypoelliptic second order differential equations", Acta Mathematica 119 (1967), 147–171.
 [^2]: D. Nualart, *The Malliavin Calculus and Related Topics*, 2nd ed., Springer (2006), §2.3.
