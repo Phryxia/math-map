@@ -68,6 +68,6 @@ $\mathbb Z/4$ 는 정규부분군 $\lbrace0,2\rbrace\cong\mathbb Z/2$ 와 몫 $\
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [등불지기 군](lamplighter-groups.md)
 
 #group_theory #algebra

@@ -22,6 +22,8 @@ $$
 (f,m)\cdot(g,k)=(f+S^mg,\ m+k)
 $$
 
+이것은 $\mathbb Z$ 가 $S^m$ 으로 자리를 옮기며 작용하는 [반직접곱](semidirect-products.md) $\bigl(\bigoplus_{\mathbb Z}L\bigr)\rtimes\mathbb Z$ 다.
+
 $L=\mathbb Z/2$ 이면 $f$ 는 켜진 등불의 집합 $A$ 의 지시함수이고, $L\wr\mathbb Z$ 가 직관 절의 동작들이 이루는 군이다. 이 군을 **등불지기 군** 이라 한다. 생성원은 $a=(\delta_0,0)$ 과 $t=(0,1)$ 이고, 직관 절의 $(A,m)$ 은 $(\mathbf 1_A,m)$ 이다. $\mathbb Z$ 대신 $\mathbb Z^d$ 의 격자 위에 등불을 둔 $\mathbb Z/2\wr\mathbb Z^d$ 도 등불지기 군이라 한다.
 
 ## 낱말 길이
@@ -66,6 +68,7 @@ Baumslag 은 화환곱 $L\wr H$ 가 유한 표시를 갖는 것이 $L$, $H$ 가 
 
 ## 선수지식
 
+- [반직접곱](semidirect-products.md)
 - [군의 증가](growth-of-groups.md)
 
 ## 더 알아보기
