@@ -64,7 +64,7 @@ $$
 f(q_1,q_2)+f(q_1q_2,q_3)=q_1\negthinspace\cdot\negthinspace f(q_2,q_3)+f(q_1,q_2q_3)
 $$
 
-대표원을 다르게 고르면 $f$ 가 2-코바운더리만큼 바뀌므로 $f$ 가 정하는 것은 $H^2(Q,A)$ 의 원소다. 영원소가 분할 확대, 곧 반직접곱 $G=A\rtimes Q$ 다.
+대표원을 다르게 고르면 $f$ 가 2-코바운더리만큼 바뀌므로 $f$ 가 정하는 것은 $H^2(Q,A)$ 의 원소다. 영원소가 분할 확대, 곧 [반직접곱](semidirect-products.md) $G=A\rtimes Q$ 다.
 
 ## 낮은 차수의 뜻
 

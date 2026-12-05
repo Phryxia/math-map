@@ -153,7 +153,7 @@ $$
 Klein 병 $K$ 는 단어 $abab^{-1}$ 로 주어지는 비가향 닫힌 곡면이다.
 
 - Euler 지표가 $0$ 이고 비가향이므로 $K$ 는 사영평면 두 개의 연결합이다. 단어 $abab^{-1}$ 과 $aabb$ 가 같은 곡면을 준다.
-- 기본군은 반직접곱으로 쓰인다.
+- 기본군은 [반직접곱](semidirect-products.md)으로 쓰인다.
 
 $$
 \pi_1(K) = \langle a, b \mid a b a b^{-1} = 1 \rangle \cong \mathbb{Z} \rtimes \mathbb{Z}

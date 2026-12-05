@@ -22,7 +22,7 @@ $$
 (A,a)(B,b)=(AB,\thinspace Ab+a)
 $$
 
-이고 [등거리변환군](isometry-groups.md)은 반직접곱 $\mathrm{Isom}(\mathbb R^n)=\mathbb R^n\rtimes\mathrm O(n)$ 이다. $r(A,a)=A$ 는 $\mathrm O(n)$ 으로 가는 준동형사상이고 그 핵은 평행이동 $(I,a)$ 전체다. $R$ 을 원점 중심 $90^\circ$ 회전이라 하면 $(R,0)(I,(1,0))=(R,(0,1))$ 이다.
+이고 [등거리변환군](isometry-groups.md)은 [반직접곱](semidirect-products.md) $\mathrm{Isom}(\mathbb R^n)=\mathbb R^n\rtimes\mathrm O(n)$ 이다. $r(A,a)=A$ 는 $\mathrm O(n)$ 으로 가는 준동형사상이고 그 핵은 평행이동 $(I,a)$ 전체다. $R$ 을 원점 중심 $90^\circ$ 회전이라 하면 $(R,0)(I,(1,0))=(R,(0,1))$ 이다.
 
 ## 결정군
 

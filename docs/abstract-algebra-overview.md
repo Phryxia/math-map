@@ -44,6 +44,7 @@ graph TD
 - [군 작용](group-actions.md): 군이 집합에 작용하는 방식과 궤도–안정자 정리
   - [켤레류](conjugacy-classes.md): 켤레 관계의 동치류와 류 방정식
   - [정규화군](normalizer.md): 부분집합을 켤레로 보존하는 부분군과 N/C 정리
+  - [반직접곱](semidirect-products.md): 한 군이 다른 군에 자기동형으로 작용하는 규칙으로 만든 곱, 내부 반직접곱, 분할 확대와의 대응, 위수 pq 인 군, 이면체군과 아핀 변환군
   - [군의 Cauchy 정리](cauchy-theorem-groups.md): 위수를 나누는 소수 p 마다 위수 p 인 원소가 있다는 정리, 곱이 항등원인 줄을 돌리는 McKay 의 증명
   - [순종군](amenable-groups.md): 불변 평균을 갖는 군, Følner 조건과 역설적 분해의 부재
     - [Kesten 판정](kesten-criterion.md): 대칭 걷기의 제자리 확률이 지수적으로 줄지 않는 것과 순종성의 동치, 전이 작용소의 노름, 증가에서 오는 아래 한계, 정칙 나무의 2√(d−1)/d

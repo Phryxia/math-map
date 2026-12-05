@@ -40,7 +40,7 @@ $\mathrm{Isom}(M,g)$ 는 콤팩트-열린 위상(compact-open topology)으로 �
 
 | 다양체 | 등거리변환군 | 차원 |
 | --- | --- | --- |
-| Euclid 공간 | 평행이동과 직교변환의 반직접곱(semidirect product) | $n(n+1)/2$ |
+| Euclid 공간 | 평행이동과 직교변환의 [반직접곱](semidirect-products.md) | $n(n+1)/2$ |
 | 구면 | 직교군 $\mathrm O(n+1)$ | $n(n+1)/2$ |
 | 쌍곡공간 | $\mathrm O(n,1)$ 가운데 위쪽 면을 보존하는 지표 $2$ 부분군 | $n(n+1)/2$ |
 | 평탄 [원환면](torus.md) $\mathbb R^2/\mathbb Z^2$ | 평행이동 $T^2$ 와 위수 $8$ 의 이면체군 | $2$ |
