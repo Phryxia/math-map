@@ -62,7 +62,7 @@ $K(\cdot,\xi)$ 로 Doob h 변환을 한 연쇄는 거의 확실히 $\xi$ 로 수
 
 ## 유계 조화함수와 Poisson 경계
 
-유계인 조화함수 $h$ 는 $X_\infty$ 의 유계 함수 $\varphi$ 로 $h(x)=\mathbb E_x\varphi(X_\infty)$ 와 같이 적힌다. Martin 경계에 $X_\infty$ 의 분포를 준 측도 공간을 Poisson 경계(Poisson boundary)라 한다. 직관 절의 걷기는 $X_\infty$ 가 상수이므로 유계 조화함수가 상수뿐이고, $2^{-x}$ 는 유계가 아니다.
+유계인 조화함수 $h$ 는 $X_\infty$ 의 유계 함수 $\varphi$ 로 $h(x)=\mathbb E_x\varphi(X_\infty)$ 와 같이 적힌다. Martin 경계에 $X_\infty$ 의 분포를 준 측도 공간을 [Poisson 경계](poisson-boundary.md)라 한다. 직관 절의 걷기는 $X_\infty$ 가 상수이므로 유계 조화함수가 상수뿐이고, $2^{-x}$ 는 유계가 아니다.
 
 # 활용
 
@@ -89,6 +89,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Poisson 경계](poisson-boundary.md)
 
 #probability #analysis #complex_analysis

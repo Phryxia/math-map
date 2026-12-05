@@ -100,6 +100,6 @@ Grigorchuk 는 이진 나무에 작용하는 유한생성군 가운데 증가 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Poisson 경계](poisson-boundary.md)
 
 #group_theory #differential_geometry #combinatorics #probability
