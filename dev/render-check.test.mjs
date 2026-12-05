@@ -26,3 +26,11 @@ test('블록 수식은 줄 첫머리가 리스트나 헤딩으로 읽힐 때만 
   assert.deepEqual(checkText('$$\nA_{i}=\\sum_{j} B_{j}\n$$'), [])
   assert.equal(checkText('$$\n- \\otimes N \\dashv \\mathrm{Hom}(N,-)\n$$').length, 1)
 })
+
+test('닫는 $$ 다음 줄에 글이 붙으면 잡고, 빈 줄을 두면 통과한다', () => {
+  assert.equal(checkText('앞 문장.\n\n$$\nx=1\n$$\n뒤 문장.').length, 1)
+  assert.deepEqual(checkText('앞 문장.\n\n$$\nx=1\n$$\n\n뒤 문장.'), [])
+  assert.equal(checkText('$$\nx=1\n$$ 차이가 있다.').length, 1)
+  assert.deepEqual(checkText('완전열\n$$x=1$$\n이 있다.'), [])
+  assert.deepEqual(checkText('```js\n$$\nx\n$$\ny\n```'), [])
+})

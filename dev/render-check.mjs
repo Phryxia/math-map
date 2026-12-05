@@ -76,8 +76,34 @@ const stripMathBlocks = text => text.replace(/^\s*\$\$\s*$[\s\S]*?^\s*\$\$\s*$/g
 
 const count = (hay, needle) => needle ? hay.split(needle).length - 1 : 0
 
-export function checkText(text) {
+// 닫는 $$ 바로 다음 줄에 글이 붙으면 GitHub 은 그 블록을 수식으로 보지 않고 글자로 낸다.
+// 여러 줄 블록의 닫는 $$ 는 홀로 한 줄이어야 하고("$$ 차이" 꼴 금지), 그 다음 줄은 비어 있어야 한다.
+// 문단 한가운데 놓인 한 줄짜리 $$...$$ 는 GitHub 이 수식으로 그리므로 보지 않는다.
+export function checkBlockEnds(text) {
+  const lines = text.split('\n')
   const bad = []
+  let inFence = false, open = false
+  for (let i = 0; i < lines.length; i++) {
+    const raw = lines[i].replace(/^\s*>\s?/, '')
+    if (/^\s*(```|~~~)/.test(raw)) { inFence = !inFence; continue }
+    if (inFence) continue
+    if (!open) { if (/^\s*\$\$\s*$/.test(raw)) open = true; continue }
+    if (/^\s*\$\$\s*[^\s$]/.test(raw)) {
+      bad.push({line: i + 1, kind: 'block', text: raw, why: '닫는 $$ 뒤 같은 줄에 글이 있다'})
+      open = false
+      continue
+    }
+    if (!/^\s*\$\$\s*$/.test(raw)) continue
+    open = false
+    const next = lines[i + 1]
+    if (next !== undefined && next.replace(/^\s*>\s?/, '').trim() !== '')
+      bad.push({line: i + 1, kind: 'block', text: next, why: '닫는 $$ 다음 줄이 비어 있지 않다'})
+  }
+  return bad
+}
+
+export function checkText(text) {
+  const bad = checkBlockEnds(text)
   for (const blk of splitBlocks(text)) {
     // 인용 블록 안의 $$ 도 블록 수식이다. 접두 > 를 벗겨서 본다.
     if (/^\s*>/.test(blk.text)) blk.text = blk.text.replace(/^\s*>\s?/gm, '')
