@@ -58,7 +58,7 @@ $\mathfrak g$ 의 차원에 대한 귀납법이다.
 
 # 활용
 
-- Heisenberg 대수. $E\_{12},E\_{13},E\_{23}$ 이 생성하는 Lie 대수는 $\lbrack E\_{12},E\_{23}\rbrack=E\_{13}$ 이고 $E\_{13}$ 이 중심인 3차원 멱영 Lie 대수다. 지수사상으로 얻는 군이 Heisenberg 군(Heisenberg group)이고, 멱영이므로 [Baker–Campbell–Hausdorff 공식](baker-campbell-hausdorff.md)이 유한 항에서 끝난다. 이 군에서는 $\exp X\exp Y=\exp(X+Y+\frac12\lbrack X,Y\rbrack)$ 이다.
+- Heisenberg 대수. $E\_{12},E\_{13},E\_{23}$ 이 생성하는 Lie 대수는 $\lbrack E\_{12},E\_{23}\rbrack=E\_{13}$ 이고 $E\_{13}$ 이 중심인 3차원 멱영 Lie 대수다. 지수사상으로 얻는 군이 [Heisenberg 군](heisenberg-group.md)이고, 멱영이므로 [Baker–Campbell–Hausdorff 공식](baker-campbell-hausdorff.md)이 유한 항에서 끝난다. 이 군에서는 $\exp X\exp Y=\exp(X+Y+\frac12\lbrack X,Y\rbrack)$ 이다.
 - Cartan 부분대수. 반단순 Lie 대수의 구조론에서 Cartan 부분대수(Cartan subalgebra)는 멱영이고 자기 정규화인 부분대수다. 정칙 원소의 $\mathrm{ad}$ 에 대한 일반화 고유공간이 이 조건을 만족한다는 증명에 Engel 정리를 쓴다.
 # 연관 문서
 

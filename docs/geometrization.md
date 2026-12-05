@@ -39,7 +39,7 @@
 | $\mathrm{Nil}$ | 멱영 | 4 | 원환면 위의 비자명 원다발 |
 | $\mathrm{Sol}$ | 가해 | 3 | Anosov 사상의 사상원환면 |
 
-$\mathrm{Nil}$ 은 3 차원 Heisenberg 군이고, $\mathrm{Sol}$ 은 두 방향이 각각 지수적으로 늘어나고 줄어드는 $\mathbb R^2\rtimes\mathbb R$ 이다.
+$\mathrm{Nil}$ 은 3 차원 [Heisenberg 군](heisenberg-group.md)이고, $\mathrm{Sol}$ 은 두 방향이 각각 지수적으로 늘어나고 줄어드는 $\mathbb R^2\rtimes\mathbb R$ 이다.
 
 ## 소수 분해와 원환면 분해
 

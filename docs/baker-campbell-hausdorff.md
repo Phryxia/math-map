@@ -71,7 +71,7 @@ $$
 e^Xe^Y=(I+X)(I+Y)=I+X+Y+XY
 $$
 
-$W=X+Y+\tfrac12\lbrack X,Y\rbrack$ 는 $W^2=XY$, $W^3=0$ 이라 $e^W=I+W+\tfrac12W^2$ 의 $(1,3)$ 성분이 $\tfrac12ab+\tfrac12ab=ab$ 이므로 양변이 같다. 이런 행렬이 이루는 군이 Heisenberg 군(Heisenberg group)이다.
+$W=X+Y+\tfrac12\lbrack X,Y\rbrack$ 는 $W^2=XY$, $W^3=0$ 이라 $e^W=I+W+\tfrac12W^2$ 의 $(1,3)$ 성분이 $\tfrac12ab+\tfrac12ab=ab$ 이므로 양변이 같다. 이런 행렬이 이루는 군이 [Heisenberg 군](heisenberg-group.md)이다.
 
 같은 조건에서 $e^Xe^Y=e^{\lbrack X,Y\rbrack}e^Ye^X$ 가 따라 나온다. 양자역학에서 위치와 운동량 연산자의 지수가 만족하는 Weyl 관계(Weyl relation)가 이 꼴이다.
 
