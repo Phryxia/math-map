@@ -66,7 +66,7 @@ $m=1$ 에서는 $E\lbrack Z_n\rbrack=1$ 이지만 $P(Z_n\gt0)\to0$ 이다. 그�
 
 ## Martingale 과 극한
 
-$W_n=Z_n/m^n$ 은 [Martingale](martingales.md)이다. $m\gt1$ 이고 $E\lbrack\xi^2\rbrack\lt\infty$ 이면 $W_n$ 이 평균 $1$ 의 극한 $W$ 로 수렴하고, $W\gt0$ 일 확률이 생존 확률 $1-q$ 와 같다. 생존한 가계는 개체 수가 $m^n$ 의 상수배로 자란다.
+$W_n=Z_n/m^n$ 은 [Martingale](martingales.md)이다. $m\gt1$ 이고 $E\lbrack\xi^2\rbrack\lt\infty$ 이면 $W_n$ 이 평균 $1$ 의 극한 $W$ 로 수렴하고, $W\gt0$ 일 확률이 생존 확률 $1-q$ 와 같다. 생존한 가계는 개체 수가 $m^n$ 의 상수배로 자란다. 2차 적률 조건은 [Kesten–Stigum 정리](kesten-stigum-theorem.md)에서 $\mathbb E\lbrack\xi\log^+\xi\rbrack\lt\infty$ 로 약해지고, 이 조건이 깨지면 $W=0$ 이다.
 
 $m=1$ 에서는 $W_n=Z_n$ 이 Martingale 이지만 극한이 $0$ 이므로 평균이 보존되지 않는다. 균등적분성(uniform integrability)이 깨지는 표준적인 예다.
 
@@ -90,5 +90,6 @@ $m=1$ 에서는 $W_n=Z_n$ 이 Martingale 이지만 극한이 $0$ 이므로 평�
 - [SIR 모형](sir-model.md)
 - [구성 모형](configuration-model.md)
 - [접촉 과정](contact-process.md)
+- [Kesten–Stigum 정리](kesten-stigum-theorem.md)
 
 #probability #combinatorics #graph_theory
