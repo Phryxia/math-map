@@ -54,7 +54,7 @@ $C(u,v)=P(U\le u,V\le v)$ 는 $P(U\le u)=u$ 와 $P(V\le v)=v$ 보다 크지 않�
 
 $g$, $h$ 가 순증가 함수이면 $(g(X),h(Y))$ 의 코퓰라는 $(X,Y)$ 의 코퓰라와 같다. 수위를 미터에서 로그 미터로 바꿔도 순위가 그대로이므로 $(U,V)$ 가 바뀌지 않는다.
 
-그래서 순위로 정의한 상관계수는 코퓰라만으로 정해진다. Spearman 순위상관(Spearman's rho)과 Kendall 순위상관(Kendall's tau)은 다음이다.
+그래서 [순위상관](rank-correlation.md)은 코퓰라만으로 정해진다. Spearman 순위상관(Spearman's rho)과 Kendall 순위상관(Kendall's tau)은 다음이다.
 
 $$
 \rho_S=12\int_0^1\int_0^1C(u,v)\thinspace du\thinspace dv-3,\qquad\tau=4\thinspace\mathbb E\lbrack C(U,V)\rbrack-1

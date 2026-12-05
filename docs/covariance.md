@@ -127,8 +127,14 @@ $$
 
 ## 더 알아보기
 
+### 분포와 추정
+
 - [정규분포](normal-distribution.md)
+- [순위상관](rank-correlation.md)
 - [Hutchinson 대각합 추정량](hutchinson-trace-estimator.md)
+
+### 응용
+
 - [주성분 분석](principal-component-analysis.md)
 - [Wiener 필터](wiener-filter.md)
 - [평균-분산 포트폴리오](mean-variance-portfolio.md)
