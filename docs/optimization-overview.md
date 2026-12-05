@@ -176,6 +176,7 @@ graph TD
   - [잠재 게임](potential-games.md): 누구의 개선이든 함께 올리는 함수가 있는 게임, 유한 개선 성질과 순수전략 균형, 혼잡 게임과의 동치, 로그 선형 학습의 Gibbs 정상분포
 - [상관균형](correlated-equilibrium.md): 공통 신호를 보고 행동을 고르는 균형, 선형계획 표현과 후회 최소화의 수렴
   - [곱셈 가중치 절차](multiplicative-weights.md): 누적 손실의 지수로 가중치를 두는 온라인 절차, $O(\sqrt{T\log n})$ 후회 상한과 선형계획 근사해
+- [Shapley 값](shapley-value.md): 모든 도착 순서에서 늘린 가치를 평균한 협력 게임의 배분, 네 공리에 의한 유일성과 Harsanyi 배당, Bondareva–Shapley 의 핵 조건과 볼록 게임의 핵, 투표 권력 지수와 SHAP
 
 ## 최적 수송
 

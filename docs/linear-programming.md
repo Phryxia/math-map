@@ -144,5 +144,6 @@ $$
 - [확장 복잡도](extension-complexity.md)
 - [Balke–Pearl 경계](balke-pearl-bounds.md)
 - [기회 제약 계획법](chance-constrained-programming.md)
+- [Shapley 값](shapley-value.md)
 
 #optimization #linear_algebra #combinatorics #algorithms

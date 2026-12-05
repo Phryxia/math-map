@@ -100,5 +100,6 @@ U. Feige 는 덮기 함수의 최대화에서 $1-1/e$ 보다 큰 비율을 다�
 - [다모듈 다면체](polymatroids.md)
 - [영향력 최대화](influence-maximization.md)
 - [부분모듈 흐름](submodular-flows.md)
+- [Shapley 값](shapley-value.md)
 
 #optimization #combinatorics #machine_learning
