@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T00:57:27.240Z",
-  "nextSeq": 3648,
+  "savedAt": "2026-12-05T05:06:26.218Z",
+  "nextSeq": 3658,
   "items": [
     {
       "id": "0432e58a",
@@ -626,6 +626,14 @@
       "note": "2026-12-04 회차 local-time 의 Itô–Tanaka 공식 절에서, 여는 괄호 바로 뒤에 여는 달러가 오고 닫는 달러 바로 뒤에 닫는 괄호와 조사가 붙은 꼴(것(수식)이면)의 인라인 수식이 GitHub 렌더에서 글자로 나왔다. 수식 안에는 nu, rbrack, prime 과 이스케이프한 밑줄이 있었다. 4절 수식 검사 여섯과 render-check 는 통과했다. 수식을 괄호 밖의 독립 문장으로 옮겨 고쳤다(커밋 484b2a5). 원인이 괄호인지 수식 내용인지 가르지 못했다. 큐 259bccb6 의 GitHub 에서 깨지는 꼴 목록에 더해 판정한다.",
       "createdAt": "2026-12-04T16:39:18.052Z",
       "seq": 3636
+    },
+    {
+      "id": "a4ebcfca",
+      "title": "link-miss 가 확률론의 Stein 방정식을 행렬 Stein 방정식 문서로 보고하는 오탐",
+      "priority": 50,
+      "note": "2026-12-05 회차 기록. stein-equation.md 의 제목은 'Stein 방정식' 이지만 이산 Lyapunov 행렬 방정식 X-AXA*=C 다. stein-method 의 정규분포 Stein 방정식 f'(w)-wf(w)=h(w)-Eh(Z) 는 다른 개념인데 node dev/link-miss.mjs 가 stein-method:29 와 이를 쓰는 문서(fourth-moment-theorem, malliavin-calculus)를 미링크로 보고한다. 이 회차에 그 보고를 따라 링크를 넣었다가 커밋 66cf727 로 되돌렸다. 확률론 문서의 'Stein 방정식' 보고는 링크하지 않는다. 제목을 'Stein 행렬 방정식' 처럼 가르거나 link-miss 에 예외를 두는 것은 저장소 주인 판단.",
+      "createdAt": "2026-12-05T05:03:02.965Z",
+      "seq": 3655
     },
     {
       "id": "08e59419",
@@ -2620,12 +2628,12 @@
       "seq": 3634
     },
     {
-      "id": "5fbbf3f8",
-      "title": "local-time, bessel-processes, martingale-representation-theorem 의 후속 간선",
+      "id": "ac1a5d48",
+      "title": "local-time, bessel-processes, martingale-representation-theorem, martin-boundary 의 남은 후속",
       "priority": 11,
-      "note": "2026-12-04 회차에 세 문서를 새로 썼고 셋 다 리프다. local-time(국소 시간)과 martingale-representation-theorem 은 ito-integral 의 자식, bessel-processes 는 stochastic-differential-equations 의 자식이다. 모두 probability-overview 연속시간 갈래에 곁가지로 넣었다. 후속 후보: 반사 Brown 운동과 Skorokhod 문제, 반마팅게일 일반의 국소 시간, Malliavin 미분(stein-method 와 martingale-representation-theorem 의 Clark–Ocone 절이 이름만 쓴다), 후방 확률미분방정식, Cox–Ingersoll–Ross 모형(bessel-processes 활용 절), Doob h 변환. 저장소에 문서가 없음을 이 회차에 grep 으로 확인했다. 새 문서로 세우기 전에 12.5단계 검색을 다시 한다.",
-      "createdAt": "2026-12-04T16:43:58.011Z",
-      "seq": 3638
+      "note": "옛 5fbbf3f8. 2026-12-05 회차에 malliavin-calculus, doob-h-transform, martin-boundary 를 썼다. 남은 후보: 반사 Brown 운동과 Skorokhod 문제, semimartingale 일반의 국소 시간, 후방 확률미분방정식(martingale-representation-theorem 의 한 절로 있다, 별도 문서로 세울지 판단), Poisson 경계(martin-boundary 의 한 절, 군 위의 걷기와 Furstenberg 쪽으로 세울지 판단). Cox–Ingersoll–Ross 모형은 bessel-processes 활용 절에 문단으로 있다. 새 문서로 세우기 전에 12.5단계 검색을 다시 한다.",
+      "createdAt": "2026-12-05T05:00:54.383Z",
+      "seq": 3654
     },
     {
       "id": "09c81cac",
@@ -4596,14 +4604,6 @@
       "seq": 3629
     },
     {
-      "id": "11c1d268",
-      "title": "Malliavin 미적분",
-      "priority": 10,
-      "note": "#probability #analysis #functional_analysis. 부모 후보 martingale-representation-theorem(Clark–Ocone 절이 Malliavin 미분을 이름만 쓴다), gaussian-processes. stein-method 활용 절의 Nourdin–Peccati 4차 적률 정리도 이름만 쓴다. 2026-12-04 넷째 회차 12.5단계 검색에서 제목, 헤딩 없음 확인",
-      "createdAt": "2026-12-04T20:38:28.012Z",
-      "seq": 3639
-    },
-    {
       "id": "8d74811e",
       "title": "semimartingales 의 후속 간선",
       "priority": 10,
@@ -4612,20 +4612,28 @@
       "seq": 3640
     },
     {
-      "id": "e6bd5d56",
-      "title": "burkholder-davis-gundy-inequality 의 남은 후속 간선",
-      "priority": 10,
-      "note": "#probability #analysis. 옛 5e617383. 2026-12-04 넷째 회차에 rosenthal-inequality(부모 khintchine-inequality, burkholder-davis-gundy-inequality)를 썼다. 남은 후보: Burkholder 의 martingale 변환 부등식과 최적 상수 p*-1 을 주는 Burkholder 함수(BDG 성질 절이 한 문단으로 진술), Haar 계가 Lp 의 무조건 기저라는 정리(littlewood-paley 와 BDG 활용 절에서 이름만). 12.5단계 검색 먼저",
-      "createdAt": "2026-12-04T20:49:23.919Z",
-      "seq": 3642
-    },
-    {
       "id": "8c48956f",
       "title": "생존분석 축의 후속 (2026-12-04 넷째)",
       "priority": 10,
       "note": "#statistics #probability. 이 회차에 nelson-aalen-estimator(부모 doob-meyer-decomposition), kaplan-meier-estimator, log-rank-test(부모 nelson-aalen, hypothesis-testing), cox-proportional-hazards(부모 log-rank-test), competing-risks(부모 kaplan-meier-estimator), accelerated-failure-time(부모 kaplan-meier-estimator, cox-proportional-hazards)를 썼다. 남은 후보: Fine–Gray 부분분포 위험 모형(competing-risks 활용 절에 문단), 다중 상태 모형과 질병-사망 모형, Fleming–Harrington 가중 검정(log-rank-test 가중 판본 절), Schoenfeld 잔차, Weibull 분포(accelerated-failure-time 표에서 이름만). 12.5단계 검색 먼저",
       "createdAt": "2026-12-04T20:51:08.195Z",
       "seq": 3644
+    },
+    {
+      "id": "d9389c68",
+      "title": "schauder-bases·approximation-property 의 남은 후속",
+      "priority": 10,
+      "note": "#functional_analysis #probability. 옛 e6bd5d56, f076df11. 2026-12-05 회차에 schauder-bases(부모 banach-spaces, lp-spaces)와 approximation-property(부모 schauder-bases, compact-operators)를 썼다. 남은 후보: Burkholder 함수로 최적 상수 p*-1 을 증명하는 방법(burkholder-davis-gundy-inequality 의 '1 보다 큰 p' 절이 진술만), 무조건 기저가 있는 공간의 James 정리(c0 나 l1 을 부분공간으로 갖지 않으면 반사적), 핵 작용소와 Grothendieck 의 사영 텐서곱(approximation-property 활용 절의 대각합 항목). 12.5단계 검색 먼저",
+      "createdAt": "2026-12-05T04:56:54.356Z",
+      "seq": 3652
+    },
+    {
+      "id": "29305c47",
+      "title": "malliavin-calculus·breuer-major-theorem·hormander-theorem·chow-rashevskii-theorem 의 남은 후속",
+      "priority": 10,
+      "note": "#probability #analysis #differential_geometry. 2026-12-05 회차에 malliavin-calculus, fourth-moment-theorem, breuer-major-theorem, hormander-theorem, chow-rashevskii-theorem 을 썼다. 남은 후보: Rosenblatt 과정과 비중심 극한정리(breuer-major-theorem 의 장기 의존 절이 진술만, 부모 후보 breuer-major-theorem, self-similar-processes), 운동론적 Langevin 방정식(hormander-theorem 활용 절, 부모 후보 langevin-dynamics), Heisenberg 군과 Carnot–Carathéodory 거리(chow-rashevskii-theorem 활용 절, 부모 후보 chow-rashevskii-theorem, lie-groups). 12.5단계 검색 먼저",
+      "createdAt": "2026-12-05T05:06:16.611Z",
+      "seq": 3657
     },
     {
       "id": "dfb3e493",
