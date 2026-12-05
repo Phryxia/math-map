@@ -62,6 +62,24 @@ $$
 
 p-값들이 양의 회귀 의존(positive regression dependency on a subset, PRDS)을 만족하면 Benjamini–Hochberg 절차의 거짓 발견률은 여전히 $m_0\alpha/m$ 이하다. 의존 구조를 전혀 모르면 $\alpha$ 를 $\alpha/\sum_{j=1}^m j^{-1}$ 로 바꾸어 같은 절차를 쓴다. 이 절차를 Benjamini–Yekutieli 절차(Benjamini–Yekutieli procedure)라 한다.[^2] $\sum_{j\le m}j^{-1}$ 은 대략 $\log m$ 이다.
 
+## 국소 거짓 발견률
+
+검정 통계량 $z_1,\dots,z_m$ 을 다음 **두 집단 모형(two-groups model)** 의 표본으로 둔다. 각 가설은 확률 $\pi_0$ 로 귀무가설이 참이고 그때 $z$ 의 밀도가 $f_0$ 이며, 확률 $1-\pi_0$ 로 거짓이고 그때 밀도가 $f_1$ 이다. $z$ 의 주변밀도는 다음이다.
+
+$$
+f(z)=\pi_0f_0(z)+(1-\pi_0)f_1(z)
+$$
+
+[Bayes 정리](bayes.md)로 통계량이 $z$ 인 가설의 귀무가설이 참일 확률은 $\pi_0f_0(z)/f(z)$ 이고, 이것을 **국소 거짓 발견률(local false discovery rate)** $\mathrm{fdr}(z)$ 라 한다.[^3]
+
+통계량이 $z$ 이상인 가설을 모두 기각할 때 기각한 것 가운데 귀무가설이 참일 확률은 꼬리 면적으로 쓴 다음 값이다.
+
+$$
+\mathrm{Fdr}(z)=\frac{\pi_0\thinspace P_0(Z\ge z)}{P(Z\ge z)}=\frac{\int_z^\infty\mathrm{fdr}(t)f(t)\thinspace dt}{\int_z^\infty f(t)\thinspace dt}
+$$
+
+$\mathrm{Fdr}(z)$ 는 문턱 위 가설들의 $\mathrm{fdr}$ 를 평균한 것이고, $\mathrm{fdr}(z)$ 는 문턱에 걸린 가설 하나의 값이다. $\pi_0=1$ 로 두고 $P(Z\ge z)$ 를 문턱 위 통계량의 비율 $k/m$ 으로 바꾸면 $\mathrm{Fdr}(z)\le\alpha$ 는 $p_{(k)}\le k\alpha/m$ 이 되어 Benjamini–Hochberg 절차의 문턱과 같다. $f$ 는 $m$ 개의 통계량 전체로 추정하므로, 국소 거짓 발견률의 추정은 [경험 Bayes](empirical-bayes.md)다.
+
 # 활용
 
 - 유전자 수천 개의 발현 차이를 동시에 검정할 때, 가족별 오류율을 묶으면 문턱이 너무 작아진다. 거짓 발견률을 묶으면 기각한 유전자 목록 가운데 잘못 든 것의 비율을 $\alpha$ 이하로 두면서 더 많이 기각한다.
@@ -70,6 +88,7 @@ p-값들이 양의 회귀 의존(positive regression dependency on a subset, PRD
 
 [^1]: Yoav Benjamini, Yosef Hochberg, "Controlling the false discovery rate: a practical and powerful approach to multiple testing", *Journal of the Royal Statistical Society Series B* 57 (1995), 289–300.
 [^2]: Yoav Benjamini, Daniel Yekutieli, "The control of the false discovery rate in multiple testing under dependency", *Annals of Statistics* 29 (2001), 1165–1188.
+[^3]: Bradley Efron, *Large-Scale Inference: Empirical Bayes Methods for Estimation, Testing, and Prediction*, Cambridge University Press (2010), Chapter 5.
 
 # 연관 문서
 
