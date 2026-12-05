@@ -60,6 +60,7 @@ graph TD
       - [되먹임 선형화](feedback-linearization.md): 비선형 항을 입력으로 지워 닫힌 계를 선형계로 만드는 설계, 진자의 중력 항 지우기, Lie 미분과 상대 차수, 입출력 선형화와 영 동역학, 정규형, 최소 위상과 국소 안정화, Lie 괄호로 쓴 상태 선형화 조건
         - [미분 평탄성](differential-flatness.md): 상태와 입력이 한 출력과 그 도함수로 적히는 성질, 진자를 1 초에 옮기는 삼차식 궤적과 입력, 궤적 계획, 입력 하나일 때 되먹임 선형화와의 동치, 바퀴 달린 수레의 평탄 출력
   - [Perron–Frobenius 정리](perron-frobenius.md): 음이 아닌 행렬의 최대 고윳값이 단순하고 고유벡터가 양이라는 정리
+    - [Leslie 행렬](leslie-matrices.md): 나이대별 개체 수를 옮기는 행렬, Perron 근으로 정해지는 장기 성장률과 안정 나이 분포, Euler–Lotka 방정식
   - [거듭제곱법](power-iteration.md): 행렬을 거듭 곱해 절댓값이 가장 큰 고윳값의 고유벡터로 가는 반복, 고윳값 비의 수렴률, 이동 역반복과 부분공간 반복
   - [Gershgorin 원판 정리](gershgorin-circle-theorem.md): 고윳값이 대각성분 중심, 비대각 절댓값 합 반지름의 원판들 안에 있다는 정리, Levy–Desplanques 정리와 성분별 개수, 대각 닮음
 - [내적 공간](inner-product-spaces.md): 길이와 각도를 정하는 양의 정부호 쌍선형 형식
