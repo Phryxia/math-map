@@ -76,5 +76,6 @@ $$
 - [Buffon 의 바늘 문제](buffons-needle.md)
 - [Bertrand 역설](bertrand-paradox.md)
 - [Benford 법칙](benford-law.md)
+- [코퓰라](copulas.md)
 
 #probability #statistics

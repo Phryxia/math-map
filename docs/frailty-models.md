@@ -86,7 +86,7 @@ $$
 P(T_1\gt t_1,T_2\gt t_2)=\mathcal L\bigl(A_1(t_1)+A_2(t_2)\bigr)
 $$
 
-감마 취약성에서 주변 생존함수 $S_1$, $S_2$ 로 쓰면 다음 꼴이 나오고, 이것을 Clayton 모형(Clayton model)이라 한다.[^2]
+감마 취약성에서 주변 생존함수 $S_1$, $S_2$ 로 쓰면 두 주변 생존함수를 Clayton [코퓰라](copulas.md)로 묶은 다음 꼴이 나오고, 이것을 Clayton 모형(Clayton model)이라 한다.[^2]
 
 $$
 P(T_1\gt t_1,T_2\gt t_2)=\bigl(S_1(t_1)^{-\theta}+S_2(t_2)^{-\theta}-1\bigr)^{-1/\theta}

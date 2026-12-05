@@ -74,6 +74,7 @@ graph TD
   - [균등분포](uniform-distribution.md): 범위 안의 값이 똑같이 나오기 쉬운 분포, 역변환 표본추출과 확률 적분 변환, 순서통계량
     - [Buffon 의 바늘 문제](buffons-needle.md): 평행선 위에 던진 바늘이 선과 만날 확률 2ℓ/(πd), 긴 바늘과 격자, 곡선의 교차 횟수 기댓값과 Barbier 정리
     - [Bertrand 역설](bertrand-paradox.md): 무작위 현이 고르는 방법에 따라 1/3, 1/2, 1/4 의 확률을 주는 예, 직선의 불변 측도와 Jaynes 의 해법
+    - [코퓰라](copulas.md): 주변분포가 균등분포인 결합분포로 적은 의존 구조, Sklar 정리, Fréchet–Hoeffding 경계, 순위상관, Gauss 와 Clayton 코퓰라, 꼬리 의존
   - [Cauchy 분포](cauchy-distribution.md): 평균이 없는 두꺼운 꼬리의 분포, 표본평균이 같은 분포를 따르는 성질과 정규분포의 비
   - [로지스틱 분포](logistic-distribution.md): 분포함수가 S 자 곡선 1/(1+e⁻ˣ) 인 분포, 로그 오즈, 분산 π²/3, 정규분포와의 비교, Gumbel 분포의 차, 로그로지스틱 분포
 - [지수분포](exponential-distribution.md): 지난 시간이 앞으로의 확률을 바꾸지 않는 대기시간, 최솟값과 합의 분포
