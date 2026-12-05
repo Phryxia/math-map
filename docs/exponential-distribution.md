@@ -102,5 +102,6 @@ $$
 - [연속시간 Markov 연쇄](continuous-time-markov-chains.md)
 - [감마분포](gamma-distribution.md)
 - [Pareto 분포](pareto-distribution.md)
+- [Weibull 분포](weibull-distribution.md)
 
 #probability #statistics #analysis

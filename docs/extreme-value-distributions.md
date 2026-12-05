@@ -20,7 +20,7 @@ $X_1,\dots,X_n$ 이 독립이고 분포함수가 $F$ 이면 최댓값 $M_n=\max_
 
 - **Gumbel 분포(Gumbel distribution).** $\Lambda(x)=\exp(-e^{-x})$, $x\in\mathbb R$.
 - **Fréchet 분포(Fréchet distribution).** $\Phi_\alpha(x)=\exp(-x^{-\alpha})$, $x\gt 0$. $x\le 0$ 에서는 $0$ 이다.
-- **Weibull 분포(Weibull distribution).** $\Psi_\alpha(x)=\exp\bigl(-(-x)^{\alpha}\bigr)$, $x\le 0$. $x\gt 0$ 에서는 $1$ 이다.
+- **Weibull 분포(Weibull distribution).** $\Psi_\alpha(x)=\exp\bigl(-(-x)^{\alpha}\bigr)$, $x\le 0$. $x\gt 0$ 에서는 $1$ 이다. $\Psi_\alpha$ 를 따르는 확률변수의 부호를 바꾸면 수명 분포인 [Weibull 분포](weibull-distribution.md)가 나온다.
 
 세 꼴은 모수 $\xi\in\mathbb R$ 하나로 묶인다. $1+\xi x\gt 0$ 에서 정의한 **일반화 극값 분포(generalized extreme value distribution)** 는 다음이다.
 
@@ -77,5 +77,6 @@ $F$ 가 $\Phi_\alpha$ 의 끌림 영역에 드는 것은 모든 $x\gt 0$ 에서 
 
 - [일반화 Pareto 분포](generalized-pareto-distribution.md)
 - [정칙 변동](regular-variation.md)
+- [Weibull 분포](weibull-distribution.md)
 
 #probability #statistics
