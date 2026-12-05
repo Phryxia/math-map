@@ -62,7 +62,7 @@ $g$ 를 Hermite 전개의 각 항으로 나누면 $m$ 번째 항의 합은 Wiene
 
 $\rho(k)\sim c\thinspace k^{-\alpha}$ 이고 $0\lt\alpha q\lt 1$ 이면 조건이 깨진다. 이때 $N^{\alpha q/2-1}\sum_{j\le N}g(Y_j)$ 가 수렴하고, 극한은 $q=1$ 이면 정규분포, $q\ge 2$ 이면 정규분포가 아닌 $q$ 번째 혼돈의 분포다. 이것을 비중심 극한정리(non-central limit theorem)라 한다. Dobrushin–Major 와 Taqqu 가 증명했다[^3].
 
-$q=2$ 의 극한 분포를 Rosenblatt 분포(Rosenblatt distribution)라 한다. $\alpha q=1$ 이면 정규 극한이지만 정규화에 $\sqrt{N\log N}$ 이 필요하다.
+$q=2$ 의 극한 분포를 Rosenblatt 분포(Rosenblatt distribution)라 하고, 시간에 따른 극한이 [Rosenblatt 과정](rosenblatt-process.md)이다. $\alpha q=1$ 이면 정규 극한이지만 정규화에 $\sqrt{N\log N}$ 이 필요하다.
 
 # 활용
 
@@ -89,6 +89,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Rosenblatt 과정](rosenblatt-process.md)
 
 #probability #statistics #analysis

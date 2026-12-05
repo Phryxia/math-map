@@ -257,6 +257,7 @@ graph TD
     - [Malliavin 미적분](malliavin-calculus.md): 경로를 올렸을 때 확률변수가 바뀌는 비율인 Malliavin 미분과 그 수반인 Skorokhod 적분, Clark–Ocone 공식으로 구하는 보유량, Bouleau–Hirsch 밀도 판정법, Gauss 범함수의 정규 근사
       - [4차 적률 정리](fourth-moment-theorem.md): 고정된 Wiener 혼돈의 확률변수열이 정규분포로 갈 필요충분조건이 4차 적률이 3 으로 가는 것이라는 Nualart–Peccati 정리, Stein 방법과 Malliavin 미분으로 얻는 전변동거리의 상한, 여러 성분의 Peccati–Tudor 정리
         - [Breuer–Major 정리](breuer-major-theorem.md): 상관된 정상 Gauss 수열에 Hermite 순위 q 인 함수를 씌운 합이 상관의 q 제곱의 합이 유한할 때 정규분포를 따른다는 정리, 장기 의존의 비중심 극한과 분수 Brown 운동의 2차 변동
+          - [Rosenblatt 과정](rosenblatt-process.md): 장기 의존 Gauss 수열의 제곱 합이 가는 비정규 극한, 분수 Brown 운동과 같은 공분산의 두 번째 혼돈 자기유사 과정
       - [Hörmander 정리](hormander-theorem.md): 잡음 방향과 표류 방향의 Lie 괄호가 모든 방향을 채우면 2계 작용소가 저타원이고 확률미분방정식의 해가 매끄러운 밀도를 갖는다는 정리, 속도에만 잡음이 든 수레의 위치와 속도
 - [확률미분방정식](stochastic-differential-equations.md): 잡음 항이 들어간 미분방정식의 해와 그 밀도
   - [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md): 한 값 쪽으로 끌려 돌아오는 Gauss–Markov 과정, 해의 표현과 정상분포, 지수 감소 공분산

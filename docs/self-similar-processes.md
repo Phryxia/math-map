@@ -104,5 +104,6 @@ Brown 운동에서 $Y_t=e^{-t/2}B_{e^t}$ 의 공분산은 $e^{-(t+s)/2}e^{\min(s
 ## 더 알아보기
 
 - [재조정 범위 분석](rescaled-range.md)
+- [Rosenblatt 과정](rosenblatt-process.md)
 
 #probability #analysis #statistics
