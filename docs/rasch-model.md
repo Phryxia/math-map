@@ -77,7 +77,7 @@ $$
 - 시험 점수의 척도화. 서로 다른 문항으로 된 두 시험을 공통 문항으로 이어, 두 시험의 점수를 같은 능력 척도 위에 놓는다.
 - 컴퓨터 적응 검사. 수험자의 현재 능력 추정과 난이도가 가까운 문항을 다음 문항으로 내면 한 문항이 주는 정보 $F(1-F)$ 가 크다. 정보는 $\theta=b_i$ 에서 최댓값 $1/4$ 이다.
 - 설문 척도. 우울, 삶의 질 같은 설문 문항에 같은 모형을 쓰고, 응답이 세 단계 이상이면 문항마다 문턱을 여러 개 둔 판본을 쓴다.
-- 문항 반응 이론(item response theory)의 다른 모형은 문항마다 곡선의 기울기와 찍어서 맞힐 확률을 더한 것이다. 기울기를 문항마다 다르게 두면 총점이 더는 충분통계량이 아니다.
+- [문항 반응 이론](item-response-theory.md)의 다른 모형은 문항마다 곡선의 기울기와 찍어서 맞힐 확률을 더한 것이다. 기울기를 문항마다 다르게 두면 총점이 더는 충분통계량이 아니다.
 
 [^1]: G. Rasch, *Probabilistic Models for Some Intelligence and Attainment Tests*, Danish Institute for Educational Research (1960).
 [^2]: E. B. Andersen, "Asymptotic properties of conditional maximum-likelihood estimators", *Journal of the Royal Statistical Society Series B* 32 (1970), 283–301.
@@ -91,6 +91,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [문항 반응 이론](item-response-theory.md)
 
 #statistics #probability
