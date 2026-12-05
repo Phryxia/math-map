@@ -82,6 +82,6 @@ $y=\mathrm{He}\_n$ 은 $y''-xy'+ny=0$ 의 해다. 연산자 $L=d^2/dx^2-x\thinsp
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Breuer–Major 정리](breuer-major-theorem.md)
 
 #probability #analysis

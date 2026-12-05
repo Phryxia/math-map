@@ -245,7 +245,8 @@ graph TD
   - [국소 시간](local-time.md): 한 점 근처 띠에 머문 시간을 띠의 폭으로 나눈 극한, 반사된 Brown 운동을 확률적분과 국소 시간으로 나누는 Tanaka 공식, 점유 시간 공식과 Lévy 정리
   - [Martingale 표현 정리](martingale-representation-theorem.md): Brown 여과의 제곱적분 확률변수가 상수와 확률적분의 합이라는 정리, Clark–Ocone 공식과 Wiener 혼돈 전개, 완비 시장의 복제
     - [Malliavin 미적분](malliavin-calculus.md): 경로를 올렸을 때 확률변수가 바뀌는 비율인 Malliavin 미분과 그 수반인 Skorokhod 적분, Clark–Ocone 공식으로 구하는 보유량, Bouleau–Hirsch 밀도 판정법과 Hörmander 정리, Gauss 범함수의 정규 근사
-      - [4차 적률 정리](fourth-moment-theorem.md): 고정된 Wiener 혼돈의 확률변수열이 정규분포로 갈 필요충분조건이 4차 적률이 3 으로 가는 것이라는 Nualart–Peccati 정리, Stein 방법과 Malliavin 미분으로 얻는 전변동거리의 상한, Breuer–Major 정리
+      - [4차 적률 정리](fourth-moment-theorem.md): 고정된 Wiener 혼돈의 확률변수열이 정규분포로 갈 필요충분조건이 4차 적률이 3 으로 가는 것이라는 Nualart–Peccati 정리, Stein 방법과 Malliavin 미분으로 얻는 전변동거리의 상한, 여러 성분의 Peccati–Tudor 정리
+        - [Breuer–Major 정리](breuer-major-theorem.md): 상관된 정상 Gauss 수열에 Hermite 순위 q 인 함수를 씌운 합이 상관의 q 제곱의 합이 유한할 때 정규분포를 따른다는 정리, 장기 의존의 비중심 극한과 분수 Brown 운동의 2차 변동
 - [확률미분방정식](stochastic-differential-equations.md): 잡음 항이 들어간 미분방정식의 해와 그 밀도
   - [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md): 한 값 쪽으로 끌려 돌아오는 Gauss–Markov 과정, 해의 표현과 정상분포, 지수 감소 공분산
   - [기하 Brown 운동](geometric-brownian-motion.md): 변화가 현재 값에 비례하는 과정, 로그정규 해와 성장률의 σ²/2 감소, 지수 martingale

@@ -68,7 +68,7 @@ $F_k=(F_k^1,\dots,F_k^d)$ 의 각 성분이 고정된 차수의 혼돈에 들고
 
 # 활용
 
-- Breuer–Major 정리(Breuer–Major theorem). 상관이 $\rho(j)$ 인 정상 Gauss 수열 $Y_1,Y_2,\dots$ 와 Hermite 계수 가운데 처음으로 $0$ 이 아닌 것의 차수가 $q$ 인 함수 $g$ 에 대해, $\sum_j\vert\rho(j)\vert^q\lt\infty$ 이면 $\frac{1}{\sqrt N}\sum_{j\le N}g(Y_j)$ 가 정규분포로 간다. 혼돈마다 4차 적률 정리를 쓰고 합친다.
+- [Breuer–Major 정리](breuer-major-theorem.md). 상관이 $\rho(j)$ 인 정상 Gauss 수열 $Y_1,Y_2,\dots$ 와 Hermite 계수 가운데 처음으로 $0$ 이 아닌 것의 차수가 $q$ 인 함수 $g$ 에 대해, $\sum_j\vert\rho(j)\vert^q\lt\infty$ 이면 $\frac{1}{\sqrt N}\sum_{j\le N}g(Y_j)$ 가 정규분포로 간다. 혼돈마다 4차 적률 정리를 쓰고 합친다.
 - 분수 Brown 운동의 2차 변동. Hurst 지수 $H$ 인 분수 Brown 운동의 증분은 $\rho(j)\sim H(2H-1)j^{2H-2}$ 인 정상 Gauss 수열이다. 증분 제곱의 합은 $q=2$ 이므로 $\sum_j\rho(j)^2\lt\infty$, 곧 $H\lt 3/4$ 일 때 정규분포로 가는 요동을 갖는다. 이 결과로 $H$ 의 추정량의 극한분포를 구한다.
 - 무작위 장의 영점 집합. 무작위 구면조화함수의 영점 집합 길이처럼 Gauss 장의 범함수를 혼돈 전개하면 지배적인 혼돈 하나의 4차 적률로 정규 극한을 얻는다.
 
@@ -85,6 +85,6 @@ $F_k=(F_k^1,\dots,F_k^d)$ 의 각 성분이 고정된 차수의 혼돈에 들고
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Breuer–Major 정리](breuer-major-theorem.md)
 
 #probability #analysis
