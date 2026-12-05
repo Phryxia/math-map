@@ -65,6 +65,6 @@ $u$ 가 $\Omega$ 위의 분포이고 분포의 의미에서 $\Delta u=0$ 이면 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Hörmander 정리](hormander-theorem.md)
 
 #functional_analysis #analysis

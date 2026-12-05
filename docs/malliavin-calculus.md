@@ -148,7 +148,7 @@ $\gamma$ 가 거의 확실히 가역이면 $F$ 의 결합분포는 밀도를 갖
 
 ## Hörmander 정리의 확률적 증명
 
-Malliavin 은 [확률미분방정식](stochastic-differential-equations.md)의 해 $X_t$ 에 Malliavin 공분산 행렬을 써서, 벡터장들이 Hörmander 괄호 조건(Hörmander's bracket condition)을 만족하면 $X_t$ 가 매끄러운 밀도를 갖는다는 것을 증명했다[^1]. 괄호 조건은 확산 벡터장들과, 그것들과 표류 벡터장의 거듭된 Lie 괄호가 각 점에서 모든 방향을 생성한다는 조건이다. 그 밀도는 [Fokker–Planck 방정식](fokker-planck.md)의 해이므로, 이 결과로 편미분방정식의 준타원성 정리(hypoellipticity theorem)가 확률론의 방법으로 다시 증명된다.
+Malliavin 은 [확률미분방정식](stochastic-differential-equations.md)의 해 $X_t$ 에 Malliavin 공분산 행렬을 써서, 벡터장들이 [Hörmander 정리](hormander-theorem.md)의 괄호 조건을 만족하면 $X_t$ 가 매끄러운 밀도를 갖는다는 것을 증명했다[^1]. 괄호 조건은 확산 벡터장들과, 그것들과 표류 벡터장의 거듭된 Lie 괄호가 각 점에서 모든 방향을 생성한다는 조건이다. 그 밀도는 [Fokker–Planck 방정식](fokker-planck.md)의 해이므로, 이 결과로 편미분방정식의 준타원성 정리(hypoellipticity theorem)가 확률론의 방법으로 다시 증명된다.
 
 ## 옵션 민감도의 계산
 
@@ -178,5 +178,6 @@ $n\ge 2$ 를 고정하고 $F_k$ 가 $n$ 번째 혼돈에 들고 $\mathbb E F_k^2
 ## 더 알아보기
 
 - [4차 적률 정리](fourth-moment-theorem.md)
+- [Hörmander 정리](hormander-theorem.md)
 
 #probability #analysis #functional_analysis
