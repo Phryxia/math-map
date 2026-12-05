@@ -162,7 +162,7 @@ $$
 
 ## 4차 적률 정리
 
-$n\ge 2$ 를 고정하고 $F_k$ 가 $n$ 번째 혼돈에 들고 $\mathbb E F_k^2\to 1$ 이면, $F_k$ 가 표준정규분포로 분포수렴할 필요충분조건은 $\mathbb E F_k^4\to 3$ 이다. 이것이 Nualart–Peccati 의 4차 적률 정리(fourth moment theorem)다[^4]. Nourdin 과 Peccati 는 [Stein 방정식](stein-equation.md)과 Malliavin 미분을 결합해 $F$ 와 정규분포의 [전변동거리](total-variation-distance.md)를 $\sqrt{\mathbb E F^4-3}$ 의 상수배로 위에서 눌렀다.
+$n\ge 2$ 를 고정하고 $F_k$ 가 $n$ 번째 혼돈에 들고 $\mathbb E F_k^2\to 1$ 이면, $F_k$ 가 표준정규분포로 분포수렴할 필요충분조건은 $\mathbb E F_k^4\to 3$ 이다. 이것이 Nualart–Peccati 의 [4차 적률 정리](fourth-moment-theorem.md)다[^4]. Nourdin 과 Peccati 는 [Stein 방정식](stein-equation.md)과 Malliavin 미분을 결합해 $F$ 와 정규분포의 [전변동거리](total-variation-distance.md)를 $\sqrt{\mathbb E F^4-3}$ 의 상수배로 위에서 눌렀다.
 
 [^1]: P. Malliavin, "Stochastic calculus of variation and hypoelliptic operators", Proceedings of the International Symposium on Stochastic Differential Equations (Kyoto, 1976), Wiley (1978), 195–263.
 [^2]: D. Nualart, *The Malliavin Calculus and Related Topics*, 2nd ed., Springer (2006), §2.1.
@@ -177,6 +177,6 @@ $n\ge 2$ 를 고정하고 $F_k$ 가 $n$ 번째 혼돈에 들고 $\mathbb E F_k^2
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [4차 적률 정리](fourth-moment-theorem.md)
 
 #probability #analysis #functional_analysis
