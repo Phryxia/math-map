@@ -138,6 +138,6 @@ $Q$ 가 $P$ 와 동치인 확률측도이면 $P$ 아래의 semimartingale 은 $Q
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [확률 지수](stochastic-exponential.md)
 
 #probability #analysis #measure_theory
