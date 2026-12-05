@@ -58,7 +58,7 @@ $\lbrace\sigma_v\rbrace$ 는 나무 위의 경계 조건 없는 [Ising 모형](i
 
 # 활용
 
-- 확률적 블록 모형의 검출 문턱. 정점 $n$ 개를 두 무리로 나누고 같은 무리 안의 정점 쌍은 확률 $a/n$, 다른 무리 사이는 $b/n$ 으로 이은 무작위 그래프에서, 정점 하나의 근방은 평균 자녀 수 $d=(a+b)/2$ 이고 $\lambda=(a-b)/(a+b)$ 인 전파를 가진 나무와 비슷하다. 무리를 우연보다 잘 가를 수 있는 문턱이 $d\lambda^2=1$, 곧 $(a-b)^2=2(a+b)$ 다[^6].
+- [확률적 블록 모형](stochastic-block-model.md)의 검출 문턱. 정점 $n$ 개를 두 무리로 나누고 같은 무리 안의 정점 쌍은 확률 $a/n$, 다른 무리 사이는 $b/n$ 으로 이은 무작위 그래프에서, 정점 하나의 근방은 평균 자녀 수 $d=(a+b)/2$ 이고 $\lambda=(a-b)/(a+b)$ 인 전파를 가진 나무와 비슷하다. 무리를 우연보다 잘 가를 수 있는 문턱이 $d\lambda^2=1$, 곧 $(a-b)^2=2(a+b)$ 다[^6].
 - 계통수 복원. 공통 조상의 서열이 계통수를 따라 돌연변이를 겪으며 전해진다고 보면, 잎의 서열만으로 나무를 복원하는 데 필요한 서열 길이가 재구성 문턱의 어느 쪽인지에 따라 잎 수의 로그 규모와 다항식 규모로 갈린다[^7].
 
 [^1]: H. Kesten, B. P. Stigum, *Additional limit theorems for indecomposable multidimensional Galton–Watson processes*, Ann. Math. Statist. **37** (1966), 1463–1481.
@@ -84,6 +84,6 @@ $\lbrace\sigma_v\rbrace$ 는 나무 위의 경계 조건 없는 [Ising 모형](i
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [확률적 블록 모형](stochastic-block-model.md)
 
 #probability #information_theory #graph_theory

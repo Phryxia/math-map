@@ -113,6 +113,7 @@ $$
 
 - [침투](percolation.md)
 - [구성 모형](configuration-model.md)
+- [확률적 블록 모형](stochastic-block-model.md)
 
 ### 확률의 계산과 문제
 

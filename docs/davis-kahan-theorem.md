@@ -83,7 +83,7 @@ $$
 # 활용
 
 - [주성분 분석](principal-component-analysis.md). 표본 공분산행렬 $S$ 의 첫 주성분과 모공분산행렬 $\Sigma$ 의 첫 주성분 사이의 각은 $\sin\theta\le 2\Vert S-\Sigma\Vert\_2/(\lambda_1-\lambda_2)$ 이다. $\Vert S-\Sigma\Vert\_2$ 가 표본 수 $N$ 에 대해 $\sqrt{p/N}$ 규모로 줄면 주성분의 방향도 그 속도로 수렴한다.
-- 스펙트럼 군집. [Laplacian 행렬](graph-laplacian.md)이나 인접행렬의 처음 $k$ 개 고유벡터로 정점을 묶을 때, 관측한 그래프와 기댓값 그래프의 행렬 차이로 고유공간의 기울기를 잡아 잘못 묶인 정점의 수를 센다. 확률적 블록 모형(stochastic block model)의 군집 복원이 이 계산을 쓴다.
+- 스펙트럼 군집. [Laplacian 행렬](graph-laplacian.md)이나 인접행렬의 처음 $k$ 개 고유벡터로 정점을 묶을 때, 관측한 그래프와 기댓값 그래프의 행렬 차이로 고유공간의 기울기를 잡아 잘못 묶인 정점의 수를 센다. [확률적 블록 모형](stochastic-block-model.md)(stochastic block model)의 군집 복원이 이 계산을 쓴다.
 - 고유벡터 계산의 정확도. 후방 안정인 알고리즘이 계산한 고유벡터는 $\Vert\delta A\Vert\_2\le Cu\Vert A\Vert\_2$ 인 $A+\delta A$ 의 정확한 고유벡터이므로, 각 오차가 $Cu\Vert A\Vert\_2/\delta$ 규모다. 간격이 작은 고윳값의 고유벡터는 덜 정확하게 계산된다.
 - [행렬 완성](matrix-completion.md). 관측한 성분으로 만든 행렬의 처음 $r$ 개 특이벡터가 참 행렬의 특이부분공간에 가깝다는 것을 Wedin 정리로 보이고, 이것을 반복 알고리즘의 초기값으로 쓴다.
 

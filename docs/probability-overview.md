@@ -221,6 +221,7 @@ graph TD
         - [스펙트럼 독립성](spectral-independence.md): 한 정점의 상태가 다른 정점의 확률을 바꾸는 정도를 모은 영향 행렬의 가장 큰 고윳값 조건, 세 정점 경로의 고윳값 2/3, 국소에서 전역으로 가는 다항식 혼합, 유일성 문턱 아래의 단단한 알갱이 모형, O(n log n) 최적 혼합
       - [Barvinok 보간법](barvinok-interpolation.md): 분배함수의 로그를 원점에서 전개해 앞 계수 몇 개로 근사하는 방법, 영점까지의 거리로 정해지는 절단 오차, 다항식 사상으로 원판 밖의 점에 닿기, Patel–Regts 의 계수 계산, Scott–Sokal 원판과 Peters–Regts 의 영점 없는 근방
     - [나무 위의 재구성 문제](tree-reconstruction.md): 잡음 섞여 전해진 깊은 세대의 값으로 뿌리를 맞히는 문제, 다수결이 통하는 Kesten–Stigum 경계 dλ²>1 과 확률적 블록 모형의 검출 문턱
+      - [확률적 블록 모형](stochastic-block-model.md): 무리 안과 밖의 간선 확률이 다른 무작위 그래프, 검출 문턱 (a-b)²>2(a+b) 와 완전 복원 문턱, 비역행 행렬의 스펙트럼 방법
   - [최초 통과 침투](first-passage-percolation.md): 변마다 무작위 통과 시간을 준 격자의 최소 통과 시간, 시간 상수의 존재와 Cox–Durrett 모양 정리
   - [방향 있는 침투](directed-percolation.md): 변을 아래로만 지나는 침투, 깊이 n 까지의 길 수로 얻는 임계 확률의 하한 1/2 와 Peierls 논법의 상한 1 미만, 젖은 영역의 쐐기 꼴 확산 속도, 임계점에서의 소멸, 접촉 과정의 이산판. 접촉 과정을 먼저 읽으면 관계 절이 바로 읽힌다
   - [Cardy 공식](cardy-formula.md): 육각형 칸의 임계 침투에서 두 경계 호를 잇는 확률의 극한, 교차비의 초기하 함수 꼴, 정삼각형에서 변 위 길이의 비가 되는 Carleson 꼴, Smirnov 의 등각 불변성 증명
