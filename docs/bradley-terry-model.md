@@ -125,5 +125,6 @@ $s_i=10^{R_i/400}$ 로 두면 이것은 Bradley–Terry 모형의 이길 확률�
 ## 더 알아보기
 
 - [Plackett–Luce 모형](plackett-luce-model.md)
+- [Rasch 모형](rasch-model.md)
 
 #statistics #probability #machine_learning
