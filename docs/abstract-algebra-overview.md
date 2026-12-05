@@ -46,6 +46,7 @@ graph TD
   - [정규화군](normalizer.md): 부분집합을 켤레로 보존하는 부분군과 N/C 정리
   - [군의 Cauchy 정리](cauchy-theorem-groups.md): 위수를 나누는 소수 p 마다 위수 p 인 원소가 있다는 정리, 곱이 항등원인 줄을 돌리는 McKay 의 증명
   - [순종군](amenable-groups.md): 불변 평균을 갖는 군, Følner 조건과 역설적 분해의 부재
+    - [Kesten 판정](kesten-criterion.md): 대칭 걷기의 제자리 확률이 지수적으로 줄지 않는 것과 순종성의 동치, 전이 작용소의 노름, 증가에서 오는 아래 한계, 정칙 나무의 2√(d−1)/d
   - [Haagerup 성질](haagerup-property.md): 무한원에서 0 으로 가는 양의 정부호 함수로 1 을 근사하는 군, 고유 아핀 등거리 작용과 성질 (T) 와의 배타
 - [Sylow 정리](sylow-theorems.md): 소수 거듭제곱 차수 부분군의 존재와 개수
   - [Frattini 부분군](frattini-subgroup.md): 극대 부분군의 교집합이자 비생성원의 모임, 유한군에서의 멱영성, p 군의 최소 생성원 수를 주는 Burnside 기저 정리

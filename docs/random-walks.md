@@ -157,10 +157,16 @@ $$
 
 ## 더 알아보기
 
+### 그래프 위의 걷기
+
 - [초특이 동종사상 그래프](supersingular-isogeny-graphs.md)(supersingular isogeny Diffie–Hellman)
 - [균등 신장트리](uniform-spanning-tree.md)
 - [양자 걸음](quantum-walks.md)
-- [Sparre Andersen 정리](sparre-andersen-theorem.md)
 - [He–Schramm 정리](he-schramm-theorem.md)
+
+### 수직선과 군 위의 걷기
+
+- [Sparre Andersen 정리](sparre-andersen-theorem.md)
+- [Kesten 판정](kesten-criterion.md)
 
 #probability #graph_theory
