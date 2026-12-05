@@ -122,5 +122,6 @@ $\lbrace -1,1\rbrace^n$ 위의 함수 $f$ 에 대해 분산은 좌표마다의 �
 ## 더 알아보기
 
 - [로그 Sobolev 부등식](log-sobolev-inequality.md)
+- [저강압성](hypocoercivity.md)
 
 #analysis #functional_analysis #probability

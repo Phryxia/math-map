@@ -272,6 +272,7 @@ graph TD
   - [Fokker–Planck 방정식](fokker-planck.md): 해의 밀도가 만족하는 편미분방정식, 확률흐름과 정상분포, 세부균형
   - [평균장 게임](mean-field-games.md): 많은 참가자가 분포만 보고 행동을 고르는 게임의 균형, 가치함수와 밀도의 연립계, Lasry–Lions 단조성과 유일성
   - [Langevin 동역학](langevin-dynamics.md): 기울기 흐름에 열잡음을 더한 과정, Gibbs 측도 표본추출과 이산화 편향
+    - [저강압성](hypocoercivity.md): 감쇠가 속도에만 걸려도 위치까지 지수적으로 평형에 가는 성질, 교차항을 더한 수정 노름과 Villani 의 교환자 조건
   - [Freidlin–Wentzell 이론](freidlin-wentzell.md): 작은 잡음 확률미분방정식의 대편차, 작용범함수와 탈출 시간
   - [Wright–Fisher 확산](wright-fisher-diffusion.md): N 세대 단위로 잰 빈도의 확률미분방정식, Kimura 의 고정 확률과 돌연변이 하나의 2s, 중립 흡수 시간, Beta 정상분포와 Kingman 합류와의 쌍대성
 - [Girsanov 정리](girsanov.md): 측도변환으로 표류항을 바꾼다
