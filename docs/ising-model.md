@@ -130,5 +130,6 @@ Lee–Yang 정리(Lee–Yang theorem)는 다음 정리다. 강자성 Ising 모�
 - [Griffiths 부등식](griffiths-inequality.md)
 - [단단한 육각형 모형](hard-hexagon-model.md)
 - [Glauber 동역학](glauber-dynamics.md)
+- [나무 위의 재구성 문제](tree-reconstruction.md)
 
 #probability #combinatorics #graph_theory

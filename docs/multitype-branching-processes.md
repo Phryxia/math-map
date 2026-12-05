@@ -53,7 +53,7 @@ $$\lim_{n\to\infty}\frac{Z_n}{\rho^n}=W\thinspace v$$
 # 활용
 
 - 나이 구조가 있는 인구. 나이대를 형으로 두면 평균 행렬이 [Leslie 행렬](leslie-matrices.md)의 전치이고, $\rho$ 가 인구의 장기 성장률, $v$ 가 안정된 나이 분포다.
-- 나무 위의 재구성 문제. 뿌리의 상태를 형으로 두고 자식에게 상태가 [Markov 연쇄](markov-chains.md)로 전해지는 과정에서, 형의 비율의 흔들림이 $\rho^n$ 에 비해 사라지는지가 Kesten–Stigum 경계를 정한다.
+- [나무 위의 재구성 문제](tree-reconstruction.md). 뿌리의 상태를 형으로 두고 자식에게 상태가 [Markov 연쇄](markov-chains.md)로 전해지는 과정에서, 형의 비율의 흔들림이 $\rho^n$ 에 비해 사라지는지가 Kesten–Stigum 경계를 정한다.
 - 감염병 모형. 집단을 나이나 접촉 정도로 나누어 형으로 두면 평균 행렬의 $\rho$ 가 기초 재생산수이고, $\rho\le 1$ 이면 유행이 소멸한다.
 
 [^1]: T. E. Harris, *The Theory of Branching Processes*, Springer (1963), 2 장.
@@ -69,6 +69,6 @@ $$\lim_{n\to\infty}\frac{Z_n}{\rho^n}=W\thinspace v$$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [나무 위의 재구성 문제](tree-reconstruction.md)
 
 #probability #linear_algebra #combinatorics
