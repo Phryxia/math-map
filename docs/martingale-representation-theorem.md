@@ -68,7 +68,7 @@ $$
 H_t=\mathbb E\lbrack D_tF\mid\mathcal F_t\rbrack
 $$
 
-$D_tF$ 는 Malliavin 미분(Malliavin derivative)이다. 매끄러운 함수 $\varphi$ 로 $F=\varphi(B_{t_1},\dots,B_{t_n})$ 이면 $D_tF$ 는 $t\le t_i$ 인 $i$ 에 대한 편미분 $\partial_i\varphi(B_{t_1},\dots,B_{t_n})$ 의 합이다.
+$D_tF$ 는 [Malliavin 미적분](malliavin-calculus.md)의 Malliavin 미분(Malliavin derivative)이다. 매끄러운 함수 $\varphi$ 로 $F=\varphi(B_{t_1},\dots,B_{t_n})$ 이면 $D_tF$ 는 $t\le t_i$ 인 $i$ 에 대한 편미분 $\partial_i\varphi(B_{t_1},\dots,B_{t_n})$ 의 합이다.
 
 $F=B_1^2$ 이면 $D_tF=2B_1$ 이고 $H_t=\mathbb E\lbrack 2B_1\mid\mathcal F_t\rbrack=2B_t$ 다. $F=e^{B_1}$ 이면 $D_tF=e^{B_1}$ 이고 $H_t=e^{B_t+(1-t)/2}$ 다. 두 값이 직관 절의 계산과 같다.
 
@@ -104,6 +104,6 @@ $\mathbb Q$ 가 $\Pr$ 와 동치인 확률측도이면 밀도 martingale $Z_t=\m
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Malliavin 미적분](malliavin-calculus.md)
 
 #probability #analysis #measure_theory

@@ -92,7 +92,7 @@ $$
 
 - Poisson 근사. [Poisson 분포](poisson-distribution.md)의 Stein 작용소는 $(\mathcal Af)(k)=\lambda f(k+1)-kf(k)$ 다. 같은 절차로 약하게 의존하는 지시함수 합의 분포와 Poisson 분포의 [전변동거리](total-variation-distance.md)를 위에서 누르는 것이 Chen–Stein 방법(Chen–Stein method)이다.
 - 무작위 그래프. [Erdős–Rényi 랜덤 그래프](erdos-renyi-graphs.md)에서 삼각형의 개수가 정규분포나 Poisson 분포에 가까운 정도를 Stein 방법으로 정량화한다.
-- Malliavin 계산. Nourdin 과 Peccati 는 Gauss 공간의 다중 적분에서 Stein 방정식을 Malliavin 미분(Malliavin derivative)과 결합해, 4 차 적률이 $3$ 으로 가는 것만으로 정규 수렴이 따라오는 4 차 적률 정리(fourth moment theorem)에 거리 상한을 붙였다[^3].
+- [Malliavin 미적분](malliavin-calculus.md). Nourdin 과 Peccati 는 Gauss 공간의 다중 적분에서 Stein 방정식을 Malliavin 미분(Malliavin derivative)과 결합해, 4 차 적률이 $3$ 으로 가는 것만으로 정규 수렴이 따라오는 4 차 적률 정리(fourth moment theorem)에 거리 상한을 붙였다[^3].
 
 [^1]: C. Stein, *A bound for the error in the normal approximation to the distribution of a sum of dependent random variables*, Proc. Sixth Berkeley Symp. Math. Statist. Prob. 2 (1972), 583–602.
 [^2]: L. H. Y. Chen, L. Goldstein, Q.-M. Shao, *Normal Approximation by Stein's Method*, Springer (2011), Ch. 2–3.
