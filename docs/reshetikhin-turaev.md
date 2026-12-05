@@ -157,7 +157,7 @@ $$
 
 이고, 그 결과 $S^3$ 안의 매듭 $K$ 에 대한 라벨 1 불변량이 Jones 다항식 $V_K(t)$ 를 $t=q$ 에서 평가한 값이 된다. 상태합으로 구하는 왼손 삼엽매듭의 $V(t)=-t^{-4}+t^{-3}+t^{-1}$ 을 이 1 의 거듭제곱근에서 평가한 수가 곧 $\mathrm{SU}(2)\_k$ 의 불변량이다.
 
-라벨을 $n$ 으로 올리면 색 Jones 다항식이 나오고, $\mathfrak{sl}\_N$ 을 쓰면 HOMFLY(Hoste–Ocneanu–Millett–Freyd–Lickorish–Yetter), 직교·심플렉틱 계열에서는 Kauffman 다항식이 나온다. Jones 다항식은 모든 $k$ 에서의 라벨 1 값을 다항식 하나로 묶은 것이고, 3 차원 다양체 불변량은 같은 구성을 수술로 확장한 것이다.
+라벨을 $n$ 으로 올리면 색 Jones 다항식이 나오고, $\mathfrak{sl}\_N$ 을 쓰면 [HOMFLY](homfly-polynomial.md)(Hoste–Ocneanu–Millett–Freyd–Lickorish–Yetter), 직교·심플렉틱 계열에서는 Kauffman 다항식이 나온다. Jones 다항식은 모든 $k$ 에서의 라벨 1 값을 다항식 하나로 묶은 것이고, 3 차원 다양체 불변량은 같은 구성을 수술로 확장한 것이다.
 
 ## 계산 복잡도
 

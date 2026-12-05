@@ -188,6 +188,7 @@ graph TD
   - [Alexander 다항식](alexander-polynomial.md): Seifert 곡면 위 곡선의 꼬임수로 만든 행렬의 행렬식, Conway 관계와 종수의 하한
     - [올이 있는 매듭](fibered-knots.md): 여집합이 원 위의 곡면다발인 매듭, 올 곡면과 모노드로미, 모노드로미의 특성다항식인 Alexander 다항식과 5₂ 의 판정, Stallings 올화 정리, 8자 매듭, Nielsen–Thurston 분류와 여집합의 기하
   - [땋임군](braid-groups.md): 가닥을 꼬는 조작이 이루는 유한표시군
+  - [HOMFLY 다항식](homfly-polynomial.md): 교차점 하나를 바꾸는 skein 관계 하나로 정해지는 두 변수 링크 다항식, Hecke 대수의 Ocneanu 대각합, Jones 와 Alexander 특수화, 거울상 공식과 땋임 지표의 Morton–Franks–Williams 하계
   - [Khovanov 호몰로지](khovanov-homology.md): 상태합을 사슬복합체로 올려 얻는 매듭 불변량
   - [매듭 콩코던스](knot-concordance.md): 4 차원 공 안의 고리면으로 매듭을 묶는 동치관계와 그 군, 부호수와 Fox–Milnor 조건, 위상적 슬라이스와 매끄러운 슬라이스의 차이
 - [원환면 매듭](torus-knots.md): 원환면 위 류 (p, q) 의 곧은 고리가 만드는 매듭, 삼엽매듭 T₂,₃, Seifert–van Kampen 으로 계산한 매듭군, Alexander 다항식의 닫힌 식, 종수와 풀기 수 (p−1)(q−1)/2
