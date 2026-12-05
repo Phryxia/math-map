@@ -162,5 +162,6 @@ function shapleySample(n, v, m) {
 ## 더 알아보기
 
 - [Banzhaf 지수](banzhaf-index.md)
+- [Nucleolus](nucleolus.md)
 
 #optimization #combinatorics #machine_learning
