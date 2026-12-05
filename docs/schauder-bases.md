@@ -56,7 +56,7 @@ $$
 
 Schauder 기저가 있는 공간은 분리 가능하다. 계수가 유리수인 유한합 전체가 셀 수 있는 조밀 집합이다. 직관 절의 $\ell^\infty$ 는 분리 가능하지 않으므로 어떤 Schauder 기저도 갖지 않는다.
 
-모든 분리 가능한 Banach 공간이 Schauder 기저를 갖는지는 Banach 가 물은 기저 문제(basis problem)였다. Enflo 는 근사 성질(approximation property)이 없는 분리 가능한 Banach 공간을 만들어 부정적으로 답했다[^2]. Schauder 기저가 있는 공간은 근사 성질을 가지므로 그 공간은 기저가 없다.
+모든 분리 가능한 Banach 공간이 Schauder 기저를 갖는지는 Banach 가 물은 기저 문제(basis problem)였다. Enflo 는 [근사 성질](approximation-property.md)이 없는 분리 가능한 Banach 공간을 만들어 부정적으로 답했다[^2]. Schauder 기저가 있는 공간은 근사 성질을 가지므로 그 공간은 기저가 없다.
 
 ## Haar 계
 
@@ -96,6 +96,6 @@ $1\lt p\lt\infty$ 에서 삼각함수계 $e^{inx}$ 를 $0,1,-1,2,-2,\dots$ 의 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [근사 성질](approximation-property.md)
 
 #functional_analysis #analysis #probability

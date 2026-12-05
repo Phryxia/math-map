@@ -103,6 +103,7 @@ graph TD
   - [Fredholm 작용소](fredholm-operators.md) — 핵과 여핵이 유한차원인 작용소. 지표가 연속 변형에 불변이다
   - [콤팩트 작용소](compact-operators.md) — 유계집합의 상이 상대콤팩트인 작용소. 자기수반이면 고유벡터 기저가 있고 Fredholm 대안이 성립한다
   - [Nyström 법](nystrom-method.md) — 적분방정식의 적분을 구적 합으로 바꾸어 마디의 연립방정식으로 푸는 방법. 오차가 피적분함수의 구적 오차와 같은 차수로 준다
+  - [근사 성질](approximation-property.md) — 콤팩트 집합 위에서 항등사상을 유한 계수 작용소로 근사하는 성질. 콤팩트 작용소가 유한 계수 작용소의 극한이라는 것과의 동치, Enflo 의 반례, Schauder 기저와의 관계, 대각합의 정의
   - [Schatten 아이디얼](schatten-ideals.md) — 특이값의 감소 속도로 가른 콤팩트 작용소의 아이디얼. 대각합과 행렬식이 정의되는 범위를 정한다
   - [Lidskii 정리](lidskii-theorem.md) — 대각합류 작용소의 대각합이 대수적 중복도로 센 고윳값의 합이라는 정리. 고윳값이 없는 가중 이동, Weyl 부등식, Hadamard 인수분해로 하는 증명, Volterra 작용소
   - [Fredholm 행렬식](fredholm-determinant.md) — 대각합 유한 작용소의 행렬식. 적분방정식의 해와 결정점과정에 쓴다
