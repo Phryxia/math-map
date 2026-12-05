@@ -34,7 +34,7 @@ $$\sum_{i=1}^k f_i\thinspace\ell_i\thinspace\lambda^{-i}=1$$
 
 ## 안정 나이 분포의 식
 
-$w_1=1$ 로 두면 $w_i=\ell_i\lambda^{1-i}$ 다. $Lw=\lambda w$ 의 아래 행들이 $s_iw_i=\lambda w_{i+1}$ 이기 때문이다. 직관 절에서는 $w=(1,1/4)$, 곧 $4:1$ 이다.
+$Lw=\lambda w$ 의 아래 행들은 $s_iw_i=\lambda w_{i+1}$ 이므로, $w_1=1$ 로 두면 $w_i=\ell_i\lambda^{1-i}$ 다. 직관 절에서는 $w=(1,1/4)$, 곧 $4:1$ 이다.
 
 # 활용
 
