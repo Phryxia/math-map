@@ -161,6 +161,6 @@ function shapleySample(n, v, m) {
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Banzhaf 지수](banzhaf-index.md)
 
 #optimization #combinatorics #machine_learning

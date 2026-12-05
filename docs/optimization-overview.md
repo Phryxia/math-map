@@ -177,6 +177,7 @@ graph TD
 - [상관균형](correlated-equilibrium.md): 공통 신호를 보고 행동을 고르는 균형, 선형계획 표현과 후회 최소화의 수렴
   - [곱셈 가중치 절차](multiplicative-weights.md): 누적 손실의 지수로 가중치를 두는 온라인 절차, $O(\sqrt{T\log n})$ 후회 상한과 선형계획 근사해
 - [Shapley 값](shapley-value.md): 모든 도착 순서에서 늘린 가치를 평균한 협력 게임의 배분, 네 공리에 의한 유일성과 Harsanyi 배당, Bondareva–Shapley 의 핵 조건과 볼록 게임의 핵, 투표 권력 지수와 SHAP
+  - [Banzhaf 지수](banzhaf-index.md): 다른 사람이 동전으로 찬반을 정할 때 내 표가 결과를 가르는 확률, Shapley–Shubik 지수와의 가중치 차이, Dubey–Shapley 특징짓기, 권력이 없는 의석과 Penrose 제곱근 법칙
 
 ## 최적 수송
 
