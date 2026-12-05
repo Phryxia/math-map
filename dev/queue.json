@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T16:56:18.555Z",
-  "nextSeq": 3683,
+  "savedAt": "2026-12-05T20:54:14.852Z",
+  "nextSeq": 3687,
   "items": [
     {
       "id": "c594bc27",
@@ -4634,6 +4634,14 @@
       "note": "#probability #optimization. 2026-12-05 셋째 회차에 branching-random-walk, branching-brownian-motion, random-binary-search-trees, tree-reconstruction, fictitious-play 를 썼다. 남은 후보: 분지 무작위 걷기의 미분 martingale(Biggins–Kyprianou 2004, 출처 확인 먼저), 분지 Brown 운동의 극값 과정(Arguin–Bovier–Kistler, Aïdékon–Berestycki–Brunet–Shi 2013, 출처 확인 먼저). 12.5 단계 검색 먼저. 같은 회차에 stochastic-block-model, potential-games 도 썼다.",
       "createdAt": "2026-12-05T16:56:09.316Z",
       "seq": 3682
+    },
+    {
+      "id": "4b669022",
+      "title": "협력 게임 축의 후속: 안정 집합, 협상 집합과 kernel",
+      "priority": 10,
+      "note": "#optimization #combinatorics. 2026-12-05 회차에 shapley-value, banzhaf-index, nash-bargaining-solution, nucleolus, shapley-folkman-lemma 를 썼다. 후보: (a) von Neumann–Morgenstern 안정 집합(stable set), 부모 shapley-value, Lucas 의 안정 집합이 없는 10 인 게임. (b) Aumann–Maschler 협상 집합과 Davis–Maschler kernel, 부모 nucleolus, nucleolus 가 kernel 에 속한다는 것. 2026-12-05 에 제목 grep 으로 저장소에 없음을 확인했으나 원어 grep 은 쓰기 전에 다시 한다.",
+      "createdAt": "2026-12-05T20:54:14.390Z",
+      "seq": 3686
     },
     {
       "id": "dfb3e493",
