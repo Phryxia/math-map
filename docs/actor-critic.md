@@ -86,7 +86,7 @@ $$
 
 $\sum_t\alpha_t=\sum_t\beta_t=\infty$, $\sum_t(\alpha_t^2+\beta_t^2)\lt\infty$, $\alpha_t/\beta_t\to 0$ 이면 모수열이 $J$ 의 정류점 집합으로 수렴한다[^2].
 
-증명의 요지. $\alpha_t/\beta_t\to 0$ 이면 비평자의 시간 스케일에서 행위자가 멈춘 것으로 보이므로, 비평자는 고정된 $\theta$ 에 대한 가치를 푸는 [확률근사](stochastic-approximation.md)가 되어 $V_w\to V^{\pi_\theta}$ 로 간다. 행위자의 시간 스케일에서는 비평자가 이미 수렴한 값을 내놓으므로 갱신이 참 기울기에 평균 $0$ 인 잡음을 더한 것이 된다. 두 시간 스케일(two-timescale)을 가진 확률근사의 수렴 정리가 이 분리를 정당화한다[^3].
+증명의 요지. $\alpha_t/\beta_t\to 0$ 이면 비평자의 시간 스케일에서 행위자가 멈춘 것으로 보이므로, 비평자는 고정된 $\theta$ 에 대한 가치를 푸는 [확률근사](stochastic-approximation.md)가 되어 $V_w\to V^{\pi_\theta}$ 로 간다. 행위자의 시간 스케일에서는 비평자가 이미 수렴한 값을 내놓으므로 갱신이 참 기울기에 평균 $0$ 인 잡음을 더한 것이 된다. [두 시간 스케일 확률근사](two-timescale-stochastic-approximation.md)의 수렴 정리가 이 분리를 정당화한다[^3].
 
 ## 편의와 분산의 맞바꿈
 

@@ -99,7 +99,7 @@ $f(\theta)=-\theta+h(\theta)$ 이고 $h$ 가 유계이면 $f_\infty(x)=-x$ 이�
 
 - [확률적 경사하강법](stochastic-gradient-descent.md). $f=-\nabla g$ 이므로 Lyapunov 함수 판본에 의해 극한 집합이 손실 $g$ 의 임계점 집합에 포함된다. Pemantle 정리로 [Hessian 행렬](hessian.md)에 음의 고윳값이 있는 안장점으로 수렴할 확률은 $0$ 이다.
 - [Q 학습](q-learning.md). Borkar–Meyn 은 Q 학습의 갱신이 유계성 조건을 만족함을 보여 수렴을 다시 증명했다[^4].
-- [행위자–비평자](actor-critic.md). 보폭이 다른 두 반복을 빠른 쪽과 느린 쪽의 평균 미분방정식으로 따로 보는 두 시간 스케일 판본이 수렴 증명에 쓰인다.
+- [행위자–비평자](actor-critic.md). 보폭이 다른 두 반복을 빠른 쪽과 느린 쪽의 평균 미분방정식으로 따로 보는 [두 시간 스케일 확률근사](two-timescale-stochastic-approximation.md)가 수렴 증명에 쓰인다.
 - [Pólya 항아리](polya-urn.md). 공을 꺼낸 색에 따라 넣는 규칙을 바꾼 항아리에서 색의 비율은 $\alpha_n\approx 1/n$ 인 확률근사이고, 비율의 극한이 평균 미분방정식의 평형점에서 정해진다. Pemantle 정리는 이 모형에서 처음 증명되었다[^3].
 
 [^1]: L. Ljung, *Analysis of recursive stochastic algorithms*, IEEE Trans. Automat. Control **22** (1977), 551–575.
@@ -119,6 +119,6 @@ $f(\theta)=-\theta+h(\theta)$ 이고 $h$ 가 유계이면 $f_\infty(x)=-x$ 이�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [두 시간 스케일 확률근사](two-timescale-stochastic-approximation.md)
 
 #probability #optimization #analysis #machine_learning
