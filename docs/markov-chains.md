@@ -181,6 +181,7 @@ $P'$ 는 모든 성분이 양수이므로 기약이고 비주기적이다.[^2] �
 - [연속시간 Markov 연쇄](continuous-time-markov-chains.md)
 - [분지과정](branching-processes.md)
 - [Wright–Fisher 모형](wright-fisher-model.md)
+- [Doob h 변환](doob-h-transform.md)
 
 ### 추론과 제어
 
