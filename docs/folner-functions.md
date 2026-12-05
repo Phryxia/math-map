@@ -57,7 +57,7 @@ $\mathbb Z^2$ 에서는 $F_S(n)$ 이 $n^2$ 의 상수배 이상이어서 직관 
 # 활용
 
 - 순종군. Følner 함수가 모든 $n$ 에서 정의되는 것이 Følner 조건이고, 순종성과 동치다. 순종군 사이에서는 Følner 함수의 동치류가 더 세밀한 불변량이다.
-- [Kesten 판정](kesten-criterion.md). Følner 함수가 정의되는 군, 곧 순종군에서만 대칭 걷기의 제자리 확률이 지수적으로 줄지 않는다. 경계 비율이 작은 집합 안에 걷기가 오래 머무를 수 있기 때문이다.
+- [Kesten 판정](kesten-criterion.md). Følner 함수가 정의되는 군, 곧 순종군에서만 대칭 걷기의 제자리 확률이 지수적으로 줄지 않는다. 경계 비율이 작은 집합에서는 걷기가 그 집합 안에 오래 머무른다.
 - 등불지기 군. 증가는 자유군과 같이 지수적이지만 순종이어서 Følner 함수가 정의되고, 그 값이 지수 함수와 동치다. 다항식 증가를 하는 군과 Følner 함수로 갈린다.
 
 [^1]: T. Coulhon, L. Saloff-Coste, *Isopérimétrie pour les groupes et les variétés*, Rev. Mat. Iberoam. **9** (1993), 293–314.
