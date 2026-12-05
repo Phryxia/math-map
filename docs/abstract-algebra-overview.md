@@ -67,6 +67,7 @@ graph TD
   - [쌍곡군](hyperbolic-groups.md): Cayley 그래프의 측지삼각형이 일정한 폭 안에서 얇은 군
   - [군의 증가](growth-of-groups.md): 생성원을 n 번 이하 곱해 닿는 원소의 개수가 자라는 빠르기, 생성집합에 대한 불변성, 멱영군의 다항식 증가 차수, Milnor–Wolf 와 Gromov 의 정리, 중간 증가
     - [등불지기 군](lamplighter-groups.md): 정수 자리의 등불을 켜고 끄며 움직이는 동작의 화환곱, 낱말 길이, 순종이면서 지수 증가, 유한 표시의 부재, 제자리 확률과 경계
+    - [Følner 함수](folner-functions.md): 경계 비율 1/n 이하인 유한집합의 최소 크기, 생성원에 대한 불변성, 증가 함수로 아래에서 누르는 Coulhon–Saloff-Coste 부등식, 등불지기 군의 지수 Følner 함수
   - [Garside 정규형](garside-normal-form.md): 땋임군의 원소를 기본 땋임의 거듭제곱과 단순 땋임의 곱으로 유일하게 적는 표준형, 낱말 문제와 켤레 문제의 알고리즘
   - [좌순서 군](left-orderable-groups.md): 왼쪽 곱셈으로 대소가 유지되는 전순서, 양의 원뿔, 꼬임이 없음, 유일곱 성질과 군환의 영인자, Klein 병 군, 실직선 위의 작용, Burns–Hale 정리. 먼저 부분순서를 읽는다
     - [국소적으로 지시 가능한 군](locally-indicable-groups.md): 유한생성 부분군이 모두 Z 위로 가는 군, Klein 병 군의 부분군, 좌순서, 확대에 닫혀 있음, 자유군·꼬임이 없는 멱영군·관계자 하나의 군·매듭군, (2,3,7) 삼각군을 올린 Bergman 의 반례, Higman 의 단위원 정리
