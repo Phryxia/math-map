@@ -150,6 +150,6 @@ $dX=\mathrm{sgn}(X)\thinspace dB$ 의 해 $X$ 는 2차변동이 $t$ 인 연속 m
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Skorokhod 문제](skorokhod-problem.md)
 
 #probability #analysis #measure_theory

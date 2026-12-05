@@ -97,6 +97,6 @@ $\rho\to 1$ 에서 상한과 실제 평균의 비가 $1$ 로 가고, $W$ 를 평
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Skorokhod 문제](skorokhod-problem.md)
 
 #probability #statistics

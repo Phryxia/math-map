@@ -243,6 +243,7 @@ graph TD
 - [Itô 적분](ito-integral.md): 유계변동이 없는 경로 위의 적분과 Itô 공식
   - [Semimartingale](semimartingales.md): 국소 martingale 과 유계변동 과정의 합으로 쓰이는 과정, 연속 분해의 유일성과 2차 변동, Itô 공식, 분수 Brown 운동이 아닌 이유와 Bichteler–Dellacherie 정리
   - [국소 시간](local-time.md): 한 점 근처 띠에 머문 시간을 띠의 폭으로 나눈 극한, 반사된 Brown 운동을 확률적분과 국소 시간으로 나누는 Tanaka 공식, 점유 시간 공식과 Lévy 정리
+    - [Skorokhod 문제](skorokhod-problem.md): 벽에 닿을 때만 미는 조절자를 더해 경로를 벽 한쪽에 가두는 문제, 최솟값으로 적는 해와 유일성, Skorokhod 사상의 Lipschitz 연속성, 반사 Brown 운동의 지수 정상분포, 여러 차원의 Harrison–Reiman 조건과 대기행렬의 과부하 극한
   - [Martingale 표현 정리](martingale-representation-theorem.md): Brown 여과의 제곱적분 확률변수가 상수와 확률적분의 합이라는 정리, Clark–Ocone 공식과 Wiener 혼돈 전개, 완비 시장의 복제
     - [Malliavin 미적분](malliavin-calculus.md): 경로를 올렸을 때 확률변수가 바뀌는 비율인 Malliavin 미분과 그 수반인 Skorokhod 적분, Clark–Ocone 공식으로 구하는 보유량, Bouleau–Hirsch 밀도 판정법과 Hörmander 정리, Gauss 범함수의 정규 근사
       - [4차 적률 정리](fourth-moment-theorem.md): 고정된 Wiener 혼돈의 확률변수열이 정규분포로 갈 필요충분조건이 4차 적률이 3 으로 가는 것이라는 Nualart–Peccati 정리, Stein 방법과 Malliavin 미분으로 얻는 전변동거리의 상한, 여러 성분의 Peccati–Tudor 정리
