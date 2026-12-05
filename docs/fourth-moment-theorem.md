@@ -52,7 +52,7 @@ $$
 
 ## 증명의 요지
 
-[Stein 방법](stein-method.md)의 [Stein 방정식](stein-equation.md)에서 $\mathbb E\lbrack f^\prime(F)-Ff(F)\rbrack$ 을 누르면 된다. $n$ 번째 혼돈에서 Ornstein–Uhlenbeck 작용소가 $-n$ 을 곱하므로 $F=\frac1n\delta(DF)$ 이다. Malliavin 미적분의 쌍대식과 [연쇄법칙](chain-rule.md)으로 다음이 나온다.
+[Stein 방법](stein-method.md)의 Stein 방정식에서 $\mathbb E\lbrack f^\prime(F)-Ff(F)\rbrack$ 을 누르면 된다. $n$ 번째 혼돈에서 Ornstein–Uhlenbeck 작용소가 $-n$ 을 곱하므로 $F=\frac1n\delta(DF)$ 이다. Malliavin 미적분의 쌍대식과 [연쇄법칙](chain-rule.md)으로 다음이 나온다.
 
 $$
 \mathbb E\lbrack Ff(F)\rbrack=\frac1n\mathbb E\Bigl\lbrack f^\prime(F)\int_0^T(D_tF)^2\thinspace dt\Bigr\rbrack
