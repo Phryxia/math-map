@@ -53,7 +53,7 @@ $\mathbb E\lbrack\log^+\hat\xi\rbrack=\mathbb E\lbrack\xi\log^+\xi\rbrack/m$ 이
 # 활용
 
 - 분지과정의 성장률. 자손 수에 2차 적률이 없어도 $L\log L$ 조건만 있으면 살아남은 가계의 개체 수가 $Wm^n$ 으로 자란다.
-- 분지 무작위 걷기와 다형 분지과정. 줄기를 따라가는 같은 측도변환이 분지 무작위 걷기의 덧셈 martingale 의 극한이 양수인 조건(Biggins 정리)과 여러 형의 분지과정의 Kesten–Stigum 정리를 준다.
+- 분지 무작위 걷기와 [다형 분지과정](multitype-branching-processes.md). 줄기를 따라가는 같은 측도변환이 분지 무작위 걷기의 덧셈 martingale 의 극한이 양수인 조건(Biggins 정리)과 여러 형의 분지과정의 Kesten–Stigum 정리를 준다.
 - 나무 위의 재구성 문제. 뿌리의 정보가 깊은 세대의 잎까지 남는지를 묻는 문제에서 Kesten–Stigum 경계 $m\lambda^2=1$ 이 같은 이름으로 쓰인다. 여기서 $\lambda$ 는 한 세대마다 정보를 옮기는 [Markov 연쇄](markov-chains.md)의 두 번째 고윳값이다.
 
 [^1]: H. Kesten, B. P. Stigum, *A limit theorem for multidimensional Galton–Watson processes*, Ann. Math. Statist. **37** (1966), 1211–1223.
@@ -68,6 +68,6 @@ $\mathbb E\lbrack\log^+\hat\xi\rbrack=\mathbb E\lbrack\xi\log^+\xi\rbrack/m$ 이
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [다형 분지과정](multitype-branching-processes.md)
 
 #probability #combinatorics

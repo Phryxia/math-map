@@ -198,6 +198,7 @@ graph TD
     - [출생이 있는 SIR 모형](endemic-sir-model.md): 출생과 사망으로 감염될 수 있는 사람이 채워지는 모형, 풍토병 평형의 전역 안정성, 주기 2π√(AD) 의 감쇠 진동
   - [접촉 과정](contact-process.md): 감염과 회복을 되풀이하는 격자 위의 연속시간 과정, 두 사람의 평균 소멸 시간 1+λ/2, Harris 의 그림 표현과 자기 쌍대성, 분지과정 비교로 얻는 임계값의 하한 1/(2d), 임계점에서의 소멸, 나무 위의 두 임계값
   - [Kesten–Stigum 정리](kesten-stigum-theorem.md): 살아남은 가계가 m 의 거듭제곱 속도로 자라는 조건 E[ξ log ξ] 유한, 크기 치우친 나무와 측도변환으로 하는 Lyons–Pemantle–Peres 증명
+    - [다형 분지과정](multitype-branching-processes.md): 형마다 다른 자손 분포, 평균 행렬의 Perron 고윳값이 정하는 성장률과 소멸, 형의 비율이 왼쪽 고유벡터로 가는 Kesten–Stigum 정리
 - [Wright–Fisher 모형](wright-fisher-model.md): 무작위로 베껴 만드는 세대의 유전자 개수, martingale 로 얻는 고정 확률 i/N, 이형접합도의 1-1/N 감소, 계보의 합류
   - [Kingman 합류](kingman-coalescent.md): 표본 계보가 쌍마다 세기 1 로 합쳐지는 분할 과정, 공통 조상까지의 평균 시간 2(1-1/k), 총 가지 길이와 Watterson 추정량
     - [Ewens 표본 공식](ewens-sampling-formula.md): 무한 대립유전자 모형에서 표본의 유형별 개수 분포, 중국집 과정과 같은 순차 규칙, 유형 수의 충분성과 무작위 순열의 순환
