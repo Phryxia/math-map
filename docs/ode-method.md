@@ -120,5 +120,6 @@ $f(\theta)=-\theta+h(\theta)$ 이고 $h$ 가 유계이면 $f_\infty(x)=-x$ 이�
 ## 더 알아보기
 
 - [두 시간 스케일 확률근사](two-timescale-stochastic-approximation.md)
+- [가상 플레이](fictitious-play.md)
 
 #probability #optimization #analysis #machine_learning
