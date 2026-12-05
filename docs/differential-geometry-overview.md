@@ -76,7 +76,8 @@ graph TD
 먼저 읽을 갈래: 다양체와 미분형식. 먼저 읽을 것: [Lie 대수](lie-algebras.md)(대수 개관), [덮개공간](covering-spaces.md), [de Rham 코호몰로지](de-rham-cohomology.md)(위상 개관). 시작 문서: [Lie 군](lie-groups.md).
 
 - [Lie 군](lie-groups.md): 군 구조와 매끄러운 구조를 함께 가진 공간
-  - [Heisenberg 군](heisenberg-group.md): 평면 이동에 휩쓴 넓이를 셋째 좌표로 붙인 3 차원 멱영 Lie 군, 확대와 Carnot–Carathéodory 거리, Hausdorff 차원 4, 이산 군의 4 차 증가
+  - [Heisenberg 군](heisenberg-group.md): 평면 이동에 휩쓴 넓이를 셋째 좌표로 붙인 3 차원 멱영 Lie 군, 확대와 Carnot–Carathéodory 거리, 반지름의 4 제곱으로 자라는 공의 부피, 이산 군의 4 차 증가
+    - [Carnot 군](carnot-groups.md): 첫 층과 그 괄호로 층을 이룬 Lie 대수를 갖는 군, 층의 차수만큼의 확대, 공과 상자의 비교, 동차 차원, 거의 모든 점에서 존재하는 Pansu 미분
 - [등질공간](homogeneous-spaces.md): 군이 추이적으로 작용하는 다양체, 안정자로 적은 잉여류 공간과 불변 텐서장
 - [접속](connection.md): 다발 단면을 미분하는 규칙, 평행이동과 비틀림, Levi-Civita 접속의 유일성
 - [주다발](principal-bundles.md): 구조군이 섬유에 자유롭게 작용하는 다발, 틀다발과 결합다발, 구조군의 축소와 주접속

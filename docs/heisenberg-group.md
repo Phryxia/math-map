@@ -125,6 +125,6 @@ $H(\mathbb Z)$ 의 원소 가운데 $A^{\pm1}$, $B^{\pm1}$ 을 $n$ 개 이하 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Carnot 군](carnot-groups.md)
 
 #differential_geometry #group_theory #analysis
