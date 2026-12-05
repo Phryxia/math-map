@@ -1,16 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T05:06:26.218Z",
-  "nextSeq": 3658,
+  "savedAt": "2026-12-05T09:00:46.157Z",
+  "nextSeq": 3667,
   "items": [
-    {
-      "id": "0432e58a",
-      "title": "큐 서버가 작업 디렉터리 밖에서 기동되어 stop 이 커밋하지 못하는 사고",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 34차 회차 시작에서 세션 시작 pull 이 divergent 로 실패해(큐의 shallow clone 메모) 원격 브랜치를 스크래치패드에 따로 클론하고 거기서 1절 명령을 돌렸다. 그때 node dev/queue.mjs list 가 큐 서버를 그 클론 경로로 기동했다. 뒤에 --unshallow 로 원래 작업 트리를 정상화하고 그 클론을 지웠지만, 서버는 포트 7777 에 그대로 살아 있었다. 그래서 회차 내내 /home/user/math-map 에서 돌린 push 와 remove 가 전부 그 서버로 갔고, 종료 단계의 queue.mjs stop 이 'stopped. saved=true committed=false (git 저장소가 아니다)' 를 냈다. dev/queue.json 은 세션 시작 상태 그대로였고 git status 는 깨끗했다. 메모 넷과 통독 항목 교체가 커밋되지 않을 뻔했다.\n\n복구. 서버는 저장할 때 지운 디렉터리를 다시 만들었으므로 파일이 남아 있었다. find /tmp -name queue.json -newermt '<회차 시작 시각>' 로 찾아 스크래치패드 클론 경로의 queue.json 을 작업 트리의 dev/queue.json 으로 복사하고, JSON 유효성과 항목 수와 이 회차 메모의 존재를 확인한 뒤 'queue: N items (날짜)' 로 따로 커밋했다.\n\n규칙. 큐 서버는 작업 트리에서만 기동한다. 세션 시작 pull 이 실패하면 저장소를 다른 곳에 클론하지 말고 --unshallow 와 rev-list 로 정상화한다(shallow clone 메모). 어떤 이유로 작업 트리 밖에서 queue.mjs 를 한 번이라도 돌렸으면, 이어서 작업 트리에서 node dev/queue.mjs status 로 서버가 어디 것인지 확인하고 stop 으로 끊은 뒤 다시 기동한다. 종료 단계에서는 stop 의 출력에 committed=true 가 있는지 반드시 읽는다. committed=false 면 git log 로 'queue:' 커밋이 생겼는지 보고, 없으면 위 복구를 한다.",
-      "createdAt": "2026-11-15T16:36:19.817Z",
-      "seq": 2947
-    },
     {
       "id": "c36b8d84",
       "title": "문서 분할이 개관 지도 mermaid 의 간선을 어긋나게 하는 사고",
@@ -90,14 +82,6 @@
       "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 65차(2026-10-19)에 났다. 큐 항목의 note 를 갱신하려고(queue.mjs 에 update 명령이 없어 remove + push 로 한다) Node 의 child_process execSync 로 push 명령을 문자열로 조립해 돌렸다. execSync 는 /bin/sh 를 거치므로 쌍따옴표 안의 명령 치환과 변수 참조가 셸에게 먹혔다. note 에 적어 둔 검사용 셸 한 줄들이 통째로 망가졌다. $(cat /tmp/nobold3.txt) 가 문서 id 70 여 개로 펼쳐지고, $f 와 $t 와 $id 가 빈 문자열이 되고, $(basename $f .md) 가 사라지고, 수식의 달러 기호도 먹혔다. JSON.stringify 로 감싸도 막지 못한다. 셸에서는 쌍따옴표 안이 치환 대상이기 때문이다.\n\n대책. 셸을 거치지 않는 execFileSync 로 인자를 배열로 넘긴다. execFileSync(\"node\", [\"dev/queue.mjs\", \"push\", title, \"--priority\", \"60\", \"--note\", note]) 꼴이다. 65차는 망가진 항목을 remove 하고 이 방법으로 다시 push 해 복구했다. note 원문을 파일(/tmp/qnote.txt)에 먼저 써 두면 복구가 쉽다. push 한 뒤에는 queue.mjs show <id> 로 note 안의 셸 한 줄과 수식이 원문대로 남았는지 눈으로 본다. 같은 이유로 셸 heredoc 으로 스크립트를 쓸 때도 <<'EOF' 처럼 따옴표로 감싼 구분자를 쓴다. node -e 로 긴 note 를 넘기는 것도 피한다. note 안의 작은따옴표가 -e 의 따옴표를 닫아 Unterminated template 이 난다.",
       "createdAt": "2026-11-19T04:35:25.993Z",
       "seq": 3110
-    },
-    {
-      "id": "5c77e9f3",
-      "title": "9절 갈래 순서 손 검사를 한 프로세스로 돌리는 스크립트",
-      "priority": 100,
-      "note": "67차에 /tmp/branch-order.sh 로 number-theory-overview(링크 165 문서)를 검사했더니 2 분이 지나도 끝나지 않아 백그라운드로 밀렸다. 문서마다 node dev/graph.mjs ancestors 를 따로 띄우기 때문이다. 같은 판정을 node 한 프로세스에서 하는 스크립트를 /tmp 에 썼고 몇 초에 끝났다. 방법은 graph.mjs dump --json 으로 간선을 한 번 받아 메모된 조상 집합을 만들고, 개관의 갈래 절에서 링크를 등장 순서대로 뽑아 각 문서의 조상이 앞에 있는지 보는 것이다. 같은 문서가 여러 번 링크되면 첫 등장 위치로 센다. dev/order-check.mjs 에 개관 갈래 검사를 더하는 것이 정식 해결이고, 0절이 dev 수정을 막으므로 이 항목으로 남긴다.",
-      "createdAt": "2026-11-20T00:35:13.699Z",
-      "seq": 3158
     },
     {
       "id": "afe623a2",
@@ -188,14 +172,6 @@
       "seq": 3561
     },
     {
-      "id": "e31eb215",
-      "title": "render-check 에 닫는 $$ 다음 줄이 빈 줄인지 검사를 넣는다",
-      "priority": 100,
-      "note": "5c299ca8 를 정리하며 넣은 스크립트 요청. 2026-12-03 회차에 docs 전체를 awk '/^\\$\\$ *$/{n++; if(n%2==0){getline nx; if(nx!=\"\") print FILENAME\":\"FNR}}' 와 한 줄 $$...$$ 블록 뒤 줄 검사로 돌려 0 건이었다. 재발을 막으려면 render-check 가 이 꼴을 보고해야 한다.",
-      "createdAt": "2026-12-03T00:37:57.167Z",
-      "seq": 3562
-    },
-    {
       "id": "1dec5b34",
       "title": "Node 스크립트의 String.replace 치환문에서 $$ 가 수식 구분자를 먹는 사고",
       "priority": 100,
@@ -210,6 +186,14 @@
       "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 34차 회차에 union-find:89 의 정렬 비용이 $O(m log m)$ 으로 적혀 있었다. log 가 \\log 가 아니어서 MathJax 는 이것을 변수 l, o, g 의 곱으로 읽고 기울여 그린다. 식이 깨지지 않으므로 4절의 검사 여섯과 render-check, validate 가 전부 통과한다.\n\n검사법. 수식 구간만 뽑아 중괄호 명령의 인자(\\mathrm{tr} 의 tr 처럼 정상인 것)를 지운 뒤, 백슬래시가 앞에 없는 글자 연산자를 찾는다. 스크래치패드에 node 로 만든다(dev/ 는 고치지 않는다, 0절). 인라인은 $...$ 안, 블록은 $$ 줄 사이를 모아 보고 코드블록은 건너뛴다. 중괄호 인자 제거는 s.replace(/\\\\[a-zA-Z]+\\s*\\{[^{}]*\\}/g, ' ') 로 하고, 패턴은 (^|[^a-zA-Z\\\\{])(log|sin|cos|tan|exp|max|min|lim|det|dim|ker|sup|inf|gcd|lcm|deg|arg|tr|rank)(?![a-zA-Z}]) 다. 인자 제거를 빼면 \\mathrm{tr} 꼴이 160 건 오검출로 나온다.\n\n34차에 docs 전체 633 개 문서로 돌려 0 건을 확인했다(union-find 를 고친 뒤). 즉 이 사고는 저장소에 하나뿐이었다. 수식을 새로 쓰거나 고친 회차에는 그 문서들만이라도 이 검사를 돌린다.",
       "createdAt": "2026-12-03T16:35:06.644Z",
       "seq": 3598
+    },
+    {
+      "id": "d7f6d729",
+      "title": "큐 서버가 작업 디렉터리 밖에서 기동되어 stop 이 커밋하지 못하는 사고",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 34차 회차 시작에서 세션 시작 pull 이 divergent 로 실패해(큐의 shallow clone 메모) 원격 브랜치를 스크래치패드에 따로 클론하고 거기서 1절 명령을 돌렸다. 그때 node dev/queue.mjs list 가 큐 서버를 그 클론 경로로 기동했다. 뒤에 --unshallow 로 원래 작업 트리를 정상화하고 그 클론을 지웠지만, 서버는 포트 7777 에 그대로 살아 있었다. 그래서 회차 내내 /home/user/math-map 에서 돌린 push 와 remove 가 전부 그 서버로 갔고, 종료 단계의 queue.mjs stop 이 'stopped. saved=true committed=false (git 저장소가 아니다)' 를 냈다. dev/queue.json 은 세션 시작 상태 그대로였고 git status 는 깨끗했다. 메모 넷과 통독 항목 교체가 커밋되지 않을 뻔했다.\n\n복구. 서버는 저장할 때 지운 디렉터리를 다시 만들었으므로 파일이 남아 있었다. find /tmp -name queue.json -newermt '<회차 시작 시각>' 로 찾아 스크래치패드 클론 경로의 queue.json 을 작업 트리의 dev/queue.json 으로 복사하고, JSON 유효성과 항목 수와 이 회차 메모의 존재를 확인한 뒤 'queue: N items (날짜)' 로 따로 커밋했다.\n\n규칙. 큐 서버는 작업 트리에서만 기동한다. 세션 시작 pull 이 실패하면 저장소를 다른 곳에 클론하지 말고 --unshallow 와 rev-list 로 정상화한다(shallow clone 메모). 어떤 이유로 작업 트리 밖에서 queue.mjs 를 한 번이라도 돌렸으면, 이어서 작업 트리에서 node dev/queue.mjs status 로 서버가 어디 것인지 확인하고 stop 으로 끊은 뒤 다시 기동한다. 종료 단계에서는 stop 의 출력에 committed=true 가 있는지 반드시 읽는다. committed=false 면 git log 로 'queue:' 커밋이 생겼는지 보고, 없으면 위 복구를 한다.",
+      "createdAt": "2026-12-05T08:36:09.671Z",
+      "seq": 3658
     },
     {
       "id": "c4f40bdb",
@@ -634,6 +618,14 @@
       "note": "2026-12-05 회차 기록. stein-equation.md 의 제목은 'Stein 방정식' 이지만 이산 Lyapunov 행렬 방정식 X-AXA*=C 다. stein-method 의 정규분포 Stein 방정식 f'(w)-wf(w)=h(w)-Eh(Z) 는 다른 개념인데 node dev/link-miss.mjs 가 stein-method:29 와 이를 쓰는 문서(fourth-moment-theorem, malliavin-calculus)를 미링크로 보고한다. 이 회차에 그 보고를 따라 링크를 넣었다가 커밋 66cf727 로 되돌렸다. 확률론 문서의 'Stein 방정식' 보고는 링크하지 않는다. 제목을 'Stein 행렬 방정식' 처럼 가르거나 link-miss 에 예외를 두는 것은 저장소 주인 판단.",
       "createdAt": "2026-12-05T05:03:02.965Z",
       "seq": 3655
+    },
+    {
+      "id": "2c1de911",
+      "title": "9절 갈래 순서 손 검사를 node dev/order-check.mjs --branches 로 바꾼다",
+      "priority": 50,
+      "note": "2026-12-05 회차에 order-check.mjs 에 --branches(개관 갈래 절 순서 검사, 한 프로세스, 전 개관 0.5초)를 넣었다. CLAUDE.md 9절 손 검사 목록과 2절 10단계는 아직 /tmp/branch-order.sh 를 가리킨다. CLAUDE.md 는 1.5절 이슈 경로로만 고치므로 저장소 주인의 이슈가 오면 반영한다. 그 전까지는 손 검사 대신 이 옵션을 써도 판정이 같다.",
+      "createdAt": "2026-12-05T08:36:53.792Z",
+      "seq": 3659
     },
     {
       "id": "08e59419",
@@ -2628,12 +2620,12 @@
       "seq": 3634
     },
     {
-      "id": "ac1a5d48",
+      "id": "5adfe56c",
       "title": "local-time, bessel-processes, martingale-representation-theorem, martin-boundary 의 남은 후속",
       "priority": 11,
-      "note": "옛 5fbbf3f8. 2026-12-05 회차에 malliavin-calculus, doob-h-transform, martin-boundary 를 썼다. 남은 후보: 반사 Brown 운동과 Skorokhod 문제, semimartingale 일반의 국소 시간, 후방 확률미분방정식(martingale-representation-theorem 의 한 절로 있다, 별도 문서로 세울지 판단), Poisson 경계(martin-boundary 의 한 절, 군 위의 걷기와 Furstenberg 쪽으로 세울지 판단). Cox–Ingersoll–Ross 모형은 bessel-processes 활용 절에 문단으로 있다. 새 문서로 세우기 전에 12.5단계 검색을 다시 한다.",
-      "createdAt": "2026-12-05T05:00:54.383Z",
-      "seq": 3654
+      "note": "옛 ac1a5d48(id 가 poisson-boundary 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 poisson-boundary(부모 martin-boundary, growth-of-groups)를 썼다. 옛 5fbbf3f8. 2026-12-05 회차에 malliavin-calculus, doob-h-transform, martin-boundary 를 썼다. skorokhod-problem 은 이미 있다. 남은 후보: semimartingale 일반의 국소 시간, 후방 확률미분방정식(martingale-representation-theorem 의 한 절로 있다, 별도 문서로 세울지 판단). Cox–Ingersoll–Ross 모형은 bessel-processes 활용 절에 문단으로 있다. 새 문서로 세우기 전에 12.5단계 검색을 다시 한다.",
+      "createdAt": "2026-12-05T08:48:58.836Z",
+      "seq": 3662
     },
     {
       "id": "09c81cac",
@@ -4604,14 +4596,6 @@
       "seq": 3629
     },
     {
-      "id": "8d74811e",
-      "title": "semimartingales 의 후속 간선",
-      "priority": 10,
-      "note": "#probability #analysis. 2026-12-04 넷째 회차에 ito-integral 과 doob-meyer-decomposition 의 자식으로 썼고 리프다. 후보: Lévy 과정(levy-processes)이 semimartingale 이라는 Lévy–Itô 분해 쪽 간선 판단, 도약 있는 semimartingale 의 Itô 공식(Doléans-Dade 지수), 특수 semimartingale 과 예측 가능 2차 공변동. 옛 05c6316c 의 남은 후보인 계수과정과 Nelson–Aalen 추정량은 문서 없음(제목, 헤딩 확인)",
-      "createdAt": "2026-12-04T20:38:28.088Z",
-      "seq": 3640
-    },
-    {
       "id": "8c48956f",
       "title": "생존분석 축의 후속 (2026-12-04 넷째)",
       "priority": 10,
@@ -4634,6 +4618,22 @@
       "note": "#probability #analysis #differential_geometry. 2026-12-05 회차에 malliavin-calculus, fourth-moment-theorem, breuer-major-theorem, hormander-theorem, chow-rashevskii-theorem 을 썼다. 남은 후보: Rosenblatt 과정과 비중심 극한정리(breuer-major-theorem 의 장기 의존 절이 진술만, 부모 후보 breuer-major-theorem, self-similar-processes), 운동론적 Langevin 방정식(hormander-theorem 활용 절, 부모 후보 langevin-dynamics), Heisenberg 군과 Carnot–Carathéodory 거리(chow-rashevskii-theorem 활용 절, 부모 후보 chow-rashevskii-theorem, lie-groups). 12.5단계 검색 먼저",
       "createdAt": "2026-12-05T05:06:16.611Z",
       "seq": 3657
+    },
+    {
+      "id": "4132b493",
+      "title": "poisson-boundary·kesten-criterion 의 후속",
+      "priority": 10,
+      "note": "#probability #group_theory. 2026-12-05 회차에 poisson-boundary 와 kesten-criterion 을 썼다. 후보: 무작위 걷기의 점근 엔트로피와 탈출 속도(Guivarc'h 부등식 h ≤ ℓ·v), Følner 함수와 동형 불변량. 등불지기 군은 lamplighter-groups 로 확인할 것. 붙일 부모 poisson-boundary, kesten-criterion",
+      "createdAt": "2026-12-05T08:50:59.245Z",
+      "seq": 3664
+    },
+    {
+      "id": "4ee6ef91",
+      "title": "semimartingales 의 후속 간선",
+      "priority": 10,
+      "note": "옛 8d74811e(id 가 stochastic-exponential 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 stochastic-exponential(Doléans-Dade 지수, 부모 semimartingales)을 썼다. #probability #analysis. 2026-12-04 넷째 회차에 ito-integral 과 doob-meyer-decomposition 의 자식으로 썼고 리프다. 후보: Lévy 과정(levy-processes)이 semimartingale 이라는 Lévy–Itô 분해 쪽 간선 판단, 도약 있는 semimartingale 의 Itô 공식(Doléans-Dade 지수), 특수 semimartingale 과 예측 가능 2차 공변동. 옛 05c6316c 의 남은 후보인 계수과정과 Nelson–Aalen 추정량은 문서 없음(제목, 헤딩 확인)",
+      "createdAt": "2026-12-05T08:56:53.076Z",
+      "seq": 3665
     },
     {
       "id": "dfb3e493",
