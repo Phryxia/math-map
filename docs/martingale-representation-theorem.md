@@ -92,7 +92,7 @@ $\mathbb Q$ 가 $\Pr$ 와 동치인 확률측도이면 밀도 martingale $Z_t=\m
 
 ## 후방 확률미분방정식
 
-[확률미분방정식](stochastic-differential-equations.md)에서 시작값 대신 종점 값 $\xi$ 를 주고 $-dY_t=g(t,Y_t,Z_t)\thinspace dt-Z_t\thinspace dB_t$, $Y_T=\xi$ 를 만족하는 적합 과정의 쌍 $(Y,Z)$ 를 구하는 문제를 후방 확률미분방정식(backward stochastic differential equation)이라 한다. $g=0$ 이면 $Y_t=\mathbb E\lbrack\xi\mid\mathcal F_t\rbrack$ 이고 $Z$ 는 표현 정리의 $H$ 다. 일반적인 $g$ 에 대한 해의 존재는 이 경우를 Picard 반복에 넣어 증명한다[^1].
+[확률미분방정식](stochastic-differential-equations.md)에서 시작값 대신 종점 값 $\xi$ 를 주고 $-dY_t=g(t,Y_t,Z_t)\thinspace dt-Z_t\thinspace dB_t$, $Y_T=\xi$ 를 만족하는 적합 과정의 쌍 $(Y,Z)$ 를 구하는 문제를 [후방 확률미분방정식](backward-sdes.md)(backward stochastic differential equation)이라 한다. $g=0$ 이면 $Y_t=\mathbb E\lbrack\xi\mid\mathcal F_t\rbrack$ 이고 $Z$ 는 표현 정리의 $H$ 다. 일반적인 $g$ 에 대한 해의 존재는 이 경우를 Picard 반복에 넣어 증명한다[^1].
 
 [^1]: É. Pardoux, S. Peng, "Adapted solution of a backward stochastic differential equation", Systems & Control Letters 14 (1990), 55–61.
 
@@ -105,5 +105,6 @@ $\mathbb Q$ 가 $\Pr$ 와 동치인 확률측도이면 밀도 martingale $Z_t=\m
 ## 더 알아보기
 
 - [Malliavin 미적분](malliavin-calculus.md)
+- [후방 확률미분방정식](backward-sdes.md)
 
 #probability #analysis #measure_theory
