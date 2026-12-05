@@ -73,5 +73,6 @@ $$
 - [Oseledets 곱셈 에르고딕 정리](oseledets-theorem.md)
 - [최초 통과 침투](first-passage-percolation.md)
 - [Hammersley 과정](hammersley-process.md)
+- [무작위 걷기의 탈출 속도](rate-of-escape.md)
 
 #measure_theory #probability #analysis #theorem

@@ -83,6 +83,6 @@ $\mathbb Z^d$ 의 각 격자점에 켜짐과 꺼짐 두 상태의 등불을 두�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [무작위 걷기의 탈출 속도](rate-of-escape.md)
 
 #probability #group_theory #analysis
