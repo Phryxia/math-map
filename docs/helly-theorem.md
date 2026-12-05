@@ -94,5 +94,6 @@ $r=2$ 인 [Tverberg 정리](tverberg-theorem.md)는 점 $d+2$ 개에 대한 것�
 - [Tverberg 정리](tverberg-theorem.md)
 - [중심점 정리](centerpoint-theorem.md)
 - [시나리오 방법](scenario-approach.md)
+- [Shapley–Folkman 보조정리](shapley-folkman-lemma.md)
 
 #optimization #combinatorics #analysis
