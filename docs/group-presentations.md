@@ -116,6 +116,7 @@ $$
 - [쌍곡군](hyperbolic-groups.md)
 - [땋임군](braid-groups.md)
 - [좌순서 군](left-orderable-groups.md)
+- [탁구 보조정리](ping-pong-lemma.md)
 
 ### 계산과 위상
 
