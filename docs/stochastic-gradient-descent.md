@@ -52,6 +52,10 @@ $$\mathbb E\Vert x_k-x^\ast\Vert^2=O\left(\frac{\sigma^2}{\mu^2 k}\right)$$
 
 강볼록성 없이 $f$ 가 볼록이고 기울기가 유계이면, $\eta_k=\Theta(1/\sqrt k)$ 와 반복값의 평균 $\bar x_k=\frac{1}{k}\sum_{j\lt k}x_j$ 에 대해 $\mathbb E\lbrack f(\bar x_k)-f^\ast\rbrack=O(1/\sqrt k)$ 다. 평균을 취하지 않은 $x_k$ 는 이 속도를 보장하지 않는다.
 
+## 비볼록 손실
+
+$f$ 가 볼록이 아니면 최소점으로 간다는 보장이 없다. $f$ 가 충분히 매끄럽고 보폭이 $\sum\eta_k=\infty$, $\sum\eta_k^2\lt\infty$ 를 만족하며 반복이 유계이면, [확률근사의 상미분방정식 방법](ode-method.md)으로 $x_k$ 의 극한 집합은 $\nabla f=0$ 인 점들의 집합에 포함되고 $f$ 는 그 위에서 상수다. 잡음이 모든 방향으로 흔들면 [Hessian 행렬](hessian.md)이 음의 고윳값을 갖는 임계점으로 수렴할 확률은 $0$ 이다.
+
 ## Polyak–Ruppert 평균
 
 보폭을 $\eta_k=\Theta(k^{-a})$ 로 두되 $1/2\lt a\lt 1$ 로 천천히 줄이고 반복값의 평균 $\bar x_k$ 를 답으로 쓰면, $\sqrt k\thinspace(\bar x_k-x^\ast)$ 가 [정규분포](normal-distribution.md)로 수렴하고 그 [공분산](covariance.md)이 $\nabla^2f(x^\ast)^{-1}$ 로 정해지는 최솟값에 이른다[^2]. 보폭을 $1/k$ 로 맞추지 않고도 최적의 점근 분산을 얻는다.
