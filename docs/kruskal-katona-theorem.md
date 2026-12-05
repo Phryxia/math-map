@@ -109,5 +109,6 @@ $$
 
 - [Harper 정리](harper-theorem.md)
 - [Macaulay 정리](macaulay-theorem.md)
+- [대수적 이동](algebraic-shifting.md)
 
 #combinatorics #order_theory

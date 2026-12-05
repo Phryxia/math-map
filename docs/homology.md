@@ -144,6 +144,10 @@ $$
 
 - [Galois 표현](galois-representations.md)
 
+### 조합론에서의 쓰임
+
+- [대수적 이동](algebraic-shifting.md)
+
 ### 계산에서의 쓰임
 
 - [지속 호몰로지](persistent-homology.md)
