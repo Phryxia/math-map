@@ -129,10 +129,16 @@ $X$ 가 $\mathbb R^n$ 의 $\lambda$ 측도 $0$ 인 집합에 값을 가지면 $\
 
 ## 더 알아보기
 
+### 밀도가 있는 분포
+
 - [균등분포](uniform-distribution.md)
 - [Cauchy 분포](cauchy-distribution.md)
 - [지수분포](exponential-distribution.md)
 - [정규분포](normal-distribution.md)
+- [로지스틱 분포](logistic-distribution.md)
+
+### 밀도를 쓰는 계산
+
 - [중요도 표집](importance-sampling.md)
 
 #probability #measure_theory #statistics

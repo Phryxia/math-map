@@ -32,7 +32,7 @@ $\varepsilon$ 의 분포를 정하면 $T$ 의 분포가 정해진다.
 | --- | --- | --- |
 | 최솟값의 [극값 분포](extreme-value-distributions.md) | [Weibull 분포](weibull-distribution.md) | 단조 증가, 단조 감소, 또는 상수 |
 | 표준정규분포 | [로그정규분포](lognormal-distribution.md) | 올랐다가 내려감 |
-| 로지스틱 분포 | 로그로지스틱 분포 | $\sigma$ 에 따라 단조 감소 또는 올랐다 내려감 |
+| [로지스틱 분포](logistic-distribution.md) | 로그로지스틱 분포 | $\sigma$ 에 따라 단조 감소 또는 올랐다 내려감 |
 
 극값 분포에서 $\sigma=1$ 이면 $T$ 는 [지수분포](exponential-distribution.md)이고 위험률이 상수다. 직관 절이 이 경우다.
 

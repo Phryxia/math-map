@@ -61,7 +61,7 @@ $$
 
 ## 두 대상의 상대 순서
 
-$G_i-G_j$ 는 표준 로지스틱 분포(logistic distribution)를 따르므로 $i$ 가 $j$ 보다 위에 올 확률은 다음과 같다.
+$G_i-G_j$ 는 표준 [로지스틱 분포](logistic-distribution.md)를 따르므로 $i$ 가 $j$ 보다 위에 올 확률은 다음과 같다.
 
 $$
 P(U_i\gt U_j)=\frac{1}{1+e^{-(\theta_i-\theta_j)}}=\frac{s_i}{s_i+s_j}
