@@ -89,7 +89,7 @@ $g$ 가 $P^h$ 의 조화함수일 필요충분조건은 $gh$ 가 $P$ 의 조화�
 - Pitman 정리. Bessel 과정 문서의 Pitman 정리는 Brown 운동 $B$ 와 그 최댓값 $M$ 으로 만든 $2M-B$ 가 3차원 Bessel 과정이라는 정리다. h 변환으로 보면 $2M-B$ 는 $0$ 에 닿지 않도록 조건을 건 Brown 운동과 같은 분포를 갖는다.
 - 생존을 조건으로 한 분지과정. 자손 수의 평균이 $1$ 인 [분지과정](branching-processes.md)에서 개체 수 $Z_n$ 은 martingale 이므로 $h(k)=k$ 는 $0$ 에서 사라지는 전이행렬의 조화함수다. h 변환 $P^h(k,j)=P(k,j)\thinspace j/k$ 는 영원히 살아남는다는 조건을 극한으로 건 과정이고, Q 과정(Q-process)이라 한다[^2].
 - 부딪히지 않는 Brown 운동. $n$ 개의 독립인 Brown 운동 $x_1\lt\dots\lt x_n$ 에서 [Vandermonde 행렬](vandermonde-matrices.md)의 행렬식 $h(x)=\prod_{i\lt j}(x_j-x_i)$ 는 $\Delta h=0$ 을 만족하고 입자가 부딪히면 $0$ 이 된다. 이 h 변환은 영영 부딪히지 않도록 조건을 건 입자계이고, 표류는 $\sum_{j\ne i}1/(x_i-x_j)$ 다. 이 계는 Dyson Brown 운동(Dyson Brownian motion)이며, Hermite 행렬의 성분이 Brown 운동일 때 고윳값이 움직이는 과정과 같다[^3].
-- 경계 행동. Doob 은 이 변환을 도입해 영역 안의 Brown 운동이 경계의 한 점으로 나가도록 조건을 걸고, 양의 조화함수가 경계에서 갖는 극한을 이 조건부 과정으로 연구했다[^1].
+- 경계 행동. Doob 은 이 변환을 도입해 영역 안의 Brown 운동이 경계의 한 점으로 나가도록 조건을 걸고, 양의 조화함수가 경계에서 갖는 극한을 이 조건부 과정으로 연구했다[^1]. 경계의 점들과 그 점으로 나가는 조건에 대응하는 조화함수는 [Martin 경계](martin-boundary.md)로 정해진다.
 
 [^1]: J. L. Doob, "Conditional Brownian motion and the boundary limits of harmonic functions", Bulletin de la Société Mathématique de France 85 (1957), 431–458.
 [^2]: K. B. Athreya, P. E. Ney, *Branching Processes*, Springer (1972), 1장.
@@ -104,6 +104,6 @@ $g$ 가 $P^h$ 의 조화함수일 필요충분조건은 $gh$ 가 $P$ 의 조화�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Martin 경계](martin-boundary.md)
 
 #probability #analysis
