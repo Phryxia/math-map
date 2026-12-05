@@ -145,6 +145,7 @@ $$
 
 - [카이제곱 분포](chi-squared-distribution.md)
 - [로그정규분포](lognormal-distribution.md)
+- [Rayleigh 분포](rayleigh-distribution.md)
 
 ### 구조와 확장
 

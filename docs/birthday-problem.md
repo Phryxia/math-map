@@ -52,7 +52,7 @@ $$
 \mathbb E\lbrack C\rbrack=1+\sum_{k=1}^{N}\prod_{i=1}^{k-1}\left(1-\frac iN\right)\sim\sqrt{\frac{\pi N}{2}}
 $$
 
-$\Pr\lbrack C\gt k\rbrack=1-p(k,N)$ 를 $k=0,1,\dots$ 에 대해 더한 것이 첫 식이고, 곱을 $e^{-k^2/(2N)}$ 로 근사해 Gauss 적분을 하면 점근식이 나온다. $N=365$ 이면 평균 약 $24.6$ 명째에 처음 겹친다. 또한 $C/\sqrt N$ 은 밀도가 $xe^{-x^2/2}$ 인 Rayleigh 분포(Rayleigh distribution)로 분포수렴한다.
+$\Pr\lbrack C\gt k\rbrack=1-p(k,N)$ 를 $k=0,1,\dots$ 에 대해 더한 것이 첫 식이고, 곱을 $e^{-k^2/(2N)}$ 로 근사해 Gauss 적분을 하면 점근식이 나온다. $N=365$ 이면 평균 약 $24.6$ 명째에 처음 겹친다. 또한 $C/\sqrt N$ 은 밀도가 $xe^{-x^2/2}$ 인 [Rayleigh 분포](rayleigh-distribution.md)로 분포수렴한다.
 
 ## 고르지 않은 분포
 

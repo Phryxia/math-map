@@ -115,7 +115,7 @@ $$
 - 재료 강도. Weibull 은 취성 재료의 파괴 강도를 가장 약한 결함에서 끊어지는 쇠사슬로 보고 이 분포를 제안했다.[^1] 형상 모수 $k$ 를 Weibull 계수라 하고, $k$ 가 클수록 강도의 흩어짐이 작다. 최솟값 성질에서 부피가 $n$ 배인 시편의 강도 척도는 $n^{-1/k}$ 배가 된다.
 - 신뢰성 공학. 부품의 고장 시각 자료에 [Kaplan–Meier 추정량](kaplan-meier-estimator.md)으로 $\hat S$ 를 구해 Weibull 그림을 그리고, 기울기로 초기 불량($k\lt 1$)인지 마모($k\gt 1$)인지 가른다.[^2]
 - 생존 분석. [가속 수명 모형](accelerated-failure-time.md)에서 오차를 최솟값의 Gumbel 분포로 두면 수명이 Weibull 분포를 따르고, 이 경우는 [Cox 비례위험 모형](cox-proportional-hazards.md)이기도 하다. 두 모형을 동시에 만족하는 수명 분포는 Weibull 분포뿐이다.[^2]
-- 두 독립 표준정규 변수 $(Z_1,Z_2)$ 가 정하는 점의 원점까지 거리 $R$ 는 $P(R\gt r)=e^{-r^2/2}$ 를 만족하므로 $\mathrm{Weibull}(2,\sqrt2)$ 를 따른다. 이 분포를 Rayleigh 분포(Rayleigh distribution)라 한다.
+- 두 독립 표준정규 변수 $(Z_1,Z_2)$ 가 정하는 점의 원점까지 거리 $R$ 는 $P(R\gt r)=e^{-r^2/2}$ 를 만족하므로 $\mathrm{Weibull}(2,\sqrt2)$ 를 따른다. 이 분포를 [Rayleigh 분포](rayleigh-distribution.md)라 한다.
 - 꼬리. $k\lt 1$ 인 Weibull 분포는 꼬리가 지수분포보다 두꺼운 [부분지수 분포](subexponential-distributions.md)이고, $k\gt 1$ 이면 꼬리가 지수분포보다 얇다.
 
 [^1]: W. Weibull, "A statistical distribution function of wide applicability", *Journal of Applied Mechanics* 18 (1951), 293–297.
@@ -130,6 +130,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Rayleigh 분포](rayleigh-distribution.md)
 
 #probability #statistics

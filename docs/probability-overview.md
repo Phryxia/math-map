@@ -86,6 +86,7 @@ graph TD
 - [공분산](covariance.md): 두 확률변수가 함께 벗어나는 정도, 상관계수와 Cauchy–Schwarz, 공분산행렬, 최적 선형 예측
   - [정규분포](normal-distribution.md): 평균과 분산으로 정해지는 종 모양 분포, 다변량 정규분포의 선형변환과 조건부분포, 꼬리와 최대 엔트로피
     - [로그정규분포](lognormal-distribution.md): 로그가 정규분포를 따르는 양수의 분포, 곱의 극한과 적률로 정해지지 않는 예
+    - [Rayleigh 분포](rayleigh-distribution.md): 독립 정규 오차 두 개로 정한 점의 원점까지 거리, 극좌표 계산, 거리의 제곱과 균등한 방향, Box–Muller 변환, 무작위 위상 진동의 합
     - [Hermite 다항식](hermite-polynomials.md): 정규분포의 밀도를 가중치로 직교하는 다항식, 표준정규 변수의 다항식의 평균과 분산을 계수로 읽는 전개, 노름 n!, 점화식과 미분, 생성함수, Ornstein–Uhlenbeck 생성작용소의 고유함수. 해석 개관의 직교다항식을 먼저 읽는다
 - [조건부 기댓값](conditional-expectation.md): 부분 $\sigma$ 대수 위로의 사영
   - [Borel–Kolmogorov 역설](borel-kolmogorov-paradox.md): 구 위의 균등한 점을 적도와 자오선에 조건화하면 분포가 달라지는 예, 변수에 대한 조건부 분포와 근방의 극한
