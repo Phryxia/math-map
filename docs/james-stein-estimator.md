@@ -92,7 +92,7 @@ $$
 \mathbb E\Bigl\lbrack\frac{p-2}{\Vert X\Vert^2}\Bigr\rbrack=\frac{1}{1+\tau^2}
 $$
 
-James–Stein 추정량은 사후평균의 모르는 배수 $1/(1+\tau^2)$ 를 이 불편추정량으로 바꾼 것이다. 이 해석은 Efron 과 Morris 가 제시했고, 사전분포의 모수를 관측 전체에서 추정하는 방법을 경험 Bayes(empirical Bayes)라 한다.[^3]
+James–Stein 추정량은 사후평균의 모르는 배수 $1/(1+\tau^2)$ 를 이 불편추정량으로 바꾼 것이다. 이 해석은 Efron 과 Morris 가 제시했고, 사전분포의 모수를 관측 전체에서 추정하는 방법을 [경험 Bayes](empirical-bayes.md)라 한다.[^3]
 
 # 활용
 
@@ -114,5 +114,6 @@ James–Stein 추정량은 사후평균의 모르는 배수 $1/(1+\tau^2)$ 를 �
 ## 더 알아보기
 
 - [Ledoit–Wolf 축소 추정](ledoit-wolf-shrinkage.md)
+- [경험 Bayes](empirical-bayes.md)
 
 #statistics #probability

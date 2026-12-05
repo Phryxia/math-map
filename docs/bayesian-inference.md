@@ -203,9 +203,15 @@ $$
 
 ## 더 알아보기
 
+### 사전분포
+
 - [Dirichlet 분포](dirichlet-distribution.md)
 - [de Finetti 정리](de-finetti-theorem.md)
 - [Laplace 계승 규칙](rule-of-succession.md)
+- [경험 Bayes](empirical-bayes.md)
+
+### 계산과 모형
+
 - [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)
 - [확률 그래프 모형](graphical-models.md)
 
