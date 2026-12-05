@@ -255,7 +255,7 @@ graph TD
   - [Bessel 과정](bessel-processes.md): 여러 차원 Brown 운동의 출발점까지 거리, 차원 2 를 경계로 갈리는 원점 도달, 제곱 Bessel 과정의 가법성과 Pitman 정리
   - [Doob h 변환](doob-h-transform.md): 조화함수의 비를 전이확률에 곱해 사건을 조건으로 건 과정을 만드는 변환, 이기는 판만 모은 도박꾼의 걷기, 0 에 닿지 않는 Brown 운동으로서의 3차원 Bessel 과정, Brown 다리와 부딪히지 않는 Brown 운동
     - [Martin 경계](martin-boundary.md): 먼 점에서 본 방문 횟수의 비로 찾는 연쇄의 끝, 양의 조화함수를 극소 조화함수의 적분으로 적는 Martin 표현 정리, 경계로의 수렴과 유계 조화함수, 원판의 Poisson 핵과 쌍곡군
-      - [Poisson 경계](poisson-boundary.md): 군 위의 걷기가 남기는 마지막 정보로 유계 조화함수를 적는 공간, 자유군의 끝, 가환군의 Choquet–Deny 정리, 점근 엔트로피 판정, 지수 증가와 순종성, 등불지기 군
+      - [Poisson 경계](poisson-boundary.md): 군 위의 걷기가 남기는 마지막 정보로 유계 조화함수를 적는 공간, 자유군의 끝, 가환군의 Choquet–Deny 정리, 점근 엔트로피 판정, 지수 증가와 순종성, 화환곱 위의 걷기
   - [Fokker–Planck 방정식](fokker-planck.md): 해의 밀도가 만족하는 편미분방정식, 확률흐름과 정상분포, 세부균형
   - [평균장 게임](mean-field-games.md): 많은 참가자가 분포만 보고 행동을 고르는 게임의 균형, 가치함수와 밀도의 연립계, Lasry–Lions 단조성과 유일성
   - [Langevin 동역학](langevin-dynamics.md): 기울기 흐름에 열잡음을 더한 과정, Gibbs 측도 표본추출과 이산화 편향
