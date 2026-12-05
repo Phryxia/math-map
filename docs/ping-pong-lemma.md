@@ -57,7 +57,7 @@ $\mathrm{PSL}(2,\mathbb Z)$ 는 위수 $2$ 인 원소 $z\mapsto-1/z$ 와 위수 
 
 # 활용
 
-- Tits 대안. 체 위의 유한생성 선형군은 유한 지표의 가해 부분군을 갖거나 두 문자의 자유군을 부분군으로 갖는다. 이것이 Tits 대안(Tits alternative)이고, 증명은 고윳값이 크게 갈라진 원소의 높은 거듭제곱 둘에 탁구 보조정리를 쓰는 것이다[^2].
+- [Tits 대안](tits-alternative.md). 체 위의 유한생성 선형군은 유한 지표의 가해 부분군을 갖거나 두 문자의 자유군을 부분군으로 갖는다. 이것이 Tits 대안이고, 증명은 고윳값이 크게 갈라진 원소의 높은 거듭제곱 둘에 탁구 보조정리를 쓰는 것이다[^2].
 - 증가와 순종성. 두 문자의 자유군을 부분군으로 가지면 [군의 증가](growth-of-groups.md)가 지수적이고 [순종군](amenable-groups.md)이 아니다. 탁구 보조정리가 그 부분군을 찾는 표준 방법이다.
 - 쌍곡군. [쌍곡군](hyperbolic-groups.md)의 무한 위수 원소 둘이 경계에서 서로 다른 고정점을 가지면, 그 높은 거듭제곱들이 자유군을 생성한다.
 - 역설적 분해. [Banach–Tarski 분해](banach-tarski.md)는 3 차원 회전군 안의 두 문자 자유군을 쓴다.
@@ -74,6 +74,6 @@ $\mathrm{PSL}(2,\mathbb Z)$ 는 위수 $2$ 인 원소 $z\mapsto-1/z$ 와 위수 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Tits 대안](tits-alternative.md)
 
 #group_theory #algebra

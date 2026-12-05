@@ -99,9 +99,15 @@ $$
 
 ## 더 알아보기
 
+### 군의 구조
+
 - [Burnside 의 pᵃqᵇ 정리](burnside-pq-theorem.md)
 - [Frattini 부분군](frattini-subgroup.md)
 - [군의 증가](growth-of-groups.md)
+- [Tits 대안](tits-alternative.md)
+
+### 다른 분야에서의 쓰임
+
 - [Abel–Ruffini 정리](abel-ruffini-theorem.md)
 - [Barrington 정리](barrington-theorem.md)
 
