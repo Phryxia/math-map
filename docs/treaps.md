@@ -144,5 +144,6 @@ AVL 트리(Adelson-Velsky–Landis tree)와 red-black 트리는 삽입 한 번�
 ## 더 알아보기
 
 - [구간 최솟값 질의](range-minimum-query.md)
+- [무작위 이진 탐색 트리](random-binary-search-trees.md)
 
 #data_structures #algorithms #probability
