@@ -40,7 +40,9 @@ $f$ 가 유일한 해 $\theta^\ast$ 를 갖고 $(\theta-\theta^\ast)^{\mathsf T}
 
 $$\mathbb E\lbrack V_{t+1}\mid\mathcal F_t\rbrack\le V_t+2\alpha_t(\theta_t-\theta^\ast)^{\mathsf T}f(\theta_t)+\alpha_t^2 K(1+\Vert\theta_t\Vert^2)$$
 
-가운데 항은 음수이고 마지막 항은 $\sum\alpha_t^2\lt\infty$ 이므로 더해도 유한하다. 따라서 $V_t$ 에 유한한 보정을 더한 과정이 음이 아닌 [supermartingale](martingales.md)이고, supermartingale 수렴 정리(supermartingale convergence theorem)로 $V_t$ 가 수렴한다. 극한이 양수라면 가운데 항의 합이 $\sum\alpha_t=\infty$ 때문에 $-\infty$ 로 발산해 $V_t\ge 0$ 에 어긋나므로 극한은 $0$ 이다.
+가운데 항은 음수이고 마지막 항은 $\sum\alpha_t^2\lt\infty$ 이므로 더해도 유한하다. 따라서 $V_t$ 에 유한한 보정을 더한 과정이 음이 아닌 [supermartingale](martingales.md)이고, supermartingale 수렴 정리(supermartingale convergence theorem)로 $V_t$ 가 수렴한다. 극한이 양수라면 가운데 항의 합이 $\sum\alpha_t=\infty$ 때문에 $-\infty$ 로 발산해 $V_t\ge 0$ 에 어긋나므로 극한은 $0$ 이다. 보정을 더한 과정의 수렴은 [Robbins–Siegmund 정리](robbins-siegmund-theorem.md)의 특수한 경우다.
+
+해가 여럿이거나 부호 조건이 성립하지 않으면 [확률근사의 상미분방정식 방법](ode-method.md)으로 반복을 $\dot\theta=f(\theta)$ 의 해와 견주어 극한을 판정한다.
 
 ## 수렴 속도
 
