@@ -108,6 +108,22 @@ $$
 
 $f(x)=\lvert x\rvert$ 이면 $\nu$ 는 $0$ 에 놓인 질량 $2$ 의 점측도이고 Tanaka 공식이 나온다. $f(x)=x^2$ 이면 $\nu(da)=2\thinspace da$ 이고, 마지막 항은 점유 시간 공식에 $g=1$ 을 넣어 $\int L_t^a\thinspace da=t$ 다. 그러면 Itô 공식의 $B_t^2=2\int_0^tB_s\thinspace dB_s+t$ 가 나온다.
 
+## 연속 semimartingale 의 국소 시간
+
+$X$ 가 연속 [semimartingale](semimartingales.md)이면 Tanaka 공식으로 국소 시간을 정의한다. $\mathrm{sgn}(x)$ 를 $x\gt 0$ 에서 $1$, $x\le 0$ 에서 $-1$ 로 정하면 각 $a$ 에서 다음 식의 $L_t^a(X)$ 는 $0$ 에서 출발하는 비감소 연속 과정이고, $X_t=a$ 인 시각에서만 증가한다[^2].
+
+$$
+\lvert X_t-a\rvert=\lvert X_0-a\rvert+\int_0^t\mathrm{sgn}(X_s-a)\thinspace dX_s+L_t^a(X)
+$$
+
+점유 시간 공식은 시간 대신 2차 변동 $\langle X\rangle$ 로 잰 꼴이 된다.
+
+$$
+\int_0^tg(X_s)\thinspace d\langle X\rangle_s=\int_{-\infty}^{\infty}g(a)\thinspace L_t^a(X)\thinspace da
+$$
+
+Itô–Tanaka 공식도 $B$ 를 $X$ 로 바꾸어 그대로 성립하고, 이것을 **Meyer–Itô 공식(Meyer–Itô formula)** 이라 한다. 유계변동 부분이 있으면 $a\mapsto L_t^a(X)$ 는 연속이 아닐 수 있고 오른쪽 연속인 판본을 쓴다. $X=\lvert B\rvert$ 이면 위의 Tanaka 공식 $\lvert B\rvert=\beta+L^0$ 에서 $\int_0^t\mathrm{sgn}(X_s)\thinspace dX_s=\beta_t-L_t^0$ 이므로 $L_t^0(X)=2L_t^0$ 이고, $a\lt 0$ 에서는 $L_t^a(X)=0$ 이다.
+
 ## Lévy 정리
 
 $M_t=\max_{s\le t}B_s$ 라 하자. **Lévy 정리(Lévy's theorem)** 는 두 과정의 쌍 $(M_t-B_t,M_t)\_{t\ge 0}$ 과 $(\lvert B_t\rvert,L_t^0)\_{t\ge 0}$ 의 분포가 같다는 정리다. 특히 $L_t^0$ 은 $M_t$ 와, 따라서 $\lvert B_t\rvert$ 와 분포가 같다.
