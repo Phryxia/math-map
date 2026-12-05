@@ -156,5 +156,6 @@ $$
 - [곱셈 가중치 절차](multiplicative-weights.md)
 - [볼록 껍질 알고리즘](convex-hull-algorithms.md)
 - [볼록 비용 흐름](convex-cost-flow.md)
+- [Nash 협상 해](nash-bargaining-solution.md)
 
 #optimization #analysis
