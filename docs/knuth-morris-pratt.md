@@ -113,5 +113,6 @@ $$
 
 - [Aho–Corasick 알고리즘](aho-corasick.md)
 - [Boyer–Moore 알고리즘](boyer-moore.md)
+- [Z 알고리즘](z-algorithm.md)
 
 #algorithms #computation
