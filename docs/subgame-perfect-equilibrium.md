@@ -133,5 +133,6 @@ function backwardInduction(node, choice) {
 ## 더 알아보기
 
 - [반복 게임](repeated-games.md)
+- [신호 게임](signaling-games.md)
 
 #optimization #algorithms
