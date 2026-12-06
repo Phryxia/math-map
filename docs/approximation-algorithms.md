@@ -71,7 +71,7 @@ $\mathrm P\ne\mathrm{NP}$ 이면 $(1-\varepsilon)\ln n$ 근사는 없으므로 �
 
 - 대규모 최적화. [시설 배치](facility-location.md), 차량 경로, 작업 스케줄링, 광고 배분은 NP-난해지만 매일 풀어야 한다. 근사비 보장이 있으면 비용 계획에 최악의 경우를 넣을 수 있고, 보장 없는 휴리스틱의 초기해로도 쓴다.
 - 문제 정의의 재설계. 일반 TSP 의 근사 불가능성은 삼각부등식을 만족하는 거리 함수를 쓰도록 모형을 고치는 근거가 되고, 집합 덮개의 로그 하한은 더 나은 알고리즘 대신 문제의 특수 구조를 찾게 한다.
-- 온라인과 스트리밍. 온라인 알고리즘의 경쟁비와 스트리밍 알고리즘의 근사 인자가 같은 틀이며, 하한 증명의 기법만 정보이론 쪽으로 바뀐다.
+- 온라인과 스트리밍. [온라인 알고리즘](online-algorithms.md)의 경쟁비와 스트리밍 알고리즘의 근사 인자가 같은 틀이며, 하한 증명의 기법만 정보이론 쪽으로 바뀐다.
 
 [^1]: S. Khot, O. Regev, "Vertex cover might be hard to approximate to within 2−ε", Journal of Computer and System Sciences 74 (2008), 335–349.
 [^2]: I. Dinur, S. Safra, "On the hardness of approximating minimum vertex cover", Annals of Mathematics 162 (2005), 439–485.

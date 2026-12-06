@@ -80,10 +80,16 @@ $k$ 비트 이진 계수기(binary counter)를 $0$ 에서 시작해 $1$ 씩 $n$ 
 
 ## 더 알아보기
 
+### 자료구조
+
 - [Fibonacci 힙](fibonacci-heaps.md)
 - [Splay 트리](splay-trees.md)
 - [영속 자료구조](persistent-data-structures.md)
 - [이항 힙](binomial-heaps.md)
+
+### 입력을 한 번씩 받는 알고리즘
+
 - [Misra–Gries 알고리즘](misra-gries.md)
+- [온라인 알고리즘](online-algorithms.md)
 
 #algorithms #data_structures

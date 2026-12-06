@@ -53,7 +53,7 @@ $$
 # 활용
 
 - 거리 공간 위의 [근사 알고리즘](approximation-algorithms.md). 비용이 간선 길이의 합인 문제를 뽑은 나무 위에서 풀고 원래 공간으로 되돌리면 기대 근사비 $O(\log n)$ 이 나온다. 나무 위에서 쉬운 [k-중앙값 문제](k-median.md), 묶음 할인 망 설계(buy-at-bulk network design), 무리 [Steiner 나무 문제](steiner-tree-problem.md)(group Steiner tree problem)가 이 방법으로 처음 다항 로그 근사를 얻었다.
-- 온라인 알고리즘. 요청이 하나씩 오는 거리 공간 문제를 나무 위의 문제로 바꾸어 경쟁비 $O(\log n)$ 배 안에서 푼다.
+- [온라인 알고리즘](online-algorithms.md). 요청이 하나씩 오는 거리 공간 문제를 나무 위의 문제로 바꾸어 경쟁비 $O(\log n)$ 배 안에서 푼다.
 - 망각 경로 배정(oblivious routing). Räcke 는 그래프를 무작위 나무 분해의 볼록 결합으로 근사해, 수요를 모른 채 정한 경로가 혼잡을 최적의 $O(\log n)$ 배 안으로 지키게 했다[^3].
 - [Bourgain 매장 정리](bourgain-embedding-theorem.md)와의 관계. 나무 거리는 $\ell\_1$ 에 거리를 그대로 두고 매장되므로, 확률적 나무 매장의 평균은 $\ell\_1$ 매장을 하나 준다. 그러나 나무 하나하나는 거리를 지배하므로 Bourgain 매장과 달리 어느 쌍도 줄어들지 않는다.
 
