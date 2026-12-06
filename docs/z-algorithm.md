@@ -88,6 +88,6 @@ $S$ 의 가장 짧은 주기는 $i+Z\lbrack i\rbrack=n$ 인 가장 작은 $i$ �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Manacher 알고리즘](manacher-algorithm.md)
 
 #algorithms #computation
