@@ -117,10 +117,16 @@ $$\text{minimize}\thinspace\sum_{s}V(s)\quad\text{subject to}\quad V(s)\ge r(s,a
 
 ## 더 알아보기
 
+### 모형의 확장과 특수 사례
+
 - [부분관측 Markov 결정 과정](partially-observable-mdp.md)
+- [최적 정지](optimal-stopping.md)
+- [확률 게임](stochastic-games.md)
+
+### 학습
+
 - [다중 슬롯머신](multi-armed-bandits.md)
 - [Q 학습](q-learning.md)
 - [정책 경사](policy-gradient.md)
-- [최적 정지](optimal-stopping.md)
 
 #probability #optimization #algorithms #machine_learning

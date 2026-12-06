@@ -160,7 +160,7 @@ graph TD
 
 ## 게임과 균형
 
-먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관), [Bayes 정리](bayes.md)(확률 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
+먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관), [Bayes 정리](bayes.md)(확률 개관), [동적 계획법](dynamic-programming.md)(계산 개관), [Markov 결정 과정](markov-decision-process.md)(확률 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
 
 - [Nash 균형](nash-equilibrium.md): 전략형 게임의 혼합전략 균형, 고정점 논증과 minimax 값, 계산의 복잡도
   - [부분게임 완전 균형](subgame-perfect-equilibrium.md): 차례로 두는 게임에서 모든 부분게임에 균형인 전략 조합, 역진 귀납과 Kuhn 정리, 한 번 이탈 원리, Zermelo 정리, 최후통첩 게임과 Stackelberg 경쟁
@@ -169,6 +169,7 @@ graph TD
   - [Bayes 게임](bayesian-games.md): 자기 유형만 알고 남의 유형은 공통 사전분포로 아는 게임, 유형에서 행동으로 가는 전략과 Bayes–Nash 균형, Harsanyi 변환과 존재, 첫째 가격 경매의 균형 (n−1)v/n, 혼합전략의 순화
   - [신호 게임](signaling-games.md): 유형을 아는 쪽이 보낸 행동으로 상대가 유형을 짐작하는 게임, 완전 Bayes 균형, Spence 교육 신호의 분리 균형과 합동 균형, 직관적 기준, Crawford–Sobel 의 비용 없는 신호
   - [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md): 두 사람 영합 게임에서 혼합전략의 아래 값과 위 값이 같다는 정리, 선형계획 쌍대성에 의한 증명, 안장점의 교환 가능성, Sion 의 일반화, 곱셈 가중치 학습에 의한 근사
+    - [확률 게임](stochastic-games.md): 매 회의 수가 이득과 다음 상태를 정하는 영합 게임, 앞으로의 값을 더한 행렬 게임으로 만든 Shapley 연산자의 축약성, 정상 최적 전략, 값 반복, Big Match 와 할인하지 않는 값, 정상 Nash 균형의 존재
   - [Lemke–Howson 알고리즘](lemke-howson.md): 두 사람 게임의 균형을 최선 응답 다면체의 꼭짓점을 따라 찾는 보충 피벗, 균형 개수의 홀수성
   - [가격 무정부](price-of-anarchy.md): 가장 나쁜 균형의 사회적 비용과 최적 비용의 비, 아핀 지연에서 $4/3$ 유계와 Braess 역설
   - [Vickrey 경매](vickrey-auction.md): 최고 입찰자가 둘째 가격을 내는 봉인 경매, 진실한 입찰의 약우월성, 균등 가치의 기대 수입 (n−1)/(n+1) 과 수입 동등성, 유보 가격과 VCG 메커니즘
