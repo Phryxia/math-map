@@ -190,6 +190,7 @@ graph TD
   - [Banzhaf 지수](banzhaf-index.md): 다른 사람이 동전으로 찬반을 정할 때 내 표가 결과를 가르는 확률, Shapley–Shubik 지수와의 가중치 차이, Dubey–Shapley 특징짓기, 권력이 없는 의석과 Penrose 제곱근 법칙
   - [Nucleolus](nucleolus.md): 연합의 불만을 큰 것부터 사전식으로 최소화한 배분, Schmeidler 의 존재와 유일성, 핵 안의 위치, 선형계획의 열, Talmud 의 파산 분배
 - [Nash 협상 해](nash-bargaining-solution.md): 결렬점보다 더 얻는 이득의 곱을 최대로 하는 합의안, 네 공리에 의한 유일성과 여분의 반분, Kalai–Smorodinsky 해, Rubinstein 의 번갈아 제안하기와 할인이 사라지는 극한
+- [Fisher 시장](fisher-markets.md): 예산을 가진 사람들이 나눌 수 있는 물건을 사는 시장의 균형 가격, 예산을 가중치로 한 로그 효용 합의 볼록 계획과 Eisenberg–Gale 정리, 균형 가격의 유일성, 같은 예산의 경쟁 균형의 선망 없음, 비례 반응 동역학
 
 ## 최적 수송
 
