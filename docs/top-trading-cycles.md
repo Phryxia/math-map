@@ -86,7 +86,7 @@ function topTradingCycles(people, owner, prefers) {
 
 ## 특징짓기
 
-정리(Ma, 1994). 주택 시장의 배정 규칙 가운데 개인 합리성(누구도 처음 집보다 못한 집을 받지 않는다), Pareto 효율성, 전략 무관성을 함께 만족하는 것은 최상위 거래 순환뿐이다[^4].
+정리(Ma, 1994). 주택 시장의 배정 규칙 가운데 개인 합리성(누구도 처음 집보다 못한 집을 받지 않는다), Pareto 효율성(Pareto efficiency), 전략 무관성(strategy-proofness)을 함께 만족하는 것은 최상위 거래 순환뿐이다[^4].
 
 ## 경쟁 균형과의 관계
 
@@ -112,6 +112,6 @@ function topTradingCycles(people, owner, prefers) {
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [순차 독재](serial-dictatorship.md)
 
 #graph_theory #algorithms #optimization

@@ -160,7 +160,7 @@ graph TD
 
 ## 게임과 균형
 
-먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Brouwer 고정점 정리](brouwer-fixed-point.md)(위상 개관), [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관), [Bayes 정리](bayes.md)(확률 개관), [동적 계획법](dynamic-programming.md)(계산 개관), [Markov 결정 과정](markov-decision-process.md)(확률 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
+먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Brouwer 고정점 정리](brouwer-fixed-point.md)(위상 개관), [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관), [Bayes 정리](bayes.md)(확률 개관), [동적 계획법](dynamic-programming.md)(계산 개관), [Markov 결정 과정](markov-decision-process.md)(확률 개관), [최상위 거래 순환](top-trading-cycles.md)(그래프 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
 
 - [Nash 균형](nash-equilibrium.md): 전략형 게임의 혼합전략 균형, 고정점 논증과 minimax 값, 계산의 복잡도
   - [부분게임 완전 균형](subgame-perfect-equilibrium.md): 차례로 두는 게임에서 모든 부분게임에 균형인 전략 조합, 역진 귀납과 Kuhn 정리, 한 번 이탈 원리, Zermelo 정리, 최후통첩 게임과 Stackelberg 경쟁
@@ -192,6 +192,7 @@ graph TD
 - [Nash 협상 해](nash-bargaining-solution.md): 결렬점보다 더 얻는 이득의 곱을 최대로 하는 합의안, 네 공리에 의한 유일성과 여분의 반분, Kalai–Smorodinsky 해, Rubinstein 의 번갈아 제안하기와 할인이 사라지는 극한
 - [Fisher 시장](fisher-markets.md): 예산을 가진 사람들이 나눌 수 있는 물건을 사는 시장의 균형 가격, 예산을 가중치로 한 로그 효용 합의 볼록 계획과 Eisenberg–Gale 정리, 균형 가격의 유일성, 같은 예산의 경쟁 균형의 선망 없음, 비례 반응 동역학
   - [Walras 균형](walrasian-equilibrium.md): 서로 가진 물건을 바꾸는 교환 경제에서 초과수요를 0 으로 만드는 가격, Walras 법칙, Brouwer 고정점에 의한 Arrow–Debreu 존재 정리, 제1·제2 후생 정리, 총대체재의 유일성과 안정성, Scarf 의 불안정 예
+- [순차 독재](serial-dictatorship.md): 줄 선 순서대로 남은 물건 가운데 가장 좋은 것을 가져가는 배정, Pareto 효율성과 전략 무관성, 무작위 순서와 최상위 거래 순환의 동치, Svensson 의 특징짓기, 확률 직렬 규칙
 
 ## 최적 수송
 
