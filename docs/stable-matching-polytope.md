@@ -24,6 +24,10 @@ $$
 
 [Birkhoff–von Neumann 정리](birkhoff-von-neumann-theorem.md)는 이 행렬이 순열행렬들의 가중 평균이라는 것만 말하고, 섞인 매칭이 안정인지는 말하지 않는다. 매칭 $A\text{–}X,B\text{–}Z,C\text{–}Y$ 에서는 $C$ 가 $Y$ 보다 $X$ 를, $X$ 가 $A$ 보다 $C$ 를 좋아해 $(C,X)$ 가 차단 쌍이다.
 
+아래 그림의 굵은 선이 이 매칭이고, 빨간 점선이 차단 쌍 $(C,X)$ 다.
+
+![남자 세 명과 여자 세 명의 매칭 하나와 그 차단 쌍을 그린 그림](figures/stable-matching-polytope-blocking-pair.svg)
+
 $(C,X)$ 가 차단 쌍이 아니라는 것은 $C$ 가 $X$ 나 $X$ 보다 좋아하는 $Z$ 와 짝이거나, $X$ 가 $C$ 보다 좋아하는 $B$ 와 짝이라는 것이다. 이것을 행렬의 성분으로 적으면 $x\_{CX}+x\_{CZ}+x\_{BX}\ge1$ 이다. 위 행렬에서 이 합은 $2/6+3/6+1/6=1$ 이고, 매칭 $A\text{–}X,B\text{–}Z,C\text{–}Y$ 에서는 $0$ 이다.
 
 # 정의
