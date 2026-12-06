@@ -122,7 +122,7 @@ $$
 
 ## 단위 용량 흐름
 
-[네트워크 흐름](network-flow.md) 문서처럼 원천에서 $X$ 로, $Y$ 에서 싱크로 용량 $1$ 인 간선을 붙이면, 이 네트워크에서 Dinic 알고리즘(Dinic's algorithm)이 하는 일이 단계마다 Hopcroft–Karp 알고리즘과 같다. Even 과 Tarjan 은 같은 논법으로 단위 용량 네트워크의 Dinic 알고리즘이 $O(m\sqrt n)$ 시간임을 보였다[^2].
+[네트워크 흐름](network-flow.md) 문서처럼 원천에서 $X$ 로, $Y$ 에서 싱크로 용량 $1$ 인 간선을 붙이면, 이 네트워크에서 [Dinic 알고리즘](dinic-algorithm.md)이 하는 일이 단계마다 Hopcroft–Karp 알고리즘과 같다. Even 과 Tarjan 은 같은 논법으로 단위 용량 네트워크의 Dinic 알고리즘이 $O(m\sqrt n)$ 시간임을 보였다[^2].
 
 # 활용
 
