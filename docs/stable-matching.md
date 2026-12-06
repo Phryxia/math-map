@@ -77,7 +77,7 @@ function deferredAcceptance(prefM: number[][], rankW: number[][]): number[] {
 
 ## 룸메이트 문제
 
-한 집단 안에서 둘씩 짝짓는 룸메이트 문제(stable roommates problem)에서는 안정 매칭이 없을 수 있다[^1]. $a,b,c$ 가 각각 $b,c$ 와 $c,a$ 와 $a,b$ 의 순서로 좋아하고 $d$ 를 가장 싫어하면, $d$ 와 짝이 된 사람과 그를 가장 좋아하는 사람이 차단 쌍이 된다. R. W. Irving 은 안정 매칭이 있으면 찾고 없으면 없다고 답하는 다항시간 알고리즘을 주었다[^5].
+한 집단 안에서 둘씩 짝짓는 [안정 룸메이트 문제](stable-roommates-problem.md)에서는 안정 매칭이 없을 수 있다[^1]. $a,b,c$ 가 각각 $b,c$ 와 $c,a$ 와 $a,b$ 의 순서로 좋아하고 $d$ 를 가장 싫어하면, $d$ 와 짝이 된 사람과 그를 가장 좋아하는 사람이 차단 쌍이 된다. R. W. Irving 은 안정 매칭이 있으면 찾고 없으면 없다고 답하는 다항시간 알고리즘을 주었다[^5].
 
 # 활용
 
@@ -104,5 +104,6 @@ function deferredAcceptance(prefM: number[][], rankW: number[][]): number[] {
 - [안정 매칭의 회전](stable-matching-rotations.md)
 - [최상위 거래 순환](top-trading-cycles.md)
 - [안정 매칭 다면체](stable-matching-polytope.md)
+- [안정 룸메이트 문제](stable-roommates-problem.md)
 
 #graph_theory #algorithms #combinatorics

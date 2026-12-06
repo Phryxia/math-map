@@ -85,6 +85,6 @@ $\mu/\rho$ 에서 남자 $m\_i$ 는 더 나쁜 짝을, 여자 $w\_{i+1}$ 은 더
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [안정 룸메이트 문제](stable-roommates-problem.md)
 
 #graph_theory #algorithms #combinatorics #order_theory
