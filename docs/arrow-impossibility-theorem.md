@@ -75,6 +75,7 @@ $\lvert A\rvert=2$ 이면 다수결이 세 조건을 모두 만족하고 독재�
 
 ## 더 알아보기
 
+- [May 정리](may-theorem.md)
 - [Gibbard–Satterthwaite 정리](gibbard-satterthwaite-theorem.md)
 - [중위 투표자 정리](median-voter-theorem.md)
 - [Kemeny 순위](kemeny-ranking.md)

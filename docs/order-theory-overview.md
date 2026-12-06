@@ -77,6 +77,7 @@ graph TD
 - [순서 다면체](order-polytope.md) — 순서를 지키는 0 과 1 사이 값 매김의 다면체, 위 집합인 꼭짓점, 선형 확장 수를 n! 로 나눈 부피, 순서 다항식인 Ehrhart 다항식과 사슬 다면체
   - [Stanley 부등식](stanley-inequality.md) — 원소 하나가 k 번째에 오는 선형 확장의 수가 로그 오목이라는 정리, 순서 다면체 단면의 혼합부피 표현과 Alexandrov–Fenchel 부등식, 단봉성, Shenfeld–van Handel 의 등호 조건. 분석 개관의 Alexandrov–Fenchel 부등식을 먼저 읽는다
 - [Arrow 불가능성 정리](arrow-impossibility-theorem.md) — 유권자의 전순서를 모아 사회의 약순서를 만드는 규칙이 Pareto 조건과 독립성을 만족하면 독재라는 정리, Condorcet 순환과 Borda 규칙, 중추 유권자 증명
+- [May 정리](may-theorem.md) — 두 안의 투표에서 익명성, 중립성, 양의 반응성을 함께 만족하는 규칙이 다수결뿐이라는 정리, 세 조건의 독립성
 - [Gibbard–Satterthwaite 정리](gibbard-satterthwaite-theorem.md) — 후보가 셋 이상인 전사적 투표 규칙이 거짓 신고로 조작될 수 없으면 독재라는 정리, Borda 규칙의 조작 예, Arrow 정리로의 환원, 단봉 선호의 중앙값 규칙과 무작위 규칙
 - [중위 투표자 정리](median-voter-theorem.md) — 단봉 선호에서 봉우리의 중앙값이 모든 선택지를 다수결로 이긴다는 정리, 다수결의 추이성, 중앙값 규칙의 전략 저항성과 Moulin 의 특성화, Hotelling–Downs 모형
 - [Kemeny 순위](kemeny-ranking.md) — 유권자 순위들과의 Kendall 거리 합이 가장 작은 순위, Condorcet 조건과 독립성 위반, Mallows 모형의 최대가능도, NP-어려움과 최소 되먹임 호 집합
