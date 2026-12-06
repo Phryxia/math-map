@@ -61,7 +61,7 @@ $S=\lbrace u: u_1+u_2\le c\rbrace$ 꼴이고 $d_1+d_2\le c$ 이면 Nash 협상 �
 
 두 사람이 크기 $1$ 인 몫을 두고 번갈아 제안하고, 상대가 받아들이면 끝나고 거절하면 상대가 다음 차례에 제안한다. 한 차례가 지날 때마다 사람 $i$ 에게 몫의 가치가 $\delta_i$ 배($0\lt\delta_i\lt 1$)로 준다.
 
-정리(Rubinstein)[^3]. 이 게임의 부분게임 완전 균형(subgame perfect equilibrium)은 하나이고, 첫 제안에서 바로 합의하며 먼저 제안하는 사람 $1$ 이 받는 몫은 다음과 같다.
+정리(Rubinstein)[^3]. 이 게임의 [부분게임 완전 균형](subgame-perfect-equilibrium.md)은 하나이고, 첫 제안에서 바로 합의하며 먼저 제안하는 사람 $1$ 이 받는 몫은 다음과 같다.
 
 $$
 \frac{1-\delta_2}{1-\delta_1\delta_2}

@@ -163,6 +163,7 @@ graph TD
 먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
 
 - [Nash 균형](nash-equilibrium.md): 전략형 게임의 혼합전략 균형, 고정점 논증과 minimax 값, 계산의 복잡도
+  - [부분게임 완전 균형](subgame-perfect-equilibrium.md): 차례로 두는 게임에서 모든 부분게임에 균형인 전략 조합, 역진 귀납과 Kuhn 정리, 한 번 이탈 원리, Zermelo 정리, 최후통첩 게임과 Stackelberg 경쟁
   - [Lemke–Howson 알고리즘](lemke-howson.md): 두 사람 게임의 균형을 최선 응답 다면체의 꼭짓점을 따라 찾는 보충 피벗, 균형 개수의 홀수성
   - [가격 무정부](price-of-anarchy.md): 가장 나쁜 균형의 사회적 비용과 최적 비용의 비, 아핀 지연에서 $4/3$ 유계와 Braess 역설
   - [Vickrey 경매](vickrey-auction.md): 최고 입찰자가 둘째 가격을 내는 봉인 경매, 진실한 입찰의 약우월성, 균등 가치의 기대 수입 (n−1)/(n+1) 과 수입 동등성, 유보 가격과 VCG 메커니즘
