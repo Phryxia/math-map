@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T17:04:00.536Z",
-  "nextSeq": 3701,
+  "savedAt": "2026-12-06T20:51:20.864Z",
+  "nextSeq": 3704,
   "items": [
     {
       "id": "0f207c8b",
@@ -1940,14 +1940,6 @@
       "seq": 1823
     },
     {
-      "id": "95b2d059",
-      "title": "borsuk-ulam 의 후속 간선",
-      "priority": 11,
-      "note": "37차 회차(2026-10-07)에 borsuk-ulam 을 brouwer-fixed-point 의 자식으로 만들었고 자식이 없어 '아직 연결한 문서가 없다' 로 두었다. 후속 간선 후보 셋. (1) Tucker 보조정리를 별도 문서로 만들면 borsuk-ulam 의 자식이다(성질 절이 아니라 활용 절에 진술만 있다). sperner-lemma 가 brouwer-fixed-point 의 자식인 것과 같은 자리다. (2) 목걸이 분할 정리(Alon 1987)를 조합론 문서로 만들면 자식 후보다. (3) Kneser 추측 자체를 graph-coloring 아래 문서로 세우면 borsuk-ulam 과 graph-coloring 의 공동 자식이 되는데 부모 둘 다 필요한지 판단이 필요하다. 지금은 erdos-ko-rado:65 의 본문 링크로만 이어 두었다.",
-      "createdAt": "2026-10-07T00:42:29.775Z",
-      "seq": 1825
-    },
-    {
       "id": "2604cb63",
       "title": "공액기울기법을 별도 문서로 세우지 않은 판정",
       "priority": 11,
@@ -1970,14 +1962,6 @@
       "note": "37차 회차(2026-10-07)에 tangent-bundle 을 vector-bundles 의 자식으로 만들었고 자식이 없어 '아직 연결한 문서가 없다' 로 두었다. 후속 간선 후보 셋. (1) 접속(connection) 문서가 저장소에 없다. tangent-bundle 의 '## 접다발의 접다발' 절이 수직 부분다발과 수평 분해를 적으며 접속을 링크 없이 이름만 썼다(0절). vector-bundles 와 curvature 도 접속을 언급한다. 만들면 tangent-bundle 또는 vector-bundles 의 자식이고 riemannian-metrics, curvature, geodesics 의 부모 후보다. 어디에 붙일지 판정이 필요하다. (2) 여접다발의 표준 심플렉틱 구조는 큐 7b718724 에 따로 있고, 만들면 tangent-bundle 과 symplectic-manifolds 의 공동 자식 후보다. (3) Whitney 매장 정리(큐 c503ef57)는 접다발의 rank 와 Sard 정리를 쓰므로 tangent-bundle 의 자식 후보다. 본문 링크는 이번 회차에 vector-fields 와 vector-bundles 에 걸었다.",
       "createdAt": "2026-10-07T00:51:48.963Z",
       "seq": 1829
-    },
-    {
-      "id": "8107b31f",
-      "title": "whitney-embedding 의 후속 간선",
-      "priority": 11,
-      "note": "37차 회차(2026-10-07)에 whitney-embedding 을 partitions-of-unity 와 tangent-bundle 의 자식으로 만들었고 자식이 없어 '아직 연결한 문서가 없다' 로 두었다. 후속 간선 후보 둘. (1) Nash 등거리 매장 정리를 문서로 만들면 whitney-embedding 의 자식이다. 활용 절의 'Riemann 계량의 존재' 항목이 Nash 를 링크 없이 이름만 썼다. (2) 횡단성 정리(transversality)를 문서로 만들면 whitney-embedding 과 Sard 정리 문서(큐에 있음)의 공동 자식 후보다. Whitney 트릭이 그 언어로 적힌다. 본문 링크는 이번 회차에 partitions-of-unity 의 활용 절에 걸었다.",
-      "createdAt": "2026-10-07T00:54:57.277Z",
-      "seq": 1832
     },
     {
       "id": "31ca76cc",
@@ -2058,22 +2042,6 @@
       "note": "2026-10-07 36차 회차에 쓴 다섯을 다음 회차에 다시 읽는다. doob-decomposition(84줄), trust-region-policy-optimization(98줄), tate-cohomology(88줄), roth-theorem(80줄), group-sequential-design(84줄)이다.\n\n작성 중 검사에서 걸러 고친 것 넷. (1) doob-decomposition 개요의 '증감이 ~를 그대로 말한다' 를 의인화로 보아 '~와 같다' 로, '직관 절의 S_n^2-n 은' 을 문서 자신을 가리키는 메타 서술로 보아 '동전 걷기 S_n 에서는' 으로 고쳤다. (2) 같은 문서 직관 첫 문단의 '~기 때문이다' 를 '~이므로' 로 합쳤다. (3) trust-region-policy-optimization 활용 둘째의 '신뢰영역의 구실을 겹으로 둔다' 를 '보폭을 한 번 더 묶는다' 로 고쳤다. (4) group-sequential-design 의 '## 1 종 오류율의 유지' 를 4절 헤딩 grep 이 '지' 로 끝나는 것으로 잡아 '## 1 종 오류율의 통제' 로 바꿨다(오탐이지만 패턴을 피했다).\n\n읽을 때 볼 것 셋. (1) 직관 절이 네 문단인 문서가 셋이다(doob-decomposition trust-region-policy-optimization tate-cohomology). 4절의 '두 문단' 문구와 모범 예의 어긋남이 아직 독자 판단 대기(큐 08e59419)이므로, 판정이 내려지면 다섯 문서를 함께 손본다. (2) group-sequential-design 의 수치 넷(0.14, 2.413, 2%, 20%)이 K=5 등간격 가정의 표준값이다. 각주 셋을 Pocock Biometrika 64(1977) 191-199, O'Brien-Fleming Biometrics 35(1979) 549-556, Lan-DeMets Biometrika 70(1983) 659-663 으로 달았으나 쪽수까지 다시 대조할 것. (3) roth-theorem 성질 절의 'Siegel 보조정리' 와 'Roth 보조정리' 는 이름만 쓴다. 두 보조정리의 진술을 한 문장씩 넣을지 판단한다.\n\n검사는 전부 통과했다. 수식 여섯, 금지 매크로, 문장형 헤딩, 비유, 금지 표현, 열린 문제 절, 두문자어 첫 등장, 키릴·그리스 혼입, 수식 안 글자 연산자를 다섯 문서에 각각 돌렸다.",
       "createdAt": "2026-10-07T13:04:46.909Z",
       "seq": 1861
-    },
-    {
-      "id": "071e4236",
-      "title": "sampling-theorem 의 후속 간선",
-      "priority": 11,
-      "note": "38차 회차(2026-10-07)에 새로 썼다(89줄, 부모 fourier-transform 과 poisson-summation, analysis-overview '급수와 변환' 갈래 Mellin 변환 뒤). 자식은 아직 없고 더 알아보기가 '아직 연결한 문서가 없다' 다. 후속 후보 셋. (1) Paley-Wiener 정리(대역제한 함수의 해석적 연장과 지수형 증가의 대응) - 저장소에 문서가 없다. 정의 절이 Paley-Wiener 공간을 이름만 쓰고 지나가므로 그 정리 쪽으로 가는 자리가 비어 있다. (2) 프레임과 비균일 표본화(Duffin-Schaeffer, Beurling 밀도) - 문서가 없다. 정규직교 기저 절이 임계 표본화만 다루므로 과표본화 쪽 확장이다. (3) 압축 센싱과 L1 복원 - 큐 9e2cd37d(l1 정칙화와 희소 회복)가 같은 자리를 부르고, 표본화율 하한을 대역폭 대신 희소성으로 바꾸는 축이다. 그 항목을 쓸 때 sampling-theorem 을 부모로 둘지 판단한다. 지금 자식으로 둘 문서가 저장소에 하나도 없으므로 리프로 남겼다.",
-      "createdAt": "2026-10-07T16:52:17.922Z",
-      "seq": 1863
-    },
-    {
-      "id": "5160737d",
-      "title": "julia-set 의 후속 간선",
-      "priority": 11,
-      "note": "38차 회차(2026-10-07)에 새로 썼다(85줄, 부모 montel-theorem 하나, complex-analysis-overview '영점과 값 분포' 갈래 Montel 정리 뒤). 큐 67c977b9 의 처리 결과이고 그 항목은 지웠다. 제목은 요청의 'Julia 집합과 Fatou 집합' 에서 4절 제목 규칙대로 'Julia 집합' 으로 좁혔다. Fatou 집합은 여집합이므로 정의 절에서 함께 세우고 별도 문서로 두지 않았다. 자식은 아직 없다. 후속 후보 셋. (1) Mandelbrot 집합 - 문서가 없다. 활용 셋째 항목이 이름만 쓰고 지나가며, 매개변수 공간 쪽 축이라 julia-set 의 자식이 맞다. (2) Fatou 성분의 분류(끌어당기는 영역, Siegel 원판, Herman 고리, Sullivan 의 유랑영역 없음 정리) - 문서가 없다. 성질 절이 반발 주기점만 다루고 Fatou 쪽 구조는 비어 있다. (3) Julia 집합의 Hausdorff 차원 - Hausdorff 차원 문서 자체가 저장소에 없으므로(ls docs 에 hausdorff 없음) 그 문서가 먼저다.",
-      "createdAt": "2026-10-07T16:55:37.033Z",
-      "seq": 1864
     },
     {
       "id": "5e27bdf8",
@@ -2298,14 +2266,6 @@
       "note": "41차에 kolmogorov-extension(Kolmogorov 확장정리, 92줄)을 product-measure 와 random-variables 의 자식으로 새로 달고 리프로 남겼다. 큐 31d0a786 의 처리 결과이고 그 항목은 지웠다. product-measure 의 자식이 둘이 되었고(Fubini-Tonelli 다음), random-variables 의 '### 조건부 구조와 확률과정' 묶음에 조건부 기댓값 다음으로 넣었다. 자식 후보: (1) brownian-motion - 간선을 긋지 않았다. 5절 '부모를 빼도 자식의 개요가 그대로 읽히는가' 에 걸린다. brownian-motion 의 개요와 직관은 무작위 걷기의 극한으로 서고 이 정리는 '## 구성' 절에서 존재를 보이는 한 수단으로만 쓰이며, 같은 절이 Levy-Ciesielski 급수 구성을 대안으로 든다. 본문 링크로 충분해 그렇게 했다. (2) gaussian-processes - 같은 이유로 긋지 않았다. 핵과 평균함수로 과정을 지정하는 것이 주제이고 존재는 한 문장이다. 본문 링크를 걸었다. (3) Kolmogorov-Chentsov 연속성 판정 - 저장소에 문서가 없다. 이 문서의 '## 연속 판본' 절이 통조림 sigma 대수가 연속함수 집합을 담지 못하는 이유까지 적었으므로, 별도 문서는 증분의 적률 조건과 Holder 연속성 지수, 판본의 정의, Brown 운동과 확률미분방정식 해의 경로 정칙성에 쓰이는 자리가 내용이 된다. 부모 후보는 kolmogorov-extension 과 brownian-motion 이다. (4) Ionescu-Tulcea 정리 - '## Ionescu-Tulcea 정리와의 대비' 절이 전이핵 열에서의 구성과 위상 조건의 차이를 적었다. 별도 문서로 쓰려면 전이핵의 정의와 Markov 연쇄 경로측도의 구성이 내용이 되는데 markov-chains 와 겹치므로 판단이 필요하다. 본문 링크를 건 곳 셋: brownian-motion 41, product-measure 96, gaussian-processes 25.",
       "createdAt": "2026-10-09T16:54:13.929Z",
       "seq": 1986
-    },
-    {
-      "id": "e9b61af6",
-      "title": "hausdorff-dimension 의 후속 간선",
-      "priority": 11,
-      "note": "41차에 hausdorff-dimension(Hausdorff 차원, 115줄)을 caratheodory-extension 과 cantor-set 의 자식으로 새로 달고 리프로 남겼다. 두 부모의 리프가 닫혔다. 같은 회차에 쓴 세 문서(caratheodory-extension cantor-set hausdorff-dimension)가 한 축을 이룬다. 자식 후보: (1) 기하적 측도론의 정상집합(rectifiable set)과 면적 공식 - 저장소에 문서가 없다. '## 기하적 측도론의 면적' 절이 k 차원 측도가 면적을 준다는 것만 적었으므로 별도 문서는 정상성의 정의, 근사 접평면, 면적 공식과 여면적 공식, 극소곡면의 변분 문제가 내용이 된다. 부모 후보는 hausdorff-dimension 과 lipschitz-maps. (2) 반복함수계와 Hutchinson 정리 - banach-fixed-point:105 가 반복함수계를 이름만 쓴다. 자기유사 집합 절이 차원 공식만 적었으므로 별도 문서는 축약사상 모임의 불변집합이 유일하다는 Hutchinson 정리, 열린집합 조건, 끌어당기는 집합의 구성이 내용이 된다. 부모 후보는 banach-fixed-point 와 hausdorff-dimension. (3) Bowen 공식과 열역학 형식 - '## 동역학계의 불변집합' 절이 압력 함수의 영점으로 차원이 나온다는 것만 적었다. kolmogorov-sinai-entropy 와 겹치는지 판단이 필요하다. (4) Frostman 보조정리 - 차원의 하한을 측도의 존재로 얻는 도구이고 이 문서에 넣지 않았다. 별도 문서보다 이 문서의 성질 절에 한 절로 더하는 것이 적절해 보인다. 본문 링크를 건 곳 넷: measure 100, cantor-set 73, diophantine-approximation 63, isoperimetric-inequality 81.",
-      "createdAt": "2026-10-09T16:57:16.316Z",
-      "seq": 1987
     },
     {
       "id": "cc6985ce",
@@ -4730,6 +4690,14 @@
       "note": "#algorithms #computation. 부모 online-algorithms. Sleator–Tarjan 의 목록 갱신(move-to-front 2-경쟁), Manasse–McGeoch–Sleator 의 k 서버 추측과 Koutsoupias–Papadimitriou 의 일 함수 알고리즘 2k-1 경쟁. 2026-12-06 에 원어(k-server, list update, move-to-front) 검색으로 문서와 절이 없음을 확인했다.",
       "createdAt": "2026-12-06T17:03:51.453Z",
       "seq": 3700
+    },
+    {
+      "id": "8f4db054",
+      "title": "위상 압력과 열역학 형식",
+      "priority": 10,
+      "note": "#analysis #measure_theory #probability. 2026-12-06 회차에 bowen-formula 를 쓰면서 압력을 주기점 합의 증가율로만 정의했다. 변분 원리(압력이 엔트로피와 적분의 합의 상한), 평형 상태와 Gibbs 측도, Ruelle 전이 작용소와 Ruelle–Perron–Frobenius 정리가 내용이다. 부모 후보 kolmogorov-sinai-entropy, bowen-formula 는 자식 쪽. 저장소에 압력, Gibbs 측도, 전이 작용소 제목의 문서가 없음을 확인했다.",
+      "createdAt": "2026-12-06T20:46:18.103Z",
+      "seq": 3703
     },
     {
       "id": "dfb3e493",
