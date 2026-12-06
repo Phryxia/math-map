@@ -54,7 +54,7 @@ $\mathrm{NS}(X)\otimes\mathbb R$ 은 $H^{1,1}$ 의 실수 부분에 들어가므
 
 ## 사영 다양체에서
 
-$X$ 가 사영 다양체이면 정칙 선다발은 인자에서 오므로, $(1,1)$ 류는 모두 곡선이나 초곡면의 정수 결합의 류다. 이것이 Hodge 추측(Hodge conjecture)의 $k=1$ 경우다.
+$X$ 가 사영 다양체이면 정칙 선다발은 인자에서 오므로, $(1,1)$ 류는 모두 곡선이나 초곡면의 정수 결합의 류다. 이것이 [Hodge 추측](hodge-conjecture.md)의 $k=1$ 경우다.
 
 # 활용
 
@@ -78,5 +78,6 @@ $X$ 가 사영 다양체이면 정칙 선다발은 인자에서 오므로, $(1,1
 
 - [Kodaira 매장 정리](kodaira-embedding-theorem.md)
 - [Noether–Lefschetz 정리](noether-lefschetz-theorem.md)
+- [Hodge 추측](hodge-conjecture.md)
 
 #complex_analysis #algebra #differential_geometry #theorem

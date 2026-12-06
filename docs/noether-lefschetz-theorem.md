@@ -40,7 +40,7 @@ $d\le 3$ 에서는 정리가 성립하지 않는다. 이차곡면은 $\mathrm{Pi
 
 # 활용
 
-- Hodge 추측의 시험. 곡면의 대수적 류가 $H^{1,1}$ 의 정수류와 같다는 것은 Lefschetz (1,1) 정리이고, 고차원의 Hodge 류에 대한 같은 물음이 Hodge 추측(Hodge conjecture)이다. Noether–Lefschetz 궤적은 Hodge 류가 생기는 곳이 셀 수 있는 대수적 집합의 합집합이라는 Cattani–Deligne–Kaplan 정리의 곡면 판본이다.
+- [Hodge 추측](hodge-conjecture.md)의 시험. 곡면의 대수적 류가 $H^{1,1}$ 의 정수류와 같다는 것은 Lefschetz (1,1) 정리이고, 고차원의 Hodge 류에 대한 같은 물음이 Hodge 추측(Hodge conjecture)이다. Noether–Lefschetz 궤적은 Hodge 류가 생기는 곳이 셀 수 있는 대수적 집합의 합집합이라는 Cattani–Deligne–Kaplan 정리의 곡면 판본이다.
 - K3 곡면의 모듈라이. 편극 K3 곡면의 모듈라이에서 Picard 수가 $2$ 이상인 궤적은 Heegner 인자이고, 이 인자들의 생성함수가 모듈러 형식이 된다(Borcherds, Maulik–Pandharipande).
 - 곡선의 셈. 사차곡면의 족에서 Noether–Lefschetz 궤적과 곡선의 [Gromov–Witten 불변량](gromov-witten-invariants.md)을 맞추는 계산이 K3 곡면의 곡선 셈에 쓰인다.
 

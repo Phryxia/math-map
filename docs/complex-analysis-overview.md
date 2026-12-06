@@ -163,6 +163,7 @@ graph TD
     - [중간 Jacobi 다양체](intermediate-jacobian.md): 삼차원 다양체의 셋째 코호몰로지의 아래쪽 Hodge 조각을 정수 격자로 나눈 복소 원환체, Abel–Jacobi 사상, (3,0) 조각이 0 일 때의 주편극, 부풀림 공식과 Clemens–Griffiths 판정법, 삼차 초곡면의 theta 인자
   - [Kähler 다양체](kahler-manifolds.md): 조화형식으로 읽는 코호몰로지
     - [Lefschetz (1,1) 정리](lefschetz-1-1-theorem.md): 정수 2 차 코호몰로지류가 선다발의 첫째 Chern 류일 조건이 (1,1) 성분에만 놓이는 것이라는 정리, 지수 완전열로 하는 증명, Néron–Severi 군과 Picard 수, 원환면과 타원곡선 곱의 예. 위상 개관의 Picard 군을 먼저 읽는다
+      - [Hodge 추측](hodge-conjecture.md): (k,k) 성분에 놓이는 유리 코호몰로지류가 대수적 순환의 류라는 추측, 여차원 1 과 곡선의 경우, 정수 계수 판본과 Kähler 판본의 반례, Hodge 궤적의 대수성
     - [Kodaira 소멸 정리](kodaira-vanishing-theorem.md): 양의 선다발 L 에 대해 K ⊗ L 의 높은 코호몰로지가 0 이라는 정리, Bochner–Kodaira–Nakano 항등식으로 하는 증명, 양성 조건이 없을 때의 반례, Kawamata–Viehweg 와 Akizuki–Nakano 판본. 대수 개관의 Serre 쌍대성을 먼저 읽는다
     - [Kodaira 매장 정리](kodaira-embedding-theorem.md): 양의 선다발의 큰 거듭제곱이 사영공간으로의 매장을 준다는 정리, 원환면에서 ℘ 와 ℘′ 으로 하는 삼차곡선 모형, 부풀림과 소멸로 하는 증명, 정수 Kähler 류에 의한 사영성 판정, 곡선의 차수 2g + 1, 원환면의 Riemann 조건
     - [Albanese 다양체](albanese-variety.md): 정칙 1 형식의 적분이 주는 복소 원환면과 사상, 쌍타원 곡면의 첫째 올 구조, 원환면으로 가는 사상의 보편 성질, Pic⁰ 와의 쌍대, 곡선·선직곡면·K3 곡면의 예

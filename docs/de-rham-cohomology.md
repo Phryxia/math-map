@@ -121,7 +121,7 @@ $\Delta$ 가 타원형 작용소(elliptic operator)이므로 $\mathcal H^k$ 는 
 - 벡터해석. $\mathbb R^3$ 의 영역에서 회전이 $0$ 인 벡터장이 기울기인지는 그 영역의 $H^1_{\mathrm{dR}}$ 로 정해진다. 영역이 수축가능하면 항상 기울기이고, $z$ 축을 뺀 영역에서는 $z$ 축을 도는 적분이 $0$ 인 것만 기울기다.
 - Aharonov–Bohm 효과(Aharonov–Bohm effect). 솔레노이드 바깥 영역에서 자기장은 $0$ 이지만 퍼텐셜 1-형식은 닫힘형식이고 완전형식이 아니다. 이 형식을 솔레노이드 둘레로 적분한 값이 자기 선속이고, 이 값이 관측되는 위상차를 정한다.
 - [Gauss–Bonnet 정리](gauss-bonnet.md)와 [지표 정리](index-theorem.md)는 곡률로 만든 닫힘형식의 적분이 Euler 지표 같은 위상 불변량과 같다는 진술이다. 두 계량에서 만든 형식의 차가 완전형식이므로 두 형식의 코호몰로지류가 같고 적분값도 같다.
-- 복소다양체에서는 Dolbeault 코호몰로지(Dolbeault cohomology)로 세분되고, Hodge 추측(Hodge conjecture)은 사영 복소다양체에서 $(p,p)$ 형 유리 코호몰로지류가 대수적 부분다양체들이 정하는 코호몰로지류의 유리 선형결합인지를 묻는다.
+- 복소다양체에서는 Dolbeault 코호몰로지(Dolbeault cohomology)로 세분되고, [Hodge 추측](hodge-conjecture.md)은 사영 복소다양체에서 $(p,p)$ 형 유리 코호몰로지류가 대수적 부분다양체들이 정하는 코호몰로지류의 유리 선형결합인지를 묻는다.
 - de Rham 복합체는 상수층 $\underline{\mathbb R}$ 의 분해이므로 de Rham 코호몰로지는 [층](sheaves.md) 코호몰로지 $H^k(M;\underline{\mathbb R})$ 와 같다.
 
 # 연관 문서
