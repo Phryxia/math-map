@@ -104,7 +104,7 @@ $$
 
 ## 정의의 정당화
 
-프랙탈을 축약사상들의 모임에 대한 불변집합으로 정의하는 반복함수계(iterated function system), 재귀적으로 정의된 함수나 자료형의 존재 논증, 게임이론의 균형 존재 증명이 모두 완비 공간에서 고정점을 찾는 형태다.[^1]
+프랙탈을 축약사상들의 모임에 대한 불변집합으로 정의하는 [반복함수계](iterated-function-systems.md), 재귀적으로 정의된 함수나 자료형의 존재 논증, 게임이론의 균형 존재 증명이 모두 완비 공간에서 고정점을 찾는 형태다.[^1]
 
 [^1]: Jiří Lebl, *Basic Analysis*, Fixed point theorem and Picard's theorem again. 축약사상 고정점 정리의 증명과 미분방정식 응용. https://www.jirka.org/ra/html/sec_metpicard.html
 
@@ -128,5 +128,6 @@ $$
 - [상미분방정식](ordinary-differential-equations.md)
 - [Ekeland 변분 원리](ekeland-variational-principle.md)
 - [Markov 결정 과정](markov-decision-process.md)
+- [반복함수계](iterated-function-systems.md)
 
 #analysis #functional_analysis #computation #theorem
