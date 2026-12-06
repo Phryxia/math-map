@@ -16,7 +16,9 @@
 
 # 정의
 
-입찰자 $1,\dots,n$ 의 가치 $v_i$ 가 서로 독립이고 $\lbrack 0,\bar v\rbrack$ 위의 같은 분포 $F$ 를 따른다. 각자 자기 가치만 알고 남의 가치는 분포만 안다. 각 입찰자의 전략이 가치에서 입찰액으로 가는 함수이고, 다른 사람의 전략이 주어졌을 때 모든 가치에서 기대 이득을 최대로 하는 전략의 묶음을 **Bayes–Nash 균형(Bayes–Nash equilibrium)** 이라 한다. 남의 가치를 모르는 [Bayes 게임](bayesian-games.md)에서의 [Nash 균형](nash-equilibrium.md)이다. 직관 절의 $b(v)=v/2$ 와 $b(v)=v^2/2$ 가 각 경매의 Bayes–Nash 균형이다.
+입찰자 $1,\dots,n$ 의 가치 $v_i$ 가 서로 독립이고 $\lbrack 0,\bar v\rbrack$ 위의 같은 분포 $F$ 를 따른다. 각자 자기 가치만 알고 남의 가치는 분포만 안다.
+
+각 입찰자의 전략이 가치에서 입찰액으로 가는 함수이고, 다른 사람의 전략이 주어졌을 때 모든 가치에서 기대 이득을 최대로 하는 전략의 묶음을 **Bayes–Nash 균형(Bayes–Nash equilibrium)** 이라 한다. 남의 가치를 모르는 [Bayes 게임](bayesian-games.md)에서의 [Nash 균형](nash-equilibrium.md)이다. 직관 절의 $b(v)=v/2$ 와 $b(v)=v^2/2$ 가 각 경매의 Bayes–Nash 균형이다.
 
 어떤 경매의 균형에서 가치가 $v$ 인 입찰자가 물건을 받을 확률을 $Q(v)$, 내는 돈의 기댓값을 $P(v)$ 라 하자. 이득의 기댓값은 다음과 같다.
 

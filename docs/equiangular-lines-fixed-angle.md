@@ -64,7 +64,9 @@ $$
 
 이다[^1]. 스펙트럼 반지름이 $\lambda$ 인 정점 $k$ 개의 그래프 $H$ 를 잡는다. 정점 수가 최소이므로 $H$ 는 연결되어 있고, [Perron–Frobenius 정리](perron-frobenius.md)로 $\lambda$ 는 $H$ 의 단순 고윳값이다.
 
-$d-1=m(k-1)+r$, $0\le r\lt k-1$ 로 쓰고 $H$ 의 복사본 $m$ 개와 고립 정점 $r$ 개로 된 그래프의 인접행렬을 $A$ 로 둔다. $\lambda I-A$ 는 양의 준정부호이고 영공간의 차원이 $m$ 이다. 정의 절의 $G=2\alpha(\lambda I-A+J/2)$ 는 대각이 $1$ 이고 나머지가 $\pm\alpha$ 인 양의 준정부호 행렬이며 계수가 $(mk+r)-m+1=d$ 이하다. $G$ 를 $B^{\mathsf T}B$ 로 분해하면 $B$ 의 열이 $\mathbb R^d$ 의 등각 직선 $mk+r=\lfloor k(d-1)/(k-1)\rfloor$ 개를 준다. 직관 절은 $H$ 가 간선 하나, $m=2$, $r=0$ 인 경우다.
+$d-1=m(k-1)+r$, $0\le r\lt k-1$ 로 쓰고 $H$ 의 복사본 $m$ 개와 고립 정점 $r$ 개로 된 그래프의 인접행렬을 $A$ 로 둔다. $\lambda I-A$ 는 양의 준정부호이고 영공간의 차원이 $m$ 이다. 정의 절의 $G=2\alpha(\lambda I-A+J/2)$ 는 대각이 $1$ 이고 나머지가 $\pm\alpha$ 인 양의 준정부호 행렬이며 계수가 $(mk+r)-m+1=d$ 이하다.
+
+$G$ 를 $B^{\mathsf T}B$ 로 분해하면 $B$ 의 열이 $\mathbb R^d$ 의 등각 직선 $mk+r=\lfloor k(d-1)/(k-1)\rfloor$ 개를 준다. 직관 절은 $H$ 가 간선 하나, $m=2$, $r=0$ 인 경우다.
 
 ## Jiang–Tidor–Yao–Zhang–Zhao 정리
 

@@ -20,7 +20,9 @@ $$
 
 그러므로 오차는 걸음마다 $1/\sqrt5\approx 0.447$ 배, 두 걸음에 $1/5$ 배가 된다.
 
-두 걸음의 배율 $p(\lambda)$ 는 $p(0)=1$ 인 이차다항식이다. Chebyshev 반복은 고윳값 구간을 $\lbrack -1,1\rbrack$ 로 보내는 변수에서 $T_2$ 를 썼다. 여기서는 두 고윳값을 잇는 선분을 $\lbrack -1,1\rbrack$ 로 보내는 $t=(2-\lambda)/i$ 를 쓴다. $\lambda=2+i$ 는 $t=-1$, $\lambda=2-i$ 는 $t=1$, $\lambda=0$ 은 $t=-2i$ 로 간다. $T_2(t)=2t^2-1$ 을 $\lambda=0$ 에서의 값 $T_2(-2i)=-9$ 로 나누면 다음과 같다.
+두 걸음의 배율 $p(\lambda)$ 는 $p(0)=1$ 인 이차다항식이다. Chebyshev 반복은 고윳값 구간을 $\lbrack -1,1\rbrack$ 로 보내는 변수에서 $T_2$ 를 썼다.
+
+여기서는 두 고윳값을 잇는 선분을 $\lbrack -1,1\rbrack$ 로 보내는 $t=(2-\lambda)/i$ 를 쓴다. $\lambda=2+i$ 는 $t=-1$, $\lambda=2-i$ 는 $t=1$, $\lambda=0$ 은 $t=-2i$ 로 간다. $T_2(t)=2t^2-1$ 을 $\lambda=0$ 에서의 값 $T_2(-2i)=-9$ 로 나누면 다음과 같다.
 
 $$
 p(\lambda)=\frac{T_2\bigl((2-\lambda)/i\bigr)}{T_2(-2i)}=\frac{2(2-\lambda)^2+1}{9}

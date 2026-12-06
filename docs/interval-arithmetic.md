@@ -69,7 +69,9 @@ $$
 
 정리. $X$ 안의 근은 모두 $N(X)$ 에 있다. $N(X)\subseteq X$ 이면 $X$ 안에 근이 정확히 하나 있고, $N(X)\cap X=\varnothing$ 이면 $X$ 안에 근이 없다.
 
-증명의 요지. 근 $r\in X$ 에서 평균값 정리로 $0=f(m)+f'(\xi)(r-m)$ 이므로 $r=m-f(m)/f'(\xi)\in N(X)$ 다. $0\notin F'(X)$ 이므로 $f$ 는 $X$ 에서 단조이고 근은 많아야 하나다. $X=\lbrack a,b\rbrack$, $f'\ge c\gt 0$, $f(m)\gt 0$ 인 경우에 $N(X)\subseteq X$ 는 $f(m)\le c(m-a)$ 를 함의하고, 평균값 정리로 $f(a)\le f(m)-c(m-a)\le 0$ 이다. [중간값 정리](intermediate-value-theorem.md)로 $\lbrack a,m\rbrack$ 에 근이 있다. 다른 부호의 경우도 같다.
+증명의 요지. 근 $r\in X$ 에서 평균값 정리로 $0=f(m)+f'(\xi)(r-m)$ 이므로 $r=m-f(m)/f'(\xi)\in N(X)$ 다. $0\notin F'(X)$ 이므로 $f$ 는 $X$ 에서 단조이고 근은 많아야 하나다.
+
+$X=\lbrack a,b\rbrack$, $f'\ge c\gt 0$, $f(m)\gt 0$ 인 경우에 $N(X)\subseteq X$ 는 $f(m)\le c(m-a)$ 를 함의하고, 평균값 정리로 $f(a)\le f(m)-c(m-a)\le 0$ 이다. [중간값 정리](intermediate-value-theorem.md)로 $\lbrack a,m\rbrack$ 에 근이 있다. 다른 부호의 경우도 같다.
 
 $f(x)=x^2-2$, $X\_0=\lbrack 1,2\rbrack$, $m=1.5$ 에서 $f(m)=0.25$, $F'(X\_0)=2X\_0=\lbrack 2,4\rbrack$ 이므로 $N(X\_0)=\lbrack 1.375,1.4375\rbrack\subseteq X\_0$ 이다. 따라서 $\lbrack 1,2\rbrack$ 에 근이 하나 있다는 것이 증명된다.
 

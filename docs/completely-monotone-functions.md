@@ -38,7 +38,9 @@ $$
 
 $f(s)=\frac12e^{-s}+\frac12e^{-3s}$ 은 $t=1$ 과 $t=3$ 에 무게 $\frac12$ 씩을 둔 $\mu$ 이고, $1/s$ 는 $\lbrack 0,\infty)$ 위의 길이 측도다. 우변은 측도 $\mu$ 의 [Laplace 변환](laplace-transform.md)이다.
 
-*증명의 요지.* 우변이 완전 단조인 것은 적분 안에서 미분하면 $(-1)^nf^{(n)}(s)=\int t^ne^{-st}\thinspace d\mu(t)\ge 0$ 이 되는 데서 나온다. 거꾸로 $a,h\gt 0$ 을 잡고 수열 $c_n=f(a+nh)$ 를 본다. $(-1)^k(\Delta^kc)\_n$ 은 $h^k(-1)^kf^{(k)}$ 의 평균값으로 적히므로 음이 아니고, [Hausdorff 적률 문제](hausdorff-moment-problem.md)의 정리로 $c_n$ 은 $\lbrack 0,1\rbrack$ 위의 측도의 적률이다. 적률 변수 $x$ 를 $x=e^{-ht}$ 로 바꾸면 $f(a+nh)=\int e^{-nht}\thinspace d\mu_h(t)$ 이고, $h\to 0$ 과 $a\to 0$ 에서 측도의 극한을 잡으면 $\mu$ 가 나온다. 유일성은 Laplace 변환의 유일성이다. ∎
+*증명의 요지.* 우변이 완전 단조인 것은 적분 안에서 미분하면 $(-1)^nf^{(n)}(s)=\int t^ne^{-st}\thinspace d\mu(t)\ge 0$ 이 되는 데서 나온다.
+
+거꾸로 $a,h\gt 0$ 을 잡고 수열 $c_n=f(a+nh)$ 를 본다. $(-1)^k(\Delta^kc)\_n$ 은 $h^k(-1)^kf^{(k)}$ 의 평균값으로 적히므로 음이 아니고, [Hausdorff 적률 문제](hausdorff-moment-problem.md)의 정리로 $c_n$ 은 $\lbrack 0,1\rbrack$ 위의 측도의 적률이다. 적률 변수 $x$ 를 $x=e^{-ht}$ 로 바꾸면 $f(a+nh)=\int e^{-nht}\thinspace d\mu_h(t)$ 이고, $h\to 0$ 과 $a\to 0$ 에서 측도의 극한을 잡으면 $\mu$ 가 나온다. 유일성은 Laplace 변환의 유일성이다. ∎
 
 ## 곱과 합성
 
