@@ -64,7 +64,7 @@ $r\ge(1+\varepsilon)n$ 이고 해시 함수가 충분히 독립이면, 키 $n$ �
 # 활용
 
 - 네트워크 장비. 라우터와 스위치가 패킷마다 조회 횟수가 정해져 있어야 하는 주소 표를 뻐꾸기 해싱으로 둔다.
-- 뻐꾸기 필터(cuckoo filter). 키 대신 키의 짧은 지문을 두 칸 가운데 하나에 저장해, [Bloom 필터](bloom-filters.md)와 같은 원소 여부 질의에 답하면서 삭제도 지원한다[^3].
+- [뻐꾸기 필터](cuckoo-filters.md). 키 대신 키의 짧은 지문을 두 칸 가운데 하나에 저장해, [Bloom 필터](bloom-filters.md)와 같은 원소 여부 질의에 답하면서 삭제도 지원한다[^3].
 
 [^1]: R. Pagh, F. F. Rodler, "Cuckoo hashing", Journal of Algorithms 51 (2004), 122–144.
 [^2]: D. Fotakis, R. Pagh, P. Sanders, P. Spirakis, "Space efficient hash tables with worst case constant access time", Theory of Computing Systems 38 (2005), 229–248.
@@ -78,6 +78,6 @@ $r\ge(1+\varepsilon)n$ 이고 해시 함수가 충분히 독립이면, 키 $n$ �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [뻐꾸기 필터](cuckoo-filters.md)
 
 #data_structures #algorithms #probability #graph_theory
