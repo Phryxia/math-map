@@ -73,7 +73,7 @@ J. Edmonds 와 E. L. Johnson 이 1973 년에 이 환원을 증명했다[^1]. 직
 최솟값 공식이 다음 세 단계를 준다.
 
 1. $T\_G$ 의 정점 쌍마다 최단경로를 구한다. Dijkstra 알고리즘을 $\lvert T\_G\rvert$ 번 돌린다.
-2. 가중치 $d$ 로 최소 가중치 완전 매칭을 구한다. Edmonds 의 꽃 알고리즘(blossom algorithm)의 가중치 판본이 $O(\lvert V\rvert^3)$ 시간에 푼다.
+2. 가중치 $d$ 로 최소 가중치 완전 매칭을 구한다. Edmonds 의 [꽃 알고리즘](blossom-algorithm.md)의 가중치 판본이 $O(\lvert V\rvert^3)$ 시간에 푼다.
 3. 매칭의 쌍마다 최단경로의 변을 한 벌씩 더하고 Euler 정리의 Hierholzer 알고리즘으로 회로를 만든다.
 
 직관 절에서 1 단계는 $d(b,c)=1$, $d(a,b)=d(c,d)=2$, $d(a,c)=d(b,d)=3$, $d(a,d)=5$ 를 주고, 2 단계는 $\lbrace ab,cd\rbrace$ 를, 3 단계는 길이 $22$ 인 회로를 준다. 가장 가까운 쌍부터 짝짓는 탐욕 규칙은 $\lbrace bc,ad\rbrace$ 를 골라 $24$ 를 내므로 2 단계를 대신하지 못한다.

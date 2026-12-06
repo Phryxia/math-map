@@ -55,7 +55,7 @@ $$
 - [Gallai–Edmonds 분해](gallai-edmonds-decomposition.md). Tutte–Berge 공식의 최댓값을 주는 집합 $S$ 를 그래프마다 하나로 정하고, 최대 매칭이 덮지 않을 수 있는 정점의 구조를 준다.
 - [매칭 다면체](matching-polytope.md). 홀수 크기 정점 집합마다 그 안의 간선이 크기의 절반을 넘지 못한다는 Edmonds 의 부등식은, 홀수 조각이 짝을 다 짓지 못한다는 Tutte 조건과 같은 관찰에서 나온다.
 - [그래프 강인성](graph-toughness.md). 정점을 지웠을 때 남는 성분의 수 전체를 지운 정점 수로 묶는 조건이고, Tutte 조건을 확인하는 데 쓴다.
-- 최대 매칭 알고리즘의 검증. Edmonds 의 blossom 알고리즘(blossom algorithm)은 최대 매칭과 함께 Tutte–Berge 공식의 등호를 이루는 $S$ 를 내므로, 결과가 최대임을 $S$ 하나로 확인한다.
+- 최대 매칭 알고리즘의 검증. Edmonds 의 [꽃 알고리즘](blossom-algorithm.md)(blossom algorithm)은 최대 매칭과 함께 Tutte–Berge 공식의 등호를 이루는 $S$ 를 내므로, 결과가 최대임을 $S$ 하나로 확인한다.
 
 [^1]: W. T. Tutte, The factorization of linear graphs, *Journal of the London Mathematical Society* 22 (1947), 107–111.
 [^2]: L. Lovász, M. D. Plummer, *Matching Theory*, North-Holland (1986), 3 장.

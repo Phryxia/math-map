@@ -130,7 +130,7 @@ $$
 - 증가 경로를 한 번에 하나씩 찾으면 매칭 크기마다 한 번의 [그래프 탐색](graph-search.md)이 필요하므로 이분 그래프에서 $O(\lvert V\rvert\lvert E\rvert)$ 시간이 든다.
 - [Hopcroft–Karp 알고리즘](hopcroft-karp-algorithm.md)[^2]은 한 단계에서 최단 증가 경로들의 극대 모임을 한꺼번에 반영한다. 최단 증가 경로의 길이가 단계마다 늘어나므로 단계 수가 $O(\sqrt{\lvert V\rvert})$ 이고 전체가 $O(\lvert E\rvert\sqrt{\lvert V\rvert})$ 다.
 - 헝가리안 방법(Hungarian method, Kuhn 1955)은 간선에 가중치가 있을 때 최소 비용 완전 매칭을 푸는 [원시-쌍대](primal-dual-method.md) 알고리즘이다. 정점마다 쌍대 변수를 두고, 쌍대 제약이 등호로 성립하는 간선만으로 된 부분그래프에서 증가 경로를 찾는다. 찾지 못하면 쌍대 변수를 바꿔 그런 간선을 새로 만든다. 구현에 따라 $O(\lvert V\rvert^3)$ 시간이다. 이름은 König 과 Egerváry 의 결과에서 왔다.
-- 일반 그래프에서는 홀수 순환 때문에 이분 그래프의 탐색이 증가 경로를 놓친다. Edmonds 의 꽃 알고리즘(blossom algorithm)은 홀수 순환을 한 정점으로 축약하며 탐색해 $O(\lvert V\rvert^3)$ 시간에 최대 매칭을 찾고, 개선판은 $O(\lvert E\rvert\sqrt{\lvert V\rvert})$ 다.
+- 일반 그래프에서는 홀수 순환 때문에 이분 그래프의 탐색이 증가 경로를 놓친다. Edmonds 의 [꽃 알고리즘](blossom-algorithm.md)은 홀수 순환을 한 정점으로 축약하며 탐색해 $O(\lvert V\rvert^3)$ 시간에 최대 매칭을 찾고, 개선판은 $O(\lvert E\rvert\sqrt{\lvert V\rvert})$ 다.
 
 # 활용
 
@@ -166,6 +166,7 @@ $$
 - [Birkhoff–von Neumann 정리](birkhoff-von-neumann-theorem.md)
 - [할당 문제](assignment-problem.md)
 - [Hopcroft–Karp 알고리즘](hopcroft-karp-algorithm.md)
+- [꽃 알고리즘](blossom-algorithm.md)
 - [중국인 우편배달부 문제](chinese-postman-problem.md)
 - [고립 보조정리](isolation-lemma.md)
 - [영구식](permanent.md)

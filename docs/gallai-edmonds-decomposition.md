@@ -52,7 +52,7 @@ Gallai 보조정리(Gallai's lemma)에 따르면 연결 그래프 $G$ 에서 모
 
 ## 계산
 
-Edmonds 의 blossom 알고리즘(blossom algorithm)이 끝날 때, 매칭되지 않은 정점에서 짝수 거리로 닿는 정점들과 축약한 blossom 의 정점들이 $D(G)$ 이고 홀수 거리로 닿는 정점들이 $A(G)$ 다. 그래서 분해는 최대 매칭과 함께 다항시간에 구해진다. 축약한 blossom 은 홀수 순환에 홀수 귀를 붙인 것이므로 인수 임계다.
+Edmonds 의 [꽃 알고리즘](blossom-algorithm.md)(blossom algorithm)이 끝날 때, 매칭되지 않은 정점에서 짝수 거리로 닿는 정점들과 축약한 blossom 의 정점들이 $D(G)$ 이고 홀수 거리로 닿는 정점들이 $A(G)$ 다. 그래서 분해는 최대 매칭과 함께 다항시간에 구해진다. 축약한 blossom 은 홀수 순환에 홀수 귀를 붙인 것이므로 인수 임계다.
 
 # 활용
 

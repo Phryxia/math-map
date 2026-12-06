@@ -48,7 +48,7 @@ $$
 
 정리(Edmonds). 모든 그래프 $G$ 에 대해 $P\_{\mathrm{match}}(G)$ 는 $x\ge 0$, 꼭짓점 부등식 $x(\delta(v))\le 1$, 홀수 집합 부등식 전체로 정의된다[^1].
 
-증명은 두 가지가 있다. Edmonds 는 blossom 알고리즘(blossom algorithm)이 끝날 때 쌍대 문제의 해를 함께 만들어, 모든 가중치에서 이 계의 최댓값이 매칭으로 달성됨을 보였다. Cunningham 과 Marsh 는 이 계가 [전체 쌍대 정수성](total-dual-integrality.md)을 갖는다는 것을 보였고, Edmonds–Giles 정리에서 다면체의 정수성이 나온다[^2]. 쌍대 정수해에서 Tutte–Berge 공식(Tutte–Berge formula)이 나온다.
+증명은 두 가지가 있다. Edmonds 는 [꽃 알고리즘](blossom-algorithm.md)(blossom algorithm)이 끝날 때 쌍대 문제의 해를 함께 만들어, 모든 가중치에서 이 계의 최댓값이 매칭으로 달성됨을 보였다. Cunningham 과 Marsh 는 이 계가 [전체 쌍대 정수성](total-dual-integrality.md)을 갖는다는 것을 보였고, Edmonds–Giles 정리에서 다면체의 정수성이 나온다[^2]. 쌍대 정수해에서 Tutte–Berge 공식(Tutte–Berge formula)이 나온다.
 
 완전 매칭 다면체는 $x\ge 0$, $x(\delta(v))=1$, $\vert S\vert$ 가 홀수인 $S$ 마다 $x(\delta(S))\ge 1$ 로 정의된다. $x(\delta(v))=1$ 아래에서 $2x(E(S))+x(\delta(S))=\vert S\vert$ 이므로 두 꼴의 홀수 집합 부등식은 같다.
 
@@ -62,7 +62,7 @@ $$
 
 # 활용
 
-- 최대 가중 매칭. blossom 알고리즘은 이 다면체의 원 문제와 쌍대 문제를 함께 푸는 원-쌍대 방법(primal-dual method)이고, 쌍대 변수가 홀수 집합 부등식마다 하나씩 붙는다.
+- 최대 가중 매칭. 꽃 알고리즘은 이 다면체의 원 문제와 쌍대 문제를 함께 푸는 원-쌍대 방법(primal-dual method)이고, 쌍대 변수가 홀수 집합 부등식마다 하나씩 붙는다.
 - Chvátal–Gomory 절단(Chvátal–Gomory cut)의 예. 홀수 집합 부등식은 꼭짓점 부등식을 더하고 내림한 절단이므로, 꼭짓점 부등식만의 다면체의 [Chvátal 계수](chvatal-rank.md)가 $1$ 이다. 정수계획에서 절단평면이 정수 껍질에 한 번에 닿는 대표적인 예다.
 - 간선 색칠의 분수판. 매칭 다면체에서 간선 색칠의 분수 완화가 정의되고, 분수 간선 채색수는 Edmonds 정리로 최대 차수와 홀수 집합에서의 $\max_S\frac{2\vert E(S)\vert}{\vert S\vert-1}$ 가운데 큰 값이다.
 
