@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220">
+  <rect x="0" y="0" width="440" height="220" fill="#ffffff"/>
+  <line x1="40" y1="40" x2="170" y2="40" stroke="#000000" stroke-width="4"/>
+  <line x1="40" y1="40" x2="170" y2="110" stroke="#d62728" stroke-width="2.5" stroke-dasharray="7,5"/>
+  <line x1="40" y1="110" x2="170" y2="40" stroke="#d62728" stroke-width="2.5" stroke-dasharray="7,5"/>
+  <line x1="40" y1="180" x2="170" y2="110" stroke="#000000" stroke-width="4"/>
+  <line x1="40" y1="180" x2="170" y2="180" stroke="#d62728" stroke-width="2.5" stroke-dasharray="7,5"/>
+  <circle cx="40" cy="40" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="40" y="40" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">a₁</text>
+  <circle cx="170" cy="40" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="170" y="40" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">b₁</text>
+  <circle cx="40" cy="110" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="40" y="110" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">a₂</text>
+  <circle cx="170" cy="110" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="170" y="110" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">b₂</text>
+  <circle cx="40" cy="180" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="40" y="180" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">a₃</text>
+  <circle cx="170" cy="180" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="170" y="180" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">b₃</text>
+  <line x1="270" y1="40" x2="400" y2="40" stroke="#bbbbbb" stroke-width="1.5"/>
+  <line x1="270" y1="40" x2="400" y2="110" stroke="#000000" stroke-width="4"/>
+  <line x1="270" y1="110" x2="400" y2="40" stroke="#000000" stroke-width="4"/>
+  <line x1="270" y1="180" x2="400" y2="110" stroke="#bbbbbb" stroke-width="1.5"/>
+  <line x1="270" y1="180" x2="400" y2="180" stroke="#000000" stroke-width="4"/>
+  <circle cx="270" cy="40" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="270" y="40" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">a₁</text>
+  <circle cx="400" cy="40" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="400" y="40" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">b₁</text>
+  <circle cx="270" cy="110" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="270" y="110" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">a₂</text>
+  <circle cx="400" cy="110" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="400" y="110" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">b₂</text>
+  <circle cx="270" cy="180" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="270" y="180" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">a₃</text>
+  <circle cx="400" cy="180" r="17" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="400" y="180" font-family="sans-serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#000000">b₃</text>
+</svg>

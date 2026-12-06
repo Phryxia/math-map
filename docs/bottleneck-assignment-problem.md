@@ -54,7 +54,7 @@ $$
 
 ## 계산
 
-성분 $n^2$ 개를 정렬하고 기준 $t$ 를 성분 위에서 이분 탐색하며 $G\_t$ 의 최대 매칭을 구하면 된다. Hopcroft–Karp 알고리즘(Hopcroft–Karp algorithm)으로 매칭을 구하면 $O(n^{2.5}\log n)$ 시간이다[^1].
+성분 $n^2$ 개를 정렬하고 기준 $t$ 를 성분 위에서 이분 탐색하며 $G\_t$ 의 최대 매칭을 구하면 된다. [Hopcroft–Karp 알고리즘](hopcroft-karp-algorithm.md)으로 매칭을 구하면 $O(n^{2.5}\log n)$ 시간이다[^1].
 
 # 활용
 
