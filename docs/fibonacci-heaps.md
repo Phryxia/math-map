@@ -69,6 +69,6 @@ Fibonacci 힙은 뿌리 있는 나무들의 모임이고, 각 나무는 부모�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [짝짓기 힙](pairing-heaps.md)
 
 #data_structures #algorithms #graph_theory
