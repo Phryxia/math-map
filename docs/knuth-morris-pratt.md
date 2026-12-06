@@ -112,5 +112,6 @@ $$
 ## 더 알아보기
 
 - [Aho–Corasick 알고리즘](aho-corasick.md)
+- [Boyer–Moore 알고리즘](boyer-moore.md)
 
 #algorithms #computation

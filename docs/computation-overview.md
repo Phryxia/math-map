@@ -82,6 +82,7 @@ graph TD
 - [유한 오토마타](finite-automata.md): 유한 상태 모형, Myhill–Nerode 정리, 펌핑 보조정리
   - [문맥 자유 문법](context-free-grammars.md): 변수 하나를 바꾸는 규칙으로 생성하는 언어, 푸시다운 오토마타와의 동치, CYK(Cocke–Younger–Kasami) 판정과 결정 불가능한 문제
 - [Knuth–Morris–Pratt 알고리즘](knuth-morris-pratt.md): 패턴의 가장 긴 경계를 적은 실패 함수로 본문을 되읽지 않고 $O(n+m)$ 시간에 검색한다. 문자열 검색 오토마타와 주기
+  - [Boyer–Moore 알고리즘](boyer-moore.md): 패턴의 오른쪽 끝부터 비교하고 나쁜 글자 규칙과 좋은 접미사 규칙으로 패턴을 여러 칸씩 옮긴다. 최선 n/m 번의 비교, Cole 의 3n 상한, Horspool 판
 - [나무 오토마타](tree-automata.md): 순위 나무를 받는 유한 상태 기계, 닫힘 연산 네 가지와 단항 2차 논리와의 대응
 - [Büchi–Elgot–Trakhtenbrot 정리](buchi-elgot-trakhtenbrot-theorem.md): 정규언어가 위치의 집합을 고르는 단항 2차 논리로 정의되는 언어와 같다는 정리, 상태를 집합 변수로, 한정사를 추측하는 글자로 바꾸는 번역
   - [스타 없는 언어](star-free-languages.md): 스타 없이 합집합, 이어 붙이기, 여집합으로 만든 언어, 문법 모노이드의 비주기성으로 판정하는 Schützenberger 정리
