@@ -192,6 +192,7 @@ graph TD
 
 - [동적 계획법](dynamic-programming.md): 부분문제의 DAG(directed acyclic graph) 위에서 값을 위상순으로 채운다
   - [편집 거리](edit-distance.md): 삽입, 삭제, 교체의 최소 횟수를 앞부분 쌍의 표로 $O(mn)$ 시간에 계산한다. 거리 공리와 최장 공통 부분수열, 이차 시간의 하한
+  - [행렬 연쇄 곱셈](matrix-chain-multiplication.md): 행렬 여러 개를 곱하는 괄호 묶기 가운데 곱셈 횟수가 가장 적은 것을 구간 비용의 표로 $O(n^3)$ 시간에 찾는다. 최적 부분구조, Hu–Shing 의 삼각분할, Catalan 수만큼의 괄호 묶기
   - [Courcelle 정리](courcelle-theorem.md): 단항 2차 논리로 쓴 그래프 성질이 나무폭으로 묶인 그래프에서 선형 시간에 판정된다는 정리, 나무 오토마타로의 번역
 - [2SAT](two-satisfiability.md): 리터럴이 둘인 절의 충족 가능성, 함의 그래프에서 x 와 ¬x 가 같은 강연결성분에 없다는 판정 조건과 선형 시간 배정, NL-완전성과 MAX-2SAT 의 NP-난해성
 - [배낭 문제](knapsack-problem.md): 용량과 가치에 대한 두 표, 의사다항 시간과 NP-완전성, 가치 반올림의 FPTAS(fully polynomial-time approximation scheme)
