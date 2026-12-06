@@ -59,5 +59,6 @@
 ## 더 알아보기
 
 - [단위 구간 그래프](unit-interval-graphs.md)
+- [구간 스케줄링](interval-scheduling.md)
 
 #graph_theory #combinatorics #algorithms
