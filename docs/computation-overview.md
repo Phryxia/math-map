@@ -227,6 +227,7 @@ graph TD
 - [구간 산술](interval-arithmetic.md): 수 대신 참값을 담는 구간으로 계산하는 방법, 바깥 반올림과 포함 정리, 의존성 문제, 근의 존재를 증명하는 구간 Newton 법
 - [Karatsuba 곱셈](karatsuba-multiplication.md): 절반 자리 곱 세 번으로 $\Theta(n^{\log_2 3})$ 시간에 정수를 곱한다. 다항식 보간으로 본 꼴과 Toom–Cook 곱셈
 - [최단경로](shortest-paths.md): Bellman–Ford, Dijkstra, 고정점으로서의 최단거리
+  - [A* 탐색](a-star-search.md): 온 거리에 남은 거리의 어림값을 더한 값으로 확정 순서를 정하는 최단경로 탐색, 허용 가능성과 일관성, 일관적 어림 함수와 재가중 Dijkstra 의 동치, 최적성, 어림값이 클수록 줄어드는 확정 정점
   - [최소 평균 순환](minimum-mean-cycle.md): 비용 합을 간선 수로 나눈 평균이 가장 작은 순환, 걸음 수별 최단 비용으로 계산하는 Karp 공식, 음수 순환 판정과의 관계, max-plus 고윳값과 주기적 일정
     - [max-plus 대수](max-plus-algebra.md): 최댓값을 덧셈, 덧셈을 곱셈으로 둔 행렬 계산, 거듭제곱과 가장 무거운 걸음, 고윳값이 최대 순환 평균이라는 정리, 거듭제곱의 주기성, 열차 시간표와 이산 사건 시스템
 - [세분 복잡도](fine-grained-complexity.md): 3SUM, 모든 쌍 최단경로, 직교 벡터의 세 가설과 지수를 보존하는 환원, 세 점 공선과 음수 삼각형과 편집 거리의 하한
