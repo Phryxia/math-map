@@ -72,7 +72,7 @@ $U_i$ 가 연속이므로 $F$ 의 그래프가 닫혀 있다. 고정점 $x^\ast\
 
 두 참가자 게임에서 $u_1=-u_2$ 이면 **영합 게임(zero-sum game)** 이라 하고, 이득을 [행렬](matrices.md) $A$ 로 적어 $U_1(x,y)=x^\top Ay$ 로 쓴다.
 
-정리(von Neumann). 영합 게임에서 다음이 성립하고 그 값이 모든 Nash 균형의 이득이다.
+정리([von Neumann 최소최대 정리](von-neumann-minimax-theorem.md)). 영합 게임에서 다음이 성립하고 그 값이 모든 Nash 균형의 이득이다.
 
 $$
 \max\_{x\in\Delta(S_1)}\min\_{y\in\Delta(S_2)}x^\top Ay=\min\_{y\in\Delta(S_2)}\max\_{x\in\Delta(S_1)}x^\top Ay
@@ -132,7 +132,7 @@ $\varepsilon$ 오차를 허용한 근사 균형도 상수 $\varepsilon$ 에서 P
 
 - [Lemke–Howson 알고리즘](lemke-howson.md)
 - [가격 무정부](price-of-anarchy.md)
+- [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md)
 - [Vickrey 경매](vickrey-auction.md)
-- [Yao 최소최대 원리](yao-minimax-principle.md)
 
 #optimization #probability #complexity

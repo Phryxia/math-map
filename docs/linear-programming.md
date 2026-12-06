@@ -145,5 +145,6 @@ $$
 - [Balke–Pearl 경계](balke-pearl-bounds.md)
 - [기회 제약 계획법](chance-constrained-programming.md)
 - [Shapley 값](shapley-value.md)
+- [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md)
 
 #optimization #linear_algebra #combinatorics #algorithms

@@ -35,7 +35,7 @@ $$
 
 ## 등식
 
-$c$ 를 [행렬](matrices.md)로 보면 알고리즘을 고르는 쪽이 비용을 줄이고 입력을 고르는 쪽이 비용을 늘리는 영합 게임(zero-sum game)이다. [Nash 균형](nash-equilibrium.md)의 영합 게임 경우인 von Neumann 최소최대 정리(minimax theorem)로 다음이 성립한다.
+$c$ 를 [행렬](matrices.md)로 보면 알고리즘을 고르는 쪽이 비용을 줄이고 입력을 고르는 쪽이 비용을 늘리는 영합 게임(zero-sum game)이다. [Nash 균형](nash-equilibrium.md)의 영합 게임 경우인 [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md)로 다음이 성립한다.
 
 $$
 \min_R\max_{x\in X}c(R,x)=\max_\mu\min_{a\in\mathcal A}c(a,\mu)
@@ -72,7 +72,7 @@ $$
 
 ## 선수지식
 
-- [Nash 균형](nash-equilibrium.md)
+- [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md)
 - [무작위 복잡도 부류](randomized-complexity-classes.md)
 
 ## 더 알아보기
