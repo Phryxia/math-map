@@ -97,7 +97,7 @@ $$
 - 공정 분배. 수업 정원, 계산 자원, 공유 물품을 같은 가상 예산으로 나누는 CEEI 가 선망 없음과 Pareto 최적을 함께 준다.
 - 통신망의 비례 공정 배분은 흐름마다의 로그 효용 합을 최대로 하는 것으로, Eisenberg–Gale 계획과 같은 꼴이다.
 - 온라인 광고의 예산 조절. 광고주의 예산과 노출에서 얻는 가치로 Fisher 시장을 세우고, 비례 반응 꼴의 갱신으로 입찰액을 조절한다.
-- 사는 사람이 판매자이기도 한 교환 시장(exchange market)은 Arrow–Debreu 모형(Arrow–Debreu model)이고, Fisher 시장은 그 특수한 경우다.
+- 사는 사람이 판매자이기도 한 교환 시장(exchange market)은 Arrow–Debreu 모형(Arrow–Debreu model)이고, 그 균형이 [Walras 균형](walrasian-equilibrium.md)이다. Fisher 시장은 그 특수한 경우다.
 
 [^1]: E. Eisenberg, D. Gale, "Consensus of subjective probabilities: the pari-mutuel method", *The Annals of Mathematical Statistics* 30 (1959), 165–168.
 [^2]: H. R. Varian, "Equity, envy, and efficiency", *Journal of Economic Theory* 9 (1974), 63–91.
@@ -112,6 +112,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Walras 균형](walrasian-equilibrium.md)
 
 #optimization #algorithms

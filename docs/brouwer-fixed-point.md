@@ -92,4 +92,8 @@ $f(x)\ne x$ 인 각 $x$ 에서 $r(x)$ 를 $f(x)$ 에서 $x$ 방향으로 나가�
 - [Kakutani 고정점 정리](kakutani-fixed-point.md)
 - [Lefschetz 고정점 정리](lefschetz-fixed-point.md)
 
+### 응용
+
+- [Walras 균형](walrasian-equilibrium.md)
+
 #topology #algebraic_topology #analysis #theorem
