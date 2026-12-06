@@ -164,6 +164,7 @@ graph TD
 
 - [Nash 균형](nash-equilibrium.md): 전략형 게임의 혼합전략 균형, 고정점 논증과 minimax 값, 계산의 복잡도
   - [부분게임 완전 균형](subgame-perfect-equilibrium.md): 차례로 두는 게임에서 모든 부분게임에 균형인 전략 조합, 역진 귀납과 Kuhn 정리, 한 번 이탈 원리, Zermelo 정리, 최후통첩 게임과 Stackelberg 경쟁
+    - [떨리는 손 완전 균형](trembling-hand-perfect-equilibrium.md): 상대가 작은 확률로 실수해도 최선인 균형, 완전히 섞인 전략의 극한과 섭동 게임, Selten 의 존재 정리, 약하게 지배되는 전략의 배제, 대리인 전략형에서 부분게임 완전 균형의 함의, 적절 균형과 순차 균형
     - [반복 게임](repeated-games.md): 같은 게임을 할인하며 무한히 되풀이할 때 방아쇠 전략으로 유지되는 협력, 죄수의 딜레마의 조건 δ ≥ 1/2, 최소최대 값, Friedman 과 Fudenberg–Maskin 의 포크 정리, 담합 유지 조건 δ ≥ 1 − 1/n
   - [Bayes 게임](bayesian-games.md): 자기 유형만 알고 남의 유형은 공통 사전분포로 아는 게임, 유형에서 행동으로 가는 전략과 Bayes–Nash 균형, Harsanyi 변환과 존재, 첫째 가격 경매의 균형 (n−1)v/n, 혼합전략의 순화
   - [신호 게임](signaling-games.md): 유형을 아는 쪽이 보낸 행동으로 상대가 유형을 짐작하는 게임, 완전 Bayes 균형, Spence 교육 신호의 분리 균형과 합동 균형, 직관적 기준, Crawford–Sobel 의 비용 없는 신호
