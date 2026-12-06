@@ -118,5 +118,6 @@ $$
 - [Monty Hall 문제](monty-hall-problem.md)
 - [두 봉투 문제](two-envelope-problem.md)
 - [Simpson 역설](simpson-paradox.md)
+- [Bayes 게임](bayesian-games.md)
 
 #probability #statistics #machine_learning #theorem

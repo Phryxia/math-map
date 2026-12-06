@@ -121,6 +121,7 @@ $\varepsilon$ 오차를 허용한 근사 균형도 상수 $\varepsilon$ 에서 P
 ### 다른 균형 개념과 동역학
 
 - [부분게임 완전 균형](subgame-perfect-equilibrium.md)
+- [Bayes 게임](bayesian-games.md)
 - [상관균형](correlated-equilibrium.md)
 - [복제자 방정식](replicator-equation.md)
 - [가상 플레이](fictitious-play.md)
