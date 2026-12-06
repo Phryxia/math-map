@@ -97,7 +97,7 @@ Friedman 의 정리는 단계 균형의 이득보다 큰 값만 주지만, 이 �
 
 # 활용
 
-- 담합의 유지. $n$ 개 회사가 같은 물건의 값을 정하고 가장 싼 쪽이 시장을 다 가져가는 경쟁에서, 독점 이윤 $\pi$ 를 나눠 갖는 높은 값이 유지되는 조건을 위 포크 정리로 계산한다. 값을 조금 내리면 그 회에 $\pi$ 를 다 가져가고 그 뒤로 이윤이 $0$ 이므로 $\pi/n\ge(1-\delta)\pi$, 곧 $\delta\ge 1-1/n$ 이다. 회사가 많을수록 담합이 유지되기 어렵다.
+- 담합의 유지. $n$ 개 회사가 같은 물건의 값을 정하고 가장 싼 쪽이 시장을 다 가져가는 [Bertrand 경쟁](bertrand-competition.md)에서, 독점 이윤 $\pi$ 를 나눠 갖는 높은 값이 유지되는 조건을 위 포크 정리로 계산한다. 값을 조금 내리면 그 회에 $\pi$ 를 다 가져가고 그 뒤로 이윤이 $0$ 이므로 $\pi/n\ge(1-\delta)\pi$, 곧 $\delta\ge 1-1/n$ 이다. 회사가 많을수록 담합이 유지되기 어렵다.
 - 학습과 후회. 매회 상대의 행동을 보고 전략을 고치는 [곱셈 가중치 절차](multiplicative-weights.md)는 반복 게임에서 회당 평균 외부 후회를 $0$ 으로 보내고, 모든 참가자가 이 절차를 쓰면 행동 조합의 경험적 분포가 [상관균형](correlated-equilibrium.md)을 넓힌 조상관균형(coarse correlated equilibrium)으로 간다.
 
 [^1]: J. W. Friedman, "A non-cooperative equilibrium for supergames", Review of Economic Studies 38 (1971), 1–12, https://doi.org/10.2307/2296617

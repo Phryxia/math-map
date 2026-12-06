@@ -132,7 +132,7 @@ $$
 | Stackelberg 경쟁(Stackelberg competition) | $3(a-c)/(4b)$ | $9$ |
 | 가격이 비용과 같은 시장 | $(a-c)/b$ | $12$ |
 
-Stackelberg 경쟁은 회사 1 이 먼저 정하고 회사 2 가 보고 정하는 경우이고, 그 균형 $(6,3)$ 은 [부분게임 완전 균형](subgame-perfect-equilibrium.md) 문서에서 계산한다. 생산량 대신 가격을 동시에 정하는 **Bertrand 경쟁(Bertrand competition)** 에서는 비용이 같은 회사 둘만 있어도 균형 가격이 $c$ 다.
+Stackelberg 경쟁은 회사 1 이 먼저 정하고 회사 2 가 보고 정하는 경우이고, 그 균형 $(6,3)$ 은 [부분게임 완전 균형](subgame-perfect-equilibrium.md) 문서에서 계산한다. 생산량 대신 가격을 동시에 정하는 [Bertrand 경쟁](bertrand-competition.md)에서는 비용이 같은 회사 둘만 있어도 균형 가격이 $c$ 다.
 
 담합 $(3,3)$ 은 한 번의 게임에서 균형이 아니다. 같은 시장이 할인율 $\delta$ 로 무한히 되풀이되는 [반복 게임](repeated-games.md)에서는, 한 번 어기면 그 뒤로 영원히 Cournot 생산량 $4$ 로 돌아가는 전략으로 담합이 유지된다. 그 조건은 다음과 같다.
 
@@ -161,6 +161,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Bertrand 경쟁](bertrand-competition.md)
 
 #optimization #analysis
