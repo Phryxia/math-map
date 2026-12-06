@@ -181,6 +181,7 @@ graph TD
       - [Price 방정식](price-equation.md): 형질 평균의 변화를 자손 수와의 공분산과 전달 항으로 나눈 항등식, 집단 사이와 집단 안의 선택, Hamilton 규칙 rb>c
   - [가상 플레이](fictitious-play.md): 상대의 과거 빈도에 최적반응을 내는 학습, 영합 게임에서의 Robinson 수렴과 Shapley 반례, 최적반응 동역학의 미분 포함으로 보는 Benaïm–Hofbauer–Sorin 방법
   - [잠재 게임](potential-games.md): 누구의 개선이든 함께 올리는 함수가 있는 게임, 유한 개선 성질과 순수전략 균형, 혼잡 게임과의 동치, 로그 선형 학습의 Gibbs 정상분포
+  - [Cournot 경쟁](cournot-competition.md): 회사들이 생산량을 동시에 정하고 총생산량이 가격을 정하는 게임, 선형 수요의 균형 (a−c)/((n+1)b), 가격과 비용의 차를 점유율과 탄력성으로 적는 식과 HHI, 선형 수요의 잠재 함수, 회사 넷 이상에서 최적반응 조정의 발산
 - [상관균형](correlated-equilibrium.md): 공통 신호를 보고 행동을 고르는 균형, 선형계획 표현과 후회 최소화의 수렴
   - [곱셈 가중치 절차](multiplicative-weights.md): 누적 손실의 지수로 가중치를 두는 온라인 절차, $O(\sqrt{T\log n})$ 후회 상한과 선형계획 근사해
 - [Shapley 값](shapley-value.md): 모든 도착 순서에서 늘린 가치를 평균한 협력 게임의 배분, 네 공리에 의한 유일성과 Harsanyi 배당, Bondareva–Shapley 의 핵 조건과 볼록 게임의 핵, 투표 권력 지수와 SHAP

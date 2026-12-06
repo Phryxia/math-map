@@ -134,5 +134,6 @@ $\varepsilon$ 오차를 허용한 근사 균형도 상수 $\varepsilon$ 에서 P
 - [가격 무정부](price-of-anarchy.md)
 - [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md)
 - [Vickrey 경매](vickrey-auction.md)
+- [Cournot 경쟁](cournot-competition.md)
 
 #optimization #probability #complexity
