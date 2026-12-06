@@ -102,6 +102,7 @@ function deferredAcceptance(prefM: number[][], rankW: number[][]): number[] {
 
 - [병원–수련의 문제](hospitals-residents-problem.md)
 - [안정 매칭의 회전](stable-matching-rotations.md)
+- [최상위 거래 순환](top-trading-cycles.md)
 - [안정 매칭 다면체](stable-matching-polytope.md)
 
 #graph_theory #algorithms #combinatorics
