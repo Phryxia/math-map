@@ -74,7 +74,7 @@ $$
 \mathcal O_r^{\mathsf T}\mathcal O_r=\mathcal C_s\mathcal C_s^{\mathsf T}=\Sigma_n
 $$
 
-$\mathcal O_r=U_n\Sigma_n^{1/2}$ 이고 $U_n$ 의 열이 정규직교이기 때문이다. 유한 구간의 두 Gram 행렬이 같은 대각행렬이므로, 이 실현은 [균형 절단](balanced-truncation.md)이 쓰는 균형 실현의 유한 구간 판본이다. 그래서 둘째 단계에서 작은 특이값을 버리는 것은 균형 절단처럼 출력에 적게 나타나는 상태를 버리는 것이다.
+$\mathcal O_r=U_n\Sigma_n^{1/2}$ 이고 $U_n$ 의 열이 정규직교이기 때문이다. 유한 구간의 두 [Gram 행렬](gram-matrix.md)이 같은 대각행렬이므로, 이 실현은 [균형 절단](balanced-truncation.md)이 쓰는 균형 실현의 유한 구간 판본이다. 그래서 둘째 단계에서 작은 특이값을 버리는 것은 균형 절단처럼 출력에 적게 나타나는 상태를 버리는 것이다.
 
 ## 차수의 선택
 

@@ -64,7 +64,7 @@ $$
 \begin{pmatrix}u\_{n-1}\cr\vdots\cr u_0\end{pmatrix}=\mathcal C^{\mathsf T}\bigl(\mathcal C\mathcal C^{\mathsf T}\bigr)^{-1}x^\ast
 $$
 
-$\mathcal C\mathcal C^{\mathsf T}=\sum\_{j=0}^{n-1}A^jBB^{\mathsf T}(A^{\mathsf T})^j$ 을 **가제어성 Gram 행렬(controllability Gramian)** 이라 한다. 이 행렬의 고윳값이 작은 방향일수록 그 방향으로 상태를 옮기는 데 큰 입력이 든다.
+$\mathcal C\mathcal C^{\mathsf T}=\sum\_{j=0}^{n-1}A^jBB^{\mathsf T}(A^{\mathsf T})^j$ 을 **가제어성 [Gram 행렬](gram-matrix.md)(controllability Gramian)** 이라 한다. 이 행렬의 고윳값이 작은 방향일수록 그 방향으로 상태를 옮기는 데 큰 입력이 든다.
 
 ## 고윳값 판정
 
