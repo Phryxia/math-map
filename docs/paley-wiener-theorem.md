@@ -74,6 +74,6 @@ $f\ne 0$ 의 지지 집합이 유한 구간에 들어 있으면 $\hat f$ 는 $0$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [비균일 표본화](nonuniform-sampling.md)
 
 #analysis #complex_analysis #functional_analysis #signal_processing

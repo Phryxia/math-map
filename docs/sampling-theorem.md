@@ -85,5 +85,6 @@ $\mathrm{sinc}(t)$ 는 $\lvert t\rvert^{-1}$ 규모로만 작아지므로, 복�
 ## 더 알아보기
 
 - [다중률 신호처리](multirate-signal-processing.md)
+- [비균일 표본화](nonuniform-sampling.md)
 
 #analysis #information_theory #functional_analysis

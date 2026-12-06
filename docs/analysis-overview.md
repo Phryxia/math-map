@@ -351,6 +351,7 @@ graph TD
   - [Schoenberg 정리](schoenberg-theorem.md): 거리의 함수로 정한 핵이 모든 차원에서 양의 준정부호인 것과 완전 단조인 것의 동치, 거리 공간의 Hilbert 매장
 - [표본화 정리](sampling-theorem.md): 대역제한 함수를 균일한 표본으로 복원하는 공식과 Nyquist 조건
   - [Paley–Wiener 정리](paley-wiener-theorem.md): 지지 집합이 유한 구간인 함수의 Fourier 변환을 지수형 전해석함수로 특징짓는 정리, 대역제한 함수와 지지 집합의 크기
+  - [비균일 표본화](nonuniform-sampling.md): 고르지 않은 시각의 표본으로 대역제한 함수를 정하는 조건, Kadec 1/4 정리와 Landau 밀도 정리
 
 ## 보간과 특이적분
 
