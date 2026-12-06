@@ -211,6 +211,7 @@ graph TD
   - [회전하는 캘리퍼스](rotating-calipers.md): 평행한 받침 직선 두 개를 볼록 다각형 둘레로 돌려 맞선 꼭짓점 쌍 3n/2 개 이하를 선형 시간에 훑는다. 지름, 너비, 넓이가 가장 작은 외접 직사각형
   - [Delaunay 삼각분할](delaunay-triangulation.md): 외접원 안에 다른 점이 없는 삼각분할, 포물면으로 올린 점의 아래쪽 볼록 껍질, 가장 작은 각의 최대화와 뒤집기 알고리즘, Voronoi 도형과의 쌍대와 최소 신장트리
 - [저수지 표집](reservoir-sampling.md): 길이를 모르는 흐름을 한 번 읽으며 t 번째 원소를 확률 k/t 로 받아들여 균등한 표본 k 개를 유지한다. 가중 표집과 교체 횟수
+- [Fisher–Yates 셔플](fisher-yates-shuffle.md): 뒤에서부터 각 자리를 남은 자리 가운데 하나와 맞바꿔 n! 개의 순열을 균등하게 낸다. 모든 자리에서 고르는 판의 치우침, Sattolo 알고리즘, 앞에서부터 채우는 판
 - [마스터 정리](master-theorem.md): 분할 정복 점화식 $T(n)=aT(n/b)+f(n)$ 의 차수를 $f(n)$ 과 $n^{\log_b a}$ 의 비교로 정하는 세 경우, 재귀 트리의 증명과 Akra–Bazzi 정리
   - [Strassen 알고리즘](strassen-algorithm.md): 블록 곱 일곱 번으로 $\Theta(n^{\log_2 7})$ 시간에 행렬을 곱한다. 행렬 곱셈 지수 $\omega$ 와 텐서 계수
   - [가장 가까운 점 쌍](closest-pair-of-points.md): 점을 세로선으로 반씩 나눠 양쪽 답 δ 를 구하고 폭 2δ 의 띠에서 각 점을 y 순의 다음 7 개와만 비교해 O(n log n) 에 찾는다. 원소 유일성 하한과 Rabin 의 기대 선형 시간

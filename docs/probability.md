@@ -138,6 +138,7 @@ $$
 - [트립](treaps.md)
 - [비교 정렬](comparison-sorting.md)
 - [저수지 표집](reservoir-sampling.md)
+- [Fisher–Yates 셔플](fisher-yates-shuffle.md)
 - [Karger 축약 알고리즘](karger-min-cut.md)
 
 #probability #measure_theory #statistics #algorithms
