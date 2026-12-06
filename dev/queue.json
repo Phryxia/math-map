@@ -1,16 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-05T20:54:14.852Z",
-  "nextSeq": 3687,
+  "savedAt": "2026-12-06T01:01:17.058Z",
+  "nextSeq": 3691,
   "items": [
-    {
-      "id": "c594bc27",
-      "title": "이슈 #4 '~의 언어로' 은유 규칙 적용 완료와 예외 17 곳",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 이슈 #4(개선 요청: 소수 > 어색한 표현)의 은유 명사 규칙은 CLAUDE.md 4절 문체 소절에 있고, 저장소 전체 적용이 57차(2026-10-17)에 끝났다. 55차에 헤딩과 목록 머리말 7 곳, 56차에 본문 16 곳, 57차에 46 곳(4절 grep 분 20 곳과 링크 뒤 꼴 26 곳)을 고쳤다.\n\n4절이 적어 둔 grep 은 위반을 다 잡지 못한다. 패턴이 '[가-힣A-Za-z]의 (표준 언어|...)' 라서 '의' 앞이 링크의 닫는 괄호나 수식의 닫는 달러이면 걸리지 않는다. '[Hilbert 공간](hilbert-spaces.md)의 언어로 주어진다'(fourier-series 5)가 그렇게 56차까지 살아남았다. 57차에 앞 글자 조건을 뒤집은 다음 grep 으로 29 곳을 새로 찾았다. 이 규칙을 다시 점검할 때는 두 grep 을 모두 돌린다.\n\ngrep -rnE '[^가-힣A-Za-z]의 (표준 언어|언어|문법|지형|세계|무대|얼굴|초상)' docs/*.md | grep -vE '(형식|정규|문맥 자유|프로그래밍|자연|인간|기계) 언어|언어 [A-Z$]'\n\n지금 두 grep 은 17 곳을 내놓는데 전부 판정된 예외다. 다시 고치려 들지 않는다. 숫자가 늘면 그때 새로 생긴 자리만 고친다. 4절 grep 쪽 14 곳: ax-grothendieck 39·55 '체의 언어', cardinality 94 '1 계 논리의 언어', differentially-closed-fields 59 '미분체의 언어', reverse-mathematics 19 '2차 산술의 언어', second-order-arithmetic 5 '산술의 언어', structural-set-theory 66 '체계의 언어', lambda-calculus 49 '원리의 문법적 대응'(eta 축약이 외연성 원리에 대응하는 구문 규칙이라는 뜻, 56차의 formalism-hilbert-program 17 '논리식의 문법' 과 같은 근거로 57차에 판정), rice-theorem 90 '전체 함수만 쓸 수 있는 언어'(프로그래밍 언어), braid-groups 120 과 geodesics 89 의 '세계선'(world line, grep 이 '의 세계' 로 오탐), mathematical-platonism 5·28 '인간의 언어와 사고'(입장의 진술 자체), functions 85(교재 챕터 요약 각주). 링크 뒤 꼴 3 곳: forcing 11 '$M$ 의 언어로 지목할 수 없다'(모형의 1 계 언어), internal-set-theory 5·17 'ZFC 의 언어에 술어를 더한다'(형식 언어).\n\n쓸 수 있는 치환. 구조나 분야 이름 뒤에는 '~에서는', '~로', '~으로'. '~의 언어가 필요하다' 는 '~이 필요하다', '~의 언어만 필요하다' 는 '~의 개념만 필요하다', '~의 언어로만 정의된다' 는 '~의 개념으로만 정의된다'. 사람 이름 뒤('Langlands 의 언어로는', '기하학적 Satake 의 언어로')는 '~ 대응으로는', '~ 대응으로'. '~의 언어로 말하면' 꼴은 '~로 말하면'. '~의 세계로 넘어간다' 는 '~으로 넘어간다'.",
-      "createdAt": "2026-11-16T20:35:38.886Z",
-      "seq": 2983
-    },
     {
       "id": "c426fac9",
       "title": "9절 '문서 없는 이름' 검사는 기존 문서의 절이 이미 다루는 개념을 걸러내지 못한다",
@@ -194,6 +186,14 @@
       "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 36차에 golay-codes 를 mathieu-groups 에서 분할하며 error-correcting-codes -> mathieu-groups 간선을 빼고 error-correcting-codes -> golay-codes -> mathieu-groups 로 꿰었다. 그런데 information-theory-overview 의 '# 지도' mermaid 에 'ECC --> MAT' 가 남아 있었다. 4.5절은 지도가 실제 간선의 부분그래프여야 한다고 하는데, 간선을 뺀 뒤 지도를 고치지 않으면 지도가 없는 간선을 그린다.\n\nvalidate, cycles, render-check, order-check 와 4절 검사 여섯 가지가 이것을 전혀 잡지 못한다. 간선은 '# 연관 문서' 절에만 있고 지도의 화살표는 코드블록 안이라 파서가 보지 않는다. 36차에는 같은 회차 안에서 눈으로 잡아 'ECC --> GOL --> MAT' 로 고쳤다.\n\n검사법. 개관의 mermaid 블록만 뽑아 바꾼 문서의 제목이 들어간 줄을 본다. for f in docs/*-overview.md; do awk '/^```mermaid/{m=1} m{print FILENAME\": \"$0} /^```$/{if(m){m=0}}' $f; done | grep -iE '<바뀐 문서들의 제목>' 로 충분하다. 36차에는 이 grep 이 두 줄을 내놓아 한 곳만 고치면 됨이 드러났다.\n\n규칙. 8절의 통합·분할 절차(새 id 정하기, 부모와 자식 옮기기, 본문 링크 바꾸기, 옛 파일 git rm)에 '개관 지도 mermaid 맞추기' 를 더해 생각한다. 간선을 뺀 회차에는 반드시 위 grep 을 돌린다. 간선을 더한 경우는 지도가 부분그래프이면 되므로 더하지 않아도 규격 위반이 아니지만, 핵심 문서라면 넣는다.",
       "createdAt": "2026-12-05T12:35:13.097Z",
       "seq": 3667
+    },
+    {
+      "id": "f9632247",
+      "title": "이슈 #4 '~의 언어로' 은유 규칙 적용 완료와 예외 17 곳",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 이슈 #4(개선 요청: 소수 > 어색한 표현)의 은유 명사 규칙은 CLAUDE.md 4절 문체 소절에 있고, 저장소 전체 적용이 57차(2026-10-17)에 끝났다. 55차에 헤딩과 목록 머리말 7 곳, 56차에 본문 16 곳, 57차에 46 곳(4절 grep 분 20 곳과 링크 뒤 꼴 26 곳)을 고쳤다.\n\n4절이 적어 둔 grep 은 위반을 다 잡지 못한다. 패턴이 '[가-힣A-Za-z]의 (표준 언어|...)' 라서 '의' 앞이 링크의 닫는 괄호나 수식의 닫는 달러이면 걸리지 않는다. '[Hilbert 공간](hilbert-spaces.md)의 언어로 주어진다'(fourier-series 5)가 그렇게 56차까지 살아남았다. 57차에 앞 글자 조건을 뒤집은 다음 grep 으로 29 곳을 새로 찾았다. 이 규칙을 다시 점검할 때는 두 grep 을 모두 돌린다.\n\ngrep -rnE '[^가-힣A-Za-z]의 (표준 언어|언어|문법|지형|세계|무대|얼굴|초상)' docs/*.md | grep -vE '(형식|정규|문맥 자유|프로그래밍|자연|인간|기계) 언어|언어 [A-Z$]'\n\n지금 두 grep 은 17 곳을 내놓는데 전부 판정된 예외다. 다시 고치려 들지 않는다. 숫자가 늘면 그때 새로 생긴 자리만 고친다. 4절 grep 쪽 14 곳: ax-grothendieck 39·55 '체의 언어', cardinality 94 '1 계 논리의 언어', differentially-closed-fields 59 '미분체의 언어', reverse-mathematics 19 '2차 산술의 언어', second-order-arithmetic 5 '산술의 언어', structural-set-theory 66 '체계의 언어', lambda-calculus 49 '원리의 문법적 대응'(eta 축약이 외연성 원리에 대응하는 구문 규칙이라는 뜻, 56차의 formalism-hilbert-program 17 '논리식의 문법' 과 같은 근거로 57차에 판정), rice-theorem 90 '전체 함수만 쓸 수 있는 언어'(프로그래밍 언어), braid-groups 120 과 geodesics 89 의 '세계선'(world line, grep 이 '의 세계' 로 오탐), mathematical-platonism 5·28 '인간의 언어와 사고'(입장의 진술 자체), functions 85(교재 챕터 요약 각주). 링크 뒤 꼴 3 곳: forcing 11 '$M$ 의 언어로 지목할 수 없다'(모형의 1 계 언어), internal-set-theory 5·17 'ZFC 의 언어에 술어를 더한다'(형식 언어).\n\n쓸 수 있는 치환. 구조나 분야 이름 뒤에는 '~에서는', '~로', '~으로'. '~의 언어가 필요하다' 는 '~이 필요하다', '~의 언어만 필요하다' 는 '~의 개념만 필요하다', '~의 언어로만 정의된다' 는 '~의 개념으로만 정의된다'. 사람 이름 뒤('Langlands 의 언어로는', '기하학적 Satake 의 언어로')는 '~ 대응으로는', '~ 대응으로'. '~의 언어로 말하면' 꼴은 '~로 말하면'. '~의 세계로 넘어간다' 는 '~으로 넘어간다'.",
+      "createdAt": "2026-12-06T00:35:06.469Z",
+      "seq": 3687
     },
     {
       "id": "c4f40bdb",
@@ -4642,6 +4642,30 @@
       "note": "#optimization #combinatorics. 2026-12-05 회차에 shapley-value, banzhaf-index, nash-bargaining-solution, nucleolus, shapley-folkman-lemma 를 썼다. 후보: (a) von Neumann–Morgenstern 안정 집합(stable set), 부모 shapley-value, Lucas 의 안정 집합이 없는 10 인 게임. (b) Aumann–Maschler 협상 집합과 Davis–Maschler kernel, 부모 nucleolus, nucleolus 가 kernel 에 속한다는 것. 2026-12-05 에 제목 grep 으로 저장소에 없음을 확인했으나 원어 grep 은 쓰기 전에 다시 한다.",
       "createdAt": "2026-12-05T20:54:14.390Z",
       "seq": 3686
+    },
+    {
+      "id": "fdfeec01",
+      "title": "순차 균형 (sequential equilibrium)",
+      "priority": 10,
+      "note": "optimization. 부모 후보 signaling-games, trembling-hand-perfect-equilibrium. 두 문서가 Kreps-Wilson 순차 균형을 한 문단으로만 적는다. 일관성 조건(완전히 섞인 전략 열의 Bayes 믿음 극한)과 Selten 의 말 게임 예를 담는다. optimization-overview 게임과 균형 갈래의 떨리는 손 완전 균형 다음.",
+      "createdAt": "2026-12-06T01:01:08.352Z",
+      "seq": 3688
+    },
+    {
+      "id": "e7a911af",
+      "title": "Cournot 경쟁과 과점 균형 (cournot-competition)",
+      "priority": 10,
+      "note": "optimization. 부모 후보 nash-equilibrium. subgame-perfect-equilibrium 활용 절이 Stackelberg (6,3) 과 동시 결정 (4,4) 를 견주며 Cournot 균형을 이름 없이 쓴다. 최적반응 함수의 교점, n 사 균형의 완전경쟁 극한, 잠재 게임 표현을 담는다. 게임과 균형 갈래의 Nash 균형 아래.",
+      "createdAt": "2026-12-06T01:01:08.427Z",
+      "seq": 3689
+    },
+    {
+      "id": "c1c2bebc",
+      "title": "AdaBoost 와 부스팅 (adaboost)",
+      "priority": 10,
+      "note": "machine_learning. 부모 후보 von-neumann-minimax-theorem, multiplicative-weights. von-neumann-minimax-theorem 활용 절이 약한 분류기의 가중 다수결로 이름만 든다. 학습 오차의 지수 감소 상한과 마진 해석을 담는다. 저장소 제목·헤딩에 AdaBoost 없음(본 회차 확인).",
+      "createdAt": "2026-12-06T01:01:08.516Z",
+      "seq": 3690
     },
     {
       "id": "dfb3e493",
