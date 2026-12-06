@@ -84,7 +84,7 @@ $$
 
 # 활용
 
-연속한 구간을 마지막으로 나누는 자리로 쪼개는 같은 꼴의 점화식이 다른 문제에도 쓰인다. 키마다 찾는 빈도가 주어질 때 평균 비교 횟수가 가장 작은 최적 이진 탐색 트리(optimal binary search tree)는 뿌리 $k$ 로 키의 구간을 나누는 점화식으로 $O(n^3)$ 에 구하고, Knuth 는 최적 뿌리가 구간에 대해 단조라는 성질로 이를 $O(n^2)$ 로 줄였다[^3].
+연속한 구간을 마지막으로 나누는 자리로 쪼개는 같은 꼴의 점화식이 다른 문제에도 쓰인다. 키마다 찾는 빈도가 주어질 때 평균 비교 횟수가 가장 작은 [최적 이진 탐색 트리](optimal-binary-search-trees.md)는 뿌리 $k$ 로 키의 구간을 나누는 점화식으로 $O(n^3)$ 에 구하고, Knuth 는 최적 뿌리가 구간에 대해 단조라는 성질로 이를 $O(n^2)$ 로 줄였다[^3].
 
 [^1]: T. H. Cormen, C. E. Leiserson, R. L. Rivest, C. Stein, *Introduction to Algorithms*, 3rd ed., MIT Press (2009), 15.2 절.
 [^2]: T. C. Hu, M. T. Shing, "Computation of matrix chain products. Part I", SIAM Journal on Computing 11 (1982), 362–373; "Part II", SIAM Journal on Computing 13 (1984), 228–251.
@@ -98,6 +98,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [최적 이진 탐색 트리](optimal-binary-search-trees.md)
 
 #algorithms #computation #combinatorics

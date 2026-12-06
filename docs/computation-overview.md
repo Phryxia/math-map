@@ -258,6 +258,7 @@ graph TD
   - [Misra–Gries 알고리즘](misra-gries.md): 계수기 $k-1$ 개로 스트림을 한 번 읽으며 서로 다른 항목 $k$ 개를 함께 지워, 빈도가 $n/k$ 를 넘는 항목을 모두 남긴다. 과소 추정 $n/k$ 이하와 요약의 합치기
 - [서로소 집합 자료구조](union-find.md): 경로 압축과 랭크 병합, 역 Ackermann 함수 상한
 - [균형 이진 탐색 트리](balanced-binary-search-trees.md): 회전으로 높이를 로그로 유지하는 조건과 분할상환 분석
+  - [최적 이진 탐색 트리](optimal-binary-search-trees.md): 키마다 찾는 확률이 주어질 때 기대 비교 횟수가 가장 작은 트리를 구간 점화식으로 찾는다. Knuth 의 뿌리 단조성으로 줄인 O(n²) 시간, 사각 부등식, Hu–Tucker 의 잎 부호
   - [k-d 트리](k-d-trees.md): 좌표를 번갈아 기준으로 삼아 점을 반씩 가르는 이진 트리, 직교 범위 질의 $O(n^{1-1/k}+m)$ 과 최근접 이웃 질의
     - [Barnes–Hut 알고리즘](barnes-hut-algorithm.md): 먼 별 무리를 질량중심 한 점으로 바꾸는 사분 나무 위의 중력 근사, 여는 조건, 질량중심 근사의 제곱 오차, O(N log N) 계산량, 빠른 다중극 방법과의 비교
   - [범위 트리](range-trees.md): x 순 탐색 트리의 마디마다 y 순 배열을 붙여 직교 범위 질의를 $O(\log^2 n+m)$ 에 한다. 분수 연쇄로 $O(\log n+m)$

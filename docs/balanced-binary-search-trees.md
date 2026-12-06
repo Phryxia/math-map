@@ -115,6 +115,7 @@ red-black 트리에서는 $h\le 2\log_2(n+1)$ 이다. 붉은 노드가 연속할
 - [B 트리](b-trees.md)
 - [Splay 트리](splay-trees.md)
 - [트립](treaps.md)
+- [최적 이진 탐색 트리](optimal-binary-search-trees.md)
 
 ### 다른 질의와 갱신
 
