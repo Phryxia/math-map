@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T08:42:31.764Z",
-  "nextSeq": 3694,
+  "savedAt": "2026-12-06T13:02:19.592Z",
+  "nextSeq": 3696,
   "items": [
     {
       "id": "0f207c8b",
@@ -4674,6 +4674,22 @@
       "note": "분야 optimization. 부모 walrasian-equilibrium(Walras 균형)과 shapley-value(협력 게임의 핵). 교환 경제를 r 번 복제하면 핵 배정이 Walras 균형 배정으로 줄어든다는 정리(Debreu–Scarf 1963). 2026-12-06 확인 시 저장소에 제목, 절, 원어 모두 없다. optimization-overview 게임과 균형 갈래의 Walras 균형 아래.",
       "createdAt": "2026-12-06T05:00:15.435Z",
       "seq": 3692
+    },
+    {
+      "id": "8312bddb",
+      "title": "최대 가중 매칭의 꽃 알고리즘",
+      "priority": 10,
+      "note": "#graph_theory #algorithms #optimization. 부모 blossom-algorithm, matching-polytope. 정점과 홀수 집합의 쌍대 변수, 원-쌍대 갱신, O(n^3) 구현. 2026-12-06 확인: 제목·헤딩에 없고 matching-polytope 활용 절과 chinese-postman-problem 이 이름만 쓴다.",
+      "createdAt": "2026-12-06T12:56:52.730Z",
+      "seq": 3694
+    },
+    {
+      "id": "d64fb182",
+      "title": "Micali–Vazirani 알고리즘",
+      "priority": 10,
+      "note": "#graph_theory #algorithms. 부모 blossom-algorithm, hopcroft-karp-algorithm. 일반 그래프의 O(m sqrt n) 최대 매칭, 짝수 층과 홀수 층, 꽃 다리. 2026-12-06 확인: 제목·헤딩에 없고 blossom-algorithm 과 hopcroft-karp-algorithm 이 이름만 쓴다.",
+      "createdAt": "2026-12-06T12:56:52.795Z",
+      "seq": 3695
     },
     {
       "id": "dfb3e493",
