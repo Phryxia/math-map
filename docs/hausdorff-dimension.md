@@ -127,7 +127,7 @@ Lebesgue 측도가 모두 $0$ 인 집합들을 차원으로 가른다. Cantor �
 
 ## 동역학계의 불변집합
 
-쌍곡(hyperbolic) 동역학계의 반발 집합(repeller)과 [Julia 집합](julia-set.md)의 차원이 계의 확장률로 계산된다. Bowen 공식(Bowen's formula)은 압력 함수(pressure function)가 $0$ 이 되는 지수로 차원을 준다.
+쌍곡(hyperbolic) 동역학계의 반발 집합(repeller)과 [Julia 집합](julia-set.md)의 차원이 계의 확장률로 계산된다. [Bowen 공식](bowen-formula.md)은 압력 함수(pressure function)가 $0$ 이 되는 지수로 차원을 준다.
 
 [^1]: Kenneth Falconer, *Fractal Geometry: Mathematical Foundations and Applications*, 3rd ed., Wiley, 2014, 2장과 3장 (Hausdorff 측도와 차원의 정의, 거리 외측도의 Borel 가측성, 기본 성질).
 
@@ -148,5 +148,6 @@ Lebesgue 측도가 모두 $0$ 인 집합들을 차원으로 가른다. Cantor �
 - [Kakeya 바늘 문제](kakeya-needle-problem.md)
 - [Makarov 정리](makarov-theorem.md)
 - [반복함수계](iterated-function-systems.md)
+- [Bowen 공식](bowen-formula.md)
 
 #measure_theory #analysis #topology
