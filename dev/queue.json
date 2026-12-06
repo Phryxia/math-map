@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T13:02:19.592Z",
-  "nextSeq": 3696,
+  "savedAt": "2026-12-06T17:04:00.536Z",
+  "nextSeq": 3701,
   "items": [
     {
       "id": "0f207c8b",
@@ -626,6 +626,14 @@
       "note": "2026-12-05 회차에 order-check.mjs 에 --branches(개관 갈래 절 순서 검사, 한 프로세스, 전 개관 0.5초)를 넣었다. CLAUDE.md 9절 손 검사 목록과 2절 10단계는 아직 /tmp/branch-order.sh 를 가리킨다. CLAUDE.md 는 1.5절 이슈 경로로만 고치므로 저장소 주인의 이슈가 오면 반영한다. 그 전까지는 손 검사 대신 이 옵션을 써도 판정이 같다.",
       "createdAt": "2026-12-05T08:36:53.792Z",
       "seq": 3659
+    },
+    {
+      "id": "b0fb83e1",
+      "title": "greedy-algorithms 의 더 알아보기 간선 판정",
+      "priority": 50,
+      "note": "2026-12-06 에 greedy-algorithms(부모 dynamic-programming)를 리프로 만들었다. 본문이 interval-scheduling, huffman-coding, minimum-spanning-tree, set-cover, shortest-paths 를 탐욕의 사례로 링크한다. 5절 기준(특수 사례인가)으로 보면 interval-scheduling 과 huffman-coding 은 자식 후보다. 부모 수(interval-scheduling 은 이미 둘)와 computation-overview 갈래 순서(탐욕 줄이 구간 스케줄링 줄 앞에 있다)를 함께 맞춘다.",
+      "createdAt": "2026-12-06T17:03:51.389Z",
+      "seq": 3699
     },
     {
       "id": "08e59419",
@@ -4690,6 +4698,38 @@
       "note": "#graph_theory #algorithms. 부모 blossom-algorithm, hopcroft-karp-algorithm. 일반 그래프의 O(m sqrt n) 최대 매칭, 짝수 층과 홀수 층, 꽃 다리. 2026-12-06 확인: 제목·헤딩에 없고 blossom-algorithm 과 hopcroft-karp-algorithm 이 이름만 쓴다.",
       "createdAt": "2026-12-06T12:56:52.795Z",
       "seq": 3695
+    },
+    {
+      "id": "19b2b580",
+      "title": "순위 짝짓기 힙",
+      "priority": 10,
+      "note": "#data_structures #algorithms #graph_theory. 부모 pairing-heaps, fibonacci-heaps. computation-overview 의 짝짓기 힙 아래 곁가지. Haeupler-Sen-Tarjan(2011, SIAM J. Comput. 40)의 rank-pairing heap: 짝짓기 힙의 단순함에 순위 규칙을 더해 키 감소를 분할상환 O(1) 로 하는 구조. 2026-12-06 에 titles.tsv, 헤딩, 원어(rank-pairing) 검색으로 없음을 확인했다.",
+      "createdAt": "2026-12-06T16:40:20.046Z",
+      "seq": 3696
+    },
+    {
+      "id": "d9b42ff6",
+      "title": "몫 필터",
+      "priority": 10,
+      "note": "#data_structures #algorithms #probability. 부모 cuckoo-filters 또는 bloom-filters. computation-overview 의 뻐꾸기 필터 곁. Bender 등(2012, PVLDB 5)의 quotient filter: 지문을 몫과 나머지로 갈라 몫 자리부터 선형 탐사로 나머지를 저장하고 칸마다 세 비트(occupied, continuation, shifted)를 두는 구조, 합치기와 크기 늘리기. 2026-12-06 에 titles.tsv, 헤딩, 원어(quotient filter) 검색으로 없음을 확인했다.",
+      "createdAt": "2026-12-06T16:52:54.005Z",
+      "seq": 3697
+    },
+    {
+      "id": "c2c0c453",
+      "title": "접미사 오토마톤",
+      "priority": 10,
+      "note": "#algorithms #computation. 부모 finite-automata, suffix-arrays 또는 z-algorithm. computation-overview 의 Knuth–Morris–Pratt 곁가지들 다음. Blumer 등(1985)의 suffix automaton(DAWG): endpos 동치류를 상태로 하는 가장 작은 결정적 오토마톤, 상태 2n-1 이하와 전이 3n-4 이하, 접미사 링크와 온라인 선형 구성, 서로 다른 부분문자열 개수. 2026-12-06 에 titles.tsv, 헤딩, 원어(suffix automaton) 검색으로 없음을 확인했다.",
+      "createdAt": "2026-12-06T17:03:51.328Z",
+      "seq": 3698
+    },
+    {
+      "id": "057153ab",
+      "title": "online-algorithms 의 후속: k 서버 문제와 목록 갱신",
+      "priority": 10,
+      "note": "#algorithms #computation. 부모 online-algorithms. Sleator–Tarjan 의 목록 갱신(move-to-front 2-경쟁), Manasse–McGeoch–Sleator 의 k 서버 추측과 Koutsoupias–Papadimitriou 의 일 함수 알고리즘 2k-1 경쟁. 2026-12-06 에 원어(k-server, list update, move-to-front) 검색으로 문서와 절이 없음을 확인했다.",
+      "createdAt": "2026-12-06T17:03:51.453Z",
+      "seq": 3700
     },
     {
       "id": "dfb3e493",
