@@ -67,6 +67,36 @@ $\mathbb R^n$ 에서 $\mathcal H^n$ 은 Lebesgue 측도의 상수배다. 상수�
 - [Lipschitz 사상](lipschitz-maps.md). $f$ 가 Lipschitz 상수 $L$ 을 가지면 $\mathcal H^s(f(E))\le L^s\mathcal H^s(E)$ 이므로 $\dim\_H f(E)\le\dim\_H E$ 다. 양방향 Lipschitz 사상은 차원을 보존한다.
 - 위상동형은 차원을 보존하지 않는다. Cantor 집합과 $\lbrace 0,1\rbrace^{\mathbb N}$ 의 다른 거리화가 다른 차원을 준다.
 
+## 질량 분포 원리
+
+**질량 분포 원리(mass distribution principle)**. $E$ 위의 유한 Borel 측도 $\mu$ 가 $\mu(E)\gt 0$ 이고, 상수 $c$ 와 $\delta\gt 0$ 이 있어 지름이 $\delta$ 이하인 모든 집합 $U$ 에 대해 $\mu(U)\le c\thinspace(\mathrm{diam}\thinspace U)^s$ 이면 $\mathcal H^s(E)\ge\mu(E)/c$ 다.[^1]
+
+증명의 요지. $E$ 를 지름 $\delta$ 이하인 $U\_i$ 들로 덮으면 $\mu(E)\le\sum\_i\mu(U\_i)\le c\sum\_i(\mathrm{diam}\thinspace U\_i)^s$ 이고, 덮개에 대해 하한을 잡는다.
+
+정의 절의 Cantor 집합 하한이 이것으로 나온다. $n$ 단계 구간 $2^n$ 개에 질량 $2^{-n}$ 씩 주는 측도를 $\mu$ 라 하고 $s=\log 2/\log 3$ 이라 한다. $n$ 단계 구간 사이의 틈은 길이가 $3^{-n}$ 이상이므로, 지름이 $3^{-n-1}$ 이상 $3^{-n}$ 미만인 집합 $U$ 는 $n$ 단계 구간을 많아야 하나 만난다. $3^s=2$ 이므로 다음이 성립하고, 질량 분포 원리에서 $\mathcal H^s(C)\ge 1/2$ 다.
+
+$$
+\mu(U)\le 2^{-n}=(3^{-n})^s\le(3\thinspace\mathrm{diam}\thinspace U)^s=2(\mathrm{diam}\thinspace U)^s
+$$
+
+## Frostman 보조정리
+
+**Frostman 보조정리(Frostman's lemma)**. $E\subseteq\mathbb R^n$ 이 Borel 집합이고 $\mathcal H^s(E)\gt 0$ 이면, $E$ 의 콤팩트 부분집합에 받침을 둔 측도 $\mu$ 가 있어 $\mu(E)\gt 0$ 이고 모든 점 $x$ 와 $r\gt 0$ 에 대해 $\mu(B(x,r))\le r^s$ 다.[^3]
+
+질량 분포 원리의 역이다. 둘을 합치면 $\dim\_H E$ 는 $\mu(B(x,r))\le r^s$ 를 만족하는 0 아닌 측도가 $E$ 위에 있는 $s$ 의 상한이다.
+
+증명의 요지. $E$ 가 콤팩트이면 한 변 $2^{-k}$ 인 2진 정육면체 가운데 $E$ 와 만나는 것마다 질량 $2^{-ks}$ 를 준다. 한 단계 큰 정육면체부터 차례로, 질량이 한 변의 $s$ 제곱을 넘는 정육면체의 질량을 그 값까지 비례해 줄인다. $\mathcal H^s(E)\gt 0$ 이 줄인 뒤의 전체 질량에 $k$ 와 무관한 양의 하한을 주고, $k\to\infty$ 의 약극한이 $\mu$ 다. Borel 집합은 $\mathcal H^s$ 가 양수인 콤팩트 부분집합을 가지므로 콤팩트인 경우로 돌아간다.
+
+같은 내용을 에너지로 적을 수 있다. 측도 $\mu$ 의 $s$ 에너지는 다음이다.
+
+$$
+I\_s(\mu)=\iint\frac{d\mu(x)\thinspace d\mu(y)}{\vert x-y\vert^s}
+$$
+
+$E$ 위의 0 아닌 측도가 $I\_s(\mu)\lt\infty$ 를 만족하면 $\dim\_H E\ge s$ 이고, $\dim\_H E\gt s$ 이면 그런 측도가 있다.[^3]
+
+이 방법은 차원의 하한을 덮개 전체에 대한 하한 대신 측도 하나의 적분으로 보인다. 평면 집합을 거의 모든 방향의 직선에 사영해도 차원이 $\min(\dim\_H E,1)$ 로 유지된다는 Marstrand 사영 정리(Marstrand projection theorem)를 Kaufman 이 이 방법으로 증명했다.[^3]
+
 ## 자기유사 집합
 
 $E$ 가 비율 $r\_1,\dots,r\_m$ 의 축소 닮음사상(contracting similarity) $m$ 개의 상의 합집합이고 그 상들이 거의 겹치지 않으면, 차원은 다음을 푼 $s$ 다.[^2]
@@ -102,6 +132,8 @@ Lebesgue 측도가 모두 $0$ 인 집합들을 차원으로 가른다. Cantor �
 [^1]: Kenneth Falconer, *Fractal Geometry: Mathematical Foundations and Applications*, 3rd ed., Wiley, 2014, 2장과 3장 (Hausdorff 측도와 차원의 정의, 거리 외측도의 Borel 가측성, 기본 성질).
 
 [^2]: John E. Hutchinson, "Fractals and self similarity", *Indiana University Mathematics Journal* 30 (1981), 713–747. 열린집합 조건 아래 자기유사 집합의 차원 공식.
+
+[^3]: Pertti Mattila, *Geometry of Sets and Measures in Euclidean Spaces*, Cambridge University Press, 1995, 8장 (Frostman 보조정리와 에너지에 의한 차원의 특징).
 
 # 연관 문서
 
