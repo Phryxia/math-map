@@ -43,7 +43,7 @@
 - 회의실과 레지스터 배정. 시간 구간의 충돌 그래프를 칠하는 색칠 수가 필요한 방이나 레지스터의 수다.
 - 유전자의 선형 구조. Benzer 는 박테리오파지 유전자의 결실 돌연변이들이 겹치는지를 실험으로 정하고, 그 겹침 그래프가 구간 그래프라는 것으로 유전자 안의 자리가 일직선으로 늘어서 있음을 보였다[^4].
 - 고고학의 연대 배열. 유물의 출토 층에서 함께 나온 유물들의 관계로 유물이 쓰인 시기를 구간으로 배열한다.
-- 일정 계획. 구간 그래프의 최대 [독립집합](independent-set.md)은 겹치지 않는 회의를 가장 많이 고르는 문제이고, 끝 시각이 이른 구간부터 고르는 탐욕 알고리즘이 최적해를 준다.
+- 일정 계획. 구간 그래프의 최대 [독립집합](independent-set.md)은 겹치지 않는 회의를 가장 많이 고르는 문제이고, 끝 시각이 이른 구간부터 고르는 [탐욕 알고리즘](greedy-algorithms.md)이 최적해를 준다.
 
 [^1]: P. C. Gilmore, A. J. Hoffman, "A characterization of comparability graphs and of interval graphs", *Canadian Journal of Mathematics* **16** (1964), 539–548.
 [^2]: D. R. Fulkerson, O. A. Gross, "Incidence matrices and interval graphs", *Pacific Journal of Mathematics* **15** (1965), 835–855.

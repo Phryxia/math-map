@@ -22,7 +22,7 @@
 
 ## 가장 이른 끝 규칙
 
-**가장 이른 끝 규칙(earliest finish time rule)** 은 작업을 $f_i$ 의 오름차순으로 보고, 지금까지 고른 마지막 작업과 양립하면 고르는 탐욕 알고리즘이다. 정렬에 $O(n\log n)$, 훑기에 $O(n)$ 이 든다.
+**가장 이른 끝 규칙(earliest finish time rule)** 은 작업을 $f_i$ 의 오름차순으로 보고, 지금까지 고른 마지막 작업과 양립하면 고르는 [탐욕 알고리즘](greedy-algorithms.md)이다. 정렬에 $O(n\log n)$, 훑기에 $O(n)$ 이 든다.
 
 ```typescript
 function earliestFinish(jobs: { s: number; f: number }[]): { s: number; f: number }[] {

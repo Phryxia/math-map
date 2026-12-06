@@ -48,7 +48,7 @@ $$
 
 ## 집합 덮개의 로그 인자
 
-남은 원소를 가장 많이 덮는 집합을 반복해 고르는 탐욕 알고리즘은 $H_n \approx \ln n$ 근사를 준다. 각 단계에서 남은 원소 수가 $1 - 1/\mathrm{OPT}$ 배 이하로 줄어든다.
+남은 원소를 가장 많이 덮는 집합을 반복해 고르는 [탐욕 알고리즘](greedy-algorithms.md)은 $H_n \approx \ln n$ 근사를 준다. 각 단계에서 남은 원소 수가 $1 - 1/\mathrm{OPT}$ 배 이하로 줄어든다.
 
 $$
 r_{t+1}\le r_t\Big(1-\frac{1}{\mathrm{OPT}}\Big)\ \Rightarrow\ \text{단계 수}\le\mathrm{OPT}\cdot\ln n
