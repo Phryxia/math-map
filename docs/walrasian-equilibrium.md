@@ -100,6 +100,6 @@ Fisher 시장은 예산만 가진 사는 사람들과 물건만 가지고 돈만
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Debreu–Scarf 정리](debreu-scarf-theorem.md)
 
 #optimization #topology #analysis

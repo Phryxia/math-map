@@ -193,6 +193,7 @@ graph TD
 - [Nash 협상 해](nash-bargaining-solution.md): 결렬점보다 더 얻는 이득의 곱을 최대로 하는 합의안, 네 공리에 의한 유일성과 여분의 반분, Kalai–Smorodinsky 해, Rubinstein 의 번갈아 제안하기와 할인이 사라지는 극한
 - [Fisher 시장](fisher-markets.md): 예산을 가진 사람들이 나눌 수 있는 물건을 사는 시장의 균형 가격, 예산을 가중치로 한 로그 효용 합의 볼록 계획과 Eisenberg–Gale 정리, 균형 가격의 유일성, 같은 예산의 경쟁 균형의 선망 없음, 비례 반응 동역학
   - [Walras 균형](walrasian-equilibrium.md): 서로 가진 물건을 바꾸는 교환 경제에서 초과수요를 0 으로 만드는 가격, Walras 법칙, Brouwer 고정점에 의한 Arrow–Debreu 존재 정리, 제1·제2 후생 정리, 총대체재의 유일성과 안정성, Scarf 의 불안정 예
+    - [Debreu–Scarf 정리](debreu-scarf-theorem.md): 교환 경제의 핵, 같은 유형의 같은 몫, 복제를 늘리면 핵이 Walras 균형 배분으로 줄어드는 정리
 - [순차 독재](serial-dictatorship.md): 줄 선 순서대로 남은 물건 가운데 가장 좋은 것을 가져가는 배정, Pareto 효율성과 전략 무관성, 무작위 순서와 최상위 거래 순환의 동치, Svensson 의 특징짓기, 확률 직렬 규칙
 
 ## 최적 수송
