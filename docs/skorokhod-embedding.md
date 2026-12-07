@@ -114,6 +114,7 @@ $$
 
 ## 더 알아보기
 
+- [Root 매장](root-embedding.md)
 - [Komlós–Major–Tusnády 근사](komlos-major-tusnady.md)
 
 #probability #measure_theory

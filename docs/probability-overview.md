@@ -248,6 +248,7 @@ graph TD
       - [일반화된 아크사인 법칙](generalized-arcsine-law.md): 각 시각에 양수일 확률이 ρ 일 때 양수인 시간의 비율이 Beta(ρ, 1−ρ) 로 수렴한다는 Lamperti 정리, 양수 횟수의 생성함수와 Spitzer 조건
   - [Schramm–Loewner 진화](schramm-loewner-evolution.md): Löwner 방정식의 구동 함수를 Brown 운동의 상수배로 둔 평면 무작위 곡선, 등각 불변성과 영역 Markov 성질에 의한 특징짓기, κ 에 따른 세 상과 차원, 침투와 고리 지운 걷기의 축척 극한
   - [Skorokhod 매장](skorokhod-embedding.md): 평균 0 인 분포를 Brown 운동의 정지시간에서의 값으로 실현하는 구성. 무작위 걷기 전체를 한 경로 위에 놓아 Brown 운동의 정리를 부분합에 옮긴다
+    - [Root 매장](root-embedding.md): 위치마다 문턱 시각을 정한 장벽에 처음 닿을 때 멈추는 매장, Root 의 존재 정리와 Loynes 의 유일성, 멈춤 시각의 분산을 가장 작게 하는 Rost 의 최적성, 장애물 문제로의 특징, Rost 매장과 분산 옵션
     - [Komlós–Major–Tusnády 근사](komlos-major-tusnady.md): 부분합과 Brown 운동을 반씩 나누는 분위수 변환으로 맞추어 오차를 log n 으로 묶는 강근사, 정규분포만 더 줄일 수 있다는 최적성, 경험 과정의 Brown 다리 근사
   - [분지 Brown 운동](branching-brownian-motion.md): Brown 운동으로 움직이며 갈라지는 입자들, 맨 앞 입자의 분포가 따르는 F-KPP 방정식과 Bramson 의 로그 보정
 - [Itô 적분](ito-integral.md): 유계변동이 없는 경로 위의 적분과 Itô 공식
