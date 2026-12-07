@@ -97,5 +97,6 @@ $1\lt p\lt\infty$ 에서 삼각함수계 $e^{inx}$ 를 $0,1,-1,2,-2,\dots$ 의 �
 ## 더 알아보기
 
 - [근사 성질](approximation-property.md)
+- [James 기저 정리](james-basis-theorem.md)
 
 #functional_analysis #analysis #probability
