@@ -74,6 +74,7 @@ graph TD
 - [약한 위상](weak-topology.md) — 모든 유계 선형범함수를 연속으로 만드는 가장 거친 위상. 노름의 하반연속성, 볼록집합에서 약한 닫힘과 노름 닫힘이 같다는 Mazur 정리, 무한차원에서 노름 위상과의 차이
 - [Banach–Alaoglu 정리](banach-alaoglu.md) — 쌍대공간의 단위구가 약 $\ast$ 위상에서 콤팩트하다. 유계인 열에서 극한을 뽑는 존재논증의 바탕이다
 - [반사 공간](reflexive-spaces.md) — 이중쌍대로 가는 표준 매장이 전사인 Banach 공간. 단위구의 약콤팩트성과 동치다
+  - [Bishop–Phelps 정리](bishop-phelps-theorem.md) — 노름을 이루는 선형범함수가 쌍대 공간에서 조밀하다는 정리. 원뿔과 Ekeland 변분 원리에 의한 증명, 지지점의 조밀성, James 정리와의 관계
 - [균일 볼록 공간](uniformly-convex-spaces.md) — 단위구의 두 점이 떨어지면 중점이 안쪽으로 들어가는 공간. Clarkson 부등식과 Milman–Pettis 정리
   - [James 기저 정리](james-basis-theorem.md) — Schauder 기저가 있는 공간이 반사적인 것과 기저가 수축 기저이면서 유계 완비 기저인 것의 동치, 무조건 기저에서 c₀ 나 ℓ¹ 과 동형인 부분공간, James 공간, L¹ 에 무조건 기저가 없는 이유
 - [Banach–Mazur 거리](banach-mazur-distance.md) — 같은 차원의 두 노름 공간 사이 선형 동형사상의 노름과 역의 노름의 곱의 하한, 정사각형과 원판의 √2, John 타원체로 하는 Euclid 공간까지의 √n, 정육면체의 √n 과 Hadamard 부등식, Gluskin 의 지름 하한. 최적화 개관의 John 타원체를 먼저 읽는다

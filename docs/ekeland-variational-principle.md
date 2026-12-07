@@ -73,7 +73,7 @@ $$
 # 활용
 
 - [변분법](calculus-of-variations.md). 범함수가 아래로 유계이지만 최솟점의 존재를 바로 알 수 없을 때, 기울기가 작은 점 절의 Palais–Smale 열을 먼저 만들고 Palais–Smale 조건(Palais–Smale condition)으로 그 열의 수렴을 보여 최솟점을 얻는다.
-- Bishop–Phelps 정리(Bishop–Phelps theorem). Banach 공간의 닫힌 볼록 집합에서 지지 범함수를 갖는 경계점이 경계에서 조밀하다는 정리이고, 존재 증명 절의 순서 $\preceq$ 가 이 증명에서 처음 쓰였다.[^4]
+- [Bishop–Phelps 정리](bishop-phelps-theorem.md). Banach 공간의 닫힌 볼록 집합에서 지지 범함수를 갖는 경계점이 경계에서 조밀하다는 정리이고, 존재 증명 절의 순서 $\preceq$ 가 이 증명에서 처음 쓰였다.[^4]
 - [볼록 켤레](convex-conjugate.md). 하반연속 볼록함수의 [부분미분](subdifferential.md)이 공집합이 아닌 점이 정의역에서 조밀하다는 Brøndsted–Rockafellar 정리가 이 원리의 볼록 판본이다.
 - 최적 제어. 최적 제어가 존재하지 않는 문제에서 $\varepsilon$-최적 제어가 [Pontryagin 최대 원리](pontryagin-maximum-principle.md)의 근사 판본을 만족함을 보이는 데 쓴다.[^1]
 
@@ -91,5 +91,6 @@ $$
 ## 더 알아보기
 
 - [산길 정리](mountain-pass-theorem.md)
+- [Bishop–Phelps 정리](bishop-phelps-theorem.md)
 
 #analysis #optimization #functional_analysis

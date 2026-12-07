@@ -136,5 +136,6 @@ Hahn–Banach 정리는 ZF(Zermelo–Fraenkel set theory) 만으로는 증명되
 
 - [Krein–Milman 정리](krein-milman.md)
 - [약한 위상](weak-topology.md)
+- [Bishop–Phelps 정리](bishop-phelps-theorem.md)
 
 #functional_analysis #analysis #linear_algebra #set_theory #theorem
