@@ -189,6 +189,7 @@ graph TD
     - [Bertrand 경쟁](bertrand-competition.md): 회사들이 값을 동시에 정하고 손님이 가장 싼 곳에서 사는 게임, 회사 둘만으로 값이 원가까지 내려가는 균형, 다른 원가의 균형, 생산 능력을 먼저 정하면 Cournot 결과가 나온다는 Kreps–Scheinkman 정리, Hotelling 모형의 균형 c + t, 담합 유지 조건 δ ≥ 1 − 1/n
 - [상관균형](correlated-equilibrium.md): 공통 신호를 보고 행동을 고르는 균형, 선형계획 표현과 후회 최소화의 수렴
   - [곱셈 가중치 절차](multiplicative-weights.md): 누적 손실의 지수로 가중치를 두는 온라인 절차, $O(\sqrt{T\log n})$ 후회 상한과 선형계획 근사해
+    - [Fixed Share](fixed-share.md): 매 회 가중치의 일부를 고르게 나누어 최선의 조언자가 바뀌어도 따라가는 규칙, 전환하는 비교 대상과 추적 후회, Markov 사전분포의 혼합, k 번 전환에 대한 후회 상한
     - [섭동된 선도자 따르기](follow-the-perturbed-leader.md): 손실 합에 무작위 섭동을 더한 뒤 최솟값을 고르는 규칙, 선도자 되기 보조정리와 Kalai–Vempala 의 √T 후회, Gumbel 섭동과 Hedge 의 일치, 선형 최소화 신탁만 쓰는 온라인 최단경로
   - [후회 맞추기](regret-matching.md): 행동마다 쌓인 양의 후회에 비례해 고르는 규칙, 매개변수 없는 √((m−1)T) 외부 후회 상한, Hart–Mas-Colell 절차와 상관균형으로의 수렴, 후회 맞추기+ 와 CFR
   - [교환 후회](swap-regret.md): 고른 행동마다 바꿀 행동을 따로 정해 얻었을 이득, 외부 후회와 내부 후회의 사이, 모두가 줄이면 상관균형, 외부 후회 절차 m 개와 정상분포로 만드는 Blum–Mansour 환원
