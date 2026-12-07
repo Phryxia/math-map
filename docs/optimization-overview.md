@@ -189,6 +189,7 @@ graph TD
 - [상관균형](correlated-equilibrium.md): 공통 신호를 보고 행동을 고르는 균형, 선형계획 표현과 후회 최소화의 수렴
   - [곱셈 가중치 절차](multiplicative-weights.md): 누적 손실의 지수로 가중치를 두는 온라인 절차, $O(\sqrt{T\log n})$ 후회 상한과 선형계획 근사해
   - [후회 맞추기](regret-matching.md): 행동마다 쌓인 양의 후회에 비례해 고르는 규칙, 매개변수 없는 √((m−1)T) 외부 후회 상한, Hart–Mas-Colell 절차와 상관균형으로의 수렴, 후회 맞추기+ 와 CFR
+  - [교환 후회](swap-regret.md): 고른 행동마다 바꿀 행동을 따로 정해 얻었을 이득, 외부 후회와 내부 후회의 사이, 모두가 줄이면 상관균형, 외부 후회 절차 m 개와 정상분포로 만드는 Blum–Mansour 환원
 - [Shapley 값](shapley-value.md): 모든 도착 순서에서 늘린 가치를 평균한 협력 게임의 배분, 네 공리에 의한 유일성과 Harsanyi 배당, Bondareva–Shapley 의 핵 조건과 볼록 게임의 핵, 투표 권력 지수와 SHAP
   - [Banzhaf 지수](banzhaf-index.md): 다른 사람이 동전으로 찬반을 정할 때 내 표가 결과를 가르는 확률, Shapley–Shubik 지수와의 가중치 차이, Dubey–Shapley 특징짓기, 권력이 없는 의석과 Penrose 제곱근 법칙
   - [Nucleolus](nucleolus.md): 연합의 불만을 큰 것부터 사전식으로 최소화한 배분, Schmeidler 의 존재와 유일성, 핵 안의 위치, 선형계획의 열, Talmud 의 파산 분배
