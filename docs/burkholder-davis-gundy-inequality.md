@@ -52,7 +52,7 @@ $p=2$ 에서는 $c_2=1$, $C_2=4$ 다. 서로 다른 시각의 증분은 $\mathbb
 
 $$\Vert(H\cdot M)\_n\Vert_p\le(p^\ast-1)\Vert M_n\Vert_p,\qquad p^\ast=\max\Bigl(p,\frac{p}{p-1}\Bigr)$$
 
-상수 $p^\ast-1$ 은 더 줄일 수 없다. 고정된 부호열 $\varepsilon_k\in\lbrace -1,1\rbrace$ 은 $H_k$ 의 조건을 만족하므로 $\Vert\sum_k\varepsilon_kd_k\Vert_p$ 와 $\Vert M_n\Vert_p$ 는 서로의 $p^\ast-1$ 배 이하다. 부호를 동전으로 고르고 그 평균을 취하면 [Khintchine 부등식](khintchine-inequality.md)이 $\sum_k\varepsilon_kd_k$ 의 $p$ 제곱 평균을 $\lbrack M\rbrack_n^{p/2}$ 와 상수배 안에서 같게 만든다. 남은 것은 $\Vert M_n\Vert_p$ 와 $\Vert M^\ast_n\Vert_p$ 의 비교이고, Doob 의 $L^p$ 최대부등식이 준다.
+상수 $p^\ast-1$ 은 더 줄일 수 없고, 증명은 [Burkholder 함수](burkholder-function.md)로 한다. 고정된 부호열 $\varepsilon_k\in\lbrace -1,1\rbrace$ 은 $H_k$ 의 조건을 만족하므로 $\Vert\sum_k\varepsilon_kd_k\Vert_p$ 와 $\Vert M_n\Vert_p$ 는 서로의 $p^\ast-1$ 배 이하다. 부호를 동전으로 고르고 그 평균을 취하면 [Khintchine 부등식](khintchine-inequality.md)이 $\sum_k\varepsilon_kd_k$ 의 $p$ 제곱 평균을 $\lbrack M\rbrack_n^{p/2}$ 와 상수배 안에서 같게 만든다. 남은 것은 $\Vert M_n\Vert_p$ 와 $\Vert M^\ast_n\Vert_p$ 의 비교이고, Doob 의 $L^p$ 최대부등식이 준다.
 
 ## p = 1
 
@@ -94,6 +94,7 @@ $$c_p\thinspace\mathbb E\bigl\lbrack\langle M\rangle_T^{p/2}\bigr\rbrack\le\math
 
 ## 더 알아보기
 
+- [Burkholder 함수](burkholder-function.md)
 - [Rosenthal 부등식](rosenthal-inequality.md)
 
 #probability #measure_theory #analysis

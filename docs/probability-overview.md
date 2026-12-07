@@ -154,6 +154,7 @@ graph TD
   - [Doob 분해](doob-decomposition.md): martingale 과 예측 가능 과정의 합으로의 유일한 분해, 예측 가능 2차 변동
     - [Doob–Meyer 분해](doob-meyer-decomposition.md): 류 (D) 의 우연속 submartingale 을 martingale 과 예측 가능 증가과정으로 나누는 유일한 분해, Poisson 과정의 보정항 λt, 이산 분해의 극한, 연속 martingale 의 2차 변동
     - [Burkholder–Davis–Gundy 부등식](burkholder-davis-gundy-inequality.md): martingale 의 최댓값의 p 차 적률을 증분 제곱합의 p/2 차 적률로 위아래에서 막는 부등식, 두 배 걸기, Davis 분해, 연속시간 판
+      - [Burkholder 함수](burkholder-function.md): 원래 손익과 부호를 바꾼 손익의 쌍에서 걸음마다 기댓값이 늘지 않는 함수, 위에서 누르기와 처음 값과 오목성의 세 조건, martingale 변환의 날카로운 상수 p*−1, Haar 계의 무조건 상수와 Beurling 변환
     - [Rosenthal 부등식](rosenthal-inequality.md): 평균 0 인 독립 합의 p 차 적률이 분산 합의 몫과 각 항의 p 차 적률 합의 몫 가운데 큰 쪽과 상수배 안에서 같다는 부등식, 대칭화와 음이 아닌 합의 적률 재귀, p/log p 상수, martingale 판
   - [확률근사](stochastic-approximation.md): 잡음 섞인 관측으로 $f(\theta)=0$ 을 푸는 반복법, Robbins–Monro 보폭 조건
     - [Robbins–Siegmund 정리](robbins-siegmund-theorem.md): 한 걸음마다 늘어나는 몫의 합이 유한한 음이 아닌 과정의 수렴과 줄어드는 몫의 합의 유한성, 표본평균의 오차 제곱, 확률근사의 수렴 증명
