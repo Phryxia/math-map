@@ -56,7 +56,17 @@ $$
 
 ## 가중 판본과 검정력
 
-각 시각의 편차에 가중치 $W_j$ 를 곱해 더하는 검정을 가중 로그순위 검정이라 한다. $W_j=1$ 이 로그순위 검정이고, $W_j=Y_j$ 이면 위험집합이 큰 이른 시각에 무게를 두는 Gehan 의 일반화 Wilcoxon 검정(generalized Wilcoxon test)이다. 두 집단의 위험률 비가 시간에 상관없이 일정한 비례위험(proportional hazards) 대립가설에서, 로그순위 검정은 국소적으로 가장 검정력이 큰 순위 검정이다[^2]. 위험률 곡선이 교차하면 편차의 부호가 시각에 따라 바뀌어 서로 지워지고 검정력이 떨어진다.
+각 시각의 편차에 가중치 $W_j$ 를 곱해 더하는 검정을 가중 로그순위 검정이라 한다. $W_j=1$ 이 로그순위 검정이고, $W_j=Y_j$ 이면 위험집합이 큰 이른 시각에 무게를 두는 Gehan 의 일반화 Wilcoxon 검정(generalized Wilcoxon test)이다. 가중 판본의 분산은 $V$ 의 $j$ 번째 항에 $W_j^2$ 을 곱해 더한 값이다.
+
+두 집단을 합친 자료의 [Kaplan–Meier 추정량](kaplan-meier-estimator.md)을 $\hat S$ 로 두고 다음 가중치를 쓰는 검정들을 Fleming–Harrington 검정족(Fleming–Harrington class)이라 한다[^5].
+
+$$
+W_j=\hat S(t_j-)^{\rho}\thinspace\big(1-\hat S(t_j-)\big)^{\gamma},\qquad \rho,\gamma\ge 0
+$$
+
+$\rho=\gamma=0$ 이면 로그순위 검정이다. $\rho\gt 0$, $\gamma=0$ 이면 생존자가 많은 이른 시각의 차이에, $\rho=0$, $\gamma\gt 0$ 이면 생존자가 줄어든 늦은 시각의 차이에 무게를 둔다. 치료 효과가 늦게 나타나리라 예상되면 $\gamma\gt 0$ 인 판본을 미리 정해 쓴다.
+
+두 집단의 위험률 비가 시간에 상관없이 일정한 비례위험(proportional hazards) 대립가설에서, 로그순위 검정은 국소적으로 가장 검정력이 큰 순위 검정이다[^2]. 위험률 곡선이 교차하면 편차의 부호가 시각에 따라 바뀌어 서로 지워지고 검정력이 떨어진다.
 
 ## Cox 모형과의 관계
 
@@ -64,7 +74,7 @@ $$
 
 # 활용
 
-- 임상시험의 일차 분석. 두 치료군의 [Kaplan–Meier 추정량](kaplan-meier-estimator.md) 곡선을 그리고 그 차이를 로그순위 검정의 p 값으로 보고한다.
+- 임상시험의 일차 분석. 두 치료군의 Kaplan–Meier 추정량 곡선을 그리고 그 차이를 로그순위 검정의 p 값으로 보고한다.
 - 층화 로그순위 검정. 병원이나 병기처럼 위험률을 바꾸는 변수가 있으면 층마다 $U$ 와 $V$ 를 따로 구해 더한다. 층 사이의 위험률 차이가 $U$ 에 섞이지 않는다.
 - 표본 크기 설계. 비례위험에서 위험률 비가 $\theta$ 일 때 필요한 사망 수는 Schoenfeld 공식 $4(z_{\alpha/2}+z_\beta)^2/(\log\theta)^2$ 으로 근사한다[^4]. 검정력은 등록 환자 수가 아니라 관찰된 사망 수로 정해진다.
 
@@ -72,6 +82,7 @@ $$
 [^2]: R. Peto, J. Peto, Asymptotically efficient rank invariant test procedures, Journal of the Royal Statistical Society, Series A 135 (1972), 185–207.
 [^3]: P. K. Andersen, Ø. Borgan, R. D. Gill, N. Keiding, Statistical Models Based on Counting Processes, Springer (1993), Chapter V.
 [^4]: D. Schoenfeld, The asymptotic properties of nonparametric tests for comparing survival distributions, Biometrika 68 (1981), 316–319.
+[^5]: T. R. Fleming, D. P. Harrington, Counting Processes and Survival Analysis, Wiley (1991), Chapter 7.
 
 # 연관 문서
 
