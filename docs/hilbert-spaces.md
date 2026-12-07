@@ -214,5 +214,6 @@ $L^2$ 의 삼각함수계는 정규직교기저이고, 이때의 계수 전개�
 - [재생핵 Hilbert 공간](reproducing-kernel-hilbert-space.md)
 - [Haagerup 성질](haagerup-property.md)
 - [Grothendieck 부등식](grothendieck-inequality.md)
+- [Kirszbraun 정리](kirszbraun-theorem.md)
 
 #functional_analysis #analysis #linear_algebra #probability

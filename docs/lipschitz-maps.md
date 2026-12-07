@@ -60,7 +60,7 @@ $$
 \tilde f(x)=\inf_{a\in A}\bigl(f(a)+L\thinspace d(x,a)\bigr)
 $$
 
-이 식이 $A$ 에서 $f$ 와 일치하고 상수 $L$ 을 유지한다. 치역이 [Hilbert 공간](hilbert-spaces.md)인 경우의 확장이 Kirszbraun 정리(Kirszbraun theorem)다.
+이 식이 $A$ 에서 $f$ 와 일치하고 상수 $L$ 을 유지한다. 정의역과 치역이 모두 [Hilbert 공간](hilbert-spaces.md)인 경우의 확장이 [Kirszbraun 정리](kirszbraun-theorem.md)다.
 
 # 활용
 
@@ -91,5 +91,6 @@ $$
 - [축약사상 고정점 정리](banach-fixed-point.md)
 - [Rademacher 정리](rademacher-theorem.md)
 - [Hölder 공간](holder-spaces.md)
+- [Kirszbraun 정리](kirszbraun-theorem.md)
 
 #analysis #topology #optimization
