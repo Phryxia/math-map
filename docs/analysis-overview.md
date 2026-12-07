@@ -413,7 +413,7 @@ graph TD
       - [Strichartz 추정](strichartz-estimates.md): 자유 Schrödinger 해의 시공간 혼합 노름을 처음 상태의 L² 노름으로 누르는 부등식, 허용 쌍과 TT* 논법, Keel–Tao 끝점
         - [비선형 분산 방정식의 산란](nonlinear-scattering.md): 해가 자유 파동을 따라가게 되는 현상, 끝 상태와 파동 연산자, Strichartz 노름에 의한 판정, 임계 지수, 집속형의 바닥 상태 문턱과 장거리 경우
 - [Fredholm 작용소](fredholm-operators.md): 핵과 여핵이 유한차원인 작용소의 정수 불변량
-- [Fredholm 행렬식](fredholm-determinant.md): 핵 작용소의 행렬식과 적분방정식
+- [Fredholm 행렬식](fredholm-determinant.md): [핵 작용소](nuclear-operators.md)의 행렬식과 적분방정식
 - [Peter–Weyl 정리](peter-weyl.md): 콤팩트군 위 $L^2$ 의 기약표현 분해
 
 # 연관 문서

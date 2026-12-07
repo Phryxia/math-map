@@ -68,7 +68,7 @@ $$
 
 - Fredholm 행렬식의 곱 표현. Fredholm 행렬식의 정의 급수가 $\prod_n(1+z\lambda_n)$ 과 같다는 것이 이 정리의 증명과 같은 계산으로 나오고, [결정점과정](determinantal-point-process.md)의 간격 확률 계산에서 쓰인다.
 - 적분 작용소의 대각합. 연속인 핵 $K$ 로 정의된 적분 작용소가 대각합류이면 대각합이 $\int K(x,x)\thinspace dx$ 이고[^1], 이 정리로 그 값이 고윳값의 합이다. 정규가 아닌 적분 작용소의 고윳값 합을 핵의 대각선 적분으로 계산할 수 있다.
-- Banach 공간으로의 확장. Grothendieck 은 [Banach 공간](banach-spaces.md) 위의 핵 작용소(nuclear operator)에서 차수 $2/3$ 인 것에 대해 같은 대각합 공식을 증명했다[^2].
+- Banach 공간으로의 확장. Grothendieck 은 [Banach 공간](banach-spaces.md) 위의 [핵 작용소](nuclear-operators.md)에서 차수 $2/3$ 인 것에 대해 같은 대각합 공식을 증명했다[^2].
 
 [^1]: B. Simon, *Trace Ideals and Their Applications*, 2nd ed., American Mathematical Society, 2005, Chapter 3.
 [^2]: A. Grothendieck, Produits tensoriels topologiques et espaces nucléaires, *Memoirs of the American Mathematical Society* 16 (1955).

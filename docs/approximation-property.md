@@ -73,6 +73,6 @@ Hilbert 공간, $1\le p\lt\infty$ 인 $L^p$ 공간, 콤팩트 Hausdorff 공간 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [핵 작용소](nuclear-operators.md)
 
 #functional_analysis #analysis

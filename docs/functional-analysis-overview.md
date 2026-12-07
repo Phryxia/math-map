@@ -106,6 +106,7 @@ graph TD
   - [Nyström 법](nystrom-method.md) — 적분방정식의 적분을 구적 합으로 바꾸어 마디의 연립방정식으로 푸는 방법. 오차가 피적분함수의 구적 오차와 같은 차수로 준다
   - [근사 성질](approximation-property.md) — 콤팩트 집합 위에서 항등사상을 유한 계수 작용소로 근사하는 성질. 콤팩트 작용소가 유한 계수 작용소의 극한이라는 것과의 동치, Enflo 의 반례, Schauder 기저와의 관계, 대각합의 정의
   - [Schatten 아이디얼](schatten-ideals.md) — 특이값의 감소 속도로 가른 콤팩트 작용소의 아이디얼. 대각합과 행렬식이 정의되는 범위를 정한다
+  - [핵 작용소](nuclear-operators.md) — 계수 1 작용소의 급수로 적어 항의 크기 합이 유한한 작용소. 사영 텐서곱의 몫으로 정의되고, 대각합이 표현과 무관한 것이 근사 성질과 동치이며, 고윳값이 제곱합을 갖는다
   - [Lidskii 정리](lidskii-theorem.md) — 대각합류 작용소의 대각합이 대수적 중복도로 센 고윳값의 합이라는 정리. 고윳값이 없는 가중 이동, Weyl 부등식, Hadamard 인수분해로 하는 증명, Volterra 작용소
   - [Fredholm 행렬식](fredholm-determinant.md) — 대각합 유한 작용소의 행렬식. 적분방정식의 해와 결정점과정에 쓴다
   - [von Neumann 부등식](von-neumann-inequality.md) — 노름 1 이하인 작용소에 넣은 다항식의 노름이 단위원판 위의 최댓값 이하라는 부등식. Sz.-Nagy 유니터리 팽창으로 증명하고, 교환하는 축약 둘에서는 Andô 정리로 성립하고 셋에서는 깨진다
