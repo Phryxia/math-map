@@ -70,7 +70,7 @@ $$
 \mathbb E\lbrack M_t^2\rbrack=\mathbb E\Big\lbrack\sum_i(M_{t_{i+1}}-M_{t_i})^2\Big\rbrack\le\mathbb E\Big\lbrack n\max_i\lvert M_{t_{i+1}}-M_{t_i}\rvert\Big\rbrack
 $$
 
-경로가 연속이므로 분할을 잘게 하면 우변이 $0$ 으로 간다. 도약이 있으면 유일성이 깨진다. [Poisson 과정](poisson-process.md) $N_t$ 는 $0+N_t$ 로도, $(N_t-\lambda t)+\lambda t$ 로도 나뉜다. $A$ 를 예측 가능한 과정으로 제한하면 Doob–Meyer 분해의 유일성 논증으로 분해가 하나가 되고, 이런 분해를 갖는 과정을 특수 semimartingale(special semimartingale)이라 한다.
+경로가 연속이므로 분할을 잘게 하면 우변이 $0$ 으로 간다. 도약이 있으면 유일성이 깨진다. [Poisson 과정](poisson-process.md) $N_t$ 는 $0+N_t$ 로도, $(N_t-\lambda t)+\lambda t$ 로도 나뉜다. $A$ 를 예측 가능한 과정으로 제한하면 Doob–Meyer 분해의 유일성 논증으로 분해가 하나가 되고, 이런 분해를 갖는 과정을 [특수 semimartingale](special-semimartingales.md)(special semimartingale)이라 한다.
 
 ## 2차 변동
 
@@ -138,6 +138,7 @@ $Q$ 가 $P$ 와 동치인 확률측도이면 $P$ 아래의 semimartingale 은 $Q
 
 ## 더 알아보기
 
+- [특수 semimartingale](special-semimartingales.md)
 - [확률 지수](stochastic-exponential.md)
 
 #probability #analysis #measure_theory
