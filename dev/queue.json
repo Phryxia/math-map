@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T09:01:46.380Z",
-  "nextSeq": 3717,
+  "savedAt": "2026-12-07T13:10:32.403Z",
+  "nextSeq": 3724,
   "items": [
     {
       "id": "704cbe5b",
@@ -4556,14 +4556,6 @@
       "seq": 3709
     },
     {
-      "id": "cf2b8d57",
-      "title": "approximation-property 의 남은 후속: 핵 작용소와 사영 텐서곱",
-      "priority": 10,
-      "note": "#functional_analysis. 옛 382468fc(id 가 burkholder-function 커밋 메시지에 남아 새 id 로 다시 넣는다). Burkholder 함수는 burkholder-function 으로 닫았다. 남은 후보: 핵 작용소와 Grothendieck 의 사영 텐서곱(approximation-property 활용 절의 대각합 항목). 12.5단계 검색 먼저.",
-      "createdAt": "2026-12-07T08:48:51.584Z",
-      "seq": 3712
-    },
-    {
       "id": "74c025df",
       "title": "burkholder-function 의 후속",
       "priority": 10,
@@ -4580,12 +4572,44 @@
       "seq": 3715
     },
     {
-      "id": "50de919f",
-      "title": "협력 게임 축의 후속 (2026-12-07)",
+      "id": "cfaadef4",
+      "title": "협력 게임과 망 형성 축의 후속 (2026-12-07 둘)",
       "priority": 10,
-      "note": "#optimization #combinatorics #graph_theory. 2026-12-07 회차에 bargaining-set(부모 nucleolus), myerson-value, owen-value(부모 shapley-value), pairwise-stability, position-value(부모 myerson-value)를 썼다. 남은 후보: 무리 구조의 Banzhaf 판본(Owen 1982), 일방 연결 모형(Bala–Goyal 2000), 망 형성의 개선 경로(Jackson–Watts 2002). 12.5 단계 검색 먼저, 출처 확인 먼저.",
-      "createdAt": "2026-12-07T09:01:27.220Z",
-      "seq": 3716
+      "note": "#optimization #combinatorics #graph_theory. 옛 50de919f(id 가 bala-goyal-model 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-07 둘째 회차에 bala-goyal-model(부모 nash-equilibrium, pairwise-stability)을 썼다. 남은 후보: 무리 구조의 Banzhaf 판본(Owen 1982), 망 형성의 개선 경로(Jackson–Watts 2002), 정보 감쇠가 있는 Bala–Goyal 모형, 망 형성 게임(Fabrikant 외 2003)의 가격 무정부. 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-07T12:38:11.906Z",
+      "seq": 3717
+    },
+    {
+      "id": "bd9798e8",
+      "title": "nuclear-operators 의 후속: 핵 공간과 Schwartz 핵 정리, 단사 텐서곱",
+      "priority": 10,
+      "note": "#functional_analysis #analysis. 옛 cf2b8d57(id 가 nuclear-operators 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-07 둘째 회차에 nuclear-operators(부모 approximation-property, schatten-ideals)를 썼고 사영 텐서곱은 그 정의 절에 넣었다. 남은 후보: 핵 공간(nuclear space)과 Schwartz 핵 정리(부모 nuclear-operators, schwartz-distributions), 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 표현(grothendieck 문서가 있으면 그 문서 보강), Johnson–König–Maurey–Retherford 의 고윳값 정리(출처 확인 먼저). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-07T12:40:56.072Z",
+      "seq": 3718
+    },
+    {
+      "id": "bbeab7c8",
+      "title": "grothendieck-inequality·absolutely-summing-operators·xor-games 의 후속",
+      "priority": 10,
+      "note": "#functional_analysis #computation. 2026-12-07 둘째 회차에 grothendieck-inequality, absolutely-summing-operators(부모 nuclear-operators, grothendieck-inequality), xor-games(부모 bell-inequality, grothendieck-inequality)를 썼다. 남은 후보: 복소 Grothendieck 상수(Haagerup), 계수가 제한된 Grothendieck 상수 K_G(d), 비가환 Grothendieck 부등식(Pisier, Haagerup), 국소 Banach 공간 이론의 type 2 공간과 Kwapień 정리(rademacher-type 보강일 수 있음). 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-07T12:47:15.161Z",
+      "seq": 3720
+    },
+    {
+      "id": "88c942ae",
+      "title": "slepian-lemma·generic-chaining 의 후속: Gordon 부등식과 그물 통과 정리",
+      "priority": 10,
+      "note": "#probability #analysis. 2026-12-07 둘째 회차에 slepian-lemma(부모 gaussian-processes), generic-chaining(부모 slepian-lemma, empirical-process)을 썼다. 남은 후보: Gordon 의 최소최대 비교 부등식(증분 조건의 방향 확인 먼저)과 그물 통과 정리(escape through a mesh, Gordon 1988), Gauss 폭과 압축 센싱의 측정 수(Chandrasekaran–Recht–Parrilo–Willsky 2012). 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-07T12:53:30.058Z",
+      "seq": 3722
+    },
+    {
+      "id": "f791e916",
+      "title": "2026-12-07 둘째 회차 함수해석·통계 문서들의 후속",
+      "priority": 10,
+      "note": "#functional_analysis #statistics #machine_learning. 2026-12-07 둘째 회차에 nuclear-operators, grothendieck-inequality, absolutely-summing-operators, xor-games, slepian-lemma, hanson-wright-inequality, generic-chaining, minimax-lower-bounds, bahadur-representation, littlestone-dimension, pac-bayes-bounds, local-asymptotic-normality, bretagnolle-huber-inequality, kirszbraun-theorem, bishop-phelps-theorem, banach-saks-property, goldstine-theorem, dugundji-extension-theorem 을 썼다. 남은 후보: Krein–Šmulian 정리(부모 banach-alaoglu), Eberlein–Šmulian 정리 문서화(reflexive-spaces 에 절로 있음, 12.5 단계 확인), 인접성(contiguity)과 Le Cam 의 첫째 보조정리(local-asymptotic-normality 보강일 수 있음), Lepski 적응 추정, Fano 부등식 독립 문서 여부(channel-coding 에 절로 있음), Schauder 고정점 정리와 Dugundji 의 연결 보강. 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-07T13:09:29.026Z",
+      "seq": 3723
     },
     {
       "id": "dfb3e493",
