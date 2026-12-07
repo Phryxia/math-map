@@ -164,6 +164,7 @@ function shapleySample(n, v, m) {
 - [Banzhaf 지수](banzhaf-index.md)
 - [Nucleolus](nucleolus.md)
 - [von Neumann–Morgenstern 안정 집합](von-neumann-morgenstern-stable-sets.md)
+- [Myerson 값](myerson-value.md)
 - [Debreu–Scarf 정리](debreu-scarf-theorem.md)
 
 #optimization #combinatorics #machine_learning
