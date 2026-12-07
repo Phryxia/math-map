@@ -88,6 +88,7 @@ graph TD
 - [지수족](exponential-families.md) — 로그분배함수의 Legendre 변환이 KL divergence 를 준다
 - [Kelly 기준](kelly-criterion.md) — 되풀이하는 내기에서 로그 성장률을 최대로 하는 비례 내기. 성장률이 엔트로피와 KL divergence 로 적히고 곁정보가 상호정보량만큼 늘린다
   - [보편 포트폴리오](universal-portfolio.md) — 모든 고정 비율 포트폴리오의 결과를 평균하는 전략. 분포를 모르고도 사후 최선과 같은 성장률을 얻고 후회가 log n 규모다
+- [Bretagnolle–Huber 부등식](bretagnolle-huber-inequality.md) — 두 분포를 가르는 판정의 두 오류 합이 KL divergence 의 지수함수의 절반 이상이라는 부등식. 전변동거리의 상한 √(1 − e^(−KL)), Pinsker 부등식과의 비교, 슬롯머신의 후회 하한
 
 ## 최적화와 학습
 

@@ -104,5 +104,6 @@ $$
 - [Markov 연쇄의 혼합시간](mixing-time.md)
 - [최소최대 하한](minimax-lower-bounds.md)
 - [Hellinger 거리](hellinger-distance.md)
+- [Bretagnolle–Huber 부등식](bretagnolle-huber-inequality.md)
 
 #probability #measure_theory #statistics #information_theory

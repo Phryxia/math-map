@@ -223,6 +223,7 @@ $$
 
 - [Kelly 기준](kelly-criterion.md)
 - [Chernoff–Stein 보조정리](chernoff-stein-lemma.md)
+- [Bretagnolle–Huber 부등식](bretagnolle-huber-inequality.md)
 
 ### 확률의 점근
 
