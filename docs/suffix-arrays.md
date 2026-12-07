@@ -75,5 +75,6 @@ $P$ 로 시작하는 문자열들은 사전순에서 붙어 있으므로, $T_{\m
 ## 더 알아보기
 
 - [Burrows–Wheeler 변환](burrows-wheeler-transform.md)
+- [접미사 오토마톤](suffix-automaton.md)
 
 #data_structures #algorithms

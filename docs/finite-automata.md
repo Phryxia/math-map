@@ -156,10 +156,16 @@ NFA 의 동치성·전체성 판정은 PSPACE(polynomial space)-완전이다. [N
 
 ## 더 알아보기
 
+### 언어와 논리
+
 - [문맥 자유 문법](context-free-grammars.md)
 - [나무 오토마타](tree-automata.md)
 - [Büchi–Elgot–Trakhtenbrot 정리](buchi-elgot-trakhtenbrot-theorem.md)
+
+### 문자열과 수열
+
 - [Knuth–Morris–Pratt 알고리즘](knuth-morris-pratt.md)
+- [접미사 오토마톤](suffix-automaton.md)
 - [Thue–Morse 수열](thue-morse-sequence.md)
 
 #computation #algorithms #logic
