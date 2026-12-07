@@ -192,7 +192,8 @@ graph TD
   - [Nucleolus](nucleolus.md): 연합의 불만을 큰 것부터 사전식으로 최소화한 배분, Schmeidler 의 존재와 유일성, 핵 안의 위치, 선형계획의 열, Talmud 의 파산 분배
     - [협상 집합](bargaining-set.md): 모든 항의에 맞항의가 있는 전가의 집합, 쌍마다 잉여를 맞춘 kernel, nucleolus 와 핵을 포함한다는 것과 Davis–Maschler 정리, 볼록 게임에서 핵과 같아지는 것
   - [von Neumann–Morgenstern 안정 집합](von-neumann-morgenstern-stable-sets.md): 서로 지배하지 않고 밖의 전가를 모두 지배하는 전가들의 집합, 다수결 게임의 대칭 안정 집합과 차별적 안정 집합, 핵의 포함과 유일성, 볼록 게임, 안정 집합이 없는 Lucas 의 10 인 게임
-  - [Myerson 값](myerson-value.md): 그래프에서 이어진 조각끼리만 벌도록 고친 게임의 Shapley 값, 성분 효율성과 연결의 두 끝이 같은 만큼 잃는 공정성에 의한 유일성, 우가법 게임에서 연결의 안정성, 망 형성의 쌍 안정성
+  - [Myerson 값](myerson-value.md): 그래프에서 이어진 조각끼리만 벌도록 고친 게임의 Shapley 값, 성분 효율성과 연결의 두 끝이 같은 만큼 잃는 공정성에 의한 유일성, 우가법 게임에서 연결의 안정성, 망 형성 모형의 배분 규칙
+    - [쌍 안정성](pairwise-stability.md): 혼자 연결을 끊거나 둘이 함께 연결을 맺어 이득을 보는 사람이 없는 망, 연결 모형의 효율적인 망(완전그래프, 별, 빈 망), 비용이 직접 이득보다 크면 효율적인 별이 유지되지 않는 어긋남, 배분 규칙으로 맞출 수 없다는 Jackson–Wolinsky 정리
   - [Owen 값](owen-value.md): 같은 무리의 참가자가 붙어서 오는 도착 순서만 평균한 Shapley 값, 무리 몫의 합이 몫 게임의 Shapley 값이라는 것, 효율성과 두 층의 대칭성에 의한 유일성, 정당 투표와 두 단계 비용 분담
 - [Nash 협상 해](nash-bargaining-solution.md): 결렬점보다 더 얻는 이득의 곱을 최대로 하는 합의안, 네 공리에 의한 유일성과 여분의 반분, Kalai–Smorodinsky 해, Rubinstein 의 번갈아 제안하기와 할인이 사라지는 극한
 - [Fisher 시장](fisher-markets.md): 예산을 가진 사람들이 나눌 수 있는 물건을 사는 시장의 균형 가격, 예산을 가중치로 한 로그 효용 합의 볼록 계획과 Eisenberg–Gale 정리, 균형 가격의 유일성, 같은 예산의 경쟁 균형의 선망 없음, 비례 반응 동역학

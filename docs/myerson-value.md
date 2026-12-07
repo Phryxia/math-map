@@ -67,7 +67,7 @@ $w=v^g-v^{g-ij}$ 는 $i$ 를 포함하지 않는 연합에서 $0$ 이고, $i,j$ 
 
 # 활용
 
-- 망 형성. 참가자가 연결을 맺거나 끊어 그래프를 고르는 모형에서 각 그래프의 배분 규칙으로 Myerson 값을 쓴다. Jackson 과 Wolinsky 는 연결의 두 끝이 모두 원하면 맺고 한쪽이 원하지 않으면 끊는 쌍 안정성(pairwise stability)을 정의하고, 효율적인 그래프와 안정한 그래프가 어긋나는 예를 보였다[^2].
+- 망 형성. 참가자가 연결을 맺거나 끊어 그래프를 고르는 모형에서 각 그래프의 배분 규칙으로 Myerson 값을 쓴다. Jackson 과 Wolinsky 는 연결의 두 끝이 모두 원하면 맺고 한쪽이 원하지 않으면 끊는 [쌍 안정성](pairwise-stability.md)을 정의하고, 효율적인 그래프와 안정한 그래프가 어긋나는 예를 보였다[^2].
 - 통신 제약이 있는 비용 분담. 송유관이나 전력망처럼 이어진 시설만 함께 쓸 수 있는 경우에 이어진 조각마다의 비용으로 게임을 고친 뒤 나눈다.
 - [Banzhaf 지수](banzhaf-index.md)와 [Nucleolus](nucleolus.md)도 $v^g$ 에 적용할 수 있다. 공정성으로 특징지어지는 것은 Shapley 값을 쓴 Myerson 값이다.
 
@@ -82,6 +82,6 @@ $w=v^g-v^{g-ij}$ 는 $i$ 를 포함하지 않는 연합에서 $0$ 이고, $i,j$ 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [쌍 안정성](pairwise-stability.md)
 
 #optimization #combinatorics #graph_theory
