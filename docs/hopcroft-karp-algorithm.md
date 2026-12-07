@@ -127,7 +127,7 @@ $$
 # 활용
 
 - [병목 할당 문제](bottleneck-assignment-problem.md). 문턱 $t$ 를 이분 탐색하며 문턱 이하의 간선만 남긴 그래프에 완전 매칭이 있는지를 이 알고리즘으로 판정한다.
-- 일반 그래프의 최대 매칭. Micali 와 Vazirani 는 홀수 순환을 다루며 같은 $O(m\sqrt n)$ 시간을 얻었다[^3].
+- 일반 그래프의 최대 매칭. [Micali–Vazirani 알고리즘](micali-vazirani-algorithm.md)은 홀수 순환을 다루며 같은 $O(m\sqrt n)$ 시간을 얻었다[^3].
 - 정규 이분그래프의 간선 색칠. 최대 차수가 $\Delta$ 인 정규 이분그래프에서 완전 매칭을 하나씩 빼면 [Vizing 정리](vizing-theorem.md) 문서의 König 간선 색칠 정리대로 $\Delta$ 색 칠하기가 나오고, 매칭마다 이 알고리즘을 쓴다.
 
 [^1]: J. E. Hopcroft, R. M. Karp, "An n⁵ᐟ² algorithm for maximum matchings in bipartite graphs", SIAM Journal on Computing 2 (1973), 225–231.
@@ -142,6 +142,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Micali–Vazirani 알고리즘](micali-vazirani-algorithm.md)
 
 #graph_theory #algorithms #combinatorics

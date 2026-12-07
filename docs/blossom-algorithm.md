@@ -58,7 +58,7 @@ $M$ 에 대한 **꽃(blossom)** 은 길이 $2k+1$ 인 고리 $C$ 가운데 $M$ �
 
 ## 시간
 
-증가 한 번에 꽃 축약이 $O(n)$ 번 일어나고 축약 한 번은 $O(m)$ 시간이다. 증가는 $n/2$ 번 이하이므로 원래 알고리즘은 정점 수 $n$, 간선 수 $m$ 에 대해 $O(n^2m)$ 시간이다. 축약을 실제로 하지 않고 정점마다 속한 꽃의 밑점을 기록하면 $O(n^3)$ 시간이 된다[^2]. Micali 와 Vazirani 는 [Hopcroft–Karp 알고리즘](hopcroft-karp-algorithm.md)처럼 가장 짧은 증가 경로를 단계마다 한꺼번에 찾아 $O(m\sqrt n)$ 시간을 얻었다[^3].
+증가 한 번에 꽃 축약이 $O(n)$ 번 일어나고 축약 한 번은 $O(m)$ 시간이다. 증가는 $n/2$ 번 이하이므로 원래 알고리즘은 정점 수 $n$, 간선 수 $m$ 에 대해 $O(n^2m)$ 시간이다. 축약을 실제로 하지 않고 정점마다 속한 꽃의 밑점을 기록하면 $O(n^3)$ 시간이 된다[^2]. [Micali–Vazirani 알고리즘](micali-vazirani-algorithm.md)은 [Hopcroft–Karp 알고리즘](hopcroft-karp-algorithm.md)처럼 가장 짧은 증가 경로를 단계마다 한꺼번에 찾아 $O(m\sqrt n)$ 시간을 얻었다[^3].
 
 Edmonds 는 이 알고리즘을 낸 논문에서, 입력 크기의 다항식으로 시간이 묶이는 알고리즘을 좋은 알고리즘의 기준으로 제안했다[^1].
 
@@ -85,5 +85,6 @@ Edmonds 는 이 알고리즘을 낸 논문에서, 입력 크기의 다항식으�
 ## 더 알아보기
 
 - [가중 꽃 알고리즘](weighted-blossom-algorithm.md)
+- [Micali–Vazirani 알고리즘](micali-vazirani-algorithm.md)
 
 #graph_theory #algorithms #combinatorics
