@@ -106,5 +106,6 @@ $$
 ## 더 알아보기
 
 - [곱셈 가중치 절차](multiplicative-weights.md)
+- [온라인 Newton 단계](online-newton-step.md)
 
 #optimization #machine_learning #algorithms
