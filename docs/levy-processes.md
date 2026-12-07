@@ -58,6 +58,8 @@ $$
 
 크기가 $1$ 미만인 도약은 $\nu$ 가 원점 근처에서 무한하면 유한 시간에 무한히 많이 일어날 수 있다. 조건 $\int\min(1,x^2)\thinspace\nu(dx)\lt\infty$ 가 그 합이 보정 뒤에 수렴하게 한다.
 
+일정한 흐름과 복합 Poisson 과정은 경로가 유계변동이고 Brown 운동과 보정한 작은 도약의 합은 martingale 이므로, 모든 Lévy 과정은 [semimartingale](semimartingales.md) 이다.
+
 ## 생성원
 
 Lévy 과정은 [Feller 과정](feller-processes.md)이고, 매끄럽고 콤팩트 지지인 $f$ 에서 생성원은 다음과 같다[^1].
