@@ -82,7 +82,7 @@ Lucas 가 1968 년에 이 게임을 만들기 전까지는 모든 게임에 안�
 # 활용
 
 - 다수결과 위원회. 다수결 게임의 대칭 안정 집합 $V$ 는 두 사람이 연합을 짜 반씩 나누는 결과를, 차별적 안정 집합 $V_c$ 는 한 사람이 일정한 몫을 받고 나머지 두 사람이 협상하는 결과를 나타낸다. von Neumann 과 Morgenstern 은 안정 집합 하나를 사회가 받아들이는 행동의 기준(standard of behavior)으로 해석했다[^1].
-- 다른 해 개념의 출발점. 안정 집합이 없거나 너무 많은 문제 때문에 [Nucleolus](nucleolus.md), Aumann–Maschler 협상 집합(bargaining set), Davis–Maschler kernel 같은 해 개념이 나왔다. Nucleolus 는 핵이 비어 있지 않으면 핵에 속하므로, 볼록 게임에서는 유일한 안정 집합에 속한다.
+- 다른 해 개념의 출발점. 안정 집합이 없거나 너무 많은 문제 때문에 [Nucleolus](nucleolus.md), Aumann–Maschler [협상 집합](bargaining-set.md), Davis–Maschler kernel 같은 해 개념이 나왔다. Nucleolus 는 핵이 비어 있지 않으면 핵에 속하므로, 볼록 게임에서는 유일한 안정 집합에 속한다.
 
 [^1]: J. von Neumann, O. Morgenstern, *Theory of Games and Economic Behavior*, Princeton University Press (1944), 4장과 6장.
 [^2]: L. S. Shapley, "Cores of convex games", International Journal of Game Theory 1 (1971), 11–26.

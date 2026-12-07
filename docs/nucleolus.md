@@ -92,6 +92,6 @@ Talmud 는 청구액이 $100$, $200$, $300$ 인 세 사람에게 재산 $100$ �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [협상 집합](bargaining-set.md)
 
 #optimization #combinatorics
