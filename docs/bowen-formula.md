@@ -109,6 +109,7 @@ $c\ne 0$ 이면 차원이 $1$ 보다 크므로 $J_c$ 는 매끄러운 곡선이 
 
 - [Hausdorff 차원](hausdorff-dimension.md)
 - [Julia 집합](julia-set.md)
+- [위상 압력](topological-pressure.md)
 
 ## 더 알아보기
 

@@ -91,6 +91,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [위상 압력](topological-pressure.md)
 
 #information_theory #combinatorics #linear_algebra

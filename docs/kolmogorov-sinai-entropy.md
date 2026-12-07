@@ -94,6 +94,6 @@ Bernoulli 이동에서는 엔트로피 하나가 완전 불변량(complete invar
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [위상 압력](topological-pressure.md)
 
 #measure_theory #information_theory #probability
