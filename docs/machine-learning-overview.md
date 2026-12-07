@@ -128,6 +128,7 @@ graph TD
 - [행위자–비평자](actor-critic.md) — 시간차 오차 하나로 정책과 가치를 함께 갱신한다
   - [다중 슬롯머신](multi-armed-bandits.md) — 상태가 하나뿐인 경우. 신뢰상한이 탐색과 활용을 한 식에 담는다
     - [Thompson 표집](thompson-sampling.md) — 팔마다 사후분포에서 값을 뽑아 큰 팔을 고른다. 최선일 사후확률만큼 고르고 Lai–Robbins 하한의 계수를 맞춘다
+    - [KL-UCB](kl-ucb.md) — 신뢰상한을 Hoeffding 폭 대신 KL 발산으로 잰다. 비율이 0 이나 1 에 가까울 때 폭이 좁아져 Lai–Robbins 하한에 닿는다
     - [문맥 밴딧](contextual-bandits.md) — 고르기 전에 특징 벡터를 본다. 능형회귀의 신뢰 타원체로 가산점을 주어 d√T 규모 후회를 얻는다
     - [최선 팔 식별](best-arm-identification.md) — 시험 중의 보상 대신 마지막 답의 정확도를 본다. 뒤진 팔을 일찍 빼서 표본 수를 손해폭 제곱의 역수 합으로 줄인다
       - [연속 절반](successive-halving.md) — 예산을 바퀴마다 똑같이 나누고 나쁜 절반을 버린다. Hyperband 가 이것을 여러 시작 자원으로 돌린다

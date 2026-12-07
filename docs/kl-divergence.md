@@ -218,6 +218,7 @@ $$
 - [기댓값 최대화 알고리즘](em-algorithm.md)
 - [변분 추론](variational-inference.md)
 - [Sinkhorn 알고리즘](sinkhorn.md)
+- [KL-UCB](kl-ucb.md)
 
 ### 내기와 검정
 

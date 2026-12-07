@@ -121,6 +121,7 @@ $$
 
 - [Thompson 표집](thompson-sampling.md)
 - [Gittins 지표](gittins-index.md)
+- [KL-UCB](kl-ucb.md)
 
 ### 목표와 모형의 변형
 
