@@ -22,7 +22,7 @@ $$
 A(\sigma)\le c\cdot\mathrm{OPT}(\sigma)+b
 $$
 
-이런 $c$ 의 하한을 **경쟁비(competitive ratio)** 라 한다. 비용을 이렇게 최악의 입력에 대해 최적과 비교하는 분석을 경쟁 분석(competitive analysis)이라 하고, Sleator 와 Tarjan 이 1985 년에 페이지 교체와 목록 갱신에 대해 시작했다[^1].
+이런 $c$ 의 하한을 **경쟁비(competitive ratio)** 라 한다. 비용을 이렇게 최악의 입력에 대해 최적과 비교하는 분석을 경쟁 분석(competitive analysis)이라 하고, Sleator 와 Tarjan 이 1985 년에 페이지 교체와 [목록 갱신](list-update-problem.md)에 대해 시작했다[^1].
 
 예. 직관 절의 전략은 $b=0$ 으로 $1.9$ 경쟁적이다.
 
@@ -70,6 +70,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [목록 갱신 문제](list-update-problem.md)
 
 #algorithms #computation #probability

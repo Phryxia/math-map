@@ -81,7 +81,7 @@ $\mathtt{banana}$ 에서 $\mathtt{ana}$ 를 세면 구간이 $\mathtt a$ 에서 
 
 # 활용
 
-- 압축. 변환한 문자열에 앞으로 옮기기 부호화(move-to-front coding)를 하면 같은 글자의 덩어리가 작은 수의 덩어리가 되고, 그 수열을 [무손실 부호화 정리](source-coding.md)의 엔트로피 부호로 줄인다. bzip2 가 이 방식이다. 압축 길이는 본문의 $k$ 차 경험적 엔트로피(empirical entropy)로 위에서 묶인다[^3].
+- 압축. 변환한 문자열에 [앞으로 옮기기 부호화](list-update-problem.md)(move-to-front coding)를 하면 같은 글자의 덩어리가 작은 수의 덩어리가 되고, 그 수열을 [무손실 부호화 정리](source-coding.md)의 엔트로피 부호로 줄인다. bzip2 가 이 방식이다. 압축 길이는 본문의 $k$ 차 경험적 엔트로피(empirical entropy)로 위에서 묶인다[^3].
 - 압축된 색인. Ferragina–Manzini 색인(FM-index)은 변환한 문자열과 $\mathrm{occ}$ 를 답하는 압축 자료만 저장하고 역방향 검색으로 패턴을 센다. 접미사 배열의 일부를 함께 두면 나타난 위치도 찾는다[^2]. 유전체 서열을 기준 유전체에 맞추는 정렬 도구 BWA(Burrows–Wheeler Aligner)와 Bowtie 가 이 색인을 쓴다.
 
 [^1]: M. Burrows, D. J. Wheeler, "A block-sorting lossless data compression algorithm", Technical Report 124, Digital Equipment Corporation, 1994.
