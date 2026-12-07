@@ -96,7 +96,7 @@ $\sqrt{p_{\theta+\delta}}-\sqrt{p_\theta}\approx\delta\thinspace\partial_\theta 
 
 # 활용
 
-- 가설 검정의 표본 수. 두 분포를 $n$ 개 표본으로 가르는 검정의 오류 확률이 곱분포의 성질과 전변동거리 부등식으로 $h^2$ 의 식이 된다. 통계적 추정의 최소최대 하한을 구할 때 Le Cam 의 두 점 방법(two-point method)이 이 계산을 쓴다.
+- 가설 검정의 표본 수. 두 분포를 $n$ 개 표본으로 가르는 검정의 오류 확률이 곱분포의 성질과 전변동거리 부등식으로 $h^2$ 의 식이 된다. 통계적 추정의 [최소최대 하한](minimax-lower-bounds.md)을 구할 때 Le Cam 의 두 점 방법(two-point method)이 이 계산을 쓴다.
 - 통신 복잡도의 하한. 사적 동전 규칙에서 입력 $(x,y)$ 의 대화 기록 분포 $\Pi_{xy}$ 는 $h(\Pi_{xy},\Pi_{x'y'})=h(\Pi_{xy'},\Pi_{x'y})$ 를 만족한다. [정보 복잡도](information-complexity.md)는 이 등식으로 서로소 판정의 선형 하한을 증명한다.
 - 양자 정보. 두 순수 상태의 겹침 $\lvert\langle\psi\vert\phi\rangle\rvert$ 는 측정 결과 분포의 Bhattacharyya 계수의 최솟값이다.
 

@@ -174,6 +174,7 @@ $$
 - [로그순위 검정](log-rank-test.md)
 - [순차확률비 검정](sequential-probability-ratio-test.md)
 - [Chernoff–Stein 보조정리](chernoff-stein-lemma.md)
+- [최소최대 하한](minimax-lower-bounds.md)
 
 ### 다중 검정
 
