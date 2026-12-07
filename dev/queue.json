@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-06T20:51:20.864Z",
-  "nextSeq": 3704,
+  "savedAt": "2026-12-07T00:56:08.388Z",
+  "nextSeq": 3706,
   "items": [
     {
       "id": "0f207c8b",
@@ -626,14 +626,6 @@
       "note": "2026-12-05 회차에 order-check.mjs 에 --branches(개관 갈래 절 순서 검사, 한 프로세스, 전 개관 0.5초)를 넣었다. CLAUDE.md 9절 손 검사 목록과 2절 10단계는 아직 /tmp/branch-order.sh 를 가리킨다. CLAUDE.md 는 1.5절 이슈 경로로만 고치므로 저장소 주인의 이슈가 오면 반영한다. 그 전까지는 손 검사 대신 이 옵션을 써도 판정이 같다.",
       "createdAt": "2026-12-05T08:36:53.792Z",
       "seq": 3659
-    },
-    {
-      "id": "b0fb83e1",
-      "title": "greedy-algorithms 의 더 알아보기 간선 판정",
-      "priority": 50,
-      "note": "2026-12-06 에 greedy-algorithms(부모 dynamic-programming)를 리프로 만들었다. 본문이 interval-scheduling, huffman-coding, minimum-spanning-tree, set-cover, shortest-paths 를 탐욕의 사례로 링크한다. 5절 기준(특수 사례인가)으로 보면 interval-scheduling 과 huffman-coding 은 자식 후보다. 부모 수(interval-scheduling 은 이미 둘)와 computation-overview 갈래 순서(탐욕 줄이 구간 스케줄링 줄 앞에 있다)를 함께 맞춘다.",
-      "createdAt": "2026-12-06T17:03:51.389Z",
-      "seq": 3699
     },
     {
       "id": "08e59419",
@@ -3412,14 +3404,6 @@
       "seq": 2428
     },
     {
-      "id": "0342633e",
-      "title": "skorokhod-embedding 의 후속 간선",
-      "priority": 10,
-      "note": "#probability. skorokhod-embedding 은 리프다(부모 brownian-motion). 후보: Komlós–Major–Tusnády 강근사(KMT, 오차 log n, Skorokhod 매장의 n의 1/4 제곱 한계를 넘는다), Root 매장과 Rost 의 최적성, 모형에 의존하지 않는 가격 한계(Hobson, martingale 최적 수송 쪽 문서가 있으면 그 아래). law-of-iterated-logarithm 과 donsker-invariance-principle 은 본문 링크만 두었다.",
-      "createdAt": "2026-10-24T08:42:56.660Z",
-      "seq": 2430
-    },
-    {
       "id": "673bb5f9",
       "title": "levy-modulus 와 confidence-sequences 의 후속 간선",
       "priority": 10,
@@ -3506,14 +3490,6 @@
       "note": "#complexity #combinatorics. Hex 는 hex-game(부모 brouwer-fixed-point, generalized-geography, 조합론 개관 위상적 조합론 갈래 Sperner 곁가지)으로 닫았다. 남은 후보: 간선 지리 게임의 PSPACE-완전성, 평면 지리 게임과 바둑의 환원, 조합 게임 이론의 Sprague–Grundy 정리, Shannon 전환 게임(Lehman 의 매트로이드 풀이). hex-game 은 리프다.",
       "createdAt": "2026-10-25T05:03:58.317Z",
       "seq": 2469
-    },
-    {
-      "id": "ef10b46b",
-      "title": "combinatorial-nullstellensatz 의 후속 간선",
-      "priority": 10,
-      "note": "#combinatorics. 부모 polynomial-rings, finite-fields. 조합론 개관 극단 조합론 갈래 끝. 리프다. 후보: Alon-Tarsi 정리와 목록 색칠수(활용 절이 진술만 한다), Erdos-Ginzburg-Ziv 정리의 일반 n 과 Davenport 상수, Dyson e-변환 쪽 Kneser 합집합 정리, 다항식 방법의 Kakeya 집합(Dvir). Cauchy-Davenport 와 Chevalley-Warning 은 이 문서의 절로 둔다.",
-      "createdAt": "2026-10-25T08:39:37.007Z",
-      "seq": 2471
     },
     {
       "id": "06129152",
@@ -4612,38 +4588,6 @@
       "seq": 3686
     },
     {
-      "id": "fdfeec01",
-      "title": "순차 균형 (sequential equilibrium)",
-      "priority": 10,
-      "note": "optimization. 부모 후보 signaling-games, trembling-hand-perfect-equilibrium. 두 문서가 Kreps-Wilson 순차 균형을 한 문단으로만 적는다. 일관성 조건(완전히 섞인 전략 열의 Bayes 믿음 극한)과 Selten 의 말 게임 예를 담는다. optimization-overview 게임과 균형 갈래의 떨리는 손 완전 균형 다음.",
-      "createdAt": "2026-12-06T01:01:08.352Z",
-      "seq": 3688
-    },
-    {
-      "id": "e7a911af",
-      "title": "Cournot 경쟁과 과점 균형 (cournot-competition)",
-      "priority": 10,
-      "note": "optimization. 부모 후보 nash-equilibrium. subgame-perfect-equilibrium 활용 절이 Stackelberg (6,3) 과 동시 결정 (4,4) 를 견주며 Cournot 균형을 이름 없이 쓴다. 최적반응 함수의 교점, n 사 균형의 완전경쟁 극한, 잠재 게임 표현을 담는다. 게임과 균형 갈래의 Nash 균형 아래.",
-      "createdAt": "2026-12-06T01:01:08.427Z",
-      "seq": 3689
-    },
-    {
-      "id": "c1c2bebc",
-      "title": "AdaBoost 와 부스팅 (adaboost)",
-      "priority": 10,
-      "note": "machine_learning. 부모 후보 von-neumann-minimax-theorem, multiplicative-weights. von-neumann-minimax-theorem 활용 절이 약한 분류기의 가중 다수결로 이름만 든다. 학습 오차의 지수 감소 상한과 마진 해석을 담는다. 저장소 제목·헤딩에 AdaBoost 없음(본 회차 확인).",
-      "createdAt": "2026-12-06T01:01:08.516Z",
-      "seq": 3690
-    },
-    {
-      "id": "11740232",
-      "title": "Debreu–Scarf 핵 수렴 정리",
-      "priority": 10,
-      "note": "분야 optimization. 부모 walrasian-equilibrium(Walras 균형)과 shapley-value(협력 게임의 핵). 교환 경제를 r 번 복제하면 핵 배정이 Walras 균형 배정으로 줄어든다는 정리(Debreu–Scarf 1963). 2026-12-06 확인 시 저장소에 제목, 절, 원어 모두 없다. optimization-overview 게임과 균형 갈래의 Walras 균형 아래.",
-      "createdAt": "2026-12-06T05:00:15.435Z",
-      "seq": 3692
-    },
-    {
       "id": "8312bddb",
       "title": "최대 가중 매칭의 꽃 알고리즘",
       "priority": 10,
@@ -4660,30 +4604,6 @@
       "seq": 3695
     },
     {
-      "id": "19b2b580",
-      "title": "순위 짝짓기 힙",
-      "priority": 10,
-      "note": "#data_structures #algorithms #graph_theory. 부모 pairing-heaps, fibonacci-heaps. computation-overview 의 짝짓기 힙 아래 곁가지. Haeupler-Sen-Tarjan(2011, SIAM J. Comput. 40)의 rank-pairing heap: 짝짓기 힙의 단순함에 순위 규칙을 더해 키 감소를 분할상환 O(1) 로 하는 구조. 2026-12-06 에 titles.tsv, 헤딩, 원어(rank-pairing) 검색으로 없음을 확인했다.",
-      "createdAt": "2026-12-06T16:40:20.046Z",
-      "seq": 3696
-    },
-    {
-      "id": "d9b42ff6",
-      "title": "몫 필터",
-      "priority": 10,
-      "note": "#data_structures #algorithms #probability. 부모 cuckoo-filters 또는 bloom-filters. computation-overview 의 뻐꾸기 필터 곁. Bender 등(2012, PVLDB 5)의 quotient filter: 지문을 몫과 나머지로 갈라 몫 자리부터 선형 탐사로 나머지를 저장하고 칸마다 세 비트(occupied, continuation, shifted)를 두는 구조, 합치기와 크기 늘리기. 2026-12-06 에 titles.tsv, 헤딩, 원어(quotient filter) 검색으로 없음을 확인했다.",
-      "createdAt": "2026-12-06T16:52:54.005Z",
-      "seq": 3697
-    },
-    {
-      "id": "c2c0c453",
-      "title": "접미사 오토마톤",
-      "priority": 10,
-      "note": "#algorithms #computation. 부모 finite-automata, suffix-arrays 또는 z-algorithm. computation-overview 의 Knuth–Morris–Pratt 곁가지들 다음. Blumer 등(1985)의 suffix automaton(DAWG): endpos 동치류를 상태로 하는 가장 작은 결정적 오토마톤, 상태 2n-1 이하와 전이 3n-4 이하, 접미사 링크와 온라인 선형 구성, 서로 다른 부분문자열 개수. 2026-12-06 에 titles.tsv, 헤딩, 원어(suffix automaton) 검색으로 없음을 확인했다.",
-      "createdAt": "2026-12-06T17:03:51.328Z",
-      "seq": 3698
-    },
-    {
       "id": "057153ab",
       "title": "online-algorithms 의 후속: k 서버 문제와 목록 갱신",
       "priority": 10,
@@ -4692,12 +4612,20 @@
       "seq": 3700
     },
     {
-      "id": "8f4db054",
-      "title": "위상 압력과 열역학 형식",
+      "id": "e29dd6e7",
+      "title": "skorokhod-embedding 의 남은 후속 간선",
       "priority": 10,
-      "note": "#analysis #measure_theory #probability. 2026-12-06 회차에 bowen-formula 를 쓰면서 압력을 주기점 합의 증가율로만 정의했다. 변분 원리(압력이 엔트로피와 적분의 합의 상한), 평형 상태와 Gibbs 측도, Ruelle 전이 작용소와 Ruelle–Perron–Frobenius 정리가 내용이다. 부모 후보 kolmogorov-sinai-entropy, bowen-formula 는 자식 쪽. 저장소에 압력, Gibbs 측도, 전이 작용소 제목의 문서가 없음을 확인했다.",
-      "createdAt": "2026-12-06T20:46:18.103Z",
-      "seq": 3703
+      "note": "#probability. KMT 강근사는 komlos-major-tusnady 로 닫았다(부모 skorokhod-embedding, donsker-invariance-principle). 남은 후보: Root 매장과 Rost 의 최적성, 모형에 의존하지 않는 가격 한계(Hobson, martingale 최적 수송 쪽 문서가 있으면 그 아래).",
+      "createdAt": "2026-12-07T00:54:03.348Z",
+      "seq": 3704
+    },
+    {
+      "id": "12fa7580",
+      "title": "combinatorial-nullstellensatz 의 후속 간선",
+      "priority": 10,
+      "note": "#combinatorics. 부모 polynomial-rings, finite-fields. 조합론 개관 극단 조합론 갈래. 자식 finite-field-kakeya-sets, list-coloring, davenport-constant. Davenport 상수는 davenport-constant 로 닫았다(부모 pigeonhole-principle 과 이 문서). 남은 후보: Dyson e-변환 쪽 Kneser 합집합 정리. Alon-Tarsi 정리는 list-coloring 의 절에 있다. Cauchy-Davenport 와 Chevalley-Warning 은 이 문서의 절로 둔다.",
+      "createdAt": "2026-12-07T00:56:00.429Z",
+      "seq": 3705
     },
     {
       "id": "dfb3e493",
