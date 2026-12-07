@@ -113,6 +113,7 @@ Kakutani 정리(Kakutani's theorem)에 따르면 $X$ 의 닫힌 단위구가 [�
 ## 더 알아보기
 
 - [반사 공간](reflexive-spaces.md)
+- [Krein–Šmulian 정리](krein-smulian-theorem.md)
 - [변분법의 직접법](direct-method.md)
 - [div–curl 보조정리](div-curl-lemma.md)
 

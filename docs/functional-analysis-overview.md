@@ -73,6 +73,7 @@ graph TD
 - [Hahn–Banach 정리](hahn-banach-theorem.md) — 부분공간 위의 선형범함수를 노름을 키우지 않고 전체로 확장한다. 쌍대공간의 비자명성과 볼록집합의 분리가 따라온다
 - [약한 위상](weak-topology.md) — 모든 유계 선형범함수를 연속으로 만드는 가장 거친 위상. 노름의 하반연속성, 볼록집합에서 약한 닫힘과 노름 닫힘이 같다는 Mazur 정리, 무한차원에서 노름 위상과의 차이
 - [Banach–Alaoglu 정리](banach-alaoglu.md) — 쌍대공간의 단위구가 약 $\ast$ 위상에서 콤팩트하다. 유계인 열에서 극한을 뽑는 존재논증의 바탕이다
+  - [Krein–Šmulian 정리](krein-smulian-theorem.md) — 쌍대 공간의 볼록집합이 약 ∗ 닫혀 있는 것을 유계인 조각들로 판정하는 정리. Banach–Dieudonné 정리, 분리 가능한 공간의 열 판정
 - [반사 공간](reflexive-spaces.md) — 이중쌍대로 가는 표준 매장이 전사인 Banach 공간. 단위구의 약콤팩트성과 동치다
   - [Goldstine 정리](goldstine-theorem.md) — 단위구의 표준 매장 상이 이중쌍대 단위구에서 약 ∗ 조밀하다는 정리. Hahn–Banach 분리에 의한 증명, Kakutani 정리의 한 방향, 국소 반사성 원리
   - [Bishop–Phelps 정리](bishop-phelps-theorem.md) — 노름을 이루는 선형범함수가 쌍대 공간에서 조밀하다는 정리. 원뿔과 Ekeland 변분 원리에 의한 증명, 지지점의 조밀성, James 정리와의 관계
