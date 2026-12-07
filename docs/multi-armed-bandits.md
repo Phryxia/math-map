@@ -93,7 +93,7 @@ $$
 
 ## 문맥과 적대적 판
 
-각 회차에 문맥 $c_t$ 가 주어지고 보상이 문맥에 의존하면 문맥 밴딧이다. 보상이 문맥의 선형함수이면 UCB 의 신뢰폭을 타원체로 바꾼 규칙이 $O(d\sqrt T)$ 후회를 준다.
+각 회차에 문맥 $c_t$ 가 주어지고 보상이 문맥에 의존하면 [문맥 밴딧](contextual-bandits.md)이다. 보상이 문맥의 선형함수이면 UCB 의 신뢰폭을 타원체로 바꾼 규칙이 $O(d\sqrt T)$ 후회를 준다.
 
 보상을 확률분포에서 뽑는 대신 미리 정해진 수열로 두면 적대적 밴딧이고, 이때는 지수가중 규칙 [EXP3](exp3.md)(exponential-weight algorithm for exploration and exploitation)가 $O(\sqrt{TK\log K})$ 후회를 준다. 확률 모형의 $\log T$ 규모는 나오지 않는다.
 
@@ -119,6 +119,7 @@ $$
 
 - [Gittins 지표](gittins-index.md)
 - [Thompson 표집](thompson-sampling.md)
+- [문맥 밴딧](contextual-bandits.md)
 - [EXP3](exp3.md)
 
 #machine_learning #probability #algorithms #optimization

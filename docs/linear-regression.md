@@ -223,6 +223,10 @@ $$
 - [재귀 최소제곱](recursive-least-squares.md)
 - [부분공간 매장](subspace-embeddings.md)
 
+### 순차 결정
+
+- [문맥 밴딧](contextual-bandits.md)
+
 ### 예측오차의 평가
 
 - [편향-분산 분해](bias-variance-decomposition.md)

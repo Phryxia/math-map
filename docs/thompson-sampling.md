@@ -93,7 +93,7 @@ $$
 # 활용
 
 - **온라인 실험.** 웹 페이지의 두 판본 가운데 하나를 방문자마다 보이는 A/B 실험에서, 판본별 전환 수를 성공 횟수로 두고 Beta–Bernoulli 판을 돌리면 성적이 나쁜 판본으로 가는 방문자가 실험 도중에 줄어든다. 광고 클릭률 실험에서 UCB 와 견준 결과가 Chapelle–Li 에 있다.[^5]
-- **문맥 밴딧.** 보상이 문맥 벡터 $x$ 의 선형함수 $\theta^\top x$ 이면 $\theta$ 에 정규 사전분포를 두고 사후분포에서 $\tilde\theta$ 를 뽑아 $\tilde\theta^\top x$ 가 가장 큰 팔을 고른다. $d$ 차원 문맥에서 후회가 $\log$ 인수를 빼고 $O(d^{3/2}\sqrt T)$ 이하다.[^6]
+- **[문맥 밴딧](contextual-bandits.md).** 보상이 문맥 벡터 $x$ 의 선형함수 $\theta^\top x$ 이면 $\theta$ 에 정규 사전분포를 두고 사후분포에서 $\tilde\theta$ 를 뽑아 $\tilde\theta^\top x$ 가 가장 큰 팔을 고른다. $d$ 차원 문맥에서 후회가 $\log$ 인수를 빼고 $O(d^{3/2}\sqrt T)$ 이하다.[^6]
 - **강화학습의 탐색.** [Markov 결정 과정](markov-decision-process.md)의 전이확률과 보상에 사후분포를 두고, 에피소드마다 모형 하나를 뽑아 그 모형의 최적 정책을 따르는 절차를 사후 표집 강화학습(posterior sampling for reinforcement learning, PSRL)이라 한다.
 - **[Bayes 추론](bayesian-inference.md)의 계산.** 사후분포에서 표본 하나만 있으면 규칙을 돌릴 수 있으므로, 사후분포가 닫힌 꼴이 아닐 때는 [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)나 근사 사후분포에서 뽑은 표본으로 대신한다.
 
