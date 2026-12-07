@@ -117,7 +117,7 @@ graph TD
 
 ## 순차 결정
 
-먼저 읽을 갈래: 일반화 이론. 시작 문서: [Markov 결정 과정](markov-decision-process.md).
+먼저 읽을 갈래: 일반화 이론. 먼저 읽을 것: [곱셈 가중치 절차](multiplicative-weights.md)(최적화 개관). 시작 문서: [Markov 결정 과정](markov-decision-process.md).
 
 - [Markov 결정 과정](markov-decision-process.md) — 상태마다 행동을 고르는 연쇄. Bellman 방정식의 값 반복이 강화학습의 기반이다
 - [확률근사](stochastic-approximation.md) — 잡음이 섞인 관측만으로 방정식의 해를 찾는 반복. 보폭 조건이 수렴을 준다
@@ -126,6 +126,7 @@ graph TD
   - [신뢰영역 정책 최적화](trust-region-policy-optimization.md) — 보폭을 KL divergence 로 재는 제약 갱신. 잘라낸 대리 목적이 제약을 1차 계산으로 바꾼다
 - [행위자–비평자](actor-critic.md) — 시간차 오차 하나로 정책과 가치를 함께 갱신한다
   - [다중 슬롯머신](multi-armed-bandits.md) — 상태가 하나뿐인 경우. 신뢰상한이 탐색과 활용을 한 식에 담는다
+    - [EXP3](exp3.md) — 결과가 적대적으로 정해질 때. 고를 확률로 나눈 추정 손실을 곱셈 가중치에 넣어 √(2TK log K) 후회를 얻는다
   - [최적 정지](optimal-stopping.md) — 행동이 멈춤과 계속 둘뿐인 경우. Snell 포락이 언제 멈출지를 정한다
 
 ## 그래프 학습
