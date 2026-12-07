@@ -172,6 +172,7 @@ $$
 - [Fisher 정보](fisher-information.md)
 - [지수족](exponential-families.md)
 - [M-추정량](m-estimators.md)
+- [국소 점근 정규성](local-asymptotic-normality.md)
 - [Hill 추정량](hill-estimator.md)
 - [Lincoln–Petersen 추정량](lincoln-petersen-estimator.md)
 

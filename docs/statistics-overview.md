@@ -40,6 +40,7 @@ graph TD
   - [충분통계량](sufficient-statistics.md): 모수에 대한 정보를 잃지 않는 요약, 인수분해 정리, Rao–Blackwell 과 Lehmann–Scheffé 의 최소분산 불편추정, Basu 정리
 - [Fisher 정보](fisher-information.md): 점수함수의 [공분산](covariance.md), 정보 등식과 Cramér–Rao 하한의 유도
   - [정보기하](information-geometry.md): 분포족을 다양체로 보는 Fisher–Rao 계량, 쌍대 접속과 자연 경사법
+  - [국소 점근 정규성](local-asymptotic-normality.md): 참 모수에서 1/√n 떨어진 모형들이 정규분포 하나의 관측과 같아지는 성질, Hodges 추정량, 이차 평균 미분가능성, Le Cam 의 셋째 보조정리, Hájek 합성곱 정리와 국소 점근 최소최대 정리, 최대가능도 추정량의 효율성
 - [Bayes 추론](bayesian-inference.md): 사전분포에서 사후분포로 가는 갱신, 사후예측분포와 최대사후추정
   - [Dirichlet 분포](dirichlet-distribution.md): 확률 벡터 위의 분포. 다항 관측의 켤레사전분포이고 감마 확률변수의 정규화로 표현된다
     - [Dirichlet 과정](dirichlet-process.md): 모든 유한 분할에서 Dirichlet 분포를 주는 무작위 확률측도, 켤레 갱신과 예측 규칙, 막대 꺾기 표현과 무리 수의 로그 증가

@@ -134,5 +134,6 @@ $$
 
 - [가능도비 검정](likelihood-ratio-test.md)
 - [정보기하](information-geometry.md)
+- [국소 점근 정규성](local-asymptotic-normality.md)
 
 #statistics #probability #information_theory #machine_learning
