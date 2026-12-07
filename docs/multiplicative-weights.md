@@ -122,5 +122,6 @@ Hedge 판본의 갱신은 [거울 하강법](mirror-descent.md)의 한 경우이
 - [AdaBoost](adaboost.md)
 - [Littlestone 차원](littlestone-dimension.md)
 - [교환 후회](swap-regret.md)
+- [섭동된 선도자 따르기](follow-the-perturbed-leader.md)
 
 #optimization #algorithms #machine_learning #probability
