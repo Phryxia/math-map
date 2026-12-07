@@ -88,5 +88,6 @@ Brown 운동은 $m=0$, $k(s,t)=\min(s,t)$ 인 Gauss 과정이다. [Brown 다리]
 - [Brown 운동](brownian-motion.md)
 - [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md)
 - [Slepian 보조정리](slepian-lemma.md)
+- [Bayes 최적화](bayesian-optimization.md)
 
 #probability #statistics #machine_learning

@@ -117,10 +117,16 @@ $$
 
 ## 더 알아보기
 
-- [Gittins 지표](gittins-index.md)
+### 다른 선택 규칙
+
 - [Thompson 표집](thompson-sampling.md)
-- [문맥 밴딧](contextual-bandits.md)
+- [Gittins 지표](gittins-index.md)
+
+### 목표와 모형의 변형
+
 - [최선 팔 식별](best-arm-identification.md)
+- [문맥 밴딧](contextual-bandits.md)
+- [Bayes 최적화](bayesian-optimization.md)
 - [EXP3](exp3.md)
 
 #machine_learning #probability #algorithms #optimization
