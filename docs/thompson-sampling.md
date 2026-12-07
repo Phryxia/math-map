@@ -118,6 +118,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [정보 지향 표집](information-directed-sampling.md)
 
 #machine_learning #probability #statistics #algorithms

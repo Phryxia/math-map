@@ -123,6 +123,10 @@ $H(f(X)) \le H(X)$ 이고 $f$ 가 단사이면 등호다. 데이터를 가공해
 - [Shearer 보조정리](shearer-lemma.md)
 - [Brègman 부등식](bregman-inequality.md)
 
+### 학습
+
+- [정보 지향 표집](information-directed-sampling.md)
+
 ### 통계
 
 - [Rényi 엔트로피](renyi-entropy.md)
