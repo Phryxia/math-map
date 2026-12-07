@@ -86,5 +86,6 @@ $c$ 를 조금 늘리면 $X\gt c$ 인 경우의 손실이 $p$ 의 비율로 줄�
 ## 더 알아보기
 
 - [분위수 회귀](quantile-regression.md)
+- [Bahadur 표현](bahadur-representation.md)
 
 #probability #statistics
