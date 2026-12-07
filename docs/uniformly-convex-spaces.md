@@ -92,6 +92,6 @@ $C\lbrack 0,1\rbrack$ 과 $\ell^\infty$ 와 $L^1\lbrack 0,1\rbrack$ 은 균일 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Banach–Saks 성질](banach-saks-property.md)
 
 #functional_analysis #analysis #optimization #measure_theory

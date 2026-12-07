@@ -101,5 +101,6 @@ $\ell^1$ 에서는 약하게 수렴하는 수열이 노름으로도 수렴하고
 ## 더 알아보기
 
 - [반사 공간](reflexive-spaces.md)
+- [Banach–Saks 성질](banach-saks-property.md)
 
 #functional_analysis #topology #analysis
