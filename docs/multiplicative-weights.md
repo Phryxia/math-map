@@ -119,10 +119,16 @@ Hedge 판본의 갱신은 [거울 하강법](mirror-descent.md)의 한 경우이
 
 ## 더 알아보기
 
-- [AdaBoost](adaboost.md)
-- [Littlestone 차원](littlestone-dimension.md)
-- [교환 후회](swap-regret.md)
+### 다른 정보와 다른 비교 대상
+
 - [섭동된 선도자 따르기](follow-the-perturbed-leader.md)
 - [EXP3](exp3.md)
+- [교환 후회](swap-regret.md)
+
+### 학습 문제
+
+- [AdaBoost](adaboost.md)
+- [Winnow](winnow.md)
+- [Littlestone 차원](littlestone-dimension.md)
 
 #optimization #algorithms #machine_learning #probability

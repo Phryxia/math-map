@@ -62,5 +62,6 @@ $$
 ## 더 알아보기
 
 - [다층 퍼셉트론](multilayer-perceptron.md)
+- [Winnow](winnow.md)
 
 #machine_learning #linear_algebra #optimization
