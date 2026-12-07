@@ -127,6 +127,7 @@ graph TD
   - [신뢰영역 정책 최적화](trust-region-policy-optimization.md) — 보폭을 KL divergence 로 재는 제약 갱신. 잘라낸 대리 목적이 제약을 1차 계산으로 바꾼다
 - [행위자–비평자](actor-critic.md) — 시간차 오차 하나로 정책과 가치를 함께 갱신한다
   - [다중 슬롯머신](multi-armed-bandits.md) — 상태가 하나뿐인 경우. 신뢰상한이 탐색과 활용을 한 식에 담는다
+    - [ε-탐욕 규칙](epsilon-greedy.md) — 작은 확률로만 무작위로 고르고 나머지는 평균이 큰 팔을 고른다. 확률을 1/t 로 줄이면 후회가 log T 규모다
     - [Lai–Robbins 하한](lai-robbins-lower-bound.md) — 나쁜 팔을 log T 를 KL 발산으로 나눈 횟수보다 적게 고르는 일관된 규칙은 없다
     - [Thompson 표집](thompson-sampling.md) — 팔마다 사후분포에서 값을 뽑아 큰 팔을 고른다. 최선일 사후확률만큼 고르고 [Lai–Robbins 하한](lai-robbins-lower-bound.md)의 계수를 맞춘다
       - [정보 지향 표집](information-directed-sampling.md) — 손해의 제곱을 정보 이득으로 나눈 비를 최소로 고른다. 보상 없이 정보만 주는 팔도 고른다

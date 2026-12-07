@@ -119,6 +119,7 @@ $$
 
 ### 하한과 선택 규칙
 
+- [ε-탐욕 규칙](epsilon-greedy.md)
 - [Lai–Robbins 하한](lai-robbins-lower-bound.md)
 - [Thompson 표집](thompson-sampling.md)
 - [Gittins 지표](gittins-index.md)
