@@ -90,5 +90,6 @@ $U_1,\dots,U_n$ 이 $\lbrack 0,1\rbrack$ 위 [균등분포](uniform-distribution
 ## 더 알아보기
 
 - [경험 과정](empirical-process.md)
+- [Komlós–Major–Tusnády 근사](komlos-major-tusnady.md)
 
 #probability #measure_theory #statistics #theorem

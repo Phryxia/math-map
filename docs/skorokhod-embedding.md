@@ -114,6 +114,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Komlós–Major–Tusnády 근사](komlos-major-tusnady.md)
 
 #probability #measure_theory
