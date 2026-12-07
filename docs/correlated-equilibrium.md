@@ -73,5 +73,6 @@ Nash 균형 하나를 찾는 문제는 두 참가자에서도 PPAD(polynomial pa
 ## 더 알아보기
 
 - [곱셈 가중치 절차](multiplicative-weights.md)
+- [후회 맞추기](regret-matching.md)
 
 #optimization #probability #machine_learning

@@ -171,7 +171,7 @@ graph TD
     - [순차 균형](sequential-equilibrium.md): 정보집합마다 마디의 믿음을 두고 모든 차례에서 최선을 요구하는 균형, 완전히 섞인 전략의 극한으로 정한 믿음의 일관성과 Selten 의 말 게임
   - [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md): 두 사람 영합 게임에서 혼합전략의 아래 값과 위 값이 같다는 정리, 선형계획 쌍대성에 의한 증명, 안장점의 교환 가능성, Sion 의 일반화, 곱셈 가중치 학습에 의한 근사
     - [확률 게임](stochastic-games.md): 매 회의 수가 이득과 다음 상태를 정하는 영합 게임, 앞으로의 값을 더한 행렬 게임으로 만든 Shapley 연산자의 축약성, 정상 최적 전략, 값 반복, Big Match 와 할인하지 않는 값, 정상 Nash 균형의 존재
-    - [Blackwell 접근 가능성 정리](blackwell-approachability.md): 되풀이하는 게임의 보수가 벡터일 때 평균을 볼록집합으로 끌고 가는 전략, 반공간 조건과 1/√T 수렴, 상대의 혼합전략마다 응답이 있으면 접근 가능하다는 특징짓기, 후회 맞추기와 상관균형
+    - [Blackwell 접근 가능성 정리](blackwell-approachability.md): 되풀이하는 게임의 보수가 벡터일 때 평균을 볼록집합으로 끌고 가는 전략, 반공간 조건과 1/√T 수렴, 상대의 혼합전략마다 응답이 있으면 접근 가능하다는 특징짓기, 후회 최소화와 상관균형
   - [Lemke–Howson 알고리즘](lemke-howson.md): 두 사람 게임의 균형을 최선 응답 다면체의 꼭짓점을 따라 찾는 보충 피벗, 균형 개수의 홀수성
   - [가격 무정부](price-of-anarchy.md): 가장 나쁜 균형의 사회적 비용과 최적 비용의 비, 아핀 지연에서 $4/3$ 유계와 Braess 역설
   - [Vickrey 경매](vickrey-auction.md): 최고 입찰자가 둘째 가격을 내는 봉인 경매, 진실한 입찰의 약우월성, 균등 가치의 기대 수입 (n−1)/(n+1) 과 수입 동등성, 유보 가격과 VCG 메커니즘
@@ -188,6 +188,7 @@ graph TD
     - [Bertrand 경쟁](bertrand-competition.md): 회사들이 값을 동시에 정하고 손님이 가장 싼 곳에서 사는 게임, 회사 둘만으로 값이 원가까지 내려가는 균형, 다른 원가의 균형, 생산 능력을 먼저 정하면 Cournot 결과가 나온다는 Kreps–Scheinkman 정리, Hotelling 모형의 균형 c + t, 담합 유지 조건 δ ≥ 1 − 1/n
 - [상관균형](correlated-equilibrium.md): 공통 신호를 보고 행동을 고르는 균형, 선형계획 표현과 후회 최소화의 수렴
   - [곱셈 가중치 절차](multiplicative-weights.md): 누적 손실의 지수로 가중치를 두는 온라인 절차, $O(\sqrt{T\log n})$ 후회 상한과 선형계획 근사해
+  - [후회 맞추기](regret-matching.md): 행동마다 쌓인 양의 후회에 비례해 고르는 규칙, 매개변수 없는 √((m−1)T) 외부 후회 상한, Hart–Mas-Colell 절차와 상관균형으로의 수렴, 후회 맞추기+ 와 CFR
 - [Shapley 값](shapley-value.md): 모든 도착 순서에서 늘린 가치를 평균한 협력 게임의 배분, 네 공리에 의한 유일성과 Harsanyi 배당, Bondareva–Shapley 의 핵 조건과 볼록 게임의 핵, 투표 권력 지수와 SHAP
   - [Banzhaf 지수](banzhaf-index.md): 다른 사람이 동전으로 찬반을 정할 때 내 표가 결과를 가르는 확률, Shapley–Shubik 지수와의 가중치 차이, Dubey–Shapley 특징짓기, 권력이 없는 의석과 Penrose 제곱근 법칙
   - [Nucleolus](nucleolus.md): 연합의 불만을 큰 것부터 사전식으로 최소화한 배분, Schmeidler 의 존재와 유일성, 핵 안의 위치, 선형계획의 열, Talmud 의 파산 분배

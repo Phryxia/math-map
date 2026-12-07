@@ -116,7 +116,7 @@ Blackwell 정리는 볼록이 아닌 닫힌 집합에서도 성립하지만, 동
 
 # 활용
 
-- 후회 최소화. 행동이 $m$ 개인 [반복 게임](repeated-games.md)에서 각 행동만 썼을 때의 이득과 실제 이득의 차이를 성분으로 둔 벡터를 보수로 놓으면, 외부 후회(external regret)가 $o(T)$ 라는 것은 음의 사분면 $\lbrace x\le 0\rbrace\subset\mathbb R^m$ 에 접근하는 것이다. 직관 절의 전략을 $m$ 개 행동으로 넓힌 것이 Hart–Mas-Colell 의 **후회 맞추기(regret matching)** 이고, 평균 후회가 $O(\sqrt{m/T})$ 로 줄어든다[^2]. [곱셈 가중치 절차](multiplicative-weights.md)와 같은 일을 하는 다른 절차다.
+- 후회 최소화. 행동이 $m$ 개인 [반복 게임](repeated-games.md)에서 각 행동만 썼을 때의 이득과 실제 이득의 차이를 성분으로 둔 벡터를 보수로 놓으면, 외부 후회(external regret)가 $o(T)$ 라는 것은 음의 사분면 $\lbrace x\le 0\rbrace\subset\mathbb R^m$ 에 접근하는 것이다. 직관 절의 전략을 $m$ 개 행동으로 넓힌 것이 Hart–Mas-Colell 의 [후회 맞추기](regret-matching.md)(regret matching)이고, 평균 후회가 $O(\sqrt{m/T})$ 로 줄어든다[^2]. [곱셈 가중치 절차](multiplicative-weights.md)와 같은 일을 하는 다른 절차다.
 - [상관균형](correlated-equilibrium.md). 행동 $a$ 를 고른 회에만 $b$ 로 바꾸었을 때의 차이를 성분으로 둔 $m(m-1)$ 차원 벡터의 사분면에 접근하면 내부 후회(internal regret)가 $o(T)$ 가 되고, 모든 참가자가 그렇게 하면 경험적 결합분포가 상관균형 집합으로 간다[^2].
 - 보정된 예보. 날마다 비 올 확률을 예보할 때, 예보값마다 실제로 비가 온 비율이 그 예보값에 가까워지게 하는 예보 규칙이 존재한다는 Foster–Vohra 정리가 접근 가능성으로 증명된다[^3].
 - [온라인 볼록 최적화](online-convex-optimization.md). 후회가 작은 온라인 볼록 최적화 절차에서 접근 가능성 전략을 만들 수 있고 그 반대도 된다[^4]. 접근 가능성 전략의 방향 $x-\pi(x)$ 를 온라인 절차가 고르는 점으로 바꿔 놓는 것이 그 변환이다.
@@ -136,6 +136,6 @@ Blackwell 정리는 볼록이 아닌 닫힌 집합에서도 성립하지만, 동
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [후회 맞추기](regret-matching.md)
 
 #optimization #probability #machine_learning
