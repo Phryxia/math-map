@@ -135,5 +135,6 @@ $\varepsilon$ 오차를 허용한 근사 균형도 상수 $\varepsilon$ 에서 P
 - [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md)
 - [Vickrey 경매](vickrey-auction.md)
 - [Cournot 경쟁](cournot-competition.md)
+- [Bala–Goyal 망 형성 모형](bala-goyal-model.md)
 
 #optimization #probability #complexity

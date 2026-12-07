@@ -85,6 +85,6 @@ $n=3$ 이면 경계는 $\delta-\delta^2=1/4$ 와 $\delta+\delta^2/2=5/8$ 이고,
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Bala–Goyal 망 형성 모형](bala-goyal-model.md)
 
 #optimization #graph_theory #combinatorics
