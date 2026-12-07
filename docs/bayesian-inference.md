@@ -185,7 +185,7 @@ $$
 
 ## 적용 사례
 
-- 전환율에 Beta 사전분포를 두고 방문마다 갱신하면 사후분포가 관측을 언제 멈추는지에 의존하지 않는다. Thompson 표집(Thompson sampling)은 사후분포에서 뽑은 표본으로 팔을 고르는 [다중 슬롯머신](multi-armed-bandits.md) 알고리즘이다.
+- 전환율에 Beta 사전분포를 두고 방문마다 갱신하면 사후분포가 관측을 언제 멈추는지에 의존하지 않는다. [Thompson 표집](thompson-sampling.md)(Thompson sampling)은 사후분포에서 뽑은 표본으로 팔을 고르는 [다중 슬롯머신](multi-armed-bandits.md) 알고리즘이다.
 - 계층모형(hierarchical model)에서 여러 집단의 모수에 공통 사전분포를 두면 표본이 적은 집단의 추정이 전체 평균 쪽으로 축소되어 분산이 줄어든다.
 - 나이브 Bayes(naive Bayes) 스팸 필터는 문서 클래스의 사후확률을 조건부독립 가정 아래 계산한다.
 - [Kalman 필터](kalman-filter.md)는 Normal–Normal 갱신을 시간에 따라 반복하는 것이고, 관측 잡음과 상태 전이가 모두 정규일 때 사후분포가 정규로 닫힌다.
@@ -214,5 +214,6 @@ $$
 
 - [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)
 - [확률 그래프 모형](graphical-models.md)
+- [Thompson 표집](thompson-sampling.md)
 
 #statistics #probability #machine_learning
