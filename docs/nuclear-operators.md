@@ -103,6 +103,6 @@ Hilbert 공간에서는 추적류 작용소의 고윳값이 절대합을 갖고 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [절대합 작용소](absolutely-summing-operators.md)
 
 #functional_analysis #analysis #linear_algebra
