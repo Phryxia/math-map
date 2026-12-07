@@ -89,7 +89,7 @@ $f(x,y)=x^\top Ay$ 와 두 단체를 넣으면 von Neumann 정리다. 연속 게
 
 - [Yao 최소최대 원리](yao-minimax-principle.md). 알고리즘과 입력을 고르는 영합 게임에 이 정리를 적용해, 무작위 알고리즘의 최악 기대 비용 하한을 입력 분포 하나에 대한 결정적 알고리즘의 비용으로 얻는다.
 - [Impagliazzo 하드코어 보조정리](hardcore-lemma.md). 회로와 입력 분포를 고르는 게임의 값으로 어려운 입력 집합의 존재를 보인다.
-- 부스팅. 약한 분류기와 표본 가중치를 고르는 게임의 값이 양수이면 약한 분류기의 가중 다수결로 모든 표본을 맞힐 수 있다. Freund–Schapire 의 AdaBoost(adaptive boosting)가 이 게임에 곱셈 가중치 절차를 쓴 것이다.
+- 부스팅. 약한 분류기와 표본 가중치를 고르는 게임의 값이 양수이면 약한 분류기의 가중 다수결로 모든 표본을 맞힐 수 있다. Freund–Schapire 의 [AdaBoost](adaboost.md)가 이 게임에 곱셈 가중치 절차를 쓴 것이다.
 - [온라인 볼록 최적화](online-convex-optimization.md). 후회가 작은 두 절차를 서로 맞붙이면 볼록-오목 안장점 문제의 근사해가 나온다.
 
 [^1]: J. von Neumann, "Zur Theorie der Gesellschaftsspiele", Mathematische Annalen 100 (1928), 295–320, https://doi.org/10.1007/BF01448847
@@ -107,5 +107,6 @@ $f(x,y)=x^\top Ay$ 와 두 단체를 넣으면 von Neumann 정리다. 연속 게
 
 - [Yao 최소최대 원리](yao-minimax-principle.md)
 - [확률 게임](stochastic-games.md)
+- [AdaBoost](adaboost.md)
 
 #optimization #algorithms #complexity
