@@ -59,7 +59,7 @@ I 도 작은 확률로 실수한다고 놓아도 결론은 같다. I 가 거의 
 
 ## 더 강한 개념
 
-Myerson 의 **적절 균형(proper equilibrium)** 은 실수에도 순서를 두어, 더 손해가 큰 실수일수록 확률이 훨씬 작아야 한다고 요구한다[^2]. 적절 균형은 떨리는 손 완전 균형이고 유한 게임에서 존재한다. Kreps–Wilson 의 **순차 균형(sequential equilibrium)** 은 전개형 게임에서 전략과 믿음의 조합을 완전히 섞인 전략의 극한으로 정해, 도달되지 않는 정보집합에서의 믿음까지 [Bayes 정리](bayes.md)와 맞춘다[^3].
+Myerson 의 **적절 균형(proper equilibrium)** 은 실수에도 순서를 두어, 더 손해가 큰 실수일수록 확률이 훨씬 작아야 한다고 요구한다[^2]. 적절 균형은 떨리는 손 완전 균형이고 유한 게임에서 존재한다. Kreps–Wilson 의 [순차 균형](sequential-equilibrium.md)(sequential equilibrium)은 전개형 게임에서 전략과 믿음의 조합을 완전히 섞인 전략의 극한으로 정해, 도달되지 않는 정보집합에서의 믿음까지 [Bayes 정리](bayes.md)와 맞춘다[^3].
 
 # 활용
 
@@ -79,6 +79,6 @@ Myerson 의 **적절 균형(proper equilibrium)** 은 실수에도 순서를 두
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [순차 균형](sequential-equilibrium.md)
 
 #optimization #probability

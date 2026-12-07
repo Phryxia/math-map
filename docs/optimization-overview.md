@@ -168,6 +168,7 @@ graph TD
     - [반복 게임](repeated-games.md): 같은 게임을 할인하며 무한히 되풀이할 때 방아쇠 전략으로 유지되는 협력, 죄수의 딜레마의 조건 δ ≥ 1/2, 최소최대 값, Friedman 과 Fudenberg–Maskin 의 포크 정리, 담합 유지 조건 δ ≥ 1 − 1/n
   - [Bayes 게임](bayesian-games.md): 자기 유형만 알고 남의 유형은 공통 사전분포로 아는 게임, 유형에서 행동으로 가는 전략과 Bayes–Nash 균형, Harsanyi 변환과 존재, 첫째 가격 경매의 균형 (n−1)v/n, 혼합전략의 순화
   - [신호 게임](signaling-games.md): 유형을 아는 쪽이 보낸 행동으로 상대가 유형을 짐작하는 게임, 완전 Bayes 균형, Spence 교육 신호의 분리 균형과 합동 균형, 직관적 기준, Crawford–Sobel 의 비용 없는 신호
+    - [순차 균형](sequential-equilibrium.md): 정보집합마다 마디의 믿음을 두고 모든 차례에서 최선을 요구하는 균형, 완전히 섞인 전략의 극한으로 정한 믿음의 일관성과 Selten 의 말 게임
   - [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md): 두 사람 영합 게임에서 혼합전략의 아래 값과 위 값이 같다는 정리, 선형계획 쌍대성에 의한 증명, 안장점의 교환 가능성, Sion 의 일반화, 곱셈 가중치 학습에 의한 근사
     - [확률 게임](stochastic-games.md): 매 회의 수가 이득과 다음 상태를 정하는 영합 게임, 앞으로의 값을 더한 행렬 게임으로 만든 Shapley 연산자의 축약성, 정상 최적 전략, 값 반복, Big Match 와 할인하지 않는 값, 정상 Nash 균형의 존재
   - [Lemke–Howson 알고리즘](lemke-howson.md): 두 사람 게임의 균형을 최선 응답 다면체의 꼭짓점을 따라 찾는 보충 피벗, 균형 개수의 홀수성
