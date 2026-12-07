@@ -82,6 +82,7 @@ $w=v^g-v^{g-ij}$ 는 $i$ 를 포함하지 않는 연합에서 $0$ 이고, $i,j$ 
 
 ## 더 알아보기
 
+- [위치 값](position-value.md)
 - [쌍 안정성](pairwise-stability.md)
 
 #optimization #combinatorics #graph_theory
