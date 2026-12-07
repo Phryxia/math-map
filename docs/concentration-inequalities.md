@@ -196,6 +196,7 @@ $$
 ### 학습과 알고리즘
 
 - [Rademacher 복잡도](rademacher-complexity.md)
+- [PAC-Bayes 경계](pac-bayes-bounds.md)
 - [다중 슬롯머신](multi-armed-bandits.md)
 - [무작위 복잡도 부류](randomized-complexity-classes.md)
 - [Johnson–Lindenstrauss 보조정리](johnson-lindenstrauss-lemma.md)

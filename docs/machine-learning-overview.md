@@ -63,6 +63,7 @@ graph TD
 먼저 읽을 갈래: 일반화 이론. 먼저 읽을 것: [엔트로피](entropy.md)(정보이론 개관). 시작 문서: [KL divergence](kl-divergence.md).
 
 - [KL divergence](kl-divergence.md) — 밀도의 비를 평균한 양. 증거 하한과 변분 추론의 손실을 이 양으로 쓴다
+  - [PAC-Bayes 경계](pac-bayes-bounds.md) — 가설의 분포가 낼 오차를 훈련 오차와 사전분포에서의 KL divergence 로 누르는 경계. 측도 바꾸기 부등식, McAllester–Maurer 정리, Gibbs 사후분포, 신경망의 일반화 경계
 - [최적 수송](optimal-transport.md) — 질량을 옮기는 최소 비용. 받침이 겹치지 않는 분포 사이에서도 유한하다
 - [Sinkhorn 알고리즘](sinkhorn.md) — 엔트로피 항을 더한 수송 문제를 행렬 스케일링 반복으로 푼다
   - [불균형 최적 수송](unbalanced-optimal-transport.md) — 총질량이 다른 두 측도 사이로 수송을 확장한다
