@@ -1,16 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T00:56:08.388Z",
-  "nextSeq": 3706,
+  "savedAt": "2026-12-07T04:55:15.817Z",
+  "nextSeq": 3711,
   "items": [
-    {
-      "id": "0f207c8b",
-      "title": "큐에 넣기 전 저장소 전수 확인",
-      "priority": 100,
-      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 36차 회차(2026-10-09)에 '역수학 체계 문서의 빈자리' 를 신규 주제로 큐에 넣었는데 reverse-mathematics(107줄, ATR_0 와 큰 다섯 체계를 표로 다룬다)와 second-order-arithmetic 이 이미 있었다. 같은 회차에 앞서 꺼낸 두 항목도 같은 착오였다. 0aaf9d9d 는 coupling 기법 전반을 요청했으나 coupling 문서가 이미 결합 부등식과 Strassen 정리로 다루고, 43d30fef 와 8b50e977 은 자식 후보로 Lax-Milgram 과 타원형 정칙성을 들었으나 lax-milgram 과 elliptic-regularity 가 이미 있었다. 원인은 큐 note 가 작성 당시의 저장소 상태를 적어 둔 것이고 그 뒤 여러 회차가 그 빈자리를 채운다는 것이다. 규칙 둘. (1) 큐 항목을 꺼내 작업을 시작하기 전에 note 가 '저장소에 없다' 고 적은 문서 이름을 'ls docs | grep -iE' 로 전부 확인한다. (2) 새 주제를 큐에 push 하기 전에도 같은 확인을 한다. 저장소가 750 문서라 제목만으로는 있는지 없는지 기억할 수 없다.",
-      "createdAt": "2026-11-17T12:35:02.901Z",
-      "seq": 3012
-    },
     {
       "id": "704cbe5b",
       "title": "저장소의 shallow clone 때문에 세션 시작 git pull 이 divergent 로 실패하는 사고",
@@ -194,6 +186,14 @@
       "note": "상시 안내 메모. pop 으로 꺼낼 작업이 아니다. 6817c26b 가 제목에 적은 '179 곳' 은 '개요 첫 문단에 ** 가 없는 문서' 의 수이고, 규칙 #3 이 요구하는 '개요 첫 문장이나 정의 절에서 굵게' 와 기준이 다르다. 62차(2026-10-18)에 그 179 중 143 개가 이미 정의 절에서 굵게를 지키고 있음을 확인했다. 실제 잔량은 '제목 용어 자신이 본문 어디에서도 굵게가 아닌 문서' 이고 62차 끝에 117 개다. 집계 한 줄과 (a)(b)(c) 분류, 62차가 쓴 처리법은 p60 항목 '규칙 #3 잔량: 제목 용어 자신을 굵게 하지 않는 문서 117 개' 의 note 에 있다. 6817c26b 를 pop 으로 꺼냈으면 같은 제목과 note 로 다시 push 해 되돌리고 그 p60 항목을 보라.",
       "createdAt": "2026-12-06T08:35:03.915Z",
       "seq": 3693
+    },
+    {
+      "id": "57041db1",
+      "title": "큐에 넣기 전 저장소 전수 확인",
+      "priority": 100,
+      "note": "상시 재발 방지 메모. pop 으로 꺼낼 작업이 아니다. 36차 회차(2026-10-09)에 '역수학 체계 문서의 빈자리' 를 신규 주제로 큐에 넣었는데 reverse-mathematics(107줄, ATR_0 와 큰 다섯 체계를 표로 다룬다)와 second-order-arithmetic 이 이미 있었다. 같은 회차에 앞서 꺼낸 두 항목도 같은 착오였다. 0aaf9d9d 는 coupling 기법 전반을 요청했으나 coupling 문서가 이미 결합 부등식과 Strassen 정리로 다루고, 43d30fef 와 8b50e977 은 자식 후보로 Lax-Milgram 과 타원형 정칙성을 들었으나 lax-milgram 과 elliptic-regularity 가 이미 있었다. 원인은 큐 note 가 작성 당시의 저장소 상태를 적어 둔 것이고 그 뒤 여러 회차가 그 빈자리를 채운다는 것이다. 규칙 둘. (1) 큐 항목을 꺼내 작업을 시작하기 전에 note 가 '저장소에 없다' 고 적은 문서 이름을 'ls docs | grep -iE' 로 전부 확인한다. (2) 새 주제를 큐에 push 하기 전에도 같은 확인을 한다. 저장소가 750 문서라 제목만으로는 있는지 없는지 기억할 수 없다.",
+      "createdAt": "2026-12-07T04:35:10.875Z",
+      "seq": 3706
     },
     {
       "id": "c4f40bdb",
@@ -4508,22 +4508,6 @@
       "seq": 3627
     },
     {
-      "id": "d9389c68",
-      "title": "schauder-bases·approximation-property 의 남은 후속",
-      "priority": 10,
-      "note": "#functional_analysis #probability. 옛 e6bd5d56, f076df11. 2026-12-05 회차에 schauder-bases(부모 banach-spaces, lp-spaces)와 approximation-property(부모 schauder-bases, compact-operators)를 썼다. 남은 후보: Burkholder 함수로 최적 상수 p*-1 을 증명하는 방법(burkholder-davis-gundy-inequality 의 '1 보다 큰 p' 절이 진술만), 무조건 기저가 있는 공간의 James 정리(c0 나 l1 을 부분공간으로 갖지 않으면 반사적), 핵 작용소와 Grothendieck 의 사영 텐서곱(approximation-property 활용 절의 대각합 항목). 12.5단계 검색 먼저",
-      "createdAt": "2026-12-05T04:56:54.356Z",
-      "seq": 3652
-    },
-    {
-      "id": "4ee6ef91",
-      "title": "semimartingales 의 후속 간선",
-      "priority": 10,
-      "note": "옛 8d74811e(id 가 stochastic-exponential 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 stochastic-exponential(Doléans-Dade 지수, 부모 semimartingales)을 썼다. #probability #analysis. 2026-12-04 넷째 회차에 ito-integral 과 doob-meyer-decomposition 의 자식으로 썼고 리프다. 후보: Lévy 과정(levy-processes)이 semimartingale 이라는 Lévy–Itô 분해 쪽 간선 판단, 도약 있는 semimartingale 의 Itô 공식(Doléans-Dade 지수), 특수 semimartingale 과 예측 가능 2차 공변동. 옛 05c6316c 의 남은 후보인 계수과정과 Nelson–Aalen 추정량은 문서 없음(제목, 헤딩 확인)",
-      "createdAt": "2026-12-05T08:56:53.076Z",
-      "seq": 3665
-    },
-    {
       "id": "7e8a05e9",
       "title": "shellability·Hochster·gin·대수적 이동 축의 남은 후속 (2026-12-05)",
       "priority": 10,
@@ -4556,14 +4540,6 @@
       "seq": 3677
     },
     {
-      "id": "1c8c94a7",
-      "title": "생존분석 축의 후속 (2026-12-04 넷째)",
-      "priority": 10,
-      "note": "#statistics #probability. 이 회차에 nelson-aalen-estimator(부모 doob-meyer-decomposition), kaplan-meier-estimator, log-rank-test(부모 nelson-aalen, hypothesis-testing), cox-proportional-hazards(부모 log-rank-test), competing-risks(부모 kaplan-meier-estimator), accelerated-failure-time(부모 kaplan-meier-estimator, cox-proportional-hazards)를 썼다. 남은 후보: 다중 상태 모형과 질병-사망 모형, Fleming–Harrington 가중 검정(log-rank-test 가중 판본 절), Schoenfeld 잔차, Weibull 분포(accelerated-failure-time 표에서 이름만). 12.5단계 검색 먼저 2026-12-05 셋째 회차에 fine-gray-model(부모 competing-risks, cox-proportional-hazards)을 썼다. Weibull 분포는 weibull-distribution 으로, 다중 상태 모형은 competing-risks 의 절로 이미 있다.",
-      "createdAt": "2026-12-05T16:56:08.978Z",
-      "seq": 3680
-    },
-    {
       "id": "04c2ed23",
       "title": "malliavin-calculus·breuer-major-theorem·hormander-theorem·chow-rashevskii-theorem 의 남은 후속",
       "priority": 10,
@@ -4580,22 +4556,6 @@
       "seq": 3682
     },
     {
-      "id": "4b669022",
-      "title": "협력 게임 축의 후속: 안정 집합, 협상 집합과 kernel",
-      "priority": 10,
-      "note": "#optimization #combinatorics. 2026-12-05 회차에 shapley-value, banzhaf-index, nash-bargaining-solution, nucleolus, shapley-folkman-lemma 를 썼다. 후보: (a) von Neumann–Morgenstern 안정 집합(stable set), 부모 shapley-value, Lucas 의 안정 집합이 없는 10 인 게임. (b) Aumann–Maschler 협상 집합과 Davis–Maschler kernel, 부모 nucleolus, nucleolus 가 kernel 에 속한다는 것. 2026-12-05 에 제목 grep 으로 저장소에 없음을 확인했으나 원어 grep 은 쓰기 전에 다시 한다.",
-      "createdAt": "2026-12-05T20:54:14.390Z",
-      "seq": 3686
-    },
-    {
-      "id": "8312bddb",
-      "title": "최대 가중 매칭의 꽃 알고리즘",
-      "priority": 10,
-      "note": "#graph_theory #algorithms #optimization. 부모 blossom-algorithm, matching-polytope. 정점과 홀수 집합의 쌍대 변수, 원-쌍대 갱신, O(n^3) 구현. 2026-12-06 확인: 제목·헤딩에 없고 matching-polytope 활용 절과 chinese-postman-problem 이 이름만 쓴다.",
-      "createdAt": "2026-12-06T12:56:52.730Z",
-      "seq": 3694
-    },
-    {
       "id": "d64fb182",
       "title": "Micali–Vazirani 알고리즘",
       "priority": 10,
@@ -4604,28 +4564,36 @@
       "seq": 3695
     },
     {
-      "id": "057153ab",
-      "title": "online-algorithms 의 후속: k 서버 문제와 목록 갱신",
+      "id": "372cd9d9",
+      "title": "협력 게임 축의 후속: Aumann–Maschler 협상 집합과 Davis–Maschler kernel",
       "priority": 10,
-      "note": "#algorithms #computation. 부모 online-algorithms. Sleator–Tarjan 의 목록 갱신(move-to-front 2-경쟁), Manasse–McGeoch–Sleator 의 k 서버 추측과 Koutsoupias–Papadimitriou 의 일 함수 알고리즘 2k-1 경쟁. 2026-12-06 에 원어(k-server, list update, move-to-front) 검색으로 문서와 절이 없음을 확인했다.",
-      "createdAt": "2026-12-06T17:03:51.453Z",
-      "seq": 3700
+      "note": "#optimization #combinatorics. 옛 4b669022(id 가 von-neumann-morgenstern-stable-sets 커밋 메시지에 남아 새 id 로 다시 넣는다). 안정 집합은 von-neumann-morgenstern-stable-sets 로 닫았다. 남은 후보: Aumann–Maschler 협상 집합(bargaining set)과 Davis–Maschler kernel, 부모 nucleolus, nucleolus 가 kernel 에 속하고 kernel 이 협상 집합에 속한다는 것. 쓰기 전에 원어 grep 을 다시 한다.",
+      "createdAt": "2026-12-07T04:44:43.719Z",
+      "seq": 3707
     },
     {
-      "id": "e29dd6e7",
+      "id": "382468fc",
+      "title": "schauder-bases·approximation-property 의 남은 후속",
+      "priority": 10,
+      "note": "#functional_analysis #probability. 옛 d9389c68(id 가 james-basis-theorem 커밋 메시지에 남아 새 id 로 다시 넣는다). 무조건 기저의 James 정리는 james-basis-theorem 으로 닫았다. 남은 후보: Burkholder 함수로 최적 상수 p*-1 을 증명하는 방법(burkholder-davis-gundy-inequality 의 1 보다 큰 p 절이 진술만), 핵 작용소와 Grothendieck 의 사영 텐서곱(approximation-property 활용 절의 대각합 항목). 12.5단계 검색 먼저.",
+      "createdAt": "2026-12-07T04:51:46.820Z",
+      "seq": 3708
+    },
+    {
+      "id": "b7d12c7d",
       "title": "skorokhod-embedding 의 남은 후속 간선",
       "priority": 10,
-      "note": "#probability. KMT 강근사는 komlos-major-tusnady 로 닫았다(부모 skorokhod-embedding, donsker-invariance-principle). 남은 후보: Root 매장과 Rost 의 최적성, 모형에 의존하지 않는 가격 한계(Hobson, martingale 최적 수송 쪽 문서가 있으면 그 아래).",
-      "createdAt": "2026-12-07T00:54:03.348Z",
-      "seq": 3704
+      "note": "#probability. 옛 e29dd6e7(id 가 root-embedding 커밋 메시지에 남아 새 id 로 다시 넣는다). Root 매장과 Rost 의 최적성, Rost 매장은 root-embedding 으로 닫았다. 남은 후보: 모형에 의존하지 않는 가격 한계(Hobson), martingale 최적 수송(Beiglböck–Henry-Labordère–Penkner). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-07T04:53:35.158Z",
+      "seq": 3709
     },
     {
-      "id": "12fa7580",
-      "title": "combinatorial-nullstellensatz 의 후속 간선",
+      "id": "10a4b9d7",
+      "title": "semimartingales 의 후속 간선",
       "priority": 10,
-      "note": "#combinatorics. 부모 polynomial-rings, finite-fields. 조합론 개관 극단 조합론 갈래. 자식 finite-field-kakeya-sets, list-coloring, davenport-constant. Davenport 상수는 davenport-constant 로 닫았다(부모 pigeonhole-principle 과 이 문서). 남은 후보: Dyson e-변환 쪽 Kneser 합집합 정리. Alon-Tarsi 정리는 list-coloring 의 절에 있다. Cauchy-Davenport 와 Chevalley-Warning 은 이 문서의 절로 둔다.",
-      "createdAt": "2026-12-07T00:56:00.429Z",
-      "seq": 3705
+      "note": "#probability #analysis. 옛 4ee6ef91(id 가 special-semimartingales 커밋 메시지에 남아 새 id 로 다시 넣는다). 특수 semimartingale 과 예측 가능 2차 변동은 special-semimartingales 로 닫았다. 남은 후보: Lévy 과정이 semimartingale 이라는 Lévy–Itô 분해 쪽 간선 판단, 도약 있는 semimartingale 의 Itô 공식, semimartingale 의 특성 삼중쌍. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-07T04:55:07.273Z",
+      "seq": 3710
     },
     {
       "id": "dfb3e493",
