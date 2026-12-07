@@ -110,5 +110,6 @@ $A$ 가 $n\times n$ 양의 반정부호 행렬이고 행과 열에 같은 부호
 ## 더 알아보기
 
 - [절대합 작용소](absolutely-summing-operators.md)
+- [XOR 놀이](xor-games.md)
 
 #functional_analysis #optimization #complexity #probability

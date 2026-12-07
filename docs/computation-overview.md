@@ -381,6 +381,7 @@ graph TD
 - [Grover 알고리즘](grover-algorithm.md): 정답의 진폭 부호를 뒤집고 평균에 대해 반사하는 단계를 되풀이해 구조 없는 탐색을 질의 √N 번으로 푸는 양자 알고리즘, 질의 하한과 진폭 증폭
   - [양자 걸음](quantum-walks.md): 동전 큐비트와 이동으로 정의한 그래프 위의 유니터리 걷기, 직선 위의 t 규모 퍼짐, Szegedy 걸음의 도달 시간, 접착된 나무와 원소 구별의 N^(2/3) 질의
   - [Bell 부등식](bell-inequality.md): 미리 정한 답으로는 이길 확률이 3/4 를 넘지 못하는 CHSH(Clauser–Horne–Shimony–Holt) 놀이를 얽힌 큐비트 쌍으로 cos²(π/8) 에 이기는 전략, Tsirelson 상한 2√2 와 신호 불가능성
+    - [XOR 놀이](xor-games.md): 두 답의 곱으로 승패가 정해지는 놀이, 단위벡터 내적으로 양자 상관을 적는 Tsirelson 정리, 반정부호 계획으로 계산되는 양자 값, 얽힘의 이득이 Grothendieck 상수 이하라는 것, 병렬 반복의 곱셈성
   - [양자 순간이동](quantum-teleportation.md): 나눠 가진 얽힌 쌍과 Bell 측정 결과 두 비트로 큐비트 상태를 옮기는 규약, 복제 불가능 정리와 초고밀도 부호화
   - [밀도 행렬](density-matrix.md): 상태를 확률로 섞은 것을 대각합 1 인 양의 준정부호 행렬로 적는 방법, 부분 대각합과 Bloch 공, 정화와 von Neumann 엔트로피
   - [양자 상태 구별](quantum-state-discrimination.md): 주어진 상태 몇 개 가운데 하나를 측정 한 번으로 맞히는 문제, 대각합 거리로 정해지는 Helstrom 한계 cos²(π/8), 오류 없는 구별, Fuchs–van de Graaf 부등식

@@ -122,6 +122,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [XOR 놀이](xor-games.md)
 
 #computation #probability #linear_algebra
