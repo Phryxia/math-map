@@ -80,6 +80,7 @@ graph TD
   - [Dvoretzky 정리](dvoretzky-theorem.md) — 차원이 큰 모든 노름 공간이 차원 log n 의 거의 Euclid 인 부분공간을 갖는다. 구면의 측도 집중과 무작위 부분공간, ℓ∞ⁿ 과 ℓ₁ⁿ 의 두 끝
   - [Kadec–Snobar 정리](kadec-snobar-theorem.md) — n 차원 부분공간 위로 노름이 √n 이하인 사영이 있다는 정리. 상대 사영 상수와 사영 상수, 최대 노름 공간에서 재는 사영 상수, John 정리의 접점으로 만드는 사영, ℓ₂ⁿ 의 √(2n/π) 와 König–Lewis 의 엄격한 부등식
   - [Gurarii–Kadec–Macaev 정리](gurarii-kadec-macaev-theorem.md) — ℓᵖ 와 Euclid 공간의 거리가 n^|1/p − 1/2| 라는 정리, 항등사상과 Hölder 부등식의 위쪽 한계, 부호 평균의 등식으로 하는 아래쪽 한계, Hadamard 행렬로 하는 ℓ₁ 과 ℓ∞ 사이의 √n. Rademacher type 을 먼저 읽는다
+  - [Grothendieck 부등식](grothendieck-inequality.md) — 행렬에 부호 대신 단위벡터를 붙인 최댓값이 부호의 최댓값의 상수배 이하라는 정리. Krivine 의 상한 π/(2 ln(1+√2)), 무작위 초평면 반올림, 절단 노름 근사와 양자 상관
 - [Krein–Milman 정리](krein-milman.md) — 콤팩트 볼록집합은 극점들의 닫힌 볼록껍질이다. 연속 선형범함수의 최대가 극점에서 난다
   - [Choquet 정리](choquet-theorem.md) — 콤팩트 볼록집합의 점을 극점 위의 확률측도의 무게중심으로 적는 정리. Choquet 단체와 표현의 유일성, Bernstein 정리와 에르고딕 분해
 - [교대 사영](alternating-projections.md) — 두 닫힌 볼록집합으로의 사영을 번갈아 써서 교점을 찾는 반복. 부분공간에서 von Neumann 정리와 Friedrichs 각의 수렴률
