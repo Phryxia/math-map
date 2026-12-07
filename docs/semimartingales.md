@@ -92,6 +92,33 @@ $$
 
 우변의 첫 적분은 국소 martingale 과 유계변동 과정의 합이고 둘째 적분은 유계변동이므로, $f(X)$ 도 semimartingale 이다. $f$ 가 볼록함수이면 $f$ 가 미분되지 않는 점에서 국소 시간 항이 붙는 Itô–Tanaka 공식이 성립하고, $f(X)$ 는 여전히 semimartingale 이다. 직관 절의 $\lvert B_t\rvert$ 가 이 경우다.
 
+## 도약이 있는 Itô 공식
+
+경로가 도약하는 semimartingale 에서는 시각 $s$ 의 도약을 $\Delta X_s=X_s-X_{s-}$ 로 쓰고, 2차 변동을 연속 부분 $X^c$ 의 몫과 도약 제곱의 합으로 둔다.
+
+$$
+\lbrack X\rbrack_t=\langle X^c\rangle_t+\sum_{0\lt s\le t}(\Delta X_s)^2
+$$
+
+$f$ 가 두 번 연속미분가능하면 다음이 성립한다[^5].
+
+$$
+\begin{aligned}
+f(X_t)=f(X_0)&+\int_0^t f^\prime(X_{s-})\thinspace dX_s+\frac12\int_0^t f^{\prime\prime}(X_{s-})\thinspace d\langle X^c\rangle_s\cr
+&+\sum_{0\lt s\le t}\bigl(f(X_s)-f(X_{s-})-f^\prime(X_{s-})\Delta X_s\bigr)
+\end{aligned}
+$$
+
+적분의 피적분함수는 도약 직전 값 $X_{s-}$ 를 쓴다. 마지막 합은 도약 하나에서 $f$ 가 실제로 바뀐 양과 일차 근사의 차를 더한 것이다.
+
+예. 도약이 모두 $1$ 인 Poisson 과정 $N$ 과 $f(x)=x^2$ 에서 연속 부분은 $0$ 이고, $N_{s-}=k$ 에서 도약하면 합의 항은 $(k+1)^2-k^2-2k=1$ 이다. 그래서 다음이 나온다.
+
+$$
+N_t^2=2\int_0^t N_{s-}\thinspace dN_s+N_t
+$$
+
+$\int_0^t N_{s-}\thinspace dN_s$ 는 도약마다 직전 값 $0,1,\dots,N_t-1$ 을 더한 $N_t(N_t-1)/2$ 이므로 양변이 같다.
+
 ## Semimartingale 이 아닌 과정
 
 평균이 $0$ 이고 공분산이 다음과 같은 [Gauss 과정](gaussian-processes.md) $X$ 를 Hurst 지수(Hurst index) $H\in(0,1)$ 의 분수 Brown 운동(fractional Brownian motion)이라 한다. [자기유사 과정](self-similar-processes.md)의 대표적인 예다.
@@ -128,6 +155,7 @@ $Q$ 가 $P$ 와 동치인 확률측도이면 $P$ 아래의 semimartingale 은 $Q
 [^2]: L. C. G. Rogers, Arbitrage with fractional Brownian motion, Mathematical Finance 7 (1997), 95–105.
 [^3]: P. E. Protter, Stochastic Integration and Differential Equations, 2nd ed., Springer (2004), Chapter III.
 [^4]: F. Delbaen, W. Schachermayer, A general version of the fundamental theorem of asset pricing, Mathematische Annalen 300 (1994), 463–520.
+[^5]: P. E. Protter, Stochastic Integration and Differential Equations, 2nd ed., Springer (2004), Chapter II.
 
 # 연관 문서
 
