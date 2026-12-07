@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-07T04:55:15.817Z",
-  "nextSeq": 3711,
+  "savedAt": "2026-12-07T09:01:46.380Z",
+  "nextSeq": 3717,
   "items": [
     {
       "id": "704cbe5b",
@@ -4500,14 +4500,6 @@
       "seq": 3615
     },
     {
-      "id": "00ea035e",
-      "title": "stable-matching 축의 남은 후속 (2026-12-04 둘)",
-      "priority": 10,
-      "note": "#graph_theory #algorithms #combinatorics. 옛 4cd8cb07. 2026-12-04 회차에 hospitals-residents-problem, stable-matching-rotations, stable-matching-polytope 를 썼다(모두 부모 stable-matching). 남은 후보: 룸메이트 문제의 Irving 알고리즘을 stable-matching 의 절에서 별도 문서로 뗄지(회전이 룸메이트 문제에서도 쓰인다), Tan 의 안정 분할(stable partition).",
-      "createdAt": "2026-12-04T04:56:20.426Z",
-      "seq": 3627
-    },
-    {
       "id": "7e8a05e9",
       "title": "shellability·Hochster·gin·대수적 이동 축의 남은 후속 (2026-12-05)",
       "priority": 10,
@@ -4556,30 +4548,6 @@
       "seq": 3682
     },
     {
-      "id": "d64fb182",
-      "title": "Micali–Vazirani 알고리즘",
-      "priority": 10,
-      "note": "#graph_theory #algorithms. 부모 blossom-algorithm, hopcroft-karp-algorithm. 일반 그래프의 O(m sqrt n) 최대 매칭, 짝수 층과 홀수 층, 꽃 다리. 2026-12-06 확인: 제목·헤딩에 없고 blossom-algorithm 과 hopcroft-karp-algorithm 이 이름만 쓴다.",
-      "createdAt": "2026-12-06T12:56:52.795Z",
-      "seq": 3695
-    },
-    {
-      "id": "372cd9d9",
-      "title": "협력 게임 축의 후속: Aumann–Maschler 협상 집합과 Davis–Maschler kernel",
-      "priority": 10,
-      "note": "#optimization #combinatorics. 옛 4b669022(id 가 von-neumann-morgenstern-stable-sets 커밋 메시지에 남아 새 id 로 다시 넣는다). 안정 집합은 von-neumann-morgenstern-stable-sets 로 닫았다. 남은 후보: Aumann–Maschler 협상 집합(bargaining set)과 Davis–Maschler kernel, 부모 nucleolus, nucleolus 가 kernel 에 속하고 kernel 이 협상 집합에 속한다는 것. 쓰기 전에 원어 grep 을 다시 한다.",
-      "createdAt": "2026-12-07T04:44:43.719Z",
-      "seq": 3707
-    },
-    {
-      "id": "382468fc",
-      "title": "schauder-bases·approximation-property 의 남은 후속",
-      "priority": 10,
-      "note": "#functional_analysis #probability. 옛 d9389c68(id 가 james-basis-theorem 커밋 메시지에 남아 새 id 로 다시 넣는다). 무조건 기저의 James 정리는 james-basis-theorem 으로 닫았다. 남은 후보: Burkholder 함수로 최적 상수 p*-1 을 증명하는 방법(burkholder-davis-gundy-inequality 의 1 보다 큰 p 절이 진술만), 핵 작용소와 Grothendieck 의 사영 텐서곱(approximation-property 활용 절의 대각합 항목). 12.5단계 검색 먼저.",
-      "createdAt": "2026-12-07T04:51:46.820Z",
-      "seq": 3708
-    },
-    {
       "id": "b7d12c7d",
       "title": "skorokhod-embedding 의 남은 후속 간선",
       "priority": 10,
@@ -4588,12 +4556,36 @@
       "seq": 3709
     },
     {
-      "id": "10a4b9d7",
-      "title": "semimartingales 의 후속 간선",
+      "id": "cf2b8d57",
+      "title": "approximation-property 의 남은 후속: 핵 작용소와 사영 텐서곱",
       "priority": 10,
-      "note": "#probability #analysis. 옛 4ee6ef91(id 가 special-semimartingales 커밋 메시지에 남아 새 id 로 다시 넣는다). 특수 semimartingale 과 예측 가능 2차 변동은 special-semimartingales 로 닫았다. 남은 후보: Lévy 과정이 semimartingale 이라는 Lévy–Itô 분해 쪽 간선 판단, 도약 있는 semimartingale 의 Itô 공식, semimartingale 의 특성 삼중쌍. 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-07T04:55:07.273Z",
-      "seq": 3710
+      "note": "#functional_analysis. 옛 382468fc(id 가 burkholder-function 커밋 메시지에 남아 새 id 로 다시 넣는다). Burkholder 함수는 burkholder-function 으로 닫았다. 남은 후보: 핵 작용소와 Grothendieck 의 사영 텐서곱(approximation-property 활용 절의 대각합 항목). 12.5단계 검색 먼저.",
+      "createdAt": "2026-12-07T08:48:51.584Z",
+      "seq": 3712
+    },
+    {
+      "id": "74c025df",
+      "title": "burkholder-function 의 후속",
+      "priority": 10,
+      "note": "#probability #analysis. burkholder-function 을 burkholder-davis-gundy-inequality 아래 리프로 달았다. 후보: 차등 종속(differential subordination)과 직교 martingale 의 날카로운 상수(Bañuelos–Wang), Beurling 변환과 Iwaniec 추측(quasiconformal-maps 활용 쪽). 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-07T08:48:51.639Z",
+      "seq": 3713
+    },
+    {
+      "id": "a167d7ab",
+      "title": "semimartingale 의 특성 삼중쌍",
+      "priority": 10,
+      "note": "#probability #analysis. 옛 ec0e8eaf(id 가 levy-processes 커밋 메시지에 남아 새 id 로 다시 넣는다). Lévy 과정이 semimartingale 이라는 문장은 levy-processes 의 Lévy–Itô 분해 절에 넣었고 간선은 긋지 않았다(semimartingales 없이 levy-processes 가 읽힌다). 남은 후보: semimartingale 의 특성 삼중쌍(special-semimartingales 활용 절에 한 줄, Jacod–Shiryaev). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-07T08:58:33.693Z",
+      "seq": 3715
+    },
+    {
+      "id": "50de919f",
+      "title": "협력 게임 축의 후속 (2026-12-07)",
+      "priority": 10,
+      "note": "#optimization #combinatorics #graph_theory. 2026-12-07 회차에 bargaining-set(부모 nucleolus), myerson-value, owen-value(부모 shapley-value), pairwise-stability, position-value(부모 myerson-value)를 썼다. 남은 후보: 무리 구조의 Banzhaf 판본(Owen 1982), 일방 연결 모형(Bala–Goyal 2000), 망 형성의 개선 경로(Jackson–Watts 2002). 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-07T09:01:27.220Z",
+      "seq": 3716
     },
     {
       "id": "dfb3e493",
