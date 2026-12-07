@@ -62,7 +62,7 @@ $$
 
 # 활용
 
-- 최대 가중 매칭. 꽃 알고리즘은 이 다면체의 원 문제와 쌍대 문제를 함께 푸는 원-쌍대 방법(primal-dual method)이고, 쌍대 변수가 홀수 집합 부등식마다 하나씩 붙는다.
+- 최대 가중 매칭. [가중 꽃 알고리즘](weighted-blossom-algorithm.md)은 이 다면체의 원 문제와 쌍대 문제를 함께 푸는 원-쌍대 방법(primal-dual method)이고, 쌍대 변수가 홀수 집합 부등식마다 하나씩 붙는다.
 - Chvátal–Gomory 절단(Chvátal–Gomory cut)의 예. 홀수 집합 부등식은 꼭짓점 부등식을 더하고 내림한 절단이므로, 꼭짓점 부등식만의 다면체의 [Chvátal 계수](chvatal-rank.md)가 $1$ 이다. 정수계획에서 절단평면이 정수 껍질에 한 번에 닿는 대표적인 예다.
 - 간선 색칠의 분수판. 매칭 다면체에서 간선 색칠의 분수 완화가 정의되고, 분수 간선 채색수는 Edmonds 정리로 최대 차수와 홀수 집합에서의 $\max_S\frac{2\vert E(S)\vert}{\vert S\vert-1}$ 가운데 큰 값이다.
 
@@ -81,6 +81,7 @@ $$
 
 ## 더 알아보기
 
+- [가중 꽃 알고리즘](weighted-blossom-algorithm.md)
 - [Fulkerson 추측](fulkerson-conjecture.md)
 
 #optimization #graph_theory #combinatorics
