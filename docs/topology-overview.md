@@ -47,6 +47,7 @@ graph TD
   - [필터와 그물](filters-and-nets.md): 수열이 모자라는 공간에서 수렴을 적는 두 언어와 그 번역
 - [Tychonoff 정리](tychonoff-theorem.md): 콤팩트 공간의 임의 곱이 콤팩트하다는 정리, 선택공리와 동치
 - [분리공리](separation-axioms.md): 점과 닫힌집합을 열린집합으로 갈라 놓을 수 있는 정도를 재는 조건들
+  - [Dugundji 확장 정리](dugundji-extension-theorem.md): 거리 공간의 닫힌집합 위의 연속사상이 볼록집합 값으로 전체에 확장된다는 정리, 단위분할로 적은 확장, 선형 확장 작용소, 볼록집합이 절대 수축이라는 것
 - [Stone–Čech 콤팩트화](stone-cech-compactification.md): 유계 연속함수를 모두 확장하는 가장 큰 콤팩트화
 - [위상군](topological-groups.md): 연산이 연속인 군, 항등원 근방이 위상 전체를 정한다
   - [격자 부분군](lattice-subgroups.md): 몫이 유한 부피인 이산 부분군, 기본 영역과 공부피
