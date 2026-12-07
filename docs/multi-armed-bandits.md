@@ -120,6 +120,7 @@ $$
 - [Gittins 지표](gittins-index.md)
 - [Thompson 표집](thompson-sampling.md)
 - [문맥 밴딧](contextual-bandits.md)
+- [최선 팔 식별](best-arm-identification.md)
 - [EXP3](exp3.md)
 
 #machine_learning #probability #algorithms #optimization

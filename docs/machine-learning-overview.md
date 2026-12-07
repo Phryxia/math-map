@@ -129,6 +129,7 @@ graph TD
   - [다중 슬롯머신](multi-armed-bandits.md) — 상태가 하나뿐인 경우. 신뢰상한이 탐색과 활용을 한 식에 담는다
     - [Thompson 표집](thompson-sampling.md) — 팔마다 사후분포에서 값을 뽑아 큰 팔을 고른다. 최선일 사후확률만큼 고르고 Lai–Robbins 하한의 계수를 맞춘다
     - [문맥 밴딧](contextual-bandits.md) — 고르기 전에 특징 벡터를 본다. 능형회귀의 신뢰 타원체로 가산점을 주어 d√T 규모 후회를 얻는다
+    - [최선 팔 식별](best-arm-identification.md) — 시험 중의 보상 대신 마지막 답의 정확도를 본다. 뒤진 팔을 일찍 빼서 표본 수를 손해폭 제곱의 역수 합으로 줄인다
     - [EXP3](exp3.md) — 결과가 적대적으로 정해질 때. 고를 확률로 나눈 추정 손실을 곱셈 가중치에 넣어 √(2TK log K) 후회를 얻는다
   - [최적 정지](optimal-stopping.md) — 행동이 멈춤과 계속 둘뿐인 경우. Snell 포락이 언제 멈출지를 정한다
 
