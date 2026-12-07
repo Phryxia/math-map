@@ -52,6 +52,8 @@ $I(v)$ 는 콤팩트하고 불만들은 $x$ 의 연속함수이므로 큰 불만
 
 대칭인 두 참가자는 nucleolus 에서 같은 몫을 받고, 각 좌표에 양수배와 상수를 더하는 변환을 하면 nucleolus 도 같은 변환을 따른다. Shapley 값과 달리 nucleolus 는 가법적이지 않다.
 
+핵이 비어 있을 때도 nucleolus 는 쌍마다 따로 나갈 힘을 맞춘 kernel 에 속하고, 따라서 [협상 집합](bargaining-set.md)에 속한다.
+
 ## 선형계획의 열
 
 Nucleolus 는 [선형계획법](linear-programming.md) 문제를 차례로 풀어 구한다[^2]. 첫 문제는 다음과 같다.
