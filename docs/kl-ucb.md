@@ -76,7 +76,7 @@ $$
 \limsup\_{T\to\infty}\frac{R_T}{\log T}\le\sum_{i:\Delta_i\gt 0}\frac{\Delta_i}{\mathrm{kl}(\mu_i,\mu^\ast)}
 $$
 
-우변은 [다중 슬롯머신](multi-armed-bandits.md)의 Lai–Robbins 하한과 같다. UCB 규칙의 상한 $8\log T/\Delta_i$ 은 $\mathrm{kl}(\mu_i,\mu^\ast)\ge 2\Delta_i^2$ 이므로 하한보다 크다. 증명은 두 사건으로 나눈다. 최선 팔의 지표가 $\mu^\ast$ 아래로 떨어지는 회차 수는 자기 정규화 편차 부등식으로 $O(\log\log T)$ 이하이고, 팔 $i$ 를 $\log T/\mathrm{kl}(\mu_i,\mu^\ast)$ 의 $(1+\varepsilon)$ 배보다 많이 고른 뒤에는 그 팔의 지표가 $\mu^\ast$ 를 넘을 확률이 작다.
+우변은 [다중 슬롯머신](multi-armed-bandits.md)의 [Lai–Robbins 하한](lai-robbins-lower-bound.md)과 같다. UCB 규칙의 상한 $8\log T/\Delta_i$ 은 $\mathrm{kl}(\mu_i,\mu^\ast)\ge 2\Delta_i^2$ 이므로 하한보다 크다. 증명은 두 사건으로 나눈다. 최선 팔의 지표가 $\mu^\ast$ 아래로 떨어지는 회차 수는 자기 정규화 편차 부등식으로 $O(\log\log T)$ 이하이고, 팔 $i$ 를 $\log T/\mathrm{kl}(\mu_i,\mu^\ast)$ 의 $(1+\varepsilon)$ 배보다 많이 고른 뒤에는 그 팔의 지표가 $\mu^\ast$ 를 넘을 확률이 작다.
 
 ## 지수족으로의 확장
 

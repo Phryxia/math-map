@@ -75,6 +75,6 @@ Pinsker 부등식 $d\_{\mathrm{TV}}\le\sqrt{\mathrm{KL}/2}$ 는 KL divergence �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Lai–Robbins 하한](lai-robbins-lower-bound.md)
 
 #information_theory #statistics #probability

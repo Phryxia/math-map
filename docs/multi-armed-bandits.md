@@ -83,7 +83,7 @@ $$
 
 ## 하한
 
-Lai–Robbins 정리(Lai–Robbins theorem). 보상 분포족이 적당한 조건을 만족하면, 모든 문제에서 후회가 $o(T^a)$ ($a\gt 0$) 인 규칙은 다음을 만족한다.[^2]
+[Lai–Robbins 하한](lai-robbins-lower-bound.md). 보상 분포족이 적당한 조건을 만족하면, 모든 문제에서 후회가 $o(T^a)$ ($a\gt 0$) 인 규칙은 다음을 만족한다.[^2]
 
 $$
 \liminf\_{T\to\infty}\frac{R_T}{\log T}\ge\sum_{i:\Delta_i\gt 0}\frac{\Delta_i}{\mathrm{KL}(\nu_i\Vert\nu^\ast)}
@@ -117,8 +117,9 @@ $$
 
 ## 더 알아보기
 
-### 다른 선택 규칙
+### 하한과 선택 규칙
 
+- [Lai–Robbins 하한](lai-robbins-lower-bound.md)
 - [Thompson 표집](thompson-sampling.md)
 - [Gittins 지표](gittins-index.md)
 - [KL-UCB](kl-ucb.md)

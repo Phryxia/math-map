@@ -84,7 +84,7 @@ $$
 
 여기서 $\mathrm{KL}(p\Vert q)$ 는 앞면 확률이 $p$ 와 $q$ 인 Bernoulli 분포 사이의 KL(Kullback–Leibler) 발산이다. 증명은 최선이 아닌 팔 $i$ 를 고른 횟수를 두 사건으로 나누어 잰다. 팔 $i$ 를 $\log T/\mathrm{KL}(\mu_i\Vert\mu^\ast)$ 규모보다 많이 고른 뒤에는 그 팔의 표본값이 $\mu^\ast$ 근처를 넘을 확률이 $1/T$ 규모로 작아지고, 최선 팔의 표본값이 $\mu^\ast-\varepsilon$ 아래로 떨어지는 회차 수의 기댓값은 $T$ 와 무관한 상수로 유계다.
 
-이 상한은 [다중 슬롯머신](multi-armed-bandits.md)의 Lai–Robbins 하한과 $\log T$ 의 계수까지 같다. 같은 문제에서 UCB 규칙의 상한 $8\log T/\Delta_i$ 은 차수만 같고 계수는 하한보다 크다.
+이 상한은 [다중 슬롯머신](multi-armed-bandits.md)의 [Lai–Robbins 하한](lai-robbins-lower-bound.md)과 $\log T$ 의 계수까지 같다. 같은 문제에서 UCB 규칙의 상한 $8\log T/\Delta_i$ 은 차수만 같고 계수는 하한보다 크다.
 
 ## 문제와 무관한 한계
 
