@@ -119,6 +119,7 @@ $\overline{\log}K=\tfrac12+\sum_{i=2}^K\tfrac1i$ 이고, $\Delta_{(i)}$ 를 손�
 
 ## 더 알아보기
 
+- [Track-and-Stop](track-and-stop.md)
 - [연속 절반](successive-halving.md)
 
 #machine_learning #statistics #probability #algorithms
