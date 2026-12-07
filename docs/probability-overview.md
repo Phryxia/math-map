@@ -236,6 +236,7 @@ graph TD
 
 - [Brown 운동](brownian-motion.md): 연속시간 Gauss 과정과 경로의 성질
   - [Donsker 불변원리](donsker-invariance-principle.md): 부분합의 꺾은선이 $C\lbrack 0,1\rbrack$ 에서 Brown 운동으로 약수렴
+    - [일반 사슬](generic-chaining.md): 크기가 2^(2^k) 인 근사 집합의 열로 점마다 오차를 더한 γ₂ 범함수, Gauss 과정의 최댓값의 평균을 위아래에서 누르는 Fernique–Talagrand 다수 측도 정리, Dudley 적분과 Sudakov 하한 사이의 위치, Bernoulli 과정과 덮는 시간
   - [Brown 다리](brownian-bridge.md): 양 끝값을 0 으로 묶은 Gauss 과정, Brown 운동의 조건부 분포와 최댓값의 Kolmogorov 분포
   - [반복로그 법칙](law-of-iterated-logarithm.md): 부분합과 Brown 운동의 상극한이 $\sqrt{2t\log\log t}$ 규모라는 정리, Strassen 의 함수형 판본
   - [Lévy 연속률](levy-modulus.md): 길이 h 인 구간의 가장 큰 증분이 $\sqrt{2h\log(1/h)}$ 규모라는 정리. Hölder 지수 1/2 의 경계와 빠른 점

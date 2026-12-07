@@ -142,5 +142,6 @@ $\Vert\mathbb G_n\Vert\_{\mathcal F}$ 의 극한분포가 검정통계량의 기
 ## 더 알아보기
 
 - [붓스트랩](bootstrap.md)
+- [일반 사슬](generic-chaining.md)
 
 #statistics #probability #machine_learning
