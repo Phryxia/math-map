@@ -103,7 +103,7 @@ graph TD
 
 ## 회귀와 모형 선택
 
-먼저 읽을 갈래: 추정. 먼저 읽을 것: 내적 공간(선형대수 개관). 시작 문서: [선형회귀](linear-regression.md).
+먼저 읽을 갈래: 추정. 먼저 읽을 것: 내적 공간(선형대수 개관), [Blackwell 접근 가능성 정리](blackwell-approachability.md)(최적화 개관). 시작 문서: [선형회귀](linear-regression.md).
 
 - [선형회귀](linear-regression.md): 정규방정식과 사영으로 적은 최소제곱 추정, Gauss–Markov 정리
   - [재귀 최소제곱](recursive-least-squares.md): 관측이 하나 올 때마다 예측 오차와 이득으로 최소제곱 추정값을 고치는 계산, Sherman–Morrison 공식으로 보이는 일괄 최소제곱과의 동치, 초기값과 능형회귀, 망각 인자와 추적, 공분산 폭주
@@ -139,6 +139,7 @@ graph TD
 - [교차검증](cross-validation.md): 적합에 쓰지 않은 조각으로 오차를 재는 절차, 선형 적합에서의 닫힌 꼴
 - [정보 기준](information-criteria.md): 로그가능도에 모수 개수의 벌점을 더해 모형을 비교하는 양, 벌점의 크기에서 갈리는 두 기준
 - [적정 점수 규칙](proper-scoring-rules.md): 참 분포를 그대로 예측할 때 기대 손실이 가장 작은 손실, 로그 점수와 Brier 점수, 볼록 함수와 Bregman 발산에 의한 표현, 로그 점수의 국소성
+  - [보정된 예보](calibrated-forecasting.md): 예보값마다 실제 빈도가 예보값에 가까워지는 성질, 결정적 예보를 거스르는 결과열, 격자 위의 무작위 예보와 Foster–Vohra 정리, Brier 점수의 보정과 분해능 분해
 - [일반화 Procrustes 분석](generalized-procrustes-analysis.md): 표지점 배치들의 위치, 크기, 회전을 맞추어 겹치고 평균 모양을 구하는 교대 반복, Procrustes 거리, 평면 모양 공간 CPᵐ⁻²
 
 ## 잠재변수 모형

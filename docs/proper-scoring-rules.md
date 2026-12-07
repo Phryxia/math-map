@@ -86,6 +86,6 @@ Bernardo 는 다음을 증명했다. 결과가 셋 이상일 때 국소적이고
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [보정된 예보](calibrated-forecasting.md)
 
 #statistics #probability #information_theory
