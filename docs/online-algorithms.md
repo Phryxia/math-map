@@ -71,5 +71,6 @@ $$
 ## 더 알아보기
 
 - [목록 갱신 문제](list-update-problem.md)
+- [k 서버 문제](k-server-problem.md)
 
 #algorithms #computation #probability
