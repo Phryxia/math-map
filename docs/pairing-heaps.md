@@ -130,6 +130,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [순위 짝짓기 힙](rank-pairing-heaps.md)
 
 #data_structures #algorithms #graph_theory
