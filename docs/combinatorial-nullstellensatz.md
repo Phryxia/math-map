@@ -117,5 +117,6 @@ $x_i\ne 0$ 인 첨자의 집합을 $I$ 라 하면 $P_2(x)=0$ 에서 $\lvert I\rv
 
 - [유한체 Kakeya 집합](finite-field-kakeya-sets.md)
 - [목록 색칠](list-coloring.md)
+- [Davenport 상수](davenport-constant.md)
 
 #combinatorics #algebra #number_theory #graph_theory
