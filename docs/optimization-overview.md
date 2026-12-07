@@ -190,6 +190,7 @@ graph TD
 - [Shapley 값](shapley-value.md): 모든 도착 순서에서 늘린 가치를 평균한 협력 게임의 배분, 네 공리에 의한 유일성과 Harsanyi 배당, Bondareva–Shapley 의 핵 조건과 볼록 게임의 핵, 투표 권력 지수와 SHAP
   - [Banzhaf 지수](banzhaf-index.md): 다른 사람이 동전으로 찬반을 정할 때 내 표가 결과를 가르는 확률, Shapley–Shubik 지수와의 가중치 차이, Dubey–Shapley 특징짓기, 권력이 없는 의석과 Penrose 제곱근 법칙
   - [Nucleolus](nucleolus.md): 연합의 불만을 큰 것부터 사전식으로 최소화한 배분, Schmeidler 의 존재와 유일성, 핵 안의 위치, 선형계획의 열, Talmud 의 파산 분배
+  - [von Neumann–Morgenstern 안정 집합](von-neumann-morgenstern-stable-sets.md): 서로 지배하지 않고 밖의 전가를 모두 지배하는 전가들의 집합, 다수결 게임의 대칭 안정 집합과 차별적 안정 집합, 핵의 포함과 유일성, 볼록 게임, 안정 집합이 없는 Lucas 의 10 인 게임
 - [Nash 협상 해](nash-bargaining-solution.md): 결렬점보다 더 얻는 이득의 곱을 최대로 하는 합의안, 네 공리에 의한 유일성과 여분의 반분, Kalai–Smorodinsky 해, Rubinstein 의 번갈아 제안하기와 할인이 사라지는 극한
 - [Fisher 시장](fisher-markets.md): 예산을 가진 사람들이 나눌 수 있는 물건을 사는 시장의 균형 가격, 예산을 가중치로 한 로그 효용 합의 볼록 계획과 Eisenberg–Gale 정리, 균형 가격의 유일성, 같은 예산의 경쟁 균형의 선망 없음, 비례 반응 동역학
   - [Walras 균형](walrasian-equilibrium.md): 서로 가진 물건을 바꾸는 교환 경제에서 초과수요를 0 으로 만드는 가격, Walras 법칙, Brouwer 고정점에 의한 Arrow–Debreu 존재 정리, 제1·제2 후생 정리, 총대체재의 유일성과 안정성, Scarf 의 불안정 예
