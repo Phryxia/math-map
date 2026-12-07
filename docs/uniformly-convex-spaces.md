@@ -64,7 +64,7 @@ $\Vert f\Vert\_p,\Vert g\Vert\_p\le1$ 과 $\Vert f-g\Vert\_p\ge\varepsilon$ 을 
 
 Milman–Pettis 정리(Milman–Pettis theorem). 균일 볼록 Banach 공간은 [반사 공간](reflexive-spaces.md)이다.[^2]
 
-증명의 요지. $J$ 를 표준 매장(canonical embedding), $\varphi\in X^{\ast\ast}$ 를 $\Vert\varphi\Vert=1$ 인 원소로 잡는다. Goldstine 정리(Goldstine's theorem)로 $J$ 가 보낸 단위구는 $X^{\ast\ast}$ 의 단위구에서 약 $\ast$ 위상(weak-∗ topology)으로 조밀하다. 이 위상의 성질은 [Banach–Alaoglu 정리](banach-alaoglu.md)가 다룬다. $\varphi$ 의 약 $\ast$ 근방에 든 $J(x)$ 두 개를 잡으면 균일 볼록성이 $\Vert x-y\Vert$ 를 작게 묶으므로, 근방을 좁혀 가며 얻은 점들이 Cauchy 열을 이루고 그 극한 $x\_0$ 이 $J(x\_0)=\varphi$ 를 만족한다.
+증명의 요지. $J$ 를 표준 매장(canonical embedding), $\varphi\in X^{\ast\ast}$ 를 $\Vert\varphi\Vert=1$ 인 원소로 잡는다. [Goldstine 정리](goldstine-theorem.md)로 $J$ 가 보낸 단위구는 $X^{\ast\ast}$ 의 단위구에서 약 $\ast$ 위상(weak-∗ topology)으로 조밀하다. 이 위상의 성질은 [Banach–Alaoglu 정리](banach-alaoglu.md)가 다룬다. $\varphi$ 의 약 $\ast$ 근방에 든 $J(x)$ 두 개를 잡으면 균일 볼록성이 $\Vert x-y\Vert$ 를 작게 묶으므로, 근방을 좁혀 가며 얻은 점들이 Cauchy 열을 이루고 그 극한 $x\_0$ 이 $J(x\_0)=\varphi$ 를 만족한다.
 
 ## 최근접점의 유일성
 

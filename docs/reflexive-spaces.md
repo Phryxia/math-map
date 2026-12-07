@@ -89,5 +89,6 @@ Banach 공간 $X$ 가 반사적인 것과, 모든 $f\in X^\ast$ 가 닫힌 단�
 
 - [균일 볼록 공간](uniformly-convex-spaces.md)
 - [James 기저 정리](james-basis-theorem.md)
+- [Goldstine 정리](goldstine-theorem.md)
 
 #functional_analysis #analysis #topology #linear_algebra
