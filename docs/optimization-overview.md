@@ -191,6 +191,7 @@ graph TD
   - [곱셈 가중치 절차](multiplicative-weights.md): 누적 손실의 지수로 가중치를 두는 온라인 절차, $O(\sqrt{T\log n})$ 후회 상한과 선형계획 근사해
     - [Fixed Share](fixed-share.md): 매 회 가중치의 일부를 고르게 나누어 최선의 조언자가 바뀌어도 따라가는 규칙, 전환하는 비교 대상과 추적 후회, Markov 사전분포의 혼합, k 번 전환에 대한 후회 상한
     - [섭동된 선도자 따르기](follow-the-perturbed-leader.md): 손실 합에 무작위 섭동을 더한 뒤 최솟값을 고르는 규칙, 선도자 되기 보조정리와 Kalai–Vempala 의 √T 후회, Gumbel 섭동과 Hedge 의 일치, 선형 최소화 신탁만 쓰는 온라인 최단경로
+    - [배증 기법](doubling-trick.md): 길이가 두 배씩 느는 구간마다 규칙을 다시 시작해 회차 수를 모르는 채로 제곱근 규모 후회를 지키는 방법
   - [후회 맞추기](regret-matching.md): 행동마다 쌓인 양의 후회에 비례해 고르는 규칙, 매개변수 없는 √((m−1)T) 외부 후회 상한, Hart–Mas-Colell 절차와 상관균형으로의 수렴, 후회 맞추기+ 와 CFR
   - [교환 후회](swap-regret.md): 고른 행동마다 바꿀 행동을 따로 정해 얻었을 이득, 외부 후회와 내부 후회의 사이, 모두가 줄이면 상관균형, 외부 후회 절차 m 개와 정상분포로 만드는 Blum–Mansour 환원
 - [Shapley 값](shapley-value.md): 모든 도착 순서에서 늘린 가치를 평균한 협력 게임의 배분, 네 공리에 의한 유일성과 Harsanyi 배당, Bondareva–Shapley 의 핵 조건과 볼록 게임의 핵, 투표 권력 지수와 SHAP
