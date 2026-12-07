@@ -83,5 +83,6 @@ $h\_i(x)=h(x)+i\thinspace g(x) \bmod m$ 처럼 함수 두 개 $h,g$ 로 $k$ 개�
 ## 더 알아보기
 
 - [뻐꾸기 필터](cuckoo-filters.md)
+- [몫 필터](quotient-filter.md)
 
 #data_structures #algorithms #probability
