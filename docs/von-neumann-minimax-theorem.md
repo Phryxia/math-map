@@ -107,6 +107,7 @@ $f(x,y)=x^\top Ay$ 와 두 단체를 넣으면 von Neumann 정리다. 연속 게
 
 - [Yao 최소최대 원리](yao-minimax-principle.md)
 - [확률 게임](stochastic-games.md)
+- [Blackwell 접근 가능성 정리](blackwell-approachability.md)
 - [AdaBoost](adaboost.md)
 
 #optimization #algorithms #complexity
