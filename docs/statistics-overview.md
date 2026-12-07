@@ -92,6 +92,7 @@ graph TD
 - [경쟁 위험](competing-risks.md): 여러 원인 가운데 하나로 끝나는 자료, 원인별 위험률과 누적 발생 함수, Aalen–Johansen 추정량, 다른 원인을 중도절단으로 다룬 Kaplan–Meier 값의 치우침
 - [로그순위 검정](log-rank-test.md): 사망 시각마다 위험집합으로 구한 기대 사망 수와 실제 수의 차를 더한 두 집단 비교, 시각별 2×2 표의 초기하분포, martingale 표현, 가중 판본과 비례위험에서의 검정력
 - [Cox 비례위험 모형](cox-proportional-hazards.md): 기준 위험률은 그대로 두고 공변량이 곱하는 위험비만 추정하는 회귀, 부분가능도, 점수가 로그순위 통계량과 같다는 것, Breslow 추정량과 비례위험 가정의 확인
+  - [Schoenfeld 잔차](schoenfeld-residuals.md): 사망 시각마다 사망자의 공변량에서 위험집합의 가중 평균을 뺀 잔차, 합과 조건부 평균이 0, 척도 잔차의 평균이 시간에 따른 계수를 따르는 것, Grambsch–Therneau 비례위험 검정
 - [Weibull 분포](weibull-distribution.md): 위험률이 나이의 거듭제곱인 수명 분포, 지수분포의 거듭제곱 변환, 최솟값 안정성과 약한 고리 극한, Weibull 그림. 확률 개관의 극값 분포를 먼저 읽는다
 - [가속 수명 모형](accelerated-failure-time.md): 공변량이 수명에 곱하는 시간비를 추정하는 모수 회귀, 극값·정규·로지스틱 오차와 Weibull·로그정규·로그로지스틱 수명, 중도절단 가능도, 비례위험이기도 한 유일한 경우인 Weibull 분포
 - [취약성 모형](frailty-models.md): 관찰하지 않은 개인차를 위험에 곱한 Cox 모형, 살아남은 사람의 구성 변화로 줄어드는 집단 위험률, 감마 취약성과 위험비의 희석, 공유 취약성과 Clayton 모형, 조건부 평균에 의한 추정
