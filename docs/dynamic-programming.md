@@ -108,8 +108,8 @@ Bellman 방정식은 원래 동적 계획법에서 나온 식이고, 유한 시�
 - [편집 거리](edit-distance.md)
 - [배낭 문제](knapsack-problem.md)
 - [행렬 연쇄 곱셈](matrix-chain-multiplication.md)
-- [구간 스케줄링](interval-scheduling.md)
 - [탐욕 알고리즘](greedy-algorithms.md)
+- [구간 스케줄링](interval-scheduling.md)
 
 ### 상태 공간의 확장
 

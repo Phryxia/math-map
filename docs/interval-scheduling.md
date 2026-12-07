@@ -79,6 +79,7 @@ $p(j)$ 는 이진 탐색으로 구하므로 전체가 $O(n\log n)$ 시간이다[
 
 - [구간 그래프](interval-graphs.md)
 - [동적 계획법](dynamic-programming.md)
+- [탐욕 알고리즘](greedy-algorithms.md)
 
 ## 더 알아보기
 

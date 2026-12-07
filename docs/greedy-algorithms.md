@@ -62,6 +62,7 @@
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [구간 스케줄링](interval-scheduling.md)
+- [Huffman 부호](huffman-coding.md)
 
 #algorithms #computation #optimization

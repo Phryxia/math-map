@@ -68,7 +68,7 @@ graph TD
 
 ## Shannon 의 부호화 정리
 
-먼저 읽을 갈래: 부호의 구성. 먼저 읽을 것: [Voronoi 도형](voronoi-diagrams.md)(계산 개관). 시작 문서: [무손실 부호화 정리](source-coding.md).
+먼저 읽을 갈래: 부호의 구성. 먼저 읽을 것: [Voronoi 도형](voronoi-diagrams.md), [탐욕 알고리즘](greedy-algorithms.md)(계산 개관). 시작 문서: [무손실 부호화 정리](source-coding.md).
 
 - [무손실 부호화 정리](source-coding.md) — 평균 부호 길이의 하한이 엔트로피이고 그 하한에 임의로 가까이 갈 수 있다
   - [Huffman 부호](huffman-coding.md) — 확률이 가장 작은 두 기호를 합치기를 되풀이해 평균 길이가 최소인 접두부호를 만든다. 교환 논증에 의한 최적성과 정준 부호
