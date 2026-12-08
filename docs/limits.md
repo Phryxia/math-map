@@ -102,5 +102,6 @@ $$
 - [생성함수](generating-functions.md)
 - [큰 수의 법칙](law-of-large-numbers.md)
 - [Fekete 보조정리](fekete-lemma.md)
+- [Stolz–Cesàro 정리](stolz-cesaro-theorem.md)
 
 #analysis #topology #algorithms
