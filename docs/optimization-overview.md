@@ -161,7 +161,7 @@ graph TD
 
 ## 게임과 균형
 
-먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Brouwer 고정점 정리](brouwer-fixed-point.md)(위상 개관), [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관), [Bayes 정리](bayes.md)(확률 개관), [Jensen 부등식](jensen-inequality.md)(확률 개관), [동적 계획법](dynamic-programming.md)(계산 개관), [Markov 결정 과정](markov-decision-process.md)(확률 개관), [최상위 거래 순환](top-trading-cycles.md)(그래프 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
+먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Brouwer 고정점 정리](brouwer-fixed-point.md)(위상 개관), [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관), [Bayes 정리](bayes.md)(확률 개관), [Jensen 부등식](jensen-inequality.md)(확률 개관), [할당 문제](assignment-problem.md)(그래프 개관), [동적 계획법](dynamic-programming.md)(계산 개관), [Markov 결정 과정](markov-decision-process.md)(확률 개관), [최상위 거래 순환](top-trading-cycles.md)(그래프 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
 
 - [Nash 균형](nash-equilibrium.md): 전략형 게임의 혼합전략 균형, 고정점 논증과 minimax 값, 계산의 복잡도
   - [부분게임 완전 균형](subgame-perfect-equilibrium.md): 차례로 두는 게임에서 모든 부분게임에 균형인 전략 조합, 역진 귀납과 Kuhn 정리, 한 번 이탈 원리, Zermelo 정리, 최후통첩 게임과 Stackelberg 경쟁
@@ -213,6 +213,7 @@ graph TD
     - [쌍 안정성](pairwise-stability.md): 혼자 연결을 끊거나 둘이 함께 연결을 맺어 이득을 보는 사람이 없는 망, 연결 모형의 효율적인 망(완전그래프, 별, 빈 망), 비용이 직접 이득보다 크면 효율적인 별이 유지되지 않는 어긋남, 배분 규칙으로 맞출 수 없다는 Jackson–Wolinsky 정리
     - [Bala–Goyal 망 형성 모형](bala-goyal-model.md): 혼자 비용을 내고 거는 연결로 정보를 받는 게임, 일방 흐름의 엄격한 Nash 망인 바퀴와 양방 흐름의 중심이 비용을 내는 별, 효율적인 나무와 빈 망의 어긋남, 관성 있는 최적반응 동역학의 수렴
   - [Owen 값](owen-value.md): 같은 무리의 참가자가 붙어서 오는 도착 순서만 평균한 Shapley 값, 무리 몫의 합이 몫 게임의 Shapley 값이라는 것, 효율성과 두 층의 대칭성에 의한 유일성, 정당 투표와 두 단계 비용 분담
+  - [할당 게임](assignment-game.md): 사는 사람과 파는 사람이 짝지어 이득을 돈으로 나누는 협력 게임, 핵과 할당 문제의 쌍대 최적해, 격자 구조와 양쪽에 가장 유리한 점, 한계 기여와 VCG, 오름 경매와 경쟁 균형
 - [Nash 협상 해](nash-bargaining-solution.md): 결렬점보다 더 얻는 이득의 곱을 최대로 하는 합의안, 네 공리에 의한 유일성과 여분의 반분, Kalai–Smorodinsky 해, Rubinstein 의 번갈아 제안하기와 할인이 사라지는 극한
 - [Fisher 시장](fisher-markets.md): 예산을 가진 사람들이 나눌 수 있는 물건을 사는 시장의 균형 가격, 예산을 가중치로 한 로그 효용 합의 볼록 계획과 Eisenberg–Gale 정리, 균형 가격의 유일성, 같은 예산의 경쟁 균형의 선망 없음, 비례 반응 동역학
   - [Walras 균형](walrasian-equilibrium.md): 서로 가진 물건을 바꾸는 교환 경제에서 초과수요를 0 으로 만드는 가격, Walras 법칙, Brouwer 고정점에 의한 Arrow–Debreu 존재 정리, 제1·제2 후생 정리, 총대체재의 유일성과 안정성, Scarf 의 불안정 예

@@ -172,5 +172,6 @@ function shapleySample(n, v, m) {
 - [Nucleolus](nucleolus.md)
 - [von Neumann–Morgenstern 안정 집합](von-neumann-morgenstern-stable-sets.md)
 - [Debreu–Scarf 정리](debreu-scarf-theorem.md)
+- [할당 게임](assignment-game.md)
 
 #optimization #combinatorics #machine_learning

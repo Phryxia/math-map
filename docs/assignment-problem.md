@@ -120,5 +120,6 @@ $$
 
 - [병목 할당 문제](bottleneck-assignment-problem.md)
 - [이차 할당 문제](quadratic-assignment-problem.md)
+- [할당 게임](assignment-game.md)
 
 #graph_theory #optimization #combinatorics
