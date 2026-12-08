@@ -48,7 +48,7 @@
 
 ## 한계
 
-- 계시 원리는 원래 메커니즘의 균형 하나를 직접 메커니즘의 정직한 균형 하나로 옮길 뿐이다. 직접 메커니즘에는 정직하지 않은 다른 균형이 있을 수 있고, 그 균형의 결과는 원래 메커니즘의 어느 균형과도 다를 수 있다. 모든 균형이 같은 결과를 내도록 하는 문제를 완전 구현(full implementation)이라 하고, [Nash 균형](nash-equilibrium.md)에서 완전 구현이 가능하려면 Maskin 단조성(Maskin monotonicity)이 필요하다[^3].
+- 계시 원리는 원래 메커니즘의 균형 하나를 직접 메커니즘의 정직한 균형 하나로 옮길 뿐이다. 직접 메커니즘에는 정직하지 않은 다른 균형이 있을 수 있고, 그 균형의 결과는 원래 메커니즘의 어느 균형과도 다를 수 있다. 모든 균형이 같은 결과를 내도록 하는 문제를 완전 구현(full implementation)이라 한다. [Nash 균형](nash-equilibrium.md)으로 완전 구현하는 [Nash 구현](nash-implementation.md)이 가능하려면 Maskin 단조성(Maskin monotonicity)이 필요하다[^3].
 - 설계자가 신고를 받은 뒤 규칙을 바꾸지 않는다고 약속할 수 있어야 한다. 직관 절의 새 규칙에서 경매인은 신고된 가치를 알고도 그 절반만 받아야 한다.
 - 유형 전체를 신고하게 하므로 유형이 크면 신고가 길어진다. [조합 경매](combinatorial-auctions.md)에서 물건 $k$ 개의 모든 묶음에 값을 매기는 유형은 $2^k-1$ 개의 수다.
 
@@ -72,6 +72,7 @@
 ## 더 알아보기
 
 - [선별](screening.md)
+- [Nash 구현](nash-implementation.md)
 - [Myerson–Satterthwaite 정리](myerson-satterthwaite-theorem.md)
 
 #optimization #probability
