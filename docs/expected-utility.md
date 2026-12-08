@@ -114,5 +114,6 @@ $u(w)=\sqrt w$ 에서 재산 $100$ 에 $\pm 10$ 의 동전 내기를 더하면 �
 - [도덕적 해이](moral-hazard.md)
 - [확률 지배](stochastic-dominance.md)
 - [전망 이론](prospect-theory.md)
+- [모호성 회피](ambiguity-aversion.md)
 
 #optimization #probability
