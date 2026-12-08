@@ -85,5 +85,6 @@ Strassen 정리(Strassen's theorem)는 다음이다. [실수](real-numbers.md) �
 
 - [Skorokhod 표현정리](skorokhod-representation.md)
 - [Markov 연쇄의 혼합시간](mixing-time.md)
+- [확률 지배](stochastic-dominance.md)
 
 #probability #measure_theory #statistics
