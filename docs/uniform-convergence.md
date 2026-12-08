@@ -98,7 +98,7 @@ $$
 
 ## 미분과의 관계
 
-균등수렴은 미분을 보존하지 않는다. $f_n(x)=\sin(nx)/n$ 은 0 으로 균등수렴하지만 도함수 $\cos(nx)$ 는 어디에서도 수렴하지 않는다. Weierstrass 함수는 매끄러운 함수들의 균등극한이면서 어디에서도 미분불가능하다.
+균등수렴은 미분을 보존하지 않는다. $f_n(x)=\sin(nx)/n$ 은 0 으로 균등수렴하지만 도함수 $\cos(nx)$ 는 어디에서도 수렴하지 않는다. [Weierstrass 함수](weierstrass-function.md)는 매끄러운 함수들의 균등극한이면서 어디에서도 미분불가능하다.
 
 올바른 정리는 도함수 쪽에 균등수렴을 요구한다.
 
@@ -172,6 +172,7 @@ Dini 정리(Dini's theorem)는 다음이다. $K$ 가 콤팩트, $f_n$ 과 $f$ �
 - [Stone–Weierstrass 정리](stone-weierstrass.md)
 - [Egorov 정리](egorov-theorem.md)
 - [공간 채움 곡선](space-filling-curves.md)
+- [Weierstrass 함수](weierstrass-function.md)
 
 ### 복소해석
 
