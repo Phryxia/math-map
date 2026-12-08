@@ -90,6 +90,7 @@ $$
 ## 더 알아보기
 
 - [Euler–Mascheroni 상수](euler-mascheroni-constant.md)
+- [Abel–Dini 정리](abel-dini-theorem.md)
 - [Cauchy 응집 판정](cauchy-condensation-test.md)
 
 #analysis #number_theory

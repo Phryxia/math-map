@@ -87,6 +87,7 @@ graph TD
 - [급수의 수렴판정](series-convergence.md): 비교, 비율, 근, 적분, 교대급수 판정과 재배열
   - [조화급수](harmonic-series.md): 자연수 역수의 합, 책 쌓기와 묶음으로 보이는 발산, 로그 증가와 Euler–Mascheroni 상수, 정수가 아닌 조화수, 교대 조화급수와 소수 역수의 합
     - [Cauchy 응집 판정](cauchy-condensation-test.md): 감소하는 양수 급수의 수렴을 2 의 거듭제곱 번째 항만으로 정하는 판정, 거듭제곱과 로그가 붙은 급수의 경계, 단조성이 빠질 때의 반례
+    - [Abel–Dini 정리](abel-dini-theorem.md): 발산하는 양수 급수의 항을 부분합으로 나눈 급수도 발산하고 부분합의 1+ε 제곱으로 나누면 수렴한다는 정리, 꼬리합으로 본 수렴 급수 쪽, 가장 느리게 발산하는 급수가 없다는 비교의 한계
   - [Abel 합산 공식](abel-summation.md): 곱의 합을 부분합과 이웃한 항의 차로 바꿔 쓰는 등식, Dirichlet 판정법과 조화합의 점근식
   - [Raabe 판정](raabe-test.md): 이웃한 항의 비가 1 로 갈 때 그 비가 1 에서 벗어나는 빠르기로 수렴을 정하는 판정, Gauss 판정과 평면 무작위 걷기의 재귀성
     - [Kummer 판정](kummer-test.md): 고른 양수열과 항의 비를 섞은 값의 부호로 정하는 판정, 비율판정과 Raabe 판정과 Bertrand 판정이 나오는 자리, Gauss 판정의 증명, 모든 급수를 판정하는 수열
