@@ -99,5 +99,6 @@ $$
 ## 더 알아보기
 
 - [Kronecker 보조정리](kronecker-lemma.md)
+- [Euler 변환](euler-transform.md)
 
 #analysis #functional_analysis
