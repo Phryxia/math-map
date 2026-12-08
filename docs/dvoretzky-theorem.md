@@ -34,7 +34,7 @@ $\varepsilon\gt 0$ 일 때 노름 공간 $X$ 의 부분공간 $E$ 가 $d(E,\ell\
 
 모든 $\varepsilon\gt 0$ 에 대해 상수 $c(\varepsilon)\gt 0$ 이 있어, 모든 $n$ 차원 노름 공간은 차원이 $k\ge c(\varepsilon)\log n$ 인 $(1+\varepsilon)$-Euclid 부분공간을 갖는다[^1]. Dvoretzky 가 1961 년에 증명했다.
 
-Milman 은 직관 절의 측도 집중 논법으로 $c(\varepsilon)=c\thinspace\varepsilon^2/\log(1/\varepsilon)$ 을 얻었고[^2], Gordon 은 [Gauss 과정](gaussian-processes.md)의 비교 부등식으로 $c\thinspace\varepsilon^2$ 을 얻었다[^3].
+Milman 은 직관 절의 측도 집중 논법으로 $c(\varepsilon)=c\thinspace\varepsilon^2/\log(1/\varepsilon)$ 을 얻었고[^2], Gordon 은 [Gauss 과정](gaussian-processes.md)의 비교 부등식인 [Gordon 부등식](gordon-inequality.md)으로 $c\thinspace\varepsilon^2$ 을 얻었다[^3].
 
 ## Milman 의 차원 공식
 

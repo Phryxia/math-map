@@ -142,6 +142,7 @@ graph TD
   - [Gärtner–Ellis 정리](gartner-ellis.md): 독립 없이 쓰는 대편차 원리, 적률생성함수 극한의 미분가능성과 Markov 연쇄의 시간평균
 - [Gauss 과정](gaussian-processes.md): 평균함수와 공분산핵으로 결정되는 과정, 조건부분포의 닫힌 형태
   - [Slepian 보조정리](slepian-lemma.md): 분산이 같으면 상관이 작은 정규분포 벡터의 최댓값이 더 크다는 비교, Sudakov–Fernique 부등식과 Gauss 보간, 덮개수로 쓴 Sudakov 하한, Gauss 행렬 노름의 √m + √n
+    - [Gordon 부등식](gordon-inequality.md): 행마다 최댓값을 취한 뒤 최솟값을 취한 정규분포 양의 비교, 가장 작은 특이값의 평균 √m−√n 이상, Gauss 폭과 그물 통과 정리, 압축 센싱의 측정 수
 - [Hellinger 거리](hellinger-distance.md): 확률의 제곱근 벡터 사이의 거리, 곱분포에서 곱이 되는 Bhattacharyya 계수, 전변동거리를 위아래로 누르는 부등식과 n 번 관찰의 표본 수, KL divergence 와 Fisher 정보와의 관계
 
 ## 조건부 구조와 이산시간 확률과정

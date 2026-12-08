@@ -100,8 +100,8 @@ $$
 # 활용
 
 - Gauss 과정의 유계성. Sudakov 하한과 Dudley 적분이 $\mathbb E\sup X_u$ 를 덮개수로 위아래에서 누르고, 두 한계의 간격을 메운 것이 Talagrand 의 [일반 사슬](generic-chaining.md)이다.
-- 무작위 행렬. Gordon 은 같은 보간으로 최소최대 꼴의 비교 부등식을 증명했고[^5], 여기서 $m\ge n$ 일 때 가장 작은 특이값의 평균이 $\sqrt m-\sqrt n$ 이상이라는 것이 나온다[^4]. [Marchenko–Pastur 법칙](marchenko-pastur.md)의 지지 구간 끝점 $(\sqrt m\pm\sqrt n)^2$ 과 같은 값이다.
-- 압축 센싱. [압축 센싱](compressed-sensing.md)에서 무작위 측정 행렬의 영공간이 희소 벡터를 피하는 데 필요한 측정 수를 Gordon 부등식으로 계산한다.
+- 무작위 행렬. Gordon 은 같은 보간으로 최소최대 꼴의 비교 부등식인 [Gordon 부등식](gordon-inequality.md)을 증명했고[^5], 여기서 $m\ge n$ 일 때 가장 작은 특이값의 평균이 $\sqrt m-\sqrt n$ 이상이라는 것이 나온다[^4]. [Marchenko–Pastur 법칙](marchenko-pastur.md)의 지지 구간 끝점 $(\sqrt m\pm\sqrt n)^2$ 과 같은 값이다.
+- 압축 센싱. [압축 센싱](compressed-sensing.md)에서 무작위 측정 행렬의 영공간이 희소 벡터를 피하는 데 필요한 측정 수를 Gordon 부등식의 그물 통과 정리로 계산한다.
 - [Gauss 등주부등식](gaussian-isoperimetric-inequality.md)과의 대비. 그 부등식은 최댓값이 평균에서 벗어날 확률을, 비교 부등식은 평균 자체를 다룬다.
 
 [^1]: D. Slepian, "The one-sided barrier problem for Gaussian noise", Bell System Technical Journal 41 (1962), 463–501.
@@ -118,6 +118,7 @@ $$
 
 ## 더 알아보기
 
+- [Gordon 부등식](gordon-inequality.md)
 - [일반 사슬](generic-chaining.md)
 
 #probability #analysis #statistics
