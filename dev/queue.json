@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T16:50:05.010Z",
-  "nextSeq": 3741,
+  "savedAt": "2026-12-08T20:59:10.770Z",
+  "nextSeq": 3743,
   "items": [
     {
       "id": "cce08f87",
@@ -4628,20 +4628,20 @@
       "seq": 3736
     },
     {
-      "id": "583377fb",
-      "title": "Kummer 판정",
-      "priority": 10,
-      "note": "analysis. raabe-test 아래. 양수열 p_n 을 골라 p_n a_n/a_{n+1} - p_{n+1} 의 하극한이 양수면 수렴, sum 1/p_n 이 발산하고 그 값이 끝내 0 이하면 발산. p_n=1 이 비율판정, p_n=n 이 Raabe 판정, p_n=n log n 이 Bertrand 판정이 되는 것과 Gauss 판정의 증명. 2026-12-08 회차에 제목, 헤딩, 원어로 저장소에 없음을 확인했다.",
-      "createdAt": "2026-12-08T08:52:10.059Z",
-      "seq": 3737
-    },
-    {
       "id": "606c9096",
       "title": "riemann-rearrangement-theorem 의 후속: Sierpiński 재배열 정리",
       "priority": 10,
       "note": "#analysis. 부모 riemann-rearrangement-theorem. 양의 항만 재배열해 원래 합 이하의 값을 얻는 Sierpiński(1910) 정리와 재배열할 수 있는 번호 집합을 제한했을 때 얻는 합의 집합. 2026-12-08 확인: 저장소에 문서도 절도 없다.",
       "createdAt": "2026-12-08T12:51:42.734Z",
       "seq": 3738
+    },
+    {
+      "id": "1914ab23",
+      "title": "Perron 적분",
+      "priority": 10,
+      "note": "#analysis #measure_theory. 부모 henstock-kurzweil-integral 과 dini-derivatives. 위 함수(major function)와 아래 함수(minor function)를 하계 Dini 도함수로 정의하고 둘 사이를 좁혀 적분을 정의하는 방법, Henstock–Kurzweil 적분과 같은 값이 된다는 정리. 2026-12-08 회차에 제목, 헤딩, 원어로 저장소에 없음을 확인했다(두 부모 문서의 활용 절에 이름만 있다).",
+      "createdAt": "2026-12-08T20:57:47.068Z",
+      "seq": 3741
     },
     {
       "id": "dfb3e493",
