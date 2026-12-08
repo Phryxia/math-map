@@ -132,7 +132,7 @@ $$
 
 - 포커. Bowling 등은 CFR+ 로 두 사람 고정 베팅 Texas Hold'em 의 근사 균형을 계산했고, 이 전략을 아는 상대가 최선으로 응해도 한 판에 $0.001$ 빅 블라인드(big blind) 미만만 더 딸 수 있다[^4].
 - [Blackwell 접근 가능성 정리](blackwell-approachability.md). 정보집합마다의 후회 벡터가 음의 직교 영역으로 다가가게 하는 전략이 후회 맞추기이고, CFR 은 이것을 정보집합마다 따로 쓴다.
-- 영합 게임의 균형 계산. 정보집합 수가 많아 선형계획으로 풀 수 없는 불완전 정보 게임에서 근사 균형을 얻는 주된 방법이다.
+- 영합 게임의 균형 계산. 정보집합 수가 많아 [열 형식](sequence-form.md)의 선형계획으로도 풀 수 없는 불완전 정보 게임에서 근사 균형을 얻는 주된 방법이다.
 
 [^1]: M. Zinkevich, M. Johanson, M. Bowling, C. Piccione, "Regret minimization in games with incomplete information", Advances in Neural Information Processing Systems 20 (2007), 1729–1736
 [^2]: O. Tammelin, "Solving large imperfect information games using CFR+", arXiv:1407.5042 (2014)
