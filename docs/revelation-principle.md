@@ -71,6 +71,7 @@
 
 ## 더 알아보기
 
+- [선별](screening.md)
 - [Myerson–Satterthwaite 정리](myerson-satterthwaite-theorem.md)
 
 #optimization #probability
