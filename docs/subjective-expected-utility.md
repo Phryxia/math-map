@@ -103,6 +103,7 @@ $\succeq$ 가 $\mu$ 와 $u$ 로 표현되고 $\mu(A)\gt 0$ 이면, $\succeq_A$ �
 # 활용
 
 - [Bayes 추론](bayesian-inference.md). 사전분포를 모수에 대한 주관적 확률로 두는 근거가 Savage 정리이고, 자료를 본 뒤의 갱신은 조건부 선호의 표현에서 나오는 Bayes 정리다.
+- [Dutch book 정리](dutch-book-theorem.md). 선호 대신 사건마다 매긴 내기 값에서 출발해, 반드시 잃는 내기 묶음이 없으려면 그 값이 확률분포여야 함을 보인다. Savage 정리와 함께 주관적 확률의 근거로 쓰인다.
 - [적정 점수 규칙](proper-scoring-rules.md). 주관적 확률을 선택에서 읽어 내는 방법이다. 예보관이 믿는 확률을 그대로 발표하게 하는 채점 규칙으로 $\mu$ 를 묻는다.
 - [de Finetti 정리](de-finetti-theorem.md). 교환 가능한 열에 대한 주관적 확률은 독립 동일분포의 혼합이므로, 주관적 확률만으로 모수와 사전분포가 정의된다.
 - [Bayes 게임](bayesian-games.md). 경기자마다 다른 경기자의 유형에 대한 주관적 확률을 갖고, 이득은 그 확률로 계산한 기대효용이다.
