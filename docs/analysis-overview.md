@@ -306,6 +306,7 @@ graph TD
           - [Hill 영역](hill-regions.md): Jacobi 상수로 갈 수 있는 위치 2Ω ≥ C 와 영속도 곡선, 지구–달의 임계값 C₁ ≈ 3.1883 에서 L₁ 의 목이 열리는 단계, C₁ > C₂ > C₃ > C₄ = 3 − μ + μ², Hill 안정성과 Hill 반지름, Conley 의 목을 지나는 궤도
             - [Lyapunov 궤도](lyapunov-orbits.md): L₁ 과 L₂ 를 둘러싸고 도는 주기 궤도, 지구–달 L₁ 의 선형화 고윳값 ±2.93 과 ±2.33i, 안장과 중심으로 나뉜 에너지, Lyapunov 중심 정리, 목의 궤도를 네 종류로 가르는 Conley 의 분류, 안정·불안정 다양체의 관, halo 궤도
     - [Basel 문제](basel-problem.md): 제곱의 역수의 합이 π²/6 이라는 등식, 사인의 근으로 하는 Euler 의 계산, 코탄젠트 부등식으로 끼우는 증명과 Parseval 등식의 증명
+    - [Viète 무한곱](viete-product.md): 2/π 를 중첩 제곱근의 곱으로 쓰는 등식, 내접 정다각형의 넓이와 배각 공식으로 하는 증명, sin x / x 의 코사인 곱
 - [Padé 근사](pade-approximants.md): 멱급수 계수를 될 수 있는 대로 많이 맞춘 두 다항식의 비, log(1+x) 의 [2/2] 근사가 x = 2 에서 주는 12/11, 분모의 연립방정식과 Padé 표, 유일성, 지수함수의 근사와 대각 근사의 A-안정성, 연분수의 근사분수, de Montessus de Ballore 정리
 - [점근급수](asymptotic-series.md): 수렴을 요구하지 않는 전개와 나머지항 조건, 최적 절단, Watson 보조정리
 - [Euler–Maclaurin 공식](euler-maclaurin.md): 합과 적분의 차이를 도함수 값의 급수로 전개

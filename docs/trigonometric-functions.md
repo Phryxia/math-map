@@ -89,5 +89,6 @@ $x=1$ 에서 오른쪽 급수가 수렴하므로 멱급수의 Abel 정리로 $\p
 - [조화 진동자](harmonic-oscillator.md)
 - [Morley 삼등분선 정리](morley-trisector-theorem.md)
 - [Basel 문제](basel-problem.md)
+- [Viète 무한곱](viete-product.md)
 
 #analysis #complex_analysis
