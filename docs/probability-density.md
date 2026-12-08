@@ -140,5 +140,6 @@ $X$ 가 $\mathbb R^n$ 의 $\lambda$ 측도 $0$ 인 집합에 값을 가지면 $\
 ### 밀도를 쓰는 계산
 
 - [중요도 표집](importance-sampling.md)
+- [핵밀도추정](kernel-density-estimation.md)
 
 #probability #measure_theory #statistics

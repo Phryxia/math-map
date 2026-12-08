@@ -66,7 +66,7 @@ $p$ 개 변수로 [최소제곱 적합](linear-regression.md)을 하면 훈련�
 - [정칙화](regularization.md)의 능형회귀(ridge regression)는 계수를 $0$ 쪽으로 줄여 편향을 들여오고 분산을 줄인다. 벌점의 세기가 위 직관 절의 $c$ 에 해당하고, 벌점이 $0$ 이 아닌 값에서 평균제곱오차가 최소가 된다. 정규 평균이 셋 이상이면 줄이는 배수를 자료에서 정해도 모든 모수에서 오차가 줄고, 그 추정량이 [James–Stein 추정량](james-stein-estimator.md)이다.
 - [교차검증](cross-validation.md)이 재는 것은 두 항과 잡음을 합한 예측오차다. 편향과 분산을 따로 재지 않으므로 어느 쪽이 커서 오차가 큰지는 훈련오차와 함께 보아야 갈린다.
 - 같은 모형을 여러 [붓스트랩](bootstrap.md) 표본에 적합해 평균하는 배깅(bagging)은 편향을 그대로 두고 분산을 줄인다. 예측함수들을 차례로 더해 잔차를 맞추는 부스팅(boosting)은 편향을 줄인다.
-- 핵밀도추정(kernel density estimation)과 국소회귀(local regression)에서 띠폭(bandwidth)을 넓히면 편향이 커지고 분산이 줄어든다. 평균제곱오차를 최소로 하는 띠폭이 두 항의 차수를 맞추는 곳에서 나온다.
+- [핵밀도추정](kernel-density-estimation.md)(kernel density estimation)과 국소회귀(local regression)에서 띠폭(bandwidth)을 넓히면 편향이 커지고 분산이 줄어든다. 평균제곱오차를 최소로 하는 띠폭이 두 항의 차수를 맞추는 곳에서 나온다.
 
 # 연관 문서
 
@@ -78,5 +78,6 @@ $p$ 개 변수로 [최소제곱 적합](linear-regression.md)을 하면 훈련�
 
 - [정칙화](regularization.md)
 - [James–Stein 추정량](james-stein-estimator.md)
+- [핵밀도추정](kernel-density-estimation.md)
 
 #statistics #machine_learning #probability

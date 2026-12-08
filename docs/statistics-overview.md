@@ -135,6 +135,7 @@ graph TD
     - [Ledoit–Wolf 축소 추정](ledoit-wolf-shrinkage.md): 표본공분산을 단위행렬의 배수 쪽으로 줄이는 볼록결합, 자료에서 계산한 최적 비율과 신탁 추정량에 대한 일치성
     - [경험 Bayes](empirical-bayes.md): 사전분포를 관측 전체에서 추정해 쓰는 사후평균, 보험 사고 건수의 Robbins 공식, 정규 관측의 Tweedie 공식, 선택 편향의 보정과 점근 최적성
     - [Stein 비편향 위험 추정](stein-unbiased-risk-estimate.md): 참값을 모르고 관측만으로 평균제곱오차를 불편추정하는 식, Stein 항등식에 의한 증명, 연성 문턱 처리의 문턱 선택, 선형 적합의 Mallows Cp 와 유효 자유도
+  - [핵밀도추정](kernel-density-estimation.md): 표본점마다 넓이 1 인 봉우리를 세워 더한 밀도 추정, 띠폭과 핵, 편향 h²μ₂f″/2 와 분산 fR(K)/(nh), 최적 띠폭 n⁻¹ᐟ⁵ 과 오차 n⁻⁴ᐟ⁵, Silverman 규칙과 Epanechnikov 핵
 - [정칙화](regularization.md): 잔차제곱합에 계수의 크기를 재는 벌점을 더하는 추정, 능형회귀와 라소의 축소와 희소성
 - [교차검증](cross-validation.md): 적합에 쓰지 않은 조각으로 오차를 재는 절차, 선형 적합에서의 닫힌 꼴
 - [정보 기준](information-criteria.md): 로그가능도에 모수 개수의 벌점을 더해 모형을 비교하는 양, 벌점의 크기에서 갈리는 두 기준
