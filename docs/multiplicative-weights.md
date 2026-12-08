@@ -126,6 +126,7 @@ Hedge 판본의 갱신은 [거울 하강법](mirror-descent.md)의 한 경우이
 - [교환 후회](swap-regret.md)
 - [Fixed Share](fixed-share.md)
 - [배증 기법](doubling-trick.md)
+- [집계 알고리즘](aggregating-algorithm.md)
 
 ### 학습 문제
 
