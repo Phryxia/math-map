@@ -66,7 +66,7 @@ $$
 
 ## 행렬식
 
-$H_n$ 은 성분이 $1/(x_i+y_j)$ 꼴인 Cauchy 행렬(Cauchy matrix)에서 $x_i=i$, $y_j=j-1$ 인 경우다. Cauchy 행렬의 [행렬식](determinants.md) 공식에 넣으면 다음이 나온다[^1].
+$H_n$ 은 성분이 $1/(x_i-y_j)$ 꼴인 [Cauchy 행렬](cauchy-matrices.md)에서 $x_i=i$, $y_j=1-j$ 인 경우다. Cauchy 행렬의 [행렬식](determinants.md) 공식에 넣으면 다음이 나온다[^1].
 
 $$
 \det H_n=\frac{c_n^4}{c_{2n}},\qquad c_n=1!\thinspace 2!\cdots(n-1)!

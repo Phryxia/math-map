@@ -82,6 +82,6 @@ $a/(x-c)^j$ 의 원시함수는 $j=1$ 이면 로그, $j\ge 2$ 이면 $(x-c)^{1-j
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Cauchy 행렬](cauchy-matrices.md)
 
 #algebra #analysis #combinatorics
