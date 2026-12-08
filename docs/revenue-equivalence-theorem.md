@@ -94,5 +94,6 @@ $$
 ## 더 알아보기
 
 - [Myerson–Satterthwaite 정리](myerson-satterthwaite-theorem.md)
+- [소모전](war-of-attrition.md)
 
 #optimization #probability
