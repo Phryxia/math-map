@@ -94,6 +94,7 @@ Harsanyi 변환으로 얻은 전략형 게임은 순수전략 $s_i$ 가 유한 �
 ## 더 알아보기
 
 - [공통 지식](common-knowledge.md)
+- [계시 원리](revelation-principle.md)
 - [신호 게임](signaling-games.md)
 
 #optimization #probability
