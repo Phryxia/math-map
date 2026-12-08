@@ -52,7 +52,7 @@ $$
 
 ## 나쁜 조건수
 
-$h_n=1/(n+1)$ 은 $\lbrack 0,1\rbrack$ 위 균등분포의 적률이고, 이 수열의 Hankel 행렬이 Hilbert 행렬(Hilbert matrix) $1/(i+j+1)$ 이다. $5\times 5$ Hilbert 행렬의 조건수는 약 $4.8\times 10^5$ 이고, 크기가 커지면 지수적으로 커진다. 단항식 $1,x,x^2,\dots$ 이 $\lbrack 0,1\rbrack$ 에서 서로 거의 평행해서 생기는 현상이다.
+$h_n=1/(n+1)$ 은 $\lbrack 0,1\rbrack$ 위 균등분포의 적률이고, 이 수열의 Hankel 행렬이 [Hilbert 행렬](hilbert-matrix.md) $1/(i+j+1)$ 이다. $5\times 5$ Hilbert 행렬의 조건수는 약 $4.8\times 10^5$ 이고, 크기가 커지면 지수적으로 커진다. 단항식 $1,x,x^2,\dots$ 이 $\lbrack 0,1\rbrack$ 에서 서로 거의 평행해서 생기는 현상이다.
 
 ## 빠른 곱셈
 
@@ -74,6 +74,6 @@ Hankel 행렬과 벡터의 곱은 두 수열의 합성곱의 일부다. [고속 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Hilbert 행렬](hilbert-matrix.md)
 
 #linear_algebra #combinatorics #analysis

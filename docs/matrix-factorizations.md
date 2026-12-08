@@ -120,7 +120,7 @@ $A\delta x = \delta b$ 에서 $\lVert \delta x\rVert \le \lVert A^{-1}\rVert \lV
 
 조건수가 크면 입력의 작은 오차가 해에서 크게 벌어진다. 위의 $D$ 에서 $b = (1, 0)$ 이면 해는 $x = (1, 0)$ 이다. 우변을 $\delta b = (0, 1/100)$ 만큼 흔들면 해가 $\delta x = (0, 1)$ 만큼 움직여, 상대오차 $1/100$ 이 $1$ 로 커진다. 배율 $100$ 이 $\kappa(D)$ 와 같다.
 
-Hilbert 행렬(Hilbert matrix)은 크기 $n$ 에서 조건수가 지수적으로 커지는 예다.
+[Hilbert 행렬](hilbert-matrix.md)은 크기 $n$ 에서 조건수가 지수적으로 커지는 예다.
 
 ## 수치적 안정성
 
@@ -155,6 +155,7 @@ QR 분해는 직교행렬이 2 노름을 보존하므로 오차를 키우지 않
 ### 오차
 
 - [후방 오차 분석](backward-error-analysis.md)
+- [Hilbert 행렬](hilbert-matrix.md)
 
 ### 직교 변환과 고윳값
 

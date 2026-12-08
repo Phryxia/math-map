@@ -102,6 +102,7 @@ $$
 - [유한 프레임](finite-frames.md)
 - [Schoenberg 정리](schoenberg-theorem.md)
 - [s 단계 공액기울기법](s-step-conjugate-gradient.md)
+- [Hilbert 행렬](hilbert-matrix.md)
 - [등각 직선](equiangular-lines.md)
 
 #linear_algebra #analysis #functional_analysis

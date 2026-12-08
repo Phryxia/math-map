@@ -30,7 +30,7 @@ $$
 H(a,b)=\frac12+\frac13+\frac13+\frac14=\frac{17}{12}
 $$
 
-성분이 $1/(m+n-1)$ 인 행렬을 Hilbert 행렬(Hilbert matrix)이라 한다.
+성분이 $1/(m+n-1)$ 인 행렬을 [Hilbert 행렬](hilbert-matrix.md)이라 한다.
 
 # 성질
 
