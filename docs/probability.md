@@ -118,6 +118,7 @@ $$
 ### 확률의 기초
 
 - [Bayes 정리](bayes.md)
+- [Dutch book 정리](dutch-book-theorem.md)
 - [생일 문제](birthday-problem.md)
 - [투표 정리](ballot-theorem.md)
 - [비추이적 주사위](nontransitive-dice.md)
