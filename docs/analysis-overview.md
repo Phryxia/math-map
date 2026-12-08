@@ -71,6 +71,7 @@ graph TD
   - [Fekete 보조정리](fekete-lemma.md): 부분가법 수열을 n 으로 나눈 극한의 존재와 그 값이 하한이라는 것, 엔트로피와 증가율
   - [Stolz–Cesàro 정리](stolz-cesaro-theorem.md): 두 수열의 비의 극한을 이웃한 항의 차의 비의 극한으로 구하는 정리, Cesàro 평균과 n 제곱근 판본
     - [Silverman–Toeplitz 정리](silverman-toeplitz-theorem.md): 가중평균 행렬이 수렴하는 수열의 극한을 보존할 세 조건, 균등유계성 원리로 보이는 필요성과 Stolz–Cesàro 정리의 유도
+      - [Kronecker 보조정리](kronecker-lemma.md): 항을 번호로 나눈 급수가 수렴하면 평균이 0 으로 간다는 정리, Abel 합산 공식으로 하는 증명과 강한 큰 수의 법칙
 - [연속함수](continuity.md): $\varepsilon\text{-}\delta$ 정의와 열린집합 정의의 동치
   - [중간값 정리](intermediate-value-theorem.md): 구간 위의 연속함수가 두 끝값 사이의 모든 값을 갖는다는 정리, 이분법 증명과 구성적 근사형
     - [Sharkovskii 정리](sharkovskii-theorem.md): 구간 위 연속함수의 주기점이 3, 5, 7, …, 4, 2, 1 의 순서로 서로를 강제한다는 정리, 주기 3 이면 모든 주기, 덮는 구간의 고리로 만드는 주기점

@@ -74,7 +74,7 @@ $\varepsilon_n$ 이 독립 부호이고 $a_n$ 이 [실수](real-numbers.md)열�
 
 # 활용
 
-- [큰 수의 법칙](law-of-large-numbers.md)의 강한 법칙에 대한 Kolmogorov 의 증명은 $X_n$ 을 $n$ 에서 잘라 분산 판정으로 $\sum_n(X_n-\mu)/n$ 의 수렴을 얻고, Kronecker 보조정리(Kronecker's lemma)로 $\frac1n\sum_{k\le n}(X_k-\mu)\to 0$ 을 유도한다.
+- [큰 수의 법칙](law-of-large-numbers.md)의 강한 법칙에 대한 Kolmogorov 의 증명은 $X_n$ 을 $n$ 에서 잘라 분산 판정으로 $\sum_n(X_n-\mu)/n$ 의 수렴을 얻고, [Kronecker 보조정리](kronecker-lemma.md)로 $\frac1n\sum_{k\le n}(X_k-\mu)\to 0$ 을 유도한다.
 - 평균이 $0$ 인 독립 합 $S_n$ 은 [martingale](martingales.md)이고, 분산 판정은 $L^2$ 유계인 martingale 이 거의 확실히 수렴한다는 정리의 특수한 경우다. 최대 부등식은 Doob 최대 부등식(Doob's maximal inequality)의 특수한 경우다.
 - [확률변수의 수렴](convergence-of-random-variables.md)에서 독립 합에 대해서는 확률수렴과 거의 확실한 수렴이 동치라는 Lévy 정리(Lévy's equivalence theorem)가 성립하고, 그 증명도 최대 부등식과 같은 꼴의 부등식을 쓴다.
 
