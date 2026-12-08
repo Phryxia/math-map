@@ -131,11 +131,17 @@ $$
 
 ## 더 알아보기
 
+### 극한 정리
+
 - [중심극한정리](central-limit-theorem.md)
 - [집중부등식](concentration-inequalities.md)
 - [에르고딕 정리](ergodic-theorem.md)
+
+### 응용과 예
+
 - [중요도 표집](importance-sampling.md)
 - [재생 과정](renewal-process.md)
 - [St. Petersburg 역설](st-petersburg-paradox.md)
+- [Salem 특이 함수](salem-singular-function.md)
 
 #probability #statistics #measure_theory #theorem

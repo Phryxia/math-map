@@ -102,6 +102,7 @@ graph TD
 먼저 읽을 갈래: 측도 사이의 비교. 시작 문서: [확률변수](random-variables.md).
 
 - [확률변수](random-variables.md): 가측함수로서의 확률변수, 적분으로서의 기댓값
+  - [Salem 특이 함수](salem-singular-function.md): 공정하지 않은 동전으로 정한 이진 소수의 분포 함수, 순증가하지만 거의 모든 점에서 도함수가 0 인 것의 증명, 앞면 확률에 대한 도함수가 톱니 합이 되는 관계
 - [조건부 기댓값](conditional-expectation.md): Radon–Nikodym 정리로 정의하는 부분 $\sigma$ 대수 위의 사영
 - [약수렴](weak-convergence.md): 유계 연속함수의 적분으로 재는 측도의 수렴과 tightness
 - [최적 수송](optimal-transport.md): 두 측도를 잇는 결합과 수송비용
