@@ -94,7 +94,7 @@ $\mathrm{AMISE}(h^\ast)$ 에서 핵에 의존하는 부분은 $\mu_2(K)^{2/5}R(K
 # 활용
 
 - 국소회귀. 회귀함수 $m(x)=\mathbb E\lbrack Y\mid X=x\rbrack$ 를 핵으로 가중한 평균 $\sum_iK((x-X_i)/h)Y_i/\sum_iK((x-X_i)/h)$ 로 추정하는 [Nadaraya–Watson 추정량](nadaraya-watson-estimator.md)(Nadaraya–Watson estimator)은 결합밀도와 주변밀도의 핵밀도추정의 비다.
-- 군집화. 평균 이동(mean shift)은 각 점을 핵밀도추정의 기울기 방향으로 옮겨 봉우리로 모으고, 같은 봉우리로 간 점들을 한 군집으로 둔다.
+- 군집화. [평균 이동](mean-shift.md)(mean shift)은 각 점을 핵밀도추정의 기울기 방향으로 옮겨 봉우리로 모으고, 같은 봉우리로 간 점들을 한 군집으로 둔다.
 - 자료의 시각화. 바이올린 그림과 밀도 곡선은 표본의 핵밀도추정을 그린 것이다.
 - 고차원의 한계. $d$ 차원에서 같은 계산을 하면 오차가 $n^{-4/(d+4)}$ 로 줄어 차원이 커질수록 필요한 표본이 지수적으로 는다.
 
@@ -111,5 +111,6 @@ $\mathrm{AMISE}(h^\ast)$ 에서 핵에 의존하는 부분은 $\mu_2(K)^{2/5}R(K
 ## 더 알아보기
 
 - [Nadaraya–Watson 추정량](nadaraya-watson-estimator.md)
+- [평균 이동](mean-shift.md)
 
 #statistics #probability #machine_learning
