@@ -172,6 +172,7 @@ graph TD
     - [순차 균형](sequential-equilibrium.md): 정보집합마다 마디의 믿음을 두고 모든 차례에서 최선을 요구하는 균형, 완전히 섞인 전략의 극한으로 정한 믿음의 일관성과 Selten 의 말 게임
   - [Bayes 설득](bayesian-persuasion.md): 미리 정한 신호 구조로 상대의 사후확률을 움직이는 문제, 검사와 판사의 선고 확률 0.6, Bayes 타당성과 분할 보조정리, 오목 덮개로 적는 Kamenica–Gentzkow 의 최적값, 모두 밝히기와 밝히지 않기, 약속의 역할, 정보 설계
   - [공통 지식](common-knowledge.md): 모두가 알고 안다는 것을 끝없이 아는 사건, 정보 분할의 앎 연산자와 만남에 의한 판정, 진흙 묻은 아이들, 공통 사전분포에서 사후확률이 공통 지식이면 같다는 Aumann 의 동의 정리, 사후확률을 주고받는 대화, 거래 없음 정리
+    - [전역 게임](global-games.md): 이득을 정하는 값을 잡음 섞인 신호로 보는 조정 게임, 두 투자자의 문턱 1/2, 문턱 전략과 위험 우월, Carlsson–van Damme 의 유일 균형, Laplace 믿음, 공통 지식이 끊기는 사슬, 통화 공격과 예금 인출
   - [계시 원리](revelation-principle.md): 어떤 규칙의 균형 결과든 정직한 신고가 균형인 직접 메커니즘으로 낼 수 있다는 원리, 메시지 집합과 결과 함수, Bayes 유인 양립과 전략 방지, Myerson 의 Bayes–Nash 판과 Gibbard 의 지배전략 판, 다른 균형과 약속과 신고 길이의 한계
     - [선별](screening.md): 정보가 없는 쪽이 품질과 값의 메뉴로 유형을 가려내는 문제, 두 유형 예의 품질 1/2 과 정보 지대, 단일 교차 조건, 단조성과 포락선 식, 가상 유형에 의한 최적 메뉴, 위쪽 무왜곡과 아래쪽 왜곡, Rothschild–Stiglitz 경쟁 선별
     - [Nash 구현](nash-implementation.md): 모든 Nash 균형이 바라는 결과를 내는 메커니즘의 존재, 솔로몬 왕의 문제, Maskin 단조성의 필요성과 거부권 없음을 더한 충분성, Muller–Satterthwaite 정리, 벌금을 쓰는 부분게임 완전 구현

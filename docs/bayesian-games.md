@@ -97,5 +97,6 @@ Harsanyi 변환으로 얻은 전략형 게임은 순수전략 $s_i$ 가 유한 �
 - [계시 원리](revelation-principle.md)
 - [신호 게임](signaling-games.md)
 - [Bayes 설득](bayesian-persuasion.md)
+- [전역 게임](global-games.md)
 
 #optimization #probability
