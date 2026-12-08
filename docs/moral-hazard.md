@@ -32,7 +32,7 @@ $$
 - 대리인이 고르는 행동 $e\in E$ 와 그 비용 $c(e)$. 주인은 $e$ 를 보지 못한다.
 - 행동 $e$ 아래 결과 $x$ 의 확률밀도 또는 확률 $f(x\mid e)$. 주인은 $x$ 를 본다.
 - 결과에 따른 임금 $w(x)$ 를 정하는 **계약(contract)**.
-- 대리인의 이득 $u(w)-c(e)$. $u$ 는 증가하는 오목함수다. 대리인이 다른 곳에서 얻는 이득을 $\bar u$ 로 둔다.
+- 대리인의 이득 $u(w)-c(e)$. $u$ 는 [기대효용](expected-utility.md)의 효용함수이고, 증가하는 오목함수다. 대리인이 다른 곳에서 얻는 이득을 $\bar u$ 로 둔다.
 - 주인의 이득 $x-w(x)$ 의 기댓값.
 
 직관 절에서 $E=\lbrace 0,1\rbrace$, $c(1)=0.2$, $c(0)=0$, $x$ 는 높음과 낮음 둘이고, $u(w)=\sqrt w$, $\bar u=1$ 이다.
@@ -98,7 +98,7 @@ $$
 ## 선수지식
 
 - [Lagrange 승수법](lagrange-multipliers.md)
-- [Jensen 부등식](jensen-inequality.md)
+- [기대효용](expected-utility.md)
 
 ## 더 알아보기
 
