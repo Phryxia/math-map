@@ -142,4 +142,8 @@ Lebesgue 적분은 [단조수렴](monotone-convergence.md)과 [지배수렴](dom
 - [Lebesgue 적분](lebesgue-integral.md)
 - [Fourier 급수](fourier-series.md)
 
+### 예
+
+- [Thomae 함수](thomae-function.md)
+
 #analysis #measure_theory #functional_analysis
