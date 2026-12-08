@@ -161,6 +161,7 @@ graph TD
     - [Smolyak 희소격자 구적](smolyak-quadrature.md): 1 차원 구적의 차분을 텐서곱해 단계의 합이 작은 것만 더한 고차원 적분 공식, 점의 개수와 혼합 매끄러움에서의 오차
 - [중적분](multiple-integral.md): 직사각형 조각의 Riemann 합으로 정의한 평면과 공간의 적분, Jordan 가측 영역, 연속함수의 Fubini 정리와 순서를 바꿀 수 없는 예
 - [미적분학의 기본 정리](fundamental-calculus.md): 미분과 적분의 역관계
+  - [Volterra 함수](volterra-function.md): 모든 점에서 미분 가능하고 도함수가 유계인데 그 도함수가 Riemann 적분 가능하지 않은 함수, 측도 1/2 인 Smith–Volterra–Cantor 집합의 빈 구간마다 붙인 x² sin(1/x) 의 복사본, Lebesgue 적분으로는 원래 함수가 나오는 것
   - [치환적분](integration-by-substitution.md): 적분변수를 바꾸는 공식, 여러 변수에서 Jacobi 행렬식의 절댓값으로 주는 부피 배율, 극좌표와 Gauss 적분
   - [이상적분](improper-integral.md): 무한 구간과 끝점에서 유계가 아닌 함수의 적분을 극한으로 정한 것, 거듭제곱 함수와 비교 판정, 절대수렴과 조건수렴, 적분판정과 Cauchy 주값
     - [Barbalat 보조정리](barbalat-lemma.md): 수렴하는 함수의 도함수가 균등연속이면 0 으로 간다는 정리, 좁아지는 삼각형 반례, 감소하고 아래로 유계인 Lyapunov 함수의 미분이 0 으로 가는 따름정리
