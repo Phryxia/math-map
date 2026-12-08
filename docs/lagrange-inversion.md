@@ -85,6 +85,6 @@ $n=1,2,3$ 에서 $1,2,5$ 이고 [Catalan 수](catalan-numbers.md)가 나온다. 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Lambert W 함수](lambert-w-function.md)
 
 #combinatorics #analysis #probability

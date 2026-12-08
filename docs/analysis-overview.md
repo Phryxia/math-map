@@ -305,6 +305,7 @@ graph TD
   - [지수함수](exponential-function.md): 도함수가 자신과 같은 급수, 덧셈 법칙과 자연로그, 다항식보다 빠른 증가, e 의 무리수성
     - [쌍곡함수](hyperbolic-functions.md): 지수함수를 짝과 홀로 가른 두 함수, 삼각 항등식과 부호만 다른 항등식
     - [Euler–Mascheroni 상수](euler-mascheroni-constant.md): 조화수와 로그의 차이의 극한, 감마 함수의 도함수와 zeta 함수의 상수항
+    - [Lambert W 함수](lambert-w-function.md): we^w 의 역함수, x^x=4 같은 방정식의 해, 두 실수 가지와 −1/e 의 분기점, Lagrange 반전으로 얻는 멱급수와 Newton 법 계산. 조합론 개관의 Lagrange 반전 공식을 먼저 읽는다
   - [삼각함수](trigonometric-functions.md): 급수로 정의한 사인과 코사인, 덧셈정리와 원주율, 단위원의 매개화와 Leibniz 급수
     - [극좌표](polar-coordinates.md): 거리와 각으로 쓰는 평면 좌표, 극곡선, 부채꼴 조각으로 구하는 넓이와 길이, 넓이 요소 r dr dθ, 복소수의 극형식
       - [구면좌표](spherical-coordinates.md): 거리와 극각, 방위각으로 쓰는 공간 좌표, 부피 요소 ρ² sin φ 와 공의 부피, 구면의 넓이 요소, 반지름에만 의존하는 함수의 적분, Laplace 연산자의 구면좌표 표현과 원기둥좌표

@@ -74,6 +74,7 @@ $e$ 는 [무리수](irrational-numbers.md)다. 증명은 $e=p/q$ 로 두고 $q!$
 ## 더 알아보기
 
 - [쌍곡함수](hyperbolic-functions.md)
+- [Lambert W 함수](lambert-w-function.md)
 - [Poisson 분포](poisson-distribution.md)
 - [Euler–Mascheroni 상수](euler-mascheroni-constant.md)
 - [지수분포](exponential-distribution.md)
