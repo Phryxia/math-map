@@ -117,6 +117,10 @@ $f_n = n \cdot \mathbf{1}\_{(0,1/n)}$ 은 점별로 $0$ 에 수렴하지만 모�
 - [Lᵖ 공간](lp-spaces.md)
 - [유계변동 함수](bounded-variation.md)
 
+### 다른 적분
+
+- [Henstock–Kurzweil 적분](henstock-kurzweil-integral.md)
+
 ### 측도와 확률
 
 - [Radon–Nikodym 정리](radon-nikodym.md)
