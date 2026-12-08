@@ -81,7 +81,7 @@ $$
 
 최적 띠폭은 $n^{-1/5}$ 로 줄고 오차는 $n^{-4/5}$ 로 준다. 막대 폭을 최적으로 고른 히스토그램의 오차는 $n^{-2/3}$ 으로 줄므로 핵밀도추정이 더 빠르다. 히스토그램의 편향은 막대 안에서 $f'$ 에 비례하고, 대칭인 핵은 $f'$ 의 몫을 지운다.
 
-$h^\ast$ 에는 모르는 $R(f'')$ 가 들어 있다. $f$ 를 분산이 $\sigma^2$ 인 정규분포로 놓고 정규 핵을 쓰면 $h^\ast=(4/3)^{1/5}\sigma n^{-1/5}\approx 1.06\thinspace\sigma n^{-1/5}$ 이 되고, 이것을 **Silverman 의 경험 규칙(Silverman's rule of thumb)** 이라 한다[^1]. 자료로 띠폭을 정하는 다른 방법은 [교차검증](cross-validation.md)이다.
+$h^\ast$ 에는 모르는 $R(f'')$ 가 들어 있다. $f$ 를 분산이 $\sigma^2$ 인 정규분포로 놓고 정규 핵을 쓰면 $h^\ast=(4/3)^{1/5}\sigma n^{-1/5}\approx 1.06\thinspace\sigma n^{-1/5}$ 이 되고, 이것을 **Silverman 의 경험 규칙(Silverman's rule of thumb)** 이라 한다[^1]. 자료로 띠폭을 정하는 다른 방법은 [교차검증](cross-validation.md)이고, 점마다 띠폭을 따로 고르는 방법은 [Lepski 방법](lepski-method.md)이다.
 
 ## 핵의 선택
 
@@ -112,5 +112,6 @@ $\mathrm{AMISE}(h^\ast)$ 에서 핵에 의존하는 부분은 $\mu_2(K)^{2/5}R(K
 
 - [Nadaraya–Watson 추정량](nadaraya-watson-estimator.md)
 - [평균 이동](mean-shift.md)
+- [Lepski 방법](lepski-method.md)
 
 #statistics #probability #machine_learning

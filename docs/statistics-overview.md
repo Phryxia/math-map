@@ -137,6 +137,7 @@ graph TD
     - [Stein 비편향 위험 추정](stein-unbiased-risk-estimate.md): 참값을 모르고 관측만으로 평균제곱오차를 불편추정하는 식, Stein 항등식에 의한 증명, 연성 문턱 처리의 문턱 선택, 선형 적합의 Mallows Cp 와 유효 자유도
   - [핵밀도추정](kernel-density-estimation.md): 표본점마다 넓이 1 인 봉우리를 세워 더한 밀도 추정, 띠폭과 핵, 편향 h²μ₂f″/2 와 분산 fR(K)/(nh), 최적 띠폭 n⁻¹ᐟ⁵ 과 오차 n⁻⁴ᐟ⁵, Silverman 규칙과 Epanechnikov 핵
     - [Nadaraya–Watson 추정량](nadaraya-watson-estimator.md): 가까운 관측의 반응을 핵으로 가중해 평균한 회귀함수 추정, 국소 상수 적합, 관측 밀도의 기울기가 만드는 편향 항과 경계 편향, 국소 선형 회귀, Attention 과의 대응
+    - [Lepski 방법](lepski-method.md): 띠폭이 다른 추정값들을 잡음 크기 안에서 일치하는지 비교해 편향을 모르고 띠폭을 고르는 규칙, 신탁 부등식, 한 점 추정의 로그 인자, 매끄러움의 차수에 대한 적응
 - [정칙화](regularization.md): 잔차제곱합에 계수의 크기를 재는 벌점을 더하는 추정, 능형회귀와 라소의 축소와 희소성
 - [교차검증](cross-validation.md): 적합에 쓰지 않은 조각으로 오차를 재는 절차, 선형 적합에서의 닫힌 꼴
 - [정보 기준](information-criteria.md): 로그가능도에 모수 개수의 벌점을 더해 모형을 비교하는 양, 벌점의 크기에서 갈리는 두 기준
