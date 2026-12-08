@@ -125,6 +125,7 @@ $$
 - [미적분학의 기본 정리](fundamental-calculus.md)
 - [유계변동 함수](bounded-variation.md)
 - [Weierstrass 함수](weierstrass-function.md)
+- [Dini 도함수](dini-derivatives.md)
 - [상미분방정식](ordinary-differential-equations.md)
 - [정칙함수](holomorphic-functions.md)
 
