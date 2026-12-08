@@ -90,6 +90,6 @@ $r\lt s$ 이고 $X\ge 0$ 이면 $E\lbrack X^r\rbrack^{1/r}\le E\lbrack X^s\rbrac
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [도덕적 해이](moral-hazard.md)
 
 #probability #analysis #optimization #measure_theory

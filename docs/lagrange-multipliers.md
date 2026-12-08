@@ -79,5 +79,6 @@ $(a,\lambda)$ 가 $\nabla L=0$ 의 해라 하자. $x$ 에 대한 Lagrangian 의 
 
 - [Lagrange 쌍대성](lagrange-duality.md)
 - [평균-분산 포트폴리오](mean-variance-portfolio.md)
+- [도덕적 해이](moral-hazard.md)
 
 #optimization #analysis #differential_geometry
