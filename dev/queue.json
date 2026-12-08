@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T08:52:20.087Z",
-  "nextSeq": 3738,
+  "savedAt": "2026-12-08T12:59:35.046Z",
+  "nextSeq": 3740,
   "items": [
     {
       "id": "cce08f87",
@@ -4634,6 +4634,14 @@
       "note": "analysis. raabe-test 아래. 양수열 p_n 을 골라 p_n a_n/a_{n+1} - p_{n+1} 의 하극한이 양수면 수렴, sum 1/p_n 이 발산하고 그 값이 끝내 0 이하면 발산. p_n=1 이 비율판정, p_n=n 이 Raabe 판정, p_n=n log n 이 Bertrand 판정이 되는 것과 Gauss 판정의 증명. 2026-12-08 회차에 제목, 헤딩, 원어로 저장소에 없음을 확인했다.",
       "createdAt": "2026-12-08T08:52:10.059Z",
       "seq": 3737
+    },
+    {
+      "id": "606c9096",
+      "title": "riemann-rearrangement-theorem 의 후속: Sierpiński 재배열 정리",
+      "priority": 10,
+      "note": "#analysis. 부모 riemann-rearrangement-theorem. 양의 항만 재배열해 원래 합 이하의 값을 얻는 Sierpiński(1910) 정리와 재배열할 수 있는 번호 집합을 제한했을 때 얻는 합의 집합. 2026-12-08 확인: 저장소에 문서도 절도 없다.",
+      "createdAt": "2026-12-08T12:51:42.734Z",
+      "seq": 3738
     },
     {
       "id": "dfb3e493",
