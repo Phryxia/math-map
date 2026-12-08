@@ -87,7 +87,7 @@ Blackwell 조건을 정확히 만족하는 혼합전략은 $p(b)\sum_{c}R(b,c)^{
 
 # 활용
 
-- 반사실적 후회 최소화(counterfactual regret minimization, CFR). 순차 게임의 정보집합마다 후회 맞추기를 돌리고 반사실적 후회를 더하면 전체 후회가 정보집합별 후회의 합으로 묶여, 두 사람 영합 게임의 평균 전략이 근사 균형으로 간다. Bowling 등은 후회 맞추기+를 쓴 CFR+ 로 두 사람 고정 베팅 텍사스 홀덤의 근사 균형을 계산했다[^3].
+- [반사실적 후회 최소화](counterfactual-regret-minimization.md)(counterfactual regret minimization, CFR). 순차 게임의 정보집합마다 후회 맞추기를 돌리고 반사실적 후회를 더하면 전체 후회가 정보집합별 후회의 합으로 묶여, 두 사람 영합 게임의 평균 전략이 근사 균형으로 간다. Bowling 등은 후회 맞추기+를 쓴 CFR+ 로 두 사람 고정 베팅 텍사스 홀덤의 근사 균형을 계산했다[^3].
 - 상관균형의 분산 계산. 참가자들이 서로의 보수를 모르고 자기 보수만 보면서 Hart–Mas-Colell 절차를 돌리면 상관균형이 나온다. [선형계획법](linear-programming.md)으로 푸는 것과 달리 행동 조합 전체의 표를 만들지 않는다.
 - [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md). 영합 게임에서 두 참가자가 후회 맞추기를 쓰면 평균 전략의 쌍이 $O(\sqrt{m/T})$ 근사 안장점이다.
 
@@ -104,6 +104,6 @@ Blackwell 조건을 정확히 만족하는 혼합전략은 $p(b)\sum_{c}R(b,c)^{
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [반사실적 후회 최소화](counterfactual-regret-minimization.md)
 
 #optimization #machine_learning #probability

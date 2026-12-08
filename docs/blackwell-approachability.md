@@ -120,7 +120,7 @@ Blackwell 정리는 볼록이 아닌 닫힌 집합에서도 성립하지만, 동
 - [상관균형](correlated-equilibrium.md). 행동 $a$ 를 고른 회에만 $b$ 로 바꾸었을 때의 차이를 성분으로 둔 $m(m-1)$ 차원 벡터의 사분면에 접근하면 내부 후회(internal regret)가 $o(T)$ 가 되고, 모든 참가자가 그렇게 하면 경험적 결합분포가 상관균형 집합으로 간다[^2].
 - [보정된 예보](calibrated-forecasting.md). 날마다 비 올 확률을 예보할 때, 예보값마다 실제로 비가 온 비율이 그 예보값에 가까워지게 하는 예보 규칙이 존재한다는 Foster–Vohra 정리가 접근 가능성으로 증명된다[^3].
 - [온라인 볼록 최적화](online-convex-optimization.md). 후회가 작은 온라인 볼록 최적화 절차에서 접근 가능성 전략을 만들 수 있고 그 반대도 된다[^4]. 접근 가능성 전략의 방향 $x-\pi(x)$ 를 온라인 절차가 고르는 점으로 바꿔 놓는 것이 그 변환이다.
-- 반사실적 후회 최소화(counterfactual regret minimization, CFR). 포커처럼 상대의 패를 모르는 순차 게임에서 정보집합마다 후회 맞추기를 돌려 두 사람 영합 게임의 근사 균형을 계산한다[^5].
+- [반사실적 후회 최소화](counterfactual-regret-minimization.md)(counterfactual regret minimization, CFR). 포커처럼 상대의 패를 모르는 순차 게임에서 정보집합마다 후회 맞추기를 돌려 두 사람 영합 게임의 근사 균형을 계산한다[^5].
 
 [^1]: D. Blackwell, "An analog of the minimax theorem for vector payoffs", Pacific Journal of Mathematics 6 (1956), 1–8, https://doi.org/10.2140/pjm.1956.6.1
 [^2]: S. Hart, A. Mas-Colell, "A simple adaptive procedure leading to correlated equilibrium", Econometrica 68 (2000), 1127–1150, https://doi.org/10.1111/1468-0262.00153

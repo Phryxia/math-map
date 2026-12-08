@@ -135,5 +135,6 @@ function backwardInduction(node, choice) {
 - [반복 게임](repeated-games.md)
 - [신호 게임](signaling-games.md)
 - [떨리는 손 완전 균형](trembling-hand-perfect-equilibrium.md)
+- [반사실적 후회 최소화](counterfactual-regret-minimization.md)
 
 #optimization #algorithms

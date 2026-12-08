@@ -207,6 +207,7 @@ graph TD
     - [집계 알고리즘](aggregating-algorithm.md): 예보자들의 손실 지수로 가중치를 두고 섞은 손실을 넘지 않는 예측을 고르는 규칙, 혼합 가능성과 대입 함수, 회차 수와 무관한 ln n/η 후회, 로그 손실과 제곱 손실, 지수 오목성과의 관계
     - [배증 기법](doubling-trick.md): 길이가 두 배씩 느는 구간마다 규칙을 다시 시작해 회차 수를 모르는 채로 제곱근 규모 후회를 지키는 방법
   - [후회 맞추기](regret-matching.md): 행동마다 쌓인 양의 후회에 비례해 고르는 규칙, 매개변수 없는 √((m−1)T) 외부 후회 상한, Hart–Mas-Colell 절차와 상관균형으로의 수렴, 후회 맞추기+ 와 CFR
+    - [반사실적 후회 최소화](counterfactual-regret-minimization.md): 상대의 패를 모르는 차례 게임에서 정보집합마다 반사실적 값으로 후회를 쌓아 후회 맞추기를 돌리는 반복 알고리즘, 전체 후회의 정보집합별 분해, 영합 게임에서 평균 전략의 근사 균형 수렴, CFR+ 와 표본 CFR, 고정 베팅 홀덤
   - [교환 후회](swap-regret.md): 고른 행동마다 바꿀 행동을 따로 정해 얻었을 이득, 외부 후회와 내부 후회의 사이, 모두가 줄이면 상관균형, 외부 후회 절차 m 개와 정상분포로 만드는 Blum–Mansour 환원
 - [Shapley 값](shapley-value.md): 모든 도착 순서에서 늘린 가치를 평균한 협력 게임의 배분, 네 공리에 의한 유일성과 Harsanyi 배당, Bondareva–Shapley 의 핵 조건과 볼록 게임의 핵, 투표 권력 지수와 SHAP
   - [Banzhaf 지수](banzhaf-index.md): 다른 사람이 동전으로 찬반을 정할 때 내 표가 결과를 가르는 확률, Shapley–Shubik 지수와의 가중치 차이, Dubey–Shapley 특징짓기, 권력이 없는 의석과 Penrose 제곱근 법칙
