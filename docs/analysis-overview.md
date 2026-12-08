@@ -128,6 +128,7 @@ graph TD
 - [미분](derivative.md): 국소 선형근사
   - [Weierstrass 함수](weierstrass-function.md): 모든 점에서 연속이고 어느 점에서도 미분 가능하지 않은 코사인 급수, 차분몫이 양쪽에서 부호를 달리하며 커지는 증명, Hölder 지수와 그래프의 차원
     - [Takagi 함수](takagi-function.md): 높이와 폭을 절반씩 줄인 톱니의 합, 할선 기울기가 정수의 합이라 보이는 미분 불가능성, δ log(1/δ) 연속성, 자기 아핀성과 최댓값 2/3
+    - [Riemann 의 미분 불가능 함수](riemann-nondifferentiable-function.md): sin(n²x)/n² 의 합, π 의 유리수배 가운데 분자와 분모가 모두 홀수인 점에서만 기울기 −1/2 로 미분 가능한 것, 점마다 다른 Hölder 지수
 - [평균값 정리](mean-value-theorem.md): 두 끝점을 잇는 선분의 기울기가 어느 안쪽 점의 미분계수와 같다는 정리, Rolle 정리와 Cauchy 평균값 정리, 도함수 부호로 정하는 단조성, Darboux 정리
   - [Descartes 부호 법칙](descartes-rule-of-signs.md): 계수열의 부호 변화의 수가 양의 근의 개수의 상한이고 차가 짝수라는 법칙, Rolle 정리의 귀납 증명, 근이 모두 실수일 때의 등호
   - [L'Hôpital 법칙](lhopital-rule.md): 0/0 꼴과 ∞/∞ 꼴 극한을 도함수의 비의 극한으로 구하는 정리, 다른 꼴의 환원과 역이 성립하지 않는 예
