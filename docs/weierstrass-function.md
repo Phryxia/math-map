@@ -103,6 +103,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Takagi 함수](takagi-function.md)
 
 #analysis #measure_theory
