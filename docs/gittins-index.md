@@ -36,7 +36,7 @@ $$
 
 ## 팔 하나의 정지 문제
 
-$\nu_i(x)\ge\lambda$ 인 것과, 상수 보상 $\lambda$ 를 주는 팔과 견줄 때 팔 $i$ 를 적어도 한 번 당기는 것이 최적인 것이 동치다. 이 동치로 지표를 [정지 문제](halting-problem.md)의 해로 계산한다.
+$\nu_i(x)\ge\lambda$ 인 것과, 상수 보상 $\lambda$ 를 주는 팔과 견줄 때 팔 $i$ 를 적어도 한 번 당기는 것이 최적인 것이 동치다. 이 동치로 지표를 최적 정지 문제의 해로 계산한다.
 
 ## 계산
 
@@ -64,6 +64,6 @@ $\nu_i(x)\ge\lambda$ 인 것과, 상수 보상 $\lambda$ 를 주는 팔과 견�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Whittle 지표](whittle-index.md)
 
 #probability #machine_learning #optimization

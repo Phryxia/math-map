@@ -128,5 +128,6 @@ Slater 조건을 만족하는 미분가능 볼록 문제에서 KKT 조건은 최
 - [서포트 벡터 머신](support-vector-machine.md)
 - [최적 수송](optimal-transport.md)
 - [Fisher 시장](fisher-markets.md)
+- [Whittle 지표](whittle-index.md)
 
 #optimization #analysis

@@ -198,6 +198,7 @@ graph TD
   - [부분관측 Markov 결정 과정](partially-observable-mdp.md): 상태 위의 사후분포를 상태로 삼아 다시 Markov 결정 과정이 되는 구조, 조각마다 선형이고 볼록한 값함수
 - [최적 정지](optimal-stopping.md): Snell 포락과 문턱 규칙, 비서 문제
   - [Gittins 지표](gittins-index.md): 팔마다 따로 계산한 수의 최댓값이 할인 밴딧의 최적 정책이다
+    - [Whittle 지표](whittle-index.md): 고르지 않은 팔도 움직이는 슬롯머신에서 제약을 평균으로 풀고 보조금으로 팔을 나눠 얻는 우선순위 값, 지표 가능성, Gittins 지표로의 환원, Weber–Weiss 점근 최적성. 최적화 개관의 Lagrange 쌍대성을 먼저 읽는다
 - [분지과정](branching-processes.md): 자손 생성함수의 합성으로 세대를 잇는 과정, 소멸 확률이 생성함수의 고정점
   - [SIR 모형](sir-model.md): 감염, 회복 비율의 미분방정식, 기초 감염 재생산수와 문턱 정리, 최종 크기 방정식 1-z=e^(-R₀z) 와 집단 면역 문턱, 초기 소멸 확률 1/R₀
     - [SEIR 모형](seir-model.md): 잠복기 칸을 더한 SIR 모형, 같은 최종 크기와 느려진 초기 증가율, 증가율에서 재생산수를 얻는 식
