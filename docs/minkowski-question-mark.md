@@ -90,7 +90,7 @@ Stern–Brocot 나무를 $1/2$ 에서 출발해 공정한 동전으로 왼쪽과
 
 - 특이 연속 분포의 예. [Cantor 집합](cantor-set.md)의 Cantor 함수는 구간에서 상수인 부분이 있지만, $?$ 는 Salem 특이 함수처럼 어떤 구간에서도 상수가 아니다.
 - 수의 분류. Minkowski 는 이차 무리수를 유리수로, 유리수를 이진 분수로 보내는 연속 순증가 함수의 예로 이 함수를 도입했다[^1].
-- 동역학계. Farey 사상(Farey map) $F(x)=x/(1-x)$ $(x\le 1/2)$, $F(x)=(1-x)/x$ $(x\gt 1/2)$ 와 텐트 사상(tent map) $T(y)=\min(2y,2-2y)$ 는 $?\circ F=T\circ ?$ 를 만족한다. 함수 방정식 절의 두 등식에서 나오고, 두 사상의 주기점과 궤도가 $?$ 로 짝지어진다.
+- 동역학계. [Farey 사상](farey-map.md) $F$ 와 텐트 사상(tent map) $T(y)=\min(2y,2-2y)$ 는 $?\circ F=T\circ ?$ 를 만족한다. 함수 방정식 절의 두 등식에서 나오고, 두 사상의 주기점과 궤도가 $?$ 로 짝지어진다.
 - 역함수. $?$ 의 역함수는 Conway 상자 함수(Conway box function)라 부르며, 이진 전개의 묶음 길이를 부분몫으로 읽는다.
 
 [^1]: H. Minkowski, "Zur Geometrie der Zahlen", Verhandlungen des III. Internationalen Mathematiker-Kongresses in Heidelberg 1904, Teubner, 1905, 164–173.
@@ -106,6 +106,6 @@ Stern–Brocot 나무를 $1/2$ 에서 출발해 공정한 동전으로 왼쪽과
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Farey 사상](farey-map.md)
 
 #number_theory #measure_theory #analysis

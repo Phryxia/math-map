@@ -93,6 +93,6 @@ $\log q_n$ 을 $-\sum_{k\lt n}\log T^kx$ 로 바꾸고 $f(x)=-\log x$ 에 Birkho
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Farey 사상](farey-map.md)
 
 #number_theory #measure_theory #analysis
