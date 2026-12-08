@@ -41,7 +41,7 @@ A_k=\sum_{i=1}^{k}\sigma_i u_i v_i^{\mathsf T},
 A^{+}=V\Sigma^{+}U^{\mathsf T}
 $$
 
-직관 절의 $A$ 는 $A_1=A$ 이고 유사역행렬은 다음과 같다.
+직관 절의 $A$ 는 $A_1=A$ 이고 의사역행렬은 다음과 같다.
 
 $$
 A^{+}=V\thinspace\mathrm{diag}(1/2,0)\thinspace I=\begin{pmatrix}0&0\cr 1/2&0\end{pmatrix}

@@ -198,7 +198,7 @@ graph TD
     - [평균값 좌표](mean-value-coordinates.md): 다각형 안의 점을 꼭짓점의 가중 평균으로 쓰는 각의 절반 탄젠트 가중치, 조화함수의 평균값 성질에서 나온 유도, 일차 정확성, 볼록 다각형에서의 양수성, 가중 Tutte 그리기의 가중치. 복소해석 개관의 조화함수를 먼저 읽는다
     - [Maxwell–Cremona 대응](maxwell-cremona-correspondence.md): 평면 직선 그림의 평형 응력과 다면체 들어올림의 일대일 대응, 면 기울기의 차가 간선에 수직이라는 관계, 응력의 부호와 능선·골짜기, Tutte 그리기에서 Steinitz 정리로 가는 증명
   - [최소 이등분](minimum-bisection.md): 정점을 같은 수로 나누며 끊는 간선을 가장 적게 하는 나눔, NP 완전성, 둘째 고윳값의 하한 λ₂n/4 와 초입방체의 이등분 폭, Kernighan–Lin 맞바꾸기, 나무의 동적 계획법, 균형 절단의 O(log n) 근사. 흐름 갈래의 가장 희소한 절단을 먼저 읽는다
-- [유효저항](effective-resistance.md): 간선을 저항으로 둔 회로의 두 정점 사이 저항, Laplacian 의 유사역행렬로 적은 값
+- [유효저항](effective-resistance.md): 간선을 저항으로 둔 회로의 두 정점 사이 저항, Laplacian 의 의사역행렬로 적은 값
   - [스펙트럼 희소화](spectral-sparsification.md): 유효저항에 비례한 표본추출로 이차형식을 보존하며 간선 수를 줄인다
 - [Expander 그래프](expander-graphs.md): 성김과 강한 연결성의 공존
   - [Ramanujan 그래프의 명시적 구성](ramanujan-graphs.md): 스펙트럼 간극의 최적 경계를 달성하는 구성

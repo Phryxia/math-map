@@ -111,7 +111,7 @@ $$
 \lVert y - Xb \rVert^{2} = \lVert y - \hat{y} \rVert^{2} + \lVert \hat{y} - Xb \rVert^{2}
 $$
 
-가 성립한다. $y-\hat{y}$ 가 $C(X)$ 와 직교하고 $\hat{y}-Xb\in C(X)$ 이므로 Pythagoras 정리가 적용된다. 오른쪽 둘째 항은 $Xb = \hat{y}$ 일 때만 0 이므로 $\hat{y}$ 는 유일하고, 열이 일차독립이면 $\hat\beta$ 도 유일하다. 열이 일차종속이면 $\hat{y}$ 는 여전히 유일하지만 $\hat\beta$ 는 유일하지 않고, 이때는 Moore–Penrose 유사역행렬(Moore–Penrose pseudoinverse)로 노름이 최소인 해를 고른다.
+가 성립한다. $y-\hat{y}$ 가 $C(X)$ 와 직교하고 $\hat{y}-Xb\in C(X)$ 이므로 Pythagoras 정리가 적용된다. 오른쪽 둘째 항은 $Xb = \hat{y}$ 일 때만 0 이므로 $\hat{y}$ 는 유일하고, 열이 일차독립이면 $\hat\beta$ 도 유일하다. 열이 일차종속이면 $\hat{y}$ 는 여전히 유일하지만 $\hat\beta$ 는 유일하지 않고, 이때는 Moore–Penrose 의사역행렬(Moore–Penrose pseudoinverse)로 노름이 최소인 해를 고른다.
 
 ## Gauss–Markov 정리
 

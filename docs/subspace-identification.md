@@ -66,7 +66,7 @@ $$
 A=\hat{\mathcal O}\_{\uparrow}^{+}\hat{\mathcal O}\_{\downarrow}
 $$
 
-위첨자 $+$ 는 Moore–Penrose 유사역행렬(Moore–Penrose pseudoinverse)이다. $(A,C)$ 가 정해지면 출력은 $x_0$, $B$, $D$ 에 대해 선형이므로, 셋은 출력 기록에 대한 최소제곱으로 구한다.
+위첨자 $+$ 는 Moore–Penrose 의사역행렬(Moore–Penrose pseudoinverse)이다. $(A,C)$ 가 정해지면 출력은 $x_0$, $B$, $D$ 에 대해 선형이므로, 셋은 출력 기록에 대한 최소제곱으로 구한다.
 
 직관 절에서 $\hat{\mathcal O}$ 는 $(1,0.5)$ 의 배수이고 $\hat{\mathcal O}\_{\uparrow}$, $\hat{\mathcal O}\_{\downarrow}$ 는 그 두 성분이므로 $A=0.5$ 다.
 
