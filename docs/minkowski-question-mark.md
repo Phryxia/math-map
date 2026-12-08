@@ -76,7 +76,7 @@ $x$ 가 유리수인 것과 $?(x)$ 가 분모가 $2$ 의 거듭제곱인 분수�
 
 Lebesgue [측도](measure.md)로 거의 모든 $x$ 에서 $?'(x)=0$ 이다[^2][^3].
 
-증명의 요지. 단조함수는 Lebesgue 의 단조함수 미분 정리(Lebesgue's theorem on the differentiability of monotone functions)에 따라 거의 모든 점에서 미분 가능하다. 처음 $n$ 개의 부분몫이 $x$ 와 같은 수의 집합은 길이가 $1/(q\_n(q\_n+q\_{n-1}))$ 인 구간이고, $q\_n$ 은 수렴분 $p\_n/q\_n$ 의 분모다. 이 구간의 상은 이진 전개의 처음 $a_1+\cdots+a_n$ 자리가 정해진 구간이므로 길이가 $2^{-(a_1+\cdots+a_n)}$ 이다.
+증명의 요지. 증가함수는 거의 모든 점에서 미분 가능하다([유계변동 함수](bounded-variation.md)). 처음 $n$ 개의 부분몫이 $x$ 와 같은 수의 집합은 길이가 $1/(q\_n(q\_n+q\_{n-1}))$ 인 구간이고, $q\_n$ 은 수렴분 $p\_n/q\_n$ 의 분모다. 이 구간의 상은 이진 전개의 처음 $a_1+\cdots+a_n$ 자리가 정해진 구간이므로 길이가 $2^{-(a_1+\cdots+a_n)}$ 이다.
 
 [Gauss 사상](gauss-map.md)의 Lévy 정리에 따르면 거의 모든 $x$ 에서 $\log q\_n$ 은 $n$ 의 상수배 규모로 자란다. 같은 사상에 Birkhoff 의 [에르고딕 정리](ergodic-theorem.md)를 쓰면 $a_1$ 의 Gauss 측도 적분이 무한이므로 거의 모든 $x$ 에서 $(a_1+\cdots+a_n)/n\to\infty$ 다. 두 길이의 비는 $0$ 으로 가고, 미분 가능한 점에서 그 비의 극한이 도함수이므로 $?'(x)=0$ 이다.
 

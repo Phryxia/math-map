@@ -58,7 +58,7 @@ $V'$ 은 $\lbrack 0,1\rbrack$ 에서 유계이지만 Riemann 적분 가능하지
 
 ## Lebesgue 적분으로 본 도함수
 
-$V'$ 은 차분몫의 극한이므로 가측이고 유계이므로 Lebesgue 적분 가능하다. $\vert V'\vert\le 3$ 이면 [평균값 정리](mean-value-theorem.md)에 따라 $V$ 가 Lipschitz 연속이고, 절대연속인 함수에 대한 기본 정리에서 다음이 나온다.
+$V'$ 은 차분몫의 극한이므로 가측이고 유계이므로 Lebesgue 적분 가능하다. $\vert V'\vert\le 3$ 이면 [평균값 정리](mean-value-theorem.md)에 따라 $V$ 가 Lipschitz 연속이고, [유계변동 함수](bounded-variation.md)의 절대연속 함수에 대한 기본 정리에서 다음이 나온다.
 
 $$
 \int_0^x V'(t)\thinspace dt=V(x)
