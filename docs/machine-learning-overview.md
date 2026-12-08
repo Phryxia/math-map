@@ -65,6 +65,7 @@ graph TD
 
 - [KL divergence](kl-divergence.md) — 밀도의 비를 평균한 양. 증거 하한과 변분 추론의 손실을 이 양으로 쓴다
   - [PAC-Bayes 경계](pac-bayes-bounds.md) — 가설의 분포가 낼 오차를 훈련 오차와 사전분포에서의 KL divergence 로 누르는 경계. 측도 바꾸기 부등식, McAllester–Maurer 정리, Gibbs 사후분포, 신경망의 일반화 경계
+- [다중 보정](multicalibration.md) — 미리 정한 여러 하위 집단 각각에서 예보값마다 실제 비율이 맞는 예측기. 어긋난 집단과 값을 찾아 고치는 절차가 제곱 오차로 1/α² 번 안에 끝난다. 결과 판별 불가능성과 전능 예측기.
 - [최적 수송](optimal-transport.md) — 질량을 옮기는 최소 비용. 받침이 겹치지 않는 분포 사이에서도 유한하다
 - [Sinkhorn 알고리즘](sinkhorn.md) — 엔트로피 항을 더한 수송 문제를 행렬 스케일링 반복으로 푼다
   - [불균형 최적 수송](unbalanced-optimal-transport.md) — 총질량이 다른 두 측도 사이로 수송을 확장한다

@@ -79,7 +79,7 @@ $k/N$ 과 같은 예보를 낸 날만 모으는 대신 예보값의 연속함수
 - [상관균형](correlated-equilibrium.md). 반복 게임의 각 참가자가 상대들의 행동을 보정된 예보로 예측하고 그 예보에 최선으로 응답하면, 경험적 행동 분포가 상관균형 집합으로 간다[^6].
 - 기상 예보 검증. 예보값별 실제 빈도를 그린 신뢰도 도표(reliability diagram)와 Brier 점수의 분해가 예보 기관의 확률 예보를 평가하는 표준 절차다.
 - 분류기의 확률 보정. 신경망 분류기의 출력 확률이 실제 정답률과 어긋나는 정도를 이 문서의 보정 오차와 같은 꼴로 재고, 온도 조절(temperature scaling) 같은 사후 처리로 줄인다.
-- 다중 보정(multicalibration). 보정 조건을 예보값마다가 아니라 예보값과 집단의 쌍마다 요구해, 여러 하위 집단에서 동시에 보정된 예측기를 만든다.
+- [다중 보정](multicalibration.md)(multicalibration). 보정 조건을 예보값마다가 아니라 예보값과 집단의 쌍마다 요구해, 여러 하위 집단에서 동시에 보정된 예측기를 만든다.
 
 [^1]: D. Oakes, "Self-calibrating priors do not exist", Journal of the American Statistical Association 80 (1985), 339; A. P. Dawid, "Comment: The impossibility of inductive inference", Journal of the American Statistical Association 80 (1985), 340–341
 [^2]: D. P. Foster, R. V. Vohra, "Asymptotic calibration", Biometrika 85 (1998), 379–390, https://doi.org/10.1093/biomet/85.2.379
@@ -97,6 +97,6 @@ $k/N$ 과 같은 예보를 낸 날만 모으는 대신 예보값의 연속함수
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [다중 보정](multicalibration.md)
 
 #statistics #probability #optimization #machine_learning
