@@ -90,6 +90,7 @@ graph TD
   - [Abel 합산 공식](abel-summation.md): 곱의 합을 부분합과 이웃한 항의 차로 바꿔 쓰는 등식, Dirichlet 판정법과 조화합의 점근식
   - [Raabe 판정](raabe-test.md): 이웃한 항의 비가 1 로 갈 때 그 비가 1 에서 벗어나는 빠르기로 수렴을 정하는 판정, Gauss 판정과 평면 무작위 걷기의 재귀성
   - [Cauchy 곱](cauchy-product.md): 번호의 합이 같은 항끼리 묶은 두 급수의 곱, 한쪽이 절대수렴할 때의 Mertens 의 곱 정리, 조건수렴끼리의 발산 반례와 Cesàro 평균
+  - [Riemann 재배열 정리](riemann-rearrangement-theorem.md): 조건수렴하는 급수의 항 순서를 바꿔 합을 임의의 실수로 만드는 정리, 절대수렴 급수의 무조건 수렴, 교대 조화급수의 규칙적 재배열과 Lévy–Steinitz 정리
 
 ## 함수공간의 근사정리
 
