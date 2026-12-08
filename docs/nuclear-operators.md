@@ -88,7 +88,7 @@ Hilbert 공간에서는 추적류 작용소의 고윳값이 절대합을 갖고 
 
 - Fredholm 이론. Grothendieck 은 근사 성질을 갖는 공간의 핵 작용소에 대해 [Fredholm 행렬식](fredholm-determinant.md) $\det(I+zT)$ 를 대각합으로 정의하고, $C\lbrack 0,1\rbrack$ 의 적분방정식에 대한 Fredholm 의 고전 이론을 이 틀로 다시 증명했다[^3].
 - 벡터값 적분. $L^1(\mu)\hat\otimes_\pi X$ 는 $X$ 값 Bochner 적분 가능 함수의 공간 $L^1(\mu;X)$ 와 같다[^1]. 벡터값 함수의 적분을 스칼라 함수와 벡터의 텐서로 다룬다.
-- 핵 공간. 모든 연속 반노름 사이의 표준 사상이 핵 작용소인 국소볼록 공간을 핵 공간(nuclear space)이라 한다. 매끄러운 함수의 공간과 [Schwartz 분포](schwartz-distributions.md)의 공간이 이 꼴이고, 두 변수 분포가 한 변수 분포의 텐서로 적힌다는 Schwartz 핵 정리(Schwartz kernel theorem)가 여기서 증명된다.
+- 핵 공간. 모든 연속 반노름 사이의 표준 사상이 핵 작용소인 국소볼록 공간을 핵 공간(nuclear space)이라 한다. 매끄러운 함수의 공간과 [Schwartz 분포](schwartz-distributions.md)의 공간이 이 꼴이고, 두 변수 분포가 한 변수 분포의 텐서로 적힌다는 [Schwartz 핵 정리](schwartz-kernel-theorem.md)가 여기서 증명된다.
 
 [^1]: R. A. Ryan, *Introduction to Tensor Products of Banach Spaces*, Springer (2002), 2 장과 4 장.
 [^2]: A. Grothendieck, "Produits tensoriels topologiques et espaces nucléaires", Memoirs of the American Mathematical Society 16 (1955).
