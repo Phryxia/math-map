@@ -80,6 +80,7 @@ Darboux 정리(Darboux's theorem)에 따르면 구간에서 미분 가능한 함
 ## 더 알아보기
 
 - [Sturm 정리](sturm-theorem.md)
+- [Conway 13진 함수](conway-base-13-function.md)
 - [Brent 법](brent-method.md)
 - [Ridders 법](ridders-method.md)
 - [Sharkovskii 정리](sharkovskii-theorem.md)

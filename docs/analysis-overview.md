@@ -75,6 +75,7 @@ graph TD
       - [Euler 변환](euler-transform.md): 교대급수를 차분의 급수로 바꿔 수렴을 빠르게 하는 변환, 이항계수 가중평균으로 보이는 같은 합과 발산 급수의 합
 - [연속함수](continuity.md): $\varepsilon\text{-}\delta$ 정의와 열린집합 정의의 동치
   - [중간값 정리](intermediate-value-theorem.md): 구간 위의 연속함수가 두 끝값 사이의 모든 값을 갖는다는 정리, 이분법 증명과 구성적 근사형
+    - [Conway 13진 함수](conway-base-13-function.md): 13진 전개의 끝부분을 부호와 소수점이 있는 십진수로 읽는 함수, 모든 구간에서 모든 실수를 값으로 가져 중간값 성질을 갖지만 어디서도 연속이 아닌 것, 거의 모든 점에서 0
     - [Sharkovskii 정리](sharkovskii-theorem.md): 구간 위 연속함수의 주기점이 3, 5, 7, …, 4, 2, 1 의 순서로 서로를 강제한다는 정리, 주기 3 이면 모든 주기, 덮는 구간의 고리로 만드는 주기점
     - [Sturm 정리](sturm-theorem.md): 다항식과 도함수에서 나머지를 이어 만든 열의 부호 변화로 구간 안의 서로 다른 실근을 세는 정리, 중근과 전체 실근의 개수
   - [Cauchy 함수방정식](cauchy-functional-equation.md): f(x+y)=f(x)+f(y) 의 해가 정비례가 되는 조건(연속, 단조, 유계, 가측)과 Hamel 기저로 만든 다른 해
