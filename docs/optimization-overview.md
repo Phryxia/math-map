@@ -177,6 +177,7 @@ graph TD
     - [선별](screening.md): 정보가 없는 쪽이 품질과 값의 메뉴로 유형을 가려내는 문제, 두 유형 예의 품질 1/2 과 정보 지대, 단일 교차 조건, 단조성과 포락선 식, 가상 유형에 의한 최적 메뉴, 위쪽 무왜곡과 아래쪽 왜곡, Rothschild–Stiglitz 경쟁 선별
     - [Nash 구현](nash-implementation.md): 모든 Nash 균형이 바라는 결과를 내는 메커니즘의 존재, 솔로몬 왕의 문제, Maskin 단조성의 필요성과 거부권 없음을 더한 충분성, Muller–Satterthwaite 정리, 벌금을 쓰는 부분게임 완전 구현
   - [기대효용](expected-utility.md): 결과마다 정한 수의 기댓값으로 복권을 비교하는 방법, von Neumann–Morgenstern 공리와 표현 정리, 오목성과 위험 회피, 확실성 등가와 위험 프리미엄, Arrow–Pratt 계수와 Pratt 정리, Allais 역설
+    - [전망 이론](prospect-theory.md): 기준점에서의 이득과 손실을 다른 함수로 재고 확률에 가중치를 씌운 선택 모형, 손실 회피 계수 2.25, 확률 가중 함수, 누적 전망 이론과 1차 확률 지배의 보존, 네 갈래의 위험 태도, Allais 역설과 확실성 효과
   - [도덕적 해이](moral-hazard.md): 행동을 볼 수 없는 대리인에게 결과에 따른 임금으로 노력을 끌어내는 계약, 유인 조건과 참여 조건, 최선과 차선, 위험 중립 대리인에게 팔기, 우도비로 적는 Mirrlees–Holmström 조건, Jensen 부등식의 위험 비용, 정보성 원리
   - [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md): 두 사람 영합 게임에서 혼합전략의 아래 값과 위 값이 같다는 정리, 선형계획 쌍대성에 의한 증명, 안장점의 교환 가능성, Sion 의 일반화, 곱셈 가중치 학습에 의한 근사
     - [확률 게임](stochastic-games.md): 매 회의 수가 이득과 다음 상태를 정하는 영합 게임, 앞으로의 값을 더한 행렬 게임으로 만든 Shapley 연산자의 축약성, 정상 최적 전략, 값 반복, Big Match 와 할인하지 않는 값, 정상 Nash 균형의 존재
