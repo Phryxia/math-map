@@ -68,7 +68,7 @@ $$
 \mathrm{Vol}\left(\mathbb H^3/\mathrm{PSL}\_2(\mathcal O_d)\right)=\frac{\vert D_K\vert^{3/2}}{4\pi^2}\thinspace\zeta_K(2)
 $$
 
-이것이 **Humbert 부피 공식(Humbert volume formula)** 이고, $\zeta_K$ 는 $K$ 의 Dedekind zeta 함수다. Picard 군에서는 $D_K=-4$ 이고 $\zeta_K(2)=\zeta(2)L(2,\chi_{-4})$ 이므로 부피가 Catalan 상수 $G=0.9159\ldots$ 의 $1/3$, 곧 $0.3053\ldots$ 이다. $d=3$ 에서는 부피가 $0.1691\ldots$ 이다.
+이것이 **Humbert 부피 공식(Humbert volume formula)** 이고, $\zeta_K$ 는 $K$ 의 Dedekind zeta 함수다. Picard 군에서는 $D_K=-4$ 이고 $\zeta_K(2)=\zeta(2)L(2,\chi_{-4})$ 이므로 부피가 [Catalan 상수](catalan-constant.md) $G=0.9159\ldots$ 의 $1/3$, 곧 $0.3053\ldots$ 이다. $d=3$ 에서는 부피가 $0.1691\ldots$ 이다.
 
 ## Poincaré 다면체 정리
 

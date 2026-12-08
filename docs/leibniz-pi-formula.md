@@ -82,6 +82,6 @@ $\arctan(1/5)$ 의 급수는 항이 $25$ 배씩 줄어들므로 항 하나마다
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Catalan 상수](catalan-constant.md)
 
 #analysis #number_theory
