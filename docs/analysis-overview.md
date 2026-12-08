@@ -85,6 +85,7 @@ graph TD
 - [기하급수](geometric-series.md): 공비가 일정한 급수의 부분합 공식, 공비의 절댓값이 1 보다 작을 때의 합과 Neumann 급수
 - [급수의 수렴판정](series-convergence.md): 비교, 비율, 근, 적분, 교대급수 판정과 재배열
   - [조화급수](harmonic-series.md): 자연수 역수의 합, 책 쌓기와 묶음으로 보이는 발산, 로그 증가와 Euler–Mascheroni 상수, 정수가 아닌 조화수, 교대 조화급수와 소수 역수의 합
+    - [Cauchy 응집 판정](cauchy-condensation-test.md): 감소하는 양수 급수의 수렴을 2 의 거듭제곱 번째 항만으로 정하는 판정, 거듭제곱과 로그가 붙은 급수의 경계, 단조성이 빠질 때의 반례
   - [Abel 합산 공식](abel-summation.md): 곱의 합을 부분합과 이웃한 항의 차로 바꿔 쓰는 등식, Dirichlet 판정법과 조화합의 점근식
 
 ## 함수공간의 근사정리
