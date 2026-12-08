@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T05:02:06.346Z",
-  "nextSeq": 3737,
+  "savedAt": "2026-12-08T08:52:20.087Z",
+  "nextSeq": 3738,
   "items": [
     {
       "id": "cce08f87",
@@ -4626,6 +4626,14 @@
       "note": "#optimization #machine_learning #probability. 2026-12-08 회차에 subjective-expected-utility(부모 expected-utility), dutch-book-theorem(부모 probability), aggregating-algorithm(부모 multiplicative-weights), counterfactual-regret-minimization(부모 regret-matching, subgame-perfect-equilibrium), sequence-form(부모 subgame-perfect-equilibrium)을 썼다. 남은 후보: Vovk–Azoury–Warmuth 예측자(aggregating-algorithm 활용 절에 한 줄, 부모 aggregating-algorithm), 시점 간 Dutch book 과 조건화(dutch-book-theorem 아래, Lewis–Teller), 실현 계획 다면체 위의 1차 방법(excessive gap technique, sequence-form 아래). 12.5 단계 검색 먼저, 출처 확인 먼저.",
       "createdAt": "2026-12-08T05:01:55.959Z",
       "seq": 3736
+    },
+    {
+      "id": "583377fb",
+      "title": "Kummer 판정",
+      "priority": 10,
+      "note": "analysis. raabe-test 아래. 양수열 p_n 을 골라 p_n a_n/a_{n+1} - p_{n+1} 의 하극한이 양수면 수렴, sum 1/p_n 이 발산하고 그 값이 끝내 0 이하면 발산. p_n=1 이 비율판정, p_n=n 이 Raabe 판정, p_n=n log n 이 Bertrand 판정이 되는 것과 Gauss 판정의 증명. 2026-12-08 회차에 제목, 헤딩, 원어로 저장소에 없음을 확인했다.",
+      "createdAt": "2026-12-08T08:52:10.059Z",
+      "seq": 3737
     },
     {
       "id": "dfb3e493",
