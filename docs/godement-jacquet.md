@@ -15,7 +15,7 @@ L(s,\pi_v)=\det\big(1-q_v^{-s}A_{\pi_v}\big)^{-1}
 =\prod_{i=1}^n\big(1-\alpha_iq_v^{-s}\big)^{-1}
 $$
 
-$n=1$ 이면 $(1-\chi(\varpi)q^{-s})^{-1}$ 로 Tate 의 결과가 되고, $n=2$ 이면 [모듈러 형식](modular-forms.md)의 2 차 오일러 인자가 된다.
+$n=1$ 이면 $(1-\chi(\varpi)q^{-s})^{-1}$ 로 Tate 의 결과가 되고, $n=2$ 이면 [모듈러 형식](modular-forms.md)의 2 차 Euler 인자가 된다.
 
 # 정의
 
@@ -112,13 +112,13 @@ $$
 L(s,\pi_f)=\prod_p\big(1-a_pp^{-s}+p^{k-1-2s}\big)^{-1}=\sum_{n\ge1}\frac{a_n}{n^s}
 $$
 
-이다. 오일러 곱과 [Dirichlet 급수](dirichlet-series.md)가 같다는 이 등식이 [Hecke 작용소](hecke-operators.md)의 곱셈성이고, 국소 인자가 $2\times2$ 행렬의 특성다항식이라는 진술이다.
+이다. Euler 곱과 [Dirichlet 급수](dirichlet-series.md)가 같다는 이 등식이 [Hecke 작용소](hecke-operators.md)의 곱셈성이고, 국소 인자가 $2\times2$ 행렬의 특성다항식이라는 진술이다.
 
 # 활용
 
-## 오일러 곱의 전개
+## Euler 곱의 전개
 
-$\Delta$ 의 표준 $L$ 함수는 오일러 곱 $\prod_p(1-\tau(p)p^{-s}+p^{11-2s})^{-1}$ 이고, 이것을 Dirichlet 급수로 전개하면 계수가 $\tau(n)$ 이다. 소수마다의 국소 인자를 전개하면 $p$ 거듭제곱 자리의 계수가 2 항 점화식을 만족한다.
+$\Delta$ 의 표준 $L$ 함수는 Euler 곱 $\prod_p(1-\tau(p)p^{-s}+p^{11-2s})^{-1}$ 이고, 이것을 Dirichlet 급수로 전개하면 계수가 $\tau(n)$ 이다. 소수마다의 국소 인자를 전개하면 $p$ 거듭제곱 자리의 계수가 2 항 점화식을 만족한다.
 
 $$
 \tau(p^{m+1})=\tau(p)\thinspace\tau(p^m)-p^{11}\thinspace\tau(p^{m-1})

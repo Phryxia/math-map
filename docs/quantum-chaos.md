@@ -22,7 +22,7 @@ $$
 P(s)=\lim_{K\to\infty}\frac1K\char35{}\bigl\lbrace k\le K:x_{k+1}-x_k\le s\bigr\rbrace
 $$
 
-이 극한이 존재할 때 그 밀도 $p(s)$ 를 **이웃 간격 분포(nearest-neighbor spacing distribution)** 라 한다. 독립인 점들의 경우는 $p(s)=e^{-s}$ 이다. 성분이 독립인 [정규분포](normal-distribution.md)를 따르는 실대칭 행렬의 모임을 가우스 직교 앙상블(Gaussian orthogonal ensemble, GOE)이라 하고, 그 고윳값의 이웃 간격 분포는 Wigner 추정식(Wigner surmise)으로 $p(s)\approx\tfrac{\pi}{2}s\thinspace e^{-\pi s^2/4}$ 이다. 이 앙상블의 고윳값 밀도는 [Wigner 반원법칙](wigner-semicircle.md)을 따른다.
+이 극한이 존재할 때 그 밀도 $p(s)$ 를 **이웃 간격 분포(nearest-neighbor spacing distribution)** 라 한다. 독립인 점들의 경우는 $p(s)=e^{-s}$ 이다. 성분이 독립인 [정규분포](normal-distribution.md)를 따르는 실대칭 행렬의 모임을 Gauss 직교 앙상블(Gaussian orthogonal ensemble, GOE)이라 하고, 그 고윳값의 이웃 간격 분포는 Wigner 추정식(Wigner surmise)으로 $p(s)\approx\tfrac{\pi}{2}s\thinspace e^{-\pi s^2/4}$ 이다. 이 앙상블의 고윳값 밀도는 [Wigner 반원법칙](wigner-semicircle.md)을 따른다.
 
 ## 양자 에르고딕성
 
@@ -55,7 +55,7 @@ $\Gamma\backslash\mathbb H$ 꼴의 산술 곡면은 측지선 흐름이 혼돈�
 
 ## zeta 함수의 영점
 
-[Riemann zeta 함수](riemann-zeta.md)의 영점의 허수부를 펼치면 쌍 상관이 가우스 유니타리 앙상블(Gaussian unitary ensemble, GUE)의 쌍 상관과 같다는 것이 [쌍 상관 추측](pair-correlation-conjecture.md)이다. Odlyzko 의 수치 계산에서 이웃 간격 분포도 GUE 의 분포와 맞았다. 시간 반전 대칭이 없는 혼돈계의 통계가 GUE 이므로, 영점을 어떤 혼돈계의 고윳값으로 보는 해석이 나왔다.
+[Riemann zeta 함수](riemann-zeta.md)의 영점의 허수부를 펼치면 쌍 상관이 Gauss 유니타리 앙상블(Gaussian unitary ensemble, GUE)의 쌍 상관과 같다는 것이 [쌍 상관 추측](pair-correlation-conjecture.md)이다. Odlyzko 의 수치 계산에서 이웃 간격 분포도 GUE 의 분포와 맞았다. 시간 반전 대칭이 없는 혼돈계의 통계가 GUE 이므로, 영점을 어떤 혼돈계의 고윳값으로 보는 해석이 나왔다.
 
 # 활용
 

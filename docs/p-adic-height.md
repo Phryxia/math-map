@@ -68,7 +68,7 @@ $\langle\cdot,\cdot\rangle_p$ 는 쌍선형이고 $h_p(nP)=n^2h_p(P)$ 다.
 
 ## 아르키메데스 항의 소멸
 
-$\mathbb R\_{\gt 0}$ 은 연결이고 나눌 수 있는 군이며 $\mathbb Q_p$ 는 완전 비연결이므로 $\mathbb R^\ast\to\mathbb Q_p$ 인 연속 준동형은 자명하다. 그래서 $p$ 진 높이에는 실주기 $\Omega_E$ 에 대응하는 인자가 없다. 그 자리에는 Frobenius 고윳값으로 적는 $p$ 진 오일러 인자가 온다.
+$\mathbb R\_{\gt 0}$ 은 연결이고 나눌 수 있는 군이며 $\mathbb Q_p$ 는 완전 비연결이므로 $\mathbb R^\ast\to\mathbb Q_p$ 인 연속 준동형은 자명하다. 그래서 $p$ 진 높이에는 실주기 $\Omega_E$ 에 대응하는 인자가 없다. 그 자리에는 Frobenius 고윳값으로 적는 $p$ 진 Euler 인자가 온다.
 
 ## Schneider 의 비퇴화 추측
 
@@ -80,7 +80,7 @@ $v=p$ 항은 [Kedlaya 알고리즘](kedlaya-algorithm.md)으로 구한 Frobenius
 
 # 활용
 
-- Mazur, Tate, Teitelbaum 은 $p$ 에서 좋은 순서 환원을 갖는 $E$ 에 대해 $L_p(E,s)$ 가 $s=1$ 에서 계수 $r$ 만큼 소멸하고, 그 선행계수가 고전 BSD 우변에서 실수 조절자를 $R_p(E)$ 로 바꾸고 실주기를 Frobenius 단위근의 오일러 인자로 바꾼 꼴이라고 추측했다.[^3] 이 진술이 $R_p(E)\ne 0$ 을 요구하고, 그것이 Schneider 추측이다.
+- Mazur, Tate, Teitelbaum 은 $p$ 에서 좋은 순서 환원을 갖는 $E$ 에 대해 $L_p(E,s)$ 가 $s=1$ 에서 계수 $r$ 만큼 소멸하고, 그 선행계수가 고전 BSD 우변에서 실수 조절자를 $R_p(E)$ 로 바꾸고 실주기를 Frobenius 단위근의 Euler 인자로 바꾼 꼴이라고 추측했다.[^3] 이 진술이 $R_p(E)\ne 0$ 을 요구하고, 그것이 Schneider 추측이다.
 - 이차 Chabauty 방법(quadratic Chabauty)은 [Chabauty–Kim 방법](chabauty-kim.md)의 한 경우다. 전역 높이 $h_p$ 는 [이차형식](quadratic-forms.md)이고 동시에 국소 항의 합이다. $v=p$ 항은 반복 Coleman 적분으로 적히고 나머지 자리의 항은 유한 개의 값만 갖는다. 두 표현을 견주면 유리점이 만족하는 방정식이 나오고, [Chabauty 방법](chabauty-method.md)의 계수 조건 $r\lt g$ 가 $r\lt g+\rho-1$ 로 느슨해진다. $\rho$ 는 Jacobi 다양체의 Néron–Severi 군의 계수다.[^4]
 - [Iwasawa 주추측](iwasawa-main-conjecture.md)의 타원곡선 판에서 $p$ 진 BSD 추측이 따라 나오고, 그 선행계수가 $R_p(E)$ 를 담는다. [Selmer 군](selmer-tate-shafarevich.md)의 확장류로 같은 쌍을 얻는 구성도 있다.
 
