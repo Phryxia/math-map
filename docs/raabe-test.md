@@ -87,6 +87,6 @@ $h=1$ 이므로 $\sum a_n^2$ 은 발산한다.
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Kummer 판정](kummer-test.md)
 
 #analysis #probability
