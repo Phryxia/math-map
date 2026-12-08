@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T01:00:16.000Z",
-  "nextSeq": 3732,
+  "savedAt": "2026-12-08T05:02:06.346Z",
+  "nextSeq": 3737,
   "items": [
     {
       "id": "cce08f87",
@@ -4572,28 +4572,12 @@
       "seq": 3717
     },
     {
-      "id": "bd9798e8",
-      "title": "nuclear-operators 의 후속: 핵 공간과 Schwartz 핵 정리, 단사 텐서곱",
-      "priority": 10,
-      "note": "#functional_analysis #analysis. 옛 cf2b8d57(id 가 nuclear-operators 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-07 둘째 회차에 nuclear-operators(부모 approximation-property, schatten-ideals)를 썼고 사영 텐서곱은 그 정의 절에 넣었다. 남은 후보: 핵 공간(nuclear space)과 Schwartz 핵 정리(부모 nuclear-operators, schwartz-distributions), 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 표현(grothendieck 문서가 있으면 그 문서 보강), Johnson–König–Maurey–Retherford 의 고윳값 정리(출처 확인 먼저). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-07T12:40:56.072Z",
-      "seq": 3718
-    },
-    {
       "id": "bbeab7c8",
       "title": "grothendieck-inequality·absolutely-summing-operators·xor-games 의 후속",
       "priority": 10,
       "note": "#functional_analysis #computation. 2026-12-07 둘째 회차에 grothendieck-inequality, absolutely-summing-operators(부모 nuclear-operators, grothendieck-inequality), xor-games(부모 bell-inequality, grothendieck-inequality)를 썼다. 남은 후보: 복소 Grothendieck 상수(Haagerup), 계수가 제한된 Grothendieck 상수 K_G(d), 비가환 Grothendieck 부등식(Pisier, Haagerup), 국소 Banach 공간 이론의 type 2 공간과 Kwapień 정리(rademacher-type 보강일 수 있음). 12.5 단계 검색 먼저, 출처 확인 먼저.",
       "createdAt": "2026-12-07T12:47:15.161Z",
       "seq": 3720
-    },
-    {
-      "id": "88c942ae",
-      "title": "slepian-lemma·generic-chaining 의 후속: Gordon 부등식과 그물 통과 정리",
-      "priority": 10,
-      "note": "#probability #analysis. 2026-12-07 둘째 회차에 slepian-lemma(부모 gaussian-processes), generic-chaining(부모 slepian-lemma, empirical-process)을 썼다. 남은 후보: Gordon 의 최소최대 비교 부등식(증분 조건의 방향 확인 먼저)과 그물 통과 정리(escape through a mesh, Gordon 1988), Gauss 폭과 압축 센싱의 측정 수(Chandrasekaran–Recht–Parrilo–Willsky 2012). 12.5 단계 검색 먼저, 출처 확인 먼저.",
-      "createdAt": "2026-12-07T12:53:30.058Z",
-      "seq": 3722
     },
     {
       "id": "f791e916",
@@ -4604,30 +4588,6 @@
       "seq": 3723
     },
     {
-      "id": "272617c2",
-      "title": "반사실적 후회 최소화(CFR) 문서",
-      "priority": 10,
-      "note": "optimization/machine_learning. 부모 후보 regret-matching 과 extensive-form 게임 문서(subgame-perfect-equilibrium). blackwell-approachability 와 regret-matching 의 활용 절이 이름만 적는다. 정보집합별 반사실적 후회, 전체 후회의 분해, CFR+ 와 고정 베팅 홀덤.",
-      "createdAt": "2026-12-07T16:55:27.329Z",
-      "seq": 3725
-    },
-    {
-      "id": "3843f3bb",
-      "title": "Vovk 의 집계 알고리즘과 혼합 가능성 문서",
-      "priority": 10,
-      "note": "machine_learning/optimization. 부모 후보 multiplicative-weights. 저장소에 언급 없음(2026-12-07 확인). 혼합 가능 손실의 상수 후회 log n / eta, 로그 손실과 제곱 손실, 지수 오목과의 관계(online-newton-step).",
-      "createdAt": "2026-12-07T16:55:27.410Z",
-      "seq": 3726
-    },
-    {
-      "id": "80905349",
-      "title": "2026-12-07 온라인 학습 새 문서 아홉의 후속 간선",
-      "priority": 10,
-      "note": "blackwell-approachability(자식 regret-matching, calibrated-forecasting), regret-matching, calibrated-forecasting, swap-regret, follow-the-perturbed-leader, exp3, winnow, online-newton-step, fixed-share 가 대부분 리프다. 후보: 다중 보정(multicalibration, calibrated-forecasting 아래, 언급만 있음), 적응 후회(fixed-share 아래), EXP3.P 와 EXP4 는 exp3 의 절로 충분한지 판단.",
-      "createdAt": "2026-12-07T16:55:27.482Z",
-      "seq": 3727
-    },
-    {
       "id": "a9fcf52a",
       "title": "Whittle 지표",
       "priority": 10,
@@ -4636,12 +4596,36 @@
       "seq": 3729
     },
     {
-      "id": "eb635736",
-      "title": "Savage 주관적 기대효용 정리",
+      "id": "5fb05580",
+      "title": "nuclear-operators 의 남은 후속: 핵 공간, 단사 텐서곱, Johnson–König–Maurey–Retherford 고윳값 정리",
       "priority": 10,
-      "note": "분야 optimization. 부모 expected-utility, ambiguity-aversion 의 형제. 행위 위의 선호 공리 P1–P7 에서 주관적 확률과 효용이 함께 나오는 Savage 정리와 Anscombe–Aumann 판. ambiguity-aversion 의 정의 절이 이름만 적고 있다. 2026-12-08 확인: 제목, 헤딩, 원어(Savage, Anscombe, subjective expected utility) 모두 저장소에 없다.",
-      "createdAt": "2026-12-08T01:00:09.674Z",
-      "seq": 3731
+      "note": "#functional_analysis #analysis. 옛 bd9798e8(id 가 schwartz-kernel-theorem 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-08 회차에 schwartz-kernel-theorem(부모 schwartz-distributions)을 썼고 핵 공간은 그 문서의 Hilbert 공간과의 차이 절에 두 문장으로 넣었다. 남은 후보: 핵 공간 문서(부모 nuclear-operators, Minlos 정리 포함), 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 표현(grothendieck-inequality 보강), JKMR 고윳값 정리(출처 확인 먼저). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-08T04:48:24.077Z",
+      "seq": 3732
+    },
+    {
+      "id": "57d4151f",
+      "title": "gordon-inequality 의 후속: 볼록 Gauss 최소최대 정리와 통계적 차원",
+      "priority": 10,
+      "note": "#probability #statistics #optimization. 2026-12-08 회차에 gordon-inequality(부모 slepian-lemma)를 썼고 그물 통과 정리와 Gauss 폭은 그 문서의 절로 넣었다. 남은 후보: 볼록 Gauss 최소최대 정리(Thrampoulidis–Oymak–Hassibi 2015, 부모 gordon-inequality, 정규화 회귀의 오차), 원뿔의 통계적 차원과 압축 센싱의 상전이(Amelunxen–Lotz–McCoy–Tropp 2014, 부모 gordon-inequality 와 compressed-sensing). 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-08T04:48:24.172Z",
+      "seq": 3733
+    },
+    {
+      "id": "b097ece8",
+      "title": "2026-12-07 온라인 학습 문서들의 남은 후속: 적응 후회, EXP3.P 와 EXP4",
+      "priority": 10,
+      "note": "#optimization #machine_learning. 옛 80905349(id 가 multicalibration 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-08 회차에 multicalibration(부모 calibrated-forecasting), aggregating-algorithm(부모 multiplicative-weights), counterfactual-regret-minimization(부모 regret-matching, subgame-perfect-equilibrium)을 썼다. 남은 후보: 적응 후회(adaptive regret, fixed-share 아래), EXP3.P 와 EXP4 는 exp3 의 절로 충분한지 판단. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-08T04:50:35.987Z",
+      "seq": 3734
+    },
+    {
+      "id": "8f94168f",
+      "title": "2026-12-08 결정 이론·게임·학습 새 문서들의 후속",
+      "priority": 10,
+      "note": "#optimization #machine_learning #probability. 2026-12-08 회차에 subjective-expected-utility(부모 expected-utility), dutch-book-theorem(부모 probability), aggregating-algorithm(부모 multiplicative-weights), counterfactual-regret-minimization(부모 regret-matching, subgame-perfect-equilibrium), sequence-form(부모 subgame-perfect-equilibrium)을 썼다. 남은 후보: Vovk–Azoury–Warmuth 예측자(aggregating-algorithm 활용 절에 한 줄, 부모 aggregating-algorithm), 시점 간 Dutch book 과 조건화(dutch-book-theorem 아래, Lewis–Teller), 실현 계획 다면체 위의 1차 방법(excessive gap technique, sequence-form 아래). 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-08T05:01:55.959Z",
+      "seq": 3736
     },
     {
       "id": "dfb3e493",
