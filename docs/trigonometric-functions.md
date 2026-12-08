@@ -90,5 +90,6 @@ $x=1$ 에서 오른쪽 급수가 수렴하므로 멱급수의 Abel 정리로 $\p
 - [Morley 삼등분선 정리](morley-trisector-theorem.md)
 - [Basel 문제](basel-problem.md)
 - [Viète 무한곱](viete-product.md)
+- [Leibniz 의 π 공식](leibniz-pi-formula.md)
 
 #analysis #complex_analysis
