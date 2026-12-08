@@ -68,6 +68,6 @@ $x=1/2$ 에서 $L_a(1/2)=a$ 이므로 좌변은 $1$ 이고 $2T(1/2)=1$ 이다. $
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Minkowski 물음표 함수](minkowski-question-mark.md)
 
 #measure_theory #probability #analysis
