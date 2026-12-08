@@ -70,8 +70,8 @@ graph TD
     - [Maclaurin 부등식](maclaurin-inequality.md): 기본 대칭다항식의 평균을 차수만큼 제곱근한 값이 차수에 따라 줄어든다는 부등식, Newton 부등식과 그 Rolle 증명
   - [Fekete 보조정리](fekete-lemma.md): 부분가법 수열을 n 으로 나눈 극한의 존재와 그 값이 하한이라는 것, 엔트로피와 증가율
   - [Stolz–Cesàro 정리](stolz-cesaro-theorem.md): 두 수열의 비의 극한을 이웃한 항의 차의 비의 극한으로 구하는 정리, Cesàro 평균과 n 제곱근 판본
-    - [Silverman–Toeplitz 정리](silverman-toeplitz-theorem.md): 가중평균 행렬이 수렴하는 수열의 극한을 보존할 세 조건, 균등유계성 원리로 보이는 필요성과 Stolz–Cesàro 정리의 유도
-      - [Kronecker 보조정리](kronecker-lemma.md): 항을 번호로 나눈 급수가 수렴하면 평균이 0 으로 간다는 정리, Abel 합산 공식으로 하는 증명과 강한 큰 수의 법칙
+    - [Silverman–Toeplitz 정리](silverman-toeplitz-theorem.md): 가중평균 행렬이 수렴하는 수열의 극한을 보존할 세 조건, 선형범함수의 노름으로 보이는 필요성과 Stolz–Cesàro 정리의 유도
+      - [Kronecker 보조정리](kronecker-lemma.md): 항을 번호로 나눈 급수가 수렴하면 평균이 0 으로 간다는 정리, 부분합산으로 하는 증명과 표본평균의 거의 확실한 수렴
       - [Euler 변환](euler-transform.md): 교대급수를 차분의 급수로 바꿔 수렴을 빠르게 하는 변환, 이항계수 가중평균으로 보이는 같은 합과 발산 급수의 합
 - [연속함수](continuity.md): $\varepsilon\text{-}\delta$ 정의와 열린집합 정의의 동치
   - [중간값 정리](intermediate-value-theorem.md): 구간 위의 연속함수가 두 끝값 사이의 모든 값을 갖는다는 정리, 이분법 증명과 구성적 근사형
@@ -305,6 +305,7 @@ graph TD
         - [Lagrange 점](lagrange-points.md): 원 제한 삼체 문제에서 회전 좌표계의 평형점 다섯, L₁ 의 거리 ∛(μ/3), Jacobi 적분, L₄ 와 L₅ 의 Routh 안정 조건
           - [Hill 영역](hill-regions.md): Jacobi 상수로 갈 수 있는 위치 2Ω ≥ C 와 영속도 곡선, 지구–달의 임계값 C₁ ≈ 3.1883 에서 L₁ 의 목이 열리는 단계, C₁ > C₂ > C₃ > C₄ = 3 − μ + μ², Hill 안정성과 Hill 반지름, Conley 의 목을 지나는 궤도
             - [Lyapunov 궤도](lyapunov-orbits.md): L₁ 과 L₂ 를 둘러싸고 도는 주기 궤도, 지구–달 L₁ 의 선형화 고윳값 ±2.93 과 ±2.33i, 안장과 중심으로 나뉜 에너지, Lyapunov 중심 정리, 목의 궤도를 네 종류로 가르는 Conley 의 분류, 안정·불안정 다양체의 관, halo 궤도
+    - [Basel 문제](basel-problem.md): 제곱의 역수의 합이 π²/6 이라는 등식, 사인의 근으로 하는 Euler 의 계산, 코탄젠트 부등식으로 끼우는 증명과 Parseval 등식의 증명
 - [Padé 근사](pade-approximants.md): 멱급수 계수를 될 수 있는 대로 많이 맞춘 두 다항식의 비, log(1+x) 의 [2/2] 근사가 x = 2 에서 주는 12/11, 분모의 연립방정식과 Padé 표, 유일성, 지수함수의 근사와 대각 근사의 A-안정성, 연분수의 근사분수, de Montessus de Ballore 정리
 - [점근급수](asymptotic-series.md): 수렴을 요구하지 않는 전개와 나머지항 조건, 최적 절단, Watson 보조정리
 - [Euler–Maclaurin 공식](euler-maclaurin.md): 합과 적분의 차이를 도함수 값의 급수로 전개
