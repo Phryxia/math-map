@@ -161,7 +161,7 @@ graph TD
 
 ## 게임과 균형
 
-먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Brouwer 고정점 정리](brouwer-fixed-point.md)(위상 개관), [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관), [Bayes 정리](bayes.md)(확률 개관), [Jensen 부등식](jensen-inequality.md)(확률 개관), [할당 문제](assignment-problem.md)(그래프 개관), [동적 계획법](dynamic-programming.md)(계산 개관), [Markov 결정 과정](markov-decision-process.md)(확률 개관), [최상위 거래 순환](top-trading-cycles.md)(그래프 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
+먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [Brouwer 고정점 정리](brouwer-fixed-point.md)(위상 개관), [Kakutani 고정점 정리](kakutani-fixed-point.md)(위상 개관), [Lyapunov 안정성](lyapunov-stability.md)(해석 개관), [Bayes 정리](bayes.md)(확률 개관), [Jensen 부등식](jensen-inequality.md)(확률 개관), [동적 계획법](dynamic-programming.md)(계산 개관), [할당 문제](assignment-problem.md)(그래프 개관), [Markov 결정 과정](markov-decision-process.md)(확률 개관), [최상위 거래 순환](top-trading-cycles.md)(그래프 개관). 시작 문서: [Nash 균형](nash-equilibrium.md).
 
 - [Nash 균형](nash-equilibrium.md): 전략형 게임의 혼합전략 균형, 고정점 논증과 minimax 값, 계산의 복잡도
   - [부분게임 완전 균형](subgame-perfect-equilibrium.md): 차례로 두는 게임에서 모든 부분게임에 균형인 전략 조합, 역진 귀납과 Kuhn 정리, 한 번 이탈 원리, Zermelo 정리, 최후통첩 게임과 Stackelberg 경쟁
@@ -178,6 +178,7 @@ graph TD
     - [Nash 구현](nash-implementation.md): 모든 Nash 균형이 바라는 결과를 내는 메커니즘의 존재, 솔로몬 왕의 문제, Maskin 단조성의 필요성과 거부권 없음을 더한 충분성, Muller–Satterthwaite 정리, 벌금을 쓰는 부분게임 완전 구현
   - [기대효용](expected-utility.md): 결과마다 정한 수의 기댓값으로 복권을 비교하는 방법, von Neumann–Morgenstern 공리와 표현 정리, 오목성과 위험 회피, 확실성 등가와 위험 프리미엄, Arrow–Pratt 계수와 Pratt 정리, Allais 역설
     - [전망 이론](prospect-theory.md): 기준점에서의 이득과 손실을 다른 함수로 재고 확률에 가중치를 씌운 선택 모형, 손실 회피 계수 2.25, 확률 가중 함수, 누적 전망 이론과 1차 확률 지배의 보존, 네 갈래의 위험 태도, Allais 역설과 확실성 효과
+    - [주관적 기대효용](subjective-expected-utility.md): 확률이 주어지지 않은 선택에서 선호로부터 주관적 확률과 효용을 함께 정하는 방법, 행위와 비교 확률, Savage 공리와 표현 정리, Anscombe–Aumann 정리, 조건부 선호와 Bayes 갱신
     - [모호성 회피](ambiguity-aversion.md): 확률을 모르는 불확실성을 더 싫어하는 태도, Ellsberg 역설과 Savage 의 확실성 원리, 분포 집합의 최소 기대효용과 Gilboa–Schmeidler 정리, Choquet 적분과 볼록 용량의 핵
   - [도덕적 해이](moral-hazard.md): 행동을 볼 수 없는 대리인에게 결과에 따른 임금으로 노력을 끌어내는 계약, 유인 조건과 참여 조건, 최선과 차선, 위험 중립 대리인에게 팔기, 우도비로 적는 Mirrlees–Holmström 조건, Jensen 부등식의 위험 비용, 정보성 원리
   - [von Neumann 최소최대 정리](von-neumann-minimax-theorem.md): 두 사람 영합 게임에서 혼합전략의 아래 값과 위 값이 같다는 정리, 선형계획 쌍대성에 의한 증명, 안장점의 교환 가능성, Sion 의 일반화, 곱셈 가중치 학습에 의한 근사
