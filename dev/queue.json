@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T00:49:22.849Z",
-  "nextSeq": 3743,
+  "savedAt": "2026-12-09T05:02:36.651Z",
+  "nextSeq": 3745,
   "items": [
     {
       "id": "cce08f87",
@@ -618,14 +618,6 @@
       "note": "2026-12-05 회차에 order-check.mjs 에 --branches(개관 갈래 절 순서 검사, 한 프로세스, 전 개관 0.5초)를 넣었다. CLAUDE.md 9절 손 검사 목록과 2절 10단계는 아직 /tmp/branch-order.sh 를 가리킨다. CLAUDE.md 는 1.5절 이슈 경로로만 고치므로 저장소 주인의 이슈가 오면 반영한다. 그 전까지는 손 검사 대신 이 옵션을 써도 판정이 같다.",
       "createdAt": "2026-12-05T08:36:53.792Z",
       "seq": 3659
-    },
-    {
-      "id": "caee05c3",
-      "title": "사람 이름 음차 에르미트·야코비 판정과 정리",
-      "priority": 50,
-      "note": "4절 용어 규칙은 사람 이름을 음차하지 않는다고 적는다. 2026-12-08 회차에 오일러 9 곳과 가우스 4 곳을 Euler, Gauss 로 고쳤다. 남은 것은 에르미트 67 곳(37 문서, 에르미트 행렬, 에르미트 작용소 등)과 야코비 11 곳(6 문서, 야코비안 포함)이다. 같은 개념을 Hermite 행렬(Hermitian matrix)로 쓴 자리도 6 곳 있어 문서끼리 용어가 어긋난다. 큐 34cffcc5 가 감마 함수 같은 그리스 문자 음차를 건수로 굳은 용어로 판정한 선례가 있으므로, 에르미트가 굳은 한국어 용어인지 먼저 판정하고 아니면 Hermite 로 통일한다. 찾기: grep -rnE \"(^|[^가-힣])(에르미트|야코비)\" docs/*.md",
-      "createdAt": "2026-12-08T16:49:43.703Z",
-      "seq": 3740
     },
     {
       "id": "08e59419",
@@ -2772,14 +2764,6 @@
       "seq": 1340
     },
     {
-      "id": "71a2d754",
-      "title": "Borcherds 곱의 남은 후속: 직교군의 자기동형 형식, Gritsenko–Nikulin 승강",
-      "priority": 10,
-      "note": "2026-09-28 회차에 후보 (a) Gross-Kohnen-Zagier 정리를 gross-kohnen-zagier 로 썼다(부모: heegner-points, borcherds-products). borcherds-products 는 이제 리프가 아니다. 남은 후보 둘. (b) 직교군의 자기동형 형식: borcherds-products 가 출력을 이 이름으로만 부르고 정의하지 않는다. 서명 (2,n) 대칭공간과 에르미트 조건, Koecher 원리, Baily-Borel 콤팩트화가 내용이 될 것이고 부모는 borcherds-products 가 아니라 siegel-modular-forms 또는 새 문서 쪽을 볼 것(선수관계 방향이 반대다: 자기동형 형식이 Borcherds 곱의 선수지식이다). check-cycle 로 방향을 먼저 확인할 것. (c) Gritsenko-Nikulin 승강: jacobi-forms 활용 절 셋째가 가리키는 경로(약한 Jacobi 형식 -> theta 분해 -> 벡터값 형식 -> 파라모듈러 형식), 부모는 jacobi-forms 와 borcherds-products 둘. borcherds-products 가 정의 없이 쓰는 용어로 남은 것: 정규화된 theta 올림, 주요부, 노름 -m 벡터의 직교여공간, 파라모듈러, 괴물 Lie 대수의 분모 공식.",
-      "createdAt": "2026-09-28T04:41:40.452Z",
-      "seq": 1351
-    },
-    {
       "id": "93ac0bf1",
       "title": "gross-kohnen-zagier 의 후속 간선",
       "priority": 10,
@@ -2914,22 +2898,6 @@
       "note": "class-number-one 이 리프다. 본문에서 이름만 쓰고 링크하지 않은 개념: Weber 함수, Kronecker 지표, 힐베르트 류체(class-field-theory 가 거두는지 확인), Rabinowitz 판정, Chudnovsky 급수, Deuring-Heilbronn 현상, Siegel 영점. 후속 후보: 실이차체의 류수(Cohen-Lenstra 휴리스틱), Siegel 영점 문서(prime-number-theorem 과 dirichlet-l-functions 아래). complex-multiplication 과 heegner-points 로는 본문 링크만 걸었고 간선은 긋지 않았다. 간선을 그으려면 complex-multiplication 이 class-number-one 의 부모가 맞는지(특이값의 정수성이 선수지식인지) 먼저 판정할 것.",
       "createdAt": "2026-10-07T04:48:39.908Z",
       "seq": 1838
-    },
-    {
-      "id": "d60d9a70",
-      "title": "convex-conjugate 의 후속 간선",
-      "priority": 10,
-      "note": "2026-10-07 35차 회차에 convex-conjugate(볼록 공액, 108줄, 커밋 fb1c9c9)를 새로 썼다. 부모는 convexity 하나이고 자식은 large-deviations 하나다. optimization-overview 의 '볼록성과 쌍대성' 갈래에 볼록성 다음으로 넣었다. 간선 판정 둘을 적어 둔다. (1) exponential-families(지수족, 204줄, 부모 maximum-likelihood, 리프)를 자식으로 두지 않았다. 로그 분할함수와 음의 엔트로피가 공액 쌍이고 자연 매개변수와 평균 매개변수의 대응이 그 문서의 핵심인데도 간선을 긋지 않은 이유는 5절 기준이다. 지수족의 정의와 개요는 공액 없이 읽히므로 공액은 배경이다. 대신 exponential-families 본문의 '## Legendre 쌍대와 Bregman divergence' 절에 볼록 공액 링크를 걸었다(커밋 0a06a7d). 그 절이 쓰던 '볼록켤레' 를 새 문서의 용어 '볼록 공액' 으로 통일한 것도 같은 수정이다. 저장소에서 convex conjugate 를 가리키는 말은 이제 '볼록 공액' 하나다. (2) lagrange-duality 를 자식으로 두지 않았다. 그 문서는 이미 convexity 의 자식이고 Lagrange 쌍대성은 공액 없이 설명되므로 부모가 되지 않는다. 자식 후보로 남은 것은 Moreau 포락과 근접 연산자의 쌍대 관계를 다루는 문서다. proximal-gradient-method 가 근접 연산자를 이미 정의하므로 중복을 먼저 확인해야 한다.",
-      "createdAt": "2026-10-07T08:49:43.562Z",
-      "seq": 1847
-    },
-    {
-      "id": "f93211bb",
-      "title": "generalized-linear-models 의 후속 간선",
-      "priority": 10,
-      "note": "2026-10-07 35차 회차에 generalized-linear-models(일반화선형모형, 123줄, 커밋 e0a08d6)를 새로 썼다. 부모는 exponential-families 와 linear-regression 둘이고 리프다. exponential-families 는 이 간선으로 리프에서 벗어났다. statistics-overview 의 '모형' 갈래에 선형회귀 다음으로 넣었다. 자식 후보 셋. (1) 소프트맥스 회귀와 교차엔트로피 손실. 활용 절 셋째가 다항분포의 정준연결이 로그 비율이고 그 역이 소프트맥스라고 적는데 저장소에 소프트맥스 문서가 없다. 신경망 출력층과 이어지므로 machine_learning 쪽 부모도 후보다. (2) 준가능도와 과대산포. 분산함수만 지정하고 분포를 지정하지 않는 추정으로, 분산함수 절의 산포모수 phi 를 고정하지 않는 확장이다. (3) 벌점 가능도. 추정값의 존재 절이 완전분리에서 최대점이 유한한 곳에 없다고 적고 벌점과 노름 제한을 해법으로 든다. regularization 쪽 문서가 있는지 먼저 확인할 것.",
-      "createdAt": "2026-10-07T08:54:15.426Z",
-      "seq": 1848
     },
     {
       "id": "0a0e41a3",
@@ -4610,6 +4578,22 @@
       "note": "#analysis. 부모 riemann-rearrangement-theorem. 양의 항만 재배열해 원래 합 이하의 값을 얻는 Sierpiński(1910) 정리와 재배열할 수 있는 번호 집합을 제한했을 때 얻는 합의 집합. 2026-12-08 확인: 저장소에 문서도 절도 없다.",
       "createdAt": "2026-12-08T12:51:42.734Z",
       "seq": 3738
+    },
+    {
+      "id": "a0081866",
+      "title": "Gritsenko–Nikulin 승강",
+      "priority": 10,
+      "note": "71a2d754 의 남은 후보 (c). jacobi-forms 활용 절 셋째가 가리키는 경로(약한 Jacobi 형식 -> theta 분해 -> 벡터값 형식 -> 파라모듈러 형식). 부모 후보는 jacobi-forms 와 orthogonal-modular-forms(2026-12-09 신설). 출력이 서명 (2,3) 직교 모듈러 형식이므로 orthogonal-modular-forms 의 작은 n 대응 표와 이어진다.",
+      "createdAt": "2026-12-09T04:41:47.914Z",
+      "seq": 3743
+    },
+    {
+      "id": "622d7a62",
+      "title": "준가능도와 과대산포",
+      "priority": 10,
+      "note": "f93211bb 의 남은 후보. 분산함수만 지정하고 분포를 지정하지 않는 추정(quasi-likelihood, Wedderburn 1974), 산포모수 phi 를 고정하지 않는 확장. 부모 generalized-linear-models. 소프트맥스와 벌점 가능도 후보는 2026-12-09 logistic-regression 의 다항 로지스틱 회귀 절과 정칙화 절로 닫았다.",
+      "createdAt": "2026-12-09T04:44:05.495Z",
+      "seq": 3744
     },
     {
       "id": "dfb3e493",
