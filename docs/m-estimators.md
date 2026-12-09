@@ -68,7 +68,7 @@ $A^{-1}BA^{-\mathsf T}$ 를 **샌드위치 분산(sandwich variance)** 이라 �
 
 ## 영향 함수
 
-영향 함수(influence function)는 분포 $F$ 에 점 $x$ 의 질량을 조금 섞었을 때 추정값이 변하는 비율이다.[^3] M-추정량에서는
+[영향함수](influence-function.md)는 분포 $F$ 에 점 $x$ 의 질량을 조금 섞었을 때 추정값이 변하는 비율이다.[^3] M-추정량에서는
 
 $$
 \mathrm{IF}(x)=-A^{-1}\psi(x,\theta_0)

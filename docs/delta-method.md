@@ -117,5 +117,6 @@ $$
 ## 더 알아보기
 
 - [Jackknife](jackknife.md)
+- [영향함수](influence-function.md)
 
 #statistics #probability

@@ -91,6 +91,7 @@ graph TD
 - [경험 과정](empirical-process.md): 함수족을 지표로 갖는 확률과정, Donsker 족과 덮개수, 사슬 묶기와 Dudley 적분
 - [붓스트랩](bootstrap.md): 경험 분포에서 다시 표본을 뽑아 분포를 세우는 절차, Donsker 족에서의 타당성과 표본 최대값에서 깨지는 예
 - [Jackknife](jackknife.md): 관측값을 하나씩 뺀 추정값으로 치우침과 분산을 추정하는 방법, 1/n 치우침의 제거, 표본평균에서 s²/n 과의 일치, 표본 중위수에서의 실패
+- [영향함수](influence-function.md): 관측값 하나를 섞었을 때 추정값이 움직이는 비율, 평균의 x−μ 와 중앙값의 유계인 계단, von Mises 전개로 얻는 점근 분산, 총오차 민감도와 Hampel 의 최적성
 - [Hill 추정량](hill-estimator.md): 가장 큰 k 개 값과 문턱의 로그 비 평균으로 꼬리 지수를 추정, 정확한 Pareto 표본의 감마분포, 일치성과 점근 정규성, Hill 그림과 높은 분위수의 외삽
 - [재조정 범위 분석](rescaled-range.md): 누적 편차의 범위를 표준편차로 나눈 값이 토막 길이에 따라 자라는 지수로 Hurst 지수를 추정하는 방법, 독립 표본의 √n 과 유한 표본 치우침, 수정 R/S 통계량
   - [추세 제거 요동 분석](detrended-fluctuation-analysis.md): 누적 곡선을 토막마다 다항식으로 맞춘 뒤 남는 요동이 토막 길이에 따라 자라는 지수, Hurst 지수와의 관계, 다항식 추세 제거
