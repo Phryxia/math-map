@@ -83,7 +83,7 @@ $$
 \mathbb E\Bigl\lbrack\frac{TY(1)}{e(Z)}\Bigm\vert Z\Bigr\rbrack=\frac{e(Z)\thinspace\mathbb E\lbrack Y(1)\mid Z\rbrack}{e(Z)}=\mathbb E\lbrack Y(1)\mid Z\rbrack
 $$
 
-대조군 쪽도 같으므로 참 성향 점수를 쓴 $\hat\tau_{\mathrm{IPW}}$ 는 불편추정량이다. 조사 표본에서 포함 확률의 역수로 가중하는 Horvitz–Thompson 추정량(Horvitz–Thompson estimator)과 같은 꼴이고, [중요도 표집](importance-sampling.md)의 가중치와도 같은 꼴이다.
+대조군 쪽도 같으므로 참 성향 점수를 쓴 $\hat\tau_{\mathrm{IPW}}$ 는 불편추정량이다. 조사 표본에서 포함 확률의 역수로 가중하는 [Horvitz–Thompson 추정량](horvitz-thompson-estimator.md)과 같은 꼴이고, [중요도 표집](importance-sampling.md)의 가중치와도 같은 꼴이다.
 
 ## 겹침과 분산
 

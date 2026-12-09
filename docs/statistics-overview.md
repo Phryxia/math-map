@@ -55,6 +55,7 @@ graph TD
       - [Schnabel 추정량](schnabel-estimator.md): 여러 번의 포획 기록을 모은 집단 크기 ΣC_tM_t/ΣR_t, 이항 근사 가능도에서 나오는 유도, 날마다의 Lincoln–Petersen 추정의 가중 평균, 직선 그림으로 하는 가정 점검
       - [Jolly–Seber 모형](jolly-seber-model.md): 개체가 죽고 들어오는 집단에서 여러 번의 포획 기록으로 낸 시점별 집단 크기와 생존율, 다시 잡히는 비율로 어림한 살아 있는 표시 개체 수 M = m + Rz/r, 추정할 수 없는 마지막 구간, Cormack–Jolly–Seber 가능도와 Seber 보정
   - [다중대체](multiple-imputation.md): 빈칸을 사후예측분포에서 여러 번 채운 자료 여러 벌, 완전 무작위·무작위·비무작위 결측, 무시가능성, Rubin 결합 규칙과 빠진 정보의 비율, 비무작위 결측의 민감도 분석
+- [Horvitz–Thompson 추정량](horvitz-thompson-estimator.md): 뽑힌 개체의 값을 포함확률로 나누어 더한 모집단 합계, 분포 가정 없는 불편성, Sen–Yates–Grundy 분산, 크기에 비례하는 표집, Hájek 추정량
 
 ## 검정과 구간
 
