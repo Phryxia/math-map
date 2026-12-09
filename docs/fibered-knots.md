@@ -22,7 +22,7 @@ $$
 
 ## 올이 있는 매듭
 
-$S^3$ 의 매듭 $K$ 에 대해 사상 $p\colon S^3\setminus K\to S^1$ 이 [올다발](fibrations.md)이고, 각 올의 폐포가 $K$ 를 경계로 갖는 Seifert 곡면(Seifert surface)이면 $K$ 를 올이 있는 매듭이라 한다. 올 $F$ 를 그 매듭의 **올 곡면(fiber surface)** 이라 한다.
+$S^3$ 의 매듭 $K$ 에 대해 사상 $p\colon S^3\setminus K\to S^1$ 이 [올다발](fibrations.md)이고, 각 올의 폐포가 $K$ 를 경계로 갖는 [Seifert 곡면](seifert-surfaces.md)이면 $K$ 를 올이 있는 매듭이라 한다. 올 $F$ 를 그 매듭의 **올 곡면(fiber surface)** 이라 한다.
 
 직관 절의 삼엽매듭은 올 곡면이 구멍 하나 뚫린 원환면인 올이 있는 매듭이다.
 

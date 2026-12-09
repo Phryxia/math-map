@@ -186,6 +186,7 @@ graph TD
 - [Riemann 곡면](riemann-surfaces.md): 다가 함수를 한 값으로 만드는 복소 1 차원 다양체
   - [Teichmüller 공간](teichmuller-space.md): 같은 곡면 위 복소구조의 모듈라이
 - [매듭 불변량](knot-invariants.md): 도식 조작에 변하지 않는 양, 매듭군과 [Jones 다항식](jones-polynomial.md)
+  - [Seifert 곡면](seifert-surfaces.md): 매듭을 경계로 갖는 방향 있는 곡면, Seifert 알고리즘과 종수 공식, 풀린 매듭의 판정, 연결합의 가법성, Seifert 행렬과 부호수
   - [Alexander 다항식](alexander-polynomial.md): Seifert 곡면 위 곡선의 꼬임수로 만든 행렬의 행렬식, Conway 관계와 종수의 하한
     - [올이 있는 매듭](fibered-knots.md): 여집합이 원 위의 곡면다발인 매듭, 올 곡면과 모노드로미, 모노드로미의 특성다항식인 Alexander 다항식과 5₂ 의 판정, Stallings 올화 정리, 8자 매듭, Nielsen–Thurston 분류와 여집합의 기하
   - [땋임군](braid-groups.md): 가닥을 꼬는 조작이 이루는 유한표시군

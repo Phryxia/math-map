@@ -20,7 +20,7 @@ $\pm t^k$ 배를 빼면 Alexander 다항식은 곡면의 선택에 의존하지 
 
 # 정의
 
-방향을 준 매듭 $K\subset S^3$ 을 경계로 갖는 콤팩트하고 연결된 방향을 준 곡면 $F\subset S^3$ 을 **Seifert 곡면(Seifert surface)** 이라 한다. 모든 매듭은 Seifert 곡면을 가진다. 도식에서 곡면을 만드는 직관 절의 절차를 Seifert 알고리즘(Seifert's algorithm)이라 한다.
+방향을 준 매듭 $K\subset S^3$ 을 경계로 갖는 콤팩트하고 연결된 방향을 준 곡면 $F\subset S^3$ 을 [Seifert 곡면](seifert-surfaces.md)이라 한다. 모든 매듭은 Seifert 곡면을 가진다. 도식에서 곡면을 만드는 직관 절의 절차를 Seifert 알고리즘(Seifert's algorithm)이라 한다.
 
 $F$ 의 종수가 $g$ 이면 $H_1(F;\mathbb Z)\cong\mathbb Z^{2g}$ 이다. 기저 $a_1,\dots,a_{2g}$ 에 대해
 
@@ -78,6 +78,7 @@ $$
 ## 선수지식
 
 - [매듭 불변량](knot-invariants.md)
+- [Seifert 곡면](seifert-surfaces.md)
 
 ## 더 알아보기
 

@@ -150,6 +150,7 @@ $V\ne1$ 이므로 삼엽매듭은 풀린 매듭이 아니고, $V(t)\ne V(t^{-1})
 
 ### 다항식 불변량과 호몰로지
 
+- [Seifert 곡면](seifert-surfaces.md)
 - [Alexander 다항식](alexander-polynomial.md)
 - [Jones 다항식](jones-polynomial.md)
 - [HOMFLY 다항식](homfly-polynomial.md)

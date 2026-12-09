@@ -41,7 +41,7 @@ $c$ 성분 링크에서 다음이 성립한다.
 - $V\_L(1)=(-2)^{c-1}$. 매듭이면 $1$ 이다.
 - $\omega=e^{2\pi i/3}$ 에서 $V\_L(\omega)=1$ 이다.
 - 매듭이면 $\vert V\_K(-1)\vert=\vert\Delta\_K(-1)\vert$ 이고, 이 값을 매듭의 행렬식(determinant)이라 한다. $\Delta\_K$ 는 Alexander 다항식이다.
-- 매듭이면 $V\_K(i)=(-1)^{\mathrm{Arf}(K)}$ 이다. $\mathrm{Arf}(K)$ 는 Seifert 곡면(Seifert surface)에서 정해지는 $\mathbb Z/2$ 값인 Arf 불변량(Arf invariant)이다.
+- 매듭이면 $V\_K(i)=(-1)^{\mathrm{Arf}(K)}$ 이다. $\mathrm{Arf}(K)$ 는 [Seifert 곡면](seifert-surfaces.md)에서 정해지는 $\mathbb Z/2$ 값인 Arf 불변량(Arf invariant)이다.
 
 삼엽매듭의 $V=t+t^3-t^4$ 에서 $V(1)=1$, $V(\omega)=\omega+1-\omega=1$, $V(-1)=-3$, $V(i)=-1$ 이다. 삼엽매듭의 행렬식은 $3$ 이고 Arf 불변량은 $1$ 이다.
 

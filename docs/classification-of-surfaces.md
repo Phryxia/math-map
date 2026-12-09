@@ -213,5 +213,6 @@ $$
 - [사상류군](mapping-class-group.md)
 - [Teichmüller 공간](teichmuller-space.md)
 - [그래프의 종수](graph-genus.md)
+- [Seifert 곡면](seifert-surfaces.md)
 
 #topology #differential_geometry #graph_theory #theorem
