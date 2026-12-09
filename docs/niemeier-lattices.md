@@ -148,7 +148,7 @@ $$
 L_C=\lbrace x\in\mathbb Z^n:x\bmod2\in C\rbrace/\sqrt2
 $$
 
-$C$ 가 자기쌍대이면 $L_C$ 가 유니모듈러이고 모든 부호어 무게가 4 의 배수이면 짝수다. 확장 Hamming 부호가 $E_8$ 을, 확장 Golay 부호가 Leech 격자를 준다(후자는 Construction B/C 로 보정을 거친다). [오류정정부호](error-correcting-codes.md)의 분류와 격자 분류가 같은 문제의 두 판본이고, 부호의 무게 열거다항식과 격자의 theta 급수가 서로 번역된다.
+$C$ 가 자기쌍대이면 $L_C$ 가 유니모듈러이고 모든 부호어 무게가 4 의 배수이면 짝수다. [확장 Hamming 부호](hamming-codes.md)가 $E_8$ 을, 확장 Golay 부호가 Leech 격자를 준다(후자는 Construction B/C 로 보정을 거친다). [오류정정부호](error-correcting-codes.md)의 분류와 격자 분류가 같은 문제의 두 판본이고, 부호의 무게 열거다항식과 격자의 theta 급수가 서로 번역된다.
 
 ## 등스펙트럼 다양체
 

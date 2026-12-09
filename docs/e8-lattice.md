@@ -65,7 +65,7 @@ $D_8$ 은 $\mathbb Z^8$ 의 절반이라 $\det D_8=2$ 이고, $E_8$ 은 $D_8$ �
 
 ## Construction A
 
-$C$ 를 [자기쌍대 부호](self-dual-codes.md)의 직관 절에 나오는 길이 $8$ 의 확장 Hamming 부호(extended Hamming code)로 둔다. 부호어 $16$ 개의 무게는 $0$ 하나, $4$ 열넷, $8$ 하나다. 다음 격자를 $C$ 의 **Construction A** 라 한다.
+$C$ 를 [자기쌍대 부호](self-dual-codes.md)의 직관 절에 나오는 길이 $8$ 의 [확장 Hamming 부호](hamming-codes.md)(extended Hamming code)로 둔다. 부호어 $16$ 개의 무게는 $0$ 하나, $4$ 열넷, $8$ 하나다. 다음 격자를 $C$ 의 **Construction A** 라 한다.
 
 $$
 L_C=\frac1{\sqrt2}\Bigl\lbrace v\in\mathbb Z^8:\ v\bmod 2\in C\Bigr\rbrace

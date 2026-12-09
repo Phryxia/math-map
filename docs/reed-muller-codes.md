@@ -54,7 +54,7 @@ $$
 
 - $\mathrm{RM}(0,m)$ 은 길이 $2^m$ 의 반복 부호, $\mathrm{RM}(m,m)$ 은 $\mathbb F_2^{2^m}$ 전체다.
 - $\mathrm{RM}(m-1,m)$ 은 무게가 짝수인 벡터 전체다.
-- $\mathrm{RM}(m-2,m)$ 은 Hamming 부호에 전체 패리티 비트 하나를 붙인 $\lbrack 2^m,\ 2^m-m-1,\ 4\rbrack$ 확장 Hamming 부호(extended Hamming code)다. $m=3$ 이면 $\mathrm{RM}(1,3)$ 과 같다.
+- $\mathrm{RM}(m-2,m)$ 은 [Hamming 부호](hamming-codes.md)에 전체 패리티 비트 하나를 붙인 $\lbrack 2^m,\ 2^m-m-1,\ 4\rbrack$ 확장 Hamming 부호(extended Hamming code)다. $m=3$ 이면 $\mathrm{RM}(1,3)$ 과 같다.
 - 쌍대 부호는 $\mathrm{RM}(r,m)^\perp=\mathrm{RM}(m-r-1,m)$ 이다[^1]. 차수의 합이 $m-1$ 이하인 두 단항식의 곱은 $x_1\cdots x_m$ 이 아니고, 모든 변수를 다 쓰지 않은 단항식은 짝수 개의 점에서 $1$ 이라 내적이 $0$ 이다. 차원을 더하면 $2^m$ 이다.
 
 ## 일차 부호와 Hadamard 행렬

@@ -54,7 +54,7 @@ $H(2,3)$ 의 고윳값은 $4$, $1$, $-2$ 이고 중복도는 $1$, $4$, $4$ 다. 
 
 # 활용
 
-- [오류정정부호](error-correcting-codes.md). 길이 $d$ 의 $q$ 진 부호는 $H(d,q)$ 의 정점 집합이고, 최소 거리가 $2e+1$ 이상이면 반지름 $e$ 인 공들이 겹치지 않는다. 공들이 정점을 빠짐없이 덮는 부호가 완전 부호이고, Hamming 부호가 $e=1$ 인 예다.
+- [오류정정부호](error-correcting-codes.md). 길이 $d$ 의 $q$ 진 부호는 $H(d,q)$ 의 정점 집합이고, 최소 거리가 $2e+1$ 이상이면 반지름 $e$ 인 공들이 겹치지 않는다. 공들이 정점을 빠짐없이 덮는 부호가 완전 부호이고, [Hamming 부호](hamming-codes.md)가 $e=1$ 인 예다.
 - [Delsarte 선형계획 상한](delsarte-lp-bound.md). $H(d,q)$ 의 거리별 관계가 Hamming 체계를 이루고, 부호의 거리 분포가 만족하는 부등식을 고윳값 표에서 얻는다.
 - [MacWilliams 항등식](macwilliams-identity.md). 선형부호와 쌍대 부호의 무게 분포를 잇는 변환이 위 고유벡터 $\omega^{a\cdot x}$ 에 대한 전개다.
 

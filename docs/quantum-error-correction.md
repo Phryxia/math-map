@@ -86,7 +86,7 @@ $$
 
 $C\_2\subseteq C\_1$ 이 $\mathbb F\_2^n$ 의 선형부호이고 차원이 각각 $k\_2$, $k\_1$ 이라 한다. $C\_1$ 과 $C\_2^\perp$ 가 둘 다 비트 $t$ 개의 오류를 고치면, $C\_1$ 의 검사 행렬 행마다 $Z$ 를, $C\_2$ 의 생성 행렬 행마다 $X$ 를 놓은 안정자 부호는 큐비트 $t$ 개의 오류를 고치는 $\lbrack\lbrack n,k\_1-k\_2\rbrack\rbrack$ 부호다(Calderbank–Shor–Steane 부호, CSS code)[^3]. $Z$ 쪽 생성원이 비트 뒤집기를, $X$ 쪽 생성원이 부호 바꾸기를 따로 잡는다.
 
-[오류정정부호](error-correcting-codes.md)의 Hamming 부호 $\lbrack 7,4,3\rbrack$ 를 $C\_1$ 로, 그 쌍대부호 $\lbrack 7,3,4\rbrack$ 를 $C\_2$ 로 두면 $C\_2\subseteq C\_1$ 이고 $C\_2^\perp=C\_1$ 이다. 결과는 큐비트 하나를 일곱 개에 적는 $\lbrack\lbrack 7,1,3\rbrack\rbrack$ 부호이고 Steane 부호(Steane code)라 한다.
+[오류정정부호](error-correcting-codes.md)의 [Hamming 부호](hamming-codes.md) $\lbrack 7,4,3\rbrack$ 를 $C\_1$ 로, 그 쌍대부호 $\lbrack 7,3,4\rbrack$ 를 $C\_2$ 로 두면 $C\_2\subseteq C\_1$ 이고 $C\_2^\perp=C\_1$ 이다. 결과는 큐비트 하나를 일곱 개에 적는 $\lbrack\lbrack 7,1,3\rbrack\rbrack$ 부호이고 Steane 부호(Steane code)라 한다.
 
 ## 다섯 큐비트 부호
 

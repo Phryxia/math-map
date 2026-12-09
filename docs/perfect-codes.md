@@ -30,7 +30,7 @@ $$
 \vert C\vert\sum_{i=0}^{e}\binom ni(q-1)^i=q^n
 $$
 
-길이 $2^r-1$ 의 이진 Hamming 부호는 $1$-완전 부호이고, [Golay 부호](golay-codes.md) $\lbrack 23,12,7\rbrack$ 은 $3$-완전 부호다. 부호어가 하나뿐인 부호, 공간 전체, 길이가 홀수인 이진 반복 부호를 자명한 완전 부호라 한다. 직관 절의 $\lbrace 00000,11111\rbrace$ 이 반복 부호다.
+길이 $2^r-1$ 의 이진 [Hamming 부호](hamming-codes.md)는 $1$-완전 부호이고, [Golay 부호](golay-codes.md) $\lbrack 23,12,7\rbrack$ 은 $3$-완전 부호다. 부호어가 하나뿐인 부호, 공간 전체, 길이가 홀수인 이진 반복 부호를 자명한 완전 부호라 한다. 직관 절의 $\lbrace 00000,11111\rbrace$ 이 반복 부호다.
 
 ## Lloyd 다항식
 

@@ -50,7 +50,7 @@ $n=q^m-1$ 이면 $\mathbb F\_{q^m}$ 위에서 $c(\beta^j)=0$ ($j=b,\dots,b+\delt
 
 # 활용
 
-- **Hamming 부호.** 이진 원시 좁은 의미 BCH 부호에서 $\delta=3$ 이면 $g=M\_1$ 이고, 길이 $2^m-1$ 의 Hamming 부호 $[2^m-1,2^m-1-m,3]$ 이 나온다. [오류정정부호](error-correcting-codes.md)의 Hamming 부호는 BCH 부호의 특수 사례다.
+- **[Hamming 부호](hamming-codes.md).** 이진 원시 좁은 의미 BCH 부호에서 $\delta=3$ 이면 $g=M\_1$ 이고, 길이 $2^m-1$ 의 Hamming 부호 $[2^m-1,2^m-1-m,3]$ 이 나온다. [오류정정부호](error-correcting-codes.md)의 Hamming 부호는 BCH 부호의 특수 사례다.
 - **플래시 메모리.** NAND(not-AND) 플래시의 페이지마다 이진 BCH 부호의 패리티를 덧붙여 읽기 오류 수십 비트를 고친다. 오류가 고르게 흩어진 비트 오류여서 기호 단위의 Reed–Solomon 부호보다 비트 단위의 BCH 부호가 맞는다.
 - **위성 방송.** 디지털 위성 방송 표준 DVB-S2(Digital Video Broadcasting – Satellite – Second Generation)는 안쪽에 저밀도 패리티 검사 부호를 두고 바깥쪽에 BCH 부호를 두어, 안쪽 복호가 남긴 소수의 비트 오류를 바깥쪽이 고친다.
 
