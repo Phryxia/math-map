@@ -215,5 +215,6 @@ $$
 - [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)
 - [확률 그래프 모형](graphical-models.md)
 - [Thompson 표집](thompson-sampling.md)
+- [다중대체](multiple-imputation.md)
 
 #statistics #probability #machine_learning
