@@ -86,7 +86,7 @@ Hake 정리(Hake's theorem)에 따르면 모든 $c\lt b$ 에서 $\lbrack a,c\rbr
 
 - 미분방정식. Kurzweil 은 일반화된 [상미분방정식](ordinary-differential-equations.md)의 해를 다루려고 이 적분을 도입했다[^2]. 우변이 시간에 대해 심하게 흔들리는 방정식의 해의 연속 의존성을 다룬다.
 - 교육. 정의가 Riemann 합의 꼴을 유지하면서 Lebesgue 적분보다 넓은 함수를 적분하므로, 측도론 없이 미적분학의 기본 정리를 가정 없이 진술하는 데 쓴다.
-- 동치인 적분. Denjoy 적분(Denjoy integral)과 [Perron 적분](perron-integral.md)은 정의가 다르지만 같은 함수를 같은 값으로 적분한다[^3].
+- 동치인 적분. [Denjoy 적분](denjoy-integral.md)과 [Perron 적분](perron-integral.md)은 정의가 다르지만 같은 함수를 같은 값으로 적분한다[^3].
 
 [^1]: R. Henstock, "Definitions of Riemann type of the variational integrals", Proceedings of the London Mathematical Society (3) 11 (1961), 402–418.
 [^2]: J. Kurzweil, "Generalized ordinary differential equations and continuous dependence on a parameter", Czechoslovak Mathematical Journal 7 (1957), 418–449.

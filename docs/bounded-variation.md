@@ -105,9 +105,18 @@ Cantor 함수에서는 $\mu_F$ 가 Cantor 집합에 실려 있고 그 집합의 
 
 ## 더 알아보기
 
+### 적분
+
 - [Riemann–Stieltjes 적분](riemann-stieltjes-integral.md)
+- [Denjoy 적분](denjoy-integral.md)
+
+### 미분
+
 - [Lebesgue 미분정리](lebesgue-differentiation.md)
 - [Rademacher 정리](rademacher-theorem.md)
+
+### 다른 분야에서의 쓰임
+
 - [Mumford–Shah 범함수](mumford-shah-functional.md)
 - [Koksma–Hlawka 부등식](koksma-hlawka-inequality.md)
 

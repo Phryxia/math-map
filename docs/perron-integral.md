@@ -72,7 +72,7 @@ $\delta$-세밀한 표지 분할에서 조각마다 더하면 Riemann 합 $S$ �
 
 앞 절의 동치와 Henstock–Kurzweil 적분의 성질에서, [Lebesgue 적분](lebesgue-integral.md) 가능한 함수는 Perron 적분 가능하고 두 값이 같다. $f$ 와 $\vert f\vert$ 가 모두 Perron 적분 가능하면 $f$ 는 Lebesgue 적분 가능하다[^3].
 
-Denjoy 적분(Denjoy integral)도 같은 함수를 같은 값으로 적분한다. Denjoy 적분은 Lebesgue 적분에서 시작해 초한 귀납으로 적분 가능한 함수를 넓혀 가는 정의이고, Perron 적분과 같다는 것은 Hake, Alexandroff, Looman 이 증명했다[^1].
+[Denjoy 적분](denjoy-integral.md)도 같은 함수를 같은 값으로 적분한다. Denjoy 적분은 Lebesgue 적분에서 시작해 초한 귀납으로 적분 가능한 함수를 넓혀 가는 정의이고, Perron 적분과 같다는 것은 Hake, Alexandroff, Looman 이 증명했다[^1].
 
 # 활용
 
@@ -94,6 +94,6 @@ Denjoy 적분(Denjoy integral)도 같은 함수를 같은 값으로 적분한다
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Denjoy 적분](denjoy-integral.md)
 
 #analysis #measure_theory
