@@ -138,5 +138,6 @@ $L^\infty\subset\mathrm{BMO}$ 이고 $\ln\vert x\vert$ 가 BMO 에 들어 포함
 - [극대 특이적분](maximal-singular-integral.md)
 - [Littlewood–Paley 이론](littlewood-paley.md)
 - [유계 평균 진동 공간](bounded-mean-oscillation.md)
+- [Beurling 변환](beurling-transform.md)
 
 #analysis #functional_analysis #measure_theory

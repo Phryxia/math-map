@@ -46,7 +46,7 @@ $$
 
 $\Vert\mu\Vert\_\infty\lt 1$ 인 가측 함수 $\mu$ 마다 $\mathbb C$ 위에서 Beltrami 방정식의 동형사상 해가 존재하고, $0,1,\infty$ 를 고정하는 조건에서 유일하다. 이것이 **가측 Riemann 사상 정리(measurable Riemann mapping theorem)** 다.[^1]
 
-증명의 요지. Cauchy 변환(Cauchy transform)과 Beurling 변환(Beurling transform) $S$ 를 써서 $f\_{\bar z}=\mu f_z$ 를 $h=\mu Sh+\mu$ 꼴의 적분방정식으로 적는다. $S$ 가 $L^2$ 에서 등거리이므로 $\Vert\mu\Vert\_\infty\lt 1$ 에서 Neumann 급수(Neumann series)가 수렴한다. 얻은 $h$ 에서 $f$ 를 적분으로 구한다.
+증명의 요지. Cauchy 변환(Cauchy transform)과 [Beurling 변환](beurling-transform.md) $S$ 를 써서 $f\_{\bar z}=\mu f_z$ 를 $h=\mu Sh+\mu$ 꼴의 적분방정식으로 적는다. $S$ 가 $L^2$ 에서 등거리이므로 $\Vert\mu\Vert\_\infty\lt 1$ 에서 Neumann 급수(Neumann series)가 수렴한다. 얻은 $h$ 에서 $f$ 를 적분으로 구한다.
 
 ## 합성과 극한
 

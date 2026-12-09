@@ -83,7 +83,7 @@ $$
 # 활용
 
 - [Schauder 기저](schauder-bases.md)의 Haar 계. $L^p\lbrack 0,1)$ $(1\lt p\lt\infty)$ 에서 Haar 계수의 부호를 바꾸는 것은 이진 여과에 대한 martingale 변환이므로, Haar 계의 무조건 상수가 정확히 $p^\ast-1$ 이다[^1].
-- Beurling 변환의 노름. 평면의 Beurling 변환을 [Brown 운동](brownian-motion.md)의 martingale 변환의 조건부 기댓값으로 적으면, 이 부등식의 연속시간 판본에서 $L^p$ 노름이 $4(p^\ast-1)$ 이하로 나온다[^2]. 노름이 $p^\ast-1$ 이라는 것이 Iwaniec 추측이다.
+- [Beurling 변환](beurling-transform.md)의 노름. 평면의 Beurling 변환을 [Brown 운동](brownian-motion.md)의 martingale 변환의 조건부 기댓값으로 적으면, 이 부등식의 연속시간 판본에서 $L^p$ 노름이 $4(p^\ast-1)$ 이하로 나온다[^2]. 노름이 $p^\ast-1$ 이라는 것이 Iwaniec 추측이다.
 - 조화해석의 Bellman 함수 방법(Bellman function method). 가중치 부등식이나 이진 작용소의 부등식에서 걸음마다 늘지 않는 함수를 찾아 상수를 정하는 같은 방법이다.
 
 [^1]: D. L. Burkholder, "Boundary value problems and sharp inequalities for martingale transforms", Annals of Probability 12 (1984), 647–702.

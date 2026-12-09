@@ -399,6 +399,7 @@ graph TD
 - [Fourier 제한 추측](fourier-restriction-conjecture.md): Fourier 변환을 구면 위로 제한한 값이 Lᵖ 노름으로 조절되는 범위, 구면 측도의 Fourier 변환이 줄어드는 속도와 평평한 원판의 비교, Stein–Tomas 정리와 Knapp 예, 평면의 경우와 Kakeya, Bochner–Riesz 추측과의 관계
 - [Hilbert 변환](hilbert-transform.md): 각 주파수 성분의 위상을 90 도 늦추는 주값 적분, 조화 켤레의 경계값, M. Riesz 정리의 Lᵖ 유계성과 끝점의 약형 부등식
 - [Calderón–Zygmund 이론](calderon-zygmund-theory.md): 특이적분 작용소의 $L^p$ 유계성과 분해
+  - [Beurling 변환](beurling-transform.md): 켤레 복소 방향 도함수를 복소 방향 도함수로 바꾸는 평면의 특이적분, L² 유니터리, Iwaniec 추측, Beltrami 방정식의 Neumann 급수
 - [극대 특이적분](maximal-singular-integral.md): 절단 적분의 상한, Cotlar 부등식과 주값의 각점 존재
 - [Littlewood–Paley 이론](littlewood-paley.md): 주파수의 이진 분해, 제곱함수와 $L^p$ 노름의 동등성
 - [유계 평균 진동 공간](bounded-mean-oscillation.md): 구간마다 평균에서 벗어난 크기의 평균이 유계인 함수, log|x| 의 2/e, John–Nirenberg 부등식, 특이적분의 끝점 유계성, H¹ 과의 쌍대성과 Carleson 측도 판정
