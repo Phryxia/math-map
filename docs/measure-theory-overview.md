@@ -78,6 +78,7 @@ graph TD
   - [Riesz–Markov–Kakutani 표현 정리](riesz-markov-kakutani.md): 연속함수 공간 위의 양의 선형범함수를 정칙 측도의 적분으로 쓰는 정리, $C(K)$ 의 쌍대 공간
 - [측도변환](change-of-measure.md): Radon–Nikodym 도함수로서의 우도비, 중요도 표본추출
 - [유계변동 함수](bounded-variation.md): Jordan 분해, 절대연속과 미적분의 기본정리, Cantor 함수
+  - [Luzin N 성질](luzin-n-property.md): 길이 0 인 집합을 길이 0 인 집합으로 보내는 성질, Cantor 함수가 어기는 것, 연속 유계변동 함수에서 절대연속과 동치라는 Banach–Zarecki 정리
   - [Riemann–Stieltjes 적분](riemann-stieltjes-integral.md): 적분자의 증분으로 무게를 주는 적분, 유계변동 적분자에서의 존재와 [부분적분](integration-by-parts.md), Lebesgue–Stieltjes 측도와의 대응
 - [Lebesgue 미분정리](lebesgue-differentiation.md): 작은 공 위 평균의 수렴, 극대함수와 Vitali 덮개, 밀도점
   - [근사 도함수](approximate-derivative.md): 밀도 0 인 집합을 무시한 할선 기울기의 극한, 가측함수의 거의 모든 점에서의 근사 연속성, 유계인 근사 연속 함수의 원시함수, Whitney 정리

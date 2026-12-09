@@ -60,8 +60,8 @@ AC∗ 의 진동을 끝점의 차 $\vert F(d_k)-F(c_k)\vert$ 로 바꾼 조건�
 
 - 원시함수 문제. Denjoy 는 모든 점에서 미분 가능한 함수를 그 도함수로부터 복원하는 문제를 풀려고 이 적분을 만들었다[^3]. 도함수가 주어지면 totalization 의 단계를 밟아 원시함수를 구성한다.
 - 적분의 비교. Lebesgue, Denjoy, Perron, Henstock–Kurzweil 적분의 포함 관계를 따질 때 Denjoy 적분의 ACG∗ 조건이 기준이 된다. Lebesgue 적분 가능한 것은 원시함수가 $E_1=\lbrack a,b\rbrack$ 하나에서 AC∗ 인 경우다.
-[^1]: R. A. Gordon, *The Integrals of Lebesgue, Denjoy, Perron, and Henstock*, Graduate Studies in Mathematics 4, American Mathematical Society, 1994, 6 장, 7 장, 15 장.
-[^2]: S. Saks, *Theory of the Integral*, 2nd ed., Monografie Matematyczne 7, Warszawa–Lwów, 1937, 8 장.
+[^1]: R. A. Gordon, *The Integrals of Lebesgue, Denjoy, Perron, and Henstock*, Graduate Studies in Mathematics 4, American Mathematical Society, 1994.
+[^2]: S. Saks, *Theory of the Integral*, 2nd ed., Monografie Matematyczne 7, Warszawa–Lwów, 1937.
 [^3]: A. Denjoy, "Une extension de l'intégrale de M. Lebesgue", Comptes Rendus de l'Académie des Sciences 154 (1912), 859–862.
 
 # 연관 문서

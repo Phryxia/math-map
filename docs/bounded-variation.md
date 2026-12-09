@@ -113,6 +113,7 @@ Cantor 함수에서는 $\mu_F$ 가 Cantor 집합에 실려 있고 그 집합의 
 ### 미분
 
 - [Lebesgue 미분정리](lebesgue-differentiation.md)
+- [Luzin N 성질](luzin-n-property.md)
 - [Rademacher 정리](rademacher-theorem.md)
 
 ### 다른 분야에서의 쓰임

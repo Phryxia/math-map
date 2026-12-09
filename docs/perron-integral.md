@@ -80,7 +80,7 @@ $\delta$-세밀한 표지 분할에서 조각마다 더하면 Riemann 합 $S$ �
 - Henstock–Kurzweil 적분의 성질. 두 적분이 같으므로 한쪽에서 보인 성질이 다른 쪽으로 옮겨진다. Kurzweil 은 일반화된 [상미분방정식](ordinary-differential-equations.md)을 다루려고 Perron 적분을 Riemann 합의 꼴로 다시 정의했다[^4].
 - 위아래에서 조이는 수. 위 함수 전체의 하한과 아래 함수 전체의 상한을 맞추는 방법은 [Dirichlet 문제](dirichlet-problem.md)의 Perron 해와 같은 꼴이다. 거기서는 기울기 부등식 대신 평균값 부등식을 만족하는 함수들을 모은다.
 
-[^1]: S. Saks, *Theory of the Integral*, 2nd ed., Monografie Matematyczne 7, Warszawa–Lwów, 1937, 6 장과 8 장. 원래 정의는 O. Perron, "Über den Integralbegriff", Sitzungsberichte der Heidelberger Akademie der Wissenschaften, Math.-naturwiss. Klasse, Abt. A, 16 (1914).
+[^1]: S. Saks, *Theory of the Integral*, 2nd ed., Monografie Matematyczne 7, Warszawa–Lwów, 1937. 원래 정의는 O. Perron, "Über den Integralbegriff", Sitzungsberichte der Heidelberger Akademie der Wissenschaften, Math.-naturwiss. Klasse, Abt. A, 16 (1914).
 [^2]: R. A. Gordon, *The Integrals of Lebesgue, Denjoy, Perron, and Henstock*, Graduate Studies in Mathematics 4, American Mathematical Society, 1994.
 [^3]: R. G. Bartle, *A Modern Theory of Integration*, Graduate Studies in Mathematics 32, American Mathematical Society, 2001.
 [^4]: J. Kurzweil, "Generalized ordinary differential equations and continuous dependence on a parameter", Czechoslovak Mathematical Journal 7 (1957), 418–449.
