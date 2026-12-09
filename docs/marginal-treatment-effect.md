@@ -20,7 +20,7 @@ $$
 
 # 정의
 
-치료 $T$, 잠재 결과 $Y(0)$, $Y(1)$, 도구변수 $Z$ 는 [국소 평균 처리 효과](local-average-treatment-effect.md) 문서의 정의를 쓴다. 도구변수가 두 값보다 많은 값을 가질 수 있다. $P(z)=P(T=1\mid Z=z)$ 를 **성향 점수(propensity score)** 라 한다.
+치료 $T$, 잠재 결과 $Y(0)$, $Y(1)$, 도구변수 $Z$ 는 [국소 평균 처리 효과](local-average-treatment-effect.md) 문서의 정의를 쓴다. 도구변수가 두 값보다 많은 값을 가질 수 있다. $P(z)=P(T=1\mid Z=z)$ 를 [성향 점수](propensity-score.md)(propensity score)라 한다.
 
 치료를 받는 규칙이 다음 꼴이라고 놓는다.
 

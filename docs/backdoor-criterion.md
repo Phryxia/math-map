@@ -101,7 +101,7 @@ $$
 P(y\mid\mathrm{do}(T=t))=\sum_z\frac{P(y,t,z)}{P(t\mid z)}
 $$
 
-각 관측을 그 관측이 받은 치료의 확률 $P(t\mid z)$ 의 역수로 가중해 평균 내는 것이다. 이것을 역확률 가중(inverse probability weighting)이라 한다. $T$ 가 두 값일 때 $e(z)=P(T=1\mid z)$ 를 **성향 점수(propensity score)** 라 하고, $Z$ 가 뒷문 기준을 만족하면 $Z$ 대신 $e(Z)$ 하나로 나누어 조정해도 같은 값이 나온다[^2].
+각 관측을 그 관측이 받은 치료의 확률 $P(t\mid z)$ 의 역수로 가중해 평균 내는 것이다. 이것을 역확률 가중(inverse probability weighting)이라 한다. $T$ 가 두 값일 때 $e(z)=P(T=1\mid z)$ 를 [성향 점수](propensity-score.md)(propensity score)라 하고, $Z$ 가 뒷문 기준을 만족하면 $Z$ 대신 $e(Z)$ 하나로 나누어 조정해도 같은 값이 나온다[^2].
 
 ## 앞문 기준
 
@@ -137,5 +137,6 @@ $$
 
 - [do 계산법](do-calculus.md)
 - [도구변수](instrumental-variables.md)
+- [성향 점수](propensity-score.md)
 
 #statistics #probability #machine_learning
