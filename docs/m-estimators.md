@@ -106,5 +106,6 @@ $\rho$ 가 볼록이면 목적함수가 볼록이므로 국소 최소가 전역 
 
 - [분위수 회귀](quantile-regression.md)
 - [붕괴점](breakdown-point.md)
+- [준가능도](quasi-likelihood.md)
 
 #statistics #optimization #probability

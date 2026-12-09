@@ -138,5 +138,6 @@ function irls(X, y, A1, A2, steps) {
 ## 더 알아보기
 
 - [로지스틱 회귀](logistic-regression.md)
+- [준가능도](quasi-likelihood.md)
 
 #statistics #machine_learning #optimization #probability
