@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": "2026-12-08T20:59:10.770Z",
+  "savedAt": "2026-12-09T00:49:22.849Z",
   "nextSeq": 3743,
   "items": [
     {
@@ -2916,14 +2916,6 @@
       "seq": 1838
     },
     {
-      "id": "6ff3c891",
-      "title": "류수와 Minkowski 유계",
-      "priority": 10,
-      "note": "2026-10-07 35차 회차 판정: 새 문서를 만들지 않는다. 이 항목은 류군의 유한성을 Minkowski 볼록체 정리로 보이는 문서를 요청했으나 algebraic-number-fields(190줄)가 이미 그 내용을 담고 있다. '## 류군'(류군과 류수의 정의, h_K=1 과 주 아이디얼 정역과 유일분해 정역의 동치), '## Minkowski 상계와 류수의 유한성'(상계 식, 격자 실현과 볼록체 정리로 유한성 증명 요지, Q(sqrt(-5)) 에서 h=2 계산), '## 류수 공식', '## 류수 계산'(허이차체 류수와 이차형식 축약형의 대응), '## 류수의 크기와 계산'(Hafner-McCurley 준지수 알고리즘)이 그것이다. 신규 문서는 중복이 된다. 분할 후보로도 아직 아니다. 8절 기준은 1000줄이고 이 문서는 190줄이다. 류수 쪽 서술이 그 문서의 절반을 넘어 분할이 필요해지면 그때 ideal-class-group 으로 떼어내고 class-number-one 의 부모를 algebraic-number-fields 에서 그쪽으로 옮긴다.",
-      "createdAt": "2026-10-07T08:47:57.656Z",
-      "seq": 1843
-    },
-    {
       "id": "d60d9a70",
       "title": "convex-conjugate 의 후속 간선",
       "priority": 10,
@@ -4228,14 +4220,6 @@
       "seq": 3310
     },
     {
-      "id": "a65abc02",
-      "title": "Fay 삼중할선 항등식",
-      "priority": 10,
-      "note": "#complex_analysis #algebra. 부모 schottky-problem 의 삼중할선 정리 절과 kummer-surfaces. 곡선 위 네 점마다 Kummer 다양체의 삼중할선이 생기는 theta 함수 항등식, Gunning 정리, KP 위계의 Hirota 방정식과의 관계. 만들기 전에 schottky-problem 의 절로 충분한지 판정.",
-      "createdAt": "2026-11-25T12:54:59.360Z",
-      "seq": 3324
-    },
-    {
       "id": "135d19f1",
       "title": "Bonnesen 부등식과 점근값·초월 동역학 축의 남은 후속 (2026-11-26)",
       "priority": 10,
@@ -4564,14 +4548,6 @@
       "seq": 3713
     },
     {
-      "id": "a167d7ab",
-      "title": "semimartingale 의 특성 삼중쌍",
-      "priority": 10,
-      "note": "#probability #analysis. 옛 ec0e8eaf(id 가 levy-processes 커밋 메시지에 남아 새 id 로 다시 넣는다). Lévy 과정이 semimartingale 이라는 문장은 levy-processes 의 Lévy–Itô 분해 절에 넣었고 간선은 긋지 않았다(semimartingales 없이 levy-processes 가 읽힌다). 남은 후보: semimartingale 의 특성 삼중쌍(special-semimartingales 활용 절에 한 줄, Jacod–Shiryaev). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-07T08:58:33.693Z",
-      "seq": 3715
-    },
-    {
       "id": "cfaadef4",
       "title": "협력 게임과 망 형성 축의 후속 (2026-12-07 둘)",
       "priority": 10,
@@ -4634,14 +4610,6 @@
       "note": "#analysis. 부모 riemann-rearrangement-theorem. 양의 항만 재배열해 원래 합 이하의 값을 얻는 Sierpiński(1910) 정리와 재배열할 수 있는 번호 집합을 제한했을 때 얻는 합의 집합. 2026-12-08 확인: 저장소에 문서도 절도 없다.",
       "createdAt": "2026-12-08T12:51:42.734Z",
       "seq": 3738
-    },
-    {
-      "id": "1914ab23",
-      "title": "Perron 적분",
-      "priority": 10,
-      "note": "#analysis #measure_theory. 부모 henstock-kurzweil-integral 과 dini-derivatives. 위 함수(major function)와 아래 함수(minor function)를 하계 Dini 도함수로 정의하고 둘 사이를 좁혀 적분을 정의하는 방법, Henstock–Kurzweil 적분과 같은 값이 된다는 정리. 2026-12-08 회차에 제목, 헤딩, 원어로 저장소에 없음을 확인했다(두 부모 문서의 활용 절에 이름만 있다).",
-      "createdAt": "2026-12-08T20:57:47.068Z",
-      "seq": 3741
     },
     {
       "id": "dfb3e493",
