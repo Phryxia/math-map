@@ -179,6 +179,7 @@ $$
 
 ### 다중 검정
 
+- [가족별 오류율](family-wise-error-rate.md)
 - [거짓 발견률](false-discovery-rate.md)
 
 #statistics #probability

@@ -26,7 +26,7 @@ $$
 \mathrm{FDR}=E\Bigl\lbrack\frac{V}{\max(R,1)}\Bigr\rbrack
 $$
 
-를 **거짓 발견률** 이라 한다. $\mathrm{FWER}=P(V\ge 1)$ 을 **가족별 오류율(family-wise error rate, FWER)** 이라 한다.
+를 **거짓 발견률** 이라 한다. $\mathrm{FWER}=P(V\ge 1)$ 을 [가족별 오류율](family-wise-error-rate.md)(family-wise error rate, FWER)이라 한다.
 
 **Benjamini–Hochberg 절차** 는 p-값을 $p_{(1)}\le\cdots\le p_{(m)}$ 으로 정렬하고
 
@@ -95,6 +95,7 @@ $\mathrm{Fdr}(z)$ 는 문턱 위 가설들의 $\mathrm{fdr}$ 를 평균한 것�
 ## 선수지식
 
 - [가설검정](hypothesis-testing.md)
+- [가족별 오류율](family-wise-error-rate.md)
 
 ## 더 알아보기
 
