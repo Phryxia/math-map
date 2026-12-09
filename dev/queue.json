@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T09:05:48.269Z",
-  "nextSeq": 3748,
+  "savedAt": "2026-12-09T13:06:35.549Z",
+  "nextSeq": 3755,
   "items": [
     {
       "id": "cce08f87",
@@ -4564,14 +4564,6 @@
       "seq": 3734
     },
     {
-      "id": "8f94168f",
-      "title": "2026-12-08 결정 이론·게임·학습 새 문서들의 후속",
-      "priority": 10,
-      "note": "#optimization #machine_learning #probability. 2026-12-08 회차에 subjective-expected-utility(부모 expected-utility), dutch-book-theorem(부모 probability), aggregating-algorithm(부모 multiplicative-weights), counterfactual-regret-minimization(부모 regret-matching, subgame-perfect-equilibrium), sequence-form(부모 subgame-perfect-equilibrium)을 썼다. 남은 후보: Vovk–Azoury–Warmuth 예측자(aggregating-algorithm 활용 절에 한 줄, 부모 aggregating-algorithm), 시점 간 Dutch book 과 조건화(dutch-book-theorem 아래, Lewis–Teller), 실현 계획 다면체 위의 1차 방법(excessive gap technique, sequence-form 아래). 12.5 단계 검색 먼저, 출처 확인 먼저.",
-      "createdAt": "2026-12-08T05:01:55.959Z",
-      "seq": 3736
-    },
-    {
       "id": "606c9096",
       "title": "riemann-rearrangement-theorem 의 후속: Sierpiński 재배열 정리",
       "priority": 10,
@@ -4602,6 +4594,30 @@
       "note": "2026-12-09 horvitz-thompson-estimator 의 후속. 층마다 따로 뽑는 설계의 분산과 Neyman 배분, 집락을 뽑는 설계의 설계 효과와 급내 상관. 저장소에 표본조사 설계 문서가 없다. 부모 후보 horvitz-thompson-estimator.",
       "createdAt": "2026-12-09T09:01:10.874Z",
       "seq": 3747
+    },
+    {
+      "id": "104ef727",
+      "title": "prophet-inequality 의 후속: 예언자 비서 문제와 순차 가격 게시",
+      "priority": 10,
+      "note": "#probability #optimization #algorithms. 2026-12-09 회차에 prophet-inequality(부모 optimal-stopping)를 썼다. 성질 절의 무작위 순서(Esfandiari 외 2017, 1-1/e)와 활용 절의 순차 가격 게시(Chawla–Hartline–Malec–Sivan 2010)가 각자 문서 후보다. 같은 분포 경우의 0.745(Correa 외 2017)도 후보. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-09T12:47:33.328Z",
+      "seq": 3749
+    },
+    {
+      "id": "165ce678",
+      "title": "jackknife 의 후속: 무한소 jackknife 와 jackknife+ 예측 구간",
+      "priority": 10,
+      "note": "#statistics. 2026-12-09 회차에 jackknife(부모 delta-method)를 썼다. 후속 후보: 무한소 jackknife(infinitesimal jackknife, 영향함수로 쓰는 분산 추정, Jaeckel 1972), jackknife+ 예측 구간(Barber–Candès–Ramdas–Tibshirani 2021, 등각 예측과의 관계). 12.5 단계 검색 먼저(conformal 문서 유무 확인).",
+      "createdAt": "2026-12-09T12:47:33.391Z",
+      "seq": 3750
+    },
+    {
+      "id": "322cc985",
+      "title": "sequence-form 의 후속: 실현 계획 다면체 위의 1차 방법(excessive gap technique)",
+      "priority": 10,
+      "note": "#optimization. 항목 8f94168f 와 cf7c8285 의 마지막 남은 후보다. 2026-12-09 회차에 앞의 두 후보를 vovk-azoury-warmuth 와 diachronic-dutch-book 으로 썼다. 남은 것: 실현 계획 다면체 위의 1차 방법(Hoda–Gilpin–Peña–Sandholm 의 excessive gap technique, Nesterov 평활화), 부모 sequence-form. 12.5 단계 검색 먼저, 출처 확인 먼저.",
+      "createdAt": "2026-12-09T12:51:03.716Z",
+      "seq": 3751
     },
     {
       "id": "dfb3e493",
