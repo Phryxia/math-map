@@ -128,6 +128,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [계통 표집](systematic-sampling.md)
 
 #statistics #probability
