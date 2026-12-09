@@ -16,7 +16,7 @@
 
 ## Dirac 다발
 
-Riemann 다양체 $M$ 위의 Hermite [벡터다발](vector-bundles.md)(Hermitian vector bundle) $S$ 가 다음 셋을 갖추면 **Dirac 다발(Dirac bundle)** 이다.[^1]
+[Riemann 다양체](riemannian-metrics.md) $M$ 위의 Hermite [벡터다발](vector-bundles.md)(Hermitian vector bundle) $S$ 가 다음 셋을 갖추면 **Dirac 다발(Dirac bundle)** 이다.[^1]
 
 - 각 점에서 $S\_x$ 가 $\mathrm{Cl}(T\_xM)$ 의 왼쪽 모듈이다. 이 작용을 **Clifford 곱(Clifford multiplication)** 이라 하고 $v\cdot s$ 로 적는다.
 - 단위 접벡터 $v$ 의 작용이 등거리다. 곧 $\langle v\cdot s,v\cdot t\rangle=\langle s,t\rangle$ 다.

@@ -16,7 +16,7 @@
 
 ## 측지선 삼각형과 비교 삼각형
 
-완비 Riemann 다양체 $M$ 의 세 점 $p,q,r$ 을 최단 [측지선](geodesics.md) 세 개로 이은 것을 **측지선 삼각형(geodesic triangle)** 이라 한다. 단면곡률이 상수 $\kappa$ 인 2차원 단순연결 공간 $M\_\kappa^2$ 에서 세 변의 길이가 같은 삼각형을 그 **비교 삼각형(comparison triangle)** 이라 한다. $\kappa\gt0$ 이면 둘레가 $2\pi/\sqrt\kappa$ 이하일 때 비교 삼각형이 존재한다. $M\_1^2$ 는 단위구면, $M\_0^2$ 는 평면, $M\_{-1}^2$ 는 [쌍곡평면](hyperbolic-plane.md)이다.
+완비 [Riemann 다양체](riemannian-metrics.md) $M$ 의 세 점 $p,q,r$ 을 최단 [측지선](geodesics.md) 세 개로 이은 것을 **측지선 삼각형(geodesic triangle)** 이라 한다. 단면곡률이 상수 $\kappa$ 인 2차원 단순연결 공간 $M\_\kappa^2$ 에서 세 변의 길이가 같은 삼각형을 그 **비교 삼각형(comparison triangle)** 이라 한다. $\kappa\gt0$ 이면 둘레가 $2\pi/\sqrt\kappa$ 이하일 때 비교 삼각형이 존재한다. $M\_1^2$ 는 단위구면, $M\_0^2$ 는 평면, $M\_{-1}^2$ 는 [쌍곡평면](hyperbolic-plane.md)이다.
 
 직관 절의 구면 삼각형은 $M=S^2$ 의 측지선 삼각형이고, 그 $\kappa=0$ 비교 삼각형은 변의 길이가 $\pi/2$ 인 평면 정삼각형이다.
 

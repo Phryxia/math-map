@@ -80,7 +80,7 @@ Grigorchuk 는 이진 나무에 작용하는 유한생성군 가운데 증가 �
 
 # 활용
 
-- 다양체의 기본군. 콤팩트 Riemann 다양체의 기본군의 증가는 보편 덮개의 공의 부피가 자라는 빠르기와 동치다. Milnor 는 단면곡률이 음인 콤팩트 다양체의 기본군이 지수 증가를 함을 이것으로 보였고, [측지선의 비교정리](geodesic-comparison-theorems.md)의 Bishop–Gromov 부피 비교에서 Ricci 곡률이 음이 아닌 콤팩트 다양체의 기본군은 다항식 증가를 한다[^2].
+- 다양체의 기본군. 콤팩트 [Riemann 다양체](riemannian-metrics.md)의 기본군의 증가는 보편 덮개의 공의 부피가 자라는 빠르기와 동치다. Milnor 는 단면곡률이 음인 콤팩트 다양체의 기본군이 지수 증가를 함을 이것으로 보였고, [측지선의 비교정리](geodesic-comparison-theorems.md)의 Bishop–Gromov 부피 비교에서 Ricci 곡률이 음이 아닌 콤팩트 다양체의 기본군은 다항식 증가를 한다[^2].
 - 쌍곡군. [쌍곡군](hyperbolic-groups.md) 가운데 유한 지표의 순환 부분군을 갖지 않는 것은 두 문자의 자유군을 부분군으로 가지므로 지수 증가를 한다.
 - 무작위 걷기. Cayley 그래프 위의 단순 [무작위 걷기](random-walks.md)가 출발점으로 무한히 자주 되돌아오는 것은 군이 유한 지표의 부분군 $\mathbb Z$ 나 $\mathbb Z^2$ 을 갖거나 유한군인 것과 동치다. 이것이 Varopoulos 의 정리다[^5]. 증가가 $n^3$ 의 상수배 이상이면 $n$ 걸음 뒤 출발점에 있을 확률이 $n^{-3/2}$ 의 상수배 이하로 줄어 합이 유한하므로 되돌아옴이 유한 번이다. 증가 차수가 $2$ 이하인 군은 Gromov 정리로 위의 세 경우 가운데 하나다.
 - 거리 공간의 차원. 이산 Heisenberg 군의 증가 차수 $4$ 는 Heisenberg 군에 Carnot–Carathéodory 거리를 준 공간의 [Hausdorff 차원](hausdorff-dimension.md)과 같다.

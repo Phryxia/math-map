@@ -14,7 +14,7 @@
 
 # 정의
 
-$M$ 은 $n$ 차원의 콤팩트 Riemann 다양체다. 닫힌 측지선 $\gamma$ 를 따라 벡터를 평행 이동(parallel transport)해 한 바퀴 돌아오면, $\gamma$ 에 수직인 $n-1$ 차원 공간의 직교 변환 $P$ 가 생긴다. 이 $P$ 를 $\gamma$ 의 **홀로노미(holonomy)** 라 한다. 단위구면의 적도에서 북쪽을 가리키는 벡터는 한 바퀴 돌아와도 북쪽이므로 $P$ 가 항등이다.
+$M$ 은 $n$ 차원의 콤팩트 [Riemann 다양체](riemannian-metrics.md)다. 닫힌 측지선 $\gamma$ 를 따라 벡터를 평행 이동(parallel transport)해 한 바퀴 돌아오면, $\gamma$ 에 수직인 $n-1$ 차원 공간의 직교 변환 $P$ 가 생긴다. 이 $P$ 를 $\gamma$ 의 **홀로노미(holonomy)** 라 한다. 단위구면의 적도에서 북쪽을 가리키는 벡터는 한 바퀴 돌아와도 북쪽이므로 $P$ 가 항등이다.
 
 $M$ 의 단면곡률(sectional curvature)이 모든 점의 모든 $2$ 차원 접평면에서 양수이면 $\mathrm{sec}\gt 0$ 으로 쓴다. 단위구면과 [실사영공간](real-projective-space.md)은 $\mathrm{sec}=1$ 이고 평평한 원환면은 $\mathrm{sec}=0$ 이다.
 

@@ -16,7 +16,7 @@
 
 ## 전볼록 집합
 
-Riemann 다양체 $M$ 의 부분집합 $C$ 가, $C$ 의 두 점을 잇는 $M$ 의 모든 [측지선](geodesics.md)을 포함하면 $C$ 를 **전볼록(totally convex)** 이라 한다. 원기둥의 원 $S^1\times\lbrace 0\rbrace$ 위의 두 점을 잇는 측지선은 원을 여러 번 감을 수 있지만 높이가 변하지 않으므로 원 안에 있고, 따라서 이 원은 전볼록이다.
+[Riemann 다양체](riemannian-metrics.md) $M$ 의 부분집합 $C$ 가, $C$ 의 두 점을 잇는 $M$ 의 모든 [측지선](geodesics.md)을 포함하면 $C$ 를 **전볼록(totally convex)** 이라 한다. 원기둥의 원 $S^1\times\lbrace 0\rbrace$ 위의 두 점을 잇는 측지선은 원을 여러 번 감을 수 있지만 높이가 변하지 않으므로 원 안에 있고, 따라서 이 원은 전볼록이다.
 
 ## 영혼
 

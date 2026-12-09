@@ -14,7 +14,7 @@
 
 ## Yang–Mills 범함수
 
-콤팩트 Riemann 다양체 $M$ 위의 주 $G$ 다발 $P$ 를 두고 $G$ 를 콤팩트 [Lie 군](lie-groups.md)이라 한다. $P$ 의 접속 $A$ 의 곡률 $F_A$ 는 수반다발 $\mathrm{ad}\thinspace P$ 에 값을 갖는 2 형식이다. **Yang–Mills 범함수(Yang–Mills functional)** 는 다음이다.[^1]
+콤팩트 [Riemann 다양체](riemannian-metrics.md) $M$ 위의 주 $G$ 다발 $P$ 를 두고 $G$ 를 콤팩트 [Lie 군](lie-groups.md)이라 한다. $P$ 의 접속 $A$ 의 곡률 $F_A$ 는 수반다발 $\mathrm{ad}\thinspace P$ 에 값을 갖는 2 형식이다. **Yang–Mills 범함수(Yang–Mills functional)** 는 다음이다.[^1]
 
 $$
 \mathrm{YM}(A)=\frac12\int_M\vert F_A\vert^2\thinspace dV

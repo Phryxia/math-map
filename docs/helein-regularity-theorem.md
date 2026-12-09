@@ -34,7 +34,7 @@ $$
 -\Delta u=\vert\nabla u\vert^2u
 $$
 
-이 방정식은 시험 함수 $\varphi$ 로 만든 구면값 변분 $u_t=(u+t\varphi)/\vert u+t\varphi\vert$ 에서 $\tfrac{d}{dt}E(u_t)\vert\_{t=0}=0$ 인 것과 동치다. 매끄러운 약한 조화사상을 **조화사상(harmonic map)** 이라 한다. 일반 목표에서는 $S^{m-1}$ 대신 $\mathbb R^m$ 에 매장된 콤팩트 Riemann 다양체 $N$ 을 두고, 우변을 $N$ 의 제2 기본형식으로 쓴다.
+이 방정식은 시험 함수 $\varphi$ 로 만든 구면값 변분 $u_t=(u+t\varphi)/\vert u+t\varphi\vert$ 에서 $\tfrac{d}{dt}E(u_t)\vert\_{t=0}=0$ 인 것과 동치다. 매끄러운 약한 조화사상을 **조화사상(harmonic map)** 이라 한다. 일반 목표에서는 $S^{m-1}$ 대신 $\mathbb R^m$ 에 매장된 콤팩트 [Riemann 다양체](riemannian-metrics.md) $N$ 을 두고, 우변을 $N$ 의 제2 기본형식으로 쓴다.
 
 직관 절의 $v$ 는 구면값이 아니므로 조화사상이 아니다. $\mathbb R^3$ 의 단위공에서 $u(x)=x/\vert x\vert$ 는 $\vert\nabla u\vert^2=2/\vert x\vert^2$ 가 적분 가능해서 $H^1$ 에 들고, 원점 밖에서 방정식을 만족하며 원점에서도 분포의 뜻으로 만족한다. 그러므로 3차원의 약한 조화사상이고 원점에서 연속이 아니다.
 

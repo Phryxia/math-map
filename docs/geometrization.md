@@ -14,7 +14,7 @@
 
 ## 모형 기하
 
-단순연결 Riemann 다양체 $X$ 와 그 위에 작용하는 [Lie 군](lie-groups.md) $G$ 의 쌍 $(X,G)$ 가 다음을 만족하면 **모형 기하(model geometry)** 라 한다.
+단순연결 [Riemann 다양체](riemannian-metrics.md) $X$ 와 그 위에 작용하는 [Lie 군](lie-groups.md) $G$ 의 쌍 $(X,G)$ 가 다음을 만족하면 **모형 기하(model geometry)** 라 한다.
 
 1. $G$ 가 등거리사상으로 추이적으로 작용하고 점 고정군이 콤팩트다.
 2. $X/\Gamma$ 가 콤팩트인 이산 부분군 $\Gamma\le G$ 가 존재한다.

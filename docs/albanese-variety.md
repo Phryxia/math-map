@@ -52,7 +52,7 @@ $X$ 가 사영 다양체이면 $\mathrm{Alb}(X)$ 는 [아벨 다양체](abelian-
 
 - 곡면의 분류. $q\ge 1$ 인 곡면은 Albanese 사상으로 곡선이나 원환면 위에 놓인다. 쌍타원 곡면과 선직곡면의 올 구조가 이렇게 정해진다.
 - 유리점. [Chabauty–Kim 방법](chabauty-kim.md)의 단일값 Albanese 사상은 Albanese 사상을 기본군의 더 깊은 몫으로 넓힌 것이다.
-- 조화 형식. 콤팩트 Riemann 다양체에서 조화 $1$ 형식을 적분해 실수 원환면으로 가는 사상을 만드는 방법이 Hodge 이론에 있고, Albanese 사상은 그 복소 판본이다.
+- 조화 형식. 콤팩트 [Riemann 다양체](riemannian-metrics.md)에서 조화 $1$ 형식을 적분해 실수 원환면으로 가는 사상을 만드는 방법이 Hodge 이론에 있고, Albanese 사상은 그 복소 판본이다.
 
 [^1]: P. Griffiths and J. Harris, *Principles of Algebraic Geometry*, Wiley, 1978, Chapter 2, Section 6.
 

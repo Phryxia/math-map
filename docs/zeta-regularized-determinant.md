@@ -28,7 +28,7 @@ $\zeta$ 의 해석적 연속을 거치면 발산하던 곱에 값 $4\pi^2$ 이 �
 
 ## 스펙트럼 zeta 함수
 
-$M$ 을 닫힌 $n$ 차원 Riemann 다양체, $\Delta$ 를 함수 위의 [Laplace–Beltrami 연산자](laplace-beltrami-operator.md)라 한다. $\Delta$ 의 $0$ 이 아닌 고윳값을 $0\lt\lambda_1\le\lambda_2\le\cdots$ 로 쓰고 다음을 둔다.
+$M$ 을 닫힌 $n$ 차원 [Riemann 다양체](riemannian-metrics.md), $\Delta$ 를 함수 위의 [Laplace–Beltrami 연산자](laplace-beltrami-operator.md)라 한다. $\Delta$ 의 $0$ 이 아닌 고윳값을 $0\lt\lambda_1\le\lambda_2\le\cdots$ 로 쓰고 다음을 둔다.
 
 $$
 \zeta\_\Delta(s)=\sum_{k\ge 1}\lambda_k^{-s}

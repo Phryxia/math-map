@@ -12,7 +12,7 @@ $\lambda_1$ 은 평균이 $0$ 인 함수의 $\int\Vert\nabla f\Vert^2/\int f^2$ 
 
 # 정의
 
-$(M,g)$ 를 닫힌 $n$ 차원 Riemann 다양체라 한다. 매끄러운 초곡면 $S$ 가 $M$ 을 열린집합 $A$, $B$ 로 나누면
+$(M,g)$ 를 닫힌 $n$ 차원 [Riemann 다양체](riemannian-metrics.md)라 한다. 매끄러운 초곡면 $S$ 가 $M$ 을 열린집합 $A$, $B$ 로 나누면
 
 $$
 h(M)=\inf_S\frac{\mathrm{area}(S)}{\min\bigl(\mathrm{vol}(A),\mathrm{vol}(B)\bigr)}

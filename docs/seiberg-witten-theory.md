@@ -20,7 +20,7 @@ $$
 \mathrm{Spin}^c(n)=\bigl(\mathrm{Spin}(n)\times\mathrm{U}(1)\bigr)/\lbrace\pm(1,1)\rbrace
 $$
 
-방향 지어진 Riemann 다양체의 **spinᶜ 구조(spinᶜ structure)** 는 틀다발을 이 군의 [주다발](principal-bundles.md)로 들어 올린 것이다. $\mathrm{spin}^c$ 구조 $\mathfrak s$ 는 스피너 다발 $W=W^+\oplus W^-$ 와 **결정선다발(determinant line bundle)** $L$ 을 준다. $c_1(\mathfrak s)=c_1(L)$ 로 적는다.
+방향 지어진 [Riemann 다양체](riemannian-metrics.md)의 **spinᶜ 구조(spinᶜ structure)** 는 틀다발을 이 군의 [주다발](principal-bundles.md)로 들어 올린 것이다. $\mathrm{spin}^c$ 구조 $\mathfrak s$ 는 스피너 다발 $W=W^+\oplus W^-$ 와 **결정선다발(determinant line bundle)** $L$ 을 준다. $c_1(\mathfrak s)=c_1(L)$ 로 적는다.
 
 복소곡면에는 $W^+=\Lambda^{0,0}\oplus\Lambda^{0,2}$ 이고 $L=K^{-1}$ 인 표준 $\mathrm{spin}^c$ 구조가 있다. $\mathbb{CP}^2$ 에서는 $K^{-1}=\mathcal O(3)$ 이므로 $c_1(\mathfrak s)=3H$, $c_1(\mathfrak s)^2=9$ 다. 여기서 $H$ 는 사영직선의 류다.
 

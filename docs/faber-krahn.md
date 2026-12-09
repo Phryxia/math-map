@@ -103,7 +103,7 @@ Weyl 법칙의 [Pólya 추측](polya-conjecture.md)은 $\lambda_k(\Omega)\ge 4\p
 # 활용
 
 - [열방정식](heat-equation.md)의 [Dirichlet 문제](dirichlet-problem.md)에서 해는 $e^{-\lambda_1t}$ 의 속도로 $0$ 에 간다. 부피가 같은 영역 가운데 공에서 이 속도가 가장 느리다.
-- 완비 Riemann 다양체의 열핵(heat kernel) 상한. 부피가 $v$ 인 모든 영역에서 $\lambda_1\ge c\thinspace v^{-2/n}$ 꼴의 부등식이 성립하는 다양체에서는 열핵이 대각선에서 $Ct^{-n/2}$ 이하다. A. Grigor'yan 이 두 성질이 동치임을 보였다[^7].
+- 완비 [Riemann 다양체](riemannian-metrics.md)의 열핵(heat kernel) 상한. 부피가 $v$ 인 모든 영역에서 $\lambda_1\ge c\thinspace v^{-2/n}$ 꼴의 부등식이 성립하는 다양체에서는 열핵이 대각선에서 $Ct^{-n/2}$ 이하다. A. Grigor'yan 이 두 성질이 동치임을 보였다[^7].
 
 [^1]: J. W. S. Rayleigh, *The Theory of Sound*, Macmillan, 1877.
 [^2]: G. Faber, "Beweis, dass unter allen homogenen Membranen von gleicher Fläche und gleicher Spannung die kreisförmige den tiefsten Grundton gibt", Sitzungsber. Bayer. Akad. Wiss. München, Math.-Phys. Kl. (1923), 169–172.

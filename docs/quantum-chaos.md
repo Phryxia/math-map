@@ -26,7 +26,7 @@ $$
 
 ## 양자 에르고딕성
 
-닫힌 Riemann 다양체 $M$ 에서 $\lbrace\varphi_k\rbrace$ 를 $L^2$ 정규화된 [Laplace–Beltrami 연산자](laplace-beltrami-operator.md) 고유함수의 정규직교 기저라 한다. 밀도 $1$ 인 부분열 $k_j$ 에서 모든 [연속함수](continuity.md) $a$ 에 대해
+닫힌 [Riemann 다양체](riemannian-metrics.md) $M$ 에서 $\lbrace\varphi_k\rbrace$ 를 $L^2$ 정규화된 [Laplace–Beltrami 연산자](laplace-beltrami-operator.md) 고유함수의 정규직교 기저라 한다. 밀도 $1$ 인 부분열 $k_j$ 에서 모든 [연속함수](continuity.md) $a$ 에 대해
 
 $$
 \int_M a\thinspace\vert\varphi_{k_j}\vert^2\thinspace d\mathrm{vol}\longrightarrow\frac{1}{\mathrm{vol}(M)}\int_M a\thinspace d\mathrm{vol}

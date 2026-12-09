@@ -36,7 +36,7 @@ $$
 
 ## 열핵 전개
 
-닫힌 Riemann 다양체에서 $t\to 0^+$ 일 때 대각선의 열핵은 다음 꼴의 점근 전개를 갖는다.
+닫힌 [Riemann 다양체](riemannian-metrics.md)에서 $t\to 0^+$ 일 때 대각선의 열핵은 다음 꼴의 점근 전개를 갖는다.
 
 $$
 p_t(x,x)\sim(4\pi t)^{-n/2}\bigl(a_0(x)+a_1(x)t+a_2(x)t^2+\cdots\bigr)
