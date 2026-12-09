@@ -32,7 +32,7 @@ $$
 
 - 평균은 $\varepsilon^\ast=1/n$ 이다.
 - 중앙값은 $\varepsilon^\ast=\lfloor(n+1)/2\rfloor/n$ 이다.
-- 위아래에서 각각 비율 $\alpha$ 만큼 버리고 평균하는 절사 평균(trimmed mean)은 점근 붕괴점이 $\alpha$ 다.
+- 위아래에서 각각 비율 $\alpha$ 만큼 버리고 평균하는 [절사평균](trimmed-mean.md)은 점근 붕괴점이 $\alpha$ 다.
 - 척도를 고정한 Huber 위치 추정량처럼 $\psi$ 가 유계이고 단조인 위치 M-추정량은 점근 붕괴점이 $1/2$ 다. 바꾼 관측값은 하나당 많아야 $c$ 만큼 당기고, 남은 관측값이 절반을 넘으면 그 당김을 상쇄하는 자리가 유계 범위에 남는다.
 
 정리. 이동 동변인 위치 추정량의 유한 표본 붕괴점은 $\lfloor(n+1)/2\rfloor/n$ 이하다[^2].
@@ -77,6 +77,6 @@ LMS 와 LTS 의 목적함수는 볼록이 아니다. 관측값 $p$ 개를 지나
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [절사평균](trimmed-mean.md)
 
 #statistics #optimization

@@ -103,6 +103,6 @@ F. R. Hampel 은 총오차 민감도를 $\gamma^\ast\le c$ 로 묶은 위치 추
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [절사평균](trimmed-mean.md)
 
 #statistics #probability #machine_learning
