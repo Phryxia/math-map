@@ -215,6 +215,7 @@ $$
 - [분위수 회귀](quantile-regression.md)
 - [등위 회귀](isotonic-regression.md)
 - [붕괴점](breakdown-point.md)
+- [Theil–Sen 추정량](theil-sen-estimator.md)
 - [분산분석](analysis-of-variance.md)
 - [선형 혼합모형](linear-mixed-models.md)
 - [이중차분법](difference-in-differences.md)

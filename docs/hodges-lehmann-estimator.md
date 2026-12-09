@@ -68,7 +68,7 @@ $$
 
 - 임상 비교. 두 치료의 효과 차이를 Mann–Whitney 검정과 함께 보고할 때, 순위 검정과 같은 가정에서 나온 차이의 추정값과 신뢰구간으로 쓴다.
 - 짝지은 자료. 같은 사람의 전후 차이에 한 표본 추정량을 쓰면, 차이 몇 개가 크게 틀려도 추정값이 크게 움직이지 않는다.
-- 기울기 추정. 회귀 직선의 기울기를 모든 점 쌍의 기울기의 중앙값으로 추정하는 Theil–Sen 추정량(Theil–Sen estimator)이 같은 생각을 회귀에 옮긴 것이다.
+- 기울기 추정. 회귀 직선의 기울기를 모든 점 쌍의 기울기의 중앙값으로 추정하는 [Theil–Sen 추정량](theil-sen-estimator.md)이 같은 생각을 회귀에 옮긴 것이다.
 
 [^1]: J. L. Hodges, E. L. Lehmann, "Estimates of location based on rank tests", *Annals of Mathematical Statistics* 34 (1963), 598–611.
 
@@ -83,6 +83,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Theil–Sen 추정량](theil-sen-estimator.md)
 
 #statistics #probability
