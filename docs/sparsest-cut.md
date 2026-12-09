@@ -68,7 +68,7 @@ $\delta(S)$ 의 간선에 길이 $1/D(S)$ 를, 나머지 간선에 $0$ 을 주�
 
 ## 고윳값과의 관계
 
-$d$ 정칙 그래프에서 Laplace 행렬의 둘째 고윳값을 $\lambda\_2$ 로 두면 그래프의 [Cheeger 부등식](cheeger-inequality.md) $\lambda\_2/2\le h(G)\le\sqrt{2d\lambda\_2}$ 가 성립한다. 고유벡터의 값 순서로 정점을 늘어놓고 앞부분을 자르면 이 상계를 이루는 절단이 나온다.
+$d$ 정칙 그래프에서 [Laplace 행렬](graph-laplacian.md)의 둘째 고윳값을 $\lambda\_2$ 로 두면 그래프의 [Cheeger 부등식](cheeger-inequality.md) $\lambda\_2/2\le h(G)\le\sqrt{2d\lambda\_2}$ 가 성립한다. 고유벡터의 값 순서로 정점을 늘어놓고 앞부분을 자르면 이 상계를 이루는 절단이 나온다.
 
 # 활용
 

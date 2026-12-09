@@ -67,7 +67,7 @@ $\mathbb EX\_k=0$ 과 $\lambda\_{\max}(X\_k)\le R$ 에서 $\log\mathbb Ee^{\thet
 # 활용
 
 - [행렬 완성](matrix-completion.md). Recht 는 관측한 칸으로 만든 무작위 행렬의 합이 기댓값 가까이 모인다는 것을 이 부등식으로 보여, 핵노름 최소화가 원래 행렬을 복원하는 데 필요한 관측 수를 줄였다[^2].
-- [스펙트럼 희소화](spectral-sparsification.md). 간선을 유효 저항에 비례하는 확률로 뽑아 만든 Laplace 행렬의 합이 원래 Laplace 행렬과 $1\pm\varepsilon$ 배 안에서 같은 이차형식을 가진다는 것을 이 꼴의 행렬 집중으로 보인다.
+- [스펙트럼 희소화](spectral-sparsification.md). 간선을 유효 저항에 비례하는 확률로 뽑아 만든 [Laplace 행렬](graph-laplacian.md)의 합이 원래 Laplace 행렬과 $1\pm\varepsilon$ 배 안에서 같은 이차형식을 가진다는 것을 이 꼴의 행렬 집중으로 보인다.
 - [공분산](covariance.md) 추정. 독립인 표본 벡터 $x\_k$ 의 $x\_kx\_k^{\mathsf T}$ 를 더해 표본 공분산 행렬을 만들면, 연산자 노름으로 $\varepsilon$ 안에 드는 데 필요한 표본 수가 차원에 대해 $d\log d$ 정도다[^1].
 
 [^1]: J. A. Tropp, "User-friendly tail bounds for sums of random matrices", *Foundations of Computational Mathematics* 12 (2012), 389–434.

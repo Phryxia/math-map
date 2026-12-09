@@ -66,7 +66,7 @@ $AR^{-1}$ 의 특이값이 $1$ 근처에 있고 $G$ 가 [Johnson–Lindenstrauss
 
 - 큰 최소제곱 문제. 뽑은 행으로 만든 작은 문제를 풀면 부분공간 매장 문서의 스케치하고 풀기 오차 상한이 그대로 성립한다[^1].
 - [열 부분집합 선택](column-subset-selection.md)과 [CUR 분해](cur-decomposition.md). 뽑은 열 C, 뽑은 행 R, 가운데 작은 행렬 U 의 곱 CUR 로 행렬을 근사한다. 행렬의 상위 특이벡터로 계산한 열의 레버리지로 열을 뽑으면, 뽑은 열이 펼치는 공간이 계수가 낮은 근사의 오차를 상수배 안에서 지킨다[^3].
-- [스펙트럼 희소화](spectral-sparsification.md). 그래프 Laplace 행렬을 변마다의 계수 $1$ 행렬의 합으로 쓰면 변의 레버리지가 유효저항에 가중치를 곱한 값이고, 그 비율로 변을 뽑는 것이 유효저항 표본추출이다.
+- [스펙트럼 희소화](spectral-sparsification.md). [그래프 Laplace 행렬](graph-laplacian.md)을 변마다의 계수 $1$ 행렬의 합으로 쓰면 변의 레버리지가 유효저항에 가중치를 곱한 값이고, 그 비율로 변을 뽑는 것이 유효저항 표본추출이다.
 - 회귀 진단. 선형회귀에서 레버리지가 큰 관측은 적합값을 혼자 끌어당기는 영향점의 후보다. 표본추출은 같은 수를 반대로 써서, 혼자 해를 정하는 행을 반드시 남긴다.
 
 [^1]: P. Drineas, M. W. Mahoney and S. Muthukrishnan, "Sampling algorithms for l2 regression and applications", *Proceedings of the Seventeenth Annual ACM-SIAM Symposium on Discrete Algorithms* (2006), 1127–1136.
