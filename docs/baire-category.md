@@ -89,4 +89,8 @@ $E_n$ 을 $\vert f(t)-f(s)\vert \le n\vert t-s\vert$ 가 모든 $s$ 에 대해 �
 - [Polish 공간](polish-spaces.md)
 - [측도-범주 분해](measure-category-decomposition.md)
 
+### 함수의 연속점
+
+- [Baire 함수](baire-functions.md)
+
 #analysis #topology #functional_analysis
