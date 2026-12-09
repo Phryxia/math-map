@@ -10,7 +10,7 @@ $n=2$ 에서 $00,01,11,10$ 은 이웃끼리, 그리고 끝과 처음이 한 비�
 
 ![세 비트 문자열 여덟 개를 정육면체의 꼭짓점으로 놓고, 000, 001, 011, 010, 110, 111, 101, 100 을 잇는 순환을 굵게 그린 그림](figures/hypercube-graphs-gray.svg)
 
-같은 방법을 되풀이하면 길이 $n-1$ 의 목록에서 길이 $n$ 의 목록이 나오므로 모든 $n\ge 2$ 에서 이런 순환이 있다. 이 목록을 반사 Gray 부호(reflected Gray code)라 한다.
+같은 방법을 되풀이하면 길이 $n-1$ 의 목록에서 길이 $n$ 의 목록이 나오므로 모든 $n\ge 2$ 에서 이런 순환이 있다. 이 목록을 반사 [Gray 부호](gray-code.md)(reflected Gray code)라 한다.
 
 # 정의
 
@@ -67,5 +67,6 @@ $Q_n$ 의 정점 $2^{n-1}+1$ 개로 유도된 부분그래프에는 이웃이 $\
 
 - [Harper 정리](harper-theorem.md)
 - [Hamming 그래프](hamming-graphs.md)
+- [Gray 부호](gray-code.md)
 
 #graph_theory #combinatorics #computation

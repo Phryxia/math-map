@@ -57,7 +57,7 @@ $$
 \mathrm{perm}\thinspace A=(-1)^n\sum_{S\subseteq\lbrace 1,\dots,n\rbrace}(-1)^{\lvert S\rvert}\prod_{i=1}^{n}\sum_{j\in S}a_{ij}
 $$
 
-증명의 요지. $\prod_i\sum_{j\in S}a_{ij}$ 를 전개하면 각 행에서 $S$ 안의 열을 하나씩 고른 함수 $\lbrace 1,\dots,n\rbrace\to S$ 마다 항이 하나다. [포함배제 원리](inclusion-exclusion.md)로 상이 $\lbrace 1,\dots,n\rbrace$ 전체인 함수, 곧 순열의 항만 남긴다. $S$ 를 Gray 부호(Gray code) 순서로 돌면 안쪽 합을 한 열씩 고쳐 $O(2^nn)$ 번의 연산에 계산된다.
+증명의 요지. $\prod_i\sum_{j\in S}a_{ij}$ 를 전개하면 각 행에서 $S$ 안의 열을 하나씩 고른 함수 $\lbrace 1,\dots,n\rbrace\to S$ 마다 항이 하나다. [포함배제 원리](inclusion-exclusion.md)로 상이 $\lbrace 1,\dots,n\rbrace$ 전체인 함수, 곧 순열의 항만 남긴다. $S$ 를 [Gray 부호](gray-code.md) 순서로 돌면 안쪽 합을 한 열씩 고쳐 $O(2^nn)$ 번의 연산에 계산된다.
 
 ## Valiant 정리
 

@@ -147,6 +147,7 @@ graph TD
   - [Davenport 상수](davenport-constant.md): 유한 Abel 군의 원소열이 반드시 영합 부분열을 가지는 길이의 문턱, 순환군과 기본 Abel p 군의 값, 아래 한계 D*(G)
   - [Kneser 덧셈 정리](kneser-addition-theorem.md): Abel 군의 합집합 크기 하한 |A+H|+|B+H|−|H|, 합집합을 그대로 두는 부분군 H, Dyson e-변환 귀납, Cauchy–Davenport 정리와 주기성, Vosper 정리와 Kemperman 구조 정리
 - [유한체 Kakeya 집합](finite-field-kakeya-sets.md): 모든 방향의 직선을 포함하는 Fqⁿ 의 부분집합, 다항식 방법으로 얻는 Dvir 의 qⁿ/n! 하한
+- [Gray 부호](gray-code.md): 이웃한 두 수가 한 비트만 다르게 적은 목록, 반사 구성과 g = k ⊕ (k ≫ 1), 복호, 바뀌는 비트의 위치, 부분집합과 순열의 Gray 부호
 
 ## 설계와 접촉 구조
 
