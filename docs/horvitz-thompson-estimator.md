@@ -69,7 +69,7 @@ $y_k/\pi_k$ 가 모든 $k$ 에서 같으면 분산이 $0$ 이다. 직관 절에�
 # 활용
 
 - 확률비례 표집(probability proportional to size sampling). 가구 수나 면적처럼 미리 아는 크기에 비례하는 확률로 마을이나 농장을 뽑고 Horvitz–Thompson 추정량으로 합계를 낸다.
-- 층화 표집(stratified sampling). 모집단을 층으로 나누고 층마다 따로 뽑으면 포함확률이 층마다 다르고, 층별 Horvitz–Thompson 추정량을 더한다.
+- [층화 표집](stratified-sampling.md). 모집단을 층으로 나누고 층마다 따로 뽑으면 포함확률이 층마다 다르고, 층별 Horvitz–Thompson 추정량을 더한다.
 - 관찰 연구의 역확률 가중. 치료받을 확률인 [성향 점수](propensity-score.md)를 포함확률로 보면 역확률 가중 추정량이 이 추정량과 같은 꼴이다.
 - Monte Carlo 적분의 [중요도 표집](importance-sampling.md)은 값을 뽑힐 밀도로 나누어 평균 내는 같은 꼴을 연속 분포에서 쓴다.
 
@@ -87,6 +87,6 @@ $y_k/\pi_k$ 가 모든 $k$ 에서 같으면 분산이 $0$ 이다. 직관 절에�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [층화 표집](stratified-sampling.md)
 
 #statistics #probability
