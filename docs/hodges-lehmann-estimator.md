@@ -38,7 +38,7 @@ $$
 
 ## 한 표본 추정량
 
-대칭인 분포의 중심 $\theta$ 를 추정할 때는 $i\le j$ 인 모든 쌍의 평균 $(X_i+X_j)/2$ 의 중앙값을 쓴다. 이 평균들을 Walsh 평균(Walsh average)이라 한다. 이것은 Wilcoxon 부호순위 검정(Wilcoxon signed-rank test)을 같은 방식으로 뒤집은 추정량이다.
+대칭인 분포의 중심 $\theta$ 를 추정할 때는 $i\le j$ 인 모든 쌍의 평균 $(X_i+X_j)/2$ 의 중앙값을 쓴다. 이 평균들을 Walsh 평균(Walsh average)이라 한다. 이것은 [Wilcoxon 부호순위 검정](wilcoxon-signed-rank-test.md)을 같은 방식으로 뒤집은 추정량이다.
 
 # 성질
 
@@ -79,6 +79,7 @@ $$
 ## 선수지식
 
 - [Wilcoxon 순위합 검정](wilcoxon-rank-sum-test.md)
+- [Wilcoxon 부호순위 검정](wilcoxon-signed-rank-test.md)
 
 ## 더 알아보기
 

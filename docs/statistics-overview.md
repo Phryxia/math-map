@@ -69,6 +69,7 @@ graph TD
   - [Pearson 카이제곱 검정](pearson-chi-squared-test.md): 범주별 횟수와 기대 횟수의 차이로 세우는 적합도 검정과 독립성 검정, 자유도 계산과 가능도비 통계량과의 점근 동치
   - [Fisher 정확 검정](fisher-exact-test.md): 행과 열의 합을 고정한 2×2 표의 초기하 확률로 계산하는 p-값, 공통 비율의 소거와 보수성
   - [Wilcoxon 순위합 검정](wilcoxon-rank-sum-test.md): 두 집단을 합친 순위의 합으로 하는 검정, 분포 무관성과 Mann–Whitney U, Kruskal–Wallis 검정
+  - [Wilcoxon 부호순위 검정](wilcoxon-signed-rank-test.md): 짝지은 차이의 절댓값 순위 가운데 양수 쪽의 합으로 하는 검정, 부호를 동전으로 정한 귀무분포, 양수인 Walsh 평균의 개수와의 일치, t 검정 대비 효율 3/π
     - [Hodges–Lehmann 추정량](hodges-lehmann-estimator.md): 두 집단의 모든 차이의 중앙값으로 하는 이동량 추정, 순위합 검정을 뒤집은 신뢰구간, 정규분포에서 효율 3/π 와 모든 분포에서 0.864 이상, Walsh 평균의 한 표본 추정량
   - [순열 검정](permutation-test.md): 집단 이름표를 바꿔 붙인 모든 배치에서 센 p-값, 교환가능성 아래 모든 표본 크기에서의 정확성, 무작위 순열 판의 +1 보정, 날카로운 귀무가설, 분산이 다를 때의 표준화 통계량
   - [가족별 오류율](family-wise-error-rate.md): 참인 귀무가설을 하나라도 잘못 기각할 확률, 강한 통제와 약한 통제, Bonferroni 절차와 Holm 절차, 닫힌 검정 원리, 독립일 때의 Šidák 보정
