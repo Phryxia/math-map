@@ -2,7 +2,7 @@
 
 # 개요
 
-**Borcherds 곱(Borcherds product)** 은 약정칙 [모듈러 형식](modular-forms.md)의 계수를 지수로 삼아 만든 무한곱이며, 서명 $(2,n)$ 직교군의 자기동형 형식이 된다. $j$ 함수의 계수 $196884, 21493760, \dots$ 를 지수로 써서 $\prod(1-p^mq^n)^{c(mn)}$ 을 만들고 $p^{-1}$ 을 곱하면, $p=e^{2\pi i\sigma}$ 와 $q=e^{2\pi i\tau}$ 의 함수 $j(\sigma)-j(\tau)$ 가 된다. 무한곱이 모듈러 성질을 갖는지는 곱을 직접 보아서는 알 수 없다. Borcherds 는 약정칙 형식에서 출발하는 theta 올림으로 그런 곱을 일반적으로 구성했다.
+**Borcherds 곱(Borcherds product)** 은 약정칙 [모듈러 형식](modular-forms.md)의 계수를 지수로 삼아 만든 무한곱이며, 서명 $(2,n)$ 직교군의 자기동형 형식, 곧 [직교 모듈러 형식](orthogonal-modular-forms.md)이 된다. $j$ 함수의 계수 $196884, 21493760, \dots$ 를 지수로 써서 $\prod(1-p^mq^n)^{c(mn)}$ 을 만들고 $p^{-1}$ 을 곱하면, $p=e^{2\pi i\sigma}$ 와 $q=e^{2\pi i\tau}$ 의 함수 $j(\sigma)-j(\tau)$ 가 된다. 무한곱이 모듈러 성질을 갖는지는 곱을 직접 보아서는 알 수 없다. Borcherds 는 약정칙 형식에서 출발하는 theta 올림으로 그런 곱을 일반적으로 구성했다.
 
 # 직관
 
@@ -123,6 +123,7 @@ Kudla 의 추측(Kudla's conjecture)은 Heegner 인자들의 산술적 교차수
 
 - [Weil 표현](weil-representation.md)
 - [Mock 모듈러 형식](mock-modular-forms.md)
+- [직교 모듈러 형식](orthogonal-modular-forms.md)
 
 ## 더 알아보기
 
