@@ -120,6 +120,6 @@ $\hat e$ 와 $\hat\mu_t$ 가운데 하나만 맞아도 일치추정량이다[^3]
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [이중차분법](difference-in-differences.md)
 
 #statistics #probability #machine_learning

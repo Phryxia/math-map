@@ -217,6 +217,7 @@ $$
 - [붕괴점](breakdown-point.md)
 - [분산분석](analysis-of-variance.md)
 - [선형 혼합모형](linear-mixed-models.md)
+- [이중차분법](difference-in-differences.md)
 - [도구변수](instrumental-variables.md)
 
 ### 큰 자료의 계산
