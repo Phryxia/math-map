@@ -30,7 +30,7 @@ $t$ 를 이동 진폭(hopping amplitude), $\Delta$ 를 쌍 진폭(pairing amplit
 
 ## Majorana 영 모드
 
-$H$ 와 교환하고 제곱이 $I$ 인 에르미트 연산자로서 Majorana 연산자의 일차결합인 것을 **Majorana 영 모드(Majorana zero mode)** 라 한다. 직관 절의 $c\_1$, $c\_4$ 가 Majorana 영 모드다.
+$H$ 와 교환하고 제곱이 $I$ 인 Hermite 연산자로서 Majorana 연산자의 일차결합인 것을 **Majorana 영 모드(Majorana zero mode)** 라 한다. 직관 절의 $c\_1$, $c\_4$ 가 Majorana 영 모드다.
 
 # 성질
 

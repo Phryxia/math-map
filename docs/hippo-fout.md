@@ -82,7 +82,7 @@ $$
 
 상태 행렬 $D-2\thinspace\mathbf 1\mathbf 1^{\top}$ 은 대각 행렬과 계수(rank) 1 행렬의 합이다. [구조적 상태 공간 모형](structured-state-space-models.md)은 이 꼴의 행렬에서 합성곱 핵을 빠르게 계산한다.
 
-$D$ 는 반에르미트이므로 입력이 $0$ 일 때 다음이 성립한다.
+$D$ 는 skew-Hermitian 이므로 입력이 $0$ 일 때 다음이 성립한다.
 
 $$
 \frac{d}{dt}\Vert c\Vert^2=-\frac4\theta\thinspace\Bigl\vert\sum_jc_j\Bigr\vert^2\le 0

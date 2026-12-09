@@ -2,13 +2,13 @@
 
 # 개요
 
-**접다발(tangent bundle)** 은 [다양체](manifolds.md)의 모든 점과 그 점에서의 속도 벡터를 한데 모은 공간이다. 구면 위의 곡선이 한 점을 지날 때의 속도는 좌표근방마다 성분이 달리 적히고, 두 좌표의 성분은 좌표변환의 야코비 [행렬](matrices.md)을 곱한 관계로 이어진다. 점과 속도의 쌍을 좌표근방마다 $(x,v)$ 로 적고 겹치는 곳을 이 행렬로 붙이면, 벡터장과 사상의 미분을 한 공간 위의 대상으로 다룰 수 있다.
+**접다발(tangent bundle)** 은 [다양체](manifolds.md)의 모든 점과 그 점에서의 속도 벡터를 한데 모은 공간이다. 구면 위의 곡선이 한 점을 지날 때의 속도는 좌표근방마다 성분이 달리 적히고, 두 좌표의 성분은 좌표변환의 Jacobi [행렬](matrices.md)을 곱한 관계로 이어진다. 점과 속도의 쌍을 좌표근방마다 $(x,v)$ 로 적고 겹치는 곳을 이 행렬로 붙이면, 벡터장과 사상의 미분을 한 공간 위의 대상으로 다룰 수 있다.
 
 # 직관
 
-구면 위의 곡선 $\gamma$ 가 점 $p$ 를 지날 때 그 속도를 적는다. 좌표근방 $(U,\varphi)$ 에서 $\varphi\circ\gamma$ 의 도함수를 계산하면 성분 $n$ 개가 나온다. 같은 곡선을 다른 좌표근방 $(V,\psi)$ 에서 계산하면 성분이 다르고, 두 성분은 [연쇄법칙](chain-rule.md)으로 좌표변환 $\psi\circ\varphi^{-1}$ 의 야코비 행렬을 곱한 관계다. 점마다 속도의 공간이 있고 그 안의 벡터를 적는 방식만 좌표에 달려 있다.
+구면 위의 곡선 $\gamma$ 가 점 $p$ 를 지날 때 그 속도를 적는다. 좌표근방 $(U,\varphi)$ 에서 $\varphi\circ\gamma$ 의 도함수를 계산하면 성분 $n$ 개가 나온다. 같은 곡선을 다른 좌표근방 $(V,\psi)$ 에서 계산하면 성분이 다르고, 두 성분은 [연쇄법칙](chain-rule.md)으로 좌표변환 $\psi\circ\varphi^{-1}$ 의 Jacobi 행렬을 곱한 관계다. 점마다 속도의 공간이 있고 그 안의 벡터를 적는 방식만 좌표에 달려 있다.
 
-점과 그 점의 속도를 한 쌍으로 묶어 전부 모은다. 좌표근방 $U$ 위에서는 쌍이 $(x,v)$ 로 적히므로 그 부분이 $\varphi(U)\times\mathbb R^n$ 과 같다. 겹치는 곳에서 $x$ 는 좌표변환으로, $v$ 는 그 변환의 야코비 행렬로 옮겨간다. 야코비 행렬이 가역이므로 조각마다의 $\mathbb R^n$ 이 벡터 공간의 구조를 지킨 채 맞물리고, 모은 것 전체가 $M$ 위의 벡터다발이 된다.
+점과 그 점의 속도를 한 쌍으로 묶어 전부 모은다. 좌표근방 $U$ 위에서는 쌍이 $(x,v)$ 로 적히므로 그 부분이 $\varphi(U)\times\mathbb R^n$ 과 같다. 겹치는 곳에서 $x$ 는 좌표변환으로, $v$ 는 그 변환의 Jacobi 행렬로 옮겨간다. Jacobi 행렬이 가역이므로 조각마다의 $\mathbb R^n$ 이 벡터 공간의 구조를 지킨 채 맞물리고, 모은 것 전체가 $M$ 위의 벡터다발이 된다.
 
 # 정의
 
@@ -50,7 +50,7 @@ $$
 (dF\_p X)(f)=X(f\circ F)
 $$
 
-로 정의하고 $p$ 에서 $F$ 의 **미분(differential)** 이라 한다. 좌표에서 $dF\_p$ 의 행렬은 $F$ 의 야코비 행렬이다. $F\colon\mathbb R\to S^1$, $F(t)=(\cos t,\sin t)$ 이면 $dF\_t(\partial\_t)=-\sin t\thinspace\partial\_x+\cos t\thinspace\partial\_y$ 다. 각 점의 $dF\_p$ 를 모은 $dF\colon TM\to TN$ 은 매끄럽고 $\pi\_N\circ dF=F\circ\pi\_M$ 을 만족한다.
+로 정의하고 $p$ 에서 $F$ 의 **미분(differential)** 이라 한다. 좌표에서 $dF\_p$ 의 행렬은 $F$ 의 Jacobi 행렬이다. $F\colon\mathbb R\to S^1$, $F(t)=(\cos t,\sin t)$ 이면 $dF\_t(\partial\_t)=-\sin t\thinspace\partial\_x+\cos t\thinspace\partial\_y$ 다. 각 점의 $dF\_p$ 를 모은 $dF\colon TM\to TN$ 은 매끄럽고 $\pi\_N\circ dF=F\circ\pi\_M$ 을 만족한다.
 
 ## 여접다발
 
@@ -66,7 +66,7 @@ $$
 g\_{VU}(x)=D(\psi\circ\varphi^{-1})(x)\in\mathrm{GL}\_n(\mathbb R)
 $$
 
-다. 지도책의 좌표변환이 전이함수를 그대로 정하므로 다양체의 매끄러운 구조가 접다발을 결정한다. 좌표변환의 야코비 [행렬식](determinants.md)이 모두 양수인 아틀라스를 잡을 수 있는 것이 방향지음 가능성이고, 그때 전이함수가 $\mathrm{GL}\_n^+(\mathbb R)$ 로 줄어든다.
+다. 지도책의 좌표변환이 전이함수를 그대로 정하므로 다양체의 매끄러운 구조가 접다발을 결정한다. 좌표변환의 Jacobi [행렬식](determinants.md)이 모두 양수인 아틀라스를 잡을 수 있는 것이 방향지음 가능성이고, 그때 전이함수가 $\mathrm{GL}\_n^+(\mathbb R)$ 로 줄어든다.
 
 ## 영단면
 

@@ -43,7 +43,7 @@ $$
 
 | 부류 | 조건 | 유한차원 대응 | 예 |
 |---|---|---|---|
-| 자기수반(self-adjoint) | $T=T^\ast$ | 대칭/에르미트 행렬 | $M$ |
+| 자기수반(self-adjoint) | $T=T^\ast$ | 대칭/Hermite 행렬 | $M$ |
 | 유니터리(unitary) | $T^\ast T=TT^\ast=I$ | 직교/유니터리 행렬 | $f(x)\mapsto e^{2\pi ix}f(x)$ |
 | 정규(normal) | $T^\ast T=TT^\ast$ | 정규행렬 | $f(x)\mapsto ixf(x)$ |
 | 사영(projection) | $T=T^\ast=T^2$ | 직교사영 | $\lbrack 0,1/2\rbrack$ 의 지시함수 곱하기 |

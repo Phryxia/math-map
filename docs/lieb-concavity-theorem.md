@@ -76,7 +76,7 @@ $$
 
 ## 대각합 지수 함수의 오목성
 
-**정리(Lieb, 1973).** 에르미트 행렬 $H$ 를 고정하면 양의 정부호 행렬 $A$ 에 대해 다음 함수는 오목이다[^1].
+**정리(Lieb, 1973).** Hermite 행렬 $H$ 를 고정하면 양의 정부호 행렬 $A$ 에 대해 다음 함수는 오목이다[^1].
 
 $$
 A\mapsto\mathrm{tr}\exp(H+\log A)
@@ -84,7 +84,7 @@ $$
 
 Tropp 의 증명은 상대 엔트로피의 결합 볼록성에서 이것을 끌어낸다[^6]. 양의 정부호 행렬 $Y$, $A$ 에 대해 $D(Y;A)=\mathrm{tr}\bigl(Y\log Y-Y\log A-Y+A\bigr)$ 로 두면, 앞 절의 결합 볼록성은 동차성으로 밀도 행렬이 아닌 양의 정부호 행렬에도 성립하고 $D(Y;A)$ 는 $(Y,A)$ 에 대해 결합 볼록이다.
 
-에르미트 행렬 $M$ 에 대해 $Y\mapsto\mathrm{tr}(YM)-\mathrm{tr}(Y\log Y)+\mathrm{tr}\thinspace Y$ 는 $Y=e^M$ 에서 최댓값 $\mathrm{tr}\thinspace e^M$ 을 갖는다. $M=H+\log A$ 로 두면 다음이 나온다.
+Hermite 행렬 $M$ 에 대해 $Y\mapsto\mathrm{tr}(YM)-\mathrm{tr}(Y\log Y)+\mathrm{tr}\thinspace Y$ 는 $Y=e^M$ 에서 최댓값 $\mathrm{tr}\thinspace e^M$ 을 갖는다. $M=H+\log A$ 로 두면 다음이 나온다.
 
 $$
 \mathrm{tr}\exp(H+\log A)=\max\_{Y\succ 0}\bigl\lbrack\mathrm{tr}(YH)-D(Y;A)+\mathrm{tr}\thinspace A\bigr\rbrack
@@ -92,7 +92,7 @@ $$
 
 괄호 안은 $(Y,A)$ 에 대해 결합 오목이고, 결합 오목 함수를 한 변수에 대해 최대화한 함수는 남은 변수에 대해 오목이다.
 
-$A=e^X$ 로 두고 무작위 에르미트 행렬 $X$ 에 [Jensen 부등식](jensen-inequality.md)을 쓰면 $\mathbb E\thinspace\mathrm{tr}\exp(H+X)\le\mathrm{tr}\exp(H+\log\mathbb Ee^X)$ 가 나온다. 독립인 항을 하나씩 이렇게 바꾸는 것이 행렬 집중 부등식의 증명에서 쓰인다.
+$A=e^X$ 로 두고 무작위 Hermite 행렬 $X$ 에 [Jensen 부등식](jensen-inequality.md)을 쓰면 $\mathbb E\thinspace\mathrm{tr}\exp(H+X)\le\mathrm{tr}\exp(H+\log\mathbb Ee^X)$ 가 나온다. 독립인 항을 하나씩 이렇게 바꾸는 것이 행렬 집중 부등식의 증명에서 쓰인다.
 
 # 활용
 

@@ -142,7 +142,7 @@ $\lambda$ 에 대응하는 [깃발다양체](flag-varieties.md) $G/B$ 위의 직
 
 ## 증명의 두 노선
 
-해석적 노선(Weyl 의 원래 증명)은 콤팩트군 $G$ 와 극대원환면 $T$ 에서 시작한다. 모든 원소가 어떤 원환면에 들어가므로 류함수는 $T$ 위의 $W$ 불변 함수로 결정되고, [Haar 측도](haar-measure.md)가 $T$ 위에서 $\frac1{\vert W\vert}\vert\Delta\vert^2$ 라는 야코비안을 갖는다. 이것이 Weyl 적분 공식(Weyl integration formula)이다.
+해석적 노선(Weyl 의 원래 증명)은 콤팩트군 $G$ 와 극대원환면 $T$ 에서 시작한다. 모든 원소가 어떤 원환면에 들어가므로 류함수는 $T$ 위의 $W$ 불변 함수로 결정되고, [Haar 측도](haar-measure.md)가 $T$ 위에서 $\frac1{\vert W\vert}\vert\Delta\vert^2$ 라는 Jacobian 을 갖는다. 이것이 Weyl 적분 공식(Weyl integration formula)이다.
 
 $$
 \int_Gf(g)\thinspace dg=\frac1{\vert W\vert}\int_Tf(t)\thinspace\vert\Delta(t)\vert^2\thinspace dt

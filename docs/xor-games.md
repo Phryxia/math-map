@@ -30,7 +30,7 @@ $A\_{st}=\pi(s,t)c(s,t)$ 로 두면 이길 확률은 $\frac12(1+\sum A\_{st}a(s)
 
 ## 양자 전략과 양자 값
 
-양자 전략은 두 사람이 나눠 가진 상태 $\vert\psi\rangle\in\mathbb C^d\otimes\mathbb C^d$ 와, 질문마다 고윳값이 $\pm 1$ 인 에르미트 행렬 $A_s$, $B_t$ 다. 답의 곱의 기댓값은 $\langle\psi\vert A_s\otimes B_t\vert\psi\rangle$ 이다. 모든 $d$ 와 양자 전략에 걸친 다음 값의 상한을 **양자 편향(quantum bias)** $\beta^\ast(G)$ 라 한다.
+양자 전략은 두 사람이 나눠 가진 상태 $\vert\psi\rangle\in\mathbb C^d\otimes\mathbb C^d$ 와, 질문마다 고윳값이 $\pm 1$ 인 Hermite 행렬 $A_s$, $B_t$ 다. 답의 곱의 기댓값은 $\langle\psi\vert A_s\otimes B_t\vert\psi\rangle$ 이다. 모든 $d$ 와 양자 전략에 걸친 다음 값의 상한을 **양자 편향(quantum bias)** $\beta^\ast(G)$ 라 한다.
 
 $$
 \sum_{s,t}A\_{st}\langle\psi\vert A_s\otimes B_t\vert\psi\rangle

@@ -20,7 +20,7 @@ $\Phi$ 는 $\rho$ 에 대해 선형이고, [고윳값](eigenvalues.md)이 $0$ �
 
 ## 완전 양성 대각합 보존 사상
 
-$d\times d$ 복소 행렬의 공간 $M\_d$ 에서 $M\_{d'}$ 로 가는 선형 사상 $\Phi$ 가 고윳값이 $0$ 이상인 에르미트 행렬을 같은 꼴로 보내면 **양성(positive)** 이라 한다. 모든 $k$ 에 대해 $\Phi\otimes\mathrm{id}\_k$ 가 양성이면 **완전 양성(completely positive)** 이라 한다. 완전 양성이고 대각합을 보존하는 사상을 **양자 채널** 이라 한다. 직관 절의 $\Phi$ 는 양자 채널이다.
+$d\times d$ 복소 행렬의 공간 $M\_d$ 에서 $M\_{d'}$ 로 가는 선형 사상 $\Phi$ 가 고윳값이 $0$ 이상인 Hermite 행렬을 같은 꼴로 보내면 **양성(positive)** 이라 한다. 모든 $k$ 에 대해 $\Phi\otimes\mathrm{id}\_k$ 가 양성이면 **완전 양성(completely positive)** 이라 한다. 완전 양성이고 대각합을 보존하는 사상을 **양자 채널** 이라 한다. 직관 절의 $\Phi$ 는 양자 채널이다.
 
 전치 $T(\rho)=\rho^{\mathsf T}$ 는 양성이고 대각합을 보존하지만 완전 양성은 아니다. $\vert\Phi^+\rangle=\tfrac1{\sqrt 2}(\vert 00\rangle+\vert 11\rangle)$ 에서 $(T\otimes\mathrm{id})(\vert\Phi^+\rangle\langle\Phi^+\vert)$ 는 두 큐비트를 맞바꾸는 행렬의 $\tfrac12$ 배이고, 고윳값 $-\tfrac12$ 를 가진다.
 

@@ -26,7 +26,7 @@ $\varphi\_L$ 이 매장이면 $L$ 을 **매우 풍부(very ample)** 하다 하�
 
 정리. $L$ 이 양의 선다발이면 충분히 큰 모든 $m$ 에 대해 $L^m$ 은 매우 풍부하다[^1].
 
-양의 선다발의 정의는 [Kodaira 소멸 정리](kodaira-vanishing-theorem.md)와 같다. 곡률이 양인 에르미트 계량을 갖는 선다발이다.
+양의 선다발의 정의는 [Kodaira 소멸 정리](kodaira-vanishing-theorem.md)와 같다. 곡률이 양인 Hermite 계량을 갖는 선다발이다.
 
 # 성질
 
@@ -51,7 +51,7 @@ $X$ 를 $p$ 와 $q$ 에서 [부풀림](blow-ups.md)한 $\widetilde X$ 에서 보
 
 ## 복소 원환면
 
-$X=\mathbb C^n/\Lambda$ 가 사영 다양체일 필요충분조건은 $\mathbb C^n$ 위의 양의 정부호 에르미트 형식 $H$ 가 있어 $\mathrm{Im}\thinspace H$ 가 $\Lambda$ 위에서 정숫값을 갖는 것이다(Riemann 조건, Riemann conditions)[^2]. $n=1$ 이면 넓이 형식이 이 조건을 만족하므로 모든 원환면이 사영 다양체다. $n\ge 2$ 이면 격자를 일반적으로 고를 때 조건을 만족하는 $H$ 가 없다.
+$X=\mathbb C^n/\Lambda$ 가 사영 다양체일 필요충분조건은 $\mathbb C^n$ 위의 양의 정부호 Hermite 형식 $H$ 가 있어 $\mathrm{Im}\thinspace H$ 가 $\Lambda$ 위에서 정숫값을 갖는 것이다(Riemann 조건, Riemann conditions)[^2]. $n=1$ 이면 넓이 형식이 이 조건을 만족하므로 모든 원환면이 사영 다양체다. $n\ge 2$ 이면 격자를 일반적으로 고를 때 조건을 만족하는 $H$ 가 없다.
 
 # 활용
 

@@ -22,7 +22,7 @@ $$
 
 # 정의
 
-$n\times n$ 복소행렬 $A$ 에 대해 $X^2=A$ 인 $X$ 를 $A$ 의 **제곱근** 이라 한다. $A$ 가 음의 실수축 $(-\infty,0\rbrack$ 위에 [고윳값](eigenvalues.md)을 갖지 않으면, 고윳값의 실수부가 모두 양수인 제곱근이 하나뿐이다.[^1] 이것을 **주 제곱근(principal square root)** 이라 하고 $A^{1/2}$ 로 쓴다. $A$ 가 양의 준정부호 에르미트 행렬이면 $A^{1/2}$ 도 양의 준정부호 에르미트이고, [극분해](polar-decomposition.md)의 $P=(A^\ast A)^{1/2}$ 가 이것이다.
+$n\times n$ 복소행렬 $A$ 에 대해 $X^2=A$ 인 $X$ 를 $A$ 의 **제곱근** 이라 한다. $A$ 가 음의 실수축 $(-\infty,0\rbrack$ 위에 [고윳값](eigenvalues.md)을 갖지 않으면, 고윳값의 실수부가 모두 양수인 제곱근이 하나뿐이다.[^1] 이것을 **주 제곱근(principal square root)** 이라 하고 $A^{1/2}$ 로 쓴다. $A$ 가 양의 준정부호 Hermite 행렬이면 $A^{1/2}$ 도 양의 준정부호 Hermitian 이고, [극분해](polar-decomposition.md)의 $P=(A^\ast A)^{1/2}$ 가 이것이다.
 
 # 성질
 
@@ -55,7 +55,7 @@ $$
 # 활용
 
 - 다변량 Gauss 표본. 공분산 $A$ 에서 $x=A^{1/2}z$ 로 표본을 만든다. Cholesky 인수 $L$ 로 $x=Lz$ 를 써도 공분산이 같고, 계산은 Cholesky 분해가 싸다.
-- 극분해. $A^\ast A$ 의 주 제곱근이 극분해의 에르미트 인수다.
+- 극분해. $A^\ast A$ 의 주 제곱근이 극분해의 Hermite 인수다.
 - [행렬 로그](matrix-logarithm.md)의 계산. 제곱근을 거듭 취해 $I$ 근처로 가져온 뒤 로그를 구하는 역 척도 조정과 제곱이 이 반복을 쓴다.
 
 [^1]: N. J. Higham, *Functions of Matrices: Theory and Computation*, SIAM (2008), 6 장. 주 제곱근의 존재와 유일성, 반복들의 안정성, 부호 함수와의 관계.

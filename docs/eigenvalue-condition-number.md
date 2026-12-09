@@ -40,7 +40,7 @@ $(A+tE)x(t)=\lambda(t)x(t)$ 를 $t$ 로 미분하고 왼쪽에 $y^\ast$ 를 곱�
 
 ## 정규행렬
 
-$A$ 가 정규행렬이면 $y=x$ 로 잡을 수 있어 모든 고윳값에서 $\kappa(\lambda)=1$ 이다. 에르미트 행렬에서는 이것이 [Weyl 고윳값 부등식](weyl-eigenvalue-inequality.md) $\vert\lambda_i(A+E)-\lambda_i(A)\vert\le\Vert E\Vert$ 와 맞는다. 직관 절의 $A$ 는 $AA^\ast\ne A^\ast A$ 이고 $\kappa\approx 10$ 이다.
+$A$ 가 정규행렬이면 $y=x$ 로 잡을 수 있어 모든 고윳값에서 $\kappa(\lambda)=1$ 이다. Hermite 행렬에서는 이것이 [Weyl 고윳값 부등식](weyl-eigenvalue-inequality.md) $\vert\lambda_i(A+E)-\lambda_i(A)\vert\le\Vert E\Vert$ 와 맞는다. 직관 절의 $A$ 는 $AA^\ast\ne A^\ast A$ 이고 $\kappa\approx 10$ 이다.
 
 ## 대각화 행렬의 조건수
 

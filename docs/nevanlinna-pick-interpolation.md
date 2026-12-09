@@ -26,13 +26,13 @@ $$
 P\_{ij}=\frac{1-w\_i\bar w\_j}{1-z\_i\bar z\_j}
 $$
 
-$P$ 는 에르미트 행렬(Hermitian matrix)이다. 직관 절의 $z\_1=0$, $z\_2=1/2$, $w\_1=0$, $w\_2=w$ 에서는 다음이 된다.
+$P$ 는 Hermite 행렬(Hermitian matrix)이다. 직관 절의 $z\_1=0$, $z\_2=1/2$, $w\_1=0$, $w\_2=w$ 에서는 다음이 된다.
 
 $$
 P=\begin{pmatrix}1&1\cr 1&\frac{4}{3}(1-\vert w\vert^2)\end{pmatrix}
 $$
 
-에르미트 행렬의 고윳값이 모두 $0$ 이상이면 **양의 준정부호(positive semidefinite)** 라 한다.
+Hermite 행렬의 고윳값이 모두 $0$ 이상이면 **양의 준정부호(positive semidefinite)** 라 한다.
 
 # 성질
 

@@ -42,7 +42,7 @@ $$
 | $\Vert x\Vert\_1=\sum_i\vert x_i\vert$ | $\mu\_1(A)=\max_j\bigl(\mathrm{Re}\thinspace a\_{jj}+\sum_{i\ne j}\vert a\_{ij}\vert\bigr)$ |
 | $\Vert x\Vert\_2=(\sum_i\vert x_i\vert^2)^{1/2}$ | $\mu\_2(A)=\lambda_{\max}\bigl((A+A^\ast)/2\bigr)$ |
 
-$\mu\_\infty$ 는 행마다, $\mu\_1$ 은 열마다 대각 성분의 실수부에 나머지 성분의 절댓값을 더한 값의 최댓값이다. $\mu\_2$ 는 에르미트 부분의 가장 큰 고윳값이고 수치 가로좌표 $\alpha(A)$ 와 같다. 직관 절의 $A$ 는 행의 값이 $3,-1$ 이라 $\mu\_\infty(A)=3$, 열의 값이 $-1,3$ 이라 $\mu\_1(A)=3$ 이다. 에르미트 부분은 다음과 같고 고윳값이 $1,-3$ 이라 $\mu\_2(A)=1$ 이다.
+$\mu\_\infty$ 는 행마다, $\mu\_1$ 은 열마다 대각 성분의 실수부에 나머지 성분의 절댓값을 더한 값의 최댓값이다. $\mu\_2$ 는 Hermite 부분의 가장 큰 고윳값이고 수치 가로좌표 $\alpha(A)$ 와 같다. 직관 절의 $A$ 는 행의 값이 $3,-1$ 이라 $\mu\_\infty(A)=3$, 열의 값이 $-1,3$ 이라 $\mu\_1(A)=3$ 이다. Hermite 부분은 다음과 같고 고윳값이 $1,-3$ 이라 $\mu\_2(A)=1$ 이다.
 
 $$
 \frac{A+A^\ast}{2}=\begin{pmatrix}-1&2\cr 2&-1\end{pmatrix}

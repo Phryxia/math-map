@@ -2,7 +2,7 @@
 
 # 개요
 
-**Golden–Thompson 부등식(Golden–Thompson inequality)** 은 에르미트 행렬 $H$, $K$ 에 대해 $\mathrm{tr}\thinspace e^{H+K}\le\mathrm{tr}(e^He^K)$ 라는 부등식이다. 수에서는 $e^{a+b}=e^ae^b$ 이지만 행렬이 교환하지 않으면 $e^{H+K}$ 와 $e^He^K$ 는 다른 행렬이고, 곱 $e^He^K$ 는 대칭이지도 않다.
+**Golden–Thompson 부등식(Golden–Thompson inequality)** 은 Hermite 행렬 $H$, $K$ 에 대해 $\mathrm{tr}\thinspace e^{H+K}\le\mathrm{tr}(e^He^K)$ 라는 부등식이다. 수에서는 $e^{a+b}=e^ae^b$ 이지만 행렬이 교환하지 않으면 $e^{H+K}$ 와 $e^He^K$ 는 다른 행렬이고, 곱 $e^He^K$ 는 대칭이지도 않다.
 
 이 부등식은 대각합만 보면 두 값 사이에 언제나 한 방향의 순서가 있다고 답한다. 그래서 합의 지수를 다루기 어려울 때 지수의 곱으로 바꾸어 위에서 누를 수 있다.
 
@@ -34,9 +34,9 @@ $H$, $K$ 가 교환하면 $e^{H+K}=e^He^K$ 이므로 두 값이 같다.
 
 # 정의
 
-$n\times n$ 에르미트 행렬 $H$ 의 지수 $e^H$ 는 [행렬 지수](matrix-exponential.md)이고, 고윳값마다 지수를 취한 양의 정부호 행렬이다. 대각합 $\mathrm{tr}$ 은 대각성분의 합이고 고윳값의 합과 같다.
+$n\times n$ Hermite 행렬 $H$ 의 지수 $e^H$ 는 [행렬 지수](matrix-exponential.md)이고, 고윳값마다 지수를 취한 양의 정부호 행렬이다. 대각합 $\mathrm{tr}$ 은 대각성분의 합이고 고윳값의 합과 같다.
 
-**Golden–Thompson 부등식** 은 모든 에르미트 행렬 $H$, $K$ 에 대해 다음이 성립한다는 정리다[^1][^2].
+**Golden–Thompson 부등식** 은 모든 Hermite 행렬 $H$, $K$ 에 대해 다음이 성립한다는 정리다[^1][^2].
 
 $$
 \mathrm{tr}\thinspace e^{H+K}\le\mathrm{tr}\bigl(e^He^K\bigr)
@@ -64,9 +64,9 @@ $H$, $K$ 가 교환하면 등호가 성립한다. 역으로 등호가 성립하�
 
 ## 세 행렬
 
-세 에르미트 행렬에서 $\mathrm{tr}\thinspace e^{H+K+L}\le\vert\mathrm{tr}(e^He^Ke^L)\vert$ 는 일반적으로 성립하지 않는다. Lieb 는 $e^K$ 를 곱하는 자리에 적분으로 정의한 사상을 넣은 세 행렬 판본을 증명했다[^4].
+세 Hermite 행렬에서 $\mathrm{tr}\thinspace e^{H+K+L}\le\vert\mathrm{tr}(e^He^Ke^L)\vert$ 는 일반적으로 성립하지 않는다. Lieb 는 $e^K$ 를 곱하는 자리에 적분으로 정의한 사상을 넣은 세 행렬 판본을 증명했다[^4].
 
-**정리(Lieb 의 세 행렬 부등식, Lieb's triple matrix inequality).** 에르미트 행렬 $H$, $K$, $L$ 에 대해 다음이 성립한다.
+**정리(Lieb 의 세 행렬 부등식, Lieb's triple matrix inequality).** Hermite 행렬 $H$, $K$, $L$ 에 대해 다음이 성립한다.
 
 $$
 \mathrm{tr}\thinspace e^{H+K+L}\le\int\_0^\infty\mathrm{tr}\Bigl(e^H\bigl(e^{-K}+t\bigr)^{-1}e^L\bigl(e^{-K}+t\bigr)^{-1}\Bigr)\thinspace dt

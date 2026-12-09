@@ -40,7 +40,7 @@ $X$ 회전과 $Z$ 회전을 한 번씩 적용한 $e^{-iXt}e^{-iZt}\vert 0\rangle
 
 ## 해밀토니언과 시간 발전
 
-큐비트 $n$ 개의 **해밀토니언(Hamiltonian)** 은 $2^n\times 2^n$ 에르미트 행렬(Hermitian matrix) $H$ 이고, 시간 $t$ 의 **시간 발전(time evolution)** 은 유니터리 행렬 $e^{-iHt}$ 다. 상태 $\vert\psi(t)\rangle=e^{-iHt}\vert\psi(0)\rangle$ 는 [Schrödinger 방정식](schrodinger-equation.md) $i\frac{d}{dt}\vert\psi(t)\rangle=H\vert\psi(t)\rangle$ 의 해다. 직관 절에서는 $n=1$, $H=X+Z$ 다.
+큐비트 $n$ 개의 **해밀토니언(Hamiltonian)** 은 $2^n\times 2^n$ Hermite 행렬(Hermitian matrix) $H$ 이고, 시간 $t$ 의 **시간 발전(time evolution)** 은 유니터리 행렬 $e^{-iHt}$ 다. 상태 $\vert\psi(t)\rangle=e^{-iHt}\vert\psi(0)\rangle$ 는 [Schrödinger 방정식](schrodinger-equation.md) $i\frac{d}{dt}\vert\psi(t)\rangle=H\vert\psi(t)\rangle$ 의 해다. 직관 절에서는 $n=1$, $H=X+Z$ 다.
 
 ## 국소 해밀토니언
 
@@ -50,7 +50,7 @@ $$
 H=\sum_{j=1}^{L}H_j,\qquad \Vert H_j\Vert\le 1
 $$
 
-각 $H\_j$ 는 큐비트 $k$ 개 이하에만 작용하는 에르미트 행렬과 나머지 큐비트의 항등행렬의 [텐서곱](tensor-products.md)이다. 직관 절의 $H$ 는 $k=1$, $L=2$, $H\_1=X$, $H\_2=Z$ 다. 큐비트 $n$ 개를 한 줄로 놓은 다음 해밀토니언은 $k=2$, $L=2n-1$ 이다. 여기서 $Z\_j$, $X\_j$ 는 $j$ 번째 큐비트에만 $Z$, $X$ 를 적용하는 행렬이다.
+각 $H\_j$ 는 큐비트 $k$ 개 이하에만 작용하는 Hermite 행렬과 나머지 큐비트의 항등행렬의 [텐서곱](tensor-products.md)이다. 직관 절의 $H$ 는 $k=1$, $L=2$, $H\_1=X$, $H\_2=Z$ 다. 큐비트 $n$ 개를 한 줄로 놓은 다음 해밀토니언은 $k=2$, $L=2n-1$ 이다. 여기서 $Z\_j$, $X\_j$ 는 $j$ 번째 큐비트에만 $Z$, $X$ 를 적용하는 행렬이다.
 
 $$
 H=\sum_{j=1}^{n-1}Z_jZ_{j+1}+\sum_{j=1}^{n}X_j

@@ -42,7 +42,7 @@ $X\sim\Gamma(\alpha,\lambda)$ 와 $Y\sim\Gamma(\beta,\lambda)$ 가 독립이면 
 
 위의 $X$, $Y$ 에 대해 $X/(X+Y)$ 와 $X+Y$ 는 독립이고, $X/(X+Y)$ 의 밀도는 $u^{\alpha-1}(1-u)^{\beta-1}/\mathrm B(\alpha,\beta)$ $(0\lt u\lt 1)$ 이다.[^1]
 
-$(x,y)\mapsto(u,w)=(x/(x+y),\thinspace x+y)$ 로 바꾸면 야코비 행렬식(Jacobian determinant)이 $w$ 이고, 결합밀도가 $u$ 만의 함수와 $w$ 만의 함수의 곱으로 갈라진다. 이 분포가 [베타분포](beta-distribution.md)다.
+$(x,y)\mapsto(u,w)=(x/(x+y),\thinspace x+y)$ 로 바꾸면 Jacobi 행렬식(Jacobian determinant)이 $w$ 이고, 결합밀도가 $u$ 만의 함수와 $w$ 만의 함수의 곱으로 갈라진다. 이 분포가 [베타분포](beta-distribution.md)다.
 
 # 활용
 

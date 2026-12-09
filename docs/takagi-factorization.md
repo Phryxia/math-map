@@ -65,7 +65,7 @@ $A$ 가 실대칭이고 고윳값 분해가 $A=O\Lambda O^{\mathsf T}$ 이면, $
 # 활용
 
 - [Gauss 보손 표본추출](gaussian-boson-sampling.md). 압착 진공과 광학 회로로 만드는 행렬 $B=U\thinspace\mathrm{diag}(t\_j)\thinspace U^{\mathsf T}$ 가 Takagi 분해의 꼴이다. 그래프의 인접 행렬을 Takagi 분해하면 실험에 쓸 압착 매개변수와 회로가 나온다.
-- 복소 대칭행렬의 수치 계산. 전자기 산란과 감쇠가 있는 진동 문제의 행렬은 에르미트가 아닌 복소 대칭행렬이고, 고윳값 대신 Takagi 분해를 계산한다.
+- 복소 대칭행렬의 수치 계산. 전자기 산란과 감쇠가 있는 진동 문제의 행렬은 Hermitian 이 아닌 복소 대칭행렬이고, 고윳값 대신 Takagi 분해를 계산한다.
 - 이차형식의 표준형. $x\mapsto x^{\mathsf T}Ax$ 는 변수를 $x=\bar Uy$ 로 바꾸면 $\sum\_j\sigma\_jy\_j^2$ 이 된다. 복소 대칭 이차형식의 계수는 Takagi 값이다.
 
 [^1]: R. A. Horn, C. R. Johnson, *Matrix Analysis*, 2nd ed., Cambridge University Press (2013), Section 4.4.

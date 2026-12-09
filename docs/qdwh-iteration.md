@@ -73,7 +73,7 @@ function qdwh(A, alpha, ell, tol) {
 }
 ```
 
-에르미트 인수는 $P=\tfrac12\bigl(Q^\ast A+(Q^\ast A)^\ast\bigr)$ 로 얻는다.
+Hermite 인수는 $P=\tfrac12\bigl(Q^\ast A+(Q^\ast A)^\ast\bigr)$ 로 얻는다.
 
 # 성질
 

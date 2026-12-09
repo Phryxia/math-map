@@ -26,7 +26,7 @@ $1$ 이 나오면 남은 상태는 $\tfrac1{\sqrt2}\big(\tfrac12\vert +\rangle+1
 
 ## 양자 선형계 문제
 
-$N=2^n$ 이라 한다. 에르미트 행렬 $A\in\mathbb C^{N\times N}$ 의 고윳값의 절댓값이 모두 $\lbrack 1/\kappa,1\rbrack$ 안에 있을 때 $\kappa$ 를 $A$ 의 **조건수(condition number)** 라 한다. 행마다 $0$ 이 아닌 원소가 $s$ 개 이하이면 $A$ 를 **$s$-성긴 행렬($s$-sparse matrix)** 이라 한다.
+$N=2^n$ 이라 한다. Hermite 행렬 $A\in\mathbb C^{N\times N}$ 의 고윳값의 절댓값이 모두 $\lbrack 1/\kappa,1\rbrack$ 안에 있을 때 $\kappa$ 를 $A$ 의 **조건수(condition number)** 라 한다. 행마다 $0$ 이 아닌 원소가 $s$ 개 이하이면 $A$ 를 **$s$-성긴 행렬($s$-sparse matrix)** 이라 한다.
 
 $A$, 상태 $\vert b\rangle$, 허용 오차 $\varepsilon$ 이 주어졌을 때 다음 상태에서 거리 $\varepsilon$ 안의 상태를 만드는 문제를 **양자 선형계 문제(quantum linear systems problem)** 라 한다.
 
@@ -86,7 +86,7 @@ Harrow, Hassidim, Lloyd 는 다항식 크기의 양자 회로를 조건수가 �
 
 # 활용
 
-- 최소제곱 문제. 정규방정식 $A^\dagger Ax=A^\dagger b$ 나, 비대각 블록이 $A$ 와 $A^\dagger$ 이고 대각 블록이 $0$ 인 에르미트 행렬로 바꾸어 같은 알고리즘을 쓴다.
+- 최소제곱 문제. 정규방정식 $A^\dagger Ax=A^\dagger b$ 나, 비대각 블록이 $A$ 와 $A^\dagger$ 이고 대각 블록이 $0$ 인 Hermite 행렬로 바꾸어 같은 알고리즘을 쓴다.
 - 선형 미분방정식. $\dot x=Mx+f$ 를 시간 간격으로 이산화한 큰 연립방정식을 풀어 해의 시각별 값을 하나의 상태로 만든다[^5].
 - 양자 기계학습. 추천 시스템과 주성분 분석 같은 선형대수 기반 학습을 이 알고리즘으로 가속하는 제안이 있었다. Tang 은 행렬의 계수가 낮고 성분 크기에 비례해 표본을 뽑는 고전적 접근이 주어지면 추천 시스템 문제를 $N$ 의 다항로그 시간에 푸는 고전 알고리즘을 만들었다[^6]. 이 가정 아래에서는 지수적 속도 향상이 사라진다.
 

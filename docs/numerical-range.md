@@ -48,7 +48,7 @@ $N$ 은 두 초점이 $0$ 이고 짧은 축이 $\sqrt{1}=1$ 이므로 반지름 
 
 ## 정규행렬
 
-$A$ 가 정규행렬이면 $W(A)$ 는 고윳값들의 볼록 껍질이다. [Schur 분해](schur-decomposition.md)로 $A=UDU^\ast$, $D=\mathrm{diag}(\lambda_i)$ 이면 $y=U^\ast x$ 에 대해 $x^\ast Ax=\sum_i\vert y_i\vert^2\lambda_i$ 이고, $\vert y_i\vert^2$ 는 합이 $1$ 인 음이 아닌 수의 모든 조합을 지난다. 에르미트 행렬이면 $W(A)=\lbrack\lambda_{\min},\lambda_{\max}\rbrack$ 이다.
+$A$ 가 정규행렬이면 $W(A)$ 는 고윳값들의 볼록 껍질이다. [Schur 분해](schur-decomposition.md)로 $A=UDU^\ast$, $D=\mathrm{diag}(\lambda_i)$ 이면 $y=U^\ast x$ 에 대해 $x^\ast Ax=\sum_i\vert y_i\vert^2\lambda_i$ 이고, $\vert y_i\vert^2$ 는 합이 $1$ 인 음이 아닌 수의 모든 조합을 지난다. Hermite 행렬이면 $W(A)=\lbrack\lambda_{\min},\lambda_{\max}\rbrack$ 이다.
 
 ## 수치 반지름과 노름
 
@@ -86,9 +86,9 @@ $\Vert A\Vert\le1$ 이면 $W(A)$ 를 감싼 단위원판 위의 최댓값으로 
 
 # 활용
 
-- [GMRES](gmres.md)의 수렴. $A$ 의 에르미트 부분 $H=(A+A^\ast)/2$ 가 양의 정부호이면 $\Vert r_m\Vert\le\bigl(1-\lambda_{\min}(H)^2/\Vert A\Vert^2\bigr)^{m/2}\Vert r_0\Vert$ 이다. Elman 의 상한(Elman's bound)이다[^5]. $\lambda_{\min}(H)$ 는 수치 범위의 실수부 최솟값이다.
+- [GMRES](gmres.md)의 수렴. $A$ 의 Hermite 부분 $H=(A+A^\ast)/2$ 가 양의 정부호이면 $\Vert r_m\Vert\le\bigl(1-\lambda_{\min}(H)^2/\Vert A\Vert^2\bigr)^{m/2}\Vert r_0\Vert$ 이다. Elman 의 상한(Elman's bound)이다[^5]. $\lambda_{\min}(H)$ 는 수치 범위의 실수부 최솟값이다.
 - [상미분방정식](ordinary-differential-equations.md)의 수축성. $\alpha(A)\le 0$ 이면 [지수함수](exponential-function.md)의 상한으로 모든 해의 길이가 늘지 않는다. $\alpha(A)$ 는 2 노름에 대한 [로그 노름](logarithmic-norm.md)이고, 수치 적분법의 안정성 분석에서 고윳값 대신 쓴다.
-- 양자 정보의 측정값 범위. 에르미트 행렬 두 개 $A$, $B$ 의 기댓값 쌍 $(x^\ast Ax,\thinspace x^\ast Bx)$ 의 집합은 $W(A+iB)$ 와 같고, 그래서 볼록이다.
+- 양자 정보의 측정값 범위. Hermite 행렬 두 개 $A$, $B$ 의 기댓값 쌍 $(x^\ast Ax,\thinspace x^\ast Bx)$ 의 집합은 $W(A+iB)$ 와 같고, 그래서 볼록이다.
 
 [^1]: R. A. Horn and C. R. Johnson, *Topics in Matrix Analysis*, Cambridge University Press (1991), 1 장. Toeplitz–Hausdorff 정리, 2×2 행렬의 타원 범위, 정규행렬의 수치 범위, 수치 반지름의 노름 부등식과 거듭제곱 부등식이 있다.
 [^2]: L. N. Trefethen and M. Embree, *Spectra and Pseudospectra: The Behavior of Nonnormal Matrices and Operators*, Princeton University Press (2005), 17 장.

@@ -32,7 +32,7 @@ $$
 
 ## 얽힘 증인
 
-$\mathbb C^{d\_A}\otimes\mathbb C^{d\_B}$ 위의 에르미트 행렬 $W$ 가 모든 분리 가능한 밀도 행렬 $\sigma$ 에서 $\mathrm{tr}(W\sigma)\ge 0$ 이고 어떤 밀도 행렬 $\rho$ 에서 $\mathrm{tr}(W\rho)\lt 0$ 이면 $W$ 를 **얽힘 증인** 이라 하고, $W$ 가 $\rho$ 를 **검출한다(detects)** 고 한다. 직관 절의 $W=\tfrac12 I-\vert\Phi^+\rangle\langle\Phi^+\vert$ 는 $\vert\Phi^+\rangle$ 을 검출하는 얽힘 증인이다. 이 $W$ 는 $\vert\Phi^+\rangle$ 과의 겹침이 $\tfrac12$ 을 넘는 상태를 모두 검출한다. 다음 등방 상태를 본다.
+$\mathbb C^{d\_A}\otimes\mathbb C^{d\_B}$ 위의 Hermite 행렬 $W$ 가 모든 분리 가능한 밀도 행렬 $\sigma$ 에서 $\mathrm{tr}(W\sigma)\ge 0$ 이고 어떤 밀도 행렬 $\rho$ 에서 $\mathrm{tr}(W\rho)\lt 0$ 이면 $W$ 를 **얽힘 증인** 이라 하고, $W$ 가 $\rho$ 를 **검출한다(detects)** 고 한다. 직관 절의 $W=\tfrac12 I-\vert\Phi^+\rangle\langle\Phi^+\vert$ 는 $\vert\Phi^+\rangle$ 을 검출하는 얽힘 증인이다. 이 $W$ 는 $\vert\Phi^+\rangle$ 과의 겹침이 $\tfrac12$ 을 넘는 상태를 모두 검출한다. 다음 등방 상태를 본다.
 
 $$
 p\vert\Phi^+\rangle\langle\Phi^+\vert+(1-p)\tfrac14 I
@@ -58,7 +58,7 @@ $$
 
 ## 존재 정리
 
-밀도 행렬 $\rho$ 가 얽혀 있는 것은 $\rho$ 를 검출하는 얽힘 증인이 있는 것과 동치다[^3]. 에르미트 행렬 전체는 내적 $\langle A,B\rangle=\mathrm{tr}(AB)$ 를 갖는 실벡터 공간이고, 분리 가능한 밀도 행렬 전체는 그 안의 닫힌 [볼록](convexity.md) 집합이다. 이 집합 밖의 점 $\rho$ 는 [Hahn–Banach 정리](hahn-banach-theorem.md)의 분리 정리로 초평면 하나에 의해 집합과 갈린다. 초평면을 $\mathrm{tr}(W\cdot)=0$ 으로 적으면 $W$ 가 증인이다.
+밀도 행렬 $\rho$ 가 얽혀 있는 것은 $\rho$ 를 검출하는 얽힘 증인이 있는 것과 동치다[^3]. Hermite 행렬 전체는 내적 $\langle A,B\rangle=\mathrm{tr}(AB)$ 를 갖는 실벡터 공간이고, 분리 가능한 밀도 행렬 전체는 그 안의 닫힌 [볼록](convexity.md) 집합이다. 이 집합 밖의 점 $\rho$ 는 [Hahn–Banach 정리](hahn-banach-theorem.md)의 분리 정리로 초평면 하나에 의해 집합과 갈린다. 초평면을 $\mathrm{tr}(W\cdot)=0$ 으로 적으면 $W$ 가 증인이다.
 
 ## 양성 사상 판정법
 
