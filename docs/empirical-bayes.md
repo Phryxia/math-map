@@ -110,6 +110,6 @@ $f$ 의 추정이 $N\to\infty$ 에서 일치하면, 비모수 경험 Bayes 추�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [선형 혼합모형](linear-mixed-models.md)
 
 #statistics #probability
