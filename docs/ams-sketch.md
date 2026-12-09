@@ -73,7 +73,7 @@ $$
 
 정리. 독립인 추정량 $t=\lceil 8/\varepsilon^2\rceil$ 개의 평균을 $Y$ 라 하면 $\Pr\lbrack\lvert Y-F\_2\rvert\gt\varepsilon F\_2\rbrack\le 1/4$ 이다. 이런 $Y$ 를 $r=O(\log(1/\delta))$ 개 만들어 중앙값을 내면 실패 확률이 $\delta$ 이하다[^1].
 
-증명의 요지. $\mathrm{Var}(Y)\le 2F\_2^2/t$ 이므로 [집중부등식](concentration-inequalities.md)의 Chebyshev 부등식(Chebyshev's inequality)으로 실패 확률이 $2/(t\varepsilon^2)\le 1/4$ 이다. 중앙값이 틀리려면 $Y$ 의 절반 이상이 틀려야 하고, 틀리는 개수는 평균이 $r/4$ 인 독립 시행의 합이라 Chernoff 부등식(Chernoff bound)으로 그 확률이 $r$ 에 대해 지수적으로 줄어든다.
+증명의 요지. $\mathrm{Var}(Y)\le 2F\_2^2/t$ 이므로 [집중부등식](concentration-inequalities.md)의 [Chebyshev 부등식](chebyshev-inequality.md)으로 실패 확률이 $2/(t\varepsilon^2)\le 1/4$ 이다. 중앙값이 틀리려면 $Y$ 의 절반 이상이 틀려야 하고, 틀리는 개수는 평균이 $r/4$ 인 독립 시행의 합이라 Chernoff 부등식(Chernoff bound)으로 그 확률이 $r$ 에 대해 지수적으로 줄어든다.
 
 계수기는 $O(\varepsilon^{-2}\log(1/\delta))$ 개이고 각각 $O(\log n)$ 비트이며, 부호 함수마다 계수 네 개를 저장한다. 갱신 하나는 계수기마다 부호 하나를 계산해 더하는 것이다.
 

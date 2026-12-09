@@ -51,7 +51,7 @@ $$
 \Pr\lbrack X\ge 1\rbrack\thinspace\le\thinspace\mathbb E\lbrack X\rbrack
 $$
 
-을 주고, Chebyshev 부등식(Chebyshev's inequality)이
+을 주고, [Chebyshev 부등식](chebyshev-inequality.md)이
 
 $$
 \Pr\lbrack X=0\rbrack\thinspace\le\thinspace\frac{\mathrm{Var}\lbrack X\rbrack}{(\mathbb E\lbrack X\rbrack)^2}

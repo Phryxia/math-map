@@ -70,7 +70,7 @@ $$
 
 ## 2차 적률법과의 비교
 
-Chebyshev 부등식(Chebyshev's inequality)으로 얻는 상한은 $\mathrm{Var}\thinspace X/\mu^2$ 이고, 여기서 $\mathrm{Var}\thinspace X \le \mu + \Delta$ 이다. $\mu$ 가 크고 $\Delta$ 가 $\mu$ 보다 작으면 Chebyshev 상한은 $1/\mu$ 규모이고 Janson 상한은 $e^{-\mu/2}$ 규모다.
+[Chebyshev 부등식](chebyshev-inequality.md)으로 얻는 상한은 $\mathrm{Var}\thinspace X/\mu^2$ 이고, 여기서 $\mathrm{Var}\thinspace X \le \mu + \Delta$ 이다. $\mu$ 가 크고 $\Delta$ 가 $\mu$ 보다 작으면 Chebyshev 상한은 $1/\mu$ 규모이고 Janson 상한은 $e^{-\mu/2}$ 규모다.
 
 # 활용
 

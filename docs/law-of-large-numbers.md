@@ -70,7 +70,7 @@ $$
 
 ## 약한 법칙의 Chebyshev 증명
 
-분산이 유한하다고 가정한다. 독립성에서 분산이 가법적이므로 표본평균의 분산이 $n$ 으로 나뉘고, 여기에 Chebyshev 부등식을 적용한다.
+분산이 유한하다고 가정한다. 독립성에서 분산이 가법적이므로 표본평균의 분산이 $n$ 으로 나뉘고, 여기에 [Chebyshev 부등식](chebyshev-inequality.md)을 적용한다.
 
 $$
 P\big(\vert\overline X_n-\mu\vert\ge\varepsilon\big)

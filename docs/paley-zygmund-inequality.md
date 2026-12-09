@@ -10,7 +10,7 @@
 
 $X^2$ 은 삼각형 두 개를 순서대로 고르는 방법마다 둘 다 생기면 $1$ 을 세는 합이다. 같은 삼각형을 두 번 고르면 확률 $1/8$ 이고 그런 경우가 네 가지다. 서로 다른 두 삼각형은 언제나 쌍 하나를 공유해 다섯 쌍이 이어져야 하므로 확률 $1/32$ 이고 그런 경우가 열두 가지다. 따라서 $E\lbrack X^2\rbrack=1/2+3/8=7/8$ 이고 분산은 $7/8-1/4=5/8$ 이다.
 
-[집중부등식](concentration-inequalities.md)의 Chebyshev 부등식(Chebyshev's inequality)으로 $X=0$ 일 확률을 누르면 다음이 나온다.
+[집중부등식](concentration-inequalities.md)의 [Chebyshev 부등식](chebyshev-inequality.md)으로 $X=0$ 일 확률을 누르면 다음이 나온다.
 
 $$
 P(X=0)\le P\bigl(\vert X-E\lbrack X\rbrack\vert\ge E\lbrack X\rbrack\bigr)\le\frac{5/8}{1/4}=\frac52

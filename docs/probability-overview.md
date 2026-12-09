@@ -125,7 +125,8 @@ graph TD
 
 먼저 읽을 갈래: 극한정리. 먼저 읽을 것: [고윳값](eigenvalues.md)(선형대수 개관), [KL divergence](kl-divergence.md)(정보이론 개관), [볼록 공액](convex-conjugate.md)(최적화 개관), [Poincaré 부등식](poincare-inequality.md), [행렬 지수](matrix-exponential.md)(해석 개관). 시작 문서: [Markov 부등식](markov-inequality.md).
 
-- [Markov 부등식](markov-inequality.md): 음이 아닌 확률변수가 평균의 t 배 이상일 확률이 1/t 이하, 등호 조건, 증가함수와의 합성으로 얻는 Chebyshev 부등식과 Chernoff 한계, 첫째 적률 방법
+- [Markov 부등식](markov-inequality.md): 음이 아닌 확률변수가 평균의 t 배 이상일 확률이 1/t 이하, 등호 조건, 증가함수와의 합성으로 얻는 [Chebyshev 부등식](chebyshev-inequality.md)과 Chernoff 한계, 첫째 적률 방법
+  - [Chebyshev 부등식](chebyshev-inequality.md): 평균에서 표준편차의 k 배 이상 떨어질 확률이 1/k² 이하, 등호를 이루는 세 점 분포, 표본평균과 약한 큰 수의 법칙, 둘째 적률 방법
 - [집중부등식](concentration-inequalities.md): 유한 표본에서 평균을 벗어날 확률의 지수적 상한
   - [Khintchine 부등식](khintchine-inequality.md): 무작위 부호 합의 $L^p$ 노름이 계수의 $\ell^2$ 노름과 동등, 최적 상수와 Gauss 비교
     - [비가환 Khintchine 부등식](noncommutative-khintchine-inequality.md): 행렬에 무작위 부호를 붙인 합의 Schatten 노름이 행 제곱함수와 열 제곱함수 가운데 큰 쪽과 동등, 두 제곱함수가 모두 필요한 예, 연산자 노름의 √(log d) 한계와 Rudelson 보조정리. 함수해석 개관의 Schatten 아이디얼을 먼저 읽는다

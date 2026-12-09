@@ -116,7 +116,7 @@ Slutsky 정리(Slutsky's theorem)는 $X_n\xrightarrow{d}X$ 이고 $Y_n\xrightarr
 
 # 활용
 
-- [큰 수의 법칙](law-of-large-numbers.md)의 약한 법칙은 Chebyshev 부등식으로 $L^2$ 수렴에서 확률수렴을 얻고, 강한 법칙은 Borel–Cantelli 보조정리로 거의 확실한 수렴을 얻는다.
+- [큰 수의 법칙](law-of-large-numbers.md)의 약한 법칙은 [Chebyshev 부등식](chebyshev-inequality.md)으로 $L^2$ 수렴에서 확률수렴을 얻고, 강한 법칙은 Borel–Cantelli 보조정리로 거의 확실한 수렴을 얻는다.
 - [중심극한정리](central-limit-theorem.md)로 표준화한 표본평균의 분포수렴을 얻고, 표본표준편차가 모표준편차로 확률수렴하므로 Slutsky 정리로 표준화에 표본표준편차를 쓸 수 있다.
 - [최대가능도 추정](maximum-likelihood.md)의 일치성은 추정량이 참값으로 확률수렴한다는 진술이다.
 - [Skorokhod 표현정리](skorokhod-representation.md)는 분포수렴하는 열을 같은 분포를 갖고 거의 확실히 수렴하는 열로 바꾸어, 거의 확실한 수렴을 가정하는 정리를 분포수렴에 적용한다.

@@ -42,7 +42,7 @@ $$
 
 $X \ge t \cdot \mathbf 1\lbrace X \ge t\rbrace$ 의 양변에 기댓값을 취하면 된다([확률변수](random-variables.md)의 기댓값의 단조성). 직관 절의 $500/550$ 이 이 부등식이다.
 
-Chebyshev 부등식(Chebyshev's inequality)은 다음이다. $\mathrm{Var}(X) \lt\infty$ 이면
+[Chebyshev 부등식](chebyshev-inequality.md)은 다음이다. $\mathrm{Var}(X) \lt\infty$ 이면
 
 $$
 P\big(\vert X - E\lbrack X\rbrack\vert \ge t\big) \thickspace\le\thickspace \frac{\mathrm{Var}(X)}{t^2}.
