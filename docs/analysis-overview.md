@@ -251,6 +251,7 @@ graph TD
   - [Rademacher 정리](rademacher-theorem.md): Lipschitz 사상이 거의 모든 점에서 미분가능하다는 정리
   - [Poincaré 회전수](poincare-rotation-number.md): 원 위상동형사상의 평균 회전량, 유리 회전수와 주기 궤도, Denjoy 정리와 Diophantine 회전수의 매끄러운 공액
   - [Henstock–Kurzweil 적분](henstock-kurzweil-integral.md): 점마다 다른 폭 상한을 허용한 Riemann 합의 극한, Cousin 보조정리, 모든 도함수가 적분되어 양 끝의 차가 되는 기본 정리, Lebesgue 적분과의 포함 관계와 Hake 정리
+- [Perron 적분](perron-integral.md): 기울기가 함수 이상인 위 함수와 이하인 아래 함수로 원시함수를 위아래에서 조이는 적분, 모든 도함수의 적분, 게이지 적분과의 동치
 - [정칙함수](holomorphic-functions.md): 복소미분이 해석성을 강제한다
   - [비표준 해석학](nonstandard-analysis.md): 무한소를 원소로 갖는 순서체에서 극한을 계산으로 바꾼다
 

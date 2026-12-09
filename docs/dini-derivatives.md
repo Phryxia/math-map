@@ -60,7 +60,7 @@ $f$ 가 증가함수이면 모든 할선 기울기가 $0$ 이상이므로 네 Di
 
 - 단조성 증명. 미분 가능하지 않은 점이 있는 연속함수의 증가를 증가의 판정 절의 정리로 보인다. 같은 정리에서 $D^{+}f$ 가 모든 점에서 $0$ 이면 $f$ 가 상수라는 결론이 나온다.
 - 미분 불가능한 함수의 분석. [Weierstrass 함수](weierstrass-function.md)처럼 어디서도 미분 가능하지 않은 함수에서, Denjoy–Young–Saks 정리는 거의 모든 점에서 2, 3, 4 번 경우 가운데 하나가 성립한다는 것이 나온다.
-- 일반화된 적분. 도함수가 아닌 Dini 도함수로 원시함수를 정의하면 Perron 적분(Perron integral)이 나오고, 이것은 [Henstock–Kurzweil 적분](henstock-kurzweil-integral.md)과 같은 함수를 같은 값으로 적분한다.
+- 일반화된 적분. 도함수가 아닌 Dini 도함수로 원시함수를 정의하면 [Perron 적분](perron-integral.md)이 나오고, 이것은 [Henstock–Kurzweil 적분](henstock-kurzweil-integral.md)과 같은 함수를 같은 값으로 적분한다.
 
 [^1]: S. Saks, *Theory of the Integral*, 2nd ed., Monografie Matematyczne 7, Warszawa–Lwów, 1937, 4 장과 9 장. 네 도함수의 정의는 U. Dini, *Fondamenti per la teorica delle funzioni di variabili reali*, Pisa, 1878.
 
@@ -72,6 +72,6 @@ $f$ 가 증가함수이면 모든 할선 기울기가 $0$ 이상이므로 네 Di
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Perron 적분](perron-integral.md)
 
 #analysis #measure_theory
