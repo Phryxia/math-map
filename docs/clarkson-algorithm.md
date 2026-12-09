@@ -67,7 +67,7 @@ $\delta=1$ 이면 $Q$ 마다 그런 $h$ 가 정확히 하나여서 등호가 성
 
 ## 성공 확률
 
-$r=6\delta^2$ 이면 표본 보조정리에서 $E\lbrack\mu(V(R))\rbrack\le\mu(H)/(6\delta)$ 다. [집중부등식](concentration-inequalities.md) 문서의 Markov 부등식(Markov's inequality)으로 $\mu(V(R))\gt\mu(H)/(3\delta)$ 일 확률은 $1/2$ 이하다. 그래서 각 반복은 확률 $1/2$ 이상으로 성공하거나 답을 낸다.
+$r=6\delta^2$ 이면 표본 보조정리에서 $E\lbrack\mu(V(R))\rbrack\le\mu(H)/(6\delta)$ 다. [집중부등식](concentration-inequalities.md) 문서의 [Markov 부등식](markov-inequality.md)으로 $\mu(V(R))\gt\mu(H)/(3\delta)$ 일 확률은 $1/2$ 이하다. 그래서 각 반복은 확률 $1/2$ 이상으로 성공하거나 답을 낸다.
 
 ## 위반 집합에 드는 기저 원소
 

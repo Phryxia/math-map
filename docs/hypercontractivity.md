@@ -94,7 +94,7 @@ $$
 \Pr\bigl\lbrack\vert f\vert\ge t\Vert f\Vert_2\bigr\rbrack\le\exp\Bigl(-\frac{k}{2e}\thinspace t^{2/k}\Bigr)
 $$
 
-증명의 요지. $\vert f\vert^q$ 에 Markov 부등식(Markov's inequality)을 쓰면 확률이 $(q^{k/2}/t)^q$ 이하다. $q=t^{2/k}/e$ 로 놓으면 괄호 안이 $e^{-k/2}$ 이다. 조건 $q\ge 2$ 가 $t$ 의 범위다. $k=1$ 이면 꼬리가 $e^{-t^2/(2e)}$ 이고, [집중부등식](concentration-inequalities.md)의 Hoeffding 부등식(Hoeffding's inequality)이 주는 $2e^{-t^2/2}$ 와 지수의 상수가 다르다.
+증명의 요지. $\vert f\vert^q$ 에 [Markov 부등식](markov-inequality.md)을 쓰면 확률이 $(q^{k/2}/t)^q$ 이하다. $q=t^{2/k}/e$ 로 놓으면 괄호 안이 $e^{-k/2}$ 이다. 조건 $q\ge 2$ 가 $t$ 의 범위다. $k=1$ 이면 꼬리가 $e^{-t^2/(2e)}$ 이고, [집중부등식](concentration-inequalities.md)의 Hoeffding 부등식(Hoeffding's inequality)이 주는 $2e^{-t^2/2}$ 와 지수의 상수가 다르다.
 
 ## 작은 집합의 확장
 

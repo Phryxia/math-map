@@ -74,7 +74,7 @@ $$
 E\lbrack e^{\lambda D_k} \mid \mathcal F_{k-1}\rbrack \le e^{\lambda^2 c_k^2/2}
 $$
 
-$k = n, n-1, \dots, 1$ 순서로 조건부 기댓값을 벗기면 $E\lbrack e^{\lambda(M_n - M_0)}\rbrack$ 가 $\exp(\lambda^2 \sum c_k^2/2)$ 이하다. Markov 부등식(Markov's inequality)으로 $P(M_n - M_0 \ge t)$ 를 $e^{-\lambda t}$ 와 이 값의 곱 이하로 누르고 $\lambda = t/\sum c_k^2$ 를 넣는다.
+$k = n, n-1, \dots, 1$ 순서로 조건부 기댓값을 벗기면 $E\lbrack e^{\lambda(M_n - M_0)}\rbrack$ 가 $\exp(\lambda^2 \sum c_k^2/2)$ 이하다. [Markov 부등식](markov-inequality.md)으로 $P(M_n - M_0 \ge t)$ 를 $e^{-\lambda t}$ 와 이 값의 곱 이하로 누르고 $\lambda = t/\sum c_k^2$ 를 넣는다.
 
 ## McDiarmid 부등식
 

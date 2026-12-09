@@ -51,7 +51,7 @@ $$
 \max_{x}c(R,x)\ge\frac12\min\lbrace c(a,\mu):a\text{ 가 }\mu\text{ 아래에서 확률 }2\varepsilon\text{ 이하로 틀린다}\rbrace
 $$
 
-$a\sim R$ 의 $\mu$ 아래 오류 확률의 기댓값이 $\varepsilon$ 이하이므로, [집중부등식](concentration-inequalities.md)의 하나인 Markov 부등식(Markov's inequality)으로 $a$ 가 오류 $2\varepsilon$ 이하일 확률이 $1/2$ 이상이다. 그런 $a$ 의 평균 비용은 우변의 최솟값의 두 배 이상이므로 $\mathbb E_{a\sim R}\thinspace c(a,\mu)$ 가 우변 이상이고, Yao 부등식의 증명처럼 좌변이 이 기댓값 이상이다.
+$a\sim R$ 의 $\mu$ 아래 오류 확률의 기댓값이 $\varepsilon$ 이하이므로, [집중부등식](concentration-inequalities.md)의 하나인 [Markov 부등식](markov-inequality.md)으로 $a$ 가 오류 $2\varepsilon$ 이하일 확률이 $1/2$ 이상이다. 그런 $a$ 의 평균 비용은 우변의 최솟값의 두 배 이상이므로 $\mathbb E_{a\sim R}\thinspace c(a,\mu)$ 가 우변 이상이고, Yao 부등식의 증명처럼 좌변이 이 기댓값 이상이다.
 
 # 활용
 

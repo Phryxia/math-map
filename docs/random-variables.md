@@ -202,7 +202,7 @@ $n$ 명에게 모자를 무작위로 되돌려 줄 때 자기 모자를 받는 �
 - [Kolmogorov 0-1 법칙](kolmogorov-zero-one-law.md)
 - [큰 수의 법칙](law-of-large-numbers.md)
 - [Jensen 부등식](jensen-inequality.md)
-- [집중부등식](concentration-inequalities.md)
+- [Markov 부등식](markov-inequality.md)
 - [특성함수](characteristic-functions.md)
 
 ### 조건부 구조와 확률과정

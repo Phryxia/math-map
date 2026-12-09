@@ -34,7 +34,7 @@ $$
 
 ## Markov 와 Chebyshev
 
-Markov 부등식(Markov's inequality)은 다음이다. 비음 확률변수 $X$ 와 $t\gt 0$ 에 대해
+[Markov 부등식](markov-inequality.md)은 다음이다. 비음 확률변수 $X$ 와 $t\gt 0$ 에 대해
 
 $$
 P(X \ge t) \thickspace\le\thickspace \frac{E\lbrack X\rbrack}{t}.
@@ -178,7 +178,7 @@ $$
 
 ## 선수지식
 
-- [확률변수](random-variables.md)
+- [Markov 부등식](markov-inequality.md)
 - [큰 수의 법칙](law-of-large-numbers.md)
 
 ## 더 알아보기

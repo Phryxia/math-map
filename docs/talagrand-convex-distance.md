@@ -48,7 +48,7 @@ $$
 P(A)\thinspace P\bigl(d_T(X,A)\ge t\bigr)\le e^{-t^2/4}
 $$
 
-증명의 요지. $y\in A$ 마다 $x$ 와 다른 좌표에서 $1$, 같은 좌표에서 $0$ 인 벡터를 만들면, $d\_T(x,A)$ 는 이 벡터들의 볼록 껍질과 원점 사이의 Euclid 거리와 같다. 이 표현으로 $E\lbrack e^{d\_T(X,A)^2/4}\rbrack\le 1/P(A)$ 를 좌표 수 $n$ 에 대한 귀납법으로 보이고, 마지막에 Markov 부등식을 쓴다.
+증명의 요지. $y\in A$ 마다 $x$ 와 다른 좌표에서 $1$, 같은 좌표에서 $0$ 인 벡터를 만들면, $d\_T(x,A)$ 는 이 벡터들의 볼록 껍질과 원점 사이의 Euclid 거리와 같다. 이 표현으로 $E\lbrack e^{d\_T(X,A)^2/4}\rbrack\le 1/P(A)$ 를 좌표 수 $n$ 에 대한 귀납법으로 보이고, 마지막에 [Markov 부등식](markov-inequality.md)을 쓴다.
 
 ## 확인 가능한 함수의 집중
 

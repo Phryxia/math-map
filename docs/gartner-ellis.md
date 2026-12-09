@@ -6,7 +6,7 @@
 
 # 직관
 
-독립이고 같은 분포를 따르는 열의 대편차를 주는 Cramér 정리(Cramér's theorem)에서 상계는 Markov 부등식에서 나온다. $\Lambda_n(\lambda)=\log\mathbb E\lbrack e^{\lambda S_n}\rbrack$ 으로 쓰면 임의의 $\lambda\gt 0$ 에서
+독립이고 같은 분포를 따르는 열의 대편차를 주는 Cramér 정리(Cramér's theorem)에서 상계는 [Markov 부등식](markov-inequality.md)에서 나온다. $\Lambda_n(\lambda)=\log\mathbb E\lbrack e^{\lambda S_n}\rbrack$ 으로 쓰면 임의의 $\lambda\gt 0$ 에서
 
 $$
 \mathbb P\lbrack S_n/n\ge x\rbrack\le e^{-n\lambda x}\mathbb E\lbrack e^{\lambda S_n}\rbrack=\exp\Bigl(-n\bigl(\lambda x-\tfrac1n\Lambda_n(\lambda)\bigr)\Bigr)

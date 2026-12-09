@@ -38,7 +38,7 @@
 
 $\varphi$ 의 참인 할당 집합을 $S$, $\vert S\vert=s$ 라 하고, $h(x)=Ax+b$ 를 $\lbrace 0,1\rbrace^n$ 에서 $\lbrace 0,1\rbrace^k$ 로 가는 쌍마다 독립인 [범용 해시족](universal-hashing.md)에서 고른다. 남는 할당의 수 $X=\vert\lbrace x\in S: h(x)=0\rbrace\vert$ 의 평균을 $\mu=s/2^k$ 라 한다.
 
-Markov 부등식(Markov inequality)으로 $\Pr\lbrack X\ge 1\rbrack\le\mu$ 이다. 쌍마다 독립이므로 $X$ 의 분산은 $\mu$ 이하이고, Chebyshev 부등식(Chebyshev inequality)으로 다음이 나온다.
+[Markov 부등식](markov-inequality.md)으로 $\Pr\lbrack X\ge 1\rbrack\le\mu$ 이다. 쌍마다 독립이므로 $X$ 의 분산은 $\mu$ 이하이고, Chebyshev 부등식(Chebyshev inequality)으로 다음이 나온다.
 
 $$
 \Pr\lbrack X=0\rbrack\le\frac{\mathrm{Var}\thinspace X}{\mu^2}\le\frac1\mu

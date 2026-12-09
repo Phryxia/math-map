@@ -44,7 +44,7 @@ $$
 L(Q)\le\hat L_S(Q)+\sqrt{\frac{\mathrm{KL}(Q\Vert P)+\log(2\sqrt n/\delta)}{2n}}
 $$
 
-증명의 요지. $f(h)=2n(L(h)-\hat L_S(h))^2$ 로 두면 Maurer 는 $n\ge 8$ 에서 $\mathbb E_S\mathbb E\_{h\sim P}e^{f(h)}\le 2\sqrt n$ 을 보였다. $P$ 가 표본과 무관하므로 기댓값의 순서를 바꿀 수 있다. Markov 부등식으로 확률 $1-\delta$ 에서 $\mathbb E_Pe^f\le 2\sqrt n/\delta$ 이고, 측도 바꾸기 부등식에 넣은 뒤 [Jensen 부등식](jensen-inequality.md)으로 $\mathbb E_Q f\ge 2n(L(Q)-\hat L_S(Q))^2$ 를 쓴다.
+증명의 요지. $f(h)=2n(L(h)-\hat L_S(h))^2$ 로 두면 Maurer 는 $n\ge 8$ 에서 $\mathbb E_S\mathbb E\_{h\sim P}e^{f(h)}\le 2\sqrt n$ 을 보였다. $P$ 가 표본과 무관하므로 기댓값의 순서를 바꿀 수 있다. [Markov 부등식](markov-inequality.md)으로 확률 $1-\delta$ 에서 $\mathbb E_Pe^f\le 2\sqrt n/\delta$ 이고, 측도 바꾸기 부등식에 넣은 뒤 [Jensen 부등식](jensen-inequality.md)으로 $\mathbb E_Q f\ge 2n(L(Q)-\hat L_S(Q))^2$ 를 쓴다.
 
 $H$ 가 유한하고 $P$ 가 고른 분포이며 $Q$ 가 한 점 $h$ 에 몰린 분포이면 $\mathrm{KL}(Q\Vert P)=\log\vert H\vert$ 이고, 직관 절의 합집합 한계와 같은 꼴이 나온다.
 

@@ -74,7 +74,7 @@ $$
 \mu\bigl(F-\textstyle\int F\thinspace d\mu\ge t\bigr)\le e^{-t^2/(2C)}
 $$
 
-증명의 요지. $H(\lambda)=\int e^{\lambda F}d\mu$ 라 하면 $\mathrm{Ent}\_\mu(e^{\lambda F})=\lambda H'(\lambda)-H\log H$ 다. $f=e^{\lambda F/2}$ 는 $\vert\nabla f\vert^2\le\frac{\lambda^2}{4}e^{\lambda F}$ 를 만족하므로 부등식이 $\lambda H'-H\log H\le\frac{C\lambda^2}{2}H$ 를 준다. 양변을 $\lambda^2H$ 로 나누면 $\frac{d}{d\lambda}\bigl(\frac1\lambda\log H\bigr)\le\frac C2$ 이고, $\lambda\to 0$ 에서 $\frac1\lambda\log H\to\int F\thinspace d\mu$ 이므로 $H(\lambda)\le e^{\lambda\int F+C\lambda^2/2}$ 다. Markov 부등식(Markov's inequality)을 $e^{\lambda(F-\int F)}$ 에 쓰고 $\lambda=t/C$ 로 놓는다.
+증명의 요지. $H(\lambda)=\int e^{\lambda F}d\mu$ 라 하면 $\mathrm{Ent}\_\mu(e^{\lambda F})=\lambda H'(\lambda)-H\log H$ 다. $f=e^{\lambda F/2}$ 는 $\vert\nabla f\vert^2\le\frac{\lambda^2}{4}e^{\lambda F}$ 를 만족하므로 부등식이 $\lambda H'-H\log H\le\frac{C\lambda^2}{2}H$ 를 준다. 양변을 $\lambda^2H$ 로 나누면 $\frac{d}{d\lambda}\bigl(\frac1\lambda\log H\bigr)\le\frac C2$ 이고, $\lambda\to 0$ 에서 $\frac1\lambda\log H\to\int F\thinspace d\mu$ 이므로 $H(\lambda)\le e^{\lambda\int F+C\lambda^2/2}$ 다. [Markov 부등식](markov-inequality.md)을 $e^{\lambda(F-\int F)}$ 에 쓰고 $\lambda=t/C$ 로 놓는다.
 
 Gauss 측도에서는 $C=1$ 이므로 1-Lipschitz 함수가 평균에서 $t$ 이상 벗어날 확률이 차원과 무관하게 $e^{-t^2/2}$ 이하다.
 

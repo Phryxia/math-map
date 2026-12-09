@@ -6,7 +6,7 @@
 
 # 직관
 
-점수를 [확률변수](random-variables.md) $X$ 로 두면 $E\lbrack X\rbrack=70$, $\mathrm{Var}(X)=100$ 이다. [집중부등식](concentration-inequalities.md)의 Chebyshev 부등식(Chebyshev's inequality)은 $(X-70)^2$ 에 Markov 부등식(Markov's inequality)을 적용해 다음을 준다.
+점수를 [확률변수](random-variables.md) $X$ 로 두면 $E\lbrack X\rbrack=70$, $\mathrm{Var}(X)=100$ 이다. [집중부등식](concentration-inequalities.md)의 Chebyshev 부등식(Chebyshev's inequality)은 $(X-70)^2$ 에 [Markov 부등식](markov-inequality.md)을 적용해 다음을 준다.
 
 $$
 P(X\ge 90)\le P\bigl((X-70)^2\ge 400\bigr)\le\frac{100}{400}=\frac14

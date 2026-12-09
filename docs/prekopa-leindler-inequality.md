@@ -88,7 +88,7 @@ $$
 \frac12\vert x\vert^2+\frac12\vert y\vert^2=\Bigl\vert\frac{x+y}2\Bigr\vert^2+\frac14\vert x-y\vert^2
 $$
 
-Markov 부등식(Markov's inequality)을 쓰면 $\gamma(d(x,A)\gt r)\le e^{-r^2/4}/\gamma(A)$ 가 나온다. 지수의 상수 $1/4$ 은 [Gauss 등주부등식](gaussian-isoperimetric-inequality.md)이 주는 $1/2$ 보다 약하지만, 증명이 이 부등식 하나로 끝난다.
+[Markov 부등식](markov-inequality.md)을 쓰면 $\gamma(d(x,A)\gt r)\le e^{-r^2/4}/\gamma(A)$ 가 나온다. 지수의 상수 $1/4$ 은 [Gauss 등주부등식](gaussian-isoperimetric-inequality.md)이 주는 $1/2$ 보다 약하지만, 증명이 이 부등식 하나로 끝난다.
 
 ## Brascamp–Lieb 부등식
 

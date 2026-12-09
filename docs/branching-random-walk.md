@@ -54,7 +54,7 @@ $$\lim_{n\to\infty}\frac{M_n}{n}=v,\qquad v=\inf_{\theta\gt 0}\frac{\psi(\theta)
 
 직관 절의 예에서 $\psi(\theta)/\theta=\log 2/\theta+\theta/2$ 는 $\theta^\ast=\sqrt{2\log 2}$ 에서 가장 작고 $v=\sqrt{2\log 2}$ 다.
 
-상계는 직관 절의 계산이다. $e^{\theta M_n}$ 은 합 $\sum_{\vert u\vert=n}e^{\theta V(u)}$ 이하이고 그 합의 기댓값은 $e^{n\psi(\theta)}$ 이므로, Markov 부등식과 [Borel–Cantelli 보조정리](borel-cantelli.md)로 결국 $M_n\le n(\psi(\theta)/\theta+\varepsilon)$ 이다. 하계는 $a\lt v$ 를 잡고 $k$ 세대마다 위치가 $ak$ 이상 오른 후손만 남겨 새 Galton–Watson 과정을 만든다. $k$ 가 크면 이 과정의 평균 자식 수가 $1$ 보다 커서 양의 확률로 살아남는다.
+상계는 직관 절의 계산이다. $e^{\theta M_n}$ 은 합 $\sum_{\vert u\vert=n}e^{\theta V(u)}$ 이하이고 그 합의 기댓값은 $e^{n\psi(\theta)}$ 이므로, [Markov 부등식](markov-inequality.md)과 [Borel–Cantelli 보조정리](borel-cantelli.md)로 결국 $M_n\le n(\psi(\theta)/\theta+\varepsilon)$ 이다. 하계는 $a\lt v$ 를 잡고 $k$ 세대마다 위치가 $ak$ 이상 오른 후손만 남겨 새 Galton–Watson 과정을 만든다. $k$ 가 크면 이 과정의 평균 자식 수가 $1$ 보다 커서 양의 확률로 살아남는다.
 
 ## Biggins 정리
 
