@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T05:02:36.651Z",
-  "nextSeq": 3745,
+  "savedAt": "2026-12-09T09:05:48.269Z",
+  "nextSeq": 3748,
   "items": [
     {
       "id": "cce08f87",
@@ -4588,12 +4588,20 @@
       "seq": 3743
     },
     {
-      "id": "622d7a62",
-      "title": "준가능도와 과대산포",
+      "id": "21332636",
+      "title": "영과잉 계수 모형",
       "priority": 10,
-      "note": "f93211bb 의 남은 후보. 분산함수만 지정하고 분포를 지정하지 않는 추정(quasi-likelihood, Wedderburn 1974), 산포모수 phi 를 고정하지 않는 확장. 부모 generalized-linear-models. 소프트맥스와 벌점 가능도 후보는 2026-12-09 logistic-regression 의 다항 로지스틱 회귀 절과 정칙화 절로 닫았다.",
-      "createdAt": "2026-12-09T04:44:05.495Z",
-      "seq": 3744
+      "note": "2026-12-09 준가능도·일반화 선형 혼합모형 회차의 후속. 0 이 Poisson 이나 음이항보다 많은 계수 자료의 혼합 모형(zero-inflated Poisson, Lambert 1992)과 장애물 모형. 저장소 전수 grep 으로 없음을 확인했다. 부모 후보 generalized-linear-models, quasi-likelihood.",
+      "createdAt": "2026-12-09T09:01:10.787Z",
+      "seq": 3746
+    },
+    {
+      "id": "d7ab380c",
+      "title": "층화 표집과 집락 표집",
+      "priority": 10,
+      "note": "2026-12-09 horvitz-thompson-estimator 의 후속. 층마다 따로 뽑는 설계의 분산과 Neyman 배분, 집락을 뽑는 설계의 설계 효과와 급내 상관. 저장소에 표본조사 설계 문서가 없다. 부모 후보 horvitz-thompson-estimator.",
+      "createdAt": "2026-12-09T09:01:10.874Z",
+      "seq": 3747
     },
     {
       "id": "dfb3e493",
