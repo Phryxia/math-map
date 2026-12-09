@@ -262,6 +262,7 @@ graph TD
 - [Itô 적분](ito-integral.md): 유계변동이 없는 경로 위의 적분과 Itô 공식
   - [Semimartingale](semimartingales.md): 국소 martingale 과 유계변동 과정의 합으로 쓰이는 과정, 연속 분해의 유일성과 2차 변동, Itô 공식, 분수 Brown 운동이 아닌 이유와 Bichteler–Dellacherie 정리
     - [특수 semimartingale](special-semimartingales.md): 추세를 예측 가능한 유계변동 과정으로 잡아 하나로 정해지는 표준 분해, 보정자, 최대 과정의 국소 적분가능성으로 하는 판정, 평균이 유한한 Lévy 과정, 예측 가능 2차 변동
+      - [Semimartingale 의 특성](semimartingale-characteristics.md): 절단 함수로 큰 도약을 떼어 낸 표준 분해의 추세, 연속 부분의 2차 변동, 도약 측도의 보정자, Itô 공식에 의한 특징, 결정적인 특성과 독립 증분
     - [확률 지수](stochastic-exponential.md): 변화가 그때의 값에 비례하는 과정의 해, 2 차 변동의 절반을 빼는 지수, 도약의 곱, 두 지수의 곱의 공식, Novikov 조건, 확률 로그
   - [국소 시간](local-time.md): 한 점 근처 띠에 머문 시간을 띠의 폭으로 나눈 극한, 반사된 Brown 운동을 확률적분과 국소 시간으로 나누는 Tanaka 공식, 점유 시간 공식과 Lévy 정리
     - [Skorokhod 문제](skorokhod-problem.md): 벽에 닿을 때만 미는 조절자를 더해 경로를 벽 한쪽에 가두는 문제, 최솟값으로 적는 해와 유일성, Skorokhod 사상의 Lipschitz 연속성, 반사 Brown 운동의 지수 정상분포, 여러 차원의 Harrison–Reiman 조건과 대기행렬의 과부하 극한

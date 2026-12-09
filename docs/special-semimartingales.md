@@ -76,7 +76,7 @@ $$
 
 - 측도변환. [Girsanov 정리](girsanov.md)의 일반 판본은 새 측도에서 국소 martingale $M$ 이 특수 semimartingale 이 되고, 그 표준 분해의 추세가 밀도 과정과 $M$ 의 예측 가능 2차 공변동으로 적힌다는 정리다.
 - 가격 과정의 구조 조건. 위험 자산의 가격 $S$ 가 특수 semimartingale 이고 추세가 $\int\lambda\thinspace d\langle M\rangle$ 꼴이라는 구조 조건(structure condition)은 차익거래가 없는 것과 연결되고, 평균-분산 헤지의 해가 $\lambda$ 로 적힌다[^2].
-- semimartingale 의 특성. 도약의 크기가 유계가 되게 큰 도약을 떼어 낸 과정은 특수 semimartingale 이고, 그 표준 분해의 추세와 연속 부분의 2차 변동과 도약의 보정자를 semimartingale 의 특성(characteristics)이라 한다. Lévy 과정의 Lévy–Khintchine 삼중쌍이 그 경우다[^1].
+- [Semimartingale 의 특성](semimartingale-characteristics.md). 도약의 크기가 유계가 되게 큰 도약을 떼어 낸 과정은 특수 semimartingale 이고, 그 표준 분해의 추세와 연속 부분의 2차 변동과 도약의 보정자를 원래 과정의 특성(characteristics)이라 한다. Lévy 과정의 Lévy–Khintchine 삼중쌍이 그 경우다[^1].
 
 [^1]: J. Jacod, A. N. Shiryaev, *Limit Theorems for Stochastic Processes*, 2판, Springer (2003), 1장과 2장.
 [^2]: M. Schweizer, "On the minimal martingale measure and the Föllmer–Schweizer decomposition", Stochastic Analysis and Applications 13 (1995), 573–599.
@@ -89,6 +89,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Semimartingale 의 특성](semimartingale-characteristics.md)
 
 #probability #analysis
