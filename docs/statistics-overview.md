@@ -67,6 +67,7 @@ graph TD
   - [Pearson 카이제곱 검정](pearson-chi-squared-test.md): 범주별 횟수와 기대 횟수의 차이로 세우는 적합도 검정과 독립성 검정, 자유도 계산과 가능도비 통계량과의 점근 동치
   - [Fisher 정확 검정](fisher-exact-test.md): 행과 열의 합을 고정한 2×2 표의 초기하 확률로 계산하는 p-값, 공통 비율의 소거와 보수성
   - [Wilcoxon 순위합 검정](wilcoxon-rank-sum-test.md): 두 집단을 합친 순위의 합으로 하는 검정, 분포 무관성과 Mann–Whitney U, Kruskal–Wallis 검정
+  - [순열 검정](permutation-test.md): 집단 이름표를 바꿔 붙인 모든 배치에서 센 p-값, 교환가능성 아래 모든 표본 크기에서의 정확성, 무작위 순열 판의 +1 보정, 날카로운 귀무가설, 분산이 다를 때의 표준화 통계량
   - [거짓 발견률](false-discovery-rate.md): 여러 가설을 함께 검정할 때 기각한 것 가운데 잘못 기각한 것의 비율의 기댓값. Benjamini–Hochberg 절차와 의존하는 p-값
   - [최소최대 하한](minimax-lower-bounds.md): 추정을 가까운 분포들의 검정으로 바꿔 어떤 추정량도 넘지 못하는 최악 위험의 하한을 얻는 방법, Le Cam 의 두 점 방법, Fano 방법, Assouad 방법, 정규 평균의 1/√n 과 k/n
 - [신뢰구간](confidence-intervals.md): 피벗량으로 세우는 구간, 피복확률과 검정과의 쌍대성
