@@ -109,7 +109,7 @@ $$
 - [Bayes 정리](bayes.md). 로그 손실과 $\eta=1$ 에서 가중치 $q_{t,i}$ 는 균등 사전분포에서 출발한 예보자들의 사후확률이고, 집계 알고리즘의 예측은 Bayes 혼합의 예측분포다.
 - [보편 포트폴리오](universal-portfolio.md). 고정 비율 포트폴리오들을 예보자로 두고 재산의 로그를 손실로 삼으면, 예보자들이 연속체인 집계 알고리즘이 Cover 의 보편 포트폴리오다.
 - [Fixed Share](fixed-share.md). 집계 알고리즘의 가중치에 매 회 일부를 고르게 나누는 단계를 더하면 최선의 예보자가 바뀌는 경우의 후회를 묶는다.
-- 온라인 회귀. 선형 예측자들의 연속체를 예보자로 두고 제곱 손실에 집계 알고리즘을 쓰면 Vovk–Azoury–Warmuth 예측자가 나오고, 후회는 차원에 $\ln T$ 를 곱한 규모다.
+- 온라인 회귀. 선형 예측자들의 연속체를 예보자로 두고 제곱 손실에 집계 알고리즘을 쓰면 [Vovk–Azoury–Warmuth 예측자](vovk-azoury-warmuth.md)가 나오고, 후회는 차원에 $\ln T$ 를 곱한 규모다.
 
 [^1]: V. Vovk, "Aggregating strategies", Proceedings of the Third Annual Workshop on Computational Learning Theory (1990), 371–383
 [^2]: D. Haussler, J. Kivinen, M. K. Warmuth, "Sequential prediction of individual sequences under general loss functions", IEEE Transactions on Information Theory 44 (1998), 1906–1925, https://doi.org/10.1109/18.705569
@@ -123,6 +123,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Vovk–Azoury–Warmuth 예측자](vovk-azoury-warmuth.md)
 
 #optimization #machine_learning #probability #information_theory
