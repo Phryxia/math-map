@@ -57,6 +57,7 @@ graph TD
     - [Monty Hall 문제](monty-hall-problem.md): 진행자가 염소 문을 연 뒤 바꾸면 2/3 로 이기는 문제, 진행자의 선호 q 와 승률 1/(1+q), 모르고 연 경우의 1/2, 문이 n 개인 경우
     - [두 봉투 문제](two-envelope-problem.md): 두 배가 든 봉투로 바꾸면 5/4 배라는 논증이 틀리는 자리, 반반 가정의 불가능, 기댓값이 무한인 분포의 11/10 배와 무작위 문턱 전략
   - [Dutch book 정리](dutch-book-theorem.md): 사건마다 매긴 내기 값으로 반드시 잃는 내기 묶음이 없는 것과 그 값이 확률분포에서 오는 것의 동치, Farkas 논법, 조건부 값과 엄격한 정합성, 유한 가법성
+    - [시점 간 Dutch book 정리](diachronic-dutch-book.md): 미리 밝힌 갱신 규칙이 조건화가 아니면 오늘과 내일의 거래로 반드시 잃게 하는 구성, 손실 P(E)(q−r), 조건화의 정합성과 반영 원리
   - [생일 문제](birthday-problem.md): 무작위로 뽑은 값이 처음 겹치는 시점, 약 √N 번에서 충돌 확률이 절반을 넘는 계산과 해시 충돌
   - [투표 정리](ballot-theorem.md): 개표 내내 앞설 확률 (a − b)/(a + b), 반사 원리와 무작위 걷기의 도달 시간 정리
   - [비추이적 주사위](nontransitive-dice.md): A 가 B 를, B 가 C 를, C 가 A 를 이기는 주사위, 마방진의 세 행과 5/9, Efron 의 네 주사위와 2/3, 순환 승률의 상한과 Condorcet 역설

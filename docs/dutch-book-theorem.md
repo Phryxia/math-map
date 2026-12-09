@@ -70,6 +70,6 @@ $\Omega$ 가 무한집합이고 내기 묶음이 유한 개의 표만 쓰면, �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [시점 간 Dutch book 정리](diachronic-dutch-book.md)
 
 #probability #optimization #statistics

@@ -114,10 +114,16 @@ $$
 
 ## 더 알아보기
 
+### 추론과 결정
+
 - [Bayes 추론](bayesian-inference.md)
+- [시점 간 Dutch book 정리](diachronic-dutch-book.md)
+- [Bayes 게임](bayesian-games.md)
+
+### 역설과 퍼즐
+
 - [Monty Hall 문제](monty-hall-problem.md)
 - [두 봉투 문제](two-envelope-problem.md)
 - [Simpson 역설](simpson-paradox.md)
-- [Bayes 게임](bayesian-games.md)
 
 #probability #statistics #machine_learning #theorem
