@@ -81,5 +81,6 @@ $N=\infty$ 이면 역방향 귀납의 출발점이 없다. $\sup_n\lvert Y_n\rve
 - [순차확률비 검정](sequential-probability-ratio-test.md)
 - [미국형 옵션](american-options.md)
 - [Gittins 지표](gittins-index.md)
+- [예언자 부등식](prophet-inequality.md)
 
 #probability #optimization #statistics
