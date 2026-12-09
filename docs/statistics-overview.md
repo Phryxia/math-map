@@ -113,6 +113,7 @@ graph TD
   - [일반화선형모형](generalized-linear-models.md): 반응분포를 지수족으로 둔 회귀, 정준연결함수와 반복 가중최소제곱
     - [로지스틱 회귀](logistic-regression.md): 일차식을 로지스틱 함수에 넣은 이진 반응의 확률, 오즈비로 읽는 계수, 볼록한 교차 엔트로피 손실, 완전 분리와 정칙화, softmax 로 넓힌 다항 모형
     - [준가능도](quasi-likelihood.md): 분포 대신 평균과 분산함수만 정한 회귀, 준점수의 두 항등식, 산포모수의 Pearson 추정과 과대산포, 선형 추정방정식 가운데 최적성, 준 Poisson 과 준이항 회귀. 추정 갈래의 M-추정량을 먼저 읽는다
+      - [일반화 추정방정식](generalized-estimating-equations.md): 한 대상을 여러 번 잰 자료의 주변 평균 모형, 작업 상관행렬, 대상 단위 잔차로 만든 샌드위치 분산, 작업 상관과 무관한 일치성, 주변 계수와 대상별 계수의 차이
   - [Bradley–Terry 모형](bradley-terry-model.md): 둘씩 겨룬 승패로 힘 s 를 추정하는 모형, 기대 승수와 실제 승수의 일치, 강연결 조건과 Zermelo 반복, 로지스틱 회귀와 Elo 평점, 선호 학습의 보상 모형
     - [Plackett–Luce 모형](plackett-luce-model.md): 순위를 1 위부터 남은 대상 가운데 힘에 비례해 고르는 과정으로 본 순위 확률, Luce 선택 공리, Gumbel 효용 표현, MM 알고리즘과 Harville 공식
     - [Rasch 모형](rasch-model.md): 능력과 난이도의 차로 정답 확률을 정하는 모형, 총점의 충분성, 능력이 약분되는 조건부 가능도, 문항 사이의 Bradley–Terry 모형, 특수 객관성. 확률 개관의 로지스틱 분포를 먼저 읽는다

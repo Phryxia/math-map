@@ -106,7 +106,7 @@ $\tau^2=c\mu$ 이면 분산이 $(1+c)\mu$ 여서 $V(\mu)=\mu$, $\phi=1+c$ 인 �
 - 준이항 회귀(quasi-binomial regression). $m_i$ 개 가운데 성공 수 $y_i$ 를 [로지스틱 회귀](logistic-regression.md)로 맞출 때, 같은 묶음 안의 개체가 서로 닮아 분산이 $m_i\pi_i(1-\pi_i)$ 보다 크면 $\phi\thinspace m_i\pi_i(1-\pi_i)$ 로 둔다.
 - 분포가 알려지지 않은 비율 자료. Wedderburn 은 보리 잎의 병반 면적 비율에 분산함수 $V(\mu)=\mu^2(1-\mu)^2$ 를 두었는데, 이 분산함수에 대응하는 지수족이 없어 가능도로는 다룰 수 없는 모형이다[^1].
 - 모형 비교. 중첩된 두 모형의 이탈도 차이를 계수 개수 차이와 $\hat\phi$ 로 나누면 근사적으로 [F 분포](f-distribution.md)를 따르고, 이것으로 [가설검정](hypothesis-testing.md)을 한다[^3].
-- 일반화 추정방정식(generalized estimating equations, GEE). 한 사람을 여러 번 잰 경시 자료처럼 관측이 독립이 아닐 때, 준점수의 $1/V(\mu_i)$ 를 작업 공분산행렬의 역행렬로 바꾼 추정방정식을 풀고 표준오차는 샌드위치 분산으로 구한다[^4].
+- [일반화 추정방정식](generalized-estimating-equations.md)(generalized estimating equations, GEE). 한 사람을 여러 번 잰 경시 자료처럼 관측이 독립이 아닐 때, 준점수의 $1/V(\mu_i)$ 를 작업 공분산행렬의 역행렬로 바꾼 추정방정식을 풀고 표준오차는 샌드위치 분산으로 구한다[^4].
 
 [^1]: R. W. M. Wedderburn, "Quasi-likelihood functions, generalized linear models, and the Gauss–Newton method", *Biometrika* 61 (1974), 439–447.
 
@@ -125,6 +125,6 @@ $\tau^2=c\mu$ 이면 분산이 $(1+c)\mu$ 여서 $V(\mu)=\mu$, $\phi=1+c$ 인 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [일반화 추정방정식](generalized-estimating-equations.md)
 
 #statistics #probability #optimization
