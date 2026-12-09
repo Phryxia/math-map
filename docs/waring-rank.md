@@ -46,7 +46,7 @@ $XYZ$ 는 $8/2=4$ 이고, $XY$ 는 $4/2=2$ 로 직관 절과 맞는다.
 
 > **정리.** $n+1$ 변수 $s$ 차 일반 형식의 Waring 계수는 $\lceil\binom{n+s}{n}/(n+1)\rceil$ 이다. 예외는 $s=2$ 와 $(n,s)=(2,4),(3,4),(4,3),(4,4)$ 이고, 뒤의 넷에서는 이 값보다 $1$ 크다[^3].
 
-이를 Alexander–Hirschowitz 정리(Alexander–Hirschowitz theorem)라 한다. 매개변수 세기로 기대한 값이 거의 항상 맞는다는 것이다. $s=2$ 에서는 이차형식을 대각화하므로 계수가 $n+1$ 이다.
+이를 [Alexander–Hirschowitz 정리](alexander-hirschowitz-theorem.md)라 한다. 매개변수 세기로 기대한 값이 거의 항상 맞는다는 것이다. $s=2$ 에서는 이차형식을 대각화하므로 계수가 $n+1$ 이다.
 
 # 활용
 
@@ -65,6 +65,6 @@ $XYZ$ 는 $8/2=4$ 이고, $XY$ 는 $4/2=2$ 로 직관 절과 맞는다.
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Alexander–Hirschowitz 정리](alexander-hirschowitz-theorem.md)
 
 #ring_theory #algebra #combinatorics

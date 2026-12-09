@@ -30,7 +30,7 @@ $\dim X=m$ 이면 매개변수를 세어 $\dim\sigma_r(X)\le\min(rm+r-1,\thinspa
 
 ## Waring 계수와의 관계
 
-$X$ 가 $s$ 차 Veronese 다양체이면 $\sigma_r(X)$ 의 일반적인 점은 일차식 $r$ 개의 $s$ 제곱의 합이다. 그래서 일반 형식의 [Waring 계수](waring-rank.md)는 $\sigma_r(X)=\mathbb P^N$ 이 되는 가장 작은 $r$ 이다. Terracini 보조정리로 접공간을 적으면 이 판정은 $r$ 개의 점에서 이중점을 갖는 $s$ 차 초곡면이 존재하는지의 문제가 되고, Alexander–Hirschowitz 정리가 그 답이다.
+$X$ 가 $s$ 차 Veronese 다양체이면 $\sigma_r(X)$ 의 일반적인 점은 일차식 $r$ 개의 $s$ 제곱의 합이다. 그래서 일반 형식의 [Waring 계수](waring-rank.md)는 $\sigma_r(X)=\mathbb P^N$ 이 되는 가장 작은 $r$ 이다. Terracini 보조정리로 접공간을 적으면 이 판정은 $r$ 개의 점에서 이중점을 갖는 $s$ 차 초곡면이 존재하는지의 문제가 되고, [Alexander–Hirschowitz 정리](alexander-hirschowitz-theorem.md)가 그 답이다.
 
 ## Severi 정리
 
@@ -53,6 +53,6 @@ $\mathbb P^5$ 안의 매끄러운 곡면으로 초평면에 들지 않고 $\sigm
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Alexander–Hirschowitz 정리](alexander-hirschowitz-theorem.md)
 
 #algebra #combinatorics

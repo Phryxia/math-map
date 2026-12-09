@@ -129,7 +129,7 @@ graph TD
 - [Cohen–Macaulay 환](cohen-macaulay-rings.md): 깊이와 차원이 같은 국소환과 박힌 성분의 부재
 - [Gorenstein 환](gorenstein-rings.md): 유형이 1 인 환과 표준 가군의 자유성
   - [Macaulay 역계](macaulay-inverse-systems.md): 다항식 하나를 소멸시키는 미분 연산자의 아이디얼, XYZ 와 (x², y², z²), 차수 붙은 Artin Gorenstein 몫환과 형식의 대응, Hilbert 함수의 대칭, 생성원이 다섯인 X² + Y² + Z² 의 예, Apolarity 보조정리
-    - [Waring 계수](waring-rank.md): 형식을 일차식 거듭제곱의 합으로 쓰는 최소 항 수, XY 의 두 제곱, Apolarity 보조정리, 이진 형식의 Sylvester 정리, 단항식의 계수, 일반 형식의 Alexander–Hirschowitz 정리
+    - [Waring 계수](waring-rank.md): 형식을 일차식 거듭제곱의 합으로 쓰는 최소 항 수, XY 의 두 제곱, Apolarity 보조정리, 이진 형식의 Sylvester 정리, 단항식의 계수, 일반 형식의 계수
 - [완전교차환](complete-intersection-rings.md): 정칙 국소환을 정칙열로 나눈 몫과 Betti 수의 증가
 - [Koszul 복합체](koszul-complex.md): 원소열로 만든 사슬 복합체와 정칙열 판정
 - [Hilbert syzygy 정리](hilbert-syzygy-theorem.md): 다항식환 위 차수 붙은 가군의 길이 n 이하 자유 분해, 차수 붙은 Betti 수와 Hilbert 급수의 분자, Auslander–Buchsbaum 공식
@@ -213,7 +213,8 @@ graph TD
   - [Veronese 매장](veronese-embedding.md): 점을 d 차 단항식 전부의 값으로 보내는 사상, 원뿔곡선이 초평면 단면이 되는 Veronese 곡면, 차수 dⁿ, 대칭 행렬의 2×2 소행렬식 방정식, 두 점을 잇는 직선들이 채우는 삼차 초곡면과 Severi 정리
     - [유리 정규 곡선](rational-normal-curves.md): 사영직선을 d 차 단항식으로 보낸 곡선, 꼬인 삼차곡선과 세 이차식, 2×d 행렬의 소행렬식, 초평면에 들지 않는 곡선의 최소 차수, Eagon–Northcott 선형 분해, d+3 개의 점을 지나는 유일한 곡선
       - [최소 차수 다양체](varieties-of-minimal-degree.md): 초평면에 들지 않는 기약 다양체의 차수 하한 codim + 1, 유리 정규 두루마리, 이차 초곡면·Veronese 곡면·두루마리로 나누는 del Pezzo–Bertini 분류, 2×2 소행렬식 방정식과 선형 분해
-    - [할선 다양체](secant-varieties.md): 다양체 위 r 개 점이 펼치는 부분공간의 합집합, 기대 차원과 결손, 삼차 초곡면인 Veronese 곡면의 할선 다양체, Terracini 보조정리, Waring 계수와 Alexander–Hirschowitz, Severi 정리
+    - [할선 다양체](secant-varieties.md): 다양체 위 r 개 점이 펼치는 부분공간의 합집합, 기대 차원과 결손, 삼차 초곡면인 Veronese 곡면의 할선 다양체, Terracini 보조정리, Waring 계수와의 관계, Severi 정리
+      - [Alexander–Hirschowitz 정리](alexander-hirschowitz-theorem.md): 일반 형식의 Waring 계수가 계수 세기로 정해진다는 정리, 일반적인 점에서 이중점을 갖는 초곡면의 기대 차원, 이차형식과 네 예외, Horace 방법
   - [Segre 매장](segre-embedding.md): 두 사영공간의 곱을 좌표의 곱으로 묻는 사상, 이차곡면 xw = yz, 계수 1 행렬과 2×2 소행렬식 방정식, 차수 C(m+n, m), 곱공간의 사영성과 텐서의 계수
   - [Chow 정리](chow-theorem.md): 사영공간의 해석적 부분집합이 동차다항식의 영점이라는 정리, y = eˣ 가 대수곡선이 아닌 이유, 원뿔로 하는 증명, 정칙사상의 대수성, GAGA. 복소해석 개관의 정칙함수를 먼저 읽는다
   - [아벨 다양체](abelian-varieties.md): 군 구조를 갖춘 완비 다양체와 강체성에서 따라 나오는 교환성
