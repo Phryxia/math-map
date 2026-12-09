@@ -54,7 +54,7 @@ $f$ 가 Denjoy 적분 가능한 것과 [Perron 적분](perron-integral.md) 가�
 
 ## 넓은 뜻의 Denjoy 적분
 
-AC∗ 의 진동을 끝점의 차 $\vert F(d_k)-F(c_k)\vert$ 로 바꾼 조건을 AC, 그것으로 만든 함수족을 ACG 라 하고, 도함수 대신 근사 도함수(approximate derivative)를 쓰면 더 넓은 적분이 나온다. 이것을 넓은 뜻의 Denjoy 적분(wide Denjoy integral) 또는 Khintchine 적분이라 하고, 이 문서의 적분을 좁은 뜻의 Denjoy 적분(restricted Denjoy integral)이라 부른다[^1].
+AC∗ 의 진동을 끝점의 차 $\vert F(d_k)-F(c_k)\vert$ 로 바꾼 조건을 AC, 그것으로 만든 함수족을 ACG 라 하고, 도함수 대신 [근사 도함수](approximate-derivative.md)를 쓰면 더 넓은 적분이 나온다. 이것을 넓은 뜻의 Denjoy 적분(wide Denjoy integral) 또는 Khintchine 적분이라 하고, 이 문서의 적분을 좁은 뜻의 Denjoy 적분(restricted Denjoy integral)이라 부른다[^1].
 
 # 활용
 

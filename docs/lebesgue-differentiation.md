@@ -99,6 +99,6 @@ $F'=f$ 가 거의 어디서나 성립해도 $F(x)-F(a)=\int\_a^x F'$ 는 따라�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [근사 도함수](approximate-derivative.md)
 
 #measure_theory #analysis
