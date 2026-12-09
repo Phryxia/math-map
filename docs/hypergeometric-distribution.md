@@ -80,7 +80,7 @@ $$
 
 ## 꼬리 확률
 
-넣지 않고 뽑은 합은 넣고 뽑은 합보다 평균 근처에 더 모인다. Hoeffding 은 연속인 볼록함수 $\phi$ 에 대해 $\mathbb E\lbrack\phi(X)\rbrack\le\mathbb E\lbrack\phi(Y)\rbrack$, $Y\sim\mathrm B(n,p)$ 임을 보였다.[^2] $\phi(x)=e^{\lambda x}$ 로 두면 [집중부등식](concentration-inequalities.md)의 Chernoff 한계(Chernoff bound)와 Hoeffding 부등식(Hoeffding's inequality)이 초기하분포에도 그대로 성립한다.
+넣지 않고 뽑은 합은 넣고 뽑은 합보다 평균 근처에 더 모인다. Hoeffding 은 연속인 볼록함수 $\phi$ 에 대해 $\mathbb E\lbrack\phi(X)\rbrack\le\mathbb E\lbrack\phi(Y)\rbrack$, $Y\sim\mathrm B(n,p)$ 임을 보였다.[^2] $\phi(x)=e^{\lambda x}$ 로 두면 [집중부등식](concentration-inequalities.md)의 [Chernoff 한계](chernoff-bound.md)와 Hoeffding 부등식(Hoeffding's inequality)이 초기하분포에도 그대로 성립한다.
 
 # 활용
 

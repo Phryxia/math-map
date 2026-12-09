@@ -39,7 +39,7 @@ P(X\ge t)\le\frac{E\lbrack\varphi(X)\rbrack}{\varphi(t)}
 $$
 
 - $\varphi(x)=x^2$ 을 $\vert X-E\lbrack X\rbrack\vert$ 에 쓰면 [Chebyshev 부등식](chebyshev-inequality.md) $P(\vert X-E\lbrack X\rbrack\vert\ge t)\le\mathrm{Var}(X)/t^2$ 이 나온다.
-- $\varphi(x)=e^{\lambda x}$ $(\lambda\gt 0)$ 를 쓰고 $\lambda$ 에 대해 최솟값을 취하면 Chernoff 한계(Chernoff bound)가 나온다.
+- $\varphi(x)=e^{\lambda x}$ $(\lambda\gt 0)$ 를 쓰고 $\lambda$ 에 대해 최솟값을 취하면 [Chernoff 한계](chernoff-bound.md)가 나온다.
 
 이 둘이 [집중부등식](concentration-inequalities.md)의 출발점이다.
 
@@ -62,6 +62,7 @@ $$
 ## 더 알아보기
 
 - [Chebyshev 부등식](chebyshev-inequality.md)
+- [Chernoff 한계](chernoff-bound.md)
 - [집중부등식](concentration-inequalities.md)
 
 #probability #algorithms #combinatorics

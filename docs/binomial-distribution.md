@@ -56,7 +56,7 @@ $$
 
 ## 꼬리 확률
 
-$X$ 가 평균 $np$ 에서 멀리 벗어날 확률은 지수적으로 작다. [집중부등식](concentration-inequalities.md)의 Chernoff 한계(Chernoff bound)를 $X_1,\dots,X_n$ 에 적용하면 $0\lt\delta\le 1$ 에서 다음이 나온다.[^2]
+$X$ 가 평균 $np$ 에서 멀리 벗어날 확률은 지수적으로 작다. [집중부등식](concentration-inequalities.md)의 [Chernoff 한계](chernoff-bound.md)를 $X_1,\dots,X_n$ 에 적용하면 $0\lt\delta\le 1$ 에서 다음이 나온다.[^2]
 
 $$
 P\bigl(X\ge(1+\delta)np\bigr)\le\exp\left(-\frac{\delta^2np}{3}\right),\qquad P\bigl(X\le(1-\delta)np\bigr)\le\exp\left(-\frac{\delta^2np}{2}\right)

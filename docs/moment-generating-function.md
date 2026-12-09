@@ -94,7 +94,7 @@ $$
 
 # 활용
 
-- [집중부등식](concentration-inequalities.md)의 Chernoff 한계(Chernoff bound)는 [Markov 부등식](markov-inequality.md)을 $e^{tX}$ 에 적용한 $P(X\ge a)\le\inf_{t\gt 0}e^{-ta}M_X(t)$ 이다.
+- [집중부등식](concentration-inequalities.md)의 [Chernoff 한계](chernoff-bound.md)는 [Markov 부등식](markov-inequality.md)을 $e^{tX}$ 에 적용한 $P(X\ge a)\le\inf_{t\gt 0}e^{-ta}M_X(t)$ 이다.
 - [대편차 원리](large-deviations.md)의 Cramér 정리(Cramér's theorem)에서 표본평균의 비율함수는 누적생성함수의 [볼록 공액](convex-conjugate.md) $\sup_t\bigl(ta-K_X(t)\bigr)$ 이다.
 - [지수족](exponential-families.md)의 로그분배함수 $A$ 에 대해 자연모수가 $\theta$ 일 때 [충분통계량](sufficient-statistics.md) $T$ 의 누적생성함수가 $A(\theta+t)-A(\theta)$ 이고, $A$ 의 미분이 $T$ 의 평균과 분산을 준다.
 - [생성함수](generating-functions.md)에서 음이 아닌 정수값 확률변수의 확률생성함수 $\mathbb E\lbrack s^X\rbrack$ 에 $s=e^t$ 를 넣으면 적률생성함수가 된다.
@@ -110,6 +110,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Chernoff 한계](chernoff-bound.md)
 
 #probability #statistics #analysis
