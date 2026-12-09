@@ -123,6 +123,6 @@ $\mathbb R^d$ 에서는 무조건 수렴과 절대수렴이 같지만, 무한차
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Sierpiński 재배열 정리](sierpinski-rearrangement-theorem.md)
 
 #analysis #functional_analysis #probability

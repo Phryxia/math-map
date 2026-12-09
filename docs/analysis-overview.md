@@ -95,6 +95,7 @@ graph TD
     - [Kummer 판정](kummer-test.md): 고른 양수열과 항의 비를 섞은 값의 부호로 정하는 판정, 비율판정과 Raabe 판정과 Bertrand 판정이 나오는 자리, Gauss 판정의 증명, 모든 급수를 판정하는 수열
   - [Cauchy 곱](cauchy-product.md): 번호의 합이 같은 항끼리 묶은 두 급수의 곱, 한쪽이 절대수렴할 때의 Mertens 의 곱 정리, 조건수렴끼리의 발산 반례와 Cesàro 평균
   - [Riemann 재배열 정리](riemann-rearrangement-theorem.md): 조건수렴하는 급수의 항 순서를 바꿔 합을 임의의 실수로 만드는 정리, 절대수렴 급수의 무조건 수렴, 교대 조화급수의 규칙적 재배열과 Lévy–Steinitz 정리
+    - [Sierpiński 재배열 정리](sierpinski-rearrangement-theorem.md): 음의 항을 제자리에 둔 채 양의 항끼리만 바꾸어 원래 합 이하의 모든 값을 얻는 구성, 양의 항이 감소하면 원래 합을 넘지 못하는 까닭
 
 ## 함수공간의 근사정리
 
