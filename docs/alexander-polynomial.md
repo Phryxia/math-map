@@ -68,7 +68,7 @@ $$
 
 - [땋임군](braid-groups.md). 닫힌 땋임 $\hat\beta$ 의 Alexander 다항식은 감소 Burau 표현의 행렬식 $\det(I-\bar\rho(\beta))$ 를 $1+t+\cdots+t^{n-1}$ 로 나눈 것이다.
 - [매듭 콩코던스](knot-concordance.md). 슬라이스 매듭의 Alexander 다항식은 $f(t)f(t^{-1})$ 꼴이고(Fox–Milnor 조건), Alexander 다항식이 $1$ 인 매듭은 위상적으로 슬라이스다.
-- 카이랄성과의 비교. $\Delta_K(t^{-1})=\Delta_K(t)$ 이므로 Alexander 다항식은 매듭과 그 거울상을 구별하지 못한다. 삼엽매듭과 그 거울상을 가르는 것은 Jones 다항식이다.
+- 카이랄성과의 비교. $\Delta_K(t^{-1})=\Delta_K(t)$ 이므로 Alexander 다항식은 매듭과 그 거울상을 구별하지 못한다. 삼엽매듭과 그 거울상을 가르는 것은 [Jones 다항식](jones-polynomial.md)이다.
 
 [^1]: D. Rolfsen, *Knots and Links*, Publish or Perish (1976), 8장. Seifert 곡면, Seifert 행렬, S 동치를 다룬다.
 [^2]: J. Conway, An enumeration of knots and links, and some of their algebraic properties, in *Computational Problems in Abstract Algebra*, Pergamon (1970), 329–358.

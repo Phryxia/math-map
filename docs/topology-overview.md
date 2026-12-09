@@ -185,10 +185,11 @@ graph TD
   - [사상류군](mapping-class-group.md): 곡면의 미분동형을 동위로 나눈 군, Dehn 비틀림 생성원
 - [Riemann 곡면](riemann-surfaces.md): 다가 함수를 한 값으로 만드는 복소 1 차원 다양체
   - [Teichmüller 공간](teichmuller-space.md): 같은 곡면 위 복소구조의 모듈라이
-- [매듭 불변량](knot-invariants.md): 도식 조작에 변하지 않는 양, 매듭군과 Jones 다항식
+- [매듭 불변량](knot-invariants.md): 도식 조작에 변하지 않는 양, 매듭군과 [Jones 다항식](jones-polynomial.md)
   - [Alexander 다항식](alexander-polynomial.md): Seifert 곡면 위 곡선의 꼬임수로 만든 행렬의 행렬식, Conway 관계와 종수의 하한
     - [올이 있는 매듭](fibered-knots.md): 여집합이 원 위의 곡면다발인 매듭, 올 곡면과 모노드로미, 모노드로미의 특성다항식인 Alexander 다항식과 5₂ 의 판정, Stallings 올화 정리, 8자 매듭, Nielsen–Thurston 분류와 여집합의 기하
   - [땋임군](braid-groups.md): 가닥을 꼬는 조작이 이루는 유한표시군
+  - [Jones 다항식](jones-polynomial.md): skein 관계로 정해지는 Laurent 다항식, 거울상에서 t 를 1/t 로 바꾸는 성질, 특수한 값과 행렬식·Arf 불변량, 교대 매듭의 교차수, #P 어려움
   - [HOMFLY 다항식](homfly-polynomial.md): 교차점 하나를 바꾸는 skein 관계 하나로 정해지는 두 변수 링크 다항식, Hecke 대수의 Ocneanu 대각합, Jones 와 Alexander 특수화, 거울상 공식과 땋임 지표의 Morton–Franks–Williams 하계
   - [Khovanov 호몰로지](khovanov-homology.md): 상태합을 사슬복합체로 올려 얻는 매듭 불변량
   - [매듭 콩코던스](knot-concordance.md): 4 차원 공 안의 고리면으로 매듭을 묶는 동치관계와 그 군, 부호수와 Fox–Milnor 조건, 위상적 슬라이스와 매끄러운 슬라이스의 차이

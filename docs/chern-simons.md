@@ -129,7 +129,7 @@ $M$ 에 경계가 있으면 $\delta\thinspace\mathrm{CS}$ 의 [부분적분](int
 
 ## Jones 다항식
 
-작용에 계량이 없으므로 분배함수와 Wilson 고리 기댓값도 계량에 의존하지 않는다. $\langle W_R(K)\rangle$ 은 $K$ 를 연속적으로 움직여도 변하지 않아 동위류의 [매듭 불변량](knot-invariants.md)이 된다. $G=\mathrm{SU}(2)$ 와 2 차원 표현 $R$ 에서 이 기댓값이 $q=e^{2\pi i/(k+2)}$ 를 변수로 하는 Jones 다항식이고, Witten 이 Jones 다항식의 3 차원적 정의를 이렇게 주었다.
+작용에 계량이 없으므로 분배함수와 Wilson 고리 기댓값도 계량에 의존하지 않는다. $\langle W_R(K)\rangle$ 은 $K$ 를 연속적으로 움직여도 변하지 않아 동위류의 [매듭 불변량](knot-invariants.md)이 된다. $G=\mathrm{SU}(2)$ 와 2 차원 표현 $R$ 에서 이 기댓값이 $q=e^{2\pi i/(k+2)}$ 를 변수로 하는 [Jones 다항식](jones-polynomial.md)이고, Witten 이 Jones 다항식의 3 차원적 정의를 이렇게 주었다.
 
 ## Gauss 이음수 적분
 

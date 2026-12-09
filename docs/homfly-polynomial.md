@@ -4,7 +4,7 @@
 
 **HOMFLY 다항식(HOMFLY polynomial)** 은 교차점 하나를 바꾸는 규칙 하나로 모든 방향 있는 링크에 두 변수 다항식을 주는 [매듭 불변량](knot-invariants.md)이다. 삼엽매듭이 풀린 매듭이나 그 거울상과 다른지 가리려면 그림을 아무리 움직여도 변하지 않는 값을 계산해야 한다. 교차점 하나에서 위아래를 바꾼 그림과 교차점을 없앤 그림의 값 사이에 일차 관계를 두면, 교차점을 하나씩 풀어 가며 값이 계산된다.
 
-[Alexander 다항식](alexander-polynomial.md)과 Jones 다항식이 이 다항식의 변수에 값을 정해 넣은 것이다.
+[Alexander 다항식](alexander-polynomial.md)과 [Jones 다항식](jones-polynomial.md)이 이 다항식의 변수에 값을 정해 넣은 것이다.
 
 # 직관
 

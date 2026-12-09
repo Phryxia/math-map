@@ -60,7 +60,7 @@ $n=2$ 이면 $G/B$ 는 $\mathbb F_q^2$ 의 직선 $q+1$ 개이고, 궤도는 "�
 # 활용
 
 - Kazhdan–Lusztig 다항식. [Kazhdan–Lusztig 다항식](kazhdan-lusztig.md)은 $\mathcal H\_q(W)$ 의 표준 기저 $T_w$ 와, 막대 대합(bar involution)으로 고정되는 새 기저 사이의 변환 계수로 정의된다.
-- Temperley–Lieb 대수. [Temperley–Lieb 대수](temperley-lieb-algebras.md)는 $W=S_n$ 인 Iwahori–Hecke 대수의 몫이고, 이 몫 위의 자취로 Jones 다항식(Jones polynomial)이 만들어진다.
+- Temperley–Lieb 대수. [Temperley–Lieb 대수](temperley-lieb-algebras.md)는 $W=S_n$ 인 Iwahori–Hecke 대수의 몫이고, 이 몫 위의 자취로 [Jones 다항식](jones-polynomial.md)이 만들어진다.
 - 유한 행렬군의 표현. Iwahori 정리로 $\mathrm{GL}\_n(\mathbb F_q)$ 의 $B$ 고정 벡터를 갖는 기약 표현이 $\mathcal H\_q(S_n)$ 의 기약 가군과 대응한다.
 
 [^1]: J. E. Humphreys, *Reflection Groups and Coxeter Groups*, Cambridge University Press, 1990, 7 장.

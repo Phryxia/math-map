@@ -18,7 +18,7 @@ $$
 
 교차점이 $n$ 개면 $2^n$ 개의 그림이 나오고 각각은 평면 위의 원 몇 개다. 원 하나에 무게 $\delta$ 를 주고 전부 더할 때, 두 가닥을 겹쳤다 푸는 이동에서 두 항이 상쇄되려면 $\delta=-A^2-A^{-2}$ 여야 한다. 꼬임 하나를 넣는 이동에서는 상쇄가 일어나지 않고 합에 $-A^{\pm3}$ 이 곱해지므로, 같은 이동에서만 $\pm1$ 변하는 양을 곱해 그 어긋남을 없앤다.
 
-두 요구가 각각 원의 무게와 보정 인자를 정하고, 남은 것이 Jones 다항식이다. Jones 다항식은 [Alexander 다항식](alexander-polynomial.md)이 구별하지 못하는 매듭과 그 거울상을 구별한다.
+두 요구가 각각 원의 무게와 보정 인자를 정하고, 남은 것이 [Jones 다항식](jones-polynomial.md)이다. Jones 다항식은 [Alexander 다항식](alexander-polynomial.md)이 구별하지 못하는 매듭과 그 거울상을 구별한다.
 
 # 정의
 
@@ -151,8 +151,8 @@ $V\ne1$ 이므로 삼엽매듭은 풀린 매듭이 아니고, $V(t)\ne V(t^{-1})
 ### 다항식 불변량과 호몰로지
 
 - [Alexander 다항식](alexander-polynomial.md)
+- [Jones 다항식](jones-polynomial.md)
 - [HOMFLY 다항식](homfly-polynomial.md)
-- [Khovanov 호몰로지](khovanov-homology.md)
 
 ### 양자 불변량
 

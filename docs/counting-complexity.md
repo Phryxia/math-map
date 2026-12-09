@@ -61,7 +61,7 @@ L. G. Valiant 에 따르면 성분이 $0$ 과 $1$ 인 행렬의 영구식, 곧 �
 
 - 영구식은 이분 그래프의 완전 매칭의 수이고, 이 수의 계산이 #P-완전이라는 것이 판정과 세기가 갈리는 표준 예다.
 - [부분순서](partial-orders.md)의 선형 확장의 수는 #P-완전이다. 그래서 선형 확장의 수를 쓰는 정렬 하한과 표본 추출은 근사 세기에 기댄다.
-- [매듭 불변량](knot-invariants.md)의 Jones 다항식을 임의의 점에서 계산하는 것은 #P-난해다.
+- [매듭 불변량](knot-invariants.md)의 [Jones 다항식](jones-polynomial.md)을 임의의 점에서 계산하는 것은 #P-난해다.
 - [Littlewood–Richardson 규칙](littlewood-richardson.md)의 계수 계산은 #P-완전이다. 계수가 $0$ 이 아닌지의 판정은 다항시간에 된다.
 
 [^1]: L. G. Valiant, "The complexity of computing the permanent", Theoretical Computer Science 8 (1979), 189–201. #P 의 정의와 #SAT 의 완전성은 L. G. Valiant, "The complexity of enumeration and reliability problems", SIAM Journal on Computing 8 (1979), 410–421.

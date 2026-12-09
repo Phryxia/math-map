@@ -75,7 +75,7 @@ $$
 가 링크 불변량이 된다.
 
 - $A_n$ 을 $S_n$ 의 군대수 $\mathbb Z[x]S_n$, $\rho_n$ 을 순열로 보내는 준동형, $\mathrm{tr}\_n(\pi)=x^{c(\pi)}$ 로 잡는다. $c(\pi)$ 는 순열 $\pi$ 의 순환의 수다. 켤레인 순열은 순환의 수가 같으므로 조건 1 이 성립하고, $\beta\sigma_n$ 은 $\beta$ 의 순환 하나에 새 자리 $n+1$ 을 끼워 넣으므로 $z_\pm=1$ 로 조건 2 가 성립한다. $a=b=1$ 로 얻는 $X(\hat\beta)=x^{c}$ 의 지수 $c$ 는 닫힘의 성분 수다. $\sigma_1^3\in B_2$ 의 상 $(1\thickspace2)$ 는 순환이 하나이므로 삼엽매듭은 성분이 하나이고, $\sigma_1^2$ 의 상은 순환이 둘이므로 그 닫힘은 두 성분의 링크다.
-- [Temperley–Lieb 대수](temperley-lieb-algebras.md)와 Jones 대각합을 넣으면 Jones 다항식(Jones polynomial)이, Hecke 대수(Hecke algebra) $H_n(q)$ 와 Ocneanu 대각합을 넣으면 [HOMFLY](homfly-polynomial.md)(Hoste–Ocneanu–Millett–Freyd–Lickorish–Yetter) 다항식이 나온다.
+- [Temperley–Lieb 대수](temperley-lieb-algebras.md)와 Jones 대각합을 넣으면 [Jones 다항식](jones-polynomial.md)이, Hecke 대수(Hecke algebra) $H_n(q)$ 와 Ocneanu 대각합을 넣으면 [HOMFLY](homfly-polynomial.md)(Hoste–Ocneanu–Millett–Freyd–Lickorish–Yetter) 다항식이 나온다.
 
 # 성질
 

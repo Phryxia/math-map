@@ -112,7 +112,7 @@ $$
 
 ## Jones 다항식
 
-[매듭 불변량](knot-invariants.md)의 Jones 다항식을 땋임 낱말의 Markov 대각합으로 계산한다[^1]. 매듭을 땋임으로 적고 Jones 표현으로 $TL_k(\delta)$ 의 원소를 얻은 뒤, 세포 구조가 주는 대각합을 취하면 Markov 이동에 불변인 값이 나온다. 평면 도형의 수가 $C_k$ 로 유한하므로 이 계산이 유한 차원 선형대수가 된다.
+[매듭 불변량](knot-invariants.md)의 [Jones 다항식](jones-polynomial.md)을 땋임 낱말의 Markov 대각합으로 계산한다[^1]. 매듭을 땋임으로 적고 Jones 표현으로 $TL_k(\delta)$ 의 원소를 얻은 뒤, 세포 구조가 주는 대각합을 취하면 Markov 이동에 불변인 값이 나온다. 평면 도형의 수가 $C_k$ 로 유한하므로 이 계산이 유한 차원 선형대수가 된다.
 
 ## SL₂ 불변 사상
 

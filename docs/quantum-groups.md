@@ -79,7 +79,7 @@ $R$ 에 성분 교환을 합성한 $c=\sigma\circ R$ 는 표현 $V,W$ 에 대해
 
 $c\_{W,V}c\_{V,W}\neq\mathrm{id}$ 이므로 이 꼬임은 대칭이 아니다. $V^{\otimes n}$ 에서 $i$ 번째와 $i+1$ 번째 성분에 $c$ 를 넣은 사상들이 Yang–Baxter 방정식 때문에 땋임군의 관계를 만족하고, 그래서 땋임군의 표현이 하나 나온다.
 
-$\mathfrak{sl}\_2$ 의 2차원 표현에서 이 표현의 지표를 매듭의 사영도형마다 모으면 Jones 다항식이 나온다. 같은 구성을 [모듈러 텐서범주](modular-tensor-categories.md)로 추상화한 것이 [Reshetikhin–Turaev 불변량](reshetikhin-turaev.md)이다.
+$\mathfrak{sl}\_2$ 의 2차원 표현에서 이 표현의 지표를 매듭의 사영도형마다 모으면 [Jones 다항식](jones-polynomial.md)이 나온다. 같은 구성을 [모듈러 텐서범주](modular-tensor-categories.md)로 추상화한 것이 [Reshetikhin–Turaev 불변량](reshetikhin-turaev.md)이다.
 
 ## q 가 1 의 거듭제곱근인 경우
 

@@ -10,7 +10,7 @@
 
 같은 다양체를 주는 링크는 여럿이므로 도식에서 계산한 값이 곧바로 다양체의 불변량이 되지는 않는다. Kirby 정리가 그 모호성을 안정화와 손잡이 미끄러짐 두 이동으로 정리하고, 두 이동에 값이 변하지 않게 맞추는 것이 남는 일이다. 매듭 도식에서 Reidemeister 이동을 다룰 때와 같은 상황이다.
 
-구성의 요지는 [매듭 불변량](knot-invariants.md)에서 Jones 다항식을 Kauffman 괄호로 만드는 절차와 같고, 차원이 하나 높다.
+구성의 요지는 [매듭 불변량](knot-invariants.md)에서 [Jones 다항식](jones-polynomial.md)을 Kauffman 괄호로 만드는 절차와 같고, 차원이 하나 높다.
 
 | | Jones 다항식 | Reshetikhin–Turaev |
 |---|---|---|

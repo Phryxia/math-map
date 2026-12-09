@@ -85,7 +85,7 @@ $$
 \lambda(M)=\tfrac12\chi\big(HF_\ast^{\text{inst}}(M)\big)
 $$
 
-Floer 호몰로지는 $\lambda$ 보다 정보가 많아, $\lambda=0$ 이지만 Floer 호몰로지가 자명하지 않은 다양체가 있다. 세는 수가 호몰로지의 Euler 지표가 되는 같은 구조가 Jones 다항식과 [Khovanov 호몰로지](khovanov-homology.md) 사이에도 있다.
+Floer 호몰로지는 $\lambda$ 보다 정보가 많아, $\lambda=0$ 이지만 Floer 호몰로지가 자명하지 않은 다양체가 있다. 세는 수가 호몰로지의 Euler 지표가 되는 같은 구조가 [Jones 다항식](jones-polynomial.md)과 [Khovanov 호몰로지](khovanov-homology.md) 사이에도 있다.
 
 ## Ohtsuki 급수
 
