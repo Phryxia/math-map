@@ -22,7 +22,7 @@ $$
 
 가 성립한다. $\langle\alpha,\beta\rangle\langle\beta,\alpha\rangle=4\cos^2\theta$ 가 $0,1,2,3$ 중 하나이므로 두 근 사이의 각도가 $90^\circ,60^\circ,45^\circ,30^\circ$ 와 그 보각으로 제한된다.
 
-각 근 $\alpha$ 마다 $\mathfrak{sl}\_2$ 부분대수 $\lbrace E_\alpha,F_\alpha,H_\alpha\rbrace$ 가 있다. $\mathfrak g$ 를 이 $\mathfrak{sl}\_2$ 의 표현으로 보면 올림·내림 논법으로 무게가 $2$ 씩 오르내리는 정수 사슬이 나오고 정수성 조건이 따라오며, 무게열의 양 끝을 맞바꾸는 것이 초평면 $\alpha^\perp$ 에 대한 반사 $s_\alpha(\beta)=\beta-\langle\beta,\alpha\rangle\thinspace\alpha$ 다. 이 반사가 $\Phi$ 를 $\Phi$ 로 보내므로 근계는 자기 자신의 반사들에 닫혀 있고, 그 반사들이 생성하는 유한군이 Weyl 군이다. 2 차원에서 두 벡터를 놓고 반사를 반복하면 각도가 $60^\circ$ 일 때 근 6 개의 $A_2$ , $45^\circ$ 일 때 8 개의 $B_2$ , $30^\circ$ 일 때 12 개의 $G_2$ 가 나오고, 다른 각도에서는 벡터가 무한히 생겨 유한성이 깨진다.
+각 근 $\alpha$ 마다 $\mathfrak{sl}\_2$ 부분대수 $\lbrace E_\alpha,F_\alpha,H_\alpha\rbrace$ 가 있다. $\mathfrak g$ 를 이 $\mathfrak{sl}\_2$ 의 표현으로 보면 올림·내림 논법으로 무게가 $2$ 씩 오르내리는 정수 사슬이 나오고 정수성 조건이 따라오며, 무게열의 양 끝을 맞바꾸는 것이 초평면 $\alpha^\perp$ 에 대한 반사 $s_\alpha(\beta)=\beta-\langle\beta,\alpha\rangle\thinspace\alpha$ 다. 이 반사가 $\Phi$ 를 $\Phi$ 로 보내므로 근계는 자기 자신의 반사들에 닫혀 있고, 그 반사들이 생성하는 유한군이 [Weyl 군](weyl-groups.md)이다. 2 차원에서 두 벡터를 놓고 반사를 반복하면 각도가 $60^\circ$ 일 때 근 6 개의 $A_2$ , $45^\circ$ 일 때 8 개의 $B_2$ , $30^\circ$ 일 때 12 개의 $G_2$ 가 나오고, 다른 각도에서는 벡터가 무한히 생겨 유한성이 깨진다.
 
 $\Phi$ 를 초평면 하나로 둘로 나누고 한쪽에서 두 원소의 합으로 쓰이지 않는 것만 남기면 기저가 되며, 그것이 단순근이다. 단순근 사이의 각도는 둔각뿐이므로 근계의 정보가 단순근 쌍마다의 정수 하나로 줄고, 분류가 그 정수들로 그린 그래프의 모양을 세는 문제가 된다.
 

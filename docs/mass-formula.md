@@ -34,7 +34,7 @@ $$
 \mathrm{mass}(\mathrm{gen}\thinspace L)=\sum_{i=1}^{h}\frac1{\vert\mathrm{Aut}L_i\vert}
 $$
 
-를 류의 **질량(mass)** 이라 한다. $\mathbb Z^2$ 의 류에서는 $\mathrm{Aut}\mathbb Z^2$ 가 정사각형의 회전과 뒤집기 $8$ 개이므로 질량이 $1/8$ 이다. $E_8$ 의 류에서는 $\mathrm{Aut}E_8$ 이 위수 $696729600$ 의 Weyl 군이므로 질량이 $1/696729600$ 이다.
+를 류의 **질량(mass)** 이라 한다. $\mathbb Z^2$ 의 류에서는 $\mathrm{Aut}\mathbb Z^2$ 가 정사각형의 회전과 뒤집기 $8$ 개이므로 질량이 $1/8$ 이다. $E_8$ 의 류에서는 $\mathrm{Aut}E_8$ 이 위수 $696729600$ 의 [Weyl 군](weyl-groups.md)이므로 질량이 $1/696729600$ 이다.
 
 # 성질
 

@@ -62,7 +62,7 @@ $$
 \mathrm{Fl}(n)=\bigsqcup\_{w\in S\_n}BwB/B,\qquad BwB/B\cong K^{\ell(w)}
 $$
 
-이다. $w$ 는 순열행렬이고 $\ell(w)$ 는 $w$ 의 반전 수, 곧 [Coxeter 군](coxeter-groups.md)으로서의 길이다. 조각 $BwB/B$ 를 Schubert 세포라 한다. 일반적인 $G/B$ 에서는 $S\_n$ 자리에 Weyl 군이 온다.
+이다. $w$ 는 순열행렬이고 $\ell(w)$ 는 $w$ 의 반전 수, 곧 [Coxeter 군](coxeter-groups.md)으로서의 길이다. 조각 $BwB/B$ 를 Schubert 세포라 한다. 일반적인 $G/B$ 에서는 $S\_n$ 자리에 [Weyl 군](weyl-groups.md)이 온다.
 
 ## 점의 개수
 

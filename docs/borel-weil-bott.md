@@ -42,7 +42,7 @@ $G=\mathrm{SL}\_2$ 이면 $T$ 의 무게는 정수 $n$ 으로 적히고, $G/B=\m
 
 ## 점 작용
 
-$\rho$ 를 양근 합의 절반이라 하고 Weyl 군의 **점 작용(dot action)** 을 다음으로 둔다.
+$\rho$ 를 양근 합의 절반이라 하고 [Weyl 군](weyl-groups.md)의 **점 작용(dot action)** 을 다음으로 둔다.
 
 $$
 w\cdot\lambda=w(\lambda+\rho)-\rho

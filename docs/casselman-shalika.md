@@ -64,7 +64,7 @@ $$
 
 ## 증명의 요지
 
-Casselman 과 Shalika 는 $W^\circ$ 를 유도표현 $\mathrm{Ind}\_B^G$ 의 Jacquet 적분으로 쓰고, 교차 작용소(intertwining operator)의 계산으로 Weyl 군 $W$ 위의 합 $\sum_{w\in W}$ 꼴을 얻는다. 이 합이 Weyl 분모 공식으로 정리되어 bialternant
+Casselman 과 Shalika 는 $W^\circ$ 를 유도표현 $\mathrm{Ind}\_B^G$ 의 Jacquet 적분으로 쓰고, 교차 작용소(intertwining operator)의 계산으로 [Weyl 군](weyl-groups.md) $W$ 위의 합 $\sum_{w\in W}$ 꼴을 얻는다. 이 합이 Weyl 분모 공식으로 정리되어 bialternant
 
 $$
 \frac{\det(\alpha_i^{\lambda_j+n-j})}{\det(\alpha_i^{n-j})}=s_\lambda(\alpha_1,\dots,\alpha_n)

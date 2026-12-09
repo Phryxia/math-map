@@ -60,7 +60,7 @@ $$
 
 ## Lakshmibai–Seshadri 경로
 
-$B(\lambda)$ 의 원소는 Weyl 군의 원소 열과 유리수 열로 적히는 Lakshmibai–Seshadri 경로(Lakshmibai–Seshadri path)와 같다. 경로가 $\lambda$ 의 Weyl 군 궤도 위의 점들을 향하는 선분을 차례로 이은 것이고, 꺾이는 시각이 유리수로 정해진다. 근 연산자를 걸지 않고 $B(\lambda)$ 를 직접 나열할 때 이 기술을 쓴다.
+$B(\lambda)$ 의 원소는 [Weyl 군](weyl-groups.md)의 원소 열과 유리수 열로 적히는 Lakshmibai–Seshadri 경로(Lakshmibai–Seshadri path)와 같다. 경로가 $\lambda$ 의 Weyl 군 궤도 위의 점들을 향하는 선분을 차례로 이은 것이고, 꺾이는 시각이 유리수로 정해진다. 근 연산자를 걸지 않고 $B(\lambda)$ 를 직접 나열할 때 이 기술을 쓴다.
 
 # 활용
 

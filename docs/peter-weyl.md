@@ -103,7 +103,7 @@ $$
 
 ## 극대 원환면과 Weyl 지표 공식
 
-콤팩트 연결 Lie 군에서는 모든 원소가 극대 원환면 $T$ 의 켤레에 들어가므로 류함수가 $T$ 위의 Weyl 군 불변 함수로 결정된다. 지표 계산이 [근계](root-systems.md) 위의 유한합으로 내려오고 [Weyl 지표 공식](weyl-character-formula.md)이 명시적인 답을 준다. $\mathrm{SU}(2)$ 에서는 $\chi_n(\theta)=\sin((n+1)\theta)/\sin\theta$ 다.
+콤팩트 연결 Lie 군에서는 모든 원소가 극대 원환면 $T$ 의 켤레에 들어가므로 류함수가 $T$ 위의 [Weyl 군](weyl-groups.md) 불변 함수로 결정된다. 지표 계산이 [근계](root-systems.md) 위의 유한합으로 내려오고 [Weyl 지표 공식](weyl-character-formula.md)이 명시적인 답을 준다. $\mathrm{SU}(2)$ 에서는 $\chi_n(\theta)=\sin((n+1)\theta)/\sin\theta$ 다.
 
 # 연관 문서
 

@@ -41,7 +41,7 @@ $\mathfrak{sl}\_2$ 에서 $\lambda=0$ 이면 $e\cdot fv=hv+fev=0$ 이므로 $fv$
 
 ## 블록
 
-Weyl 군의 **점작용(dot action)** 은 $w\cdot\lambda=w(\lambda+\rho)-\rho$ 이다. $U(\mathfrak g)$ 의 중심 $Z(\mathfrak g)$ 는 $M(\lambda)$ 위에 스칼라로 작용하고, 그 스칼라를 주는 준동형 $\chi_\lambda:Z(\mathfrak g)\to\mathbb C$ 를 **중심지표(central character)** 라 한다. $Z(\mathfrak g)$ 가 일반화 [고윳값](eigenvalues.md) $\chi$ 로 작용하는 대상들의 부분범주를 $\mathcal O_\chi$ 로 적는다.
+[Weyl 군](weyl-groups.md)의 **점작용(dot action)** 은 $w\cdot\lambda=w(\lambda+\rho)-\rho$ 이다. $U(\mathfrak g)$ 의 중심 $Z(\mathfrak g)$ 는 $M(\lambda)$ 위에 스칼라로 작용하고, 그 스칼라를 주는 준동형 $\chi_\lambda:Z(\mathfrak g)\to\mathbb C$ 를 **중심지표(central character)** 라 한다. $Z(\mathfrak g)$ 가 일반화 [고윳값](eigenvalues.md) $\chi$ 로 작용하는 대상들의 부분범주를 $\mathcal O_\chi$ 로 적는다.
 
 $\mathfrak{sl}\_2$ 에서 $\rho=1$ 이고 $s\cdot\lambda=-\lambda-2$ 이므로 $s\cdot 0=-2$ 다. Casimir 원소 $h^2+2h+4fe$ 는 $M(0)$ 의 최고무게 벡터에 $0$, $M(-2)$ 의 최고무게 벡터에 $(-2)^2+2(-2)=0$ 으로 작용하므로 $\chi_0=\chi_{-2}$ 다.
 

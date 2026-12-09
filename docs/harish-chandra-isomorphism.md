@@ -2,7 +2,7 @@
 
 # 개요
 
-**Harish-Chandra 동형(Harish-Chandra isomorphism)** 은 [Lie 대수](lie-algebras.md)의 표현을 중심 원소의 값으로 얼마나 구별할 수 있는지 정하는 정리다. $\mathfrak{sl}\_2$ 의 Casimir 원소는 최고무게가 $\lambda$ 인 Verma 가군 위에서 $\frac12\lambda(\lambda+2)$ 배로 작용하는데, 이 값은 $\lambda$ 와 $-\lambda-2$ 에서 같아 두 가군을 구별하지 못한다. 이 정리는 중심 원소들을 Weyl 군에 대해 불변인 다항식으로 옮겨, 값이 같아지는 무게가 정확히 Weyl 군의 이동 작용의 한 궤도임을 보인다.
+**Harish-Chandra 동형(Harish-Chandra isomorphism)** 은 [Lie 대수](lie-algebras.md)의 표현을 중심 원소의 값으로 얼마나 구별할 수 있는지 정하는 정리다. $\mathfrak{sl}\_2$ 의 Casimir 원소는 최고무게가 $\lambda$ 인 Verma 가군 위에서 $\frac12\lambda(\lambda+2)$ 배로 작용하는데, 이 값은 $\lambda$ 와 $-\lambda-2$ 에서 같아 두 가군을 구별하지 못한다. 이 정리는 중심 원소들을 [Weyl 군](weyl-groups.md)에 대해 불변인 다항식으로 옮겨, 값이 같아지는 무게가 정확히 Weyl 군의 이동 작용의 한 궤도임을 보인다.
 
 # 직관
 

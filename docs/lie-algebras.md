@@ -139,7 +139,7 @@ $$
 \mathfrak g=\mathfrak h\oplus\bigoplus_{\alpha\in\Phi}\mathfrak g_\alpha,\qquad \mathfrak g_\alpha=\lbrace X:[H,X]=\alpha(H)X\ \forall H\in\mathfrak h\rbrace
 $$
 
-$\Phi\subset\mathfrak h^\ast$ 가 **근계**이고 각 $\dim\mathfrak g_\alpha=1$ 이다. 근계는 Weyl 군이 작용하는 조합적 대상이라 조합론으로 분류되며, 단순근 사이의 각도를 그린 그래프가 **Dynkin 도표**다.
+$\Phi\subset\mathfrak h^\ast$ 가 **근계**이고 각 $\dim\mathfrak g_\alpha=1$ 이다. 근계는 [Weyl 군](weyl-groups.md)이 작용하는 조합적 대상이라 조합론으로 분류되며, 단순근 사이의 각도를 그린 그래프가 **Dynkin 도표**다.
 
 네 무한 계열은 고전 Lie 대수이고, 예외형 다섯 $E_6,E_7,E_8,F_4,G_2$ 는 계열 밖에 홀로 선다.
 

@@ -73,7 +73,7 @@ $H$ 는 무게 $1/2$ 의 mock 모듈러 형식이고 shadow 는 무게 $3/2$ 의
 
 ## Umbral moonshine 의 일반형
 
-$N^X$ 를 근계 $X$ 를 갖는 Niemeier 격자, $W^X$ 를 그 Weyl 군이라 하고
+$N^X$ 를 근계 $X$ 를 갖는 Niemeier 격자, $W^X$ 를 그 [Weyl 군](weyl-groups.md)이라 하고
 
 $$
 G^X=\mathrm{Aut}(N^X)/W^X

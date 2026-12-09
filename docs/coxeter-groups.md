@@ -10,7 +10,7 @@
 
 두 직선 사이의 각을 $\pi/m$ 으로 바꾸면 $st$ 는 $2\pi/m$ 회전이어서 $(st)^m=e$ 이고, 변환은 $2m$ 개가 된다. $m=2$ 이면 두 직선이 직교하고 $st=ts$ 다. 두 직선이 평행하면 $st$ 는 평행이동이어서 어떤 거듭제곱도 $e$ 가 아니다. 이를 $m=\infty$ 로 적는다.
 
-반사가 여럿이어도 같은 방식으로, 반사마다 $s\_i^2=e$ 이고 두 반사마다 곱의 위수 $m\_{ij}$ 만 정해 주면 군이 정해진다. 이렇게 [표시](group-presentations.md)한 군이 Coxeter 군이다. 유클리드 공간에서 유한 개의 반사로 생기는 유한군, 예를 들어 [근계](root-systems.md)의 Weyl 군이 이 꼴이다.
+반사가 여럿이어도 같은 방식으로, 반사마다 $s\_i^2=e$ 이고 두 반사마다 곱의 위수 $m\_{ij}$ 만 정해 주면 군이 정해진다. 이렇게 [표시](group-presentations.md)한 군이 Coxeter 군이다. 유클리드 공간에서 유한 개의 반사로 생기는 유한군, 예를 들어 [근계](root-systems.md)의 [Weyl 군](weyl-groups.md)이 이 꼴이다.
 
 # 정의
 
@@ -99,5 +99,6 @@ Bruhat 순서의 구간이 가진 조합적 성질에서 [Kazhdan–Lusztig 다�
 
 - [Iwahori–Hecke 대수](iwahori-hecke-algebras.md)
 - [삼각군](triangle-groups.md)
+- [Weyl 군](weyl-groups.md)
 
 #group_theory #combinatorics #algebra #linear_algebra
