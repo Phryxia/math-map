@@ -84,7 +84,7 @@ E. Zermelo 가 1929 년에 체스 대회의 순위를 정하려고 이 반복을
 
 ## 로지스틱 회귀
 
-대상 $i$ 와 $j$ 의 경기에 $i$ 자리는 $1$, $j$ 자리는 $-1$, 나머지는 $0$ 인 설명변수 벡터를 주면, 이길 확률은 이 벡터와 $\theta$ 의 내적에 로지스틱 함수를 씌운 값이다. 그러므로 Bradley–Terry 모형은 절편이 없는 로지스틱 회귀이고, [일반화선형모형](generalized-linear-models.md)의 반복 가중최소제곱으로도 추정한다. 로지스틱 함수 대신 표준정규분포의 분포함수를 쓰면 Thurstone 모형(Thurstone model)이 된다.
+대상 $i$ 와 $j$ 의 경기에 $i$ 자리는 $1$, $j$ 자리는 $-1$, 나머지는 $0$ 인 설명변수 벡터를 주면, 이길 확률은 이 벡터와 $\theta$ 의 내적에 로지스틱 함수를 씌운 값이다. 그러므로 Bradley–Terry 모형은 절편이 없는 [로지스틱 회귀](logistic-regression.md)이고, [일반화선형모형](generalized-linear-models.md)의 반복 가중최소제곱으로도 추정한다. 로지스틱 함수 대신 표준정규분포의 분포함수를 쓰면 Thurstone 모형(Thurstone model)이 된다.
 
 ## 추이성
 

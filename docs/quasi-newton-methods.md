@@ -112,7 +112,7 @@ $f$ 가 양정부호 이차함수이고 선탐색이 정확하면 BFGS 는 $n$ �
 # 활용
 
 - 미분 가능한 비제약 최소화에서 Hessian 을 쓸 수 없을 때의 기본 선택이다. Newton 법의 이차 수렴을 초선형으로 내리고 걸음마다의 비용을 $O(n^3)$ 에서 $O(n^2)$ 또는 $O(mn)$ 으로 줄인다.
-- [최대가능도 추정](maximum-likelihood.md)에서 로그우도의 Hessian 을 해석적으로 구하기 어려울 때 L-BFGS 로 푼다. 로지스틱 회귀와 조건부 무작위장(conditional random field)의 학습이 그 자리다.
+- [최대가능도 추정](maximum-likelihood.md)에서 로그우도의 Hessian 을 해석적으로 구하기 어려울 때 L-BFGS 로 푼다. [로지스틱 회귀](logistic-regression.md)와 조건부 무작위장(conditional random field)의 학습이 그 자리다.
 - [비선형 최소제곱](nonlinear-least-squares.md)에서 Gauss–Newton 과 Levenberg–Marquardt 가 곡선 맞춤과 카메라 보정의 표준 해법이다.
 - [Lagrange 쌍대성](lagrange-duality.md)의 KKT(Karush–Kuhn–Tucker) 조건에 Newton 법을 적용하는 [내점법](interior-point-method.md)에서 KKT 계수행렬의 근사 갱신으로도 쓰인다.
 

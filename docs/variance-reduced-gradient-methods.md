@@ -110,7 +110,7 @@ SVRG 는 기준점과 그 전체 기울기만 들고 있어 $O(d)$ 로 끝나지
 
 # 활용
 
-- 경험위험 최소화(empirical risk minimization). 자료 $N$ 개의 평균 손실을 정확도 높게 최소화하는 문제에서 쓰인다. 정규화된 [선형회귀](linear-regression.md)와 로지스틱 회귀가 강볼록 가정을 만족하는 예다.
+- 경험위험 최소화(empirical risk minimization). 자료 $N$ 개의 평균 손실을 정확도 높게 최소화하는 문제에서 쓰인다. 정규화된 [선형회귀](linear-regression.md)와 [로지스틱 회귀](logistic-regression.md)가 강볼록 가정을 만족하는 예다.
 - 조건수와 자료 수의 비교. $\kappa$ 가 $N$ 보다 작으면 비용이 $O(N\log(1/\varepsilon))$ 에 가까워져, 정확도 한 자리를 얻는 비용이 전체 기울기 계산 몇 번 규모다. $\kappa$ 가 $N$ 보다 훨씬 크면 이득이 줄고 [Nesterov 가속법](nesterov-acceleration.md)과 결합한 형태를 쓴다.
 - 비볼록 손실. 강볼록성을 빼면 기하급수 수렴은 사라지지만, 기울기 노름을 $\varepsilon$ 아래로 내리는 비용이 확률적 경사하강법보다 작다는 결과가 있다[^3]. 심층 신경망에서는 미니배치가 이미 분산을 줄이고 기준점이 금방 낡아 이득이 작다.
 - 적응적 보폭과의 조합. 좌표별 보폭을 쓰는 [적응적 경사 방법](adaptive-gradient-methods.md)과 분산 축소는 서로 다른 항을 손보므로 함께 쓸 수 있다.

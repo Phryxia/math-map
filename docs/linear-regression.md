@@ -189,7 +189,7 @@ $$
 
 # 활용
 
-- [일반화선형모형](generalized-linear-models.md). 반응이 이항이나 개수(count)면 정규 가정이 맞지 않는다. [지수족](exponential-families.md)의 분포족에 연결함수를 붙이면 로지스틱 회귀, Poisson 회귀가 나오고, 추정은 반복 가중최소제곱(iteratively reweighted least squares, IRLS)이 된다. 닫힌 해가 없어 [경사하강법](gradient-descent.md)이나 [Newton 법](newton-method.md) 계열 최적화를 쓴다.
+- [일반화선형모형](generalized-linear-models.md). 반응이 이항이나 개수(count)면 정규 가정이 맞지 않는다. [지수족](exponential-families.md)의 분포족에 연결함수를 붙이면 [로지스틱 회귀](logistic-regression.md), Poisson 회귀가 나오고, 추정은 반복 가중최소제곱(iteratively reweighted least squares, IRLS)이 된다. 닫힌 해가 없어 [경사하강법](gradient-descent.md)이나 [Newton 법](newton-method.md) 계열 최적화를 쓴다.
 - 정규화와 Bayes 추정. 계수에 $N(0, \tau^2)$ 사전분포를 두면 MAP(maximum a posteriori) 추정이 능형회귀가 되고, Laplace 사전분포를 두면 lasso 가 된다([Bayes 추론](bayesian-inference.md)).
 - 일반화최소제곱(generalized least squares, GLS). 오차의 분산이 다르거나 상관이 있을 때 쓴다. $\mathrm{Var}(\varepsilon) = \sigma^2 \Sigma$ 로 두고 $\Sigma^{-1}$ 로 정한 내적에 대한 정사영을 한다.
 - [분산분석](analysis-of-variance.md)은 지시변수로 부호화한 선형회귀이고, 제곱합의 분해가 중첩된 부분공간들의 직교분해다.

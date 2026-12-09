@@ -89,7 +89,7 @@ $\beta\gt 1$ 이면 위험률이 올랐다가 내려가고, $\beta\le 1$ 이면 
 # 활용
 
 - 승률 모형. [Bradley–Terry 모형](bradley-terry-model.md)과 Elo 평점은 두 대상의 비교 결과를 실력 차의 로지스틱 함수로 두고, [Plackett–Luce 모형](plackett-luce-model.md)은 Gumbel 요동의 최댓값으로 순위를 만든다.
-- 로지스틱 회귀. [일반화선형모형](generalized-linear-models.md)의 로지스틱 회귀는 잠재변수 $\beta^{\mathsf T}x+\varepsilon$ 이 $0$ 을 넘으면 사건이 일어난다고 두고 $\varepsilon$ 을 표준 로지스틱 분포로 둔 모형이다. 그러면 사건의 확률이 $F(\beta^{\mathsf T}x)$ 다. $\varepsilon$ 을 정규분포로 두면 프로빗 모형(probit model)이다.
+- [로지스틱 회귀](logistic-regression.md). [일반화선형모형](generalized-linear-models.md)의 로지스틱 회귀는 잠재변수 $\beta^{\mathsf T}x+\varepsilon$ 이 $0$ 을 넘으면 사건이 일어난다고 두고 $\varepsilon$ 을 표준 로지스틱 분포로 둔 모형이다. 그러면 사건의 확률이 $F(\beta^{\mathsf T}x)$ 다. $\varepsilon$ 을 정규분포로 두면 프로빗 모형(probit model)이다.
 - 생존 분석. [가속 수명 모형](accelerated-failure-time.md)에서 오차를 로지스틱 분포로 두면 수명이 로그로지스틱 분포를 따르고, 이때 공변량은 생존의 오즈에 일정한 배율을 곱한다.
 - [문항 반응 이론](item-response-theory.md). 수험자의 능력과 문항의 난이도의 차를 로지스틱 함수에 넣어 정답 확률로 두는 [Rasch 모형](rasch-model.md)이 이 분포를 쓴다.[^1]
 

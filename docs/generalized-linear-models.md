@@ -38,7 +38,7 @@ $$
 
 지수족에서 $\mu_i=A'(\theta_i)$ 이므로, $g=(A')^{-1}$ 로 잡으면 $\theta_i=\eta_i$ 가 된다. 이 $g$ 를 **정준연결함수(canonical link function)** 라 하고, 아래의 성질은 모두 이 경우를 말한다.
 
-직관 절의 발병 모형은 반응이 Bernoulli, $x_i=(1,\text{검사값})$, $g(\mu)=\log(\mu/(1-\mu))$ 인 경우다. 계수가 $\beta=(-4,1)$ 이면 검사값 $4$ 인 환자는 $\eta=0$ 이어서 $\mu=0.5$ 이고, 검사값 $6$ 인 환자는 $\eta=2$ 이어서 $\mu=1/(1+e^{-2})\approx 0.88$ 이다. 이 모형을 **로지스틱 회귀(logistic regression)** 라 한다.
+직관 절의 발병 모형은 반응이 Bernoulli, $x_i=(1,\text{검사값})$, $g(\mu)=\log(\mu/(1-\mu))$ 인 경우다. 계수가 $\beta=(-4,1)$ 이면 검사값 $4$ 인 환자는 $\eta=0$ 이어서 $\mu=0.5$ 이고, 검사값 $6$ 인 환자는 $\eta=2$ 이어서 $\mu=1/(1+e^{-2})\approx 0.88$ 이다. 이 모형을 [로지스틱 회귀](logistic-regression.md)라 한다.
 
 ## 반응분포별 정준연결
 
@@ -137,6 +137,6 @@ function irls(X, y, A1, A2, steps) {
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [로지스틱 회귀](logistic-regression.md)
 
 #statistics #machine_learning #optimization #probability
