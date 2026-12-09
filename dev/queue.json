@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T16:50:18.426Z",
-  "nextSeq": 3756,
+  "savedAt": "2026-12-09T20:50:20.502Z",
+  "nextSeq": 3758,
   "items": [
     {
       "id": "cce08f87",
@@ -4580,14 +4580,6 @@
       "seq": 3749
     },
     {
-      "id": "165ce678",
-      "title": "jackknife 의 후속: 무한소 jackknife 와 jackknife+ 예측 구간",
-      "priority": 10,
-      "note": "#statistics. 2026-12-09 회차에 jackknife(부모 delta-method)를 썼다. 후속 후보: 무한소 jackknife(infinitesimal jackknife, 영향함수로 쓰는 분산 추정, Jaeckel 1972), jackknife+ 예측 구간(Barber–Candès–Ramdas–Tibshirani 2021, 등각 예측과의 관계). 12.5 단계 검색 먼저(conformal 문서 유무 확인).",
-      "createdAt": "2026-12-09T12:47:33.391Z",
-      "seq": 3750
-    },
-    {
       "id": "322cc985",
       "title": "sequence-form 의 후속: 실현 계획 다면체 위의 1차 방법(excessive gap technique)",
       "priority": 10,
@@ -4596,12 +4588,20 @@
       "seq": 3751
     },
     {
-      "id": "61bc79b6",
-      "title": "집락 표집",
+      "id": "c54d5146",
+      "title": "등각 예측의 후속: 조건부 보정(Mondrian 등각 예측), 등각 위험 통제",
       "priority": 10,
-      "note": "#statistics. 2026-12-09 회차에 d7ab380c 의 앞 절반을 stratified-sampling 으로 썼다. 남은 것: 집락을 뽑는 설계의 분산, 설계 효과 1+(m-1)ρ 와 급내 상관, 이단 표집. 저장소 전수 grep 으로 없음을 확인했다. 부모 후보 stratified-sampling, horvitz-thompson-estimator.",
-      "createdAt": "2026-12-09T16:39:28.870Z",
-      "seq": 3755
+      "note": "#statistics #machine_learning. 2026-12-09 회차에 conformal-prediction(부모 permutation-test)을 썼다. 후보: 부류나 집단마다 따로 보정하는 Mondrian 등각 예측(Vovk), 포함 대신 손실의 기댓값을 통제하는 등각 위험 통제(Angelopoulos–Bates 등 2022). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-09T20:50:14.399Z",
+      "seq": 3756
+    },
+    {
+      "id": "374b4a60",
+      "title": "표본조사 축의 후속: 이중 표집, 교정 추정량(calibration estimator)",
+      "priority": 10,
+      "note": "#statistics. 2026-12-09 회차에 cluster-sampling, systematic-sampling, ratio-estimator, hansen-hurwitz-estimator 를 썼다. 후보: 보조 변수 합계를 모를 때 큰 일차 표본으로 어림하는 이중 표집(double sampling), 가중치를 보조 변수 합계에 맞추는 Deville–Särndal 교정 추정량. 부모 후보 ratio-estimator. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-09T20:50:14.454Z",
+      "seq": 3757
     },
     {
       "id": "dfb3e493",
