@@ -88,5 +88,6 @@ $y_k/\pi_k$ 가 모든 $k$ 에서 같으면 분산이 $0$ 이다. 직관 절에�
 ## 더 알아보기
 
 - [층화 표집](stratified-sampling.md)
+- [비 추정량](ratio-estimator.md)
 
 #statistics #probability

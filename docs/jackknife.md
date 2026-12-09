@@ -105,7 +105,7 @@ $T_{n-1}$ 이 대칭 통계량이면 $\mathbb E\lbrack v_J\rbrack\ge\mathrm{Var}
 # 활용
 
 - [붓스트랩](bootstrap.md)의 BCa 구간. 가속 상수를 $\hat\theta_{(i)}-\hat\theta_{(\cdot)}$ 의 세제곱 합과 제곱 합의 비로 계산한다. B. Efron 은 jackknife 가 붓스트랩 분산을 추정량의 일차 근사로 계산한 것임을 보였다.
-- 표본조사의 비 추정량(ratio estimator). 두 표본평균의 비 $\bar Y/\bar X$ 는 $1/n$ 차수의 치우침이 있고, M. H. Quenouille 은 이것을 줄이려고 jackknife 를 제안했다[^1].
+- 표본조사의 [비 추정량](ratio-estimator.md). 두 표본평균의 비 $\bar Y/\bar X$ 는 $1/n$ 차수의 치우침이 있고, M. H. Quenouille 은 이것을 줄이려고 jackknife 를 제안했다[^1].
 - [교차검증](cross-validation.md). 한 점씩 빼고 모형을 다시 맞추는 계산 구조가 같고, 교차검증은 그 결과로 예측 오차를 추정한다.
 - [영향함수](influence-function.md)의 추정. $(n-1)(\hat\theta-\hat\theta_{(i)})$ 는 관측값 $X_i$ 가 추정값을 움직이는 정도의 추정값이고, 이상값 진단에 쓴다.
 
