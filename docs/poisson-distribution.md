@@ -98,5 +98,6 @@ $$
 ## 더 알아보기
 
 - [Poisson 과정](poisson-process.md)
+- [영과잉 모형](zero-inflated-models.md)
 
 #probability #statistics #combinatorics
