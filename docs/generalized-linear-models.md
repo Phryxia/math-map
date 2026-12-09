@@ -139,5 +139,6 @@ function irls(X, y, A1, A2, steps) {
 
 - [로지스틱 회귀](logistic-regression.md)
 - [준가능도](quasi-likelihood.md)
+- [일반화 선형 혼합모형](generalized-linear-mixed-models.md)
 
 #statistics #machine_learning #optimization #probability

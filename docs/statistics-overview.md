@@ -138,6 +138,7 @@ graph TD
     - [Ledoit–Wolf 축소 추정](ledoit-wolf-shrinkage.md): 표본공분산을 단위행렬의 배수 쪽으로 줄이는 볼록결합, 자료에서 계산한 최적 비율과 신탁 추정량에 대한 일치성
     - [경험 Bayes](empirical-bayes.md): 사전분포를 관측 전체에서 추정해 쓰는 사후평균, 보험 사고 건수의 Robbins 공식, 정규 관측의 Tweedie 공식, 선택 편향의 보정과 점근 최적성
       - [선형 혼합모형](linear-mixed-models.md): 묶음마다 다른 수준을 임의효과로 둔 회귀, 급내 상관계수, 전체 평균 쪽으로 줄인 BLUP 와 Henderson 의 혼합모형 방정식, 능형 벌점과의 대응, 분산성분의 제한 최대가능도
+        - [일반화 선형 혼합모형](generalized-linear-mixed-models.md): 일반화선형모형의 선형예측자에 더한 묶음별 임의효과, 적분이 든 주변 가능도, 주변 계수의 감쇠, Laplace 근사와 적응 Gauss–Hermite 구적, 벌점 준가능도. 회귀 갈래의 일반화선형모형을 먼저 읽는다
     - [Stein 비편향 위험 추정](stein-unbiased-risk-estimate.md): 참값을 모르고 관측만으로 평균제곱오차를 불편추정하는 식, Stein 항등식에 의한 증명, 연성 문턱 처리의 문턱 선택, 선형 적합의 Mallows Cp 와 유효 자유도
   - [핵밀도추정](kernel-density-estimation.md): 표본점마다 넓이 1 인 봉우리를 세워 더한 밀도 추정, 띠폭과 핵, 편향 h²μ₂f″/2 와 분산 fR(K)/(nh), 최적 띠폭 n⁻¹ᐟ⁵ 과 오차 n⁻⁴ᐟ⁵, Silverman 규칙과 Epanechnikov 핵
     - [Nadaraya–Watson 추정량](nadaraya-watson-estimator.md): 가까운 관측의 반응을 핵으로 가중해 평균한 회귀함수 추정, 국소 상수 적합, 관측 밀도의 기울기가 만드는 편향 항과 경계 편향, 국소 선형 회귀, Attention 과의 대응

@@ -121,6 +121,6 @@ $K^{\top}X=0$ 인 행렬 $K$ 로 $y$ 를 $K^{\top}y\sim N(0,K^{\top}VK)$ 로 옮
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [일반화 선형 혼합모형](generalized-linear-mixed-models.md)
 
 #statistics #probability #linear_algebra
