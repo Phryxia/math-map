@@ -171,6 +171,7 @@ $$
 - [Fisher 정확 검정](fisher-exact-test.md)
 - [Wilcoxon 순위합 검정](wilcoxon-rank-sum-test.md)
 - [Wilcoxon 부호순위 검정](wilcoxon-signed-rank-test.md)
+- [부호 검정](sign-test.md)
 - [순열 검정](permutation-test.md)
 - [Kolmogorov–Smirnov 검정](kolmogorov-smirnov-test.md)
 - [로그순위 검정](log-rank-test.md)
