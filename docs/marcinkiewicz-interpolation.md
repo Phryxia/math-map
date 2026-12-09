@@ -78,7 +78,7 @@ $p_0\lt p\lt p_1$ 이 두 적분의 수렴 조건이며, 각각에 $\vert f\vert
 
 ## 끝점
 
-결론은 열린 구간 $p_0\lt p\lt p_1$ 에서만 성립하고 끝점에서 약한 유형이 강한 유형으로 올라가지 않는다. [Calderón–Zygmund 이론](calderon-zygmund-theory.md)의 Hilbert 변환(Hilbert transform)이 그 예다. 이 작용소는 약한 유형 $(1,1)$ 이지만 $L^1$ 에서 강한 유형이 아니다.
+결론은 열린 구간 $p_0\lt p\lt p_1$ 에서만 성립하고 끝점에서 약한 유형이 강한 유형으로 올라가지 않는다. [Calderón–Zygmund 이론](calderon-zygmund-theory.md)의 [Hilbert 변환](hilbert-transform.md)이 그 예다. 이 작용소는 약한 유형 $(1,1)$ 이지만 $L^1$ 에서 강한 유형이 아니다.
 
 ## Riesz–Thorin 정리와의 차이
 

@@ -52,7 +52,7 @@ $$
 Tf(x)=\lim\_{\varepsilon\to 0^+}\int\_{\vert x-y\vert\gt \varepsilon}K(x-y)\thinspace f(y)\thinspace dy
 $$
 
-$K$ 가 절대적분 가능하지 않으므로 극한 없이 적분한 값은 정의되지 않는다. $K(z)=1/(\pi z)$ 의 특이적분 작용소가 성질 절의 Hilbert 변환이다.
+$K$ 가 절대적분 가능하지 않으므로 극한 없이 적분한 값은 정의되지 않는다. $K(z)=1/(\pi z)$ 의 특이적분 작용소가 성질 절의 [Hilbert 변환](hilbert-transform.md)이다.
 
 ## Calderón–Zygmund 분해
 
@@ -131,6 +131,7 @@ $L^\infty\subset\mathrm{BMO}$ 이고 $\ln\vert x\vert$ 가 BMO 에 들어 포함
 
 - [Marcinkiewicz 보간 정리](marcinkiewicz-interpolation.md)
 - [Fourier 변환](fourier-transform.md)
+- [Hilbert 변환](hilbert-transform.md)
 
 ## 더 알아보기
 

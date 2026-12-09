@@ -41,7 +41,7 @@ $$
 \hat z(\xi)=\begin{cases}2\hat x(\xi)&\xi\gt 0\cr 0&\xi\lt 0\end{cases}
 $$
 
-$z=x+iy$ 로 쓸 때 $y$ 를 $x$ 의 **Hilbert 변환(Hilbert transform)** 이라 한다. Hilbert 변환은 Fourier 변환에 $-i\thinspace\mathrm{sgn}\thinspace\xi$ 를 곱하는 작용소이고, $\cos t$ 를 $\sin t$ 로 보낸다.
+$z=x+iy$ 로 쓸 때 $y$ 를 $x$ 의 [Hilbert 변환](hilbert-transform.md)이라 한다. Hilbert 변환은 Fourier 변환에 $-i\thinspace\mathrm{sgn}\thinspace\xi$ 를 곱하는 작용소이고, $\cos t$ 를 $\sin t$ 로 보낸다.
 
 ## 이산 신호
 

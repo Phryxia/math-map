@@ -2,7 +2,7 @@
 
 # 개요
 
-**실 Hardy 공간(real Hardy space)** $H^1(\mathbb R^n)$ 은 적분 가능한 함수 가운데, 특이적분을 취해도 적분 가능한 것의 공간이다. 구간 $\lbrack 0,1\rbrack$ 위의 지시함수는 적분이 $1$ 이지만, 그 Hilbert 변환은 멀리서 $1/(\pi x)$ 처럼 줄어 적분이 발산한다. 같은 함수에서 $\lbrack 1,2\rbrack$ 위의 지시함수를 빼면 Hilbert 변환이 $1/x^2$ 처럼 줄어 적분 가능하다.
+**실 Hardy 공간(real Hardy space)** $H^1(\mathbb R^n)$ 은 적분 가능한 함수 가운데, 특이적분을 취해도 적분 가능한 것의 공간이다. 구간 $\lbrack 0,1\rbrack$ 위의 지시함수는 적분이 $1$ 이지만, 그 [Hilbert 변환](hilbert-transform.md)은 멀리서 $1/(\pi x)$ 처럼 줄어 적분이 발산한다. 같은 함수에서 $\lbrack 1,2\rbrack$ 위의 지시함수를 빼면 Hilbert 변환이 $1/x^2$ 처럼 줄어 적분 가능하다.
 
 $L^1$ 은 특이적분이 들어가지 못하는 공간이다. 실 Hardy 공간은 평균이 $0$ 인 작은 조각들의 합으로 적히는 함수만 모아, 특이적분이 $L^1$ 로 유계가 되게 한다.
 
