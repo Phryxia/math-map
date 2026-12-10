@@ -53,6 +53,7 @@ graph TD
   - [격자 부분군](lattice-subgroups.md): 몫이 유한 부피인 이산 부분군, 기본 영역과 공부피
 - [Polish 공간](polish-spaces.md): 완비 거리로 위상을 줄 수 있는 가분 공간, Gδ 부분공간과 수열 공간의 연속상, Borel 동형 정리
 - [Smale 말굽](smale-horseshoe.md): 정사각형을 늘이고 접어 다시 얹는 사상, 영영 남는 점들이 이루는 집합과 그 넓이 0, 0 과 1 의 여정으로 만드는 이동 사상과의 켤레, 2ⁿ 개의 주기점과 횡단 호모클리닉 점
+  - [Hénon 사상](henon-map.md): 평면의 점 (x, y) 를 (1−ax²+y, bx) 로 보내는 사상, 넓이를 b 배로 줄이는 Jacobi 행렬식, 안장점과 로지스틱 사상으로의 환원, a 가 클 때의 말굽과 Benedicks–Carleson 의 이상한 끌개
 
 ## 기본군과 덮개공간
 

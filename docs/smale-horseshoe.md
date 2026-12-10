@@ -89,6 +89,6 @@ $f$ 를 $\Lambda$ 에 제한한 사상의 위상 엔트로피는 켤레인 이�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Hénon 사상](henon-map.md)
 
 #topology #measure_theory #information_theory

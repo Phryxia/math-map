@@ -141,6 +141,6 @@ $z=r(1/2-x)$ 로 바꾸면 $x\mapsto rx(1-x)$ 가 $z\mapsto z^2+c$, $c=r(2-r)/4$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Hénon 사상](henon-map.md)
 
 #analysis #topology #probability
