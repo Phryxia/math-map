@@ -72,6 +72,14 @@ $$
 
 [Banach 고정점 정리](banach-fixed-point.md)는 [완비성](completeness.md)과 축약 조건으로 유일한 고정점과 그것을 찾는 반복을 준다. Schauder 정리는 축약을 요구하지 않는 대신 콤팩트성을 요구하고 존재만 준다. 두 정리를 합친 Krasnoselskii 정리(Krasnoselskii's fixed point theorem)는 $T=T_1+T_2$ 가 축약과 콤팩트 사상의 합일 때 고정점을 준다. 집합값 사상으로 넓힌 것이 [Kakutani 고정점 정리](kakutani-fixed-point.md)의 무한차원 판인 Ky Fan–Glicksberg 정리(Ky Fan–Glicksberg theorem)다.
 
+## 절대 수축의 고정점 성질
+
+공간 $Y$ 의 모든 연속 자기사상이 고정점을 가지면 $Y$ 가 고정점 성질(fixed point property)을 갖는다고 한다. 부분집합 $R\subseteq K$ 에 대해 $R$ 위에서 항등인 연속사상 $r\colon K\to R$ 이 있으면 $R$ 를 $K$ 의 수축(retract)이라 한다. 콤팩트 볼록집합 $K$ 의 수축 $R$ 는 고정점 성질을 갖는다. 연속사상 $g\colon R\to R$ 에 대해 $g\circ r\colon K\to K$ 의 고정점 $x$ 는 $R$ 에 속하므로 $r(x)=x$ 이고 $g(x)=x$ 다.
+
+거리 공간 $Y$ 가 자신을 닫힌 부분집합으로 담는 모든 거리 공간의 수축이면 $Y$ 를 절대 수축(absolute retract)이라 한다. [Dugundji 확장 정리](dugundji-extension-theorem.md)로 Banach 공간의 볼록집합은 절대 수축이다. 평면에서 두 선분 $\lbrack -1,1\rbrack\times\lbrace 0\rbrace$ 와 $\lbrace 0\rbrace\times\lbrack -1,1\rbrack$ 를 합친 십자 모양은 볼록이 아니지만 절대 수축이고, 정사각형 $\lbrack -1,1\rbrack^2$ 의 수축이므로 고정점 성질을 갖는다.
+
+콤팩트 거리 공간 $Y$ 는 Kuratowski 매장(Kuratowski embedding)으로 Banach 공간 $\ell^\infty$ 에 등거리로 들어간다. Mazur 정리(Mazur's theorem)로 그 상의 닫힌 볼록포 $K$ 는 콤팩트다. $Y$ 가 절대 수축이면 $Y$ 는 $K$ 의 수축이므로, 콤팩트 절대 수축은 고정점 성질을 갖는다.
+
 # 활용
 
 - [Peano 존재정리](peano-existence-theorem.md). 초깃값 문제를 적분방정식 $y(t)=y_0+\int_{t_0}^t F(s,y(s))\thinspace ds$ 로 바꾸면 우변이 [연속함수](continuity.md) 공간 위의 작용소다. [Arzelà–Ascoli 정리](arzela-ascoli.md)가 그 상의 상대콤팩트성을 주므로 Schauder 정리가 해를 준다. Lipschitz 조건이 없어 유일성은 나오지 않는다.
