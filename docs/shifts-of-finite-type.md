@@ -92,5 +92,6 @@ $$
 ## 더 알아보기
 
 - [위상 압력](topological-pressure.md)
+- [Smale 말굽](smale-horseshoe.md)
 
 #information_theory #combinatorics #linear_algebra
