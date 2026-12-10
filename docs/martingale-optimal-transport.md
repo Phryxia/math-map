@@ -64,7 +64,7 @@ $$
 \inf_{\pi\in\Pi(\mu,\nu)}\int c\thinspace d\pi\le\underline P(c)\le\overline P(c)\le\sup_{\pi\in\Pi(\mu,\nu)}\int c\thinspace d\pi
 $$
 
-직관 절의 예에서 네 값은 $10\le\frac{40}{3}\le 20\le 30$ 이다. 일반 수송의 최소 비용 결합인 단조 결합은 $X$ 가 작을수록 $Y$ 도 작게 짝짓고, 조건부 평균을 맞추지 않으므로 보통 $\mathcal M(\mu,\nu)$ 에 속하지 않는다. 단조 결합에 대응하는 martingale 결합으로 Beiglböck–Juillet 의 left-curtain 결합(left-curtain coupling)이 있다[^2].
+직관 절의 예에서 네 값은 $10\le\frac{40}{3}\le 20\le 30$ 이다. 일반 수송의 최소 비용 결합인 단조 결합은 $X$ 가 작을수록 $Y$ 도 작게 짝짓고, 조건부 평균을 맞추지 않으므로 보통 $\mathcal M(\mu,\nu)$ 에 속하지 않는다. 단조 결합에 대응하는 martingale 결합으로 Beiglböck–Juillet 의 [left-curtain 결합](left-curtain-coupling.md)이 있다[^2].
 
 ## 쌍대성과 헤지 전략
 
@@ -116,6 +116,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Left-curtain 결합](left-curtain-coupling.md)
 
 #probability #optimization #measure_theory

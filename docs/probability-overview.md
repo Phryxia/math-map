@@ -172,6 +172,7 @@ graph TD
     - [확률근사의 상미분방정식 방법](ode-method.md): 반복의 보간 경로가 평균 미분방정식의 점근 유사 궤적이라는 Benaïm 정리, 극한 집합의 내부 사슬 추이성, 불안정 평형점의 회피
       - [두 시간 스케일 확률근사](two-timescale-stochastic-approximation.md): 보폭 비가 0 으로 가는 두 반복, 빠른 반복이 느린 반복의 현재 값에 맞춰 먼저 수렴한다는 Borkar 정리, 관측 하나로 치우치는 평균의 비선형 함수
   - [Martingale 최적 수송](martingale-optimal-transport.md): 두 시각 분포를 주변분포로 갖는 martingale 결합에 걸친 기댓값의 최솟값과 최댓값, 볼록 순서와 Strassen 정리, 옵션과 주식 거래로 쓴 쌍대 문제, 모형에 의존하지 않는 옵션 가격 한계
+    - [Left-curtain 결합](left-curtain-coupling.md): 왼쪽 출발점의 질량부터 그림자로 가장 좁게 퍼뜨린 martingale 결합, 왼쪽 단조성, 두 함수 그래프 위의 받침, h′ 이 순볼록인 비용 h(y−x) 의 유일한 최소화 결합
   - [Pólya 항아리](polya-urn.md): 꺼낸 색의 공을 더해 넣는 추출, 교환가능성과 베타 혼합 표현, 비율 martingale 의 베타 극한
 - [Markov 연쇄](markov-chains.md): 전이행렬, 정상분포, 수렴정리
   - [가역 Markov 연쇄](reversible-markov-chains.md): 상세균형과 시간 역전 연쇄, 고리마다 확률의 곱을 비교하는 Kolmogorov 기준, 가중 그래프 위의 걷기와 실수 스펙트럼
