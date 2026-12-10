@@ -40,6 +40,7 @@ graph TD
   - [충분통계량](sufficient-statistics.md): 모수에 대한 정보를 잃지 않는 요약, 인수분해 정리, Rao–Blackwell 과 Lehmann–Scheffé 의 최소분산 불편추정, Basu 정리
 - [Fisher 정보](fisher-information.md): 점수함수의 [공분산](covariance.md), 정보 등식과 Cramér–Rao 하한의 유도
   - [정보기하](information-geometry.md): 분포족을 다양체로 보는 Fisher–Rao 계량, 쌍대 접속과 자연 경사법
+  - [Le Cam 인접성](contiguity.md): 한쪽 측도에서 확률이 0 으로 가는 사건이 다른 쪽에서도 0 으로 가는 측도열의 관계, 1/√n 이동과 고정 이동의 대비, Le Cam 의 첫째 보조정리, 로그 가능도비가 N(−σ²/2, σ²) 로 갈 때의 인접성, 극한분포의 이전. 측도론 개관의 Radon–Nikodym 정리를 먼저 읽는다
   - [국소 점근 정규성](local-asymptotic-normality.md): 참 모수에서 1/√n 떨어진 모형들이 정규분포 하나의 관측과 같아지는 성질, Hodges 추정량, 이차 평균 미분가능성, Le Cam 의 셋째 보조정리, Hájek 합성곱 정리와 국소 점근 최소최대 정리, 최대가능도 추정량의 효율성
 - [Bayes 추론](bayesian-inference.md): 사전분포에서 사후분포로 가는 갱신, 사후예측분포와 최대사후추정
   - [Dirichlet 분포](dirichlet-distribution.md): 확률 벡터 위의 분포. 다항 관측의 켤레사전분포이고 감마 확률변수의 정규화로 표현된다

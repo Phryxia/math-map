@@ -135,5 +135,6 @@ $$
 - [측도변환](change-of-measure.md)
 - [조건부 기댓값](conditional-expectation.md)
 - [전변동거리](total-variation-distance.md)
+- [Le Cam 인접성](contiguity.md)
 
 #measure_theory #probability #statistics #theorem

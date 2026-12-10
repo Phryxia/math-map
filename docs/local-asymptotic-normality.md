@@ -90,6 +90,7 @@ $$
 
 - [Fisher 정보](fisher-information.md)
 - [최대가능도 추정](maximum-likelihood.md)
+- [Le Cam 인접성](contiguity.md)
 
 ## 더 알아보기
 
