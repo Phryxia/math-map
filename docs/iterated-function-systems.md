@@ -148,5 +148,6 @@ $K$ 까지의 거리는 $d(x_n,K)\le r^n d(x_0,K)$ 로 줄어든다. 모든 $p_i
 
 - [Koch 곡선](koch-curve.md)
 - [Sierpiński 삼각형](sierpinski-triangle.md)
+- [Sierpiński 카펫](sierpinski-carpet.md)
 
 #measure_theory #analysis #topology #probability
