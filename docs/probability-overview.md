@@ -292,6 +292,7 @@ graph TD
       - [Poisson 경계](poisson-boundary.md): 군 위의 걷기가 남기는 마지막 정보로 유계 조화함수를 적는 공간, 자유군의 끝, 가환군의 Choquet–Deny 정리, 점근 엔트로피 판정, 지수 증가와 순종성, 화환곱 위의 걷기
         - [무작위 걷기의 탈출 속도](rate-of-escape.md): 걸음당 멀어지는 거리의 극한, 점근 엔트로피가 탈출 속도와 지수 증가율의 곱 이하라는 Guivarc'h 기본 부등식, 대칭 걷기에서 탈출 속도로 판정하는 Liouville 성질
   - [후방 확률미분방정식](backward-sdes.md): 끝값을 주고 적합 과정 쌍 (Y, Z) 를 찾는 방정식, Pardoux–Peng 의 존재와 유일성, 선형 BSDE 와 비교 정리, 반선형 편미분방정식과 잇는 비선형 Feynman–Kac 공식
+    - [이차 증가 후방 확률미분방정식](quadratic-bsdes.md): 생성자가 z 에 대해 제곱만큼 자라는 BSDE, 지수 효용 보험료와 Cole–Hopf 변환, 유계 끝값에서의 Kobylanski 존재 정리, 유일성과 비교, BMO 성질, 지수 적률 조건과 연립 방정식의 반례
   - [Fokker–Planck 방정식](fokker-planck.md): 해의 밀도가 만족하는 편미분방정식, 확률흐름과 정상분포, 세부균형
   - [평균장 게임](mean-field-games.md): 많은 참가자가 분포만 보고 행동을 고르는 게임의 균형, 가치함수와 밀도의 연립계, Lasry–Lions 단조성과 유일성
   - [Langevin 동역학](langevin-dynamics.md): 기울기 흐름에 열잡음을 더한 과정, Gibbs 측도 표본추출과 이산화 편향
