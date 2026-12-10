@@ -1,16 +1,8 @@
 {
   "version": 1,
-  "savedAt": "2026-12-10T04:42:12.701Z",
-  "nextSeq": 3767,
+  "savedAt": "2026-12-10T08:55:53.810Z",
+  "nextSeq": 3772,
   "items": [
-    {
-      "id": "cce08f87",
-      "title": "4절 grep 과 9절 손 검사의 오탐 목록",
-      "priority": 100,
-      "note": "상시 안내 메모. pop 으로 꺼낼 작업이 아니다. 63차(2026-10-18)에 4절 grep 과 9절 손 검사를 저장소 전수로 돌려 판정한 오탐이다. 2절 3단계가 '문장형 헤딩이나 설명투 문단이 남은 문서' 나 '개요 첫 문단에 원어가 없는 문서' 를 후보로 내놓을 때 이 목록을 먼저 본다.\n\n(1) 문장형 헤딩 grep '(다|까|요|는|못|아니라|이유|왜|어떻게|무엇|때|[^로]지) *$' 가 '## 증명의 요지' 를 18 문서에서 잡는다(area-formula, baker-theorem, banach-alaoglu, casselman-shalika, chebotarev, deligne-weil-conjectures, finitely-generated-modules, gauss-bonnet, hartshorne-lichtenbaum, index-theorem, lagrange-inversion, noether-theorem, pila-wilkie-theorem, rademacher-theorem, seifert-van-kampen, spectral-sparsification, spectral-theorem, tunnell-saito). 패턴의 '[^로]지' 가 '요지' 의 '지' 를 잡는 것이고 '증명의 요지' 는 4절 문체 규칙이 '증명의 뼈대' 대신 쓰라고 직접 권하는 명사구다. potential-theory:37 '## 퍼텐셜과 에너지' 도 '지' 로 끝나는 명사구라 같은 오탐이다.\n\n(2) 금지 동사 grep 이 잡는 '되돌아오기'(hamiltonian-monte-carlo:86 '궤적이 되돌아오기'), '되돌아오는'(wkb-approximation:148 '파동이 되돌아오는') 은 오탐이다. 4절이 금지하는 것은 '되돌린다', '되돌려 준다' 로 쓰는 타동사 비유이고 이 둘은 궤적과 파동의 물리적 반사를 가리키는 자동사다.\n\n(3) 은유 명사 grep 이 잡는 'X 의 언어' 가운데 형식 체계의 언어(signature)를 가리키는 것은 4절이 명시한 예외다. ax-grothendieck:39,55 '체의 언어', cardinality:94 '1 계 논리의 언어', differentially-closed-fields:59 '미분체의 언어', reverse-mathematics:19 '2차 산술의 언어', structural-set-theory:66 '체계의 언어', rice-theorem:90 '질의 언어'·'스마트 계약 언어' 가 그렇다. mathematical-platonism:5,28 의 '인간의 언어' 는 자연 언어다. braid-groups:120 '애니온의 세계선' 과 geodesics:89 '물체의 세계선' 은 world line 의 역어로 물리 용어다. functions:85 의 각주 '집합과 함수의 언어' 와 lambda-calculus:49 의 '원리의 문법적 대응' 은 고칠 거리이고 lambda-calculus 는 따로 큐 항목이 있다.\n\n(4) 9절 '원어 없는 개요 검사' 의 grep '\\([A-Za-z][^)]*\\)' 는 괄호 안 원어가 비ASCII 글자로 시작하면 놓친다. 63차에 남은 셋이 전부 그 오탐이었다. etale-fundamental-group 은 '(étale fundamental group)' 의 é 때문에, sigma11-boundedness 는 '(Σ¹₁ bounding theorem)' 의 Σ 때문에 걸린다. martingales 는 제목 자신이 원어 'Martingale' 이어서 병기할 것이 없다. 곧 개요 원어 병기 작업은 63차에 소진됐다. 검사를 쓸 때 괄호 조건을 '\\([A-Za-zÀ-ÿΑ-Ωα-ω][^)]*\\)' 로 넓힌다.\n\n(5) 열린 문제 절, 뭉뚱그린 열림, 코드블록 언어, operatorname 류 매크로는 63차 전수에서 0 건이다. 4.5절 개관 매핑 검사(미수록·매핑없음)도 0 건이고 validate, cycles, render-check, order-check 도 0 건이다.",
-      "createdAt": "2026-11-19T00:35:27.387Z",
-      "seq": 3097
-    },
     {
       "id": "ca47a1a3",
       "title": "큐 note 를 셸 경유로 push 하면 note 안의 $(...) 와 $var 가 치환되는 사고",
@@ -186,6 +178,14 @@
       "note": "상시 안내 메모. pop 으로 꺼낼 작업이 아니다. 큐 항목 4320e3a4('눈금' 은유 24 자리 15 문서)를 63차(2026-10-18)에 끝내고 그 항목을 remove 했다. 커밋 ee3579e3(집합론 문서군 여섯: large-cardinals, large-cardinal-hierarchy, second-order-arithmetic, determinacy, weak-konig-lemma, borel-hierarchy)과 c2df7ed9(continued-fractions, dual-space, affine-lie-algebras, kazhdan-lusztig)다. 쓴 치환은 강도·세기 비교는 '순서'·'세기', 계층의 단계는 '단계', dual-space 는 '선형함수', affine-lie-algebras 는 '지수를 읽는 연산자', kazhdan-lusztig 는 '매개변수', continued-fractions 는 '근사의 정밀도로 무리수를 분류한다' 다. 헤딩 '## 무모순성 강도의 눈금' 은 '## 무모순성 강도의 순서', '## 비구성성의 눈금' 은 '## 비구성성의 단계' 로 바꿨다. grep -n 눈금 docs/*.md 에 지금도 8 자리가 남지만 전부 오탐이므로 다시 집지 않는다. actor-critic:89,104 의 '시간 눈금'(two time-scale 의 역어로 용어다), brownian-motion:7,13 의 '시간 눈금'·'공간 눈금'·'눈금은 비대칭이어서'(scaling 의 역어다), girsanov:17 의 '눈금마다'(시간 격자의 칸이다), riemannian-metrics:17 의 '자의 눈금'(계량을 자에 비유한 직관 절이고 실제 눈금을 가리킨다), sperner-lemma:57 의 '세분의 눈금'(세분의 크기 $\\varepsilon$ 이다). 4절 문체 규칙의 금지 동사 grep '[가-힣]+(을|를|가|이) (품|얹|거느리|되돌|새기|눈금)[가-힣]*' 은 이 여덟 자리를 잡지 않으므로 2절 10단계의 검사로는 재발하지 않는다.",
       "createdAt": "2026-12-07T20:35:12.922Z",
       "seq": 3728
+    },
+    {
+      "id": "65aa792b",
+      "title": "4절 grep 과 9절 손 검사의 오탐 목록",
+      "priority": 100,
+      "note": "상시 안내 메모. pop 으로 꺼낼 작업이 아니다. 63차(2026-10-18)에 4절 grep 과 9절 손 검사를 저장소 전수로 돌려 판정한 오탐이다. 2절 3단계가 '문장형 헤딩이나 설명투 문단이 남은 문서' 나 '개요 첫 문단에 원어가 없는 문서' 를 후보로 내놓을 때 이 목록을 먼저 본다.\n\n(1) 문장형 헤딩 grep '(다|까|요|는|못|아니라|이유|왜|어떻게|무엇|때|[^로]지) *$' 가 '## 증명의 요지' 를 18 문서에서 잡는다(area-formula, baker-theorem, banach-alaoglu, casselman-shalika, chebotarev, deligne-weil-conjectures, finitely-generated-modules, gauss-bonnet, hartshorne-lichtenbaum, index-theorem, lagrange-inversion, noether-theorem, pila-wilkie-theorem, rademacher-theorem, seifert-van-kampen, spectral-sparsification, spectral-theorem, tunnell-saito). 패턴의 '[^로]지' 가 '요지' 의 '지' 를 잡는 것이고 '증명의 요지' 는 4절 문체 규칙이 '증명의 뼈대' 대신 쓰라고 직접 권하는 명사구다. potential-theory:37 '## 퍼텐셜과 에너지' 도 '지' 로 끝나는 명사구라 같은 오탐이다.\n\n(2) 금지 동사 grep 이 잡는 '되돌아오기'(hamiltonian-monte-carlo:86 '궤적이 되돌아오기'), '되돌아오는'(wkb-approximation:148 '파동이 되돌아오는') 은 오탐이다. 4절이 금지하는 것은 '되돌린다', '되돌려 준다' 로 쓰는 타동사 비유이고 이 둘은 궤적과 파동의 물리적 반사를 가리키는 자동사다.\n\n(3) 은유 명사 grep 이 잡는 'X 의 언어' 가운데 형식 체계의 언어(signature)를 가리키는 것은 4절이 명시한 예외다. ax-grothendieck:39,55 '체의 언어', cardinality:94 '1 계 논리의 언어', differentially-closed-fields:59 '미분체의 언어', reverse-mathematics:19 '2차 산술의 언어', structural-set-theory:66 '체계의 언어', rice-theorem:90 '질의 언어'·'스마트 계약 언어' 가 그렇다. mathematical-platonism:5,28 의 '인간의 언어' 는 자연 언어다. braid-groups:120 '애니온의 세계선' 과 geodesics:89 '물체의 세계선' 은 world line 의 역어로 물리 용어다. functions:85 의 각주 '집합과 함수의 언어' 와 lambda-calculus:49 의 '원리의 문법적 대응' 은 고칠 거리이고 lambda-calculus 는 따로 큐 항목이 있다.\n\n(4) 9절 '원어 없는 개요 검사' 의 grep '\\([A-Za-z][^)]*\\)' 는 괄호 안 원어가 비ASCII 글자로 시작하면 놓친다. 63차에 남은 셋이 전부 그 오탐이었다. etale-fundamental-group 은 '(étale fundamental group)' 의 é 때문에, sigma11-boundedness 는 '(Σ¹₁ bounding theorem)' 의 Σ 때문에 걸린다. martingales 는 제목 자신이 원어 'Martingale' 이어서 병기할 것이 없다. 곧 개요 원어 병기 작업은 63차에 소진됐다. 검사를 쓸 때 괄호 조건을 '\\([A-Za-zÀ-ÿΑ-Ωα-ω][^)]*\\)' 로 넓힌다.\n\n(5) 열린 문제 절, 뭉뚱그린 열림, 코드블록 언어, operatorname 류 매크로는 63차 전수에서 0 건이다. 4.5절 개관 매핑 검사(미수록·매핑없음)도 0 건이고 validate, cycles, render-check, order-check 도 0 건이다.",
+      "createdAt": "2026-12-10T08:35:30.696Z",
+      "seq": 3767
     },
     {
       "id": "c4f40bdb",
@@ -618,14 +618,6 @@
       "note": "2026-12-05 회차에 order-check.mjs 에 --branches(개관 갈래 절 순서 검사, 한 프로세스, 전 개관 0.5초)를 넣었다. CLAUDE.md 9절 손 검사 목록과 2절 10단계는 아직 /tmp/branch-order.sh 를 가리킨다. CLAUDE.md 는 1.5절 이슈 경로로만 고치므로 저장소 주인의 이슈가 오면 반영한다. 그 전까지는 손 검사 대신 이 옵션을 써도 판정이 같다.",
       "createdAt": "2026-12-05T08:36:53.792Z",
       "seq": 3659
-    },
-    {
-      "id": "a43e69cf",
-      "title": "gibbs-phenomenon 의 후속 간선과 fourier-series 의 Gibbs 절 중복",
-      "priority": 50,
-      "note": "2026-12-10 회차에 gibbs-phenomenon 을 fourier-series 와 uniform-convergence 아래에 새로 썼다(리프). fourier-series 의 '## Gibbs 현상' 절과 활용 절 '## 사각파의 부분합' 이 같은 상수 0.0895 를 되풀이하므로 링크 한 줄과 요약으로 줄일지 판단한다. 후속 후보: 다른 직교 전개(Fourier-Legendre, 웨이블릿)의 Gibbs 현상, 스펙트럴 방법의 필터. 각 후보는 12.5단계 선확인부터 한다.",
-      "createdAt": "2026-12-10T04:42:12.208Z",
-      "seq": 3766
     },
     {
       "id": "08e59419",
@@ -4492,22 +4484,6 @@
       "seq": 3682
     },
     {
-      "id": "b7d12c7d",
-      "title": "skorokhod-embedding 의 남은 후속 간선",
-      "priority": 10,
-      "note": "#probability. 옛 e29dd6e7(id 가 root-embedding 커밋 메시지에 남아 새 id 로 다시 넣는다). Root 매장과 Rost 의 최적성, Rost 매장은 root-embedding 으로 닫았다. 남은 후보: 모형에 의존하지 않는 가격 한계(Hobson), martingale 최적 수송(Beiglböck–Henry-Labordère–Penkner). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-07T04:53:35.158Z",
-      "seq": 3709
-    },
-    {
-      "id": "74c025df",
-      "title": "burkholder-function 의 후속",
-      "priority": 10,
-      "note": "#probability #analysis. burkholder-function 을 burkholder-davis-gundy-inequality 아래 리프로 달았다. 후보: 차등 종속(differential subordination)과 직교 martingale 의 날카로운 상수(Bañuelos–Wang), Beurling 변환과 Iwaniec 추측(quasiconformal-maps 활용 쪽). 12.5 단계 검색 먼저, 출처 확인 먼저.",
-      "createdAt": "2026-12-07T08:48:51.639Z",
-      "seq": 3713
-    },
-    {
       "id": "cfaadef4",
       "title": "협력 게임과 망 형성 축의 후속 (2026-12-07 둘)",
       "priority": 10,
@@ -4532,44 +4508,12 @@
       "seq": 3743
     },
     {
-      "id": "aa149cde",
-      "title": "표본조사 축의 후속: 이중 표집(double sampling)",
+      "id": "84f10134",
+      "title": "nuclear-operators 의 남은 후속: Johnson–König–Maurey–Retherford 고윳값 정리",
       "priority": 10,
-      "note": "#statistics. 옛 374b4a60(id 가 calibration-estimator 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 교정 추정량(calibration-estimator, 부모 ratio-estimator 와 lagrange-multipliers)을 썼다. 남은 후보: 보조 변수 합계를 모를 때 큰 일차 표본으로 어림하는 이중 표집(double sampling, two-phase sampling). 부모 후보 ratio-estimator. 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-10T00:38:31.747Z",
-      "seq": 3758
-    },
-    {
-      "id": "89f66ae2",
-      "title": "exp3 보강 판단: EXP3.P 와 EXP4 를 절로 넣을지",
-      "priority": 10,
-      "note": "#optimization #machine_learning. 옛 b097ece8(id 가 adaptive-regret 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 adaptive-regret(부모 fixed-share)을 썼다. 남은 것: EXP3.P(높은 확률 후회)와 EXP4(조언자가 있는 슬롯머신)는 exp3 문서의 절로 충분한지 판단. 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-10T00:51:38.475Z",
-      "seq": 3762
-    },
-    {
-      "id": "41d86270",
-      "title": "nuclear-operators 의 남은 후속: 단사 텐서곱, Johnson–König–Maurey–Retherford 고윳값 정리",
-      "priority": 10,
-      "note": "#functional_analysis #analysis. 옛 5fb05580(id 가 nuclear-spaces 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 nuclear-spaces(부모 nuclear-operators, characteristic-functions)를 썼다. 남은 후보: 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 표현(grothendieck-inequality 보강), JKMR 고윳값 정리(출처 확인 먼저). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-10T00:54:07.267Z",
-      "seq": 3763
-    },
-    {
-      "id": "221abfed",
-      "title": "backward-sdes 의 남은 후속: 2차 증가 생성자의 BSDE",
-      "priority": 10,
-      "note": "#probability #analysis. 옛 b00d62a0(id 가 reflected-bsdes 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 reflected-bsdes(부모 backward-sdes, american-options)를 썼다. 남은 후보: 2차 증가 생성자의 BSDE(Kobylanski 2000, 출처 확인 먼저), 부모 backward-sdes. 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-10T00:57:23.680Z",
-      "seq": 3764
-    },
-    {
-      "id": "9694c887",
-      "title": "schauder-fixed-point 와 dugundji-extension-theorem 의 연결 보강",
-      "priority": 10,
-      "note": "#functional_analysis #topology. 옛 f791e916(id 가 contiguity 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 contiguity 를 쓰고 남은 후보를 확인했다. Krein–Šmulian 은 krein-smulian-theorem, Lepski 는 lepski-method, Fano 부등식은 channel-coding 의 절로 이미 있다. 남은 것: Schauder 고정점 정리와 Dugundji 확장 정리의 연결 보강(두 문서 사이의 본문 링크나 간선 판단). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-10T00:59:16.824Z",
-      "seq": 3765
+      "note": "#functional_analysis #analysis. 옛 41d86270(id 가 grothendieck-inequality 텐서 노름 보강 커밋 메시지에 남아 새 id 로 다시 넣는다). 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 꼴은 2026-12-10 회차에 grothendieck-inequality 의 '텐서 노름 꼴' 절로 넣었다(사영 노름과 gamma2). 남은 것: JKMR 고윳값 정리(핵 작용소와 p-합 작용소의 고윳값 합산성), 출처 확인 먼저. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-10T08:45:53.055Z",
+      "seq": 3770
     },
     {
       "id": "dfb3e493",
