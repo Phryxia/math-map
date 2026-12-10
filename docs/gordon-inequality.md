@@ -112,6 +112,6 @@ $S$ 가 $k$ 차원 부분공간과 단위구면의 교집합이면 조건은 $a_
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [통계적 차원](statistical-dimension.md)
 
 #probability #analysis #statistics
