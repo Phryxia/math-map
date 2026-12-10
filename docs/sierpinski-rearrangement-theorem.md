@@ -63,4 +63,4 @@ $c=-\infty$ 이면 $k$ 번째로 바꾸는 기준을 $c$ 대신 $-k$ 로 잡는�
 
 아직 연결한 문서가 없다.
 
-#analysis
+#analysis #combinatorics #theorem
