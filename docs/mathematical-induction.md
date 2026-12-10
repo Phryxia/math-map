@@ -96,5 +96,6 @@ $$
 
 - [Collatz 추측](collatz-conjecture.md)
 - [Josephus 문제](josephus-problem.md)
+- [하노이의 탑](tower-of-hanoi.md)
 
 #logic #foundations #combinatorics

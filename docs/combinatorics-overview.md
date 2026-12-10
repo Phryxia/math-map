@@ -46,6 +46,7 @@ graph TD
 - [Thue–Morse 수열](thue-morse-sequence.md): 이진 숫자 합의 짝홀로 정한 0 과 1 의 수열, 겹침과 세제곱이 없다는 Thue 정리, 세 글자의 제곱 없는 수열, 거듭제곱 합을 맞추는 Prouhet 분할, 2-자동 수열과 Mahler 의 초월성
 - [비둘기집 원리](pigeonhole-principle.md): 상자보다 물건이 많으면 두 개가 같은 상자에 들어간다
 - [Josephus 문제](josephus-problem.md): 원에서 k 번째 사람을 차례로 뺄 때 남는 자리, 절반 크기 원으로 줄이는 점화식과 이진법 한 자리 회전
+- [하노이의 탑](tower-of-hanoi.md): 기둥 세 개로 원판 탑을 옮기는 최소 횟수 2ⁿ − 1, 가장 큰 원판이 움직이는 순간으로 쪼개는 점화식, 수마다 움직이는 원판과 Gray 부호, 네 기둥의 Frame–Stewart 알고리즘
 - [생성함수](generating-functions.md): 수열을 멱급수의 계수로 두어 점화식을 함수의 식으로 바꾼다
   - [Catalan 수](catalan-numbers.md): 괄호 배열, 이진트리, 다각형의 삼각분할을 한꺼번에 세는 수열
   - [Lagrange 반전 공식](lagrange-inversion.md): $w=z\varphi(w)$ 의 해의 계수를 $\varphi$ 의 거듭제곱에서 읽는 공식
