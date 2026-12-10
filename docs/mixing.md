@@ -58,7 +58,7 @@ $$
 
 수렴하는 수열의 Cesàro 평균은 같은 값으로 수렴하므로 첫 함의가 나온다. 평균의 절댓값은 절댓값의 평균 이하이므로 둘째 함의가 나온다.
 
-무리수 회전은 에르고딕이지만 약혼합이 아니다. 직관 절의 겹침이 $0$ 과 $1/2$ 를 오가므로 절댓값의 평균이 $0$ 으로 가지 않는다. 약혼합이면서 강혼합이 아닌 변환으로 Chacón 변환(Chacón transformation)이 있고, 구간을 자르고 쌓는(cutting and stacking) 구성으로 만든다.[^1]
+무리수 회전은 에르고딕이지만 약혼합이 아니다. 직관 절의 겹침이 $0$ 과 $1/2$ 를 오가므로 절댓값의 평균이 $0$ 으로 가지 않는다. 약혼합이면서 강혼합이 아닌 변환으로 [Chacón 변환](chacon-transformation.md)이 있고, 구간을 자르고 쌓는(cutting and stacking) 구성으로 만든다.[^1]
 
 ## 스펙트럼 판정
 
@@ -109,5 +109,6 @@ $$
 - [Furstenberg 다중 되돌이 정리](furstenberg-multiple-recurrence.md)
 - [Arnold 고양이 사상](arnold-cat-map.md)
 - [제빵사 사상](bakers-map.md)
+- [Chacón 변환](chacon-transformation.md)
 
 #measure_theory #probability #analysis

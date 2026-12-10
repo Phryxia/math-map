@@ -124,6 +124,7 @@ graph TD
 - [혼합성](mixing.md): 집합이 퍼지는 속도로 재는 강혼합과 약혼합, 에르고딕성과의 위계, 스펙트럼 판정
   - [Furstenberg 다중 되돌이 정리](furstenberg-multiple-recurrence.md): 간격이 같은 k+1 개의 이동이 함께 겹치는 되돌이, 대응 원리로 얻는 양의 밀도를 갖는 정수 집합 안의 등차수열, 약혼합과 콤팩트 확대의 구조 정리
   - [Arnold 고양이 사상](arnold-cat-map.md): 원환면의 점 (x, y) 를 (2x+y, x+y) 의 소수 부분으로 보내는 사상, 고윳값 φ² 과 φ⁻² 의 늘이기와 줄이기, Fourier 계수로 보이는 강혼합, 유리수 점과 같은 주기점, Pisano 주기로 정해지는 화소 그림의 주기
+  - [Chacón 변환](chacon-transformation.md): 탑을 세 조각으로 잘라 가운데 뒤에 새 층 하나를 끼워 쌓는 구성, 높이 hₙ 걸음마다 집합의 1/3 이 돌아와 강혼합이 아님, hₙ 과 hₙ+1 의 두 귀환으로 고윳값을 배제한 약혼합
   - [제빵사 사상](bakers-map.md): 정사각형을 가로로 두 배 늘이고 세로로 절반 줄여 오른쪽 절반을 위에 쌓는 사상, 이진 자리 옮기기로 보이는 양쪽 동전 던지기 이동과의 동형, 강혼합과 엔트로피 log 2, 두 배 사상의 자연 확장
 - [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md): 걸음마다 만들어지는 정보량, 생성분할 정리와 Ornstein 정리
   - [Bernoulli 이동](bernoulli-shift.md): 독립 시행 기록을 한 칸 당기는 변환, 엔트로피 −Σ pᵢ log pᵢ, 엔트로피가 같으면 동형이라는 Ornstein 정리와 Meshalkin 의 주사위 예, 원환면 자기동형사상과 혼합하는 유한 상태 연쇄의 Bernoulli 성, Sinai 인자 정리

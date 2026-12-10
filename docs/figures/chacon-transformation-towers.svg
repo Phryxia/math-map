@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250">
+<rect x="0" y="0" width="560" height="250" fill="#ffffff"/>
+<rect x="20" y="200" width="180" height="12" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<line x1="80" y1="194" x2="80" y2="218" stroke="#222222" stroke-dasharray="3,2"/><line x1="140" y1="194" x2="140" y2="218" stroke="#222222" stroke-dasharray="3,2"/>
+<text x="50" y="236" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#222222">L</text>
+<text x="110" y="236" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#222222">M</text>
+<text x="170" y="236" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#222222">R</text>
+<text x="110" y="30" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#222222">C₀</text>
+<line x1="210" y1="190" x2="240" y2="190" stroke="#222222" stroke-width="1.5"/><polygon points="240,185 248,190 240,195" fill="#222222"/>
+<rect x="260" y="200" width="60" height="12" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<text x="332" y="210" font-family="sans-serif" font-size="12" fill="#222222">L</text>
+<rect x="260" y="184" width="60" height="12" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<text x="332" y="194" font-family="sans-serif" font-size="12" fill="#222222">M</text>
+<rect x="260" y="168" width="60" height="12" fill="#f0c040" stroke="#222222" stroke-width="1"/>
+<text x="332" y="178" font-family="sans-serif" font-size="12" fill="#222222">S</text>
+<rect x="260" y="152" width="60" height="12" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<text x="332" y="162" font-family="sans-serif" font-size="12" fill="#222222">R</text>
+<text x="290" y="30" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#222222">C₁</text>
+<line x1="360" y1="190" x2="390" y2="190" stroke="#222222" stroke-width="1.5"/><polygon points="390,185 398,190 390,195" fill="#222222"/>
+<rect x="430" y="200" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="187" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="174" width="20" height="10" fill="#f0c040" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="161" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="148" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="135" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="122" width="20" height="10" fill="#f0c040" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="109" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="96" width="20" height="10" fill="#d9822b" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="83" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="70" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="57" width="20" height="10" fill="#f0c040" stroke="#222222" stroke-width="1"/>
+<rect x="430" y="44" width="20" height="10" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<text x="440" y="18" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#222222">C₂</text>
+<path d="M456 210 h8 v-49 h-8" fill="none" stroke="#222222"/><path d="M456 158 h8 v-49 h-8" fill="none" stroke="#222222"/><path d="M456 93 h8 v-49 h-8" fill="none" stroke="#222222"/>
+<text x="470" y="190" font-family="sans-serif" font-size="12" fill="#222222">1</text><text x="470" y="138" font-family="sans-serif" font-size="12" fill="#222222">2</text><text x="470" y="73" font-family="sans-serif" font-size="12" fill="#222222">3</text>
+</svg>
