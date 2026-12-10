@@ -122,15 +122,9 @@ $$
 
 ## Gibbs 현상
 
-도약 불연속 근처에서 부분합은 함수를 일정 비율만큼 초과한다. 이것을 [Gibbs 현상](gibbs-phenomenon.md)이라 한다. 도약 크기를 $1$ 로 두면, 초과분의 극한은 $N$ 을 키워도 줄지 않고 다음 상수로 수렴한다[^2].
+도약 불연속 근처에서 부분합은 도약 크기의 약 $9$ 퍼센트만큼 함수를 넘어서고, 이 초과분은 $N$ 을 키워도 줄지 않는다. 이것이 [Gibbs 현상](gibbs-phenomenon.md)이다. 초과가 일어나는 위치는 불연속점으로 다가가므로 $L^2$ 수렴과 모순되지 않는다.
 
-$$
-\frac{1}{\pi}\int_{0}^{\pi} \frac{\sin t}{t}\thinspace dt - \frac{1}{2} \approx 0.0895 .
-$$
-
-약 $9$ 퍼센트의 과도 진동이 남는다. 초과가 일어나는 위치는 불연속점에 점점 가까워지므로 $L^2$ 수렴과 모순되지 않는다. 초과 부분의 넓이는 $0$ 으로 가고 높이는 그대로다.
-
-이 현상은 부분합이라는 절단 방식에서 생기며, Fejér 평균처럼 음이 아닌 핵을 쓰면 사라진다. 신호 처리에서는 [창함수](window-functions.md)(window function)를 곱해 이 진동을 없앤다.
+Fejér 평균처럼 음이 아닌 핵을 쓰면 초과가 사라진다. 신호 처리에서는 [창함수](window-functions.md)(window function)를 곱해 이 진동을 줄인다.
 
 ## 몇 가지 고전적 귀결
 
@@ -164,10 +158,6 @@ $t\gt 0$ 이면 계수가 지수적으로 줄어들므로 해는 즉시 무한�
 
 표본을 유한개만 쓰면 적분이 유한합이 되고, 그것이 [이산 Fourier 변환](fourier.md)이다. 실제 계산은 이 유한 버전과 [고속 Fourier 변환](fft.md)(fast Fourier transform, FFT)으로 한다. 주기함수를 [멱급수](power-series.md)로 전개하는 경우와는 다르다. 멱급수는 해석적 함수에만 쓸 수 있고 수렴 반경 안에서만 유효하지만, Fourier 급수는 매끄럽지 않은 함수, 불연속 함수에도 적용되며 전 구간에서 평균적으로 수렴한다.
 
-## 사각파의 부분합
-
-사각파의 Fourier 급수는 홀수 차수 sin 항만 남는다. $-1$ 과 $1$ 사이를 오가는 사각파의 부분합은 불연속점 근처에서 Gibbs 현상을 보인다. $L^2$ 오차는 $0$ 으로 가지만 초과분은 약 $0.179$ 에 머문다. 도약 크기 $2$ 로 나누면 앞의 상수 $0.0895$ 가 나온다.
-
 ## 다른 방향의 확장
 
 - 비주기 함수에는 [Fourier 변환](fourier-transform.md), 격자 위에서는 [Poisson 합 공식](poisson-summation.md)이 대응한다.
@@ -175,8 +165,6 @@ $t\gt 0$ 이면 계수가 지수적으로 줄어들므로 해는 즉시 무한�
 - 계수 자체를 다루는 조화해석은 [정칙함수](holomorphic-functions.md)와도 만난다. 단위원 위의 Fourier 급수에서 음의 지수를 버리면 원판 위의 정칙함수가 된다.
 
 [^1]: Wikipedia, "Carleson's theorem", https://en.wikipedia.org/wiki/Carleson%27s_theorem
-[^2]: Wikipedia, "Gibbs phenomenon", https://en.wikipedia.org/wiki/Gibbs_phenomenon
-
 # 연관 문서
 
 ## 선수지식
