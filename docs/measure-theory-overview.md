@@ -121,6 +121,7 @@ graph TD
 - [에르고딕 정리](ergodic-theorem.md): 측도보존변환의 시간평균과 공간평균의 일치, Birkhoff 정리와 von Neumann 정리
 - [혼합성](mixing.md): 집합이 퍼지는 속도로 재는 강혼합과 약혼합, 에르고딕성과의 위계, 스펙트럼 판정
   - [Furstenberg 다중 되돌이 정리](furstenberg-multiple-recurrence.md): 간격이 같은 k+1 개의 이동이 함께 겹치는 되돌이, 대응 원리로 얻는 양의 밀도를 갖는 정수 집합 안의 등차수열, 약혼합과 콤팩트 확대의 구조 정리
+  - [Arnold 고양이 사상](arnold-cat-map.md): 원환면의 점 (x, y) 를 (2x+y, x+y) 의 소수 부분으로 보내는 사상, 고윳값 φ² 과 φ⁻² 의 늘이기와 줄이기, Fourier 계수로 보이는 강혼합, 유리수 점과 같은 주기점, Pisano 주기로 정해지는 화소 그림의 주기
 - [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md): 걸음마다 만들어지는 정보량, 생성분할 정리와 Ornstein 정리
   - [위상 압력](topological-pressure.md): 무게를 준 낱말 합의 증가율, 엔트로피와 퍼텐셜 평균의 합에 대한 변분 원리, 평형 상태와 Gibbs 측도, Ruelle 전이 작용소
 - [Kingman 부분가법 에르고딕 정리](kingman-subadditive-ergodic.md): 부분가법 과정을 n 으로 나눈 값의 거의 모든 점 수렴, 무작위 행렬 곱의 Lyapunov 지수와 최초 통과 침투
