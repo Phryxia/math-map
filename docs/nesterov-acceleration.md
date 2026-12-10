@@ -127,6 +127,6 @@ $Ax=b$ 를 $\frac{1}{2}x^\top Ax-b^\top x$ 의 최소화로 보면 이차함수�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [초과 간격 기법](excessive-gap-technique.md)
 
 #optimization #machine_learning #linear_algebra
