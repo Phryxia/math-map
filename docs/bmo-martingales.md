@@ -52,7 +52,7 @@ $$
 
 $M$ 이 BMO martingale 이면 확률 지수 $\mathcal E(M)\_t=\exp(M_t-\frac12\langle M\rangle_t)$ 는 균등적분가능한 martingale 이다(Kazamaki)[^1].
 
-$\Vert M\Vert\_{\mathrm{BMO}}^2\lt 2$ 이면 John–Nirenberg 부등식에서 $\lambda=\frac12$, $\tau=0$ 으로 Girsanov 정리 문서의 Novikov 조건이 바로 나온다. BMO 노름이 큰 경우는 Kazamaki 가 정지시간으로 구간을 나누어 증명했다. 직관 절의 $N$ 에 작은 상수 $\varepsilon$ 을 곱한 $\varepsilon N$ 은 Novikov 조건을 만족하지만 BMO martingale 이 아니므로, BMO 는 지수 martingale 이 진짜 martingale 이 되는 필요조건이 아니다.
+$\Vert M\Vert\_{\mathrm{BMO}}^2\lt 2$ 이면 John–Nirenberg 부등식에서 $\lambda=\frac12$, $\tau=0$ 으로 Girsanov 정리 문서의 Novikov 조건이 바로 나온다. BMO 노름이 큰 경우까지 포함한 일반 경우는 Kazamaki 가 증명했다. 직관 절의 $N$ 에 작은 상수 $\varepsilon$ 을 곱한 $\varepsilon N$ 은 Novikov 조건을 만족하지만 BMO martingale 이 아니므로, BMO 는 지수 martingale 이 진짜 martingale 이 되는 필요조건이 아니다.
 
 ## 측도변환 아래의 불변성
 
