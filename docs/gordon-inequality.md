@@ -97,7 +97,7 @@ $S$ 가 $k$ 차원 부분공간과 단위구면의 교집합이면 조건은 $a_
 - [압축 센싱](compressed-sensing.md). $\ell_1$ 노름 최소화가 $s$-희소 벡터 $x_0$ 를 정확히 복원하는 것은 측정 행렬의 영공간이 $x_0$ 에서 $\ell_1$ 노름을 줄이는 방향들의 원뿔을 $0$ 에서만 만나는 것과 같다. 이 원뿔과 단위구면의 교집합의 Gauss 폭의 제곱은 $2s\log(n/s)+\tfrac54 s$ 이하이므로, 그물 통과 정리에서 측정 수 $m\ge 2s\log(n/s)+\tfrac54 s+1$ 이면 높은 확률로 복원된다[^4].
 - [Dvoretzky 정리](dvoretzky-theorem.md). Gordon 은 같은 비교로 고차원 볼록체에 거의 원인 단면이 있다는 정리의 차원을 $c\thinspace\varepsilon^2\log n$ 꼴로 얻었다[^1].
 - 무작위 행렬의 조건수. 가장 큰 특이값과 가장 작은 특이값의 한계를 합치면 $m\times n$ Gauss 행렬의 조건수가 평균적으로 $(\sqrt m+\sqrt n)/(\sqrt m-\sqrt n)$ 정도다. [Marchenko–Pastur 법칙](marchenko-pastur.md)의 지지 구간의 끝점과 같은 값이다.
-- 볼록 최적화의 정확한 성능. 볼록 Gauss 최소최대 정리(convex Gaussian min-max theorem)는 집합이 볼록일 때 Gordon 부등식의 반대 방향도 성립함을 보이고, 정규분포 측정을 쓴 정규화 회귀의 오차를 계산하는 데 쓰인다. 원래 문제의 최소최대를 변수가 몇 개뿐인 문제로 바꾸어 오차의 극한값을 구한다.
+- 볼록 최적화의 정확한 성능. [볼록 Gauss 최소최대 정리](convex-gaussian-min-max-theorem.md)는 집합이 볼록일 때 Gordon 부등식의 반대 방향도 성립함을 보이고, 정규분포 측정을 쓴 정규화 회귀의 오차를 계산하는 데 쓰인다. 원래 문제의 최소최대를 변수가 몇 개뿐인 문제로 바꾸어 오차의 극한값을 구한다.
 
 [^1]: Y. Gordon, "Some inequalities for Gaussian processes and applications", Israel Journal of Mathematics 50 (1985), 265–289.
 [^2]: K. R. Davidson, S. J. Szarek, "Local operator theory, random matrices and Banach spaces", Handbook of the Geometry of Banach Spaces I (2001), 317–366.
@@ -113,5 +113,6 @@ $S$ 가 $k$ 차원 부분공간과 단위구면의 교집합이면 조건은 $a_
 ## 더 알아보기
 
 - [통계적 차원](statistical-dimension.md)
+- [볼록 Gauss 최소최대 정리](convex-gaussian-min-max-theorem.md)
 
 #probability #analysis #statistics

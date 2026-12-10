@@ -149,6 +149,7 @@ graph TD
   - [Slepian 보조정리](slepian-lemma.md): 분산이 같으면 상관이 작은 정규분포 벡터의 최댓값이 더 크다는 비교, Sudakov–Fernique 부등식과 Gauss 보간, 덮개수로 쓴 Sudakov 하한, Gauss 행렬 노름의 √m + √n
     - [Gordon 부등식](gordon-inequality.md): 행마다 최댓값을 취한 뒤 최솟값을 취한 정규분포 양의 비교, 가장 작은 특이값의 평균 √m−√n 이상, Gauss 폭과 그물 통과 정리, 압축 센싱의 측정 수
       - [통계적 차원](statistical-dimension.md): 표준정규 벡터를 원뿔에 사영한 길이 제곱의 평균, 무작위 방정식의 음 아닌 해에 대한 Wendel 확률과 n/2, 원뿔 내재 부피와 Crofton 공식, 근사 운동학 공식의 상전이, 하강 원뿔과 ℓ₁ 복원의 측정 수
+        - [볼록 Gauss 최소최대 정리](convex-gaussian-min-max-theorem.md): 정규 행렬이 든 볼록 최소최대 문제를 정규 벡터 둘의 보조 문제로 바꾸는 비교, Gordon 부등식에서 오는 한쪽과 볼록성에서 오는 반대쪽, 최소제곱 오차 σ²n/(m−n), 해의 위치, 일반화 LASSO 오차 δ/(m−δ)
 - [Hellinger 거리](hellinger-distance.md): 확률의 제곱근 벡터 사이의 거리, 곱분포에서 곱이 되는 Bhattacharyya 계수, 전변동거리를 위아래로 누르는 부등식과 n 번 관찰의 표본 수, KL divergence 와 Fisher 정보와의 관계
 
 ## 조건부 구조와 이산시간 확률과정
