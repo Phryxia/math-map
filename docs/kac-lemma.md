@@ -87,6 +87,6 @@ $T\_A$ 는 $A$ 위의 정규화한 측도 $\mu(\cdot)/\mu(A)$ 를 보존하고, 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Rokhlin 보조정리](rokhlin-lemma.md)
 
 #measure_theory #probability #information_theory
