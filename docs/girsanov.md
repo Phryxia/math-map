@@ -138,5 +138,6 @@ $\Phi$ 가 유럽형 콜의 지급이면 이 기댓값이 닫힌 꼴로 계산�
 ## 더 알아보기
 
 - [Feynman–Kac 공식](feynman-kac.md)
+- [BMO martingale](bmo-martingales.md)
 
 #probability #measure_theory #analysis

@@ -62,7 +62,7 @@ $$
 \sup_\tau\Bigl\Vert\mathbb E\Bigl\lbrack\int_\tau^T\vert Z_s\vert^2\thinspace ds\Bigm\vert\mathcal F_\tau\Bigr\rbrack\Bigr\Vert_\infty\lt\infty
 $$
 
-상한은 모든 정지시간 $\tau\le T$ 에 걸친다. 곧 $\int Z\thinspace dW$ 는 BMO martingale 이다. $e^{\beta Y}$ 에 Itô 공식을 쓰고 $\beta$ 를 $C$ 보다 크게 잡으면 $\vert Z\vert^2$ 의 계수가 생성자의 몫을 빼고도 양수로 남아 이 부등식이 나온다.
+상한은 모든 정지시간 $\tau\le T$ 에 걸친다. 곧 $\int Z\thinspace dW$ 는 [BMO martingale](bmo-martingales.md)이다. $e^{\beta Y}$ 에 Itô 공식을 쓰고 $\beta$ 를 $C$ 보다 크게 잡으면 $\vert Z\vert^2$ 의 계수가 생성자의 몫을 빼고도 양수로 남아 이 부등식이 나온다.
 
 ## 유계가 아닌 끝값
 
