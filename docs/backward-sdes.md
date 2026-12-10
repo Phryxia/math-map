@@ -80,6 +80,6 @@ $$\partial_tu+\mathcal Lu+f\bigl(t,x,u,\sigma^{\mathsf T}\nabla u\bigr)=0$$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [반사 후방 확률미분방정식](reflected-bsdes.md)
 
 #probability #analysis #optimization

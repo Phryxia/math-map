@@ -124,6 +124,6 @@ function americanBinomial(S0, u, d, R, n, payoff) {
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [반사 후방 확률미분방정식](reflected-bsdes.md)
 
 #probability #optimization
