@@ -349,6 +349,7 @@ graph TD
 먼저 읽을 갈래: 멱급수와 점근해석. 먼저 읽을 것: [Hilbert 공간](hilbert-spaces.md)(함수해석 개관), [Phragmén–Lindelöf 원리](phragmen-lindelof.md)(복소해석 개관). 시작 문서: [Fourier 급수](fourier-series.md).
 
 - [Fourier 급수](fourier-series.md): 직교계 전개와 $L^2$ 수렴
+  - [Gibbs 현상](gibbs-phenomenon.md): 도약 옆에서 부분합이 도약 크기의 약 9 퍼센트만큼 넘치는 것, 사인 적분으로 정해지는 극한 모양, 부분합 평균과 Lanczos 시그마 인자
   - [Fejér 핵](fejer-kernel.md): 부분합의 Cesàro 평균이 쓰는 음이 아닌 핵, Fejér 정리와 Gibbs 현상의 부재
   - [Lobachevsky 함수](lobachevsky-function.md): Fourier 급수가 쌍곡 부피를 계산한다
 - [Wirtinger 부등식](wirtinger-inequality.md): 평균이 $0$ 인 주기함수를 도함수의 $L^2$ 노름으로 누르는 부등식, 최적 상수와 등호 조건

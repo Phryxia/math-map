@@ -122,7 +122,7 @@ $$
 
 ## Gibbs 현상
 
-도약 불연속 근처에서 부분합은 함수를 일정 비율만큼 초과한다. 이것을 Gibbs 현상(Gibbs phenomenon)이라 한다. 도약 크기를 $1$ 로 두면, 초과분의 극한은 $N$ 을 키워도 줄지 않고 다음 상수로 수렴한다[^2].
+도약 불연속 근처에서 부분합은 함수를 일정 비율만큼 초과한다. 이것을 [Gibbs 현상](gibbs-phenomenon.md)이라 한다. 도약 크기를 $1$ 로 두면, 초과분의 극한은 $N$ 을 키워도 줄지 않고 다음 상수로 수렴한다[^2].
 
 $$
 \frac{1}{\pi}\int_{0}^{\pi} \frac{\sin t}{t}\thinspace dt - \frac{1}{2} \approx 0.0895 .
@@ -188,6 +188,7 @@ $t\gt 0$ 이면 계수가 지수적으로 줄어들므로 해는 즉시 무한�
 
 ### 수렴과 부등식
 
+- [Gibbs 현상](gibbs-phenomenon.md)
 - [Fejér 핵](fejer-kernel.md)
 - [Wirtinger 부등식](wirtinger-inequality.md)
 
