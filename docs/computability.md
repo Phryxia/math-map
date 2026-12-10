@@ -104,6 +104,7 @@ $A$ 의 입력을 $B$ 의 입력으로 바꾸는 계산 가능한 함수 $f$ 가
 ### 계산 모형
 
 - [영역 이론](domain-theory.md)
+- [세포 자동자](cellular-automata.md)
 - [유한 오토마타](finite-automata.md)
 - [재귀함수](recursive-functions.md)
 - [Lambda calculus](lambda-calculus.md)

@@ -62,7 +62,7 @@ $\theta(p\_c)=0$ 이다. C. Bezuidenhout 와 G. Grimmett 가 [접촉 과정](con
 
 - 흡수 상태가 있는 상전이. 젖은 점이 모두 사라진 상태에서는 다시 젖지 않으므로, 감염병의 소멸, 촉매 반응의 멈춤, 난류가 층류로 돌아가는 현상처럼 한번 들어가면 나오지 않는 상태가 있는 계의 모형이다. 이런 계들이 임계점 근처에서 같은 지수를 갖는다는 Janssen–Grassberger 추측(Janssen–Grassberger conjecture)의 기준 모형이다.
 - 시간에 따른 연결. 시간 순서로만 이어지는 통신망이나 전염 경로에서, 한 지점의 정보가 끝없이 전해질 확률을 이 모형의 $\theta(p)$ 로 계산한다.
-- 1 차원 세포 자동자의 확률판. 각 칸이 이웃 두 칸의 이전 상태로 다음 상태를 정하는 확률적 세포 자동자의 생존 문제가 방향 있는 침투다.
+- 1 차원 [세포 자동자](cellular-automata.md)의 확률판. 각 칸이 이웃 두 칸의 이전 상태로 다음 상태를 정하는 확률적 세포 자동자의 생존 문제가 방향 있는 침투다.
 
 [^1]: R. Durrett, "Oriented percolation in two dimensions", *The Annals of Probability* 12 (1984), 999–1040.
 [^2]: C. Bezuidenhout, G. Grimmett, "The critical contact process dies out", *The Annals of Probability* 18 (1990), 1462–1482.
