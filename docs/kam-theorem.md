@@ -88,5 +88,6 @@ $n=1$ 에서는 $\tau\gt 0$ 이고, 조건은 [무리수](irrational-numbers.md)
 ## 더 알아보기
 
 - [Nekhoroshev 추정](nekhoroshev-estimate.md)
+- [Chirikov 표준 사상](standard-map.md)
 
 #differential_geometry #analysis #number_theory

@@ -97,6 +97,6 @@ Herman 은 같은 논문에서 해석적 미분동형사상의 해석적 공액�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Chirikov 표준 사상](standard-map.md)
 
 #analysis #topology #measure_theory #number_theory
