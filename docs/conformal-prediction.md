@@ -98,6 +98,7 @@ $$
 
 ## 더 알아보기
 
+- [Mondrian 등각 예측](mondrian-conformal-prediction.md)
 - [등각 위험 통제](conformal-risk-control.md)
 
 #statistics #machine_learning #probability
