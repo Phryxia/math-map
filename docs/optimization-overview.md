@@ -205,6 +205,7 @@ graph TD
 - [상관균형](correlated-equilibrium.md): 공통 신호를 보고 행동을 고르는 균형, 선형계획 표현과 후회 최소화의 수렴
   - [곱셈 가중치 절차](multiplicative-weights.md): 누적 손실의 지수로 가중치를 두는 온라인 절차, $O(\sqrt{T\log n})$ 후회 상한과 선형계획 근사해
     - [Fixed Share](fixed-share.md): 매 회 가중치의 일부를 고르게 나누어 최선의 조언자가 바뀌어도 따라가는 규칙, 전환하는 비교 대상과 추적 후회, Markov 사전분포의 혼합, k 번 전환에 대한 후회 상한
+      - [적응 후회](adaptive-regret.md): 모든 연속 구간에서 그 구간의 최선 조언자와 견준 후회의 최댓값, 공유 단계에서 오는 Fixed Share 의 구간 후회, 추적 후회와의 관계, 기초 알고리즘을 여러 번 시작하는 Follow the Leading History, 길이 τ 인 구간마다 √(τ log T) 인 강한 적응
     - [섭동된 선도자 따르기](follow-the-perturbed-leader.md): 손실 합에 무작위 섭동을 더한 뒤 최솟값을 고르는 규칙, 선도자 되기 보조정리와 Kalai–Vempala 의 √T 후회, Gumbel 섭동과 Hedge 의 일치, 선형 최소화 신탁만 쓰는 온라인 최단경로
     - [집계 알고리즘](aggregating-algorithm.md): 예보자들의 손실 지수로 가중치를 두고 섞은 손실을 넘지 않는 예측을 고르는 규칙, 혼합 가능성과 대입 함수, 회차 수와 무관한 ln n/η 후회, 로그 손실과 제곱 손실, 지수 오목성과의 관계
       - [Vovk–Azoury–Warmuth 예측자](vovk-azoury-warmuth.md): 이번 입력의 답을 0 으로 놓고 푼 능형회귀로 내는 온라인 선형 예측, 답의 범위만으로 정해지는 d ln T 규모의 후회 상한, 정규 사전분포의 집계 알고리즘

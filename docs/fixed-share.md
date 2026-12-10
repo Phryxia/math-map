@@ -72,7 +72,7 @@ Hedge 로 같은 비교 대상을 상대하면 직관 절처럼 $T$ 에 비례�
 # 활용
 
 - 비정상 환경의 예측. 가장 좋은 예측 모형이 시기마다 바뀌는 수요 예측, 망 부하 예측에서 여러 모형의 가중 평균을 낸다.
-- 적응 후회. 모든 구간 $\lbrack r,s\rbrack$ 에서 그 구간의 최선 조언자와 견준 후회를 작게 하는 문제를 적응 후회(adaptive regret)라 하고, Fixed Share 가 그 상한을 준다.
+- [적응 후회](adaptive-regret.md). 모든 구간 $\lbrack r,s\rbrack$ 에서 그 구간의 최선 조언자와 견준 후회를 작게 하는 문제이고, Fixed Share 가 그 상한을 준다.
 - 캐시 교체와 자원 배분. 어느 정책이 좋은지가 작업 부하에 따라 바뀔 때 정책들을 조언자로 두고 쓴다.
 
 [^1]: M. Herbster, M. K. Warmuth, "Tracking the best expert", Machine Learning 32 (1998), 151–178, https://doi.org/10.1023/A:1007424614876
@@ -86,6 +86,6 @@ Hedge 로 같은 비교 대상을 상대하면 직관 절처럼 $T$ 에 비례�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [적응 후회](adaptive-regret.md)
 
 #optimization #machine_learning #algorithms
