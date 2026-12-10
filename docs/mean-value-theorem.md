@@ -118,10 +118,19 @@ $u=f(b)-f(a)$ 로 두고 실숫값 함수 $\varphi(t)=\langle u,f(t)\rangle$ 에
 
 ## 더 알아보기
 
+### 극한과 근사
+
 - [L'Hôpital 법칙](lhopital-rule.md)
 - [Taylor 정리](taylor-theorem.md)
-- [Schwarz 정리](schwarz-theorem.md)
 - [다항식 보간](polynomial-interpolation.md)
+
+### 근과 고정점
+
 - [Descartes 부호 법칙](descartes-rule-of-signs.md)
+- [로지스틱 사상](logistic-map.md)
+
+### 여러 변수
+
+- [Schwarz 정리](schwarz-theorem.md)
 
 #analysis #optimization

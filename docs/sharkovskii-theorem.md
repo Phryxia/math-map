@@ -59,7 +59,7 @@ $I\subseteq\mathbb R$ 가 구간이고 $f:I\to I$ 가 연속일 때, $f$ 가 주
 
 # 활용
 
-- [분기 이론](bifurcation-theory.md)의 주기 배가. 매개변수에 따라 바뀌는 구간 사상에서 주기 $1,2,4,8,\dots$ 의 궤도가 차례로 생기는 것은 Sharkovskii 순서의 끝부분을 거꾸로 거슬러 올라가는 것이다. 로지스틱 사상(logistic map) $x\mapsto rx(1-x)$ 는 $r=1+\sqrt 8$ 에서 주기 $3$ 의 궤도가 생기고, 그 뒤로는 모든 주기가 있다.
+- [분기 이론](bifurcation-theory.md)의 주기 배가. 매개변수에 따라 바뀌는 구간 사상에서 주기 $1,2,4,8,\dots$ 의 궤도가 차례로 생기는 것은 Sharkovskii 순서의 끝부분을 거꾸로 거슬러 올라가는 것이다. [로지스틱 사상](logistic-map.md) $x\mapsto rx(1-x)$ 는 $r=1+\sqrt 8$ 에서 주기 $3$ 의 궤도가 생기고, 그 뒤로는 모든 주기가 있다.
 - 주기점의 존재 판정. 수치 계산에서 주기 $3$ 의 궤도 하나를 찾으면 모든 주기의 궤도가 있다는 결론이 계산 없이 나온다.
 
 [^1]: A. N. Sharkovskii, "Coexistence of cycles of a continuous map of the line into itself", Ukrainskii Matematicheskii Zhurnal 16 (1964), 61–71.
@@ -73,6 +73,6 @@ $I\subseteq\mathbb R$ 가 구간이고 $f:I\to I$ 가 연속일 때, $f$ 가 주
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [로지스틱 사상](logistic-map.md)
 
 #analysis #topology
