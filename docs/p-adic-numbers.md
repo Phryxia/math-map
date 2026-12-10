@@ -183,6 +183,7 @@ $\mathbb R$ 와 $\mathbb Q_p$ 는 $\mathbb Q$ 의 완비화로서 대등하다. 
 
 ### 동역학
 
+- [오도미터](odometer.md)
 - [2 진 정수 위의 Collatz 함수](collatz-2-adic.md)
 
 #number_theory #analysis #field_theory
