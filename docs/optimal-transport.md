@@ -177,11 +177,23 @@ WGAN 은 판별자를 1-Lipschitz 로 제한해 $W_1$ 의 쌍대해를 근사하
 
 ## 더 알아보기
 
+### 거리와 부등식
+
 - [전변동거리](total-variation-distance.md)
-- [흐름 정합](flow-matching.md)
+- [Talagrand 수송 부등식](talagrand-transport-inequality.md)
+
+### 계산
+
 - [반이산 최적 수송](semi-discrete-optimal-transport.md)
 - [Sinkhorn 알고리즘](sinkhorn.md)
+
+### 흐름과 생성 모형
+
 - [Wasserstein 기울기 흐름](wasserstein-gradient-flow.md)
-- [Talagrand 수송 부등식](talagrand-transport-inequality.md)
+- [흐름 정합](flow-matching.md)
+
+### 제약이 더해진 수송
+
+- [Martingale 최적 수송](martingale-optimal-transport.md)
 
 #optimization #probability #measure_theory #machine_learning

@@ -73,7 +73,7 @@ $X\le_{\mathrm{cx}}Y$ 이면 $u(x)=-x^2$ 을 넣어 $\mathrm{Var}(X)\le\mathrm{V
 - 자산 선택. [기대효용](expected-utility.md)을 따르는 투자자가 효용함수를 모르는 채 고를 수 있는 포트폴리오의 범위를 2차 확률 지배로 줄인다.
 - 보험과 계약. 위험 회피 계수가 다른 사람들이 모두 같은 보험을 선호하는지를 볼록 순서로 판정한다.
 - 불평등 측정. 소득 분포의 Lorenz 곡선 비교는 같은 평균의 소득 분포 사이의 볼록 순서와 같다.
-- 확률 과정의 비교. Martingale 의 시각별 분포는 볼록 순서로 증가한다. 그래서 옵션 가격에서 만기가 다른 콜옵션 가격들이 martingale 모형과 맞는지를 이 순서로 판정한다.
+- 확률 과정의 비교. Martingale 의 시각별 분포는 볼록 순서로 증가한다. 그래서 옵션 가격에서 만기가 다른 콜옵션 가격들이 martingale 모형과 맞는지를 이 순서로 판정한다. 맞는 모형들 전체에 걸쳐 다른 옵션의 가격 범위를 구하는 문제가 [Martingale 최적 수송](martingale-optimal-transport.md)이다.
 
 [^1]: J. Hadar, W. R. Russell, "Rules for ordering uncertain prospects", American Economic Review 59 (1969), 25–34
 [^2]: G. Hanoch, H. Levy, "The efficiency analysis of choices involving risk", The Review of Economic Studies 36 (1969), 335–346, https://doi.org/10.2307/2296431
@@ -89,6 +89,6 @@ $X\le_{\mathrm{cx}}Y$ 이면 $u(x)=-x^2$ 을 넣어 $\mathrm{Var}(X)\le\mathrm{V
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Martingale 최적 수송](martingale-optimal-transport.md)
 
 #probability #optimization #statistics

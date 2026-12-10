@@ -199,4 +199,8 @@ $$
 
 - [Brown 운동](brownian-motion.md)
 
+### 주변분포가 정해진 결합
+
+- [Martingale 최적 수송](martingale-optimal-transport.md)
+
 #probability #measure_theory #statistics
