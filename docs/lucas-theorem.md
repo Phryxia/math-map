@@ -42,7 +42,7 @@ $p$ 진 전개가 유일하고 $j\le m_i\lt p$ 이므로, 오른쪽에서 $x^n$ 
 
 ## 법 2 의 홀짝
 
-$p=2$ 이면 자릿수의 이항계수는 $\binom 00=\binom 10=\binom 11=1$, $\binom 01=0$ 뿐이다. 따라서 $\binom mn$ 이 홀수인 것은 $n$ 의 이진 자릿수 가운데 $1$ 인 자리가 모두 $m$ 에서도 $1$ 인 것과 동치다. 비트 연산으로는 $n$ 과 $m$ 의 비트별 논리곱이 $n$ 이다. Pascal 삼각형에서 홀수 칸을 칠하면 Sierpiński 삼각형(Sierpiński triangle)이 나오는 것이 이 성질이다.
+$p=2$ 이면 자릿수의 이항계수는 $\binom 00=\binom 10=\binom 11=1$, $\binom 01=0$ 뿐이다. 따라서 $\binom mn$ 이 홀수인 것은 $n$ 의 이진 자릿수 가운데 $1$ 인 자리가 모두 $m$ 에서도 $1$ 인 것과 동치다. 비트 연산으로는 $n$ 과 $m$ 의 비트별 논리곱이 $n$ 이다. Pascal 삼각형에서 홀수 칸을 칠하면 [Sierpiński 삼각형](sierpinski-triangle.md)이 나오는 것이 이 성질이다.
 
 ## Legendre 공식
 

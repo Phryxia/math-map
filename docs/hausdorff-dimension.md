@@ -105,7 +105,7 @@ $$
 \sum\_{i=1}^m r\_i^s=1
 $$
 
-Cantor 집합은 $m=2$, $r\_i=1/3$ 이므로 $s=\log 2/\log 3$ 이다. Koch 곡선(Koch curve)은 $m=4$, $r\_i=1/3$ 이므로 $\log 4/\log 3$ 이고, Sierpiński 삼각형(Sierpiński triangle)은 $m=3$, $r\_i=1/2$ 이므로 $\log 3/\log 2$ 다. 거의 겹치지 않는다는 조건은 열린집합 조건(open set condition)으로 적는다.
+Cantor 집합은 $m=2$, $r\_i=1/3$ 이므로 $s=\log 2/\log 3$ 이다. Koch 곡선(Koch curve)은 $m=4$, $r\_i=1/3$ 이므로 $\log 4/\log 3$ 이고, [Sierpiński 삼각형](sierpinski-triangle.md)은 $m=3$, $r\_i=1/2$ 이므로 $\log 3/\log 2$ 다. 거의 겹치지 않는다는 조건은 열린집합 조건(open set condition)으로 적는다.
 
 ## 상자 차원과의 비교
 
