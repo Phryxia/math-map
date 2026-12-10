@@ -106,6 +106,7 @@ $\alpha=p/q$ 이면 $A=\bigcup_{k=0}^{q-1}\lbrack k/q, k/q+1/(2q))$ 가 불변�
 
 - [혼합성](mixing.md)
 - [Kingman 부분가법 에르고딕 정리](kingman-subadditive-ergodic.md)
+- [Kac 보조정리](kac-lemma.md)
 
 ### 구체적인 계와 응용
 
