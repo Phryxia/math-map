@@ -54,7 +54,7 @@ $$
 # 활용
 
 - 근사 정리. 측도보존변환 전체에 약위상(weak topology)을 주면, 주어진 비주기 변환과 켤레인 변환들이 비주기 변환 전체에서 조밀하다는 Halmos 켤레 보조정리(Halmos conjugacy lemma)를 Rokhlin 탑으로 증명한다. 비주기 변환을 탑 위의 순환 순열로 근사해 비교한다.
-- 생성분할. 엔트로피가 $\log k$ 보다 작은 에르고딕 변환이 $k$ 개의 조각으로 된 생성분할을 갖는다는 Krieger 생성자 정리(Krieger generator theorem)의 증명은 높은 Rokhlin 탑의 층마다 이름을 붙이는 방법을 쓴다. 생성분할은 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)를 분할 하나로 계산하게 해 주는 분할이다.
+- 생성분할. 엔트로피가 $\log k$ 보다 작은 에르고딕 변환이 $k$ 개의 조각으로 된 생성분할을 갖는다는 [Krieger 생성자 정리](krieger-generator-theorem.md)의 증명은 높은 Rokhlin 탑의 층마다 이름을 붙이는 방법을 쓴다. 생성분할은 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)를 분할 하나로 계산하게 해 주는 분할이다.
 - Ornstein 이론. Bernoulli 이동 사이의 동형을 만들 때 두 변환에 같은 높이의 Rokhlin 탑을 세우고 층 위의 이름을 맞춰 가는 단계가 되풀이된다.
 
 # 연관 문서
@@ -65,6 +65,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Krieger 생성자 정리](krieger-generator-theorem.md)
 
 #measure_theory #probability

@@ -120,7 +120,7 @@ graph TD
 
 - [에르고딕 정리](ergodic-theorem.md): 측도보존변환의 시간평균과 공간평균의 일치, Birkhoff 정리와 von Neumann 정리
 - [Kac 보조정리](kac-lemma.md): 한 집합으로 돌아오는 평균 시간이 그 집합의 측도의 역수라는 정리, 귀환 시간과 유도 변환, 덮기로 보이는 증명, 정상분포의 역수인 상태 귀환 시간과 낱말의 재출현 시간
-  - [Rokhlin 보조정리](rokhlin-lemma.md): 비주기 변환이 나머지가 얼마든지 작은 높이 n 의 탑을 갖는다는 정리, 귀환 시간의 기둥을 n 층씩 끊는 증명, 오도미터의 정확한 탑, 켤레류의 조밀성과 생성분할의 구성
+- [Rokhlin 보조정리](rokhlin-lemma.md): 비주기 변환이 나머지가 얼마든지 작은 높이 n 의 탑을 갖는다는 정리, 귀환 시간의 기둥을 n 층씩 끊는 증명, 오도미터의 정확한 탑, 켤레류의 조밀성과 생성분할의 구성
   - [구간 교환 변환](interval-exchange-transformations.md): 막대를 조각내 순서를 바꿔 붙이는 변환, 기약 순열과 경계점 궤도의 조건, 극소성, 불변측도의 개수 상한, 거의 모든 길이에서의 유일 에르고딕성, 유도 변환으로 얻는 귀납, 강혼합이 아님
   - [오도미터](odometer.md): 2 진 정수에 1 을 더하는 변환, 구간 위의 van der Corput 궤도, 유일 에르고딕성, 2 의 거듭제곱 차수의 1 의 거듭제곱근으로 된 이산 스펙트럼, 엔트로피 0
 - [혼합성](mixing.md): 집합이 퍼지는 속도로 재는 강혼합과 약혼합, 에르고딕성과의 위계, 스펙트럼 판정
@@ -131,6 +131,7 @@ graph TD
 - [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md): 걸음마다 만들어지는 정보량, 생성분할 정리와 Ornstein 정리
   - [Bernoulli 이동](bernoulli-shift.md): 독립 시행 기록을 한 칸 당기는 변환, 엔트로피 −Σ pᵢ log pᵢ, 엔트로피가 같으면 동형이라는 Ornstein 정리와 Meshalkin 의 주사위 예, 원환면 자기동형사상과 혼합하는 유한 상태 연쇄의 Bernoulli 성, Sinai 인자 정리
   - [Kolmogorov 자동사상](k-automorphisms.md): 먼 과거가 자명한 가역 변환, 동전 기록의 과거 시그마 대수와 0-1 법칙, 모든 차수의 혼합, 완전 양의 엔트로피와의 동치, Bernoulli 가 아닌 예
+  - [Krieger 생성자 정리](krieger-generator-theorem.md): k 조각 생성분할이 있을 조건이 엔트로피가 log k 보다 작은 것이라는 정리, 높은 탑 위에서 이름을 배정하는 증명, 엔트로피 0 인 변환의 두 조각 생성자
   - [위상 압력](topological-pressure.md): 무게를 준 낱말 합의 증가율, 엔트로피와 퍼텐셜 평균의 합에 대한 변분 원리, 평형 상태와 Gibbs 측도, Ruelle 전이 작용소
 - [Kingman 부분가법 에르고딕 정리](kingman-subadditive-ergodic.md): 부분가법 과정을 n 으로 나눈 값의 거의 모든 점 수렴, 무작위 행렬 곱의 Lyapunov 지수와 최초 통과 침투
 - [Oseledets 곱셈 에르고딕 정리](oseledets-theorem.md): 행렬 코사이클의 Lyapunov 지수 전체와 부분공간 사슬, Oseledets 분해와 지수의 합

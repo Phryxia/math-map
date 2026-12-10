@@ -97,6 +97,7 @@ Bernoulli 이동에서는 엔트로피 하나가 완전 불변량(complete invar
 - [Bernoulli 이동](bernoulli-shift.md)
 - [Kolmogorov 자동사상](k-automorphisms.md)
 - [Pesin 엔트로피 공식](pesin-entropy-formula.md)
+- [Krieger 생성자 정리](krieger-generator-theorem.md)
 - [위상 압력](topological-pressure.md)
 
 #measure_theory #information_theory #probability
