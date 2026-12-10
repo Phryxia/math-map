@@ -74,7 +74,7 @@ $\mathbb E\lbrack(Z_H(t)-Z_H(s))^2\rbrack=\vert t-s\vert^{2H}$ 이고, 고정된
 
 - 분수 Brown 운동의 Hurst 지수 추정. 증분 제곱의 합으로 $H'$ 를 추정하면 $H'\lt 3/4$ 에서는 정규 신뢰구간을 쓰지만, $H'\gt 3/4$ 에서는 추정량의 요동이 Rosenblatt 분포를 따르므로 그 분위수로 신뢰구간을 낸다[^5].
 - 비Gauss 장기 의존 모형. 정상 증분과 자기유사성을 분수 Brown 운동과 같이 가지면서 치우친 분포를 가진 과정이 필요할 때 Rosenblatt 과정을 쓴다. [재조정 범위 분석](rescaled-range.md)의 Hurst 지수 추정이 같은 지수 $H$ 를 잰다.
-- Hermite 과정. 순위 $q$ 인 함수로 같은 극한을 잡으면 $q$ 번째 혼돈의 Hermite 과정이 나오고, $q=1$ 이 분수 Brown 운동, $q=2$ 가 Rosenblatt 과정이다.
+- [Hermite 과정](hermite-processes.md). 순위 $q$ 인 함수로 같은 극한을 잡으면 $q$ 번째 혼돈의 Hermite 과정이 나오고, $q=1$ 이 분수 Brown 운동, $q=2$ 가 Rosenblatt 과정이다.
 
 [^1]: M. S. Taqqu, *Weak convergence to fractional Brownian motion and to the Rosenblatt process*, Z. Wahrsch. Verw. Gebiete **31** (1975), 287–302.
 
@@ -95,6 +95,6 @@ $\mathbb E\lbrack(Z_H(t)-Z_H(s))^2\rbrack=\vert t-s\vert^{2H}$ 이고, 고정된
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Hermite 과정](hermite-processes.md)
 
 #probability #statistics #analysis
