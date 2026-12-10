@@ -76,7 +76,7 @@ $x_0$ 의 값으로 가른 분할 $\mathcal P$ 가 생성분할이다. $\bigvee_
 - 에르고딕인 원환면 자기동형사상. Katznelson 이 증명했다.[^3] [Arnold 고양이 사상](arnold-cat-map.md)은 엔트로피 $\log\frac{3+\sqrt5}{2}$ 의 Bernoulli 이동과 동형이다.
 - 제빵사 사상. 정의 절에서 본 대로 양쪽 $\mathrm{Ber}(1/2,1/2)$ 와 동형이다.
 
-강혼합이라고 Bernoulli 인 것은 아니다. Kolmogorov–Sinai 엔트로피 문서에 적은 대로, 엔트로피가 양수이면서 Bernoulli 가 아닌 Kolmogorov 자동사상이 있다.
+강혼합이라고 Bernoulli 인 것은 아니다. Kolmogorov–Sinai 엔트로피 문서에 적은 대로, 엔트로피가 양수이면서 Bernoulli 가 아닌 [Kolmogorov 자동사상](k-automorphisms.md)이 있다.
 
 ## Sinai 인자 정리
 

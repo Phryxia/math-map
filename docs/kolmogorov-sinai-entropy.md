@@ -62,7 +62,7 @@ $$
 
 Ornstein 동형 정리(Ornstein isomorphism theorem)에 따르면 엔트로피가 같은 두 Bernoulli 이동은 측도론적으로 동형이다.[^1]
 
-Bernoulli 이동에서는 엔트로피 하나가 완전 불변량(complete invariant)이다. Bernoulli 가 아닌 변환에서는 성립하지 않고, 엔트로피가 같으면서 동형이 아닌 Kolmogorov 자동사상(Kolmogorov automorphism, K-automorphism)이 있다.
+Bernoulli 이동에서는 엔트로피 하나가 완전 불변량(complete invariant)이다. Bernoulli 가 아닌 변환에서는 성립하지 않고, 엔트로피가 같으면서 동형이 아닌 [Kolmogorov 자동사상](k-automorphisms.md)이 있다.
 
 ## 영 엔트로피
 
@@ -95,6 +95,7 @@ Bernoulli 이동에서는 엔트로피 하나가 완전 불변량(complete invar
 ## 더 알아보기
 
 - [Bernoulli 이동](bernoulli-shift.md)
+- [Kolmogorov 자동사상](k-automorphisms.md)
 - [위상 압력](topological-pressure.md)
 
 #measure_theory #information_theory #probability

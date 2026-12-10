@@ -130,6 +130,7 @@ graph TD
   - [제빵사 사상](bakers-map.md): 정사각형을 가로로 두 배 늘이고 세로로 절반 줄여 오른쪽 절반을 위에 쌓는 사상, 이진 자리 옮기기로 보이는 양쪽 동전 던지기 이동과의 동형, 강혼합과 엔트로피 log 2, 두 배 사상의 자연 확장
 - [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md): 걸음마다 만들어지는 정보량, 생성분할 정리와 Ornstein 정리
   - [Bernoulli 이동](bernoulli-shift.md): 독립 시행 기록을 한 칸 당기는 변환, 엔트로피 −Σ pᵢ log pᵢ, 엔트로피가 같으면 동형이라는 Ornstein 정리와 Meshalkin 의 주사위 예, 원환면 자기동형사상과 혼합하는 유한 상태 연쇄의 Bernoulli 성, Sinai 인자 정리
+  - [Kolmogorov 자동사상](k-automorphisms.md): 먼 과거가 자명한 가역 변환, 동전 기록의 과거 시그마 대수와 0-1 법칙, 모든 차수의 혼합, 완전 양의 엔트로피와의 동치, Bernoulli 가 아닌 예
   - [위상 압력](topological-pressure.md): 무게를 준 낱말 합의 증가율, 엔트로피와 퍼텐셜 평균의 합에 대한 변분 원리, 평형 상태와 Gibbs 측도, Ruelle 전이 작용소
 - [Kingman 부분가법 에르고딕 정리](kingman-subadditive-ergodic.md): 부분가법 과정을 n 으로 나눈 값의 거의 모든 점 수렴, 무작위 행렬 곱의 Lyapunov 지수와 최초 통과 침투
   - [Oseledets 곱셈 에르고딕 정리](oseledets-theorem.md): 행렬 코사이클의 Lyapunov 지수 전체와 부분공간 사슬, Oseledets 분해와 지수의 합

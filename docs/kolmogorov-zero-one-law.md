@@ -71,5 +71,6 @@ $\limsup_n X_n$, $\liminf_n X_n$, $\limsup_n\frac1n\sum_{k\le n}X_k$ 가 그런 
 ## 더 알아보기
 
 - [Kolmogorov 세 급수 정리](kolmogorov-three-series.md)
+- [Kolmogorov 자동사상](k-automorphisms.md)
 
 #probability #measure_theory #theorem
