@@ -109,5 +109,6 @@ $$
 ## 더 알아보기
 
 - [교정 추정량](calibration-estimator.md)
+- [이중 표집](double-sampling.md)
 
 #statistics #probability

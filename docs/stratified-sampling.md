@@ -121,5 +121,6 @@ $S_h^2$ 대신 층 $h$ 의 표본분산 $s_h^2$ 를 분산 식에 넣으면 분�
 ## 더 알아보기
 
 - [집락 표집](cluster-sampling.md)
+- [이중 표집](double-sampling.md)
 
 #statistics #probability
