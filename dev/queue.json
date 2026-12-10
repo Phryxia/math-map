@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-09T20:50:20.502Z",
-  "nextSeq": 3758,
+  "savedAt": "2026-12-10T01:02:35.946Z",
+  "nextSeq": 3766,
   "items": [
     {
       "id": "cce08f87",
@@ -4468,28 +4468,12 @@
       "seq": 3670
     },
     {
-      "id": "b00d62a0",
-      "title": "backward-sdes 의 남은 후속 (2026-12-05 둘)",
-      "priority": 10,
-      "note": "#probability #analysis. 옛 39be9733(id 가 local-time 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 backward-sdes 를 쓰고 local-time 에 연속 semimartingale 의 국소 시간과 Meyer–Itô 공식 절을 더했다. 남은 후보: 반사 BSDE 와 미국형 옵션(american-options 보강 거리, El Karoui 외 1997 출처 확인 먼저), 2차 증가 생성자의 BSDE(Kobylanski 2000, 출처 확인 먼저). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-05T12:52:55.119Z",
-      "seq": 3672
-    },
-    {
       "id": "9e5f34fd",
       "title": "iwahori-hecke-algebras·homfly-polynomial 의 남은 후속 (2026-12-05)",
       "priority": 10,
       "note": "옛 4b980c41(id 가 fictitious-play 커밋 메시지에 실수로 들어가 새 id 로 다시 넣는다). #algebra #group_theory #topology. 옛 dd24b688(id 가 homfly-polynomial 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-05 회차에 homfly-polynomial(부모 knot-invariants, iwahori-hecke-algebras)을 썼다. 남은 후보: 아핀 Hecke 대수와 satake-isomorphism 의 비분기 Hecke 대수(다른 대수)와의 관계, Kauffman 다항식(직교·심플렉틱 계열의 2 변수 불변량, Birman–Murakami–Wenzl 대수; 12.5 단계 검색 먼저), Khovanov–Rozansky 호몰로지(khovanov-homology 의 한 줄, 출처 확인 먼저).",
       "createdAt": "2026-12-05T16:47:23.503Z",
       "seq": 3677
-    },
-    {
-      "id": "04c2ed23",
-      "title": "malliavin-calculus·breuer-major-theorem·hormander-theorem·chow-rashevskii-theorem 의 남은 후속",
-      "priority": 10,
-      "note": "#probability #analysis #differential_geometry. 2026-12-05 회차에 malliavin-calculus, fourth-moment-theorem, breuer-major-theorem, hormander-theorem, chow-rashevskii-theorem 을 썼고 같은 날 셋째 회차에 rosenblatt-process(부모 breuer-major-theorem, self-similar-processes)를 썼다. Heisenberg 군과 Carnot–Carathéodory 거리는 heisenberg-group 과 carnot-groups 로 이미 있다. 남은 후보: 일반 순위 q 의 Hermite 과정(rosenblatt-process 활용 절의 한 줄). 12.5단계 검색 먼저 같은 회차에 hypocoercivity(부모 langevin-dynamics, poincare-inequality)를 썼다. 관성 Langevin 방정식은 langevin-dynamics 의 절로 있다.",
-      "createdAt": "2026-12-05T16:56:09.156Z",
-      "seq": 3681
     },
     {
       "id": "0c9c9e5d",
@@ -4532,38 +4516,6 @@
       "seq": 3720
     },
     {
-      "id": "f791e916",
-      "title": "2026-12-07 둘째 회차 함수해석·통계 문서들의 후속",
-      "priority": 10,
-      "note": "#functional_analysis #statistics #machine_learning. 2026-12-07 둘째 회차에 nuclear-operators, grothendieck-inequality, absolutely-summing-operators, xor-games, slepian-lemma, hanson-wright-inequality, generic-chaining, minimax-lower-bounds, bahadur-representation, littlestone-dimension, pac-bayes-bounds, local-asymptotic-normality, bretagnolle-huber-inequality, kirszbraun-theorem, bishop-phelps-theorem, banach-saks-property, goldstine-theorem, dugundji-extension-theorem 을 썼다. 남은 후보: Krein–Šmulian 정리(부모 banach-alaoglu), Eberlein–Šmulian 정리 문서화(reflexive-spaces 에 절로 있음, 12.5 단계 확인), 인접성(contiguity)과 Le Cam 의 첫째 보조정리(local-asymptotic-normality 보강일 수 있음), Lepski 적응 추정, Fano 부등식 독립 문서 여부(channel-coding 에 절로 있음), Schauder 고정점 정리와 Dugundji 의 연결 보강. 12.5 단계 검색 먼저, 출처 확인 먼저.",
-      "createdAt": "2026-12-07T13:09:29.026Z",
-      "seq": 3723
-    },
-    {
-      "id": "5fb05580",
-      "title": "nuclear-operators 의 남은 후속: 핵 공간, 단사 텐서곱, Johnson–König–Maurey–Retherford 고윳값 정리",
-      "priority": 10,
-      "note": "#functional_analysis #analysis. 옛 bd9798e8(id 가 schwartz-kernel-theorem 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-08 회차에 schwartz-kernel-theorem(부모 schwartz-distributions)을 썼고 핵 공간은 그 문서의 Hilbert 공간과의 차이 절에 두 문장으로 넣었다. 남은 후보: 핵 공간 문서(부모 nuclear-operators, Minlos 정리 포함), 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 표현(grothendieck-inequality 보강), JKMR 고윳값 정리(출처 확인 먼저). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-08T04:48:24.077Z",
-      "seq": 3732
-    },
-    {
-      "id": "57d4151f",
-      "title": "gordon-inequality 의 후속: 볼록 Gauss 최소최대 정리와 통계적 차원",
-      "priority": 10,
-      "note": "#probability #statistics #optimization. 2026-12-08 회차에 gordon-inequality(부모 slepian-lemma)를 썼고 그물 통과 정리와 Gauss 폭은 그 문서의 절로 넣었다. 남은 후보: 볼록 Gauss 최소최대 정리(Thrampoulidis–Oymak–Hassibi 2015, 부모 gordon-inequality, 정규화 회귀의 오차), 원뿔의 통계적 차원과 압축 센싱의 상전이(Amelunxen–Lotz–McCoy–Tropp 2014, 부모 gordon-inequality 와 compressed-sensing). 12.5 단계 검색 먼저, 출처 확인 먼저.",
-      "createdAt": "2026-12-08T04:48:24.172Z",
-      "seq": 3733
-    },
-    {
-      "id": "b097ece8",
-      "title": "2026-12-07 온라인 학습 문서들의 남은 후속: 적응 후회, EXP3.P 와 EXP4",
-      "priority": 10,
-      "note": "#optimization #machine_learning. 옛 80905349(id 가 multicalibration 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-08 회차에 multicalibration(부모 calibrated-forecasting), aggregating-algorithm(부모 multiplicative-weights), counterfactual-regret-minimization(부모 regret-matching, subgame-perfect-equilibrium)을 썼다. 남은 후보: 적응 후회(adaptive regret, fixed-share 아래), EXP3.P 와 EXP4 는 exp3 의 절로 충분한지 판단. 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-08T04:50:35.987Z",
-      "seq": 3734
-    },
-    {
       "id": "a0081866",
       "title": "Gritsenko–Nikulin 승강",
       "priority": 10,
@@ -4572,36 +4524,44 @@
       "seq": 3743
     },
     {
-      "id": "104ef727",
-      "title": "prophet-inequality 의 후속: 예언자 비서 문제와 순차 가격 게시",
+      "id": "aa149cde",
+      "title": "표본조사 축의 후속: 이중 표집(double sampling)",
       "priority": 10,
-      "note": "#probability #optimization #algorithms. 2026-12-09 회차에 prophet-inequality(부모 optimal-stopping)를 썼다. 성질 절의 무작위 순서(Esfandiari 외 2017, 1-1/e)와 활용 절의 순차 가격 게시(Chawla–Hartline–Malec–Sivan 2010)가 각자 문서 후보다. 같은 분포 경우의 0.745(Correa 외 2017)도 후보. 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-09T12:47:33.328Z",
-      "seq": 3749
+      "note": "#statistics. 옛 374b4a60(id 가 calibration-estimator 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 교정 추정량(calibration-estimator, 부모 ratio-estimator 와 lagrange-multipliers)을 썼다. 남은 후보: 보조 변수 합계를 모를 때 큰 일차 표본으로 어림하는 이중 표집(double sampling, two-phase sampling). 부모 후보 ratio-estimator. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-10T00:38:31.747Z",
+      "seq": 3758
     },
     {
-      "id": "322cc985",
-      "title": "sequence-form 의 후속: 실현 계획 다면체 위의 1차 방법(excessive gap technique)",
+      "id": "89f66ae2",
+      "title": "exp3 보강 판단: EXP3.P 와 EXP4 를 절로 넣을지",
       "priority": 10,
-      "note": "#optimization. 항목 8f94168f 와 cf7c8285 의 마지막 남은 후보다. 2026-12-09 회차에 앞의 두 후보를 vovk-azoury-warmuth 와 diachronic-dutch-book 으로 썼다. 남은 것: 실현 계획 다면체 위의 1차 방법(Hoda–Gilpin–Peña–Sandholm 의 excessive gap technique, Nesterov 평활화), 부모 sequence-form. 12.5 단계 검색 먼저, 출처 확인 먼저.",
-      "createdAt": "2026-12-09T12:51:03.716Z",
-      "seq": 3751
+      "note": "#optimization #machine_learning. 옛 b097ece8(id 가 adaptive-regret 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 adaptive-regret(부모 fixed-share)을 썼다. 남은 것: EXP3.P(높은 확률 후회)와 EXP4(조언자가 있는 슬롯머신)는 exp3 문서의 절로 충분한지 판단. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-10T00:51:38.475Z",
+      "seq": 3762
     },
     {
-      "id": "c54d5146",
-      "title": "등각 예측의 후속: 조건부 보정(Mondrian 등각 예측), 등각 위험 통제",
+      "id": "41d86270",
+      "title": "nuclear-operators 의 남은 후속: 단사 텐서곱, Johnson–König–Maurey–Retherford 고윳값 정리",
       "priority": 10,
-      "note": "#statistics #machine_learning. 2026-12-09 회차에 conformal-prediction(부모 permutation-test)을 썼다. 후보: 부류나 집단마다 따로 보정하는 Mondrian 등각 예측(Vovk), 포함 대신 손실의 기댓값을 통제하는 등각 위험 통제(Angelopoulos–Bates 등 2022). 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-09T20:50:14.399Z",
-      "seq": 3756
+      "note": "#functional_analysis #analysis. 옛 5fb05580(id 가 nuclear-spaces 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 nuclear-spaces(부모 nuclear-operators, characteristic-functions)를 썼다. 남은 후보: 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 표현(grothendieck-inequality 보강), JKMR 고윳값 정리(출처 확인 먼저). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-10T00:54:07.267Z",
+      "seq": 3763
     },
     {
-      "id": "374b4a60",
-      "title": "표본조사 축의 후속: 이중 표집, 교정 추정량(calibration estimator)",
+      "id": "221abfed",
+      "title": "backward-sdes 의 남은 후속: 2차 증가 생성자의 BSDE",
       "priority": 10,
-      "note": "#statistics. 2026-12-09 회차에 cluster-sampling, systematic-sampling, ratio-estimator, hansen-hurwitz-estimator 를 썼다. 후보: 보조 변수 합계를 모를 때 큰 일차 표본으로 어림하는 이중 표집(double sampling), 가중치를 보조 변수 합계에 맞추는 Deville–Särndal 교정 추정량. 부모 후보 ratio-estimator. 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-09T20:50:14.454Z",
-      "seq": 3757
+      "note": "#probability #analysis. 옛 b00d62a0(id 가 reflected-bsdes 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 reflected-bsdes(부모 backward-sdes, american-options)를 썼다. 남은 후보: 2차 증가 생성자의 BSDE(Kobylanski 2000, 출처 확인 먼저), 부모 backward-sdes. 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-10T00:57:23.680Z",
+      "seq": 3764
+    },
+    {
+      "id": "9694c887",
+      "title": "schauder-fixed-point 와 dugundji-extension-theorem 의 연결 보강",
+      "priority": 10,
+      "note": "#functional_analysis #topology. 옛 f791e916(id 가 contiguity 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-10 회차에 contiguity 를 쓰고 남은 후보를 확인했다. Krein–Šmulian 은 krein-smulian-theorem, Lepski 는 lepski-method, Fano 부등식은 channel-coding 의 절로 이미 있다. 남은 것: Schauder 고정점 정리와 Dugundji 확장 정리의 연결 보강(두 문서 사이의 본문 링크나 간선 판단). 12.5 단계 검색 먼저.",
+      "createdAt": "2026-12-10T00:59:16.824Z",
+      "seq": 3765
     },
     {
       "id": "dfb3e493",
