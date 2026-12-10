@@ -95,5 +95,6 @@ $$
 
 - [Myerson–Satterthwaite 정리](myerson-satterthwaite-theorem.md)
 - [소모전](war-of-attrition.md)
+- [순차 가격 게시](sequential-posted-pricing.md)
 
 #optimization #probability

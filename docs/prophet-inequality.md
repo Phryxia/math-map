@@ -83,7 +83,7 @@ $X_1,\dots,X_n$ 이 서로 독립이고 분포가 모두 같으면 경쟁비가 
 
 # 활용
 
-- 순차 가격 게시(sequential posted pricing). 판매자가 구매자에게 차례로 가격을 하나씩 제시하는 방식이다. [수입 동치 정리](revenue-equivalence-theorem.md)의 가상 가치(virtual value)에 예언자 부등식을 적용하면, 구매자마다 정한 가격을 게시하는 것만으로 Myerson 최적 경매 수입의 절반 이상을 얻는다[^7].
+- [순차 가격 게시](sequential-posted-pricing.md). 판매자가 구매자에게 차례로 가격을 하나씩 제시하는 방식이다. [수입 동치 정리](revenue-equivalence-theorem.md)의 가상 가치(virtual value)에 예언자 부등식을 적용하면, 구매자마다 정한 가격을 게시하는 것만으로 Myerson 최적 경매 수입의 절반 이상을 얻는다[^7].
 - [Matroid](matroids.md) 위의 선택. 원소가 하나씩 오고 고른 원소들이 독립집합을 이루어야 할 때, 원소마다 문턱을 다르게 두면 예언자가 고르는 독립집합의 기대 무게의 절반 이상을 얻는다[^2].
 - 온라인 자원 배분. 광고 지면, 좌석, 대역폭처럼 요청이 차례로 오고 그 자리에서 수락을 정하는 문제에서, 문턱 규칙의 기대 수입을 모든 요청을 미리 아는 배분과 비교하는 기준으로 쓴다.
 
@@ -110,5 +110,6 @@ $X_1,\dots,X_n$ 이 서로 독립이고 분포가 모두 같으면 경쟁비가 
 ## 더 알아보기
 
 - [예언자 비서 문제](prophet-secretary.md)
+- [순차 가격 게시](sequential-posted-pricing.md)
 
 #probability #optimization #algorithms
