@@ -50,7 +50,7 @@ $$
 
 이 대응을 $\varphi(x,y)=\omega$ 로 적는다. 이진 전개가 두 가지인 점(분모가 $2$ 의 거듭제곱인 유리수 좌표)은 넓이가 $0$ 이므로 버린다.
 
-$\lbrace 0,1\rbrace^{\mathbb Z}$ 위의 **양쪽 이동(two-sided shift)** $\sigma$ 는 $(\sigma\omega)\_k=\omega_{k+1}$ 로 모든 항을 한 칸 왼쪽으로 민다. 각 항을 독립적으로 확률 $1/2$ 씩 $0$ 이나 $1$ 로 정한 측도를 붙이면 이것이 양쪽 Bernoulli 이동(two-sided Bernoulli shift) $\mathrm{Ber}(1/2,1/2)$ 다.
+$\lbrace 0,1\rbrace^{\mathbb Z}$ 위의 **양쪽 이동(two-sided shift)** $\sigma$ 는 $(\sigma\omega)\_k=\omega_{k+1}$ 로 모든 항을 한 칸 왼쪽으로 민다. 각 항을 독립적으로 확률 $1/2$ 씩 $0$ 이나 $1$ 로 정한 측도를 붙이면 이것이 양쪽 [Bernoulli 이동](bernoulli-shift.md)(two-sided Bernoulli shift) $\mathrm{Ber}(1/2,1/2)$ 다.
 
 앞 절의 예에서 두 점의 수열은 다음과 같다.
 

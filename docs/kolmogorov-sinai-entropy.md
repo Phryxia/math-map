@@ -58,7 +58,7 @@ $$
 
 ## 동형 불변량
 
-엔트로피는 측도론적 동형(measure-theoretic isomorphism)으로 보존된다. Bernoulli 이동(Bernoulli shift) $B(p_1,\dots,p_m)$ 의 엔트로피는 $-\sum_i p_i\log p_i$ 이므로, $B(1/2,1/2)$ 와 $B(1/3,1/3,1/3)$ 은 동형이 아니다.
+엔트로피는 측도론적 동형(measure-theoretic isomorphism)으로 보존된다. [Bernoulli 이동](bernoulli-shift.md) $B(p_1,\dots,p_m)$ 의 엔트로피는 $-\sum_i p_i\log p_i$ 이므로, $B(1/2,1/2)$ 와 $B(1/3,1/3,1/3)$ 은 동형이 아니다.
 
 Ornstein 동형 정리(Ornstein isomorphism theorem)에 따르면 엔트로피가 같은 두 Bernoulli 이동은 측도론적으로 동형이다.[^1]
 
@@ -94,6 +94,7 @@ Bernoulli 이동에서는 엔트로피 하나가 완전 불변량(complete invar
 
 ## 더 알아보기
 
+- [Bernoulli 이동](bernoulli-shift.md)
 - [위상 압력](topological-pressure.md)
 
 #measure_theory #information_theory #probability

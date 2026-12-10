@@ -58,7 +58,7 @@ Collatz 추측 문서의 정리에 따르면 $x\equiv y\pmod{2^k}$ 와 처음 $k
 
 ## 측도 보존과 혼합성
 
-$\mathbb Z\_2$ 의 [Haar 측도](haar-measure.md) $\mu$ 는 각 자리가 독립이고 $0$ 과 $1$ 이 반씩인 동전 던지기 분포와 같다. $\sigma$ 는 이 분포를 보존하고 [혼합성](mixing.md)을 갖는 Bernoulli 이동(Bernoulli shift)이다. $Q$ 가 거리를 보존하는 전단사이므로 $\mu$ 도 보존한다. 그래서 $T$ 도 $\mu$ 를 보존하고 혼합성을 갖는다.
+$\mathbb Z\_2$ 의 [Haar 측도](haar-measure.md) $\mu$ 는 각 자리가 독립이고 $0$ 과 $1$ 이 반씩인 동전 던지기 분포와 같다. $\sigma$ 는 이 분포를 보존하고 [혼합성](mixing.md)을 갖는 [Bernoulli 이동](bernoulli-shift.md)이다. $Q$ 가 거리를 보존하는 전단사이므로 $\mu$ 도 보존한다. 그래서 $T$ 도 $\mu$ 를 보존하고 혼합성을 갖는다.
 
 거의 모든 $x$ 의 궤도에서 홀수 걸음의 비율은 $1/2$ 로 수렴한다. 이것은 [에르고딕 정리](ergodic-theorem.md)를 홀짝 함수에 쓴 결과다. 홀수 걸음은 대략 $3/2$ 배, 짝수 걸음은 $1/2$ 배이므로 $k$ 걸음 뒤의 크기는 대략 $(3/4)^{k/2}$ 배다. 이 계산이 Collatz 추측 문서의 Terras 정리의 확률적 근거다.
 
