@@ -99,7 +99,7 @@ $$
 dB=\begin{pmatrix}2&0\cr 0&1/2\end{pmatrix}
 $$
 
-가로 방향은 걸음마다 두 배로 늘고 세로 방향은 절반으로 준다. [Oseledets 곱셈 에르고딕 정리](oseledets-theorem.md)가 주는 Lyapunov 지수(Lyapunov exponent)는 $\log 2$ 와 $-\log 2$ 다. 양의 지수 $\log 2$ 가 엔트로피와 같고, 매끄러운 계에서 이 등식을 주는 것이 Pesin 공식(Pesin's formula)이다.
+가로 방향은 걸음마다 두 배로 늘고 세로 방향은 절반으로 준다. [Oseledets 곱셈 에르고딕 정리](oseledets-theorem.md)가 주는 Lyapunov 지수(Lyapunov exponent)는 $\log 2$ 와 $-\log 2$ 다. 양의 지수 $\log 2$ 가 엔트로피와 같고, 매끄러운 계에서 이 등식을 주는 것이 [Pesin 엔트로피 공식](pesin-entropy-formula.md)이다.
 
 ## 비율을 바꾼 제빵사 사상
 
