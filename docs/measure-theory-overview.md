@@ -95,6 +95,7 @@ graph TD
   - [면적공식](area-formula.md): Lipschitz 사상의 상을 재는 Hausdorff 측도를 Jacobi 행렬식의 적분으로 바꾸는 등식, 여면적공식
   - [Kakeya 바늘 문제](kakeya-needle-problem.md): 바늘을 반 바퀴 돌리는 영역의 넓이, 삼첨점 곡선의 π/8 과 Besicovitch 의 임의로 작은 넓이, 측도 0 의 Besicovitch 집합과 평면에서 차원 2 라는 Davies 정리
 - [반복함수계](iterated-function-systems.md): 축약사상 몇 개의 상으로 자기 자신을 덮는 콤팩트 집합, Hausdorff 거리에서의 존재와 유일성, Moran 방정식과 불변측도
+  - [Koch 곡선](koch-curve.md): 가운데 셋째를 삼각형의 두 변으로 바꾸기를 되풀이한 곡선, 길이 무한과 차원 log 4/log 3, 4 진법 매개화, 넓이가 처음 삼각형의 8/5 인 눈송이
   - [Sierpiński 삼각형](sierpinski-triangle.md): 가운데 삼각형을 끝없이 빼서 남는 집합, 넓이 0 과 차원 log 3/log 2, 이진 자리로 적은 주소, Pascal 삼각형의 홀짝과 혼돈 게임
 - [측도-범주 분해](measure-category-decomposition.md): 직선을 영집합과 제1 범주 집합으로 가르는 분해, 두 작음의 뜻이 어긋나는 자리
 - [강 측도 영집합](strong-measure-zero.md): 구간 길이를 미리 지정해도 덮을 수 있는 집합, [Borel 추측](borel-conjecture.md)

@@ -127,7 +127,7 @@ $K$ 까지의 거리는 $d(x_n,K)\le r^n d(x_0,K)$ 로 줄어든다. 모든 $p_i
 
 # 활용
 
-- 자기유사 집합의 구성. Cantor 집합, [Sierpiński 삼각형](sierpinski-triangle.md)(비율 $1/2$ 인 사상 셋), Koch 곡선(Koch curve, 비율 $1/3$ 인 사상 넷)이 끌개로 정의된다. Moran 방정식이 [Hausdorff 차원](hausdorff-dimension.md) 문서의 자기유사 집합 절에 적힌 차원 $\log 3/\log 2$, $\log 4/\log 3$ 을 준다.
+- 자기유사 집합의 구성. Cantor 집합, [Sierpiński 삼각형](sierpinski-triangle.md)(비율 $1/2$ 인 사상 셋), [Koch 곡선](koch-curve.md)(비율 $1/3$ 인 사상 넷)이 끌개로 정의된다. Moran 방정식이 [Hausdorff 차원](hausdorff-dimension.md) 문서의 자기유사 집합 절에 적힌 차원 $\log 3/\log 2$, $\log 4/\log 3$ 을 준다.
 - 프랙탈 영상 압축(fractal image compression). 영상을 그 일부를 줄이고 옮긴 사본 몇 개로 덮는 아핀 사상을 찾아 사상의 계수만 저장한다. 콜라주 정리가 덮은 오차로 복원 오차를 누르고, 복원은 Hutchinson 작용소를 아무 영상에서 되풀이해 얻는다.[^2]
 - 특이연속분포. 끌개의 Lebesgue 측도가 $0$ 이면 불변측도는 Lebesgue 측도와 서로 특이하다. $p_1=p_2=1/2$ 인 Cantor 집합 위의 불변측도는 원자도 없어서, 그 분포함수인 Cantor 함수가 [Cantor 집합](cantor-set.md) 문서의 특이연속분포의 예다.
 - 축약사상 고정점 정리의 쓰임. 점 대신 집합과 측도의 공간에서 같은 정리를 쓰는 예이고, [축약사상 고정점 정리](banach-fixed-point.md) 문서의 활용 절이 이 쓰임을 든다.
@@ -146,6 +146,7 @@ $K$ 까지의 거리는 $d(x_n,K)\le r^n d(x_0,K)$ 로 줄어든다. 모든 $p_i
 
 ## 더 알아보기
 
+- [Koch 곡선](koch-curve.md)
 - [Sierpiński 삼각형](sierpinski-triangle.md)
 
 #measure_theory #analysis #topology #probability
