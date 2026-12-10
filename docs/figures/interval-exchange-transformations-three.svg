@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 170" width="560" height="170">
+<rect x="0" y="0" width="560" height="170" fill="#ffffff"/>
+<rect x="60" y="30" width="220" height="26" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<text x="170" y="48" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#ffffff">A</text>
+<rect x="280" y="30" width="132" height="26" fill="#d9822b" stroke="#222222" stroke-width="1"/>
+<text x="346" y="48" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#ffffff">B</text>
+<rect x="412" y="30" width="88" height="26" fill="#3a9a5b" stroke="#222222" stroke-width="1"/>
+<text x="456" y="48" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#ffffff">C</text>
+<rect x="60" y="110" width="88" height="26" fill="#3a9a5b" stroke="#222222" stroke-width="1"/>
+<text x="104" y="128" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#ffffff">C</text>
+<rect x="148" y="110" width="132" height="26" fill="#d9822b" stroke="#222222" stroke-width="1"/>
+<text x="214" y="128" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#ffffff">B</text>
+<rect x="280" y="110" width="220" height="26" fill="#3b6fc4" stroke="#222222" stroke-width="1"/>
+<text x="390" y="128" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#ffffff">A</text>
+<text x="48" y="48" font-family="sans-serif" font-size="14" text-anchor="end" fill="#222222">x</text>
+<text x="48" y="128" font-family="sans-serif" font-size="14" text-anchor="end" fill="#222222">T(x)</text>
+<text x="60" y="72" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222222">0</text>
+<text x="280" y="72" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222222">0.5</text>
+<text x="412" y="72" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222222">0.8</text>
+<text x="500" y="72" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222222">1</text>
+<text x="60" y="152" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222222">0</text>
+<text x="148" y="152" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222222">0.2</text>
+<text x="280" y="152" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222222">0.5</text>
+<text x="500" y="152" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#222222">1</text>
+<line x1="170" y1="78" x2="390" y2="106" stroke="#3b6fc4" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="346" y1="78" x2="214" y2="106" stroke="#d9822b" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="456" y1="78" x2="104" y2="106" stroke="#3a9a5b" stroke-width="1.2" stroke-dasharray="4,3"/>
+</svg>

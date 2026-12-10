@@ -88,5 +88,6 @@ $T\_A$ 는 $A$ 위의 정규화한 측도 $\mu(\cdot)/\mu(A)$ 를 보존하고, 
 ## 더 알아보기
 
 - [Rokhlin 보조정리](rokhlin-lemma.md)
+- [구간 교환 변환](interval-exchange-transformations.md)
 
 #measure_theory #probability #information_theory

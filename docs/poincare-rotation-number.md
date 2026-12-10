@@ -97,6 +97,7 @@ Herman 은 같은 논문에서 해석적 미분동형사상의 해석적 공액�
 
 ## 더 알아보기
 
+- [구간 교환 변환](interval-exchange-transformations.md)
 - [Chirikov 표준 사상](standard-map.md)
 
 #analysis #topology #measure_theory #number_theory
