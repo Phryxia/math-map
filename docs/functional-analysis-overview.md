@@ -156,7 +156,8 @@ graph TD
 
 - [Schwartz 분포](schwartz-distributions.md) — 시험함수 위의 연속 선형범함수. Dirac 델타, 무제한 미분, 완만 분포의 Fourier 변환
   - [Weyl 보조정리](weyl-lemma.md) — 약조화함수는 매끄러운 조화함수다. 완화자와 평균값 성질로 증명하고, Laplace 작용소의 저타원성이다
-  - [Schwartz 핵 정리](schwartz-kernel-theorem.md) — 시험함수에서 분포로 가는 연속 선형사상이 두 변수 분포 하나로 적힌다. 항등사상의 핵 δ(x−y), 매끄럽게 하는 작용소, Hilbert–Schmidt 핵과의 차이와 핵 공간
+  - [Schwartz 핵 정리](schwartz-kernel-theorem.md) — 시험함수에서 분포로 가는 연속 선형사상이 두 변수 분포 하나로 적힌다. 항등사상의 핵 δ(x−y), 매끄럽게 하는 작용소, Hilbert–Schmidt 핵과의 차이와 [핵 공간](nuclear-spaces.md)
+  - [핵 공간](nuclear-spaces.md) — 연속 반노름 사이의 표준 사상이 모두 핵 작용소인 국소볼록 공간. 급감소 함수의 공간, 무한 차원 노름 공간의 배제, 무조건 수렴과 절대 수렴, 완만 분포 위의 백색 잡음 측도를 주는 Minlos 정리와 Hilbert 공간에서의 실패
 - [div–curl 보조정리](div-curl-lemma.md) — 발산과 회전이 콤팩트한 두 약수렴 벡터장의 내적이 극한의 내적으로 수렴한다. Jacobi 행렬식의 약연속성, 실 Hardy 공간에 드는 내적, 탄성학과 보존 법칙
 - [Besov 공간](besov-spaces.md) — 주파수 띠 조각의 크기를 수열 노름으로 모은 공간. Sobolev 와 Hölder 공간과의 관계, Bernstein 부등식과 끝점 매장, Wᵏᵖ 의 경계값 공간
   - [Paraproduct](paraproducts.md) — 곱을 높은 주파수를 맡은 인수에 따라 가른 Bony 분해. paraproduct 와 나머지 항의 유계성, 곱의 추정, 음의 차수에서 곱이 정의되지 않는 예

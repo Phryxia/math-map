@@ -74,7 +74,7 @@ $K$ 에서 $T$ 를 만드는 쪽은 분포의 정의에 있는 미분 횟수의 
 
 $L^2$ 에서 $L^2$ 로 가는 유계 작용소 가운데 핵이 $L^2(U\times V)$ 의 함수인 것은 Hilbert–Schmidt 작용소(Hilbert–Schmidt operator)뿐이다. 이것은 [Schatten 아이디얼](schatten-ideals.md) $\mathcal S_2$ 이고, 항등사상은 여기에 들지 않는다. 핵을 함수 대신 분포로 두고, 정의역을 $L^2$ 대신 $C_c^\infty$ 로 좁혔기 때문에 모든 연속 선형사상이 핵을 갖는다.
 
-Grothendieck 은 이 차이를 국소볼록 공간의 성질로 설명했다. $C_c^\infty(V)$ 는 연속 반노름 사이의 표준 사상이 모두 [핵 작용소](nuclear-operators.md)인 **핵 공간(nuclear space)** 이고, 핵 공간에서는 두 텐서곱 완비화가 일치한다[^2]. 이로부터 다음 동형이 나오고, 이것이 핵 정리의 다른 진술이다.
+Grothendieck 은 이 차이를 국소볼록 공간의 성질로 설명했다. $C_c^\infty(V)$ 는 연속 반노름 사이의 표준 사상이 모두 [핵 작용소](nuclear-operators.md)인 [핵 공간](nuclear-spaces.md)이고, 핵 공간에서는 두 텐서곱 완비화가 일치한다[^2]. 이로부터 다음 동형이 나오고, 이것이 핵 정리의 다른 진술이다.
 
 $$
 \mathcal D'(U\times V)\cong\mathcal D'(U)\thinspace\hat\otimes\thinspace\mathcal D'(V)
