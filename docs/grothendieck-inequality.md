@@ -82,6 +82,27 @@ $$
 \frac{2c}{\pi}\sum_{i,j}a\_{ij}\langle x_i,y_j\rangle=\mathbb E\Bigl\lbrack\sum_{i,j}a\_{ij}s_it_j\Bigr\rbrack\le\Vert A\Vert\_{\infty\to 1}
 $$
 
+## 텐서 노름 꼴
+
+Grothendieck 의 원래 진술은 텐서 노름 둘의 비교다[^1]. 실수 $n\times m$ 행렬 $B=(b\_{ij})$ 를 [텐서곱](tensor-products.md) $\ell^\infty_n\otimes\ell^\infty_m$ 의 원소 $\sum_{i,j}b\_{ij}e_i\otimes e_j$ 로 본다. [핵 작용소](nuclear-operators.md) 문서의 사영 노름과 벡터 인수분해로 정한 노름은 다음과 같다.
+
+$$
+\begin{aligned}
+\pi(B)&=\inf\Bigl\lbrace\sum_k\Vert u_k\Vert_\infty\Vert v_k\Vert_\infty : b\_{ij}=\sum_k u_k(i)\thinspace v_k(j)\Bigr\rbrace \cr
+\gamma_2(B)&=\inf\Bigl\lbrace\max_i\Vert x_i\Vert\thinspace\max_j\Vert y_j\Vert : b\_{ij}=\langle x_i,y_j\rangle\Bigr\rbrace
+\end{aligned}
+$$
+
+짝 $\langle A,B\rangle=\sum_{i,j}a\_{ij}b\_{ij}$ 으로 보면 정의 절의 두 값은 이 두 노름의 단위공 위의 최댓값이다.
+
+$$
+\Vert A\Vert\_{\infty\to 1}=\sup_{\pi(B)\le 1}\langle A,B\rangle,\qquad \mathrm{SDP}(A)=\sup_{\gamma_2(B)\le 1}\langle A,B\rangle
+$$
+
+첫째 식은 $\pi$ 의 단위공이 $\Vert u\Vert_\infty,\Vert v\Vert_\infty\le 1$ 인 $u\otimes v$ 들의 닫힌 볼록포이고 $\langle A,u\otimes v\rangle$ 가 정육면체의 꼭짓점, 곧 부호에서 최대가 되는 데서 나온다. 둘째 식은 $\gamma_2(B)\le 1$ 인 $B$ 가 길이 $1$ 이하인 벡터들의 내적 행렬이고, 합이 각 $x_i$ 와 $y_j$ 에 대해 선형이어서 길이 $1$ 에서 최대가 되는 데서 나온다. 단위공이 $\gamma_2(B)\le\pi(B)$ 로 포함되므로, Grothendieck 부등식은 모든 $B$ 에서 $\pi(B)\le K_G\thinspace\gamma_2(B)$ 인 것과 동치다.
+
+직관 절의 행렬 $A$ 를 $B$ 로 두면 $A=(1,0)\otimes(1,1)+(0,1)\otimes(1,-1)$ 에서 $\pi(A)\le 2$ 이고, $\langle A,A\rangle=4$ 와 $\Vert A\Vert\_{\infty\to 1}=2$ 에서 $\pi(A)\ge 2$ 다. $x_1=(1,1)$, $x_2=(1,-1)$, $y_1=(1,0)$, $y_2=(0,1)$ 이 $a\_{ij}=\langle x_i,y_j\rangle$ 를 주므로 $\gamma_2(A)\le\sqrt 2$ 이고, 두 노름의 비는 $\sqrt 2$ 이상이다.
+
 ## 양의 반정부호 행렬
 
 $A$ 가 $n\times n$ 양의 반정부호 행렬이고 행과 열에 같은 부호 $s_i=t_i$, 같은 벡터 $x_i=y_i$ 를 붙이면 비는 $\pi/2$ 이하다[^5]. $X=(\langle x_i,x_j\rangle)$ 에 대해 성분마다 $\arcsin$ 을 취한 행렬에서 $X$ 를 뺀 것이 양의 반정부호이므로, 무작위 초평면으로 뽑은 부호의 기댓값이 $(2/\pi)\sum a\_{ij}\langle x_i,x_j\rangle$ 이상이다.
