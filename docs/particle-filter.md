@@ -103,5 +103,6 @@ $$
 ## 더 알아보기
 
 - [입자 MCMC](particle-mcmc.md)
+- [SMC 표본기](smc-samplers.md)
 
 #statistics #probability #signal_processing
