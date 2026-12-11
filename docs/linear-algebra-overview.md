@@ -54,6 +54,7 @@ graph TD
 - [고윳값](eigenvalues.md): 방향을 바꾸지 않는 벡터와 그 배율, 대각화 가능성
   - [최소다항식](minimal-polynomial.md): 선형사상을 소멸시키는 최소 차수 다항식, 중근 없음과 대각화의 동치
     - [Jordan 표준형](jordan-canonical-form.md): 대각화되지 않는 행렬의 유사 불변량
+      - [Jordan–Chevalley 분해](jordan-chevalley-decomposition.md): 선형사상을 교환하는 반단순 부분과 멱영 부분의 합으로 쓰는 분해, 두 부분이 원래 사상의 다항식이라는 존재 증명, 딸림사상의 분해와 곱셈꼴
     - [유리 표준형](rational-canonical-form.md): 고윳값이 체 밖에 있을 때 쓰는 유사 불변량
     - [가제어성](controllability.md): 입력으로 선형계의 상태를 어디로든 옮길 수 있는 성질, Kalman 계수 조건과 Hautus 판정, 가관측성과의 쌍대성, 극배치
       - [Luenberger 관측기](luenberger-observer.md): 출력과 모형 출력의 차이로 고쳐 가며 재지 않는 상태를 추정하는 장치, 오차가 따르는 A−LC, 쌍대성으로 얻는 관측기 고윳값 배치, 데드비트 관측기, 검출 가능성, 분리 원리

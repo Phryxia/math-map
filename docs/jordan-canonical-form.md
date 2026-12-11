@@ -120,6 +120,7 @@ $$
 ## 더 알아보기
 
 - [유리 표준형](rational-canonical-form.md)
+- [Jordan–Chevalley 분해](jordan-chevalley-decomposition.md)
 - [행렬 지수](matrix-exponential.md)
 - [Lidskii–Vishik–Lyusternik 섭동 이론](lidskii-vishik-lyusternik.md)
 
