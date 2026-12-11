@@ -121,6 +121,6 @@ $c\ge 0$ 이고 $\partial U$ 가 $C^{2,\alpha}$ 이면 각 $f\in C^{0,\alpha}(\o
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Hilbert 의 열아홉째 문제](hilbert-nineteenth-problem.md)
 
 #functional_analysis #analysis #measure_theory

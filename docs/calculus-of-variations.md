@@ -115,6 +115,7 @@ $\delta J=0$ 은 극값의 필요조건일 뿐이다. 이차 변분의 부호가
 - [현수선](catenary.md)
 - [등주부등식](isoperimetric-inequality.md)
 - [극소곡면](minimal-surfaces.md)
+- [Hilbert 의 열아홉째 문제](hilbert-nineteenth-problem.md)
 
 ### 최적 제어
 

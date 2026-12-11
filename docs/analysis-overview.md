@@ -427,6 +427,7 @@ graph TD
   - [로그 용량](logarithmic-capacity.md): 평면 집합 위 확률측도의 로그 에너지 최솟값, 초월 지름과 Chebyshev 상수의 일치, 균형 측도와 대수적 정수의 분포
     - [Bernstein–Walsh 정리](bernstein-walsh-theorem.md): 다항식 최선 근사 오차의 지수적 감소율과 Green 함수 등위선 안쪽까지의 정칙 연장의 동치, Bernstein 타원과 Chebyshev 계수의 상한
   - [De Giorgi–Nash–Moser 정리](de-giorgi-nash-moser.md): 유계 측정가능 계수의 약한 해가 Hölder 연속이다, Caccioppoli 부등식과 진동 감소
+    - [Hilbert 의 열아홉째 문제](hilbert-nineteenth-problem.md): 균등 볼록 적분범함수의 최소점이 매끄러운지, 미분한 Euler–Lagrange 방정식에 측정가능 계수 정리를 쓰고 Schauder 추정을 되풀이하는 증명, 벡터값 반례
 - [최대값 원리](maximum-principle.md): $Lu\le 0$ 인 함수가 최대값을 경계에서 갖는다, Hopf 보조정리와 선험 상한
 - [Allen–Cahn 방정식](allen-cahn-equation.md): 확산 항과 이중 우물로 미는 항을 더한 반응 확산 방정식, tanh 경계층, 에너지 감소와 최대값 원리, 층 에너지 2√2/3 와 둘레로의 Γ 수렴, 평균곡률 흐름 극한, De Giorgi 추측
 - [Cahn–Hilliard 방정식](cahn-hilliard-equation.md): 총량을 보존하는 4계 상분리 방정식, 스피노달 분해의 가장 빨리 자라는 물결 k=1/(√2ε), 총량 보존과 H⁻¹ 기울기 흐름, 최대값 원리의 부재, 부피 제약 둘레 최소화, 날카로운 경계 극한, t¹ᐟ³ 굵어짐
