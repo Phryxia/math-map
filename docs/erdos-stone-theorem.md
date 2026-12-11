@@ -63,7 +63,7 @@ $\chi(H)=2$ 이면 정리는 $\mathrm{ex}(n,H)=o(n^2)$ 만 말하고 주항을 �
 # 활용
 
 - 금지 부분그래프 문제. 한 그래프를 금지한 극단 문제의 주항이 색칠수로 정해지므로, 남는 문제는 색칠수가 $2$ 인 경우와 오차항의 크기다. 색칠수가 $3$ 이상인 $H$ 에 대해서는 Turán 그래프가 주항까지 최적이다.
-- 초그래프의 Turán 문제. 초그래프에서는 색칠수 같은 하나의 양으로 답이 정해지지 않는다. 네 정점 위의 완전 $3$ 균일 초그래프의 Turán 밀도가 $5/9$ 라는 Turán 추측(Turán's conjecture)은 열린 문제다[^2].
+- [초그래프 Turán 문제](hypergraph-turan-problem.md). 초그래프에서는 색칠수 같은 하나의 양으로 답이 정해지지 않는다. 네 정점 위의 완전 $3$ 균일 초그래프의 Turán 밀도가 $5/9$ 라는 Turán 추측(Turán's conjecture)은 열린 문제다[^2].
 - 정규성 보조정리의 응용. 축소 그래프를 만들어 밀도 조건을 부분그래프의 존재로 바꾸는 논법의 기본형이 이 증명이다.
 
 [^1]: B. Bollobás, P. Erdős, "On the structure of edge graphs", Bull. London Math. Soc. 5 (1973), 317–321.
@@ -79,6 +79,6 @@ $\chi(H)=2$ 이면 정리는 $\mathrm{ex}(n,H)=o(n^2)$ 만 말하고 주항을 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [초그래프 Turán 문제](hypergraph-turan-problem.md)
 
 #combinatorics #graph_theory
