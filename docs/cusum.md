@@ -85,7 +85,7 @@ Lorden 은 $\gamma\to\infty$ 에서 누적합 검정의 최악 지연이 하한 
 # 활용
 
 - 통계적 공정 관리(statistical process control). 생산 공정의 측정값 평균이 옮겨 가는 것을 감시하는 관리도로 쓴다. 측정값 하나만 보고 판정하는 관리도보다 작은 평균 이동을 빨리 잡는다.
-- 사전분포가 있는 판. 변화 시각이 지수분포나 기하분포를 따른다고 두면 지금까지의 관측으로 변화가 이미 일어났을 사후확률을 계산하고, 그 확률이 문턱을 넘을 때 멈추는 규칙이 최적이다. 연속시간에서 관측이 [Brown 운동](brownian-motion.md)에 표류가 더해진 꼴이면 이 사후확률을 [Wonham 필터](wonham-filter.md)로 계산한다.
+- [Bayes 변화 탐지](bayesian-change-detection.md). 변화 시각이 지수분포나 기하분포를 따른다고 두면 지금까지의 관측으로 변화가 이미 일어났을 사후확률을 계산하고, 그 확률이 문턱을 넘을 때 멈추는 규칙이 최적이다. 연속시간에서 관측이 [Brown 운동](brownian-motion.md)에 표류가 더해진 꼴이면 이 사후확률을 [Wonham 필터](wonham-filter.md)로 계산한다.
 - 네트워크 침입 탐지와 지진파 도착 시각 검출. 들어오는 패킷 수나 진폭의 분포가 바뀌는 순간을 같은 점화식으로 감시한다.
 
 [^1]: E. S. Page, "Continuous inspection schemes", *Biometrika* 41 (1954), 100–115.
@@ -100,6 +100,6 @@ Lorden 은 $\gamma\to\infty$ 에서 누적합 검정의 최악 지연이 하한 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Bayes 변화 탐지](bayesian-change-detection.md)
 
 #statistics #probability #information_theory
