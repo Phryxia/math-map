@@ -234,6 +234,7 @@ graph TD
   - [Littlewood–Richardson 규칙](littlewood-richardson.md): Schur 다항식의 곱을 전개한 계수를 기울어진 표의 개수로 세는 규칙
   - [Schubert 계산](schubert-calculus.md): 선형 부분공간의 교차 조건을 만족하는 부분공간의 개수를 세는 방법
   - [Casselman–Shalika 공식](casselman-shalika.md): 비분기 자리의 구면 Whittaker 함수 값을 쌍대군의 기약지표로 주는 공식
+  - [Hall–Littlewood 다항식](hall-littlewood-polynomials.md): t=0 에서 Schur 다항식, t=1 에서 단항 대칭다항식이 되는 대칭다항식, Kostka–Foulkes 다항식과 charge, 유한 아벨 p 군의 Hall 대수
 - [Lindström–Gessel–Viennot 보조정리](lindstrom-gessel-viennot-lemma.md): 서로 만나지 않는 경로 체계의 가중치 합을 경로 수 행렬의 행렬식으로 주는 정리, 첫 교점에서 꼬리를 맞바꾸는 부호 반전 짝짓기, 평면 그래프에서의 개수 공식과 [완전 음 아닌 행렬](totally-nonnegative-matrices.md), Catalan 수의 Hankel 행렬식과 Jacobi–Trudi 항등식. 선형대수 개관의 행렬식을 먼저 읽는다
   - [평면 분할](plane-partitions.md): 구석에 쌓은 정육면체 더미를 적은 수의 표, MacMahon 생성함수와 상자 공식, 육각형의 마름모 쪽매와의 대응, 겹치지 않는 경로의 이항계수 행렬식
   - [Pólya 빈도 수열](polya-frequency-sequences.md): [Toeplitz 행렬](toeplitz-matrices.md)이 완전 음 아닌 행렬인 수열, 로그 오목성과 합성곱에 대한 닫힘, 생성함수의 곱 꼴을 주는 Aissen–Schoenberg–Whitney–Edrei 정리, 실근 다항식의 계수. 선형대수 개관의 완전 음 아닌 행렬을 먼저 읽는다
