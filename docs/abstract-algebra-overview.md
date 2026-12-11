@@ -264,7 +264,8 @@ graph TD
   - [양자군](quantum-groups.md): 보편포락대수를 한 변수로 변형한 Hopf 대수와 Yang–Baxter 방정식
 - [근계](root-systems.md): 반단순 Lie 대수의 가중치가 이루는 유한 벡터계와 Dynkin 도형의 분류
   - [아핀 Lie 대수](affine-lie-algebras.md): 일반화 Cartan 행렬의 아핀형에 대응하는 무한차원 Lie 대수
-  - [Chevalley 기저](chevalley-basis.md): 괄호의 계수가 모두 정수인 근공간 원소의 정규화, 구조상수 ±(r+1), 유한체로 옮긴 Lie 대수와 Chevalley 군
+  - [Chevalley 기저](chevalley-basis.md): 괄호의 계수가 모두 정수인 근공간 원소의 정규화, 구조상수 ±(r+1), 유한체로 옮긴 Lie 대수
+    - [Chevalley 군](chevalley-groups.md): 근 부분군이 생성하는 임의의 체 위의 군, 교환자 공식, 위수 공식, 예외 넷을 뺀 단순성과 Bruhat 분해
 - [최고무게 가군](highest-weight-modules.md): 최고무게 벡터 하나로 생성되는 가군, Verma 가군과 그 단순 몫, 유한차원이 되는 무게의 판정
 - [Harish-Chandra 동형](harish-chandra-isomorphism.md): 보편포락대수의 중심과 Weyl 군 불변 다항식환의 동형, 중심 지표가 같을 조건
 - [Weyl 완전가약성 정리](weyl-complete-reducibility.md): 반단순 Lie 대수의 유한차원 표현이 기약표현의 직합이라는 정리와 Casimir 작용소를 쓴 증명

@@ -115,7 +115,7 @@ $$
 
 # 활용
 
-- Chevalley 군. 유한체 $\mathbb F_q$ 위에서 $x_\alpha(t)$ ($\alpha\in\Phi$, $t\in\mathbb F_q$) 가 생성하는 $\mathfrak g_{\mathbb F_q}$ 의 자기동형군을 Chevalley 군(Chevalley group)이라 한다. 근계마다 $A_n(q),B_n(q),\dots,E_8(q)$ 가 나오고, 몇 개의 작은 경우를 빼면 단순군이다. 이것과 그 뒤틀린 변종이 [유한 단순군 분류](finite-simple-groups.md)의 Lie 형 무한 계열이다.[^2] [대수군](algebraic-groups.md) 문서의 Chevalley 군이 이것이다.
+- [Chevalley 군](chevalley-groups.md). 유한체 $\mathbb F_q$ 위에서 $x_\alpha(t)$ ($\alpha\in\Phi$, $t\in\mathbb F_q$) 가 생성하는 $\mathfrak g_{\mathbb F_q}$ 의 자기동형군을 Chevalley 군(Chevalley group)이라 한다. 근계마다 $A_n(q),B_n(q),\dots,E_8(q)$ 가 나오고, 몇 개의 작은 경우를 빼면 단순군이다. 이것과 그 뒤틀린 변종이 [유한 단순군 분류](finite-simple-groups.md)의 Lie 형 무한 계열이다.[^2] [대수군](algebraic-groups.md) 문서의 Chevalley 군이 이것이다.
 - 양의 표수의 Lie 대수. $\mathfrak g_{\mathbb F_p}$ 는 표수 $p$ 의 체 위의 Lie 대수이고, 그 표현은 복소수 위와 달리 완전가약이 아닐 수 있다. 모듈러 표현론(modular representation theory)이 이 대수와 Chevalley 군의 표현을 다룬다.
 - Kostant 의 정수 형식. [보편포락대수](universal-enveloping-algebra.md) 안에서 $X_\alpha^m/m!$ 과 $\binom{H_i}{m}$ 이 생성하는 부분환을 Kostant 의 $\mathbb Z$ 형식(Kostant Z-form)이라 한다. 이것이 $\mathfrak g_{\mathbb Z}$ 의 모든 유한차원 표현에 정수 격자를 주고, 그 격자를 체로 옮겨 Chevalley 군의 표현을 만든다.[^2]
 
@@ -132,6 +132,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Chevalley 군](chevalley-groups.md)
 
 #algebra #group_theory #linear_algebra
