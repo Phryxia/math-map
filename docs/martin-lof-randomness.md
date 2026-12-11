@@ -93,6 +93,6 @@ $\Pi^0_1$ 부류의 기저 정리는 공집합이 아닌 부류에서 성질이 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Schnorr 무작위성](schnorr-randomness.md)
 
 #computation #information_theory #logic #measure_theory
