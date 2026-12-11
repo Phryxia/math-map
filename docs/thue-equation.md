@@ -82,6 +82,7 @@ $$
 
 ## 더 알아보기
 
+- [Thue–Mahler 방정식](thue-mahler-equation.md)
 - [Siegel 의 정수점 정리](siegel-integral-points.md)
 
 #number_theory #algebra

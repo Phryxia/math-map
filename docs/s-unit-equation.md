@@ -82,7 +82,7 @@ $$
 (\omega-\omega^2)\theta_1+(\omega^2-1)\theta_2+(1-\omega)\theta_3=0
 $$
 
-이 식을 $(\omega^2-\omega)\theta_1$ 로 나누면 두 단수의 비에 상수를 곱한 두 항의 합이 $1$ 이 되어, $au+bv=1$ 꼴의 S-단위 방정식이 나온다. 우변 $m$ 이 $1$ 이 아니면 $m$ 의 소인수를 $S$ 에 넣어 인자들을 S-단위로 만든다.
+이 식을 $(\omega^2-\omega)\theta_1$ 로 나누면 두 단수의 비에 상수를 곱한 두 항의 합이 $1$ 이 되어, $au+bv=1$ 꼴의 S-단위 방정식이 나온다. 우변 $m$ 이 $1$ 이 아니면 $m$ 의 소인수를 $S$ 에 넣어 인자들을 S-단위로 만든다. 우변을 정해진 소수들의 곱 전부로 넓힌 [Thue–Mahler 방정식](thue-mahler-equation.md)도 같은 환원으로 푼다.
 
 ## 타원곡선의 정수점
 
@@ -103,6 +103,6 @@ S-단위 $n$ 개의 합 $u_1+\dots+u_n=1$ 은 부분합이 $0$ 이 되는 해를
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Thue–Mahler 방정식](thue-mahler-equation.md)
 
 #number_theory #field_theory #algebra
