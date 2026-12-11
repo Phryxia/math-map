@@ -71,7 +71,7 @@ $\mathrm{PSL}\_n$ 에서 $B$ 는 상삼각행렬의 상이고 $W$ 는 순열행�
 
 # 활용
 
-- 유한 단순군 분류. $X_n(q)$ 와 그 뒤틀린 변종(twisted group)들이 [유한 단순군 분류](finite-simple-groups.md)의 Lie 형 군 16 족이다. 뒤틀린 변종은 Dynkin 도표의 대칭과 체의 자기동형을 합친 $G(\mathbb F_{q^k})$ 의 자기동형의 고정점으로 만든다(Steinberg, Suzuki, Ree).[^2]
+- 유한 단순군 분류. $X_n(q)$ 와 그 [뒤틀린 변종](twisted-chevalley-groups.md)들이 [유한 단순군 분류](finite-simple-groups.md)의 Lie 형 군 16 족이다. 뒤틀린 변종은 Dynkin 도표의 대칭과 체의 자기동형을 합친 $G(\mathbb F_{q^k})$ 의 자기동형의 고정점으로 만든다(Steinberg, Suzuki, Ree).[^2]
 - 대수군의 유리점. $K$ 가 대수적으로 닫힌 체이면 $G(K)$ 는 [대수군](algebraic-groups.md) 문서의 분류에서 수반형(adjoint type) 반단순군이다. 유한체에서는 그 $\mathbb F_q$ 점 군의 부분군이고, $\mathrm{PSL}\_n(\mathbb F_q)$ 는 $\mathrm{PGL}\_n(\mathbb F_q)$ 에서 지수가 $\gcd(n,q-1)$ 인 부분군이다. 유한체 위 [깃발다양체](flag-varieties.md)의 점 개수 $\sum_{w\in W}q^{\ell(w)}$ 는 Bruhat 분해에서 나온다. $\ell(w)$ 는 $w$ 를 단순 반사의 곱으로 쓸 때 필요한 가장 적은 개수다.
 - 작은 군의 동형. 위수 공식과 단순성으로 위수가 같은 단순군을 비교한다. $\mathrm{PSL}\_2(\mathbb F_4)$ 와 $\mathrm{PSL}\_2(\mathbb F_5)$ 는 위수가 $60$ 으로 같고 둘 다 다섯 점의 짝순열군과 동형이다.
 
@@ -89,6 +89,6 @@ $\mathrm{PSL}\_n$ 에서 $B$ 는 상삼각행렬의 상이고 $W$ 는 순열행�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [뒤틀린 Chevalley 군](twisted-chevalley-groups.md)
 
 #group_theory #algebra #linear_algebra
