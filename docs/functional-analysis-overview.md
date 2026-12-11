@@ -83,14 +83,14 @@ graph TD
 - [Banach–Mazur 거리](banach-mazur-distance.md) — 같은 차원의 두 노름 공간 사이 선형 동형사상의 노름과 역의 노름의 곱의 하한, 정사각형과 원판의 √2, John 타원체로 하는 Euclid 공간까지의 √n, 정육면체의 √n 과 Hadamard 부등식, Gluskin 의 지름 하한. 최적화 개관의 John 타원체를 먼저 읽는다
   - [Dvoretzky 정리](dvoretzky-theorem.md) — 차원이 큰 모든 노름 공간이 차원 log n 의 거의 Euclid 인 부분공간을 갖는다. 구면의 측도 집중과 무작위 부분공간, ℓ∞ⁿ 과 ℓ₁ⁿ 의 두 끝
   - [Kadec–Snobar 정리](kadec-snobar-theorem.md) — n 차원 부분공간 위로 노름이 √n 이하인 사영이 있다는 정리. 상대 사영 상수와 사영 상수, 최대 노름 공간에서 재는 사영 상수, John 정리의 접점으로 만드는 사영, ℓ₂ⁿ 의 √(2n/π) 와 König–Lewis 의 엄격한 부등식
-  - [Gurarii–Kadec–Macaev 정리](gurarii-kadec-macaev-theorem.md) — ℓᵖ 와 Euclid 공간의 거리가 n^|1/p − 1/2| 라는 정리, 항등사상과 Hölder 부등식의 위쪽 한계, 부호 평균의 등식으로 하는 아래쪽 한계, Hadamard 행렬로 하는 ℓ₁ 과 ℓ∞ 사이의 √n. Rademacher type 을 먼저 읽는다
+  - [Gurarii–Kadec–Macaev 정리](gurarii-kadec-macaev-theorem.md) — ℓᵖ 와 Euclid 공간의 거리가 n^|1/p − 1/2| 라는 정리, 항등사상과 Hölder 부등식의 위쪽 한계, 부호 평균의 등식으로 하는 아래쪽 한계, [Hadamard 행렬](hadamard-matrices.md)로 하는 ℓ₁ 과 ℓ∞ 사이의 √n. Rademacher type 을 먼저 읽는다
   - [Grothendieck 부등식](grothendieck-inequality.md) — 행렬에 부호 대신 단위벡터를 붙인 최댓값이 부호의 최댓값의 상수배 이하라는 정리. Krivine 의 상한 π/(2 ln(1+√2)), 무작위 초평면 반올림, 절단 노름 근사와 양자 상관
 - [Krein–Milman 정리](krein-milman.md) — 콤팩트 볼록집합은 극점들의 닫힌 볼록껍질이다. 연속 선형범함수의 최대가 극점에서 난다
   - [Choquet 정리](choquet-theorem.md) — 콤팩트 볼록집합의 점을 극점 위의 확률측도의 무게중심으로 적는 정리. Choquet 단체와 표현의 유일성, Bernstein 정리와 에르고딕 분해
 - [교대 사영](alternating-projections.md) — 두 닫힌 볼록집합으로의 사영을 번갈아 써서 교점을 찾는 반복. 부분공간에서 von Neumann 정리와 Friedrichs 각의 수렴률
   - [Halperin 정리](halperin-theorem.md) — 부분공간 여러 개로의 정사영을 순환으로 곱한 거듭제곱이 교집합으로의 정사영으로 수렴한다. Smith–Solmon–Wagner 한계와 순서를 바꾼 곱
   - [Dykstra 알고리즘](dykstra-algorithm.md) — 사영마다 잘라 낸 양을 되더해 교집합으로의 최근접점에 수렴하는 교대 사영의 보정
-- [단조 작용소](monotone-operators.md) — 부분미분과 회전을 함께 다루는 집합값 작용소, Minty 정리와 레졸벤트의 단단한 비확장성, 근접점 방법과 Douglas–Rachford 분할의 수렴
+- [단조 작용소](monotone-operators.md) — 부분미분과 회전을 함께 다루는 집합값 작용소, Minty 정리와 레졸벤트의 단단한 비확장성, 근접점 방법과 [Douglas–Rachford 분할](douglas-rachford-splitting.md)의 수렴
   - [Browder–Minty 정리](browder-minty.md) — 반사 공간에서 단조, 반연속, 강압적인 작용소의 전사성, Galerkin 근사와 Minty 기법, p-Laplace 방정식의 약해의 존재와 유일성
 
 ## 작용소와 스펙트럼
@@ -102,7 +102,7 @@ graph TD
   - [균등유계성 원리](uniform-boundedness.md) — 점마다 유계인 유계 작용소 모임은 노름이 균등하게 유계다. 노름이 발산하면 값이 발산하는 점이 조밀하게 존재한다
 - [Banach 대수](banach-algebras.md) — 곱의 노름이 노름의 곱 이하인 완비 노름 대수. 스펙트럼의 비공집합과 스펙트럼 반지름 공식, 극대 아이디얼과 지표의 대응, Wiener 정리
   - [정칙 함수 계산](holomorphic-functional-calculus.md) — 정칙함수에 원소를 넣는 Cauchy 적분, 스펙트럼 사상 정리, Riesz 사영
-  - [Wiener Tauber 정리](wiener-tauberian-theorem.md) — 평행이동이 L¹ 에서 조밀한 것과 Fourier 변환이 0 이 되지 않는 것의 동치. 창 하나로 낸 평균의 수렴이 모든 평균의 수렴을 정하고, 소수 정리를 준다
+  - [Wiener Tauber 정리](wiener-tauberian-theorem.md) — 평행이동이 L¹ 에서 조밀한 것과 Fourier 변환이 0 이 되지 않는 것의 동치. 창 하나로 낸 평균의 수렴이 모든 평균의 수렴을 정하고, [소수 정리](prime-number-theorem.md)를 준다
 - [유계 작용소](bounded-operators.md) — 연속과 유계가 동치이고, 스펙트럼이 점과 연속과 잔여로 갈린다
   - [부분 등거리](partial-isometries.md) — 닫힌 부분공간에서 길이를 보존하고 직교여공간을 0 으로 보내는 작용소. 작용소의 극분해 T = V|T| 의 회전 부분이다
   - [Wold 분해](wold-decomposition.md) — 등거리 작용소가 작용하는 공간을 유니터리 부분과 이동 작용소 부분으로 나누는 정리. 치역의 직교여공간을 거듭 밀어 이동 부분을 얻는다
@@ -120,19 +120,19 @@ graph TD
     - [쌍원판의 Pick 보간](bidisk-pick-interpolation.md) — 쌍원판에서 절댓값 1 이하인 두 변수 정칙함수의 보간이 Pick 행렬을 좌표마다 한 조각씩 나누는 Agler 분해로 판정된다는 Agler 정리, 숨은 등거리와 전달함수 실현, Andô 정리로 하는 필요성, 두 점 문제와 세 변수에서의 실패. 복소해석 개관의 Nevanlinna–Pick 보간을 먼저 읽는다
   - [C 스타 대수](c-star-algebras.md) — 노름으로 닫힌 작용소 대수. 가환인 경우가 콤팩트 공간 위의 연속함수 대수와 동형이고 일반 경우가 작용소로 실현된다
   - [von Neumann 대수](von-neumann-algebras.md) — 약작용소 위상에서 닫힌 수반 닫힌 부분대수. 이중교환자 정리와 사영의 동치로 인자를 세 형으로 가른다
-  - [작용소 K 이론](operator-k-theory.md) — 사영의 동치류로 K₀, 유니터리의 호모토피류로 K₁ 을 정의한다. 6항 완전열의 지표 사상이 Fredholm 지표이고 Bott 주기성으로 군이 둘뿐이다
+  - [작용소 K 이론](operator-k-theory.md) — 사영의 동치류로 K₀, 유니터리의 호모토피류로 K₁ 을 정의한다. 6항 완전열의 지표 사상이 Fredholm 지표이고 [Bott 주기성](bott-periodicity.md)으로 군이 둘뿐이다
   - [교차곱](crossed-products.md) — 군 작용을 유니터리의 켤레로 구현하는 C 스타 대수. 순종군에서 완전 교차곱과 축소 교차곱이 같고, 극소 자유 작용의 교차곱은 단순하다
   - [Kadison–Singer 문제](kadison-singer-problem.md) — 대각 작용소 위의 순수 상태가 하나뿐인 확장을 갖는지 묻는 문제. 짧은 벡터로 된 Parseval 틀을 고르게 나누는 Marcus–Spielman–Srivastava 정리로 풀렸고, Anderson 포장 추측과 Weaver 추측이 동치다
-  - [Baum–Connes 추측](baum-connes-conjecture.md) — 축소 군 C 스타 대수의 K 군이 고유 작용의 보편 공간의 동변 K 호몰로지와 같다는 추측. Haagerup 성질을 갖는 군과 쌍곡군에서 증명되었다
+  - [Baum–Connes 추측](baum-connes-conjecture.md) — 축소 군 C 스타 대수의 K 군이 고유 작용의 보편 공간의 동변 K 호몰로지와 같다는 추측. [Haagerup 성질](haagerup-property.md)을 갖는 군과 쌍곡군에서 증명되었다
 - [비유계 작용소](unbounded-operators.md) — 조밀한 정의역에서만 정의되는 자기수반 작용소와 한 매개변수 유니터리 군의 대응
-  - [강연속 반군](c0-semigroups.md) — 시간마다 작용소를 주는 반군과 그 생성원. 분해작용소가 반군의 Laplace 변환이고, Hille–Yosida 정리와 Lumer–Phillips 정리가 축약 반군의 생성원을 가른다
+  - [강연속 반군](c0-semigroups.md) — 시간마다 작용소를 주는 반군과 그 생성원. 분해작용소가 반군의 [Laplace 변환](laplace-transform.md)이고, Hille–Yosida 정리와 Lumer–Phillips 정리가 축약 반군의 생성원을 가른다
     - [Lie–Trotter 곱 공식](lie-trotter-formula.md) — 두 생성원의 합이 만드는 반군을 각 반군을 짧게 번갈아 적용한 곱의 극한으로 얻는 공식. 교환자가 주는 1/n 오차와 Strang 분할의 1/n² 오차
       - [Golden–Thompson 부등식](golden-thompson-inequality.md) — Hermite 행렬에서 합의 지수의 대각합이 지수의 곱의 대각합 이하라는 부등식. 특이값과 고윳값의 비교와 곱 공식으로 하는 증명, 등호 조건, 세 행렬에서의 실패, [행렬 Chernoff 부등식](matrix-chernoff-inequality.md)과 분배함수
     - [해석 반군](analytic-semigroups.md) — 시간을 복소 부채꼴로 넓힌 반군. 생성원의 분해작용소 상한으로 판정하고, 열방정식처럼 해를 즉시 매끄럽게 하며 스펙트럼 사상 정리가 성립한다
     - [Trotter–Kato 근사 정리](trotter-kato-theorem.md) — 안정한 반군 열에서 핵 위의 생성원 수렴이 반군의 수렴을 준다는 정리. 차분 근사의 수렴과 Chernoff 곱 공식
       - [Lax 동치 정리](lax-equivalence-theorem.md) — 일관된 차분 방법의 수렴과 안정성이 동치라는 정리. 열방정식 앞 Euler 차분의 r ≤ 1/2, von Neumann 조건과 [CFL 조건](cfl-condition.md)
         - [Crank–Nicolson 방법](crank-nicolson-method.md) — 열방정식의 공간 변화율을 지금 시각과 다음 시각에서 반씩 섞는 차분. 모든 r 에서 안정하고 시간 오차가 간격의 제곱이며, 큰 r 에서 격자 진동이 −1 배에 가깝게 남는다
-        - [CFL 조건](cfl-condition.md) — 수송 방정식의 명시적 차분에서 한 걸음에 파동이 격자 한 칸보다 멀리 가지 않아야 한다는 조건, 의존 영역, 바람 위쪽 차분의 안정성과 수치 확산
+        - [CFL 조건](cfl-condition.md) — [수송 방정식](transport-equation.md)의 명시적 차분에서 한 걸음에 파동이 격자 한 칸보다 멀리 가지 않아야 한다는 조건, 의존 영역, 바람 위쪽 차분의 안정성과 수치 확산
           - [Lax–Wendroff 방법](lax-wendroff-method.md) — 시간 방향 Taylor 전개의 2 차 항까지 맞춘 세 점 차분, |ν| ≤ 1 의 안정성, 3 차 미분 항의 분산과 계단 뒤의 진동
             - [Godunov 정리](godunov-theorem.md) — 단조인 선형 차분 방법은 1 차 정확도를 넘지 못한다는 정리, 계수를 확률분포로 본 분산 0 증명, TVD 방법과 플럭스 제한자
               - [전체 변동 감소 방법](tvd-schemes.md) — 이웃 차이의 절댓값 합이 늘지 않는 차분, 플럭스 제한자와 Sweby 영역, Harten 의 판정
@@ -158,8 +158,8 @@ graph TD
   - [Weyl 보조정리](weyl-lemma.md) — 약조화함수는 매끄러운 조화함수다. 완화자와 평균값 성질로 증명하고, Laplace 작용소의 저타원성이다
   - [Schwartz 핵 정리](schwartz-kernel-theorem.md) — 시험함수에서 분포로 가는 연속 선형사상이 두 변수 분포 하나로 적힌다. 항등사상의 핵 δ(x−y), 매끄럽게 하는 작용소, Hilbert–Schmidt 핵과의 차이와 [핵 공간](nuclear-spaces.md)
   - [핵 공간](nuclear-spaces.md) — 연속 반노름 사이의 표준 사상이 모두 핵 작용소인 국소볼록 공간. 급감소 함수의 공간, 무한 차원 노름 공간의 배제, 무조건 수렴과 절대 수렴, 완만 분포 위의 백색 잡음 측도를 주는 Minlos 정리와 Hilbert 공간에서의 실패
-- [div–curl 보조정리](div-curl-lemma.md) — 발산과 회전이 콤팩트한 두 약수렴 벡터장의 내적이 극한의 내적으로 수렴한다. Jacobi 행렬식의 약연속성, 실 Hardy 공간에 드는 내적, 탄성학과 보존 법칙
-- [Besov 공간](besov-spaces.md) — 주파수 띠 조각의 크기를 수열 노름으로 모은 공간. Sobolev 와 Hölder 공간과의 관계, Bernstein 부등식과 끝점 매장, Wᵏᵖ 의 경계값 공간
+- [div–curl 보조정리](div-curl-lemma.md) — 발산과 회전이 콤팩트한 두 약수렴 벡터장의 내적이 극한의 내적으로 수렴한다. Jacobi 행렬식의 약연속성, [실 Hardy 공간](real-hardy-spaces.md)에 드는 내적, 탄성학과 보존 법칙
+- [Besov 공간](besov-spaces.md) — 주파수 띠 조각의 크기를 수열 노름으로 모은 공간. Sobolev 와 [Hölder 공간](holder-spaces.md)과의 관계, Bernstein 부등식과 끝점 매장, Wᵏᵖ 의 경계값 공간
   - [Paraproduct](paraproducts.md) — 곱을 높은 주파수를 맡은 인수에 따라 가른 Bony 분해. paraproduct 와 나머지 항의 유계성, 곱의 추정, 음의 차수에서 곱이 정의되지 않는 예
   - [Triebel–Lizorkin 공간](triebel-lizorkin-spaces.md) — 띠 조각을 점마다 먼저 모은 노름의 공간. Fefferman–Stein 극대 부등식과 분해 무관성, Wᵏᵖ 와 Bessel 퍼텐셜 공간과의 일치, Jawerth 매장, q 에 무관한 흔적 공간
 - [실보간](real-interpolation.md) — 두 공간의 조각으로 가르는 비용인 K 범함수로 정한 중간 공간. 보간 정리, Peetre 공식, 재반복 정리, Sobolev 공간의 실보간이 Besov 공간
@@ -173,7 +173,7 @@ graph TD
   - [확률적 균질화](stochastic-homogenization.md) — 정상 에르고딕 무작위 계수의 상수 H 극한. 동전 칸 막대의 8/5, 확률공간 위의 교정자, Kozlov–Papanicolaou–Varadhan 정리, 무작위 바둑판의 2, 무작위 환경의 걷기
 - [Stokes 방정식](stokes-equations.md) — 비압축 점성 유체의 속도와 압력. 압력을 Lagrange 승수로 둔 안장점 문제, 발산 연산자의 전사성에서 나오는 inf-sup 조건
   - [Navier–Stokes 방정식](navier-stokes-equations.md) — 대류항을 더한 시간 의존 유체 방정식. 에너지 등식, 정상 해의 존재와 작은 자료의 유일성, Leray–Hopf 약해
-    - [Chorin 투영법](chorin-projection-method.md) — 압력 없이 한 걸음 계산한 속도를 Leray 정사영으로 발산 없는 장에 옮기는 두 단계 해법. 압력의 Poisson 방정식, 정사영의 에너지 등식, 인공 경계 조건과 증분 압력 보정법
+    - [Chorin 투영법](chorin-projection-method.md) — 압력 없이 한 걸음 계산한 속도를 Leray 정사영으로 발산 없는 장에 옮기는 두 단계 해법. 압력의 [Poisson 방정식](poisson-equation.md), 정사영의 에너지 등식, 인공 경계 조건과 증분 압력 보정법
       - [엇갈린 격자](staggered-grid.md) — 압력은 칸 가운데에, 속도 성분은 변 가운데에 두는 배치와 MAC 방법. 체스판 압력이 사라지지 않는 기울기, 기울기와 발산의 수반 관계, 5 점 차분 압력 방정식과 이산 Helmholtz 분해
     - [인공 압축성 방법](artificial-compressibility-method.md) — 압력에 시간 도함수를 붙여 정상 상태까지 진행하는 해법. 정상 상태의 일치, 압력의 감쇠 파동방정식, 에너지 등식, 인공 압축률이 0 으로 갈 때의 수렴과 CFL 제약
 - [타원형 정칙성](elliptic-regularity.md) — 자료가 $H^k$ 에 들면 약해가 $H^{k+2}$ 에 든다. 차분몫 방법과 측정가능 계수의 Hölder 추정

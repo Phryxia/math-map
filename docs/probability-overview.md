@@ -120,7 +120,7 @@ graph TD
 - [중심극한정리](central-limit-theorem.md): 요동의 정규분포 근사
   - [Stein 방법](stein-method.md): 정규분포의 특징 항등식을 얼마나 어기는지로 분포 거리를 누르는 방법, 독립이 없는 합의 수렴 속도
 - [안정 분포](stable-distributions.md): 독립 복사본 n 개의 합이 하나를 n 의 1/α 제곱 배 한 것과 같은 분포족, 거듭제곱 꼬리와 일반화 중심극한정리
-  - [정칙 변동](regular-variation.md): 함숫값의 비가 거듭제곱으로 가는 함수, 천천히 변하는 인수의 표현 정리, Karamata 정리와 Tauber 정리, 극값과 안정 분포의 끌림 영역
+  - [정칙 변동](regular-variation.md): 함숫값의 비가 거듭제곱으로 가는 함수, 천천히 변하는 인수의 표현 정리, Karamata 정리와 [Tauber 정리](tauberian-theorems.md), 극값과 안정 분포의 끌림 영역
 
 ## 편차와 Gauss 구조
 
@@ -137,7 +137,7 @@ graph TD
   - [로그 Sobolev 부등식](log-sobolev-inequality.md): 엔트로피를 기울기로 누르는 부등식, Gauss 측도의 상수 1 과 두 점 공간 판본, Herbst 논법의 Gauss 꼬리, 텐서화와 Bakry–Émery 판정, 초축약성과 엔트로피의 지수 감소
   - [Talagrand 수송 부등식](talagrand-transport-inequality.md): 수송 비용을 KL divergence 로 누르는 부등식, Gauss 측도의 상수 1, Marton 논법의 집중, Otto–Villani 정리와 Bobkov–Götze 판정
   - [Bernstein 부등식](bernstein-inequality.md): 합의 분산과 변수 하나의 크기로 누르는 꼬리 확률, 드문 사건 1000 번 관찰에서 Hoeffding 의 0.45 와 5.7×10⁻⁶, 정규 꼴과 Poisson 꼴의 두 영역, Bennett 부등식, 적률 조건
-    - [행렬 Bernstein 부등식](matrix-bernstein-inequality.md): 독립인 무작위 대칭행렬 합의 가장 큰 고윳값의 꼬리 확률, 행렬 분산, 차원 인수 d, Lieb 오목성으로 하는 행렬 Laplace 변환의 증명, 행렬 완성과 스펙트럼 희소화. 해석학 개관의 Lieb 오목성 정리를 먼저 읽는다
+    - [행렬 Bernstein 부등식](matrix-bernstein-inequality.md): 독립인 무작위 대칭행렬 합의 가장 큰 고윳값의 꼬리 확률, 행렬 분산, 차원 인수 d, Lieb 오목성으로 하는 행렬 [Laplace 변환](laplace-transform.md)의 증명, 행렬 완성과 스펙트럼 희소화. 해석학 개관의 Lieb 오목성 정리를 먼저 읽는다
     - [경험적 Bernstein 부등식](empirical-bernstein-inequality.md): 분산 대신 표본분산으로 계산하는 평균의 신뢰 한계, 1000 번에 10 번 관측에서 Hoeffding 의 0.0487 과 0.0272, 표본 표준편차의 집중과 7/3 상수, 표본이 많을 때 2σ 배로 줄어드는 오차폭, UCB-V 와 표본분산 벌점
       - [행렬 Chernoff 부등식](matrix-chernoff-inequality.md): 독립인 무작위 양의 준정부호 행렬 합의 가장 작은 고윳값과 가장 큰 고윳값이 기댓값의 (1±δ) 배 밖으로 벗어날 확률, 쿠폰 수집가 문제로 본 차원 인수, 랜덤 그래프의 연결성과 행 추출
     - [Hanson–Wright 부등식](hanson-wright-inequality.md): 독립 좌표로 만든 이차식이 평균에서 벗어날 확률, 계수 행렬의 Frobenius 노름과 작용소 노름으로 적는 두 영역의 꼬리, 분리 부등식에 의한 증명, 무작위 벡터 노름의 집중
@@ -148,9 +148,9 @@ graph TD
 - [Gauss 과정](gaussian-processes.md): 평균함수와 공분산핵으로 결정되는 과정, 조건부분포의 닫힌 형태
   - [Slepian 보조정리](slepian-lemma.md): 분산이 같으면 상관이 작은 정규분포 벡터의 최댓값이 더 크다는 비교, Sudakov–Fernique 부등식과 Gauss 보간, 덮개수로 쓴 Sudakov 하한, Gauss 행렬 노름의 √m + √n
     - [Gordon 부등식](gordon-inequality.md): 행마다 최댓값을 취한 뒤 최솟값을 취한 정규분포 양의 비교, 가장 작은 특이값의 평균 √m−√n 이상, Gauss 폭과 그물 통과 정리, 압축 센싱의 측정 수
-      - [통계적 차원](statistical-dimension.md): 표준정규 벡터를 원뿔에 사영한 길이 제곱의 평균, 무작위 방정식의 음 아닌 해에 대한 Wendel 확률과 n/2, 원뿔 내재 부피와 Crofton 공식, 근사 운동학 공식의 상전이, 하강 원뿔과 ℓ₁ 복원의 측정 수
+      - [통계적 차원](statistical-dimension.md): 표준정규 벡터를 원뿔에 사영한 길이 제곱의 평균, 무작위 방정식의 음 아닌 해에 대한 Wendel 확률과 n/2, 원뿔 내재 부피와 [Crofton 공식](crofton-formula.md), 근사 운동학 공식의 상전이, 하강 원뿔과 ℓ₁ 복원의 측정 수
         - [볼록 Gauss 최소최대 정리](convex-gaussian-min-max-theorem.md): 정규 행렬이 든 볼록 최소최대 문제를 정규 벡터 둘의 보조 문제로 바꾸는 비교, Gordon 부등식에서 오는 한쪽과 볼록성에서 오는 반대쪽, 최소제곱 오차 σ²n/(m−n), 해의 위치, 일반화 LASSO 오차 δ/(m−δ)
-- [Hellinger 거리](hellinger-distance.md): 확률의 제곱근 벡터 사이의 거리, 곱분포에서 곱이 되는 Bhattacharyya 계수, 전변동거리를 위아래로 누르는 부등식과 n 번 관찰의 표본 수, KL divergence 와 Fisher 정보와의 관계
+- [Hellinger 거리](hellinger-distance.md): 확률의 제곱근 벡터 사이의 거리, 곱분포에서 곱이 되는 Bhattacharyya 계수, 전변동거리를 위아래로 누르는 부등식과 n 번 관찰의 표본 수, KL divergence 와 [Fisher 정보](fisher-information.md)와의 관계
 
 ## 조건부 구조와 이산시간 확률과정
 
@@ -177,7 +177,7 @@ graph TD
   - [Pólya 항아리](polya-urn.md): 꺼낸 색의 공을 더해 넣는 추출, 교환가능성과 베타 혼합 표현, 비율 martingale 의 베타 극한
 - [Markov 연쇄](markov-chains.md): 전이행렬, 정상분포, 수렴정리
   - [가역 Markov 연쇄](reversible-markov-chains.md): 상세균형과 시간 역전 연쇄, 고리마다 확률의 곱을 비교하는 Kolmogorov 기준, 가중 그래프 위의 걷기와 실수 스펙트럼
-    - [Ehrenfest 모형](ehrenfest-model.md): 공 하나씩 다른 항아리로 옮기는 연쇄, 이항 정상분포와 상세균형, 평균 귀환 시간 2ᴺ 과 Kac 의 비가역성 설명, 고윳값 1 − 2j/N 과 Krawtchouk 다항식
+    - [Ehrenfest 모형](ehrenfest-model.md): 공 하나씩 다른 항아리로 옮기는 연쇄, 이항 정상분포와 상세균형, 평균 귀환 시간 2ᴺ 과 Kac 의 비가역성 설명, 고윳값 1 − 2j/N 과 [Krawtchouk 다항식](krawtchouk-polynomials.md)
     - [Kipnis–Varadhan 정리](kipnis-varadhan-theorem.md): 가역 연쇄를 따라 더한 함숫값의 중심극한정리, 스펙트럼 측도로 적는 점근 분산 (1+λ)/(1−λ), 두 방 연쇄의 (1−p)/p, 해결 방정식으로 만든 martingale 근사, Markov 연쇄 Monte Carlo 의 오차와 표지 입자
   - [무작위 걷기](random-walks.md): 재귀성을 유효저항으로 읽는 대응
     - [균등 신장트리](uniform-spanning-tree.md): 신장트리를 고르게 뽑은 무작위 나무, 고리 지운 걸음으로 뽑는 Wilson 알고리즘, 간선 포함 확률과 유효저항, 음의 상관
@@ -186,7 +186,7 @@ graph TD
   - [연속시간 Markov 연쇄](continuous-time-markov-chains.md): 아무 순간에나 상태가 바뀌는 연쇄, 전이율 행렬 Q 와 전이확률 e^(tQ), 지수 체류 시간과 점프 연쇄, πQ=0 인 정상분포로의 수렴, 균일화
   - [출생사망 과정](birth-death-process.md): 하나씩 늘고 주는 연속시간 연쇄, 상세균형으로 얻는 곱꼴 정상분포, 재귀 판정과 순수 출생 과정의 폭발
   - [Gillespie 알고리즘](gillespie-algorithm.md): 다음 사건까지의 지수 대기시간과 성향에 비례한 반응 선택으로 연쇄의 경로를 정확히 뽑는 절차, 다음 반응 방법과 타우 도약
-  - [단순 배제 과정](simple-exclusion-process.md): 한 칸에 하나씩만 들어가는 입자들의 이웃 이동, Bernoulli 곱측도의 불변성과 흐름 ρ(1−ρ), 대칭 경우의 이산 열방정식, 열방정식과 Burgers 방정식으로의 유체역학 극한, t¹ᐟ⁴ 표지 입자와 Tracy–Widom 흐름 요동
+  - [단순 배제 과정](simple-exclusion-process.md): 한 칸에 하나씩만 들어가는 입자들의 이웃 이동, Bernoulli 곱측도의 불변성과 흐름 ρ(1−ρ), 대칭 경우의 이산 [열방정식](heat-equation.md), 열방정식과 [Burgers 방정식](burgers-equation.md)으로의 유체역학 극한, t¹ᐟ⁴ 표지 입자와 Tracy–Widom 흐름 요동
     - [Zero range 과정](zero-range-process.md): 칸마다 쌓인 입자 수로 정한 빠르기로 입자를 하나씩 이웃 칸에 보내는 과정, 고리 위 두 입자의 정상분포 계산, 곱 꼴의 정상분포와 퓨가시티, 빠르기 1+b/k 에서 b > 2 일 때의 몰림, 완전 비대칭 배제 과정의 빈 칸으로 본 대응, 닫힌 대기행렬 망
   - [Jukes–Cantor 모형](jukes-cantor-model.md): 염기 네 개 사이를 같은 빈도로 바꾸는 치환 연쇄, 다른 자리 비율 p 에서 치환 수를 구하는 거리 -(3/4)ln(1-4p/3) 와 포화, 추정량의 분산
     - [Kimura 2 모수 모형](kimura-two-parameter-model.md): 전이와 전환에 다른 빈도를 준 치환 연쇄, 두 차이 비율로 쓴 거리와 전이·전환 비의 추정
@@ -260,7 +260,7 @@ graph TD
       - [Cramér–Lundberg 모형](cramer-lundberg-model.md): 보험료와 Poisson 보험금으로 놓은 잔고의 파산 확률, 조정 계수와 Lundberg 부등식, 지수분포 보험금의 정확한 공식과 두꺼운 꼬리의 경우
         - [부분지수 분포](subexponential-distributions.md): 합이 큰 사건이 한 값이 큰 사건과 같은 확률을 갖는 꼬리, 긴 꼬리와 적률생성함수의 발산, 무작위 개수의 합과 큰 보험금의 파산 확률
       - [자기유사 과정](self-similar-processes.md): 시간을 c 배 하면 값이 c 의 H 제곱 배가 되는 과정, 안정 Lévy 과정과 분수 Brown 운동, 장기 의존성과 Lamperti 변환
-      - [완전 무작위 측도](completely-random-measures.md): 서로소 영역의 값이 독립인 무작위 측도, Poisson 점과정으로 뽑은 원자의 합과 Lévy 측도, 감마·베타·안정 과정, 정규화로 얻는 Dirichlet 과정과 Indian 뷔페 과정
+      - [완전 무작위 측도](completely-random-measures.md): 서로소 영역의 값이 독립인 무작위 측도, Poisson 점과정으로 뽑은 원자의 합과 Lévy 측도, 감마·베타·안정 과정, 정규화로 얻는 Dirichlet 과정과 [Indian 뷔페 과정](indian-buffet-process.md)
   - [아크사인 법칙](arcsine-law.md): 공정한 걷기가 마지막으로 0 을 지난 시각과 양수인 시간의 비율이 밀도 1/(π√(x(1−x))) 의 분포를 따른다는 정리, Chung–Feller 정리와 Brown 운동의 세 법칙
   - [Sparre Andersen 정리](sparre-andersen-theorem.md): 대칭이고 연속인 걸음의 걷기가 n 걸음 동안 양수에 머물 확률이 분포와 상관없이 C(2n, n)/4ⁿ 이라는 정리, 생성함수 항등식과 동치 원리
     - [무작위 걷기의 Wiener–Hopf 분해](random-walk-wiener-hopf.md): 걸음 분포를 오름 사다리와 내림 사다리의 생성함수 곱으로 쪼개는 식, Spitzer–Baxter 항등식, 기록을 깰 확률과 최고 높이의 분포
@@ -301,7 +301,7 @@ graph TD
   - [Freidlin–Wentzell 이론](freidlin-wentzell.md): 작은 잡음 확률미분방정식의 대편차, 작용범함수와 탈출 시간
   - [Wright–Fisher 확산](wright-fisher-diffusion.md): N 세대 단위로 잰 빈도의 확률미분방정식, Kimura 의 고정 확률과 돌연변이 하나의 2s, 중립 흡수 시간, Beta 정상분포와 Kingman 합류와의 쌍대성
 - [Girsanov 정리](girsanov.md): 측도변환으로 표류항을 바꾼다
-  - [BMO martingale](bmo-martingales.md): 어느 정지시간에서도 남은 이차변동의 조건부 평균이 유계인 연속 martingale, 에너지 부등식과 John–Nirenberg 부등식, 확률 지수가 균등적분가능한 martingale 이라는 Kazamaki 정리, 측도변환 아래의 불변성과 역 Hölder 부등식
+  - [BMO martingale](bmo-martingales.md): 어느 정지시간에서도 남은 이차변동의 조건부 평균이 유계인 연속 martingale, 에너지 부등식과 John–Nirenberg 부등식, 확률 지수가 균등적분가능한 martingale 이라는 Kazamaki 정리, 측도변환 아래의 불변성과 역 [Hölder 부등식](holder-inequality.md)
 - [Feynman–Kac 공식](feynman-kac.md): 편미분방정식의 해를 경로 적분의 기댓값으로
 - [Black–Scholes 방정식](black-scholes-equation.md): 복제로 얻는 가격 방정식, 추세를 지우고 변수를 바꾸어 열전도 꼴의 편미분방정식으로 옮기는 풀이
   - [미국형 옵션](american-options.md): 행사 시각을 함께 고르는 가격 문제, 변분 부등식과 행사 경계

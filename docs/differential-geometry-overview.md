@@ -55,7 +55,7 @@ graph TD
 
 - [다양체](manifolds.md): 국소적으로 유클리드 공간인 위상공간과 매끄러운 구조
 - [벡터다발](vector-bundles.md): 점마다 붙인 벡터 공간, 전이함수와 접속, 곡률
-- [접다발](tangent-bundle.md): 접공간을 모은 다발, 좌표변환의 Jacobi 행렬이 전이함수, 평행화 가능성
+- [접다발](tangent-bundle.md): 접공간을 모은 다발, 좌표변환의 [Jacobi 행렬](jacobian-matrix.md)이 전이함수, 평행화 가능성
 - [단위분할](partitions-of-unity.md): 국소에서 정의한 대상을 전역으로 붙이는 매끄러운 무게 함수족
 - [Sard 정리](sard-theorem.md): 매끄러운 사상의 임계값 집합이 측도 $0$ 이라는 정리, 정칙값을 일반적 위치로 고르는 근거
   - [횡단성](transversality.md): 교점마다 접공간의 합이 전체를 채우는 조건, 매개변수 횡단성 정리와 교차수
@@ -154,7 +154,7 @@ graph TD
       - [Toponogov 비교 정리](toponogov-theorem.md): 단면곡률의 하한이 측지선 삼각형의 각과 경첩의 거리를 상수곡률 모형과 견주게 한다, 지름 구면 정리와 비콤팩트 다양체 구조론의 도구
         - [CAT(0) 공간](cat0-spaces.md): 삼각형이 평면 비교 삼각형보다 홀쭉한 거리 공간, 측지선의 유일성과 Bruhat–Tits 고정점 정리, 나무와 곡률이 0 이하인 다양체의 예
         - [Alexandrov 공간](alexandrov-spaces.md): 삼각형이 비교 삼각형보다 뚱뚱한 거리 공간으로 정의한 곡률 하한, 볼록 다면체 겉면의 예, 극한에 대한 닫힘과 Perelman 안정성 정리
-        - [영혼 정리](soul-theorem.md): 곡률이 0 이상인 완비 비콤팩트 다양체가 콤팩트한 영혼의 법다발과 미분동형이라는 정리, 원기둥과 Möbius 띠와 포물면, Perelman 의 정리
+        - [영혼 정리](soul-theorem.md): 곡률이 0 이상인 완비 비콤팩트 다양체가 콤팩트한 영혼의 법다발과 미분동형이라는 정리, 원기둥과 [Möbius 띠](mobius-strip.md)와 포물면, Perelman 의 정리
   - [공간형](space-forms.md): 단면곡률이 상수인 완비 다양체, 세 모형 공간의 이산 등거리변환군에 의한 몫과 Bieberbach 정리
     - [Bieberbach 정리](bieberbach-theorems.md): 결정군의 평행이동 격자와 유한 점군, 차원마다 유한 개인 결정군과 콤팩트 평탄 다양체의 분류
 - [Gauss–Bonnet 정리](gauss-bonnet.md): 곡률 적분이 Euler 지표를 준다

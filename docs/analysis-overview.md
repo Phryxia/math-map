@@ -200,7 +200,7 @@ graph TD
             - [행렬 기하평균](matrix-geometric-mean.md): 양의 정부호 행렬 두 개의 기하평균, XA⁻¹X = B 의 유일한 양의 정부호 해, 산술·기하·조화 평균 부등식, Ando 의 블록 행렬 특징 짓기, 측지선의 중점
               - [Karcher 평균](karcher-mean.md): 양의 정부호 행렬 여럿의 Riemann 거리 제곱합을 최소로 하는 평균, 두 개씩 평균할 때의 순서 의존, Karcher 방정식, Lawson–Lim 의 단조성, Ando–Li–Mathias 평균
     - [행렬 로그](matrix-logarithm.md): eˣ = B 인 행렬 X, 고윳값의 허수부를 (−π, π) 에 둔 주 로그, 가역성과 실수 로그의 Jordan 블록 조건, 역 척도 조정과 제곱
-    - [Magnus 전개](magnus-expansion.md): 계수가 바뀌는 선형 방정식의 해를 행렬 지수 하나로 쓰고 지수를 적분과 교환자의 급수로 구하는 방법, Magnus 적분법, 수렴 조건과 Lie 군 구조의 보존
+    - [Magnus 전개](magnus-expansion.md): 계수가 바뀌는 선형 방정식의 해를 행렬 지수 하나로 쓰고 지수를 적분과 교환자의 급수로 구하는 방법, Magnus 적분법, 수렴 조건과 [Lie 군](lie-groups.md) 구조의 보존
     - [Floquet 이론](floquet-theory.md): 주기 계수 선형 방정식의 한 주기 흐름인 모노드로미 행렬과 Floquet 승수, 주기 행렬과 지수의 곱으로 쓰는 Floquet 정리, Hill 방정식의 대각합 판정과 매개변수 공명
     - [척도 조정과 제곱 방법](scaling-and-squaring.md): 2ˢ 로 나눈 행렬의 지수를 Padé 근사로 어림하고 s 번 제곱하는 계산법, 후진 오차와 기준값 θₘ, 과잉 척도 조정
 - [Euler 방법](euler-method.md): 걸음마다 그 점의 기울기를 따라 나아가는 어림, 국소 절단오차와 1 차 수렴, 시험 방정식의 안정 조건, 음함수 Euler 방법
@@ -269,7 +269,7 @@ graph TD
   - [Noether 정리](noether-theorem.md): 작용의 연속 대칭마다 나오는 보존량, 평행이동과 회전과 시간 대칭의 세 전하
 - [변분법의 직접법](direct-method.md): 최소화열과 약수렴으로 얻는 최소점의 존재, 강제성과 약하반연속성
   - [Dirichlet 원리](dirichlet-principle.md): 경계값이 정해진 함수 가운데 에너지 최소점이 조화함수라는 원리, Weierstrass 의 반례
-  - [Young 측도](young-measures.md): 진동하는 함수열이 점마다 갖는 값의 분포, Bolza 문제의 톱니 함수, 존재 정리와 강수렴 판정, Jensen 부등식, Tartar 의 교환 관계
+  - [Young 측도](young-measures.md): 진동하는 함수열이 점마다 갖는 값의 분포, Bolza 문제의 톱니 함수, 존재 정리와 강수렴 판정, [Jensen 부등식](jensen-inequality.md), Tartar 의 교환 관계
   - [Morrey 준볼록성](morrey-quasiconvexity.md): 균일한 변형에 경계에서 0 인 흔들림을 더해도 평균 에너지가 줄지 않는 조건, 행렬식의 예, 다볼록과 계수 1 볼록 사이의 순서, 층 구조, Šverák 반례, 약하반연속성 정리와 준볼록 포락
 - [Γ 수렴](gamma-convergence.md): 최솟값과 최소점이 따라 수렴하도록 정한 범함수의 수렴, 하극한 부등식과 회복열, 좁아지는 홈의 예, 최소점 수렴 정리, 완화, Modica–Mortola 상전이
   - [Mumford–Shah 범함수](mumford-shah-functional.md): 영상을 매끄러운 조각과 경계선으로 나누는 에너지, 높이 문턱 √(2β)·α⁻¹ᐟ⁴, SBV 약한 꼴과 존재, Mumford–Shah 추측, Ambrosio–Tortorelli 근사, 취성 파괴

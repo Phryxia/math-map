@@ -183,10 +183,10 @@ graph TD
 - [기댓값 최대화 알고리즘](em-algorithm.md): 은닉변수 모형에서 가능도를 올리는 두 단계, 증거 하한과 가능도의 단조 증가
 - [확률적 PCA](probabilistic-pca.md)(principal component analysis): 저차원 잠재변수를 둔 Gauss 모형, 주성분과의 관계
 - [자기회귀 모형](autoregressive-models.md): 오늘 값을 지난 p 개 값의 일차결합과 백색잡음으로 놓는 시계열 모형, 정상성 조건, Yule–Walker 방정식, 편자기상관과 스펙트럼 밀도
-- [벡터 자기회귀 모형](vector-autoregression.md): 여러 계열의 오늘 값을 모든 계열의 지난 값의 행렬 일차결합으로 놓는 모형, 충격 반응과 Granger 인과, 고윳값의 정상성 조건, Stein 방정식으로 구하는 공분산
+- [벡터 자기회귀 모형](vector-autoregression.md): 여러 계열의 오늘 값을 모든 계열의 지난 값의 행렬 일차결합으로 놓는 모형, 충격 반응과 Granger 인과, 고윳값의 정상성 조건, [Stein 방정식](stein-equation.md)으로 구하는 공분산
 - [ARMA 모형](arma-models.md): 지난 값의 일차결합에 지난 잡음의 일차결합을 더한 시계열 모형, 인과성과 가역성, 자기공분산의 모양으로 차수 고르기, 두 다항식의 비인 스펙트럼 밀도
 - [ARFIMA 모형](arfima-models.md): 차분 횟수 d 를 실수로 둔 시계열 모형, 이항급수로 펼친 분수 차분, 거듭제곱으로 줄어드는 자기상관과 장기 의존, H = d + 1/2
-- [Whittle 추정량](whittle-estimator.md): 주기도와 모형의 스펙트럼 밀도를 진동수마다 맞추는 근사 가능도, Toeplitz 행렬의 Fourier 근사, 단기·장기 의존에서의 점근 성질, O(n log n) 계산
+- [Whittle 추정량](whittle-estimator.md): 주기도와 모형의 스펙트럼 밀도를 진동수마다 맞추는 근사 가능도, [Toeplitz 행렬](toeplitz-matrices.md)의 Fourier 근사, 단기·장기 의존에서의 점근 성질, O(n log n) 계산
 - [국소 Whittle 추정량](local-whittle-estimator.md): 원점 근처 진동수 m 개의 주기도로만 장기 의존 d 를 추정하는 방법, G 를 지운 목적함수, 띠너비와 √m 수렴, 극한분산 1/4
 - [Geweke–Porter-Hudak 추정량](geweke-porter-hudak-estimator.md): 낮은 진동수의 로그 주기도를 로그 진동수에 회귀한 기울기로 d 를 추정하는 방법, 지수분포 오차의 로그, 극한분산 π²/24
 - [ARIMA 모형](arima-models.md): d 번 차분한 계열이 ARMA 모형을 따르는 모형, 단위근과 무작위 걷기, 커지는 예측구간, 지수평활과의 대응, Dickey–Fuller 검정
@@ -199,7 +199,7 @@ graph TD
   - [Rauch–Tung–Striebel 평활기](rauch-tung-striebel-smoother.md): 관측을 다 받은 뒤 마지막 시점에서 거슬러 가며 각 시점의 추정을 고치는 후향 재귀, 평활 이득
   - [입자 필터](particle-filter.md): 분포를 무게 붙은 표본점으로 나타내고 예측, 무게, 재표집을 되풀이하는 필터, 유효 표본 크기와 차원에 따른 입자 수
   - [앙상블 Kalman 필터](ensemble-kalman-filter.md): 모형을 여러 번 돌린 표본 공분산으로 이득을 계산하는 고차원 필터, 관측 섭동과 공분산 국소화
-  - [Kalman–Bucy 필터](kalman-bucy-filter.md): 연속 관측에서 오차 공분산의 Riccati 미분방정식과 이득 PHᵀR⁻¹ 로 상태를 추정하는 연속시간 필터, 대수 Riccati 방정식의 정상 상태와 Wiener 필터
+  - [Kalman–Bucy 필터](kalman-bucy-filter.md): 연속 관측에서 오차 공분산의 Riccati 미분방정식과 이득 PHᵀR⁻¹ 로 상태를 추정하는 연속시간 필터, [대수 Riccati 방정식](algebraic-riccati-equation.md)의 정상 상태와 Wiener 필터
   - [이동 구간 추정](moving-horizon-estimation.md): 최근 N 걸음의 측정값으로 궤적을 최소제곱으로 다시 맞추는 추정, 상태 조건을 넣은 이차 계획, 도착 비용, 조건이 없을 때 Kalman 필터와 같아지는 것
 - [확장 Kalman 필터](extended-kalman-filter.md): 비선형 전이와 관측을 현재 추정값에서 편미분을 늘어놓은 행렬로 선형화해 같은 공식을 쓰는 필터, 반복 갱신과 Gauss–Newton 법
   - [무향 Kalman 필터](unscented-kalman-filter.md): 평균과 공분산이 같은 시그마 점의 함수값으로 비선형 변환의 모멘트를 근사하는 필터, 3 차까지 맞는 평균

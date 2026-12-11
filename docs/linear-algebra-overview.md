@@ -79,7 +79,7 @@ graph TD
 - [Rayleigh 몫](rayleigh-quotient.md): 이차형식을 벡터 길이의 제곱으로 나눈 값. 극값이 고윳값이고 Courant–Fischer 정리가 중간 고윳값을 준다
   - [Cauchy 끼움 정리](cauchy-interlacing.md): 주부분행렬의 고윳값이 원래 고윳값 사이에 하나씩 놓인다는 정리, Poincaré 분리 정리와 역의 성립, 독립집합의 고윳값 상한
     - [끼움 족](interlacing-families.md): 평균 다항식의 가장 큰 근으로 어느 한 다항식의 가장 큰 근을 누르는 다항식 모임, 공통 끼움과 실근 볼록결합의 동치, Ramanujan 그래프와 Kadison–Singer 문제
-      - [실안정 다항식](real-stable-polynomials.md): 위 반평면의 점에서 0 이 되지 않는 다변수 실계수 다항식, 양의 준정부호 행렬의 행렬식, 미분과 실수 대입으로 유지되는 실안정성, 혼합 특성다항식의 실근과 Kadison–Singer 문제, 강한 Rayleigh 측도
+      - [실안정 다항식](real-stable-polynomials.md): 위 반평면의 점에서 0 이 되지 않는 다변수 실계수 다항식, 양의 준정부호 행렬의 행렬식, 미분과 실수 대입으로 유지되는 실안정성, 혼합 특성다항식의 실근과 Kadison–Singer 문제, [강한 Rayleigh 측도](strongly-rayleigh-measures.md)
   - [Weyl 고윳값 부등식](weyl-eigenvalue-inequality.md): 대칭 섭동에서 각 고윳값의 이동이 섭동의 고윳값 범위 안에 있다는 부등식, 계수 1 섭동의 엇갈림, Hoffman–Wielandt 부등식, 특이값의 꼴
     - [Davis–Kahan sin θ 정리](davis-kahan-theorem.md): 섭동이 고유벡터를 돌리는 각의 사인이 섭동의 크기를 고윳값 간격으로 나눈 값 이하라는 정리, 주각과 부분공간의 꼴, 간격의 필요성, 특이벡터의 Wedin 정리
 - [특이값 분해](singular-value-decomposition.md): 직사각행렬을 회전, 축별 확대, 회전의 합성으로 쪼개는 분해
@@ -90,7 +90,7 @@ graph TD
     - [직교 Procrustes 문제](orthogonal-procrustes.md): 점 배치 하나를 돌려 다른 배치에 가장 가깝게 겹치는 직교행렬, CBᵀ 의 극분해 해, 행렬식 보정으로 회전만 허용하는 Kabsch 알고리즘, 무게중심 맞추기
       - [Wahba 문제](wahba-problem.md): 측정 방향과 기준 방향을 가중 최소제곱으로 맞추는 회전, 단위 사원수의 이차형식으로 바꾼 4×4 Davenport 행렬의 최대 고유벡터, QUEST 와 위성 자세 결정
     - [QDWH 반복](qdwh-iteration.md): 가장 작은 특이값의 하한에 맞춘 가중 Halley 유리함수로 극분해의 유니터리 인수를 구하는 반복, 역행렬 없는 QR 분해 꼴, 여섯 걸음 이내의 수렴과 후방 안정성
-      - [Zolotarev 유리 근사](zolotarev-rational-approximation.md): 두 구간에서 부호 함수에 가장 가까운 유리함수를 Jacobi 타원함수로 적은 식, 등진동과 합성 정리, 부분분수와 병렬 QR 분해로 두 걸음에 끝나는 Zolo-pd
+      - [Zolotarev 유리 근사](zolotarev-rational-approximation.md): 두 구간에서 부호 함수에 가장 가까운 유리함수를 [Jacobi 타원함수](jacobi-elliptic-functions.md)로 적은 식, 등진동과 합성 정리, 부분분수와 병렬 QR 분해로 두 걸음에 끝나는 Zolo-pd
   - [음 아닌 행렬 분해](nonnegative-matrix-factorization.md): 음 아닌 행렬을 음 아닌 두 인수의 곱으로 쓰는 분해, 단어 묶음으로 읽히는 인수와 음수가 섞인 특이벡터, 음 아닌 계수, Lee–Seung 곱셈 갱신, 판정의 NP-어려움과 분리 가능한 경우의 다항시간 알고리즘
   - [Takagi 분해](takagi-factorization.md): 복소 대칭행렬을 유니터리 U 와 특이값의 대각행렬로 UΣUᵀ 꼴로 쓰는 분해, 고윳값으로 대각화되지 않는 대칭행렬의 예, 실대칭행렬에서 음의 고윳값을 i 로 옮기는 방법
   - [Weyl 다수화 정리](weyl-majorant-theorem.md): 고윳값의 절댓값을 큰 것부터 k 개 곱한 값이 특이값의 곱 이하라는 정리, 외부 거듭제곱으로 하는 증명, 거듭제곱 합의 부등식, Horn 의 역. 조합론 개관의 다수화를 먼저 읽는다
@@ -150,7 +150,7 @@ graph TD
     - [결합 수치 범위](joint-numerical-range.md): Hermite 행렬 여럿에 같은 단위벡터를 넣은 값의 집합, Pauli 행렬의 단위구면, 두 행렬의 볼록성과 n ≥ 3 에서 세 행렬의 볼록성, 밀도 행렬로 얻는 볼록 껍질, 최소 고윳값과 받침 함수, Dines 정리와 [S 보조정리](s-lemma.md)
   - [고윳값 조건수](eigenvalue-condition-number.md): 단순 고윳값이 섭동의 몇 배만큼 움직이는지, 왼쪽과 오른쪽 고유벡터의 각, 1 차 섭동 식, 정규행렬과 겹친 고윳값
     - [Wilkinson 다항식](wilkinson-polynomial.md): 근이 1 부터 20 인 다항식의 계수 하나를 2⁻²³ 바꾸면 근 열 개가 복소수가 되는 것, 근의 섭동 공식과 동반행렬
-    - [Lidskii–Vishik–Lyusternik 섭동 이론](lidskii-vishik-lyusternik.md): 크기 m 인 Jordan 블록의 고윳값이 섭동 ε 에서 ε¹ᐟᵐ 의 크기로 정 m 각형을 이루며 갈라지는 첫 항, 여러 블록과 Newton 다각형
+    - [Lidskii–Vishik–Lyusternik 섭동 이론](lidskii-vishik-lyusternik.md): 크기 m 인 Jordan 블록의 고윳값이 섭동 ε 에서 ε¹ᐟᵐ 의 크기로 정 m 각형을 이루며 갈라지는 첫 항, 여러 블록과 [Newton 다각형](newton-polygon.md)
     - [Colleague 행렬](colleague-matrix.md): Chebyshev 계수를 마지막 행에 놓은 행렬로 Chebyshev 급수의 근을 고윳값으로 구하는 방법, 특성다항식 p/(2ⁿ⁻¹aₙ) 과 comrade 행렬
   - [Sylvester 방정식](sylvester-equation.md): 행렬 방정식 AX−XB=C, 공통 고윳값이 없을 때의 유일한 해, Schur 형에서 열마다 삼각계를 푸는 Bartels–Stewart 알고리즘, 분리도 sep 과 적분 표현
     - [Stein 방정식](stein-equation.md): 이산 Lyapunov 방정식 X−AXA*=C, 급수 해와 스펙트럼 반지름 1 미만의 동치 판정, 항을 두 배씩 더하는 Smith 반복, 정상 공분산과 가제어성 Gram 행렬
@@ -195,7 +195,7 @@ graph TD
 - [유한요소법](finite-element-method.md): 약한 꼴 방정식을 조각마다 다항식인 부분공간에서 푸는 방법, Céa 보조정리와 강성행렬의 희소성
   - [혼합 유한요소법](mixed-finite-element-method.md): 해와 그 도함수를 서로 다른 공간에서 동시에 근사하는 이산화, Babuška–Brezzi 조건과 Raviart–Thomas 요소
   - [후처리 오차 추정자](a-posteriori-error-estimator.md): 근사해와 자료만으로 오차의 상한을 계산하는 양, 잔차형 추정자와 Dörfler 표시
-  - [불연속 Galerkin 방법](discontinuous-galerkin-method.md): 칸마다 따로 다항식을 두고 경계 양쪽 값으로 정한 수치 플럭스로 칸을 잇는 방법, 수송 방정식에서 바람 위쪽 차분이 되는 0 차 경우, 1 차 경우의 두 식과 일차식 해의 재현, 칸마다의 보존, 바람 위쪽 플럭스의 에너지 안정성, 오차의 차수, 블록 대각 질량 행렬. 함수해석 개관의 Godunov 방법을 먼저 읽는다
+  - [불연속 Galerkin 방법](discontinuous-galerkin-method.md): 칸마다 따로 다항식을 두고 경계 양쪽 값으로 정한 수치 플럭스로 칸을 잇는 방법, [수송 방정식](transport-equation.md)에서 바람 위쪽 차분이 되는 0 차 경우, 1 차 경우의 두 식과 일차식 해의 재현, 칸마다의 보존, 바람 위쪽 플럭스의 에너지 안정성, 오차의 차수, 블록 대각 질량 행렬. 함수해석 개관의 Godunov 방법을 먼저 읽는다
     - [내부 벌점 방법](interior-penalty-method.md): 칸 경계의 도약에 벌점을 매겨 불연속 다항식으로 타원형 방정식을 푸는 방법, 0 차에서 세 점 차분이 되는 예, 도약과 평균, 대칭과 비대칭 형식, 일관성, 1 차 원소에서 σ>3 이면 강제인 계산, 오차의 차수
     - [혼성화 불연속 Galerkin 방법](hybridizable-discontinuous-galerkin-method.md): 칸 경계 값을 따로 미지수로 두고 칸 안의 미지수를 칸마다 지워 경계 미지수만의 연립방정식을 푸는 방법, -u″=1 에서 참값의 0.8 배가 나오는 삼중대각 예, 수치 플럭스와 안정화 계수, 국소 문제와 전역 방정식, 정적 응축, 보존, 혼합 유한요소법과의 통일, 수렴 차수와 후처리
 - [정지 반복법](stationary-iterative-methods.md): 분할 A=M−N 으로 정한 고정 반복 행렬의 반복, Jacobi·Gauss–Seidel·SOR, 스펙트럼 반지름 판정과 Young 의 관계식

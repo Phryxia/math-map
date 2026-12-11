@@ -41,7 +41,7 @@ graph TD
   - [Collatz 추측](collatz-conjecture.md): 짝수는 반으로, 홀수는 3n + 1 로 보내면 언제나 1 에 닿는다는 추측, 처음 k 단계의 짝홀을 정하는 법 2ᵏ 의 나머지와 Terras 밀도 정리
 - [유클리드 알고리즘](euclidean-algorithm.md): 최대공약수와 Bézout 항등식
   - [Frobenius 동전 문제](frobenius-coin-problem.md): 두 액면으로 낼 수 없는 가장 큰 금액 ab − a − b, 틈의 대칭성과 수치 반군
-  - [이집트 분수](egyptian-fractions.md): 서로 다른 단위분수의 합으로 쓴 분수, 분자가 줄어 끝나는 탐욕 알고리즘, Sylvester 수열과 Erdős–Straus 추측
+  - [이집트 분수](egyptian-fractions.md): 서로 다른 단위분수의 합으로 쓴 분수, 분자가 줄어 끝나는 [탐욕 알고리즘](greedy-algorithms.md), Sylvester 수열과 Erdős–Straus 추측
 - [소수](primes.md): 산술의 기본 정리
   - [Möbius 반전 공식](mobius-inversion.md): 약수 합성곱이 주는 산술함수의 환과 그 환에서의 역원
 - [abc 추측](abc-conjecture.md): 서로소 $a+b=c$ 에서 $c$ 가 $\mathrm{rad}(abc)^{1+\varepsilon}$ 을 넘는 경우가 유한개라는 추측, 다항식의 Mason–Stothers 정리
@@ -101,12 +101,12 @@ graph TD
 - [등분포](equidistribution.md): 수열이 구간에 길이만큼의 빈도로 들어가는 성질, Weyl 판정법과 불일치도
   - [Koksma–Hlawka 부등식](koksma-hlawka-inequality.md): 점 N 개의 평균으로 어림한 적분의 오차가 함수의 변동과 별 불일치도의 곱 이하라는 부등식, 1/8 부터 7/8 까지의 일곱 점으로 어림한 x² 의 적분, Hardy–Krause 변동, Stieltjes 부분적분으로 하는 증명, van der Corput 수열과 Halton 수열, 준몬테카를로 적분. 먼저 유계변동 함수(측도론 개관)를 읽는다
     - [Sobol 수열](sobol-sequences.md): 이진 자릿수의 배타적 논리합으로 좌표를 만드는 점의 수열, 넓이 1/8 인 네 모양의 칸에 하나씩 드는 여덟 점, 기본 상자와 (t, m, s) 그물, 디지털 구성과 방향수 점화식, 그물 조건과 행렬 계수, (log N)ˢ/N 불일치도, [Owen 뒤섞기](owen-scrambling.md)
-      - [Faure 수열](faure-sequences.md): 소수 밑의 자릿수에 Pascal 행렬의 거듭제곱을 곱해 만드는 (0, s) 수열, 세 겹씩 자른 정육면체의 칸마다 한 점이 드는 아홉 점, Hermite 보간 논법의 증명, s ≤ b 한계, 0 으로 가는 불일치도 상수, Niederreiter 수열
+      - [Faure 수열](faure-sequences.md): 소수 밑의 자릿수에 Pascal 행렬의 거듭제곱을 곱해 만드는 (0, s) 수열, 세 겹씩 자른 정육면체의 칸마다 한 점이 드는 아홉 점, [Hermite 보간](hermite-interpolation.md) 논법의 증명, s ≤ b 한계, 0 으로 가는 불일치도 상수, Niederreiter 수열
       - [Owen 뒤섞기](owen-scrambling.md): 앞 자릿수마다 독립인 무작위 치환으로 자릿수를 바꾼 점, 각 점의 균등성과 그물 성질의 보존, 1 차원의 층화 추출, σ²/N 의 상수배 이하인 분산과 매끄러운 함수의 (log N)ˢ⁻¹/N³ 분산
     - [격자 규칙](lattice-rules.md): 한 방향으로 일정하게 나아가며 반대편으로 넘어가는 점 N 개의 평균, 쌍대 격자에 든 진동수의 Fourier 계수만 남는 오차 공식, Korobov 의 생성 벡터 존재와 성분별 구성. 해석 개관의 Fourier 급수를 먼저 읽는다
     - [Roth 불일치도 하한](roth-discrepancy-bound.md): 정사각형의 어떤 점 N 개도 불일치 함수의 제곱 평균이 √(log N) 의 상수배 이상이라는 정리, 칸 가운데 격자가 가는 직사각형에서 틀리는 예, 빈 직사각형마다의 Haar 시험 함수와 직교성으로 하는 증명, Davenport 의 정확성, Schmidt 의 log N/N 하한과 수열의 불일치도
 - [무리수](irrational-numbers.md): 분수로 쓸 수 없는 실수, $\sqrt 2$ 와 $e$ 와 $\pi$ 의 무리성, 되풀이되지 않는 소수 전개
-  - [Beatty 수열](beatty-sequences.md): 무리수 배수를 내린 정수열, 1/r + 1/s = 1 인 두 수열이 양의 정수를 나눈다는 Rayleigh 정리와 Wythoff 놀이
+  - [Beatty 수열](beatty-sequences.md): 무리수 배수를 내린 정수열, 1/r + 1/s = 1 인 두 수열이 양의 정수를 나눈다는 Rayleigh 정리와 [Wythoff 놀이](wythoff-game.md)
   - [Borel 정규수](normal-numbers.md): 모든 숫자 묶음이 같은 빈도로 나오는 전개, 거의 모든 수가 절대 정규수라는 Borel 정리와 등분포로 본 Wall 정리, Champernowne 수
 - [연분수](continued-fractions.md): 실수를 정수 몫의 열로 펼쳐 최적 유리수 근사를 얻는다
   - [Gauss 사상](gauss-map.md): 연분수 한 걸음의 변환, Gauss 측도와 Gauss–Kuzmin 분포, Lévy 정리
@@ -311,7 +311,7 @@ graph TD
   - [Dwork 의 유리성 정리](dwork-rationality.md): 유한체 위 다양체의 zeta 함수가 유리함수라는 $p$ 진 증명
     - [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md): Frobenius 고윳값의 절댓값을 확정하는 Riemann 가설 부분
       - [Weil 지표합 한계](weil-character-sum-bound.md): 다항식의 값에 곱셈 지표를 넣은 합이 (d−1)√q 이하라는 부등식, y² = x³ + x 의 p = 5 점 세기와 합 −2, 곡선 yᵐ = f(x) 의 제타 함수로 하는 증명, 이차식의 합 −(a/p), Hasse 한계, 가법 지표의 합, Stepanov 의 초등적 증명
-        - [Burgess 한계](burgess-bound.md): 길이가 p 의 1/4 제곱보다 조금 긴 구간에서 지표합이 구간 길이보다 작은 차수라는 부등식, 구간을 ab 만큼 밀어 모은 합, 짧은 합의 2r 제곱 평균과 Weil 한계, Hölder 부등식과 귀납법, 가장 작은 제곱비잉여와 원시근, L 함수의 아볼록 상한. 먼저 Pólya–Vinogradov 부등식을 읽는다
+        - [Burgess 한계](burgess-bound.md): 길이가 p 의 1/4 제곱보다 조금 긴 구간에서 지표합이 구간 길이보다 작은 차수라는 부등식, 구간을 ab 만큼 밀어 모은 합, 짧은 합의 2r 제곱 평균과 Weil 한계, [Hölder 부등식](holder-inequality.md)과 귀납법, 가장 작은 제곱비잉여와 원시근, L 함수의 아볼록 상한. 먼저 Pólya–Vinogradov 부등식을 읽는다
           - [가장 작은 제곱비잉여](least-quadratic-nonresidue.md): 법 p 의 어떤 제곱과도 합동이 아닌 가장 작은 양의 정수, 법 23 의 5, 그 값이 소수라는 것, 매끄러운 수의 비율을 쓴 Vinogradov 의 지수 1/(2√e) 와 Burgess 의 1/(4√e), 일반화된 Riemann 가설 아래 Bach 의 2(log p)², 이차 상호법칙으로 만드는 큰 값과 Linnik 의 드문 예외
             - [가장 작은 원시근](least-primitive-root.md): 법 p 의 가장 작은 원시근 g(p), 법 41 의 6, Vinogradov 의 지시함수 공식과 √p log p 꼴 상한, Burgess 의 지수 1/4, 일반화된 Riemann 가설 아래 Shoup 의 상한, g(p) ≥ nₚ 와 평균
   - [Herbrand–Ribet 정리](herbrand-ribet.md): 류수의 $p$ 부분과 Bernoulli 수 합동의 동치

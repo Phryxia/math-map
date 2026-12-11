@@ -48,7 +48,7 @@ graph TD
 먼저 읽을 것: [미분](derivative.md)(해석 개관). 시작 문서: [복소수](complex-numbers.md).
 
 - [복소수](complex-numbers.md): $i^2=-1$ 로 정한 실수 쌍의 체, 극형식과 Euler 공식, 거듭제곱근
-  - [대수학의 기본정리](fundamental-theorem-of-algebra.md): 상수 아닌 복소 다항식이 근을 갖는다는 정리, 최솟값, Liouville, 감김수, Galois 이론에 의한 네 증명
+  - [대수학의 기본정리](fundamental-theorem-of-algebra.md): 상수 아닌 복소 다항식이 근을 갖는다는 정리, 최솟값, Liouville, 감김수, [Galois 이론](galois-theory.md)에 의한 네 증명
     - [Gauss–Lucas 정리](gauss-lucas-theorem.md): 미분한 다항식의 근이 원래 근들의 볼록 껍질 안에 있다는 정리, 로그 미분의 증명과 삼차식의 Marden 정리
     - [Eneström–Kakeya 정리](enestrom-kakeya-theorem.md): 양수 계수 다항식의 근이 이웃한 계수의 비의 최솟값과 최댓값 사이의 원환에 있다는 정리, 1 − z 를 곱하는 증명, 지수함수 부분합의 근
     - [Cauchy 근 한계](cauchy-root-bound.md): 계수의 절댓값 가운데 최댓값에 1 을 더한 값이 모든 근의 절댓값보다 크다는 부등식, 계수의 절댓값만 쓰는 한계 가운데 가장 작은 Cauchy 다항식의 양근, Fujiwara 한계, 역수 다항식으로 얻는 하한
@@ -71,7 +71,7 @@ graph TD
   - [Carlson 정리](carlson-theorem.md): 허수축 위 증가가 $e^{\pi\vert y\vert}$ 보다 느린 지수형 함수는 음이 아닌 정수에서의 값으로 정해진다는 정리
 - [조화함수](harmonic-functions.md): Laplace 방정식과 조화 켤레, 평균값 성질, 최대 원리, Poisson 적분 공식, Harnack 부등식
   - [Dirichlet 문제](dirichlet-problem.md): 경계값을 갖는 조화함수의 존재, Perron 구성과 장벽
-    - [조화 측도](harmonic-measure.md): 경계의 부분 집합이 안쪽 한 점에서 받는 온도, 상반평면의 각과 원판의 호 길이, Brown 운동의 출구 분포, 두 상수 정리와 Hadamard 세 원 정리
+    - [조화 측도](harmonic-measure.md): 경계의 부분 집합이 안쪽 한 점에서 받는 온도, 상반평면의 각과 원판의 호 길이, [Brown 운동](brownian-motion.md)의 출구 분포, 두 상수 정리와 Hadamard 세 원 정리
     - [Makarov 정리](makarov-theorem.md): 단순연결 영역의 조화 측도가 차원 1 인 경계 부분에 몰린다는 정리, Bloch 함수의 반복로그 한계, Jones–Wolff 정리와 고차원
 
 ## 급수와 특이점
@@ -149,7 +149,7 @@ graph TD
     - [Ahlfors 왜곡 정리](ahlfors-distortion-theorem.md): 통로 모양 영역을 띠로 펴는 사상의 늘임을 단면 폭의 역수 적분으로 잡는 정리, 먼 끝의 조화 측도 추정과 Warschawski 정리
       - [Denjoy–Carleman–Ahlfors 정리](denjoy-carleman-ahlfors-theorem.md): 위수 ρ 인 전해석함수의 서로 다른 유한 점근값이 2ρ 개 이하라는 정리, 사인 적분의 두 점근값, 겹치지 않는 영역의 각 셈과 왜곡 정리로 하는 증명, 등호를 주는 함수. Weierstrass 인수분해 정리의 위수를 먼저 읽는다
   - [Riemann–Roch 정리](riemann-roch.md): 곡면 위 유리형함수 공간의 차원
-    - [Weierstrass 점](weierstrass-points.md): 한 점에서만 극을 갖는 함수의 위수에서 빠지는 간극이 보통과 다른 점, 간극이 g 개이고 2g − 1 이하라는 간극 정리, 무게의 합 g³ − g 와 Wronski 행렬식, 초타원곡선의 2g + 2 개와 평면 사차곡선의 변곡점 24 개
+    - [Weierstrass 점](weierstrass-points.md): 한 점에서만 극을 갖는 함수의 위수에서 빠지는 간극이 보통과 다른 점, 간극이 g 개이고 2g − 1 이하라는 간극 정리, 무게의 합 g³ − g 와 [Wronski 행렬식](wronskian.md), 초타원곡선의 2g + 2 개와 평면 사차곡선의 변곡점 24 개
     - [Clifford 정리](clifford-theorem.md): 특수 divisor 의 함수 공간 차원이 차수의 절반 더하기 1 이하라는 부등식, 곱셈 사상과 Riemann–Roch 정리로 하는 증명, 등호와 초타원곡선의 판정, 표준사상의 매장
     - [Noether 공식](noether-formula.md): 곡면의 χ(O) 를 K² 와 Euler 표수로 적는 12χ = K² + e, Todd 류로 하는 증명, 사영공간 초곡면의 p_g, 부호수와 합친 χ = (e + τ)/4
     - [Kodaira 차원](kodaira-dimension.md): 다중종수 P_m 이 m 의 몇 제곱으로 자라는지로 정한 −∞ 부터 n 까지의 수, 곡선의 종수 0, 1, 2 이상과의 대응, 쌍유리 불변성, 곱과 덮개, 초곡면의 차수 판정, Enriques–Kodaira 곡면 분류, Iitaka 추측
@@ -166,7 +166,7 @@ graph TD
       - [Hodge 추측](hodge-conjecture.md): (k,k) 성분에 놓이는 유리 코호몰로지류가 대수적 순환의 류라는 추측, 여차원 1 과 곡선의 경우, 정수 계수 판본과 Kähler 판본의 반례, Hodge 궤적의 대수성
     - [Kodaira 소멸 정리](kodaira-vanishing-theorem.md): 양의 선다발 L 에 대해 K ⊗ L 의 높은 코호몰로지가 0 이라는 정리, Bochner–Kodaira–Nakano 항등식으로 하는 증명, 양성 조건이 없을 때의 반례, Kawamata–Viehweg 와 Akizuki–Nakano 판본. 대수 개관의 Serre 쌍대성을 먼저 읽는다
     - [Kodaira 매장 정리](kodaira-embedding-theorem.md): 양의 선다발의 큰 거듭제곱이 사영공간으로의 매장을 준다는 정리, 원환면에서 ℘ 와 ℘′ 으로 하는 삼차곡선 모형, 부풀림과 소멸로 하는 증명, 정수 Kähler 류에 의한 사영성 판정, 곡선의 차수 2g + 1, 원환면의 Riemann 조건
-    - [Albanese 다양체](albanese-variety.md): 정칙 1 형식의 적분이 주는 복소 원환면과 사상, 쌍타원 곡면의 첫째 올 구조, 원환면으로 가는 사상의 보편 성질, Pic⁰ 와의 쌍대, 곡선·선직곡면·K3 곡면의 예
+    - [Albanese 다양체](albanese-variety.md): 정칙 1 형식의 적분이 주는 복소 원환면과 사상, 쌍타원 곡면의 첫째 올 구조, 원환면으로 가는 사상의 보편 성질, Pic⁰ 와의 쌍대, 곡선·선직곡면·[K3 곡면](k3-surfaces.md)의 예
     - [Hopf 곡면](hopf-surfaces.md): 원점을 뺀 ℂ² 를 z ↦ 2z 로 나눈 콤팩트 복소곡면, S¹ × S³ 과의 미분동형과 b₁ = 1, Kähler 도 사영 다양체도 아닌 예, 깨진 Hodge 대칭, 타원 올 구조
     - [곡면의 지리](geography-of-surfaces.md): 극소 일반형 곡면의 (χ, K²) 가 놓이는 범위, Noether 부등식 K² ≥ 2χ − 6 과 K² ≤ 9χ, Godeaux 곡면, 부호수 K² − 8χ. 미분기하 개관의 Miyaoka–Yau 부등식을 먼저 읽는다
       - [Horikawa 곡면](horikawa-surfaces.md): Noether 경계 K² = 2pg − 4 위의 극소 일반형 곡면, 8 차 곡선에서 갈라진 사영평면의 이중 덮개와 쌍차수 (6,6) 의 이차곡면 위 예, 표준 사상이 최소 차수 유리곡면 위의 이중 덮개라는 Horikawa 정리, Debarre 부등식에 의한 정칙성, 종수 2 올뭉침. 대수 개관의 Hirzebruch 곡면을 먼저 읽는다

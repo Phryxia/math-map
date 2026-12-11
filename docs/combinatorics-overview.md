@@ -53,7 +53,7 @@ graph TD
   - [Laplace 방법](laplace-method.md): 적분의 점근을 최대점 근처의 Gauss 근사로 구하는 방법
 - [선형 점화식](linear-recurrences.md): 앞 몇 항의 상수배 합으로 정한 수열, 특성다항식의 근으로 쓴 일반항 3ⁿ − 2ⁿ, 중근, 동반행렬의 거듭제곱, 유리 생성함수, Skolem–Mahler–Lech 정리
 - [Fibonacci 수](fibonacci-numbers.md): 두 앞 항의 합으로 정해지는 수열, Binet 공식과 Cassini 항등식, Zeckendorf 정리와 최대공약수 성질
-  - [Lucas 수열](lucas-sequences.md): 앞 두 항의 일차결합으로 다음 항을 만드는 두 수열 U, V, 배수 공식과 최대공약수 성질, 소수 법의 합동, Lucas–Lehmer 판정과 Pell 방정식
+  - [Lucas 수열](lucas-sequences.md): 앞 두 항의 일차결합으로 다음 항을 만드는 두 수열 U, V, 배수 공식과 최대공약수 성질, 소수 법의 합동, [Lucas–Lehmer 판정](lucas-lehmer-test.md)과 [Pell 방정식](pell-equation.md)
   - [Pisano 주기](pisano-period.md): Fibonacci 수를 n 으로 나눈 나머지의 주기, 첫 영점과의 비 1·2·4, 소수 법에서 p − 1 과 2(p + 1) 을 나누는 성질, π(n) ≤ 6n
 
 ## 분할과 조합적 종
@@ -88,7 +88,7 @@ graph TD
       - [Schur 부등식](schur-inequality.md): 세 수의 차의 곱에 거듭제곱을 곱한 합이 음수가 아니라는 부등식, 가장 큰 두 항을 묶는 증명과 p³-4pq+9r 꼴
   - [van der Waerden 부등식](van-der-waerden-inequality.md): 행과 열의 합이 1 인 행렬의 영구식이 n!/nⁿ 이상이라는 부등식, 다항식의 용량과 실안정 다항식으로 하는 Gurvits 의 증명, 정칙 이분 그래프의 완전 매칭 수와 Latin 방진 수의 하한
   - [혼합 판별식](mixed-discriminants.md): 행렬 n 개를 섞은 행렬식에서 각 행렬을 한 번씩 쓴 계수, 대각행렬에서 영구식이 되는 것, Alexandrov 부등식, 이중 확률 조의 하한 n!/nⁿ 에 대한 Bapat 추측과 Gurvits 의 증명
-- [Matroid](matroids.md): 벡터의 일차독립과 그래프의 순환 없음을 한 공리계로 묶고 탐욕 알고리즘이 통하는 범위를 정한다
+- [Matroid](matroids.md): 벡터의 일차독립과 그래프의 순환 없음을 한 공리계로 묶고 [탐욕 알고리즘](greedy-algorithms.md)이 통하는 범위를 정한다
   - [완벽그래프와 강한 완벽그래프 정리](perfect-graphs.md): 모든 유도 부분그래프에서 채색수와 클릭수가 같은 그래프의 분류
   - [Lorentzian 다항식](lorentzian-polynomials.md): 계수가 음이 아니고 2 차 편도함수의 Hesse 행렬이 양의 고윳값을 많아야 하나 갖는 동차다항식, 두 변수에서의 초 로그 오목성, 부피 다항식과 기저 생성다항식, Mason 추측
   - [Heron–Rota–Welsh 추측](heron-rota-welsh-conjecture.md): matroid 특성다항식 계수의 로그 오목성, 채색 다항식과 축소 특성다항식, matroid 의 Chow 환에서 증명한 Hodge–Riemann 관계, Read 추측과 초평면 배열의 Betti 수
@@ -117,7 +117,7 @@ graph TD
 - [Szemerédi 정리](szemeredi-theorem.md): 양의 상밀도를 갖는 정수 집합이 모든 길이의 등차수열을 포함한다는 정리, 조합적·에르고딕·Fourier·초그래프 제거의 네 증명과 길이 3 의 Behrend 하한과 Kelley–Meka 상한
 - [등차수열의 Roth 정리](roth-theorem-arithmetic-progressions.md): 밀도 양수인 집합이 길이 3 의 등차수열을 포함한다는 정리, Fourier 계수로 세는 공식과 밀도 증가 논법, F₃ⁿ 판본의 Meshulam 상한, Behrend 구성과 상한의 변천
   - [Gowers 균등 노름](gowers-norms.md): 평행체 꼭짓점에서의 곱을 평균한 노름, 길이 k 등차수열 개수를 제어하는 일반화 von Neumann 정리와 역정리, Gowers 의 Szemerédi 정리 상한
-  - [Ruzsa–Szemerédi 문제](ruzsa-szemeredi-problem.md): 간선마다 삼각형이 하나인 그래프의 간선 수, 제거 보조정리로 얻는 o(n²) 상한과 Behrend 구성의 하한, Roth 정리의 유도와 성질 검사의 하한
+  - [Ruzsa–Szemerédi 문제](ruzsa-szemeredi-problem.md): 간선마다 삼각형이 하나인 그래프의 간선 수, 제거 보조정리로 얻는 o(n²) 상한과 Behrend 구성의 하한, [Roth 정리](roth-theorem.md)의 유도와 성질 검사의 하한
     - [Ajtai–Szemerédi 모서리 정리](corners-theorem.md): 밀도 양수인 격자점 집합이 (x,y), (x+d,y), (x,y+d) 꼴의 세 점을 포함한다는 정리, 가로줄·세로줄·대각선 그래프로 하는 Solymosi 의 증명, Roth 정리의 유도, Behrend 하한과 Shkredov 상한
       - [다차원 Szemerédi 정리](multidimensional-szemeredi-theorem.md): 상밀도가 양수인 격자점 집합이 모든 유한 모양의 닮은꼴을 포함한다는 정리, Furstenberg–Katznelson 의 에르고드 증명과 초그래프 제거 증명, 밀도 Hales–Jewett 정리와의 관계
   - [Bohr 집합](bohr-sets.md): 주파수 몇 개의 파동이 모두 1 에 가까운 원소의 집합, 크기의 하한과 배증, 안에 든 일반화 등차수열, Bourgain 의 정칙 Bohr 집합
@@ -135,7 +135,7 @@ graph TD
       - [Green 초평면 제한 정리](green-hyperplane-restriction.md): 일반적인 일차식으로 나눈 몫의 Hilbert 함수 상한을 Macaulay 전개의 위 숫자에서 1 을 빼 적는 정리, 곱셈 완전열로 다시 얻는 Macaulay 정리와 Gotzmann 지속 정리
       - [Stanley–Reisner 환](stanley-reisner-rings.md): 면이 아닌 꼭짓점 집합의 곱을 0 으로 둔 몫환, 면의 수로 정해지는 Hilbert 급수와 h 벡터, Cohen–Macaulay 복합체의 h 벡터에 대한 Stanley 정리와 Reisner 판정법
         - [껍질 벗기기 가능성](shellability.md): 새 극대면이 앞의 것들과 한 차원 낮은 면들을 따라 만나는 순서, 제한의 크기로 세는 h 벡터, 구면의 한 점 합인 호모토피 유형과 Cohen–Macaulay 성질, 다면체 경계에 대한 Bruggesser–Mani 정리와 Dehn–Sommerville 관계식
-          - [꼭짓점 분해 가능성](vertex-decomposability.md): 꼭짓점을 지운 부분과 링크로 되풀이해 나누는 성질, shellable 이라는 것과 쌍대 그래프 지름의 n − D 상한, Hirsch 추측과 matroid 독립 복합체
+          - [꼭짓점 분해 가능성](vertex-decomposability.md): 꼭짓점을 지운 부분과 링크로 되풀이해 나누는 성질, shellable 이라는 것과 쌍대 그래프 지름의 n − D 상한, [Hirsch 추측](hirsch-conjecture.md)과 matroid 독립 복합체
         - [Hochster 공식](hochster-formula.md): 최소 자유 분해의 Betti 수를 꼭짓점 부분집합으로 제한한 복합체의 축약 호몰로지로 적는 공식, Koszul 복합체로 보는 증명, 표수에 따른 차이, Alexander 쌍대로 선형 분해와 Cohen–Macaulay 성질을 잇는 Eagon–Reiner 정리
         - [g 정리](g-theorem.md): 단체 다면체의 h 벡터가 대칭이고 g 벡터가 M 수열인 것으로 면의 수를 특성화하는 정리, 강한 Lefschetz 성질로 보이는 필요성과 Billera–Lee 의 구성
           - [하계 정리](lower-bound-theorem.md): 꼭짓점이 n 개인 단체 다면체의 면의 수가 쌓은 다면체의 수 이상이라는 Barnette 정리, 4 차원의 4n − 10 개 모서리, 등호와 쌓은 다면체, h₁ ≤ h₂ 꼴, 자유도를 세는 Kalai 의 강성 증명
@@ -189,13 +189,13 @@ graph TD
 - [Shearer 보조정리](shearer-lemma.md): 좌표를 k 번 덮는 부분 묶음들의 엔트로피 합이 전체 엔트로피의 k 배 이상이라는 부등식, Loomis–Whitney 부등식, 집합족 판본, 그래프의 삼각형 수 상한
   - [Han 부등식](han-inequality.md): 좌표를 하나씩 뺀 묶음들의 엔트로피 합이 전체의 n−1 배 이상이라는 부등식, 평균 엔트로피의 감소와 독립일 때의 등호, 초입방체 부분집합의 모서리 수 상한, 상대 엔트로피판과 엔트로피의 텐서화
   - [Kahn–Zhao 정리](kahn-zhao-theorem.md): d 정칙 그래프의 독립집합 수가 (2^(d+1)−1)^(n/2d) 이하이고 완전 이분 그래프의 서로소 합에서 등호라는 정리, 순환과 정사각형의 비교, Shearer 보조정리로 하는 이분 그래프의 증명과 Zhao 의 이중 덮개, 단단한 알갱이 모형의 분배함수. 독립집합 문제(계산 개관)를 먼저 읽는다
-    - [Galvin–Tetali 정리](galvin-tetali-theorem.md): d 정칙 이분그래프에서 모든 목표 그래프로 가는 준동형 수가 정점 하나당 K(d,d) 에서 가장 크다는 정리, Shearer 보조정리와 Jensen 부등식의 엔트로피 증명, 이분이 아닐 때의 반례. 그래프 개관의 그래프 준동형을 먼저 읽는다
+    - [Galvin–Tetali 정리](galvin-tetali-theorem.md): d 정칙 이분그래프에서 모든 목표 그래프로 가는 준동형 수가 정점 하나당 K(d,d) 에서 가장 크다는 정리, Shearer 보조정리와 [Jensen 부등식](jensen-inequality.md)의 엔트로피 증명, 이분이 아닐 때의 반례. 그래프 개관의 그래프 준동형을 먼저 읽는다
 - [Erdős–Rényi 랜덤 그래프](erdos-renyi-graphs.md): 간선을 독립으로 넣은 그래프의 문턱 현상, 연결성과 거대 성분
   - [Janson 부등식](janson-inequality.md): 겹치는 드문 사건이 하나도 일어나지 않을 확률의 상한 exp(−μ+Δ/2), Harris 하한, 겹침이 큰 경우와 무작위 그래프의 삼각형
   - [구성 모형](configuration-model.md): 차수열을 정해 반쪽 간선을 무작위로 짝짓는 그래프, 단순할 확률과 고른 분포, Molloy–Reed 거대 성분 판정과 두꺼운 꼬리 차수
   - [편향 Maker–Breaker 게임](biased-maker-breaker-games.md): Breaker 가 한 번에 b 개를 차지하는 게임의 문턱 편향, Beck 판정과 연결성·Hamilton 게임의 n/ln n, 랜덤 그래프 직관과 삼각형 게임의 √n
   - [준무작위 그래프](quasirandom-graphs.md): 간선 밀도와 네 칸 순환의 수가 무작위 그래프와 같은 그래프 열, 고윳값·불일치·부분 그래프 수와의 동치인 Chung–Graham–Wilson 정리
-    - [준무작위 토너먼트](quasirandom-tournaments.md): 어느 두 무리 사이의 승패도 거의 반반인 토너먼트 열, 일치 수의 합과 승패 행렬의 고윳값으로 하는 Chung–Graham 동치, Paley 토너먼트, 순위의 역전 수 하한
+    - [준무작위 토너먼트](quasirandom-tournaments.md): 어느 두 무리 사이의 승패도 거의 반반인 토너먼트 열, 일치 수의 합과 승패 행렬의 고윳값으로 하는 Chung–Graham 동치, [Paley 토너먼트](paley-tournaments.md), 순위의 역전 수 하한
   - [Potts 모형](potts-model.md): 그래프의 정점에 색을 배정하는 분포, 무작위 클러스터 표현과 분배함수의 전개
   - [부울 함수의 Fourier 해석](boolean-fourier.md): 초입방체 위 함수의 Fourier 전개, 영향력과 잡음 민감도
     - [굽은 함수](bent-functions.md): Walsh 계수의 절댓값이 모두 2^(m/2) 인 함수, 비선형성의 상한, 미분의 균형과 Hadamard 차분집합, Maiorana–McFarland 구성
@@ -205,7 +205,7 @@ graph TD
   - [Kahn–Kalai–Linial 정리](kkl-theorem.md): 균형 잡힌 부울 함수에는 영향력이 log n/n 이상인 좌표가 있다. 초축약성을 쓴 증명, Tribes 함수, Friedgut 정리
     - [Friedgut junta 정리](friedgut-junta-theorem.md): 총 영향력이 K 이하인 부울 함수는 좌표 2^O(K/ε) 개짜리 함수와 ε-가깝다. 초축약성으로 낮은 준위를 누르는 증명, 지수의 필요성, Bourgain 의 일반화
   - [다항식의 불변 원리](invariance-principle-polynomials.md): 영향력이 작은 저차 다항식의 값 분포가 ±1 입력과 Gauss 입력에서 가깝다는 정리, Lindeberg 치환과 Borell 의 등주정리로 얻는 Majority is Stablest
-- [고차원 Expander](high-dimensional-expanders.md): 꼭짓점 주변의 연결 고리가 모두 잘 연결된 단체 복합체, 사면체 겉면의 고윳값 −1/2 과 −1/3, 내림 정리 λ/(1−λ), 내림-올림 걷기의 곱 공식 하한, 스핀계의 복합체와 Glauber 동역학
+- [고차원 Expander](high-dimensional-expanders.md): 꼭짓점 주변의 연결 고리가 모두 잘 연결된 단체 복합체, 사면체 겉면의 고윳값 −1/2 과 −1/3, 내림 정리 λ/(1−λ), 내림-올림 걷기의 곱 공식 하한, 스핀계의 복합체와 [Glauber 동역학](glauber-dynamics.md)
 
 ## 위상적 조합론
 
@@ -234,7 +234,7 @@ graph TD
   - [Casselman–Shalika 공식](casselman-shalika.md): 비분기 자리의 구면 Whittaker 함수 값을 쌍대군의 기약지표로 주는 공식
 - [Lindström–Gessel–Viennot 보조정리](lindstrom-gessel-viennot-lemma.md): 서로 만나지 않는 경로 체계의 가중치 합을 경로 수 행렬의 행렬식으로 주는 정리, 첫 교점에서 꼬리를 맞바꾸는 부호 반전 짝짓기, 평면 그래프에서의 개수 공식과 [완전 음 아닌 행렬](totally-nonnegative-matrices.md), Catalan 수의 Hankel 행렬식과 Jacobi–Trudi 항등식. 선형대수 개관의 행렬식을 먼저 읽는다
   - [평면 분할](plane-partitions.md): 구석에 쌓은 정육면체 더미를 적은 수의 표, MacMahon 생성함수와 상자 공식, 육각형의 마름모 쪽매와의 대응, 겹치지 않는 경로의 이항계수 행렬식
-  - [Pólya 빈도 수열](polya-frequency-sequences.md): Toeplitz 행렬이 완전 음 아닌 행렬인 수열, 로그 오목성과 합성곱에 대한 닫힘, 생성함수의 곱 꼴을 주는 Aissen–Schoenberg–Whitney–Edrei 정리, 실근 다항식의 계수. 선형대수 개관의 완전 음 아닌 행렬을 먼저 읽는다
+  - [Pólya 빈도 수열](polya-frequency-sequences.md): [Toeplitz 행렬](toeplitz-matrices.md)이 완전 음 아닌 행렬인 수열, 로그 오목성과 합성곱에 대한 닫힘, 생성함수의 곱 꼴을 주는 Aissen–Schoenberg–Whitney–Edrei 정리, 실근 다항식의 계수. 선형대수 개관의 완전 음 아닌 행렬을 먼저 읽는다
   - [완전 음 아닌 Grassmann 다양체](totally-nonnegative-grassmannian.md): 최대 소행렬식을 모두 0 이상으로 맞출 수 있는 부분공간, 반 바퀴 안에서 반시계로 도는 평면 벡터, 양의 세포와 장식된 순열, Gr(2,4) 의 세포 33 개, k(n−k)+1 개 좌표의 양성 판정, plabic 그래프와 닫힌 공. 선형대수 개관의 완전 음 아닌 행렬과 Grassmann 다양체를 먼저 읽는다
     - [Heilmann–Lieb 정리](heilmann-lieb-theorem.md): 매칭 다항식의 근이 모두 실수이고 절댓값이 2√(Δ−1) 미만이라는 정리, 꼭짓점 하나를 지우는 점화식과 끼움, Godsil 의 경로 나무, 매칭 수열의 로그 오목성. 그래프 이론 개관의 매칭을 먼저 읽는다
 - [교대 부호 행렬](alternating-sign-matrices.md): 행과 열마다 1 과 −1 이 번갈아 나오는 행렬, Dodgson 응축의 λ 행렬식을 전개한 Robbins–Rumsey 공식, 개수의 곱 공식과 단조 삼각형, 정사각 얼음 모형, 2 가중 셈. 선형대수 개관의 행렬식을 먼저 읽는다
@@ -244,7 +244,7 @@ graph TD
   - [미분 순서집합](differential-posets.md): 위로 덮는 원소가 아래로 덮이는 원소보다 r 개 많은 층진 순서집합, DU−UD=rI 와 Fibonacci 격자
 - [Robinson–Schensted–Knuth 대응](robinson-schensted-knuth.md): 순열을 행 삽입으로 같은 모양의 표준 Young 대각표 쌍으로 보내는 전단사, 역순열의 대칭성과 Cauchy 항등식
   - [최장 증가 부분수열](longest-increasing-subsequence.md): 꼬리 배열로 길이를 구하는 알고리즘, RSK 모양의 첫 행이 그 길이라는 Schensted 정리, 무작위 순열에서의 Tracy–Widom 요동
-  - [Gessel 항등식](gessel-identity.md): 가장 긴 증가 부분수열이 k 이하인 순열의 수를 Bessel 함수의 Toeplitz 행렬식으로 적는 공식, Cauchy–Binet 공식을 쓰는 증명
+  - [Gessel 항등식](gessel-identity.md): 가장 긴 증가 부분수열이 k 이하인 순열의 수를 [Bessel 함수](bessel-functions.md)의 Toeplitz 행렬식으로 적는 공식, Cauchy–Binet 공식을 쓰는 증명
 - [Jeu de taquin](jeu-de-taquin.md): 기울어진 대각표의 수를 빈칸으로 밀어 보통의 대각표로 정렬하는 규칙, 결과가 미는 순서와 무관하고 RSK 삽입과 같다
 - [Knuth 동치](knuth-equivalence.md): 세 글자 바꾸기로 이어지는 낱말을 모으는 동치관계, 같은 삽입 대각표와 동치이고 몫이 plactic 모노이드다
   - [결정 기저](crystal-bases.md): 낱말 위의 괄호 맞추기 규칙으로 긋는 결정 그래프, 연결 성분이 반표준 대각표의 결정과 동형이고 Knuth 동치가 같은 자리와 동치라는 정리

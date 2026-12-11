@@ -66,7 +66,7 @@ graph TD
   - [자산 가격 결정의 기본 정리](fundamental-theorem-of-asset-pricing.md): 한 기간 시장에서 차익 거래가 없는 것과 모든 성분이 양수인 상태 가격 벡터가 있는 것의 동치, Stiemke 보조정리, 위험 중립 확률과 완비 시장의 가격 유일성
   - [Fourier–Motzkin 소거법](fourier-motzkin-elimination.md): 변수 하나의 위 한계와 아래 한계를 짝지어 지우는 부등식 연립의 사영, 모든 변수를 지워 얻는 Farkas 보조정리, 부등식 수의 증가와 정수해의 Omega 검사
 - [Gordan 보조정리](gordan-lemma.md): 유리 다면 원뿔의 정수점이 유한 개의 Hilbert 기저로 생성된다는 정리, 기약 원소의 최소 기저
-  - [Graver 기저](graver-basis.md): 정수 영공간에서 부호를 지키며 더 쪼갤 수 없는 벡터의 유한 집합, 부합 분해, 정수계획의 시험 집합, 격자 기저와 Gröbner 기저와의 비교
+  - [Graver 기저](graver-basis.md): 정수 영공간에서 부호를 지키며 더 쪼갤 수 없는 벡터의 유한 집합, 부합 분해, 정수계획의 시험 집합, 격자 기저와 [Gröbner 기저](groebner-bases.md)와의 비교
 - [Lagrange 승수법](lagrange-multipliers.md): 등식 제약 아래 극값점에서 목적함수의 기울기가 제약 기울기의 일차결합이라는 조건, 정칙점과 이계 조건
   - [평균-분산 포트폴리오](mean-variance-portfolio.md): 기대수익을 고정하고 수익률 분산을 최소화하는 자산 배분, 효율적 경계의 닫힌 꼴과 접점 포트폴리오
 - [Lagrange 쌍대성](lagrange-duality.md): 제약을 쌍대변수로 옮기는 변환과 최적성 조건
@@ -100,7 +100,7 @@ graph TD
   - [할선법](secant-method.md): 도함수 대신 최근 두 점의 분할 차분을 쓰는 반복, 황금비 차수의 수렴, 가위치법과 중근에서의 선형 수렴
     - [Brent 법](brent-method.md): 부호가 바뀌는 구간을 유지하며 역 이차 보간과 할선 걸음을 쓰고 믿을 수 없으면 이분하는 방법, 수렴 보장과 1.839 차수
     - [Ridders 법](ridders-method.md): 구간의 두 끝과 가운데의 함숫값에 지수함수를 곱해 한 직선 위에 놓고 그 영점으로 가는 방법, 걸음마다 절반 이하로 주는 구간과 지수 곱 직선에서의 정확성
-    - [Anderson 가속](anderson-acceleration.md): 고정점 반복의 최근 g 값들을 잔차 결합이 가장 작아지는 비율로 섞는 가속, 깊이 1 에서 할선법과 같음, 선형 문제에서 GMRES 와의 대응
+    - [Anderson 가속](anderson-acceleration.md): 고정점 반복의 최근 g 값들을 잔차 결합이 가장 작아지는 비율로 섞는 가속, 깊이 1 에서 할선법과 같음, 선형 문제에서 [GMRES](gmres.md) 와의 대응
     - [Muller 법](muller-method.md): 최근 세 점을 지나는 이차식의 영점으로 움직이는 반복, 실수 초깃값에서 닿는 복소수 근과 1.839 차수
   - [중근에서의 Newton 법](newton-method-multiple-roots.md): 중복도 m 의 근에서 Newton 법이 비 1 − 1/m 로 느려지는 이유, 걸음에 m 을 곱한 반복과 f/f′ 에 쓴 Schröder 법의 이차 수렴, 중복도의 추정과 도달할 수 있는 정밀도
   - [Smale α 이론](smale-alpha-theory.md): 한 점에서의 값과 도함수로 Newton 걸음의 길이 β 와 휘는 정도 γ 를 곱한 α 를 계산해 그 점이 근사 영점임을 증명하는 판정, α 정리와 γ 정리
@@ -246,16 +246,16 @@ graph TD
 먼저 읽을 갈래: 볼록성과 쌍대성. 먼저 읽을 것: [동적 계획법](dynamic-programming.md)(계산 개관), [가제어성](controllability.md), [Sylvester 방정식](sylvester-equation.md)(선형대수 개관), [Brouwer 차수](brouwer-degree.md)(위상 개관), [Barbalat 보조정리](barbalat-lemma.md)(해석 개관), [Nyquist 판정법](nyquist-criterion.md)(복소해석 개관). 시작 문서: [선형 이차 조절기](linear-quadratic-regulator.md).
 
 - [PID 제어](pid-control.md): 오차와 그 누적과 변화율의 상수배를 더한 입력, 적분 동작이 정상 상태 오차를 없애는 끝값 정리 계산, 이득으로 닫힌 고리 극을 놓는 PI 설계, 거른 미분, 적분 포화, Ziegler–Nichols 조율
-  - [내부 모형 원리](internal-model-principle.md): 목표값과 외란을 만드는 동역학의 극을 제어기가 가져야 오차가 0 으로 간다는 원리, 신호 생성 다항식과 조정의 조건, 장치가 바뀌어도 조정이 유지되는 Francis–Wonham 정리, 장치 영점의 장애, 공진 제어기와 반복 제어. 복소해석 개관의 Bode 감도 적분을 함께 읽는다
+  - [내부 모형 원리](internal-model-principle.md): 목표값과 외란을 만드는 동역학의 극을 제어기가 가져야 오차가 0 으로 간다는 원리, 신호 생성 다항식과 조정의 조건, 장치가 바뀌어도 조정이 유지되는 Francis–Wonham 정리, 장치 영점의 장애, 공진 제어기와 반복 제어. 복소해석 개관의 [Bode 감도 적분](bode-sensitivity-integral.md)을 함께 읽는다
   - [Smith 예측기](smith-predictor.md): 지연이 없는 모형의 출력으로 되먹임해 지연을 특성방정식에서 없애는 제어기, 1 초 지연에서 불안정해지는 PI 고리와 1 초 늦춘 응답, 지연 오차에 대한 작은 이득 조건, 불안정한 장치의 내부 불안정, Youla 매개화의 Q 로 쓴 꼴
-  - [반복 학습 제어](iterative-learning-control.md): 같은 작업을 되풀이하는 계에서 지난 시행의 오차를 다음 입력에 더하는 방법, 세 번 만에 오차가 0 이 되는 예, 아래 삼각 Toeplitz 행렬로 들어 올린 계, 오차 전파 I−PL, |1−γCB|<1 의 Arimoto 조건, 과도 증가와 노름 조건
+  - [반복 학습 제어](iterative-learning-control.md): 같은 작업을 되풀이하는 계에서 지난 시행의 오차를 다음 입력에 더하는 방법, 세 번 만에 오차가 0 이 되는 예, 아래 삼각 [Toeplitz 행렬](toeplitz-matrices.md)로 들어 올린 계, 오차 전파 I−PL, |1−γCB|<1 의 Arimoto 조건, 과도 증가와 노름 조건
     - [반복 제어](repetitive-control.md): 한 주기 전의 입력에 한 주기 전의 오차를 걸러 더하는 되먹임, 비례 되먹임이 주기마다 같은 오차를 남기는 예, 모든 고조파의 극을 가진 반복 보상기 1/(1−z⁻ᴺ), 주기 사이의 오차 전파, 1−LG 의 크기가 1 미만이라는 수렴 조건, Q 필터
   - [적분기 와인드업 방지](anti-windup.md): 입력이 포화된 동안 적분값이 쌓이지 않게 하는 방법, 히터 예에서 0.958 의 넘침을 0.834 로 줄이는 역계산, 조건부 적분, 포화 중 적분 상태의 수렴값, 추적 시간 상수의 선택
 - [앞섬–뒤짐 보상기](lead-lag-compensator.md): 영점 하나와 극 하나로 위상이나 낮은 주파수 이득을 고치는 제어기, 위상 여유 18° 를 51.8° 로 늘리는 예, 기하평균 주파수의 최대 위상 arcsin((p−z)/(p+z)), 높은 주파수 잡음, PID 제어의 극한. 복소해석 개관의 Bode 선도를 먼저 읽는다
 - [기술 함수](describing-function.md): 비선형 소자를 사인파 진폭마다의 기본 진동수 이득으로 바꾼 것, 계전기 되먹임에서 어림한 진폭 1/(2π) 와 주기 2π/√3, 포화 소자의 기술 함수, 조화 균형 방정식, 높은 조화가 줄어드는 어림의 근거, 극한 순환의 안정성, 계전기 자동 조율
 - [Youla 매개화](youla-parametrization.md): 장치를 안정화하는 제어기 전체를 안정한 전달 함수 Q 하나로 늘어놓는 방법, 내부 안정성, 서로소 분해와 Bézout 항등식, 감도 함수가 Q 에 대해 일차식이 되는 것, 불안정한 극과 영점의 보간 제약, 볼록 설계와 모형 맞춤
   - [내부 모형 제어](internal-model-control.md): 제어기 안의 모형 출력과 측정값의 차이만 되먹임하는 구조, 1/(s+1) 에서 빠르기 λ 하나로 정해지는 PI 제어기, T=GQ 와 S=1−GQ 의 일차식, 영점과 지연을 남기는 설계 절차, 자동으로 생기는 적분 동작, 1차 지연 장치의 PI 규칙, 모형 오차의 작은 이득 조건
-- [선형 이차 조절기](linear-quadratic-regulator.md): 선형계에서 상태 이탈과 입력 크기의 이차 비용을 최소화하는 되먹임, Riccati 재귀와 대수 Riccati 방정식, Kalman 필터와의 쌍대성
+- [선형 이차 조절기](linear-quadratic-regulator.md): 선형계에서 상태 이탈과 입력 크기의 이차 비용을 최소화하는 되먹임, Riccati 재귀와 대수 Riccati 방정식, [Kalman 필터](kalman-filter.md)와의 쌍대성
   - [대수 Riccati 방정식](algebraic-riccati-equation.md): 무한 구간 조절기의 이득을 주는 행렬 방정식, Hamilton 행렬의 고윳값으로 안정화 해를 고르는 방법, Schur 방법과 Newton–Kleinman 반복
     - [H∞ 제어](h-infinity-control.md): 외란이 출력에서 커지는 배율의 최댓값을 γ 미만으로 누르는 제어기, γ⁻² 항이 더해진 상태 되먹임 Riccati 방정식과 제곱 완성 증명, 두 Riccati 방정식과 스펙트럼 반지름 조건의 출력 되먹임 정리, γ→∞ 극한의 [선형 이차 Gauss 제어](linear-quadratic-gaussian-control.md)
       - [H∞ 고리 모양 다듬기](h-infinity-loop-shaping.md): 개루프 이득의 모양을 가중치로 정한 뒤 정규화 서로소 인수 오차에 대한 안정 여유가 가장 큰 제어기를 구하는 설계, 작은 이득 정리로 본 강건 안정성, Riccati 해 두 개로 적히는 최대 여유 1/√(1+ρ(XZ)), 적분기에서 이득 1 이 주는 여유 0.707
@@ -268,7 +268,7 @@ graph TD
     - [확률적 모형 예측 제어](stochastic-mpc.md): 외란을 확률분포로 두고 제약을 정해 둔 확률 이상으로 지키게 하는 방법, 기회 제약, 정규 외란에서 분위수와 표준편차만큼 조인 확정적 등가식, 분포를 모를 때의 Cantelli 계수, 결합 기회 제약, 재귀적 가능성
   - [선형 이차 Gauss 제어](linear-quadratic-gaussian-control.md): 잡음 섞인 측정만 받는 선형계에서 Kalman 필터의 추정값에 조절기 이득을 곱하는 최적 제어, 분리 원리, 황금비 예의 평균 비용 √5, 최소 평균 비용의 분해, 닫힌 계의 고윳값, 안정 여유가 보장되지 않는 Doyle 의 예. 통계 개관의 Kalman 필터를 먼저 읽는다
     - [루프 전달 회복](loop-transfer-recovery.md): 입력 쪽 잡음을 크게 가정한 Kalman 필터로 출력 되먹임 고리를 상태 되먹임 고리에 가깝게 하는 설계, 위치만 재는 수레에서 이득 배율 상한 3 이 잡음 세기와 함께 커지는 예, 최소 위상 장치에서의 Doyle–Stein 극한, 오른쪽 반평면 영점의 장애, 측정 잡음 증폭, 출력 쪽 회복
-- [되먹임 선형화](feedback-linearization.md): 비선형 항을 입력으로 지워 닫힌 계를 선형계로 만드는 설계, 진자의 중력 항을 지우는 예, Lie 미분과 상대 차수, 정규형과 영 동역학, 최소 위상 계의 국소 안정화, 상태 선형화의 조건
+- [되먹임 선형화](feedback-linearization.md): 비선형 항을 입력으로 지워 닫힌 계를 선형계로 만드는 설계, 진자의 중력 항을 지우는 예, [Lie 미분](lie-derivative.md)과 상대 차수, 정규형과 영 동역학, 최소 위상 계의 국소 안정화, 상태 선형화의 조건
   - [미분 평탄성](differential-flatness.md): 상태와 입력이 한 출력과 그 도함수들의 함수로 적히는 성질, 진자를 1 초 만에 옮기는 입력을 미분만으로 구하는 궤적 계획, 동적 되먹임 선형화와의 관계, 바퀴 달린 수레
 - [역진 설계](backstepping.md): 입력이 적분기를 거쳐 들어가는 비선형 계를 가상 입력으로 한 단계씩 안정화하는 설계, 제어 Lyapunov 함수, 엄격 되먹임 꼴, 적분기 역진 보조정리와 차이 변수의 제곱을 더한 Lyapunov 함수. 해석 개관의 Lyapunov 안정성을 먼저 읽는다
 - [미끄럼 모드 제어](sliding-mode-control.md): 곡면의 부호로 입력을 바꿔 유한 시간에 곡면에 닿고 머물게 하는 제어, 비례 되먹임이 외란 앞에서 멈추는 예, 도달 조건과 [Filippov 해](filippov-solutions.md), 등가 입력, 2 차 계의 곡면, 정합 외란에 대한 불변성, 떨림과 경계층, 초꼬임 알고리즘. 해석 개관의 Lyapunov 안정성을 먼저 읽는다

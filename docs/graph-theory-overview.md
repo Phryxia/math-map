@@ -53,7 +53,7 @@ graph TD
   - [완전그래프의 교차수](complete-graph-crossing-number.md): $\mathrm{cr}(K_n)$ 의 확정값과 Guy 의 그림, 두 번 세기 하한
   - [Steinitz 정리](steinitz-theorem.md): 3 차원 볼록 다면체의 그래프가 3-연결 평면 그래프와 같다는 정리, Schlegel 도형과 Balinski 정리, Δ–Y 변환과 원 채움에 의한 실현
   - [원 채움 정리](circle-packing-theorem.md): 모든 평면 그래프가 내부가 겹치지 않는 원판들의 접촉 그래프라는 Koebe–Andreev–Thurston 정리, 동전 넷의 K₄ 와 반지름 2/√3 − 1, 극대 평면 그래프에서의 Möbius 유일성, 각의 합을 맞추는 반지름 반복, 쌍대 원 채움으로 얻는 다면체 실현, 이산 등각 사상과 분리자
-  - [평면 분리자 정리](planar-separator-theorem.md): 정점 n 개의 평면 그래프에서 O(√n) 개를 지워 조각을 2n/3 이하로 나누는 Lipton–Tarjan 정리, 5 × 5 격자의 가운데 줄, 너비 우선 탐색의 층과 짧은 기본 순환, 격자로 본 최적성, 중첩 분할과 근사 알고리즘
+  - [평면 분리자 정리](planar-separator-theorem.md): 정점 n 개의 평면 그래프에서 O(√n) 개를 지워 조각을 2n/3 이하로 나누는 Lipton–Tarjan 정리, 5 × 5 격자의 가운데 줄, 너비 우선 탐색의 층과 짧은 기본 순환, 격자로 본 최적성, 중첩 분할과 [근사 알고리즘](approximation-algorithms.md)
     - [중첩 분할](nested-dissection.md): 분리자를 맨 나중에 소거하기를 재귀로 되풀이하는 Gauss 소거 순서, 별 그래프의 채움 12 와 0, 소거 그래프와 채움 간선, 격자와 평면 그래프의 O(n log n) 채움과 O(n³ᐟ²) 곱셈, 채움 최소화의 NP-완전성. 선형대수 개관의 Gauss 소거법을 먼저 읽는다
       - [최소 차수 순서](minimum-degree-ordering.md): 매 단계 소거 그래프에서 차수가 가장 작은 정점을 소거하는 순서, 한 단계 채움의 상한 d(d−1)/2, Markowitz 규칙, 현 그래프에서 채움 0 을 주는 최소 채움 규칙, 몫 그래프와 근사 최소 차수
       - [현 그래프](chordal-graphs.md): 길이 4 이상의 순환마다 현이 있는 그래프, 채움 없는 소거 순서와 완벽 소거 순서, Dirac 정리와 Fulkerson–Gross 정리, 사전식 너비 우선 탐색의 선형 시간 인식, 극대 클릭과 채색, 채움 최소화와 나무폭, 나무의 부분나무 표현
@@ -119,7 +119,7 @@ graph TD
 
 먼저 읽을 갈래: 기본 구조. 먼저 읽을 것: [유한 확률 공간](probability.md)(확률 개관). 시작 문서: [최소 신장트리](minimum-spanning-tree.md).
 
-- [최소 신장트리](minimum-spanning-tree.md): 탐욕 알고리즘이 최적해를 주는 독립성 구조
+- [최소 신장트리](minimum-spanning-tree.md): [탐욕 알고리즘](greedy-algorithms.md)이 최적해를 주는 독립성 구조
   - [유향 신장트리](arborescences.md): 뿌리에서 모든 정점으로 경로가 하나씩 있는 호의 집합, 순환을 줄이는 Chu–Liu/Edmonds 최소 비용 알고리즘과 Edmonds 가지 정리
   - [접합 나무](junction-trees.md): 극대 클릭을 같은 변수가 끊기지 않게 이은 나무, running intersection 성질, 현 그래프와의 동치, 교집합 크기의 최대 가중 생성 나무, 메시지 왕복으로 모든 주변분포를 얻는 알고리즘. 기본 구조의 현 그래프와 확률 개관의 확률 그래프 모형을 먼저 읽는다
 - [Steiner 나무 문제](steiner-tree-problem.md): 단말 밖의 정점을 지나도 되는 최소 비용 연결 나무, 거리 폐포의 2-근사와 Dreyfus–Wagner 동적 계획법, Euclid 판본의 120° 조건
@@ -205,10 +205,10 @@ graph TD
 - [초입방체 그래프](hypercube-graphs.md): 한 비트만 다른 이진 문자열을 이은 그래프, 반사 [Gray 부호](gray-code.md)의 Hamilton 순환, 지표 벡터로 얻는 고윳값 n − 2i, 간선 등주 부등식, 정점 절반 하나 더의 유도 부분그래프에서 최대 차수 √n
 - [Petersen 그래프](petersen-graph.md): 다섯 원소의 두 원소 부분집합을 서로소일 때 이은 3-정규 그래프, 둘레 5 와 지름 2, 간선을 세 색으로 칠할 수 없고 Hamilton 순환이 없는 가장 작은 반례
 - [강정칙 그래프](strongly-regular-graphs.md): 공통 이웃 수가 이웃 여부로만 정해지는 그래프, 인접행렬의 세 고윳값과 중복도의 정수성, 지름 2 의 Moore 그래프가 차수 2, 3, 7, 57 에서만 가능하다는 Hoffman–Singleton 정리, 회의 그래프와 회의 행렬
-  - [Paley 그래프](paley-graphs.md): 유한체에서 차가 제곱수인 원소를 이은 자기 여그래프, 17 정점에서 얻는 R(4,4) ≥ 18, 회의 그래프의 매개변수와 Gauss 합으로 얻는 고윳값, 클릭 수의 √q 상한, 간선의 고른 분포
+  - [Paley 그래프](paley-graphs.md): 유한체에서 차가 제곱수인 원소를 이은 자기 여그래프, 17 정점에서 얻는 R(4,4) ≥ 18, 회의 그래프의 매개변수와 [Gauss 합](gauss-sums.md)으로 얻는 고윳값, 클릭 수의 √q 상한, 간선의 고른 분포
     - [Paley 토너먼트](paley-tournaments.md): q≡3 mod 4 인 유한체에서 차가 제곱수인 방향으로 승패를 정한 토너먼트, 화살표를 옮기는 아핀 대칭, 두 팀을 함께 이기는 팀이 (q−3)/4 개인 이중 정칙성, 모든 k 팀을 이기는 팀이 있다는 Graham–Spencer 정리, 반대칭 Hadamard 행렬. 먼저 토너먼트를 읽는다
   - [거리 정칙 그래프](distance-regular-graphs.md): 어느 정점에서 보아도 거리별 층과 층 사이 이웃 수가 같은 그래프, 교차 배열과 층의 크기, 거리 행렬의 점화식, 삼중대각 행렬로 얻는 d + 1 개의 고윳값과 Biggs 의 중복도 공식, 지름 3 이상의 Moore 그래프의 비존재
-    - [Johnson 그래프](johnson-graphs.md): k 원소 부분집합을 원소 하나 바꾸기로 이은 그래프, 원소를 바꾸는 수로 정해지는 교차 배열, 고윳값 (k−j)(n−k−j)−j, Kneser 그래프와의 관계
+    - [Johnson 그래프](johnson-graphs.md): k 원소 부분집합을 원소 하나 바꾸기로 이은 그래프, 원소를 바꾸는 수로 정해지는 교차 배열, 고윳값 (k−j)(n−k−j)−j, [Kneser 그래프](kneser-graphs.md)와의 관계
       - [Grassmann 그래프](grassmann-graphs.md): 유한체 위 k 차원 부분공간을 교집합 차원으로 이은 그래프, Gauss 이항계수로 세는 정점, 1 차원 부분공간 수로 바꾼 교차 배열과 고윳값, q→1 에서 Johnson 그래프. 먼저 유한체를 읽는다
     - [Hamming 그래프](hamming-graphs.md): 길이 d 의 q 진 낱말을 한 자리 바꾸기로 이은 그래프, 완전그래프의 데카르트 곱, 교차 배열 (d−i)(q−1) 과 i, 고윳값 d(q−1)−qj, Doob 그래프와의 매개변수 공유. 먼저 초입방체 그래프를 읽는다
       - [Shrikhande 그래프](shrikhande-graph.md): 4×4 원환면 칸을 가로, 세로, 대각선으로 이은 srg(16,6,2,2), 이웃이 6 각형이라 H(2,4) 와 구별되는 공스펙트럼 쌍, Shrikhande 의 유일성 정리, Doob 그래프

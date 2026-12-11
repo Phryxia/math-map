@@ -194,7 +194,7 @@ graph TD
 - [동적 계획법](dynamic-programming.md): 부분문제의 DAG(directed acyclic graph) 위에서 값을 위상순으로 채운다
   - [편집 거리](edit-distance.md): 삽입, 삭제, 교체의 최소 횟수를 앞부분 쌍의 표로 $O(mn)$ 시간에 계산한다. 거리 공리와 최장 공통 부분수열, 이차 시간의 하한
     - [Hirschberg 알고리즘](hirschberg-algorithm.md): 첫 문자열의 가운데에서 두 번째 문자열을 자를 자리를 앞뒤 두 행의 거리 합으로 찾아 재귀해, 최적 정렬을 O(mn) 시간과 O(m+n) 공간에 구한다
-  - [행렬 연쇄 곱셈](matrix-chain-multiplication.md): 행렬 여러 개를 곱하는 괄호 묶기 가운데 곱셈 횟수가 가장 적은 것을 구간 비용의 표로 $O(n^3)$ 시간에 찾는다. 최적 부분구조, Hu–Shing 의 삼각분할, Catalan 수만큼의 괄호 묶기
+  - [행렬 연쇄 곱셈](matrix-chain-multiplication.md): 행렬 여러 개를 곱하는 괄호 묶기 가운데 곱셈 횟수가 가장 적은 것을 구간 비용의 표로 $O(n^3)$ 시간에 찾는다. 최적 부분구조, Hu–Shing 의 삼각분할, [Catalan 수](catalan-numbers.md)만큼의 괄호 묶기
   - [Courcelle 정리](courcelle-theorem.md): 단항 2차 논리로 쓴 그래프 성질이 나무폭으로 묶인 그래프에서 선형 시간에 판정된다는 정리, 나무 오토마타로의 번역
 - [탐욕 알고리즘](greedy-algorithms.md): 매 단계 기준에 따라 가장 좋아 보이는 후보를 고르고 바꾸지 않는다. 탐욕 선택 성질과 교환 논증, matroid 의 Rado–Edmonds 정리, 표준 동전 체계, 집합 덮개의 Hₙ 근사
   - [구간 스케줄링](interval-scheduling.md): 겹치지 않는 작업을 가장 많이 고르는 문제를 끝나는 시각이 이른 작업부터 고르는 탐욕으로 풀고, 가중판을 끝 순서의 점화식으로 푼다. 교환 논증과 구간 분할의 방 개수
@@ -291,7 +291,7 @@ graph TD
   - [왼쪽 치우침 힙](leftist-heaps.md): 오른쪽 끝 경로가 로그 길이가 되게 기울인 힙 트리로 합치기를 $O(\log n)$ 에 한다. 기울어진 힙의 분할상환 분석
   - [Fibonacci 힙](fibonacci-heaps.md): 정리를 최솟값 삭제까지 미뤄 키 감소를 분할상환 상수 시간에 한다. 연쇄 자르기와 차수의 상한
     - [짝짓기 힙](pairing-heaps.md): 나무 한 그루에 원소를 두고 최솟값 삭제 때 자식들을 둘씩 짝지어 잇는다. 최솟값 삭제의 분할상환 $O(\log n)$ 과 키 감소의 $\Omega(\log\log n)$ 하한
-      - [순위 짝짓기 힙](rank-pairing-heaps.md): 반나무에 순위를 두고 순위가 같은 것끼리만 이어 키 감소를 분할상환 O(1) 에 한다. 2형 순위 규칙과 Fibonacci 수 크기 하한, 연쇄 자르기 없는 순위 고치기
+      - [순위 짝짓기 힙](rank-pairing-heaps.md): 반나무에 순위를 두고 순위가 같은 것끼리만 이어 키 감소를 분할상환 O(1) 에 한다. 2형 순위 규칙과 [Fibonacci 수](fibonacci-numbers.md) 크기 하한, 연쇄 자르기 없는 순위 고치기
 - [트립](treaps.md): 키마다 무작위 우선순위를 붙여 키로는 탐색 트리, 우선순위로는 힙인 트리를 유지한다. 조상 확률 1/(|i−j|+1) 과 기대 깊이 2 ln n, 분할과 병합
 - [스킵 리스트](skip-lists.md): 동전 던지기로 높이를 정한 정렬 목록의 층으로 찾기와 삽입을 기대 로그 시간에 한다
 - [세그먼트 트리](segment-trees.md): 배열을 반씩 나눈 구간마다 결합적 연산의 값을 저장해 구간 질의와 갱신을 $O(\log n)$ 에 한다. 지연 전파와 Fenwick 트리
@@ -360,7 +360,7 @@ graph TD
 - [양자 회로](quantum-circuits.md): 큐비트의 텐서곱 공간 위 유니터리 게이트와 측정, 보편 게이트 집합과 BQP(bounded-error quantum polynomial time)
   - [Deutsch–Jozsa 알고리즘](deutsch-jozsa-algorithm.md): 상수 함수와 균형 함수를 위상 질의 한 번과 Hadamard 변환으로 가르는 양자 알고리즘, 결정적 고전 질의 하한 2^(n-1)+1 과 Bernstein–Vazirani 문제
   - [보손 표본추출](boson-sampling.md): 광자 n 개가 선형 광학 회로를 지나 나오는 출력 배치의 분포에서 표본을 뽑는 문제, 확률이 부분행렬 영구식의 절댓값 제곱이라는 공식, 정확한 고전 표본추출이 다항 계층을 무너뜨린다는 Aaronson–Arkhipov 정리
-    - [Gauss 보손 표본추출](gaussian-boson-sampling.md): 압착 진공을 광학 회로에 넣어 센 광자 수의 분포, 출력 확률이 부분행렬 hafnian 의 절댓값 제곱이라는 공식, Takagi 분해로 그래프를 부호화해 완전 매칭이 많은 부분그래프를 뽑는 방법
+    - [Gauss 보손 표본추출](gaussian-boson-sampling.md): 압착 진공을 광학 회로에 넣어 센 광자 수의 분포, 출력 확률이 부분행렬 hafnian 의 절댓값 제곱이라는 공식, [Takagi 분해](takagi-factorization.md)로 그래프를 부호화해 완전 매칭이 많은 부분그래프를 뽑는 방법
       - [토론토니안](torontonian.md): 문턱 검출기의 클릭 배치 확률을 주는 행렬 함수, 진공 확률의 행렬식 공식과 포함배제로 얻는 2^N 항의 유한합, hafnian 무한합과의 관계
     - [Clifford–Clifford 알고리즘](clifford-clifford-algorithm.md): 광자를 하나씩 출구에 놓아 보손 표본추출의 분포에서 정확한 표본을 뽑는 고전 절차, 열 정규직교성에서 오는 주변확률 공식, 무작위 열 순서로 얻는 정확성과 O(n2^n+mn²) 시간
   - [후선택 양자 계산](postselected-quantum-computation.md): 정해 둔 큐비트가 1 인 실행만 남기는 양자 회로의 계산 모형, 해의 과반을 묻는 부류 PP 의 정의, PostBQP=PP 라는 Aaronson 정리, PP 의 교집합 닫힘과 양자 회로 표본추출의 고전적 어려움

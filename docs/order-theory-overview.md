@@ -74,7 +74,7 @@ graph TD
   - [비교 가능성 그래프](comparability-graphs.md) — 비교되는 원소를 이은 그래프와 추이적 방향 주기, 클릭은 사슬이고 독립집합은 반사슬, Mirsky 정리와 Dilworth 정리로 본 완벽성, 선형 시간 인식, 구간 그래프의 Gilmore–Hoffman 특징
 - [정렬 준순서](well-quasi-orders.md) — 모든 무한 수열에 앞 항이 뒤 항 이하인 쌍이 있는 준순서, 무한 감소열과 무한 반사슬이 없다는 동치 조건, Dickson 보조정리와 최소 나쁜 수열로 증명하는 Higman 보조정리, Kruskal 나무 정리
   - [Kruskal 나무 정리](kruskal-tree-theorem.md) — 뿌리 있는 유한 나무가 공통 조상을 지키는 매장으로 정렬 준순서라는 정리, Nash-Williams 의 최소 나쁜 수열 증명, ATR₀ 에서 증명되지 않는 유한판, Γ₀ 와 TREE 함수
-- [순서 다면체](order-polytope.md) — 순서를 지키는 0 과 1 사이 값 매김의 다면체, 위 집합인 꼭짓점, 선형 확장 수를 n! 로 나눈 부피, 순서 다항식인 Ehrhart 다항식과 사슬 다면체
+- [순서 다면체](order-polytope.md) — 순서를 지키는 0 과 1 사이 값 매김의 다면체, 위 집합인 꼭짓점, 선형 확장 수를 n! 로 나눈 부피, 순서 다항식인 [Ehrhart 다항식](ehrhart-polynomial.md)과 사슬 다면체
   - [Stanley 부등식](stanley-inequality.md) — 원소 하나가 k 번째에 오는 선형 확장의 수가 로그 오목이라는 정리, 순서 다면체 단면의 혼합부피 표현과 Alexandrov–Fenchel 부등식, 단봉성, Shenfeld–van Handel 의 등호 조건. 분석 개관의 Alexandrov–Fenchel 부등식을 먼저 읽는다
 - [Arrow 불가능성 정리](arrow-impossibility-theorem.md) — 유권자의 전순서를 모아 사회의 약순서를 만드는 규칙이 Pareto 조건과 독립성을 만족하면 독재라는 정리, Condorcet 순환과 Borda 규칙, 중추 유권자 증명
 - [May 정리](may-theorem.md) — 두 안의 투표에서 익명성, 중립성, 양의 반응성을 함께 만족하는 규칙이 다수결뿐이라는 정리, 세 조건의 독립성
