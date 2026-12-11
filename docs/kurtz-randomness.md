@@ -26,7 +26,7 @@ Schnorr 무작위성 문서의 검정은 측도가 $2^{-n}$ 이하로 줄어드�
 
 Schnorr 무작위인 수열은 Kurtz 무작위다. 측도 $0$ 인 Π⁰₁ 부류 $P$ 에서 길이 $s$ 의 접두사로 아직 금지되지 않은 원기둥을 모은 집합을 $P_s$ 라 하자. $P_s$ 는 원기둥 유한 개의 합집합이라 측도가 계산되고, $s$ 가 커지면 $0$ 으로 줄어든다. $\mu(P_s)\le 2^{-n}$ 인 $s$ 를 찾아 $U_n=P_s$ 로 두면 $(U_n)$ 은 Schnorr 검정이고 $P\subseteq\bigcap_nU_n$ 이다.
 
-역은 성립하지 않는다. 계산 가능하게 열거되는 유한 문자열의 집합 $W$ 마다, 수열의 어느 접두사가 $W$ 에 들거나 어느 접두사도 $W$ 의 문자열로 늘어나지 않는 수열을 **1-일반 수열(1-generic sequence)** 이라 한다. 1-일반 수열은 Kurtz 무작위이지만 1 의 비율이 $1/2$ 로 수렴하지 않으므로 Schnorr 무작위가 아니다.[^1]
+역은 성립하지 않는다. [1-일반 수열](one-generic-sequences.md)은 Kurtz 무작위이지만 1 의 비율이 $1/2$ 로 수렴하지 않으므로 Schnorr 무작위가 아니다.[^1]
 
 ## martingale 으로 쓴 특징
 
@@ -40,7 +40,7 @@ Schnorr 무작위성 문서의 계산가능 무작위성은 $d$ 가 $x$ 에서 �
 
 # 활용
 
-- 측도와 범주의 경계. Kurtz 무작위가 아닌 수열 전체는 측도 $0$ 인 Π⁰₁ 부류 가산 개의 합집합이다. 측도 $0$ 인 닫힌 집합은 내부가 비어 있으므로 이 합집합은 측도가 $0$ 이면서 빈약하다. [측도-범주 분해](measure-category-decomposition.md)는 측도로 크고 범주로 작은 집합이 있음을 보이는데, Kurtz 무작위인 수열 전체는 측도와 범주 양쪽으로 크다. [Martin-Löf 무작위](martin-lof-randomness.md)인 수열 전체는 측도가 $1$ 이지만 빈약하다.
+- 측도와 범주의 경계. Kurtz 무작위가 아닌 수열 전체는 측도 $0$ 인 Π⁰₁ 부류 셀 수 있는 개의 합집합이다. 측도 $0$ 인 닫힌 집합은 내부가 비어 있으므로 이 합집합은 측도가 $0$ 이면서 제1범주다. [측도-범주 분해](measure-category-decomposition.md)는 측도로 크고 범주로 작은 집합이 있음을 보이는데, Kurtz 무작위인 수열 전체는 측도와 범주 양쪽으로 크다. [Martin-Löf 무작위](martin-lof-randomness.md)인 수열 전체는 측도가 $1$ 이지만 제1범주다.
 - 무작위성 개념의 비교. Martin-Löf 무작위성, 계산가능 무작위성, Schnorr 무작위성, Kurtz 무작위성이 이 순서로 약해지는 사슬을 이루고, 각 개념이 어느 측도론 정리와 맞는지를 이 사슬 위에서 비교한다.
 
 [^1]: Stuart A. Kurtz, *Randomness and Genericity in the Degrees of Unsolvability*, PhD thesis, University of Illinois at Urbana-Champaign, 1981.

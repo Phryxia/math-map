@@ -84,5 +84,6 @@ $A'\equiv_T\mathbf 0'$ 인 집합 $A$ 를 저차(low)라 한다. 저차 집합�
 - [산술적 계층](arithmetical-hierarchy.md)
 - [Π⁰₁ 부류](pi01-classes.md)
 - [Arslanov 완비성 판정법](arslanov-completeness-criterion.md)
+- [1-일반 수열](one-generic-sequences.md)
 
 #computation #logic #set_theory
