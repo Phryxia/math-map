@@ -87,6 +87,7 @@ graph TD
     - [이차 체](quadratic-sieve.md): $x^2-n$ 의 매끄러운 값을 체로 모아 제곱 합동을 만들고 최대공약수로 인수를 찾는다. 기대 시간 $L_n\lbrack 1/2,1\rbrack$
   - [RSA 암호](rsa-cryptosystem.md)(Rivest–Shamir–Adleman): 두 소수의 곱을 공개하고 소인수를 비밀로 두는 공개키 암호와 서명
   - [격자](lattices.md): 실벡터공간의 이산 부분군과 그 기본 영역의 부피
+    - [Hermite 표준형](hermite-normal-form.md): 정수 행렬에 행 연산만 해서 얻는 계단 꼴, 격자마다 하나로 정해지는 기저, 두 생성계가 같은 격자를 만드는지와 소속의 판정
 - [타원곡선](elliptic-curves.md): 세제곱 곡선 위의 점이 이루는 아벨군과 그 군에서의 이산로그
 - [Pollard p − 1 방법](pollard-p-minus-1.md): 작은 소수들의 곱 k 로 aᵏ − 1 과 n 의 최대공약수를 구해 p − 1 이 매끄러운 소인수 p 를 찾는다. 둘째 단계와 강한 소수
   - [Williams p + 1 방법](williams-p-plus-1.md): 판별식이 비잉여인 Lucas 수열 Vₖ − 2 와 n 의 최대공약수로 p + 1 이 매끄러운 소인수 p 를 찾는다
