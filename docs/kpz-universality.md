@@ -120,6 +120,6 @@ Matetski, Quastel, Remenik 은 TASEP 의 임의 초기조건에서 위 척도 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [정칙성 구조](regularity-structures.md)
 
 #probability #combinatorics #analysis
