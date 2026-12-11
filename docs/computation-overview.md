@@ -417,6 +417,7 @@ graph TD
 - [Kolmogorov 복잡도](kolmogorov-complexity.md): 문자열 하나를 적는 가장 짧은 프로그램의 길이, 압축 불가능성과 계산 불가능성
   - [Martin-Löf 무작위성](martin-lof-randomness.md): 실효적 영집합을 피하는 수열, Schnorr 정리와 Chaitin 상수
     - [Schnorr 무작위성](schnorr-randomness.md): 덮는 집합의 측도가 계산되는 검정만으로 정한 무작위성, 계산 가능한 martingale 로 정한 무작위성과의 포함, Lebesgue 미분정리가 성립하는 점
+      - [Ville 정리](ville-theorem.md): 측도 0 인 집합과 그 위에서 성공하는 martingale 의 동치, 선택 규칙에 대한 집단이 반복 로그 법칙을 어기는 반례
       - [Kurtz 무작위성](kurtz-randomness.md): 측도 0 인 Π⁰₁ 부류만 피하는 무작위성, Schnorr 무작위성과의 포함과 1-일반 수열, 측도와 범주 양쪽으로 큰 집합
     - [van Lambalgen 정리](van-lambalgen-theorem.md): 번갈아 섞은 수열이 무작위인 것과 한쪽이 무작위이고 다른 쪽이 그에 대해 무작위인 것의 동치, 상대 무작위성의 대칭
   - [Solomonoff 귀납](solomonoff-induction.md): 열을 출력하는 모든 프로그램에 길이에 따라 무게를 준 보편 사전분포로 다음 기호를 예측하는 방법, 계산 가능한 측도에 대한 우월성, 오차 제곱 합이 규칙의 복잡도로 묶이는 수렴 정리, 아래에서만 근사되는 계산 불가능성

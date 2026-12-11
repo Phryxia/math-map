@@ -203,4 +203,8 @@ $$
 
 - [Martingale 최적 수송](martingale-optimal-transport.md)
 
+### 영집합과 무작위성
+
+- [Ville 정리](ville-theorem.md)
+
 #probability #measure_theory #statistics

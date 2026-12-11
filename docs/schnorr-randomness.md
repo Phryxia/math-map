@@ -88,5 +88,6 @@ $K_M$ 은 $M$ 으로 잰 [Kolmogorov 복잡도](kolmogorov-complexity.md)다. Ma
 ## 더 알아보기
 
 - [Kurtz 무작위성](kurtz-randomness.md)
+- [Ville 정리](ville-theorem.md)
 
 #computation #logic #measure_theory #information_theory
