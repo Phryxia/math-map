@@ -89,7 +89,7 @@ Brown 운동을 꺾은선 $B^{(n)}$ 으로 근사하고 [상미분방정식](ord
 # 활용
 
 - 확률미분방정식을 경로마다 풀기. 해가 Brown 거친 경로의 연속함수이므로, 잡음의 표본 경로 하나를 고정하고 결정론적 방정식으로 푼다. [Zakai 방정식](zakai-equation.md)의 강건 형태처럼 해가 관측 경로에 연속으로 의존해야 하는 문제에 쓴다.
-- 시계열의 특징량. 경로의 모든 단의 반복 적분을 모은 것을 경로의 서명(signature)이라 한다. 시간 재매개화에 무관하고 경로를 거의 결정하므로, 손글씨 획이나 금융 시계열을 분류하는 특징량으로 쓴다.
+- 시계열의 특징량. 경로의 모든 단의 반복 적분을 모은 것을 [경로 서명](path-signatures.md)(path signature)이라 한다. 시간 재매개화에 무관하고 경로를 거의 결정하므로, 손글씨 획이나 금융 시계열을 분류하는 특징량으로 쓴다.
 - 확률편미분방정식. 거친 경로의 국소 전개를 공간 변수까지 넓힌 Hairer 의 정칙성 구조(regularity structures)가 [KPZ 보편성류](kpz-universality.md)의 KPZ(Kardar–Parisi–Zhang) 방정식에 해를 준다[^5].
 
 [^1]: T. J. Lyons, "Differential equations driven by rough signals", *Revista Matemática Iberoamericana* 14 (1998), 215–310.
@@ -106,6 +106,6 @@ Brown 운동을 꺾은선 $B^{(n)}$ 으로 근사하고 [상미분방정식](ord
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [경로 서명](path-signatures.md)
 
 #probability #analysis

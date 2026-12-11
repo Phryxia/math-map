@@ -301,6 +301,7 @@ graph TD
   - [Freidlin–Wentzell 이론](freidlin-wentzell.md): 작은 잡음 확률미분방정식의 대편차, 작용범함수와 탈출 시간
   - [Wright–Fisher 확산](wright-fisher-diffusion.md): N 세대 단위로 잰 빈도의 확률미분방정식, Kimura 의 고정 확률과 돌연변이 하나의 2s, 중립 흡수 시간, Beta 정상분포와 Kingman 합류와의 쌍대성
   - [거친 경로](rough-paths.md): 경로에 2단 반복 적분을 덧붙인 쌍과 Chen 관계, 작은 원을 도는 경로에서 보이는 해의 불연속, 거친 미분방정식과 Lyons 의 보편 극한 정리, Itô 와 Stratonovich 의 두 Brown 거친 경로, Wong–Zakai 정리
+    - [경로 서명](path-signatures.md): 경로의 모든 단의 반복 적분을 모은 텐서 대수의 원소, 이어 붙인 경로의 서명이 곱이라는 Chen 정리, 섞기 곱 항등식, 나무꼴 동치까지의 유일성, 서명의 일차결합에 의한 보편 근사
 - [Girsanov 정리](girsanov.md): 측도변환으로 표류항을 바꾼다
   - [BMO martingale](bmo-martingales.md): 어느 정지시간에서도 남은 이차변동의 조건부 평균이 유계인 연속 martingale, 에너지 부등식과 John–Nirenberg 부등식, 확률 지수가 균등적분가능한 martingale 이라는 Kazamaki 정리, 측도변환 아래의 불변성과 역 [Hölder 부등식](holder-inequality.md)
   - [Zakai 방정식](zakai-equation.md): 연속 관측을 조건으로 한 상태 분포를 정규화하지 않은 밀도의 선형 확률편미분방정식으로 계산하는 방정식, Kallianpur–Striebel 공식과 참조측도, Kushner–Stratonovich 방정식과 혁신 과정, 선형 Gauss 모형의 Kalman–Bucy 필터, Beneš 필터
