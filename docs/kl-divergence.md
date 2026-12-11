@@ -219,6 +219,7 @@ $$
 - [변분 추론](variational-inference.md)
 - [Sinkhorn 알고리즘](sinkhorn.md)
 - [KL-UCB](kl-ucb.md)
+- [신뢰영역 정책 최적화](trust-region-policy-optimization.md)
 
 ### 내기와 검정
 

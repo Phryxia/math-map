@@ -40,7 +40,7 @@ $\mathrm{clip}$ 은 첫 인자를 구간 $\lbrack 1-\epsilon,1+\epsilon\rbrack$ 
 
 ## 성능 차이 항등식
 
-두 정책의 성능 차이는 새 정책의 방문분포 아래에서 옛 정책의 이점을 평균한 것이다.
+성능 차이 항등식(performance difference lemma)은 두 정책의 성능 차이가 새 정책의 방문분포 아래에서 옛 정책의 이점을 평균한 것이라는 등식이다[^2].
 
 $$J(\theta')-J(\theta)\thinspace=\thinspace\frac{1}{1-\gamma}\thinspace\mathbb E\_{s\sim d^{\theta'},\thinspace a\sim\pi_{\theta'}}\lbrack A^\theta(s,a)\rbrack$$
 
@@ -62,7 +62,7 @@ $\theta'=\theta+u$ 로 두고 목적을 1차, 제약을 2차까지 전개한다.
 
 $$u\thinspace=\thinspace\sqrt{\frac{2\delta}{g^\top F^{-1}g}}\thinspace F^{-1}g$$
 
-$F^{-1}g$ 를 **자연 경사** 방향이라 한다. 좌표계를 바꿔도 이 방향이 변하지 않으므로, 직관 절에서 본 파라미터화 의존성이 사라진다. $F$ 를 만들지 않고 $Fv$ 꼴의 곱만으로 켤레기울기법이 $F^{-1}g$ 를 구한다.
+$F^{-1}g$ 를 **자연 경사(natural gradient)** 방향이라 한다. 좌표계를 바꿔도 이 방향이 변하지 않으므로, 직관 절에서 본 파라미터화 의존성이 사라진다. $F$ 를 만들지 않고 $Fv$ 꼴의 곱만으로 [공액기울기법](conjugate-gradient.md)이 $F^{-1}g$ 를 구한다.
 
 ## 잘라내기의 기울기
 
@@ -79,11 +79,14 @@ $\min$ 을 취하지 않고 잘라내기만 쓰면 구간 밖에서 되돌아오
 
 [^1]: J. Schulman, S. Levine, P. Abbeel, M. Jordan, P. Moritz, "Trust Region Policy Optimization", Proceedings of the 32nd International Conference on Machine Learning (2015), 1889–1897. 하한과 C 의 값, 평균 KL 로의 완화를 준다.
 
+[^2]: S. Kakade, J. Langford, "Approximately Optimal Approximate Reinforcement Learning", Proceedings of the 19th International Conference on Machine Learning (2002), 267–274.
+
 # 연관 문서
 
 ## 선수지식
 
 - [정책 경사](policy-gradient.md)
+- [KL divergence](kl-divergence.md)
 
 ## 더 알아보기
 
