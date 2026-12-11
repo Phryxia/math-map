@@ -56,7 +56,7 @@ $\mathbb R$ 위의 [Hardy–Littlewood 극대함수](hardy-littlewood-maximal-fu
 
 $0\lt p\lt\infty$ 에서 $\Vert g\Vert\_{L^p}^p=p\int_0^\infty\lambda^{p-1}d_g(\lambda)\thinspace d\lambda$ 가 성립한다. [Fubini 정리](fubini-tonelli.md)를 $\vert g(x)\vert^p=p\int_0^{\vert g(x)\vert}\lambda^{p-1}d\lambda$ 에 적용해 적분 순서를 바꾸면 나온다. 정의 절의 $g=2\cdot\mathbf 1\_{\lbrack 0,1\rbrack}$ 에서 오른쪽은 $p\int_0^2\lambda^{p-1}d\lambda=2^p$ 이다.
 
-Chebyshev 부등식(Chebyshev's inequality)이 $d\_{Tf}(\lambda)\le\lambda^{-q}\Vert Tf\Vert\_{L^q}^q$ 를 주므로 강한 유형 $(p,q)$ 이면 약한 유형 $(p,q)$ 다. 정의 절의 극대함수가 보이듯 역은 성립하지 않는다.
+[Chebyshev 부등식](chebyshev-inequality.md)이 $d\_{Tf}(\lambda)\le\lambda^{-q}\Vert Tf\Vert\_{L^q}^q$ 를 주므로 강한 유형 $(p,q)$ 이면 약한 유형 $(p,q)$ 다. 정의 절의 극대함수가 보이듯 역은 성립하지 않는다.
 
 ## 보간 정리
 
