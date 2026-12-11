@@ -125,5 +125,6 @@ $H$ 가 $G$ 의 정규부분군이고 $W$ 가 $H$ 의 기약표현이라 한다.
 ## 더 알아보기
 
 - [Steinberg 표현](steinberg-representation.md)
+- [Harish-Chandra 유도](harish-chandra-induction.md)
 
 #group_theory #linear_algebra #number_theory
