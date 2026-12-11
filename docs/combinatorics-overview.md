@@ -106,6 +106,7 @@ graph TD
 
 - [Ramsey 이론](ramsey-theory.md): 충분히 큰 구조를 색칠하면 단색 부분구조가 강제된다
   - [Hindman 정리](hindman-theorem.md): 유한합이 단색인 무한집합의 존재, 멱등 초필터로 넘는 증명
+    - [중심 집합](central-sets.md): 극소 멱등 초필터에 든 집합, 색칠마다 한 색이 중심 집합이라는 분할 정칙성, Furstenberg 의 중심 집합 정리, 한 색 안에서 함께 나오는 유한합 집합과 긴 등차수열과 열 조건을 만족하는 방정식계의 해, 동역학적 정의
   - [Erdős–Szekeres 볼록 다각형 문제](erdos-szekeres-convex-polygons.md): 일반 위치 점에서 볼록 n 각형을 강제하는 점의 수, 컵과 캡의 정리와 이항계수 상한, 2ⁿ⁻² 개 점의 하한 구성
 - [van der Waerden 정리](van-der-waerden-theorem.md): 정수를 유한 색으로 칠하면 임의 길이의 단색 등차수열이 생긴다는 정리, 블록 무늬로 하는 길이 3 의 증명과 Gowers 상한, Szemerédi 정리와 Hales–Jewett 정리
   - [Hales–Jewett 정리](hales-jewett-theorem.md): 단어의 자리만으로 정의한 조합적 직선이 충분히 큰 차원의 모든 유한 색칠에서 단색으로 나온다는 정리, van der Waerden 정리와 Gallai 정리를 따름정리로 주고 밀도판은 Furstenberg–Katznelson
