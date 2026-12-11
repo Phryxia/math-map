@@ -106,7 +106,8 @@ graph TD
 먼저 읽을 갈래: 환과 아이디얼. 시작 문서: [가군](modules.md).
 
 - [가군](modules.md): 환이 작용하는 아벨군과 자유가군, 생성계
-  - [PID 위의 유한생성 가군](finitely-generated-modules.md): 순환가군의 직합 분해와 Smith 표준형
+- [Smith 표준형](smith-normal-form.md): PID 성분 행렬을 행 연산과 열 연산으로 옮긴 대각형, 나눗셈 사슬을 이루는 불변인자, 소행렬식의 최대공약수로 본 유일성
+- [PID 위의 유한생성 가군](finitely-generated-modules.md): 순환가군의 직합 분해와 그 유일성
 - [완전열](exact-sequences.md): 상과 핵이 맞물린 사슬, 짧은 완전열과 뱀 보조정리
 - [사슬 복합체](chain-complexes.md): 합성이 0 인 가군의 열과 호몰로지
 - [텐서곱](tensor-products.md): 쌍선형 사상을 선형 사상으로 바꾸는 보편성질

@@ -125,5 +125,6 @@ $\mathbb Z[i]$ 가 유클리드 정역이므로 소원 분해가 유일하고, �
 ## 더 알아보기
 
 - [Gauss 정수환](gaussian-integers.md)
+- [Smith 표준형](smith-normal-form.md)
 
 #ring_theory #algebra #number_theory #algorithms

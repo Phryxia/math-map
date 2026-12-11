@@ -75,7 +75,7 @@ $$
 
 *정리.* $K\supseteq k$ 가 체 확대이고 $A,B\in M\_n(k)$ 가 $M\_n(K)$ 에서 유사하면 $M\_n(k)$ 에서도 유사하다[^2].
 
-*증명의 요지.* $xI-A$ 를 $k\lbrack x\rbrack$ 위의 행렬로 보고 Smith 표준형으로 옮기면 대각 성분이 $A$ 의 불변인자다. $d\_1\cdots d\_i$ 는 $xI-A$ 의 $i$ 차 [소행렬식](determinants.md)들의 최대공약수와 일치하고, 이 최대공약수 계산은 $k\lbrack x\rbrack$ 안에서 끝난다. 따라서 $K$ 로 올려 계산해도 같은 다항식이 나오고, 불변인자가 유사류를 결정하므로 두 유사류가 $k$ 에서 이미 같다.
+*증명의 요지.* $xI-A$ 를 $k\lbrack x\rbrack$ 위의 행렬로 보고 [Smith 표준형](smith-normal-form.md)으로 옮기면 대각 성분이 $A$ 의 불변인자다. $d\_1\cdots d\_i$ 는 $xI-A$ 의 $i$ 차 [소행렬식](determinants.md)들의 최대공약수와 일치하고, 이 최대공약수 계산은 $k\lbrack x\rbrack$ 안에서 끝난다. 따라서 $K$ 로 올려 계산해도 같은 다항식이 나오고, 불변인자가 유사류를 결정하므로 두 유사류가 $k$ 에서 이미 같다.
 
 Jordan 표준형으로는 이 진술을 얻을 수 없다. Jordan 블록의 대각 성분은 고윳값이므로 $k$ 밖으로 나갈 수 있다.
 

@@ -52,7 +52,7 @@ PID 위의 자유가군의 부분가군은 자유이고 계수가 늘지 않는�
 
 $M$ 이 $n$ 개로 생성되면 전사사상 $R^n \to M$ 이 있고, 그 핵 $K$ 는 위 사실로 자유이므로 $M \cong R^n/K$ 다. 포함 $K \hookrightarrow R^n$ 을 행렬로 적는다.
 
-행렬을 Smith 표준형으로 만든다. 두 기저를 모두 바꾸어 $\mathrm{diag}(d_1,\dots,d_k,0,\dots,0)$ 이고 $d_1\mid\cdots\mid d_k$ 인 꼴로 옮길 수 있다. 이 대각 성분이 불변인자다.
+행렬을 [Smith 표준형](smith-normal-form.md)으로 만든다. 두 기저를 모두 바꾸어 $\mathrm{diag}(d_1,\dots,d_k,0,\dots,0)$ 이고 $d_1\mid\cdots\mid d_k$ 인 꼴로 옮길 수 있다. 이 대각 성분이 불변인자다.
 
 ## 유일성
 
@@ -86,6 +86,7 @@ $R=k[x]$ 에서 [벡터 공간](vector-spaces.md) $V$ 와 [선형사상](linear-
 
 - [가군](modules.md)
 - [유일분해정역](unique-factorization-domains.md)
+- [Smith 표준형](smith-normal-form.md)
 
 ## 더 알아보기
 
