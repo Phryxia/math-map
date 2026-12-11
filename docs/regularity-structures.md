@@ -77,7 +77,7 @@ $\xi_\varepsilon$ 으로 만든 모형은 기호의 곱을 함수의 곱으로 �
 # 활용
 
 - KPZ 방정식. [KPZ 보편성류](kpz-universality.md)의 KPZ 방정식에서 위 재규격화로 얻은 해는 Cole–Hopf 변환(Cole–Hopf transform)으로 정의한 해와 같다.[^1] 이 해는 확률 열방정식의 해의 로그로 쓰지 않고 방정식 자체로 정해진다.
-- 3 차원 $\Phi^4$ 방정식. 동역학적 $\Phi^4_3$ 방정식 $\partial_t\phi=\Delta\phi-\phi^3+\xi$ 는 3 차원 공간에서 해가 함수가 아니다. 잡음을 매끄럽게 한 방정식에서 $\phi^3$ 대신 $\phi^3-C_\varepsilon\phi$ 를 쓰면 해가 수렴한다.[^2] $C_\varepsilon$ 은 $\varepsilon^{-1}$ 로 발산하는 부분과 $\log\varepsilon$ 으로 발산하는 부분의 합이다.
+- 3 차원 $\Phi^4$ 방정식. [확률 양자화](stochastic-quantization.md)의 동역학적 $\Phi^4_3$ 방정식 $\partial_t\phi=\Delta\phi-\phi^3+\xi$ 는 3 차원 공간에서 해가 함수가 아니다. 잡음을 매끄럽게 한 방정식에서 $\phi^3$ 대신 $\phi^3-C_\varepsilon\phi$ 를 쓰면 해가 수렴한다.[^2] $C_\varepsilon$ 은 $\varepsilon^{-1}$ 로 발산하는 부분과 $\log\varepsilon$ 으로 발산하는 부분의 합이다.
 - [거친 경로](rough-paths.md)와의 관계. 변수가 시간 하나이고 기호가 경로의 증분과 2단 반복 적분인 정칙성 구조에서, 모형은 거친 경로 $(X,\mathbb X)$ 이고 거친 미분방정식의 해의 국소 전개가 모형화된 분포다.[^2]
 
 [^1]: M. Hairer, "Solving the KPZ equation", *Annals of Mathematics* 178 (2013), 559–664.
@@ -95,6 +95,6 @@ $\xi_\varepsilon$ 으로 만든 모형은 기호의 곱을 함수의 곱으로 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [확률 양자화](stochastic-quantization.md)
 
 #probability #analysis

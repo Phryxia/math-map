@@ -94,5 +94,6 @@ $V(x)=x^2/2$, $\beta=1$ 의 이산 연쇄에서 정상분산 $v$ 는 $v=(1-h)^2v
 ## 더 알아보기
 
 - [저강압성](hypocoercivity.md)
+- [확률 양자화](stochastic-quantization.md)
 
 #probability #optimization #machine_learning #analysis
