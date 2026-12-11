@@ -12,7 +12,7 @@ $$
 R_{\mathbf T\_1}^1=1+\mathrm{St},\qquad R_{\mathbf T\_2}^1=1-\mathrm{St}
 $$
 
-$\mathrm{St}$ 는 차원이 $q$ 인 Steinberg 지표(Steinberg character)다. 두 가상 지표에 나타나는 기약 지표는 $1$ 과 $\mathrm{St}$ 둘이고, 이 둘이 $\mathrm{GL}\_2(\mathbb F_q)$ 의 멱단 지표다. 차원 $1$ 과 $q$ 는 $q$ 의 다항식이다.
+$\mathrm{St}$ 는 차원이 $q$ 인 [Steinberg 지표](steinberg-representation.md)다. 두 가상 지표에 나타나는 기약 지표는 $1$ 과 $\mathrm{St}$ 둘이고, 이 둘이 $\mathrm{GL}\_2(\mathbb F_q)$ 의 멱단 지표다. 차원 $1$ 과 $q$ 는 $q$ 의 다항식이다.
 
 $q=3$ 에서 나머지 여섯 지표는 $\theta$ 가 자명하지 않은 $R_{\mathbf T}^\theta$ 에서 나온다. $\theta$ 가 $\mathbb F_3^\times$ 의 지표 $\alpha$ 를 $\det$ 로 당긴 꼴이면 성분은 $\alpha\circ\det$ 와 $\mathrm{St}\cdot(\alpha\circ\det)$ 이고, 멱단 지표 $1,\mathrm{St}$ 에 차원 $1$ 인 지표를 곱한 것이다. 차원 $4$ 와 $2$ 인 지표는 각각 $\mathbf T\_1$ 과 $\mathbf T\_2$ 의 일반 위치 지표에서 나오고, 그 차원은 $\vert G^F\vert\_{3'}=16$ 을 원환면의 위수 $4$ 와 $8$ 로 나눈 값이다.
 
