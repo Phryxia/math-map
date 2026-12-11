@@ -38,11 +38,11 @@ $$
 S^+\_{3/2}(\Gamma_0(4N))=\Bigl\lbrace g=\sum a(m)q^m\in S_{3/2}(\Gamma_0(4N)): a(m)\ne0\Rightarrow -m\equiv0,1\pmod 4\Bigr\rbrace
 $$
 
-이 공간을 **Kohnen 플러스 공간(Kohnen plus space)** 이라 한다. 계수가 $0$ 이 아닐 수 있는 $m$ 은 $3,4,7,8,11,\dots$ 이다. 계수가 살아남는 $m$ 의 조건이 Heegner 인자류가 $0$ 이 아닐 수 있는 $m$ 의 조건과 맞는다. [Hecke 작용소](hecke-operators.md)가 $y_m$ 들을 섞는 방식도 Shimura 대응이 무게 $3/2$ 쪽에 주는 Hecke 작용과 맞는다.
+이 공간을 **Kohnen 플러스 공간(Kohnen plus space)** 이라 한다. 계수가 $0$ 이 아닐 수 있는 $m$ 은 $3,4,7,8,11,\dots$ 이다. 계수가 살아남는 $m$ 의 조건이 Heegner 인자류가 $0$ 이 아닐 수 있는 $m$ 의 조건과 맞는다. [Hecke 작용소](hecke-operators.md)가 $y_m$ 들을 섞는 방식도 [Shimura 대응](shimura-correspondence.md)이 무게 $3/2$ 쪽에 주는 Hecke 작용과 맞는다.
 
 ## 정리
 
-Gross–Kohnen–Zagier 정리는 다음 진술이다[^1]. 원래 증명은 Heegner 점들의 높이 짝을 Rankin 적분으로 계산하고, Borcherds 는 Borcherds 곱이 만드는 인자로 다시 증명했다[^2].
+Gross–Kohnen–Zagier 정리는 다음 진술이다[^1]. 원래 증명은 Heegner 점들의 높이 짝을 Rankin 적분으로 계산하고, Borcherds 는 [Borcherds 곱](borcherds-products.md)이 만드는 인자로 다시 증명했다[^2].
 
 $$
 \sum_{m\gt 0}y_m\thinspace q^m\quad\in\quad S^+\_{3/2}(\Gamma_0(4N))\otimes J
@@ -60,7 +60,7 @@ $$
 y_{m,f}=a(m)\thinspace y_f
 $$
 
-이고 $\sum_m a(m)q^m$ 은 [Shimura 대응](shimura-correspondence.md)이 $f$ 에 짝지은 무게 $3/2$ 의 고유형식이다. 정리의 진술에서 $J$ 를 $J_f$ 로 바꾸면 우변의 형식 공간이 1차원이므로 이 꼴이 나온다.
+이고 $\sum_m a(m)q^m$ 은 Shimura 대응이 $f$ 에 짝지은 무게 $3/2$ 의 고유형식이다. 정리의 진술에서 $J$ 를 $J_f$ 로 바꾸면 우변의 형식 공간이 1차원이므로 이 꼴이 나온다.
 
 ## 함수방정식의 부호
 
@@ -68,7 +68,7 @@ $L(f,s)$ 의 부호가 $+1$ 이면 Heegner 점이 비틀림이고, 유리수 계
 
 ## Borcherds 의 증명
 
-$X_0(N)$ 은 서명 $(2,1)$ 짝수 격자의 직교군이 주는 모듈러 다양체이고, 그 위의 Heegner 인자 $Z(m)$ 이 판별식 $-m$ 의 Heegner 점들을 모은 것이다. [Borcherds 곱](borcherds-products.md)은 주요부 계수가 $c(-m)$ 인 약정칙 형식 $F$ 로부터 인자가
+$X_0(N)$ 은 서명 $(2,1)$ 짝수 격자의 직교군이 주는 모듈러 다양체이고, 그 위의 Heegner 인자 $Z(m)$ 이 판별식 $-m$ 의 Heegner 점들을 모은 것이다. Borcherds 곱은 주요부 계수가 $c(-m)$ 인 약정칙 형식 $F$ 로부터 인자가
 
 $$
 \mathrm{div}(\Psi_F)=\sum_{m\gt 0}c(-m)\thinspace Z(m)

@@ -2,7 +2,7 @@
 
 # 개요
 
-**Albanese 다양체(Albanese variety)** 는 콤팩트 Kähler 다양체의 정칙 $1$ 형식들을 적분해 얻는 복소 [원환면](torus.md)이고, 그 적분이 다양체에서 원환면으로 가는 사상을 준다. [쌍타원 곡면](bielliptic-surfaces.md)처럼 정칙 $1$ 형식이 하나뿐인 곡면이 있으면, 그 곡면에서 타원곡선으로 가는 사상이 어디서 오는지 물을 수 있다.
+**Albanese 다양체(Albanese variety)** 는 콤팩트 [Kähler 다양체](kahler-manifolds.md)의 정칙 $1$ 형식들을 적분해 얻는 복소 [원환면](torus.md)이고, 그 적분이 다양체에서 원환면으로 가는 사상을 준다. [쌍타원 곡면](bielliptic-surfaces.md)처럼 정칙 $1$ 형식이 하나뿐인 곡면이 있으면, 그 곡면에서 타원곡선으로 가는 사상이 어디서 오는지 물을 수 있다.
 
 Albanese 다양체는 정칙 $1$ 형식의 적분값을 좌표로 써서 이런 사상을 만든다. 다양체에서 복소 원환면으로 가는 정칙사상은 모두 이 사상을 거친다.
 
@@ -16,7 +16,7 @@ Albanese 다양체는 정칙 $1$ 형식의 적분값을 좌표로 써서 이런 
 
 # 정의
 
-$X$ 를 콤팩트 [Kähler 다양체](kahler-manifolds.md), $q=\dim H^0(X,\Omega^1)$ 이라 한다. 닫힌 경로 $\gamma$ 에 선형범함수 $\omega\mapsto\int_\gamma\omega$ 를 대응시키면 $H\_1(X,\mathbb Z)\to H^0(X,\Omega^1)^\vee$ 가 생기고, 그 상은 격자다. **Albanese 다양체** 는 다음 $q$ 차원 복소 원환면이다[^1].
+$X$ 를 콤팩트 Kähler 다양체, $q=\dim H^0(X,\Omega^1)$ 이라 한다. 닫힌 경로 $\gamma$ 에 선형범함수 $\omega\mapsto\int_\gamma\omega$ 를 대응시키면 $H\_1(X,\mathbb Z)\to H^0(X,\Omega^1)^\vee$ 가 생기고, 그 상은 격자다. **Albanese 다양체** 는 다음 $q$ 차원 복소 원환면이다[^1].
 
 $$
 \mathrm{Alb}(X)=H^0(X,\Omega^1)^\vee/H_1(X,\mathbb Z)

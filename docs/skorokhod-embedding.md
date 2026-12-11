@@ -2,7 +2,7 @@
 
 # 개요
 
-**Skorokhod 매장(Skorokhod embedding)** 은 [Brown 운동](brownian-motion.md)을 적당한 시각에 멈추어, 멈춘 위치의 분포가 원하는 분포가 되게 하는 구성이다. Brown 운동이 처음으로 $+1$ 이나 $-1$ 에 닿을 때 멈추면 위치가 확률 $1/2$ 씩 $\pm 1$ 이고, 거기서 다시 출발해 되풀이하면 동전 던지기 걷기 전체가 Brown 운동의 한 경로 위에 놓인다. 이 구성으로 걷기의 부분합을 Brown 운동의 값으로 바꾸어, Brown 운동에 대해 증명한 반복로그 법칙 같은 정리를 부분합으로 옮긴다.
+**Skorokhod 매장(Skorokhod embedding)** 은 [Brown 운동](brownian-motion.md)을 적당한 시각에 멈추어, 멈춘 위치의 분포가 원하는 분포가 되게 하는 구성이다. Brown 운동이 처음으로 $+1$ 이나 $-1$ 에 닿을 때 멈추면 위치가 확률 $1/2$ 씩 $\pm 1$ 이고, 거기서 다시 출발해 되풀이하면 동전 던지기 걷기 전체가 Brown 운동의 한 경로 위에 놓인다. 이 구성으로 걷기의 부분합을 Brown 운동의 값으로 바꾸어, Brown 운동에 대해 증명한 [반복로그 법칙](law-of-iterated-logarithm.md) 같은 정리를 부분합으로 옮긴다.
 
 # 직관
 
@@ -98,8 +98,8 @@ $$
 
 # 활용
 
-- 부분합의 반복로그 법칙. [무작위 걷기](random-walks.md)의 매장에서 $\tau_n/n\to\sigma^2$ 과 Brown 운동 경로의 연속률을 합치면 $\vert B_{\tau_n}-B_{\sigma^2n}\vert=o(\sqrt{n\log\log n})$ 이 거의 확실하게 나온다. 그러면 [반복로그 법칙](law-of-iterated-logarithm.md)의 Brown 운동 판본이 유한 분산 걸음의 부분합으로 옮겨지고, Strassen 의 함수형 판본도 같은 방법으로 증명된다.
-- Donsker 불변원리. 같은 매장에서 $\max_{k\le n}\vert B_{\tau_k}-B_{\sigma^2k}\vert/\sqrt n$ 이 확률수렴으로 $0$ 에 가므로, 부분합의 꺾은선과 Brown 운동이 한 확률공간에서 가까워진다. [Donsker 불변원리](donsker-invariance-principle.md)의 증명 가운데 하나가 이것이다.
+- 부분합의 반복로그 법칙. [무작위 걷기](random-walks.md)의 매장에서 $\tau_n/n\to\sigma^2$ 과 Brown 운동 경로의 연속률을 합치면 $\vert B_{\tau_n}-B_{\sigma^2n}\vert=o(\sqrt{n\log\log n})$ 이 거의 확실하게 나온다. 그러면 반복로그 법칙의 Brown 운동 판본이 유한 분산 걸음의 부분합으로 옮겨지고, Strassen 의 함수형 판본도 같은 방법으로 증명된다.
+- [Donsker 불변원리](donsker-invariance-principle.md). 같은 매장에서 $\max_{k\le n}\vert B_{\tau_k}-B_{\sigma^2k}\vert/\sqrt n$ 이 확률수렴으로 $0$ 에 가므로, 부분합의 꺾은선과 Brown 운동이 한 확률공간에서 가까워진다. Donsker 불변원리의 증명 가운데 하나가 이것이다.
 - 모형에 의존하지 않는 가격 한계. 만기 가격의 분포가 옵션 시장에서 주어지고 가격 과정이 연속 martingale 이면, 그 과정은 Brown 운동의 시간 변경이고 만기 가격은 하나의 매장이다. 최댓값에 의존하는 lookback 옵션의 가격 상한이 Azéma–Yor 매장에서 달성된다.[^3]
 
 [^1]: Peter Mörters, Yuval Peres, *Brownian Motion*, Cambridge University Press, 2010, 5.3 절.

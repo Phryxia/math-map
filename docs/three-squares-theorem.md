@@ -60,7 +60,7 @@ $n\not\equiv0,4,7\pmod 8$ 인 $n$ 이 커질 때 표현 $(x,y,z)/\sqrt n$ 이 �
 
 # 활용
 
-- Siegel–Weil 공식. $x^2+y^2+z^2$ 는 그 종(genus)에 유형이 하나뿐이므로 [Siegel–Weil 공식](siegel-weil.md)의 종 평균이 곧 $r_3(n)$ 이고, 위의 류수 표현은 그 국소 밀도 곱을 계산한 결과다.
+- [Siegel–Weil 공식](siegel-weil.md). $x^2+y^2+z^2$ 는 그 종(genus)에 유형이 하나뿐이므로 Siegel–Weil 공식의 종 평균이 곧 $r_3(n)$ 이고, 위의 류수 표현은 그 국소 밀도 곱을 계산한 결과다.
 - 삼각수 정리. $8n+3$ 이 세 제곱수의 합이라는 것에서 모든 정수가 삼각수 세 개의 합이라는 Gauss 의 결과가 나온다. $8n+3$ 의 표현에서 세 좌표가 모두 홀수여야 하기 때문이다.
 
 [^1]: C. F. Gauss, *Disquisitiones Arithmeticae*, Leipzig, 1801, 291 절.

@@ -44,13 +44,13 @@ $$
 B^0_t=(1-t)\thinspace W\_{t/(1-t)}\qquad(0\le t\lt 1)
 $$
 
-도 Brown 다리다. $s\le t$ 에서 공분산이 $(1-s)(1-t)\cdot\frac{s}{1-s}=s-st$ 로 같다. 이 표현에서 $B^0$ 은 확률미분방정식
+도 Brown 다리다. $s\le t$ 에서 공분산이 $(1-s)(1-t)\cdot\frac{s}{1-s}=s-st$ 로 같다. 이 표현에서 $B^0$ 은 [확률미분방정식](stochastic-differential-equations.md)
 
 $$
 dX_t=-\frac{X_t}{1-t}\thinspace dt+dW_t,\qquad X_0=0
 $$
 
-의 해와 분포가 같다.[^1] 표류 항 $-X_t/(1-t)$ 는 $X_t$ 와 부호가 반대이고 $t\to 1$ 에서 크기가 무한히 커진다. [확률미분방정식](stochastic-differential-equations.md)의 해로 보면 $B^0$ 은 Markov 과정이다.
+의 해와 분포가 같다.[^1] 표류 항 $-X_t/(1-t)$ 는 $X_t$ 와 부호가 반대이고 $t\to 1$ 에서 크기가 무한히 커진다. 확률미분방정식의 해로 보면 $B^0$ 은 Markov 과정이다.
 
 ## 최댓값의 분포
 

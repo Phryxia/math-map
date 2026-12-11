@@ -104,7 +104,7 @@ $\Sigma(2,3,5)$ 는 $\chi(B)=2-\tfrac12-\tfrac23-\tfrac45=\tfrac1{30}\gt 0$ 이�
 
 - 기하화. [기하화 정리](geometrization.md)의 JSJ(Jaco–Shalen–Johannson) 분해는 소수 3 다양체를 비압축 원환면으로 잘라 Seifert 올뭉치와 atoroidal 조각으로 나누고, 여덟 기하 가운데 여섯이 Seifert 올뭉치의 기하다.
 - 렌즈 공간. [렌즈 공간](lens-spaces.md) $L(p,q)$ 는 예외 올이 많아야 둘인 구면 위의 Seifert 올뭉치다. $S^3$ 위의 작용 $t\cdot(z_1,z_2)=(tz_1,t^{q}z_2)$ 가 순환군 작용과 교환하므로 몫으로 내려간다.
-- 순간자 Floer 호몰로지. [순간자 Floer 호몰로지](instanton-floer-homology.md)에서 Fintushel 과 Stern 은 Brieskorn 구면의 Seifert 구조로 기약 표현을 세어 Floer 군을 계산했다. [Casson 불변량](casson-invariant.md)도 같은 방법으로 $\Sigma(p,q,r)$ 에서 계산된다.
+- [순간자 Floer 호몰로지](instanton-floer-homology.md). 순간자 Floer 호몰로지에서 Fintushel 과 Stern 은 Brieskorn 구면의 Seifert 구조로 기약 표현을 세어 Floer 군을 계산했다. [Casson 불변량](casson-invariant.md)도 같은 방법으로 $\Sigma(p,q,r)$ 에서 계산된다.
 - 특이점의 고리. [Milnor 올화](milnor-fibration.md)에서 가중 동차 다항식의 고립 특이점을 작은 구면으로 자른 고리는 Brieskorn 구면처럼 원 작용을 받아 Seifert 올뭉치다.
 
 [^1]: H. Seifert, "Topologie dreidimensionaler gefaserter Räume", *Acta Mathematica* 60 (1933), 147–238. 방향과 부호의 관례는 P. Orlik, *Seifert Manifolds*, Lecture Notes in Mathematics 291, Springer, 1972 를 따른다.

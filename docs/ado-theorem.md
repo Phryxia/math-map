@@ -44,11 +44,11 @@ $\mathfrak g$ 의 중심을 $\mathfrak z$ 라 하면 딸림표현의 핵이 $\ma
 
 ## 군에서 성립하지 않음
 
-Lie 군에서는 같은 진술이 성립하지 않는다. $\mathrm{SL}\_2(\mathbb R)$ 의 보편덮개는 Lie 대수가 $\mathfrak{sl}\_2(\mathbb R)$ 로 행렬 Lie 대수이지만, 어떤 $\mathrm{GL}\_n(\mathbb R)$ 의 닫힌 부분군과도 동형이 아니다.
+[Lie 군](lie-groups.md)에서는 같은 진술이 성립하지 않는다. $\mathrm{SL}\_2(\mathbb R)$ 의 보편덮개는 Lie 대수가 $\mathfrak{sl}\_2(\mathbb R)$ 로 행렬 Lie 대수이지만, 어떤 $\mathrm{GL}\_n(\mathbb R)$ 의 닫힌 부분군과도 동형이 아니다.
 
 # 활용
 
-- Lie 의 셋째 정리(Lie's third theorem), 곧 모든 유한차원 실 Lie 대수가 어떤 [Lie 군](lie-groups.md)의 Lie 대수라는 정리는 Ado 정리로 바로 증명된다. $\mathfrak g\subset\mathfrak{gl}\_n(\mathbb R)$ 로 실현하고 $\exp\mathfrak g$ 가 생성하는 $\mathrm{GL}\_n(\mathbb R)$ 의 부분군을 잡으면 그 Lie 대수가 $\mathfrak g$ 다.
+- Lie 의 셋째 정리(Lie's third theorem), 곧 모든 유한차원 실 Lie 대수가 어떤 Lie 군의 Lie 대수라는 정리는 Ado 정리로 바로 증명된다. $\mathfrak g\subset\mathfrak{gl}\_n(\mathbb R)$ 로 실현하고 $\exp\mathfrak g$ 가 생성하는 $\mathrm{GL}\_n(\mathbb R)$ 의 부분군을 잡으면 그 Lie 대수가 $\mathfrak g$ 다.
 
 [^1]: N. Jacobson, *Lie Algebras* (1962), 6 장(Ado 정리와 Iwasawa 정리).
 

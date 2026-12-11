@@ -6,7 +6,7 @@
 
 # 직관
 
-[소수](primes.md)로 쓴 정수의 분해 $6=2\cdot 3$ 이 순서와 단원을 무시하면 유일한 분해라는 것은 나눗셈 정리에서 따라온다. 나눗셈 정리가 있으면 유클리드 알고리즘이 돌고, 최대공약수가 두 원소의 결합으로 쓰이며, 기약원이 소원이 되어 유일성이 나온다.
+[소수](primes.md)로 쓴 정수의 분해 $6=2\cdot 3$ 이 순서와 단원을 무시하면 유일한 분해라는 것은 나눗셈 정리에서 따라온다. 나눗셈 정리가 있으면 [유클리드 알고리즘](euclidean-algorithm.md)이 돌고, 최대공약수가 두 원소의 결합으로 쓰이며, 기약원이 소원이 되어 유일성이 나온다.
 
 유일성이 깨지는 최초의 예가 $\mathbb Z[\sqrt{-5}]$ 다. 여기서 $6$ 은 두 가지로 분해된다.
 
@@ -88,7 +88,7 @@ PID 는 이 성질을 갖지 않는다. $\mathbb Z$ 는 PID 이지만 $\mathbb Z
 
 ## 최대공약수
 
-UFD 에서는 두 원소의 최대공약수가 지수별 최솟값으로 정의되고 단위원 배수를 무시하면 유일하다. PID 에서는 여기에 더해 $\gcd(a,b)=d$ 가 $(a,b)=(d)$ 를 만족하므로 $d=ax+by$ 꼴로 쓰인다. ED 에서는 그 $x,y$ 를 [유클리드 알고리즘](euclidean-algorithm.md)의 확장형으로 실제로 계산한다.
+UFD 에서는 두 원소의 최대공약수가 지수별 최솟값으로 정의되고 단위원 배수를 무시하면 유일하다. PID 에서는 여기에 더해 $\gcd(a,b)=d$ 가 $(a,b)=(d)$ 를 만족하므로 $d=ax+by$ 꼴로 쓰인다. ED 에서는 그 $x,y$ 를 유클리드 알고리즘의 확장형으로 실제로 계산한다.
 
 [^1]: P. M. Cohn, "On the structure of the GL₂ of a ring", Publications mathématiques de l'IHÉS 30 (1966), 5–53. Z[(1+√−19)/2] 가 유클리드 정역이 아닌 PID 라는 확인. http://www.numdam.org/item/PMIHES_1966__30__5_0/
 [^2]: S. Lang, *Algebra*, 3rd ed., Springer GTM 211, Chapter IV §2. Gauss 보조정리와 R UFD ⇒ R[x] UFD.

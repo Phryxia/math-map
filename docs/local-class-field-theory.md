@@ -133,7 +133,7 @@ $$
 # 활용
 
 - [유체론](class-field-theory.md)의 대역 상호사상. 위의 $\psi_K$ 가 국소 상호사상의 곱으로 정의된다. 수체의 아벨 확대를 특수한 값으로 명시적으로 생성하는 문제는 Hilbert 12 번 문제(Hilbert's twelfth problem)이고, $\mathbb Q$ 는 원분체로, 허수 이차체는 [복소 곱셈](complex-multiplication.md)으로 풀렸다.[^2] 총실체에서는 Dasgupta 와 Kakde 가 $p$ 진 방법으로 명시적 구성을 내놓았다.[^3]
-- Galois 표현의 국소 조건. $\mathrm{Gal}(\bar K_v/K_v)$ 의 표현에서 아벨 부분은 $K_v^\times$ 의 지표로 바뀐다. 대역 [Galois 표현](galois-representations.md)의 도체와 L 인자를 자리마다 계산할 때 이 대응을 쓴다.
+- [Galois 표현](galois-representations.md)의 국소 조건. $\mathrm{Gal}(\bar K_v/K_v)$ 의 표현에서 아벨 부분은 $K_v^\times$ 의 지표로 바뀐다. 대역 Galois 표현의 도체와 L 인자를 자리마다 계산할 때 이 대응을 쓴다.
 - 국소 ε 인자(local epsilon factor). 자기동형 L 함수의 함수방정식에 나오는 근 수가 분기 지표의 [Gauss 합](gauss-sums.md)으로 주어지고, 그 계산에 분기 여과와의 정합성을 쓴다.
 - [p 진 Hodge 이론](p-adic-hodge-theory.md). $K\_\pi$ 를 붙여 만든 탑 위에서 $p$ 진 표현을 $(\varphi,\Gamma)$ 가군으로 바꾼다. Fontaine 의 주기환과 Coleman 의 노름 사상이 Lubin–Tate 탑 위에서 정의된다.
 - 국소 Langlands 대응(local Langlands correspondence). $\mathrm{GL}\_1$ 의 국소 Langlands 대응이 국소 상호법칙이다. $\mathrm{GL}\_n$ 의 경우를 Harris–Taylor 와 Henniart 가 증명했고, [Langlands 강령](langlands-program.md)의 국소 성분이다.

@@ -76,7 +76,7 @@ $q=2$ 이면 시간 합성곱의 핵이 $\vert t-s\vert^{-1}$ 이 되어 Hardy�
 
 ## Fourier 제한과의 관계
 
-자유 방정식의 해는 $\hat\psi(\xi,t)=e^{-it\vert\xi\vert^2}\hat\psi_0(\xi)$ 이므로, 시공간의 [Fourier 변환](fourier-transform.md)으로 보면 포물면 $\tau=-\vert\xi\vert^2$ 위에 놓인 함수다. 그래서 $q=r=2+4/n$ 인 Strichartz 추정은 포물면에 대한 Fourier 제한 부등식과 동치다. Strichartz 는 이 경우를 처음 증명했고, 파동방정식에 대해서는 원뿔에 대한 같은 부등식을 증명했다[^3]. 이 경우는 [Fourier 제한 추측](fourier-restriction-conjecture.md) 문서의 Stein–Tomas 정리(Stein–Tomas theorem)를 포물면에 적용한 것이다.
+자유 방정식의 해는 $\hat\psi(\xi,t)=e^{-it\vert\xi\vert^2}\hat\psi_0(\xi)$ 이므로, 시공간의 [Fourier 변환](fourier-transform.md)으로 보면 포물면 $\tau=-\vert\xi\vert^2$ 위에 놓인 함수다. 그래서 $q=r=2+4/n$ 인 Strichartz 추정은 포물면에 대한 Fourier 제한 부등식과 동치다. Strichartz 는 이 경우를 처음 증명했고, [파동방정식](wave-equation.md)에 대해서는 원뿔에 대한 같은 부등식을 증명했다[^3]. 이 경우는 [Fourier 제한 추측](fourier-restriction-conjecture.md) 문서의 Stein–Tomas 정리(Stein–Tomas theorem)를 포물면에 적용한 것이다.
 
 # 활용
 
@@ -88,7 +88,7 @@ $$
 
 축약사상이 성립하는 길이 $T$ 가 $\Vert\psi_0\Vert\_{L^2}$ 에만 의존하므로 확률 보존과 함께 해를 모든 시각으로 잇는다[^4].
 
-- 파동방정식과 다른 분산 방정식. [파동방정식](wave-equation.md), [Klein–Gordon 방정식](klein-gordon-equation.md)(Klein–Gordon equation), [Korteweg–de Vries 방정식](korteweg-de-vries-equation.md)에도 각각의 분산 추정에서 같은 논법으로 Strichartz 추정이 나오고, 비선형 파동방정식의 해의 존재에 쓰인다[^1].
+- 파동방정식과 다른 분산 방정식. 파동방정식, [Klein–Gordon 방정식](klein-gordon-equation.md)(Klein–Gordon equation), [Korteweg–de Vries 방정식](korteweg-de-vries-equation.md)에도 각각의 분산 추정에서 같은 논법으로 Strichartz 추정이 나오고, 비선형 파동방정식의 해의 존재에 쓰인다[^1].
 - [산란](nonlinear-scattering.md). 해의 Strichartz 노름이 모든 시간에서 유한하면 해가 $t\to\pm\infty$ 에서 자유 방정식의 해에 가까워진다. 비선형 방정식의 해가 결국 선형처럼 퍼지는지를 이것으로 판정한다.
 - 진동수 분해. [Littlewood–Paley 이론](littlewood-paley.md)으로 초기값을 진동수 띠로 나누고 띠마다 Strichartz 추정을 쓰는 것이 미분을 포함한 비선형 항을 다루는 방법이다.
 

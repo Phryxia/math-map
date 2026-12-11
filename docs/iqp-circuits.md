@@ -53,7 +53,7 @@ IQP 회로에 후선택을 허락한 부류는 [PP](probabilistic-polynomial-tim
 # 활용
 
 - 양자 우위 제안. 게이트 순서가 없어 오류가 적은 장치로 실험할 수 있는 표본추출 문제로 제안되었다[^3].
-- Ising 모형의 분배함수. 위상 다항식이 이차인 항과 일차인 항으로 된 회로의 진폭은 허수 온도의 [Ising 모형](ising-model.md) 분배함수와 같은 꼴이어서, 회로의 어려움이 분배함수 계산의 어려움으로 옮겨진다[^3].
+- [Ising 모형](ising-model.md)의 분배함수. 위상 다항식이 이차인 항과 일차인 항으로 된 회로의 진폭은 허수 온도의 Ising 모형 분배함수와 같은 꼴이어서, 회로의 어려움이 분배함수 계산의 어려움으로 옮겨진다[^3].
 - 확인 가능한 시험. 출력 비트열이 숨겨진 부호와 짝이 맞는지를 보는 시험으로, 장치가 실제로 IQP 회로를 돌렸는지 고전 검증자가 확인하는 규약이 있다[^4].
 
 [^1]: M. J. Bremner, R. Jozsa, D. J. Shepherd, Classical simulation of commuting quantum computations implies collapse of the polynomial hierarchy, *Proceedings of the Royal Society A* 467 (2011), 459–472.

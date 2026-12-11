@@ -24,7 +24,7 @@ Gan–Gross–Prasad 추측은 순수 내부형식 전체에 걸쳐 중복도의
 
 ## 모형
 
-$N\backslash G/N$ 에서 비퇴화 지표가 남는 궤도가 하나뿐이므로 $\mathrm{GL}\_n$ 에서 Whittaker 모형이 유일하다. 고전군에서는 멱단근기 위의 지표 궤도가 여러 개이고, L 꾸러미 안에서 Whittaker 모형을 갖는 일반 표현은 보통 하나다. 지표 대신 더 작은 군이나 Weil 표현을 끼운 모형을 쓴다.
+$N\backslash G/N$ 에서 비퇴화 지표가 남는 궤도가 하나뿐이므로 $\mathrm{GL}\_n$ 에서 Whittaker 모형이 유일하다. 고전군에서는 멱단근기 위의 지표 궤도가 여러 개이고, L 꾸러미 안에서 Whittaker 모형을 갖는 일반 표현은 보통 하나다. 지표 대신 더 작은 군이나 [Weil 표현](weil-representation.md)을 끼운 모형을 쓴다.
 
 | 모형 | 끼우는 것 | 해당 군 |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ $$
 
 이다. 인터레이싱 분지 법칙이 이 경우다.
 
-**Fourier–Jacobi 경우 ($d$ 짝수).** $G(W)$ 만으로는 부족하고 [Heisenberg 군](heisenberg-group.md)과 [Weil 표현](weil-representation.md) $\omega_\psi$ 를 끼운다. $d=0$ 에서 쌍은
+**Fourier–Jacobi 경우 ($d$ 짝수).** $G(W)$ 만으로는 부족하고 [Heisenberg 군](heisenberg-group.md)과 Weil 표현 $\omega_\psi$ 를 끼운다. $d=0$ 에서 쌍은
 
 $$
 \bigl(\mathrm{Mp}(2n)\times\mathrm{Sp}(2n),\ \mathrm{Sp}(2n)\bigr),

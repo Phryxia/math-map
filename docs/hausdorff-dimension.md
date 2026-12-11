@@ -2,11 +2,11 @@
 
 # 개요
 
-**Hausdorff 차원(Hausdorff dimension)** 은 집합의 크기를 재는 척도의 지수다. Cantor 집합은 구간 $\lbrack 0,1\rbrack$ 에서 가운데 삼분의 일을 되풀이해 지운 집합이어서 길이는 $0$ 인데 점은 셀 수 없이 많아, 길이로도 개수로도 크기를 가를 수 없다. 작은 조각으로 덮고 조각 지름의 $s$ 제곱을 더한 값이 발산에서 $0$ 으로 바뀌는 $s$ 를 찾으면, Cantor 집합에는 $\log 2/\log 3$ 이 붙는다.
+**Hausdorff 차원(Hausdorff dimension)** 은 집합의 크기를 재는 척도의 지수다. [Cantor 집합](cantor-set.md)은 구간 $\lbrack 0,1\rbrack$ 에서 가운데 삼분의 일을 되풀이해 지운 집합이어서 길이는 $0$ 인데 점은 셀 수 없이 많아, 길이로도 개수로도 크기를 가를 수 없다. 작은 조각으로 덮고 조각 지름의 $s$ 제곱을 더한 값이 발산에서 $0$ 으로 바뀌는 $s$ 를 찾으면, Cantor 집합에는 $\log 2/\log 3$ 이 붙는다.
 
 # 직관
 
-[Cantor 집합](cantor-set.md)은 Lebesgue 측도(Lebesgue measure)가 $0$ 이고 셀 수 없이 많은 점을 가졌다. 측도는 그런 집합을 모두 $0$ 으로 보내므로 그들끼리의 크기를 가르지 못한다. 길이가 아닌 척도를 만들기 위해 한 변이 $1$ 인 정사각형을 한 변 $1/n$ 인 작은 정사각형 $n^2$ 개로 덮어 본다. 조각의 지름은 $\sqrt2/n$ 규모이므로 지름을 $s$ 제곱해 더한 값이 $s$ 에 따라 다르게 움직인다.
+Cantor 집합은 Lebesgue 측도(Lebesgue measure)가 $0$ 이고 셀 수 없이 많은 점을 가졌다. 측도는 그런 집합을 모두 $0$ 으로 보내므로 그들끼리의 크기를 가르지 못한다. 길이가 아닌 척도를 만들기 위해 한 변이 $1$ 인 정사각형을 한 변 $1/n$ 인 작은 정사각형 $n^2$ 개로 덮어 본다. 조각의 지름은 $\sqrt2/n$ 규모이므로 지름을 $s$ 제곱해 더한 값이 $s$ 에 따라 다르게 움직인다.
 
 $$
 \sum\_i(\mathrm{diam}\thinspace U\_i)^s\approx n^2\left(\frac{\sqrt2}{n}\right)^s \quad\text{에서}\quad s=1:\thinspace \to\infty,\quad s=2:\thinspace \to 2,\quad s=3:\thinspace \to 0

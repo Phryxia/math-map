@@ -90,13 +90,13 @@ $$
 
 지수의 모양은 Vinogradov–Korobov 무영점 영역의 너비에서 나온다. 무영점 영역이 넓을수록 오차가 작다.
 
-Riemann 가설을 가정하면 명시 공식의 모든 영점에서 $\lvert x^\rho\rvert=x^{1/2}$ 이므로 오차가 다음으로 줄어든다.
+[Riemann 가설](riemann-hypothesis.md)을 가정하면 명시 공식의 모든 영점에서 $\lvert x^\rho\rvert=x^{1/2}$ 이므로 오차가 다음으로 줄어든다.
 
 $$
 \pi(x)=\mathrm{Li}(x)+O\big(\sqrt x\thinspace\ln x\big)
 $$
 
-역도 성립하므로 이 오차 한계는 [Riemann 가설](riemann-hypothesis.md)과 동치다.
+역도 성립하므로 이 오차 한계는 Riemann 가설과 동치다.
 
 ## π(x) 와 Li(x) 의 부호
 

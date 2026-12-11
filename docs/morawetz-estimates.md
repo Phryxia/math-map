@@ -92,7 +92,7 @@ $$
 
 - 비선형 분산 방정식의 산란. Morawetz 추정이 준 시공간 적분에 [Strichartz 추정](strichartz-estimates.md)을 함께 써서 Strichartz 노름이 유한함을 보이고, 그 결과로 해가 [비선형 분산 방정식의 산란](nonlinear-scattering.md)의 뜻으로 산란함을 얻는다. Ginibre–Velo 의 발산형 산란 정리가 이 순서로 증명된다.
 - 에너지 임계 방정식. 상호작용 Morawetz 추정은 3차원 5차 발산형 방정식의 산란 증명에서 해가 한 점에 몰리는 것을 막는 데 쓰인다.
-- 파동방정식과 국소 에너지 감소. [파동방정식](wave-equation.md)에서 같은 작용이 유계 영역 안의 에너지가 시간에 대해 적분 가능하다는 국소 에너지 감소(local energy decay)를 준다.
+- [파동방정식](wave-equation.md)과 국소 에너지 감소. 파동방정식에서 같은 작용이 유계 영역 안의 에너지가 시간에 대해 적분 가능하다는 국소 에너지 감소(local energy decay)를 준다.
 
 [^1]: T. Tao, *Nonlinear Dispersive Equations: Local and Global Analysis*, CBMS Regional Conference Series in Mathematics 106, American Mathematical Society, 2006, 3.5 절.
 [^2]: J. E. Lin, W. A. Strauss, "Decay and scattering of solutions of a nonlinear Schrödinger equation", *Journal of Functional Analysis* 30 (1978), 245–263.

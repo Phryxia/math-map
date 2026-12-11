@@ -64,7 +64,7 @@ $H^{1,1}(X)\cap H^2(X,\mathbb Z)$ 는 $X$ 위 선다발의 류가 이루는 격�
 
 - Ricci 평탄 계량. 표준다발이 자명하므로 [Calabi 추측](calabi-conjecture.md)의 해가 K3 곡면마다 Ricci 곡률이 $0$ 인 Kähler 계량을 준다. 이 계량은 초Kähler 계량(hyperkähler metric)이다.
 - 4 차원 위상. K3 곡면은 교차형식이 짝수이고 부호수가 $-16$ 인 단순연결 스핀 다양체이므로, Rokhlin 정리의 $16$ 을 더 키울 수 없다는 예이고, $b_2=22=\frac{10}{8}\cdot 16+2$ 이므로 [Furuta 10/8 정리](furuta-10-8-theorem.md)의 등호를 이루는 예다.
-- 달빛. K3 곡면의 타원 종수(elliptic genus)를 초등각 지표로 분해한 계수가 Mathieu 군 $M_{24}$ 의 표현 차원으로 나뉜다. 이 관찰이 [Mathieu 군](mathieu-groups.md)과 [umbral moonshine](umbral-moonshine.md) 문서의 출발점이다.
+- 달빛. K3 곡면의 타원 종수(elliptic genus)를 초등각 지표로 분해한 계수가 [Mathieu 군](mathieu-groups.md) $M_{24}$ 의 표현 차원으로 나뉜다. 이 관찰이 Mathieu 군과 [umbral moonshine](umbral-moonshine.md) 문서의 출발점이다.
 
 [^1]: K. Kodaira, "On the Structure of Compact Complex Analytic Surfaces I", American Journal of Mathematics **86** (1964), 751–798.
 

@@ -2,7 +2,7 @@
 
 # 개요
 
-**내부 모형 원리(internal model principle)** 는 되먹임 제어기가 목표값이나 외란을 오차 없이 따라가려면 그 신호를 만들어 내는 동역학을 제어기 안에 갖고 있어야 한다는 원리다. 장치 $1/(s+1)$ 의 출력을 $\sin t$ 에 맞추려 할 때, 계단 목표값을 오차 없이 따라가던 PI 제어기(proportional–integral controller)로는 진폭 $0.28$ 의 오차가 끝까지 남는다. 제어기의 분모에 $\sin t$ 의 Laplace 변환 분모 $s^2+1$ 을 넣으면 오차가 $0$ 으로 간다.
+**내부 모형 원리(internal model principle)** 는 되먹임 제어기가 목표값이나 외란을 오차 없이 따라가려면 그 신호를 만들어 내는 동역학을 제어기 안에 갖고 있어야 한다는 원리다. 장치 $1/(s+1)$ 의 출력을 $\sin t$ 에 맞추려 할 때, 계단 목표값을 오차 없이 따라가던 PI 제어기(proportional–integral controller)로는 진폭 $0.28$ 의 오차가 끝까지 남는다. 제어기의 분모에 $\sin t$ 의 [Laplace 변환](laplace-transform.md) 분모 $s^2+1$ 을 넣으면 오차가 $0$ 으로 간다.
 
 # 직관
 
@@ -30,7 +30,7 @@ $S$ 가 $\pm i$ 에서 $0$ 이라 $E=SR=(s+1)/(s+2)^3$ 이고, 오차는 $e(t)=t
 
 ## 외부 신호 모형
 
-목표값 $r$ 이나 외란 $d$ 의 [Laplace 변환](laplace-transform.md)이 서로소인 다항식으로 $N_r/D_r$ 꼴이고 $D_r$ 의 근이 모두 닫힌 오른쪽 반평면에 있을 때, $D_r$ 을 그 신호의 **신호 생성 다항식(signal generator polynomial)** 이라 한다. 계단은 $D_r=s$, $\sin t$ 는 $D_r=s^2+1$, 경사 $t$ 는 $D_r=s^2$ 이다. $D_r$ 의 근은 신호가 $0$ 으로 줄지 않게 하는 지수, 곧 $e^{\lambda t}$ 의 $\lambda$ 다.
+목표값 $r$ 이나 외란 $d$ 의 Laplace 변환이 서로소인 다항식으로 $N_r/D_r$ 꼴이고 $D_r$ 의 근이 모두 닫힌 오른쪽 반평면에 있을 때, $D_r$ 을 그 신호의 **신호 생성 다항식(signal generator polynomial)** 이라 한다. 계단은 $D_r=s$, $\sin t$ 는 $D_r=s^2+1$, 경사 $t$ 는 $D_r=s^2$ 이다. $D_r$ 의 근은 신호가 $0$ 으로 줄지 않게 하는 지수, 곧 $e^{\lambda t}$ 의 $\lambda$ 다.
 
 ## 내부 모형
 

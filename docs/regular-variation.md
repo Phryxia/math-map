@@ -98,7 +98,7 @@ $$
 # 활용
 
 - 극값 분포의 끌림 영역. 분포 $F$ 가 Fréchet 분포 $\Phi_\alpha$ 의 끌림 영역에 드는 것은 $\bar F$ 가 지수 $-\alpha$ 의 정칙 변동 함수인 것과 동치다. 극값 분포 문서의 끌림 영역 조건이 이 정의다.
-- 안정 분포의 끌림 영역. [안정 분포](stable-distributions.md) 문서의 일반화 중심극한정리에서 $\alpha\lt 2$ 인 극한의 조건은 $P(\vert X\vert\gt x)$ 가 지수 $-\alpha$ 의 정칙 변동 함수인 것이다. [중심극한정리](central-limit-theorem.md)처럼 정규분포로 수렴하는 조건은 잘라 낸 이차 적률 $\int_{\vert x\vert\le t}x^2\thinspace dF(x)$ 가 천천히 변하는 함수인 것이다.[^2] 분산이 유한하면 이 적분이 상수로 가므로 조건이 성립한다.
+- 안정 분포의 끌림 영역. [안정 분포](stable-distributions.md) 문서의 일반화 [중심극한정리](central-limit-theorem.md)에서 $\alpha\lt 2$ 인 극한의 조건은 $P(\vert X\vert\gt x)$ 가 지수 $-\alpha$ 의 정칙 변동 함수인 것이다. 중심극한정리처럼 정규분포로 수렴하는 조건은 잘라 낸 이차 적률 $\int_{\vert x\vert\le t}x^2\thinspace dF(x)$ 가 천천히 변하는 함수인 것이다.[^2] 분산이 유한하면 이 적분이 상수로 가므로 조건이 성립한다.
 - 꼬리의 비교. $\bar F$ 가 지수 $-\alpha$ 의 정칙 변동이면 $\mathbb E\lbrack X^p\rbrack$ 는 $p\lt\alpha$ 에서 유한하고 $p\gt\alpha$ 에서 무한하다. 표현 정리의 $x^{-\delta}\le L(x)\le x^\delta$ 에서 나온다.
 
 [^1]: N. H. Bingham, C. M. Goldie, J. L. Teugels, *Regular Variation*, Cambridge University Press (1987), Theorem 1.2.1, 1.3.1, 1.5.11, 1.5.12, 1.7.1. 균등 수렴 정리, 표현 정리, Karamata 정리, 역함수, Karamata Tauber 정리.

@@ -73,12 +73,12 @@ KdV 의 $N$ 솔리톤 해에서 충돌 전후의 고립파의 깊이와 속도�
 | sine-Gordon | kink 와 antikink, 폭이 속도로 줄어든다 |
 | Toda 격자 | 이산 변수의 $\mathrm{sech}^2$ 꼴 |
 
-넷 다 Lax 쌍을 갖고 역산란 변환이 적용된다. 모양을 유지하는 고립파가 있으나 충돌에서 모양이 깨지는 방정식도 있고, 그 경우 수치 계산에서 충돌 뒤 작은 파가 남는다.[^2]
+넷 다 [Lax 쌍](lax-pairs.md)을 갖고 역산란 변환이 적용된다. 모양을 유지하는 고립파가 있으나 충돌에서 모양이 깨지는 방정식도 있고, 그 경우 수치 계산에서 충돌 뒤 작은 파가 남는다.[^2]
 
 # 활용
 
 - 역산란 변환에서 반사계수가 $0$ 인 산란 자료에 대응한다. 그 경우 Gelfand–Levitan–Marchenko 방정식(Gelfand–Levitan–Marchenko equation)이 유한 차원 선형계가 되어 닫힌 꼴로 풀리고, 결과가 $N$ 솔리톤 해의 [행렬식](determinants.md) 공식이다.
-- [Lax 쌍](lax-pairs.md)의 등스펙트럼성이 충돌의 탄성을 준다. 깊이와 속도가 고윳값으로 적히고 고윳값이 보존되므로, 충돌이 바꿀 수 있는 것은 위치뿐이다.
+- Lax 쌍의 등스펙트럼성이 충돌의 탄성을 준다. 깊이와 속도가 고윳값으로 적히고 고윳값이 보존되므로, 충돌이 바꿀 수 있는 것은 위치뿐이다.
 - [적분가능계](integrable-systems.md)의 무한차원 판본에서 작용 변수(action variable)에 대응한다. 유한 자유도에서 작용 변수가 보존량이고 각 변수가 선형으로 흐르는 것처럼, $\kappa\_n$ 이 보존량이고 $\log c\_n$ 이 선형으로 흐른다.
 
 [^1]: Ryogo Hirota, "Exact solution of the Korteweg-de Vries equation for multiple collisions of solitons", *Physical Review Letters* 27 (1971), 1192-1194. 쌍선형 꼴과 N 솔리톤 해의 지수함수 전개, 위상 이동 계수가 여기 있다.

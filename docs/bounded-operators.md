@@ -2,11 +2,11 @@
 
 # 개요
 
-**유계 작용소(bounded operator)** 는 Hilbert 공간 사이의 연속 [선형사상](linear-maps.md)이고, 그 스펙트럼은 $T-\lambda I$ 가 가역이 아닌 $\lambda$ 들의 집합이다. $\lbrack 0,1\rbrack$ 위의 함수 $f(x)$ 를 $xf(x)$ 로 보내는 사상은 [행렬](matrices.md)처럼 선형인데도 $xf=\lambda f$ 를 만족하는 $0$ 이 아닌 함수가 없어, 고윳값으로는 분석할 수 없다. 유계 작용소의 이론은 고윳값 대신 스펙트럼을 써서, 이런 사상도 대각화에 해당하는 분해로 다룬다.
+**유계 작용소(bounded operator)** 는 [Hilbert 공간](hilbert-spaces.md) 사이의 연속 [선형사상](linear-maps.md)이고, 그 스펙트럼은 $T-\lambda I$ 가 가역이 아닌 $\lambda$ 들의 집합이다. $\lbrack 0,1\rbrack$ 위의 함수 $f(x)$ 를 $xf(x)$ 로 보내는 사상은 [행렬](matrices.md)처럼 선형인데도 $xf=\lambda f$ 를 만족하는 $0$ 이 아닌 함수가 없어, 고윳값으로는 분석할 수 없다. 유계 작용소의 이론은 고윳값 대신 스펙트럼을 써서, 이런 사상도 대각화에 해당하는 분해로 다룬다.
 
 # 직관
 
-유한차원에서 [스펙트럼 정리](spectral-theorem.md)는 자기수반 행렬을 고유벡터의 정규직교기저로 대각화한다. 고윳값은 [특성다항식](eigenvalues.md)의 근이므로 반드시 존재한다. 무한차원 [Hilbert 공간](hilbert-spaces.md) $L^2\lbrack 0,1\rbrack$ 에서 $f(x)\mapsto xf(x)$ 로 같은 일을 해 본다.
+유한차원에서 [스펙트럼 정리](spectral-theorem.md)는 자기수반 행렬을 고유벡터의 정규직교기저로 대각화한다. 고윳값은 [특성다항식](eigenvalues.md)의 근이므로 반드시 존재한다. 무한차원 Hilbert 공간 $L^2\lbrack 0,1\rbrack$ 에서 $f(x)\mapsto xf(x)$ 로 같은 일을 해 본다.
 
 고윳값 $\lambda$ 를 찾으려면 $xf(x)=\lambda f(x)$, 곧 $(x-\lambda)f(x)=0$ 을 풀어야 한다. $x\ne\lambda$ 인 모든 점에서 $f(x)=0$ 이고, 한 점 $x=\lambda$ 는 적분에 영향을 주지 않으므로 $f=0$ 이다. 고윳값이 하나도 없다.
 

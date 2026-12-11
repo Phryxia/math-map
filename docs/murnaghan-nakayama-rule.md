@@ -6,7 +6,7 @@
 
 # 직관
 
-[Specht 가군](specht-modules.md) 문서에서 $S_3$ 의 [지표표](character-table.md)의 한 행, 곧 $S^{(2,1)}$ 의 지표값 $2,0,-1$ 은 멱합 대칭함수 $p_\mu$ 를 Schur 다항식으로 전개해 계수로 읽었다. $S_5$ 에서 같은 일을 하려면 멱합 일곱 개를 각각 Schur 다항식 일곱 개로 전개해야 한다.
+[Specht 가군](specht-modules.md) 문서에서 $S_3$ 의 [지표표](character-table.md)의 한 행, 곧 $S^{(2,1)}$ 의 지표값 $2,0,-1$ 은 멱합 대칭함수 $p_\mu$ 를 [Schur 다항식](schur-polynomials.md)으로 전개해 계수로 읽었다. $S_5$ 에서 같은 일을 하려면 멱합 일곱 개를 각각 Schur 다항식 일곱 개로 전개해야 한다.
 
 $S^{(2,1)}$ 에서 3-순환의 값 $-1$ 을 도형으로 읽는다. 도형 $(2,1)$ 의 세 칸은 오른쪽 위 칸에서 왼쪽 아래 칸까지 변을 맞대고 한 줄로 이어진다. 이 띠는 두 행에 걸쳐 있고, 걸친 행 수에서 $1$ 을 뺀 $1$ 이 지수가 되어 $(-1)^1=-1$ 이 값이다.
 
@@ -36,7 +36,7 @@ $$
 
 ## 증명의 요지
 
-[Schur 다항식](schur-polynomials.md) $s_\lambda$ 에 멱합 $p_r$ 을 곱하면 $\lambda$ 에 $r$ 칸 테두리 띠를 붙인 모양들에 부호를 단 합이 나온다.
+Schur 다항식 $s_\lambda$ 에 멱합 $p_r$ 을 곱하면 $\lambda$ 에 $r$ 칸 테두리 띠를 붙인 모양들에 부호를 단 합이 나온다.
 
 $$
 p_r\thinspace s_\nu=\sum_{\lambda/\nu\ \text{테두리 띠},\ \vert\lambda/\nu\vert=r}(-1)^{\mathrm{ht}(\lambda/\nu)}\thinspace s_\lambda

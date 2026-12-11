@@ -58,7 +58,7 @@ $i$ 배가 격자를 보존하므로, [Gauss 정수](gaussian-integers.md) $\alp
 
 # 활용
 
-- Eisenstein 급수의 값. 격자 $\mathbb Z+\mathbb Zi$ 의 [Eisenstein 급수](eisenstein-series.md) $G\_4$ 는 $\varpi^4/15$ 다. Hurwitz 는 $\sum'(m+ni)^{-4k}$ 를 $\varpi^{4k}$ 의 유리수배로 쓰고, 그 유리수를 Hurwitz 수(Hurwitz numbers)라 했다.
+- [Eisenstein 급수](eisenstein-series.md)의 값. 격자 $\mathbb Z+\mathbb Zi$ 의 Eisenstein 급수 $G\_4$ 는 $\varpi^4/15$ 다. Hurwitz 는 $\sum'(m+ni)^{-4k}$ 를 $\varpi^{4k}$ 의 유리수배로 쓰고, 그 유리수를 Hurwitz 수(Hurwitz numbers)라 했다.
 - 류체론의 예. Gauss 정수 환 위에서 $\mathrm{sl}$ 의 등분값을 $\mathbb Q(i)$ 에 더한 체는 $\mathbb Q(i)$ 의 가환 확대를 이루고, 원분체가 $\mathbb Q$ 의 가환 확대를 주는 것과 같은 꼴이다. 허수 이차체 위에서 이 꼴을 일반화한 것이 Kronecker 의 청춘의 꿈(Kronecker's Jugendtraum)이다.
 - 원주율과 산술기하 평균. $\varpi$ 와 $\pi$ 의 비가 Gauss 상수이므로 $\varpi$ 는 산술기하 평균으로 빠르게 계산된다.
 

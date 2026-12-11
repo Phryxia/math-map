@@ -2,7 +2,7 @@
 
 # 개요
 
-**대수군의 Tamagawa 수(Tamagawa number of an algebraic group)** 는 [행렬](matrices.md)군의 부피를 [실수](real-numbers.md)와 모든 소수에서 같은 기준으로 재어 얻는 수다. $\mathrm{SL}\_2(\mathbb Z)$ 의 기본 영역이 $\mathrm{SL}\_2(\mathbb R)$ 안에서 차지하는 부피는 Haar 측도의 상수배를 어떻게 정하느냐에 따라 바뀌므로 그 값만으로는 정해지지 않는다. 유리수 계수의 불변 [미분형식](differential-forms.md) 하나로 실수와 모든 소수 $p$ 에서 측도를 함께 정하면 상수배의 선택이 서로 상쇄되고, 그렇게 잰 부피가 Tamagawa 수다.
+**대수군의 Tamagawa 수(Tamagawa number of an algebraic group)** 는 [행렬](matrices.md)군의 부피를 [실수](real-numbers.md)와 모든 소수에서 같은 기준으로 재어 얻는 수다. $\mathrm{SL}\_2(\mathbb Z)$ 의 기본 영역이 $\mathrm{SL}\_2(\mathbb R)$ 안에서 차지하는 부피는 [Haar 측도](haar-measure.md)의 상수배를 어떻게 정하느냐에 따라 바뀌므로 그 값만으로는 정해지지 않는다. 유리수 계수의 불변 [미분형식](differential-forms.md) 하나로 실수와 모든 소수 $p$ 에서 측도를 함께 정하면 상수배의 선택이 서로 상쇄되고, 그렇게 잰 부피가 Tamagawa 수다.
 
 # 직관
 
@@ -20,7 +20,7 @@ $\mathrm{SL}\_2(\mathbb A)$ 의 원소는 유리점 하나와 $\mathrm{SL}\_2(\m
 
 # 정의
 
-$k$ 를 수체, $G$ 를 $k$ 위의 연결 반단순(semisimple) [대수군](algebraic-groups.md), $\omega$ 를 $k$ 위에서 정의된 0 이 아닌 좌불변 최고차 미분형식(left-invariant top-degree differential form)이라 하자. 각 자리 $v$ 에서 $\omega$ 는 국소콤팩트 군 $G(k_v)$ 위의 [Haar 측도](haar-measure.md) $\lvert\omega\rvert_v$ 를 정한다. $d=\dim G$, $D_k$ 를 $k$ 의 판별식이라 할 때
+$k$ 를 수체, $G$ 를 $k$ 위의 연결 반단순(semisimple) [대수군](algebraic-groups.md), $\omega$ 를 $k$ 위에서 정의된 0 이 아닌 좌불변 최고차 미분형식(left-invariant top-degree differential form)이라 하자. 각 자리 $v$ 에서 $\omega$ 는 국소콤팩트 군 $G(k_v)$ 위의 Haar 측도 $\lvert\omega\rvert_v$ 를 정한다. $d=\dim G$, $D_k$ 를 $k$ 의 판별식이라 할 때
 
 $$
 \mu_G=\lvert D_k\rvert^{-d/2}\prod_v\lvert\omega\rvert_v

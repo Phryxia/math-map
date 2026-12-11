@@ -140,7 +140,7 @@ $$
 |a_p|\le 2p^{(k-1)/2}\qquad(p\nmid N)
 $$
 
-이 부등식은 Ramanujan–Petersson 추측(Ramanujan–Petersson conjecture)이라 불렸고, Deligne 이 [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md)에서 유도했다. $a_p$ 는 어떤 $\ell$ 진 Galois 표현의 Frobenius 대각합이고, 그 표현의 고윳값이 절댓값 $p^{(k-1)/2}$ 를 갖는다는 것이 Weil 추측의 [Riemann 가설](riemann-hypothesis.md) 부분이다. $\Delta$ 에서는 $\vert\tau(2)\vert=24\le 2\cdot 2^{11/2}\approx 90.5$ 다.
+이 부등식은 Ramanujan–Petersson 추측(Ramanujan–Petersson conjecture)이라 불렸고, Deligne 이 [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md)에서 유도했다. $a_p$ 는 어떤 $\ell$ 진 [Galois 표현](galois-representations.md)의 Frobenius 대각합이고, 그 표현의 고윳값이 절댓값 $p^{(k-1)/2}$ 를 갖는다는 것이 Weil 추측의 [Riemann 가설](riemann-hypothesis.md) 부분이다. $\Delta$ 에서는 $\vert\tau(2)\vert=24\le 2\cdot 2^{11/2}\approx 90.5$ 다.
 
 무게 $k=2$ 에서 $|a_p|\le2\sqrt p$ 는 [타원곡선](elliptic-curves.md)의 Hasse 경계(Hasse bound)와 같은 정리다.
 
@@ -152,7 +152,7 @@ $$
 T_p\equiv\mathrm{Frob}\_p+p\langle p\rangle\mathrm{Frob}\_p^{\vee}\pmod p
 $$
 
-이로부터 고유형식 $f$ 마다 $\ell$ 진 [Galois 표현](galois-representations.md) $\rho_{f,\ell}\colon\mathrm{Gal}(\bar{\mathbb Q}/\mathbb Q)\to\mathrm{GL}\_2(\bar{\mathbb Q}\_\ell)$ 이 존재해 다음을 만족한다.
+이로부터 고유형식 $f$ 마다 $\ell$ 진 Galois 표현 $\rho_{f,\ell}\colon\mathrm{Gal}(\bar{\mathbb Q}/\mathbb Q)\to\mathrm{GL}\_2(\bar{\mathbb Q}\_\ell)$ 이 존재해 다음을 만족한다.
 
 $$
 \mathrm{tr}\thinspace\rho_{f,\ell}(\mathrm{Frob}\_p)=a_p,\qquad \det\rho_{f,\ell}(\mathrm{Frob}\_p)=\chi(p)p^{k-1}\qquad(p\nmid N\ell)

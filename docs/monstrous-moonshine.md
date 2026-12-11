@@ -82,11 +82,11 @@ $$
 V^\natural=V_\Lambda^+\oplus V_\Lambda^{T,+}
 $$
 
-격자 VOA 는 무게 1 자리에 Lie 대수를 갖는데 궤도체가 그것을 지워 $\dim V^\natural_1=0$ 이 되고, 그래서 상수항이 빠진 $j-744$ 가 나온다. 무게 2 자리 $V^\natural_2$ 는 차원 $196884$ 이고, 진공을 뺀 $196883$ 차원 부분이 Griess 대수(Griess algebra)다.
+격자 VOA 는 무게 1 자리에 [Lie 대수](lie-algebras.md)를 갖는데 궤도체가 그것을 지워 $\dim V^\natural_1=0$ 이 되고, 그래서 상수항이 빠진 $j-744$ 가 나온다. 무게 2 자리 $V^\natural_2$ 는 차원 $196884$ 이고, 진공을 뺀 $196883$ 차원 부분이 Griess 대수(Griess algebra)다.
 
 ## 괴물 Lie 대수
 
-$V^\natural$ 에 쌍곡격자 $\mathrm{II}\_{1,1}$ 의 VOA 를 텐서하고 끈 이론의 no-ghost 정리를 적용해 얻은 일반화된 Kac–Moody 대수(generalized Kac–Moody algebra) $\mathfrak m$ 을 **괴물 Lie 대수(monster Lie algebra)** 라 한다. $\mathfrak m$ 은 무한차원 [Lie 대수](lie-algebras.md)다. $\mathbb Z^2$ 로 등급이 매겨지고 근공간의 차원이
+$V^\natural$ 에 쌍곡격자 $\mathrm{II}\_{1,1}$ 의 VOA 를 텐서하고 끈 이론의 no-ghost 정리를 적용해 얻은 일반화된 Kac–Moody 대수(generalized Kac–Moody algebra) $\mathfrak m$ 을 **괴물 Lie 대수(monster Lie algebra)** 라 한다. $\mathfrak m$ 은 무한차원 Lie 대수다. $\mathbb Z^2$ 로 등급이 매겨지고 근공간의 차원이
 
 $$
 \dim\mathfrak m_{(m,n)}=c(mn),\qquad c(n)=\dim V^\natural_n

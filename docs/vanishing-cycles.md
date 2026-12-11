@@ -82,7 +82,7 @@ $n$ 이 짝수이면 $\langle\delta,\delta\rangle=(-1)^{n/2}\cdot 2$ 이고 $n$ 
 
 약한 Lefschetz 정리(weak Lefschetz theorem)는 다음이다. $X$ 가 차원 $n+1$ 인 매끄러운 사영다양체이고 $Y\subset X$ 가 매끄러운 초평면 절단이면 제한 사상 $H^k(X;\mathbb Q)\to H^k(Y;\mathbb Q)$ 는 $k\lt n$ 에서 동형이고 $k=n$ 에서 단사다.
 
-증명의 요지. $X\setminus Y$ 는 아핀다양체이고 거리함수의 Morse 이론으로 차원 $n+1$ 이하의 [CW 복합체](cw-complexes.md)(closure-finite weak topology)에 호모토피 동치다. 쌍 $(X,Y)$ 의 상대 호몰로지가 $n+1$ 차 이상에서만 살아남으므로 그 아래 차수에서 제한 사상이 동형이다. Lefschetz 펜슬에서는 각 특이 올에서 붙는 세포의 경계가 소멸 사이클이고, 호몰로지 쪽의 $H_n(Y)\to H_n(X)$ 의 핵을 소멸 사이클들이 생성한다.
+증명의 요지. $X\setminus Y$ 는 아핀다양체이고 거리함수의 [Morse 이론](morse-theory.md)으로 차원 $n+1$ 이하의 [CW 복합체](cw-complexes.md)(closure-finite weak topology)에 호모토피 동치다. 쌍 $(X,Y)$ 의 상대 호몰로지가 $n+1$ 차 이상에서만 살아남으므로 그 아래 차수에서 제한 사상이 동형이다. Lefschetz 펜슬에서는 각 특이 올에서 붙는 세포의 경계가 소멸 사이클이고, 호몰로지 쪽의 $H_n(Y)\to H_n(X)$ 의 핵을 소멸 사이클들이 생성한다.
 
 ## 모노드로미군
 
@@ -90,7 +90,7 @@ Lefschetz 올다발의 특이값이 여러 개이면 각각을 둘러싼 모노�
 
 # 활용
 
-- [Morse 이론](morse-theory.md)의 활용 절은 정칙 함수의 Morse 이론이 소멸 사이클로 호몰로지의 생성원을 준다고 적는다. 실 Morse 이론에서 임계점이 세포를 붙이는 자리에 복소 쪽에서는 소멸 사이클이 온다.
+- Morse 이론의 활용 절은 정칙 함수의 Morse 이론이 소멸 사이클로 호몰로지의 생성원을 준다고 적는다. 실 Morse 이론에서 임계점이 세포를 붙이는 자리에 복소 쪽에서는 소멸 사이클이 온다.
 - [Poincaré 쌍대성](poincare-duality.md)이 주는 올의 교차형식이 Picard–Lefschetz 공식의 $\langle\cdot,\cdot\rangle$ 이다.
 - [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md)은 환원 단계에서 약한 Lefschetz 정리로 중간 코호몰로지만 남기고, 모노드로미의 Zariski 조밀성으로 Frobenius [고윳값](eigenvalues.md)의 절댓값을 결정한다.
 - [Kähler 다양체](kahler-manifolds.md)의 초평면 절단에 Lefschetz 올다발을 세우면 올이 차원 $n$ 인 Kähler 다양체이고, 소멸 사이클이 그 올의 중간 호몰로지에 놓인다.

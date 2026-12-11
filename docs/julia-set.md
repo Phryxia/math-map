@@ -85,7 +85,7 @@ $z^2-2$ 는 $z=w+w^{-1}$ 로 바꾸면 $w\mapsto w^2$ 가 되고, 단위원이 �
 # 활용
 
 - 반복 함수의 정규성 판정. [Montel 정리](montel-theorem.md)의 세 점 판이 근방의 상 성질의 증명에 쓰이고, 그 성질에서 반발 주기점의 조밀성이 나온다.
-- Newton 법의 수렴 영역. [Newton 법](newton-method.md)의 초깃값 민감성 절이 $z^3-1$ 에서 세 근의 유인 영역 경계를 든다. 그 경계가 Newton 사상 $z-f(z)/f'(z)$ 의 Julia 집합이고, 유인 영역은 Fatou 집합의 성분이다.
+- [Newton 법](newton-method.md)의 수렴 영역. Newton 법의 초깃값 민감성 절이 $z^3-1$ 에서 세 근의 유인 영역 경계를 든다. 그 경계가 Newton 사상 $z-f(z)/f'(z)$ 의 Julia 집합이고, 유인 영역은 Fatou 집합의 성분이다.
 - 매개변수 공간. $f\_c(z)=z^2+c$ 에서 $J(f\_c)$ 가 연결인 $c$ 전체가 [Mandelbrot 집합](mandelbrot-set.md)이고, 그 판정은 임계점 $0$ 의 궤도가 유계인지로 환원된다.
 
 [^1]: J. Milnor, *Dynamics in One Complex Variable*, 3rd ed. (2006), 4장, 7장, 14장. 근방의 상 성질과 반발 주기점의 조밀성은 A. F. Beardon, *Iteration of Rational Functions* (1991) 의 4장과 6장에 있다.

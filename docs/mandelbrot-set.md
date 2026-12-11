@@ -69,7 +69,7 @@ $M$ 이 국소연결(locally connected)인지는 알려져 있지 않다.[^2] �
 # 활용
 
 - 이차 다항식의 분류. 이차 다항식 전체는 아핀 켤레로 $f_c$ 족으로 줄어들고, $c$ 가 $M$ 의 어디에 있는지로 $f_c$ 의 동역학을 나눈다. 쌍곡 성분 안의 $c$ 에서는 끌어당기는 주기 궤도가 하나 있고 임계점의 궤도가 그리로 끌려간다.
-- Julia 집합의 차원. $\partial M$ 의 Hausdorff 차원은 $2$ 다.[^3] 같은 논문이 대응하는 Julia 집합의 [Hausdorff 차원](hausdorff-dimension.md)이 $2$ 인 $c$ 가 $\partial M$ 에서 조밀하다는 것도 보인다.
+- Julia 집합의 차원. $\partial M$ 의 [Hausdorff 차원](hausdorff-dimension.md)은 $2$ 다.[^3] 같은 논문이 대응하는 Julia 집합의 Hausdorff 차원이 $2$ 인 $c$ 가 $\partial M$ 에서 조밀하다는 것도 보인다.
 - 작은 사본. $f_c$ 의 높은 반복 $f_c^p$ 를 작은 원판에서 이차 다항식처럼 보는 재규격화(renormalization)가 $M$ 과 위상동형인 작은 집합을 $M$ 안에 만든다.[^4] 이런 사본은 $\partial M$ 의 모든 점 근처에 나타나고, 다른 다항식 족의 매개변수 공간에서도 나타난다.
 
 [^1]: A. Douady and J. H. Hubbard, "Étude dynamique des polynômes complexes", Publications Mathématiques d'Orsay (1984–85), I 부 — 균일화 Φ 와 연결성, 승수 사상.

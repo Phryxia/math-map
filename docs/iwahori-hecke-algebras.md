@@ -2,7 +2,7 @@
 
 # 개요
 
-**Iwahori–Hecke 대수(Iwahori–Hecke algebra)** 는 Coxeter 군의 군대수에서 생성원의 제곱이 $1$ 이라는 관계를 매개변수 $q$ 가 들어간 이차 관계로 바꾼 대수다. 유한체 $\mathbb F_2$ 위의 평면에는 원점을 지나는 직선이 세 개 있고, 각 직선에 수를 하나씩 적은 표에 대칭과 어울리는 연산을 하려 하면, 그런 연산은 "다른 두 직선의 수를 더한다" 와 그 조합뿐이다.
+**Iwahori–Hecke 대수(Iwahori–Hecke algebra)** 는 [Coxeter 군](coxeter-groups.md)의 군대수에서 생성원의 제곱이 $1$ 이라는 관계를 매개변수 $q$ 가 들어간 이차 관계로 바꾼 대수다. 유한체 $\mathbb F_2$ 위의 평면에는 원점을 지나는 직선이 세 개 있고, 각 직선에 수를 하나씩 적은 표에 대칭과 어울리는 연산을 하려 하면, 그런 연산은 "다른 두 직선의 수를 더한다" 와 그 조합뿐이다.
 
 이 연산 $T$ 는 $T^2=T+2$ 를 만족한다. Iwahori–Hecke 대수는 이런 연산들이 만족하는 관계를 생성원과 관계로 적은 대수이고, 유한체 위 행렬군의 표현을 Coxeter 군의 조합론으로 계산하는 데 쓰인다.
 
@@ -24,7 +24,7 @@ $\mathbb F_q$ 에서는 직선이 $q+1$ 개이고 같은 계산으로 $T^2=(q-1)
 
 ## Iwahori–Hecke 대수
 
-$(W,S)$ 를 [Coxeter 군](coxeter-groups.md)의 Coxeter 계, $\ell$ 을 길이 함수라 하자. $W$ 의 Iwahori–Hecke 대수 $\mathcal H\_q(W)$ 는 기저 $\lbrace T_w\rbrace\_{w\in W}$ 를 갖는 $\mathbb Z\lbrack q^{1/2},q^{-1/2}\rbrack$ 위의 자유가군이고, $s\in S$ 와 $w\in W$ 에 대해 곱셈이 다음으로 정해진다.
+$(W,S)$ 를 Coxeter 군의 Coxeter 계, $\ell$ 을 길이 함수라 하자. $W$ 의 Iwahori–Hecke 대수 $\mathcal H\_q(W)$ 는 기저 $\lbrace T_w\rbrace\_{w\in W}$ 를 갖는 $\mathbb Z\lbrack q^{1/2},q^{-1/2}\rbrack$ 위의 자유가군이고, $s\in S$ 와 $w\in W$ 에 대해 곱셈이 다음으로 정해진다.
 
 $$
 T_sT_w=\begin{cases}T_{sw} & \ell(sw)\gt\ell(w)\cr qT_{sw}+(q-1)T_w & \ell(sw)\lt\ell(w)\end{cases}
@@ -59,8 +59,8 @@ $n=2$ 이면 $G/B$ 는 $\mathbb F_q^2$ 의 직선 $q+1$ 개이고, 궤도는 "�
 
 # 활용
 
-- Kazhdan–Lusztig 다항식. [Kazhdan–Lusztig 다항식](kazhdan-lusztig.md)은 $\mathcal H\_q(W)$ 의 표준 기저 $T_w$ 와, 막대 대합(bar involution)으로 고정되는 새 기저 사이의 변환 계수로 정의된다.
-- Temperley–Lieb 대수. [Temperley–Lieb 대수](temperley-lieb-algebras.md)는 $W=S_n$ 인 Iwahori–Hecke 대수의 몫이고, 이 몫 위의 자취로 [Jones 다항식](jones-polynomial.md)이 만들어진다.
+- [Kazhdan–Lusztig 다항식](kazhdan-lusztig.md). Kazhdan–Lusztig 다항식은 $\mathcal H\_q(W)$ 의 표준 기저 $T_w$ 와, 막대 대합(bar involution)으로 고정되는 새 기저 사이의 변환 계수로 정의된다.
+- [Temperley–Lieb 대수](temperley-lieb-algebras.md). Temperley–Lieb 대수는 $W=S_n$ 인 Iwahori–Hecke 대수의 몫이고, 이 몫 위의 자취로 [Jones 다항식](jones-polynomial.md)이 만들어진다.
 - 유한 행렬군의 표현. Iwahori 정리로 $\mathrm{GL}\_n(\mathbb F_q)$ 의 $B$ 고정 벡터를 갖는 기약 표현이 $\mathcal H\_q(S_n)$ 의 기약 가군과 대응한다.
 
 [^1]: J. E. Humphreys, *Reflection Groups and Coxeter Groups*, Cambridge University Press, 1990, 7 장.

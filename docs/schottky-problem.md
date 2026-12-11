@@ -67,13 +67,13 @@ $g\le 3$ 이면 $\overline{\mathcal J}\_g=\mathcal A_g$ 다.
 
 $g=4$ 에서 $\overline{\mathcal J}\_4$ 는 $\mathcal A_4$ 의 기약 초곡면이고, 무게 $8$ 의 [Siegel 모듈러 형식](siegel-modular-forms.md) $J$ 하나의 영점 집합과 같다[^2]. 이 $J$ 를 Schottky–Igusa 형식(Schottky–Igusa form)이라 한다.
 
-$J$ 는 격자의 theta 급수로 적힌다. 짝 유니모듈러 격자(even unimodular lattice) $L\subset\mathbb R^n$ 의 종수 $g$ theta 급수는 다음과 같다.
+$J$ 는 격자의 [theta 급수](theta-series.md)로 적힌다. 짝 유니모듈러 격자(even unimodular lattice) $L\subset\mathbb R^n$ 의 종수 $g$ theta 급수는 다음과 같다.
 
 $$
 \Theta^{(g)}\_L(\tau)=\sum_{v_1,\dots,v_g\in L}\exp\Bigl(\pi i\sum_{i,j=1}^{g}(v_i\cdot v_j)\thinspace\tau_{ij}\Bigr)
 $$
 
-$g=1$ 이면 [theta 급수](theta-series.md)의 $\Theta_L$ 이고, $\Theta^{(g)}\_L$ 은 무게 $n/2$ 의 Siegel 모듈러 형식이다. $16$ 차원의 짝 유니모듈러 격자는 $E_8\oplus E_8$ 과 $D_{16}^+$ 둘이다. 두 격자의 theta 급수는 $g\le 3$ 에서 같고 $g=4$ 에서 처음 달라지며, 그 차가 $J$ 의 영이 아닌 상수배다[^3].
+$g=1$ 이면 theta 급수의 $\Theta_L$ 이고, $\Theta^{(g)}\_L$ 은 무게 $n/2$ 의 Siegel 모듈러 형식이다. $16$ 차원의 짝 유니모듈러 격자는 $E_8\oplus E_8$ 과 $D_{16}^+$ 둘이다. 두 격자의 theta 급수는 $g\le 3$ 에서 같고 $g=4$ 에서 처음 달라지며, 그 차가 $J$ 의 영이 아닌 상수배다[^3].
 
 $$
 J=c\thinspace\bigl(\Theta^{(4)}\_{E_8\oplus E_8}-\Theta^{(4)}\_{D_{16}^+}\bigr),\qquad c\ne 0

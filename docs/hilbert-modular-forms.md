@@ -2,7 +2,7 @@
 
 # 개요
 
-**Hilbert 모듈러 형식(Hilbert modular form)** 은 총실수체 위에서 변수를 실매장의 수만큼 두고 정의한 모듈러 형식이다. $K=\mathbb Q(\sqrt5)$ 의 [Dedekind zeta 함수](dedekind-zeta.md) 값 $\zeta_K(-1)$ 을 구하려 하면, 급수 $\sum N(\mathfrak a)^{-s}$ 은 $s=-1$ 에서 수렴하지 않아 직접 더할 수 없다. 두 변수의 Eisenstein 급수를 만들고 두 변수를 같게 놓으면 한 변수의 모듈러 형식이 되고, 그 계수를 비교하면 $\zeta_K(-1)=1/30$ 이 나온다.
+**Hilbert 모듈러 형식(Hilbert modular form)** 은 총실수체 위에서 변수를 실매장의 수만큼 두고 정의한 모듈러 형식이다. $K=\mathbb Q(\sqrt5)$ 의 [Dedekind zeta 함수](dedekind-zeta.md) 값 $\zeta_K(-1)$ 을 구하려 하면, 급수 $\sum N(\mathfrak a)^{-s}$ 은 $s=-1$ 에서 수렴하지 않아 직접 더할 수 없다. 두 변수의 [Eisenstein 급수](eisenstein-series.md)를 만들고 두 변수를 같게 놓으면 한 변수의 모듈러 형식이 되고, 그 계수를 비교하면 $\zeta_K(-1)=1/30$ 이 나온다.
 
 # 직관
 
@@ -10,7 +10,7 @@ $K=\mathbb Q(\sqrt5)$ 의 정수환은 $\mathcal O_K=\mathbb Z\lbrack\varphi\rbr
 
 $K$ 에서 실수로 가는 매장은 $\sqrt5\mapsto\sqrt5$ 와 $\sqrt5\mapsto-\sqrt5$ 둘이다. $x\in K$ 의 두 상을 $x_1,x_2$ 로 쓰고 변수를 둘 두어 $(z_1,z_2)\mapsto(z_1+b_1,z_2+b_2)$ 로 옮긴다. $1$ 과 $\varphi$ 는 $(1,1)$ 과 $(1.618\ldots,-0.618\ldots)$ 로 가고, 두 벡터의 행렬식이 $-\sqrt5\ne 0$ 이므로 $\mathcal O_K$ 의 상은 $\mathbb R^2$ 의 격자다. 격자 평행이동에서 불변인 함수는 [Fourier 급수](fourier-series.md)로 전개되므로, 변수를 매장의 수만큼 두면 [모듈러 형식](modular-forms.md)의 $q$ 전개가 그대로 성립한다.
 
-이 공간 $\mathbb H\times\mathbb H$ 위에서 [Eisenstein 급수](eisenstein-series.md)를 만들면, 그 상수항이 $\zeta_K(-1)/4$ 이고 다른 계수는 아이디얼 약수의 노름을 더한 정수다. 두 변수를 같게 놓으면 $\mathrm{SL}\_2(\mathbb Z)$ 에 대한 무게 $4$ 의 모듈러 형식이 되는데, 그런 형식은 다음 $E_4$ 의 상수배뿐이다.
+이 공간 $\mathbb H\times\mathbb H$ 위에서 Eisenstein 급수를 만들면, 그 상수항이 $\zeta_K(-1)/4$ 이고 다른 계수는 아이디얼 약수의 노름을 더한 정수다. 두 변수를 같게 놓으면 $\mathrm{SL}\_2(\mathbb Z)$ 에 대한 무게 $4$ 의 모듈러 형식이 되는데, 그런 형식은 다음 $E_4$ 의 상수배뿐이다.
 
 $$
 E_4=1+240q+2160q^2+\cdots

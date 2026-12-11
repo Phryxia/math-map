@@ -76,7 +76,7 @@ M. Goemans 와 D. Williamson 은 이차식의 $x\_v$ 를 단위벡터로 바꾼 
 - 통계역학. [Ising 모형](ising-model.md)에서 이웃한 스핀이 반대이길 바라는 상호작용만 있으면 에너지가 가장 낮은 상태가 가중 최대 절단이다. 상호작용의 부호가 섞인 평면 격자의 스핀 유리 바닥 상태도 쌍대 그래프의 T-join 계산으로 구한다.
 - 회로 배선. 전선을 두 층에 나눠 깔 때 층을 바꾸는 구멍의 수를 줄이는 문제가 평면 그래프의 최대 절단이 된다.
 - 양자 최적화. [양자 근사 최적화 알고리즘](quantum-approximate-optimization.md)의 표준 시험 문제가 최대 절단이다.
-- 근사 알고리즘. 반정부호 계획의 무작위 초평면 반올림이 이 문제에서 처음 쓰였고[^4], 같은 반올림이 [근사 알고리즘](approximation-algorithms.md)에서 최대 2-SAT(maximum 2-satisfiability) 같은 다른 문제에도 쓰인다.
+- [근사 알고리즘](approximation-algorithms.md). 반정부호 계획의 무작위 초평면 반올림이 이 문제에서 처음 쓰였고[^4], 같은 반올림이 근사 알고리즘에서 최대 2-SAT(maximum 2-satisfiability) 같은 다른 문제에도 쓰인다.
 
 [^1]: C. S. Edwards, "Some extremal properties of bipartite subgraphs", Canadian Journal of Mathematics 25 (1973), 475–485.
 [^2]: R. M. Karp, "Reducibility among combinatorial problems", in Complexity of Computer Computations, Plenum (1972), 85–103.

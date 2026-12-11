@@ -76,7 +76,7 @@ $\text{Ш}(J)$ 의 나눌 수 있는 부분군(divisible subgroup)이 자명하�
 
 - 종수 $2$ 곡선의 유리점 부재. 계수가 종수와 같거나 큰 곡선은 Chabauty 조건이 깨져 $p$ 진 적분을 쓸 수 없다. 이때 시브만으로 $A(N,S)=\varnothing$ 을 보여 유리점이 없음을 증명한다.[^1]
 - 일반화 Fermat 방정식. $x^2+y^3=z^7$ 의 원시해는 $X(7)$ 의 뒤틀림 곡선 열 개의 유리점에 대응하고, 각 곡선에서 Chabauty 방법과 시브를 함께 써서 해를 전부 결정했다.[^3]
-- Chabauty–Kim 방법의 마지막 단계. [Chabauty–Kim 방법](chabauty-kim.md)은 깊이 $2$ 의 절단에서 $X(\mathbb Q_p)\_2$ 를 계산하고, 그 가운데 유리점이 아닌 점을 시브로 걸러낸다. 준위 $13$ 의 분해 Cartan [모듈러 곡선](modular-curves.md)의 유리점 결정이 이 조합으로 끝났다.[^4]
+- [Chabauty–Kim 방법](chabauty-kim.md)의 마지막 단계. Chabauty–Kim 방법은 깊이 $2$ 의 절단에서 $X(\mathbb Q_p)\_2$ 를 계산하고, 그 가운데 유리점이 아닌 점을 시브로 걸러낸다. 준위 $13$ 의 분해 Cartan [모듈러 곡선](modular-curves.md)의 유리점 결정이 이 조합으로 끝났다.[^4]
 - 생성원 계산의 전제. $\beta_p$ 를 계산하려면 $J(\mathbb Q)$ 의 생성원이 명시적으로 있어야 하므로, 하강으로 Selmer 군을 구해 계수와 생성원을 확정하는 단계가 먼저 온다.
 
 [^1]: N. Bruin, M. Stoll, "The Mordell–Weil sieve: proving non-existence of rational points on curves", *LMS J. Comput. Math.* **13** (2010).

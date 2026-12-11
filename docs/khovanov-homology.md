@@ -2,11 +2,11 @@
 
 # 개요
 
-**Khovanov 호몰로지(Khovanov homology)** 는 매듭 도식에서 만든 [사슬 복합체](chain-complexes.md)의 호몰로지로 얻는 매듭 불변량이다. 끈으로 묶은 두 매듭이 같은지 가리려고 [Jones 다항식](knot-invariants.md)을 계산하면, 서로 다른 매듭이 같은 다항식을 주는 경우가 있다. Khovanov 호몰로지는 [Jones 다항식](jones-polynomial.md)을 이루는 각 항을 수 대신 벡터공간으로 바꿔 더 많은 정보를 남기고, 그 Euler 지표로 Jones 다항식을 다시 얻는다.
+**Khovanov 호몰로지(Khovanov homology)** 는 매듭 도식에서 만든 [사슬 복합체](chain-complexes.md)의 호몰로지로 얻는 매듭 불변량이다. 끈으로 묶은 두 매듭이 같은지 가리려고 [Jones 다항식](knot-invariants.md)을 계산하면, 서로 다른 매듭이 같은 다항식을 주는 경우가 있다. Khovanov 호몰로지는 [Jones 다항식](jones-polynomial.md)을 이루는 각 항을 수 대신 벡터공간으로 바꿔 더 많은 정보를 남기고, 그 [Euler 지표](euler-characteristic.md)로 Jones 다항식을 다시 얻는다.
 
 # 직관
 
-Jones 다항식은 매듭 도식의 교차점을 두 가지로 끊어 나온 $2^n$ 개의 상태에 부호와 무게를 붙여 더한 것이고, 상태합은 정수 계수의 [Laurent 다항식](laurent-polynomials.md) 하나를 준다. 벡터공간들을 늘어놓고 차원에 부호를 붙여 더한 값을 [Euler 지표](euler-characteristic.md)라 한다. 상태합의 부호와 무게를 이 꼴로 읽으면, 수를 더하는 대신 벡터공간을 늘어놓을 수 있다.
+Jones 다항식은 매듭 도식의 교차점을 두 가지로 끊어 나온 $2^n$ 개의 상태에 부호와 무게를 붙여 더한 것이고, 상태합은 정수 계수의 [Laurent 다항식](laurent-polynomials.md) 하나를 준다. 벡터공간들을 늘어놓고 차원에 부호를 붙여 더한 값을 Euler 지표라 한다. 상태합의 부호와 무게를 이 꼴로 읽으면, 수를 더하는 대신 벡터공간을 늘어놓을 수 있다.
 
 Kauffman 괄호에서 상태 $s$ 는 $A^{a(s)-b(s)}\delta^{|s|-1}$ 을 기여하고, $\delta=-A^2-A^{-2}$ 는 부호를 빼면 2 차원 등급벡터공간의 등급별 차원 $q+q^{-1}$ 이다. 그래서 상태의 원 하나에 2 차원 등급벡터공간을, 원이 $k$ 개인 상태에 그 $k$ 겹 [텐서곱](tensor-products.md)을 붙이고, 남은 부호는 호몰로지 차수의 교대합으로 넘긴다. $\delta$ 의 음부호가 원의 무게가 아니라 사슬 복합체의 부호가 된다.
 

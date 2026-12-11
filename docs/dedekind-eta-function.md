@@ -69,7 +69,7 @@ $$
 
 첫째 식은 정의에서 바로 나온다. $\tau+1$ 에서 $q$ 는 그대로이고 $q^{1/24}$ 에 $e^{2\pi i/24}$ 가 곱해진다.
 
-둘째 식의 증명은 Euler 의 오각수 정리(pentagonal number theorem)에서 시작한다. 그 정리의 전개 $\prod(1-q^n)=\sum_{j\in\mathbb Z}(-1)^jq^{j(3j-1)/2}$ 에 $q^{1/24}$ 를 곱하면 $\eta$ 가 지표 하나를 단 theta 급수로 적힌다.
+둘째 식의 증명은 Euler 의 오각수 정리(pentagonal number theorem)에서 시작한다. 그 정리의 전개 $\prod(1-q^n)=\sum_{j\in\mathbb Z}(-1)^jq^{j(3j-1)/2}$ 에 $q^{1/24}$ 를 곱하면 $\eta$ 가 지표 하나를 단 [theta 급수](theta-series.md)로 적힌다.
 
 $$
 \eta(\tau)=\sum_{n\ge1}\chi_{12}(n)\thinspace q^{n^2/24}
@@ -142,7 +142,7 @@ $$
 - [분할수](partitions.md)의 점근식. 생성함수가 $q^{1/24}/\eta(\tau)$ 이므로 직관 절의 식이 $q\to1$ 에서의 크기 $\sqrt t\thinspace e^{\pi/(12t)}$ 를 주고, [원법](circle-method.md)이 이것으로 $p(n)\sim\frac1{4n\sqrt3}e^{\pi\sqrt{2n/3}}$ 을 얻는다. Rademacher 급수의 계수에는 일반 변환식의 Dedekind 합이 들어간다.
 - 분할수의 합동. Ramanujan 의 $\sum p(5n+4)q^n=5\prod(1-q^{5n})^5/(1-q^n)^6$ 의 우변은 eta 몫이고, 법 $5,7,11$ 합동의 증명이 eta 몫의 모듈러성을 쓴다.
 - 판별식 형식과 $\tau(n)$. $\Delta=\eta^{24}$ 의 곱 표현에서 [모듈러 형식](modular-forms.md)의 Ramanujan $\tau$ 함수를 계산하고, Ramanujan 의 미분 관계식은 $E_2$ 의 변환식을 써서 증명된다.
-- 낮은 레벨의 첨점형식. [theta 급수](theta-series.md)와 함께 eta 몫이 $S_2(\Gamma_0(11))$ 의 생성원 $\eta(\tau)^2\eta(11\tau)^2$ 처럼 첨점형식을 명시적으로 적고, [모듈러 곡선](modular-curves.md) $X_0(11)$ 의 타원곡선과 대응한다.
+- 낮은 레벨의 첨점형식. theta 급수와 함께 eta 몫이 $S_2(\Gamma_0(11))$ 의 생성원 $\eta(\tau)^2\eta(11\tau)^2$ 처럼 첨점형식을 명시적으로 적고, [모듈러 곡선](modular-curves.md) $X_0(11)$ 의 타원곡선과 대응한다.
 - [Rogers–Ramanujan 항등식](rogers-ramanujan-identities.md)의 연분수 $R(q)$ 가 $1/R^5-11-R^5=\eta(\tau)^6/\eta(5\tau)^6$ 을 만족한다.
 - [정점작용소대수](vertex-operator-algebras.md)의 지표. 격자 정점작용소대수의 지표가 $\Theta_L/\eta^n$ 이고, $1/\eta$ 의 $q^{-1/24}$ 가 중심전하 보정 $-c/24$ 다. [Jacobi 형식](jacobi-forms.md)의 생성원 $\phi_{-2,1}=\theta_1^2/\eta^6$ 과 [괴물 달빛 추측](monstrous-moonshine.md)의 주 모듈러 함수(Hauptmodul)도 eta 몫으로 적힌다.
 

@@ -2,7 +2,7 @@
 
 # 개요
 
-**순간자 Floer 호몰로지(instanton Floer homology)** 는 [호몰로지](homology.md) 3 구 위의 기약 $\mathrm{SU}(2)$ 평탄 접속을 생성원으로 두고 그 사이의 순간자를 세어 경계 사상을 정한 [사슬 복합체](chain-complexes.md)의 호몰로지다. [Casson 불변량](casson-invariant.md)은 이런 평탄 접속을 부호와 함께 센 정수 하나라서, 두 3 다양체에서 값이 같으면 그 이상 가를 수 없다. 순간자 Floer 호몰로지는 그 정수를 Euler 지표로 갖는 아벨군들의 열을 만들어 정수 대신 군을 비교하게 하고, 4 차원 [코보디즘](cobordism.md)을 군 사이의 준동형으로 바꾼다.
+**순간자 Floer 호몰로지(instanton Floer homology)** 는 [호몰로지](homology.md) 3 구 위의 기약 $\mathrm{SU}(2)$ 평탄 접속을 생성원으로 두고 그 사이의 순간자를 세어 경계 사상을 정한 [사슬 복합체](chain-complexes.md)의 호몰로지다. [Casson 불변량](casson-invariant.md)은 이런 평탄 접속을 부호와 함께 센 정수 하나라서, 두 3 다양체에서 값이 같으면 그 이상 가를 수 없다. 순간자 Floer 호몰로지는 그 정수를 [Euler 지표](euler-characteristic.md)로 갖는 아벨군들의 열을 만들어 정수 대신 군을 비교하게 하고, 4 차원 [코보디즘](cobordism.md)을 군 사이의 준동형으로 바꾼다.
 
 # 직관
 
@@ -12,7 +12,7 @@ $$
 \lambda(\Sigma)=\sum_{\alpha\in R^\ast(\Sigma)}\pm1
 $$
 
-Poincaré 구면 $\Sigma(2,3,5)$ 에서는 평탄 접속이 둘이고 $\lambda=-1$ 이다. 유한집합의 원소에 $\pm1$ 을 붙여 더한 수는 그 원소들을 생성원으로 하는 사슬 복합체의 [Euler 지표](euler-characteristic.md)의 꼴이다. 그런 복합체의 미분을 정하려면 두 생성원 사이를 잇는 무언가를 세야 한다.
+Poincaré 구면 $\Sigma(2,3,5)$ 에서는 평탄 접속이 둘이고 $\lambda=-1$ 이다. 유한집합의 원소에 $\pm1$ 을 붙여 더한 수는 그 원소들을 생성원으로 하는 사슬 복합체의 Euler 지표의 꼴이다. 그런 복합체의 미분을 정하려면 두 생성원 사이를 잇는 무언가를 세야 한다.
 
 유한차원 [Morse 이론](morse-theory.md)의 Morse 호몰로지는 함수 $f$ 의 임계점을 생성원으로 놓고, 지표 차이가 $1$ 인 두 임계점을 잇는 기울기 흐름선을 세어 미분을 정의한다. Floer 는 이 절차를 $\Sigma$ 위 $\mathrm{SU}(2)$ 접속들의 공간을 게이지군으로 나눈 것에 쓰고, 함수로 [Chern–Simons](chern-simons.md) 범함수를 썼다. $\delta\mathrm{CS}=0$ 은 곡률 $F_A=0$ 과 같으므로 임계점은 평탄 접속, 곧 Casson 불변량이 세던 대상이다. $\mathbb R\times\Sigma$ 위에서 기울기 흐름 방정식을 풀어 쓰면 4 차원의 반자기쌍대 방정식 $F^+=0$ 이 되므로 흐름선은 순간자(instanton)다.
 

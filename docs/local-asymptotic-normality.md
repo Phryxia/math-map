@@ -4,7 +4,7 @@
 
 **국소 점근 정규성(local asymptotic normality, LAN)** 은 표본이 많을 때 참 모수 근처의 모형이 정규분포 하나를 관측하는 모형과 거의 같아진다는 성질이다. 정규분포 $N(\theta,1)$ 의 평균을 표본 $n$ 개로 추정할 때, 표본평균보다 $\theta=0$ 에서 오차가 훨씬 작은 추정량을 만들 수 있다. 그 추정량은 $0$ 바로 옆의 $\theta$ 에서 표본평균보다 오차가 크다.
 
-국소 점근 정규성은 모수를 $\theta+h/\sqrt n$ 으로 놓고 그 근처 전체에서 추정량을 비교한다. 그러면 어느 추정량도 Fisher 정보의 역수보다 작은 분산을 낼 수 없다는 것이 증명된다.
+국소 점근 정규성은 모수를 $\theta+h/\sqrt n$ 으로 놓고 그 근처 전체에서 추정량을 비교한다. 그러면 어느 추정량도 [Fisher 정보](fisher-information.md)의 역수보다 작은 분산을 낼 수 없다는 것이 증명된다.
 
 # 직관
 
@@ -48,7 +48,7 @@ $$
 \int\Bigl(\sqrt{p\_{\theta+h}}-\sqrt{p_\theta}-\frac12h^{\mathsf T}\dot\ell_\theta\sqrt{p_\theta}\Bigr)^2d\mu=o(\Vert h\Vert^2)
 $$
 
-이때 $\Delta\_{n,\theta}=n^{-1/2}\sum_i\dot\ell_\theta(X_i)$ 이고 $I_\theta$ 는 [Fisher 정보](fisher-information.md)다. 지수족과 흔히 쓰는 매끄러운 모형이 이 조건을 만족한다.
+이때 $\Delta\_{n,\theta}=n^{-1/2}\sum_i\dot\ell_\theta(X_i)$ 이고 $I_\theta$ 는 Fisher 정보다. 지수족과 흔히 쓰는 매끄러운 모형이 이 조건을 만족한다.
 
 ## Le Cam 의 셋째 보조정리
 

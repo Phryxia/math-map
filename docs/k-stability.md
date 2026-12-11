@@ -59,7 +59,7 @@ $\xi$ 와 $-\xi$ 가 모두 곱 배치를 주므로 $c\ne 0$ 이면 어느 한�
 
 정리(Wang–Zhu). 토릭 Fano 다양체에 Kähler–Einstein 계량이 있는 것은 $P$ 의 무게중심이 원점인 것과 동치다[^1].
 
-토릭 del Pezzo 곡면 다섯 가운데 사영평면, 사영직선 둘의 곱, 세 점에서 부풀린 사영평면은 다각형의 무게중심이 원점이고, 한 점과 두 점에서 부풀린 사영평면은 그렇지 않다. 이것은 [del Pezzo 곡면](del-pezzo-surfaces.md)에 대한 Tian 의 결과와 같다.
+토릭 [del Pezzo 곡면](del-pezzo-surfaces.md) 다섯 가운데 사영평면, 사영직선 둘의 곱, 세 점에서 부풀린 사영평면은 다각형의 무게중심이 원점이고, 한 점과 두 점에서 부풀린 사영평면은 그렇지 않다. 이것은 del Pezzo 곡면에 대한 Tian 의 결과와 같다.
 
 ## Chen–Donaldson–Sun 정리
 

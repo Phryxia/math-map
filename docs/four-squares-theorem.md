@@ -71,7 +71,7 @@ $n$ 이 [세 제곱수의 합](three-squares-theorem.md)이 아닌 것은 $n=4^{
 
 # 활용
 
-- Waring 문제의 지수 2. [Waring 문제](waring-problem.md)의 $k=2$ 가 이 정리이고 $g(2)=4$ 다. Hilbert 가 $g(k)$ 의 유한성을 증명할 때도 네 변수 항등식에 이 정리를 넣어 $k$ 제곱수로 넘어간다.
+- [Waring 문제](waring-problem.md)의 지수 2. Waring 문제의 $k=2$ 가 이 정리이고 $g(2)=4$ 다. Hilbert 가 $g(k)$ 의 유한성을 증명할 때도 네 변수 항등식에 이 정리를 넣어 $k$ 제곱수로 넘어간다.
 - 이차형식의 표현. [이차형식](quadratic-forms.md)의 국소-전역 원리에서 $x^2+y^2+z^2+w^2$ 은 모든 국소 조건이 비어 있는 경우다.
 - Ramanujan 그래프의 구성. 소수 $p$ 를 네 제곱수의 합으로 쓰는 방법이 $8(p+1)$ 가지라는 Jacobi 공식이 [Ramanujan 그래프](ramanujan-graphs.md)의 Lubotzky–Phillips–Sarnak 구성에 $p+1$ 개의 생성원을 준다.
 

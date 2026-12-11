@@ -51,13 +51,13 @@ $M\_{24}\supset M\_{23}\supset M\_{22}$ 는 점을 하나씩 고정해 얻는 �
 
 ## Conway 군과의 관계
 
-Golay 부호에서 Construction B 로 만든 Leech 격자의 자기동형군이 Conway 군 $\mathrm{Co}\_0$ 이고, 그 몫과 안정자에서 산재군 여러 개가 나온다. $M\_{24}$ 는 격자를 만들기 전 부호 단계의 대칭이므로 $\mathrm{Co}\_0$ 의 부분몫으로 다시 나타난다. 산재군 26 개 중 12 개가 Leech 격자 주변에 모여 있다.
+Golay 부호에서 Construction B 로 만든 [Leech 격자](leech-lattice.md)의 자기동형군이 Conway 군 $\mathrm{Co}\_0$ 이고, 그 몫과 안정자에서 산재군 여러 개가 나온다. $M\_{24}$ 는 격자를 만들기 전 부호 단계의 대칭이므로 $\mathrm{Co}\_0$ 의 부분몫으로 다시 나타난다. 산재군 26 개 중 12 개가 Leech 격자 주변에 모여 있다.
 
 # 활용
 
 ## 산재군의 첫 층
 
-$M\_{24}$ 는 Conway 군과 함께 행복한 가족의 첫 두 층을 이룬다. 괴물군의 부분몫으로 나타나는 20 개 산재군 중 상당수가 [Golay 부호](golay-codes.md)의 조합에서 출발한다. Golay 부호로 [Leech 격자](leech-lattice.md)가 만들어지고, Leech 격자의 자기동형군에서 Conway 군이 나온다. 괴물군의 [모듈러 형식](modular-forms.md)과의 관계는 [괴물 달빛](monstrous-moonshine.md)이다.
+$M\_{24}$ 는 Conway 군과 함께 행복한 가족의 첫 두 층을 이룬다. 괴물군의 부분몫으로 나타나는 20 개 산재군 중 상당수가 [Golay 부호](golay-codes.md)의 조합에서 출발한다. Golay 부호로 Leech 격자가 만들어지고, Leech 격자의 자기동형군에서 Conway 군이 나온다. 괴물군의 [모듈러 형식](modular-forms.md)과의 관계는 [괴물 달빛](monstrous-moonshine.md)이다.
 
 ## Mathieu 달빛
 

@@ -59,9 +59,9 @@ $P$ 를 원을 따라 $A$ 로 보내면 직선 $PA$ 는 $A$ 에서의 접선으�
 # 활용
 
 - 사인 법칙. 외접원의 반지름이 $R$ 인 삼각형에서 변 $a$ 를 마주 보는 각을 $\alpha$ 라 하면, $a$ 의 한 끝을 지나는 지름을 그어 Thales 정리와 원주각 정리를 쓰면 $a=2R\sin\alpha$ 가 나온다.
-- Simson 직선. [Simson 직선](simson-line.md)의 증명은 원 위의 점, 꼭짓점 하나, 수선의 발 두 개가 Thales 정리로 한 원 위에 있다는 것과 그 원에서 원주각이 같다는 것을 쓴다.
-- Miquel 정리. [Miquel 정리](miquel-theorem.md)는 유향각으로 쓴 원주각 정리를 여러 번 써서 원 세 개가 한 점에서 만난다는 것을 보인다.
-- Delaunay 삼각분할. [Delaunay 삼각분할](delaunay-triangulation.md)의 대각선 뒤집기 판정은 볼록 사각형의 마주 보는 두 각의 합을 $180^\circ$ 와 비교하는 것이다.
+- [Simson 직선](simson-line.md). Simson 직선의 증명은 원 위의 점, 꼭짓점 하나, 수선의 발 두 개가 Thales 정리로 한 원 위에 있다는 것과 그 원에서 원주각이 같다는 것을 쓴다.
+- [Miquel 정리](miquel-theorem.md). Miquel 정리는 유향각으로 쓴 원주각 정리를 여러 번 써서 원 세 개가 한 점에서 만난다는 것을 보인다.
+- [Delaunay 삼각분할](delaunay-triangulation.md). Delaunay 삼각분할의 대각선 뒤집기 판정은 볼록 사각형의 마주 보는 두 각의 합을 $180^\circ$ 와 비교하는 것이다.
 
 # 연관 문서
 

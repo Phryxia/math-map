@@ -44,7 +44,7 @@ $$
 
 ## Lie 대수 구조
 
-Killing 벡터장 둘의 Lie 괄호가 다시 Killing 벡터장이므로 전체가 Lie 대수를 이룬다. 완비 연결 다양체에서 이 [Lie 대수](lie-algebras.md)는 [등거리변환군](isometry-groups.md)의 Lie 대수와 같고, 유한차원이다. 평면에서는 $\partial\_x$, $\partial\_y$, $-y\partial\_x+x\partial\_y$ 가 기저이고 $\lbrack\partial\_x,-y\partial\_x+x\partial\_y\rbrack=\partial\_y$ 다.
+Killing 벡터장 둘의 Lie 괄호가 다시 Killing 벡터장이므로 전체가 [Lie 대수](lie-algebras.md)를 이룬다. 완비 연결 다양체에서 이 Lie 대수는 [등거리변환군](isometry-groups.md)의 Lie 대수와 같고, 유한차원이다. 평면에서는 $\partial\_x$, $\partial\_y$, $-y\partial\_x+x\partial\_y$ 가 기저이고 $\lbrack\partial\_x,-y\partial\_x+x\partial\_y\rbrack=\partial\_y$ 다.
 
 ## 차원의 상한
 

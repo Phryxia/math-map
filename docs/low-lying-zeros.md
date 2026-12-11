@@ -46,7 +46,7 @@ $$
 
 ## 대칭형 커널
 
-고전군 $G$ 의 Haar 측도로 고른 무작위 행렬에서, 고윳값 각을 평균 간격이 $1$ 이 되게 정규화하고 행렬 크기를 키운 극한의 일차 밀도를 $G$ 의 **대칭형 커널(symmetry type kernel)** $W_G$ 라 한다. 유니터리(unitary), 심플렉틱(symplectic), 직교(orthogonal) 군의 커널은 다음과 같다.
+고전군 $G$ 의 [Haar 측도](haar-measure.md)로 고른 무작위 행렬에서, 고윳값 각을 평균 간격이 $1$ 이 되게 정규화하고 행렬 크기를 키운 극한의 일차 밀도를 $G$ 의 **대칭형 커널(symmetry type kernel)** $W_G$ 라 한다. 유니터리(unitary), 심플렉틱(symplectic), 직교(orthogonal) 군의 커널은 다음과 같다.
 
 | 대칭형 | 커널 |
 | --- | --- |
@@ -97,7 +97,7 @@ $$
 
 이고 $P$ 는 차수 $2g$ 의 정수계수 다항식이다. [Weil 추측](deligne-weil-conjectures.md)이 $P$ 의 역근의 절댓값을 $q^{1/2}$ 로 주므로 역근을 $q^{1/2}e^{i\theta_j}$ 로 적을 수 있고, $\theta_j$ 가 크기 $2g$ 의 유니터리 심플렉틱 행렬의 고윳값 각이 된다.
 
-곡선족의 기하적 모노드로미 군(geometric monodromy group)이 고전군 $G$ 와 같으면 $q\to\infty$ 에서 족의 Frobenius 각이 $G$ 의 [Haar 측도](haar-measure.md)로 등분포한다.[^3]
+곡선족의 기하적 모노드로미 군(geometric monodromy group)이 고전군 $G$ 와 같으면 $q\to\infty$ 에서 족의 Frobenius 각이 $G$ 의 Haar 측도로 등분포한다.[^3]
 
 증명의 요지. 족을 밑공간 위의 층으로 보고 Frobenius 대각합의 적률을 층의 코호몰로지로 계산한다. 기하적 모노드로미가 $G$ 와 같으면 불변량의 차원이 $G$ 의 표현론이 주는 값과 같고, Deligne 의 가중 정리(weight theorem)가 나머지 항에 $q^{-1/2}$ 배의 상한을 준다.
 
@@ -116,7 +116,7 @@ $$
 # 활용
 
 - 타원곡선족의 랭크. 타원곡선의 $L$ 함수족은 함수방정식의 부호에 따라 $\mathrm{O}^{+}$ 와 $\mathrm{O}^{-}$ 로 갈린다. $\mathrm{O}^{-}$ 커널의 델타 항이 부호가 $-1$ 인 함수가 임계점에 갖는 영점이다. 일차 영점 밀도에 비소멸 비율과 같은 논법을 쓰면 임계점의 영점 차수, 곧 해석적 랭크(analytic rank)의 족 평균에 상한이 나온다. [Birch–Swinnerton-Dyer 추측](birch-swinnerton-dyer.md)을 가정하면 이것이 Mordell–Weil 랭크의 평균 상한이다.
-- Dirichlet L 함수의 비소멸. [Dirichlet L 함수](dirichlet-l-functions.md)족에서 $L(\tfrac12,\chi)\ne0$ 인 지표의 비율 하한을 위 논법으로 얻는다.
+- [Dirichlet L 함수](dirichlet-l-functions.md)의 비소멸. Dirichlet L 함수족에서 $L(\tfrac12,\chi)\ne0$ 인 지표의 비율 하한을 위 논법으로 얻는다.
 - 족의 대칭형 판정. 수체의 $L$ 함수족에서 대칭형은 추측이지만, 같은 족을 유한체 위 곡선족으로 바꾸면 모노드로미 계산으로 정해진다. 곡선족 쪽의 군이 수체 쪽 족의 대칭형 예측을 준다.
 
 [^1]: A. E. Özlük, C. Snyder, *Small zeros of quadratic L-functions*, Bull. Austral. Math. Soc. **47** (1993), 307–319.

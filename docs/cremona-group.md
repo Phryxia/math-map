@@ -55,7 +55,7 @@ $(x,y)\mapsto(x,\thinspace y+p(x))$ 는 다항식 $p$ 마다 Cremona 군의 원�
 # 활용
 
 - 곡면의 쌍유리 기하. [Castelnuovo 유리성 판정법](castelnuovo-rationality-criterion.md)으로 유리곡면이 된 곡면은 사영평면과의 쌍유리 사상이 Cremona 군의 원소만큼의 자유도를 갖는다.
-- del Pezzo 곡면의 대칭. 세 점을 부풀린 [del Pezzo 곡면](del-pezzo-surfaces.md)의 (−1) 곡선 여섯은 육각형을 이루고, $\sigma$ 는 이 육각형을 $E\_i\leftrightarrow$ 좌표 직선으로 돌린다. 여섯 점과 여덟 점의 경우에는 [Weyl 군](weyl-groups.md) $W(E\_6)$, $W(E\_8)$ 의 원소가 Cremona 변환으로 실현된다.
+- [del Pezzo 곡면](del-pezzo-surfaces.md)의 대칭. 세 점을 부풀린 del Pezzo 곡면의 (−1) 곡선 여섯은 육각형을 이루고, $\sigma$ 는 이 육각형을 $E\_i\leftrightarrow$ 좌표 직선으로 돌린다. 여섯 점과 여덟 점의 경우에는 [Weyl 군](weyl-groups.md) $W(E\_6)$, $W(E\_8)$ 의 원소가 Cremona 변환으로 실현된다.
 - 동역학. 거듭제곱의 차수가 자라는 비율 $\lambda=\lim\_n(\deg\varphi^n)^{1/n}$ 을 동역학적 차수라 하고, $\log\lambda$ 가 위상 엔트로피의 상한이다. $\sigma$ 와 사영변환을 합성한 원소 가운데 $\lambda\gt 1$ 인 것이 있다.
 
 [^1]: M. Alberich-Carramiñana, *Geometry of the Plane Cremona Maps*, Lecture Notes in Mathematics 1769, Springer, 2002, Chapters 2 과 8.

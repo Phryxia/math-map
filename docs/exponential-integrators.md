@@ -42,7 +42,7 @@ $$
 
 직관 절의 첫 방법이 $L=-50$, $N=50\cos t$ 인 경우다. $h\varphi_1(-25)\cdot 50=1-e^{-25}$ 이다.
 
-$N$ 을 걸음 양 끝을 잇는 직선으로 근사하고 끝의 값을 지수 Euler 방법의 예측값 $a\_n$ 으로 구한 방법이 2 차 지수 Runge–Kutta 방법(exponential time differencing Runge–Kutta, ETDRK2)이다[^1].
+$N$ 을 걸음 양 끝을 잇는 직선으로 근사하고 끝의 값을 지수 Euler 방법의 예측값 $a\_n$ 으로 구한 방법이 2 차 지수 [Runge–Kutta 방법](runge-kutta-methods.md)(exponential time differencing Runge–Kutta, ETDRK2)이다[^1].
 
 $$
 x_{n+1}=a_n+h\varphi_2(hL)\bigl(N(t_{n+1},a_n)-N(t_n,x_n)\bigr)
@@ -56,7 +56,7 @@ $a\_n=e^{hL}x_n+h\varphi_1(hL)N(t_n,x_n)$ 이다. 직관 절의 둘째 방법이
 
 $N=0$ 이면 지수 적분기는 $x_{n+1}=e^{hL}x_n$ 이라 참해와 같다. 걸음 크기에 대한 제한이 $L$ 의 고윳값에서 오지 않으므로, $L$ 이 큰 음의 고윳값을 가진 강성 방정식에서 큰 걸음을 쓸 수 있다. $N$ 이 상수여도 참해와 같다.
 
-[Runge–Kutta 방법](runge-kutta-methods.md)의 안정성 함수로 쓰면 시험 방정식 $x'=\lambda x$ 를 $L=\lambda$ 로 나눌 때 $R(z)=e^z$ 다. $\mathrm{Re}\thinspace z\lt 0$ 에서 $\vert R(z)\vert\lt 1$ 이고 $z\to-\infty$ 에서 $0$ 으로 가므로 L-안정 방법과 같은 감쇠를 보인다.
+Runge–Kutta 방법의 안정성 함수로 쓰면 시험 방정식 $x'=\lambda x$ 를 $L=\lambda$ 로 나눌 때 $R(z)=e^z$ 다. $\mathrm{Re}\thinspace z\lt 0$ 에서 $\vert R(z)\vert\lt 1$ 이고 $z\to-\infty$ 에서 $0$ 으로 가므로 L-안정 방법과 같은 감쇠를 보인다.
 
 ## 차수
 

@@ -73,7 +73,7 @@ $k(t)$ 의 $k$ 위 자기동형 $\varphi$ 는 $k(\varphi(t))=k(t)$ 이므로 차
 # 활용
 
 - 단유리 곡선. 유리함수로 매개화되는 곡선은 겹치지 않는 매개화도 가지므로 유리 곡선이고 종수가 $0$ 이다. 직관 절의 $y^2=x^3$ 이 그 예다.
-- Noether 문제. 변수를 섞는 유한군의 고정체가 순초월 확대인지 묻는 [Noether 문제](noether-problem.md)는 변수가 하나이면 Lüroth 정리로 긍정이다.
+- [Noether 문제](noether-problem.md). 변수를 섞는 유한군의 고정체가 순초월 확대인지 묻는 Noether 문제는 변수가 하나이면 Lüroth 정리로 긍정이다.
 - 유리 매개화의 계산. 곡선의 매개화가 주어지면 직관 절처럼 최소다항식의 계수 하나를 골라 겹치지 않는 매개화를 얻고, 이 절차가 컴퓨터 대수의 매개화 축소에 쓰인다.
 
 [^1]: P. M. Cohn, *Algebra*, Vol. 3, 2nd ed., Wiley, 1991, 11.3 절. J. Lüroth, "Beweis eines Satzes über rationale Curven", Mathematische Annalen 9 (1875), 163–165.

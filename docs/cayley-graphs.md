@@ -80,7 +80,7 @@ $S$ 와 $S'$ 이 둘 다 $G$ 를 생성하는 유한집합이면, $S$ 의 원소
 
 - 쌍곡군. 쌍곡군은 Cayley 그래프의 측지삼각형이 얇은 유한생성군으로 정의된다.
 - 초입방체. 초입방체 그래프 $Q_n$ 은 $(\mathbb Z/2)^n$ 과 표준 단위 벡터 $n$ 개로 만든 Cayley 그래프이고, 지표로 고윳값과 중복도 $\binom ni$ 가 나온다.
-- Expander 그래프. [Expander 그래프](expander-graphs.md)의 명시적 구성 가운데 Lubotzky–Phillips–Sarnak 의 [Ramanujan 그래프](ramanujan-graphs.md)는 유한체 위의 행렬군의 Cayley 그래프다.
+- [Expander 그래프](expander-graphs.md). Expander 그래프의 명시적 구성 가운데 Lubotzky–Phillips–Sarnak 의 [Ramanujan 그래프](ramanujan-graphs.md)는 유한체 위의 행렬군의 Cayley 그래프다.
 - 퍼즐의 최소 수. 퍼즐의 배치가 군을 이루면 최소 수는 Cayley 그래프의 거리이고, 모든 배치를 푸는 데 필요한 수는 그래프의 지름이다. Rubik 큐브는 면을 $90^\circ$ 나 $180^\circ$ 돌리는 것을 한 수로 셀 때 지름이 $20$ 이다[^2].
 
 [^1]: C. Godsil, G. Royle, *Algebraic Graph Theory*, Springer, 2001, 3 장.

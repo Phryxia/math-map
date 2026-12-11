@@ -97,7 +97,7 @@ Stein 보간 정리(Stein interpolation theorem). 작용소의 족 $T_z$ 가 띠
 # 활용
 
 - 분수 차수 정칙성. $\mathbb R^n$ 위의 타원형 작용소의 해가 $L^2$ 자료에서 $H^2$, $H^2$ 자료에서 $H^4$ 에 들면 보간 정리로 $H^s$ 자료에서 $H^{s+2}$ 에 든다. [타원형 정칙성](elliptic-regularity.md)의 정수 차수 결과가 실수 차수로 옮겨진다.
-- Schatten 아이디얼. [Schatten 아이디얼](schatten-ideals.md) $S^p$ 는 대각합 노름의 $S^1$ 과 작용소 노름의 $S^\infty$ 의 복소 보간 공간 $\lbrack S^1,S^\infty\rbrack\_\theta=S^{p\_\theta}$ 이고, 비가환 [Hölder 부등식](holder-inequality.md)이 보간 정리에서 나온다.
+- [Schatten 아이디얼](schatten-ideals.md). Schatten 아이디얼 $S^p$ 는 대각합 노름의 $S^1$ 과 작용소 노름의 $S^\infty$ 의 복소 보간 공간 $\lbrack S^1,S^\infty\rbrack\_\theta=S^{p\_\theta}$ 이고, 비가환 [Hölder 부등식](holder-inequality.md)이 보간 정리에서 나온다.
 - 제한 정리. Stein–Tomas 정리의 Stein 의 증명은 구면 측도에 $(1-\vert\xi\vert^2)\_+^z$ 꼴의 해석적 족을 붙이고 Stein 보간 정리를 쓴다. [Fourier 제한 추측](fourier-restriction-conjecture.md)과 [Bochner–Riesz 평균](bochner-riesz-means.md)의 $L^p$ 추정 일부가 이 방법으로 나온다.
 - 벡터값 함수공간. $1\le p_0,p_1\lt\infty$ 이면 Banach 공간 값의 $L^p$ 공간의 복소 보간 공간은 $L^{p\_\theta}$ 에 값을 $\lbrack X_0,X_1\rbrack\_\theta$ 에 갖는 공간이다[^2]. 스칼라 함수의 보간을 벡터값 함수로 옮길 때 쓴다.
 

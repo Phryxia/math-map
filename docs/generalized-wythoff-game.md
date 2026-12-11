@@ -4,7 +4,7 @@
 
 **일반화된 Wythoff 놀이(generalized Wythoff game)** 는 [Wythoff 놀이](wythoff-game.md)에서 두 무더기를 함께 줄이는 수를, 두 무더기에서 가져가는 양의 차가 $t$ 보다 작기만 하면 되도록 넓힌 놀이다. $t=1$ 이 원래 Wythoff 놀이이고, $t=2$ 이면 두 무더기에서 $3$ 개와 $2$ 개처럼 하나 차이로 가져가는 수가 더해진다.
 
-수가 늘면 두는 사람이 지는 배치가 바뀐다. 그 배치는 여전히 두 Beatty 수열로 적히고, 황금비 자리에 $t$ 로 정해지는 다른 이차 무리수가 온다.
+수가 늘면 두는 사람이 지는 배치가 바뀐다. 그 배치는 여전히 두 [Beatty 수열](beatty-sequences.md)로 적히고, 황금비 자리에 $t$ 로 정해지는 다른 이차 무리수가 온다.
 
 # 직관
 
@@ -54,7 +54,7 @@ $$
 \alpha=\frac{2-t+\sqrt{t^2+4}}{2}
 $$
 
-증명의 요지. $\lfloor n(\alpha+t)\rfloor=\lfloor n\alpha\rfloor+tn$ 이므로 차가 $tn$ 이다. $\alpha$ 는 $\alpha^2+(t-2)\alpha-t=0$ 의 양의 근이고, 이 식은 $1/\alpha+1/(\alpha+t)=1$ 과 동치다. [Beatty 수열](beatty-sequences.md) 문서의 Rayleigh 정리로 두 수열이 양의 정수를 겹치지 않게 나누므로, 점화식이 정하는 수열과 같다.
+증명의 요지. $\lfloor n(\alpha+t)\rfloor=\lfloor n\alpha\rfloor+tn$ 이므로 차가 $tn$ 이다. $\alpha$ 는 $\alpha^2+(t-2)\alpha-t=0$ 의 양의 근이고, 이 식은 $1/\alpha+1/(\alpha+t)=1$ 과 동치다. Beatty 수열 문서의 Rayleigh 정리로 두 수열이 양의 정수를 겹치지 않게 나누므로, 점화식이 정하는 수열과 같다.
 
 $t=1$ 이면 $\alpha=(1+\sqrt5)/2$, $t=2$ 이면 $\alpha=\sqrt2$, $t=3$ 이면 $\alpha=(\sqrt{13}-1)/2$ 다.
 

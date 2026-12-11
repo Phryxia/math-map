@@ -2,11 +2,11 @@
 
 # 개요
 
-**Kähler 다양체(Kähler manifold)** 는 Riemann 계량, 복소구조, 둘이 만드는 2-형식이 서로 정합적이고 그 2-형식이 닫혀 있는 복소 다양체다. 복소 사영평면 안에서 다항식 하나의 영점으로 정의된 곡선은 복소 다양체이면서 사영공간의 계량을 물려받는다. 위상만 보면 다양체의 코호몰로지에 걸리는 제약이 약하지만, 계량과 복소구조가 이렇게 맞물리면 조화형식이 $(p,q)$ 성분으로 쪼개져 Betti 수에 제약이 생긴다. Kähler 다양체는 그 맞물림 조건을 정의로 삼아, [Hodge 이론](hodge-theory.md)을 사영 [대수다양체](algebraic-varieties.md)에 쓸 수 있게 한다.
+**Kähler 다양체(Kähler manifold)** 는 [Riemann 계량](riemannian-metrics.md), 복소구조, 둘이 만드는 2-형식이 서로 정합적이고 그 2-형식이 닫혀 있는 복소 다양체다. 복소 사영평면 안에서 다항식 하나의 영점으로 정의된 곡선은 복소 다양체이면서 사영공간의 계량을 물려받는다. 위상만 보면 다양체의 코호몰로지에 걸리는 제약이 약하지만, 계량과 복소구조가 이렇게 맞물리면 조화형식이 $(p,q)$ 성분으로 쪼개져 Betti 수에 제약이 생긴다. Kähler 다양체는 그 맞물림 조건을 정의로 삼아, [Hodge 이론](hodge-theory.md)을 사영 [대수다양체](algebraic-varieties.md)에 쓸 수 있게 한다.
 
 # 직관
 
-Hodge 이론은 [Riemann 계량](riemannian-metrics.md) 하나를 주고 코호몰로지류마다 조화 대표원을 얻었다. 복소 다양체에서는 구조가 하나 더 있다. 각 접공간에 $i$ 를 곱하는 연산이 있고, 그 결과 [미분형식](differential-forms.md)이 [정칙](holomorphic-functions.md) 방향과 반정칙 방향으로 쪼개진다.
+Hodge 이론은 Riemann 계량 하나를 주고 코호몰로지류마다 조화 대표원을 얻었다. 복소 다양체에서는 구조가 하나 더 있다. 각 접공간에 $i$ 를 곱하는 연산이 있고, 그 결과 [미분형식](differential-forms.md)이 [정칙](holomorphic-functions.md) 방향과 반정칙 방향으로 쪼개진다.
 
 복소좌표 $z_j=x_j+iy_j$ 에서 $dz_j=dx_j+i\thinspace dy_j$ 와 $d\bar z_j=dx_j-i\thinspace dy_j$ 를 쓰면, 복소값 $k$ 형식이 $dz$ 를 $p$ 개, $d\bar z$ 를 $q$ 개 쓴 항들의 합으로 유일하게 쓰인다. 이것이 $(p,q)$ 분해이고 $p+q=k$ 다.
 
@@ -40,7 +40,7 @@ $d\omega=0$ 이면 **Kähler 다양체**다. 다음은 동치인 조건이다.
 - 각 점 근처에서 계량이 유클리드 계량과 2 차까지 일치하는 정칙 좌표가 존재한다.
 - 국소적으로 $\omega=i\partial\bar\partial\varphi$ 인 실함수 $\varphi$ 가 존재한다. 이 $\varphi$ 를 Kähler 퍼텐셜(Kähler potential)이라 한다.
 
-$\mathbb C$ 에서는 $\partial\bar\partial\vert z\vert^2=dz\wedge d\bar z$ 이므로 $\varphi=\vert z\vert^2/2$ 가 $\omega=\frac i2dz\wedge d\bar z$ 의 Kähler 퍼텐셜이다. 셋째 조건은 계량을 함수 하나로 기술하므로 Calabi 추측 같은 문제가 $\varphi$ 에 대한 편미분방정식이 된다.
+$\mathbb C$ 에서는 $\partial\bar\partial\vert z\vert^2=dz\wedge d\bar z$ 이므로 $\varphi=\vert z\vert^2/2$ 가 $\omega=\frac i2dz\wedge d\bar z$ 의 Kähler 퍼텐셜이다. 셋째 조건은 계량을 함수 하나로 기술하므로 [Calabi 추측](calabi-conjecture.md) 같은 문제가 $\varphi$ 에 대한 편미분방정식이 된다.
 
 ## 주요 예
 
@@ -134,7 +134,7 @@ $H^{2k}(M;\mathbb Q)\cap H^{k,k}$ 의 원소를 Hodge 류라 한다. 대수적 �
 
 ## Calabi–Yau 와 물리
 
-$c_1=0$ 인 콤팩트 Kähler 다양체에 Ricci 평탄한 Kähler 계량이 유일하게 존재한다는 것이 [Calabi 추측](calabi-conjecture.md)이고, Yau 가 Kähler 퍼텐셜에 대한 복소 [Monge–Ampère 방정식](monge-ampere-equation.md)을 풀어 증명했다. 그 다양체가 Calabi–Yau 다양체다.
+$c_1=0$ 인 콤팩트 Kähler 다양체에 Ricci 평탄한 Kähler 계량이 유일하게 존재한다는 것이 Calabi 추측이고, Yau 가 Kähler 퍼텐셜에 대한 복소 [Monge–Ampère 방정식](monge-ampere-equation.md)을 풀어 증명했다. 그 다양체가 Calabi–Yau 다양체다.
 
 끈이론의 여분 차원이 복소 3 차원 Calabi–Yau 로 말려 있다고 보는 모형에서 입자의 세대 수 같은 물리량이 Hodge 수로 결정된다. 거울대칭은 서로 다른 두 Calabi–Yau 가 같은 물리를 주며 그 Hodge 다이아몬드가 $h^{p,q}\leftrightarrow h^{n-p,q}$ 로 뒤집힌다는 예측이고, 여기서 나온 유리곡선 개수의 공식이 대수기하에서 검증되며 열거기하가 열렸다.
 

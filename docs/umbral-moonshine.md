@@ -79,7 +79,7 @@ $$
 G^X=\mathrm{Aut}(N^X)/W^X
 $$
 
-를 **umbral 군(umbral group)** 이라 한다. $m=h(X)$ 를 $X$ 의 공통 Coxeter 수라 할 때, 각 $g\in G^X$ 에 대응하는 무게 $1/2$ 와 지표 $m$ 의 벡터값 mock 모듈러 형식 $H^X_g=(H^X_{g,r})\_{r\bmod 2m}$ 이 정해지고 그 shadow 는 $X$ 의 근계 theta 급수에 $g$ 가 작용한 것이다.
+를 **umbral 군(umbral group)** 이라 한다. $m=h(X)$ 를 $X$ 의 공통 Coxeter 수라 할 때, 각 $g\in G^X$ 에 대응하는 무게 $1/2$ 와 지표 $m$ 의 벡터값 mock 모듈러 형식 $H^X_g=(H^X_{g,r})\_{r\bmod 2m}$ 이 정해지고 그 shadow 는 $X$ 의 근계 [theta 급수](theta-series.md)에 $g$ 가 작용한 것이다.
 
 > Umbral moonshine 추측(umbral moonshine conjecture, Cheng–Duncan–Harvey 2012). 각 $X$ 마다 무한차원 등급 $G^X$ [가군](modules.md) $K^X$ 가 있어, 그 등급 지표의 생성함수가 정확히 $H^X_g$ 다.
 
@@ -137,7 +137,7 @@ $A_2^{12}$ 에서는 $2.M_{12}$ 처럼 중심확대가 나타난다. 근계 성�
 
 Ramanujan 의 mock theta 함수는 Zwegers 가 비정칙 보정항을 더한 꼴로 정식화했다. 23 개 사례에 나타나는 $H^X$ 가운데 여럿이 Ramanujan 의 목록에 있던 함수들이고, umbral moonshine 은 그 함수들을 각각 하나의 Niemeier 근계에 대응시킨다.
 
-이 방향으로 mock 모듈러 형식은 [분할수](partitions.md)의 점근, 류수 관계, [theta 급수](theta-series.md)의 비정칙 확장으로 퍼졌고, Hurwitz 류수 생성함수가 무게 $3/2$ mock 모듈러 형식이라는 고전적 사실이 같은 틀 안에 들어왔다.
+이 방향으로 mock 모듈러 형식은 [분할수](partitions.md)의 점근, 류수 관계, theta 급수의 비정칙 확장으로 퍼졌고, Hurwitz 류수 생성함수가 무게 $3/2$ mock 모듈러 형식이라는 고전적 사실이 같은 틀 안에 들어왔다.
 
 ## 끈이론의 BPS 상태 개수
 

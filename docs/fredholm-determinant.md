@@ -95,7 +95,7 @@ Hadamard 부등식(Hadamard's inequality)이 $k\times k$ 행렬식을 행 노름
 
 대각합류 $K$ 에 대해 $I - K$ 가 가역일 필요충분조건은 $\det(I-K) \ne 0$ 이다.
 
-$K$ 가 콤팩트이므로 $I - K$ 는 지표 0 인 Fredholm 작용소이고 단사이면 전사다. 이것이 Fredholm 대안(Fredholm alternative)이다. 제차 방정식 $\phi = K\phi$ 가 자명해만 가지면 비제차 방정식이 모든 $f$ 에 대해 유일해를 갖고, 그렇지 않으면 해가 없거나 무한히 많다.
+$K$ 가 콤팩트이므로 $I - K$ 는 지표 0 인 [Fredholm 작용소](fredholm-operators.md)이고 단사이면 전사다. 이것이 Fredholm 대안(Fredholm alternative)이다. 제차 방정식 $\phi = K\phi$ 가 자명해만 가지면 비제차 방정식이 모든 $f$ 에 대해 유일해를 갖고, 그렇지 않으면 해가 없거나 무한히 많다.
 
 ## 곱셈성과 연속성
 
@@ -117,7 +117,7 @@ $$
 
 ## 지표와의 비교
 
-$I - K$ 는 [Fredholm 작용소](fredholm-operators.md)로서 지표가 항상 $0$ 이므로 지표로는 $I-K$ 들을 구별할 수 없고, 행렬식은 $K$ 마다 다른 값을 준다. 일반 Fredholm 작용소에서는 지표가 정의되지만 행렬식은 정의되지 않는다.
+$I - K$ 는 Fredholm 작용소로서 지표가 항상 $0$ 이므로 지표로는 $I-K$ 들을 구별할 수 없고, 행렬식은 $K$ 마다 다른 값을 준다. 일반 Fredholm 작용소에서는 지표가 정의되지만 행렬식은 정의되지 않는다.
 
 ## 정규화 행렬식
 

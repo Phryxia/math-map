@@ -4,7 +4,7 @@
 
 **Triebel–Lizorkin 공간(Triebel–Lizorkin space)** 은 함수의 주파수 띠 조각들을 점마다 먼저 모은 뒤 그 결과의 적분 크기로 매끄러움을 재는 함수공간이다. 높이가 같은 진동 조각 $N$ 개를 한 자리에 겹쳐 놓은 함수와 서로 먼 자리에 흩어 놓은 함수는 조각마다의 크기가 같다. 그런데 $L^p$ 노름은 두 함수에서 $N^{1/2}$ 과 $N^{1/p}$ 의 상수배로 다르다.
 
-조각마다의 크기만 보는 [Besov 공간](besov-spaces.md)은 이 차이를 보지 못한다. Triebel–Lizorkin 공간은 조각들이 어느 자리에 겹쳐 있는지까지 재므로 $L^p$ 와 Sobolev 공간을 정확히 포함한다.
+조각마다의 크기만 보는 [Besov 공간](besov-spaces.md)은 이 차이를 보지 못한다. Triebel–Lizorkin 공간은 조각들이 어느 자리에 겹쳐 있는지까지 재므로 $L^p$ 와 [Sobolev 공간](sobolev-spaces.md)을 정확히 포함한다.
 
 # 직관
 
@@ -60,7 +60,7 @@ $$
 
 ## Sobolev 공간과의 일치
 
-정리. $1\lt p\lt\infty$ 와 정수 $k\ge 0$ 에서 [Sobolev 공간](sobolev-spaces.md)은 Triebel–Lizorkin 공간이다[^1].
+정리. $1\lt p\lt\infty$ 와 정수 $k\ge 0$ 에서 Sobolev 공간은 Triebel–Lizorkin 공간이다[^1].
 
 $$
 W^{k,p}(\mathbb R^n)=F^k_{p,2}(\mathbb R^n)

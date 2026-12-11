@@ -2,13 +2,13 @@
 
 # 개요
 
-**Kodaira 소멸 정리(Kodaira vanishing theorem)** 는 콤팩트 Kähler 다양체 위의 양의 선다발 $L$ 에 대해 $K_X\otimes L$ 의 $0$ 차가 아닌 코호몰로지가 모두 $0$ 이라는 정리다. 곡면 위의 선다발이 단면을 몇 개 갖는지 Riemann–Roch 정리로 계산하면, 공식에 $h^0$ 과 함께 $h^1$, $h^2$ 가 섞여 나와 단면의 개수만 따로 얻을 수 없다.
+**Kodaira 소멸 정리(Kodaira vanishing theorem)** 는 콤팩트 [Kähler 다양체](kahler-manifolds.md) 위의 양의 선다발 $L$ 에 대해 $K_X\otimes L$ 의 $0$ 차가 아닌 코호몰로지가 모두 $0$ 이라는 정리다. 곡면 위의 선다발이 단면을 몇 개 갖는지 [Riemann–Roch 정리](riemann-roch.md)로 계산하면, 공식에 $h^0$ 과 함께 $h^1$, $h^2$ 가 섞여 나와 단면의 개수만 따로 얻을 수 없다.
 
 이 정리가 성립하는 선다발에서는 $h^1$ 과 $h^2$ 가 $0$ 이므로, $h^0$ 이 Euler 표수와 같아지고 차수와 교차수만으로 계산된다.
 
 # 직관
 
-곡선 $C$ 위에서 차수 $d$ 인 선다발 $\mathcal O(D)$ 의 단면 수를 [Riemann–Roch 정리](riemann-roch.md)로 구하면 다음이 나온다.
+곡선 $C$ 위에서 차수 $d$ 인 선다발 $\mathcal O(D)$ 의 단면 수를 Riemann–Roch 정리로 구하면 다음이 나온다.
 
 $$
 h^0(D)-h^1(D)=d+1-g
@@ -20,7 +20,7 @@ $D=K+A$ 이고 $A$ 의 차수가 양이면, [Serre 쌍대성](serre-duality.md)�
 
 # 정의
 
-$X$ 를 $n$ 차원 콤팩트 [Kähler 다양체](kahler-manifolds.md), $L$ 을 정칙 선다발이라 한다. $L$ 에 Hermite 계량 $h$ 가 있어 그 곡률 형식 $i\Theta\_h$ 가 모든 점에서 양의 정부호 $(1,1)$ 형식이면 $L$ 을 **양의 선다발(positive line bundle)** 이라 한다. 사영 다양체에서는 양의 선다발과 풍부한(ample) 선다발이 같다.
+$X$ 를 $n$ 차원 콤팩트 Kähler 다양체, $L$ 을 정칙 선다발이라 한다. $L$ 에 Hermite 계량 $h$ 가 있어 그 곡률 형식 $i\Theta\_h$ 가 모든 점에서 양의 정부호 $(1,1)$ 형식이면 $L$ 을 **양의 선다발(positive line bundle)** 이라 한다. 사영 다양체에서는 양의 선다발과 풍부한(ample) 선다발이 같다.
 
 정리. $L$ 이 양이면 다음이 성립한다[^1].
 

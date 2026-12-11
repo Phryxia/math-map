@@ -68,9 +68,9 @@ $$
 
 # 활용
 
-- Poisson 경계. 순종이 아닌 군에서는 $\rho\lt1$ 이고 [Poisson 경계](poisson-boundary.md)도 모든 $\mu$ 에서 한 점이 아니다.
+- [Poisson 경계](poisson-boundary.md). 순종이 아닌 군에서는 $\rho\lt1$ 이고 Poisson 경계도 모든 $\mu$ 에서 한 점이 아니다.
 - Ramanujan 그래프. 차수 $d$ 인 정칙 그래프의 둘째로 큰 고윳값은 정칙 나무의 스펙트럼 반지름에 $d$ 를 곱한 $2\sqrt{d-1}$ 아래로 일정하게 내려갈 수 없고, 이 값에 닿는 그래프가 [Ramanujan 그래프](ramanujan-graphs.md)다.
-- Expander 그래프. 순종이 아닌 군의 [Cayley 그래프](cayley-graphs.md)는 무한 그래프로서 경계의 크기가 부피에 비례하는 확장 성질을 갖고, 그 유한 몫들이 [Expander 그래프](expander-graphs.md)의 후보가 된다.
+- [Expander 그래프](expander-graphs.md). 순종이 아닌 군의 [Cayley 그래프](cayley-graphs.md)는 무한 그래프로서 경계의 크기가 부피에 비례하는 확장 성질을 갖고, 그 유한 몫들이 Expander 그래프의 후보가 된다.
 
 [^1]: H. Kesten, *Full Banach mean values on countable groups*, Mathematica Scandinavica 7 (1959), 146–156.
 

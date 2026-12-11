@@ -73,7 +73,7 @@ $f$ 와 $g$ 가 원점을 지나는 두 부분공간 $U$ , $V$ 의 지시함수�
 - 기저 추적(basis pursuit). $Ax=b$ 를 만족하는 $x$ 가운데 $\Vert x\Vert\_1$ 이 가장 작은 것을 찾는다. $f=\Vert\cdot\Vert\_1$ 의 근접 연산자는 연성 문턱이고, $g$ 를 아핀집합 $\lbrace x:Ax=b\rbrace$ 의 지시함수로 두면 근접 연산자는 사영 $x-A^\top(AA^\top)^{-1}(Ax-b)$ 다. 두 항이 모두 꺾여 있어 근접 경사법 대신 이 반복을 쓴다. [압축 센싱](compressed-sensing.md)의 복원 문제가 이 꼴이다.
 - 볼록 실현가능성 문제(convex feasibility problem). 두 닫힌 볼록집합의 교점을 찾을 때 두 지시함수의 합을 최소화한다. 근접 연산자가 두 사영이므로 반복은 사영과 반사만 쓴다.
 - 위상 복원(phase retrieval). [Fourier 변환](fourier-transform.md)의 크기만 관측된 신호를 찾는 문제는 볼록이 아닌 두 집합의 교점 문제다. 수렴 보장은 없지만 같은 반복을 쓰고, Fienup 의 hybrid input-output 알고리즘은 특정한 경우 Douglas–Rachford 반복과 같다[^4].
-- 열방정식의 수치해. Douglas 와 Rachford 는 2 차원과 3 차원 [열방정식](heat-equation.md)을 시간 단계마다 방향별 일차원 문제로 나누어 푸는 방법으로 이 분할을 도입했다[^5].
+- [열방정식](heat-equation.md)의 수치해. Douglas 와 Rachford 는 2 차원과 3 차원 열방정식을 시간 단계마다 방향별 일차원 문제로 나누어 푸는 방법으로 이 분할을 도입했다[^5].
 
 [^1]: P.-L. Lions and B. Mercier, *Splitting algorithms for the sum of two nonlinear operators*, SIAM Journal on Numerical Analysis 16(6), 1979, 964–979.
 [^2]: H. H. Bauschke, J. Y. Bello Cruz, T. T. A. Nghia, H. M. Phan and X. Wang, *The rate of linear convergence of the Douglas–Rachford algorithm for subspaces is the cosine of the Friedrichs angle*, Journal of Approximation Theory 185, 2014, 63–79.

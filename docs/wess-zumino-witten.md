@@ -19,14 +19,14 @@ $$
 \frac{\mathcal G_{\text{전체}}}{\mathcal G_{\text{진짜 게이지}}}=\mathrm{Map}(\Sigma,G)
 $$
 
-몫으로 남는 $\Sigma$ 위의 $G$ 값 함수 $g:\Sigma\to G$ 가 WZW 모형의 장이다. $\Sigma$ 를 시간 방향과 원 방향으로 가르면 한 시각의 장은 원에서 $G$ 로 가는 사상, 곧 루프군(loop group)의 원소다. 루프군의 Lie 대수에 중심을 더한 것이 [아핀 Lie 대수](affine-lie-algebras.md)이고, 이것이 모형의 대칭이 된다. 벌크에 국소 자유도가 없는 이론이 경계에 루프군만큼의 자유도를 남기며, 양자 Hall 계에서 벌크에 틈이 있고 가장자리에 무질량 모드가 도는 현상이 같은 구조다.
+몫으로 남는 $\Sigma$ 위의 $G$ 값 함수 $g:\Sigma\to G$ 가 WZW 모형의 장이다. $\Sigma$ 를 시간 방향과 원 방향으로 가르면 한 시각의 장은 원에서 $G$ 로 가는 사상, 곧 루프군(loop group)의 원소다. 루프군의 [Lie 대수](lie-algebras.md)에 중심을 더한 것이 [아핀 Lie 대수](affine-lie-algebras.md)이고, 이것이 모형의 대칭이 된다. 벌크에 국소 자유도가 없는 이론이 경계에 루프군만큼의 자유도를 남기며, 양자 Hall 계에서 벌크에 틈이 있고 가장자리에 무질량 모드가 도는 현상이 같은 구조다.
 
-[Lie 대수](lie-algebras.md) $\mathfrak{su}(2)$ 의 기약표현은 스핀마다 하나씩 무한히 많지만 레벨을 $k$ 로 고정하면 스핀 $j\le k/2$ 인 $k+1$ 개만 남는다. 표가 Chern–Simons 쪽과 WZW 쪽의 자료를 맞세운다.
+Lie 대수 $\mathfrak{su}(2)$ 의 기약표현은 스핀마다 하나씩 무한히 많지만 레벨을 $k$ 로 고정하면 스핀 $j\le k/2$ 인 $k+1$ 개만 남는다. 표가 Chern–Simons 쪽과 WZW 쪽의 자료를 맞세운다.
 
 | 3 차원 Chern–Simons | 2 차원 WZW |
 |---|---|
 | 레벨 k | 아핀 Lie 대수의 레벨 k |
-| Σ 에 붙는 Hilbert 공간 | Σ 위의 공형 블록 공간 |
+| Σ 에 붙는 [Hilbert 공간](hilbert-spaces.md) | Σ 위의 공형 블록 공간 |
 | Wilson 선의 라벨 | 레벨 k 적분가능 표현 |
 | 선을 합치는 규칙 | 융합 규칙 |
 
@@ -115,7 +115,7 @@ $\langle\lambda,\theta^\vee\rangle\gt k$ 이면 Verma [가군](modules.md)(Verma
 
 ## 벌크–경계 대응
 
-Chern–Simons 이론이 곡면 $\Sigma$ (Wilson 선이 뚫고 지나간 점들에 라벨 $\lambda_i$ 가 붙은)에 붙이는 [Hilbert 공간](hilbert-spaces.md)은 같은 자료의 WZW 공형 블록 공간과 표준적으로 동형이다. 이 동형을 벌크–경계 대응(bulk–boundary correspondence)이라 한다.
+Chern–Simons 이론이 곡면 $\Sigma$ (Wilson 선이 뚫고 지나간 점들에 라벨 $\lambda_i$ 가 붙은)에 붙이는 Hilbert 공간은 같은 자료의 WZW 공형 블록 공간과 표준적으로 동형이다. 이 동형을 벌크–경계 대응(bulk–boundary correspondence)이라 한다.
 
 3 다양체를 손잡이체 둘로 가르면 각 조각이 그 Hilbert 공간의 벡터를 주고, 둘을 붙이는 사상이 [모듈러 군](modular-group.md)의 작용이 된다. [Reshetikhin–Turaev](reshetikhin-turaev.md) 불변량은 이 구성을 [모듈러 텐서범주](modular-tensor-categories.md)로 쓴 것이고, 결과는 3 차원 [위상 양자장론](topological-quantum-field-theory.md)이다.
 

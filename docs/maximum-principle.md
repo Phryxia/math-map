@@ -94,8 +94,8 @@ $$
 
 # 활용
 
-- Dirichlet 문제의 유일성. [Dirichlet 문제](dirichlet-problem.md)에서 같은 경계값을 갖는 두 해의 차는 경계값이 $0$ 인 해이므로 비교 원리가 그 차를 $0$ 으로 만든다. Perron 방법(Perron method)이 아래 해의 상한으로 해를 만드는 구성도 이 원리를 쓴다.
-- Schauder 추정의 C⁰ 항. [Schauder 추정](schauder-estimates.md)의 내부 추정은 오른쪽에 $\Vert u\Vert\_{C^0}$ 를 남긴다. $c\ge 0$ 이면 위의 선험 상한이 그 항을 경계값과 $f$ 의 노름으로 바꾼다.
+- [Dirichlet 문제](dirichlet-problem.md)의 유일성. Dirichlet 문제에서 같은 경계값을 갖는 두 해의 차는 경계값이 $0$ 인 해이므로 비교 원리가 그 차를 $0$ 으로 만든다. Perron 방법(Perron method)이 아래 해의 상한으로 해를 만드는 구성도 이 원리를 쓴다.
+- [Schauder 추정](schauder-estimates.md)의 C⁰ 항. Schauder 추정의 내부 추정은 오른쪽에 $\Vert u\Vert\_{C^0}$ 를 남긴다. $c\ge 0$ 이면 위의 선험 상한이 그 항을 경계값과 $f$ 의 노름으로 바꾼다.
 - 조화함수의 최대 원리. $a^{ij}=\delta^{ij}$, $b=0$, $c=0$ 인 경우가 [조화함수](harmonic-functions.md)의 최대 원리다. 그 증명은 평균값 성질을 쓰고, 여기의 증명은 Hessian 의 부호만 쓴다.
 - 고윳값의 하한. 부호 조건의 반례에서 본 대로, $Lu=-\Delta u-\lambda u$ 가 최대값 원리를 만족하는 $\lambda$ 의 범위는 Dirichlet 경계조건을 준 [Laplace 연산자](laplace-operator.md)의 최소 고윳값 아래쪽이다.
 

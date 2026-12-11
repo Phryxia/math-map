@@ -42,7 +42,7 @@ $c$ 는 $A$ 의 선택에 의존하지 않고 $\dim A-\dim R$ 와 같다. 정의
 
 정칙 국소환은 $c=0$ 인 완전교차환이다. 완전교차환은 [Gorenstein 환](gorenstein-rings.md)이고, Gorenstein 환은 [Cohen–Macaulay 환](cohen-macaulay-rings.md)이다. 두 포함 모두 진포함이다.
 
-$R=A/(f_1,\dots,f_c)$ 의 $A$ 위 자유분해는 Koszul 복합체 $K\_\bullet(f_1,\dots,f_c)$ 이고, 이 복합체의 쌍대가 차수를 뒤집은 자기 자신이므로 $R$ 의 유형이 $1$ 이다. 유형 $1$ 이 Gorenstein 조건이다. 역이 성립하지 않는 예로 유형은 $1$ 이지만 여차원이 $c$ 인 어떤 $A$ 로도 표현되지 않는 환이 있다.
+$R=A/(f_1,\dots,f_c)$ 의 $A$ 위 자유분해는 [Koszul 복합체](koszul-complex.md) $K\_\bullet(f_1,\dots,f_c)$ 이고, 이 복합체의 쌍대가 차수를 뒤집은 자기 자신이므로 $R$ 의 유형이 $1$ 이다. 유형 $1$ 이 Gorenstein 조건이다. 역이 성립하지 않는 예로 유형은 $1$ 이지만 여차원이 $c$ 인 어떤 $A$ 로도 표현되지 않는 환이 있다.
 
 ## Betti 수의 증가
 
@@ -64,7 +64,7 @@ $R$ 가 완전교차환이면 Andre–Quillen 호몰로지 $D_n(k\to R)$ 이 $n\
 
 - 대수기하에서 사영 다양체가 등급 완전교차이면 차수와 산술 종수가 정의 방정식의 차수만으로 계산된다. 여차원 $c$ 인 완전교차의 표준층은 $\mathcal O(\sum d_i-n-1)$ 이고, 이 공식이 Calabi–Yau 초곡면의 차수 조건을 준다.
 - 변형 이론에서 완전교차 특이점은 장애 없는 변형을 갖는다. 축소 변형 공간이 매끄러워 특이점 해소와 모듈라이 계산의 출발점이 된다.
-- 가환대수의 호몰로지 추측 가운데 여러 개가 완전교차환에서 먼저 증명되었다. Betti 수의 다항식 증가가 [Koszul 복합체](koszul-complex.md)로 환원되는 계산을 허용하기 때문이다.
+- 가환대수의 호몰로지 추측 가운데 여러 개가 완전교차환에서 먼저 증명되었다. Betti 수의 다항식 증가가 Koszul 복합체로 환원되는 계산을 허용하기 때문이다.
 
 [^1]: L. Avramov, Infinite Free Resolutions, in: Six Lectures on Commutative Algebra, Birkhauser, 1998, 8 장.
 [^2]: L. Avramov, Local rings over which all modules have rational Poincare series, Journal of Pure and Applied Algebra 91 (1994), 29-48.

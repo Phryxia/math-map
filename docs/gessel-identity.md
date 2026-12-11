@@ -2,7 +2,7 @@
 
 # 개요
 
-**Gessel 항등식(Gessel's identity)** 은 긴 오름차순이 들어 있지 않은 순열의 수를 행렬식 하나로 적는 공식이다. 카드 $n$ 장을 늘어놓는 순서 가운데, 순서를 지키며 고른 오름차순 카드가 $k$ 장을 넘지 않는 것은 몇 가지인지 묻는다. Gessel 항등식은 그 수들을 모은 생성함수가 변형 Bessel 함수로 채운 $k\times k$ 행렬의 행렬식과 같다고 적어, 순열을 하나씩 세는 대신 행렬식을 계산하게 한다.
+**Gessel 항등식(Gessel's identity)** 은 긴 오름차순이 들어 있지 않은 순열의 수를 행렬식 하나로 적는 공식이다. 카드 $n$ 장을 늘어놓는 순서 가운데, 순서를 지키며 고른 오름차순 카드가 $k$ 장을 넘지 않는 것은 몇 가지인지 묻는다. Gessel 항등식은 그 수들을 모은 생성함수가 변형 [Bessel 함수](bessel-functions.md)로 채운 $k\times k$ 행렬의 행렬식과 같다고 적어, 순열을 하나씩 세는 대신 행렬식을 계산하게 한다.
 
 # 직관
 
@@ -22,7 +22,7 @@ $$
 \sum_{n\ge 0}u_k(n)\frac{x^{2n}}{(n!)^2}=\det\bigl\lbrack I_{i-j}(2x)\bigr\rbrack_{i,j=1}^{k}
 $$
 
-$I_m$ 은 다음 급수로 정의되는 정수 차수의 [변형 Bessel 함수](bessel-functions.md)이고, $I_{-m}=I_m$ 이다.
+$I_m$ 은 다음 급수로 정의되는 정수 차수의 변형 Bessel 함수이고, $I_{-m}=I_m$ 이다.
 
 $$
 I_m(2x)=\sum_{r\ge 0}\frac{x^{2r+m}}{r!\thinspace(r+m)!}\qquad(m\ge 0)

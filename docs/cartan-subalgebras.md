@@ -2,11 +2,11 @@
 
 # 개요
 
-**Cartan 부분대수(Cartan subalgebra)** 는 Lie 대수 안에서 서로 교환하는 원소를 더 늘릴 수 없을 만큼 모은 부분대수다. 대각합이 $0$ 인 $3\times3$ 행렬의 Lie 대수 $\mathfrak{sl}\_3$ 을 행렬 단위 $E_{12}$, $E_{13}$, $E_{23}$, $E_{21}$, $E_{31}$, $E_{32}$ 와 대각행렬로 나누어 보면, 대각행렬과의 교환자는 각 $E_{ij}$ 에 수를 곱할 뿐이다. 대각행렬 전체가 $\mathfrak{sl}\_3$ 의 Cartan 부분대수이고, 일반 Lie 대수에서도 Cartan 부분대수를 하나 잡으면 Lie 대수 전체가 이렇게 한 방향씩 갈라진다.
+**Cartan 부분대수(Cartan subalgebra)** 는 [Lie 대수](lie-algebras.md) 안에서 서로 교환하는 원소를 더 늘릴 수 없을 만큼 모은 부분대수다. 대각합이 $0$ 인 $3\times3$ 행렬의 Lie 대수 $\mathfrak{sl}\_3$ 을 행렬 단위 $E_{12}$, $E_{13}$, $E_{23}$, $E_{21}$, $E_{31}$, $E_{32}$ 와 대각행렬로 나누어 보면, 대각행렬과의 교환자는 각 $E_{ij}$ 에 수를 곱할 뿐이다. 대각행렬 전체가 $\mathfrak{sl}\_3$ 의 Cartan 부분대수이고, 일반 Lie 대수에서도 Cartan 부분대수를 하나 잡으면 Lie 대수 전체가 이렇게 한 방향씩 갈라진다.
 
 # 직관
 
-[Lie 대수](lie-algebras.md) $\mathfrak g$ 의 구조를 보려면 원소 하나의 딸림표현 $\mathrm{ad}\_H(X)=[H,X]$ 로 $\mathfrak g$ 를 고유공간으로 나눈다. $\mathfrak{sl}\_3$ 에서 $H_0=\mathrm{diag}(1,-1,0)$ 을 잡는다. 대각행렬 $H=\mathrm{diag}(h_1,h_2,h_3)$ 에 대해 다음이 성립한다.
+Lie 대수 $\mathfrak g$ 의 구조를 보려면 원소 하나의 딸림표현 $\mathrm{ad}\_H(X)=[H,X]$ 로 $\mathfrak g$ 를 고유공간으로 나눈다. $\mathfrak{sl}\_3$ 에서 $H_0=\mathrm{diag}(1,-1,0)$ 을 잡는다. 대각행렬 $H=\mathrm{diag}(h_1,h_2,h_3)$ 에 대해 다음이 성립한다.
 
 $$
 [H,E_{ij}]=(h_i-h_j)E_{ij}

@@ -2,7 +2,7 @@
 
 # 개요
 
-**Skorokhod 문제(Skorokhod problem)** 는 주어진 경로에 벽에 닿을 때만 미는 힘을 더해 경로를 벽 한쪽에 가두는 문제다. 창구의 대기 손님 수는 들어온 수에서 나간 수를 뺀 값을 따라 움직이지만 $0$ 아래로 내려가지 않는다. 들어오고 나간 수의 차이만 알 때 대기 손님 수를 어떻게 계산하는가가 물음이다. Skorokhod 문제는 그 답을 경로의 최솟값으로 적는 공식을 주고, 경로가 Brown 운동이면 그 답이 반사 Brown 운동이다.
+**Skorokhod 문제(Skorokhod problem)** 는 주어진 경로에 벽에 닿을 때만 미는 힘을 더해 경로를 벽 한쪽에 가두는 문제다. 창구의 대기 손님 수는 들어온 수에서 나간 수를 뺀 값을 따라 움직이지만 $0$ 아래로 내려가지 않는다. 들어오고 나간 수의 차이만 알 때 대기 손님 수를 어떻게 계산하는가가 물음이다. Skorokhod 문제는 그 답을 경로의 최솟값으로 적는 공식을 주고, 경로가 [Brown 운동](brownian-motion.md)이면 그 답이 반사 Brown 운동이다.
 
 # 직관
 
@@ -30,7 +30,7 @@ $\ell$ 을 **조절자(regulator)** 라 하고, $x$ 에 $z$ 를 대응시키는 
 
 ## 반사 Brown 운동
 
-$x$ 에 [Brown 운동](brownian-motion.md)의 경로 $B$ 를 넣은 $Z=\Gamma(B)$ 를 $0$ 에서 반사된 **반사 Brown 운동(reflected Brownian motion)** 이라 한다. 표류 $-\mu$ 와 분산 $\sigma^2$ 을 갖는 경로 $\sigma B_t-\mu t$ 를 넣으면 표류가 있는 반사 Brown 운동이다.
+$x$ 에 Brown 운동의 경로 $B$ 를 넣은 $Z=\Gamma(B)$ 를 $0$ 에서 반사된 **반사 Brown 운동(reflected Brownian motion)** 이라 한다. 표류 $-\mu$ 와 분산 $\sigma^2$ 을 갖는 경로 $\sigma B_t-\mu t$ 를 넣으면 표류가 있는 반사 Brown 운동이다.
 
 # 성질
 
@@ -72,7 +72,7 @@ $d$ 차원에서는 양의 상한 $\lbrace z\ge 0\rbrace$ 과 $d\times d$ 행렬
 
 - 대기행렬의 과부하 극한. 도착률과 서비스율이 거의 같은 [대기행렬](queues.md)에서 대기 손님 수를 $\sqrt n$ 으로 나누고 시간을 $n$ 배로 늘리면, 누적 차이가 Brown 운동으로 가고 Lipschitz 연속성 때문에 대기 손님 수는 그 Skorokhod 사상, 곧 반사 Brown 운동으로 간다. 정상분포 절의 지수분포가 과부하에서 대기 시간 분포를 근사한다.
 - 대기행렬망. 여러 창구가 손님을 주고받는 망에서는 $Q$ 가 창구 사이로 손님이 옮겨 갈 확률의 행렬이고, 과부하 극한이 여러 차원 Skorokhod 문제의 반사 Brown 운동이다[^1].
-- 반사 확률미분방정식. 영역 안에 갇힌 [확률미분방정식](stochastic-differential-equations.md)의 해를 $dX=b\thinspace dt+\sigma\thinspace dB+n\thinspace d\ell$ 로 적는다. $n$ 은 경계의 안쪽 법선이고 $\ell$ 은 경계에 닿을 때만 늘어난다. 볼록 영역에서는 Tanaka 가, 매끄러운 영역에서는 Lions 와 Sznitman 이 해의 존재와 유일성을 증명했다[^2].
+- 반사 [확률미분방정식](stochastic-differential-equations.md). 영역 안에 갇힌 확률미분방정식의 해를 $dX=b\thinspace dt+\sigma\thinspace dB+n\thinspace d\ell$ 로 적는다. $n$ 은 경계의 안쪽 법선이고 $\ell$ 은 경계에 닿을 때만 늘어난다. 볼록 영역에서는 Tanaka 가, 매끄러운 영역에서는 Lions 와 Sznitman 이 해의 존재와 유일성을 증명했다[^2].
 
 [^1]: J. M. Harrison, M. I. Reiman, "Reflected Brownian motion on an orthant", Annals of Probability 9 (1981), 302–308.
 [^2]: P.-L. Lions, A.-S. Sznitman, "Stochastic differential equations with reflecting boundary conditions", Communications on Pure and Applied Mathematics 37 (1984), 511–537.

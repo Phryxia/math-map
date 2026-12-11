@@ -22,7 +22,7 @@ $$
 
 $K$ 의 열을 QR 분해로 정규직교화한 $Q$ 를 얻고, $Q^{\mathsf T}AA^{\mathsf T}Q$ 의 상위 $k$ 개 고유벡터를 열로 둔 $\tilde U$ 로 $Z=Q\tilde U$ 를 만든다. $ZZ^{\mathsf T}A$ 를 계수 $k$ 근사로 쓰는 방법을 무작위 블록 Krylov 방법이라 한다[^1]. 직관 절은 $k=1$, $q=1$ 이고 $K$ 의 두 열이 $(3,1,1/2)$ 와 $(27,1,1/8)$ 이다.
 
-$K$ 의 열공간은 $p(AA^{\mathsf T})A\Omega$ 꼴의 벡터 전체다. $p$ 는 차수가 $q$ 이하인 다항식이다. 거듭제곱 판본은 이 가운데 $p(x)=x^q$ 하나만 쓴다. 곱을 하나씩 할 때마다 열을 정규직교화하는 것은 [Krylov 부분공간 방법](krylov-subspace-methods.md)의 블록 Lanczos 반복과 같다.
+$K$ 의 열공간은 $p(AA^{\mathsf T})A\Omega$ 꼴의 벡터 전체다. $p$ 는 차수가 $q$ 이하인 다항식이다. 거듭제곱 판본은 이 가운데 $p(x)=x^q$ 하나만 쓴다. 곱을 하나씩 할 때마다 열을 정규직교화하는 것은 [Krylov 부분공간 방법](krylov-subspace-methods.md)의 블록 [Lanczos 반복](lanczos-iteration.md)과 같다.
 
 # 성질
 
@@ -45,7 +45,7 @@ $$
 # 활용
 
 - 상위 특이값의 간격이 작은 자료행렬의 주성분. [주성분 분석](principal-component-analysis.md)에서 고윳값이 천천히 줄어드는 공분산의 상위 성분을 거듭제곱 판본보다 적은 곱으로 근사한다.
-- 고윳값 계산. 대칭 행렬에서는 $AA^{\mathsf T}$ 대신 $A$ 를 곱해 블록 Lanczos 반복이 되고, [Lanczos 반복](lanczos-iteration.md)처럼 상위 고윳값을 근사한다.
+- 고윳값 계산. 대칭 행렬에서는 $AA^{\mathsf T}$ 대신 $A$ 를 곱해 블록 Lanczos 반복이 되고, Lanczos 반복처럼 상위 고윳값을 근사한다.
 
 [^1]: C. Musco and C. Musco, "Randomized block Krylov methods for stronger and faster approximate singular value decomposition", *Advances in Neural Information Processing Systems* 28 (2015).
 

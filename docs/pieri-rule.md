@@ -2,7 +2,7 @@
 
 # 개요
 
-**Pieri 규칙(Pieri rule)** 은 Schur 다항식에 완전 동차 대칭다항식 $h_k$ 를 곱한 것을 다시 Schur 다항식의 합으로 펼치는 규칙이다. 두 변수에서 $x+y$ 와 $x^2+xy+y^2$ 을 곱해 전개한 다항식이 어느 Schur 다항식들의 합인지는 전개만 보아서는 알 수 없다. Pieri 규칙은 Young 도형 $(1)$ 에 칸 두 개를 같은 열에 두 개가 오지 않게 붙이는 방법을 세어, 답이 $s\_{(3)}+s\_{(2,1)}$ 임을 계산 없이 준다.
+**Pieri 규칙(Pieri rule)** 은 [Schur 다항식](schur-polynomials.md)에 완전 동차 대칭다항식 $h_k$ 를 곱한 것을 다시 Schur 다항식의 합으로 펼치는 규칙이다. 두 변수에서 $x+y$ 와 $x^2+xy+y^2$ 을 곱해 전개한 다항식이 어느 Schur 다항식들의 합인지는 전개만 보아서는 알 수 없다. Pieri 규칙은 Young 도형 $(1)$ 에 칸 두 개를 같은 열에 두 개가 오지 않게 붙이는 방법을 세어, 답이 $s\_{(3)}+s\_{(2,1)}$ 임을 계산 없이 준다.
 
 # 직관
 
@@ -12,7 +12,7 @@ $$
 s\_{(1)}h_2=x^3+2x^2y+2xy^2+y^3
 $$
 
-[Schur 다항식](schur-polynomials.md) 문서의 정의에서 두 변수의 $s\_{(3)}$ 과 $s\_{(2,1)}$ 은 다음과 같고, 둘을 더하면 위의 전개가 된다.
+Schur 다항식 문서의 정의에서 두 변수의 $s\_{(3)}$ 과 $s\_{(2,1)}$ 은 다음과 같고, 둘을 더하면 위의 전개가 된다.
 
 $$
 s\_{(3)}=x^3+x^2y+xy^2+y^3,\qquad s\_{(2,1)}=x^2y+xy^2
@@ -87,7 +87,7 @@ $h_k=s\_{(k)}$ 이므로 Pieri 규칙은 [Littlewood–Richardson 규칙](little
 # 활용
 
 - 표현의 텐서곱. $\mathrm{GL}\_n(\mathbb C)$ 의 기약표현 $V_\lambda$ 와 대칭 거듭제곱 $\mathrm{Sym}^k\mathbb C^n$ 의 텐서곱은 $\mu/\lambda$ 가 크기 $k$ 인 가로 띠인 $V_\mu$ 들의 직합이다. 직관 절의 $48$ 과 네 항 $24,15,6,3$ 이 $n=3$ 에서의 차원이다.
-- Schubert 계산. [Schubert 계산](schubert-calculus.md)의 특수 Schubert 류와의 곱셈 규칙이 Pieri 규칙과 같은 꼴이고, [Grassmann 다양체](grassmannian.md)의 코호몰로지환에서 교차수를 이 규칙으로 계산한다.
+- [Schubert 계산](schubert-calculus.md). Schubert 계산의 특수 Schubert 류와의 곱셈 규칙이 Pieri 규칙과 같은 꼴이고, [Grassmann 다양체](grassmannian.md)의 코호몰로지환에서 교차수를 이 규칙으로 계산한다.
 - 대칭군의 표현. Young 부분군에서 유도한 순열 가군을 [Specht 가군](specht-modules.md)으로 분해할 때 $S^\lambda$ 의 중복도가 Kostka 수 $K\_{\lambda\mu}$ 이고, 이것을 Young 규칙(Young's rule)이라 한다.
 - 지표의 극한. [Thoma 정리](thoma-theorem.md)의 증명에서 $k=1$ 인 Pieri 규칙이 [Young 격자](youngs-lattice.md) 위의 조화함수 조건을 준다.
 

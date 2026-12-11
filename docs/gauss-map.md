@@ -80,7 +80,7 @@ $\log q_n$ 을 $-\sum_{k\lt n}\log T^kx$ 로 바꾸고 $f(x)=-\log x$ 에 Birkho
 
 # 활용
 
-- 유클리드 알고리즘의 평균 걸음 수. Lévy 정리는 $q_n$ 이 $e^{cn}$ 규모로 자란다는 것이므로, 거꾸로 크기가 $q$ 인 수의 연분수 길이가 $\frac{12\log 2}{\pi^2}\log q$ 규모다. [유클리드 알고리즘](euclidean-algorithm.md)의 평균 걸음 수가 이 값이다.
+- [유클리드 알고리즘](euclidean-algorithm.md)의 평균 걸음 수. Lévy 정리는 $q_n$ 이 $e^{cn}$ 규모로 자란다는 것이므로, 거꾸로 크기가 $q$ 인 수의 연분수 길이가 $\frac{12\log 2}{\pi^2}\log q$ 규모다. 유클리드 알고리즘의 평균 걸음 수가 이 값이다.
 - 근사의 오차. $\vert x-p_n/q_n\vert\lt 1/q_n^2$ 이고 $q_n$ 의 성장률이 정해지므로, 거의 모든 실수에서 [Diophantine 근사](diophantine-approximation.md)의 오차가 $e^{-2cn}$ 규모로 줄어든다. 부분몫이 유계인 수는 측도 $0$ 의 집합을 이룬다.
 - 엔트로피. $T$ 의 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)는 $\pi^2/(6\log 2)$ 이고, 분할 $\lbrace I_k\rbrace$ 가 생성분할이다. $q_n$ 이 $T^n$ 의 도함수의 제곱근 규모이므로 Lévy 정리의 상수가 이 값의 절반이다.
 

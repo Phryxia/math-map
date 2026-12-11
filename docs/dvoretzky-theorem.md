@@ -53,11 +53,11 @@ $$
 
 ## 무한차원 공간
 
-무한차원 Banach 공간 $X$ 는 모든 $n$ 과 $\varepsilon$ 에 대해 $d(E,\ell\_2^n)\le 1+\varepsilon$ 인 $n$ 차원 부분공간 $E$ 를 갖는다. $X$ 의 $N$ 차원 부분공간에 Dvoretzky 정리를 쓰고 $c(\varepsilon)\log N\ge n$ 이 되게 $N$ 을 잡는다. 유한차원 부분공간의 모양으로 보면 $\ell\_2$ 는 모든 무한차원 Banach 공간 안에 들어 있다.
+무한차원 [Banach 공간](banach-spaces.md) $X$ 는 모든 $n$ 과 $\varepsilon$ 에 대해 $d(E,\ell\_2^n)\le 1+\varepsilon$ 인 $n$ 차원 부분공간 $E$ 를 갖는다. $X$ 의 $N$ 차원 부분공간에 Dvoretzky 정리를 쓰고 $c(\varepsilon)\log N\ge n$ 이 되게 $N$ 을 잡는다. 유한차원 부분공간의 모양으로 보면 $\ell\_2$ 는 모든 무한차원 Banach 공간 안에 들어 있다.
 
 # 활용
 
-- [Banach 공간](banach-spaces.md)의 국소 이론(local theory). 유한차원 부분공간의 모양으로 공간을 분류할 때, 이 정리에 따라 모든 무한차원 공간이 $\ell\_2^n$ 을 모든 $n$ 에서 포함한다. [Rademacher type](rademacher-type.md)의 Maurey–Pisier 정리(Maurey–Pisier theorem)는 $X$ 가 갖는 type 의 상한 $p\_X$ 에 대해 $\ell\_{p\_X}^n$ 을 같은 뜻으로 찾는다.
+- Banach 공간의 국소 이론(local theory). 유한차원 부분공간의 모양으로 공간을 분류할 때, 이 정리에 따라 모든 무한차원 공간이 $\ell\_2^n$ 을 모든 $n$ 에서 포함한다. [Rademacher type](rademacher-type.md)의 Maurey–Pisier 정리(Maurey–Pisier theorem)는 $X$ 가 갖는 type 의 상한 $p\_X$ 에 대해 $\ell\_{p\_X}^n$ 을 같은 뜻으로 찾는다.
 - [압축 센싱](compressed-sensing.md). $\ell\_1^n$ 의 거의 Euclid 인 비례 차원 부분공간을 핵으로 갖는 측정 행렬은 희소 벡터를 $\ell\_1$ 최소화로 복원한다. Kashin 분해와 Garnaev–Gluskin 의 Gelfand 폭 계산이 이 성질을 쓴다.
 - [Johnson–Lindenstrauss 보조정리](johnson-lindenstrauss-lemma.md). 무작위 부분공간에서 노름이 거의 상수라는 같은 논법을 점 $N$ 개의 거리에 쓰면 차원 $O(\varepsilon^{-2}\log N)$ 으로의 사영이 거리를 보존한다.
 - 볼록기하. 대칭 볼록체의 단면과 사영이 공에 가까운 차원을 재는 문제에 쓴다. Milman 의 부분공간의 몫 정리(quotient of subspace theorem)는 이 정리의 측도 집중 논법을 부분공간과 몫공간에 차례로 써서 얻는다.

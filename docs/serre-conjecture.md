@@ -2,13 +2,13 @@
 
 # 개요
 
-**Serre 추측(Serre's modularity conjecture)** 은 소수마다 하나씩 정해지는 정수의 열을 어떤 소수 $\ell$ 로 나눈 나머지가, 대칭 조건 둘을 만족하면 모듈러 형식의 계수와 같다는 진술이다. $y^2+y=x^3-x^2$ 의 해를 무한원점까지 $p$ 로 나눈 나머지에서 세어 $a_p=p+1-(\text{해의 수})$ 로 두면 $a_2=-2$, $a_3=-1$ 이고, 이 값은 $q\prod_{n\ge1}(1-q^n)^2(1-q^{11n})^2$ 을 전개한 $q^2$, $q^3$ 의 계수와 같다. 방정식에서 나온 수와 [멱급수](power-series.md)의 계수가 언제 이렇게 일치하는지가 문제다. Serre 추측은 열이 기약이고 홀수인 $2$ 차원 Galois 표현에서 오면 $\ell$ 로 나눈 나머지에서 일치하는 형식이 있고, 그 형식의 무게와 레벨을 표현에서 계산할 수 있다고 답한다.
+**Serre 추측(Serre's modularity conjecture)** 은 소수마다 하나씩 정해지는 정수의 열을 어떤 소수 $\ell$ 로 나눈 나머지가, 대칭 조건 둘을 만족하면 모듈러 형식의 계수와 같다는 진술이다. $y^2+y=x^3-x^2$ 의 해를 무한원점까지 $p$ 로 나눈 나머지에서 세어 $a_p=p+1-(\text{해의 수})$ 로 두면 $a_2=-2$, $a_3=-1$ 이고, 이 값은 $q\prod_{n\ge1}(1-q^n)^2(1-q^{11n})^2$ 을 전개한 $q^2$, $q^3$ 의 계수와 같다. 방정식에서 나온 수와 [멱급수](power-series.md)의 계수가 언제 이렇게 일치하는지가 문제다. Serre 추측은 열이 기약이고 홀수인 $2$ 차원 [Galois 표현](galois-representations.md)에서 오면 $\ell$ 로 나눈 나머지에서 일치하는 형식이 있고, 그 형식의 무게와 레벨을 표현에서 계산할 수 있다고 답한다.
 
 # 직관
 
 개요의 곡선 $E:y^2+y=x^3-x^2$ 에서 $p=2,3,5,7,13$ 의 $a_p$ 는 $-2,-1,1,-2,4$ 이고, 개요의 멱급수 $f$ 의 $q^p$ 계수도 같은 값이다. 이 일치를 $\ell$ 로 나눈 나머지에서만 묻는 것이 Serre 추측의 물음이다. 소수 $p$ 마다 $\mathbb F_\ell$ 의 원소 $\bar a_p$ 가 하나씩 주어졌을 때, $q^p$ 계수가 $\ell$ 로 나누어 $\bar a_p$ 인 [모듈러 형식](modular-forms.md)이 있는가.
 
-아무 열이나 그런 형식을 갖지는 않는다. 열은 $2$ 차원 [Galois 표현](galois-representations.md) $\bar\rho$ 의 Frobenius 대각합 $\bar a_p=\mathrm{tr}\thinspace\bar\rho(\mathrm{Frob}\_p)$ 이어야 한다. $E$ 의 $a_p$ 는 $E$ 의 $\ell$ 등분점에 Galois 군이 작용하는 $2\times 2$ [행렬](matrices.md)의 대각합이므로 이 꼴이다.
+아무 열이나 그런 형식을 갖지는 않는다. 열은 $2$ 차원 Galois 표현 $\bar\rho$ 의 Frobenius 대각합 $\bar a_p=\mathrm{tr}\thinspace\bar\rho(\mathrm{Frob}\_p)$ 이어야 한다. $E$ 의 $a_p$ 는 $E$ 의 $\ell$ 등분점에 Galois 군이 작용하는 $2\times 2$ [행렬](matrices.md)의 대각합이므로 이 꼴이다.
 
 $\ell=5$ 에서는 위의 값이 모두 $a_p\equiv 1+p\pmod 5$ 를 만족한다. $E$ 에 위수 $5$ 인 유리점이 있어서 행렬이 대각 성분 $1$, $p$ 를 가진 상삼각 꼴로 쪼개지기 때문이다. $1+p$ 는 무게 $2$ 인 [Eisenstein 급수](eisenstein-series.md)의 $q^p$ 계수 $\sigma_1(p)$ 이므로, 이렇게 쪼개지는 경우는 Eisenstein 급수가 설명한다. Serre 는 이 경우를 빼고 쪼개지지 않는(기약인) 표현만 물었다.
 

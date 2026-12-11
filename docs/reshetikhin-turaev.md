@@ -143,7 +143,7 @@ $\tau$ 는 완전 불변량이 아니다. 한 레벨의 $\mathrm{SU}(2)\_k$ 만�
 
 [Witten 점근 추측](witten-asymptotics.md)은 다음 진술이다. $k\to\infty$ 에서 $\tau_k(M)$ 의 점근전개의 선행항이 $M$ 위의 평탄 $\mathrm{SU}(2)$ 접속들의 기여 합으로 주어지고, 각 기여의 위상이 Chern–Simons 작용값, 진폭이 [Reidemeister 비틀림](reidemeister-torsion.md)으로 나온다.
 
-이 추측은 여러 다양체족에서 증명되었고, 1 차 보정항에서 Casson 불변량이 나온다.
+이 추측은 여러 다양체족에서 증명되었고, 1 차 보정항에서 [Casson 불변량](casson-invariant.md)이 나온다.
 
 # 활용
 
@@ -167,7 +167,7 @@ $\tau$ 를 정확히 계산하는 것은 어렵다. $\mathrm{SU}(2)\_k$ 에서 $
 
 ## 다른 불변량과의 관계
 
-- Ohtsuki 급수: $q=e^{h}$ 로 두고 $h$ 에 대해 전개하면 유한형 불변량(Vassiliev 이론의 3 차원판)의 [생성함수](generating-functions.md)가 나온다. 1 차항이 [Casson 불변량](casson-invariant.md)이다.
+- Ohtsuki 급수: $q=e^{h}$ 로 두고 $h$ 에 대해 전개하면 유한형 불변량(Vassiliev 이론의 3 차원판)의 [생성함수](generating-functions.md)가 나온다. 1 차항이 Casson 불변량이다.
 - 범주화: [Khovanov 호몰로지](khovanov-homology.md)는 Jones 다항식을 사슬복합체의 [Euler 지표](euler-characteristic.md)로 올려놓는다.
 - 점근에서 나타나는 평탄 접속의 모듈라이가 [기하학적 Langlands](geometric-langlands.md) 쪽과 같은 재료를 쓴다.
 

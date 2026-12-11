@@ -4,7 +4,7 @@
 
 **완전 무작위 측도(completely random measure)** 는 겹치지 않는 영역에 주는 값들이 서로 독립인 무작위 측도다. 숲을 구역으로 나누어 구역마다 나무의 양을 잴 때, 한 구역의 양이 다른 구역의 양에 영향을 주지 않고 나무 하나하나는 한 점에 무게가 몰린 원자로 보면 이 꼴이다.
 
-이런 측도는 (위치, 무게) 쌍을 [Poisson 과정](poisson-process.md)의 점으로 뽑아 원자들을 더한 것으로 적힌다. 원자가 셀 수 없이 많아도 무게의 합이 유한하게 만들 수 있고, 그 합으로 나누면 Dirichlet 과정 같은 무작위 확률분포가 나온다.
+이런 측도는 (위치, 무게) 쌍을 [Poisson 과정](poisson-process.md)의 점으로 뽑아 원자들을 더한 것으로 적힌다. 원자가 셀 수 없이 많아도 무게의 합이 유한하게 만들 수 있고, 그 합으로 나누면 [Dirichlet 과정](dirichlet-process.md) 같은 무작위 확률분포가 나온다.
 
 # 직관
 
@@ -60,7 +60,7 @@ $\Omega=(0,\infty)$ 이고 $\nu(dx,dw)=dx\thinspace\rho(dw)$ 꼴이면 $S_t=\mu(
 
 ## 정규화와 무작위 확률분포
 
-- 감마 과정을 전체 질량으로 나눈 $\mu/\mu(\Omega)$ 는 [Dirichlet 과정](dirichlet-process.md) $\mathrm{DP}(\alpha,H)$ 를 따른다[^2]. 유한 분할 $A_1,\dots,A_n$ 에서 $\mu(A_i)$ 는 독립인 감마 확률변수이고, 독립인 감마 확률변수를 합으로 나눈 벡터는 [Dirichlet 분포](dirichlet-distribution.md)를 따른다.
+- 감마 과정을 전체 질량으로 나눈 $\mu/\mu(\Omega)$ 는 Dirichlet 과정 $\mathrm{DP}(\alpha,H)$ 를 따른다[^2]. 유한 분할 $A_1,\dots,A_n$ 에서 $\mu(A_i)$ 는 독립인 감마 확률변수이고, 독립인 감마 확률변수를 합으로 나눈 벡터는 [Dirichlet 분포](dirichlet-distribution.md)를 따른다.
 - 안정 과정을 전체 질량으로 나누면 무게의 분포가 [Pitman–Yor 과정](pitman-yor-process.md)의 $\mathrm{PD}(\sigma,0)$ 이다.
 - 베타 과정 $B$ 를 뽑고, 대상마다 $B$ 의 원자 $k$ 를 확률 $w_k$ 로 독립으로 갖게 하면, $c=1$ 일 때 대상과 원자의 0-1 행렬이 [Indian 뷔페 과정](indian-buffet-process.md)을 따른다[^3].
 

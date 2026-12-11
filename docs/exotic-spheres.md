@@ -63,7 +63,7 @@ $bP_{n+1}$ 의 구조는 차원의 나머지로 갈린다.
 | n+1 | bPₙ₊₁ |
 | --- | --- |
 | 홀수 | $0$ |
-| $4k$, $k\ge 2$ | 유한 순환군, 위수가 Bernoulli 수의 분자로 적힌다 |
+| $4k$, $k\ge 2$ | 유한 순환군, 위수가 [Bernoulli 수](bernoulli-numbers.md)의 분자로 적힌다 |
 | $4k+2$ | $0$ 또는 $\mathbb Z/2$ |
 
 $k\ge 2$ 에서 $4k$ 인 경우의 위수는 다음이다.
@@ -72,7 +72,7 @@ $$
 \vert bP_{4k}\vert=a_k\thinspace 2^{2k-2}(2^{2k-1}-1)\thinspace\mathrm{num}\Big(\frac{4B_{2k}}{k}\Big)
 $$
 
-$B_{2k}$ 는 [Bernoulli 수](bernoulli-numbers.md)이고 $\mathrm{num}$ 은 기약분수의 분자다. $a_k$ 는 $k$ 가 짝수이면 $1$ 이고 홀수이면 $2$ 다. $k=2$ 에서 $2^2(2^3-1)=28$ 이고 $4B_4/2=-1/15$ 의 분자가 $1$ 이므로 위수가 $28$ 이다. $\pi_7^s/\mathrm{im}\thinspace J=0$ 이므로 $\Theta_7\cong\mathbb Z/28$ 이다. $E_8$ 이어 붙이기의 경계 $\Sigma$ 가 생성원이고, $\lambda$ 는 $\Sigma$ 의 $j$ 배에 $j\bmod 7$ 을 준다.
+$B_{2k}$ 는 Bernoulli 수이고 $\mathrm{num}$ 은 기약분수의 분자다. $a_k$ 는 $k$ 가 짝수이면 $1$ 이고 홀수이면 $2$ 다. $k=2$ 에서 $2^2(2^3-1)=28$ 이고 $4B_4/2=-1/15$ 의 분자가 $1$ 이므로 위수가 $28$ 이다. $\pi_7^s/\mathrm{im}\thinspace J=0$ 이므로 $\Theta_7\cong\mathbb Z/28$ 이다. $E_8$ 이어 붙이기의 경계 $\Sigma$ 가 생성원이고, $\lambda$ 는 $\Sigma$ 의 $j$ 배에 $j\bmod 7$ 을 준다.
 
 ## Kervaire 불변량 1 문제
 

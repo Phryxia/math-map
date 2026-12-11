@@ -2,7 +2,7 @@
 
 # 개요
 
-**Heron–Rota–Welsh 추측(Heron–Rota–Welsh conjecture)** 은 [matroid](matroids.md) 의 특성다항식 계수의 절댓값이 이루는 수열에서 가운데 항의 제곱이 양 옆 항의 곱 이상이라는 진술이다. 완전그래프 $K_4$ 의 꼭짓점을 $q$ 가지 색으로 이웃끼리 다르게 칠하는 방법의 수는 $q^4-6q^3+11q^2-6q$ 이고, 계수의 절댓값 $1,6,11,6$ 은 커졌다가 작아진다. 이 모양이 모든 그래프와 모든 matroid 에서 나타나는지가 물음이었고, Adiprasito, Huh, Katz 가 matroid 에 대수다양체의 Hodge 이론을 흉내 낸 환을 만들어 2018 년에 증명했다.
+**Heron–Rota–Welsh 추측(Heron–Rota–Welsh conjecture)** 은 [matroid](matroids.md) 의 특성다항식 계수의 절댓값이 이루는 수열에서 가운데 항의 제곱이 양 옆 항의 곱 이상이라는 진술이다. 완전그래프 $K_4$ 의 꼭짓점을 $q$ 가지 색으로 이웃끼리 다르게 칠하는 방법의 수는 $q^4-6q^3+11q^2-6q$ 이고, 계수의 절댓값 $1,6,11,6$ 은 커졌다가 작아진다. 이 모양이 모든 그래프와 모든 matroid 에서 나타나는지가 물음이었고, Adiprasito, Huh, Katz 가 matroid 에 대수다양체의 [Hodge 이론](hodge-theory.md)을 흉내 낸 환을 만들어 2018 년에 증명했다.
 
 # 직관
 
@@ -46,7 +46,7 @@ $w_k=\mu_k+\mu\_{k-1}$ 이다. 사이에 $0$ 이 없는 로그 오목 수열에 
 
 정리. 고리가 없는 모든 matroid 에서 $\mu_k$ 와 $w_k$ 는 로그 오목이다.[^1]
 
-증명의 요지. 랭크가 $r$ 인 matroid 마다 차수 $0$ 부터 $r-1$ 까지의 등급환 $A(M)$ 과 최고 차수의 원소를 실수로 보내는 선형사상 $\deg$ 를 정의한다. $A^1(M)$ 에 원소 $\alpha$, $\beta$ 가 있어 $\mu_k=\deg(\alpha^{r-1-k}\beta^k)$ 이다. Adiprasito, Huh, Katz 는 $A(M)$ 에서 사영 다양체의 [Hodge 이론](hodge-theory.md)이 주는 세 성질, 곧 [Poincaré 쌍대성](poincare-duality.md), 강한 Lefschetz 정리(hard Lefschetz theorem), Hodge–Riemann 관계(Hodge–Riemann relations)를 증명했다.
+증명의 요지. 랭크가 $r$ 인 matroid 마다 차수 $0$ 부터 $r-1$ 까지의 등급환 $A(M)$ 과 최고 차수의 원소를 실수로 보내는 선형사상 $\deg$ 를 정의한다. $A^1(M)$ 에 원소 $\alpha$, $\beta$ 가 있어 $\mu_k=\deg(\alpha^{r-1-k}\beta^k)$ 이다. Adiprasito, Huh, Katz 는 $A(M)$ 에서 사영 다양체의 Hodge 이론이 주는 세 성질, 곧 [Poincaré 쌍대성](poincare-duality.md), 강한 Lefschetz 정리(hard Lefschetz theorem), Hodge–Riemann 관계(Hodge–Riemann relations)를 증명했다.
 
 1차 Hodge–Riemann 관계에 따르면 $A^1(M)$ 위 2차형식 $(x,y)\mapsto\deg(\alpha^{r-2-k}\beta^{k-1}xy)$ 가 양의 정부호인 2차원 부분공간을 갖지 않는다. $x=\alpha$, $y=\beta$ 를 넣고 [Alexandrov–Fenchel 부등식](alexandrov-fenchel-inequality.md)의 부호수 보조정리를 쓰면 $\mu_k^2\ge\mu\_{k-1}\mu\_{k+1}$ 이다.
 

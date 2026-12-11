@@ -86,7 +86,7 @@ $\lbrace 0,1\rbrace^{\lbrack 0,1\rbrack}$ 은 Tychonoff 정리로 콤팩트하�
 - [Stone–Čech 콤팩트화](stone-cech-compactification.md): 완전정칙 공간을 $\lbrack 0,1\rbrack$ 값 연속함수들의 곱에 심고 닫힘을 취하는 구성이다([분리공리](separation-axioms.md)). 그 곱의 콤팩트성이 Tychonoff 정리다.
 - 1차 논리의 콤팩트성 정리: [1차 논리](first-order-logic.md)의 문장들에 진리값을 주는 배정 전체가 $\lbrace 0,1\rbrace$ 의 곱이고, 각 문장이 정하는 닫힌집합족의 유한 교집합 성질에서 유한 만족 가능성이 전체 만족 가능성으로 올라간다.
 - 유한에서 무한으로의 색칠 확장: 모든 유한 부분그래프가 $k$ 색칠 가능한 그래프는 전체가 $k$ 색칠 가능하다([de Bruijn–Erdős 정리](de-bruijn-erdos-theorem.md)). $\lbrace 1,\dots,k\rbrace^V$ 의 콤팩트성에서 나온다([그래프 색칠](graph-coloring.md)).
-- Haar 측도의 존재: 콤팩트 집합을 작은 열린집합의 평행이동으로 덮는 개수의 비가 유계 구간들의 곱에 들어가고, 그 곱의 콤팩트성으로 극한을 하나 잡는다([Haar 측도](haar-measure.md)).
+- [Haar 측도](haar-measure.md)의 존재: 콤팩트 집합을 작은 열린집합의 평행이동으로 덮는 개수의 비가 유계 구간들의 곱에 들어가고, 그 곱의 콤팩트성으로 극한을 하나 잡는다(Haar 측도).
 
 [^1]: Tychonoff's theorem, Wikipedia. Kelley 의 1950 년 논증으로 Tychonoff 정리에서 선택공리를 끌어낸다. https://en.wikipedia.org/wiki/Tychonoff%27s_theorem
 [^2]: Paul Howard, Jean E. Rubin, *Consequences of the Axiom of Choice*, American Mathematical Society, 1998. 형태 14 (초필터 보조정리)와 형태 1 (선택공리)의 비교, 콤팩트 Hausdorff 곱 판본의 동치, Halpern–Lévy 모형에서 초필터 보조정리가 선택공리를 함의하지 않음.

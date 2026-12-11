@@ -2,7 +2,7 @@
 
 # 개요
 
-**Lions–Stampacchia 정리(Lions–Stampacchia theorem)** 는 [Lax–Milgram 정리](lax-milgram.md)의 방정식을 닫힌 볼록집합 위의 부등식으로 바꾸어도 해가 하나 있다는 정리다. 평면에서 원점에 가장 가까우면서 직선 $x_1=1$ 의 오른쪽에 있는 점을 찾으면, 답 $(1,0)$ 에서 거리의 기울기는 $0$ 이 아니고 허용 영역 안쪽을 가리킨다. 제약이 있는 최소화의 답은 방정식 대신 "허용된 모든 방향으로 값이 줄지 않는다" 는 부등식을 만족한다. Lions–Stampacchia 정리는 이 부등식을 Hilbert 공간의 쌍선형형식으로 적고, 대칭이 아닌 경우까지 해의 존재와 유일성을 증명한다.
+**Lions–Stampacchia 정리(Lions–Stampacchia theorem)** 는 [Lax–Milgram 정리](lax-milgram.md)의 방정식을 닫힌 볼록집합 위의 부등식으로 바꾸어도 해가 하나 있다는 정리다. 평면에서 원점에 가장 가까우면서 직선 $x_1=1$ 의 오른쪽에 있는 점을 찾으면, 답 $(1,0)$ 에서 거리의 기울기는 $0$ 이 아니고 허용 영역 안쪽을 가리킨다. 제약이 있는 최소화의 답은 방정식 대신 "허용된 모든 방향으로 값이 줄지 않는다" 는 부등식을 만족한다. Lions–Stampacchia 정리는 이 부등식을 [Hilbert 공간](hilbert-spaces.md)의 쌍선형형식으로 적고, 대칭이 아닌 경우까지 해의 존재와 유일성을 증명한다.
 
 # 직관
 
@@ -26,7 +26,7 @@ $$
 
 ## 사영
 
-[Hilbert 공간](hilbert-spaces.md) $H$ 의 닫힌 볼록집합 $K$ 와 $x\in H$ 에 대해 $\Vert x-z\Vert$ 를 가장 작게 하는 $z\in K$ 는 하나뿐이고, 그것을 $P_Kx$ 로 쓴다. 직관 절의 $K$ 에서 $P_K(0,1)=(1,1)$ 이다. $z=P_Kx$ 인 것과 모든 $v\in K$ 에서 $\langle x-z,v-z\rangle\le 0$ 인 것이 동치다.
+Hilbert 공간 $H$ 의 닫힌 볼록집합 $K$ 와 $x\in H$ 에 대해 $\Vert x-z\Vert$ 를 가장 작게 하는 $z\in K$ 는 하나뿐이고, 그것을 $P_Kx$ 로 쓴다. 직관 절의 $K$ 에서 $P_K(0,1)=(1,1)$ 이다. $z=P_Kx$ 인 것과 모든 $v\in K$ 에서 $\langle x-z,v-z\rangle\le 0$ 인 것이 동치다.
 
 # 성질
 

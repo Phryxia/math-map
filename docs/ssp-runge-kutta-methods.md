@@ -2,11 +2,11 @@
 
 # 개요
 
-**강한 안정성 보존 Runge–Kutta 방법(strong stability preserving Runge–Kutta method, SSP Runge–Kutta method)** 은 한 걸음을 Euler 걸음 여러 개의 평균으로 짠 Runge–Kutta 방법이다. 줄어들기만 하는 농도 $x'=-x^2$, $x(0)=1$ 을 걸음 $0.5$ 로 풀면 Euler 방법은 $0.5$ 를 낸다. 같은 걸음에서 2 차 정확도의 Runge–Kutta 방법 하나는 $0.6875$ 를 내고, 다른 하나는 $2$ 를 내어 농도가 두 배가 된다. 강한 안정성 보존 방법은 Euler 걸음만 양의 무게로 평균하므로, 값이 늘지 않는다거나 음이 되지 않는다는 Euler 걸음의 성질을 높은 차수에서도 지킨다.
+**강한 안정성 보존 Runge–Kutta 방법(strong stability preserving Runge–Kutta method, SSP Runge–Kutta method)** 은 한 걸음을 Euler 걸음 여러 개의 평균으로 짠 Runge–Kutta 방법이다. 줄어들기만 하는 농도 $x'=-x^2$, $x(0)=1$ 을 걸음 $0.5$ 로 풀면 [Euler 방법](euler-method.md)은 $0.5$ 를 낸다. 같은 걸음에서 2 차 정확도의 Runge–Kutta 방법 하나는 $0.6875$ 를 내고, 다른 하나는 $2$ 를 내어 농도가 두 배가 된다. 강한 안정성 보존 방법은 Euler 걸음만 양의 무게로 평균하므로, 값이 늘지 않는다거나 음이 되지 않는다는 Euler 걸음의 성질을 높은 차수에서도 지킨다.
 
 # 직관
 
-[전체 변동 감소 방법](tvd-schemes.md)은 공간 방향의 차분을 고쳐서, 시간을 [Euler 방법](euler-method.md) 한 걸음으로 갈 때 계단 앞에 봉우리가 생기지 않게 한다. 시간 방향의 정확도를 높이려고 Euler 방법을 [Runge–Kutta 방법](runge-kutta-methods.md)으로 바꾸면, 이 보장이 함께 따라오는지 따져야 한다. 격자값 여러 개 대신 값 하나짜리 방정식으로 같은 문제를 본다.
+[전체 변동 감소 방법](tvd-schemes.md)은 공간 방향의 차분을 고쳐서, 시간을 Euler 방법 한 걸음으로 갈 때 계단 앞에 봉우리가 생기지 않게 한다. 시간 방향의 정확도를 높이려고 Euler 방법을 [Runge–Kutta 방법](runge-kutta-methods.md)으로 바꾸면, 이 보장이 함께 따라오는지 따져야 한다. 격자값 여러 개 대신 값 하나짜리 방정식으로 같은 문제를 본다.
 
 농도 $x$ 가 $x'=-x^2$ 으로 줄어들고 $x(0)=1$ 이다. Euler 방법은 한 걸음에 $x$ 를 $x-\Delta t\thinspace x^2$ 으로 바꾸고, $0\le\Delta t\thinspace x\le 1$ 이면 결과가 $0$ 과 $x$ 사이에 있다. $\Delta t=0.5$ 로 한 걸음 가면 $0.5$ 이고, 참값은 $1/1.5\approx 0.667$ 이다.
 

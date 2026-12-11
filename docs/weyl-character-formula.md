@@ -169,7 +169,7 @@ $$
 | 상황 | 최고무게 이론 | 지표 공식 |
 |---|---|---|
 | 유한차원 복소 반단순 $\mathfrak g$ | 성립 | 성립 |
-| 콤팩트 연결 Lie 군 | 성립 | 성립 |
+| 콤팩트 연결 [Lie 군](lie-groups.md) | 성립 | 성립 |
 | 비콤팩트 실 형식($\mathrm{SL}\_2(\mathbb R)$ 등) | 유한차원 유니터리는 자명한 것뿐 | Harish-Chandra 지표(초함수)로 대체 |
 | Kac–Moody 대수, 최고무게 적분가능 | 성립 | Weyl–Kac 공식, $W$ 무한군 |
 | 표수 $p$ 인 체 | 기약표현은 여전히 $P^+$ 로 색인 | 실패. Lusztig 추측 영역 |
@@ -178,7 +178,7 @@ $$
 
 # 활용
 
-- 콤팩트 Lie 군의 L² 분해. [Peter–Weyl 정리](peter-weyl.md)는 콤팩트군 $G$ 의 $L^2(G)$ 를 기약표현들로 분해하지만 그 기약표현이 무엇인지는 정하지 않는다. 지표 공식이 그것을 정한다. $G$ 가 콤팩트 연결 [Lie 군](lie-groups.md)이면 기약표현이 $P^+$ 로 색인되고 지표가 위 공식으로 주어지므로 $L^2(G)$ 의 정규직교기저가 근계의 조합 자료로 기술된다. $G=S^1$ 에서 이 진술은 [Fourier 급수](fourier-series.md)이고, $G=\mathrm{SU}(2)$ 에서는 [구면조화함수](spherical-harmonics.md)의 차원 $2\ell+1$ 이다.
+- 콤팩트 Lie 군의 L² 분해. [Peter–Weyl 정리](peter-weyl.md)는 콤팩트군 $G$ 의 $L^2(G)$ 를 기약표현들로 분해하지만 그 기약표현이 무엇인지는 정하지 않는다. 지표 공식이 그것을 정한다. $G$ 가 콤팩트 연결 Lie 군이면 기약표현이 $P^+$ 로 색인되고 지표가 위 공식으로 주어지므로 $L^2(G)$ 의 정규직교기저가 근계의 조합 자료로 기술된다. $G=S^1$ 에서 이 진술은 [Fourier 급수](fourier-series.md)이고, $G=\mathrm{SU}(2)$ 에서는 [구면조화함수](spherical-harmonics.md)의 차원 $2\ell+1$ 이다.
 - 물리의 다중항. $\mathrm{SU}(3)$ 맛깔 대칭에서 쿼크 세 종류는 $(1,0)$ 의 3 차원 표현이고, 중간자는 $3\otimes\bar3=8\oplus1$ , 바리온 10 중항은 $(3,0)$ 이다. Gell-Mann 과 Ne'eman 이 알려진 입자를 무게 다이어그램에 배치했을 때 10 중항의 빈자리를 차원 공식이 지목했고, 그 자리의 $\Omega^-$ 가 1964 년에 발견되었다.
 - 텐서곱과 융합 규칙. 텐서곱의 기약 분해는 지표를 곱해 다시 지표 기저로 펼치는 계산이고, 이를 조합적으로 수행하는 것이 Littlewood–Richardson 규칙($A$ 형)과 [Littelmann 경로 모형](littelmann-path-model.md)(일반)이다. 레벨 $k$ 를 고정한 [아핀 Lie 대수](affine-lie-algebras.md)나 [양자군](quantum-groups.md)에서는 같은 계산이 유한 집합 안에서 닫히고 구조상수를 Verlinde 공식이 준다. [정점작용소대수](vertex-operator-algebras.md)와 등각장론에서 지표가 [모듈러 형식](modular-forms.md)이 되는 현상의 근거가 Weyl–Kac 공식이다.
 - 조화해석. $L^2(G)$ 분해에서 각 조각의 크기가 $(\dim V_\lambda)^2$ 이므로 차원 공식이 $G$ 위 조화해석의 스펙트럼 밀도를 준다. $G=\mathrm{SU}(2)$ 에서 $\dim V_n=n+1$ 이라 $S^3$ 위 Laplace 작용소의 [고윳값](eigenvalues.md) 중복도가 나오고, $S^2=\mathrm{SU}(2)/T$ 로 내리면 구면조화함수의 $2\ell+1$ 이 된다. [열핵 전개](heat-kernel-asymptotics.md), 격자 게이지 이론의 분배함수, 랜덤 행렬의 적률 계산이 같은 형태의 합으로 표현된다.

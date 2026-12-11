@@ -68,7 +68,7 @@ $f$ 가 $\lbrack a,b\rbrack$ 에서 유계이고 모든 점에서 근사 연속�
 
 # 활용
 
-- 넓은 뜻의 Denjoy 적분. [Denjoy 적분](denjoy-integral.md)의 원시함수 조건을 넓히고 도함수 대신 근사 도함수를 쓰면 Khintchine 적분이 된다.
+- 넓은 뜻의 [Denjoy 적분](denjoy-integral.md). Denjoy 적분의 원시함수 조건을 넓히고 도함수 대신 근사 도함수를 쓰면 Khintchine 적분이 된다.
 - Sobolev 함수. [Sobolev 공간](sobolev-spaces.md) $W^{1,1}$ 의 함수는 거의 모든 점에서 근사 미분 가능하고 근사 도함수가 약도함수와 같다[^3]. 고전적인 도함수가 없는 함수에서 기울기를 점마다 다룰 때 쓴다.
 [^1]: A. M. Bruckner, *Differentiation of Real Functions*, 2nd ed., CRM Monograph Series 5, American Mathematical Society, 1994.
 [^2]: H. Whitney, "On totally differentiable and smooth functions", Pacific Journal of Mathematics 1 (1951), 143–159.

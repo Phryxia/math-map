@@ -32,7 +32,7 @@ $$
 
 $Q$ 와 $Q'$ 가 같은 류라는 것은 모든 $\mathbb Z_p$ 와 $\mathbb R$ 위에서 동치라는 뜻이다. 국소적으로 구별되지 않지만 $\mathbb Z$ 위에서는 동치가 아닐 수 있고, 판별식 $-4\cdot 41$ 짜리 형식처럼 한 류 안에 $\mathbb Z$ 동치가 아닌 형식이 여럿 들어 있는 일이 흔하다.
 
-그러므로 국소 데이터로 만든 $\prod_v\delta_v(n)$ 이 개별 $r_{Q_i}(n)$ 과 같을 수 없고, 국소 정보로 도달할 수 있는 최선은 류 전체의 평균이다. 가중치 $1/|\mathrm{Aut}\thinspace Q_i|$ 는 아델 군의 [Haar 측도](haar-measure.md)를 각 류 대표에 나눠줄 때 나오는 무게이며, [사원수 대수](quaternion-algebras.md)의 Eichler 질량 공식(Eichler mass formula)이 쓰는 가중치와 같다.
+그러므로 국소 데이터로 만든 $\prod_v\delta_v(n)$ 이 개별 $r_{Q_i}(n)$ 과 같을 수 없고, 국소 정보로 도달할 수 있는 최선은 류 전체의 평균이다. 가중치 $1/|\mathrm{Aut}\thinspace Q_i|$ 는 아델 군의 [Haar 측도](haar-measure.md)를 각 류 대표에 나눠줄 때 나오는 무게이며, [사원수 대수](quaternion-algebras.md)의 Eichler [질량 공식](mass-formula.md)(Eichler mass formula)이 쓰는 가중치와 같다.
 
 ## 류와 질량
 
@@ -42,7 +42,7 @@ $$
 \mathrm{Mass}(L)=\sum_{i=1}^h\frac{1}{|\mathrm{Aut}(L_i)|}
 $$
 
-이고, Minkowski–Siegel [질량 공식](mass-formula.md)(Minkowski–Siegel mass formula)이 이를 국소 밀도의 곱으로 준다. $x_1^2+\dots+x_4^2$ 의 류에는 형식이 하나뿐이다. $h=1$ 이면 평균이 그 형식 자신이므로 Siegel 공식이 정확한 표현수 공식이 된다.
+이고, Minkowski–Siegel 질량 공식(Minkowski–Siegel mass formula)이 이를 국소 밀도의 곱으로 준다. $x_1^2+\dots+x_4^2$ 의 류에는 형식이 하나뿐이다. $h=1$ 이면 평균이 그 형식 자신이므로 Siegel 공식이 정확한 표현수 공식이 된다.
 
 ## 국소 밀도
 

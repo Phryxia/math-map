@@ -2,9 +2,9 @@
 
 # 개요
 
-**Browder–Minty 정리(Browder–Minty theorem)** 는 반사적 Banach 공간에서 그 쌍대공간으로 가는 작용소가 단조이고 강압적이며 직선 위에서 연속이면 전사라는 진술이다. 구간 $(0,1)$ 에서 $-(\vert u'\vert u')'=f$, $u(0)=u(1)=0$ 을 풀려고 하면, 방정식이 $u$ 에 대해 선형이 아니라서 [Lax–Milgram 정리](lax-milgram.md)를 쓸 수 없다.
+**Browder–Minty 정리(Browder–Minty theorem)** 는 반사적 [Banach 공간](banach-spaces.md)에서 그 쌍대공간으로 가는 작용소가 단조이고 강압적이며 직선 위에서 연속이면 전사라는 진술이다. 구간 $(0,1)$ 에서 $-(\vert u'\vert u')'=f$, $u(0)=u(1)=0$ 을 풀려고 하면, 방정식이 $u$ 에 대해 선형이 아니라서 [Lax–Milgram 정리](lax-milgram.md)를 쓸 수 없다.
 
-이 진술은 좌변을 Sobolev 공간 위의 단조 작용소로 보고, 그 작용소가 모든 $f$ 를 값으로 가진다는 것으로 약해의 존재를 준다.
+이 진술은 좌변을 [Sobolev 공간](sobolev-spaces.md) 위의 단조 작용소로 보고, 그 작용소가 모든 $f$ 를 값으로 가진다는 것으로 약해의 존재를 준다.
 
 # 직관
 
@@ -22,7 +22,7 @@ $f$ 가 일반 함수이거나 정의역이 평면 영역이면 이런 식이 �
 
 ## 단조, 반연속, 강압
 
-$X$ 를 [반사 공간](reflexive-spaces.md)인 실 [Banach 공간](banach-spaces.md), $X^\ast$ 를 그 쌍대공간, $\langle\cdot,\cdot\rangle$ 을 둘 사이의 짝이라 한다. 작용소 $T:X\to X^\ast$ 가 다음을 만족하면 각각 단조(monotone), 반연속(hemicontinuous), 강압적(coercive)이라 한다.
+$X$ 를 [반사 공간](reflexive-spaces.md)인 실 Banach 공간, $X^\ast$ 를 그 쌍대공간, $\langle\cdot,\cdot\rangle$ 을 둘 사이의 짝이라 한다. 작용소 $T:X\to X^\ast$ 가 다음을 만족하면 각각 단조(monotone), 반연속(hemicontinuous), 강압적(coercive)이라 한다.
 
 $$
 \begin{aligned}
@@ -36,7 +36,7 @@ $$
 
 ## p-Laplace 작용소
 
-$1\lt p\lt\infty$ 와 유계 영역 $\Omega\subset\mathbb R^n$ 에서 $X=W\_0^{1,p}(\Omega)$ 는 [Sobolev 공간](sobolev-spaces.md)이고 반사적이다. 다음으로 정한 $T:X\to X^\ast$ 를 **p-Laplace 작용소(p-Laplacian)** 라 한다.
+$1\lt p\lt\infty$ 와 유계 영역 $\Omega\subset\mathbb R^n$ 에서 $X=W\_0^{1,p}(\Omega)$ 는 Sobolev 공간이고 반사적이다. 다음으로 정한 $T:X\to X^\ast$ 를 **p-Laplace 작용소(p-Laplacian)** 라 한다.
 
 $$
 \langle Tu,v\rangle=\int_\Omega\vert\nabla u\vert^{p-2}\nabla u\cdot\nabla v\thinspace dx

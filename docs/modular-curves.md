@@ -154,7 +154,7 @@ $\mu$, $\nu_2$, $\nu_3$, $\nu_\infty$ 는 따로 계산되지만 $1+\mu/12-\nu_2
 - 비틀림점의 분류. Mazur 의 정리와 그 일반화가 $X_0(N)$ 이나 $X_1(N)$ 의 유리점 계산이다.
 - 모듈러성과 Fermat. [Fermat 마지막 정리](fermats-last-theorem.md)의 증명에서 Frey 곡선은 준위 $2$ 의 새형식에서 와야 하는데, $g(X_0(2))=0$ 이라 그런 형식이 없어 모순이 나온다.
 - 새형식 계산. 모듈러 기호로 $H_1(X_0(N))$ 과 Hecke 행렬을 구해 새형식을 열거하며, 행렬의 크기를 종수 공식이 미리 준다.
-- Galois 표현. $J_0(N)$ 의 $\ell$ 진 Tate 가군(Tate module)이 2 차원 [Galois 표현](galois-representations.md)들로 분해되고, [Eichler–Shimura 관계](eichler-shimura.md)가 $T_p$ 와 Frobenius 를 잇는다.
+- [Galois 표현](galois-representations.md). $J_0(N)$ 의 $\ell$ 진 Tate 가군(Tate module)이 2 차원 Galois 표현들로 분해되고, [Eichler–Shimura 관계](eichler-shimura.md)가 $T_p$ 와 Frobenius 를 잇는다.
 
 [^1]: 종수 공식과 첨점·타원점의 개수는 F. Diamond, J. Shurman, *A First Course in Modular Forms* (2005) 3.7절. 모듈라이 해석은 같은 책 1.5절과 8장. 종수 0 과 1 인 레벨 목록은 같은 책의 표와 B. Birch, W. Kuyk 편, *Modular Functions of One Variable IV* (1975) 에 있다. Mazur 의 정리는 B. Mazur, *Modular curves and the Eisenstein ideal*, Publ. IHÉS 47 (1977).
 

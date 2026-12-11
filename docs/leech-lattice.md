@@ -74,7 +74,7 @@ $$2^{22}\cdot3^9\cdot5^4\cdot7^2\cdot11\cdot13\cdot23=8315553613086720000$$
 
 ## theta 급수
 
-$\Lambda\_{24}$ 의 theta 급수는 노름 $2n$ 인 벡터의 개수를 계수로 하는 급수이고, 짝 자기쌍대 격자이므로 무게 $12$ 의 [모듈러 형식](modular-forms.md)이다. 무게 $12$ 의 공간이 $E\_4^3$ 과 판별식 형식 $\Delta$ 로 생성되므로
+$\Lambda\_{24}$ 의 [theta 급수](theta-series.md)는 노름 $2n$ 인 벡터의 개수를 계수로 하는 급수이고, 짝 자기쌍대 격자이므로 무게 $12$ 의 [모듈러 형식](modular-forms.md)이다. 무게 $12$ 의 공간이 $E\_4^3$ 과 판별식 형식 $\Delta$ 로 생성되므로
 
 $$\Theta\_{\Lambda\_{24}}=E\_4^3-720\thinspace\Delta=1+196560q^2+16773120q^3+\cdots$$
 
@@ -85,7 +85,7 @@ $$\Theta\_{\Lambda\_{24}}=E\_4^3-720\thinspace\Delta=1+196560q^2+16773120q^3+\cd
 - [구 채우기](sphere-packing.md): $24$ 차원 최밀 격자 채우기가 $\Lambda\_{24}$ 이고, 그 증명이 쓰는 보조함수는 격자의 theta 급수에서 읽는다.
 - [Niemeier 격자](niemeier-lattices.md): 깊은 구멍의 대응이 나머지 $23$ 개의 목록을 준다.
 - [Mathieu 군](mathieu-groups.md): $M\_{24}$ 가 $\mathrm{Co}\_0$ 의 좌표 치환 부분군이고, Golay 부호의 자기동형군이 격자의 자기동형군으로 올라간다.
-- [theta 급수](theta-series.md): 근이 없다는 조건이 무게 $12$ 모듈러 형식의 $q$ 계수가 $0$ 이라는 조건으로 적히고, 그 조건이 형식을 유일하게 정한다.
+- theta 급수: 근이 없다는 조건이 무게 $12$ 모듈러 형식의 $q$ 계수가 $0$ 이라는 조건으로 적히고, 그 조건이 형식을 유일하게 정한다.
 
 [^1]: H.-V. Niemeier, "Definite quadratische Formen der Dimension 24 und Diskriminante 1", *Journal of Number Theory* 5 (1973), 142–178.
 [^2]: H. Cohn and A. Kumar, "Optimality and uniqueness of the Leech lattice among lattices", *Annals of Mathematics* 170 (2009), 1003–1050.

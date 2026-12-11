@@ -10,7 +10,7 @@ Galois 코호몰로지의 Kummer 열은 $a\in F^{\times}$ 에 류 $(a)\in H^1(F,
 
 $b=1-a$ 로 두면 $x=y=z=1$ 에서 $1-a-(1-a)=0$ 이므로 해가 있다. 그래서 모든 $a\ne0,1$ 에서 $(a)\cup(1-a)=0$ 이다. 컵곱은 양쪽 변수에 대해 준동형이므로 $(a,b)\mapsto(a)\cup(b)$ 는 $F^{\times}\otimes F^{\times}$ 에서 정의된 사상이고, $a\otimes(1-a)$ 를 전부 $0$ 으로 보낸다.
 
-$F^{\times}\otimes F^{\times}$ 를 $a\otimes(1-a)$ 들로 나눈 군이 $K^M_2(F)$ 다. 컵곱이 만족하는 관계를 이것 하나만 넣고 만든 군이므로, 컵곱이 이 군에서 Brauer 군으로 가는 사상이 되고, 그 사상이 동형인지를 노름 잉여 동형 정리가 답한다.
+$F^{\times}\otimes F^{\times}$ 를 $a\otimes(1-a)$ 들로 나눈 군이 $K^M_2(F)$ 다. 컵곱이 만족하는 관계를 이것 하나만 넣고 만든 군이므로, 컵곱이 이 군에서 [Brauer 군](brauer-groups.md)으로 가는 사상이 되고, 그 사상이 동형인지를 노름 잉여 동형 정리가 답한다.
 
 # 정의
 
@@ -96,7 +96,7 @@ $m\gt2$ 에서 노름 잉여 사상이 잘 정의되는 것은 $x^m-a$ 의 근�
 # 활용
 
 - Witt 환: Pfister 형식 $\langle\langle a_1,\dots,a_n\rangle\rangle$ 을 대응시키는 사상이 $K^M_n(F)/2\cong I^n/I^{n+1}$ 을 주고, 노름 잉여 사상과 합치면 [이차형식](quadratic-forms.md)의 여과가 $H^n(F,\mathbb Z/2)$ 로 계산된다.
-- [Brauer 군](brauer-groups.md): Merkurjev–Suslin 정리로 $\mathrm{Br}(F)\lbrack m\rbrack$ 의 원소가 순환 대수의 곱으로 표현된다.
+- Brauer 군: Merkurjev–Suslin 정리로 $\mathrm{Br}(F)\lbrack m\rbrack$ 의 원소가 순환 대수의 곱으로 표현된다.
 - 대수적 K 이론: Quillen–Lichtenbaum 추측의 증명이 노름 잉여 동형 정리를 사용한다. 체의 $K_\ast(F)$ 에서 Milnor K 이론의 상은 기호로 생성되는 부분이다.
 - [Bloch 군](bloch-group.md): $K_3^{\mathrm{ind}}(F)=K_3(F)/K^M_3(F)$ 를 생성원과 관계로 제시한다.
 

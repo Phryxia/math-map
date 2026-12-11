@@ -76,7 +76,7 @@ $\lbrace 0,1\rbrace^{\mathbb N}$ 에 곱위상을 준 공간이 같은 네 조�
 
 $C+C=\lbrack 0,2\rbrack$ 이다. $x/2$ 의 삼진 자리 $0,1,2$ 를 각각 $(0,0),(0,2),(2,2)$ 로 가르면 $u,v\in C$ 와 $u+v=x$ 를 얻는다. 측도 $0$ 인 집합을 자신과 더해 구간이 나오는 예이고, 이 계산에 [Galvin–Mycielski–Solovay 정리](galvin-mycielski-solovay.md)를 쓰면 $C$ 가 [강 측도 영집합](strong-measure-zero.md)이 아님이 나온다.
 
-$C$ 의 Hausdorff 차원은 $\log 2/\log 3$ 이다. $C$ 가 비율 $1/3$ 의 축소 사본 두 개로 이루어지므로 $2\cdot(1/3)^s=1$ 을 푼 값이고, 그 차원의 Hausdorff 측도가 유한이고 $0$ 이 아니다. 차원을 재는 측도는 [Hausdorff 차원](hausdorff-dimension.md)에서 정의된다.
+$C$ 의 [Hausdorff 차원](hausdorff-dimension.md)은 $\log 2/\log 3$ 이다. $C$ 가 비율 $1/3$ 의 축소 사본 두 개로 이루어지므로 $2\cdot(1/3)^s=1$ 을 푼 값이고, 그 차원의 Hausdorff 측도가 유한이고 $0$ 이 아니다. 차원을 재는 측도는 Hausdorff 차원에서 정의된다.
 
 ## Cantor 함수의 성질
 

@@ -2,7 +2,7 @@
 
 # 개요
 
-**접두 조정(prefix tuning)** 은 미리 학습한 Transformer 의 가중치를 고정하고, 각 층의 Attention 계산에 학습하는 키와 값 몇 개를 앞에 덧붙여 새 문제에 맞추는 방법이다. 같은 언어 모형으로 요약과 번역을 하게 하려면 입력 앞에 "다음 글을 요약하라" 같은 지시문을 붙일 수 있지만, 지시문은 어휘에 있는 낱말로만 만들 수 있다. 접두 조정은 그 앞부분을 낱말이 아닌 임의의 벡터로 두고 문제의 자료로 학습해, 문제마다 그 벡터 몇 개만 저장한다.
+**접두 조정(prefix tuning)** 은 미리 학습한 [Transformer](transformers.md) 의 가중치를 고정하고, 각 층의 Attention 계산에 학습하는 키와 값 몇 개를 앞에 덧붙여 새 문제에 맞추는 방법이다. 같은 언어 모형으로 요약과 번역을 하게 하려면 입력 앞에 "다음 글을 요약하라" 같은 지시문을 붙일 수 있지만, 지시문은 어휘에 있는 낱말로만 만들 수 있다. 접두 조정은 그 앞부분을 낱말이 아닌 임의의 벡터로 두고 문제의 자료로 학습해, 문제마다 그 벡터 몇 개만 저장한다.
 
 # 직관
 
@@ -24,7 +24,7 @@ $\mathbf p_k$, $\mathbf p_v$ 는 어떤 낱말의 벡터일 필요가 없다. �
 
 ## 접두 조정
 
-[Transformer](transformers.md)의 각 층 $l=1,\dots,L$ 에서 길이 $\ell$ 의 접두 행렬 $P_K^{(l)},P_V^{(l)}\in\mathbb R^{\ell\times d}$ 를 두고, 그 층의 Attention 을 다음으로 바꾼다.
+Transformer의 각 층 $l=1,\dots,L$ 에서 길이 $\ell$ 의 접두 행렬 $P_K^{(l)},P_V^{(l)}\in\mathbb R^{\ell\times d}$ 를 두고, 그 층의 Attention 을 다음으로 바꾼다.
 
 $$\mathrm{Attn}\bigl(Q,\thinspace\lbrack P_K^{(l)};K\rbrack,\thinspace\lbrack P_V^{(l)};V\rbrack\bigr)$$
 

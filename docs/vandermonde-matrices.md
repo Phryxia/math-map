@@ -88,9 +88,9 @@ Vandermonde 연립방정식은 일반 [Gauss 소거법](gaussian-elimination.md)
 
 # 활용
 
-- 이산 Fourier 변환. [이산 Fourier 변환](fourier.md)의 행렬은 $1$ 의 $n$ 제곱근으로 만든 Vandermonde 행렬이다.
+- [이산 Fourier 변환](fourier.md). 이산 Fourier 변환의 행렬은 $1$ 의 $n$ 제곱근으로 만든 Vandermonde 행렬이다.
 - 부호의 최소 거리. [Reed–Solomon 부호](reed-solomon-codes.md)와 [BCH 부호](bch-codes.md)(Bose–Chaudhuri–Hocquenghem code)는 검사 행렬의 열을 골라 만든 정사각 행렬이 Vandermonde 행렬이라 가역이라는 것으로 최소 거리를 하한한다.
-- Schur 다항식. [Schur 다항식](schur-polynomials.md)은 교대다항식을 Vandermonde 행렬식으로 나눈 몫으로 정의된다.
+- [Schur 다항식](schur-polynomials.md). Schur 다항식은 교대다항식을 Vandermonde 행렬식으로 나눈 몫으로 정의된다.
 - 다항식 항등식의 검사. [Schwartz–Zippel 보조정리](schwartz-zippel-lemma.md)는 Vandermonde 행렬식처럼 전개하면 항이 많은 다항식 항등식을 무작위 점에서의 값으로 검사한다.
 
 [^1]: Å. Björck, V. Pereyra, "Solution of Vandermonde systems of equations", *Mathematics of Computation* 24 (1970), 893–903.

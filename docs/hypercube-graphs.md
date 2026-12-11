@@ -48,7 +48,7 @@ $Q_n$ 의 정점 $2^{n-1}+1$ 개로 유도된 부분그래프에는 이웃이 $\
 
 # 활용
 
-- Gray 부호. 회전 부호기와 Karnaugh 도표에서 이웃한 값이 한 비트만 다르게 늘어놓는 것은 직관 절의 Hamilton 순환이다. [Hamilton 순환](hamiltonian-cycles.md)이 있는 그래프의 표준 예다.
+- Gray 부호. 회전 부호기와 Karnaugh 도표에서 이웃한 값이 한 비트만 다르게 늘어놓는 것은 직관 절의 [Hamilton 순환](hamiltonian-cycles.md)이다. Hamilton 순환이 있는 그래프의 표준 예다.
 - 병렬 계산의 연결망. 처리기 $2^n$ 개를 $Q_n$ 으로 이으면 어느 두 처리기 사이의 거리가 $n$ 이하이고, 다른 비트를 하나씩 고치는 경로로 전달한다.
 - [부울 함수의 Fourier 해석](boolean-fourier.md). [함수](functions.md) $f:\lbrace 0,1\rbrace^n\to\mathbb R$ 은 $Q_n$ 의 정점 위의 함수이고, Fourier 전개는 $Q_n$ 의 고유벡터 $\chi_u$ 로 전개한 것이다. 영향력은 $Q_n$ 의 간선을 따라 값이 바뀌는 정도다.
 

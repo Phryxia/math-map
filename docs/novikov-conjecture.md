@@ -2,11 +2,11 @@
 
 # 개요
 
-**Novikov 추측(Novikov conjecture)** 은 다양체의 부호수를 넓힌 어떤 수들이, 다양체를 연속 변형으로 같은 모양인 다른 다양체로 바꿔도 변하지 않는다는 추측이다. 닫힌 $4$ 차원 다양체의 부호수는 교차형식만으로 정해지므로 [호모토피 동치](homotopy-equivalence.md)에서 바뀌지 않는데, [Hirzebruch 부호수 정리](hirzebruch-signature-theorem.md)는 이 수를 Pontryagin 류의 식으로 적고 Pontryagin 류 하나하나는 호모토피 동치에서 바뀐다. Novikov 추측은 다양체의 [기본군](fundamental-group.md)에서 오는 코호몰로지류를 L 류에 곱해 얻은 고차 부호수도 부호수처럼 호모토피 동치에서 변하지 않는다고 주장한다.
+**Novikov 추측(Novikov conjecture)** 은 다양체의 부호수를 넓힌 어떤 수들이, 다양체를 연속 변형으로 같은 모양인 다른 다양체로 바꿔도 변하지 않는다는 추측이다. 닫힌 $4$ 차원 다양체의 부호수는 교차형식만으로 정해지므로 [호모토피 동치](homotopy-equivalence.md)에서 바뀌지 않는데, [Hirzebruch 부호수 정리](hirzebruch-signature-theorem.md)는 이 수를 [Pontryagin 류](pontryagin-classes.md)의 식으로 적고 Pontryagin 류 하나하나는 호모토피 동치에서 바뀐다. Novikov 추측은 다양체의 [기본군](fundamental-group.md)에서 오는 코호몰로지류를 L 류에 곱해 얻은 고차 부호수도 부호수처럼 호모토피 동치에서 변하지 않는다고 주장한다.
 
 # 직관
 
-Hirzebruch 부호수 정리는 $\mathrm{sign}(M)=\langle L(M),\lbrack M\rbrack\rangle$ 이다. 좌변은 코호몰로지의 컵곱만으로 정해지므로 호모토피 동치에서 바뀌지 않는다. 우변의 [Pontryagin 류](pontryagin-classes.md)는 하나하나가 호모토피 불변이 아니지만 $L$ 류를 기본류에 짝지은 이 수 하나는 불변이다. $L(M)$ 에 다른 코호몰로지류를 곱해 짝지은 수도 불변인지 묻는다.
+Hirzebruch 부호수 정리는 $\mathrm{sign}(M)=\langle L(M),\lbrack M\rbrack\rangle$ 이다. 좌변은 코호몰로지의 컵곱만으로 정해지므로 호모토피 동치에서 바뀌지 않는다. 우변의 Pontryagin 류는 하나하나가 호모토피 불변이 아니지만 $L$ 류를 기본류에 짝지은 이 수 하나는 불변이다. $L(M)$ 에 다른 코호몰로지류를 곱해 짝지은 수도 불변인지 묻는다.
 
 $f\colon M\to S^1$ 이 매끄럽고 한 점 $p$ 가 정칙값이면 $N=f^{-1}(p)$ 는 법다발이 자명한 여차원 $1$ 의 닫힌 부분다양체다. $x$ 를 $H^1(S^1;\mathbb Q)$ 의 생성원으로 두면 $f^\ast x$ 는 $N$ 의 [Poincaré 쌍대](poincare-duality.md)이고
 

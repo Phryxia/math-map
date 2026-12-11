@@ -82,7 +82,7 @@ $$
 
 - 실험의 얽힘 확인. 직관 절처럼 증인을 국소 측정의 합으로 분해하면, 큐비트 수에 대해 지수 개가 아니라 소수의 측정 설정으로 얽힘을 확인한다. 다자간 상태에서는 GHZ(Greenberger–Horne–Zeilinger) 상태와의 겹침으로 만든 증인 $\tfrac12 I-\vert\mathrm{GHZ}\rangle\langle\mathrm{GHZ}\vert$ 가 [다자간 얽힘](multipartite-entanglement.md)의 완전히 얽힌 상태를 확인하는 데 쓰인다.
 - 양자 키 분배. [양자 키 분배](quantum-key-distribution.md)에서 두 사람이 나눠 가진 상태가 분리 가능하면 비밀 키를 만들 수 없다. 측정 결과의 상관으로 증인의 기댓값이 음수임을 보이는 것이 안전성의 필요조건이다.
-- Bell 부등식. [Bell 부등식](bell-inequality.md)의 CHSH(Clauser–Horne–Shimony–Holt) 연산자 $B$ 에서 $2I-B$ 는 기댓값이 국소 숨은 변수 모형에서 $0$ 이상인 관측량이고, 측정 장치를 믿지 않아도 쓰이는 증인이다. 장치를 믿으면 같은 측정으로 더 넓은 범위의 얽힌 상태를 검출하는 증인이 있다.
+- [Bell 부등식](bell-inequality.md). Bell 부등식의 CHSH(Clauser–Horne–Shimony–Holt) 연산자 $B$ 에서 $2I-B$ 는 기댓값이 국소 숨은 변수 모형에서 $0$ 이상인 관측량이고, 측정 장치를 믿지 않아도 쓰이는 증인이다. 장치를 믿으면 같은 측정으로 더 넓은 범위의 얽힌 상태를 검출하는 증인이 있다.
 
 [^1]: P. Horodecki, Separability criterion and inseparable mixed states with positive partial transposition, *Physics Letters A* 232 (1997), 333–339.
 [^2]: M. Horodecki, P. Horodecki, R. Horodecki, Mixed-state entanglement and distillation: is there a "bound" entanglement in nature?, *Physical Review Letters* 80 (1998), 5239–5242.

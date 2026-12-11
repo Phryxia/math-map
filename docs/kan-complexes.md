@@ -81,7 +81,7 @@ $$
 # 활용
 
 - 사상 공간. 무한 범주 $X$ 의 두 대상 사이의 사상 공간 $\mathrm{Map}\_X(x,y)$ 는 Kan 복합체다. 보통 범주에서 사상 집합이 놓이는 자리에 Kan 복합체가 놓인다.
-- Eilenberg–MacLane 공간. 아벨군 $A$ 와 $n$ 에 대해 정규화 복합체가 $n$ 차수에만 $A$ 를 갖는 단체 아벨군을 만들면 그 실현이 [Eilenberg–MacLane 공간](eilenberg-maclane-spaces.md) $K(A,n)$ 이다.
+- [Eilenberg–MacLane 공간](eilenberg-maclane-spaces.md). 아벨군 $A$ 와 $n$ 에 대해 정규화 복합체가 $n$ 차수에만 $A$ 를 갖는 단체 아벨군을 만들면 그 실현이 Eilenberg–MacLane 공간 $K(A,n)$ 이다.
 - 호모토피 타입 이론. [호모토피 타입 이론](homotopy-type-theory.md)의 단체 모형은 타입을 Kan 복합체로, 동일성 타입을 경로 대상으로 해석한다. 일가 공리(univalence axiom)가 이 모형에서 성립한다.
 - 올화의 조합적 판본. Kan 올화는 [올화](fibrations.md)의 긴 [완전열](exact-sequences.md)을 단체 자료에서 재현한다. 올과 전체공간과 밑공간의 단체 호모토피군이 같은 모양의 완전열에 들어간다.
 

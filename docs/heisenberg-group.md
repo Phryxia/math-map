@@ -106,7 +106,7 @@ $H(\mathbb Z)$ 의 원소 가운데 $A^{\pm1}$, $B^{\pm1}$ 을 $n$ 개 이하 �
 
 # 활용
 
-- Weil 표현. [Weil 표현](weil-representation.md) 문서의 Heisenberg 군은 평면 대신 심플렉틱 공간 위에서 같은 곱을 준 것이다. 중심에 같은 비자명 지표로 작용하는 기약 유니터리 표현이 하나뿐이라는 Stone–von Neumann 정리(Stone–von Neumann theorem)가 그 문서의 Schrödinger 모형의 유일성을 준다.
+- [Weil 표현](weil-representation.md). Weil 표현 문서의 Heisenberg 군은 평면 대신 심플렉틱 공간 위에서 같은 곱을 준 것이다. 중심에 같은 비자명 지표로 작용하는 기약 유니터리 표현이 하나뿐이라는 Stone–von Neumann 정리(Stone–von Neumann theorem)가 그 문서의 Schrödinger 모형의 유일성을 준다.
 - 정준교환관계. [불확정성 원리](uncertainty-principle.md)의 위치와 운동량 작용소는 $\lbrack\hat q,\hat p\rbrack=i\hbar$ 를 만족하고, $\hat q$, $\hat p$, $i\hbar$ 가 Heisenberg 대수의 표현이다.
 - 3 차원 기하. [기하화 정리](geometrization.md)의 여덟 기하 가운데 $\mathrm{Nil}$ 은 $H$ 에 왼쪽불변 [Riemann 계량](riemannian-metrics.md)을 준 것이다. 몫 $H/H(\mathbb Z)$ 는 원환면 위의 원다발인 닫힌 3 차원 다양체다.
 - 저타원 작용소. $X^2+Y^2$ 는 $Z$ 방향의 2 계 미분이 없지만 $\lbrack X,Y\rbrack=2Z$ 이므로 [Hörmander 정리](hormander-theorem.md)로 저타원이다. 이 작용소가 생성하는 확산은 평면 [Brown 운동](brownian-motion.md)에 그 Lévy 면적(Lévy area)의 두 배를 셋째 좌표로 붙인 과정이다.

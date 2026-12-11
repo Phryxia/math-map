@@ -34,7 +34,7 @@ $$
 \tilde x=x+\frac{i}{\omega}\int_0^x\sigma(s)\thinspace ds,\qquad\frac{\partial}{\partial\tilde x}=\frac{1}{1+i\sigma(x)/\omega}\frac{\partial}{\partial x}
 $$
 
-이 좌표 바꿈을 **복소 좌표 늘이기(complex coordinate stretching)** 라 한다. 파동방정식의 $\partial/\partial x$ 를 $\partial/\partial\tilde x$ 로 바꾸면 해 $e^{i(k\tilde x-\omega t)}$ 의 크기는 $e^{-(k/\omega)\int\_0^x\sigma}$ 다. 직관 절의 일정한 $\sigma$ 에서 $k\tilde x=kx+i\sigma x/c$ 이고, 직관 절의 파수 $ck'=\omega+i\sigma$ 와 같다.
+이 좌표 바꿈을 **복소 좌표 늘이기(complex coordinate stretching)** 라 한다. [파동방정식](wave-equation.md)의 $\partial/\partial x$ 를 $\partial/\partial\tilde x$ 로 바꾸면 해 $e^{i(k\tilde x-\omega t)}$ 의 크기는 $e^{-(k/\omega)\int\_0^x\sigma}$ 다. 직관 절의 일정한 $\sigma$ 에서 $k\tilde x=kx+i\sigma x/c$ 이고, 직관 절의 파수 $ck'=\omega+i\sigma$ 와 같다.
 
 ## 완전 정합층
 
@@ -83,7 +83,7 @@ $\theta=0$, $m=3$ 에서 $\sigma\_{\max}L/c=12$ 로 잡으면 $R=e^{-6}\approx 0
 # 활용
 
 - 시간 영역 전자기 계산. Yee 방법의 계산 영역을 몇 칸에서 수십 칸 두께의 완전 정합층으로 둘러싸 열린 공간의 산란과 복사를 계산한다[^3].
-- 주파수 영역 계산. 한 각진동수의 [파동방정식](wave-equation.md)을 유한요소로 풀 때, 복소 좌표 늘이기로 바꾼 계수를 층 안에 넣어 바깥으로 나가는 파동만 남긴다.
+- 주파수 영역 계산. 한 각진동수의 파동방정식을 유한요소로 풀 때, 복소 좌표 늘이기로 바꾼 계수를 층 안에 넣어 바깥으로 나가는 파동만 남긴다.
 - 음향과 탄성파. 음파와 지진파의 계산 영역 가장자리에도 같은 복소 좌표 늘이기를 쓴다.
 
 [^1]: Jean-Pierre Bérenger, "A perfectly matched layer for the absorption of electromagnetic waves", *Journal of Computational Physics* **114** (1994), 185–200.

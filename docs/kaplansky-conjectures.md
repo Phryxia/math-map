@@ -2,13 +2,13 @@
 
 # 개요
 
-**Kaplansky 추측(Kaplansky's conjectures)** 은 유한 위수의 원소가 없는 군 $G$ 와 체 $K$ 로 만든 [군환](group-rings.md) $K\lbrack G\rbrack$ 에 영인자, 자명하지 않은 단위원, $0$ 과 $1$ 밖의 멱등원이 없다는 세 진술이다. 위수 $2$ 인 원소 $g$ 가 있으면 $(1-g)(1+g)=1-g^2=0$ 이라 영인자가 생긴다. 군이 정수의 덧셈군 $\mathbb Z$ 이면 $K\lbrack\mathbb Z\rbrack$ 는 Laurent 다항식의 환이고 영인자가 없다.
+**Kaplansky 추측(Kaplansky's conjectures)** 은 유한 위수의 원소가 없는 군 $G$ 와 체 $K$ 로 만든 [군환](group-rings.md) $K\lbrack G\rbrack$ 에 영인자, 자명하지 않은 단위원, $0$ 과 $1$ 밖의 멱등원이 없다는 세 진술이다. 위수 $2$ 인 원소 $g$ 가 있으면 $(1-g)(1+g)=1-g^2=0$ 이라 영인자가 생긴다. 군이 정수의 덧셈군 $\mathbb Z$ 이면 $K\lbrack\mathbb Z\rbrack$ 는 [Laurent 다항식](laurent-polynomials.md)의 환이고 영인자가 없다.
 
 이 물음은 $\mathbb Z$ 에서 쓴 최고차항 비교를 다른 군의 곱셈으로 대신할 수 있는지로 바뀌고, 대신할 수 있는 군에서는 세 진술이 모두 증명된다.
 
 # 직관
 
-$K\lbrack\mathbb Z\rbrack$ 에서 $\mathbb Z$ 의 원소 $n$ 을 $t^n$ 으로 적으면 원소는 [Laurent 다항식](laurent-polynomials.md)이다. $0$ 이 아닌 두 Laurent 다항식을 곱하면 최고차항끼리의 곱이 곱의 최고차항으로 남는다. 최고차항을 만드는 짝이 하나뿐이어서 다른 항과 지워지지 않기 때문이다. 그래서 곱이 $0$ 이 될 수 없다.
+$K\lbrack\mathbb Z\rbrack$ 에서 $\mathbb Z$ 의 원소 $n$ 을 $t^n$ 으로 적으면 원소는 Laurent 다항식이다. $0$ 이 아닌 두 Laurent 다항식을 곱하면 최고차항끼리의 곱이 곱의 최고차항으로 남는다. 최고차항을 만드는 짝이 하나뿐이어서 다른 항과 지워지지 않기 때문이다. 그래서 곱이 $0$ 이 될 수 없다.
 
 같은 비교로 단위원도 정해진다. $ab=1$ 이면 최고차항의 지수끼리 더해 $0$ 이고 최저차항의 지수끼리 더해도 $0$ 이다. 두 식에서 $a$ 와 $b$ 는 항이 하나씩이고, 단위원은 $ct^n$ 꼴뿐이다.
 

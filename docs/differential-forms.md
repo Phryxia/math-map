@@ -81,11 +81,11 @@ $$
 | 차원 | 고전적 이름 |
 |---|---|
 | $n=1$ | 미적분학의 기본정리 |
-| $n=2$ 인 평면 | Green 정리 |
+| $n=2$ 인 평면 | [Green 정리](greens-theorem.md) |
 | $n=2$ 이고 바탕이 $\mathbb R^3$ 안의 곡면 | [Kelvin–Stokes 정리](kelvin-stokes-theorem.md) |
 | $n=3$ | [발산 정리](divergence-theorem.md) |
 
-단위원판에서 $\omega=x\thinspace dy$ 를 쓰면 좌변은 $\iint dx\wedge dy=\pi$ 이고, 우변은 $\int_0^{2\pi}\cos\theta\cdot\cos\theta\thinspace d\theta=\pi$ 다. 평면의 경우가 [Green 정리](greens-theorem.md)다.
+단위원판에서 $\omega=x\thinspace dy$ 를 쓰면 좌변은 $\iint dx\wedge dy=\pi$ 이고, 우변은 $\int_0^{2\pi}\cos\theta\cdot\cos\theta\thinspace d\theta=\pi$ 다. 평면의 경우가 Green 정리다.
 
 $\mathbb R^3$ 의 기울기(gradient), 회전(curl), 발산(divergence)은 각각 $\Omega^0\to\Omega^1$, $\Omega^1\to\Omega^2$, $\Omega^2\to\Omega^3$ 의 $d$ 이고, $\mathrm{curl}\circ\mathrm{grad}=0$ 과 $\mathrm{div}\circ\mathrm{curl}=0$ 이 $d\circ d=0$ 의 사례다. $\binom3k$ 가 $1,3,3,1$ 이라 3 차원에서는 1형식과 2형식을 모두 벡터장으로 적을 수 있고, 그래서 세 연산이 [벡터장](vector-fields.md)의 연산으로 쓰인다.
 

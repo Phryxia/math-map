@@ -84,7 +84,7 @@ $\mathrm{SL}\_2$ 의 예에서 $e=1$ 이고 $\kappa$ 가 자명하지 않으면 
 
 ## Hecke 대수의 전이
 
-비분기 상황에서 $\mathcal H(G,K)=C_c^\infty(K\backslash G(F)/K)$ 이고 Satake 동형이 이것을 $R(\widehat G)$ 와 동일시한다. 내시 자료가 주는 쌍대군 준동형 $\eta:\widehat H\to\widehat G$ 는 표현의 제한 $R(\widehat G)\to R(\widehat H)$ 를 준다. 이 제한을 [Satake 동형](satake-isomorphism.md) 사이에 끼운 합성을 **전이(transfer)** $b$ 라 한다.
+비분기 상황에서 $\mathcal H(G,K)=C_c^\infty(K\backslash G(F)/K)$ 이고 [Satake 동형](satake-isomorphism.md)이 이것을 $R(\widehat G)$ 와 동일시한다. 내시 자료가 주는 쌍대군 준동형 $\eta:\widehat H\to\widehat G$ 는 표현의 제한 $R(\widehat G)\to R(\widehat H)$ 를 준다. 이 제한을 Satake 동형 사이에 끼운 합성을 **전이(transfer)** $b$ 라 한다.
 
 $$
 b:\mathcal H(G,K)\xrightarrow{\ \mathcal S\ }R(\widehat G)\xrightarrow{\ \eta^\ast\ }R(\widehat H)\xrightarrow{\ \mathcal S^{-1}\ }\mathcal H(H,K_H)
@@ -100,7 +100,7 @@ $$
 \Delta(\gamma_H,\gamma)\thinspace\mathrm{SO}\_{\gamma_H}(\mathbf 1_{K_H})=\mathrm{O}^\kappa_\gamma(\mathbf 1_K)
 $$
 
-$\mathbf 1_K$ 자리에 임의의 $f\in\mathcal H(G,K)$ 를, $\mathbf 1_{K_H}$ 자리에 $f^H=b(f)$ 를 넣은 판도 성립한다. Langlands 와 Shelstad 가 추측으로 내놓았고, Ngô Bảo Châu 가 2008 년에 Hitchin 올뭉치의 기하로 증명해 2010 년 Fields 메달을 받았다.
+$\mathbf 1_K$ 자리에 임의의 $f\in\mathcal H(G,K)$ 를, $\mathbf 1_{K_H}$ 자리에 $f^H=b(f)$ 를 넣은 판도 성립한다. Langlands 와 Shelstad 가 추측으로 내놓았고, Ngô Bảo Châu 가 2008 년에 [Hitchin 올뭉치](hitchin-fibration.md)의 기하로 증명해 2010 년 Fields 메달을 받았다.
 
 $\Delta(\gamma_H,\gamma)$ 는 Langlands–Shelstad 의 이동 인자(transfer factor)로, 부호와 정규화를 맞추는 명시적인 양이다.
 
@@ -122,7 +122,7 @@ $$
 
 그러면 두 다양체의 점 개수를 비교하면 되고, 점 개수는 Lefschetz 대각합 공식으로 [코호몰로지](cohomology.md)에서 계산된다. 그런데 아핀 Springer 올은 국소적이고 특이해서 직접 다루기 어렵다. Ngô 의 방법은 이 국소 대상들을 대역적으로 묶는다.
 
-곡선 $X/\mathbb F_q$ 위의 [Hitchin 올뭉치](hitchin-fibration.md)를 쓴다. 점은 [벡터다발](vector-bundles.md)과 그 위의 Higgs 장 $(E,\phi)$ 이고, Hitchin 사상은 $\phi$ 의 특성다항식을 취한다.
+곡선 $X/\mathbb F_q$ 위의 Hitchin 올뭉치를 쓴다. 점은 [벡터다발](vector-bundles.md)과 그 위의 Higgs 장 $(E,\phi)$ 이고, Hitchin 사상은 $\phi$ 의 특성다항식을 취한다.
 
 $$
 h:\mathcal M\longrightarrow\mathcal A

@@ -46,7 +46,7 @@ $$
 g=\sum_{a=1}^{p-1}\Big(\frac ap\Big)\zeta^a
 $$
 
-를 Legendre 기호를 가중치로 삼은 이차 Gauss 합(quadratic Gauss sum)이라 한다. $p=3$ 이면 $\left(\frac 13\right)=1$, $\left(\frac 23\right)=-1$ 이므로 $g=\zeta-\zeta^2=i\sqrt 3$ 이다.
+를 Legendre 기호를 가중치로 삼은 이차 [Gauss 합](gauss-sums.md)(quadratic Gauss sum)이라 한다. $p=3$ 이면 $\left(\frac 13\right)=1$, $\left(\frac 23\right)=-1$ 이므로 $g=\zeta-\zeta^2=i\sqrt 3$ 이다.
 
 # 성질
 
@@ -119,7 +119,7 @@ $$
 \Big(\frac qp\Big)=\Big(\frac{p^\ast}q\Big)
 $$
 
-오른쪽을 보충 법칙으로 풀면 상호법칙이다. 표수가 다른 두 체에서 같은 [Gauss 합](gauss-sums.md)을 계산한 것이 두 쪽을 이었다. $\mathbb Q(\zeta_p)$ 에서의 계산으로 보면 [원분체](cyclotomic-fields.md)의 [Galois 이론](galois-theory.md)이 주는 Frobenius 분해와 같은 내용이다.
+오른쪽을 보충 법칙으로 풀면 상호법칙이다. 표수가 다른 두 체에서 같은 Gauss 합을 계산한 것이 두 쪽을 이었다. $\mathbb Q(\zeta_p)$ 에서의 계산으로 보면 [원분체](cyclotomic-fields.md)의 [Galois 이론](galois-theory.md)이 주는 Frobenius 분해와 같은 내용이다.
 
 ## 원분체의 이차 부분체
 

@@ -2,7 +2,7 @@
 
 # 개요
 
-**g 정리(g-theorem)** 는 단체 다면체의 꼭짓점, 모서리, 삼각형, 사면체 같은 면의 수를 늘어놓은 목록이 실제 다면체에서 나오는지를 판정하는 정리다. $4$ 차원에서 꼭짓점이 $6$ 개이고 모든 극대면이 사면체인 다면체를 만들 때, 모서리는 $14$ 개나 $15$ 개만 될 수 있고 $13$ 개나 $16$ 개는 될 수 없다. 면의 수를 h 벡터로 바꾸고 이웃한 항의 차가 Macaulay 정리의 부등식을 만족하는지 보면 이런 물음에 답이 나온다.
+**g 정리(g-theorem)** 는 단체 다면체의 꼭짓점, 모서리, 삼각형, 사면체 같은 면의 수를 늘어놓은 목록이 실제 다면체에서 나오는지를 판정하는 정리다. $4$ 차원에서 꼭짓점이 $6$ 개이고 모든 극대면이 사면체인 다면체를 만들 때, 모서리는 $14$ 개나 $15$ 개만 될 수 있고 $13$ 개나 $16$ 개는 될 수 없다. 면의 수를 h 벡터로 바꾸고 이웃한 항의 차가 [Macaulay 정리](macaulay-theorem.md)의 부등식을 만족하는지 보면 이런 물음에 답이 나온다.
 
 # 직관
 
@@ -24,7 +24,7 @@ $d$ 차원 단체 다면체의 h 벡터 $(h\_0,\dots,h\_d)$ 에서 $g\_0=1$, $1\
 
 ## M 수열
 
-정수열 $(g\_0,g\_1,\dots,g\_s)$ 가 $g\_0=1$ 이고 $1\le i\lt s$ 마다 $0\le g\_{i+1}\le g\_i^{\langle i\rangle}$ 를 만족하면 **M 수열(M-sequence)** 이라 한다. $g\_i^{\langle i\rangle}$ 는 [Macaulay 정리](macaulay-theorem.md)에서 정의한 값이다. 그 정리에 따라 M 수열은 다항식환을 동차 아이디얼로 나눈 몫환의 [Hilbert 함수](hilbert-functions.md)의 앞부분과 같다.
+정수열 $(g\_0,g\_1,\dots,g\_s)$ 가 $g\_0=1$ 이고 $1\le i\lt s$ 마다 $0\le g\_{i+1}\le g\_i^{\langle i\rangle}$ 를 만족하면 **M 수열(M-sequence)** 이라 한다. $g\_i^{\langle i\rangle}$ 는 Macaulay 정리에서 정의한 값이다. 그 정리에 따라 M 수열은 다항식환을 동차 아이디얼로 나눈 몫환의 [Hilbert 함수](hilbert-functions.md)의 앞부분과 같다.
 
 $g\_1=1$ 이면 $1=\binom11$ 이므로 $1^{\langle 1\rangle}=\binom22=1$ 이다. 그래서 $(1,1,g\_2)$ 가 M 수열인 것은 $g\_2\in\lbrace 0,1\rbrace$ 인 것과 같다. 직관 절의 두 g 벡터는 M 수열이고, 모서리 $13$ 개와 $16$ 개에 해당하는 $(1,1,-1)$ 과 $(1,1,2)$ 는 M 수열이 아니다.
 
@@ -53,7 +53,7 @@ Billera 와 Lee 는 M 수열 $g$ 가 주어지면, 순환 다면체 $C(n,d+1)$ �
 
 ## 하계와 상계
 
-g 정리의 조건 $g\_i\ge0$ 은 $h\_1\le h\_2\le\dots\le h\_{\lfloor d/2\rfloor}$ 이다. 이것을 일반화된 하계 정리(generalized lower bound theorem)라 한다. 그 가운데 $h\_1\le h\_2$ 는 모서리 수의 [하계 정리](lower-bound-theorem.md)와 동치다. $d\ge4$ 에서 $g\_2=0$ 인 다면체는 직관 절처럼 단체의 극대면 바깥에 점을 하나씩 더해 얻는 쌓은 다면체(stacked polytope)다.
+g 정리의 조건 $g\_i\ge0$ 은 $h\_1\le h\_2\le\dots\le h\_{\lfloor d/2\rfloor}$ 이다. 이것을 일반화된 [하계 정리](lower-bound-theorem.md)(generalized lower bound theorem)라 한다. 그 가운데 $h\_1\le h\_2$ 는 모서리 수의 하계 정리와 동치다. $d\ge4$ 에서 $g\_2=0$ 인 다면체는 직관 절처럼 단체의 극대면 바깥에 점을 하나씩 더해 얻는 쌓은 다면체(stacked polytope)다.
 
 조건 $g\_{i+1}\le g\_i^{\langle i\rangle}$ 에서 $h\_i\le\binom{n-d+i-1}{i}$ 가 나오고, 이것이 순환 다면체 문서의 상계 정리다.
 

@@ -63,7 +63,7 @@ $J(X)$ 와 그 theta 인자로부터 $X$ 가 복원된다. 이것이 삼차 초�
 # 활용
 
 - 유리성 판정. 삼차원 Fano 다양체와 원뿔다발의 유리성을 중간 Jacobi 다양체가 곡선들의 Jacobi 다양체의 곱인지로 판정한다.
-- Prym 다양체. 삼차 초곡면을 직선에서 사영하면 평면 오차곡선 위의 원뿔다발이 되고, $J(X)$ 는 판별 곡선의 이중 덮개가 주는 [Prym 다양체](prym-varieties.md)와 같다.
+- [Prym 다양체](prym-varieties.md). 삼차 초곡면을 직선에서 사영하면 평면 오차곡선 위의 원뿔다발이 되고, $J(X)$ 는 판별 곡선의 이중 덮개가 주는 Prym 다양체와 같다.
 - 대수적 순환. Griffiths 는 일반적인 오차 삼차원 초곡면에서 Abel–Jacobi 사상의 값으로, 호몰로지가 $0$ 이지만 대수적으로 $0$ 과 동치가 아닌 $1$ 차원 순환을 찾았다[^3].
 
 [^1]: C. Voisin, *Hodge Theory and Complex Algebraic Geometry I*, Cambridge University Press, 2002, 12 장.

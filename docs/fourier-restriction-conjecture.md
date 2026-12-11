@@ -2,7 +2,7 @@
 
 # 개요
 
-**Fourier 제한 추측(Fourier restriction conjecture)** 은 함수의 Fourier 변환을 구면 같은 휘어진 곡면 위로 제한한 값이 함수의 적분 크기로 조절되는 범위에 관한 추측이다. $\mathbb R^3$ 의 함수 $f$ 를 [Fourier 변환](fourier-transform.md)하면 $\hat f$ 는 다시 $\mathbb R^3$ 의 함수다. 그 값을 단위구면 위에서만 읽으려 하면, 구면은 부피가 $0$ 이어서 거의 어디서나 정해진 함수로는 구면 위의 값이 뜻을 갖지 않는다.
+**Fourier 제한 추측(Fourier restriction conjecture)** 은 함수의 [Fourier 변환](fourier-transform.md)을 구면 같은 휘어진 곡면 위로 제한한 값이 함수의 적분 크기로 조절되는 범위에 관한 추측이다. $\mathbb R^3$ 의 함수 $f$ 를 Fourier 변환하면 $\hat f$ 는 다시 $\mathbb R^3$ 의 함수다. 그 값을 단위구면 위에서만 읽으려 하면, 구면은 부피가 $0$ 이어서 거의 어디서나 정해진 함수로는 구면 위의 값이 뜻을 갖지 않는다.
 
 제한 추측은 $f$ 가 어느 $L^p$ 공간에 있으면 구면 위의 값이 뜻을 갖고 $f$ 의 노름으로 조절되는지를 정한다. 평면 조각에서는 $p=1$ 밖에 되지 않고, 구면에서는 휘어짐 때문에 더 넓은 범위가 된다.
 

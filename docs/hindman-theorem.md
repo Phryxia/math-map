@@ -10,7 +10,7 @@
 
 Schur 정리를 반복해 쌓아 보면 막힌다. 첫 삼짝 $\lbrace x,y,x+y\rbrace$ 를 얻고 그 색의 집합 안에서 Schur 정리를 다시 쓰면 둘째 삼짝이 나오지만, 두 삼짝의 원소를 섞어 더한 값의 색은 아무 조건도 받지 않았다. $n$ 원소 집합의 유한합은 $2^n-1$ 개이므로 원소를 하나 더할 때마다 새로 걸리는 조건이 그만큼 늘고, 유한 번의 선택으로는 끝나지 않는다.
 
-무한히 많은 조건을 한꺼번에 받는 대상을 먼저 만든다. 색의 집합 하나를 고르는 대신 "큰 집합" 들의 모음을 고르고, 그 모음이 유한 교집합에 닫히고 모든 집합과 그 여집합 가운데 하나를 담도록 한다. 이것이 $\mathbb N$ 위의 초필터이고 Stone–Čech 콤팩트화 $\beta\mathbb N$ 의 점이다.
+무한히 많은 조건을 한꺼번에 받는 대상을 먼저 만든다. 색의 집합 하나를 고르는 대신 "큰 집합" 들의 모음을 고르고, 그 모음이 유한 교집합에 닫히고 모든 집합과 그 여집합 가운데 하나를 담도록 한다. 이것이 $\mathbb N$ 위의 초필터이고 [Stone–Čech 콤팩트화](stone-cech-compactification.md) $\beta\mathbb N$ 의 점이다.
 
 초필터끼리의 덧셈을 정의하면 $\beta\mathbb N$ 이 반군이 되고, [콤팩트성](compactness.md)이 $p+p=p$ 인 초필터의 존재를 준다. $A$ 가 그 $p$ 에 들면 $p+p=p$ 가 " $A$ 로 옮겨 가는 이동값들의 집합도 $p$ 에 든다" 는 조건을 주므로, 원소를 하나씩 뽑을 때마다 다음 선택지가 여전히 $p$ 에 남는다. 선택이 무한히 이어지고 뽑은 원소들의 유한합이 모두 $A$ 에 들어간다.
 
@@ -32,7 +32,7 @@ Hindman 정리는 다음 진술이다. $\mathbb N$ 을 유한 개 색으로 칠�
 
 ## 초필터
 
-$\mathbb N$ 의 부분집합들의 모음 $p$ 가 공집합을 담지 않고, 유한 교집합과 상위집합에 닫히며, 모든 $A\subseteq\mathbb N$ 에 대해 $A$ 와 그 여집합 가운데 하나를 담으면 $p$ 를 **초필터(ultrafilter)** 라 한다. $n\in\mathbb N$ 마다 $e(n)=\lbrace A:n\in A\rbrace$ 는 초필터이고, 이 꼴을 **주 초필터(principal ultrafilter)** 라 한다. 초필터 전체가 [Stone–Čech 콤팩트화](stone-cech-compactification.md) $\beta\mathbb N$ 이고, $\overline{e(A)}$ 는 $A$ 를 담는 초필터 전체로 기저 열린집합이다.
+$\mathbb N$ 의 부분집합들의 모음 $p$ 가 공집합을 담지 않고, 유한 교집합과 상위집합에 닫히며, 모든 $A\subseteq\mathbb N$ 에 대해 $A$ 와 그 여집합 가운데 하나를 담으면 $p$ 를 **초필터(ultrafilter)** 라 한다. $n\in\mathbb N$ 마다 $e(n)=\lbrace A:n\in A\rbrace$ 는 초필터이고, 이 꼴을 **주 초필터(principal ultrafilter)** 라 한다. 초필터 전체가 Stone–Čech 콤팩트화 $\beta\mathbb N$ 이고, $\overline{e(A)}$ 는 $A$ 를 담는 초필터 전체로 기저 열린집합이다.
 
 ## 초필터의 덧셈
 

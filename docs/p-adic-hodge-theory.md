@@ -121,14 +121,14 @@ t_N(D)=v_p(\det\varphi),\qquad
 t_H(D)=\sum_{i\in\mathbb Z}i\cdot\dim_K\mathrm{gr}^iD_K
 $$
 
-$t_N$ 은 Newton 다각형의 총 기울기, $t_H$ 는 Hodge 다각형의 총 기울기다. $D$ 가 **약허용(weakly admissible)** 이라 함은 다음을 뜻한다.
+$t_N$ 은 [Newton 다각형](newton-polygon.md)의 총 기울기, $t_H$ 는 Hodge 다각형의 총 기울기다. $D$ 가 **약허용(weakly admissible)** 이라 함은 다음을 뜻한다.
 
 $$
 t_H(D)=t_N(D)\quad\text{이고}\quad
 t_H(D')\le t_N(D')\ \ \text{for all }\varphi\text{ 안정 } D'\subset D
 $$
 
-부등식은 모든 부분대상에서 [Newton 다각형](newton-polygon.md)이 Hodge 다각형 위에 있다는 진술이다. $D_{\mathrm{cris}}(\mathbb Q_p(1))$ 은 $t_N=v_p(p^{-1})=-1$ 이고 여과 점프가 $-1$ 이라 $t_H=-1$ 이며, 진부분대상이 없으므로 약허용이다.
+부등식은 모든 부분대상에서 Newton 다각형이 Hodge 다각형 위에 있다는 진술이다. $D_{\mathrm{cris}}(\mathbb Q_p(1))$ 은 $t_N=v_p(p^{-1})=-1$ 이고 여과 점프가 $-1$ 이라 $t_H=-1$ 이며, 진부분대상이 없으므로 약허용이다.
 
 # 성질
 

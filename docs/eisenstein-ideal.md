@@ -2,7 +2,7 @@
 
 # 개요
 
-**Eisenstein 아이디얼(Eisenstein ideal)** 은 무게 2, 레벨 $N$ 의 Hecke 대수에서 $N$ 을 나누지 않는 소수 $\ell$ 마다 $T_\ell-1-\ell$ 을 모아 생성한 아이디얼이다. 유리수 계수 [타원곡선](elliptic-curves.md) 위에 위수 $11$ 인 유리점이 있을 수 있는지 묻는 문제는 곡선 하나를 보아서는 답할 수 없고, 그런 곡선 전체를 매개하는 모듈러 곡선의 유리점 문제가 된다. Mazur 는 Eisenstein 아이디얼로 모듈러 곡선의 Jacobi 다양체를 계산해 그런 유리점이 없음을 보이고, 가능한 비틀림군이 15 개뿐임을 증명했다.
+**Eisenstein 아이디얼(Eisenstein ideal)** 은 무게 2, 레벨 $N$ 의 Hecke 대수에서 $N$ 을 나누지 않는 소수 $\ell$ 마다 $T_\ell-1-\ell$ 을 모아 생성한 아이디얼이다. 유리수 계수 [타원곡선](elliptic-curves.md) 위에 위수 $11$ 인 유리점이 있을 수 있는지 묻는 문제는 곡선 하나를 보아서는 답할 수 없고, 그런 곡선 전체를 매개하는 모듈러 곡선의 유리점 문제가 된다. Mazur 는 Eisenstein 아이디얼로 모듈러 곡선의 [Jacobi 다양체](jacobian-variety.md)를 계산해 그런 유리점이 없음을 보이고, 가능한 비틀림군이 15 개뿐임을 증명했다.
 
 # 직관
 
@@ -20,7 +20,7 @@ $$
 
 $N=11$ 이면 [모듈러 곡선](modular-curves.md) $X_1(11)$ 의 종수가 $1$ 이고, 이 곡선이 첫 문단의 $y^2+y=x^3-x^2$ 이다. 그 유리점은 $O,P,2P,3P,4P$ 다섯 개뿐이고 모두 첨점이므로, 위수 $11$ 인 유리점을 갖는 타원곡선은 없다. $N$ 이 커지면 종수도 커져 이런 직접 계산이 되지 않는다.
 
-종수가 큰 곡선 $X$ 의 유리점은 [Jacobi 다양체](jacobian-variety.md) $J$ 로 옮겨 다룬다. 유리점 $x$ 와 기준점 $\infty$ 가 $x-\infty\in J(\mathbb Q)$ 를 주므로, $J(\mathbb Q)$ 가 유한이고 그 원소를 알면 $x$ 의 후보가 유한 개로 줄어든다. 그런데 $J(\mathbb Q)$ 가 유한인지 확인하는 일반적 방법이 없다. Mazur 는 $J$ 전체 대신 [Eisenstein 급수](eisenstein-series.md)와 합동인 부분을 잘라 낸 몫을 보고, 그 몫의 유리점이 유한임을 증명했다.
+종수가 큰 곡선 $X$ 의 유리점은 Jacobi 다양체 $J$ 로 옮겨 다룬다. 유리점 $x$ 와 기준점 $\infty$ 가 $x-\infty\in J(\mathbb Q)$ 를 주므로, $J(\mathbb Q)$ 가 유한이고 그 원소를 알면 $x$ 의 후보가 유한 개로 줄어든다. 그런데 $J(\mathbb Q)$ 가 유한인지 확인하는 일반적 방법이 없다. Mazur 는 $J$ 전체 대신 [Eisenstein 급수](eisenstein-series.md)와 합동인 부분을 잘라 낸 몫을 보고, 그 몫의 유리점이 유한임을 증명했다.
 
 # 정의
 

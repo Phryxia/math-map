@@ -65,7 +65,7 @@ $\theta=\tfrac12$ 는 차수 $2$ 를 주지만 큰 걸음에서 빠른 성분을
 
 # 활용
 
-- 열방정식의 차분법. 공간을 이산화한 [열방정식](heat-equation.md)에 θ 방법을 쓰면 $\theta=\tfrac12$ 가 [Crank–Nicolson 방법](crank-nicolson-method.md), $\theta=1$ 이 뒤 Euler 차분이다. 거친 초깃값에서 생기는 격자 진동을 줄이려고 처음 몇 걸음만 $\theta=1$ 로 하고 나머지를 $\theta=\tfrac12$ 로 하는 Rannacher 시작법(Rannacher time-stepping)이 쓰인다.[^1]
+- [열방정식](heat-equation.md)의 차분법. 공간을 이산화한 열방정식에 θ 방법을 쓰면 $\theta=\tfrac12$ 가 [Crank–Nicolson 방법](crank-nicolson-method.md), $\theta=1$ 이 뒤 Euler 차분이다. 거친 초깃값에서 생기는 격자 진동을 줄이려고 처음 몇 걸음만 $\theta=1$ 로 하고 나머지를 $\theta=\tfrac12$ 로 하는 Rannacher 시작법(Rannacher time-stepping)이 쓰인다.[^1]
 - [선형 다단계 방법](linear-multistep-methods.md)과의 관계. θ 방법은 한 걸음 선형 다단계 방법이기도 하다. A-안정인 선형 다단계 방법의 차수는 $2$ 를 넘지 못하고(Dahlquist 의 둘째 장벽, second Dahlquist barrier), 차수 $2$ 인 것 가운데 사다리꼴 규칙의 오차 상수가 가장 작다.[^2]
 
 [^1]: R. Rannacher, "Finite element solution of diffusion problems with irregular data", *Numerische Mathematik* 43 (1984), 309–327.

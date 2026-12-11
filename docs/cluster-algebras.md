@@ -101,7 +101,7 @@ $$
 
 # 활용
 
-- Grassmann 다양체의 좌표환. [Grassmann 다양체](grassmannian.md) $\mathrm{Gr}(2,n)$ 의 Plücker 좌표(Plücker coordinate) $p_{ij}$ 는 Ptolemy 관계와 같은 꼴의 Plücker 관계를 만족한다. 그래서 $\mathrm{Gr}(2,n)$ 의 동차좌표환이 $A_{n-3}$ 형 클러스터 대수에 경계 변 $p_{i,i+1}$ 을 계수로 붙인 것이다. Scott 은 일반 $\mathrm{Gr}(k,n)$ 의 좌표환에도 클러스터 구조가 있음을 보였다[^5].
+- [Grassmann 다양체](grassmannian.md)의 좌표환. Grassmann 다양체 $\mathrm{Gr}(2,n)$ 의 Plücker 좌표(Plücker coordinate) $p_{ij}$ 는 Ptolemy 관계와 같은 꼴의 Plücker 관계를 만족한다. 그래서 $\mathrm{Gr}(2,n)$ 의 동차좌표환이 $A_{n-3}$ 형 클러스터 대수에 경계 변 $p_{i,i+1}$ 을 계수로 붙인 것이다. Scott 은 일반 $\mathrm{Gr}(k,n)$ 의 좌표환에도 클러스터 구조가 있음을 보였다[^5].
 - 곡면의 좌표. [Teichmüller 공간](teichmuller-space.md)에서 구멍 난 곡면의 이상 삼각분할(ideal triangulation)마다 Penner 의 λ 길이(lambda length)가 좌표를 주고, 두 삼각분할 사이의 뒤집기에서 λ 길이가 Ptolemy 관계로 바뀐다. 곡면의 삼각분할이 클러스터를, 뒤집기가 변이를 준다.
 - [정확한 WKB](exact-wkb.md)(Wentzel–Kramers–Brillouin) 해석. 정확한 WKB 해석의 Delabaere–Dillinger–Pham 공식에서 Stokes 그래프가 바뀔 때 Voros 기호가 받는 변환이 클러스터 변이의 꼴이다.
 

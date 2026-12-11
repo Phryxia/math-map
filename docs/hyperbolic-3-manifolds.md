@@ -129,11 +129,11 @@ $$
 \mathrm{Vol}(M_{p,q})\lt\mathrm{Vol}(M),\qquad \mathrm{Vol}(M_{p,q})\longrightarrow\mathrm{Vol}(M)\quad(p^2+q^2\to\infty)
 $$
 
-이것이 Thurston 의 쌍곡 Dehn 수술 정리(hyperbolic Dehn surgery theorem)다.
+이것이 Thurston 의 쌍곡 [Dehn 수술](dehn-surgery.md) 정리(hyperbolic Dehn surgery theorem)다.
 
 cusp 를 메우면 부피가 줄고, 복잡하게 메울수록 원래 부피에 아래에서 수렴한다. $\mathcal V$ 안의 각 부피값이 그보다 큰 부피값들의 극한이 되고, 이 과정을 겹쳐 $\omega^\omega$ 가 나온다. 수술로 만드는 3 다양체 가운데 쌍곡이 아닌 것은 유한개의 예외뿐이다.
 
-강직성은 고정된 위상형에서 계량이 유일하다는 진술이고 [Dehn 수술](dehn-surgery.md)은 위상형 자체를 바꾸므로 둘은 어긋나지 않는다. 붙임 방정식으로 적으면, cusp 조건을 뺀 해의 족이 불완비 구조들의 1 복소차원 가족을 이루고 그 가운데 홀로노미가 $(p,q)$ 조건을 만족하는 이산점들이 채워진 다양체의 완비 구조다.
+강직성은 고정된 위상형에서 계량이 유일하다는 진술이고 Dehn 수술은 위상형 자체를 바꾸므로 둘은 어긋나지 않는다. 붙임 방정식으로 적으면, cusp 조건을 뺀 해의 족이 불완비 구조들의 1 복소차원 가족을 이루고 그 가운데 홀로노미가 $(p,q)$ 조건을 만족하는 이산점들이 채워진 다양체의 완비 구조다.
 
 ## 기하화 정리 안에서의 위치
 

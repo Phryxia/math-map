@@ -64,7 +64,7 @@ $$
 
 - 표본추출기의 출력 확률. 다항시간 무작위 알고리즘이 출력 $z$ 를 낼 확률은 $z$ 를 내는 무작위 비트열의 수를 $2^{\text{비트 수}}$ 로 나눈 값이고, 그 수는 #P 함수다. 그래서 고전 표본추출기의 출력 확률은 $\mathrm{BPP}^{\mathrm{NP}}$ 에서 근사된다. [보손 표본추출](boson-sampling.md)의 Aaronson–Arkhipov 정리가 이것을 쓴다.
 - 해시 기반 모형 세기. 충족가능성(satisfiability, SAT) 풀이기를 신탁 대신 쓰고, 일차식 제약을 배타적 논리합(exclusive or, XOR) 절로 논리식에 더해 참인 할당의 수를 어림하는 실용 도구들이 직관 절의 절차를 따른다[^3].
-- Markov 연쇄 표집. Jerrum–Valiant–Vazirani 정리로 근사 세기를 표본추출로 바꾸고, 표본추출은 빨리 섞이는 [Markov 연쇄](markov-chains.md)로 한다. 음 아닌 행렬의 영구식의 FPRAS 가 이 길로 얻어졌다[^4].
+- [Markov 연쇄](markov-chains.md) 표집. Jerrum–Valiant–Vazirani 정리로 근사 세기를 표본추출로 바꾸고, 표본추출은 빨리 섞이는 Markov 연쇄로 한다. 음 아닌 행렬의 영구식의 FPRAS 가 이 길로 얻어졌다[^4].
 
 [^1]: L. J. Stockmeyer, The complexity of approximate counting, *Proceedings of the 15th Annual ACM Symposium on Theory of Computing* (1983), 118–126.
 [^2]: M. R. Jerrum, L. G. Valiant, V. V. Vazirani, Random generation of combinatorial structures from a uniform distribution, *Theoretical Computer Science* 43 (1986), 169–188.

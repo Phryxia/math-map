@@ -2,7 +2,7 @@
 
 # 개요
 
-**BiCGSTAB(biconjugate gradient stabilized method)** 은 대칭이 아닌 행렬의 연립방정식 $Ax=b$ 를 전치 $A^{\mathsf T}$ 없이 짧은 점화식으로 푸는 반복법이다. 유체 계산의 Newton 법처럼 행렬이 "벡터 $v$ 를 넣으면 $Av$ 를 내는 함수" 로만 주어지면, [쌍공액기울기법](biconjugate-gradient.md)이 걸음마다 쓰는 $A^{\mathsf T}$ 와의 곱을 계산할 수 없다. BiCGSTAB 은 쌍공액기울기법의 계수를 $A$ 와의 곱만으로 다시 계산하고, 걸음마다 잔차를 한 번 더 줄이는 곱을 붙인다.
+**BiCGSTAB(biconjugate gradient stabilized method)** 은 대칭이 아닌 행렬의 연립방정식 $Ax=b$ 를 전치 $A^{\mathsf T}$ 없이 짧은 점화식으로 푸는 반복법이다. 유체 계산의 [Newton 법](newton-method.md)처럼 행렬이 "벡터 $v$ 를 넣으면 $Av$ 를 내는 함수" 로만 주어지면, [쌍공액기울기법](biconjugate-gradient.md)이 걸음마다 쓰는 $A^{\mathsf T}$ 와의 곱을 계산할 수 없다. BiCGSTAB 은 쌍공액기울기법의 계수를 $A$ 와의 곱만으로 다시 계산하고, 걸음마다 잔차를 한 번 더 줄이는 곱을 붙인다.
 
 # 직관
 
@@ -132,7 +132,7 @@ $$
 # 활용
 
 - 전처리한 비대칭 희소 계. 이류-확산 방정식(advection–diffusion equation)을 이산화한 계를 [불완전 LU 분해](incomplete-lu.md) $M$ 으로 [전처리](preconditioning.md)하고 $AM^{-1}y=b$ 에 BiCGSTAB 을 쓴 뒤 $x=M^{-1}y$ 로 되찾는다. 걸음마다 $M^{-1}$ 을 두 번 적용하고 $M^{-\mathsf T}$ 는 쓰지 않는다.
-- [행렬 없는 Newton–Krylov 방법](newton-krylov-methods.md)(Jacobian-free Newton–Krylov method). [Newton 법](newton-method.md)의 각 걸음에서 [Jacobi 행렬](jacobian-matrix.md) $J$ 와의 곱을 차분 $(F(x+\varepsilon v)-F(x))/\varepsilon$ 으로 계산하면 $J^{\mathsf T}$ 와의 곱은 얻을 수 없다. 이 선형계를 GMRES 나 BiCGSTAB 으로 푼다.
+- [행렬 없는 Newton–Krylov 방법](newton-krylov-methods.md)(Jacobian-free Newton–Krylov method). Newton 법의 각 걸음에서 [Jacobi 행렬](jacobian-matrix.md) $J$ 와의 곱을 차분 $(F(x+\varepsilon v)-F(x))/\varepsilon$ 으로 계산하면 $J^{\mathsf T}$ 와의 곱은 얻을 수 없다. 이 선형계를 GMRES 나 BiCGSTAB 으로 푼다.
 - 격자 양자 색역학(lattice quantum chromodynamics)의 Wilson–Dirac 작용소 계. 행렬이 비대칭이고 크기가 커서, 저장량이 일정한 BiCGSTAB 이 쓰인다.
 
 [^1]: H. A. van der Vorst, "Bi-CGSTAB: A fast and smoothly converging variant of Bi-CG for the solution of nonsymmetric linear systems", *SIAM Journal on Scientific and Statistical Computing* 13 (1992), 631–644.

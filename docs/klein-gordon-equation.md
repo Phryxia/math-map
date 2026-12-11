@@ -50,16 +50,16 @@ $m=0$ 이면 $J_0(0)=1$ 이어서 d'Alembert 공식이 된다. $m\gt 0$ 이면 �
 
 ## 분산 감쇠
 
-처음 값이 매끄럽고 빨리 줄어들면 해의 최댓값은 $t\to\infty$ 에서 $t^{-n/2}$ 의 상수배로 줄어든다. $m=0$ 인 파동방정식에서는 $t^{-(n-1)/2}$ 이므로 질량이 있으면 더 빨리 줄어든다. [Strichartz 추정](strichartz-estimates.md)이 이 감쇠에서 Schrödinger 방정식과 같은 논법으로 나온다[^1].
+처음 값이 매끄럽고 빨리 줄어들면 해의 최댓값은 $t\to\infty$ 에서 $t^{-n/2}$ 의 상수배로 줄어든다. $m=0$ 인 파동방정식에서는 $t^{-(n-1)/2}$ 이므로 질량이 있으면 더 빨리 줄어든다. [Strichartz 추정](strichartz-estimates.md)이 이 감쇠에서 [Schrödinger 방정식](schrodinger-equation.md)과 같은 논법으로 나온다[^1].
 
 ## 비상대론 극한
 
-$u=e^{-imt}\psi$ 로 두고 넣으면 $\psi_{tt}-2im\psi_t-\Delta\psi=0$ 이다. $m$ 이 크고 $\psi$ 가 천천히 변해 $\psi_{tt}$ 를 무시할 수 있으면 $i\psi_t=-\frac{1}{2m}\Delta\psi$ 가 남고, 이것은 [Schrödinger 방정식](schrodinger-equation.md)이다.
+$u=e^{-imt}\psi$ 로 두고 넣으면 $\psi_{tt}-2im\psi_t-\Delta\psi=0$ 이다. $m$ 이 크고 $\psi$ 가 천천히 변해 $\psi_{tt}$ 를 무시할 수 있으면 $i\psi_t=-\frac{1}{2m}\Delta\psi$ 가 남고, 이것은 Schrödinger 방정식이다.
 
 # 활용
 
 - 상대론적 양자역학. 에너지와 운동량의 관계 $E^2=\vert p\vert^2+m^2$ 에서 $E$ 를 $i\partial_t$, $p$ 를 $-i\nabla$ 로 바꾸면 이 방정식이 나온다. Klein, Gordon, Fock 이 1926 년에 제안했고, 스핀이 없는 입자의 장을 적는다[^2].
-- sine-Gordon 방정식의 선형화. [sine-Gordon 방정식](sine-gordon-equation.md) $u_{tt}-u_{xx}+\sin u=0$ 에서 $\sin u$ 를 $u$ 로 바꾸면 $m=1$ 인 Klein–Gordon 방정식이다.
+- [sine-Gordon 방정식](sine-gordon-equation.md)의 선형화. sine-Gordon 방정식 $u_{tt}-u_{xx}+\sin u=0$ 에서 $\sin u$ 를 $u$ 로 바꾸면 $m=1$ 인 Klein–Gordon 방정식이다.
 - 비선형 방정식의 장시간 거동. Morawetz 가 처음 시공간 적분 추정을 만든 것은 비선형 Klein–Gordon 방정식의 감쇠를 보이기 위해서였고, 이것이 [Morawetz 추정](morawetz-estimates.md)이다.
 
 [^1]: T. Tao, *Nonlinear Dispersive Equations: Local and Global Analysis*, CBMS Regional Conference Series in Mathematics 106, American Mathematical Society, 2006, 2 장.

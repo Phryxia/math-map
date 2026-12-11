@@ -93,7 +93,7 @@ $$
 # 활용
 
 - 최적 Hankel 노름 모형 축소. 안정한 이산시간계의 Hankel 행렬의 특이값이 [균형 절단](balanced-truncation.md)의 Hankel 특이값이다. Adamyan–Arov–Krein 정리는 균형 절단 문서의 하한 $\sigma_{r+1}$ 을 이루는 차수 $r$ 근사가 Hankel 노름에서 존재함을 주고, Glover 는 이것을 상태공간 공식으로 계산했다.
-- H∞ 제어의 모형 맞춤. [H∞ 제어](h-infinity-control.md)에서 오차 전달함수를 $T_1-T_2QT_3$ 꼴로 쓰고 안정한 $Q$ 를 고르는 문제는 내부·외부 인수분해로 $\Vert\varphi-h\Vert\_\infty$ 를 최소화하는 Nehari 문제로 바뀐다.
+- [H∞ 제어](h-infinity-control.md)의 모형 맞춤. H∞ 제어에서 오차 전달함수를 $T_1-T_2QT_3$ 꼴로 쓰고 안정한 $Q$ 를 고르는 문제는 내부·외부 인수분해로 $\Vert\varphi-h\Vert\_\infty$ 를 최소화하는 Nehari 문제로 바뀐다.
 - [Nevanlinna–Pick 보간](nevanlinna-pick-interpolation.md). 점 $\zeta_1,\dots,\zeta_n$ 에서 값을 정한 함수 하나를 그 점들에서 $0$ 인 [Blaschke 곱](blaschke-products.md)으로 나눈 기호의 Nehari 문제가 보간 문제의 최소 노름이고, Pick 행렬의 양의 준정부호성이 $\Vert H_\varphi\Vert\le 1$ 과 같다.
 - 유계 평균 진동 함수. $H_\varphi$ 가 유계인 것은 $\varphi$ 의 음의 계수 부분이 BMO(bounded mean oscillation) 공간에 속하는 것과 동치이고, 이것은 Nehari 정리와 Fefferman 의 $H^1$–BMO 쌍대성으로 증명된다.
 

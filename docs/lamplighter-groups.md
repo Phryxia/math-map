@@ -57,7 +57,7 @@ Baumslag 은 화환곱 $L\wr H$ 가 유한 표시를 갖는 것이 $L$, $H$ 가 
 # 활용
 
 - 성질의 분리. 지수 증가를 하는 순종군, 순종군인데 Poisson 경계가 한 점이 아닌 걷기를 갖는 군의 예가 모두 등불지기 군이다. 증가, 순종성, 경계가 서로 다른 성질임을 이 군으로 확인한다.
-- Cayley 그래프. 생성원 $\lbrace t,ta\rbrace$ 에 대한 $\mathbb Z/2\wr\mathbb Z$ 의 [Cayley 그래프](cayley-graphs.md)는 차수 $3$ 인 두 정칙 나무의 높이를 맞춘 곱, 곧 Diestel–Leader 그래프 $\mathrm{DL}(2,2)$ 다.
+- [Cayley 그래프](cayley-graphs.md). 생성원 $\lbrace t,ta\rbrace$ 에 대한 $\mathbb Z/2\wr\mathbb Z$ 의 Cayley 그래프는 차수 $3$ 인 두 정칙 나무의 높이를 맞춘 곱, 곧 Diestel–Leader 그래프 $\mathrm{DL}(2,2)$ 다.
 - 스펙트럼. Grigorchuk 와 Żuk 은 등불지기 군의 한 Cayley 그래프에서 전이 작용소의 스펙트럼 측도가 점 질량만으로 되어 있음을 보였고, 이것이 $L^2$ Betti 수에 관한 Atiyah 추측의 반례로 이어졌다[^3].
 
 [^1]: G. Baumslag, *Wreath products and finitely presented groups*, Mathematische Zeitschrift 75 (1961), 22–28.

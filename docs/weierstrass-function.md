@@ -86,7 +86,7 @@ $$
 
 - 연속과 미분의 관계. [연속함수](continuity.md)는 미분 가능한 점이 하나도 없을 수 있으므로, 미분 가능성은 연속성에 붙는 추가 조건이다.
 - 항별 미분의 실패. 부분합은 모두 매끄럽고 균등수렴하지만 극한은 미분 가능하지 않다. 균등수렴이 도함수의 수렴을 보장하지 않는다는 것의 극단적인 예다.
-- Brown 운동. [Brown 운동](brownian-motion.md)의 경로는 거의 확실히 어디서도 미분 가능하지 않고, 지수가 $1/2$ 보다 작은 Hölder 조건을 만족한다. Weierstrass 함수는 같은 성질을 확률 없이 가진다.
+- [Brown 운동](brownian-motion.md). Brown 운동의 경로는 거의 확실히 어디서도 미분 가능하지 않고, 지수가 $1/2$ 보다 작은 Hölder 조건을 만족한다. Weierstrass 함수는 같은 성질을 확률 없이 가진다.
 - 프랙탈 곡선. 그래프의 일부를 가로로 $1/b$ 배, 세로로 $a$ 배 줄이면 다시 비슷한 그래프가 나오므로, 차원이 $1$ 보다 큰 곡선의 표준 예로 쓰인다.
 
 [^1]: K. Weierstrass, 1872 년 7 월 18 일 Berlin 학술원 강연. P. du Bois-Reymond, "Versuch einer Classification der willkürlichen Functionen reeller Argumente nach ihren Aenderungen in den kleinsten Intervallen", Journal für die reine und angewandte Mathematik 79 (1875), 21–37 에 처음 실렸다.

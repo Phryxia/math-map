@@ -80,7 +80,7 @@ $X$ 가 체 $k$ 위에 정의되어 있으면 $H^i(X_{\bar k},\mathbb Q_\ell)$ �
 # 활용
 
 - Weil 추측의 증명. 유한체 위 다양체의 점 개수를 위 자취 공식으로 Frobenius 의 대각합으로 쓰고, 유한성과 쌍대성으로 zeta 함수의 유리성과 함수방정식을 얻는다. Grothendieck 이 이 부분을 증명했고 Deligne 이 고윳값의 크기를 증명했다.[^2]
-- Galois 표현의 구성. [모듈러 곡선](modular-curves.md)과 [Shimura 다양체](shimura-varieties.md)의 $\ell$ 진 코호몰로지에서 자기동형 형식에 붙는 [Galois 표현](galois-representations.md)이 만들어진다. 모듈러성 정리(modularity theorem)와 [Langlands 강령](langlands-program.md)은 이 표현과 자기동형 형식을 대응시킨다.
+- [Galois 표현](galois-representations.md)의 구성. [모듈러 곡선](modular-curves.md)과 [Shimura 다양체](shimura-varieties.md)의 $\ell$ 진 코호몰로지에서 자기동형 형식에 붙는 Galois 표현이 만들어진다. 모듈러성 정리(modularity theorem)와 [Langlands 강령](langlands-program.md)은 이 표현과 자기동형 형식을 대응시킨다.
 - [대수적 K 이론](algebraic-k-theory.md)의 계산. $K$ 군을 에탈 코호몰로지와 비교하는 Quillen–Lichtenbaum 추측(Quillen–Lichtenbaum conjecture)이 Voevodsky 의 모티브 코호몰로지(motivic cohomology) 작업으로 증명되었고, 유한체와 수체의 $K$ 군 계산이 이 비교를 쓴다.[^3]
 
 [^1]: M. Artin, A. Grothendieck, J.-L. Verdier, *Théorie des topos et cohomologie étale des schémas* (SGA 4), Lecture Notes in Math. 269, 270, 305, Springer (1972–73). 교과서 서술은 J. Milne, *Étale Cohomology*, Princeton (1980) 3 장이다.

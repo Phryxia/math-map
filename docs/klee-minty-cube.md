@@ -52,7 +52,7 @@ Dantzig 규칙의 단체법은 원점에서 시작해 $2^n$ 개의 꼭짓점을 
 
 ## 다른 피벗 규칙
 
-목적값의 증가가 가장 큰 변수를 고르는 규칙과 첨자가 가장 작은 변수를 고르는 Bland 규칙에도 입방체를 다르게 찌그러뜨린 지수 하한 예가 있다. 가장 적게 쓰인 변수를 고르는 Zadeh 규칙에는 Friedmann 이 2011 년에 지수함수보다 느리고 다항식보다 빠른 하한을 주었다. 피벗 횟수가 다항식으로 유계인 피벗 규칙이 존재하는지는 다항 Hirsch 추측(polynomial Hirsch conjecture)과 함께 열린 문제로 남아 있다[^2].
+목적값의 증가가 가장 큰 변수를 고르는 규칙과 첨자가 가장 작은 변수를 고르는 Bland 규칙에도 입방체를 다르게 찌그러뜨린 지수 하한 예가 있다. 가장 적게 쓰인 변수를 고르는 Zadeh 규칙에는 Friedmann 이 2011 년에 지수함수보다 느리고 다항식보다 빠른 하한을 주었다. 피벗 횟수가 다항식으로 유계인 피벗 규칙이 존재하는지는 다항 [Hirsch 추측](hirsch-conjecture.md)(polynomial Hirsch conjecture)과 함께 열린 문제로 남아 있다[^2].
 
 ## 다항 시간 알고리즘과의 관계
 
@@ -61,7 +61,7 @@ Dantzig 규칙의 단체법은 원점에서 시작해 $2^n$ 개의 꼭짓점을 
 # 활용
 
 - [단체법](simplex-method.md)의 피벗 규칙을 비교할 때 최악의 경우를 보이는 표준 예다.
-- [Hirsch 추측](hirsch-conjecture.md)과의 구별. Klee–Minty 입방체의 그래프 지름은 $n$ 이므로, 지수 번의 피벗은 다면체의 지름이 아니라 피벗 규칙이 경로를 고르는 방식에서 나온다.
+- Hirsch 추측과의 구별. Klee–Minty 입방체의 그래프 지름은 $n$ 이므로, 지수 번의 피벗은 다면체의 지름이 아니라 피벗 규칙이 경로를 고르는 방식에서 나온다.
 - 내점법의 중심 경로에도 Klee–Minty 꼴의 찌그러뜨림으로 반복 횟수를 늘리는 예(Deza–Nematollahi–Terlaky 2008)가 있다.
 
 [^1]: V. Klee and G. J. Minty, "How good is the simplex algorithm?", in *Inequalities III*, Academic Press, 1972, 159–175.

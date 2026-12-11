@@ -33,7 +33,7 @@ $n=25$ 이면 $24=2^3\cdot 3$ 이고, $a=7$ 에서 $7^3\equiv 18$, $18^2\equiv 2
 3. $x$ 를 많아야 $s-1$ 번 제곱하며, $-1$ 이 나오면 "소수일 수 있다" 로 끝낸다.
 4. 끝까지 $-1$ 이 나오지 않으면 "합성수" 다.
 
-밑 하나로 이 절차를 한 번 돌리는 것이 Miller–Rabin 판정이고, 보통 무작위 밑으로 $k$ 번 되풀이한다. G. L. Miller 가 1976 년에 일반화 Riemann 가설 아래의 결정론적 판정으로 제안했고, M. O. Rabin 이 1980 년에 무작위 밑을 쓰는 확률적 판정으로 바꿨다.[^1][^2]
+밑 하나로 이 절차를 한 번 돌리는 것이 Miller–Rabin 판정이고, 보통 무작위 밑으로 $k$ 번 되풀이한다. G. L. Miller 가 1976 년에 일반화 [Riemann 가설](riemann-hypothesis.md) 아래의 결정론적 판정으로 제안했고, M. O. Rabin 이 1980 년에 무작위 밑을 쓰는 확률적 판정으로 바꿨다.[^1][^2]
 
 ```typescript
 function modPow(a: bigint, e: bigint, n: bigint): bigint {
@@ -84,7 +84,7 @@ Carmichael 수 $561$ 은 Fermat 판정을 모든 서로소인 밑에서 통과�
 
 ## 결정론적 판정
 
-일반화 [Riemann 가설](riemann-hypothesis.md)(generalized Riemann hypothesis)이 성립하면 홀수 합성수 $n$ 은 $2(\ln n)^2$ 이하의 증인을 갖는다[^4].
+일반화 Riemann 가설(generalized Riemann hypothesis)이 성립하면 홀수 합성수 $n$ 은 $2(\ln n)^2$ 이하의 증인을 갖는다[^4].
 
 그러므로 일반화된 Riemann 가설 아래에서는 $a\le 2(\ln n)^2$ 인 밑을 모두 시험하는 것이 결정론적 다항시간 판정이다. 고정된 범위에서는 계산으로 확인한 밑의 집합이 있다. 처음 열두 개 소수 $2,3,5,\dots,37$ 을 밑으로 쓰면 $3.18\times 10^{23}$ 미만, 따라서 $2^{64}$ 미만의 모든 $n$ 이 정확히 판정된다[^5].
 

@@ -41,7 +41,7 @@ $D$ 에 내적을 주고 두 점 사이 수평 곡선의 길이의 하한을 **�
 # 활용
 
 - 비홀로노믹 제어. [Brockett 조건](brockett-condition.md) 문서의 비홀로노믹 적분기가 직관 절의 계다. 이 정리로 이 계는 가제어이지만, Brockett 조건을 어겨 매끄러운 되먹임으로는 원점에 안정화되지 않는다.
-- Hörmander 정리. [Hörmander 정리](hormander-theorem.md)는 같은 괄호 조건에서 작용소 $\sum_iX_i^2$ 가 저타원임을 준다. 괄호 생성 분포 위의 [Brown 운동](brownian-motion.md)은 매끄러운 밀도를 갖고 모든 점의 근방에 양의 확률로 닿는다.
+- [Hörmander 정리](hormander-theorem.md). Hörmander 정리는 같은 괄호 조건에서 작용소 $\sum_iX_i^2$ 가 저타원임을 준다. 괄호 생성 분포 위의 [Brown 운동](brownian-motion.md)은 매끄러운 밀도를 갖고 모든 점의 근방에 양의 확률로 닿는다.
 - [Heisenberg 군](heisenberg-group.md). 직관 절의 공간에 괄호와 맞는 곱셈을 주면 Heisenberg 군이고, 그 위의 부분 Riemann 거리가 가장 간단한 Carnot–Carathéodory 거리(Carnot–Carathéodory distance)다.
 
 [^1]: A. Agrachev, D. Barilari, U. Boscain, *A Comprehensive Introduction to Sub-Riemannian Geometry*, Cambridge University Press (2020), 3장.

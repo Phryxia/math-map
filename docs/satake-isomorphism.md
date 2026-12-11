@@ -216,13 +216,13 @@ $h_m(\alpha,\beta)$ 가 $p^{-m/2}T_{p^m}$ 의 고윳값이다. 명시적 상의 
 
 ## Langlands 대응
 
-[Langlands 강령](langlands-program.md)은 자기동형 표현 $\pi$ 와 Galois 표현 $\rho$ 의 대응을 주장한다. $\mathrm{GL}\_n$ 에서는 $\overline{\mathbb Q}\_\ell\cong\mathbb C$ 를 고정하고, 거의 모든 자리 $v$ 에서 Satake 매개변수와 Frobenius 켤레류가 같은 것을 대응이라 정의한다.
+[Langlands 강령](langlands-program.md)은 자기동형 표현 $\pi$ 와 [Galois 표현](galois-representations.md) $\rho$ 의 대응을 주장한다. $\mathrm{GL}\_n$ 에서는 $\overline{\mathbb Q}\_\ell\cong\mathbb C$ 를 고정하고, 거의 모든 자리 $v$ 에서 Satake 매개변수와 Frobenius 켤레류가 같은 것을 대응이라 정의한다.
 
 $$
 A_{\pi_v}=\rho(\mathrm{Frob}\_v)\quad\text{in }\mathrm{GL}\_n(\mathbb C)/\text{켤레}
 $$
 
-[Galois 표현](galois-representations.md)과 [모듈러 형식](modular-forms.md)의 관계에서 $a_p=\mathrm{tr}\thinspace\rho(\mathrm{Frob}\_p)$ 가 $n=2$ 의 경우다. Jacquet–Shalika 의 강한 중복도 1 정리(strong multiplicity one theorem)에 따라 $\mathrm{GL}\_n$ 의 첨점 자기동형 표현은 거의 모든 자리의 Satake 매개변수로 결정된다.
+Galois 표현과 [모듈러 형식](modular-forms.md)의 관계에서 $a_p=\mathrm{tr}\thinspace\rho(\mathrm{Frob}\_p)$ 가 $n=2$ 의 경우다. Jacquet–Shalika 의 강한 중복도 1 정리(strong multiplicity one theorem)에 따라 $\mathrm{GL}\_n$ 의 첨점 자기동형 표현은 거의 모든 자리의 Satake 매개변수로 결정된다.
 
 ## 함수성
 

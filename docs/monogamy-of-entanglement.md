@@ -63,7 +63,7 @@ $$
 # 활용
 
 - 양자 키 분배의 안전성. 앨리스와 밥의 쌍이 $\vert\Phi^+\rangle$ 에 가까우면 일부일처성에 따라 도청자의 큐비트와는 거의 얽혀 있지 않다. [양자 키 분배](quantum-key-distribution.md)의 얽힘 기반 안전성 증명이 이 사실을 쓴다.
-- Bell 부등식. [Bell 부등식](bell-inequality.md)의 CHSH(Clauser–Horne–Shimony–Holt) 값에도 같은 꼴의 제약이 있어, $A$ 가 $B$ 와 $2$ 를 넘는 값을 내면 $C$ 와는 $2$ 를 넘지 못한다.
+- [Bell 부등식](bell-inequality.md). Bell 부등식의 CHSH(Clauser–Horne–Shimony–Holt) 값에도 같은 꼴의 제약이 있어, $A$ 가 $B$ 와 $2$ 를 넘는 값을 내면 $C$ 와는 $2$ 를 넘지 못한다.
 - 얽힘 정제. [얽힘 정제](entanglement-distillation.md)로 깨끗한 쌍을 얻으면 그 쌍은 환경과 얽혀 있지 않으므로, 정제는 환경과의 상관을 끊는 절차이기도 하다.
 
 [^1]: W. K. Wootters, Entanglement of formation of an arbitrary state of two qubits, *Physical Review Letters* 80 (1998), 2245–2248.

@@ -2,7 +2,7 @@
 
 # 개요
 
-**Calabi 추측(Calabi conjecture)** 은 콤팩트 Kähler 다양체에서 Ricci 곡률을 첫 Chern 류의 대표 형식 아무것으로나 정해 줄 수 있고, 그런 Kähler 계량이 Kähler 류마다 하나뿐이라는 정리다. 1954 년에 Calabi 가 제안했고 1978 년에 Yau 가 증명했다. 곡면에서 Gauss 곡률을 원하는 함수로 바꾸려면 계량을 바꿔야 하고, 계량의 변화가 곡률을 어떻게 바꾸는지는 편미분방정식으로 적힌다. Calabi 추측은 Kähler 계량의 변화를 함수 하나로 적어 그 방정식을 복소 [Monge–Ampère 방정식](monge-ampere-equation.md)으로 바꾸고, 그 방정식의 해의 존재와 유일성으로 답한다.
+**Calabi 추측(Calabi conjecture)** 은 콤팩트 [Kähler 다양체](kahler-manifolds.md)에서 Ricci 곡률을 첫 Chern 류의 대표 형식 아무것으로나 정해 줄 수 있고, 그런 Kähler 계량이 Kähler 류마다 하나뿐이라는 정리다. 1954 년에 Calabi 가 제안했고 1978 년에 Yau 가 증명했다. 곡면에서 Gauss 곡률을 원하는 함수로 바꾸려면 계량을 바꿔야 하고, 계량의 변화가 곡률을 어떻게 바꾸는지는 편미분방정식으로 적힌다. Calabi 추측은 Kähler 계량의 변화를 함수 하나로 적어 그 방정식을 복소 [Monge–Ampère 방정식](monge-ampere-equation.md)으로 바꾸고, 그 방정식의 해의 존재와 유일성으로 답한다.
 
 # 직관
 
@@ -14,7 +14,7 @@ Ricci 형식은 넓이 형식의 로그의 $i\partial\bar\partial$ 로 적히므
 
 ## Ricci 형식과 첫 Chern 류
 
-[Kähler 다양체](kahler-manifolds.md) $M$ 의 Kähler 형식을 국소 좌표에서 $\omega=i\sum g\_{j\bar k}\thinspace dz_j\wedge d\bar z_k$ 로 쓸 때
+Kähler 다양체 $M$ 의 Kähler 형식을 국소 좌표에서 $\omega=i\sum g\_{j\bar k}\thinspace dz_j\wedge d\bar z_k$ 로 쓸 때
 
 $$
 \mathrm{Ric}(\omega)=-i\partial\bar\partial\log\det(g\_{j\bar k})

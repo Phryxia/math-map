@@ -54,7 +54,7 @@ $\dim Y=2$ 이면 이 동형이 성립하지 않는다. $\mathbb P^3$ 의 이차
 
 # 활용
 
-- Fano 다양체의 Picard 수. $\mathbb P^4$ 의 매끄러운 삼차와 사차 초곡면은 Grothendieck–Lefschetz 정리로 $\mathrm{Pic}=\mathbb Z$ 이므로 [Fano 다양체](fano-varieties.md) 분류 표의 Picard 수 $1$ 인 족에 든다.
+- [Fano 다양체](fano-varieties.md)의 Picard 수. $\mathbb P^4$ 의 매끄러운 삼차와 사차 초곡면은 Grothendieck–Lefschetz 정리로 $\mathrm{Pic}=\mathbb Z$ 이므로 Fano 다양체 분류 표의 Picard 수 $1$ 인 족에 든다.
 - Hodge 이론적 증명. [Kodaira 소멸 정리](kodaira-vanishing-theorem.md)의 Akizuki–Nakano 판본으로 $H^q(X,\Omega^p)\to H^q(Y,\Omega^p\_Y)$ 가 $p+q\le n-2$ 에서 동형임을 보이면, Hodge 분해로 복소계수 판본이 나온다.
 - Lefschetz 연필과 소멸 사이클. 초평면 단면을 한 매개변수로 움직이면 특이한 단면에서 [소멸 사이클](vanishing-cycles.md)이 나타나고, 가운데 차수의 코호몰로지가 이 사이클들로 생성된다. [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md)은 에탈 코호몰로지에서 같은 구조를 쓴다.
 - 기본군의 계산. 고차원 다양체의 기본군을 충분히 일반적인 곡면 단면의 기본군으로 줄여 계산한다. 평면곡선의 여집합에 대한 Zariski–van Kampen 방법이 이 판본을 쓴다.

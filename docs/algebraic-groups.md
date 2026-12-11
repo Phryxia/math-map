@@ -80,11 +80,11 @@ $G^\circ$ 는 유한 지표의 닫힌 정규 부분군이고 $G/G^\circ$ 는 유
 
 ## 근계 데이터
 
-$G$ 를 연결 환원적군, $T\le G$ 를 극대 원환면이라 한다. 지표 격자 $X^\ast(T)=\mathrm{Hom}(T,\mathbb G\_m)$ 은 $\mathbb Z^r$ 과 동형이다. $T$ 가 Lie 대수 $\mathfrak g$ 에 수반작용으로 작용할 때 나타나는 $0$ 이 아닌 무게를 **근**이라 하고 그 집합을 $\Phi\subseteq X^\ast(T)$ 라 한다. $\Phi$ 는 근계이고 그 [Weyl 군](weyl-groups.md)은 $W=N_G(T)/T$ 와 일치한다.
+$G$ 를 연결 환원적군, $T\le G$ 를 극대 원환면이라 한다. 지표 격자 $X^\ast(T)=\mathrm{Hom}(T,\mathbb G\_m)$ 은 $\mathbb Z^r$ 과 동형이다. $T$ 가 [Lie 대수](lie-algebras.md) $\mathfrak g$ 에 수반작용으로 작용할 때 나타나는 $0$ 이 아닌 무게를 **근**이라 하고 그 집합을 $\Phi\subseteq X^\ast(T)$ 라 한다. $\Phi$ 는 근계이고 그 [Weyl 군](weyl-groups.md)은 $W=N_G(T)/T$ 와 일치한다.
 
 **정리(Chevalley).** 대수적으로 닫힌 체 위의 연결 반단순군은 근계 데이터 $(X^\ast(T),\Phi,X\_\ast(T),\Phi^\vee)$ 로 동형까지 결정된다. 단순 반단순군의 근계는 $A\_n$, $B\_n$, $C\_n$, $D\_n$, $E\_6$, $E\_7$, $E\_8$, $F\_4$, $G\_2$ 뿐이다.[^3]
 
-분류 목록은 복소 단순 [Lie 대수](lie-algebras.md)의 목록과 같다. 표수에 무관하게 같은 목록이 나오는 것이 대수군 쪽 분류의 내용이고, 각 근계에 대응하는 군을 $\mathbb Z$ 위에서 세울 수 있다.
+분류 목록은 복소 단순 Lie 대수의 목록과 같다. 표수에 무관하게 같은 목록이 나오는 것이 대수군 쪽 분류의 내용이고, 각 근계에 대응하는 군을 $\mathbb Z$ 위에서 세울 수 있다.
 
 ## Bruhat 분해
 

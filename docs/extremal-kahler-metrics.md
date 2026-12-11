@@ -77,7 +77,7 @@ Donaldson 은 $\mathrm{Cal}$ 의 하한이 시험 배치의 Donaldson–Futaki �
 # 활용
 
 - 토릭 곡면. 토릭 곡면에서는 극값 계량의 스칼라 곡률이 운동량 다각형 위의 아핀 함수다. Donaldson 은 토릭 곡면에서 cscK 계량의 존재를 다각형 위의 볼록 함수에 대한 부등식으로 판정했다.
-- Kähler–Ricci 솔리톤. [Fano 다양체](fano-varieties.md)에서 Kähler–Einstein 계량이 없을 때 쓰는 [Kähler–Ricci 솔리톤](kahler-ricci-solitons.md)은 극값 계량과 같은 이유로, 곧 정칙 벡터장의 방해를 흡수하려고 도입된다.
+- [Kähler–Ricci 솔리톤](kahler-ricci-solitons.md). [Fano 다양체](fano-varieties.md)에서 Kähler–Einstein 계량이 없을 때 쓰는 Kähler–Ricci 솔리톤은 극값 계량과 같은 이유로, 곧 정칙 벡터장의 방해를 흡수하려고 도입된다.
 
 [^1]: E. Calabi, "Extremal Kähler metrics", *Seminar on Differential Geometry*, Annals of Mathematics Studies 102, Princeton University Press, 1982, 259–290.
 [^2]: G. Székelyhidi, *An Introduction to Extremal Kähler Metrics*, Graduate Studies in Mathematics 152, American Mathematical Society, 2014, 3 장과 4 장.

@@ -52,7 +52,7 @@ $$\ell(r)\le\sqrt{\frac{2\pi A}{\log(1/\delta)}}$$
 
 # 활용
 
-- Dirichlet 문제의 이전. Jordan 영역의 [Dirichlet 문제](dirichlet-problem.md)는 $f$ 가 경계끼리의 위상동형이므로 원판의 Poisson 적분으로 풀린다.
+- [Dirichlet 문제](dirichlet-problem.md)의 이전. Jordan 영역의 Dirichlet 문제는 $f$ 가 경계끼리의 위상동형이므로 원판의 Poisson 적분으로 풀린다.
 - [조화 측도](harmonic-measure.md). Jordan 영역의 조화 측도는 원판 경계의 길이 측도를 $f$ 로 옮긴 것이고, 이 기술은 경계까지의 연장이 있어야 쓸 수 있다.
 - 복소 동역학. 다항식의 [Julia 집합](julia-set.md)이 국소 연결이면 바깥 영역의 Riemann 사상이 경계까지 연속이라 바깥 반직선이 모두 Julia 집합의 점에 닿는다. [Mandelbrot 집합](mandelbrot-set.md)의 국소 연결성 추측(Mandelbrot locally connected conjecture, MLC)이 이 꼴의 물음이다.
 - [Schwarz–Christoffel 공식](schwarz-christoffel-formula.md). 다각형의 경계는 Jordan 곡선이므로 사상이 꼭짓점까지 늘어나고, 원상 꼭짓점 $x\_k$ 가 정의된다.

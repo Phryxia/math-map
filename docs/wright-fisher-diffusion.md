@@ -2,7 +2,7 @@
 
 # 개요
 
-**Wright–Fisher 확산(Wright–Fisher diffusion)** 은 큰 집단에서 한 유전자형의 빈도가 우연과 선택으로 오르내리는 것을 연속시간, 연속값으로 나타낸 확률미분방정식이다. 유전자 $1000$ 개로 된 집단에서 빈도가 $0.1$ 인 유전자형이 세대마다 1% 더 많은 자손을 남긴다. 이 유전자형이 집단 전체로 퍼질 확률은 상태가 $1001$ 개인 [Markov 연쇄](markov-chains.md)의 흡수 확률이라 손으로 계산할 수 없다.
+**Wright–Fisher 확산(Wright–Fisher diffusion)** 은 큰 집단에서 한 유전자형의 빈도가 우연과 선택으로 오르내리는 것을 연속시간, 연속값으로 나타낸 [확률미분방정식](stochastic-differential-equations.md)이다. 유전자 $1000$ 개로 된 집단에서 빈도가 $0.1$ 인 유전자형이 세대마다 1% 더 많은 자손을 남긴다. 이 유전자형이 집단 전체로 퍼질 확률은 상태가 $1001$ 개인 [Markov 연쇄](markov-chains.md)의 흡수 확률이라 손으로 계산할 수 없다.
 
 Wright–Fisher 확산은 세대마다의 작은 변화를 평균과 분산 두 수로 줄여, 이 확률을 [상미분방정식](ordinary-differential-equations.md) 하나의 해로 구한다.
 
@@ -28,7 +28,7 @@ $$
 
 ## Wright–Fisher 확산
 
-$\sigma\in\mathbb R$ 일 때 $\lbrack 0,1\rbrack$ 위의 다음 [확률미분방정식](stochastic-differential-equations.md)의 해 $p_t$ 를 **Wright–Fisher 확산** 이라 한다[^1]. $B_t$ 는 [Brown 운동](brownian-motion.md)이다.
+$\sigma\in\mathbb R$ 일 때 $\lbrack 0,1\rbrack$ 위의 다음 확률미분방정식의 해 $p_t$ 를 **Wright–Fisher 확산** 이라 한다[^1]. $B_t$ 는 [Brown 운동](brownian-motion.md)이다.
 
 $$
 dp_t=\sigma p_t(1-p_t)\thinspace dt+\sqrt{p_t(1-p_t)}\thinspace dB_t

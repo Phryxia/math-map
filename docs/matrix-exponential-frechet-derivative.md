@@ -92,7 +92,7 @@ $$
 
 # 활용
 
-- 연속시간 Markov 연쇄의 추정. 전이행렬 $P(t)=e^{tQ}$ 의 생성행렬 $Q$ 가 모수 $\theta$ 에 달려 있으면 $\partial P/\partial\theta=L(tQ,t\thinspace\partial Q/\partial\theta)$ 이고, [연속시간 Markov 연쇄](continuous-time-markov-chains.md)의 우도를 경사로 최대화하는 데 쓴다.
+- [연속시간 Markov 연쇄](continuous-time-markov-chains.md)의 추정. 전이행렬 $P(t)=e^{tQ}$ 의 생성행렬 $Q$ 가 모수 $\theta$ 에 달려 있으면 $\partial P/\partial\theta=L(tQ,t\thinspace\partial Q/\partial\theta)$ 이고, 연속시간 Markov 연쇄의 우도를 경사로 최대화하는 데 쓴다.
 - 조건수 추정. 행렬 지수를 계산하는 프로그램이 결과의 신뢰도를 알리려고 $\Vert L(A)\Vert$ 를 몇 개의 $L(A,E)$ 로 어림한다.[^3]
 - [Lie 군](lie-groups.md) 위의 최적화와 제어. 회전 행렬을 $e^X$ 로 쓰는 모형에서 $X$ 에 대한 기울기가 $L(X,\cdot)$ 이다.
 - [행렬 로그](matrix-logarithm.md)의 미분. $\log$ 가 $\exp$ 의 역함수이므로 $\log$ 의 Fréchet 미분은 $L(\log B,\cdot)$ 의 역사상이다.
