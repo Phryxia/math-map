@@ -416,6 +416,7 @@ graph TD
 - [Kolmogorov 복잡도](kolmogorov-complexity.md): 문자열 하나를 적는 가장 짧은 프로그램의 길이, 압축 불가능성과 계산 불가능성
   - [Martin-Löf 무작위성](martin-lof-randomness.md): 실효적 영집합을 피하는 수열, Schnorr 정리와 Chaitin 상수
     - [Schnorr 무작위성](schnorr-randomness.md): 덮는 집합의 측도가 계산되는 검정만으로 정한 무작위성, 계산 가능한 martingale 로 정한 무작위성과의 포함, Lebesgue 미분정리가 성립하는 점
+    - [van Lambalgen 정리](van-lambalgen-theorem.md): 번갈아 섞은 수열이 무작위인 것과 한쪽이 무작위이고 다른 쪽이 그에 대해 무작위인 것의 동치, 상대 무작위성의 대칭
   - [Solomonoff 귀납](solomonoff-induction.md): 열을 출력하는 모든 프로그램에 길이에 따라 무게를 준 보편 사전분포로 다음 기호를 예측하는 방법, 계산 가능한 측도에 대한 우월성, 오차 제곱 합이 규칙의 복잡도로 묶이는 수렴 정리, 아래에서만 근사되는 계산 불가능성
 - [무작위성 추출기](randomness-extractors.md): 최소 엔트로피가 있는 분포에서 짧은 씨로 균등에 가까운 비트를 뽑는다. 잔여 해시 보조정리와 엔트로피 손실의 하한
   - [양자 키 분배](quantum-key-distribution.md): 기저를 무작위로 골라 보낸 큐비트로 비밀 키를 만들고 오류율로 도청을 재는 BB84(Bennett–Brassard 1984) 규약, 키 비율 1−2h(Q) 와 비밀성 증폭. 양자 계산 갈래의 양자 회로를 먼저 읽는다
