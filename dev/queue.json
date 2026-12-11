@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-10T21:05:58.292Z",
-  "nextSeq": 3775,
+  "savedAt": "2026-12-11T00:56:22.682Z",
+  "nextSeq": 3776,
   "items": [
     {
       "id": "ca47a1a3",
@@ -4514,6 +4514,14 @@
       "note": "#functional_analysis #analysis. 옛 41d86270(id 가 grothendieck-inequality 텐서 노름 보강 커밋 메시지에 남아 새 id 로 다시 넣는다). 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 꼴은 2026-12-10 회차에 grothendieck-inequality 의 '텐서 노름 꼴' 절로 넣었다(사영 노름과 gamma2). 남은 것: JKMR 고윳값 정리(핵 작용소와 p-합 작용소의 고윳값 합산성), 출처 확인 먼저. 12.5 단계 검색 먼저.",
       "createdAt": "2026-12-10T08:45:53.055Z",
       "seq": 3770
+    },
+    {
+      "id": "bbb31334",
+      "title": "Chevalley 기저",
+      "priority": 10,
+      "note": "대수. 복소 반단순 Lie 대수의 정수 구조상수 기저. 부모 후보 cartan-subalgebras 와 root-systems. root-systems 활용 절(195줄)이 Chevalley 의 정수 기저와 유한 Chevalley 군을 이름만 쓴다. 2026-12-11 에 제목, 헤딩, 원어(Chevalley basis) 검색으로 없음을 확인했다.",
+      "createdAt": "2026-12-11T00:56:15.146Z",
+      "seq": 3775
     },
     {
       "id": "dfb3e493",
