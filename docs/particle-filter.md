@@ -86,7 +86,7 @@ $$
 # 활용
 
 - 로봇의 위치 추정. 지도 위 여러 곳이 같은 센서 값을 주어 위치 분포가 여러 봉우리를 가질 때 입자로 그 봉우리들을 함께 유지한다. 이것을 Monte Carlo 위치 추정(Monte Carlo localization)이라 한다.
-- 비선형 상태공간 모형의 가능도 계산. 2 단계에서 나누기 전 무게의 평균 $\frac1N\sum_i\tilde w_k^{(i)}$ 가 $p(z_k\mid z\_{1:k-1})$ 의 불편 추정량을 주고, 그 곱을 [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)의 수용 확률에 넣어 모수를 추정한다.
+- 비선형 상태공간 모형의 가능도 계산. 2 단계에서 나누기 전 무게의 평균 $\frac1N\sum_i\tilde w_k^{(i)}$ 가 $p(z_k\mid z\_{1:k-1})$ 의 불편 추정량을 주고, 그 곱을 [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)의 수용 확률에 넣어 모수를 추정한다. 이 방법이 [입자 MCMC](particle-mcmc.md)다.
 - [은닉 Markov 모형](hidden-markov-model.md)처럼 상태가 유한집합이면 재귀의 적분이 합이 되어 정확히 계산되므로 입자 필터가 필요 없다. 입자 필터는 상태가 연속이고 모형이 선형 Gauss 가 아닌 경우를 위한 방법이다.
 
 [^1]: N. J. Gordon, D. J. Salmond, and A. F. M. Smith, "Novel approach to nonlinear/non-Gaussian Bayesian state estimation", *IEE Proceedings F* 140 (1993), 107–113.
@@ -102,6 +102,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [입자 MCMC](particle-mcmc.md)
 
 #statistics #probability #signal_processing

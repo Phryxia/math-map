@@ -145,5 +145,6 @@ $$
 
 - [Hamiltonian Monte Carlo](hamiltonian-monte-carlo.md)
 - [Glauber 동역학](glauber-dynamics.md)
+- [입자 MCMC](particle-mcmc.md)
 
 #probability #statistics #computation #algorithms

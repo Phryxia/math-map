@@ -200,6 +200,7 @@ graph TD
   - [ARMA 모형의 상태공간 표현](arma-state-space.md): ARMA 모형을 상태 벡터의 한 걸음 전이로 다시 쓴 꼴, 예측오차 분해로 얻는 정확한 가능도, Stein 방정식의 초기 공분산, 결측값 처리
   - [Rauch–Tung–Striebel 평활기](rauch-tung-striebel-smoother.md): 관측을 다 받은 뒤 마지막 시점에서 거슬러 가며 각 시점의 추정을 고치는 후향 재귀, 평활 이득
   - [입자 필터](particle-filter.md): 분포를 무게 붙은 표본점으로 나타내고 예측, 무게, 재표집을 되풀이하는 필터, 유효 표본 크기와 차원에 따른 입자 수
+    - [입자 MCMC](particle-mcmc.md): 입자 필터의 가능도 추정값을 수락확률에 넣은 Metropolis–Hastings, 불편 추정량이 보장하는 정확한 사후분포와 입자 수의 선택
   - [앙상블 Kalman 필터](ensemble-kalman-filter.md): 모형을 여러 번 돌린 표본 공분산으로 이득을 계산하는 고차원 필터, 관측 섭동과 공분산 국소화
   - [Kalman–Bucy 필터](kalman-bucy-filter.md): 연속 관측에서 오차 공분산의 Riccati 미분방정식과 이득 PHᵀR⁻¹ 로 상태를 추정하는 연속시간 필터, [대수 Riccati 방정식](algebraic-riccati-equation.md)의 정상 상태와 Wiener 필터
   - [이동 구간 추정](moving-horizon-estimation.md): 최근 N 걸음의 측정값으로 궤적을 최소제곱으로 다시 맞추는 추정, 상태 조건을 넣은 이차 계획, 도착 비용, 조건이 없을 때 Kalman 필터와 같아지는 것
