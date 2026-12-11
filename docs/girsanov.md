@@ -118,7 +118,7 @@ $\Phi$ 가 유럽형 콜의 지급이면 이 기댓값이 닫힌 꼴로 계산�
 
 두 표류 가설 아래의 확산 과정을 구별하는 문제에서 우도비가 $L_T$ 이고, Neyman–Pearson 보조정리가 연속시간 관측에 적용된다.
 
-비선형 필터링에서는 관측 과정이 Brown 운동이 되도록 참조측도를 잡는다. 조건부 분포가 밀도 과정에 대한 선형 방정식인 Zakai 방정식을 만족해 비선형 문제가 선형 문제가 된다.
+비선형 필터링에서는 관측 과정이 Brown 운동이 되도록 참조측도를 잡는다. 조건부 분포가 밀도 과정에 대한 선형 방정식인 [Zakai 방정식](zakai-equation.md)을 만족해 비선형 문제가 선형 문제가 된다.
 
 ## Monte Carlo 의 분산 감소
 
@@ -139,5 +139,6 @@ $\Phi$ 가 유럽형 콜의 지급이면 이 기댓값이 닫힌 꼴로 계산�
 
 - [Feynman–Kac 공식](feynman-kac.md)
 - [BMO martingale](bmo-martingales.md)
+- [Zakai 방정식](zakai-equation.md)
 
 #probability #measure_theory #analysis

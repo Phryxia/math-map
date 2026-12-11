@@ -302,6 +302,7 @@ graph TD
   - [Wright–Fisher 확산](wright-fisher-diffusion.md): N 세대 단위로 잰 빈도의 확률미분방정식, Kimura 의 고정 확률과 돌연변이 하나의 2s, 중립 흡수 시간, Beta 정상분포와 Kingman 합류와의 쌍대성
 - [Girsanov 정리](girsanov.md): 측도변환으로 표류항을 바꾼다
   - [BMO martingale](bmo-martingales.md): 어느 정지시간에서도 남은 이차변동의 조건부 평균이 유계인 연속 martingale, 에너지 부등식과 John–Nirenberg 부등식, 확률 지수가 균등적분가능한 martingale 이라는 Kazamaki 정리, 측도변환 아래의 불변성과 역 [Hölder 부등식](holder-inequality.md)
+  - [Zakai 방정식](zakai-equation.md): 연속 관측을 조건으로 한 상태 분포를 정규화하지 않은 밀도의 선형 확률편미분방정식으로 계산하는 방정식, Kallianpur–Striebel 공식과 참조측도, Kushner–Stratonovich 방정식과 혁신 과정, 선형 Gauss 모형의 Kalman–Bucy 필터, Beneš 필터
 - [Feynman–Kac 공식](feynman-kac.md): 편미분방정식의 해를 경로 적분의 기댓값으로
 - [Black–Scholes 방정식](black-scholes-equation.md): 복제로 얻는 가격 방정식, 추세를 지우고 변수를 바꾸어 열전도 꼴의 편미분방정식으로 옮기는 풀이
   - [미국형 옵션](american-options.md): 행사 시각을 함께 고르는 가격 문제, 변분 부등식과 행사 경계
