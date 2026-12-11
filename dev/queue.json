@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T12:59:24.538Z",
-  "nextSeq": 3779,
+  "savedAt": "2026-12-11T17:03:42.298Z",
+  "nextSeq": 3783,
   "items": [
     {
       "id": "ca47a1a3",
@@ -4412,28 +4412,20 @@
       "seq": 3743
     },
     {
-      "id": "84f10134",
-      "title": "nuclear-operators 의 남은 후속: Johnson–König–Maurey–Retherford 고윳값 정리",
+      "id": "4427872c",
+      "title": "Green 함수 (유한 Lie 형 군)",
       "priority": 10,
-      "note": "#functional_analysis #analysis. 옛 41d86270(id 가 grothendieck-inequality 텐서 노름 보강 커밋 메시지에 남아 새 id 로 다시 넣는다). 단사 텐서곱과 Grothendieck 부등식의 텐서 노름 꼴은 2026-12-10 회차에 grothendieck-inequality 의 '텐서 노름 꼴' 절로 넣었다(사영 노름과 gamma2). 남은 것: JKMR 고윳값 정리(핵 작용소와 p-합 작용소의 고윳값 합산성), 출처 확인 먼저. 12.5 단계 검색 먼저.",
-      "createdAt": "2026-12-10T08:45:53.055Z",
-      "seq": 3770
+      "note": "group_theory. 부모 deligne-lusztig-theory, unipotent-characters. 멱단 원소 위의 R_T^theta 값 Q_T(u), GL_n 에서 Hall–Littlewood 함수와 Kostka–Foulkes 다항식으로 쓰는 Green 의 공식, 직교관계. 2026-12-11 에 제목으로 없음을 확인했다(greens-function 은 미분방정식의 Green 함수다). id 는 green-functions-finite-groups 같은 꼴로 greens-function 과 구별.",
+      "createdAt": "2026-12-11T17:00:51.983Z",
+      "seq": 3781
     },
     {
-      "id": "ba358a3e",
-      "title": "Deligne–Lusztig 이론",
+      "id": "0368cb3d",
+      "title": "Bruhat–Tits 건물 (아핀 건물)",
       "priority": 10,
-      "note": "group_theory. 부모 chevalley-groups, etale-cohomology. kazhdan-lusztig 131 과 broue-conjecture 가 유한 Chevalley 군의 지표를 이름만 쓴다. Deligne–Lusztig 다양체의 l 진 코호몰로지로 만드는 가상 지표 R_T^theta. 2026-12-11 에 제목, 헤딩으로 없음을 확인했다(broue-conjecture 본문에만 이름이 있다).",
-      "createdAt": "2026-12-11T08:52:38.003Z",
-      "seq": 3777
-    },
-    {
-      "id": "7bf072b7",
-      "title": "정칙성 구조 (regularity structures)",
-      "priority": 10,
-      "note": "확률/해석. 부모 후보 rough-paths, kpz-universality. rough-paths 활용 절이 이름만 쓴다. 모형과 재정규화, KPZ 와 Φ⁴₃ 방정식의 국소 해.",
-      "createdAt": "2026-12-11T12:59:15.457Z",
-      "seq": 3778
+      "note": "group_theory number_theory. 부모 tits-buildings, cat0-spaces. tits-buildings 의 Bruhat–Tits 나무 절을 넘는 내용: 국소체 위 환원군의 아핀 건물, 격자 노름으로 본 PGL_n 의 건물, 포물 부분군과 Iwahori 부분군, 극대 콤팩트 부분군의 분류. 2026-12-11 에 제목으로 없음을 확인했다.",
+      "createdAt": "2026-12-11T17:00:52.054Z",
+      "seq": 3782
     },
     {
       "id": "dfb3e493",
