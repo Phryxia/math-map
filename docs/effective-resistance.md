@@ -46,7 +46,7 @@ $L$ 이 특이행렬이므로 $\varphi$ 는 유일하지 않다. 그래프가 �
 
 ## 의사역행렬 표현
 
-$L^+$ 를 Moore–Penrose 의사역행렬(Moore–Penrose pseudoinverse)이라 하면 $\varphi = L^+ b$ 를 택할 수 있고
+$L^+$ 를 [Moore–Penrose 의사역행렬](moore-penrose-pseudoinverse.md)이라 하면 $\varphi = L^+ b$ 를 택할 수 있고
 
 $$
 R(u,v)=b^{\mathsf T}L^{+}b=L^{+}\_{uu}-2L^{+}\_{uv}+L^{+}\_{vv}

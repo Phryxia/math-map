@@ -33,7 +33,7 @@ $$
 A=\sum_{i=1}^{r}\sigma_i u_i v_i^{\mathsf T}
 $$
 
-계수 $k$ 이하로 자른 **절단 SVD(truncated SVD)** 와 **Moore–Penrose 의사역행렬(Moore–Penrose pseudoinverse)** 은 다음과 같다. $\Sigma^{+}$ 는 $0$ 이 아닌 특이값을 역수로 바꾸고 $0$ 은 그대로 두어 전치한 행렬이다[^3].
+계수 $k$ 이하로 자른 **절단 SVD(truncated SVD)** 와 [Moore–Penrose 의사역행렬](moore-penrose-pseudoinverse.md) 은 다음과 같다. $\Sigma^{+}$ 는 $0$ 이 아닌 특이값을 역수로 바꾸고 $0$ 은 그대로 두어 전치한 행렬이다[^3].
 
 $$
 A_k=\sum_{i=1}^{k}\sigma_i u_i v_i^{\mathsf T},
@@ -154,6 +154,7 @@ Eckart–Young 정리로 상위 $k$ 개 성분만 남기면 저장량이 $(m+n+1
 - [Golub–Kahan 이중대각화](golub-kahan-bidiagonalization.md)
 - [무작위 특이값 분해](randomized-svd.md)
 - [Takagi 분해](takagi-factorization.md)
+- [Moore–Penrose 의사역행렬](moore-penrose-pseudoinverse.md)
 
 ### 노름과 저계수 근사
 

@@ -34,7 +34,7 @@ $$
 A\langle\Omega\rangle=(A\Omega)(\Omega^{\mathsf T}A\Omega)^{+}(A\Omega)^{\mathsf T}
 $$
 
-$M^{+}$ 는 Moore–Penrose 의사역행렬(Moore–Penrose pseudoinverse)이다. $\Omega$ 가 [무작위 특이값 분해](randomized-svd.md)의 Gauss 시험 행렬이면 $A\langle\Omega\rangle$ 을 무작위 Nyström 근사라 한다. 직관 절은 $\ell=1$ 이고 $\Omega$ 의 표본으로 $\omega=(1,1)$ 이 나온 경우다.
+$M^{+}$ 는 [Moore–Penrose 의사역행렬](moore-penrose-pseudoinverse.md)이다. $\Omega$ 가 [무작위 특이값 분해](randomized-svd.md)의 Gauss 시험 행렬이면 $A\langle\Omega\rangle$ 을 무작위 Nyström 근사라 한다. 직관 절은 $\ell=1$ 이고 $\Omega$ 의 표본으로 $\omega=(1,1)$ 이 나온 경우다.
 
 $\Omega$ 를 단위행렬의 열 $\ell$ 개로 고르면 $A\Omega$ 는 $A$ 의 열 $\ell$ 개이고 $\Omega^{\mathsf T}A\Omega$ 는 그 열과 같은 번호의 행이 만나는 $\ell\times\ell$ 블록이다. 이 꼴을 **열 표본 Nyström 근사(column-sampling Nyström approximation)** 라 한다[^1]. 적분방정식의 [Nyström 법](nystrom-method.md)이 표본점에서 구한 고유함수를 나머지 점으로 늘리는 식과 같아서 이 이름이 붙었다.
 
