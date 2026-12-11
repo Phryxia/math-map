@@ -112,5 +112,6 @@ $K(x,y)\le K(x)+K(y\mid x)+c$ 가 성립하고 역방향도 대칭 정보의 정
 ## 더 알아보기
 
 - [Martin-Löf 무작위성](martin-lof-randomness.md)
+- [Solomonoff 귀납](solomonoff-induction.md)
 
 #computation #information_theory #logic

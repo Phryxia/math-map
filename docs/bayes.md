@@ -119,6 +119,7 @@ $$
 - [Bayes 추론](bayesian-inference.md)
 - [시점 간 Dutch book 정리](diachronic-dutch-book.md)
 - [Bayes 게임](bayesian-games.md)
+- [Solomonoff 귀납](solomonoff-induction.md)
 
 ### 역설과 퍼즐
 
