@@ -140,6 +140,7 @@ $M_t = \exp(\int_0^t \theta\thinspace dB - \tfrac12 \int_0^t \theta^2\thinspace 
 ## 선수지식
 
 - [Brown 운동](brownian-motion.md)
+- [Riemann–Stieltjes 적분](riemann-stieltjes-integral.md)
 
 ## 더 알아보기
 

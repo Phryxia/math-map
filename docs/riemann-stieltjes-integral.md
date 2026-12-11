@@ -143,6 +143,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Itô 적분](ito-integral.md)
 
 #measure_theory #analysis #probability #functional_analysis
