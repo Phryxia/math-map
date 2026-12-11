@@ -85,5 +85,6 @@ $S\_4$ 에서는 켤레류가 다섯이고 차수가 $1,1,2,3,3$ 이다. 두 1 �
 
 - [Burnside 의 pᵃqᵇ 정리](burnside-pq-theorem.md)
 - [Murnaghan–Nakayama 규칙](murnaghan-nakayama-rule.md)
+- [Deligne–Lusztig 이론](deligne-lusztig-theory.md)
 
 #group_theory #linear_algebra #algebra

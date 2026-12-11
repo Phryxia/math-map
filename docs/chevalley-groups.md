@@ -90,5 +90,6 @@ $\mathrm{PSL}\_n$ 에서 $B$ 는 상삼각행렬의 상이고 $W$ 는 순열행�
 ## 더 알아보기
 
 - [뒤틀린 Chevalley 군](twisted-chevalley-groups.md)
+- [Deligne–Lusztig 이론](deligne-lusztig-theory.md)
 
 #group_theory #algebra #linear_algebra

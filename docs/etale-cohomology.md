@@ -96,6 +96,6 @@ $X$ 가 체 $k$ 위에 정의되어 있으면 $H^i(X_{\bar k},\mathbb Q_\ell)$ �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Deligne–Lusztig 이론](deligne-lusztig-theory.md)
 
 #algebraic_topology #number_theory #field_theory #category_theory
