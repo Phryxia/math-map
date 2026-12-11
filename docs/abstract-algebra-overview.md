@@ -56,6 +56,7 @@ graph TD
   - [유도 표현](induced-representations.md): 부분군의 표현을 잉여류 수만큼 복사해 만든 군 전체의 표현, 유도 지표의 공식, Frobenius 상호법칙과 Mackey 기약성 판정
 - [지표표](character-table.md): 기약지표를 켤레류별로 적은 정사각 배열과 두 직교관계
   - [Burnside 의 pᵃqᵇ 정리](burnside-pq-theorem.md): 지표값의 대수적 정수성과 열 직교관계로 위수 pᵃqᵇ 인 군이 가해군임을 증명
+  - [Brauer 지표](brauer-characters.md): 표수 p 의 표현에서 p 와 서로소인 위수의 원소만 보는 지표, 단순 가군의 개수, 분해 행렬과 Cartan 행렬, 블록
 - [유한 단순군 분류](finite-simple-groups.md): 유한 단순군이 네 계열과 산재군 26 개로 다한다는 정리
 - [준무작위 군](quasirandom-groups.md): 자명하지 않은 기약 표현의 차원이 모두 D 이상인 유한군, 곱이 없는 집합이 n/D^(1/3) 보다 작다는 Gowers 정리, PSL₂(Fₚ) 와 Babai–Sós 물음, 곱 집합 ABC=G. 먼저 준무작위 그래프를 읽는다
 - [군 확대](group-extensions.md): 주어진 몫과 핵으로 군을 복원하는 문제와 분해 조건

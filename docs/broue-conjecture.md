@@ -69,6 +69,7 @@ Chuang–Rouquier 의 증명은 대칭군의 가군 범주들에 $\mathfrak{sl}\
 ## 선수지식
 
 - [p 핵](p-cores.md)
+- [Brauer 지표](brauer-characters.md)
 - [유도 범주](derived-categories.md)
 
 ## 더 알아보기
