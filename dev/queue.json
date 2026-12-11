@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T04:45:20.137Z",
-  "nextSeq": 3776,
+  "savedAt": "2026-12-11T08:56:48.456Z",
+  "nextSeq": 3778,
   "items": [
     {
       "id": "ca47a1a3",
@@ -4516,12 +4516,12 @@
       "seq": 3770
     },
     {
-      "id": "bbb31334",
-      "title": "Chevalley 기저",
+      "id": "ba358a3e",
+      "title": "Deligne–Lusztig 이론",
       "priority": 10,
-      "note": "대수. 복소 반단순 Lie 대수의 정수 구조상수 기저. 부모 후보 cartan-subalgebras 와 root-systems. root-systems 활용 절(195줄)이 Chevalley 의 정수 기저와 유한 Chevalley 군을 이름만 쓴다. 2026-12-11 에 제목, 헤딩, 원어(Chevalley basis) 검색으로 없음을 확인했다.",
-      "createdAt": "2026-12-11T00:56:15.146Z",
-      "seq": 3775
+      "note": "group_theory. 부모 chevalley-groups, etale-cohomology. kazhdan-lusztig 131 과 broue-conjecture 가 유한 Chevalley 군의 지표를 이름만 쓴다. Deligne–Lusztig 다양체의 l 진 코호몰로지로 만드는 가상 지표 R_T^theta. 2026-12-11 에 제목, 헤딩으로 없음을 확인했다(broue-conjecture 본문에만 이름이 있다).",
+      "createdAt": "2026-12-11T08:52:38.003Z",
+      "seq": 3777
     },
     {
       "id": "dfb3e493",
