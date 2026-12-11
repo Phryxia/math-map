@@ -82,7 +82,7 @@ $L^1$ 의 유한 모임에 대한 약한 $1$ 노름은 부호를 붙인 합의 �
 
 - 작용소 아이디얼. $p$ 합 작용소 전체는 유계 작용소를 앞뒤로 곱해도 닫혀 있고 $\pi_p(ATB)\le\Vert A\Vert\pi_p(T)\Vert B\Vert$ 다. [Schatten 아이디얼](schatten-ideals.md)의 Hilbert–Schmidt 작용소를 Banach 공간으로 넓힌 아이디얼로 쓰인다.
 - Banach 공간의 분류. $L^1$ 공간과 $C(K)$ 공간 사이의 작용소가 Hilbert 공간을 거치는지를 Grothendieck 정리와 Pietsch 분해로 판정하고, Lindenstrauss 와 Pełczyński 는 이것으로 $\mathcal L_p$ 공간의 이론을 세웠다[^4].
-- 고윳값 분포. $p$ 합 작용소의 고윳값은 $\ell^{\max(p,2)}$ 에 든다[^1]. 핵 작용소는 절대합 작용소이므로 Banach 공간 위의 핵 작용소의 고윳값이 제곱합을 갖는다는 것이 $p=1$ 인 경우로 나온다.
+- 고윳값 분포. $p$ 합 작용소의 고윳값은 $\ell^{\max(p,2)}$ 에 든다[^1]. 이것이 [Johnson–König–Maurey–Retherford 고윳값 정리](jkmr-eigenvalue-theorem.md)다. 핵 작용소는 절대합 작용소이므로 Banach 공간 위의 핵 작용소의 고윳값이 제곱합을 갖는다는 것이 $p=1$ 인 경우로 나온다.
 
 [^1]: J. Diestel, H. Jarchow, A. Tonge, *Absolutely Summing Operators*, Cambridge University Press (1995), 2 장, 4 장.
 [^2]: A. Pietsch, "Absolut p-summierende Abbildungen in normierten Räumen", Studia Mathematica 28 (1967), 333–353.
@@ -98,6 +98,6 @@ $L^1$ 의 유한 모임에 대한 약한 $1$ 노름은 부호를 붙인 합의 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Johnson–König–Maurey–Retherford 고윳값 정리](jkmr-eigenvalue-theorem.md)
 
 #functional_analysis #analysis

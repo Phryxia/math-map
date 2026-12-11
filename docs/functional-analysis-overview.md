@@ -113,6 +113,7 @@ graph TD
   - [Schatten 아이디얼](schatten-ideals.md) — 특이값의 감소 속도로 가른 콤팩트 작용소의 아이디얼. 대각합과 행렬식이 정의되는 범위를 정한다
   - [핵 작용소](nuclear-operators.md) — 계수 1 작용소의 급수로 적어 항의 크기 합이 유한한 작용소. 사영 텐서곱의 몫으로 정의되고, 대각합이 표현과 무관한 것이 근사 성질과 동치이며, 고윳값이 제곱합을 갖는다
   - [절대합 작용소](absolutely-summing-operators.md) — 순서를 바꿔도 수렴하는 급수를 길이의 합이 유한한 급수로 보내는 작용소. Pietsch 분해 정리, Hilbert 공간에서 Hilbert–Schmidt 작용소와 같다는 것, 무한차원의 항등사상이 그렇지 않다는 Dvoretzky–Rogers 정리, L¹ 에서 Hilbert 공간으로 가는 작용소에 대한 Grothendieck 정리
+    - [Johnson–König–Maurey–Retherford 고윳값 정리](jkmr-eigenvalue-theorem.md) — p 합 작용소의 고윳값이 max(p,2) 제곱 합을 갖는다는 정리, Hilbert 공간을 거치는 쪼개기로 하는 p=2 의 증명, 지수의 최적성
   - [Lidskii 정리](lidskii-theorem.md) — 대각합류 작용소의 대각합이 대수적 중복도로 센 고윳값의 합이라는 정리. 고윳값이 없는 가중 이동, Weyl 부등식, Hadamard 인수분해로 하는 증명, Volterra 작용소
   - [Fredholm 행렬식](fredholm-determinant.md) — 대각합 유한 작용소의 행렬식. 적분방정식의 해와 결정점과정에 쓴다
   - [von Neumann 부등식](von-neumann-inequality.md) — 노름 1 이하인 작용소에 넣은 다항식의 노름이 단위원판 위의 최댓값 이하라는 부등식. Sz.-Nagy 유니터리 팽창으로 증명하고, 교환하는 축약 둘에서는 Andô 정리로 성립하고 셋에서는 깨진다
