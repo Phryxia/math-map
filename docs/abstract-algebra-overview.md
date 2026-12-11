@@ -88,7 +88,7 @@ graph TD
   - [종결식](resultant.md): Sylvester 행렬의 행렬식으로 두 다항식의 공통근을 판정하는 값, 근의 곱 공식과 변수 소거
   - [부분분수 분해](partial-fraction-decomposition.md): 분모의 기약인수 거듭제곱마다 분수 하나로 나누는 분해의 존재와 유일성, 단순근 계수 p(c)/q′(c), 유리함수의 적분
   - [Laurent 다항식](laurent-polynomials.md): 음의 지수를 허용한 다항식의 환, 다항식환의 국소화와 정수의 [군환](group-rings.md), 정역 위에서 가역원이 단항식뿐이라는 것, x + x⁻¹ 의 다항식인 대칭 Laurent 다항식
-    - [형식적 Laurent 급수](formal-laurent-series.md): 음의 지수 항을 유한 개 허용한 급수의 체, 차수가 이산부값이라는 것과 k[[t]] 의 분수체, 로그 미분의 유수가 차수라는 것, p 진수와의 대응. 먼저 멱급수를 읽는다
+    - [형식적 Laurent 급수](formal-laurent-series.md): 음의 지수 항을 유한 개 허용한 급수의 체, 차수가 이산부값이라는 것과 k[[t]] 의 분수체, 로그 미분의 유수가 차수라는 것, [p 진수](p-adic-numbers.md)와의 대응. 먼저 멱급수를 읽는다
 - [유일분해정역](unique-factorization-domains.md): 기약원 분해가 순서를 빼고 하나인 정역과 Gauss 보조정리
   - [유클리드 정역](euclidean-domains.md): 나머지가 줄어드는 나눗셈이 되는 정역과 Bézout 항등식
   - [유리근 정리](rational-root-theorem.md): 정수 계수 다항식의 유리수 근을 계수의 약수로 줄이는 정리, 삼차 이하 기약성과 정수적으로 닫힌 정역
@@ -175,7 +175,7 @@ graph TD
   - [삼차방정식](cubic-equation.md): 이차항을 지우는 치환과 근을 두 수의 합으로 두는 치환으로 얻는 Cardano 공식, 세 근과 판별식, 실근이 셋일 때 복소수를 거쳐야 하는 기약 경우, 삼배각 공식 풀이
   - [사차방정식](quartic-equation.md): 양변을 완전제곱으로 만드는 Ferrari 의 방법, 분해 삼차방정식, 근을 두 쌍으로 나누는 세 방법과 S₄/V₄
   - [Abel–Ruffini 정리](abel-ruffini-theorem.md): 근호 확대와 Galois 군의 가해성의 동치, 5차 이상 일반 다항식에 근의 공식이 없다는 정리와 x⁵−6x+3
-  - [실폐체](real-closed-fields.md): 양수가 제곱이고 홀수 차수 다항식이 근을 갖는 순서체, 대수학의 기본정리의 대수적 증명과 Tarski–Seidenberg 양화사 소거
+  - [실폐체](real-closed-fields.md): 양수가 제곱이고 홀수 차수 다항식이 근을 갖는 순서체, [대수학의 기본정리](fundamental-theorem-of-algebra.md)의 대수적 증명과 Tarski–Seidenberg 양화사 소거
 - [Hilbert 기약성 정리](hilbert-irreducibility-theorem.md): 매개변수 다항식에 유리수를 대입해도 기약성과 Galois 군이 남는 값이 얇은 집합 밖에 있다는 정리
   - [Noether 문제](noether-problem.md): 변수를 맞바꾸는 군의 고정체가 순수 초월 확대인지, 긍정이면 유리수체 위에서 실현된다는 것과 위수 47 의 반례
 - [작도 가능한 수](constructible-numbers.md): 자와 컴퍼스로 그리는 길이가 제곱근 탑의 수라는 판정, 세 고전 문제와 Gauss–Wantzel 정리
@@ -222,7 +222,7 @@ graph TD
   - [아벨 다양체](abelian-varieties.md): 군 구조를 갖춘 완비 다양체와 강체성에서 따라 나오는 교환성
     - [Kummer 곡면](kummer-surfaces.md): 아벨 곡면을 x 와 −x 로 묶은 몫, 2 등분점 16 개가 주는 보통 이중점, 종수 2 Jacobi 다양체의 2Θ 사상으로 얻는 사차곡면과 16₆ 배치, 부풀림이 주는 Euler 표수 24 의 K3 곡면과 Nikulin 정리. 복소해석 개관의 Jacobi 다양체를 먼저 읽는다
   - [토릭 다양체](toric-varieties.md): 격자의 뿔과 부채로 정해지는 다양체, 궤도와 뿔의 대응, 다면체의 격자점과 단면의 차원
-    - [토릭 아이디얼](toric-ideals.md): 변수에 단항식을 대입하는 사상의 핵, 정수 영공간 벡터의 이항식 생성, 격자 기저 아이디얼의 포화, 이항식 Gröbner 기저와 Graver 기저, Markov 기저와 Conti–Traverso 정수 계획법. 먼저 Gröbner 기저를 읽는다
+    - [토릭 아이디얼](toric-ideals.md): 변수에 단항식을 대입하는 사상의 핵, 정수 영공간 벡터의 이항식 생성, 격자 기저 아이디얼의 포화, 이항식 Gröbner 기저와 [Graver 기저](graver-basis.md), Markov 기저와 Conti–Traverso 정수 계획법. 먼저 Gröbner 기저를 읽는다
 - [교차 이론](intersection-theory.md): 부분다양체의 교차를 중복도로 세는 Chow 환, Bézout 정리와 코호몰로지의 컵곱
 - [Cayley–Bacharach 정리](cayley-bacharach-theorem.md): 두 삼차곡선의 아홉 교점 가운데 여덟을 지나는 삼차곡선이 아홉째도 지난다는 정리, 독립 조건과 Bézout 정리, Pascal 정리와 타원곡선의 결합법칙
 - [부풀림](blow-ups.md): 곡면의 한 점을 방향들의 사영직선으로 바꾸는 구성, 고유 변환과 중복도, E² = −1 과 표준류 K + E, 곡선 특이점 풀기, Castelnuovo 수축 정리와 쌍유리 사상의 분해
@@ -234,11 +234,11 @@ graph TD
   - [풍부한 선다발의 수치 판정법](ampleness-criteria.md): 선다발이 매장을 주는지를 교차수로 가르는 정리들, 한 점에서 부풀린 사영평면의 aH − bE 와 원뿔곡선이 주는 삼차 곡면, nef 원뿔과 풍부 원뿔, Nakai–Moishezon, Kleiman, Seshadri 판정법과 Mumford 의 예, Serre 소멸. 복소해석 개관의 Kodaira 매장 정리를 먼저 읽는다
     - [Zariski 분해](zariski-decomposition.md): 곡면의 유효 인자를 nef 인 양의 부분과 교차행렬이 음정부호인 음의 부분으로 나누는 분해, H + 2E 의 단면이 모두 2mE 를 고정 성분으로 갖는 계산, 존재와 유일성, 단면의 동형, 부피 P², 단면환의 유한 생성
     - [Seshadri 상수](seshadri-constants.md): 점을 지나는 곡선과의 교차수를 중복도로 나눈 값의 하한, 부풀림의 nef 경계, 상한과 Ein–Lazarsfeld 정리, 일반적인 r 점의 Nagata 추측과 제곱수 경우, Hilbert 제14문제의 반례
-- [삼차곡면](cubic-surfaces.md): 사영공간의 삼차 동차식이 정하는 곡면, 매끄러우면 직선이 27 개라는 Cayley–Salmon 정리, 여섯 점을 부풀린 사영평면 모형, Picard 격자와 E₆ 근계, 삼중접평면 45 개, Hasse 원리의 실패
+- [삼차곡면](cubic-surfaces.md): 사영공간의 삼차 동차식이 정하는 곡면, 매끄러우면 직선이 27 개라는 Cayley–Salmon 정리, 여섯 점을 부풀린 사영평면 모형, Picard 격자와 E₆ 근계, 삼중접평면 45 개, [Hasse 원리](hasse-principle.md)의 실패
   - [del Pezzo 곡면](del-pezzo-surfaces.md): 반표준다발이 풍부한 곡면, 일반 위치의 r 점을 부풀린 사영평면과 차수 9 − r, 차수별 모형, (−1) 곡선 27, 56, 240 과 근계 E₆, E₇, E₈, 차수 2 의 이중 덮개와 사차곡선의 이중접선 28 개
-    - [Fano 다양체](fano-varieties.md): 반표준다발이 풍부한 매끄러운 사영 다양체, 차수 d 초곡면의 Fano 조건과 지수, 구조층 코호몰로지의 소멸과 단일 연결성, Mori 의 유리곡선과 유리 연결성, Kobayashi–Ochiai 정리, 차원 1, 2, 3 의 1, 10, 105 족과 유계성, Kähler–Einstein 계량의 존재. 복소해석 개관의 Kodaira 매장 정리를 먼저 읽는다
+    - [Fano 다양체](fano-varieties.md): 반표준다발이 풍부한 매끄러운 사영 다양체, 차수 d 초곡면의 Fano 조건과 지수, 구조층 코호몰로지의 소멸과 단일 연결성, Mori 의 유리곡선과 유리 연결성, Kobayashi–Ochiai 정리, 차원 1, 2, 3 의 1, 10, 105 족과 유계성, [Kähler–Einstein 계량](kahler-einstein-metrics.md)의 존재. 복소해석 개관의 Kodaira 매장 정리를 먼저 읽는다
       - [삼차원 Fano 다양체](fano-threefolds.md): Picard 수 1 인 17 족의 Iskovskikh 분류와 지수·차수·종수, Mukai 의 등질공간 단면, Picard 수 2 이상 88 족의 Mori–Mukai 분류, 삼차와 사차 초곡면의 비유리성과 Lüroth 문제
-- [선직곡면](ruled-surfaces.md): 곡선 위의 사영직선 다발, 계수 2 벡터다발의 사영화, 가장 음인 단면의 자기교차수 −e, 표준류와 K² = 8(1 − g), q = g 와 Kodaira 차원 −∞, Nagata 정리, 기본 변환. 미분기하 개관의 벡터다발을 먼저 읽는다
+- [선직곡면](ruled-surfaces.md): 곡선 위의 사영직선 다발, 계수 2 벡터다발의 사영화, 가장 음인 단면의 자기교차수 −e, 표준류와 K² = 8(1 − g), q = g 와 [Kodaira 차원](kodaira-dimension.md) −∞, Nagata 정리, 기본 변환. 미분기하 개관의 벡터다발을 먼저 읽는다
 - [Hirzebruch 곡면](hirzebruch-surfaces.md): 사영직선 위의 사영직선 다발 Fₙ, 네 반직선의 부채, 자기교차수 −n 의 단면과 동형류의 구별, Picard 군과 K² = 8, 기본 변환, 극소 유리곡면, 짝홀에 따른 미분동형 유형
 - [Noether–Lefschetz 정리](noether-lefschetz-theorem.md): P³ 의 차수 4 이상 매우 일반적인 곡면의 Picard 군이 평면 단면으로 생성된다는 정리, 직선을 갖는 곡면의 여차원 d − 3, Hodge 이론적 증명, Green–Voisin 의 여차원 하한, 차수 3 이하의 실패. 위상 개관의 Lefschetz 초평면 정리와 복소해석 개관의 Lefschetz (1,1) 정리를 먼저 읽는다
 - [극소 모형 프로그램](minimal-model-program.md): 표준다발과 음으로 만나는 곡선을 수축해 극소 모형이나 Mori 올뭉치에 이르는 절차, 두 점을 부풀린 사영평면의 두 끝 모형, Kodaira 차원 0 이상에서의 유일성, Mori 원뿔 정리와 극선, 인자·올뭉치·작은 수축과 꽃잎 변환, Birkar–Cascini–Hacon–McKernan 정리. 복소해석 개관의 Kodaira 차원을 먼저 읽는다
@@ -256,7 +256,7 @@ graph TD
   - [Engel 정리](engel-theorem.md): 멱영 행렬로 된 Lie 대수가 공통 영벡터를 가져 한꺼번에 엄격 상삼각이 된다는 정리, ad-멱영과 멱영의 동치
     - [Lie 정리](lies-theorem.md): 복소 가해 Lie 대수가 공통 고유벡터를 가져 한꺼번에 상삼각이 된다는 정리, 실수와 양의 표수에서의 반례
   - [Baker–Campbell–Hausdorff 공식](baker-campbell-hausdorff.md): 두 행렬 지수의 곱을 지수 하나로 쓸 때의 지수를 교환자의 급수로 적는 공식, 교환자가 중심에 있는 경우와 위삼각 단위 행렬군, 수렴 반지름, 분할 근사의 오차
-    - [Zassenhaus 공식](zassenhaus-formula.md): 합의 지수를 두 지수와 거듭된 교환자의 지수의 곱으로 쪼개는 전개, C₂ 와 C₃, Heisenberg 대수에서 끝나는 곱, Lie–Trotter 곱 공식의 1/m 오차
+    - [Zassenhaus 공식](zassenhaus-formula.md): 합의 지수를 두 지수와 거듭된 교환자의 지수의 곱으로 쪼개는 전개, C₂ 와 C₃, Heisenberg 대수에서 끝나는 곱, [Lie–Trotter 곱 공식](lie-trotter-formula.md)의 1/m 오차
   - [Clifford 대수](clifford-algebras.md): 벡터의 제곱을 이차형식으로 놓은 결합대수와 직교군의 이중덮개
   - [Solovay–Kitaev 정리](solovay-kitaev.md): 조밀한 부분군의 생성원으로 유니터리 군의 원소를 다항 길이로 근사하는 절차
 - [Cartan 부분대수](cartan-subalgebras.md): 멱영이고 자기 정규화인 부분대수, 정칙 원소로 만드는 존재 증명, 복소수 위의 켤레 정리와 반단순 Lie 대수의 근공간 분해
