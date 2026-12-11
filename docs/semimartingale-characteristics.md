@@ -95,7 +95,7 @@ $(b,\sigma^2,\nu_0)$ 는 Lévy 과정 문서의 Lévy–Khintchine 공식의 세
 
 - 측도변환. [Girsanov 정리](girsanov.md)의 일반 판본은 새 측도에서 $C$ 는 그대로이고, $\nu$ 에는 밀도 과정에서 나오는 함수 $Y(s,x)$ 가 곱해지고, $B$ 에는 $C$ 와 $\nu$ 로 적히는 항이 더해진다는 정리다[^1]. 도약이 있는 가격 모형에서 위험 중립 측도의 특성을 이 식으로 구한다.
 - 극한 정리. semimartingale 의 열 $X^n$ 의 특성이 극한 과정의 특성으로 수렴하면 $X^n$ 이 분포수렴한다는 판정이 있다. [중심극한정리](central-limit-theorem.md)와 Poisson 극한을 과정 수준에서 한 번에 다룬다[^1].
-- 모형의 기술. 확률적 변동성 모형과 도약 확산 모형은 $C$ 와 $\nu$ 의 순간 밀도를 상태의 함수로 주어 정의된다. Lévy 과정은 그 밀도가 상수인 경우다.
+- 모형의 기술. [확률적 변동성 모형](stochastic-volatility.md)과 도약 확산 모형은 $C$ 와 $\nu$ 의 순간 밀도를 상태의 함수로 주어 정의된다. Lévy 과정은 그 밀도가 상수인 경우다.
 
 [^1]: J. Jacod, A. N. Shiryaev, *Limit Theorems for Stochastic Processes*, 2판, Springer (2003), 2장(특성과 Itô 공식에 의한 특징, 독립 증분), 3장(Girsanov 정리), 7장과 8장(극한 정리).
 

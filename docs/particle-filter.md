@@ -104,5 +104,6 @@ $$
 
 - [입자 MCMC](particle-mcmc.md)
 - [SMC 표본기](smc-samplers.md)
+- [확률적 변동성 모형](stochastic-volatility.md)
 
 #statistics #probability #signal_processing

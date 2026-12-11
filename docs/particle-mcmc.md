@@ -99,7 +99,7 @@ $N$ 은 불변분포에 영향을 주지 않고 연쇄가 섞이는 속도에 �
 
 # 활용
 
-- 비선형 상태공간 모형의 모수 추정. 확률적 변동성 모형(stochastic volatility model)처럼 상태가 연속이고 관측이 상태의 비선형 함수인 금융 시계열 모형에서, [입자 필터](particle-filter.md)로 가능도를 어림해 모수의 사후분포를 뽑는다.
+- 비선형 상태공간 모형의 모수 추정. [확률적 변동성 모형](stochastic-volatility.md)처럼 상태가 연속이고 관측이 상태의 비선형 함수인 금융 시계열 모형에서, [입자 필터](particle-filter.md)로 가능도를 어림해 모수의 사후분포를 뽑는다.
 - 확률적 생화학 반응망의 모수 추정. 분자 수가 [연속시간 Markov 연쇄](continuous-time-markov-chains.md)로 변하고 일부 분자만 잡음 섞인 채 관측되는 모형에서, 상태 경로는 [Gillespie 알고리즘](gillespie-algorithm.md)으로 뽑을 수 있지만 전이밀도는 계산되지 않는다. 부트스트랩 입자 필터는 전이에서 뽑기만 하고 전이밀도를 쓰지 않으므로 PMMH 를 그대로 쓴다.
 - 의사 주변 방법의 다른 경우. 집단유전학에서 [Kingman 합류](kingman-coalescent.md)로 계보를 두는 모형처럼 가능도가 잠재변수에 대한 적분인 모형에서 [중요도 표집](importance-sampling.md)으로 만든 불편 추정량을 같은 방식으로 수락확률에 넣는다.[^3]
 

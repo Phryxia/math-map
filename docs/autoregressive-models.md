@@ -91,5 +91,6 @@ $$
 
 - [ARMA 모형](arma-models.md)
 - [벡터 자기회귀 모형](vector-autoregression.md)
+- [확률적 변동성 모형](stochastic-volatility.md)
 
 #statistics #signal_processing #probability
