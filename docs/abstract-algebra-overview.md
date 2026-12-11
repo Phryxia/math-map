@@ -269,6 +269,7 @@ graph TD
       - [뒤틀린 Chevalley 군](twisted-chevalley-groups.md): 도표 대칭과 체 자기동형을 합친 사상의 고정점, 유니터리 군, Suzuki 군과 Ree 군, 위수가 3 의 배수가 아닌 단순군
       - [Steinberg 표현](steinberg-representation.md): 포물 부분군에서 유도한 표현의 교대합으로 정의한 차원 q^N 의 기약표현, 반단순 원소에서만 0 이 아닌 지표값, 포물 부분군이 이루는 복합체의 맨 위 호몰로지
       - [Harish-Chandra 유도](harish-chandra-induction.md): Levi 부분군의 표현을 포물 부분군을 거쳐 유도하는 방법과 그 수반인 절단, 첨점 표현, 기약표현을 첨점 쌍으로 나누는 Harish-Chandra 계열
+        - [Alvis–Curtis 쌍대성](alvis-curtis-duality.md): 절단과 유도의 교대합으로 정의한 류함수의 대합, 자명 지표와 Steinberg 지표의 교환, 유도와의 교환, 차원의 p 와 서로소인 부분의 보존
     - [Lang–Steinberg 정리](lang-steinberg-theorem.md): 유한체 위 연결 대수군에서 g⁻¹F(g) 가 전사라는 정리, F 안정 켤레류의 유리점과 F 안정 Borel 부분군
       - [Deligne–Lusztig 이론](deligne-lusztig-theory.md): Frobenius 가 고정하지 않는 Borel 부분군에서 만든 다양체의 코호몰로지로 유한 Lie 형 군의 기약 지표를 얻는 구성
         - [멱단 지표](unipotent-characters.md): 자명한 지표의 Deligne–Lusztig 지표에 나타나는 기약 지표, GLₙ 에서 분할과의 대응과 차원 공식, Lusztig 계열과 Jordan 분해

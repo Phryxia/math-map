@@ -81,6 +81,6 @@ $R_{\mathbf L}^{\mathbf G}\psi$ 의 자기준동형 대수는 $\psi$ 를 고정�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Alvis–Curtis 쌍대성](alvis-curtis-duality.md)
 
 #group_theory #algebra

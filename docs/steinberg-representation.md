@@ -81,6 +81,6 @@ $\mathrm{St}$ 의 차원이 $\vert G^F\vert$ 의 $p$ 부분 전체와 같으므�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Alvis–Curtis 쌍대성](alvis-curtis-duality.md)
 
 #group_theory #algebra #algebraic_topology
