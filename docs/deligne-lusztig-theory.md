@@ -147,5 +147,6 @@ $u\in G^F$ 가 멱단원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의존
 ## 더 알아보기
 
 - [멱단 지표](unipotent-characters.md)
+- [Drinfeld 곡선](drinfeld-curve.md)
 
 #group_theory #algebra #algebraic_topology #number_theory
