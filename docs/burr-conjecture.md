@@ -40,7 +40,7 @@
 
 ## 방향 경로
 
-Gallai–Hasse–Roy–Vitaver 정리(Gallai–Hasse–Roy–Vitaver theorem)는 $\chi(D)\ge n$ 이면 $D$ 가 같은 방향으로 이어지는 정점 $n$ 개의 경로를 포함한다는 정리다[^2]. 방향 경로에는 추측의 $2n-2$ 보다 작은 $n$ 이 충분하다.
+[Gallai–Hasse–Roy–Vitaver 정리](gallai-hasse-roy-vitaver.md)는 $\chi(D)\ge n$ 이면 $D$ 가 같은 방향으로 이어지는 정점 $n$ 개의 경로를 포함한다는 정리다[^2]. 방향 경로에는 추측의 $2n-2$ 보다 작은 $n$ 이 충분하다.
 
 증명은 $D$ 에서 순환이 생기지 않는 한 화살표를 최대한 많이 고른 부분 $A$ 를 잡는 것이다. 정점 $v$ 에 $A$ 안에서 $v$ 로 끝나는 가장 긴 경로의 정점 수를 색으로 준다. 화살표 $u\to v$ 가 $A$ 에 있으면 $v$ 의 색이 $u$ 의 색보다 크다. $A$ 에 없으면 그 화살표를 더할 때 순환이 생기므로 $A$ 안에 $v$ 에서 $u$ 로 가는 경로가 있고, $u$ 의 색이 더 크다.
 
@@ -72,6 +72,7 @@ Burr 는 $\chi(D)\ge(n-1)^2$ 이면 $D$ 가 정점 $n$ 개의 모든 방향 나�
 
 - [Sumner 보편 토너먼트 추측](sumner-universal-tournament-conjecture.md)
 - [그래프 색칠](graph-coloring.md)
+- [Gallai–Hasse–Roy–Vitaver 정리](gallai-hasse-roy-vitaver.md)
 
 ## 더 알아보기
 
