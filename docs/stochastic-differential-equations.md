@@ -186,4 +186,8 @@ Langevin 방정식은 퍼텐셜 $V$ 안의 입자에 열잡음을 더한 SDE 다
 - [Wright–Fisher 확산](wright-fisher-diffusion.md)
 - [Kalman–Bucy 필터](kalman-bucy-filter.md)
 
+### 경로별 풀이
+
+- [거친 경로](rough-paths.md)
+
 #probability #analysis #machine_learning
