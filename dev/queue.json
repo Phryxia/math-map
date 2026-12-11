@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T08:56:48.456Z",
-  "nextSeq": 3778,
+  "savedAt": "2026-12-11T12:59:24.538Z",
+  "nextSeq": 3779,
   "items": [
     {
       "id": "ca47a1a3",
@@ -1532,22 +1532,6 @@
       "seq": 1620
     },
     {
-      "id": "43d30fef",
-      "title": "sobolev-spaces 의 후속 간선",
-      "priority": 11,
-      "note": "sobolev-spaces 를 새로 만들어 lp-spaces 의 유일한 자식으로 달았고 리프로 남겼다. 자식 후보와 판단할 점: (1) dirichlet-problem 은 harmonic-functions 하나를 부모로 둔 고전적 서술(Perron 방법)이라 Sobolev 없이 읽히므로 간선이 아니라고 보아 본문 링크로만 걸었다. 약한 해 서술이 dirichlet-problem 에 들어가면 재판정 대상이다. (2) 없는 문서 가운데 자식이 될 후보는 변분법의 직접법, Lax-Milgram 정리, 타원형 정칙성, 분포(distributions), Green 함수다. 저장소에 하나도 없다. (3) fredholm-operators 는 이미 index-theorem 쪽 축에 있고 부모가 따로 있어 Sobolev 를 부모로 더하면 부모가 늘어난다. 활용 절 본문 링크로만 두었다.",
-      "createdAt": "2026-10-04T08:42:43.288Z",
-      "seq": 1633
-    },
-    {
-      "id": "8b50e977",
-      "title": "greens-function 의 후속 간선",
-      "priority": 11,
-      "note": "greens-function 을 harmonic-functions 와 schwartz-distributions 의 자식으로 달고 리프로 남겼다. 활용 절에서 본문 링크만 둔 것: dirichlet-problem(표현 공식의 둘째 항이 해), conformal-mapping(평면 영역의 Green 함수가 등각불변), brownian-motion(점유시간 밀도). 세 문서 모두 이미 다른 축에 부모가 있어 간선으로 두지 않았다. 자식 후보: 퍼텐셜 이론(용량과 Wiener 기준), 열핵, 타원형 정칙성. 저장소에 없다. dirichlet-problem 은 이번 회차에 본문에서 greens-function 을 링크했다.",
-      "createdAt": "2026-10-04T09:01:22.050Z",
-      "seq": 1647
-    },
-    {
       "id": "6ec2c933",
       "title": "개관 개요 점검 결과 (30차)",
       "priority": 11,
@@ -1620,22 +1604,6 @@
       "seq": 1700
     },
     {
-      "id": "229568fc",
-      "title": "marcinkiewicz-interpolation 의 후속 간선과 Riesz-Thorin",
-      "priority": 11,
-      "note": "32차 회차(2026-10-05)에 marcinkiewicz-interpolation(Marcinkiewicz 보간 정리, 96줄)을 썼다. 큐 5cd22e7c 의 처리 결과이고 그 항목은 지웠다. 부모는 lp-spaces 하나, 자식은 calderon-zygmund-theory 다. CZ 문서의 부모가 fourier-transform 과 둘이 되었다. Riesz-Thorin 과 합치지 않고 Marcinkiewicz 하나만 담은 판정: 두 정리는 가정(약한 유형 대 강한 유형), 적용 범위(준선형 대 선형), 증명 방법(분포함수 적분 대 띠 영역의 최대원리)이 모두 다르므로 한 문서에 담으면 4절 제목 규칙의 'A와 B' 가 된다. Riesz-Thorin 은 성질 절에 '## Riesz-Thorin 정리와의 차이' 로 비교만 두고 링크 없이 이름을 썼다. 담은 것: L^1 과 L^2 약한 추정을 p=3/2 분포함수 적분에 각각 넣으면 한쪽은 무한대에서 다른 쪽은 0 에서 발산하므로 lambda 를 기준으로 f 를 가른다는 직관, 분포함수와 약한 유형과 준선형 정의, 대각 경우 정리와 Fubini 로 lambda 적분을 먼저 하는 증명 요지(상수가 (p-p_0)^{-1} 과 (p_1-p)^{-1} 을 인자로 가져 끝점에서 발산한다), 끝점을 잃는다는 것과 Hilbert 변환 예, Riesz-Thorin 과의 차이, p_i<=q_i 를 요구하는 일반형, 활용 넷(특이적분, 극대함수, Riesz 가능성, 에르고딕 평균). 태그는 #analysis #functional_analysis #measure_theory. 자식 후보: (1) Riesz-Thorin 정리 - 저장소에 없다. 부모는 lp-spaces 와 복소해석 쪽(holomorphic-functions 또는 최대원리 문서)이고 marcinkiewicz-interpolation 의 자식은 아니다(둘은 형제이고 선수관계가 없다). 만들면 lp-spaces 의 자식으로 단다. (2) Lorentz 공간과 실보간 - 없다. 일반형 절이 다루는 L^{p,q} 를 제대로 쓰려면 필요하다. (3) Hardy-Littlewood-Sobolev 부등식 - 없다. 활용 셋째가 이름만 쓴다. marcinkiewicz-interpolation 과 sobolev-spaces 가 부모 후보다. (4) 극대 에르고딕 부등식은 ergodic-theorem 이 담고 있어 활용 절 본문 링크로만 두었다.",
-      "createdAt": "2026-10-05T08:50:16.598Z",
-      "seq": 1708
-    },
-    {
-      "id": "3e7261b4",
-      "title": "riesz-thorin 의 후속 간선",
-      "priority": 11,
-      "note": "32차 회차(2026-10-05)에 riesz-thorin(Riesz-Thorin 정리, 78줄)을 썼다. 큐 229568fc 가 적은 자식 후보 (1) 이다. 부모는 holomorphic-functions 와 lp-spaces 둘이다. 복소해석 쪽을 부모로 둔 이유는 증명이 띠 영역의 정칙함수와 최대절댓값 원리를 쓰는 것이고 그것 없이는 정의 절의 Phragmen-Lindelof 원리를 읽을 수 없기 때문이다. holomorphic-functions 의 더 알아보기 '다른 분야에서의 쓰임' 묶음 맨 앞에 넣었다. marcinkiewicz-interpolation 과는 간선을 긋지 않았다. 둘은 형제이고 선수관계가 없다. 양쪽 문서가 서로 '## ...와의 차이' 절에서 본문 링크로 가리킨다. 담은 것: L^1 과 L^2 가정에서 f 를 |f|>1 로 가르면 노름의 합이 나오고 기하평균이 안 나와 막히는 직관, 가르는 대신 지수를 복소수로 움직인다는 다음 수, 보간 지수와 띠 영역과 Phragmen-Lindelof 원리, 정리와 f_z g_z 를 쓰는 증명 요지, Hausdorff-Young 부등식, Marcinkiewicz 와의 차이(가정이 세고 상수가 기하평균이며 끝점을 잃지 않지만 선형에만 쓰인다), 활용 넷(Fourier 변환, 합성곱과 Young 부등식, Schur 판정법, 복소 보간 공간). 태그는 #analysis #functional_analysis #complex_analysis #measure_theory. 자식 후보: (1) 복소 보간 공간과 Calderon 의 구성 - 저장소에 없다. 활용 넷째가 이름만 쓴다. (2) Hausdorff-Young 을 별도 문서로 떼지 않았다. 성질 절 한 절로 들어가고 보간의 직접 따름정리라 떼면 반쪽이 된다. (3) Stein 보간(작용소가 z 에 따라 변하는 판) - 없다. (4) riesz-thorin 은 현재 리프다. holomorphic-functions 의 최대절댓값 원리: 그 문서에 최대원리 절이 없어 riesz-thorin 정의 절이 Phragmen-Lindelof 를 자체적으로 진술하고 증명 요지까지 적었다. holomorphic-functions 를 보강할 때 최대절댓값 원리 절을 넣고 riesz-thorin 쪽에서 본문 링크로 가리키는 것이 낫다.",
-      "createdAt": "2026-10-05T09:01:43.292Z",
-      "seq": 1710
-    },
-    {
       "id": "4a85b962",
       "title": "32차 회차 결과와 analysis-overview 갈래 재편",
       "priority": 11,
@@ -1668,28 +1636,12 @@
       "seq": 1725
     },
     {
-      "id": "e8225573",
-      "title": "holder-spaces 의 후속 간선과 Schauder 추정",
-      "priority": 11,
-      "note": "33차에 holder-spaces(Hölder 공간, 127줄)를 lipschitz-maps 와 banach-spaces 의 자식으로 새로 달고 리프로 남겼다. check-cycle --allow-new 는 둘 다 OK 였다. banach-spaces 의 자식이 여섯이 되어 5절대로 묶음 셋('공간의 예' '쌍대성과 구조 정리' '콤팩트성과 고정점')으로 나눴고 order-check 는 통과했다. 태그는 #analysis #functional_analysis #topology 이고 주 분야 analysis 로 analysis-overview 의 'Lipschitz 조건' 갈래에 Rademacher 정리 뒤에 넣었다. 담은 것: sqrt(x) 가 Lipschitz 가 아니지만 지수 1/2 로 막히는 직관, Hölder 반노름과 C^{k,alpha} 정의, 완비성, 유계 영역에서 지수의 포함관계, alpha>1 이면 상수뿐이라는 정리, Morrey 부등식, C^{0,beta} 에서 C^{0,alpha} 로의 콤팩트 매입. 자식 후보: (1) Schauder 추정 - 큐 5858beea 가 남긴 항목이고 이제 Hölder 공간 문서가 있으므로 쓸 수 있다. 부모 판정이 필요하다. elliptic-regularity 와 holder-spaces 둘 다 부모 후보이고, 부모를 읽지 않으면 자식을 이해할 수 없는지의 기준으로는 둘 다 맞아 보인다. (2) Besov 공간이나 Sobolev 매입의 임계 경우 - 저장소에 없다. (3) Campanato 공간과 BMO - 없다. calderon-zygmund-theory 쪽에 가깝다. elliptic-regularity 의 활용 넷째에 holder-spaces 본문 링크를 달았다.",
-      "createdAt": "2026-10-05T16:46:42.887Z",
-      "seq": 1730
-    },
-    {
       "id": "1013bb9a",
       "title": "schauder-estimates 의 후속 간선",
       "priority": 11,
       "note": "33차에 schauder-estimates(Schauder 추정, 124줄)를 elliptic-regularity 와 holder-spaces 의 자식으로 새로 달고 리프로 남겼다. 두 부모 모두 리프였으므로 각각의 '아직 연결한 문서가 없다' 를 링크로 바꿨다. check-cycle --allow-new 는 둘 다 OK 였다. 태그는 #functional_analysis #analysis #measure_theory 로 elliptic-regularity 와 같게 두고 functional-analysis-overview 의 '고정점과 존재정리' 갈래에 타원형 정칙성 바로 뒤에 넣었다. 담은 것: Newton 퍼텐셜의 2계 도함수 적분이 유계 자료에서 log 로 발산하고 f(y)-f(x) 로 바꾸면 r^{alpha-1} 이 되어 수렴하는 직관, 일률 타원성과 Hoelder 계수 정의, 내부 추정과 계수 동결 증명 요지, 경계 추정, 지수의 필요성, 연속법으로 추정에서 존재를 얻는 정리. 자식 후보: (1) De Giorgi-Nash-Moser 정리 - 저장소에 없다. 계수가 유계 측정가능일 때의 C^{0,gamma} 추정이고 elliptic-regularity 와 calderon-zygmund-theory 쪽 부모가 후보다. 활용 넷째가 이름만 쓴다. (2) 최대값 원리 - 저장소에 harmonic-functions 안에 있는지 확인이 필요하다. 내부 추정의 C^0 항을 f 의 노름으로 바꾸는 자리에서 쓴다. (3) Krylov-Safonov 추정 - 없다. (4) 최소곡면과 Monge-Ampere 방정식 - 둘 다 저장소에 없고, 비선형 타원형 쪽 축이 아직 비어 있다.",
       "createdAt": "2026-10-05T16:49:44.687Z",
       "seq": 1731
-    },
-    {
-      "id": "e81fc9fb",
-      "title": "maximum-principle 의 후속 간선",
-      "priority": 11,
-      "note": "33차에 maximum-principle(최대값 원리, 113줄)을 harmonic-functions 의 자식으로 새로 달고 리프로 남겼다. 부모 하나이고 check-cycle --allow-new 는 OK 였다. harmonic-functions 의 자식이 셋이 되어 묶음 없이 정렬만 했고 최대값 원리를 Dirichlet 문제 앞에 두었다(order-check 통과). 태그는 #analysis #complex_analysis #functional_analysis 이고 주 분야 analysis 로 analysis-overview 의 '작용소와 함수해석' 갈래에 Green 함수 뒤에 넣었다. 담은 것: 최대점에서 A=B^2 로 tr(AH)=tr(BHB)<=0 을 얻는 직관, 아래 해와 위 해 정의, e^{gamma x_1} 섭동을 쓰는 약한 최대값 원리, c>=0 부호 조건과 sin x 반례, Hopf 보조정리, 강한 최대값 원리, 비교 원리와 선험 상한. schauder-estimates 의 내부 추정 뒤 문단에 본문 링크를 달았다. 자식 후보: (1) Perron 방법 - dirichlet-problem 안에 이미 있어 별도 문서가 아니다. (2) 점성해(viscosity solution) - 저장소에 없다. 최대값 원리를 정의로 승격하는 자리라 maximum-principle 이 부모로 맞다. (3) Harnack 부등식 - harmonic-functions 안에 절로 있다. 변계수 판(Moser Harnack)을 떼면 maximum-principle 과 elliptic-regularity 가 부모 후보다. (4) Alexandrov-Bakelman-Pucci 추정 - 없다. 비교 원리의 정량판이고 maximum-principle 의 자연스러운 자식이다. (5) 포물형 최대값 원리와 열방정식 - 저장소의 열방정식 문서 유무 확인이 필요하다.",
-      "createdAt": "2026-10-05T16:52:47.382Z",
-      "seq": 1732
     },
     {
       "id": "c4b559d1",
@@ -1722,38 +1674,6 @@
       "note": "2026-10-05 33차 전수 점검 결과. 손댄 문서는 없다.\n\n(1) 태그가 하나뿐인 문서 0 건. 2절의 for 루프 그대로 돌렸다. 큐 fdb6eb43 의 '분야 태그 회귀 점검' 이 여기서 끝난다.\n(2) 구형 구조('## 정의' 헤딩을 가진 문서) 0 건. 신형 전환이 모두 끝났다.\n(3) 1000줄을 넘는 문서 0 건. 가장 긴 것은 localization-rings 의 211줄이다. 8절의 분할 기준에 닿는 문서가 없다.\n(4) 'A와 B' 제목 24 건이고 실제 어긋남은 0 건이다. 4절의 grep -l '^# .*[와과] ' 은 쓸 수 없다. 이 환경의 로케일이 C 라 [와과] 가 바이트 범위로 해석되어 627 문서 전부를 보고한다(큐 c23c22b5 가 적은 오탐이 이것이고, 전부 보고된다는 점까지 확인했다). 대신 python 으로 제목 줄만 읽고 r\"[가-힣A-Za-z0-9\\)\\]]\\s*(와|과)\\s+\\S\" 로 거르면 24 건이 나온다. 그 24 건의 판정은 둘로 갈린다. 파일명이 양쪽을 다 담은 여덟(ideals-quotient-rings limits-colimits kleisli-eilenberg-moore luzin-sierpinski-sets selmer-tate-shafarevich formalism-hilbert-program fermat-euler-theorem dyson-rank-crank)은 어긋남이 아니다. 남은 열여섯(canonical-height dwork-rationality eisenstein-ideal greenberg-conjecture heegner-points herbrand-ribet np-completeness perfect-graphs s-cobordism serre-conjecture speh-representations unique-games vandiver-conjecture waldspurger-formula whittaker-models witten-asymptotics)은 모두 '개념 + 그 개념에 답하는 정리' 꼴이고, 4절이 'Néron–Tate 높이와 Mordell–Weil 정리' 를 예로 들어 한 주제로 허용하는 모양이다. 따라서 전부 그대로 둔다. 다음 회차에 이 항목을 다시 볼 때는 위 python 거르기로 돌리고 24 건이면 통과시킨다.",
       "createdAt": "2026-10-05T17:04:27.234Z",
       "seq": 1737
-    },
-    {
-      "id": "46780a64",
-      "title": "stone-cech-compactification 의 후속 간선",
-      "priority": 11,
-      "note": "35차에 새로 쓴 문서로 더 알아보기가 비어 있다. 후속 후보는 Hindman 정리(같은 회차에 push), Gelfand 표현과 가환 C* 대수(문서 없음), 필터와 그물(큐 48753248). banach-alaoglu 는 tychonoff-theorem 의 자식이라 이 문서의 자식이 아니다",
-      "createdAt": "2026-10-06T00:43:33.454Z",
-      "seq": 1747
-    },
-    {
-      "id": "051cc381",
-      "title": "hindman-theorem 의 후속 간선",
-      "priority": 11,
-      "note": "35차에 새로 쓴 문서로 더 알아보기가 비어 있다. 후속 후보는 IP 집합과 중심 집합(문서 없음), Rado 정리(문서 없음), van der Waerden 정리의 동역학 증명. ramsey-theory 의 Schur 정리 절이 Rado 정리를 한 줄로 언급한다",
-      "createdAt": "2026-10-06T00:46:44.907Z",
-      "seq": 1748
-    },
-    {
-      "id": "1ce34ca0",
-      "title": "erdos-stone-theorem 의 후속 간선",
-      "priority": 11,
-      "note": "35차에 새로 쓴 문서로 더 알아보기가 비어 있다. 후속 후보는 Kovari-Sos-Turan 상한(zarankiewicz-problem 에 이미 있어 별도 문서가 아니다), 초그래프 Turan 문제(문서 없음), 그래프 극한과 graphon(문서 없음). 색칠수 2 의 경우로 가는 zarankiewicz-problem 은 turan-theorem 의 자식이라 이 문서의 자식으로 중복이다",
-      "createdAt": "2026-10-06T00:58:30.123Z",
-      "seq": 1754
-    },
-    {
-      "id": "2f5f1f4f",
-      "title": "leray-schauder-degree 의 후속 간선",
-      "priority": 11,
-      "note": "35차에 새로 쓴 문서로 더 알아보기가 비어 있다. 후속 후보는 분기 이론과 Crandall-Rabinowitz 정리(문서 없음), 비선형 타원 방정식의 존재론(문서 없음). schauder-estimates 와 lax-milgram 은 본문 링크로 썼고 둘 다 sobolev-spaces 계열이라 자식이 아니다",
-      "createdAt": "2026-10-06T01:02:39.284Z",
-      "seq": 1757
     },
     {
       "id": "972281bf",
@@ -1802,22 +1722,6 @@
       "note": "36차(2026-10-06) 회귀 점검 기록. docs 647 개에 다음을 전수로 돌려 새 위반이 0 건이다. (1) 4절 수식 검사 다섯(awk 이스케이프, 태그로 읽히는 부등호, 링크로 읽히는 대괄호, 줄 끝 백슬래시, 이스케이프 안 된 밑줄)과 render-check. 밑줄 보고 2 건은 finite-fields:131 과 unique-factorization-domains:89 의 각주 URL 안 밑줄로 큐 b452028c 가 판정한 오탐이다. (2) 문장형 헤딩 grep. 보고 15 건이 전부 '## 증명의 요지' 로 큐 f7c54f08 판정대로 명사구 오탐이다. (3) 비유 금지 grep. 보고 4 건이 elliptic-curves:118 'Montgomery 사다리', lie-algebras:162 '사다리 연산자', post-quantum-cryptography:126 '함정문' 둘로 큐 dc8b9099 가 판정한 용어 오탐이다. (4) operatorname 류 금지 매크로, 열린 문제 절 이름, 범위 뭉뚱그린 문장, 코드블록 언어(javascript/typescript/mermaid 밖), '## 빈자리' 류 절, 개관 수록 매핑, README 뿌리 diff, 개관 지도 mermaid 의 Mathieu/Golay/Newton 노드. 전부 0 건이거나 실제 간선과 일치한다. (5) 번역체 grep 을 이번 회차 새 문서 넷에 돌려 golay-codes:83 의 '자기동형군으로 주어진다' 하나를 능동으로 고쳤다. 나머지 보고는 '이어진다', '떨어진다' 로 큐 49d7bd05 가 판정한 '어진다' 오탐이다. (6) 큐 44ca5d52 의 라틴 혼동 키릴·그리스 문자 검사와 5b750f72 의 수식 안 글자 연산자 검사를 새 문서 넷에 돌려 0 건이다. 스크립트는 스크래치패드에 node 로 만들었다.",
       "createdAt": "2026-10-06T08:59:49.413Z",
       "seq": 1788
-    },
-    {
-      "id": "63e30041",
-      "title": "stochastic-differential-equations 의 후속 간선",
-      "priority": 11,
-      "note": "2026-10-06 37차에 새로 썼다(160줄, 부모 ito-calculus 와 ordinary-differential-equations, probability-overview 연속시간 확률과정 갈래). 자식은 feynman-kac 과 diffusion-models 둘. 후속 후보: Fokker-Planck 방정식 문서(성질 절의 전진방정식이 독립 문서가 될 분량인지), Langevin 방정식과 Gibbs 측도 표본추출(대표적인 해 넷째 줄, wasserstein-gradient-flow 와 묶일 자리), Euler-Maruyama 와 Milstein 의 수렴 차수(수치해석 쪽), Zakai-Kushner 필터링 방정식(kalman-filter 의 연속시간 부모 자리). ito-calculus 는 121줄에서 110줄로 줄었고 '## 필터링과 추정' 절은 지웠다(내용은 새 문서 활용 절로).",
-      "createdAt": "2026-10-06T12:44:37.732Z",
-      "seq": 1792
-    },
-    {
-      "id": "4ab42143",
-      "title": "kolmogorov-complexity 의 후속 간선",
-      "priority": 11,
-      "note": "2026-10-06 37차에 새로 썼다(120줄, 부모 computability 와 entropy, computation-overview '계산 가능성과 계층' 갈래 끝, 지도에 CB --> KC 추가). 자식은 아직 없다. 후속 후보: Martin-Lof 무작위성(큐 62cc389f, 이제 부모가 둘 다 있다. pi01-classes 와 이 문서), Chaitin 상수 Omega(활용 둘째 절이 이름만 쓴다. 독립 문서보다 무작위성 문서의 절이 맞을 수 있다), 알고리즘적 상호정보량(성질 준가법성 절). 활용 '최소기술길이' 절이 regularization 의 벌점항을 가리키는데 model-selection 문서가 없어 링크를 걸지 못했다.",
-      "createdAt": "2026-10-06T12:49:11.264Z",
-      "seq": 1796
     },
     {
       "id": "4fffe303",
@@ -4522,6 +4426,14 @@
       "note": "group_theory. 부모 chevalley-groups, etale-cohomology. kazhdan-lusztig 131 과 broue-conjecture 가 유한 Chevalley 군의 지표를 이름만 쓴다. Deligne–Lusztig 다양체의 l 진 코호몰로지로 만드는 가상 지표 R_T^theta. 2026-12-11 에 제목, 헤딩으로 없음을 확인했다(broue-conjecture 본문에만 이름이 있다).",
       "createdAt": "2026-12-11T08:52:38.003Z",
       "seq": 3777
+    },
+    {
+      "id": "7bf072b7",
+      "title": "정칙성 구조 (regularity structures)",
+      "priority": 10,
+      "note": "확률/해석. 부모 후보 rough-paths, kpz-universality. rough-paths 활용 절이 이름만 쓴다. 모형과 재정규화, KPZ 와 Φ⁴₃ 방정식의 국소 해.",
+      "createdAt": "2026-12-11T12:59:15.457Z",
+      "seq": 3778
     },
     {
       "id": "dfb3e493",
