@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T17:03:42.298Z",
-  "nextSeq": 3783,
+  "savedAt": "2026-12-11T21:01:01.524Z",
+  "nextSeq": 3787,
   "items": [
     {
       "id": "ca47a1a3",
@@ -1596,14 +1596,6 @@
       "seq": 1695
     },
     {
-      "id": "6f04c68a",
-      "title": "쌍 상관 추측의 후속 간선과 저수준 통계",
-      "priority": 11,
-      "note": "31차 회차에 pair-correlation-conjecture(쌍 상관 추측, 102줄)를 riemann-hypothesis 와 determinantal-point-process 의 자식으로 새로 달고 리프로 남겼다. 큐 c414ed09(무작위 행렬과 L 함수 신설)의 처리 결과다. 제목을 '무작위 행렬과 L 함수' 로 두지 않은 이유는 4절 제목 규칙의 'A와 B' 금지다. 담은 것: Riemann-von Mangoldt 공식으로 평균 간격 2pi/ln(T/2pi) 를 구하고 가까운 쌍의 빈도는 그 공식으로 나오지 않음을 보인 직관, 정규화 영점과 쌍 상관 추측의 적분 진술, Montgomery 함수 F(alpha,T) 와 min(|alpha|,1) 동치, Montgomery 정리와 명시 공식을 통한 증명 요지(대각항 Mertens, 비대각항 Montgomery-Vaughan, |alpha|>=1 에서 Hardy-Littlewood 추측), 단순 영점 2/3 하한, 간격 하극한 0.68, 쌍 상관이 세 고전군에서 같다는 것, 활용 넷(Keating-Snaith 모멘트, Katz-Sarnak, Dirichlet L 함수 비소멸, 무작위 행렬 결과의 근거). 태그는 #number_theory #probability #complex_analysis. 자식 후보: (1) 저수준 통계(low-lying zeros)와 Katz-Sarnak 대칭형 - 저장소에 없다. 성질 절 '대칭형에 둔감한 통계' 와 활용 둘째가 이름만 쓴다. 부모는 pair-correlation-conjecture 와 유한체 위 곡선 쪽 문서다. (2) Keating-Snaith 모멘트 추측 - 없다. CUE 특성다항식 모멘트와 Barnes G 함수가 내용이고 haar-measure 가 공동 부모 후보다. (3) 쌍둥이 소수에 대한 Hardy-Littlewood 추측 - twin-primes 문서가 없어 성질 절에서 링크 없이 이름만 썼다. prime-gaps 가 부모 후보다. (4) wigner-semicircle 과 tracy-widom 은 부모로 두지 않았다. 쌍 상관에 필요한 것은 전역 밀도나 최대 고윳값이 아니라 sine 핵이므로 determinantal-point-process 하나로 충분하고, 5절의 부모 3개 이하 기준에도 맞다. wigner-semicircle 은 활용 절 본문 링크로 두었다. c414ed09 가 남긴 다른 자식 후보 둘(Mertens 추측, Weil 명시 공식)은 아직 문서가 없다.",
-      "createdAt": "2026-10-05T05:13:39.442Z",
-      "seq": 1700
-    },
-    {
       "id": "4a85b962",
       "title": "32차 회차 결과와 analysis-overview 갈래 재편",
       "priority": 11,
@@ -1634,22 +1626,6 @@
       "note": "2026-09-25 둘째 회차에 새 문서 셋(cw-complexes, banach-tarski, vitali-set)을 쓴 뒤 전수로 돌려 누락 0 건이다. 셋 다 주 분야 개관의 갈래에 넣었다: cw-complexes -> topology-overview '호모토피와 호몰로지', banach-tarski -> foundations-overview '집합론의 기초', vitali-set -> measure-theory-overview '측도와 가측성'. 검사법은 앞 note 그대로다(분야 태그를 개관 id 로 옮기는 bash 연상 배열을 만들고 개관이 아닌 문서마다 첫 태그를 읽어 그 개관이 링크하는지 grep). 개관이 따로 없는 주 분야 태그 셋은 수가 그대로다: complexity 5(approximation-algorithms, np-completeness, p-np, pcp-theorem, unique-games), philosophy_of_math 4, data_structures 2. 셋 다 4.5절의 10 개 기준에 못 미치고 다른 개관이 이미 거두고 있다. 앞 note 가 남긴 감시 항목(complexity 가 10 개를 넘으면 computation-overview 에서 뗄지 판정)은 아직 5 개이므로 그대로 둔다. 새 문서를 여러 개 쓴 회차 뒤에 다시 돌릴 것\n\n2026-10-05 32차 회차에 새 문서 둘(homotopy-type-theory, higher-inductive-types)을 쓴 뒤 4.5절의 매핑 검사기를 docs 627 개로 전수 실행해 누락 0 건, 매핑 없는 태그 0 건이다. 둘 다 주 태그가 foundations 이므로 foundations-overview 의 '구성적 논리' 갈래에 Curry-Howard 다음 줄로 차례로 넣었다. 개관의 지도 mermaid 에는 넣지 않았다. 그 지도의 노드가 이미 22 개여서 4.5절의 '핵심 문서 12~20개' 상한에 닿았고, 두 문서는 Curry-Howard 아래의 심화라 핵심 축이 아니다. 지도는 실제 간선의 부분그래프라는 조건만 지키면 되므로 넣지 않아도 어긋나지 않는다.",
       "createdAt": "2026-10-05T13:02:21.017Z",
       "seq": 1725
-    },
-    {
-      "id": "1013bb9a",
-      "title": "schauder-estimates 의 후속 간선",
-      "priority": 11,
-      "note": "33차에 schauder-estimates(Schauder 추정, 124줄)를 elliptic-regularity 와 holder-spaces 의 자식으로 새로 달고 리프로 남겼다. 두 부모 모두 리프였으므로 각각의 '아직 연결한 문서가 없다' 를 링크로 바꿨다. check-cycle --allow-new 는 둘 다 OK 였다. 태그는 #functional_analysis #analysis #measure_theory 로 elliptic-regularity 와 같게 두고 functional-analysis-overview 의 '고정점과 존재정리' 갈래에 타원형 정칙성 바로 뒤에 넣었다. 담은 것: Newton 퍼텐셜의 2계 도함수 적분이 유계 자료에서 log 로 발산하고 f(y)-f(x) 로 바꾸면 r^{alpha-1} 이 되어 수렴하는 직관, 일률 타원성과 Hoelder 계수 정의, 내부 추정과 계수 동결 증명 요지, 경계 추정, 지수의 필요성, 연속법으로 추정에서 존재를 얻는 정리. 자식 후보: (1) De Giorgi-Nash-Moser 정리 - 저장소에 없다. 계수가 유계 측정가능일 때의 C^{0,gamma} 추정이고 elliptic-regularity 와 calderon-zygmund-theory 쪽 부모가 후보다. 활용 넷째가 이름만 쓴다. (2) 최대값 원리 - 저장소에 harmonic-functions 안에 있는지 확인이 필요하다. 내부 추정의 C^0 항을 f 의 노름으로 바꾸는 자리에서 쓴다. (3) Krylov-Safonov 추정 - 없다. (4) 최소곡면과 Monge-Ampere 방정식 - 둘 다 저장소에 없고, 비선형 타원형 쪽 축이 아직 비어 있다.",
-      "createdAt": "2026-10-05T16:49:44.687Z",
-      "seq": 1731
-    },
-    {
-      "id": "c4b559d1",
-      "title": "de-giorgi-nash-moser 의 후속 간선",
-      "priority": 11,
-      "note": "33차에 de-giorgi-nash-moser(De Giorgi-Nash-Moser 정리, 128줄)를 elliptic-regularity 와 holder-spaces 의 자식으로 새로 달았다. 두 부모 모두 자식이 schauder-estimates 하나였고 그 뒤에 넣었다(order-check 통과). check-cycle --allow-new 은 둘 다 OK 였다. 태그는 #analysis #functional_analysis #measure_theory 이고 주 분야 analysis 로 analysis-overview 의 '작용소와 함수해석' 갈래에 최대값 원리 뒤에 넣었다. elliptic-regularity 의 'De Giorgi-Nash-Moser 정리' 절 본문에 링크를 달았다(그 절은 세 줄짜리 요약으로 남겨 두었다. 지우면 그 문서의 계단 구조 서술이 끊긴다). 담은 것: 계수 동결 논법이 측정가능 계수에서 멈추는 직관과 시험함수를 해로 만들어 얻는 적분 부등식, 발산형 약한 해와 진동 정의, Caccioppoli 부등식, 정리와 De Giorgi 반복, Moser 의 Harnack 부등식, Meyers 예로 본 지수와 타원성 비. 자식 후보: (1) Krylov-Safonov 추정 - 저장소에 없다. 비발산형 측정가능 계수의 Harnack 이고 이 문서와 maximum-principle 이 부모 후보다. (2) p-Laplace 방정식 - 없다. 활용 넷째가 이름만 쓴다. (3) 최소곡면 - 없다. 비선형 타원형 축이 비어 있다. (4) Hilbert 의 열아홉째 문제를 별도 문서로 둘지 판단이 필요하다. 활용 첫 항목이 증명의 순서까지 적었으므로 지금은 필요하지 않다고 본다. (5) 포물형 판(Nash) 과 열방정식 - 저장소에 열방정식 문서가 있는지 확인이 필요하다.",
-      "createdAt": "2026-10-05T16:55:51.990Z",
-      "seq": 1733
     },
     {
       "id": "f5b8e8db",
@@ -1724,36 +1700,12 @@
       "seq": 1788
     },
     {
-      "id": "4fffe303",
-      "title": "martin-lof-randomness 의 후속 간선",
-      "priority": 11,
-      "note": "2026-10-06 37차에 새로 썼다(96줄, 부모 pi01-classes 와 kolmogorov-complexity, computation-overview '계산 가능성과 계층' 갈래, 지도에 KC --> MLR 추가). 자식은 아직 없다. 후속 후보: Schnorr 무작위성과 계산가능 무작위성(이 문서가 다루지 않은 약한 무작위성 개념들, 세 개념의 분리 정리), 알고리즘적 학습이론의 Solomonoff 귀납, van Lambalgen 정리(두 수열의 결합 무작위성). 큐의 62cc389f 는 이 작업으로 소진해 remove 했다.",
-      "createdAt": "2026-10-06T12:52:15.118Z",
-      "seq": 1799
-    },
-    {
-      "id": "967a1cca",
-      "title": "potts-model 의 후속 간선",
-      "priority": 11,
-      "note": "2026-10-06 37차에 새로 썼다(107줄, 부모 tutte-polynomial 하나, combinatorics-overview '확률적 방법과 무작위 구조' 갈래). 자식은 아직 없다. tutte-polynomial 이 리프에서 벗어났다. 후속 후보: Ising 모형(이 문서 '특수한 값' 절이 q=2 를 세 줄로 요약한다. 평면 그래프의 Pfaffian 해, Onsager 해, 임계지수가 독립 문서 분량), 무작위 클러스터 모형(이 문서 정의 절의 셋째 항목. FKG 부등식과 결합 논법, 단조성이 독립 문서 분량), Swendsen-Wang 의 혼합시간. 'Potts 모형 분배함수' 로 들어 있던 큐 7588240a 는 이 작업으로 소진해 remove 했다.",
-      "createdAt": "2026-10-06T12:56:43.430Z",
-      "seq": 1800
-    },
-    {
       "id": "26735f22",
       "title": "thue-equation 을 s-unit-equation 의 자식으로 두지 않은 판정",
       "priority": 11,
       "note": "2026-10-06 37차에 s-unit-equation 을 새로 쓰며 판정했다. s-unit-equation 활용 첫 절이 Thue 방정식의 유한성을 이 방정식으로 환원하므로 응용 관계는 성립한다. 그러나 5절 '더 알아보기의 기준' 둘째 질문(부모를 빼도 자식의 개요가 그대로 읽히는가)에서 thue-equation 의 개요는 Baker 정리만으로 읽히고 S-단위 방정식 없이도 성립한다. baker-theorem 이 이미 thue-equation 의 부모이자 s-unit-equation 의 부모이므로 간선을 더하면 조상 경로가 중복된다. 그래서 간선을 넣지 않고 s-unit-equation 활용 절의 본문 링크로 두었다. thue-equation:63 의 'S-단위 방정식' 항목도 본문 언급으로 남긴다.",
       "createdAt": "2026-10-06T13:00:05.347Z",
       "seq": 1802
-    },
-    {
-      "id": "6016117c",
-      "title": "s-unit-equation 의 후속 간선",
-      "priority": 11,
-      "note": "2026-10-06 37차에 새로 썼다(98줄, 부모 dirichlet-unit-theorem 과 baker-theorem, number-theory-overview 의 Baker/Thue 갈래). 자식은 아직 없다. dirichlet-unit-theorem 이 리프에서 벗어났다. 후속 후보: 부분공간 정리(Schmidt subspace theorem. 이 문서 활용 셋째 절과 성질 '해의 개수 상계' 절이 이름만 쓴다. diophantine-approximation 과 roth 쪽 자리), Thue-Mahler 방정식, 단위 방정식의 함수체 판. 직관 절의 x^3-2y^3=1 예는 thue-equation 의 예와 겹치지 않는지 다음 보강에서 대조할 것.",
-      "createdAt": "2026-10-06T13:00:05.468Z",
-      "seq": 1803
     },
     {
       "id": "0a7a3307",
@@ -1794,14 +1746,6 @@
       "note": "37차(2026-10-06) 점검 결과. 새로 발견한 위반은 없다.\n\n문장형 헤딩 전수 grep 은 15 건을 보고했고 전부 '## 증명의 요지' 다. 4절이 권장하는 표현이므로 오탐이고, 같은 판정이 큐 항목 f7c54f08 에 이미 있다. 비유 금지 grep 전수는 4 건(elliptic-curves:118, lie-algebras:162, post-quantum-cryptography:126 두 곳)을 보고했고 전부 굳은 용어라 큐 항목 dc8b9099 의 판정과 같다. 새 메모를 따로 만들지 않았다.\n\n이번 회차 새 문서 셋(asymptotic-series multiple-zeta-values iterated-forcing)과 고친 문서 다섯(euler-maclaurin power-series forcing borel-conjecture riemann-zeta laplace-method)에 라틴 혼동 키릴·그리스 문자 검사(큐 44ca5d52)와 수식 안 글자 연산자 검사(큐 5b750f72)를 돌려 0 건을 확인했다. 번역체 '어진다' 검사는 iterated-forcing:67 의 '다루어진다' 를 잡아 능동으로 고쳤다(커밋 4616978).",
       "createdAt": "2026-10-06T16:58:36.270Z",
       "seq": 1814
-    },
-    {
-      "id": "e56d0cd5",
-      "title": "riemann-stieltjes-integral 의 후속 간선",
-      "priority": 11,
-      "note": "37차에 쓴 riemann-stieltjes-integral(134줄)은 리프다. 후보 둘. (1) ito-calculus: 그 문서 5줄이 RS 적분으로 정의할 수 없다는 것을 동기로 삼으므로 선수관계가 맞지만, ito-calculus 의 현재 부모가 brownian-motion 과 martingales 둘이고 RS 를 더하면 셋이 된다. 5절의 '간선은 심화나 has 일 때만' 기준으로는 Ito 적분이 RS 의 심화가 아니라 다른 적분이어서 판단이 필요하다. (2) 수치적분(사다리꼴 규칙, Gauss 구적) 문서가 저장소에 없다. RS 합의 특수화이므로 만들면 자식이 된다. 큐에 별도 항목이 있는지 확인할 것",
-      "createdAt": "2026-10-06T20:50:01.626Z",
-      "seq": 1818
     },
     {
       "id": "36e005e7",
@@ -2492,54 +2436,6 @@
       "seq": 697
     },
     {
-      "id": "c162c9e2",
-      "title": "nonstandard-analysis 의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-20 회차에 새로 썼다(119줄, 부모 limits 와 lowenheim-skolem, foundations 개관 '논리' 갈래). 리프다. lowenheim-skolem 의 '비표준 해석학' 절 두 문장은 요약으로 줄이고 링크를 걸었다. limits 의 자식이 6 개가 되어 5절대로 '수렴을 다루는 틀' 과 '급수와 응용' 두 묶음으로 나눴다. 후속 후보 셋. (1) 초곱과 Los 정리. lowenheim-skolem:45 가 ultraproduct 구성을 언급만 하고 문서가 없다. 부모는 first-order-logic 과 boolean-algebras 이고 nonstandard-analysis 의 형제 자리다. (2) Loeb 측도. 활용 절에서 이름만 썼고 부모는 nonstandard-analysis 와 측도론 쪽이다. (3) 모형론(기본 부분구조, 범주성, Morley 정리, 안정성 이론). lowenheim-skolem 노트가 남긴 항목이고 이 문서보다 lowenheim-skolem 의 직계 자식 자리에 가깝다. 보수성 절은 Robinson 원저를, 교재 항목은 Keisler 를 각주로 달았다",
-      "createdAt": "2026-09-20T04:51:15.726Z",
-      "seq": 706
-    },
-    {
-      "id": "b3033078",
-      "title": "erdos-renyi-graphs 의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-20 회차에 새로 썼다(부모 probabilistic-method, combinatorics-overview 의 '극단 조합론과 확률적 방법' 갈래, 116줄). 주 분야를 확률론이 아니라 조합론으로 잡았다. probability-overview 의 갈래 넷(기초와 극한정리, 조건부 구조, 연속시간 과정, 무작위 행렬과 점과정) 어디에도 무작위 이산구조가 들어갈 자리가 없고, combinatorics-overview 에는 확률적 방법 바로 다음 자리가 있었다. 무작위 이산구조 문서가 둘 이상 늘면 probability-overview 에 갈래를 하나 만들지 그때 판정할 것. 직관 절은 고립점 세기 하나만 끌고 가 1차·2차 적률법의 필요를 보이고, 성질 절에서 두 부등식으로 형식화했다. 리프다. 후속 후보: 1 차 논리의 0-1 법칙(foundations 쪽 first-order-logic 과 이을 수 있다), 구성 모형과 선호적 연결(활용 절 셋째 항목의 '실제 네트워크와의 차이'를 받는다), Friedgut-Kalai 의 날카로운 문턱, 랜덤 그래프의 Hamilton 성(hamiltonian-cycles 와 이을 것. Posa 의 회전 논법)",
-      "createdAt": "2026-09-20T16:50:36.828Z",
-      "seq": 755
-    },
-    {
-      "id": "dece5714",
-      "title": "stone-weierstrass 의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-20 회차에 새로 썼다(부모 uniform-convergence, analysis-overview 의 '극한과 연속' 갈래에서 arzela-ascoli 바로 뒤, 93줄). 직관 절은 점 쌍마다 맞춘 근사를 이어 붙이려면 최댓값이 필요하고 최댓값에는 절댓값이 필요하다는 한 줄기로 끌고 갔다. 성질 절의 증명은 그 순서를 세 단계로 형식화했다. Bernstein 다항식과 복소 판본의 반례(단위원 위의 z 다항식)도 성질 절에 두었다. banach-spaces, fourier-series, spherical-harmonics 를 본문 링크했다. 리프다. 후속 후보: Korovkin 정리(양작용소 열의 근사. Bernstein 을 특수 경우로 거둔다), 국소 콤팩트 판본과 무한원점에서 사라지는 함수의 대수 C_0(X), 격자 판본(Stone 의 원논문 후반부), Gelfand-Naimark 와 가환 C*-대수(functional-analysis 쪽 문서가 생기면 이을 것)",
-      "createdAt": "2026-09-20T16:52:13.390Z",
-      "seq": 756
-    },
-    {
-      "id": "f9af7351",
-      "title": "lp-spaces 의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-20 회차에 새로 썼다(부모 lebesgue-integral 과 banach-spaces, functional-analysis-overview 의 '공간' 갈래에서 Banach 공간 다음, 129줄). 제목을 '$L^p$ 공간' 으로 수식 그대로 썼고 render-check 를 통과한다. 직관 절은 지수를 올릴수록 큰 값에 주는 가중이 커진다는 한 줄기로 끌고 가 p 제곱근을 씌우는 이유(상수배)와 p<1 을 버리는 이유(p=1/2 에서 두 지시함수로 삼각부등식이 깨지는 계산)까지 갔다. 성질 절은 Hölder, Minkowski, Riesz-Fischer, 포함관계와 조밀성, 쌍대공간 다섯이다. hilbert-spaces, dominated-convergence, radon-nikodym, fourier-series, uniform-integrability 를 본문 링크했다. 리프다. 후속 후보: Sobolev 공간(활용 절 셋째 항목. 이미 큐에 ac64049c 로 있다. 부모를 lp-spaces 로 둘 것), 보간정리(Riesz-Thorin 과 Marcinkiewicz), 약한 L^p 와 최대함수, L^p 의 볼록성과 Clarkson 부등식(반사성의 근거), 수열공간 ell^p 를 따로 뗄지",
-      "createdAt": "2026-09-20T16:54:04.220Z",
-      "seq": 757
-    },
-    {
-      "id": "3c7574f3",
-      "title": "sturm-liouville 의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-20 회차에 새로 썼다(부모 ordinary-differential-equations, analysis-overview 의 '미분과 적분' 갈래에서 상미분방정식 바로 뒤, 127줄). 직관 절은 길이 pi 인 줄의 진동 하나를 끝까지 끌고 가, 계수가 변하면 해가 사인이 아니지만 직교성은 부분적분 두 번의 항등식에서 그대로 나온다는 데까지 갔다. 성질 절은 직교성, 이산성과 완전성(Green 함수로 콤팩트 자기수반 작용소로 바꾸는 절차), Sturm 진동정리 셋이다. hilbert-spaces, spherical-harmonics, bounded-operators 를 본문 링크했다. 리프다. 후속 후보: 특이 Sturm-Liouville 문제와 Weyl 의 극한점·극한원 분류, Prufer 변환과 고유값의 수치 계산, 1 차원 Schrodinger 작용소와 산란 이론, Legendre 와 Bessel 을 각각 문서로 뗄지",
-      "createdAt": "2026-09-20T16:55:53.401Z",
-      "seq": 759
-    },
-    {
-      "id": "18b16b60",
-      "title": "o-minimality 의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-20 회차에 새로 썼다(부모 model-theory, foundations-overview 논리 갈래, 91줄). model-theory 의 리프를 풀려고 그 활용 절 둘째 항목(실폐체 양화사 소거와 Tarski 결정 절차)을 독립 문서로 뗀 것이다. lie-groups 를 활용 절에서 링크했다. 리프다. 후속 후보: Pila-Wilkie 셈 정리(활용 절 셋째 항목. Manin-Mumford 와 André-Oort 로 이어지고 elliptic-curves, modular-curves 쪽과 이을 수 있다), Wilkie 정리와 Pfaffian 함수(성질 절 'o-최소인 구조' 가 부른다), 준해석적 집합과 tame 위상(활용 절 둘째 항목). 셀 분해 정리의 증명 요지를 두 문단으로 줄여 두었으니 별도 문서로 떼면 그쪽에서 단조성 정리까지 다룰 것. 같은 회차에 판정한 것: 안정성 이론과 Ax-Grothendieck 정리도 model-theory 의 자식 자리이지만 아직 문서가 없다",
-      "createdAt": "2026-09-20T21:00:48.450Z",
-      "seq": 773
-    },
-    {
       "id": "b21e6f13",
       "title": "제목 규칙 위반 훑기 (다음 차수)",
       "priority": 10,
@@ -2554,14 +2450,6 @@
       "note": "2026-09-23 회차에 26 개 분야 태그 전부에 4.5절 누락 검사를 돌려 0 건이다(직전 차수 462 문서에서 485 로 23 개 늘었다). 이번 회차에 새로 쓴 세 문서도 개관에 넣었다: molecular-species 는 조합론 개관 조합적 종 다음 줄, jacobian-variety 는 복소해석 개관 Riemann 곡면 다음 줄, erdos-sierpinski-duality 는 기초론 개관 기수 불변량 다음 줄이다. 같은 회차에 주 분야(성격 태그를 뺀 첫 태그)별 문서 수를 셌다: number_theory 98, analysis 39, combinatorics 31, probability 27, graph_theory 21, topology 19, linear_algebra 19, differential_geometry 17, algebra 17, set_theory 16, logic 16, algebraic_topology 16, category_theory 13, ring_theory 12, optimization 12, measure_theory 12, complex_analysis 12, group_theory 11, functional_analysis 11, computation 10, order_theory 9, statistics 8, cryptography 6, machine_learning 5, information_theory 5, philosophy_of_math 3. 10 개 이상인 분야에 개관이 모두 있으므로 4.5절이 말한 '개관 없는 분야' 는 지금 없다. 다음 후보는 order_theory 와 statistics 인데 둘 다 개관이 이미 있다. 이 갈래의 검사기와 MAP 은 앞 항목 fe4acf16 의 note 에 적혀 있으므로 그것을 그대로 쓴다",
       "createdAt": "2026-09-23T09:01:57.695Z",
       "seq": 1005
-    },
-    {
-      "id": "8fd1250b",
-      "title": "Szemeredi-Trotter 의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-24 회차에 szemeredi-trotter 를 새로 썼다(부모 planar-graphs 와 zarankiewicz-problem, combinatorics-overview 의 극단 조합론 갈래 Zarankiewicz 다음 줄, 118줄). zarankiewicz-problem 의 부모 교체(graphs 를 빼고 turan-theorem 으로)는 다른 세션이 이미 해 두어 손대지 않았다. 문서 구성: 개요, 직관(접촉 이분 그래프에 K_{2,2} 가 없어 KST 가 n^{3/2} 를 주고 사영평면이 그것을 달성하지만 실평면에 그려지지 않는다. 직선 위 이웃 접촉점을 이으면 교차가 직선 쌍 수로 제한된다), 정의(접촉수 I(P,L)), 성질(정리, 교차수 부등식을 쓴 증명, 격자 하한 구성, KST 와 갈리는 자리가 실현 가능성, 곡선 판본), 활용(단위 거리 O(n^{4/3}), 합-곱 문제의 Elekes 논증, 극단 구성의 기하적 제약). 리프다. 후속 후보: 교차수 부등식(planar-graphs 에 교차수 절이 없어 이 문서가 진술만 하고 각주로 넘겼다. euler-characteristic 과 planar-graphs 가 부모), 합-곱 추측(활용 둘째. additive combinatorics 쪽 문서가 있는지 확인), 단위 거리 문제와 서로 다른 거리 문제(Guth-Katz 의 평면 해결). 정의 없이 쓴 용어: 교차수, 위수 q 의 사영평면(finite-projective-planes 에 있다), Elekes 논증",
-      "createdAt": "2026-09-24T00:58:46.674Z",
-      "seq": 1067
     },
     {
       "id": "9cc164f8",
@@ -2596,22 +2484,6 @@
       "seq": 1089
     },
     {
-      "id": "459bfc9a",
-      "title": "Hopf 불변량의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-24 회차에 hopf-invariant(Hopf 불변량)를 새로 썼다(부모 cohomology 와 fibrations 둘, 위상 개관 대수적 위상 갈래 올화 다음 줄, 101줄). README 를 505/913 으로 맞췄다. 큐 항목 '올화의 후속 간선' 이 남긴 후보 넷 가운데 넷째(Hopf 불변량과 Adams 의 1 정리)를 처리한 것이다. 나머지 후보의 현재 상태: 첫째(Serre 스펙트럼 수열)는 spectral-sequences 로 이미 있고 fibrations 의 자식이다. 셋째(주다발과 분류공간)는 classifying-spaces 가 이미 있고 부모가 characteristic-classes 다. 둘째(고리공간과 스펙트럼)만 남았다. 부모 판정: fibrations 는 Hopf 올화 셋이 이 문서의 대상이라 넣었고, cohomology 는 정의가 컵곱이라 넣었다. 둘 사이에 조상관계가 없어 5절의 '4개 이상이면 뺀다' 가 걸리지 않는다. 제목 판정: 'Hopf 불변량과 Adams 의 1 정리' 로 하지 않고 파일명대로 'Hopf 불변량' 으로 좁혔다. Adams 의 정리는 성질 절의 한 항목이다. 문서 구성: 개요, 직관(차원이 같은 사상은 차수로 세는데 S^3->S^2 는 H_3(S^2)=0 이라 정수가 나오지 않는 데서 막히고, 사상 대신 사상뿔 C_f 를 보아 알파의 제곱이 베타의 몇 배인지로 푼다. 상수사상이면 쐐기합이라 0, Hopf 사상이면 CP^2 라 1 이라는 계산까지 한 예로 끌고 갔다), 정의(사상뿔, 코호몰로지 세 차수, alpha cup alpha = H(f) beta, 홀수 n 에서 0 이 되는 이유, 부호와 방향), 성질(준동형, Hopf 사상 셋과 세 사영평면, Whitehead 곱의 값 2 와 짝수 n 에서 무한군, Adams 의 1 정리와 Steenrod 제곱·Adem 관계·2차 연산을 쓴 증명 요지, 얽힘수), 활용(실수 나눗셈 대수, 평행가능 구면, 구면 올다발의 목록, 구면 호모토피군의 계수, Adams 스펙트럼 수열). 리프다. 후속 후보: Steenrod 연산(증명 요지가 Sq^n 과 Adem 관계를 이름만 쓴다. spectral-sequences 와 eilenberg-maclane-spaces 의 큐 note 도 같은 문서를 부르고 있어 이번이 세 번째다. cohomology 가 부모), 팔원수와 나눗셈 대수(활용 첫째. 저장소에 quaternions 나 octonions 문서가 있는지 먼저 볼 것. 없으면 abstract-algebra-overview 의 갈래를 정하고 fields 나 rings 가 부모 후보다), 고리공간과 안정 호모토피론('올화의 후속 간선' 에서 남은 후보이고 fibrations 의 성질 마지막 절과 homotopy-groups 65 줄이 함께 부른다. Adams 스펙트럼 수열이 이 문서의 활용 다섯째와 이어진다), Whitehead 곱(성질 셋째가 정의 없이 이름만 쓴다. homotopy-groups 가 부모 후보이고 분량이 한 문서가 될지 먼저 볼 것). 수식 주의: 대괄호를 쓰는 Whitehead 곱은 4절대로 \\lbrack \\rbrack 으로 썼다(\\rbrack 뒤에 ( 가 와도 링크로 읽히지 않는다). CP, HP, OP 는 두문자어 grep 에 걸리지만 수식 안의 기호라 4절 예외다",
-      "createdAt": "2026-09-24T08:43:37.458Z",
-      "seq": 1095
-    },
-    {
-      "id": "06ffb1ba",
-      "title": "Steenrod 연산의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-24 회차에 steenrod-operations(Steenrod 연산)를 새로 썼다(부모 cohomology 하나, 위상 개관 대수적 위상 갈래 Hopf 불변량 다음 줄, 108줄). README 를 506/914 로 맞췄다. 큐 항목 '스펙트럼 수열의 후속 간선' 의 첫 후보이고, eilenberg-maclane-spaces·spectral-sequences·hopf-invariant 세 문서의 note 가 같은 문서를 부른 네 번째 호출이다. 부모 판정: cohomology 하나로 두었다. spectral-sequences 도 두 note 가 부모 후보로 지목했으나, 정의에 필요한 것은 코호몰로지뿐이고 스펙트럼 수열은 Serre 계산 한 항목의 증명 도구라 5절의 '부모를 읽지 않으면 자식을 이해할 수 없어야' 에 못 미친다. 또 cohomology 가 spectral-sequences 의 부모여서 둘 다 넣으면 조상 중복이 생긴다. hopf-invariant 를 자식으로 넣는 것도 보류했다. Adams 정리가 이 연산의 대표 응용이지만 hopf-invariant 의 주제는 컵곱 불변량이고 이미 부모가 둘이라, 대신 양쪽 본문에 링크를 걸었다(hopf-invariant 증명 요지의 'Steenrod 제곱', 이 문서 활용 첫째). eilenberg-maclane-spaces 53 의 'Steenrod 제곱' 에도 본문 링크를 걸었다(그 문서와는 간선이 없어 앞 회차 판정 (20) 에 걸리지 않는다). 문서 구성: 개요, 직관(CP^2 와 S^2 wedge S^4 를 컵곱으로 가른 다음, 둘을 현수하면 컵곱이 모두 0 이 되어 같은 방법이 막히고, 현수와 교환하면서 차수를 2 올리는 연산이 있으면 갈린다는 데까지 한 예로 끌고 갔다. Sq^2 라는 이름은 마지막에 붙였다), 정의(자연성·Sq^0·컵제곱·i>n 소멸·Cartan 공식 다섯 조건, 대각사상과 자리바꿈 작용을 쓴 구성, 안정성, 홀수 소수의 P^i 와 Bockstein), 성질(Adem 관계와 Sq^3=Sq^1 Sq^2, 허용 단항식이 기저인 Steenrod 대수, Serre 의 K(Z/2,n) 계산과 경로올화 스펙트럼 수열을 쓴 증명 요지, Wu 공식), 활용(Hopf 불변량, 특성류와 몰입 판정, 공간 구별, Adams 스펙트럼 수열). 리프다. 후속 후보: Stiefel-Whitney 류(Wu 공식이 부르고 characteristic-classes 가 이미 있으므로 겹침을 먼저 볼 것. 그 문서는 부모가 de-rham-cohomology 와 vector-bundles 이고 실수 계수 쪽이라 mod 2 류를 따로 둘 자리가 있는지 판정이 필요하다), Adams 스펙트럼 수열과 안정 호모토피론(활용 넷째. '올화의 후속 간선' 과 '스펙트럼 수열의 후속 간선' 이 남긴 '고리공간과 스펙트럼' 후보와 같은 문서로 보인다. 이 문서와 spectral-sequences 가 부모), 2차 코호몰로지 연산(hopf-invariant 의 증명 요지와 이 문서 활용 첫째가 Phi_{i,j} 를 이름만 쓴다. 분량이 한 문서가 될지 먼저 볼 것), Bockstein 준동형과 계수 완전열(정의 마지막 절이 이름만 쓴다. cohomology 가 부모 후보다)",
-      "createdAt": "2026-09-24T08:46:18.260Z",
-      "seq": 1096
-    },
-    {
       "id": "08ab2b74",
       "title": "Radically elementary 확률론의 후속 간선",
       "priority": 10,
@@ -2620,28 +2492,12 @@
       "seq": 1097
     },
     {
-      "id": "94116f02",
-      "title": "Gittins 지표의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-24 회차에 gittins-index(Gittins 지표)를 새로 썼다(부모 optimal-stopping 과 multi-armed-bandits 둘, 확률론 개관 '조건부 구조와 이산시간 확률과정' 갈래 최적 정지 다음 줄, 103줄). README 를 508/918 로 맞췄다. 큐 항목 '다중 슬롯머신의 후속 간선' 의 첫 후보이고, 그 앞 'Markov 결정 과정의 후속 간선' 도 같은 문서를 불렀다. 이것으로 multi-armed-bandits 가 리프에서 벗어났다. 부모 판정: optimal-stopping 과 multi-armed-bandits 둘 다 넣었다. 지표의 정의 자체가 정지시각 위의 상한이고, 정리가 답하는 문제가 할인 밴딧이라 어느 쪽도 뺄 수 없다. 둘 사이에 조상관계가 없음을 확인했다(multi-armed-bandits 의 조상에 optimal-stopping 이 없다). markov-decision-process 는 둘의 공통 부모라 5절대로 뺐다. 태그 판정: 첫 태그를 #probability 로 두어 확률론 개관이 거두게 했다. multi-armed-bandits 는 #machine_learning 주라 기계학습 개관에 있으므로 두 문서가 다른 개관에 갈린다. machine-learning-overview '순차 결정' 갈래에도 한 줄 넣을지는 다음 차수에 판정할 것(4.5절이 '다른 분야가 주인 문서는 관련이 깊을 때만' 이라 허용한다). 문서 구성: 개요, 직관(팔 K 개의 결합 상태가 m^K 이라 동적 계획법이 지수로 는다는 데서 막히고, 팔 하나와 '확실히 lambda 를 주는 팔' 을 견주어 갈아타는 시점을 정하는 문제로 바꾸면 두 선택이 같아지는 lambda 가 하나 나온다는 것으로 풀었다. 계산이 m^K 에서 K 번의 m 짜리로 줄어드는 데까지 한 예로 끌고 갔다), 정의(할인율 beta, 정지시각 위의 할인 보상 합과 할인 가중치 합의 비의 상한, 지표 정책), 성질(지표 정리와 통행료 논증을 쓴 증명 요지, 팔 하나 정지 문제와의 동치, O(m^3) 계산 절차, 당기지 않은 팔의 상태가 변하면 최적이 아니라는 반례 갈래), 활용(다중 슬롯머신의 할인 기준과 후회 기준 비교, 최적 정지의 Snell 포락, 작업 스케줄링, 임상시험). 리프다. 후속 후보: 쉼 없는 밴딧(restless bandit. 성질 마지막 절이 지표 정책이 깨지는 자리를 들고 Whittle 지표가 그 완화의 답이다. 이 문서와 markov-decision-process 가 부모 후보), 몬테카를로 트리 탐색('다중 슬롯머신의 후속 간선' 이 남긴 둘째 후보이고 아직 처리하지 않았다. 게임 트리 탐색 문서가 저장소에 있는지 먼저 볼 것), 온라인 볼록 최적화(같은 큐 항목의 셋째 후보. convexity 와 multi-armed-bandits 가 부모 후보이고 제목은 'A와 B' 를 피해 online-convex-optimization 하나로 좁힐 것), 최적 실험 설계(같은 큐 항목의 넷째 후보. statistics 개관에 자리가 있는지 볼 것)",
-      "createdAt": "2026-09-24T08:54:13.655Z",
-      "seq": 1101
-    },
-    {
       "id": "12961212",
       "title": "기수 불변량의 후속 간선",
       "priority": 10,
       "note": "2026-09-24 회차. luzin-sierpinski-sets note 가 남긴 두 후보를 판정했다. (1) 강 측도 영집합은 이미 strong-measure-zero 로 존재한다(measure 와 measure-theory-overview 와 luzin-sierpinski-sets 가 모두 링크한다). 그 note 는 문서가 생기기 전에 쓰인 것이다. (2) Cichon 도표는 별도 문서로 떼지 않기로 판정했다. cardinal-characteristics 93줄의 성질 절이 이미 mermaid 도표, add(M) 과 cof(M) 의 두 등식, 정의에서 나오는 부등식의 증명 요지, 무작위 실수 강제법과 Cohen 실수를 쓴 무모순성 결과를 담고 있다. 떼면 그 문서의 성질 절 절반이 사라지고 8절의 분할 기준(1000줄 초과, A와 B 제목)에 해당하지도 않는다. 이 축은 닫혔다. cardinal-characteristics 의 남은 후속 후보: (1) Cohen 실수 강제법. 무모순성 결과 절이 무작위 실수와 나란히 부르는데 random-real-forcing 만 문서가 있다. 부모는 forcing. (2) Tukey 순서와 공종성. add 와 cof 를 아이디얼 사이의 Tukey 사상으로 견주는 틀이고 부모는 이 문서와 order-lattices. (3) Bartoszynski 의 특징짓기. add(N) 과 cof(N) 을 급수의 미끄러짐으로 다시 쓰는 정리이고 그 문서가 각주로만 언급한다",
       "createdAt": "2026-09-24T16:51:29.075Z",
       "seq": 1120
-    },
-    {
-      "id": "04f70d38",
-      "title": "근접 경사법의 후속 간선",
-      "priority": 10,
-      "note": "2026-09-26 회차에 proximal-gradient-method 를 새로 썼다(부모 gradient-descent 하나, 최적화 개관 반복 알고리즘 갈래에서 Nesterov 가속법 다음 확률적 경사하강법 앞, 122줄). 리프다. 이 문서에서 정의 없이 쓴 용어: 부분미분(partial subdifferential 이 아니라 볼록해석의 subdifferential. 저장소에 문서가 있는지 확인할 것. 이 문서 성질 절 셋이 전부 그것을 쓰므로 부모 후보다), 하반연속, 지시함수, 핵 노름, 낮은 계수 행렬 복원. 후속 후보: (a) 부분미분과 볼록 쌍대성. convexity 문서가 접선 하한 절에서 그것을 다루는지 먼저 볼 것. (b) 사영 경사법. 이 문서 활용 절 둘째가 지시함수의 근접 연산자로 그것을 두 문장으로 줄여 놓았으므로 별 문서가 될 분량인지 판정할 것. (c) 행렬 완성과 핵 노름 최소화. 활용 절 셋째가 이름만 쓴다. 부모 후보는 이 문서와 singular-value-decomposition",
-      "createdAt": "2026-09-26T00:46:48.660Z",
-      "seq": 1213
     },
     {
       "id": "e53327f3",
@@ -4426,6 +4282,22 @@
       "note": "group_theory number_theory. 부모 tits-buildings, cat0-spaces. tits-buildings 의 Bruhat–Tits 나무 절을 넘는 내용: 국소체 위 환원군의 아핀 건물, 격자 노름으로 본 PGL_n 의 건물, 포물 부분군과 Iwahori 부분군, 극대 콤팩트 부분군의 분류. 2026-12-11 에 제목으로 없음을 확인했다.",
       "createdAt": "2026-12-11T17:00:52.054Z",
       "seq": 3782
+    },
+    {
+      "id": "ed8843a5",
+      "title": "GARCH 모형",
+      "priority": 10,
+      "note": "#statistics. 문서 없음(2026-12-11 선확인: 제목, 헤딩, 원어 셋 다 없음). stochastic-volatility 활용 절이 원어와 함께 이름만 쓴다. 부모 후보 autoregressive-models 와 arma-models. 오늘 분산을 어제 관측의 제곱과 어제 분산의 일차결합으로 두는 모형, 정상성 조건 alpha+beta<1, 닫힌 꼴 가능도, 확률적 변동성 모형과의 대비.",
+      "createdAt": "2026-12-11T21:00:52.990Z",
+      "seq": 3785
+    },
+    {
+      "id": "61e75be8",
+      "title": "Heston 모형",
+      "priority": 10,
+      "note": "#probability #statistics. 문서 없음(2026-12-11 선확인). stochastic-volatility 활용 절이 원어와 함께 이름만 쓴다. 부모 후보 stochastic-volatility 와 stochastic-differential-equations(또는 Black-Scholes 쪽 문서가 있으면 그것). 분산이 CIR 과정을 따르는 확률적 변동성, 특성함수의 닫힌 꼴과 Fourier 방법의 옵션 가격, Feller 조건.",
+      "createdAt": "2026-12-11T21:00:53.084Z",
+      "seq": 3786
     },
     {
       "id": "dfb3e493",
