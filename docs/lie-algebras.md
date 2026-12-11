@@ -133,7 +133,7 @@ $$
 
 ## 근계와 Dynkin 도표
 
-복소 반단순 $\mathfrak g$ 에서 극대 가환 부분대수 $\mathfrak h$ (Cartan 부분대수)를 잡으면 $\mathrm{ad}\mathfrak h$ 가 동시대각화되어 근공간 분해를 준다.
+복소 반단순 $\mathfrak g$ 에서 극대 가환 부분대수 $\mathfrak h$ ([Cartan 부분대수](cartan-subalgebras.md))를 잡으면 $\mathrm{ad}\mathfrak h$ 가 동시대각화되어 근공간 분해를 준다.
 
 $$
 \mathfrak g=\mathfrak h\oplus\bigoplus_{\alpha\in\Phi}\mathfrak g_\alpha,\qquad \mathfrak g_\alpha=\lbrace X:[H,X]=\alpha(H)X\ \forall H\in\mathfrak h\rbrace
@@ -187,6 +187,7 @@ $$
 - [Lie 군](lie-groups.md)
 - [Baker–Campbell–Hausdorff 공식](baker-campbell-hausdorff.md)
 - [Engel 정리](engel-theorem.md)
+- [Cartan 부분대수](cartan-subalgebras.md)
 - [근계](root-systems.md)
 - [보편포락대수](universal-enveloping-algebra.md)
 

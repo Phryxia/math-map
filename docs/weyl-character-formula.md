@@ -18,7 +18,7 @@ $$
 
 ## 무게와 최고무게
 
-Cartan 부분대수 $\mathfrak h$ 의 표현 $V$ 에 대한 동시 고유공간 분해가 무게공간 분해다.
+[Cartan 부분대수](cartan-subalgebras.md) $\mathfrak h$ 의 표현 $V$ 에 대한 동시 고유공간 분해가 무게공간 분해다.
 
 $$
 V=\bigoplus_{\mu\in\mathfrak h^\ast}V_\mu,\qquad V_\mu=\lbrace v\in V:h\cdot v=\mu(h)v\quad\forall h\in\mathfrak h\rbrace

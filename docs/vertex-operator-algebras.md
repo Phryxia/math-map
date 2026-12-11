@@ -96,7 +96,7 @@ $$
 \dim(V_L)\_1=n+\char35{}\lbrace\alpha\in L:\langle\alpha,\alpha\rangle=2\rbrace
 $$
 
-$\mathfrak h$ 에서 오는 $n$ 차원 Cartan 부분대수와 최소벡터에서 오는 근벡터들이다. $L=E_8$ 이면 $8+240=248$ 로 $E_8$ Lie 대수가 재현된다. [Leech 격자](leech-lattice.md)는 $\langle\alpha,\alpha\rangle=2$ 인 벡터가 없으므로 $\dim(V_\Lambda)\_1=24$ 이고 근이 없는 가환 Lie 대수만 남는다.
+$\mathfrak h$ 에서 오는 $n$ 차원 [Cartan 부분대수](cartan-subalgebras.md)와 최소벡터에서 오는 근벡터들이다. $L=E_8$ 이면 $8+240=248$ 로 $E_8$ Lie 대수가 재현된다. [Leech 격자](leech-lattice.md)는 $\langle\alpha,\alpha\rangle=2$ 인 벡터가 없으므로 $\dim(V_\Lambda)\_1=24$ 이고 근이 없는 가환 Lie 대수만 남는다.
 
 ## Zhu 의 모듈러 불변성
 

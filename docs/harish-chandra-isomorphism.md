@@ -6,7 +6,7 @@
 
 # 직관
 
-Harish-Chandra 동형은 반단순 Lie 대수의 [보편포락대수](universal-enveloping-algebra.md)에서 모든 원소와 교환하는 원소들이 Cartan 부분대수 위의 다항식 가운데 Weyl 군에 대해 불변인 것들과 같다는 정리다.
+Harish-Chandra 동형은 반단순 Lie 대수의 [보편포락대수](universal-enveloping-algebra.md)에서 모든 원소와 교환하는 원소들이 [Cartan 부분대수](cartan-subalgebras.md) 위의 다항식 가운데 Weyl 군에 대해 불변인 것들과 같다는 정리다.
 
 [최고무게 가군](highest-weight-modules.md)의 $\mathfrak{sl}\_2$ Verma 가군 $M(\lambda)$ 에서 최고무게 벡터 $v$ 는 $Hv=\lambda v$, $Ev=0$ 을 만족한다. 보편포락대수의 Casimir 원소 $C=EF+FE+\frac12H^2$ 를 작용시키면 $EFv=[E,F]v=\lambda v$ 이고 $FEv=0$ 이므로 다음이 나온다.
 

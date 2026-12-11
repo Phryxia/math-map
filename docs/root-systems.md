@@ -6,7 +6,7 @@
 
 # 직관
 
-복소 반단순 [Lie 대수](lie-algebras.md)는 Cartan 부분대수 $\mathfrak h$ 의 동시 고유공간으로 분해된다[^1].
+복소 반단순 [Lie 대수](lie-algebras.md)는 [Cartan 부분대수](cartan-subalgebras.md) $\mathfrak h$ 의 동시 고유공간으로 분해된다[^1].
 
 $$
 \mathfrak g=\mathfrak h\oplus\bigoplus_{\alpha\in\Phi}\mathfrak g_\alpha
@@ -209,6 +209,7 @@ Weyl 군은 결정학적 반사군이므로 격자를 보존하는 대칭에 대
 ## 선수지식
 
 - [Lie 대수](lie-algebras.md)
+- [Cartan 부분대수](cartan-subalgebras.md)
 - [내적 공간](inner-product-spaces.md)
 
 ## 더 알아보기
