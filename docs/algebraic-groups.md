@@ -126,5 +126,6 @@ $G$ 를 연결 환원적군, $T\le G$ 를 극대 원환면이라 한다. 지표 
 - [기하 불변량 이론](geometric-invariant-theory.md)
 - [대수군의 Tamagawa 수](tamagawa-numbers.md)
 - [Lang–Steinberg 정리](lang-steinberg-theorem.md)
+- [Tits 건물](tits-buildings.md)
 
 #algebra #group_theory #linear_algebra

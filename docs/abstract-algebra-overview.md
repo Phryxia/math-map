@@ -267,7 +267,7 @@ graph TD
   - [Chevalley 기저](chevalley-basis.md): 괄호의 계수가 모두 정수인 근공간 원소의 정규화, 구조상수 ±(r+1), 유한체로 옮긴 Lie 대수
     - [Chevalley 군](chevalley-groups.md): 근 부분군이 생성하는 임의의 체 위의 군, 교환자 공식, 위수 공식, 예외 넷을 뺀 단순성과 Bruhat 분해
       - [뒤틀린 Chevalley 군](twisted-chevalley-groups.md): 도표 대칭과 체 자기동형을 합친 사상의 고정점, 유니터리 군, Suzuki 군과 Ree 군, 위수가 3 의 배수가 아닌 단순군
-      - [Steinberg 표현](steinberg-representation.md): 포물 부분군에서 유도한 표현의 교대합으로 정의한 차원 q^N 의 기약표현, 반단순 원소에서만 0 이 아닌 지표값, Tits 건물의 맨 위 호몰로지
+      - [Steinberg 표현](steinberg-representation.md): 포물 부분군에서 유도한 표현의 교대합으로 정의한 차원 q^N 의 기약표현, 반단순 원소에서만 0 이 아닌 지표값, 포물 부분군이 이루는 복합체의 맨 위 호몰로지
     - [Lang–Steinberg 정리](lang-steinberg-theorem.md): 유한체 위 연결 대수군에서 g⁻¹F(g) 가 전사라는 정리, F 안정 켤레류의 유리점과 F 안정 Borel 부분군
       - [Deligne–Lusztig 이론](deligne-lusztig-theory.md): Frobenius 가 고정하지 않는 Borel 부분군에서 만든 다양체의 코호몰로지로 유한 Lie 형 군의 기약 지표를 얻는 구성
         - [멱단 지표](unipotent-characters.md): 자명한 지표의 Deligne–Lusztig 지표에 나타나는 기약 지표, GLₙ 에서 분할과의 대응과 차원 공식, Lusztig 계열과 Jordan 분해
@@ -280,6 +280,7 @@ graph TD
 - [Coxeter 군](coxeter-groups.md): 반사로 생성된 군의 표시와 길이 함수, Bruhat 순서
   - [Weyl 군](weyl-groups.md): 근에 수직인 초평면의 반사가 생성하는 유한군, Weyl 방 위의 단순 추이적 작용, 가장 긴 원소, 기약 근계별 위수, Chevalley 불변식 정리
   - [삼각군](triangle-groups.md): 내각이 π/p, π/q, π/r 인 삼각형의 반사와 회전, 1/p+1/q+1/r 과 1 의 비교로 갈리는 구면·평면·쌍곡평면, 유한 삼각군의 위수와 정다면체, (2,3,7) 과 Hurwitz 상계
+  - [Tits 건물](tits-buildings.md): Coxeter 복합체와 같은 꼴의 아파트로 덮이는 단체 복합체, 깃발의 상대 위치로 읽는 Bruhat 분해, Solomon–Tits 정리, Bruhat–Tits 나무
 - [Iwahori–Hecke 대수](iwahori-hecke-algebras.md): Coxeter 군의 군대수에서 생성원의 제곱 관계를 (T−q)(T+1)=0 으로 바꾼 대수, 땋임 관계와 원소마다의 기저, q=1 에서의 군대수, 유한체 위 일반선형군의 G/B 위 교환 대수라는 Iwahori 정리
 - [Weyl 지표 공식](weyl-character-formula.md): 최고 가중치 표현의 지표를 교대합의 비로 적는 공식
   - [구면조화함수](spherical-harmonics.md): 구면 위 Laplace 작용소의 고유함수와 회전군의 기약분해

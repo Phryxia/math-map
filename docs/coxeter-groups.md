@@ -100,5 +100,6 @@ Bruhat 순서의 구간이 가진 조합적 성질에서 [Kazhdan–Lusztig 다�
 - [Iwahori–Hecke 대수](iwahori-hecke-algebras.md)
 - [삼각군](triangle-groups.md)
 - [Weyl 군](weyl-groups.md)
+- [Tits 건물](tits-buildings.md)
 
 #group_theory #combinatorics #algebra #linear_algebra

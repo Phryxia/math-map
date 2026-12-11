@@ -49,7 +49,7 @@ $\vert\cdot\vert\_p$ 는 위수에 든 $p$ 의 최대 거듭제곱이다. 직관
 
 ## Tits 건물의 호몰로지
 
-$G^F$ 자신이 아닌 포물 부분군들을 꼭짓점과 면으로 두고 역포함관계로 엮은 단체 복합체를 Tits 건물(Tits building)이라 한다. 이 복합체는 차원이 $\vert S\vert-1$ 인 구면 $q^N$ 개를 한 점에서 붙인 것과 호모토피 동치이고, 이것을 Solomon–Tits 정리(Solomon–Tits theorem)라 한다. $G^F$ 가 맨 위 차수의 호몰로지에 작용하는 표현이 $\mathrm{St}$ 다.[^2]
+$G^F$ 자신이 아닌 포물 부분군들을 꼭짓점과 면으로 두고 역포함관계로 엮은 단체 복합체를 [Tits 건물](tits-buildings.md)이라 한다. 이 복합체는 차원이 $\vert S\vert-1$ 인 구면 $q^N$ 개를 한 점에서 붙인 것과 호모토피 동치이고, 이것을 Solomon–Tits 정리(Solomon–Tits theorem)라 한다. $G^F$ 가 맨 위 차수의 호몰로지에 작용하는 표현이 $\mathrm{St}$ 다.[^2]
 
 $\mathrm{GL}\_3(\mathbb F_q)$ 에서 Tits 건물은 사영평면의 점 $q^2+q+1$ 개와 직선 $q^2+q+1$ 개를 꼭짓점으로, 점과 그 점을 지나는 직선의 쌍을 간선으로 둔 그래프다. 직선마다 점이 $q+1$ 개이므로 간선 수 $E$ 와 꼭짓점 수 $V$ 는 다음과 같다.
 
