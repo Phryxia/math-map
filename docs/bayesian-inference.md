@@ -159,7 +159,7 @@ $$
 | 사전정보 | 모형 선택에 암묵적으로만 | 사전분포로 명시 |
 | 다중비교 | 별도 보정 필요 | 계층모형의 축소로 흡수 |
 
-[가설검정](hypothesis-testing.md)의 p-값은 "귀무가설이 참일 때 이만큼 극단적인 데이터가 나올 확률"이고, Bayes 쪽 대응물은 Bayes 인자(Bayes factor)
+[가설검정](hypothesis-testing.md)의 p-값은 "귀무가설이 참일 때 이만큼 극단적인 데이터가 나올 확률"이고, Bayes 쪽 대응물은 [Bayes 인자](bayes-factors.md)(Bayes factor)
 
 $$
 BF_{10} = \frac{m_1(x)}{m_0(x)} = \frac{\int p(x\mid\theta)\thinspace\pi_1(\theta)\thinspace d\theta}{\int p(x\mid\theta)\thinspace\pi_0(\theta)\thinspace d\theta}
@@ -216,5 +216,6 @@ $$
 - [확률 그래프 모형](graphical-models.md)
 - [Thompson 표집](thompson-sampling.md)
 - [다중대체](multiple-imputation.md)
+- [Bayes 인자](bayes-factors.md)
 
 #statistics #probability #machine_learning

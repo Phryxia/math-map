@@ -63,7 +63,7 @@ $$
 \widehat{Z_T/Z_0}=\prod_{t=1}^T\frac1N\sum_{i=1}^N\tilde w_t^{(i)}
 $$
 
-$\gamma_t=pL^{\beta_t}$ 이고 $p$ 가 정규화된 사전분포이면 $Z_0=1$ 이고 $Z_T$ 는 모형의 주변 가능도다. 주변 가능도는 [Bayes 추론](bayesian-inference.md)에서 두 모형을 비교하는 Bayes 인자(Bayes factor)의 분자와 분모이고, MCMC 의 표본만으로는 얻기 어렵다. 증명은 [입자 MCMC](particle-mcmc.md) 문서의 불편성과 같은 귀납이다.
+$\gamma_t=pL^{\beta_t}$ 이고 $p$ 가 정규화된 사전분포이면 $Z_0=1$ 이고 $Z_T$ 는 모형의 주변 가능도다. 주변 가능도는 [Bayes 추론](bayesian-inference.md)에서 두 모형을 비교하는 [Bayes 인자](bayes-factors.md)의 분자와 분모이고, MCMC 의 표본만으로는 얻기 어렵다. 증명은 [입자 MCMC](particle-mcmc.md) 문서의 불편성과 같은 귀납이다.
 
 ## 수렴
 

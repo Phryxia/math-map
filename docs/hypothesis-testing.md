@@ -144,7 +144,7 @@ $$
 
 ## 같은 틀을 쓰는 분야와 대안 기준
 
-임상시험의 우월성과 비열등성 검정, A/B 테스트, 품질관리의 관리도, 난수 생성기의 적합도 검정이 같은 틀을 쓴다. 입자물리의 5 시그마 기준은 표준정규분포의 단측 꼬리 확률 약 $3\times10^{-7}$ 을 유의수준으로 쓰는 것이다. 대안으로 사후확률과 Bayes 인자(Bayes factor)를 보고하는 방식, [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)의 추정에 기반한 [정보 기준](information-criteria.md)으로 모형을 비교하는 방식, [e-값](e-values.md)으로 증거를 재는 방식이 있다.
+임상시험의 우월성과 비열등성 검정, A/B 테스트, 품질관리의 관리도, 난수 생성기의 적합도 검정이 같은 틀을 쓴다. 입자물리의 5 시그마 기준은 표준정규분포의 단측 꼬리 확률 약 $3\times10^{-7}$ 을 유의수준으로 쓰는 것이다. 대안으로 사후확률과 [Bayes 인자](bayes-factors.md)(Bayes factor)를 보고하는 방식, [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)의 추정에 기반한 [정보 기준](information-criteria.md)으로 모형을 비교하는 방식, [e-값](e-values.md)으로 증거를 재는 방식이 있다.
 
 [^1]: R. L. Wasserstein and N. A. Lazar, "The ASA Statement on p-Values: Context, Process, and Purpose", The American Statistician 70(2), 2016. https://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108
 [^2]: American Statistical Association, "ASA Statement on Statistical Significance and P-Values", 2016 (여섯 원칙). https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf
@@ -178,6 +178,7 @@ $$
 - [순차확률비 검정](sequential-probability-ratio-test.md)
 - [Chernoff–Stein 보조정리](chernoff-stein-lemma.md)
 - [최소최대 하한](minimax-lower-bounds.md)
+- [Bayes 인자](bayes-factors.md)
 
 ### 다중 검정
 
