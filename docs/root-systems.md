@@ -192,7 +192,7 @@ $$
 
 ## Lie 형 유한 단순군
 
-Chevalley 는 근계와 Cartan 행렬만으로 복소 Lie 대수의 정수 기저를 잡고 그것을 체 $\mathbb F_q$ 로 환원해 유한군을 만들었다. 이렇게 얻은 $A_n(q),\dots,E_8(q)$ 와 뒤틀린 변종이 [유한 단순군 분류](finite-simple-groups.md)의 16 개 무한 계열이다.
+Chevalley 는 근계와 Cartan 행렬만으로 복소 Lie 대수의 정수 기저인 [Chevalley 기저](chevalley-basis.md)를 잡고 그것을 체 $\mathbb F_q$ 로 환원해 유한군을 만들었다. 이렇게 얻은 $A_n(q),\dots,E_8(q)$ 와 뒤틀린 변종이 [유한 단순군 분류](finite-simple-groups.md)의 16 개 무한 계열이다.
 
 ## Langlands 쌍대
 
@@ -216,6 +216,7 @@ Weyl 군은 결정학적 반사군이므로 격자를 보존하는 대칭에 대
 
 - [Coxeter 군](coxeter-groups.md)
 - [최고무게 가군](highest-weight-modules.md)
+- [Chevalley 기저](chevalley-basis.md)
 - [아핀 Lie 대수](affine-lie-algebras.md)
 - [클러스터 대수](cluster-algebras.md)
 

@@ -123,5 +123,6 @@ $$
 ## 더 알아보기
 
 - [근계](root-systems.md)
+- [Chevalley 기저](chevalley-basis.md)
 
 #algebra #linear_algebra #group_theory
