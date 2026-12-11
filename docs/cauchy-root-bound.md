@@ -2,7 +2,7 @@
 
 # 개요
 
-**Cauchy 근 한계(Cauchy bound)** 는 다항식의 계수만으로 모든 근이 들어 있는 원판의 반지름을 주는 부등식이다. $p(x)=x^4-10x^3+35x^2-50x+24$ 의 근을 [중간값 정리](intermediate-value-theorem.md)의 이분법이나 [Durand–Kerner 법](durand-kerner-method.md)으로 찾으려면, 근을 모르는 채로 근이 모두 들어 있는 구간이나 원을 먼저 정해야 한다. Cauchy 근 한계는 계수의 절댓값 가운데 가장 큰 $50$ 에 $1$ 을 더해, 모든 근의 절댓값이 $51$ 보다 작다고 답한다.
+**Cauchy 근 한계(Cauchy bound)** 는 다항식의 계수만으로 모든 근이 들어 있는 원판의 반지름을 주는 부등식이다. $p(x)=x^4-10x^3+35x^2-50x+24$ 의 근을 [중간값 정리](intermediate-value-theorem.md)의 [이분법](bisection-method.md)이나 [Durand–Kerner 법](durand-kerner-method.md)으로 찾으려면, 근을 모르는 채로 근이 모두 들어 있는 구간이나 원을 먼저 정해야 한다. Cauchy 근 한계는 계수의 절댓값 가운데 가장 큰 $50$ 에 $1$ 을 더해, 모든 근의 절댓값이 $51$ 보다 작다고 답한다.
 
 # 직관
 

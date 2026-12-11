@@ -68,7 +68,7 @@ function ridders(f, a, b, tol, maxIter) {
 
 증명의 요지. $f_0f_2\lt 0$ 이면 $f_1^2-f_0f_2\gt f_1^2$ 이므로 $\lvert f_1\rvert/\sqrt{f_1^2-f_0f_2}\lt 1$ 이다. 새 구간은 $\lbrack x_0,x_1\rbrack$ 이나 $\lbrack x_1,x_2\rbrack$ 안에 들어 있다.
 
-이분법처럼 구간이 해를 놓치지 않고, 반복마다 길이가 절반 이하로 준다. $f$ 의 계산 두 번당 절반이므로, 가장 나쁜 경우에도 계산 횟수로 이분법의 절반 속도다.
+[이분법](bisection-method.md)처럼 구간이 해를 놓치지 않고, 반복마다 길이가 절반 이하로 준다. $f$ 의 계산 두 번당 절반이므로, 가장 나쁜 경우에도 계산 횟수로 이분법의 절반 속도다.
 
 ## 지수 곱 직선에서의 정확성
 
@@ -94,7 +94,7 @@ function ridders(f, a, b, tol, maxIter) {
 ## 선수지식
 
 - [할선법](secant-method.md)
-- [중간값 정리](intermediate-value-theorem.md)
+- [이분법](bisection-method.md)
 
 ## 더 알아보기
 

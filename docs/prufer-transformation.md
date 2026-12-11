@@ -100,7 +100,7 @@ $\lambda$ 가 크면 Prüfer 방정식의 우변에서 $\lambda w\sin^2\theta$ �
 
 # 활용
 
-- 고윳값의 수치 계산. $\theta(b;\lambda)$ 를 1계 방정식의 수치해로 구하고 $\theta(b;\lambda)-\beta-(n-1)\pi$ 의 부호로 이분법(bisection method)을 돌리면 $n$ 번째 고윳값만 골라 구할 수 있다. [사격법](shooting-method.md)으로 $u(b;\lambda)=0$ 을 풀 때는 영점을 세어 몇 번째 고윳값인지 가려야 하는데, Prüfer 각도는 그 수를 끝값 하나로 준다. SLEIGN 같은 Sturm–Liouville 풀이 프로그램이 수정 Prüfer 변환을 쓴다.
+- 고윳값의 수치 계산. $\theta(b;\lambda)$ 를 1계 방정식의 수치해로 구하고 $\theta(b;\lambda)-\beta-(n-1)\pi$ 의 부호로 [이분법](bisection-method.md)(bisection method)을 돌리면 $n$ 번째 고윳값만 골라 구할 수 있다. [사격법](shooting-method.md)으로 $u(b;\lambda)=0$ 을 풀 때는 영점을 세어 몇 번째 고윳값인지 가려야 하는데, Prüfer 각도는 그 수를 끝값 하나로 준다. SLEIGN 같은 Sturm–Liouville 풀이 프로그램이 수정 Prüfer 변환을 쓴다.
 - 진동 판정. 반직선 $\lbrack a,\infty)$ 에서 $\theta(x;\lambda)$ 가 $x\to\infty$ 일 때 무한히 커지는지로 해가 영점을 무한히 많이 갖는지 판정한다. 특이 끝점이 있는 작용소는 [극한점·극한원 분류](limit-point-limit-circle.md)로 경계조건을 정한 뒤, 이 판정으로 어떤 $\lambda$ 아래에 고윳값이 유한 개뿐인지를 가른다.
 - 비선형 고윳값 문제. [분기 이론](bifurcation-theory.md)에서 Rabinowitz 정리의 가지 위 해가 영점을 정확히 $k-1$ 개 갖는다는 것은 영점 수가 연속 변형에서 보존된다는 데서 나오고, 영점 수를 각도로 세는 것이 이 Prüfer 각도다.
 

@@ -32,7 +32,7 @@ $$
 U_i(t)=\max\Bigl\lbrace q\in\lbrack\hat\mu_i,1\rbrack:\ N_i\thinspace\mathrm{kl}(\hat\mu_i,q)\le\log t+c\log\log t\Bigr\rbrace
 $$
 
-각 팔을 한 번씩 고른 뒤 $U_i(t-1)$ 이 가장 큰 팔을 고르는 규칙을 **KL-UCB** 라 한다.[^1] $\mathrm{kl}(\hat\mu_i,\cdot)$ 이 증가하므로 $U_i$ 는 이분법으로 구한다. 직관 절은 $c=0$, $t=100$ 이다.
+각 팔을 한 번씩 고른 뒤 $U_i(t-1)$ 이 가장 큰 팔을 고르는 규칙을 **KL-UCB** 라 한다.[^1] $\mathrm{kl}(\hat\mu_i,\cdot)$ 이 증가하므로 $U_i$ 는 [이분법](bisection-method.md)으로 구한다. 직관 절은 $c=0$, $t=100$ 이다.
 
 ```javascript
 function klBernoulli(p, q) {

@@ -70,7 +70,7 @@ function isolate(c, a, b, out) {
 # 활용
 
 - 컴퓨터 대수 시스템의 실근 분리. 정수 계수 다항식의 계수 변환은 정수 연산으로 정확히 할 수 있으므로, 결과 구간이 반올림 오차 없이 근을 하나씩 담는다는 것이 증명된다.
-- 근의 정밀화의 시작. 근을 하나씩 가둔 구간을 얻으면 그 안에서 이분법이나 [Brent 법](brent-method.md)으로 근을 원하는 정밀도까지 구한다. 직관 절의 두 구간에서 이분법은 $1.35690$ 과 $1.69202$ 를 준다.
+- 근의 정밀화의 시작. 근을 하나씩 가둔 구간을 얻으면 그 안에서 [이분법](bisection-method.md)이나 [Brent 법](brent-method.md)으로 근을 원하는 정밀도까지 구한다. 직관 절의 두 구간에서 이분법은 $1.35690$ 과 $1.69202$ 를 준다.
 - 실대수 기하. 여러 다항식의 실근을 순서대로 늘어놓는 계산, 원통 대수 분해(cylindrical algebraic decomposition)의 한 단계가 일변수 실근 분리다.
 
 [^1]: W. Krandick, K. Mehlhorn, "New bounds for the Descartes method", Journal of Symbolic Computation 41 (2006), 49–66.

@@ -10,7 +10,7 @@ $\sqrt 2$ 를 모르는 채로 $x^2=2$ 인 $x$ 를 찾는다. $f(x)=x^2-2$ 로 �
 
 이 일을 되풀이하면 구간의 길이가 매번 반이 되고 왼쪽 끝은 늘기만, 오른쪽 끝은 줄기만 한다. 두 끝은 한 수 $c$ 로 모인다.
 
-왼쪽 끝에서 $f$ 는 늘 $0$ 이하이고 오른쪽 끝에서 늘 $0$ 이상이다. $f$ 가 연속이므로 $c$ 에서의 값은 $0$ 이하이면서 $0$ 이상이고, $f(c)=0$ 이다. 이렇게 구간을 반씩 줄여 가는 방법을 이분법(bisection method)이라 한다.
+왼쪽 끝에서 $f$ 는 늘 $0$ 이하이고 오른쪽 끝에서 늘 $0$ 이상이다. $f$ 가 연속이므로 $c$ 에서의 값은 $0$ 이하이면서 $0$ 이상이고, $f(c)=0$ 이다. 이렇게 구간을 반씩 줄여 가는 방법을 [이분법](bisection-method.md)(bisection method)이라 한다.
 
 같은 계산을 유리수만 가지고 하면 끝점은 똑같이 움직이지만 모이는 곳 $\sqrt 2$ 가 유리수가 아니다. 그래서 유리수 위의 함수 $x^2-2$ 는 $1$ 에서 음수, $2$ 에서 양수이지만 $0$ 이 되는 유리수가 없다. 끝점이 모이는 수가 늘 있다는 실수의 성질이 이 정리에 쓰인다. 이 성질은 [수열의 극한](limits.md)에서 다루는 실수의 [완비성](completeness.md)이다.
 
@@ -81,8 +81,7 @@ Darboux 정리(Darboux's theorem)에 따르면 구간에서 미분 가능한 함
 
 - [Sturm 정리](sturm-theorem.md)
 - [Conway 13진 함수](conway-base-13-function.md)
-- [Brent 법](brent-method.md)
-- [Ridders 법](ridders-method.md)
+- [이분법](bisection-method.md)
 - [Sharkovskii 정리](sharkovskii-theorem.md)
 
 #analysis #topology #foundations

@@ -96,6 +96,7 @@ graph TD
   - [적응적 경사 방법](adaptive-gradient-methods.md): 좌표별 기울기 제곱의 누적으로 보폭을 나누는 AdaGrad, RMSProp, Adam
   - [분산 축소 경사법](variance-reduced-gradient-methods.md): 항별 기울기를 기억해 추정량의 분산을 없애는 SVRG(stochastic variance reduced gradient)와 SAGA
   - [Kiefer–Wolfowitz 절차](kiefer-wolfowitz.md): 함숫값만 관측할 때 차분으로 기울기를 추정하는 반복, 동시 섭동과 $t^{-1/3}$ 수렴
+- [이분법](bisection-method.md): 양 끝의 부호가 다른 구간을 반씩 줄이는 근 찾기, 걸음 수가 구간 길이와 허용 오차로 정해지는 비 1/2 의 선형 수렴
 - [Newton 법](newton-method.md): 2 차 정보를 쓰는 국소 이차수렴
   - [할선법](secant-method.md): 도함수 대신 최근 두 점의 분할 차분을 쓰는 반복, 황금비 차수의 수렴, 가위치법과 중근에서의 선형 수렴
     - [Brent 법](brent-method.md): 부호가 바뀌는 구간을 유지하며 역 이차 보간과 할선 걸음을 쓰고 믿을 수 없으면 이분하는 방법, 수렴 보장과 1.839 차수
