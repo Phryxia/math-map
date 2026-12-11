@@ -267,6 +267,7 @@ graph TD
   - [Chevalley 기저](chevalley-basis.md): 괄호의 계수가 모두 정수인 근공간 원소의 정규화, 구조상수 ±(r+1), 유한체로 옮긴 Lie 대수
     - [Chevalley 군](chevalley-groups.md): 근 부분군이 생성하는 임의의 체 위의 군, 교환자 공식, 위수 공식, 예외 넷을 뺀 단순성과 Bruhat 분해
       - [뒤틀린 Chevalley 군](twisted-chevalley-groups.md): 도표 대칭과 체 자기동형을 합친 사상의 고정점, 유니터리 군, Suzuki 군과 Ree 군, 위수가 3 의 배수가 아닌 단순군
+    - [Lang–Steinberg 정리](lang-steinberg-theorem.md): 유한체 위 연결 대수군에서 g⁻¹F(g) 가 전사라는 정리, F 안정 켤레류의 유리점과 F 안정 Borel 부분군
       - [Deligne–Lusztig 이론](deligne-lusztig-theory.md): Frobenius 가 고정하지 않는 Borel 부분군에서 만든 다양체의 코호몰로지로 유한 Lie 형 군의 기약 지표를 얻는 구성
 - [최고무게 가군](highest-weight-modules.md): 최고무게 벡터 하나로 생성되는 가군, Verma 가군과 그 단순 몫, 유한차원이 되는 무게의 판정
 - [Harish-Chandra 동형](harish-chandra-isomorphism.md): 보편포락대수의 중심과 Weyl 군 불변 다항식환의 동형, 중심 지표가 같을 조건

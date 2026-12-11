@@ -33,19 +33,19 @@ $\mathbb F_3$ 의 대수적 닫힘 위의 직선 가운데 $F$ 가 고정하지 
 
 ## 유한 Lie 형 군
 
-$\mathbf G$ 는 $\overline{\mathbb F}\_q$ 위의 연결 간약 [대수군](algebraic-groups.md)(connected reductive group)이고, $F:\mathbf G\to\mathbf G$ 는 Frobenius 사상(Frobenius map)이다. **유한 Lie 형 군** 은 고정점 군 $G^F=\lbrace g\in\mathbf G:F(g)=g\rbrace$ 이다.
+$\mathbf G$ 는 $\overline{\mathbb F}\_q$ 위의 연결 환원적 [대수군](algebraic-groups.md)(connected reductive group)이고, $F:\mathbf G\to\mathbf G$ 는 Frobenius 사상(Frobenius map)이다. **유한 Lie 형 군** 은 고정점 군 $G^F=\lbrace g\in\mathbf G:F(g)=g\rbrace$ 이다.
 
 $\mathbf G=\mathrm{GL}\_n(\overline{\mathbb F}\_q)$ 이고 $F$ 가 성분마다 $q$ 제곱을 하는 사상이면 $G^F=\mathrm{GL}\_n(\mathbb F_q)$ 이다. [Chevalley 군](chevalley-groups.md)도 이렇게 얻는다.
 
 ## 극대 원환면과 Borel 부분군
 
-$\mathrm{GL}\_n$ 에서 **극대 원환면(maximal torus)** 은 대각행렬 전체의 부분군과 켤레인 부분군이고, **Borel 부분군(Borel subgroup)** 은 상삼각행렬 전체와 켤레인 부분군이다. Borel 부분군 $\mathbf B$ 의 **단위멱 근기(unipotent radical)** $\mathbf U$ 는 대각 성분이 전부 $1$ 인 상삼각행렬 전체와 켤레인 부분군이다. 극대 원환면 $\mathbf T$ 가 $F(\mathbf T)=\mathbf T$ 를 만족하면 **$F$ 안정(F-stable)** 이라 한다.
+$\mathrm{GL}\_n$ 에서 **극대 원환면(maximal torus)** 은 대각행렬 전체의 부분군과 켤레인 부분군이고, **Borel 부분군(Borel subgroup)** 은 상삼각행렬 전체와 켤레인 부분군이다. Borel 부분군 $\mathbf B$ 의 **멱단 근기(unipotent radical)** $\mathbf U$ 는 대각 성분이 전부 $1$ 인 상삼각행렬 전체와 켤레인 부분군이다. 극대 원환면 $\mathbf T$ 가 $F(\mathbf T)=\mathbf T$ 를 만족하면 **$F$ 안정(F-stable)** 이라 한다.
 
 직관 절에서 $\mathbf T\_1$ 이 대각행렬 전체이면 $\mathbf T\_1^F=(\mathbb F_3^\times)^2$ 이고 $\mathbf T\_1$ 은 $F$ 안정인 $\mathbf B$ 에 들어 있다. $\mathbf T\_2$ 가 $\mathbb F_9^\times$ 의 곱셈이 고유벡터 기저에서 대각이 되는 원환면이면 $\mathbf T\_2^F=\mathbb F_9^\times$ 이고, $\mathbf T\_2$ 를 포함하는 Borel 부분군은 $F$ 안정이 아니다.
 
 ## Deligne–Lusztig 다양체
 
-$\mathbf T$ 는 $F$ 안정 극대 원환면, $\mathbf B$ 는 $\mathbf T$ 를 포함하는 Borel 부분군, $\mathbf U$ 는 그 단위멱 근기다. **Deligne–Lusztig 다양체(Deligne–Lusztig variety)** 는 다음 대수다양체다.
+$\mathbf T$ 는 $F$ 안정 극대 원환면, $\mathbf B$ 는 $\mathbf T$ 를 포함하는 Borel 부분군, $\mathbf U$ 는 그 멱단 근기다. **Deligne–Lusztig 다양체(Deligne–Lusztig variety)** 는 다음 대수다양체다.
 
 $$
 Y_{\mathbf U}=\lbrace g\in\mathbf G:g^{-1}F(g)\in\mathbf U\rbrace
@@ -79,7 +79,7 @@ $$
 R_{\mathbf T}^\theta=\mathrm{Ind}\_{\mathbf B^F}^{G^F}\theta
 $$
 
-증명의 요지. Lang–Steinberg 정리(Lang–Steinberg theorem)를 $\mathbf U$ 에 쓰면 $Y_{\mathbf U}=G^F\mathbf U$ 이다. $Y_{\mathbf U}$ 는 $\mathbf U$ 와 동형인 조각이 $G^F/\mathbf U^F$ 의 원소마다 하나씩 있는 합집합이고, 조각마다 콤팩트 받침 코호몰로지가 차수 $2\dim\mathbf U$ 에만 한 차원 있다. 그래서 $R_{\mathbf T}^\theta$ 는 $G^F/\mathbf U^F$ 위의 함수 가운데 $\mathbf T^F$ 가 $\theta$ 로 작용하는 것의 공간이고, 이것이 유도 표현이다. 직관 절의 차원 $4$ 인 표현이 이 경우다.
+증명의 요지. [Lang–Steinberg 정리](lang-steinberg-theorem.md)를 $\mathbf U$ 에 쓰면 $Y_{\mathbf U}=G^F\mathbf U$ 이다. $Y_{\mathbf U}$ 는 $\mathbf U$ 와 동형인 조각이 $G^F/\mathbf U^F$ 의 원소마다 하나씩 있는 합집합이고, 조각마다 콤팩트 받침 코호몰로지가 차수 $2\dim\mathbf U$ 에만 한 차원 있다. 그래서 $R_{\mathbf T}^\theta$ 는 $G^F/\mathbf U^F$ 위의 함수 가운데 $\mathbf T^F$ 가 $\theta$ 로 작용하는 것의 공간이고, 이것이 유도 표현이다. 직관 절의 차원 $4$ 인 표현이 이 경우다.
 
 ## 차원
 
@@ -119,13 +119,13 @@ $$
 
 $\mathrm{GL}\_2$ 에서 분할 $(1,1)$ 이 $\mathbf T\_1$ 이고 $(2)$ 가 $\mathbf T\_2$ 다.
 
-## 단위멱원 위의 값
+## 멱단원 위의 값
 
-$u\in G^F$ 가 단위멱원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의존하지 않는다. 이 값 $Q_{\mathbf T}(u)$ 를 Green 함수(Green function)라 한다.[^1] 그래서 $R_{\mathbf T}^\theta$ 의 값은 $\mathbf T$ 마다의 Green 함수와 $\theta$ 의 값으로 적힌다.
+$u\in G^F$ 가 멱단원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의존하지 않는다. 이 값 $Q_{\mathbf T}(u)$ 를 Green 함수(Green function)라 한다.[^1] 그래서 $R_{\mathbf T}^\theta$ 의 값은 $\mathbf T$ 마다의 Green 함수와 $\theta$ 의 값으로 적힌다.
 
 # 활용
 
-- 단위멱 지표의 분류. $R_{\mathbf T}^1$ 들의 성분인 기약 지표를 단위멱 지표(unipotent character)라 한다. $\mathrm{GL}\_n(\mathbb F_q)$ 의 단위멱 지표는 $n$ 의 분할과 일대일로 대응한다. Lusztig 은 모든 기약 지표를 단위멱 지표와 반단순 켤레류의 쌍으로 분류했다.[^2]
+- 멱단 지표의 분류. $R_{\mathbf T}^1$ 들의 성분인 기약 지표를 멱단 지표(unipotent character)라 한다. $\mathrm{GL}\_n(\mathbb F_q)$ 의 멱단 지표는 $n$ 의 분할과 일대일로 대응한다. Lusztig 은 모든 기약 지표를 멱단 지표와 반단순 켤레류의 쌍으로 분류했다.[^2]
 - 유한 단순군의 지표표. [유한 단순군 분류](finite-simple-groups.md)의 Lie 형 군은 $F$ 를 뒤틀린 Frobenius 사상으로 바꾸어도 같은 구성을 쓴다. [뒤틀린 Chevalley 군](twisted-chevalley-groups.md)의 지표도 $R_{\mathbf T}^\theta$ 로 계산한다.[^3]
 - [Broué 추측](broue-conjecture.md)의 기하적 판본. 정의 표수가 아닌 표수의 가환 결손 블록에서 Deligne–Lusztig 다양체의 코호몰로지 복합체가 유도 동치를 준다는 진술이다.
 
@@ -142,6 +142,7 @@ $u\in G^F$ 가 단위멱원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의
 - [Chevalley 군](chevalley-groups.md)
 - [에탈 코호몰로지](etale-cohomology.md)
 - [지표표](character-table.md)
+- [Lang–Steinberg 정리](lang-steinberg-theorem.md)
 
 ## 더 알아보기
 
