@@ -98,7 +98,7 @@ $I_t=Z_t-\int_0^t\pi_s(h)\thinspace ds$ 를 **혁신 과정(innovation process)*
 
 정리. $I_t$ 는 여과 $(\mathcal Z_t)$ 에 대한 Brown 운동이다[^2].
 
-증명의 요지. $Z_t-Z_s$ 에서 $\int_s^t\pi_r(h)\thinspace dr$ 를 빼면 $\mathcal Z_s$ 를 조건으로 한 기댓값이 $0$ 이므로 $I$ 는 $\mathcal Z$-martingale 이다. 이차변동은 $W$ 의 것과 같은 $t$ 이므로 Lévy 판정법(Lévy's characterization)으로 Brown 운동이다.
+증명의 요지. $Z_t-Z_s$ 에서 $\int_s^t\pi_r(h)\thinspace dr$ 를 빼면 $\mathcal Z_s$ 를 조건으로 한 기댓값이 $0$ 이므로 $I$ 는 $\mathcal Z$-martingale 이다. 이차변동은 $W$ 의 것과 같은 $t$ 이므로 Lévy 특성화(Lévy characterization)로 Brown 운동이다.
 
 ## 선형 Gauss 모형
 
@@ -153,6 +153,6 @@ $q$ 의 식에 Itô 공식을 쓰면 $e^{hZ_t}$ 의 증분이 $dZ_t$ 항을 지�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Wonham 필터](wonham-filter.md)
 
 #probability #statistics #signal_processing #analysis
