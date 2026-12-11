@@ -101,5 +101,6 @@ $D$ 는 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)이고, 
 ## 더 알아보기
 
 - [군축차 설계](group-sequential-design.md)
+- [누적합 검정](cusum.md)
 
 #statistics #probability #information_theory

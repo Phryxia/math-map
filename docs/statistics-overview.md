@@ -90,6 +90,7 @@ graph TD
 - [신뢰구간](confidence-intervals.md): 피벗량으로 세우는 구간, 피복확률과 검정과의 쌍대성
   - [델타 방법](delta-method.md): 점근 정규 추정량에 미분가능한 함수를 씌운 값의 점근 분산, 로그 오즈와 오즈비의 구간, 분산 안정화 변환
 - [순차확률비 검정](sequential-probability-ratio-test.md): 누적 우도비와 두 문턱, Wald 의 오류율 경계와 기대 표본 수
+  - [누적합 검정](cusum.md): 분포가 바뀐 순간을 빨리 알아채려고 로그 가능도비를 더하되 0 아래로 내려가면 0 으로 되돌리는 통계량, 되풀이한 순차확률비 검정, 거짓 경보 평균 간격의 하한 eʰ, KL divergence 에 반비례하는 지연, Lorden 과 Moustakides 의 최적성
 - [군축차 설계](group-sequential-design.md): 중간분석 시점마다의 경계, 알파 소비 함수로 1 종 오류율을 통제하는 설계
 - [신뢰열](confidence-sequences.md): 모든 표본 크기에서 동시에 모수를 포함하는 구간의 열. Ville 부등식과 혼합법, 반복로그 법칙이 주는 폭의 하한
   - [e-값](e-values.md): 귀무가설 아래 기댓값이 1 이하인 음이 아닌 통계량. 곱과 평균으로 합치고, p-값과 보정 함수로 바꾸며, 보편 추론과 e-BH 다중검정에 쓴다
