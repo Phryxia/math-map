@@ -125,7 +125,7 @@ $u\in G^F$ 가 멱단원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의존
 
 # 활용
 
-- 멱단 지표의 분류. $R_{\mathbf T}^1$ 들의 성분인 기약 지표를 멱단 지표(unipotent character)라 한다. $\mathrm{GL}\_n(\mathbb F_q)$ 의 멱단 지표는 $n$ 의 분할과 일대일로 대응한다. Lusztig 은 모든 기약 지표를 멱단 지표와 반단순 켤레류의 쌍으로 분류했다.[^2]
+- [멱단 지표](unipotent-characters.md)의 분류. $R_{\mathbf T}^1$ 들의 성분인 기약 지표를 멱단 지표라 한다. $\mathrm{GL}\_n(\mathbb F_q)$ 의 멱단 지표는 $n$ 의 분할과 일대일로 대응한다. Lusztig 은 모든 기약 지표를 멱단 지표와 반단순 켤레류의 쌍으로 분류했다.[^2]
 - 유한 단순군의 지표표. [유한 단순군 분류](finite-simple-groups.md)의 Lie 형 군은 $F$ 를 뒤틀린 Frobenius 사상으로 바꾸어도 같은 구성을 쓴다. [뒤틀린 Chevalley 군](twisted-chevalley-groups.md)의 지표도 $R_{\mathbf T}^\theta$ 로 계산한다.[^3]
 - [Broué 추측](broue-conjecture.md)의 기하적 판본. 정의 표수가 아닌 표수의 가환 결손 블록에서 Deligne–Lusztig 다양체의 코호몰로지 복합체가 유도 동치를 준다는 진술이다.
 
@@ -146,6 +146,6 @@ $u\in G^F$ 가 멱단원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의존
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [멱단 지표](unipotent-characters.md)
 
 #group_theory #algebra #algebraic_topology #number_theory
