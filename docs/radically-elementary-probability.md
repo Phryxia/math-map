@@ -18,7 +18,7 @@ $$
 E\thinspace x=\sum_{\omega\in\Omega}\mathrm{pr}(\omega)\thinspace x(\omega)
 $$
 
-이다. 분산과 [공분산](covariance.md)도 같은 합으로 정의한다.
+이다. 분산과 [공분산](covariance.md)도 같은 합으로 정의한다. 사건 $A\subseteq\Omega$ 의 확률은 $\mathrm{Pr}(A)=\sum_{\omega\in A}\mathrm{pr}(\omega)$ 다.
 
 직관 절의 동전에서 $\Omega=\lbrace -1,1\rbrace^\nu$, $\mathrm{pr}(\omega)=2^{-\nu}$ 이고 $x(\omega)=\omega_1$ 이면 $E\thinspace x=0$, $E\thinspace x^2=1$ 이다. $\omega$ 의 성분이 모두 $1$ 인 사건의 확률 $2^{-\nu}$ 는 무한소다.
 
@@ -43,13 +43,13 @@ $$
 
 $x_1,\dots,x_\nu$ 가 독립이고 기댓값이 $0$ 이며 분산의 평균이 제한적이면, 평균 $\bar x$ 는 거의 모든 $\omega$ 에서 무한소다.
 
-증명의 요지. $E\thinspace\bar x^2=\nu^{-2}\sum\mathrm{Var}(x_i)$ 가 무한소이므로 [Chebyshev 부등식](concentration-inequalities.md)이 $\mathrm{Pr}(\vert\bar x\vert\ge\varepsilon)$ 를 무한소로 만든다. 표준 실수 $\varepsilon$ 마다 이것이 성립하므로 무한소 사건 밖에서 $\bar x\simeq 0$ 이다.
+증명의 요지. 분산의 평균을 누르는 표준 실수를 $C$ 라 하면 $E\thinspace\bar x^2=\nu^{-2}\sum\mathrm{Var}(x_i)\le C/\nu$ 다. [Chebyshev 부등식](chebyshev-inequality.md)에 무한소 $\varepsilon=\nu^{-1/4}$ 를 넣으면 $\mathrm{Pr}(\vert\bar x\vert\ge\nu^{-1/4})\le C\nu^{-1/2}$ 이고, 이 값은 무한소다. 그 사건 밖에서는 $\vert\bar x\vert\lt\nu^{-1/4}$ 이므로 $\bar x\simeq 0$ 이다.
 
 ## Brown 운동의 존재
 
 $\pm 1/\sqrt\nu$ 걷기 $w$ 는 거의 모든 $\omega$ 에서 $S$ 연속이고, 그 표준부분이 Wiener 과정이다.
 
-증명의 요지. 증분의 4차 적률이 $3\delta^2$ 이므로 최대부등식이 구간 하나에서의 요동을 $\delta$ 의 양의 거듭제곱으로 누른다. 구간이 $\nu$ 개여도 합이 여전히 무한소라 $S$ 연속성이 무한소 사건 밖에서 성립한다.
+증명의 요지. 길이 $h$ 인 구간에서 $w$ 의 증분의 4차 적률은 $3h^2$ 이하이므로, 최대부등식이 그 구간 안의 요동이 클 확률을 $h^2$ 의 상수배로 누른다. 구간 $1/h$ 개의 확률을 더해도 $h$ 의 상수배여서 $h$ 가 작으면 작고, 이것으로 $S$ 연속성이 무한소 사건 밖에서 성립한다.
 
 ## 중심극한정리
 
@@ -72,10 +72,10 @@ $$
 # 활용
 
 - Brown 운동의 구성. 경로공간 위의 측도를 짓지 않고 유한 걷기 하나로 끝낸다. 연속성은 적률 계산에서 직접 나온다.
-- [확률미분방정식](stochastic-differential-equations.md). 해는 다음 Euler 도식으로 정의되고, 이것은 수치 근사가 아니다.
+- [확률미분방정식](stochastic-differential-equations.md). 표류 계수 $b$ 와 확산 계수 $\sigma$ 를 표준 함수로 둘 때, 해는 다음 Euler 도식으로 정의되고, 이것은 수치 근사가 아니다.
 
 $$
-x(t+\delta)=x(t)+b\thinspace\delta+\sigma\thinspace\lbrack w(t+\delta)-w(t)\rbrack
+x(t+\delta)=x(t)+b(x(t))\thinspace\delta+\sigma(x(t))\thinspace\lbrack w(t+\delta)-w(t)\rbrack
 $$
 
 이 해의 표준부분이 표준 해와 같다.
