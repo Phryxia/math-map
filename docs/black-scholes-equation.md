@@ -82,7 +82,7 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 
 # 활용
 
-- 시장에서 관측한 옵션 가격에 콜의 닫힌 해를 맞추어 $\sigma$ 를 역산한 값을 내재 변동성(implied volatility)이라 한다. $\partial_\sigma V\gt 0$ 이므로 값이 하나로 정해지고, 행사가와 만기마다 다른 값이 나오는 양상을 변동성 곡면이라 한다.
+- 시장에서 관측한 옵션 가격에 콜의 닫힌 해를 맞추어 $\sigma$ 를 역산한 값이 [내재 변동성](implied-volatility.md)이다. 행사가와 만기마다 다른 값이 나온다.
 - $\Delta=\partial_sV$ 주를 보유하고 나머지를 무위험자산에 두는 전략이 만기 보수를 복제한다[^2]. 그릭스 절의 $\Gamma$ 가 재조정의 빈도를 정한다.
 - [미국형 옵션](american-options.md)의 변분 부등식에 나오는 작용소가 이 방정식의 좌변이다. 조기 행사가 없는 영역에서 $\mathcal LV=0$ 이 성립한다.
 - 수치해는 열방정식 꼴로 바꾼 뒤 유한차분으로 구한다. 변환이 계수를 상수로 만들어 안정성 조건이 간단해진다.
@@ -113,6 +113,7 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 
 ### 내재 변동성 곡선
 
+- [내재 변동성](implied-volatility.md)
 - [Heston 모형](heston-model.md)
 - [국소 변동성 모형](local-volatility.md)
 - [Merton 점프 확산 모형](merton-jump-diffusion.md)

@@ -311,6 +311,7 @@ graph TD
 - [Feynman–Kac 공식](feynman-kac.md): 편미분방정식의 해를 경로 적분의 기댓값으로
   - [Cox–Ingersoll–Ross 모형](cox-ingersoll-ross-model.md): 잡음을 금리의 제곱근에 비례시켜 음수가 되지 않는 평균 회귀 금리 모형, Feller 조건, 비중심 카이제곱 전이분포와 감마 정상분포, Riccati 방정식으로 푸는 할인채 가격의 닫힌 꼴, 수익률 곡선의 모양
 - [Black–Scholes 방정식](black-scholes-equation.md): 복제로 얻는 가격 방정식, 추세를 지우고 변수를 바꾸어 열전도 꼴의 편미분방정식으로 옮기는 풀이
+  - [내재 변동성](implied-volatility.md): 시장 가격을 Black–Scholes 공식에 넣어 거꾸로 푼 변동성, 베가가 양수여서 생기는 존재와 유일성, 풋과 콜의 같은 값, 0.4Sσ√T 근사, 변동성 곡면의 무차익 조건, 날개의 기울기를 모멘트로 정하는 Lee 공식
   - [이항 옵션 가격 모형](binomial-options-pricing-model.md): 주가가 기간마다 두 값 가운데 하나로 움직이는 격자에서 복제로 정하는 옵션 가격, 위험 중립 확률 (1+r−d)/(u−d), 거슬러 올라가는 계산과 헤지 비율, 이항분포로 쓴 닫힌 꼴, 기간을 잘게 나눌 때 Black–Scholes 공식으로의 수렴
   - [미국형 옵션](american-options.md): 행사 시각을 함께 고르는 가격 문제, 변분 부등식과 행사 경계
     - [반사 후방 확률미분방정식](reflected-bsdes.md): 해가 장애물 아래로 내려가지 않게 경계에 닿을 때만 밀어 올리는 증가 과정을 더한 방정식, Skorokhod 조건, 존재와 유일성, Snell 포락의 연속판인 최적 정지 표현, 장애물 편미분방정식, 미국형 풋에서 행사가의 이자만큼 늘어나는 증가 과정

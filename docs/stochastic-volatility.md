@@ -49,7 +49,7 @@ $y_t$ 를 제곱하고 로그를 취하면 $\log y_t^2=h_t+\log\varepsilon_t^2$ 
 
 # 활용
 
-- 옵션 가격. 연속시간 판본에서 주가의 분산이 별도의 [확률미분방정식](stochastic-differential-equations.md)을 따르게 두면, 만기와 행사가에 따라 옵션의 내재 변동성이 달라지는 모양이 나온다. [Heston 모형](heston-model.md)이 그런 예다.
+- 옵션 가격. 연속시간 판본에서 주가의 분산이 별도의 [확률미분방정식](stochastic-differential-equations.md)을 따르게 두면, 만기와 행사가에 따라 옵션의 [내재 변동성](implied-volatility.md)이 달라지는 모양이 나온다. [Heston 모형](heston-model.md)이 그런 예다.
 - 위험 측정. 내일 수익률의 분포가 오늘까지의 관측에서 추정한 $h_t$ 에 따라 정해지므로, 손실의 분위수를 날마다 다시 계산한다.
 - 변동성을 관측의 함수로 두는 모형과의 비교. [GARCH 모형](garch-models.md)(generalized autoregressive conditional heteroskedasticity)은 오늘의 분산을 어제의 관측과 분산의 결정적인 함수로 두어 가능도가 닫힌 꼴로 나온다. 확률적 변동성 모형은 분산에 따로 잡음을 넣어 가능도를 어림해야 한다. Kim, Shephard, Chib 는 환율 자료에서 두 모형을 비교해 확률적 변동성 모형이 더 잘 맞는다고 보고했다.[^3]
 

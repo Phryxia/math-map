@@ -54,7 +54,7 @@ $\tau\_b=\inf\lbrace t:X\_t\ge b\rbrace$ 의 [Laplace 변환](laplace-transform.
 
 ## 꼬리와 내재 변동성
 
-$X\_1$ 의 분포는 정규분포보다 꼬리가 두껍고, 꼬리의 감쇠는 위쪽이 $e^{-\eta\_1y}$, 아래쪽이 $e^{-\eta\_2\vert y\vert}$ 의 지수적 감쇠를 따른다. $\eta\_2\lt\eta\_1$ 이거나 $q\gt p$ 이면 아래쪽 꼬리가 더 두꺼워, Merton 모형처럼 낮은 행사가의 내재 변동성이 크다.
+$X\_1$ 의 분포는 정규분포보다 꼬리가 두껍고, 꼬리의 감쇠는 위쪽이 $e^{-\eta\_1y}$, 아래쪽이 $e^{-\eta\_2\vert y\vert}$ 의 지수적 감쇠를 따른다. $\eta\_2\lt\eta\_1$ 이거나 $q\gt p$ 이면 아래쪽 꼬리가 더 두꺼워, Merton 모형처럼 낮은 행사가의 [내재 변동성](implied-volatility.md)이 크다.
 
 # 활용
 

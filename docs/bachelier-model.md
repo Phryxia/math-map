@@ -46,7 +46,7 @@ $$
 
 행사가가 선도가격과 같은 콜의 Black–Scholes 가격은 변동성이 작을 때 $0.399\thinspace\sigma F\_0\sqrt T$ 로 근사된다. 그래서 그 근처에서 두 모형의 변동성은 $\sigma\_N\approx\sigma F\_0$ 로 대응한다. $F\_0=100$, $\sigma=0.2$, $T=1$ 이면 Black–Scholes 가격 $7.966$ 에 대해 $\sigma\_N=20$ 인 Bachelier 가격은 $7.979$ 다.
 
-두 모형의 차이는 행사가가 멀 때 나타난다. Black–Scholes 모형의 가격 분포는 오른쪽 꼬리가 두꺼운 로그정규분포이고 Bachelier 모형의 분포는 좌우 대칭이다. 그래서 같은 시장 가격을 Black–Scholes 내재 변동성으로 바꾸면, Bachelier 모형에서 나온 가격은 낮은 행사가에서 더 큰 변동성을 준다.
+두 모형의 차이는 행사가가 멀 때 나타난다. Black–Scholes 모형의 가격 분포는 오른쪽 꼬리가 두꺼운 로그정규분포이고 Bachelier 모형의 분포는 좌우 대칭이다. 그래서 같은 시장 가격을 Black–Scholes [내재 변동성](implied-volatility.md)으로 바꾸면, Bachelier 모형에서 나온 가격은 낮은 행사가에서 더 큰 변동성을 준다.
 
 ## 음수 가격
 
