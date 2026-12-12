@@ -36,7 +36,7 @@ $$
 
 ## 스케일과 평행이동
 
-$f_h(x)=f(x/h)$ 에 적용하면
+$g(x)=f(hx)$ 에 적용하면 $\hat g(\xi)=h^{-1}\hat f(\xi/h)$ 이므로
 
 $$
 h\sum_{n}f(nh)=\sum_k\hat f\negthinspace\left(\frac kh\right),
