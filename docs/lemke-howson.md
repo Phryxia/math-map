@@ -2,7 +2,7 @@
 
 # 개요
 
-**Lemke–Howson 알고리즘(Lemke–Howson algorithm)** 은 두 사람 게임에서 혼합 전략의 [Nash 균형](nash-equilibrium.md) 하나를 피벗 연산으로 찾는 알고리즘이다. 두 사람이 각자 전략 몇 개 가운데 확률을 정해 섞을 때, 균형에서는 확률을 준 전략이 모두 같은 최대 보수를 내야 한다. 어느 전략에 확률을 줄지 고르는 방법은 지수적으로 많아서 하나씩 시험하면 계산이 커진다. Lemke–Howson 알고리즘은 균형의 조건을 [선형 상보성 문제](linear-complementarity.md)로 적고, 다면체 두 개의 꼭짓점을 따라 한 길로만 걸어 균형에 닿는다.
+**Lemke–Howson 알고리즘(Lemke–Howson algorithm)** 은 두 사람 게임에서 혼합 전략(mixed strategy)의 [Nash 균형](nash-equilibrium.md) 하나를 피벗 연산으로 찾는 알고리즘이다. 두 사람이 각자 전략 몇 개 가운데 확률을 정해 섞을 때, 균형에서는 확률을 준 전략이 모두 같은 최대 보수를 내야 한다. 어느 전략에 확률을 줄지 고르는 방법은 지수적으로 많아서 하나씩 시험하면 계산이 커진다. Lemke–Howson 알고리즘은 균형의 조건을 [선형 상보성 문제](linear-complementarity.md)로 적고, 다면체 두 개의 꼭짓점을 따라 한 길로만 걸어 균형에 닿는다.
 
 # 직관
 

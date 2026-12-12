@@ -4,7 +4,7 @@
 
 **경제적 모형 예측 제어(economic model predictive control, economic MPC)** 는 목표 상태와의 거리 대신 이윤이나 에너지 비용 같은 실제 운전 비용을 그대로 최소화하는 [모형 예측 제어](model-predictive-control.md)다. 공장의 생산량을 정할 때, 많이 만들수록 수입이 늘고 기계를 세게 돌릴수록 전기 요금이 늘어난다. 이 비용을 그대로 목적함수에 넣으면 비용이 목표 상태에서 가장 작다는 보장이 없어서, 모형 예측 제어의 안정성 증명이 쓰던 최적값을 Lyapunov 함수로 쓸 수 없다.
 
-이 방법은 시각마다 더하는 비용에 상태의 함수 하나의 차이를 더해 비용을 회전시킨다. 회전한 비용은 최적해를 바꾸지 않고 목표 상태에서 가장 작아지므로, 그 최적값이 Lyapunov 함수가 된다.
+이 방법은 시각마다 더하는 비용에 상태의 함수 하나의 차이를 더해 비용을 회전시킨다. 회전한 비용은 최적해를 바꾸지 않고 목표 상태에서 가장 작아지므로, 그 최적값이 [Lyapunov 안정성](lyapunov-stability.md)의 Lyapunov 함수가 된다.
 
 # 직관
 
@@ -65,7 +65,7 @@ $$
 L(x,u)=\ell(x,u)-\ell(x_s,u_s)+\lambda(x)-\lambda\bigl(f(x,u)\bigr)
 $$
 
-$\mathbb Z$ 위에서 $L\ge 0$ 이면 계가 공급률 $\ell-\ell(x_s,u_s)$ 에 대해 **소산적(dissipative)** 이라 하고, $\lambda$ 를 **저장 함수(storage function)** 라 한다. 양의 정부호인 함수 $\alpha$ 가 있어 $L(x,u)\ge\alpha(\lvert x-x_s\rvert)$ 이면 **엄격하게 소산적(strictly dissipative)** 이라 한다.
+$\mathbb Z$ 위에서 $L\ge 0$ 이면 계가 공급률(supply rate) $\ell-\ell(x_s,u_s)$ 에 대해 **소산적(dissipative)** 이라 하고, $\lambda$ 를 **저장 함수(storage function)** 라 한다. 양의 정부호인 함수 $\alpha$ 가 있어 $L(x,u)\ge\alpha(\lvert x-x_s\rvert)$ 이면 **엄격하게 소산적(strictly dissipative)** 이라 한다.
 
 직관 절의 $\lambda(x)=2x$ 는 $L=(u-1)^2$ 을 주므로 소산적이지만, $u=1$ 이면 $x$ 와 상관없이 $L=0$ 이라 엄격하지 않다. 저장 함수를 $\lambda(x)=2x+0.5(x-2)^2$ 로 바꾸고 $e=x-2$, $d=u-1$ 로 쓰면 다음이 나온다.
 
@@ -99,7 +99,7 @@ $$
 V_L(x\_{k+1})\le V_L(x_k)-L(x_k,u_k)\le V_L(x_k)-\alpha(\lvert x_k-x_s\rvert)
 $$
 
-그래서 $V_L$ 이 [Lyapunov 안정성](lyapunov-stability.md)의 Lyapunov 함수가 된다. Diehl, Amrit, Rawlings 는 정상 상태 문제가 볼록이고 [Lagrange 쌍대성](lagrange-duality.md)의 강한 쌍대성이 성립할 때, 등식 $x=f(x,u)$ 의 Lagrange 승수 $\mu$ 로 만든 일차 저장 함수 $\lambda(x)=\mu^{\mathsf T}x$ 를 써서 이 정리를 처음 증명했다[^1]. 직관 절의 $\lambda(x)=2x$ 가 그 꼴이다.
+그래서 $V_L$ 이 Lyapunov 함수가 된다. Diehl, Amrit, Rawlings 는 정상 상태 문제가 볼록이고 [Lagrange 쌍대성](lagrange-duality.md)의 강한 쌍대성이 성립할 때, 등식 $x=f(x,u)$ 의 Lagrange 승수 $\mu$ 로 만든 일차 저장 함수 $\lambda(x)=\mu^{\mathsf T}x$ 를 써서 이 정리를 처음 증명했다[^1]. 직관 절의 $\lambda(x)=2x$ 가 그 꼴이다.
 
 ## 평균 비용
 

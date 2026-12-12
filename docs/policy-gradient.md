@@ -30,7 +30,7 @@ $$
 
 $$J(\theta)=\mathbb E\_{\tau\sim p_\theta}\lbrack R(\tau)\rbrack,\qquad R(\tau)=\sum_{t\ge 0}\gamma^t\thinspace r(S_t,A_t)$$
 
-**정책 경사법(policy gradient method)** 은 $\nabla_\theta J$ 의 불편추정량 $g$ 를 표본에서 만들어 $\theta\leftarrow\theta+\eta\thinspace g$ 로 올리는 [확률근사](stochastic-approximation.md)다.
+**정책 경사법(policy gradient method)** 은 $\nabla_\theta J$ 의 불편추정량(unbiased estimator), 곧 기댓값이 $\nabla_\theta J$ 와 같은 확률변수 $g$ 를 표본에서 만들어 $\theta\leftarrow\theta+\eta\thinspace g$ 로 올리는 [확률근사](stochastic-approximation.md)다.
 
 ## 점수함수 추정량
 

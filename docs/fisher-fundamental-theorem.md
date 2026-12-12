@@ -26,7 +26,7 @@ $$
 
 ## 이배체 한 자리 모형
 
-유전자 자리 하나에 대립유전자 $1,\dots,n$ 이 있고, 대립유전자 $i$ 와 $j$ 를 하나씩 가진 개체의 적합도가 $w_{ij}=w_{ji}$ 라 하자. 대립유전자 빈도가 $x$ 이고 짝짓기가 무작위이면 대립유전자 $i$ 의 평균 적합도는 $(Wx)\_i$, 집단 평균은 $\bar w=x^{\mathsf T}Wx$ 이다. 빈도는 [복제자 방정식](replicator-equation.md) $\dot x_i=x_i\big((Wx)\_i-\bar w\big)$ 를 따른다[^1].
+유전자 자리(locus) 하나에 대립유전자(allele) $1,\dots,n$ 이 있고, 대립유전자 $i$ 와 $j$ 를 하나씩 가진 개체의 적합도가 $w_{ij}=w_{ji}$ 라 하자. 대립유전자 빈도가 $x$ 이고 짝짓기가 무작위이면 대립유전자 $i$ 의 평균 적합도는 $(Wx)\_i$, 집단 평균은 $\bar w=x^{\mathsf T}Wx$ 이다. 빈도는 [복제자 방정식](replicator-equation.md) $\dot x_i=x_i\big((Wx)\_i-\bar w\big)$ 를 따른다[^1].
 
 # 성질
 

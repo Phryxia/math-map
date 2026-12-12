@@ -2,7 +2,7 @@
 
 # 개요
 
-**핵 능형회귀(kernel ridge regression)** 는 좌표를 아주 많이 늘린 비선형 회귀를, 자료점 사이의 핵 값만으로 계산하는 능형회귀다. [선형회귀](linear-regression.md)의 능형 판본은 해 $w=(X^\top X+\lambda I)^{-1}X^\top y$ 에서 좌표의 개수 $d$ 크기의 [행렬](matrices.md)을 뒤집으므로, 좌표를 늘려 비선형 모형을 만들면 계산도 함께 커진다. 핵 능형회귀는 [재생핵 Hilbert 공간](reproducing-kernel-hilbert-space.md)에서 해가 자료점의 핵 함수들의 결합임을 써서, 자료점 $n$ 개의 핵 행렬 $K$ 로 $\alpha=(K+\lambda I)^{-1}y$ 만 푼다.
+**핵 능형회귀(kernel ridge regression)** 는 좌표를 아주 많이 늘린 비선형 회귀를, 자료점 사이의 핵 값만으로 계산하는 능형회귀(ridge regression)다. [선형회귀](linear-regression.md)의 능형 판본은 해 $w=(X^\top X+\lambda I)^{-1}X^\top y$ 에서 좌표의 개수 $d$ 크기의 [행렬](matrices.md)을 뒤집으므로, 좌표를 늘려 비선형 모형을 만들면 계산도 함께 커진다. 핵 능형회귀는 [재생핵 Hilbert 공간](reproducing-kernel-hilbert-space.md)에서 해가 자료점의 핵 함수들의 결합임을 써서, 자료점 $n$ 개의 핵 행렬 $K$ 로 $\alpha=(K+\lambda I)^{-1}y$ 만 푼다.
 
 # 직관
 
@@ -20,7 +20,7 @@ $XX^\top$ 의 $(i,j)$ 성분은 $\langle x_i,x_j\rangle$ 이고 예측값 $\lang
 
 ## 최소화 문제
 
-양의 준정부호 핵 $K$ 의 재생핵 Hilbert 공간 $\mathcal H$ 와 자료 $(x_i,y_i)\_{i=1}^n$, 상수 $\lambda\gt 0$ 에 대해 다음 문제의 해를 구하는 것이 **핵 능형회귀** 다.
+양의 준정부호(positive semidefinite) 핵 $K$ 의 [재생핵 Hilbert 공간](reproducing-kernel-hilbert-space.md) $\mathcal H$ 와 자료 $(x_i,y_i)\_{i=1}^n$, 상수 $\lambda\gt 0$ 에 대해 다음 문제의 해를 구하는 것이 **핵 능형회귀** 다.
 
 $$
 \min\_{f\in\mathcal H}\thinspace\sum_{i=1}^n(y_i-f(x_i))^2+\lambda\Vert f\Vert\_{\mathcal H}^2

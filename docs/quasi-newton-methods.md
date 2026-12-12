@@ -10,7 +10,7 @@ $n$ 변수 함수를 Newton 법으로 최소화하려면 걸음마다 [Hessian](
 
 한 걸음을 걸으면 기울기를 두 점에서 알게 된다. $x\_k$ 에서 $x\_{k+1}$ 로 가는 변위를 $s\_k$ , 기울기의 차를 $y\_k$ 라 하면 Taylor 전개에서 $y\_k\approx\nabla^2f(x\_k)s\_k$ 다. Hessian 전체는 모르지만 그것이 방향 $s\_k$ 에 어떻게 작용하는지는 이미 계산한 기울기 두 개에서 나온다.
 
-그래서 Hessian 을 새로 만들지 않고 근사 행렬 하나를 들고 다니며, 걸음마다 이 조건 하나씩을 반영한다. $B\_{k+1}s\_k=y\_k$ 를 만족하는 행렬은 여럿이므로 $B\_k$ 에서 가장 적게 바뀌는 것을 고르고, 그 변화를 계수 1 이나 계수 2 로 제한해 갱신 비용을 $O(n^2)$ 로 묶는다.
+그래서 Hessian 을 새로 만들지 않고 근사 행렬 하나를 들고 다니며, 걸음마다 이 조건 하나씩을 반영한다. $B\_{k+1}s\_k=y\_k$ 를 만족하는 행렬은 여럿이므로 $B\_k$ 에서 가장 적게 바뀌는 것을 고르고, 그 변화의 계수(rank)를 1 이나 2 로 제한해 갱신 비용을 $O(n^2)$ 로 묶는다.
 
 한 변수에서 같은 계산을 하면 $f''(x\_k)$ 를 두 점의 차분으로 바꾼 [할선법](secant-method.md)이 되고, 수렴 차수가 $(1+\sqrt5)/2\approx1.618$ 로 Newton 법의 $2$ 보다 낮다.
 
@@ -36,7 +36,7 @@ $$
 
 ## BFGS 갱신
 
-**BFGS(Broyden–Fletcher–Goldfarb–Shanno) 갱신** 은 대칭 양정부호를 유지해야 하는 최소화에서 쓰는 다음 계수 2 갱신이다.
+**BFGS(Broyden–Fletcher–Goldfarb–Shanno) 갱신** 은 대칭 양정부호(symmetric positive definite)를 유지해야 하는 최소화에서 쓰는 다음 계수 2 갱신이다.
 
 $$
 B\_{k+1}=B\_k+\frac{y\_ky\_k^{\mathsf T}}{y\_k^{\mathsf T}s\_k}-\frac{B\_ks\_ks\_k^{\mathsf T}B\_k}{s\_k^{\mathsf T}B\_ks\_k}
@@ -48,7 +48,7 @@ $$
 H\_{k+1}=\left(I-\frac{s\_ky\_k^{\mathsf T}}{y\_k^{\mathsf T}s\_k}\right)H\_k\left(I-\frac{y\_ks\_k^{\mathsf T}}{y\_k^{\mathsf T}s\_k}\right)+\frac{s\_ks\_k^{\mathsf T}}{y\_k^{\mathsf T}s\_k}
 $$
 
-걸음은 $x\_{k+1}=x\_k-\alpha\_kH\_k\nabla f(x\_k)$ 이고 $\alpha\_k$ 는 선탐색으로 정한다. 역행렬을 따로 구하지 않고 계수 2 수정의 역을 닫힌 꼴로 얻는 계산이 [Sherman–Morrison 공식](sherman-morrison.md)의 계수 2 판이다.
+걸음은 $x\_{k+1}=x\_k-\alpha\_kH\_k\nabla f(x\_k)$ 이고 $\alpha\_k$ 는 [선탐색](line-search.md)으로 정한다. 역행렬을 따로 구하지 않고 계수 2 수정의 역을 닫힌 꼴로 얻는 계산이 [Sherman–Morrison 공식](sherman-morrison.md)의 계수 2 판이다.
 
 ## L-BFGS
 
@@ -93,7 +93,7 @@ $$
 
 그러므로 임의의 $z\neq0$ 에 대해 $z^{\mathsf T}H\_{k+1}z$ 는 음이 아닌 두 항의 합이다. 둘이 함께 $0$ 이 되려면 $Vz=0$ 과 $s\_k^{\mathsf T}z=0$ 이 함께 성립해야 하는데, 뒤 식에서 $Vz=z$ 이므로 $z=0$ 이다.
 
-조건 $y\_k^{\mathsf T}s\_k\gt 0$ 은 [선탐색](line-search.md)이 Wolfe 조건을 만족하면 자동으로 따라온다. $f$ 가 볼록이면 조건이 언제나 성립한다.
+조건 $y\_k^{\mathsf T}s\_k\gt 0$ 은 선탐색이 Wolfe 조건을 만족하면 자동으로 따라온다. $f$ 가 볼록이면 조건이 언제나 성립한다.
 
 ## 초선형 수렴
 

@@ -10,7 +10,7 @@
 
 각 정점 $i$ 에 단위벡터 $u_i$ 를 배정해 인접하지 않은 두 정점의 벡터가 서로 직교하게 하고, 단위벡터 $c$ 를 하나 고정한다. 독립집합 $S$ 의 정점들은 서로 인접하지 않으므로 그 벡터들이 직교하고, 직교하는 단위벡터 $k$ 개에 대해 $\sum\langle c,u_i\rangle^2\le1$ 이다. 각 $\langle c,u_i\rangle^2$ 가 $1/t$ 이상이면 $k\le t$ 이므로 그 $t$ 의 최솟값이 $\alpha(G)$ 의 상계이고, 이 최솟값이 $\vartheta(G)$ 다. 정점을 고르거나 말거나 하는 0–1 결정이 정점에 벡터를 놓는 문제가 되어 실행가능 영역이 볼록해지고 최적화가 다항시간에 끝난다.
 
-$\bar G$ 를 $k$ 개의 색으로 칠하는 것은 $G$ 를 $k$ 개의 클릭으로 덮는 것이다. 각 클릭에 벡터 하나씩을 배정하면 위 완화의 실행가능해가 되고 그 값이 $k$ 이므로 $\vartheta(G)\le\chi(\bar G)$ 다. 그래서 $\alpha(G)\le\vartheta(G)\le\chi(\bar G)$ 이고, 가운데 값은 [반정부호 계획법](semidefinite-programming.md)으로 계산된다.
+$\bar G$ 를 $k$ 개의 색으로 칠하는 것은 $G$ 를 $k$ 개의 [클릭](clique-problem.md)(clique), 곧 서로 모두 인접한 정점들의 모임으로 덮는 것이다. 각 클릭에 벡터 하나씩을 배정하면 위 완화의 실행가능해가 되고 그 값이 $k$ 이므로 $\vartheta(G)\le\chi(\bar G)$ 다. 그래서 $\alpha(G)\le\vartheta(G)\le\chi(\bar G)$ 이고, 가운데 값은 [반정부호 계획법](semidefinite-programming.md)으로 계산된다.
 
 # 정의
 
@@ -40,7 +40,7 @@ $$
 \vartheta(G)=\min\thinspace \lbrace\thinspace\lambda_{\max}(A)\thinspace :\thinspace A=A^{\mathsf T},\thinspace A_{ij}=1\thinspace \text{if}\thinspace i=j\thinspace \text{or}\thinspace ij\notin E\thinspace\rbrace
 $$
 
-간선에 해당하는 성분만 자유롭게 고르고 나머지는 1 로 고정한 뒤 최대고윳값을 최소화한다. 강쌍대성이 성립해 두 값이 같다.
+간선에 해당하는 성분만 자유롭게 고르고 나머지는 1 로 고정한 뒤 최대고윳값을 최소화한다. 강쌍대성(strong duality)이 성립해 두 값이 같다.
 
 ## Shannon 용량
 

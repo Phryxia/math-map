@@ -6,7 +6,7 @@
 
 # 직관
 
-단체법 문서의 문제 $\max\thinspace x\_1+x\_2$, $x\_1+2x\_2\le 4$, $3x\_1+2x\_2\le 6$, $x\ge 0$ 의 최적 기저는 $\lbrace x\_1,x\_2\rbrace$ 이고, 여유 변수 $s\_1,s\_2$ 로 적으면 다음과 같다.
+단체법 문서의 문제 $\max\thinspace x\_1+x\_2$, $x\_1+2x\_2\le 4$, $3x\_1+2x\_2\le 6$, $x\ge 0$ 의 최적 기저는 $\lbrace x\_1,x\_2\rbrace$ 이고, 여유 변수(slack variable) $s\_1,s\_2$ 로 적으면 다음과 같다.
 
 $$
 x\_1=1+\tfrac12s\_1-\tfrac12s\_2,\qquad x\_2=\tfrac32-\tfrac34s\_1+\tfrac14s\_2,\qquad z=\tfrac52-\tfrac14s\_1-\tfrac14s\_2

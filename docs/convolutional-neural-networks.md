@@ -16,7 +16,7 @@
 
 ## 합성곱 층
 
-크기 $k$ 인 **커널(kernel)** $w=(w_0,\dots,w_{k-1})$ 과 입력 $x=(x_0,\dots,x_{n-1})$ 의 이산 상호상관은 다음과 같다.
+크기 $k$ 인 **커널(kernel)** $w=(w_0,\dots,w_{k-1})$ 과 입력 $x=(x_0,\dots,x_{n-1})$ 의 이산 상호상관(cross-correlation)은 다음과 같다.
 
 $$
 (w\star x)\_i=\sum_{a=0}^{k-1}w_a\thinspace x_{i+a},\qquad i=0,\dots,n-k
