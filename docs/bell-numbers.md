@@ -41,13 +41,21 @@ $S(n,k)$ 는 덩어리가 정확히 $k$ 개인 분할의 수, 곧 제2종 [Stirl
 
 ## 점화식
 
-$B_{n+1} = \sum_{k=0}^{n} \binom{n}{k} B_k$ 다.
+Bell 수는 다음 점화식을 만족한다.
+
+$$
+B_{n+1} = \sum_{k=0}^{n} \binom{n}{k} B_k
+$$
 
 $n+1$ 번 원소가 속한 덩어리에 함께 들어갈 원소를 나머지 $n$ 개 가운데 $n-k$ 개 고르는 방법이 $\binom{n}{n-k} = \binom{n}{k}$ 가지이고, 남은 $k$ 개를 나누는 방법이 $B_k$ 가지다. 두 선택이 분할을 하나로 결정하므로 합이 $B_{n+1}$ 이다.
 
 ## 지수생성함수
 
-지수생성함수(exponential generating function)는 $\sum_{n \ge 0} B_n \dfrac{x^n}{n!} = e^{e^x - 1}$ 이다.
+Bell 수의 지수생성함수(exponential generating function)는 다음과 같다.
+
+$$
+\sum_{n \ge 0} B_n \frac{x^n}{n!} = e^{e^x - 1}
+$$
 
 좌변을 $f(x)$ 라 하면 위 점화식은 두 지수생성함수의 곱을 뜻하므로 $f'(x) = e^x f(x)$ 다. $f(0) = 1$ 인 해가 $e^{e^x-1}$ 이다.
 
@@ -55,7 +63,11 @@ $n+1$ 번 원소가 속한 덩어리에 함께 들어갈 원소를 나머지 $n$
 
 ## Dobinski 공식
 
-Dobinski 공식(Dobinski's formula)은 $B_n = \dfrac{1}{e}\sum_{k \ge 0} \dfrac{k^n}{k!}$ 다[^1].
+Dobinski 공식(Dobinski's formula)은 다음 식이다[^1].
+
+$$
+B_n = \frac{1}{e}\sum_{k \ge 0} \frac{k^n}{k!}
+$$
 
 평균이 $1$ 인 [Poisson 분포](poisson-distribution.md)를 따르는 [확률변수](random-variables.md) $X$ 의 $n$ 차 적률이 우변이다. $X$ 의 내림 계승 적률(factorial moment)이 $E\lbrack X(X-1)\cdots(X-k+1)\rbrack = 1$ 이고, 거듭제곱을 내림 계승으로 펼치는 계수가 제2종 Stirling 수이므로 $E\lbrack X^n\rbrack = \sum_k S(n,k)$ 다. 이것이 $B_n$ 이다.
 

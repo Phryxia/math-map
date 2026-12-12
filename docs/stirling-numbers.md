@@ -48,7 +48,11 @@ $$
 
 $n=2$ 에서 $x^2=x^{\underline 2}+x^{\underline 1}$ 이고 $S(2,2)=S(2,1)=1$ 이다. 정의 절의 $x^{\underline 3}$ 에서 $s(3,2)=-3$ 이고 $c(3,2)=3$ 이다. 그래서 [행렬](matrices.md) $\lbrack S(n,k)\rbrack$ 와 $\lbrack s(n,k)\rbrack$ 은 서로 역행렬이다.
 
-두 전개식은 다항식 공간에서 기저 $\lbrace x^n\rbrace$ 과 $\lbrace x^{\underline{n}}\rbrace$ 사이의 변환이고, 한 기저에서 다른 기저로 갔다 돌아오면 항등변환이다. 따라서 $\sum_k S(n,k)\thinspace s(k,m) = \delta_{nm}$ 이다.
+두 전개식은 다항식 공간에서 기저 $\lbrace x^n\rbrace$ 과 $\lbrace x^{\underline{n}}\rbrace$ 사이의 변환이고, 한 기저에서 다른 기저로 갔다 돌아오면 항등변환이다. 따라서 다음이 성립한다. $\delta_{nm}$ 은 $n=m$ 이면 $1$, 아니면 $0$ 이다.
+
+$$
+\sum_{k} S(n,k)\thinspace s(k,m) = \delta_{nm}
+$$
 
 이 역관계가 유한 차분과 미분을 잇는다. 차분 연산자의 거듭제곱을 미분 연산자의 거듭제곱으로 바꾸는 계수가 Stirling 수다.
 
@@ -62,7 +66,11 @@ $$
 
 증명은 [포함배제 원리](inclusion-exclusion.md)다. $n$ 개 공을 구별되는 $k$ 개 상자에 넣는 방법이 $k^n$ 가지이고, 빈 상자가 있는 경우를 포함배제로 빼면 전사함수의 개수가 나온다. 상자를 구별하지 않으므로 $k!$ 로 나눈다.
 
-제1종 Stirling 수에는 이런 닫힌 식이 없고, 대신 생성함수 $\sum_k c(n,k)x^k = x(x+1)\cdots(x+n-1)$ 이 정보를 담는다.
+제1종 Stirling 수에는 이런 닫힌 식이 없고, 대신 다음 생성함수가 정보를 담는다.
+
+$$
+\sum_{k} c(n,k)\thinspace x^k = x(x+1)\cdots(x+n-1)
+$$
 
 ## 생성함수
 
