@@ -88,7 +88,7 @@ $B$ 를 1차원 Brown 운동, $M_t=\max_{s\le t}B_s$ 라 하자. **Pitman 정리
 
 ## 금리 모형
 
-Cox–Ingersoll–Ross 모형(Cox–Ingersoll–Ross model)은 금리를 $dr=\kappa(\theta-r)\thinspace dt+\sigma\sqrt r\thinspace d\beta$ 로 놓는다. $Z=4r/\sigma^2$ 로 바꾸면 다음 식이 나온다.
+[Cox–Ingersoll–Ross 모형](cox-ingersoll-ross-model.md)은 금리를 $dr=\kappa(\theta-r)\thinspace dt+\sigma\sqrt r\thinspace d\beta$ 로 놓는다. $Z=4r/\sigma^2$ 로 바꾸면 다음 식이 나온다.
 
 $$
 dZ=\Bigl(\frac{4\kappa\theta}{\sigma^2}-\kappa Z\Bigr)dt+2\sqrt Z\thinspace d\beta
@@ -117,6 +117,6 @@ $d$ 차원 격자의 단순 무작위 걷기는 한 걸음에 성분 하나가 $
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Cox–Ingersoll–Ross 모형](cox-ingersoll-ross-model.md)
 
 #probability #analysis #complex_analysis

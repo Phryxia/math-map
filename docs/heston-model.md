@@ -36,7 +36,7 @@ $W^1$ 과 $W^2$ 는 상관이 $\rho$ 인 [Brown 운동](brownian-motion.md)이�
 - $\xi$ 는 **변동성의 변동성(volatility of volatility)** 이다. $\xi=0$ 이면 분산이 정해진 함수가 되어 Black–Scholes 모형으로 돌아간다.
 - $\rho$ 는 주가와 분산의 상관이다. 그림의 오른쪽으로 내려가는 곡선은 $\rho=-0.7$ 이다.
 
-분산의 식은 [Bessel 과정](bessel-processes.md) 문서의 Cox–Ingersoll–Ross 모형(Cox–Ingersoll–Ross model)과 같은 꼴이다.
+분산의 식은 금리 모형인 [Cox–Ingersoll–Ross 모형](cox-ingersoll-ross-model.md)과 같은 꼴이다.
 
 ## 위험중립 동역학
 
@@ -46,7 +46,7 @@ $W^1$ 과 $W^2$ 는 상관이 $\rho$ 인 [Brown 운동](brownian-motion.md)이�
 
 ## Feller 조건
 
-$2\kappa\theta\ge\xi^2$ 이면 $v\_t$ 는 $0$ 에 닿지 않는다. 이 부등식을 **Feller 조건(Feller condition)** 이라 한다. $0$ 근처에서 분산의 식이 $4\kappa\theta/\xi^2$ 차원 제곱 Bessel 과정처럼 움직이고, 그 차원이 $2$ 이상이면 원점에 닿지 않는다.
+$2\kappa\theta\ge\xi^2$ 이면 $v\_t$ 는 $0$ 에 닿지 않는다. 이 부등식을 **Feller 조건(Feller condition)** 이라 한다. $0$ 근처에서 분산의 식이 $4\kappa\theta/\xi^2$ 차원 제곱 [Bessel 과정](bessel-processes.md)처럼 움직이고, 그 차원이 $2$ 이상이면 원점에 닿지 않는다.
 
 그림의 모수는 $2\kappa\theta=0.16$, $\xi^2=0.25$ 로 조건을 만족하지 않는다. 조건이 깨져도 $v\_t$ 는 $0$ 에 닿은 즉시 양수로 돌아가므로 모형은 정의된다.
 

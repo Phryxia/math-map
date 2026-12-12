@@ -287,7 +287,7 @@ graph TD
 - [확률미분방정식](stochastic-differential-equations.md): 잡음 항이 들어간 미분방정식의 해와 그 밀도
   - [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md): 한 값 쪽으로 끌려 돌아오는 Gauss–Markov 과정, 해의 표현과 정상분포, 지수 감소 공분산
   - [기하 Brown 운동](geometric-brownian-motion.md): 변화가 현재 값에 비례하는 과정, 로그정규 해와 성장률의 σ²/2 감소, 지수 martingale
-  - [Bessel 과정](bessel-processes.md): 여러 차원 Brown 운동의 출발점까지 거리, 차원 2 를 경계로 갈리는 원점 도달, 제곱 Bessel 과정의 가법성과 Pitman 정리
+- [Bessel 과정](bessel-processes.md): 여러 차원 Brown 운동의 출발점까지 거리, 차원 2 를 경계로 갈리는 원점 도달, 제곱 Bessel 과정의 가법성과 Pitman 정리
   - [Doob h 변환](doob-h-transform.md): 조화함수의 비를 전이확률에 곱해 사건을 조건으로 건 과정을 만드는 변환, 이기는 판만 모은 도박꾼의 걷기, 0 에 닿지 않는 Brown 운동으로서의 3차원 Bessel 과정, Brown 다리와 부딪히지 않는 Brown 운동
     - [Martin 경계](martin-boundary.md): 먼 점에서 본 방문 횟수의 비로 찾는 연쇄의 끝, 양의 조화함수를 극소 조화함수의 적분으로 적는 Martin 표현 정리, 경계로의 수렴과 유계 조화함수, 원판의 Poisson 핵과 쌍곡군
       - [Poisson 경계](poisson-boundary.md): 군 위의 걷기가 남기는 마지막 정보로 유계 조화함수를 적는 공간, 자유군의 끝, 가환군의 Choquet–Deny 정리, 점근 엔트로피 판정, 지수 증가와 순종성, 화환곱 위의 걷기
@@ -307,6 +307,7 @@ graph TD
   - [Zakai 방정식](zakai-equation.md): 연속 관측을 조건으로 한 상태 분포를 정규화하지 않은 밀도의 선형 확률편미분방정식으로 계산하는 방정식, Kallianpur–Striebel 공식과 참조측도, Kushner–Stratonovich 방정식과 혁신 과정, 선형 Gauss 모형의 Kalman–Bucy 필터, Beneš 필터
     - [Wonham 필터](wonham-filter.md): 몇 개의 상태를 오가는 Markov 연쇄를 연속 측정으로 지켜볼 때 상태 확률 벡터가 만족하는 확률미분방정식, 유한차원 선형 Zakai 방정식, 양수성, 가장 빠른 변화 탐지와 국면 전환 모형
 - [Feynman–Kac 공식](feynman-kac.md): 편미분방정식의 해를 경로 적분의 기댓값으로
+  - [Cox–Ingersoll–Ross 모형](cox-ingersoll-ross-model.md): 잡음을 금리의 제곱근에 비례시켜 음수가 되지 않는 평균 회귀 금리 모형, Feller 조건, 비중심 카이제곱 전이분포와 감마 정상분포, Riccati 방정식으로 푸는 할인채 가격의 닫힌 꼴, 수익률 곡선의 모양
 - [Black–Scholes 방정식](black-scholes-equation.md): 복제로 얻는 가격 방정식, 추세를 지우고 변수를 바꾸어 열전도 꼴의 편미분방정식으로 옮기는 풀이
   - [미국형 옵션](american-options.md): 행사 시각을 함께 고르는 가격 문제, 변분 부등식과 행사 경계
     - [반사 후방 확률미분방정식](reflected-bsdes.md): 해가 장애물 아래로 내려가지 않게 경계에 닿을 때만 밀어 올리는 증가 과정을 더한 방정식, Skorokhod 조건, 존재와 유일성, Snell 포락의 연속판인 최적 정지 표현, 장애물 편미분방정식, 미국형 풋에서 행사가의 이자만큼 늘어나는 증가 과정

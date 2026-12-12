@@ -147,5 +147,6 @@ Feynman 의 경로적분은 양자역학의 전파자를 경로에 대한 합으
 ## 더 알아보기
 
 - [Black–Scholes 방정식](black-scholes-equation.md)
+- [Cox–Ingersoll–Ross 모형](cox-ingersoll-ross-model.md)
 
 #probability #analysis #theorem
