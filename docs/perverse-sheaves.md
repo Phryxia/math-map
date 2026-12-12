@@ -84,7 +84,7 @@ $$
 
 # 활용
 
-- D 가군의 [Riemann–Hilbert 대응](riemann-hilbert-correspondence.md). 매끄러운 $X$ 위에서 de Rham 함자는 정칙 홀로노믹 $\mathcal D\_X$ 가군(regular holonomic $\mathcal D$-module)의 아벨 범주와 $\mathrm{Perv}(X)$ 의 동치를 준다. Kashiwara 와 Mebkhout 이 증명했다.
+- [D 가군](d-modules.md)의 [Riemann–Hilbert 대응](riemann-hilbert-correspondence.md). 매끄러운 $X$ 위에서 de Rham 함자는 정칙 홀로노믹 $\mathcal D\_X$ 가군(regular holonomic $\mathcal D$-module)의 아벨 범주와 $\mathrm{Perv}(X)$ 의 동치를 준다. Kashiwara 와 Mebkhout 이 증명했다.
 - [Kazhdan–Lusztig 다항식](kazhdan-lusztig.md). 깃발다양체의 Schubert 다양체 위 $\mathrm{IC}$ 의 줄기 코호몰로지 차원이 Kazhdan–Lusztig 다항식의 계수이고, [Beilinson–Bernstein 국소화](beilinson-bernstein.md)와 위 대응으로 Verma 가군의 중복도가 계산된다.[^3]
 - Weil 추측의 판본. 유한체 위에서 같은 정의를 $\ell$ 진 층으로 쓰면, 순수성과 분해 정리로 특이 다양체의 교차 코호몰로지에도 Frobenius 고윳값의 절댓값이 정해진다.[^1]
 
@@ -102,5 +102,6 @@ $$
 ## 더 알아보기
 
 - [Springer 대응](springer-correspondence.md)
+- [D 가군](d-modules.md)
 
 #algebraic_topology #algebra #category_theory
