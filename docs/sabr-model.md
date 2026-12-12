@@ -27,7 +27,7 @@ $$
 
 $W$ 와 $Z$ 는 상관이 $\rho$ 인 [Brown 운동](brownian-motion.md)이고, 모수는 처음 변동성 $\alpha=\alpha\_0\gt 0$, $0\le\beta\le 1$, $-1\lt\rho\lt 1$, 변동성의 변동성 $\nu\ge 0$ 이다. 선도가격은 그 만기의 선도 측도 아래에서 [Martingale](martingales.md) 이므로 표류가 없다.
 
-직관 절의 예는 $\beta=1$, $\alpha=0.2$, $\nu=0.4$, $\rho=-0.5$ 다. $\beta=1$ 이면 $F\_t$ 는 변동성이 $\alpha\_t$ 인 [기하 Brown 운동](geometric-brownian-motion.md)처럼 움직이고, $\beta=0$ 이면 변동성이 가격에 비례하지 않는 정규 모형이 된다.
+직관 절의 예는 $\beta=1$, $\alpha=0.2$, $\nu=0.4$, $\rho=-0.5$ 다. $\beta=1$ 이면 $F\_t$ 는 변동성이 $\alpha\_t$ 인 [기하 Brown 운동](geometric-brownian-motion.md)처럼 움직이고, $\beta=0$ 이면 변동성이 가격에 비례하지 않는 [Bachelier 모형](bachelier-model.md)에 변동성의 흔들림을 더한 꼴이 된다.
 
 # 성질
 
