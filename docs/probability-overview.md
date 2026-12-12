@@ -328,6 +328,7 @@ graph TD
   - [Black 공식](black-formula.md): 선도가격을 기초로 한 유럽형 옵션의 가격, Black–Scholes 공식에서 주가를 할인한 선도가격으로 바꾼 꼴, 선도 측도와 할인채, 캡렛과 스왑션의 가격, Black 내재 변동성의 호가
     - [Garman–Kohlhagen 모형](garman-kohlhagen-model.md): 외국 통화를 외국 금리만큼 배당을 주는 자산으로 본 환율 옵션의 가격, 금리 평형으로 정해지는 선도 환율, 콜과 풋의 관계, 국내와 외국 통화로 잰 가격의 대칭, 외국 금리로 할인한 델타, 델타로 쓰는 호가
     - [LIBOR 시장 모형](libor-market-model.md): 기간 금리마다 자기 선도 측도에서 로그정규로 두어 캡렛 가격이 Black 공식과 맞는 금리 모형, 측도를 하나로 맞출 때 생기는 표류, 로그정규가 아닌 스왑 금리와 Rebonato 근사식, 순간 선도금리의 폭발을 피하는 HJM 체계의 특수 사례
+      - [Bermuda 스왑션](bermudan-swaptions.md): 여러 이표일 가운데 한 날을 골라 남은 기간의 금리 스왑에 들어가는 권리, 바로 들어간 값과 기다린 값을 비교하는 역방향 귀납, 공동 만기 유럽형 스왑션의 최댓값과 합으로 잡는 범위, 행사 경계와 Andersen 문턱 규칙, 시장 모형의 회귀 Monte Carlo 하한과 Andersen–Broadie 쌍대 상한. Longstaff–Schwartz 방법을 먼저 읽는다
   - [Bachelier 모형](bachelier-model.md): 가격이 크기가 일정한 정규 잡음으로 움직이는 모형, 정규분포의 분포함수와 밀도로 쓴 옵션 가격, Black–Scholes 변동성과의 대응 σ_N ≈ σF, 음수 금리에 쓰는 정규 변동성
   - [Heston 모형](heston-model.md): 분산이 평균 회귀 확산을 따르는 옵션 가격 모형, 행사가에 따라 기우는 내재 변동성, Feller 조건, 특성함수의 Riccati 닫힌 꼴과 Fourier 적분으로 계산하는 옵션 가격. 통계 개관의 확률적 변동성 모형을 먼저 읽는다
   - [국소 변동성 모형](local-volatility.md): 변동성을 시각과 주가의 함수로 둔 옵션 가격 모형, 나비 포지션 가격으로 읽는 만기 주가의 밀도, 유럽형 콜 가격의 곡면에서 변동성을 읽는 Dupire 공식, 확률적 변동성의 조건부 기댓값으로 주변분포를 맞추는 Gyöngy 정리, 주가가 움직일 때 내재 변동성 곡선이 반대로 움직이는 한계

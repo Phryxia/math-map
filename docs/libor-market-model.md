@@ -107,7 +107,7 @@ $$
 # 활용
 
 - 보정. 캡렛의 내재 변동성에서 $\sigma\_i$ 를 읽고, 상관 $\rho\_{ij}$ 는 Rebonato 근사식으로 스왑션 가격에 맞춘다.
-- Bermuda 스왑션. 여러 시점에 행사할 수 있는 스왑션은 닫힌 꼴이 없으므로, 선도금리를 한 측도에서 함께 모의하고 행사 여부를 회귀로 정하는 [Longstaff–Schwartz 방법](longstaff-schwartz.md)으로 가격을 낸다.
+- [Bermuda 스왑션](bermudan-swaptions.md). 여러 시점에 행사할 수 있는 스왑션은 닫힌 꼴이 없으므로, 선도금리를 한 측도에서 함께 모의하고 행사 여부를 회귀로 정하는 [Longstaff–Schwartz 방법](longstaff-schwartz.md)으로 가격을 낸다.
 - 변동성 미소. 로그정규 대신 이동 로그정규나 확률적 변동성을 넣어 행사가에 따라 기우는 내재 변동성을 맞춘다. 각 선도금리에 [SABR 모형](sabr-model.md)(stochastic alpha beta rho)을 둔 판본이 그 예다.
 - 후행 금리. LIBOR 공시가 끝난 뒤에는 하룻밤 금리를 기간 동안 복리로 쌓은 후행 금리를 선도금리 자리에 두고 같은 측도 변환을 쓴다.
 
@@ -124,6 +124,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Bermuda 스왑션](bermudan-swaptions.md)
 
 #probability #analysis

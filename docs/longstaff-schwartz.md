@@ -98,7 +98,7 @@ Longstaff–Schwartz 방법으로 얻은 보유 가치로 $M$ 을 만들면 우�
 # 활용
 
 - 여러 자산의 옵션. 기초자산이 다섯 개인 최댓값 옵션처럼 격자를 만들 수 없는 계약의 행사 규칙을 상태의 다항식 회귀로 정한다.
-- 금리 옵션. 여러 시점에 행사할 수 있는 Bermuda 스왑션은 [LIBOR 시장 모형](libor-market-model.md)(London interbank offered rate)으로 선도금리를 모의하고 이 방법으로 가격을 낸다.
+- 금리 옵션. 여러 시점에 행사할 수 있는 [Bermuda 스왑션](bermudan-swaptions.md)은 [LIBOR 시장 모형](libor-market-model.md)(London interbank offered rate)으로 선도금리를 모의하고 이 방법으로 가격을 낸다.
 - 경로 의존 계약. 평균 가격이나 지난 최댓값을 상태에 넣어 회귀하면 행사 시각이 경로에 의존하는 계약도 다룬다.
 - 기저함수 대신 신경망. 회귀를 신경망으로 바꾸면 상태의 차원이 큰 문제에서도 보유 가치를 어림한다.
 
@@ -116,6 +116,6 @@ Longstaff–Schwartz 방법으로 얻은 보유 가치로 $M$ 을 만들면 우�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Bermuda 스왑션](bermudan-swaptions.md)
 
 #probability #statistics #optimization
