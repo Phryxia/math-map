@@ -137,6 +137,7 @@ graph TD
   - [Descartes 부호 법칙](descartes-rule-of-signs.md): 계수열의 부호 변화의 수가 양의 근의 개수의 상한이고 차가 짝수라는 법칙, Rolle 정리의 귀납 증명, 근이 모두 실수일 때의 등호
   - [L'Hôpital 법칙](lhopital-rule.md): 0/0 꼴과 ∞/∞ 꼴 극한을 도함수의 비의 극한으로 구하는 정리, 다른 꼴의 환원과 역이 성립하지 않는 예
   - [Taylor 정리](taylor-theorem.md): 근사 다항식의 오차를 다음 차수의 도함수로 적는 정리, Lagrange·적분·Peano 형 나머지항, Taylor 급수로 수렴하지 않는 매끄러운 함수
+    - [듀레이션](bond-duration.md): 채권 가격의 로그를 금리로 미분한 민감도와 현금 시각의 가중평균, 이계도함수인 볼록성과 이차 근사, 무이표채와 포트폴리오의 듀레이션, Redington 면역
     - [Budan–Fourier 정리](budan-fourier-theorem.md): 두 끝점에서 도함수열의 부호 변화의 차가 구간 안 근의 개수의 상한이고 차가 짝수라는 정리, Descartes 부호 법칙의 위치 이동
   - [다항식 보간](polynomial-interpolation.md): 주어진 점들의 값을 지나는 유일한 다항식, Lagrange 꼴과 Newton 꼴, 오차 공식과 Runge 현상
     - [Neville 알고리즘](neville-algorithm.md): 보간 다항식의 식 없이 한 점의 값만 직선 섞기를 되풀이해 내는 방법, 2ˣ 의 세 값에서 x=3 의 4, 6, 7, Neville 표의 정당성과 O(n²) 계산량, 오차의 어림, Richardson 외삽과 Romberg 적분
