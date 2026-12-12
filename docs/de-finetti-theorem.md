@@ -52,7 +52,7 @@ $$
 \int_0^1\big(\theta^2+(1-\theta)^2\big)\thinspace\mu(d\theta)\ge\tfrac12
 $$
 
-이므로 $P(X_1=X_2)\ge 1/2$ 를 피할 수 없다. 길이 $n$ 의 교환가능열은 혼합에서 [전변동거리](total-variation-distance.md)로 $O(1/n)$ 만큼 떨어진 것까지만 보장된다.[^2]
+이므로 $P(X_1=X_2)\ge 1/2$ 를 피할 수 없다. 길이 $n$ 의 교환가능열에서는 앞의 $k$ 개 좌표의 분포가 어떤 혼합과 [전변동거리](total-variation-distance.md)로 $4k/n$ 이하만큼 떨어져 있다는 것까지만 보장된다.[^2]
 
 ## Hewitt–Savage 정리
 

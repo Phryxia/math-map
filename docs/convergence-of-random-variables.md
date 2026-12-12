@@ -68,11 +68,11 @@ $$
 | --- | --- | --- |
 | 거의 확실한 수렴 | 확률수렴 | [Egorov 정리](egorov-theorem.md)나 아래 증명 |
 | $L^q$ 수렴 | $L^p$ 수렴 | [Jensen 부등식](jensen-inequality.md) |
-| $L^p$ 수렴 | 확률수렴 | [Markov 부등식](concentration-inequalities.md) |
+| $L^p$ 수렴 | 확률수렴 | [Markov 부등식](markov-inequality.md) |
 | 확률수렴 | 분포수렴 | 아래 증명 |
 | 상수 $c$ 로의 분포수렴 | $c$ 로의 확률수렴 | 아래 증명 |
 
-거의 확실한 수렴에서 확률수렴. 사건 $A_n=\bigcup_{m\ge n}\lbrace\lvert X_m-X\rvert\gt\varepsilon\rbrace$ 은 감소하고 교집합이 수렴하지 않는 점의 집합에 포함되므로 $P(A_n)\to 0$ 이다. $\lbrace\lvert X_n-X\rvert\gt\varepsilon\rbrace\subseteq A_n$ 이다.
+거의 확실한 수렴에서 확률수렴. 사건 $A_n=\bigcup_{m\ge n}\lbrace\lvert X_m-X\rvert\gt\varepsilon\rbrace$ 은 감소한다. 그 교집합은 $X_n(\omega)$ 가 $X(\omega)$ 로 수렴하지 않는 점의 집합에 포함되고 그 집합의 확률이 $0$ 이므로, 측도의 연속성으로 $P(A_n)\to 0$ 이다. $\lbrace\lvert X_n-X\rvert\gt\varepsilon\rbrace\subseteq A_n$ 이다.
 
 $L^p$ 수렴에서 확률수렴. [Markov 부등식](markov-inequality.md)으로 $P(\lvert X_n-X\rvert\gt\varepsilon)\le\varepsilon^{-p}\mathbb E\lvert X_n-X\rvert^p$ 이다.
 

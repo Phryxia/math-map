@@ -23,7 +23,7 @@ $$
 \int_A Y \thinspace dP \thickspace=\thickspace \int_A X \thinspace dP .
 $$
 
-조건 2를 [부분적분](integration-by-parts.md) 등식(partial averaging property)이라 한다. $A = \Omega$ 를 넣으면 $E\lbrack Y\rbrack = E\lbrack X\rbrack$ 다.
+조건 2를 부분 평균 등식(partial averaging property)이라 한다. $\mathcal G$ 의 사건 위에서 $Y$ 와 $X$ 의 평균이 같다는 뜻이다. $A = \Omega$ 를 넣으면 $E\lbrack Y\rbrack = E\lbrack X\rbrack$ 다.
 
 직관 절의 두 주사위에서 첫 눈을 $X_1$, $\mathcal G=\sigma(X_1)$ 이라 하면 $E\lbrack S\mid\mathcal G\rbrack=X_1+3.5$ 다. $A=\lbrace X_1\le2\rbrace$ 에서 확인하면 $\int_A S\thinspace dP=\frac13\cdot5=\frac53$ 이고 $\int_A(X_1+3.5)\thinspace dP=\frac16(4.5+5.5)=\frac53$ 이다.
 
@@ -51,7 +51,7 @@ $$
 
 $E\lvert X \rvert \lt\infty$ 이면 $E\lbrack X \mid \mathcal G\rbrack$ 가 존재하고, 거의 확실하게 유일하다.
 
-$Y$ 와 $Y'$ 가 둘 다 조건을 만족한다고 하자. $A = \lbrace Y - Y' \gt\varepsilon\rbrace \in \mathcal G$ 에 대해 두 부분적분 등식을 빼면 $\int_A (Y - Y') \thinspace dP = 0$ 이고, 피적분함수가 $A$ 위에서 $\varepsilon$ 보다 크므로 $\varepsilon P(A) \le 0$ 이다. 따라서 $P(A) = 0$ 이다. $\varepsilon \downarrow 0$ 과 역할을 바꾼 논증으로 $Y = Y'$ 가 거의 확실하게 성립한다. 따라서 조건부 기댓값은 영집합 위의 값을 빼고 정해지고, 하나하나의 선택을 버전(version)이라 한다.
+$Y$ 와 $Y'$ 가 둘 다 조건을 만족한다고 하자. $A = \lbrace Y - Y' \gt\varepsilon\rbrace \in \mathcal G$ 에 대해 두 부분 평균 등식을 빼면 $\int_A (Y - Y') \thinspace dP = 0$ 이고, 피적분함수가 $A$ 위에서 $\varepsilon$ 보다 크므로 $\varepsilon P(A) \le 0$ 이다. 따라서 $P(A) = 0$ 이다. $\varepsilon \downarrow 0$ 과 역할을 바꾼 논증으로 $Y = Y'$ 가 거의 확실하게 성립한다. 따라서 조건부 기댓값은 영집합 위의 값을 빼고 정해지고, 하나하나의 선택을 버전(version)이라 한다.
 
 존재를 보이기 위해 먼저 $X \ge 0$ 라 하자. $\mathcal G$ 위에서 유한측도
 
@@ -63,7 +63,7 @@ $$
 
 ## L² 정사영
 
-$E\lbrack X^2\rbrack \lt\infty$ 인 경우에는 측도론 없이도 구성할 수 있다. $L^2(\Omega, \mathcal F, P)$ 는 내적
+$E\lbrack X^2\rbrack \lt\infty$ 인 경우에는 Radon–Nikodym 정리 없이 정사영으로 구성할 수 있다. $L^2(\Omega, \mathcal F, P)$ 는 내적
 
 $$
 \langle U, V \rangle \thickspace=\thickspace E\lbrack UV\rbrack
@@ -75,11 +75,11 @@ $$
 E\lbrack(X - Y) W\rbrack = 0 \quad \text{for all } W \in L^2(\Omega, \mathcal{G}, P)
 $$
 
-이다. $W = \mathbf 1_A$ 로 두면 부분적분 등식이 되므로 이 $Y$ 가 조건부 기댓값이다. 따라서 $L^2$ 에서 조건부 기댓값은 정사영 연산자이며, 특히 $E\lbrack E\lbrack X \mid \mathcal G\rbrack \mid \mathcal G\rbrack = E\lbrack X \mid \mathcal G\rbrack$ 라는 멱등성을 갖고 작용소 노름이 1이다. 일반적인 $L^1$ 의 경우는 $L^2$ 가 $L^1$ 에서 조밀하다는 사실과 아래의 수축성(contraction) 성질로 확장해 얻을 수도 있다.
+이다. $W = \mathbf 1_A$ 로 두면 부분 평균 등식이 되므로 이 $Y$ 가 조건부 기댓값이다. 따라서 $L^2$ 에서 조건부 기댓값은 정사영 연산자이며, 특히 $E\lbrack E\lbrack X \mid \mathcal G\rbrack \mid \mathcal G\rbrack = E\lbrack X \mid \mathcal G\rbrack$ 라는 멱등성을 갖고 작용소 노름이 1이다. 일반적인 $L^1$ 의 경우는 $L^2$ 가 $L^1$ 에서 조밀하다는 사실과 아래의 수축성(contraction) 성질로 확장해 얻을 수도 있다.
 
 ## 이산 경우와의 일치
 
-$\mathcal G = \sigma(B_1, B_2, \dots)$ 가 양의 확률을 갖는 가산 분할로 생성되면, $\mathcal G$ 가측 변수는 각 $B_k$ 위에서 상수다. $Y = \sum_k c_k \mathbf 1_{B_k}$ 를 $A = B_k$ 에 대한 부분적분 등식에 넣으면 $c_k P(B_k) = E\lbrack X \mathbf 1_{B_k}\rbrack$ 이므로
+$\mathcal G = \sigma(B_1, B_2, \dots)$ 가 양의 확률을 갖는 가산 분할로 생성되면, $\mathcal G$ 가측 변수는 각 $B_k$ 위에서 상수다. $Y = \sum_k c_k \mathbf 1_{B_k}$ 를 $A = B_k$ 에 대한 부분 평균 등식에 넣으면 $c_k P(B_k) = E\lbrack X \mathbf 1_{B_k}\rbrack$ 이므로
 
 $$
 c_k \thickspace=\thickspace \frac{E\lbrack X \mathbf{1}\_{B_k}\rbrack}{P(B_k)} \thickspace=\thickspace E\lbrack X \mid B_k\rbrack
@@ -95,7 +95,7 @@ $$
 E\lbrack aX + bY \mid \mathcal{G}\rbrack \thickspace=\thickspace a\thinspace E\lbrack X \mid \mathcal{G}\rbrack + b\thinspace E\lbrack Y \mid \mathcal{G}\rbrack.
 $$
 
-우변이 $\mathcal G$ 가측이고 부분적분 등식을 만족하므로 유일성으로 등식이 나온다.
+우변이 $\mathcal G$ 가측이고 부분 평균 등식을 만족하므로 유일성으로 등식이 나온다.
 
 ## 단조성
 
@@ -189,7 +189,7 @@ $$
 E\lbrack X \mid Z = z\rbrack \thickspace=\thickspace \frac{\int x \thinspace f(x, z) \thinspace dx}{\int f(x, z) \thinspace dx}
 $$
 
-로 계산한다. 우변은 $Z$ 의 Borel 함수이고 [Fubini 정리](fubini-tonelli.md)로 부분적분 등식을 만족하므로 이 식이 성립한다. 분모가 0 인 $z$ 들의 집합은 $Z$ 의 분포에 대해 영집합이다. $P(Z=z)=0$ 이어도 이 값이 정해진다.
+로 계산한다. 우변은 $Z$ 의 Borel 함수이고 [Fubini 정리](fubini-tonelli.md)로 부분 평균 등식을 만족하므로 이 식이 성립한다. 분모가 0 인 $z$ 들의 집합은 $Z$ 의 분포에 대해 영집합이다. $P(Z=z)=0$ 이어도 이 값이 정해진다.
 
 [^1]: Rick Durrett, Probability: Theory and Examples (5th ed.), Chapter 4, https://sites.math.duke.edu/~rtd/PTE/PTE5_011119.pdf
 [^2]: Russell Lyons and Yuval Peres, Probability on Trees and Networks, https://rdlyons.pages.iu.edu/prbtree/book.pdf
