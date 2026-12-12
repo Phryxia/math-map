@@ -56,7 +56,7 @@ $kP$ 는 반복 제곱과 같은 방식으로 $O(\log k)$ 번의 군 연산에 �
 
 ## 결합법칙
 
-결합법칙은 곡선의 점들과 인자류군의 대응에서 나온다. 점 $P$ 를 인자 $\lbrack P\rbrack-\lbrack O\rbrack$ 에 대응시키면 세 점이 한 직선 위에 있다는 조건이 그 인자들의 합이 주인자라는 조건이 되고, 이 대응이 군 동형이다. 군 연산을 인자류군의 덧셈에서 물려받으므로 결합법칙이 따라온다.
+곡선 위 점들에 정수를 붙인 형식합을 인자(divisor)라 하고, 유리함수의 영점에 $+1$, 극점에 $-1$ 을 중복도만큼 붙인 인자를 주인자(principal divisor)라 한다. 계수의 합이 $0$ 인 인자들의 군을 주인자들로 나눈 몫이 인자류군(divisor class group)이다. 결합법칙은 곡선의 점들과 인자류군의 대응에서 나온다. 점 $P$ 를 인자 $\lbrack P\rbrack-\lbrack O\rbrack$ 에 대응시키면 세 점이 한 직선 위에 있다는 조건이 그 인자들의 합이 주인자라는 조건이 되고, 이 대응이 군 동형이다. 군 연산을 인자류군의 덧셈에서 물려받으므로 결합법칙이 따라온다.
 
 ## Hasse 정리
 
@@ -113,7 +113,7 @@ $$
 e:E[n]\times E[n]\to\mu_n,\qquad e(aP,bQ)=e(P,Q)^{ab}
 $$
 
-공격 도구로 먼저 쓰였고, 같은 성질로 신원 기반 암호, 짧은 서명, 세 사람의 1 회 키 교환이 구성된다. 쌍이 있는 군에서는 판정적 Diffie–Hellman 문제(decisional Diffie–Hellman problem)가 쉽고, 계산적 Diffie–Hellman 문제(computational Diffie–Hellman problem)는 어렵다고 여겨진다.
+$E[n]$ 은 $nP=O$ 인 점 $P$ 들의 군이고, $\mu_n$ 은 $1$ 의 $n$ 제곱근들의 곱셈군이다. 공격 도구로 먼저 쓰였고, 같은 성질로 신원 기반 암호, 짧은 서명, 세 사람의 1 회 키 교환이 구성된다. 쌍이 있는 군에서는 판정적 Diffie–Hellman 문제(decisional Diffie–Hellman problem)가 쉽고, 계산적 Diffie–Hellman 문제(computational Diffie–Hellman problem)는 어렵다고 여겨진다.
 
 # 활용
 

@@ -34,7 +34,7 @@ $$
 
 ## Borel 정규수 정리
 
-Borel 정규수 정리(Borel's normal number theorem)는 $\lbrack 0,1)$ 의 거의 모든 수가 절대 정규수라는 정리다.[^1] 정규수가 아닌 수 전체의 Lebesgue 측도가 $0$ 이다.
+Borel 정규수 정리(Borel's normal number theorem)는 $\lbrack 0,1)$ 의 거의 모든 수가 절대 정규수라는 정리다.[^1] 정규수가 아닌 수 전체의 [Lebesgue 측도](measure.md)가 $0$ 이다.
 
 증명의 요지. $x$ 를 $\lbrack 0,1)$ 에서 균등하게 뽑으면 $b$ 진 숫자 $a_1,a_2,\dots$ 은 서로 독립이고 각각 $0,\dots,b-1$ 위에서 균등하다. 숫자 $d$ 의 빈도는 지시변수 $\mathbf 1\lbrack a_n=d\rbrack$ 의 평균이므로 [큰 수의 법칙](law-of-large-numbers.md)에 의해 확률 $1$ 로 $1/b$ 에 수렴한다.
 

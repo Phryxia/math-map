@@ -54,7 +54,7 @@ $$
 \hat h(P)=\sum_{v}\lambda_v(P)
 $$
 
-로 각 자리의 기여로 쪼갤 수 있고 $\lambda_v$ 를 **Néron 국소 높이(Néron local height)** 라 한다. 아르키메데스 자리에서는 타원 로그와 Weierstrass $\sigma$ 함수로, 유한 자리에서는 환원의 성분군 위의 교차수로 주어진다. 각 $\lambda_v$ 가 빠르게 수렴하는 급수라 실제 계산은 이 분해로 한다.
+로 각 자리(place)의 기여로 쪼갤 수 있다. 자리 $v$ 는 소수 $p$ 마다의 $p$ 진 절댓값(유한 자리)과 보통의 절댓값(아르키메데스 자리)을 가리키고, $\lambda_v$ 를 **Néron 국소 높이(Néron local height)** 라 한다. 아르키메데스 자리에서는 타원 로그와 Weierstrass $\sigma$ 함수로, 유한 자리에서는 환원의 성분군 위의 교차수로 주어진다. 각 $\lambda_v$ 가 빠르게 수렴하는 급수라 실제 계산은 이 분해로 한다.
 
 # 성질
 
@@ -112,7 +112,7 @@ $$
 \frac{L^{(r)}(E,1)}{r!}=\frac{\Omega_E\cdot\mathrm{Reg}\_E\cdot\char35{}\text{Ш}\cdot\prod_p c_p}{\bigl(\char35{}E(\mathbb Q)\_{\mathrm{tors}}\bigr)^2}
 $$
 
-좌변을 수치로 계산하고 $\mathrm{Reg}\_E$ 를 포함한 우변의 다른 인자를 구하면 $\char35{}\text{Ш}$ 의 예측값이 나온다. 이 값이 완전제곱수 근처의 정수로 떨어지는지가 공식의 정합성 검사이며, 조절자를 충분한 정확도로 계산할 수 있어야 한다.
+$\Omega_E$ 는 곡선의 실주기, $c_p$ 는 소수 $p$ 의 Tamagawa 수(Tamagawa number), Ш 는 [Tate–Shafarevich 군](selmer-tate-shafarevich.md)이다. 좌변을 수치로 계산하고 $\mathrm{Reg}\_E$ 를 포함한 우변의 다른 인자를 구하면 $\char35{}\text{Ш}$ 의 예측값이 나온다. 이 값이 완전제곱수 근처의 정수로 떨어지는지가 공식의 정합성 검사이며, 조절자를 충분한 정확도로 계산할 수 있어야 한다.
 
 ## Gross–Zagier 공식
 
