@@ -8,9 +8,9 @@
 
 $0$ 과 $1$ 로 된 길이 $n$ 인 문자열 가운데 $11$ 이 연달아 나오지 않는 것의 개수를 $c_n$ 이라 한다. $c_1=2$, $c_2=3$, $c_3=5$ 이다. 개수가 대략 $\lambda^n$ 처럼 자란다면 $\lambda$ 가 얼마인지, 곧 $\frac1n\log c_n$ 이 수렴하는지 알고 싶다.
 
-길이 $m+n$ 인 문자열을 앞의 $m$ 글자와 뒤의 $n$ 글자로 자르면, 두 조각에도 $11$ 이 연달아 나오지 않는다. 따라서 $c_{m+n}\le c_mc_n$ 이고 $a_n=\log c_n$ 은 $a_{m+n}\le a_m+a_n$ 을 만족한다. $m$ 을 하나 고정하고 $n=qm+r$ ($0\le r\lt m$) 로 나누면 이 부등식을 $q$ 번 써서 $a_n\le qa_m+a_r$ 을 얻는다. 양변을 $n$ 으로 나누고 $n\to\infty$ 로 보내면 $q/n\to 1/m$ 이고 $a_r/n\to 0$ 이므로 $\frac1n a_n$ 의 상극한(limit superior)이 $a_m/m$ 이하다.
+길이 $m+n$ 인 문자열을 앞의 $m$ 글자와 뒤의 $n$ 글자로 자르면, 두 조각에도 $11$ 이 연달아 나오지 않는다. 따라서 $c_{m+n}\le c_mc_n$ 이고 $a_n=\log c_n$ 은 $a_{m+n}\le a_m+a_n$ 을 만족한다. $m$ 을 하나 고정하고 $n$ 을 $m$ 으로 나눈 몫을 $q$, 나머지를 $r$ ($0\le r\lt m$) 로 써서 $n=qm+r$ 로 둔다. 이 부등식을 $q$ 번 써서 $a_n\le qa_m+a_r$ 을 얻는다. $r=0$ 이면 $a_r$ 항 없이 $a_n\le qa_m$ 이다. 양변을 $n$ 으로 나누고 $n\to\infty$ 로 보낸다. $q/n=(1-r/n)/m$ 이므로 $q/n\to 1/m$ 이다. $a_r$ 은 $a_1,\dots,a_{m-1}$ 가운데 하나라서 유한한 값 몇 개만 가지므로 $a_r/n\to 0$ 이다. 그래서 $a_n/n$ 의 상극한(limit superior)이 $a_m/m$ 이하다.
 
-$m$ 은 아무것이나 골라도 되므로 상극한은 $\inf_m a_m/m$ 이하다. 하극한(limit inferior)은 언제나 $\inf_m a_m/m$ 이상이므로 둘이 같고 [수열의 극한](limits.md)이 존재한다. 이 예에서는 $c_n$ 이 [Fibonacci 수](fibonacci-numbers.md) $F_{n+2}$ 이므로 극한이 $\log\frac{1+\sqrt5}{2}$ 이지만, 증명에는 $c_n$ 의 값이 쓰이지 않았다.
+$m$ 은 아무것이나 골라도 되므로 상극한은 $\inf_m a_m/m$ 이하다. 각 항 $a_n/n$ 이 $\inf_m a_m/m$ 이상이므로 하극한(limit inferior)도 그 이상이다. 그래서 둘이 같고 [수열의 극한](limits.md)이 존재한다. 이 예에서는 $c_n$ 이 [Fibonacci 수](fibonacci-numbers.md) $F_{n+2}$ 이므로 극한이 $\log\frac{1+\sqrt5}{2}$ 이지만, 증명에는 $c_n$ 의 값이 쓰이지 않았다.
 
 # 정의
 
