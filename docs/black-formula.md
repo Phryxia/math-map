@@ -61,6 +61,6 @@ $D$ 와 $F$ 를 함께 다루려면 측도를 맞춰야 한다. 만기 $T$ 에 $
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [LIBOR 시장 모형](libor-market-model.md)
 
 #probability #analysis

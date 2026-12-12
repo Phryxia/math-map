@@ -70,7 +70,7 @@ $\sigma(t,T)$ 가 일반적이면 단기 금리 $r\_t$ 는 Markov 과정이 아�
 
 - 곡선 전체의 보정. 오늘의 곡선이 출발점이므로 할인채 가격이 자동으로 시장과 맞고, $\sigma$ 만 캡과 스왑션 가격에 맞춘다.
 - 여러 요인. $W\_t$ 를 여러 차원으로 두어 곡선의 평행 이동, 기울기 변화, 휘어짐을 따로 흔든다. 각 요인의 무차익 표류 조건을 더한다.
-- 시장 모형. 순간 선도금리 대신 실제로 거래되는 기간 금리를 두고 같은 조건을 쓰면, 캡렛 가격이 [Black 공식](black-formula.md)과 맞는 LIBOR(London interbank offered rate) 시장 모형이 나온다.
+- 시장 모형. 순간 선도금리 대신 실제로 거래되는 기간 금리를 두고 같은 조건을 쓰면, 캡렛 가격이 [Black 공식](black-formula.md)과 맞는 [LIBOR 시장 모형](libor-market-model.md)이 나온다.
 
 [^1]: David Heath, Robert Jarrow, and Andrew Morton, "Bond pricing and the term structure of interest rates: a new methodology for contingent claims valuation", *Econometrica* 60 (1992), 77–105.
 [^2]: Andrew Cheyette, "Term structure dynamics and mortgage valuation", *Journal of Fixed Income* 1 (1992), 28–41.
@@ -83,6 +83,6 @@ $\sigma(t,T)$ 가 일반적이면 단기 금리 $r\_t$ 는 Markov 과정이 아�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [LIBOR 시장 모형](libor-market-model.md)
 
 #probability #analysis
