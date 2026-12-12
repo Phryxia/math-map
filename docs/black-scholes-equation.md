@@ -109,6 +109,7 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 
 ### 다른 기초 가격
 
+- [Merton 신용 위험 모형](merton-credit-model.md)
 - [Black 공식](black-formula.md)
 - [Bachelier 모형](bachelier-model.md)
 
