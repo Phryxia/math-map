@@ -62,7 +62,13 @@ $$
 
 ## 전하 보존
 
-넷째 식에 발산을 취하면 $\nabla\cdot(\nabla\times B)=0$ 이고, 첫째 식을 넣으면 다음 [연속 방정식](continuity-equation.md)이 나온다.
+넷째 식의 양변에 발산을 취한다. 좌변은 $\nabla\cdot(\nabla\times B)=0$ 이고, 우변의 $\nabla\cdot E$ 자리에 첫째 식의 $\rho/\varepsilon_0$ 을 넣는다.
+
+$$
+0=\mu_0\nabla\cdot J+\mu_0\varepsilon_0\frac{\partial}{\partial t}\nabla\cdot E=\mu_0\Big(\nabla\cdot J+\frac{\partial\rho}{\partial t}\Big)
+$$
+
+$\mu_0$ 로 나누면 다음 [연속 방정식](continuity-equation.md)이 나온다.
 
 $$
 \frac{\partial\rho}{\partial t}+\nabla\cdot J=0
@@ -82,7 +88,13 @@ $$
 
 ## 전자기파
 
-$\rho=0$, $J=0$ 인 공간에서 셋째 식에 회전을 취하고 넷째 식을 넣는다. 항등식 $\nabla\times(\nabla\times E)=\nabla(\nabla\cdot E)-\Delta E$ 와 $\nabla\cdot E=0$ 을 쓰면 다음이 나온다.
+$\rho=0$, $J=0$ 인 공간에서 셋째 식에 회전을 취하고, 시간 미분과 회전의 순서를 바꾼 뒤 넷째 식을 넣는다.
+
+$$
+\nabla\times(\nabla\times E)=-\frac{\partial}{\partial t}(\nabla\times B)=-\mu_0\varepsilon_0\frac{\partial^2E}{\partial t^2}
+$$
+
+좌변은 항등식 $\nabla\times(\nabla\times E)=\nabla(\nabla\cdot E)-\Delta E$ 와 첫째 식의 $\nabla\cdot E=0$ 으로 $-\Delta E$ 다. 양변을 $-\mu_0\varepsilon_0$ 으로 나누면 다음이 나온다.
 
 $$
 \frac{\partial^2E}{\partial t^2}=c^2\Delta E,\qquad c=\frac{1}{\sqrt{\mu_0\varepsilon_0}}

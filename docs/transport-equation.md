@@ -10,7 +10,7 @@
 
 이 $u$ 가 만족하는 식을 찾는다. $u_0$ 이 미분가능하면 [연쇄법칙](chain-rule.md)으로 $u_t=-u_0'(x-t)$, $u_x=u_0'(x-t)$ 이므로 $u_t+u_x=0$ 이다. 거꾸로 $u_t+u_x=0$ 이면 물 입자의 경로 $x=x_0+t$ 를 따라 $\frac{d}{dt}u(x_0+t,t)=u_x+u_t=0$ 이므로, 입자가 처음 가진 값 $u_0(x_0)$ 이 그대로 실려 간다.
 
-강폭이 좁아져 지점 $x\gt 0$ 에서 물의 속도가 $x$ 라 하자. 식은 $u_t+xu_x=0$ 이고, 물 입자의 경로는 $dx/dt=x$ 의 해 $x=x_0e^t$ 다. 값은 경로를 따라 실려 가므로 $u(x,t)=u_0(xe^{-t})$ 다. 처음 $\lbrack 1,2\rbrack$ 에 있던 잉크는 $t=\log 2$ 에서 $\lbrack 2,4\rbrack$ 에 있고, 농도는 $1$ 그대로인데 차지한 길이가 두 배다.
+강폭이 좁아져 지점 $x\gt 0$ 에서 물의 속도가 $x$ 라 하자. 식은 $u_t+xu_x=0$ 이고, 물 입자의 경로는 $dx/dt=x$ 의 해 $x=x_0e^t$ 다. 값은 경로를 따라 실려 가므로 $u(x,t)=u_0(xe^{-t})$ 다. 이번에는 처음 농도가 $\lbrack 1,2\rbrack$ 에서 $1$, 그 밖에서 $0$ 이라 하자. 그 잉크는 $t=\log 2$ 에서 $\lbrack 2,4\rbrack$ 에 있고, 농도는 $1$ 그대로인데 차지한 길이가 두 배다.
 
 # 정의
 
@@ -70,7 +70,7 @@ $$
 
 ## 불연속 처음 값과 의존 영역
 
-직관 절의 처음 값은 불연속이라 미분할 수 없지만 $u_0(x-t)$ 는 다음 약한 꼴을 모든 매끄러운 시험함수 $\varphi$ 에 대해 만족한다. 이런 $u$ 를 약해(weak solution)라 한다.
+직관 절의 처음 값은 불연속이라 미분할 수 없지만 $u_0(x-t)$ 는 다음 약한 꼴을 $\mathbb R\times\lbrack 0,\infty)$ 에서 받침이 콤팩트한 모든 매끄러운 시험함수 $\varphi$ 에 대해 만족한다. 이 식은 $u_t+au_x=0$ 에 $\varphi$ 를 곱해 적분하고, 미분을 부분적분으로 $\varphi$ 에 옮긴 것이다. $t$ 에 대한 부분적분에서 경계 $t=0$ 의 항 $u_0\thinspace\varphi(x,0)$ 이 남는다. 이런 $u$ 를 약해(weak solution)라 한다.
 
 $$
 \int_0^\infty\int_{\mathbb R}u\thinspace(\varphi_t+a\varphi_x)\thinspace dx\thinspace dt+\int_{\mathbb R}u_0\thinspace\varphi(x,0)\thinspace dx=0

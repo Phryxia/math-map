@@ -22,7 +22,7 @@ $$
 
 입력이 무엇이든 출력의 변환은 입력의 변환에 $1/(s+1)$ 을 곱한 것이다. $u=1$ 이면 $U=1/s$ 이고 $Y=1/s-1/(s+1)$ 이므로 $y=1-e^{-t}$ 가 다시 나온다.
 
-이 장치의 출력을 둘째 장치 $y\_2'+2y\_2=2y$ 에 넣는다. 같은 계산으로 둘째 장치는 $2/(s+2)$ 를 곱하고, 두 장치를 이은 것은 두 함수의 곱을 곱한다.
+이 장치의 출력을 둘째 장치 $y\_2'+2y\_2=2y$ 에 넣는다. 같은 계산으로 $y\_2(0)=0$ 이면 $(s+2)Y\_2=2Y$ 이므로 둘째 장치는 $2/(s+2)$ 를 곱한다. $Y=U/(s+1)$ 을 넣으면 두 장치를 이은 장치는 입력의 변환에 두 함수의 곱을 곱한다.
 
 $$
 \frac{2}{(s+1)(s+2)}
@@ -118,7 +118,13 @@ $$
 \lvert G(i\omega)\rvert\sin\bigl(\omega t+\arg G(i\omega)\bigr)
 $$
 
-증명의 요지. $U=\omega/(s^2+\omega^2)$ 이므로 $GU$ 를 부분분수로 나누면 $G$ 의 극에서 오는 항과 $\pm i\omega$ 에서 오는 항이 나온다. 앞의 항은 극의 실수부가 음수라서 사라지고, 뒤의 항의 계수는 $G(\pm i\omega)$ 로 정해진다. 직관 절의 첫 장치에 $\sin t$ 를 넣으면 출력은 다음 함수에 다가간다.
+증명의 요지. $U=\omega/(s^2+\omega^2)$ 이므로 $GU$ 를 부분분수로 나누면 $G$ 의 극에서 오는 항과 $\pm i\omega$ 에서 오는 항이 나온다. 앞의 항은 극의 실수부가 음수라서 사라진다. 뒤의 두 항은 $U$ 의 극 $\pm i\omega$ 에서의 유수로 계수를 정한다. $s=i\omega$ 의 계수는 $G(i\omega)\cdot\omega/(2i\omega)=G(i\omega)/(2i)$ 이고, $s=-i\omega$ 의 계수는 그 켤레다. 두 항을 역변환해 더한다.
+
+$$
+\frac{G(i\omega)e^{i\omega t}-\overline{G(i\omega)e^{i\omega t}}}{2i}=\mathrm{Im}\bigl(G(i\omega)e^{i\omega t}\bigr)=\lvert G(i\omega)\rvert\sin\bigl(\omega t+\arg G(i\omega)\bigr)
+$$
+
+직관 절의 첫 장치에 $\sin t$ 를 넣으면 출력은 다음 함수에 다가간다.
 
 $$
 \frac{1}{\sqrt 2}\sin\Bigl(t-\frac\pi4\Bigr)

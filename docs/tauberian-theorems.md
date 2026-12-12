@@ -30,7 +30,7 @@ $$
 \mathcal L N(t)=\int_0^\infty e^{-t\lambda}\thinspace dN(\lambda)
 $$
 
-이다. $N(\lambda)=\lambda$ 이면 $\mathcal LN(t)=\int_0^\infty e^{-t\lambda}d\lambda=1/t$ 다. $a_n$ 을 $\lambda=n$ 에 놓은 점질량으로 보고 $x=e^{-t}$ 로 두면 $\mathcal LN(t)=\sum a_nx^n$ 이므로 멱급수가 이 변환의 특수한 경우다. 적분꼴의 Tauber 정리는 $t\to 0^+$ 에서 $\mathcal LN$ 의 점근으로 $\lambda\to\infty$ 에서 $N$ 의 점근을 얻는다.
+이다. $N(\lambda)=\lambda$ 이면 $\mathcal LN(t)=\int_0^\infty e^{-t\lambda}d\lambda=1/t$ 다. 음이 아닌 $a_n$ 으로 계단함수 $N(\lambda)=\sum_{n\le\lambda}a_n$ 을 만들면 $N$ 은 $\lambda=n$ 에서 $a_n$ 만큼 뛰는 증가함수이고, $dN$ 은 점 $n$ 마다 질량 $a_n$ 을 놓은 측도다. 이때 $x=e^{-t}$ 로 두면 $\mathcal LN(t)=\sum a_ne^{-tn}=\sum a_nx^n$ 이므로 멱급수가 이 변환의 특수한 경우다. 적분꼴의 Tauber 정리는 $t\to 0^+$ 에서 $\mathcal LN$ 의 점근으로 $\lambda\to\infty$ 에서 $N$ 의 점근을 얻는다.
 
 # 성질
 
@@ -44,7 +44,7 @@ $$
 \vert S_N-f(x)\vert\le\sum_{n\le N}\vert a_n\vert(1-x^n)+\sum_{n\gt N}\vert a_n\vert x^n
 $$
 
-$1-x^n\le n(1-x)=n/N$ 이므로 첫째 합은 $\frac1N\sum_{n\le N}n\vert a_n\vert$ 이하이고, $n\vert a_n\vert\to 0$ 이므로 이 평균도 $0$ 으로 간다. 둘째 합은 $\sup_{n\gt N}n\vert a_n\vert\cdot\frac1N\sum_nx^n=\sup_{n\gt N}n\vert a_n\vert$ 이하이고 역시 $0$ 으로 간다.
+$1-x^n\le n(1-x)=n/N$ 이므로 첫째 합은 $\frac1N\sum_{n\le N}n\vert a_n\vert$ 이하이고, $n\vert a_n\vert\to 0$ 이므로 이 평균도 $0$ 으로 간다. 둘째 합은 $\sup_{n\gt N}n\vert a_n\vert\cdot\frac1N\sum_nx^n=\sup_{n\gt N}n\vert a_n\vert$ 이하이고 역시 $0$ 으로 간다. 따라서 $\vert S_N-f(1-1/N)\vert\to 0$ 이고, $N\to\infty$ 에서 $1-1/N\to 1^-$ 이므로 가정에서 $f(1-1/N)\to s$ 다. 두 사실을 합치면 $S_N\to s$ 다.
 
 ## Hardy–Littlewood 정리
 

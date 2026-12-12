@@ -60,11 +60,21 @@ $$
 s=\frac{u_l^2/2-u_r^2/2}{u_l-u_r}=\frac{u_l+u_r}{2}
 $$
 
-직관 절에서 $t\ge 1$ 의 해는 $x\lt 1+(t-1)/2$ 에서 $1$, 그 오른쪽에서 $0$ 이다. 불연속은 $u_l\gt u_r$ 일 때만 허용되고, $u_l\lt u_r$ 이면 해는 부채꼴로 퍼지는 희박파 $u=x/t$ 다. 이 선택 규칙과 그 일반화가 [엔트로피 해](entropy-solutions.md)이고, 두 상수 상태에서 시작하는 문제가 [Riemann 문제](riemann-problem.md)다.
+직관 절에서 $t\ge 1$ 의 해는 $x\lt 1+(t-1)/2$ 에서 $1$, 그 오른쪽에서 $0$ 이다. 불연속은 $u_l\gt u_r$ 일 때만 허용된다. 반대로 처음 값이 $x\lt 0$ 에서 $0$, $x\gt 0$ 에서 $1$ 이라 $u_l\lt u_r$ 이면, 해는 $0\le x\le t$ 에서 $u=x/t$ 로 부채꼴처럼 퍼지는 희박파이고 그 왼쪽은 $0$, 오른쪽은 $1$ 이다. 이 선택 규칙과 그 일반화가 [엔트로피 해](entropy-solutions.md)이고, 두 상수 상태에서 시작하는 문제가 [Riemann 문제](riemann-problem.md)다.
 
 ## Cole–Hopf 변환
 
-점성 방정식에서 $u=-2\nu\thinspace\varphi_x/\varphi$ 로 두면 $\varphi$ 는 열방정식 $\varphi_t=\nu\varphi_{xx}$ 를 만족한다. 이것을 Cole–Hopf 변환(Cole–Hopf transformation)이라 한다[^1]. 열방정식의 해를 열핵으로 쓰면 다음 해 공식이 나온다.
+점성 방정식에서 $u=-2\nu\thinspace\varphi_x/\varphi$ 로 두면 $\varphi$ 는 열방정식 $\varphi_t=\nu\varphi_{xx}$ 를 만족한다. 이것을 Cole–Hopf 변환(Cole–Hopf transformation)이라 한다[^1].
+
+까닭은 두 단계로 보인다. 먼저 $u=\psi_x$ 인 $\psi$ 를 두면 $uu_x=(\psi_x^2/2)\_x$ 이므로, 점성 방정식을 $x$ 에 대해 한 번 적분해 다음을 얻는다.
+
+$$
+\psi_t+\frac12\psi_x^2=\nu\psi_{xx}
+$$
+
+다음으로 $\psi=-2\nu\log\varphi$ 를 넣는다. $\psi_t=-2\nu\varphi_t/\varphi$, $\psi_x=-2\nu\varphi_x/\varphi$, $\psi_{xx}=-2\nu\varphi_{xx}/\varphi+2\nu\varphi_x^2/\varphi^2$ 이다. 그러면 $\tfrac12\psi_x^2=2\nu^2\varphi_x^2/\varphi^2$ 이 $\nu\psi_{xx}$ 의 둘째 항과 지워지고, 남은 식에 $-\varphi/(2\nu)$ 를 곱하면 $\varphi_t=\nu\varphi_{xx}$ 다.
+
+열방정식의 해를 열핵으로 쓰면 다음 해 공식이 나온다.
 
 $$
 u(x,t)=-2\nu\thinspace\frac{\partial}{\partial x}\log\int_{\mathbb R}\exp\Big(-\frac{(x-y)^2}{4\nu t}-\frac{1}{2\nu}\int_0^yu_0(z)\thinspace dz\Big)\thinspace dy

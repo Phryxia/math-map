@@ -20,7 +20,13 @@ $\sin(2\pi t)$ 는 한 주기의 길이가 $1$ 이고, 간격 $1$ 은 한 주기
 
 ## 대역제한 함수
 
-$f\in L^2(\mathbb R)$ 의 Fourier 변환 $\hat f$ 가 $\lbrack -B,B\rbrack$ 밖에서 거의 어디서나 $0$ 이면 $f$ 는 **대역 $B$ 로 제한(band-limited)** 된다고 한다. 그런 $f$ 전체가 이루는 $L^2(\mathbb R)$ 의 닫힌 부분공간을 **Paley–Wiener 공간(Paley–Wiener space)** $\mathrm{PW}\_B$ 라 한다. 아래의 $\mathrm{sinc}$ 는 $\mathrm{PW}\_{1/2}$ 에 속하고, $\mathrm{sinc}^2$ 은 변환이 $\lbrack -1,1\rbrack$ 위의 삼각형 함수이므로 $\mathrm{PW}\_1$ 에 속한다.
+이 문서의 Fourier 변환은 진동수 $\xi$ 를 한 단위 시간에 도는 횟수로 재는 관례를 쓴다.
+
+$$
+\hat f(\xi)=\int_{\mathbb R}f(t)\thinspace e^{-2\pi i t\xi}\thinspace dt
+$$
+
+이 관례에서 $\sin(2\pi t)$ 는 $\xi=\pm 1$ 의 두 성분으로 이루어진다. $f\in L^2(\mathbb R)$ 의 Fourier 변환 $\hat f$ 가 $\lbrack -B,B\rbrack$ 밖에서 거의 어디서나 $0$ 이면 $f$ 는 **대역 $B$ 로 제한(band-limited)** 된다고 한다. 그런 $f$ 전체가 이루는 $L^2(\mathbb R)$ 의 닫힌 부분공간을 **Paley–Wiener 공간(Paley–Wiener space)** $\mathrm{PW}\_B$ 라 한다. 아래의 $\mathrm{sinc}$ 는 $\mathrm{PW}\_{1/2}$ 에 속하고, $\mathrm{sinc}^2$ 은 변환이 $\lbrack -1,1\rbrack$ 위의 삼각형 함수이므로 $\mathrm{PW}\_1$ 에 속한다.
 
 ## 표본과 표본화율
 

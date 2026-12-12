@@ -14,7 +14,7 @@
 
 # 정의
 
-대역 $B$ 인 Paley–Wiener 공간 $\mathrm{PW}\_B$ 는 표본화 정리 문서의 정의를 따른다. [Fourier 변환](fourier-transform.md)을 $\hat f(\xi)=\int f(t)e^{-2\pi i\xi t}\thinspace dt$ 로 두면 $f\in\mathrm{PW}\_B$ 의 값은 다음과 같다.
+[Fourier 변환](fourier-transform.md)을 $\hat f(\xi)=\int f(t)e^{-2\pi i\xi t}\thinspace dt$ 로 둔다. 대역 $B$ 인 Paley–Wiener 공간 $\mathrm{PW}\_B$ 는 $\hat f$ 가 $\lbrack -B,B\rbrack$ 밖에서 거의 어디서나 $0$ 인 $f\in L^2(\mathbb R)$ 전체다(표본화 정리 문서와 같은 정의). $f\in\mathrm{PW}\_B$ 의 값은 다음과 같다.
 
 $$
 f(\lambda)=\int_{-B}^{B}\hat f(\xi)\thinspace e^{2\pi i\lambda\xi}\thinspace d\xi
@@ -50,7 +50,15 @@ $$
 
 ## 표본화와 지수함수의 프레임
 
-$f(\lambda)$ 는 $\hat f$ 와 함수 $e^{-2\pi i\lambda\xi}$ 의 $L^2\lbrack -B,B\rbrack$ 내적이다. 그래서 $\Lambda$ 가 표본화 집합인 것은 지수함수 모임 $\lbrace e^{2\pi i\lambda\xi}\rbrace\_{\lambda\in\Lambda}$ 이 $L^2\lbrack -B,B\rbrack$ 의 프레임(frame)인 것과 동치다. 완전 보간 집합인 것은 이 모임이 Riesz 기저(Riesz basis)인 것과 동치다.[^1] 프레임과 Riesz 기저의 유한 차원 판은 [유한 프레임](finite-frames.md)이다.
+Hilbert 공간 $H$ 의 벡터 모임 $\lbrace e_\lambda\rbrace$ 이 모든 $g\in H$ 에 대해 다음을 만족하는 상수 $0\lt a\le b$ 를 가지면 **프레임(frame)** 이라 한다.
+
+$$
+a\Vert g\Vert^2\le\sum_{\lambda}\vert\langle g,e_\lambda\rangle\vert^2\le b\Vert g\Vert^2
+$$
+
+프레임에서 벡터를 하나라도 빼면 더는 프레임이 아닐 때 그 모임을 **Riesz 기저(Riesz basis)** 라 한다. 정규직교 기저는 $a=b=1$ 인 Riesz 기저다.
+
+$f(\lambda)$ 는 $\hat f$ 와 함수 $e^{2\pi i\lambda\xi}$ 의 $L^2\lbrack -B,B\rbrack$ 내적이고, Plancherel 정리로 $\Vert f\Vert_2=\Vert\hat f\Vert_2$ 다. 그래서 표본화 부등식은 $g=\hat f$ 에 대한 프레임 부등식과 같은 식이고, $\Lambda$ 가 표본화 집합인 것은 지수함수 모임 $\lbrace e^{2\pi i\lambda\xi}\rbrace\_{\lambda\in\Lambda}$ 이 $L^2\lbrack -B,B\rbrack$ 의 프레임(frame)인 것과 동치다. 완전 보간 집합인 것은 이 모임이 Riesz 기저(Riesz basis)인 것과 동치다.[^1] 프레임과 Riesz 기저의 유한 차원 판은 [유한 프레임](finite-frames.md)이다.
 
 ## Kadec 1/4 정리
 

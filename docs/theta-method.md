@@ -45,13 +45,26 @@ $$
 
 ## 차수
 
-θ 방법은 $\theta=\tfrac12$ 일 때만 차수가 $2$ 이고, 그 밖에서는 차수가 $1$ 이다. $R(z)$ 를 전개하면 다음과 같다.
+θ 방법은 $\theta=\tfrac12$ 일 때만 차수가 $2$ 이고, 그 밖에서는 차수가 $1$ 이다. 시험 방정식의 참해는 한 걸음에 $e^z$ 배가 되므로, $R(z)$ 가 $e^z$ 의 전개와 몇 차 항까지 맞는지가 차수를 정한다. 분모는 등비급수로 펼친다.
 
 $$
-R(z)=1+z+\theta z^2+O(z^3)
+\begin{aligned}
+e^z&=1+z+\tfrac12z^2+O(z^3)\cr
+\frac{1}{1-\theta z}&=1+\theta z+\theta^2z^2+O(z^3)
+\end{aligned}
 $$
 
-$e^z$ 와 $z^2$ 항이 맞으려면 $\theta=\tfrac12$ 여야 한다. 직관 절의 방정식을 $t=2$ 까지 풀 때 걸음을 $0.02$ 에서 $0.01$ 로 줄이면, 오차가 $\theta=\tfrac12$ 에서 $6.2\times 10^{-7}$ 에서 $1.5\times 10^{-7}$ 로 $4$ 분의 $1$, $\theta=0.6$ 에서 $1.6\times 10^{-5}$ 에서 $7.7\times 10^{-6}$ 로 $2$ 분의 $1$ 이 된다.
+이것을 분자와 곱한다.
+
+$$
+\begin{aligned}
+R(z)&=\bigl(1+(1-\theta)z\bigr)\bigl(1+\theta z+\theta^2z^2\bigr)+O(z^3)\cr
+&=1+z+\bigl(\theta(1-\theta)+\theta^2\bigr)z^2+O(z^3)\cr
+&=1+z+\theta z^2+O(z^3)
+\end{aligned}
+$$
+
+$z$ 항까지는 늘 맞고, $z^2$ 항이 $e^z$ 의 $\tfrac12$ 과 맞으려면 $\theta=\tfrac12$ 여야 한다. 직관 절의 방정식을 $t=2$ 까지 풀 때 걸음을 $0.02$ 에서 $0.01$ 로 줄이면, 오차가 $\theta=\tfrac12$ 에서 $6.2\times 10^{-7}$ 에서 $1.5\times 10^{-7}$ 로 $4$ 분의 $1$, $\theta=0.6$ 에서 $1.6\times 10^{-5}$ 에서 $7.7\times 10^{-6}$ 로 $2$ 분의 $1$ 이 된다.
 
 ## A-안정성과 L-안정성
 

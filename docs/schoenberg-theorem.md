@@ -28,6 +28,8 @@ $$
 
 $\lbrack 0,\infty)$ 위의 함수 $f$ 로 $k(x,y)=f(\Vert x-y\Vert^2)$ 꼴로 적히는 핵을 **방사 핵(radial kernel)** 이라 한다. 직관 절의 $1-\Vert x-y\Vert^2$ 과 $e^{-\Vert x-y\Vert^2}$ 은 방사 핵이고, 앞의 것은 $\mathbb R^1$ 에서 이미 양의 준정부호가 아니다.
 
+$(0,\infty)$ 에서 무한 번 미분가능한 함수 $f$ 가 모든 차수 $n=0,1,2,\dots$ 와 모든 $t\gt 0$ 에서 $(-1)^nf^{(n)}(t)\ge 0$ 을 만족하면 $f$ 를 **완전 단조(completely monotone)** 라 한다. 직관 절의 "부호 조건" 이 이것이다. $f(t)=e^{-t}$ 는 $(-1)^nf^{(n)}(t)=e^{-t}\gt 0$ 이므로 완전 단조다. $f(t)=1-t$ 는 $n=0$ 의 조건 $f(t)\ge 0$ 을 $t\gt 1$ 에서 어긴다.
+
 # 성질
 
 ## Schoenberg 정리

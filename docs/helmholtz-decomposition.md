@@ -12,7 +12,7 @@ $$
 \mathrm{div}\thinspace F=1+1=2,\qquad \mathrm{curl}\thinspace F=(0,\thinspace 0,\thinspace 1-(-1))=(0,0,2)
 $$
 
-$F=\nabla\varphi$ 인 함수 $\varphi$ 가 있으면 $\mathrm{curl}\thinspace\nabla\varphi=0$ 이어야 하고, $F=\mathrm{curl}\thinspace A$ 인 벡터장 $A$ 가 있으면 $\mathrm{div}\thinspace\mathrm{curl}\thinspace A=0$ 이어야 한다. 이 $F$ 는 둘 다 $0$ 이 아니므로 어느 꼴로도 적히지 않는다.
+$F=\nabla\varphi$ 인 함수 $\varphi$ 가 있으면 $\mathrm{curl}\thinspace\nabla\varphi=0$ 이어야 하고, $F=\mathrm{curl}\thinspace A$ 인 벡터장 $A$ 가 있으면 $\mathrm{div}\thinspace\mathrm{curl}\thinspace A=0$ 이어야 한다. 이 $F$ 는 $\mathrm{curl}\thinspace F$ 도 $\mathrm{div}\thinspace F$ 도 $0$ 이 아니므로 어느 꼴로도 적히지 않는다.
 
 발산과 회전을 한 성분씩 맡기면 된다. $F$ 를 바깥으로 퍼지는 흐름 $(x,y,0)$ 과 $z$ 축 둘레를 도는 흐름 $(-y,x,0)$ 의 합으로 쓴다. 앞의 것은 발산이 $2$, 회전이 $0$ 이고, 뒤의 것은 발산이 $0$, 회전이 $(0,0,2)$ 다.
 

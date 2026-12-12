@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 일시 정지 (236/333). 다음 문서: 237 sampling-theorem. 아이겐 지시(14:12)로 코디네이터가 새 속도를 알릴 때까지 대기. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (246/333). 다음 문서: 247 continuity-equation. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -244,6 +244,16 @@
 | poisson-summation | 스케일 식을 f(x/h) 에서 g(x)=f(hx) 로 바로잡고 변환 관계를 적음 |
 | mellin-transform | 그대로 |
 | richardson-extrapolation | 그대로 |
+| sampling-theorem | Fourier 변환의 관례(진동수 ξ, e^{-2πitξ})를 정의 절에 적어 B=1 판정의 근거를 댔다 |
+| nonuniform-sampling | PW_B 정의를 그 자리에 다시 적고, 프레임과 Riesz 기저를 정의한 뒤 표본화 부등식이 프레임 부등식인 까닭(Plancherel)을 적었다 |
+| schoenberg-theorem | 완전 단조를 정의 절에 정의하고 직관 절의 두 예로 확인했다 |
+| tauberian-theorems | 멱급수를 Laplace–Stieltjes 변환으로 보는 계단함수 N 을 정의하고, Tauber 정리 증명의 마지막 단계를 채웠다 |
+| helmholtz-decomposition | 직관 절에서 "둘 다" 가 무엇인지(회전과 발산) 밝혔다 |
+| maxwell-equations | 전하 보존과 파동방정식 유도의 건너뛴 식 단계를 채웠다 |
+| theta-method | R(z) 전개의 곱셈 단계를 적고 e^z 와 견주는 까닭을 적었다 (직관 절 수치는 다시 계산해 확인) |
+| transfer-functions | 직렬 연결의 계산을 채우고, 정현파 정상 응답의 유수 계산을 식으로 적었다 |
+| transport-equation | 둘째 예의 처음 값을 따로 밝히고, 약한 꼴의 시험함수 조건과 유도를 적었다 |
+| burgers-equation | 희박파 예의 처음 값과 범위를 밝히고, Cole–Hopf 변환의 유도를 두 단계로 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 
