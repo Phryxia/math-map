@@ -88,7 +88,7 @@ $$
 \mathrm{Mod}\bigl(U(\mathfrak g)\_{\chi_0}\bigr)\ \simeq\ \mathrm{Mod}\_{\mathrm{rh}}(\mathcal D_X)\ \simeq\ \mathrm{Perv}(X)
 $$
 
-편향층 범주에서 기약 대상은 Schubert 세포 닫힘 위의 교차 코호몰로지 층이고, 그 줄기 코호몰로지 차원이 [Kazhdan–Lusztig 다항식](kazhdan-lusztig.md)의 계수다. Verma 가군 안의 기약 가군 중복도가 그 계수라는 추측이 이렇게 증명된다. Beilinson–Bernstein 과 Brylinski–Kashiwara 가 같은 해에 독립적으로 완성했다.
+[편향층](perverse-sheaves.md) 범주에서 기약 대상은 Schubert 세포 닫힘 위의 교차 코호몰로지 층이고, 그 줄기 코호몰로지 차원이 [Kazhdan–Lusztig 다항식](kazhdan-lusztig.md)의 계수다. Verma 가군 안의 기약 가군 중복도가 그 계수라는 추측이 이렇게 증명된다. Beilinson–Bernstein 과 Brylinski–Kashiwara 가 같은 해에 독립적으로 완성했다.
 
 이 번역으로 대수적 중복도가 위상적 차원이 된다.
 

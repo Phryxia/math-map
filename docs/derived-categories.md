@@ -117,5 +117,6 @@ $X$ 를 단사 분해로 바꾸고 $F$ 를 각 항에 적용한다. 분해가 �
 ## 더 알아보기
 
 - [Broué 추측](broue-conjecture.md)
+- [편향층](perverse-sheaves.md)
 
 #category_theory #algebra #ring_theory #algebraic_topology

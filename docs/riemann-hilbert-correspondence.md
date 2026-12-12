@@ -96,7 +96,7 @@ Gauss 초기하 방정식(hypergeometric equation)은 $0,1,\infty$ 에만 정칙
 
 ## D 가군의 Riemann–Hilbert 대응
 
-Kashiwara 와 Mebkhout 은 대응을 편미분방정식계로 넓혔다. 매끄러운 복소 대수다양체 $X$ 위에서 정칙 홀로노믹 $\mathcal D$ 가군(regular holonomic $\mathcal D$-module)의 유도범주는 구성가능층(constructible sheaf)의 유도범주와 동치이고, 이 동치는 해의 [층](sheaves.md)을 주는 de Rham [함자](functors.md)로 주어진다[^4]. 정칙 홀로노믹 가군 하나는 편향층(perverse sheaf) 하나로 간다. 특이점이 점이 아니라 부분다양체이고, 해의 바뀜이 표현 대신 층으로 적힌다.
+Kashiwara 와 Mebkhout 은 대응을 편미분방정식계로 넓혔다. 매끄러운 복소 대수다양체 $X$ 위에서 정칙 홀로노믹 $\mathcal D$ 가군(regular holonomic $\mathcal D$-module)의 유도범주는 구성가능층(constructible sheaf)의 유도범주와 동치이고, 이 동치는 해의 [층](sheaves.md)을 주는 de Rham [함자](functors.md)로 주어진다[^4]. 정칙 홀로노믹 가군 하나는 [편향층](perverse-sheaves.md)(perverse sheaf) 하나로 간다. 특이점이 점이 아니라 부분다양체이고, 해의 바뀜이 표현 대신 층으로 적힌다.
 
 # 활용
 

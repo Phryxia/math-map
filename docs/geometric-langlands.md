@@ -50,7 +50,7 @@ $$
 H^V_x(\mathcal F)=q_\ast\big(p^\ast\mathcal F\otimes\mathcal S^V\big)
 $$
 
-로 정의한다. $\mathcal S^V$ 는 기하적 Satake 가 표현 $V$ 에 대응시킨 편향층이다. 기하적 Satake 의 텐서 구조에서 $H^{V_1}\circ H^{V_2}\cong H^{V_1\otimes V_2}$ 가 나온다. $G=\mathrm{GL}\_1$ 이고 $V$ 가 표준 표현이면 수정은 $\mathcal L\mapsto\mathcal L(x)$ 하나뿐이고, $H^V_x$ 는 이 사상 $\mathrm{Pic}(X)\to\mathrm{Pic}(X)$ 를 따라 층을 당기는 것이다.
+로 정의한다. $\mathcal S^V$ 는 기하적 Satake 가 표현 $V$ 에 대응시킨 [편향층](perverse-sheaves.md)이다. 기하적 Satake 의 텐서 구조에서 $H^{V_1}\circ H^{V_2}\cong H^{V_1\otimes V_2}$ 가 나온다. $G=\mathrm{GL}\_1$ 이고 $V$ 가 표준 표현이면 수정은 $\mathcal L\mapsto\mathcal L(x)$ 하나뿐이고, $H^V_x$ 는 이 사상 $\mathrm{Pic}(X)\to\mathrm{Pic}(X)$ 를 따라 층을 당기는 것이다.
 
 ## 고유층 조건
 
