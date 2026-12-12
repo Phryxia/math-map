@@ -82,7 +82,7 @@ $$
 
 # 활용
 
-- 유계 차수의 고차원 Expander 의 존재. 국소체 위 $\mathrm{PGL}\_{d+1}$ 의 Bruhat–Tits 건물의 몫으로 만든 Ramanujan 복합체(Ramanujan complex)는 꼭짓점의 차수가 유계이고 모든 연결 고리의 고윳값이 작다[^5]. [Ramanujan 그래프의 명시적 구성](ramanujan-graphs.md)을 고차원으로 넓힌 것이다.
+- 유계 차수의 고차원 Expander 의 존재. 국소체 위 $\mathrm{PGL}\_{d+1}$ 의 [Bruhat–Tits 건물](bruhat-tits-buildings.md)의 몫으로 만든 Ramanujan 복합체(Ramanujan complex)는 꼭짓점의 차수가 유계이고 모든 연결 고리의 고윳값이 작다[^5]. [Ramanujan 그래프의 명시적 구성](ramanujan-graphs.md)을 고차원으로 넓힌 것이다.
 - Glauber 동역학의 혼합. [단단한 알갱이 모형](hard-core-model.md)을 유일성 문턱 아래 전체에서 다항식 시간에 표본추출하는 결과가 스핀계의 복합체에 국소에서 전역으로 가는 정리를 적용해 증명된다[^4].
 - 매트로이드 기저의 표본추출. [매트로이드](matroids.md)의 독립집합 복합체는 모든 연결 고리의 $\lambda_2$ 가 $0$ 이하이고, 그래서 기저 위의 기저 교환 걷기의 스펙트럼 간격이 $1/r$ 이상이다($r$ 은 계수). 기저의 수를 근사적으로 세는 다항식 시간 알고리즘이 여기서 나온다[^6].
 

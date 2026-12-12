@@ -27,7 +27,7 @@ $W=S_3$ 이면 방은 $6$ 개이고 $\Sigma$ 는 직관 절의 육각형이다.
 - 임의의 두 면은 어떤 아파트 하나에 함께 들어 있다.
 - 두 아파트가 방 하나를 공유하면, 두 아파트 사이에 공통 부분을 점마다 고정하는 동형사상이 있다.
 
-여기에 여분 차원이 $1$ 인 면마다 그 면을 포함하는 방이 셋 이상이라는 조건을 더하면 두꺼운(thick) 건물이라 한다. $W$ 가 유한이면 구면형(spherical), $W$ 가 아핀 Weyl 군이면 아핀형(affine)이라 한다.
+여기에 여분 차원이 $1$ 인 면마다 그 면을 포함하는 방이 셋 이상이라는 조건을 더하면 두꺼운(thick) 건물이라 한다. $W$ 가 유한이면 구면형(spherical), $W$ 가 아핀 [Weyl 군](weyl-groups.md)이면 아핀형(affine)이라 한다.
 
 $\mathrm{GL}\_n(K)$ 의 건물은 $K^n$ 의 $0$ 도 전체도 아닌 부분공간들의 깃발을 면으로 두고, 기저 하나에 맞는 깃발들을 아파트로 둔다. $n=3$ 이면 직관 절의 그래프다.
 
@@ -76,6 +76,6 @@ $p$ 진수체 $\mathbb Q_p$ 위의 $\mathrm{SL}\_2(\mathbb Q_p)$ 의 아핀 건�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Bruhat–Tits 건물](bruhat-tits-buildings.md)
 
 #group_theory #algebra #algebraic_topology #combinatorics

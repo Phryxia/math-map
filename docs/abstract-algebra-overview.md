@@ -284,7 +284,8 @@ graph TD
 - [Coxeter 군](coxeter-groups.md): 반사로 생성된 군의 표시와 길이 함수, Bruhat 순서
   - [Weyl 군](weyl-groups.md): 근에 수직인 초평면의 반사가 생성하는 유한군, Weyl 방 위의 단순 추이적 작용, 가장 긴 원소, 기약 근계별 위수, Chevalley 불변식 정리
   - [삼각군](triangle-groups.md): 내각이 π/p, π/q, π/r 인 삼각형의 반사와 회전, 1/p+1/q+1/r 과 1 의 비교로 갈리는 구면·평면·쌍곡평면, 유한 삼각군의 위수와 정다면체, (2,3,7) 과 Hurwitz 상계
-  - [Tits 건물](tits-buildings.md): Coxeter 복합체와 같은 꼴의 아파트로 덮이는 단체 복합체, 깃발의 상대 위치로 읽는 Bruhat 분해, Solomon–Tits 정리, Bruhat–Tits 나무
+- [Tits 건물](tits-buildings.md): Coxeter 복합체와 같은 꼴의 아파트로 덮이는 단체 복합체, 깃발의 상대 위치로 읽는 Bruhat 분해, Solomon–Tits 정리, Bruhat–Tits 나무
+  - [Bruhat–Tits 건물](bruhat-tits-buildings.md): 국소체 위 격자의 류를 꼭짓점으로 둔 아핀 건물, p+1 정칙 나무, 아파트와 Iwahori 부분군, 꼭짓점의 이웃인 구면형 건물, Cartan 분해, 고정점 정리로 얻는 SLₙ 의 극대 콤팩트 부분군 n 개. 정수론 개관의 p 진수와 위상 개관의 CAT(0) 공간을 먼저 읽는다
 - [Iwahori–Hecke 대수](iwahori-hecke-algebras.md): Coxeter 군의 군대수에서 생성원의 제곱 관계를 (T−q)(T+1)=0 으로 바꾼 대수, 땋임 관계와 원소마다의 기저, q=1 에서의 군대수, 유한체 위 일반선형군의 G/B 위 교환 대수라는 Iwahori 정리
 - [Weyl 지표 공식](weyl-character-formula.md): 최고 가중치 표현의 지표를 교대합의 비로 적는 공식
   - [구면조화함수](spherical-harmonics.md): 구면 위 Laplace 작용소의 고유함수와 회전군의 기약분해

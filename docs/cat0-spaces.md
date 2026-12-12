@@ -83,6 +83,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Bruhat–Tits 건물](bruhat-tits-buildings.md)
 
 #differential_geometry #topology #group_theory
