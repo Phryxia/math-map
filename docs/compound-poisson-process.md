@@ -102,5 +102,6 @@ $$
 ## 더 알아보기
 
 - [Cramér–Lundberg 모형](cramer-lundberg-model.md)
+- [Merton 점프 확산 모형](merton-jump-diffusion.md)
 
 #probability #statistics

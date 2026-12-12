@@ -101,5 +101,6 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 - [미국형 옵션](american-options.md)
 - [Heston 모형](heston-model.md)
 - [국소 변동성 모형](local-volatility.md)
+- [Merton 점프 확산 모형](merton-jump-diffusion.md)
 
 #probability #analysis
