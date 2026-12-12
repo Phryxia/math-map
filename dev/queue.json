@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-12T05:04:10.668Z",
-  "nextSeq": 3796,
+  "savedAt": "2026-12-12T09:00:40.271Z",
+  "nextSeq": 3801,
   "items": [
     {
       "id": "ca47a1a3",
@@ -3612,14 +3612,6 @@
       "seq": 2529
     },
     {
-      "id": "edfad21c",
-      "title": "breakdown-point 의 후속 간선",
-      "priority": 10,
-      "note": "#statistics #optimization. 부모 m-estimators, linear-regression. 통계 개관 회귀와 모형 선택 갈래 선형회귀 아래 곁가지. 리프다. 후보: S-추정량과 MM-추정량을 별도 문서로(Yohai), 다변량 위치와 산포의 최소 공분산 행렬식(MCD), 무작위 표본 합의(RANSAC), 영향 함수와 민감도 곡선.",
-      "createdAt": "2026-10-26T04:51:56.568Z",
-      "seq": 2530
-    },
-    {
       "id": "fc2e28fd",
       "title": "gomory-hu-tree 의 후속 간선",
       "priority": 10,
@@ -3890,14 +3882,6 @@
       "note": "#statistics #probability #signal_processing. 옛 5783bf53, 60e2b0f4, 75131035. 2026-11-19 회차에 cointegration, arma-state-space, local-whittle-estimator, geweke-porter-hudak-estimator 를, 2026-11-21 회차에 Johansen 검정을 johansen-test(부모 cointegration, likelihood-ratio-test, 통계 개관 공적분 아래 곁가지)로 썼다. 남은 후보: 다중 프랙탈 DFA, Lamperti 극한 정리 독립 문서 판정, 분수 공적분(부모 cointegration, local-whittle-estimator), Dickey–Fuller 단위근 검정(ls docs 로 확인). ls docs 로 먼저 확인.",
       "createdAt": "2026-11-21T00:47:11.972Z",
       "seq": 3187
-    },
-    {
-      "id": "f0520397",
-      "title": "Kakeya 극대함수의 남은 후속",
-      "priority": 10,
-      "note": "옛 dc0f60c9. Bochner–Riesz 평균은 bochner-riesz-means, Fourier 제한 추측과 Stein–Tomas 정리는 2026-11-17 회차에 fourier-restriction-conjecture(부모 fourier-transform, stationary-phase, riesz-thorin)로 썼다. Hilbert 변환은 calderon-zygmund-theory 의 절이다. 남은 후보: Wolff 머리빗 논법(부모 kakeya-maximal-function), 분리정리와 decoupling(Bourgain–Demeter, 부모 fourier-restriction-conjecture), Strichartz 추정(부모 fourier-restriction-conjecture, 분산 방정식 문서). 출처 Tomas 1975, Tao 1999. 2026-11-21 회차에 Strichartz 추정을 strichartz-estimates(부모 schrodinger-equation, riesz-thorin, hardy-littlewood-sobolev-inequality)로 썼으므로 그 후보는 닫혔다.",
-      "createdAt": "2026-11-21T09:09:16.760Z",
-      "seq": 3198
     },
     {
       "id": "58022455",
@@ -4276,20 +4260,20 @@
       "seq": 3743
     },
     {
-      "id": "4427872c",
-      "title": "Green 함수 (유한 Lie 형 군)",
+      "id": "fdce4af6",
+      "title": "breakdown-point 의 남은 후속 간선",
       "priority": 10,
-      "note": "group_theory. 부모 deligne-lusztig-theory, unipotent-characters. 멱단 원소 위의 R_T^theta 값 Q_T(u), GL_n 에서 Hall–Littlewood 함수와 Kostka–Foulkes 다항식으로 쓰는 Green 의 공식, 직교관계. 2026-12-11 에 제목으로 없음을 확인했다(greens-function 은 미분방정식의 Green 함수다). id 는 green-functions-finite-groups 같은 꼴로 greens-function 과 구별.",
-      "createdAt": "2026-12-11T17:00:51.983Z",
-      "seq": 3781
+      "note": "#statistics #optimization. 옛 edfad21c(id 가 minimum-covariance-determinant 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-12 회차에 minimum-covariance-determinant(부모 breakdown-point, covariance)를 리프로 썼다. 남은 후보: S-추정량과 MM-추정량을 별도 문서로(Yohai), 무작위 표본 합의(RANSAC), 영향 함수와 민감도 곡선. minimum-covariance-determinant 의 후속 후보: 최소 부피 타원 추정량(MVE, Davies 1992 의 n^(-1/3)), 재가중 MCD, 강건 주성분 분석(ROBPCA).",
+      "createdAt": "2026-12-12T08:45:12.169Z",
+      "seq": 3796
     },
     {
-      "id": "9d196623",
-      "title": "Bermuda 스왑션",
+      "id": "67300239",
+      "title": "Kakeya 극대함수의 남은 후속: Wolff 머리빗 논법",
       "priority": 10,
-      "note": "#probability. 문서 없음(2026-12-12 선확인: Bermuda). libor-market-model 과 longstaff-schwartz 활용 절이 이름만 쓴다. 부모 후보 libor-market-model 과 longstaff-schwartz. 여러 이표일에 행사할 수 있는 스왑 옵션, 유럽형 스왑션의 최댓값 하한, 행사 경계, 시장 모형 Monte Carlo 와 회귀, Andersen–Broadie 쌍대 상한.",
-      "createdAt": "2026-12-12T05:00:33.544Z",
-      "seq": 3794
+      "note": "옛 15985606, f0520397, dc0f60c9(id 가 multilinear-kakeya, decoupling-inequality 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-12 회차에 decoupling-inequality 와 multilinear-kakeya(부모 kakeya-maximal-function, brascamp-lieb-inequality)를 썼다. 남은 후보: Wolff 머리빗 논법(부모 kakeya-maximal-function, 차원 (n+2)/2 하한). kakeya-maximal-function 본문에 머리빗이 이미 언급되어 있으니 절로 충분한지 먼저 판정한다.",
+      "createdAt": "2026-12-12T09:00:33.354Z",
+      "seq": 3800
     },
     {
       "id": "dfb3e493",
@@ -4530,14 +4514,6 @@
       "note": "28차 판정. 해소로 보아 제거했다. cohomology 문서(84줄)가 요청 내용을 둘 다 담는다. 정의 절 '## 컵곱' 31-37줄이 특이 사슬에서 컵곱의 식을 쓰고 Leibniz 꼴 등식으로 코호몰로지에 내려감을 보인 뒤 H^*(X;R) 이 등급환이 된다는 것으로 코호몰로지환을 정의한다. 성질 절 '## Poincare 쌍대성' 57-59줄이 닫힌 유향 n 다양체에서 기본류와의 cap 곱이 H^k 와 H_{n-k} 의 동형을 준다는 진술과, 그 동형 아래 컵곱이 부분다양체의 교차에 대응하고 상보 차수 두 류의 곱을 기본류에서 값매김한 수가 교차수라는 해석을 담는다. 각주는 Hatcher 3장이다. 집계. '개관에서 옮김' 꼴 항목은 28차 시작 시점에 24 개였고(먼저 제거한 일곱과 그 뒤 추출한 열일곱) 그 가운데 열셋을 해소로 판정해 제거했다. 해소된 열셋: 역수학, Krull 차원과 소 아이디얼의 사슬, Riemann 가설과 영점 분포, 벡터다발과 특성류, 정칙 국소환과 접공간, Topos 와 내부 논리, Nesterov 가속법, 아벨 범주와 유도 함자, 근접 알고리즘과 분리가능 최적화, 확률적 최적화의 수렴 이론, 범주의 극한 계산 예, 코호몰로지 환과 Poincare 쌍대성. 아직 문서가 없어 남은 열하나: 타입 이론과 일가성 공리(HoTT), 이차형식과 Hasse-Minkowski 정리, 체 방법(sieve), 모노이드 범주와 연접 정리, 무한 범주와 호모토피 이론, 측지선의 비교정리, 심플렉틱 다양체와 Hamilton 역학, Ricci 흐름, 내점법, 준볼록 최적화와 국소 최적화, 정수계획법과 절단평면. 이 열하나가 다음 회차 신규 주제의 기본 후보다.",
       "createdAt": "2026-10-03T17:01:08.054Z",
       "seq": 1588
-    },
-    {
-      "id": "a6e2d47f",
-      "title": "편향층과 D 가군",
-      "priority": 8,
-      "note": "riemann-hilbert-correspondence 의 D 가군 절과 beilinson-bernstein, kazhdan-lusztig 가 이름만 쓴다. 부모 riemann-hilbert-correspondence 와 sheaves. 정칙 홀로노믹 가군, 편향 t 구조, 교차 코호몰로지 층",
-      "createdAt": "2026-11-14T12:40:48.415Z",
-      "seq": 2921
     },
     {
       "id": "fb947ff9",
