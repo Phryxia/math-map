@@ -78,5 +78,6 @@ LMS 와 LTS 의 목적함수는 볼록이 아니다. 관측값 $p$ 개를 지나
 ## 더 알아보기
 
 - [절사평균](trimmed-mean.md)
+- [최소 공분산 행렬식 추정량](minimum-covariance-determinant.md)
 
 #statistics #optimization

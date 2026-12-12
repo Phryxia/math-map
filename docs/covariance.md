@@ -132,6 +132,7 @@ $$
 - [정규분포](normal-distribution.md)
 - [순위상관](rank-correlation.md)
 - [Hutchinson 대각합 추정량](hutchinson-trace-estimator.md)
+- [최소 공분산 행렬식 추정량](minimum-covariance-determinant.md)
 
 ### 응용
 
