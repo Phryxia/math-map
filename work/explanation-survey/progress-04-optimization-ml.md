@@ -1,0 +1,103 @@
+# 진행 04-optimization-ml
+
+상태: 대기 중(12-12 14:12 아이겐이 토큰 사용량 때문에 속도 제한, 코디네이터가 새 속도를 알릴 때까지 멈춤). 끝낸 문서 164/275. 다음 문서는 165번 subgradient-method.
+순서: `node dev/graph.mjs topo` 순서(묶음 문서만).
+
+## 끝낸 문서
+
+| id | 고친 요지 |
+| - | - |
+| machine-learning-overview | "KL 발산"을 KL divergence 로 통일, "닿는다" 말투 고침 |
+| optimization-overview | "닿는다" 말투 고침 |
+| serial-dictatorship | 전략 무관(strategy-proof) 정의 추가 |
+| bisection-method | 고칠 것 없음 |
+| nash-equilibrium | Kakutani 첫 등장 링크, 단체(simplex) 뜻 추가 |
+| bayesian-games | 고칠 것 없음 |
+| common-knowledge | "닿는" 을 "갈 수 있는" 으로 |
+| correlated-equilibrium | 고칠 것 없음 |
+| cournot-competition | 고칠 것 없음 |
+| bertrand-competition | 고칠 것 없음 |
+| global-games | 지배전략(dominant strategy) 뜻 풀고 모호한 문장 고침 |
+| potential-games | 고칠 것 없음 |
+| pac-bayes-bounds | Hoeffding 부등식 첫 등장 링크와 원어 |
+| rademacher-complexity | 고칠 것 없음 |
+| k-means | "닿았다" 를 "이르렀다" 로 |
+| revelation-principle | 고칠 것 없음 |
+| nash-implementation | 고칠 것 없음 |
+| screening | 고칠 것 없음 |
+| kiefer-wolfowitz | 치우침과 흔들림 문장을 풀어 씀 |
+| subgame-perfect-equilibrium | 고칠 것 없음 |
+| repeated-games | 고칠 것 없음 |
+| sequence-form | 완전 기억(perfect recall) 뜻 추가 |
+| signaling-games | 고칠 것 없음 |
+| trembling-hand-perfect-equilibrium | 고칠 것 없음 |
+| sequential-equilibrium | 고칠 것 없음 |
+| variational-inference | 고칠 것 없음 |
+| vc-dimension | "2ⁿ 에 닿는" 을 "2ⁿ 과 같아지는" 으로 |
+| convexity | 판정 표의 "Hesse 행렬" 을 Hessian 행렬 문서 링크로 |
+| bregman-divergence | "순볼록" 을 convexity 문서의 용어 "엄밀히 볼록(strictly convex)" 으로 |
+| convex-conjugate | "강볼록" 에 원어와 정의 한 구절 |
+| colorful-caratheodory | "끝나는 자리의 삼각형" 을 "마지막 삼각형" 으로 |
+| expected-utility | von Neumann–Morgenstern 효용함수 원어 |
+| ambiguity-aversion | Choquet 적분 원어 |
+| extremum-seeking-control | 이득, 저역 통과 필터 원어 |
+| ellipsoid-method | 양의 정부호 원어 |
+| extension-complexity | 극대면(facet) 원어와 뜻 한 구절 |
+| integer-programming | 비유 "닿지 않는다" 를 "이 해가 나오지 않는다" 로 |
+| chvatal-rank | 비유 "닿는다" 두 곳을 "같아진다" 로, 유리 다면체 원어와 뜻 |
+| 그 밖 17개(28~55번) | 고칠 것 없음 |
+| interior-point-method | 비유 "보이지 않는" 문장을 풀어 씀, 실행가능 영역 원어 |
+| lagrange-duality | 아핀 원어와 뜻 |
+| compressed-sensing | 비유 "닿는 자리", "끌어오려면" 을 점과 꼭짓점으로 |
+| mean-variance-portfolio, contextual-bandits, newton-method, linear-quadratic-regulator | 양의 (준)정부호 원어, 가관측 원어 |
+| mirror-descent | 순볼록을 저장소 용어 "엄밀히 볼록" 으로 |
+| differential-flatness | 비유 "닿게" 를 "도달하게" 로 |
+| kl-ucb | "KL 발산" 을 문서 제목 "KL divergence" 로, 첫 등장에 링크 |
+| nash-bargaining-solution | 순오목을 "엄밀히 오목" 으로 |
+| nesterov-acceleration, excessive-gap-technique | 강볼록 원어와 뜻 |
+| newton-method-multiple-roots | 중복도 원어 |
+| adaptive-control | Lyapunov 함수 첫 등장에 링크, 둘째 링크 평문으로, 양의 정부호 원어 |
+| backstepping | 비유 "닿는" 을 "전해지는" 으로, 방사적 비유계와 대역 점근 안정 원어 |
+| fictitious-play | 지도 수식의 `\inR_A` 가 없는 매크로라 깨지던 것을 `\in R_A` 로, 단체 원어 |
+| 그 밖 16개(56~88번) | 고칠 것 없음 |
+| convolutional-neural-networks | 상호상관 원어 |
+| policy-gradient | 불편추정량 원어와 뜻 |
+| actor-critic | 비유 "자리" 를 "칸" 으로 |
+| quadratic-programming | 개요의 답 위치 문장을 선형 계획법과 견주어 다시 쓰고 링크, 준정부호 원어 |
+| model-predictive-control | 준정부호·정부호 원어, 이차 계획 링크 |
+| economic-mpc | Lyapunov 안정성 링크를 첫 등장으로 옮김, 공급률 원어 |
+| quasi-newton-methods | 대칭 양정부호·계수 원어, 선탐색 링크를 첫 등장으로 옮김 |
+| fisher-fundamental-theorem | 유전자 자리·대립유전자 원어 |
+| kernel-ridge-regression | 준정부호·능형회귀 원어, 재생핵 Hilbert 공간 링크 |
+| anderson-acceleration | 잔차 원어, Krylov 부분공간 링크 |
+| flexible-polyhedra | Euler 지표 링크, Euler 공식 원어 |
+| ridders-method | 할선법 링크, 가위치법 원어 |
+| semidefinite-programming | 준정부호 원어, 단체법 링크 |
+| lovasz-theta | 클릭 링크와 뜻, 강쌍대성 원어 |
+| shapley-folkman-lemma | 볼록 껍질 원어와 뜻 |
+| simplex-method | 계수 원어 |
+| dual-simplex-method, klee-minty-cube | 여유 변수 원어 |
+| hirsch-conjecture | 극대면 원어 |
+| lemke-howson | 혼합 전략 원어 |
+| 그 밖 28개(89~136번) | 고칠 것 없음 |
+| sontag-formula | 양의 정부호·방사적 비유계 원어, 제어 Lyapunov 함수 정의 굵게 |
+| kalman-yakubovich-popov-lemma | 선형 시불변·LMI·음의 준정부호·저장 함수 원어, 특이값 링크 |
+| bounded-real-lemma | 선형 시불변·LMI·저장 함수 원어, 특이값 링크 |
+| integral-quadratic-constraints | Hermite 행렬·인과적 원어 |
+| matrix-completion | 계수 원어 |
+| small-gain-theorem | 인과적·선형 시불변 원어 |
+| stable-set-polytope | 끊긴 문단 합침, 지시벡터 원어 |
+| sherali-adams-hierarchy | 정수계획 링크 |
+| stochastic-gradient-descent | 강볼록·불편 원어 |
+| adaptive-gradient-methods | 지수이동평균 원어 |
+| stochastic-mpc | 분위수 링크와 원어 |
+| clarke-subdifferential | 볼록껍질·국소 Lipschitz·Clarke 준미분 원어, Lipschitz 링크 |
+| proximal-gradient-method | 하반연속 원어 |
+| admm | 고유·하반연속 원어 |
+| douglas-rachford-splitting | 근접 연산자·연성 문턱·고유·하반연속·지시함수·사영 원어, 비유 "자리" 고침 |
+| moreau-envelope | 고유·하반연속·근접 연산자·강볼록·지시함수·사영 원어, 비유 "자리" 고침 |
+| proximal-point-method | 고유·하반연속·강볼록 원어 |
+| augmented-lagrangian-method | 여유변수 원어 |
+| 그 밖 10개(137~164번) | 고칠 것 없음 |
+
+## 남긴 문제(아이겐이 정할 것, 확인하지 못한 것)

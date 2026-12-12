@@ -1,0 +1,71 @@
+# 진행 02-probability
+
+상태: 대기 중(12-12 14:12 아이겐 지시 "1시간에 2개씩만", 코디네이터가 새 속도를 알릴 때까지 멈춤). 끝낸 문서 58/279. 커밋 0cf768e 까지 push. 다음 문서: doob-meyer-decomposition(59번), 그다음 covariance(60번).
+
+순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 순서다.
+
+## 끝낸 문서
+
+| id | 고친 요지 |
+| - | - |
+| probability-overview | 수정 없음 |
+| probability | 사건 확률을 결과 확률의 합으로, 균등일 때만 세기 공식, 상호독립을 식으로, 전확률의 분할 조건 |
+| bayes | 연속판의 p 기호 정의 |
+| birthday-problem | 수정 없음 (수치 검산) |
+| dutch-book-theorem | s_j 를 상대가 고른다는 것 |
+| diachronic-dutch-book | 조건부확률 식을 적음 |
+| monty-hall-problem | 수정 없음 |
+| nontransitive-dice | 수정 없음 |
+| ballot-theorem | 수정 없음 |
+| random-variables | 기댓값 두 합을 식으로, σ(X) 정의, Cov=0 조건 명시, Markov 링크를 markov-inequality 로 |
+| binomial-distribution | 수정 없음 |
+| borel-cantelli | 직관의 A_n 을 동전 사건으로 정확히, Chebyshev 링크를 chebyshev-inequality 로 |
+| conditional-expectation | 틀린 용어 "부분적분 등식"(부분적분 문서 링크)을 부분 평균 등식으로, L² 구성이 피하는 것을 Radon–Nikodym 으로 |
+| borel-kolmogorov-paradox | 수정 없음 |
+| convergence-of-random-variables | 표의 Markov 링크, 거의 확실 수렴에서 확률수렴으로 가는 단계(측도의 연속성) |
+| geometric-distribution | 수정 없음 |
+| coupon-collector | 선형성 링크를 random-variables 로 |
+| hypergeometric-distribution | 이항 근사 증명의 끝 문장 |
+| kolmogorov-extension | "통조림 집합"을 저장소 용어 원기둥 집합으로, 직관의 전측도는 보여야 하는 것으로 |
+| de-finetti-theorem | 유한열 근사를 앞 k 좌표, 4k/n 으로 정확히 |
+| kolmogorov-zero-one-law | 수정 없음 |
+| kolmogorov-three-series | Chebyshev 링크를 전용 문서로 |
+| law-of-large-numbers | Chebyshev 링크를 전용 문서로, 두 번째 등장 링크 제거, 쌍별 무상관 조건을 공분산으로 정확히 |
+| markov-inequality | 수정 없음 |
+| chebyshev-inequality | 수정 없음 |
+| concentration-inequalities | Bernstein 을 쓰는 경우를 "값의 범위에 비해 분산이 작은 변수"로 정확히 |
+| bernstein-inequality | 수정 없음 (수치 예 검산) |
+| cantelli-inequality | 수정 없음 (등호 예 검산) |
+| empirical-bernstein-inequality | 자기 유계 함수 설명을 조건대로, 후회에 원어 |
+| khintchine-inequality | ‖g‖_p 를 절대 모멘트의 p 제곱근으로, Δ_j f 의 뜻 |
+| martingales | supermartingale 이름의 유래를 우조화함수로 바로잡음, 두 배 전략에서 틀린 E[T]=∞ 를 유계 조건이 깨지는 이유로, 근거 없는 Itô isometry 대응 주장 제거 |
+| doob-decomposition | 근거 없는 A_∞ 적분가능성 수렴 조건 문장 제거 |
+| burkholder-davis-gundy-inequality | 두 배 전략의 최대 손익을 경우별로 정확히 |
+| burkholder-function | V_β 의 정의를 적음 |
+| azuma-hoeffding-inequality | 수정 없음 (수치 예 검산) |
+| differential-subordination | 수정 없음 |
+| efron-stein-inequality | 수정 없음 (수치 예 검산) |
+| moment-generating-function | 수정 없음 |
+| chernoff-bound | 독립 합 절에서 상한이 어느 사건의 확률인지 밝힘 |
+| multinomial-distribution | 기호 B(n,p_j) 가 이항분포임을 밝힘 |
+| penney-game | 두 패턴이 같은 확률로 나오는 자리를 "연달아 던진 두 번"으로 바로잡음 |
+| probability-density | 밀도 존재 조건을 동치로, 측도 0 집합에서 값을 바꿔도 같은 분포라는 논리, 예의 개수 |
+| cauchy-distribution | 가정을 뺄 수 없음을 이 성질이 확인한다고 연결 |
+| importance-sampling | φ 정의 추가, Bayes 사후분포에 자기정규화 추정량을 쓰는 이유 |
+| logistic-distribution | Gumbel 요동의 차가 로지스틱이라 승률이 로지스틱 곡선이 되는 논리 연결 |
+| quantiles | X² 분위수 예를 Q(1/2)^2=9 로 표기 |
+| rosenthal-inequality | 수정 없음 |
+| st-petersburg-paradox | 수정 없음 |
+| stochastic-approximation | 수렴 정리 조건(f 연속, Y 의 이차 모멘트), 증명 요지의 마지막 항 처리, 점근 정규성의 a 문턱, Kiefer–Wolfowitz 의 Σα c 조건, 축약사상 판본을 유클리드 노름으로 한정, Q 학습은 최대노름 |
+| robbins-siegmund-theorem | 각주 앞 빈 줄(목록에 붙어 각주로 안 읽히던 것) |
+| talagrand-convex-distance | 고윳값 함수가 √2 로 나눠야 1-Lipschitz 라는 점 바로잡음 |
+| graphical-models | 믿음 전파의 퍼텐셜과 N(u) 정의, Bethe 자유에너지 문장의 틀린 한정 제거 |
+| two-envelope-problem | 수정 없음(수치 검산) |
+| uniform-distribution | 수정 없음 |
+| bertrand-paradox | 수정 없음(수치 검산) |
+| radically-elementary-probability | 사건 확률 Pr 정의, 약한 큰 수의 법칙 증명을 무한소 ε 로, 4차 적률 3h² 로 바로잡음, SDE 계수 b(x), σ(x) |
+| buffons-needle | π 추정 표본 수 문장을 표준편차 0.01 기준으로 바로잡음 |
+| copulas | 수정 없음(수치 검산) |
+
+## 남긴 문제 (아이겐이 정할 것, 다음 회차 후보)
+

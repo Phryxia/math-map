@@ -1,0 +1,250 @@
+# 진행 01-analysis
+
+상태: 일시 정지 (236/333). 다음 문서: 237 sampling-theorem. 아이겐 지시(14:12)로 코디네이터가 새 속도를 알릴 때까지 대기. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+
+## 끝낸 문서
+
+고친 요지가 "그대로" 인 문서는 다시 읽고 고칠 곳이 없다고 판단한 것이다.
+
+| id | 고친 요지 |
+| - | - |
+| analysis-overview | 그대로 |
+| real-numbers | 직관 절에서 비유 문단을 지우고 √2 근처에 빈 곳이 있음을 식 q=(p²+2)/(2p) 로 단계별로 보였다 |
+| limits | 상극한과 하극한이 단조수열의 극한이라 늘 존재함을 정의에서 바로 보였다 |
+| fekete-lemma | 직관 절의 몫 q 와 나머지 r 을 정의하고 q/n→1/m 단계를 채웠다 |
+| geometric-series | 부분합 S_n 을 쓰기 전에 정의하고, 동전 예에서 확률 2^{-k} 가 나오는 까닭을 적었다 |
+| rearrangement-inequality | 그대로 (표의 합과 Chebyshev 수치 확인) |
+| series-convergence | 그대로 |
+| abel-summation | 그대로 |
+| cauchy-product | 그대로 |
+| harmonic-series | 그대로 |
+| abel-dini-theorem | 그대로 |
+| cauchy-condensation-test | 그대로 |
+| kempner-series | 그대로 |
+| raabe-test | 그대로 (Gauss 판정의 전개 확인) |
+| kummer-test | 그대로 |
+| riemann-rearrangement-theorem | 그대로 (c=1 부분합 확인) |
+| sierpinski-rearrangement-theorem | 그대로 |
+| stolz-cesaro-theorem | 그대로 |
+| silverman-toeplitz-theorem | 그대로 |
+| euler-transform | 그대로 (0.693065, 0.645635 수치 확인) |
+| kronecker-lemma | 그대로 (Abel 항등식 확인) |
+| completeness | 그대로 |
+| baire-category | 그대로 |
+| baire-functions | 그대로 |
+| bolzano-weierstrass | 그대로 |
+| continuity | 그대로 |
+| cauchy-functional-equation | 그대로 |
+| extreme-value-theorem | 그대로 |
+| intermediate-value-theorem | 그대로 |
+| conway-base-13-function | 그대로 |
+| riemann-integral | 상합·하합 앞에 M_i, m_i, Δx_i 를 정의했다 |
+| sharkovskii-theorem | 그대로 |
+| sturm-theorem | 그대로 |
+| thomae-function | 그대로 |
+| poincare-rotation-number | 그대로 |
+| nonstandard-analysis | 그대로 |
+| uniform-continuity | 그대로 |
+| lipschitz-maps | 그대로 |
+| banach-fixed-point | 그대로 |
+| aitken-delta-squared | 그대로 |
+| ekeland-variational-principle | 그대로 |
+| mountain-pass-theorem | 그대로 |
+| multiple-integral | 그대로 |
+| uniform-convergence | 그대로 |
+| stone-weierstrass | 그대로 |
+| korovkin-theorem | 그대로 |
+| arzela-ascoli | 그대로 |
+| am-gm-inequality | 그대로 |
+| brunn-minkowski | 그대로 |
+| curves-of-constant-width | 그대로 |
+| hermite-hadamard-inequality | 그대로 |
+| holder-spaces | 그대로 |
+| fourier-series | 그대로 |
+| fejer-kernel | 그대로 |
+| gibbs-phenomenon | 그대로 |
+| kirszbraun-theorem | 그대로 |
+| derivative | 그대로 |
+| chain-rule | 그대로 |
+| automatic-differentiation | 직관 절에서 들고 가는 값이 무엇에 붙는지 밝혔다 |
+| dini-derivatives | 그대로 |
+| fourier | 그대로 |
+| fundamental-calculus | 그대로 |
+| arc-length | 그대로 |
+| crofton-formula | 그대로 |
+| elliptic-integrals | 그대로 |
+| gradient | 그대로 |
+| improper-integral | 그대로 |
+| barbalat-lemma | 그대로 |
+| integration-by-parts | 그대로 |
+| leibniz-integral-rule | 그대로 |
+| line-integral | 그대로 |
+| greens-theorem | 그대로 |
+| lobachevsky-function | 그대로 |
+| convolution | 그대로 |
+| fourier-transform | 그대로 |
+| hilbert-inequality | 그대로 |
+| brascamp-lieb-inequality | 그대로 |
+| maclaurin-inequality | 그대로 |
+| marcinkiewicz-interpolation | 그대로 |
+| hardy-littlewood-maximal-function | 그대로 |
+| kakeya-maximal-function | 그대로 |
+| bochner-riesz-means | 그대로 |
+| jacobian-matrix | 그대로 |
+| integration-by-substitution | 그대로 |
+| inverse-function-theorem | 그대로 |
+| mean-value-theorem | 그대로 |
+| descartes-rule-of-signs | 미분 뒤 부호 변화 수가 늘지 않는 까닭을 바로잡았다 |
+| lhopital-rule | 그대로 |
+| logistic-map | 그대로 |
+| minkowski-integral-inequality | 그대로 |
+| hardy-inequality | 그대로 |
+| carleman-inequality | 그대로 |
+| mixed-volumes | 그대로 |
+| alexandrov-fenchel-inequality | 그대로 |
+| intrinsic-volumes | 그대로 |
+| mcmullen-decomposition | 그대로 |
+| multilinear-kakeya | 그대로 |
+| ordinary-differential-equations | 그대로 |
+| calculus-of-variations | 직관 절의 식을 설명 순서대로 배치했다 |
+| brachistochrone | 그대로 |
+| catenary | Lagrange 곱수로 y-λ 가 나오는 단계를 채웠다 |
+| euler-method | 그대로 |
+| gronwall-inequality | 그대로 |
+| bihari-inequality | 직관의 G 정의 부호와 부등식 방향을 바로잡았다 |
+| isoperimetric-inequality | 그대로 |
+| levy-isoperimetric-inequality | 그대로 |
+| lyapunov-stability | 그대로 |
+| converse-lyapunov-theorems | 그대로 |
+| hartman-grobman | 그대로 |
+| center-manifold-theorem | 그대로 |
+| lotka-volterra-equations | 그대로 |
+| modified-equations | 그대로 |
+| orthogonal-polynomials | 그대로 |
+| chebyshev-polynomials | 그대로 |
+| best-uniform-approximation | 그대로 |
+| hahn-polynomials | 그대로 |
+| jackson-approximation-theorem | 그대로 |
+| legendre-polynomials | 그대로 |
+| peano-existence-theorem | 그대로 |
+| filippov-solutions | 그대로 |
+| paley-wiener-theorem | 그대로 |
+| poincare-bendixson | 그대로 |
+| lienard-theorem | 그대로 |
+| hilbert-sixteenth-problem | 그대로 |
+| lorenz-system | 그대로 |
+| polynomial-interpolation | 그대로 |
+| bezier-curves | 그대로 |
+| b-splines | 그대로 |
+| box-splines | 그대로 |
+| chaikin-algorithm | 그대로 |
+| four-point-subdivision | 그대로 |
+| hermite-interpolation | 그대로 |
+| catmull-rom-splines | 그대로 |
+| leja-points | 그대로 |
+| monotone-cubic-interpolation | 그대로 |
+| neville-algorithm | 그대로 |
+| newton-cotes | 그대로 |
+| clenshaw-curtis-quadrature | 그대로 |
+| nurbs | 그대로 |
+| prekopa-leindler-inequality | 그대로 |
+| principal-kinematic-formula | 그대로 |
+| bonnesen-inequality | 그대로 |
+| pythagorean-hodograph-curves | 그대로 |
+| rademacher-theorem | 톱니 g_k 의 주기와 꺾인 점 수 첨자를 g_1 과 맞췄다 |
+| riesz-thorin | 그대로 |
+| runge-kutta-methods | 그대로 |
+| adaptive-step-size-control | 그대로 |
+| b-series | 그대로 |
+| collocation-runge-kutta-methods | 그대로 |
+| linear-multistep-methods | 그대로 |
+| general-linear-methods | 그대로 |
+| predictor-corrector-methods | 그대로 |
+| nordsieck-representation | 직관의 Taylor 계수 출처를 바로잡았다(두 점의 값과 기울기가 이차식을 정한다는 틀린 문장) |
+| hopf-bifurcation | 그대로 |
+| schwarz-theorem | 그대로 |
+| separable-differential-equations | 그대로 |
+| exact-differential-equations | 그대로 |
+| shooting-method | 그대로 |
+| matrix-exponential | 그대로 |
+| duhamel-principle | 그대로 |
+| magnus-expansion | 그대로 |
+| matrix-exponential-frechet-derivative | 그대로 |
+| matrix-logarithm | 그대로 |
+| floquet-theory | 그대로 |
+| scaling-and-squaring | 그대로 |
+| smolyak-quadrature | 그대로 |
+| de-giorgi-nash-moser | 그대로 |
+| hilbert-nineteenth-problem | 그대로 |
+| daleckii-krein-formula | 그대로 |
+| hessian | 그대로 |
+| laplace-operator | 그대로 |
+| faber-krahn | 그대로 |
+| greens-function | 그대로 |
+| heat-equation | 그대로 |
+| hilbert-transform | 그대로 |
+| calderon-zygmund-theory | 그대로 |
+| beurling-transform | 그대로 |
+| bounded-mean-oscillation | 그대로 |
+| littlewood-paley | 그대로 |
+| maximal-singular-integral | 그대로 |
+| maximum-principle | 그대로 |
+| alexandrov-bakelman-pucci | 그대로 |
+| krylov-safonov-harnack | 그대로 |
+| evans-krylov-theorem | 그대로 |
+| operator-monotone-functions | 그대로 |
+| matrix-geometric-mean | 그대로 |
+| karcher-mean | 그대로 |
+| operator-convex-functions | 그대로 |
+| lieb-concavity-theorem | 그대로 |
+| poisson-equation | 그대로 |
+| potential-theory | 정의 절의 차원 d 를 영역 정의에 넣었다 |
+| logarithmic-capacity | 그대로 |
+| bernstein-walsh-theorem | 그대로 |
+| contraction-analysis | 그대로 |
+| partial-contraction | 그대로 |
+| real-hardy-spaces | 그대로 |
+| sternberg-theorem | 그대로 |
+| poincare-dulac-normal-form | c 를 1 로 맞추는 변환을 y 의 상수배로 바로잡았다(c<0 에서 x 의 실수배로는 안 됨) |
+| stiff-equations | 그대로 |
+| backward-differentiation-formulas | 그대로 |
+| diagonally-implicit-runge-kutta-methods | 그대로 |
+| differential-algebraic-equations | 그대로 |
+| exponential-integrators | 그대로 |
+| imex-runge-kutta-methods | 그대로 |
+| asymptotic-preserving-schemes | 그대로 |
+| method-of-lines | 그대로 |
+| rosenbrock-methods | 그대로 |
+| runge-kutta-methods-for-daes | 그대로 |
+| runge-kutta-order-reduction | 그대로 |
+| sturm-liouville | 그대로 |
+| prufer-transformation | 그대로 |
+| monge-ampere-equation | 그대로 |
+| subdivision-surfaces | 그대로 |
+| subdivision-matrices | 그대로 |
+| surface-integral | 그대로 |
+| divergence-theorem | 그대로 |
+| kelvin-stokes-theorem | 그대로 |
+| szego-weinberger | 그대로 |
+| taylor-theorem | 그대로 |
+| bond-duration | 그대로 |
+| budan-fourier-theorem | 그대로 |
+| power-series | 그대로 |
+| asymptotic-series | 그대로 |
+| bessel-functions | 그대로 |
+| exponential-function | 그대로 |
+| euler-mascheroni-constant | 그대로 |
+| hyperbolic-functions | 그대로 |
+| lambert-w-function | 그대로 |
+| pade-approximants | 그대로 |
+| laplace-transform | 그대로 |
+| completely-monotone-functions | 그대로 |
+| euler-maclaurin | 그대로 |
+| gamma-function | 그대로 |
+| poisson-summation | 스케일 식을 f(x/h) 에서 g(x)=f(hx) 로 바로잡고 변환 관계를 적음 |
+| mellin-transform | 그대로 |
+| richardson-extrapolation | 그대로 |
+
+## 남긴 문제 (아이겐 판단 후보)
+
+없음.

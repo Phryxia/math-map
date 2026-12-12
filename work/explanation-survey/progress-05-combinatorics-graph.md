@@ -1,0 +1,120 @@
+# 진행 05-combinatorics-graph
+
+상태: 진행 중. 끝낸 문서 104 / 335.
+
+대기: 12-12 14:12 아이겐이 토큰 사용량 때문에 1시간에 2개로 줄이라고 해서 멈췄다. 코디네이터가 새 속도를 알릴 때까지 다음 문서를 시작하지 않는다. 다음 문서는 erdos-stone-theorem 이고, 극한의 존재 절의 평균 논증을 (n−2)·ex(n,H) ≤ n·ex(n−1,H) 식으로 보일 것. 그다음은 graphons(검토해 보니 고칠 것 없음), hypergraph-turan-problem 순서다.
+
+순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
+
+## 끝낸 문서
+
+| id | 고친 요지 |
+| - | - |
+| josephus-problem | 닫힌 꼴 증명의 홀짝 두 경우를 식으로 풀고 일반 k 의 번호 바꾸기를 설명 |
+| combinatorics-overview | 고칠 곳 없음 |
+| counting-principles | 변수 범위, Pascal 점화식, 중복조합 표기, Lagrange 와 Kummer 정리의 내용을 적음 |
+| block-designs | Steiner 삼중계 조건 유도, λᵢ 식, Fisher 부등식의 r>λ 와 계수 논증을 풀어 씀 |
+| difference-sets | 지표 정의와 지표 판정식의 전개를 단계로 적음 |
+| graph-theory-overview | 고칠 곳 없음 |
+| graphs | 고칠 곳 없음 |
+| cayley-formula | Prüfer 부호 역사상이 왜 맞는지 남은 차수로 설명, 다항정리 링크 |
+| eulerian-circuits | 고칠 곳 없음 |
+| de-bruijn-sequences | 최대 길이 수열의 계수와 원시 다항식의 관계를 적음 |
+| graph-search | 고칠 곳 없음 |
+| graph-isomorphism | 맥락 없이 나온 별 그래프 문장을 자기동형군 예로 옮기고 정규 그래프 실패 예를 직관 절 그래프로 맞춤 |
+| color-refinement | 고칠 곳 없음 |
+| burnside-lemma | 켤레 원소의 고정점 집합 사이 전단사를 식으로 보임 |
+| hamiltonian-cycles | 고칠 곳 없음 |
+| graph-toughness | 고칠 곳 없음 |
+| inclusion-exclusion | 직관 절의 인라인 합을 블록으로 빼고 세는 횟수의 근거를 적음 |
+| konig-lemma | 고칠 곳 없음 |
+| latin-squares | N(n) 상한 증명에서 같은 기호가 왜 직교성을 깨는지 단계로 보임 |
+| finite-projective-planes | 모든 직선의 점 수가 같은 이유를 증명하고 차수 정의 뒤에 예를 둠 |
+| matchings | 고칠 곳 없음 |
+| blossom-algorithm | 고칠 곳 없음 |
+| hopcroft-karp-algorithm | 고칠 곳 없음 |
+| micali-vazirani-algorithm | 고칠 곳 없음 |
+| max-cut | 고칠 곳 없음 |
+| permutation-graphs | 고칠 곳 없음 |
+| petersen-graph | 완전 매칭 첫 등장에 뜻과 링크 |
+| pigeonhole-principle | 고칠 곳 없음 |
+| graph-coloring | 고칠 곳 없음 |
+| brooks-theorem | 세 정점 찾기에서 블록, 끝 블록 정의와 이웃 존재, 연결 유지 근거를 보탬 |
+| critical-graphs | 고칠 곳 없음 |
+| graph-degeneracy | 고칠 곳 없음 |
+| graph-homomorphisms | C4 세 색 색칠 18 가지를 경우를 나눠 세고, 준동형 밀도 식을 블록으로 떼어 분모의 뜻을 적음 |
+| circular-chromatic-number | 분수 채색수의 정의를 보탬 |
+| graph-cores | 고칠 곳 없음 |
+| hedetniemi-conjecture | 고칠 곳 없음 |
+| multiplicative-graphs | 고칠 곳 없음 |
+| mycielskian | 고칠 곳 없음 |
+| polya-enumeration | 순환 지표와 정육면체 궤도 수 식을 블록으로 뗌 |
+| lyndon-words | 개수 공식을 블록으로 떼고 Möbius 함수를 밝힘 |
+| ramsey-theory | 고칠 곳 없음 |
+| erdos-szekeres-convex-polygons | 컵과 캡 상한과 하한 구성의 개수 식을 블록으로 떼고 조각마다 점 수를 밝힘 |
+| probabilistic-method | 고칠 곳 없음 |
+| erdos-renyi-graphs | 고칠 곳 없음 |
+| harris-inequality | 고칠 곳 없음 |
+| fkg-inequality | 고칠 곳 없음 |
+| janson-inequality | 고칠 곳 없음 |
+| lovasz-local-lemma | 고칠 곳 없음 |
+| moser-tardos-algorithm | 고칠 곳 없음 |
+| generating-functions | 고칠 곳 없음 |
+| catalan-numbers | 고칠 곳 없음 |
+| shearer-lemma | 고칠 곳 없음 |
+| han-inequality | 고칠 곳 없음 |
+| sperner-theorem | 고칠 곳 없음 |
+| erdos-ko-rado | 고칠 곳 없음 |
+| kruskal-katona-theorem | 고칠 곳 없음 |
+| littlewood-offord | 고칠 곳 없음 |
+| macaulay-theorem | 고칠 곳 없음 |
+| green-hyperplane-restriction | 일차식을 대입한 두 원소가 무엇을 곱해 얻은 것인지 풀어 씀 |
+| stable-matching | 고칠 곳 없음 |
+| hospitals-residents-problem | 안정성 증명의 기호 R과 H를 정의함 |
+| stable-matching-rotations | 회전 집합 Π의 정의 문구를 바로잡음 |
+| stable-roommates-problem | 고칠 곳 없음 |
+| stirling-numbers | 역관계와 제1종 생성함수의 합을 블록으로 떼고 δ를 정의함 |
+| bell-numbers | 점화식, 지수생성함수, Dobinski 공식을 블록으로 뗌 |
+| combinatorial-species | 지수생성함수 정의와 곱의 계수 등 긴 합을 블록으로 뗌 |
+| molecular-species | 고칠 곳 없음 |
+| noncrossing-partitions | 고칠 곳 없음 |
+| sunflower-lemma | 고칠 곳 없음 |
+| thue-morse-sequence | Prouhet 증명의 생성함수 식을 블록으로 떼고 미분 단계를 풀어 씀 |
+| top-trading-cycles | 고칠 곳 없음 |
+| topological-sort | 위상순 순회 표의 기호 u와 w를 정의함 |
+| gallai-hasse-roy-vitaver | 고칠 곳 없음 |
+| chinese-postman-problem | 고칠 곳 없음 |
+| mixed-postman-problem | 고칠 곳 없음 |
+| rural-postman-problem | 고칠 곳 없음 |
+| strongly-connected-components | 고칠 곳 없음 |
+| t-joins | 무게 합을 블록으로 떼고, 음수 변 변환의 합을 말로 풀어 씀 |
+| hex-game | 고칠 곳 없음 |
+| kneser-graphs | Hoffman 한계의 N을 정의하고 분모 계산 단계를 블록으로 보임 |
+| planar-graphs | 간선 수 상한의 부등식 사슬을 블록으로 떼고 평균 차수 계산 근거를 적음 |
+| circle-packing-theorem | 점검, 수정 없음 |
+| crossing-number-inequality | 확률 논법의 긴 한 줄 식을 기댓값 비교와 대입 두 블록으로 나눔 |
+| complete-graph-crossing-number | 두 번 세기 하한에서 두 셈을 같게 놓는 마지막 단계를 적음 |
+| four-color-theorem | 점검, 수정 없음 |
+| graph-minors | 점검, 수정 없음 |
+| grotzsch-theorem | 점검, 수정 없음 |
+| hadwiger-conjecture | 점검, 수정 없음 |
+| nowhere-dense-graph-classes | 점검, 수정 없음 |
+| planar-separator-theorem | 점검, 수정 없음 |
+| sperner-lemma | 고칠 것 없음 |
+| kkm-theorem | 면 정의의 쪼개진 수식을 고치고, 역방향 증명을 거리 함수 사상과 고정점으로 구체화 |
+| sylvester-four-point | 고칠 것 없음 |
+| sylvester-gallai-theorem | Melchior 증명의 마지막 단계(3V−E 를 t_k 합으로)를 보임 |
+| graph-genus | 고칠 것 없음 |
+| tower-of-hanoi | 고칠 것 없음 |
+| treewidth | 고칠 것 없음 |
+| branchwidth | 고칠 것 없음 |
+| pathwidth | 세 불변량이 상수배로 묶인다는 틀린 문장을 가지폭과 나무폭으로 바로잡음 |
+| tree-depth | 경로의 나무 깊이 점화식과 경로 분해 구성의 연속성 근거를 채움 |
+| tucker-lemma | 고칠 것 없음 |
+| necklace-splitting | 고칠 것 없음 |
+| turan-theorem | 직관 절의 간선 상한 유도를 기호 정의와 블록 식으로 풀어 씀 |
+| szemeredi-regularity-lemma | 고칠 것 없음 |
+
+## 남긴 문제
+
+없음.
