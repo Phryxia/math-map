@@ -20,7 +20,7 @@ $$
 \sum\_{d\mid P(z)}\mu(d)\Bigl\lfloor\frac xd\Bigr\rfloor=x\prod\_{p\lt z}\Bigl(1-\frac1p\Bigr)+O(2^{\pi(z)})
 $$
 
-를 얻는다. 여기서 $\pi(z)$ 는 $z$ 보다 작은 소수의 개수다. $x=100$, $z=10$ 이면 주항은 $100\cdot\frac12\cdot\frac23\cdot\frac45\cdot\frac67\approx 22.86$ 이고 오차는 항 $16$ 개에서 온다. 주항은 [Mertens 정리](mertens-theorem.md)로 $x$ 의 $e^{-\gamma}/\log z$ 배 정도다.
+를 얻는다. 여기서 $\pi(z)$ 는 $z$ 보다 작은 소수의 개수다. $x=100$, $z=10$ 이면 주항은 $100\cdot\frac12\cdot\frac23\cdot\frac45\cdot\frac67\approx 22.86$ 이고 오차는 항 $16$ 개에서 온다. 주항은 [Mertens 정리](mertens-theorem.md)로 $x$ 의 $e^{-\gamma}/\log z$ 배 정도이고, $\gamma$ 는 [Euler–Mascheroni 상수](euler-mascheroni-constant.md)다.
 
 오차가 주항보다 작으려면 $2^{\pi(z)}$ 가 $x/\log z$ 보다 작아야 하고, 이 조건은 $z$ 를 $\log x$ 정도까지만 키우게 한다. 그 $z$ 를 넣으면 상한이 $x/\log\log x$ 이고, [소수 정리](prime-number-theorem.md)가 주는 $x/\log x$ 와 크기가 다르다. 걸러낼 소수가 하나 늘 때마다 항의 개수가 두 배가 되어 오차가 커진다.
 
@@ -92,7 +92,7 @@ $$
 
 오른쪽은 $\lambda\_d$ 에 대한 양의 정부호 2차형식이고, 최솟값이 $\vert A\vert/G(D)$ 꼴이다. 여기서 $G(D)=\sum\_{d\lt D}\mu(d)^2/g(d)$ 이고 $g$ 는 $A\_d$ 의 밀도로 정해지는 곱셈적 함수다.[^1]
 
-증명의 요지. 2차형식을 대각화하면 각 변수에 대한 완전제곱 꼴이 되고, $\lambda\_1=1$ 이라는 하나의 선형 제약 아래 최솟값이 Cauchy–Schwarz 등호 조건에서 나온다. 소수를 세는 1 차원 문제에서 $G(D)$ 가 $\log D$ 정도이므로 상한이 $\vert A\vert/\log D$ 다. 절단이 $z$ 를 $\log x$ 로 묶었던 것과 달리 $D$ 를 $x$ 의 거듭제곱까지 키울 수 있다.
+증명의 요지. 2차형식을 대각화하면 각 변수에 대한 완전제곱 꼴이 되고, $\lambda\_1=1$ 이라는 하나의 선형 제약 아래 최솟값이 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)의 등호 조건에서 나온다. 소수를 세는 1 차원 문제에서 $G(D)$ 가 $\log D$ 정도이므로 상한이 $\vert A\vert/\log D$ 다. 절단이 $z$ 를 $\log x$ 로 묶었던 것과 달리 $D$ 를 $x$ 의 거듭제곱까지 키울 수 있다.
 
 ## Brun–Titchmarsh 정리
 

@@ -41,7 +41,7 @@ $p=3$ 에서 $1,\ 1+3,\ 1+3+9,\dots$ 는 이웃한 두 항의 차가 $3^n$ 이�
 
 ## 국소체
 
-$\mathbb Q_p$ 의 유한 확대 $K$ 를 **$p$ 진 국소체(p-adic local field)** 라 한다. $K$ 의 부치군이 $v_p$ 의 값군 $\mathbb Z$ 를 지수 $e$ 로 포함할 때 $e$ 를 분기지수(ramification index), 잉여체 확대의 차수를 $f$ 라 한다. $\mathbb Q_3(\sqrt 3)$ 은 $v(\sqrt 3)=1/2$ 이므로 $e=2$, $f=1$ 이다. $-1$ 은 법 $3$ 에서 제곱이 아니므로 $\mathbb Q_3(\sqrt{-1})$ 의 잉여체는 $\mathbb F_9$ 이고 $e=1$, $f=2$ 다.
+$\mathbb Q_p$ 의 유한 확대 $K$ 를 **$p$ 진 국소체(p-adic local field)** 라 한다. $v_p$ 를 $K$ 로 확장한 부치의 값군이 $v_p$ 의 값군 $\mathbb Z$ 를 지수 $e$ 로 포함할 때 $e$ 를 분기지수(ramification index)라 한다. 절댓값이 $1$ 이하인 원소의 환을 절댓값이 $1$ 보다 작은 원소의 아이디얼로 나눈 체를 잉여체(residue field)라 하고, $K$ 의 잉여체가 $\mathbb Q_p$ 의 잉여체 $\mathbb F_p$ 위에서 갖는 차수를 $f$ 라 한다. $\mathbb Q_3(\sqrt 3)$ 은 $v(\sqrt 3)=1/2$ 이므로 $e=2$, $f=1$ 이다. $-1$ 은 법 $3$ 에서 제곱이 아니므로 $\mathbb Q_3(\sqrt{-1})$ 의 잉여체는 $\mathbb F_9$ 이고 $e=1$, $f=2$ 다.
 
 # 성질
 
@@ -85,7 +85,7 @@ $$
 
 ## Hensel 보조정리
 
-$f\in\mathbb Z_p\lbrack x\rbrack$ 와 $a\in\mathbb Z_p$ 가 $\vert f(a)\vert\_p\lt \vert f'(a)\vert\_p^2$ 를 만족하면 $a$ 에 가까운 근 $\alpha\in\mathbb Z_p$ 가 유일하게 있다. 이 정리가 [Hensel 보조정리](hensel-lemma.md)다. 직관 절에서 $f(x)=x^2+7$, $a=11$ 이면 $\vert f(11)\vert\_2=2^{-7}\lt\vert 22\vert\_2^2=2^{-2}$ 이므로 $\mathbb Z_2$ 의 근이 존재한다. 제곱원소 판정, Teichmüller 대표원, 불분기 확대의 구성이 이 정리를 쓴다.
+$f\in\mathbb Z_p\lbrack x\rbrack$ 와 $a\in\mathbb Z_p$ 가 $\vert f(a)\vert\_p\lt \vert f'(a)\vert\_p^2$ 를 만족하면 $a$ 에 가까운 근 $\alpha\in\mathbb Z_p$ 가 유일하게 있다. 이 정리가 [Hensel 보조정리](hensel-lemma.md)다. 직관 절에서 $f(x)=x^2+7$, $a=11$ 이면 $\vert f(11)\vert\_2=2^{-7}\lt\vert 22\vert\_2^2=2^{-2}$ 이므로 $\mathbb Z_2$ 의 근이 존재한다. 제곱원소 판정, Teichmüller 대표원(Teichmüller representative), 불분기 확대(unramified extension)의 구성이 이 정리를 쓴다.
 
 근을 올리는 갱신식은 [Newton 법](newton-method.md)과 같다.
 
@@ -115,7 +115,7 @@ $\mathbb R$ 에서는 부호만 보면 되고 $\mathbb Q_p$ 에서는 Hensel 보
 
 정리(Hasse–Minkowski 정리, Hasse–Minkowski theorem). $\mathbb Q$ 위의 [이차형식](quadratic-forms.md)이 자명하지 않은 영점을 가질 필요충분조건은 모든 $\mathbb Q_v$ ($v=\infty$ 포함) 에서 자명하지 않은 영점을 갖는 것이다.
 
-이 성질을 [Hasse 원리](hasse-principle.md)라 한다. $x^2+y^2=3z^2$ 는 $\mathbb Q_3$ 에서 자명하지 않은 해가 없으므로 정수해도 없다. 법 $3$ 에서 $x^2+y^2\equiv0$ 이려면 $x\equiv y\equiv0$ 이어야 하고, 그러면 $3$ 으로 나눠 무한강하가 된다.
+이 성질을 [Hasse 원리](hasse-principle.md)라 한다. $x^2+y^2=3z^2$ 는 $\mathbb Q_3$ 에서 자명하지 않은 해가 없으므로 정수해도 없다. 법 $3$ 에서 $x^2+y^2\equiv0$ 이려면 $x\equiv y\equiv0$ 이어야 하고, 그러면 $3$ 으로 나눠 더 작은 해가 나오는 무한강하(infinite descent)가 된다.
 
 차수를 올리면 성립하지 않는다. Selmer 의 예 $3x^3+4y^3+5z^3=0$ 은 모든 $\mathbb Q_v$ 에서 자명하지 않은 해를 갖지만 $\mathbb Q$ 에서는 갖지 않는다. 이 실패를 재는 것이 [Brauer 군](brauer-groups.md)이고, 그 계산에 [유체론](class-field-theory.md)을 쓴다.
 
@@ -126,7 +126,7 @@ $\mathbb Q_p$ 위에서도 미적분을 하지만 규칙이 다르다.
 - [멱급수](power-series.md) $\sum a_nx^n$ 의 수렴반경은 $|a_n|\_p^{1/n}$ 의 극한으로 정해지고, 경계에서의 판정이 $|a_nx^n|\_p\to0$ 하나다.
 - $\exp(x)=\sum x^n/n!$ 은 $n!$ 의 부치 때문에 $|x|\_p\lt p^{-1/(p-1)}$ 에서만 수렴하고, $\log(1+x)$ 는 $|x|\_p\lt 1$ 에서 수렴한다.
 - 도함수가 어디서나 $0$ 인데 상수가 아닌 함수가 있다. 공간이 완전분리라 [평균값 정리](mean-value-theorem.md)가 없다.
-- 국소해석적 함수, $p$ 진 [측도](measure.md), [p 진 L 함수](p-adic-l-function.md)의 이론이 있다. [Kubota–Leopoldt p 진 zeta 함수](kubota-leopoldt-zeta.md)가 [Bernoulli 수](bernoulli-numbers.md)의 합동 관계를 보간하고, Iwasawa 이론이 이 함수를 다룬다.
+- 국소해석적 함수, $p$ 진 [측도](measure.md), [p 진 L 함수](p-adic-l-function.md)의 이론이 있다. [Kubota–Leopoldt p 진 zeta 함수](kubota-leopoldt-zeta.md)가 [Bernoulli 수](bernoulli-numbers.md)의 합동 관계를 보간하고, Iwasawa 이론(Iwasawa theory)이 이 함수를 다룬다.
 
 # 활용
 

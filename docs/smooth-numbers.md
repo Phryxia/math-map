@@ -92,7 +92,7 @@ Hildebrand 는 $y\ge\exp\bigl((\log\log x)^{5/3+\varepsilon}\bigr)$ 에서 $\Psi
 
 ## 작은 한계
 
-$y$ 를 고정하면 $y$-매끄러운 수는 $\prod\_{p\le y}p^{e\_p}$ 꼴이고, $\Psi(x,y)$ 는 $\sum e\_p\log p\le\log x$ 를 만족하는 음이 아닌 정수 벡터의 개수다. 이 영역은 단체이므로 $\pi(y)$ 를 $y$ 이하의 소수의 개수라 하면 다음이 성립한다.[^2]
+$y$ 를 고정하면 $y$-매끄러운 수는 $\prod\_{p\le y}p^{e\_p}$ 꼴이고, $\Psi(x,y)$ 는 $\sum e\_p\log p\le\log x$ 를 만족하는 음이 아닌 정수 벡터의 개수다. 이 영역은 좌표축과 평면 하나로 둘러싸인 단체(simplex)이고, 그 부피가 격자점 개수를 근사한다. 그래서 $\pi(y)$ 를 $y$ 이하의 소수의 개수라 하면 다음이 성립한다.[^2]
 
 $$
 \Psi(x,y)\sim\frac{1}{\pi(y)!}\prod\_{p\le y}\frac{\log x}{\log p}
@@ -112,10 +112,16 @@ $\sigma=1-1/\log y$ 로 고르면 $x^\sigma=xe^{-u}$ 이고 곱은 $O(\log y)$ �
 
 # 활용
 
+아래의 실행 시간은 다음 기호로 적는다. $\alpha=0$ 이면 $\log n$ 의 거듭제곱, $\alpha=1$ 이면 $n$ 의 거듭제곱이고, 그 사이는 둘 사이의 크기다.
+
+$$
+L\_n\lbrack\alpha,c\rbrack=\exp\Bigl((c+o(1))(\log n)^{\alpha}(\log\log n)^{1-\alpha}\Bigr)
+$$
+
 - 지표 계산법. 관계 하나를 얻는 데 드는 시행 횟수가 $1/\rho(u)\approx u^u$ 이고, 인수 기저의 한계를 이 값과 인수 기저의 크기가 맞도록 고르면 실행 시간 $L\_p\lbrack 1/2,\sqrt 2\rbrack$ 가 나온다.
 - 이차 체와 [수체 체](number-field-sieve.md). 체로 거르는 값의 크기가 각각 $\sqrt n$ 과 $n$ 의 더 작은 거듭제곱 정도이고, 그 값이 매끄러울 확률을 Canfield–Erdős–Pomerance 정리로 넣어 $L\_n\lbrack 1/2,1\rbrack$ 와 $L\_n\lbrack 1/3,(64/9)^{1/3}\rbrack$ 를 얻는다.
 - [Pollard p − 1 방법](pollard-p-minus-1.md). 소인수 $p$ 에 대해 $p-1$ 이 $B$-매끄러우면 성공하므로, 성공 확률이 $\rho(\log p/\log B)$ 정도다.
-- [타원곡선 소인수분해](elliptic-curve-factorization.md). 곡선마다 군의 위수가 Hasse 구간에서 바뀌고, 그 위수가 매끄러울 확률이 곡선 하나의 성공 확률이다. 이 확률로 곡선 수와 한계를 맞추면 기대 시간 $L\_p\lbrack 1/2,\sqrt 2\rbrack$ 가 나온다.
+- [타원곡선 소인수분해](elliptic-curve-factorization.md). 곡선마다 군의 위수가 Hasse 정리(Hasse's theorem)가 정하는 구간 $\lbrack p+1-2\sqrt p,\thinspace p+1+2\sqrt p\rbrack$ 안에서 바뀌고, 그 위수가 매끄러울 확률이 곡선 하나의 성공 확률이다. 이 확률로 곡선 수와 한계를 맞추면 기대 시간 $L\_p\lbrack 1/2,\sqrt 2\rbrack$ 가 나온다.
 
 [^1]: K. Dickman, "On the frequency of numbers containing prime factors of a certain relative magnitude", *Arkiv för Matematik, Astronomi och Fysik* 22A (1930), 1–14.
 
