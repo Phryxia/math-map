@@ -38,7 +38,7 @@ $X_1,\dots,X_n$ 이 독립이고 모두 $\mathrm{Cauchy}(x_0,\gamma)$ 를 따르
 
 $\bar X$ 의 특성함수는 $\varphi(t/n)^n=e^{ix_0t-\gamma\vert t\vert}$ 이고, 특성함수가 분포를 정한다.
 
-큰 수의 법칙은 $\mathbb E\lbrack\vert X\vert\rbrack\lt\infty$ 를 가정하고, 이 정리로 그 가정을 뺄 수 없음이 확인된다.
+큰 수의 법칙은 $\mathbb E\lbrack\vert X\vert\rbrack\lt\infty$ 를 가정하고, 이 성질로 그 가정을 뺄 수 없음이 확인된다.
 
 ## 정규분포의 비
 

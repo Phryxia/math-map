@@ -68,9 +68,9 @@ $F\_X$ 가 절대연속이면 거의 모든 점에서 미분가능하고 $\rho=F
 
 ## 존재와 유일성
 
-$P\_X\ll\lambda$ 일 때, 곧 $\lambda(B)=0$ 이면 $P\_X(B)=0$ 일 때에만 밀도가 존재한다. 이것이 [Radon–Nikodym 정리](radon-nikodym.md)의 결론이고, 밀도는 $\lambda$ 에 대해 거의 어디서나 유일하다.
+$P\_X\ll\lambda$ 일 때, 곧 $\lambda(B)=0$ 이면 $P\_X(B)=0$ 일 때, 그리고 그때에만 밀도가 존재한다. 이것이 [Radon–Nikodym 정리](radon-nikodym.md)의 결론이고, 밀도는 $\lambda$ 에 대해 거의 어디서나 유일하다.
 
-유일성은 다음에서 나온다. $\rho\_1,\rho\_2$ 가 둘 다 밀도면 $\int\_B(\rho\_1-\rho\_2)\thinspace d\lambda=0$ 이 모든 $B$ 에서 성립하므로 $B=\lbrace\rho\_1\gt \rho\_2\rbrace$ 와 그 여집합에 적용해 $\rho\_1=\rho\_2$ 가 거의 어디서나 성립한다. 따라서 한 점에서 밀도의 값을 바꿔도 같은 분포를 준다.
+유일성은 다음에서 나온다. $\rho\_1,\rho\_2$ 가 둘 다 밀도면 $\int\_B(\rho\_1-\rho\_2)\thinspace d\lambda=0$ 이 모든 $B$ 에서 성립하므로 $B=\lbrace\rho\_1\gt \rho\_2\rbrace$ 와 그 여집합에 적용해 $\rho\_1=\rho\_2$ 가 거의 어디서나 성립한다. 반대로 한 점처럼 측도 $0$ 인 집합에서 밀도의 값을 바꿔도 적분은 그대로이므로 같은 분포를 준다.
 
 ## 기댓값
 
@@ -96,7 +96,7 @@ $n=1$ 이고 $g$ 가 단조증가일 때는 $\rho\_Y(y)=\rho\_X(g^{-1}(y))/g'(g^
 
 ## 밀도가 없는 분포
 
-밀도가 없는 분포가 셋 있다.
+밀도가 없는 분포의 예를 셋 든다.
 
 - 이산분포. $P(X=0)=1$ 이면 $\lambda(\lbrace 0\rbrace)=0$ 인데 $P\_X(\lbrace 0\rbrace)=1$ 이므로 절대연속이 아니다.
 - 혼합분포. 확률 $1/2$ 로 $0$ 을 주고 $1/2$ 로 $\lbrack 0,1\rbrack$ 에서 고르게 뽑는 $X$ 는 점 $0$ 에 양의 질량이 있어 밀도가 없다. 이 분포의 기댓값은 [Riemann–Stieltjes 적분](riemann-stieltjes-integral.md)으로 쓴다.

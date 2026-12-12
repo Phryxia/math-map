@@ -62,6 +62,7 @@ $$\beta_t=2K\alpha_t^2,\qquad \xi_t=K\alpha_t^2(1+2\Vert\theta^\ast\Vert^2),\qqu
 - [확률적 경사하강법](stochastic-gradient-descent.md). 볼록 손실에서 반복값과 최소점의 거리 제곱이 거의 supermartingale 이고, 보폭 조건 $\sum\alpha_t=\infty$, $\sum\alpha_t^2\lt\infty$ 아래에서 이 정리로 거의 확실한 수렴을 얻는다.
 - [Q 학습](q-learning.md). 표의 오차를 최대노름으로 잰 양에 같은 논법을 쓴다. Bellman 작용소의 축약성이 줄어드는 몫 $\zeta_t$ 를 준다.
 - [Kiefer–Wolfowitz 절차](kiefer-wolfowitz.md). 차분으로 만든 기울기의 치우침이 $\xi_t$ 에 들어가고, 차분폭 조건이 그 합을 유한하게 한다.
+
 [^1]: H. Robbins, D. Siegmund, A convergence theorem for non negative almost supermartingales and some applications, in: Optimizing Methods in Statistics, J. S. Rustagi (ed.), Academic Press (1971), 233–257.
 
 # 연관 문서

@@ -20,7 +20,7 @@ $$
 
 ## 중요도 표집 추정량
 
-$p$ 는 기댓값을 구하려는 분포의 [확률밀도](probability-density.md)이고, $q$ 는 $p(x)\varphi(x)\ne 0$ 인 곳에서 양수인 밀도다. $q$ 를 **제안분포(proposal distribution)**, $w(x)=p(x)/q(x)$ 를 **중요도 무게(importance weight)** 라 한다. 다음 등식이 성립한다.
+$p$ 는 기댓값을 구하려는 분포의 [확률밀도](probability-density.md)이고, $\varphi$ 는 그 분포 아래에서 기댓값 $E_p\lbrack\varphi(X)\rbrack$ 를 구하려는 함수다. $q$ 는 $p(x)\varphi(x)\ne 0$ 인 곳에서 양수인 밀도다. $q$ 를 **제안분포(proposal distribution)**, $w(x)=p(x)/q(x)$ 를 **중요도 무게(importance weight)** 라 한다. 다음 등식이 성립한다.
 
 $$
 E_p\lbrack\varphi(X)\rbrack=\int\varphi(x)p(x)\thinspace dx=\int\varphi(x)\frac{p(x)}{q(x)}q(x)\thinspace dx=E_q\lbrack\varphi(X)w(X)\rbrack
@@ -42,7 +42,7 @@ $$
 \tilde\mu_N=\frac{\sum_{i=1}^N\varphi(X_i)\tilde w(X_i)}{\sum_{i=1}^N\tilde w(X_i)}
 $$
 
-이것을 **자기 정규화 중요도 표집(self-normalized importance sampling)** 이라 한다. 분모와 분자에서 $c$ 가 약분된다. [Bayes 추론](bayesian-inference.md)의 사후분포가 이 꼴이다.
+이것을 **자기 정규화 중요도 표집(self-normalized importance sampling)** 이라 한다. 분모와 분자에서 $c$ 가 약분된다. [Bayes 추론](bayesian-inference.md)의 사후분포는 정규화 상수를 모를 때가 많아 이 추정량을 쓴다.
 
 # 성질
 

@@ -68,7 +68,7 @@ $$
 P(G_1-G_2\le x)=\int_{-\infty}^{\infty}\exp(-e^{-x-g})\thinspace e^{-g}\exp(-e^{-g})\thinspace dg
 $$
 
-$u=e^{-g}$ 로 바꾸면 $\int_0^\infty\exp\bigl(-u(1+e^{-x})\bigr)du=1/(1+e^{-x})$ 이다. Gumbel 분포는 [극값 분포](extreme-value-distributions.md)의 한 꼴이므로, 직관 절의 요동을 Gumbel 분포로 두면 승률이 로지스틱 곡선이 된다.
+$u=e^{-g}$ 로 바꾸면 $\int_0^\infty\exp\bigl(-u(1+e^{-x})\bigr)du=1/(1+e^{-x})$ 이다. Gumbel 분포는 [극값 분포](extreme-value-distributions.md)의 한 꼴이다. 직관 절의 요동 $\varepsilon_A$, $\varepsilon_B$ 를 Gumbel 분포로 두면 요동의 차가 표준 로지스틱 분포를 따르므로 승률이 로지스틱 곡선이 된다.
 
 ## 로그로지스틱 분포
 
