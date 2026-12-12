@@ -98,8 +98,17 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 
 ## 더 알아보기
 
+### 행사 시각
+
 - [미국형 옵션](american-options.md)
+
+### 다른 기초 가격
+
+- [Black 공식](black-formula.md)
 - [Bachelier 모형](bachelier-model.md)
+
+### 내재 변동성 곡선
+
 - [Heston 모형](heston-model.md)
 - [국소 변동성 모형](local-volatility.md)
 - [Merton 점프 확산 모형](merton-jump-diffusion.md)

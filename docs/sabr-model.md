@@ -33,7 +33,7 @@ $W$ 와 $Z$ 는 상관이 $\rho$ 인 [Brown 운동](brownian-motion.md)이고, �
 
 ## Hagan 의 근사식
 
-만기 $T$, 행사가 $K$ 인 유럽형 옵션의 Black 내재 변동성은 $T$ 가 작을 때 다음으로 근사된다.[^1] $f=F\_0$ 이다.
+만기 $T$, 행사가 $K$ 인 유럽형 옵션의 [Black 공식](black-formula.md) 내재 변동성은 $T$ 가 작을 때 다음으로 근사된다.[^1] $f=F\_0$ 이다.
 
 $$
 \begin{aligned}
