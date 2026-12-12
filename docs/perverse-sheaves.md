@@ -101,6 +101,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Springer 대응](springer-correspondence.md)
 
 #algebraic_topology #algebra #category_theory

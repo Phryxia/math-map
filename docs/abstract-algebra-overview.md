@@ -291,6 +291,7 @@ graph TD
 - [Weyl 지표 공식](weyl-character-formula.md): 최고 가중치 표현의 지표를 교대합의 비로 적는 공식
   - [구면조화함수](spherical-harmonics.md): 구면 위 Laplace 작용소의 고유함수와 회전군의 기약분해
 - [깃발다양체](flag-varieties.md): 부분공간 사슬의 공간 G/B, Schubert 세포 분해와 유한체 위의 점 개수, Borel 표시
+  - [Springer 대응](springer-correspondence.md): 멱영 원소가 속하는 Borel 부분대수의 다양체인 Springer 섬유, 그 꼭대기 코호몰로지에 나타나는 Weyl 군의 기약표현과 멱영 궤도의 짝, GLₙ 의 분할 대응과 Kostka–Foulkes 다항식, Springer 분해의 분해 정리, Green 함수의 대각합 공식. 위상 개관의 편향층을 먼저 읽는다
 - [Borel–Weil–Bott 정리](borel-weil-bott.md): 깃다양체 위 직선다발의 층 코호몰로지가 주는 기약표현
   - [Schubert 계산](schubert-calculus.md): 깃다양체의 Schubert 류가 이루는 교차 이론과 곱 규칙
 - [Kazhdan–Lusztig 다항식](kazhdan-lusztig.md): Hecke 대수의 두 기저를 잇는 다항식과 중복도 공식

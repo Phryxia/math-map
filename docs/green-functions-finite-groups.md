@@ -112,7 +112,7 @@ $q^{n(\lambda)}K\_{\mu\lambda}(q^{-1})$ 은 계수가 음이 아닌 정수인 �
 
 - [멱단 지표](unipotent-characters.md)의 값. $\mathrm{GL}\_n(\mathbb F_q)$ 의 멱단 지표는 $R_{\mathbf T\_\rho}^1$ 들을 대칭군의 지표값으로 묶은 것이므로, 멱단 원소 위의 값이 Green 다항식의 일차결합으로 계산된다.
 - 유한 일반선형군의 지표표. Green 은 1955 년에 $\mathrm{GL}\_n(\mathbb F_q)$ 의 모든 기약 지표를 이 다항식과 지표 공식의 꼴로 계산했다.[^2]
-- Springer 표현. 표수가 좋은 경우 $Q_{\mathbf T\_w}(u)$ 는 멱단 원소 $u$ 의 Springer 섬유의 코호몰로지에 [Weyl 군](weyl-groups.md)의 원소 $w$ 가 작용하는 대각합을 차수별로 $q$ 의 거듭제곱으로 가중한 합과 같다.[^4]
+- [Springer 대응](springer-correspondence.md). 표수가 좋은 경우 $Q_{\mathbf T\_w}(u)$ 는 멱단 원소 $u$ 의 Springer 섬유의 코호몰로지에 [Weyl 군](weyl-groups.md)의 원소 $w$ 가 작용하는 대각합을 차수별로 $q$ 의 거듭제곱으로 가중한 합과 같다.[^4]
 
 [^1]: P. Deligne and G. Lusztig, "Representations of reductive groups over finite fields", *Annals of Mathematics* 103 (1976), 103–161.
 [^2]: J. A. Green, "The characters of the finite general linear groups", *Transactions of the American Mathematical Society* 80 (1955), 402–447.

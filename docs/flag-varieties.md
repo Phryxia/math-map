@@ -103,5 +103,6 @@ $$
 ## 더 알아보기
 
 - [Borel–Weil–Bott 정리](borel-weil-bott.md)
+- [Springer 대응](springer-correspondence.md)
 
 #algebra #algebraic_topology #group_theory
