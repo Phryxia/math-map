@@ -285,7 +285,8 @@ graph TD
             - [Hermite 과정](hermite-processes.md): 장기 의존 Gauss 수열에 Hermite 순위 q 인 함수를 씌운 합의 극한, q 중 Wiener–Itô 적분 표현, H = 1 − qα/2 의 비중심 극한정리와 qα > 1 의 정규 극한, 순위와 무관한 분수 Brown 운동 공분산, q ≥ 2 의 비정규성
       - [Hörmander 정리](hormander-theorem.md): 잡음 방향과 표류 방향의 Lie 괄호가 모든 방향을 채우면 2계 작용소가 저타원이고 확률미분방정식의 해가 매끄러운 밀도를 갖는다는 정리, 속도에만 잡음이 든 수레의 위치와 속도
 - [확률미분방정식](stochastic-differential-equations.md): 잡음 항이 들어간 미분방정식의 해와 그 밀도
-  - [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md): 한 값 쪽으로 끌려 돌아오는 Gauss–Markov 과정, 해의 표현과 정상분포, 지수 감소 공분산
+- [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md): 한 값 쪽으로 끌려 돌아오는 Gauss–Markov 과정, 해의 표현과 정상분포, 지수 감소 공분산
+  - [Vasicek 모형](vasicek-model.md): 단기 금리를 Ornstein–Uhlenbeck 과정으로 둔 금리 모형, 정규분포인 금리와 음수 금리의 확률, 금리 적분의 평균과 분산으로 얻는 할인채 가격, 수익률 곡선의 극한, 처음 곡선에 맞춘 Hull–White 판본
   - [기하 Brown 운동](geometric-brownian-motion.md): 변화가 현재 값에 비례하는 과정, 로그정규 해와 성장률의 σ²/2 감소, 지수 martingale
 - [Bessel 과정](bessel-processes.md): 여러 차원 Brown 운동의 출발점까지 거리, 차원 2 를 경계로 갈리는 원점 도달, 제곱 Bessel 과정의 가법성과 Pitman 정리
   - [Doob h 변환](doob-h-transform.md): 조화함수의 비를 전이확률에 곱해 사건을 조건으로 건 과정을 만드는 변환, 이기는 판만 모은 도박꾼의 걷기, 0 에 닿지 않는 Brown 운동으로서의 3차원 Bessel 과정, Brown 다리와 부딪히지 않는 Brown 운동

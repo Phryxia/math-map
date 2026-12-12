@@ -71,7 +71,7 @@ Ornstein–Uhlenbeck 과정은 Markov 성질을 가지면서 정상인 Gauss 과
 # 활용
 
 - 물리에서 [Langevin 방정식](langevin-dynamics.md)의 입자 속도가 이 과정이다. Ornstein 과 Uhlenbeck 이 Brown 운동하는 입자의 속도를 다룬 1930 년 논문에서 이름이 왔다.[^2]
-- 금융에서 이자율이 장기 평균으로 돌아오는 Vasicek 모형(Vasicek model)은 평균 $\mu$ 쪽으로 끌리는 판이다.
+- 금융에서 이자율이 장기 평균으로 돌아오는 [Vasicek 모형](vasicek-model.md)은 평균 $\mu$ 쪽으로 끌리는 판이다.
 - [확산모형](diffusion-models.md)의 순방향 과정은 자료에 잡음을 더해 표준정규분포로 보내는 Ornstein–Uhlenbeck 과정이고, 생성은 그 시간 역전을 따라간다.
 - Gauss 과정의 공분산핵 $e^{-\vert s-t\vert/\ell}$ 은 이 과정의 공분산이다.
 
@@ -87,6 +87,6 @@ Ornstein–Uhlenbeck 과정은 Markov 성질을 가지면서 정상인 Gauss 과
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Vasicek 모형](vasicek-model.md)
 
 #probability #analysis #machine_learning

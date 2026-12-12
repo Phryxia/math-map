@@ -93,7 +93,7 @@ $\tau\to 0$ 이면 $y\to r\_t$ 이고, $\tau\to\infty$ 이면 $y$ 는 $r\_t$ 와
 - 채권 옵션. 할인채에 대한 유럽형 옵션의 가격도 비중심 카이제곱 분포의 분포함수로 닫힌 꼴이 된다.[^1]
 - 다른 모형의 분산. [Heston 모형](heston-model.md)은 주가의 분산이 이 과정을 따르는 모형이고, 특성함수를 구하는 Riccati 방정식이 채권 가격의 Riccati 방정식과 같은 꼴이다.
 - 신용 위험. 부도 강도를 이 과정으로 두면 부도하지 않을 확률 $E\lbrack\exp(-\int_0^T\lambda\_t\thinspace dt)\rbrack$ 가 채권 가격과 같은 식으로 계산된다.
-- Vasicek 모형과의 비교. Ornstein–Uhlenbeck 과정을 금리에 쓴 Vasicek 모형(Vasicek model)도 채권 가격이 닫힌 꼴이지만 금리가 음수가 될 확률이 양수다.
+- Vasicek 모형과의 비교. Ornstein–Uhlenbeck 과정을 금리에 쓴 [Vasicek 모형](vasicek-model.md)도 채권 가격이 닫힌 꼴이지만 금리가 음수가 될 확률이 양수다.
 
 [^1]: John C. Cox, Jonathan E. Ingersoll, and Stephen A. Ross, "A theory of the term structure of interest rates", *Econometrica* 53 (1985), 385–407.
 
