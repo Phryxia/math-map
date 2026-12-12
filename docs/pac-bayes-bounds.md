@@ -8,7 +8,7 @@ PAC-Bayes 경계는 이 $\log 1000$ 자리에 학습 결과의 분포와 사전�
 
 # 직관
 
-분류기 $h_1,\dots,h_N$ 이 있고 손실은 $0$ 또는 $1$ 이다. 표본 $n$ 개에서 $h$ 의 훈련 오차를 $\hat L(h)$, 새 자료에서의 오차를 $L(h)$ 라 한다. $h$ 하나를 미리 고정하면 Hoeffding 부등식으로 $\mathbb P(L(h)-\hat L(h)\gt\varepsilon)\le e^{-2n\varepsilon^2}$ 이다.
+분류기 $h_1,\dots,h_N$ 이 있고 손실은 $0$ 또는 $1$ 이다. 표본 $n$ 개에서 $h$ 의 훈련 오차를 $\hat L(h)$, 새 자료에서의 오차를 $L(h)$ 라 한다. $h$ 하나를 미리 고정하면 [집중부등식](concentration-inequalities.md)의 Hoeffding 부등식(Hoeffding's inequality)으로 $\mathbb P(L(h)-\hat L(h)\gt\varepsilon)\le e^{-2n\varepsilon^2}$ 이다.
 
 자료를 본 뒤 $h$ 를 고르면 $N$ 개 모두에서 이 사건을 막아야 하므로, 합집합 한계로 확률 $1-\delta$ 에서 모든 $h$ 에 대해 다음이 성립한다.
 

@@ -20,7 +20,7 @@ $\theta$ 를 둘 다 정확히 알면 $\theta\gt 1$ 일 때는 무조건 넣고,
 
 ## 전역 게임
 
-참가자 $i=1,\dots,n$ 이 행동을 고르는 게임의 이득이 실수 $\theta$ 에 따라 정해진다. $\theta$ 가 어떤 구간 위에서는 행동마다 그것이 지배전략이 되는 값까지 퍼져 있다. 참가자 $i$ 는 $\theta$ 대신 신호 $x_i=\theta+\sigma\varepsilon_i$ 를 본다. 잡음 $\varepsilon_i$ 는 서로 독립이고 같은 분포를 따른다. 이 [Bayes 게임](bayesian-games.md)을 잡음 $\sigma$ 의 **전역 게임** 이라 한다[^1].
+참가자 $i=1,\dots,n$ 이 행동을 고르는 게임의 이득이 실수 $\theta$ 에 따라 정해진다. $\theta$ 의 범위는 넓어서, 행동마다 그 행동이 지배전략(dominant strategy), 곧 남이 무엇을 하든 가장 나은 행동이 되는 $\theta$ 값이 범위 안에 있다. 참가자 $i$ 는 $\theta$ 대신 신호 $x_i=\theta+\sigma\varepsilon_i$ 를 본다. 잡음 $\varepsilon_i$ 는 서로 독립이고 같은 분포를 따른다. 이 [Bayes 게임](bayesian-games.md)을 잡음 $\sigma$ 의 **전역 게임** 이라 한다[^1].
 
 직관 절에서 행동은 넣기와 넣지 않기이고, $\theta\gt 1$ 이면 넣기가, $\theta\lt 0$ 이면 넣지 않기가 지배전략이다.
 
