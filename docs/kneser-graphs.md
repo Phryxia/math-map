@@ -41,13 +41,28 @@ $$
 \lambda_j=(-1)^j\binom{n-k-j}{k-j}
 $$
 
-이고, 가장 큰 값은 $\lambda_0=\binom{n-k}{k}$, 가장 작은 값은 $\lambda_1=-\binom{n-k-1}{k-1}$ 이다. 정칙 그래프의 독립수에 대한 [Hoffman 비율 한계](hoffman-ratio-bound.md) $\alpha\le N\cdot\frac{-\lambda_{\min}}{\lambda_{\max}-\lambda_{\min}}$ 에 넣으면 $\binom{n-k}{k}=\binom{n-k-1}{k-1}\frac{n-k}{k}$ 이므로
+이고, 가장 큰 값은 $\lambda_0=\binom{n-k}{k}$, 가장 작은 값은 $\lambda_1=-\binom{n-k-1}{k-1}$ 이다. 정칙 그래프의 독립수에 대한 [Hoffman 비율 한계](hoffman-ratio-bound.md)는 정점 수를 $N$ 으로 쓸 때 다음 부등식이다.
+
+$$
+\alpha\le N\cdot\frac{-\lambda_{\min}}{\lambda_{\max}-\lambda_{\min}}
+$$
+
+$K(n,k)$ 에서는 $N=\binom nk$ 이다. $\binom{n-k}{k}=\binom{n-k-1}{k-1}\frac{n-k}{k}$ 를 쓰면 분모는 다음과 같다.
+
+$$
+\begin{aligned}
+\lambda_{\max}-\lambda_{\min}&=\binom{n-k-1}{k-1}\frac{n-k}{k}+\binom{n-k-1}{k-1}\cr
+&=\binom{n-k-1}{k-1}\frac nk
+\end{aligned}
+$$
+
+이것을 한계에 넣으면 다음이 나온다.
 
 $$
 \alpha\le\binom nk\frac{\binom{n-k-1}{k-1}}{\binom{n-k-1}{k-1}\frac nk}=\binom{n-1}{k-1}
 $$
 
-이 되어 Erdős–Ko–Rado 정리의 다른 증명이 나온다.[^1]
+이것이 Erdős–Ko–Rado 정리의 다른 증명이다.[^1]
 
 ## Lovász 정리
 

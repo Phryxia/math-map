@@ -20,7 +20,13 @@
 
 그래프 $G=(V,E)$ 와 $T\subseteq V$ 에 대해, 변 집합 $J\subseteq E$ 의 변만 남긴 그래프 $(V,J)$ 에서 차수가 홀수인 정점의 집합이 정확히 $T$ 이면 $J$ 를 **T-join** 이라 한다. 직관 절의 그림에서 $T=\lbrace a,b,c,d\rbrace$ 이면 $\lbrace ab,cd\rbrace$ 와 $\lbrace bc,ad\rbrace$ 가 T-join 이고, $T=\lbrace a,d\rbrace$ 이면 $\lbrace ad\rbrace$ 와 $\lbrace ab,bc,cd\rbrace$ 가 T-join 이다.
 
-변마다 무게 $w(e)$ 가 있을 때 $w(J)=\sum\_{e\in J}w(e)$ 가 가장 작은 T-join 을 찾는 문제를 **최소 T-join 문제** 라 한다.
+변마다 무게 $w(e)$ 가 있을 때 변 집합 $J$ 의 무게를 다음으로 둔다.
+
+$$
+w(J)=\sum_{e\in J}w(e)
+$$
+
+$w(J)$ 가 가장 작은 T-join 을 찾는 문제를 **최소 T-join 문제** 라 한다.
 
 ## T-cut
 
@@ -52,7 +58,7 @@ $$
 
 ## 특수한 경우
 
-- $T=\lbrace s,t\rbrace$ 이면 최소 T-join 은 $s$ 에서 $t$ 로 가는 최단경로다. 무게가 음수인 변이 있어도 무게 합이 음수인 순환이 없으면 그렇다. 음수 변의 집합 $N$ 에 대해 $J$ 가 T-join 인 것과 $J\triangle N$ 이 $T'$-join 인 것이 동치이고 $w(J)=\sum\_{e\in J\triangle N}\vert w(e)\vert+w(N)$ 이다. 여기서 $T'$ 은 $T$ 와 $(V,N)$ 의 홀수 차수 정점 집합의 대칭차이므로, 무게가 $0$ 이상인 문제로 바뀐다.
+- $T=\lbrace s,t\rbrace$ 이면 최소 T-join 은 $s$ 에서 $t$ 로 가는 최단경로다. 무게가 음수인 변이 있어도 무게 합이 음수인 순환이 없으면 그렇다. 음수 변의 집합 $N$ 에 대해 $J$ 가 T-join 인 것과 $J\triangle N$ 이 $T'$-join 인 것이 동치이고, $w(J)$ 는 $J\triangle N$ 의 변마다 무게의 절댓값을 더한 값에 $w(N)$ 을 더한 것과 같다. 여기서 $T'$ 은 $T$ 와 $(V,N)$ 의 홀수 차수 정점 집합의 대칭차이므로, 무게가 $0$ 이상인 문제로 바뀐다.
 - $T$ 가 차수가 홀수인 정점 전체이면 최소 T-join 은 중국인 우편배달부 문제에서 두 번 지날 변이다.
 - $T=V$ 이고 무게가 모두 $1$ 이면 T-join 은 변을 $\lvert V\rvert/2$ 개 이상 쓰고, 정확히 $\lvert V\rvert/2$ 개인 것은 완전 매칭이다.
 
