@@ -83,7 +83,7 @@ $$
 
 - 호가. 선물 옵션, 외환 옵션, 금리 옵션의 시장은 가격 대신 내재 변동성으로 호가한다. 금리 옵션은 [Black 공식](black-formula.md)의 내재 변동성이나 [Bachelier 모형](bachelier-model.md)의 정규 변동성을 쓴다.
 - 모형의 보정. [Heston 모형](heston-model.md), 국소 변동성 모형, [SABR 모형](sabr-model.md)(stochastic alpha beta rho)은 시장의 변동성 곡면에 모수나 함수를 맞춘다.
-- 곡면의 보간. 관측된 점 사이를 무차익 조건을 지키는 함수로 잇는다. 총 내재 분산을 $k$ 의 쌍곡선 꼴로 두는 SVI(stochastic volatility inspired) 매개화가 그 예다.
+- 곡면의 보간. 관측된 점 사이를 무차익 조건을 지키는 함수로 잇는다. 총 내재 분산을 $k$ 의 쌍곡선 꼴로 두는 [SVI 매개화](svi-parametrization.md)(stochastic volatility inspired)가 그 예다.
 - 위험 관리. 보유한 옵션들의 가격 변화를 내재 변동성의 변화와 베가의 곱으로 어림한다.
 
 [^1]: Menachem Brenner and Marti G. Subrahmanyam, "A simple formula to compute the implied standard deviation", *Financial Analysts Journal* 44 (1988), 80–83.
@@ -98,6 +98,7 @@ $$
 
 ## 더 알아보기
 
+- [SVI 매개화](svi-parametrization.md)
 - [분산 스왑](variance-swaps.md)
 
 #probability #statistics
