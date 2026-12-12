@@ -6,7 +6,7 @@
 
 # 직관
 
-[Fourier 변환](fourier-transform.md) $\hat f(\xi)=\int f(x)e^{-ix\xi}\thinspace dx$ 아래에서 $-d^2/dx^2$ 는 $\xi^2$ 를 곱하는 연산이다. 이 곱하는 값의 제곱근 $\vert\xi\vert$ 를 곱하는 연산을 $(-\Delta)^{1/2}$ 로 둔다.
+[Fourier 변환](fourier-transform.md) $\hat f(\xi)=\int f(x)e^{-ix\xi}\thinspace dx$ 아래에서 미분 $d/dx$ 는 $i\xi$ 를 곱하는 연산이므로, $-d^2/dx^2$ 는 $-(i\xi)^2=\xi^2$ 를 곱하는 연산이다. 이 곱하는 값의 제곱근 $\vert\xi\vert$ 를 곱하는 연산을 $(-\Delta)^{1/2}$ 로 둔다.
 
 열방정식 $u_t=u_{xx}$ 의 해는 $\hat f$ 에 $e^{-t\xi^2}$ 를 곱한 것이고, 이것은 [정규분포](normal-distribution.md) 밀도와의 합성곱이다. $u_t=-(-\Delta)^{1/2}u$ 의 해는 $\hat f$ 에 $e^{-t\vert\xi\vert}$ 를 곱한 것이다. $e^{-t\vert\xi\vert}$ 는 척도 $t$ 인 [Cauchy 분포](cauchy-distribution.md)의 특성함수이므로, 해는 다음 Cauchy 밀도와의 합성곱이다.
 
@@ -16,7 +16,16 @@ $$
 
 $f$ 가 한 점에 몰린 처음 농도이면 열방정식의 해는 $e^{-x^2/(4t)}$ 처럼 줄지만, 이 해는 $t/(\pi x^2)$ 처럼 거듭제곱으로만 준다. 멀리 뛰는 입자의 확산이 이 꼴이다.
 
-$f(x)=1/(1+x^2)$ 이면 $\hat f(\xi)=\pi e^{-\vert\xi\vert}$ 이고, $\vert\xi\vert\pi e^{-\vert\xi\vert}$ 를 되돌리면 다음이 나온다.
+$f(x)=1/(1+x^2)$ 이면 $\hat f(\xi)=\pi e^{-\vert\xi\vert}$ 이다. $\vert\xi\vert\pi e^{-\vert\xi\vert}$ 를 역변환 $\frac1{2\pi}\int\cdots e^{ix\xi}d\xi$ 로 되돌린다. 앞의 $\frac1{2\pi}$ 와 $\pi$ 가 $\frac12$ 을 만들고, 피적분함수의 $\vert\xi\vert e^{-\vert\xi\vert}$ 가 짝함수라 적분은 $\xi\gt 0$ 쪽 적분의 실수부 두 배다. 그래서 값은 다음과 같다.
+
+$$
+\begin{aligned}
+\mathrm{Re}\int_0^\infty\xi e^{-\xi(1-ix)}\thinspace d\xi&=\mathrm{Re}\frac{1}{(1-ix)^2}\cr
+&=\mathrm{Re}\frac{(1+ix)^2}{(1+x^2)^2}
+\end{aligned}
+$$
+
+분자의 실수부가 $1-x^2$ 이므로 다음이 나온다.
 
 $$
 (-\Delta)^{1/2}\frac1{1+x^2}=\frac{1-x^2}{(1+x^2)^2}
@@ -52,7 +61,7 @@ $$
 
 ## 비국소성
 
-$f\ge 0$ 이고 $f$ 가 컴팩트 지지를 가지며 $x$ 가 지지 밖에 있으면 다음이 성립한다.
+$f\ge 0$ 이고 $f$ 가 컴팩트 지지를 가지며 $x$ 가 지지 밖에 있다고 하자. 그러면 $f(x)=0$ 이라 피적분함수가 $-f(y)$ 만 남고, $y$ 가 지지 안에 있는 동안 $\vert x-y\vert$ 가 $0$ 에서 떨어져 있어 주치 적분이 보통 적분이 된다. 그래서 다음이 성립한다.
 
 $$
 (-\Delta)^sf(x)=-C_{n,s}\int\frac{f(y)}{\vert x-y\vert^{n+2s}}\thinspace dy\lt 0
@@ -66,7 +75,7 @@ $f$ 가 $x_0$ 에서 최댓값을 가지면 특이 적분의 피적분함수 $f(
 
 ## 척도
 
-$f_\lambda(x)=f(\lambda x)$ 이면 $(-\Delta)^sf_\lambda(x)=\lambda^{2s}((-\Delta)^sf)(\lambda x)$ 다. 미분 차수가 $2s$ 인 연산처럼 행동한다.
+$f_\lambda(x)=f(\lambda x)$ 이면 $(-\Delta)^sf_\lambda(x)=\lambda^{2s}((-\Delta)^sf)(\lambda x)$ 다. Fourier 변환에서 $\hat f_\lambda(\xi)=\lambda^{-n}\hat f(\xi/\lambda)$ 이고, 곱하는 값을 $\vert\xi\vert^{2s}=\lambda^{2s}\vert\xi/\lambda\vert^{2s}$ 로 쓰면 $\lambda^{2s}$ 가 밖으로 나오기 때문이다. 미분 차수가 $2s$ 인 연산처럼 행동한다.
 
 $s\to 1^-$ 이면 $(-\Delta)^sf\to-\Delta f$ 이고, $s\to 0^+$ 이면 $(-\Delta)^sf\to f$ 다. 두 극한은 Fourier 곱 $\vert\xi\vert^{2s}$ 에서 바로 보인다.
 
@@ -74,7 +83,7 @@ $s\to 1^-$ 이면 $(-\Delta)^sf\to-\Delta f$ 이고, $s\to 0^+$ 이면 $(-\Delta
 
 $0\lt\alpha\le 2$ 이면 $-(-\Delta)^{\alpha/2}$ 는 Fourier 곱 $e^{-t\vert\xi\vert^\alpha}$ 의 반군을 생성한다. $e^{-t\vert\xi\vert^\alpha}$ 는 대칭 [안정 분포](stable-distributions.md)의 특성함수이므로, 이 반군은 $X_1$ 이 대칭 $\alpha$ 안정인 [Lévy 과정](levy-processes.md)의 전이 반군이다.
 
-특이 적분의 가중치 $C_{n,s}\vert y\vert^{-n-2s}$ 가 이 과정의 Lévy 측도다. $\alpha=2s$ 이고, 크기가 $r$ 이상인 도약의 빈도가 $r^{-\alpha}$ 에 비례한다. $\alpha=1$ 이 직관 절의 Cauchy 과정이다.
+특이 적분의 가중치 $C_{n,s}\vert y\vert^{-n-2s}$ 가 이 과정의 Lévy 측도다. $\alpha=2s$ 이고, 크기가 $r$ 이상인 도약의 빈도는 가중치를 $\vert y\vert\ge r$ 에서 적분한 값이다. 극좌표로 $\int_r^\infty\rho^{-n-2s}\rho^{n-1}d\rho$ 가 되어 $r^{-\alpha}$ 에 비례한다. $\alpha=1$ 이 직관 절의 Cauchy 과정이다.
 
 ## 조화 확장
 
@@ -84,13 +93,21 @@ $$
 (-\Delta)^{1/2}f(x)=-\partial_tu(x,0)
 $$
 
+$x$ 에 대한 Fourier 변환으로 보면 까닭이 바로 나온다. $\Delta_x u+\partial_t^2u=0$ 은 진동수마다 $\partial_t^2\hat u=\vert\xi\vert^2\hat u$ 가 되고, 유계인 해는 $\hat u=e^{-t\vert\xi\vert}\hat f$ 뿐이다. 이것을 $t$ 로 미분해 $t=0$ 을 넣으면 $-\vert\xi\vert\hat f$ 다.
+
 직관 절의 $f(x)=1/(1+x^2)$ 은 다음 조화함수로 확장되고,
 
 $$
 u(x,t)=\frac{1+t}{x^2+(1+t)^2}
 $$
 
-여기서 $-\partial_tu(x,0)$ 을 계산하면 $(1-x^2)/(1+x^2)^2$ 로 앞의 계산과 같다. 일반 $s$ 에서는 $\mathrm{div}(t^{1-2s}\nabla U)=0$ 의 해 $U$ 의 경계에서의 가중 법선 미분이 $(-\Delta)^sf$ 의 상수배이고, 이것을 **Caffarelli–Silvestre 확장(Caffarelli–Silvestre extension)** 이라 한다.[^2]
+여기서 $t$ 로 미분하면 다음이다.
+
+$$
+\partial_tu=\frac{x^2-(1+t)^2}{\bigl(x^2+(1+t)^2\bigr)^2}
+$$
+
+$t=0$ 을 넣고 부호를 바꾸면 $(1-x^2)/(1+x^2)^2$ 로 앞의 계산과 같다. 일반 $s$ 에서는 $\mathrm{div}(t^{1-2s}\nabla U)=0$ 의 해 $U$ 의 경계에서의 가중 법선 미분이 $(-\Delta)^sf$ 의 상수배이고, 이것을 **Caffarelli–Silvestre 확장(Caffarelli–Silvestre extension)** 이라 한다.[^2]
 
 # 활용
 

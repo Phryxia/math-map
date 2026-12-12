@@ -24,19 +24,44 @@ $x_+$ 에서는 [행렬식](determinants.md)이 $-2x_+\lt 0$ 이라 안장점이
 
 $\beta$ 가 원점 둘레를 한 바퀴 돌면 Hopf 곡선에서 극한 순환이 생긴다. 평면의 닫힌 궤도는 안쪽에 평형점을 두어야 하므로 평형점이 없는 $\beta_1\gt 0$ 에 닿기 전에 극한 순환이 사라져야 한다. 그래서 원점에서 나오는 셋째 곡선이 있고, 그 곡선 위에서 극한 순환은 안장점 $x_+$ 에서 나가 다시 $x_+$ 로 들어오는 궤도가 된다.
 
-셋째 곡선은 축척을 바꿔 찾는다. $\beta_1=-\delta^4$, $\beta_2=\gamma\delta^2$, $x=\delta^2u$, $y=\delta^3v$, $t=\tau/\delta$ 로 두면 방정식은
+셋째 곡선은 축척을 바꿔 찾는다. $\beta_1=-\delta^4$, $\beta_2=\gamma\delta^2$, $x=\delta^2u$, $y=\delta^3v$, $t=\tau/\delta$ 로 둔다. $d/dt=\delta\thinspace d/d\tau$ 이므로 첫 식은 $\delta^3du/d\tau=\delta^3v$ 가 된다. 둘째 식은 다음이 된다.
+
+$$
+\begin{aligned}
+\delta^4\frac{dv}{d\tau}&=-\delta^4+\gamma\delta^5v+\delta^4u^2-\delta^5uv\cr
+&=\delta^4(-1+u^2)+\delta^5(\gamma-u)v
+\end{aligned}
+$$
+
+양변을 $\delta^4$ 로 나누면 방정식은
 
 $$
 \frac{du}{d\tau}=v,\qquad \frac{dv}{d\tau}=-1+u^2+\delta(\gamma-u)v
 $$
 
-이다. $\delta=0$ 이면 $H=v^2/2+u-u^3/3$ 이 보존되는 Hamilton 계(Hamiltonian system)이고, $u=-1$ 둘레의 닫힌 궤도들은 $h=H$ 가 $-2/3$ 에서 $2/3$ 으로 갈 때 점 $u=-1$ 에서 안장점 $u=1$ 을 지나는 고리까지 커진다. 한 바퀴 동안 $H$ 의 변화는
+이다. $H=v^2/2+u-u^3/3$ 이라 하면 해를 따라 $dH/d\tau=v\thinspace v'+(1-u^2)u'=\delta(\gamma-u)v^2$ 이다. $\delta=0$ 이면 $H$ 가 보존되는 Hamilton 계(Hamiltonian system)이다. $H$ 의 값은 중심 $u=-1$ 에서 $-1+1/3=-2/3$, 안장점 $u=1$ 에서 $1-1/3=2/3$ 이다. 그래서 $u=-1$ 둘레의 닫힌 궤도들은 $h=H$ 가 $-2/3$ 에서 $2/3$ 으로 갈 때 점 $u=-1$ 에서 안장점 $u=1$ 을 지나는 고리까지 커진다.
+
+한 바퀴 동안 $H$ 의 변화는 $dH/d\tau$ 를 적분한 것이다. $du=v\thinspace d\tau$ 이므로 $v^2d\tau=v\thinspace du$ 이고, $\delta$ 가 작으면 궤도를 $\delta=0$ 의 닫힌 궤도로 바꿔도 오차가 $O(\delta^2)$ 이다. 그래서 변화는 다음이다.
 
 $$
-\delta\oint(\gamma-u)v\thinspace du+O(\delta^2)=\delta\bigl(\gamma I_0(h)-I_1(h)\bigr)+O(\delta^2),\qquad I_0=\oint v\thinspace du,\quad I_1=\oint uv\thinspace du
+\begin{aligned}
+&\delta\oint(\gamma-u)v\thinspace du+O(\delta^2)\cr
+&=\delta\bigl(\gamma I_0(h)-I_1(h)\bigr)+O(\delta^2)
+\end{aligned}
 $$
 
-이므로 극한 순환은 $\gamma=I_1(h)/I_0(h)$ 인 궤도 근처에 있다. 닫힌 궤도가 점으로 줄어드는 끝에서 이 비는 $-1$ 로 다가가 Hopf 곡선 $\gamma=-1$ 을 주고, 안장점을 지나는 고리에서는 $-5/7$ 이 되어 셋째 곡선 $\gamma=-5/7$ 을 준다.
+여기서 $I_0=\oint v\thinspace du$, $I_1=\oint uv\thinspace du$ 다. 극한 순환은 $\gamma=I_1(h)/I_0(h)$ 인 궤도 근처에 있다. 이 비는 궤도 위에서 $u$ 를 가중 평균한 값이라, 닫힌 궤도가 점 $u=-1$ 로 줄어드는 끝에서 $-1$ 로 다가가 Hopf 곡선 $\gamma=-1$ 을 준다.
+
+안장점을 지나는 고리 $h=2/3$ 에서는 $v^2=\frac23(u-1)^2(u+2)$ 이고 고리는 $u$ 가 $-2$ 부터 $1$ 까지다. $w=u+2$ 로 두면 $v$ 의 크기가 $\sqrt{2/3}\thinspace(3-w)\sqrt w$ 이고, 위아래 두 가지가 같은 기여를 하므로 비는 다음과 같다.
+
+$$
+\begin{aligned}
+\frac{I_1}{I_0}&=\frac{\int_0^3(w-2)(3-w)\sqrt w\thinspace dw}{\int_0^3(3-w)\sqrt w\thinspace dw}\cr
+&=\frac{-\frac47\cdot 3^{3/2}}{\frac45\cdot 3^{3/2}}=-\frac57
+\end{aligned}
+$$
+
+그래서 셋째 곡선은 $\gamma=-5/7$ 이다.
 
 # 정의
 
@@ -56,7 +81,13 @@ $$
 (x,y,\beta)\mapsto(y,\thinspace\beta_1+\beta_2y+x^2-xy,\thinspace\beta_2-x,\thinspace y-2x)
 $$
 
-변수 순서 $(x,y,\beta_1,\beta_2)$ 에서 그 행렬식은 $2$ 다. 그래서 원점이 Bogdanov–Takens 점이다.
+변수 순서 $(x,y,\beta_1,\beta_2)$ 에서 원점의 미분은 다음 행렬이다.
+
+$$
+\begin{pmatrix}0&1&0&0\cr 0&0&1&0\cr -1&0&0&1\cr -2&1&0&0\end{pmatrix}
+$$
+
+셋째 열로 전개하면 행렬식은 $2$ 다. 그래서 원점이 Bogdanov–Takens 점이다.
 
 # 성질
 
@@ -82,7 +113,7 @@ $s=-1$ 일 때 $\beta$ 평면의 원점에서 다음 세 곡선이 나온다.[^1
 | Hopf 곡선 | $\beta_1=-\beta_2^2$, $\beta_2\lt 0$ | $x_-$ 에서 극한 순환이 생긴다 |
 | 호모클리닉 곡선 | $\beta_1=-\frac{49}{25}\beta_2^2+o(\beta_2^2)$, $\beta_2\lt 0$ | 극한 순환이 안장점의 호모클리닉 궤도가 되어 사라진다 |
 
-평형점 둘이 합쳐지는 첫째 분기를 **안장점 마디점 분기(saddle-node bifurcation)**, 안장점에서 나가 같은 안장점으로 들어오는 궤도를 **호모클리닉 궤도(homoclinic orbit)** 라 한다. 호모클리닉 곡선의 계수 $49/25$ 는 직관 절의 $\gamma=-5/7$ 을 $\beta_2=\gamma\sqrt{-\beta_1}$ 에 넣어 얻는다. Hopf 곡선에서 첫 Lyapunov 계수(first Lyapunov coefficient)는 음수여서 Hopf 분기가 초임계(supercritical)이고, 생긴 극한 순환은 안정하다.
+평형점 둘이 합쳐지는 첫째 분기를 **안장점 마디점 분기(saddle-node bifurcation)**, 안장점에서 나가 같은 안장점으로 들어오는 궤도를 **호모클리닉 궤도(homoclinic orbit)** 라 한다. 호모클리닉 곡선의 계수 $49/25$ 는 직관 절의 축척에서 나온다. $\delta^2=\sqrt{-\beta_1}$ 이므로 $\beta_2=\gamma\sqrt{-\beta_1}$ 이고, $\gamma=-5/7$ 을 넣어 제곱하면 $\beta_2^2=\frac{25}{49}(-\beta_1)$ 이다. Hopf 곡선에서 첫 Lyapunov 계수(first Lyapunov coefficient)는 음수여서 Hopf 분기가 초임계(supercritical)이고, 생긴 극한 순환은 안정하다.
 
 ## 극한 순환의 유일성
 

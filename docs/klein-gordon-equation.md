@@ -8,7 +8,7 @@
 
 용수철이 없는 줄 $u_{tt}=u_{xx}$ 에서 $\cos(kx-\omega t)$ 가 해가 되려면 $\omega=\vert k\vert$ 이다. 모든 파장이 같은 속도 $1$ 로 나아가고, $k=0$ 인 고른 변위는 움직이지 않는다.
 
-각 점을 용수철로 매면 변위 $u$ 에 비례해 되돌리는 힘이 더해져 $u_{tt}=u_{xx}-m^2u$ 가 된다. 같은 꼴을 넣으면 다음이 나온다.
+각 점을 용수철로 매면 변위 $u$ 에 비례해 되돌리는 힘이 더해져 $u_{tt}=u_{xx}-m^2u$ 가 된다. 같은 꼴을 넣으면 $u_{tt}$ 는 $-\omega^2u$, $u_{xx}$ 는 $-k^2u$ 라서 $\omega^2=k^2+m^2$ 이고, 다음이 나온다.
 
 $$
 \omega=\sqrt{k^2+m^2}
@@ -36,7 +36,16 @@ $$
 E=\frac12\int\bigl(u_t^2+\vert\nabla u\vert^2+m^2u^2\bigr)dx
 $$
 
-$E$ 를 미분하고 $\nabla u_t\cdot\nabla u$ 를 부분적분하면 $\int u_t(u_{tt}-\Delta u+m^2u)dx=0$ 이 나온다. 같은 계산을 원뿔 안에서 하면 처음 값이 공 $\vert x\vert\le R$ 밖에서 $0$ 일 때 해가 $\vert x\vert\le R+t$ 밖에서 $0$ 이다. 신호는 파동방정식과 같은 속도 $1$ 보다 빨리 퍼지지 않는다.
+$E$ 를 미분하고 $\nabla u_t\cdot\nabla u$ 를 부분적분해 $-u_t\Delta u$ 로 바꾸면 다음이 나온다.
+
+$$
+\begin{aligned}
+E'&=\int\bigl(u_tu_{tt}+\nabla u\cdot\nabla u_t+m^2uu_t\bigr)dx\cr
+&=\int u_t\bigl(u_{tt}-\Delta u+m^2u\bigr)dx=0
+\end{aligned}
+$$
+
+같은 계산을 원뿔 안에서 하면 처음 값이 공 $\vert x\vert\le R$ 밖에서 $0$ 일 때 해가 $\vert x\vert\le R+t$ 밖에서 $0$ 이다. 신호는 파동방정식과 같은 속도 $1$ 보다 빨리 퍼지지 않는다.
 
 ## 1차원 기본해
 
@@ -54,11 +63,17 @@ $m=0$ 이면 $J_0(0)=1$ 이어서 d'Alembert 공식이 된다. $m\gt 0$ 이면 �
 
 ## 비상대론 극한
 
-$u=e^{-imt}\psi$ 로 두고 넣으면 $\psi_{tt}-2im\psi_t-\Delta\psi=0$ 이다. $m$ 이 크고 $\psi$ 가 천천히 변해 $\psi_{tt}$ 를 무시할 수 있으면 $i\psi_t=-\frac{1}{2m}\Delta\psi$ 가 남고, 이것은 Schrödinger 방정식이다.
+$u=e^{-imt}\psi$ 로 두고 시간으로 두 번 미분하면 다음이다.
+
+$$
+u_{tt}=e^{-imt}\bigl(\psi_{tt}-2im\psi_t-m^2\psi\bigr)
+$$
+
+방정식에 넣으면 $-m^2\psi$ 가 $m^2u$ 와 지워져 $\psi_{tt}-2im\psi_t-\Delta\psi=0$ 이다. $m$ 이 크고 $\psi$ 가 천천히 변해 $\psi_{tt}$ 를 무시할 수 있으면 $i\psi_t=-\frac{1}{2m}\Delta\psi$ 가 남고, 이것은 Schrödinger 방정식이다.
 
 # 활용
 
-- 상대론적 양자역학. 에너지와 운동량의 관계 $E^2=\vert p\vert^2+m^2$ 에서 $E$ 를 $i\partial_t$, $p$ 를 $-i\nabla$ 로 바꾸면 이 방정식이 나온다. Klein, Gordon, Fock 이 1926 년에 제안했고, 스핀이 없는 입자의 장을 적는다[^2].
+- 상대론적 양자역학. 에너지와 운동량의 관계 $E^2=\vert p\vert^2+m^2$ 에서 $E$ 를 $i\partial_t$, $p$ 를 $-i\nabla$ 로 바꾸면 $E^2$ 는 $-\partial_t^2$, $\vert p\vert^2$ 은 $-\Delta$ 가 되어 이 방정식이 나온다. Klein, Gordon, Fock 이 1926 년에 제안했고, 스핀이 없는 입자의 장을 적는다[^2].
 - [sine-Gordon 방정식](sine-gordon-equation.md)의 선형화. sine-Gordon 방정식 $u_{tt}-u_{xx}+\sin u=0$ 에서 $\sin u$ 를 $u$ 로 바꾸면 $m=1$ 인 Klein–Gordon 방정식이다.
 - 비선형 방정식의 장시간 거동. Morawetz 가 처음 시공간 적분 추정을 만든 것은 비선형 Klein–Gordon 방정식의 감쇠를 보이기 위해서였고, 이것이 [Morawetz 추정](morawetz-estimates.md)이다.
 

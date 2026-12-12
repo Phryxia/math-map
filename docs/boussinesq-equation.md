@@ -8,13 +8,25 @@
 
 파동방정식 $u_{tt}=u_{xx}$ 의 해는 d'Alembert 공식으로 $F(x-t)+G(x+t)$ 이고, 처음 혹은 모양을 유지한 두 혹으로 갈라져 속도 $1$ 로 양쪽으로 간다. 실제 물결에서는 KdV 문서의 두 효과, 곧 높은 물이 빨리 가는 효과와 파장마다 속도가 다른 효과가 더해진다.
 
-두 효과를 2계 미분 꼴로 더한 방정식 $u_{tt}-u_{xx}-(3u^2)\_{xx}-u_{xxxx}=0$ 에서 속도 $c$ 로 나아가는 해 $u=\phi(x-ct)$ 를 찾는다. 넣으면 $(c^2-1)\phi''-3(\phi^2)''-\phi''''=0$ 이고, 먼 곳에서 $0$ 인 조건으로 두 번 적분하면 다음이 나온다.
+두 효과를 2계 미분 꼴로 더한 방정식 $u_{tt}-u_{xx}-(3u^2)\_{xx}-u_{xxxx}=0$ 에서 속도 $c$ 로 나아가는 해 $u=\phi(x-ct)$ 를 찾는다. $\xi=x-ct$ 라 하면 $\partial_t$ 는 $-c\thinspace d/d\xi$, $\partial_x$ 는 $d/d\xi$ 가 되므로 넣으면 다음이 된다.
+
+$$
+(c^2-1)\phi''-3(\phi^2)''-\phi''''=0
+$$
+
+모든 항이 무엇의 이계 도함수 꼴이다. 한 번 적분하면 일계 도함수 꼴이 되고, 먼 곳에서 $\phi$ 와 그 도함수가 $0$ 이라 적분상수도 $0$ 이다. 한 번 더 적분하면 $(c^2-1)\phi-3\phi^2-\phi''=0$ 이고, 정리하면 다음이 나온다.
 
 $$
 \phi''=(c^2-1)\phi-3\phi^2
 $$
 
-KdV 고립파의 식에서 속도 $c$ 자리에 $c^2-1$ 이 들어간 꼴이다. 그래서 $\vert c\vert\gt 1$ 이면 $\phi=\frac{c^2-1}{2}\mathrm{sech}^2\bigl(\frac{\sqrt{c^2-1}}{2}\xi\bigr)$ 이 해이고, $c$ 와 $-c$ 가 같은 모양을 준다. $c=\pm2$ 이면 높이 $3/2$ 인 같은 혹이 오른쪽과 왼쪽으로 각각 속도 $2$ 로 나아간다.
+KdV 고립파의 식에서 속도 $c$ 자리에 $c^2-1$ 이 들어간 꼴이다. 그래서 $\vert c\vert\gt 1$ 이면 $\phi=\frac{c^2-1}{2}\mathrm{sech}^2\bigl(\frac{\sqrt{c^2-1}}{2}\xi\bigr)$ 이 해이고, $c$ 와 $-c$ 가 같은 모양을 준다. 확인하려고 $\phi=A\thinspace\mathrm{sech}^2(b\xi)$ 를 두 번 미분하면 다음이다.
+
+$$
+\phi''=4b^2\phi-\frac{6b^2}{A}\phi^2
+$$
+
+위 식과 맞추면 $4b^2=c^2-1$ 이고 $6b^2/A=3$ 이라 $A=2b^2=(c^2-1)/2$ 다. $c=\pm2$ 이면 높이 $3/2$ 인 같은 혹이 오른쪽과 왼쪽으로 각각 속도 $2$ 로 나아간다.
 
 # 정의
 
@@ -30,11 +42,11 @@ $-u_{xxxx}$ 인 쪽을 bad Boussinesq 방정식, $+u_{xxxx}$ 인 쪽을 good Bou
 
 ## 분산 관계와 잘 놓임
 
-선형 부분에 $e^{i(kx-\omega t)}$ 를 넣으면 bad 쪽은 $\omega^2=k^2-k^4$, good 쪽은 $\omega^2=k^2+k^4$ 이다. bad 쪽에서 $\vert k\vert\gt 1$ 이면 $\omega$ 가 허수가 되어 $e^{\vert k\vert\sqrt{k^2-1}\thinspace t}$ 로 자라는 성분이 있고, 짧은 파장의 작은 흔들림이 한없이 빨리 커지므로 초기값 문제가 잘 놓이지 않는다(ill-posed). 물리 유도는 $\vert k\vert$ 가 작은 긴 물결에서만 맞으므로 이 문제는 모형이 쓰이는 범위 밖에서 생긴다. good 쪽은 모든 $k$ 에서 $\omega$ 가 실수다.
+선형 부분에 $e^{i(kx-\omega t)}$ 를 넣으면 $u_{tt}$, $u_{xx}$, $u_{xxxx}$ 가 각각 $-\omega^2$, $-k^2$, $k^4$ 곱하기가 된다. 그래서 bad 쪽은 $-\omega^2+k^2-k^4=0$ 에서 $\omega^2=k^2-k^4$, good 쪽은 $\omega^2=k^2+k^4$ 이다. bad 쪽에서 $\vert k\vert\gt 1$ 이면 $\omega=\pm i\vert k\vert\sqrt{k^2-1}$ 로 허수가 된다. 이때 $e^{-i\omega t}$ 의 크기는 $e^{\pm\vert k\vert\sqrt{k^2-1}\thinspace t}$ 라 자라는 성분이 있고, 짧은 파장의 작은 흔들림이 한없이 빨리 커지므로 초기값 문제가 잘 놓이지 않는다(ill-posed). 물리 유도는 $\vert k\vert$ 가 작은 긴 물결에서만 맞으므로 이 문제는 모형이 쓰이는 범위 밖에서 생긴다. good 쪽은 모든 $k$ 에서 $\omega$ 가 실수다.
 
 ## 고립파
 
-bad 쪽의 고립파는 직관 절의 $\frac{c^2-1}{2}\mathrm{sech}^2\bigl(\frac{\sqrt{c^2-1}}{2}(x-ct)\bigr)$, $\vert c\vert\gt 1$ 이다. good 쪽에서 같은 계산을 하면 $\phi''=(1-c^2)\phi+3\phi^2$ 이 나오고, $\vert c\vert\lt 1$ 에서 아래로 파인 고립파 $-\frac{1-c^2}{2}\mathrm{sech}^2\bigl(\frac{\sqrt{1-c^2}}{2}(x-ct)\bigr)$ 가 해다.
+bad 쪽의 고립파는 직관 절의 $\frac{c^2-1}{2}\mathrm{sech}^2\bigl(\frac{\sqrt{c^2-1}}{2}(x-ct)\bigr)$, $\vert c\vert\gt 1$ 이다. good 쪽에서 같은 계산을 하면 $\phi''''$ 의 부호만 바뀌어 $\phi''=(1-c^2)\phi+3\phi^2$ 이 나온다. 직관 절의 확인 식과 맞추면 $4b^2=1-c^2$ 이고 $-6b^2/A=3$ 이라 $A=-(1-c^2)/2$ 다. 그래서 $\vert c\vert\lt 1$ 에서 아래로 파인 고립파 $-\frac{1-c^2}{2}\mathrm{sech}^2\bigl(\frac{\sqrt{1-c^2}}{2}(x-ct)\bigr)$ 가 해다.
 
 ## KdV 로의 환원
 

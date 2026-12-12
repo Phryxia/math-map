@@ -8,11 +8,20 @@ Wente 부등식은 해의 최댓값을 두 함수의 에너지의 곱으로 누�
 
 # 직관
 
-원판 $B\subset\mathbb R^2$ 위에서 $\Delta\varphi=f$, 경계에서 $\varphi=0$ 인 문제를 본다. $f$ 가 적분 가능하기만 하면 $\varphi$ 는 유계가 아닐 수 있다. 원점 근처에서 $\varphi(x)=\log\log(1/\vert x\vert)$ 는 $\Delta\varphi=-1/(\vert x\vert^2\log^2\vert x\vert)$ 가 적분 가능하지만 원점에서 무한대로 간다.
+원판 $B\subset\mathbb R^2$ 위에서 $\Delta\varphi=f$, 경계에서 $\varphi=0$ 인 문제를 본다. $f$ 가 적분 가능하기만 하면 $\varphi$ 는 유계가 아닐 수 있다. 원점 근처에서 $\varphi(x)=\log\log(1/\vert x\vert)$ 를 보자. $r=\vert x\vert$ 라 하면 $\varphi'(r)=1/(r\log r)$ 이고, 반지름 꼴의 Laplace 연산자 $\varphi''+\varphi'/r$ 를 계산하면 다음이다.
 
-$f$ 가 두 함수 $a,b$ 의 Jacobi 행렬식 $a_xb_y-a_yb_x$ 이면 상황이 다르다. 이 식은 $(ab_y)\_x-(ab_x)\_y$ 로 다시 적히는 발산 꼴이고, 발산이 $0$ 인 장 $(b_y,-b_x)$ 와 기울기 $\nabla a$ 의 내적이다. 그런 내적에서는 $f$ 의 큰 값과 작은 값이 서로 지워져, $\log\log$ 같은 해가 생기지 않는다.
+$$
+\begin{aligned}
+\Delta\varphi&=-\frac{\log r+1}{r^2\log^2r}+\frac{1}{r^2\log r}\cr
+&=-\frac{1}{r^2\log^2r}
+\end{aligned}
+$$
 
-$a=x$, $b=y$ 이면 $f=1$ 이고 $\varphi=(x^2+y^2-1)/4$ 다. 최댓값 $\vert\varphi\vert$ 는 $1/4$ 이고, $\int_B\vert\nabla a\vert^2=\int_B\vert\nabla b\vert^2=\pi$ 다.
+이것은 극좌표 적분 $\int 2\pi\thinspace dr/(r\log^2r)$ 이 $2\pi/\lvert\log r\rvert$ 로 유한해 적분 가능하지만, $\varphi$ 는 원점에서 무한대로 간다.
+
+$f$ 가 두 함수 $a,b$ 의 Jacobi 행렬식 $a_xb_y-a_yb_x$ 이면 상황이 다르다. 이 식은 $(ab_y)\_x-(ab_x)\_y$ 로 다시 적힌다. 곱의 미분으로 풀면 $ab_{yx}$ 와 $ab_{xy}$ 가 지워지고 $a_xb_y-a_yb_x$ 만 남기 때문이다. 그래서 발산 꼴이고, 발산이 $0$ 인 장 $(b_y,-b_x)$ 와 기울기 $\nabla a$ 의 내적이다. 그런 내적에서는 $f$ 의 큰 값과 작은 값이 서로 지워져, $\log\log$ 같은 해가 생기지 않는다.
+
+$a=x$, $b=y$ 이면 $f=1$ 이고 $\varphi=(x^2+y^2-1)/4$ 다. $\Delta\varphi=(2+2)/4=1$ 이고 단위원 위에서 $0$ 이기 때문이다. $\vert\varphi\vert$ 의 최댓값은 원점의 $1/4$ 이고, $\vert\nabla a\vert=\vert\nabla b\vert=1$ 이라 $\int_B\vert\nabla a\vert^2=\int_B\vert\nabla b\vert^2=\pi$ 다.
 
 # 정의
 
@@ -38,7 +47,7 @@ $a,b$ 를 $\mathbb R^2$ 의 $H^1$ 함수로 연장하면 Coifman–Lions–Meyer
 
 ## 최적 상수
 
-원판에서 $\Vert\varphi\Vert\_{L^\infty}\le\tfrac{1}{2\pi}\Vert\nabla a\Vert\_{L^2}\Vert\nabla b\Vert\_{L^2}$ 이고, 상수 $1/(2\pi)$ 는 더 줄일 수 없다[^3]. 직관 절의 예에서 왼쪽은 $1/4$, 오른쪽은 $\pi/(2\pi)=1/2$ 다.
+원판에서 $\Vert\varphi\Vert\_{L^\infty}\le\tfrac{1}{2\pi}\Vert\nabla a\Vert\_{L^2}\Vert\nabla b\Vert\_{L^2}$ 이고, 상수 $1/(2\pi)$ 는 더 줄일 수 없다[^3]. 직관 절의 예에서 왼쪽은 $1/4$ 이다. 오른쪽은 두 $L^2$ 노름이 각각 $\sqrt\pi$ 라 $\pi/(2\pi)=1/2$ 이다.
 
 ## 고차원과 다른 우변
 

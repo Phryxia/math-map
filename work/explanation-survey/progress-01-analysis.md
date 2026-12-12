@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (296/333). 다음 문서: 297 wave-equation. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (306/333). 다음 문서: 307 wirtinger-inequality. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -303,7 +303,17 @@
 | borel-pade | 항의 비, Padé 선형계가 나오는 까닭, e^ζ 의 [1/1] 계수와 오차 차수, 극에서 e^{−Ax} 가 나오는 까닭을 적었다 |
 | painleve-equations | y′=y³ 의 적분, Riccati 해가 P_II 를 만족하는 계산, q=−w′/w 치환, Airy 로 가는 축척, 반대쪽 점근, 유리 해 확인, 극의 계수를 적었다 |
 | resurgence | 계수 점화식 c_n=n!, 동차 해 Ce^{−x}, ζ=1 의 유수와 방향으로 2πi e^{−x} 가 나오는 과정을 적었다 |
-| decoupling-inequality | |S|^6 적분에서 지수 0 항만 남는 까닭, 자명한 상수의 유도, p=6 에서 J(N) 상한, 임계 지수에서 두 식이 같아지는 까닭을 적었다 |
+| decoupling-inequality | S 의 절댓값 6제곱 적분에서 지수 0 항만 남는 까닭, 자명한 상수의 유도, p=6 에서 J(N) 상한, 임계 지수에서 두 식이 같아지는 까닭을 적었다 |
+| wave-equation | 양옆 평균과 이계 도함수의 관계, 특성 좌표로 바꾼 연산자 계산, F=G=f/2 의 근거, d'Alembert 공식 유도, 에너지 미분, Fourier 곱, 변수분리를 적었다 |
+| boussinesq-equation | 진행파 대입과 두 번 적분, sech² 해의 확인 식, 분산 관계의 계산과 자라는 성분, good 쪽 고립파의 계수를 적었다 |
+| klein-gordon-equation | 분산 관계 대입, 에너지 미분, e^{−imt} 대입 계산, 에너지와 운동량을 연산자로 바꾸는 과정을 적었다 |
+| fractional-laplacian | 미분과 Fourier 곱, 1/(1+x²) 의 역변환 계산, 지지 밖 적분, 척도의 근거, 도약 빈도 적분, 조화 확장의 Fourier 근거와 미분을 적었다 |
+| weak-hilbert-sixteenth-problem | H 의 변화율, Green 정리로 바꾼 발산 계산과 ρ²=2h, 극좌표 r′, Green 정리의 L, M 대입을 적었다 |
+| bogdanov-takens-bifurcation | 축척 대입 계산, H 의 변화율과 중심, 안장점의 H 값, Melnikov 적분 유도, 고리에서 I_1/I_0=−5/7 계산, 미분 행렬, 49/25 유도를 적었다 |
+| weierstrass-function | x−y_m 의 값, 평균값 정리 상한, 코사인 덧셈정리와 부호, cos(πδ_m)≥0, α 가 1 보다 작은 까닭, a^N 과 거리의 관계를 적었다 |
+| riemann-nondifferentiable-function | 0 근처에서 합을 적분으로 바꿔 √(πh/2) 가 나오는 계산을 적었다 |
+| takagi-function | 2^n/3 의 소수 부분, T(1/2) 와 T(1/4) 의 항, 할선 가중평균 식, 꼬리 합, 자기 아핀 등식과 대칭의 유도를 적었다 |
+| wente-inequality | log log 해의 Laplace 계산과 적분 가능성, 발산 꼴로 바꾸는 계산, 예의 확인, 최적 상수 예의 노름을 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

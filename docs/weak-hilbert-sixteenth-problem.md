@@ -14,7 +14,7 @@ $$
 
 에서 극한 순환이 몇 개 생기는지 알고 싶다.
 
-해를 따라 $H$ 가 변하는 속도는 $\frac{d}{dt}H=xx'+yy'=\varepsilon(xP+yQ)$ 다. 해가 원 $H=h$ 근처에서 한 바퀴 도는 동안 $H$ 가 변한 양은, $\varepsilon$ 이 작으면 해를 원으로 바꿔 계산해도 오차가 $O(\varepsilon^2)$ 이다. 원 위에서 $dx=-y\thinspace dt$, $dy=x\thinspace dt$ 이므로 $(xP+yQ)\thinspace dt=P\thinspace dy-Q\thinspace dx$ 이고, 한 바퀴 동안의 변화량은
+해를 따라 $H$ 가 변하는 속도는 $\frac{d}{dt}H=xx'+yy'$ 이다. 여기에 방정식을 넣으면 $-xy$ 와 $yx$ 가 지워져 $\varepsilon(xP+yQ)$ 만 남는다. 해가 원 $H=h$ 근처에서 한 바퀴 도는 동안 $H$ 가 변한 양은, $\varepsilon$ 이 작으면 해를 원으로 바꿔 계산해도 오차가 $O(\varepsilon^2)$ 이다. 원 위에서 $dx=-y\thinspace dt$, $dy=x\thinspace dt$ 이므로 $(xP+yQ)\thinspace dt=P\thinspace dy-Q\thinspace dx$ 이고, 한 바퀴 동안의 변화량은
 
 $$
 \Delta(h,\varepsilon)=\varepsilon\oint_{H=h}(P\thinspace dy-Q\thinspace dx)+O(\varepsilon^2)
@@ -22,13 +22,16 @@ $$
 
 이다. 한 바퀴 돌아 $H$ 가 제자리로 오는 해가 닫힌 궤도이므로, 극한 순환은 $\Delta(h,\varepsilon)=0$ 인 $h$ 근처에 있다.
 
-$P=x(a+b(x^2+y^2))$, $Q=y(a+b(x^2+y^2))$ 로 계산한다. [Green 정리](greens-theorem.md)로 원 위의 적분을 원판 위의 $P_x+Q_y=2a+4b(x^2+y^2)$ 의 적분으로 바꾸면, 반지름이 $\rho=\sqrt{2h}$ 인 원판에서
+$P=x(a+b(x^2+y^2))$, $Q=y(a+b(x^2+y^2))$ 로 계산한다. [Green 정리](greens-theorem.md)로 원 위의 적분을 원판 위의 $P_x+Q_y$ 의 적분으로 바꾼다. $r^2=x^2+y^2$ 이라 하면 $P_x=a+br^2+2bx^2$ 이고 $Q_y=a+br^2+2by^2$ 이라 합이 $2a+4br^2$ 이다. 반지름이 $\rho=\sqrt{2h}$ 인 원판에서 적분하면 다음이다.
 
 $$
-\int_0^\rho(2a+4br^2)\thinspace 2\pi r\thinspace dr=2\pi(a\rho^2+b\rho^4)=4\pi h(a+2bh)
+\begin{aligned}
+\int_0^\rho(2a+4br^2)\thinspace 2\pi r\thinspace dr&=2\pi(a\rho^2+b\rho^4)\cr
+&=4\pi h(a+2bh)
+\end{aligned}
 $$
 
-이다. $a$ 와 $b$ 의 부호가 다르면 $h=-a/(2b)$ 에서 영점이 하나 생기고, 실제로 [극좌표](polar-coordinates.md)에서 $r'=\varepsilon r(a+br^2)$ 이므로 원 $r^2=-a/b$ 가 극한 순환이다. 극한 순환을 세는 일이 적분의 영점을 세는 일로 바뀌었고, $P$, $Q$ 의 차수를 고정했을 때 영점이 몇 개까지 가능한지가 이 문제의 물음이다.
+마지막 줄은 $\rho^2=2h$ 를 넣은 것이다. $a$ 와 $b$ 의 부호가 다르면 $h=-a/(2b)$ 에서 영점이 하나 생기고, 실제로 [극좌표](polar-coordinates.md)에서 $r'=(xx'+yy')/r$ 이고 위 계산의 $\varepsilon(xP+yQ)=\varepsilon r^2(a+br^2)$ 을 넣으면 $r'=\varepsilon r(a+br^2)$ 이므로 원 $r^2=-a/b$ 가 극한 순환이다. 극한 순환을 세는 일이 적분의 영점을 세는 일로 바뀌었고, $P$, $Q$ 의 차수를 고정했을 때 영점이 몇 개까지 가능한지가 이 문제의 물음이다.
 
 # 정의
 
@@ -64,7 +67,7 @@ $$
 I(h)=\iint_{D(h)}(P_x+Q_y)\thinspace dx\thinspace dy
 $$
 
-다. 그래서 $I$ 는 섭동의 발산을 등위선 안에서 적분한 값이고, 직관 절의 계산이 이 꼴이다.
+다. Green 정리 $\oint L\thinspace dx+M\thinspace dy=\iint(M_x-L_y)$ 에 $L=-Q$, $M=P$ 를 넣은 것이다. 그래서 $I$ 는 섭동의 발산을 등위선 안에서 적분한 값이고, 직관 절의 계산이 이 꼴이다.
 
 ## Varchenko–Khovanskii 정리
 
