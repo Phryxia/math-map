@@ -8,7 +8,7 @@
 
 은행이 1000 원짜리 토큰에 서명해 고객에게 주고, 고객은 상점에서 토큰을 쓰며, 상점은 은행의 공개키로 서명을 확인한다. 은행이 토큰의 일련번호 $m$ 을 보고 서명하면, 상점에서 돌아온 토큰의 $m$ 으로 누가 어디서 썼는지 알아낸다. 그래서 고객은 $m$ 을 가린 값을 보내 서명을 받는다.
 
-[RSA 암호](rsa-cryptosystem.md)(Rivest–Shamir–Adleman)의 공개키 $(n,e)$ 와 해시 함수 $\mathcal H$ 를 쓴다. 고객은 $n$ 과 서로소인 $r$ 을 무작위로 골라 $m'=\mathcal H(m)\thinspace r^e \bmod n$ 을 보낸다. 은행은 $s'=m'^d=\mathcal H(m)^d\thinspace r \bmod n$ 을 돌려주고, 고객은 $s=s'r^{-1}=\mathcal H(m)^d \bmod n$ 을 계산한다. $s$ 는 $m$ 에 대한 해시 후 RSA 서명이고, 은행이 본 $m'$ 은 $r$ 때문에 $m$ 과 무관한 값이다.
+[RSA 암호](rsa-cryptosystem.md)(Rivest–Shamir–Adleman)의 공개키 $(n,e)$ 와 [해시 함수](cryptographic-hash-functions.md) $\mathcal H$ 를 쓴다. 고객은 $n$ 과 서로소인 $r$ 을 무작위로 골라 $m'=\mathcal H(m)\thinspace r^e \bmod n$ 을 보낸다. 은행은 $s'=m'^d=\mathcal H(m)^d\thinspace r \bmod n$ 을 돌려주고, 고객은 $s=s'r^{-1}=\mathcal H(m)^d \bmod n$ 을 계산한다. $s$ 는 $m$ 에 대한 해시 후 RSA 서명이고, 은행이 본 $m'$ 은 $r$ 때문에 $m$ 과 무관한 값이다.
 
 # 정의
 

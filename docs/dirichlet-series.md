@@ -2,7 +2,7 @@
 
 # 개요
 
-**Dirichlet 급수(Dirichlet series)** 는 수열 $(a_n)$ 의 항에 $n^{-s}$ 를 곱해 더한 급수 $\sum\_{n\ge 1}a_n n^{-s}$ 다. 약수의 개수 $d(n)$ 은 $1,2,2,3,\dots$ 처럼 들쭉날쭉해서, $n\le x$ 까지 더한 값의 크기를 항을 차례로 더해서는 알 수 없다. $d(n)$ 의 Dirichlet 급수는 $\zeta(s)^2$ 이고, 이 함수가 $s=1$ 에서 갖는 이중 극에서 부분합이 $x\log x$ 규모라는 것이 나온다.
+**Dirichlet 급수(Dirichlet series)** 는 수열 $(a_n)$ 의 항에 $n^{-s}$ 를 곱해 더한 급수 $\sum\_{n\ge 1}a_n n^{-s}$ 다. 약수의 개수 $d(n)$ 은 $1,2,2,3,\dots$ 처럼 들쭉날쭉해서, $n\le x$ 까지 더한 값의 크기를 항을 차례로 더해서는 알 수 없다. $d(n)$ 의 Dirichlet 급수는 [Riemann zeta 함수](riemann-zeta.md) $\zeta(s)=\sum\_{n\ge 1}n^{-s}$ 의 제곱 $\zeta(s)^2$ 이고, 이 함수가 $s=1$ 에서 갖는 이중 극에서 부분합이 $x\log x$ 규모라는 것이 나온다.
 
 # 직관
 
@@ -110,7 +110,7 @@ $$
 
 증명의 요지. $y\gt 0$ 에 대해 적분 $\frac{1}{2\pi i}\int\_{c-iT}^{c+iT}\frac{y^{s}}{s}\thinspace ds$ 를 $y\gt 1$ 이면 $1$ 로, $y\lt 1$ 이면 $0$ 으로 근사하고 오차를 잰다. 반원 호를 따라 선을 닫으면 피적분함수의 크기가 $y^{c}/T$ 이고 호의 길이가 $\vert\log y\vert^{-1}$ 규모이므로 오차가 $y^{c}/(T\vert\log y\vert)$ 다. $y$ 가 $1$ 에 가까우면 $\vert\log y\vert$ 가 작아 이 추정이 커지므로, 그 항은 $\vert a_n\vert$ 로 그대로 둔다. $y=x/n$ 을 넣고 $n$ 에 대해 더하면 위 꼴이 나온다.
 
-von Mangoldt 함수 $a_n=\Lambda(n)$ 과 $D(s)=-\zeta'/\zeta(s)$ , $c=1+1/\log x$ 를 넣으면 오차항이 $O(x(\log x)^2/T)$ 로 정리된다. [소수 정리](prime-number-theorem.md)의 명시 공식을 높이 $T$ 에서 자른 판본이 이것이고, $T$ 를 $x$ 의 거듭제곱으로 잡아 영점 합의 꼬리와 균형을 맞춘다.
+$n$ 이 소수 $p$ 의 거듭제곱이면 $\log p$ 이고 아니면 $0$ 인 von Mangoldt 함수(von Mangoldt function) $a_n=\Lambda(n)$ 과 $D(s)=-\zeta'/\zeta(s)$ , $c=1+1/\log x$ 를 넣으면 오차항이 $O(x(\log x)^2/T)$ 로 정리된다. [소수 정리](prime-number-theorem.md)의 명시 공식을 높이 $T$ 에서 자른 판본이 이것이고, $T$ 를 $x$ 의 거듭제곱으로 잡아 영점 합의 꼬리와 균형을 맞춘다.
 
 ## Wiener–Ikehara 정리
 

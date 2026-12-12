@@ -70,7 +70,7 @@ $$
 3^{(F_n-1)/2}\equiv -1\pmod{F_n}
 $$
 
-이를 Pépin 판정(Pépin's test)이라 한다. $F_n$ 이 소수이면 $F_n\equiv 2\pmod 3$ 과 [이차 상호법칙](quadratic-reciprocity.md)으로 $3$ 이 법 $F_n$ 의 제곱잉여가 아니어서 Euler 판정법으로 $-1$ 이 나온다. 역으로 합동이 성립하면 $3$ 의 위수가 $F_n-1$ 이 되어 $F_n$ 이 소수다. [Pocklington 판정](pocklington-criterion.md)에서 $F_n-1=2^{2^n}$ 이 완전히 인수분해된 경우다.
+이를 Pépin 판정(Pépin's test)이라 한다. $F_n$ 이 소수이면 $F_n\equiv 2\pmod 3$ 과 [이차 상호법칙](quadratic-reciprocity.md)으로 $3$ 이 법 $F_n$ 의 제곱잉여가 아니어서 Euler 판정법(Euler's criterion)으로 $-1$ 이 나온다. 역으로 합동이 성립하면 $3$ 의 위수가 $F_n-1$ 이 되어 $F_n$ 이 소수다. [Pocklington 판정](pocklington-criterion.md)에서 $F_n-1=2^{2^n}$ 이 완전히 인수분해된 경우다.
 
 # 활용
 
