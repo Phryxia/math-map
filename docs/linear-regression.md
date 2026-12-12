@@ -229,6 +229,7 @@ $$
 ### 순차 결정
 
 - [문맥 밴딧](contextual-bandits.md)
+- [Longstaff–Schwartz 방법](longstaff-schwartz.md)
 
 ### 예측오차의 평가
 

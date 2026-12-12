@@ -313,6 +313,7 @@ graph TD
 - [Black–Scholes 방정식](black-scholes-equation.md): 복제로 얻는 가격 방정식, 추세를 지우고 변수를 바꾸어 열전도 꼴의 편미분방정식으로 옮기는 풀이
   - [미국형 옵션](american-options.md): 행사 시각을 함께 고르는 가격 문제, 변분 부등식과 행사 경계
     - [반사 후방 확률미분방정식](reflected-bsdes.md): 해가 장애물 아래로 내려가지 않게 경계에 닿을 때만 밀어 올리는 증가 과정을 더한 방정식, Skorokhod 조건, 존재와 유일성, Snell 포락의 연속판인 최적 정지 표현, 장애물 편미분방정식, 미국형 풋에서 행사가의 이자만큼 늘어나는 증가 과정
+    - [Longstaff–Schwartz 방법](longstaff-schwartz.md): 모의한 경로에서 기다린 가치를 현재 상태에 최소제곱 회귀해 행사 시각을 정하는 미국형 옵션의 Monte Carlo 가격, 독립 경로로 얻는 하한, 경로 수와 기저함수 수에 대한 수렴, martingale 쌍대로 얻는 상한
   - [Black 공식](black-formula.md): 선도가격을 기초로 한 유럽형 옵션의 가격, Black–Scholes 공식에서 주가를 할인한 선도가격으로 바꾼 꼴, 선도 측도와 할인채, 캡렛과 스왑션의 가격, Black 내재 변동성의 호가
     - [LIBOR 시장 모형](libor-market-model.md): 기간 금리마다 자기 선도 측도에서 로그정규로 두어 캡렛 가격이 Black 공식과 맞는 금리 모형, 측도를 하나로 맞출 때 생기는 표류, 로그정규가 아닌 스왑 금리와 Rebonato 근사식, 순간 선도금리의 폭발을 피하는 HJM 체계의 특수 사례
   - [Bachelier 모형](bachelier-model.md): 가격이 크기가 일정한 정규 잡음으로 움직이는 모형, 정규분포의 분포함수와 밀도로 쓴 옵션 가격, Black–Scholes 변동성과의 대응 σ_N ≈ σF, 음수 금리에 쓰는 정규 변동성

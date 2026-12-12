@@ -125,5 +125,6 @@ function americanBinomial(S0, u, d, R, n, payoff) {
 ## 더 알아보기
 
 - [반사 후방 확률미분방정식](reflected-bsdes.md)
+- [Longstaff–Schwartz 방법](longstaff-schwartz.md)
 
 #probability #optimization
