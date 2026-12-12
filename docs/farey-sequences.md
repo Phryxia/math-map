@@ -12,7 +12,11 @@ $$
 
 # 직관
 
-위 열에서 이웃한 두 분수의 분자와 분모를 엇갈려 곱해 빼 본다. $\frac14,\frac13$ 에서 $4\cdot 1-1\cdot 3=1$, $\frac25,\frac12$ 에서 $5\cdot 1-2\cdot 2=1$, $\frac35,\frac23$ 에서 $5\cdot 2-3\cdot 3=1$ 이다. 이웃의 간격은 $\frac{c}{d}-\frac ab=\frac{bc-ad}{bd}=\frac1{bd}$ 이 된다.
+위 열에서 이웃한 두 분수의 분자와 분모를 엇갈려 곱해 빼 본다. $\frac14,\frac13$ 에서 $4\cdot 1-1\cdot 3=1$, $\frac25,\frac12$ 에서 $5\cdot 1-2\cdot 2=1$, $\frac35,\frac23$ 에서 $5\cdot 2-3\cdot 3=1$ 이다. 그래서 이웃 $a/b\lt c/d$ 의 간격은 다음과 같이 분모의 곱의 역수다.
+
+$$
+\frac{c}{d}-\frac ab=\frac{bc-ad}{bd}=\frac1{bd}
+$$
 
 $n$ 을 $5$ 에서 $6$ 으로 올리면 $\frac16$ 과 $\frac56$ 이 새로 들어간다. $\frac16$ 은 $\frac01$ 과 $\frac15$ 사이에 들어가고, 분자끼리 분모끼리 더한 $\frac{0+1}{1+5}$ 이다. $\frac56$ 도 $\frac45$ 와 $\frac11$ 사이의 $\frac{4+1}{5+1}$ 이다. 새 분수는 언제나 이웃 두 분수의 분자와 분모를 각각 더해서 나온다.
 

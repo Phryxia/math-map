@@ -70,15 +70,17 @@ Diffie–Hellman 키 교환의 도청자는 $g, g^a, g^b$ 를 보지만 $g^{ab}$
 
 ## 알고리즘의 비교
 
+아래 표의 시간과 공간은 위수가 $N$ 인 순환군에서 군 연산의 횟수와 저장하는 원소의 개수다.
+
 | 알고리즘 | 시간 | 공간 | 적용 범위 |
 | --- | --- | --- | --- |
-| 완전 탐색 | $O(p)$ | $O(1)$ | 모든 군 |
-| [Baby-step giant-step 알고리즘](baby-step-giant-step.md) | $O(\sqrt p)$ | $O(\sqrt p)$ | 모든 군 |
-| [Pollard rho 알고리즘](pollard-rho.md) | $O(\sqrt p)$ | $O(1)$ | 모든 군 |
+| 완전 탐색 | $O(N)$ | $O(1)$ | 모든 군 |
+| [Baby-step giant-step 알고리즘](baby-step-giant-step.md) | $O(\sqrt N)$ | $O(\sqrt N)$ | 모든 군 |
+| [Pollard rho 알고리즘](pollard-rho.md) | $O(\sqrt N)$ | $O(1)$ | 모든 군 |
 | [Pohlig–Hellman 방법](pohlig-hellman.md) | 가장 큰 소인수 $q$ 에 대해 $O(\sqrt q)$ | $O(1)$ | 위수가 매끄러운 군 |
 | [지표 계산법](index-calculus.md) | 준지수 | 준지수 | [유한체](finite-fields.md)의 곱셈군 |
 
-완전 탐색 다음의 두 알고리즘은 직관 절의 표 만들기처럼 시간을 $O(\sqrt p)$ 로 줄인다. 비트 길이 $n$ 에 대해 $2^{n/2}$ 이므로 여전히 지수 시간이고, $n$ 을 두 배로 늘리면 같은 안전성이 회복된다.
+완전 탐색 다음의 두 알고리즘은 직관 절의 표 만들기처럼 시간을 $O(\sqrt N)$ 으로 줄인다. $N$ 의 비트 길이 $n$ 에 대해 $2^{n/2}$ 이므로 여전히 지수 시간이고, $n$ 을 두 배로 늘리면 같은 안전성이 회복된다.
 
 ## 일반 군에서의 하한
 

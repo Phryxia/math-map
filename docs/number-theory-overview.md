@@ -38,7 +38,7 @@ graph TD
 시작 문서: [정수의 합동](modular-arithmetic.md).
 
 - [정수의 합동](modular-arithmetic.md): 정수를 나머지로 분류하는 첫 도구
-  - [Collatz 추측](collatz-conjecture.md): 짝수는 반으로, 홀수는 3n + 1 로 보내면 언제나 1 에 닿는다는 추측, 처음 k 단계의 짝홀을 정하는 법 2ᵏ 의 나머지와 Terras 밀도 정리
+  - [Collatz 추측](collatz-conjecture.md): 짝수는 반으로, 홀수는 3n + 1 로 보내기를 되풀이하면 언제나 1 이 된다는 추측, 처음 k 단계의 짝홀을 정하는 법 2ᵏ 의 나머지와 Terras 밀도 정리
 - [유클리드 알고리즘](euclidean-algorithm.md): 최대공약수와 Bézout 항등식
   - [Frobenius 동전 문제](frobenius-coin-problem.md): 두 액면으로 낼 수 없는 가장 큰 금액 ab − a − b, 틈의 대칭성과 수치 반군
   - [이집트 분수](egyptian-fractions.md): 서로 다른 단위분수의 합으로 쓴 분수, 분자가 줄어 끝나는 [탐욕 알고리즘](greedy-algorithms.md), Sylvester 수열과 Erdős–Straus 추측
@@ -91,7 +91,7 @@ graph TD
 - [타원곡선](elliptic-curves.md): 세제곱 곡선 위의 점이 이루는 아벨군과 그 군에서의 이산로그
 - [Pollard p − 1 방법](pollard-p-minus-1.md): 작은 소수들의 곱 k 로 aᵏ − 1 과 n 의 최대공약수를 구해 p − 1 이 매끄러운 소인수 p 를 찾는다. 둘째 단계와 강한 소수
   - [Williams p + 1 방법](williams-p-plus-1.md): 판별식이 비잉여인 Lucas 수열 Vₖ − 2 와 n 의 최대공약수로 p + 1 이 매끄러운 소인수 p 를 찾는다
-- [타원곡선 인수분해](elliptic-curve-factorization.md): 법 n 의 곡선에서 스칼라 곱의 나눗셈이 실패하는 자리로 인수를 찾는다. 시간이 가장 작은 소인수의 크기로 정해진다
+- [타원곡선 인수분해](elliptic-curve-factorization.md): 법 n 의 곡선에서 스칼라 곱을 계산하다 법 n 의 역원이 없어 나눗셈이 실패하면 그 분모와 n 의 최대공약수로 인수를 찾는다. 시간이 가장 작은 소인수의 크기로 정해진다
   - [타원곡선 소수 증명](elliptic-curve-primality-proving.md): 점 개수가 큰 소수로 나누어지는 곡선을 찾아 n 의 소수성을 더 작은 소수의 소수성으로 줄이는 증명서
 
 ## 연분수와 Diophantine 근사
@@ -145,7 +145,7 @@ graph TD
 
 먼저 읽을 갈래: p 진수와 이차형식. 먼저 읽을 것: [대수군](algebraic-groups.md)(추상대수 개관). 시작 문서: [Dedekind 정역](dedekind-domains.md).
 
-- [Dedekind 정역](dedekind-domains.md): 원소의 소인수분해가 깨진 자리에서 아이디얼의 분해가 유일해지는 정역
+- [Dedekind 정역](dedekind-domains.md): 원소의 소인수분해가 유일하지 않아도 아이디얼은 소 아이디얼의 곱으로 유일하게 분해되는 정역
 - [대수적 수체](algebraic-number-fields.md): 유리수체의 유한 확대와 그 정수환, 판별식과 소수의 분해
   - [수체 체](number-field-sieve.md): 정수와 대수적 정수의 환에서 동시에 제곱을 모아 인수를 찾는다. 매끄러워야 하는 수가 작아져 기대 시간 $L_n\lbrack 1/3,(64/9)^{1/3}\rbrack$
 - [원분체](cyclotomic-fields.md): 1 의 거듭제곱근을 붙인 체의 Galois 군 (ℤ/n)ˣ, 나머지로 정해지는 소수 분해, Kronecker–Weber 정리와 정칙 소수
@@ -308,7 +308,7 @@ graph TD
 
 - [Galois 표현](galois-representations.md): 절대 Galois 군의 연속 표현과 기하에서 오는 그 예
   - [대수적 K 이론](algebraic-k-theory.md): Quillen–Lichtenbaum 정리가 수체의 $K$ 군을 에탈 코호몰로지로 계산한다
-  - [Eichler–Shimura 관계](eichler-shimura.md): 모듈러 곡선 위에서 Hecke 작용소가 Frobenius 와 그 쌍대의 합으로 적히는 등식. 고유형식에서 2 차원 Galois 표현을 만드는 자리
+  - [Eichler–Shimura 관계](eichler-shimura.md): 모듈러 곡선 위에서 Hecke 작용소가 Frobenius 와 그 쌍대의 합으로 적히는 등식. 이 등식으로 고유형식에서 2 차원 Galois 표현을 만든다
   - [Dwork 의 유리성 정리](dwork-rationality.md): 유한체 위 다양체의 zeta 함수가 유리함수라는 $p$ 진 증명
     - [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md): Frobenius 고윳값의 절댓값을 확정하는 Riemann 가설 부분
       - [Weil 지표합 한계](weil-character-sum-bound.md): 다항식의 값에 곱셈 지표를 넣은 합이 (d−1)√q 이하라는 부등식, y² = x³ + x 의 p = 5 점 세기와 합 −2, 곡선 yᵐ = f(x) 의 제타 함수로 하는 증명, 이차식의 합 −(a/p), Hasse 한계, 가법 지표의 합, Stepanov 의 초등적 증명
@@ -369,6 +369,7 @@ graph TD
 - [쌍선형 암호](pairing-based-cryptography.md): Weil 쌍과 Tate 쌍을 쓰는 암호 구성과 그 안전성 가정
 - [초특이 동종사상 그래프](supersingular-isogeny-graphs.md): 초특이 곡선을 정점으로 하는 확장자 그래프와 동종사상 기반 암호
   - [Deuring 대응](deuring-correspondence.md): 초특이 곡선의 자기준동형환과 사원수 대수의 아이디얼의 대응
+
 # 연관 문서
 
 ## 선수지식

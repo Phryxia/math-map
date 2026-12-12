@@ -75,7 +75,9 @@ $\bmod 6$ 에서 $2 \cdot 2 \equiv 2 \cdot 5$ 이지만 $2 \not\equiv 5$ 다. $d
 
 ## 빠른 거듭제곱
 
-지수를 이진 전개하면 곱셈 횟수가 $O(\log e)$ 이고, 매 단계 나머지를 취하므로 중간값이 $m^2$ 를 넘지 않는다.
+양의 정수 $e$ 에 대해 $a^e \bmod m$ 을 구할 때 $a$ 를 $e-1$ 번 곱하지 않는다. $a, a^2, a^4, a^8, \dots$ 를 앞의 값을 제곱해 차례로 구하고, $e$ 를 이진수로 썼을 때 자릿수가 $1$ 인 항만 곱한다. 제곱과 곱셈은 각각 $e$ 의 이진 자릿수 개수 이하, 곧 $O(\log e)$ 번이다. 매 단계 법 $m$ 의 나머지로 줄이므로 곱하는 두 수는 $m$ 보다 작고 중간값은 $m^2$ 를 넘지 않는다.
+
+예로 $3^{13} \bmod 7$ 을 구한다. $13=8+4+1$ 이고 법 $7$ 에서 $3^1\equiv 3$, $3^2\equiv 2$, $3^4\equiv 4$, $3^8\equiv 2$ 이므로 $3^{13}\equiv 2\cdot 4\cdot 3=24\equiv 3$ 이다.
 
 Fermat 소수판정, [RSA](rsa-cryptosystem.md)(Rivest–Shamir–Adleman)의 암복호화, [이산로그](discrete-logarithm.md) 기반 프로토콜이 이 절차로 계산된다.
 
@@ -93,7 +95,7 @@ $$
 \varphi(m)=m\prod_{p\mid m}\left(1-\frac1p\right)
 $$
 
-이다. $\varphi(12)=12\cdot\frac12\cdot\frac23=4$ 다. 법이 소수 $p$ 면 $0$ 이 아닌 모든 원소가 가역이므로 $\mathbb{Z}/p\mathbb{Z}$ 는 체이고 $(\mathbb{Z}/p\mathbb{Z})^\times$ 는 크기 $p-1$ 의 순환군이다. 체 $\mathbb Z/p\mathbb Z$ 는 [유한체](finite-fields.md)의 첫 예다.
+이다. $12$ 의 소인수는 $2$ 와 $3$ 이므로 $\varphi(12)$ 는 $12$ 에 $1/2$ 과 $2/3$ 을 곱한 $4$ 이고, 실제로 $12$ 와 서로소인 나머지는 $1, 5, 7, 11$ 넷이다. 법이 소수 $p$ 면 $0$ 이 아닌 모든 원소가 가역이므로 $\mathbb{Z}/p\mathbb{Z}$ 는 체이고 $(\mathbb{Z}/p\mathbb{Z})^\times$ 는 크기 $p-1$ 의 순환군이다. 체 $\mathbb Z/p\mathbb Z$ 는 [유한체](finite-fields.md)의 첫 예다.
 
 # 활용
 

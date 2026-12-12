@@ -80,13 +80,13 @@ Lamé 정리(Lamé's theorem)에 따르면 작은 쪽 수의 십진 자릿수를
 
 ## 일차 Diophantus 방정식
 
-일차 Diophantus 방정식(linear Diophantine equation) $ax+by=c$ 가 정수해를 갖는 것과 $\gcd(a,b)\mid c$ 인 것은 동치다. 해가 있으면 Bézout 계수를 $c/g$ 배해 특수해를 얻고, 일반해는
+$g=\gcd(a,b)$ 라 하자. 일차 Diophantus 방정식(linear Diophantine equation) $ax+by=c$ 가 정수해를 갖는 것과 $g\mid c$ 인 것은 동치다. 해가 있으면 Bézout 계수 $s,t$ 를 $c/g$ 배한 $x\_0=sc/g$, $y\_0=tc/g$ 가 해 하나이고, 모든 해는 다음과 같다.
 
 $$
 x=x_0+\frac bg k,\qquad y=y_0-\frac ag k,\qquad k\in\mathbb{Z}
 $$
 
-다. $g=\gcd(a,b)$ 다. 동전 문제, 격자점 문제, 주기가 다른 두 사건이 겹치는 시점 계산이 이 형태로 환원된다.
+예로 $1071x+462y=42$ 는 $g=21$ 이 $42$ 를 나누므로 해가 있고, 직관 절의 $s=-3$, $t=7$ 을 두 배한 $x\_0=-6$, $y\_0=14$ 가 해다. 동전 문제, 격자점 문제, 주기가 다른 두 사건이 겹치는 시점 계산이 이 형태로 환원된다.
 
 ## Euclid 보조정리
 

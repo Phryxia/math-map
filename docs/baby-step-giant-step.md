@@ -18,7 +18,7 @@
 
 ## 알고리즘
 
-Baby-step giant-step 알고리즘은 다음 절차다. D. Shanks 가 1971 년에 류수 계산을 위해 제안했다[^1]. 입력은 원소 $g$, $h$ 와 $g$ 의 위수의 상한 $N$ 이다.
+Baby-step giant-step 알고리즘은 다음 절차다. D. Shanks 가 1971 년에 이차체의 류수(class number) 계산을 위해 제안했다[^1]. 입력은 원소 $g$, $h$ 와 $g$ 의 위수의 상한 $N$ 이다.
 
 1. $m=\lceil\sqrt N\rceil$ 로 둔다.
 2. 아기 걸음(baby step). $j=0,1,\dots,m-1$ 에 대해 $(g^j,j)$ 를 [해시 테이블](hash-tables.md)에 넣는다.
