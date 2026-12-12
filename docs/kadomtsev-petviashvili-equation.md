@@ -8,7 +8,16 @@
 
 KdV 의 고립파 $2\thinspace\mathrm{sech}^2(x-4t)$ 는 $y$ 축과 나란한 파면을 가진 물결로 볼 수 있다. 이 물결을 조금 기울여 파면을 $x+py=\text{일정}$ 으로 놓은 $u=\phi(x+py-ct)$ 를 생각한다. KdV 는 $y$ 를 모르므로 이 물결이 기울어진 만큼 느려진다는 것을 적지 못한다.
 
-얕은 물의 물결 속도는 파면에 수직인 방향으로 재야 한다. 파면이 기울면 $x$ 방향으로 잰 속도에 $p^2$ 에 비례하는 보정이 붙고, KP 방정식은 이 보정을 $u_{yy}$ 항으로 적는다. 위 꼴을 KP 방정식에 넣으면 KdV 의 고립파 식에서 속도 $c$ 가 $c-3p^2$ 으로 바뀐 식이 나온다. 그래서 $c-3p^2=4$ 이면 $2\thinspace\mathrm{sech}^2(x+py-(4+3p^2)t)$ 가 해이고, 기울어진 고립파가 $x$ 축을 따라 속도 $4+3p^2$ 으로 지나간다.
+얕은 물의 물결 속도는 파면에 수직인 방향으로 재야 한다. 파면이 기울면 $x$ 방향으로 잰 속도에 $p^2$ 에 비례하는 보정이 붙고, KP 방정식은 이 보정을 $u_{yy}$ 항으로 적는다. 위 꼴을 정의 절의 KP 방정식($\lambda=1$)에 넣는다. $\xi=x+py-ct$ 로 두면 $u_t=-c\phi'$, $u_x=\phi'$, $u_{yy}=p^2\phi''$ 이다.
+
+$$
+\begin{aligned}
+(-c\phi'+6\phi\phi'+\phi''')'+3p^2\phi''&=0\cr
+-(c-3p^2)\phi'+6\phi\phi'+\phi'''&=0
+\end{aligned}
+$$
+
+둘째 줄은 첫째 줄을 한 번 적분하고 먼 곳에서 $0$ 이라는 조건으로 상수를 $0$ 으로 둔 것이다. KdV 의 고립파 식에서 속도 $c$ 가 $c-3p^2$ 으로 바뀐 식이다. 그래서 $c-3p^2=4$ 이면 $2\thinspace\mathrm{sech}^2(x+py-(4+3p^2)t)$ 가 해이고, 기울어진 고립파가 $x$ 축을 따라 속도 $4+3p^2$ 으로 지나간다.
 
 # 정의
 
@@ -24,17 +33,21 @@ $\lambda=1$ 이면 KP-II, $\lambda=-1$ 이면 KP-I 이라 한다. 얕은 물에�
 
 ## 분산 관계
 
-선형 부분 $(u_t+u_{xxx})\_x+3\lambda u_{yy}=0$ 에 $e^{i(kx+ly-\omega t)}$ 를 넣으면 다음이 나온다.
+선형 부분 $(u_t+u_{xxx})\_x+3\lambda u_{yy}=0$ 에 $e^{i(kx+ly-\omega t)}$ 를 넣는다. $\partial_t$ 는 $-i\omega$, $\partial_x$ 는 $ik$, $\partial_y$ 는 $il$ 을 곱하는 것이 되므로 다음이 나온다.
 
 $$
-\omega=-k^3+\frac{3\lambda l^2}{k}
+\begin{aligned}
+ik\bigl(-i\omega+(ik)^3\bigr)+3\lambda(il)^2&=0\cr
+k\omega+k^4-3\lambda l^2&=0\cr
+\omega&=-k^3+\frac{3\lambda l^2}{k}
+\end{aligned}
 $$
 
 $l=0$ 이면 KdV 의 $\omega=-k^3$ 이다. $l^2/k$ 항은 $k$ 가 작을 때 커지므로 방정식이 다루는 것은 $l$ 이 $k$ 보다 훨씬 작은 물결, 곧 거의 $x$ 방향으로 나아가는 물결이다.
 
 ## 선 고립파
 
-직관 절의 계산을 일반화하면 $p\in\mathbb R$ 와 $c\gt 3\lambda p^2$ 에 대해 다음이 해다.
+직관 절의 계산을 $\lambda$ 가 있는 채로 하면 KdV 의 고립파 식에서 속도가 $c-3\lambda p^2$ 으로 바뀐다. KdV 의 고립파는 속도가 양수일 때 있으므로, $p\in\mathbb R$ 와 $c\gt 3\lambda p^2$ 에 대해 다음이 해다.
 
 $$
 u(x,y,t)=\frac{c-3\lambda p^2}{2}\thinspace\mathrm{sech}^2\Bigl(\frac{\sqrt{c-3\lambda p^2}}{2}(x+py-ct)\Bigr)

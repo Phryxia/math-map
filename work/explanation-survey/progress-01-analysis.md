@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (266/333). 다음 문서: 267 solitons. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (276/333). 다음 문서: 277 viscosity-solutions. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -274,6 +274,16 @@
 | schrodinger-equation | 열방정식에서 s=it 로 바꾸는 근거와 절댓값 계산, 바닥 상태 검산, 확률 보존의 켤레선형 단계를 적었다 |
 | uncertainty-principle | 예의 분산이 정규분포에서 나옴을 밝히고, 평행이동과 변조의 뜻, 부분적분 단계를 적었다 |
 | noether-theorem | 합 규약, 회전의 생성자 계산, 증명의 곱의 미분 단계, 에너지 보존의 근거를 적었다 |
+| solitons | 고립파 식을 두 번 적분하는 단계와 sech² 해의 확인, Hirota 꼴의 로그 미분 계산을 적었다 |
+| korteweg-de-vries-equation | 앞면이 서는 시각의 미분과 최댓값 계산, 고립파 적분, 보존량의 부분적분 단계, Miura 변환이 KdV 해를 주는 까닭을 적었다 |
+| kadomtsev-petviashvili-equation | 기울어진 고립파를 넣어 속도가 바뀌는 계산, 분산 관계 대입 단계, 선 고립파 조건의 근거를 적었다 |
+| kdv-hierarchy | 제곱근의 계수를 정하는 계산, k=0 교환자, k=1 교환자의 차수별 계수를 적었다 |
+| kp-hierarchy | B₂ 의 2u₂ 가 나오는 교차항, tau 함수 예에서 e^{2θ} 항이 지워지는 것과 괄호가 0 이 되는 전개를 적었다 |
+| modified-korteweg-de-vries-equation | 고립파 식의 두 번 적분과 sech 해의 확인, v 를 iv 로 바꿀 때 부호가 바뀌는 까닭을 적었다 |
+| nonlinear-schrodinger-equation | 정상해 대입과 sech 해의 미분, Galilei 변환 확인, 질량 보존 계산, 척도 변환의 각 적분을 적었다 |
+| morawetz-estimates | 바깥 방향 운동량의 적분과 증가율 계산, 항등식을 줄 나눔, 3차원 대입 단계와 C_p 가 나오는 과정을 적었다 |
+| sine-gordon-equation | kink 의 변수 분리 적분, 빛원뿔 좌표 계산, 증명 요지의 미분 단계, Bäcklund 변환의 kink 와 속도를 적었다 |
+| viete-product | 반각 공식의 근거, 배각 공식을 거듭 쓰는 단계, 남은 인수의 극한을 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

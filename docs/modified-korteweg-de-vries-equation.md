@@ -10,13 +10,22 @@ KdV $u_t+6uu_x+u_{xxx}=0$ 에서 모양을 유지하며 속도 $c$ 로 나아가
 
 KdV 의 해 $u$ 에 대해 $-u$ 는 $u_t-6uu_x+u_{xxx}=0$ 의 해다. $uu_x$ 가 $u$ 의 2차 식이므로 비선형 항의 부호가 바뀐다. 3차 식 $v^2v_x$ 로 바꾼 $v_t+6v^2v_x+v_{xxx}=0$ 은 $v$ 를 $-v$ 로 바꾸어도 그대로이므로, 솟은 해가 있으면 같은 모양으로 파인 해가 있다.
 
-이 방정식에서 고립파를 찾으면 두 번 적분해 다음이 나온다.
+이 방정식에 $v=\phi(\xi)$, $\xi=x-ct$ 를 넣으면 $-c\phi'+6\phi^2\phi'+\phi'''=0$ 이다. 먼 곳에서 $\phi$ 와 도함수가 $0$ 이라는 조건으로 상수를 $0$ 으로 두며 한 번 적분하고, $\phi'$ 를 곱해 다시 적분한다.
+
+$$
+\begin{aligned}
+-c\phi+2\phi^3+\phi''&=0\cr
+-\frac c2\phi^2+\frac12\phi^4+\frac12(\phi')^2&=0
+\end{aligned}
+$$
+
+정리하면 다음이 나온다.
 
 $$
 (\phi')^2=c\phi^2-\phi^4
 $$
 
-우변은 $\phi$ 의 부호와 무관하고, 해는 $\phi=\pm\sqrt c\thinspace\mathrm{sech}(\sqrt c\thinspace\xi)$ 다. $c=1$ 이면 $\mathrm{sech}(x-t)$ 와 $-\mathrm{sech}(x-t)$ 가 둘 다 속도 $1$ 로 나아간다.
+우변은 $\phi$ 의 부호와 무관하고, 해는 $\phi=\pm\sqrt c\thinspace\mathrm{sech}(\sqrt c\thinspace\xi)$ 다. $s=\mathrm{sech}(\sqrt c\thinspace\xi)$, $\tau=\tanh(\sqrt c\thinspace\xi)$ 로 두면 $(\phi')^2=c^2s^2\tau^2$ 이고 $c\phi^2-\phi^4=c^2s^2(1-s^2)$ 이다. $1-s^2=\tau^2$ 이므로 두 값이 같다. $c=1$ 이면 $\mathrm{sech}(x-t)$ 와 $-\mathrm{sech}(x-t)$ 가 둘 다 속도 $1$ 로 나아간다.
 
 # 정의
 
@@ -29,7 +38,7 @@ v_t-6v^2v_x+v_{xxx}&=0
 \end{aligned}
 $$
 
-$v$ 를 $iv$ 로 바꾸면 한쪽이 다른 쪽으로 바뀌므로 실수해의 성질은 다르다. 직관 절의 $\pm\mathrm{sech}(x-t)$ 는 집속형 방정식의 해다. 발산형 방정식에서 고립파의 식은 $(\phi')^2=c\phi^2+\phi^4$ 이고, $c\gt 0$ 이면 우변이 $\phi\ne 0$ 에서 양수, $c\lt 0$ 이면 $\phi$ 가 작을 때 음수이므로 고립파가 없다.
+$v$ 를 $iv$ 로 바꾸면 $(iv)^2=-v^2$ 이므로 비선형 항의 부호만 뒤집히고, 전체를 $i$ 로 나누면 한쪽이 다른 쪽이 된다. 실수해가 허수해로 가므로 실수해의 성질은 다르다. 직관 절의 $\pm\mathrm{sech}(x-t)$ 는 집속형 방정식의 해다. 발산형 방정식에서 고립파의 식은 $(\phi')^2=c\phi^2+\phi^4$ 이고, $c\gt 0$ 이면 우변이 $\phi\ne 0$ 에서 양수, $c\lt 0$ 이면 $\phi$ 가 작을 때 음수이므로 고립파가 없다.
 
 # 성질
 

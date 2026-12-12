@@ -10,7 +10,13 @@
 
 높은 물이 빨리 가는 효과만 적으면 $u_t+6uu_x=0$ 이다. [Burgers 방정식](burgers-equation.md)과 같은 꼴이어서 높이 $u$ 는 속도 $6u$ 로 실려 가고, 처음 $x_0$ 에 있던 높이는 시각 $t$ 에 $x_0+12\thinspace\mathrm{sech}^2x_0\cdot t$ 에 있다.
 
-앞면에서는 뒤쪽 점이 앞쪽 점을 따라잡는다. $x_0$ 근처 두 점의 간격은 시각 $t$ 에 처음 간격의 $1-24\thinspace\mathrm{sech}^2x_0\tanh x_0\cdot t$ 배이고, 이 값이 처음 $0$ 이 되는 시각에 앞면이 세로로 선다. $\mathrm{sech}^2x_0\tanh x_0$ 의 최댓값은 $\tanh x_0=1/\sqrt3$ 에서 $2/(3\sqrt3)$ 이므로 그 시각은 $t=\sqrt3/16\approx 0.108$ 이다.
+앞면에서는 뒤쪽 점이 앞쪽 점을 따라잡는다. 처음 $x_0$ 에 있던 높이의 위치 $X(x_0,t)=x_0+12\thinspace\mathrm{sech}^2x_0\cdot t$ 를 $x_0$ 로 미분하면 $x_0$ 근처 두 점의 간격이 처음 간격의 몇 배가 되는지 나온다. $(\mathrm{sech}^2x_0)'=-2\thinspace\mathrm{sech}^2x_0\tanh x_0$ 이므로
+
+$$
+\frac{\partial X}{\partial x_0}=1-24\thinspace\mathrm{sech}^2x_0\tanh x_0\cdot t
+$$
+
+이고, 이 값이 처음 $0$ 이 되는 시각에 앞면이 세로로 선다. 그 시각은 $\mathrm{sech}^2x_0\tanh x_0$ 가 가장 큰 점에서 온다. $\tau=\tanh x_0$ 로 두면 이 값은 $(1-\tau^2)\tau$ 이고, 도함수 $1-3\tau^2$ 이 $0$ 인 $\tau=1/\sqrt3$ 에서 최댓값 $2/(3\sqrt3)$ 이다. 따라서 $24\cdot 2/(3\sqrt3)\cdot t=1$ 에서 $t=\sqrt3/16\approx 0.108$ 이다.
 
 파장마다 속도가 다른 효과만 적으면 $u_t+u_{xxx}=0$ 이다. $e^{i(kx-\omega t)}$ 를 넣으면 $\omega=-k^3$ 이 나와 파수 $k$ 인 성분은 속도 $-k^2$ 로 움직인다. 혹은 여러 파수의 성분을 겹친 것이므로 성분들이 서로 다른 속도로 흩어지고, 꼭대기가 낮아지며 왼쪽에 잔물결이 남는다.
 
@@ -44,7 +50,16 @@ $$
 
 ## 고립파
 
-모양을 바꾸지 않고 속도 $c\gt 0$ 로 나아가는 해 $u=\phi(x-ct)$ 를 찾는다. 방정식에 넣으면 $-c\phi'+6\phi\phi'+\phi'''=0$ 이고, 먼 곳에서 $\phi$ 와 도함수가 $0$ 이라는 조건으로 두 번 적분하면 $(\phi')^2=c\phi^2-2\phi^3$ 이다. 이 [상미분방정식](ordinary-differential-equations.md)의 해는 다음과 같다.
+모양을 바꾸지 않고 속도 $c\gt 0$ 로 나아가는 해 $u=\phi(x-ct)$ 를 찾는다. 방정식에 넣으면 $-c\phi'+6\phi\phi'+\phi'''=0$ 이다. 먼 곳에서 $\phi$ 와 도함수가 $0$ 이라는 조건으로 적분상수를 $0$ 으로 두며 두 번 적분한다. 둘째 적분은 양변에 $\phi'$ 를 곱한 뒤 한다.
+
+$$
+\begin{aligned}
+-c\phi+3\phi^2+\phi''&=0\cr
+-\frac c2\phi^2+\phi^3+\frac12(\phi')^2&=0
+\end{aligned}
+$$
+
+정리하면 $(\phi')^2=c\phi^2-2\phi^3$ 이다. 이 [상미분방정식](ordinary-differential-equations.md)의 해는 다음과 같다.
 
 $$
 u(x,t)=\frac c2\thinspace\mathrm{sech}^2\Bigl(\frac{\sqrt c}{2}(x-ct-x_0)\Bigr)
@@ -60,12 +75,23 @@ $$
 I_1=\int u\thinspace dx,\qquad I_2=\int u^2\thinspace dx,\qquad I_3=\int\Bigl(u^3-\frac12u_x^2\Bigr)dx
 $$
 
-$I_1$ 은 $u_t$ 가 $x$ 에 대한 도함수이므로 보존된다. $I_2$ 와 $I_3$ 은 부분적분으로 다음이 나온다.
+$I_1$ 은 $u_t$ 가 $x$ 에 대한 도함수이므로 보존된다. $I_2$ 와 $I_3$ 은 부분적분으로 확인한다. $g=3u^2+u_{xx}$ 로 두면 $u_t=-g_x$ 이고, 경계항은 먼 곳에서 $0$ 이다. $I_2$ 는 부분적분 한 번으로 $u_x$ 가 $g$ 에 붙는다.
 
 $$
 \begin{aligned}
-\frac{d}{dt}\int\frac12u^2\thinspace dx&=-\int u(3u^2+u_{xx})\_x\thinspace dx=\int\Bigl(u^3+\frac12u_x^2\Bigr)\_x\thinspace dx=0\cr
-\frac{d}{dt}I_3&=\int(3u^2+u_{xx})u_t\thinspace dx=-\int(3u^2+u_{xx})(3u^2+u_{xx})\_x\thinspace dx=0
+\frac{d}{dt}\int\frac12u^2\thinspace dx&=-\int ug_x\thinspace dx\cr
+&=\int u_x(3u^2+u_{xx})\thinspace dx\cr
+&=\int\Bigl(u^3+\frac12u_x^2\Bigr)\_x\thinspace dx=0
+\end{aligned}
+$$
+
+$I_3$ 은 $u_xu_{xt}$ 항을 부분적분해 $u_{xx}u_t$ 로 바꾸면 피적분함수가 $gu_t$ 가 된다.
+
+$$
+\begin{aligned}
+\frac{d}{dt}I_3&=\int(3u^2u_t-u_xu_{xt})\thinspace dx\cr
+&=\int(3u^2+u_{xx})u_t\thinspace dx\cr
+&=-\int gg_x\thinspace dx=-\int\Bigl(\frac12g^2\Bigr)\_x\thinspace dx=0
 \end{aligned}
 $$
 
@@ -81,7 +107,9 @@ $$
 w_t-6ww_x+w_{xxx}=(2v+\partial_x)(v_t-6v^2v_x+v_{xxx}),\qquad w=v^2+v_x
 $$
 
-$v=\psi_x/\psi$ 로 두면 $v^2+v_x=\psi_{xx}/\psi$ 이므로 Miura 변환은 $-\psi_{xx}-u\psi=0$ 이 된다. 퍼텐셜이 $-u$ 이고 에너지가 $0$ 인, 시간에 무관한 [Schrödinger 방정식](schrodinger-equation.md)이다. Gardner, Greene, Kruskal, Miura 는 연산자 $-\partial_x^2-u$ 의 고윳값이 KdV 흐름에서 변하지 않음을 보였고, 이 사실로 역산란 변환을 만들었다[^5]. Lax 는 같은 사실을 [Lax 쌍](lax-pairs.md)으로 적었다.
+$v$ 가 mKdV 를 만족하면 우변이 $0$ 이므로 $w$ 는 $w_t-6ww_x+w_{xxx}=0$ 을 만족한다. $u=-w$ 를 KdV 의 좌변에 넣으면 $w$ 에 대한 이 식 좌변의 $-1$ 배가 되어 $0$ 이므로, $u$ 는 KdV 를 만족한다.
+
+$v=\psi_x/\psi$ 로 두면 $v_x=\psi_{xx}/\psi-\psi_x^2/\psi^2$ 이고, $v^2$ 이 둘째 항을 지워 $v^2+v_x=\psi_{xx}/\psi$ 가 된다. 그래서 Miura 변환은 $-\psi_{xx}-u\psi=0$ 이 된다. 퍼텐셜이 $-u$ 이고 에너지가 $0$ 인, 시간에 무관한 [Schrödinger 방정식](schrodinger-equation.md)이다. Gardner, Greene, Kruskal, Miura 는 연산자 $-\partial_x^2-u$ 의 고윳값이 KdV 흐름에서 변하지 않음을 보였고, 이 사실로 역산란 변환을 만들었다[^5]. Lax 는 같은 사실을 [Lax 쌍](lax-pairs.md)으로 적었다.
 
 ## 솔리톤으로 갈라짐
 

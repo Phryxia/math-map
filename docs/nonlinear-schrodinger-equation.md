@@ -14,7 +14,23 @@ $$
 i\psi_t+\psi_{xx}+2\vert\psi\vert^2\psi=0
 $$
 
-모양이 변하지 않는 해 $\psi=\varphi(x)e^{i\omega t}$ 를 찾는다. 넣으면 실함수 $\varphi$ 에 대한 식 $\varphi''+2\varphi^3=\omega\varphi$ 가 나온다. $\varphi=a\thinspace\mathrm{sech}(ax)$ 이면 $\varphi''=a^2\varphi-2\varphi^3$ 이므로 $\omega=a^2$ 에서 성립한다. 높이 $a$ 와 폭 $1/a$ 가 묶여 있어, 높은 펄스일수록 좁고 위상이 빨리 돈다.
+모양이 변하지 않는 해 $\psi=\varphi(x)e^{i\omega t}$ 를 찾는다. $i\psi_t=-\omega\varphi e^{i\omega t}$ 이고 다른 두 항은 $e^{i\omega t}$ 를 그대로 달고 나오므로, 그 인수를 지우면 실함수 $\varphi$ 에 대한 식이 남는다.
+
+$$
+\varphi''+2\varphi^3=\omega\varphi
+$$
+
+$\varphi=a\thinspace\mathrm{sech}(ax)$ 를 넣는다. $s=\mathrm{sech}(ax)$, $\tau=\tanh(ax)$ 로 두면 $s'=-as\tau$, $\tau'=as^2$ 이고 $\tau^2=1-s^2$ 이다.
+
+$$
+\begin{aligned}
+\varphi'&=-a^2s\tau\cr
+\varphi''&=a^3s\tau^2-a^3s^3\cr
+&=a^3s-2a^3s^3=a^2\varphi-2\varphi^3
+\end{aligned}
+$$
+
+그래서 $\omega=a^2$ 에서 성립한다. 높이 $a$ 와 폭 $1/a$ 가 묶여 있어, 높은 펄스일수록 좁고 위상이 빨리 돈다.
 
 # 정의
 
@@ -36,6 +52,17 @@ $$
 \psi\big(x-2vt,\thinspace t\big)\thinspace e^{i(vx-v^2t)}
 $$
 
+$n=1$ 에서 확인한다. 이 함수를 $\Psi$, 위상을 $\theta=vx-v^2t$ 로 두고, $\psi$ 와 그 도함수는 $(x-2vt,t)$ 에서 잰다. 미분하면 다음이 나온다.
+
+$$
+\begin{aligned}
+\Psi_t&=(\psi_t-2v\psi_x-iv^2\psi)e^{i\theta}\cr
+\Psi_{xx}&=(\psi_{xx}+2iv\psi_x-v^2\psi)e^{i\theta}
+\end{aligned}
+$$
+
+$i\Psi_t+\Psi_{xx}$ 에서 $\psi_x$ 항과 $v^2\psi$ 항이 지워져 $(i\psi_t+\psi_{xx})e^{i\theta}$ 가 남는다. $\vert\Psi\vert=\vert\psi\vert$ 이므로 비선형 항도 같은 인수 $e^{i\theta}$ 를 달고, $\Psi$ 는 해다.
+
 # 성질
 
 ## 보존량
@@ -50,7 +77,16 @@ E&=\int\Big(\vert\nabla\psi\vert^2-\frac{\mu}{2}\vert\psi\vert^4\Big)dx
 \end{aligned}
 $$
 
-$M$ 은 선형 방정식의 확률 보존과 같은 계산으로 나온다. 비선형 항은 $\bar\psi\cdot\vert\psi\vert^2\psi$ 가 실수라서 $M$ 의 시간 미분에 기여하지 않는다.
+$M$ 은 선형 방정식의 확률 보존과 같은 계산으로 나온다. 방정식에서 $\psi_t=i(\Delta\psi+\mu\vert\psi\vert^2\psi)$ 이므로 다음과 같다.
+
+$$
+\begin{aligned}
+M'(t)&=2\thinspace\mathrm{Re}\int\bar\psi\psi_t\thinspace dx\cr
+&=2\thinspace\mathrm{Re}\Bigl(i\int\bar\psi\Delta\psi\thinspace dx\Bigr)+2\thinspace\mathrm{Re}\Bigl(i\mu\int\vert\psi\vert^4dx\Bigr)
+\end{aligned}
+$$
+
+첫 적분은 부분적분으로 $-\int\vert\nabla\psi\vert^2dx$ 라는 실수가 되고, 둘째 적분도 실수다. 실수에 $i$ 를 곱한 것의 실수부는 $0$ 이므로 $M'=0$ 이다. 비선형 항이 기여하지 않는 것은 $\bar\psi\cdot\vert\psi\vert^2\psi$ 가 실수이기 때문이다.
 
 ## 1차원 적분가능성
 
@@ -58,7 +94,17 @@ $n=1$ 이면 방정식은 [Lax 쌍](lax-pairs.md)을 가지고, $2\times 2$ 일�
 
 ## 차원과 폭발
 
-집속형에서 질량을 유지한 채 폭을 $1/\lambda$ 배로 줄이면 에너지의 첫 항은 $\lambda^2$ 배, 둘째 항은 $\lambda^n$ 배로 커진다. $n=1$ 이면 퍼짐이 이기므로 에너지 보존으로 $\Vert\nabla\psi\Vert$ 가 유계이고 해가 모든 시간에 존재한다. $n=2$ 이면 두 항이 같은 비율로 커진다.
+집속형에서 질량을 유지한 채 폭을 $1/\lambda$ 배로 줄인 함수는 $\psi_\lambda(x)=\lambda^{n/2}\psi(\lambda x)$ 다. 변수를 $y=\lambda x$ 로 바꾸면 $dx=\lambda^{-n}dy$ 이므로 각 적분은 다음과 같이 바뀐다.
+
+$$
+\begin{aligned}
+\int\vert\psi_\lambda\vert^2dx&=\int\vert\psi\vert^2dy\cr
+\int\vert\nabla\psi_\lambda\vert^2dx&=\lambda^2\int\vert\nabla\psi\vert^2dy\cr
+\int\vert\psi_\lambda\vert^4dx&=\lambda^n\int\vert\psi\vert^4dy
+\end{aligned}
+$$
+
+그래서 에너지의 첫 항은 $\lambda^2$ 배, 둘째 항은 $\lambda^n$ 배로 커진다. $n=1$ 이면 퍼짐이 이기므로 에너지 보존으로 $\Vert\nabla\psi\Vert$ 가 유계이고 해가 모든 시간에 존재한다. $n=2$ 이면 두 항이 같은 비율로 커진다.
 
 $n=2$ 의 집속형에서 에너지가 음수이고 $\int\vert x\vert^2\vert\psi\vert^2dx$ 가 유한한 해는 유한 시간에 $\Vert\nabla\psi\Vert$ 가 무한대로 간다. 이것은 $V(t)=\int\vert x\vert^2\vert\psi\vert^2dx$ 가 $V''(t)=8E$ 를 만족한다는 Glassey 의 계산에서 나온다[^2]. $E\lt 0$ 이면 $V$ 는 위로 볼록한 이차함수이므로 유한 시간에 음이 되어야 하는데, $V$ 는 음이 될 수 없으므로 그 전에 해가 끝난다. 질량이 고립파 $Q$ 의 질량보다 작으면 폭발하지 않는다는 것은 Weinstein 이 보였다[^3].
 

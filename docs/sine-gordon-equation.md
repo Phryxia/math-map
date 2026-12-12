@@ -8,7 +8,7 @@
 
 줄을 따라 늘어선 진자들의 각을 위치 $x$ 와 시각 $t$ 의 함수 $u(x,t)$ 로 적으면, 단위를 맞춘 운동방정식은 $u\_{tt}-u\_{xx}+\sin u=0$ 이다. [Korteweg–de Vries 방정식](korteweg-de-vries-equation.md)(KdV)의 [솔리톤](solitons.md)은 모양을 유지하며 일정한 속도로 움직이고, 진폭이 정해지면 속도가 따라 정해진다. 이 방정식에서도 모양을 유지하며 움직이는 해를 찾는다.
 
-$u(x,t)=\phi(z)$, $z=x-ct$ 를 넣으면 $(c^2-1)\phi''+\sin\phi=0$ 이다. 한 번 적분하면
+$u(x,t)=\phi(z)$, $z=x-ct$ 를 넣는다. $u\_{tt}=c^2\phi''$, $u\_{xx}=\phi''$ 이므로 $(c^2-1)\phi''+\sin\phi=0$ 이다. 양변에 $\phi'$ 를 곱하면 $\phi''\phi'=\frac12((\phi')^2)'$ 이고 $\phi'\sin\phi=(-\cos\phi)'$ 이므로, 한 번 적분하면
 
 $$
 \frac{c^2-1}{2}(\phi')^2-\cos\phi=C
@@ -20,13 +20,20 @@ $$
 \frac{c^2-1}{2}(\phi')^2=\cos\phi-1=-2\sin^2\frac{\phi}{2}
 $$
 
-가 된다. 오른쪽이 음수이므로 $c^2\lt 1$ 이어야 하고, 그 아래에서 $\phi'=\dfrac{2}{\sqrt{1-c^2}}\sin\dfrac{\phi}{2}$ 를 적분하면
+가 된다. 오른쪽이 음수이므로 $c^2\lt 1$ 이어야 하고, 그 아래에서 $\phi'=\dfrac{2}{\sqrt{1-c^2}}\sin\dfrac{\phi}{2}$ 다. 변수를 분리해 적분한다. $\log\tan(\phi/4)$ 를 미분하면 $1/(2\sin(\phi/2))$ 이므로 다음과 같다.
+
+$$
+\begin{aligned}
+\int\frac{d\phi}{2\sin(\phi/2)}&=\int\frac{dz}{\sqrt{1-c^2}}\cr
+\log\tan\frac{\phi}{4}&=\frac{z}{\sqrt{1-c^2}}
+\end{aligned}
+$$
+
+적분상수는 해를 $z$ 방향으로 옮기는 것이라 $0$ 으로 두었다. $\tan(\phi/4)$ 에 대해 풀면 다음이 나온다.
 
 $$
 \phi(z)=4\arctan\exp\frac{z}{\sqrt{1-c^2}}
 $$
-
-가 나온다.
 
 이 해는 KdV 솔리톤과 다르다. 양쪽 끝값의 차가 $2\pi$ 로 고정되어 진폭을 고를 수 없고, 대신 속도는 $\lvert c\rvert\lt 1$ 안에서 아무 값이나 된다. 속도를 키우면 폭이 $\sqrt{1-c^2}$ 배로 줄어든다.
 
@@ -46,7 +53,16 @@ $$
 
 ## 두 좌표계
 
-빛원뿔 좌표(light-cone coordinates) $\xi=(x-t)/2$, $\eta=(x+t)/2$ 를 쓴다. $\partial\_x=\tfrac12(\partial\_\xi+\partial\_\eta)$ 와 $\partial\_t=\tfrac12(\partial\_\eta-\partial\_\xi)$ 이므로 $u\_{tt}-u\_{xx}=-u\_{\xi\eta}$ 다. 그래서 $u\_{tt}-u\_{xx}+\sin u=0$ 과
+빛원뿔 좌표(light-cone coordinates) $\xi=(x-t)/2$, $\eta=(x+t)/2$ 를 쓴다. 연쇄법칙으로 $\partial\_x=\tfrac12(\partial\_\xi+\partial\_\eta)$ 와 $\partial\_t=\tfrac12(\partial\_\eta-\partial\_\xi)$ 이다. 두 제곱의 차를 전개하면 $\partial\_\xi^2$ 과 $\partial\_\eta^2$ 이 지워진다.
+
+$$
+\begin{aligned}
+\partial\_t^2-\partial\_x^2&=\tfrac14(\partial\_\eta-\partial\_\xi)^2-\tfrac14(\partial\_\xi+\partial\_\eta)^2\cr
+&=\tfrac14(-4\partial\_\xi\partial\_\eta)=-\partial\_\xi\partial\_\eta
+\end{aligned}
+$$
+
+그래서 $u\_{tt}-u\_{xx}=-u\_{\xi\eta}$ 이고, $u\_{tt}-u\_{xx}+\sin u=0$ 과
 
 $$
 u\_{\xi\eta}=\sin u
@@ -86,7 +102,16 @@ $$
 
 는 위상 전하 $1$ 인 해다.
 
-증명의 요지. $\gamma=(1-c^2)^{-1/2}$ 로 두면 $u\_x=2\gamma\thinspace\mathrm{sech}\thinspace\gamma(x-ct)$ 이고 $\sin\tfrac{u}{2}=\mathrm{sech}\thinspace\gamma(x-ct)$ 이므로 $u\_x=2\gamma\sin\tfrac u2$ 다. 양변을 미분하고 $u\_t=-cu\_x$ 를 쓰면 방정식이 나온다.
+증명의 요지. $\gamma=(1-c^2)^{-1/2}$, $w=\gamma(x-ct)$ 로 두면 $u/4=\arctan e^w$ 이다. 배각 공식으로 $\sin\tfrac u2=2e^w/(1+e^{2w})=\mathrm{sech}\thinspace w$ 이고, 직접 미분하면 $u\_x=2\gamma\thinspace\mathrm{sech}\thinspace w$ 이므로 $u\_x=2\gamma\sin\tfrac u2$ 다. 양변을 $x$ 로 미분하고 $u\_t=-cu\_x$ 에서 나오는 $u\_{tt}=c^2u\_{xx}$ 를 쓴다.
+
+$$
+\begin{aligned}
+u\_{xx}&=\gamma\cos\tfrac u2\cdot u\_x=2\gamma^2\sin\tfrac u2\cos\tfrac u2=\gamma^2\sin u\cr
+u\_{tt}-u\_{xx}&=(c^2-1)u\_{xx}=-\gamma^{-2}\cdot\gamma^2\sin u=-\sin u
+\end{aligned}
+$$
+
+그래서 $u\_{tt}-u\_{xx}+\sin u=0$ 이다.
 
 폭이 $\gamma^{-1}=\sqrt{1-c^2}$ 이므로 속도가 $1$ 에 가까워지면 해가 좁아진다. 속도 $1$ 은 선형 항 $u\_{tt}-u\_{xx}$ 의 특성 속도이고 kink 가 그것을 넘지 못한다.
 
@@ -110,7 +135,13 @@ $$
 
 를 풀어 얻은 $u\_1$ 도 해다. 이 변환을 **Bäcklund 변환(Bäcklund transformation)** 이라 하고 $a$ 를 그 매개변수라 한다.
 
-$u\_0=0$ 에서 출발하면 두 식이 $\partial\_\xi u\_1=2a\sin\tfrac{u\_1}2$ 와 $\partial\_\eta u\_1=\tfrac2a\sin\tfrac{u\_1}2$ 로 풀려 kink 가 나온다. 매개변수를 $a\_1$ 과 $a\_2$ 로 두 번 쓰면 순서를 바꿔도 같은 해가 나오고, 그 교환법칙이 두 kink 의 합성을 대수식으로 준다. 이렇게 $n$ 솔리톤 해를 적분 없이 얻는다.
+$u\_0=0$ 에서 출발하면 두 식이 $\partial\_\xi u\_1=2a\sin\tfrac{u\_1}2$ 와 $\partial\_\eta u\_1=\tfrac2a\sin\tfrac{u\_1}2$ 가 된다. 직관 절과 같은 적분으로 $u\_1=4\arctan\exp(a\xi+\eta/a)$ 가 풀이다. 지수를 $x$, $t$ 로 되돌리면 다음과 같다.
+
+$$
+a\xi+\frac{\eta}{a}=\frac{a+a^{-1}}{2}\Bigl(x-\frac{a^2-1}{a^2+1}t\Bigr)
+$$
+
+속도 $c=(a^2-1)/(a^2+1)$ 에서 $1/\sqrt{1-c^2}=(a^2+1)/(2a)$ 가 괄호 앞의 계수와 같으므로, 이것은 속도 $c$ 인 kink 다. 매개변수를 $a\_1$ 과 $a\_2$ 로 두 번 쓰면 순서를 바꿔도 같은 해가 나오고, 그 교환법칙이 두 kink 의 합성을 대수식으로 준다. 이렇게 $n$ 솔리톤 해를 적분 없이 얻는다.
 
 ## 의사구면과의 대응
 

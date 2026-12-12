@@ -26,7 +26,7 @@ $$
 
 $k\to\infty$ 에서 좌변은 $\pi$ 로 가므로 코사인들의 곱은 $2/\pi$ 로 간다.
 
-코사인의 값은 반각 공식 $2\cos(t/2)=\sqrt{2+2\cos t}$ 로 차례로 구한다. $2\cos(\pi/4)=\sqrt 2$ 이고, $2\cos(\pi/8)=\sqrt{2+\sqrt 2}$ 이다. 그 다음은 $\sqrt 2$ 자리에 $\sqrt{2+\sqrt 2}$ 를 넣은 것이다.
+코사인의 값은 반각 공식 $2\cos(t/2)=\sqrt{2+2\cos t}$ 로 차례로 구한다. 이 공식은 $\cos t=2\cos^2(t/2)-1$ 을 $\cos(t/2)$ 에 대해 푼 것이고, $0\lt t\lt\pi$ 에서 $\cos(t/2)\gt 0$ 이라 양의 제곱근을 고른다. $2\cos(\pi/4)=\sqrt 2$ 이고, $2\cos(\pi/8)=\sqrt{2+\sqrt 2}$ 이다. 그 다음은 $\sqrt 2$ 자리에 $\sqrt{2+\sqrt 2}$ 를 넣은 것이다.
 
 # 정의
 
@@ -42,13 +42,22 @@ $$
 
 ## 증명
 
-배각 공식 $\sin x=2\sin(x/2)\cos(x/2)$ 를 $n$ 번 거듭 쓰면 다음이 나온다.
+배각 공식 $\sin x=2\sin(x/2)\cos(x/2)$ 의 우변에 있는 $\sin(x/2)$ 에 같은 공식을 다시 쓰면 인수 $2$ 와 코사인이 하나씩 늘어난다.
+
+$$
+\begin{aligned}
+\sin x&=2\sin\frac x2\cos\frac x2\cr
+&=4\sin\frac x4\cos\frac x4\cos\frac x2
+\end{aligned}
+$$
+
+이것을 $n$ 번 거듭 쓰면 다음이 나온다.
 
 $$
 \sin x=2^n\sin\frac{x}{2^n}\prod_{k=1}^{n}\cos\frac{x}{2^k}
 $$
 
-$x=\pi/2$ 를 넣으면 좌변은 $1$ 이다. $t\to 0$ 에서 $\sin t/t\to 1$ 이므로 $2^n\sin(\pi/2^{n+1})\to\pi/2$ 이다. 그래서 $\prod_{k\ge 1}\cos(\pi/2^{k+1})=2/\pi$ 이고, 이것이 정의의 등식이다.
+$x=\pi/2$ 를 넣으면 좌변은 $1$ 이고 우변의 코사인은 $\cos(\pi/4),\dots,\cos(\pi/2^{n+1})$ 이다. 남은 인수는 $t=\pi/2^{n+1}$ 로 두면 $2^n\sin t=\frac{\pi}{2}\cdot\frac{\sin t}{t}$ 이고, $t\to 0$ 에서 $\sin t/t\to 1$ 이므로 $\pi/2$ 로 간다. 그래서 $\prod_{k\ge 1}\cos(\pi/2^{k+1})=2/\pi$ 이고, 이것이 정의의 등식이다.
 
 ## 일반형
 

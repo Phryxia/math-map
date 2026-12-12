@@ -22,19 +22,49 @@ $$
 
 $\partial_x^{-1}$ 은 $\partial_x^{-1}f=f\partial_x^{-1}-f_x\partial_x^{-2}+f_{xx}\partial_x^{-3}-\cdots$ 의 규칙으로 함수와 바꿔 쓴다. 이런 급수를 **의사미분연산자(pseudodifferential operator)** 라 하고, 급수에서 $\partial_x$ 의 음이 아닌 거듭제곱 항만 남긴 것을 $(\cdot)\_+$ 로 적는다.
 
+$L^{1/2}$ 의 계수는 제곱이 $L$ 이 되도록 위에서부터 정한다. $\partial_x^{-1}$ 과 $\partial_x^{-2}$ 의 계수를 $a$, $b$ 로 두고 제곱하면, $\partial_xa=a\partial_x+a_x$ 와 위 규칙으로 다음이 나온다.
+
+$$
+\begin{aligned}
+(L^{1/2})^2&=\partial_x^2+2a\cr
+&\quad+(a_x+2b)\partial_x^{-1}+\cdots
+\end{aligned}
+$$
+
+$L=\partial_x^2+u$ 와 맞추면 $2a=u$ 이고 $a_x+2b=0$ 이므로 $a=u/2$, $b=-u_x/4$ 다.
+
 $k=0,1,2,\dots$ 에 대한 다음 방정식들을 **KdV 위계** 라 한다.
 
 $$
 \frac{\partial L}{\partial t\_k}=\bigl\lbrack(L^{(2k+1)/2})\_+,\thinspace L\bigr\rbrack
 $$
 
-$L$ 의 시간 미분은 곱셈 연산자 $u_{t_k}$ 이고, 우변도 곱셈 연산자가 되므로 각 식은 $u$ 에 대한 편미분방정식이다. $k=0$ 이면 $(L^{1/2})\_+=\partial_x$ 이고 $u_{t_0}=u_x$ 로 평행이동이다. $k=1$ 이면 다음이 나온다.
+$L$ 의 시간 미분은 곱셈 연산자 $u_{t_k}$ 이고, 우변도 곱셈 연산자가 되므로 각 식은 $u$ 에 대한 편미분방정식이다. $k=0$ 이면 $(L^{1/2})\_+=\partial_x$ 이고 $\lbrack\partial_x,\partial_x^2+u\rbrack=u_x$ 이므로 $u_{t_0}=u_x$ 로 평행이동이다. $k=1$ 이면 $L^{1/2}$ 를 $L$ 에 곱해 음이 아닌 거듭제곱만 남겨 다음을 얻는다.
 
 $$
-(L^{3/2})\_+=\partial_x^3+\frac32u\thinspace\partial_x+\frac34u_x,\qquad u_{t_1}=\frac14\bigl(u_{xxx}+6uu_x\bigr)
+(L^{3/2})\_+=\partial_x^3+\frac32u\thinspace\partial_x+\frac34u_x
 $$
 
-$t=-t_1/4$ 로 두면 KdV $u_t+6uu_x+u_{xxx}=0$ 이다. 직관 절의 두 흐름이 $k=0$, $k=1$ 이다.
+이것과 $L$ 의 교환자를 $\partial_x$ 의 거듭제곱별로 모은다. $\partial_x^3$ 을 함수 $u$ 앞에서 뒤로 넘기는 곱의 법칙은 다음과 같다.
+
+$$
+\begin{aligned}
+\partial_x^3u&=u\partial_x^3+3u_x\partial_x^2\cr
+&\quad+3u_{xx}\partial_x+u_{xxx}
+\end{aligned}
+$$
+
+이 법칙을 쓰면 각 항의 기여는 다음과 같다.
+
+$$
+\begin{aligned}
+\partial_x^2\text{ 의 계수}&:\ 3u_x-3u_x=0\cr
+\partial_x\text{ 의 계수}&:\ 3u_{xx}-\frac32u_{xx}-\frac32u_{xx}=0\cr
+\text{곱셈 항}&:\ u_{xxx}+\frac32uu_x-\frac34u_{xxx}
+\end{aligned}
+$$
+
+그래서 우변은 곱셈 연산자이고 $u_{t_1}=\frac14(u_{xxx}+6uu_x)$ 다. $t=-t_1/4$ 로 두면 KdV $u_t+6uu_x+u_{xxx}=0$ 이다. 직관 절의 두 흐름이 $k=0$, $k=1$ 이다.
 
 # 성질
 

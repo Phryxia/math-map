@@ -16,7 +16,31 @@ $$
 -c\phi'=6\phi\phi'-\phi'''
 $$
 
-이고, 한 번 적분하고 $\phi$ 와 도함수가 먼 곳에서 $0$ 으로 가는 조건을 쓰면 $\phi''=3\phi^2+c\phi$ 다. 양변에 $\phi'$ 를 곱해 다시 적분하면 $(\phi')^2=\phi^2(2\phi+c)$ 가 되고, 이 [상미분방정식](ordinary-differential-equations.md)의 해가 $\phi=-2\kappa^2\mathrm{sech}^2(\kappa\xi)$ 와 $c=4\kappa^2$ 다. 깊이 $2\kappa^2$ 과 속도 $4\kappa^2$ 이 같은 $\kappa$ 로 정해지므로 깊은 봉우리가 빠르다.
+이다. 양변이 모두 $\xi$ 에 대한 도함수이므로 한 번 적분할 수 있다. 적분상수는 $\phi$ 와 도함수가 먼 곳에서 $0$ 으로 가는 조건으로 $0$ 이다.
+
+$$
+\begin{aligned}
+-c\phi&=3\phi^2-\phi''\cr
+\phi''&=3\phi^2+c\phi
+\end{aligned}
+$$
+
+양변에 $\phi'$ 를 곱하면 좌변은 $\frac12((\phi')^2)'$ 이고 우변은 $(\phi^3+\frac c2\phi^2)'$ 이다. 다시 적분하고 같은 조건으로 상수를 $0$ 으로 두면 다음이 된다.
+
+$$
+(\phi')^2=2\phi^3+c\phi^2=\phi^2(2\phi+c)
+$$
+
+이 [상미분방정식](ordinary-differential-equations.md)의 해가 $\phi=-2\kappa^2\mathrm{sech}^2(\kappa\xi)$ 와 $c=4\kappa^2$ 다. $s=\mathrm{sech}(\kappa\xi)$, $\tau=\tanh(\kappa\xi)$ 로 두고 확인한다. $s'=-\kappa s\tau$ 이므로 $\phi'=4\kappa^3s^2\tau$ 이고, $2\phi+c=4\kappa^2(1-s^2)=4\kappa^2\tau^2$ 이다.
+
+$$
+\begin{aligned}
+(\phi')^2&=16\kappa^6s^4\tau^2\cr
+\phi^2(2\phi+c)&=4\kappa^4s^4\cdot 4\kappa^2\tau^2
+\end{aligned}
+$$
+
+두 줄이 같다. 깊이 $2\kappa^2$ 과 속도 $4\kappa^2$ 이 같은 $\kappa$ 로 정해지므로 깊은 봉우리가 빠르다.
 
 # 정의
 
@@ -34,10 +58,19 @@ $$
 
 $u=-2\partial\_x^2\log f$ 로 두면 KdV 가 $f$ 에 대한 쌍선형(bilinear) 방정식이 된다. [지수함수](exponential-function.md)의 유한 합을 $f$ 에 넣어 해를 얻는 방법을 Hirota 방법(Hirota method)이라 한다[^1].
 
-$f=1+e^{\theta}$ 와 $\theta=2\kappa(x-4\kappa^2t)+\delta$ 를 넣으면
+$f=1+e^{\theta}$ 와 $\theta=2\kappa(x-4\kappa^2t)+\delta$ 를 넣는다. $\theta\_x=2\kappa$ 이므로 두 번 미분하면 다음과 같다.
 
 $$
-u=-2\partial\_x^2\log(1+e^{\theta})=-2\kappa^2\mathrm{sech}^2\lbrack\kappa(x-4\kappa^2t)+\delta/2\rbrack
+\begin{aligned}
+\partial\_x\log(1+e^{\theta})&=\frac{2\kappa e^{\theta}}{1+e^{\theta}}\cr
+\partial\_x^2\log(1+e^{\theta})&=\frac{4\kappa^2e^{\theta}}{(1+e^{\theta})^2}
+\end{aligned}
+$$
+
+분자와 분모를 $e^{\theta}$ 로 나누면 $e^{\theta}/(1+e^{\theta})^2=1/(e^{-\theta/2}+e^{\theta/2})^2$ 이고, 이것은 $\frac14\mathrm{sech}^2(\theta/2)$ 다. 따라서
+
+$$
+u=-2\kappa^2\mathrm{sech}^2\lbrack\kappa(x-4\kappa^2t)+\delta/2\rbrack
 $$
 
 이고 직관 절의 고립파와 같다. $\delta$ 는 봉우리의 위치를 옮긴다.

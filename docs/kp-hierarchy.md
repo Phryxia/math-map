@@ -46,7 +46,7 @@ $n=1$ 이면 $B_1=\partial_x$ 이고 식은 $\partial\mathcal L/\partial t_1=\pa
 
 ## 첫 두 흐름
 
-아래첨자 $x$, $y$, $t$ 는 그 변수로 미분한 것이다. $\mathcal L^2$ 과 $\mathcal L^3$ 을 곱의 규칙으로 전개해 미분 부분을 남기면 다음이 나온다.
+아래첨자 $x$, $y$, $t$ 는 그 변수로 미분한 것이다. $\mathcal L^2$ 과 $\mathcal L^3$ 을 곱의 규칙으로 전개해 미분 부분을 남긴다. $\mathcal L^2$ 에서 미분 부분에 들어오는 것은 $\partial_x^2$ 과 두 교차항 $\partial_xu_2\partial_x^{-1}$, $u_2\partial_x^{-1}\partial_x$ 의 상수 부분이다. 첫 교차항은 $\partial_xu_2=u_2\partial_x+u_{2,x}$ 로 $u_2+u_{2,x}\partial_x^{-1}$ 이 되고, 둘째는 $u_2$ 다. 그래서 $B_2$ 에는 $2u_2$ 가 붙는다. $B_3$ 도 같은 방법으로 다음이 나온다.
 
 $$
 B_2=\partial_x^2+2u_2,\qquad B_3=\partial_x^3+3u_2\partial_x+3u_{2,x}+3u_3
@@ -90,7 +90,18 @@ $$
 \end{aligned}
 $$
 
-$\tau=1+e^\theta$ 이고 $\theta=ax+by+ct$ 이면 좌변은 $(a^4+3b^2-4ac)e^\theta$ 다. 두 수 $p$, $q$ 를 골라 $a=p-q$, $b=p^2-q^2$, $c=p^3-q^3$ 으로 두면 괄호가 $0$ 이 되어 $\tau$ 는 tau 함수다. 이때 다음이 나온다.
+$\tau=1+e^\theta$ 이고 $\theta=ax+by+ct$ 인 경우를 넣어 본다. 각 괄호에서 $e^{2\theta}$ 항은 지워진다. 예를 들어 첫 세 항의 $e^{2\theta}$ 계수는 $a^4-4a^4+3a^4=0$ 이다. 남는 것은 $\tau$ 의 $1$ 이 도함수와 곱해진 항뿐이어서 좌변은 $(a^4+3b^2-4ac)e^\theta$ 다.
+
+두 수 $p$, $q$ 를 골라 $a=p-q$, $b=p^2-q^2$, $c=p^3-q^3$ 으로 두면 괄호가 $0$ 이 된다. $b=(p-q)(p+q)$ 이므로 괄호를 $p-q$ 로 묶어 전개한다.
+
+$$
+\begin{aligned}
+(p-q)^3+3(p-q)(p+q)^2&=4p^3-4q^3\cr
+a^4+3b^2-4ac&=(p-q)(4p^3-4q^3)-4(p-q)(p^3-q^3)=0
+\end{aligned}
+$$
+
+그래서 $\tau$ 는 tau 함수다. 솔리톤 문서의 Hirota 절과 같은 계산으로 $\partial_x^2\log(1+e^\theta)=\frac{a^2}{4}\mathrm{sech}^2\frac{\theta}{2}$ 이므로 다음이 나온다.
 
 $$
 U=2u_2=\frac{(p-q)^2}{2}\thinspace\mathrm{sech}^2\frac{\theta}{2}
