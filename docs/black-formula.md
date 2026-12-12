@@ -61,6 +61,7 @@ $D$ 와 $F$ 를 함께 다루려면 측도를 맞춰야 한다. 만기 $T$ 에 $
 
 ## 더 알아보기
 
+- [Garman–Kohlhagen 모형](garman-kohlhagen-model.md)
 - [LIBOR 시장 모형](libor-market-model.md)
 
 #probability #analysis
