@@ -78,10 +78,16 @@ $(N_t)$ 는 상태공간 $\lbrace 0,1,2,\dots\rbrace$ 위의 [연속시간 Marko
 
 ## 더 알아보기
 
+### 일반화
+
 - [출생사망 과정](birth-death-process.md)
 - [재생 과정](renewal-process.md)
 - [복합 Poisson 과정](compound-poisson-process.md)
 - [Lévy 과정](levy-processes.md)
 - [완전 무작위 측도](completely-random-measures.md)
+
+### 금융에서의 쓰임
+
+- [부도 강도 모형](reduced-form-credit-models.md)
 
 #probability #statistics

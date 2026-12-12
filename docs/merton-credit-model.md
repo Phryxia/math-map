@@ -103,6 +103,7 @@ $$
 
 ## 더 알아보기
 
+- [부도 강도 모형](reduced-form-credit-models.md)
 - [신용 가치 조정](credit-valuation-adjustment.md)
 
 #probability #statistics
