@@ -18,7 +18,7 @@ $f\in L^2(\mathbb R)$ 이고 $\Vert f\Vert\_2=1$ 이라 한다. $xf(x)$ 와 $\xi
 
 $$\mathrm{Var}(f)=\int_{\mathbb R}(x-a)^2\vert f(x)\vert^2\thinspace dx,\qquad a=\int_{\mathbb R}x\vert f(x)\vert^2\thinspace dx$$
 
-를 $f$ 의 **분산(variance)** 이라 하고, $\hat f$ 의 분산도 같은 식으로 중심 $b=\int\xi\vert\hat f(\xi)\vert^2\thinspace d\xi$ 에 대해 정한다. $\Vert f\Vert\_2=1$ 과 Plancherel 정리(Plancherel theorem)에서 $\vert f\vert^2$ 와 $\vert\hat f\vert^2$ 는 둘 다 전체 적분이 $1$ 인 밀도다. $f(x)=2^{1/4}e^{-\pi x^2}$ 이면 $\hat f=f$ 이고 $\vert f\vert^2=\sqrt2\thinspace e^{-2\pi x^2}$ 이므로 $a=b=0$, $\mathrm{Var}(f)=\mathrm{Var}(\hat f)=1/(4\pi)$ 다.
+를 $f$ 의 **분산(variance)** 이라 하고, $\hat f$ 의 분산도 같은 식으로 중심 $b=\int\xi\vert\hat f(\xi)\vert^2\thinspace d\xi$ 에 대해 정한다. $\Vert f\Vert\_2=1$ 과 Plancherel 정리(Plancherel theorem)에서 $\vert f\vert^2$ 와 $\vert\hat f\vert^2$ 는 둘 다 전체 적분이 $1$ 인 밀도다. $f(x)=2^{1/4}e^{-\pi x^2}$ 이면 $\hat f=f$ 이고 $\vert f\vert^2=\sqrt2\thinspace e^{-2\pi x^2}$ 은 평균 $0$, 분산 $1/(4\pi)$ 인 정규분포의 밀도이므로 $a=b=0$, $\mathrm{Var}(f)=\mathrm{Var}(\hat f)=1/(4\pi)$ 다.
 
 # 성질
 
@@ -28,9 +28,15 @@ $f\in L^2(\mathbb R)$, $\Vert f\Vert\_2=1$ 이고 두 분산이 유한하면 다
 
 $$\mathrm{Var}(f)\thinspace\mathrm{Var}(\hat f)\ge\frac{1}{16\pi^2}$$
 
-증명의 요지. 평행이동과 변조가 두 분산의 중심만 옮기고 값을 바꾸지 않으므로 $a=b=0$ 으로 둔다. $f$ 가 매끄럽고 빠르게 감소하는 경우에 [부분적분](integration-by-parts.md)을 쓴다.
+증명의 요지. 평행이동 $f(x-a)$ 와 변조 $e^{2\pi ibx}f(x)$ 는 각각 $\vert f\vert^2$ 와 $\vert\hat f\vert^2$ 를 옮길 뿐이어서 두 분산의 중심만 옮기고 값을 바꾸지 않는다. 그래서 $a=b=0$ 으로 둔다. $f$ 가 매끄럽고 빠르게 감소하는 경우에 $\vert f\vert^2$ 를 $1\cdot\vert f\vert^2$ 로 보고 [부분적분](integration-by-parts.md)을 쓴다. 경계항 $x\vert f\vert^2$ 은 무한대에서 $0$ 이고, $\vert f\vert^2=f\bar f$ 를 미분하면 $2\thinspace\mathrm{Re}(f\overline{f'})$ 이다.
 
-$$1=\int_{\mathbb R}\vert f\vert^2\thinspace dx=-\int_{\mathbb R}x\frac{d}{dx}\vert f(x)\vert^2\thinspace dx=-2\thinspace\mathrm{Re}\int_{\mathbb R}x f(x)\overline{f'(x)}\thinspace dx$$
+$$
+\begin{aligned}
+1&=\int_{\mathbb R}\vert f\vert^2\thinspace dx\cr
+&=-\int_{\mathbb R}x\frac{d}{dx}\vert f(x)\vert^2\thinspace dx\cr
+&=-2\thinspace\mathrm{Re}\int_{\mathbb R}x f(x)\overline{f'(x)}\thinspace dx
+\end{aligned}
+$$
 
 오른쪽에 Cauchy–Schwarz 부등식을 적용하면 $1\le 2\Vert xf\Vert\_2\Vert f'\Vert\_2$ 다. Plancherel 정리와 $\widehat{f'}(\xi)=2\pi i\xi\hat f(\xi)$ 에서 $\Vert f'\Vert\_2=2\pi\Vert\xi\hat f\Vert\_2$ 이므로 $1\le 4\pi\Vert xf\Vert\_2\Vert\xi\hat f\Vert\_2$ 이고, 양변을 제곱하면 부등식이 된다. 일반 $f$ 는 Schwartz 함수로 근사한다.
 

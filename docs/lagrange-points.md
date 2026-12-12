@@ -8,13 +8,20 @@ Lagrange 점은 두 천체와 함께 도는 좌표계에서 인력과 원심력�
 
 # 직관
 
-태양의 질량을 $M$, 지구의 질량을 $m$, 둘 사이의 거리를 $1$ 로 둔다. [Kepler 법칙](kepler-laws.md)의 제3 법칙에서 지구의 공전 각속도는 $\omega^2\approx GM$ 이다. 지구에서 태양 쪽으로 $d$ 떨어진 관측선이 같은 각속도로 돌려면, 태양 쪽으로 받는 가속도의 합이 원운동에 필요한 가속도와 같아야 한다.
+태양의 질량을 $M$, 지구의 질량을 $m$, 둘 사이의 거리를 $1$ 로 둔다. [Kepler 법칙](kepler-laws.md)의 제3 법칙에 긴반지름 $1$ 과 $\omega=2\pi/T$ 를 넣으면 지구의 공전 각속도는 $\omega^2=G(M+m)$ 이고, $m$ 이 $M$ 보다 훨씬 작으므로 $\omega^2\approx GM$ 이다. 지구에서 태양 쪽으로 $d$ 떨어진 관측선이 같은 각속도로 돌려면, 태양 쪽으로 받는 가속도의 합이 원운동에 필요한 가속도와 같아야 한다.
 
 $$
 \frac{GM}{(1-d)^2}-\frac{Gm}{d^2}=\omega^2(1-d)
 $$
 
-$d$ 가 작으면 $1/(1-d)^2\approx 1+2d$ 이다. 양변에 넣고 $\omega^2=GM$ 을 쓰면 $3dGM\approx Gm/d^2$ 이 남는다.
+$d$ 가 작으면 $1/(1-d)^2\approx 1+2d$ 이다. 양변에 넣고 $\omega^2=GM$ 을 쓴 뒤 $GM$ 이 든 항을 좌변으로 모으면 $3dGM\approx Gm/d^2$ 이 남는다.
+
+$$
+\begin{aligned}
+GM(1+2d)-\frac{Gm}{d^2}&\approx GM(1-d)\cr
+3dGM&\approx\frac{Gm}{d^2}
+\end{aligned}
+$$
 
 $$
 d\approx\left(\frac{m}{3M}\right)^{1/3}
@@ -44,7 +51,16 @@ $-2y'$ 와 $2x'$ 은 회전 좌표계의 Coriolis 가속도(Coriolis acceleratio
 
 $y=0$ 위에는 세 점 $L\_1$, $L\_2$, $L\_3$ 이 있다. $L\_1$ 은 두 천체 사이, $L\_2$ 는 가벼운 천체 바깥쪽, $L\_3$ 은 무거운 천체 건너편에 있고, 각각 $x$ 에 대한 5 차 방정식의 근이다. $\mu$ 가 작으면 $L\_1$ 과 $L\_2$ 는 가벼운 천체에서 거리 $(\mu/3)^{1/3}$ 근처에 있다.
 
-나머지 두 점 $L\_4$, $L\_5$ 는 두 천체와 정삼각형을 이루는 점이다. $r\_1=r\_2=1$ 을 $\partial\Omega/\partial x$ 에 넣으면 다음이 되어 $0$ 이고, $\partial\Omega/\partial y=y-(1-\mu)y-\mu y=0$ 도 성립한다.
+나머지 두 점 $L\_4$, $L\_5$ 는 두 천체와 정삼각형을 이루는 점이다. $\partial r\_1/\partial x=(x+\mu)/r\_1$ 이므로 $\Omega$ 를 $x$ 로 미분하면 다음이다.
+
+$$
+\begin{aligned}
+\frac{\partial\Omega}{\partial x}&=x-\frac{(1-\mu)(x+\mu)}{r_1^3}\cr
+&\quad-\frac{\mu(x-1+\mu)}{r_2^3}
+\end{aligned}
+$$
+
+여기에 $r\_1=r\_2=1$ 을 넣으면 다음이 되고, 전개하면 $x$ 항과 상수항이 모두 지워져 $0$ 이다. $\partial\Omega/\partial y=y-(1-\mu)y-\mu y=0$ 도 성립한다.
 
 $$
 x-(1-\mu)(x+\mu)-\mu(x-1+\mu)=0
@@ -52,7 +68,16 @@ $$
 
 ## Jacobi 적분
 
-$C=2\Omega(x,y)-(x'^2+y'^2)$ 은 시간에 따라 바뀌지 않는다. 두 방정식에 각각 $x'$, $y'$ 을 곱해 더하면 Coriolis 항이 지워지고 $\frac{d}{dt}(x'^2+y'^2)/2=\frac{d}{dt}\Omega$ 가 남는다. $x'^2+y'^2\ge 0$ 이므로 물체는 $2\Omega\ge C$ 인 영역 밖으로 나가지 못한다.
+$C=2\Omega(x,y)-(x'^2+y'^2)$ 은 시간에 따라 바뀌지 않는다. 두 방정식에 각각 $x'$, $y'$ 을 곱해 더하면 Coriolis 항 $-2x'y'$ 과 $2y'x'$ 이 지워진다. 우변은 연쇄법칙으로 $\Omega$ 를 시간으로 미분한 것이다.
+
+$$
+\begin{aligned}
+x'x''+y'y''&=\frac{\partial\Omega}{\partial x}x'+\frac{\partial\Omega}{\partial y}y'\cr
+\frac{d}{dt}\frac{x'^2+y'^2}{2}&=\frac{d\Omega}{dt}
+\end{aligned}
+$$
+
+양변에 $2$ 를 곱해 옮기면 $C$ 의 도함수가 $0$ 이다. $x'^2+y'^2\ge 0$ 이므로 물체는 $2\Omega\ge C$ 인 영역 밖으로 나가지 못한다.
 
 ## 안정성
 

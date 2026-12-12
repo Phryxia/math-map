@@ -12,10 +12,18 @@ Kepler 방정식은 지난 시간을 각 $M$ 으로, 궤도 위의 위치를 각
 
 타원을 가로로 늘린 원으로 본다. 긴반지름 $a$, 짧은반지름 $b$ 인 타원의 중심을 원점에 두면 타원 위의 점은 $(a\cos E,b\sin E)$ 로 적힌다. 반지름 $a$ 인 원의 점 $(a\cos E,a\sin E)$ 를 세로로 $b/a$ 배 줄인 것이고, $E$ 는 그 원 위의 각이다.
 
-태양은 초점 $(ae,0)$ 에 있고 $e$ 는 이심률이다. 태양에 가장 가까운 점 $(a,0)$ 에서 $(a\cos E,b\sin E)$ 까지 선분이 쓴 넓이는 원의 부채꼴 넓이 $a^2E/2$ 를 $b/a$ 배 한 $abE/2$ 에서, 중심과 태양과 행성이 이루는 삼각형의 넓이 $\frac12\cdot ae\cdot b\sin E$ 를 뺀 것이다. 이 넓이가 전체 $\pi ab$ 에서 차지하는 비가 지난 시간 $t$ 가 주기 $T$ 에서 차지하는 비와 같으므로 다음이 나온다.
+태양은 초점 $(ae,0)$ 에 있고 $e$ 는 이심률이다. 태양에 가장 가까운 점 $(a,0)$ 에서 $(a\cos E,b\sin E)$ 까지 선분이 쓴 넓이는 원의 부채꼴 넓이 $a^2E/2$ 를 $b/a$ 배 한 $abE/2$ 에서, 중심과 태양과 행성이 이루는 삼각형의 넓이 $\frac12\cdot ae\cdot b\sin E$ 를 뺀 것이다.
 
 $$
-E-e\sin E=\frac{2\pi t}{T}
+\begin{aligned}
+\frac{abE}{2}-\frac{ab\thinspace e\sin E}{2}&=\frac{ab}{2}(E-e\sin E)
+\end{aligned}
+$$
+
+이 넓이가 전체 $\pi ab$ 에서 차지하는 비가 지난 시간 $t$ 가 주기 $T$ 에서 차지하는 비와 같다. 양변에 $2\pi$ 를 곱하면 다음이 나온다.
+
+$$
+\frac{E-e\sin E}{2\pi}=\frac{t}{T},\qquad E-e\sin E=\frac{2\pi t}{T}
 $$
 
 화성은 $e=0.0934$ 이고 $t=T/4$ 이면 우변이 $\pi/2$ 다. $E=\pi/2$ 를 넣으면 좌변이 $\pi/2-0.0934$ 로 모자라므로 $E$ 는 $\pi/2$ 보다 크다. 방정식을 풀면 $E=1.6638$, 곧 $95.3^\circ$ 이고, 이때 태양에서 본 각은 $100.6^\circ$ 다.
@@ -50,7 +58,26 @@ $$
 r=a(1-e\cos E),\qquad \tan\frac\theta2=\sqrt{\frac{1+e}{1-e}}\thinspace\tan\frac E2
 $$
 
-첫째 식은 $(a\cos E-ae)^2+(b\sin E)^2$ 에 $b^2=a^2(1-e^2)$ 을 넣어 정리한 것이다. 둘째 식은 $r\cos\theta=a(\cos E-e)$ 와 첫째 식에서 반각 공식으로 얻는다. 화성은 $a=1.524$ 이고 직관 절의 시각에 $r=1.537$ 이다.
+첫째 식은 태양 $(ae,0)$ 에서 행성까지 거리의 제곱에 $b^2=a^2(1-e^2)$ 을 넣고 $\sin^2E=1-\cos^2E$ 로 바꾸어 정리한 것이다.
+
+$$
+\begin{aligned}
+r^2&=a^2(\cos E-e)^2+a^2(1-e^2)\sin^2E\cr
+&=a^2(1-2e\cos E+e^2\cos^2E)\cr
+&=a^2(1-e\cos E)^2
+\end{aligned}
+$$
+
+둘째 식은 $r\cos\theta=a(\cos E-e)$ 를 첫째 식으로 나눈 $\cos\theta=(\cos E-e)/(1-e\cos E)$ 를 반각 공식 $\tan^2(\theta/2)=(1-\cos\theta)/(1+\cos\theta)$ 에 넣어 얻는다. 분자와 분모를 계산하면 공통 분모 $1-e\cos E$ 가 지워진다.
+
+$$
+\begin{aligned}
+1-\cos\theta&=\frac{(1+e)(1-\cos E)}{1-e\cos E}\cr
+1+\cos\theta&=\frac{(1-e)(1+\cos E)}{1-e\cos E}
+\end{aligned}
+$$
+
+둘의 비가 $\frac{1+e}{1-e}\tan^2\frac E2$ 이고, $\theta$ 와 $E$ 가 같은 반평면에 있으므로 제곱근을 취하면 둘째 식이다. 화성은 $a=1.524$ 이고 직관 절의 시각에 $r=1.537$ 이다.
 
 ## 고정점 반복
 

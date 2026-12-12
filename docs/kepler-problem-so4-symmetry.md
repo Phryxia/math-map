@@ -9,9 +9,9 @@
 질량을 $1$, $GM=1$ 로 둔다. 에너지 $E=\frac12\vert\mathbf v\vert^2-1/r$ 가 $-\frac12$ 인 궤도는 긴반지름이 $a=-1/(2E)=1$ 이다. 그 가운데 둘을 고른다.
 
 - 반지름 $1$ 인 원. $\mathbf x=(1,0,0)$, $\mathbf v=(0,1,0)$ 에서 각운동량은 $\mathbf L=(0,0,1)$ 이고 Laplace–Runge–Lenz 벡터는 $\mathbf A=\mathbf 0$ 이다.
-- 이심률 $0.6$ 인 타원. 근일점 $\mathbf x=(0.4,0,0)$ 에서 속도는 $\mathbf v=(0,2,0)$ 이고, $E=2-1/0.4=-\frac12$ 이다. $\mathbf L=(0,0,0.8)$, $\mathbf A=(0.6,0,0)$ 이다.
+- 이심률 $0.6$ 인 타원. 근일점 $\mathbf x=(0.4,0,0)$ 에서 속도는 $\mathbf v=(0,2,0)$ 이고, $\frac12\vert\mathbf v\vert^2=2$, $1/r=2.5$ 이므로 $E=-\frac12$ 이다. $\mathbf L=(0,0,0.8)$, $\mathbf A=(0.6,0,0)$ 이다.
 
-회전은 $\vert\mathbf L\vert$ 를 바꾸지 않으므로 $\vert\mathbf L\vert=1$ 인 원을 $\vert\mathbf L\vert=0.8$ 인 타원으로 옮기지 못한다. 그런데 두 궤도 모두 $\vert\mathbf L\vert^2+\vert\mathbf A\vert^2=1$ 이다. $(\mathbf L,\mathbf A)$ 를 6 개 성분으로 보면 두 궤도가 같은 구 위에 있고, 그 구 위에서 $\mathbf L$ 의 길이를 $\mathbf A$ 쪽으로 넘기는 회전이 있으면 원이 타원으로 옮겨진다.
+회전은 $\vert\mathbf L\vert$ 를 바꾸지 않으므로 $\vert\mathbf L\vert=1$ 인 원을 $\vert\mathbf L\vert=0.8$ 인 타원으로 옮기지 못한다. 그런데 $\vert\mathbf L\vert^2+\vert\mathbf A\vert^2$ 을 계산하면 원은 $1+0$, 타원은 $0.64+0.36$ 으로 두 궤도 모두 $1$ 이다. $(\mathbf L,\mathbf A)$ 를 6 개 성분으로 보면 두 궤도가 같은 구 위에 있고, 그 구 위에서 $\mathbf L$ 의 길이를 $\mathbf A$ 쪽으로 넘기는 회전이 있으면 원이 타원으로 옮겨진다.
 
 $\mathbf L$ 의 성분들은 Poisson 괄호로 공간의 회전을 만든다. $\mathbf A$ 의 성분을 더하면 괄호가 6 개 성분 안에서 닫히고, 그 괄호가 4 차원 공간의 회전의 괄호와 같다. $\mathbf A$ 의 성분이 만드는 흐름이 $\mathbf L$ 과 $\mathbf A$ 를 섞는 회전이다.
 
@@ -48,10 +48,14 @@ $\mathbf L$ 과 $\mathbf M$ 의 성분 여섯 개의 흐름이 만드는 군의 
 $\varepsilon\_{ijk}$ 를 Levi-Civita 기호(Levi-Civita symbol)라 하면 다음이 성립한다.[^1]
 
 $$
-\lbrace L\_i,L\_j\rbrace=\varepsilon\_{ijk}L\_k,\qquad\lbrace L\_i,A\_j\rbrace=\varepsilon\_{ijk}A\_k,\qquad\lbrace A\_i,A\_j\rbrace=-2H\thinspace\varepsilon\_{ijk}L\_k
+\begin{aligned}
+\lbrace L\_i,L\_j\rbrace&=\varepsilon\_{ijk}L\_k\cr
+\lbrace L\_i,A\_j\rbrace&=\varepsilon\_{ijk}A\_k\cr
+\lbrace A\_i,A\_j\rbrace&=-2H\thinspace\varepsilon\_{ijk}L\_k
+\end{aligned}
 $$
 
-셋째 식의 $-2H$ 를 $\mathbf M$ 의 척도가 지우므로 $\lbrace M\_i,M\_j\rbrace=\varepsilon\_{ijk}L\_k$ 다. 4 차원 공간의 $(i,j)$ 평면 회전을 $R\_{ij}$ 라 하고 $L\_1,L\_2,L\_3$ 을 $R\_{23},R\_{31},R\_{12}$ 에, $M\_1,M\_2,M\_3$ 을 $R\_{14},R\_{24},R\_{34}$ 에 대응시키면, 이 괄호들이 $\mathrm{SO}(4)$ 의 [Lie 대수](lie-algebras.md) $\mathfrak{so}(4)$ 의 괄호와 일치한다.
+$H$ 는 $\mathbf L$, $\mathbf A$ 의 성분과의 괄호가 $0$ 이므로 괄호 안에서 상수처럼 밖으로 나온다. 그래서 셋째 식의 $-2H$ 를 $\mathbf M$ 의 척도 $1/(-2H)$ 가 지우고 $\lbrace M\_i,M\_j\rbrace=\varepsilon\_{ijk}L\_k$ 다. 4 차원 공간의 $(i,j)$ 평면 회전을 $R\_{ij}$ 라 하고 $L\_1,L\_2,L\_3$ 을 $R\_{23},R\_{31},R\_{12}$ 에, $M\_1,M\_2,M\_3$ 을 $R\_{14},R\_{24},R\_{34}$ 에 대응시키면, 이 괄호들이 $\mathrm{SO}(4)$ 의 [Lie 대수](lie-algebras.md) $\mathfrak{so}(4)$ 의 괄호와 일치한다.
 
 ## 두 개의 3 차원 회전
 
@@ -64,7 +68,11 @@ $$
 괄호 관계에서 다음이 나온다.
 
 $$
-\lbrace J^{+}\_i,J^{+}\_j\rbrace=\varepsilon\_{ijk}J^{+}\_k,\qquad\lbrace J^{-}\_i,J^{-}\_j\rbrace=\varepsilon\_{ijk}J^{-}\_k,\qquad\lbrace J^{+}\_i,J^{-}\_j\rbrace=0
+\begin{aligned}
+\lbrace J^{+}\_i,J^{+}\_j\rbrace&=\varepsilon\_{ijk}J^{+}\_k\cr
+\lbrace J^{-}\_i,J^{-}\_j\rbrace&=\varepsilon\_{ijk}J^{-}\_k\cr
+\lbrace J^{+}\_i,J^{-}\_j\rbrace&=0
+\end{aligned}
 $$
 
 이것이 $\mathfrak{so}(4)\cong\mathfrak{so}(3)\oplus\mathfrak{so}(3)$ 이다.
@@ -77,7 +85,16 @@ $$
 \vert\mathbf L\vert^2+\vert\mathbf M\vert^2=\frac{1}{-2H}
 $$
 
-두 식을 합치면 $\vert\mathbf J^{+}\vert^2=\vert\mathbf J^{-}\vert^2=1/(-8H)$ 이다. 에너지가 $E\lt 0$ 인 궤도 하나는 $(\mathbf J^{+},\mathbf J^{-})$ 하나를 정하므로, 궤도들은 반지름이 $1/\sqrt{-8E}$ 인 두 구의 곱 $S^2\times S^2$ 에 놓인다. 충돌 궤도까지 넣으면 이 대응이 전단사이고, $\mathrm{SO}(3)\times\mathrm{SO}(3)$ 이 두 구를 각각 돌리는 작용이 궤도들 위에서 추이적이다.[^2] 직관 절의 원은 $\mathbf J^{\pm}=(0,0,\frac12)$ 이고 타원은 $\mathbf J^{\pm}=(\pm 0.3,0,0.4)$ 이다.
+$\vert\mathbf J^{\pm}\vert^2$ 을 전개하면 교차항 $\pm2\mathbf L\cdot\mathbf M$ 은 $\mathbf L\cdot\mathbf A=0$ 때문에 사라지고, 남은 것에 위 식을 넣는다.
+
+$$
+\begin{aligned}
+\vert\mathbf J^{\pm}\vert^2&=\frac14\bigl(\vert\mathbf L\vert^2+\vert\mathbf M\vert^2\bigr)\cr
+&=\frac{1}{-8H}
+\end{aligned}
+$$
+
+따라서 $\vert\mathbf J^{+}\vert^2=\vert\mathbf J^{-}\vert^2=1/(-8H)$ 이다. 에너지가 $E\lt 0$ 인 궤도 하나는 $(\mathbf J^{+},\mathbf J^{-})$ 하나를 정하므로, 궤도들은 반지름이 $1/\sqrt{-8E}$ 인 두 구의 곱 $S^2\times S^2$ 에 놓인다. 충돌 궤도까지 넣으면 이 대응이 전단사이고, $\mathrm{SO}(3)\times\mathrm{SO}(3)$ 이 두 구를 각각 돌리는 작용이 궤도들 위에서 추이적이다.[^2] 직관 절의 원은 $\mathbf J^{\pm}=(0,0,\frac12)$ 이고 타원은 $\mathbf J^{\pm}=(\pm 0.3,0,0.4)$ 이다.
 
 ## Moser 정칙화
 

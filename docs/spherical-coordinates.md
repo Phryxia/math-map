@@ -14,10 +14,13 @@
 - $\varphi$ 만 바꾸면 반지름 $\rho$ 인 원을 따라 $\rho\thinspace\Delta\varphi$ 만큼 간다.
 - $\theta$ 만 바꾸면 $z$ 축에서 거리 $\rho\sin\varphi$ 인 원을 따라 $\rho\sin\varphi\thinspace\Delta\theta$ 만큼 간다.
 
-세 방향은 서로 수직이므로 조각의 부피는 거의 $\rho^2\sin\varphi\thinspace\Delta\rho\thinspace\Delta\varphi\thinspace\Delta\theta$ 다. 조각을 모두 더한 극한은 세 적분의 곱이다.
+세 방향은 서로 수직이므로 조각의 부피는 거의 $\rho^2\sin\varphi\thinspace\Delta\rho\thinspace\Delta\varphi\thinspace\Delta\theta$ 다. 조각을 모두 더한 극한은 세 적분의 곱이다. $\rho^2$ 을 $0$ 부터 $1$ 까지 적분하면 $1/3$, $\sin\varphi$ 를 $0$ 부터 $\pi$ 까지 적분하면 $2$, $1$ 을 $0$ 부터 $2\pi$ 까지 적분하면 $2\pi$ 다.
 
 $$
-\int_0^{2\pi}\int_0^\pi\int_0^1\rho^2\sin\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta=\frac13\cdot2\cdot2\pi=\frac{4\pi}3
+\begin{aligned}
+\int_0^{2\pi}\int_0^\pi\int_0^1\rho^2\sin\varphi\thinspace d\rho\thinspace d\varphi\thinspace d\theta&=\frac13\cdot2\cdot2\pi\cr
+&=\frac{4\pi}3
+\end{aligned}
 $$
 
 # 정의
@@ -27,7 +30,11 @@ $$
 구면좌표 $(\rho,\varphi,\theta)$, $\rho\ge0$, $0\le\varphi\le\pi$, $0\le\theta\lt 2\pi$ 는 다음 식으로 직교좌표 $(x,y,z)$ 에 대응한다[^1].
 
 $$
-x=\rho\sin\varphi\cos\theta,\qquad y=\rho\sin\varphi\sin\theta,\qquad z=\rho\cos\varphi
+\begin{aligned}
+x&=\rho\sin\varphi\cos\theta\cr
+y&=\rho\sin\varphi\sin\theta\cr
+z&=\rho\cos\varphi
+\end{aligned}
 $$
 
 $\rho$ 를 **동경(radial distance)**, $\varphi$ 를 **극각(polar angle)**, $\theta$ 를 **방위각(azimuthal angle)** 이라 한다. $(\rho\sin\varphi,\theta)$ 는 점의 그림자 $(x,y)$ 의 [극좌표](polar-coordinates.md)이고, $(\rho,\varphi)$ 는 $z$ 축과 그 점을 포함하는 평면에서의 극좌표다.
@@ -56,7 +63,16 @@ $$
 \begin{pmatrix}\sin\varphi\cos\theta&\rho\cos\varphi\cos\theta&-\rho\sin\varphi\sin\theta\cr\sin\varphi\sin\theta&\rho\cos\varphi\sin\theta&\rho\sin\varphi\cos\theta\cr\cos\varphi&-\rho\sin\varphi&0\end{pmatrix}
 $$
 
-셋째 행으로 전개하면 $\cos\varphi\cdot\rho^2\sin\varphi\cos\varphi+\rho\sin\varphi\cdot\rho\sin^2\varphi=\rho^2\sin\varphi$ 다. $\sin\varphi\ge0$ 이므로 절댓값을 붙일 필요가 없다. 행렬식은 $\rho=0$ 과 $z$ 축 위($\varphi=0,\pi$)에서 $0$ 이고, 이 집합은 부피가 $0$ 이어서 적분에 영향을 주지 않는다.
+셋째 행 $(\cos\varphi,-\rho\sin\varphi,0)$ 으로 전개한다. 첫 성분의 소행렬식은 $\rho^2\sin\varphi\cos\varphi$, 둘째 성분의 소행렬식은 $\rho\sin^2\varphi$ 이고, 둘 다 $\cos^2\theta+\sin^2\theta=1$ 로 정리된다. 둘째 성분은 부호 $-$ 와 성분의 $-$ 가 만나 더해진다.
+
+$$
+\begin{aligned}
+\det&=\cos\varphi\cdot\rho^2\sin\varphi\cos\varphi+\rho\sin\varphi\cdot\rho\sin^2\varphi\cr
+&=\rho^2\sin\varphi
+\end{aligned}
+$$
+
+$\sin\varphi\ge0$ 이므로 절댓값을 붙일 필요가 없다. 행렬식은 $\rho=0$ 과 $z$ 축 위($\varphi=0,\pi$)에서 $0$ 이고, 이 집합은 부피가 $0$ 이어서 적분에 영향을 주지 않는다.
 
 ## 구면의 넓이 요소
 
@@ -70,17 +86,30 @@ $$
 \iiint_{\mathbb R^3}f(\rho)\thinspace dx\thinspace dy\thinspace dz=4\pi\int_0^\infty f(\rho)\thinspace\rho^2\thinspace d\rho
 $$
 
-$f=e^{-\rho^2}$ 이면 $\int_0^\infty\rho^2e^{-\rho^2}d\rho=\sqrt\pi/4$ 이므로 적분은 $\pi^{3/2}$ 이고, 한 변수 Gauss 적분 $\sqrt\pi$ 의 세제곱과 같다. $f=\rho^{-\alpha}$ 를 단위공에서 적분하면 $\int_0^1\rho^{2-\alpha}d\rho$ 가 되므로, 원점 근처에서 적분이 유한한 것은 $\alpha\lt 3$ 일 때뿐이다.
+$f=e^{-\rho^2}$ 이면 $\rho^2e^{-\rho^2}$ 을 $\rho$ 와 $\rho e^{-\rho^2}$ 의 곱으로 보고 부분적분한다. 경계항은 $0$ 이고 남는 것은 한 변수 Gauss 적분의 절반의 $\tfrac12$ 배다.
+
+$$
+\begin{aligned}
+\int_0^\infty\rho^2e^{-\rho^2}d\rho&=\frac12\int_0^\infty e^{-\rho^2}d\rho\cr
+&=\frac{\sqrt\pi}{4}
+\end{aligned}
+$$
+
+따라서 적분은 $\pi^{3/2}$ 이고, 한 변수 Gauss 적분 $\sqrt\pi$ 의 세제곱과 같다. $f=\rho^{-\alpha}$ 를 단위공에서 적분하면 $\int_0^1\rho^{2-\alpha}d\rho$ 가 되므로, 원점 근처에서 적분이 유한한 것은 $\alpha\lt 3$ 일 때뿐이다.
 
 ## Laplace 연산자의 구면좌표 표현
 
 [Laplace 연산자](laplace-operator.md) $\Delta u=u_{xx}+u_{yy}+u_{zz}$ 는 구면좌표에서 다음이 된다.
 
 $$
-\Delta u=\frac{1}{\rho^2}\frac{\partial}{\partial\rho}\Bigl(\rho^2\frac{\partial u}{\partial\rho}\Bigr)+\frac{1}{\rho^2\sin\varphi}\frac{\partial}{\partial\varphi}\Bigl(\sin\varphi\frac{\partial u}{\partial\varphi}\Bigr)+\frac{1}{\rho^2\sin^2\varphi}\frac{\partial^2u}{\partial\theta^2}
+\begin{aligned}
+\Delta u&=\frac{1}{\rho^2}\frac{\partial}{\partial\rho}\Bigl(\rho^2\frac{\partial u}{\partial\rho}\Bigr)\cr
+&\quad+\frac{1}{\rho^2\sin\varphi}\frac{\partial}{\partial\varphi}\Bigl(\sin\varphi\frac{\partial u}{\partial\varphi}\Bigr)\cr
+&\quad+\frac{1}{\rho^2\sin^2\varphi}\frac{\partial^2u}{\partial\theta^2}
+\end{aligned}
 $$
 
-$u=1/\rho$ 이면 $\rho^2u_\rho=-1$ 이 상수이므로 첫 항이 $0$ 이고, 나머지 항도 $0$ 이다. 곧 $1/\rho$ 는 원점 밖에서 $\Delta u=0$ 을 만족한다. 이것이 점 전하와 점 질량의 퍼텐셜이다.
+$u=1/\rho$ 이면 $\rho^2u_\rho=-1$ 이 상수이므로 첫 항이 $0$ 이고, $u$ 가 두 각에 의존하지 않으므로 나머지 항도 $0$ 이다. 곧 $1/\rho$ 는 원점 밖에서 $\Delta u=0$ 을 만족한다. 이것이 점 전하와 점 질량의 퍼텐셜이다.
 
 ## 원기둥좌표
 

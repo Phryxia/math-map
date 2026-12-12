@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (256/333). 다음 문서: 257 kepler-equation. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (266/333). 다음 문서: 267 solitons. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -264,6 +264,16 @@
 | polar-coordinates | 심장형 넓이의 세 항, 길이 공식의 미분 계산, Jacobi 행렬식을 적었다 |
 | kepler-laws | z'' 의 두 단계 미분과 Binet 방정식의 연쇄법칙 단계를 적었다 |
 | bertrand-orbit-theorem | β² 를 얻는 J' 계산과, 닫히려면 β 가 유리수여야 하는 까닭을 적었다 |
+| kepler-equation | 쓸린 넓이 계산, 거리 공식의 전개, 반각 공식 단계를 적었다 |
+| lagrange-points | ω² ≈ GM 의 근거, L₁ 근사의 정리 단계, ∂Ω/∂x 의 일반식, Jacobi 적분의 미분을 적었다 |
+| hill-regions | L₄ 의 좌표가 나오는 까닭과 2Ω(L₄) 의 세 항을 밝혔다 |
+| laplace-runge-lenz-vector | L 의 크기가 h 임을 밝히고, 보존 증명의 삼중 벡터곱 단계, 궤도 방정식 풀이, A 의 크기 전개를 적었다 |
+| kepler-problem-so4-symmetry | 예의 에너지와 크기 계산, H 가 괄호 밖으로 나오는 까닭, J± 크기의 전개를 적었다 |
+| lyapunov-orbits | c₂ 의 정의, 특성방정식이 나오는 행렬식, s² 값, 진폭의 근거를 적었다 |
+| spherical-coordinates | 공 부피의 세 적분, Jacobi 행렬식의 여인수 전개, Gauss 꼴 적분의 부분적분을 적었다 |
+| schrodinger-equation | 열방정식에서 s=it 로 바꾸는 근거와 절댓값 계산, 바닥 상태 검산, 확률 보존의 켤레선형 단계를 적었다 |
+| uncertainty-principle | 예의 분산이 정규분포에서 나옴을 밝히고, 평행이동과 변조의 뜻, 부분적분 단계를 적었다 |
+| noether-theorem | 합 규약, 회전의 생성자 계산, 증명의 곱의 미분 단계, 에너지 보존의 근거를 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

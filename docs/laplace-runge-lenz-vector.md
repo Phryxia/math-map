@@ -8,7 +8,7 @@
 
 [Kepler 법칙](kepler-laws.md)에서는 $u=1/r$ 의 미분방정식을 풀어 궤도 $r=\ell/(1+e\cos\theta)$ 를 얻었다. 그 결과에서 거꾸로, 근일점에서 위치와 속도가 어떤 값인지 본다.
 
-근일점에서 행성은 태양에서 거리 $r\_p=\ell/(1+e)$ 에 있고 속도는 위치에 수직이며 크기는 $h/r\_p$ 다. $h=r^2\theta'$ 는 면적 속도의 두 배다. 속도와 각운동량 벡터 $\mathbf L$ 의 [벡터곱](cross-product.md)은 위치와 같은 방향이고 길이가 $h^2/r\_p$ 다. 여기서 위치 방향의 단위벡터에 $GM$ 을 곱한 것을 빼면 다음이 남는다.
+근일점에서 행성은 태양에서 거리 $r\_p=\ell/(1+e)$ 에 있고 속도는 위치에 수직이며 크기는 $h/r\_p$ 다. $h=r^2\theta'$ 는 면적 속도의 두 배이고, 각운동량 벡터 $\mathbf L$ 의 크기다. 속도와 $\mathbf L$ 의 [벡터곱](cross-product.md)은 위치와 같은 방향이고 길이가 $h^2/r\_p$ 다. 여기서 위치 방향의 단위벡터에 $GM$ 을 곱한 것을 빼면 다음이 남는다.
 
 $$
 \left(\frac{h^2}{r_p}-GM\right)\hat{\mathbf x}=GM\left(\frac{\ell}{r_p}-1\right)\hat{\mathbf x}=GMe\thinspace\hat{\mathbf x}
@@ -30,30 +30,48 @@ $$
 
 ## 보존
 
-$\mathbf L$ 은 $\mathbf L'=\mathbf v\times\mathbf v+\mathbf x\times\mathbf x''=\mathbf 0$ 이므로 상수다. $\mathbf A$ 를 미분하면 첫 항은 다음이다.
+$\mathbf L$ 은 $\mathbf L'=\mathbf v\times\mathbf v+\mathbf x\times\mathbf x''=\mathbf 0$ 이므로 상수다. $\mathbf x''$ 는 $\mathbf x$ 와 평행해서 둘째 항도 $\mathbf 0$ 이다. $\mathbf A$ 를 미분하면, $\mathbf L$ 이 상수이므로 첫 항은 $\mathbf x''\times\mathbf L$ 이고, 이것을 삼중 벡터곱 공식으로 펼친다.
 
 $$
-(\mathbf v\times\mathbf L)'=\mathbf x''\times\mathbf L=-\frac{GM}{r^3}\thinspace\mathbf x\times(\mathbf x\times\mathbf v)=-\frac{GM}{r^3}\bigl((\mathbf x\cdot\mathbf v)\mathbf x-r^2\mathbf v\bigr)
+\mathbf a\times(\mathbf b\times\mathbf c)=(\mathbf a\cdot\mathbf c)\mathbf b-(\mathbf a\cdot\mathbf b)\mathbf c
 $$
 
-$\mathbf x\cdot\mathbf v=rr'$ 이므로 이것은 $GM\mathbf v/r-GMr'\mathbf x/r^2$ 이고, $GM\mathbf x/r$ 의 도함수와 같다. 따라서 $\mathbf A'=\mathbf 0$ 이다.
+$$
+\begin{aligned}
+(\mathbf v\times\mathbf L)'&=-\frac{GM}{r^3}\thinspace\mathbf x\times(\mathbf x\times\mathbf v)\cr
+&=-\frac{GM}{r^3}\bigl((\mathbf x\cdot\mathbf v)\mathbf x-r^2\mathbf v\bigr)
+\end{aligned}
+$$
+
+$r^2=\mathbf x\cdot\mathbf x$ 를 미분하면 $\mathbf x\cdot\mathbf v=rr'$ 이므로 이것은 다음과 같다. 둘째 항 $GM\mathbf x/r$ 를 몫의 미분으로 미분한 것과 같으므로 $\mathbf A'=\mathbf 0$ 이다.
+
+$$
+\begin{aligned}
+(\mathbf v\times\mathbf L)'&=\frac{GM}{r}\mathbf v-\frac{GMr'}{r^2}\mathbf x\cr
+&=\Bigl(GM\frac{\mathbf x}{r}\Bigr)'
+\end{aligned}
+$$
 
 ## 궤도 방정식
 
-$\mathbf A$ 와 $\mathbf x$ 의 사이각을 $\theta$ 라 한다. 스칼라 삼중곱으로 $\mathbf x\cdot(\mathbf v\times\mathbf L)=(\mathbf x\times\mathbf v)\cdot\mathbf L=h^2$ 이므로 다음이 성립한다.
+$\mathbf A$ 와 $\mathbf x$ 의 사이각을 $\theta$ 라 한다. 스칼라 삼중곱으로 $\mathbf x\cdot(\mathbf v\times\mathbf L)=(\mathbf x\times\mathbf v)\cdot\mathbf L=h^2$ 이고, $\mathbf x\cdot GM\mathbf x/r=GMr$ 이므로 다음이 성립한다.
 
 $$
 r\vert\mathbf A\vert\cos\theta=\mathbf x\cdot\mathbf A=h^2-GMr
 $$
 
-$r$ 에 대해 풀면 $r=\ell/(1+e\cos\theta)$, $e=\vert\mathbf A\vert/(GM)$ 이다. 궤도는 원점을 초점으로 하고 이심률이 $e$ 인 [원뿔곡선](conic-sections.md)이고, $\mathbf A$ 는 $\theta=0$, 곧 원점에 가장 가까운 점의 방향을 가리킨다.
+$GMr$ 을 좌변으로 옮기면 $r(GM+\vert\mathbf A\vert\cos\theta)=h^2$ 이다. 양변을 $GM$ 으로 나누고 $\ell=h^2/(GM)$, $e=\vert\mathbf A\vert/(GM)$ 으로 쓰면 $r=\ell/(1+e\cos\theta)$ 다. 궤도는 원점을 초점으로 하고 이심률이 $e$ 인 [원뿔곡선](conic-sections.md)이고, $\mathbf A$ 는 $\theta=0$, 곧 원점에 가장 가까운 점의 방향을 가리킨다.
 
 ## 에너지와의 관계
 
-에너지 $E=\frac12\vert\mathbf v\vert^2-GM/r$ 도 보존된다. $\mathbf v\perp\mathbf L$ 이므로 $\vert\mathbf v\times\mathbf L\vert=\vert\mathbf v\vert h$ 이고, $\vert\mathbf A\vert^2$ 을 전개해 정리하면 다음이 나온다.
+에너지 $E=\frac12\vert\mathbf v\vert^2-GM/r$ 도 보존된다. $\mathbf v\perp\mathbf L$ 이므로 $\vert\mathbf v\times\mathbf L\vert=\vert\mathbf v\vert h$ 다. $\vert\mathbf A\vert^2$ 을 전개하면 교차항은 궤도 방정식 절의 $\mathbf x\cdot(\mathbf v\times\mathbf L)=h^2$ 로 계산되고, $E$ 가 든 꼴로 묶인다.
 
 $$
-\vert\mathbf A\vert^2=G^2M^2+2Eh^2
+\begin{aligned}
+\vert\mathbf A\vert^2&=\vert\mathbf v\vert^2h^2-\frac{2GMh^2}{r}+G^2M^2\cr
+&=2h^2\Bigl(\frac12\vert\mathbf v\vert^2-\frac{GM}{r}\Bigr)+G^2M^2\cr
+&=G^2M^2+2Eh^2
+\end{aligned}
 $$
 
 $E\lt 0$ 이면 $e\lt 1$ 이라 궤도가 타원이고, $E=0$ 이면 포물선, $E\gt 0$ 이면 쌍곡선이다.
