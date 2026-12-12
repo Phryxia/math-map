@@ -34,23 +34,35 @@ $$
 y(x) \thickspace=\thickspace \exp\left(\frac{1}{\epsilon}\sum_{n \ge 0}\epsilon^{n} S_n(x)\right)
 $$
 
-최저 두 차수는 다음이고, 앞의 것을 **eikonal 방정식(eikonal equation)**, 뒤의 것을 **수송 방정식(transport equation)** 이라 한다.
+위의 지수 전체를 $\Phi$ 로 쓰면 $y'=\Phi'y$ 이고 한 번 더 미분하면 $y''=(\Phi''+\Phi'^2)y$ 다. 이를 방정식에 넣고 $y$ 로 나누면 다음이 된다.
+
+$$
+\epsilon^2\Phi'^2+\epsilon^2\Phi''=Q
+$$
+
+$\Phi'^2$ 를 전개하면 $\epsilon^{-2}$ 의 계수가 $(S_0')^2$, $\epsilon^{-1}$ 의 계수가 $2S_0'S_1'$ 이다. $\Phi''$ 의 $\epsilon^{-1}$ 계수는 $S_0''$ 다. 그래서 $\epsilon^2$ 을 곱한 좌변에서 $\epsilon^0$ 항과 $\epsilon^1$ 항을 따로 모으면 최저 두 차수가 다음이다. 앞의 것을 **eikonal 방정식(eikonal equation)**, 뒤의 것을 **수송 방정식(transport equation)** 이라 한다.
 
 $$
 (S_0')^2 = Q, \qquad 2S_0'S_1' + S_0'' = 0
 $$
 
-풀면 $S_0=\pm\int^x\sqrt Q\thinspace dt$ 이고 $S_1=-\tfrac14\log Q$ 이므로 두 독립해가 다음이다.
+첫 식에서 $S_0'=\pm\sqrt Q$ 이므로 $S_0=\pm\int^x\sqrt Q\thinspace dt$ 다. 둘째 식을 $S_1'$ 에 대해 풀면 다음이고, $S_0'^2=Q$ 이므로 $\log S_0'=\tfrac12\log Q$ 다.
+
+$$
+S_1'=-\frac{S_0''}{2S_0'}=-\frac12(\log S_0')'=-\frac14(\log Q)'
+$$
+
+그래서 $S_1=-\tfrac14\log Q$ 이고 $e^{S_1}=Q^{-1/4}$ 가 앞인자가 된다. 두 독립해가 다음이다.
 
 $$
 y_{\pm}(x) \thickspace\sim\thickspace \frac{1}{Q(x)^{1/4}}\exp\left(\pm\frac{1}{\epsilon}\int^{x}\sqrt{Q(t)}\thinspace dt\right)
 $$
 
-$Q\lt 0$ 인 영역에서는 지수가 순허수가 되어 $\lvert Q\rvert^{-1/4}\cos$ 와 $\lvert Q\rvert^{-1/4}\sin$ 꼴의 진동해가 된다. 직관 절의 상수 $Q=k^2$ 이면 $S_0=\pm kx$, $S_1=0$ 이고 WKB 해가 정확한 해다. $Q=x$ 이면 $x\gt 0$ 에서 $y_\pm\sim x^{-1/4}\exp(\pm\tfrac{2}{3\epsilon}x^{3/2})$ 다.
+$Q\lt 0$ 인 영역에서는 지수가 순허수가 되어 $\lvert Q\rvert^{-1/4}\cos$ 와 $\lvert Q\rvert^{-1/4}\sin$ 꼴의 진동해가 된다. 직관 절의 상수 $Q=k^2$ 이면 $S_0=\pm kx$, $S_1=0$ 이고 WKB 해가 정확한 해다. $Q=x$ 이면 $\int_0^x\sqrt t\thinspace dt=\tfrac23x^{3/2}$ 이고 $Q^{-1/4}=x^{-1/4}$ 이므로 $x\gt 0$ 에서 $y_\pm\sim x^{-1/4}\exp(\pm\tfrac{2}{3\epsilon}x^{3/2})$ 다.
 
 ## 타당성 조건
 
-전개가 점근적이려면 다음 차수가 앞 차수보다 작아야 한다.
+전개가 점근적이려면 다음 차수가 앞 차수보다 작아야 한다. 지수 안에서 $\epsilon^{-1}S_0'$ 와 $S_1'$ 을 견주면, $S_0'=\sqrt Q$ 와 $S_1'=-Q'/(4Q)$ 이므로 둘의 비는 $\epsilon Q'/(4Q^{3/2})$ 규모다. 이 비가 작아야 하므로 조건은 다음이다.
 
 $$
 \epsilon\thinspace\frac{\lvert Q' \rvert}{\lvert Q \rvert^{3/2}} \thickspace\ll\thickspace 1
@@ -119,7 +131,13 @@ $$
 \int_0^{E}\sqrt{2(E-x)}\thinspace dx=\frac{2\sqrt2}{3}E^{3/2}=\pi\Big(n+\frac34\Big)
 $$
 
-이고 $n=0$ 에서 $E_0=1.8416$ 이며 정확값은 $-a_1/2^{1/3}=1.8558$ 이다. 같은 문제를 $V=\lvert x\rvert$ 의 홀함수 상태로 보면 $\mu=2$ 조건의 $n=1$ 이 되어 같은 값이 나온다.
+이다. 적분은 $u=E-x$ 로 바꾸면 $\sqrt2\int_0^Eu^{1/2}du$ 이고 $u^{1/2}$ 의 적분이 $\tfrac23E^{3/2}$ 이므로 가운데 값이 나온다. 이를 $E$ 에 대해 풀면
+
+$$
+E=\left(\frac{3\pi}{2\sqrt2}\Big(n+\frac34\Big)\right)^{2/3}
+$$
+
+이고 $n=0$ 에서 $E_0=1.8416$ 이다. 정확값은 Airy 함수의 첫 영점 $a_1$ 로 $-a_1/2^{1/3}=1.8558$ 이다. 같은 문제를 $V=\lvert x\rvert$ 의 홀함수 상태로 보면 $\mu=2$ 조건의 $n=1$ 이 되어 같은 값이 나온다.
 
 $\mu$ 는 [정상위상법](stationary-phase.md)에서 임계점의 기여에 붙던 위상 $e^{i\pi\sigma(H)/4}$ 의 부호수다. 반고전 극한에서 파동함수는 고전 궤도들의 합이고 각 궤도의 기여에 작용 $S/\hbar$ 와 함께 이 위상이 붙는다.
 

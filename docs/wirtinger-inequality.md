@@ -47,7 +47,7 @@ $$
 \int\_0^{2\pi}f^2=2\pi\sum\_{n\in\mathbb{Z}}\vert c\_n\vert^2,\qquad\int\_0^{2\pi}(f')^2=2\pi\sum\_{n\in\mathbb{Z}}n^2\vert c\_n\vert^2
 $$
 
-도함수의 계수가 $inc\_n$ 인 것은 [부분적분](integration-by-parts.md)으로 얻는다. 평균 조건이 $c\_0=0$ 을 주므로 두 합에서 $n=0$ 항이 빠지고, 남은 항에서 $n^2\ge 1$ 이다. 두 합의 차는 $2\pi\sum(n^2-1)\vert c\_n\vert^2\ge 0$ 이고, 이 값이 $0$ 인 것은 $\vert n\vert\ge 2$ 인 모든 계수가 $0$ 인 것과 동치다.
+도함수의 계수가 $inc\_n$ 인 것은 [부분적분](integration-by-parts.md)으로 얻는다. $f$ 의 주기가 $2\pi$ 라 경계항 $f(t)e^{-int}$ 가 두 끝에서 같아 지워지고, $e^{-int}$ 의 도함수 $-ine^{-int}$ 에서 $in$ 이 나온다. 평균 조건이 $c\_0=0$ 을 주므로 두 합에서 $n=0$ 항이 빠지고, 남은 항에서 $n^2\ge 1$ 이다. 두 합의 차는 $2\pi\sum(n^2-1)\vert c\_n\vert^2\ge 0$ 이고, 이 값이 $0$ 인 것은 $\vert n\vert\ge 2$ 인 모든 계수가 $0$ 인 것과 동치다. 그때 $f=c\_1e^{it}+c\_{-1}e^{-it}$ 이고, $f$ 가 실수값이라 $c\_{-1}=\overline{c\_1}$ 이어서 $a\cos t+b\sin t$ 꼴이다.
 
 ## 상수의 최적성
 
@@ -57,7 +57,15 @@ $$
 \int\_0^{L}f^2\le\Bigl(\frac{L}{2\pi}\Bigr)^2\int\_0^{L}(f')^2
 $$
 
-$f(t)=\sin(2\pi t/L)$ 에서 등호가 성립하므로 상수 $(L/2\pi)^2$ 보다 작은 상수로는 부등식이 거짓이다. 치환 $t\mapsto 2\pi t/L$ 로 주기 $2\pi$ 의 경우에서 옮긴다.
+$f(t)=\sin(2\pi t/L)$ 에서 등호가 성립하므로 상수 $(L/2\pi)^2$ 보다 작은 상수로는 부등식이 거짓이다. 주기 $2\pi$ 의 경우에서 옮기려면 $g(s)=f(Ls/2\pi)$ 로 둔다. $t=Ls/2\pi$ 라 $dt=\frac{L}{2\pi}ds$ 이고 $f'(t)=\frac{2\pi}{L}g'(s)$ 이므로 다음이다.
+
+$$
+\begin{aligned}
+\int\_0^Lf^2\thinspace dt&=\frac{L}{2\pi}\int\_0^{2\pi}g^2\thinspace ds\cr
+&\le\frac{L}{2\pi}\int\_0^{2\pi}(g')^2\thinspace ds\cr
+&=\Bigl(\frac{L}{2\pi}\Bigr)^2\int\_0^L(f')^2\thinspace dt
+\end{aligned}
+$$
 
 ## Dirichlet 경계조건 판본
 
@@ -67,7 +75,7 @@ $$
 \int\_0^{L}f^2\le\Bigl(\frac{L}{\pi}\Bigr)^2\int\_0^{L}(f')^2
 $$
 
-증명은 $f$ 를 홀함수로 확장해 주기 $2L$ 의 경우로 옮기는 것이다. 홀함수의 평균이 $0$ 이고 확장한 함수의 Fourier 급수에 사인 항만 남으므로, $n$ 차 항의 주파수가 $n\pi/L$ 이고 가장 작은 것이 $\pi/L$ 이다. 등호는 $f(t)=a\sin(\pi t/L)$ 에서 성립한다.
+증명은 $f$ 를 홀함수로 확장해 주기 $2L$ 의 경우로 옮기는 것이다. 홀함수의 평균이 $0$ 이라 주기 $2L$ 판본을 쓸 수 있고, 그 상수가 $(2L/2\pi)^2=(L/\pi)^2$ 이다. $\lbrack -L,L\rbrack$ 위의 두 적분은 각각 $\lbrack 0,L\rbrack$ 위 적분의 두 배라 비가 그대로다. 확장한 함수의 확장한 함수의 Fourier 급수에 사인 항만 남으므로, $n$ 차 항의 주파수가 $n\pi/L$ 이고 가장 작은 것이 $\pi/L$ 이다. 등호는 $f(t)=a\sin(\pi t/L)$ 에서 성립한다.
 
 ## 고차원 판본
 

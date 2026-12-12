@@ -72,7 +72,7 @@ $U$ 가 두 평행한 초평면 사이 $\lbrace 0\lt x_1\lt d\rbrace$ 에 들어
 
 ## 크기에 대한 변화
 
-$U$ 를 $t\gt 0$ 배로 늘린 $tU$ 에서 $u_t(x)=u(x/t)$ 를 쓰면 $C_P(tU,p)=t\thinspace C_P(U,p)$ 다. 전체 공간 $\mathbb R^n$ 에서는 상수가 없다. 고정한 $\varphi\in C_c^\infty(\mathbb R^n)$ 로 $\varphi(x/R)$ 를 넣으면 $\int u^2$ 는 $R^n$ 에, $\int\vert\nabla u\vert^2$ 는 $R^{n-2}$ 에 비례하므로 비가 $R^2$ 에 비례해 커진다.
+$U$ 를 $t\gt 0$ 배로 늘린 $tU$ 에서 $u_t(x)=u(x/t)$ 를 쓰면 $C_P(tU,p)=t\thinspace C_P(U,p)$ 다. $x=ty$ 로 치환하면 $\int_{tU}\vert u_t\vert^p=t^n\int_U\vert u\vert^p$ 이고, $\nabla u_t$ 에 $1/t$ 이 붙어 $\int_{tU}\vert\nabla u_t\vert^p=t^{n-p}\int_U\vert\nabla u\vert^p$ 이다. 두 노름의 비는 $t^{n/p}/t^{(n-p)/p}=t$ 배가 된다. 전체 공간 $\mathbb R^n$ 에서는 상수가 없다. 고정한 $\varphi\in C_c^\infty(\mathbb R^n)$ 로 $\varphi(x/R)$ 를 넣으면 $\int u^2$ 는 $R^n$ 에, $\int\vert\nabla u\vert^2$ 는 $R^{n-2}$ 에 비례하므로 비가 $R^2$ 에 비례해 커진다.
 
 ## 연결성
 
@@ -94,7 +94,7 @@ $$
 \int f^2d\gamma_n-\Bigl(\int f\thinspace d\gamma_n\Bigr)^2\le\int\vert\nabla f\vert^2d\gamma_n
 $$
 
-상수 $1$ 은 차원 $n$ 에 의존하지 않고, $f(x)=x_1$ 에서 양변이 모두 $1$ 이 되어 등호가 성립한다. 증명은 $n=1$ 에서 $f$ 를 $\gamma_1$ 에 대해 정규직교인 [Hermite 다항식](hermite-polynomials.md) $h_k$ 로 전개하는 것이다. $h_k'=\sqrt k\thinspace h_{k-1}$ 이므로 분산 쪽 계수에 $k\ge 1$ 이 곱해진 것이 기울기 쪽이다. 직관 절의 사인 전개와 같은 계산이다.
+상수 $1$ 은 차원 $n$ 에 의존하지 않고, $f(x)=x_1$ 에서 양변이 모두 $1$ 이 되어 등호가 성립한다. 증명은 $n=1$ 에서 $f$ 를 $\gamma_1$ 에 대해 정규직교인 [Hermite 다항식](hermite-polynomials.md) $h_k$ 로 전개하는 것이다. $f=\sum_ka_kh_k$ 라 하면 $h_0=1$ 이라 분산은 $\sum_{k\ge 1}a_k^2$ 이다. $h_k'=\sqrt k\thinspace h_{k-1}$ 이므로 $f'=\sum_{k\ge 1}a_k\sqrt k\thinspace h_{k-1}$ 이고 $\int(f')^2d\gamma_1=\sum_{k\ge 1}ka_k^2$ 이다. 항마다 $k\ge 1$ 이라 부등식이 나온다. 직관 절의 사인 전개와 같은 계산이다.
 
 ## 이산 판본
 
@@ -104,7 +104,7 @@ $\lbrace -1,1\rbrace^n$ 위의 함수 $f$ 에 대해 분산은 좌표마다의 �
 
 - [Lax–Milgram 정리](lax-milgram.md)로 [Dirichlet 문제](dirichlet-problem.md) $-\Delta u=f$ 를 풀 때, 쌍선형형식 $\int\nabla u\cdot\nabla v$ 의 강제성(coercivity)을 이 부등식으로 확인한다. Dirichlet 판본이 $\Vert\nabla u\Vert\_{L^2}$ 를 $W_0^{1,2}(U)$ 의 노름과 동치인 노름으로 만든다.
 - [변분법의 직접법](direct-method.md)에서 경계값을 고정한 Dirichlet 에너지의 최소화열이 $W^{1,2}(U)$ 에서 유계라는 것을 이 부등식으로 보인다.
-- [열방정식](heat-equation.md) $u_t=\Delta u$ 의 경계값 $0$ 인 해는 $\frac{d}{dt}\int u^2=-2\int\vert\nabla u\vert^2\le-2\lambda_1\int u^2$ 를 만족하므로 $\Vert u(t)\Vert\_{L^2}\le e^{-\lambda_1t}\Vert u(0)\Vert\_{L^2}$ 다. [Navier–Stokes 방정식](navier-stokes-equations.md)에서 바깥 힘이 없을 때 운동 에너지가 지수적으로 줄어드는 것도 같은 계산이다.
+- [열방정식](heat-equation.md) $u_t=\Delta u$ 의 경계값 $0$ 인 해는 $\frac{d}{dt}\int u^2=2\int u\Delta u$ 이고, 부분적분하면 $-2\int\vert\nabla u\vert^2$ 이다. Poincaré 부등식으로 이것이 $-2\lambda_1\int u^2$ 이하이므로 $\Vert u(t)\Vert\_{L^2}\le e^{-\lambda_1t}\Vert u(0)\Vert\_{L^2}$ 다. [Navier–Stokes 방정식](navier-stokes-equations.md)에서 바깥 힘이 없을 때 운동 에너지가 지수적으로 줄어드는 것도 같은 계산이다.
 - [Stokes 방정식](stokes-equations.md)의 해의 존재 증명에서 속도장 공간의 노름을 기울기의 $L^2$ 노름으로 바꿀 때 쓴다.
 - Gauss 측도의 판본은 정규분포를 따르는 [확률변수](random-variables.md)의 함수의 분산을 기울기로 누르고, 이 분산 상한에 [Chebyshev 부등식](chebyshev-inequality.md)을 쓰면 꼬리 확률의 상한이 나온다. [집중부등식](concentration-inequalities.md)이 같은 함수에 지수 꼬리를 준다.
 

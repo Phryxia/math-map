@@ -8,13 +8,19 @@
 
 길이 $\lambda$ 인 구간의 지시함수 $f=g=\mathbf 1\_{\lbrack 0,\lambda\rbrack}$ 의 합성곱을 구한다. 합성곱 문서의 직관 절과 같은 계산으로 $f\ast g$ 는 $\lbrack 0,2\lambda\rbrack$ 위에 놓이고 $x=\lambda$ 에서 높이 $\lambda$ 인 삼각형 함수다.
 
-세 함수의 크기를 [Lᵖ 공간](lp-spaces.md)의 노름으로 잰다. $\Vert f\Vert\_p=\lambda^{1/p}$, $\Vert g\Vert\_q=\lambda^{1/q}$ 이다. 삼각형의 $r$ 제곱을 적분하면 $\lambda^r\cdot\lambda\cdot 2/(r+1)$ 이므로 다음이 나온다.
+세 함수의 크기를 [Lᵖ 공간](lp-spaces.md)의 노름으로 잰다. 지시함수의 $p$ 제곱은 자기 자신이므로 $\Vert f\Vert\_p=\lambda^{1/p}$, $\Vert g\Vert\_q=\lambda^{1/q}$ 이다. 삼각형은 꼭짓점 양쪽이 대칭이고 왼쪽 절반이 $t\mapsto t$ 이므로 $r$ 제곱의 적분은 다음이다.
+
+$$
+\Vert f\ast g\Vert\_r^r=2\int_0^\lambda t^r\thinspace dt=\frac{2\lambda^{r+1}}{r+1}
+$$
+
+$r$ 제곱근을 취하면 $\Vert f\ast g\Vert\_r=\lambda^{1+1/r}(2/(r+1))^{1/r}$ 이고, 이를 $\lambda^{1/p}\lambda^{1/q}$ 로 나누면 다음이 나온다.
 
 $$
 \frac{\Vert f\ast g\Vert\_r}{\Vert f\Vert\_p\Vert g\Vert\_q}=\lambda^{1+\frac1r-\frac1p-\frac1q}\left(\frac{2}{r+1}\right)^{1/r}
 $$
 
-$\lambda$ 의 지수가 양수이면 $\lambda\to\infty$ 에서 이 비가 한없이 커지고, 음수이면 $\lambda\to 0$ 에서 한없이 커진다. 비가 모든 $\lambda$ 에서 유계이려면 지수가 $0$ 이어야 하고, 그때 비는 $(2/(r+1))^{1/r}\le 1$ 이다. 구간의 길이를 바꾸는 계산이 세 지수 사이의 등식을 정하고, 그 등식 아래에서 비가 $1$ 을 넘지 않는다는 것이 이 부등식의 내용이다.
+$\lambda$ 의 지수가 양수이면 $\lambda\to\infty$ 에서 이 비가 한없이 커지고, 음수이면 $\lambda\to 0$ 에서 한없이 커진다. 비가 모든 $\lambda$ 에서 유계이려면 지수가 $0$ 이어야 하고, 그때 비는 $(2/(r+1))^{1/r}$ 이다. $r\ge1$ 이면 $2/(r+1)\le1$ 이므로 이 값은 $1$ 이하다. 구간의 길이를 바꾸는 계산이 세 지수 사이의 등식을 정하고, 그 등식 아래에서 비가 $1$ 을 넘지 않는다는 것이 이 부등식의 내용이다.
 
 # 정의
 
@@ -31,7 +37,7 @@ $$
 - $p$ 와 $q$ 가 [Hölder 부등식](holder-inequality.md)의 켤레 지수이면 $(p,q,\infty)$ 는 Young 지수다.
 - $(4/3,4/3,2)$ 는 $3/4+3/4=1+1/2$ 이므로 Young 지수다.
 
-등식에서 $1/p+1/q\ge 1$ 이고 $r\ge\max(p,q)$ 가 따라 나온다. 직관 절의 계산에 따라 $\mathbb R^n$ 에서는 이 등식을 만족하지 않는 지수로 같은 꼴의 부등식이 성립하지 않는다.
+등식에서 $1/p+1/q=1+1/r\ge 1$ 이다. 또 $1/q\le1$ 이므로 $1/r=1/p+(1/q-1)\le1/p$ 이고, 같은 이유로 $1/r\le1/q$ 여서 $r\ge\max(p,q)$ 가 따라 나온다. 직관 절의 계산에 따라 $\mathbb R^n$ 에서는 이 등식을 만족하지 않는 지수로 같은 꼴의 부등식이 성립하지 않는다.
 
 # 성질
 
@@ -55,7 +61,9 @@ $$
 \vert f(x-y)g(y)\vert=\bigl(\vert f(x-y)\vert^p\vert g(y)\vert^q\bigr)^{1/r}\cdot\vert f(x-y)\vert^{1-p/r}\cdot\vert g(y)\vert^{1-q/r}
 $$
 
-세 인수에 지수 $r$, $pr/(r-p)$, $qr/(r-q)$ 의 Hölder 부등식을 쓴다. 역수의 합은 $1/r+(1/p-1/r)+(1/q-1/r)$ 이고 Young 지수의 등식으로 $1$ 이다. 그 결과는 다음과 같다.
+우변에서 $\vert f(x-y)\vert$ 의 지수를 더하면 $p/r+(1-p/r)=1$ 이므로 좌변과 맞고, $\vert g(y)\vert$ 쪽도 같다. 세 인수에 지수 $r$, $pr/(r-p)$, $qr/(r-q)$ 의 Hölder 부등식을 쓴다. 역수의 합은 $1/r+(1/p-1/r)+(1/q-1/r)$ 이고 Young 지수의 등식으로 $1$ 이다.
+
+둘째 인수를 $pr/(r-p)$ 제곱하면 $\vert f(x-y)\vert^p$ 가 되고, 그 $y$ 적분은 평행이동해도 $\Vert f\Vert\_p^p$ 다. 그래서 둘째 인수의 노름은 $\Vert f\Vert\_p^{p(r-p)/(pr)}=\Vert f\Vert\_p^{1-p/r}$ 이고, 셋째 인수도 같은 계산으로 $\Vert g\Vert\_q^{1-q/r}$ 이다. 양변을 $r$ 제곱한 결과는 다음과 같다.
 
 $$
 \vert f\ast g(x)\vert^r\le\int\vert f(x-y)\vert^p\vert g(y)\vert^q\thinspace dy\cdot\Vert f\Vert\_p^{r-p}\Vert g\Vert\_q^{r-q}
@@ -87,7 +95,7 @@ $1\lt p,q,r\lt\infty$ 이면 $g$ 가 $L^q$ 에 들지 않고 $\lbrace\vert g\ver
 
 - [Banach 대수](banach-algebras.md). Young 지수 $(1,1,1)$ 의 부등식 $\Vert f\ast g\Vert\_1\le\Vert f\Vert\_1\Vert g\Vert\_1$ 에 따라 $L^1(\mathbb R^n)$ 은 합성곱을 곱으로 하는 Banach 대수다.
 - 근사 항등원. 합성곱 문서의 근사 항등원 절에서 $\Vert f\ast\varphi_\varepsilon\Vert\_p\le\Vert f\Vert\_p$ 를 쓴다. Young 지수 $(p,1,p)$ 의 경우다.
-- [열방정식](heat-equation.md)의 감쇠. 해는 초기값 $u_0$ 와 열핵 $\Phi_t$ 의 합성곱이다. 지수 $(p,p',\infty)$ 의 부등식과 $\Vert\Phi_t\Vert\_{p'}=Ct^{-n/(2p)}$ 에서 $\Vert u(t)\Vert\_\infty\le Ct^{-n/(2p)}\Vert u_0\Vert\_p$ 가 나온다.
+- [열방정식](heat-equation.md)의 감쇠. 해는 초기값 $u_0$ 와 열핵 $\Phi_t$ 의 합성곱이다. 열핵은 $\Phi_t(x)=(4\pi t)^{-n/2}e^{-\vert x\vert^2/4t}$ 이므로 $x=\sqrt t\thinspace z$ 로 바꾸면 $\Vert\Phi_t\Vert\_s=Ct^{-\frac n2(1-\frac1s)}$ 이고, $s=p'$ 에서 $1-1/p'=1/p$ 다. 지수 $(p,p',\infty)$ 의 부등식과 $\Vert\Phi_t\Vert\_{p'}=Ct^{-n/(2p)}$ 에서 $\Vert u(t)\Vert\_\infty\le Ct^{-n/(2p)}\Vert u_0\Vert\_p$ 가 나온다.
 - [Riesz–Thorin 정리](riesz-thorin.md). $g$ 를 고정한 작용소 $f\mapsto f\ast g$ 는 $L^1\to L^q$ 와 $L^{q'}\to L^\infty$ 에서 노름 $\Vert g\Vert\_q$ 이하이고, 그 사이 지수를 보간하면 일반 지수의 부등식이 다시 나온다.
 - [Brascamp–Lieb 부등식](brascamp-lieb-inequality.md). 쌍대 꼴 $\int\int f(x)g(x-y)h(y)\thinspace dx\thinspace dy$ 는 선형사상 셋을 쓴 Brascamp–Lieb 부등식의 특수한 경우이고, 최적 상수 절의 Gauss 함수 등호가 거기서 나온다.
 

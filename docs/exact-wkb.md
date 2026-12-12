@@ -16,13 +16,19 @@ $\epsilon=0.1$, $x=1$ 이면 두 지수는 $e^{\pm 6.67}$ 로 약 $786$ 과 $0.0
 
 ## Riccati 방정식과 홀수부
 
-$y = \exp\bigl(\epsilon^{-1}\negthinspace\int^x S\thinspace dt\bigr)$ 를 $\epsilon^2y'' = Qy$ 에 넣으면
+$y = \exp\bigl(\epsilon^{-1}\negthinspace\int^x S\thinspace dt\bigr)$ 로 놓으면 $y'=\epsilon^{-1}Sy$ 이고, 한 번 더 미분하면 다음이다.
+
+$$
+y''=\left(\frac{S'}{\epsilon}+\frac{S^2}{\epsilon^2}\right)y
+$$
+
+이를 $\epsilon^2y'' = Qy$ 에 넣고 $y$ 로 나누면
 
 $$
 \epsilon\thinspace S' + S^2 = Q
 $$
 
-라는 Riccati 방정식(Riccati equation)이 나온다. $S = \sum_{n\ge0}\epsilon^n S_n$ 으로 풀면 $S_0 = \pm\sqrt{Q}$ 이고 나머지는
+라는 Riccati 방정식(Riccati equation)이 나온다. $S = \sum_{n\ge0}\epsilon^n S_n$ 을 넣고 $\epsilon^n$ 의 계수를 맞춘다. $\epsilon S'$ 에서는 $S_{n-1}'$ 이, $S^2$ 에서는 $\sum_{k=0}^{n}S_kS_{n-k}$ 가 나온다. $n=0$ 에서 $S_0^2=Q$ 이므로 $S_0 = \pm\sqrt{Q}$ 이고, $n\ge1$ 에서는 합의 양 끝 항 $2S_0S_n$ 을 떼어 내 풀면
 
 $$
 S_n = \frac{1}{2S_0}\left(-S_{n-1}' - \sum_{k=1}^{n-1}S_kS_{n-k}\right)
@@ -34,7 +40,16 @@ $$
 S_{\mathrm{odd}} = \frac{S^{+} - S^{-}}{2}, \qquad S_{\mathrm{even}} = \frac{S^{+} + S^{-}}{2}
 $$
 
-로 나눈다. Riccati 방정식에서 $S_{\mathrm{even}} = -\tfrac12\thinspace\partial_x\log S_{\mathrm{odd}}$ 가 따라오므로, 해가
+로 나눈다. 두 부호의 Riccati 방정식을 서로 빼면 우변의 $Q$ 가 지워진다.
+
+$$
+\begin{aligned}
+\epsilon(S^+-S^-)'+(S^+-S^-)(S^++S^-)&=0\cr
+2\epsilon S_{\mathrm{odd}}'+4S_{\mathrm{odd}}S_{\mathrm{even}}&=0
+\end{aligned}
+$$
+
+그래서 $S_{\mathrm{even}} = -\tfrac{\epsilon}{2}\thinspace\partial_x\log S_{\mathrm{odd}}$ 다. 이를 지수에 넣으면 $\epsilon^{-1}\negthinspace\int S_{\mathrm{even}}$ 이 $-\tfrac12\log S_{\mathrm{odd}}$ 가 되어 앞인자로 빠지므로, 해가
 
 $$
 y_{\pm}(x) = \frac{1}{\sqrt{S_{\mathrm{odd}}}}\exp\left(\pm\frac1\epsilon\int_{x_0}^{x} S_{\mathrm{odd}}\thinspace dt\right)
@@ -42,7 +57,7 @@ $$
 
 로 $S_{\mathrm{odd}}$ 하나로 쓰인다. 모든 정보가 홀수부에 있으므로 이후 계산은 $S_{\mathrm{odd}}$ 로만 이루어진다. 아래 첨자 $x_0$ 는 보통 회전점으로 잡으며, 이때 적분이 수렴하도록 $S_{\mathrm{odd}}$ 의 특이부를 따로 떼어 낸다.
 
-직관 절의 $Q(x)=x$ 에서는 $S_0=\pm\sqrt x$, $S_1=-S_0'/(2S_0)=-1/(4x)$ 이다. 그러면 $S_{\mathrm{odd}}=\sqrt x+O(\epsilon^2)$, $S_{\mathrm{even}}=-1/(4x)+O(\epsilon^2)$ 이고 $-\tfrac12\partial_x\log\sqrt x=-1/(4x)$ 와 맞는다. $y_\pm$ 의 최저 차수가 직관 절의 $x^{-1/4}e^{\pm 2x^{3/2}/(3\epsilon)}$ 이다.
+직관 절의 $Q(x)=x$ 에서는 $S_0=\pm\sqrt x$ 이고, 점화식의 $n=1$ 에서 $S_1=-S_0'/(2S_0)=-1/(4x)$ 이다. $S_1$ 은 두 부호에서 같으므로 짝수부로 간다. 그러면 $S_{\mathrm{odd}}=\sqrt x+O(\epsilon^2)$, $S_{\mathrm{even}}=-\epsilon/(4x)+O(\epsilon^3)$ 이고, $\log\sqrt x$ 의 미분이 $1/(2x)$ 이므로 $-\tfrac{\epsilon}{2}\partial_x\log\sqrt x=-\epsilon/(4x)$ 와 맞는다. $y_\pm$ 의 최저 차수가 직관 절의 $x^{-1/4}e^{\pm 2x^{3/2}/(3\epsilon)}$ 이다.
 
 ## Stokes 곡선과 Stokes 그래프
 
@@ -59,10 +74,10 @@ $$
 $S_{\mathrm{odd}}$ 는 $\sqrt{Q}$ 의 홀수 거듭제곱으로만 이루어지므로 회전점 주위에서 부호가 바뀐다. 따라서 회전점 두 개를 감싸는 닫힌 경로 $\gamma$ 위에서는 단일값이고, 적분
 
 $$
-\oint_\gamma S_{\mathrm{odd}}\thinspace dx = \sum_{m\ge0}\epsilon^{2m-1}\oint_\gamma S_{2m}\thinspace dx
+\frac1\epsilon\oint_\gamma S_{\mathrm{odd}}\thinspace dx = \sum_{m\ge0}\epsilon^{2m-1}\oint_\gamma S_{2m}\thinspace dx
 $$
 
-가 뜻을 가진다. 홀수 차수 $S_{2m+1}$ 은 완전미분이라 주기적분에 기여하지 않는다. 우변의 급수를 Borel 합한 값의 지수를 **Voros 주기 기호(Voros period symbol)** $V_\gamma$ 라 한다.
+가 뜻을 가진다. $S_{\mathrm{odd}}$ 에는 짝수 차수 $S_0, S_2,\dots$ 만 들어 있고, 홀수 차수 $S_{2m+1}$ 은 $S_{\mathrm{even}}$ 에 모인다. $S_{\mathrm{even}}$ 은 $\log S_{\mathrm{odd}}$ 의 미분인 완전미분이라 주기적분에 기여하지 않는다. 우변의 급수를 Borel 합한 값의 지수를 **Voros 주기 기호(Voros period symbol)** $V_\gamma$ 라 한다.
 
 서로 다른 회전점을 잇는 열린 경로에도 같은 방식으로 기호를 정의하며, 둘을 합치면 $V_{\gamma_1+\gamma_2} = V_{\gamma_1}V_{\gamma_2}$ 인 군 준동형이 된다. 경로를 연속적으로 움직여도 값이 변하지 않으므로 기호는 경로의 [호몰로지](homology.md)류에만 의존한다.
 
@@ -106,7 +121,13 @@ $$
 V_\gamma = -1
 $$
 
-이다. 지수를 풀면 $\oint_\gamma S_{\mathrm{odd}}\thinspace dx = 2\pi i\thinspace(n + \tfrac12)$ 이고, 최저 차수만 남기면 Bohr–Sommerfeld 양자화 조건(Bohr–Sommerfeld quantization condition)이다. 좌변이 잘라 쓴 근사가 아니라 Borel 합한 값이므로 이 조건이 스펙트럼 전체를 결정한다.
+이다. $e^{z}=-1$ 의 해가 $z=2\pi i(n+\tfrac12)$ 이므로 지수를 풀면 다음이다.
+
+$$
+\frac1\epsilon\oint_\gamma S_{\mathrm{odd}}\thinspace dx = 2\pi i\thinspace\Big(n + \frac12\Big)
+$$
+
+최저 차수 $S_0=\sqrt Q$ 만 남기면 Bohr–Sommerfeld 양자화 조건(Bohr–Sommerfeld quantization condition)이다. 좌변이 잘라 쓴 근사가 아니라 Borel 합한 값이므로 이 조건이 스펙트럼 전체를 결정한다.
 
 우물이 둘이면 사이클도 둘이고 조건이 두 Voros 기호의 관계식이 된다. 이중우물의 준위 분열(level splitting)이 장벽 사이클 $V_{\gamma_B}$ 의 크기로 나오며, 이것이 instanton 기여의 정확한 판본이다. 섭동급수와 instanton 급수가 서로의 애매성을 지우는 것이 여기서는 기호 사이의 항등식이다.
 

@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (306/333). 다음 문서: 307 wirtinger-inequality. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (316/333). 다음 문서: 317 nonlinear-scattering. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -314,6 +314,16 @@
 | riemann-nondifferentiable-function | 0 근처에서 합을 적분으로 바꿔 √(πh/2) 가 나오는 계산을 적었다 |
 | takagi-function | 2^n/3 의 소수 부분, T(1/2) 와 T(1/4) 의 항, 할선 가중평균 식, 꼬리 합, 자기 아핀 등식과 대칭의 유도를 적었다 |
 | wente-inequality | log log 해의 Laplace 계산과 적분 가능성, 발산 꼴로 바꾸는 계산, 예의 확인, 최적 상수 예의 노름을 적었다 |
+| wirtinger-inequality | 부분적분에서 inc_n 계수가 나오는 까닭, 등호 경우가 a cos t + b sin t 인 계산, 주기 L 로 바꾸는 치환, Dirichlet 홀확장의 상수를 적었다 |
+| poincare-inequality | 척도 바꿈에서 노름 비가 t 인 계산, Gauss 측도의 Hermite 전개 계산, 열방정식에서 제곱 적분이 주는 계산을 적었다 |
+| wkb-approximation | 지수 전개를 넣어 차수별로 모으는 계산, 수송 방정식에서 Q 의 -1/4 제곱이 나오는 계산, 타당성 조건의 근거, 반직선 우물의 적분과 E 의 식을 적었다 |
+| exact-wkb | Riccati 방정식과 점화식의 유도, 짝수부와 홀수부 관계의 유도를 적고, 짝수부와 주기 적분과 양자화 조건에 빠져 있던 ε 차수를 고쳤다 |
+| wronskian | W 미분 식에 넣는 계산, W 가 t 제곱의 상수배인 계산, 몫의 미분, Abel 지수, 매개변수 변화의 피적분함수, t 곱하기 t 의 절댓값 예를 적었다 |
+| yee-scheme | 펄스가 한 칸 옮겨 가는 갱신 계산, 평면파를 넣어 분산 관계가 나오는 계산, 속력 2/3 의 근거, 4 차 차분의 최댓값 계산을 적었다 |
+| perfectly-matched-layer | 물질 안의 파수 식과 반사 계수의 유도, 반사 크기 0.22 의 계산, E 와 b 에 같은 σ 를 넣을 때의 파수, 복소 좌표의 크기, 복소 진동수 이동의 실수부와 허수부, 반사 계수의 적분을 적었다 |
+| young-convolution-inequality | 삼각형 함수의 노름 계산, 비가 1 이하인 까닭, r 이 p 와 q 이상인 까닭, Hölder 지수와 인수 노름의 계산, 열핵 노름의 계산을 적었다 |
+| hardy-littlewood-sobolev-inequality | 핵의 적분 수렴 조건, 정의 절 예의 적분 조건, q=6 의 계산, 척도 바꿈의 치환, 먼 조각의 노름 계산, R 을 고른 뒤의 식, 지수 등식의 변형을 적었다 |
+| strichartz-estimates | 최댓값과 시간 적분과 L2 노름 비의 계산, 허용 쌍의 확인, 척도 배율의 계산, 비선형 항을 누르는 공간과 시간의 Hölder 계산을 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

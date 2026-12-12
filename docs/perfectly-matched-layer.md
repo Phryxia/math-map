@@ -6,15 +6,24 @@
 
 # 직관
 
-[Yee 방법](yee-scheme.md)의 평면파 식 $E\_t=-c\thinspace b\_x$, $b\_t=-c\thinspace E\_x$ 를 $x\lt 0$ 에서 푼다. 오른쪽으로 가는 파동 $E=b=e^{i(kx-\omega t)}$, $k=\omega/c$ 가 $x=0$ 에 닿는다. 먼저 $x\gt 0$ 에 전류가 흐르는 물질을 두어 $E\_t+\sigma E=-c\thinspace b\_x$ 로 바꾼다. 그 안의 파수 $k'$ 은 다음을 만족한다.
+[Yee 방법](yee-scheme.md)의 평면파 식 $E\_t=-c\thinspace b\_x$, $b\_t=-c\thinspace E\_x$ 를 $x\lt 0$ 에서 푼다. 오른쪽으로 가는 파동 $E=b=e^{i(kx-\omega t)}$, $k=\omega/c$ 가 $x=0$ 에 닿는다. 먼저 $x\gt 0$ 에 전류가 흐르는 물질을 두어 $E\_t+\sigma E=-c\thinspace b\_x$ 로 바꾼다. 그 안에서 $E$, $b$ 가 모두 $e^{i(k'x-\omega t)}$ 에 비례한다고 두면 $\partial\_t$ 는 $-i\omega$ 로, $\partial\_x$ 는 $ik'$ 으로 바뀐다.
+
+$$
+\begin{aligned}
+(\sigma-i\omega)E&=-ick'\thinspace b\cr
+-i\omega\thinspace b&=-ick'\thinspace E
+\end{aligned}
+$$
+
+둘째 식에서 $b=(ck'/\omega)E$ 이고, 이를 첫째 식에 넣고 양변에 $i\omega$ 를 곱하면 파수 $k'$ 이 만족하는 식이 나온다.
 
 $$
 c^2k'^2=\omega^2+i\sigma\omega
 $$
 
-$x=0$ 에서 $E$ 와 $E\_x$ 가 이어지려면 되튀는 파동의 진폭은 $R=(k-k')/(k+k')$ 이다. $\sigma=\omega$ 이면 $k'/k=\sqrt{1+i}\approx 1.099+0.455i$ 이고 $\vert R\vert\approx 0.22$ 다. 들어온 파동의 $22$ 퍼센트가 물질의 입구에서 되튄다.
+$x=0$ 에서 되튀는 파동의 진폭을 $R$, 들어간 파동의 진폭을 $T$ 라 하자. $E$ 가 이어지면 $1+R=T$ 이고, $E\_x$ 가 이어지면 $k(1-R)=k'T$ 이다. 두 식에서 $T$ 를 지우면 $R=(k-k')/(k+k')$ 이다. $\sigma=\omega$ 이면 $k'/k=\sqrt{1+i}$ 이고, $1+i$ 의 크기가 $\sqrt2$, 편각이 $\pi/4$ 이므로 그 제곱근은 크기 $2^{1/4}$, 편각 $\pi/8$ 인 $1.099+0.455i$ 다. 이를 $R$ 에 넣으면 분자의 크기가 $0.466$, 분모의 크기가 $2.148$ 이어서 $\vert R\vert\approx 0.22$ 다. 들어온 파동의 $22$ 퍼센트가 물질의 입구에서 되튄다.
 
-되튀는 이유는 물질 안에서 $E$ 와 $b$ 의 비가 바깥과 달라지기 때문이다. 그래서 $b$ 에도 같은 $\sigma$ 를 넣어 $b\_t+\sigma b=-c\thinspace E\_x$ 로 바꾼다. 그러면 $E=b$ 인 파동이 물질 안에서도 해가 되고, 그 파수는 다음이다.
+되튀는 이유는 물질 안에서 $E$ 와 $b$ 의 비가 바깥과 달라지기 때문이다. 그래서 $b$ 에도 같은 $\sigma$ 를 넣어 $b\_t+\sigma b=-c\thinspace E\_x$ 로 바꾼다. 그러면 두 식이 $(\sigma-i\omega)E=-ick'\thinspace b$ 와 $(\sigma-i\omega)b=-ick'\thinspace E$ 로 같은 꼴이 되어, $E=b$ 인 파동이 물질 안에서도 해가 된다. $E=b$ 를 넣고 양변을 $-i$ 로 나누면 그 파수는 다음이다.
 
 $$
 ck'=\omega+i\sigma
@@ -34,7 +43,13 @@ $$
 \tilde x=x+\frac{i}{\omega}\int_0^x\sigma(s)\thinspace ds,\qquad\frac{\partial}{\partial\tilde x}=\frac{1}{1+i\sigma(x)/\omega}\frac{\partial}{\partial x}
 $$
 
-이 좌표 바꿈을 **복소 좌표 늘이기(complex coordinate stretching)** 라 한다. [파동방정식](wave-equation.md)의 $\partial/\partial x$ 를 $\partial/\partial\tilde x$ 로 바꾸면 해 $e^{i(k\tilde x-\omega t)}$ 의 크기는 $e^{-(k/\omega)\int\_0^x\sigma}$ 다. 직관 절의 일정한 $\sigma$ 에서 $k\tilde x=kx+i\sigma x/c$ 이고, 직관 절의 파수 $ck'=\omega+i\sigma$ 와 같다.
+이 좌표 바꿈을 **복소 좌표 늘이기(complex coordinate stretching)** 라 한다. 둘째 식은 $\tilde x$ 를 $x$ 로 미분한 값이 $1+i\sigma(x)/\omega$ 이므로 연쇄법칙에서 나온다. [파동방정식](wave-equation.md)의 $\partial/\partial x$ 를 $\partial/\partial\tilde x$ 로 바꾸면 해는 $e^{i(k\tilde x-\omega t)}$ 다. 지수의 $ik\tilde x$ 를 풀면 다음이다.
+
+$$
+ik\tilde x=ikx-\frac{k}{\omega}\int_0^x\sigma(s)\thinspace ds
+$$
+
+첫 항은 위상만 바꾸므로 해의 크기는 $e^{-(k/\omega)\int\_0^x\sigma}$ 다. 직관 절의 일정한 $\sigma$ 에서는 $k/\omega=1/c$ 이므로 $k\tilde x=kx+i\sigma x/c$ 이고, 직관 절의 파수 $ck'=\omega+i\sigma$ 와 같다.
 
 ## 완전 정합층
 
@@ -68,17 +83,23 @@ $$
 s(\omega)=\kappa+\frac{\sigma}{\alpha-i\omega},\qquad\kappa\ge 1,\quad\alpha\ge 0
 $$
 
-$\kappa=1$, $\alpha=0$ 이면 원래의 층이다. $s$ 의 실수부 $\kappa+\sigma\alpha/(\alpha^2+\omega^2)$ 가 $1$ 보다 크면 소멸파가 $e^{-\beta\thinspace\mathrm{Re}\thinspace s\thinspace x}$ 로 더 빨리 준다. 대신 $\alpha\gt 0$ 이면 진행파의 감쇠 지수가 $\omega\to 0$ 에서 $0$ 으로 가므로, 낮은 진동수의 진행파는 덜 흡수된다. Yee 방법에서는 $1/s$ 를 시간 영역의 합성곱으로 바꾸고 그 합성곱을 보조 변수 하나의 점화식으로 계산한다.[^5]
+$\kappa=1$, $\alpha=0$ 이면 $\sigma/(-i\omega)=i\sigma/\omega$ 이므로 원래의 층이다. 분수의 분모와 분자에 $\alpha+i\omega$ 를 곱하면 $s$ 의 실수부와 허수부가 갈린다.
+
+$$
+s(\omega)=\kappa+\frac{\sigma\alpha}{\alpha^2+\omega^2}+i\thinspace\frac{\sigma\omega}{\alpha^2+\omega^2}
+$$
+
+실수부가 $1$ 보다 크면 소멸파가 $e^{-\beta\thinspace\mathrm{Re}\thinspace s\thinspace x}$ 로 더 빨리 준다. 진행파 $e^{ik\tilde x}$ 는 $k=\omega/c$ 에 허수부를 곱한 만큼 주므로 감쇠 지수가 $\sigma\omega^2/\bigl(c(\alpha^2+\omega^2)\bigr)$ 다. $\alpha\gt 0$ 이면 이 값이 $\omega\to 0$ 에서 $0$ 으로 가므로, 낮은 진동수의 진행파는 덜 흡수된다. Yee 방법에서는 $1/s$ 를 시간 영역의 합성곱으로 바꾸고 그 합성곱을 보조 변수 하나의 점화식으로 계산한다.[^5]
 
 ## 격자에서의 반사
 
-격자에서는 $\sigma$ 가 한 칸 사이에 크게 바뀌면 그 자리에서 반사가 생긴다. 그래서 $\sigma(x)=\sigma\_{\max}(x/L)^m$ 처럼 천천히 키우고 $m$ 은 보통 $2$ 에서 $4$ 로 잡는다. 이때 바깥 벽에서 되튀어 돌아오는 파동의 이론 반사 계수는 다음이다[^3].
+격자에서는 $\sigma$ 가 한 칸 사이에 크게 바뀌면 그 자리에서 반사가 생긴다. 그래서 $\sigma(x)=\sigma\_{\max}(x/L)^m$ 처럼 천천히 키우고 $m$ 은 보통 $2$ 에서 $4$ 로 잡는다. 이때 층 전체의 적분은 $\int\_0^L\sigma\_{\max}(x/L)^m dx=\sigma\_{\max}L/(m+1)$ 이다. 바깥 벽에서 되튀어 돌아오면 층을 두 번 지나므로, 층 안의 감쇠 지수에 이 적분과 $2$ 를 넣은 것이 이론 반사 계수다[^3].
 
 $$
 R(\theta)=\exp\Bigl(-\frac{2\cos\theta\thinspace\sigma_{\max}L}{(m+1)c}\Bigr)
 $$
 
-$\theta=0$, $m=3$ 에서 $\sigma\_{\max}L/c=12$ 로 잡으면 $R=e^{-6}\approx 0.0025$ 다.
+$\theta=0$, $m=3$ 에서 $\sigma\_{\max}L/c=12$ 로 잡으면 지수가 $2\cdot12/4=6$ 이어서 $R=e^{-6}\approx 0.0025$ 다.
 
 # 활용
 

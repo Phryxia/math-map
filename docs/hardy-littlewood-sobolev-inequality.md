@@ -12,7 +12,7 @@ $$
 u(x)=\int_{\mathbb R^3}\frac{f(y)}{\vert x-y\vert}\thinspace dy
 $$
 
-$u$ 는 $f$ 와 $K(x)=\vert x\vert^{-1}$ 의 [합성곱](convolution.md)이다. [Young 의 합성곱 부등식](young-convolution-inequality.md)을 쓰려면 $K$ 가 어떤 $L^s$ 에 들어야 한다. 원점 근처의 $\int\vert x\vert^{-s}\thinspace dx$ 는 $s\lt 3$ 일 때만, 무한대 쪽은 $s\gt 3$ 일 때만 수렴한다. 두 조건을 함께 만족하는 $s$ 가 없으므로 Young 부등식을 바로 쓸 수 없다.
+$u$ 는 $f$ 와 $K(x)=\vert x\vert^{-1}$ 의 [합성곱](convolution.md)이다. [Young 의 합성곱 부등식](young-convolution-inequality.md)을 쓰려면 $K$ 가 어떤 $L^s$ 에 들어야 한다. 구면좌표로 쓰면 $\int\vert x\vert^{-s}\thinspace dx=4\pi\int\rho^{2-s}\thinspace d\rho$ 이다. 원점 근처에서는 $2-s\gt-1$, 곧 $s\lt 3$ 일 때만, 무한대 쪽은 $2-s\lt-1$, 곧 $s\gt 3$ 일 때만 수렴한다. 두 조건을 함께 만족하는 $s$ 가 없으므로 Young 부등식을 바로 쓸 수 없다.
 
 가까운 쪽과 먼 쪽이 서로 다른 지수를 요구하니 $K$ 를 반지름 $R$ 에서 둘로 가른다. 가까운 조각 $K\mathbf 1\_{\lbrace\vert x\vert\le R\rbrace}$ 는 적분가능하고, $f$ 와의 합성곱은 $x$ 둘레의 공 평균으로 눌린다. 먼 조각은 $s\gt 3$ 인 $L^s$ 에 들어 [Hölder 부등식](holder-inequality.md)으로 눌린다. 반지름 $R$ 을 점마다 두 조각이 같은 크기가 되게 고르면 $u$ 의 크기가 나온다.
 
@@ -26,7 +26,7 @@ $$
 
 정규화 상수는 빼고 쓴다. 직관 절의 중력 퍼텐셜은 $n=3$, $\alpha=2$ 인 경우다.
 
-$f=\mathbf 1\_{\lbrace\vert y\vert\le 1\rbrace}$ 이면 $\vert x\vert\ge 2$ 에서 $\vert x-y\vert$ 가 $\vert x\vert$ 의 두 배 안에 있으므로 $I_\alpha f(x)$ 는 $\vert x\vert^{\alpha-n}$ 의 상수배 안에 있다. 이 함수의 $q$ 제곱은 무한대 쪽에서 $q\gt n/(n-\alpha)$ 일 때만 적분가능하다.
+$f=\mathbf 1\_{\lbrace\vert y\vert\le 1\rbrace}$ 이면 $\vert x\vert\ge 2$ 에서 $\vert x-y\vert$ 가 $\vert x\vert/2$ 와 $3\vert x\vert/2$ 사이에 있으므로 $I_\alpha f(x)$ 는 $\vert x\vert^{\alpha-n}$ 의 상수배 안에 있다. 이 함수의 $q$ 제곱의 적분은 구면좌표로 $\int\rho^{(\alpha-n)q+n-1}d\rho$ 이고, 무한대 쪽에서 $(n-\alpha)q\gt n$, 곧 $q\gt n/(n-\alpha)$ 일 때만 수렴한다.
 
 # 성질
 
@@ -38,11 +38,20 @@ $$
 \frac1q=\frac1p-\frac{\alpha}{n}
 $$
 
-직관 절의 $n=3$, $\alpha=2$ 에서 $p=6/5$ 이면 $q=6$ 이다. 밀도가 $L^{6/5}$ 에 들면 퍼텐셜이 $L^6$ 에 든다.
+직관 절의 $n=3$, $\alpha=2$ 에서 $p=6/5$ 이면 $1/q=5/6-2/3=1/6$ 이므로 $q=6$ 이다. 밀도가 $L^{6/5}$ 에 들면 퍼텐셜이 $L^6$ 에 든다.
 
 ## 지수 등식의 필요성
 
-$f_\lambda(x)=f(\lambda x)$ 로 두면 변수를 바꾸어 $I_\alpha f_\lambda(x)=\lambda^{-\alpha}I_\alpha f(\lambda x)$ 다. 따라서 $\Vert f_\lambda\Vert\_p=\lambda^{-n/p}\Vert f\Vert\_p$ 이고 $\Vert I_\alpha f_\lambda\Vert\_q=\lambda^{-\alpha-n/q}\Vert I_\alpha f\Vert\_q$ 다. 두 지수가 같지 않으면 $\lambda\to 0$ 이나 $\lambda\to\infty$ 에서 비가 한없이 커지므로, 부등식이 성립하려면 $\alpha+n/q=n/p$ 여야 한다.
+$f_\lambda(x)=f(\lambda x)$ 로 둔다. $I_\alpha f_\lambda(x)$ 의 적분에서 $z=\lambda y$ 로 바꾸면 $dy=\lambda^{-n}dz$ 이고 $\vert x-y\vert=\lambda^{-1}\vert\lambda x-z\vert$ 다.
+
+$$
+\begin{aligned}
+I_\alpha f_\lambda(x)&=\int\frac{f(z)\thinspace\lambda^{-n}}{\lambda^{\alpha-n}\vert\lambda x-z\vert^{n-\alpha}}\thinspace dz\cr
+&=\lambda^{-\alpha}I_\alpha f(\lambda x)
+\end{aligned}
+$$
+
+$g(\lambda x)$ 의 $L^q$ 노름은 $\lambda^{-n/q}\Vert g\Vert\_q$ 다. 따라서 $\Vert f_\lambda\Vert\_p=\lambda^{-n/p}\Vert f\Vert\_p$ 이고 $\Vert I_\alpha f_\lambda\Vert\_q=\lambda^{-\alpha-n/q}\Vert I_\alpha f\Vert\_q$ 다. 두 지수가 같지 않으면 $\lambda\to 0$ 이나 $\lambda\to\infty$ 에서 비가 한없이 커지므로, 부등식이 성립하려면 $\alpha+n/q=n/p$ 여야 한다.
 
 ## 증명의 요지
 
@@ -54,15 +63,21 @@ $$
 \int_{\vert y\vert\le R}\frac{f(x-y)}{\vert y\vert^{n-\alpha}}\thinspace dy\le CR^\alpha Mf(x)
 $$
 
-먼 조각에는 Hölder 부등식을 쓴다. $q\lt\infty$ 에서 $\alpha\lt n/p$ 이므로 핵의 먼 조각은 $L^{p'}$ 에 들고, 그 노름은 $R^{\alpha-n/p}$ 의 상수배다. 먼 조각의 몫은 $CR^{\alpha-n/p}\Vert f\Vert\_p$ 이하다.
+먼 조각에는 Hölder 부등식을 쓴다. 핵의 먼 조각을 $p'$ 제곱해 구면좌표로 적분하면 다음이다.
 
-$R^{n/p}=\Vert f\Vert\_p/Mf(x)$ 로 고르면 두 몫이 같아지고 다음이 나온다.
+$$
+\int_{\vert y\vert\gt R}\vert y\vert^{(\alpha-n)p'}dy=C\int_R^\infty\rho^{(\alpha-n)p'+n-1}d\rho
+$$
+
+$q\lt\infty$ 에서 $\alpha\lt n/p$ 이고, 이는 $(n-\alpha)p'\gt n$ 과 같으므로 적분이 수렴해 $R^{(\alpha-n)p'+n}$ 의 상수배다. $p'$ 제곱근을 취하면 지수가 $\alpha-n+n/p'=\alpha-n/p$ 이다. 그래서 먼 조각의 몫은 $CR^{\alpha-n/p}\Vert f\Vert\_p$ 이하다.
+
+두 몫 $R^\alpha Mf(x)$ 와 $R^{\alpha-n/p}\Vert f\Vert\_p$ 를 같게 하려면 $R^{n/p}=\Vert f\Vert\_p/Mf(x)$ 로 고른다. 그러면 $R^\alpha=(\Vert f\Vert\_p/Mf)^{\alpha p/n}$ 이고, 여기에 $Mf$ 를 곱하면 다음이 나온다.
 
 $$
 I_\alpha f(x)\le C\thinspace Mf(x)^{1-\alpha p/n}\thinspace\Vert f\Vert\_p^{\alpha p/n}
 $$
 
-지수 등식에서 $q(1-\alpha p/n)=p$ 이므로 양변을 $q$ 제곱해 적분하면 $\Vert Mf\Vert\_p^p\Vert f\Vert\_p^{q-p}$ 가 남는다. 극대함수가 $p\gt 1$ 에서 $L^p$ 유계이므로 $\Vert I_\alpha f\Vert\_q\le C\Vert f\Vert\_p$ 다.
+지수 등식 $1/q=1/p-\alpha/n$ 에 $p$ 를 곱하면 $p/q=1-\alpha p/n$ 이므로 $q(1-\alpha p/n)=p$ 이고, $q\alpha p/n=q-p$ 다. 양변을 $q$ 제곱해 적분하면 $Mf^p$ 의 적분과 $\Vert f\Vert\_p^{q-p}$ 의 곱, 곧 $\Vert Mf\Vert\_p^p\Vert f\Vert\_p^{q-p}$ 가 남는다. 극대함수가 $p\gt 1$ 에서 $L^p$ 유계이므로 $\Vert I_\alpha f\Vert\_q\le C\Vert f\Vert\_p$ 다.
 
 ## 끝점 p = 1
 
