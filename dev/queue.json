@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-12T01:02:13.706Z",
-  "nextSeq": 3792,
+  "savedAt": "2026-12-12T05:04:10.668Z",
+  "nextSeq": 3796,
   "items": [
     {
       "id": "ca47a1a3",
@@ -618,6 +618,14 @@
       "note": "2026-12-05 회차에 order-check.mjs 에 --branches(개관 갈래 절 순서 검사, 한 프로세스, 전 개관 0.5초)를 넣었다. CLAUDE.md 9절 손 검사 목록과 2절 10단계는 아직 /tmp/branch-order.sh 를 가리킨다. CLAUDE.md 는 1.5절 이슈 경로로만 고치므로 저장소 주인의 이슈가 오면 반영한다. 그 전까지는 손 검사 대신 이 옵션을 써도 판정이 같다.",
       "createdAt": "2026-12-05T08:36:53.792Z",
       "seq": 3659
+    },
+    {
+      "id": "76b4d7c3",
+      "title": "self-similar-processes 의 분수 Brown 운동 절을 별도 문서로 뗄지 판정",
+      "priority": 50,
+      "note": "2026-12-12 확인: 분수 Brown 운동(fractional Brownian motion)이 문서 10 개에서 언급되고 self-similar-processes:27 의 절로만 있다. hermite-processes, breuer-major-theorem, fourth-moment-theorem, rosenblatt-process, semimartingales 가 그 성질(Mandelbrot–Van Ness 표현, 증분 공분산, H 에 따른 2차 변동, semimartingale 이 아닌 것)을 쓴다. 별도 문서로 떼면 이 문서들의 부모로 둘 수 있고, 거친 변동성 모형(rough volatility, Gatheral–Jaisson–Rosenbaum 2018)의 부모가 된다.",
+      "createdAt": "2026-12-12T05:00:33.597Z",
+      "seq": 3795
     },
     {
       "id": "08e59419",
@@ -4276,20 +4284,12 @@
       "seq": 3781
     },
     {
-      "id": "812d68ae",
-      "title": "확률적 국소 변동성 모형",
+      "id": "9d196623",
+      "title": "Bermuda 스왑션",
       "priority": 10,
-      "note": "#probability. 문서 없음(2026-12-12 선확인: 제목, 원어 stochastic local volatility). local-volatility 활용 절이 이름만 쓴다. 부모 후보 local-volatility 와 heston-model. 지렛대 함수 L(t,S), Gyöngy 조건 L^2 E[v|S]=sigma_loc^2, 입자 방법으로 하는 보정.",
-      "createdAt": "2026-12-12T00:58:15.111Z",
-      "seq": 3789
-    },
-    {
-      "id": "94853fc4",
-      "title": "LIBOR 시장 모형",
-      "priority": 10,
-      "note": "#probability. 문서 없음(2026-12-12 선확인: LIBOR, market model 로 찾음). 부모 후보 black-formula. 이산 선도금리가 각자의 선도 측도에서 로그정규인 모형, 캡렛의 Black 공식과의 일치, 측도 변환으로 생기는 표류, Brace-Gatarek-Musiela 1997.",
-      "createdAt": "2026-12-12T00:58:15.243Z",
-      "seq": 3791
+      "note": "#probability. 문서 없음(2026-12-12 선확인: Bermuda). libor-market-model 과 longstaff-schwartz 활용 절이 이름만 쓴다. 부모 후보 libor-market-model 과 longstaff-schwartz. 여러 이표일에 행사할 수 있는 스왑 옵션, 유럽형 스왑션의 최댓값 하한, 행사 경계, 시장 모형 Monte Carlo 와 회귀, Andersen–Broadie 쌍대 상한.",
+      "createdAt": "2026-12-12T05:00:33.544Z",
+      "seq": 3794
     },
     {
       "id": "dfb3e493",
