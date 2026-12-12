@@ -58,7 +58,7 @@ $$
 
 ## 최적 상수
 
-$p\ge 2$ 에서 최적 상수 $B_p$ 는 표준 Gauss 확률변수 $g$ 의 $p$ 차 모멘트 $\Vert g\Vert_p$ 와 같다[^2]. 계수를 모두 $1/\sqrt n$ 으로 두고 $n$ 을 키우면 [중심극한정리](central-limit-theorem.md)로 $S$ 가 $g$ 에 분포수렴하므로 이 값이 하한이고, Haagerup 이 상한도 같음을 보였다.
+$p\ge 2$ 에서 최적 상수 $B_p$ 는 표준 Gauss 확률변수 $g$ 의 $p$ 차 절대 모멘트의 $p$ 제곱근 $\Vert g\Vert_p$ 와 같다[^2]. 계수를 모두 $1/\sqrt n$ 으로 두고 $n$ 을 키우면 [중심극한정리](central-limit-theorem.md)로 $S$ 가 $g$ 에 분포수렴하므로 이 값이 하한이고, Haagerup 이 상한도 같음을 보였다.
 
 $p=1$ 에서 최적 상수는 $A_1=1/\sqrt 2$ 이고 정의 절의 $a=(1,1)$ 에서 등호가 성립한다[^3]. 위 증명이 준 $1/\sqrt 3$ 은 최적이 아니다.
 
@@ -68,7 +68,7 @@ $p=1$ 에서 최적 상수는 $A_1=1/\sqrt 2$ 이고 정의 절의 $a=(1,1)$ 에
 
 # 활용
 
-- Littlewood–Paley 부등식(Littlewood–Paley inequality). [Littlewood–Paley 이론](littlewood-paley.md)의 증명은 부호를 붙인 작용소 $\sum_j\varepsilon_j\Delta_jf$ 의 $L^p$ 노름을 부호에 무관하게 제한하고, 각 점에서 이 부등식을 적용해 제곱합 함수의 노름으로 바꾼다.
+- Littlewood–Paley 부등식(Littlewood–Paley inequality). [Littlewood–Paley 이론](littlewood-paley.md)의 증명은 $f$ 를 주파수 대역마다 자른 조각 $\Delta_jf$ 에 부호를 붙인 합 $\sum_j\varepsilon_j\Delta_jf$ 의 $L^p$ 노름을 부호에 무관하게 제한하고, 각 점에서 이 부등식을 적용해 제곱합 함수의 노름으로 바꾼다.
 - Boolean 함수의 1차 항. [Boolean 함수의 Fourier 해석](boolean-fourier.md)에서 1차 항만 남은 함수는 Rademacher 합이다. 그 함수의 $L^p$ 노름을 Fourier 계수의 $\ell^2$ 노름으로 재는 데 이 부등식을 쓴다.
 - 무작위 부호를 쓴 하계. 어떤 작용소가 $L^p$ 에서 유계가 아님을 보일 때 계수를 무작위 부호로 두고 이 부등식으로 노름을 계산한다. 계수를 하나씩 고르는 구성을 피할 수 있다.
 

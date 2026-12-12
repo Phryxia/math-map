@@ -34,7 +34,7 @@ $$
 P\Bigl(\max_{1\le k\le n}\lvert S_k\rvert\ge\lambda\Bigr)\le\frac{\mathrm{Var}(S_n)}{\lambda^2}
 $$
 
-우변은 [Chebyshev 부등식](concentration-inequalities.md)이 $\lvert S_n\rvert$ 하나에 주는 상한과 같다.
+우변은 [Chebyshev 부등식](chebyshev-inequality.md)이 $\lvert S_n\rvert$ 하나에 주는 상한과 같다.
 
 증명의 요지는 다음과 같다. $\lvert S_k\rvert\ge\lambda$ 가 처음 일어나는 $k$ 를 $\tau$ 로 둔다. 사건 $\lbrace\tau=k\rbrace$ 와 $S_k$ 는 $X_1,\dots,X_k$ 로 정해지고 $S_n-S_k$ 는 $X_{k+1},\dots,X_n$ 으로 정해지므로 둘은 독립이다. 그래서
 

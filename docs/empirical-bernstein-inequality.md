@@ -58,7 +58,7 @@ $$
 \sigma\le\sqrt{V_n}+\sqrt{\frac{2\log(1/\delta)}{n-1}}
 $$
 
-$X_i$ 하나를 바꿀 때 $(n-1)V_n$ 이 변하는 양은 $(n-1)V_n$ 자신으로 눌린다. 이런 함수를 **자기 유계 함수(self-bounding function)** 라 하고, 자기 유계 함수는 평균 둘레에 Bernstein 꼴로 모인다. 이 집중을 $\sqrt{V_n}$ 에 대한 한계로 바꾸면 위 식이 나온다.
+$X_i$ 를 하나씩 골라 $(n-1)V_n$ 이 가장 작아지게 바꿀 때 줄어드는 양을 $i$ 마다 제곱해 모두 더하면, 그 합이 $(n-1)V_n$ 의 상수배 이하다. 이처럼 바꿔서 줄어드는 양의 합이 함수 자신으로 눌리는 함수를 **자기 유계 함수(self-bounding function)** 라 하고, 자기 유계 함수는 평균 둘레에 Bernstein 꼴로 모인다. 이 집중을 $\sqrt{V_n}$ 에 대한 한계로 바꾸면 위 식이 나온다.
 
 ## 표본이 많은 경우의 오차폭
 
@@ -76,7 +76,7 @@ $$
 
 # 활용
 
-- 분산을 쓰는 밴딧 규칙. [다중 슬롯머신](multi-armed-bandits.md)의 UCB(upper confidence bound) 규칙에서 Hoeffding 신뢰폭 대신 위 절의 신뢰폭을 쓰는 UCB-V 규칙은, 보상의 분산이 작은 팔에서 후회가 준다[^3].
+- 분산을 쓰는 밴딧 규칙. [다중 슬롯머신](multi-armed-bandits.md)의 UCB(upper confidence bound) 규칙에서 Hoeffding 신뢰폭 대신 위 절의 신뢰폭을 쓰는 UCB-V 규칙은, 보상의 분산이 작은 팔에서 후회(regret)가 준다[^3].
 - 표본분산 벌점(sample variance penalization). 학습에서 경험 위험에 표본분산의 제곱근을 더한 값을 최소화한다. 이 값은 경험적 Bernstein 부등식의 우변이므로, 참 위험의 상한을 최소화하는 것이다[^1].
 - 몬테카를로 추정의 멈춤 규칙. 표본을 하나씩 더 뽑다가 경험적 Bernstein 신뢰폭이 원하는 상대 오차 안에 들면 멈춘다. 분산이 작은 문제에서는 Hoeffding 부등식으로 정한 표본 수보다 일찍 멈춘다[^4].
 - [신뢰구간](confidence-intervals.md). 분포의 꼴을 가정하지 않고 값의 범위만 알 때, 표본평균의 신뢰구간을 관측값만으로 만든다.
