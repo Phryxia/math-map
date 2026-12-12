@@ -90,5 +90,6 @@ $m\lt 0$ 이면 왼쪽 꼬리가 두꺼워 내재 변동성이 행사가에 대�
 ## 더 알아보기
 
 - [Kou 모형](kou-model.md)
+- [Variance gamma 모형](variance-gamma-model.md)
 
 #probability #analysis

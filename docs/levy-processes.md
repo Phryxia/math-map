@@ -98,5 +98,6 @@ $X\_1$ 의 분포는 모든 $n$ 에서 독립이고 분포가 같은 $n$ 개의 
 - [자기유사 과정](self-similar-processes.md)
 - [완전 무작위 측도](completely-random-measures.md)
 - [Semimartingale 의 특성](semimartingale-characteristics.md)
+- [Variance gamma 모형](variance-gamma-model.md)
 
 #probability #analysis
