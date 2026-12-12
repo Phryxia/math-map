@@ -10,7 +10,7 @@
 
 관계식이 없으면 $S=k\lbrack x,y,z\rbrack$ 의 2 차 단항식은 여섯이다. $\ell=ax+by+cz$ 이고 $a\ne0$ 이면 $\ell=0$ 에서 $x=-(by+cz)/a$ 이므로, $\ell$ 로 나눈 환은 $k\lbrack y,z\rbrack$ 와 같고 2 차에서 $y^2,yz,z^2$ 셋이 남는다.
 
-$I=(x^2,xy)$ 이면 2 차에서 $xz,y^2,yz,z^2$ 넷이 남는다. $x=-(by+cz)/a$ 를 넣으면 $x^2$ 와 $xy$ 는 $k\lbrack y,z\rbrack$ 의 다음 두 원소가 된다($a^2$ 와 $-a$ 의 배수를 뺀다).
+$I=(x^2,xy)$ 이면 2 차에서 $xz,y^2,yz,z^2$ 넷이 남는다. $x=-(by+cz)/a$ 를 넣으면 $x^2$ 와 $xy$ 는 $k\lbrack y,z\rbrack$ 의 원소가 된다. 분모를 없애려고 각각 $a^2$ 와 $-a$ 를 곱하면 다음 두 원소다.
 
 $$
 (by+cz)^2=b^2y^2+2bc\thinspace yz+c^2z^2,\qquad (by+cz)\thinspace y=b\thinspace y^2+c\thinspace yz
