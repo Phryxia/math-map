@@ -121,7 +121,7 @@ $\mathrm{GL}\_2$ 에서 분할 $(1,1)$ 이 $\mathbf T\_1$ 이고 $(2)$ 가 $\mat
 
 ## 멱단원 위의 값
 
-$u\in G^F$ 가 멱단원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의존하지 않는다. 이 값 $Q_{\mathbf T}(u)$ 를 Green 함수(Green function)라 한다.[^1] 그래서 $R_{\mathbf T}^\theta$ 의 값은 $\mathbf T$ 마다의 Green 함수와 $\theta$ 의 값으로 적힌다.
+$u\in G^F$ 가 멱단원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의존하지 않는다. 이 값 $Q_{\mathbf T}(u)$ 를 [Green 함수](green-functions-finite-groups.md)(Green function)라 한다.[^1] 그래서 $R_{\mathbf T}^\theta$ 의 값은 $\mathbf T$ 마다의 Green 함수와 $\theta$ 의 값으로 적힌다.
 
 # 활용
 
@@ -147,6 +147,7 @@ $u\in G^F$ 가 멱단원이면 $R_{\mathbf T}^\theta(u)$ 는 $\theta$ 에 의존
 ## 더 알아보기
 
 - [멱단 지표](unipotent-characters.md)
+- [유한 Lie 형 군의 Green 함수](green-functions-finite-groups.md)
 - [Drinfeld 곡선](drinfeld-curve.md)
 
 #group_theory #algebra #algebraic_topology #number_theory

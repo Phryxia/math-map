@@ -274,6 +274,7 @@ graph TD
     - [Lang–Steinberg 정리](lang-steinberg-theorem.md): 유한체 위 연결 대수군에서 g⁻¹F(g) 가 전사라는 정리, F 안정 켤레류의 유리점과 F 안정 Borel 부분군
       - [Deligne–Lusztig 이론](deligne-lusztig-theory.md): Frobenius 가 고정하지 않는 Borel 부분군에서 만든 다양체의 코호몰로지로 유한 Lie 형 군의 기약 지표를 얻는 구성
         - [멱단 지표](unipotent-characters.md): 자명한 지표의 Deligne–Lusztig 지표에 나타나는 기약 지표, GLₙ 에서 분할과의 대응과 차원 공식, Lusztig 계열과 Jordan 분해
+        - [유한 Lie 형 군의 Green 함수](green-functions-finite-groups.md): 멱단 원소 위에서 θ 와 무관한 Deligne–Lusztig 지표의 값, 몫 다양체 위의 Lefschetz 수, 작은 환원군의 Green 함수로 쓰는 지표 공식, 직교 관계, GLₙ 에서 거듭제곱합을 Hall–Littlewood 다항식으로 전개한 계수인 Green 다항식과 Kostka–Foulkes 다항식. 조합론 개관의 Hall–Littlewood 다항식을 먼저 읽는다
         - [Drinfeld 곡선](drinfeld-curve.md): 방정식 xy^q−x^qy=1 의 곡선, SL₂(F_q) 와 원소 q+1 개의 순환군의 작용, 지표별로 가른 코호몰로지에서 나오는 첨점 표현
 - [최고무게 가군](highest-weight-modules.md): 최고무게 벡터 하나로 생성되는 가군, Verma 가군과 그 단순 몫, 유한차원이 되는 무게의 판정
 - [Harish-Chandra 동형](harish-chandra-isomorphism.md): 보편포락대수의 중심과 Weyl 군 불변 다항식환의 동형, 중심 지표가 같을 조건

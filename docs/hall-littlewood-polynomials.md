@@ -52,7 +52,7 @@ $p$ 는 소수다. 유한 아벨 $p$ 군의 동형류는 분할 $\lambda$ 로 �
 
 # 활용
 
-- 유한 일반선형군의 지표. $\mathrm{GL}\_n(\mathbb F_q)$ 의 멱단 원소 위 지표값인 Green 다항식이 $P_\lambda(x;q^{-1})$ 와 거듭제곱합 대칭함수 사이의 전환 계수로 주어진다. [멱단 지표](unipotent-characters.md)의 값을 이 다항식으로 계산한다.[^1]
+- 유한 일반선형군의 지표. $\mathrm{GL}\_n(\mathbb F_q)$ 의 멱단 원소 위 지표값인 [Green 다항식](green-functions-finite-groups.md)이 $P_\lambda(x;q^{-1})$ 와 거듭제곱합 대칭함수 사이의 전환 계수로 주어진다. [멱단 지표](unipotent-characters.md)의 값을 이 다항식으로 계산한다.[^1]
 - Springer 섬유의 코호몰로지. Kostka–Foulkes 다항식을 $t^{n(\mu)}K_{\lambda\mu}(t^{-1})$ 로 뒤집은 것은, 형 $\mu$ 의 멱영 행렬에 대한 Springer 섬유(Springer fiber)의 코호몰로지에 대칭군이 작용할 때 기약표현 $\lambda$ 의 차수별 중복도다.
 - Macdonald 다항식. 매개변수를 $q,t$ 둘로 늘린 Macdonald 다항식은 $q=0$ 에서 Hall–Littlewood 다항식이 된다.
 
@@ -66,6 +66,6 @@ $p$ 는 소수다. 유한 아벨 $p$ 군의 동형류는 분할 $\lambda$ 로 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [유한 Lie 형 군의 Green 함수](green-functions-finite-groups.md)
 
 #combinatorics #algebra #group_theory
