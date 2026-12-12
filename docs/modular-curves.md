@@ -2,11 +2,11 @@
 
 # 개요
 
-**모듈러 곡선(modular curve)** 은 상반평면 $\mathbb H$ 를 합동부분군 $\Gamma$ 로 나눈 몫에 첨점을 채운 곡선이다. 유리수 위의 [타원곡선](elliptic-curves.md) 가운데 위수 $11$ 인 유리점을 갖는 것이 있는지 묻는 문제는, 그런 곡선과 점의 쌍을 모두 모은 공간에 유리점이 있는지 묻는 문제가 된다. 모듈러 곡선이 그 공간이고, 곡선 하나하나의 문제를 이 곡선 위 유리점의 문제로 바꾼다.
+**모듈러 곡선(modular curve)** 은 상반평면 $\mathbb H$ 를 [합동 부분군](congruence-subgroups.md) $\Gamma$ 로 나눈 몫에 첨점을 채운 곡선이다. 유리수 위의 [타원곡선](elliptic-curves.md) 가운데 위수 $11$ 인 유리점을 갖는 것이 있는지 묻는 문제는, 그런 곡선과 점의 쌍을 모두 모은 공간에 유리점이 있는지 묻는 문제가 된다. 모듈러 곡선이 그 공간이고, 곡선 하나하나의 문제를 이 곡선 위 유리점의 문제로 바꾼다.
 
 # 직관
 
-$\tau\in\mathbb H$ 마다 격자 $\mathbb Z+\mathbb Z\tau$ 를 잡고 복소평면을 그 격자로 나누면 [타원곡선](elliptic-curves.md) $E_\tau=\mathbb C/(\mathbb Z+\mathbb Z\tau)$ 가 나온다. $\tau+1$ 은 같은 격자를 주고, $-1/\tau$ 는 격자에 [복소수](complex-numbers.md) $1/\tau$ 를 곱한 격자를 주므로, 셋 다 같은 타원곡선을 준다. 그러므로 복소수 위의 타원곡선 전체는 $\mathbb H$ 를 $\mathrm{SL}\_2(\mathbb Z)$ 로 나눈 몫과 일대일로 대응한다.
+$\tau\in\mathbb H$ 마다 격자 $\mathbb Z+\mathbb Z\tau$ 를 잡고 복소평면을 그 격자로 나누면 타원곡선 $E_\tau=\mathbb C/(\mathbb Z+\mathbb Z\tau)$ 가 나온다. $\tau+1$ 은 같은 격자를 주고, $-1/\tau$ 는 격자에 [복소수](complex-numbers.md) $1/\tau$ 를 곱한 격자를 주므로, 셋 다 같은 타원곡선을 준다. 그러므로 복소수 위의 타원곡선 전체는 $\mathbb H$ 를 $\mathrm{SL}\_2(\mathbb Z)$ 로 나눈 몫과 일대일로 대응한다.
 
 위수 $11$ 인 점을 함께 기억하려면 곡선마다 위수 $11$ 인 부분군 $C$ 를 하나 고른 쌍 $(E,C)$ 를 센다. $E_\tau$ 에서 $1/11$ 이 생성하는 부분군을 보존하는 기저 변환만 남기면, 쌍 전체가 $\mathbb H$ 를 더 작은 군으로 나눈 몫과 대응한다. 이 몫에 점 몇 개를 채운 것이 곡선 $X_0(11)$ 이다.
 
@@ -44,7 +44,7 @@ $\mathbb H$ 의 점 가운데 $\pm1$ 이 아닌 원소가 고정하는 점을 **
 
 ## Jacobian
 
-$X_0(N)$ 의 Jacobian $J_0(N)=\mathrm{Jac}(X_0(N))$ 은 차원이 $X_0(N)$ 의 종수 $g$ 인 [아벨 다양체](abelian-varieties.md)이고 $\mathbb Q$ 위에서 정의된다. $N=11$ 이면 $J_0(11)=X_0(11)$ 이다.
+$X_0(N)$ 의 [Jacobi 다양체](jacobian-variety.md)(Jacobian) $J_0(N)=\mathrm{Jac}(X_0(N))$ 은 차원이 $X_0(N)$ 의 종수 $g$ 인 [아벨 다양체](abelian-varieties.md)이고 $\mathbb Q$ 위에서 정의된다. $N=11$ 이면 $J_0(11)=X_0(11)$ 이다.
 
 # 성질
 
@@ -121,7 +121,7 @@ $$
 
 이때 $X_0(N)\cong\mathbb P^1$ 이라 유리점이 무한히 많고, 위수 $N$ 의 순환 부분군을 갖는 $\mathbb Q$ 위의 타원곡선도 무한히 많다.
 
-$g=1$ 인 $N$ 은 $11,14,15,17,19,20,21,24,27,32,36,49$ 의 12 개다. 이때 $X_0(N)$ 자체가 타원곡선이고 $N=11$ 이 가장 작다. $X_0(11)$ 은 도체 $11$ 의 타원곡선 $y^2+y=x^3-x^2-10x-20$ 이고 대응하는 무게 2 새형식이 $\eta(\tau)^2\eta(11\tau)^2$ 다.
+$g=1$ 인 $N$ 은 $11,14,15,17,19,20,21,24,27,32,36,49$ 의 12 개다. 이때 $X_0(N)$ 자체가 타원곡선이고 $N=11$ 이 가장 작다. $X_0(11)$ 은 도체(conductor) $11$ 의 타원곡선 $y^2+y=x^3-x^2-10x-20$ 이고 대응하는 무게 2 새형식(newform)이 [Dedekind eta 함수](dedekind-eta-function.md)로 쓴 $\eta(\tau)^2\eta(11\tau)^2$ 다.
 
 [Mazur 의 비틀림점 정리](eisenstein-ideal.md)(Mazur's torsion theorem)는 $\mathbb Q$ 위 타원곡선의 비틀림 부분군이 15 가지뿐이라는 정리다. 증명은 $X_1(N)$ 의 유리점을 다루고, $J_0(N)$ 의 Eisenstein 아이디얼(Eisenstein ideal)로 만든 몫의 유리점이 유한함을 쓴다. Mazur 는 이 결과를 [Faltings 정리](faltings-theorem.md)보다 먼저 얻었다.
 

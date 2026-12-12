@@ -52,7 +52,7 @@ $$
 
 # 활용
 
-- 데이터 암호화 표준의 해독. Biham 과 Shamir 는 데이터 암호화 표준(Data Encryption Standard, DES)의 16 라운드 전체를 고른 평문 $2^{47}$ 개로 공격했다[^1]. DES 의 S-상자는 이 공격을 알고 설계되어 있었다는 사실이 뒤에 공개되었다[^3].
+- 데이터 암호화 표준의 해독. Biham 과 Shamir 는 데이터 암호화 표준(Data Encryption Standard, DES)의 16 라운드 전체를 고른 평문 $2^{47}$ 개로 공격했다[^1]. DES 의 비선형 표인 S-상자(S-box)는 이 공격을 알고 설계되어 있었다는 사실이 뒤에 공개되었다[^3].
 - AES(Advanced Encryption Standard)의 설계. AES 의 S-상자는 $\delta_S=4$ 여서 표 하나의 가장 큰 확률이 $2^{-6}$ 이다. 연속한 4 라운드에서 차에 관여하는 표가 25 개 이상이 되게 해, 특성의 확률을 $2^{-150}$ 이하로 만든다[^4].
 - 변형 공격. 확률 $0$ 인 차분으로 키 후보를 지우는 불가능 차분 공격(impossible differential attack), 차의 일부 비트만 따라가는 절단 차분 공격(truncated differential attack)이 같은 틀에서 나온다.
 - 해시 함수의 충돌. MD5(Message-Digest algorithm 5)와 SHA-1(Secure Hash Algorithm 1)의 충돌은 메시지 블록 쌍의 차가 압축 함수를 지나 $0$ 으로 사라지는 차분 경로를 찾아 만들었다.

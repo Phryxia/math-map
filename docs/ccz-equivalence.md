@@ -34,9 +34,9 @@ $$
 
 ## 차분 표와 Walsh 계수의 보존
 
-CCZ 동치인 두 함수의 차분 표는 같은 값들을 담는다. $\delta_F(a,b)$ 는 $\Gamma_F$ 의 두 점의 차가 $(a,b)$ 인 순서쌍의 수다. $\mathcal L$ 의 선형 부분을 $L$ 이라 하면 $\mathcal L(u)+\mathcal L(v)=L(u+v)$ 이므로, 차가 $(a,b)$ 인 쌍은 차가 $L(a,b)$ 인 쌍으로 옮겨진다. 따라서 $\delta_G(L(a,b))=\delta_F(a,b)$ 이고, 차분 균일성과 APN 성질이 보존된다.
+CCZ 동치인 두 함수의 차분 표는 같은 값들을 담는다. $\delta_F(a,b)$ 는 $\Gamma_F$ 의 두 점의 차가 $(a,b)$ 인 순서쌍의 수다. $\mathcal L$ 의 선형 부분을 $L$ 이라 하면 $\mathcal L(u)+\mathcal L(v)=L(u+v)$ 이므로, 차가 $(a,b)$ 인 쌍은 차가 $L(a,b)$ 인 쌍으로 옮겨진다. 따라서 $\delta_G(L(a,b))=\delta_F(a,b)$ 이고, 차분 균일성(differential uniformity), 곧 $a\ne 0$ 에서 $\delta_F(a,b)$ 의 가장 큰 값과 APN 성질이 보존된다.
 
-Walsh 계수는 $W_F(a,b)=\sum_{(x,y)\in\Gamma_F}(-1)^{a\cdot x+b\cdot y}$ 로 그래프 위의 합이다. 그래프를 $\mathcal L$ 로 옮기면 $(a,b)$ 가 $L$ 의 수반 사상의 역으로 옮겨지고 부호만 바뀐다. 따라서 $\vert W\vert$ 값의 모임이 보존되고, 선형 공격의 최대 편향과 거의 굽은 함수(almost bent function)의 성질이 보존된다.
+[Walsh–Hadamard 변환](walsh-hadamard-transform.md)의 계수인 Walsh 계수(Walsh coefficient)는 $W_F(a,b)=\sum_{(x,y)\in\Gamma_F}(-1)^{a\cdot x+b\cdot y}$ 로 그래프 위의 합이다. 그래프를 $\mathcal L$ 로 옮기면 $(a,b)$ 가 $L$ 의 수반 사상의 역으로 옮겨지고 부호만 바뀐다. 따라서 $\vert W\vert$ 값의 모임이 보존되고, 선형 공격의 최대 편향과 거의 굽은 함수(almost bent function)의 성질이 보존된다.
 
 ## 대수적 차수
 

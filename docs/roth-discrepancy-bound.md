@@ -18,7 +18,7 @@ $$
 D(x)=A(x)-Nx\_1x\_2
 $$
 
-Koksma–Hlawka 부등식 문서의 별 불일치도는 $D\_N^\ast=\sup\_x\vert D(x)\vert/N$ 이다. 제곱 평균으로 잰 값을 **L² 불일치도(L² discrepancy)** 라 한다.
+Koksma–Hlawka 부등식 문서의 별 불일치도(star discrepancy)는 $D\_N^\ast=\sup\_x\vert D(x)\vert/N$ 이다. 제곱 평균으로 잰 값을 **L² 불일치도(L² discrepancy)** 라 한다.
 
 $$
 \Vert D\Vert\_2=\left(\int\_{\lbrack 0,1\rbrack^2}D(x)^2\thinspace dx\right)^{1/2}

@@ -40,7 +40,7 @@ $$
 S=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix},\qquad T=\begin{pmatrix}1&1\cr 0&1\end{pmatrix}
 $$
 
-[합동 부분군](congruence-subgroups.md)은 $\mathrm{SL}\_2(\mathbb Z)$ 의 지수가 유한한 부분군 가운데 어떤 $N$ 에 대해 $\Gamma(N)=\ker\bigl(\mathrm{SL}\_2(\mathbb Z)\to\mathrm{SL}\_2(\mathbb Z/N)\bigr)$ 를 포함하는 것이다. 가장 많이 쓰는 것은
+[합동 부분군](congruence-subgroups.md)은 [모듈러 군](modular-group.md) $\mathrm{SL}\_2(\mathbb Z)$ 의 지수(index)가 유한한 부분군 가운데 어떤 $N$ 에 대해 $\Gamma(N)=\ker\bigl(\mathrm{SL}\_2(\mathbb Z)\to\mathrm{SL}\_2(\mathbb Z/N)\bigr)$ 를 포함하는 것이다. 가장 많이 쓰는 것은
 
 $$
 \Gamma_0(N)=\Bigl\lbrace\begin{pmatrix}a&b\cr c&d\end{pmatrix}\in\mathrm{SL}\_2(\mathbb Z):c\equiv0\pmod N\Bigr\rbrace
@@ -110,7 +110,7 @@ $$
 
 ## Hecke 고유형식의 기저
 
-$T_m$ 들은 서로 교환하고 $S_k$ 위에서 Petersson 내적에 대해 [자기수반](spectral-theorem.md)이므로 동시 고유벡터의 기저가 있다. 고유형식을 $a_1=1$ 로 정규화하면 $T_mf=a_mf$ 이고 계수가 곱셈적이어서, 레벨 $\mathrm{SL}\_2(\mathbb Z)$ 에서 $L$ 함수가 다음 Euler 곱을 갖는다.
+$T_m$ 들은 서로 교환하고 $S_k$ 위에서 Petersson 내적(Petersson inner product)에 대해 [자기수반](spectral-theorem.md)이므로 동시 고유벡터의 기저가 있다. 고유형식을 $a_1=1$ 로 정규화하면 $T_mf=a_mf$ 이고 계수가 곱셈적이어서, 레벨 $\mathrm{SL}\_2(\mathbb Z)$ 에서 $L$ 함수가 다음 Euler 곱을 갖는다.
 
 $$
 L(s,f)=\sum_{n\ge1}\frac{a_n}{n^s}=\prod_p\Big(1-a_pp^{-s}+p^{k-1-2s}\Big)^{-1}
@@ -148,7 +148,7 @@ $$
 \tau(mn)=\tau(m)\tau(n)\ (\gcd(m,n)=1),\qquad \tau(p^{r+1})=\tau(p)\tau(p^r)-p^{11}\tau(p^{r-1})
 $$
 
-크기에 대한 Ramanujan 추측(Ramanujan conjecture) $\lvert\tau(p)\rvert\le2p^{11/2}$ 은 Deligne 이 [유한체](finite-fields.md) 위 다양체에 대한 Weil 추측을 증명하면서 따라 나왔다.
+크기에 대한 Ramanujan 추측(Ramanujan conjecture) $\lvert\tau(p)\rvert\le2p^{11/2}$ 은 Deligne 이 [유한체](finite-fields.md) 위 다양체에 대한 [Weil 추측](deligne-weil-conjectures.md)을 증명하면서 따라 나왔다.
 
 무게 12 의 Eisenstein 급수 $E_{12}$ 의 계수에 691 이 분모로 등장하는 데서 합동이 나온다.
 
@@ -160,13 +160,13 @@ $$
 
 ## 모듈러 곡선
 
-$Y_0(N)=\Gamma_0(N)\backslash\mathbb H$ 는 [Riemann 곡면](riemann-surfaces.md)이고 첨점을 더해 콤팩트화한 것이 $X_0(N)$ 이다. 이 곡면 위에서 무게 2 의 첨점형식이 정칙 [미분형식](differential-forms.md) $f(\tau)d\tau$ 와 대응한다.
+$Y_0(N)=\Gamma_0(N)\backslash\mathbb H$ 는 [Riemann 곡면](riemann-surfaces.md)이고 첨점을 더해 콤팩트화한 것이 [모듈러 곡선](modular-curves.md) $X_0(N)$ 이다. 이 곡면 위에서 무게 2 의 첨점형식이 정칙 [미분형식](differential-forms.md) $f(\tau)d\tau$ 와 대응한다.
 
 $$
 \dim S_2(\Gamma_0(N))=g\big(X_0(N)\big)
 $$
 
-$N=11$ 에서 종수가 1 이라 $X_0(11)$ 자체가 타원곡선이고 대응하는 유일한 무게 2 첨점형식이 $\eta(\tau)^2\eta(11\tau)^2$ 다.
+$N=11$ 에서 종수가 1 이라 $X_0(11)$ 자체가 타원곡선이고 대응하는 유일한 무게 2 첨점형식이 [Dedekind eta 함수](dedekind-eta-function.md) $\eta(\tau)=q^{1/24}\prod_{n\ge1}(1-q^n)$ 으로 쓴 $\eta(\tau)^2\eta(11\tau)^2$ 다.
 
 $X_0(N)$ 은 $\mathbb Q$ 위에서 정의된 대수곡선이고, 모듈러성 정리는 $\mathbb Q$ 위 타원곡선마다 $X_0(N)$ 에서 그 곡선으로 가는 비상수 사상이 있다고 서술된다.
 
@@ -212,7 +212,7 @@ $$
 
 ## 분할수와 생성함수
 
-$\prod(1-q^n)^{-1}$ 이 [분할수](partitions.md)의 [생성함수](generating-functions.md)이고 $\eta(\tau)=q^{1/24}\prod(1-q^n)$ 과 무게 $1/2$ 의 변환 규칙으로 연결된다. 이 규칙으로 $q\to1$ 근방의 크기를 구하고 원법(circle method)을 쓰면 Hardy–Ramanujan 점근식이 나온다.
+$\prod(1-q^n)^{-1}$ 이 [분할수](partitions.md)의 [생성함수](generating-functions.md)이고 $\eta(\tau)$ 와 무게 $1/2$ 의 변환 규칙으로 연결된다. 이 규칙으로 $q\to1$ 근방의 크기를 구하고 원법(circle method)을 쓰면 Hardy–Ramanujan 점근식이 나온다.
 
 $$
 p(n)\sim\frac1{4n\sqrt3}\exp\Big(\pi\sqrt{\tfrac{2n}3}\Big)
