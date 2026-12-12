@@ -130,13 +130,13 @@ graph TD
 - [행위자–비평자](actor-critic.md) — 시간차 오차 하나로 정책과 가치를 함께 갱신한다
   - [다중 슬롯머신](multi-armed-bandits.md) — 상태가 하나뿐인 경우. 신뢰상한이 탐색과 활용을 한 식에 담는다
     - [ε-탐욕 규칙](epsilon-greedy.md) — 작은 확률로만 무작위로 고르고 나머지는 평균이 큰 팔을 고른다. 확률을 1/t 로 줄이면 후회가 log T 규모다
-    - [Lai–Robbins 하한](lai-robbins-lower-bound.md) — 나쁜 팔을 log T 를 KL 발산으로 나눈 횟수보다 적게 고르는 일관된 규칙은 없다
+    - [Lai–Robbins 하한](lai-robbins-lower-bound.md) — 나쁜 팔을 log T 를 KL divergence 로 나눈 횟수보다 적게 고르는 일관된 규칙은 없다
     - [Thompson 표집](thompson-sampling.md) — 팔마다 사후분포에서 값을 뽑아 큰 팔을 고른다. 최선일 사후확률만큼 고르고 [Lai–Robbins 하한](lai-robbins-lower-bound.md)의 계수를 맞춘다
       - [정보 지향 표집](information-directed-sampling.md) — 손해의 제곱을 정보 이득으로 나눈 비를 최소로 고른다. 보상 없이 정보만 주는 팔도 고른다
-    - [KL-UCB](kl-ucb.md) — 신뢰상한을 Hoeffding 폭 대신 KL 발산으로 잰다. 비율이 0 이나 1 에 가까울 때 폭이 좁아져 Lai–Robbins 하한에 닿는다
+    - [KL-UCB](kl-ucb.md) — 신뢰상한을 Hoeffding 폭 대신 KL divergence 로 잰다. 비율이 0 이나 1 에 가까울 때 폭이 좁아져 Lai–Robbins 하한을 달성한다
     - [문맥 밴딧](contextual-bandits.md) — 고르기 전에 특징 벡터를 본다. 능형회귀의 신뢰 타원체로 가산점을 주어 d√T 규모 후회를 얻는다
     - [최선 팔 식별](best-arm-identification.md) — 시험 중의 보상 대신 마지막 답의 정확도를 본다. 뒤진 팔을 일찍 빼서 표본 수를 손해폭 제곱의 역수 합으로 줄인다
-      - [Track-and-Stop](track-and-stop.md) — 표본평균으로 최적 배분을 다시 계산해 따르고 가능도비가 문턱을 넘으면 멈춘다. 고정 신뢰도 하한의 계수에 닿는다
+      - [Track-and-Stop](track-and-stop.md) — 표본평균으로 최적 배분을 다시 계산해 따르고 가능도비가 문턱을 넘으면 멈춘다. 고정 신뢰도 하한의 계수를 달성한다
       - [연속 절반](successive-halving.md) — 예산을 바퀴마다 똑같이 나누고 나쁜 절반을 버린다. Hyperband 가 이것을 여러 시작 자원으로 돌린다
     - [Bayes 최적화](bayesian-optimization.md) — 값을 재는 비용이 큰 함수를 Gauss 과정으로 두고 사후 평균과 표준편차로 다음 측정점을 고른다
     - [EXP3](exp3.md) — 결과가 적대적으로 정해질 때. 고를 확률로 나눈 추정 손실을 곱셈 가중치에 넣어 √(2TK log K) 후회를 얻는다
