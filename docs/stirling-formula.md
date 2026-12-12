@@ -6,7 +6,15 @@
 
 # 직관
 
-$\log n!$ 은 $\log 1$ 부터 $\log n$ 까지의 합이므로 적분과 견줄 수 있다. 높이가 $\log k$ 인 점들을 선분으로 이은 꺾은선 아래 넓이는 $\log n!-\frac12\log n$ 이고, 곡선 $y=\log x$ 아래 넓이는 다음과 같다.
+$\log n!$ 은 $\log 1$ 부터 $\log n$ 까지의 합이므로 적분과 견줄 수 있다. 높이가 $\log k$ 인 점들을 선분으로 이은 꺾은선 아래 넓이는 사다리꼴 넓이의 합이다. $\log 1=0$ 이므로 양 끝의 높이만 반씩 세어진다.
+
+$$
+\begin{aligned}
+\sum_{k=1}^{n-1}\frac{\log k+\log(k+1)}{2}&=\log n!-\frac12\log n
+\end{aligned}
+$$
+
+곡선 $y=\log x$ 아래 넓이는 다음과 같다.
 
 $$
 \int_1^n\log x\thinspace dx=n\log n-n+1
@@ -30,7 +38,17 @@ $$
 
 ## 극한의 존재
 
-$d_n=\log n!-(n+\frac12)\log n+n$ 으로 둔다. $t=1/(2n+1)$ 이면 $1+1/n=(1+t)/(1-t)$ 이고 $n+\frac12=1/(2t)$ 이므로 다음이 성립한다.
+$d_n=\log n!-(n+\frac12)\log n+n$ 으로 둔다. $\log(n+1)!$ 은 $\log n!$ 에 $\log(n+1)$ 을 더한 값이므로 이웃한 두 항의 차는 다음과 같다.
+
+$$
+\begin{aligned}
+d_n-d_{n+1}&=-\log(n+1)-\left(n+\tfrac12\right)\log n\cr
+&\quad+\left(n+\tfrac32\right)\log(n+1)-1\cr
+&=\left(n+\tfrac12\right)\log\frac{n+1}{n}-1
+\end{aligned}
+$$
+
+$t=1/(2n+1)$ 이면 $1+1/n=(1+t)/(1-t)$ 이고 $n+\frac12=1/(2t)$ 이므로 다음이 성립한다.
 
 $$
 d_n-d_{n+1}=\frac{1}{2t}\log\frac{1+t}{1-t}-1
@@ -51,10 +69,16 @@ $$
 이 값은 양수이고, 각 항의 분모를 $3$ 으로 바꾼 등비급수보다 작다.
 
 $$
-0\lt d_n-d_{n+1}\lt\frac{t^2}{3(1-t^2)}=\frac{1}{12n}-\frac{1}{12(n+1)}
+0\lt d_n-d_{n+1}\lt\frac{t^2}{3}\left(1+t^2+t^4+\cdots\right)=\frac{t^2}{3(1-t^2)}
 $$
 
-따라서 $d_n$ 은 감소하고 $d_n-\frac{1}{12n}$ 은 증가한다. 두 수열이 서로를 막으므로 $d_n$ 은 극한 $C$ 로 수렴하고 $C\lt d_n\lt C+\frac{1}{12n}$ 이다[^1].
+$t=1/(2n+1)$ 을 넣으면 $1-t^2=4n(n+1)/(2n+1)^2$ 이므로 우변은 다음과 같다.
+
+$$
+\frac{t^2}{3(1-t^2)}=\frac{1}{12n(n+1)}=\frac{1}{12n}-\frac{1}{12(n+1)}
+$$
+
+따라서 $d_n$ 은 감소하고 $d_n-\frac{1}{12n}$ 은 증가한다. $d_n$ 은 증가하는 수열 $d_n-\frac{1}{12n}$ 보다 크므로 $d_1-\frac{1}{12}$ 이상이고, 아래로 유계인 감소 수열이라 극한 $C$ 로 수렴한다. 두 수열이 같은 극한으로 가므로 $C\lt d_n\lt C+\frac{1}{12n}$ 이다[^1].
 
 ## 상수 √2π
 
@@ -64,17 +88,31 @@ $$
 I_{2m}=\frac{(2m)!}{4^m(m!)^2}\cdot\frac{\pi}{2},\qquad I_{2m+1}=\frac{4^m(m!)^2}{(2m+1)!}
 $$
 
-$0\le\sin x\le 1$ 이므로 $I_{2m+1}\le I_{2m}\le I_{2m-1}$ 이고, $I_{2m-1}/I_{2m+1}=(2m+1)/(2m)\to 1$ 이므로 $I_{2m}/I_{2m+1}\to 1$ 이다. 앞 절의 $n!\sim e^C\sqrt n\thinspace(n/e)^n$ 을 넣으면 $(2m)!/(4^m(m!)^2)\sim\sqrt 2/(e^C\sqrt m)$ 이고 다음이 나온다.
+$0\le\sin x\le 1$ 이므로 $I_{2m+1}\le I_{2m}\le I_{2m-1}$ 이고, $I_{2m-1}/I_{2m+1}=(2m+1)/(2m)\to 1$ 이므로 $I_{2m}/I_{2m+1}\to 1$ 이다.
+
+$q_m=(2m)!/(4^m(m!)^2)$ 로 두면 $I_{2m}=q_m\pi/2$ 이고 $I_{2m+1}=1/((2m+1)q_m)$ 이다. 앞 절에서 $d_n\to C$ 이므로 $n!\sim e^C\sqrt n\thinspace(n/e)^n$ 이고, 이것을 $q_m$ 의 세 계승에 넣으면 $e$ 의 거듭제곱이 지워진다.
 
 $$
-\frac{I_{2m}}{I_{2m+1}}\sim\frac{\pi}{2}\cdot\frac{2}{e^{2C}}\cdot\frac{2m+1}{m}\to\frac{2\pi}{e^{2C}}
+\begin{aligned}
+q_m&\sim\frac{e^C\sqrt{2m}\thinspace(2m)^{2m}}{4^m\thinspace e^{2C}\thinspace m\thinspace m^{2m}}\cr
+&=\frac{\sqrt 2}{e^C\sqrt m}
+\end{aligned}
+$$
+
+그래서 다음이 나온다.
+
+$$
+\begin{aligned}
+\frac{I_{2m}}{I_{2m+1}}&=\frac{\pi}{2}(2m+1)q_m^2\cr
+&\sim\frac{\pi}{2}\cdot\frac{2}{e^{2C}}\cdot\frac{2m+1}{m}\to\frac{2\pi}{e^{2C}}
+\end{aligned}
 $$
 
 이 극한이 $1$ 이므로 $e^C=\sqrt{2\pi}$ 다. $I_{2m}/I_{2m+1}\to 1$ 을 곱으로 풀어 쓴 것이 [Wallis 곱](wallis-product.md) $\frac{\pi}{2}=\prod_{m\ge 1}\frac{4m^2}{4m^2-1}$ 이다.
 
 ## 오차의 범위
 
-두 절을 합치면 모든 $n\ge 1$ 에서 다음이 성립한다.
+$d_n$ 의 정의에서 $n!=e^{d_n}\sqrt n\thinspace(n/e)^n$ 이다. 여기에 $C\lt d_n\lt C+\frac{1}{12n}$ 과 $e^C=\sqrt{2\pi}$ 를 넣으면 모든 $n\ge 1$ 에서 다음이 성립한다.
 
 $$
 \sqrt{2\pi n}\left(\frac ne\right)^n\lt n!\lt\sqrt{2\pi n}\left(\frac ne\right)^n e^{1/(12n)}
@@ -96,7 +134,14 @@ $$
 \binom{n}{k}\sim\frac{e^{nH(\alpha)}}{\sqrt{2\pi n\alpha(1-\alpha)}},\qquad H(\alpha)=-\alpha\log\alpha-(1-\alpha)\log(1-\alpha)
 $$
 
-$H$ 는 자연로그로 쓴 [Shannon 엔트로피](entropy.md)다.
+$H$ 는 자연로그로 쓴 [Shannon 엔트로피](entropy.md)다. $\binom nk=n!/(k!\thinspace(n-k)!)$ 의 세 계승에 Stirling 공식을 넣으면 $e$ 의 거듭제곱이 지워지고, 남는 두 부분은 다음과 같다.
+
+$$
+\begin{aligned}
+\frac{n^n}{k^k(n-k)^{n-k}}&=\frac{1}{\alpha^{k}(1-\alpha)^{n-k}}=e^{nH(\alpha)}\cr
+\frac{\sqrt{2\pi n}}{\sqrt{2\pi k}\sqrt{2\pi(n-k)}}&=\frac{1}{\sqrt{2\pi n\alpha(1-\alpha)}}
+\end{aligned}
+$$
 
 # 활용
 

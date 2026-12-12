@@ -6,11 +6,17 @@
 
 # 직관
 
-$x\gt 0$ 에서 $F(x)=\int_0^\infty e^{-x\zeta}/(1+\zeta)\thinspace d\zeta$ 를 큰 $x$ 에 대해 근사한다. $1/(1+\zeta)=\sum(-\zeta)^n$ 을 넣고 항별로 적분하면 $\sum_{n\ge0}(-1)^nn!\thinspace x^{-n-1}$ 이 나온다. 계수가 $n!$ 로 커져 이 급수는 어떤 $x$ 에서도 수렴하지 않지만, 큰 $x$ 에서 앞의 몇 항은 $F$ 를 잘 근사하는 [점근급수](asymptotic-series.md)다. 이 근사는 지수의 최대점 하나(여기서는 끝점 $\zeta=0$)에서 주항을 얻는 [Laplace 방법](laplace-method.md)과 같은 꼴이다.
+$x\gt 0$ 에서 $F(x)=\int_0^\infty e^{-x\zeta}/(1+\zeta)\thinspace d\zeta$ 를 큰 $x$ 에 대해 근사한다. $1/(1+\zeta)=\sum(-\zeta)^n$ 을 넣고 항별로 적분한다. 각 항은 $\zeta=s/x$ 로 바꾸면 감마 함수의 적분이 된다.
+
+$$
+\int_0^\infty\zeta^ne^{-x\zeta}\thinspace d\zeta=\frac{1}{x^{n+1}}\int_0^\infty s^ne^{-s}\thinspace ds=\frac{n!}{x^{n+1}}
+$$
+
+그래서 $\sum_{n\ge0}(-1)^nn!\thinspace x^{-n-1}$ 이 나온다. 계수가 $n!$ 로 커져 이 급수는 어떤 $x$ 에서도 수렴하지 않지만, 큰 $x$ 에서 앞의 몇 항은 $F$ 를 잘 근사하는 [점근급수](asymptotic-series.md)다. 이 근사는 지수의 최대점 하나(여기서는 끝점 $\zeta=0$)에서 주항을 얻는 [Laplace 방법](laplace-method.md)과 같은 꼴이다.
 
 $x=re^{i\phi}$ 로 두고 $\phi$ 를 $0$ 에서 키운다. 적분이 수렴하도록 경로를 $\zeta$ 평면의 반직선 $\arg\zeta=-\phi$ 로 돌리면, 같은 점근급수가 계속 $F$ 를 근사한다. $\phi$ 가 $\pi$ 에 이르면 경로의 방향이 음의 실축이 되어 $1/(1+\zeta)$ 의 극 $\zeta=-1$ 을 지난다.
 
-극을 위로 지나는 경로와 아래로 지나는 경로의 적분값은 극의 유수만큼 다르고, 그 차는 $2\pi i\thinspace e^{x}$ 다. $\arg x=\pi$ 근처에서 $\vert e^{x}\vert=e^{-r}$ 이므로 이 항은 급수의 어떤 항보다도 작다. 그래서 $\arg x=\pi$ 를 건너면 같은 함수의 점근식에 $2\pi i\thinspace e^{x}$ 가 더해진다.
+극을 위로 지나는 경로와 아래로 지나는 경로의 적분값은 극을 한 바퀴 도는 적분만큼 다르다. 피적분함수 $e^{-x\zeta}/(1+\zeta)$ 의 $\zeta=-1$ 에서의 유수는 $e^{-x\cdot(-1)}=e^{x}$ 이므로, 그 차는 $2\pi i\thinspace e^{x}$ 다. $\arg x=\pi$ 근처에서 $\vert e^{x}\vert=e^{-r}$ 이므로 이 항은 급수의 어떤 항보다도 작다. 그래서 $\arg x=\pi$ 를 건너면 같은 함수의 점근식에 $2\pi i\thinspace e^{x}$ 가 더해진다.
 
 더해진 항은 $x$ 를 더 돌려 $\mathrm{Re}\thinspace x=0$ 에 이르면 크기가 $1$ 이 되어 급수의 주항 $1/x$ 보다 커진다. 점근식이 방향에 따라 다른 지수항을 갖는 것이 Stokes 현상이다.
 
@@ -73,7 +79,7 @@ Stirling 급수에서는 Borel 변환의 특이점이 $\zeta = 2\pi i k$ 에 있
 
 ## 최적 절단과 그 너머
 
-점근급수는 항을 $n \approx \lvert A \rvert x$ 개까지 더할 때 오차가 최소가 되고 그 최솟값이 $e^{-\lvert A\rvert x}$ 규모이며, 여기까지가 **superasymptotic** 정확도다. 남은 꼬리를 버리지 않고 다시 점근전개하면 오차가 더 줄고, 이를 **hyperasymptotic** 전개라 한다. 발산급수에서 함수값을 다시 얻는 절차를 재합산(resummation)이라 하고, Borel 합으로 재합산하면 함수값 자체가 나온다.
+앞 절에서 $n$ 번째 항의 크기는 $n!/(\lvert A\rvert^n x^{n+1})$ 규모다. 이웃한 두 항의 비는 $(n+1)/(\lvert A\rvert x)$ 이므로 항은 $n\approx\lvert A\rvert x$ 까지 줄다가 그 뒤로 커진다. 그래서 점근급수는 항을 $n \approx \lvert A \rvert x$ 개까지 더할 때 오차가 최소가 된다. 그 자리의 항에 [Stirling 공식](stirling-formula.md) $n!\approx\sqrt{2\pi n}(n/e)^n$ 을 넣으면 $(n/e)^n$ 과 $(\lvert A\rvert x)^n$ 이 지워져 최솟값이 $e^{-\lvert A\rvert x}$ 규모이고, 여기까지가 **superasymptotic** 정확도다. 남은 꼬리를 버리지 않고 다시 점근전개하면 오차가 더 줄고, 이를 **hyperasymptotic** 전개라 한다. 발산급수에서 함수값을 다시 얻는 절차를 재합산(resummation)이라 하고, Borel 합으로 재합산하면 함수값 자체가 나온다.
 
 ## Stokes 승수의 매끄러운 전환
 

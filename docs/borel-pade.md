@@ -6,7 +6,7 @@
 
 # 직관
 
-큰 $x$ 에서 Euler 급수 $\tilde f(x)=\sum_{n\ge 0}(-1)^nn!\thinspace x^{-n-1}$ 에 값을 주려 한다. 이웃한 항의 비가 $n/x$ 이므로 어느 $x$ 에서도 급수는 발산한다. 계수를 $n!$ 로 나누면 $\hat f(\zeta)=\sum_{n\ge 0}(-1)^n\zeta^n$ 이 나오고, 이것을 Borel 변환(Borel transform)이라 한다. [Stokes 현상](stokes-phenomenon.md)에서 쓰는 Borel 합(Borel sum)은 다음 적분이다.
+큰 $x$ 에서 Euler 급수 $\tilde f(x)=\sum_{n\ge 0}(-1)^nn!\thinspace x^{-n-1}$ 에 값을 주려 한다. 이웃한 항의 비의 절댓값이 $(n+1)/x$ 이므로, $n$ 이 $x$ 를 넘으면 항이 커져 어느 $x$ 에서도 급수는 발산한다. 계수를 $n!$ 로 나누면 $\hat f(\zeta)=\sum_{n\ge 0}(-1)^n\zeta^n$ 이 나오고, 이것을 Borel 변환(Borel transform)이라 한다. [Stokes 현상](stokes-phenomenon.md)에서 쓰는 Borel 합(Borel sum)은 다음 적분이다.
 
 $$
 \mathcal S_\theta \tilde f(x) = \int_0^{e^{i\theta}\infty} e^{-x\zeta}\thinspace\hat f(\zeta)\thinspace d\zeta
@@ -26,7 +26,7 @@ $$
 \lbrack L/M\rbrack(\zeta) = \frac{P_L(\zeta)}{Q_M(\zeta)}, \qquad \deg P_L \le L,\ \deg Q_M \le M,\ Q_M(0)=1
 $$
 
-이면서 $c(\zeta) - P_L/Q_M = O(\zeta^{L+M+1})$ 인 것이다. 조건을 $Q_M c - P_L = O(\zeta^{L+M+1})$ 로 바꿔 쓰면 계수 비교가 선형이 된다. 분모 계수 $q_1,\dots,q_M$ 은
+이면서 $c(\zeta) - P_L/Q_M = O(\zeta^{L+M+1})$ 인 것이다. 조건을 $Q_M c - P_L = O(\zeta^{L+M+1})$ 로 바꿔 쓰면 계수 비교가 선형이 된다. $Q_Mc$ 의 $\zeta^m$ 계수는 $\sum_jq_jc_{m-j}$ 이고, $P_L$ 은 차수가 $L$ 이하라서 $m=L+1,\dots,L+M$ 에서는 이 계수 자체가 $0$ 이어야 한다. 그래서 분모 계수 $q_1,\dots,q_M$ 은
 
 $$
 \sum_{j=0}^{M} q_j\thinspace c_{L+k-j} = 0, \qquad k = 1,\dots,M \quad (q_0 = 1)
@@ -34,13 +34,13 @@ $$
 
 이라는 [Toeplitz](toeplitz-matrices.md) 선형계로 결정되고, 분자는 $p_k = \sum_{j\le\min(k,M)}q_j c_{k-j}$ 다. 선형계의 [행렬](matrices.md)이 특이하면 그 자리의 Padé 표(Padé table)가 **비정규(non-normal)** 다. 낮은 차수의 근사가 이미 정확한 경우에 일어난다.
 
-직관 절의 $\hat f$ 에서 $\lbrack 1/1\rbrack$ 은 $k=1$ 의 식 $c_2+q_1c_1=0$ 에서 $q_1=1$, 분자 $p_0=1$, $p_1=c_1+q_1c_0=0$ 이므로 $1/(1+\zeta)$ 다. $e^\zeta$ 의 $\lbrack 1/1\rbrack$ 은 $(1+\zeta/2)/(1-\zeta/2)$ 이고, $e^\zeta$ 와의 차가 $O(\zeta^3)$ 이다.
+직관 절의 $\hat f$ 에서 $\lbrack 1/1\rbrack$ 은 $k=1$ 의 식 $c_2+q_1c_1=0$ 에서 $q_1=1$, 분자 $p_0=1$, $p_1=c_1+q_1c_0=0$ 이므로 $1/(1+\zeta)$ 다. $e^\zeta$ 는 $c_0=c_1=1$, $c_2=1/2$ 이므로 $c_2+q_1c_1=0$ 에서 $q_1=-1/2$ 이고, $p_0=1$, $p_1=c_1+q_1c_0=1/2$ 이다. 그래서 $\lbrack 1/1\rbrack$ 은 $(1+\zeta/2)/(1-\zeta/2)$ 이다. 이것을 전개하면 $\zeta^2$ 항까지는 $e^\zeta$ 와 같고 $\zeta^3$ 의 계수가 $1/4$ 이다. $e^\zeta$ 의 $\zeta^3$ 계수는 $1/6$ 이므로 차가 $\zeta^3$ 항에서 처음 생겨 $O(\zeta^3)$ 이다.
 
 ## Borel–Padé 절차
 
 1. 발산급수 $\tilde f(x) = \sum a_n x^{-n-1}$ 의 계수를 $N$ 개까지 구한다.
 2. $c_n = a_n/n!$ 로 Borel 변환하고 이 계수로 $\lbrack L/M\rbrack$ Padé 근사를 만든다. $L + M + 1 \le N$ 이고 보통 대각 $L=M$ 을 쓴다.
-3. 분모의 영점을 구해 특이점 배치를 읽는다. 가장 가까운 영점이 $\zeta = A$ 면 지수적으로 작은 항의 크기가 $e^{-Ax}$ 다.
+3. 분모의 영점을 구해 특이점 배치를 읽는다. 가장 가까운 영점이 $\zeta = A$ 면 지수적으로 작은 항의 크기가 $e^{-Ax}$ 다. 그 극을 도는 적분에서 $e^{-x\zeta}$ 가 $\zeta=A$ 의 값 $e^{-Ax}$ 로 나오기 때문이다.
 4. 유리함수를 특이 방향을 피해 무한대까지 적분해 $\mathcal S_\theta\tilde f(x)$ 를 얻는다. 특이 방향의 좌우로 각각 적분하면 두 측면 합이 나오고 차이가 Stokes 상수를 준다.
 
 3 번과 4 번은 따로 쓸 수 있다. Euler 급수에서는 $\lbrack 1/1\rbrack$ 의 영점이 $\zeta=-1$ 이어서 특이 방향이 음의 실축이고, 양의 실축을 따라 적분하면 $\int_0^\infty e^{-x\zeta}/(1+\zeta)\thinspace d\zeta$ 가 나온다.

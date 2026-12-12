@@ -10,7 +10,7 @@
 
 비선형 방정식 $y' = y^2$ 의 해 $y = 1/(c-x)$ 는 $x = c$ 에서 터지고, 그 자리 $c$ 를 초깃값이 정한다. 이 특이점은 극이다. $x$ 가 $c$ 둘레를 한 바퀴 돌아도 $y$ 는 같은 값으로 돌아오므로, 해는 복소평면에서 함수 하나로 정의된다.
 
-$y' = y^3$ 의 해 $y = (2(c-x))^{-1/2}$ 도 초깃값이 정하는 자리 $x = c$ 에서 터진다. 이번에는 $x$ 가 $c$ 둘레를 한 바퀴 돌면 제곱근의 부호가 바뀐다. 같은 점에서 해가 두 값을 가지므로 복소평면 전체에서 함수 하나로 다룰 수 없다.
+$y' = y^3$ 을 $dy/y^3=dx$ 로 나누어 적분하면 $-1/(2y^2)=x-c$ 이므로, 해 $y = (2(c-x))^{-1/2}$ 도 초깃값이 정하는 자리 $x = c$ 에서 터진다. 이번에는 $x$ 가 $c$ 둘레를 한 바퀴 돌면 제곱근의 부호가 바뀐다. 같은 점에서 해가 두 값을 가지므로 복소평면 전체에서 함수 하나로 다룰 수 없다.
 
 그래서 초깃값에 따라 움직이는 특이점이 $y' = y^2$ 처럼 극뿐인 방정식만 고른다. 2계 방정식 $y'' = F(x, y, y')$ 에서 이런 방정식을 모두 찾으면, 대부분은 이미 아는 함수로 풀리고 여섯 개가 남는다.
 
@@ -41,13 +41,22 @@ $$
 q' = q^2 + \frac{x}{2}
 $$
 
-의 해는 $\mathrm{P}\_{\mathrm{II}}$ 를 만족한다. Riccati 는 $q = -w'/w$ 로 선형화되고, 대입하면
+의 해는 $\mathrm{P}\_{\mathrm{II}}$ 를 만족한다. 양변을 미분하고 $q'$ 에 Riccati 식을 다시 넣으면 다음이 된다.
+
+$$
+\begin{aligned}
+q''&=2qq'+\frac12=2q\left(q^2+\frac x2\right)+\frac12\cr
+&=2q^3+xq+\frac12
+\end{aligned}
+$$
+
+Riccati 는 $q = -w'/w$ 로 선형화된다. $q'=-w''/w+(w'/w)^2=-w''/w+q^2$ 이므로 Riccati 식에 넣으면 $q^2$ 이 지워지고 다음이 남는다.
 
 $$
 w'' = -\frac{x}{2}\thinspace w
 $$
 
-가 되어 $x = -2^{1/3}t$ 치환으로 [Airy 함수](airy-functions.md)의 방정식 $w''=tw$ 가 된다. 따라서 $q(x) = -\frac{d}{dx}\log \mathrm{Ai}\bigl(-2^{-1/3}x\bigr)$ 가 $\mathrm{P}\_{\mathrm{II}}$ 의 해다. Bäcklund 변환(Bäcklund transformation)이 $\alpha \mapsto \alpha \pm 1$ 을 실현하므로 $\alpha \in \mathbb Z + \tfrac12$ 전체에 대한 Airy 형 해의 사슬이 만들어진다.
+$x = -2^{1/3}t$ 로 바꾸면 $d^2/dx^2=2^{-2/3}d^2/dt^2$ 이고 $-x/2=2^{-2/3}t$ 이므로, 양변의 $2^{-2/3}$ 이 지워져 [Airy 함수](airy-functions.md)의 방정식 $w''=tw$ 가 된다. 따라서 $q(x) = -\frac{d}{dx}\log \mathrm{Ai}\bigl(-2^{-1/3}x\bigr)$ 가 $\mathrm{P}\_{\mathrm{II}}$ 의 해다. Bäcklund 변환(Bäcklund transformation)이 $\alpha \mapsto \alpha \pm 1$ 을 실현하므로 $\alpha \in \mathbb Z + \tfrac12$ 전체에 대한 Airy 형 해의 사슬이 만들어진다.
 
 ## 등모노드로미 변형
 
@@ -80,19 +89,21 @@ $$
 q(x) \sim \sqrt{\frac{-x}{2}} \qquad (x \to -\infty)
 $$
 
+천천히 변하는 해에서 $q''$ 을 버리면 $0=2q^3+xq$ 이고, $q\ne 0$ 인 해가 $q^2=-x/2$ 이기 때문이다.
+
 한쪽에서 지수적으로 0 에 가까운 해가 다른 쪽에서 대수적으로 자란다. 두 점근을 잇는 연결 공식은 등모노드로미로 증명된다. 양쪽 점근을 각각 모노드로미 자료로 번역하면 그 자료가 $x$ 에 무관하므로 두 점근이 같은 자료로 표현된다.
 
 조건을 $q \sim k\mathrm{Ai}(x)$ 로 놓으면 해의 실수축 위 거동이 $k$ 로 갈린다. $\lvert k\rvert \lt 1$ 에서는 $x \to -\infty$ 에서 진폭이 $\lvert x\rvert^{-1/4}$ 규모로 줄며 진동하는 Ablowitz–Segur 해(Ablowitz–Segur solution)이고, $k = \pm 1$ 에서는 Hastings–McLeod 해와 그 부호를 바꾼 해이며, $\lvert k \rvert \gt 1$ 에서는 실수축 위의 유한한 $x$ 에 극이 생긴다.
 
 ## 유리해와 변환군
 
-$\mathrm{P}\_{\mathrm{II}}$ 는 $\alpha \in \mathbb Z$ 에서 유리해를 가진다. $\alpha = 0$ 에서 $q = 0$ , $\alpha = 1$ 에서 $q = -1/x$ , $\alpha = 2$ 에서 $q = \frac{1}{x} - \frac{3x^2}{x^3+4}$ 이고, 분자와 분모는 Yablonskii–Vorob'ev 다항식(Yablonskii–Vorob'ev polynomials)이라는 정수계수 다항식열이다.
+$\mathrm{P}\_{\mathrm{II}}$ 는 $\alpha \in \mathbb Z$ 에서 유리해를 가진다. $\alpha = 0$ 에서 $q = 0$ , $\alpha = 1$ 에서 $q = -1/x$ , $\alpha = 2$ 에서 $q = \frac{1}{x} - \frac{3x^2}{x^3+4}$ 이고, 분자와 분모는 Yablonskii–Vorob'ev 다항식(Yablonskii–Vorob'ev polynomials)이라는 정수계수 다항식열이다. $\alpha=1$ 에서 확인하면 $q=-1/x$ 의 $q''$ 은 $-2/x^3$ 이다. 우변에서는 $2q^3=-2/x^3$ 이고 $xq=-1$ 이 $\alpha=1$ 과 지워지므로 두 변이 같다.
 
 Bäcklund 변환은 매개변수 공간에 아핀 Weyl 군(affine Weyl group)의 작용을 준다. $\mathrm{P}\_{\mathrm{II}}$ 에서는 $A_1^{(1)}$ 형, $\mathrm{P}\_{\mathrm{IV}}$ 에서는 $A_2^{(1)}$ 형이다.
 
 ## 극점과 해의 전역 구조
 
-$\mathrm{P}\_{\mathrm{I}}$ 의 모든 해는 복소평면 전체에서 유리형이고 극점이 무한히 많다. 극점 근처에서 $q \sim (x-c)^{-2}$ 이고, 극점 위치 $c$ 와 Laurent 전개(Laurent expansion)의 한 계수가 자유롭게 정해져 초기조건 두 개에 대응한다. 특이점의 위치는 자유롭고 형태는 고정되어 있다.
+$\mathrm{P}\_{\mathrm{I}}$ 의 모든 해는 복소평면 전체에서 유리형이고 극점이 무한히 많다. 극점 근처에서 $q \sim (x-c)^{-2}$ 이다. $q=a(x-c)^{-2}$ 를 넣으면 $q''=6a(x-c)^{-4}$ 와 $6q^2=6a^2(x-c)^{-4}$ 가 가장 큰 항이라 $a=1$ 이어야 하기 때문이다. 그리고 극점 위치 $c$ 와 Laurent 전개(Laurent expansion)의 한 계수가 자유롭게 정해져 초기조건 두 개에 대응한다. 특이점의 위치는 자유롭고 형태는 고정되어 있다.
 
 # 활용
 

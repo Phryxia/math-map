@@ -8,7 +8,22 @@
 
 $100!=\int_0^\infty x^{100}e^{-x}\thinspace dx$ 를 어림한다. 피적분함수는 $e^{100\log x-x}$ 이고, 지수 $100\log x-x$ 는 $x=100$ 에서 가장 크다. $x=110$ 에서 지수는 최댓값보다 약 $0.47$ 작고, $x=150$ 에서는 약 $9.45$ 작다. 그래서 피적분함수는 $x=150$ 에서 최댓값의 $e^{-9.45}\approx 8\times 10^{-5}$ 배이고, 적분값은 거의 다 $x=100$ 근처에서 나온다.
 
-$x=100$ 근처에서 $\log x$ 를 2 차까지 전개하면 지수는 $(100\log 100-100)-(x-100)^2/200$ 이다. 이것을 넣으면 적분은 Gauss 적분 하나가 된다.
+$x=100+u$ 로 두고 로그를 2 차까지 전개한다.
+
+$$
+\log(100+u)\approx\log 100+\frac{u}{100}-\frac{u^2}{2\cdot 100^2}
+$$
+
+이것을 넣으면 지수는 다음과 같다.
+
+$$
+\begin{aligned}
+100\log x-x&\approx 100\log 100+u-\frac{u^2}{200}-100-u\cr
+&=(100\log 100-100)-\frac{u^2}{200}
+\end{aligned}
+$$
+
+1 차 항 $u$ 가 지워지는 것은 $x=100$ 이 최대점이기 때문이다. 이것을 넣으면 적분은 Gauss 적분 하나가 된다.
 
 $$
 100!\approx 100^{100}e^{-100}\int_{-\infty}^{\infty}e^{-(x-100)^2/200}\thinspace dx=\sqrt{2\pi\cdot 100}\thinspace\left(\frac{100}{e}\right)^{100}
@@ -39,7 +54,7 @@ $$
 I(\lambda)\sim g(x_0)e^{\lambda\varphi(x_0)}\sqrt{\frac{2\pi}{\lambda\vert\varphi''(x_0)\vert}}
 $$
 
-직관 절의 예는 $x=100t$ 로 바꾸면 $100!=100^{101}\int_0^\infty e^{100(\log t-t)}\thinspace dt$ 이고, $\lambda=100$, $\varphi(t)=\log t-t$, $g=1$, $x_0=1$, $\varphi''(1)=-1$ 이다. 주도항은 $100^{101}e^{-100}\sqrt{2\pi/100}$ 로 직관 절의 값과 같다.
+직관 절의 예는 $x=100t$ 로 바꾸면 $x^{100}=100^{100}t^{100}$, $dx=100\thinspace dt$ 이므로 $100!=100^{101}\int_0^\infty e^{100(\log t-t)}\thinspace dt$ 이고, $\lambda=100$, $\varphi(t)=\log t-t$, $g=1$, $x_0=1$, $\varphi''(1)=-1$ 이다. 주도항은 $100^{101}e^{-100}\sqrt{2\pi/100}$ 로 직관 절의 값과 같다.
 
 ## 안장점법
 
@@ -53,7 +68,7 @@ $$
 \int g\thinspace e^{\lambda\varphi}\thinspace dz\ \sim\ g(z_0)\thinspace e^{\lambda\varphi(z_0)}\sqrt{\frac{2\pi}{\lambda\thinspace\vert\varphi''(z_0)\vert}}\thickspace e^{i\theta}
 $$
 
-를 얻는다. $\theta$ 는 급강하 방향의 각도다. $\varphi''(z_0)=\vert\varphi''(z_0)\vert e^{i\psi}$ 일 때 $\varphi''(z_0)e^{2i\theta}$ 가 음의 실수여야 하므로 $\theta=(\pi-\psi)/2$ 또는 거기에 $\pi$ 를 더한 값이고, 경로의 진행 방향이 둘 가운데 하나를 고른다.
+를 얻는다. $\theta$ 는 급강하 방향의 각도다. 경로를 $z=z_0+te^{i\theta}$ 로 두면 $\varphi(z)\approx\varphi(z_0)+\frac12\varphi''(z_0)e^{2i\theta}t^2$ 이다. 이 2 차 항이 $t$ 에 대해 실수로 줄어야 진동 없이 Gauss 적분이 되므로, $\varphi''(z_0)=\vert\varphi''(z_0)\vert e^{i\psi}$ 일 때 $\varphi''(z_0)e^{2i\theta}$ 가 음의 실수여야 한다. 그래서 $\theta=(\pi-\psi)/2$ 또는 거기에 $\pi$ 를 더한 값이고, 경로의 진행 방향이 둘 가운데 하나를 고른다.
 
 $\varphi(z)=iz^2$ 이면 안장점은 $z_0=0$ 이고 $\varphi''(0)=2i$, $\psi=\pi/2$, $\theta=\pi/4$ 다. 급강하 경로는 직선 $z=te^{i\pi/4}$ 이고, 그 위에서 $\varphi=i\cdot it^2=-t^2$ 로 실수이며 $t=0$ 에서 최대다.
 
@@ -75,7 +90,16 @@ $$
 
 ## 끝점 최대
 
-최대가 끝점 $a$ 에서 일어나고 $\varphi'(a)=0$ 이면 Gauss 적분의 절반만 남는다. $\varphi'(a)\ne0$ 이면 주도항이 $g(a)e^{\lambda\varphi(a)}/(\lambda\vert\varphi'(a)\vert)$ 로 $1/\lambda$ 차수다. 주도항의 차수가 최대점의 위치와 차수에 따라 달라진다.
+최대가 끝점 $a$ 에서 일어나고 $\varphi'(a)=0$ 이면 Gauss 적분의 절반만 남는다. $\varphi'(a)\ne0$ 이면 최대이므로 $\varphi'(a)\lt 0$ 이고, $a$ 근처에서 $\varphi$ 를 1 차까지 전개해 지수 함수의 적분으로 바꾼다.
+
+$$
+\begin{aligned}
+I(\lambda)&\approx g(a)e^{\lambda\varphi(a)}\int_a^\infty e^{-\lambda\vert\varphi'(a)\vert(x-a)}dx\cr
+&=\frac{g(a)e^{\lambda\varphi(a)}}{\lambda\vert\varphi'(a)\vert}
+\end{aligned}
+$$
+
+주도항이 $1/\lambda$ 차수다. 주도항의 차수가 최대점의 위치와 차수에 따라 달라진다.
 
 ## Watson 보조정리
 
@@ -89,9 +113,7 @@ $$
 
 ## Stirling 전개
 
-Stirling 근사(Stirling's approximation)는 $n!=\int_0^\infty t^{n}e^{-t}\thinspace dt$ 에 Laplace 방법을 쓴 결과다. $t=ns$ 로 바꾸면 $\lambda=n$, $\varphi(s)=\log s-s$ 이고 최대점이 $s=1$, $\varphi''(1)=-1$ 이므로 주도항이 $\sqrt{2\pi n}(n/e)^n$ 이다. 전개를 이어 가면
-
-전개를 이어 가면 다음이 나온다.
+Stirling 근사(Stirling's approximation)는 $n!=\int_0^\infty t^{n}e^{-t}\thinspace dt$ 에 Laplace 방법을 쓴 결과다. $t=ns$ 로 바꾸면 $\lambda=n$, $\varphi(s)=\log s-s$ 이고 최대점이 $s=1$, $\varphi''(1)=-1$ 이므로 주도항이 $\sqrt{2\pi n}(n/e)^n$ 이다. 전개를 이어 가면 다음이 나온다.
 
 $$
 n!=\sqrt{2\pi n}\left(\frac ne\right)^{n}\left(1+\frac1{12n}+\frac1{288n^{2}}-\frac{139}{51840n^{3}}-\cdots\right)

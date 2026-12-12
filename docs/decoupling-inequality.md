@@ -8,7 +8,7 @@
 
 # 직관
 
-$S(x,t)=\sum\_{k=1}^{N}e^{2\pi i(kx+k^2t)}$ 의 $\lvert S\rvert^6$ 을 $\lbrack 0,1\rbrack^2$ 에서 적분하면, 여섯 개의 지수를 곱해 전개한 항 가운데 지수가 $0$ 인 것만 남는다. 그래서 적분값은 다음 연립방정식의 해 가운데 여섯 수가 모두 $1$ 부터 $N$ 까지의 정수인 것의 개수 $J(N)$ 이다.
+$S(x,t)=\sum\_{k=1}^{N}e^{2\pi i(kx+k^2t)}$ 의 $\lvert S\rvert^6=S^3\thinspace\overline S^3$ 을 전개하면 각 항은 정수 $m,m'$ 에 대한 $e^{2\pi i(mx+m't)}$ 꼴이다. 이것을 $\lbrack 0,1\rbrack^2$ 에서 적분하면 $m=m'=0$ 일 때 $1$, 그 밖에서는 $0$ 이므로 지수가 $0$ 인 항만 남는다. 그래서 적분값은 다음 연립방정식의 해 가운데 여섯 수가 모두 $1$ 부터 $N$ 까지의 정수인 것의 개수 $J(N)$ 이다.
 
 $$
 x_1+x_2+x_3=y_1+y_2+y_3,\qquad x_1^2+x_2^2+x_3^2=y_1^2+y_2^2+y_3^2
@@ -36,7 +36,16 @@ $$
 \Vert f\Vert_{L^p(\mathbb R^n)}\le C\Bigl(\sum_\theta\Vert f_\theta\Vert_{L^p(\mathbb R^n)}^2\Bigr)^{1/2}
 $$
 
-노름의 삼각부등식과 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)을 차례로 쓰면 $C$ 를 조각 개수의 제곱근 $\delta^{-(n-1)/4}$ 로 잡을 수 있다. 분리 부등식은 이보다 훨씬 작은 $C$ 로 성립한다는 진술이다. 직관 절은 $n=2$ 이고, 진동수 $(k/N,k^2/N^2)$ 가 $\delta=N^{-2}$ 의 조각마다 하나씩 들어가도록 축척을 바꾼 경우다.
+조각 개수를 $K$ 라 하자. 노름의 삼각부등식과 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)을 차례로 쓰면 다음이 된다.
+
+$$
+\begin{aligned}
+\Vert f\Vert_{L^p}&\le\sum_\theta\Vert f_\theta\Vert_{L^p}\cr
+&\le K^{1/2}\Bigl(\sum_\theta\Vert f_\theta\Vert_{L^p}^2\Bigr)^{1/2}
+\end{aligned}
+$$
+
+$K$ 가 약 $\delta^{-(n-1)/2}$ 이므로 $C$ 를 그 제곱근 $\delta^{-(n-1)/4}$ 로 잡을 수 있다. 분리 부등식은 이보다 훨씬 작은 $C$ 로 성립한다는 진술이다. 직관 절은 $n=2$ 이고, 진동수 $(k/N,k^2/N^2)$ 가 $\delta=N^{-2}$ 의 조각마다 하나씩 들어가도록 축척을 바꾼 경우다.
 
 # 성질
 
@@ -54,7 +63,7 @@ $$
 \mathrm{Dec}(\delta,p)\le C_\varepsilon\thinspace\delta^{-(n-1)/4+(n+1)/(2p)-\varepsilon}
 $$
 
-이 지수는 $\varepsilon$ 을 빼고 최선이다. 두 식은 임계 지수 $p\_c=2(n+1)/(n-1)$ 에서 같아지고, $p=\infty$ 에서 자명한 상수 $\delta^{-(n-1)/4}$ 가 된다.
+이 지수는 $\varepsilon$ 을 빼고 최선이다. 임계 지수 $p\_c=2(n+1)/(n-1)$ 를 넣으면 $(n+1)/(2p\_c)=(n-1)/4$ 라서 둘째 식의 지수가 $-\varepsilon$ 이 되므로 두 식이 같아지고, $p=\infty$ 에서 자명한 상수 $\delta^{-(n-1)/4}$ 가 된다.
 
 증명의 요지. 포물면의 조각을 늘이면 다시 포물면이 되는 포물 축척(parabolic rescaling)으로 작은 조각의 분리를 큰 조각의 분리로 옮긴다. 진동수가 서로 다른 방향에 놓인 성분들의 곱은 [다중선형 Kakeya 부등식](multilinear-kakeya.md)으로 누르고, 이 두 단계를 축척마다 되풀이해 $\delta^{-\varepsilon}$ 을 얻는다.
 
@@ -66,7 +75,7 @@ $$
 \Bigl\Vert\sum_{k=1}^{N}a_ke^{2\pi i(kx+k^2t)}\Bigr\Vert_{L^p(\lbrack 0,1\rbrack^2)}\le C_\varepsilon N^{\varepsilon}\Bigl(\sum_{k=1}^{N}\lvert a_k\rvert^2\Bigr)^{1/2}
 $$
 
-$a\_k=1$, $p=6$ 이면 $J(N)\le C\_\varepsilon N^{3+\varepsilon}$ 이다. $J(N)$ 은 $N^3\log N$ 의 상수배로 자라므로 이 지수에서 $N^\varepsilon$ 을 없앨 수 없다. 직관 절의 $J(N)/N^3$ 이 천천히 자라는 것이 이 로그다.
+$a\_k=1$, $p=6$ 이면 좌변은 $J(N)^{1/6}$ 이고 우변은 $C\_\varepsilon N^{\varepsilon}N^{1/2}$ 이다. 양변을 여섯제곱하고 $6\varepsilon$ 을 다시 $\varepsilon$ 으로 부르면 $J(N)\le C\_\varepsilon N^{3+\varepsilon}$ 이다. $J(N)$ 은 $N^3\log N$ 의 상수배로 자라므로 이 지수에서 $N^\varepsilon$ 을 없앨 수 없다. 직관 절의 $J(N)/N^3$ 이 천천히 자라는 것이 이 로그다.
 
 ## 모멘트 곡선
 

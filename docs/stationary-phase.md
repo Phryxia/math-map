@@ -10,7 +10,13 @@
 
 지수가 순허수인 $\int g\thinspace e^{i\lambda\varphi}dx$ 에서는 피적분함수의 절댓값이 어디서나 $\vert g\vert$ 로 같다. 그런데도 $\int e^{i\lambda x^2}dx=\sqrt{\pi/\lambda}\thinspace e^{i\pi/4}$ 처럼 적분은 $\lambda\to\infty$ 에서 작아진다. 위상 $\lambda\varphi$ 가 빨리 돌아 이웃한 점들의 기여가 서로 지워진다.
 
-$\varphi'\ne0$ 인 곳에서는 $e^{i\lambda\varphi}=\frac1{i\lambda\varphi'}\frac{d}{dx}e^{i\lambda\varphi}$ 로 쓰고 [부분적분](integration-by-parts.md)한다. 부분적분할 때마다 $1/\lambda$ 이 하나 붙으므로 그 구간의 기여는 $\lambda$ 의 어떤 거듭제곱보다도 빨리 작아진다.
+$\varphi'\ne0$ 인 곳에서는 $e^{i\lambda\varphi}=\frac1{i\lambda\varphi'}\frac{d}{dx}e^{i\lambda\varphi}$ 로 쓰고 [부분적분](integration-by-parts.md)한다. $g$ 가 구간 끝에서 $0$ 이면 경계항이 없어 다음이 된다.
+
+$$
+\int g\thinspace e^{i\lambda\varphi}dx=-\frac{1}{i\lambda}\int\left(\frac{g}{\varphi'}\right)'e^{i\lambda\varphi}dx
+$$
+
+우변은 진폭이 $g$ 에서 $(g/\varphi')'$ 으로 바뀐 같은 꼴의 적분이므로 이 계산을 되풀이할 수 있다. 부분적분할 때마다 $1/\lambda$ 이 하나 붙으므로 그 구간의 기여는 $\lambda$ 의 어떤 거듭제곱보다도 빨리 작아진다.
 
 $\varphi'(x_0)=0$ 인 점에서는 $1/\varphi'$ 이 무한대가 되어 이 계산을 쓸 수 없다. 그 주위에서 $\varphi(x)\approx\varphi(x_0)+\tfrac12\varphi''(x_0)(x-x_0)^2$ 이고, 위상이 $1$ 라디안 넘게 돌기 전까지는 지워지지 않고 더해진다. 그 범위는 $\lambda\vert\varphi''\vert(x-x_0)^2\lesssim1$, 곧 폭 $\lambda^{-1/2}$ 이다. 그 안에서 크기가 $\vert g(x_0)\vert$ 이므로 기여가 $\lambda^{-1/2}$ 규모이고, 이것이 적분의 주항이다.
 
@@ -58,7 +64,16 @@ $$
 =\sqrt{\frac{2\pi}{\lambda\vert\varphi''\vert}}\thickspace e^{i\pi\mathrm{sgn}(\varphi'')/4}
 $$
 
-$e^{\pm i\pi/4}$ 는 $\int e^{-ax^2}dx=\sqrt{\pi/a}$ 를 $a=-i\lambda\varphi''/2$ 라는 순허수까지 해석적으로 연장할 때 제곱근이 택하는 가지에서 나온다. $a$ 가 양의 실수에서 허축으로 회전하면 $\sqrt{1/a}$ 의 편각이 $\mp\pi/4$ 만큼 돈다.
+$e^{\pm i\pi/4}$ 는 $\int e^{-ax^2}dx=\sqrt{\pi/a}$ 를 $a=-i\lambda\varphi''/2$ 라는 순허수까지 해석적으로 연장할 때 제곱근이 택하는 가지에서 나온다. 이 식은 $\mathrm{Re}\thinspace a\gt 0$ 에서 성립하고 $\sqrt a$ 는 그 반평면에서 편각이 $-\pi/4$ 와 $\pi/4$ 사이인 가지다. $\varphi''\gt 0$ 이면 $a$ 는 편각 $-\pi/2$ 인 경계로 가므로 다음과 같다.
+
+$$
+\begin{aligned}
+a&=\frac{\lambda\varphi''}{2}e^{-i\pi/2}\cr
+\sqrt{\frac{\pi}{a}}&=\sqrt{\frac{2\pi}{\lambda\varphi''}}\thinspace e^{i\pi/4}
+\end{aligned}
+$$
+
+$\varphi''\lt 0$ 이면 편각이 $\pi/2$ 이므로 $e^{-i\pi/4}$ 가 나온다.
 
 ## 고차원 공식
 
@@ -73,13 +88,13 @@ $\sigma(H)=n-2\cdot(\text{Morse 지표})$ 이므로 위상 인자에 Morse 지�
 
 ## 퇴화 정상점
 
-$\varphi''(x_0)=0$ 이면 폭이 $\lambda^{-1/2}$ 가 아니다. $\varphi-\varphi(x_0)\sim c(x-x_0)^k$ 이면 폭과 기여가 $\lambda^{-1/k}$ 이고, $k=3$ 에서 [Airy 함수](airy-functions.md)가 나온다.
+$\varphi''(x_0)=0$ 이면 폭이 $\lambda^{-1/2}$ 가 아니다. $\varphi-\varphi(x_0)\sim c(x-x_0)^k$ 이면 위상이 $1$ 라디안 넘게 돌지 않는 범위가 $\lambda\vert c\vert\vert x-x_0\vert^k\lesssim 1$ 이므로 폭과 기여가 $\lambda^{-1/k}$ 이고, $k=3$ 에서 [Airy 함수](airy-functions.md)가 나온다.
 
 $$
 \mathrm{Ai}(t)=\frac1{2\pi}\int_{-\infty}^{\infty}e^{i(s^3/3+ts)}ds
 $$
 
-$t\lt 0$ 이면 정상점이 둘이라 진동하고, $t\gt 0$ 이면 실수 정상점이 없어 지수적으로 작아진다. 경계 $t=0$ 에서 두 정상점이 만나 퇴화한다. 무지개의 밝은 띠, 파동의 초점선(caustic), [WKB 근사](wkb-approximation.md)(Wentzel–Kramers–Brillouin)가 전향점에서 쓸 수 없게 되는 현상이 이 경우다.
+위상 $s^3/3+ts$ 의 도함수는 $s^2+t$ 이므로 정상점은 $s^2=-t$ 의 해다. $t\lt 0$ 이면 정상점이 $\pm\sqrt{-t}$ 둘이라 두 기여가 간섭해 진동하고, $t\gt 0$ 이면 실수 정상점이 없어 지수적으로 작아진다. 경계 $t=0$ 에서 두 정상점이 만나 퇴화한다. 무지개의 밝은 띠, 파동의 초점선(caustic), [WKB 근사](wkb-approximation.md)(Wentzel–Kramers–Brillouin)가 전향점에서 쓸 수 없게 되는 현상이 이 경우다.
 
 ## Laplace 방법과의 대조
 

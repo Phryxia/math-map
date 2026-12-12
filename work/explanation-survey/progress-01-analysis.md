@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (286/333). 다음 문서: 287 stirling-formula. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (296/333). 다음 문서: 297 wave-equation. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -294,6 +294,16 @@
 | perron-integral | 위 함수의 증가량 합, 하극한 차의 부등식, 망원 합, Henstock–Kurzweil 방향의 합 계산을 적었다 |
 | denjoy-integral | x²sin(1/x²) 의 변동이 발산하는 점열, [1/n,1] 의 도함수 상한, E_n 이 덮는 까닭과 진동 상한 2n(d−c) 를 적었다. 각주 앞 빈 줄을 넣었다 |
 | wallis-product | p_m 의 비, 홀수 적분과 p_m 의 관계, 부등식 유도, P_m 과 p_m 의 관계, 사인 곱에 z=1/2 을 넣은 식을 적었다 |
+| stirling-formula | 사다리꼴 합, d_n 차의 유도, 등비 상한 1/(12n(n+1)), d_n 이 유계인 까닭, q_m 과 Wallis 비의 관계, 이항계수의 nH(α) 를 적었다 |
+| laplace-method | 로그 전개를 블록으로 빼고 100log x−x 전개, x=100t 치환, 최급강하 방향 조건, 끝점 최대의 적분을 적었다. 겹친 문장을 지웠다 |
+| stationary-phase | 부분적분 식, √(π/a) 의 가지 계산으로 e^{iπ/4} 가 나오는 과정, 퇴화한 경우의 폭, Airy 의 정상점을 적었다 |
+| fourier-restriction-conjecture | 띠 넓이로 구한 σ̂, L^q 적분 조건, 쌍대 항등식, Stein–Tomas 보간 지수, Knapp 예의 좌표와 부피, 지수 조건을 적었다 |
+| stokes-phenomenon | 항별 적분, ζ=−1 의 유수, 최적 절단의 항 비와 Stirling 으로 e^{−|A|x} 가 나오는 과정을 적었다 |
+| airy-functions | WKB 식, 거듭제곱 급수 점화식, 경로 적분이 y″=zy 를 만족하는 까닭, 안장점 값, u_k 의 비, Wronskian, 영점 조건, 균일 근사의 치환을 적었다 |
+| borel-pade | 항의 비, Padé 선형계가 나오는 까닭, e^ζ 의 [1/1] 계수와 오차 차수, 극에서 e^{−Ax} 가 나오는 까닭을 적었다 |
+| painleve-equations | y′=y³ 의 적분, Riccati 해가 P_II 를 만족하는 계산, q=−w′/w 치환, Airy 로 가는 축척, 반대쪽 점근, 유리 해 확인, 극의 계수를 적었다 |
+| resurgence | 계수 점화식 c_n=n!, 동차 해 Ce^{−x}, ζ=1 의 유수와 방향으로 2πi e^{−x} 가 나오는 과정을 적었다 |
+| decoupling-inequality | |S|^6 적분에서 지수 0 항만 남는 까닭, 자명한 상수의 유도, p=6 에서 J(N) 상한, 임계 지수에서 두 식이 같아지는 까닭을 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

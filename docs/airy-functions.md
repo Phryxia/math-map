@@ -6,7 +6,15 @@
 
 # 직관
 
-2계 [상미분방정식](ordinary-differential-equations.md) $y''=zy$ 를 $z$ 가 큰 양수인 곳에서 풀려고 해를 $e^{S(z)}$ 로 놓는다. $(S')^2\approx z$ 이므로 $S\approx\pm\tfrac23 z^{3/2}$ 이고, 한 단계 더 보정하면 근사해는 $z^{-1/4}e^{\pm\frac23 z^{3/2}}$ 이다. $z$ 가 큰 음수인 곳에서 같은 계산을 하면 근사해가 $\lvert z\rvert^{-1/4}\sin(\tfrac23\lvert z\rvert^{3/2}+c)$ 꼴로 진동한다. 이 근사가 [WKB 근사](wkb-approximation.md)(Wentzel–Kramers–Brillouin)다.
+2계 [상미분방정식](ordinary-differential-equations.md) $y''=zy$ 를 $z$ 가 큰 양수인 곳에서 풀려고 해를 $e^{S(z)}$ 로 놓는다. $y''=((S')^2+S'')e^S$ 이므로 방정식은 $(S')^2+S''=z$ 가 된다. $S''$ 을 버리면 $S'\approx\pm\sqrt z$ 이고 $S\approx\pm\tfrac23 z^{3/2}$ 이다.
+
+한 단계 더 보정하려고 $S'=\pm\sqrt z+w$ 로 두고 방정식에 넣는다. $w^2$ 과 $w'$ 을 버리고 $S''\approx\pm\frac12 z^{-1/2}$ 을 쓰면 다음이 남는다.
+
+$$
+\pm 2\sqrt z\thinspace w\pm\frac{1}{2\sqrt z}=0,\qquad w=-\frac{1}{4z}
+$$
+
+$w$ 를 적분하면 $-\frac14\log z$ 이므로 근사해는 $z^{-1/4}e^{\pm\frac23 z^{3/2}}$ 이다. $z$ 가 큰 음수인 곳에서 같은 계산을 하면 근사해가 $\lvert z\rvert^{-1/4}\sin(\tfrac23\lvert z\rvert^{3/2}+c)$ 꼴로 진동한다. 이 근사가 [WKB 근사](wkb-approximation.md)(Wentzel–Kramers–Brillouin)다.
 
 두 근사 모두 앞인자 $\lvert z\rvert^{-1/4}$ 가 $z=0$ 에서 무한대가 된다. $y''=zy$ 의 해는 $z=0$ 에서 유한하므로 근사가 거기서 깨진 것이다. 계수 $z$ 의 부호가 바뀌는 이 자리를 회전점(turning point)이라 한다. 회전점의 양쪽에서 각각 쓴 근사를 이으려면, 감쇠하는 쪽의 상수와 진동하는 쪽의 상수 $c$ 사이의 관계가 필요하다.
 
@@ -25,7 +33,13 @@ $$
 \mathrm{Bi}'(0) = \frac{3^{1/6}}{\Gamma(1/3)}
 $$
 
-여기서 $\Gamma$ 는 [감마 함수](gamma-function.md)다. 수치로는 $\mathrm{Ai}(0) = 0.355028\ldots$ 이고 $\mathrm{Ai}'(0) = -0.258819\ldots$ 다. Taylor 급수는 $y'' = zy$ 를 계수별로 풀면 바로 나온다. 다음 두 급수를 놓는다.
+여기서 $\Gamma$ 는 [감마 함수](gamma-function.md)다. 수치로는 $\mathrm{Ai}(0) = 0.355028\ldots$ 이고 $\mathrm{Ai}'(0) = -0.258819\ldots$ 다. Taylor 급수는 $y'' = zy$ 를 계수별로 풀면 바로 나온다. $y=\sum c_kz^k$ 로 두면 $y''$ 의 $z^k$ 계수는 $c_{k+2}$ 에 $(k+2)(k+1)$ 을 곱한 값이고 $zy$ 의 $z^k$ 계수는 $c_{k-1}$ 이다. 그래서 $c_2=0$ 이고 다음 점화식이 나온다.
+
+$$
+c_{k+2}=\frac{c_{k-1}}{(k+2)(k+1)}
+$$
+
+첨자가 $3$ 씩 건너뛰므로 $c_0$ 에서 $c_3,c_6,\dots$ 이, $c_1$ 에서 $c_4,c_7,\dots$ 이 정해지고 $c_2,c_5,\dots$ 는 모두 $0$ 이다. 예를 들어 $c_3=c_0/6$, $c_6=c_3/30=4c_0/6!$ 이다. 이렇게 얻은 두 급수를 놓는다.
 
 $$
 f(z) = \sum_k \frac{z^{3k}}{(3k)!}\prod_{j\lt k}(3j+1),\qquad g(z) = \sum_k \frac{z^{3k+1}}{(3k+1)!}\prod_{j\lt k}(3j+2)
@@ -55,6 +69,14 @@ $$
 
 로 쓴다. 경로 $\mathcal{C}$ 는 $\arg t = -\pi/3$ 방향의 무한대에서 들어와 $\arg t = +\pi/3$ 방향의 무한대로 나간다. 피적분함수가 그 두 부채꼴에서 급격히 감쇠하므로 적분이 수렴한다.
 
+이 적분이 방정식을 만족하는 것은 $z$ 로 두 번 미분하면 피적분함수에 $t^2$ 이 곱해지기 때문이다. $t^2-z$ 를 곱한 피적분함수는 다음과 같이 $t$ 에 대한 도함수다.
+
+$$
+(t^2-z)\exp\negthinspace\left(\frac{t^3}{3}-zt\right)=\frac{d}{dt}\exp\negthinspace\left(\frac{t^3}{3}-zt\right)
+$$
+
+경로의 양 끝에서 지수함수가 $0$ 으로 가므로 그 적분이 $0$ 이고, 그래서 $y''-zy=0$ 이다.
+
 경로를 다른 두 부채꼴 쌍으로 잡으면 $\mathrm{Ai}(\omega z)$ 와 $\mathrm{Ai}(\omega^2 z)$ 를 얻는다. 여기서 $\omega = e^{2\pi i/3}$ 다. 세 경로의 합이 닫힌 경로이므로 적분이 0 이 되고, 여기서 곧바로
 
 $$
@@ -77,7 +99,7 @@ $$
 
 ## 두 안장점의 합류
 
-$\mathrm{Ai}$ 의 적분 표현에서 지수는 $t^3/3 - zt$ 이고 안장점은 $t = \pm\sqrt{z}$ 두 개다. 두 안장점에서 지수의 값이 $\mp\tfrac23 z^{3/2}$ 이므로 둘의 작용 차이는 [Laplace 방법](laplace-method.md)에서 말하는 $A = \tfrac43 z^{3/2}$ 다. $z$ 가 크면 두 안장점이 멀리 떨어져 하나가 압도적으로 지배하므로 큰 양수에서 해가 지수적으로 감쇠하고, 큰 음수에서는 두 기여의 크기가 같아 간섭이 진동을 만든다. $z\to 0$ 에서 두 안장점이 원점으로 합류하면 어느 쪽도 지배하지 않고, 그래서 회전점에서 근사가 깨진다.
+$\mathrm{Ai}$ 의 적분 표현에서 지수는 $t^3/3 - zt$ 이고, 도함수 $t^2-z$ 가 $0$ 인 안장점은 $t = \pm\sqrt{z}$ 두 개다. $t=\pm\sqrt z$ 를 넣으면 지수는 $\pm\tfrac13z^{3/2}\mp z^{3/2}=\mp\tfrac23 z^{3/2}$ 이므로 둘의 작용 차이는 [Laplace 방법](laplace-method.md)에서 말하는 $A = \tfrac43 z^{3/2}$ 다. $z$ 가 크면 두 안장점이 멀리 떨어져 하나가 압도적으로 지배하므로 큰 양수에서 해가 지수적으로 감쇠하고, 큰 음수에서는 두 기여의 크기가 같아 간섭이 진동을 만든다. $z\to 0$ 에서 두 안장점이 원점으로 합류하면 어느 쪽도 지배하지 않고, 그래서 회전점에서 근사가 깨진다.
 
 ## 두 방향의 점근
 
@@ -126,7 +148,7 @@ $$
 
 ## 점근급수 계수의 증가율
 
-[점근급수](asymptotic-series.md) 계수 $u_k$ 는 $k$ 에 대해 계승 규모로 커진다. 점화식에서 $u_k/u_{k-1} \to k/2$ 이므로 $u_k$ 는 $\Gamma(k)/2^k$ 규모이고, $\zeta^k$ 로 나눈 항이 최소가 되는 지점은 $u_k/u_{k-1} = \zeta$ 를 만족하는 곳, 즉 $k \approx 2\zeta$ 부근이다.
+[점근급수](asymptotic-series.md) 계수 $u_k$ 는 $k$ 에 대해 계승 규모로 커진다. 점화식의 분자는 $k$ 가 클 때 $(6k)^3=216k^3$ 에 가깝고 분모는 $216k\cdot 2k=432k^2$ 에 가까워 $u_k/u_{k-1} \to k/2$ 이므로 $u_k$ 는 $\Gamma(k)/2^k$ 규모이고, $\zeta^k$ 로 나눈 항이 최소가 되는 지점은 $u_k/u_{k-1} = \zeta$ 를 만족하는 곳, 즉 $k \approx 2\zeta$ 부근이다.
 
 거기서 잘랐을 때 남는 오차는 $e^{-2\zeta}$ 규모이며, $2\zeta = \tfrac43 z^{3/2} = A$ 이므로 이 오차는 두 안장점의 크기 비 $e^{-\zeta}/e^{+\zeta}$ 와 같다. 한 급수의 계수 증가율과 다른 해의 크기 사이의 이런 관계를 다루는 이론이 resurgence 다. $\zeta$ 가 클수록 최적 절단점이 멀어지고 도달 가능한 정밀도가 지수적으로 좋아지므로, $x$ 가 커질수록 점근급수가 정확해진다.
 
@@ -136,9 +158,18 @@ $$
 \mathrm{Ai}(z)\mathrm{Bi}'(z) - \mathrm{Ai}'(z)\mathrm{Bi}(z) = \frac{1}{\pi}
 $$
 
-이다. $y''=zy$ 에 1계 항이 없으므로 [Wronski 행렬식](wronskian.md)이 상수이고, $z=0$ 의 초깃값과 $\Gamma(1/3)\Gamma(2/3) = 2\pi/\sqrt{3}$ 을 넣으면 값이 $1/\pi$ 이다.
+이다. $y''=zy$ 에 1계 항이 없으므로 [Wronski 행렬식](wronskian.md)이 상수이고, $z=0$ 의 초깃값을 넣으면 두 항의 $3$ 의 거듭제곱이 모두 $3^{-1/2}$ 이 된다.
 
-$\mathrm{Ai}$ 의 영점은 모두 음의 실축 위에 있다. 진동 점근의 사인이 0 이 되는 조건에서
+$$
+\begin{aligned}
+W(0)&=\frac{3^{-2/3}\cdot 3^{1/6}+3^{-1/3}\cdot 3^{-1/6}}{\Gamma(1/3)\Gamma(2/3)}\cr
+&=\frac{2\cdot 3^{-1/2}}{\Gamma(1/3)\Gamma(2/3)}
+\end{aligned}
+$$
+
+여기에 $\Gamma(1/3)\Gamma(2/3) = 2\pi/\sqrt{3}$ 을 넣으면 값이 $1/\pi$ 이다.
+
+$\mathrm{Ai}$ 의 영점은 모두 음의 실축 위에 있다. 진동 점근의 사인이 0 이 되는 조건은 $\xi+\pi/4=n\pi$ 이고, $\xi=\tfrac23\lvert x\rvert^{3/2}$ 이므로 $\lvert x\rvert^{3/2}=3(4n-1)\pi/8$ 이다. 여기서
 
 $$
 a_n \approx -\left(\frac{3\pi(4n-1)}{8}\right)^{2/3}
@@ -155,7 +186,13 @@ I(\lambda,\mu)=\int_{-\infty}^{\infty}e^{i\lambda(x^3/3-\mu x)}\thinspace dx
 =\frac{2\pi}{\lambda^{1/3}}\mathrm{Ai}\negthinspace\big(-\mu\lambda^{2/3}\big)
 $$
 
-$x=\lambda^{-1/3}s$ 로 두면 적분 표현이 되므로 근사가 아닌 항등식이다.
+$x=\lambda^{-1/3}s$ 로 두면 $\lambda x^3/3=s^3/3$, $\lambda\mu x=\mu\lambda^{2/3}s$, $dx=\lambda^{-1/3}ds$ 이므로 다음이 된다.
+
+$$
+I(\lambda,\mu)=\lambda^{-1/3}\int_{-\infty}^{\infty}e^{i(s^3/3+ts)}\thinspace ds,\qquad t=-\mu\lambda^{2/3}
+$$
+
+이 적분은 [정상위상법](stationary-phase.md) 문서의 식대로 $2\pi\mathrm{Ai}(t)$ 이므로 근사가 아닌 항등식이다.
 
 - 합류점의 크기. $\mu=0$ 에서 크기가 $\lambda^{-1/3}$ 이다. 정상점이 분리되어 있을 때의 $\lambda^{-1/2}$ 보다 크다.
 - 두 영역의 연결. $\mu\gt 0$ 을 고정하고 $\lambda\to\infty$ 로 보내면 $\mathrm{Ai}(-\mu\lambda^{2/3})$ 의 진동 점근이 $\lambda^{-1/6}$ 를 내놓아 전체가 $\lambda^{-1/3}\cdot\lambda^{-1/6}=\lambda^{-1/2}$ 로 돌아간다. $\mu\lt 0$ 이면 감쇠 점근이 지수적으로 작은 값을 준다. $\mathrm{Ai}$ 한 함수가 진동 영역과 지수 영역, 그 사이의 전이층을 하나의 식으로 나타낸다.
