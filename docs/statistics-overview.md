@@ -189,6 +189,7 @@ graph TD
 - [벡터 자기회귀 모형](vector-autoregression.md): 여러 계열의 오늘 값을 모든 계열의 지난 값의 행렬 일차결합으로 놓는 모형, 충격 반응과 Granger 인과, 고윳값의 정상성 조건, [Stein 방정식](stein-equation.md)으로 구하는 공분산
 - [ARMA 모형](arma-models.md): 지난 값의 일차결합에 지난 잡음의 일차결합을 더한 시계열 모형, 인과성과 가역성, 자기공분산의 모양으로 차수 고르기, 두 다항식의 비인 스펙트럼 밀도
   - [GARCH 모형](garch-models.md): 오늘의 분산을 어제의 수익률 제곱과 어제의 분산으로 정하는 수익률 모형, 정상성 조건 α + β < 1, 제곱 수익률의 ARMA(1,1) 꼴, 두꺼운 꼬리, 점화식으로 닫힌 가능도와 준최대가능도 추정
+    - [EGARCH 모형](egarch-models.md): 로그 분산을 어제 충격의 크기와 부호로 움직이는 모형, 하락 충격이 분산을 더 키우는 비대칭, 양수 제약이 없는 모수, 정상성 조건 |β| < 1, 뉴스 충격 곡선과 GJR 모형
 - [ARFIMA 모형](arfima-models.md): 차분 횟수 d 를 실수로 둔 시계열 모형, 이항급수로 펼친 분수 차분, 거듭제곱으로 줄어드는 자기상관과 장기 의존, H = d + 1/2
 - [Whittle 추정량](whittle-estimator.md): 주기도와 모형의 스펙트럼 밀도를 진동수마다 맞추는 근사 가능도, [Toeplitz 행렬](toeplitz-matrices.md)의 Fourier 근사, 단기·장기 의존에서의 점근 성질, O(n log n) 계산
 - [국소 Whittle 추정량](local-whittle-estimator.md): 원점 근처 진동수 m 개의 주기도로만 장기 의존 d 를 추정하는 방법, G 를 지운 목적함수, 띠너비와 √m 수렴, 극한분산 1/4
