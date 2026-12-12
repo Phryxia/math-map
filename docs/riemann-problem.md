@@ -8,7 +8,13 @@
 
 [Burgers 방정식](burgers-equation.md)에서 두 상수 상태를 잇는 [엔트로피 해](entropy-solutions.md)는 충격파 하나이거나 희박파 하나다. 미지함수가 둘 이상인 연립 방정식에서 해의 모양을 구한다.
 
-$f(u)=Au$ 로 선형인 경우에는 계산이 끝까지 간다. $u\_t+Au\_x=0$ 에서 $A$ 가 서로 다른 [실수](real-numbers.md) [고윳값](eigenvalues.md) $\lambda\_1\lt\dots\lt\lambda\_m$ 과 고유벡터 $r\_1,\dots,r\_m$ 을 가지면, $u$ 를 고유벡터 기저로 적어 $u=\sum\_i v^ir\_i$ 로 두면 성분마다 $v^i\_t+\lambda\_iv^i\_x=0$ 이 되어 $v^i(x,t)=v^i(x-\lambda\_it,0)$ 다. 초기자료가 원점에서 한 번 끊기므로 각 $v^i$ 는 직선 $x=\lambda\_it$ 에서만 끊긴다. 그러므로 해는 그 $m$ 개 직선이 나눈 $m+1$ 개 부채꼴에서 각각 상수이고, 이웃한 두 부채꼴의 상태 차는 $r\_i$ 의 배수다.
+$f(u)=Au$ 로 선형인 경우에는 계산이 끝까지 간다. $u\_t+Au\_x=0$ 에서 $A$ 가 서로 다른 [실수](real-numbers.md) [고윳값](eigenvalues.md) $\lambda\_1\lt\dots\lt\lambda\_m$ 과 고유벡터 $r\_1,\dots,r\_m$ 을 가지면, $u$ 를 고유벡터 기저로 적어 $u=\sum\_i v^ir\_i$ 로 두면 성분마다 $v^i\_t+\lambda\_iv^i\_x=0$ 이 되어 $v^i(x,t)=v^i(x-\lambda\_it,0)$ 다. 초기자료가 원점에서 한 번 끊기므로 각 $v^i$ 는 직선 $x=\lambda\_it$ 에서만 끊긴다. $u\_l$ 과 $u\_r$ 의 성분을 $v^i\_l$, $v^i\_r$ 로 적으면, $v^i$ 는 직선 $x=\lambda\_it$ 의 왼쪽에서 $v^i\_l$, 오른쪽에서 $v^i\_r$ 이다. 그러므로 해는 그 $m$ 개 직선이 나눈 $m+1$ 개 부채꼴에서 각각 상수다. $\lambda\_kt\lt x\lt\lambda\_{k+1}t$ 인 부채꼴에서는 처음 $k$ 개 직선의 오른쪽에 있으므로 다음과 같다.
+
+$$
+u=\sum\_{i\le k}v^i\_rr\_i+\sum\_{i\gt k}v^i\_lr\_i
+$$
+
+이웃한 두 부채꼴은 한 성분만 다르므로 상태 차는 $(v^i\_r-v^i\_l)r\_i$ 로 $r\_i$ 의 배수다.
 
 $f$ 가 비선형이면 이 계산이 막힌다. $A=Df(u)$ 가 자리마다 달라 고유벡터 기저가 하나로 고정되지 않고, 위의 성분 분해를 할 수 없다. 막힌 자리는 기저가 바뀐다는 것뿐이므로 상수계수의 답에서 모양은 가져온다. 파가 $m$ 개 속도 순으로 갈라지고, $i$ 번째 파를 지나며 상태가 $r\_i(u)$ 방향으로 움직인다.
 
@@ -42,7 +48,15 @@ $i$ 번째 특성장이 **참된 비선형(genuinely nonlinear)** 이라는 것�
 
 ## 자기유사 해
 
-$u(x,t)$ 가 Riemann 문제의 해이면 $u\_\varepsilon(x,t)=u(\varepsilon x,\varepsilon t)$ 도 같은 초기자료의 해다. 그래서 해를 $u(x,t)=U(x/t)$ 꼴로 찾고, 이런 해를 **자기유사 해(self-similar solution)** 라 한다. $U$ 는 구간마다 상수이거나 구간 위에서 연속으로 변하는 함수다.
+$u(x,t)$ 가 Riemann 문제의 해이면 $u\_\varepsilon(x,t)=u(\varepsilon x,\varepsilon t)$ 도 같은 초기자료의 해다. $\varepsilon\gt 0$ 에서 $u\_t$ 와 $\partial\_xf(u)$ 가 둘 다 $\varepsilon$ 배가 되어 방정식이 유지되고, 초기자료는 원점의 좌우만 보므로 $x$ 를 $\varepsilon x$ 로 바꿔도 같다. 그래서 해를 $u(x,t)=U(x/t)$ 꼴로 찾고, 이런 해를 **자기유사 해(self-similar solution)** 라 한다.
+
+$\xi=x/t$ 로 두고 $U$ 가 매끄러운 곳에서 방정식에 넣으면 $u\_t=-\xi U'/t$, $\partial\_xf(u)=Df(U)U'/t$ 이므로 다음이 나온다.
+
+$$
+\bigl(Df(U(\xi))-\xi I\bigr)U'(\xi)=0
+$$
+
+그래서 $U'=0$ 이어서 $U$ 가 상수이거나, $U'$ 이 고유벡터 $r\_i(U)$ 의 배수이고 $\xi=\lambda\_i(U)$ 다. $U$ 는 구간마다 상수이거나 구간 위에서 이 둘째 방식으로 연속으로 변하는 함수다.
 
 ## 파 곡선
 
@@ -92,7 +106,7 @@ $$
 U(\xi)=\begin{cases}u\_l&\xi\le f'(u\_l)\cr (f')^{-1}(\xi)&f'(u\_l)\lt \xi\lt f'(u\_r)\cr u\_r&\xi\ge f'(u\_r)\end{cases}
 $$
 
-인 희박파 하나다. $f$ 가 볼록이 아니면 $f$ 의 볼록 포락선(convex envelope)을 취해 충격파와 희박파가 번갈아 놓인 복합파가 나온다.
+인 희박파 하나다. 가운데 식은 자기유사 해 절의 식이 $m=1$ 에서 $f'(U)=\xi$ 가 된 것을 $U$ 에 대해 푼 것이고, $f$ 가 볼록이라 $f'$ 이 증가해 역함수가 있다. $f$ 가 볼록이 아니면 $f$ 의 볼록 포락선(convex envelope)을 취해 충격파와 희박파가 번갈아 놓인 복합파가 나온다.
 
 # 활용
 

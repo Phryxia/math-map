@@ -8,7 +8,16 @@ Wallis 곱은 이 확률을 사인 거듭제곱의 적분 두 개 사이에 끼�
 
 # 직관
 
-앞면이 정확히 $m$ 번 나올 확률을 $p_m$ 이라 한다. $p_m=\binom{2m}{m}/4^m$ 이고, 이항계수를 풀어 $p_m$ 과 $p_{m-1}$ 을 나누면 $(2m-1)/(2m)$ 이 남는다. 그래서 $p_m$ 은 다음 곱이다.
+앞면이 정확히 $m$ 번 나올 확률을 $p_m$ 이라 한다. $p_m=\binom{2m}{m}/4^m$ 이다. 이항계수를 계승으로 풀어 나누면 다음과 같다.
+
+$$
+\begin{aligned}
+\frac{p_m}{p_{m-1}}&=\frac14\cdot\frac{(2m)!\thinspace((m-1)!)^2}{(m!)^2\thinspace(2m-2)!}\cr
+&=\frac14\cdot\frac{2m(2m-1)}{m^2}=\frac{2m-1}{2m}
+\end{aligned}
+$$
+
+$p_0=1$ 에서 이 비를 차례로 곱하면 $p_m$ 은 다음 곱이다.
 
 $$
 p_m=\frac12\cdot\frac34\cdot\frac56\cdots\frac{2m-1}{2m}
@@ -16,9 +25,21 @@ $$
 
 $m\thinspace p_m^2$ 을 계산하면 $m=1,2,3,4$ 에서 $0.250$, $0.281$, $0.293$, $0.299$ 다. 값이 천천히 커지지만 어디에서 멈추는지는 이 곱에서 보이지 않는다.
 
-같은 꼴의 인수 $(k-1)/k$ 가 사인의 거듭제곱을 $0$ 부터 $\pi/2$ 까지 적분할 때 나온다. 이 적분을 $I_k$ 라 하면 [부분적분](integration-by-parts.md)으로 $I_k=\frac{k-1}{k}I_{k-2}$ 이다. $I_0=\pi/2$ 에서 짝수 번 내려가면 $I_{2m}=p_m\cdot\pi/2$ 이고, $I_1=1$ 에서 홀수 번 내려가면 $I_{2m+1}=1/\bigl((2m+1)p_m\bigr)$ 이다.
+같은 꼴의 인수 $(k-1)/k$ 가 사인의 거듭제곱을 $0$ 부터 $\pi/2$ 까지 적분할 때 나온다. 이 적분을 $I_k$ 라 하면 [부분적분](integration-by-parts.md)으로 $I_k=\frac{k-1}{k}I_{k-2}$ 이다. $I_0=\pi/2$ 에서 점화식을 $m$ 번 쓰면 인수 $\frac12,\frac34,\dots,\frac{2m-1}{2m}$ 이 곱해지므로 $I_{2m}=p_m\cdot\pi/2$ 이다. $I_1=1$ 에서 $m$ 번 쓰면 인수 $\frac23,\frac45,\dots,\frac{2m}{2m+1}$ 이 곱해진다.
 
-$0$ 과 $\pi/2$ 사이에서 $\sin x$ 는 $0$ 과 $1$ 사이에 있으므로 거듭제곱을 올릴수록 그래프가 내려간다. 그래서 $I_{2m+1}\le I_{2m}\le I_{2m-1}$ 이고, 세 적분에 위의 식을 넣으면 다음이 나온다.
+$$
+I_{2m+1}=\frac{2\cdot 4\cdots 2m}{3\cdot 5\cdots(2m+1)}=\frac{1}{(2m+1)p_m}
+$$
+
+마지막 등호는 분자와 분모에 $1\cdot 3\cdots(2m-1)$ 을 곱하면 $p_m$ 의 역수와 $1/(2m+1)$ 이 나오기 때문이다. 같은 식에서 $m$ 을 $m-1$ 로 바꾸고 $(2m-1)p_{m-1}=2m\thinspace p_m$ 을 쓰면 $I_{2m-1}=1/(2m\thinspace p_m)$ 이다.
+
+$0$ 과 $\pi/2$ 사이에서 $\sin x$ 는 $0$ 과 $1$ 사이에 있으므로 거듭제곱을 올릴수록 그래프가 내려간다. 그래서 $I_{2m+1}\le I_{2m}\le I_{2m-1}$ 이고, 세 적분에 위의 식을 넣으면 다음과 같다.
+
+$$
+\frac{1}{(2m+1)p_m}\le p_m\cdot\frac{\pi}{2}\le\frac{1}{2m\thinspace p_m}
+$$
+
+양변에 $2p_m/\pi$ 를 곱하면 다음이 나온다.
 
 $$
 \frac{1}{\pi\left(m+\frac12\right)}\le p_m^2\le\frac{1}{\pi m}
@@ -42,7 +63,7 @@ $$
 \frac{\pi}{2}=\prod_{k=1}^{\infty}\frac{2k}{2k-1}\cdot\frac{2k}{2k+1}=\frac21\cdot\frac23\cdot\frac43\cdot\frac45\cdot\frac65\cdot\frac67\cdots
 $$
 
-무한곱은 부분곱 $P_m=\prod_{k=1}^{m}\frac{(2k)^2}{(2k-1)(2k+1)}$ 의 극한이다. $P_1=4/3\approx 1.333$, $P_2=64/45\approx 1.422$, $P_3\approx 1.463$, $P_4\approx 1.486$ 이고 $\pi/2\approx 1.571$ 로 다가간다. 직관 절의 확률로 쓰면 $P_m=1/\bigl((2m+1)p_m^2\bigr)$ 이다.
+무한곱은 부분곱 $P_m=\prod_{k=1}^{m}\frac{(2k)^2}{(2k-1)(2k+1)}$ 의 극한이다. $P_1=4/3\approx 1.333$, $P_2=64/45\approx 1.422$, $P_3\approx 1.463$, $P_4\approx 1.486$ 이고 $\pi/2\approx 1.571$ 로 다가간다. 직관 절의 확률로 쓰면 $P_m=1/\bigl((2m+1)p_m^2\bigr)$ 이다. $P_m$ 의 분자는 $(2\cdot 4\cdots 2m)^2$ 이고, 분모는 $1\cdot 3\cdots(2m-1)$ 과 $3\cdot 5\cdots(2m+1)$ 의 곱이다. 분모의 둘째 곱은 첫째 곱에 $2m+1$ 을 곱한 것이므로 분모는 $(1\cdot 3\cdots(2m-1))^2(2m+1)$ 이고, $p_m$ 의 곱 꼴과 견주면 위의 식이 된다.
 
 # 성질
 
@@ -68,7 +89,13 @@ $$
 1\lt\frac{I_{2m}}{I_{2m+1}}\lt 1+\frac{1}{2m}
 $$
 
-닫힌 식을 넣으면 $I_{2m}/I_{2m+1}=\frac{\pi}{2}\big/P_m$ 이므로 다음이 성립한다.
+직관 절의 식 $I_{2m}=p_m\pi/2$ 와 $I_{2m+1}=1/((2m+1)p_m)$ 을 넣으면 다음과 같다.
+
+$$
+\frac{I_{2m}}{I_{2m+1}}=\frac{\pi}{2}(2m+1)p_m^2=\frac{\pi/2}{P_m}
+$$
+
+그래서 앞 부등식의 각 변의 역수에 $\pi/2$ 를 곱하면 다음이 성립한다.
 
 $$
 \frac{\pi}{2}\cdot\frac{2m}{2m+1}\lt P_m\lt\frac{\pi}{2}
@@ -84,7 +111,13 @@ $$
 \sin\pi z=\pi z\prod_{n=1}^{\infty}\left(1-\frac{z^2}{n^2}\right)
 $$
 
-$z=1/2$ 을 넣으면 좌변은 $1$ 이고 $1-\frac{1}{4n^2}=\frac{(2n-1)(2n+1)}{(2n)^2}$ 이다. 양변의 역수를 취하면 Wallis 곱이다.
+$z=1/2$ 을 넣으면 좌변은 $1$ 이고 $1-\frac{1}{4n^2}=\frac{(2n-1)(2n+1)}{(2n)^2}$ 이므로 다음이 된다.
+
+$$
+1=\frac{\pi}{2}\prod_{n=1}^{\infty}\frac{(2n-1)(2n+1)}{(2n)^2}
+$$
+
+양변에 곱의 역수를 곱하면 Wallis 곱이다.
 
 ## 중심 이항계수의 범위
 

@@ -6,11 +6,11 @@
 
 # 직관
 
-차의 위치를 $y_1$, 속도를 $y_2$ 라 하면 $\dot y_1=y_2$, $\dot y_2=a$ 이고, 처음과 끝에서 $y_2=0$ 이다. 시각 $s$ 근처의 짧은 시간 $h$ 동안 가속도를 $\varepsilon$ 만큼 바꾼다. 끝 시각 $T$ 의 속도는 $\varepsilon h$ 만큼, 위치는 $\varepsilon h(T-s)$ 만큼 바뀐다. 바꾼 효과가 $s$ 의 일차식 $T-s$ 로 끝 상태에 전달된다.
+차의 위치를 $y_1$, 속도를 $y_2$ 라 하면 $\dot y_1=y_2$, $\dot y_2=a$ 이고, 처음과 끝에서 $y_2=0$ 이다. 시각 $s$ 근처의 짧은 시간 $h$ 동안 가속도를 $\varepsilon$ 만큼 바꾼다. 그 구간이 끝나면 속도가 $\varepsilon h$ 만큼 늘고, 이 차이는 뒤로 가속도가 같으므로 끝 시각 $T$ 까지 그대로 남는다. 늘어난 속도로 남은 시간 $T-s$ 동안 달리므로 위치는 $\varepsilon h(T-s)$ 만큼 바뀐다. 바꾼 효과가 $s$ 의 일차식 $T-s$ 로 끝 상태에 전달된다.
 
 끝 상태에 주는 효과를 하나의 수로 재려면 두 성분에 가중치 $c_1$, $c_2$ 를 준다. 시각 $s$ 에서 가속도를 바꾼 효과의 가중합은 $\varepsilon h\bigl(c_1(T-s)+c_2\bigr)$ 이고, $p_2(s)=c_1(T-s)+c_2$ 로 두면 이것은 $\varepsilon hp_2(s)$ 다. 최적 제어에서는 어느 시각에도 이 효과를 더 늘릴 수 없어야 하므로, $\vert a\vert\le 1$ 에서 $p_2(s)a$ 가 가장 큰 $a$, 곧 $a(s)=\mathrm{sign}\thinspace p_2(s)$ 를 쓴다.
 
-$p_2$ 는 $s$ 의 일차식이므로 부호가 많아야 한 번 바뀐다. 따라서 최적 제어는 $a=1$ 로 시작해 한 번 $a=-1$ 로 바뀐다. 대칭성에서 바꾸는 시각은 $T/2$ 이고, 그때까지 간 거리 $\frac12(T/2)^2$ 의 두 배가 $1$ 이므로 $T=2$ 다.
+$p_2$ 는 $s$ 의 일차식이므로 부호가 많아야 한 번 바뀐다. 따라서 최적 제어는 $a=1$ 로 시작해 한 번 $a=-1$ 로 바뀐다. 대칭성에서 바꾸는 시각은 $T/2$ 다. 가속도 $1$ 로 $T/2$ 동안 간 거리는 $\frac12(T/2)^2$ 이고 감속하는 동안도 같은 거리를 가므로, 전체 거리는 $T^2/4$ 다. 이것이 $1$ 이므로 $T=2$ 다.
 
 # 정의
 
@@ -48,11 +48,29 @@ $$
 h\bigl(f(y^\ast(\tau),a)-f(y^\ast(\tau),a^\ast(\tau))\bigr)+o(h)
 $$
 
-그 차이가 선형화한 방정식을 따라 $T$ 까지 전달된다. 공상태는 선형화한 방정식의 수반 방정식을 따르므로 $p(s)\cdot v(s)$ 가 $s$ 에 대해 상수다. 비용의 1차 변화를 이 상수로 적으면 $-h\bigl(\mathcal H(\cdot,a)-\mathcal H(\cdot,a^\ast)\bigr)$ 이고, 최적성에서 이것이 $0$ 이상이다.
+이 벗어남을 $v(\tau)$ 로 두면, 그 뒤의 벗어남 $v(s)$ 는 선형화한 방정식 $\dot v=D\_xf\thinspace v$ 를 따라 $T$ 까지 전달된다. 공상태 방정식에서 $\partial\mathcal H/\partial x=(D\_xf)^{\mathsf T}p-D\_xL$ 이므로 다음이 나온다.
+
+$$
+\begin{aligned}
+\frac{d}{ds}(p\cdot v)&=\dot p\cdot v+p\cdot D\_xf\thinspace v\cr
+&=D\_xL\cdot v
+\end{aligned}
+$$
+
+비용의 1차 변화는 바꾼 구간의 비용 차 $h(L(a)-L(a^\ast))$, 그 뒤 경로 비용의 변화 $\int\_\tau^TD\_xL\cdot v\thinspace ds$, 끝 비용의 변화 $Dg\cdot v(T)$ 의 합이다. 위 식을 적분하면 둘째 것이 $p(T)\cdot v(T)-p(\tau)\cdot v(\tau)$ 이고, $p(T)=-Dg$ 라서 셋째 것과 지워진다. 남는 것을 $\mathcal H$ 로 모으면 다음과 같다.
+
+$$
+\begin{aligned}
+\delta J&=h(L(a)-L(a^\ast))-p(\tau)\cdot v(\tau)\cr
+&=-h\bigl(\mathcal H(\cdot,a)-\mathcal H(\cdot,a^\ast)\bigr)+o(h)
+\end{aligned}
+$$
+
+최적성에서 이것이 $0$ 이상이므로 $\mathcal H(\cdot,a)\le\mathcal H(\cdot,a^\ast)$ 다.
 
 ## 끝점과 끝 시각의 조건
 
-끝점 $y(T)$ 를 고정하면 끝 조건 $p(T)=-Dg$ 가 사라지고, 상수 $p_0\ge 0$ 이 있어 $\mathcal H=p\cdot f-p_0L$ 로 같은 결론이 성립하며 $(p_0,p)$ 는 $0$ 이 아니다. 끝 시각 $T$ 도 고르는 문제에서는 최적 경로를 따라 $\max\_a\mathcal H=0$ 이 더해진다.[^1] 직관 절의 차가 이 경우이고, $L=1$ 이며 $y_2=0$ 인 처음과 끝 시각에서 $\max\_a\mathcal H=0$ 이 $\vert p_2\vert=p_0$ 을 준다.
+끝점 $y(T)$ 를 고정하면 끝 조건 $p(T)=-Dg$ 가 사라지고, 상수 $p_0\ge 0$ 이 있어 $\mathcal H=p\cdot f-p_0L$ 로 같은 결론이 성립하며 $(p_0,p)$ 는 $0$ 이 아니다. 끝 시각 $T$ 도 고르는 문제에서는 최적 경로를 따라 $\max\_a\mathcal H=0$ 이 더해진다.[^1] 직관 절의 차가 이 경우이고, $L=1$ 이다. $y_2=0$ 인 처음과 끝 시각에서는 $\mathcal H=p_2a-p_0$ 이고 그 최댓값은 $\vert p_2\vert-p_0$ 이므로, $\max\_a\mathcal H=0$ 이 $\vert p_2\vert=p_0$ 을 준다.
 
 ## Hamilton–Jacobi–Bellman 방정식과의 관계
 

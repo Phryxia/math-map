@@ -14,7 +14,13 @@ $\lbrack 0,1\rbrack$ 에서 유리수에 $1$, 무리수에 $0$ 을 주는 함수
 
 $V=0$ 은 기울기가 $0$ 이므로 아래쪽 함수다. 위쪽 함수는 유리수를 $q_1,q_2,q_3,\dots$ 으로 줄 세워 만든다. $q_k$ 를 가운데 둔 폭 $\varepsilon/2^k$ 의 구간에서 기울기 $1$ 로 오르고 그 밖에서는 평평한 함수를 $U_k$ 로 두고, 이것들을 모두 더한 것을 $U$ 로 둔다. 각 $U_k$ 는 줄지 않으므로 $q_k$ 에서 $U$ 의 할선 기울기는 $U_k$ 의 할선 기울기 $1$ 이상이고, 무리수에서는 $0$ 이상이다.
 
-$U$ 가 오르는 양은 각 구간의 폭을 더한 $\varepsilon$ 이하이므로 적분값은 $0$ 과 $\varepsilon$ 사이에 있다. $\varepsilon$ 은 얼마든지 작게 잡을 수 있으므로 적분값은 $0$ 이다. $U$ 는 $q_k$ 의 구간 끝점들에서 미분 가능하지 않으므로, 기울기는 할선 기울기의 하극한으로 잰다.
+$U\_k$ 가 오르는 양은 구간 폭 $\varepsilon/2^k$ 이하이므로, $U$ 가 오르는 양은 다음 값 이하다.
+
+$$
+\sum_{k\ge 1}\frac{\varepsilon}{2^k}=\varepsilon
+$$
+
+그러므로 적분값은 $0$ 과 $\varepsilon$ 사이에 있다. $\varepsilon$ 은 얼마든지 작게 잡을 수 있으므로 적분값은 $0$ 이다. $U$ 는 $q_k$ 의 구간 끝점들에서 미분 가능하지 않으므로, 기울기는 할선 기울기의 하극한으로 잰다.
 
 # 정의
 
@@ -44,9 +50,9 @@ $$
 
 $U$ 가 위 함수이고 $V$ 가 아래 함수이면 $U(b)\ge V(b)$ 다. 그래서 $\inf_U U(b)\ge\sup_V V(b)$ 가 늘 성립하고, 정의의 등식은 두 값이 만나는 경우다[^1].
 
-증명의 요지. $f$ 가 실숫값이므로 $\underline{D}U\gt -\infty$ 이고 $\overline{D}V\lt +\infty$ 이다. 그래서 $G=U-V$ 는 모든 점에서 $\underline{D}G\ge\underline{D}U-\overline{D}V\ge 0$ 이다. $\varepsilon\gt 0$ 에 대해 $g(x)=G(x)+\varepsilon x$ 는 $\underline{D}g\ge\varepsilon\gt 0$ 이므로, 각 점 $t$ 에 $\delta(t)\gt 0$ 이 있어 $0\lt\vert y-t\vert\lt\delta(t)$ 이면 $g(y)-g(t)$ 와 $y-t$ 의 부호가 같다.
+증명의 요지. $f$ 가 실숫값이므로 $\underline{D}U\gt -\infty$ 이고 $\overline{D}V\lt +\infty$ 이다. $G=U-V$ 의 할선 기울기는 $U$ 의 할선 기울기에서 $V$ 의 할선 기울기를 뺀 것이고, 차의 하극한은 하극한에서 상극한을 뺀 값 이상이다. 그래서 $G$ 는 모든 점에서 $\underline{D}G\ge\underline{D}U-\overline{D}V\ge f-f=0$ 이다. $\varepsilon\gt 0$ 에 대해 $g(x)=G(x)+\varepsilon x$ 는 $\underline{D}g\ge\varepsilon\gt 0$ 이므로, 각 점 $t$ 에 $\delta(t)\gt 0$ 이 있어 $0\lt\vert y-t\vert\lt\delta(t)$ 이면 $g(y)-g(t)$ 와 $y-t$ 의 부호가 같다.
 
-[Henstock–Kurzweil 적분](henstock-kurzweil-integral.md) 문서의 Cousin 보조정리(Cousin's lemma)로 이 $\delta$ 에 대한 $\delta$-세밀한 표지 분할 $\lbrace (t_i,\lbrack x_{i-1},x_i\rbrack)\rbrace$ 를 잡는다. 조각마다 $g(x_{i-1})\le g(t_i)\le g(x_i)$ 이므로 $g(a)\le g(b)$ 이다. $\varepsilon\to 0$ 으로 보내면 $G(b)\ge G(a)=0$ 이다.
+[Henstock–Kurzweil 적분](henstock-kurzweil-integral.md) 문서의 Cousin 보조정리(Cousin's lemma)로 이 $\delta$ 에 대한 $\delta$-세밀한 표지 분할 $\lbrace (t_i,\lbrack x_{i-1},x_i\rbrack)\rbrace$ 를 잡는다. 조각의 끝점은 $t_i$ 에서 $\delta(t_i)$ 보다 가까우므로 부호 조건에서 $g(x_{i-1})\le g(t_i)\le g(x_i)$ 이다. 그래서 조각마다 $g(x_i)-g(x_{i-1})\ge 0$ 이고, 이것을 모두 더하면 $g(b)-g(a)\ge 0$ 이다. $\varepsilon\to 0$ 으로 보내면 $G(b)\ge G(a)=0$ 이다.
 
 ## 모든 도함수의 적분
 
@@ -64,7 +70,18 @@ $$
 U(v)-U(u)\ge (f(t)-\varepsilon)(v-u),\qquad V(v)-V(u)\le (f(t)+\varepsilon)(v-u)
 $$
 
-$\delta$-세밀한 표지 분할에서 조각마다 더하면 Riemann 합 $S$ 가 $V(b)-\varepsilon(b-a)\le S\le U(b)+\varepsilon(b-a)$ 를 만족한다. 그래서 $\vert S-A\vert\lt\varepsilon(1+b-a)$ 이다.
+왼쪽 식은 $\underline{D}U(t)\gt f(t)-\varepsilon$ 이어서 $t$ 근처의 $y$ 에서 $U(y)-U(t)$ 가 $(f(t)-\varepsilon)(y-t)$ 이상이고 부호가 맞기 때문에 나온다. $U(v)-U(u)$ 를 $U(v)-U(t)$ 와 $U(t)-U(u)$ 로 나누어 각각에 쓰면 된다. 오른쪽 식도 같다.
+
+$\delta$-세밀한 표지 분할에서 왼쪽 식을 조각마다 더하면, $U(a)=0$ 이므로 좌변의 합이 $U(b)$ 가 된다.
+
+$$
+\begin{aligned}
+U(b)&\ge\sum_{i=1}^n(f(t_i)-\varepsilon)(x_i-x_{i-1})\cr
+&=S-\varepsilon(b-a)
+\end{aligned}
+$$
+
+여기서 $S$ 는 Riemann 합이다. 오른쪽 식에서 같은 방법으로 $V(b)\le S+\varepsilon(b-a)$ 가 나온다. 둘을 합치면 $V(b)-\varepsilon(b-a)\le S\le U(b)+\varepsilon(b-a)$ 이고, $U(b)$ 와 $V(b)$ 가 $A$ 에서 $\varepsilon$ 보다 가까우므로 $\vert S-A\vert\lt\varepsilon(1+b-a)$ 이다.
 
 반대 방향은 위 함수를 Riemann 합으로 만든다. Henstock–Kurzweil 적분의 정의에서 $\varepsilon$ 에 대한 게이지 $\delta$ 를 잡고, $U(x)$ 를 $\lbrack a,x\rbrack$ 의 $\delta$-세밀한 표지 분할에 대한 Riemann 합의 상한으로 둔다. $\vert y-x\vert\lt\delta(x)$ 이면 $\lbrack a,\min(x,y)\rbrack$ 의 분할에 조각 $(x,\lbrack\min(x,y),\max(x,y)\rbrack)$ 를 붙일 수 있으므로 $\underline{D}U(x)\ge f(x)$ 이고, $U(b)\le A+\varepsilon$ 이다. 아래 함수는 하한으로 같게 만든다[^3].
 

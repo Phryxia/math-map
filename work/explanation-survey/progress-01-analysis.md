@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (276/333). 다음 문서: 277 viscosity-solutions. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (286/333). 다음 문서: 287 stirling-formula. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -284,6 +284,16 @@
 | morawetz-estimates | 바깥 방향 운동량의 적분과 증가율 계산, 항등식을 줄 나눔, 3차원 대입 단계와 C_p 가 나오는 과정을 적었다 |
 | sine-gordon-equation | kink 의 변수 분리 적분, 빛원뿔 좌표 계산, 증명 요지의 미분 단계, Bäcklund 변환의 kink 와 속도를 적었다 |
 | viete-product | 반각 공식의 근거, 배각 공식을 거듭 쓰는 단계, 남은 인수의 극한을 적었다 |
+| viscosity-solutions | 점성 근사의 해를 직접 풀어 극한을 보였고, 최대점에서 Δu≤Δφ 인 까닭과 H=½\|p\|² 의 Hopf–Lax 식을 적었다 |
+| entropy-solutions | 적분꼴에서 충격파 속도를 유도했고, 매끄러운 해에서 엔트로피 등식이 나오는 단계와 실제 충격파가 엔트로피 부등식을 만족하는 계산을 적었다 |
+| hamilton-jacobi-bellman | 동적계획 식을 h 로 나누는 단계와 최소가 −\|T′\| 인 까닭, LQR 의 최적 a 를 적었다 |
+| pontryagin-maximum-principle | 섭동의 속도와 위치 변화, 예제의 T=2 계산을 적었다. 증명 요지의 "p·v 가 상수" 는 L=0 일 때만 맞아 δJ 계산으로 바로잡았다 |
+| riemann-problem | 선형 경우 부채꼴의 상태, 척도 불변의 까닭, 자기유사 꼴을 넣은 식 (Df(U)−ξ)U′=0, 희박파 식의 출처를 적었다 |
+| volterra-function | 평평한 부분의 값이 c² 이하인 까닭, g′ 의 상한 계산, 끝점 근처에서 V′=−1 인 점을 적었다 |
+| henstock-kurzweil-integral | 도함수 정리에서 부등식을 t 에서 나누는 단계와 합의 계산, x²sin(1/x²) 의 도함수와 ∫\|F′\| 발산 계산을 적었다 |
+| perron-integral | 위 함수의 증가량 합, 하극한 차의 부등식, 망원 합, Henstock–Kurzweil 방향의 합 계산을 적었다 |
+| denjoy-integral | x²sin(1/x²) 의 변동이 발산하는 점열, [1/n,1] 의 도함수 상한, E_n 이 덮는 까닭과 진동 상한 2n(d−c) 를 적었다. 각주 앞 빈 줄을 넣었다 |
+| wallis-product | p_m 의 비, 홀수 적분과 p_m 의 관계, 부등식 유도, P_m 과 p_m 의 관계, 사인 곱에 z=1/2 을 넣은 식을 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

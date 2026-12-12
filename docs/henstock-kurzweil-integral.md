@@ -60,7 +60,28 @@ $$
 \vert F(v)-F(u)-F'(t)(v-u)\vert\le\varepsilon(v-u)
 $$
 
-$\delta$-세밀한 분할에서 이 부등식을 조각마다 더하면 $F(x_i)-F(x_{i-1})$ 의 합이 $F(b)-F(a)$ 로 줄어들어, Riemann 합과 $F(b)-F(a)$ 의 차가 $\varepsilon(b-a)$ 이하다.
+미분 가능성에서 $\delta(t)$ 를 작게 잡으면 $\vert y-t\vert\lt\delta(t)$ 일 때 $\vert F(y)-F(t)-F'(t)(y-t)\vert\le\varepsilon\vert y-t\vert$ 이다. 왼쪽 식을 $t$ 에서 둘로 나누면 다음과 같다.
+
+$$
+\begin{aligned}
+&F(v)-F(u)-F'(t)(v-u)\cr
+&\quad=\bigl(F(v)-F(t)-F'(t)(v-t)\bigr)\cr
+&\qquad+\bigl(F(t)-F(u)-F'(t)(t-u)\bigr)
+\end{aligned}
+$$
+
+두 괄호는 각각 절댓값이 $\varepsilon(v-t)$, $\varepsilon(t-u)$ 이하이므로 합이 $\varepsilon(v-u)$ 이하다.
+
+$\delta$-세밀한 분할에서 이 부등식을 조각마다 더하면 $F(x_i)-F(x_{i-1})$ 의 합이 $F(b)-F(a)$ 로 줄어든다.
+
+$$
+\begin{aligned}
+&\left\vert F(b)-F(a)-\sum_{i=1}^nF'(t_i)(x_i-x_{i-1})\right\vert\cr
+&\quad\le\sum_{i=1}^n\varepsilon(x_i-x_{i-1})=\varepsilon(b-a)
+\end{aligned}
+$$
+
+그래서 Riemann 합과 $F(b)-F(a)$ 의 차가 $\varepsilon(b-a)$ 이하다.
 
 ## Lebesgue 적분과의 관계
 
@@ -72,7 +93,19 @@ $$
 F(x)=x^2\sin\frac{1}{x^2},\qquad F(0)=0
 $$
 
-$F$ 는 모든 점에서 미분 가능하므로 $\int_0^1 F'=F(1)=\sin 1$ 이다. 그런데 $F'$ 에는 $-(2/x)\cos(1/x^2)$ 항이 있어 $\int_0^1\vert F'\vert$ 이 무한대이므로 $F'$ 은 Lebesgue 적분 가능하지 않다.
+$F$ 는 모든 점에서 미분 가능하다. $x=0$ 에서는 $\vert F(x)/x\vert\le\vert x\vert$ 이므로 $F'(0)=0$ 이고, $x\ne 0$ 에서는 다음과 같다.
+
+$$
+F'(x)=2x\sin\frac{1}{x^2}-\frac{2}{x}\cos\frac{1}{x^2}
+$$
+
+그래서 $\int_0^1 F'=F(1)-F(0)=\sin 1$ 이다. 첫 항은 유계이므로 $\int_0^1\vert F'\vert$ 이 유한한지는 둘째 항이 정한다. $s=1/x^2$ 로 바꾸면 $dx=-\frac12 s^{-3/2}ds$ 이고 $2/x=2s^{1/2}$ 이므로 다음이 된다.
+
+$$
+\int_0^1\frac{2}{x}\left\vert\cos\frac{1}{x^2}\right\vert dx=\int_1^\infty\frac{\vert\cos s\vert}{s}\thinspace ds=\infty
+$$
+
+$\vert\cos s\vert$ 의 길이 $\pi$ 인 구간마다의 적분이 $2$ 이므로 마지막 적분은 조화급수처럼 발산한다. 그래서 $\int_0^1\vert F'\vert$ 이 무한대이고 $F'$ 은 Lebesgue 적분 가능하지 않다.
 
 ## 이상적분이 필요 없음
 

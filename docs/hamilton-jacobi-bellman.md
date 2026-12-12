@@ -20,13 +20,13 @@ $$
 T(x+ha)=T(x)+haT'(x)+o(h)
 $$
 
-양변에서 $T(x)$ 를 빼고 $h$ 로 나누어 $h\to 0$ 으로 보내면
+이것을 점화식에 넣고 양변에서 $T(x)$ 를 빼면 $0=\min\_a\lbrack h+haT'(x)+o(h)\rbrack$ 이다. $h$ 로 나누어 $h\to 0$ 으로 보내면
 
 $$
 0=\min\_{\vert a\vert\le 1}\bigl\lbrack 1+aT'(x)\bigr\rbrack=1-\vert T'(x)\vert
 $$
 
-이다. 경로를 고르는 문제가 방정식 $\vert T'\vert=1$ 과 경계조건 $T(\pm1)=0$ 이 되었다.
+이다. 둘째 등호는 $aT'(x)$ 를 가장 작게 하는 $a$ 가 $T'(x)$ 와 부호가 반대인 $\pm1$ 이고, 그때 값이 $-\vert T'(x)\vert$ 라는 데서 온다. 경로를 고르는 문제가 방정식 $\vert T'\vert=1$ 과 경계조건 $T(\pm1)=0$ 이 되었다.
 
 답은 $T(x)=1-\vert x\vert$ 이고 $x=0$ 에서 꺾인다. 원점에서는 왼쪽으로 가도 오른쪽으로 가도 시간이 같아서 최적 방향이 둘이다. 같은 방정식과 경계조건을 꺾인 점 밖에서 만족하는 함수는 $\vert x\vert-1$ 과 톱니 모양도 있으므로, 방정식만으로는 $T$ 가 정해지지 않는다. [점성해](viscosity-solutions.md)의 정의가 $1-\vert x\vert$ 하나를 고르고, 그것이 실제 최단 시간과 같다.
 
@@ -108,7 +108,7 @@ $$
 
 # 활용
 
-- [선형 이차 조절기](linear-quadratic-regulator.md)(linear–quadratic regulator, LQR). $f=Ax+Ba$, $L=x^{\mathsf T}Qx+a^{\mathsf T}Ra$, $g=x^{\mathsf T}Gx$ 이고 $R$ 이 양의 정부호이면 $V(x,t)=x^{\mathsf T}P(t)x$ 이다. Hamilton–Jacobi–Bellman 방정식은 Riccati 방정식 $-\dot P=A^{\mathsf T}P+PA-PBR^{-1}B^{\mathsf T}P+Q$, $P(T)=G$ 가 되고, 최적 제어는 $a=-R^{-1}B^{\mathsf T}Px$ 다. 같은 꼴의 Riccati 방정식이 [Kalman 필터](kalman-filter.md)의 [공분산](covariance.md) 갱신에 나온다.
+- [선형 이차 조절기](linear-quadratic-regulator.md)(linear–quadratic regulator, LQR). $f=Ax+Ba$, $L=x^{\mathsf T}Qx+a^{\mathsf T}Ra$, $g=x^{\mathsf T}Gx$ 이고 $R$ 이 양의 정부호이면 $V(x,t)=x^{\mathsf T}P(t)x$ 이다. $DV=2Px$ 를 $H$ 에 넣으면 상한을 주는 $a$ 는 $a$ 로 미분한 식 $-2B^{\mathsf T}Px-2Ra=0$ 에서 나오고, 그 값을 넣어 $x$ 의 이차형식으로 정리하면 Hamilton–Jacobi–Bellman 방정식은 Riccati 방정식 $-\dot P=A^{\mathsf T}P+PA-PBR^{-1}B^{\mathsf T}P+Q$, $P(T)=G$ 가 되고, 최적 제어는 $a=-R^{-1}B^{\mathsf T}Px$ 다. 같은 꼴의 Riccati 방정식이 [Kalman 필터](kalman-filter.md)의 [공분산](covariance.md) 갱신에 나온다.
 - 최단 시간과 거리함수. 직관 절의 배를 $n$ 차원 영역에서 속력 $1$ 이하로 움직이면 최단 시간은 경계까지의 거리이고, 방정식은 $\vert DT\vert=1$ 이다.
 - [Markov 결정 과정](markov-decision-process.md). 이산 시간 Markov 결정 과정의 Bellman 방정식에서 시간 간격을 $0$ 으로 보내면 확률 제어의 방정식이 나온다.
 

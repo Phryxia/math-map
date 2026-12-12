@@ -8,7 +8,16 @@
 
 구간 $(-1,1)$ 에서 $\vert u'\vert=1$ 이고 $u(-1)=u(1)=0$ 인 함수를 찾는다. $u'$ 가 연속이면 $+1$ 과 $-1$ 가운데 하나로 고정되어 두 경계조건을 함께 맞출 수 없으므로 매끄러운 해가 없다. 꺾인 함수를 허용하면 $1-\vert x\vert$ 도, $\vert x\vert-1$ 도, 기울기가 $\pm1$ 을 번갈아 오가는 톱니 모양도 꺾인 점을 뺀 모든 점에서 방정식을 만족한다.
 
-하나를 고르는 기준으로 2계 항을 쓴다. $-\varepsilon u''+\vert u'\vert=1$ 은 각 $\varepsilon\gt 0$ 에서 매끄러운 해가 하나이고, $\varepsilon$ 을 $0$ 으로 보내면 그 해가 $1-\vert x\vert$ 로 간다. 톱니 모양은 극한에 나타나지 않는다.
+하나를 고르는 기준으로 2계 항을 쓴다. $-\varepsilon u''+\vert u'\vert=1$ 은 각 $\varepsilon\gt 0$ 에서 매끄러운 해가 하나이고, $\varepsilon$ 을 $0$ 으로 보내면 그 해가 $1-\vert x\vert$ 로 간다. 해는 대칭이라 $u'(0)=0$ 이고, $x\ge 0$ 에서 $u'\le 0$ 이므로 방정식은 $-\varepsilon u''-u'=1$ 이 된다. $v=u'$ 에 대한 1계 선형 방정식 $\varepsilon v'+v=-1$ 을 $v(0)=0$ 으로 풀고 $u(1)=0$ 으로 적분상수를 정하면 다음이 나온다.
+
+$$
+\begin{aligned}
+u'(x)&=-1+e^{-x/\varepsilon}\cr
+u(x)&=1-x+\varepsilon\bigl(e^{-1/\varepsilon}-e^{-x/\varepsilon}\bigr)
+\end{aligned}
+$$
+
+$x\gt 0$ 을 고정하고 $\varepsilon\to 0$ 으로 보내면 괄호 앞의 $\varepsilon$ 때문에 둘째 항이 사라져 $1-x$ 만 남는다. 원점 근처의 폭 $\varepsilon$ 정도 구간에서만 기울기가 $-1$ 에서 $0$ 으로 매끄럽게 바뀌고, 이 구간이 극한에서 꼭짓점이 된다. 톱니 모양은 극한에 나타나지 않는다.
 
 이 극한을 2계 항 없이 가려내려면 꺾인 점에서 쓸 양이 있어야 한다. 꺾인 점에서 $u$ 에 매끄러운 함수 $\varphi$ 를 접해 보고 $\varphi$ 의 도함수를 방정식에 넣는다. $u-\varphi$ 가 그 점에서 국소 최댓값이면 $\vert\varphi'\vert-1\le0$ 을, 국소 최솟값이면 $\vert\varphi'\vert-1\ge0$ 을 요구한다.
 
@@ -48,7 +57,7 @@ $u$ 가 $C^1$ 이고 $u-\varphi$ 가 $x\_0$ 에서 국소 최댓값이면 $Du(x\
 
 $u\_\varepsilon$ 이 $-\varepsilon\Delta u\_\varepsilon+F(x,u\_\varepsilon,Du\_\varepsilon)=0$ 의 해이고 $\varepsilon\to0$ 에서 $u\_\varepsilon$ 이 $u$ 로 국소 균등수렴하면 $u$ 는 $F=0$ 의 점성해다.[^1]
 
-$u-\varphi$ 가 $x\_0$ 에서 엄격한 국소 최댓값이라 하면, $u\_\varepsilon-\varphi$ 의 국소 최댓값점 $x\_\varepsilon$ 이 $x\_0$ 으로 간다. 그 점에서 $D u\_\varepsilon=D\varphi$ 이고 $\Delta(u\_\varepsilon-\varphi)\le0$ 이므로
+$u-\varphi$ 가 $x\_0$ 에서 엄격한 국소 최댓값이라 하면, $u\_\varepsilon-\varphi$ 의 국소 최댓값점 $x\_\varepsilon$ 이 $x\_0$ 으로 간다. 최댓값점에서 1계 도함수는 $0$ 이고 2계 도함수는 $0$ 이하이므로 $D u\_\varepsilon=D\varphi$ 이고 $\Delta(u\_\varepsilon-\varphi)\le0$, 곧 $\Delta u\_\varepsilon\le\Delta\varphi$ 다. 방정식을 $F=\varepsilon\Delta u\_\varepsilon$ 꼴로 옮겨 이것을 넣으면
 
 $$
 F(x\_\varepsilon,u\_\varepsilon,D\varphi)=\varepsilon\Delta u\_\varepsilon\le\varepsilon\Delta\varphi(x\_\varepsilon)
@@ -74,7 +83,13 @@ $$
 u(x,t)=\min\_{y}\left\lbrack g(y)+t\thinspace L\left(\frac{x-y}{t}\right)\right\rbrack
 $$
 
-이고, 여기서 $L$ 은 $H$ 의 [볼록 공액](convex-conjugate.md)이다.[^1]
+이고, 여기서 $L$ 은 $H$ 의 [볼록 공액](convex-conjugate.md)이다.[^1] 예를 들어 $H(p)=\frac12\vert p\vert^2$ 이면 $L(v)=\frac12\vert v\vert^2$ 이고, 공식은 다음이 된다.
+
+$$
+u(x,t)=\min\_y\left\lbrack g(y)+\frac{\vert x-y\vert^2}{2t}\right\rbrack
+$$
+
+$g(y)$ 는 출발점의 값이고, 둘째 항은 $t$ 동안 $y$ 에서 $x$ 로 곧게 가는 데 드는 비용이다.
 
 최솟값을 주는 $y$ 가 유일한 점에서 $u$ 가 미분가능하고 방정식을 만족하며, 그런 $y$ 가 둘 이상인 점이 특성곡선이 교차하는 곳이다. 그 점에서 위 공식의 $u$ 는 꺾이고, 꺾임이 아래가 아니라 위로 생기므로 점성해 조건을 만족한다.
 
