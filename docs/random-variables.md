@@ -12,7 +12,14 @@
 
 합 $S$ 의 기댓값은 두 가지로 계산할 수 있다. 표본공간에서는 순서쌍 $36$ 개마다 합에 $1/36$ 을 곱해 더한다. 값 쪽에서는 합의 값 $k$ 마다 $k$ 에 $P(S=k)$ 를 곱해 더한다.
 
-둘 다 $7$ 이다. 앞의 식은 확률공간 위의 적분이고 뒤의 식은 분포 위의 적분이라, 분포만 알면 표본공간 없이 기댓값이 나온다.
+$$
+\begin{aligned}
+\mathbb E\lbrack S\rbrack&=\sum_{(i,j)}(i+j)\cdot\frac1{36}\cr
+\mathbb E\lbrack S\rbrack&=\sum_{k=2}^{12}k\thinspace P(S=k)
+\end{aligned}
+$$
+
+첫 합은 순서쌍 $(i,j)$ 36 개를 모두 돌고, 둘째 합은 합의 값 $k$ 를 돈다. 둘 다 $7$ 이다. 앞의 식은 확률공간 위의 적분이고 뒤의 식은 분포 위의 적분이라, 분포만 알면 표본공간 없이 기댓값이 나온다.
 
 ## 연속 확률변수
 
@@ -77,7 +84,7 @@ $$
 
 ## 독립
 
-확률변수들 $X_1,\dots,X_n$ 이 **독립(independent)** 이라는 것은 생성하는 $\sigma$ 대수들이 독립이라는 뜻이며, 누적분포함수의 곱 형태로 쓸 수 있다.
+확률변수들 $X_1,\dots,X_n$ 이 **독립(independent)** 이라는 것은 각 $X_i$ 가 생성하는 $\sigma$ 대수 $\sigma(X_i)=\lbrace X_i^{-1}(B):B\in\mathcal B\rbrace$ 들이 독립이라는 뜻이며, 누적분포함수의 곱 형태로 쓸 수 있다.
 
 $$
 P(X_1\le t_1,\dots,X_n\le t_n)=\prod_{i=1}^n P(X_i\le t_i)\qquad(\forall t_1,\dots,t_n\in\mathbb R)
@@ -99,7 +106,7 @@ $$
 
 ## 곱과 분산의 가법성
 
-$X$ 와 $Y$ 가 독립이고 둘 다 적분 가능하면 곱도 적분 가능하고 다음이 성립한다. 역은 성립하지 않는다.
+$X$ 와 $Y$ 가 독립이고 둘 다 적분 가능하면 곱도 적분 가능하고 다음이 성립한다.
 
 $$
 \mathbb E[XY]=\mathbb E[X]\thinspace\mathbb E[Y]
@@ -111,7 +118,7 @@ $$
 \mathrm{Var}\negthinspace\left(\sum_{i=1}^n X_i\right)=\sum_{i=1}^n\mathrm{Var}(X_i)+2\sum_{i\lt j}\mathrm{Cov}(X_i,X_j)
 $$
 
-특히 쌍마다 상관이 없으면(독립보다 약한 조건) 분산은 가법적이다. 공분산이 $0$ 이어도 독립은 아니다. $X$ 가 $-1$ , $0$ , $1$ 을 각각 $1/4$ , $1/2$ , $1/4$ 의 확률로 가지고 $Y$ 를 $X$ 의 제곱으로 두면 $X$ 의 분포가 대칭이므로 다음과 같다.
+특히 $i\ne j$ 인 모든 쌍에서 $\mathrm{Cov}(X_i,X_j)=0$ 이면 분산은 더한 만큼 더해진다. 공분산이 $0$ 이어도 독립이라는 보장은 없다. $X$ 가 $-1$ , $0$ , $1$ 을 각각 $1/4$ , $1/2$ , $1/4$ 의 확률로 가지고 $Y$ 를 $X$ 의 제곱으로 두면 $X$ 의 분포가 대칭이므로 다음과 같다.
 
 $$
 \mathrm{Cov}(X,Y)=\mathbb E[X^3]-\mathbb E[X]\thinspace\mathbb E[X^2]=0-0\cdot\tfrac12=0
@@ -121,7 +128,7 @@ $$
 
 ## Markov 와 Chebyshev 부등식
 
-음이 아닌 확률변수 $Z$ 와 $a\gt 0$ 에 대해, 지시함수 부등식 $a\cdot\mathbf 1\lbrace Z\ge a\rbrace\le Z$ 의 양변에 기댓값을 취하면 [Markov 부등식](concentration-inequalities.md)을 얻는다. $Z$ 를 $(X-\mathbb E X)^2$ 으로 잡으면 [Chebyshev 부등식](chebyshev-inequality.md)이 나온다.
+음이 아닌 확률변수 $Z$ 와 $a\gt 0$ 에 대해, 지시함수 부등식 $a\cdot\mathbf 1\lbrace Z\ge a\rbrace\le Z$ 의 양변에 기댓값을 취하면 [Markov 부등식](markov-inequality.md)을 얻는다. $Z$ 를 $(X-\mathbb E X)^2$ 으로 잡으면 [Chebyshev 부등식](chebyshev-inequality.md)이 나온다.
 
 $$
 P(Z\ge a)\le \frac{\mathbb E[Z]}{a},
@@ -145,7 +152,7 @@ $$
 f(t)=t^{-2}\ (t\ge 1),\qquad \mathbb E[X]=\int_1^\infty t\cdot t^{-2}\thinspace dt=\infty
 $$
 
-[Cauchy 분포](cauchy-distribution.md)는 양의 부분과 음의 부분의 적분이 모두 무한해서 기댓값이 아예 정의되지 않는다. 극한정리의 가정에서 적분 가능성을 요구하는 이유다.
+[Cauchy 분포](cauchy-distribution.md)는 양의 부분과 음의 부분의 적분이 모두 무한해서 기댓값이 아예 정의되지 않는다. 그래서 대수의 법칙 같은 극한정리는 적분 가능성을 가정한다.
 
 # 활용
 

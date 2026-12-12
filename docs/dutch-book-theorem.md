@@ -16,7 +16,7 @@
 
 ## 값 매김과 내기 묶음
 
-상태의 유한집합 $\Omega$ 와 사건 $E_1,\dots,E_m\subseteq\Omega$ 가 있다. 각 사건에 값 $q_j=q(E_j)\in\mathbb R$ 를 매긴 것을 **값 매김(price assignment)** 이라 한다. 실수 $s_1,\dots,s_m$ 을 **내기 묶음(book)** 이라 하고, $s_j\gt 0$ 은 $E_j$ 의 표를 $s_j$ 장 사는 것, $s_j\lt 0$ 은 $\vert s_j\vert$ 장 파는 것이다. 상태 $\omega$ 에서 값을 매긴 사람이 얻는 순이익은 다음이다.
+상태의 유한집합 $\Omega$ 와 사건 $E_1,\dots,E_m\subseteq\Omega$ 가 있다. 각 사건에 값 $q_j=q(E_j)\in\mathbb R$ 를 매긴 것을 **값 매김(price assignment)** 이라 한다. 실수 $s_1,\dots,s_m$ 을 **내기 묶음(book)** 이라 하고, $s_j\gt 0$ 은 값을 매긴 사람이 $E_j$ 의 표를 $s_j$ 장 사는 것, $s_j\lt 0$ 은 $\vert s_j\vert$ 장 파는 것이다. 상대는 각 $s_j$ 를 마음대로 고른다. 상태 $\omega$ 에서 값을 매긴 사람이 얻는 순이익은 다음이다.
 
 $$
 G_s(\omega)=\sum_{j=1}^ms_j\bigl(\mathbf 1_{E_j}(\omega)-q_j\bigr)

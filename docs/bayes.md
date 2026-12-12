@@ -82,7 +82,7 @@ $$
 
 ## 연속판
 
-밀도가 있는 경우에도 같은 꼴이 성립한다.
+모르는 모수 $\theta$ 와 관측값 $x$ 가 밀도를 갖는 경우에도 같은 꼴이 성립한다. $p(\theta)$ 는 $\theta$ 의 사전밀도, $p(x\mid\theta)$ 는 $\theta$ 일 때 $x$ 의 밀도, $p(\theta\mid x)$ 는 사후밀도다.
 
 $$
 p(\theta\mid x)=\frac{p(x\mid\theta)\thinspace p(\theta)}{\int p(x\mid\theta')p(\theta')\thinspace d\theta'}

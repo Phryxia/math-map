@@ -20,7 +20,7 @@
 
 ## 갱신 규칙
 
-칸 $E_i$ 마다 내일 쓸 확률분포 $P_i$ 를 정한 것을 **갱신 규칙(update rule)** 이라 한다. 모든 $i$ 와 사건 $A$ 에서 $P_i(A)=P(A\mid E_i)$ 인 규칙을 **조건화(conditionalization)** 라 한다. 조건부 확률은 [Bayes 정리](bayes.md) 문서의 것이다.
+칸 $E_i$ 마다 내일 쓸 확률분포 $P_i$ 를 정한 것을 **갱신 규칙(update rule)** 이라 한다. 모든 $i$ 와 사건 $A$ 에서 $P_i(A)=P(A\mid E_i)$ 인 규칙을 **조건화(conditionalization)** 라 한다. $P(A\mid E_i)=P(A\cap E_i)/P(E_i)$ 는 [Bayes 정리](bayes.md) 문서에서 쓰는 조건부 확률이다.
 
 직관 절에서 분할은 흐림 $E_1$ 과 흐리지 않음 $E_2$ 이고 $P(E_1)=1/2$ 이다. $A$ 를 비 오는 사건으로 두면 $P(A\mid E_1)=0.6$ 인데 $P_1(A)=0.4$ 이므로 이 규칙은 조건화가 아니다.
 
