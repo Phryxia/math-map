@@ -54,7 +54,7 @@ $$
 J_{s,k}(X)\ll X^{\varepsilon}\left(X^{s}+X^{2s-k(k+1)/2}\right)
 $$
 
-이다. 곧 위 하한이 $X^{\varepsilon}$ 오차 안에서 정확하다. $k=2$ 는 약수 계산으로 나오고, $k=3$ 은 Wooley 의 효율적 합동법(efficient congruencing)이[^1], $k\ge4$ 는 Bourgain, Demeter, Guth 의 $\ell^2$ 분해 정리($\ell^2$ decoupling theorem)가 증명했다[^2].
+이다. 곧 위 하한이 $X^{\varepsilon}$ 오차 안에서 정확하다. $k=2$ 는 약수 계산으로 나오고, $k=3$ 은 Wooley 의 효율적 합동법(efficient congruencing)이[^1], $k\ge4$ 는 Bourgain, Demeter, Guth 의 $\ell^2$ [분리 부등식](decoupling-inequality.md)($\ell^2$ decoupling inequality)으로 증명했다[^2].
 
 증명의 요지는 두 갈래다. 효율적 합동법은 해를 소수 $p$ 를 법으로 하는 합동류로 가르고, 같은 류에 든 변수를 묶어 변수 개수를 줄인 같은 꼴의 평균값으로 환원한다. 환원할 때마다 상한의 지수가 주 추측의 지수에 가까워지고, 여러 번 거듭하면 남는 손실이 $X^{\varepsilon}$ 안에 들어간다. 분해 정리는 모멘트 곡선 $(t,t^2,\dots,t^k)$ 위에 실린 Fourier 확장의 $L^{2s}$ 노름을 짧은 호 위의 조각들의 노름으로 가르는 조화해석의 부등식이고, 곡선의 비퇴화성이 조각 사이의 상쇄를 준다.
 
@@ -85,6 +85,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [분리 부등식](decoupling-inequality.md)
 
 #number_theory #analysis #combinatorics

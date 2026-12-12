@@ -102,6 +102,6 @@ $n=2$ 에서 제한 추측은 C. Fefferman 과 A. Zygmund 가 증명했다[^3]. 
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [분리 부등식](decoupling-inequality.md)
 
 #analysis #measure_theory #functional_analysis

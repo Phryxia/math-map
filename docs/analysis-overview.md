@@ -401,6 +401,7 @@ graph TD
     - [Bochner–Riesz 평균](bochner-riesz-means.md): 공 밖의 주파수를 (1−|ξ|²)^δ 로 깎아 되돌리는 평균, 임계 지수 (n−1)/2, 공 곱셈자에 대한 Fefferman 정리, Bochner–Riesz 추측과 제한 추측
   - [Hardy–Littlewood–Sobolev 부등식](hardy-littlewood-sobolev-inequality.md): Riesz 퍼텐셜이 Lᵖ 에서 Lᵠ 로 유계라는 부등식, 핵을 가까운 조각과 먼 조각으로 가르는 Hedberg 증명과 Sobolev 매장
 - [Fourier 제한 추측](fourier-restriction-conjecture.md): Fourier 변환을 구면 위로 제한한 값이 Lᵖ 노름으로 조절되는 범위, 구면 측도의 Fourier 변환이 줄어드는 속도와 평평한 원판의 비교, Stein–Tomas 정리와 Knapp 예, 평면의 경우와 Kakeya, Bochner–Riesz 추측과의 관계
+  - [분리 부등식](decoupling-inequality.md): Fourier 변환이 포물면 근처에 놓인 함수를 곡면 조각별 성분의 ℓ² 합으로 누르는 부등식, 임계 지수 2(n+1)/(n−1) 까지의 Bourgain–Demeter 정리, N³ log N 으로 자라는 지수합의 여섯제곱 평균, 모멘트 곡선과 Vinogradov 주 추측, 원환면의 Strichartz 추정. 정수론 개관의 Vinogradov 평균값 정리를 먼저 읽는다
 - [Hilbert 변환](hilbert-transform.md): 각 주파수 성분의 위상을 90 도 늦추는 주값 적분, 조화 켤레의 경계값, M. Riesz 정리의 Lᵖ 유계성과 끝점의 약형 부등식
 - [Calderón–Zygmund 이론](calderon-zygmund-theory.md): 특이적분 작용소의 $L^p$ 유계성과 분해
   - [Beurling 변환](beurling-transform.md): 켤레 복소 방향 도함수를 복소 방향 도함수로 바꾸는 평면의 특이적분, L² 유니터리, Iwaniec 추측, Beltrami 방정식의 Neumann 급수
