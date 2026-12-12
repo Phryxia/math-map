@@ -82,5 +82,6 @@ $n\ge 3$ 에서 Wolff 는 $p=(n+2)/2$ 인 $L^p$ 에서 추측의 부등식을 �
 ## 더 알아보기
 
 - [Bochner–Riesz 평균](bochner-riesz-means.md)
+- [다중선형 Kakeya 부등식](multilinear-kakeya.md)
 
 #analysis #measure_theory #combinatorics

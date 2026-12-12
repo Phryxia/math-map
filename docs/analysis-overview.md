@@ -399,6 +399,7 @@ graph TD
 - [Hardy–Littlewood 극대함수](hardy-littlewood-maximal-function.md): 공 평균의 상한, 약한 추정과 Lebesgue 미분 정리
   - [Kakeya 극대함수](kakeya-maximal-function.md): 방향마다 폭 δ 인 관 위의 평균의 최댓값, Kakeya 추측을 함의하는 극대 부등식과 평면의 Córdoba 정리, 제한 추측과의 관계
     - [Bochner–Riesz 평균](bochner-riesz-means.md): 공 밖의 주파수를 (1−|ξ|²)^δ 로 깎아 되돌리는 평균, 임계 지수 (n−1)/2, 공 곱셈자에 대한 Fefferman 정리, Bochner–Riesz 추측과 제한 추측
+    - [다중선형 Kakeya 부등식](multilinear-kakeya.md): 방향이 서로 다른 관의 묶음 n 개가 함께 겹치는 양을 관의 개수의 1/(n−1) 제곱의 곱으로 누르는 부등식, 축에 평행한 경우의 Loomis–Whitney 부등식, Bennett–Carbery–Tao 의 Rᵋ 손실과 Guth 의 끝점, 이음점 문제, 분리 부등식과 다중선형 제한 추정. 해석학 개관의 Brascamp–Lieb 부등식을 먼저 읽는다
   - [Hardy–Littlewood–Sobolev 부등식](hardy-littlewood-sobolev-inequality.md): Riesz 퍼텐셜이 Lᵖ 에서 Lᵠ 로 유계라는 부등식, 핵을 가까운 조각과 먼 조각으로 가르는 Hedberg 증명과 Sobolev 매장
 - [Fourier 제한 추측](fourier-restriction-conjecture.md): Fourier 변환을 구면 위로 제한한 값이 Lᵖ 노름으로 조절되는 범위, 구면 측도의 Fourier 변환이 줄어드는 속도와 평평한 원판의 비교, Stein–Tomas 정리와 Knapp 예, 평면의 경우와 Kakeya, Bochner–Riesz 추측과의 관계
   - [분리 부등식](decoupling-inequality.md): Fourier 변환이 포물면 근처에 놓인 함수를 곡면 조각별 성분의 ℓ² 합으로 누르는 부등식, 임계 지수 2(n+1)/(n−1) 까지의 Bourgain–Demeter 정리, N³ log N 으로 자라는 지수합의 여섯제곱 평균, 모멘트 곡선과 Vinogradov 주 추측, 원환면의 Strichartz 추정. 정수론 개관의 Vinogradov 평균값 정리를 먼저 읽는다
