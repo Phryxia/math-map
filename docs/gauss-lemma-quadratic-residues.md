@@ -24,7 +24,7 @@ $$
 
 $p=7$, $a=2$ 이면 나머지는 $2,4,6$ 이고 $7/2$ 보다 큰 것이 $4,6$ 이므로 $\mu=2$ 이고 $\left(\frac 27\right)=1$ 이다. $a=3$ 이면 나머지는 $3,6,2$ 이고 $\mu=1$ 이므로 $\left(\frac 37\right)=-1$ 이다. 법 $7$ 의 제곱잉여는 $1,2,4$ 이고 $3$ 은 그 가운데 없다.
 
-다항식의 원시성에 대한 Gauss 보조정리(Gauss's lemma on primitive polynomials)와는 다른 정리다.
+[원시다항식의 Gauss 보조정리](gauss-lemma-polynomials.md)(Gauss's lemma on primitive polynomials)와는 다른 정리다.
 
 # 성질
 

@@ -52,7 +52,7 @@ $$
 
 ## 제곱잉여의 개수
 
-법 $p$ 의 제곱잉여는 정확히 절반이다. 제곱 사상 $x\mapsto x^2$ 의 핵이 $\lbrace\pm1\rbrace$ 이므로 상의 크기가 $(p-1)/2$ 이고, 제곱잉여 전체가 $(\mathbb Z/p\mathbb Z)^\times$ 의 지표 $2$ 인 부분군이다. Legendre 기호는 그 몫 $\lbrace\pm1\rbrace$ 으로 가는 준동형이며, 법 $p$ 의 유일한 비자명 [실수](real-numbers.md) [Dirichlet 지표](dirichlet-l-functions.md)다.
+법 $p$ 의 제곱잉여는 정확히 절반이다. 제곱 사상 $x\mapsto x^2$ 의 핵이 $\lbrace\pm1\rbrace$ 이므로 상의 크기가 $(p-1)/2$ 이고, 제곱잉여 전체가 $(\mathbb Z/p\mathbb Z)^\times$ 의 지표(index) $2$ 인 부분군이다. Legendre 기호는 그 몫 $\lbrace\pm1\rbrace$ 으로 가는 준동형이며, 법 $p$ 의 유일한 비자명 [실수](real-numbers.md) [Dirichlet 지표](dirichlet-l-functions.md)다.
 
 ## Euler 판정법
 
@@ -75,7 +75,7 @@ $$
 \Big(\frac 2p\Big)=(-1)^{\frac{p^2-1}8}
 $$
 
-첫째는 Euler 판정법에 $a=-1$ 을 넣은 것이다. 곧 $-1$ 이 제곱수인 것과 $p\equiv1\pmod4$ 인 것이 동치이고, Dirichlet L 함수에 있는 두 제곱수 정리의 증명에 이 사실을 쓴다.
+첫째는 Euler 판정법에 $a=-1$ 을 넣은 것이다. 곧 $-1$ 이 제곱수인 것과 $p\equiv1\pmod4$ 인 것이 동치이고, [Gauss 정수환](gaussian-integers.md)에서 두 제곱수 정리를 증명할 때 이 사실을 쓴다.
 
 둘째는 $p\equiv\pm1\pmod8$ 일 때만 2 가 제곱수라는 뜻이다. [Gauss 보조정리](gauss-lemma-quadratic-residues.md)나 $\mathbb Z[\zeta_8]$ 에서 $(\zeta_8+\zeta_8^{-1})^2=2$ 를 쓰는 증명이 있다.
 

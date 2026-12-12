@@ -50,7 +50,7 @@ function verifyCertificate(n, steps, smallPrimeBound) {
 
 정수 $m$ 과 소수 $q$ 가 $q\mid m$ 이고 $q\gt(n^{1/4}+1)^2$ 을 만족한다고 하자. $E$ 위의 점 $P$ 에 대해 $(m/q)P$ 를 계산하는 동안 분모의 역원이 모두 존재하여 결과가 무한원점이 아닌 점이고, $mP$ 가 무한원점이면 $n$ 은 소수다[^1]. 이것을 Goldwasser–Kilian 판정(Goldwasser–Kilian test)이라 한다.
 
-증명의 요지. $n$ 이 합성수이면 $p\le\sqrt n$ 인 소인수 $p$ 가 있다. 법 $n$ 의 계산이 실패하지 않았으므로 법 $p$ 로 줄여도 같은 계산이 성립하고, $E(\mathbb F_p)$ 에서 $(m/q)P\ne O$, $mP=O$ 다. 그러므로 법 $p$ 에서 $P$ 의 위수는 $q$ 의 배수이고, 타원곡선의 Hasse 정리(Hasse's theorem)로
+증명의 요지. $n$ 이 합성수이면 $p\le\sqrt n$ 인 소인수 $p$ 가 있다. 법 $n$ 의 계산이 실패하지 않았으므로 법 $p$ 로 줄여도 같은 계산이 성립하고, $E(\mathbb F_p)$ 에서 $(m/q)P\ne O$, $mP=O$ 다. 그러므로 법 $p$ 에서 $P$ 의 위수는 $q$ 의 배수이고 위수는 점의 개수 $\char35{}E(\mathbb F_p)$ 를 나눈다. 점의 개수를 누르는 타원곡선의 Hasse 정리(Hasse's theorem)로
 
 $$
 q\le\char35{}E(\mathbb F_p)\le p+1+2\sqrt p=(\sqrt p+1)^2\le(n^{1/4}+1)^2

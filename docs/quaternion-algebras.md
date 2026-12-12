@@ -78,7 +78,7 @@ $$
 - $p$ 진 국소체 위에는 분해되지 않는 사원수 대수가 동형을 법으로 정확히 하나 있다.
 - 수체 $F$ 위의 사원수 대수 $B$ 에서 $\mathrm{Ram}(B)$ 는 유한집합이고 원소의 개수가 짝수다. 역으로 복소 자리를 포함하지 않는 짝수 개의 자리의 집합마다 그 집합을 $\mathrm{Ram}$ 으로 갖는 사원수 대수가 동형을 법으로 하나 있다.[^1]
 
-짝수 조건은 [Brauer 군](brauer-groups.md)의 Hilbert 기호의 곱 공식 $\prod_v(a,b)\_v=1$ 이다. $\mathbb Q$ 위에서 $\mathrm{Ram}(B)=\lbrace p,\infty\rbrace$ 인 대수를 $B\_{p,\infty}$ 로 쓰고, 직관 절의 $(-1,-1)\_{\mathbb Q}$ 가 $B\_{2,\infty}$ 다.
+짝수 조건은 [Brauer 군](brauer-groups.md)의 Hilbert 기호의 곱 공식 $\prod_v(a,b)\_v=1$ 이다. 여기서 Hilbert 기호(Hilbert symbol) $(a,b)\_v$ 는 $(a,b)\_{F_v}$ 가 분해되면 $1$, 분해되지 않으면 $-1$ 이다. $\mathbb Q$ 위에서 $\mathrm{Ram}(B)=\lbrace p,\infty\rbrace$ 인 대수를 $B\_{p,\infty}$ 로 쓰고, 직관 절의 $(-1,-1)\_{\mathbb Q}$ 가 $B\_{2,\infty}$ 다.
 
 $\mathbb Q$ 위에서 $\infty\in\mathrm{Ram}(B)$ 이면 $B\otimes\mathbb R\cong\mathbb H$ 이므로 $B$ 를 **정부호(definite)**, 아니면 **부정부호(indefinite)** 라 한다.
 

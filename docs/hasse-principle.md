@@ -48,7 +48,7 @@ $n=4$ 는 두 변수씩 갈라 같은 값을 표현하게 하고 $n=3$ 으로 �
 
 $3x^3+4y^3+5z^3=0$ 은 모든 $\mathbb Q_v$ 에 비자명해를 갖지만 유리수해가 없다[^2]. $x^2-17y^2=2z^4$ 와 $y^2=x^4-17$ 도 같은 꼴의 반례다.
 
-Hasse 원리의 실패를 재는 도구로 [Brauer 군](brauer-groups.md)이 쓰인다. 다양체 $X$ 의 Brauer 군의 원소마다 아델 점의 집합 위에 함수 하나가 생기고, 유리점은 그 함수가 $0$ 인 자리에만 놓인다. 모든 자리에서 풀리는데 이 조건 때문에 유리점이 없는 경우를 Brauer–Manin 장애(Brauer–Manin obstruction)라 한다.
+Hasse 원리의 실패를 재는 도구로 [Brauer 군](brauer-groups.md)이 쓰인다. 다양체 $X$ 의 Brauer 군의 원소마다 [아델](adeles.md) 점, 곧 모든 자리의 해를 한데 모은 점의 집합 위에 함수 하나가 생기고, 유리점은 그 함수가 $0$ 인 자리에만 놓인다. 모든 자리에서 풀리는데 이 조건 때문에 유리점이 없는 경우를 Brauer–Manin 장애(Brauer–Manin obstruction)라 한다.
 
 ## 타원곡선에서의 실패
 
@@ -58,7 +58,7 @@ Hasse 원리의 실패를 재는 도구로 [Brauer 군](brauer-groups.md)이 쓰
 
 - 이차형식이 유리수 $a$ 를 표현하는지의 판정이 Hilbert 기호(Hilbert symbol) 계산으로 바뀐다. 계수를 나누는 소수와 $2$, 실수 자리만 보면 되므로 유한하다.
 - 중심단순대수에서는 Albert–Brauer–Hasse–Noether 정리(Albert–Brauer–Hasse–Noether theorem)가 같은 꼴의 진술이다. 모든 자리에서 분해되는 중심단순대수는 분해된다.
-- [아델](adeles.md)은 모든 자리를 한 환에 모은다. Hasse 원리는 아델 점의 집합에서 유리점의 집합으로 내려갈 수 있는지의 물음이 된다.
+- 아델은 모든 자리를 한 환에 모은다. Hasse 원리는 아델 점의 집합에서 유리점의 집합으로 내려갈 수 있는지의 물음이 된다.
 - 타원곡선의 랭크 계산에서 Selmer 군은 국소 조건으로 정의된다. Selmer 군과 Mordell–Weil 군의 차이가 Tate–Shafarevich 군이고, 그 차이가 Hasse 원리의 실패다.
 
 [^1]: J.-P. Serre, *A Course in Arithmetic*, Chapter IV, Theorem 8.

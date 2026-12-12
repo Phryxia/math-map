@@ -20,7 +20,7 @@ $x^2+y^2$ 의 값으로 어떤 양의 정수가 나오는지 묻는다. $1,2,4,5
 
 $$q(x_1,\dots,x_n)=\sum_{i\le j}a_{ij}x_ix_j,\qquad a_{ij}\in K$$
 
-꼴의 다항식이다. $\mathrm{char}\thinspace K\ne 2$ 이면 대칭 [행렬](matrices.md) $A$ 가 유일하게 있어 $q(x)=x^{T}Ax$ 이다. $x^2+2xy+2y^2$ 의 행렬은 다음과 같다.
+꼴의 다항식이다. $\mathrm{char}\thinspace K$ 는 $K$ 의 표수(characteristic), 곧 $1$ 을 몇 번 더해야 $0$ 이 되는지의 최소 횟수이고 그런 횟수가 없으면 $0$ 이다. $\mathrm{char}\thinspace K\ne 2$ 이면 대칭 [행렬](matrices.md) $A$ 가 유일하게 있어 $q(x)=x^{T}Ax$ 이다. $x^2+2xy+2y^2$ 의 행렬은 다음과 같다.
 
 $$
 \begin{pmatrix}1&1\cr 1&2\end{pmatrix}
@@ -59,7 +59,7 @@ $\mathbb Q$ 위의 비퇴화 이차형식 $q$ 에 대해, $q$ 가 $\mathbb Q$ �
 ## 제곱수의 합
 
 - 두 제곱수: $n$ 이 $x^2+y^2$ 으로 표현되는 것과 $n$ 의 소인수분해에서 $4$ 로 나눈 나머지가 $3$ 인 소수의 지수가 모두 짝수인 것이 동치다.
-- 세 제곱수: $n$ 이 $x^2+y^2+z^2$ 으로 표현되지 않는 것과 $n=4^{a}(8b+7)$ 꼴인 것이 동치다.[^1]
+- 세 제곱수: [Gauss 세 제곱수 정리](three-squares-theorem.md)에 따라 $n$ 이 $x^2+y^2+z^2$ 으로 표현되지 않는 것과 $n=4^{a}(8b+7)$ 꼴인 것이 동치다.[^1]
 - 네 제곱수: [Lagrange 네 제곱수 정리](four-squares-theorem.md)에 따라 모든 음이 아닌 정수가 $x^2+y^2+z^2+w^2$ 으로 표현된다.
 
 세 제곱수의 조건은 $p$ 진 조건을 그대로 옮긴 것이다. 네 제곱수에서는 제외되는 수가 없어 조건이 비어 있다.
