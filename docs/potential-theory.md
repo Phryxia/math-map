@@ -16,7 +16,7 @@
 
 ## 열조화함수
 
-영역 $\Omega$ 에서 상반연속인 함수 $u:\Omega\to\lbrack-\infty,\infty)$ 가 모든 닫힌 공 $\overline B(x,r)\subset\Omega$ 에서
+$\mathbb R^d$ 의 영역 $\Omega$ 에서 상반연속인 함수 $u:\Omega\to\lbrack-\infty,\infty)$ 가 모든 닫힌 공 $\overline B(x,r)\subset\Omega$ 에서
 
 $$
 u(x)\le\frac{1}{\sigma(\partial B(x,r))}\int_{\partial B(x,r)}u\thinspace d\sigma
