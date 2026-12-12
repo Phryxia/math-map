@@ -14,7 +14,7 @@
 
 ![왼쪽은 네 칸 고리 C₄ 의 정점 a, b, c, d 에 색 1, 2, 1, 3 을 칠한 것, 오른쪽은 정점 1, 2, 3 의 삼각형 K₃. 같은 색의 정점이 K₃ 의 같은 정점으로 간다](figures/graph-homomorphisms-c4-k3.svg)
 
-그림에서 같은 색의 정점이 $K\_3$ 의 같은 정점으로 간다. $C\_4$ 의 세 색 색칠은 $a$ 와 $c$ 가 같은 색인지에 따라 세면 $3\cdot 2\cdot 2+3\cdot 2\cdot 1=18$ 가지이고, $C\_4$ 에서 $K\_3$ 으로 가는 준동형도 $18$ 개다.
+그림에서 같은 색의 정점이 $K\_3$ 의 같은 정점으로 간다. $C\_4$ 의 세 색 색칠은 $a$ 와 $c$ 가 같은 색인지로 나눠 센다. 같으면 그 색 $3$ 가지에 $b$ 와 $d$ 가 각각 남은 두 색 가운데 하나를 받아 $3\cdot 2\cdot 2=12$ 가지다. 다르면 $a$, $c$ 의 색이 $3\cdot 2$ 가지이고 $b$ 와 $d$ 는 남은 한 색뿐이라 $6$ 가지다. 합쳐 $18$ 가지이고, $C\_4$ 에서 $K\_3$ 으로 가는 준동형도 $18$ 개다.
 
 # 정의
 
@@ -50,7 +50,13 @@ $H$ 를 고정하고 주어진 $G$ 에 $H$ 색칠이 있는지 판정하는 문�
 
 ## 준동형 밀도
 
-$t(F,G)=\hom(F,G)/\lvert V(G)\rvert^{\lvert V(F)\rvert}$ 를 **준동형 밀도(homomorphism density)** 라 한다. $G$ 의 정점을 $F$ 의 정점마다 고르게 뽑았을 때 그 사상이 준동형일 확률이다. [Sidorenko 추측](sidorenko-conjecture.md)은 이분그래프 $F$ 에 대해 $t(F,G)\ge t(K\_2,G)^{\lvert E(F)\rvert}$ 라는 추측이다.
+다음 값 $t(F,G)$ 를 **준동형 밀도(homomorphism density)** 라 한다.
+
+$$
+t(F,G)=\frac{\hom(F,G)}{\lvert V(G)\rvert^{\lvert V(F)\rvert}}
+$$
+
+분모는 $V(F)$ 에서 $V(G)$ 로 가는 사상 전체의 수다. 그래서 $t(F,G)$ 는 $G$ 의 정점을 $F$ 의 정점마다 고르게 뽑았을 때 그 사상이 준동형일 확률이다. [Sidorenko 추측](sidorenko-conjecture.md)은 이분그래프 $F$ 에 대해 $t(F,G)\ge t(K\_2,G)^{\lvert E(F)\rvert}$ 라는 추측이다.
 
 # 활용
 

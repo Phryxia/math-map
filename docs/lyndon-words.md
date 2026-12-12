@@ -44,7 +44,11 @@ $w=xy$ 일 때 $yx$ 를 $w$ 의 순환 이동(rotation)이라 하고, $x,y$ 가 
 
 ## 개수
 
-정리. $L_k(n)=\dfrac1n\displaystyle\sum_{d\mid n}\mu(d)\thinspace k^{n/d}$ 이다.
+정리. Möbius 함수 $\mu$ 에 대해 다음이 성립한다.
+
+$$
+L_k(n)=\frac1n\sum_{d\mid n}\mu(d)\thinspace k^{n/d}
+$$
 
 증명의 요지. 길이 $n$ 인 문자열은 원시적인 $u$ 와 $n=dm$ 에 대해 $u^m$ 으로 유일하게 쓰인다. 길이 $d$ 인 원시적 문자열은 순환 이동이 서로 다른 $d$ 개이고, 그중 정확히 하나가 Lyndon 단어다. 따라서
 
