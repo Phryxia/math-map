@@ -16,7 +16,7 @@ $$
 \prod\_{n\lt p\le 2n}p\le\binom{2n}{n}\le 4^n
 $$
 
-이고, 로그를 취하면 $\vartheta(2n)-\vartheta(n)\le 2n\log 2$ 다. $n=x/2, x/4, \dots$ 로 쌓아 더하면 $\vartheta(x)\le(2\log 2)x$ 가 나온다.
+이다. $x$ 이하 소수 $p$ 의 $\log p$ 를 모두 더한 값을 $\vartheta(x)$ 로 쓰면, 로그를 취해 $\vartheta(2n)-\vartheta(n)\le 2n\log 2$ 를 얻는다. $n=x/2, x/4, \dots$ 로 쌓아 더하면 $\vartheta(x)\le(2\log 2)x$ 가 나온다.
 
 하한은 같은 이항계수를 반대쪽에서 읽는다. $\binom{2n}{n}$ 에서 소수 $p$ 의 지수는 $\log\_p 2n$ 을 넘지 못하므로 $p$ 의 거듭제곱이 $2n$ 보다 크지 않고, 소인수가 $2n$ 이하이므로
 

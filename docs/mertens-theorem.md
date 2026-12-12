@@ -18,7 +18,7 @@ $$
 
 상한은 이 방법으로 나오지 않는다. 곱을 전개한 급수에는 $x$ 보다 큰 수의 역수도 들어 있어서, 곱이 $\sum\_{n\le x}1/n$ 보다 얼마나 더 큰지 전개만으로는 재지 못한다.
 
-전개가 소인수분해를 느슨하게 쓴 탓이니, 소인수분해를 등식으로 쓸 수 있는 양을 센다. $\log n=\sum\_{p^k\mid n}\log p$ 이므로 $\sum\_{n\le x}\log n$ 을 두 가지로 계산한다. 왼쪽은 Stirling 으로 $x\log x-x+O(\log x)$ 다.
+전개가 소인수분해를 느슨하게 쓴 탓이니, 소인수분해를 등식으로 쓸 수 있는 양을 센다. $\log n=\sum\_{p^k\mid n}\log p$ 이므로 $\sum\_{n\le x}\log n$ 을 두 가지로 계산한다. 왼쪽은 [Stirling 공식](stirling-formula.md)으로 $x\log x-x+O(\log x)$ 다.
 
 오른쪽은 $p^k\le x$ 인 각 소수 거듭제곱마다 그 배수의 개수 $\lfloor x/p^k\rfloor$ 를 세어 $\log p$ 를 더한 것이고, $k\ge 2$ 인 항의 합은 $O(x)$ 다. 두 계산을 맞추면 $\sum\_{p\le x}(\log p)/p=\log x+O(1)$ 이고, 이 등식에는 상한과 하한이 함께 들어 있다.
 
@@ -56,7 +56,7 @@ $x=10$ 이면 셋째 식의 왼쪽은 $2\cdot\frac32\cdot\frac54\cdot\frac76=4.3
 
 ## 제1 정리의 증명
 
-$\sum\_{n\le x}\log n$ 을 두 가지로 센다. [Stirling 공식](stirling-formula.md)이 $x\log x-x+O(\log x)$ 를 주고, 소인수분해 $\log n=\sum\_{p^k\mid n}\log p$ 를 넣어 소수 거듭제곱마다 모으면 다음을 준다.
+$\sum\_{n\le x}\log n$ 을 두 가지로 센다. Stirling 공식이 $x\log x-x+O(\log x)$ 를 주고, 소인수분해 $\log n=\sum\_{p^k\mid n}\log p$ 를 넣어 소수 거듭제곱마다 모으면 다음을 준다.
 
 $$
 \sum\_{n\le x}\log n=\sum\_{p^k\le x}\left\lfloor\frac{x}{p^k}\right\rfloor\log p
@@ -89,7 +89,7 @@ $$
 # 활용
 
 - 체의 주항. [체 방법](sieve-methods.md)에서 $z$ 보다 작은 소수로 걸러 남는 개수의 주항이 $x\prod\_{p\le z}(1-1/p)$ 이고, 제3 정리가 그 값을 $e^{-\gamma}x/\log z$ 로 준다. 체의 상한을 소수 정리 없이 계산할 수 있는 근거다.
-- 영점의 쌍 상관. Montgomery 가 [쌍 상관 추측](pair-correlation-conjecture.md)의 함수를 제한된 범위에서 계산할 때 대각항 $\sum\_{n\le x}\Lambda(n)^2/n$ 의 크기를 제1 정리가 준다.
+- 영점의 쌍 상관. Montgomery 가 [쌍 상관 추측](pair-correlation-conjecture.md)의 함수를 제한된 범위에서 계산할 때 대각항 $\sum\_{n\le x}\Lambda(n)^2/n$ 의 크기를 제1 정리가 준다. $\Lambda$ 는 von Mangoldt 함수(von Mangoldt function)로, $n=p^k$ 이면 $\log p$ 이고 그 밖에서는 $0$ 이다.
 - 소수의 무한성의 정량화. [소수](primes.md)의 역수 합이 발산하는 속도를 제2 정리가 정한다. 쌍둥이 소수의 역수 합은 수렴하므로(Brun 정리(Brun's theorem)), 쌍둥이 소수가 소수 전체보다 희박하다는 것이 나온다.
 
 [^1]: F. Mertens, "Ein Beitrag zur analytischen Zahlentheorie", *Journal für die reine und angewandte Mathematik* 78 (1874), 46–62. 세 정리의 증명과 Abel 합의 계산은 G. Tenenbaum, *Introduction to Analytic and Probabilistic Number Theory*, 3rd ed. (2015) 의 1장에 있다.

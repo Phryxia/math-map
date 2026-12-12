@@ -32,7 +32,13 @@ $\binom 73$ 은 $\binom 11\binom 11\binom 10=1$ 이므로 홀수이고, $\binom 
 
 ### 증명
 
-$0\lt j\lt p$ 이면 $\binom pj=\frac{p!}{j!(p-j)!}$ 의 분자에는 $p$ 가 있고 분모에는 없으므로 $p\mid\binom pj$ 다. 따라서 $(1+x)^p\equiv 1+x^p\pmod p$ 이고, 되풀이하면 $(1+x)^{p^i}\equiv 1+x^{p^i}$ 이다. [셈의 기본 원리](counting-principles.md)의 이항정리로 다음 두 전개를 비교한다.
+$0\lt j\lt p$ 이면 다음 분수의 분자에는 $p$ 가 있고 분모에는 없으므로 $p\mid\binom pj$ 다.
+
+$$
+\binom pj=\frac{p!}{j!(p-j)!}
+$$
+
+따라서 $(1+x)^p\equiv 1+x^p\pmod p$ 이고, 되풀이하면 $(1+x)^{p^i}\equiv 1+x^{p^i}$ 이다. [셈의 기본 원리](counting-principles.md)의 이항정리로 다음 두 전개를 비교한다.
 
 $$
 (1+x)^m\equiv\prod_{i=0}^{k}\left(1+x^{p^i}\right)^{m_i}=\prod_{i=0}^{k}\sum_{j=0}^{m_i}\binom{m_i}{j}x^{jp^i}\pmod p
