@@ -24,7 +24,7 @@ $\langle\cdot,\cdot\rangle$ 는 $\mathbb R^n$ 의 내적이고 상한은 $+\inft
 
 직관 절의 $f(x)=x^2$ 은 $f^\ast(y)=y^2/4$ 다. $f(x)=\vert x\vert$ 이면 $\vert y\vert\le 1$ 에서 $yx-\vert x\vert\le 0$ 이고 $x=0$ 에서 $0$ 이므로 $f^\ast(y)=0$ 이고, $\vert y\vert\gt 1$ 이면 $x$ 를 $y$ 와 같은 부호로 키울 때 $yx-\vert x\vert\to+\infty$ 이므로 $f^\ast(y)=+\infty$ 다.
 
-이 변환을 Fenchel 공액(Fenchel conjugate) 또는 Legendre–Fenchel 변환(Legendre–Fenchel transform)이라고도 부른다. $f$ 가 미분가능하고 강볼록이면 상한을 주는 $x$ 가 $\nabla f(x)=y$ 로 유일하게 정해지고, 그 $x$ 를 $x_y$ 라 할 때 $f^\ast(y)=\langle y,x_y\rangle-f(x_y)$ 다. 이 꼴을 **Legendre 변환(Legendre transform)** 이라 한다. $f(x)=x^2$ 에서 $x_y=y/2$ 이므로 $f^\ast(y)=y^2/2-y^2/4=y^2/4$ 다.
+이 변환을 Fenchel 공액(Fenchel conjugate) 또는 Legendre–Fenchel 변환(Legendre–Fenchel transform)이라고도 부른다. $f$ 가 미분가능하고 강볼록(strongly convex), 곧 어떤 $m\gt 0$ 에 대해 $f(x)-\tfrac m2\Vert x\Vert^2$ 이 볼록이면 상한을 주는 $x$ 가 $\nabla f(x)=y$ 로 유일하게 정해지고, 그 $x$ 를 $x_y$ 라 할 때 $f^\ast(y)=\langle y,x_y\rangle-f(x_y)$ 다. 이 꼴을 **Legendre 변환(Legendre transform)** 이라 한다. $f(x)=x^2$ 에서 $x_y=y/2$ 이므로 $f^\ast(y)=y^2/2-y^2/4=y^2/4$ 다.
 
 ## 지시함수와 지지함수
 

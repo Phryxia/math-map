@@ -16,7 +16,7 @@ $$
 
 여기에 $s$ 를 곱해 한 주기 동안 평균한다. $s$ 와 $s^3$ 의 평균은 $0$ 이고 $s^2$ 의 평균은 $1/2$ 이므로 남는 것은 $-(\hat\theta-2)a$ 다. 이것은 기울기 $J'(\hat\theta)=-2(\hat\theta-2)$ 의 $a/2$ 배다. $a=0.1$, $\hat\theta=0$ 이면 $0.2$ 이고, 양수이므로 $\hat\theta$ 를 늘려야 한다.
 
-이 평균에 이득 $k=10$ 을 곱해 $\hat\theta$ 를 바꾸면 $\hat\theta'=ka(2-\hat\theta)=2-\hat\theta$ 이고, $\hat\theta=2(1-e^{-t})$ 로 최댓값의 위치 $2$ 에 다가간다. $J$ 의 식은 한 번도 쓰지 않았다.
+이 평균에 이득(gain) $k=10$ 을 곱해 $\hat\theta$ 를 바꾸면 $\hat\theta'=ka(2-\hat\theta)=2-\hat\theta$ 이고, $\hat\theta=2(1-e^{-t})$ 로 최댓값의 위치 $2$ 에 다가간다. $J$ 의 식은 한 번도 쓰지 않았다.
 
 # 정의
 
@@ -26,7 +26,7 @@ $$
 \theta=\hat\theta+a\sin\omega t,\qquad\hat\theta'=k\thinspace\sin(\omega t)\thinspace\bigl(J-\eta\bigr)
 $$
 
-$\eta$ 는 $J$ 를 저역 통과 필터에 넣은 값으로, $J$ 의 평균을 빼서 곱셈 뒤의 진동을 줄인다. 사인파 $a\sin\omega t$ 를 **떨림 신호(dither signal)** 라 하고, $J$ 에 같은 사인파를 곱하는 것을 **복조(demodulation)** 라 한다. 직관 절은 $\eta=0$, $a=0.1$, $k=10$ 이다.
+$\eta$ 는 $J$ 를 저역 통과 필터(low-pass filter)에 넣은 값으로, $J$ 의 평균을 빼서 곱셈 뒤의 진동을 줄인다. 사인파 $a\sin\omega t$ 를 **떨림 신호(dither signal)** 라 하고, $J$ 에 같은 사인파를 곱하는 것을 **복조(demodulation)** 라 한다. 직관 절은 $\eta=0$, $a=0.1$, $k=10$ 이다.
 
 # 성질
 

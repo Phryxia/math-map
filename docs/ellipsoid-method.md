@@ -14,7 +14,7 @@
 
 ## 타원체
 
-양의 정부호 대칭행렬 $A$ 와 점 $a$ 에 대해
+양의 정부호(positive definite) 대칭행렬 $A$ 와 점 $a$ 에 대해
 
 $$
 E(A,a)=\lbrace x\in\mathbb R^n:\thinspace (x-a)^{\mathsf T}A^{-1}(x-a)\le 1\rbrace

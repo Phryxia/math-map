@@ -8,7 +8,7 @@
 
 # 직관
 
-$P=\lbrace x\in\mathbb R^n:\lvert x_1\rvert+\dots+\lvert x_n\rvert\le 1\rbrace$ 를 부등식으로 적는다. 절댓값을 풀면 부호 $s\in\lbrace\pm 1\rbrace^n$ 마다 부등식 $s_1x_1+\dots+s_nx_n\le 1$ 이 하나씩 나오고, 이 $2^n$ 개가 모두 [볼록 다면체](convex-polytopes.md)의 극대면이다. $n=3$ 이면 정팔면체의 면 $8$ 개다.
+$P=\lbrace x\in\mathbb R^n:\lvert x_1\rvert+\dots+\lvert x_n\rvert\le 1\rbrace$ 를 부등식으로 적는다. 절댓값을 풀면 부호 $s\in\lbrace\pm 1\rbrace^n$ 마다 부등식 $s_1x_1+\dots+s_nx_n\le 1$ 이 하나씩 나오고, 이 $2^n$ 개가 모두 [볼록 다면체](convex-polytopes.md)의 극대면(facet), 곧 차원이 하나 낮은 면이다. $n=3$ 이면 정팔면체의 면 $8$ 개다.
 
 변수 $y_1,\dots,y_n$ 을 더해 다음 부등식 $2n+1$ 개로 된 집합 $Q\subseteq\mathbb R^{2n}$ 을 만든다.
 

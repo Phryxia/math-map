@@ -2,7 +2,7 @@
 
 # 개요
 
-**Bregman divergence** 는 미분가능한 순볼록 함수 $\varphi$ 에 대해, 점 $x$ 에서의 $\varphi$ 의 값이 점 $y$ 에서 그은 접평면보다 얼마나 위에 있는지로 $x$ 와 $y$ 의 차이를 재는 양 $D_\varphi(x,y)$ 다. 확률을 비교할 때 제곱 차이 $(p-q)^2$ 는 $0.01$ 과 $0.02$ 의 차이를 $0.50$ 과 $0.51$ 의 차이와 같게 재지만, 앞쪽은 확률이 두 배로 바뀐 것이라 더 크게 재야 할 때가 있다. Bregman divergence 는 $\varphi$ 를 바꿔 이런 차이를 정하고, $\varphi$ 를 음의 엔트로피로 두면 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)가 나와 제곱 거리에서 쓰던 Pythagoras 정리와 평균의 최소성을 그대로 쓸 수 있다.
+**Bregman divergence** 는 미분가능한 엄밀히 [볼록](convexity.md)한 함수 $\varphi$ 에 대해, 점 $x$ 에서의 $\varphi$ 의 값이 점 $y$ 에서 그은 접평면보다 얼마나 위에 있는지로 $x$ 와 $y$ 의 차이를 재는 양 $D_\varphi(x,y)$ 다. 확률을 비교할 때 제곱 차이 $(p-q)^2$ 는 $0.01$ 과 $0.02$ 의 차이를 $0.50$ 과 $0.51$ 의 차이와 같게 재지만, 앞쪽은 확률이 두 배로 바뀐 것이라 더 크게 재야 할 때가 있다. Bregman divergence 는 $\varphi$ 를 바꿔 이런 차이를 정하고, $\varphi$ 를 음의 엔트로피로 두면 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)가 나와 제곱 거리에서 쓰던 Pythagoras 정리와 평균의 최소성을 그대로 쓸 수 있다.
 
 # 직관
 
@@ -12,7 +12,7 @@ $\varphi(t)=t\log t$ 로 같은 계산을 한다. $t=1$ 의 접선은 $t-1$ 이�
 
 # 정의
 
-$\Omega\subseteq\mathbb R^n$ 이 볼록 열린집합이고 $\varphi:\Omega\to\mathbb R$ 가 미분가능한 순볼록 함수일 때
+$\Omega\subseteq\mathbb R^n$ 이 볼록 열린집합이고 $\varphi:\Omega\to\mathbb R$ 가 미분가능하고 엄밀히 볼록(strictly convex)한 함수일 때
 
 $$
 D_\varphi(x,y)=\varphi(x)-\varphi(y)-\langle\nabla\varphi(y),\thinspace x-y\rangle

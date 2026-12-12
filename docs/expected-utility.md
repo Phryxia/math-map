@@ -20,7 +20,7 @@ $u$ 가 위로 볼록하게 휘어 있으면 [Jensen 부등식](jensen-inequalit
 
 ## 기대효용 표현
 
-함수 $u:X\to\mathbb R$ 가 있어 모든 복권 $p,q$ 에 대해 다음이 성립하면 $\succeq$ 가 **기대효용 표현(expected utility representation)** 을 갖는다고 하고, $u$ 를 **von Neumann–Morgenstern 효용함수** 라 한다.
+함수 $u:X\to\mathbb R$ 가 있어 모든 복권 $p,q$ 에 대해 다음이 성립하면 $\succeq$ 가 **기대효용 표현(expected utility representation)** 을 갖는다고 하고, $u$ 를 **von Neumann–Morgenstern 효용함수(von Neumann–Morgenstern utility function)** 라 한다.
 
 $$
 p\succeq q\iff\sum_{x\in X}p(x)u(x)\ge\sum_{x\in X}q(x)u(x)

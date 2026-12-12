@@ -39,7 +39,7 @@ $$
 
 ## Choquet 기대효용
 
-$\Omega$ 의 부분집합에 $\lbrack 0,1\rbrack$ 의 값을 주고, $\nu(\varnothing)=0$, $\nu(\Omega)=1$ 이며 포함관계에 대해 단조인 함수 $\nu$ 를 **용량(capacity)** 이라 한다. 더할 수 있다는 조건이 빠진 확률이다. 함수 $g\ge 0$ 의 **Choquet 적분** 은 다음이다.
+$\Omega$ 의 부분집합에 $\lbrack 0,1\rbrack$ 의 값을 주고, $\nu(\varnothing)=0$, $\nu(\Omega)=1$ 이며 포함관계에 대해 단조인 함수 $\nu$ 를 **용량(capacity)** 이라 한다. 더할 수 있다는 조건이 빠진 확률이다. 함수 $g\ge 0$ 의 **Choquet 적분(Choquet integral)** 은 다음이다.
 
 $$
 \int g\thinspace d\nu=\int_0^\infty\nu(\lbrace\omega : g(\omega)\gt t\rbrace)\thinspace dt
