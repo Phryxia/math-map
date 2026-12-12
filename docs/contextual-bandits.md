@@ -42,7 +42,7 @@ $\hat\theta_t$ 는 제곱오차에 $\lambda\Vert\theta\Vert^2$ 를 더한 값을
 
 ## LinUCB
 
-벡터 $x$ 와 양의 정부호 행렬 $V$ 에 대해 $\Vert x\Vert_{V^{-1}}=\sqrt{x^\top V^{-1}x}$ 로 둔다. 신뢰폭 계수 $\beta_t$ 를 정해 두고 회차마다 다음 팔을 고르는 규칙을 **LinUCB(linear upper confidence bound)** 라 한다.[^1]
+벡터 $x$ 와 양의 정부호(positive definite) 행렬 $V$ 에 대해 $\Vert x\Vert_{V^{-1}}=\sqrt{x^\top V^{-1}x}$ 로 둔다. 신뢰폭 계수 $\beta_t$ 를 정해 두고 회차마다 다음 팔을 고르는 규칙을 **LinUCB(linear upper confidence bound)** 라 한다.[^1]
 
 $$
 A_t=\arg\max_a\Bigl(\hat\theta_{t-1}^\top x_{t,a}+\beta_{t-1}\Vert x_{t,a}\Vert_{V_{t-1}^{-1}}\Bigr)

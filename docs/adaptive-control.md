@@ -4,7 +4,7 @@
 
 **적응 제어(adaptive control)** 는 계의 매개변수를 모르는 채로 되먹임 이득을 운전 중에 바꾸어 가며 계를 안정화하거나 목표를 따라가게 하는 방법이다. $\dot x=\theta x+u$ 에서 $\theta$ 를 모르면, $u=-x$ 처럼 이득을 미리 정한 되먹임은 $\theta\ge 1$ 일 때 $x$ 를 $0$ 으로 보내지 못한다.
 
-적응 제어는 $\theta$ 의 추정값을 되먹임에 쓰고, 그 추정값을 갱신하는 규칙을 상태와 추정 오차를 함께 담은 Lyapunov 함수가 줄어들도록 정한다.
+적응 제어는 $\theta$ 의 추정값을 되먹임에 쓰고, 그 추정값을 갱신하는 규칙을 상태와 추정 오차를 함께 담은 [Lyapunov 안정성](lyapunov-stability.md)의 Lyapunov 함수가 줄어들도록 정한다.
 
 # 직관
 
@@ -40,7 +40,7 @@ $F(x)$ 는 알려진 $n\times p$ 행렬이고 **회귀 행렬(regressor)** 이�
 
 $\theta$ 를 알 때의 되먹임 $u=k(x,\theta)$ 에 추정값 $\hat\theta$ 를 넣은 $u=k(x,\hat\theta)$ 를 **확실성 등가(certainty equivalence)** 되먹임이라 한다. $\hat\theta$ 의 미분방정식 $\dot{\hat\theta}=\tau(x,\hat\theta)$ 를 **갱신 규칙(update law)** 이라 한다.
 
-$V\_0(x)$ 가 $\theta$ 를 알 때의 Lyapunov 함수이고 $\nabla V\_0\cdot(f+F\theta+gk(x,\theta))\le-W(x)$ 이면, 다음 갱신 규칙이 표준 꼴이다. $\Gamma$ 는 양의 정부호 대칭 행렬로 정하는 갱신 이득이다.
+$V\_0(x)$ 가 $\theta$ 를 알 때의 Lyapunov 함수이고 $\nabla V\_0\cdot(f+F\theta+gk(x,\theta))\le-W(x)$ 이면, 다음 갱신 규칙이 표준 꼴이다. $\Gamma$ 는 양의 정부호(positive definite) 대칭 행렬로 정하는 갱신 이득이다.
 
 $$
 \dot{\hat\theta}=\Gamma F(x)^{\mathsf T}\nabla V\_0(x)
@@ -64,7 +64,7 @@ $$
 V=V\_0(x)+\frac12(\hat\theta-\theta)^{\mathsf T}\Gamma^{-1}(\hat\theta-\theta)
 $$
 
-$V$ 가 $(x,\hat\theta)$ 에 대해 방사적으로 비유계이므로 해는 유계이다. 계가 시간에 의존하지 않으면 [Lyapunov 안정성](lyapunov-stability.md)의 LaSalle 불변 원리로 해가 $\lbrace W=0\rbrace$ 안의 불변집합으로 가고, $W$ 가 양의 정부호이면 $x\to 0$ 이다. 목표 궤적을 따라가는 문제처럼 시간에 의존하면 [Barbalat 보조정리](barbalat-lemma.md)로 $W(x(t))\to 0$ 을 얻는다.
+$V$ 가 $(x,\hat\theta)$ 에 대해 방사적으로 비유계이므로 해는 유계이다. 계가 시간에 의존하지 않으면 Lyapunov 안정성의 LaSalle 불변 원리로 해가 $\lbrace W=0\rbrace$ 안의 불변집합으로 가고, $W$ 가 양의 정부호이면 $x\to 0$ 이다. 목표 궤적을 따라가는 문제처럼 시간에 의존하면 [Barbalat 보조정리](barbalat-lemma.md)로 $W(x(t))\to 0$ 을 얻는다.
 
 ## 매개변수의 수렴과 지속 여기
 

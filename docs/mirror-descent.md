@@ -18,7 +18,7 @@ $\eta=\log 2$ 로 두면 배율이 $2^{-c_i}=(1,\thinspace 1/2,\thinspace 1/4)$ 
 
 # 정의
 
-$C\subseteq\mathbb R^n$ 이 닫힌 볼록집합이고 $f$ 가 $C$ 위의 볼록 함수라 하자. $\psi$ 가 $C$ 를 포함하는 볼록 열린집합에서 미분가능하고 순볼록인 함수이고, $D_\psi$ 가 $\psi$ 의 [Bregman divergence](bregman-divergence.md)라 하자. $g_k$ 가 $x_k$ 에서 $f$ 의 [부분미분](subdifferential.md)의 원소일 때 **거울 하강법** 은 다음 반복이다.
+$C\subseteq\mathbb R^n$ 이 닫힌 볼록집합이고 $f$ 가 $C$ 위의 볼록 함수라 하자. $\psi$ 가 $C$ 를 포함하는 볼록 열린집합에서 미분가능하고 엄밀히 볼록(strictly convex)한 함수이고, $D_\psi$ 가 $\psi$ 의 [Bregman divergence](bregman-divergence.md)라 하자. $g_k$ 가 $x_k$ 에서 $f$ 의 [부분미분](subdifferential.md)의 원소일 때 **거울 하강법** 은 다음 반복이다.
 
 $$
 x_{k+1}=\mathop{\mathrm{arg\thinspace min}}\_{x\in C}\Bigl(\eta\langle g_k,x\rangle+D_\psi(x,x_k)\Bigr)

@@ -2,7 +2,7 @@
 
 # 개요
 
-**역진 설계(backstepping)** 는 입력이 적분기 여러 개를 거쳐 상태에 닿는 비선형 계의 안정화 제어기를, 입력에서 가장 먼 식부터 한 단계씩 거슬러 오며 만드는 방법이다. 계 $\dot x\_1=x\_1^2+x\_2$, $\dot x\_2=u$ 에서 입력 $u$ 는 $x\_2$ 를 바꿀 뿐이고 $x\_1$ 의 식에는 $x\_2$ 를 거쳐서만 들어간다. 이 경우 $u$ 를 바로 정하는 공식이 눈에 보이지 않는다.
+**역진 설계(backstepping)** 는 입력이 적분기 여러 개를 거쳐 상태에 전해지는 비선형 계의 안정화 제어기를, 입력에서 가장 먼 식부터 한 단계씩 거슬러 오며 만드는 방법이다. 계 $\dot x\_1=x\_1^2+x\_2$, $\dot x\_2=u$ 에서 입력 $u$ 는 $x\_2$ 를 바꿀 뿐이고 $x\_1$ 의 식에는 $x\_2$ 를 거쳐서만 들어간다. 이 경우 $u$ 를 바로 정하는 공식이 눈에 보이지 않는다.
 
 역진 설계는 먼저 $x\_2$ 를 입력으로 보고 $x\_1$ 을 안정화하는 값을 정한 뒤, 실제 $x\_2$ 가 그 값을 따라가도록 $u$ 를 정한다. 단계마다 [Lyapunov 안정성](lyapunov-stability.md)의 Lyapunov 함수에 제곱항 하나를 더해 닫힌 계의 Lyapunov 함수를 함께 만든다.
 
@@ -34,13 +34,13 @@ $$
 
 ## 제어 Lyapunov 함수
 
-계 $\dot x=f(x)+g(x)u$ 에 대해 양의 정부호이고 방사적으로 비유계인 매끄러운 함수 $V$ 가 모든 $x\ne 0$ 에서 다음을 만족하면 **제어 Lyapunov 함수(control Lyapunov function)** 라 한다.
+계 $\dot x=f(x)+g(x)u$ 에 대해 양의 정부호(positive definite)이고 방사적으로 비유계(radially unbounded)인 매끄러운 함수 $V$ 가 모든 $x\ne 0$ 에서 다음을 만족하면 **제어 Lyapunov 함수(control Lyapunov function)** 라 한다.
 
 $$
 \inf\_u\nabla V(x)\cdot\bigl(f(x)+g(x)u\bigr)\lt 0
 $$
 
-직관 절의 $V=x\_1^2/2+z^2/2$ 는 개요의 계의 제어 Lyapunov 함수다. Artstein 과 Sontag 은 제어 Lyapunov 함수가 있으면 원점을 대역 점근 안정하게 하는 되먹임이 원점 밖에서 매끄럽게 존재함을 보였다[^1]. 그 되먹임을 $V$ 의 미분값으로 적은 식이 [Sontag 공식](sontag-formula.md)이다.
+직관 절의 $V=x\_1^2/2+z^2/2$ 는 개요의 계의 제어 Lyapunov 함수다. Artstein 과 Sontag 은 제어 Lyapunov 함수가 있으면 원점을 대역 점근 안정(globally asymptotically stable)하게 하는 되먹임이 원점 밖에서 매끄럽게 존재함을 보였다[^1]. 그 되먹임을 $V$ 의 미분값으로 적은 식이 [Sontag 공식](sontag-formula.md)이다.
 
 ## 엄격 되먹임 꼴
 

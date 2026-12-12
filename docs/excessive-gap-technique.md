@@ -26,7 +26,7 @@ $f_\mu$ 는 $f$ 보다 작고 그 차이는 $\mu\log 3\approx 0.11$ 이하이며
 
 ## 매끄러운 근사
 
-$X$, $Y$ 는 콤팩트 볼록집합이고, 문제는 $\min_{x\in X}\max_{y\in Y}x^\top Ay$ 다. $d_Y$ 는 $Y$ 위에서 $0$ 이상이고 강볼록도 $\sigma_Y$ 인 함수이며, $D_Y=\max_Yd_Y$ 다. 이런 함수를 **근접 함수(prox function)** 라 한다. 다음을 $f$ 의 매끄러운 근사라 한다.
+$X$, $Y$ 는 콤팩트 볼록집합이고, 문제는 $\min_{x\in X}\max_{y\in Y}x^\top Ay$ 다. $d_Y$ 는 $Y$ 위에서 $0$ 이상이고 상수 $\sigma_Y$ 로 강볼록(strongly convex)한 함수이며, $D_Y=\max_Yd_Y$ 다. 이런 함수를 **근접 함수(prox function)** 라 한다. 다음을 $f$ 의 매끄러운 근사라 한다.
 
 $$
 f_\mu(x)=\max_{y\in Y}\bigl(x^\top Ay-\mu d_Y(y)\bigr)

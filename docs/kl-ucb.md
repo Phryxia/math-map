@@ -2,7 +2,7 @@
 
 # 개요
 
-**KL-UCB(Kullback–Leibler upper confidence bound)** 는 결과를 모르는 선택지 여럿 가운데 하나를 되풀이해 고를 때, 각 선택지의 평균이 가능한 범위의 위쪽 끝을 KL 발산으로 재고 그 값이 가장 큰 선택지를 고르는 규칙이다. 동전을 $40$ 번 던져 앞면이 $4$ 번 나왔으면 앞면 확률이 $0.58$ 일 리는 거의 없는데, [다중 슬롯머신](multi-armed-bandits.md)의 UCB 규칙은 이 동전의 위쪽 끝을 $0.58$ 로 잡아 쓸데없이 더 던진다. KL-UCB 는 앞면 확률이 $q$ 인 동전에서 지금의 결과가 나올 가능성으로 위쪽 끝을 정해 이 동전의 끝을 $0.30$ 으로 잡고, 그만큼 덜 던진다.
+**KL-UCB(Kullback–Leibler upper confidence bound)** 는 결과를 모르는 선택지 여럿 가운데 하나를 되풀이해 고를 때, 각 선택지의 평균이 가능한 범위의 위쪽 끝을 [KL divergence](kl-divergence.md)로 재고 그 값이 가장 큰 선택지를 고르는 규칙이다. 동전을 $40$ 번 던져 앞면이 $4$ 번 나왔으면 앞면 확률이 $0.58$ 일 리는 거의 없는데, [다중 슬롯머신](multi-armed-bandits.md)의 UCB 규칙은 이 동전의 위쪽 끝을 $0.58$ 로 잡아 쓸데없이 더 던진다. KL-UCB 는 앞면 확률이 $q$ 인 동전에서 지금의 결과가 나올 가능성으로 위쪽 끝을 정해 이 동전의 끝을 $0.30$ 으로 잡고, 그만큼 덜 던진다.
 
 # 직관
 
@@ -10,13 +10,13 @@ $100$ 번째 회차에 동전 A 는 $40$ 번 던져 앞면 $4$ 번, 동전 B 는
 
 앞면 확률이 $0.58$ 인 동전을 $40$ 번 던지면 앞면 수의 평균이 $23$ 이고 표준편차가 $3$ 남짓이라, 앞면이 $4$ 번 이하로 나오는 일은 거의 없다. 앞면 확률이 $0$ 근처인 동전은 결과가 덜 흩어지므로, 비율이 $0.1$ 이면 참값이 $0.1$ 에서 멀리 있을 수 없다. 더하는 폭은 비율이 $0$ 이나 $1$ 에 가까울수록 좁아야 한다.
 
-앞면 확률이 $q$ 일 때 비율 $\hat\mu$ 가 나올 가능성은 $e^{-N\mathrm{kl}(\hat\mu,q)}$ 규모다. 여기서 $\mathrm{kl}$ 은 두 Bernoulli 분포의 [KL divergence](kl-divergence.md)이다. 이 가능성이 $1/t$ 이상인 $q$ 가운데 가장 큰 것을 위쪽 끝으로 쓰면 A 는 $0.30$, B 는 $0.73$ 이다. A 는 UCB 규칙에서보다 훨씬 낮은 값을 받아 덜 뽑힌다.
+앞면 확률이 $q$ 일 때 비율 $\hat\mu$ 가 나올 가능성은 $e^{-N\mathrm{kl}(\hat\mu,q)}$ 규모다. 여기서 $\mathrm{kl}$ 은 두 Bernoulli 분포의 KL divergence 이다. 이 가능성이 $1/t$ 이상인 $q$ 가운데 가장 큰 것을 위쪽 끝으로 쓰면 A 는 $0.30$, B 는 $0.73$ 이다. A 는 UCB 규칙에서보다 훨씬 낮은 값을 받아 덜 뽑힌다.
 
 # 정의
 
-## Bernoulli KL 발산
+## Bernoulli KL divergence
 
-$p,q\in\lbrack 0,1\rbrack$ 에 대해 다음을 앞면 확률이 $p$, $q$ 인 Bernoulli 분포 사이의 KL 발산이라 한다.
+$p,q\in\lbrack 0,1\rbrack$ 에 대해 다음을 앞면 확률이 $p$, $q$ 인 Bernoulli 분포 사이의 KL divergence 라 한다.
 
 $$
 \mathrm{kl}(p,q)=p\log\frac pq+(1-p)\log\frac{1-p}{1-q}
@@ -80,12 +80,12 @@ $$
 
 ## 지수족으로의 확장
 
-보상이 한 매개변수 지수족(정규분포, 지수분포, [Poisson 분포](poisson-distribution.md))을 따르면 $\mathrm{kl}$ 을 그 족의 두 분포 사이의 KL 발산으로 바꾼 지표가 같은 한계를 준다.[^2] 분산이 $\sigma^2$ 로 알려진 정규분포에서는 $\mathrm{kl}(p,q)=(p-q)^2/(2\sigma^2)$ 이라 지표가 UCB 꼴의 $\hat\mu+\sigma\sqrt{2L/N}$ 이 된다.
+보상이 한 매개변수 지수족(정규분포, 지수분포, [Poisson 분포](poisson-distribution.md))을 따르면 $\mathrm{kl}$ 을 그 족의 두 분포 사이의 KL divergence 로 바꾼 지표가 같은 한계를 준다.[^2] 분산이 $\sigma^2$ 로 알려진 정규분포에서는 $\mathrm{kl}(p,q)=(p-q)^2/(2\sigma^2)$ 이라 지표가 UCB 꼴의 $\hat\mu+\sigma\sqrt{2L/N}$ 이 된다.
 
 # 활용
 
 - **클릭률 실험.** 광고나 추천 항목의 클릭률은 대개 $0.01$ 규모라 Hoeffding 폭이 클릭률보다 훨씬 크다. KL-UCB 는 이런 작은 확률에서 폭을 좁혀 클릭률이 낮은 항목을 덜 보인다.
-- **[최선 팔 식별](best-arm-identification.md).** 멈춤 규칙과 제거 규칙의 신뢰구간을 Hoeffding 대신 KL 발산으로 만들면 필요한 표본 수가 Kaufmann–Cappé–Garivier 하한의 $T^\ast(\mu)$ 에 가까워진다.
+- **[최선 팔 식별](best-arm-identification.md).** 멈춤 규칙과 제거 규칙의 신뢰구간을 Hoeffding 대신 KL divergence 로 만들면 필요한 표본 수가 Kaufmann–Cappé–Garivier 하한의 $T^\ast(\mu)$ 에 가까워진다.
 - **몬테카를로 트리 탐색.** 승패가 $0$ 과 $1$ 인 게임에서 노드의 승률 지표를 KL-UCB 로 바꿔 쓴다.
 
 [^1]: A. Garivier, O. Cappé, "The KL-UCB algorithm for bounded stochastic bandits and beyond", Proceedings of the 24th Annual Conference on Learning Theory (2011), 359–376.

@@ -30,7 +30,7 @@ $$
 (u_1-d_1)(u_2-d_2)
 $$
 
-이 곱을 Nash 곱(Nash product)이라 한다. $S$ 가 볼록이고 $\log(u_1-d_1)+\log(u_2-d_2)$ 가 순오목이므로 최대점은 하나다.
+이 곱을 Nash 곱(Nash product)이라 한다. $S$ 가 볼록이고 $\log(u_1-d_1)+\log(u_2-d_2)$ 가 엄밀히 오목(strictly concave)하므로 최대점은 하나다.
 
 # 성질
 

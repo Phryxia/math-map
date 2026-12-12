@@ -20,7 +20,7 @@ $w$ 로 미분해 $0$ 으로 두면 $0.08w-0.18(1-w)=0$ 이고 $w=9/13\approx 0.
 
 ## 최소 분산 문제
 
-자산 $n$ 개의 수익률 벡터의 기댓값이 $\mu\in\mathbb R^n$, 공분산행렬이 양의 정부호 $\Sigma$ 다. 비중 벡터 $w\in\mathbb R^n$ 의 수익률은 기댓값 $\mu^{\mathsf T}w$, 분산 $w^{\mathsf T}\Sigma w$ 를 갖는다. 목표 기대수익 $r$ 에 대해
+자산 $n$ 개의 수익률 벡터의 기댓값이 $\mu\in\mathbb R^n$, 공분산행렬이 양의 정부호(positive definite) $\Sigma$ 다. 비중 벡터 $w\in\mathbb R^n$ 의 수익률은 기댓값 $\mu^{\mathsf T}w$, 분산 $w^{\mathsf T}\Sigma w$ 를 갖는다. 목표 기대수익 $r$ 에 대해
 
 $$
 \min_w\ w^{\mathsf T}\Sigma w\qquad\text{subject to}\qquad \mathbf 1^{\mathsf T}w=1,\qquad \mu^{\mathsf T}w=r

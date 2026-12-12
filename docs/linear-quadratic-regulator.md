@@ -20,7 +20,7 @@ $K=1$ 로 한 번에 원점에 보내면 $2x_0^2$ 이고 $K=1/2$ 이면 $\tfrac5
 
 ## 유한 구간 문제
 
-$A$ 는 $n\times n$, $B$ 는 $n\times p$ 행렬이고 $x\_{k+1}=Ax_k+Bu_k$ 다. $W$ 는 양의 준정부호, $V$ 는 양의 정부호 대칭행렬이고 $G$ 는 양의 준정부호다. 처음 상태 $x_0$ 에서
+$A$ 는 $n\times n$, $B$ 는 $n\times p$ 행렬이고 $x\_{k+1}=Ax_k+Bu_k$ 다. $W$ 는 양의 준정부호(positive semidefinite), $V$ 는 양의 정부호(positive definite) 대칭행렬이고 $G$ 는 양의 준정부호다. 처음 상태 $x_0$ 에서
 
 $$
 J=\sum\_{k=0}^{T-1}\bigl(x_k^{\mathsf T}Wx_k+u_k^{\mathsf T}Vu_k\bigr)+x_T^{\mathsf T}Gx_T
@@ -58,7 +58,7 @@ $$
 
 ## 무한 구간과 대수 Riccati 방정식
 
-$(A,B)$ 가 [가제어](controllability.md)이고 $W=D^{\mathsf T}D$ 로 쓸 때 $(A,D)$ 가 가관측이면, $T\to\infty$ 에서 $S_k$ 는 다음 [대수 Riccati 방정식](algebraic-riccati-equation.md)(algebraic Riccati equation)의 유일한 양의 준정부호 해 $S$ 로 수렴한다.[^1]
+$(A,B)$ 가 [가제어](controllability.md)이고 $W=D^{\mathsf T}D$ 로 쓸 때 $(A,D)$ 가 가관측(observable)이면, $T\to\infty$ 에서 $S_k$ 는 다음 [대수 Riccati 방정식](algebraic-riccati-equation.md)(algebraic Riccati equation)의 유일한 양의 준정부호 해 $S$ 로 수렴한다.[^1]
 
 $$
 S=A^{\mathsf T}SA-A^{\mathsf T}SB\bigl(B^{\mathsf T}SB+V\bigr)^{-1}B^{\mathsf T}SA+W

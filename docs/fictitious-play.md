@@ -31,7 +31,7 @@ $a_{t+1}$ 은 B 의 빈도에 대한 최적반응이다. 그래서 이것은 보
 
 ## 가상 플레이
 
-두 참가자의 유한 게임에서 A 의 이득 행렬을 $P$, B 의 이득 행렬을 $Q$ 라 하고, 혼합전략의 집합을 단체 $\Delta_A$, $\Delta_B$ 로 쓴다. B 의 혼합전략 $y$ 에 대한 A 의 최적반응 집합은 다음이다.
+두 참가자의 유한 게임에서 A 의 이득 행렬을 $P$, B 의 이득 행렬을 $Q$ 라 하고, 혼합전략의 집합을 단체(simplex) $\Delta_A$, $\Delta_B$ 로 쓴다. B 의 혼합전략 $y$ 에 대한 A 의 최적반응 집합은 다음이다.
 
 $$R_A(y)=\mathop{\mathrm{arg\thinspace max}}\_{x\in\Delta_A}x^{\top}Py$$
 
@@ -43,7 +43,7 @@ $R_B(x)$ 도 같은 꼴로 $x^{\top}Qy$ 를 $y$ 에 대해 최대로 하는 집�
 
 다음 미분 포함(differential inclusion)을 **최적반응 동역학(best response dynamics)** 이라 한다.
 
-$$\dot x\inR_A(y)-x,\qquad\dot y\inR_B(x)-y$$
+$$\dot x\in R_A(y)-x,\qquad\dot y\in R_B(x)-y$$
 
 최적반응이 둘 이상일 수 있으므로 우변이 집합이다. 동전 맞추기에서는 $y$ 의 앞 확률이 $1/2$ 보다 크면 $R_A(y)$ 가 앞 하나이고 $1/2$ 이면 $\Delta_A$ 전체다. 해는 [Filippov 해](filippov-solutions.md)처럼 거의 모든 시각에서 우변의 집합에 속하는 절대연속 경로로 정한다.
 

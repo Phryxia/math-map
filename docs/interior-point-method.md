@@ -14,7 +14,7 @@ $$
 t\thinspace c^{\mathsf T}x-\sum_{i=1}^n\log x_i
 $$
 
-의 최소점은 제약을 쓰지 않아도 반드시 내부에 있고, 등식 제약만 남아 [Newton 법](newton-method.md)으로 풀린다. $t$ 를 키우면 첫 항이 커져 최소점이 참 최적해로 다가간다. 경계가 보이지 않는 영역 안쪽을 따라 최적해로 가는 이 자취가 중심 경로다.
+의 최소점은 제약을 쓰지 않아도 반드시 내부에 있고, 등식 제약만 남아 [Newton 법](newton-method.md)으로 풀린다. $t$ 를 키우면 첫 항이 커져 최소점이 참 최적해로 다가간다. 최소점은 경계에 닿지 않고 영역 안쪽을 따라 최적해로 가는데, 이 자취가 중심 경로다.
 
 # 정의
 
@@ -26,7 +26,7 @@ $$
 \min f_0(x)\quad \text{subject to}\quad f_i(x)\le 0\thinspace (i=1,\dots,m),\thinspace Ax=b
 $$
 
-에서 각 $f_i$ 가 볼록이라 하자. **로그 장벽(logarithmic barrier)** 은 실행가능 영역의 내부에서 정의된 다음 함수다.
+에서 각 $f_i$ 가 볼록이라 하자. **로그 장벽(logarithmic barrier)** 은 실행가능 영역(feasible region)의 내부에서 정의된 다음 함수다.
 
 $$
 \phi(x)=-\sum_{i=1}^m\log\bigl(-f_i(x)\bigr)
