@@ -98,6 +98,10 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 
 ## 더 알아보기
 
+### 이산 시간
+
+- [이항 옵션 가격 모형](binomial-options-pricing-model.md)
+
 ### 행사 시각
 
 - [미국형 옵션](american-options.md)

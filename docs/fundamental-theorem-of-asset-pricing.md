@@ -72,7 +72,7 @@ $$
 
 # 활용
 
-- 파생상품 가격. 완비 시장에서 파생상품의 가격은 그 보수의 위험 중립 기댓값을 할인한 값이다. [미국형 옵션](american-options.md) 문서의 이항모형 계산이 이 공식을 기간마다 쓴 것이다.
+- 파생상품 가격. 완비 시장에서 파생상품의 가격은 그 보수의 위험 중립 기댓값을 할인한 값이다. [미국형 옵션](american-options.md) 문서의 [이항모형](binomial-options-pricing-model.md) 계산이 이 공식을 기간마다 쓴 것이다.
 - 연속 시간 가격 결정. [Black–Scholes 방정식](black-scholes-equation.md)의 위험 중립 측도는 할인한 주가를 Martingale 로 만드는 측도이고, 이 정리의 연속 시간 판본이 그 존재와 차익 거래 없음을 잇는다.
 - 가격의 범위. 완비가 아닌 시장에서 보수 $x$ 인 새 자산의 가격은 $\psi^{\mathsf T}x$ 가 상태 가격 벡터 $\psi$ 전체에 걸쳐 갖는 값의 범위 안에 있어야 차익 거래가 생기지 않는다. 범위의 양 끝은 [선형계획법](linear-programming.md) 문제 두 개의 최적값이다.
 
@@ -90,6 +90,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [이항 옵션 가격 모형](binomial-options-pricing-model.md)
 
 #optimization #probability #linear_algebra
