@@ -18,10 +18,20 @@ $$
 
 이 하한은 변의 개수에 대해 선형이어서 $\vert E\vert=4\vert V\vert$ 일 때 교차가 $\vert V\vert$ 개 이상이라는 것만 나온다. 그래프 전체에 부등식을 한 번만 썼으므로, 각 정점을 확률 $p$ 로 독립으로 남겨 만든 부분그래프마다 같은 부등식을 쓰고 기댓값을 비교한다. 남은 정점은 기댓값 $p\vert V\vert$ 개, 변은 두 끝점이 모두 남아야 하므로 $p^2\vert E\vert$ 개, 원래 그림에서 물려받은 교차는 네 끝점이 모두 남아야 하므로 $p^4c$ 개다. 부분그래프에서는 $+6$ 을 버린 $c\ge\vert E\vert-3\vert V\vert$ 를 쓰고, $p=4\vert V\vert/\vert E\vert$ 로 잡으면 하한이 세제곱으로 커진다.
 
+기댓값끼리 비교하면 다음이 나온다.
+
 $$
-p^4c\ge p^2\vert E\vert-3p\vert V\vert,
-\qquad
-p=\frac{4\vert V\vert}{\vert E\vert}\ \Rightarrow\ c\ge\frac{\vert E\vert}{p^2}-\frac{3\vert V\vert}{p^3}=\frac{\vert E\vert^3}{16\vert V\vert^2}-\frac{3\vert E\vert^3}{64\vert V\vert^2}=\frac{\vert E\vert^3}{64\vert V\vert^2}
+p^4c\ge p^2\vert E\vert-3p\vert V\vert
+$$
+
+양변을 $p^4$ 로 나누고 $p=4\vert V\vert/\vert E\vert$ 를 넣으면 다음과 같다.
+
+$$
+\begin{aligned}
+c&\ge\frac{\vert E\vert}{p^2}-\frac{3\vert V\vert}{p^3}\cr
+&=\frac{\vert E\vert^3}{16\vert V\vert^2}-\frac{3\vert E\vert^3}{64\vert V\vert^2}\cr
+&=\frac{\vert E\vert^3}{64\vert V\vert^2}
+\end{aligned}
 $$
 
 # 정의
