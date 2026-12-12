@@ -52,7 +52,7 @@ $$
 
 ## 켤레류를 쓴 계산
 
-$x\mapsto h\cdot x$ 가 두 고정점 집합 사이의 전단사이므로 $g$ 와 $hgh^{-1}$ 의 고정점 개수가 같다. 따라서 합을 [켤레류](conjugacy-classes.md) 단위로 묶을 수 있다.
+$g\cdot x=x$ 이면 $(hgh^{-1})\cdot(h\cdot x)=h\cdot x$ 이므로 $x\mapsto h\cdot x$ 는 $\mathrm{Fix}(g)$ 에서 $\mathrm{Fix}(hgh^{-1})$ 로 가는 전단사다. 역사상은 $y\mapsto h^{-1}\cdot y$ 이다. 따라서 $g$ 와 $hgh^{-1}$ 의 고정점 개수가 같다. 따라서 합을 [켤레류](conjugacy-classes.md) 단위로 묶을 수 있다.
 
 $$
 \lvert X/G\rvert=\frac1{\lvert G\rvert}\sum_{i}\lvert C_i\rvert\cdot\lvert\mathrm{Fix}(g_i)\rvert
