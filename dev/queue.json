@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-11T21:01:01.524Z",
-  "nextSeq": 3787,
+  "savedAt": "2026-12-12T01:02:13.706Z",
+  "nextSeq": 3792,
   "items": [
     {
       "id": "ca47a1a3",
@@ -4276,28 +4276,20 @@
       "seq": 3781
     },
     {
-      "id": "0368cb3d",
-      "title": "Bruhat–Tits 건물 (아핀 건물)",
+      "id": "812d68ae",
+      "title": "확률적 국소 변동성 모형",
       "priority": 10,
-      "note": "group_theory number_theory. 부모 tits-buildings, cat0-spaces. tits-buildings 의 Bruhat–Tits 나무 절을 넘는 내용: 국소체 위 환원군의 아핀 건물, 격자 노름으로 본 PGL_n 의 건물, 포물 부분군과 Iwahori 부분군, 극대 콤팩트 부분군의 분류. 2026-12-11 에 제목으로 없음을 확인했다.",
-      "createdAt": "2026-12-11T17:00:52.054Z",
-      "seq": 3782
+      "note": "#probability. 문서 없음(2026-12-12 선확인: 제목, 원어 stochastic local volatility). local-volatility 활용 절이 이름만 쓴다. 부모 후보 local-volatility 와 heston-model. 지렛대 함수 L(t,S), Gyöngy 조건 L^2 E[v|S]=sigma_loc^2, 입자 방법으로 하는 보정.",
+      "createdAt": "2026-12-12T00:58:15.111Z",
+      "seq": 3789
     },
     {
-      "id": "ed8843a5",
-      "title": "GARCH 모형",
+      "id": "94853fc4",
+      "title": "LIBOR 시장 모형",
       "priority": 10,
-      "note": "#statistics. 문서 없음(2026-12-11 선확인: 제목, 헤딩, 원어 셋 다 없음). stochastic-volatility 활용 절이 원어와 함께 이름만 쓴다. 부모 후보 autoregressive-models 와 arma-models. 오늘 분산을 어제 관측의 제곱과 어제 분산의 일차결합으로 두는 모형, 정상성 조건 alpha+beta<1, 닫힌 꼴 가능도, 확률적 변동성 모형과의 대비.",
-      "createdAt": "2026-12-11T21:00:52.990Z",
-      "seq": 3785
-    },
-    {
-      "id": "61e75be8",
-      "title": "Heston 모형",
-      "priority": 10,
-      "note": "#probability #statistics. 문서 없음(2026-12-11 선확인). stochastic-volatility 활용 절이 원어와 함께 이름만 쓴다. 부모 후보 stochastic-volatility 와 stochastic-differential-equations(또는 Black-Scholes 쪽 문서가 있으면 그것). 분산이 CIR 과정을 따르는 확률적 변동성, 특성함수의 닫힌 꼴과 Fourier 방법의 옵션 가격, Feller 조건.",
-      "createdAt": "2026-12-11T21:00:53.084Z",
-      "seq": 3786
+      "note": "#probability. 문서 없음(2026-12-12 선확인: LIBOR, market model 로 찾음). 부모 후보 black-formula. 이산 선도금리가 각자의 선도 측도에서 로그정규인 모형, 캡렛의 Black 공식과의 일치, 측도 변환으로 생기는 표류, Brace-Gatarek-Musiela 1997.",
+      "createdAt": "2026-12-12T00:58:15.243Z",
+      "seq": 3791
     },
     {
       "id": "dfb3e493",
