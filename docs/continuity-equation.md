@@ -26,7 +26,7 @@ $$
 \rho_t+\nabla\cdot(\rho v)=0
 $$
 
-오른쪽에 원천 $\sigma(x,t)$ 를 두면 단위 시간 단위 부피당 $\sigma$ 만큼 생기는 경우다. 직관 절의 예는 $n=1$, $v=x$, $\sigma=0$ 이다.
+오른쪽에 원천 $\sigma(x,t)$ 를 둔 $\rho_t+\nabla\cdot(\rho v)=\sigma$ 는 단위 시간 단위 부피당 $\sigma$ 만큼 생기는 경우다. 직관 절의 예는 $n=1$, $v=x$, $\sigma=0$ 이다.
 
 ## 적분꼴
 
@@ -54,7 +54,13 @@ $$
 
 작은 덩어리가 차지하는 부피가 $\det D\Phi_t$ 배가 되므로 밀도는 그만큼 줄어든다. 직관 절에서는 $\Phi_t(x_0)=x_0e^t$, $\det D\Phi_t=e^t$ 이고 밀도가 $e^{-t}$ 배다. 측도로 쓰면 시각 $t$ 의 분포는 처음 분포를 $\Phi_t$ 로 옮긴 [상측도](pushforward-measure.md)다.
 
-증명의 요지는 Liouville 공식(Liouville's formula)이다. $J(t)=\det D\Phi_t(x_0)$ 은 $J'(t)=(\nabla\cdot v)(\Phi_t(x_0),t)\thinspace J(t)$ 를 만족하고, 이것을 특성곡선 위의 $\rho$ 의 식과 곱하면 $\rho J$ 의 미분이 $0$ 이다.
+증명의 요지는 Liouville 공식(Liouville's formula)이다. 특성곡선 위의 두 양 $J(t)=\det D\Phi_t(x_0)$ 과 $r(t)=\rho(\Phi_t(x_0),t)$ 를 본다. Liouville 공식으로 $J$ 는 $J'=(\nabla\cdot v)J$ 를 만족한다. 아래 절의 식 $\rho_t+v\cdot\nabla\rho=-\rho\thinspace\nabla\cdot v$ 의 왼쪽이 $r'$ 이므로 $r'=-(\nabla\cdot v)r$ 이다. 두 식을 곱의 미분에 넣는다.
+
+$$
+(rJ)'=r'J+rJ'=-(\nabla\cdot v)rJ+(\nabla\cdot v)rJ=0
+$$
+
+$t=0$ 에서 $J=1$ 이므로 $rJ$ 는 늘 $\rho_0(x_0)$ 이다.
 
 ## 수송 방정식과의 관계
 

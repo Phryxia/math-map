@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (246/333). 다음 문서: 247 continuity-equation. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (256/333). 다음 문서: 257 kepler-equation. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -254,6 +254,16 @@
 | transfer-functions | 직렬 연결의 계산을 채우고, 정현파 정상 응답의 유수 계산을 식으로 적었다 |
 | transport-equation | 둘째 예의 처음 값을 따로 밝히고, 약한 꼴의 시험함수 조건과 유도를 적었다 |
 | burgers-equation | 희박파 예의 처음 값과 범위를 밝히고, Cole–Hopf 변환의 유도를 두 단계로 적었다 |
+| continuity-equation | 원천이 있는 식을 적고, Liouville 정리 증명을 궤적 위 밀도와 Jacobi 행렬식의 곱이 일정하다는 계산으로 풀었다 |
+| euler-equations-fluid | 전체 에너지 E 가 운동 에너지와 내부 에너지의 합임을 밝혔다 |
+| trigonometric-functions | tan 의 도함수와 arctan 의 도함수를 유도하고 등비급수를 블록으로 뺐다 |
+| basel-problem | sin nθ 의 이항 전개를 적고, cot² 값들이 서로 달라 근 전부인 까닭을 밝혔다 |
+| harmonic-oscillator | 에너지 보존을 E 의 미분 계산으로 보였다 |
+| leibniz-pi-formula | 나머지 적분과 그 상계를 블록으로 적고, Machin 공식의 편각 계산을 실제 곱으로 보였다 |
+| catalan-constant | G 가 π 로 적히는지 모른다는 것, 지표와 L 함수의 정의, 치환과 부분적분 단계를 적었다 |
+| polar-coordinates | 심장형 넓이의 세 항, 길이 공식의 미분 계산, Jacobi 행렬식을 적었다 |
+| kepler-laws | z'' 의 두 단계 미분과 Binet 방정식의 연쇄법칙 단계를 적었다 |
+| bertrand-orbit-theorem | β² 를 얻는 J' 계산과, 닫히려면 β 가 유리수여야 하는 까닭을 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

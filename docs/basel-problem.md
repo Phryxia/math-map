@@ -36,13 +36,19 @@ $$
 
 ## 유한 개의 근으로 하는 증명
 
-$n=2m+1$ 이라 한다. [복소수](complex-numbers.md)의 de Moivre 공식 $(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta$ 의 허수부를 $\sin^n\theta$ 로 나누면 다음이 나온다.
+$n=2m+1$ 이라 한다. [복소수](complex-numbers.md)의 de Moivre 공식 $(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta$ 의 좌변을 이항정리로 펼치면, 허수부는 $i\sin\theta$ 가 홀수 번 곱해진 항들이다. $(i\sin\theta)^{2j+1}=i(-1)^j\sin^{2j+1}\theta$ 이므로 다음이 성립한다.
+
+$$
+\sin n\theta=\sum_{j=0}^{m}(-1)^j\binom{n}{2j+1}\cos^{n-2j-1}\theta\thinspace\sin^{2j+1}\theta
+$$
+
+양변을 $\sin^n\theta$ 로 나누면 다음이 나온다.
 
 $$
 \frac{\sin n\theta}{\sin^n\theta}=\sum_{j=0}^{m}(-1)^j\binom{n}{2j+1}\cot^{n-2j-1}\theta
 $$
 
-$\theta_k=k\pi/n$ $(k=1,\dots,m)$ 에서 좌변이 $0$ 이다. 그래서 $\cot^2\theta_k$ 는 $m$ 차 다항식 $\sum_j(-1)^j\binom{n}{2j+1}t^{m-j}$ 의 근이고, 서로 다르므로 근 전부다. 근과 계수의 관계로 다음이 성립한다.
+$\theta_k=k\pi/n$ $(k=1,\dots,m)$ 에서 좌변이 $0$ 이다. 그래서 $\cot^2\theta_k$ 는 $m$ 차 다항식 $\sum_j(-1)^j\binom{n}{2j+1}t^{m-j}$ 의 근이다. $\theta_k$ 는 모두 $(0,\pi/2)$ 에 있고 그 구간에서 $\cot^2$ 은 순감소하므로 $m$ 개의 값이 서로 다르고, 따라서 $m$ 차 다항식의 근 전부다. 근과 계수의 관계로 다음이 성립한다.
 
 $$
 \sum_{k=1}^{m}\cot^2\theta_k=\binom{n}{3}\Big/\binom{n}{1}=\frac{m(2m-1)}{3}

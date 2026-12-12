@@ -60,7 +60,13 @@ Pythagoras 항등식에서 $\sin(\pi/2)=\pm1$ 이고 $(0,\pi/2)$ 에서 $\sin'=\
 
 ## 아크탄젠트 급수
 
-$\arctan'x=1/(1+x^2)=\sum_{n\ge0}(-1)^nx^{2n}$ 이 $\vert x\vert\lt 1$ 에서 성립한다. 항별로 적분하면 다음이 나온다.
+몫의 미분과 Pythagoras 항등식으로 $\tan'=(\cos^2+\sin^2)/\cos^2=1+\tan^2$ 이다. 역함수의 미분으로 $y=\arctan x$ 에서 $\arctan'x=1/\tan'y=1/(1+\tan^2y)=1/(1+x^2)$ 이다. $\vert x\vert\lt 1$ 이면 이것을 등비급수로 펼친다.
+
+$$
+\arctan'x=\frac{1}{1+x^2}=\sum_{n\ge0}(-1)^nx^{2n}
+$$
+
+항별로 적분하면 다음이 나온다.
 
 $$
 \arctan x=x-\frac{x^3}3+\frac{x^5}5-\cdots

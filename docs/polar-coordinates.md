@@ -40,25 +40,43 @@ $$
 A=\frac12\int_\alpha^\beta f(\theta)^2\thinspace d\theta
 $$
 
-각 $\Delta\theta$ 의 얇은 조각은 반지름 $f(\theta)$, 중심각 $\Delta\theta$ 인 부채꼴에 가깝고 그 넓이가 $\frac12f(\theta)^2\Delta\theta$ 이기 때문이다. 심장형 $r=1+\cos\theta$ 의 넓이는 다음과 같다.
+각 $\Delta\theta$ 의 얇은 조각은 반지름 $f(\theta)$, 중심각 $\Delta\theta$ 인 부채꼴에 가깝고 그 넓이가 $\frac12f(\theta)^2\Delta\theta$ 이기 때문이다. 심장형 $r=1+\cos\theta$ 의 넓이를 구하려면 $(1+\cos\theta)^2$ 을 펼친 세 항 $1$, $2\cos\theta$, $\cos^2\theta$ 를 각각 $0$ 부터 $2\pi$ 까지 적분한다. 세 항의 적분은 차례로 $2\pi$, $0$, $\pi$ 다.
 
 $$
-\frac12\int_0^{2\pi}(1+\cos\theta)^2\thinspace d\theta=\frac12\left(2\pi+0+\pi\right)=\frac{3\pi}{2}
+\begin{aligned}
+A&=\frac12\left(2\pi+0+\pi\right)\cr
+&=\frac{3\pi}{2}
+\end{aligned}
 $$
 
 ## 길이
 
-$x=f(\theta)\cos\theta$, $y=f(\theta)\sin\theta$ 로 매개화하면 $x'^2+y'^2=f^2+f'^2$ 이므로, [곡선의 길이](arc-length.md) 공식이 다음이 된다.
+$x=f(\theta)\cos\theta$, $y=f(\theta)\sin\theta$ 로 매개화하고 $\theta$ 로 미분한다.
+
+$$
+\begin{aligned}
+x'&=f'\cos\theta-f\sin\theta\cr
+y'&=f'\sin\theta+f\cos\theta
+\end{aligned}
+$$
+
+두 식을 제곱해 더하면 교차항 $\pm2ff'\sin\theta\cos\theta$ 가 지워지고 $x'^2+y'^2=f^2+f'^2$ 이 남는다. 그래서 [곡선의 길이](arc-length.md) 공식이 다음이 된다.
 
 $$
 L=\int_\alpha^\beta\sqrt{f(\theta)^2+f'(\theta)^2}\thinspace d\theta
 $$
 
-심장형에서는 $f^2+f'^2=2+2\cos\theta=4\cos^2(\theta/2)$ 이므로 둘레가 $\int_0^{2\pi}2\vert\cos(\theta/2)\vert\thinspace d\theta=8$ 이다.
+심장형에서는 $f'=-\sin\theta$ 이고 $\cos^2\theta+\sin^2\theta=1$ 이므로 $f^2+f'^2=2+2\cos\theta=4\cos^2(\theta/2)$ 이다. 따라서 둘레가 $\int_0^{2\pi}2\vert\cos(\theta/2)\vert\thinspace d\theta=8$ 이다.
 
 ## 넓이 요소
 
-$(r,\theta)$ 를 각각 $dr$, $d\theta$ 만큼 바꾸면 변의 길이가 $dr$ 과 $r\thinspace d\theta$ 인 작은 사각형이 생긴다. 사상 $(r,\theta)\mapsto(r\cos\theta,r\sin\theta)$ 의 Jacobi 행렬식이 $r$ 이므로, [중적분](multiple-integral.md)에서 $dA=r\thinspace dr\thinspace d\theta$ 이다.
+$(r,\theta)$ 를 각각 $dr$, $d\theta$ 만큼 바꾸면 변의 길이가 $dr$ 과 $r\thinspace d\theta$ 인 작은 사각형이 생긴다. 사상 $(r,\theta)\mapsto(r\cos\theta,r\sin\theta)$ 의 Jacobi 행렬식을 계산하면 $r$ 이다.
+
+$$
+\det\begin{pmatrix}\cos\theta&-r\sin\theta\cr\sin\theta&r\cos\theta\end{pmatrix}=r
+$$
+
+따라서 [중적분](multiple-integral.md)에서 $dA=r\thinspace dr\thinspace d\theta$ 이다.
 
 ## 복소수의 극형식
 

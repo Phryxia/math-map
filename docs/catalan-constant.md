@@ -2,7 +2,7 @@
 
 # 개요
 
-**Catalan 상수(Catalan's constant)** 는 홀수 제곱의 역수에 부호를 번갈아 붙여 더한 값 $G\approx 0.915966$ 이다. [Leibniz 의 π 공식](leibniz-pi-formula.md)은 홀수의 역수의 교대합이 $\pi/4$ 라고 한다. 같은 합을 제곱의 역수로 바꾸면 $\pi$ 로 적히는가가 물음이다.
+**Catalan 상수(Catalan's constant)** 는 홀수 제곱의 역수에 부호를 번갈아 붙여 더한 값 $G\approx 0.915966$ 이다. [Leibniz 의 π 공식](leibniz-pi-formula.md)은 홀수의 역수의 교대합이 $\pi/4$ 라고 한다. 같은 합을 제곱의 역수로 바꾸면 $\pi$ 로 적히는가가 물음이다. 그런 식은 알려져 있지 않고, $G$ 가 무리수인지도 아직 모른다.
 
 $$
 G=1-\frac19+\frac1{25}-\frac1{49}+\frac1{81}-\cdots
@@ -24,7 +24,7 @@ $$
 G=\sum_{k=0}^{\infty}\frac{(-1)^k}{(2k+1)^2}=0.9159655941\ldots
 $$
 
-법 $4$ 의 비자명 지표를 $\chi$ 로 두면 $G=L(2,\chi)$ 이고, Leibniz 의 π 공식은 $L(1,\chi)=\pi/4$ 다.
+자연수 $n$ 에 대해 $\chi(n)$ 을 $n$ 이 짝수이면 $0$, $4$ 로 나눈 나머지가 $1$ 이면 $1$, $3$ 이면 $-1$ 로 둔다. 이 $\chi$ 를 법 $4$ 의 비자명 지표라 한다. 그 $L$ 함수 $L(s,\chi)$ 는 $\chi(n)/n^s$ 를 모든 자연수 $n$ 에 대해 더한 것이다. 그러면 $G=L(2,\chi)$ 이고, Leibniz 의 π 공식은 $L(1,\chi)=\pi/4$ 다.
 
 # 성질
 
@@ -36,13 +36,20 @@ $$
 G=\int_0^1\frac{\arctan x}{x}\thinspace dx
 $$
 
-아크탄젠트 급수 $\arctan x=x-x^3/3+x^5/5-\cdots$ 를 $x$ 로 나누고 항마다 적분하면 $k$ 째 항이 $(-1)^k/(2k+1)^2$ 이 된다. 같은 적분에 $x=\tan\theta$ 를 넣으면 다음 꼴이 나온다.
+아크탄젠트 급수 $\arctan x=x-x^3/3+x^5/5-\cdots$ 를 $x$ 로 나누고 항마다 적분하면 $k$ 째 항이 $(-1)^k/(2k+1)^2$ 이 된다. 같은 적분에 $x=\tan\theta$ 를 넣으면 $dx=d\theta/\cos^2\theta$ 이고 $\arctan x/x=\theta/\tan\theta$ 이므로 다음 꼴이 나온다.
 
 $$
-G=\int_0^{\pi/4}\frac{\theta}{\sin\theta\cos\theta}\thinspace d\theta=\int_0^{\pi/4}\ln\cot\theta\thinspace d\theta
+G=\int_0^{\pi/4}\frac{\theta}{\sin\theta\cos\theta}\thinspace d\theta
 $$
 
-둘째 등호는 [부분적분](integration-by-parts.md)으로 얻는다.
+$1/(\sin\theta\cos\theta)$ 는 $\ln\tan\theta$ 의 도함수다. 그래서 [부분적분](integration-by-parts.md)을 하면 경계항 $\theta\ln\tan\theta$ 가 $\theta=\pi/4$ 에서 $\ln 1=0$, $\theta\to0$ 에서 $0$ 이 되어 사라진다.
+
+$$
+\begin{aligned}
+G&=0-\int_0^{\pi/4}\ln\tan\theta\thinspace d\theta\cr
+&=\int_0^{\pi/4}\ln\cot\theta\thinspace d\theta
+\end{aligned}
+$$
 
 ## 수렴의 빠르기
 

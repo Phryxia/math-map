@@ -18,7 +18,7 @@ $20^\circ\mathrm C$ 공기에서 $p_0=101325\thinspace\mathrm{Pa}$, $\rho_0=1.20
 
 ## 압축성 Euler 방정식
 
-1차원에서 밀도 $\rho$, 속도 $u$, 압력 $p$, 단위 부피당 전체 에너지 $E$ 에 대해 다음 보존 법칙을 압축성 Euler 방정식(compressible Euler equations)이라 한다.
+1차원에서 밀도 $\rho$, 속도 $u$, 압력 $p$, 단위 부피당 전체 에너지 $E$ 를 쓴다. $E$ 는 운동 에너지 $\tfrac12\rho u^2$ 에 분자 운동에 든 내부 에너지를 더한 것이다. 이때 다음 보존 법칙을 압축성 Euler 방정식(compressible Euler equations)이라 한다.
 
 $$
 \begin{aligned}

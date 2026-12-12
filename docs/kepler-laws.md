@@ -52,13 +52,22 @@ Kepler 법칙은 묶인 해, 곧 원점에서 일정 거리 안에 머무는 해
 
 ## 극좌표로 쓴 운동방정식
 
-점을 복소수 $z=re^{i\theta}$ 로 쓰고 시간으로 두 번 미분하면 다음이 나온다.
+점을 복소수 $z=re^{i\theta}$ 로 쓴다. $e^{i\theta}$ 를 시간으로 미분하면 $i\theta'e^{i\theta}$ 이므로, 곱의 미분으로 한 번 미분하면 다음이다.
 
 $$
-z''=\bigl(r''-r\theta'^2+i(2r'\theta'+r\theta'')\bigr)e^{i\theta}
+z'=(r'+ir\theta')e^{i\theta}
 $$
 
-$e^{i\theta}$ 는 원점에서 점으로 향하는 단위 방향이므로 실수부는 바깥 방향 가속도이고 허수부는 그에 수직한 가속도다. 허수부는 $\frac1r(r^2\theta')'$ 과 같다. Kepler 문제의 가속도는 원점을 향하므로 방정식이 두 식으로 갈린다.
+한 번 더 미분하고 $e^{i\theta}$ 앞의 계수를 실수부와 허수부로 모은다.
+
+$$
+\begin{aligned}
+z''&=(r''+ir'\theta'+ir\theta'')e^{i\theta}+(r'+ir\theta')i\theta'e^{i\theta}\cr
+&=\bigl(r''-r\theta'^2+i(2r'\theta'+r\theta'')\bigr)e^{i\theta}
+\end{aligned}
+$$
+
+$e^{i\theta}$ 는 원점에서 점으로 향하는 단위 방향이므로 실수부는 바깥 방향 가속도이고 허수부는 그에 수직한 가속도다. $(r^2\theta')'=2rr'\theta'+r^2\theta''$ 이므로 허수부는 $\frac1r(r^2\theta')'$ 과 같다. Kepler 문제의 가속도는 원점을 향하므로 방정식이 두 식으로 갈린다.
 
 $$
 r''-r\theta'^2=-\frac{GM}{r^2},\qquad (r^2\theta')'=0
@@ -76,7 +85,16 @@ $$
 
 ## 궤도가 원뿔곡선
 
-$h\ne 0$ 이면 $\theta$ 가 시간에 따라 한 방향으로 움직이므로 $u=1/r$ 을 $\theta$ 의 함수로 볼 수 있다. $\theta'=hu^2$ 이고 [연쇄법칙](chain-rule.md)으로 $r'=-h\thinspace du/d\theta$, $r''=-h^2u^2\thinspace d^2u/d\theta^2$ 이다. 첫째 식에 넣고 $-h^2u^2$ 으로 나누면 다음이 나온다.
+$h\ne 0$ 이면 $\theta$ 가 시간에 따라 한 방향으로 움직이므로 $u=1/r$ 을 $\theta$ 의 함수로 볼 수 있다. $\theta'=hu^2$ 이다. $r=1/u$ 를 [연쇄법칙](chain-rule.md)으로 시간에 대해 미분하면 $\theta'$ 이 $u^{-2}$ 을 지운다.
+
+$$
+\begin{aligned}
+r'&=-\frac{1}{u^2}\frac{du}{d\theta}\theta'=-h\frac{du}{d\theta}\cr
+r''&=-h\frac{d^2u}{d\theta^2}\theta'=-h^2u^2\frac{d^2u}{d\theta^2}
+\end{aligned}
+$$
+
+첫째 식의 $r\theta'^2$ 은 $h^2u^3$ 이고 우변은 $-GMu^2$ 이다. 이것들을 넣고 양변을 $-h^2u^2$ 으로 나누면 다음이 나온다.
 
 $$
 \frac{d^2u}{d\theta^2}+u=\frac{GM}{h^2}
