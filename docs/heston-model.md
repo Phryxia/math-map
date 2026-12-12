@@ -135,6 +135,6 @@ $\rho$ 는 곡선의 기울기를, $\xi$ 는 곡률을 정한다. $\rho\lt 0$ �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [SABR 모형](sabr-model.md)
 
 #probability #statistics
