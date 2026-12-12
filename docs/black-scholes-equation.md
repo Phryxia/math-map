@@ -98,6 +98,10 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 
 ## 더 알아보기
 
+### 측도와 단위
+
+- [기준 자산 변경](change-of-numeraire.md)
+
 ### 이산 시간
 
 - [이항 옵션 가격 모형](binomial-options-pricing-model.md)
