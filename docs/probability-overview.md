@@ -294,7 +294,7 @@ graph TD
         - [무작위 걷기의 탈출 속도](rate-of-escape.md): 걸음당 멀어지는 거리의 극한, 점근 엔트로피가 탈출 속도와 지수 증가율의 곱 이하라는 Guivarc'h 기본 부등식, 대칭 걷기에서 탈출 속도로 판정하는 Liouville 성질
   - [후방 확률미분방정식](backward-sdes.md): 끝값을 주고 적합 과정 쌍 (Y, Z) 를 찾는 방정식, Pardoux–Peng 의 존재와 유일성, 선형 BSDE 와 비교 정리, 반선형 편미분방정식과 잇는 비선형 Feynman–Kac 공식
     - [이차 증가 후방 확률미분방정식](quadratic-bsdes.md): 생성자가 z 에 대해 제곱만큼 자라는 BSDE, 지수 효용 보험료와 Cole–Hopf 변환, 유계 끝값에서의 Kobylanski 존재 정리, 유일성과 비교, BMO 성질, 지수 적률 조건과 연립 방정식의 반례
-  - [Fokker–Planck 방정식](fokker-planck.md): 해의 밀도가 만족하는 편미분방정식, 확률흐름과 정상분포, 세부균형
+- [Fokker–Planck 방정식](fokker-planck.md): 해의 밀도가 만족하는 편미분방정식, 확률흐름과 정상분포, 세부균형
   - [평균장 게임](mean-field-games.md): 많은 참가자가 분포만 보고 행동을 고르는 게임의 균형, 가치함수와 밀도의 연립계, Lasry–Lions 단조성과 유일성
   - [Langevin 동역학](langevin-dynamics.md): 기울기 흐름에 열잡음을 더한 과정, Gibbs 측도 표본추출과 이산화 편향
     - [저강압성](hypocoercivity.md): 감쇠가 속도에만 걸려도 위치까지 지수적으로 평형에 가는 성질, 교차항을 더한 수정 노름과 Villani 의 교환자 조건
@@ -309,8 +309,9 @@ graph TD
 - [Feynman–Kac 공식](feynman-kac.md): 편미분방정식의 해를 경로 적분의 기댓값으로
 - [Black–Scholes 방정식](black-scholes-equation.md): 복제로 얻는 가격 방정식, 추세를 지우고 변수를 바꾸어 열전도 꼴의 편미분방정식으로 옮기는 풀이
   - [미국형 옵션](american-options.md): 행사 시각을 함께 고르는 가격 문제, 변분 부등식과 행사 경계
-  - [Heston 모형](heston-model.md): 분산이 평균 회귀 확산을 따르는 옵션 가격 모형, 행사가에 따라 기우는 내재 변동성, Feller 조건, 특성함수의 Riccati 닫힌 꼴과 Fourier 적분으로 계산하는 옵션 가격. 통계 개관의 확률적 변동성 모형을 먼저 읽는다
     - [반사 후방 확률미분방정식](reflected-bsdes.md): 해가 장애물 아래로 내려가지 않게 경계에 닿을 때만 밀어 올리는 증가 과정을 더한 방정식, Skorokhod 조건, 존재와 유일성, Snell 포락의 연속판인 최적 정지 표현, 장애물 편미분방정식, 미국형 풋에서 행사가의 이자만큼 늘어나는 증가 과정
+  - [Heston 모형](heston-model.md): 분산이 평균 회귀 확산을 따르는 옵션 가격 모형, 행사가에 따라 기우는 내재 변동성, Feller 조건, 특성함수의 Riccati 닫힌 꼴과 Fourier 적분으로 계산하는 옵션 가격. 통계 개관의 확률적 변동성 모형을 먼저 읽는다
+  - [국소 변동성 모형](local-volatility.md): 변동성을 시각과 주가의 함수로 둔 옵션 가격 모형, 나비 포지션 가격으로 읽는 만기 주가의 밀도, 유럽형 콜 가격의 곡면에서 변동성을 읽는 Dupire 공식, 확률적 변동성의 조건부 기댓값으로 주변분포를 맞추는 Gyöngy 정리, 주가가 움직일 때 내재 변동성 곡선이 반대로 움직이는 한계
 
 ## 무작위 행렬과 점과정
 

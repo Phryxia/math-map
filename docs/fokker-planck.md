@@ -113,5 +113,6 @@ $$
 - [Langevin 동역학](langevin-dynamics.md)
 - [평균장 게임](mean-field-games.md)
 - [Zakai 방정식](zakai-equation.md)
+- [국소 변동성 모형](local-volatility.md)
 
 #probability #analysis #machine_learning
