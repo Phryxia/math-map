@@ -102,9 +102,10 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 
 - [이항 옵션 가격 모형](binomial-options-pricing-model.md)
 
-### 행사 시각
+### 행사 시각과 경로
 
 - [미국형 옵션](american-options.md)
+- [장벽 옵션](barrier-options.md)
 
 ### 다른 기초 가격
 
