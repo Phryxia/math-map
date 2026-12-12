@@ -18,13 +18,13 @@ $k=2$ 이면 $\omega=\sqrt3$ 에서 $G$ 의 배율이 $1/2$ 이고 한 바퀴의
 
 ## 이득
 
-신호는 $\lbrack 0,\infty)$ 에서 정의되고 제곱 적분이 유한한 벡터값 함수이고, $\Vert\cdot\Vert$ 는 그 $L^2$ 노름이다. 신호를 신호로 보내는 인과적인 사상 $H$ 가 다음을 만족하는 $\gamma\ge 0$ 을 가지면 $H$ 는 유한 이득을 갖는다고 하고, 그런 $\gamma$ 의 하한을 $H$ 의 **이득(gain)** 이라 한다.
+신호는 $\lbrack 0,\infty)$ 에서 정의되고 제곱 적분이 유한한 벡터값 함수이고, $\Vert\cdot\Vert$ 는 그 $L^2$ 노름이다. 신호를 신호로 보내는 인과적인(causal) 사상 $H$ 가 다음을 만족하는 $\gamma\ge 0$ 을 가지면 $H$ 는 유한 이득을 갖는다고 하고, 그런 $\gamma$ 의 하한을 $H$ 의 **이득(gain)** 이라 한다.
 
 $$
 \Vert Hu\Vert\le\gamma\Vert u\Vert+\beta\qquad(\text{모든 }u)
 $$
 
-$\beta$ 는 초기 상태에서 오는 상수다. 안정한 선형 시불변 장치 $G$ 의 이득은 [유계 실수 보조정리](bounded-real-lemma.md)의 H∞ 노름 $\Vert G\Vert\_\infty$ 다. 직관 절의 $G=1/(s+1)$ 의 이득은 $1$ 이고, $k$ 배 한 지연의 이득은 $\vert k\vert$ 다.
+$\beta$ 는 초기 상태에서 오는 상수다. 안정한 선형 시불변(linear time-invariant) 장치 $G$ 의 이득은 [유계 실수 보조정리](bounded-real-lemma.md)의 H∞ 노름 $\Vert G\Vert\_\infty$ 다. 직관 절의 $G=1/(s+1)$ 의 이득은 $1$ 이고, $k$ 배 한 지연의 이득은 $\vert k\vert$ 다.
 
 ## 되먹임 연결
 

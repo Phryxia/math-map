@@ -2,13 +2,13 @@
 
 # 개요
 
-**Douglas–Rachford 분할(Douglas–Rachford splitting)** 은 두 볼록 함수의 합을, 각 함수의 근접 연산자만 번갈아 써서 최소화하는 반복이다. $\vert x\vert+2\vert x-3\vert$ 를 최소화할 때 두 항이 모두 꺾여 있어, 한 항을 기울기로 다루는 [근접 경사법](proximal-gradient-method.md)을 쓸 수 없다. Douglas–Rachford 분할은 두 항의 근접 연산자를 하나씩 적용하고 그 차이를 보조 변수에 누적해, 보조 변수가 멈춘 자리에서 합의 최소점을 읽어 낸다.
+**Douglas–Rachford 분할(Douglas–Rachford splitting)** 은 두 볼록 함수의 합을, 각 함수의 근접 연산자(proximal operator)만 번갈아 써서 최소화하는 반복이다. $\vert x\vert+2\vert x-3\vert$ 를 최소화할 때 두 항이 모두 꺾여 있어, 한 항을 기울기로 다루는 [근접 경사법](proximal-gradient-method.md)을 쓸 수 없다. Douglas–Rachford 분할은 두 항의 근접 연산자를 하나씩 적용하고 그 차이를 보조 변수에 누적하고, 보조 변수가 멈추면 그 값에서 합의 최소점을 읽어 낸다.
 
 # 직관
 
 $f(x)=\vert x\vert$ 와 $g(x)=2\vert x-3\vert$ 의 합을 최소화한다. $0\lt x\lt 3$ 에서 합의 기울기는 $1-2=-1$ 이므로 $x$ 를 늘리면 합이 준다. $x\gt 3$ 에서는 기울기가 $3$ 이므로 최소점은 $x=3$ 이고 최솟값은 $3$ 이다.
 
-두 항의 근접 연산자는 각각 쉽다. 보폭을 $1$ 로 두면 $\mathrm{prox}\_f$ 는 문턱 $1$ 의 연성 문턱이고, $\mathrm{prox}\_g(v)$ 는 $v-3$ 에 문턱 $2$ 의 연성 문턱을 쓰고 $3$ 을 더한 값이다. 합 $f+g$ 의 근접 연산자는 한 변수에서는 계산할 수 있지만, 변수가 많고 두 항이 서로 다른 좌표를 묶으면 따로 풀리지 않는다. 그래서 두 연산자를 하나씩 쓰는 반복을 만든다.
+두 항의 근접 연산자는 각각 쉽다. 보폭을 $1$ 로 두면 $\mathrm{prox}\_f$ 는 문턱 $1$ 의 연성 문턱(soft thresholding)이고, $\mathrm{prox}\_g(v)$ 는 $v-3$ 에 문턱 $2$ 의 연성 문턱을 쓰고 $3$ 을 더한 값이다. 합 $f+g$ 의 근접 연산자는 한 변수에서는 계산할 수 있지만, 변수가 많고 두 항이 서로 다른 좌표를 묶으면 따로 풀리지 않는다. 그래서 두 연산자를 하나씩 쓰는 반복을 만든다.
 
 보조 변수 $z$ 를 두고 한 번의 반복을 다음으로 정한다. $x=\mathrm{prox}\_f(z)$ 를 구하고, $x$ 에서 $z$ 를 반대쪽으로 뒤집은 점 $2x-z$ 에 $\mathrm{prox}\_g$ 를 써서 $y$ 를 구하고, $z$ 에 $y-x$ 를 더한다. $z=0$ 에서 시작하면 $(x,y)$ 는 $(0,2)$ , $(1,2)$ , $(2,3)$ , $(3,3)$ 이고 $z$ 는 $2,\thinspace 3,\thinspace 4,\thinspace 4$ 로 간다.
 
@@ -16,7 +16,7 @@ $f(x)=\vert x\vert$ 와 $g(x)=2\vert x-3\vert$ 의 합을 최소화한다. $0\lt
 
 # 정의
 
-$f,g:\mathbb R^n\to\mathbb R\cup\lbrace +\infty\rbrace$ 가 고유하고 볼록이고 하반연속이라 하고, $\eta\gt 0$ 이라 한다. $f+g$ 를 최소화하는 **Douglas–Rachford 분할** 은 다음 반복이다.
+$f,g:\mathbb R^n\to\mathbb R\cup\lbrace +\infty\rbrace$ 가 고유(proper)하고 볼록이고 하반연속(lower semicontinuous)이라 하고, $\eta\gt 0$ 이라 한다. $f+g$ 를 최소화하는 **Douglas–Rachford 분할** 은 다음 반복이다.
 
 $$
 \begin{aligned}
@@ -30,7 +30,7 @@ $$
 
 ## 반사 연산자
 
-$R_{\eta f}=2\mathrm{prox}\_{\eta f}-I$ 를 $f$ 의 **반사 연산자(reflected resolvent)** 라 한다. $z$ 를 $\mathrm{prox}\_{\eta f}(z)$ 에 대해 뒤집은 점이다. $f$ 가 볼록집합 $C$ 의 지시함수이면 근접 연산자는 $C$ 로의 사영이고, 반사 연산자는 $z$ 를 사영점에 대해 대칭으로 옮긴 점이다. 이 기호로 위 반복은 다음 한 줄이다.
+$R_{\eta f}=2\mathrm{prox}\_{\eta f}-I$ 를 $f$ 의 **반사 연산자(reflected resolvent)** 라 한다. $z$ 를 $\mathrm{prox}\_{\eta f}(z)$ 에 대해 뒤집은 점이다. $f$ 가 볼록집합 $C$ 의 지시함수(indicator function)이면 근접 연산자는 $C$ 로의 사영(projection)이고, 반사 연산자는 $z$ 를 사영점에 대해 대칭으로 옮긴 점이다. 이 기호로 위 반복은 다음 한 줄이다.
 
 $$
 z_{k+1}=\frac12\bigl(I+R_{\eta g}R_{\eta f}\bigr)(z_k)

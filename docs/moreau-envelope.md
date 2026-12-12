@@ -2,7 +2,7 @@
 
 # 개요
 
-**Moreau 포락(Moreau envelope)** 은 꺾인 볼록 함수의 꺾인 자리를 포물선으로 깎아 매끄럽게 만든 함수다. 함수 $\vert x\vert$ 는 $x=0$ 에서 꺾여 있어 그 자리에서 기울기가 없고, [경사하강법](gradient-descent.md)은 기울기가 있어야 한 걸음을 밟는다. Moreau 포락은 $\vert x\vert$ 를 $0$ 근처에서는 포물선 $x^2/2$ , 멀리서는 $\vert x\vert-1/2$ 인 함수로 바꾸고, 이 함수는 어디서나 미분가능하면서 최소점이 원래 함수와 같으므로 기울기 방법으로 원래 문제를 푼다.
+**Moreau 포락(Moreau envelope)** 은 꺾인 볼록 함수의 꺾인 점 근처를 포물선으로 깎아 매끄럽게 만든 함수다. 함수 $\vert x\vert$ 는 $x=0$ 에서 꺾여 있어 그 점에서 기울기가 없고, [경사하강법](gradient-descent.md)은 기울기가 있어야 한 걸음을 밟는다. Moreau 포락은 $\vert x\vert$ 를 $0$ 근처에서는 포물선 $x^2/2$ , 멀리서는 $\vert x\vert-1/2$ 인 함수로 바꾸고, 이 함수는 어디서나 미분가능하면서 최소점이 원래 함수와 같으므로 기울기 방법으로 원래 문제를 푼다.
 
 # 직관
 
@@ -10,17 +10,17 @@ $g(x)=\vert x\vert$ 를 최소화하려고 한다. 점 $z$ 마다 $z$ 에서 너
 
 최소점 대신 최솟값을 $z$ 의 함수로 적는다. $z=3$ 이면 최소점이 $2$ 이고 최솟값은 $\vert 2\vert+\frac12(2-3)^2=2.5$ 다. $z=0.5$ 이면 최소점이 $0$ 이고 최솟값은 $0+\frac12(0.5)^2=0.125$ 다. 일반적으로 $\vert z\vert\gt 1$ 에서 최솟값은 $\vert z\vert-\frac12$ 이고, $\vert z\vert\le 1$ 에서 $\frac12 z^2$ 이다.
 
-이 함수는 $\vert z\vert=1$ 에서 두 식의 값이 $\frac12$ 로 같고 기울기도 $\pm 1$ 로 같아서 꺾인 자리가 없다. 기울기는 $\vert z\vert\le 1$ 에서 $z$ , 그 밖에서 $\pm 1$ 이고, 어느 경우든 $z$ 에서 최소점을 뺀 값이다. 최솟값 $0$ 은 $z=0$ 에서만 나오므로 최소점도 $\vert x\vert$ 와 같다. 이렇게 $z$ 마다 최솟값을 모은 함수를 Moreau 포락이라 부른다.
+이 함수는 $\vert z\vert=1$ 에서 두 식의 값이 $\frac12$ 로 같고 기울기도 $\pm 1$ 로 같아서 꺾인 곳이 없다. 기울기는 $\vert z\vert\le 1$ 에서 $z$ , 그 밖에서 $\pm 1$ 이고, 어느 경우든 $z$ 에서 최소점을 뺀 값이다. 최솟값 $0$ 은 $z=0$ 에서만 나오므로 최소점도 $\vert x\vert$ 와 같다. 이렇게 $z$ 마다 최솟값을 모은 함수를 Moreau 포락이라 부른다.
 
 # 정의
 
-$g:\mathbb R^n\to\mathbb R\cup\lbrace +\infty\rbrace$ 가 고유하고 볼록이고 하반연속이라 하고, $\eta\gt 0$ 이라 한다. $g$ 의 **Moreau 포락** 은 다음 함수다.
+$g:\mathbb R^n\to\mathbb R\cup\lbrace +\infty\rbrace$ 가 고유(proper)하고 볼록이고 하반연속(lower semicontinuous)이라 하고, $\eta\gt 0$ 이라 한다. $g$ 의 **Moreau 포락** 은 다음 함수다.
 
 $$
 e_{\eta g}(z)=\min_{x\in\mathbb R^n}\Bigl(g(x)+\frac{1}{2\eta}\Vert x-z\Vert^2\Bigr)
 $$
 
-최소를 주는 점이 [근접 경사법](proximal-gradient-method.md)에서 정의한 근접 연산자 $\mathrm{prox}\_{\eta g}(z)$ 이다. 괄호 안이 강볼록이라 최소점이 하나뿐이므로 $e_{\eta g}$ 는 모든 $z$ 에서 유한한 값을 갖는다. $\eta$ 가 작을수록 $z$ 에서 멀어지는 벌이 커진다. 이 변환을 Moreau–Yosida 정칙화(Moreau–Yosida regularization)라고도 부른다.
+최소를 주는 점이 [근접 경사법](proximal-gradient-method.md)에서 정의한 근접 연산자(proximal operator) $\mathrm{prox}\_{\eta g}(z)$ 이다. 괄호 안이 강볼록(strongly convex)이라 최소점이 하나뿐이므로 $e_{\eta g}$ 는 모든 $z$ 에서 유한한 값을 갖는다. $\eta$ 가 작을수록 $z$ 에서 멀어지는 벌이 커진다. 이 변환을 Moreau–Yosida 정칙화(Moreau–Yosida regularization)라고도 부른다.
 
 ## Huber 함수
 
@@ -34,7 +34,7 @@ $$
 
 ## 거리의 제곱
 
-볼록집합 $C$ 의 지시함수 $\iota_C$ 를 $g$ 로 두면 최소화가 $C$ 안에서만 일어나고 최소점은 $C$ 로의 사영이다. 포락은 $z$ 에서 $C$ 까지의 거리 $d_C(z)$ 로 적힌다.
+볼록집합 $C$ 의 지시함수(indicator function) $\iota_C$ 를 $g$ 로 두면 최소화가 $C$ 안에서만 일어나고 최소점은 $C$ 로의 사영(projection)이다. 포락은 $z$ 에서 $C$ 까지의 거리 $d_C(z)$ 로 적힌다.
 
 $$
 e_{\eta\iota_C}(z)=\frac{1}{2\eta}d_C(z)^2

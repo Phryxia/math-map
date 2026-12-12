@@ -38,7 +38,7 @@ $$
 a(x)=\nabla V(x)\cdot f(x),\qquad b(x)=\nabla V(x)\cdot g(x)
 $$
 
-$V$ 가 양의 정부호이고 방사적으로 비유계이며 모든 $x\ne 0$ 에서 $b(x)=0$ 이 $a(x)\lt 0$ 을 함의하면 $V$ 는 제어 Lyapunov 함수(control Lyapunov function)다. 입력에 제한이 없으면 $\inf\_u(a+bu)\lt 0$ 과 이 조건이 같다. 직관 절의 $V$ 는 $b=x\_2$ 가 $0$ 인 곳에서 $a=-x\_1^2$ 이므로 제어 Lyapunov 함수다.
+$V$ 가 양의 정부호(positive definite)이고 방사적으로 비유계(radially unbounded)이며 모든 $x\ne 0$ 에서 $b(x)=0$ 이 $a(x)\lt 0$ 을 함의하면 $V$ 는 **제어 Lyapunov 함수(control Lyapunov function)** 다. 입력에 제한이 없으면 $\inf\_u(a+bu)\lt 0$ 과 이 조건이 같다. 직관 절의 $V$ 는 $b=x\_2$ 가 $0$ 인 곳에서 $a=-x\_1^2$ 이므로 제어 Lyapunov 함수다.
 
 ## Sontag 공식
 

@@ -22,7 +22,7 @@ $z=3$ , $u=0$ 에서 시작하면 $x$ 단계가 $x=(0,3)$ 곧 측정값 그대�
 
 # 정의
 
-$f:\mathbb R^n\to\mathbb R\cup\lbrace +\infty\rbrace$ 와 $g:\mathbb R^m\to\mathbb R\cup\lbrace +\infty\rbrace$ 가 고유하고 볼록이고 하반연속이라 한다. 행렬 $A\in\mathbb R^{p\times n}$ , $B\in\mathbb R^{p\times m}$ 과 $c\in\mathbb R^p$ 에 대해 다음 문제를 푼다.
+$f:\mathbb R^n\to\mathbb R\cup\lbrace +\infty\rbrace$ 와 $g:\mathbb R^m\to\mathbb R\cup\lbrace +\infty\rbrace$ 가 고유(proper)하고 볼록이고 하반연속(lower semicontinuous)이라 한다. 행렬 $A\in\mathbb R^{p\times n}$ , $B\in\mathbb R^{p\times m}$ 과 $c\in\mathbb R^p$ 에 대해 다음 문제를 푼다.
 
 $$
 \min_{x,z}\thinspace f(x)+g(z)\quad\text{subject to}\quad Ax+Bz=c

@@ -14,13 +14,13 @@ $g(x)=\vert x\vert$ 를 최소화한다. [경사하강법](gradient-descent.md)�
 
 # 정의
 
-$g:\mathbb R^n\to\mathbb R\cup\lbrace +\infty\rbrace$ 가 고유하고 볼록이고 하반연속이라 하자. 출발점 $x_0$ 과 보폭 $\eta_k\gt 0$ 에 대해
+$g:\mathbb R^n\to\mathbb R\cup\lbrace +\infty\rbrace$ 가 고유(proper)하고 볼록이고 하반연속(lower semicontinuous)이라 하자. 출발점 $x_0$ 과 보폭 $\eta_k\gt 0$ 에 대해
 
 $$
 x_{k+1}=\mathrm{prox}\_{\eta_k g}(x_k)=\mathop{\mathrm{argmin}}\_{x}\Bigl(g(x)+\frac{1}{2\eta_k}\Vert x-x_k\Vert^2\Bigr)
 $$
 
-로 정한 점렬을 근접점 방법의 반복이라 한다. 괄호 안이 강볼록이므로 최소점은 하나뿐이다. [부분미분](subdifferential.md)으로 쓰면 이 반복은
+로 정한 점렬을 근접점 방법의 반복이라 한다. 괄호 안이 강볼록(strongly convex)이므로 최소점은 하나뿐이다. [부분미분](subdifferential.md)으로 쓰면 이 반복은
 
 $$
 \frac{x_k-x_{k+1}}{\eta_k}\in\partial g(x_{k+1})

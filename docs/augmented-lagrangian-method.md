@@ -42,7 +42,7 @@ $$
 
 ## 부등식 제약
 
-$g(x)\le 0$ 꼴의 제약은 여유변수 $s\ge 0$ 으로 $g(x)+s=0$ 으로 바꾸고 $s$ 에 대해 먼저 최소화한다. 그러면 제약 하나마다 항
+$g(x)\le 0$ 꼴의 제약은 여유변수(slack variable) $s\ge 0$ 으로 $g(x)+s=0$ 으로 바꾸고 $s$ 에 대해 먼저 최소화한다. 그러면 제약 하나마다 항
 
 $$
 \frac1{2\rho}\Bigl(\max\bigl(0,\thinspace y+\rho g(x)\bigr)^2-y^2\Bigr)

@@ -30,7 +30,7 @@ $v_0=0$ 이다. 누적합 $v_k$ 는 단조증가하므로 좌표별 보폭 $\eta
 
 $$v_k=\beta v_{k-1}+(1-\beta)\thinspace g_k\odot g_k$$
 
-**RMSProp(root mean square propagation)** 은 $v_k$ 를 위 식으로 바꾼 반복이다. $0\lt\beta\lt 1$ 이고 갱신식은 AdaGrad 와 같다. 누적합을 지수이동평균으로 바꾸면 $v_k$ 가 최근 $1/(1-\beta)$ 걸음의 기울기 크기를 재고, 보폭이 단조감소하지 않는다. 같은 예에서 $\beta=0.9$ 이면 첫 걸음의 $v$ 가 $0.1g_0\odot g_0$ 이어서 갱신량이 좌표마다 $0.1/\sqrt{0.1}\approx 0.316$ 이고, $x_1\approx(0.684,\thinspace 0.684)$ 다.
+**RMSProp(root mean square propagation)** 은 $v_k$ 를 위 식으로 바꾼 반복이다. $0\lt\beta\lt 1$ 이고 갱신식은 AdaGrad 와 같다. 누적합을 지수이동평균(exponential moving average)으로 바꾸면 $v_k$ 가 최근 $1/(1-\beta)$ 걸음의 기울기 크기를 재고, 보폭이 단조감소하지 않는다. 같은 예에서 $\beta=0.9$ 이면 첫 걸음의 $v$ 가 $0.1g_0\odot g_0$ 이어서 갱신량이 좌표마다 $0.1/\sqrt{0.1}\approx 0.316$ 이고, $x_1\approx(0.684,\thinspace 0.684)$ 다.
 
 ## Adam
 

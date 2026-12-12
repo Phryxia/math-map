@@ -24,7 +24,7 @@ $$
 
 # 정의
 
-$L^2$ 신호 $v$ 의 Fourier 변환을 $\hat v$ 로 쓴다. $\Pi(i\omega)$ 는 진동수마다 Hermite 행렬인 유계 함수다.
+$L^2$ 신호 $v$ 의 Fourier 변환을 $\hat v$ 로 쓴다. $\Pi(i\omega)$ 는 진동수마다 Hermite 행렬(Hermitian matrix)인 유계 함수다.
 
 $L^2$ 신호 $v$, $w$ 가 다음을 만족하면 $\Pi$ 로 정의되는 적분 이차 제약을 만족한다고 한다.
 
@@ -32,7 +32,7 @@ $$
 \int\_{-\infty}^{\infty}\begin{pmatrix}\hat v(i\omega)\cr\hat w(i\omega)\end{pmatrix}^\ast\Pi(i\omega)\begin{pmatrix}\hat v(i\omega)\cr\hat w(i\omega)\end{pmatrix}d\omega\ge 0
 $$
 
-유계이고 인과적인 작용소 $\Delta$ 가 모든 $v\in L^2$ 와 $w=\Delta(v)$ 에 대해 이 부등식을 만족하면 $\Delta$ 가 $\Pi$ 로 정의되는 제약을 만족한다고 한다. 이때 $\Pi$ 를 승수(multiplier)라고도 한다. 직관 절의 두 제약은 다음 승수다.
+유계이고 인과적인(causal) 작용소 $\Delta$ 가 모든 $v\in L^2$ 와 $w=\Delta(v)$ 에 대해 이 부등식을 만족하면 $\Delta$ 가 $\Pi$ 로 정의되는 제약을 만족한다고 한다. 이때 $\Pi$ 를 승수(multiplier)라고도 한다. 직관 절의 두 제약은 다음 승수다.
 
 $$
 \Pi\_{\mathrm{s}}=\begin{pmatrix}0&-k/2\cr -k/2&-1\end{pmatrix},\qquad\Pi\_{\mathrm{P}}(i\omega)=\begin{pmatrix}0&-i\omega/2\cr i\omega/2&0\end{pmatrix}

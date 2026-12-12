@@ -2,9 +2,9 @@
 
 # 개요
 
-**유계 실수 보조정리(bounded real lemma)** 는 선형 시불변 시스템이 입력 에너지를 $\gamma^2$ 배보다 크게 키워 내보내지 않는다는 조건이, 행렬 $P$ 하나에 대한 선형 행렬 부등식과 동치라는 정리다. $\dot x=-x+u$, $y=x$ 로 움직이는 장치에 어떤 신호를 넣어도 출력의 에너지 $\int y^2\thinspace dt$ 가 입력의 에너지 $\int u^2\thinspace dt$ 를 넘지 않는지 알려면, 입력 신호 전부를 확인해야 할 것 같다.
+**유계 실수 보조정리(bounded real lemma)** 는 선형 시불변(linear time-invariant) 시스템이 입력 에너지를 $\gamma^2$ 배보다 크게 키워 내보내지 않는다는 조건이, 행렬 $P$ 하나에 대한 선형 행렬 부등식(linear matrix inequality)과 동치라는 정리다. $\dot x=-x+u$, $y=x$ 로 움직이는 장치에 어떤 신호를 넣어도 출력의 에너지 $\int y^2\thinspace dt$ 가 입력의 에너지 $\int u^2\thinspace dt$ 를 넘지 않는지 알려면, 입력 신호 전부를 확인해야 할 것 같다.
 
-이 보조정리는 그 물음을 $x^{\mathsf T}Px$ 꼴의 저장 함수 하나를 찾는 문제로 바꾸고, 가장 작은 $\gamma$ 는 [반정부호 계획법](semidefinite-programming.md)이나 Hamilton 행렬의 고윳값으로 계산된다.
+이 보조정리는 그 물음을 $x^{\mathsf T}Px$ 꼴의 저장 함수(storage function) 하나를 찾는 문제로 바꾸고, 가장 작은 $\gamma$ 는 [반정부호 계획법](semidefinite-programming.md)이나 Hamilton 행렬의 고윳값으로 계산된다.
 
 # 직관
 
@@ -28,7 +28,7 @@ $$
 \dot x=Ax+Bu,\qquad y=Cx+Du
 $$
 
-$G$ 의 **H∞ 노름(H-infinity norm)** 은 허수축 위에서 가장 큰 특이값의 상한이다.
+$G$ 의 **H∞ 노름(H-infinity norm)** 은 허수축 위에서 가장 큰 [특이값](singular-value-decomposition.md)의 상한이다.
 
 $$
 \Vert G\Vert\_\infty=\sup\_{\omega\in\mathbb R}\sigma\_{\max}\bigl(G(i\omega)\bigr)

@@ -12,9 +12,7 @@
 
 # 정의
 
-$S\subseteq V$ 의 지시벡터를 $\chi^S\in\lbrace 0,1\rbrace^V$ 라 하면
-
-그래프 $G=(V,E)$ 의 안정집합 다면체는 다음 볼록 껍질이다. 독립집합 다면체(independent set polytope)라고도 한다.
+$S\subseteq V$ 의 지시벡터(indicator vector)를 $\chi^S\in\lbrace 0,1\rbrace^V$ 라 하면 그래프 $G=(V,E)$ 의 안정집합 다면체는 다음 볼록 껍질이다. 독립집합 다면체(independent set polytope)라고도 한다.
 
 $$
 \mathrm{STAB}(G)=\mathrm{conv}\lbrace\chi^S:S\text{ 는 }G\text{ 의 안정집합}\rbrace

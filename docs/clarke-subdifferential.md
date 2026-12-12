@@ -12,13 +12,13 @@ $x=0$ 에서 정의 부등식은 모든 $z$ 에서 $-\vert z\vert\ge pz$ 다. $z
 
 $f$ 는 $x\ne 0$ 에서 미분가능하고 기울기가 $-\mathrm{sign}(x)$ 다. 그러면 $0$ 으로 가는 점열의 기울기를 보는 길이 남는다. $x_k\to 0$ 이면서 $x_k\gt 0$ 이면 $\nabla f(x_k)=-1$ 이고 $x_k\lt 0$ 이면 $\nabla f(x_k)=+1$ 이므로, 극한으로 얻는 값은 $-1$ 과 $+1$ 둘이다.
 
-$x=0$ 은 $f$ 의 극대점인데 $\lbrace -1,1\rbrace$ 은 $0$ 을 포함하지 않는다. 두 기울기를 잇는 선분을 전부 넣으면 $\lbrack -1,1\rbrack$ 이 되고 $0$ 이 들어온다. 꺾인 자리에서 극값을 $0$ 으로 가려내려면 극한으로 얻은 기울기의 볼록껍질을 취해야 하고, 그렇게 만든 집합을 Clarke 준미분이라 한다.
+$x=0$ 은 $f$ 의 극대점인데 $\lbrace -1,1\rbrace$ 은 $0$ 을 포함하지 않는다. 두 기울기를 잇는 선분을 전부 넣으면 $\lbrack -1,1\rbrack$ 이 되고 $0$ 이 들어온다. 꺾인 자리에서 극값을 $0$ 으로 가려내려면 극한으로 얻은 기울기의 볼록껍질(convex hull)을 취해야 하고, 그렇게 만든 집합을 Clarke 준미분이라 한다.
 
 # 정의
 
 ## Clarke 준미분
 
-$U\subseteq\mathbb{R}^n$ 이 열린집합이고 $f:U\to\mathbb{R}$ 가 국소 Lipschitz 일 때, $f$ 가 미분가능한 점의 집합을 $D$ 라 하고 $x\in U$ 에서의 **Clarke 준미분** 을 다음으로 정의한다.
+$U\subseteq\mathbb{R}^n$ 이 열린집합이고 $f:U\to\mathbb{R}$ 가 국소 [Lipschitz](lipschitz-maps.md)(locally Lipschitz) 일 때, $f$ 가 미분가능한 점의 집합을 $D$ 라 하고 $x\in U$ 에서의 **Clarke 준미분(Clarke subdifferential)** 을 다음으로 정의한다.
 
 $$
 \partial_C f(x)=\mathrm{conv}\lbrace p\in\mathbb{R}^n:p=\lim_{k\to\infty}\nabla f(x_k),\thinspace x_k\to x,\thinspace x_k\in D\rbrace

@@ -2,7 +2,7 @@
 
 # 개요
 
-**Kalman–Yakubovich–Popov 보조정리(Kalman–Yakubovich–Popov lemma)** 는 선형 시불변 시스템의 [전달 함수](transfer-functions.md)가 모든 진동수에서 만족하는 이차 부등식이, 행렬 $P$ 하나에 대한 선형 행렬 부등식과 동치라는 정리다. 입력 $u$ 를 받아 $\dot x=-x+u$ 로 움직이고 $y=x$ 를 내보내는 장치가 받은 에너지보다 많이 내보내지 않는지 보려면, 진동수 $\omega$ 마다 응답을 계산해 무한히 많은 부등식을 확인해야 할 것 같다.
+**Kalman–Yakubovich–Popov 보조정리(Kalman–Yakubovich–Popov lemma)** 는 선형 시불변(linear time-invariant) 시스템의 [전달 함수](transfer-functions.md)가 모든 진동수에서 만족하는 이차 부등식이, 행렬 $P$ 하나에 대한 선형 행렬 부등식(linear matrix inequality)과 동치라는 정리다. 입력 $u$ 를 받아 $\dot x=-x+u$ 로 움직이고 $y=x$ 를 내보내는 장치가 받은 에너지보다 많이 내보내지 않는지 보려면, 진동수 $\omega$ 마다 응답을 계산해 무한히 많은 부등식을 확인해야 할 것 같다.
 
 이 보조정리는 그 무한히 많은 부등식을 대칭행렬 $P$ 하나를 찾는 [반정부호 계획법](semidefinite-programming.md) 문제로 바꾼다. 찾은 $P$ 는 $x^{\mathsf T}Px$ 꼴의 에너지 함수를 준다.
 
@@ -24,7 +24,7 @@ $A$ 는 $n\times n$ 실행렬, $B$ 는 $n\times m$ 실행렬, $M$ 은 $(n+m)\tim
 
 **Kalman–Yakubovich–Popov 보조정리** 는 $(A,B)$ 가 [가제어](controllability.md)일 때 다음 둘이 동치라는 정리다[^1][^2].
 
-1. 모든 실수 $\omega$ 에서 다음 $m\times m$ 행렬이 음의 준정부호다.
+1. 모든 실수 $\omega$ 에서 다음 $m\times m$ 행렬이 음의 준정부호(negative semidefinite)다.
 2. 대칭행렬 $P$ 가 있어 아래 행렬 부등식이 성립한다.
 
 $$
@@ -63,7 +63,7 @@ $$
 \begin{pmatrix}A^{\mathsf T}P+PA&PB-C^{\mathsf T}\cr B^{\mathsf T}P-C&-(D+D^{\mathsf T})\end{pmatrix}\preceq 0
 $$
 
-이것을 양의 실수 보조정리(positive real lemma)라 한다. $A$ 가 안정하면 $P$ 를 양의 정부호로 고를 수 있고, $x^{\mathsf T}Px$ 가 직관 절의 $V$ 처럼 저장 함수가 된다.
+이것을 양의 실수 보조정리(positive real lemma)라 한다. $A$ 가 안정하면 $P$ 를 양의 정부호로 고를 수 있고, $x^{\mathsf T}Px$ 가 직관 절의 $V$ 처럼 저장 함수(storage function)가 된다.
 
 ## Lyapunov 부등식과의 관계
 
@@ -72,7 +72,7 @@ $B=0$ 이고 $M=\mathrm{diag}(Q,0)$ 이면 2 는 $A^{\mathsf T}P+PA+Q\preceq 0$ 
 # 활용
 
 - 절대 안정성. 선형 부분 $G$ 와 기울기가 구간 $\lbrack 0,k\rbrack$ 에 드는 비선형 되먹임으로 된 Lur'e 계에서, [원 판정법](circle-criterion.md)과 [Popov 판정법](popov-criterion.md)은 $G$ 의 진동수 조건이다. 이 보조정리는 그 조건에서 이차 Lyapunov 함수 $x^{\mathsf T}Px$ 를 만들어 안정성을 증명한다[^1].
-- [유계 실수 보조정리](bounded-real-lemma.md). $M$ 의 블록을 $C^{\mathsf T}C$, $C^{\mathsf T}D$, $D^{\mathsf T}C$, $D^{\mathsf T}D-\gamma^2I$ 로 두면 1 은 모든 $\omega$ 에서 $G(i\omega)$ 의 가장 큰 특이값이 $\gamma$ 이하라는 조건이다. 이 판본으로 $H^\infty$ 노름의 계산과 제어기 설계가 행렬 부등식 문제가 된다.
+- [유계 실수 보조정리](bounded-real-lemma.md). $M$ 의 블록을 $C^{\mathsf T}C$, $C^{\mathsf T}D$, $D^{\mathsf T}C$, $D^{\mathsf T}D-\gamma^2I$ 로 두면 1 은 모든 $\omega$ 에서 $G(i\omega)$ 의 가장 큰 [특이값](singular-value-decomposition.md)이 $\gamma$ 이하라는 조건이다. 이 판본으로 $H^\infty$ 노름의 계산과 제어기 설계가 행렬 부등식 문제가 된다.
 - 행렬 부등식 제어. 수동성, 이득, 지연 같은 진동수 영역의 요구를 $P$ 에 대한 선형 행렬 부등식으로 바꾸어 반정부호 계획법으로 푼다.
 
 [^1]: R. E. Kalman, "Lyapunov functions for the problem of Lur'e in automatic control", *Proceedings of the National Academy of Sciences* 49 (1963), 201–205.
