@@ -24,7 +24,7 @@ $$
 \Delta^n=\Bigl\lbrace x\in\mathbb R^{n+1}:x_i\ge 0,\thinspace\textstyle\sum_i x_i=1\Bigr\rbrace
 $$
 
-이고 꼭짓점은 표준 기저 벡터 $e_0,\dots,e_n$ 이다. $S\subseteq\lbrace 0,\dots,n\rbrace$ 에 대해 $\Delta_S=\lbrace x\in\Delta^n:i\notin S$ 이면 $x_i=0\rbrace$ 를 $S$ 가 정하는 **면(face)** 이라 한다. $n=2$ 에서 $\Delta_{\lbrace 0,1\rbrace}$ 은 꼭짓점 $e_0,e_1$ 을 잇는 변이고 $\Delta_{\lbrace 2\rbrace}=\lbrace e_2\rbrace$ 다.
+이고 꼭짓점은 표준 기저 벡터 $e_0,\dots,e_n$ 이다. $S\subseteq\lbrace 0,\dots,n\rbrace$ 에 대해, $i\notin S$ 인 좌표 $x_i$ 가 모두 $0$ 인 점 $x\in\Delta^n$ 의 집합 $\Delta_S$ 를 $S$ 가 정하는 **면(face)** 이라 한다. $n=2$ 에서 $\Delta_{\lbrace 0,1\rbrace}$ 은 꼭짓점 $e_0,e_1$ 을 잇는 변이고 $\Delta_{\lbrace 2\rbrace}=\lbrace e_2\rbrace$ 다.
 
 ## KKM 덮개
 
@@ -64,7 +64,13 @@ $$
 
 로 둔다. $f$ 가 연속이므로 각 $A_i$ 는 닫혀 있다. $x\in\Delta_S$ 이면 $\sum_{i\in S}x_i=1$ 이고 $\sum_{i\in S}f(x)\_i\le 1$ 이므로 어떤 $i\in S$ 에서 $f(x)\_i\le x_i$ 이고, 따라서 $A_i$ 들이 KKM 덮개다. 공통점 $x$ 는 모든 좌표에서 $f(x)\_i\le x_i$ 를 만족하는데 두 점의 좌표합이 모두 $1$ 이므로 좌표마다 등식이고 $f(x)=x$ 다.
 
-역방향은 덮개에서 사상을 만든다. $A_i$ 까지의 거리로 가중을 주어 $\Delta^n$ 에서 자신으로 가는 연속사상을 세우면, 공통점이 없다는 가정 아래 그 사상의 고정점이 모순을 준다.
+역방향은 덮개에서 사상을 만든다. 공통점이 없다고 하면 모든 $x$ 가 어떤 $A_i$ 밖에 있으므로 거리 $d(x,A_i)$ 의 합 $D(x)$ 가 양수다. 그래서 다음 사상이 연속으로 정의된다.
+
+$$
+f(x)=\sum_{i=0}^{n}\frac{d(x,A_i)}{D(x)}\thinspace e_i
+$$
+
+Brouwer 정리로 고정점 $x$ 가 있고, $x_i=d(x,A_i)/D(x)$ 다. $x_i\gt 0$ 인 번호의 집합을 $S$ 라 하면 $x\in\Delta_S$ 이므로 KKM 조건으로 어떤 $i\in S$ 에서 $x\in A_i$ 다. 그러면 $d(x,A_i)=0$ 이라 $x_i=0$ 이 되어 $i\in S$ 에 어긋난다.
 
 ## 열린 덮개 판본
 

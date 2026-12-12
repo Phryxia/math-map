@@ -46,7 +46,7 @@ $$
 
 직관 절의 배치는 $3\cdot 1+0\cdot 6=3$ 으로 등호를 만족한다.
 
-증명의 요지. 평면을 [실사영공간](real-projective-space.md) $\mathbb{RP}^2$ 에 넣고 점과 직선을 맞바꾸면, $P$ 의 점은 직선이 되고 $k$ 개의 점을 지나는 연결 직선은 직선 $k$ 개가 만나는 꼭짓점이 된다. 이 직선들이 사영평면을 나눈 그림에서 꼭짓점은 $V=\sum t_k$ 개, 변은 $E=\sum k\thinspace t_k$ 개다. 사영평면의 [Euler 지표](euler-characteristic.md)는 $1$ 이므로 $V-E+F=1$ 이고, 면마다 변이 셋 이상이므로 $3F\le 2E$ 다. 둘을 합치면 $3V-E\ge 3$ 이 나온다.
+증명의 요지. 평면을 [실사영공간](real-projective-space.md) $\mathbb{RP}^2$ 에 넣고 점과 직선을 맞바꾸면, $P$ 의 점은 직선이 되고 $k$ 개의 점을 지나는 연결 직선은 직선 $k$ 개가 만나는 꼭짓점이 된다. 이 직선들이 사영평면을 나눈 그림에서 꼭짓점은 $V=\sum t_k$ 개, 변은 $E=\sum k\thinspace t_k$ 개다. 사영평면의 [Euler 지표](euler-characteristic.md)는 $1$ 이므로 $V-E+F=1$ 이고, 면마다 변이 셋 이상이므로 $3F\le 2E$ 다. 둘을 합치면 $1=V-E+F\le V-E+2E/3$ 이고, 양변에 $3$ 을 곱하면 $3V-E\ge 3$ 이 나온다. 여기에 $V$ 와 $E$ 의 합을 넣으면 $3V-E$ 는 각 $t_k$ 에 $3-k$ 를 곱해 더한 값이므로 Melchior 부등식이다.
 
 ## 연결 직선의 개수
 
