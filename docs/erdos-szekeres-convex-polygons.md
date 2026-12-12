@@ -32,7 +32,11 @@ $$
 g(k,l)=\binom{k+l-4}{k-2}+1
 $$
 
-이다[^1]. 따라서 $\mathrm{ES}(n)\le g(n,n)=\binom{2n-4}{n-2}+1\approx 4^n/\sqrt n$ 이다.
+이다[^1]. 따라서 다음 상한이 나온다.
+
+$$
+\mathrm{ES}(n)\le g(n,n)=\binom{2n-4}{n-2}+1\approx\frac{4^n}{\sqrt n}
+$$
 
 증명의 요지. $g(k,3)=k$ 와 $g(3,l)=l$ 에서 시작해 $g(k,l)\le g(k-1,l)+g(k,l-1)-1$ 을 보인다. 점 집합 $S$ 에서 점 $k-1$ 개 컵의 오른쪽 끝점이 되는 점의 집합을 $E$ 라 한다. $S\setminus E$ 에는 점 $k-1$ 개 컵이 없으므로 점 $l$ 개 캡이 없다면 $\lvert S\setminus E\rvert\lt g(k-1,l)$ 이고, 그래서 $\lvert E\rvert\ge g(k,l-1)$ 이다.
 
@@ -40,7 +44,11 @@ $E$ 에 점 $k$ 개 컵이 없으면 점 $l-1$ 개 캡이 있고, 그 왼쪽 끝
 
 ## 하한의 구성
 
-Erdős 와 Szekeres 는 볼록 위치의 $n$ 개 점이 없는 일반 위치의 점 $2^{n-2}$ 개를 구성했다[^2]. 컵과 캡의 정리에서 등호를 주는 점 집합들을 $k+l=n+2$ 인 $(k,l)$ 마다 하나씩 만들고, 서로 멀리 떨어뜨려 이어 붙인다. 개수는 $\sum_{i}\binom{n-2}{i}=2^{n-2}$ 이다.
+Erdős 와 Szekeres 는 볼록 위치의 $n$ 개 점이 없는 일반 위치의 점 $2^{n-2}$ 개를 구성했다[^2]. 컵과 캡의 정리에서 등호를 주는 점 집합들을 $k+l=n+2$ 인 $(k,l)$ 마다 하나씩 만들고, 서로 멀리 떨어뜨려 이어 붙인다. $(k,l)$ 조각은 점이 $g(k,l)-1=\binom{n-2}{k-2}$ 개이므로 전체 개수는 다음과 같다.
+
+$$
+\sum_{k=2}^{n}\binom{n-2}{k-2}=2^{n-2}
+$$
 
 **Erdős–Szekeres 추측(Erdős–Szekeres conjecture)** 은 모든 $n\ge 3$ 에서 $\mathrm{ES}(n)=2^{n-2}+1$ 이라는 진술이다. $n\le 6$ 에서 확인되었다. $\mathrm{ES}(5)=9$ 는 J. D. Kalbfleisch, J. G. Kalbfleisch, R. G. Stanton 이[^3], $\mathrm{ES}(6)=17$ 은 G. Szekeres 와 L. Peters 가 컴퓨터 탐색으로 증명했다[^4].
 
