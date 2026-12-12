@@ -125,6 +125,7 @@ $$
 
 ## 더 알아보기
 
+- [CEV 모형](cev-model.md)
 - [SABR 모형](sabr-model.md)
 - [확률적 국소 변동성 모형](stochastic-local-volatility.md)
 
