@@ -287,6 +287,7 @@ graph TD
 - [확률미분방정식](stochastic-differential-equations.md): 잡음 항이 들어간 미분방정식의 해와 그 밀도
 - [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md): 한 값 쪽으로 끌려 돌아오는 Gauss–Markov 과정, 해의 표현과 정상분포, 지수 감소 공분산
   - [Vasicek 모형](vasicek-model.md): 단기 금리를 Ornstein–Uhlenbeck 과정으로 둔 금리 모형, 정규분포인 금리와 음수 금리의 확률, 금리 적분의 평균과 분산으로 얻는 할인채 가격, 수익률 곡선의 극한, 처음 곡선에 맞춘 Hull–White 판본
+    - [Heath–Jarrow–Morton 체계](heath-jarrow-morton.md): 오늘의 선도금리 곡선 전체를 출발점으로 흔드는 금리 모형의 틀, 흔들림이 표류를 정하는 무차익 조건, Ho–Lee 와 Hull–White 를 특수 사례로 얻는 것, 곡선을 상태로 들고 다니는 비 Markov 성
   - [기하 Brown 운동](geometric-brownian-motion.md): 변화가 현재 값에 비례하는 과정, 로그정규 해와 성장률의 σ²/2 감소, 지수 martingale
 - [Bessel 과정](bessel-processes.md): 여러 차원 Brown 운동의 출발점까지 거리, 차원 2 를 경계로 갈리는 원점 도달, 제곱 Bessel 과정의 가법성과 Pitman 정리
   - [Doob h 변환](doob-h-transform.md): 조화함수의 비를 전이확률에 곱해 사건을 조건으로 건 과정을 만드는 변환, 이기는 판만 모은 도박꾼의 걷기, 0 에 닿지 않는 Brown 운동으로서의 3차원 Bessel 과정, Brown 다리와 부딪히지 않는 Brown 운동
