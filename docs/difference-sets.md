@@ -36,19 +36,29 @@ $D$ 가 $(v,k,\lambda)$ 차분집합이면 평행이동 $Dg$ ($g\in G$) 를 블�
 
 ## 지표 판정
 
-$G$ 가 가환이면, $D$ 가 $(v,k,\lambda)$ 차분집합인 것은 자명하지 않은 모든 지표 $\chi:G\to\mathbb C^\times$ 에 대해
+가환군 $G$ 의 지표(character)는 군 준동형 $\chi:G\to\mathbb C^\times$ 이고, 모든 원소를 $1$ 로 보내지 않는 지표를 자명하지 않다고 한다. $G$ 가 가환이면, $D$ 가 $(v,k,\lambda)$ 차분집합인 것은 자명하지 않은 모든 지표 $\chi$ 에 대해
 
 $$
 \Bigl\vert\sum_{d\in D}\chi(d)\Bigr\vert^2=k-\lambda
 $$
 
-인 것과 동치다[^1]. 좌변을 전개하면 $\sum_{d,d'}\chi(d-d')$ 이고, 차의 개수가 고르면 $k+\lambda\sum_{g\ne 0}\chi(g)=k-\lambda$ 다. 역은 [이산 Fourier 변환](fourier.md)의 역변환으로 차의 개수를 되찾는 것이다. $\mathbb Z/7$ 에서 $\zeta=e^{2\pi i/7}$ 로 두면 다음이 나온다.
+인 것과 동치다[^1]. $\vert\chi(d')\vert=1$ 이라 $\overline{\chi(d')}=\chi(-d')$ 이므로 좌변은 다음과 같이 전개된다.
+
+$$
+\begin{aligned}
+\Bigl\vert\sum_{d\in D}\chi(d)\Bigr\vert^2
+&=\sum_{d,d'\in D}\chi(d-d')\cr
+&=k+\lambda\sum_{g\ne 0}\chi(g)
+\end{aligned}
+$$
+
+둘째 줄은 $d=d'$ 인 $k$ 쌍이 $\chi(0)=1$ 을 주고, 나머지 쌍의 차가 $0$ 이 아닌 원소를 $\lambda$ 번씩 덮는다는 것이다. 자명하지 않은 지표는 $\sum_{g\in G}\chi(g)=0$ 이므로 $\sum_{g\ne 0}\chi(g)=-1$ 이고, 값은 $k-\lambda$ 다. 역은 [이산 Fourier 변환](fourier.md)의 역변환으로 차의 개수를 되찾는 것이다. $\mathbb Z/7$ 에서 $\zeta=e^{2\pi i/7}$ 로 두면 다음이 나온다.
 
 $$
 \zeta+\zeta^2+\zeta^4=\frac{-1+i\sqrt7}2
 $$
 
-절댓값의 제곱은 $\frac{1+7}4=2=3-1$ 이다.
+절댓값의 제곱은 $(1+7)/4=2$ 이고, $k-\lambda=3-1$ 과 같다.
 
 ## Paley 차분집합
 

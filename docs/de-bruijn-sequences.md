@@ -80,7 +80,7 @@ $$
 s_{i+n}=c_{n-1}s_{i+n-1}+\cdots+c_0s_i
 $$
 
-이 점화식은 영이 아닌 초깃값에서 주기 $2^n-1$ 인 수열을 낸다. 한 주기 안에 영이 아닌 길이 $n$ 문자열이 모두 한 번씩 나오고 $0\cdots 0$ 만 빠지므로, $n-1$ 개의 $0$ 이 이어진 자리에 $0$ 하나를 더 넣으면 de Bruijn 수열이 된다. 이 수열을 **최대 길이 수열(maximum length sequence, m-sequence)** 이라 하고, [선형 되먹임 자리이동 레지스터](linear-feedback-shift-registers.md)로 한 글자에 상수 시간에 생성한다.
+여기서 $c_0,\dots,c_{n-1}\in\mathbb F_2$ 는 다항식 $x^n+c_{n-1}x^{n-1}+\cdots+c_0$ 이 원시 다항식이 되게 고른 계수다. 이 점화식은 영이 아닌 초깃값에서 주기 $2^n-1$ 인 수열을 낸다. 한 주기 안에 영이 아닌 길이 $n$ 문자열이 모두 한 번씩 나오고 $0\cdots 0$ 만 빠지므로, $n-1$ 개의 $0$ 이 이어진 자리에 $0$ 하나를 더 넣으면 de Bruijn 수열이 된다. 이 수열을 **최대 길이 수열(maximum length sequence, m-sequence)** 이라 하고, [선형 되먹임 자리이동 레지스터](linear-feedback-shift-registers.md)로 한 글자에 상수 시간에 생성한다.
 
 # 활용
 

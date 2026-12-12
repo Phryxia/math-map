@@ -37,7 +37,7 @@ $$
 
 ## 순열, 조합, 이항계수
 
-$n$ 개 원소에서 $k$ 개를 순서를 구분해 뽑는 방법의 수인 **순열(permutation)** 의 수와, 순서를 무시해 뽑는 방법의 수인 **조합(combination)** 의 수를 각각 다음과 같이 정의한다. 뒤의 수를 **이항계수(binomial coefficient)** 라 한다.
+$0\le k\le n$ 인 정수 $n,k$ 에 대해, $n$ 개 원소에서 $k$ 개를 순서를 구분해 뽑는 방법의 수인 **순열(permutation)** 의 수와, 순서를 무시해 뽑는 방법의 수인 **조합(combination)** 의 수를 각각 다음과 같이 정의한다. 뒤의 수를 **이항계수(binomial coefficient)** 라 한다.
 
 $$
 P(n,k)=\frac{n!}{(n-k)!}=n(n-1)\cdots(n-k+1),
@@ -61,7 +61,7 @@ $$
 
 ## 이항정리
 
-가환환에서 다음이 성립한다[^1].
+가환환의 두 원소 $x,y$ 와 음이 아닌 정수 $n$ 에 대해 다음이 성립한다[^1].
 
 $$
 (x+y)^n=\sum_{k=0}^{n}\binom{n}{k}x^{k}y^{\thinspace n-k}
@@ -69,7 +69,7 @@ $$
 
 증명은 전개항을 세는 것이다. 곱 $(x+y)(x+y)\cdots(x+y)$ 를 분배법칙으로 펼치면 각 인자에서 $x$ 또는 $y$ 를 고르는 모든 방법이 한 항씩 나타난다. $x$ 를 고른 인자의 집합이 $k$ 원소일 때 항은 $x^ky^{n-k}$ 이고, 그런 집합의 개수가 이항계수다.
 
-다항정리는 같은 논증의 일반형이다.
+다항정리는 같은 논증의 일반형이다. 각 인자에서 $x_1,\dots,x_m$ 가운데 하나를 고르고, $x_i$ 를 고른 인자의 수를 $k_i$ 라 하면 그런 고르기의 수가 다항계수다. 합은 합이 $n$ 인 음이 아닌 정수 $k_1,\dots,k_m$ 전체에 걸친다.
 
 $$
 (x_1+\cdots+x_m)^n=\sum_{k_1+\cdots+k_m=n}\binom{n}{k_1,\dots,k_m}\thinspace x_1^{k_1}\cdots x_m^{k_m}
@@ -77,7 +77,7 @@ $$
 
 ## Pascal 점화식과 대칭성
 
-첫 식이 Pascal 점화식(Pascal's rule)이다.
+$n\ge 1$ 과 정수 $k$ 에 대해 다음 두 식이 성립한다. 첫 식을 Pascal 점화식(Pascal's rule)이라 한다.
 
 $$
 \binom{n}{k}=\binom{n-1}{k-1}+\binom{n-1}{k},
@@ -103,7 +103,7 @@ $$
 
 ## 중복조합과 막대-별 대응
 
-$n$ 종류에서 중복을 허용해 $k$ 개를 뽑는 방법인 중복조합(multiset)의 개수, 곧 $x_1+\cdots+x_n=k$ 의 음이 아닌 정수해의 개수는 다음과 같다.
+$n$ 종류에서 중복을 허용해 $k$ 개를 뽑는 방법을 중복조합이라 하고, 그 개수를 기호 $\left(\negthinspace\binom{n}{k}\negthinspace\right)$ 로 쓴다(multiset coefficient). $i$ 번째 종류를 $x_i$ 개 뽑는다고 하면 이 개수는 $x_1+\cdots+x_n=k$ 의 음이 아닌 정수해의 개수이고, 값은 다음과 같다.
 
 $$
 \left(\negthinspace\negthinspace\binom{n}{k}\negthinspace\negthinspace\right)=\binom{n+k-1}{k}
@@ -129,7 +129,7 @@ $$
 
 ## 대수와 정수론
 
-[군](groups.md)의 Lagrange 정리(Lagrange's theorem)는 잉여류가 같은 크기라는 나눗셈 원리다. [군 작용](group-actions.md)에서 궤도-안정자 정리(orbit-stabilizer theorem)도 같은 형태이며, [Burnside 보조정리](burnside-lemma.md)는 대칭을 무시한 셈에 쓰인다. [정수의 합동](modular-arithmetic.md)에서 이항계수를 소수로 나눈 나머지에 관한 [Lucas 정리](lucas-theorem.md)와 이항계수를 나누는 소수의 거듭제곱에 관한 Kummer 정리(Kummer's theorem)가 나온다.
+유한 [군](groups.md) $G$ 의 부분군 $H$ 의 크기가 $|G|$ 를 나눈다는 Lagrange 정리(Lagrange's theorem)는 $G$ 의 원소를 자기가 속한 잉여류로 보내는 사상에 나눗셈 원리를 쓴 것이다. 섬유인 잉여류가 모두 $|H|$ 개이므로 $|G|$ 는 $|H|$ 와 잉여류 수의 곱이다. [군 작용](group-actions.md)에서 궤도-안정자 정리(orbit-stabilizer theorem)도 같은 형태이며, [Burnside 보조정리](burnside-lemma.md)는 대칭을 무시한 셈에 쓰인다. [정수의 합동](modular-arithmetic.md)에서 이항계수를 소수로 나눈 나머지에 관한 [Lucas 정리](lucas-theorem.md)와 소수 $p$ 가 $\binom{m+n}{m}$ 을 나누는 최대 지수가 $m$ 과 $n$ 을 $p$ 진법으로 더할 때 받아올림이 일어나는 횟수와 같다는 Kummer 정리(Kummer's theorem)가 나온다.
 
 [^1]: MIT OpenCourseWare, Mathematics for Computer Science (6.042J), Chapter 15 "Cardinality Rules". https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/
 
