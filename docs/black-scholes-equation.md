@@ -106,6 +106,7 @@ $$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
 
 - [미국형 옵션](american-options.md)
 - [장벽 옵션](barrier-options.md)
+- [Asian 옵션](asian-options.md)
 
 ### 다른 기초 가격
 
