@@ -110,5 +110,6 @@ $\theta$ 의 근이 단위원에 가까우면 그 진동수에서 스펙트럼�
 - [ARFIMA 모형](arfima-models.md)
 - [Whittle 추정량](whittle-estimator.md)
 - [ARMA 모형의 상태공간 표현](arma-state-space.md)
+- [GARCH 모형](garch-models.md)
 
 #statistics #probability #signal_processing
