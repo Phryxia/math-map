@@ -12,7 +12,7 @@
 
 이 값만 작게 하려 하면 사슬이 끝없이 아래로 늘어진다. 사슬의 길이 $\int\sqrt{1+y'^2}\thinspace dx$ 는 정해진 값이므로 그 조건 아래에서 최소를 찾아야 하고, 이것이 구속조건이 붙은 [변분법](calculus-of-variations.md)의 문제다.
 
-구속조건은 Lagrange 곱수(Lagrange multiplier) $\lambda$ 를 써서 $y-\lambda$ 를 높이 자리에 놓는 것으로 처리된다. 바뀐 피적분함수에는 $x$ 가 명시적으로 없으므로 Beltrami 항등식(Beltrami identity)으로 한 번 적분되고, 남는 1 계 방정식의 해가 [쌍곡함수](hyperbolic-functions.md) 가운데 쌍곡코사인 $\cosh$ 다.
+Lagrange 곱수(Lagrange multiplier) $\lambda$ 를 쓰면 구속조건 없이 위치 에너지에서 길이의 $\rho g\lambda$ 배를 뺀 값을 가장 작게 하는 문제로 바뀐다. 이 값의 피적분함수는 $\rho g(y-\lambda)\sqrt{1+y'^2}$ 이라 위치 에너지의 높이 $y$ 를 $y-\lambda$ 로 바꾼 꼴이다. 바뀐 피적분함수에는 $x$ 가 명시적으로 없으므로 Beltrami 항등식(Beltrami identity)으로 한 번 적분되고, 남는 1 계 방정식의 해가 [쌍곡함수](hyperbolic-functions.md) 가운데 쌍곡코사인 $\cosh$ 다.
 
 # 정의
 

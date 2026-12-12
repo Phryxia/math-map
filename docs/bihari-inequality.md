@@ -10,13 +10,13 @@
 
 두 해의 차이 $u(t)=\vert x(t)-y(t)\vert$ 는 $u(t)\le\int_0^t w(u(s))\thinspace ds$ 를 만족한다. Grönwall 부등식은 피적분함수가 $u$ 의 상수배일 때만 쓸 수 있어 여기서는 쓸 수 없다.
 
-Grönwall 부등식의 증명처럼 우변에 작은 양 $\varepsilon$ 을 더한 $v(t)=\varepsilon+\int_0^t w(u(s))\thinspace ds$ 를 본다. $w$ 가 작은 $r$ 에서 증가하므로 $v'=w(u)\le w(v)$ 이고, $v'/w(v)\le 1$ 이다. $G(r)=\int_{r}^{1/e}ds/w(s)=\log\log(1/r)$ 로 두면 $G$ 는 감소하고 $\frac{d}{dt}G(v(t))=-v'/w(v)\ge -1$ 이므로
+Grönwall 부등식의 증명처럼 우변에 작은 양 $\varepsilon$ 을 더한 $v(t)=\varepsilon+\int_0^t w(u(s))\thinspace ds$ 를 본다. $w$ 가 작은 $r$ 에서 증가하므로 $v'=w(u)\le w(v)$ 이고, $v'/w(v)\le 1$ 이다. $G(r)=\int_{1/e}^{r}ds/w(s)=-\log\log(1/r)$ 로 두면 $\frac{d}{dt}G(v(t))=v'/w(v)\le 1$ 이므로 $G(v(t))\le G(\varepsilon)+t$ 이고, 부호를 바꾸면 다음이다.
 
 $$
 \log\log\frac1{v(t)}\ge\log\log\frac1\varepsilon-t
 $$
 
-이다. $\varepsilon\to 0$ 이면 우변이 $\infty$ 로 가므로 $v(t)\to 0$ 이고, $u(t)\le v(t)$ 이므로 $u(t)=0$ 이다. 두 해는 같다. 우변이 $\infty$ 로 간 것은 $\int_0 ds/w(s)=\infty$ 와 같은 말이다.
+$\varepsilon\to 0$ 이면 우변이 $\infty$ 로 가므로 $v(t)\to 0$ 이고, $u(t)\le v(t)$ 이므로 $u(t)=0$ 이다. 두 해는 같다. 우변이 $\infty$ 로 간 것은 $\int_0 ds/w(s)=\infty$ 와 같은 말이다.
 
 # 정의
 
