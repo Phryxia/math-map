@@ -48,7 +48,7 @@ $X_n=X_0+M_n+A_n$ 에서 $(M_n)$ 이 martingale, $(A_n)$ 이 예측 가능, $M_0
 
 $(X_n)$ 이 submartingale 인 것과 $(A_n)$ 이 증가하는 것이 동치다. supermartingale 이면 감소하고, martingale 이면 $A_n\equiv 0$ 이다.
 
-증분 $A_n-A_{n-1}=\mathbb E\lbrack X_n\mid\mathcal F_{n-1}\rbrack-X_{n-1}$ 의 부호가 submartingale 조건과 같은 식이므로 세 경우가 바로 따라온다. submartingale 은 martingale 과 증가과정의 합이고, 그 증가과정의 극한 $A_\infty$ 가 적분 가능한지가 수렴 판정의 조건이다.
+증분 $A_n-A_{n-1}=\mathbb E\lbrack X_n\mid\mathcal F_{n-1}\rbrack-X_{n-1}$ 의 부호가 submartingale 조건과 같은 식이므로 세 경우가 바로 따라온다. 따라서 submartingale 은 martingale 과 예측 가능한 증가과정의 합이다.
 
 ## L² 수렴 판정
 

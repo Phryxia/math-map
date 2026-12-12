@@ -24,7 +24,7 @@ $$
 
 ## 독립인 합
 
-$X=X\_1+\cdots+X\_n$ 이 독립이면 $M\_X(\lambda)=\prod\_iM\_{X\_i}(\lambda)$ 다. 같은 분포이면 상한이 $e^{-n\Lambda^\ast(a)}$ 꼴이 된다. 여기서 $a$ 는 평균 $X/n$ 이 넘을 값이다.
+$X=X\_1+\cdots+X\_n$ 이고 $X\_i$ 가 독립이면 $M\_X(\lambda)=\prod\_iM\_{X\_i}(\lambda)$ 다. $X\_i$ 가 같은 분포이면 표본평균 $X/n$ 이 $a$ 이상일 확률 $P(X/n\ge a)$ 의 상한이 $e^{-n\Lambda^\ast(a)}$ 이고, 지수의 $\Lambda^\ast(a)$ 는 다음과 같다.
 
 $$
 \Lambda^\ast(a)=\sup_{\lambda\gt 0}\bigl(\lambda a-\log M\_{X\_1}(\lambda)\bigr)

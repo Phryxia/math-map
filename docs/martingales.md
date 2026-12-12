@@ -28,7 +28,7 @@ E[X_{n+1} \mid \mathcal{F}\_n] \ge X_n, \qquad
 E[X_{n+1} \mid \mathcal{F}\_n] \le X_n .
 $$
 
-유리한 게임이면 예측값이 현재보다 크고(submartingale), 불리하면 작다(supermartingale). 이름과 부등호 방향이 반대인 것은 supermartingale 이 감소 경향을 갖는 과정이어서이고, [조화함수](harmonic-functions.md)·우조화함수(superharmonic) 용법과 맞춘 관례다.
+유리한 게임이면 예측값이 현재보다 크고(submartingale), 불리하면 작다(supermartingale). supermartingale 은 기댓값이 줄어드는데도 이름에 super 가 붙는다. 이 이름은 [조화함수](harmonic-functions.md)의 용어에서 왔다. 우조화함수(superharmonic function)는 값이 주변 평균 이상인 함수이고, 우조화함수에 Markov 연쇄를 넣은 과정이 supermartingale 이 된다.
 
 직관 절의 게임에서 $\xi_k$ 를 $k$ 번째 판의 득실 $\pm 1$ 이라 하면 재산 $S_n=k+\xi_1+\dots+\xi_n$ 은 다음이 성립하므로 martingale 이다.
 
@@ -96,7 +96,7 @@ $(X_n)$ 이 martingale 이면 정지된 과정 $(X_{T \wedge n})$ 도 martingale
 
 조건이 없으면 정리는 거짓이다. 대칭 무작위 걷기에서 $T = \inf\lbrace n : S_n = 1\rbrace$ 은 거의 확실하게 유한하지만 $E[S_T] = 1 \neq 0 = E[S_0]$ 이다.
 
-두 배로 걸기인 martingale 배팅 전략이 "확실한 이익"을 주지 못하는 이유도 이 반례와 같다. 실제로는 $E[T] = \infty$ 이거나 무한한 자금이 필요하다.
+직관 절의 두 배 전략도 같은 꼴이다. $T$ 는 평균 $2$ 판으로 끝나지만, 지는 동안 잃은 돈이 $2^n-1$ 원까지 한없이 커져 $(X_{T\wedge n})$ 도 증분도 유계가 아니다. 그래서 세 조건이 모두 깨지고, 실제로 이 전략을 쓰려면 무한한 자금이 필요하다.
 
 ## 도박꾼 파산
 
@@ -130,7 +130,7 @@ $$
 E\Big[\max_{k \le n} |X_k|^p\Big] \thickspace\le\thickspace \Big(\frac{p}{p-1}\Big)^p E\big[|X_n|^p\big]
 $$
 
-은 위 부등식과 층 공식(layer cake), [Hölder 부등식](holder-inequality.md)으로 얻는다. $p = 2$ 인 경우가 가장 많이 쓰이며, 무작위 걷기의 최대 편차 추정과 확률적분의 등거리 성질(Itô isometry)의 이산 대응물이 된다.
+은 위 부등식과 층 공식(layer cake), [Hölder 부등식](holder-inequality.md)으로 얻는다. $p = 2$ 인 경우가 가장 많이 쓰이며, 무작위 걷기의 최대 편차를 추정하는 데 쓰이고, 연속시간 판은 Brown 운동과 확률적분의 최댓값을 누르는 데 쓰인다.
 
 ## Upcrossing 부등식과 수렴 정리
 
