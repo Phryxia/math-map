@@ -107,7 +107,7 @@ $$
 # 활용
 
 - 이색 옵션의 가격. 장벽 옵션처럼 경로에 따라 보수가 정해지는 계약의 가격을, 시장의 유럽형 콜 가격을 모두 맞춘 모형에서 계산한다. Dupire 방정식이나 원래의 가격 편미분방정식을 수치로 푼다.
-- 확률적 국소 변동성. 확률적 변동성 모형의 분산에 함수 $L(t,S)$ 를 곱하고, Gyöngy 정리의 조건부 기댓값이 시장의 국소 변동성과 같아지게 $L$ 을 정한다. 콜 가격은 시장과 맞고 곡선의 움직임은 확률적 변동성 쪽을 따른다.
+- [확률적 국소 변동성](stochastic-local-volatility.md). 확률적 변동성 모형의 분산에 함수 $L(t,S)$ 를 곱하고, Gyöngy 정리의 조건부 기댓값이 시장의 국소 변동성과 같아지게 $L$ 을 정한다. 콜 가격은 시장과 맞고 곡선의 움직임은 확률적 변동성 쪽을 따른다.
 - 모형에 의존하지 않는 범위와의 비교. 두 만기의 주가 분포만 알 때 이색 옵션 가격이 가질 수 있는 범위는 [Martingale 최적 수송](martingale-optimal-transport.md)이 준다. 국소 변동성 모형의 가격은 그 범위 안의 한 값이다.
 
 [^1]: Douglas T. Breeden and Robert H. Litzenberger, "Prices of state-contingent claims implicit in option prices", *Journal of Business* 51 (1978), 621–651.
@@ -126,5 +126,6 @@ $$
 ## 더 알아보기
 
 - [SABR 모형](sabr-model.md)
+- [확률적 국소 변동성 모형](stochastic-local-volatility.md)
 
 #probability #analysis

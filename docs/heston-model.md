@@ -136,5 +136,6 @@ $\rho$ 는 곡선의 기울기를, $\xi$ 는 곡률을 정한다. $\rho\lt 0$ �
 ## 더 알아보기
 
 - [SABR 모형](sabr-model.md)
+- [확률적 국소 변동성 모형](stochastic-local-volatility.md)
 
 #probability #statistics
