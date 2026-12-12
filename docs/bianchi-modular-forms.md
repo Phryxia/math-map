@@ -2,13 +2,13 @@
 
 # 개요
 
-**Bianchi 모듈러 형식(Bianchi modular form)** 은 허수이차체 위에서 모듈러 형식이 하던 일을 하는 함수다. 유리수 위의 곡선 $y^2+y=x^3-x^2$ 을 Gauss 정수의 소아이디얼마다 법으로 줄여 해를 세면 아이디얼마다 정수가 하나씩 나온다. 이 정수들을 계수로 갖는 함수는 상반평면이 아니라 쌍곡 3 공간 위에 있고, [Bianchi 군](bianchi-groups.md)의 작용에서 불변인 미분형식으로 정의된다.
+**Bianchi 모듈러 형식(Bianchi modular form)** 은 $\mathbb Q(i)$ 처럼 유리수에 음수의 제곱근을 더한 체인 허수이차체(imaginary quadratic field) 위에서 [모듈러 형식](modular-forms.md)이 하던 일을 하는 함수다. 유리수 위의 곡선 $y^2+y=x^3-x^2$ 을 [Gauss 정수](gaussian-integers.md)의 소아이디얼마다 법으로 줄여 해를 세면 아이디얼마다 정수가 하나씩 나온다. 이 정수들을 계수로 갖는 함수는 상반평면이 아니라 쌍곡 3 공간 위에 있고, [Bianchi 군](bianchi-groups.md)의 작용에서 불변인 미분형식으로 정의된다.
 
 # 직관
 
-곡선 $E\colon y^2+y=x^3-x^2$ 을 유리수 위에서 보면, 소수 $p$ 마다 $a_p=p+1-\char35{}E(\mathbb F_p)$ 가 [모듈러 형식](modular-forms.md) $q\prod_{n\ge 1}(1-q^n)^2(1-q^{11n})^2$ 의 $q^p$ 계수와 같다. [Eichler–Shimura 관계](eichler-shimura.md)에서 $a_2=-2$, $a_3=-1$ 이고, 급수의 $q^5$ 계수에서 $a_5=1$ 이다.
+곡선 $E\colon y^2+y=x^3-x^2$ 을 유리수 위에서 보면, 소수 $p$ 마다 $a_p=p+1-\char35{}E(\mathbb F_p)$ 가 모듈러 형식 $q\prod_{n\ge 1}(1-q^n)^2(1-q^{11n})^2$ 의 $q^p$ 계수와 같다. [Eichler–Shimura 관계](eichler-shimura.md)에서 $a_2=-2$, $a_3=-1$ 이고, 급수의 $q^5$ 계수에서 $a_5=1$ 이다.
 
-같은 곡선을 [Gauss 정수](gaussian-integers.md) $\mathbb Z\lbrack i\rbrack$ 위에서 본다. 소아이디얼 $\mathfrak p$ 마다 잉여체 $\mathbb Z\lbrack i\rbrack/\mathfrak p$ 위의 해를 세고 $a_{\mathfrak p}=N\mathfrak p+1-\char35{}E(\mathbb Z\lbrack i\rbrack/\mathfrak p)$ 로 둔다. $N\mathfrak p$ 는 잉여체의 원소 수다.
+같은 곡선을 Gauss 정수 $\mathbb Z\lbrack i\rbrack$ 위에서 본다. 소아이디얼 $\mathfrak p$ 마다 잉여체 $\mathbb Z\lbrack i\rbrack/\mathfrak p$ 위의 해를 세고 $a_{\mathfrak p}=N\mathfrak p+1-\char35{}E(\mathbb Z\lbrack i\rbrack/\mathfrak p)$ 로 둔다. $N\mathfrak p$ 는 잉여체의 원소 수다.
 
 | 소아이디얼 | 잉여체 | 점의 수 | 계수 |
 | --- | --- | --- | --- |
