@@ -28,7 +28,17 @@ $$
 
 을 **마지막 통과 시간(last passage time)** 이라 하고, 이 모형을 **지수 마지막 통과 침투(exponential last passage percolation)** 라 한다. $\lbrace (i,j):G(i,j)\le t\rbrace$ 의 시간 변화가 **모서리 성장 모형(corner growth model)** 이다.
 
-무게가 $w(1,1)=1$, $w(2,1)=0.5$, $w(1,2)=2$, $w(2,2)=1$ 이면 $G(2,1)=1.5$, $G(1,2)=3$, $G(2,2)=1+\max(1.5,3)=4$ 다. 시각 $t=2$ 에 채워진 칸은 $(1,1)$ 과 $(2,1)$ 이고, $(2,2)$ 는 위 칸 $(1,2)$ 가 시각 $3$ 에 채워진 뒤 무게 $1$ 만큼 기다려 시각 $4$ 에 채워진다.
+무게가 $w(1,1)=1$, $w(2,1)=0.5$, $w(1,2)=2$, $w(2,2)=1$ 이면 직관 절의 점화식으로 다음을 얻는다.
+
+$$
+\begin{aligned}
+G(2,1)&=0.5+1=1.5\cr
+G(1,2)&=2+1=3\cr
+G(2,2)&=1+\max(1.5,\thinspace 3)=4
+\end{aligned}
+$$
+
+시각 $t=2$ 에 채워진 칸은 $(1,1)$ 과 $(2,1)$ 이고, $(2,2)$ 는 위 칸 $(1,2)$ 가 시각 $3$ 에 채워진 뒤 무게 $1$ 만큼 기다려 시각 $4$ 에 채워진다.
 
 ## 완전 비대칭 단순 배제 과정
 
@@ -44,7 +54,7 @@ $$
 \partial_th=\tfrac12\partial_x^2h+\tfrac12(\partial_xh)^2+\xi
 $$
 
-둘째 항이 표면을 매끄럽게 하고, 셋째 항이 기울어진 자리에서 성장을 빠르게 하며, $\xi$ 가 무작위 성장을 준다. 잡음을 빼면 기울기 $a$ 인 직선 $h(t,x)=ax+a^2t/2$ 가 해이고, 기울기가 클수록 빨리 올라간다. $(\partial_xh)^2$ 항이 없는 방정식은 Edwards–Wilkinson 방정식(Edwards–Wilkinson equation)이다.
+둘째 항이 표면을 매끄럽게 하고, 셋째 항이 기울어진 자리에서 성장을 빠르게 하며, $\xi$ 가 무작위 성장을 준다. 잡음을 빼면 기울기 $a$ 인 직선 $h(t,x)=ax+a^2t/2$ 가 해다. 둘째 항은 $0$ 이고 셋째 항이 $a^2/2$ 여서 $\partial_th=a^2/2$ 와 맞는다. 그래서 기울기가 클수록 빨리 올라간다. $(\partial_xh)^2$ 항이 없는 방정식은 Edwards–Wilkinson 방정식(Edwards–Wilkinson equation)이다.
 
 ## 보편성류와 척도 지수
 
@@ -66,14 +76,20 @@ $$
 \lim_{N\to\infty}\frac{G(\lfloor xN\rfloor,\lfloor yN\rfloor)}{N}=(\sqrt x+\sqrt y)^2
 $$
 
-$x=y=1$ 이면 극한은 $4$ 이고 $G(N,N)\approx 4N$ 이다. 증명의 요지는 TASEP 의 계단 초기조건에서 입자 밀도가 $\rho(t,x)$ 인 거시적 방정식 $\partial_t\rho+\partial_x\bigl(\rho(1-\rho)\bigr)=0$ 의 희박파(rarefaction wave) 해를 풀어 극한 모양을 얻는 것이다. 극한이 존재하는 것은 $-G$ 가 아가법적이므로 Kingman 의 아가법 [에르고딕 정리](ergodic-theorem.md)(subadditive ergodic theorem)에서 나온다.
+$x=y=1$ 이면 극한은 $4$ 이고 $G(N,N)\approx 4N$ 이다. 증명의 요지는 TASEP 의 계단 초기조건에서 입자 밀도 $\rho(t,x)$ 가 따르는 거시적 방정식을 푸는 것이다.
+
+$$
+\partial_t\rho+\partial_x\bigl(\rho(1-\rho)\bigr)=0
+$$
+
+$\rho(1-\rho)$ 는 입자가 있고 오른쪽 칸이 빈 비율, 곧 입자의 흐름이다. 계단 초기조건에서 이 방정식의 희박파(rarefaction wave) 해를 풀면 극한 모양이 나온다. 극한이 존재하는 것은 $-G$ 가 아가법적이므로 Kingman 의 아가법 [에르고딕 정리](ergodic-theorem.md)(subadditive ergodic theorem)에서 나온다.
 
 ## Johansson 정리
 
-Johansson 정리(Johansson's theorem)는 다음과 같다. $\mathrm{TW}\_2$ 를 GUE(Gaussian unitary ensemble) Tracy–Widom 분포라 하면 다음 분포수렴이 성립한다[^3].
+Johansson 정리(Johansson's theorem)는 다음과 같다. $\mathrm{TW_2}$ 를 GUE(Gaussian unitary ensemble) Tracy–Widom 분포라 하면 다음 분포수렴이 성립한다[^3].
 
 $$
-\frac{G(N,N)-4N}{2^{4/3}N^{1/3}}\thickspace\longrightarrow\thickspace\mathrm{TW}\_2
+\frac{G(N,N)-4N}{2^{4/3}N^{1/3}}\thickspace\longrightarrow\thickspace\mathrm{TW_2}
 $$
 
 증명의 요지는 다음과 같다. [Robinson–Schensted–Knuth 대응](robinson-schensted-knuth.md)(RSK)을 지수 무게의 [행렬](matrices.md)에 쓰면 $G(N,N)$ 이 Laguerre 단위군 앙상블(Laguerre unitary ensemble), 곧 $N\times N$ 복소 Wishart 행렬의 최대 [고윳값](eigenvalues.md)과 같은 분포를 갖는다. 그 최대 고윳값의 가장자리 극한이 Tracy–Widom 분포다.
@@ -92,7 +108,13 @@ Prähofer 와 Spohn 은 다핵 성장 모형(polynuclear growth model)에서 계
 
 ## KPZ 방정식의 해
 
-$(\partial_xh)^2$ 항은 백색잡음 아래에서 뜻이 정해지지 않으므로 Cole–Hopf 변환(Cole–Hopf transform)으로 해를 정의한다. $Z$ 가 확률 [열방정식](heat-equation.md)(stochastic heat equation) $\partial_tZ=\tfrac12\partial_x^2Z+\xi Z$ 의 해이면 $h=\log Z$ 를 KPZ 방정식의 해로 둔다. Amir, Corwin, Quastel 은 좁은 쐐기 초기조건에서 $h(t,0)$ 의 분포를 정확히 계산하고, $t^{-1/3}$ 으로 척도를 맞춘 극한이 $\mathrm{TW}\_2$ 임을 보였다[^5].
+$(\partial_xh)^2$ 항은 백색잡음 아래에서 뜻이 정해지지 않으므로 Cole–Hopf 변환(Cole–Hopf transform)으로 해를 정의한다. $Z$ 가 다음 확률 [열방정식](heat-equation.md)(stochastic heat equation)의 해이면 $h=\log Z$ 를 KPZ 방정식의 해로 둔다.
+
+$$
+\partial_tZ=\frac12\partial_x^2Z+\xi Z
+$$
+
+매끄러운 함수라면 $\partial_x^2Z/Z=\partial_x^2h+(\partial_xh)^2$ 이므로, 양변을 $Z$ 로 나누면 KPZ 방정식의 꼴이 된다. 이 변환은 제곱항을 선형 방정식 안에 숨겨서 백색잡음 아래에서도 뜻이 정해지게 한다. Amir, Corwin, Quastel 은 좁은 쐐기 초기조건에서 $h(t,0)$ 의 분포를 정확히 계산하고, $t^{-1/3}$ 으로 척도를 맞춘 극한이 $\mathrm{TW_2}$ 임을 보였다[^5].
 
 ## KPZ 고정점
 
@@ -100,7 +122,7 @@ Matetski, Quastel, Remenik 은 TASEP 의 임의 초기조건에서 위 척도 �
 
 # 활용
 
-- 무작위 순열. [Baik–Deift–Johansson 정리](baik-deift-johansson.md)는 Poisson 점의 마지막 통과 침투가 이 부류에 든다는 진술이다. 최장 증가 부분수열의 길이가 $2\sqrt n+n^{1/6}\mathrm{TW}\_2$ 꼴인 것이 Johansson 정리와 같은 지수 $1/3$ 을 $\sqrt n$ 의 척도로 적은 것이다.
+- 무작위 순열. [Baik–Deift–Johansson 정리](baik-deift-johansson.md)는 Poisson 점의 마지막 통과 침투가 이 부류에 든다는 진술이다. 최장 증가 부분수열의 길이가 $2\sqrt n+n^{1/6}\mathrm{TW_2}$ 꼴인 것이 Johansson 정리와 같은 지수 $1/3$ 을 $\sqrt n$ 의 척도로 적은 것이다.
 - 방향성 중합체(directed polymer). 격자 경로에 무작위 에너지를 주고 Gibbs 가중치로 더한 분배함수를 쓰면, 마지막 통과 침투가 그 영도 극한이다. Seppäläinen 은 로그 감마 무게의 중합체에서 분배함수의 로그 요동이 $N^{1/3}$ 규모임을 증명했다.
 - 실험. 액정의 난류 상 경계가 자라는 실험에서 Takeuchi 와 Sano 는 원형 경계의 높이 요동이 GUE Tracy–Widom 분포를, 평평한 경계의 요동이 GOE Tracy–Widom 분포를 따름을 측정했다.
 

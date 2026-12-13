@@ -6,19 +6,37 @@
 
 # 직관
 
-$\mathbb R^n$ 위에서 밀도가 $e^{-V(x)}$ 에 비례하는 분포는 [Langevin 동역학](langevin-dynamics.md) $dX_t=-\nabla V(X_t)\thinspace dt+\sqrt2\thinspace dW_t$ 의 불변측도다. 간격 $\varepsilon$ 인 격자 $\Lambda_\varepsilon$ 위의 함수 $\phi$ 에 대해 다음 $V$ 를 두면 $\phi$ 의 분포가 격자 위의 $\Phi^4$ 측도다.
+$\mathbb R^n$ 위에서 밀도가 $e^{-V(x)}$ 에 비례하는 분포는 다음 [Langevin 동역학](langevin-dynamics.md)의 불변측도다. $W_t$ 는 $n$ 차원 Brown 운동이다.
+
+$$
+dX_t=-\nabla V(X_t)\thinspace dt+\sqrt2\thinspace dW_t
+$$
+
+$V$ 가 작은 쪽으로 미는 힘과 잡음이 맞서서, 오래 돌리면 $X_t$ 가 $V$ 가 작은 곳에 더 자주 머문다. 간격 $\varepsilon$ 인 격자 $\Lambda_\varepsilon$ 위의 함수 $\phi$ 에 대해 다음 $V$ 를 두면 $\phi$ 의 분포가 격자 위의 $\Phi^4$ 측도다.
 
 $$
 V(\phi)=\varepsilon^d\sum_{x\in\Lambda_\varepsilon}\Bigl(\tfrac12\vert\nabla_\varepsilon\phi(x)\vert^2+\tfrac12m^2\phi(x)^2+\tfrac14\phi(x)^4\Bigr)
 $$
 
-$\nabla_\varepsilon$ 는 이웃한 격자 점의 차분이다. 시간을 $\varepsilon^d$ 로 맞추면 Langevin 동역학은 다음 방정식이 된다. $\xi_\varepsilon$ 은 격자 위의 시공간 잡음이다.
+$\nabla_\varepsilon$ 는 이웃한 격자 점의 차분이다. $\varepsilon^d$ 는 격자 점 하나가 차지하는 부피라서, 합이 $\varepsilon\to 0$ 에서 적분이 된다. $V$ 를 한 점의 값 $\phi(x)$ 로 미분하면 이 부피가 그대로 남는다. $\Delta_\varepsilon$ 은 격자 위의 Laplacian 이다.
+
+$$
+\frac{\partial V}{\partial\phi(x)}=\varepsilon^d\bigl(-\Delta_\varepsilon\phi(x)+m^2\phi(x)+\phi(x)^3\bigr)
+$$
+
+시간을 $\varepsilon^{-d}$ 배 빠르게 돌려 이 인자를 지우면 Langevin 동역학은 다음 방정식이 된다. $\xi_\varepsilon$ 은 격자 위의 시공간 잡음이다.
 
 $$
 \partial_t\phi=\Delta_\varepsilon\phi-m^2\phi-\phi^3+\sqrt2\thinspace\xi_\varepsilon
 $$
 
-$\phi^3$ 을 빼고 푼 해 $\Psi_\varepsilon$ 은 Gauss 분포를 따른다. 한 점에서의 분산은 $d=1$ 에서 $\varepsilon\to 0$ 에 따라 수렴하지만, $d=2$ 에서는 $\log(1/\varepsilon)$ 에, $d=3$ 에서는 $1/\varepsilon$ 에 비례해 커진다. 그래서 $d\ge 2$ 에서는 $\phi^3$ 이 무한대로 가고 해가 수렴하지 않는다.
+$\phi^3$ 을 빼고 푼 해 $\Psi_\varepsilon$ 은 Gauss 분포를 따른다. 정상 상태에서 한 점의 분산은 진동수 $k$ 마다 $1/(\vert k\vert^2+m^2)$ 을 더한 값이고, 격자는 크기가 $1/\varepsilon$ 정도까지인 진동수만 담는다. 크기가 $r$ 근처인 진동수는 $r^{d-1}$ 에 비례하는 만큼 있으므로 분산은 대략 다음 적분이다.
+
+$$
+\int_1^{1/\varepsilon}\frac{r^{d-1}}{r^2}\thinspace dr=\int_1^{1/\varepsilon}r^{d-3}\thinspace dr
+$$
+
+그래서 분산은 $d=1$ 에서 $\varepsilon\to 0$ 에 따라 수렴하지만, $d=2$ 에서는 $\log(1/\varepsilon)$ 에, $d=3$ 에서는 $1/\varepsilon$ 에 비례해 커진다. 그래서 $d\ge 2$ 에서는 $\phi^3$ 이 무한대로 가고 해가 수렴하지 않는다.
 
 [정칙성 구조](regularity-structures.md)의 KPZ(Kardar–Parisi–Zhang) 방정식처럼 발산하는 부분을 상수로 뺀다. $C_\varepsilon$ 을 알맞게 고른 다음 방정식의 해는 $d=2,3$ 에서 $\varepsilon\to 0$ 일 때 수렴한다.
 
@@ -62,7 +80,13 @@ ${:}\Psi^k{:}$ 는 $\Psi^k$ 에서 기댓값으로 발산하는 항을 뺀 Wick 
 
 ## 3 차원
 
-$d=3$ 에서는 $v$ 가 충분히 매끄럽지 않아 곱 $v\thinspace{:}\Psi^2{:}$ 가 정의되지 않는다. 정칙성 구조나 준제어 분포(paracontrolled distributions)로 해를 정의한다.[^3] 빼는 상수는 $C_\varepsilon=3C_\varepsilon^{(1)}-9C_\varepsilon^{(2)}$ 이고, $C_\varepsilon^{(1)}$ 은 $1/\varepsilon$ 에, $C_\varepsilon^{(2)}$ 는 $\log(1/\varepsilon)$ 에 비례해 발산한다.
+$d=3$ 에서는 $v$ 가 충분히 매끄럽지 않아 곱 $v\thinspace{:}\Psi^2{:}$ 가 정의되지 않는다. 정칙성 구조나 준제어 분포(paracontrolled distributions)로 해를 정의한다.[^3] 빼는 상수는 두 부분으로 이루어진다.
+
+$$
+C_\varepsilon=3C_\varepsilon^{(1)}-9C_\varepsilon^{(2)}
+$$
+
+$C_\varepsilon^{(1)}$ 은 한 점의 분산이라서 $1/\varepsilon$ 에 비례해 발산하고, $C_\varepsilon^{(2)}$ 는 $\log(1/\varepsilon)$ 에 비례해 발산한다. 2 차원에는 첫째 부분만 있다.
 
 ## 무한대에서 내려옴
 

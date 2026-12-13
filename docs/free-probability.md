@@ -6,7 +6,11 @@
 
 # 직관
 
-독립인 확률변수 $X,Y$ 의 합의 분포는 합성곱이고, 적률은 $E\lbrack(X+Y)^n\rbrack$ 을 전개해 혼합항 $E\lbrack X^aY^b\rbrack=E\lbrack X^a\rbrack E\lbrack Y^b\rbrack$ 으로 쪼개면 나온다.
+독립인 확률변수 $X,Y$ 의 합의 분포는 합성곱이다. 적률은 $E\lbrack(X+Y)^n\rbrack$ 을 전개한 뒤 혼합항을 다음처럼 쪼개면 나온다.
+
+$$
+E\lbrack X^aY^b\rbrack=E\lbrack X^a\rbrack E\lbrack Y^b\rbrack
+$$
 
 같은 일을 큰 무작위 행렬 두 개에 한다. $A,B$ 가 $N\times N$ 대칭행렬이고 각자의 고윳값 분포가 정해져 있을 때 $A+B$ 의 고윳값 분포를 구하려 한다. 기댓값의 자리에는 규격화한 대각합 $\tau(M)=N^{-1}\mathrm{tr}\thinspace M$ 을 둔다. 행렬은 교환하지 않으므로 $\tau\lbrack(A+B)^n\rbrack$ 을 전개하면 $\tau(ABAB)$ 처럼 번갈아 나오는 항이 남고, 이 항은 $\tau(A^2)\tau(B^2)$ 로 쪼개지지 않는다.
 
@@ -16,13 +20,13 @@ $$
 \tau(ABAB)=\tau(A)^2\tau(B^2)+\tau(A^2)\tau(B)^2-\tau(A)^2\tau(B)^2
 $$
 
-평균이 $0$ 인 경우 이 값은 $0$ 이다. 독립일 때 혼합적률이 곱으로 쪼개지던 자리에 다른 규칙이 들어선 것이고, 그 규칙을 적률로 적은 것이 [비교차 분할](noncrossing-partitions.md)의 합이다.
+평균이 $0$ 인 경우 이 값은 $0$ 이다. $A,B$ 가 교환하는 독립 변수였다면 $ABAB=A^2B^2$ 여서 같은 항이 $\tau(A^2)\tau(B^2)$ 였을 것이다. 독립일 때 혼합적률이 곱으로 쪼개지던 자리에 다른 규칙이 들어선 것이고, 그 규칙을 적률로 적은 것이 [비교차 분할](noncrossing-partitions.md)의 합이다.
 
 # 정의
 
 ## 비교환 확률공간
 
-단위원을 갖는 대수 $\mathcal A$ 와 선형함수 $\tau:\mathcal A\to\mathbb C$ 가 $\tau(1)=1$ 을 만족하는 쌍 $(\mathcal A,\tau)$ 를 **비교환 확률공간(non-commutative probability space)** 이라 한다. $\mathcal A$ 의 원소를 확률변수라 부르고 $\tau(a^n)$ 을 적률이라 한다. $\mathcal A$ 가 교환하는 함수들의 대수이고 $\tau$ 가 적분이면 보통의 확률공간이다. $2\times2$ 행렬 전체에 $\tau(M)=\tfrac12\mathrm{tr}\thinspace M$ 을 준 쌍도 비교환 확률공간이고, $M=\mathrm{diag}(1,-1)$ 이면 $\tau(M)=0$, $\tau(M^2)=1$ 이다.
+단위원을 갖는 대수 $\mathcal A$ 와 선형함수 $\tau:\mathcal A\to\mathbb C$ 가 $\tau(1)=1$ 을 만족하는 쌍 $(\mathcal A,\tau)$ 를 **비교환 확률공간(non-commutative probability space)** 이라 한다. $\mathcal A$ 의 원소를 확률변수라 부르고 $\tau(a^n)$ 을 적률이라 한다. $\mathcal A$ 가 교환하는 함수들의 대수이고 $\tau$ 가 적분이면 보통의 확률공간이다. $2\times2$ 행렬 전체에 대각합의 절반 $\tau(M)=\mathrm{tr}\thinspace M/2$ 를 준 쌍도 비교환 확률공간이고, $M=\mathrm{diag}(1,-1)$ 이면 $\tau(M)=0$, $\tau(M^2)=1$ 이다.
 
 ## 자유독립
 
@@ -39,10 +43,10 @@ $$
 적률 $m_n=\tau(a^n)$ 에 대해 비교차 분할의 합으로 정의되는 수열 $\kappa_n$ 을 $a$ 의 **자유 누적량(free cumulant)** 이라 한다.
 
 $$
-m_n=\sum\_{\pi\in\mathrm{NC}(n)}\prod\_{V\in\pi}\kappa\_{\vert V\vert}
+m_n=\sum_{\pi\in\mathrm{NC}(n)}\prod_{V\in\pi}\kappa_{\vert V\vert}
 $$
 
-$m_1=\kappa_1$, $m_2=\kappa_2+\kappa_1^2$ 이다. $\kappa_2=1$ 이고 나머지가 모두 $0$ 이면 $m_4$ 는 $\lbrace1,2,3,4\rbrace$ 의 비교차 짝 분할의 수 $2$ 다.
+$\mathrm{NC}(n)$ 은 $\lbrace 1,\dots,n\rbrace$ 의 비교차 분할 전체이고, 각 분할의 블록 $V$ 마다 크기에 맞는 누적량을 곱한다. $m_1=\kappa_1$, $m_2=\kappa_2+\kappa_1^2$ 이다. $\kappa_2=1$ 이고 나머지가 모두 $0$ 이면 두 원소짜리 블록만 남는다. $\lbrace1,2,3,4\rbrace$ 의 짝 분할 셋 가운데 $\lbrace1,3\rbrace\lbrace2,4\rbrace$ 가 교차하므로 $m_4=2$ 다. 교차를 허용하는 고전 누적량에서는 같은 조건이 $m_4=3$ 을 준다.
 
 # 성질
 
@@ -52,19 +56,37 @@ $m_1=\kappa_1$, $m_2=\kappa_2+\kappa_1^2$ 이다. $\kappa_2=1$ 이고 나머지�
 
 ## R 변환
 
-$a$ 의 R 변환(R-transform)을 자유 누적량의 [생성함수](generating-functions.md) $R_a(z)=\sum\_{n\ge 1}\kappa_nz^{n-1}$ 으로 둔다. $a$ 와 $b$ 가 자유독립이면 다음이 성립한다.
+$a$ 의 R 변환(R-transform)을 자유 누적량의 [생성함수](generating-functions.md)로 둔다.
 
 $$
-R\_{a+b}(z)=R_a(z)+R_b(z)
+R_a(z)=\sum_{n\ge 1}\kappa_nz^{n-1}
 $$
 
-고전 확률에서 누적량의 생성함수인 로그 특성함수가 독립인 합에서 더해지는 것에 대응한다. 분포를 Cauchy 변환(Cauchy transform) $G_a(z)=\tau\bigl((z-a)^{-1}\bigr)$ 로 적으면 $R$ 은 $G$ 의 역함수에서 $1/z$ 를 뺀 것이다.
+$a$ 와 $b$ 가 자유독립이면 다음이 성립한다.
+
+$$
+R_{a+b}(z)=R_a(z)+R_b(z)
+$$
+
+고전 확률에서 누적량의 생성함수인 로그 특성함수가 독립인 합에서 더해지는 것에 대응한다. 분포는 Cauchy 변환(Cauchy transform) $G_a(z)=\tau\bigl((z-a)^{-1}\bigr)$ 로 적는다. $R$ 은 $G$ 의 역함수에서 $1/z$ 를 뺀 것이다.
+
+$$
+R_a(z)=G_a^{-1}(z)-\frac1z
+$$
+
+반원분포는 $\kappa_2=1$ 만 남으므로 $R(z)=z$ 다.
 
 ## 자유 중심극한정리
 
 $a_1,a_2,\dots$ 가 자유독립이고 평균 $0$, 분산 $1$ 이면 $(a_1+\dots+a_n)/\sqrt n$ 의 분포가 [Wigner 반원법칙](wigner-semicircle.md)의 반원분포로 수렴한다.
 
-자유 누적량이 더해지므로 합의 $n$ 번째 자유 누적량은 $n\kappa_n$ 이고, $\sqrt n$ 으로 나누면 $n^{1-n/2}\kappa_n$ 이 된다. $n=2$ 에서 $1$ 로 남고 $n\ge 3$ 에서 $0$ 으로 간다. $\kappa_2$ 만 $0$ 이 아닌 분포가 반원분포다. 고전 [중심극한정리](central-limit-theorem.md)에서 같은 계산이 [정규분포](normal-distribution.md)를 주는 것과 다른 점은 분할의 범위뿐이다.
+자유 누적량이 더해지므로 $n$ 개를 더한 합의 $k$ 번째 자유 누적량은 $n\kappa_k$ 다. 변수를 $\sqrt n$ 으로 나누면 $k$ 번째 누적량에 $n^{-k/2}$ 가 곱해진다.
+
+$$
+\kappa_k\Bigl(\frac{a_1+\dots+a_n}{\sqrt n}\Bigr)=n^{1-k/2}\kappa_k
+$$
+
+$k=1$ 은 평균이 $0$ 이어서 $0$ 이고, $k=2$ 에서 $1$ 로 남으며 $k\ge 3$ 에서 $0$ 으로 간다. $\kappa_2$ 만 $0$ 이 아닌 분포가 반원분포다. 고전 [중심극한정리](central-limit-theorem.md)에서 같은 계산이 [정규분포](normal-distribution.md)를 주는 것과 다른 점은 분할의 범위뿐이다.
 
 ## 자유 합성곱
 

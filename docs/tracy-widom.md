@@ -8,7 +8,13 @@
 
 성분을 동전 던지기로 정한 $N\times N$ 대칭행렬, 곧 $i\le j$ 마다 $a_{ij}=\pm1$ 을 독립으로 뽑고 $a_{ji}=a_{ij}$ 로 둔 행렬을 생각한다. [Wigner 반원법칙](wigner-semicircle.md)에 따르면 고윳값을 $\sqrt N$ 으로 나눈 값들은 구간 $\lbrack -2,2\rbrack$ 에 반원 모양으로 퍼진다. 그래서 가장 큰 고윳값 $\lambda_{\max}$ 는 $2\sqrt N$ 근처에 있다. 행렬을 새로 뽑을 때마다 $\lambda_{\max}$ 가 $2\sqrt N$ 에서 얼마나 벗어나는지가 물음이다.
 
-$\sqrt N$ 으로 나눈 고윳값의 밀도는 끝점 $2$ 에서 제곱근으로 사라진다. 끝점에서 거리 $\delta$ 안에 들어 있는 고윳값의 개수는 밀도를 적분해 $N\cdot\delta^{3/2}$ 규모다. 이 개수가 $1$ 이 되는 $\delta\sim N^{-2/3}$ 이 끝점 근처 고윳값들의 간격이다. $\lambda_{\max}/\sqrt N$ 은 이 간격만큼 흔들리므로 $\lambda_{\max}$ 자체는 $N^{-2/3}\cdot\sqrt N=N^{-1/6}$ 규모로 흔들린다.
+$\sqrt N$ 으로 나눈 고윳값의 밀도는 끝점 $2$ 에서 제곱근으로 사라진다. 끝점에서 거리 $u$ 인 곳의 밀도가 $\sqrt u$ 에 비례하므로, 거리 $\delta$ 안에 들어 있는 고윳값의 개수는 $N$ 에 밀도의 적분을 곱한 것이다.
+
+$$
+N\int_0^\delta\sqrt u\thinspace du=\frac23N\delta^{3/2}
+$$
+
+이 개수가 $1$ 이 되는 $\delta\sim N^{-2/3}$ 이 끝점 근처 고윳값들의 간격이다. $\lambda_{\max}/\sqrt N$ 은 이 간격만큼 흔들리므로 $\lambda_{\max}$ 자체는 $N^{-2/3}\cdot\sqrt N=N^{-1/6}$ 규모로 흔들린다.
 
 그러면 $N^{2/3}(\lambda_{\max}/\sqrt N-2)$ 는 크기가 $N$ 에 무관한 [확률변수](random-variables.md)이고, $N\to\infty$ 에서 분포가 하나로 수렴한다. 이 극한은 [정규분포](normal-distribution.md)가 아니다. 고윳값들은 독립이 아니고, 결합밀도의 인자 $\prod_{i\lt j}\lvert\lambda_i - \lambda_j\rvert^{\beta}$ 가 고윳값을 서로 밀어낸다.
 
@@ -26,7 +32,7 @@ $$
 F_\beta(s)=\lim_{N\to\infty}\Pr\Bigl\lbrack N^{2/3}\Bigl(\frac{\lambda_{\max}}{\sqrt N}-2\Bigr)\le s\Bigr\rbrack
 $$
 
-를 정의하고, 분포함수가 $F_\beta$ 인 분포를 $\mathrm{TW}\_\beta$ 라 쓴다. 직관 절의 동전 행렬은 실 대칭이고 $\mathrm{TW}\_1$ 로 수렴한다.
+를 정의하고, 분포함수가 $F_\beta$ 인 분포를 $\mathrm{TW_\beta}$ 라 쓴다. 직관 절의 동전 행렬은 실 대칭이고 $\mathrm{TW_1}$ 로 수렴한다.
 
 ## 세 가지 앙상블
 
@@ -51,13 +57,19 @@ $$
 
 로 수렴한다. 이 $K_{\mathrm{Ai}}$ 를 **Airy 핵(Airy kernel)** 이라 한다. 첫 표현의 분자는 Airy 함수의 Wronskian 형태이고, $x \to y$ 극한에서 $\mathrm{Ai}'(x)^2 - x\mathrm{Ai}(x)^2$ 이 되어 특이하지 않다. 두 표현이 같다는 것과 이 핵이 양의 준정부호(positive semidefinite)라는 것은 성질 절에서 증명한다.
 
-최대 고윳값이 $s$ 이하일 확률은 구간 $(s,\infty)$ 에 점이 하나도 없을 확률이므로
+최대 고윳값이 $s$ 이하일 확률은 구간 $(s,\infty)$ 에 점이 하나도 없을 확률이다. 그래서 $K_{\mathrm{Ai}}$ 를 $L^2(s,\infty)$ 위의 적분작용소로 보면 다음이 성립한다.
 
 $$
-F_2(s) = \det\left(I - K_{\mathrm{Ai}}\right)\_{L^2(s,\infty)}
+F_2(s) = \det\bigl(I - K_{\mathrm{Ai}}\bigr)
 $$
 
-다. [Fredholm 행렬식](fredholm-determinant.md)은 핵의 대각합들로 만든 급수 $\exp\bigl(-\sum_{k\ge1}\tfrac1k\mathrm{tr}K^k\bigr)$ 로 정의된다.
+[Fredholm 행렬식](fredholm-determinant.md)은 핵의 거듭제곱의 대각합으로 만든 급수로 정의된다.
+
+$$
+\det(I-K)=\exp\Bigl(-\sum_{k\ge1}\frac1k\mathrm{tr}K^k\Bigr)
+$$
+
+$K$ 가 고윳값 $\mu_j$ 를 갖는 행렬이면 지수 안이 $\log(1-\mu_j)$ 의 합이어서, 보통의 행렬식 $\prod_j(1-\mu_j)$ 와 같다.
 
 ## Painlevé II 표현
 
@@ -76,9 +88,10 @@ $$
 이고, $F_1$ 과 $F_4$ 도 같은 $q$ 로
 
 $$
-F_1(s)^2 = F_2(s)\thinspace e^{-\int_s^\infty q},
-\qquad
-F_4(s/\sqrt2)^2 = F_2(s)\left(\cosh\int_s^\infty q\right)^2
+\begin{aligned}
+F_1(s)^2 &= F_2(s)\thinspace\exp\Bigl(-\int_s^\infty q(x)\thinspace dx\Bigr)\cr
+F_4(s/\sqrt2)^2 &= F_2(s)\Bigl(\cosh\int_s^\infty q(x)\thinspace dx\Bigr)^2
+\end{aligned}
 $$
 
 처럼 쓰인다. 무한차원 행렬식이 2계 상미분방정식 하나로 줄어들고, 수치표가 이 표현으로 계산된다. Painlevé II 에서 비선형항 $2q^3$ 를 빼면 Airy 방정식이므로 $q$ 는 Airy 함수의 비선형 변형이다.
@@ -93,7 +106,17 @@ $$
 \Big(\frac{\partial}{\partial x} + \frac{\partial}{\partial y}\Big) K_{\mathrm{Ai}}(x,y) = -\mathrm{Ai}(x)\mathrm{Ai}(y)
 $$
 
-두 번째 표현에 같은 미분을 하면 피적분함수가 $t$ 에 대한 도함수 $\frac{d}{dt}\big(\mathrm{Ai}(x+t)\mathrm{Ai}(y+t)\big)$ 로 바뀌고, 적분값 $-\mathrm{Ai}(x)\mathrm{Ai}(y)$ 가 나와 같은 식을 만족한다. 두 표현의 차는 대각선 방향 $(x+t, y+t)$ 을 따라 상수이고, $t \to \infty$ 에서 둘 다 $0$ 으로 가므로 차가 $0$ 이다.
+두 번째 표현에 같은 미분을 하면 피적분함수가 $t$ 에 대한 도함수로 바뀐다.
+
+$$
+\begin{aligned}
+\Big(\frac{\partial}{\partial x} + \frac{\partial}{\partial y}\Big)\int_0^\infty \mathrm{Ai}(x+t)\mathrm{Ai}(y+t)\thinspace dt
+&=\int_0^\infty\frac{d}{dt}\bigl(\mathrm{Ai}(x+t)\mathrm{Ai}(y+t)\bigr)dt\cr
+&=-\mathrm{Ai}(x)\mathrm{Ai}(y)
+\end{aligned}
+$$
+
+둘째 줄은 $t\to\infty$ 에서 $\mathrm{Ai}$ 가 $0$ 으로 가는 것을 썼고, 첫 표현과 같은 식을 만족한다. 두 표현의 차는 대각선 방향 $(x+t, y+t)$ 을 따라 상수이고, $t \to \infty$ 에서 둘 다 $0$ 으로 가므로 차가 $0$ 이다.
 
 두 번째 표현에서 실함수 $f$ 에 대해 다음이 나온다.
 
@@ -116,12 +139,13 @@ $$
 꼬리는 양쪽이 다르다.
 
 $$
-1 - F_2(s) \sim \frac{e^{-\frac43 s^{3/2}}}{16\pi s^{3/2}}\quad(s\to+\infty),
-\qquad
-F_2(s) \sim \exp\left(-\frac{\lvert s\rvert^{3}}{12}\right)\quad(s\to-\infty)
+\begin{aligned}
+1 - F_2(s) &\sim \frac{e^{-4s^{3/2}/3}}{16\pi s^{3/2}}\qquad(s\to+\infty)\cr
+F_2(s) &\sim \exp\left(-\frac{\lvert s\rvert^{3}}{12}\right)\qquad(s\to-\infty)
+\end{aligned}
 $$
 
-오른쪽 꼬리의 $e^{-\frac43 s^{3/2}}$ 는 $\mathrm{Ai}(s)^2$ 의 감쇠이며, 고윳값 하나가 혼자 멀리 나가는 사건이다. 왼쪽 꼬리는 지수가 3 으로, 스펙트럼 전체가 함께 움직이는 [대편차](large-deviations.md)(large deviation) 사건이라 확률이 더 빨리 줄어든다.
+오른쪽 꼬리의 $e^{-4s^{3/2}/3}$ 는 $\mathrm{Ai}(s)^2$ 의 감쇠이며, 고윳값 하나가 혼자 멀리 나가는 사건이다. 왼쪽 꼬리는 지수가 3 으로, 스펙트럼 전체가 함께 움직이는 [대편차](large-deviations.md)(large deviation) 사건이라 확률이 더 빨리 줄어든다.
 
 ## 보편성
 
@@ -130,7 +154,7 @@ $$
 같은 극한이 무작위 행렬 바깥에서도 나타난다. [최장 증가 부분수열](longest-increasing-subsequence.md)이 대표적이다. $n$ 개 원소의 무작위 순열에서 가장 긴 증가부분수열의 길이 $\ell_n$ 은 $2\sqrt n$ 근처에 있고, [Baik–Deift–Johansson 정리](baik-deift-johansson.md)가
 
 $$
-\frac{\ell_n - 2\sqrt n}{n^{1/6}} \thickspace\longrightarrow\thickspace \mathrm{TW}\_2
+\frac{\ell_n - 2\sqrt n}{n^{1/6}} \thickspace\longrightarrow\thickspace \mathrm{TW_2}
 $$
 
 를 준다. 순열에는 행렬도 고윳값도 없지만 같은 분포가 나온다. 무작위 성장 모형인 모서리 성장(corner growth), ASEP(asymmetric simple exclusion process), 방향성 중합체(directed polymer)에서도 요동이 $t^{1/3}$ 규모이고 극한이 Tracy–Widom 이며, 이 부류를 [KPZ 보편성류](kpz-universality.md)(Kardar–Parisi–Zhang)라 한다.

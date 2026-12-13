@@ -10,31 +10,53 @@
 
 $\Sigma = I$ 이면 $\mathbb E\lbrack S\rbrack = I$ 이므로 [고윳값](eigenvalues.md)의 평균은 $1$ 이고, 퍼짐은 $S$ 의 요동에서 온다. $S_{ij}$ 각각의 표준편차가 $n^{-1/2}$ 규모이고 그런 항목이 $p \times p$ 개 있다. 행렬의 고윳값은 항목의 요동을 $\sqrt p$ 배로 증폭해 받으므로 퍼짐이 $\sqrt{p}\cdot n^{-1/2} = \sqrt\gamma$ 규모가 되고, 받침의 끝이 $1 \pm \sqrt\gamma$ 의 제곱으로 나온다. $p=1000$, $n=2000$ 이면 $\gamma=0.5$ 이고 끝이 $(1-\sqrt{0.5})^2\approx 0.086$ 과 $(1+\sqrt{0.5})^2\approx 2.91$ 이다.
 
-[Wigner 반원법칙](wigner-semicircle.md)의 대칭 무작위 [행렬](matrices.md)은 고윳값이 양쪽으로 대칭하게 퍼지지만 $S = \frac1n XX^{\mathsf T}$ 는 양의 준정부호라 고윳값이 음수가 될 수 없다. $X$ 의 특이값 $\sigma$ 가 반원에 가까운 법칙을 따르고 $S$ 의 고윳값이 $\sigma^2$ 이므로, 제곱이 오른쪽 꼬리를 늘이고 왼쪽을 원점에 밀어붙여 비대칭이 생긴다.
+[Wigner 반원법칙](wigner-semicircle.md)의 대칭 무작위 [행렬](matrices.md)은 고윳값이 양쪽으로 대칭하게 퍼지지만 $S = XX^{\mathsf T}/n$ 은 양의 준정부호라 고윳값이 음수가 될 수 없다. $X$ 의 특이값 $\sigma$ 가 반원에 가까운 법칙을 따르고 $S$ 의 고윳값이 $\sigma^2$ 이므로, 제곱이 오른쪽 꼬리를 늘이고 왼쪽을 원점에 밀어붙여 비대칭이 생긴다.
 
 # 정의
 
 ## 표본공분산행렬과 경험 스펙트럼 분포
 
-$X$ 를 $p \times n$ 행렬, 항목은 평균 $0$ 분산 $1$ 로 독립동일분포라 하고 $S = \frac1n XX^{\mathsf T}$ 를 **표본공분산행렬(sample covariance matrix)** 이라 한다. $S$ 의 고윳값 $\lambda_1,\dots,\lambda_p$ 에 대해 $\frac1p\sum_i\delta_{\lambda_i}$ 를 $S$ 의 **경험 스펙트럼 분포(empirical spectral distribution)** 라 한다.
+$X$ 를 $p \times n$ 행렬, 항목은 평균 $0$ 분산 $1$ 로 독립동일분포라 하고 다음 $S$ 를 **표본공분산행렬(sample covariance matrix)** 이라 한다. 열 하나가 표본 하나다.
 
-$p=n=2$ 이고 $X$ 의 성분이 모두 $1$ 이면 $S$ 도 성분이 모두 $1$ 이고 고윳값이 $2$ 와 $0$ 이므로 경험 스펙트럼 분포는 $\frac12\delta_0+\frac12\delta_2$ 다. $X$ 의 첫 행이 $(1,1)$, 둘째 행이 $(1,-1)$ 이면 $S=I$ 이고 분포는 $\delta_1$ 이다.
+$$
+S = \frac1n XX^{\mathsf T}
+$$
+
+$S$ 의 고윳값 $\lambda_1,\dots,\lambda_p$ 마다 질량 $1/p$ 를 둔 확률측도를 $S$ 의 **경험 스펙트럼 분포(empirical spectral distribution)** 라 한다.
+
+$$
+\mu_S=\frac1p\sum_{i=1}^p\delta_{\lambda_i}
+$$
+
+$p=n=2$ 이고 $X$ 의 성분이 모두 $1$ 이면 $S$ 도 성분이 모두 $1$ 이고 고윳값이 $2$ 와 $0$ 이므로 경험 스펙트럼 분포는 $0$ 과 $2$ 에 질량 $1/2$ 씩을 둔다. $X$ 의 첫 행이 $(1,1)$, 둘째 행이 $(1,-1)$ 이면 $S=I$ 이고 분포는 $\delta_1$ 이다.
 
 ## Marchenko–Pastur 분포
 
 $\gamma\in(0,\infty)$ 에 대해 다음 측도 $\mu_\gamma$ 를 비 $\gamma$ 의 **Marchenko–Pastur 분포** 라 한다.
 
 $$
-d\mu_\gamma(x) = \frac{\sqrt{(\lambda_+ - x)(x - \lambda_-)}}{2\pi\gamma x}\thinspace\mathbb 1_{\lbrack\lambda_-,\lambda_+\rbrack}(x)\thinspace dx
-\thickspace+\thickspace\Bigl(1 - \tfrac1\gamma\Bigr)^{+}\delta_0,
-\qquad \lambda_\pm = (1 \pm \sqrt\gamma)^2
+\begin{aligned}
+d\mu_\gamma(x) &= \frac{\sqrt{(\lambda_+ - x)(x - \lambda_-)}}{2\pi\gamma x}\thinspace\mathbb 1_{\lbrack\lambda_-,\lambda_+\rbrack}(x)\thinspace dx\cr
+&\quad+\Bigl(1 - \frac1\gamma\Bigr)^{+}\delta_0\cr
+\lambda_\pm &= (1 \pm \sqrt\gamma)^2
+\end{aligned}
 $$
 
-$\gamma=0.5$ 이면 받침이 $\lbrack 0.086,\thinspace 2.91\rbrack$ 이고 원점의 덩어리가 없다. $\gamma=2$ 이면 $\lambda_-=(1-\sqrt2)^2\approx 0.17$, $\lambda_+\approx 5.83$ 이고, 원점에 질량 $1-1/2=1/2$ 이 있다.
+첫 줄은 구간 $\lbrack\lambda_-,\lambda_+\rbrack$ 위의 밀도이고, 둘째 줄은 $\gamma\gt 1$ 일 때만 원점에 놓이는 질량이다. 위첨자 $+$ 는 음수를 $0$ 으로 바꾼다는 뜻이다. $\gamma=0.5$ 이면 받침이 $\lbrack 0.086,\thinspace 2.91\rbrack$ 이고 원점의 덩어리가 없다. $\gamma=2$ 이면 $\lambda_-=(1-\sqrt2)^2\approx 0.17$, $\lambda_+\approx 5.83$ 이고, 원점에 질량 $1-1/2=1/2$ 이 있다.
 
 ## Stieltjes 변환
 
-실수선 위의 확률측도 $\mu$ 의 **Stieltjes 변환(Stieltjes transform)** 은 상반평면의 $z$ 에서 $m(z) = \int (x-z)^{-1}d\mu(x)$ 다. $\mu=\frac12\delta_0+\frac12\delta_2$ 이면 $m(z)=\frac12\bigl(-\frac1z+\frac1{2-z}\bigr)$ 이다.
+실수선 위의 확률측도 $\mu$ 의 **Stieltjes 변환(Stieltjes transform)** 은 상반평면의 $z$ 에서 다음 값이다.
+
+$$
+m(z) = \int \frac{d\mu(x)}{x-z}
+$$
+
+$0$ 과 $2$ 에 질량 $1/2$ 씩을 둔 위의 예에서는 두 점의 값을 평균한다.
+
+$$
+m(z)=\frac12\Bigl(\frac{1}{0-z}+\frac{1}{2-z}\Bigr)
+$$
 
 # 성질
 
@@ -50,7 +72,17 @@ $$
 m_k = \int x^k\thinspace d\mu_\gamma(x) = \sum_{r=0}^{k-1}\frac{1}{r+1}\binom{k}{r}\binom{k-1}{r}\gamma^{\thinspace r}
 $$
 
-계수 $\frac{1}{r+1}\binom{k}{r}\binom{k-1}{r}$ 이 Narayana 수(Narayana numbers)이고 $\gamma = 1$ 에서 합이 [Catalan 수](catalan-numbers.md) $C_k$ 가 된다. 처음 몇 개는 $m_1 = 1$ , $m_2 = 1+\gamma$ , $m_3 = 1 + 3\gamma + \gamma^2$ 다. 적률은 $\frac1p\mathrm{tr}(S^k)$ 의 극한이므로 고윳값을 구하지 않고 행렬 곱만으로 얻는다.
+$\gamma^{\thinspace r}$ 앞의 계수가 Narayana 수(Narayana numbers)이고 $\gamma = 1$ 에서 합이 [Catalan 수](catalan-numbers.md) $C_k$ 가 된다. 처음 몇 개는 다음과 같다.
+
+$$
+\begin{aligned}
+m_1 &= 1\cr
+m_2 &= 1+\gamma\cr
+m_3 &= 1 + 3\gamma + \gamma^2
+\end{aligned}
+$$
+
+$k=3$ 의 계수는 $r=0,1,2$ 에서 $1$, $3\cdot 2/2=3$, $3\cdot 1/3=1$ 이다. 적률은 $\mathrm{tr}(S^k)/p$ 의 극한이므로 고윳값을 구하지 않고 행렬 곱만으로 얻는다.
 
 ## Stieltjes 변환의 방정식
 
@@ -67,7 +99,7 @@ $$
 받침의 끝 $\lambda_+$ 근처에서 밀도가 $\sqrt{\lambda_+ - x}$ 로 사라진다. 이 제곱근 소멸이 [Tracy–Widom 분포](tracy-widom.md)가 나타나는 가장자리이고, 최대 고윳값은
 
 $$
-\frac{\lambda_{\max} - \lambda_+}{\sigma_{p,n}} \thickspace\Longrightarrow\thickspace \text{TW}\_\beta,
+\frac{\lambda_{\max} - \lambda_+}{\sigma_{p,n}} \thickspace\Longrightarrow\thickspace \mathrm{TW_\beta},
 \qquad
 \sigma_{p,n} = \frac{(1+\sqrt\gamma)^{4/3}}{\gamma^{1/6}}\thinspace n^{-2/3}
 $$
@@ -106,7 +138,7 @@ Marchenko–Pastur(MP) 법칙은 표본공분산의 고윳값이 큰 쪽은 과�
 
 ## 주성분의 유의성 판정
 
-[주성분 분석](principal-component-analysis.md)에서 성분을 몇 개 남길지 정하는 고전적 기준은 고윳값이 $1$ 보다 큰 것이었다. $\Sigma = I$ 라도 고윳값이 $(1+\sqrt\gamma)^2$ 까지 올라가므로 $p/n$ 이 작지 않으면 이 기준이 잡음을 통과시킨다. $\gamma = 0.5$ 에서 잡음 고윳값의 절반가량이 $1$ 을 넘는다.
+[주성분 분석](principal-component-analysis.md)에서 성분을 몇 개 남길지 정하는 고전적 기준은 고윳값이 $1$ 보다 큰 것이었다. $\Sigma = I$ 라도 고윳값이 $(1+\sqrt\gamma)^2$ 까지 올라가므로 $p/n$ 이 작지 않으면 이 기준이 잡음을 통과시킨다. $\gamma = 0.5$ 에서 잡음 고윳값의 약 $0.42$ 가 $1$ 을 넘는다.
 
 MP 법칙이 주는 기준은 $\lambda_+ = (1+\sqrt\gamma)^2$ 이고, 가장자리 요동까지 고려하려면 Tracy–Widom [분위수](quantiles.md)를 더한다. 유전체 자료의 집단 구조 추정에 쓰이는 Tracy–Widom 검정이 이 절차다.
 

@@ -22,18 +22,26 @@ $$
 \lim_{n\to\infty}P\left(\frac{\ell_n-2\sqrt n}{n^{1/6}}\le x\right)=F_2(x)
 $$
 
-적률도 수렴한다. 분포함수가 $F_2$ 인 분포를 $\mathrm{TW}\_2$ 라 쓰면 모든 $m\ge 1$ 에서 $\mathbb E\lbrack((\ell_n-2\sqrt n)/n^{1/6})^m\rbrack$ 이 $\mathrm{TW}\_2$ 의 $m$ 차 적률로 간다.[^1]
+적률도 수렴한다. 분포함수가 $F_2$ 인 분포를 $\mathrm{TW_2}$ 라 쓰면 모든 $m\ge 1$ 에서 다음 기댓값이 $\mathrm{TW_2}$ 의 $m$ 차 적률로 간다.[^1]
 
-직관 절의 백만 장은 $2\sqrt n=2000$, $n^{1/6}=10$ 이다. $\mathrm{TW}\_2$ 의 평균 $-1.7711$ 과 분산 $0.8132$ 를 넣으면 평균 길이는 약 $1982$, 표준편차는 약 $9$ 장이다.
+$$
+\mathbb E\biggl\lbrack\Bigl(\frac{\ell_n-2\sqrt n}{n^{1/6}}\Bigr)^m\biggr\rbrack
+$$
+
+직관 절의 백만 장은 $2\sqrt n=2000$, $n^{1/6}=10$ 이다. $\mathrm{TW_2}$ 의 평균 $-1.7711$ 에 $10$ 을 곱해 더하면 평균 길이는 약 $1982$ 다. 분산 $0.8132$ 의 제곱근 $0.902$ 에 $10$ 을 곱하면 표준편차는 약 $9$ 장이다.
 
 ## 평균과 분산의 점근
 
 적률의 수렴에서 다음 두 식이 나온다.
 
 $$
-\mathbb E\thinspace\ell_n=2\sqrt n-1.7711\thinspace n^{1/6}+o(n^{1/6}),\qquad
-\mathrm{Var}\thinspace\ell_n=0.8132\thinspace n^{1/3}+o(n^{1/3})
+\begin{aligned}
+\mathbb E\thinspace\ell_n&=2\sqrt n-1.7711\thinspace n^{1/6}+o(n^{1/6})\cr
+\mathrm{Var}\thinspace\ell_n&=0.8132\thinspace n^{1/3}+o(n^{1/3})
+\end{aligned}
 $$
+
+분산은 $n^{1/6}$ 으로 나눈 값의 분산이 $0.8132$ 로 가므로 $n^{1/3}$ 이 곱해진다.
 
 # 성질
 
@@ -53,7 +61,7 @@ $I_m$ 은 변형 [Bessel 함수](bessel-functions.md)이고, 오른쪽 행렬식
 
 ## 증명의 요지
 
-Toeplitz 행렬식은 단위원 위의 직교다항식으로 적히고, 그 직교다항식은 $2\times2$ 행렬값 [Riemann–Hilbert 문제](riemann-hilbert-problem.md)의 해로 나타난다. Deift–Zhou 최급강하법(Deift–Zhou steepest descent method)으로 $k=2\theta+x\theta^{1/3}$ 에서 그 해의 점근을 계산하면 [Painlevé 방정식](painleve-equations.md) II 의 Hastings–McLeod 해가 나오고, 행렬식이 $F_2(x)$ 로 간다.
+Toeplitz 행렬식은 단위원 위의 직교다항식으로 적히고, 그 직교다항식은 $2\times2$ 행렬값 [Riemann–Hilbert 문제](riemann-hilbert-problem.md)의 해로 나타난다. 평균 카드 수가 $n=\theta^2$ 이므로 $2\sqrt n=2\theta$, $n^{1/6}=\theta^{1/3}$ 이다. Deift–Zhou 최급강하법(Deift–Zhou steepest descent method)으로 $k=2\theta+x\theta^{1/3}$ 에서 그 해의 점근을 계산하면 [Painlevé 방정식](painleve-equations.md) II 의 Hastings–McLeod 해가 나오고, 행렬식이 $F_2(x)$ 로 간다.
 
 Poisson 화를 푸는 단계는 단조성을 쓴다. $P(\ell_n\le k)$ 는 $n$ 에 대해 감소하므로, $N$ 이 $\theta^2\pm\theta^{1+\varepsilon}$ 사이에 있을 확률이 $1$ 로 가는 것과 합쳐 고정된 $n$ 의 확률을 위아래로 묶는다.[^1]
 
@@ -67,7 +75,7 @@ $\sigma$ 를 대합(involution), 곧 $\sigma^2=\mathrm{id}$ 인 순열 가운데
 
 # 활용
 
-- [KPZ 보편성류](kpz-universality.md). 단위정사각형에 [Poisson 과정](poisson-process.md)으로 뿌린 점을 오른쪽 위로 지나는 최대 개수는 Poisson 화한 $\ell_N$ 과 분포가 같다. 이 정리는 그 마지막 통과 시간의 요동이 $\mathrm{TW}\_2$ 라는 진술이고, 성장 모형의 높이 요동이 Tracy–Widom 분포를 따르는 예다.
+- [KPZ 보편성류](kpz-universality.md). 단위정사각형에 [Poisson 과정](poisson-process.md)으로 뿌린 점을 오른쪽 위로 지나는 최대 개수는 Poisson 화한 $\ell_N$ 과 분포가 같다. 이 정리는 그 마지막 통과 시간의 요동이 $\mathrm{TW_2}$ 라는 진술이고, 성장 모형의 높이 요동이 Tracy–Widom 분포를 따르는 예다.
 - [Talagrand 볼록 거리 부등식](talagrand-convex-distance.md). 집중 부등식이 주는 흔들림 규모는 $n^{1/4}$ 이고, 이 정리의 $n^{1/6}$ 은 그 상계가 날카롭지 않음을 보인다.
 - 무작위 행렬 없이 Tracy–Widom 분포를 계산하는 모형. Gessel 항등식의 행렬식은 크기 $k$ 의 행렬 하나라서, 행렬의 고윳값을 표본으로 뽑지 않고 $F_2$ 에 수렴하는 값을 계산한다.
 

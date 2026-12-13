@@ -46,17 +46,34 @@ $$
 
 ## c = 2
 
-Aldous 와 Diaconis 는 입자 과정의 밀도를 추적해 $c=2$ 를 증명했다.[^2] 세기가 일정한 Poisson 배치는 입자 과정의 정상 분포이고, 거시적으로 본 입자 밀도는 1 계 편미분방정식을 따른다. 그 해를 정사각형에서 풀면 $L(t)/t\to 2$ 다. Vershik–Kerov 와 Logan–Shepp 가 Young 도형의 극한 모양으로 얻은 값과 같다.
+Aldous 와 Diaconis 는 입자 과정의 밀도를 추적해 $c=2$ 를 증명했다.[^2] 세기가 일정한 Poisson 배치는 입자 과정의 정상 분포이고, 거시적으로 본 입자 밀도는 1 계 편미분방정식을 따른다. 그 해를 정사각형에서 풀면 $L(t)/t\to 2$ 다.
+
+그 계산의 뼈대는 다음과 같다. 넓이를 지키는 변환 $(u,v)\mapsto(au,v/a)$ 는 Poisson 점을 Poisson 점으로 보내므로, 직사각형 $x\times y$ 는 한 변이 $\sqrt{xy}$ 인 정사각형과 같은 분포를 준다. 그래서 큰 규모에서 $L(x,y)\approx c\sqrt{xy}$ 다.
+
+- 입자 하나를 놓고 오른쪽 입자를 지우는 것은 그 오른쪽 입자가 왼쪽으로 뛰는 것과 같다. 그래서 입자는 왼쪽으로만 움직인다.
+- 밀도가 $\lambda$ 인 Poisson 배치에서 점 $x$ 의 바로 오른쪽 입자는 $x$ 와 그 왼쪽 입자 사이에 점이 떨어질 때 $x$ 를 넘는다. 그 거리의 평균이 $1/\lambda$ 이므로 $x$ 를 넘는 비율도 $1/\lambda$ 다.
+- $\lbrack 0,x\rbrack$ 의 입자 수 $L$ 은 $x$ 를 넘어 들어오는 입자만큼 는다. 밀도는 $\partial_xL$ 이므로 $\partial_yL=1/\partial_xL$ 이다.
+
+$L=c\sqrt{xy}$ 를 넣으면 다음과 같다.
+
+$$
+\begin{aligned}
+\partial_xL\cdot\partial_yL&=\frac c2\sqrt{\frac yx}\cdot\frac c2\sqrt{\frac xy}=\frac{c^2}{4}\cr
+&=1
+\end{aligned}
+$$
+
+그래서 $c=2$ 다. Vershik–Kerov 와 Logan–Shepp 가 Young 도형의 극한 모양으로 얻은 값과 같다.
 
 ## 요동
 
 $L(t)$ 는 평균 $t^2$ 의 Poisson 개수로 뽑은 순열의 최장 증가 부분수열이므로, [Baik–Deift–Johansson 정리](baik-deift-johansson.md)의 Poisson 판에서 다음이 나온다.
 
 $$
-\frac{L(t)-2t}{t^{1/3}}\longrightarrow\mathrm{TW}\_2
+\frac{L(t)-2t}{t^{1/3}}\longrightarrow\mathrm{TW_2}
 $$
 
-$\mathrm{TW}\_2$ 는 [Tracy–Widom 분포](tracy-widom.md)다.
+$\mathrm{TW_2}$ 는 [Tracy–Widom 분포](tracy-widom.md)다. 카드 수 $n=t^2$ 으로 보면 $2\sqrt n=2t$, $n^{1/6}=t^{1/3}$ 이어서 순열의 정리와 같은 꼴이다.
 
 # 활용
 

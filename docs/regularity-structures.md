@@ -2,13 +2,25 @@
 
 # 개요
 
-**정칙성 구조(regularity structure)** 는 함수가 아닌 해를 갖는 확률편미분방정식에서, 해를 점마다 정해진 기본 대상들의 합으로 국소 전개해 방정식에 뜻을 주는 틀이다. 한 줄로 쌓이는 모래 더미의 높이 $h(t,x)$ 를 시공간 백색잡음 $\xi$ 로 흔드는 KPZ(Kardar–Parisi–Zhang) 방정식 $\partial_th=\partial_x^2h+(\partial_xh)^2+\xi$ 에서는 $h$ 가 $x$ 에 대해 미분가능하지 않아 $(\partial_xh)^2$ 을 계산할 수 없다. 정칙성 구조는 $h$ 를 Taylor 다항식 대신 잡음으로 만든 대상들로 전개하고, 잡음을 매끄럽게 한 방정식에서 발산하는 상수를 빼 극한의 해를 얻는다.
+**정칙성 구조(regularity structure)** 는 함수가 아닌 해를 갖는 확률편미분방정식에서, 해를 점마다 정해진 기본 대상들의 합으로 국소 전개해 방정식에 뜻을 주는 틀이다. 한 줄로 쌓이는 모래 더미의 높이 $h(t,x)$ 를 시공간 백색잡음 $\xi$ 로 흔드는 KPZ(Kardar–Parisi–Zhang) 방정식은 다음과 같다.
+
+$$
+\partial_th=\partial_x^2h+(\partial_xh)^2+\xi
+$$
+
+이 방정식에서는 $h$ 가 $x$ 에 대해 미분가능하지 않아 $(\partial_xh)^2$ 을 계산할 수 없다. 정칙성 구조는 $h$ 를 Taylor 다항식 대신 잡음으로 만든 대상들로 전개하고, 잡음을 매끄럽게 한 방정식에서 발산하는 상수를 빼 극한의 해를 얻는다.
 
 # 직관
 
-$\xi_\varepsilon$ 을 백색잡음 $\xi$ 를 폭 $\varepsilon$ 으로 매끄럽게 한 것이라 하고, 매끄러운 방정식 $\partial_th_\varepsilon=\partial_x^2h_\varepsilon+(\partial_xh_\varepsilon)^2+\xi_\varepsilon$ 을 푼다. 비선형항을 빼고 푼 $\Psi_\varepsilon$ 은 [열방정식](heat-equation.md)의 해이고, $h_\varepsilon$ 의 가장 거친 부분이다. $\Psi_\varepsilon$ 은 $\varepsilon\to 0$ 에서 지수가 $\tfrac12$ 보다 조금 작은 [Hölder 공간](holder-spaces.md)의 함수로 수렴하지만 미분가능한 함수로는 수렴하지 않는다.
+$\xi_\varepsilon$ 을 백색잡음 $\xi$ 를 폭 $\varepsilon$ 으로 매끄럽게 한 것이라 하고, 다음 매끄러운 방정식을 푼다.
 
-$\partial_x\Psi_\varepsilon$ 의 제곱의 기댓값은 $\varepsilon$ 에 반비례해 커진다. 그래서 $(\partial_xh_\varepsilon)^2$ 은 $\varepsilon\to 0$ 에서 무한대로 가고 $h_\varepsilon$ 은 수렴하지 않는다. 발산한 것은 기댓값이므로, 방정식에서 그 기댓값 $C_\varepsilon$ 을 뺀다.
+$$
+\partial_th_\varepsilon=\partial_x^2h_\varepsilon+(\partial_xh_\varepsilon)^2+\xi_\varepsilon
+$$
+
+비선형항 $(\partial_xh_\varepsilon)^2$ 을 빼고 푼 해를 $\Psi_\varepsilon$ 이라 하자. $\Psi_\varepsilon$ 은 잡음 $\xi_\varepsilon$ 이 든 [열방정식](heat-equation.md)의 해이고, $h_\varepsilon$ 의 가장 거친 부분이다. $\Psi_\varepsilon$ 은 $\varepsilon\to 0$ 에서 지수가 1/2 보다 조금 작은 [Hölder 공간](holder-spaces.md)의 함수로 수렴하지만 미분가능한 함수로는 수렴하지 않는다.
+
+지수 1/2 짜리 함수의 기울기는 폭 $\varepsilon$ 에서 대략 $\varepsilon^{1/2}/\varepsilon=\varepsilon^{-1/2}$ 이다. 그래서 $\partial_x\Psi_\varepsilon$ 의 제곱의 기댓값은 $\varepsilon$ 에 반비례해 커진다. 그래서 $(\partial_xh_\varepsilon)^2$ 은 $\varepsilon\to 0$ 에서 무한대로 가고 $h_\varepsilon$ 은 수렴하지 않는다. 발산한 것은 기댓값이므로, 방정식에서 그 기댓값 $C_\varepsilon$ 을 뺀다.
 
 $$
 \partial_th_\varepsilon=\partial_x^2h_\varepsilon+(\partial_xh_\varepsilon)^2-C_\varepsilon+\xi_\varepsilon
@@ -64,7 +76,13 @@ $$
 
 ## 곱과 Schauder 추정
 
-$\mathcal D^{\gamma_1}$ 과 $\mathcal D^{\gamma_2}$ 의 원소를 $T$ 안에서 곱하면 $\mathcal D^\gamma$ 의 원소가 된다. $\alpha_i$ 가 $i$ 번째 함수가 값을 갖는 가장 낮은 차수이면 $\gamma=\min(\gamma_1+\alpha_2,\gamma_2+\alpha_1)$ 이다.[^2] 곱은 기호의 곱이라서 분포의 곱이 정의되지 않아도 계산된다.
+$\mathcal D^{\gamma_1}$ 과 $\mathcal D^{\gamma_2}$ 의 원소를 $T$ 안에서 곱하면 $\mathcal D^\gamma$ 의 원소가 된다. $\alpha_i$ 가 $i$ 번째 함수가 값을 갖는 가장 낮은 차수이면 $\gamma$ 는 다음과 같다.[^2]
+
+$$
+\gamma=\min(\gamma_1+\alpha_2,\thinspace\gamma_2+\alpha_1)
+$$
+
+한쪽 전개를 $\gamma_1$ 에서 자르면 잘린 나머지가 다른 쪽의 가장 거친 항 $\alpha_2$ 와 곱해지므로, 곱의 정확도는 $\gamma_1+\alpha_2$ 를 넘지 못한다. 반대쪽도 같다. 곱은 기호의 곱이라서 분포의 곱이 정의되지 않아도 계산된다.
 
 열 핵과의 합성곱은 $\mathcal D^\gamma$ 를 $\mathcal D^{\gamma+2}$ 로 보낸다. 이것은 [Schauder 추정](schauder-estimates.md)의 모형화된 분포 판본이다.[^2] 곱과 이 추정으로 방정식을 $\mathcal D^\gamma$ 안의 고정점 문제로 바꾸고, 짧은 시간에서 축약 사상으로 푼다.
 
@@ -77,7 +95,13 @@ $\xi_\varepsilon$ 으로 만든 모형은 기호의 곱을 함수의 곱으로 �
 # 활용
 
 - KPZ 방정식. [KPZ 보편성류](kpz-universality.md)의 KPZ 방정식에서 위 재규격화로 얻은 해는 Cole–Hopf 변환(Cole–Hopf transform)으로 정의한 해와 같다.[^1] 이 해는 확률 열방정식의 해의 로그로 쓰지 않고 방정식 자체로 정해진다.
-- 3 차원 $\Phi^4$ 방정식. [확률 양자화](stochastic-quantization.md)의 동역학적 $\Phi^4_3$ 방정식 $\partial_t\phi=\Delta\phi-\phi^3+\xi$ 는 3 차원 공간에서 해가 함수가 아니다. 잡음을 매끄럽게 한 방정식에서 $\phi^3$ 대신 $\phi^3-C_\varepsilon\phi$ 를 쓰면 해가 수렴한다.[^2] $C_\varepsilon$ 은 $\varepsilon^{-1}$ 로 발산하는 부분과 $\log\varepsilon$ 으로 발산하는 부분의 합이다.
+- 3 차원 $\Phi^4$ 방정식. [확률 양자화](stochastic-quantization.md)의 동역학적 $\Phi^4_3$ 방정식은 3 차원 공간에서 해가 함수가 아니다.
+
+$$
+\partial_t\phi=\Delta\phi-\phi^3+\xi
+$$
+
+잡음을 매끄럽게 한 방정식에서 $\phi^3$ 대신 $\phi^3-C_\varepsilon\phi$ 를 쓰면 해가 수렴한다.[^2] $C_\varepsilon$ 은 $\varepsilon^{-1}$ 로 발산하는 부분과 $\log\varepsilon$ 으로 발산하는 부분의 합이다.
 - [거친 경로](rough-paths.md)와의 관계. 변수가 시간 하나이고 기호가 경로의 증분과 2단 반복 적분인 정칙성 구조에서, 모형은 거친 경로 $(X,\mathbb X)$ 이고 거친 미분방정식의 해의 국소 전개가 모형화된 분포다.[^2]
 
 [^1]: M. Hairer, "Solving the KPZ equation", *Annals of Mathematics* 178 (2013), 559–664.

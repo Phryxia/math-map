@@ -10,26 +10,38 @@ $N\times N$ 대칭행렬 $H$ 의 성분을 $i\le j$ 마다 동전 던지기로 $
 
 대신 고윳값의 $k$ 제곱을 모두 더한 값은 $\mathrm{tr}H^k$ 이고, 이것은 성분의 곱의 합으로 적힌다. 히스토그램의 적률을 $\mathrm{tr}H^k$ 로 계산한다.
 
-고윳값은 $\sqrt N$ 규모로 퍼지므로 $A=H/\sqrt N$ 으로 나눈다. $\frac1N\mathbb E\lbrack\mathrm{tr}A^{k}\rbrack$ 를 성분으로 펼치면 $\lbrace 1,\dots,N\rbrace$ 위의 길이 $k$ 짜리 닫힌 경로 전부를 훑는 합이 된다.
+고윳값은 $\sqrt N$ 규모로 퍼지므로 $A=H/\sqrt N$ 으로 나눈다. $\mathrm{tr}A^k$ 의 기댓값을 $N$ 으로 나눈 것이 고윳값 히스토그램의 $k$ 번째 적률의 기댓값이다. 이것을 성분으로 펼치면 $\lbrace 1,\dots,N\rbrace$ 위의 길이 $k$ 짜리 닫힌 경로 전부를 훑는 합이 된다.
 
 $$
 \frac{1}{N}\mathbb E\bigl\lbrack\mathrm{tr}A^{k}\bigr\rbrack
 = \frac{1}{N^{1+k/2}}\sum_{i_1,\dots,i_k}\mathbb E\bigl\lbrack h_{i_1i_2}h_{i_2i_3}\cdots h_{i_ki_1}\bigr\rbrack
 $$
 
-성분의 평균이 0 이므로 어떤 변을 한 번만 지나는 경로는 기댓값이 0 이다. 남는 경로는 모든 변을 두 번 이상 지나므로 $k$ 가 홀수면 극한에서 기여가 없다. $k=2m$ 일 때 주항은 $m$ 개의 변으로 된 나무를 한 바퀴 도는 경로이고, 그 모양의 개수가 [Catalan 수](catalan-numbers.md) $C_m=\frac{1}{m+1}\binom{2m}{m}$ 이다. 정점을 고르는 방법이 $N^{m+1}$ 가지이고 규격화 인자가 $N^{-(1+m)}$ 이므로 극한에서 $C_m$ 이 남는다.
+성분의 평균이 0 이므로 어떤 변을 한 번만 지나는 경로는 기댓값이 0 이다. 남는 경로는 모든 변을 두 번 이상 지나므로 $k$ 가 홀수면 극한에서 기여가 없다. $k=2m$ 일 때 주항은 $m$ 개의 변으로 된 나무를 한 바퀴 도는 경로이고, 그 모양의 개수가 [Catalan 수](catalan-numbers.md)다.
+
+$$
+C_m=\frac{1}{m+1}\binom{2m}{m}
+$$
+
+$m=2$ 이면 길이 $4$ 인 닫힌 경로 가운데 $i\to j\to i\to l\to i$ 와 $i\to j\to l\to j\to i$ 두 모양이 남아 $C_2=2$ 다. 변 $m$ 개짜리 나무의 정점은 $m+1$ 개이고 서로 다른 번호를 고르는 방법이 약 $N^{m+1}$ 가지다. 규격화 인자가 $N^{-(1+m)}$ 이므로 극한에서 $C_m$ 이 남는다.
 
 $$
 \lim_{N\to\infty}\frac1N\mathbb E\bigl\lbrack\mathrm{tr}A^{2m}\bigr\rbrack = C_m
 $$
 
-$m=1$ 이면 $\frac1N\mathbb E\mathrm{tr}A^2=\frac{1}{N^2}\sum_{i,j}\mathbb Eh_{ij}^2=1=C_1$ 이다. 남는 항은 각 변을 두 번 쓰므로 성분의 분산만 들어가고, 변을 네 번 이상 쓰는 항은 $N$ 의 거듭제곱이 모자라 사라진다. 그래서 동전 대신 다른 분포로 성분을 뽑아도 같은 적률 $1,2,5,14,\dots$ 이 나온다. 이 적률을 갖는 분포의 밀도가 $\frac{1}{2\pi}\sqrt{4-x^2}$ 이고, 그래프가 반원 모양이다.
+$m=1$ 이면 성분 $N^2$ 개의 분산이 모두 $1$ 이어서 다음과 같다.
+
+$$
+\frac1N\mathbb E\bigl\lbrack\mathrm{tr}A^2\bigr\rbrack=\frac{1}{N^2}\sum_{i,j}\mathbb E\lbrack h_{ij}^2\rbrack=1=C_1
+$$
+
+남는 항은 각 변을 두 번 쓰므로 성분의 분산만 들어가고, 변을 네 번 이상 쓰는 항은 $N$ 의 거듭제곱이 모자라 사라진다. 그래서 동전 대신 다른 분포로 성분을 뽑아도 같은 적률 $1,2,5,14,\dots$ 이 나온다. 이 적률을 갖는 분포의 밀도가 $\sqrt{4-x^2}/(2\pi)$ 이고, 그래프가 반원 모양이다.
 
 # 정의
 
 ## Wigner 행렬
 
-실 대칭 $N\times N$ 행렬 $H$ 의 성분 $\lbrace h_{ij}\rbrace\_{i\le j}$ 가 독립이고 $i\lt j$ 마다 $\mathbb E h_{ij}=0$ , $\mathbb E h_{ij}^2=1$ 이며 대각 성분의 분산과 모든 적률이 유한할 때 $H$ 를 **Wigner 행렬(Wigner matrix)** 이라 한다. 규격화는 $A=H/\sqrt N$ 이다. 직관 절의 동전 행렬은 $h_{ij}=\pm1$ 이 평균 $0$, 분산 $1$ 이므로 Wigner 행렬이다.
+실 대칭 $N\times N$ 행렬 $H$ 의 위쪽 성분 $h_{ij}$ $(i\le j)$ 가 독립이고 $i\lt j$ 마다 $\mathbb E h_{ij}=0$ , $\mathbb E h_{ij}^2=1$ 이며 대각 성분의 분산과 모든 적률이 유한할 때 $H$ 를 **Wigner 행렬(Wigner matrix)** 이라 한다. 규격화는 $A=H/\sqrt N$ 이다. 직관 절의 동전 행렬은 $h_{ij}=\pm1$ 이 평균 $0$, 분산 $1$ 이므로 Wigner 행렬이다.
 
 ## 경험스펙트럼측도
 
@@ -39,7 +51,11 @@ $$
 \mu_N = \frac1N\sum_{i=1}^{N}\delta_{\lambda_i}
 $$
 
-고윳값마다 질량 $1/N$ 을 둔 확률측도이고, 고윳값 히스토그램을 측도로 쓴 것이다. $N=2$ 에서 동전이 $h_{11}=h_{12}=h_{22}=1$ 을 주면 $H$ 의 고윳값이 $0,2$ 이고 $A=H/\sqrt2$ 의 고윳값이 $0,\sqrt2$ 이므로 $\mu_2=\tfrac12(\delta_0+\delta_{\sqrt2})$ 다. $\int x^k\thinspace d\mu_N=\frac1N\mathrm{tr}A^k$ 이다.
+고윳값마다 질량 $1/N$ 을 둔 확률측도이고, 고윳값 히스토그램을 측도로 쓴 것이다. $N=2$ 에서 동전이 $h_{11}=h_{12}=h_{22}=1$ 을 주면 $H$ 의 고윳값이 $0,2$ 이고 $A=H/\sqrt2$ 의 고윳값이 $0,\sqrt2$ 이므로 $\mu_2$ 는 $0$ 과 $\sqrt2$ 에 질량 $1/2$ 씩을 둔다. 고윳값의 $k$ 제곱의 합이 $\mathrm{tr}A^k$ 이므로 적률은 다음과 같다.
+
+$$
+\int x^k\thinspace d\mu_N=\frac1N\mathrm{tr}A^k
+$$
 
 ## 반원분포
 
@@ -59,7 +75,11 @@ $$
 m_\mu(z) = \int \frac{d\mu(x)}{x - z}
 $$
 
-한 점 $0$ 에 실린 측도 $\delta_0$ 이면 $m(z)=-1/z$ 다. 경험스펙트럼측도이면 $m_{\mu_N}(z)=\frac1N\mathrm{tr}\bigl(A - zI\bigr)^{-1}$ 이다.
+한 점 $0$ 에 실린 측도 $\delta_0$ 이면 $m(z)=-1/z$ 다. 경험스펙트럼측도이면 고윳값마다 $1/(\lambda_i-z)$ 를 평균한 것이고, 이 합은 $(A-zI)^{-1}$ 의 대각합이다.
+
+$$
+m_{\mu_N}(z)=\frac1N\sum_{i=1}^N\frac{1}{\lambda_i-z}=\frac1N\mathrm{tr}\bigl(A - zI\bigr)^{-1}
+$$
 
 # 성질
 
@@ -72,14 +92,23 @@ Wigner 행렬의 $\mu_N$ 은 $N\to\infty$ 에서 반원분포로 [약수렴](wea
 ## 적률과 Catalan 수
 
 $$
-\int_{-2}^{2}x^{2m}\rho_{\mathrm{sc}}(x)\thinspace dx = C_m = \frac{1}{m+1}\binom{2m}{m}, \qquad \int x^{2m+1}\rho_{\mathrm{sc}} = 0
+\begin{aligned}
+\int_{-2}^{2}x^{2m}\rho_{\mathrm{sc}}(x)\thinspace dx &= C_m = \frac{1}{m+1}\binom{2m}{m}\cr
+\int_{-2}^{2}x^{2m+1}\rho_{\mathrm{sc}}(x)\thinspace dx &= 0
+\end{aligned}
 $$
 
-곧 짝수 적률이 $1,2,5,14,42,132,\dots$ 이다.
+홀수 적률은 밀도가 좌우 대칭이어서 $0$ 이다. 짝수 적률은 $m=1,2,3,\dots$ 에서 $1,2,5,14,42,132,\dots$ 이고, 첫 값은 분산이 $1$ 이라는 뜻이다.
 
 ## Stieltjes 변환에 의한 증명
 
-$\lim_{\eta\to0}\frac1\pi\mathrm{Im}\thinspace m(x+i\eta)=\rho(x)$ 로 측도가 Stieltjes 변환에서 유일하게 정해지고, 약수렴이 각 $z$ 에서의 수렴과 동치다. 그래서 반원법칙을 $m_{\mu_N}(z)$ 의 수렴으로 증명할 수 있다.
+측도 $\mu$ 의 밀도 $\rho$ 는 Stieltjes 변환에서 다음 극한으로 되살아난다.
+
+$$
+\rho(x)=\lim_{\eta\to0}\frac1\pi\mathrm{Im}\thinspace m_\mu(x+i\eta)
+$$
+
+그래서 측도가 Stieltjes 변환에서 유일하게 정해지고, 약수렴이 각 $z$ 에서의 수렴과 동치다. 그래서 반원법칙을 $m_{\mu_N}(z)$ 의 수렴으로 증명할 수 있다.
 
 레졸벤트(resolvent) $(A-zI)^{-1}$ 의 대각 성분을 [Schur 보완](schur-complement.md)으로 전개하면 $N\to\infty$ 에서 자기무모순 방정식(self-consistent equation)이 나온다.
 
@@ -93,7 +122,7 @@ $$
 m(z) = \frac{-z + \sqrt{z^2-4}}{2}
 $$
 
-이고, 허수부를 취하면 반원밀도가 나온다.
+이다. 무한대에서 $\sqrt{z^2-4}\approx z-2/z$ 이므로 이 가지가 $-1/z$ 처럼 행동한다. $x\in(-2,2)$ 에 위에서 다가가면 $\sqrt{z^2-4}$ 가 $i\sqrt{4-x^2}$ 로 가므로 허수부는 $\sqrt{4-x^2}/2$ 다. 이것을 $\pi$ 로 나누면 반원밀도가 나온다.
 
 ## 가장자리
 
