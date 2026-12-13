@@ -18,7 +18,17 @@ $$
 A=\begin{pmatrix}1&0\cr 0&-1\end{pmatrix},\qquad B=\begin{pmatrix}0&1\cr 1&0\end{pmatrix}
 $$
 
-$Y=\varepsilon\_1A+\varepsilon\_2B$ 는 대각행렬이 아니고, 성분마다 Khintchine 부등식을 쓸 수 없다. $A^2=B^2=I$ 이고 $AB=-BA$ 이므로 부호가 어떻게 나오든 $Y^2=2I$ 이고, $Y$ 의 고윳값은 $\pm\sqrt2$ 다. 한편 $A^2+B^2=2I$ 의 제곱근은 $\sqrt2 I$ 이고 고윳값이 $\sqrt2,\sqrt2$ 다. 성분으로 갈라지지 않는 합에서도 고윳값의 크기가 제곱합 행렬의 제곱근과 같다.
+$Y=\varepsilon\_1A+\varepsilon\_2B$ 는 대각행렬이 아니고, 성분마다 Khintchine 부등식을 쓸 수 없다. $A^2=B^2=I$ 이고 $AB=-BA$ 다. $\varepsilon\_k^2=1$ 이므로 $Y^2$ 을 전개하면 교차항이 서로 지워진다.
+
+$$
+\begin{aligned}
+Y^2
+&=\varepsilon\_1^2A^2+\varepsilon\_2^2B^2+\varepsilon\_1\varepsilon\_2(AB+BA)\cr
+&=I+I+0=2I
+\end{aligned}
+$$
+
+그래서 부호가 어떻게 나오든 $Y^2=2I$ 이고, $Y$ 의 고윳값은 $\pm\sqrt2$ 다. 한편 $A^2+B^2=2I$ 의 제곱근은 $\sqrt2 I$ 이고 고윳값이 $\sqrt2,\sqrt2$ 다. 성분으로 갈라지지 않는 합에서도 고윳값의 크기가 제곱합 행렬의 제곱근과 같다.
 
 # 정의
 
@@ -54,39 +64,79 @@ $$
 \Bigl\Vert\Bigl(\sum\_kB\_kB\_k^\ast\Bigr)^{1/2}\Bigr\Vert\_{S\_p}+\Bigl\Vert\Bigl(\sum\_kD\_k^\ast D\_k\Bigr)^{1/2}\Bigr\Vert\_{S\_p}
 $$
 
-$p=2$ 에서는 양쪽이 등호다. 부호의 곱의 기댓값에서 서로 다른 첨자의 항이 사라지므로 다음이 성립한다.
+$p=2$ 에서는 양쪽이 등호다. $\Vert X\Vert\_{S\_2}^2=\mathrm{tr}\thinspace X^\ast X$ 이므로 합을 전개하면 첨자 쌍마다 $\varepsilon\_j\varepsilon\_k$ 가 붙는다. $j\ne k$ 이면 $\mathbb E\varepsilon\_j\varepsilon\_k=0$ 이고 $j=k$ 이면 $\varepsilon\_k^2=1$ 이다.
 
 $$
-\mathbb E\thinspace\Bigl\Vert\sum\_k\varepsilon\_kA\_k\Bigr\Vert\_{S\_2}^2=\sum\_k\mathrm{tr}\thinspace A\_k^\ast A\_k
+\begin{aligned}
+\mathbb E\thinspace\Bigl\Vert\sum\_k\varepsilon\_kA\_k\Bigr\Vert\_{S\_2}^2
+&=\sum\_{j,k}\mathbb E\varepsilon\_j\varepsilon\_k\thinspace\mathrm{tr}\thinspace A\_j^\ast A\_k\cr
+&=\sum\_k\mathrm{tr}\thinspace A\_k^\ast A\_k
+\end{aligned}
 $$
 
-이것은 $\Vert R\Vert\_{S\_2}^2$ 와 $\Vert C\Vert\_{S\_2}^2$ 둘 다와 같다.
+$\Vert C\Vert\_{S\_2}^2=\mathrm{tr}\thinspace C^2$ 이 바로 이 값이다. 대각합은 순서를 바꿔도 같으므로 $\mathrm{tr}\thinspace A\_k^\ast A\_k=\mathrm{tr}\thinspace A\_kA\_k^\ast$ 이고, $\Vert R\Vert\_{S\_2}^2$ 도 같은 값이다.
 
 ## 두 제곱함수가 모두 필요한 예
 
-$A\_k=e\_1e\_k^{\mathsf T}$ $(k=1,\dots,d)$ 로 두면 $\sum\_k\varepsilon\_kA\_k$ 는 첫 행이 $(\varepsilon\_1,\dots,\varepsilon\_d)$ 이고 나머지가 $0$ 인 행렬이다. 계수가 $1$ 이므로 특이값은 $\sqrt d$ 하나이고, 모든 $p$ 에서 Schatten 노름이 $\sqrt d$ 다.
+$A\_k=e\_1e\_k^{\mathsf T}$ $(k=1,\dots,d)$ 로 두면 $\sum\_k\varepsilon\_kA\_k$ 는 첫 행이 $(\varepsilon\_1,\dots,\varepsilon\_d)$ 이고 나머지가 $0$ 인 행렬이다. 이 행렬을 $X$ 라 하면 $XX^{\mathsf T}=d\thinspace e\_1e\_1^{\mathsf T}$ 이다. 계수가 $1$ 이므로 특이값은 $\sqrt d$ 하나이고, 모든 $p$ 에서 Schatten 노름이 $\sqrt d$ 다.
 
-$\sum\_kA\_kA\_k^\ast=d\thinspace e\_1e\_1^{\mathsf T}$ 이므로 $\Vert R\Vert\_{S\_p}=\sqrt d$ 이고, $\sum\_kA\_k^\ast A\_k=I$ 이므로 $\Vert C\Vert\_{S\_p}=d^{1/p}$ 다. $p\gt 2$ 이면 $d^{1/p}$ 는 $\sqrt d$ 보다 작아서 열 제곱함수만으로는 합의 크기를 아래에서 누르지 못한다. 전치한 $A\_k=e\_ke\_1^{\mathsf T}$ 에서는 두 제곱함수의 역할이 바뀐다.
+$e\_k^{\mathsf T}e\_k=1$ 과 $e\_1^{\mathsf T}e\_1=1$ 을 쓰면 두 제곱합이 다음과 같다.
+
+$$
+\begin{aligned}
+\sum\_kA\_kA\_k^\ast
+&=\sum\_ke\_1(e\_k^{\mathsf T}e\_k)e\_1^{\mathsf T}=d\thinspace e\_1e\_1^{\mathsf T}\cr
+\sum\_kA\_k^\ast A\_k
+&=\sum\_ke\_k(e\_1^{\mathsf T}e\_1)e\_k^{\mathsf T}=I
+\end{aligned}
+$$
+
+$R$ 는 고윳값이 $\sqrt d$ 하나이므로 $\Vert R\Vert\_{S\_p}=\sqrt d$ 이다. $C=I$ 는 고윳값 $1$ 이 $d$ 개이므로 $\Vert C\Vert\_{S\_p}=d^{1/p}$ 다. $p\gt 2$ 이면 $d^{1/p}$ 는 $\sqrt d$ 보다 작아서 열 제곱함수만으로는 합의 크기를 아래에서 누르지 못한다. 전치한 $A\_k=e\_ke\_1^{\mathsf T}$ 에서는 두 제곱함수의 역할이 바뀐다.
 
 ## 연산자 노름
 
-연산자 노름 $\Vert X\Vert$ 는 가장 큰 특이값이므로 $\Vert X\Vert\le\Vert X\Vert\_{S\_p}\le d^{1/p}\Vert X\Vert$ 다. $p=\log d$ 로 두면 $d^{1/p}=e$ 이므로 정리에서 다음이 나온다.
+연산자 노름 $\Vert X\Vert$ 는 가장 큰 특이값이다. 특이값 $d$ 개의 $\ell^p$ 노름은 가장 큰 값 이상이고, 모두 가장 큰 값일 때의 $d^{1/p}\Vert X\Vert$ 이하다. 그래서 $\Vert X\Vert\le\Vert X\Vert\_{S\_p}\le d^{1/p}\Vert X\Vert$ 다. $p=\log d$ 로 두면 $d^{1/p}=e$ 다.
+
+합을 $S=\sum\_k\varepsilon\_kA\_k$ 라 하자. 왼쪽 부등식, Jensen 부등식, 정리, 오른쪽 부등식을 차례로 쓴다.
+
+$$
+\begin{aligned}
+\mathbb E\Vert S\Vert
+&\le\bigl(\mathbb E\Vert S\Vert\_{S\_p}^p\bigr)^{1/p}\cr
+&\le B\_p\max\bigl(\Vert R\Vert\_{S\_p},\Vert C\Vert\_{S\_p}\bigr)\cr
+&\le e\thinspace B\_p\max\bigl(\Vert R\Vert,\Vert C\Vert\bigr)
+\end{aligned}
+$$
+
+$B\_p$ 는 $\sqrt p=\sqrt{\log d}$ 의 상수배이고 $\Vert R\Vert=\Vert R^2\Vert^{1/2}$ 이므로 다음이 나온다.
 
 $$
 \mathbb E\thinspace\Bigl\Vert\sum\_k\varepsilon\_kA\_k\Bigr\Vert\le c\sqrt{\log d}\thinspace\max\Bigl(\Bigl\Vert\sum\_kA\_kA\_k^\ast\Bigr\Vert^{1/2},\Bigl\Vert\sum\_kA\_k^\ast A\_k\Bigr\Vert^{1/2}\Bigr)
 $$
 
-여기서 $c$ 는 절대상수다. [행렬 Bernstein 부등식](matrix-bernstein-inequality.md)이 기댓값에 주는 $\sqrt{2\sigma^2\log d}$ 와 같은 꼴이고, 대각행렬 $\mathrm{diag}(S\_1,\dots,S\_d)$ 에서 독립인 부호 합 $d$ 개의 최댓값이 $\sqrt{2\log d}$ 정도이므로 $\sqrt{\log d}$ 인수는 줄일 수 없다.
+여기서 $c$ 는 절대상수다. [행렬 Bernstein 부등식](matrix-bernstein-inequality.md)이 기댓값에 주는 $\sqrt{2\sigma^2\log d}$ 와 같은 꼴이다.
+
+$\sqrt{\log d}$ 인수는 줄일 수 없다. 대각 자리 $j$ 마다 $m$ 개의 행렬 $e\_je\_j^{\mathsf T}/\sqrt m$ 을 두면 두 제곱합이 모두 $I$ 이고 오른쪽 최댓값은 $1$ 이다. 합은 대각행렬 $\mathrm{diag}(S\_1,\dots,S\_d)$ 이고, $S\_j$ 는 부호 $m$ 개의 합을 $\sqrt m$ 으로 나눈 서로 독립인 값이라 $m$ 이 크면 표준정규분포에 가깝다. 연산자 노름은 $\vert S\_j\vert$ 의 최댓값이고, 독립인 표준정규 $d$ 개의 최댓값은 $\sqrt{2\log d}$ 정도다.
 
 ## Rudelson 보조정리
 
-벡터 $y\_1,\dots,y\_n\in\mathbb R^d$ 에서 $A\_k=y\_ky\_k^{\mathsf T}$ 로 두면 $A\_k^2=\Vert y\_k\Vert^2y\_ky\_k^{\mathsf T}$ 이므로 다음이 성립한다.
+벡터 $y\_1,\dots,y\_n\in\mathbb R^d$ 에서 $A\_k=y\_ky\_k^{\mathsf T}$ 로 두면 $A\_k$ 가 대칭이라 두 제곱합이 모두 $\sum\_kA\_k^2$ 이다. 가운데의 $y\_k^{\mathsf T}y\_k$ 가 수이므로 다음과 같다.
+
+$$
+\begin{aligned}
+A\_k^2
+&=y\_k(y\_k^{\mathsf T}y\_k)y\_k^{\mathsf T}\cr
+&=\Vert y\_k\Vert^2y\_ky\_k^{\mathsf T}
+\end{aligned}
+$$
+
+각 $\Vert y\_k\Vert^2$ 을 최댓값으로 바꾸면 다음이 성립한다.
 
 $$
 \sum\_kA\_k^2\preceq\max\_k\Vert y\_k\Vert^2\sum\_ky\_ky\_k^{\mathsf T}
 $$
 
-앞 절의 한계에 넣으면 Rudelson 보조정리(Rudelson's lemma)가 나온다[^3].
+양쪽의 연산자 노름에 제곱근을 씌워 앞 절의 한계에 넣으면 Rudelson 보조정리(Rudelson's lemma)가 나온다[^3].
 
 $$
 \mathbb E\thinspace\Bigl\Vert\sum\_k\varepsilon\_ky\_ky\_k^{\mathsf T}\Bigr\Vert\le c\sqrt{\log d}\thinspace\max\_k\Vert y\_k\Vert\thinspace\Bigl\Vert\sum\_ky\_ky\_k^{\mathsf T}\Bigr\Vert^{1/2}

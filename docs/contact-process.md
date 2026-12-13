@@ -10,13 +10,31 @@
 
 두 사람 $a, b$ 가 서로 이웃이다. 감염된 사람은 비율 $1$ 로 낫고, 비율 $\lambda$ 로 건강한 이웃을 감염시킨다. 한 사람만 감염된 상태에서 병이 사라질 때까지의 평균 시간을 $T_1$, 둘 다 감염된 상태에서의 평균 시간을 $T_2$ 라 한다.
 
-한 사람만 감염된 상태는 평균 $1/(1+\lambda)$ 동안 머물고, 확률 $1/(1+\lambda)$ 로 병이 사라지고 확률 $\lambda/(1+\lambda)$ 로 둘 다 감염된다. 둘 다 감염된 상태는 비율 $2$ 로 한 사람이 나으므로 평균 $1/2$ 뒤에 한 사람 감염 상태로 간다.
+한 사람만 감염된 상태에서는 회복 시계(비율 $1$)와 감염 시계(비율 $\lambda$)가 함께 돈다. [지수분포](exponential-distribution.md)의 최솟값 성질로 이 상태는 평균 $1/(1+\lambda)$ 동안 머물고, 확률 $1/(1+\lambda)$ 로 병이 사라지고 확률 $\lambda/(1+\lambda)$ 로 둘 다 감염된다. 둘 다 감염된 상태는 두 사람의 회복 시계가 각각 비율 $1$ 로 돌아 합한 비율 $2$ 로 한 사람이 나으므로, 평균 $1/2$ 뒤에 한 사람 감염 상태로 간다. 머무는 평균 시간에 다음 상태에서 남은 평균 시간을 더하면 다음 식이 된다.
 
 $$
-T_1=\frac{1}{1+\lambda}+\frac{\lambda}{1+\lambda}T_2,\qquad T_2=\frac12+T_1
+\begin{aligned}
+T_1
+&=\frac{1}{1+\lambda}+\frac{\lambda}{1+\lambda}T_2\cr
+T_2
+&=\frac12+T_1
+\end{aligned}
 $$
 
-두 식을 풀면 $T_1=1+\lambda/2$ 다. $\lambda=2$ 이면 $T_1=2$, $T_2=5/2$ 이다. 점이 유한 개이면 모두 건강한 상태에서 빠져나올 수 없으므로 병은 언젠가 반드시 사라지고, 사라지는 데 걸리는 시간만 $\lambda$ 에 따라 달라진다. 점이 무한히 많은 $\mathbb Z$ 에서는 병이 영원히 남을 수 있다.
+둘째 식을 첫째 식에 넣고 $1+\lambda$ 를 곱하면 $T_2$ 가 사라진다.
+
+$$
+\begin{aligned}
+(1+\lambda)T_1
+&=1+\lambda\Bigl(\frac12+T_1\Bigr)\cr
+T_1
+&=1+\frac\lambda2
+\end{aligned}
+$$
+
+$\lambda=2$ 이면 $T_1=2$, $T_2=5/2$ 이다.
+
+점이 유한 개이면 모두 건강한 상태에 들어간 뒤 빠져나올 수 없다. 어느 상태에서든 다음 한 단위 시간 안에 모든 감염자가 아무도 감염시키지 않고 나을 확률이 일정한 양수 이상이므로, 그런 일은 언젠가 일어나고 병은 반드시 사라진다. 사라지는 데 걸리는 시간만 $\lambda$ 에 따라 달라진다. 점이 무한히 많은 $\mathbb Z$ 에서는 병이 영원히 남을 수 있다.
 
 # 정의
 
@@ -37,19 +55,34 @@ $$
 
 ## 그림 표현
 
-점마다 비율 $1$ 의 [Poisson 과정](poisson-process.md)으로 회복 시각을, 방향 있는 간선마다 비율 $\lambda$ 의 Poisson 과정으로 감염 시각을 뽑으면 모든 처음 집합 $A$ 의 과정이 한 확률공간에서 함께 만들어진다. Harris 가 도입한 이 구성에서 $A\subseteq B$ 이면 모든 $t$ 에서 $\xi^A\_t\subseteq\xi^B\_t$ 이고, $\lambda$ 를 키우면 감염 시각이 늘어 감염 집합이 커진다[^2]. 그러므로 살아남을 확률은 $\lambda$ 에 대해 증가하고 $\lambda_c$ 가 잘 정의된다.
+점마다 비율 $1$ 의 [Poisson 과정](poisson-process.md)으로 회복 시각을, 방향 있는 간선마다 비율 $\lambda$ 의 Poisson 과정으로 감염 시각을 뽑으면 모든 처음 집합 $A$ 의 과정이 한 확률공간에서 함께 만들어진다. 시간을 세로축으로 두고 회복 시각에 점 $x$ 의 세로선을 끊고, $x\to y$ 의 감염 시각에 $x$ 의 세로선에서 $y$ 의 세로선으로 화살표를 긋는다. $\xi^A\_t$ 는 시각 $0$ 의 $A$ 에서 출발해 세로선을 위로 타고 화살표를 따라 건너며 끊긴 곳을 지나지 않고 시각 $t$ 에 닿는 점들의 집합이다.
+
+Harris 가 도입한 이 구성에서는 출발점이 많을수록 닿는 점도 많으므로 $A\subseteq B$ 이면 모든 $t$ 에서 $\xi^A\_t\subseteq\xi^B\_t$ 다. $\lambda$ 를 키우면 화살표만 늘도록 두 비율의 그림을 함께 만들 수 있어, 감염 집합이 커진다[^2]. 그러므로 살아남을 확률은 $\lambda$ 에 대해 증가하고 $\lambda_c$ 가 잘 정의된다.
 
 ## 자기 쌍대성
 
-그림 표현에서 시간을 거꾸로 읽으면 같은 법칙의 과정이 나온다. 그래서 유한 집합 $A, B$ 에 대해 $P(\xi^A\_t\cap B\ne\varnothing)=P(\xi^B\_t\cap A\ne\varnothing)$ 이다[^1].
+그림 표현을 위아래로 뒤집고 화살표 방향을 바꾸면, Poisson 과정은 시간을 거꾸로 해도 같은 법칙이므로 같은 법칙의 그림이 나온다. $\xi^A\_t\cap B\ne\varnothing$ 은 시각 $0$ 의 $A$ 에서 시각 $t$ 의 $B$ 로 가는 경로가 있다는 뜻이다. 뒤집은 그림에서 그 경로는 $B$ 에서 $A$ 로 가는 경로다. 그래서 유한 집합 $A, B$ 에 대해 $P(\xi^A\_t\cap B\ne\varnothing)=P(\xi^B\_t\cap A\ne\varnothing)$ 이다[^1].
 
 ## 임계값의 범위
 
-$\mathbb Z^d$ 에서 $1/(2d)\le\lambda_c\lt\infty$ 이다. 하한은 감염자 한 명이 비율 $1$ 로 죽고 비율 $2d\lambda$ 이하로 자식을 낳으므로, 감염자 수가 평균 자식 수 $2d\lambda$ 인 [분지과정](branching-processes.md)에 눌려 $2d\lambda\le 1$ 이면 소멸하는 데서 나온다. 상한은 Harris 가 증명했다[^2]. $d=1$ 에서는 Holley 와 Liggett 가 $\lambda_c\le 2$ 를 증명했다[^3].
+$\mathbb Z^d$ 에서 $1/(2d)\le\lambda_c\lt\infty$ 이다.
+
+하한은 감염자 수를 [분지과정](branching-processes.md)과 견주어 얻는다. 감염자 한 명은 비율 $1$ 로 낫고, 이웃 $2d$ 명 가운데 건강한 사람에게만 비율 $\lambda$ 로 옮기므로 새 감염을 비율 $2d\lambda$ 이하로 만든다. 감염자 수 $N\_t=\lvert\xi^{\lbrace 0\rbrace}\_t\rvert$ 의 평균은 짧은 시간 $h$ 동안 많아야 $N\_t\cdot 2d\lambda h$ 만큼 늘고 $N\_t\cdot h$ 만큼 줄어든다.
+
+$$
+\begin{aligned}
+\frac{d}{dt}\mathbb EN\_t
+&\le(2d\lambda-1)\thinspace\mathbb EN\_t\cr
+\mathbb EN\_t
+&\le e^{(2d\lambda-1)t}
+\end{aligned}
+$$
+
+$2d\lambda\lt 1$ 이면 $P(N\_t\ge 1)\le\mathbb EN\_t\to 0$ 이라 소멸한다. $2d\lambda=1$ 이면 감염자 수가 평균 자식 수 $1$ 인 임계 분지과정 아래에 놓이고, 임계 분지과정도 확률 $1$ 로 소멸한다. 상한은 Harris 가 증명했다[^2]. $d=1$ 에서는 Holley 와 Liggett 가 $\lambda_c\le 2$ 를 증명했다[^3].
 
 ## 임계점에서의 소멸
 
-$\lambda=\lambda_c$ 이면 $\mathbb Z^d$ 의 접촉 과정은 확률 $1$ 로 소멸한다[^4]. 그러므로 살아남을 확률은 $\lambda_c$ 에서 연속이다.
+$\lambda=\lambda_c$ 이면 $\mathbb Z^d$ 의 접촉 과정은 확률 $1$ 로 소멸한다[^4]. 그러므로 살아남을 확률 $\theta(\lambda)$ 는 $\lambda_c$ 에서 연속이다. 왼쪽에서는 정의대로 $0$ 이다. 오른쪽에서는 시각 $t$ 까지 살아 있을 확률이 $\lambda$ 의 연속인 증가 함수이고 $\theta$ 는 $t\to\infty$ 에서 그 감소 극한이라, $\theta$ 는 오른쪽 연속이고 $\theta(\lambda_c)=0$ 으로 다가간다.
 
 ## 나무 위의 두 임계값
 

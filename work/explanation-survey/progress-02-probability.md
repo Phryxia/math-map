@@ -1,6 +1,6 @@
 # 진행 02-probability
 
-상태: 진행 중 (101/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 102 noncommutative-khintchine-inequality.
+상태: 진행 중 (111/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 112 kimura-two-parameter-model.
 
 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 순서다.
 
@@ -109,6 +109,16 @@
 | matrix-bernstein-inequality | 제곱 전개, 스칼라 판 비교, Markov 와 대각합, Lieb 한 단계, 스칼라 부등식의 행렬 승격, θ 선택을 적었다 |
 | matrix-chernoff-inequality | 외적 합의 성분 계산, 대각합과 Cauchy–Binet 행렬식, 최소 고윳값 예, 단순형 부등식, 0.00093 계산, 증명 블록 정리, 쿠폰 수집 극한을 적었다 |
 | determinantal-point-process | 두 자리 예의 빈 확률, L 앙상블 정규화와 부피 해석, K 대각 성분 확인, 존재 조건이 지키는 확률, 확률생성함수 증명, Schur 갱신식과 예를 적었다 |
+| noncommutative-khintchine-inequality | 직관 예의 Y 제곱 전개, p = 2 등호의 기댓값 전개, 계수 1 예의 두 제곱합 계산, 연산자 노름으로 옮기는 단계, 로그 인수를 줄일 수 없는 예의 설정, Rudelson 보조정리의 제곱 계산을 적었다 |
+| strongly-rayleigh-measures | 음의 상관을 미분 비로 옮기는 단계, 무게 준 예의 차 확인, 증가 함수의 뜻, 닫힘 성질 셋의 이유, 크기 분포 인수분해의 확률 유도, 결정점과정의 생성다항식을 적었다 |
+| exponential-distribution | 유리수 시각과 무리수로 넓히는 단계, 꼬리 적분 공식의 이유, 둘째 모멘트, 무기억성 계산, 최솟값의 일반화와 예, 합성곱 계산, Laplace 변환의 이유를 적었다 |
+| continuous-time-markov-chains | 이산 근사의 점화식과 고정점, Q 행 합이 0 인 이유, 체류 시간의 경쟁 시계 설명, Kolmogorov 방정식의 극한, 두 상태 닫힌 꼴의 급수 계산, 균일화의 유도, 폭발의 확률 1 근거를 적었다 |
+| contact-process | 두 사람 예의 비율 근거와 연립방정식 풀이, 유한 그래프에서 반드시 사라지는 이유, 그림 표현의 경로 정의, 쌍대성의 이유, 하한의 미분 부등식, 임계점 연속성의 이유를 적었다 |
+| gamma-distribution | 꼬리 확률 미분의 상쇄, 적률 적분과 분산, 예의 표준편차, 합의 합성곱 치환, 비의 Jacobi 계산과 분해, 켤레 사전분포 계산을 적었다 |
+| beta-distribution | Bayes 비례식, 최댓값 위치와 0.44 배 계산, 적률과 분산 유도, 사후 평균이 당겨지는 이유, 순서통계량 밀도의 셈과 예, 계승 규칙의 출처를 적었다 |
+| gillespie-algorithm | 긴 조각의 문제, 지수 대기시간의 극한, 성향이 조합의 수인 이유, 마스터 방정식 항의 뜻, 정상분포가 Poisson 인 유도, Kurtz 정리의 규모 계산, 타우 도약 예를 적었다 |
+| jukes-cantor-model | 두 상태 닫힌 꼴 대입, 치환 빈도 3α 의 이유와 p 와 d 의 변형, 행렬 지수 급수 계산, 정상분포와 가역성 근거, 경로 길이 2T 의 이유, 델타 방법의 도함수를 적었다 |
+| general-time-reversible-model | 직관 식 p 의 근거와 d 풀이, F81 전이확률과 대각 성분, 정규화의 뜻과 모수 셈, 대칭화 성분 계산, 고윳값이 0 이하인 이유, 도르래 원리의 계산, GTR 거리 식의 출처를 적었다 |
 
 ## 남긴 문제 (아이겐이 정할 것, 다음 회차 후보)
 

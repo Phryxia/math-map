@@ -12,7 +12,17 @@ $$
 P(S_3\gt t)=e^{-\lambda t}\left(1+\lambda t+\frac{(\lambda t)^2}{2}\right)
 $$
 
-이것을 $t$ 로 미분해 부호를 바꾸면 이웃한 항이 상쇄되어 $S_3$ 의 밀도 $\frac{\lambda^3t^2}{2}e^{-\lambda t}$ 만 남는다. 세 번째 대신 $k$ 번째이면 같은 계산으로 밀도가 $\frac{\lambda^kt^{k-1}}{(k-1)!}e^{-\lambda t}$ 다.
+이것을 $t$ 로 미분해 부호를 바꾸면 밀도가 된다. $e^{-\lambda t}$ 를 미분한 쪽은 괄호 전체에 $\lambda$ 를 곱하고, 괄호를 미분한 쪽은 차수가 하나 낮은 항들을 만든다.
+
+$$
+\begin{aligned}
+-\frac{d}{dt}P(S_3\gt t)
+&=\lambda e^{-\lambda t}\Bigl(1+\lambda t+\frac{(\lambda t)^2}{2}\Bigr)-e^{-\lambda t}\bigl(\lambda+\lambda^2t\bigr)\cr
+&=\frac{\lambda^3t^2}{2}e^{-\lambda t}
+\end{aligned}
+$$
+
+이웃한 항이 상쇄되어 $S_3$ 의 밀도 $\frac{\lambda^3t^2}{2}e^{-\lambda t}$ 만 남는다. 세 번째 대신 $k$ 번째이면 같은 계산으로 밀도가 $\frac{\lambda^kt^{k-1}}{(k-1)!}e^{-\lambda t}$ 다.
 
 # 정의
 
@@ -30,25 +40,63 @@ $\Gamma(\alpha)=\int_0^\infty x^{\alpha-1}e^{-x}\thinspace dx$ 는 [감마 함�
 
 $X\sim\Gamma(\alpha,\lambda)$ 이면 $\mathbb E\lbrack X\rbrack=\alpha/\lambda$ 이고 $\mathrm{Var}(X)=\alpha/\lambda^2$ 이다.
 
-$\mathbb E\lbrack X^r\rbrack=\frac{\Gamma(\alpha+r)}{\lambda^r\Gamma(\alpha)}$ 이고 $\Gamma(\alpha+1)=\alpha\Gamma(\alpha)$ 를 쓴다. $\Gamma(3,30)$ 의 평균은 $3/30$ 시간, 곧 $6$ 분이다.
+밀도에 $x^r$ 을 곱하면 모양 모수가 $\alpha+r$ 인 감마 밀도의 꼴이 된다. $\lambda x$ 를 새 변수로 치환하면 남은 적분이 $\Gamma(\alpha+r)/\lambda^{\alpha+r}$ 이다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack X^r\rbrack
+&=\frac{\lambda^\alpha}{\Gamma(\alpha)}\int_0^\infty x^{\alpha+r-1}e^{-\lambda x}\thinspace dx\cr
+&=\frac{\lambda^\alpha}{\Gamma(\alpha)}\cdot\frac{\Gamma(\alpha+r)}{\lambda^{\alpha+r}}=\frac{\Gamma(\alpha+r)}{\lambda^r\Gamma(\alpha)}
+\end{aligned}
+$$
+
+$\Gamma(\alpha+1)=\alpha\Gamma(\alpha)$ 를 쓰면 $r=1$ 에서 $\alpha/\lambda$, $r=2$ 에서 $\alpha(\alpha+1)/\lambda^2$ 이다. 분산은 $\alpha(\alpha+1)/\lambda^2-\alpha^2/\lambda^2=\alpha/\lambda^2$ 이다.
+
+$\Gamma(3,30)$ 의 평균은 $3/30$ 시간, 곧 $6$ 분이다. 분산은 $3/900$ 시간의 제곱이고, 표준편차는 약 $0.058$ 시간, 곧 $3.5$ 분 정도다.
 
 ## 합
 
 $X\sim\Gamma(\alpha,\lambda)$ 와 $Y\sim\Gamma(\beta,\lambda)$ 가 독립이면 $X+Y\sim\Gamma(\alpha+\beta,\lambda)$ 이다.
 
-합의 밀도는 $\int_0^xs^{\alpha-1}(x-s)^{\beta-1}\thinspace ds\cdot e^{-\lambda x}$ 에 비례하고, $s=xu$ 로 치환하면 적분이 $x^{\alpha+\beta-1}$ 과 $u$ 에 대한 상수의 곱이다. 상수는 베타 함수(beta function) $\mathrm B(\alpha,\beta)=\Gamma(\alpha)\Gamma(\beta)/\Gamma(\alpha+\beta)$ 로 맞는다.
+합의 밀도는 두 밀도의 합성곱이다. 지수 인수는 $e^{-\lambda s}e^{-\lambda(x-s)}=e^{-\lambda x}$ 로 $s$ 와 무관해 밖으로 나온다. 남은 적분에서 $s=xu$ 로 치환하면 $ds=x\thinspace du$ 이고 $x$ 의 거듭제곱이 모두 밖으로 나온다.
+
+$$
+\begin{aligned}
+\int_0^xs^{\alpha-1}(x-s)^{\beta-1}\thinspace ds
+&=\int_0^1(xu)^{\alpha-1}\bigl(x(1-u)\bigr)^{\beta-1}x\thinspace du\cr
+&=x^{\alpha+\beta-1}\int_0^1u^{\alpha-1}(1-u)^{\beta-1}\thinspace du
+\end{aligned}
+$$
+
+그래서 합의 밀도는 $x^{\alpha+\beta-1}e^{-\lambda x}$ 에 비례하고, 이것은 $\Gamma(\alpha+\beta,\lambda)$ 의 꼴이다. 밀도는 적분이 $1$ 이므로 비례 상수도 저절로 맞는다. 그 과정에서 $u$ 에 대한 적분인 베타 함수(beta function)가 $\mathrm B(\alpha,\beta)=\Gamma(\alpha)\Gamma(\beta)/\Gamma(\alpha+\beta)$ 라는 것도 나온다.
 
 ## 비와 베타분포
 
 위의 $X$, $Y$ 에 대해 $X/(X+Y)$ 와 $X+Y$ 는 독립이고, $X/(X+Y)$ 의 밀도는 $u^{\alpha-1}(1-u)^{\beta-1}/\mathrm B(\alpha,\beta)$ $(0\lt u\lt 1)$ 이다.[^1]
 
-$(x,y)\mapsto(u,w)=(x/(x+y),\thinspace x+y)$ 로 바꾸면 Jacobi 행렬식(Jacobian determinant)이 $w$ 이고, 결합밀도가 $u$ 만의 함수와 $w$ 만의 함수의 곱으로 갈라진다. 이 분포가 [베타분포](beta-distribution.md)다.
+$(x,y)\mapsto(u,w)=(x/(x+y),\thinspace x+y)$ 로 바꾸면 거꾸로 $x=uw$, $y=(1-u)w$ 다. 그 Jacobi 행렬식(Jacobian determinant)은 다음과 같다.
+
+$$
+\det\begin{pmatrix}w&u\cr -w&1-u\end{pmatrix}=w(1-u)+uw=w
+$$
+
+결합밀도에 $x=uw$, $y=(1-u)w$ 와 $w$ 를 넣으면 $x+y=w$ 이므로 지수 인수가 $e^{-\lambda w}$ 가 된다.
+
+$$
+\begin{aligned}
+f_{U,W}(u,w)
+&\propto(uw)^{\alpha-1}\bigl((1-u)w\bigr)^{\beta-1}e^{-\lambda w}\cdot w\cr
+&=u^{\alpha-1}(1-u)^{\beta-1}\cdot w^{\alpha+\beta-1}e^{-\lambda w}
+\end{aligned}
+$$
+
+$u$ 만의 함수와 $w$ 만의 함수의 곱으로 갈라지므로 둘은 독립이다. $w$ 쪽은 합 절의 $\Gamma(\alpha+\beta,\lambda)$ 이고 $u$ 쪽이 [베타분포](beta-distribution.md)다.
 
 # 활용
 
 - [Poisson 과정](poisson-process.md)에서 $n$ 번째 사건의 시각은 $\Gamma(n,\lambda)$ 를 따르고, 직관 절의 계산이 사건 수와 사건 시각의 두 표현을 잇는다.
 - [Dirichlet 분포](dirichlet-distribution.md)는 독립 감마 [확률변수](random-variables.md) $X_j\sim\Gamma(\alpha_j,1)$ 를 합으로 나눈 벡터의 분포이고, 비와 베타분포 정리의 여러 변수판이다.
-- [Bayes 추론](bayesian-inference.md)에서 Poisson 관측의 평균에 감마분포를 사전분포로 두면 사후분포도 감마분포다. 사전분포가 $\Gamma(\alpha,\lambda)$ 이고 관측 $n$ 개의 합이 $s$ 이면 사후분포는 $\Gamma(\alpha+s,\lambda+n)$ 이다.
+- [Bayes 추론](bayesian-inference.md)에서 Poisson 관측의 평균에 감마분포를 사전분포로 두면 사후분포도 감마분포다. 사전분포가 $\Gamma(\alpha,\lambda)$ 이고 관측 $n$ 개의 합이 $s$ 이면 사후분포는 $\Gamma(\alpha+s,\lambda+n)$ 이다. 평균 $\theta$ 에서 관측 $x_i$ 의 가능도는 $e^{-\theta}\theta^{x_i}/x_i!$ 이라 $n$ 개를 곱하면 $\theta^se^{-n\theta}$ 에 비례한다. 여기에 사전밀도 $\theta^{\alpha-1}e^{-\lambda\theta}$ 를 곱하면 $\theta^{\alpha+s-1}e^{-(\lambda+n)\theta}$ 가 된다.
 
 [^1]: G. Casella, R. L. Berger, *Statistical Inference*, 2nd ed., Duxbury (2002), §3.3 과 §4.3. 감마분포와 베타분포, 감마 확률변수의 비.
 
