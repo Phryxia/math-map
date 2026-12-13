@@ -30,18 +30,31 @@ $u\lt 0\lt v$ 에 대해 $\tau_{u,v}=\inf\lbrace t\ge 0:B_t\notin(u,v)\rbrace$ �
 
 ## 탈출 시각의 분포
 
-**보조정리.** $u\lt 0\lt v$ 이면
+**보조정리.** $u\lt 0\lt v$ 이면 다음이 성립한다.
 
 $$
 P(B_{\tau_{u,v}}=v)=\frac{-u}{v-u},\qquad E\lbrack\tau_{u,v}\rbrack=-uv
 $$
 
-다.
+예를 들어 $u=-2$, $v=1$ 이면 $1$ 로 벗어날 확률이 $2/3$, 평균 탈출 시각이 $2$ 로 직관 절과 같다.
 
-$B_t$ 와 $B_t^2-t$ 가 martingale 이고 정지된 과정이 유계이므로 선택적 정지 정리(optional stopping theorem)를 쓸 수 있다. 첫 식에서 $vP(B_\tau=v)+u(1-P(B_\tau=v))=0$ 이고, 둘째 식에서 다음이 나온다.
+$B_t$ 와 $B_t^2-t$ 가 martingale 이고 정지된 과정이 유계이므로 선택적 정지 정리(optional stopping theorem)를 쓸 수 있다. $p=P(B_\tau=v)$ 라 하자. $B_\tau$ 의 평균이 처음 값 $0$ 이므로 다음이 나온다.
 
 $$
-E\lbrack\tau\rbrack=E\lbrack B_\tau^2\rbrack=v^2\frac{-u}{v-u}+u^2\frac{v}{v-u}=-uv
+\begin{aligned}
+vp+u(1-p)&=0\cr
+p&=\frac{-u}{v-u}
+\end{aligned}
+$$
+
+$B_t^2-t$ 의 평균도 처음 값 $0$ 이므로 $E\lbrack\tau\rbrack=E\lbrack B_\tau^2\rbrack$ 이고, $1-p=v/(v-u)$ 를 넣으면 다음과 같다.
+
+$$
+\begin{aligned}
+E\lbrack\tau\rbrack
+&=v^2\frac{-u}{v-u}+u^2\frac{v}{v-u}\cr
+&=\frac{-uv(v-u)}{v-u}=-uv
+\end{aligned}
 $$
 
 ## Skorokhod 정리
@@ -60,17 +73,30 @@ $$
 P(U\in du,\thinspace V\in dv)=\frac{v-u}{c}\thinspace\mu(du)\thinspace\mu(dv)\qquad(u\lt 0\lt v)
 $$
 
-이 분포의 전체 질량은 $1-\mu(\lbrace 0\rbrace)$ 이고, 남은 확률 $\mu(\lbrace 0\rbrace)$ 로는 $\tau=0$ 으로 둔다. 그 밖에는 $\tau=\tau_{U,V}$ 다. $v\gt 0$ 에서 보조정리로
+이 분포의 전체 질량은 $1-\mu(\lbrace 0\rbrace)$ 이고, 남은 확률 $\mu(\lbrace 0\rbrace)$ 로는 $\tau=0$ 으로 둔다. 그 밖에는 $\tau=\tau_{U,V}$ 다. 무게 $v-u$ 는 보조정리의 분모를 지우려고 넣은 것이다. $v\gt 0$ 에서 $B_\tau$ 가 $v$ 근처에 멈추려면 $V$ 가 $v$ 근처로 뽑히고 $v$ 쪽으로 벗어나야 하므로, 보조정리로 다음이 나온다.
 
 $$
-P(B_\tau\in dv)=\int_{u\lt 0}\frac{v-u}{c}\cdot\frac{-u}{v-u}\thinspace\mu(du)\thinspace\mu(dv)=\mu(dv)
+\begin{aligned}
+P(B_\tau\in dv)
+&=\int_{u\lt 0}\frac{v-u}{c}\cdot\frac{-u}{v-u}\thinspace\mu(du)\thinspace\mu(dv)\cr
+&=\frac1c\int_{u\lt 0}(-u)\thinspace\mu(du)\thinspace\mu(dv)\cr
+&=\mu(dv)
+\end{aligned}
 $$
 
-이고 $u\lt 0$ 쪽도 같다. 기댓값은 다음과 같다.
+마지막 줄은 적분이 $c$ 인 것을 쓴 것이다. $u\lt 0$ 쪽도 같다. 기댓값은 보조정리의 $-uv$ 를 같은 무게로 평균한 값이다.
 
 $$
-E\lbrack\tau\rbrack=\frac1c\iint(v-u)(-uv)\thinspace\mu(du)\thinspace\mu(dv)=\int x^2\thinspace\mu(dx)
+\begin{aligned}
+E\lbrack\tau\rbrack
+&=\frac1c\iint(v-u)(-uv)\thinspace\mu(du)\thinspace\mu(dv)\cr
+&=\frac1c\iint\bigl((-u)v^2+u^2v\bigr)\thinspace\mu(du)\thinspace\mu(dv)\cr
+&=\int_{v\gt0}v^2\thinspace\mu(dv)+\int_{u\lt0}u^2\thinspace\mu(du)\cr
+&=\int x^2\thinspace\mu(dx)
+\end{aligned}
 $$
+
+셋째 줄은 각 항에서 한 변수에 대한 적분이 $c$ 가 되어 $1/c$ 를 지운 결과다.
 
 ## Wald 항등식
 
@@ -94,12 +120,12 @@ $$
 \tau_{\mathrm{AY}}=\inf\lbrace t\ge 0:M_t\ge\psi_\mu(B_t)\rbrace
 $$
 
-는 덧붙인 무작위성 없이 $B_{\tau_{\mathrm{AY}}}\sim\mu$ 를 준다. 이것을 **Azéma–Yor 매장(Azéma–Yor embedding)** 이라 한다. 이 매장의 $M_\tau$ 는 정지된 과정이 균등적분가능한 매장 가운데 확률적 순서로 가장 크다.[^2]
+는 덧붙인 무작위성 없이 $B_{\tau_{\mathrm{AY}}}\sim\mu$ 를 준다. 이것을 **Azéma–Yor 매장(Azéma–Yor embedding)** 이라 한다. 지금까지 오른 최고점 $M_t$ 가 현재 위치에서 계산한 무게중심 $\psi_\mu(B_t)$ 이상이 되면, 곧 최고점에서 충분히 떨어지면 멈춘다는 규칙이다. 동전 걸음 $\mu$ 에서는 $x\le-1$ 이면 $\psi_\mu(x)=0$ 이고 $-1\lt x\le1$ 이면 $\psi_\mu(x)=1$ 이므로, $1$ 에 닿거나 최고점 $0$ 인 채로 $-1$ 에 닿을 때 멈춰 $\tau_{-1,1}$ 과 같다. 이 매장의 $M_\tau$ 는 정지된 과정이 균등적분가능한 매장 가운데 확률적 순서로 가장 크다.[^2]
 
 # 활용
 
-- 부분합의 반복로그 법칙. [무작위 걷기](random-walks.md)의 매장에서 $\tau_n/n\to\sigma^2$ 과 Brown 운동 경로의 연속률을 합치면 $\vert B_{\tau_n}-B_{\sigma^2n}\vert=o(\sqrt{n\log\log n})$ 이 거의 확실하게 나온다. 그러면 반복로그 법칙의 Brown 운동 판본이 유한 분산 걸음의 부분합으로 옮겨지고, Strassen 의 함수형 판본도 같은 방법으로 증명된다.
-- [Donsker 불변원리](donsker-invariance-principle.md). 같은 매장에서 $\max_{k\le n}\vert B_{\tau_k}-B_{\sigma^2k}\vert/\sqrt n$ 이 확률수렴으로 $0$ 에 가므로, 부분합의 꺾은선과 Brown 운동이 한 확률공간에서 가까워진다. Donsker 불변원리의 증명 가운데 하나가 이것이다.
+- 부분합의 반복로그 법칙. [무작위 걷기](random-walks.md)의 매장에서 $\tau_n/n\to\sigma^2$ 과 Brown 운동 경로의 연속률을 합치면, 부분합 $B_{\tau_n}$ 과 Brown 운동 값 $B_{\sigma^2n}$ 의 차가 $\sqrt{n\log\log n}$ 보다 느리게 자란다는 것이 거의 확실하게 나온다. 그러면 반복로그 법칙의 Brown 운동 판본이 유한 분산 걸음의 부분합으로 옮겨지고, Strassen 의 함수형 판본도 같은 방법으로 증명된다.
+- [Donsker 불변원리](donsker-invariance-principle.md). 같은 매장에서 $k\le n$ 에 걸친 차 $\vert B_{\tau_k}-B_{\sigma^2k}\vert$ 의 최댓값을 $\sqrt n$ 으로 나눈 값이 확률수렴으로 $0$ 에 가므로, 부분합의 꺾은선과 Brown 운동이 한 확률공간에서 가까워진다. Donsker 불변원리의 증명 가운데 하나가 이것이다.
 - 모형에 의존하지 않는 가격 한계. 만기 가격의 분포가 옵션 시장에서 주어지고 가격 과정이 연속 martingale 이면, 그 과정은 Brown 운동의 시간 변경이고 만기 가격은 하나의 매장이다. 최댓값에 의존하는 lookback 옵션의 가격 상한이 Azéma–Yor 매장에서 달성된다.[^3]
 
 [^1]: Peter Mörters, Yuval Peres, *Brownian Motion*, Cambridge University Press, 2010, 5.3 절.

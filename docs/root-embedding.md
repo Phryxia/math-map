@@ -8,7 +8,7 @@
 
 평균이 $0$ 인 분포 $\mu=\tfrac13\delta_{-1}+\tfrac13\delta_0+\tfrac13\delta_1$ 을 Brown 운동 $B$ 의 멈춘 위치로 얻으려고 한다. 구간 $(-1,1)$ 을 벗어나는 순간 멈추면 위치는 $\pm 1$ 뿐이고 $0$ 에는 확률이 없다. 처음부터 $0$ 에서 멈추면 위치는 늘 $0$ 이다.
 
-그 사이를 잇기 위해 시각 $t_0$ 를 정하고, $\pm 1$ 에 닿거나 $t_0$ 뒤에 $0$ 에 닿으면 멈춘다. $t_0=0$ 이면 위치는 늘 $0$ 이고, $t_0$ 가 커질수록 $t_0$ 전에 $\pm 1$ 에 닿는 경로가 늘어 $0$ 에서 멈출 확률이 연속적으로 줄어 $0$ 으로 간다. 그러므로 $0$ 에서 멈출 확률이 정확히 $1/3$ 인 $t_0$ 가 있고, 대칭성으로 $\pm 1$ 에서 멈출 확률은 $1/3$ 씩이다.
+그 사이를 잇기 위해 시각 $t_0$ 를 정하고, $\pm 1$ 에 닿거나 $t_0$ 뒤에 $0$ 에 닿으면 멈춘다. $t_0=0$ 이면 위치는 늘 $0$ 이고, $t_0$ 가 커질수록 $t_0$ 전에 $\pm 1$ 에 닿는 경로가 늘어 $0$ 에서 멈출 확률이 연속적으로 줄어 $0$ 으로 간다. 그러므로 $0$ 에서 멈출 확률이 정확히 $1/3$ 인 $t_0$ 가 있고, 대칭성으로 $\pm 1$ 에서 멈출 확률은 $1/3$ 씩이다. 이때 평균 멈춤 시각은 $\mu$ 의 분산 $\tfrac13\cdot1+\tfrac13\cdot0+\tfrac13\cdot1=\tfrac23$ 이다. Skorokhod 매장 문서의 Wald 항등식이 어떤 매장에서든 평균 멈춤 시각을 분산으로 정하기 때문이다.
 
 멈추는 시각과 위치의 쌍들은 위치 $\pm 1$ 의 모든 시각과 위치 $0$ 의 $t_0$ 이후의 시각을 모은 영역이다. 위치마다 그 영역은 어느 시각부터 끝까지이고, 이 꼴의 영역을 장벽이라 한다.
 
@@ -55,17 +55,29 @@ $$
 E\lbrack F(\tau_R)\rbrack\le E\lbrack F(\tau)\rbrack
 $$
 
-$F(t)=t^2$ 으로 두면, 모든 매장의 $E\lbrack\tau\rbrack$ 가 $\mu$ 의 분산으로 같으므로 Root 매장이 $\tau$ 의 분산을 가장 작게 한다.
+$F(t)=t^2$ 으로 두면 $E\lbrack\tau_R^2\rbrack\le E\lbrack\tau^2\rbrack$ 이다. 모든 매장의 $E\lbrack\tau\rbrack$ 가 $\mu$ 의 분산으로 같으므로, $\tau$ 의 분산 $E\lbrack\tau^2\rbrack-(E\lbrack\tau\rbrack)^2$ 에서 뒤 항은 매장마다 같고 앞 항만 다르다. 그래서 Root 매장이 $\tau$ 의 분산을 가장 작게 한다. 장벽은 위치마다 "늦으면 멈춘다" 는 규칙이라 너무 오래 끄는 경로를 일찍 잘라 내고, 그 덕에 멈춤 시각이 평균 근처에 모인다.
 
 ## 장애물 문제로의 특징
 
-$U_\mu(x)=-\int\vert x-y\vert\thinspace\mu(dy)$ 로 둔다. $u(t,x)=-E\vert x-B_{t\wedge\tau_R}\vert$ 는 다음 [장애물 문제](obstacle-problem.md)의 해이고, 장벽은 $u=U_\mu$ 인 점들의 집합이다[^4].
+분포를 다루기 쉬운 함수로 바꾸기 위해, 점 $x$ 에서 분포까지의 평균 거리에 음수를 붙인 두 함수를 둔다. 하나는 목표 분포 $\mu$ 의 것이고, 다른 하나는 시각 $t$ 와 멈춤 시각 중 이른 쪽에서 멈춘 Brown 운동의 것이다.
 
 $$
-\min\Bigl(\partial_tu-\tfrac12\partial_{xx}u,\thinspace u-U_\mu\Bigr)=0,\qquad u(0,x)=-\vert x\vert
+\begin{aligned}
+U_\mu(x)&=-\int\vert x-y\vert\thinspace\mu(dy)\cr
+u(t,x)&=-E\vert x-B_{t\wedge\tau_R}\vert
+\end{aligned}
 $$
 
-$U_\mu$ 는 $t\to\infty$ 에서의 값 $-E\vert x-B_{\tau_R}\vert$ 이다. 장벽 밖에서는 $u$ 가 [열 방정식](heat-equation.md)을 따르고, 장벽 위에서는 멈춘 과정의 분포가 더 바뀌지 않아 $u$ 가 장애물 $U_\mu$ 에 붙는다.
+$u$ 는 다음 [장애물 문제](obstacle-problem.md)의 해이고, 장벽은 $u=U_\mu$ 인 점들의 집합이다[^4].
+
+$$
+\begin{aligned}
+&\min\Bigl(\partial_tu-\tfrac12\partial_{xx}u,\thinspace u-U_\mu\Bigr)=0\cr
+&u(0,x)=-\vert x\vert
+\end{aligned}
+$$
+
+시각 $0$ 에는 $B_0=0$ 이므로 $u(0,x)=-\vert x\vert$ 다. $\vert x-B\vert$ 는 시간이 갈수록 평균이 커지므로 $u$ 는 $t$ 에 대해 줄어들고, $t\to\infty$ 에서 $-E\vert x-B_{\tau_R}\vert=U_\mu(x)$ 에 닿는다. 그래서 $U_\mu$ 는 $u$ 가 넘어 내려갈 수 없는 바닥이다. 장벽 밖에서는 $u$ 가 [열 방정식](heat-equation.md)을 따르고, 장벽 위에서는 멈춘 과정의 분포가 더 바뀌지 않아 $u$ 가 장애물 $U_\mu$ 에 붙는다.
 
 ## Rost 매장
 

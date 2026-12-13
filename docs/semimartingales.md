@@ -15,7 +15,11 @@ $$
 그러면 $dX_t=2B_t\thinspace dB_t+dt$ 이고 적분은 다음 두 항의 합이다.
 
 $$
-\int_0^T H_t\thinspace dX_t=2\int_0^T H_tB_t\thinspace dB_t+\int_0^T H_t\thinspace dt
+\begin{aligned}
+\int_0^T H_t\thinspace dX_t
+&=2\int_0^T H_tB_t\thinspace dB_t\cr
+&\quad+\int_0^T H_t\thinspace dt
+\end{aligned}
 $$
 
 첫 항은 Itô 적분이고, 둘째 항은 경로마다 계산하는 보통의 적분이다. 둘째 항이 경로마다 계산되는 것은 $t$ 가 증가함수이기 때문이고, 조각마다 늘어난 양의 절댓값을 더한 값이 유한한 경로이면 같은 계산이 된다.
@@ -64,13 +68,18 @@ $$
 
 경로가 연속이고 유계변동인 국소 martingale $M$ 이 $M_0=0$ 이면 확률 $1$ 로 $M\equiv 0$ 이다. 그래서 연속 semimartingale 의 분해는 연속인 $M$ 과 $A$ 로 하나만 있다.
 
-증명의 요지. $\lvert M\rvert$ 나 $V(M)$ 이 처음 $n$ 에 닿는 시각에서 멈추면 $M$ 은 유계인 martingale 이고 변동도 $n$ 이하다. 증분이 서로 직교하므로 다음이 성립한다.
+증명의 요지. $\lvert M\rvert$ 나 $V(M)$ 이 처음 $n$ 에 닿는 시각에서 멈추면 $M$ 은 유계인 martingale 이고 변동도 $n$ 이하다. $\lbrack 0,t\rbrack$ 의 분할에서 $i$ 번째 증분을 $\Delta_i=M_{t_{i+1}}-M_{t_i}$ 라 하자. martingale 의 증분은 서로 직교하므로 $M_t^2$ 의 기댓값은 증분 제곱의 합의 기댓값이다.
 
 $$
-\mathbb E\lbrack M_t^2\rbrack=\mathbb E\Big\lbrack\sum_i(M_{t_{i+1}}-M_{t_i})^2\Big\rbrack\le\mathbb E\Big\lbrack n\max_i\lvert M_{t_{i+1}}-M_{t_i}\rvert\Big\rbrack
+\begin{aligned}
+\mathbb E\lbrack M_t^2\rbrack
+&=\mathbb E\Big\lbrack\sum_i\Delta_i^2\Big\rbrack\cr
+&\le\mathbb E\Big\lbrack\max_i\lvert\Delta_i\rvert\sum_i\lvert\Delta_i\rvert\Big\rbrack\cr
+&\le\mathbb E\Big\lbrack n\max_i\lvert\Delta_i\rvert\Big\rbrack
+\end{aligned}
 $$
 
-경로가 연속이므로 분할을 잘게 하면 우변이 $0$ 으로 간다. 도약이 있으면 유일성이 깨진다. [Poisson 과정](poisson-process.md) $N_t$ 는 $0+N_t$ 로도, $(N_t-\lambda t)+\lambda t$ 로도 나뉜다. $A$ 를 예측 가능한 과정으로 제한하면 Doob–Meyer 분해의 유일성 논증으로 분해가 하나가 되고, 이런 분해를 갖는 과정을 [특수 semimartingale](special-semimartingales.md)(special semimartingale)이라 한다.
+둘째 줄은 제곱 하나를 최댓값과 절댓값의 곱으로 누른 것이고, 셋째 줄은 절댓값의 합이 변동 $n$ 이하인 것을 쓴 것이다. 경로가 연속이므로 분할을 잘게 하면 가장 큰 증분이 $0$ 으로 가고, 우변이 $0$ 으로 간다. 도약이 있으면 유일성이 깨진다. [Poisson 과정](poisson-process.md) $N_t$ 는 $0+N_t$ 로도, $(N_t-\lambda t)+\lambda t$ 로도 나뉜다. $A$ 를 예측 가능한 과정으로 제한하면 Doob–Meyer 분해의 유일성 논증으로 분해가 하나가 되고, 이런 분해를 갖는 과정을 [특수 semimartingale](special-semimartingales.md)(special semimartingale)이라 한다.
 
 ## 2차 변동
 
@@ -80,14 +89,23 @@ $$
 \sum_i(X_{t_{i+1}}-X_{t_i})^2\to\langle M\rangle_t
 $$
 
-$A$ 의 몫은 $\sum_i(\Delta A_i)^2\le V_t(A)\max_i\lvert\Delta A_i\rvert$ 로 $0$ 으로 가고, 교차항도 같은 부등식으로 $0$ 으로 간다. 유계변동 부분은 2차 변동에 기여하지 않는다. $X_t=B_t^2$ 이면 2차 변동은 $\int_0^t 4B_s^2\thinspace ds$ 이다. 이 극한을 $\langle X\rangle_t$ 로 쓴다.
+$X$ 의 증분은 $M$ 의 증분과 $A$ 의 증분 $\Delta A_i$ 의 합이므로, 제곱을 펼치면 $M$ 만의 항, $A$ 만의 항, 교차항이 생긴다. $A$ 만의 항은 앞 절과 같은 부등식으로 $0$ 으로 간다.
+
+$$
+\sum_i(\Delta A_i)^2\le V_t(A)\max_i\lvert\Delta A_i\rvert
+$$
+
+교차항도 $M$ 의 증분 최댓값과 $A$ 의 변동의 곱으로 눌러 $0$ 으로 간다. 유계변동 부분은 2차 변동에 기여하지 않는다. 이 극한을 $\langle X\rangle_t$ 로 쓴다. $X_t=B_t^2$ 이면 국소 martingale 부분이 $2\int_0^tB_s\thinspace dB_s$ 이고, 피적분함수 $2B_s$ 의 제곱을 시간으로 적분한 $\int_0^t 4B_s^2\thinspace ds$ 가 2차 변동이다.
 
 ## Itô 공식
 
 $X$ 가 연속 semimartingale 이고 $f$ 가 두 번 연속미분가능하면 다음이 성립한다[^1].
 
 $$
-f(X_t)=f(X_0)+\int_0^t f^\prime(X_s)\thinspace dX_s+\frac12\int_0^t f^{\prime\prime}(X_s)\thinspace d\langle X\rangle_s
+\begin{aligned}
+f(X_t)={}&f(X_0)+\int_0^t f^\prime(X_s)\thinspace dX_s\cr
+&+\frac12\int_0^t f^{\prime\prime}(X_s)\thinspace d\langle X\rangle_s
+\end{aligned}
 $$
 
 우변의 첫 적분은 국소 martingale 과 유계변동 과정의 합이고 둘째 적분은 유계변동이므로, $f(X)$ 도 semimartingale 이다. $f$ 가 볼록함수이면 $f$ 가 미분되지 않는 점에서 국소 시간 항이 붙는 Itô–Tanaka 공식이 성립하고, $f(X)$ 는 여전히 semimartingale 이다. 직관 절의 $\lvert B_t\rvert$ 가 이 경우다.
@@ -104,7 +122,8 @@ $f$ 가 두 번 연속미분가능하면 다음이 성립한다[^5].
 
 $$
 \begin{aligned}
-f(X_t)=f(X_0)&+\int_0^t f^\prime(X_{s-})\thinspace dX_s+\frac12\int_0^t f^{\prime\prime}(X_{s-})\thinspace d\langle X^c\rangle_s\cr
+f(X_t)={}&f(X_0)+\int_0^t f^\prime(X_{s-})\thinspace dX_s\cr
+&+\frac12\int_0^t f^{\prime\prime}(X_{s-})\thinspace d\langle X^c\rangle_s\cr
 &+\sum_{0\lt s\le t}\bigl(f(X_s)-f(X_{s-})-f^\prime(X_{s-})\Delta X_s\bigr)
 \end{aligned}
 $$
@@ -127,7 +146,7 @@ $$
 \mathbb E\lbrack X_tX_s\rbrack=\frac12\big(t^{2H}+s^{2H}-\lvert t-s\rvert^{2H}\big)
 $$
 
-$H=1/2$ 이면 Brown 운동이다. $\lbrack 0,1\rbrack$ 을 $n$ 등분하면 증분의 분산이 $n^{-2H}$ 이므로 증분 제곱의 합의 평균은 $n^{1-2H}$ 이다. $H\lt 1/2$ 이면 이 합이 발산해 2차 변동이 유한하지 않다.
+$H=1/2$ 이면 공분산이 $\min(t,s)$ 가 되어 Brown 운동이다. $\lbrack 0,1\rbrack$ 을 $n$ 등분하면 공분산 식에 $t-s=1/n$ 을 넣어 증분 하나의 분산이 $n^{-2H}$ 이고, 증분이 $n$ 개이므로 증분 제곱의 합의 평균은 $n\cdot n^{-2H}=n^{1-2H}$ 이다. $H\lt 1/2$ 이면 이 합이 발산해 2차 변동이 유한하지 않다. 예를 들어 $H=1/4$, $n=100$ 이면 평균이 $10$ 이고, $n$ 을 네 배로 늘리면 두 배가 된다.
 
 $H\gt 1/2$ 이면 이 합이 $0$ 으로 가서, semimartingale 이라면 연속 분해의 유일성에서 $M=0$ 이고 $X$ 가 유계변동이어야 한다. 증분의 절댓값의 합은 평균이 $n^{1-H}$ 꼴로 발산하므로 이것도 성립하지 않는다. 그래서 $H\ne 1/2$ 인 분수 Brown 운동은 semimartingale 이 아니다[^2].
 
@@ -136,7 +155,13 @@ $H\gt 1/2$ 이면 이 합이 $0$ 으로 가서, semimartingale 이라면 연속 
 càdlàg 적합 과정 $X$ 에 대해 다음 둘이 동치다[^3].
 
 - $X$ 는 semimartingale 이다.
-- 유계인 단순 예측 가능 과정 $H^{(n)}$ 이 균등하게 $0$ 으로 가면 $\sum_iH^{(n)}\_{t_i}(X_{t_{i+1}}-X_{t_i})$ 가 확률수렴으로 $0$ 으로 간다.
+- 유계인 단순 예측 가능 과정 $H^{(n)}$ 이 균등하게 $0$ 으로 가면 아래의 이익이 확률수렴으로 $0$ 으로 간다.
+
+단순 과정은 시각 $t_i$ 마다 보유량을 정하고 다음 시각까지 그대로 두는 전략이다. 시각 $t_i$ 의 보유량을 $H^{(n)}(t_i)$ 로 쓰면 그 이익은 다음과 같다.
+
+$$
+\sum_iH^{(n)}(t_i)\thinspace(X_{t_{i+1}}-X_{t_i})
+$$
 
 둘째 조건은 직관 절의 이익을 단순 과정에서 정의한 사상이 연속이라는 뜻이다. 이익의 극한을 취해 확률적분을 정의할 수 있는 과정이 정확히 semimartingale 이다. 앞 절의 분수 Brown 운동은 둘째 조건을 만족하지 않는다.
 
@@ -148,7 +173,7 @@ $Q$ 가 $P$ 와 동치인 확률측도이면 $P$ 아래의 semimartingale 은 $Q
 
 - [자산 가격 결정의 기본 정리](fundamental-theorem-of-asset-pricing.md). Delbaen 과 Schachermayer 는 국소적으로 유계인 가격 과정이 단순 거래 전략에 대해 no free lunch with vanishing risk 조건을 만족하면 semimartingale 임을 증명했다[^4]. Rogers 는 분수 Brown 운동으로 가격을 모형화하면 차익 거래가 생기는 것을 보였다[^2].
 - [확률미분방정식](stochastic-differential-equations.md). 해는 연속 semimartingale 이고, 계수에 해를 넣은 함수는 Itô 공식으로 다시 semimartingale 로 나뉜다.
-- [국소 시간](local-time.md). 연속 semimartingale $X$ 의 국소 시간은 Tanaka 공식 $\lvert X_t-a\rvert-\lvert X_0-a\rvert-\int_0^t\mathrm{sgn}(X_s-a)\thinspace dX_s$ 로 정의되고, 점유 시간 공식의 시간 척도는 $\langle X\rangle$ 이다.
+- [국소 시간](local-time.md). 연속 semimartingale $X$ 의 점 $a$ 에서의 국소 시간은 Tanaka 공식에서 $\lvert X_t-a\rvert$ 의 변화 가운데 확률적분 $\int_0^t\mathrm{sgn}(X_s-a)\thinspace dX_s$ 로 설명되지 않는 나머지로 정의되고, 점유 시간 공식의 시간 척도는 $\langle X\rangle$ 이다.
 - [Burkholder–Davis–Gundy 부등식](burkholder-davis-gundy-inequality.md)은 semimartingale 의 국소 martingale 부분의 최대함수를 2차 변동으로 막는다.
 
 [^1]: D. Revuz, M. Yor, Continuous Martingales and Brownian Motion, 3rd ed., Springer (1999), Chapter IV.

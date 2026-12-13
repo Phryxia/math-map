@@ -62,7 +62,7 @@ $$
 
 $u$ 가 적합 과정이면 $\delta(u)$ 는 [Itô 적분](ito-integral.md) $\int_0^Tu_t\thinspace dB_t$ 와 같다. $u=\mathbf 1_{\lbrack 0,1\rbrack}$ 이면 $\delta(u)=B_1$ 이고, 쌍대식은 $\mathbb E\int_0^1D_tF\thinspace dt=\mathbb E\lbrack FB_1\rbrack$ 이다. $F=B_1$ 이면 양변이 모두 $1$ 이다.
 
-Skorokhod 적분은 적합하지 않은 과정도 적분한다. $t\le 1$ 에서 $u_t=B_1$ 이면 $\delta(u)=B_1^2-1$ 이다.
+Skorokhod 적분은 적합하지 않은 과정도 적분한다. $t\le 1$ 에서 $u_t=B_1$ 이면 $u$ 는 시각 $t$ 에 아직 모르는 $B_1$ 을 쓰므로 Itô 적분이 정의되지 않지만, $\delta(u)=B_1^2-1$ 이다. 이 값은 아래 곱의 공식에서 계산한다.
 
 # 성질
 
@@ -76,7 +76,17 @@ $$
 \delta(Fh)=F\thinspace W(h)-\int_0^TD_tF\thinspace h(t)\thinspace dt
 $$
 
-$F=B_1$, $h=\mathbf 1_{\lbrack 0,1\rbrack}$ 이면 $B_1^2-1$ 이 나오고, 정의 절의 예와 같다. 둘째 항 때문에 적합하지 않은 피적분함수에서는 Itô 적분처럼 계산할 수 없다.
+$F=B_1$, $h=\mathbf 1_{\lbrack 0,1\rbrack}$ 이면 $W(h)=B_1$ 이고 $t\le1$ 에서 $D_tB_1=1$ 이므로 다음이 나온다.
+
+$$
+\begin{aligned}
+\delta(B_1\mathbf 1_{\lbrack 0,1\rbrack})
+&=B_1\cdot B_1-\int_0^11\cdot1\thinspace dt\cr
+&=B_1^2-1
+\end{aligned}
+$$
+
+정의 절의 예와 같다. 둘째 항 때문에 적합하지 않은 피적분함수에서는 Itô 적분처럼 계산할 수 없다.
 
 ## Gauss 부분적분
 
@@ -100,9 +110,9 @@ $$
 
 $\mathcal E(f)$ 들의 일차결합은 $\mathbb D^{1,2}$ 에서 조밀하고 양변이 $\Vert\cdot\Vert_{1,2}$ 에 대해 연속이므로 공식이 전체에서 성립한다.
 
-Itô 공식을 바로 쓸 수 없는 예로 최댓값 $M=\max_{s\le 1}B_s$ 가 있다. 최댓값에 이르는 시각 $\tau$ 는 거의 확실히 하나다. $t\le\tau$ 일 때 시각 $t$ 이후의 경로를 올리면 $M$ 이 같은 만큼 오르고, $t\gt\tau$ 이면 $M$ 이 바뀌지 않는다. 그래서 $D_tM=\mathbf 1_{\lbrack 0,\tau\rbrack}(t)$ 이다.
+Itô 공식을 바로 쓸 수 없는 예로 최댓값 $M=\max_{s\le 1}B_s$ 가 있다. 최댓값에 이르는 시각 $\tau$ 는 거의 확실히 하나다. $t\le\tau$ 일 때 시각 $t$ 이후의 경로를 올리면 최댓값 지점도 함께 올라 $M$ 이 같은 만큼 오르고, $t\gt\tau$ 이면 최댓값 지점은 올린 부분 밖이라 $M$ 이 바뀌지 않는다. 그래서 $D_tM=\mathbf 1_{\lbrack 0,\tau\rbrack}(t)$ 이다.
 
-시각 $t$ 까지의 최댓값을 $M_t$ 라 하면 보유량은 남은 시간에 경로가 $M_t$ 를 넘을 조건부 확률이고, 반사 원리(reflection principle)로 다음이 나온다. $\Phi$ 는 표준정규분포의 누적분포함수다.
+시각 $t$ 까지의 최댓값을 $M_t$ 라 하자. $D_tM=1$ 은 $\tau\ge t$, 곧 시각 $t$ 이후에 경로가 $M_t$ 를 넘는다는 뜻이다. 그래서 보유량은 그 일이 일어날 조건부 확률이다. 남은 시간 $1-t$ 동안 Brown 운동이 현재 위치보다 $M_t-B_t$ 이상 올라갈 확률이고, 반사 원리(reflection principle)로 다음이 나온다. $\Phi$ 는 표준정규분포의 누적분포함수다.
 
 $$
 \mathbb E\lbrack D_tM\mid\mathcal F_t\rbrack=2\Bigl(1-\Phi\Bigl(\frac{M_t-B_t}{\sqrt{1-t}}\Bigr)\Bigr)
@@ -128,9 +138,18 @@ $$
 \mathbb E\int_0^T(D_tF)^2\thinspace dt=\sum_{n\ge 1}n\thinspace n!\thinspace\Vert f_n\Vert^2
 $$
 
-$T=1$ 이면 $B_1^2=1+I_2(f_2)$ 이고 $f_2$ 는 $\lbrack 0,1\rbrack^2$ 에서 $1$ 이다. 위 식으로 $D_tB_1^2=2I_1(\mathbf 1_{\lbrack 0,1\rbrack})=2B_1$ 이고, 정의 절의 값과 같다.
+$T=1$ 이면 $B_1^2=1+I_2(f_2)$ 이고 $f_2$ 는 $\lbrack 0,1\rbrack^2$ 에서 $1$ 이다. 위 식으로 $D_tB_1^2=2I_1(\mathbf 1_{\lbrack 0,1\rbrack})=2B_1$ 이고, 정의 절의 값과 같다. 합 쪽에서는 $n=2$ 항만 남아 $2\cdot2!\cdot1=4$ 이고, 왼쪽은 $\mathbb E\int_0^1(2B_1)^2\thinspace dt=4$ 로 맞는다.
 
-$n$ 번째 혼돈 위에서 $\delta D$ 는 $n$ 을 곱하는 작용소다. $L=-\delta D$ 를 Ornstein–Uhlenbeck 작용소(Ornstein–Uhlenbeck operator)라 한다. $F=f(B_1)$ 이면 곱의 공식으로 $LF=f^{\prime\prime}(B_1)-B_1f^\prime(B_1)$ 이다. 우변은 $\theta=1$, $\sigma=\sqrt2$ 인 [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md)의 생성자 $f^{\prime\prime}-xf^\prime$ 을 $B_1$ 에서 계산한 값이다.
+$n$ 번째 혼돈 위에서 $\delta D$ 는 $n$ 을 곱하는 작용소다. $L=-\delta D$ 를 Ornstein–Uhlenbeck 작용소(Ornstein–Uhlenbeck operator)라 한다. $F=f(B_1)$ 이면 $DF=f^\prime(B_1)\mathbf 1_{\lbrack 0,1\rbrack}$ 이고, 곱의 공식에 $f^\prime(B_1)$ 을 넣으면 다음이 나온다.
+
+$$
+\begin{aligned}
+\delta DF&=f^\prime(B_1)B_1-\int_0^1f^{\prime\prime}(B_1)\thinspace dt\cr
+LF&=f^{\prime\prime}(B_1)-B_1f^\prime(B_1)
+\end{aligned}
+$$
+
+우변은 $\theta=1$, $\sigma=\sqrt2$ 인 [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md)의 생성자 $f^{\prime\prime}-xf^\prime$ 을 $B_1$ 에서 계산한 값이다.
 
 ## 밀도의 존재
 
@@ -152,10 +171,21 @@ Malliavin 은 [확률미분방정식](stochastic-differential-equations.md)의 �
 
 ## 옵션 민감도의 계산
 
-[Black–Scholes 방정식](black-scholes-equation.md)의 모형에서 할인을 빼면 주가는 $S_T=S_0\exp\bigl((r-\sigma^2/2)T+\sigma B_T\bigr)$ 이다. Gauss 부분적분을 $B_T$ 에 쓰면 지급액 $f(S_T)$ 의 기댓값을 처음 주가로 미분한 값이 다음과 같다.
+[Black–Scholes 방정식](black-scholes-equation.md)의 모형에서 할인을 빼면 주가는 다음과 같다.
 
 $$
-\frac{\partial}{\partial S_0}\mathbb E\lbrack f(S_T)\rbrack=\frac{1}{S_0\sigma T}\mathbb E\lbrack f(S_T)B_T\rbrack
+S_T=S_0\exp\bigl((r-\sigma^2/2)T+\sigma B_T\bigr)
+$$
+
+$S_T$ 는 $S_0$ 에 비례하므로 $S_0$ 로 미분하면 $f^\prime(S_T)S_T/S_0$ 가 나온다. 한편 $t\le T$ 에서 $D_tf(S_T)=f^\prime(S_T)\sigma S_T$ 이므로, $f^\prime(S_T)S_T$ 를 Malliavin 미분의 시간 평균으로 바꿔 쓰고 쌍대식에 $u=\mathbf 1_{\lbrack 0,T\rbrack}$ 를 넣는다.
+
+$$
+\begin{aligned}
+\frac{\partial}{\partial S_0}\mathbb E\lbrack f(S_T)\rbrack
+&=\frac{1}{S_0}\mathbb E\lbrack f^\prime(S_T)S_T\rbrack\cr
+&=\frac{1}{S_0\sigma T}\mathbb E\int_0^TD_tf(S_T)\thinspace dt\cr
+&=\frac{1}{S_0\sigma T}\mathbb E\lbrack f(S_T)B_T\rbrack
+\end{aligned}
 $$
 
 우변에는 $f$ 의 도함수가 없다. 그래서 $f$ 가 계단함수인 디지털 옵션에서도 Monte Carlo 표본평균으로 민감도를 추정한다[^3].
