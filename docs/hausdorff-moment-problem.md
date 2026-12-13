@@ -10,7 +10,7 @@ Hausdorff 정리는 두 물음에 답한다. 적률 수열은 분포를 하나�
 
 동전의 앞면 확률 $p$ 가 $\lbrack 0,1\rbrack$ 위의 분포 $\mu$ 를 따른다고 하자. $p$ 가 정해진 뒤 동전을 던진다. 처음 $n$ 번이 모두 앞면일 확률은 $\mathbb E\lbrack p^n\rbrack=m_n$ 이다.
 
-앞면 다음 뒷면이 나올 확률은 $\mathbb E\lbrack p(1-p)\rbrack=m_1-m_2$ 이다. 정해진 순서로 앞면 $k$ 번과 뒷면 $j$ 번이 나올 확률은 $(1-p)^j$ 를 전개해 적률로 적는다.
+앞면 다음 뒷면이 나올 확률은 $\mathbb E\lbrack p(1-p)\rbrack=m_1-m_2$ 이다. 정해진 순서로 앞면 $k$ 번과 뒷면 $j$ 번이 나올 확률은 $\mathbb E\lbrack p^k(1-p)^j\rbrack$ 이다. 이항정리로 $(1-p)^j=\sum_i(-1)^i\binom ji p^i$ 로 전개하고 $p^k$ 를 곱해 기댓값을 취하면 적률로 적힌다.
 
 $$
 \mathbb E\lbrack p^k(1-p)^j\rbrack=\sum_{i=0}^{j}(-1)^i\binom{j}{i}m_{k+i}
@@ -18,7 +18,7 @@ $$
 
 이 값은 확률이므로 음이 아니다. 그러므로 아무 수열이나 적률 수열이 되지는 못한다. 수열 $1, 1/2, 3/5, \dots$ 은 $m_1-m_2=-1/10$ 이어서 "앞면 다음 뒷면" 의 확률이 음수가 되므로 적률 수열이 아니다. $p^2\le p$ 이므로 $\mathbb E\lbrack p^2\rbrack\le\mathbb E\lbrack p\rbrack$ 여야 한다.
 
-$p$ 가 균등분포를 따르면 $m_n=1/(n+1)$ 이다. 이때 위 합은 $k!\thinspace j!/(k+j+1)!$ 이 되어 언제나 양수다. Hausdorff 정리는 이 조건, 곧 모든 결과 확률이 음이 아니라는 조건이 적률 수열이 되는 데 충분하고, 그때의 분포는 하나뿐이라고 말한다.
+$p$ 가 균등분포를 따르면 $m_n=\int_0^1t^n\thinspace dt=1/(n+1)$ 이다. 이때 위 합은 $\int_0^1t^k(1-t)^j\thinspace dt$ 이고, 이 Beta 적분은 $k!\thinspace j!/(k+j+1)!$ 이므로 언제나 양수다. 예를 들어 $k=j=1$ 이면 $m_1-m_2=1/2-1/3=1/6=1!\thinspace 1!/3!$ 이다. Hausdorff 정리는 이 조건, 곧 모든 결과 확률이 음이 아니라는 조건이 적률 수열이 되는 데 충분하고, 그때의 분포는 하나뿐이라고 말한다.
 
 # 정의
 
@@ -50,17 +50,39 @@ $$
 
 *정리.* $m_0=1$ 인 수열 $(m_n)$ 이 $\lbrack 0,1\rbrack$ 위의 어떤 확률측도의 적률 수열인 것은 $(m_n)$ 이 완전 단조인 것과 동치다[^1].
 
-*증명의 요지.* 필요조건은 직관 절의 계산이다. 충분조건은 다항식 위의 선형범함수 $L(t^n)=m_n$ 을 연속함수로 넓혀 얻는다. $f\in C\lbrack 0,1\rbrack$ 의 Bernstein 다항식 $B_nf$ 에 $L$ 을 적용하면 다음이 나온다.
+*증명의 요지.* 필요조건은 직관 절의 계산이다. 충분조건은 다항식 위의 선형범함수 $L(t^n)=m_n$ 을 연속함수로 넓혀 얻는다. $f\in C\lbrack 0,1\rbrack$ 의 Bernstein 다항식은 다음과 같다.
 
 $$
-L(B_nf)=\sum_{k=0}^{n}f\left(\frac kn\right)\binom nk(-1)^{n-k}(\Delta^{n-k}m)\_k
+B_nf(t)=\sum_{k=0}^{n}f\left(\frac kn\right)\binom nk t^k(1-t)^{n-k}
 $$
 
-완전 단조성으로 가중치가 음이 아니고, $f=1$ 을 넣으면 가중치의 합이 $m_0=1$ 이다. 그러므로 $f\ge 0$ 이면 $L(B_nf)\ge 0$ 이고 $\vert L(B_nf)\vert\le\max\vert f\vert$ 다. $B_nf\to f$ 이므로 $L(f)=\lim L(B_nf)$ 가 $C\lbrack 0,1\rbrack$ 위의 양의 선형범함수가 되고, 표현 정리가 주는 측도의 적률이 $m_n$ 이다. ∎
+각 항의 $t^k(1-t)^{n-k}$ 에 $L$ 을 적용하면 직관 절과 같은 전개로 $\sum_i(-1)^i\binom{n-k}{i}m_{k+i}$, 곧 $(-1)^{n-k}(\Delta^{n-k}m)\_k$ 가 된다. 그래서 다음이 나온다.
+
+$$
+\begin{aligned}
+L(B_nf)
+&=\sum_{k=0}^{n}f\left(\frac kn\right)\binom nk\cr
+&\qquad\cdot(-1)^{n-k}(\Delta^{n-k}m)\_k
+\end{aligned}
+$$
+
+완전 단조성으로 $f(k/n)$ 에 곱한 가중치가 음이 아니다. $f=1$ 이면 $B_n1=1$ 이므로 가중치의 합은 $L(1)=m_0=1$ 이다. 그러므로 $f\ge 0$ 이면 $L(B_nf)\ge 0$ 이고 $\vert L(B_nf)\vert\le\max\vert f\vert$ 다.
+
+차수가 $d$ 인 다항식 $Q$ 에서는 $n\ge d$ 일 때 $B_nQ$ 도 차수 $d$ 이하의 다항식이고 계수가 $Q$ 의 계수로 수렴한다. 유한차원에서는 $L$ 이 연속이므로 $L(Q)=\lim L(B_nQ)$ 이고, 위 부등식에서 $\vert L(Q)\vert\le\max\vert Q\vert$ 다. 곧 $L$ 은 다항식 위에서 노름 $1$ 이하의 범함수이고, 다항식이 조밀하므로 $C\lbrack 0,1\rbrack$ 전체로 하나뿐인 방법으로 넓어진다. 넓힌 $L$ 은 $L(f)=\lim L(B_nf)$ 를 만족하므로 양의 선형범함수이고, 표현 정리가 주는 측도의 적률이 $m_n$ 이다. ∎
 
 ## 유계가 아닌 구간의 적률 문제
 
-$\lbrack 0,\infty)$ 위의 Stieltjes 적률 문제(Stieltjes moment problem)와 $\mathbb R$ 위의 [Hamburger 적률 문제](hamburger-moment-problem.md)에서는 유일성이 깨질 수 있다. [로그정규분포](lognormal-distribution.md)는 적률이 모두 같은 다른 분포를 갖는다. 다항식이 유계가 아닌 구간의 연속함수 공간에서 조밀하지 않으므로 유일성 증명의 첫 단계가 성립하지 않는다.
+$\lbrack 0,\infty)$ 위의 Stieltjes 적률 문제(Stieltjes moment problem)와 $\mathbb R$ 위의 [Hamburger 적률 문제](hamburger-moment-problem.md)에서는 유일성이 깨질 수 있다. [로그정규분포](lognormal-distribution.md)는 적률이 모두 같은 다른 분포를 갖는다. $Y$ 가 표준정규분포를 따를 때 $X=e^Y$ 의 밀도를 $\phi(\ln x)/x$ 로 적고, 여기에 $1+\varepsilon\sin(2\pi\ln x)$ 를 곱한다($\vert\varepsilon\vert\le 1$). $n$ 차 적률이 변하지 않는 것은 다음 적분이 $0$ 이기 때문이다. 둘째 줄은 $y=u+n$ 으로 바꾸고 지수를 완전제곱으로 정리한 것이다.
+
+$$
+\begin{aligned}
+\int e^{ny}\phi(y)\sin(2\pi y)\thinspace dy
+&=e^{n^2/2}\int\phi(u)\sin(2\pi u+2\pi n)\thinspace du\cr
+&=e^{n^2/2}\int\phi(u)\sin(2\pi u)\thinspace du=0
+\end{aligned}
+$$
+
+마지막 적분은 기함수의 적분이라 $0$ 이다. 다항식이 유계가 아닌 구간의 연속함수 공간에서 조밀하지 않으므로 유일성 증명의 첫 단계가 성립하지 않는다.
 
 # 활용
 

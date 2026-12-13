@@ -1,6 +1,6 @@
 # 진행 02-probability
 
-상태: 진행 중 (91/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 92 kipnis-varadhan-theorem.
+상태: 진행 중 (101/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 102 noncommutative-khintchine-inequality.
 
 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 순서다.
 
@@ -99,6 +99,16 @@
 | random-walks | Stirling 수치 확인, 2차원 회전 기법, 최대원리와 도박꾼 파산 예, 전기회로 유도, 2차원과 3차원 판정, 완전그래프 왕복 시간 2(n−1) 을 적었다. 비교 정리의 포함 방향을 바로잡았다 |
 | reversible-markov-chains | 상세균형에서 정상성 유도, 시간 역전 확률 계산, Kolmogorov 기준의 양방향 증명과 세 상태 예, 자기수반 계산, 세 방 연쇄의 고윳값 계산을 적었다 |
 | ehrenfest-model | 상세균형 계산과 N = 4 확인, Kac 보조정리의 뜻, 평균 감쇠 유도, 고유함수 확인, 주기 2 와 게으른 판의 고윳값을 적었다 |
+| kipnis-varadhan-theorem | 두 상태 예의 공분산과 분산 합, 포아송 방정식 해, 마팅게일 분해와 증분 분산, 레졸벤트 증명의 스펙트럼 적분과 지배수렴, MCMC 유효 표본 수를 적었다 |
+| hausdorff-moment-problem | 이항 전개의 뜻, 균등분포의 Beta 적분 예, Bernstein 다항식 증명의 확장 논증, 로그정규 반례의 적률 불변 적분을 적었다 |
+| hamburger-moment-problem | 이차형식과 Hankel 행렬, 반례 수열의 행렬식, 로그정규 적률 계산, 음이 아닌 다항식의 제곱합 분해, Carleman 조건이 충분조건뿐임을 적었다 |
+| sir-model | 배가 시간, di/ds 적분, 보존량 미분, 문턱 증명, 최대 감염 비율과 최종 크기 유도, 집단면역 초과, 기하 분포 자손의 소멸 확률을 적었다 |
+| endemic-sir-model | 매개변수의 출처, 평형점 유도, Lyapunov 함수 미분, 야코비 행렬과 감쇠, 주기 근사, 백신 문턱 약 93% 를 적었다 |
+| network-epidemics | 간선 끝 세기, 전파 확률과 회복 기간 조건, 초과 차수 평균, 분산 항등식, 생성함수와 u 방정식, 지수 기호를 α 로 바꾼 이유, 지인 백신의 평균 차수를 적었다 |
+| seir-model | 최종 크기가 σ 와 무관한 증명, 선형화 행렬과 특성방정식, 성장률 계산, 갱신방정식과 세대 간격의 라플라스 변환을 적었다 |
+| matrix-bernstein-inequality | 제곱 전개, 스칼라 판 비교, Markov 와 대각합, Lieb 한 단계, 스칼라 부등식의 행렬 승격, θ 선택을 적었다 |
+| matrix-chernoff-inequality | 외적 합의 성분 계산, 대각합과 Cauchy–Binet 행렬식, 최소 고윳값 예, 단순형 부등식, 0.00093 계산, 증명 블록 정리, 쿠폰 수집 극한을 적었다 |
+| determinantal-point-process | 두 자리 예의 빈 확률, L 앙상블 정규화와 부피 해석, K 대각 성분 확인, 존재 조건이 지키는 확률, 확률생성함수 증명, Schur 갱신식과 예를 적었다 |
 
 ## 남긴 문제 (아이겐이 정할 것, 다음 회차 후보)
 

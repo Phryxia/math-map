@@ -8,7 +8,7 @@
 
 두 자리 $1$, $2$ 에 점을 놓을지 무작위로 정한다. 각 자리에 점이 있을 확률은 $1/2$ 이다. 두 자리를 독립으로 정하면 둘 다 점이 있을 확률은 $1/4$ 이다. 두 자리가 가까워 점이 함께 놓이기 어렵게 하려면 이 확률을 $1/4$ 보다 작게 해야 한다.
 
-확률을 대각 성분이 $1/2$, 나머지 성분이 $b$ 인 $2\times2$ 행렬 $K$ 로 적는다. 한 자리에 점이 있을 확률은 대각성분 $1/2$ 이고, 둘 다 있을 확률은 [행렬식](determinants.md) $\det K=1/4-b^2$ 이다. $b=0$ 이면 독립이고, $b=1/2$ 이면 두 점이 함께 놓이는 일이 없어 언제나 점이 정확히 하나다. 자리가 많아져도 $k$ 개 자리에 점이 함께 있을 확률을 $K$ 의 $k\times k$ 주부분행렬의 행렬식으로 정하면, 두 행이 비슷한 자리끼리는 행렬식이 작아 함께 놓이기 어렵다.
+확률을 대각 성분이 $1/2$, 나머지 성분이 $b$ 인 $2\times2$ 행렬 $K$ 로 적는다. 한 자리에 점이 있을 확률은 대각성분 $1/2$ 이고, 둘 다 있을 확률은 [행렬식](determinants.md) $\det K=1/4-b^2$ 이다. $b=0$ 이면 독립이다. 점이 하나도 없을 확률은 포함배제로 $1-\tfrac12-\tfrac12+(\tfrac14-b^2)=\tfrac14-b^2$ 이다. 그래서 $b=1/2$ 이면 두 점이 함께 놓이는 일도, 점이 하나도 없는 일도 없어 언제나 점이 정확히 하나다. 자리가 많아져도 $k$ 개 자리에 점이 함께 있을 확률을 $K$ 의 $k\times k$ 주부분행렬의 행렬식으로 정하면, 두 행이 비슷한 자리끼리는 행렬식이 작아 함께 놓이기 어렵다.
 
 무작위 [행렬](matrices.md)의 고윳값이 이런 분포를 따른다. 점들이 서로 무관한 [Poisson 과정](poisson-process.md)과 달리 고윳값은 가까이 붙은 쌍이 드물다.
 
@@ -38,7 +38,9 @@ $$
 \Pr\lbrack S\rbrack = \frac{\det L_S}{\det(I+L)}, \qquad K = L(I+L)^{-1}
 $$
 
-을 쓴다. $L$ 이 자료점 사이의 유사도 행렬이면 $\det L_S$ 가 그 자료점들이 펼치는 부피이고, 서로 다른 항목을 함께 고를수록 확률이 커진다. $L$ 의 대각 성분이 $1$, 나머지 성분이 $c$ 이면 $\det(I+L)=4-c^2$ 이고 $\Pr\lbrack S=\lbrace1,2\rbrace\rbrack=(1-c^2)/(4-c^2)$ 이다. 두 항목이 같을수록, 곧 $c\to1$ 일수록 함께 뽑힐 확률이 $0$ 으로 간다.
+을 쓴다. $\det(I+L)$ 을 전개하면 모든 부분집합 $S$ 에 대한 $\det L_S$ 의 합이 되므로($\det L_\emptyset=1$) 확률의 합이 $1$ 이다. $L$ 이 자료점의 특징 벡터 $v_i$ 로 만든 유사도 행렬 $L_{ij}=v_i\cdot v_j$ 이면 $\det L_S$ 는 $S$ 의 벡터들이 펼치는 평행체 부피의 제곱이다. 그래서 서로 다른 방향의 항목을 함께 고를수록 확률이 커진다.
+
+$L$ 의 대각 성분이 $1$, 나머지 성분이 $c$ 이면 $\det(I+L)=2\cdot 2-c^2=4-c^2$ 이고 $\Pr\lbrack S=\lbrace1,2\rbrace\rbrack=(1-c^2)/(4-c^2)$ 이다. 두 항목이 같을수록, 곧 $c\to1$ 일수록 함께 뽑힐 확률이 $0$ 으로 간다. 항목 $1$ 이 뽑힐 확률은 $S=\lbrace 1\rbrace$ 과 $S=\lbrace 1,2\rbrace$ 의 확률을 더한 $(2-c^2)/(4-c^2)$ 이고, 이것이 $K=L(I+L)^{-1}$ 의 대각 성분과 같다.
 
 ## 표준적인 핵
 
@@ -62,7 +64,9 @@ $$
 
 ## 존재
 
-$K$ 가 [자기수반 작용소](bounded-operators.md)이고 $0 \preceq K \preceq I$ 이면 $K$ 를 핵으로 하는 결정점과정이 존재하고 유일하다. 이것이 Macchi–Soshnikov 정리(Macchi–Soshnikov theorem)다. $K$ 의 고윳값이 $1$ 을 넘으면 어떤 $k$ 에서 행렬식이 음수가 되어 $\rho_k \ge 0$ 이 성립하지 않는다.
+$K$ 가 [자기수반 작용소](bounded-operators.md)이고 $0 \preceq K \preceq I$ 이면 $K$ 를 핵으로 하는 결정점과정이 존재하고 유일하다. 이것이 Macchi–Soshnikov 정리(Macchi–Soshnikov theorem)다.
+
+두 조건은 각각 다른 확률을 지킨다. $K\succeq 0$ 이면 모든 주부분행렬의 행렬식이 음이 아니라 $\rho_k\ge 0$ 이다. $K\preceq I$ 는 점이 없을 확률 쪽을 지킨다. 아래 개수의 Bernoulli 분해 절에서 보듯 점이 없을 확률은 $\det(I-K_B)$ 이고, $K$ 의 고윳값이 $1$ 을 넘으면 이 값이 음수가 될 수 있다. 가장 작은 예로 자리가 하나이고 $K=(k)$ 이면 점이 있을 확률이 $k$ 이므로 $k\le 1$ 이어야 한다.
 
 ## 행렬식과 반발
 
@@ -82,13 +86,27 @@ $$
 \char35{}(B) \thickspace\overset{d}{=}\thickspace \sum_i \mathrm{Bern}(\lambda_i)
 $$
 
-로 독립 Bernoulli 확률변수들의 합과 같은 분포를 가진다. 점들은 독립이 아니지만 개수는 독립합으로 분해된다. 여기서 $\mathbb E\char35{}(B) = \mathrm{tr}K_B$ 와 $\mathrm{Var}\char35{}(B) = \sum\lambda_i(1-\lambda_i) \le \mathbb E\char35{}(B)$ 가 따라 나온다. 분산이 평균보다 작다는 것이 반발의 정량적 표현이며, [집중부등식](concentration-inequalities.md)과 [중심극한정리](central-limit-theorem.md)도 이 분해에서 나온다.
+로 독립 Bernoulli 확률변수들의 합과 같은 분포를 가진다. 점들은 독립이 아니지만 개수는 독립합으로 분해된다.
+
+증명의 요지. 개수의 확률생성함수 $\mathbb Ez^{\char35{}(B)}$ 를 상관함수로 전개하면 다음 행렬식이 된다.
+
+$$
+\begin{aligned}
+\mathbb Ez^{\char35{}(B)}
+&=\det\bigl(I-(1-z)K_B\bigr)\cr
+&=\prod_i\bigl(1-\lambda_i+\lambda_iz\bigr)
+\end{aligned}
+$$
+
+둘째 줄의 각 인수는 $\mathrm{Bern}(\lambda_i)$ 의 확률생성함수이고, 확률생성함수의 곱은 독립합의 확률생성함수다. 직관 절의 $2\times 2$ 행렬은 고윳값이 $\tfrac12\pm b$ 이므로, $b=0$ 이면 $\mathrm{Bern}(\tfrac12)$ 두 개의 합이고 $b=\tfrac12$ 이면 $\mathrm{Bern}(1)+\mathrm{Bern}(0)$ 이라 개수가 언제나 $1$ 이다.
+
+여기서 $\mathbb E\char35{}(B) = \mathrm{tr}K_B$ 와 $\mathrm{Var}\char35{}(B) = \sum\lambda_i(1-\lambda_i) \le \mathbb E\char35{}(B)$ 가 따라 나온다. 분산이 평균보다 작다는 것이 반발의 정량적 표현이며, [집중부등식](concentration-inequalities.md)과 [중심극한정리](central-limit-theorem.md)도 이 분해에서 나온다.
 
 $K_B$ 가 사영이면 모든 $\lambda_i$ 가 0 또는 1 이라 개수가 결정론적이다. $N$ 차원 사영핵의 결정점과정은 정확히 $N$ 개의 점을 낸다.
 
 ## 빈 공간 확률
 
-구간 $(s,\infty)$ 에 점이 하나도 없을 확률이 다음 [Fredholm 행렬식](fredholm-determinant.md)이다.
+위 확률생성함수에 $z=0$ 을 넣으면 점이 하나도 없을 확률이 나온다. 그래서 구간 $(s,\infty)$ 에 점이 하나도 없을 확률이 다음 [Fredholm 행렬식](fredholm-determinant.md)이다.
 
 $$
 \Pr\lbrack\char35{}(s,\infty) = 0\rbrack = \det\bigl(I - K\bigr)\_{L^2(s,\infty)}
@@ -107,7 +125,18 @@ $$
 
 ## 표본추출
 
-연쇄법칙으로 결정점과정을 정확히 표본추출한다. 지표를 하나씩 보면서 조건부 확률로 뽑고, 뽑았는지 여부에 따라 핵을 [Schur 보수](schur-complement.md)로 갱신한다. 갱신식의 분모만 다르다.
+연쇄법칙으로 결정점과정을 정확히 표본추출한다. 지표 $i$ 를 하나씩 보면서 지금의 핵의 대각 성분 $K_{ii}$ 의 확률로 $i$ 를 뽑는다. 그 뒤 나머지 지표의 조건부 분포도 결정점과정이고, 그 핵은 [Schur 보수](schur-complement.md)로 갱신한다.
+
+$$
+\begin{aligned}
+K_{jl}
+&\leftarrow K_{jl}-\frac{K_{ji}K_{il}}{K_{ii}}\quad(i\text{ 를 뽑았을 때})\cr
+K_{jl}
+&\leftarrow K_{jl}-\frac{K_{ji}K_{il}}{K_{ii}-1}\quad(i\text{ 를 뽑지 않았을 때})
+\end{aligned}
+$$
+
+두 갱신식은 분모만 다르다. 직관 절의 $2\times 2$ 행렬에서 자리 $1$ 을 뽑으면 $K_{22}$ 가 $\tfrac12-2b^2$ 이 되는데, 이것은 $\Pr\lbrack 2\in S\mid 1\in S\rbrack=(\tfrac14-b^2)/\tfrac12$ 와 같다. 뽑지 않으면 $K_{22}$ 가 $\tfrac12+2b^2$ 이 되어, 함께 놓이기 어려운 만큼 자리 $2$ 가 뽑히기 쉬워진다.
 
 ## 이 틀의 쓰임
 
