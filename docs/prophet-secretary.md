@@ -8,11 +8,11 @@
 
 중고차를 사려는 사람이 둘이다. 한 사람은 확실히 $1$ 을 제안하고, 다른 사람은 확률 $1/10$ 로 $10$, 나머지 경우 $0$ 을 제안한다. 두 제안을 다 본 뒤 큰 것을 고르는 예언자의 기댓값은 $0.9\times 1+0.1\times 10=1.9$ 다.
 
-확실한 제안이 먼저 오면 받든 거절하고 다음을 기다리든 기댓값은 $1$ 이다. 불확실한 제안이 먼저 오면 그 값을 보고 정한다. $10$ 이면 받고, $0$ 이면 거절하고 다음의 $1$ 을 받는다. 이 순서의 기댓값은 $0.1\times 10+0.9\times 1=1.9$ 로 예언자와 같다.
+확실한 제안이 먼저 오면, 받으면 $1$ 이고 거절하고 다음을 기다리면 $0.1\times 10=1$ 이다. 어느 쪽이든 기댓값은 $1$ 이다. 불확실한 제안이 먼저 오면 그 값을 보고 정한다. $10$ 이면 받고, $0$ 이면 거절하고 다음의 $1$ 을 받는다. 이 순서의 기댓값은 $0.1\times 10+0.9\times 1=1.9$ 로 예언자와 같다.
 
 두 순서가 각각 확률 $1/2$ 이면 기댓값은 $(1+1.9)/2=1.45$ 이고, 예언자의 $1.9$ 의 약 $0.76$ 배다. 순서가 정해져 있을 때 이 예의 비율은 $1/1.9\approx 0.53$ 이었다. 불리한 순서가 확률 $1/2$ 로만 오기 때문에 비율이 올라간다.
 
-$10$ 과 $1/10$ 을 $1/\varepsilon$ 과 $\varepsilon$ 으로 바꾸고 $\varepsilon$ 을 줄이면 예언자의 기댓값은 $2$ 에, 무작위 순서의 기댓값은 $(1+2)/2=1.5$ 에 가까워진다. 이 예의 비율은 $3/4$ 로 가고, 순서가 정해진 경우의 $1/2$ 보다 크다.
+$10$ 과 $1/10$ 을 $1/\varepsilon$ 과 $\varepsilon$ 으로 바꾼다. 예언자의 기댓값은 $(1-\varepsilon)\cdot 1+\varepsilon\cdot(1/\varepsilon)=2-\varepsilon$ 이다. 확실한 제안이 먼저 오면 여전히 $1$ 이고, 불확실한 제안이 먼저 오면 예언자와 같은 $2-\varepsilon$ 이다. 그래서 무작위 순서의 기댓값은 $(3-\varepsilon)/2$ 이고, $\varepsilon$ 을 줄이면 예언자의 기댓값은 $2$ 에, 무작위 순서의 기댓값은 $1.5$ 에 가까워진다. 이 예의 비율은 $3/4$ 로 가고, 순서가 정해진 경우의 $1/2$ 보다 크다.
 
 # 정의
 
@@ -38,15 +38,31 @@ $$
 \mathbb E\lbrack X_{\sigma(\tau_T)}\rbrack\ge\Bigl(1-\frac1e\Bigr)\mathbb E\lbrack M\rbrack
 $$
 
-$q_j=\Pr(X_j\lt T)$ 로 두면 $\prod_jq_j=1/e$ 다. 규칙이 멈추면 적어도 $T$ 를 받으므로 첫째 몫은 $T(1-1/e)$ 이다. 둘째 몫은 $X_i\ge T$ 이고 $i$ 보다 먼저 온 값이 모두 $T$ 미만일 때 더 받는 $(X_i-T)^+$ 다.
-
-$X_i$ 가 시각 $u$ 에 오면, 다른 $X_j$ 가 그보다 먼저 와서 $T$ 이상일 확률은 $u(1-q_j)$ 다. $u\mapsto q^u$ 가 볼록이어서 $1-u(1-q)\ge q^u$ 이므로, 먼저 온 값이 모두 $T$ 미만일 확률은 다음 이상이다.
+$q_j=\Pr(X_j\lt T)$ 로 두면 값들이 독립이므로 $\Pr(M\lt T)=\prod_jq_j=1/e$ 다. 받는 값을 두 몫으로 나눈다. 규칙은 $T$ 이상인 값이 하나라도 있으면 멈추므로 확률 $1-1/e$ 로 멈추고, 멈추면 적어도 $T$ 를 받는다. 그래서 첫째 몫은 $T(1-1/e)$ 이다. 둘째 몫은 $X_i$ 에서 멈출 때 $T$ 위로 더 받는 $(X_i-T)^+$ 다. $X_i$ 에서 멈추려면 $X_i\ge T$ 이고 $X_i$ 보다 먼저 온 값이 모두 $T$ 미만이어야 한다. 이 두 사건은 서로 독립이므로 다음이 성립한다.
 
 $$
-\int_0^1\prod_{j\ne i}\bigl(1-u(1-q_j)\bigr)\thinspace du\ge\int_0^1\Bigl(\prod_jq_j\Bigr)^u du=\int_0^1e^{-u}du=1-\frac1e
+\begin{aligned}
+\mathbb E\lbrack X_{\sigma(\tau_T)}\rbrack
+&=T\Bigl(1-\frac1e\Bigr)\cr
+&\quad+\sum_i\mathbb E\lbrack(X_i-T)^+\rbrack\thinspace P_i
+\end{aligned}
 $$
 
-그래서 받는 값의 기댓값은 $(1-1/e)\bigl(T+\sum_i\mathbb E\lbrack(X_i-T)^+\rbrack\bigr)$ 이상이고, $M\le T+\sum_i(X_i-T)^+$ 이므로 결론이 나온다.
+여기서 $P_i$ 는 $X_i$ 보다 먼저 온 값이 모두 $T$ 미만일 확률이다.
+
+$P_i$ 를 아래에서 누른다. $X_i$ 가 시각 $u$ 에 오면, 다른 $X_j$ 가 그보다 먼저 와서 $T$ 이상일 확률은 먼저 올 확률 $u$ 와 $T$ 이상일 확률 $1-q_j$ 의 곱 $u(1-q_j)$ 다. 함수 $u\mapsto q^u$ 는 볼록이므로 $\lbrack0,1\rbrack$ 에서 두 끝점 $(0,1)$, $(1,q)$ 를 잇는 선분 $1-u(1-q)$ 아래에 있다. 또 $q_i\le 1$ 이므로 곱에 $q_i^u$ 를 더 곱해도 커지지 않는다.
+
+$$
+\begin{aligned}
+P_i
+&=\int_0^1\prod_{j\ne i}\bigl(1-u(1-q_j)\bigr)\thinspace du\cr
+&\ge\int_0^1\prod_{j\ne i}q_j^u\thinspace du\cr
+&\ge\int_0^1\Bigl(\prod_jq_j\Bigr)^u du\cr
+&=\int_0^1e^{-u}du=1-\frac1e
+\end{aligned}
+$$
+
+이것을 넣으면 받는 값의 기댓값은 $(1-1/e)\bigl(T+\sum_i\mathbb E\lbrack(X_i-T)^+\rbrack\bigr)$ 이상이다. $M$ 이 $T$ 를 넘는 만큼은 어느 한 $X_i$ 가 $T$ 를 넘는 만큼이므로 $M\le T+\sum_i(X_i-T)^+$ 이고, 기댓값을 취하면 결론이 나온다.
 
 ## 시간에 따라 내려가는 문턱
 

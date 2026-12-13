@@ -1,6 +1,6 @@
 # 진행 02-probability
 
-상태: 진행 중 (81/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 82 percolation.
+상태: 진행 중 (91/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 92 kipnis-varadhan-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 순서다.
 
@@ -89,6 +89,16 @@
 | hermite-polynomials | 사영으로 Z³−3Z 유도, 분산, Rodrigues 확인과 직교성 부분적분 증명, x⁴ 분해와 Var Z⁴=96, 생성함수로 점화식 유도, 미분방정식 확인, Poincaré 까닭을 적었다 |
 | paley-zygmund-inequality | 삼각형 예의 EX² 계산, Cauchy–Schwarz 단계, Cantelli 유도, Hölder 판, Khintchine 4차 적률, 분기 과정 생존 확률 1/2 예를 적었다 |
 | partially-observable-mdp | 두 기댓값 −7.5 와 4.7 계산, 믿음 갱신의 수치 예, ρ 의 문턱 0.909, Bellman 각 항의 뜻, V₁ 예와 PWLC 약분 단계, 볼록성 예, Γ 크기 3, 27, 2187 을 적었다 |
+| percolation | 경로 수 상계, 나무의 q = √5 − 2 유도, 결합 설명, Peierls 쌍대 회로 계산을 적었다. 하계의 경로 수를 2d(2d−1)^(n−1) 로, 유일성 논증에 무한 개 경우(삼분기점 논증)를 보탰다 |
+| directed-percolation | 합집합 상계, p = 1/2 의 정확한 도달 확률 0.75 와 0.609, Markov 부등식 단계, 선형 확산의 Kingman 정리 근거, contact process 극한을 적었다 |
+| first-passage-percolation | 삼각부등식의 이유, 동전 모형의 상하계, Kingman 조건, μ 의 동차성과 준가법성을 적었다. F(0) = p_c 에서 무한 군집이 생긴다는 잘못을 바로잡았다 |
+| multitype-branching-processes | 특성방정식과 성체 비율 0.618, n = 4 근사 비교, 소멸 확률 고정점 유도, 사망이 있는 예, 마팅게일 단계를 적었다 |
+| prophet-inequality | 문턱 규칙의 전체 증명, 중앙값 문턱, i.i.d. 에서 문턱 하나로 1 − 1/e 를 얻는 유도를 적었다 |
+| prophet-secretary | 증명의 분해, 볼록성 현, q_i ≤ 1 단계, 적분 블록, 확실한 제안을 먼저 받는 예를 적었다 |
+| random-binary-search-trees | 깊이 기댓값의 합과 n = 5 예, 높이 상수 c ≈ 4.311 의 유도, 포화 수준 γ ≈ 0.232 의 정상 방정식을 적었다 |
+| random-walks | Stirling 수치 확인, 2차원 회전 기법, 최대원리와 도박꾼 파산 예, 전기회로 유도, 2차원과 3차원 판정, 완전그래프 왕복 시간 2(n−1) 을 적었다. 비교 정리의 포함 방향을 바로잡았다 |
+| reversible-markov-chains | 상세균형에서 정상성 유도, 시간 역전 확률 계산, Kolmogorov 기준의 양방향 증명과 세 상태 예, 자기수반 계산, 세 방 연쇄의 고윳값 계산을 적었다 |
+| ehrenfest-model | 상세균형 계산과 N = 4 확인, Kac 보조정리의 뜻, 평균 감쇠 유도, 고유함수 확인, 주기 2 와 게으른 판의 고윳값을 적었다 |
 
 ## 남긴 문제 (아이겐이 정할 것, 다음 회차 후보)
 

@@ -46,36 +46,79 @@ $$
 \mathbb E\lbrack\max_i X_i\rbrack\le 2\sup_\tau\mathbb E\lbrack X_\tau\rbrack
 $$
 
-U. Krengel 과 L. Sucheston 이 D. J. H. Garling 의 논법으로 증명했다[^1]. 직관 절의 $\varepsilon$ 예가 상수 $2$ 를 줄일 수 없음을 보인다.
+U. Krengel 과 L. Sucheston 이 D. J. H. Garling 의 논법으로 증명했다[^1]. 직관 절의 $\varepsilon$ 예가 상수 $2$ 를 줄일 수 없음을 보인다. 다음 절의 문턱 규칙은 정지시간 가운데 하나이므로 $\sup_\tau\mathbb E\lbrack X_\tau\rbrack\ge\mathbb E\lbrack X_{\tau_T}\rbrack\ge\mathbb E\lbrack M\rbrack/2$ 이고, 이것으로도 이 부등식이 증명된다.
 
 ## 문턱 규칙의 보장
 
 $M=\max_i X_i$ 로 두고 $T=\mathbb E\lbrack M\rbrack/2$ 로 잡으면 $\mathbb E\lbrack X_{\tau_T}\rbrack\ge\mathbb E\lbrack M\rbrack/2$ 다[^2].
 
-증명의 요지는 다음과 같다. $p=\Pr(M\ge T)$ 로 두고 $x^+=\max\lbrace x,0\rbrace$ 로 쓴다. 규칙이 멈추면 적어도 $T$ 를 받고, 그 위로 $(X_i-T)^+$ 를 더 받는다.
+증명은 다음과 같다. $p=\Pr(M\ge T)$ 로 두고 $x^+=\max\lbrace x,0\rbrace$ 로 쓴다. 규칙은 어떤 값이 $T$ 이상이 되면 멈추므로 멈출 확률이 $p$ 다. 멈추면 적어도 $T$ 를 받고, 시각 $i$ 에 멈추면 그 위로 $(X_i-T)^+$ 를 더 받는다.
+
+시각 $i$ 에 멈추는 것은 앞의 값이 모두 $T$ 미만이고 $X_i\ge T$ 인 것이다. $X_i\lt T$ 이면 $(X_i-T)^+=0$ 이므로, 둘째 조건은 빼고 곱해도 같은 값이다. 그래서 다음이 성립한다.
 
 $$
-\mathbb E\lbrack X_{\tau_T}\rbrack=pT+\sum_{i=1}^n\Pr(\max_{j\lt i}X_j\lt T)\thinspace\mathbb E\lbrack(X_i-T)^+\rbrack
+\begin{aligned}
+\mathbb E\lbrack X_{\tau_T}\rbrack
+&=pT\cr
+&\quad+\sum_{i=1}^n\mathbb E\bigl\lbrack\mathbf 1\lbrace\max_{j\lt i}X_j\lt T\rbrace\thinspace(X_i-T)^+\bigr\rbrack\cr
+&=pT\cr
+&\quad+\sum_{i=1}^n\Pr(\max_{j\lt i}X_j\lt T)\thinspace\mathbb E\lbrack(X_i-T)^+\rbrack
+\end{aligned}
 $$
 
-둘째 항에서 독립성으로 사건 $\lbrace\max_{j\lt i}X_j\lt T\rbrace$ 와 $X_i$ 를 떼었다. 그 확률은 모든 $X_j$ 가 $T$ 미만일 확률 $1-p$ 이상이다. 한편 $M\le T+\sum_i(X_i-T)^+$ 이므로 다음이 나온다.
+둘째 등호에서 $X_i$ 가 앞의 값들과 독립인 것을 썼다. 앞의 값들이 $T$ 미만일 확률은 모든 값이 $T$ 미만일 확률 $1-p$ 이상이다.
+
+한편 $M$ 이 $T$ 를 넘는 만큼은 어느 한 $X_i$ 가 $T$ 를 넘는 만큼이므로 $M-T\le\max_i(X_i-T)^+\le\sum_i(X_i-T)^+$ 이다. 두 사실을 넣으면 다음이 나온다.
 
 $$
 \begin{aligned}
 \mathbb E\lbrack X_{\tau_T}\rbrack&\ge pT+(1-p)\sum_i\mathbb E\lbrack(X_i-T)^+\rbrack\cr
-&\ge pT+(1-p)(\mathbb E\lbrack M\rbrack-T)=T
+&\ge pT+(1-p)(\mathbb E\lbrack M\rbrack-T)\cr
+&=pT+(1-p)T=T
 \end{aligned}
 $$
 
-마지막 등호에서 $\mathbb E\lbrack M\rbrack-T=T$ 를 썼다. $p$ 가 얼마든 결론이 같으므로 분포가 이산이어도 된다.
+마지막 줄에서 $\mathbb E\lbrack M\rbrack-T=T$ 를 썼다. $p$ 가 얼마든 결론이 같으므로 분포가 이산이어도 된다.
 
 ## 중앙값 문턱
 
-$M$ 의 분포가 연속이면 $\Pr(M\ge T)=1/2$ 인 $T$ 를 문턱으로 잡아도 같은 보장이 나온다. 위 첫 부등식에 $p=1/2$ 을 넣으면 우변이 $\tfrac12\bigl(T+\sum_i\mathbb E\lbrack(X_i-T)^+\rbrack\bigr)$ 이고, 이 값은 $\mathbb E\lbrack M\rbrack/2$ 이상이다. E. Samuel-Cahn 이 이 규칙을 처음 제시했다[^3].
+$M$ 의 분포가 연속이면 $\Pr(M\ge T)=1/2$ 인 $T$ 를 문턱으로 잡아도 같은 보장이 나온다. 위 첫 부등식에 $p=1/2$ 을 넣고 $\sum_i\mathbb E\lbrack(X_i-T)^+\rbrack\ge\mathbb E\lbrack M\rbrack-T$ 를 쓰면 다음이 나온다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack X_{\tau_T}\rbrack
+&\ge\tfrac12\Bigl(T+\sum_i\mathbb E\lbrack(X_i-T)^+\rbrack\Bigr)\cr
+&\ge\tfrac12\bigl(T+\mathbb E\lbrack M\rbrack-T\bigr)=\tfrac12\mathbb E\lbrack M\rbrack
+\end{aligned}
+$$
+
+앞 절과 달리 $T$ 를 정하는 데 $\mathbb E\lbrack M\rbrack$ 이 필요 없다. E. Samuel-Cahn 이 이 규칙을 처음 제시했다[^3].
 
 ## 같은 분포의 경우
 
 $X_1,\dots,X_n$ 이 서로 독립이고 분포가 모두 같으면 경쟁비가 $1/2$ 보다 크다. T. P. Hill 과 R. P. Kertz 가 이 경우의 경쟁비에 하한을 주었고[^4], J. Correa 와 공저자들은 $n\to\infty$ 에서 경쟁비가 약 $0.745$ 임을 보였다[^5]. 문턱을 하나만 쓰면 $1-1/e\approx 0.632$ 를 얻는다.
+
+이 값은 다음과 같이 나온다. 공통 분포가 연속이라 하고, $X$ 를 그 분포의 확률변수로 쓴다. 각 값이 문턱을 넘을 확률이 $1/n$ 이 되도록 $\Pr(X\ge T)=1/n$ 인 $T$ 를 잡고 $a=\mathbb E\lbrack X\thinspace\mathbf 1\lbrace X\ge T\rbrace\rbrack$ 로 쓴다. 규칙이 시각 $i$ 에 멈추려면 앞의 $i-1$ 개가 모두 문턱 아래여야 하므로 다음이 성립한다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack X_{\tau_T}\rbrack
+&=\sum_{i=1}^n(1-1/n)^{i-1}\thinspace a\cr
+&=n\bigl(1-(1-1/n)^n\bigr)\thinspace a
+\end{aligned}
+$$
+
+예언자 쪽은 앞 절의 $M\le T+\sum_i(X_i-T)^+$ 로 위에서 누른다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack M\rbrack
+&\le T+n\thinspace\mathbb E\lbrack(X-T)^+\rbrack\cr
+&=n\bigl(T/n+\mathbb E\lbrack(X-T)^+\rbrack\bigr)=na
+\end{aligned}
+$$
+
+마지막 등호는 $X\ge T$ 일 때 $X=T+(X-T)^+$ 이고 그 확률이 $1/n$ 인 것에서 나온다. 두 식을 나누면 비율이 $1-(1-1/n)^n$ 이상이고, 이 값은 $n$ 이 커지며 줄어 $1-1/e$ 로 간다.
 
 ## 무작위 순서
 
