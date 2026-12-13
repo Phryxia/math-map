@@ -34,19 +34,36 @@ $$
 \mathbb X_{s,t}=\mathbb X_{s,u}+\mathbb X_{u,t}+x_{s,u}\otimes x_{u,t}
 $$
 
-직관 절의 경로에서 $\mathbb X^{12}\_{0,t}=\int_0^tx^1dx^2-x^1_0x^2_{0,t}$ 이고 $n\to\infty$ 에서 $t/2$ 로 간다.
+직관 절의 경로에서 $(1,2)$ 성분은 다음과 같다.
+
+$$
+\begin{aligned}
+\mathbb X_{0,t}^{12}
+&=\int_0^t(x^1_r-x^1_0)\thinspace dx^2_r\cr
+&=\int_0^tx^1\thinspace dx^2-x^1_0\thinspace x^2_{0,t}
+\end{aligned}
+$$
+
+둘째 항은 $1/n^2$ 정도로 작아 사라지므로 $n\to\infty$ 에서 $t/2$ 로 간다.
+
+Chen 관계를 성분으로 보면, $s$ 에서 $t$ 까지의 반복 적분은 두 구간의 반복 적분에 앞 구간의 변위와 뒤 구간의 변위를 곱한 항을 더한 것이다. 뒤 구간에서는 $x_r-x_s=x_{s,u}+x_{u,r}$ 이므로 그 앞부분 $x_{s,u}$ 가 곱셈 항을 만든다.
 
 ## 거친 경로
 
 $\tfrac13\lt\alpha\le\tfrac12$ 라 하자. 경로 $X:\lbrack 0,T\rbrack\to\mathbb R^d$ 와 행렬값 함수 $\mathbb X$ 의 쌍 $\mathbf X=(X,\mathbb X)$ 가 Chen 관계와 다음 크기 조건을 만족하면 **$\alpha$-Hölder 거친 경로($\alpha$-Hölder rough path)** 라 한다[^1][^3].
 
 $$
-\vert X_{s,t}\vert\le C\vert t-s\vert^\alpha,\qquad \vert\mathbb X_{s,t}\vert\le C\vert t-s\vert^{2\alpha}
+\begin{aligned}
+\vert X_{s,t}\vert&\le C\vert t-s\vert^\alpha\cr
+\vert\mathbb X_{s,t}\vert&\le C\vert t-s\vert^{2\alpha}
+\end{aligned}
 $$
+
+$\mathbb X$ 의 지수가 $2\alpha$ 인 것은, 매끄러운 경로에서 $\mathbb X_{s,t}$ 가 변위 두 개를 곱한 크기이기 때문이다.
 
 $X$ 는 [Hölder 공간](holder-spaces.md)의 원소이고, $\mathbb X$ 는 $X$ 의 반복 적분 자리에 놓는 자료다. $X$ 가 매끄럽지 않으면 $\mathbb X$ 는 $X$ 에서 정해지지 않고 따로 준다.
 
-두 거친 경로의 거리는 $X$ 의 차이와 $\mathbb X$ 의 차이를 각각 위 크기로 잰 값의 합이다. 직관 절의 경로 $x^{(n)}$ 과 그 반복 적분은 $\alpha\lt\tfrac12$ 일 때 이 거리로 수렴한다. 극한은 경로가 상수이고 $\mathbb X^{12}\_{s,t}=-\mathbb X^{21}\_{s,t}=(t-s)/2$ 인 거친 경로이고, 상수 경로에 $\mathbb X=0$ 을 붙인 거친 경로가 아니다.
+두 거친 경로의 거리는 $X$ 의 차이와 $\mathbb X$ 의 차이를 각각 위 크기로 잰 값의 합이다. 직관 절의 경로 $x^{(n)}$ 과 그 반복 적분은 $\alpha\lt\tfrac12$ 일 때 이 거리로 수렴한다. 극한은 경로가 상수이고 $\mathbb X_{s,t}^{12}=-\mathbb X_{s,t}^{21}=(t-s)/2$ 인 거친 경로이고, 상수 경로에 $\mathbb X=0$ 을 붙인 거친 경로가 아니다.
 
 ## 거친 미분방정식
 
@@ -77,8 +94,22 @@ Brown 운동의 경로는 $\alpha\lt\tfrac12$ 에서만 Hölder 연속이므로 
 Brown 운동 $B$ 에는 반복 적분을 두 방법으로 붙인다.
 
 $$
-\mathbb B^{\mathrm{It\hat o}}\_{s,t}=\int_s^tB_{s,r}\otimes dB_r,\qquad \mathbb B^{\mathrm{Strat}}\_{s,t}=\mathbb B^{\mathrm{It\hat o}}\_{s,t}+\tfrac12(t-s)I
+\begin{aligned}
+\mathbb B_{s,t}^{\mathrm{It\hat o}}&=\int_s^tB_{s,r}\otimes dB_r\cr
+\mathbb B_{s,t}^{\mathrm{Strat}}&=\mathbb B_{s,t}^{\mathrm{It\hat o}}+\tfrac12(t-s)I
+\end{aligned}
 $$
+
+$I$ 는 단위행렬이다. 대각 성분에서 두 적분은 다음과 같다.
+
+$$
+\begin{aligned}
+\mathrm{It\hat o}:&\quad\int_s^tB^i_{s,r}\thinspace dB^i_r=\frac12\bigl((B^i_{s,t})^2-(t-s)\bigr)\cr
+\mathrm{Strat}:&\quad\int_s^tB^i_{s,r}\circ dB^i_r=\frac12(B^i_{s,t})^2
+\end{aligned}
+$$
+
+Stratonovich 적분은 보통 미적분의 규칙을 따르고, 두 값은 $\frac12(t-s)$ 만큼 다르다.
 
 앞의 적분은 [Itô 적분](ito-integral.md)이고 뒤의 것은 Stratonovich 적분이다. 둘 다 $\alpha\lt\tfrac12$ 인 모든 $\alpha$ 에 대해 거의 확실히 $\alpha$-Hölder 거친 경로다. 앞의 것으로 거친 미분방정식을 풀면 Itô 꼴 [확률미분방정식](stochastic-differential-equations.md)의 해가, 뒤의 것으로 풀면 Stratonovich 꼴의 해가 나온다[^3]. 두 반복 적분의 대칭 부분이 $\tfrac12(t-s)I$ 만큼 다르므로, 같은 경로라도 붙인 자료에 따라 해가 달라진다.
 

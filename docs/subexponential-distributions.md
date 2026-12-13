@@ -14,7 +14,9 @@ $$
 
 $x=10$ 이면 한 값이 $10$ 을 넘을 확률은 $e^{-10}$ 이고 합이 넘을 확률은 그 $11$ 배다. 둘 중 하나가 넘을 확률은 약 $2e^{-10}$ 이므로, 합이 $10$ 을 넘는 경우의 대부분은 두 값이 모두 $10$ 아래인 경우다. $x$ 가 커지면 이 배율 $1+x$ 도 한없이 커진다.
 
-$P(X\gt x)=x^{-2}$ ($x\ge 1$) 인 Pareto 분포에서는 사정이 다르다. 두 값이 모두 $x/2$ 를 넘을 확률은 $(x/2)^{-4}$ 로 $x^{-2}$ 보다 훨씬 작다. 그래서 합이 $x$ 를 넘으려면 거의 언제나 한 값이 $x$ 근처나 그 이상이어야 하고, 합이 넘을 확률은 둘 중 하나가 넘을 확률 $2x^{-2}$ 와 비가 $1$ 로 간다.
+$P(X\gt x)=x^{-2}$ ($x\ge 1$) 인 Pareto 분포에서는 사정이 다르다. 합이 $x$ 를 넘으면 두 값 가운데 적어도 하나는 $x/2$ 를 넘는다. 두 값이 모두 $x/2$ 를 넘을 확률은 $(x/2)^{-4}=16x^{-4}$ 로 $x^{-2}$ 보다 훨씬 작다. 그래서 합이 $x$ 를 넘으려면 거의 언제나 한 값만 크고 다른 값은 작아야 하며, 그 큰 값이 혼자 $x$ 근처나 그 이상이어야 한다.
+
+합이 넘을 확률을 둘 중 하나가 넘을 확률 $2x^{-2}$ 로 나누어 수치로 적분하면, 그 비가 $x=10$ 에서 $1.51$, $x=100$ 에서 $1.04$, $x=1000$ 에서 $1.004$ 로 $1$ 에 다가간다.
 
 두 분포는 합과 한 값의 꼬리 비율로 갈린다. 지수분포는 이 비율이 무한대로 가고, Pareto 분포는 $2$ 로 간다.
 
@@ -38,7 +40,18 @@ $$
 P(S_n\gt x)\sim n\bar F(x)\sim P(M_n\gt x)
 $$
 
-$\sim$ 는 두 변의 비가 $1$ 로 간다는 뜻이다. 오른쪽 동치는 $P(M_n\gt x)=1-(1-\bar F(x))^n$ 에서 나온다. 합이 큰 사건과 최댓값이 큰 사건의 확률이 같아지는 것을 **단일 큰 도약 원리(single big jump principle)** 라 한다.
+$\sim$ 는 두 변의 비가 $1$ 로 간다는 뜻이다. 오른쪽 동치는 최댓값이 $x$ 이하인 사건이 $n$ 개 모두 $x$ 이하인 사건이라는 데서 나온다. $p=\bar F(x)$ 가 $0$ 으로 가면 다음과 같다.
+
+$$
+\begin{aligned}
+P(M_n\gt x)
+&=1-(1-p)^n\cr
+&=np-\binom n2p^2+\cdots\cr
+&\sim np
+\end{aligned}
+$$
+
+합이 큰 사건과 최댓값이 큰 사건의 확률이 같아지는 것을 **단일 큰 도약 원리(single big jump principle)** 라 한다.
 
 ## 긴 꼬리
 
@@ -50,7 +63,17 @@ $F$ 가 부분지수 분포이면 모든 $y$ 에서 $\bar F(x-y)/\bar F(x)\to 1$
 
 $F$ 가 부분지수 분포이면 모든 $\varepsilon\gt 0$ 에서 $e^{\varepsilon x}\bar F(x)\to\infty$ 다. 그래서 모든 $s\gt 0$ 에서 [적률생성함수](moment-generating-function.md) $\mathbb E\lbrack e^{sX}\rbrack$ 가 무한하다.
 
-증명의 요지. 긴 꼬리이므로 $\bar F(n)/\bar F(n-1)\to 1$ 이고, 큰 $n$ 에서 이 비가 $e^{-\varepsilon/2}$ 보다 크다. 곱하면 $\bar F(n)$ 이 $e^{-\varepsilon n/2}$ 의 상수배보다 크다.
+증명의 요지. 긴 꼬리이므로 $\bar F(n)/\bar F(n-1)\to 1$ 이고, 어떤 $n_0$ 이후의 모든 $n$ 에서 이 비가 $e^{-\varepsilon/2}$ 보다 크다. $n_0$ 부터 $n$ 까지의 비를 곱하면 다음이 나온다.
+
+$$
+\begin{aligned}
+\bar F(n)
+&=\bar F(n_0)\prod_{k=n_0+1}^n\frac{\bar F(k)}{\bar F(k-1)}\cr
+&\ge\bar F(n_0)\thinspace e^{-\varepsilon(n-n_0)/2}
+\end{aligned}
+$$
+
+양변에 $e^{\varepsilon n}$ 을 곱하면 오른쪽이 $e^{\varepsilon n/2}$ 의 상수배가 되어 무한대로 간다. $\bar F$ 는 감소하므로 정수 사이의 $x$ 에서도 같다.
 
 ## 예
 
@@ -67,17 +90,35 @@ $$
 P(X_1+\dots+X_N\gt x)\sim\mathbb E\lbrack N\rbrack\thinspace\bar F(x)
 $$
 
-증명은 Kesten 부등식(Kesten's bound), 곧 모든 $\varepsilon\gt 0$ 에 대해 상수 $K$ 가 있어 모든 $n$, $x$ 에서 $\overline{F^{\ast n}}(x)\le K(1+\varepsilon)^n\bar F(x)$ 라는 것을 써서, 앞 절의 $n\bar F(x)$ 를 $N$ 의 분포로 평균한다.
+증명은 앞 절의 $n\bar F(x)$ 를 $N$ 의 분포로 평균한다. 먼저 합의 꼬리를 $N$ 의 값마다 나눈다.
+
+$$
+\frac{P(X_1+\dots+X_N\gt x)}{\bar F(x)}=\sum_nP(N=n)\frac{\overline{F^{\ast n}}(x)}{\bar F(x)}
+$$
+
+각 항의 비는 $n$ 으로 가므로, 극한과 합의 순서를 바꿀 수 있으면 $\mathbb E\lbrack N\rbrack$ 이 나온다. 순서를 바꾸는 근거가 Kesten 부등식(Kesten's bound)이다. 모든 $\varepsilon\gt 0$ 에 대해 상수 $K$ 가 있어 모든 $n$, $x$ 에서 다음이 성립한다.
+
+$$
+\overline{F^{\ast n}}(x)\le K(1+\varepsilon)^n\bar F(x)
+$$
+
+가정 $\mathbb E\lbrack(1+\varepsilon)^N\rbrack\lt\infty$ 가 이 상계의 평균을 유한하게 하므로 지배수렴정리를 쓸 수 있다.
 
 # 활용
 
-- [Cramér–Lundberg 모형](cramer-lundberg-model.md)의 파산 확률. 안전 부하가 $\theta$, 보험금의 평균이 $\mu$ 일 때, 보험금의 적분 꼬리 분포 $F_I(x)=\frac1\mu\int_0^x\bar F(y)\thinspace dy$ 가 부분지수 분포이면 다음이 성립한다.[^2]
+- [Cramér–Lundberg 모형](cramer-lundberg-model.md)의 파산 확률. 안전 부하가 $\theta$, 보험금의 평균이 $\mu$ 이고 꼬리가 $\bar F$ 라 하자. 보험금의 적분 꼬리 분포는 다음과 같다.
+
+$$
+F_I(x)=\frac1\mu\int_0^x\bar F(y)\thinspace dy
+$$
+
+$F_I$ 가 부분지수 분포이면 초기 자본 $u$ 에서의 파산 확률 $\psi(u)$ 에 다음이 성립한다.[^2]
 
 $$
 \psi(u)\sim\frac1{\theta\mu}\int_u^\infty\bar F(y)\thinspace dy
 $$
 
-파산 확률은 적분 꼬리 분포의 기하분포 개수 합의 꼬리로 쓰인다. 이 표현을 Pollaczek–Khinchine 공식(Pollaczek–Khinchine formula)이라 한다. 개수의 평균이 $1/\theta$ 이므로 무작위 개수의 합 절에서 이 식이 나온다. 파산은 거의 언제나 아주 큰 보험금 한 건으로 일어난다.
+이 식은 다음 순서로 나온다. 파산 확률은 $F_I$ 를 따르는 값을 무작위 개수 $N$ 만큼 더한 합이 $u$ 를 넘을 확률로 쓰이고, 이 표현을 Pollaczek–Khinchine 공식(Pollaczek–Khinchine formula)이라 한다. $N$ 은 $n=0,1,2,\dots$ 에서 확률이 $n$ 마다 $1/(1+\theta)$ 배로 줄어드는 기하분포이고 평균이 $1/\theta$ 다. 무작위 개수의 합 절을 쓰면 $\psi(u)\sim\bar F_I(u)/\theta$ 이고, $\bar F_I(u)$ 에 위 정의를 넣으면 식이 된다. 파산은 거의 언제나 아주 큰 보험금 한 건으로 일어난다.
 
 - [대기행렬](queues.md) M/G/1 에서 서비스 시간의 적분 꼬리 분포가 부분지수 분포이면, 대기 시간의 꼬리도 같은 꼴의 적분으로 줄어든다. 대기 시간이 Pollaczek–Khinchine 공식으로 같은 기하분포 개수의 합으로 쓰이기 때문이다.
 

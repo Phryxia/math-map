@@ -16,27 +16,57 @@
 
 ## 텐서 대수
 
-$\mathbb R^d$ 의 기저를 $e_1,\dots,e_d$ 라 하자. [텐서곱](tensor-products.md)의 거듭제곱 $(\mathbb R^d)^{\otimes k}$ 의 형식적 합을 모은 공간 $T((\mathbb R^d))$ 를 텐서 대수(tensor algebra)라 한다. 원소는 $a=(a_0,a_1,a_2,\dots)$ 이고 $a_k\in(\mathbb R^d)^{\otimes k}$ 다. 곱은 $(a\otimes b)\_n=\sum_{k=0}^na_k\otimes b_{n-k}$ 다.
+$\mathbb R^d$ 의 기저를 $e_1,\dots,e_d$ 라 하자. [텐서곱](tensor-products.md)의 거듭제곱 $(\mathbb R^d)^{\otimes k}$ 의 형식적 합을 모은 공간 $T((\mathbb R^d))$ 를 텐서 대수(tensor algebra)라 한다. 원소는 $a=(a_0,a_1,a_2,\dots)$ 이고 $a_k\in(\mathbb R^d)^{\otimes k}$ 다. 곱 $c=a\otimes b$ 의 $n$ 단 성분은 단수의 합이 $n$ 이 되는 쌍을 모두 곱해 더한 것이다.
+
+$$
+c_n=\sum_{k=0}^na_k\otimes b_{n-k}
+$$
+
+다항식의 곱에서 차수가 $n$ 인 항을 모으는 것과 같은 규칙이다. 다만 $a_k\otimes b_{n-k}$ 와 $b_{n-k}\otimes a_k$ 는 다르므로 곱의 순서가 남는다.
 
 ## 서명
 
-유계변동 경로 $X:\lbrack s,t\rbrack\to\mathbb R^d$ 의 **서명(signature)** 은 $S(X)\_{s,t}=(1,S^1,S^2,\dots)$ 이고, $k$ 단 성분은 다음 반복 적분이다.
+유계변동 경로 $X:\lbrack s,t\rbrack\to\mathbb R^d$ 의 **서명(signature)** 은 $S_{s,t}(X)=(1,S^1,S^2,\dots)$ 이고, $k$ 단 성분은 다음 반복 적분이다.
 
 $$
 S^k=\int_{s\lt u_1\lt\dots\lt u_k\lt t}dX_{u_1}\otimes\dots\otimes dX_{u_k}
 $$
 
-적분은 [Riemann–Stieltjes 적분](riemann-stieltjes-integral.md)이다. 성분으로 쓰면 첨자열 $I=(i_1,\dots,i_k)$ 마다 수 $S^I$ 가 하나 있다. $S^1$ 은 증가량 $X_t-X_s$ 이고, 2단은 [거친 경로](rough-paths.md) 문서의 반복 적분 $\mathbb X\_{s,t}$ 에 증가량의 제곱 항을 더한 것과 같은 정보다. 직관 절의 $\gamma_1$ 에서 $S^{(1,2)}=1$, $S^{(2,1)}=0$ 이다.
+적분은 [Riemann–Stieltjes 적분](riemann-stieltjes-integral.md)이다. 성분으로 쓰면 첨자열 $I=(i_1,\dots,i_k)$ 마다 수 $S^I$ 가 하나 있다.
+
+$$
+S^I=\int_{s\lt u_1\lt\dots\lt u_k\lt t}dX_{u_1}^{i_1}\cdots dX_{u_k}^{i_k}
+$$
+
+$S^1$ 은 증가량 $X_t-X_s$ 이다. 2단 성분 $S^{(i,j)}$ 는 [거친 경로](rough-paths.md) 문서의 반복 적분 $\mathbb X_{s,t}^{ij}$ 와 같다. 그 문서는 적분 안에서 $X_r-X_s$ 를 쓰고, 이 문서의 2단 적분도 바깥 적분 변수가 $s$ 에서 시작하므로 같은 값이 된다.
+
+직관 절의 $\gamma_1$ 에서 2단 성분을 계산하면 다음과 같다. $S^{(1,2)}$ 는 $x^2$ 가 움직이는 동안 그때까지 쌓인 $x^1$ 의 증가량을 적분한 값이므로 $1$ 이다. $S^{(2,1)}$ 은 $x^1$ 이 움직이는 동안 쌓인 $x^2$ 의 증가량이 $0$ 이므로 $0$ 이다.
 
 # 성질
 
 ## Chen 정리
 
-정리. $s\lt u\lt t$ 이면 $S(X)\_{s,t}=S(X)\_{s,u}\otimes S(X)\_{u,t}$ 다[^1].
+정리. $s\lt u\lt t$ 이면 다음이 성립한다[^1].
 
-경로를 이어 붙이면 서명은 곱해진다. 직선 조각 하나의 서명은 증가량 $v$ 에 대해 $\exp(v)=(1,v,v^{\otimes 2}/2!,\dots)$ 이다. 그래서 꺾은선의 서명은 조각마다의 지수를 곱해 계산한다.
+$$
+S_{s,t}(X)=S_{s,u}(X)\otimes S_{u,t}(X)
+$$
 
-$\gamma_1$ 의 서명은 $\exp(e_1)\otimes\exp(e_2)$ 이고 $\gamma_2$ 의 서명은 $\exp(e_2)\otimes\exp(e_1)$ 이다. 두 곱의 2단 성분이 $e_1\otimes e_2$ 와 $e_2\otimes e_1$ 로 갈린다.
+경로를 이어 붙이면 서명은 곱해진다. 직선 조각 하나의 서명은 증가량 $v$ 에 대해 다음과 같다.
+
+$$
+\exp(v)=\Bigl(1,\thinspace v,\thinspace\frac{v^{\otimes 2}}{2!},\thinspace\frac{v^{\otimes 3}}{3!},\dots\Bigr)
+$$
+
+직선 위에서는 $dX_u=v\thinspace du/(t-s)$ 이므로, $k$ 단 반복 적분은 $v^{\otimes k}$ 에 $k$ 차원 단체의 부피 $1/k!$ 을 곱한 값이 된다. 그래서 꺾은선의 서명은 조각마다의 지수를 곱해 계산한다.
+
+$\gamma_1$ 의 서명은 $\exp(e_1)\otimes\exp(e_2)$ 이다. 곱의 규칙으로 2단 성분을 모으면, 앞의 2단과 뒤의 0단, 앞의 1단과 뒤의 1단, 앞의 0단과 뒤의 2단을 곱한 세 항의 합이다.
+
+$$
+\frac{e_1^{\otimes2}}{2}+e_1\otimes e_2+\frac{e_2^{\otimes2}}{2}
+$$
+
+$\gamma_2$ 의 서명 $\exp(e_2)\otimes\exp(e_1)$ 은 가운데 항이 $e_2\otimes e_1$ 로 바뀐다. 두 경로가 이 항에서 갈린다.
 
 ## 섞기 곱 항등식
 

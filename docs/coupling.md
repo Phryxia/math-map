@@ -8,12 +8,25 @@
 
 앞면 확률이 $0.5$ 인 동전과 $0.51$ 인 동전의 분포를 비교한다. 두 분포의 [전변동거리](total-variation-distance.md)는 $0.01$ 이다.
 
-두 동전을 따로 던지면 결과가 다를 확률이 $0.5\cdot0.49+0.5\cdot0.51=0.5$ 다. 거리가 $0.01$ 인 두 분포에서 뽑은 값이 절반의 확률로 어긋난다.
+두 동전을 따로 던지면 첫째만 앞면인 경우와 둘째만 앞면인 경우에 결과가 다르다.
+
+$$
+\begin{aligned}
+P(\text{결과가 다름})
+&=0.5\times0.49+0.5\times0.51\cr
+&=0.5
+\end{aligned}
+$$
+
+거리가 $0.01$ 인 두 분포에서 뽑은 값이 절반의 확률로 어긋난다.
 
 같은 난수를 쓰면 다르다. $U$ 를 $(0,1)$ 의 [균등분포](uniform-distribution.md)라 하고 다음으로 둔다.
 
 $$
-X=\mathbf 1\lbrace U\lt 0.5\rbrace,\qquad Y=\mathbf 1\lbrace U\lt 0.51\rbrace
+\begin{aligned}
+X&=\mathbf 1\lbrace U\lt 0.5\rbrace\cr
+Y&=\mathbf 1\lbrace U\lt 0.51\rbrace
+\end{aligned}
 $$
 
 $X$ 는 첫째 분포, $Y$ 는 둘째 분포를 따른다. 두 값이 다른 것은 $U\in\lbrack 0.5,0.51)$ 일 때뿐이므로 $P(X\ne Y)=0.01$ 이고 전변동거리와 같다.
@@ -27,8 +40,13 @@ $X$ 는 첫째 분포, $Y$ 는 둘째 분포를 따른다. 두 값이 다른 것
 확률공간 위의 쌍 $(X,Y)$ 가 두 분포 $\mu,\nu$ 의 **결합** 이라는 것은 $X$ 의 분포가 $\mu$ 이고 $Y$ 의 분포가 $\nu$ 라는 뜻이다. 쌍의 분포 $\pi$ 를 결합측도(coupling measure)라 하고, 가측집합 $A,B$ 에 대해 다음을 만족한다.
 
 $$
-\pi(A\times\Omega)=\mu(A),\qquad \pi(\Omega\times B)=\nu(B)
+\begin{aligned}
+\pi(A\times\Omega)&=\mu(A)\cr
+\pi(\Omega\times B)&=\nu(B)
+\end{aligned}
 $$
+
+첫 식은 $Y$ 를 무시하고 $X$ 만 보면 분포가 $\mu$ 라는 뜻이고, 둘째 식은 $Y$ 에 대해 같은 뜻이다.
 
 $\pi=\mu\otimes\nu$ 를 독립 결합(independent coupling)이라 하고 항상 존재한다. 직관 절에서 두 동전을 따로 던진 것이 독립 결합이고, 같은 $U$ 로 정한 $(X,Y)$ 도 결합이다.
 
@@ -40,33 +58,44 @@ $P(X\ne Y)$ 를 최소로 하는 결합을 **최적 결합(optimal coupling)** �
 
 ## 결합 부등식
 
-모든 결합 $(X,Y)$ 에서 $d\_{\mathrm{TV}}(\mu,\nu)\le P(X\ne Y)$ 이고, 등호를 주는 결합이 존재한다. 이것을 결합 부등식(coupling inequality)이라 한다.
+모든 결합 $(X,Y)$ 에서 $d_{\mathrm{TV}}(\mu,\nu)\le P(X\ne Y)$ 이고, 등호를 주는 결합이 존재한다. 이것을 결합 부등식(coupling inequality)이라 한다.
 
 부등식은 임의의 사건 $A$ 에서 다음을 보면 된다.
 
 $$
-\mu(A)-\nu(A)=P(X\in A)-P(Y\in A)\le P(X\ne Y)
+\begin{aligned}
+\mu(A)-\nu(A)
+&=P(X\in A)-P(Y\in A)\cr
+&=P(X\in A,\ Y\notin A)-P(X\notin A,\ Y\in A)\cr
+&\le P(X\ne Y)
+\end{aligned}
 $$
 
-$X\in A$ 이고 $Y\notin A$ 이면 두 값이 다르기 때문이다.
+둘째 줄에서 두 변수가 함께 $A$ 에 드는 경우는 양쪽에서 지워진다. 남은 첫 항은 $X\in A$ 이고 $Y\notin A$ 인 경우라서 두 값이 다르다.
 
-등호는 겹치는 부분을 공유하는 결합이 준다. 측도 $\mu\wedge\nu$ 를 확률 $1-d\_{\mathrm{TV}}$ 로 뽑아 $X=Y$ 로 두고, 남은 질량은 $(\mu-\mu\wedge\nu)$ 와 $(\nu-\mu\wedge\nu)$ 를 정규화해 독립으로 뽑는다. 두 값이 다른 것은 두 번째 경우뿐이므로 불일치 확률이 $d\_{\mathrm{TV}}$ 다.
+등호는 겹치는 부분을 공유하는 결합이 준다. 밀도 $p$, $q$ 로 쓰면 겹치는 부분 $\mu\wedge\nu$ 는 밀도가 $\min(p,q)$ 인 측도이고, 전체 질량이 $1-d_{\mathrm{TV}}$ 다. 확률 $1-d_{\mathrm{TV}}$ 로는 $\mu\wedge\nu$ 를 정규화한 분포에서 한 값을 뽑아 $X=Y$ 로 둔다. 남은 확률 $d_{\mathrm{TV}}$ 로는 $(\mu-\mu\wedge\nu)$ 와 $(\nu-\mu\wedge\nu)$ 를 각각 정규화해 독립으로 뽑는다. 두 측도는 겹치지 않는 자리에 실려 있어서 이 경우에는 두 값이 늘 다르므로 불일치 확률이 $d_{\mathrm{TV}}$ 다.
 
 ## 연쇄의 수렴 추정
 
-[Markov 연쇄](markov-chains.md)의 두 복사본 $X_t,Y_t$ 를 같은 전이핵으로 움직이되 서로 붙여 간다. 만나는 시각을 $\tau=\min\lbrace t:X_t=Y_t\rbrace$ 라 하고 만난 뒤에는 함께 움직이게 하면 $t\ge\tau$ 에서 두 값이 같다. 결합 부등식에서 다음이 나온다.
+[Markov 연쇄](markov-chains.md)의 두 복사본 $X_t,Y_t$ 를 같은 전이핵 $P$ 로 움직이되 서로 붙여 간다. $X_0$ 은 $\mu$, $Y_0$ 은 $\nu$ 를 따르게 시작하면, 시각 $t$ 의 분포는 각각 $\mu P^t$ 와 $\nu P^t$ 다. 만나는 시각을 $\tau=\min\lbrace t:X_t=Y_t\rbrace$ 라 하고 만난 뒤에는 함께 움직이게 하면 $t\ge\tau$ 에서 두 값이 같다. 그래서 $X_t\ne Y_t$ 이면 아직 만나지 않은 것이고, 결합 부등식에서 다음이 나온다.
 
 $$
-d\_{\mathrm{TV}}(\mu P^t,\nu P^t)\le P(\tau\gt t)
+\begin{aligned}
+d_{\mathrm{TV}}(\mu P^t,\nu P^t)
+&\le P(X_t\ne Y_t)\cr
+&\le P(\tau\gt t)
+\end{aligned}
 $$
 
 연쇄의 수렴 속도의 상한이 만남 시각의 꼬리 확률로 주어진다.
 
 ## 확률적 지배
 
-Strassen 정리(Strassen's theorem)는 다음이다. [실수](real-numbers.md) 위의 분포 $\mu,\nu$ 에서 모든 $t$ 에 대해 $\mu(\lbrack t,\infty))\le\nu(\lbrack t,\infty))$ 인 것과, $X\le Y$ 를 항상 만족하는 결합이 존재하는 것이 동치다.
+[실수](real-numbers.md) 위의 분포 $\mu,\nu$ 에서 모든 $t$ 에 대해 $\mu(\lbrack t,\infty))\le\nu(\lbrack t,\infty))$ 이면, $\nu$ 가 $\mu$ 를 확률적으로 지배한다(stochastic dominance)고 한다. 어느 문턱 $t$ 를 잡아도 $\nu$ 쪽이 그 위로 갈 확률이 크다는 뜻이다.
 
-필요조건은 $X\le Y$ 에서 바로 나온다. 충분조건은 [분위수](quantiles.md) 결합(quantile coupling)으로 보인다. 앞의 조건을 만족하면 $\nu$ 가 $\mu$ 를 확률적으로 지배한다(stochastic dominance)고 한다. $U$ 를 균등분포라 하고 $X=F_\mu^{-1}(U)$, $Y=F_\nu^{-1}(U)$ 로 두면 꼬리 조건이 $F_\mu^{-1}\le F_\nu^{-1}$ 을 주므로 $X\le Y$ 다.
+Strassen 정리(Strassen's theorem)는 이 조건과, $X\le Y$ 를 항상 만족하는 결합이 존재하는 것이 동치라는 정리다.
+
+결합이 있으면 조건이 나오는 쪽은 $X\le Y$ 에서 바로 나온다. $X\ge t$ 이면 $Y\ge t$ 이기 때문이다. 조건에서 결합을 만드는 쪽은 [분위수](quantiles.md) 결합(quantile coupling)으로 보인다. 분포함수 $F$ 의 분위수 함수를 $F^{-1}(u)=\inf\lbrace t:F(t)\ge u\rbrace$ 로 둔다. 꼬리 조건은 $F_\mu\ge F_\nu$ 를 주고, 그러면 $F_\mu(t)\ge u$ 인 $t$ 의 집합이 $F_\nu(t)\ge u$ 인 집합을 포함하므로 $F_\mu^{-1}(u)\le F_\nu^{-1}(u)$ 다. $U$ 를 균등분포라 하고 $X=F_\mu^{-1}(U)$, $Y=F_\nu^{-1}(U)$ 로 두면 $X$ 와 $Y$ 의 분포가 각각 $\mu$, $\nu$ 이고 $X\le Y$ 다.
 
 # 활용
 
