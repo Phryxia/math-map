@@ -10,9 +10,18 @@ Mumford–Shah 범함수는 경계의 길이에 비용을 매겨, 밝기의 차�
 
 구간 $\lbrack -1,1\rbrack$ 위의 영상 $g$ 가 $x\lt 0$ 에서 $0$, $x\ge 0$ 에서 높이 $h$ 라 하자. 근사 $u$ 를 찾는 비용은 기울기의 크기 $\int u'^2$ 과 영상과의 차 $\alpha\int(u-g)^2$ 의 합이다. 첫째 항은 $u$ 가 매끄럽기를, 둘째 항은 $u$ 가 $g$ 에 가깝기를 요구한다.
 
-경계를 두지 않으면 $u$ 는 $0$ 근처의 폭 $1/\sqrt\alpha$ 정도의 구간에서 $0$ 에서 $h$ 로 오른다. 방정식 $u''=\alpha(u-g)$ 를 풀면 그 비용은 $\alpha$ 가 크고 구간이 길 때 $h^2\sqrt\alpha/2$ 에 가깝다. 점 $0$ 을 경계로 두고 그 양쪽에서 $u=g$ 로 두면 기울기와 차의 비용은 $0$ 이다. 경계 하나에 비용 $\beta$ 를 매기면, $h^2\sqrt\alpha/2\gt\beta$ 일 때 경계를 두는 쪽이 싸다.
+경계를 두지 않으면 $u$ 는 $0$ 근처의 폭 $1/\sqrt\alpha$ 정도의 구간에서 $0$ 에서 $h$ 로 오른다. 비용의 변분은 방정식 $u''=\alpha(u-g)$ 를 준다. $\alpha$ 가 커서 구간 끝의 영향을 무시하면, $x\lt 0$ 에서 $u=\tfrac h2e^{\sqrt\alpha x}$, $x\gt 0$ 에서 $u=h-\tfrac h2e^{-\sqrt\alpha x}$ 가 이 방정식을 풀고 $0$ 에서 값과 기울기가 이어진다. $x\lt 0$ 쪽의 두 비용은 다음이다.
 
-그러므로 높이 $h$ 가 문턱 $\sqrt{2\beta}\thinspace\alpha^{-1/4}$ 를 넘는 곳에서만 경계가 생긴다. 잡음처럼 작은 차이는 매끄럽게 펴지고, 물체의 윤곽처럼 큰 차이는 경계가 된다.
+$$
+\begin{aligned}
+\int_{-\infty}^0u'^2\thinspace dx&=\frac{h^2\alpha}{4}\cdot\frac{1}{2\sqrt\alpha}=\frac{h^2\sqrt\alpha}{8}\cr
+\alpha\int_{-\infty}^0u^2\thinspace dx&=\alpha\cdot\frac{h^2}{4}\cdot\frac{1}{2\sqrt\alpha}=\frac{h^2\sqrt\alpha}{8}
+\end{aligned}
+$$
+
+$x\gt 0$ 쪽도 대칭이어서 같으므로 비용은 모두 $4\cdot h^2\sqrt\alpha/8=h^2\sqrt\alpha/2$ 에 가깝다. 점 $0$ 을 경계로 두고 그 양쪽에서 $u=g$ 로 두면 기울기와 차의 비용은 $0$ 이다. 경계 하나에 비용 $\beta$ 를 매기면, $h^2\sqrt\alpha/2\gt\beta$ 일 때 경계를 두는 쪽이 싸다.
+
+$h^2\sqrt\alpha/2\gt\beta$ 를 $h$ 에 대해 풀면 $h^2\gt 2\beta/\sqrt\alpha$ 이다. 그러므로 높이 $h$ 가 문턱 $\sqrt{2\beta}\thinspace\alpha^{-1/4}$ 를 넘는 곳에서만 경계가 생긴다. 잡음처럼 작은 차이는 매끄럽게 펴지고, 물체의 윤곽처럼 큰 차이는 경계가 된다.
 
 # 정의
 
@@ -48,7 +57,13 @@ $$
 \mathrm{AT}\_\varepsilon(u,v)=\int_\Omega(v^2+\eta\_\varepsilon)\vert\nabla u\vert^2+\alpha\int_\Omega(u-g)^2+\beta\int_\Omega\Bigl(\varepsilon\vert\nabla v\vert^2+\frac{(1-v)^2}{4\varepsilon}\Bigr)
 $$
 
-$\eta\_\varepsilon=o(\varepsilon)$ 이면 $\mathrm{AT}\_\varepsilon$ 은 $L^2$ 에서 약한 꼴의 Mumford–Shah 범함수로 [Γ 수렴](gamma-convergence.md)한다[^4]. 마지막 항에서 $v$ 가 $1$ 에서 $0$ 으로 내려갔다 다시 $1$ 로 오르는 폭 $\varepsilon$ 의 층 하나의 비용이 $1$ 이어서, 층이 놓인 곡선의 길이의 $\beta$ 배가 된다.
+$\eta\_\varepsilon=o(\varepsilon)$ 이면 $\mathrm{AT}\_\varepsilon$ 은 $L^2$ 에서 약한 꼴의 Mumford–Shah 범함수로 [Γ 수렴](gamma-convergence.md)한다[^4]. 마지막 항에서 $v$ 가 $1$ 에서 $0$ 으로 내려갔다 다시 $1$ 로 오르는 폭 $\varepsilon$ 의 층 하나의 비용이 $1$ 이어서, 층이 놓인 곡선의 길이의 $\beta$ 배가 된다. 층을 가로지르는 1차원 단면에서 산술기하 부등식 $a+b\ge 2\sqrt{ab}$ 를 쓰면 다음이다.
+
+$$
+\varepsilon v'^2+\frac{(1-v)^2}{4\varepsilon}\ge\vert v'\vert(1-v)
+$$
+
+오른쪽을 적분하면 $s=v$ 로 바꾸어 내려가는 쪽과 오르는 쪽이 각각 $\int_0^1(1-s)ds=1/2$ 이고, 합이 $1$ 이다. 등호는 $\varepsilon\vert v'\vert=(1-v)/2$ 인 단면에서 성립하고, 이 층의 폭이 $\varepsilon$ 정도다.
 
 # 활용
 

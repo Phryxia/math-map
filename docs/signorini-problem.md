@@ -52,7 +52,16 @@ $$
 
 ## 강한 꼴
 
-해가 충분히 매끄러우면 $-\Delta u=f$ 가 $\Omega$ 에서 성립하고 $\Gamma_S$ 에서 Signorini 경계 조건이 성립한다. Green 공식으로 변분 부등식은
+해가 충분히 매끄러우면 $-\Delta u=f$ 가 $\Omega$ 에서 성립하고 $\Gamma_S$ 에서 Signorini 경계 조건이 성립한다. 첫째는 $\Omega$ 안에 받침을 둔 $\varphi$ 로 $v=u\pm\varphi$ 를 넣어 얻는다. 그다음 변분 부등식의 왼쪽에 Green 공식을 쓴다.
+
+$$
+\begin{aligned}
+\int\_\Omega\nabla u\cdot\nabla(v-u)\thinspace dx&=\int\_\Omega(-\Delta u)(v-u)\thinspace dx\cr
+&\quad+\int\_{\partial\Omega}\partial_\nu u\thinspace(v-u)\thinspace dS
+\end{aligned}
+$$
+
+$-\Delta u=f$ 이므로 첫 항은 오른쪽의 $\int f(v-u)$ 와 지워지고, $\Gamma_D$ 에서는 $v=u=g$ 여서 경계 적분이 $\Gamma_S$ 에만 남는다. 그래서 변분 부등식은
 
 $$
 \int\_{\Gamma_S}\partial_\nu u\thinspace(v-u)\thinspace dS\ge 0
@@ -68,7 +77,9 @@ $$
 u(x_1,x_2)=\mathrm{Re}\bigl(x_1+i\vert x_2\vert\bigr)^{3/2}
 $$
 
-은 $M$ 밖에서 [조화함수](harmonic-functions.md)이고, $M$ 위에서 $x_1\ge 0$ 이면 $u=x_1^{3/2}\gt 0$, $x_1\lt 0$ 이면 $u=0$ 이다. 기울기가 $\vert x\vert^{1/2}$ 크기로 변하므로 $C^{1,1/2}$ 보다 매끄럽지 않다. 장애물 문제의 해가 $C^{1,1}$ 인 것과 비교하면 제약을 낮은 차원의 집합에 둔 만큼 정칙성이 떨어진다.
+은 $M$ 밖에서 [조화함수](harmonic-functions.md)이고, $M$ 위에서 $x_1\ge 0$ 이면 $u=x_1^{3/2}\gt 0$, $x_1\lt 0$ 이면 $u=0$ 이다. 주가지를 쓰면 $x_1\lt 0$ 에서 $x_1=\vert x_1\vert e^{i\pi}$ 이므로 $x_1^{3/2}=\vert x_1\vert^{3/2}e^{3\pi i/2}=-i\vert x_1\vert^{3/2}$ 이고 실수부가 $0$ 이다.
+
+윗반평면 $x_2\gt 0$ 에서 $z=x_1+ix_2$ 로 두면 $u=\mathrm{Re}\thinspace z^{3/2}$ 이고, 바깥 법선이 $-e_2$ 이므로 $\partial_\nu u=-\partial_2u=\mathrm{Im}\bigl(\tfrac32z^{1/2}\bigr)$ 이다. $M$ 위에서 $x_1\gt 0$ 이면 $z^{1/2}$ 이 실수라 $\partial_\nu u=0$ 이고, $x_1\lt 0$ 이면 $z^{1/2}=i\vert x_1\vert^{1/2}$ 이라 $\partial_\nu u=\tfrac32\vert x_1\vert^{1/2}\gt 0$ 이다. 그래서 Signorini 경계 조건의 세 식이 모두 성립하고, 접촉 집합은 $x_1\le 0$ 인 반직선이다. 기울기가 $\vert x\vert^{1/2}$ 크기로 변하므로 $C^{1,1/2}$ 보다 매끄럽지 않다. 장애물 문제의 해가 $C^{1,1}$ 인 것과 비교하면 제약을 낮은 차원의 집합에 둔 만큼 정칙성이 떨어진다.
 
 ## 탄성체의 Signorini 문제
 

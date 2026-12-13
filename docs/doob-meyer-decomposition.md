@@ -8,9 +8,24 @@
 
 손님 수 $N_t$ 는 [Poisson 과정](poisson-process.md)이다. 시각 $s$ 까지의 도착 기록을 $\mathcal F_s$ 로 쓰면 $s$ 와 $t$ 사이의 도착 수는 과거와 독립이고 평균이 $\lambda(t-s)$ 이므로 다음이 성립한다.
 
-$$\mathbb E\lbrack N_t\mid\mathcal F_s\rbrack=N_s+\lambda(t-s)$$
+$$
+\mathbb E\lbrack N_t\mid\mathcal F_s\rbrack=N_s+\lambda(t-s)
+$$
 
-시간을 길이 $h$ 의 칸으로 끊고 시각 $0, h, 2h, \dots$ 에서만 보면 Doob 분해의 보정항은 칸마다 $\lambda h$ 씩 붙어 시각 $kh$ 에서 $\lambda kh$ 이다. $h$ 와 무관하게 보정항이 $\lambda t$ 이므로 $h\to 0$ 의 극한에서 $N_t=(N_t-\lambda t)+\lambda t$ 이고, $N_t-\lambda t$ 는 위 식에서 martingale 이다.
+시간을 길이 $h$ 의 칸으로 끊고 시각 $0, h, 2h, \dots$ 에서만 보면, Doob 분해의 보정항은 칸마다 다음 조건부 기댓값만큼 붙는다.
+
+$$
+\mathbb E\lbrack N_{(j+1)h}-N_{jh}\mid\mathcal F_{jh}\rbrack=\lambda h
+$$
+
+그래서 시각 $kh$ 의 보정항은 $k\cdot\lambda h=\lambda kh$ 이다. $h$ 와 무관하게 보정항이 $\lambda t$ 이므로 $h\to 0$ 의 극한에서 $N_t=(N_t-\lambda t)+\lambda t$ 이다. $N_t-\lambda t$ 가 martingale 인 것은 첫 식에서 $\lambda t$ 를 빼면 보인다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack N_t-\lambda t\mid\mathcal F_s\rbrack&=N_s+\lambda(t-s)-\lambda t\cr
+&=N_s-\lambda s
+\end{aligned}
+$$
 
 분해가 하나로 정해지려면 증가 부분에 조건이 있어야 한다. $M_t=0$, $A_t=N_t$ 로 두어도 $N_t=M_t+A_t$ 는 martingale 과 증가과정의 합이다. 이산 분해에서는 $A_n$ 이 시각 $n-1$ 까지의 정보로 정해져야 한다는 조건이 이런 분해를 막았다. $N_t$ 는 손님이 도착하는 순간 뛰고, 그 순간은 바로 앞까지의 기록으로 알 수 없다. $\lambda t$ 는 미리 정해져 있다. 연속시간에서는 이 차이를 예측 가능성이라는 조건으로 적는다.
 
@@ -34,9 +49,11 @@ $A_0=0$ 이고 경로가 우연속이며 증가하고 예측 가능한 과정 $(
 
 $(X_t)$ 가 류 (D) 에 속하는 우연속 submartingale 이면 다음을 만족하는 균등적분가능한 우연속 martingale $(M_t)$ 와 적분 가능한 예측 가능 증가과정 $(A_t)$ 가 존재한다[^1][^2].
 
-$$X_t=X_0+M_t+A_t,\qquad M_0=A_0=0$$
+$$
+X_t=X_0+M_t+A_t,\qquad M_0=A_0=0
+$$
 
-이 분해는 확률 $1$ 로 모든 $t$ 에서 같다는 뜻에서 유일하다. $(A_t)$ 를 $(X_t)$ 의 **보정항(compensator)** 이라 한다. 직관 절의 $N_t$ 는 $\lbrack 0,T\rbrack$ 로 시간을 제한하면 류 (D) 에 속하고 보정항이 $\lambda t$ 다.
+이 분해는 확률 $1$ 로 모든 $t$ 에서 같다는 뜻에서 유일하다. $(A_t)$ 를 $(X_t)$ 의 **보정항(compensator)** 이라 한다. 직관 절의 $N_t$ 는 $\lbrack 0,T\rbrack$ 로 시간을 제한하면 류 (D) 에 속하고 보정항이 $\lambda t$ 다. $N$ 은 증가하므로 $T$ 이하의 정지시간 $\tau$ 에서 $0\le N_\tau\le N_T$ 이고, $N_T$ 가 적분 가능하므로 $\lbrace N_\tau\rbrace$ 는 하나의 적분 가능한 변수로 눌려 균등적분가능하다.
 
 # 성질
 
@@ -58,7 +75,16 @@ $\lbrack 0,T\rbrack$ 를 $2^n$ 칸으로 나눈 시각에서만 $X$ 를 보고 D
 
 ## 예측 가능 2차 변동
 
-경로가 연속이고 $\mathbb E\lbrack M_T^2\rbrack\lt\infty$ 인 martingale $(M_t)$ 에서는 Doob 의 $L^2$ 최대부등식으로 $\sup_{t\le T}M_t^2$ 이 적분 가능하므로, $M_t^2$ 은 $\lbrack 0,T\rbrack$ 위에서 류 (D) 에 속하는 submartingale 이다. 그 보정항을 $\langle M\rangle_t$ 로 쓰고 $M$ 의 **2차 변동(quadratic variation)** 이라 한다. Doob 분해의 예측 가능 2차 변동이 연속시간으로 옮겨진 것이고, [Brown 운동](brownian-motion.md)에서는 $B_t^2-t$ 가 martingale 이므로 $\langle B\rangle_t=t$ 다.
+경로가 연속이고 $\mathbb E\lbrack M_T^2\rbrack\lt\infty$ 인 martingale $(M_t)$ 에서는 Doob 의 $L^2$ 최대부등식으로 $\sup_{t\le T}M_t^2$ 이 적분 가능하므로, $M_t^2$ 은 $\lbrack 0,T\rbrack$ 위에서 류 (D) 에 속하는 submartingale 이다. 그 보정항을 $\langle M\rangle_t$ 로 쓰고 $M$ 의 **2차 변동(quadratic variation)** 이라 한다. Doob 분해의 예측 가능 2차 변동이 연속시간으로 옮겨진 것이고, [Brown 운동](brownian-motion.md)에서는 $B_t^2-t$ 가 martingale 이므로 $\langle B\rangle_t=t$ 다. $B_t=B_s+(B_t-B_s)$ 로 나누어 제곱하면, 증분이 $\mathcal F_s$ 와 독립이고 평균 $0$, 분산 $t-s$ 이므로 교차항의 조건부 기댓값이 $0$ 이다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack B_t^2\mid\mathcal F_s\rbrack&=B_s^2+2B_s\thinspace\mathbb E\lbrack B_t-B_s\rbrack+\mathbb E\lbrack(B_t-B_s)^2\rbrack\cr
+&=B_s^2+(t-s)
+\end{aligned}
+$$
+
+양변에서 $t$ 를 빼면 $\mathbb E\lbrack B_t^2-t\mid\mathcal F_s\rbrack=B_s^2-s$ 이다.
 
 # 활용
 

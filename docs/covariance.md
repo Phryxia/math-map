@@ -25,10 +25,20 @@ $X$ 가 평균보다 클 때 $Y$ 도 평균보다 큰 경향이 있으면 양수
 $\mathbb E X^2$ 과 $\mathbb E Y^2$ 이 유한한 확률변수 $X,Y$ 에 대해
 
 $$
-\mathrm{Cov}(X,Y)=\mathbb E\bigl\lbrack(X-\mathbb E X)(Y-\mathbb E Y)\bigr\rbrack=\mathbb E\lbrack XY\rbrack-\mathbb E X\thinspace\mathbb E Y
+\mathrm{Cov}(X,Y)=\mathbb E\bigl\lbrack(X-\mathbb E X)(Y-\mathbb E Y)\bigr\rbrack
 $$
 
-를 **공분산** 이라 한다. 둘째 등식은 곱을 전개해 기댓값의 선형성을 쓰면 나온다. $\mathrm{Cov}(X,Y)=0$ 이면 $X$ 와 $Y$ 가 **무상관(uncorrelated)** 이라 한다. 직관 절의 세 사람에서 $\mathbb E\lbrack XY\rbrack=(8800+11050+13500)/3=11116.\overline{6}$ 이고 $\mathbb E X\thinspace\mathbb E Y=11050$ 이므로 공분산은 $200/3$ 이다.
+를 **공분산** 이라 한다. 곱을 전개해 기댓값의 선형성을 쓰면 상수 $\mathbb E X$, $\mathbb E Y$ 가 기댓값 밖으로 나와 다음 꼴이 된다.
+
+$$
+\begin{aligned}
+\mathrm{Cov}(X,Y)&=\mathbb E\lbrack XY\rbrack-\mathbb E X\thinspace\mathbb E Y-\mathbb E X\thinspace\mathbb E Y\cr
+&\quad+\mathbb E X\thinspace\mathbb E Y\cr
+&=\mathbb E\lbrack XY\rbrack-\mathbb E X\thinspace\mathbb E Y
+\end{aligned}
+$$
+
+$\mathrm{Cov}(X,Y)=0$ 이면 $X$ 와 $Y$ 가 **무상관(uncorrelated)** 이라 한다. 직관 절의 세 사람에서 $\mathbb E\lbrack XY\rbrack=(8800+11050+13500)/3=11116.\overline{6}$ 이고 $\mathbb E X\thinspace\mathbb E Y=11050$ 이므로 공분산은 $200/3$ 이다.
 
 ## 상관계수
 
@@ -57,13 +67,19 @@ $$
 공분산은 대칭이고 각 변수에 대해 선형이다.
 
 $$
-\mathrm{Cov}(aX+bY,Z)=a\thinspace\mathrm{Cov}(X,Z)+b\thinspace\mathrm{Cov}(Y,Z),\qquad \mathrm{Cov}(X+c,Y)=\mathrm{Cov}(X,Y)
+\begin{aligned}
+\mathrm{Cov}(aX+bY,Z)&=a\thinspace\mathrm{Cov}(X,Z)+b\thinspace\mathrm{Cov}(Y,Z)\cr
+\mathrm{Cov}(X+c,Y)&=\mathrm{Cov}(X,Y)
+\end{aligned}
 $$
 
-여기서 합의 분산 공식이 나온다.
+여기서 합의 분산 공식이 나온다. 분산은 자기 자신과의 공분산이므로 두 자리에서 각각 선형성을 쓰면 $\mathrm{Var}(\sum_iX_i)=\sum_i\sum_j\mathrm{Cov}(X_i,X_j)$ 이다. 이 이중합에서 $i=j$ 항이 분산이고, $i\ne j$ 항은 대칭성으로 $(i,j)$ 와 $(j,i)$ 가 같아 두 번씩 나온다.
 
 $$
-\mathrm{Var}\Bigl(\sum_i X_i\Bigr)=\sum_i\mathrm{Var}(X_i)+2\sum_{i\lt j}\mathrm{Cov}(X_i,X_j)
+\begin{aligned}
+\mathrm{Var}\Bigl(\sum_i X_i\Bigr)&=\sum_i\mathrm{Var}(X_i)\cr
+&\quad+2\sum_{i\lt j}\mathrm{Cov}(X_i,X_j)
+\end{aligned}
 $$
 
 무상관인 변수들의 합에서는 분산이 더해진다. [큰 수의 법칙](law-of-large-numbers.md)의 Chebyshev 증명은 이것만 쓴다.
@@ -76,7 +92,7 @@ Cauchy–Schwarz 부등식으로 $\lvert\mathrm{Cov}(X,Y)\rvert\le\sqrt{\mathrm{
 
 ## 독립과 무상관
 
-$X,Y$ 가 독립이면 $\mathbb E\lbrack XY\rbrack=\mathbb E X\thinspace\mathbb E Y$ 이므로 무상관이다. 역은 성립하지 않는다. $X$ 가 $-1,0,1$ 을 확률 $\tfrac14,\tfrac12,\tfrac14$ 로 갖고 $Y=X^2$ 이면 $\mathrm{Cov}(X,Y)=\mathbb E X^3=0$ 이지만 $Y$ 는 $X$ 로 결정된다.
+$X,Y$ 가 독립이면 $\mathbb E\lbrack XY\rbrack=\mathbb E X\thinspace\mathbb E Y$ 이므로 무상관이다. 역은 성립하지 않는다. $X$ 가 $-1,0,1$ 을 확률 $\tfrac14,\tfrac12,\tfrac14$ 로 갖고 $Y=X^2$ 이면 대칭성으로 $\mathbb E X=0$, $\mathbb E X^3=-\tfrac14+\tfrac14=0$ 이므로 $\mathrm{Cov}(X,Y)=\mathbb E X^3-\mathbb E X\thinspace\mathbb E X^2=0$ 이지만 $Y$ 는 $X$ 로 결정된다.
 
 상관계수는 일차 관계만 잰다. 두 변수가 함께 [정규분포](normal-distribution.md)를 따를 때는 무상관과 독립이 동치다.
 
@@ -88,7 +104,7 @@ $$
 a^\top\Sigma a=\mathrm{Var}(a^\top X)\ge 0
 $$
 
-이므로 양의 준정부호다. $a^\top\Sigma a=0$ 이면 $a^\top X$ 가 거의 확실히 상수이므로, $\Sigma$ 가 특이인 것은 $X$ 가 거의 확실히 한 초평면 위에 있는 것과 동치다. 직관 절의 키와 몸무게는 $a=(1,-1)$ 에서 $a^\top\Sigma a=0$ 이고, 세 점이 직선 $X_2=X_1-105$ 위에 있다. $k\times d$ 행렬 $A$ 와 $b\in\mathbb R^k$ 에서 $AX+b$ 의 공분산행렬은 $A\Sigma A^\top$ 이다.
+이므로 양의 준정부호다. 등식은 $a^\top X-\mathbb E\lbrack a^\top X\rbrack=a^\top(X-\mathbb E X)$ 의 제곱을 $a^\top(X-\mathbb E X)(X-\mathbb E X)^\top a$ 로 적고 기댓값을 취한 것이다. $a^\top\Sigma a=0$ 이면 $a^\top X$ 가 거의 확실히 상수이므로, $\Sigma$ 가 특이인 것은 $X$ 가 거의 확실히 한 초평면 위에 있는 것과 동치다. 직관 절의 키와 몸무게는 $a=(1,-1)$ 에서 $a^\top\Sigma a=0$ 이고, 세 점이 직선 $X_2=X_1-105$ 위에 있다. $k\times d$ 행렬 $A$ 와 $b\in\mathbb R^k$ 에서 $AX+b$ 의 공분산행렬은 $A\Sigma A^\top$ 이다.
 
 ## 최적 선형 예측
 
@@ -98,7 +114,24 @@ $$
 b=\frac{\mathrm{Cov}(X,Y)}{\mathrm{Var}(X)},\qquad a=\mathbb E Y-b\thinspace\mathbb E X
 $$
 
-이고, 최소 제곱오차는 $\mathrm{Var}(Y)(1-\rho^2)$ 이다. 오차 $Y-a-bX$ 는 $X$ 와 무상관이다. 내적으로 보면 오차가 $X$ 와 직교하도록 계수를 고른 것이고, $\rho^2$ 은 $Y$ 의 분산 가운데 $X$ 의 일차함수로 설명되는 비율이다.
+이고, 최소 제곱오차는 $\mathrm{Var}(Y)(1-\rho^2)$ 이다. 제곱오차를 $a$ 로 미분해 $0$ 으로 두면 $\mathbb E\lbrack Y-a-bX\rbrack=0$ 이어서 $a$ 의 식이 나온다. 이것을 넣으면 오차는 $(Y-\mathbb E Y)-b(X-\mathbb E X)$ 이고, 그 제곱의 기댓값을 쌍선형성으로 펼치면 $b$ 의 이차식이다.
+
+$$
+\begin{aligned}
+\mathbb E(Y-a-bX)^2&=\mathrm{Var}(Y)-2b\thinspace\mathrm{Cov}(X,Y)\cr
+&\quad+b^2\mathrm{Var}(X)
+\end{aligned}
+$$
+
+이 이차식은 $b=\mathrm{Cov}(X,Y)/\mathrm{Var}(X)$ 에서 가장 작고, 그 값은 다음과 같다.
+
+$$
+\begin{aligned}
+\mathrm{Var}(Y)-\frac{\mathrm{Cov}(X,Y)^2}{\mathrm{Var}(X)}&=\mathrm{Var}(Y)(1-\rho^2)
+\end{aligned}
+$$
+
+오차 $Y-a-bX$ 와 $X$ 의 공분산은 $\mathrm{Cov}(X,Y)-b\thinspace\mathrm{Var}(X)=0$ 이어서 무상관이다. 내적으로 보면 오차가 $X$ 와 직교하도록 계수를 고른 것이고, $\rho^2$ 은 $Y$ 의 분산 가운데 $X$ 의 일차함수로 설명되는 비율이다.
 
 ## 표본 공분산
 
@@ -109,6 +142,16 @@ s_{xy}=\frac1{n-1}\sum_{i=1}^n(x_i-\bar x)(y_i-\bar y)
 $$
 
 를 표본 공분산(sample covariance)이라 한다. 관측이 독립 동일분포이면 $\mathbb E s_{xy}=\mathrm{Cov}(X,Y)$ 다. $n$ 대신 $n-1$ 로 나누는 것은 $\bar x$ 와 $\bar y$ 를 추정하면서 잃는 자유도 하나를 메우기 위해서다.
+
+합을 펼치면 $\sum_i(x_i-\bar x)(y_i-\bar y)=\sum_ix_iy_i-n\bar x\bar y$ 이다. $\bar x\bar y=n^{-2}\sum_{i,j}x_iy_j$ 의 $n^2$ 항 가운데 $i=j$ 인 $n$ 항은 기댓값이 $\mathbb E\lbrack XY\rbrack$ 이고, 나머지는 독립이어서 $\mathbb E X\thinspace\mathbb E Y$ 다.
+
+$$
+\begin{aligned}
+\mathbb E\Bigl\lbrack\sum_i(x_i-\bar x)(y_i-\bar y)\Bigr\rbrack&=n\mathbb E\lbrack XY\rbrack-\mathbb E\lbrack XY\rbrack\cr
+&\quad-(n-1)\mathbb E X\thinspace\mathbb E Y\cr
+&=(n-1)\mathrm{Cov}(X,Y)
+\end{aligned}
+$$
 
 # 활용
 

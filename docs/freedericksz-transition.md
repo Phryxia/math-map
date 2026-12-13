@@ -10,19 +10,32 @@
 
 ![두 판 사이의 막대 모양 분자들. 왼쪽은 모두 가로로 누워 있고, 오른쪽은 판 근처는 거의 눕고 가운데로 갈수록 세워져 있다. 두 그림 모두 오른쪽에 위로 향한 전기장 화살표 E 가 있다](figures/freedericksz-transition-cell.svg)
 
-높이 $z$ 에서 분자가 판과 이루는 각을 $\theta(z)$ 로 두고, 판에 붙잡힌 조건 $\theta(0)=\theta(d)=0$ 을 만족하는 작은 기울기 $\theta(z)=a\sin(\pi z/d)$ 를 시험한다. 분자 방향이 높이에 따라 바뀌면 펼침의 탄성 에너지가 들고, 단위 넓이당 그 양은 다음이다.
+높이 $z$ 에서 분자가 판과 이루는 각을 $\theta(z)$ 로 두고, 판에 붙잡힌 조건 $\theta(0)=\theta(d)=0$ 을 만족하는 작은 기울기 $\theta(z)=a\sin(\pi z/d)$ 를 시험한다. 분자 방향이 높이에 따라 바뀌면 펼침의 탄성 에너지가 든다. $\theta'=a(\pi/d)\cos(\pi z/d)$ 이고 $\int_0^d\cos^2(\pi z/d)\thinspace dz=d/2$ 이므로 단위 넓이당 그 양은 다음이다.
 
 $$
-\int\_0^d\frac12 K\_1\theta'^2dz=\frac{a^2d}{4}K\_1\Bigl(\frac{\pi}{d}\Bigr)^2
+\begin{aligned}
+\int\_0^d\frac12 K\_1\theta'^2dz&=\frac12K\_1a^2\Bigl(\frac{\pi}{d}\Bigr)^2\cdot\frac d2\cr
+&=\frac{a^2d}{4}K\_1\Bigl(\frac{\pi}{d}\Bigr)^2
+\end{aligned}
 $$
 
-분자가 전기장 쪽으로 기울면 전기 에너지가 $\frac{a^2d}{4}\varepsilon\_0\Delta\varepsilon E^2$ 만큼 준다.
+분자가 전기장 쪽으로 기울면 전기 에너지가 $\frac12\varepsilon\_0\Delta\varepsilon E^2\int\_0^d\sin^2\theta\thinspace dz$ 만큼 준다. 작은 $a$ 에서 $\sin^2\theta\approx\theta^2$ 이고 $\int_0^d\sin^2(\pi z/d)\thinspace dz=d/2$ 이므로 이 양은 $\frac{a^2d}{4}\varepsilon\_0\Delta\varepsilon E^2$ 이다.
 
-두 양을 비교하면 $K\_1(\pi/d)^2\gt\varepsilon\_0\Delta\varepsilon E^2$ 일 때 어떤 작은 기울기도 에너지를 늘리므로 분자는 눕힌 채로 있다. 반대 부등식이면 작은 기울기가 에너지를 줄이므로 분자가 기운다. 두 경우의 경계가 문턱이다.
+두 양에서 공통인 $a^2d/4$ 를 빼고 비교하면 $K\_1(\pi/d)^2\gt\varepsilon\_0\Delta\varepsilon E^2$ 일 때 어떤 작은 기울기도 에너지를 늘리므로 분자는 눕힌 채로 있다. 반대 부등식이면 작은 기울기가 에너지를 줄이므로 분자가 기운다. 두 경우의 경계가 문턱이다.
 
 # 정의
 
-판 사이 $0\lt z\lt d$ 의 방향장을 $n=(\cos\theta(z),0,\sin\theta(z))$, 전기장을 $E=(0,0,E)$ 로 둔다. $\Delta\varepsilon\gt 0$ 은 분자 방향과 그에 수직인 방향의 유전율 차이고, $\varepsilon\_0$ 은 진공의 유전율이다. Oseen–Frank 에너지에 전기 에너지 $-\frac12\varepsilon\_0\Delta\varepsilon(n\cdot E)^2$ 을 더하면 단위 넓이당 에너지는 다음이다.
+판 사이 $0\lt z\lt d$ 의 방향장을 $n=(\cos\theta(z),0,\sin\theta(z))$, 전기장을 $E=(0,0,E)$ 로 둔다. $\Delta\varepsilon\gt 0$ 은 분자 방향과 그에 수직인 방향의 유전율 차이고, $\varepsilon\_0$ 은 진공의 유전율이다. $n$ 이 $z$ 에만 의존하므로 Oseen–Frank 에너지의 세 양은 다음과 같다.
+
+$$
+\begin{aligned}
+\mathrm{div}\thinspace n&=\partial\_z\sin\theta=\cos\theta\thinspace\theta'\cr
+\mathrm{curl}\thinspace n&=(-\partial\_zn\_2,\thinspace\partial\_zn\_1,\thinspace 0)=(0,\thinspace -\sin\theta\thinspace\theta',\thinspace 0)\cr
+n\times\mathrm{curl}\thinspace n&=\sin\theta\thinspace\theta'(\sin\theta,\thinspace 0,\thinspace -\cos\theta)
+\end{aligned}
+$$
+
+그래서 $n\cdot\mathrm{curl}\thinspace n=0$ 이어서 비틀림은 없고, 굽힘 항은 $\sin^2\theta\thinspace\theta'^2$ 이다. 전기 에너지 $-\frac12\varepsilon\_0\Delta\varepsilon(n\cdot E)^2$ 에서 $n\cdot E=E\sin\theta$ 이다. 이것을 더하면 단위 넓이당 에너지는 다음이다.
 
 $$
 F\lbrack\theta\rbrack=\frac12\int\_0^d\Bigl((K\_1\cos^2\theta+K\_3\sin^2\theta)\theta'^2-\varepsilon\_0\Delta\varepsilon E^2\sin^2\theta\Bigr)dz
@@ -34,7 +47,7 @@ $$
 E\_c=\frac{\pi}{d}\sqrt{\frac{K\_1}{\varepsilon\_0\Delta\varepsilon}}
 $$
 
-직관 절의 비교에서 두 양이 같아지는 $E$ 가 $E\_c$ 다.
+직관 절의 비교에서 두 양이 같아지는 $E$ 가 $E\_c$ 다. $K\_1(\pi/d)^2=\varepsilon\_0\Delta\varepsilon E^2$ 을 $E$ 에 대해 풀면 위 식이 된다.
 
 # 성질
 
@@ -46,7 +59,16 @@ $$
 \int\_0^d\theta'^2dz\ge\Bigl(\frac{\pi}{d}\Bigr)^2\int\_0^d\theta^2dz
 $$
 
-등호는 $\theta=a\sin(\pi z/d)$ 일 때이고, 직관 절의 시험 함수가 가장 위험한 기울기다. $K\_3\lt K\_1$ 이면 $\theta\equiv 0$ 에서의 2 차 변분이 같은 부등식으로 양수이므로 $\theta\equiv 0$ 은 국소 최소점이다.
+두 부등식으로 피적분 함수를 줄인 뒤 Wirtinger 부등식을 쓰면 다음 사슬이 된다.
+
+$$
+\begin{aligned}
+2F\lbrack\theta\rbrack&\ge\int\_0^d\bigl(K\_1\theta'^2-\varepsilon\_0\Delta\varepsilon E^2\theta^2\bigr)dz\cr
+&\ge\Bigl(K\_1\frac{\pi^2}{d^2}-\varepsilon\_0\Delta\varepsilon E^2\Bigr)\int\_0^d\theta^2dz
+\end{aligned}
+$$
+
+$E\lt E\_c$ 이면 괄호가 양수이므로 $F\lbrack\theta\rbrack\ge 0=F\lbrack 0\rbrack$ 이다. 등호는 $\theta=a\sin(\pi z/d)$ 일 때이고, 직관 절의 시험 함수가 가장 위험한 기울기다. $K\_3\lt K\_1$ 이면 $\theta\equiv 0$ 에서의 2 차 변분이 같은 부등식으로 양수이므로 $\theta\equiv 0$ 은 국소 최소점이다.
 
 ## 문턱 위의 분기
 

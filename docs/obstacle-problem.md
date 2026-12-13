@@ -8,7 +8,16 @@
 
 구간 $(-1,1)$ 에서 $u(-1)=u(1)=0$ 인 줄의 에너지 $\frac12\int u'^2\thinspace dx$ 를 가장 작게 하면 [Dirichlet 원리](dirichlet-principle.md)에 따라 $u''=0$ 인 직선 $u=0$ 이 나온다. 이제 받침 $\psi(x)=\frac34-x^2$ 을 두고 $u\ge\psi$ 를 요구한다. $u=0$ 은 $x=0$ 에서 $\psi(0)=\frac34$ 보다 낮으므로 쓸 수 없다.
 
-줄은 받침에 닿지 않는 곳에서는 여전히 직선이다. 직선이 받침과 만나는 점에서 꺾이면 꺾인 모서리를 깎아 에너지를 줄일 수 있으므로, 직선은 받침에 접해야 한다. $(1,0)$ 을 지나 $\psi$ 에 $x=a$ 에서 접하는 직선은 $\psi(a)+\psi'(a)(1-a)=0$, 곧 $a^2-2a+\frac34=0$ 에서 $a=\frac12$ 다. 따라서
+줄은 받침에 닿지 않는 곳에서는 여전히 직선이다. 직선이 받침과 만나는 점에서 꺾이면 꺾인 모서리를 깎아 에너지를 줄일 수 있으므로, 직선은 받침에 접해야 한다. $x=a$ 에서 $\psi$ 에 접하는 직선은 $y=\psi(a)+\psi'(a)(x-a)$ 이고, 이것이 $(1,0)$ 을 지나야 한다. $\psi'(a)=-2a$ 를 넣어 정리하면 다음이다.
+
+$$
+\begin{aligned}
+0&=\tfrac34-a^2-2a(1-a)\cr
+&=a^2-2a+\tfrac34
+\end{aligned}
+$$
+
+근은 $a=\frac12$ 와 $a=\frac32$ 인데, $\frac32$ 는 구간 밖이므로 $a=\frac12$ 다. 이때 접점의 높이는 $\psi(\frac12)=\frac12$, 기울기는 $-1$ 이어서 접선은 $1-x$ 다. 따라서
 
 $$
 u(x)=\begin{cases}\frac34-x^2 & \vert x\vert\le\frac12\cr 1-\vert x\vert & \frac12\le\vert x\vert\le 1\end{cases}
@@ -48,7 +57,16 @@ $$
 \int\_\Omega\nabla u\cdot\nabla(v-u)\thinspace dx\ge 0
 $$
 
-인 것은 동치다. 이 꼴의 조건을 **변분 부등식(variational inequality)** 이라 한다. $v=u+t(w-u)$ 는 $0\le t\le 1$ 에서 $K$ 에 있으므로, $E(u+t(w-u))$ 가 $t=0$ 에서 최소라는 조건의 $t$ 에 대한 미분이 이 부등식이다. [Lax–Milgram 정리](lax-milgram.md)를 닫힌 볼록집합으로 넓힌 [Lions–Stampacchia 정리](lions-stampacchia.md)가 같은 존재와 유일성을 준다.[^1]
+인 것은 동치다. 이 꼴의 조건을 **변분 부등식(variational inequality)** 이라 한다. $w\in K$ 이면 $u+t(w-u)$ 는 $0\le t\le 1$ 에서 두 함수의 볼록결합이므로 $K$ 에 있다. 기울기의 제곱을 전개하면 이 선분 위의 에너지는 $t$ 의 이차식이다.
+
+$$
+\begin{aligned}
+E(u+t(w-u))&=E(u)+t\int_\Omega\nabla u\cdot\nabla(w-u)\thinspace dx\cr
+&\quad+t^2E(w-u)
+\end{aligned}
+$$
+
+$u$ 가 최소이면 이 이차식이 $\lbrack 0,1\rbrack$ 에서 $t=0$ 일 때 가장 작으므로 일차 계수가 $0$ 이상이고, 이것이 변분 부등식이다. 거꾸로 일차 계수가 $0$ 이상이면 $t=1$ 에서 $E(w)\ge E(u)$ 다. [Lax–Milgram 정리](lax-milgram.md)를 닫힌 볼록집합으로 넓힌 [Lions–Stampacchia 정리](lions-stampacchia.md)가 같은 존재와 유일성을 준다.[^1]
 
 ## 상보성 조건
 
@@ -58,7 +76,7 @@ $$
 u\ge\psi,\qquad -\Delta u\ge 0,\qquad (u-\psi)\thinspace\Delta u=0
 $$
 
-을 만족하고, 이것을 한 식으로 $\min(-\Delta u,\thinspace u-\psi)=0$ 이라 쓴다. 변분 부등식에 $v=u+\varphi$, $\varphi\ge 0$ 을 넣으면 $-\Delta u\ge 0$ 이 나온다. $\lbrace u\gt\psi\rbrace$ 의 콤팩트 부분집합에 받침을 둔 $\varphi$ 는 부호와 상관없이 작은 배수로 넣을 수 있으므로 그 집합에서 $\Delta u=0$ 이다.
+을 만족하고, 이것을 한 식으로 $\min(-\Delta u,\thinspace u-\psi)=0$ 이라 쓴다. 변분 부등식에 $v=u+\varphi$ 를 넣는다. $\varphi$ 는 $\Omega$ 안에 받침을 둔 매끄러운 함수이고 $\varphi\ge 0$ 이어서 $v\in K$ 다. 그러면 $\int\nabla u\cdot\nabla\varphi\ge 0$ 이고, 분포의 뜻에서 이것은 $\langle -\Delta u,\varphi\rangle\ge 0$ 이므로 $-\Delta u\ge 0$ 이 나온다. $\lbrace u\gt\psi\rbrace$ 의 콤팩트 부분집합에 받침을 둔 $\varphi$ 는 부호와 상관없이 작은 배수로 넣을 수 있으므로 그 집합에서 $\Delta u=0$ 이다.
 
 ## 가장 작은 위 조화함수
 

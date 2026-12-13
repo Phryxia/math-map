@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (326/333). 다음 문서: 327 mumford-shah-functional. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 끝 (333/333). 333개 모두 고쳤다(12-13 10:23 KST). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -334,6 +334,13 @@
 | morrey-quasiconvexity | 2차 행렬식 전개의 블록 식, 선형 항의 적분이 0 인 까닭, 발산 꼴의 확인, 톱니 함수의 평균과 계수 1 볼록성의 연결, Bolza 포락의 까닭을 적었다 |
 | mullins-sekerka-problem | 공 대칭 조화함수의 확인, 흐름 맞춤으로 얻는 속도식, 예의 계산, 부피 보존과 넓이 감소의 Green 공식, 평평한 경계 섭동의 계산을 적었다 |
 | lifshitz-slyozov-wagner-theory | 속도식의 상수 정리, 부피 보존에서 평균 반지름, 예의 속도 계산, 부피 미분의 부분적분, 자기 닮은 해의 x 식 유도와 접점 조건 풀이, 개수 감소의 까닭을 적었다 |
+| mumford-shah-functional | 경계 없는 해의 꼴과 각 절반의 비용, 문턱 h² > 2β/√α 풀이, Ambrosio–Tortorelli 전이층 비용을 산술기하 부등식으로 1 까지 적었다 |
+| obstacle-problem | 접선 방정식과 근 하나를 버리는 까닭, 변분부등식의 이차 전개와 역방향, 상보 조건의 부호를 적었다 |
+| schoen-uhlenbeck-theorem | 호모토피 u(ty), 에너지 적분 8πr, 매끄러운 점에서 밀도가 0 으로 가는 까닭, 평면 방사 사상의 로그 에너지를 적었다 |
+| oseen-frank-energy | 펼침, 굽힘, 비틀림 장의 div 와 curl 계산, 점 결함 적분 두 개, qd = π/2 의 까닭을 적었다 |
+| freedericksz-transition | 시험함수 적분, 전기 항의 근사, n 의 div 와 curl, 임계장 풀이, 안정성 부등식 사슬을 적었다 |
+| signorini-problem | 내부 방정식의 유도, Green 공식으로 경계 적분만 남기는 단계, C^(1,1/2) 예의 주가지 확인과 접촉 집합을 적었다 |
+| young-measures | 톱니 함수의 구간과 적분 상한, 최소점이 없는 까닭, 구간 평균 식과 계단함수 조밀성을 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

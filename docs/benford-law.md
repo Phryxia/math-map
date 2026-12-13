@@ -26,7 +26,7 @@ $$
 S(x)=10^{\lbrace\log_{10}x\rbrace}
 $$
 
-$\lbrace y\rbrace$ 는 $y$ 의 소수 부분이다. $x$ 의 첫 자리 숫자는 $D_1(x)=\lfloor S(x)\rfloor$ 이다. $S(2^{10})=S(1024)=1.024$ 이고 $D_1(1024)=1$ 이다.
+$\lbrace y\rbrace$ 는 $y$ 의 소수 부분이다. $\log_{10}x=k+\log_{10}s$ 이고 $0\le\log_{10}s\lt 1$ 이므로 $k$ 는 $\log_{10}x$ 의 정수 부분, $\log_{10}s$ 는 소수 부분이다. $x$ 의 첫 자리 숫자는 $D_1(x)=\lfloor S(x)\rfloor$ 이다. $S(2^{10})=S(1024)=1.024$ 이고 $D_1(1024)=1$ 이다.
 
 ## Benford 확률변수와 Benford 수열
 
@@ -36,7 +36,7 @@ $$
 \Pr\lbrack S(X)\le t\rbrack=\log_{10}t
 $$
 
-를 만족하면 $X$ 가 **Benford 분포(Benford distribution)** 를 따른다고 한다. 이것은 $\lbrace\log_{10}X\rbrace$ 가 $\lbrack 0,1)$ 의 [균등분포](uniform-distribution.md)를 따르는 것과 같다.
+를 만족하면 $X$ 가 **Benford 분포(Benford distribution)** 를 따른다고 한다. 이것은 $\lbrace\log_{10}X\rbrace$ 가 $\lbrack 0,1)$ 의 [균등분포](uniform-distribution.md)를 따르는 것과 같다. $u=\log_{10}t$ 로 두면 $S(X)\le t$ 는 $\lbrace\log_{10}X\rbrace\le u$ 와 같으므로, 조건은 모든 $0\le u\lt 1$ 에서 $\Pr\lbrack\lbrace\log_{10}X\rbrace\le u\rbrack=u$ 라는 것이 된다.
 
 양수의 수열 $(x_n)$ 이 모든 $1\le t\lt 10$ 에서
 
@@ -48,7 +48,7 @@ $$
 
 ## 첫 자리 법칙
 
-$t=d$ 와 $t=d+1$ 의 차를 취하면 첫 자리의 분포가 나온다.
+첫 자리가 $d$ 인 것은 $d\le S(X)\lt d+1$ 인 것이므로, $t=d+1$ 과 $t=d$ 에서의 값의 차 $\log_{10}(d+1)-\log_{10}d$ 를 취하면 첫 자리의 분포가 나온다. $d=9$ 에서는 $t=10$ 대신 $\Pr\lbrack S(X)\lt 10\rbrack=1=\log_{10}10$ 을 쓴다.
 
 $$
 \Pr\lbrack D_1(X)=d\rbrack=\log_{10}\left(1+\frac1d\right),\qquad d=1,\dots,9
@@ -78,11 +78,11 @@ $d=0$ 에서 $0.1197$, $d=9$ 에서 $0.0850$ 이다. 뒤 자리로 갈수록 분
 
 $a\gt 0$ 일 때 $(a^n)$ 이 Benford 수열인 것은 $\log_{10}a$ 가 무리수인 것과 동치다. $\log_{10}a=p/q$ 가 유리수이면 $\lbrace n\log_{10}a\rbrace$ 는 많아야 $q$ 개의 값만 되풀이하므로 등분포가 아니다. 무리수이면 등분포의 Weyl 판정법에서 직관 절의 계산이 그대로 된다.
 
-[Fibonacci 수](fibonacci-numbers.md) $F_n$ 은 $F_n=(\varphi^n-(-\varphi)^{-n})/\sqrt5$ 이므로 $\log_{10}F_n=n\log_{10}\varphi-\log_{10}\sqrt5+o(1)$ 이다. $\log_{10}\varphi$ 가 무리수이므로 $(F_n)$ 도 Benford 수열이다.
+[Fibonacci 수](fibonacci-numbers.md) $F_n$ 은 $F_n=(\varphi^n-(-\varphi)^{-n})/\sqrt5$ 이다. 괄호에서 $\varphi^n$ 을 묶어 내면 남는 인수 $1-(-1)^n\varphi^{-2n}$ 이 $1$ 로 가므로 $\log_{10}F_n=n\log_{10}\varphi-\log_{10}\sqrt5+o(1)$ 이다. 상수를 더하거나 $0$ 으로 가는 양을 더해도 법 $1$ 의 등분포는 그대로이고, $\log_{10}\varphi$ 가 무리수이므로 $(F_n)$ 도 Benford 수열이다.
 
 ## 자연수열
 
-수열 $1,2,3,\dots$ 은 Benford 수열이 아니고, 첫 자리가 $1$ 인 비율이 수렴하지도 않는다. $N=1999$ 까지에는 첫 자리가 $1$ 인 수가 $1$, $10$ 부터 $19$, $100$ 부터 $199$, $1000$ 부터 $1999$ 까지의 $1111$ 개라 비율이 $0.556$ 이고, $N=9999$ 까지에는 같은 $1111$ 개라 비율이 $1/9$ 이다. $N$ 이 커지면 이 비율의 상극한은 $5/9$, 하극한은 $1/9$ 이다.
+수열 $1,2,3,\dots$ 은 Benford 수열이 아니고, 첫 자리가 $1$ 인 비율이 수렴하지도 않는다. $N=1999$ 까지에는 첫 자리가 $1$ 인 수가 $1$, $10$ 부터 $19$, $100$ 부터 $199$, $1000$ 부터 $1999$ 까지의 $1111$ 개라 비율이 $0.556$ 이고, $N=9999$ 까지에는 같은 $1111$ 개라 비율이 $1/9$ 이다. $N$ 이 커지면 이 비율의 상극한은 $5/9$, 하극한은 $1/9$ 이다. 첫 자리가 $1$ 인 수의 개수는 $N=2\cdot 10^k-1$ 에서 가장 앞서고 $N=10^{k+1}-1$ 에서 가장 뒤진다. 두 경우 모두 그 개수가 $10^0$ 부터 $10^k$ 까지의 합인 $(10^{k+1}-1)/9$ 이므로, 비율은 각각 $10/(9\cdot 2)=5/9$ 와 $1/9$ 로 간다.
 
 각 $n$ 에 무게 $1/n$ 을 주는 로그 밀도(logarithmic density)로 세면 첫 자리가 $1$ 인 비율이 $\log_{10}2$ 로 수렴한다.
 
@@ -90,7 +90,7 @@ $$
 \lim_{N\to\infty}\frac{1}{\ln N}\sum_{n\le N,\thinspace D_1(n)=1}\frac1n=\log_{10}2
 $$
 
-$\lbrack 10^k,2\cdot 10^k)$ 의 정수에서 $1/n$ 을 더하면 $\ln 2$ 에 가깝고, $\lbrack 10^k,10^{k+1})$ 에서 더하면 $\ln 10$ 에 가까워 그 비가 $\log_{10}2$ 다.
+$\lbrack 10^k,2\cdot 10^k)$ 의 정수에서 $1/n$ 을 더하면 $\int_{10^k}^{2\cdot 10^k}dx/x=\ln 2$ 에 가깝고, $\lbrack 10^k,10^{k+1})$ 에서 더하면 $\ln 10$ 에 가까워 그 비가 $\ln 2/\ln 10=\log_{10}2$ 다.
 
 ## 척도 불변성
 
@@ -102,7 +102,16 @@ $\lbrack 10^k,2\cdot 10^k)$ 의 정수에서 $1/n$ 을 더하면 $\ln 2$ 에 가
 
 $Y_1,Y_2,\dots$ 가 독립이고 같은 분포를 따르는 양의 확률변수라 하자. $\log_{10}Y_1$ 이 어떤 $c$ 와 정수 $k\ne 0$ 에 대해 $c+\frac1k\mathbb Z$ 에 확률 $1$ 로 놓이지 않으면, 곱 $X_n=Y_1\cdots Y_n$ 의 유효숫자 분포는 $n\to\infty$ 에서 Benford 분포로 수렴한다.
 
-증명의 요지는 [특성함수](characteristic-functions.md)다. $\varphi(k)=\mathbb E\lbrack e^{2\pi ik\log_{10}Y_1}\rbrack$ 로 두면 $\lbrace\log_{10}X_n\rbrace$ 의 $k$ 번째 Fourier 계수는 $\varphi(k)^n$ 이다. 가정에서 $k\ne 0$ 이면 $\lvert\varphi(k)\rvert\lt 1$ 이므로 이 계수가 $0$ 으로 가고, $\lbrack 0,1)$ 위 분포는 Fourier 계수로 정해지므로 극한이 균등분포다.
+증명의 요지는 [특성함수](characteristic-functions.md)다. $\varphi(k)=\mathbb E\lbrack e^{2\pi ik\log_{10}Y_1}\rbrack$ 로 두면 $\lbrace\log_{10}X_n\rbrace$ 의 $k$ 번째 Fourier 계수는 $\varphi(k)^n$ 이다. $k$ 가 정수여서 지수함수 안에서는 소수 부분을 떼도 값이 같고, $\log_{10}X_n=\sum_i\log_{10}Y_i$ 이므로 독립성으로 기댓값이 곱으로 나뉜다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack e^{2\pi ik\log_{10}X_n}\rbrack&=\prod_{i=1}^n\mathbb E\lbrack e^{2\pi ik\log_{10}Y_i}\rbrack\cr
+&=\varphi(k)^n
+\end{aligned}
+$$
+
+가정에서 $k\ne 0$ 이면 $\lvert\varphi(k)\rvert\lt 1$ 이므로 이 계수가 $0$ 으로 가고, $\lbrack 0,1)$ 위 분포는 Fourier 계수로 정해지므로 극한이 균등분포다.
 
 ## 로그정규분포
 
@@ -112,7 +121,7 @@ $$
 \left\lvert\mathbb E\lbrack e^{2\pi ik\log_{10}X}\rbrack\right\rvert=e^{-2\pi^2k^2\sigma^2}
 $$
 
-$\sigma=1$, 곧 값이 십진 한 자릿수 정도 퍼지면 $k=1$ 에서 이 값이 $2.7\times 10^{-9}$ 이다. 그래서 여러 자릿수에 걸쳐 퍼진 로그정규분포의 첫 자리는 Benford 법칙과 거의 같은 비율로 나오고, 퍼짐이 작으면 어긋난다.
+평균 $m$, 분산 $\sigma^2$ 인 정규분포 $Z$ 의 특성함수는 $\mathbb E\lbrack e^{i\theta Z}\rbrack=e^{i\theta m-\theta^2\sigma^2/2}$ 이고, $\theta=2\pi k$ 를 넣어 절댓값을 취하면 위 식이다. $\sigma=1$, 곧 값이 십진 한 자릿수 정도 퍼지면 지수가 $-2\pi^2\approx -19.7$ 이어서 $k=1$ 에서 이 값이 $2.7\times 10^{-9}$ 이다. 그래서 여러 자릿수에 걸쳐 퍼진 로그정규분포의 첫 자리는 Benford 법칙과 거의 같은 비율로 나오고, 퍼짐이 작으면 어긋난다.
 
 ## 역사
 
