@@ -40,7 +40,16 @@ $$
 
 $k=0$ 인 항은 빈 합 $0$ 이다. 증분을 거꾸로 세어도 분포가 같으므로 $W_{n+1}$ 은 $\max_{0\le k\le n}X_k$ 와 분포가 같다.
 
-증명의 요지. $W_{n+1}=\max(0,\thinspace U_n+W_n)$ 에 $W_n$ 의 같은 꼴을 넣고 $\max$ 를 밖으로 꺼내는 것을 $n$ 번 되풀이한다. 직관 절의 넷째 손님에서 $\max(0,\thinspace 2,\thinspace 2-4,\thinspace 2-4+2)=2$ 다.
+증명의 요지. $W_{n+1}=\max(0,\thinspace U_n+W_n)$ 에 $W_n$ 의 같은 꼴을 넣는다. $U_n+\max(0,x)=\max(U_n,\thinspace U_n+x)$ 이므로 $\max$ 를 밖으로 꺼낼 수 있다. 한 번 넣으면 다음이 된다.
+
+$$
+\begin{aligned}
+W_{n+1}&=\max\bigl(0,\thinspace U_n+\max(0,\thinspace U_{n-1}+W_{n-1})\bigr)\cr
+&=\max\bigl(0,\thinspace U_n,\thinspace U_n+U_{n-1}+W_{n-1}\bigr)
+\end{aligned}
+$$
+
+이것을 $W_1=0$ 에 닿을 때까지 $n$ 번 되풀이한다. 직관 절의 넷째 손님에서 $U_3=2$, $U_2=-4$, $U_1=2$ 이므로 $\max(0,\thinspace 2,\thinspace 2-4,\thinspace 2-4+2)=2$ 이고, 점화식으로 구한 값과 같다.
 
 ## 안정 조건
 
@@ -60,9 +69,24 @@ $$
 \Pr[W\gt u]\le e^{-Ru}
 $$
 
-증명의 요지. $e^{RX_k}$ 는 평균이 $1$ 인 [Martingale](martingales.md) 이다. 걷기가 처음 $u$ 를 넘는 시각에서 선택적 정지 정리를 쓰면, 그때까지 $e^{RX}\ge e^{Ru}$ 이므로 넘을 확률이 $e^{-Ru}$ 이하다.
+증명의 요지. 증분이 독립이고 $\mathbb E[e^{RU}]=1$ 이므로 $e^{RX_k}$ 는 평균이 $1$ 인 [Martingale](martingales.md) 이다. 걷기가 처음 $u$ 를 넘는 시각을 $\tau$ 라 한다. 유한한 $n$ 에서 끊은 정지시간 $\min(\tau,n)$ 에 선택적 정지 정리를 쓰고, $\tau\le n$ 이면 $e^{RX_\tau}\gt e^{Ru}$ 인 것만 남긴다.
 
-M/M/1 에서 $\mathbb E[e^{RU}]=\frac{\mu}{\mu-R}\cdot\frac{\lambda}{\lambda+R}$ 이고, 이것이 $1$ 인 양의 근은 $R=\mu-\lambda$ 다. 실제 꼬리는 $\Pr[W\gt u]=\rho\thinspace e^{-(\mu-\lambda)u}$ 이므로 지수가 맞고 앞의 상수만 $\rho$ 로 작다.
+$$
+\begin{aligned}
+1&=\mathbb E\bigl[e^{RX_{\min(\tau,n)}}\bigr]\cr
+&\ge e^{Ru}\Pr[\tau\le n]
+\end{aligned}
+$$
+
+$n\to\infty$ 로 보내면 $\Pr[W\gt u]=\Pr[\tau\lt\infty]\le e^{-Ru}$ 다.
+
+M/M/1 에서는 서비스가 세기 $\mu$, 도착 간격이 세기 $\lambda$ 의 지수분포이고 둘이 독립이다. $U=S-A$ 이므로 두 적률생성함수를 곱한다.
+
+$$
+\mathbb E[e^{RU}]=\mathbb E[e^{RS}]\thinspace\mathbb E[e^{-RA}]=\frac{\mu}{\mu-R}\cdot\frac{\lambda}{\lambda+R}
+$$
+
+이것이 $1$ 이라는 식은 $\mu\lambda=(\mu-R)(\lambda+R)$ 이고, 전개하면 $R(\mu-\lambda-R)=0$ 이다. 양의 근은 $R=\mu-\lambda$ 다. 실제 꼬리는 $\Pr[W\gt u]=\rho\thinspace e^{-(\mu-\lambda)u}$ 이므로 지수가 맞고 앞의 상수만 $\rho$ 로 작다.
 
 ## 파산 확률과의 쌍대
 
@@ -75,6 +99,8 @@ $\Pr[W\gt u]=\Pr[\sup_k X_k\gt u]$ 는 걷기가 언젠가 $u$ 를 넘을 확률
 $$
 \mathbb E[W]\le\frac{\lambda\thinspace(\sigma_A^2+\sigma_S^2)}{2(1-\rho)}
 $$
+
+M/M/1 의 카페($\lambda=10$, $\mu=12$, 단위 시간)에 넣어 본다. $\sigma_A^2=1/100$, $\sigma_S^2=1/144$, $1-\rho=1/6$ 이므로 상한은 $10\cdot(1/100+1/144)\cdot 3\approx0.51$ 시간이다. 실제 평균 대기 $5/12\approx0.42$ 시간보다 조금 크다.
 
 $\rho\to 1$ 에서 상한과 실제 평균의 비가 $1$ 로 가고, $W$ 를 평균으로 나눈 값이 평균 $1$ 의 [지수분포](exponential-distribution.md)로 간다[^3]. 붐비는 창구의 평균 대기는 이용률과 두 분산만으로 정해진다.
 

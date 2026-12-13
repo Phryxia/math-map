@@ -23,29 +23,47 @@
 $T_1, T_2, \dots$ 가 독립이고 같은 분포 $F$ 를 따르는 양의 [확률변수](random-variables.md)이고 $\Pr[T_1=0]\lt 1$ 이라 하자. $T_k$ 를 **도착 간격(interarrival time)** 이라 한다. 교체 시각과 계수과정을 다음으로 정의한다.
 
 $$
-S_0=0,\qquad S_n=T_1+\dots+T_n,\qquad N_t=\max\lbrace n\ge 0: S_n\le t\rbrace
+\begin{aligned}
+S_0&=0,\qquad S_n=T_1+\dots+T_n\cr
+N_t&=\max\lbrace n\ge 0: S_n\le t\rbrace
+\end{aligned}
 $$
 
-$(N_t)\_{t\ge 0}$ 를 **재생 과정** 이라 하고 $S_n$ 을 재생 시각이라 한다. 직관 절의 수명열 $1, 3, 3, 1, 1, 3$ 에서 $S_3=7$ 이고 $N_{10}=5$ 다.
+시각 $t\ge0$ 마다 $N_t$ 를 주는 과정을 **재생 과정** 이라 하고 $S_n$ 을 재생 시각이라 한다. 직관 절의 수명열 $1, 3, 3, 1, 1, 3$ 에서 $S_3=7$ 이고 $N_{10}=5$ 다.
 
 도착 간격이 세기 $\lambda$ 의 [지수분포](exponential-distribution.md)이면 $(N_t)$ 는 [Poisson 과정](poisson-process.md)이다. Poisson 과정은 재생 과정 가운데 간격 분포가 무기억성을 갖는 경우다.
 
 ## 재생 함수
 
-**재생 함수(renewal function)** 는 $m(t)=\mathbb E[N_t]$ 다. 첫 간격 $T_1=s\le t$ 에서 조건을 걸면 과정이 시각 $s$ 에서 새로 시작하므로 다음 **재생 방정식(renewal equation)** 이 나온다.
+**재생 함수(renewal function)** 는 $m(t)=\mathbb E[N_t]$ 다. 첫 간격 $T_1=s$ 로 조건을 건다. $s\gt t$ 이면 $t$ 까지 재생이 없으므로 $N_t=0$ 이다. $s\le t$ 이면 시각 $s$ 의 재생 하나를 세고, 과정이 시각 $s$ 에서 새로 시작하므로 남은 시간 $t-s$ 동안의 재생 수는 평균이 $m(t-s)$ 다. 둘을 $s$ 의 분포로 평균하면 다음 **재생 방정식(renewal equation)** 이 나온다.
 
 $$
-m(t)=F(t)+\int_0^t m(t-s)\thinspace dF(s)
+\begin{aligned}
+m(t)&=\int_0^t\bigl(1+m(t-s)\bigr)\thinspace dF(s)\cr
+&=F(t)+\int_0^t m(t-s)\thinspace dF(s)
+\end{aligned}
 $$
 
-Poisson 과정에서는 $F(t)=1-e^{-\lambda t}$ 이고 $m(t)=\lambda t$ 다. 우변의 적분이 $\lambda t-(1-e^{-\lambda t})$ 이므로 $F(t)$ 를 더하면 $\lambda t$ 가 되어 방정식이 성립한다.
+Poisson 과정에서는 $F(t)=1-e^{-\lambda t}$ 이고 $m(t)=\lambda t$ 다. 우변의 적분은 부분적분으로 계산된다.
+
+$$
+\begin{aligned}
+\int_0^t\lambda(t-s)\thinspace\lambda e^{-\lambda s}\thinspace ds&=\lambda t-1+e^{-\lambda t}\cr
+&=\lambda t-(1-e^{-\lambda t})
+\end{aligned}
+$$
+
+여기에 $F(t)=1-e^{-\lambda t}$ 를 더하면 $\lambda t$ 가 되어 방정식이 성립한다.
 
 ## 나이와 잔여 수명
 
 시각 $t$ 에 켜져 있는 전구에 대해 세 양을 정의한다.
 
 $$
-A_t=t-S_{N_t},\qquad R_t=S_{N_t+1}-t,\qquad L_t=A_t+R_t=T_{N_t+1}
+\begin{aligned}
+A_t&=t-S_{N_t},\qquad R_t=S_{N_t+1}-t\cr
+L_t&=A_t+R_t=T_{N_t+1}
+\end{aligned}
 $$
 
 $A_t$ 를 **나이(age)**, $R_t$ 를 **잔여 수명(residual life)**, $L_t$ 를 시각 $t$ 를 포함하는 간격의 길이라 한다. 수명열 $1, 3, 3, 1, 1, 3$ 에서 $t=5$ 이면 켜진 전구는 시각 $4$ 에 끼운 수명 $3$ 짜리이므로 $A_5=1$, $R_5=2$, $L_5=3$ 이다.
@@ -58,19 +76,27 @@ $A_t$ 를 **나이(age)**, $R_t$ 를 **잔여 수명(residual life)**, $L_t$ 를
 
 정리. 확률 $1$ 로 $N_t/t\to 1/\mu$ 다[^1].
 
-증명의 요지. $S_{N_t}\le t\lt S_{N_t+1}$ 을 $N_t$ 로 나눈다. $t\to\infty$ 에서 $N_t\to\infty$ 이고 큰 수의 강한 법칙으로 $S_n/n\to\mu$ 이므로 양 끝이 모두 $\mu$ 로 간다. 직관 절의 전구에서 극한은 $1/2$ 이다.
+증명의 요지. $N_t$ 의 정의에서 $S_{N_t}\le t\lt S_{N_t+1}$ 이고, 이것을 $N_t$ 로 나눈다.
+
+$$
+\frac{S_{N_t}}{N_t}\le\frac t{N_t}\lt\frac{S_{N_t+1}}{N_t+1}\cdot\frac{N_t+1}{N_t}
+$$
+
+$t\to\infty$ 에서 간격이 모두 유한하므로 $N_t\to\infty$ 이다. 큰 수의 강한 법칙으로 $S_n/n\to\mu$ 이고 $(N_t+1)/N_t\to1$ 이므로 양 끝이 모두 $\mu$ 로 간다. 그래서 $t/N_t\to\mu$ 다. 직관 절의 전구에서 극한은 $1/2$ 이다.
 
 ## 기본 재생 정리
 
 정리. $m(t)/t\to 1/\mu$ 다. 이것을 기본 재생 정리(elementary renewal theorem)라 한다[^1].
 
-거의 확실한 수렴에서 기댓값의 수렴이 바로 나오지 않으므로 증명에 [Wald 항등식](wald-identity.md)을 쓴다. $N_t+1$ 은 [Martingale](martingales.md) 이론의 정지시간(stopping time)이므로 다음이 성립한다.
+거의 확실한 수렴에서 기댓값의 수렴이 바로 나오지 않으므로 증명에 [Wald 항등식](wald-identity.md)을 쓴다. $N_t+1=n$ 이라는 사건은 $S_{n-1}\le t\lt S_n$ 이라 $T_1,\dots,T_n$ 만 보고 정해진다. 그래서 $N_t+1$ 은 [Martingale](martingales.md) 이론의 정지시간(stopping time)이고 다음이 성립한다.
 
 $$
 \mathbb E[S_{N_t+1}]=\mu\thinspace(m(t)+1)
 $$
 
-$S_{N_t+1}\gt t$ 에서 $\liminf m(t)/t\ge 1/\mu$ 가 나온다. 반대쪽은 간격을 상수 $c$ 에서 잘라 $S_{N_t+1}\le t+c$ 로 누른 뒤 $c\to\infty$ 로 보낸다.
+$N_t$ 자체는 정지시간이 아니다. $N_t=n$ 인지 알려면 $T_{n+1}$ 까지 보아야 하기 때문이다.
+
+$S_{N_t+1}\gt t$ 이므로 $\mu(m(t)+1)\gt t$ 이고, 양변을 $\mu t$ 로 나누면 $m(t)/t\gt1/\mu-1/t$ 다. 그래서 $\liminf m(t)/t\ge 1/\mu$ 다. 반대쪽은 간격을 상수 $c$ 에서 잘라 $S_{N_t+1}\le t+c$ 로 누른 뒤 $c\to\infty$ 로 보낸다. 간격을 자르면 재생이 더 자주 일어나므로 잘린 과정의 재생 함수가 원래 것보다 크고, 잘린 과정에서는 $\mu_c(m_c(t)+1)\le t+c$ 라 $\limsup m(t)/t\le1/\mu_c$ 다. $\mu_c=\mathbb E[\min(T_1,c)]\to\mu$ 이다.
 
 ## 재생 보상 정리
 
@@ -80,25 +106,36 @@ $$
 \frac{W(t)}{t}\to\frac{\mathbb E[W_1]}{\mathbb E[T_1]}
 $$
 
-증명은 강한 법칙과 같다. 분자와 분모에 각각 큰 수의 법칙을 쓴다.
+증명은 강한 법칙과 같다. 끝나지 않은 마지막 구간을 빼고 보면 $W(t)$ 는 $W_1+\cdots+W_{N_t}$ 이고, 다음처럼 나뉜다.
+
+$$
+\frac{W(t)}t\approx\frac{W_1+\cdots+W_{N_t}}{N_t}\cdot\frac{N_t}t
+$$
+
+앞 인수는 큰 수의 법칙으로 $\mathbb E[W_1]$ 로, 뒤 인수는 강한 법칙으로 $1/\mu$ 로 간다. 마지막 구간의 몫이 $t$ 로 나누어 사라진다는 것은 $\mathbb E\vert W_1\vert\lt\infty$ 에서 나온다.
 
 ## 검사 역설
 
 정리. $\mathbb E[T_1^2]\lt\infty$ 이면 확률 $1$ 로 다음이 성립한다.
 
 $$
-\frac1t\int_0^t L_s\thinspace ds\to\frac{\mathbb E[T_1^2]}{\mu},\qquad \frac1t\int_0^t R_s\thinspace ds\to\frac{\mathbb E[T_1^2]}{2\mu}
+\begin{aligned}
+\frac1t\int_0^t L_s\thinspace ds&\to\frac{\mathbb E[T_1^2]}{\mu}\cr
+\frac1t\int_0^t R_s\thinspace ds&\to\frac{\mathbb E[T_1^2]}{2\mu}
+\end{aligned}
 $$
 
-증명의 요지. 재생 보상 정리에서 $k$ 번째 구간의 보상을 그 구간 동안 $L_s$ 를 적분한 값 $T_k^2$ 으로 놓는다. $R_s$ 는 구간 안에서 $T_k$ 에서 $0$ 까지 줄어들므로 적분값이 $T_k^2/2$ 다.
+증명의 요지. 재생 보상 정리에서 $k$ 번째 구간의 보상을 그 구간 동안 $L_s$ 를 적분한 값으로 놓는다. 구간 안에서 $L_s$ 는 늘 $T_k$ 이고 구간 길이도 $T_k$ 이므로 그 값은 $T_k^2$ 이다. $R_s$ 는 구간 안에서 $T_k$ 에서 $0$ 까지 일정하게 줄어들므로 적분값이 삼각형 넓이 $T_k^2/2$ 다. 재생 보상 정리의 비에 이 두 보상을 넣으면 위 극한이 나온다.
 
-[Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 $\mathbb E[T_1^2]\ge\mu^2$ 이므로 시간 평균으로 본 간격 길이는 $\mu$ 이상이다. 이 차이를 **검사 역설(inspection paradox)** 이라 한다. 직관 절의 전구에서 $\mathbb E[T_1^2]=5$ 이므로 극한은 $5/2=2.5$ 이고 직관 절의 계산과 같다. Poisson 과정에서는 $\mathbb E[T_1^2]=2/\lambda^2$ 이므로 평균 잔여 대기시간이 $1/\lambda$ 이고, 무기억성과 맞는다.
+[Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 $\mathbb E[T_1^2]\ge\mu^2$ 이므로 시간 평균으로 본 간격 길이는 $\mu$ 이상이다. 이 차이를 **검사 역설(inspection paradox)** 이라 한다. 직관 절의 전구에서 $\mathbb E[T_1^2]=(1+9)/2=5$ 이므로 극한은 $5/2=2.5$ 이고 직관 절의 계산과 같다.
+
+Poisson 과정에서는 $\mathbb E[T_1^2]=2/\lambda^2$ 이므로 평균 잔여 대기시간이 $(2/\lambda^2)/(2/\lambda)=1/\lambda$ 다. 아무 때나 와서 기다린 시간의 평균이 간격 하나의 평균과 같으므로 무기억성과 맞는다.
 
 ## 이산 재생 정리
 
 도착 간격이 정수값이고 값들의 최대공약수가 $1$ 이라 하자. $u_n$ 을 시각 $n$ 이 재생 시각일 확률이라 하면 $n\to\infty$ 에서 $u_n\to 1/\mu$ 다. 이것을 Erdős–Feller–Pollard 정리(Erdős–Feller–Pollard theorem)라 한다[^2].
 
-직관 절의 전구에서 $u_0=1$ 이고, 마지막 간격이 $1$ 인지 $3$ 인지로 나누면 다음 점화식이 나온다.
+직관 절의 전구에서 $u_0=1$ 이다. 시각 $n$ 이 재생 시각이면 그 직전 간격은 $1$ 이거나 $3$ 이고, 각각 확률 $1/2$ 로 시각 $n-1$ 이나 $n-3$ 이 재생 시각이었어야 한다. 그래서 다음 점화식이 나온다.
 
 $$
 u_n=\tfrac12 u_{n-1}+\tfrac12 u_{n-3}\qquad(n\ge 1,\thinspace u_{-1}=u_{-2}=0)
@@ -116,7 +153,13 @@ $$
 Z(t)\to\frac1\mu\int_0^\infty g(s)\thinspace ds
 $$
 
-재생 방정식 꼴로 적히는 양은 이 정리로 극한을 얻는다. $\Pr[R_t\gt x]$ 에 적용하면 잔여 수명의 극한분포가 밀도 $\Pr[T_1\gt x]/\mu$ 를 갖는다.
+재생 방정식 꼴로 적히는 양은 이 정리로 극한을 얻는다. $Z(t)=\Pr[R_t\gt x]$ 로 두고 첫 간격으로 조건을 걸면, $T_1\gt t+x$ 인 경우와 $T_1=s\le t$ 에서 새로 시작하는 경우로 나뉜다.
+
+$$
+Z(t)=\Pr[T_1\gt t+x]+\int_0^tZ(t-s)\thinspace dF(s)
+$$
+
+$g(t)=\Pr[T_1\gt t+x]$ 이므로 극한은 $\frac1\mu\int_x^\infty\Pr[T_1\gt y]\thinspace dy$ 이다. 이것을 $x$ 로 미분해 부호를 바꾸면, 잔여 수명의 극한분포가 밀도 $\Pr[T_1\gt x]/\mu$ 를 갖는다.
 
 # 활용
 
