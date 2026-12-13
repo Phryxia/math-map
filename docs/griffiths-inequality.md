@@ -14,10 +14,16 @@ $$
 \langle\sigma_1\sigma_3\rangle = \tanh a\thinspace\tanh b
 $$
 
-이 값은 $0$ 이상이고 $a$ 와 $b$ 에 대해 각각 증가한다. $b$ 로 미분한 값은 다음과 같이 두 부호 곱 $\sigma_1\sigma_3$ 과 $\sigma_2\sigma_3$ 의 공분산이다.
+이 값은 $0$ 이상이고 $a$ 와 $b$ 에 대해 각각 증가한다. 예를 들어 $a=b=1$ 이면 $\tanh 1\approx0.76$ 이라 $\langle\sigma_1\sigma_3\rangle\approx0.58$ 이고, $b$ 만 $2$ 로 올리면 $\tanh2\approx0.96$ 이라 약 $0.73$ 으로 커진다.
+
+$b$ 로 미분한 값은 두 부호 곱 $\sigma_1\sigma_3$ 과 $\sigma_2\sigma_3$ 의 공분산이다. $\sigma_3^2=1$ 이라 $\sigma_1\sigma_3\cdot\sigma_2\sigma_3=\sigma_1\sigma_2=\tau_1$ 이므로 그 기댓값이 $\tanh a$ 이고, 다음처럼 맞는다.
 
 $$
-\tanh a\thinspace(1 - \tanh^2 b) = \langle\sigma_1\sigma_3\cdot\sigma_2\sigma_3\rangle - \langle\sigma_1\sigma_3\rangle\langle\sigma_2\sigma_3\rangle
+\begin{aligned}
+\frac{d}{db}\tanh a\thinspace\tanh b&=\tanh a\thinspace(1 - \tanh^2 b)\cr
+&=\tanh a-\tanh a\thinspace\tanh b\cdot\tanh b\cr
+&=\langle\sigma_1\sigma_3\cdot\sigma_2\sigma_3\rangle - \langle\sigma_1\sigma_3\rangle\langle\sigma_2\sigma_3\rangle
+\end{aligned}
 $$
 
 순환이 있는 그래프에서는 이런 독립 변수로 바꿀 수 없지만, 도함수가 부호 곱 둘의 공분산이라는 것은 그대로 남는다. Griffiths 부등식은 그 공분산이 음이 아니라는 정리다.
@@ -40,7 +46,16 @@ $Z$ 는 확률의 합을 $1$ 로 만드는 상수이고 $\langle f\rangle$ 은 $
 
 강자성 Ising 측도에서 모든 $A$ 에 대해 $\langle\sigma_A\rangle \ge 0$ 이다[^1].
 
-증명의 요지. $Z\langle\sigma_A\rangle = \sum_\sigma\sigma_A\exp(\sum_B J_B\sigma_B)$ 에서 지수함수를 거듭제곱 급수로 펼치면 $\sigma$ 의 단항식들을 계수 $0$ 이상으로 더한 것이 된다. $\sigma_i^2 = 1$ 이므로 단항식 하나를 모든 $\sigma$ 에 대해 더하면, 모든 $\sigma_i$ 의 지수가 짝수일 때 $2^{\lvert V\rvert}$ 이고 아니면 $0$ 이다. 그래서 합이 $0$ 이상이다.
+증명의 요지. $Z\langle\sigma_A\rangle$ 를 적고 지수함수를 거듭제곱 급수로 펼친다. $J_B$ 가 모두 $0$ 이상이므로 펼친 항의 계수가 모두 $0$ 이상이다.
+
+$$
+\begin{aligned}
+Z\langle\sigma_A\rangle&=\sum_\sigma\sigma_A\exp\Big(\sum_B J_B\sigma_B\Big)\cr
+&=\sum_\sigma\sigma_A\prod_B\sum_{k\ge0}\frac{J_B^k}{k!}\sigma_B^k
+\end{aligned}
+$$
+
+곱을 전개하면 $\sigma$ 의 단항식들을 계수 $0$ 이상으로 더한 것이 된다. $\sigma_i^2 = 1$ 이므로 단항식 하나를 모든 $\sigma$ 에 대해 더하면, 모든 $\sigma_i$ 의 지수가 짝수일 때 $2^{\lvert V\rvert}$ 이고 아니면 $+1$ 과 $-1$ 이 반씩 나와 $0$ 이다. 예를 들어 $\sigma_1$ 하나를 $\sigma_1=\pm1$ 에 대해 더하면 $0$ 이고, $\sigma_1^2$ 을 더하면 $2$ 다. 그래서 합이 $0$ 이상이다.
 
 ## 둘째 Griffiths 부등식
 
@@ -50,17 +65,35 @@ $$
 \langle\sigma_A\sigma_B\rangle \ge \langle\sigma_A\rangle\thinspace\langle\sigma_B\rangle
 $$
 
-증명의 요지. 서로 독립인 두 복사본 $\sigma, \tau$ 를 두면 좌변에서 우변을 뺀 값에 $Z^2$ 을 곱한 것은 다음과 같다.
+증명의 요지. 서로 독립인 두 복사본 $\sigma, \tau$ 를 둔다. $(\sigma_A - \tau_A)(\sigma_B - \tau_B)$ 를 펼치면 네 항이 나오고, 두 복사본의 분포가 같으므로 $\langle\sigma_A\sigma_B\rangle$ 꼴이 두 번, $\langle\sigma_A\rangle\langle\sigma_B\rangle$ 꼴이 두 번 빠진다. 그래서 좌변에서 우변을 뺀 값에 $Z^2$ 을 곱한 것은 다음과 같다.
 
 $$
 \frac{1}{2}\sum_{\sigma, \tau}(\sigma_A - \tau_A)(\sigma_B - \tau_B)\exp\Big(\sum_C J_C(\sigma_C + \tau_C)\Big)
 $$
 
-$t_i = \sigma_i\tau_i$ 로 두면 $\tau_C = \sigma_C t_C$ 이므로 $\sigma_C + \tau_C = \sigma_C(1 + t_C)$, $\sigma_A - \tau_A = \sigma_A(1 - t_A)$ 이다. $t$ 를 고정하면 $1 \pm t_C$ 가 $0$ 이상이므로 피가수는 $\sigma$ 의 단항식들을 계수 $0$ 이상으로 더한 것이고, 첫째 부등식의 증명처럼 $\sigma$ 에 대한 합이 $0$ 이상이다.
+$t_i = \sigma_i\tau_i$ 로 두면 $\tau_i=\sigma_it_i$ 이고, $(\sigma,\tau)$ 를 도는 것과 $(\sigma,t)$ 를 도는 것은 같은 합이다. 곱으로 쓰면 $\tau_C = \sigma_C t_C$ 이므로 각 인수가 다음처럼 바뀐다.
+
+$$
+\begin{aligned}
+\sigma_C + \tau_C&=\sigma_C(1 + t_C)\cr
+\sigma_A - \tau_A&=\sigma_A(1 - t_A)
+\end{aligned}
+$$
+
+$t$ 를 고정하면 $1 \pm t_C$ 가 $0$ 이나 $2$ 라서 $0$ 이상이다. 그래서 피가수는 $\sigma$ 의 단항식 $\sigma_A\sigma_B$ 에 계수 $0$ 이상의 지수함수를 곱한 꼴이고, 첫째 부등식의 증명처럼 $\sigma$ 에 대한 합이 $0$ 이상이다.
 
 ## 결합 세기에 대한 단조성
 
-$\langle\sigma_A\rangle$ 을 $J_B$ 로 미분하면 $\langle\sigma_A\sigma_B\rangle - \langle\sigma_A\rangle\langle\sigma_B\rangle$ 이고, 둘째 부등식으로 $0$ 이상이다. 그래서 강자성 Ising 측도에서 부호 곱의 기댓값은 모든 결합 세기와 외부 자기장에 대해 증가한다. 직관 절의 $\tanh a\tanh b$ 가 $a$ 와 $b$ 에 대해 증가하는 것이 이 경우다.
+$\langle\sigma_A\rangle$ 을 $J_B$ 로 미분한다. 분자를 미분하면 $\sigma_B$ 가 하나 내려오고, 분모 $Z$ 를 미분하면 $Z\langle\sigma_B\rangle$ 이 나온다.
+
+$$
+\begin{aligned}
+\frac{\partial}{\partial J_B}\frac{\sum_\sigma\sigma_Ae^{H(\sigma)}}{Z}&=\frac{\sum_\sigma\sigma_A\sigma_Be^{H(\sigma)}}{Z}-\frac{\sum_\sigma\sigma_Ae^{H(\sigma)}}{Z}\cdot\frac{\sum_\sigma\sigma_Be^{H(\sigma)}}{Z}\cr
+&=\langle\sigma_A\sigma_B\rangle - \langle\sigma_A\rangle\langle\sigma_B\rangle
+\end{aligned}
+$$
+
+여기서 $H(\sigma)=\sum_CJ_C\sigma_C$ 다. 이 값은 둘째 부등식으로 $0$ 이상이다. 그래서 강자성 Ising 측도에서 부호 곱의 기댓값은 모든 결합 세기와 외부 자기장에 대해 증가한다. 직관 절의 $\tanh a\tanh b$ 가 $a$ 와 $b$ 에 대해 증가하는 것이 이 경우다.
 
 ## FKG 부등식과의 관계
 
