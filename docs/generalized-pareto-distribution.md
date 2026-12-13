@@ -14,10 +14,13 @@ $$
 P(X-u\gt y\mid X\gt u)=e^{-y}
 $$
 
-[Pareto 분포](pareto-distribution.md) $P(X\gt x)=x^{-\alpha}$ ($x\ge 1$) 에서는 넘은 양의 꼬리가 다음과 같다. 문턱이 높을수록 넘은 양의 척도가 $u$ 에 비례해 커진다.
+[Pareto 분포](pareto-distribution.md) $P(X\gt x)=x^{-\alpha}$ ($x\ge 1$) 에서는 문턱 $u\ge1$ 을 넘은 양의 꼬리가 다음과 같다. 문턱이 높을수록 넘은 양의 척도가 $u$ 에 비례해 커진다.
 
 $$
-P(X-u\gt y\mid X\gt u)=\left(1+\frac{y}{u}\right)^{-\alpha}
+\begin{aligned}
+P(X-u\gt y\mid X\gt u)&=\frac{(u+y)^{-\alpha}}{u^{-\alpha}}\cr
+&=\left(1+\frac{y}{u}\right)^{-\alpha}
+\end{aligned}
 $$
 
 $\lbrack 0,1\rbrack$ 의 [균등분포](uniform-distribution.md)에서는 넘은 양이 $\lbrack 0,1-u\rbrack$ 의 균등분포를 따른다.
@@ -26,7 +29,11 @@ $$
 P(X-u\gt y\mid X\gt u)=1-\frac{y}{1-u}
 $$
 
-세 꼬리는 모두 $(1+\xi y/\sigma)^{-1/\xi}$ 꼴로 쓰인다. Pareto 분포는 $\xi=1/\alpha$, $\sigma=u/\alpha$ 이고, 균등분포는 $\xi=-1$, $\sigma=1-u$ 이며, 지수분포는 $\xi\to 0$ 의 극한 $e^{-y/\sigma}$ 에서 $\sigma=1$ 이다.
+세 꼬리는 모두 $(1+\xi y/\sigma)^{-1/\xi}$ 꼴로 쓰인다.
+
+- Pareto 분포는 $\xi=1/\alpha$ 로 두면 지수 $-1/\xi$ 가 $-\alpha$ 가 되고, $\xi/\sigma=1/u$ 에서 $\sigma=u/\alpha$ 다.
+- 균등분포는 $\xi=-1$ 로 두면 지수가 $1$ 이 되어 $1-y/\sigma$ 이고, $\sigma=1-u$ 다.
+- 지수분포는 $\xi\to0$ 의 극한이다. $\log(1+\xi y/\sigma)\approx\xi y/\sigma$ 이므로 $(1+\xi y/\sigma)^{-1/\xi}\to e^{-y/\sigma}$ 이고, $\sigma=1$ 이다.
 
 # 정의
 
@@ -36,7 +43,7 @@ $$
 G_{\xi,\sigma}(y)=\begin{cases}1-\left(1+\dfrac{\xi y}{\sigma}\right)^{-1/\xi} & (\xi\ne 0)\cr 1-e^{-y/\sigma} & (\xi=0)\end{cases}
 $$
 
-$\xi\ge 0$ 이면 $y\ge 0$ 에서, $\xi\lt 0$ 이면 $0\le y\le -\sigma/\xi$ 에서 정의된다. $\xi$ 를 형상 모수(shape parameter), $\sigma$ 를 척도 모수(scale parameter)라 한다.
+$\xi\ge 0$ 이면 $y\ge 0$ 에서, $\xi\lt 0$ 이면 $0\le y\le -\sigma/\xi$ 에서 정의된다. $\xi\lt0$ 일 때 밑 $1+\xi y/\sigma$ 가 $y=-\sigma/\xi$ 에서 $0$ 이 되어 분포함수가 $1$ 에 닿으므로 그 너머에는 값이 없다. $\xi$ 를 형상 모수(shape parameter), $\sigma$ 를 척도 모수(scale parameter)라 한다.
 
 직관 절의 세 예는 $\mathrm{GPD}(1/\alpha,u/\alpha)$, $\mathrm{GPD}(-1,1-u)$, $\mathrm{GPD}(0,1)$ 이다. $\xi\gt 0$ 이면 꼬리가 $y^{-1/\xi}$ 처럼 거듭제곱으로 줄고, $\xi=0$ 이면 지수적으로 줄고, $\xi\lt 0$ 이면 위로 막혀 있다.
 
@@ -56,7 +63,18 @@ $$
 
 ## 평균 초과량
 
-$\xi\lt 1$ 이면 $\mathbb E\lbrack Y\rbrack=\sigma/(1-\xi)$ 다. 문턱 안정성과 합치면 평균 초과량은 문턱 $v$ 의 일차함수다.
+$\xi\lt 1$ 이면 $\mathbb E\lbrack Y\rbrack=\sigma/(1-\xi)$ 다. 음이 아닌 변수의 평균은 생존함수의 적분이다. $0\lt\xi\lt1$ 이면 $s=1+\xi y/\sigma$ 로 치환해 $dy=(\sigma/\xi)\thinspace ds$ 를 넣는다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack Y\rbrack&=\int_0^\infty\Bigl(1+\frac{\xi y}{\sigma}\Bigr)^{-1/\xi}dy=\frac\sigma\xi\int_1^\infty s^{-1/\xi}\thinspace ds\cr
+&=\frac\sigma\xi\cdot\frac1{1/\xi-1}=\frac\sigma{1-\xi}
+\end{aligned}
+$$
+
+$1/\xi\gt1$ 이어야 둘째 적분이 수렴하므로 $\xi\lt1$ 이 필요하다. $\xi\lt0$ 이면 적분 구간이 $s\in\lbrack0,1\rbrack$ 로 바뀌고 같은 값이 나오며, $\xi=0$ 이면 지수분포의 평균 $\sigma$ 다.
+
+문턱 안정성과 합치면 평균 초과량은 문턱 $v$ 의 일차함수다. $Y-v$ 가 $\mathrm{GPD}(\xi,\sigma+\xi v)$ 를 따르므로 위 평균 공식에 척도 $\sigma+\xi v$ 를 넣는다.
 
 $$
 \mathbb E\lbrack Y-v\mid Y\gt v\rbrack=\frac{\sigma+\xi v}{1-\xi}
@@ -69,8 +87,13 @@ $$
 [극값 분포](extreme-value-distributions.md)의 일반화 극값 분포 $G_\xi(x)=\exp(-(1+\xi x)^{-1/\xi})$ 와 $\mathrm{GPD}(\xi,1)$ 은 $\log G_\xi(x)\ge -1$ 인 범위에서 다음 관계를 만족한다. 두 분포의 형상 모수가 같다.
 
 $$
-G_{\xi,1}(x)=1+\log G_\xi(x)
+\begin{aligned}
+1+\log G_\xi(x)&=1-(1+\xi x)^{-1/\xi}\cr
+&=G_{\xi,1}(x)
+\end{aligned}
 $$
+
+조건 $\log G_\xi(x)\ge-1$ 은 $(1+\xi x)^{-1/\xi}\le1$, 즉 $x\ge0$ 이라는 뜻이고, 이것이 $\mathrm{GPD}(\xi,1)$ 이 정의되는 범위다. $x$ 가 커서 $G_\xi(x)$ 가 $1$ 에 가까우면 $-\log G_\xi(x)\approx1-G_\xi(x)$ 이므로, 두 분포의 꼬리 $1-G$ 가 거의 같아진다.
 
 ## Pickands–Balkema–de Haan 정리
 
@@ -80,7 +103,7 @@ $$
 \lim_{u\to x_F}\thinspace\sup_{0\le y\lt x_F-u}\left\vert F_u(y)-G_{\xi,\sigma(u)}(y)\right\vert=0
 $$
 
-최댓값의 극한이 $G_\xi$ 인 분포는 초과량의 극한이 같은 $\xi$ 의 일반화 Pareto 분포다. [정규분포](normal-distribution.md)와 [감마분포](gamma-distribution.md)는 $\xi=0$ 이고, 꼬리가 지수 $-\alpha$ 의 [정칙 변동](regular-variation.md) 함수인 분포는 $\xi=1/\alpha$ 다.
+최댓값의 극한이 $G_\xi$ 인 분포는 초과량의 극한이 같은 $\xi$ 의 일반화 Pareto 분포다. 끌림 영역의 조건은 [극값 분포](extreme-value-distributions.md)의 Poisson 근사로 $n\bigl(1-F(a_nx+b_n)\bigr)\to-\log G_\xi(x)$ 와 같다. 문턱 $u=b_n$ 을 넘은 조건에서 초과량의 꼬리는 이 값의 비로 적히고, 앞 절의 관계로 그 비가 $\mathrm{GPD}(\xi,1)$ 의 꼬리가 된다. 척도 $\sigma(u)$ 는 정규화의 $a_n$ 이 맡는다. [정규분포](normal-distribution.md)와 [감마분포](gamma-distribution.md)는 $\xi=0$ 이고, 꼬리가 지수 $-\alpha$ 의 [정칙 변동](regular-variation.md) 함수인 분포는 $\xi=1/\alpha$ 다.
 
 # 활용
 
@@ -89,6 +112,12 @@ $$
 
 $$
 \hat x_p=u+\frac{\hat\sigma}{\hat\xi}\left(\left(\frac{np}{N_u}\right)^{-\hat\xi}-1\right)
+$$
+
+이 식은 $x\gt u$ 에서 $P(X\gt x)=P(X\gt u)\thinspace P(X-u\gt x-u\mid X\gt u)$ 로 나눈 것에서 나온다. 앞 인수를 $N_u/n$ 으로, 뒤 인수를 맞춘 꼬리로 바꾸고 그 곱을 $p$ 로 놓은 다음 $x$ 에 대해 푼다.
+
+$$
+\frac{N_u}n\left(1+\frac{\hat\xi(x-u)}{\hat\sigma}\right)^{-1/\hat\xi}=p
 $$
 
 - $\xi\gt 0$ 이면 $\xi$ 를 [Hill 추정량](hill-estimator.md)으로 추정할 수 있다. Hill 추정량은 문턱을 $k+1$ 번째로 큰 값으로 잡고 초과 비율의 로그를 평균한 것이다.
