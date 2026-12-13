@@ -54,7 +54,18 @@ $$
 \varphi(x)\ge\varphi(m)+c\thinspace(x-m)
 $$
 
-인 상수 $c$ 가 존재한다. $\varphi$ 가 미분가능하면 $c=\varphi'(m)$ 이고, 일반적으로는 좌미분계수와 우미분계수 사이의 아무 값이 된다. 양변에 $x=X$ 를 넣고 기댓값을 취하면 우변의 기댓값이 $\varphi(m)+c\thinspace(E\lbrack X\rbrack-m)=\varphi(m)$ 이므로 $E\lbrack\varphi(X)\rbrack\ge\varphi(m)$ 이다.
+인 상수 $c$ 가 존재한다. 볼록함수에서는 $m$ 을 한 끝으로 하는 할선의 기울기가 다른 끝이 오른쪽으로 갈수록 커지므로, 왼쪽 할선의 기울기는 모두 오른쪽 할선의 기울기 이하다. 그래서 좌미분계수와 우미분계수가 있고 앞의 것이 뒤의 것 이하이며, 그 사이의 $c$ 는 어느 쪽 할선보다도 기울기가 알맞아 위 부등식을 만족한다. $\varphi$ 가 미분가능하면 $c=\varphi'(m)$ 이다.
+
+양변에 $x=X$ 를 넣고 기댓값을 취한다. 우변은 상수와 $X$ 의 일차식이므로 기댓값이 안으로 들어간다.
+
+$$
+\begin{aligned}
+E\lbrack\varphi(X)\rbrack&\ge\varphi(m)+c\thinspace(E\lbrack X\rbrack-m)\cr
+&=\varphi(m)
+\end{aligned}
+$$
+
+직관 절의 예에서는 $m=5$, $c=10$ 이고 지지선은 $10x-25$ 다. 이 직선의 $x=1$ 과 $x=9$ 에서의 높이 $-15$ 와 $65$ 는 함숫값 $1$ 과 $81$ 이하이고, 두 높이의 평균이 $25$ 다.
 
 ## 등호 조건
 
@@ -68,16 +79,42 @@ $$
 \varphi(E\lbrack X\mid\mathcal G\rbrack)\le E\lbrack\varphi(X)\mid\mathcal G\rbrack
 $$
 
-가 거의 확실하게 성립한다. 증명은 지지선의 기울기 $c$ 를 유리수 위의 상한으로 바꾸어 가산 개의 아핀 함수로 $\varphi$ 를 아래에서 근사하는 것이다. 이 꼴에서 $(X_n)$ 이 [martingale](martingales.md)이고 $\varphi$ 가 볼록이면 $(\varphi(X_n))$ 이 열마팅게일(submartingale)이 된다.
+가 거의 확실하게 성립한다. 증명은 지지선을 가산 개만 쓰는 것이다. 유리수 점 $q$ 마다 그 점의 지지선 $\ell_q(x)=a_q+b_qx$ 를 하나씩 고르면, 볼록함수는 연속이므로 $I$ 의 내부에서 $\varphi=\sup_q\ell_q$ 다.
+
+직선 하나에서는 조건부 기댓값의 선형성과 단조성으로 부등식이 바로 나온다.
+
+$$
+\begin{aligned}
+E\lbrack\varphi(X)\mid\mathcal G\rbrack&\ge E\lbrack a_q+b_qX\mid\mathcal G\rbrack\cr
+&=\ell_q(E\lbrack X\mid\mathcal G\rbrack)
+\end{aligned}
+$$
+
+이것이 $q$ 마다 확률 $0$ 인 집합을 빼고 성립한다. 빼는 집합이 가산 개이므로 합쳐도 확률 $0$ 이고, 그 밖에서 $q$ 에 대한 상한을 취하면 좌변이 $\varphi(E\lbrack X\mid\mathcal G\rbrack)$ 이상이 된다. 지지선을 비가산 개 쓰면 빼는 집합이 비가산 개 합쳐져 확률이 $0$ 이라는 보장이 없어서 유리수 점으로 줄인다.
+
+이 꼴에서 $(X_n)$ 이 여과 $(\mathcal F_n)$ 에 대한 [martingale](martingales.md)이고 $\varphi$ 가 볼록이며 $\varphi(X_n)$ 이 적분가능하면 $(\varphi(X_n))$ 이 열마팅게일(submartingale)이 된다. 위 식에 $X=X_{n+1}$, $\mathcal G=\mathcal F_n$ 을 넣으면 $E\lbrack X_{n+1}\mid\mathcal F_n\rbrack=X_n$ 이므로 다음과 같다.
+
+$$
+E\lbrack\varphi(X_{n+1})\mid\mathcal F_n\rbrack\ge\varphi(X_n)
+$$
 
 ## 멱평균의 단조성
 
-$r\lt s$ 이고 $X\ge 0$ 이면 $E\lbrack X^r\rbrack^{1/r}\le E\lbrack X^s\rbrack^{1/s}$ 다. $\varphi(x)=x^{s/r}$ 가 볼록이므로 $X^r$ 에 Jensen 부등식을 적용하면 나온다. $r=1$, $s=2$ 인 경우가 분산이 음이 아니라는 것과 같다.
+$0\lt r\lt s$ 이고 $X\ge 0$ 이면 $E\lbrack X^r\rbrack^{1/r}\le E\lbrack X^s\rbrack^{1/s}$ 다. $s/r\gt 1$ 이므로 $\varphi(x)=x^{s/r}$ 가 $\lbrack 0,\infty)$ 에서 볼록이고, $X^r$ 에 Jensen 부등식을 적용한다.
+
+$$
+\begin{aligned}
+E\lbrack X^r\rbrack^{s/r}&\le E\lbrack(X^r)^{s/r}\rbrack\cr
+&=E\lbrack X^s\rbrack
+\end{aligned}
+$$
+
+양변을 $1/s$ 제곱해도 순서가 유지되므로 주장이 나온다. $r=1$, $s=2$ 이면 $(E\lbrack X\rbrack)^2\le E\lbrack X^2\rbrack$ 이고, 분산은 그 차 $E\lbrack X^2\rbrack-(E\lbrack X\rbrack)^2$ 이므로 분산이 음이 아니라는 것과 같다. 직관 절의 예에서 그 차는 $41-25=16$ 이다.
 
 # 활용
 
 - [산술-기하 평균 부등식](am-gm-inequality.md)은 $\varphi=-\log$ 에 유한 꼴을 적용한 것이다. $-\log$ 가 볼록이므로 $-\log\sum_i\lambda_i x_i\le-\sum_i\lambda_i\log x_i$ 이고, 양변에 지수를 취하면 $\prod_i x_i^{\lambda_i}\le\sum_i\lambda_i x_i$ 다.
-- [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)가 음이 아니라는 것은 $-\log$ 에 Jensen 부등식을 적용해 얻는다. [변분 추론](variational-inference.md)에서 증거 하한(evidence lower bound)을 유도하는 단계도 같은 계산이다.
+- [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)가 음이 아니라는 것은 $-\log$ 에 Jensen 부등식을 적용해 얻는다. $X\sim p$ 에서 비율 $q(X)/p(X)$ 의 평균은 $\sum_xq(x)=1$ 이므로, KL 의 부호를 바꾼 $E\lbrack\log(q(X)/p(X))\rbrack$ 은 $\log 1=0$ 이하다. [변분 추론](variational-inference.md)에서 증거 하한(evidence lower bound)을 유도하는 단계도 같은 계산이다.
 - 위험회피(risk aversion) 효용에서 [기대효용](expected-utility.md)이 기댓값의 효용보다 작다는 진술이 오목함수에 대한 Jensen 부등식이다.
 - Doob 최대부등식(Doob's maximal inequality)을 $\vert M_n\vert$ 이나 $M_n^2$ 에 적용할 때, 이 과정이 열마팅게일이라는 것을 조건부 꼴로 얻는다.
 

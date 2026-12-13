@@ -24,23 +24,27 @@ $$
 
 **정책(policy)** 은 함수 $\pi:S\to A$ 다. 정책을 고정하면 전이가 $P(s'\mid s,\pi(s))$ 인 [Markov 연쇄](markov-chains.md)가 되고, 그 연쇄를 상태 $s$ 에서 출발시켜 받는 보상의 할인합의 기댓값이 $\pi$ 의 **가치함수(value function)** 다.
 
-$$V^\pi(s)=\mathbb E\left\lbrack\sum_{t=0}^{\infty}\gamma^t\thinspace r(S_t,\pi(S_t))\thinspace\Big\vert\thinspace S_0=s\right\rbrack$$
+$$
+V^\pi(s)=\mathbb E\left\lbrack\sum_{t=0}^{\infty}\gamma^t\thinspace r(S_t,\pi(S_t))\thinspace\Big\vert\thinspace S_0=s\right\rbrack
+$$
 
-보상이 유계이고 $\gamma\lt 1$ 이므로 이 급수는 절대수렴한다. 할인율이 없으면 합이 발산할 수 있고, 그때는 시간당 평균 보상을 대신 쓴다[^1].
+보상이 유계이고 $\gamma\lt 1$ 이므로 이 급수는 절대수렴한다. 보상의 절댓값이 $R$ 이하이면 각 항이 $R\gamma^t$ 이하이고, 그 합이 $R/(1-\gamma)$ 이다. 할인율이 없으면 합이 발산할 수 있고, 그때는 시간당 평균 보상을 대신 쓴다[^1].
 
-앞의 예에서 $s$ 에서 늘 $a$ 를 고르는 정책의 가치는 $V(s)=\sum_t0.9^t=10$ 이고, $b$ 를 고르는 정책의 가치는 $V(s)=2$ 다. 두 정책 모두 $V(t)=0$ 이다.
+앞의 예에서 $s$ 에서 늘 $a$ 를 고르는 정책은 매 시점 보상 $1$ 을 받으므로 가치가 등비급수 $V(s)=\sum_t0.9^t=1/(1-0.9)=10$ 이다. $b$ 를 고르는 정책은 첫 시점에 $2$ 를 받고 그 뒤로는 $t$ 에서 $0$ 만 받으므로 가치가 $V(s)=2$ 다. 두 정책 모두 $V(t)=0$ 이다.
 
 ## Bellman 최적 방정식
 
 **최적 가치함수(optimal value function)** 는 $V^\ast(s)=\max_\pi V^\pi(s)$ 다. 함수 $V:S\to\mathbb R$ 를 다음 함수 $TV$ 로 보내는 연산 $T$ 를 **Bellman 작용소(Bellman operator)** 라 한다.
 
-$$(TV)(s)=\max_{a\in A}\left\lbrace r(s,a)+\gamma\sum_{s'\in S}P(s'\mid s,a)\thinspace V(s')\right\rbrace$$
+$$
+(TV)(s)=\max_{a\in A}\left\lbrace r(s,a)+\gamma\sum_{s'\in S}P(s'\mid s,a)\thinspace V(s')\right\rbrace
+$$
 
 앞의 예에서 $V(s)=V(t)=0$ 이면 $(TV)(s)=\max\lbrace 1+0,\thinspace 2+0\rbrace=2$, $(TV)(t)=0$ 이다.
 
 ## 값 반복
 
-$V_0$ 을 아무렇게나 두고 $V_{k+1}=TV_k$ 를 반복하는 절차를 **값 반복(value iteration)** 이라 한다. 앞의 예에서 $V_0=0$ 이면 $V_1(s)=2$, $V_2(s)=\max\lbrace 1+0.9\cdot 2,\thinspace 2\rbrace=2.8$, $V_3(s)=3.52$ 이고 $10$ 에 다가간다.
+$V_0$ 을 아무렇게나 두고 $V_{k+1}=TV_k$ 를 반복하는 절차를 **값 반복(value iteration)** 이라 한다. 앞의 예에서 $V_0=0$ 이면 $V_1(s)=2$, $V_2(s)=\max\lbrace 1+0.9\cdot 2,\thinspace 2\rbrace=2.8$, $V_3(s)=\max\lbrace 1+0.9\cdot 2.8,\thinspace 2\rbrace=3.52$ 이고 $10$ 에 다가간다. $k\ge 2$ 에서는 늘 $a$ 쪽이 커서 $V_k(s)=1+0.9V_{k-1}(s)$ 이고, 양변을 $10$ 에서 빼면 $10-V_k(s)=0.9\thinspace(10-V_{k-1}(s))$ 다. 그래서 $V_k(s)=10-8\cdot 0.9^{k-1}$ 이고 오차가 한 번에 $0.9$ 배씩 준다.
 
 ```javascript
 function valueIteration(S, A, P, r, gamma, eps) {
@@ -64,7 +68,9 @@ function valueIteration(S, A, P, r, gamma, eps) {
 
 최적 가치함수는 $T$ 의 고정점이다. 곧 다음 **Bellman 최적 방정식(Bellman optimality equation)** 을 만족한다.
 
-$$V^\ast(s)=\max_{a\in A}\left\lbrace r(s,a)+\gamma\sum_{s'\in S}P(s'\mid s,a)\thinspace V^\ast(s')\right\rbrace$$
+$$
+V^\ast(s)=\max_{a\in A}\left\lbrace r(s,a)+\gamma\sum_{s'\in S}P(s'\mid s,a)\thinspace V^\ast(s')\right\rbrace
+$$
 
 앞의 예에서 $V^\ast(s)=10$, $V^\ast(t)=0$ 이고 $\max\lbrace 1+0.9\cdot 10,\thinspace 2+0.9\cdot 0\rbrace=10$ 으로 방정식이 성립한다.
 
@@ -72,9 +78,20 @@ $$V^\ast(s)=\max_{a\in A}\left\lbrace r(s,a)+\gamma\sum_{s'\in S}P(s'\mid s,a)\t
 
 $T$ 는 상한 노름에서 계수 $\gamma$ 의 축약사상이다.
 
-$$\Vert TV-TW\Vert\_\infty\le\gamma\thinspace\Vert V-W\Vert\_\infty$$
+$$
+\Vert TV-TW\Vert\_\infty\le\gamma\thinspace\Vert V-W\Vert\_\infty
+$$
 
-증명의 요지는 다음과 같다. 두 최댓값의 차는 같은 $a$ 에서 잰 차의 최댓값 이하다. 그 차는 $\gamma\sum_{s'}P(s'\mid s,a)\lvert V(s')-W(s')\rvert$ 이하이고, 확률의 합이 $1$ 이므로 $\gamma\thinspace\Vert V-W\Vert\_\infty$ 이하다.
+증명의 요지는 다음과 같다. 두 최댓값의 차는 같은 $a$ 에서 잰 차의 최댓값 이하다. $f(a)$ 의 최대점을 $a_1$ 이라 하면 $\max f-\max g\le f(a_1)-g(a_1)$ 이고, 반대쪽도 같기 때문이다. 같은 $a$ 에서는 보상 $r(s,a)$ 가 지워진다.
+
+$$
+\begin{aligned}
+\lvert(TV)(s)-(TW)(s)\rvert&\le\max_a\gamma\sum_{s'}P(s'\mid s,a)\lvert V(s')-W(s')\rvert\cr
+&\le\gamma\thinspace\Vert V-W\Vert\_\infty
+\end{aligned}
+$$
+
+둘째 줄은 각 $\lvert V(s')-W(s')\rvert$ 를 상한 노름으로 누르고 확률의 합이 $1$ 인 것을 쓴 것이다.
 
 유한집합 위의 함수들은 상한 노름에서 [완비](completeness.md)이므로 [축약사상 고정점 정리](banach-fixed-point.md)가 적용된다. $T$ 의 고정점은 유일하고 값 반복은 어느 $V_0$ 에서 출발해도 그 고정점으로 수렴한다. 수렴 속도는 $\Vert V_k-V^\ast\Vert\_\infty\le\gamma^k\thinspace\Vert V_0-V^\ast\Vert\_\infty$ 다.
 
@@ -82,19 +99,38 @@ $$\Vert TV-TW\Vert\_\infty\le\gamma\thinspace\Vert V-W\Vert\_\infty$$
 
 과거 전체를 보거나 난수를 쓰는 정책을 허용해도 최적값은 커지지 않는다. Bellman 방정식의 우변에서 최댓값을 주는 행동을 상태마다 하나 고르면 그 정책 $\pi^\ast$ 가 $V^{\pi^\ast}=V^\ast$ 를 만족하기 때문이다. 상태가 다음 상태의 분포를 결정하므로 과거를 더 보아도 얻을 정보가 없다.
 
-$$\pi^\ast(s)\in\mathop{\mathrm{argmax}}\_{a\in A}\left\lbrace r(s,a)+\gamma\sum_{s'\in S}P(s'\mid s,a)\thinspace V^\ast(s')\right\rbrace$$
+$$
+\pi^\ast(s)\in\mathop{\mathrm{argmax}}\_{a\in A}\left\lbrace r(s,a)+\gamma\sum_{s'\in S}P(s'\mid s,a)\thinspace V^\ast(s')\right\rbrace
+$$
+
+정책 $\pi$ 를 고정한 작용소 $T_\pi$ 를 다음처럼 둔다.
+
+$$
+(T_\pi V)(s)=r(s,\pi(s))+\gamma\sum_{s'}P(s'\mid s,\pi(s))\thinspace V(s')
+$$
+
+$T_\pi$ 도 같은 논법으로 축약사상이고, 그 유일한 고정점이 $V^\pi$ 다. $\pi^\ast$ 는 최댓값을 주는 행동이므로 $T_{\pi^\ast}V^\ast=TV^\ast=V^\ast$ 이고, 고정점이 유일하므로 $V^{\pi^\ast}=V^\ast$ 다. 앞의 예에서는 $s$ 에서 $1+0.9\cdot 10=10$ 과 $2$ 를 비교해 $\pi^\ast(s)=a$ 다.
 
 ## 정책 반복의 유한 종료
 
-정책 $\pi$ 의 가치 $V^\pi$ 를 선형방정식 $V=r_\pi+\gamma P_\pi V$ 로 풀고, 그 값으로 위의 argmax 를 취해 $\pi'$ 를 얻는 것을 반복한다. 각 단계에서 $V^{\pi'}\ge V^\pi$ 이고 등호는 $\pi$ 가 최적일 때만 성립한다. 결정적 정책은 $\lvert A\rvert^{\lvert S\rvert}$ 개뿐이고 값이 순증가하므로 반복은 유한 번에 멈춘다.
+정책 $\pi$ 의 가치 $V^\pi$ 를 선형방정식 $V=r_\pi+\gamma P_\pi V$ 로 풀고, 그 값으로 위의 argmax 를 취해 $\pi'$ 를 얻는 것을 반복한다. 각 단계에서 $V^{\pi'}\ge V^\pi$ 이고 등호는 $\pi$ 가 최적일 때만 성립한다. $\pi'$ 가 최댓값을 주므로 $T_{\pi'}V^\pi=TV^\pi\ge T_\pi V^\pi=V^\pi$ 이고, $T_{\pi'}$ 가 단조이므로 이것을 되풀이하면 $T_{\pi'}^kV^\pi\ge V^\pi$ 이며, $k\to\infty$ 에서 왼쪽이 $V^{\pi'}$ 로 간다.
+
+앞의 예에서 $s$ 에서 $b$ 를 고르는 정책으로 시작하면 $V(s)=2$, $V(t)=0$ 이다. $s$ 에서 $a$ 는 $1+0.9\cdot 2=2.8$, $b$ 는 $2+0.9\cdot 0=2$ 를 주므로 $a$ 로 바꾸고, 새 정책의 가치는 $V(s)=10$ 이다. 다시 비교하면 $10\gt 2$ 여서 정책이 바뀌지 않고 멈춘다. 결정적 정책은 $\lvert A\rvert^{\lvert S\rvert}$ 개뿐이고 값이 순증가하므로 반복은 유한 번에 멈춘다.
 
 ## 선형계획 표현
 
 $V^\ast$ 는 다음 [선형계획법](linear-programming.md) 문제의 해다.
 
-$$\text{minimize}\thinspace\sum_{s}V(s)\quad\text{subject to}\quad V(s)\ge r(s,a)+\gamma\sum_{s'}P(s'\mid s,a)\thinspace V(s')$$
+$$
+\begin{aligned}
+\text{minimize}&\quad\sum_{s}V(s)\cr
+\text{subject to}&\quad V(s)\ge r(s,a)+\gamma\sum_{s'}P(s'\mid s,a)\thinspace V(s')
+\end{aligned}
+$$
 
-제약은 모든 $(s,a)$ 에 대한 것이다. 실행가능한 $V$ 는 $TV\le V$ 를 만족하고 단조성에서 $V\ge V^\ast$ 가 따라오므로, 합을 최소화하면 $V^\ast$ 에 닿는다.
+제약은 모든 $(s,a)$ 에 대한 것이다. 실행가능한 $V$ 는 $TV\le V$ 를 만족한다. $T$ 가 단조이므로 $T^kV\le\dots\le TV\le V$ 이고, $T^kV\to V^\ast$ 이므로 $V\ge V^\ast$ 가 따라온다. 그래서 합을 최소화하면 $V^\ast$ 에 닿는다.
+
+앞의 예에서 제약은 $V(s)\ge 1+0.9V(s)$, $V(s)\ge 2+0.9V(t)$, $V(t)\ge 0.9V(t)$ 다. 첫째에서 $V(s)\ge 10$, 셋째에서 $V(t)\ge 0$ 이고, 합이 가장 작은 점 $(10,0)$ 은 둘째도 만족하므로 $V^\ast$ 와 같다.
 
 # 활용
 

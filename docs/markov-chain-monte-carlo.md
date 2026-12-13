@@ -31,8 +31,13 @@ $K(x,A)$ 는 $x$ 에서 한 걸음에 가측집합 $A$ 로 갈 확률이다. 목
 상태 $\lbrace 1,2\rbrace$ 에서 $\pi=(1/3,2/3)$ 이고 $K(1,2)=1$, $K(2,1)=K(2,2)=1/2$ 이면 다음이 나오므로 $\pi$ 가 불변분포다.
 
 $$
-\pi K=(\tfrac23\cdot\tfrac12,\thinspace\tfrac13+\tfrac23\cdot\tfrac12)=(1/3,2/3)
+\begin{aligned}
+\pi K&=(\tfrac23\cdot\tfrac12,\thinspace\tfrac13+\tfrac23\cdot\tfrac12)\cr
+&=(1/3,2/3)
+\end{aligned}
 $$
+
+첫 성분은 상태 $1$ 로 들어오는 확률의 합이고, $1$ 에서 $1$ 로 머무는 확률이 $0$ 이므로 $2$ 에서 오는 $\frac23\cdot\frac12$ 만 남는다.
 
 ## 세부균형
 
@@ -84,11 +89,29 @@ function metropolisHastings(logPi, propose, logQ, x0, n) {
 
 ## Gibbs 표본추출의 수락확률
 
-Gibbs 표본추출은 제안밀도가 조건부분포 $\pi(x_i\mid x_{-i})$ 인 Metropolis–Hastings 알고리즘이고, 이때 수락확률이 항상 $1$ 이 되므로 거부가 없다.
+Gibbs 표본추출은 제안밀도가 조건부분포 $\pi(x_i\mid x_{-i})$ 인 Metropolis–Hastings 알고리즘이고, 이때 수락확률이 항상 $1$ 이 되므로 거부가 없다. 제안된 $y$ 는 $y_{-i}=x_{-i}$ 이고 $q(x,y)=\pi(y_i\mid x_{-i})$ 다. $\pi(y)=\pi(x_{-i})\pi(y_i\mid x_{-i})$ 로 쪼개면 수락확률 안의 비의 분자는 다음과 같다.
+
+$$
+\begin{aligned}
+\pi(y)q(y,x)&=\pi(x_{-i})\thinspace\pi(y_i\mid x_{-i})\cr
+&\quad\cdot\pi(x_i\mid x_{-i})
+\end{aligned}
+$$
+
+분모 $\pi(x)q(x,y)$ 도 $x_i$ 와 $y_i$ 를 맞바꾼 같은 식이라 값이 같으므로 비가 $1$ 이다.
 
 ## 세부균형과 불변성
 
-세부균형을 만족하면 $\pi$ 가 불변분포다. 증명은 양변을 $x$ 에 대해 적분하는 것이다. 왼쪽은 $\int\pi(x)K(x,y)\thinspace dx$ 이고 오른쪽은 $\pi(y)\int K(y,x)\thinspace dx=\pi(y)$ 다. 역은 성립하지 않아 가역이 아닌 MCMC 도 있다.
+세부균형을 만족하면 $\pi$ 가 불변분포다. 증명은 양변을 $x$ 에 대해 적분하는 것이다. 왼쪽은 한 걸음 뒤 $y$ 에 있을 밀도이고, 오른쪽에서는 $y$ 에서 어디로든 갈 확률이 $1$ 이다.
+
+$$
+\begin{aligned}
+\int\pi(x)K(x,y)\thinspace dx&=\pi(y)\int K(y,x)\thinspace dx\cr
+&=\pi(y)
+\end{aligned}
+$$
+
+역은 성립하지 않아 가역이 아닌 MCMC 도 있다.
 
 ## Metropolis–Hastings 핵의 가역성
 
@@ -98,7 +121,7 @@ $$
 \pi(x)q(x,y)\alpha(x,y)=\min\lbrace \pi(x)q(x,y),\thinspace \pi(y)q(y,x)\rbrace
 $$
 
-인데 오른쪽은 $x$ 와 $y$ 를 맞바꾸어도 같다. 머무는 확률은 $x=y$ 인 자리에만 기여하므로 등식을 깨지 않는다.[^1]
+인데 오른쪽은 $x$ 와 $y$ 를 맞바꾸어도 같다. 왼쪽이 이 꼴인 까닭은 $\alpha$ 의 두 경우로 나누면 보인다. 비가 $1$ 이상이면 $\alpha=1$ 이고 $\pi(x)q(x,y)$ 가 작은 쪽이다. 비가 $1$ 보다 작으면 $\pi(x)q(x,y)$ 에 비를 곱해 $\pi(y)q(y,x)$ 가 되고 이것이 작은 쪽이다. 머무는 확률은 $x=y$ 인 자리에만 기여하므로 등식을 깨지 않는다.[^1]
 
 ## 에르고딕 정리
 
@@ -115,10 +138,15 @@ $$
 궤적은 독립이 아니므로 표본평균의 분산이 같은 크기의 독립표본보다 크다. [중심극한정리](central-limit-theorem.md)가 성립하는 경우 $\sqrt n$ 배 한 오차의 점근분산은
 
 $$
-\sigma^2=\gamma_0+2\sum_{k=1}^{\infty}\gamma_k,\qquad \gamma_k=\mathrm{Cov}\big(f(X_0),f(X_k)\big)
+\begin{aligned}
+\sigma^2&=\gamma_0+2\sum_{k=1}^{\infty}\gamma_k\cr
+\gamma_k&=\mathrm{Cov}\big(f(X_0),f(X_k)\big)
+\end{aligned}
 $$
 
-이다. 유효표본수(effective sample size)는 $n\gamma_0/\sigma^2$ 로, 같은 분산을 내는 독립표본의 개수다. 자기상관 $\gamma_k$ 가 느리게 줄면 유효표본수가 $n$ 보다 훨씬 작다.
+이다. 연쇄가 정상상태에서 시작하면 표본평균의 분산은 $n^{-2}\sum_{s,t}\gamma_{\vert s-t\vert}$ 이다. 차이가 $k\ge 1$ 인 쌍은 $2(n-k)$ 개이므로 $n$ 을 곱하면 $\gamma_0+2\sum_k(1-k/n)\gamma_k$ 이고, $n\to\infty$ 에서 위 식이 된다.
+
+유효표본수(effective sample size)는 $n\gamma_0/\sigma^2$ 로, 같은 분산을 내는 독립표본의 개수다. 자기상관 $\gamma_k$ 가 느리게 줄면 유효표본수가 $n$ 보다 훨씬 작다. $\gamma_k=\gamma_0r^k$ 이면 등비급수로 $\sigma^2=\gamma_0(1+r)/(1-r)$ 이고 유효표본수는 $n(1-r)/(1+r)$ 이다. 정의 절의 이변량 정규 Gibbs 표본추출에서 한 바퀴 뒤의 $x_1$ 은 $\rho^2x_1$ 에 독립 잡음을 더한 것이어서 $r=\rho^2$ 이다. $\rho=0.9$ 이면 $r=0.81$ 이고 유효표본수가 $n$ 의 약 $1/9.5$ 다.
 
 ## 수락률과 제안 분산
 

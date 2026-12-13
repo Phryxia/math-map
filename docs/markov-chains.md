@@ -36,11 +36,19 @@ $$
 오른쪽이 $n$ 에 의존하지 않으면 **시간 동질(time-homogeneous)** 이라 하고, 다음 행렬 $P$ 를 **전이행렬(transition matrix)** 이라 한다.
 
 $$
-P=(p_{ij}),\qquad p_{ij}=\Pr\lbrack X_{n+1}=j\mid X_n=i\rbrack,\qquad
-p_{ij}\ge 0,\ \ \sum_{j\in S}p_{ij}=1
+\begin{aligned}
+P&=(p_{ij}),\qquad p_{ij}=\Pr\lbrack X_{n+1}=j\mid X_n=i\rbrack\cr
+p_{ij}&\ge 0,\qquad \sum_{j\in S}p_{ij}=1
+\end{aligned}
 $$
 
-성분이 음이 아니고 각 행의 합이 $1$ 인 행렬을 **확률행렬(stochastic matrix)** 이라 한다. 분포는 행벡터로 두어 오른쪽에서 곱한다.
+성분이 음이 아니고 각 행의 합이 $1$ 인 행렬을 **확률행렬(stochastic matrix)** 이라 한다. 분포는 행벡터로 두어 오른쪽에서 곱한다. 한 걸음에서 $\Pr\lbrack X_{n+1}=j\rbrack$ 를 지금 위치 $i$ 로 나눠 더하면 아래 합이다.
+
+$$
+\Pr\lbrack X_{n+1}=j\rbrack=\sum_i(\mu_n)\_i\thinspace p_{ij}
+$$
+
+이것이 행벡터 $\mu_n$ 에 $P$ 를 곱한 $j$ 성분이므로 $\mu_{n+1}=\mu_nP$ 다. 이것을 $n$ 번 되풀이한다.
 
 $$
 \mu_n=\mu_0 P^{\thinspace n},\qquad (\mu_n)\_j=\Pr\lbrack X_n=j\rbrack
@@ -64,17 +72,20 @@ d(i)=\gcd\lbrace\thinspace n\ge 1 : p_{ii}^{(n)}\gt 0\thinspace\rbrace
 $$
 
 - **재귀성(recurrence)**: $T_i=\min\lbrace n\ge 1 : X_n=i\rbrace$ 를 첫 복귀시각이라 하고, 이 시각이 확률 $1$ 로 유한하면 $i$ 가 **재귀적(recurrent)** 이라 한다. 기댓값까지 유한하면 **양재귀적(positive recurrent)** 이다.
-- **정상분포(stationary distribution)**: 다음을 만족하는 확률분포 $\pi$ 다. 직관 절의 연쇄에서 $\pi P=\pi$ 의 첫 성분 식 $0.5\pi\_A+0.7\pi\_C=\pi\_A$ 와 둘째 성분 식 $0.5\pi\_A=\pi\_B$ 를 성분 합 $1$ 과 연립하면 $\pi=\tfrac{1}{31}(14,\thinspace 7,\thinspace 10)$ 이다.
+- **정상분포(stationary distribution)**: 다음을 만족하는 확률분포 $\pi$ 다. 직관 절의 연쇄에서 $\pi P=\pi$ 의 첫 성분 식 $0.5\pi\_A+0.7\pi\_C=\pi\_A$ 와 둘째 성분 식 $0.5\pi\_A=\pi\_B$ 를 성분 합 $1$ 과 연립하면 $\pi=\tfrac{1}{31}(14,\thinspace 7,\thinspace 10)$ 이다. 첫 식에서 $\pi\_C=\tfrac57\pi\_A$, 둘째 식에서 $\pi\_B=\tfrac12\pi\_A$ 이고, 합이 $\pi\_A(1+\tfrac12+\tfrac57)=\tfrac{31}{14}\pi\_A=1$ 이어서 $\pi\_A=\tfrac{14}{31}$ 이다.
 
 $$
-\pi P=\pi,\qquad \pi_j\ge 0,\ \ \sum_{j\in S}\pi_j=1
+\begin{aligned}
+\pi P&=\pi\cr
+\pi_j\ge 0,&\qquad \sum_{j\in S}\pi_j=1
+\end{aligned}
 $$
 
 # 성질
 
 ## 기약성과 주기
 
-기약 연쇄에서는 모든 상태가 같은 주기를 가진다.
+기약 연쇄에서는 모든 상태가 같은 주기를 가진다. 두 상태 $i,j$ 에서 $p_{ij}^{(a)}\gt 0$, $p_{ji}^{(b)}\gt 0$ 이라 하자. $i$ 에서 $j$ 로 가서 돌아오면 $a+b$ 걸음에 $i$ 로 오므로 $d(i)$ 가 $a+b$ 를 나눈다. $p_{jj}^{(n)}\gt 0$ 이면 그 사이에 $j$ 에서 $n$ 걸음을 끼워 $a+n+b$ 걸음에도 오므로 $d(i)$ 가 $a+n+b$ 도 나누고, 따라서 $n$ 을 나눈다. 그래서 $d(i)$ 가 $d(j)$ 를 나누고, $i$ 와 $j$ 를 바꾸면 반대로도 나누므로 둘이 같다.
 
 ## Chapman–Kolmogorov
 
@@ -82,10 +93,18 @@ $m,n\ge0$ 에 대해 중간 시점을 전개하면 행렬 곱이 나온다.
 
 $$
 p_{ij}^{(m+n)}=\sum_{k\in S}p_{ik}^{(m)}\thinspace p_{kj}^{(n)}
-\qquad\Longleftrightarrow\qquad P^{\thinspace m+n}=P^{\thinspace m}P^{\thinspace n}
 $$
 
-증명에는 전체확률의 법칙과 Markov 성질만 쓴다. 이 등식이 연쇄의 해석을 행렬 거듭제곱으로 바꾼다.
+이것은 행렬 등식 $P^{\thinspace m+n}=P^{\thinspace m}P^{\thinspace n}$ 의 $(i,j)$ 성분이다. 증명에는 전체확률의 법칙과 Markov 성질만 쓴다. 시각 $m$ 의 위치 $k$ 로 나누면 다음과 같다.
+
+$$
+\begin{aligned}
+p_{ij}^{(m+n)}&=\sum_k\Pr\lbrack X_m=k\mid X_0=i\rbrack\cr
+&\quad\cdot\Pr\lbrack X_{m+n}=j\mid X_m=k,\thinspace X_0=i\rbrack
+\end{aligned}
+$$
+
+Markov 성질로 둘째 인자에서 $X_0=i$ 를 지울 수 있고, 시간 동질성으로 그것이 $p_{kj}^{(n)}$ 이다. 이 등식이 연쇄의 해석을 행렬 거듭제곱으로 바꾼다.
 
 ## 정상분포의 존재와 유일성
 
@@ -95,7 +114,18 @@ $$
 \pi_i=\frac{1}{\mathbb{E}\_i[T_i]}
 $$
 
-유한 상태에서 기약이면 양재귀적이므로 기약성만으로 충분하다. 존재는 [Perron–Frobenius 정리](perron-frobenius.md)로도 얻는다. 확률행렬은 전부 1 인 열벡터를 [고윳값](eigenvalues.md) 1 의 오른쪽 고유벡터로 가지므로 1 이 스펙트럼에 있고 모든 고윳값의 절댓값이 1 이하다. 기약이고 성분이 음이 아니면 고윳값 1 의 고유공간이 1 차원이고 대응하는 왼쪽 고유벡터를 양의 성분으로 잡을 수 있다.
+$i$ 에 한 번 돌아오는 데 평균 $\mathbb E_i\lbrack T_i\rbrack$ 걸음이 걸리면, 긴 시간 동안 $i$ 에 있는 시각의 비율은 그 역수다. 직관 절의 A 에서 확인할 수 있다. A 에서는 확률 $0.5$ 로 한 걸음 만에 돌아오고, 확률 $0.5$ 로 B 를 거쳐 C 로 간다. C 에서 A 까지 걸리는 평균 걸음 수 $h$ 는 $h=1+0.3h$ 에서 $h=10/7$ 이다.
+
+$$
+\begin{aligned}
+\mathbb E_A\lbrack T_A\rbrack&=0.5\cdot 1+0.5\bigl(2+\tfrac{10}7\bigr)\cr
+&=\tfrac{31}{14}
+\end{aligned}
+$$
+
+그 역수 $14/31$ 이 $\pi_A$ 와 같다.
+
+유한 상태에서 기약이면 양재귀적이므로 기약성만으로 충분하다. 존재는 [Perron–Frobenius 정리](perron-frobenius.md)로도 얻는다. 확률행렬은 전부 1 인 열벡터를 [고윳값](eigenvalues.md) 1 의 오른쪽 고유벡터로 가지므로 1 이 스펙트럼에 있다. $Pv=\lambda v$ 이면 각 행이 $v$ 의 성분들을 합 $1$ 인 가중치로 섞은 것이므로 $\vert\lambda\vert\max_i\vert v_i\vert\le\max_i\vert v_i\vert$ 이고, 모든 고윳값의 절댓값이 1 이하다. 기약이고 성분이 음이 아니면 고윳값 1 의 고유공간이 1 차원이고 대응하는 왼쪽 고유벡터를 양의 성분으로 잡을 수 있다.
 
 무한 상태에서는 재귀성만으로 부족하다. 정수 위의 단순 대칭 [무작위 걷기](random-walks.md)는 기약이고 재귀적이지만 영재귀적(null recurrent)이라 정상분포가 없다. 균일 측도는 불변이되 유한 측도가 아니다.
 
@@ -113,6 +143,8 @@ $$
 \big\Vert\mu_0P^{\thinspace n}-\pi\big\Vert_{\mathrm{TV}}\ \le\ C\thinspace\vert\lambda_2\vert^{\thinspace n}
 $$
 
+직관 절의 연쇄에서 $P$ 의 대각합은 $0.8$, 행렬식은 $0.35$ 이고 고윳값 $1$ 을 빼면 나머지 둘은 $t^2+0.2t+0.35=0$ 의 근 $-0.1\pm 0.583i$ 다. 그 절댓값은 $\sqrt{0.35}\approx 0.59$ 이고, A 에서 출발하면 총변동 거리가 $10$ 걸음에 약 $0.003$, $20$ 걸음에 약 $0.00002$ 로 줄어든다.
+
 비주기성을 빼면 결론이 깨진다. 두 상태를 확정적으로 왕복하는 연쇄에서는 $P^2$ 이 항등행렬이라 $n$ 단계 전이확률이 0 과 1 사이를 진동한다. 그때에도 정상분포는 각 성분 $1/2$ 로 유일하게 존재하고 시간 평균은 수렴한다([에르고딕 정리](ergodic-theorem.md)). 기약이고 양재귀인 연쇄에서 $f$ 가 $\pi$ 에 대해 적분 가능하면 확률 1 로 다음이 성립한다.
 
 $$
@@ -127,11 +159,22 @@ $$
 \pi_i\thinspace p_{ij}=\pi_j\thinspace p_{ji}\qquad(\forall i,j)
 $$
 
-양변을 $i$ 에 대해 더하면 $\pi P=\pi$ 가 나온다. 역은 성립하지 않으므로 상세균형은 충분조건이다. 가역 연쇄에서는 $P$ 가 적절한 내적에 대해 [자기수반](spectral-theorem.md)이 되어 고윳값이 모두 [실수](real-numbers.md)이고 스펙트럼 이론을 쓸 수 있다. [그래프](graphs.md) 위의 단순 무작위 걷기가 그 예이고 정상분포가 차수에 비례한다.
+양변을 $i$ 에 대해 더하면 $\pi P=\pi$ 가 나온다.
+
+$$
+\begin{aligned}
+\sum_i\pi_ip_{ij}&=\pi_j\sum_ip_{ji}\cr
+&=\pi_j
+\end{aligned}
+$$
+
+역은 성립하지 않으므로 상세균형은 충분조건이다. 가역 연쇄에서는 $P$ 가 적절한 내적에 대해 [자기수반](spectral-theorem.md)이 되어 고윳값이 모두 [실수](real-numbers.md)이고 스펙트럼 이론을 쓸 수 있다. [그래프](graphs.md) 위의 단순 무작위 걷기가 그 예이고 정상분포가 차수에 비례한다.
 
 $$
 \pi_v=\frac{\deg v}{2\vert E\vert}
 $$
+
+변 $vw$ 가 있으면 $p_{vw}=1/\deg v$ 이므로 $\pi_vp_{vw}=1/(2\vert E\vert)$ 이고, 이 값이 $v$ 와 $w$ 에 대해 대칭이어서 상세균형이 성립한다. 직관 절의 연쇄는 B 에서 A 로 가는 확률이 $0$ 인데 A 에서 B 로는 $0.5$ 여서 상세균형을 만족하지 않지만 정상분포는 있다.
 
 이 관계가 [그래프 Laplacian](graph-laplacian.md)과 [유효저항](effective-resistance.md)을 통해 도달시간 · 혼합시간 추정으로 이어진다.
 
@@ -145,7 +188,7 @@ $$
 P'=\alpha P+(1-\alpha)\frac{1}{n}J,\qquad \alpha=0.85
 $$
 
-$P'$ 는 모든 성분이 양수이므로 기약이고 비주기적이다.[^2] 수렴 정리에 따라 PageRank 가 그 유일한 정상분포이고, 반복법의 수렴 속도는 $\vert\lambda\_2\vert\le\alpha$ 에서 나온다.
+$P'$ 는 모든 성분이 양수이므로 기약이고 비주기적이다.[^2] 수렴 정리에 따라 PageRank 가 그 유일한 정상분포이고, 반복법의 수렴 속도는 $\vert\lambda\_2\vert\le\alpha$ 에서 나온다. 고윳값 $\lambda\ne 1$ 의 왼쪽 고유벡터 $v$ 는 $P'\mathbf 1=\mathbf 1$ 에서 $\lambda v\mathbf 1=vP'\mathbf 1=v\mathbf 1$ 이므로 성분 합 $v\mathbf 1$ 이 $0$ 이다. 그러면 $vJ=0$ 이어서 $\lambda v=\alpha vP$ 이고, $\lambda/\alpha$ 가 $P$ 의 고윳값이라 절댓값이 $1$ 이하다.
 
 ## Markov 연쇄 Monte Carlo
 

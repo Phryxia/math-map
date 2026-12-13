@@ -33,7 +33,10 @@ $s\_t$ 는 유한집합 $S$ 의 원소이고 $o\_t$ 는 관측 공간의 원소�
 직관 절의 동전에서는 $S=\lbrace A,B\rbrace$, 관측 공간은 $\lbrace H,T\rbrace$ 이고 $H$ 가 앞면이다. 매개변수는 다음과 같다.
 
 $$
-\pi=(0.5,\thinspace 0.5),\qquad (a\_{ij})=\begin{pmatrix}0.8&0.2\cr 0.2&0.8\end{pmatrix},\qquad b\_A(H)=0.9,\quad b\_B(H)=0.5
+\begin{aligned}
+\pi&=(0.5,\thinspace 0.5),\qquad (a\_{ij})=\begin{pmatrix}0.8&0.2\cr 0.2&0.8\end{pmatrix}\cr
+b\_A(H)&=0.9,\qquad b\_B(H)=0.5
+\end{aligned}
 $$
 
 상태열 $(A,A)$ 와 관측열 $(H,H)$ 의 결합확률은 다음과 같다.
@@ -47,7 +50,10 @@ $$
 **전향 변수(forward variable)** $\alpha\_t$ 와 **후향 변수(backward variable)** $\beta\_t$ 는 다음 확률이다.
 
 $$
-\alpha\_t(i)=P(o\_{1:t},s\_t=i),\qquad \beta\_t(i)=P(o\_{t+1:T}\mid s\_t=i)
+\begin{aligned}
+\alpha\_t(i)&=P(o\_{1:t},s\_t=i)\cr
+\beta\_t(i)&=P(o\_{t+1:T}\mid s\_t=i)
+\end{aligned}
 $$
 
 $\beta\_T(i)=1$ 로 둔다. 동전에서 관측열이 $(H,H)$ 이면 $\alpha\_1(A)=0.45$, $\alpha\_1(B)=0.25$ 이고, 직관 절의 계산대로 $\alpha\_2(A)=0.369$, $\alpha\_2(B)=0.145$ 다. 후향 변수는 $\beta\_2(A)=\beta\_2(B)=1$ 이고, $\beta\_1(A)=0.8\times 0.9+0.2\times 0.5=0.82$, $\beta\_1(B)=0.2\times 0.9+0.8\times 0.5=0.58$ 이다. $\beta\_1(A)$ 는 첫 동전이 $A$ 일 때 둘째 결과가 앞면일 확률이다.
@@ -65,12 +71,24 @@ $\beta\_T(i)=1$ 로 둔다. 동전에서 관측열이 $(H,H)$ 이면 $\alpha\_1(
 모형의 결합분포는 다음 조건부 독립 가정 둘과 동치다.
 
 $$
-P(s\_t\mid s\_{1:t-1})=P(s\_t\mid s\_{t-1}),\qquad P(o\_t\mid s\_{1:T},o\_{1:t-1})=P(o\_t\mid s\_t)
+\begin{aligned}
+P(s\_t\mid s\_{1:t-1})&=P(s\_t\mid s\_{t-1})\cr
+P(o\_t\mid s\_{1:T},o\_{1:t-1})&=P(o\_t\mid s\_t)
+\end{aligned}
 $$
 
 앞 식은 상태열이 Markov 연쇄라는 뜻이고, 뒤 식은 관측이 같은 시점의 상태에만 의존한다는 뜻이다. 관측열 자체는 Markov 연쇄가 아니다.
 
-전향 변수와 후향 변수의 곱은 $\alpha\_t(i)\beta\_t(i)=P(o\_{1:T},s\_t=i)$ 다. 뒤 가정에 따라 $s\_t$ 가 주어지면 $o\_{t+1:T}$ 와 $o\_{1:t}$ 가 독립이므로 이 등식이 성립한다. 동전에서는 다음과 같이 $P(H,H)$ 가 다시 나온다.
+전향 변수와 후향 변수의 곱은 $\alpha\_t(i)\beta\_t(i)=P(o\_{1:T},s\_t=i)$ 다. 관측열을 $t$ 에서 앞뒤로 나눠 곱셈 규칙을 쓴다.
+
+$$
+\begin{aligned}
+P(o\_{1:T},s\_t=i)&=P(o\_{1:t},s\_t=i)\cr
+&\quad\cdot P(o\_{t+1:T}\mid o\_{1:t},s\_t=i)
+\end{aligned}
+$$
+
+두 가정에 따라 $s\_t$ 가 주어지면 $o\_{t+1:T}$ 와 $o\_{1:t}$ 가 독립이므로, 둘째 인자에서 $o\_{1:t}$ 를 지울 수 있고 그것이 $\beta\_t(i)$ 다. 동전에서는 다음과 같이 $P(H,H)$ 가 다시 나온다.
 
 $$
 0.45\times 0.82+0.25\times 0.58=0.369+0.145=0.514
@@ -81,7 +99,10 @@ $$
 $\alpha\_t$ 는 다음 재귀를 따르고, $P(o\_{1:T})=\sum\_i\alpha\_T(i)$ 다.
 
 $$
-\alpha\_1(i)=\pi\_i b\_i(o\_1),\qquad \alpha\_{t+1}(j)=b\_j(o\_{t+1})\sum\_{i\in S}\alpha\_t(i)a\_{ij}
+\begin{aligned}
+\alpha\_1(i)&=\pi\_i b\_i(o\_1)\cr
+\alpha\_{t+1}(j)&=b\_j(o\_{t+1})\sum\_{i\in S}\alpha\_t(i)a\_{ij}
+\end{aligned}
 $$
 
 증명의 요지는 $\alpha\_{t+1}(j)$ 를 $s\_t$ 에 대해 쪼개는 것이다. $P(o\_{1:t+1},s\_t=i,s\_{t+1}=j)$ 에서 $o\_{t+1}$ 은 $s\_{t+1}=j$ 에만, $s\_{t+1}=j$ 는 $s\_t=i$ 에만 의존하므로 이 값이 $\alpha\_t(i)a\_{ij}b\_j(o\_{t+1})$ 로 갈라지고, $i$ 에 대해 더하면 재귀식이 된다.
@@ -96,13 +117,17 @@ $$
 \beta\_t(i)=\sum\_{j\in S}a\_{ij}b\_j(o\_{t+1})\beta\_{t+1}(j)
 $$
 
+$s\_{t+1}=j$ 로 쪼개면, $s\_t=i$ 에서 $j$ 로 갈 확률 $a\_{ij}$, $j$ 에서 $o\_{t+1}$ 이 나올 확률 $b\_j(o\_{t+1})$, $j$ 에서 나머지 관측이 나올 확률 $\beta\_{t+1}(j)$ 의 곱이 된다. 정의 절의 $\beta\_1(A)=0.8\times 0.9\times 1+0.2\times 0.5\times 1$ 이 이 식이다.
+
 두 변수를 함께 쓰면 시점 $t$ 의 상태에 대한 사후분포가 나온다.
 
 $$
 \gamma\_t(i)=P(s\_t=i\mid o\_{1:T})=\frac{\alpha\_t(i)\beta\_t(i)}{\sum\_{j\in S}\alpha\_t(j)\beta\_t(j)}
 $$
 
-$\gamma\_t$ 는 관측열 전체를 조건으로 준 분포이고, $\alpha\_t$ 만 정규화한 것은 $t$ 까지의 관측만 조건으로 준 분포다. 앞을 평활(smoothing), 뒤를 여과(filtering)라 한다.
+분모는 앞 절의 등식으로 $P(o\_{1:T})$ 이고, 분자를 그것으로 나눈 것이 조건부 확률의 정의다. $\gamma\_t$ 는 관측열 전체를 조건으로 준 분포이고, $\alpha\_t$ 만 정규화한 것은 $t$ 까지의 관측만 조건으로 준 분포다. 앞을 평활(smoothing), 뒤를 여과(filtering)라 한다.
+
+동전에서 관측이 $(H,H)$ 이면 첫 동전이 $A$ 였을 사후확률은 $\gamma\_1(A)=0.369/0.514\approx 0.718$ 이다. 첫 관측만 본 여과 확률은 $0.45/0.70\approx 0.643$ 이고, 둘째 앞면을 보고 나서 $A$ 쪽으로 더 기운다.
 
 ## Viterbi 알고리즘
 
@@ -115,8 +140,22 @@ $$
 그러면 다음이 성립한다.
 
 $$
-\delta\_1(i)=\pi\_i b\_i(o\_1),\qquad \delta\_{t+1}(j)=b\_j(o\_{t+1})\max\_{i\in S}\delta\_t(i)a\_{ij}
+\begin{aligned}
+\delta\_1(i)&=\pi\_i b\_i(o\_1)\cr
+\delta\_{t+1}(j)&=b\_j(o\_{t+1})\max\_{i\in S}\delta\_t(i)a\_{ij}
+\end{aligned}
 $$
+
+동전에서 $\delta\_1=(0.45,\thinspace 0.25)$ 이다.
+
+$$
+\begin{aligned}
+\delta\_2(A)&=0.9\times\max(0.45\times 0.8,\thinspace 0.25\times 0.2)=0.324\cr
+\delta\_2(B)&=0.5\times\max(0.45\times 0.2,\thinspace 0.25\times 0.8)=0.1
+\end{aligned}
+$$
+
+$\delta\_2(A)$ 의 최댓값은 앞 상태 $A$ 에서 왔고, $\delta\_2(B)$ 의 최댓값은 앞 상태 $B$ 에서 왔다. 큰 쪽 $0.324$ 에서 거꾸로 따라가면 $(A,A)$ 이다.
 
 증명의 요지는 최적성 원리(principle of optimality)다. $s\_{t+1}=j$ 로 끝나는 최적 앞부분에서 $s\_t=i$ 라면, 그 앞부분의 $t$ 까지는 $s\_t=i$ 로 끝나는 최적 앞부분이어야 한다. 아니라면 그 부분만 바꿔 더 큰 값을 얻는다. 최댓값을 준 $i$ 를 시점마다 기록해 두고 $\delta\_T$ 의 최대점에서 거꾸로 따라가면 상태열이 복원된다.
 
@@ -148,11 +187,32 @@ $$
 \xi\_t(i,j)=P(s\_t=i,s\_{t+1}=j\mid o\_{1:T})
 $$
 
-전향 후향 변수로 계산한 뒤 다음으로 갱신한다.
+전향 후향 변수로 계산한다. 시점 $t$ 까지는 $\alpha\_t(i)$, 한 걸음은 $a\_{ij}b\_j(o\_{t+1})$, 그 뒤는 $\beta\_{t+1}(j)$ 가 맡으므로 다음과 같다.
 
 $$
-\hat a\_{ij}=\frac{\sum\_{t=1}^{T-1}\xi\_t(i,j)}{\sum\_{t=1}^{T-1}\gamma\_t(i)},\qquad \hat\pi\_i=\gamma\_1(i)
+\xi\_t(i,j)=\frac{\alpha\_t(i)a\_{ij}b\_j(o\_{t+1})\beta\_{t+1}(j)}{P(o\_{1:T})}
 $$
+
+동전에서 $\xi\_1(A,A)$ 는 다음과 같다.
+
+$$
+\begin{aligned}
+\xi\_1(A,A)&=0.45\times 0.8\times 0.9\times 1/0.514\cr
+&\approx 0.630
+\end{aligned}
+$$
+
+그런 다음 기대 빈도의 비로 갱신한다.
+
+$$
+\begin{aligned}
+\hat a\_{ij}&=\frac{\sum\_{t=1}^{T-1}\xi\_t(i,j)}{\sum\_{t=1}^{T-1}\gamma\_t(i)}\cr
+\hat b\_i(k)&=\frac{\sum\_{t:\thinspace o\_t=k}\gamma\_t(i)}{\sum\_{t=1}^{T}\gamma\_t(i)}\cr
+\hat\pi\_i&=\gamma\_1(i)
+\end{aligned}
+$$
+
+$\hat a\_{ij}$ 의 분자는 $i$ 에서 $j$ 로 옮긴 횟수의 기댓값이고 분모는 $i$ 에서 떠난 횟수의 기댓값이다. $\hat b\_i(k)$ 는 $i$ 에 있던 시점 가운데 $k$ 가 관측된 비율의 기댓값이다.
 
 이 갱신은 [기댓값 최대화 알고리즘](em-algorithm.md)을 은닉 Markov 모형에 적용한 것이고, 한 번 돌 때마다 $P(o\_{1:T})$ 가 줄지 않는다. 수렴하는 곳은 우도의 정류점이며 전역 최대점이라는 보장은 없다[^1].
 

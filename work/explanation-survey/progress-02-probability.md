@@ -1,6 +1,6 @@
 # 진행 02-probability
 
-상태: 진행 중 (61/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 62 jensen-inequality.
+상태: 진행 중 (71/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 72 normal-distribution.
 
 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 순서다.
 
@@ -69,6 +69,16 @@
 | doob-meyer-decomposition | 한 줄 블록을 여러 줄로 나누고, 칸마다 보정항 λh, N_t − λt 의 마틴게일 검산, 류 (D) 의 까닭, B_t² 조건부 기댓값을 적었다 |
 | covariance | 정의의 전개, 합의 분산의 이중합, X 와 X² 예의 적률, 최적 선형 예측의 유도와 최소 오차, 표본 공분산의 불편성을 적었다 |
 | benford-law | 유효숫자와 로그 소수 부분의 관계, 첫 자리 확률의 차, 독립 곱의 Fourier 계수 분해, 로그정규 계수의 출처, Fibonacci 점근과 자연수 비율의 극한을 적었다(수치는 모두 검산해 맞았다) |
+| jensen-inequality | 받침선이 있는 까닭, 기댓값 부등식의 전개, 조건부 꼴의 가산 받침선 증명, 거듭제곱 평균을 0과 r과 s 순서로 제한한 식, KL 이 음이 아닌 까닭을 적었다 |
+| large-deviations | 이항 단조성과 log(n+1)/n 논법, 동전의 Λ* 유도, Λ* 의 볼록성과 유일한 영점, Markov 상계, 기울인 밀도, Sanov 의 KL 수치를 적었다 |
+| gartner-ellis | 반례의 Λ* 계산, Markov 연쇄의 행렬 곱과 Perron 고윳값, 이차식 검산을 적었다. 상관 동전의 Λ*(0.8) 이 약 0.022 로 독립 동전 0.193 보다 아홉 배쯤 느리다는 수치를 계산해 넣었다 |
+| markov-chains | μP 곱의 뜻, 정상분포를 푼 과정, 주기 증명, Chapman-Kolmogorov, 귀환 시간 검산, 고윳값과 수렴 속도 수치, 상세 균형, PageRank 고윳값 상한을 적었다 |
+| branching-processes | 이차식 인수분해, 생성함수 합성과 평균, 가장 작은 근 증명, 볼록성과 접선, 임계에서 생존 확률이 약 2/n 으로 주는 수치, W_n 이 마팅게일인 까닭을 적었다 |
+| hidden-markov-model | 한 줄 수식을 나누고, αβ 곱 유도, 평활과 필터링 수치 비교, Viterbi 예의 역추적, ξ 수치, Baum-Welch 의 방출 확률 갱신을 적었다 |
+| kesten-stigum-theorem | 한 줄 블록을 풀고, 예 분포의 원시함수, 척추 밀도 유도, 꼬리합 상계, Borel-Cantelli 상수를 적었다. 개수 기호를 절댓값으로 바꿨다 |
+| branching-random-walk | 한 줄 블록을 풀고, 가우스 꼬리, ψ 유도, θ* 최소화와 속도, Markov 상계, 두째 조건의 대수, 척추 한 걸음 평균을 적었다 |
+| markov-chain-monte-carlo | 불변성 적분, Gibbs 채택 확률 1, MH 의 min 경우 나누기, 점근 분산 유도, AR(1) 유효 표본 수와 이변량 Gibbs 예를 적었다 |
+| markov-decision-process | 한 줄 블록을 풀고, 등비급수 10, 가치 반복의 3.52 와 닫힌 꼴, 축약 부등식 단계, 정책 개선의 단조 논법, 예의 정책 반복과 LP 를 적었다 |
 
 ## 남긴 문제 (아이겐이 정할 것, 다음 회차 후보)
 
