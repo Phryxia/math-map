@@ -12,7 +12,22 @@ $$
 X_{k+1}=(1-\theta h)X_k+\xi_k
 $$
 
-분산을 $v_k$ 라 하면 잡음이 앞의 값과 독립이므로 $v_{k+1}=(1-\theta h)^2v_k+\sigma^2h$ 이다. 이 점화식은 $v=(1-\theta h)^2v+\sigma^2h$ 를 만족하는 값으로 수렴하고, 그 값은 $v=\sigma^2/\bigl(\theta(2-\theta h)\bigr)$ 이다.
+분산을 $v_k$ 라 하면 잡음이 앞의 값과 독립이므로 두 분산이 더해진다.
+
+$$
+v_{k+1}=(1-\theta h)^2v_k+\sigma^2h
+$$
+
+$\theta h\lt 1$ 이면 $(1-\theta h)^2\lt 1$ 이어서 이 점화식은 고정점으로 수렴한다. 고정점 $v$ 는 다음과 같이 풀린다.
+
+$$
+\begin{aligned}
+v&=(1-\theta h)^2v+\sigma^2h\cr
+\bigl(1-(1-\theta h)^2\bigr)v&=\sigma^2h\cr
+\theta h(2-\theta h)\thinspace v&=\sigma^2h\cr
+v&=\frac{\sigma^2}{\theta(2-\theta h)}
+\end{aligned}
+$$
 
 $h\to 0$ 이면 이 값은 $\sigma^2/(2\theta)$ 다. 마찰이 강할수록, 잡음이 약할수록 속도가 $0$ 근처에 모인다. 칸마다 정규 잡음을 일차식으로 더하므로 $X_k$ 는 언제나 정규분포를 따른다.
 
@@ -38,7 +53,18 @@ $$
 X_t=e^{-\theta t}X_0+\sigma\int_0^te^{-\theta(t-s)}\thinspace dB_s
 $$
 
-증명의 요지는 다음과 같다. [Itô 적분](ito-integral.md)의 곱 규칙을 $e^{\theta t}X_t$ 에 적용하면 $d(e^{\theta t}X_t)=e^{\theta t}\sigma\thinspace dB_t$ 이다. $e^{\theta t}$ 는 유한 변동이므로 Itô 보정항이 없다. 양변을 $0$ 부터 $t$ 까지 적분한다.
+증명의 요지는 다음과 같다. [Itô 적분](ito-integral.md)의 곱 규칙을 $e^{\theta t}X_t$ 에 적용한다. $e^{\theta t}$ 는 유한 변동이므로 Itô 보정항이 없고, 마찰 항이 지워진다.
+
+$$
+\begin{aligned}
+d(e^{\theta t}X_t)
+&=\theta e^{\theta t}X_t\thinspace dt+e^{\theta t}\thinspace dX_t\cr
+&=\theta e^{\theta t}X_t\thinspace dt+e^{\theta t}(-\theta X_t\thinspace dt+\sigma\thinspace dB_t)\cr
+&=\sigma e^{\theta t}\thinspace dB_t
+\end{aligned}
+$$
+
+양변을 $0$ 부터 $t$ 까지 적분하고 $e^{\theta t}$ 로 나눈다.
 
 ## 분포
 
@@ -60,13 +86,39 @@ $$
 \mathrm{Cov}(X_s,X_t)=\frac{\sigma^2}{2\theta}e^{-\theta\vert t-s\vert}
 $$
 
-증명의 요지는 다음과 같다. $s\le t$ 이면 해의 표현에서 $X_t=e^{-\theta(t-s)}X_s+\sigma\int_s^te^{-\theta(t-u)}\thinspace dB_u$ 이고, 뒤의 항은 $X_s$ 와 독립이다.
+증명의 요지는 다음과 같다. $s\le t$ 이면 해의 표현을 시각 $s$ 에서 다시 시작해 다음과 같이 쓴다.
+
+$$
+X_t=e^{-\theta(t-s)}X_s+\sigma\int_s^te^{-\theta(t-u)}\thinspace dB_u
+$$
+
+뒤의 항은 $s$ 이후의 Brown 운동 증분만 쓰므로 $X_s$ 와 독립이고 평균이 $0$ 이다. 그래서 공분산은 앞의 항에서만 나온다.
+
+$$
+\begin{aligned}
+\mathrm{Cov}(X_s,X_t)
+&=e^{-\theta(t-s)}\mathrm{Var}(X_s)\cr
+&=\frac{\sigma^2}{2\theta}e^{-\theta(t-s)}
+\end{aligned}
+$$
 
 Ornstein–Uhlenbeck 과정은 Markov 성질을 가지면서 정상인 Gauss 과정이다. 거꾸로 평균이 $0$ 이고 연속인 정상 Gauss 과정이 Markov 성질을 가지면 상수 과정이거나 Ornstein–Uhlenbeck 과정이다. 이것을 Doob 정리(Doob's theorem)라 한다.[^1]
 
 ## 생성작용소와 Fokker–Planck 방정식
 
-이 과정의 생성작용소(generator)는 $Lf(x)=-\theta xf'(x)+\frac{\sigma^2}2f''(x)$ 이다. 밀도 $p(t,x)$ 는 [Fokker–Planck 방정식](fokker-planck.md) $\partial_tp=\partial_x(\theta xp)+\frac{\sigma^2}2\partial_x^2p$ 를 만족하고, 정상분포의 밀도 $\propto e^{-\theta x^2/\sigma^2}$ 은 우변을 $0$ 으로 만든다.
+생성작용소(generator) $L$ 은 함수 $f$ 에 대해 $f(X_t)$ 의 기댓값이 짧은 시간에 변하는 비율이다. 이 과정에서는 다음과 같다.
+
+$$
+Lf(x)=-\theta xf'(x)+\tfrac{\sigma^2}2f''(x)
+$$
+
+밀도 $p(t,x)$ 는 다음 [Fokker–Planck 방정식](fokker-planck.md)을 만족한다.
+
+$$
+\partial_tp=\partial_x(\theta xp)+\tfrac{\sigma^2}2\partial_x^2p
+$$
+
+정상분포의 밀도 $p\propto e^{-\theta x^2/\sigma^2}$ 은 $\frac{\sigma^2}2\partial_xp=-\theta xp$ 를 만족한다. 그래서 우변을 $\partial_x$ 로 묶은 $\partial_x\bigl(\theta xp+\frac{\sigma^2}2\partial_xp\bigr)$ 가 $0$ 이 되어 $\partial_tp=0$ 이다.
 
 # 활용
 

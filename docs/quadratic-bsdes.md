@@ -14,9 +14,15 @@ $$
 Y_0=\frac{1}{\gamma}\log\mathbb E\lbrack e^{\gamma\xi}\rbrack
 $$
 
-손실이 [Brown 운동](brownian-motion.md)의 끝값 $\xi=W_T$ 이면 $W_T$ 가 평균 $0$, 분산 $T$ 인 정규분포이므로 $Y_0=\frac{\gamma T}{2}$ 이다. 평균 손실은 $0$ 이지만 보험료는 양수다. 시각 $t$ 까지 본 뒤 남은 손실의 보험료는 $Y_t=W_t+\frac{\gamma}{2}(T-t)$ 이다.
+손실이 [Brown 운동](brownian-motion.md)의 끝값 $\xi=W_T$ 이면 $W_T$ 가 평균 $0$, 분산 $T$ 인 정규분포이므로 $\mathbb E\lbrack e^{\gamma W_T}\rbrack=e^{\gamma^2T/2}$ 이다.
 
-이 $Y$ 는 $dY_t=-\frac{\gamma}{2}\thinspace dt+dW_t$ 를 만족한다. $Z_t=1$ 로 두면 표류항이 $-\frac{\gamma}{2}Z_t^2$ 이므로, $Y$ 는 생성자 $f(z)=\frac{\gamma}{2}z^2$ 인 BSDE 의 해다. 이 생성자는 $z$ 가 커질 때 기울기도 한없이 커져 Lipschitz 조건을 만족하지 않는다.
+$$
+Y_0=\frac1\gamma\cdot\frac{\gamma^2T}{2}=\frac{\gamma T}{2}
+$$
+
+평균 손실은 $0$ 이지만 보험료는 양수다. 시각 $t$ 까지 본 뒤 남은 손실의 보험료는 $Y_t=W_t+\frac{\gamma}{2}(T-t)$ 이다.
+
+이 $Y$ 는 $dY_t=-\frac{\gamma}{2}\thinspace dt+dW_t$ 를 만족한다. BSDE 의 해는 $dY_t=-f(Z_t)\thinspace dt+Z_t\thinspace dW_t$ 꼴로 움직이는 쌍 $(Y,Z)$ 다. $Z_t=1$ 로 두면 표류항이 $-\frac{\gamma}{2}Z_t^2$ 이므로, $Y$ 는 생성자 $f(z)=\frac{\gamma}{2}z^2$ 인 BSDE 의 해다. 이 생성자는 $z$ 가 커질 때 기울기도 한없이 커져 Lipschitz 조건을 만족하지 않는다.
 
 손실이 $\xi=W_T^2$ 이고 $\gamma=1$ 이면 $T\lt\frac12$ 에서 $\mathbb E\lbrack e^{W_T^2}\rbrack=(1-2T)^{-1/2}$ 이고 보험료는 $-\frac12\log(1-2T)$ 이다. $T$ 가 $\frac12$ 에 다가가면 보험료가 한없이 커지고 $T\ge\frac12$ 에서는 정의되지 않는다. 이차 증가에서는 끝값의 크기에 조건이 필요하다.
 
@@ -34,7 +40,21 @@ $$
 Y_t=\xi+\int_t^T f(s,Y_s,Z_s)\thinspace ds-\int_t^T Z_s\thinspace dW_s
 $$
 
-직관 절의 보험료는 $f(z)=\frac{\gamma}{2}\vert z\vert^2$ 인 경우다. $\xi$ 가 유계이면 $U_t=e^{\gamma Y_t}$ 에 Itô 공식을 쓸 때 $dt$ 항이 서로 지워져 $dU_t=\gamma U_tZ_t\thinspace dW_t$ 이고, $U$ 가 유계 martingale 이므로 $Y_t=\frac1\gamma\log\mathbb E\lbrack e^{\gamma\xi}\mid\mathcal F_t\rbrack$ 다.
+직관 절의 보험료는 $f(z)=\frac{\gamma}{2}\vert z\vert^2$ 인 경우다. 이때 $dY_t=-\frac\gamma2\vert Z_t\vert^2dt+Z_t\thinspace dW_t$ 이고, $U_t=e^{\gamma Y_t}$ 에 Itô 공식을 쓰면 $dt$ 항이 서로 지워진다.
+
+$$
+\begin{aligned}
+dU_t&=\gamma U_t\thinspace dY_t+\tfrac{\gamma^2}{2}U_t\vert Z_t\vert^2dt\cr
+&=\gamma U_t\bigl(-\tfrac\gamma2\vert Z_t\vert^2dt+Z_t\thinspace dW_t\bigr)+\tfrac{\gamma^2}{2}U_t\vert Z_t\vert^2dt\cr
+&=\gamma U_tZ_t\thinspace dW_t
+\end{aligned}
+$$
+
+$\xi$ 가 유계이면 $U$ 가 유계 martingale 이고 $U_T=e^{\gamma\xi}$ 이므로 다음이 나온다.
+
+$$
+Y_t=\frac1\gamma\log\mathbb E\lbrack e^{\gamma\xi}\mid\mathcal F_t\rbrack
+$$
 
 # 성질
 
@@ -76,7 +96,18 @@ $$
 \partial_tu+\mathcal Lu+\frac{\gamma}{2}\vert\sigma^{\mathsf T}\nabla u\vert^2=0
 $$
 
-$v=e^{\gamma u}$ 로 두면 $v$ 는 선형 방정식 $\partial_tv+\mathcal Lv=0$ 을 만족한다. 정의 절의 $U=e^{\gamma Y}$ 가 이 변환을 확률 과정 쪽에서 쓴 것이다. [Burgers 방정식](burgers-equation.md)을 [열방정식](heat-equation.md)으로 바꾸는 Cole–Hopf 변환과 같은 꼴이다.
+$\mathcal L$ 은 상태 과정 $X$ 의 생성작용소이고 $\sigma$ 는 그 확산 계수다. $v=e^{\gamma u}$ 로 두면 연쇄법칙으로 $\partial_tv=\gamma v\thinspace\partial_tu$ 이고, $\mathcal Lv$ 에는 이차 미분에서 나온 항이 하나 더 붙는다.
+
+$$
+\begin{aligned}
+\partial_tv+\mathcal Lv
+&=\gamma v\bigl(\partial_tu+\mathcal Lu\bigr)+\tfrac{\gamma^2}{2}v\vert\sigma^{\mathsf T}\nabla u\vert^2\cr
+&=\gamma v\Bigl(\partial_tu+\mathcal Lu+\tfrac{\gamma}{2}\vert\sigma^{\mathsf T}\nabla u\vert^2\Bigr)\cr
+&=0
+\end{aligned}
+$$
+
+그래서 $v$ 는 선형 방정식 $\partial_tv+\mathcal Lv=0$ 을 만족한다. 정의 절의 $U=e^{\gamma Y}$ 가 이 변환을 확률 과정 쪽에서 쓴 것이다. [Burgers 방정식](burgers-equation.md)을 [열방정식](heat-equation.md)으로 바꾸는 Cole–Hopf 변환과 같은 꼴이다.
 
 ## 연립 방정식
 

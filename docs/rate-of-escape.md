@@ -18,31 +18,57 @@
 
 $G$ 를 유한 생성집합 $S$ 를 갖는 군, $\vert g\vert$ 를 $S$ 에 대한 낱말 길이, $\mu$ 를 받침이 유한하고 그 받침이 생성하는 반군이 $G$ 인 확률측도라 하자. $\mu$ 에 대한 [무작위 걷기](random-walks.md) $X_n=s_1\cdots s_n$ 의 **탈출 속도** 는 다음 극한이다.
 
-$$\ell(\mu)=\lim_{n\to\infty}\frac{\vert X_n\vert}{n}$$
+$$
+\ell(\mu)=\lim_{n\to\infty}\frac{\vert X_n\vert}{n}
+$$
 
 극한은 거의 확실하게, 그리고 $L^1$ 에서 존재하고 상수다. 직관 절의 자유군에서는 $\ell=1/2$ 이고, $\mathbb Z$ 의 걷기에서는 $\ell=\vert 2p-1\vert$ 다.
 
 ## 점근 엔트로피와 지수 증가율
 
-$\mu$ 의 $n$ 겹 합성곱 $\mu^{\ast n}$ 의 [Shannon 엔트로피](entropy.md)를 $H(\mu^{\ast n})$ 이라 할 때, [Poisson 경계](poisson-boundary.md) 문서의 점근 엔트로피는 $h(\mu)=\lim_n H(\mu^{\ast n})/n$ 이다. 반지름 $n$ 인 공의 원소 수를 $\beta(n)$ 이라 할 때 **지수 증가율(exponential growth rate)** 은 $v=\lim_n\log\beta(n)/n$ 이다. 직관 절의 자유군에서는 $h=\frac12\log 3$, $v=\log 3$ 이다.
+$\mu$ 의 $n$ 겹 합성곱 $\mu^{\ast n}$ 은 $X_n$ 의 분포이고, 그 [Shannon 엔트로피](entropy.md)를 $H(\mu^{\ast n})$ 이라 한다. [Poisson 경계](poisson-boundary.md) 문서의 점근 엔트로피는 걸음당 늘어나는 위치의 불확실성이다. 반지름 $n$ 인 공의 원소 수를 $\beta(n)$ 이라 할 때, 반지름이 하나 늘 때 공의 크기가 늘어나는 비율의 로그를 **지수 증가율(exponential growth rate)** $v$ 라 한다.
+
+$$
+\begin{aligned}
+h(\mu)&=\lim_{n\to\infty}\frac{H(\mu^{\ast n})}{n}\cr
+v&=\lim_{n\to\infty}\frac{\log\beta(n)}{n}
+\end{aligned}
+$$
+
+직관 절의 자유군에서는 $h=\frac12\log 3$, $v=\log 3$ 이다. 공의 원소 수 $\beta(n)=1+\sum_{k=1}^n4\cdot 3^{k-1}=2\cdot 3^n-1$ 이 $3^n$ 처럼 자라기 때문이다.
 
 # 성질
 
 ## 극한의 존재
 
-$\vert X_{n+m}\vert\le\vert X_n\vert+\vert X_n^{-1}X_{n+m}\vert$ 이고 $X_n^{-1}X_{n+m}=s_{n+1}\cdots s_{n+m}$ 은 $X_m$ 과 분포가 같다. 따라서 $\vert X_n\vert$ 는 걸음열의 이동에 대해 부분가법이고, [Kingman 부분가법 에르고딕 정리](kingman-subadditive-ergodic.md)로 $\vert X_n\vert/n$ 이 거의 확실하게 수렴한다. 극한은 꼬리 사건으로 정해지므로 상수다.
+낱말 길이의 삼각부등식으로 다음이 성립한다.
+
+$$
+\vert X_{n+m}\vert\le\vert X_n\vert+\vert X_n^{-1}X_{n+m}\vert
+$$
+
+$X_n^{-1}X_{n+m}$ 은 $n+1$ 번째부터 $n+m$ 번째까지의 걸음만 곱한 것이어서 $X_m$ 과 분포가 같다. 따라서 $\vert X_n\vert$ 는 걸음열의 이동에 대해 부분가법이고, [Kingman 부분가법 에르고딕 정리](kingman-subadditive-ergodic.md)로 $\vert X_n\vert/n$ 이 거의 확실하게 수렴한다. 극한은 꼬리 사건으로 정해지므로 상수다.
 
 ## Guivarc'h 기본 부등식
 
 정리(Guivarc'h 기본 부등식, Guivarc'h's fundamental inequality). 다음이 성립한다[^1].
 
-$$h(\mu)\le\ell(\mu)\thinspace v$$
+$$
+h(\mu)\le\ell(\mu)\thinspace v
+$$
 
-증명의 요지. $\varepsilon\gt 0$ 을 잡으면 $n$ 이 클 때 $X_n$ 은 확률 $1-\delta_n$ 으로 반지름 $(\ell+\varepsilon)n$ 인 공에 있고 $\delta_n\to 0$ 이다. 이 공의 원소 수는 $e^{(v+\varepsilon)(\ell+\varepsilon)n}$ 이하이고, 받침이 반지름 $r$ 안에 있으면 $X_n$ 은 반지름 $rn$ 인 공 안에 있다. 엔트로피를 두 부분으로 나누어 어림하면 다음이 나온다.
+증명의 요지. $\varepsilon\gt 0$ 을 잡으면 $n$ 이 클 때 $X_n$ 은 확률 $1-\delta_n$ 으로 반지름 $(\ell+\varepsilon)n$ 인 공에 있고 $\delta_n\to 0$ 이다. 이 공의 원소 수는 $e^{(v+\varepsilon)(\ell+\varepsilon)n}$ 이하다. 받침이 반지름 $r$ 안에 있으면 $X_n$ 은 언제나 반지름 $rn$ 인 공 안에 있다. 엔트로피를 "작은 공 안"과 "그 밖" 두 경우로 나누어 어림한다. 각 경우 안의 엔트로피는 원소 수의 로그 이하이고, 어느 경우인지의 엔트로피는 $\log 2$ 이하다.
 
-$$H(\mu^{\ast n})\le(v+\varepsilon)(\ell+\varepsilon)n+\delta_n\log\beta(rn)+\log 2$$
+$$
+\begin{aligned}
+H(\mu^{\ast n})
+&\le(v+\varepsilon)(\ell+\varepsilon)n\cr
+&\quad+\delta_n\log\beta(rn)\cr
+&\quad+\log 2
+\end{aligned}
+$$
 
-$n$ 으로 나누고 $n\to\infty$, $\varepsilon\to 0$ 으로 보내면 부등식이 나온다.
+$\log\beta(rn)$ 은 $n$ 에 대해 많아야 일차로 자라고 $\delta_n\to 0$ 이다. 그래서 $n$ 으로 나누고 $n\to\infty$, $\varepsilon\to 0$ 으로 보내면 부등식이 나온다.
 
 직관 절의 자유군에서는 $h=\frac12\log 3=\ell v$ 로 등호가 성립한다. $\mathbb Z$ 의 치우친 걷기에서는 $v=0$ 이므로 $\ell\gt 0$ 이어도 $h=0$ 이다.
 
