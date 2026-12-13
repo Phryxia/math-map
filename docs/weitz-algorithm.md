@@ -20,7 +20,16 @@ $C_4$ 는 나무가 아니므로 $a$ 에서 같은 정점을 다시 밟지 않�
 
 ![뿌리 a 에서 b, c, d, a 로 내려가는 왼쪽 갈래와 d, c, b, a 로 내려가는 오른쪽 갈래. 왼쪽 끝의 a 는 검게 채웠고 오른쪽 끝의 a 는 점선 원으로 비웠다](figures/weitz-algorithm-saw-tree.svg)
 
-채운 잎은 부모에 인수 $0$ 을, 비운 잎은 인수 $1$ 을 준다. 왼쪽 갈래는 아래에서부터 $R=0,1,1/2$ 이고 오른쪽 갈래는 $R=1,1/2,2/3$ 이다. 뿌리에서는 $R_a=\frac{1}{1+1/2}\cdot\frac{1}{1+2/3}=\frac25$ 이므로 $a$ 가 들어 있을 확률은 $\frac{2/5}{1+2/5}=\frac27$ 이다. 그래프에서 센 값과 같다.
+채운 잎은 비가 무한대여서 부모에 인수 $0$ 을 주고, 비운 잎은 비가 $0$ 이어서 인수 $1$ 을 준다. 왼쪽 갈래의 $d,c,b$ 는 아래에서부터 $R=0,1,1/2$ 이고 오른쪽 갈래의 $b,c,d$ 는 $R=1,1/2,2/3$ 이다. 뿌리에서는 두 갈래의 인수를 곱한다.
+
+$$
+\begin{aligned}
+R_a&=\frac{1}{1+1/2}\cdot\frac{1}{1+2/3}=\frac23\cdot\frac35=\frac25\cr
+P(a\in I)&=\frac{R_a}{1+R_a}=\frac{2/5}{7/5}=\frac27
+\end{aligned}
+$$
+
+둘째 줄은 비 $R_a$ 를 확률로 되돌린 것이고, 그래프에서 센 값과 같다.
 
 # 정의
 
@@ -75,7 +84,16 @@ $$
 
 앞의 정점들을 비운 조건은 그 정점들을 지운 그래프와 같다. 각 인수를 자른 나무로 $1\pm\varepsilon/n$ 안으로 근사하면 곱은 $1\pm O(\varepsilon)$ 안에 든다. 그래서 $\lambda\lt\lambda_c(\Delta)$ 이면 최대 차수 $\Delta$ 인 그래프의 $Z_G(\lambda)$ 에 대한 완전 다항시간 근사 계획(fully polynomial-time approximation scheme, FPTAS)이 있다.
 
-$C_4$ 에서는 $\frac{7}{5}\cdot\frac{5}{3}\cdot\frac{3}{2}\cdot 2=7$ 이다. 첫 인수는 직관 절의 $a$ 가 비어 있을 확률 $5/7$ 에서, 나머지는 $a$ 를 지운 경로 $b\text{–}c\text{–}d$, $c\text{–}d$, $d$ 에서 나온다.
+$C_4$ 에서 정점을 $a,b,c,d$ 순으로 지우면 다음과 같다.
+
+$$
+\begin{aligned}
+Z_{C_4}(1)&=\frac{7}{5}\cdot\frac{5}{3}\cdot\frac{3}{2}\cdot 2\cr
+&=7
+\end{aligned}
+$$
+
+첫 인수는 직관 절의 $a$ 가 비어 있을 확률 $5/7$ 의 역수다. 둘째 인수는 $a$ 를 지운 경로 $b\text{–}c\text{–}d$ 의 독립집합 $5$ 개 가운데 $b$ 가 없는 것이 $3$ 개여서 나온다. 셋째와 넷째 인수도 같은 방법으로 경로 $c\text{–}d$ 와 정점 $d$ 하나에서 나온다.
 
 $\lambda\gt\lambda_c(\Delta)$ 이면 $\Delta$ 정칙 그래프에서 $Z_G(\lambda)$ 를 근사하는 무작위 다항시간 알고리즘도 $\mathrm{NP}=\mathrm{RP}$ 가 아닌 한 없으므로[^2], 계산이 쉬운 범위와 어려운 범위가 $\lambda_c(\Delta)$ 에서 갈린다.
 

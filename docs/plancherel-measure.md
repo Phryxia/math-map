@@ -18,9 +18,21 @@ $$
 M_n(\lambda)=\frac{(f^\lambda)^2}{n!}
 $$
 
-RSK 가 전단사이므로 $\sum_\lambda (f^\lambda)^2=n!$ 이고 $M_n$ 은 확률측도다. $S_n$ 에서 균등하게 고른 순열의 RSK 모양의 분포가 $M_n$ 이다. $n=3$ 이면 직관 절의 $1/6$, $4/6$, $1/6$ 이다.
+RSK 가 $S_n$ 에서 같은 모양의 대각표 쌍들로 가는 전단사이므로 다음 등식이 성립하고, $M_n$ 은 확률측도다.
 
-$f^\lambda$ 는 [갈고리 길이 공식](hook-length-formula.md)으로 계산되므로 $M_n(\lambda)=n!/\prod_{u\in\lambda}h(u)^2$ 다.
+$$
+\sum_{\lambda\vdash n}(f^\lambda)^2=n!
+$$
+
+$S_n$ 에서 균등하게 고른 순열의 RSK 모양의 분포가 $M_n$ 이다. $n=3$ 이면 직관 절의 $1/6$, $4/6$, $1/6$ 이다.
+
+$f^\lambda$ 는 [갈고리 길이 공식](hook-length-formula.md)으로 계산된다. 칸 $u$ 의 갈고리 길이를 $h(u)$ 라 하면 $f^\lambda=n!/\prod_u h(u)$ 이므로 다음과 같다.
+
+$$
+M_n(\lambda)=\frac{n!}{\prod_{u\in\lambda}h(u)^2}
+$$
+
+$(2,1)$ 의 갈고리 길이는 $3,1,1$ 이므로 $M_3\bigl((2,1)\bigr)=6/9=2/3$ 이고, 직관 절의 $4/6$ 과 같다.
 
 이름은 유한군의 정칙표현이 기약표현 $V$ 를 $\dim V$ 번 포함한다는 Plancherel 공식(Plancherel formula)에서 왔다. $S_n$ 의 기약표현 $S^\lambda$ 의 차원이 $f^\lambda$ 이므로 $M_n(\lambda)$ 는 정칙표현에서 $S^\lambda$ 성분이 차지하는 차원의 비율이다.
 
@@ -34,7 +46,13 @@ $$
 P(\lambda\to\lambda+c)=\frac{f^{\lambda+c}}{(n+1)\thinspace f^\lambda}
 $$
 
-$\sum_c f^{\lambda+c}=(n+1)f^\lambda$ 이므로 확률의 합은 $1$ 이다. 빈 도형에서 이 규칙으로 칸을 하나씩 붙이면 $n$ 번째 도형의 분포가 $M_n$ 이다. 이것을 Plancherel 성장 과정(Plancherel growth process)이라 한다. $(2,1)$ 에서는 $(3,1)$, $(2,2)$, $(2,1,1)$ 로 가는 확률이 $3/8$, $2/8$, $3/8$ 이다.
+붙일 수 있는 칸 $c$ 를 모두 더하면 다음 등식이 성립하므로 확률의 합은 $1$ 이다.
+
+$$
+\sum_c f^{\lambda+c}=(n+1)f^\lambda
+$$
+
+빈 도형에서 이 규칙으로 칸을 하나씩 붙이면 $n$ 번째 도형의 분포가 $M_n$ 이다. 이것을 Plancherel 성장 과정(Plancherel growth process)이라 한다. $(2,1)$ 에서는 $f^{(2,1)}=2$ 이고 $f^{(3,1)}=3$, $f^{(2,2)}=2$, $f^{(2,1,1)}=3$ 이므로, 세 도형으로 가는 확률은 각각을 $4\cdot 2=8$ 로 나눈 $3/8$, $2/8$, $3/8$ 이다.
 
 ## 극한 모양
 
@@ -44,21 +62,21 @@ $$
 \Omega(u)=\begin{cases}\dfrac2\pi\left(u\arcsin\dfrac u2+\sqrt{4-u^2}\right) & (\vert u\vert\le2)\cr \vert u\vert & (\vert u\vert\gt 2)\end{cases}
 $$
 
-경계가 가로축 위 $u=2$ 에서 $\vert u\vert$ 와 만나므로 첫 행의 길이는 $2\sqrt n$ 에 가깝다. 증명은 $M_n(\lambda)$ 를 갈고리 길이의 곱으로 적고, 그 로그를 경계 함수의 범함수로 근사해 최소화하는 변분 문제를 푼다.
+돌린 좌표에서 첫 행의 오른쪽 끝은 $u=\lambda_1/\sqrt n$ 에 놓인다. 경계는 $u=2$ 에서 $\vert u\vert$ 와 만나 도형이 끝나므로 첫 행의 길이는 $2\sqrt n$ 에 가깝다. 증명은 $M_n(\lambda)$ 를 갈고리 길이의 곱으로 적고, 그 로그를 경계 함수의 범함수로 근사해 최소화하는 변분 문제를 푼다.
 
 ## 첫 행의 요동
 
 $\lambda_1$ 이 $2\sqrt n$ 에서 벗어나는 크기는 $n^{1/6}$ 이다. [Baik–Deift–Johansson 정리](baik-deift-johansson.md)는 다음 분포 수렴이다[^2].
 
 $$
-\frac{\lambda_1-2\sqrt n}{n^{1/6}}\ \longrightarrow\ \mathrm{TW}\_2
+\frac{\lambda_1-2\sqrt n}{n^{1/6}}\ \longrightarrow\ \mathrm{TW_2}
 $$
 
-$\mathrm{TW}\_2$ 는 [Tracy–Widom 분포](tracy-widom.md)이고, Gauss 유니터리 앙상블(Gaussian unitary ensemble)의 최대 고윳값의 극한 분포와 같다. 첫 몇 행 $\lambda_1,\lambda_2,\dots$ 의 결합 분포도 같은 앙상블의 큰 고윳값 몇 개의 결합 분포로 수렴한다[^3].
+$\mathrm{TW_2}$ 는 [Tracy–Widom 분포](tracy-widom.md)이고, Gauss 유니터리 앙상블(Gaussian unitary ensemble)의 최대 고윳값의 극한 분포와 같다. 첫 몇 행 $\lambda_1,\lambda_2,\dots$ 의 결합 분포도 같은 앙상블의 큰 고윳값 몇 개의 결합 분포로 수렴한다[^3].
 
 # 활용
 
-- [최장 증가 부분수열](longest-increasing-subsequence.md). 균등한 순열의 가장 긴 증가 부분수열의 길이가 RSK 모양의 첫 행이므로, 그 분포가 $M_n$ 아래의 $\lambda_1$ 의 분포다. 극한 모양에서 길이 $2\sqrt n$ 이, 첫 행의 요동에서 $\mathrm{TW}\_2$ 극한이 나온다.
+- [최장 증가 부분수열](longest-increasing-subsequence.md). 균등한 순열의 가장 긴 증가 부분수열의 길이가 RSK 모양의 첫 행이므로, 그 분포가 $M_n$ 아래의 $\lambda_1$ 의 분포다. 극한 모양에서 길이 $2\sqrt n$ 이, 첫 행의 요동에서 $\mathrm{TW_2}$ 극한이 나온다.
 - 무작위 행렬. 도형의 첫 행들과 Gauss 유니터리 앙상블의 고윳값이 같은 극한을 가지므로, $n$ 을 [Poisson 분포](poisson-distribution.md)로 섞은 $M_n$ 이 행렬 없이 Tracy–Widom 분포를 계산하는 모형으로 쓰인다.
 
 [^1]: A. Vershik, S. Kerov, Asymptotics of the Plancherel measure of the symmetric group and the limiting form of Young tableaux, *Soviet Math. Dokl.* **18** (1977), 527–531. B. Logan, L. Shepp, A variational problem for random Young tableaux, *Adv. Math.* **26** (1977), 206–222.

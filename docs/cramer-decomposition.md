@@ -6,7 +6,13 @@
 
 # 직관
 
-$X+Y\sim N(0,1)$ 이고 $X,Y$ 가 독립이면 특성함수는 $\varphi_X(t)\varphi_Y(t)=e^{-t^2/2}$ 를 만족한다. 우변을 두 인수로 나누는 방법으로 $e^{-at^2/2}\cdot e^{-(1-a)t^2/2}$ 가 바로 떠오르고, 이것은 $X,Y$ 가 분산 $a$ 와 $1-a$ 인 정규분포인 경우다. [실수](real-numbers.md) $t$ 에서만 보면 다른 나눗셈이 없다고 말할 근거가 없다.
+$X+Y\sim N(0,1)$ 이고 $X,Y$ 가 독립이면 특성함수는 $\varphi_X(t)\varphi_Y(t)=e^{-t^2/2}$ 를 만족한다. 우변을 두 인수로 나누는 방법으로 다음이 바로 떠오른다.
+
+$$
+e^{-t^2/2}=e^{-at^2/2}\cdot e^{-(1-a)t^2/2}\qquad(0\le a\le 1)
+$$
+
+이것은 $X,Y$ 가 분산 $a$ 와 $1-a$ 인 정규분포인 경우다. [실수](real-numbers.md) $t$ 에서만 보면 다른 나눗셈이 없다고 말할 근거가 없다.
 
 $t$ 를 [복소수](complex-numbers.md) $z$ 로 바꾸면 $e^{-z^2/2}$ 는 복소평면 어디서도 $0$ 이 아니다. 두 인수 $\varphi_X(z)$, $\varphi_Y(z)$ 가 복소평면 전체에서 정의된다면 곱이 $0$ 이 아니므로 어느 쪽도 $0$ 이 되지 않는다. 영점이 없는 전해석함수는 $e^{g(z)}$ 꼴이고, $\lvert\varphi_X(z)\rvert$ 가 $e^{C\lvert z\rvert^2}$ 보다 빨리 자라지 않으면 $g$ 가 이차 이하의 다항식이어야 한다. 특성함수가 $e^{\text{이차식}}$ 인 분포가 정규분포다.
 
@@ -33,9 +39,28 @@ Hadamard 인수분해 정리(Hadamard factorization theorem)에 따르면 영점
 
 ## 증명의 단계
 
-평균을 옮겨 $X+Y\sim N(0,1)$ 로 둔다. $Y$ 의 중앙값 $m$ 을 잡으면 $P(\lvert X\rvert\gt r+\lvert m\rvert)\le 2P(\lvert X+Y\rvert\gt r)$ 이므로 $X$ 의 꼬리도 $e^{-r^2/2}$ 의 속도로 줄어든다. 그래서 모든 복소수 $z$ 에서 $\mathbb E e^{\lvert zX\rvert}\lt\infty$ 이고 $\varphi_X(z)=\mathbb E e^{izX}$ 가 위수 $2$ 이하의 전해석함수다. $Y$ 도 같다.
+평균을 옮겨 $X+Y\sim N(0,1)$ 로 둔다. 첫 단계는 $X$ 의 꼬리가 정규분포만큼 빨리 줄어든다는 것이다. $Y$ 의 중앙값 $m$ 을 잡으면 $P(Y\ge m)\ge 1/2$ 이다. $X\gt r+\lvert m\rvert$ 이고 $Y\ge m$ 이면 $\lvert m\rvert+m\ge 0$ 이어서 $X+Y\gt r$ 이다. 그래서 독립성으로 다음을 얻는다.
 
-$\varphi_X(z)\varphi_Y(z)=e^{-z^2/2}$ 가 실수에서 성립하므로 항등정리로 복소평면 전체에서 성립하고, 우변에 영점이 없으므로 $\varphi_X$ 에도 영점이 없다. Hadamard 인수분해로 $\varphi_X(z)=e^{a+bz+cz^2}$ 이다. $\varphi_X(0)=1$ 에서 $a=0$ 이고, 실수 $t$ 에서 $\lvert\varphi_X(t)\rvert\le 1$ 이며 $\overline{\varphi_X(t)}=\varphi_X(-t)$ 이므로 $b$ 는 순허수, $c$ 는 $0$ 이하의 실수다. 이 꼴의 특성함수는 평균 $b/i$, 분산 $-2c$ 인 정규분포의 것이다.
+$$
+\begin{aligned}
+\frac12P(X\gt r+\lvert m\rvert)&\le P(X\gt r+\lvert m\rvert)P(Y\ge m)\cr
+&\le P(X+Y\gt r)
+\end{aligned}
+$$
+
+$P(Y\le m)\ge 1/2$ 로 왼쪽 꼬리도 같이 다루면 $P(\lvert X\rvert\gt r+\lvert m\rvert)\le 2P(\lvert X+Y\rvert\gt r)$ 이다. 그래서 $X$ 의 꼬리도 $e^{-r^2/2}$ 의 속도로 줄어든다. 그래서 모든 복소수 $z$ 에서 $\mathbb E e^{\lvert zX\rvert}\lt\infty$ 이고 $\varphi_X(z)=\mathbb E e^{izX}$ 가 위수 $2$ 이하의 전해석함수다. $Y$ 도 같다.
+
+$\varphi_X(z)\varphi_Y(z)=e^{-z^2/2}$ 가 실수에서 성립하므로 항등정리로 복소평면 전체에서 성립하고, 우변에 영점이 없으므로 $\varphi_X$ 에도 영점이 없다. Hadamard 인수분해로 $\varphi_X(z)=e^{a+bz+cz^2}$ 이다. 남은 일은 세 계수를 정하는 것이다.
+
+- $\varphi_X(0)=1$ 에서 $a=0$ 이다.
+- 특성함수는 실수 $t$ 에서 $\overline{\varphi_X(t)}=\varphi_X(-t)$ 를 만족한다. 지수끼리 견주면 $\bar b=-b$, $\bar c=c$ 이므로 $b$ 는 순허수, $c$ 는 실수다.
+- $b=i\mu$ 로 쓰면 실수 $t$ 에서 $\lvert\varphi_X(t)\rvert=e^{ct^2}$ 이다. 이것이 $1$ 이하여야 하므로 $c\le 0$ 이다.
+
+$c=-v/2$ 로 두면 다음 꼴이 되고, 이것은 평균 $\mu$, 분산 $v$ 인 정규분포의 특성함수다.
+
+$$
+\varphi_X(t)=e^{i\mu t-vt^2/2}
+$$
 
 ## Poisson 분포의 판
 
