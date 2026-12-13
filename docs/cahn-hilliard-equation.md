@@ -16,13 +16,22 @@ $$
 u_t=\Delta\mu,\qquad\mu=W'(u)-\varepsilon^2\Delta u
 $$
 
-반씩 섞인 상태 $u=0$ 에 작은 물결 $\delta\cos(kx)$ 를 더한다. $W(s)=\tfrac14(1-s^2)^2$ 이면 $W''(0)=-1$ 이므로, 방정식을 $\delta$ 에 대해 선형화하면 물결의 진폭은 다음 비율로 자란다.
+반씩 섞인 상태 $u=0$ 에 작은 물결 $u=\delta e^{\lambda t}\cos(kx)$ 를 넣는다. $W(s)=\tfrac14(1-s^2)^2$ 이면 $W'(s)=s^3-s$ 이고 $W''(0)=-1$ 이다. $\delta^2$ 이상의 항을 버리면 $W'(u)\approx -u$ 이고, $\cos(kx)$ 를 두 번 미분하면 $-k^2$ 이 곱해지므로 다음이다.
+
+$$
+\begin{aligned}
+\mu&\approx -u-\varepsilon^2\Delta u=(-1+\varepsilon^2k^2)u\cr
+\Delta\mu&\approx -k^2(-1+\varepsilon^2k^2)u
+\end{aligned}
+$$
+
+$u_t=\lambda u$ 이므로 이 둘을 같게 놓으면 물결의 진폭은 다음 비율로 자란다.
 
 $$
 \lambda(k)=k^2-\varepsilon^2k^4
 $$
 
-$0\lt k\lt 1/\varepsilon$ 인 물결은 모두 자라고, $k=1/(\sqrt2\varepsilon)$ 에서 가장 빨리 자란다. 그래서 처음 생기는 무늬의 간격은 $2\pi\sqrt2\varepsilon$ 정도로 정해진다. 이 현상을 **스피노달 분해(spinodal decomposition)** 라 한다.
+$\lambda(k)=k^2(1-\varepsilon^2k^2)$ 이므로 $0\lt k\lt 1/\varepsilon$ 인 물결은 모두 자란다. $\lambda'(k)=2k-4\varepsilon^2k^3=0$ 을 풀면 $k=1/(\sqrt2\varepsilon)$ 에서 가장 빨리 자란다. 그래서 처음 생기는 무늬의 간격은 파장 $2\pi/k=2\pi\sqrt2\varepsilon$ 정도로 정해진다. 이 현상을 **스피노달 분해(spinodal decomposition)** 라 한다.
 
 # 정의
 
@@ -38,7 +47,7 @@ $$
 E(u)=\int_\Omega\Bigl(\frac{\varepsilon^2}{2}\vert\nabla u\vert^2+W(u)\Bigr)dx
 $$
 
-직관 절의 선형화에서 일반적인 평균 조성 $m$ 을 쓰면 $\lambda(k)=-k^2(W''(m)+\varepsilon^2k^2)$ 다. $W''(m)=3m^2-1$ 이므로 균일한 상태가 불안정한 조성은 $\vert m\vert\lt 1/\sqrt3$ 이다.
+직관 절의 선형화를 일반적인 평균 조성 $m$ 에서 하면 $W'(m+v)\approx W'(m)+W''(m)v$ 이고, 상수 $W'(m)$ 은 라플라시안에서 사라진다. 그래서 $W''(0)$ 자리에 $W''(m)$ 이 들어가 $\lambda(k)=-k^2(W''(m)+\varepsilon^2k^2)$ 다. 작은 $k$ 의 물결이 자라려면 $W''(m)\lt 0$ 이어야 하고, $W''(m)=3m^2-1$ 이므로 균일한 상태가 불안정한 조성은 $\vert m\vert\lt 1/\sqrt3$ 이다.
 
 # 성질
 
@@ -48,7 +57,17 @@ $$
 
 ## 에너지의 감소
 
-해를 따라 $\tfrac{d}{dt}E(u)=-\int_\Omega\vert\nabla\mu\vert^2dx\le 0$ 이다. $E$ 를 미분해 부분적분하면 $\int\mu u_t=\int\mu\Delta\mu$ 이고, 한 번 더 부분적분한다. Cahn–Hilliard 방정식은 평균이 $0$ 인 함수의 공간에 $H^{-1}$ 내적을 준 공간에서 $E$ 의 기울기 흐름이다.
+해를 따라 $\tfrac{d}{dt}E(u)=-\int_\Omega\vert\nabla\mu\vert^2dx\le 0$ 이다. $E$ 를 미분하고 $\partial u/\partial\nu=0$ 으로 기울기 항을 부분적분하면 $\mu$ 가 나온다. 방정식 $u_t=\Delta\mu$ 를 넣고 $\partial\mu/\partial\nu=0$ 으로 한 번 더 부분적분한다.
+
+$$
+\begin{aligned}
+\frac{d}{dt}E&=\int_\Omega\bigl(\varepsilon^2\nabla u\cdot\nabla u_t+W'(u)u_t\bigr)dx\cr
+&=\int_\Omega\mu\thinspace u_t\thinspace dx=\int_\Omega\mu\Delta\mu\thinspace dx\cr
+&=-\int_\Omega\vert\nabla\mu\vert^2dx
+\end{aligned}
+$$
+
+Cahn–Hilliard 방정식은 평균이 $0$ 인 함수의 공간에 $H^{-1}$ 내적을 준 공간에서 $E$ 의 기울기 흐름이다.
 
 ## 최대값 원리의 부재
 

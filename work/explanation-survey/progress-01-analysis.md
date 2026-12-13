@@ -1,6 +1,6 @@
 # 진행 01-analysis
 
-상태: 진행 중 (316/333). 다음 문서: 317 nonlinear-scattering. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
+상태: 진행 중 (326/333). 다음 문서: 327 mumford-shah-functional. 12-13 부터 코디네이터 신호마다 10개씩 고친다. 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 것.
 
 ## 끝낸 문서
 
@@ -324,6 +324,16 @@
 | young-convolution-inequality | 삼각형 함수의 노름 계산, 비가 1 이하인 까닭, r 이 p 와 q 이상인 까닭, Hölder 지수와 인수 노름의 계산, 열핵 노름의 계산을 적었다 |
 | hardy-littlewood-sobolev-inequality | 핵의 적분 수렴 조건, 정의 절 예의 적분 조건, q=6 의 계산, 척도 바꿈의 치환, 먼 조각의 노름 계산, R 을 고른 뒤의 식, 지수 등식의 변형을 적었다 |
 | strichartz-estimates | 최댓값과 시간 적분과 L2 노름 비의 계산, 허용 쌍의 확인, 척도 배율의 계산, 비선형 항을 누르는 공간과 시간의 Hölder 계산을 적었다 |
+| nonlinear-scattering | 6제곱 적분의 상한과 시간 적분, Duhamel 식의 미분, 세 항의 척도 비교와 임계 지수의 유도, 바닥 상태 방정식, 장거리 기여의 발산 조건을 적었다 |
+| direct-method | 사인 직교성 계산, Cauchy–Schwarz 로 얻는 강제성, 진동 열의 에너지와 약수렴 계산, 볼록성 부등식의 블록 식을 적었다 |
+| dirichlet-principle | 기울기 제곱의 전개, 사라지는 경계 항, 예의 도함수 계산, 에너지 분해, Weierstrass 예의 치환과 적분값 계산을 적었다 |
+| gamma-convergence | 구멍 함수의 최솟값, 회복 열의 간격, 증명의 부등식 사슬, 1차원 균질화의 조화평균, Modica–Mortola 의 산술기하 하한과 8/3 계산을 적었다 |
+| allen-cahn-equation | tanh 해의 미분 확인, 반지름 제곱의 적분, 변분과 에너지 감소의 블록 식, 등분배 유도와 표면 장력 상수의 계산을 적었다 |
+| cahn-hilliard-equation | 물결의 선형화 블록 식, 가장 빨리 자라는 파수와 파장, 일반 조성의 선형화, 에너지 감소의 블록 식을 적었다 |
+| helein-regularity-theorem | loglog 함수의 에너지와 라플라시안 계산, 구면 조건의 미분, 재배열의 블록 식, 발산 계산, x 나누기 노름 사상의 기울기 노름과 적분을 적었다 |
+| morrey-quasiconvexity | 2차 행렬식 전개의 블록 식, 선형 항의 적분이 0 인 까닭, 발산 꼴의 확인, 톱니 함수의 평균과 계수 1 볼록성의 연결, Bolza 포락의 까닭을 적었다 |
+| mullins-sekerka-problem | 공 대칭 조화함수의 확인, 흐름 맞춤으로 얻는 속도식, 예의 계산, 부피 보존과 넓이 감소의 Green 공식, 평평한 경계 섭동의 계산을 적었다 |
+| lifshitz-slyozov-wagner-theory | 속도식의 상수 정리, 부피 보존에서 평균 반지름, 예의 속도 계산, 부피 미분의 부분적분, 자기 닮은 해의 x 식 유도와 접점 조건 풀이, 개수 감소의 까닭을 적었다 |
 
 ## 남긴 문제 (아이겐 판단 후보)
 

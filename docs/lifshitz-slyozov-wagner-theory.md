@@ -8,15 +8,18 @@
 
 # 직관
 
-[Mullins–Sekerka 문제](mullins-sekerka-problem.md)에서 반지름 $R$ 인 공 모양 방울은 멀리서의 화학 퍼텐셜이 정하는 임계 반지름 $R^\ast$ 보다 작으면 줄고 크면 자란다. 상수를 정리하면 속도는 다음과 같다.
+[Mullins–Sekerka 문제](mullins-sekerka-problem.md)에서 반지름 $R$ 인 공 모양 방울은 멀리서의 화학 퍼텐셜 $\mu_\infty$ 가 정하는 임계 반지름 $R^\ast=2\sigma/\mu_\infty$ 보다 작으면 줄고 크면 자란다. 그 문서의 속도식에 $\mu_\infty=2\sigma/R^\ast$ 를 넣어 정리하면 다음이다.
 
 $$
-\frac{dR}{dt}=\frac{\sigma}{R}\Bigl(\frac{1}{R^\ast}-\frac{1}{R}\Bigr)
+\begin{aligned}
+\frac{dR}{dt}&=\frac{1}{2R}\Bigl(\frac{2\sigma}{R^\ast}-\frac{2\sigma}{R}\Bigr)\cr
+&=\frac{\sigma}{R}\Bigl(\frac{1}{R^\ast}-\frac{1}{R}\Bigr)
+\end{aligned}
 $$
 
-방울이 모두 같은 바탕에 잠겨 있으므로 $R^\ast$ 는 모든 방울에 공통이다. 방울들의 부피 합 $\sum R_i^3$ 이 일정해야 하므로 $\sum R_i^2\dot R_i=0$ 이고, 위 식을 넣으면 $\sum R_i/R^\ast=N$ 이 된다. 그러므로 $R^\ast$ 는 반지름의 평균이다.
+방울이 모두 같은 바탕에 잠겨 있으므로 $R^\ast$ 는 모든 방울에 공통이다. 방울 $N$ 개의 부피 합 $\sum R_i^3$ 이 일정해야 하므로 $\sum R_i^2\dot R_i=0$ 이다. 위 식을 넣으면 $R_i^2\dot R_i=\sigma(R_i/R^\ast-1)$ 이므로 $\sum(R_i/R^\ast-1)=0$, 곧 $\sum R_i/R^\ast=N$ 이 된다. 그러므로 $R^\ast$ 는 반지름의 평균이다.
 
-$\sigma=1$ 이고 반지름이 $1, 2, 3$ 이면 $R^\ast=2$ 다. 속도는 차례로 $-1/2$, $0$, $1/18$ 이고, 부피 변화 $R^2\dot R$ 는 $-1/2$, $0$, $1/2$ 로 합이 $0$ 이다.
+$\sigma=1$ 이고 반지름이 $1, 2, 3$ 이면 $R^\ast=(1+2+3)/3=2$ 다. 속도는 차례로 $1\cdot(\tfrac12-1)=-1/2$, $0$, $\tfrac13(\tfrac12-\tfrac13)=1/18$ 이고, 부피 변화 $R^2\dot R$ 는 $-1/2$, $0$, $1/2$ 로 합이 $0$ 이다.
 
 ![반지름에 따른 성장 속도 곡선, R=1 에서 -0.5, R=2 에서 0, R=3 에서 작은 양수인 점이 찍힌 그림](figures/lifshitz-slyozov-wagner-theory-speed.svg)
 
@@ -34,7 +37,16 @@ $R^\ast(t)$ 는 전체 부피 $\int_0^\infty R^3n\thinspace dR$ 가 일정하도
 
 $n(R,t)=c(t)\thinspace h(R/R^\ast(t))$ 꼴의 해를 **자기 닮은 해(self-similar solution)** 라 한다. 반지름을 평균으로 나눈 분포의 모양이 시간에 따라 바뀌지 않는 해다.
 
-직관 절의 계산이 이 정의에서 그대로 나온다. 부피의 시간 미분은 $3\int R^2 v\thinspace n\thinspace dR$ 이고, 이것이 $0$ 이면 $R^\ast=\int Rn\thinspace dR\big/\int n\thinspace dR$ 이다.
+직관 절의 계산이 이 정의에서 그대로 나온다. 연속 방정식을 넣고 $R$ 에 대해 부분적분하면 부피의 시간 미분은 다음이다. 경계 항은 $R=0$ 과 $R\to\infty$ 에서 $R^3nv$ 가 $0$ 이어서 사라진다.
+
+$$
+\begin{aligned}
+\frac{d}{dt}\int_0^\infty R^3n\thinspace dR&=-\int_0^\infty R^3\partial_R(nv)\thinspace dR\cr
+&=3\int_0^\infty R^2v\thinspace n\thinspace dR
+\end{aligned}
+$$
+
+$R^2v=\sigma(R/R^\ast-1)$ 이므로 이것이 $0$ 이면 $R^\ast=\int Rn\thinspace dR\big/\int n\thinspace dR$ 이다.
 
 # 성질
 
@@ -46,9 +58,15 @@ $$
 R^\ast(t)^3=R^\ast(0)^3+\frac{4}{9}\sigma t
 $$
 
-증명의 요지. $x=R/R^\ast$ 로 두고 $R^\ast(t)^3=k\sigma t$ 를 가정하면, $x$ 가 따르는 식은 $R^{\ast 3}\dot x/\sigma=(x-1)/x^2-kx/3$ 이다. 분포의 모양이 유지되려면 오른쪽이 $x\gt 0$ 에서 $0$ 이하이고 한 점에서만 $0$ 이어야 한다. $3(x-1)=kx^3$ 과 그 미분 $3=3kx^2$ 을 함께 풀면 $x=3/2$, $k=4/9$ 다.
+증명의 요지. $x=R/R^\ast$ 로 두고 $R^\ast(t)^3=k\sigma t$ 를 가정한다. 몫의 미분으로 $\dot x=\dot R/R^\ast-x\dot R^\ast/R^\ast$ 이다. 속도식을 $x$ 로 적으면 $\dot R=\sigma(x-1)/(R^{\ast 2}x^2)$ 이고, 가정을 미분하면 $3R^{\ast 2}\dot R^\ast=k\sigma$ 이므로 $\dot R^\ast/R^\ast=k\sigma/(3R^{\ast 3})$ 이다. 두 식을 넣고 $R^{\ast 3}/\sigma$ 를 곱하면 $x$ 가 따르는 식이 나온다.
 
-방울의 전체 부피가 일정하므로 방울의 개수는 $t^{-1}$ 꼴로 줄어든다.
+$$
+\frac{R^{\ast 3}\dot x}{\sigma}=\frac{x-1}{x^2}-\frac{kx}{3}
+$$
+
+분포의 모양이 유지되려면 오른쪽이 $x\gt 0$ 에서 $0$ 이하이고 한 점에서만 $0$ 이어야 한다. 오른쪽에 $3x^2\gt 0$ 을 곱한 $3(x-1)-kx^3$ 으로 따지면, 이 식이 $0$ 이고 그 미분 $3-3kx^2$ 도 $0$ 이어야 한다. 둘째 식에서 $k=1/x^2$ 이고, 이것을 첫째 식에 넣으면 $3x-3=x$ 이므로 $x=3/2$, $k=4/9$ 다.
+
+방울의 전체 부피는 개수와 $R^{\ast 3}$ 의 곱에 비례하고 일정하다. $R^{\ast 3}$ 이 $t$ 에 비례하므로 방울의 개수는 $t^{-1}$ 꼴로 줄어든다.
 
 ## 자기 닮은 분포
 

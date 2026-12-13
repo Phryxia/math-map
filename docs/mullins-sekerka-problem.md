@@ -16,13 +16,24 @@
 
 그림은 $\sigma=1$ 일 때 반지름 $1$ 인 방울과 $4$ 인 방울이다. 작은 방울의 경계에서 $\mu=2$, 큰 방울의 경계에서 $\mu=1/2$ 이다. 원자는 $\mu$ 가 높은 곳에서 낮은 곳으로 흐르므로 A 원자가 작은 방울에서 빠져나와 큰 방울로 간다.
 
-속도를 계산하려고 방울 하나만 놓고, 다른 방울들의 영향을 멀리서의 값 $\mu\to\mu_\infty$ 로 둔다. 방울 안에서는 $\mu$ 가 경계의 상수값 $2\sigma/R$ 와 같고, 바깥에서는 공 대칭 조화함수 $\mu(r)=\mu_\infty+(2\sigma/R-\mu_\infty)R/r$ 다. 경계를 지나며 $u$ 가 $1$ 에서 $-1$ 로 $2$ 만큼 바뀌므로, 경계가 속력 $\dot R$ 로 나아가려면 바깥에서 들어오는 흐름 $\mu'(R)$ 이 $2\dot R$ 과 같아야 한다.
+속도를 계산하려고 방울 하나만 놓고, 다른 방울들의 영향을 멀리서의 값 $\mu\to\mu_\infty$ 로 둔다. 방울 안에서는 $\mu$ 가 경계의 상수값 $2\sigma/R$ 와 같고, 바깥에서는 공 대칭 조화함수 $\mu(r)=\mu_\infty+(2\sigma/R-\mu_\infty)R/r$ 다. 3차원에서 $1/r$ 은 원점 밖에서 조화함수이고, 이 식은 $r=R$ 에서 $2\sigma/R$, $r\to\infty$ 에서 $\mu_\infty$ 가 된다.
+
+경계를 지나며 $u$ 가 $1$ 에서 $-1$ 로 $2$ 만큼 바뀌므로, 경계가 속력 $\dot R$ 로 나아가려면 단위 넓이마다 들어오는 원자의 양이 $2\dot R$ 이어야 한다. 흐름은 $J=-\nabla\mu$ 이므로 바깥에서 방울 쪽으로 들어오는 양은 $\mu'(R)$ 이다. 위의 $\mu(r)$ 를 미분하면 다음이다.
+
+$$
+\begin{aligned}
+\mu'(R)&=-\Bigl(\frac{2\sigma}{R}-\mu_\infty\Bigr)\frac{R}{R^2}\cr
+&=\frac1R\Bigl(\mu_\infty-\frac{2\sigma}{R}\Bigr)
+\end{aligned}
+$$
+
+$2\dot R=\mu'(R)$ 을 $\dot R$ 에 대해 풀면 다음이다.
 
 $$
 \frac{dR}{dt}=\frac{1}{2R}\Bigl(\mu_\infty-\frac{2\sigma}{R}\Bigr)
 $$
 
-$\sigma=1$, $\mu_\infty=1$ 이면 $R=1$ 인 방울은 $dR/dt=-1/2$ 로 줄고 $R=4$ 인 방울은 $dR/dt=1/16$ 으로 자란다. 반지름 $R^\ast=2\sigma/\mu_\infty=2$ 보다 작은 방울은 줄고 큰 방울은 자란다.
+$\sigma=1$, $\mu_\infty=1$ 이면 $R=1$ 인 방울은 $dR/dt=\tfrac12(1-2)=-1/2$ 로 줄고 $R=4$ 인 방울은 $dR/dt=\tfrac18(1-\tfrac12)=1/16$ 으로 자란다. 반지름 $R^\ast=2\sigma/\mu_\infty=2$ 보다 작은 방울은 줄고 큰 방울은 자란다.
 
 # 정의
 
@@ -49,7 +60,7 @@ $\mu$ 는 경계 위의 값만으로 정해지므로 $V$ 는 $\Gamma$ 의 모양
 
 ## 부피의 보존
 
-$\Omega^+(t)$ 의 부피는 일정하다. 부피의 시간 미분은 $\int_\Gamma V$ 이고, $\Omega^+$ 와 $\Omega^-$ 에서 각각 [발산 정리](divergence-theorem.md)를 쓰면 $\int_\Gamma\partial\mu/\partial n$ 이 양쪽에서 $0$ 이다. $\Omega^-$ 쪽에서는 바깥 경계 $\partial\Omega$ 의 기여가 Neumann 조건(Neumann condition)으로 사라진다.
+$\Omega^+(t)$ 의 부피는 일정하다. 부피의 시간 미분은 $\int_\Gamma V=-\tfrac12\int_\Gamma\lbrack\partial\mu/\partial n\rbrack$ 이다. $\mu$ 는 각 상에서 조화함수이므로 $\Omega^+$ 와 $\Omega^-$ 에서 각각 [발산 정리](divergence-theorem.md)를 쓰면 $\int\Delta\mu=0$ 에서 $\int_\Gamma\partial\mu/\partial n$ 이 양쪽에서 $0$ 이고, 그 차도 $0$ 이다. $\Omega^-$ 쪽에서는 바깥 경계 $\partial\Omega$ 의 기여가 Neumann 조건(Neumann condition)으로 사라진다.
 
 ## 넓이의 감소
 
@@ -59,7 +70,16 @@ $$
 \frac{d}{dt}\vert\Gamma(t)\vert=\int_\Gamma\kappa V=-\frac{1}{2\sigma}\int_\Omega\vert\nabla\mu\vert^2dx\le 0
 $$
 
-첫 등식은 넓이의 첫 변분 공식이다. 둘째 등식은 $\kappa=\mu/\sigma$ 를 넣고 양쪽 상에서 $\int\vert\nabla\mu\vert^2$ 를 부분적분한 것이다. Mullins–Sekerka 문제는 부피를 고정한 곡면 위에서 넓이의 $H^{-1}$ 기울기 흐름이다.
+첫 등식은 넓이의 첫 변분 공식이다. 둘째 등식은 $\kappa=\mu/\sigma$ 와 $V=-\tfrac12\lbrack\partial\mu/\partial n\rbrack$ 를 넣어 $\int_\Gamma\kappa V=-\tfrac{1}{2\sigma}\int_\Gamma\mu\lbrack\partial\mu/\partial n\rbrack$ 로 적고, 양쪽 상에서 Green 공식을 쓴 것이다. $\Delta\mu=0$ 이므로 $\Omega^+$ 에서는 $n$ 이 바깥 법선이고, $\Omega^-$ 에서는 $\Gamma$ 위의 바깥 법선이 $-n$ 이며 $\partial\Omega$ 의 기여는 Neumann 조건으로 $0$ 이다.
+
+$$
+\begin{aligned}
+\int_{\Omega^+}\vert\nabla\mu\vert^2&=\int_\Gamma\mu\frac{\partial\mu}{\partial n}\Big\vert_+\cr
+\int_{\Omega^-}\vert\nabla\mu\vert^2&=-\int_\Gamma\mu\frac{\partial\mu}{\partial n}\Big\vert_-
+\end{aligned}
+$$
+
+두 줄을 더하면 $\int_\Omega\vert\nabla\mu\vert^2=\int_\Gamma\mu\lbrack\partial\mu/\partial n\rbrack$ 이다. Mullins–Sekerka 문제는 부피를 고정한 곡면 위에서 넓이의 $H^{-1}$ 기울기 흐름이다.
 
 ## 평형 상태
 
@@ -67,7 +87,9 @@ $$
 
 ## 평평한 경계의 섭동
 
-평면의 경계 $y=h(x,t)$ 를 $h=\delta(t)\cos(kx)$ 로 조금 흔들면, 선형화한 문제의 해는 $\delta'=-\sigma k^3\delta$ 를 만족한다. 경계에서 $\mu\approx\sigma k^2\delta\cos(kx)$ 이고, 양쪽의 $\mu$ 가 $e^{-k\vert y\vert}$ 로 줄어 법선 미분의 차가 그 $2k$ 배가 된다. [평균곡률 흐름](mean-curvature-flow.md)에서 같은 섭동은 $k^2$ 의 비율로 줄어든다.
+평면의 경계 $y=h(x,t)$ 를 $h=\delta(t)\cos(kx)$ 로 조금 흔들면, 선형화한 문제의 해는 $\delta'=-\sigma k^3\delta$ 를 만족한다. $\Omega^+$ 를 경계 아래쪽으로 두면 $n$ 은 위를 향하고, $\delta^2$ 이상을 버리면 $\kappa\approx-h_{xx}=k^2\delta\cos(kx)$ 다.
+
+그래서 경계에서 $\mu\approx\sigma k^2\delta\cos(kx)$ 이다. $e^{-k\vert y\vert}\cos(kx)$ 는 $x$ 로 두 번 미분하면 $-k^2$, $y$ 로 두 번 미분하면 $k^2$ 이 곱해지므로 각 상에서 조화함수다. 그러므로 $\mu=\sigma k^2\delta\cos(kx)e^{-k\vert y\vert}$ 이고, 경계에서 $y$ 미분은 아래쪽에서 $k\mu$, 위쪽에서 $-k\mu$ 라 법선 미분의 차는 $2k\mu$ 다. $V=h_t=\delta'\cos(kx)$ 와 $V=-\tfrac12\cdot 2k\mu=-\sigma k^3\delta\cos(kx)$ 를 맞추면 위의 식이 나온다. [평균곡률 흐름](mean-curvature-flow.md)에서 같은 섭동은 $k^2$ 의 비율로 줄어든다.
 
 ## 해의 존재
 

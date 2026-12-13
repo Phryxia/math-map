@@ -16,13 +16,28 @@ $$
 
 $u$ 의 에너지가 유한하다는 것만 알면 우변 $\vert\nabla u\vert^2u$ 는 적분 가능할 뿐이다. 평면에서 우변이 적분 가능하다는 것으로는 해가 연속이 되지 않는다. $v(x)=\log\log(1/\vert x\vert)$ 는 $\vert x\vert\lt 1/2$ 에서 에너지가 유한하고 $\Delta v=-1/(\vert x\vert^2\log^2\vert x\vert)$ 가 적분 가능하지만, 원점에서 무한대로 간다.
 
-구면값이라는 조건 $\vert u\vert=1$ 을 미분하면 $\sum_ju^j\nabla u^j=0$ 이다. 이것을 쓰면 우변의 $i$ 번째 성분을 다음과 같이 다시 적을 수 있다.
+$r=\vert x\vert$, $L=\log(1/r)$ 로 두면 $v=\log L$ 이고 $dL/dr=-1/r$ 이므로 $v'=-1/(rL)$ 이다. 에너지는 $2\pi\int\vert v'\vert^2r\thinspace dr=2\pi\int dr/(rL^2)$ 이고, $dL=-dr/r$ 로 바꾸면 $\int dL/L^2$ 이어서 유한하다. 라플라시안은 반지름 방향 공식 $v''+v'/r$ 로 계산한다.
 
 $$
-\vert\nabla u\vert^2u^i=\sum_j\bigl(u^i\nabla u^j-u^j\nabla u^i\bigr)\cdot\nabla u^j
+\begin{aligned}
+v''&=\frac{(rL)'}{(rL)^2}=\frac{L-1}{r^2L^2}\cr
+v''+\frac{v'}{r}&=\frac{L-1}{r^2L^2}-\frac{L}{r^2L^2}=-\frac{1}{r^2L^2}
+\end{aligned}
 $$
 
-괄호 안의 장은 방정식에서 발산이 $u^i\Delta u^j-u^j\Delta u^i=0$ 이고, 그 옆의 $\nabla u^j$ 는 기울기여서 회전이 $0$ 이다. 이런 두 장의 내적은 실 Hardy 공간에 들고, 우변이 실 Hardy 공간에 들면 위의 $\log\log$ 같은 해를 허용하지 않는다.
+이것의 적분도 에너지와 같은 꼴 $2\pi\int dr/(rL^2)$ 이어서 유한하다.
+
+구면값이라는 조건 $\sum_j(u^j)^2=1$ 을 미분해 $2$ 로 나누면 $\sum_ju^j\nabla u^j=0$ 이다. 이것을 쓰면 우변의 $i$ 번째 성분을 다시 적을 수 있다. 아래 식의 첫 줄에서 둘째 줄로 갈 때는 합을 두 항으로 나누었고, 셋째 줄에서 위의 등식으로 둘째 항을 지웠다.
+
+$$
+\begin{aligned}
+&\sum_j\bigl(u^i\nabla u^j-u^j\nabla u^i\bigr)\cdot\nabla u^j\cr
+&=u^i\sum_j\vert\nabla u^j\vert^2-\nabla u^i\cdot\sum_ju^j\nabla u^j\cr
+&=\vert\nabla u\vert^2u^i
+\end{aligned}
+$$
+
+괄호 안의 장의 발산은 곱의 미분으로 $\nabla u^i\cdot\nabla u^j+u^i\Delta u^j$ 에서 $\nabla u^j\cdot\nabla u^i+u^j\Delta u^i$ 를 뺀 것이어서, 기울기끼리의 내적이 지워지고 $u^i\Delta u^j-u^j\Delta u^i$ 가 남는다. 방정식을 넣으면 이것은 $0$ 이고, 그 옆의 $\nabla u^j$ 는 기울기여서 회전이 $0$ 이다. 이런 두 장의 내적은 실 Hardy 공간에 들고, 우변이 실 Hardy 공간에 들면 위의 $\log\log$ 같은 해를 허용하지 않는다.
 
 # 정의
 
@@ -36,7 +51,7 @@ $$
 
 이 방정식은 시험 함수 $\varphi$ 로 만든 구면값 변분 $u_t=(u+t\varphi)/\vert u+t\varphi\vert$ 에서 $\tfrac{d}{dt}E(u_t)\vert\_{t=0}=0$ 인 것과 동치다. 매끄러운 약한 조화사상을 **조화사상(harmonic map)** 이라 한다. 일반 목표에서는 $S^{m-1}$ 대신 $\mathbb R^m$ 에 매장된 콤팩트 [Riemann 다양체](riemannian-metrics.md) $N$ 을 두고, 우변을 $N$ 의 제2 기본형식으로 쓴다.
 
-직관 절의 $v$ 는 구면값이 아니므로 조화사상이 아니다. $\mathbb R^3$ 의 단위공에서 $u(x)=x/\vert x\vert$ 는 $\vert\nabla u\vert^2=2/\vert x\vert^2$ 가 적분 가능해서 $H^1$ 에 들고, 원점 밖에서 방정식을 만족하며 원점에서도 분포의 뜻으로 만족한다. 그러므로 3차원의 약한 조화사상이고 원점에서 연속이 아니다.
+직관 절의 $v$ 는 구면값이 아니므로 조화사상이 아니다. $\mathbb R^3$ 의 단위공에서 $u(x)=x/\vert x\vert$ 를 보자. $r=\vert x\vert$ 로 두면 $\partial_iu^j=\delta_{ij}/r-x_ix_j/r^3$ 이다. 이것을 제곱해 $i,j$ 에 대해 더하면 세 항이 $3/r^2$, $-2/r^2$, $1/r^2$ 이어서 $\vert\nabla u\vert^2=2/r^2$ 다. 구면좌표로 적분하면 $\int_0^14\pi r^2\cdot 2/r^2\thinspace dr=8\pi$ 로 유한하므로 $u$ 는 $H^1$ 에 들고, 원점 밖에서 방정식을 만족하며 원점에서도 분포의 뜻으로 만족한다. 그러므로 3차원의 약한 조화사상이고 원점에서 연속이 아니다.
 
 # 성질
 

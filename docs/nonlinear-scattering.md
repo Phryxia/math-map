@@ -6,11 +6,11 @@
 
 # 직관
 
-방정식 $i\psi_t+\Delta\psi-\vert\psi\vert^2\psi=0$ 의 해를 시각 $t$ 의 자유 파동에 시각 $s$ 마다 들어온 비선형 항 $\vert\psi\vert^2\psi(s)$ 의 기여를 더한 것으로 본다. 자유 방정식은 $L^2$ 노름을 보존하므로 시각 $s$ 의 기여는 $L^2$ 노름이 $\Vert\vert\psi\vert^2\psi(s)\Vert\_{L^2}$ 이하이고, 이것은 $\sup\_x\vert\psi(x,s)\vert^2\cdot\Vert\psi(s)\Vert\_{L^2}$ 이하다.
+방정식 $i\psi_t+\Delta\psi-\vert\psi\vert^2\psi=0$ 의 해를 시각 $t$ 의 자유 파동에 시각 $s$ 마다 들어온 비선형 항 $\vert\psi\vert^2\psi(s)$ 의 기여를 더한 것으로 본다. 자유 방정식은 $L^2$ 노름을 보존하므로 시각 $s$ 의 기여는 $L^2$ 노름이 $\Vert\vert\psi\vert^2\psi(s)\Vert\_{L^2}$ 이하다. 이 노름의 제곱은 $\int\vert\psi\vert^6dx$ 이고, $\vert\psi\vert^4$ 를 최댓값으로 누르면 $\sup\_x\vert\psi\vert^4\int\vert\psi\vert^2dx$ 이하다. 제곱근을 취하면 기여는 $\sup\_x\vert\psi(x,s)\vert^2\cdot\Vert\psi(s)\Vert\_{L^2}$ 이하다.
 
 해가 자유 파동처럼 퍼진다고 놓는다. $\mathbb R^n$ 의 자유 파동은 $L^2$ 노름이 일정하고 최댓값이 $s^{-n/2}$ 의 상수배로 줄어든다. 그러면 시각 $s$ 의 기여는 $s^{-n}$ 의 상수배 이하이고, $s\ge 1$ 의 기여를 모두 더한 크기는 $\int_1^\infty s^{-n}ds$ 로 가늠된다.
 
-$n=3$ 이면 이 적분은 $1/2$ 로 유한하다. 시각 $t$ 이후에 들어오는 기여의 합은 $\int_t^\infty s^{-3}ds=1/(2t^2)$ 이하여서 $t\to\infty$ 에서 $0$ 으로 가므로, 해는 시간이 지날수록 한 자유 파동에 가까워진다. $n=1$ 이면 적분이 $\int_1^\infty s^{-1}ds=\infty$ 여서 기여가 쌓이고, 해가 따라갈 자유 파동이 정해지지 않는다.
+$n=3$ 이면 $s^{-3}$ 의 원시함수가 $-s^{-2}/2$ 이므로 이 적분은 $1/2$ 로 유한하다. 시각 $t$ 이후에 들어오는 기여의 합은 $\int_t^\infty s^{-3}ds=1/(2t^2)$ 이하여서 $t\to\infty$ 에서 $0$ 으로 가므로, 해는 시간이 지날수록 한 자유 파동에 가까워진다. $n=1$ 이면 적분이 $\int_1^\infty s^{-1}ds=\infty$ 여서 기여가 쌓이고, 해가 따라갈 자유 파동이 정해지지 않는다.
 
 # 정의
 
@@ -34,7 +34,16 @@ $\psi_+$ 를 해의 **끝 상태(asymptotic state)** 라 한다. 직관 절의 $
 
 ## Strichartz 노름에 의한 판정
 
-해 $\psi$ 의 Strichartz 노름 $\Vert\psi\Vert\_{L^q\_tL^r\_x(\lbrack 0,\infty)\times\mathbb R^n)}$ 이 적절한 허용 쌍 $(q,r)$ 에서 유한하면 $\psi$ 는 산란한다. [Duhamel 원리](duhamel-principle.md)로 다음을 쓴다.
+해 $\psi$ 의 Strichartz 노름 $\Vert\psi\Vert\_{L^q\_tL^r\_x(\lbrack 0,\infty)\times\mathbb R^n)}$ 이 적절한 허용 쌍 $(q,r)$ 에서 유한하면 $\psi$ 는 산란한다. $e^{it\Delta}$ 는 $H^1$ 노름을 보존하므로, 정의의 극한은 $e^{-it\Delta}\psi(t)$ 가 $\psi_+$ 로 가는 것과 같다. 방정식을 $\psi_t=i\Delta\psi+i\mu\vert\psi\vert^{p-1}\psi$ 로 고쳐 쓰고 곱의 미분을 하면 $i\Delta\psi$ 항이 지워진다.
+
+$$
+\begin{aligned}
+\frac{d}{dt}\bigl(e^{-it\Delta}\psi\bigr)&=e^{-it\Delta}\bigl(\psi_t-i\Delta\psi\bigr)\cr
+&=i\mu\thinspace e^{-it\Delta}\bigl(\vert\psi\vert^{p-1}\psi\bigr)
+\end{aligned}
+$$
+
+$0$ 에서 $t$ 까지 적분하면 [Duhamel 원리](duhamel-principle.md)의 다음 식이다.
 
 $$
 e^{-it\Delta}\psi(t)=\psi(0)+i\mu\int_0^te^{-is\Delta}\bigl(\vert\psi\vert^{p-1}\psi\bigr)(s)\thinspace ds
@@ -44,13 +53,15 @@ $$
 
 ## 임계 지수
 
-$\psi$ 가 해이면 $\lambda^{2/(p-1)}\psi(\lambda^2t,\lambda x)$ 도 해다. 이 척도 변환에서 처음 값의 [분수 Sobolev 공간](fractional-sobolev-spaces.md) $\dot H^s$ 노름이 변하지 않는 지수는 다음과 같다.
+$\psi$ 가 해이면 $\lambda^{2/(p-1)}\psi(\lambda^2t,\lambda x)$ 도 해다. 시간 미분과 Laplacian 은 앞의 배율에 $\lambda^2$ 을 더 곱한다. 비선형 항은 배율이 $p$ 제곱되어 $\lambda^{2p/(p-1)}$ 이고, $2p/(p-1)=2/(p-1)+2$ 이므로 세 항이 같은 배율이다.
+
+처음 값 $f(\lambda x)$ 의 [분수 Sobolev 공간](fractional-sobolev-spaces.md) $\dot H^s$ 노름은 $\lambda^{s-n/2}$ 배가 된다. 앞의 $\lambda^{2/(p-1)}$ 을 곱한 전체 배율의 지수 $2/(p-1)+s-n/2$ 가 $0$ 이 되는 지수는 다음과 같다.
 
 $$
 s_c=\frac n2-\frac2{p-1}
 $$
 
-$s_c=0$ 인 $p=1+4/n$ 을 **질량 임계(mass-critical)**, $s_c=1$ 인 $p=1+4/(n-2)$ 를 **에너지 임계(energy-critical)** 라 한다. 직관 절의 $n=3$, $p=3$ 은 $s_c=1/2$ 로 두 임계 사이에 있다. 처음 값이 임계 공간 $\dot H^{s_c}$ 에서 충분히 작으면 [축약사상 고정점 정리](banach-fixed-point.md)로 해가 모든 시각에 존재하고 Strichartz 노름이 유한하므로 산란한다[^1].
+$s_c=0$ 이면 $2/(p-1)=n/2$ 이므로 $p=1+4/n$ 이고, 이를 **질량 임계(mass-critical)** 라 한다. $s_c=1$ 이면 $2/(p-1)=n/2-1$ 이므로 $p=1+4/(n-2)$ 이고, 이를 **에너지 임계(energy-critical)** 라 한다. 직관 절의 $n=3$, $p=3$ 은 $s_c=3/2-1=1/2$ 로 두 임계 사이에 있다. 처음 값이 임계 공간 $\dot H^{s_c}$ 에서 충분히 작으면 [축약사상 고정점 정리](banach-fixed-point.md)로 해가 모든 시각에 존재하고 Strichartz 노름이 유한하므로 산란한다[^1].
 
 ## 발산형 방정식의 산란
 
@@ -58,11 +69,11 @@ $n\ge 3$ 이고 $1+4/n\lt p\lt 1+4/(n-2)$ 인 발산형 방정식에서는 $H^1$
 
 ## 집속형 방정식과 바닥 상태
 
-집속형 방정식에는 $e^{it}Q(x)$ 꼴의 해가 있다. 이 해는 퍼지지 않으므로 산란하지 않는다. 에너지 임계 집속형 방정식에서 Kenig 와 Merle 는 $n=3,4,5$ 의 반지름 대칭 처음 값이 정적 해 $W$ 보다 에너지와 기울기 노름이 모두 작으면 해가 산란함을 보였다[^4]. 그 증명은 산란하지 않는 해 가운데 가장 작은 것을 만들고, 그런 해가 존재할 수 없음을 보이는 집중 콤팩트성–강성(concentration compactness–rigidity) 논법이다.
+집속형 방정식에는 $e^{it}Q(x)$ 꼴의 해가 있다. 방정식에 넣으면 $i\partial\_t$ 가 $-Q$ 를 내므로 $Q$ 는 $\Delta Q-Q+\vert Q\vert^{p-1}Q=0$ 을 만족하는 시간에 무관한 함수이고, 이 해는 퍼지지 않으므로 산란하지 않는다. 에너지 임계 집속형 방정식에서 Kenig 와 Merle 는 $n=3,4,5$ 의 반지름 대칭 처음 값이 정적 해 $W$ 보다 에너지와 기울기 노름이 모두 작으면 해가 산란함을 보였다[^4]. 그 증명은 산란하지 않는 해 가운데 가장 작은 것을 만들고, 그런 해가 존재할 수 없음을 보이는 집중 콤팩트성–강성(concentration compactness–rigidity) 논법이다.
 
 ## 장거리 경우
 
-$p\le 1+2/n$ 이면 직관 절의 적분이 발산하는 쪽이다. 이 범위에서는 $0$ 이 아닌 해가 위의 뜻으로 산란하지 않는다[^1]. 1차원 3차 방정식에서는 자유 파동의 위상에 $\log t$ 에 비례하는 보정을 곱한 수정된 산란(modified scattering)이 성립한다[^5].
+직관 절의 계산을 일반 $p$ 로 하면 시각 $s$ 의 기여가 최댓값의 $p-1$ 제곱, 곧 $s^{-n(p-1)/2}$ 의 상수배다. 이 적분은 $n(p-1)/2\le1$, 곧 $p\le 1+2/n$ 이면 발산한다. 이 범위에서는 $0$ 이 아닌 해가 위의 뜻으로 산란하지 않는다[^1]. 1차원 3차 방정식에서는 자유 파동의 위상에 $\log t$ 에 비례하는 보정을 곱한 수정된 산란(modified scattering)이 성립한다[^5].
 
 # 활용
 

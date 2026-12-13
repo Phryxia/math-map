@@ -16,9 +16,18 @@ $$
 u_t=\Delta u+\frac{1}{\varepsilon^2}(u-u^3)
 $$
 
-직선 위에서 시간에 의존하지 않는 해는 $u(x)=\tanh(x/(\sqrt2\varepsilon))$ 이다. $u''=(u^3-u)/\varepsilon^2$ 를 직접 미분해 확인할 수 있다. 이 해는 폭 $\varepsilon$ 정도의 구간에서 $-1$ 에서 $1$ 로 바뀐다. 작은 $\varepsilon$ 에서 해는 대부분의 점에서 $\pm 1$ 이고, 두 영역을 폭 $\varepsilon$ 의 층이 가른다.
+직선 위에서 시간에 의존하지 않는 해는 $u(x)=\tanh(x/(\sqrt2\varepsilon))$ 이다. $\tanh$ 의 도함수가 $1-\tanh^2$ 이므로 $u'=(1-u^2)/(\sqrt2\varepsilon)$ 이고, 한 번 더 미분해 이 식을 다시 넣으면 다음이다.
 
-평면에서 $u=1$ 인 원판을 $u=-1$ 이 둘러싸면 경계층은 원이고, 그 반지름 $R$ 은 $\varepsilon\to 0$ 에서 $dR/dt=-1/R$ 을 따른다. 그러므로 $R(t)^2=R_0^2-2t$ 이고 원판은 시각 $R_0^2/2$ 에 사라진다. 원의 곡률이 $1/R$ 이므로 경계는 곡률만큼의 속도로 안쪽으로 움직인다.
+$$
+\begin{aligned}
+u''&=\frac{-2uu'}{\sqrt2\varepsilon}=\frac{-2u(1-u^2)}{2\varepsilon^2}\cr
+&=\frac{u^3-u}{\varepsilon^2}
+\end{aligned}
+$$
+
+그래서 $u_t=0$ 인 방정식을 만족한다. 이 해는 폭 $\varepsilon$ 정도의 구간에서 $-1$ 에서 $1$ 로 바뀐다. 작은 $\varepsilon$ 에서 해는 대부분의 점에서 $\pm 1$ 이고, 두 영역을 폭 $\varepsilon$ 의 층이 가른다.
+
+평면에서 $u=1$ 인 원판을 $u=-1$ 이 둘러싸면 경계층은 원이고, 그 반지름 $R$ 은 $\varepsilon\to 0$ 에서 $dR/dt=-1/R$ 을 따른다. 양변에 $R$ 을 곱하면 $\tfrac12\tfrac{d}{dt}R^2=-1$ 이므로 $R(t)^2=R_0^2-2t$ 이고 원판은 시각 $R_0^2/2$ 에 사라진다. 원의 곡률이 $1/R$ 이므로 경계는 곡률만큼의 속도로 안쪽으로 움직인다.
 
 # 정의
 
@@ -34,13 +43,21 @@ $$
 E_\varepsilon(u)=\int_\Omega\Bigl(\frac{\varepsilon}{2}\vert\nabla u\vert^2+\frac{1}{\varepsilon}W(u)\Bigr)dx
 $$
 
-Allen–Cahn 방정식은 $\varepsilon u_t=-\delta E_\varepsilon/\delta u$ 다. 해는 $L^2$ 에서 $E_\varepsilon$ 이 가장 빨리 줄어드는 방향으로 움직인다.
+$E_\varepsilon$ 의 $L^2$ 변분은 기울기 항을 부분적분해 $\delta E_\varepsilon/\delta u=-\varepsilon\Delta u+W'(u)/\varepsilon$ 이다. 그래서 $\varepsilon u_t=-\delta E_\varepsilon/\delta u$ 의 양변을 $\varepsilon$ 으로 나누면 Allen–Cahn 방정식이 된다. 해는 $L^2$ 에서 $E_\varepsilon$ 이 가장 빨리 줄어드는 방향으로 움직인다.
 
 # 성질
 
 ## 에너지의 감소
 
-해를 따라 $\tfrac{d}{dt}E_\varepsilon(u)=-\varepsilon\int_\Omega u_t^2\thinspace dx\le 0$ 이다. 증명은 $E_\varepsilon$ 을 미분하고 경계조건으로 부분적분해 $\int u_t(-\varepsilon\Delta u+W'(u)/\varepsilon)$ 을 얻고, 괄호에 방정식을 넣는 것이다.
+해를 따라 $\tfrac{d}{dt}E_\varepsilon(u)=-\varepsilon\int_\Omega u_t^2\thinspace dx\le 0$ 이다. $E_\varepsilon$ 을 미분하고 경계조건 $\partial u/\partial\nu=0$ 으로 기울기 항을 부분적분한 뒤, 괄호에 방정식 $-\varepsilon\Delta u+W'(u)/\varepsilon=-\varepsilon u_t$ 를 넣는다.
+
+$$
+\begin{aligned}
+\frac{d}{dt}E_\varepsilon&=\int_\Omega\Bigl(\varepsilon\nabla u\cdot\nabla u_t+\frac1\varepsilon W'(u)u_t\Bigr)dx\cr
+&=\int_\Omega u_t\Bigl(-\varepsilon\Delta u+\frac1\varepsilon W'(u)\Bigr)dx\cr
+&=-\varepsilon\int_\Omega u_t^2\thinspace dx
+\end{aligned}
+$$
 
 ## 최대값 원리
 
@@ -48,7 +65,9 @@ Allen–Cahn 방정식은 $\varepsilon u_t=-\delta E_\varepsilon/\delta u$ 다. 
 
 ## 경계층의 에너지
 
-직관 절의 $\tanh$ 해에서는 두 항이 같아 $\tfrac\varepsilon2u'^2=W(u)/\varepsilon$ 이다. 그러므로 층 하나의 에너지는 $\int\sqrt{2W(u)}\thinspace u'\thinspace dx$ 이고, $s=u$ 로 바꾸면 다음 상수가 된다.
+직관 절의 $\tanh$ 해에서는 두 항이 같다. 정상 방정식 $u''=W'(u)/\varepsilon^2$ 에 $u'$ 을 곱하면 양변이 각각 $\tfrac12u'^2$ 와 $W(u)/\varepsilon^2$ 의 미분이고, 두 양이 무한대에서 모두 $0$ 이므로 $\tfrac12u'^2=W(u)/\varepsilon^2$ 이다. 곧 $\tfrac\varepsilon2u'^2=W(u)/\varepsilon$ 이다.
+
+그러면 에너지 밀도는 $2W(u)/\varepsilon$ 이고, $u'=\sqrt{2W(u)}/\varepsilon$ 이므로 이것은 $\sqrt{2W(u)}\thinspace u'$ 과 같다. 층 하나의 에너지는 $\int\sqrt{2W(u)}\thinspace u'\thinspace dx$ 이고, $s=u$ 로 바꾸면 $\varepsilon$ 이 없는 상수가 된다. $\sqrt{2W(s)}=(1-s^2)/\sqrt2$ 이고 $\int_{-1}^1(1-s^2)ds=4/3$ 이다.
 
 $$
 \sigma=\int_{-1}^1\sqrt{2W(s)}\thinspace ds=\frac{2\sqrt2}{3}

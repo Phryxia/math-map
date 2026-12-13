@@ -30,11 +30,22 @@ $$
 
 $D$ 를 하나로 고정해도 같은 조건이고, 경계에서 $0$ 인 $\varphi$ 대신 직관 절의 주기 함수 $\varphi$ 를 써도 같은 조건이다[^2].
 
-$m=n=2$ 에서 [행렬식](determinants.md) $\det$ 는 준볼록이다. $\det(A+\nabla\varphi)$ 를 전개하면 $\det A$ 와 $\nabla\varphi$ 에 선형인 항과 $\det\nabla\varphi$ 가 나온다. 선형인 항은 $\varphi$ 가 경계에서 $0$ 이므로 적분이 $0$ 이다. 마지막 항도 다음 발산 꼴이라 적분이 $0$ 이다.
+$m=n=2$ 에서 [행렬식](determinants.md) $\det$ 는 준볼록이다. $2\times 2$ 행렬 $A=(a_{ij})$, $B=(b_{ij})$ 에서 $\det(A+B)$ 를 전개하면 다음 세 묶음이 나온다.
+
+$$
+\begin{aligned}
+\det(A+B)&=\det A+\det B\cr
+&\quad+(a_{11}b_{22}+a_{22}b_{11}-a_{12}b_{21}-a_{21}b_{12})
+\end{aligned}
+$$
+
+$B=\nabla\varphi$ 로 두면 셋째 묶음은 $\partial_j\varphi_i$ 들의 상수 계수 일차결합이다. $\varphi$ 가 경계에서 $0$ 이므로 발산정리로 $\int_D\partial_j\varphi_i=0$ 이고, 셋째 묶음의 적분은 $0$ 이다. $\det\nabla\varphi$ 도 다음 발산 꼴이라 적분이 $0$ 이다.
 
 $$
 \det\nabla\varphi=\partial_1(\varphi_1\partial_2\varphi_2)-\partial_2(\varphi_1\partial_1\varphi_2)
 $$
+
+우변을 곱의 미분으로 펼치면 $\varphi_1\partial_1\partial_2\varphi_2$ 두 항이 지워지고 $\partial_1\varphi_1\partial_2\varphi_2-\partial_2\varphi_1\partial_1\varphi_2$ 가 남는데, 이것이 $\det\nabla\varphi$ 다.
 
 그러므로 정의의 부등식이 등식으로 성립하고, 같은 이유로 $-\det$ 도 준볼록이다. $\det$ 는 볼록이 아니다. $\mathrm{diag}(1,-1)$ 과 $\mathrm{diag}(-1,1)$ 의 행렬식은 $-1$ 이고 그 가운데 점 $0$ 의 행렬식은 $0$ 이다.
 
@@ -60,7 +71,7 @@ $$
 A+(1-\lambda)a\otimes b,\qquad A-\lambda\thinspace a\otimes b
 $$
 
-이 $\varphi$ 를 준볼록성의 주기 꼴 정의에 넣으면 다음 부등식이 나오고, 이것이 계수 1 볼록성이다.
+$h'$ 의 한 주기 평균은 $\lambda(1-\lambda)+(1-\lambda)(-\lambda)=0$ 이어서 $h$ 는 실제로 주기 함수다. 첫째 값이 차지하는 비율은 $\lambda$, 둘째 값은 $1-\lambda$ 이다. 이 $\varphi$ 를 준볼록성의 주기 꼴 정의에 넣으면 평균 에너지가 두 값의 에너지를 이 비율로 가중 평균한 것이 되어 다음 부등식이 나온다. $B=A+(1-\lambda)a\otimes b$ 와 $C=A-\lambda\thinspace a\otimes b$ 로 두면 $\lambda B+(1-\lambda)C=A$ 이고 $B-C=a\otimes b$ 이므로, 이것은 계수 $1$ 인 방향의 선분 위에서 $f$ 가 볼록이라는 계수 1 볼록성이다.
 
 $$
 f(A)\le\lambda f\bigl(A+(1-\lambda)a\otimes b\bigr)+(1-\lambda)f(A-\lambda\thinspace a\otimes b)
@@ -86,7 +97,7 @@ $$
 Qf(A)=\inf_\varphi\frac{1}{\vert D\vert}\int_Df\bigl(A+\nabla\varphi(x)\bigr)\thinspace dx
 $$
 
-위 정리의 증가 조건 아래에서 $\int f(\nabla u)$ 의 하한은 $\int Qf(\nabla u)$ 의 최솟값과 같다[^2]. $m=1$ 에서 $Qf$ 는 볼록 포락이다. [Young 측도](young-measures.md)의 Bolza 문제의 $f(s)=(s^2-1)^2$ 에서 $Qf(s)$ 는 $\vert s\vert\le 1$ 일 때 $0$ 이고 그 밖에서 $f(s)$ 다.
+위 정리의 증가 조건 아래에서 $\int f(\nabla u)$ 의 하한은 $\int Qf(\nabla u)$ 의 최솟값과 같다[^2]. $m=1$ 에서 $Qf$ 는 볼록 포락이다. [Young 측도](young-measures.md)의 Bolza 문제의 $f(s)=(s^2-1)^2$ 에서 $Qf(s)$ 는 $\vert s\vert\le 1$ 일 때 $0$ 이고 그 밖에서 $f(s)$ 다. $f\ge 0$ 이고 $f(\pm 1)=0$ 이므로 $[-1,1]$ 위의 볼록 포락은 $0$ 이다. $\vert s\vert\gt 1$ 에서는 $f''(s)=12s^2-4\gt 0$ 이고 $f$ 가 $s=\pm 1$ 에서 기울기 $0$ 으로 $0$ 에 닿으므로, $f$ 자신이 포락이다.
 
 # 활용
 

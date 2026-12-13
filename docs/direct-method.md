@@ -18,7 +18,7 @@ $$
 
 유한차원에서 하는 대로 해 본다. $J\ge0$ 이므로 하한 $m=\inf J$ 가 있고 $J\lbrack u_k\rbrack\to m$ 인 열을 잡는다. 유한차원이라면 이 열이 유계일 때 수렴하는 부분열을 뽑고 극한에서 $J=m$ 이라고 결론짓는다.
 
-함수들의 공간에서는 이 단계가 막힌다. $\lbrack 0,1\rbrack$ 위의 함수 $\sin(k\pi x)$ 들은 제곱적분이 모두 $1/2$ 이지만 서로 다른 두 함수의 차의 제곱적분은 $1$ 이어서, 제곱적분으로 잰 거리로는 어떤 부분열도 수렴하지 않는다.
+함수들의 공간에서는 이 단계가 막힌다. $\lbrack 0,1\rbrack$ 위의 함수 $\sin(k\pi x)$ 들은 제곱적분이 모두 $1/2$ 이다. $k\ne l$ 이면 $\int_0^1\sin(k\pi x)\sin(l\pi x)dx=0$ 이므로, 차를 제곱해 전개하면 $1/2+1/2-0=1$ 이 된다. 서로 다른 두 함수의 차의 제곱적분이 늘 $1$ 이어서, 제곱적분으로 잰 거리로는 어떤 부분열도 수렴하지 않는다.
 
 노름 수렴이 안 되니 더 약한 수렴을 쓴다. [Sobolev 공간](sobolev-spaces.md) $H^1(\Omega)$ 은 [Hilbert 공간](hilbert-spaces.md)이므로 유계열은 약수렴하는 부분열 $u_k\rightharpoonup u$ 를 가진다([Banach–Alaoglu 정리](banach-alaoglu.md)). 약수렴에서는 $\nabla u_k$ 가 $\nabla u$ 로 노름수렴하지 않으므로 $J\lbrack u_k\rbrack\to J\lbrack u\rbrack$ 은 기대할 수 없다. 필요한 것은 부등식 $J\lbrack u\rbrack\le\liminf J\lbrack u_k\rbrack$ 한 방향뿐이고, 노름이 약수렴에 대해 하반연속이라는 사실에서 이 부등식이 나온다.
 
@@ -40,9 +40,9 @@ $J\lbrack u_k\rbrack\to\inf_AJ$ 인 열을 **최소화열(minimizing sequence)**
 
 직관 절의 문제를 $\Omega=(0,1)$, $g(0)=0$, $g(1)=1$ 로 놓으면 $X=H^1(0,1)$, $A=\lbrace u: u(0)=0,\thinspace u(1)=1\rbrace$, $J\lbrack u\rbrack=\int_0^1u'^2dx$ 다.
 
-- 강제적이다. $u(0)=0$ 이므로 $\lvert u(x)\rvert\le\int_0^1\lvert u'\rvert dx\le J\lbrack u\rbrack^{1/2}$ 이고, $\lVert u\rVert^2=\int_0^1 u^2+\int_0^1 u'^2\le 2J\lbrack u\rbrack$ 다.
-- $u_k(x)=x+\sin(\pi x)/k$ 는 $A$ 에 속하고 $J\lbrack u_k\rbrack=1+\pi^2/(2k^2)$ 이다. $A$ 의 모든 $u$ 에서 $J\lbrack u\rbrack\ge(\int_0^1u'dx)^2=1=J\lbrack x\rbrack$ 이므로 $u_k$ 는 최소화열이다.
-- $w_k(x)=x+\sin(k\pi x)/(k\pi)$ 는 $A$ 에 속하고 $w_k\rightharpoonup x$ 이지만 $J\lbrack w_k\rbrack=\int_0^1(1+\cos k\pi x)^2dx=3/2$ 다. $J\lbrack x\rbrack=1\lt 3/2$ 이므로 하반연속 부등식은 성립하고 등식은 성립하지 않는다.
+- 강제적이다. $u(0)=0$ 이므로 $u(x)=\int_0^xu'$ 이고, Cauchy–Schwarz 부등식으로 $\lvert u(x)\rvert\le\int_0^1\lvert u'\rvert dx\le J\lbrack u\rbrack^{1/2}$ 이다. 그래서 $u^2\le J\lbrack u\rbrack$ 이고 $\lVert u\rVert^2=\int_0^1 u^2+\int_0^1 u'^2\le 2J\lbrack u\rbrack$ 다.
+- $u_k(x)=x+\sin(\pi x)/k$ 는 $A$ 에 속한다. $u_k'=1+\pi\cos(\pi x)/k$ 를 제곱해 적분하면 $\cos(\pi x)$ 의 적분은 $0$, $\cos^2(\pi x)$ 의 적분은 $1/2$ 이므로 $J\lbrack u_k\rbrack=1+\pi^2/(2k^2)$ 이다. $A$ 의 모든 $u$ 에서 $\int_0^1u'dx=u(1)-u(0)=1$ 이고 Cauchy–Schwarz 부등식으로 $J\lbrack u\rbrack\ge(\int_0^1u'dx)^2=1=J\lbrack x\rbrack$ 이므로 $u_k$ 는 최소화열이다.
+- $w_k(x)=x+\sin(k\pi x)/(k\pi)$ 는 $A$ 에 속한다. $w_k-x$ 는 크기가 $1/(k\pi)$ 이하로 고르게 $0$ 으로 가고, 도함수의 차 $\cos(k\pi x)$ 는 어떤 제곱적분 가능한 함수와 곱해 적분해도 $0$ 으로 가므로 $w_k\rightharpoonup x$ 다. 그런데 $w_k'=1+\cos k\pi x$ 이고, 제곱해 적분하면 $1+0+1/2$ 여서 $J\lbrack w_k\rbrack=3/2$ 다. $J\lbrack x\rbrack=1\lt 3/2$ 이므로 하반연속 부등식은 성립하고 등식은 성립하지 않는다.
 
 # 성질
 
@@ -66,7 +66,13 @@ $$
 F(x,u,\xi)\ge F(x,u,\eta)+\partial_\xi F(x,u,\eta)\cdot(\xi-\eta)
 $$
 
-를 $\xi=\nabla u_k$, $\eta=\nabla u$ 로 쓰고 적분하는 것이다. 우변의 둘째 항은 $\nabla u_k-\nabla u$ 에 선형이어서 약수렴으로 $0$ 이 되고 첫째 항이 남는다.
+를 $\xi=\nabla u_k$, $\eta=\nabla u$ 로 쓰고 적분하는 것이다. $F$ 가 $u$ 에 의존하지 않는 경우에 적으면 다음이다.
+
+$$
+J\lbrack u_k\rbrack\ge J\lbrack u\rbrack+\int_\Omega\partial_\xi F(x,\nabla u)\cdot(\nabla u_k-\nabla u)\thinspace dx
+$$
+
+우변의 둘째 항은 $\nabla u_k-\nabla u$ 에 선형이어서 약수렴으로 $0$ 이 된다. 양변의 하극한을 취하면 $\liminf J\lbrack u_k\rbrack\ge J\lbrack u\rbrack$ 이 남는다. $F$ 가 $u$ 에도 의존하면, Rellich 콤팩트성으로 $u_k\to u$ 가 $L^p$ 에서 강하게 수렴하는 것을 함께 써서 $u$ 자리를 극한으로 바꾼다.
 
 벡터값 문제 $u:\Omega\to\mathbb R^m$ 에서는 $\xi$ 에 대한 볼록성이 지나치게 강해 탄성론의 에너지가 조건을 만족하지 않는다. 알맞은 조건은 [Morrey 준볼록성](morrey-quasiconvexity.md)이고, 그 아래에서 같은 결론이 성립한다[^2].
 
