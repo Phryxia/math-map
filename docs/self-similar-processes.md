@@ -16,13 +16,13 @@ Lévy 과정 가운데 $X_1$ 이 표준 [Cauchy 분포](cauchy-distribution.md)�
 
 ## 자기유사 과정
 
-실수값 확률과정 $(X_t)\_{t\ge 0}$ 와 $H\gt 0$ 에 대해, 모든 $c\gt 0$ 에서 두 과정 $(X_{ct})\_{t\ge 0}$ 와 $(c^HX_t)\_{t\ge 0}$ 의 유한차원 분포가 같으면 $X$ 를 지수 $H$ 의 **자기유사 과정** 이라 하고 줄여서 $H$ 자기유사라 한다. $H$ 를 **Hurst 지수(Hurst index)** 라 한다.
+시각 $t\ge 0$ 마다 실수값 $X_t$ 를 갖는 확률과정 $X$ 와 $H\gt 0$ 에 대해, 모든 $c\gt 0$ 에서 시간을 $c$ 배 한 과정 $t\mapsto X_{ct}$ 와 값을 $c^H$ 배 한 과정 $t\mapsto c^HX_t$ 의 유한차원 분포가 같으면 $X$ 를 지수 $H$ 의 **자기유사 과정** 이라 하고 줄여서 $H$ 자기유사라 한다. $H$ 를 **Hurst 지수(Hurst index)** 라 한다.
 
 유한차원 분포가 같다는 것은 모든 시각 $t_1,\dots,t_m$ 에서 벡터 $(X_{ct_1},\dots,X_{ct_m})$ 과 $(c^HX_{t_1},\dots,c^HX_{t_m})$ 의 분포가 같다는 것이다. 직관 절의 Brown 운동은 $1/2$ 자기유사, Cauchy 과정은 $1$ 자기유사다.
 
 ## 정상 증분
 
-모든 $s\ge 0$ 에서 $(X_{t+s}-X_s)\_{t\ge 0}$ 와 $(X_t-X_0)\_{t\ge 0}$ 의 유한차원 분포가 같으면 $X$ 가 **정상 증분(stationary increments)** 을 갖는다고 한다. Lévy 과정은 정상 증분을 갖는다. $H$ 자기유사이고 정상 증분을 갖는 과정을 $H$-sssi 과정(self-similar with stationary increments)이라 한다.
+모든 $s\ge 0$ 에서 시각 $s$ 부터 잰 증분의 과정 $t\mapsto X_{t+s}-X_s$ 와 처음부터 잰 과정 $t\mapsto X_t-X_0$ 의 유한차원 분포가 같으면 $X$ 가 **정상 증분(stationary increments)** 을 갖는다고 한다. 언제부터 재든 앞으로의 움직임이 같은 분포라는 뜻이다. Lévy 과정은 정상 증분을 갖는다. $H$ 자기유사이고 정상 증분을 갖는 과정을 $H$-sssi 과정(self-similar with stationary increments)이라 한다.
 
 ## 분수 Brown 운동
 
@@ -54,13 +54,23 @@ $$
 \mathbb E\lbrack X_sX_t\rbrack=\frac{\sigma^2}{2}\left(t^{2H}+s^{2H}-\vert t-s\vert^{2H}\right)
 $$
 
-증명. 정상 증분과 자기유사성에서 다음이 나오고, $2X_sX_t=X_s^2+X_t^2-(X_t-X_s)^2$ 에 기댓값을 취하면 위 식이 된다.
+증명. 정상 증분으로 증분 $X_t-X_s$ 는 길이 $\vert t-s\vert$ 만큼 처음부터 잰 값과 분포가 같고, 자기유사성으로 $X_u$ 의 제곱 평균은 $u^{2H}\sigma^2$ 이다.
 
 $$
-\mathbb E\lbrack(X_t-X_s)^2\rbrack=\mathbb E\lbrack X_{\vert t-s\vert}^2\rbrack=\sigma^2\vert t-s\vert^{2H}
+\begin{aligned}
+\mathbb E\lbrack(X_t-X_s)^2\rbrack
+&=\mathbb E\lbrack X_{\vert t-s\vert}^2\rbrack\cr
+&=\sigma^2\vert t-s\vert^{2H}
+\end{aligned}
 $$
 
-$H\le 1$ 은 $X_2=X_1+(X_2-X_1)$ 에서 나온다. 두 항의 제곱 평균의 제곱근이 모두 $\sigma$ 이므로 $2^H\sigma\le 2\sigma$ 다.
+곱을 제곱들로 바꾸는 항등식에 기댓값을 취하면 위 식이 된다.
+
+$$
+2X_sX_t=X_s^2+X_t^2-(X_t-X_s)^2
+$$
+
+$H\le 1$ 은 $X_2=X_1+(X_2-X_1)$ 에서 나온다. 왼쪽의 제곱 평균의 제곱근은 $2^H\sigma$ 이고, 오른쪽 두 항은 모두 $\sigma$ 다. 제곱 평균의 제곱근은 삼각부등식을 만족하므로 $2^H\sigma\le 2\sigma$, 곧 $H\le 1$ 이다.
 
 그래서 유한 분산의 Gauss sssi 과정은 분수 Brown 운동의 상수배뿐이다.
 
@@ -69,18 +79,38 @@ $H\le 1$ 은 $X_2=X_1+(X_2-X_1)$ 에서 나온다. 두 항의 제곱 평균의 �
 분수 Brown 운동의 단위 증분 $Z_k=B^H_{k+1}-B^H_k$ 사이의 상관은 다음과 같다.
 
 $$
-\rho(n)=\mathbb E\lbrack Z_0Z_n\rbrack=\frac12\left((n+1)^{2H}-2n^{2H}+(n-1)^{2H}\right)
+\begin{aligned}
+\rho(n)&=\mathbb E\lbrack Z_0Z_n\rbrack\cr
+&=\frac12\Bigl((n+1)^{2H}-2n^{2H}\cr
+&\qquad+(n-1)^{2H}\Bigr)
+\end{aligned}
 $$
 
-$n=1$ 이면 $\rho(1)=2^{2H-1}-1$ 이다. $H=1/2$ 이면 $0$ 이라 증분이 독립이고, $H\gt 1/2$ 이면 양수, $H\lt 1/2$ 이면 음수다.
+괄호 안은 함수 $x^{2H}$ 의 이계 차분이라, 이 함수가 볼록이면 양수이고 오목이면 음수다. $n=1$ 이면 $\rho(1)=2^{2H-1}-1$ 이다. $H=1/2$ 이면 $0$ 이라 증분이 독립이고, $H\gt 1/2$ 이면 양수, $H\lt 1/2$ 이면 음수다. 예를 들어 $H=0.7$ 이면 $\rho(1)=2^{0.4}-1\approx 0.32$ 라, 오른 다음 날도 오를 쪽으로 기운다.
 
-$n\to\infty$ 이면 $\rho(n)\sim H(2H-1)n^{2H-2}$ 다. $1/2\lt H\lt 1$ 이면 $\sum_n\rho(n)=\infty$ 이고, 이렇게 상관의 합이 발산하는 것을 **장기 의존성(long-range dependence)** 이라 한다.
+$n\to\infty$ 이면 이계 차분이 이계도함수에 가까워져 $\rho(n)\sim H(2H-1)n^{2H-2}$ 다. $H=0.7$ 이면 $0.28\thinspace n^{-0.6}$ 꼴로 아주 천천히 줄어든다. $1/2\lt H\lt 1$ 이면 $\sum_n\rho(n)=\infty$ 이고, 이렇게 상관의 합이 발산하는 것을 **장기 의존성(long-range dependence)** 이라 한다.
 
 ## Lamperti 변환
 
-$X$ 가 $H$ 자기유사인 것은 $Y_t=e^{-Ht}X_{e^t}$ ($t\in\mathbb R$) 가 정상 과정인 것과 동치다. 이 대응을 **Lamperti 변환(Lamperti transformation)** 이라 한다.[^2]
+$X$ 가 $H$ 자기유사인 것은 $t\in\mathbb R$ 에서 다음 $Y$ 가 정상 과정인 것과 동치다. 이 대응을 **Lamperti 변환(Lamperti transformation)** 이라 한다.[^2]
 
-Brown 운동에서 $Y_t=e^{-t/2}B_{e^t}$ 의 공분산은 $e^{-(t+s)/2}e^{\min(s,t)}=e^{-\vert t-s\vert/2}$ 이므로 $Y$ 는 정상 [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md)이다.
+$$
+Y_t=e^{-Ht}X_{e^t}
+$$
+
+시간을 로그 눈금으로 바꾸면 곱으로 늘리는 것이 더해서 미는 것이 되고, $e^{-Ht}$ 가 그만큼 늘어난 값을 되돌린다. 그래서 자기유사성이 시간 이동에 대한 불변성, 곧 정상성으로 바뀐다.
+
+Brown 운동에서 $Y_t=e^{-t/2}B_{e^t}$ 의 공분산은 다음과 같다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack Y_tY_s\rbrack
+&=e^{-(t+s)/2}\min(e^t,e^s)\cr
+&=e^{-\vert t-s\vert/2}
+\end{aligned}
+$$
+
+공분산이 시각의 차에만 달려 있으므로 $Y$ 는 정상 [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md)이다.
 
 # 활용
 

@@ -32,7 +32,13 @@ $C$ 가 $k$ 차원 부분공간이면 $\Pi_C(g)$ 는 $g$ 의 좌표 $k$ 개만 �
 
 ## 극 원뿔
 
-$C^\circ=\lbrace y:\langle y,x\rangle\le 0\ \text{for all}\ x\in C\rbrace$ 를 $C$ 의 **극 원뿔(polar cone)** 이라 한다. $\mathbb R^n_{+}$ 의 극 원뿔은 모든 좌표가 $0$ 이하인 원뿔이고, 부분공간의 극 원뿔은 직교여공간이다.
+$C$ 의 모든 점과 둔각 이상을 이루는 벡터들의 집합을 $C$ 의 **극 원뿔(polar cone)** 이라 한다.
+
+$$
+C^\circ=\lbrace y:\langle y,x\rangle\le 0\ \text{for all}\ x\in C\rbrace
+$$
+
+$\mathbb R^n_{+}$ 의 극 원뿔은 모든 좌표가 $0$ 이하인 원뿔이고, 부분공간의 극 원뿔은 직교여공간이다.
 
 ## 내재 부피
 
@@ -42,20 +48,37 @@ $C$ 가 다면 원뿔이면 $\Pi_C(g)$ 는 확률 $1$ 로 $C$ 의 어느 한 면
 
 ## 기본 성질
 
-- 내재 부피의 평균. $\delta(C)=\sum_{k=0}^nk\thinspace v_k(C)$ 이다. $\mathbb R^n_{+}$ 에서는 이항분포의 평균 $n/2$ 이다.
-- 극 원뿔과의 합. $g=\Pi_C(g)+\Pi_{C^\circ}(g)$ 이고 두 항이 직교하므로(Moreau 분해) $\delta(C)+\delta(C^\circ)=n$ 이다.
+- 내재 부피의 평균. $\delta(C)$ 는 사영이 놓이는 면의 차원의 평균, 곧 $v_k(C)$ 를 확률로 한 $k$ 의 평균이다. $\mathbb R^n_{+}$ 에서는 이항분포의 평균 $n/2$ 이다.
+- 극 원뿔과의 합. $g=\Pi_C(g)+\Pi_{C^\circ}(g)$ 이고 두 항이 직교하므로(Moreau 분해) 제곱 길이가 나뉜다. 평균을 취하면 $\mathbb E\Vert g\Vert^2=n$ 에서 $\delta(C)+\delta(C^\circ)=n$ 이다.
 - 단조성. $C\subset K$ 이면 $\delta(C)\le\delta(K)$ 다.
-- Gauss 폭과의 관계. $S^{n-1}$ 을 단위구면이라 하면 $w(C\cap S^{n-1})^2\le\delta(C)\le w(C\cap S^{n-1})^2+1$ 이다[^2]. 여기서 $w$ 는 [Gordon 부등식](gordon-inequality.md)의 Gauss 폭이다.
+- Gauss 폭과의 관계. [Gordon 부등식](gordon-inequality.md)의 Gauss 폭 $w$ 와 단위구면 $S^{n-1}$ 로 다음이 성립한다[^2]. 통계적 차원은 Gauss 폭의 제곱과 $1$ 이하로만 다르다.
+
+$$
+\begin{aligned}
+w(C\cap S^{n-1})^2
+&\le\delta(C)\cr
+&\le w(C\cap S^{n-1})^2+1
+\end{aligned}
+$$
 
 ## Crofton 공식
 
 $C$ 가 부분공간이 아닌 닫힌 볼록 원뿔이고 $L$ 이 여차원 $m$ 인 고르게 무작위인 부분공간이면 다음이 성립한다[^2].
 
 $$
-P\bigl(C\cap L\ne\lbrace 0\rbrace\bigr)=2\bigl(v_{m+1}(C)+v_{m+3}(C)+v_{m+5}(C)+\cdots\bigr)
+\begin{aligned}
+&P\bigl(C\cap L\ne\lbrace 0\rbrace\bigr)\cr
+&=2\bigl(v_{m+1}(C)+v_{m+3}(C)+\cdots\bigr)
+\end{aligned}
 $$
 
-$\mathbb R^n_{+}$ 에 넣으면 $\binom nk=\binom{n-1}k+\binom{n-1}{k-1}$ 로 묶어 직관 절의 Wendel 확률이 나온다. 방정식 $m$ 개의 해 공간이 여차원 $m$ 인 무작위 부분공간이기 때문이다.
+차원이 $m$ 보다 큰 면에 사영될 확률을 하나 걸러 더한 것의 두 배다. 방정식 $m$ 개의 해 공간이 여차원 $m$ 인 무작위 부분공간이므로, $\mathbb R^n_{+}$ 에 넣으면 직관 절의 Wendel 확률이 나온다. $v_k=\binom nk/2^n$ 에서 각 이항계수를 둘로 쪼갠다.
+
+$$
+\binom nk=\binom{n-1}k+\binom{n-1}{k-1}
+$$
+
+그러면 $k=m+1,m+3,\dots$ 의 항들이 $j\ge m$ 인 $\binom{n-1}{j}$ 를 하나씩 빠짐없이 덮어, 확률이 $2\cdot 2^{-n}\sum_{j\ge m}\binom{n-1}j$ 가 된다. 이것이 직관 절의 식이다.
 
 ## 상전이
 
@@ -68,7 +91,7 @@ $$
 \end{aligned}
 $$
 
-$K$ 를 $n-m$ 차원 부분공간으로 두면 $\delta(K)=n-m$ 이고, 조건은 $\delta(C)$ 와 $m$ 의 비교가 된다. 무작위 방정식 $m$ 개의 해 공간이 $C$ 를 $0$ 에서만 만나는지는 $m$ 이 $\delta(C)$ 보다 $\sqrt n$ 규모만큼 크냐 작으냐로 정해진다. 직관 절의 $\mathbb R^{100}\_{+}$ 에서 경계는 $\delta=50$ 이다.
+$K$ 를 $n-m$ 차원 부분공간으로 두면 $\delta(K)=n-m$ 이고, 조건은 $\delta(C)$ 와 $m$ 의 비교가 된다. 무작위 방정식 $m$ 개의 해 공간이 $C$ 를 $0$ 에서만 만나는지는 $m$ 이 $\delta(C)$ 보다 $\sqrt n$ 규모만큼 크냐 작으냐로 정해진다. 직관 절에서 $n=100$ 인 $\mathbb R^n_{+}$ 의 경계는 $\delta=50$ 이다. 이 정리의 상수로는 $\eta=0.05$ 에서 $a_\eta\approx 6.5$ 라 보장 구간이 $50\pm 65$ 로 넓지만, 실제 Wendel 확률은 $50\pm 10$ 에서 이미 $0.022$ 와 $0.978$ 이다. 상수는 넉넉하게 잡힌 것이고 폭이 $\sqrt n$ 꼴이라는 것이 요점이다.
 
 ## 하강 원뿔
 
@@ -77,10 +100,14 @@ $K$ 를 $n-m$ 차원 부분공간으로 두면 $\delta(K)=n-m$ 이고, 조건은
 $f$ 가 $\ell_1$ 노름이고 $x_0$ 의 $0$ 아닌 좌표가 $s$ 개이면 다음 상한이 있다[^2].
 
 $$
-\delta\bigl(\mathcal D(\Vert\cdot\Vert_1,x_0)\bigr)\le\inf_{\tau\ge 0}\Bigl\lbrace s(1+\tau^2)+(n-s)\thinspace\mathbb E\bigl\lbrack(\vert g\vert-\tau)\_+^2\bigr\rbrack\Bigr\rbrace
+\begin{aligned}
+&\delta\bigl(\mathcal D(\Vert\cdot\Vert_1,x_0)\bigr)\cr
+&\le\inf_{\tau\ge 0}\Bigl\lbrace s(1+\tau^2)\cr
+&\qquad+(n-s)\thinspace\mathbb E\bigl\lbrack\max(\vert g\vert-\tau,0)^2\bigr\rbrack\Bigr\rbrace
+\end{aligned}
 $$
 
-여기서 $g$ 는 표준정규 확률변수 하나다.
+여기서 $g$ 는 표준정규 확률변수 하나다. 첫 항은 $0$ 아닌 좌표 $s$ 개가, 둘째 항은 $0$ 인 좌표 $n-s$ 개가 문턱 $\tau$ 를 넘는 몫이다. 예를 들어 $n=100$, $s=5$ 이면 $\tau\approx 1.4$ 에서 오른쪽이 약 $20.4$ 이므로, 무작위 측정이 $21$ 개를 넘어 $\sqrt n$ 규모만큼 많으면 5-희소 벡터가 복원된다. [Gordon 부등식](gordon-inequality.md) 문서의 대략적인 상한 $2s\log(n/s)+\frac54s\approx 36$ 보다 훨씬 작다.
 
 # 활용
 

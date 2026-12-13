@@ -39,16 +39,24 @@ $$
 안정 분포는 특성함수로 분류된다. 모든 안정 분포는 안정 지수 $\alpha\in(0,2\rbrack$, **비대칭 모수(skewness parameter)** $\beta\in\lbrack -1,1\rbrack$, 척도 $\sigma\gt 0$, 위치 $\mu\in\mathbb R$ 의 네 값으로 정해지고, $\alpha\ne 1$ 이면 특성함수가 다음과 같다.[^1]
 
 $$
-\varphi(t)=\exp\left(-\sigma^\alpha\vert t\vert^\alpha\left(1-i\beta\thinspace\mathrm{sgn}(t)\tan\frac{\pi\alpha}{2}\right)+i\mu t\right)
+\begin{aligned}
+\log\varphi(t)
+&=-\sigma^\alpha\vert t\vert^\alpha\Bigl(1-i\beta\thinspace\mathrm{sgn}(t)\tan\frac{\pi\alpha}{2}\Bigr)\cr
+&\quad+i\mu t
+\end{aligned}
 $$
 
-$\alpha=1$ 이면 다음과 같다.
+$\alpha=1$ 이면 $\tan(\pi/2)$ 가 정의되지 않으므로 비대칭 항이 로그로 바뀐다.
 
 $$
-\varphi(t)=\exp\left(-\sigma\vert t\vert\left(1+i\beta\frac{2}{\pi}\mathrm{sgn}(t)\log\vert t\vert\right)+i\mu t\right)
+\begin{aligned}
+\log\varphi(t)
+&=-\sigma\vert t\vert\Bigl(1+i\beta\frac{2}{\pi}\mathrm{sgn}(t)\log\vert t\vert\Bigr)\cr
+&\quad+i\mu t
+\end{aligned}
 $$
 
-이 분포를 $S(\alpha,\beta,\sigma,\mu)$ 로 쓴다. $\beta=0$ 이면 $\mu$ 를 중심으로 대칭이고, $\beta=1$ 이면 오른쪽 꼬리만 두껍다.
+이 분포를 $S(\alpha,\beta,\sigma,\mu)$ 로 쓴다. 실수부 $-\sigma^\alpha\vert t\vert^\alpha$ 가 직관 절의 $e^{-c\vert t\vert^\alpha}$ 꼴이고, 허수부의 $\beta$ 항이 좌우 비대칭을, $i\mu t$ 가 평행이동을 맡는다. $\beta=0$ 이면 $\mu$ 를 중심으로 대칭이고, $\beta=1$ 이면 오른쪽 꼬리만 두껍다.
 
 - $S(2,0,\sigma,\mu)$ 는 평균 $\mu$, 분산 $2\sigma^2$ 인 정규분포다. $\alpha=2$ 이면 $\tan\pi=0$ 이라 $\beta$ 가 식에서 사라진다.
 - $S(1,0,\sigma,\mu)$ 는 위치 $\mu$, 척도 $\sigma$ 인 Cauchy 분포다. 특성함수가 $e^{i\mu t-\sigma\vert t\vert}$ 로 Cauchy 분포 문서의 식과 같다.
@@ -66,23 +74,36 @@ $$
 
 안정 분포의 $c_n$ 은 어떤 $\alpha\in(0,2\rbrack$ 에 대해 $c_n=n^{1/\alpha}$ 다.[^2]
 
-증명의 요지. 엄밀 안정인 경우 $mn$ 개의 합을 $n$ 개씩 $m$ 묶음으로 나누면 $c_{mn}X\overset{d}{=}c_m c_n X$ 이므로 $c_{mn}=c_mc_n$ 이다. 여기에 $c_n$ 이 증가한다는 것을 보이면 $c_n=n^{1/\alpha}$ 꼴만 남는다. $\alpha\le 2$ 는 안정 지수의 범위 절에서 나온다.
+증명의 요지. 엄밀 안정인 경우 $mn$ 개의 합을 $n$ 개씩 $m$ 묶음으로 나눈다. 각 묶음의 합은 $c_nX$ 와 같은 분포이고, 독립인 묶음 $m$ 개를 더하면 다시 $c_m$ 배가 된다.
+
+$$
+\begin{aligned}
+c_{mn}X
+&\overset{d}{=}c_n\bigl(X_1+\dots+X_m\bigr)\cr
+&\overset{d}{=}c_nc_mX
+\end{aligned}
+$$
+
+그래서 $c_{mn}=c_mc_n$ 이다. 곱을 곱으로 보내는 수열은 $\log c_n$ 이 $\log n$ 에 대해 덧셈적이라는 뜻이고, 여기에 $c_n$ 이 증가한다는 것을 보이면 $\log c_n$ 이 $\log n$ 의 상수배, 곧 $c_n=n^{1/\alpha}$ 꼴만 남는다. $\alpha\le 2$ 는 안정 지수의 범위 절에서 나온다.
 
 ## 안정 지수의 범위
 
 $\alpha\gt 2$ 이면 $e^{-\vert t\vert^\alpha}$ 는 특성함수가 아니다.
 
-증명. 특성함수 $\varphi$ 가 원점에서 두 번 미분가능하면 $\mathbb E\lbrack X^2\rbrack=-\varphi''(0)$ 이다. $\alpha\gt 2$ 이면 $\varphi''(0)=0$ 이므로 $\mathbb E\lbrack X^2\rbrack=0$ 이고 $X=0$ 이다. 그런데 $X=0$ 의 특성함수는 상수 $1$ 이므로 모순이다.
+증명. 특성함수 $\varphi$ 가 원점에서 두 번 미분가능하면 $\mathbb E\lbrack X^2\rbrack=-\varphi''(0)$ 이다. 원점 근처에서 $e^{-\vert t\vert^\alpha}\approx 1-\vert t\vert^\alpha$ 이고, $\alpha\gt 2$ 이면 $\vert t\vert^\alpha$ 가 $t^2$ 보다 빨리 $0$ 으로 가서 이계도함수가 $0$ 이다. $\varphi''(0)=0$ 이므로 $\mathbb E\lbrack X^2\rbrack=0$ 이고 $X=0$ 이다. 그런데 $X=0$ 의 특성함수는 상수 $1$ 이므로 모순이다.
 
 ## 꼬리와 적률
 
 $0\lt\alpha\lt 2$ 이면 꼬리가 거듭제곱으로 줄어든다. $X\sim S(\alpha,\beta,\sigma,\mu)$ 이면 $x\to\infty$ 에서 다음이 성립한다.[^1]
 
 $$
-x^\alpha P(X\gt x)\to C_\alpha\frac{1+\beta}{2}\sigma^\alpha,\qquad x^\alpha P(X\lt -x)\to C_\alpha\frac{1-\beta}{2}\sigma^\alpha
+\begin{aligned}
+x^\alpha P(X\gt x)&\to C_\alpha\frac{1+\beta}{2}\sigma^\alpha\cr
+x^\alpha P(X\lt -x)&\to C_\alpha\frac{1-\beta}{2}\sigma^\alpha
+\end{aligned}
 $$
 
-$C_\alpha$ 는 $\alpha$ 에만 달린 양수다. $\alpha=1$ 에서 $C_1=2/\pi$ 이고, 표준 Cauchy 분포의 꼬리 $P(X\gt x)\approx 1/(\pi x)$ 가 이 식과 맞는다.
+$C_\alpha$ 는 $\alpha$ 에만 달린 양수다. 곧 꼬리 확률이 $x^{-\alpha}$ 처럼 줄고, $\beta$ 가 그 양을 오른쪽과 왼쪽에 $(1+\beta):(1-\beta)$ 로 나눈다. $\alpha=1$ 에서 $C_1=2/\pi$ 이고, 표준 Cauchy 분포의 꼬리 $P(X\gt x)\approx 1/(\pi x)$ 가 이 식과 맞는다.
 
 그래서 $\mathbb E\lbrack\vert X\vert^p\rbrack$ 는 $p\lt\alpha$ 이면 유한하고 $p\ge\alpha$ 이면 무한하다. 정규분포가 아닌 안정 분포는 분산이 없고, $\alpha\le 1$ 이면 평균도 없다.
 

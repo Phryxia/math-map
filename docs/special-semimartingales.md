@@ -8,17 +8,23 @@
 
 [Poisson 과정](poisson-process.md) $N_t$ 는 손님이 올 때마다 $1$ 씩 뛰는 계단 함수다. $N_t$ 자체는 경로가 유계변동이므로 $0+N_t$ 가 semimartingale 의 분해이고, $N_t-\lambda t$ 가 [martingale](martingales.md) 이므로 $(N_t-\lambda t)+\lambda t$ 도 분해다. 경로가 연속이면 분해가 하나뿐이지만, 도약이 있으면 이렇게 여럿이 된다.
 
-두 분해의 추세 $N_t$ 와 $\lambda t$ 를 견준다. 시각 $t$ 직전까지 본 사람은 $\lambda t$ 의 다음 값을 알지만, $N_t$ 가 시각 $t$ 에 뛸지는 모른다. 추세가 바로 전까지의 정보로 정해져야 한다고 하면 $\lambda t$ 만 남는다.
+두 분해의 추세 $N_t$ 와 $\lambda t$ 를 견준다. 시각 $t$ 직전까지 본 사람은 $\lambda t$ 의 다음 값을 알지만, $N_t$ 가 시각 $t$ 에 뛸지는 모른다. 예를 들어 $\lambda=6$ 이면 오후 2 시 직전에 본 사람은 추세 $\lambda t$ 가 그 시각에 $12$ 라는 것을 알지만, 손님이 정확히 2 시에 올지는 모른다. 추세가 바로 전까지의 정보로 정해져야 한다고 하면 $\lambda t$ 만 남는다.
 
-이 요구를 만족하는 추세가 없는 과정도 있다. 손님마다 쓰는 돈 $Y_k$ 의 평균이 무한이면 누적 매출 $X_t=\sum_{k\le N_t}Y_k$ 의 평균 증가율 $\lambda E\lbrack Y_1\rbrack$ 가 무한이라, 미리 알 수 있는 유한한 추세로 빼 줄 수 없다.
+이 요구를 만족하는 추세가 없는 과정도 있다. 손님 $k$ 가 쓰는 돈을 $Y_k$ 라 하면 시각 $t$ 까지의 누적 매출은 다음과 같다.
+
+$$
+X_t=\sum_{k=1}^{N_t}Y_k
+$$
+
+시간당 손님이 $\lambda$ 명이고 한 명이 평균 $E\lbrack Y_1\rbrack$ 를 쓰므로 평균 증가율은 $\lambda E\lbrack Y_1\rbrack$ 다. $Y_k$ 의 평균이 무한이면 이 증가율이 무한이라, 미리 알 수 있는 유한한 추세로 빼 줄 수 없다.
 
 # 정의
 
 ## 예측 가능 과정
 
-$\lbrack 0,\infty)\times\Omega$ 위의 함수로 본 왼쪽 연속 적합 과정들이 생성하는 $\sigma$-대수에 대해 가측인 과정을 **예측 가능(predictable)** 하다고 한다. 왼쪽 연속인 적합 과정과 연속인 적합 과정은 예측 가능하다.
+$\lbrack 0,\infty)\times\Omega$ 위의 함수로 본 왼쪽 연속 적합 과정들이 생성하는 $\sigma$-대수에 대해 가측인 과정을 **예측 가능(predictable)** 하다고 한다. 왼쪽 연속인 적합 과정과 연속인 적합 과정은 예측 가능하다. 왼쪽 연속이면 시각 $t$ 의 값이 $t$ 직전 값들의 극한이라, 바로 전까지의 정보로 정해진다는 직관을 옮긴 정의다.
 
-예. $\lambda t$ 는 연속이라 예측 가능하고, $N_t$ 는 예측 가능하지 않다.
+예. $\lambda t$ 는 연속이라 예측 가능하고, $N_t$ 는 예측 가능하지 않다. 직전 값의 극한인 $N_{t-}$ 는 왼쪽 연속이라 예측 가능하지만, 손님이 오는 시각에는 $N_t$ 가 그보다 $1$ 크다.
 
 ## 특수 semimartingale
 
@@ -44,7 +50,7 @@ $M$ 은 $M_0=0$ 인 국소 martingale, $A$ 는 $A_0=0$ 이고 예측 가능한 �
 
 정리. 예측 가능한 유계변동 국소 martingale 이 시각 $0$ 에서 $0$ 이면 확률 $1$ 로 늘 $0$ 이다. 따라서 표준 분해는 하나뿐이다[^1].
 
-증명의 요지. 두 표준 분해의 차 $M-M^\prime=A^\prime-A$ 는 예측 가능한 유계변동 국소 martingale 이다. 예측 가능한 과정의 도약은 예측 가능한 시각에서만 일어나고, 그런 시각에서 국소 martingale 의 도약의 조건부 기댓값은 $0$ 이라 도약이 없다. 연속인 유계변동 국소 martingale 은 Semimartingale 문서의 연속 분해의 유일성으로 $0$ 이다.
+증명의 요지. 두 표준 분해 $X_0+M+A$ 와 $X_0+M^\prime+A^\prime$ 을 같다고 놓으면 $M-M^\prime=A^\prime-A$ 다. 왼쪽은 국소 martingale 이고 오른쪽은 예측 가능한 유계변동 과정이므로, 이 차는 둘을 다 갖춘 과정이다. 예측 가능한 과정의 도약은 예측 가능한 시각에서만 일어나고, 그런 시각에서 국소 martingale 의 도약은 직전 정보로 조건을 걸면 평균이 $0$ 이다. 그런데 예측 가능하면 도약 자체가 직전 정보로 정해지므로 도약이 그 평균인 $0$ 과 같아 도약이 없다. 연속인 유계변동 국소 martingale 은 Semimartingale 문서의 연속 분해의 유일성으로 $0$ 이다.
 
 ## 특수성의 판정
 
@@ -68,9 +74,15 @@ $$
 
 ## 예측 가능 2차 변동
 
-국소적으로 제곱 적분 가능한 국소 martingale $M$ 에서 2차 변동 $\lbrack M\rbrack_t=\langle M^c\rangle_t+\sum_{s\le t}(\Delta M_s)^2$ 의 보정자를 **예측 가능 2차 변동(predictable quadratic variation)** 이라 하고 $\langle M\rangle$ 로 쓴다. $M^c$ 는 $M$ 의 연속 부분이다. $M^2-\langle M\rangle$ 은 국소 martingale 이고, 따라서 $M^2$ 은 특수 semimartingale 이며 $\langle M\rangle$ 이 그 표준 분해의 추세다.
+국소적으로 제곱 적분 가능한 국소 martingale $M$ 의 2차 변동은 연속 부분의 2차 변동에 도약의 제곱을 더한 것이다. $M^c$ 는 $M$ 의 연속 부분이고, $\Delta M_s$ 는 시각 $s$ 의 도약이다.
 
-예. $M_t=N_t-\lambda t$ 이면 $\lbrack M\rbrack_t=N_t$ 이고 $\langle M\rangle_t=\lambda t$ 다. 경로가 연속이면 두 2차 변동이 같다.
+$$
+\lbrack M\rbrack_t=\langle M^c\rangle_t+\sum_{s\le t}(\Delta M_s)^2
+$$
+
+이 증가 과정의 보정자를 **예측 가능 2차 변동(predictable quadratic variation)** 이라 하고 $\langle M\rangle$ 로 쓴다. $M^2-\langle M\rangle$ 은 국소 martingale 이고, 따라서 $M^2$ 은 특수 semimartingale 이며 $\langle M\rangle$ 이 그 표준 분해의 추세다.
+
+예. $M_t=N_t-\lambda t$ 는 연속 부분이 없고 도약이 모두 $1$ 이라, 도약 제곱의 합이 도약 횟수 $N_t$ 다. 그래서 $\lbrack M\rbrack_t=N_t$ 이고, 그 보정자는 직관 절에서 본 대로 $\langle M\rangle_t=\lambda t$ 다. 경로가 연속이면 $\lbrack M\rbrack$ 이 이미 연속이고 적합이라 예측 가능하므로, 두 2차 변동이 같다.
 
 # 활용
 
