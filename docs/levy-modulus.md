@@ -10,17 +10,17 @@
 
 표준정규 확률변수가 $x$ 를 넘을 확률은 대략 $e^{-x^2/2}$ 이다. $n$ 개 가운데 $x$ 를 넘는 것의 개수의 기댓값은 $ne^{-x^2/2}$ 이고, 이 값이 $1$ 근처가 되는 $x$ 는 $\sqrt{2\log n}$ 이다. 더 작은 $x$ 에서는 넘는 것이 여럿 있고, 더 큰 $x$ 에서는 거의 없다. 그러므로 최댓값은 $\sqrt{2\log n}$ 근처에 있다.
 
-두 결과를 합치면 가장 큰 증분은 $\sqrt h\cdot\sqrt{2\log n}=\sqrt{2h\log(1/h)}$ 이다. 조각의 끝점이 아닌 곳에서 시작하는 구간까지 보아도 값이 커지지 않는다는 것이 정리의 나머지다.
+두 결과를 합치면 가장 큰 증분은 $\sqrt h\cdot\sqrt{2\log n}=\sqrt{2h\log(1/h)}$ 이다. 예를 들어 $n=1000$ 이면 $\sqrt{2\log 1000}\approx3.72$ 이므로, 가장 큰 증분은 한 조각의 보통 이동 $\sqrt h$ 의 약 $3.7$ 배다. 조각을 더 잘게 자를수록 이 배수가 로그로 천천히 커진다. 조각의 끝점이 아닌 곳에서 시작하는 구간까지 보아도 값이 커지지 않는다는 것이 정리의 나머지다.
 
 # 정의
 
-함수 $f:\lbrack 0,1\rbrack\to\mathbb R$ 의 **연속률(modulus of continuity)** 은
+함수 $f:\lbrack 0,1\rbrack\to\mathbb R$ 의 **연속률(modulus of continuity)** 은 거리가 $h$ 이하인 두 점에서 함숫값이 가장 크게 벌어지는 양이다.
 
 $$
 \omega_f(h)=\sup\lbrace\vert f(t)-f(s)\vert:s,t\in\lbrack 0,1\rbrack,\thinspace\vert t-s\vert\le h\rbrace
 $$
 
-이다. 증가함수 $\varphi$ 와 상수 $C$ 가 있어 작은 $h$ 에서 $\omega_f(h)\le C\varphi(h)$ 이면 $\varphi$ 를 $f$ 의 연속률이라고도 한다. $\varphi(h)=h^\alpha$ ($0\lt\alpha\le 1$) 일 때 이 조건을 만족하는 $f$ 를 **$\alpha$ Hölder 연속(Hölder continuous)** 이라 한다.
+증가함수 $\varphi$ 와 상수 $C$ 가 있어 작은 $h$ 에서 $\omega_f(h)\le C\varphi(h)$ 이면 $\varphi$ 를 $f$ 의 연속률이라고도 한다. $\varphi(h)=h^\alpha$ ($0\lt\alpha\le 1$) 일 때 이 조건을 만족하는 $f$ 를 **$\alpha$ Hölder 연속(Hölder continuous)** 이라 한다.
 
 $f(t)=t$ 이면 $\omega_f(h)=h$ 이고 $f$ 는 $1$ Hölder 연속이다. $f(t)=\sqrt t$ 이면 증분이 가장 큰 구간은 $\lbrack 0,h\rbrack$ 이어서 $\omega_f(h)=\sqrt h$ 이고, $f$ 는 $1/2$ Hölder 연속이지만 $\alpha\gt 1/2$ 에서는 Hölder 연속이 아니다. 직관 절의 계산은 Brown 운동 경로의 연속률이 $\sqrt h$ 보다 로그 인자만큼 크다는 것을 보인다.
 
@@ -32,17 +32,23 @@ $f$ 가 [균등연속](uniform-continuity.md)인 것은 $h\to 0$ 에서 $\omega_
 
 ## Lévy 정리
 
-Lévy 는 다음을 증명했다. 표준 Brown 운동 $B$ 에 대해 거의 확실하게
+Lévy 는 다음을 증명했다. 표준 Brown 운동 $B$ 에 대해 거의 확실하게 다음이 성립한다.[^1]
 
 $$
 \limsup_{h\to 0^+}\thinspace\sup_{0\le t\le 1-h}\frac{\vert B_{t+h}-B_t\vert}{\sqrt{2h\log(1/h)}}=1
 $$
 
-이다.[^1]
+안쪽의 상한은 길이 $h$ 의 모든 구간에 걸친 가장 큰 증분이고, 바깥의 상극한은 $h$ 를 줄일 때 그 값이 $\sqrt{2h\log(1/h)}$ 의 몇 배에 머무는지를 잰다.
 
 하계의 요지는 다음과 같다. $h=2^{-k}$ 로 두고 조각 $2^k$ 개의 증분을 본다. $c\lt 1$ 이면 한 증분이 $c\sqrt{2h\log(1/h)}$ 를 넘을 확률이 $2^{-kc^2}$ 에 로그 인자를 곱한 것보다 크다.
 
-증분들이 독립이므로 아무것도 넘지 않을 확률은 $\exp(-2^{k(1-c^2)}/\mathrm{poly}(k))$ 이하이고, $k$ 에 대해 합이 유한하다. [Borel–Cantelli 보조정리](borel-cantelli.md)로 충분히 큰 $k$ 에서는 넘는 증분이 항상 존재한다.
+증분들이 독립이므로 $2^k$ 개 모두가 넘지 않을 확률은 한 증분이 넘지 않을 확률 $1-p$ 의 $2^k$ 제곱이다. $1-p\le e^{-p}$ 를 쓰면 다음과 같다.
+
+$$
+(1-p)^{2^k}\le e^{-2^kp}\le\exp\bigl(-2^{k(1-c^2)}/\mathrm{poly}(k)\bigr)
+$$
+
+$c\lt1$ 이라 지수 안의 $2^{k(1-c^2)}$ 가 기하급수로 커지므로 $k$ 에 대해 합이 유한하다. [Borel–Cantelli 보조정리](borel-cantelli.md)로 충분히 큰 $k$ 에서는 넘는 증분이 항상 존재한다.
 
 상계의 요지는 다음과 같다. 이진 격자점 $j2^{-k}$ 사이의 증분 가운데 간격이 $2^{-k(1-\delta)}$ 이하인 것만 본다. 그런 쌍은 $2^{k(1+\delta)}$ 개 정도이고, 한 쌍이 $(1+\varepsilon)$ 배의 경계를 넘을 확률이 $2^{-k(1+\varepsilon)^2(1-\delta)}$ 규모이므로 $\delta$ 가 작으면 합이 유한하다. 격자점이 아닌 $s,t$ 는 이진 전개로 격자점에 다가가며 증분을 이어 붙이고, 이어 붙인 항들의 합이 주된 항보다 작다.
 
@@ -54,7 +60,13 @@ $\alpha\lt 1/2$ 이면 $\sqrt{2h\log(1/h)}/h^\alpha\to 0$ 이므로 정리의 �
 
 ## 빠른 점
 
-[반복로그 법칙](law-of-iterated-logarithm.md)은 각 고정점 $t$ 에서 $\limsup_{h\to 0^+}\vert B_{t+h}-B_t\vert/\sqrt{2h\log\log(1/h)}=1$ 을 준다. 이 극한이 무한대인 점도 존재한다. $0\le a\le 1$ 에 대해
+[반복로그 법칙](law-of-iterated-logarithm.md)은 각 고정점 $t$ 에서 다음을 준다.
+
+$$
+\limsup_{h\to 0^+}\frac{\vert B_{t+h}-B_t\vert}{\sqrt{2h\log\log(1/h)}}=1
+$$
+
+고정점에서는 분모의 로그가 두 번 거듭되어 Lévy 정리의 $\sqrt{2h\log(1/h)}$ 보다 작다. 그런데 Lévy 정리는 어딘가에서 $\sqrt{2h\log(1/h)}$ 만큼 움직인다고 말하므로, 위 극한이 무한대인 점도 존재한다. 이런 점들은 고정점으로 미리 고를 수 없을 만큼 드물다. $0\le a\le 1$ 에 대해
 
 $$
 F(a)=\Bigl\lbrace t\in\lbrack 0,1\rbrack:\limsup_{h\to 0^+}\frac{\vert B_{t+h}-B_t\vert}{\sqrt{2h\log(1/h)}}\ge a\Bigr\rbrace

@@ -11,10 +11,15 @@
 시간을 간격 $h$ 로 자르고 한 간격의 증분 $\Delta B$ 를 평균 $0$, 분산 $h$ 인 Gauss 변량으로 보자. 평균을 $\theta h$ 로 옮긴 밀도와 원래 밀도의 비, 곧 [측도변환](change-of-measure.md)의 밀도는 다음과 같다.
 
 $$
-\exp\Bigl(-\frac{(\Delta B-\theta h)^2}{2h}+\frac{(\Delta B)^2}{2h}\Bigr)=\exp\bigl(\theta\thinspace\Delta B-\tfrac12\theta^2h\bigr)
+\begin{aligned}
+&\exp\Bigl(-\frac{(\Delta B-\theta h)^2}{2h}+\frac{(\Delta B)^2}{2h}\Bigr)\cr
+&=\exp\bigl(\theta\thinspace\Delta B-\tfrac12\theta^2h\bigr)
+\end{aligned}
 $$
 
-눈금마다 이 비를 곱하면 지수 안이 합이 되어 $\theta B_t-\tfrac12\theta^2t$ 가 남는다. 이 지수를 밀도로 쓰는 측도에서 표류가 $\theta$ 만큼 옮겨지고, 이차항은 밀도의 평균을 $1$ 로 유지한다.
+첫 줄의 제곱 $(\Delta B-\theta h)^2$ 를 펼치면 $(\Delta B)^2$ 이 서로 지워지고 $2\theta h\Delta B$ 와 $\theta^2h^2$ 이 남는다. 이것을 $2h$ 로 나눈 것이 둘째 줄이다.
+
+눈금마다 이 비를 곱하면 지수 안이 합이 되어 $\theta B_t-\tfrac12\theta^2t$ 가 남는다. 이 지수를 밀도로 쓰는 측도에서 표류가 $\theta$ 만큼 옮겨지고, 이차항은 밀도의 평균을 $1$ 로 유지한다. 표류를 지우려면 $\theta$ 대신 $-\theta$ 를 넣은 밀도를 쓴다. 정의 절은 이 부호를 쓴다.
 
 # 정의
 
@@ -28,7 +33,13 @@ $$
 
 [Itô 적분](ito-integral.md)의 Itô 공식에서 $dL_t = -L_t\theta_t^{\mathsf T}dB_t$ 이므로 $L$ 은 국소 martingale(local martingale)이고 $L_0 = 1$ 이다. $L$ 을 **지수 martingale(exponential martingale)** 이라 한다. $d=1$ 이고 $\theta$ 가 상수이면 $L_t=e^{-\theta B_t-\theta^2t/2}$ 이고, $\theta=1$, $B_1=0$ 이면 $L_1=e^{-1/2}\approx0.61$ 이다.
 
-$L_t=e^{Y_t}$ 에서 $Y$ 가 이차변동을 가지면 $dL=L\thinspace dY+\tfrac12 L\thinspace d\langle Y\rangle$ 이므로, $dL$ 에 $dt$ 항이 남지 않으려면 $Y$ 의 표류가 정확히 $-\tfrac12 d\langle Y\rangle$ 여야 한다. 지수 안의 이차항이 그 보정이다.
+$L_t=e^{Y_t}$ 로 쓰면 Itô 공식에서 지수함수의 이차미분 보정이 붙는다.
+
+$$
+dL=L\thinspace dY+\tfrac12 L\thinspace d\langle Y\rangle
+$$
+
+그래서 $dL$ 에 $dt$ 항이 남지 않으려면 $Y$ 의 표류가 정확히 $-\tfrac12 d\langle Y\rangle$ 여야 한다. 여기서는 $\int\theta\thinspace dB$ 의 이차변동이 $\int\lVert\theta\rVert^2ds$ 이므로, 지수 안의 이차항이 그 보정이다.
 
 ## Novikov 조건
 
@@ -42,17 +53,23 @@ $$
 
 ## Girsanov 정리
 
-Novikov 조건 아래에서 $dQ = L_T\thinspace dP$ 로 정의된 $Q$ 는 $P$ 와 동치이고, 다음 과정은 $Q$ 아래에서 표준 Brown 운동이다.
+Novikov 조건 아래에서 $dQ = L_T\thinspace dP$ 로 정의된 $Q$ 는 $P$ 와 동치이고, $0\le t\le T$ 에서 다음 과정은 $Q$ 아래에서 표준 Brown 운동이다.
 
 $$
-\tilde B_t=B_t+\int_0^t\theta_s\thinspace ds,\qquad 0\le t\le T
+\tilde B_t=B_t+\int_0^t\theta_s\thinspace ds
 $$
 
-$P$ Brown 운동에 표류 $\theta$ 를 더한 것이 $Q$ Brown 운동이고, $Q$ 아래에서는 원래의 표류가 사라진다. 개요의 과정에서 $\sigma=1$ 이고 $X_t=\mu t+B_t$ 이면 상수 $\theta=\mu$ 로 $\tilde B_t=X_t$ 이므로, $dQ=e^{-\mu B_T-\mu^2T/2}dP$ 아래에서 $X$ 가 표준 Brown 운동이다. Novikov 조건은 $e^{\mu^2T/2}\lt\infty$ 로 성립한다.
+$P$ Brown 운동에 표류 $\theta$ 를 더한 것이 $Q$ Brown 운동이고, $Q$ 아래에서는 원래의 표류가 사라진다. 개요의 과정에서 $\sigma=1$ 이고 $X_t=\mu t+B_t$ 이면 상수 $\theta=\mu$ 로 $\tilde B_t=X_t$ 이므로, 다음 $Q$ 아래에서 $X$ 가 표준 Brown 운동이다.
+
+$$
+dQ=e^{-\mu B_T-\mu^2T/2}\thinspace dP
+$$
+
+$\theta$ 가 상수라 Novikov 조건의 기댓값은 유한한 수 $e^{\mu^2T/2}$ 이고 조건이 성립한다.
 
 ## 확률미분방정식의 표류 변경
 
-[확률미분방정식](stochastic-differential-equations.md) $dX_t = b_t\thinspace dt + \sigma_t\thinspace dB_t$ 에서 표류를 $\tilde b$ 로 바꾸려면 $\sigma_t\theta_t = b_t - \tilde b_t$ 를 풀어 $\theta$ 를 정한다. $Q$ 아래에서
+[확률미분방정식](stochastic-differential-equations.md) $dX_t = b_t\thinspace dt + \sigma_t\thinspace dB_t$ 에서 표류를 $\tilde b$ 로 바꾸려면 $\sigma_t\theta_t = b_t - \tilde b_t$ 를 풀어 $\theta$ 를 정한다. 정리의 식에서 $dB_t=d\tilde B_t-\theta_t\thinspace dt$ 이므로 이것을 넣으면 표류가 $b_t-\sigma_t\theta_t=\tilde b_t$ 로 바뀌고, $Q$ 아래에서
 
 $$
 dX_t=\tilde b_t\thinspace dt+\sigma_t\thinspace d\tilde B_t
@@ -77,8 +94,13 @@ $\sigma$ 가 다른 두 확산은 서로 특이하다. 이차변동이 다르면
 기댓값을 옮기는 공식은 측도변환의 일반 공식 그대로다.
 
 $$
-\mathbb E_P[Z]=\mathbb E_Q\negthinspace\left[\frac{Z}{L_T}\right],\qquad \mathbb E_Q[Z]=\mathbb E_P[Z\thinspace L_T]
+\begin{aligned}
+\mathbb E_Q[Z]&=\mathbb E_P[Z\thinspace L_T]\cr
+\mathbb E_P[Z]&=\mathbb E_Q\negthinspace\left[\frac{Z}{L_T}\right]
+\end{aligned}
 $$
+
+첫 식은 $Q$ 의 정의이고, 둘째 식은 첫 식의 $Z$ 자리에 $Z/L_T$ 를 넣은 것이다.
 
 [조건부 기댓값](conditional-expectation.md)에는 밀도 과정이 들어간다. $s \le t$ 에 대해
 
@@ -102,7 +124,7 @@ $$
 
 ## 위험중립 가격결정
 
-주가가 $dS = \mu S\thinspace dt + \sigma S\thinspace dB$ 를 따르고 무위험 이자율이 $r$ 이라 하자. $\theta = (\mu - r)/\sigma$ 로 잡으면 $Q$ 아래에서 $dS = rS\thinspace dt + \sigma S\thinspace d\tilde B$ 이고 할인된 주가 $e^{-rt}S_t$ 가 martingale 이다. 이 $Q$ 가 **위험중립측도(risk-neutral measure)** 다.
+주가가 $dS = \mu S\thinspace dt + \sigma S\thinspace dB$ 를 따르고 무위험 이자율이 $r$ 이라 하자. 표류 $\mu S$ 를 $rS$ 로 바꾸려면 앞 절의 식 $\sigma S\theta=\mu S-rS$ 를 풀어 $\theta = (\mu - r)/\sigma$ 로 잡는다. 이 값은 위험 한 단위당 초과수익률이다. 그러면 $Q$ 아래에서 $dS = rS\thinspace dt + \sigma S\thinspace d\tilde B$ 이고 할인된 주가 $e^{-rt}S_t$ 가 martingale 이다. 이 $Q$ 가 **위험중립측도(risk-neutral measure)** 다.
 
 만기 지급 $\Phi(S_T)$ 의 가격은 할인된 기댓값이다.
 
