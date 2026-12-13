@@ -8,7 +8,16 @@
 
 시간을 길이 $h$ 의 칸으로 자르고, 칸마다 값이 $1+\mu h+\sigma\sqrt h\thinspace Z_k$ 배가 된다고 하자. $Z_k$ 는 서로 독립인 표준정규 확률변수다. $n$ 칸 뒤의 값은 이 배율들의 곱이다.
 
-로그를 취하면 곱이 합이 된다. $\log(1+x)\approx x-x^2/2$ 이고 $(\sigma\sqrt hZ_k)^2$ 의 평균이 $\sigma^2h$ 이므로, 칸마다 로그는 평균 $(\mu-\sigma^2/2)h$, 분산 $\sigma^2h$ 만큼 바뀐다. 시각 $t=nh$ 까지 더하면 $\log(S_t/S_0)$ 은 평균 $(\mu-\sigma^2/2)t$, 분산 $\sigma^2t$ 인 [정규분포](normal-distribution.md)에 가깝다.
+로그를 취하면 곱이 합이 된다. 한 칸의 로그 배율을 $\log(1+x)\approx x-x^2/2$ 로 전개하고, $h$ 보다 작은 차수의 항은 버린다.
+
+$$
+\begin{aligned}
+\log\bigl(1+\mu h+\sigma\sqrt h\thinspace Z_k\bigr)&\approx\mu h+\sigma\sqrt h\thinspace Z_k\cr
+&\quad-\tfrac12\sigma^2hZ_k^2
+\end{aligned}
+$$
+
+$Z_k^2$ 의 평균이 $1$ 이므로 칸마다 로그는 평균 $(\mu-\sigma^2/2)h$, 분산 $\sigma^2h$ 만큼 바뀐다. 시각 $t=nh$ 까지 더하면 $\log(S_t/S_0)$ 은 평균 $(\mu-\sigma^2/2)t$, 분산 $\sigma^2t$ 인 [정규분포](normal-distribution.md)에 가깝다.
 
 평균 성장률 $\mu$ 에서 $\sigma^2/2$ 가 빠진다. 배율의 평균은 $1+\mu h$ 인데, 오르고 내리는 폭이 같으면 두 배율의 곱은 $1$ 보다 작다. $1.1\cdot 0.9=0.99$ 가 그 예다.
 
@@ -32,7 +41,16 @@ $$
 S_t=S_0\exp\Bigl(\bigl(\mu-\tfrac{\sigma^2}2\bigr)t+\sigma B_t\Bigr)
 $$
 
-$f(x)=\log x$ 에 [Itô 적분](ito-integral.md)의 Itô 공식을 쓰면 $d\log S_t=dS_t/S_t-\frac12(dS_t)^2/S_t^2$ 이고, $(dS_t)^2=\sigma^2S_t^2\thinspace dt$ 이므로 $d\log S_t=(\mu-\sigma^2/2)\thinspace dt+\sigma\thinspace dB_t$ 다.
+$f(x)=\log x$ 에 [Itô 적분](ito-integral.md)의 Itô 공식을 쓴다. $f'(x)=1/x$, $f''(x)=-1/x^2$ 이고 $(dS_t)^2=\sigma^2S_t^2\thinspace dt$ 이므로 다음이 나온다.
+
+$$
+\begin{aligned}
+d\log S_t&=\frac{dS_t}{S_t}-\frac{(dS_t)^2}{2S_t^2}\cr
+&=(\mu-\sigma^2/2)\thinspace dt+\sigma\thinspace dB_t
+\end{aligned}
+$$
+
+양변을 $0$ 부터 $t$ 까지 적분하고 지수를 취하면 위의 해가 된다. 직관 절의 칸별 계산에서 $Z_k^2$ 의 평균으로 나온 $\sigma^2/2$ 가 여기서는 Itô 공식의 2계 항으로 나온다.
 
 ## 분포와 적률
 
@@ -42,7 +60,7 @@ $$
 \mathbb E\lbrack S_t\rbrack=S_0e^{\mu t},\qquad\mathrm{Var}(S_t)=S_0^2e^{2\mu t}\bigl(e^{\sigma^2t}-1\bigr)
 $$
 
-평균은 $e^{\mu t}$ 로 자라고 중앙값은 $S_0e^{(\mu-\sigma^2/2)t}$ 로 자란다. $0\lt\mu\lt\sigma^2/2$ 이면 평균은 커지는데 중앙값은 줄어들고, [큰 수의 법칙](law-of-large-numbers.md)에 의해 $\frac1t\log S_t\to\mu-\sigma^2/2$ 이므로 거의 모든 경로가 $0$ 으로 간다. 앞의 예에서 평균은 $1000e^{0.1}\approx1105$ 원으로 중앙값 $1083$ 원보다 크다.
+평균은 $e^{\mu t}$ 로 자라고 중앙값은 $S_0e^{(\mu-\sigma^2/2)t}$ 로 자란다. $0\lt\mu\lt\sigma^2/2$ 이면 평균은 커지는데 중앙값은 줄어든다. [큰 수의 법칙](law-of-large-numbers.md)에 의해 $B_t/t\to 0$ 이므로 $\log S_t/t$ 는 $\mu-\sigma^2/2\lt 0$ 으로 가고, 거의 모든 경로가 $0$ 으로 간다. 평균이 커지는 것은 드물게 아주 크게 오르는 경로들 때문이다. 앞의 예에서 평균은 $1000e^{0.1}\approx1105$ 원으로 중앙값 $1083$ 원보다 크다.
 
 ## 비율 증분의 독립성
 

@@ -31,12 +31,23 @@ $V(x)=x^2/2$ 이고 $\beta=1$ 이면 방정식은 $dX_t=-X_t\thinspace dt+\sqrt2
 위치 $X$ 와 운동량 $P$ 를 함께 보는 **관성 Langevin 방정식(underdamped Langevin equation)** 은 마찰 $\gamma$ 와 질량 $M$ 을 쓴다.
 
 $$
-dX_t=M^{-1}P_t\thinspace dt,
-\qquad
-dP_t=-\nabla V(X_t)\thinspace dt-\gamma M^{-1}P_t\thinspace dt+\sqrt{2\gamma\beta^{-1}}\thinspace dB_t
+\begin{aligned}
+dX_t&=M^{-1}P_t\thinspace dt\cr
+dP_t&=-\nabla V(X_t)\thinspace dt-\gamma M^{-1}P_t\thinspace dt\cr
+&\quad+\sqrt{2\gamma\beta^{-1}}\thinspace dB_t
+\end{aligned}
 $$
 
-[Hamilton 역학](hamiltonian-mechanics.md)의 Hamilton 함수 $H(x,p)=V(x)+\tfrac12p^{\mathsf T}M^{-1}p$ 에 마찰과 잡음을 더한 꼴이다. 1 차원에서 $V(x)=x^2/2$, $M=1$ 이면 $dX=P\thinspace dt$, $dP=-X\thinspace dt-\gamma P\thinspace dt+\sqrt{2\gamma\beta^{-1}}\thinspace dB$ 이고, $\gamma=0$ 이면 원 위를 도는 진동자의 운동이다.
+[Hamilton 역학](hamiltonian-mechanics.md)의 Hamilton 함수 $H(x,p)=V(x)+\tfrac12p^{\mathsf T}M^{-1}p$ 에 마찰과 잡음을 더한 꼴이다. 둘째 식의 첫 항은 퍼텐셜이 미는 힘, 둘째 항은 속도에 비례하는 마찰, 셋째 항은 열잡음이다.
+
+1 차원에서 $V(x)=x^2/2$, $M=1$ 이면 다음과 같다. $\gamma=0$ 이면 마찰과 잡음이 사라져 $(X,P)$ 평면의 원 위를 도는 진동자의 운동이다.
+
+$$
+\begin{aligned}
+dX&=P\thinspace dt\cr
+dP&=-X\thinspace dt-\gamma P\thinspace dt+\sqrt{2\gamma\beta^{-1}}\thinspace dB
+\end{aligned}
+$$
 
 ## 이산화
 
@@ -52,7 +63,13 @@ $V(x)=x^2/2$, $\beta=1$ 이면 $x_{k+1}=(1-h)x_k+\sqrt{2h}\thinspace\xi_k$ 다.
 
 ## 정상분포와 가역성
 
-과감쇠 방정식의 정상분포는 Gibbs 측도 $\pi\propto e^{-\beta V}$ 다. $\pi$ 를 확률흐름 $J=-\pi\nabla V-\beta^{-1}\nabla\pi$ 에 넣으면 $\nabla\pi=-\beta\pi\nabla V$ 이므로 $J=0$ 이다. 정상분포이면서 세부균형(detailed balance)을 만족하므로 과정이 가역(reversible)이다.
+과감쇠 방정식의 정상분포는 Gibbs 측도 $\pi\propto e^{-\beta V}$ 다. Fokker–Planck 방정식의 확률흐름은 표류 $-\nabla V$ 와 확산계수 $2\beta^{-1}$ 로 다음과 같이 적힌다.
+
+$$
+J=-\pi\nabla V-\beta^{-1}\nabla\pi
+$$
+
+$\pi\propto e^{-\beta V}$ 를 미분하면 $\nabla\pi=-\beta\pi\nabla V$ 이므로 둘째 항이 $\pi\nabla V$ 가 되어 첫 항을 지우고 $J=0$ 이다. 정상분포이면서 세부균형(detailed balance)을 만족하므로 과정이 가역(reversible)이다.
 
 관성 방정식의 정상분포는 $e^{-\beta H}$ 다. 시간을 $\gamma$ 로 늘리고 $\gamma\to\infty$ 를 보내면 운동량이 빠르게 평형에 들어 과감쇠 방정식이 남는다[^1].
 
@@ -70,7 +87,16 @@ $$
 
 $h\gt 0$ 인 이산 연쇄의 정상분포 $\pi_h$ 는 $\pi$ 와 다르다. 표류항을 구간 안에서 상수로 본 오차가 남기 때문이고, $V$ 가 강볼록이고 기울기가 Lipschitz 이면 두 분포의 Wasserstein 거리가 $h^{1/2}$ 에 비례하는 상한을 갖는다[^2]. 간격을 줄이면 편향이 줄지만 같은 시간을 가려면 걸음 수가 늘어난다.
 
-$V(x)=x^2/2$, $\beta=1$ 의 이산 연쇄에서 정상분산 $v$ 는 $v=(1-h)^2v+2h$ 를 풀어 $v=1/(1-h/2)$ 이다. $h=0.1$ 이면 $v\approx 1.053$ 이고 목표 분산 $1$ 보다 크다.
+$V(x)=x^2/2$, $\beta=1$ 의 이산 연쇄 $x_{k+1}=(1-h)x_k+\sqrt{2h}\thinspace\xi_k$ 에서 정상분산 $v$ 를 구한다. $x_k$ 와 $\xi_k$ 가 독립이므로 양변의 분산을 취하면 $v$ 에 대한 식이 나온다.
+
+$$
+\begin{aligned}
+v&=(1-h)^2v+2h\cr
+v&=\frac{2h}{2h-h^2}=\frac{1}{1-h/2}
+\end{aligned}
+$$
+
+$h=0.1$ 이면 $v\approx 1.053$ 이고 목표 분산 $1$ 보다 크다.
 
 한 걸음을 제안으로 쓰고 [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)의 수락 확률로 보정하면 정상분포가 정확히 $\pi$ 가 된다. 보정에는 $\pi$ 의 비 $\pi(y)/\pi(x)$ 만 필요하므로 여기서도 $Z$ 는 쓰이지 않는다.
 
