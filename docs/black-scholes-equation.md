@@ -8,11 +8,25 @@
 
 만기 $T$ 에 $h(S_T)$ 를 지급하는 계약의 현재 가격을 구하려 한다. 보수의 기댓값을 할인한 $e^{-rT}\mathbb E\lbrack h(S_T)\rbrack$ 을 쓰면 주가의 추세 $\mu$ 가 값에 들어간다. 같은 계약에 투자자마다 다른 값을 매기게 되므로 이 길로는 가격이 하나로 정해지지 않는다.
 
-가격을 $V(t,S_t)$ 라 두고 주식을 $\Delta$ 주 보유하는 포트폴리오 $\Pi=V-\Delta S$ 를 본다. $dS_t=\mu S_t\thinspace dt+\sigma S_t\thinspace dW_t$ 에 [Itô 공식](ito-integral.md)을 적용하면 다음이 나온다.
+가격을 $V(t,S_t)$ 라 두고 주식을 $\Delta$ 주 보유하는 포트폴리오 $\Pi=V-\Delta S$ 를 본다. 주가가 $dS_t=\mu S_t\thinspace dt+\sigma S_t\thinspace dW_t$ 를 따를 때 [Itô 공식](ito-integral.md)을 적용하면 다음이 나온다.
 
-$$dV=\Bigl(\partial_tV+\mu S\thinspace\partial_SV+\frac{\sigma^2S^2}{2}\partial_S^2V\Bigr)dt+\sigma S\thinspace\partial_SV\thinspace dW$$
+$$
+\begin{aligned}
+dV=&\Bigl(\partial_tV+\mu S\thinspace\partial_SV+\frac{\sigma^2S^2}{2}\partial_S^2V\Bigr)dt\cr
+&+\sigma S\thinspace\partial_SV\thinspace dW
+\end{aligned}
+$$
 
-$d\Pi=dV-\Delta\thinspace dS$ 에서 $dW$ 의 계수는 $\sigma S(\partial_SV-\Delta)$ 다. $\Delta=\partial_SV$ 로 잡으면 이 항이 사라지고 $\Pi$ 가 한 순간 무위험이 된다. 무위험 포트폴리오의 수익은 무위험 수익률과 같아야 하므로 $d\Pi=r\Pi\thinspace dt$ 이고, 양변을 맞추면 $\mu$ 가 들어간 두 항이 서로 지워져 $\mu$ 없는 방정식이 남는다.
+$d\Pi=dV-\Delta\thinspace dS$ 에서 $dW$ 의 계수는 $\sigma S(\partial_SV-\Delta)$ 다. $\Delta=\partial_SV$ 로 잡으면 이 항이 사라지고 $\Pi$ 가 한 순간 무위험이 된다. 이때 $\Delta\thinspace dS$ 의 $dt$ 항 $\mu S\partial_SV$ 가 $dV$ 의 같은 항을 지운다.
+
+$$
+\begin{aligned}
+d\Pi&=dV-\partial_SV\thinspace dS\cr
+&=\Bigl(\partial_tV+\frac{\sigma^2S^2}{2}\partial_S^2V\Bigr)dt
+\end{aligned}
+$$
+
+무위험 포트폴리오의 수익은 무위험 수익률과 같아야 하므로 $d\Pi=r\Pi\thinspace dt=r(V-S\partial_SV)\thinspace dt$ 이다. 두 식의 $dt$ 계수를 같게 놓고 정리하면 $\mu$ 없는 방정식이 남는다.
 
 # 정의
 
@@ -20,7 +34,12 @@ $d\Pi=dV-\Delta\thinspace dS$ 에서 $dW$ 의 계수는 $\sigma S(\partial_SV-\D
 
 $r$ 을 **무위험 수익률(risk-free rate)** , $\sigma$ 를 주가의 **변동성(volatility)** 이라 하자. 만기 $T$ 에 보수 $h(S_T)$ 를 지급하는 계약의 가격 $V(t,s)$ 에 대한 다음 문제를 **Black–Scholes 방정식** 이라 한다[^1]. 정의역은 $\lbrack 0,T)\times(0,\infty)$ 다.
 
-$$\partial_tV+rs\thinspace\partial_sV+\frac{\sigma^2s^2}{2}\partial_s^2V-rV=0,\qquad V(T,s)=h(s)$$
+$$
+\begin{aligned}
+\partial_tV+rs\thinspace\partial_sV+\frac{\sigma^2s^2}{2}\partial_s^2V-rV&=0\cr
+V(T,s)&=h(s)
+\end{aligned}
+$$
 
 좌변을 **Black–Scholes 작용소(Black–Scholes operator)** 라 하고 $\mathcal LV$ 로 적는다. 주식 한 주, 곧 $h(s)=s$ 의 가격 $V=s$ 는 $rs-rs=0$ 이므로 방정식을 만족한다. 만기에 $1$ 을 주는 채권, 곧 $h=1$ 의 가격 $V=e^{-r(T-t)}$ 도 $re^{-r(T-t)}-re^{-r(T-t)}=0$ 으로 방정식을 만족한다.
 
@@ -30,7 +49,7 @@ $$\partial_tV+rs\thinspace\partial_sV+\frac{\sigma^2s^2}{2}\partial_s^2V-rV=0,\q
 
 ## 위험중립 측도
 
-할인된 주가 $e^{-rt}S_t$ 를 [Martingale](martingales.md) 로 만드는 측도 $\mathbb Q$ 를 **위험중립 측도(risk-neutral measure)** 라 한다. $\mathbb Q$ 아래에서 주가의 표류는 $\mu$ 에서 $r$ 로 바뀌어 $dS_t=rS_t\thinspace dt+\sigma S_t\thinspace d\tilde W_t$ 가 된다. 이 측도 변환은 [Girsanov 정리](girsanov.md)로 정해진다.
+할인된 주가 $e^{-rt}S_t$ 를 [Martingale](martingales.md) 로 만드는 측도 $\mathbb Q$ 를 **위험중립 측도(risk-neutral measure)** 라 한다. $\mathbb Q$ 아래에서 주가의 표류는 $\mu$ 에서 $r$ 로 바뀌어 $dS_t=rS_t\thinspace dt+\sigma S_t\thinspace d\tilde W_t$ 가 된다. 여기서 $\tilde W$ 는 $\mathbb Q$ 아래의 Brown 운동이고, 이 측도 변환은 [Girsanov 정리](girsanov.md)로 정해진다.
 
 # 성질
 
@@ -38,17 +57,26 @@ $$\partial_tV+rs\thinspace\partial_sV+\frac{\sigma^2s^2}{2}\partial_s^2V-rV=0,\q
 
 $h(s)=(s-K)^+$ 이면 해가 다음이다. $\Phi$ 는 [표준정규분포](normal-distribution.md)의 누적분포함수다.
 
-$$V(t,s)=s\thinspace\Phi(d_+)-Ke^{-r(T-t)}\Phi(d_-)$$
+$$
+\begin{aligned}
+V(t,s)&=s\thinspace\Phi(d_+)-Ke^{-r(T-t)}\Phi(d_-)\cr
+d_\pm&=\frac{\log(s/K)+(r\pm\sigma^2/2)(T-t)}{\sigma\sqrt{T-t}}
+\end{aligned}
+$$
 
-$$d_\pm=\frac{\log(s/K)+(r\pm\sigma^2/2)(T-t)}{\sigma\sqrt{T-t}}$$
+첫 항은 만기에 행사될 때 받는 주식의 현재 가치이고, 둘째 항은 그때 내는 행사가의 현재 가치에 위험중립 측도 아래 행사 확률 $\Phi(d_-)$ 를 곱한 것이다.
 
-$s=K=100$, $r=0$, $\sigma=0.2$, $T-t=1$ 이면 $d_\pm=\pm0.1$ 이고 $V=100\bigl(\Phi(0.1)-\Phi(-0.1)\bigr)\approx 7.97$ 이다.
+$s=K=100$, $r=0$, $\sigma=0.2$, $T-t=1$ 이면 $d_\pm=\pm0.02/0.2=\pm0.1$ 이고 $V=100\bigl(\Phi(0.1)-\Phi(-0.1)\bigr)\approx 7.97$ 이다.
 
 ## 위험중립 표현
 
-[Feynman–Kac 공식](feynman-kac.md)으로 해가 위험중립 측도 아래의 기댓값으로 적힌다.
+[Feynman–Kac 공식](feynman-kac.md)에서 표류를 $rs$, 소멸률을 $r$ 로 두면 해가 위험중립 측도 아래의 기댓값으로 적힌다.
 
-$$V(t,s)=e^{-r(T-t)}\thinspace\mathbb E^{\mathbb Q}\lbrack h(S_T)\mid S_t=s\rbrack$$
+$$
+V(t,s)=e^{-r(T-t)}\thinspace\mathbb E^{\mathbb Q}\lbrack h(S_T)\mid S_t=s\rbrack
+$$
+
+직관 절에서 문제였던 $\mu$ 가 이 식에서는 $r$ 로 바뀌어 있다.
 
 ## 추세의 소거
 
@@ -56,29 +84,36 @@ $\mu$ 는 방정식에 나타나지 않는다. 직관 절의 복제에서 $dW$ �
 
 ## 열방정식으로의 변환
 
-$\tau=T-t$ 와 $x=\log s+(r-\sigma^2/2)\tau$ 로 두고 $u(\tau,x)=e^{r\tau}V(t,s)$ 라 하면 다음이 된다.
+남은 시간 $\tau=T-t$ 와 위치 $x=\log s+(r-\sigma^2/2)\tau$ 로 두고 $u(\tau,x)=e^{r\tau}V(t,s)$ 라 하면 다음이 된다. $e^{r\tau}$ 를 곱해 $-rV$ 항을 지우고, $\log s$ 에 표류 $(r-\sigma^2/2)\tau$ 를 더해 일차 미분 항을 지운 것이다.
 
-$$\partial_\tau u=\frac{\sigma^2}{2}\thinspace\partial_x^2u,\qquad u(0,x)=h(e^x)$$
+$$
+\begin{aligned}
+\partial_\tau u&=\frac{\sigma^2}{2}\thinspace\partial_x^2u\cr
+u(0,x)&=h(e^x)
+\end{aligned}
+$$
 
 상수계수 [열방정식](heat-equation.md)이므로 해가 Gauss 핵과 초기값의 [합성곱](convolution.md)으로 유일하게 정해지고, $h$ 가 연속이고 다항식 증가이면 해가 $\tau\gt 0$ 에서 매끄럽다. 콜의 닫힌 해도 이 합성곱을 계산한 결과다.
 
 ## 그릭스
 
-**그릭스(Greeks)** 는 가격의 편미분이다.
+**그릭스(Greeks)** 는 가격의 편미분이다. $\Delta=\partial_sV$, $\Gamma=\partial_s^2V$, $\Theta=\partial_tV$ 로 적으면 방정식은 다음과 같다.
 
-$\Delta=\partial_sV$, $\Gamma=\partial_s^2V$, $\Theta=\partial_tV$ 로 적으면 방정식은 다음과 같다.
+$$
+\Theta+rs\Delta+\frac{\sigma^2s^2}{2}\Gamma=rV
+$$
 
-$$\Theta+rs\Delta+\frac{\sigma^2s^2}{2}\Gamma=rV$$
-
-$\Delta$ 는 복제에 필요한 주식 수이고 $\Gamma$ 는 주가가 움직일 때 그 수를 얼마나 고쳐야 하는지를 준다. 콜에서는 $\Delta=\Phi(d_+)$ 이고 $\Gamma\gt 0$ 이다.
+$\Delta$ 는 복제에 필요한 주식 수이고 $\Gamma$ 는 주가가 움직일 때 그 수를 얼마나 고쳐야 하는지를 준다. 콜에서는 $\Delta=\Phi(d_+)$ 이고 $\Gamma\gt 0$ 이다. 앞의 수치 예에서 $\Delta=\Phi(0.1)\approx 0.54$ 이므로 콜 한 개를 복제하려면 주식 약 $0.54$ 주를 보유한다.
 
 ## 콜과 풋의 관계
 
 같은 $K$ 와 $T$ 의 유럽형 콜 $C$ 와 풋 $P$ 는 다음을 만족한다.
 
-$$C(t,s)-P(t,s)=s-Ke^{-r(T-t)}$$
+$$
+C(t,s)-P(t,s)=s-Ke^{-r(T-t)}
+$$
 
-방정식이 선형이므로 $C-P$ 는 보수 $(s-K)^+-(K-s)^+=s-K$ 에 대응하는 해다. 정의 절에서 $s$ 와 $e^{-r(T-t)}$ 가 각각 방정식을 만족하므로 $s-Ke^{-r(T-t)}$ 가 그 해다. 앞의 수치 예에서 $r=0$ 이므로 풋의 가격도 $7.97$ 이다.
+방정식이 선형이므로 $C-P$ 는 보수 $(s-K)^+-(K-s)^+=s-K$ 에 대응하는 해다. 정의 절에서 $s$ 와 $e^{-r(T-t)}$ 가 각각 방정식을 만족하므로 $s-Ke^{-r(T-t)}$ 가 그 해다. 앞의 수치 예에서 $r=0$, $s=K$ 이므로 오른쪽이 $0$ 이고 풋의 가격도 $7.97$ 이다.
 
 # 활용
 
