@@ -12,7 +12,18 @@ B 는 A 에 잡음을 더해 얻을 수 있다. A 가 $1$ 이면 확률 $3/4$ �
 
 효용함수 $u$ 가 오목이면, A 의 각 값에서 잡음을 더하면 [Jensen 부등식](jensen-inequality.md)에 의해 $u$ 의 기댓값이 줄어든다. 그래서 위험을 싫어하는 사람은 누구나 A 를 B 보다 좋아한다.
 
-이것을 분포함수로 확인한다. $t$ 까지 분포함수를 적분한 값은 B 가 $t\in\lbrack 0,1\rbrack$ 에서 $t/2$ 만큼 크고, $t\in\lbrack 3,4\rbrack$ 에서 그 차가 줄어 $t=4$ 에서 $0$ 이 된다. 적분의 차가 어디서도 음이 아닌 것이 위의 비교와 동치라는 것이 이 문서의 정리다.
+이것을 분포함수로 확인한다. A 의 분포함수 $F_A$ 는 $\lbrack1,3)$ 에서 $1/2$, $3$ 이상에서 $1$ 이다. B 의 분포함수 $F_B$ 는 $\lbrack0,4)$ 에서 $1/2$, $4$ 이상에서 $1$ 이다. $t$ 까지 두 분포함수를 적분한 값의 차를 $G(t)$ 라 하면 구간마다 다음과 같다.
+
+$$
+G(t)=\int_{-\infty}^t\bigl(F_B(s)-F_A(s)\bigr)\thinspace ds=
+\begin{cases}
+t/2&0\le t\le1\cr
+1/2&1\le t\le3\cr
+(4-t)/2&3\le t\le4
+\end{cases}
+$$
+
+$\lbrack0,1\rbrack$ 에서는 B 만 확률을 쌓아 차가 늘고, $\lbrack1,3\rbrack$ 에서는 두 분포함수가 같아 차가 그대로이고, $\lbrack3,4\rbrack$ 에서는 A 가 더 쌓아 차가 줄어 $t=4$ 에서 $0$ 이 된다. 이 차가 어디서도 음이 아닌 것이 위의 비교와 동치라는 것이 이 문서의 정리다.
 
 # 정의
 
@@ -20,7 +31,7 @@ B 는 A 에 잡음을 더해 얻을 수 있다. A 가 $1$ 이면 확률 $3/4$ �
 
 실수값 확률변수 $X,Y$ 의 분포함수를 $F_X,F_Y$ 라 하자. 모든 $t$ 에서 $F_X(t)\le F_Y(t)$ 이면 $X$ 가 $Y$ 를 **1차 확률 지배(first-order stochastic dominance)** 한다고 하고 $X\succeq_1 Y$ 로 쓴다. 어느 문턱 $t$ 를 잡아도 $X$ 가 $t$ 를 넘을 확률이 $Y$ 가 넘을 확률 이상이라는 뜻이다.
 
-수익이 $2$ 또는 $3$ 인 투자 C 는 투자 A 를 1차 확률 지배한다.
+수익이 각각 확률 $1/2$ 로 $2$ 또는 $3$ 인 투자 C 는 투자 A 를 1차 확률 지배한다. $F_C$ 는 $\lbrack1,2)$ 에서 $0$ 이라 $F_A=1/2$ 보다 작고, 그 밖에서는 $F_A$ 와 같다.
 
 ## 2차 확률 지배
 
@@ -52,7 +63,17 @@ $E\lbrack X\rbrack=E\lbrack Y\rbrack$ 이고 $X\succeq_2 Y$ 이면 $Y$ 가 $X$ �
 
 정리(Hadar–Russell, Hanoch–Levy)[^1][^2]. 기댓값이 유한한 $X,Y$ 에 대해 $X\succeq_2 Y$ 인 것과, 증가하는 모든 오목함수 $u$ 에 대해 $E\lbrack u(X)\rbrack\ge E\lbrack u(Y)\rbrack$ 인 것은 동치다.
 
-증명의 요지. 증가하는 오목함수는 $u_t(x)=\min(x,t)$ 꼴과 증가하는 일차함수의 양의 결합으로 근사된다. $E\lbrack\min(X,t)\rbrack=t-\int_{-\infty}^tF_X(s)\thinspace ds$ 이므로, 정의의 부등식이 곧 $u_t$ 에 대한 부등식이다.
+증명의 요지. 증가하는 오목함수는 $u_t(x)=\min(x,t)$ 꼴과 증가하는 일차함수의 양의 결합으로 근사된다. $\min(x,t)=t-(t-x)^+$ 이고, $(t-x)^+$ 의 기댓값은 분포함수의 적분이다.
+
+$$
+\begin{aligned}
+E\lbrack(t-X)^+\rbrack
+&=\int_{-\infty}^tP(X\le s)\thinspace ds\cr
+&=\int_{-\infty}^tF_X(s)\thinspace ds
+\end{aligned}
+$$
+
+첫 줄은 $(t-x)^+=\int_{-\infty}^t\mathbf 1\lbrace x\le s\rbrace\thinspace ds$ 에 기댓값을 취하고 적분 순서를 바꾼 것이다. 그래서 $E\lbrack\min(X,t)\rbrack=t-\int_{-\infty}^tF_X(s)\thinspace ds$ 이고, 정의의 부등식이 곧 $u_t$ 에 대한 부등식이다.
 
 ## Rothschild–Stiglitz 정리
 

@@ -8,11 +8,22 @@ Martingale 최적 수송은 두 분포를 주변분포로 갖고 둘째 가격�
 
 # 직관
 
-한 달 뒤 주가 $S_1$ 은 $90$ 과 $110$ 이 각각 확률 $\frac12$, 두 달 뒤 주가 $S_2$ 는 $70, 90, 110, 130$ 이 각각 확률 $\frac14$ 이다. 계약은 두 달 뒤 $\vert S_2-S_1\vert$ 를 준다. [최적 수송](optimal-transport.md)처럼 $S_1$ 의 질량을 $S_2$ 의 자리로 옮기는 방식만 정하면, $90$ 을 $70$ 과 $90$ 으로, $110$ 을 $110$ 과 $130$ 으로 반씩 보낼 때 기댓값이 $\frac12\cdot 20=10$ 으로 가장 작다. 반대로 $90$ 을 $110$ 과 $130$ 으로, $110$ 을 $70$ 과 $90$ 으로 보내면 $30$ 으로 가장 크다.
+한 달 뒤 주가 $S_1$ 은 $90$ 과 $110$ 이 각각 확률 $1/2$, 두 달 뒤 주가 $S_2$ 는 $70, 90, 110, 130$ 이 각각 확률 $1/4$ 이다. 계약은 두 달 뒤 $\vert S_2-S_1\vert$ 를 준다. [최적 수송](optimal-transport.md)처럼 $S_1$ 의 질량을 $S_2$ 의 자리로 옮기는 방식만 정하면, $90$ 을 $70$ 과 $90$ 으로, $110$ 을 $110$ 과 $130$ 으로 반씩 보낼 때 가장 작다. 이때 이동 거리는 확률 $1/2$ 로 $20$, 확률 $1/2$ 로 $0$ 이어서 기댓값이 $10$ 이다. 반대로 $90$ 을 $110$ 과 $130$ 으로, $110$ 을 $70$ 과 $90$ 으로 보내면 이동 거리가 $20$ 과 $40$ 이 반씩이어서 기댓값이 $30$ 으로 가장 크다.
 
 첫 방식에서 $S_1=90$ 이었던 주가는 두 달 뒤 평균 $80$ 이 된다. 이자를 $0$ 으로 두면, 이런 모형에서는 한 달 뒤 가격이 $90$ 일 때 주식을 팔고 두 달 뒤 되사면 평균 $10$ 을 번다. 차익이 없으려면 $S_1=x$ 일 때 $S_2$ 의 조건부 평균이 $x$ 여야 한다.
 
-이 조건을 더하면 $90$ 에서 출발한 질량은 평균이 $90$ 이 되게 나뉘어야 한다. $90$ 을 $70$ 과 $110$ 으로, $110$ 을 $90$ 과 $130$ 으로 반씩 보내면 모든 이동이 $20$ 이어서 기댓값이 $20$ 이다. $90$ 의 질량을 $70$ 으로 $\frac13$, $90$ 에 $\frac12$, $130$ 으로 $\frac16$ 보내고 $110$ 의 질량을 $70$ 으로 $\frac16$, $110$ 에 $\frac12$, $130$ 으로 $\frac13$ 보내면 두 조건부 평균이 $90$ 과 $110$ 이고 기댓값은 $\frac{40}{3}$ 이다. 조건을 만족하는 모든 방식의 기댓값은 이 두 값 사이에 있으므로, 계약 가격의 범위가 $\lbrack 10,30\rbrack$ 에서 $\lbrack \frac{40}{3},20\rbrack$ 으로 좁아진다.
+이 조건을 더하면 $90$ 에서 출발한 질량은 평균이 $90$ 이 되게 나뉘어야 한다. $90$ 을 $70$ 과 $110$ 으로, $110$ 을 $90$ 과 $130$ 으로 반씩 보내면 모든 이동이 $20$ 이어서 기댓값이 $20$ 이다.
+
+다른 방식으로, $S_1=90$ 에서 출발한 질량은 다음 비율로 나누고, $S_1=110$ 에서 출발한 질량은 좌우를 뒤집은 비율로 나눈다.
+
+| 도착 | $70$ | $90$ | $110$ | $130$ |
+| - | - | - | - | - |
+| $90$ 에서 | $1/3$ | $1/2$ | $0$ | $1/6$ |
+| $110$ 에서 | $1/6$ | $0$ | $1/2$ | $1/3$ |
+
+$90$ 에서 출발한 쪽의 평균은 $70/3+45+130/6=90$ 이고, 도착 자리마다 받는 질량은 두 줄의 평균이라 모두 $1/4$ 이다. 출발점마다 기대 이동 거리는 $20/3+40/6=40/3$ 이므로 전체 기댓값도 $40/3$ 이다.
+
+조건을 만족하는 방식은 자유도가 둘인 유한 선형계획이고, 그 최솟값이 $40/3$, 최댓값이 $20$ 이다. 최댓값이 $20$ 인 이유는 아래 쌍대성 절에서 헤지로 보인다. 그래서 계약 가격의 범위가 $\lbrack 10,30\rbrack$ 에서 $\lbrack 40/3,20\rbrack$ 으로 좁아진다.
 
 # 정의
 
@@ -29,8 +40,13 @@ $$
 직관 절의 예에서 두 분포는 다음과 같다.
 
 $$
-\mu=\tfrac12(\delta_{90}+\delta_{110}),\qquad \nu=\tfrac14(\delta_{70}+\delta_{90}+\delta_{110}+\delta_{130})
+\begin{aligned}
+\mu&=\tfrac12(\delta_{90}+\delta_{110})\cr
+\nu&=\tfrac14(\delta_{70}+\delta_{90}+\delta_{110}+\delta_{130})
+\end{aligned}
 $$
+
+$\delta_a$ 는 점 $a$ 에 질량 $1$ 을 둔 측도다.
 
 $90$ 을 $70$ 과 $110$ 으로 반씩 보내는 결합은 $X=90$ 일 때 $Y$ 의 평균이 $90$ 이므로 $\mathcal M(\mu,\nu)$ 에 속하고, $90$ 을 $70$ 과 $90$ 으로 보내는 결합은 속하지 않는다.
 
@@ -39,10 +55,13 @@ $90$ 을 $70$ 과 $110$ 으로 반씩 보내는 결합은 $X=90$ 일 때 $Y$ 의
 측정 가능한 함수 $c\colon\mathbb R^2\to\mathbb R$ 에 대해 다음 두 값을 구하는 문제를 **martingale 최적 수송 문제(martingale optimal transport problem)** 라 한다.
 
 $$
-\underline P(c)=\inf_{\pi\in\mathcal M(\mu,\nu)}\int c\thinspace d\pi,\qquad \overline P(c)=\sup_{\pi\in\mathcal M(\mu,\nu)}\int c\thinspace d\pi
+\begin{aligned}
+\underline P(c)&=\inf_{\pi\in\mathcal M(\mu,\nu)}\int c\thinspace d\pi\cr
+\overline P(c)&=\sup_{\pi\in\mathcal M(\mu,\nu)}\int c\thinspace d\pi
+\end{aligned}
 $$
 
-직관 절의 예에서 $c(x,y)=\vert y-x\vert$ 이고 $\underline P(c)=\frac{40}{3}$, $\overline P(c)=20$ 이다.
+$c(x,y)$ 는 첫 가격이 $x$, 둘째 가격이 $y$ 일 때 계약이 주는 돈이다. 직관 절의 예에서 $c(x,y)=\vert y-x\vert$ 이고 $\underline P(c)=40/3$, $\overline P(c)=20$ 이다.
 
 최적 수송의 Kantorovich 문제와 다른 점은 제약 $E_\pi\lbrack Y\mid X\rbrack=X$ 하나다. 이 제약도 $\pi$ 에 대해 선형이므로 문제는 여전히 [선형계획법](linear-programming.md)이고, 주변분포가 유한 개의 점에 놓이면 유한한 선형계획이다.
 
@@ -52,7 +71,17 @@ $$
 
 $\mathcal M(\mu,\nu)$ 가 비어 있지 않은 것과 $\mu$ 가 $\nu$ 보다 [볼록 순서](stochastic-dominance.md)(convex order)에서 작은 것, 곧 모든 볼록함수 $\varphi$ 에 대해 $\int\varphi\thinspace d\mu\le\int\varphi\thinspace d\nu$ 인 것이 동치다[^1].
 
-한쪽은 조건부 [Jensen 부등식](jensen-inequality.md)이다. $E\lbrack Y\mid X\rbrack=X$ 이면 $E\varphi(Y)=E\lbrack E\lbrack\varphi(Y)\mid X\rbrack\rbrack\ge E\varphi(X)$ 다. 반대쪽이 Strassen 의 정리다.
+한쪽은 조건부 [Jensen 부등식](jensen-inequality.md)이다. $E\lbrack Y\mid X\rbrack=X$ 이면 볼록함수 $\varphi$ 에 대해 다음이 성립한다.
+
+$$
+\begin{aligned}
+E\varphi(Y)&=E\bigl\lbrack E\lbrack\varphi(Y)\mid X\rbrack\bigr\rbrack\cr
+&\ge E\bigl\lbrack\varphi(E\lbrack Y\mid X\rbrack)\bigr\rbrack\cr
+&=E\varphi(X)
+\end{aligned}
+$$
+
+둘째 줄이 조건부 Jensen 부등식이고, 셋째 줄은 martingale 조건을 넣은 것이다. 반대쪽, 곧 볼록 순서에서 martingale 결합을 만드는 쪽이 Strassen 의 정리다.
 
 실수 위에서는 평균이 같고 모든 $K$ 에서 $\int(x-K)^+d\mu\le\int(y-K)^+d\nu$ 이면 볼록 순서가 성립한다. 직관 절의 예에서 $K=100$ 이면 왼쪽이 $5$, 오른쪽이 $10$ 이다. 금융에서는 행사가격 $K$ 인 콜옵션의 가격이 만기가 늦을수록 크다는 조건이다.
 
@@ -64,15 +93,20 @@ $$
 \inf_{\pi\in\Pi(\mu,\nu)}\int c\thinspace d\pi\le\underline P(c)\le\overline P(c)\le\sup_{\pi\in\Pi(\mu,\nu)}\int c\thinspace d\pi
 $$
 
-직관 절의 예에서 네 값은 $10\le\frac{40}{3}\le 20\le 30$ 이다. 일반 수송의 최소 비용 결합인 단조 결합은 $X$ 가 작을수록 $Y$ 도 작게 짝짓고, 조건부 평균을 맞추지 않으므로 보통 $\mathcal M(\mu,\nu)$ 에 속하지 않는다. 단조 결합에 대응하는 martingale 결합으로 Beiglböck–Juillet 의 [left-curtain 결합](left-curtain-coupling.md)이 있다[^2].
+직관 절의 예에서 네 값은 $10\le 40/3\le 20\le 30$ 이다. 일반 수송의 최소 비용 결합인 단조 결합은 $X$ 가 작을수록 $Y$ 도 작게 짝짓고, 조건부 평균을 맞추지 않으므로 보통 $\mathcal M(\mu,\nu)$ 에 속하지 않는다. 단조 결합에 대응하는 martingale 결합으로 Beiglböck–Juillet 의 [left-curtain 결합](left-curtain-coupling.md)이 있다[^2].
 
 ## 쌍대성과 헤지 전략
 
 $\overline P(c)$ 의 쌍대 문제는 다음이다.
 
 $$
-\overline D(c)=\inf\Big\lbrace\int\varphi\thinspace d\mu+\int\psi\thinspace d\nu\thinspace :\thinspace \varphi(x)+\psi(y)+h(x)(y-x)\ge c(x,y)\Big\rbrace
+\begin{aligned}
+\overline D(c)=\inf\Big\lbrace&\int\varphi\thinspace d\mu+\int\psi\thinspace d\nu\thinspace :\cr
+&\varphi(x)+\psi(y)+h(x)(y-x)\ge c(x,y)\ \text{모든 }x,y\Big\rbrace
+\end{aligned}
 $$
+
+하한은 $\varphi,\psi,h$ 세 함수 전체에 걸쳐 잡는다.
 
 일반 수송의 쌍대에 항 $h(x)(y-x)$ 가 더해졌다. 금융에서 $\varphi(S_1)$, $\psi(S_2)$ 는 처음에 사 두는 옵션의 보상이고, $h(S_1)(S_2-S_1)$ 은 첫 시각에 주식 $h(S_1)$ 주를 사서 둘째 시각까지 들고 있는 손익이다. 제약은 이 묶음이 어떤 가격 경로에서도 계약의 보상 이상을 준다는 뜻이다.
 
