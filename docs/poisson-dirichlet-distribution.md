@@ -11,10 +11,28 @@ $\lbrace 1,\dots,n\rbrace$ 의 순열을 고르게 하나 뽑고 $1$ 이 든 순
 길이 $k$ 인 순환을 떼어 내면 남은 $n-k$ 개 위의 순열도 고르게 분포한다. 그래서 둘째 순환은 남은 것 가운데 고른 비율을 차지하고, 셋째도 그렇다. $n$ 이 크면 순환들의 비율은 막대를 고른 점에서 꺾고 남은 막대를 다시 고른 점에서 꺾는 것과 같다.
 
 $$
-W_1=U_1,\qquad W_2=U_2(1-U_1),\qquad W_3=U_3(1-U_1)(1-U_2),\ \dots
+\begin{aligned}
+W_1&=U_1\cr
+W_2&=U_2(1-U_1)\cr
+W_3&=U_3(1-U_1)(1-U_2)
+\end{aligned}
 $$
 
-$U_i$ 는 서로 독립이고 $[0,1]$ 에서 균등하다. 이 조각들을 큰 순서로 늘어놓은 것이 매개변수 $1$ 인 Poisson–Dirichlet 분포다. 길이가 $n/2$ 보다 긴 순환은 많아야 하나이고 길이 $k$ 인 순환을 갖는 순열은 $n!/k$ 개이므로, 개요의 확률은 $\sum\_{n/2\lt k\le n}1/k$ 이고 $\log 2$ 로 간다.
+넷째 이후도 같은 꼴로 이어진다. $U_i$ 는 서로 독립이고 $[0,1]$ 에서 균등하다. 이 조각들을 큰 순서로 늘어놓은 것이 매개변수 $1$ 인 Poisson–Dirichlet 분포다.
+
+개요의 확률은 직접 셀 수 있다. 길이가 $n/2$ 보다 긴 순환은 많아야 하나다. 길이 $k$ 인 순환을 갖는 순열의 수는 순환에 들 원소 $k$ 개를 고르고, 그 $k$ 개로 순환을 만들고, 나머지 $n-k$ 개를 아무렇게나 섞은 수다.
+
+$$
+\binom{n}{k}(k-1)!\thinspace(n-k)!=\frac{n!}{k}
+$$
+
+이를 $n!$ 으로 나누면 확률 $1/k$ 이고, 가능한 $k$ 에 대해 더한다.
+
+$$
+P(\text{가장 긴 순환}\gt n/2)=\sum_{n/2\lt k\le n}\frac1k
+$$
+
+$n=4$ 이면 $k=3,4$ 이고 $1/3+1/4=7/12$ 다. $n$ 이 커지면 이 합은 $\log n-\log(n/2)=\log 2$ 로 간다.
 
 # 정의
 
@@ -36,7 +54,16 @@ $\mathrm{GEM}(\theta)$ 를 따르는 $(W_k)$ 를 큰 순서로 늘어놓은 $S_1
 
 ## 순환 길이의 극한
 
-**정리.** 순열 $\sigma$ 를 확률 $\theta^{c(\sigma)}/\theta^{(n)}$ 로 뽑는다. 여기서 $c(\sigma)$ 는 순환의 개수이고 $\theta^{(n)}=\theta(\theta+1)\cdots(\theta+n-1)$ 이다. 순환 길이를 $n$ 으로 나누어 큰 순서로 늘어놓은 것은 $n\to\infty$ 에서 $\mathrm{PD}(\theta)$ 로 분포수렴한다[^1].
+**정리.** $c(\sigma)$ 를 순열 $\sigma$ 의 순환 개수라 하고, 순열 $\sigma$ 를 다음 확률로 뽑는다.
+
+$$
+\begin{aligned}
+P(\sigma)&=\frac{\theta^{c(\sigma)}}{\theta^{(n)}}\cr
+\theta^{(n)}&=\theta(\theta+1)\cdots(\theta+n-1)
+\end{aligned}
+$$
+
+$\theta^{(n)}$ 은 모든 순열의 $\theta^{c(\sigma)}$ 를 더한 값이어서 확률의 합을 $1$ 로 맞춘다. 순환 길이를 $n$ 으로 나누어 큰 순서로 늘어놓은 것은 $n\to\infty$ 에서 $\mathrm{PD}(\theta)$ 로 분포수렴한다[^1].
 
 $\theta=1$ 이면 이 확률은 $1/n!$ 이고, 직관 절의 고른 순열이다. 순환으로 나눈 분할은 [Ewens 표본 공식](ewens-sampling-formula.md)의 분포를 따른다.
 
@@ -49,10 +76,30 @@ $S\sim\mathrm{PD}(\theta)$ 에서 성분 하나를 크기에 비례하는 확률
 [Kingman 표현정리](kingman-representation-theorem.md)의 물감 상자 분할을 $S\sim\mathrm{PD}(\theta)$ 로 만들면 그 분할의 분포는 Ewens 표본 공식이 주는 중국집 과정의 분포다. $\sum_iS_i=1$ 이므로 혼자 남는 번호가 생기지 않는다. 두 번호가 같은 블록에 들 확률은 다음과 같다.
 
 $$
-E\Bigl\lbrack\sum_iS_i^2\Bigr\rbrack=\sum_{k\ge 1}E\lbrack V^2\rbrack\thinspace E\lbrack(1-V)^2\rbrack^{k-1}=\frac{2}{(\theta+1)(\theta+2)}\cdot\frac{\theta+2}{2}=\frac1{1+\theta}
+E\Bigl\lbrack\sum_iS_i^2\Bigr\rbrack=\frac1{1+\theta}
 $$
 
-크기 편향 순서로 바꾸어도 제곱합은 그대로이므로 GEM 의 막대로 계산했다. $\theta=1$ 이면 $1/2$ 이다.
+크기 편향 순서로 바꾸어도 제곱합은 그대로이므로 GEM 의 막대 $W_k$ 로 계산한다. $W_k^2$ 은 서로 독립인 $V_k^2$ 과 $(1-V_j)^2$ ($j\lt k$) 의 곱이고, $V\sim\mathrm{Beta}(1,\theta)$ 의 두 기댓값은 다음과 같다.
+
+$$
+\begin{aligned}
+E\lbrack V^2\rbrack&=\frac{2}{(\theta+1)(\theta+2)}\cr
+E\lbrack(1-V)^2\rbrack&=\frac{\theta}{\theta+2}
+\end{aligned}
+$$
+
+그래서 제곱합의 기댓값은 공비가 $\theta/(\theta+2)$ 인 등비급수다.
+
+$$
+\begin{aligned}
+\sum_{k\ge 1}E\lbrack W_k^2\rbrack&=\sum_{k\ge 1}E\lbrack V^2\rbrack\thinspace E\lbrack(1-V)^2\rbrack^{k-1}\cr
+&=\frac{2}{(\theta+1)(\theta+2)}\times\frac{1}{1-\theta/(\theta+2)}\cr
+&=\frac{2}{(\theta+1)(\theta+2)}\times\frac{\theta+2}{2}\cr
+&=\frac1{1+\theta}
+\end{aligned}
+$$
+
+$\theta=1$ 이면 $1/2$ 이다.
 
 ## 대칭 Dirichlet 분포의 극한
 

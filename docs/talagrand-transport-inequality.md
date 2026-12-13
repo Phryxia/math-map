@@ -8,7 +8,23 @@
 
 표준 정규분포 $\gamma=N(0,1)$ 과 평균만 옮긴 $\nu=N(m,1)$ 을 비교한다. $\nu$ 의 표본을 $\gamma$ 의 표본으로 바꾸는 가장 싼 방법은 모든 점을 $m$ 만큼 미는 것이고, 거리의 제곱 평균은 $m^2$ 이다. 두 분포의 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)는 $D(\nu\Vert\gamma)=m^2/2$ 이다. 옮기는 비용이 정보량 차이의 두 배와 같다.
 
-분산을 바꾼 $\nu=N(0,s^2)$ 에서는 $x\mapsto x/s$ 로 옮기는 것이 가장 싸고 비용은 $(s-1)^2$ 이다. 정보량 차이는 $D(\nu\Vert\gamma)=\frac12(s^2-1-\log s^2)$ 이다. 비용이 정보량 차이의 두 배 이하라는 것은 $(s-1)^2\le s^2-1-2\log s$, 곧 $\log s\le s-1$ 이므로 성립한다. $s=2$ 에서 비용은 $1$ 이고 정보량 차이의 두 배는 $3-\log 4\approx 1.61$ 이다.
+분산을 바꾼 $\nu=N(0,s^2)$ 에서는 $x\mapsto x/s$ 로 옮기는 것이 가장 싸다. 점 $x$ 가 움직이는 거리는 $x(1-1/s)$ 이고, $x^2$ 의 평균이 $s^2$ 이므로 비용은 $(s-1)^2$ 이다. 정보량 차이는 다음과 같다.
+
+$$
+D(\nu\Vert\gamma)=\frac12(s^2-1-\log s^2)
+$$
+
+비용이 정보량 차이의 두 배 이하인지 확인하려면 두 식을 견준다.
+
+$$
+\begin{aligned}
+(s-1)^2&\le s^2-1-2\log s\cr
+s^2-2s+1&\le s^2-1-2\log s\cr
+\log s&\le s-1
+\end{aligned}
+$$
+
+마지막 줄은 모든 $s\gt 0$ 에서 성립한다. $s=2$ 에서 비용은 $1$ 이고 정보량 차이의 두 배는 $3-\log 4\approx 1.61$ 이다.
 
 개요의 질문으로 간다. $\gamma$ 를 집합 $A$ 에 제한하고 다시 정규화한 분포를 $\gamma_A$ 라 하면 $D(\gamma_A\Vert\gamma)=\log(1/\gamma(A))$ 다. 비용이 정보량 차이의 두 배 이하라면 $\gamma_A$ 를 $\gamma$ 로 옮기는 비용은 $2\log(1/\gamma(A))$ 이하다. $\gamma(A)=1/2$ 이면 이 값은 $2\log 2\approx 1.39$ 다.
 
@@ -38,13 +54,43 @@ $$
 
 ## 일차원 증명
 
-$n=1$ 에서 $\gamma$ 의 분포함수를 $\Phi$, $\nu$ 의 분포함수를 $G$ 라 하면 $\gamma$ 를 $\nu$ 로 옮기는 최적 사상은 $T=G^{-1}\circ\Phi$ 다. $\nu$ 의 밀도를 $g$, 정규 밀도를 $\varphi$ 라 하면 $T$ 는 $g(T(x))T'(x)=\varphi(x)$ 를 만족한다. 로그를 잡아 $\gamma$ 로 적분하면
+$n=1$ 에서 $\gamma$ 의 분포함수를 $\Phi$, $\nu$ 의 분포함수를 $G$ 라 하면 $\gamma$ 를 $\nu$ 로 옮기는 최적 사상은 $T=G^{-1}\circ\Phi$ 다. $T$ 는 $\gamma$ 의 아래쪽 비율 $u$ 에 있는 점을 $\nu$ 의 아래쪽 비율 $u$ 에 있는 점으로 보낸다. $\nu$ 의 밀도를 $g$, 정규 밀도를 $\varphi$ 라 하면 $T$ 가 확률을 보존하므로 다음이 성립한다.
 
 $$
-D(\nu\Vert\gamma)=\int\log\frac{g(T(x))}{\varphi(T(x))}\thinspace d\gamma(x)=\int\Bigl(\frac{T(x)^2-x^2}{2}-\log T'(x)\Bigr)\thinspace d\gamma(x)
+g(T(x))\thinspace T'(x)=\varphi(x)
 $$
 
-이다. $\frac{T^2-x^2}{2}=\frac{(T-x)^2}{2}+x(T-x)$ 이고, Gauss [부분적분](integration-by-parts.md) $\int xh(x)\thinspace d\gamma=\int h'(x)\thinspace d\gamma$ 로 $\int x(T-x)\thinspace d\gamma=\int(T'-1)\thinspace d\gamma$ 다. 따라서 오른쪽은 $\int\frac{(T-x)^2}{2}d\gamma+\int(T'-1-\log T')\thinspace d\gamma$ 다. 둘째 적분은 $\log t\le t-1$ 로 $0$ 이상이고, 첫째 적분이 $W_2(\nu,\gamma)^2/2$ 다[^1].
+$D(\nu\Vert\gamma)$ 를 $T$ 로 변수를 바꿔 $\gamma$ 위의 적분으로 쓰고, 위 식의 로그를 넣는다. $\log\varphi(T)-\log\varphi(x)$ 는 $(x^2-T^2)/2$ 다.
+
+$$
+\begin{aligned}
+D(\nu\Vert\gamma)&=\int\log\frac{g(T(x))}{\varphi(T(x))}\thinspace d\gamma(x)\cr
+&=\int\Bigl(\frac{T(x)^2-x^2}{2}-\log T'(x)\Bigr)\thinspace d\gamma(x)
+\end{aligned}
+$$
+
+첫 항을 둘로 가른다.
+
+$$
+\frac{T^2-x^2}{2}=\frac{(T-x)^2}{2}+x(T-x)
+$$
+
+Gauss [부분적분](integration-by-parts.md)은 $x$ 를 곱한 함수의 적분을 도함수의 적분으로 바꾼다.
+
+$$
+\begin{aligned}
+\int xh(x)\thinspace d\gamma&=\int h'(x)\thinspace d\gamma\cr
+\int x(T-x)\thinspace d\gamma&=\int(T'-1)\thinspace d\gamma
+\end{aligned}
+$$
+
+이것을 넣으면 $D(\nu\Vert\gamma)$ 가 두 적분의 합이 된다.
+
+$$
+D(\nu\Vert\gamma)=\int\frac{(T-x)^2}{2}d\gamma+\int(T'-1-\log T')\thinspace d\gamma
+$$
+
+둘째 적분은 $\log t\le t-1$ 로 $0$ 이상이고, 첫째 적분이 $W_2(\nu,\gamma)^2/2$ 다[^1]. 그래서 $W_2^2\le 2D$ 다.
 
 ## 텐서화
 
@@ -58,13 +104,22 @@ $$
 \mu\bigl(\lbrace x:\mathrm{dist}(x,A)\ge r\rbrace\bigr)\le\exp\Bigl(-\frac{\bigl(r-\sqrt{2C\log 2}\bigr)^2}{2C}\Bigr)
 $$
 
-증명의 요지. $B=\lbrace x:\mathrm{dist}(x,A)\ge r\rbrace$ 라 하고 $\mu$ 를 $A$ 와 $B$ 에 제한해 정규화한 분포를 $\mu_A,\mu_B$ 라 한다. $A$ 의 점과 $B$ 의 점은 거리가 $r$ 이상이므로 $W_2(\mu_A,\mu_B)\ge r$ 다. 삼각부등식과 $D(\mu_A\Vert\mu)=\log(1/\mu(A))$ 로
+증명의 요지. $B=\lbrace x:\mathrm{dist}(x,A)\ge r\rbrace$ 라 하고 $\mu$ 를 $A$ 와 $B$ 에 제한해 정규화한 분포를 $\mu_A,\mu_B$ 라 한다. $A$ 의 점과 $B$ 의 점은 거리가 $r$ 이상이므로 $W_2(\mu_A,\mu_B)\ge r$ 다. 삼각부등식으로 $\mu$ 를 거쳐 가고, 각 항에 $T_2$ 부등식과 $D(\mu_A\Vert\mu)=\log(1/\mu(A))$ 를 쓴다.
 
 $$
-r\le W_2(\mu_A,\mu)+W_2(\mu,\mu_B)\le\sqrt{2C\log\frac1{\mu(A)}}+\sqrt{2C\log\frac1{\mu(B)}}
+\begin{aligned}
+r&\le W_2(\mu_A,\mu)+W_2(\mu,\mu_B)\cr
+&\le\sqrt{2C\log\frac1{\mu(A)}}+\sqrt{2C\log\frac1{\mu(B)}}
+\end{aligned}
 $$
 
-를 얻고, $\mu(A)\ge 1/2$ 를 넣어 $\mu(B)$ 에 대해 푼다. 직관 절의 마지막 계산은 이 증명의 첫 항이다. $W_1\le W_2$ 이므로 $T_1$ 부등식만으로도 같은 논법이 돌아간다.
+$\mu(A)\ge 1/2$ 이면 첫 항은 $\sqrt{2C\log 2}$ 이하다. 그것을 옮기고 제곱하면 다음을 얻는다.
+
+$$
+\log\frac1{\mu(B)}\ge\frac{\bigl(r-\sqrt{2C\log 2}\bigr)^2}{2C}
+$$
+
+직관 절의 마지막 계산은 이 증명의 첫 항이다. $W_1\le W_2$ 이므로 $T_1$ 부등식만으로도 같은 논법이 돌아간다.
 
 ## 로그 Sobolev 부등식과의 관계
 
@@ -80,7 +135,13 @@ $$
 \int e^{\lambda(F-\int F\thinspace d\mu)}d\mu\le e^{C\lambda^2/2}
 $$
 
-증명은 [볼록 공액](convex-conjugate.md)으로 쓴 KL divergence 의 변분 표현 $\log\int e^{h}d\mu=\sup_\nu\bigl(\int h\thinspace d\nu-D(\nu\Vert\mu)\bigr)$ 과 $W_1$ 의 Kantorovich–Rubinstein 쌍대 표현이다. 오른쪽 꼴은 [집중부등식](concentration-inequalities.md)의 sub-Gaussian 조건이다.
+증명에는 두 표현을 쓴다. 하나는 [볼록 공액](convex-conjugate.md)으로 쓴 KL divergence 의 변분 표현이다.
+
+$$
+\log\int e^{h}d\mu=\sup_\nu\Bigl(\int h\thinspace d\nu-D(\nu\Vert\mu)\Bigr)
+$$
+
+다른 하나는 $W_1$ 을 1-Lipschitz 함수의 적분 차의 상한으로 쓰는 Kantorovich–Rubinstein 쌍대 표현이다. $h=\lambda(F-\int F)$ 를 넣으면 두 조건이 서로 옮겨진다. 오른쪽 꼴은 [집중부등식](concentration-inequalities.md)의 sub-Gaussian 조건이다.
 
 # 활용
 
