@@ -20,16 +20,19 @@ $X_1,X_2,\dots$ 를 독립이고 같은 분포를 따르며 $\mathbb E\lbrack X_
 
 ## 스케일된 꺾은선 과정
 
-다음 $W_n$ 을 **스케일된 꺾은선 과정(rescaled interpolated partial sum process)** 이라 한다.
+시각 $t\in\lbrack 0,1\rbrack$ 를 걸음 번호 $nt$ 로 바꾸고, 그 정수 부분 $\lfloor nt\rfloor$ 까지의 부분합에 다음 걸음을 소수 부분만큼 더해 직선으로 잇는다. 높이는 $\sigma\sqrt n$ 으로 나눠 분산을 맞춘다. 다음 $W_n$ 을 **스케일된 꺾은선 과정(rescaled interpolated partial sum process)** 이라 한다.
 
 $$
-W_n(t)=\frac{1}{\sigma\sqrt n}\Big(S_{\lfloor nt\rfloor}+(nt-\lfloor nt\rfloor)X_{\lfloor nt\rfloor+1}\Big),
-\qquad t\in\lbrack 0,1\rbrack
+W_n(t)=\frac{1}{\sigma\sqrt n}\Big(S_{\lfloor nt\rfloor}+(nt-\lfloor nt\rfloor)X_{\lfloor nt\rfloor+1}\Big)
 $$
 
-각 $W_n$ 은 $C\lbrack 0,1\rbrack$ 의 원소이고, $W_n$ 의 분포는 $C\lbrack 0,1\rbrack$ 위의 확률측도다. $C\lbrack 0,1\rbrack$ 에는 균등노름(uniform norm) $\Vert f\Vert\_\infty=\sup_{t\in\lbrack 0,1\rbrack}\vert f(t)\vert$ 로 거리를 준다.
+각 $W_n$ 은 $C\lbrack 0,1\rbrack$ 의 원소이고, $W_n$ 의 분포는 $C\lbrack 0,1\rbrack$ 위의 확률측도다. $C\lbrack 0,1\rbrack$ 에는 두 함수의 차의 절댓값이 가장 큰 곳의 값, 곧 균등노름(uniform norm)으로 거리를 준다.
 
-$\pm1$ 걸음에서 $n=4$, $\sigma=1$ 이고 걸음이 $+1,+1,-1,+1$ 이면 $W_4$ 는 $t=0,\tfrac14,\tfrac12,\tfrac34,1$ 에서 $0,\tfrac12,1,\tfrac12,1$ 을 지나는 꺾은선이다. $t=3/8$ 에서는 $W_4(3/8)=(S_1+\tfrac12X_2)/2=3/4$ 다.
+$$
+\Vert f\Vert=\sup_{t\in\lbrack 0,1\rbrack}\vert f(t)\vert
+$$
+
+$\pm1$ 걸음에서 $n=4$, $\sigma=1$ 이고 걸음이 $+1,+1,-1,+1$ 이면 부분합이 $1,2,1,2$ 이고 $\sqrt4=2$ 로 나눈다. 그래서 $W_4$ 는 $t=0,\tfrac14,\tfrac12,\tfrac34,1$ 에서 $0,\tfrac12,1,\tfrac12,1$ 을 지나는 꺾은선이다. $t=3/8$ 에서는 $nt=1.5$ 라 $S_1=1$ 에 $X_2=1$ 의 절반을 더하고 $2$ 로 나눠 $W_4(3/8)=3/4$ 다.
 
 # 성질
 
@@ -45,13 +48,13 @@ $W_n$ 의 분포는 $C\lbrack 0,1\rbrack$ 위에서 표준 Brown 운동 $B$ 의 
 
 [Arzelà–Ascoli 정리](arzela-ascoli.md)로 $C\lbrack 0,1\rbrack$ 의 콤팩트 집합은 균등유계이고 균등연속인 함수족의 닫힘이다. 이 서술을 확률측도로 옮기면 긴밀성이 다음 두 조건과 동치가 된다.[^2]
 
-$\lbrace W_n(0)\rbrace$ 의 분포족이 긴밀하고, 모든 $\varepsilon\gt 0$ 에 대해
+첫 조건은 $\lbrace W_n(0)\rbrace$ 의 분포족이 긴밀하다는 것으로, 균등유계에 해당한다. 둘째 조건은 균등연속에 해당한다. 길이 $\delta$ 보다 짧은 구간 안에서 경로가 $\varepsilon$ 보다 크게 흔들릴 확률이, $\delta$ 를 줄이면 $n$ 과 무관하게 작아져야 한다. 모든 $\varepsilon\gt 0$ 에 대해 다음이 성립하는 것이다.
 
 $$
 \lim_{\delta\to0}\thinspace\limsup_{n\to\infty}\thinspace\mathbb P\Big(\sup_{\vert s-t\vert\lt \delta}\vert W_n(s)-W_n(t)\vert\gt \varepsilon\Big)=0
 $$
 
-이다. 첫 조건은 $W_n(0)=0$ 에서 자동이고, 둘째 조건은 부분합의 최대부등식으로 확인한다. 길이 $\delta$ 구간 안의 변동이 $\varepsilon$ 을 넘는 확률을 $\lfloor n\delta\rfloor$ 걸음의 부분합 최댓값으로 묶고, Doob 부등식(Doob's inequality)으로 $\delta$ 에 대한 유계를 얻는다.
+첫 조건은 $W_n(0)=0$ 에서 자동이고, 둘째 조건은 부분합의 최대부등식으로 확인한다. 길이 $\delta$ 구간 안의 변동이 $\varepsilon$ 을 넘는 확률을 $\lfloor n\delta\rfloor$ 걸음의 부분합 최댓값으로 묶고, Doob 부등식(Doob's inequality)으로 $\delta$ 에 대한 유계를 얻는다.
 
 ## 연속 범함수의 극한
 
@@ -63,6 +66,12 @@ $$
 | $\max_{t}\vert f(t)\vert$ | $\max_{k\le n}\vert S_k\vert/(\sigma\sqrt n)$ | $\max_{t\le1}\vert B_t\vert$ |
 | $\int_0^1 f(t)\thinspace dt$ | $n^{-3/2}\sigma^{-1}\sum_{k\le n}S_k$ | $\int_0^1 B_t\thinspace dt$, 곧 $N(0,1/3)$ |
 | $f(1)$ | $S_n/(\sigma\sqrt n)$ | $N(0,1)$ |
+
+셋째 줄의 부분합 쪽 양은 $W_n$ 의 적분을 폭 $1/n$ 의 합으로 근사한 것이다. 각 시각의 높이 $S_k/(\sigma\sqrt n)$ 에 폭 $1/n$ 을 곱해 더하므로 $n$ 의 지수가 $-3/2$ 가 된다. 극한의 분산 $1/3$ 은 Brown 운동의 공분산을 두 번 적분한 값이다.
+
+$$
+\mathrm{Var}\Bigl(\int_0^1B_t\thinspace dt\Bigr)=\int_0^1\negthinspace\int_0^1\min(s,t)\thinspace ds\thinspace dt=\frac13
+$$
 
 마지막 줄이 중심극한정리다. 불변원리는 그 수렴을 범함수 $f\mapsto f(1)$ 하나에서 연속 범함수 전체로 넓힌다.
 

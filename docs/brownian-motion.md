@@ -8,14 +8,17 @@
 
 ## 무작위 걷기의 축소 극한
 
-시간 간격 $h$ 마다 $\pm\sqrt{h}$ 만큼 움직이는 대칭 무작위 걷기를 본다. 시각 $t$ 까지의 위치는 약 $t/h$ 번의 독립 걸음의 합이고, 걸음 크기를 $h$ 가 아니라 $\sqrt{h}$ 로 잡았으므로 분산이 $(t/h) \cdot h = t$ 로 $h$ 와 무관하다. [중심극한정리](central-limit-theorem.md)로 극한 분포는 $N(0, t)$ 이고, 이 극한이 분포 수준이 아니라 경로 수준에서도 존재한다는 것이 [Donsker 불변원리](donsker-invariance-principle.md)다. 눈금은 비대칭이어서 시간을 $c$ 배 늘리면 공간은 $\sqrt{c}$ 배 늘어난다.
+시간 간격 $h$ 마다 $\pm\sqrt{h}$ 만큼 움직이는 대칭 무작위 걷기를 본다. 시각 $t$ 까지의 위치는 약 $t/h$ 번의 독립 걸음의 합이고, 걸음 크기를 $h$ 가 아니라 $\sqrt{h}$ 로 잡았으므로 분산이 $(t/h) \cdot h = t$ 로 $h$ 와 무관하다. [중심극한정리](central-limit-theorem.md)로 극한 분포는 $N(0, t)$ 이고, 이 극한이 분포 수준이 아니라 경로 수준에서도 존재한다는 것이 [Donsker 불변원리](donsker-invariance-principle.md)다. 위치의 분산이 시간에 비례하므로 시간과 공간의 눈금은 같은 비율로 늘지 않는다. 시간을 $c$ 배 늘리면 공간은 $\sqrt{c}$ 배 늘어나고, 예를 들어 $4$ 배 오래 걸으면 흩어지는 폭은 $2$ 배가 된다.
 
 ## 두 종류의 변동
 
-구간을 잘게 쪼개 증분의 절댓값을 더하면(1차변동, total variation) $n$ 개 조각에서 각각 $1/\sqrt{n}$ 규모이므로 합이 $\sqrt{n}$ 으로 발산한다. 반면 증분의 제곱을 더하면(2차변동, quadratic variation) 각 조각이 $1/n$ 규모여서 합이 유한한 값 $t$ 로 수렴한다.
+구간 $\lbrack0,t\rbrack$ 를 길이 $t/n$ 인 $n$ 개 조각으로 쪼개면, 위 성질로 각 조각의 증분은 $\sqrt{t/n}$ 규모다. 증분의 절댓값을 더하면(1차변동, total variation) $n\sqrt{t/n}=\sqrt{nt}$ 규모라 $n$ 이 커질 때 발산한다. 반면 증분의 제곱을 더하면(2차변동, quadratic variation) 각 조각이 $t/n$ 규모여서 합이 유한한 값 $t$ 로 수렴한다.
 
 $$
-\sum_i\lvert B_{t_{i+1}}-B_{t_i}\rvert\to\infty,\qquad \sum_i(B_{t_{i+1}}-B_{t_i})^2\to t
+\begin{aligned}
+\sum_i\lvert B_{t_{i+1}}-B_{t_i}\rvert&\to\infty\cr
+\sum_i(B_{t_{i+1}}-B_{t_i})^2&\to t
+\end{aligned}
 $$
 
 보통의 미적분은 1차변동이 유한한 곡선을 대상으로 하므로 이 경로에는 쓸 수 없다. 2차변동이 $0$ 이 아니므로 2차항을 남기는 [Itô 적분](ito-integral.md)을 쓴다.
@@ -24,7 +27,7 @@ $$
 
 ## 표준 Brown 운동
 
-확률공간 위의 과정 $(B_t)\_{t \ge 0}$ 이 다음 네 조건을 만족하면 **표준 Brown 운동(standard Brownian motion)** 이라 한다.
+확률공간 위에서 시각 $t\ge0$ 마다 확률변수 $B_t$ 가 있는 과정이 다음 네 조건을 만족하면 **표준 Brown 운동(standard Brownian motion)** 이라 한다.
 
 1. $B_0=0$ .
 2. 독립증분(independent increments): $0 \le t_0 \lt\cdots \lt t_k$ 에 대해 $B_{t_1}-B_{t_0}, \dots, B_{t_k}-B_{t_{k-1}}$ 이 독립이다.
@@ -56,17 +59,39 @@ $p_1(0)=1/\sqrt{2\pi}\approx0.399$ 이고 $p_4(0)=1/\sqrt{8\pi}\approx0.199$ 다
 
 ## 열방정식
 
-전이밀도는 [열방정식](heat-equation.md) $\partial_t p = \tfrac12 \partial_x^2 p$ 를 만족한다. 직접 미분하면 양변이 모두 $p_t(x)\bigl(x^2/(2t^2)-1/(2t)\bigr)$ 이다.
+전이밀도는 [열방정식](heat-equation.md) $\partial_t p = \tfrac12 \partial_x^2 p$ 를 만족한다. 직접 미분하면 양변이 같은 식이 된다.
+
+$$
+\begin{aligned}
+\partial_t p_t(x)&=p_t(x)\Bigl(\frac{x^2}{2t^2}-\frac1{2t}\Bigr)\cr
+\tfrac12\partial_x^2 p_t(x)&=\tfrac12\thinspace p_t(x)\Bigl(\frac{x^2}{t^2}-\frac1t\Bigr)
+\end{aligned}
+$$
+
+열이 퍼지는 것과 점이 무작위로 흩어지는 것이 같은 식을 따르는 셈이다.
 
 ## martingale 구조
 
-자연 여과(natural filtration)에 대해 다음 세 과정이 모두 martingale 이다.
+시각 $s$ 까지의 경로를 아는 정보(자연 여과, natural filtration)를 조건으로 미래 값의 기댓값이 현재 값과 같으면 martingale 이다. 다음 세 과정이 모두 martingale 이다. $\theta$ 는 아무 실수다.
 
 $$
-B_t,\qquad B_t^2-t,\qquad \exp\negthinspace\Big(\theta B_t-\frac{\theta^2t}{2}\Big)
+\begin{aligned}
+&B_t\cr
+&B_t^2-t\cr
+&\exp\negthinspace\Big(\theta B_t-\frac{\theta^2t}{2}\Big)
+\end{aligned}
 $$
 
-첫째는 독립증분과 평균 0 에서, 둘째는 증분의 분산이 $t-s$ 라는 사실에서, 셋째는 정규분포의 [적률생성함수](moment-generating-function.md)에서 나온다. 둘째 것이 "2차변동이 $t$" 라는 진술의 martingale 판이고, 셋째 지수 martingale 을 [측도변환](change-of-measure.md)과 큰 편차 계산에 쓴다.
+첫째는 독립증분과 평균 0 에서, 셋째는 정규분포의 [적률생성함수](moment-generating-function.md)에서 나온다. 둘째는 $B_t=B_s+(B_t-B_s)$ 로 갈라 전개하면 나온다. 증분은 시각 $s$ 까지의 정보와 독립이고 평균 $0$, 분산 $t-s$ 이므로 교차항이 사라진다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack B_t^2\mid\mathcal F_s\rbrack&=B_s^2+2B_s\thinspace\mathbb E\lbrack B_t-B_s\rbrack+\mathbb E\lbrack(B_t-B_s)^2\rbrack\cr
+&=B_s^2+(t-s)
+\end{aligned}
+$$
+
+양변에서 $t$ 를 빼면 $B_s^2-s$ 가 남는다. 둘째 것이 "2차변동이 $t$" 라는 진술의 martingale 판이고, 셋째 지수 martingale 을 [측도변환](change-of-measure.md)과 큰 편차 계산에 쓴다.
 
 ## Lévy 특성화
 
@@ -74,13 +99,13 @@ Lévy 특성화(Lévy characterization)는 다음 진술이다. 연속경로를 
 
 ## 강 Markov 성질과 반사원리
 
-정지시간(stopping time) $\tau$ 에 대해 $(B_{\tau+t} - B_\tau)\_{t \ge 0}$ 은 다시 Brown 운동이고 $\tau$ 까지의 정보와 독립이다. 이것을 강 Markov 성질(strong Markov property)이라 한다. 이 성질과 대칭성을 결합하면 최댓값의 분포가 나온다. 수준 $a \gt 0$ 에 처음 닿는 시각 이후의 경로를 뒤집어도 같은 분포이므로 다음이 성립한다.
+정지시간(stopping time)은 지금까지의 경로만 보고 멈출지 정하는 무작위 시각이다. 정지시간 $\tau$ 에서 다시 출발한 과정 $t\mapsto B_{\tau+t}-B_\tau$ 는 다시 Brown 운동이고 $\tau$ 까지의 정보와 독립이다. 이것을 강 Markov 성질(strong Markov property)이라 한다. 이 성질과 대칭성을 결합하면 최댓값의 분포가 나온다. 수준 $a \gt 0$ 에 처음 닿는 시각 이후의 경로를 뒤집어도 같은 분포이므로 다음이 성립한다.
 
 $$
 P\Big(\max_{0\le s\le t}B_s\ge a\Big)=2\thinspace P(B_t\ge a)
 $$
 
-따라서 최댓값은 $\vert B_t\vert$ 와 같은 분포를 가진다. $t=a=1$ 이면 $P(\max_{s\le1}B_s\ge1)=2\times0.159\approx0.317$ 이다. 수준 $a$ 의 도달시각 밀도와 두 흡수벽 사이의 탈출 확률이 이 식에서 유도된다.
+따라서 최댓값은 $\vert B_t\vert$ 와 같은 분포를 가진다. $t=a=1$ 이면 시각 $1$ 까지 한 번이라도 $1$ 에 닿을 확률이 $P(B_1\ge1)\approx0.159$ 의 두 배인 $0.317$ 이다. 수준 $a$ 의 도달시각 밀도와 두 흡수벽 사이의 탈출 확률이 이 식에서 유도된다.
 
 ## 불변성
 

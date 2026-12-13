@@ -6,15 +6,15 @@
 
 # 직관
 
-공정한 동전을 $n$ 번 던져 앞면 수를 $H_n$ 이라 하고 $Z_n=(H_n-n/2)/\sqrt n$ 으로 둔다. [중심극한정리](central-limit-theorem.md)에 따르면 $Z_n$ 의 히스토그램은 [정규분포](normal-distribution.md) $N(0,1/4)$ 의 밀도 곡선에 다가간다. 다가가는 것은 $Z_n$ 의 값이 아니라 $Z_n$ 의 분포, 곧 [상측도](pushforward-measure.md)로 얻은 $\mathbb R$ 위의 확률측도다. 이 다가감을 식으로 쓰려 한다.
+공정한 동전을 $n$ 번 던져 앞면 수를 $H_n$ 이라 하고 $Z_n=(H_n-n/2)/\sqrt n$ 으로 둔다. $H_n$ 의 분산이 $n/4$ 이므로 $Z_n$ 의 분산은 $(n/4)/n=1/4$ 이다. [중심극한정리](central-limit-theorem.md)에 따르면 $Z_n$ 의 히스토그램은 [정규분포](normal-distribution.md) $N(0,1/4)$ 의 밀도 곡선에 다가간다. 다가가는 것은 $Z_n$ 의 값이 아니라 $Z_n$ 의 분포, 곧 [상측도](pushforward-measure.md)로 얻은 $\mathbb R$ 위의 확률측도다. 이 다가감을 식으로 쓰려 한다.
 
-값으로는 쓸 수 없다. 던진 동전을 모두 뒤집으면 $H_n$ 이 $n-H_n$ 이 되고 $Z_n$ 이 $-Z_n$ 이 된다. $Z_n$ 과 $-Z_n$ 은 분포가 같지만 값은 부호가 반대다.
+값으로는 쓸 수 없다. 던진 동전을 모두 뒤집으면 $H_n$ 이 $n-H_n$ 이 되고 $Z_n$ 이 $-Z_n$ 이 된다. $Z_n$ 과 $-Z_n$ 은 분포가 같지만 값은 부호가 반대다. 분포만 보고는 두 값 가운데 어느 쪽이 극한으로 가는지 정할 수 없으므로, 값의 수렴은 분포가 다가가는 것을 담지 못한다.
 
-집합의 확률로 쓰려 하면 다른 데서 막힌다. $Z_n$ 은 언제나 유리수이므로 모든 $n$ 에서 $\Pr\lbrack Z_n\in\mathbb Q\rbrack=1$ 이다. 정규분포에서 유리수 집합의 확률은 $0$ 이다. 모든 집합에서 확률이 수렴하기를 요구하면 이 수열은 정규분포로 가지 않는다.
+집합의 확률로 쓰려 하면 다른 데서 막힌다. $Z_n$ 은 $(k-n/2)/\sqrt n$ ($k=0,\dots,n$) 꼴의 값만 가진다. 이 값들을 모든 $n$ 에 걸쳐 모은 집합 $C$ 는 셀 수 있으므로, 모든 $n$ 에서 $\Pr\lbrack Z_n\in C\rbrack=1$ 이지만 정규분포에서 $C$ 의 확률은 $0$ 이다. 모든 집합에서 확률이 수렴하기를 요구하면 이 수열은 정규분포로 가지 않는다.
 
-막힌 까닭은 유리수 집합이 [무리수](irrational-numbers.md)와 촘촘히 섞여 있어서다. $Z_n$ 의 질량은 간격 $1/\sqrt n$ 의 격자 위에 있고, 정규분포의 질량은 그 사이까지 고르게 퍼져 있다.
+막힌 까닭은 $C$ 가 셀 수 있으면서도 실수 직선에 촘촘히 퍼져 있어서다. $Z_n$ 의 질량은 간격 $1/\sqrt n$ 의 격자 위에 있고, 정규분포의 질량은 그 사이까지 고르게 퍼져 있다.
 
-그래서 집합 대신 유계 연속함수 $f$ 로 잰다. $f$ 는 가까운 점에 가까운 값을 주므로 $\mathbb Ef(Z_n)$ 은 격자 위의 질량과 고르게 퍼진 질량을 구별하지 않는다.
+그래서 집합 대신 유계 연속함수 $f$ 로 잰다. $f$ 는 가까운 점에 가까운 값을 주므로 $\mathbb Ef(Z_n)$ 은 격자 위의 질량과 고르게 퍼진 질량을 구별하지 않는다. 예를 들어 $f(x)=x^2/(1+x^2)$ 이면 격자 한 칸 안에서 $f$ 가 바뀌는 양이 $1/\sqrt n$ 정도라, 격자 점의 질량을 이웃한 구간에 고르게 펴도 $\mathbb Ef(Z_n)$ 은 그만큼만 바뀐다.
 
 모든 유계 연속함수 $f$ 에서 $\mathbb Ef(Z_n)$ 이 정규분포의 평균 $\int f\thinspace d\mu$ 로 가는 것을 약수렴이라 한다.
 
@@ -24,15 +24,13 @@
 
 ## 약수렴
 
-$\mu_n,\mu\in\mathcal P(S)$ 에 대해
+$\mu_n,\mu\in\mathcal P(S)$ 가 모든 $f\in C_b(S)$ 에 대해 다음을 만족하면 $\mu_n$ 이 $\mu$ 로 **약수렴(weak convergence)** 한다고 하고 $\mu_n\Rightarrow\mu$ 로 쓴다.
 
 $$
-\mu_n\Rightarrow\mu
-\quad\stackrel{\text{def}}{\iff}\quad
-\int_Sf\thinspace d\mu_n\to\int_Sf\thinspace d\mu\quad\text{for all }f\in C_b(S)
+\int_Sf\thinspace d\mu_n\to\int_Sf\thinspace d\mu
 $$
 
-일 때 $\mu_n$ 이 $\mu$ 로 **약수렴(weak convergence)** 한다고 한다. 함수해석의 약$^\ast$ 위상($\text{weak-}\ast$ topology)에서 이름이 왔다.
+함수해석의 약$^\ast$ 위상($\text{weak-}\ast$ topology)에서 이름이 왔다.
 
 확률변수 쪽 표현이 **분포 수렴(convergence in distribution)** 이다. $X_n$ 의 분포가 $X$ 의 분포로 약수렴하면 $X_n\xrightarrow{d}X$ 로 쓴다. 정의가 분포만 보므로 $X_n$ 과 $X$ 가 같은 확률공간 위에 있지 않아도 된다.
 
@@ -84,7 +82,7 @@ $$
 
 [균등적분가능성](uniform-integrability.md)에서 본 Dunford–Pettis 정리(Dunford–Pettis theorem)와 같은 꼴이다.
 
-| 층위 | 콤팩트성을 주는 조건 | 정리 |
+| 대상 | 콤팩트성을 주는 조건 | 정리 |
 | --- | --- | --- |
 | $L^1$ 안의 밀도족 | 균등적분가능 (+ tight) | Dunford–Pettis |
 | $\mathcal P(S)$ 안의 측도족 | tight | Prokhorov |
@@ -93,7 +91,13 @@ $$
 
 ## Lévy 연속성 정리
 
-$S=\mathbb R^d$ 에서는 시험함수를 복소지수로 줄일 수 있다. [특성함수](characteristic-functions.md) $\varphi_n(t)=\int e^{i\langle t,x\rangle}\thinspace d\mu_n(x)$ 에 대해
+$S=\mathbb R^d$ 에서는 시험함수를 복소지수 $x\mapsto e^{i\langle t,x\rangle}$ 로 줄일 수 있다. 이 함수의 실수부와 허수부는 유계 연속이므로 약수렴하면 그 적분도 수렴한다. 그 적분이 [특성함수](characteristic-functions.md)다.
+
+$$
+\varphi_n(t)=\int e^{i\langle t,x\rangle}\thinspace d\mu_n(x)
+$$
+
+이 특성함수에 대해
 
 $$
 \mu_n\Rightarrow\mu
@@ -103,7 +107,7 @@ $$
 
 이며, 더 강하게 다음이 성립한다. $\varphi_n$ 이 각 점에서 어떤 함수 $\varphi$ 로 수렴하고 $\varphi$ 가 0 에서 연속이면, $\varphi$ 는 어떤 확률측도의 특성함수이고 $\mu_n$ 은 그 측도로 약수렴한다. 이것이 Lévy 연속성 정리(Lévy's continuity theorem)다.
 
-0 에서의 연속성이 tightness 를 대신한다. $\mu_n=\delta_n$ 이면 $\varphi_n(t)=e^{int}$ 는 $t=0$ 에서만 수렴하므로 가정이 깨진다. [Fourier 변환](fourier-transform.md)이 tightness 를 원점 근방의 성질로 바꾼다. 중심극한정리의 표준 증명이 이 정리를 사용한다.
+0 에서의 연속성이 tightness 를 대신한다. $\mu_n=\delta_n$ 이면 $\varphi_n(t)=e^{int}$ 는 단위원 위를 돌며 $t$ 가 $2\pi$ 의 정수배일 때만 수렴하므로 가정이 깨진다. 질량이 멀리 달아나면 특성함수가 원점 가까이에서도 빠르게 흔들리므로, 원점에서 연속이라는 조건이 질량이 달아나지 않는다는 조건이 된다. [Fourier 변환](fourier-transform.md)이 tightness 를 원점 근방의 성질로 바꾼다. 중심극한정리의 표준 증명이 이 정리를 사용한다.
 
 ## 적률의 비보존
 
@@ -113,7 +117,7 @@ $$
 \mu_n=\Bigl(1-\tfrac1n\Bigr)\delta_0+\tfrac1n\delta_n
 $$
 
-은 $\delta_0$ 으로 약수렴하지만 평균은 항상 1 이다. 위치 $n$ 의 질량 $1/n$ 이 평균에 $n\cdot 1/n=1$ 을 더한다. 유계 연속함수 $f$ 에서는 이 질량의 몫이 $f(n)/n$ 으로 $0$ 에 가므로 약수렴에는 영향이 없다.
+은 $\delta_0$ 으로 약수렴하지만 평균은 항상 1 이다. 약수렴은 $\int f\thinspace d\mu_n=(1-\frac1n)f(0)+\frac1nf(n)$ 에서 둘째 항이 $\vert f\vert$ 의 상한을 $n$ 으로 나눈 값 이하라 $0$ 으로 가는 것에서 나온다. 위치 $n$ 의 질량 $1/n$ 이 평균에 $n\cdot 1/n=1$ 을 더한다. 평균을 재는 함수 $x$ 는 유계가 아니라서, 멀리 간 작은 질량에 큰 값을 곱한다.
 
 $X_n\xrightarrow{d}X$ 이고 $\lbrace X_n\rbrace$ 이 균등적분가능이면 $\mathbb E\lbrack X_n\rbrack\to\mathbb E\lbrack X\rbrack$ 다. 위 반례의 $\lbrace X_n\rbrace$ 은 균등적분가능이 아니다.
 
@@ -121,7 +125,7 @@ $X_n\xrightarrow{d}X$ 이고 $\lbrace X_n\rbrace$ 이 균등적분가능이면 $
 
 $S$ 가 Polish 이고 $\mu_n\Rightarrow\mu$ 이면, 하나의 확률공간 위에 $Y_n\sim\mu_n$ , $Y\sim\mu$ 인 확률변수들을 잡아 $Y_n\to Y$ 가 거의 확실히 성립하게 할 수 있다. 이것이 [Skorokhod 표현정리](skorokhod-representation.md)다.
 
-거의 확실한 수렴을 가정하는 정리([Fatou 보조정리](fatou-lemma.md), [지배 수렴 정리](dominated-convergence.md))를 분포 수렴에 적용하는 데 이 표현을 쓴다. 연속사상 정리(continuous mapping theorem) $X_n\xrightarrow{d}X\implies g(X_n)\xrightarrow{d}g(X)$ (단 $g$ 는 $\mu$ 거의 어디서나 연속)의 증명이 그 예다. $Y_n$ 은 원래 $X_n$ 과 분포만 같고, 원래 확률공간과는 관계가 없다.
+거의 확실한 수렴을 가정하는 정리([Fatou 보조정리](fatou-lemma.md), [지배 수렴 정리](dominated-convergence.md))를 분포 수렴에 적용하는 데 이 표현을 쓴다. 연속사상 정리(continuous mapping theorem)의 증명이 그 예다. 이 정리는 $g$ 가 $\mu$ 거의 어디서나 연속이면 $X_n\xrightarrow{d}X$ 에서 $g(X_n)\xrightarrow{d}g(X)$ 가 나온다는 것이다. $Y_n\to Y$ 가 거의 확실하면 $g(Y_n)\to g(Y)$ 도 거의 확실하고, 거의 확실한 수렴은 분포 수렴을 주며, $g(Y_n)$ 은 $g(X_n)$ 과 분포가 같다. $Y_n$ 은 원래 $X_n$ 과 분포만 같고, 원래 확률공간과는 관계가 없다.
 
 ## 수렴의 위계
 

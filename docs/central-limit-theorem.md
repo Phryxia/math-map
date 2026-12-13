@@ -10,7 +10,7 @@
 
 척도를 바꾸면 극한이 달라진다. 합을 $n$ 으로 나누면 요동이 사라져 상수만 남는다. 이것이 [큰 수의 법칙](law-of-large-numbers.md)이다.
 
-합을 나누지 않으면 요동이 무한히 커진다. $n$ 의 제곱근으로 나누면 요동이 남은 채로 분포가 수렴한다.
+합을 나누지 않으면 요동이 무한히 커진다. 독립인 값 $n$ 개의 합은 분산이 한 개의 $n$ 배이므로 표준편차가 $\sqrt n$ 배로 자란다. 그래서 $n$ 의 제곱근으로 나누면 요동이 남은 채로 분포가 수렴한다.
 
 # 정의
 
@@ -19,9 +19,10 @@
 평균 $m$ , 분산 $v$ 를 가진 정규분포의 밀도와 표준정규분포의 누적분포함수는 다음과 같다.
 
 $$
-f(t)=\frac{1}{\sqrt{2\pi v}}\exp\negthinspace\left(-\frac{(t-m)^2}{2v}\right),
-\qquad
-\Phi(x)=\int_{-\infty}^{x}\frac{1}{\sqrt{2\pi}}e^{-u^2/2}\thinspace du
+\begin{aligned}
+f(t)&=\frac{1}{\sqrt{2\pi v}}\exp\negthinspace\left(-\frac{(t-m)^2}{2v}\right)\cr
+\Phi(x)&=\int_{-\infty}^{x}\frac{1}{\sqrt{2\pi}}e^{-u^2/2}\thinspace du
+\end{aligned}
 $$
 
 ## 분포수렴
@@ -45,14 +46,18 @@ $$
 $X_1,X_2,\dots$ 를 독립 동일분포(independent and identically distributed, i.i.d.) 확률변수열이라 하고 기댓값 $\mu$ 와 분산 $v$ 가 존재하며 $v$ 가 0 보다 크고 유한하다고 하자. 표준편차를 $\sigma$ 라 쓰면 다음이 성립한다[^1].
 
 $$
+\begin{aligned}
 \frac{1}{\sigma\sqrt n}\sum_{i=1}^{n}(X_i-\mu)
-=\frac{\sqrt n\thinspace(\overline X_n-\mu)}{\sigma}
-\xrightarrow{d}N(0,1)
+&=\frac{\sqrt n\thinspace(\overline X_n-\mu)}{\sigma}\cr
+&\xrightarrow{d}N(0,1)
+\end{aligned}
 $$
+
+$\overline X_n$ 은 표본평균 $(X_1+\cdots+X_n)/n$ 이다. 첫 줄의 두 식은 합을 $n$ 으로 나눠 평균으로 적은 것이라 같은 값이다.
 
 곧 모든 [실수](real-numbers.md) $x$ 에 대해 좌변이 $x$ 이하일 확률이 $\Phi(x)$ 로 수렴한다. 요구되는 조건은 독립, 동일분포, 유한하고 0 이 아닌 분산뿐이고 분포의 모양이나 고차 모멘트의 존재는 필요하지 않다.
 
-개요의 주사위 $100$ 번에서 $\mu=3.5$, $v=35/12$ 이고 합의 표준편차는 $\sqrt{100\cdot35/12}\approx17.1$ 이다. 합이 $350\pm34$ 안에 들 확률은 $\Phi(1.99)-\Phi(-1.99)\approx0.95$ 로 근사된다.
+개요의 주사위 $100$ 번에서 $\mu=3.5$, $v=35/12$ 이고 합의 표준편차는 $\sqrt{100\cdot35/12}\approx17.1$ 이다. 합이 $350\pm34$ 안에 들 확률은, $34$ 가 표준편차의 $34/17.1\approx1.99$ 배이므로 $\Phi(1.99)-\Phi(-1.99)\approx0.953$ 으로 근사된다. 합의 분포를 정확히 계산하면 $316$ 이상 $384$ 이하일 확률은 $0.957$ 이다.
 
 # 성질
 
@@ -64,15 +69,17 @@ $$
 \varphi_Z(t)=1-\frac{t^2}{2}+o(t^2)\qquad(t\to0)
 $$
 
-독립성에서 합의 특성함수는 곱이므로 표준화한 합의 특성함수는 다음과 같다.
+$S_n=Z_1+\cdots+Z_n$ 이라 하자. 독립인 변수의 합은 $e^{it(Z_1+\cdots+Z_n)}$ 의 기댓값이 각 $e^{itZ_i}$ 의 기댓값의 곱으로 갈리므로, 특성함수가 곱이 된다. $S_n/\sqrt n$ 의 특성함수는 $\varphi_Z$ 를 $t/\sqrt n$ 에서 잰 값의 $n$ 제곱이고, 위의 전개에 $t/\sqrt n$ 을 넣는다.
 
 $$
-\varphi_{S_n/\sqrt n}(t)=\left[\varphi_Z\negthinspace\left(\frac{t}{\sqrt n}\right)\right]^{n}
-=\left[1-\frac{t^2}{2n}+o\negthinspace\left(\frac1n\right)\right]^{n}
-\xrightarrow[n\to\infty]{}e^{-t^2/2}
+\begin{aligned}
+\varphi_{S_n/\sqrt n}(t)&=\left[\varphi_Z\negthinspace\left(\frac{t}{\sqrt n}\right)\right]^{n}\cr
+&=\left[1-\frac{t^2}{2n}+o\negthinspace\left(\frac1n\right)\right]^{n}\cr
+&\xrightarrow[n\to\infty]{}e^{-t^2/2}
+\end{aligned}
 $$
 
-극한이 표준정규분포의 특성함수다. 특성함수가 각 점에서 수렴하고 극한이 $0$ 에서 연속이면 분포수렴한다는 Lévy 연속성 정리(Lévy continuity theorem)를 적용하면 결론이 나온다. 고정된 $t$ 에서 나머지항이 $o(1/n)$ 이므로 $n$ 제곱의 극한이 $e^{-t^2/2}$ 다.
+마지막 줄은 $(1+a/n)^n\to e^a$ 에 $a=-t^2/2$ 를 넣은 것이다. 고정된 $t$ 에서 나머지항이 $o(1/n)$ 이라 $n$ 을 곱해도 $0$ 으로 가므로 극한을 바꾸지 않는다. 극한이 표준정규분포의 특성함수다. 특성함수가 각 점에서 수렴하고 극한이 $0$ 에서 연속이면 분포수렴한다는 Lévy 연속성 정리(Lévy continuity theorem)를 적용하면 결론이 나온다.
 
 ## Lindeberg 조건
 
@@ -84,7 +91,7 @@ $$
 \mathbb E\negthinspace\left[(X_i-\mu_i)^2\thinspace\mathbf 1\lbrace|X_i-\mu_i|\gt\varepsilon s_n\rbrace\right]=0
 $$
 
-이 조건 아래 표준화한 합은 표준정규분포로 분포수렴한다. 이것이 Lindeberg–Feller 정리(Lindeberg–Feller theorem)다. $X_1$ 이 거대한 분산을 갖고 나머지가 작으면 조건이 깨지고 합의 분포가 $X_1$ 의 분포를 닮은 채 남는다.
+$\mu_i$ 는 $X_i$ 의 평균이다. 합 안의 각 항은 $X_i$ 가 평균에서 전체 표준편차 $s_n$ 의 $\varepsilon$ 배 넘게 벗어날 때만 센 분산이다. 조건은 그런 큰 벗어남이 전체 분산에서 차지하는 몫이 $0$ 으로 간다는 뜻이다. 이 조건 아래 표준화한 합 $\sum_i(X_i-\mu_i)/s_n$ 은 표준정규분포로 분포수렴한다. 이것이 Lindeberg–Feller 정리(Lindeberg–Feller theorem)다. $X_1$ 이 거대한 분산을 갖고 나머지가 작으면 조건이 깨지고 합의 분포가 $X_1$ 의 분포를 닮은 채 남는다.
 
 ## Berry–Esseen 부등식
 
@@ -122,7 +129,9 @@ $$
 P(S_n\le k)\approx\Phi\negthinspace\left(\frac{k+\tfrac12-np}{\sqrt{np(1-p)}}\right)
 $$
 
-0.5 를 더하는 연속성 보정(continuity correction)은 이산 분포를 연속 분포로 바꾸는 데서 오는 체계적 편향을 줄인다. $p$ 가 0 이나 1 에 가까우면 $\rho$ 가 커져 정규근사가 나빠지고, 그때는 Poisson 근사가 낫다.
+0.5 를 더하는 연속성 보정(continuity correction)은 이산 분포를 연속 분포로 바꾸는 데서 오는 체계적 편향을 줄인다. 정수 $k$ 의 확률 질량을 구간 $\lbrack k-\frac12,k+\frac12\rbrack$ 의 넓이로 옮기기 때문이다. 공정한 동전 $100$ 번에서 앞면이 $55$ 번 이하일 확률은 $\Phi((55.5-50)/5)=\Phi(1.1)\approx0.8643$ 으로, 정확한 값 $0.8644$ 와 거의 같다. 보정 없이 $\Phi(1.0)$ 을 쓰면 $0.841$ 이다.
+
+$p$ 가 0 이나 1 에 가까우면 Berry–Esseen 부등식의 비 $\rho/\sigma^3$ 이 커져 정규근사가 나빠지고, 그때는 Poisson 근사가 낫다. 성공 확률 $p$ 인 한 번의 시행에서 이 비는 $(p^2+(1-p)^2)/\sqrt{p(1-p)}$ 이라 $p\to0$ 에서 $1/\sqrt p$ 처럼 커진다.
 
 ## Monte Carlo 오차 막대
 
