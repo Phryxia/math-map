@@ -6,7 +6,16 @@
 
 # 직관
 
-평면의 표준 정규분포 $\gamma_2$ 에서 원점 중심 반지름 $\rho$ 인 원판의 확률은 $1-e^{-\rho^2/2}$ 다. 확률이 $1/2$ 이 되는 반지름은 $\rho=\sqrt{2\log 2}\approx 1.177$ 이다. 폭 $1$ 만큼 넓힌 원판은 반지름이 $2.177$ 이고 확률은 $1-e^{-2.370}\approx 0.906$ 이다.
+평면의 표준 정규분포 $\gamma_2$ 에서 원점 중심 반지름 $\rho$ 인 원판의 확률은 $1-e^{-\rho^2/2}$ 다. 밀도 $e^{-(x^2+y^2)/2}/(2\pi)$ 를 극좌표로 적분하면 각도 쪽 적분이 $2\pi$ 를 지우기 때문이다.
+
+$$
+\begin{aligned}
+\gamma_2(\text{원판})&=\int_0^\rho e^{-s^2/2}\thinspace s\thinspace ds\cr
+&=1-e^{-\rho^2/2}
+\end{aligned}
+$$
+
+확률이 $1/2$ 이 되는 반지름은 $\rho=\sqrt{2\log 2}\approx 1.177$ 이다. 폭 $1$ 만큼 넓힌 원판은 반지름이 $2.177$ 이고 확률은 $1-e^{-2.370}\approx 0.906$ 이다.
 
 왼쪽 반평면 $\lbrace x_1\le 0\rbrace$ 의 확률은 첫 좌표만 보면 되므로 일차원 정규분포의 분포함수 $\Phi$ 로 $\Phi(0)=1/2$ 이다. 폭 $1$ 만큼 넓히면 $\lbrace x_1\le 1\rbrace$ 이고 확률은 $\Phi(1)\approx 0.841$ 이다. 같은 폭으로 넓혔을 때 반평면은 확률이 $0.341$ 늘고 원판은 $0.406$ 늘었다.
 
@@ -34,7 +43,7 @@ $$
 \gamma_n^+(A)=\liminf_{r\to 0}\frac{\gamma_n(A_r)-\gamma_n(A)}{r}
 $$
 
-반공간 $H=\lbrace x_1\le a\rbrace$ 에서 $\gamma_n(H_r)=\Phi(a+r)$ 이므로 $\gamma_n^+(H)=\varphi(a)$ 다. 함수 $I=\varphi\circ\Phi^{-1}$ 을 **Gauss 등주 윤곽(Gaussian isoperimetric profile)** 이라 하고, 확률이 $p$ 인 반공간의 Gauss 둘레가 $I(p)$ 다. 확률 $1/2$ 에서 $I(1/2)=1/\sqrt{2\pi}\approx 0.399$ 다.
+반공간 $H=\lbrace x_1\le a\rbrace$ 에서 $\gamma_n(H_r)=\Phi(a+r)$ 이므로, 위 극한은 $\Phi$ 를 $a$ 에서 미분한 값 $\gamma_n^+(H)=\varphi(a)$ 다. 함수 $I=\varphi\circ\Phi^{-1}$ 을 **Gauss 등주 윤곽(Gaussian isoperimetric profile)** 이라 하고, 확률이 $p$ 인 반공간의 Gauss 둘레가 $I(p)$ 다. 확률 $1/2$ 에서 $I(1/2)=1/\sqrt{2\pi}\approx 0.399$ 다.
 
 # 성질
 
@@ -46,11 +55,19 @@ $$
 \Phi^{-1}\bigl(\gamma_n(A_r)\bigr)\ge\Phi^{-1}\bigl(\gamma_n(A)\bigr)+r
 $$
 
-$r\to 0$ 으로 보내면 $\gamma_n^+(A)\ge I(\gamma_n(A))$ 가 나온다. 확률이 같은 집합 가운데 반공간의 Gauss 둘레가 가장 작다. 부등식은 차원 $n$ 을 포함하지 않는다.
+반공간 $\lbrace x_1\le a\rbrace$ 에서는 양변이 모두 $a+r$ 이어서 등호다. 직관 절의 원판에서는 $\Phi^{-1}(0.906)\approx 1.32$ 가 $\Phi^{-1}(1/2)+1=1$ 보다 크다.
+
+$p=\gamma_n(A)$ 라 두고 부등식의 양변에서 $\Phi^{-1}(p)$ 를 뺀 뒤 $r$ 로 나눈다.
+
+$$
+\frac{\Phi^{-1}\bigl(\gamma_n(A_r)\bigr)-\Phi^{-1}(p)}{r}\ge 1
+$$
+
+$r\to 0$ 이면 왼쪽은 연쇄법칙으로 $\gamma_n(A_r)$ 의 증가율을 $\Phi^{-1}$ 의 도함수 $1/\varphi(\Phi^{-1}(p))=1/I(p)$ 배 한 값이 된다. 그래서 $\gamma_n^+(A)/I(p)\ge 1$, 곧 $\gamma_n^+(A)\ge I(\gamma_n(A))$ 가 나온다. 확률이 같은 집합 가운데 반공간의 Gauss 둘레가 가장 작다. 부등식은 차원 $n$ 을 포함하지 않는다.
 
 ## 구면에서의 증명
 
-$S^{N-1}(\sqrt N)$ 을 $\mathbb R^N$ 의 반지름 $\sqrt N$ 인 구면이라 하고 그 위의 균등분포를 $\sigma_N$ 이라 한다. 고정한 $n$ 에서 $\sigma_N$ 을 처음 $n$ 좌표로 사영한 분포는 $N\to\infty$ 에서 $\gamma_n$ 으로 수렴한다. 이것을 **Poincaré 극한(Poincaré limit)** 이라 한다. 구면 위에서는 구면에서는 [Lévy 등주부등식](levy-isoperimetric-inequality.md)이 같은 넓이의 집합 가운데 구면 모자의 확대가 가장 작다고 한다. $A\times\mathbb R^{N-n}$ 을 구면과 자른 집합을 같은 넓이의 모자와 비교하고 $N\to\infty$ 로 보내면, 모자의 사영은 반공간으로 가고 정리의 부등식이 나온다[^2].
+$S^{N-1}(\sqrt N)$ 을 $\mathbb R^N$ 의 반지름 $\sqrt N$ 인 구면이라 하고 그 위의 균등분포를 $\sigma_N$ 이라 한다. 고정한 $n$ 에서 $\sigma_N$ 을 처음 $n$ 좌표로 사영한 분포는 $N\to\infty$ 에서 $\gamma_n$ 으로 수렴한다. 이것을 **Poincaré 극한(Poincaré limit)** 이라 한다. 표준 정규 벡터 $g\in\mathbb R^N$ 으로 $\sqrt N\thinspace g/\Vert g\Vert$ 를 만들면 $\sigma_N$ 을 따르고, 큰수의 법칙으로 $\Vert g\Vert/\sqrt N\to 1$ 이어서 처음 $n$ 좌표가 $g_1,\dots,g_n$ 에 가까워지기 때문이다. 구면에서는 [Lévy 등주부등식](levy-isoperimetric-inequality.md)이 같은 넓이의 집합 가운데 구면 모자의 확대가 가장 작다고 한다. $A\times\mathbb R^{N-n}$ 을 구면과 자른 집합을 같은 넓이의 모자와 비교하고 $N\to\infty$ 로 보내면, 모자의 사영은 반공간으로 가고 정리의 부등식이 나온다[^2].
 
 ## Bobkov 부등식
 
@@ -64,13 +81,25 @@ $f$ 를 $A$ 의 지시함수에 가까운 매끄러운 함수로 잡으면 $\gam
 
 ## 집중
 
-$\gamma_n(A)\ge 1/2$ 이면 정리에서 $\Phi^{-1}(\gamma_n(A))\ge 0$ 이므로 다음이 성립한다.
+$\gamma_n(A)\ge 1/2$ 이면 정리에서 $\Phi^{-1}(\gamma_n(A_r))\ge\Phi^{-1}(\gamma_n(A))+r\ge r$ 이므로 $\gamma_n(A_r)\ge\Phi(r)$ 이고, 다음이 성립한다.
 
 $$
-\gamma_n\bigl(\mathbb R^n\setminus A_r\bigr)\le 1-\Phi(r)\le\frac12e^{-r^2/2}
+\begin{aligned}
+\gamma_n\bigl(\mathbb R^n\setminus A_r\bigr)&\le 1-\Phi(r)\cr
+&\le\frac12e^{-r^2/2}
+\end{aligned}
 $$
 
-$F$ 가 1-Lipschitz 이고 $M$ 이 $F$ 의 중앙값이면 $A=\lbrace F\le M\rbrace$ 에 대해 $A_r\subset\lbrace F\le M+r\rbrace$ 이므로 $\gamma_n(F\gt M+r)\le 1-\Phi(r)$ 이다. 1-Lipschitz 함수 $F(x)=x_1$ 에서 등호가 성립하므로 이 꼬리 상한은 상수까지 정확하다.
+둘째 부등식은 $r\ge 0$ 에서 꼬리를 $r$ 만큼 옮겨 적분하면 나온다. $\varphi(r+s)=\varphi(s)e^{-rs-r^2/2}$ 이고 $e^{-rs}\le 1$ 이기 때문이다.
+
+$$
+\begin{aligned}
+1-\Phi(r)&=e^{-r^2/2}\int_0^\infty\varphi(s)e^{-rs}\thinspace ds\cr
+&\le e^{-r^2/2}\int_0^\infty\varphi(s)\thinspace ds=\frac12e^{-r^2/2}
+\end{aligned}
+$$
+
+$F$ 가 1-Lipschitz 이고 $M$ 이 $F$ 의 중앙값이면 $A=\lbrace F\le M\rbrace$ 의 확률이 $1/2$ 이상이다. $x\in A_r$ 이면 $\lvert x-y\rvert\le r$ 인 $y\in A$ 가 있고(경계에서는 극한으로 잡는다) $F(x)\le F(y)+r\le M+r$ 이므로 $A_r\subset\lbrace F\le M+r\rbrace$ 다. 그래서 $\gamma_n(F\gt M+r)\le 1-\Phi(r)$ 이다. 1-Lipschitz 함수 $F(x)=x_1$ 에서 등호가 성립하므로 이 꼬리 상한은 상수까지 정확하다.
 
 ## Borell–TIS 부등식
 
@@ -80,7 +109,16 @@ $$
 P\Bigl(\sup_tX_t-\mathbb E\sup_tX_t\gt u\Bigr)\le e^{-u^2/(2\sigma^2)}
 $$
 
-유한한 $T$ 에서 $X=\Sigma^{1/2}Z$ 로 쓰면 $\sup_tX_t$ 는 표준 정규 벡터 $Z$ 의 $\sigma$-Lipschitz 함수이므로 집중 절의 결과에서 나온다. 이 증명은 중앙값 둘레의 꼬리 $1-\Phi(u/\sigma)$ 를 준다. 평균 둘레의 상한 $e^{-u^2/(2\sigma^2)}$ 은 같은 Lipschitz 함수에 [로그 Sobolev 부등식](log-sobolev-inequality.md)의 Herbst 논법을 쓰면 나온다.
+유한한 $T$ 에서 $X=\Sigma^{1/2}Z$ 로 쓰면 $\sup_tX_t$ 는 표준 정규 벡터 $Z$ 의 $\sigma$-Lipschitz 함수이므로 집중 절의 결과에서 나온다. $\Sigma^{1/2}$ 의 $t$ 번째 행을 $\ell_t$ 라 하면 $X_t=\langle\ell_t,Z\rangle$ 이고 $\Vert\ell_t\Vert^2=\mathbb E X_t^2\le\sigma^2$ 이다. 최댓값끼리의 차는 같은 $t$ 에서 잰 차의 최댓값 이하이므로 다음이 성립한다.
+
+$$
+\begin{aligned}
+\Bigl\lvert\max_t\langle\ell_t,Z\rangle-\max_t\langle\ell_t,Z'\rangle\Bigr\rvert&\le\max_t\lvert\langle\ell_t,Z-Z'\rangle\rvert\cr
+&\le\sigma\Vert Z-Z'\Vert
+\end{aligned}
+$$
+
+$F=\sup_tX_t/\sigma$ 는 1-Lipschitz 이므로 집중 절에서 $r=u/\sigma$ 로 두면 된다. 이 증명은 중앙값 둘레의 꼬리 $1-\Phi(u/\sigma)$ 를 준다. 평균 둘레의 상한 $e^{-u^2/(2\sigma^2)}$ 은 같은 Lipschitz 함수에 [로그 Sobolev 부등식](log-sobolev-inequality.md)의 Herbst 논법을 쓰면 나온다.
 
 ## 잡음 안정성
 

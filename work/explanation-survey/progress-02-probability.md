@@ -1,6 +1,6 @@
 # 진행 02-probability
 
-상태: 진행 중 (71/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 72 normal-distribution.
+상태: 진행 중 (81/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 82 percolation.
 
 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 순서다.
 
@@ -79,6 +79,16 @@
 | branching-random-walk | 한 줄 블록을 풀고, 가우스 꼬리, ψ 유도, θ* 최소화와 속도, Markov 상계, 두째 조건의 대수, 척추 한 걸음 평균을 적었다 |
 | markov-chain-monte-carlo | 불변성 적분, Gibbs 채택 확률 1, MH 의 min 경우 나누기, 점근 분산 유도, AR(1) 유효 표본 수와 이변량 Gibbs 예를 적었다 |
 | markov-decision-process | 한 줄 블록을 풀고, 등비급수 10, 가치 반복의 3.52 와 닫힌 꼴, 축약 부등식 단계, 정책 개선의 단조 논법, 예의 정책 반복과 LP 를 적었다 |
+| normal-distribution | 극좌표 적분 단계, 공분산이 대칭 반양정치인 까닭, 특이 공분산 예, 적률 점화식과 EZ⁴=3, 완전제곱으로 MGF, ρ=0.8 조건부 예, 꼬리 상하한 유도와 t=2 비교, 최대 엔트로피를 적었다 |
+| hanson-wright-inequality | 두 영역이 갈리는 까닭, 회전 후 고윳값 합과 분산, Frobenius 노름 예, 비대각 부분의 평균 0, Gauss 경우의 MGF 계산, 노름 정리의 두 꼬리 합치기를 적었다 |
+| lognormal-distribution | 로그 수익의 평균과 분산, 평균과 분산 유도, 중앙값과 최빈값 예 1000, 607, 223, 곱과 거듭제곱, 적률 적분 블록, MGF 발산 까닭을 적었다 |
+| optimal-stopping | 비서 문제 성공 확률 유도와 n=10 예, 한 줄 블록을 풀고 최소 우월마팅게일 귀납, 단조 경우의 한 단계 조건, Markov 고정점 식을 적었다 |
+| gittins-index | 상수 팔의 지표 계산, 지표 정책 비교 5.5 와 5.45, λ 동치 증명의 차이 블록, 계산의 첫 상태를 적었다 |
+| gaussian-isoperimetric-inequality | 원판 확률과 반공간 비교, 반공간의 경계 측도, r→0 유도, Poincaré 극한 까닭, 집중 부등식과 Lipschitz 논법, Borell–TIS 상수를 적었다 |
+| ode-method | 한 줄 블록을 풀고, 적분 근사와 분산 크기, 부호 분석, Lyapunov 도함수, 선형화 미분, 발산 예를 적었다 |
+| hermite-polynomials | 사영으로 Z³−3Z 유도, 분산, Rodrigues 확인과 직교성 부분적분 증명, x⁴ 분해와 Var Z⁴=96, 생성함수로 점화식 유도, 미분방정식 확인, Poincaré 까닭을 적었다 |
+| paley-zygmund-inequality | 삼각형 예의 EX² 계산, Cauchy–Schwarz 단계, Cantelli 유도, Hölder 판, Khintchine 4차 적률, 분기 과정 생존 확률 1/2 예를 적었다 |
+| partially-observable-mdp | 두 기댓값 −7.5 와 4.7 계산, 믿음 갱신의 수치 예, ρ 의 문턱 0.909, Bellman 각 항의 뜻, V₁ 예와 PWLC 약분 단계, 볼록성 예, Γ 크기 3, 27, 2187 을 적었다 |
 
 ## 남긴 문제 (아이겐이 정할 것, 다음 회차 후보)
 
