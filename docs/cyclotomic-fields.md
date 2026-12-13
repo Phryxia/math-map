@@ -50,7 +50,17 @@ $x^n-1=\prod_{d\mid n}\Phi_d(x)$ 다. $x^4-1=(x-1)(x+1)(x^2+1)=\Phi_1\Phi_2\Phi_
 
 $\Phi_n$ 은 $\mathbb Q$ 위에서 기약이다[^1].
 
-증명의 요지. $\zeta$ 의 최소다항식을 $f$ 라 하고 $p\nmid n$ 인 소수 $p$ 를 잡는다. $\zeta^p$ 가 $f$ 의 근이 아니라고 하면 $\zeta$ 가 $g(x^p)$ 의 근인 다른 인수 $g$ 가 있고, 법 $p$ 로 내리면 $\bar g(x^p)=\bar g(x)^p$ 이므로 $\bar f$ 와 $\bar g$ 가 공통근을 가져 $x^n-1$ 이 법 $p$ 에서 중근을 갖는다. $x^n-1$ 은 도함수 $nx^{n-1}$ 과 서로소라 모순이다. 따라서 $\zeta^k$ 가 $\gcd(k,n)=1$ 인 모든 $k$ 에서 $f$ 의 근이다.
+증명의 요지. $\zeta$ 를 원시 $n$ 제곱근, $f$ 를 그 최소다항식이라 하자. $f$ 는 $x^n-1$ 을 나누므로 정수 계수 일계수 다항식 $h$ 로 $x^n-1=f\thinspace h$ 라 쓸 수 있다. $p\nmid n$ 인 소수 $p$ 에서 $\zeta^p$ 도 $f$ 의 근임을 보이면 된다.
+
+$\zeta^p$ 가 $f$ 의 근이 아니라고 하자. $\zeta^p$ 는 $x^n-1$ 의 근이므로 $h$ 의 근이다. 그러면 $\zeta$ 가 $h(x^p)$ 의 근이므로 $f$ 가 $h(x^p)$ 를 나눈다. 계수를 $p$ 로 나눈 나머지로 내린 다항식에 줄을 그어 쓰면, $\mathbb F_p$ 에서는 $a^p=a$ 이고 $(u+v)^p=u^p+v^p$ 이므로 다음이 성립한다.
+
+$$
+\bar h(x^p)=\bar h(x)^p
+$$
+
+따라서 $\bar f$ 가 $\bar h^p$ 를 나누고, $\bar f$ 와 $\bar h$ 가 공통근을 갖는다. 그 공통근은 $\bar f\thinspace\bar h=x^n-1$ 의 중근이다. 그런데 $x^n-1$ 의 도함수 $nx^{n-1}$ 은 $p\nmid n$ 이라 $\mathbb F_p$ 에서 $0$ 이 아니고, 그 유일한 근 $0$ 은 $x^n-1$ 의 근이 아니므로 중근이 없다. 모순이므로 $\zeta^p$ 는 $f$ 의 근이다.
+
+$\gcd(k,n)=1$ 인 $k$ 는 $n$ 을 나누지 않는 소수들의 곱이므로, 이 단계를 되풀이하면 $\zeta^k$ 가 모두 $f$ 의 근이다. 그래서 $f$ 는 $\Phi_n$ 의 근을 전부 가지며 $f=\Phi_n$ 이다.
 
 그래서 $\lbrack\mathbb Q(\zeta_n):\mathbb Q\rbrack=\varphi(n)$ 이고, $a\bmod n$ 을 $\sigma_a(\zeta_n)=\zeta_n^{a}$ 로 보내는 사상이 [Galois 이론](galois-theory.md)의 동형 $(\mathbb Z/n\mathbb Z)^{\times}\cong\mathrm{Gal}(\mathbb Q(\zeta_n)/\mathbb Q)$ 를 준다.
 
@@ -60,35 +70,41 @@ $\mathbb Q(\zeta_n)$ 의 정수환은 $\mathbb Z\lbrack\zeta_n\rbrack$ 이다. �
 
 ## 분해법칙
 
-$n=p^km$, $p\nmid m$ 이라 하고 $f$ 를 $p$ 의 $(\mathbb Z/m\mathbb Z)^{\times}$ 에서의 위수라 하면 $\mathbb Q(\zeta_n)$ 에서 분기 지수 $e$, 잉여 차수 $f$, 소 아이디얼 개수 $g$ 는
+소수 $p$ 가 $\mathbb Q(\zeta_n)$ 에서 쪼개지는 모양은 세 수로 적는다. 소 아이디얼 $g$ 개의 곱으로 갈라지고, 각 소 아이디얼이 $e$ 제곱으로 나타나며(분기 지수), 각 소 아이디얼의 잉여체가 $\mathbb F_{p^f}$ 이다(잉여 차수). 세 수는 $efg=\varphi(n)$ 을 만족한다.
+
+$n=p^km$, $p\nmid m$ 이라 하자. $p$ 를 $m$ 으로 나눈 나머지가 $(\mathbb Z/m\mathbb Z)^{\times}$ 에서 갖는 위수를 $\mathrm{ord_m}(p)$ 로 쓰면 세 수는 다음과 같다.
 
 $$
-e=\varphi(p^k),\qquad f=\mathrm{ord}\_m(p),\qquad g=\varphi(m)/f
+\begin{aligned}
+e&=\varphi(p^k)\cr
+f&=\mathrm{ord_m}(p)\cr
+g&=\varphi(m)/f
+\end{aligned}
 $$
 
-다. $p\nmid n$ 이면 분기하지 않고 Frobenius 원소가 $\sigma_p$ 이며, $p$ 가 완전분해하는 것은 $p\equiv1\pmod n$ 인 것과 동치다. 직관 절의 $n=5$ 에서 $q=19$ 는 $e=1$, $f=2$, $g=2$ 다.
+$p^k$ 부분은 완전분기로 $e$ 를 만들고, $m$ 부분은 직관 절의 인수분해처럼 $f$ 와 $g$ 를 만든다. $p\nmid n$ 이면 분기하지 않고 Frobenius 원소가 $\sigma_p$ 이며, $p$ 가 완전분해하는 것은 $p\equiv1\pmod n$ 인 것과 동치다. 직관 절의 $n=5$ 에서 $q=19$ 는 $k=0$, $m=5$ 이고 $19\equiv4$ 의 위수가 $2$ 라 $e=1$, $f=2$, $g=4/2=2$ 다. $q=5$ 는 $k=1$, $m=1$ 이라 $e=\varphi(5)=4$, $f=g=1$ 이다.
 
 ## 부분체
 
 - $\mathbb Q(\zeta_n+\zeta_n^{-1})$ 는 $\mathbb Q(\zeta_n)$ 의 최대 실부분체이고 $n\ge3$ 에서 차수가 $\varphi(n)/2$ 다.
-- 홀수 소수 $p$ 에서 $(\mathbb Z/p\mathbb Z)^{\times}$ 의 지수 $2$ 부분군이 하나뿐이므로 이차 부분체도 하나이고, 그것이 $p^{\ast}=(-1)^{(p-1)/2}p$ 에 대한 $\mathbb Q(\sqrt{p^{\ast}})$ 다. [Gauss 합](gauss-sums.md) $g$ 가 $g^2=p^{\ast}$ 를 만족해 $\sqrt{p^{\ast}}$ 를 $\zeta_p$ 의 다항식으로 준다. $p=5$ 이면 $\zeta_5+\zeta_5^{4}-\zeta_5^{2}-\zeta_5^{3}=\sqrt5$ 다.
+- 홀수 소수 $p$ 에서 $(\mathbb Z/p\mathbb Z)^{\times}$ 의 지수 $2$ 부분군이 하나뿐이므로 이차 부분체도 하나이고, 그것이 $p^{\ast}=(-1)^{(p-1)/2}p$ 에 대한 $\mathbb Q(\sqrt{p^{\ast}})$ 다. [Gauss 합](gauss-sums.md) $g$ 가 $g^2=p^{\ast}$ 를 만족해 $\sqrt{p^{\ast}}$ 를 $\zeta_p$ 의 다항식으로 준다. $p=5$ 이면 $p^{\ast}=5$ 이고, $5$ 를 법으로 제곱수인 $1,4$ 의 지수에 더하기, 제곱수가 아닌 $2,3$ 의 지수에 빼기를 붙인 합이 $\sqrt5$ 다.
 
 ## Kronecker–Weber 정리
 
 Kronecker–Weber 정리(Kronecker–Weber theorem)는 $\mathbb Q$ 의 유한 아벨 확대가 모두 어떤 $\mathbb Q(\zeta_n)$ 에 포함된다는 정리다[^2].
 
-$\mathbb Q(\sqrt d)$ 는 판별식을 $D$ 라 할 때 $\mathbb Q(\zeta\_{\vert D\vert})$ 에 포함된다. $\mathbb Q(\sqrt2)\subseteq\mathbb Q(\zeta_8)$ 은 $\zeta_8+\zeta_8^{-1}=\sqrt2$ 에서 보인다.
+$\mathbb Q(\sqrt d)$ 는 판별식을 $D$ 라 할 때 $\mathbb Q(\zeta_{\vert D\vert})$ 에 포함된다. $\mathbb Q(\sqrt2)\subseteq\mathbb Q(\zeta_8)$ 은 $\zeta_8+\zeta_8^{-1}=\sqrt2$ 에서 보인다.
 
 ## 정칙 소수와 Fermat 방정식
 
-Kummer 는 정칙 소수 $p$ 에서 $x^p+y^p=z^p$ 이 $xyz\ne0$ 인 정수해를 갖지 않음을 증명했고, $p$ 가 정칙인 것이 $p$ 가 [Bernoulli 수](bernoulli-numbers.md) $B_2,B_4,\dots,B\_{p-3}$ 의 분자를 하나도 나누지 않는 것과 동치임을 보였다.[^1] $37$ 은 $B\_{32}$ 의 분자를 나눈다. 류군의 $p$ 부분을 Galois 군의 지표로 가른 고유공간 가운데 어느 것이 $0$ 이 아닌지는 [Herbrand–Ribet 정리](herbrand-ribet.md)가 Bernoulli 수의 합동으로 정한다.
+Kummer 는 정칙 소수 $p$ 에서 $x^p+y^p=z^p$ 이 $xyz\ne0$ 인 정수해를 갖지 않음을 증명했고, $p$ 가 정칙인 것이 $p$ 가 [Bernoulli 수](bernoulli-numbers.md) $B_2,B_4,\dots,B_{p-3}$ 의 분자를 하나도 나누지 않는 것과 동치임을 보였다.[^1] $37$ 은 $B_{32}$ 의 분자를 나눈다. 류군의 $p$ 부분을 Galois 군의 지표로 가른 고유공간 가운데 어느 것이 $0$ 이 아닌지는 [Herbrand–Ribet 정리](herbrand-ribet.md)가 Bernoulli 수의 합동으로 정한다.
 
 # 활용
 
 - [이차 상호법칙](quadratic-reciprocity.md): 홀수 소수 $q$ 가 $\mathbb Q(\sqrt{p^{\ast}})$ 에서 분해되는지는 $\left(\frac{p^{\ast}}{q}\right)$ 로도, 분해법칙의 $q\bmod p$ 로도 정해지고, 두 판정이 같다는 것이 상호법칙이다.
 - [Chebotarev 밀도 정리](chebotarev.md): $\mathbb Q(\zeta_m)$ 에 적용하면 Frobenius 가 $p\bmod m$ 이므로 등차수열의 소수에 대한 Dirichlet 정리(Dirichlet's theorem on arithmetic progressions)가 된다.
 - [유체론](class-field-theory.md): Kronecker–Weber 정리가 $\mathbb Q$ 위의 유체론이고, 원분체가 $\mathbb Q$ 의 광선류체다.
-- [Iwasawa 주추측](iwasawa-main-conjecture.md): 원분 $\mathbb Z_p$ 확대 $\mathbb Q(\zeta\_{p^\infty})$ 의 류군의 증가를 $p$ 진 $L$ 함수로 기술한다.
+- [Iwasawa 주추측](iwasawa-main-conjecture.md): 원분 $\mathbb Z_p$ 확대 $\mathbb Q(\zeta_{p^\infty})$ 의 류군의 증가를 $p$ 진 $L$ 함수로 기술한다.
 - 정다각형의 작도: 정 $n$ 각형은 $\varphi(n)$ 이 $2$ 의 거듭제곱일 때만 컴퍼스와 직선자로 작도된다.
 
 [^1]: L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Graduate Texts in Mathematics 83, Springer, 1997, 2장, 5장, 6장.

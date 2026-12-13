@@ -12,15 +12,25 @@
 
 평균과 분산 두 수로 분포를 적어서 막혔으니, 밀도 $p(t,x)$ 전체를 따라간다. 간격 $\Delta$ 마다 두 단계를 거친다. 예측 단계에서는 $p$ 를 [Fokker–Planck 방정식](fokker-planck.md)으로 시간 $\Delta$ 만큼 흘린다. 갱신 단계에서는 [Bayes 정리](bayes.md)대로 측정의 가능도(likelihood)를 곱하고 전체 적분이 $1$ 이 되게 나눈다.
 
-위치가 $x$ 일 때 $\Delta z$ 의 밀도는 $\exp(-(\Delta z-x^2\Delta)^2/2\Delta)$ 에 비례한다. 지수를 펼치고 $x$ 와 무관한 인수를 빼면 곱할 것은 다음이다.
+위치가 $x$ 일 때 $\Delta z$ 는 평균 $x^2\Delta$, 분산 $\Delta$ 인 Gauss 분포를 따르므로, 그 밀도의 지수는 다음과 같이 펼쳐진다.
 
 $$
-\exp\Bigl(x^2\Delta z-\tfrac12x^4\Delta\Bigr)=1+x^2\Delta z+O(\Delta^{3/2})
+-\frac{(\Delta z-x^2\Delta)^2}{2\Delta}=-\frac{(\Delta z)^2}{2\Delta}+x^2\Delta z-\frac12x^4\Delta
 $$
 
-오른쪽 등식은 지수를 2차까지 펼치고 $(\Delta z)^2$ 을 $\Delta$ 로 바꾼 것이다. [Itô 적분](ito-integral.md)에서 Brown 운동의 증분의 제곱을 시간 증분으로 바꾸는 것과 같다.
+첫 항은 $x$ 와 무관하므로 정규화할 때 지워진다. 남은 두 항의 지수를 $y=x^2\Delta z-\tfrac12x^4\Delta$ 로 놓고 $e^y$ 를 2 차까지 펼친다. $y^2$ 에서 크기가 $\Delta$ 인 몫은 $x^4(\Delta z)^2$ 뿐이고, $(\Delta z)^2$ 을 $\Delta$ 로 바꾼다.
 
-곱한 뒤 나누는 값은 $\int(1+x^2\Delta z)\thinspace p\thinspace dx$ 이고 $p$ 에 따라 달라진다. 이 나누기를 빼고 정규화하지 않은 밀도 $q$ 를 따라가면 갱신은 $q\leftarrow q+x^2q\thinspace\Delta z$ 이고 $q$ 에 대해 선형이다. 확률이 필요할 때만 $q$ 를 그 적분으로 나눈다. $\Delta\to0$ 으로 보내면 예측과 갱신이 합쳐져 다음이 나온다.
+$$
+\begin{aligned}
+e^y&\approx 1+y+\frac12y^2\cr
+&\approx 1+x^2\Delta z-\frac12x^4\Delta+\frac12x^4\Delta\cr
+&=1+x^2\Delta z
+\end{aligned}
+$$
+
+버린 항은 $\Delta^{3/2}$ 이하의 크기다. $(\Delta z)^2$ 을 $\Delta$ 로 바꾼 것은 [Itô 적분](ito-integral.md)에서 Brown 운동의 증분의 제곱을 시간 증분으로 바꾸는 것과 같다.
+
+곱한 뒤 나누는 값은 $(1+x^2\Delta z)p$ 의 전체 적분이고 $p$ 에 따라 달라진다. 이 나누기를 빼고 정규화하지 않은 밀도 $q$ 를 따라가면 갱신은 $q\leftarrow q+x^2q\thinspace\Delta z$ 이고 $q$ 에 대해 선형이다. 확률이 필요할 때만 $q$ 를 그 적분으로 나눈다. $\Delta\to0$ 으로 보내면 예측과 갱신이 합쳐져 다음이 나온다.
 
 $$
 dq=\tfrac12\partial_x^2q\thinspace dt+x^2q\thinspace dz_t
@@ -35,7 +45,10 @@ $$
 상태 $X_t\in\mathbb R^d$ 와 누적 관측 $Z_t\in\mathbb R^m$ 이 다음 [확률미분방정식](stochastic-differential-equations.md)을 따른다.
 
 $$
-dX_t=a(X_t)\thinspace dt+b(X_t)\thinspace dB_t,\qquad dZ_t=h(X_t)\thinspace dt+dW_t
+\begin{aligned}
+dX_t&=a(X_t)\thinspace dt+b(X_t)\thinspace dB_t\cr
+dZ_t&=h(X_t)\thinspace dt+dW_t
+\end{aligned}
 $$
 
 $B$ 와 $W$ 는 서로 독립인 Brown 운동이고 $X_0$ 과도 독립이다. $\mathcal Z_t$ 를 $\lbrace Z_s:s\le t\rbrace$ 가 생성하는 $\sigma$-대수라 하고, 함수 $f$ 마다 다음을 둔다.
@@ -51,15 +64,21 @@ $\pi_t$ 를 **필터(filter)** 라 한다. 시각 $t$ 까지의 관측을 조건
 [Girsanov 정리](girsanov.md)로 다음 우도비를 쓰는 측도 $\tilde P$ 를 잡는다.
 
 $$
-\Lambda_t=\exp\Bigl(\int_0^th(X_s)\cdot dZ_s-\frac12\int_0^t\lvert h(X_s)\rvert^2ds\Bigr),\qquad \frac{dP}{d\tilde P}\Big\vert_{\mathcal F_t}=\Lambda_t
+\begin{aligned}
+\Lambda_t&=\exp\Bigl(\int_0^th(X_s)\cdot dZ_s-\frac12\int_0^t\lvert h(X_s)\rvert^2ds\Bigr)\cr
+\frac{dP}{d\tilde P}\Big\vert_{\mathcal F_t}&=\Lambda_t
+\end{aligned}
 $$
 
-$\tilde P$ 를 **참조측도(reference measure)** 라 한다. $\tilde P$ 아래에서 $Z$ 는 $X$ 와 독립인 Brown 운동이고 $X$ 의 분포는 $P$ 아래와 같다. $\Lambda_t$ 는 직관 절에서 간격마다 곱한 가능도 $\exp(h\Delta z-\tfrac12h^2\Delta)$ 를 전부 곱한 것의 연속시간판이다.
+$\tilde P$ 를 **참조측도(reference measure)** 라 한다. $\tilde P$ 아래에서 $Z$ 는 $X$ 와 독립인 Brown 운동이고 $X$ 의 분포는 $P$ 아래와 같다. 직관 절에서는 간격마다 가능도 $e^y$ 를 곱했다. $h=x^2$ 이면 $y=h\Delta z-\tfrac12h^2\Delta$ 이고, $\Lambda_t$ 는 이것을 모든 간격에 걸쳐 곱한 것의 연속시간판이다.
 
 **Kallianpur–Striebel 공식(Kallianpur–Striebel formula)** 은 필터를 참조측도 아래의 기댓값으로 적는다[^2].
 
 $$
-\pi_t(f)=\frac{\sigma_t(f)}{\sigma_t(1)},\qquad \sigma_t(f)=\tilde{\mathbb E}\lbrack f(X_t)\Lambda_t\mid\mathcal Z_t\rbrack
+\begin{aligned}
+\sigma_t(f)&=\tilde{\mathbb E}\lbrack f(X_t)\Lambda_t\mid\mathcal Z_t\rbrack\cr
+\pi_t(f)&=\frac{\sigma_t(f)}{\sigma_t(1)}
+\end{aligned}
 $$
 
 $\sigma_t$ 를 **정규화하지 않은 필터(unnormalized filter)** 라 한다. 직관 절의 $q$ 가 $\sigma_t$ 의 밀도다.
@@ -85,12 +104,19 @@ $dt$ 항은 Fokker–Planck 방정식이고 $dZ_t$ 항이 측정에 의한 갱�
 $\pi_t=\sigma_t/\sigma_t(1)$ 에 Itô 공식을 쓰면 필터 자신의 방정식이 나온다.
 
 $$
-d\pi_t(f)=\pi_t(Lf)\thinspace dt+\bigl(\pi_t(hf)-\pi_t(h)\pi_t(f)\bigr)\cdot\bigl(dZ_t-\pi_t(h)\thinspace dt\bigr)
+\begin{aligned}
+d\pi_t(f)&=\pi_t(Lf)\thinspace dt\cr
+&\quad+\bigl(\pi_t(hf)-\pi_t(h)\pi_t(f)\bigr)\cdot\bigl(dZ_t-\pi_t(h)\thinspace dt\bigr)
+\end{aligned}
 $$
 
 이 식을 **Kushner–Stratonovich 방정식(Kushner–Stratonovich equation)** 이라 한다. 둘째 항에 $\pi_t$ 의 곱이 있어 $\pi_t$ 에 대해 비선형이다. 직관 절에서 나누기를 넣은 갱신이 이 식이다.
 
-$I_t=Z_t-\int_0^t\pi_s(h)\thinspace ds$ 를 **혁신 과정(innovation process)** 이라 한다. 측정에서 예측된 몫을 뺀 나머지다.
+둘째 항의 괄호 $dZ_t-\pi_t(h)\thinspace dt$ 를 쌓은 다음 과정을 **혁신 과정(innovation process)** 이라 한다. 측정에서 예측된 몫을 뺀 나머지다.
+
+$$
+I_t=Z_t-\int_0^t\pi_s(h)\thinspace ds
+$$
 
 # 성질
 
@@ -120,7 +146,7 @@ $$
 a'(x)+a(x)^2=\alpha x^2+\beta x+\gamma
 $$
 
-$F'=a$ 인 $F$ 를 잡으면 $q(t,x)$ 는 $e^{F(x)}$ 와 Gauss 밀도의 곱이고, 그 Gauss 밀도의 평균과 분산이 유한 개의 [상미분방정식](ordinary-differential-equations.md)으로 정해진다[^3]. 이것을 **Beneš 필터(Beneš filter)** 라 한다. $a(x)=\tanh x$ 이면 좌변이 $1$ 이므로 조건이 성립한다.
+$F'=a$ 인 $F$ 를 잡으면 $q(t,x)$ 는 $e^{F(x)}$ 와 Gauss 밀도의 곱이고, 그 Gauss 밀도의 평균과 분산이 유한 개의 [상미분방정식](ordinary-differential-equations.md)으로 정해진다[^3]. 이것을 **Beneš 필터(Beneš filter)** 라 한다. $a(x)=\tanh x$ 이면 $a'=1-\tanh^2x$ 이므로 좌변이 $1-\tanh^2x+\tanh^2x=1$ 이고, $\alpha=\beta=0$, $\gamma=1$ 로 조건이 성립한다.
 
 ## 경로별 형태
 
@@ -135,7 +161,7 @@ $q$ 의 식에 Itô 공식을 쓰면 $e^{hZ_t}$ 의 증분이 $dZ_t$ 항을 지�
 # 활용
 
 - [입자 필터](particle-filter.md). Kallianpur–Striebel 공식의 분자를 $X$ 의 경로 표본 $N$ 개와 그 무게 $\Lambda_t$ 로 근사하고 분모로 나눈다. 무게가 몇 표본에 몰리면 다시 뽑는다. 이산 측정의 입자 필터는 이 근사를 측정 시각마다 한 것이다.
-- 분할 방법(splitting-up method). 격자 위의 $q$ 를 간격마다 Fokker–Planck 방정식으로 흘리고, 격자점마다 $\exp(h\Delta z-\tfrac12h^2\Delta)$ 를 곱한다. 직관 절의 두 단계를 그대로 수치 계산으로 옮긴 것이고 상태 차원이 낮을 때 쓴다.
+- 분할 방법(splitting-up method). 격자 위의 $q$ 를 간격마다 Fokker–Planck 방정식으로 흘리고, 격자점마다 Kallianpur–Striebel 공식 절의 간격 가능도 $e^y$ 를 곱한다. 직관 절의 두 단계를 그대로 수치 계산으로 옮긴 것이고 상태 차원이 낮을 때 쓴다.
 - 방위각만 재는 표적 추적(bearings-only tracking). 관측이 상대 위치의 각도라 $h$ 가 비선형이고 조건부 분포가 길쭉한 초승달 꼴이 된다. 확장 Kalman 필터가 발산하는 이 경우에 Zakai 방정식의 수치해나 입자 필터로 분포를 계산한다.
 - [은닉 Markov 모형](hidden-markov-model.md)의 전진 알고리즘은 상태가 유한집합이고 시간이 이산인 경우에 같은 계산을 한다. 정규화하지 않은 전진 확률에 전이행렬을 곱하고 관측 확률을 곱하는 것이 예측과 갱신이다.
 

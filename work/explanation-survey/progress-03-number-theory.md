@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 대기 중 (110/281, adeles 보강 남음)
+상태: 진행 중 (111/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 112 aks-primality-test.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -117,9 +117,11 @@
 | selberg-lemma | 지수 원어 |
 | e8-lattice | 문제 없음 |
 | algebraic-number-fields | 기약원·단원·소원 정의, 유일분해 정역 링크 |
-| adeles | 수정 안 함. 자리(place) 정의가 없어 다음에 보강 |
+| adeles | 자리 절을 새로 넣어 절댓값의 동치류, 아르키메데스와 비아르키메데스 자리, 완비화를 정의했다. 깨진 아래첨자를 없애고 긴 정의식과 분해식을 블록으로 뺐다 (12-14 보강) |
 | arakelov-geometry | 문제 없음 |
 | bianchi-modular-forms | 허수이차체 정의, 모듈러 형식·Gauss 정수 링크를 첫 등장으로 |
 | binary-quadratic-forms | 23 이 표현되지 않는 근거, Legendre 기호 정의, 유일분해 정역 링크 |
 
-14:13 아이겐 지시(1시간에 2개)로 멈춤. 다음 문서: adeles 의 자리 정의 보강, 그다음 위상순 111 cyclotomic-fields.
+| cyclotomic-fields | 기약성 증명을 h 로 인수분해해 단계별로 풀고 e, f, g 의 뜻을 먼저 적은 뒤 블록으로 나눴다. 직관 절 예로 분해법칙을 확인했다. 깨진 아래첨자를 없앴다 |
+
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 다음 문서: 위상순 112 aks-primality-test.
