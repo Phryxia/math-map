@@ -16,7 +16,13 @@ $$
 
 $x=1$ 이면 $1$, $x=2$ 이면 $3/4$, $x=3$ 이면 $2/3$ 이다. 내릴 확률은 $(x-1)/(2x)$ 이고 $x=1$ 에서 $0$ 이다. $4$ 에 닿은 판은 $1$ 원에서 한 번도 $0$ 원으로 내려가지 않았으므로 맞는 값이다.
 
-조건 아래의 걸음 확률은 원래 확률 $1/2$ 에 $h(y)/h(x)$ 를 곱한 것이다. 오를 확률과 내릴 확률을 더하면 $1$ 인데, $h(x)=\frac12h(x-1)+\frac12h(x+1)$ 이기 때문이다. 이 등식을 만족하는 $h$ 를 조화함수라 하고, 곱하는 연산을 h 변환이라 한다.
+조건 아래의 걸음 확률은 원래 확률 $1/2$ 에 $h(y)/h(x)$ 를 곱한 것이다. 오를 확률과 내릴 확률을 더하면 다음과 같다.
+
+$$
+\frac{\frac12h(x+1)+\frac12h(x-1)}{h(x)}=1
+$$
+
+분자가 $h(x)$ 와 같은 것은 첫 걸음으로 나누어 계산해도 $4$ 에 먼저 닿을 확률이 같기 때문이다. 이 등식, 곧 한 걸음 뒤의 평균이 지금 값과 같다는 등식을 만족하는 $h$ 를 조화함수라 하고, 걸음 확률에 $h$ 의 비를 곱하는 연산을 h 변환이라 한다.
 
 # 정의
 
@@ -42,7 +48,13 @@ $P^h$ 를 따르는 Markov 연쇄를 $P$ 의 **Doob h 변환** 이라 한다. �
 
 ## 확산의 h 변환
 
-$\mathbb R^d$ 의 열린 집합 $U$ 에서 [확률미분방정식](stochastic-differential-equations.md) $dX=dB+b(X)\thinspace dt$ 의 해를 보고, $X$ 가 $U$ 를 벗어나면 사라진다고 하자. 생성자는 $Lf=\frac12\Delta f+b\cdot\nabla f$ 다. $U$ 에서 양수이고 $Lh=0$ 인 $h$ 에 대해, 곱의 미분으로 다음이 나온다.
+$\mathbb R^d$ 의 열린 집합 $U$ 에서 [확률미분방정식](stochastic-differential-equations.md) $dX=dB+b(X)\thinspace dt$ 의 해를 보고, $X$ 가 $U$ 를 벗어나면 사라진다고 하자. 생성자는 $Lf=\frac12\Delta f+b\cdot\nabla f$ 다. 이산 경우의 $P^h f=\frac1hP(hf)$ 에 해당하는 것은 $\frac1hL(hf)$ 다. 곱의 미분으로 $\Delta(hf)=f\Delta h+2\nabla h\cdot\nabla f+h\Delta f$ 이므로 다음과 같다.
+
+$$
+L(hf)=f\thinspace Lh+h\thinspace Lf+\nabla h\cdot\nabla f
+$$
+
+$U$ 에서 양수이고 $Lh=0$ 인 $h$ 를 잡아 양변을 $h$ 로 나누면 첫 항이 사라진다.
 
 $$
 \frac1hL(hf)=Lf+\nabla\log h\cdot\nabla f
@@ -62,11 +74,17 @@ $A$ 를 연쇄가 사라지기 전에 집합 $F$ 에 닿는 사건이라 하고 
 
 ## 경로의 밀도
 
-처음 $n$ 걸음의 경로 $x_0,x_1,\dots,x_n$ 에 대해 곱이 이어서 소거되므로 다음이 성립한다.
+처음 $n$ 걸음의 경로 $x_0,x_1,\dots,x_n$ 의 확률은 걸음마다의 확률을 곱한 것이다. 각 걸음에 붙은 비 $h(x_k)/h(x_{k-1})$ 가 이웃끼리 분자와 분모로 소거된다.
 
 $$
-\Pr^h_{x_0}(X_1=x_1,\dots,X_n=x_n)=\Pr_{x_0}(X_1=x_1,\dots,X_n=x_n)\thinspace\frac{h(x_n)}{h(x_0)}
+\begin{aligned}
+\prod_{k=1}^nP^h(x_{k-1},x_k)
+&=\prod_{k=1}^nP(x_{k-1},x_k)\cdot\frac{h(x_1)}{h(x_0)}\cdots\frac{h(x_n)}{h(x_{n-1})}\cr
+&=\prod_{k=1}^nP(x_{k-1},x_k)\cdot\frac{h(x_n)}{h(x_0)}
+\end{aligned}
 $$
+
+곧 $P^h$ 아래 경로 확률은 원래 경로 확률에 끝점과 시작점의 비를 곱한 것이다. 직관 절에서 $1\to 2\to 3\to 4$ 의 확률은 원래 $1/8$ 이고, $h(4)/h(1)=4$ 를 곱해 $1/2$ 이다. 걸음 확률 $1\cdot\frac34\cdot\frac23=\frac12$ 와 같다.
 
 그래서 $n$ 걸음까지의 사건에서 $P^h$ 의 분포는 원래 분포에 밀도 $h(X_n)/h(X_0)$ 를 곱한 것이다. $h$ 가 조화함수이므로 $h(X_n)$ 은 원래 연쇄에서 [martingale](martingales.md)이다. 확산에서는 이 밀도가 표류 $\nabla\log h$ 를 더하는 [Girsanov 정리](girsanov.md)의 밀도와 같다.
 
@@ -82,7 +100,16 @@ $$
 
 ## 합성
 
-$g$ 가 $P^h$ 의 조화함수일 필요충분조건은 $gh$ 가 $P$ 의 조화함수인 것이고, 그때 $(P^h)^g=P^{gh}$ 다. 정의에 넣으면 $h$ 가 소거된다. 조건을 두 번 거는 것은 두 조화함수의 곱으로 한 번 거는 것과 같다.
+$g$ 가 $P^h$ 의 조화함수일 필요충분조건은 $gh$ 가 $P$ 의 조화함수인 것이고, 그때 $(P^h)^g=P^{gh}$ 다. 정의에 넣으면 비가 그대로 곱해진다.
+
+$$
+\begin{aligned}
+(P^h)^g(x,y)&=\frac{P(x,y)h(y)}{h(x)}\cdot\frac{g(y)}{g(x)}\cr
+&=\frac{P(x,y)\thinspace(gh)(y)}{(gh)(x)}
+\end{aligned}
+$$
+
+조화 조건도 같은 방식으로 $\sum_yP^h(x,y)g(y)=g(x)$ 의 양변에 $h(x)$ 를 곱하면 $\sum_yP(x,y)(gh)(y)=(gh)(x)$ 가 된다. 조건을 두 번 거는 것은 두 조화함수의 곱으로 한 번 거는 것과 같다.
 
 # 활용
 

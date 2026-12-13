@@ -8,17 +8,32 @@
 
 $x'(t)=\mu x(t)$ 의 해는 $x_0e^{\mu t}$ 다. 성장률 $\mu$ 가 시각마다 흔들리는 값이면 해는 무엇인가.
 
-성장률을 $\mu+\xi(t)$ 로 놓고 변수분리로 풀면 $\log x(t)=\log x_0+\mu t+\int_0^t\xi(s)\thinspace ds$ 다. 흔들림을 시각마다 독립이고 평균 $0$ 인 것으로 잡으면, 이 적분은 독립증분을 갖는 연속 과정이므로 Brown 운동 $B_t$ 다. 그러면 $\xi$ 는 $B$ 의 도함수인데 $B$ 의 경로는 어느 점에서도 미분가능하지 않다. $\xi(t)$ 라는 함수가 없으니 $(\mu+\xi)x$ 라는 식도 없다.
+성장률을 $\mu+\xi(t)$ 로 놓고 $x^\prime/x=\mu+\xi(t)$ 를 변수분리로 풀면 다음과 같다.
+
+$$
+\log x(t)=\log x_0+\mu t+\int_0^t\xi(s)\thinspace ds
+$$
+
+흔들림을 시각마다 독립이고 평균 $0$ 인 것으로 잡으면, 이 적분은 독립증분을 갖는 연속 과정이므로 Brown 운동 $B_t$ 다. 그러면 $\xi$ 는 $B$ 의 도함수인데 $B$ 의 경로는 어느 점에서도 미분가능하지 않다. $\xi(t)$ 라는 함수가 없으니 $(\mu+\xi)x$ 라는 식도 없다.
 
 $\xi$ 가 미분으로는 존재하지 않고 적분으로만 존재했으니, 방정식도 미분 대신 적분으로 쓴다. $x'=\mu x$ 를 $x(t)=x_0+\int_0^t\mu x(s)\thinspace ds$ 로 고치고 흔들림 항을 $\int_0^t\sigma x(s)\thinspace dB_s$ 로 적는다. $x(s)$ 가 시각 $s$ 까지의 $B$ 만으로 정해지면, 곧 $B$ 에 적합(adapted)하면 이 적분은 [Itô 적분](ito-integral.md)으로 정해진다.
 
-이 등식을 만족하는 과정을 찾는다. $\log X$ 에 Itô 공식(Itô formula)을 쓰면 $d\log X=(\mu-\sigma^2/2)\thinspace dt+\sigma\thinspace dB$ 이므로
+이 등식을 만족하는 과정 $X$ 를 찾는다. 미분형으로 $dX=\mu X\thinspace dt+\sigma X\thinspace dB$ 다. $\log X$ 에 Itô 공식(Itô formula)을 쓴다. 보통의 연쇄법칙에 이계도함수 항이 더 붙고, $(dB)^2=dt$ 이므로 $(dX)^2=\sigma^2X^2\thinspace dt$ 다.
+
+$$
+\begin{aligned}
+d\log X&=\frac{dX}{X}-\frac{(dX)^2}{2X^2}\cr
+&=\mu\thinspace dt+\sigma\thinspace dB-\frac{\sigma^2}{2}\thinspace dt
+\end{aligned}
+$$
+
+양변을 $0$ 부터 $t$ 까지 적분하고 지수를 취하면 해가 나온다.
 
 $$
 X_t=x_0\exp\Big(\big(\mu-\tfrac{\sigma^2}{2}\big)t+\sigma B_t\Big)
 $$
 
-이다. $\sigma=0$ 이면 $x_0e^{\mu t}$ 로 돌아간다. $-\sigma^2/2$ 는 $(dB)^2=dt$ 에서 나온 Itô 보정(Itô correction)이고, 고전적 변수분리로 풀면 나오지 않는다.
+$\sigma=0$ 이면 $x_0e^{\mu t}$ 로 돌아간다. $-\sigma^2/2$ 는 $(dB)^2=dt$ 에서 나온 Itô 보정(Itô correction)이고, 고전적 변수분리로 풀면 나오지 않는다. 예를 들어 연 성장률 $\mu=0.1$, 흔들림 $\sigma=0.2$ 이면 $\log X_t$ 는 해마다 평균 $0.1-0.02=0.08$ 씩 는다. 경로의 전형적인 성장률은 $8$ 퍼센트이고, 기댓값의 성장률 $10$ 퍼센트보다 낮다.
 
 # 정의
 
@@ -36,7 +51,7 @@ $a$ 를 **표류계수(drift coefficient)**, $b$ 를 **확산계수(diffusion co
 
 **강한 해(strong solution)** 는 확률공간과 Brown 운동 $B$ 가 먼저 주어진 상태에서 $(\mathcal F_t)$ 에 적합하고 위 등식을 만족하는 $X$ 다. 직관 절의 $X_t=x_0\exp((\mu-\sigma^2/2)t+\sigma B_t)$ 는 주어진 $B$ 의 함수로 적히므로 강한 해다.
 
-**약한 해(weak solution)** 는 확률공간, Brown 운동 $\tilde B$, 과정 $\tilde X$ 를 함께 구성해 등식을 만족시킨 것이다. $dX=\mathrm{sgn}(X)\thinspace dB$ 에서는 $\tilde X$ 를 먼저 Brown 운동으로 잡고 $\tilde B_t=\int_0^t\mathrm{sgn}(\tilde X_s)\thinspace d\tilde X_s$ 로 두면 $\tilde B$ 가 Brown 운동이고 $d\tilde X=\mathrm{sgn}(\tilde X)\thinspace d\tilde B$ 다.
+**약한 해(weak solution)** 는 확률공간, Brown 운동 $\tilde B$, 과정 $\tilde X$ 를 함께 구성해 등식을 만족시킨 것이다. $dX=\mathrm{sgn}(X)\thinspace dB$ 에서는 $\tilde X$ 를 먼저 Brown 운동으로 잡고 $\tilde B_t=\int_0^t\mathrm{sgn}(\tilde X_s)\thinspace d\tilde X_s$ 로 두면 $\tilde B$ 가 Brown 운동이고 $d\tilde X=\mathrm{sgn}(\tilde X)\thinspace d\tilde B$ 다. $\tilde B$ 가 Brown 운동인 것은 연속 마팅게일이고 $\mathrm{sgn}^2=1$ 이어서 이차 변동이 $t$ 이기 때문이다(Lévy 판정법). 두 번째 식은 $\mathrm{sgn}^2=1$ 이므로 $\mathrm{sgn}(\tilde X)\thinspace d\tilde B=\mathrm{sgn}(\tilde X)^2\thinspace d\tilde X=d\tilde X$ 에서 나온다.
 
 ## 생성작용소
 
@@ -60,7 +75,28 @@ $$
 
 를 만족하며 $\mathbb E\lbrack X_0^2\rbrack\lt\infty$ 이면 강한 해가 존재하고 경로마다 유일하다.
 
-증명은 [축약사상 고정점 정리](banach-fixed-point.md)의 Picard 반복(Picard iteration)이다. $X^{(n+1)}$ 을 $X^{(n)}$ 을 계수에 넣어 적분한 것으로 정의하고 $\mathbb E\lbrack \sup\_{s\le t}\vert X^{(n+1)}\_s-X^{(n)}\_s\vert^2\rbrack$ 을 재면, Itô 등거리(Itô isometry)와 Doob 최대부등식(Doob's maximal inequality)이 확률적분 항을 $\int_0^t\mathbb E\lbrack\vert X^{(n)}\_s-X^{(n-1)}\_s\vert^2\rbrack ds$ 로 바꾼다. Lipschitz 상수가 붙은 이 적분 부등식에 [Grönwall 부등식](gronwall-inequality.md)을 쓰면 수렴이 나온다. 선형 증가 조건(linear growth condition)은 해가 유한 시간에 발산하지 않게 한다.
+증명은 [축약사상 고정점 정리](banach-fixed-point.md)의 Picard 반복(Picard iteration)이다. 이전 근사 $X^{(n)}$ 을 계수에 넣어 적분한 것을 다음 근사로 정의한다.
+
+$$
+\begin{aligned}
+X_t^{(n+1)}=X_0&+\int_0^ta\bigl(s,X_s^{(n)}\bigr)\thinspace ds\cr
+&+\int_0^tb\bigl(s,X_s^{(n)}\bigr)\thinspace dB_s
+\end{aligned}
+$$
+
+이웃한 두 근사의 차이를 시각 $t$ 까지의 최대 제곱 거리의 평균으로 잰다.
+
+$$
+\Delta_n(t)=\mathbb E\Bigl\lbrack\sup_{s\le t}\bigl\vert X_s^{(n+1)}-X_s^{(n)}\bigr\vert^2\Bigr\rbrack
+$$
+
+확률적분 항의 최댓값은 Doob 최대부등식(Doob's maximal inequality)으로 끝점의 값으로 바꾸고, 그 제곱 평균은 Itô 등거리(Itô isometry)로 보통 적분으로 바꾼다. Lipschitz 상수 $K$ 가 계수의 차를 근사의 차로 누르므로, 상수 $C$ 에 대해 다음 부등식이 나온다.
+
+$$
+\Delta_n(t)\le C\int_0^t\Delta_{n-1}(s)\thinspace ds
+$$
+
+이것을 되풀이하면 $\Delta_n(t)\le\Delta_0(T)(Ct)^n/n!$ 이고, 합이 유한하므로 근사가 수렴한다. 같은 꼴의 부등식에 [Grönwall 부등식](gronwall-inequality.md)을 쓰면 두 해의 차가 $0$ 이어서 유일성도 나온다. 선형 증가 조건(linear growth condition)은 해가 유한 시간에 발산하지 않게 한다.
 
 Lipschitz 조건이 깨지면 유일성도 깨진다. $dX=3X^{2/3}\thinspace dt$ 는 $X_0=0$ 에서 $X_t=0$ 과 $X_t=t^3$ 을 모두 해로 갖는다. 확산계수가 있으면 더 약한 조건으로도 유일성이 나와, $b$ 가 균등타원형(uniformly elliptic)이고 유계일 때는 $a,b$ 가 유계 가측이기만 하면 약한 해가 유일하다[^2].
 
@@ -98,7 +134,13 @@ $$
 \partial_tp=-\partial_x\big(a(x)p\big)+\tfrac12\partial_x^2\big(b(x)^2p\big)
 $$
 
-좌변의 $p$ 는 결정론적 함수이므로, 경로의 무작위성을 포기하면 SDE 하나가 편미분방정식 하나로 바뀐다. $\partial_tp=0$ 인 해가 정상분포(stationary distribution)다. $a=-V'$ 이고 $b$ 가 상수 $\sqrt{2\varepsilon}$ 이면 정상분포는 $p\propto e^{-V(x)/\varepsilon}$ 이다.
+좌변의 $p$ 는 결정론적 함수이므로, 경로의 무작위성을 포기하면 SDE 하나가 편미분방정식 하나로 바뀐다. $\partial_tp=0$ 인 해가 정상분포(stationary distribution)다. $a=-V'$ 이고 $b$ 가 상수 $\sqrt{2\varepsilon}$ 이면, 우변이 $\partial_x(V^\prime p+\varepsilon\partial_xp)$ 이므로 괄호가 $0$ 인 $p$ 가 정상분포다.
+
+$$
+V^\prime p+\varepsilon\thinspace\partial_xp=0
+\quad\Longrightarrow\quad
+p\propto e^{-V(x)/\varepsilon}
+$$
 
 ## 대표적인 해
 
@@ -106,14 +148,21 @@ $$
 |---|---|
 | $dX=\mu\thinspace dt+\sigma\thinspace dB$ | $X_0+\mu t+\sigma B_t$ |
 | $dS=\mu S\thinspace dt+\sigma S\thinspace dB$ | $S_0\exp((\mu-\sigma^2/2)t+\sigma B_t)$ |
-| $dX=-\theta X\thinspace dt+\sigma\thinspace dB$ | [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md), 정상분포 $N(0,\sigma^2/2\theta)$ |
+| $dX=-\theta X\thinspace dt+\sigma\thinspace dB$ | [Ornstein–Uhlenbeck 과정](ornstein-uhlenbeck-process.md), 정상분포 $N\bigl(0,\sigma^2/(2\theta)\bigr)$ |
 | $dX=-V'(X)\thinspace dt+\sqrt{2\varepsilon}\thinspace dB$ | 정상분포 $\propto e^{-V/\varepsilon}$ |
 
 넷째 줄이 [Langevin 방정식](langevin-dynamics.md)(Langevin equation)이다. $\varepsilon\to 0$ 에서 정상분포가 $V$ 의 최솟값에 집중한다.
 
 ## Euler–Maruyama 이산화
 
-Euler–Maruyama 법(Euler–Maruyama method)은 보폭 $h=T/N$, $t_k=kh$ 에 대해 적분 등식의 각 항을 왼쪽 끝점으로 근사한다. 증분 $B\_{t\_{k+1}}-B\_{t\_k}$ 는 분산이 $h$ 인 독립 Gauss 난수다.
+Euler–Maruyama 법(Euler–Maruyama method)은 보폭 $h=T/N$, $t_k=kh$ 에 대해 적분 등식의 각 항을 왼쪽 끝점으로 근사한다. 한 걸음의 갱신은 다음과 같다. 증분 $B_{t_{k+1}}-B_{t_k}$ 는 분산이 $h$ 인 독립 Gauss 난수이므로 코드에서 $\sqrt h$ 에 표준정규 난수를 곱해 만든다.
+
+$$
+\begin{aligned}
+\hat X_{k+1}=\hat X_k&+a(t_k,\hat X_k)\thinspace h\cr
+&+b(t_k,\hat X_k)\bigl(B_{t_{k+1}}-B_{t_k}\bigr)
+\end{aligned}
+$$
 
 ```javascript
 function eulerMaruyama(a, b, x0, h, N, gauss) {
@@ -128,13 +177,16 @@ function eulerMaruyama(a, b, x0, h, N, gauss) {
 }
 ```
 
-Lipschitz 조건에서 강수렴 차수(strong order)는 $1/2$ 이고 약수렴 차수(weak order)는 $1$ 이다.
+Lipschitz 조건에서 강수렴 차수(strong order)는 $1/2$ 이고 약수렴 차수(weak order)는 $1$ 이다. 강수렴은 경로 하나하나의 오차를, 약수렴은 기댓값의 오차를 잰다.
 
 $$
-\big(\mathbb E\lbrack\vert X_T-\hat X_N\vert^2\rbrack\big)^{1/2}\le Ch^{1/2},\qquad \big\vert\mathbb E\lbrack f(X_T)\rbrack-\mathbb E\lbrack f(\hat X_N)\rbrack\big\vert\le Ch
+\begin{aligned}
+\big(\mathbb E\lbrack\vert X_T-\hat X_N\vert^2\rbrack\big)^{1/2}&\le Ch^{1/2}\cr
+\big\vert\mathbb E\lbrack f(X_T)\rbrack-\mathbb E\lbrack f(\hat X_N)\rbrack\big\vert&\le Ch
+\end{aligned}
 $$
 
-확률적분의 Taylor 전개에 $\int\int dB\thinspace dB$ 항이 남으므로 강수렴 차수가 결정론적 Euler 법의 $1$ 보다 낮다. 이 항을 명시적으로 넣은 Milstein 법(Milstein method)은 강수렴 차수가 $1$ 이다.
+보폭을 $100$ 분의 $1$ 로 줄이면 경로 오차는 $10$ 분의 $1$, 기댓값 오차는 $100$ 분의 $1$ 로 준다. 확률적분의 Taylor 전개에 $\int\int dB\thinspace dB$ 항이 남으므로 강수렴 차수가 결정론적 Euler 법의 $1$ 보다 낮다. 이 항을 명시적으로 넣은 Milstein 법(Milstein method)은 강수렴 차수가 $1$ 이다.
 
 # 활용
 

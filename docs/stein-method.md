@@ -8,13 +8,43 @@
 
 동전 $n$ 개를 던져 앞면에 $+1$, 뒷면에 $-1$ 을 주고 $W=(\xi_1+\cdots+\xi_n)/\sqrt n$ 이라 한다. 중심극한정리는 $W$ 가 $Z\sim N(0,1)$ 로 분포수렴한다고 하지만, $n=100$ 에서 얼마나 가까운지는 말하지 않는다. [특성함수](characteristic-functions.md)(characteristic function)를 쓰면 가까움이 [Fourier 변환](fourier-transform.md) 쪽에서 나오고, 분포 쪽으로 옮기는 데 다시 계산이 필요하다.
 
-[정규분포](normal-distribution.md)의 밀도 $\varphi$ 는 $\varphi^\prime(z)=-z\varphi(z)$ 를 만족한다. 부분적분하면 매끄러운 $f$ 마다 $\mathbb E\lbrack Zf(Z)\rbrack=\mathbb E\lbrack f^\prime(Z)\rbrack$ 이다. $W$ 에서 이 두 기댓값의 차를 계산한다. $W^{(i)}=W-\xi_i/\sqrt n$ 은 $\xi_i$ 와 독립이고 $\mathbb E\xi_i=0$ 이므로
+[정규분포](normal-distribution.md)의 밀도 $\varphi$ 는 $\varphi^\prime(z)=-z\varphi(z)$ 를 만족한다. 부분적분하면 매끄러운 $f$ 마다 다음이 성립한다.
 
 $$
-\mathbb E\lbrack Wf(W)\rbrack=\frac{1}{\sqrt n}\sum_{i=1}^n\mathbb E\bigl\lbrack\xi_i\bigl(f(W)-f(W^{(i)})\bigr)\bigr\rbrack
+\begin{aligned}
+\mathbb E\lbrack Zf(Z)\rbrack
+&=\int f(z)\thinspace z\varphi(z)\thinspace dz\cr
+&=-\int f(z)\varphi^\prime(z)\thinspace dz\cr
+&=\int f^\prime(z)\varphi(z)\thinspace dz=\mathbb E\lbrack f^\prime(Z)\rbrack
+\end{aligned}
 $$
 
-이다. $f(W)-f(W^{(i)})$ 를 Taylor 전개하면 첫 항이 $\tfrac{1}{\sqrt n}\xi_if^\prime(W^{(i)})$ 이고, $\xi_i^2=1$ 이므로 합의 주항이 $\tfrac1n\sum_i\mathbb E f^\prime(W^{(i)})$ 다. 이것과 $\mathbb E f^\prime(W)$ 의 차, 그리고 Taylor 나머지는 각각 $\Vert f^{\prime\prime}\Vert\_\infty/\sqrt n$ 규모다. 그래서 $\vert\mathbb E\lbrack f^\prime(W)-Wf(W)\rbrack\vert$ 가 $\Vert f^{\prime\prime}\Vert\_\infty/\sqrt n$ 규모이고, 남은 일은 이 차로 분포의 거리를 누르는 것이다.
+$W$ 에서는 두 기댓값이 얼마나 다른지 계산한다. $\xi_i$ 하나를 뺀 합 $W^{(i)}=W-\xi_i/\sqrt n$ 은 $\xi_i$ 와 독립이고 $\mathbb E\xi_i=0$ 이므로 $\mathbb E\lbrack\xi_if(W^{(i)})\rbrack=0$ 이다. 이 $0$ 을 빼 넣으면 다음과 같다.
+
+$$
+\begin{aligned}
+\mathbb E\lbrack Wf(W)\rbrack
+&=\frac{1}{\sqrt n}\sum_{i=1}^n\mathbb E\lbrack\xi_if(W)\rbrack\cr
+&=\frac{1}{\sqrt n}\sum_{i=1}^n\mathbb E\bigl\lbrack\xi_i\bigl(f(W)-f(W^{(i)})\bigr)\bigr\rbrack
+\end{aligned}
+$$
+
+$W$ 와 $W^{(i)}$ 는 $\xi_i/\sqrt n$ 만큼 다르므로, 괄호를 Taylor 전개하면 일차항과 나머지 $R_i$ 로 나뉜다. 여기서 $\Vert f^{\prime\prime}\Vert_\infty$ 는 $\vert f^{\prime\prime}\vert$ 의 상한이다.
+
+$$
+\begin{aligned}
+f(W)-f(W^{(i)})&=\frac{\xi_i}{\sqrt n}f^\prime(W^{(i)})+R_i\cr
+\vert R_i\vert&\le\frac{\Vert f^{\prime\prime}\Vert_\infty}{2n}
+\end{aligned}
+$$
+
+$\xi_i^2=1$ 이므로 일차항의 합은 $\tfrac1n\sum_i\mathbb E f^\prime(W^{(i)})$ 다. 이것은 $f^\prime$ 의 값 $n$ 개를 평균한 것이고, 각각이 $\mathbb E f^\prime(W)$ 와 $\Vert f^{\prime\prime}\Vert_\infty/\sqrt n$ 이하로 다르다. 나머지 $R_i$ 들은 $\sqrt n$ 으로 나눠 $n$ 개를 더하므로 합이 $\Vert f^{\prime\prime}\Vert_\infty/(2\sqrt n)$ 이하다. 두 몫을 더하면 다음을 얻는다.
+
+$$
+\bigl\vert\mathbb E\lbrack f^\prime(W)-Wf(W)\rbrack\bigr\vert\le\frac{3\Vert f^{\prime\prime}\Vert_\infty}{2\sqrt n}
+$$
+
+$W$ 는 정규분포의 항등식을 $1/\sqrt n$ 규모로만 어긴다. 남은 일은 이 어긋남으로 분포의 거리를 누르는 것이다.
 
 # 정의
 
@@ -32,23 +62,32 @@ $$
 f^\prime(w)-wf(w)=h(w)-\mathbb Eh(Z)
 $$
 
-$h$ 가 Lipschitz 이면 유계인 해는 하나이고 다음과 같다.
+$h$ 가 Lipschitz 이면 유계인 해는 하나이고 다음과 같다. 왼쪽 변에 $e^{-w^2/2}$ 를 곱하면 $\bigl(e^{-w^2/2}f(w)\bigr)^\prime$ 이 되므로, 양변을 적분해 얻는 식이다.
 
 $$
-f_h(w)=e^{w^2/2}\int_{-\infty}^{w}\bigl(h(x)-\mathbb Eh(Z)\bigr)e^{-x^2/2}\thinspace dx
+\begin{aligned}
+f_h(w)&=e^{w^2/2}\int_{-\infty}^{w}k(x)\thinspace e^{-x^2/2}\thinspace dx\cr
+k(x)&=h(x)-\mathbb Eh(Z)
+\end{aligned}
 $$
 
-$w$ 에 $W$ 를 넣고 기댓값을 취하면 $\mathbb Eh(W)-\mathbb Eh(Z)=\mathbb E\lbrack f_h^\prime(W)-Wf_h(W)\rbrack$ 다. 분포의 차가 직관 절에서 계산한 양으로 바뀐다. $h(w)=w$ 이면 $\mathbb Eh(Z)=0$ 이고 $f_h=-1$ 이며, 양변이 $\mathbb EW$ 로 같다.
+$w$ 에 $W$ 를 넣고 기댓값을 취하면 다음과 같다. 분포의 차가 직관 절에서 계산한 양으로 바뀐다.
+
+$$
+\mathbb Eh(W)-\mathbb Eh(Z)=\mathbb E\lbrack f_h^\prime(W)-Wf_h(W)\rbrack
+$$
+
+$h(w)=w$ 이면 $\mathbb Eh(Z)=0$ 이고 $f_h=-1$ 이며, 양변이 $\mathbb EW$ 로 같다.
 
 ## Wasserstein 거리
 
 $1$-Lipschitz 함수 전체를 $\mathcal H$ 라 할 때 다음을 **Wasserstein 거리(Wasserstein distance)** 라 한다.
 
 $$
-d\_W(W,Z)=\sup_{h\in\mathcal H}\bigl\vert\mathbb Eh(W)-\mathbb Eh(Z)\bigr\vert
+d_{\mathrm W}(W,Z)=\sup_{h\in\mathcal H}\bigl\vert\mathbb Eh(W)-\mathbb Eh(Z)\bigr\vert
 $$
 
-$n=1$ 이면 $W=\pm 1$ 이다. $h(w)=\vert w\vert$ 는 $1$-Lipschitz 이고 $\mathbb E\vert W\vert=1$, $\mathbb E\vert Z\vert=\sqrt{2/\pi}\approx 0.80$ 이므로 $d\_W(W,Z)\ge 0.20$ 이다.
+$n=1$ 이면 $W=\pm 1$ 이다. $h(w)=\vert w\vert$ 는 $1$-Lipschitz 이고 $\mathbb E\vert W\vert=1$, $\mathbb E\vert Z\vert=\sqrt{2/\pi}\approx 0.80$ 이므로 거리가 $0.20$ 이상이다.
 
 # 성질
 
@@ -63,30 +102,44 @@ $n=1$ 이면 $W=\pm 1$ 이다. $h(w)=\vert w\vert$ 는 $1$-Lipschitz 이고 $\ma
 $h$ 가 Lipschitz 이면 Stein 방정식의 해가 다음을 만족한다[^2].
 
 $$
-\Vert f_h\Vert\_\infty\le 2\Vert h^\prime\Vert\_\infty,\qquad\Vert f_h^\prime\Vert\_\infty\le\sqrt{2/\pi}\thinspace\Vert h^\prime\Vert\_\infty,\qquad\Vert f_h^{\prime\prime}\Vert\_\infty\le 2\Vert h^\prime\Vert\_\infty
+\begin{aligned}
+\Vert f_h\Vert_\infty&\le 2\Vert h^\prime\Vert_\infty\cr
+\Vert f_h^\prime\Vert_\infty&\le\sqrt{2/\pi}\thinspace\Vert h^\prime\Vert_\infty\cr
+\Vert f_h^{\prime\prime}\Vert_\infty&\le 2\Vert h^\prime\Vert_\infty
+\end{aligned}
 $$
 
-증명은 위 적분 표현을 직접 추정하는 것이다. 정규밀도의 꼬리 $w\gt 0$ 에서 $\int_w^\infty e^{-x^2/2}dx\le e^{-w^2/2}/w$ 가 $e^{w^2/2}$ 의 증가를 상쇄한다.
+해와 그 도함수는 $h$ 의 기울기의 상수배를 넘지 않는다. 증명은 위 적분 표현을 직접 추정하는 것이다. 적분 표현의 앞에 붙은 $e^{w^2/2}$ 는 $w$ 가 커지면 빠르게 커지지만, 정규밀도의 꼬리가 그만큼 빨리 줄어 상쇄한다. $w\gt 0$ 에서는 다음 부등식이 그 상쇄를 정량으로 준다.
+
+$$
+\int_w^\infty e^{-x^2/2}\thinspace dx\le\frac{e^{-w^2/2}}{w}
+$$
 
 ## 독립합의 수렴 속도
 
 $\xi_1,\dots,\xi_n$ 이 독립이고 평균 $0$, 분산 $1$, 3 차 절대적률이 $\rho$ 이하이면, $W=\sum_i\xi_i/\sqrt n$ 과 $n$ 에 무관한 절대상수 $C$ 에 대해 다음이 성립한다[^2].
 
 $$
-d\_W(W,Z)\le\frac{C\rho}{\sqrt n}
+d_{\mathrm W}(W,Z)\le\frac{C\rho}{\sqrt n}
 $$
 
-증명의 요지는 직관 절의 계산에 해의 유계성을 넣는 것이다. $\Vert f_h^{\prime\prime}\Vert\_\infty\le 2$ 가 Taylor 나머지와 $\mathbb Ef^\prime(W^{(i)})$ 와 $\mathbb Ef^\prime(W)$ 의 차를 함께 누른다. 누적분포함수의 차로 재는 Kolmogorov 거리(Kolmogorov distance)에서는 $h$ 가 지시함수라 매끄럽지 않으므로 더 섬세한 계산이 필요하고, 그 결과가 Berry–Esseen 부등식(Berry–Esseen inequality)과 같은 차수다.
+증명의 요지는 직관 절의 계산에 해의 유계성을 넣는 것이다. $h$ 가 $1$-Lipschitz 이면 $\Vert f_h^{\prime\prime}\Vert_\infty\le 2$ 이므로, 직관 절의 마지막 부등식에서 동전 합의 거리가 $3/\sqrt n$ 이하로 나온다. $n=100$ 이면 $0.3$ 이하다. 이 분포의 실제 거리를 누적분포함수의 차의 적분으로 계산하면 약 $0.05$ 이므로, 상수는 넉넉하지만 $1/\sqrt n$ 이라는 차수가 맞다. 누적분포함수의 차로 재는 Kolmogorov 거리(Kolmogorov distance)에서는 $h$ 가 지시함수라 매끄럽지 않으므로 더 섬세한 계산이 필요하고, 그 결과가 Berry–Esseen 부등식(Berry–Esseen inequality)과 같은 차수다.
 
 ## 교환가능한 쌍
 
 순서를 바꿔도 결합분포가 같은 확률변수 쌍 $(W,W^\prime)$ 를 **교환가능한 쌍(exchangeable pair)** 이라 한다. $\mathbb EW^2=1$ 이고 어떤 $0\lt\lambda\lt 1$ 에 대해 $\mathbb E\lbrack W^\prime-W\mid W\rbrack=-\lambda W$ 이면, 다음 꼴의 상한이 성립한다.
 
 $$
-d\_W(W,Z)\le\sqrt{\frac2\pi}\thinspace\mathbb E\Bigl\vert 1-\frac{1}{2\lambda}\mathbb E\lbrack(W^\prime-W)^2\mid W\rbrack\Bigr\vert+\frac{1}{3\lambda}\mathbb E\vert W^\prime-W\vert^3
+\begin{aligned}
+d_{\mathrm W}(W,Z)
+&\le\sqrt{\frac2\pi}\thinspace\mathbb E\Bigl\vert 1-\frac{1}{2\lambda}\mathbb E\lbrack(W^\prime-W)^2\mid W\rbrack\Bigr\vert\cr
+&\quad+\frac{1}{3\lambda}\mathbb E\vert W^\prime-W\vert^3
+\end{aligned}
 $$
 
-동전 합에서는 무작위로 고른 $\xi_i$ 하나를 새로 던진 값으로 바꾼 것이 $W^\prime$ 이고 $\lambda=1/n$ 이다. 독립이 없는 합에서도 $W$ 를 조금 바꾼 $W^\prime$ 을 만들어 이 상한을 쓴다. 무작위 순열의 고정점 수나 그래프의 부분그래프 수처럼 항들이 서로 의존하는 합이 그 예다.
+첫 항은 한 걸음의 제곱 크기가 $W$ 에 따라 얼마나 흔들리는지를 재고, 둘째 항은 한 걸음이 얼마나 큰지를 잰다. 둘 다 작으면 $W$ 는 정규분포에 가깝다.
+
+동전 합에서는 무작위로 고른 $\xi_i$ 하나를 새로 던진 값으로 바꾼 것이 $W^\prime$ 이다. $\xi_i$ 를 고를 확률이 $1/n$ 이고, 바꾸면 평균이 $0$ 이 되어 $W$ 에서 평균 $\xi_i/\sqrt n$ 이 빠진다. $i$ 에 대해 평균하면 $\mathbb E\lbrack W^\prime-W\mid W\rbrack=-W/n$ 이므로 $\lambda=1/n$ 이다. 독립이 없는 합에서도 $W$ 를 조금 바꾼 $W^\prime$ 을 만들어 이 상한을 쓴다. 무작위 순열의 고정점 수나 그래프의 부분그래프 수처럼 항들이 서로 의존하는 합이 그 예다.
 
 # 활용
 

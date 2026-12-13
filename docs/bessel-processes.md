@@ -12,16 +12,32 @@ $$
 dZ_t=2\sum_{i=1}^dW_t^i\thinspace dW_t^i+d\thinspace dt
 $$
 
-성분마다 $d((W^i)^2)=2W^i\thinspace dW^i+dt$ 이고, $dt$ 가 $d$ 번 더해진다. 첫 항을 $2R\thinspace d\beta$ 로 쓰면 $\beta_t=\sum_i\int_0^t(W_s^i/R_s)\thinspace dW_s^i$ 다. $\beta$ 의 2차변동은 $\int_0^t\sum_i(W_s^i)^2/R_s^2\thinspace ds=t$ 이므로 $\beta$ 는 1차원 Brown 운동이다. 그래서 $Z$ 는 $W$ 의 방향 없이 다음 식만으로 움직인다.
+성분마다 $d((W^i)^2)=2W^i\thinspace dW^i+dt$ 이고, $dt$ 가 $d$ 번 더해진다. 첫 항의 합은 성분 $d$ 개가 섞인 잡음이지만, 거리 $R$ 로 나누면 단위벡터 $W/R$ 방향의 잡음 하나로 묶인다. 그 잡음을 $\beta$ 로 둔다.
+
+$$
+\beta_t=\sum_{i=1}^d\int_0^t\frac{W_s^i}{R_s}\thinspace dW_s^i
+$$
+
+그러면 첫 항이 $2R\thinspace d\beta$ 다. $\beta$ 의 2차변동은 계수의 제곱합을 적분한 것이고, 계수가 단위벡터의 성분이라 제곱합이 $1$ 이다.
+
+$$
+\langle\beta\rangle_t=\int_0^t\sum_{i=1}^d\frac{(W_s^i)^2}{R_s^2}\thinspace ds=t
+$$
+
+연속 마팅게일의 2차변동이 $t$ 이므로 Lévy 판정법으로 $\beta$ 는 1차원 Brown 운동이다. 그래서 $Z$ 는 $W$ 의 방향 없이 다음 식만으로 움직인다.
 
 $$
 dZ_t=2\sqrt{Z_t}\thinspace d\beta_t+d\thinspace dt
 $$
 
-거리 $R=\sqrt Z$ 에 다시 Itô 공식을 쓰면 $d\langle Z\rangle=4Z\thinspace dt$ 에서 다음이 나온다.
+거리 $R=\sqrt Z$ 에 다시 Itô 공식을 쓴다. $\sqrt z$ 의 일계도함수는 $1/(2\sqrt z)$, 이계도함수는 $-1/(4z^{3/2})$ 이고, 위 식에서 $(dZ)^2=4Z\thinspace dt$ 다.
 
 $$
-dR_t=d\beta_t+\frac{d-1}{2R_t}\thinspace dt
+\begin{aligned}
+dR_t&=\frac{dZ_t}{2\sqrt{Z_t}}-\frac{(dZ_t)^2}{8Z_t^{3/2}}\cr
+&=d\beta_t+\frac{d}{2R_t}\thinspace dt-\frac{1}{2R_t}\thinspace dt\cr
+&=d\beta_t+\frac{d-1}{2R_t}\thinspace dt
+\end{aligned}
 $$
 
 $R$ 은 1차원 Brown 운동에 표류 $(d-1)/(2R)$ 를 더한 것이다. 표류는 바깥쪽을 향하고 원점에 가까울수록 커서 점을 원점에서 밀어낸다. 차원이 클수록 미는 힘이 세다. $d=1$ 이면 표류가 사라지는데, 이때 $R=\lvert W\rvert$ 는 원점에서 튕기므로 그 자리에 [국소 시간](local-time.md) 항이 남는다.
@@ -62,13 +78,26 @@ $$
 s(r)=\begin{cases}r^{2-\delta}, & \delta\ne 2\cr \log r, & \delta=2\end{cases}
 $$
 
-$s^\prime(r)\frac{\delta-1}{2r}+\frac12s^{\prime\prime}(r)=0$ 이므로 Itô 공식에서 $dt$ 항이 사라지고 $s(R)$ 은 국소 [martingale](martingales.md)이다. $0\lt a\lt x\lt b$ 일 때 $x$ 에서 출발해 $b$ 보다 $a$ 에 먼저 닿을 확률을 $p(x)$ 라 하면, 정지 정리로 다음이 나온다.
+척도 함수는 Itô 공식의 $dt$ 항이 $0$ 이 되게 고른 함수다. $\delta\ne 2$ 에서 $s^\prime(r)=(2-\delta)r^{1-\delta}$, $s^{\prime\prime}(r)=(2-\delta)(1-\delta)r^{-\delta}$ 를 넣으면 다음과 같다.
+
+$$
+\begin{aligned}
+&s^\prime(r)\frac{\delta-1}{2r}+\frac12s^{\prime\prime}(r)\cr
+&=(2-\delta)r^{-\delta}\Bigl(\frac{\delta-1}{2}+\frac{1-\delta}{2}\Bigr)=0
+\end{aligned}
+$$
+
+그래서 $s(R)$ 은 표류가 없는 국소 [martingale](martingales.md)이다. $0\lt a\lt x\lt b$ 일 때 $x$ 에서 출발해 $b$ 보다 $a$ 에 먼저 닿을 확률을 $p(x)$ 라 하면, 정지 정리로 다음이 나온다.
 
 $$
 p(x)=\frac{s(b)-s(x)}{s(b)-s(a)}
 $$
 
-$\delta\gt 2$ 이면 $b\to\infty$ 에서 이 확률이 $(a/x)^{\delta-2}$ 이고, 다시 $a\to 0$ 이면 $0$ 이다. $\delta=2$ 이면 $a\to 0$ 에서 $0$ 이고 $b\to\infty$ 에서 $1$ 이다. $\delta\lt 2$ 이면 $s(0)=0$ 이어서 $a\to 0$ 에서 $1-s(x)/s(b)$ 이고, $b\to\infty$ 에서 $1$ 이다.
+세 경우에 $a$ 와 $b$ 를 차례로 보내면 표가 나온다.
+
+- $\delta\gt 2$ 이면 $s(b)\to 0$ 이어서 $b\to\infty$ 에서 이 확률이 $(a/x)^{\delta-2}$ 이고, 다시 $a\to 0$ 이면 $0$ 이다. 3차원에서 거리 $1$ 에서 출발해 거리 $0.5$ 안에 언젠가 들어올 확률은 $0.5$ 다.
+- $\delta=2$ 이면 $s=\log$ 가 $0$ 에서 $-\infty$ 이어서 $a\to 0$ 에서 $0$ 이고, $\infty$ 에서 $+\infty$ 이어서 $b\to\infty$ 에서 $1$ 이다.
+- $\delta\lt 2$ 이면 $s(0)=0$ 이어서 $a\to 0$ 에서 $1-s(x)/s(b)$ 이고, $s(b)\to\infty$ 이므로 $b\to\infty$ 에서 $1$ 이다.
 
 $\delta=d$ 로 읽으면 평면의 Brown 운동은 출발점 근처의 모든 원판에 무한 번 돌아오지만 출발점 자체는 다시 맞히지 않고, 3차원 이상에서는 무한대로 떠나간다. [무작위 걷기](random-walks.md)의 Pólya 정리(Pólya's theorem)가 말하는 2차원과 3차원의 경계와 같은 경계다.
 
@@ -88,7 +117,7 @@ $B$ 를 1차원 Brown 운동, $M_t=\max_{s\le t}B_s$ 라 하자. **Pitman 정리
 
 ## 금리 모형
 
-[Cox–Ingersoll–Ross 모형](cox-ingersoll-ross-model.md)은 금리를 $dr=\kappa(\theta-r)\thinspace dt+\sigma\sqrt r\thinspace d\beta$ 로 놓는다. $Z=4r/\sigma^2$ 로 바꾸면 다음 식이 나온다.
+[Cox–Ingersoll–Ross 모형](cox-ingersoll-ross-model.md)은 금리를 $dr=\kappa(\theta-r)\thinspace dt+\sigma\sqrt r\thinspace d\beta$ 로 놓는다. $Z=4r/\sigma^2$ 로 바꾸면 양변에 $4/\sigma^2$ 이 곱해지고 $\sqrt r=\sigma\sqrt Z/2$ 이므로 다음 식이 나온다.
 
 $$
 dZ=\Bigl(\frac{4\kappa\theta}{\sigma^2}-\kappa Z\Bigr)dt+2\sqrt Z\thinspace d\beta

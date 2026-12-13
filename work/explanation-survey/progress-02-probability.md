@@ -1,6 +1,6 @@
 # 진행 02-probability
 
-상태: 진행 중 (181/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 182 convex-gaussian-min-max-theorem.
+상태: 진행 중 (191/279). 12-13 부터 코디네이터 신호마다 10개씩 고친다. 다음 문서: 192 feynman-kac.
 
 순서는 `node dev/graph.mjs topo` 에서 묶음 문서만 뽑은 순서다.
 
@@ -189,6 +189,16 @@
 | regular-variation | Frechet 극한 블록과 n 이 백만일 때 2800 대 2600 예시, 표현 적분 블록, Karamata Tauber 블록 분해와 직관을 보탰다 |
 | self-similar-processes | 깨지는 아래첨자 정의를 t 함수 표기로 바꿨다. 공분산 증명 블록, 상관 블록과 이계차분 설명, H 0.7 예시, Lamperti 블록과 OU 공분산을 보탰다 |
 | statistical-dimension | 깨지는 아래첨자를 모두 없앴다. 극 원뿔과 Gauss 폭 부등식을 블록으로 빼고, Crofton 식의 이항계수 묶기, 상수의 넉넉함, l1 상한의 n 100 s 5 예시를 보탰다 |
+| convex-gaussian-min-max-theorem | 바꿔 넣는 항과 u 에 대한 최대를 블록으로 유도하고, 큰 수의 법칙과 미분 단계, Gordon 증명의 두 과정과 증분 조건 설명, LASSO 예시를 보탰다 |
+| stein-method | 부분적분과 Taylor 전개를 블록으로 나누고, Stein 해를 적분인자로 유도했다. n 100 에서 상한 0.3 대 실제 0.05 예시와 교환 쌍 유도를 보탰다 |
+| fourth-moment-theorem | 2차 혼돈 예시를 k 100 에서 3.12 로 계산하고, Wiener 혼돈 설명, 누율과 전변동거리 예시, 증명의 E Ff(F) 유도를 블록으로 보탰다 |
+| breuer-major-theorem | 깨지는 아래첨자를 없애고 Hermite 기호를 He 로 맞췄다. 상관 0.5 거듭제곱 예시, 생성함수 유도, 장기 의존 정규화 설명을 보탰다 |
+| rosenblatt-process | 분산 유도와 고윳값 분해 설명, 자기유사성과 공분산 유도, 핵을 max 꼴로 다시 쓰고 누율과 Holder 연속성 블록을 보탰다 |
+| hermite-processes | 예시를 목록으로 나누고 y 네제곱의 Hermite 전개, 핵의 지수, q 1 과 2 의 경우, H 와 상관 지수의 관계를 보탰다 |
+| stochastic-differential-equations | log 변환 Ito 유도와 수익률 예시, Picard 반복의 차이 점화식, OU 정상분포 유도, Euler Maruyama 갱신 블록과 강 약 수렴 예시를 보탰다 |
+| backward-sdes | 한 줄 블록 수식을 모두 나누고 T 1 예시와 할인 예시, 존재 증명과 비교 정리 블록, 비선형 Feynman Kac 확인 예시를 보탰다 |
+| bessel-processes | 정의의 Brown 운동 블록, Ito 유도, 척도함수 확인, 3차원에서 1 부터 0.5 에 닿을 확률 0.5 예시와 CIR 치환 설명을 보탰다 |
+| doob-h-transform | 확률 합이 1 인 블록, 곱의 미분 블록, 경로 확률 소거와 1 에서 4 까지 예시, 합성의 조화 조건 설명을 보탰다 |
 
 ## 남긴 문제 (아이겐이 정할 것, 다음 회차 후보)
 
