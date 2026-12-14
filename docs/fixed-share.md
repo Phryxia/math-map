@@ -16,7 +16,7 @@ B 의 가중치가 $e^{-\eta T/2}$ 배까지 내려간 것이 회복을 늦췄�
 
 ## 전환 비교 대상
 
-조언자가 $n$ 명이고 회 $t$ 마다 손실벡터 $\ell_t\in\lbrack 0,1\rbrack^n$ 이 정해진다. 조언자의 수열 $i_1,\dots,i_T$ 에서 $i_t\ne i\_{t+1}$ 인 $t$ 의 수가 $k$ 이하이면 **k 번 전환하는 비교 대상(k-switch comparator)** 이라 한다. 알고리즘이 분포 $p_t$ 를 쓸 때 **추적 후회(tracking regret)** 는 다음이다.
+조언자가 $n$ 명이고 회 $t$ 마다 손실벡터 $\ell_t\in\lbrack 0,1\rbrack^n$ 이 정해진다. 조언자의 수열 $i_1,\dots,i_T$ 에서 $i_t\ne i_{t+1}$ 인 $t$ 의 수가 $k$ 이하이면 **k 번 전환하는 비교 대상(k-switch comparator)** 이라 한다. 알고리즘이 분포 $p_t$ 를 쓸 때 **추적 후회(tracking regret)** 는 다음이다.
 
 $$
 R_T(k)=\sum_{t=1}^T\langle p_t,\ell_t\rangle-\min_{i_1,\dots,i_T}\sum_{t=1}^T\ell_{t,i_t}

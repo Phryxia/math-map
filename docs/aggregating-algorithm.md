@@ -16,16 +16,22 @@ $$
 
 둘째 날은 맑아서 이 예측은 맑음에 $0.243$ 을 준 셈이다. 이틀 동안 내가 실제 날씨에 준 확률을 곱하면 $0.7\times 0.243=0.17$ 이다. 두 예보자가 이틀의 날씨에 준 확률은 A 가 $0.9\times 0.1=0.09$, B 가 $0.5\times 0.5=0.25$ 이고, 그 평균도 $0.17$ 이다.
 
-이 일치는 날이 늘어도 유지된다. 매일 내 예측의 분모가 전날의 분자이므로 곱하면 중간이 모두 지워지고, 내가 날씨 전체에 준 확률은 두 예보자가 준 확률의 평균이 된다. 평균은 큰 쪽의 절반 이상이므로 내 손실 $-\ln(\text{평균})$ 은 더 나은 예보자의 손실에 $\ln 2$ 를 더한 값을 넘지 않는다. 날이 천 일이어도 차이는 $\ln 2$ 이하다.
+이 일치는 날이 늘어도 유지된다. 매일 내 예측의 분모가 전날의 분자이므로 곱하면 중간이 모두 지워지고, 내가 날씨 전체에 준 확률은 두 예보자가 준 확률의 평균이 된다. 내 누적 손실은 그 평균에 $-\ln$ 을 씌운 값이다. 평균은 큰 쪽의 절반 이상이므로 내 손실은 더 나은 예보자의 손실에 $\ln 2$ 를 더한 값을 넘지 않는다. 날이 천 일이어도 차이는 $\ln 2$ 이하다.
 
 # 정의
 
 ## 예측 게임
 
-결과의 집합 $\Omega$, 예측의 집합 $\Gamma$, 손실함수 $\lambda:\Gamma\times\Omega\to\lbrack 0,\infty\rbrack$ 를 정한다. 회차 $t=1,\dots,T$ 마다 예보자 $i=1,\dots,n$ 이 예측 $\gamma_{t,i}$ 를 내고, 학습자가 그것을 보고 예측 $\gamma_t$ 를 낸 뒤 결과 $y_t$ 가 공개된다. 누적 손실을 다음과 같이 쓴다.
+결과의 집합 $\Omega$, 예측의 집합 $\Gamma$, 손실함수 $\lambda:\Gamma\times\Omega\to\lbrack 0,\infty\rbrack$ 를 정한다. 회차 $t=1,\dots,T$ 마다 예보자 $i=1,\dots,n$ 이 예측 $\gamma_{t,i}$ 를 내고, 학습자가 그것을 보고 예측 $\gamma_t$ 를 낸 뒤 결과 $y_t$ 가 공개된다. 학습자의 누적 손실을 다음과 같이 쓴다.
 
 $$
-L_T=\sum_{t=1}^T\lambda(\gamma_t,y_t),\qquad L_{T,i}=\sum_{t=1}^T\lambda(\gamma_{t,i},y_t)
+L_T=\sum_{t=1}^T\lambda(\gamma_t,y_t)
+$$
+
+예보자 $i$ 의 누적 손실도 같은 방식으로 쓴다.
+
+$$
+L_{T,i}=\sum_{t=1}^T\lambda(\gamma_{t,i},y_t)
 $$
 
 직관 절에서 $\Omega=\lbrace 0,1\rbrace$ 는 맑음과 비, $\Gamma=\lbrack 0,1\rbrack$ 은 비 올 확률이고, 손실은 **로그 손실(log loss)** $\lambda(\gamma,1)=-\ln\gamma$, $\lambda(\gamma,0)=-\ln(1-\gamma)$ 다.
@@ -79,7 +85,7 @@ $$
 L_T\le L_{T,i}+\frac{\ln n}{\eta}
 $$
 
-증명의 요지. $W_t=\sum_i e^{-\eta L_{t-1,i}}$ 로 두면 $g_t(y_t)=-\frac1\eta\ln(W_{t+1}/W_t)$ 다. 대입 함수의 조건에서 $\lambda(\gamma_t,y_t)\le g_t(y_t)$ 이므로 더하면 $L_T\le-\frac1\eta\ln(W_{T+1}/W_1)$ 이다. $W_1=n$ 이고 $W_{T+1}\ge e^{-\eta L_{T,i}}$ 이므로 정리가 나온다.
+증명의 요지. $W_t=\sum_i e^{-\eta L_{t-1,i}}$ 로 두면 $g_t(y_t)=-\ln(W_{t+1}/W_t)/\eta$ 다. 대입 함수의 조건에서 $\lambda(\gamma_t,y_t)\le g_t(y_t)$ 이므로 더하면 $L_T\le-\ln(W_{T+1}/W_1)/\eta$ 이다. $W_1=n$ 이고 $W_{T+1}\ge e^{-\eta L_{T,i}}$ 이므로 정리가 나온다.
 
 [곱셈 가중치 절차](multiplicative-weights.md)는 손실이 $\lbrack 0,1\rbrack$ 에 있는 일차 손실에서 후회 $O(\sqrt{T\ln n})$ 을 준다. 혼합 가능한 손실에서는 같은 가중치에 대입 함수를 더해 후회가 $T$ 에 의존하지 않는다.
 
@@ -88,7 +94,7 @@ $$
 | 손실 | 결과와 예측 | 혼합 가능 상수 | 대입 함수 |
 | --- | --- | --- | --- |
 | 로그 손실 | $y\in\lbrace 0,1\rbrace$, $\gamma\in\lbrack 0,1\rbrack$ | $1$ | 가중 평균 |
-| 제곱 손실 $(\gamma-y)^2$ | $y\in\lbrace 0,1\rbrace$, $\gamma\in\lbrack 0,1\rbrack$ | $2$ | $\gamma=\frac12(1+g(0)-g(1))$ |
+| 제곱 손실 $(\gamma-y)^2$ | $y\in\lbrace 0,1\rbrace$, $\gamma\in\lbrack 0,1\rbrack$ | $2$ | $\gamma=(1+g(0)-g(1))/2$ |
 | 제곱 손실 $(\gamma-y)^2$ | $y,\gamma\in\lbrack -Y,Y\rbrack$ | $1/(2Y^2)$ | |
 | 절댓값 손실 $\lvert\gamma-y\rvert$ | $y\in\lbrace 0,1\rbrace$, $\gamma\in\lbrack 0,1\rbrack$ | $0$ | 없음 |
 
@@ -96,7 +102,12 @@ $$
 
 ## 지수 오목성과의 관계
 
-모든 $y$ 에서 $\gamma\mapsto e^{-\eta\lambda(\gamma,y)}$ 가 볼록집합 $\Gamma$ 위에서 오목이면 $\lambda$ 가 학습률 $\eta$ 에서 **지수 오목(exp-concave)** 이라 한다. 지수 오목이면 혼합 가능하고, 대입 함수로 가중 평균 $\gamma=\sum_j q_j\gamma_j$ 를 쓸 수 있다. 오목성과 [Jensen 부등식](jensen-inequality.md)에서 $e^{-\eta\lambda(\gamma,y)}\ge\sum_j q_j e^{-\eta\lambda(\gamma_j,y)}$ 가 나오고, 양변에 로그를 취하면 혼합 가능성의 부등식이다.
+모든 $y$ 에서 $\gamma\mapsto e^{-\eta\lambda(\gamma,y)}$ 가 볼록집합 $\Gamma$ 위에서 오목이면 $\lambda$ 가 학습률 $\eta$ 에서 **지수 오목(exp-concave)** 이라 한다. 지수 오목이면 혼합 가능하고, 대입 함수로 가중 평균 $\gamma=\sum_j q_j\gamma_j$ 를 쓸 수 있다. 오목성과 [Jensen 부등식](jensen-inequality.md)에서 다음이 나오고, 양변에 로그를 취하면 혼합 가능성의 부등식이다.
+
+$$
+e^{-\eta\lambda(\gamma,y)}\ge\sum_j q_j e^{-\eta\lambda(\gamma_j,y)}
+$$
+
 
 거꾸로는 성립하지 않는다. 이진 결과의 제곱 손실은 $\eta\le 1/2$ 에서만 지수 오목이지만 $\eta=2$ 까지 혼합 가능하다. 가중 평균 대신 표의 대입 함수를 쓰면 후회 상한의 상수가 $4$ 배 작아진다. 지수 오목 손실을 연속인 예측 공간에서 다루는 방법이 [온라인 Newton 단계](online-newton-step.md)다.
 

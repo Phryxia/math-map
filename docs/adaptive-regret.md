@@ -20,7 +20,13 @@ $$
 R_I=\sum_{t=r}^s\langle p_t,\ell_t\rangle-\min_i\sum_{t=r}^s\ell_{t,i}
 $$
 
-모든 구간에서 이 값의 최댓값 $\max_{1\le r\le s\le T}R\_{\lbrack r,s\rbrack}$ 을 적응 후회라 한다. 직관 절에서 곱셈 가중치 절차의 적응 후회는 하반기 구간에서 약 $T/2$ 다.
+모든 구간에서 이 값의 최댓값, 곧 다음 값을 적응 후회라 한다.
+
+$$
+\max_{1\le r\le s\le T}R_{\lbrack r,s\rbrack}
+$$
+
+직관 절에서 곱셈 가중치 절차의 적응 후회는 하반기 구간에서 약 $T/2$ 다.
 
 구간의 길이 $\tau$ 마다 따로 상한을 요구할 수도 있다. 길이가 $\tau$ 인 모든 구간의 후회가 $\tau$ 의 함수 $f(\tau)$ 이하이고 $f(\tau)$ 가 $\tau$ 보다 느리게 자라면 그 규칙을 **강한 적응(strongly adaptive)** 규칙이라 한다.
 
@@ -34,9 +40,23 @@ $$
 R_I\le\frac1\eta\Bigl(\log\frac n\alpha+\tau\log\frac1{1-\alpha}\Bigr)+\frac{\eta\tau}8
 $$
 
-Fixed Share 의 갱신에서 $p_{t+1,i}\ge(1-\alpha)p_{t,i}e^{-\eta\ell_{t,i}}/Z_t$ 이고, 여기서 $Z_t=\sum_jp_{t,j}e^{-\eta\ell_{t,j}}$ 다. 로그를 취해 $t=r,\dots,s$ 에서 더하고 $p_{s+1,i}\le 1$ 을 쓰면 $-\sum_t\log Z_t$ 가 $\log(1/p_{r,i})+\tau\log(1/(1-\alpha))+\eta\sum_t\ell_{t,i}$ 이하다.
+증명의 요지. 정규화 상수를 $Z_t$ 라 하면 Fixed Share 의 갱신에서 다음이 나온다.
 
-Hoeffding 보조정리에서 $-\log Z_t\ge\eta\langle p_t,\ell_t\rangle-\eta^2/8$ 이다. 공유 단계 덕분에 $p_{r,i}\ge\alpha/n$ 이므로 위 상한이 나온다. 직관 절의 하반기는 $n=2$, $\tau=T/2$ 인 경우다.
+$$
+Z_t=\sum_jp_{t,j}e^{-\eta\ell_{t,j}}
+$$
+
+$$
+p_{t+1,i}\ge\frac{(1-\alpha)p_{t,i}e^{-\eta\ell_{t,i}}}{Z_t}
+$$
+
+로그를 취해 $t$ 를 $r$ 부터 $s$ 까지 더하고 $p_{s+1,i}\le 1$ 을 쓰면 다음을 얻는다.
+
+$$
+-\sum_{t=r}^s\log Z_t\le\log\frac1{p_{r,i}}+\tau\log\frac1{1-\alpha}+\eta\sum_{t=r}^s\ell_{t,i}
+$$
+
+Hoeffding 보조정리에서 $-\log Z_t$ 는 $\eta\langle p_t,\ell_t\rangle-\eta^2/8$ 이상이다. 공유 단계 덕분에 $p_{r,i}\ge\alpha/n$ 이므로 위 상한이 나온다. 직관 절의 하반기는 $n=2$, $\tau=T/2$ 인 경우다.
 
 $\alpha=1/T$ 로 두면 $\tau\log(1/(1-\alpha))$ 는 $1$ 규모이고, $\eta$ 를 $T$ 에 맞춰 고르면 적응 후회는 다음 규모다.
 
@@ -52,7 +72,7 @@ $k$ 번 전환하는 비교 대상은 $k+1$ 개의 구간마다 조언자 하나
 
 ## 기초 알고리즘을 여러 번 시작하는 방법
 
-E. Hazan 과 C. Seshadhri 는 회마다 기초 학습 규칙을 하나씩 새로 시작하고, 그 사본들을 조언자로 삼아 섞는 Follow the Leading History 를 제안했다[^1]. 손실이 지수 오목이면 기초 알고리즘의 후회가 $\log T$ 규모이고, 이 방법의 적응 후회는 $\log T$ 의 거듭제곱 규모다. 사본을 모두 남기면 매 회의 계산이 $T$ 에 비례하므로, 사본 대부분을 버리는 가지치기 판본도 함께 제시되었다.
+E. Hazan 과 C. Seshadhri 는 회마다 기초 학습 규칙을 하나씩 새로 시작하고, 그 사본들을 조언자로 삼아 섞는 Follow the Leading History 를 제안했다[^1]. 손실이 지수 오목이면 기초 알고리즘의 후회가 $\log T$ 규모이고, 이 방법의 적응 후회는 $\log T$ 의 거듭제곱 규모다. 사본을 모두 남기면 매 회의 계산이 $T$ 에 비례하므로, 두 사람은 사본 대부분을 버리는 가지치기 판본도 함께 냈다.
 
 ## 강한 적응
 

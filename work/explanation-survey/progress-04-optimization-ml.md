@@ -1,6 +1,6 @@
 # 진행 04-optimization-ml
 
-상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 164/275. 다음 문서는 165번 subgradient-method.
+상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 174/275. 다음 문서는 175번 online-newton-step.
 순서: `node dev/graph.mjs topo` 순서(묶음 문서만).
 
 ## 끝낸 문서
@@ -99,5 +99,15 @@
 | proximal-point-method | 고유·하반연속·강볼록 원어 |
 | augmented-lagrangian-method | 여유변수 원어 |
 | 그 밖 10개(137~164번) | 고칠 것 없음 |
+| subgradient-method | 긴 수 나열을 말로, qquad 블록 나눔, 사영 단계 표현 고침 |
+| online-convex-optimization | 밑줄 이스케이프 제거, 정의 앞에 "다음 ... 라 한다", FTL·FTRL·Hedge 식을 블록으로, argmin 을 \arg\min 으로 |
+| multiplicative-weights | qquad 블록 나눔, 정리 증명을 블록으로 정리, 소제목 고침 |
+| aggregating-algorithm | 식 안 \text 를 말로, qquad 나눔, Jensen 부등식을 블록으로 |
+| doubling-trick | T=1000 예시 수치를 실제 구간 합 124.6(2.4 배)으로 바로잡음, 등비합을 블록으로, 굵은 라벨 해제 |
+| exp3 | 밑줄 이스케이프 제거, 추정량 정의 순서 고침, 이차 항 기댓값을 블록으로, 기댓값 표기 |
+| fixed-share | 밑줄 이스케이프 제거 |
+| adaptive-regret | 적응 후회 최댓값과 구간 후회 증명을 블록으로, 피동 표현 고침 |
+| follow-the-perturbed-leader | 최소화 신탁을 블록으로, 셋째 항이 직관 절 c 와 2 배 차이 나는 까닭 적음, 기댓값 표기 |
+| littlestone-dimension | 반분 방법 틀림 상한을 9 번으로 바로잡음, M_A 와 V_{x,y} 를 블록으로, 위쪽 한계 논증을 모순으로 정리 |
 
 ## 남긴 문제(아이겐이 정할 것, 확인하지 못한 것)

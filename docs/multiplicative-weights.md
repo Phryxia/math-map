@@ -32,10 +32,16 @@ $$
 
 ## 가중치 갱신
 
-곱셈 가중치 절차는 학습률(learning rate) $\eta\in(0,1/2\rbrack$ 에 대해 $w_{1,i}=1$ 에서 시작해 다음을 되풀이한다.
+곱셈 가중치 절차는 학습률(learning rate) $\eta\in(0,1/2\rbrack$ 에 대해 $w_{1,i}=1$ 에서 시작해 다음을 되풀이한다. 먼저 가중치의 합 $W_t$ 로 나누어 확률을 정한다.
 
 $$
-p_{t,i}=\frac{w_{t,i}}{W_t},\qquad W_t=\sum_{i=1}^n w_{t,i},\qquad w_{t+1,i}=w_{t,i}(1-\eta\ell_{t,i})
+p_{t,i}=\frac{w_{t,i}}{W_t}
+$$
+
+손실벡터가 공개되면 가중치를 다음처럼 줄인다.
+
+$$
+w_{t+1,i}=w_{t,i}(1-\eta\ell_{t,i})
 $$
 
 갱신을 $w_{t+1,i}=w_{t,i}e^{-\eta\ell_{t,i}}$ 로 쓴 판본을 **Hedge** 라 한다. 두 판본의 후회 상한은 상수배만 다르다.
@@ -59,27 +65,31 @@ function multiplicativeWeights(n, T, eta, observeLoss) {
 
 ## 후회 상한
 
-정리. $\ell_t\in\lbrack 0,1\rbrack^n$ 이고 $\eta\in(0,1/2\rbrack$ 이면 모든 $i$ 에 대해
+정리. $\ell_t\in\lbrack 0,1\rbrack^n$ 이고 $\eta\in(0,1/2\rbrack$ 이면 모든 $i$ 에 대해 다음이 성립한다.
 
 $$
 \sum_{t=1}^T\langle p_t,\ell_t\rangle\le\sum_{t=1}^T\ell_{t,i}+\eta\sum_{t=1}^T\ell_{t,i}^2+\frac{\log n}{\eta}
 $$
 
-가 성립한다.
-
-가중치 합의 갱신을 쓰면
+증명의 요지. 가중치 합은 한 회차에 그 회차의 기대손실만큼의 비율로 준다.
 
 $$
 W_{t+1}=\sum_i w_{t,i}(1-\eta\ell_{t,i})=W_t\bigl(1-\eta\langle p_t,\ell_t\rangle\bigr)
 $$
 
-이고, $1-x\le e^{-x}$ 와 $W_1=n$ 에서 $W_{T+1}\le n\exp\bigl(-\eta\sum_t\langle p_t,\ell_t\rangle\bigr)$ 이 나온다. 한편 합은 항 하나보다 크므로 $W_{T+1}\ge\prod_t(1-\eta\ell_{t,i})$ 다. 두 식의 로그를 비교하고 $\eta\ell\le 1/2$ 에서 성립하는 $\log(1-\eta\ell)\ge-\eta\ell-\eta^2\ell^2$ 을 왼쪽에 쓰면
+$1-x\le e^{-x}$ 와 $W_1=n$ 을 쓰면 위에서 누르는 식이 나온다.
+
+$$
+W_{T+1}\le n\exp\Bigl(-\eta\sum_t\langle p_t,\ell_t\rangle\Bigr)
+$$
+
+한편 합은 항 하나보다 크므로 $W_{T+1}$ 은 선택지 $i$ 의 가중치, 곧 $1-\eta\ell_{t,i}$ 들의 곱 이상이다. 두 식의 로그를 비교하고, $\eta\ell\le 1/2$ 에서 성립하는 $\log(1-\eta\ell)\ge-\eta\ell-\eta^2\ell^2$ 을 왼쪽에 쓴다.
 
 $$
 -\eta\sum_t\ell_{t,i}-\eta^2\sum_t\ell_{t,i}^2\le\log n-\eta\sum_t\langle p_t,\ell_t\rangle
 $$
 
-이고, $\eta$ 로 나누면 정리의 식이다.
+$\eta$ 로 나누면 정리의 식이다.
 
 따름정리. $\ell_{t,i}^2\le\ell_{t,i}\le 1$ 이므로 $R_T\le\eta T+\log n/\eta$ 이고, $\eta=\sqrt{\log n/T}$ 로 잡으면 $R_T\le 2\sqrt{T\log n}$ 이다.
 
@@ -91,13 +101,13 @@ $$
 
 $n$ 개의 독립 확률보행 가운데 최솟값의 편차가 $\sqrt{T\log n}$ 규모이고 알고리즘의 기대손실은 어느 분포를 쓰든 $T/2$ 이므로, 둘의 차이가 그 규모로 남는다.
 
-## 거울하강으로서의 갱신
+## 거울 하강법으로 본 갱신
 
 Hedge 판본의 갱신은 [거울 하강법](mirror-descent.md)의 한 경우이고, 선형화한 손실에 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)를 정칙화로 붙인 최소화 문제의 해다. 곧 $p_{t+1}$ 은 $\eta\langle p,\ell_t\rangle+\mathrm{KL}\bigl(p\thinspace\Vert\thinspace p_t\bigr)$ 를 확률단체 위에서 최소화한다. Lagrange 조건을 쓰면 $p_{t+1,i}\propto p_{t,i}e^{-\eta\ell_{t,i}}$ 가 나온다. 정칙화를 제곱노름으로 바꾸면 사영된 [경사하강법](gradient-descent.md)이고, 그때의 후회 상한은 $\log n$ 대신 차원 $n$ 에 의존한다. 선택지 개수에 로그로만 의존하는 성질이 KL 정칙화에서 온다[^2].
 
 # 활용
 
-- [상관균형](correlated-equilibrium.md)의 수렴에서 각 참가자가 이 절차를 돌린다. 외부 후회가 $o(T)$ 이므로 경험적 결합분포가 조상관균형(coarse correlated equilibrium) 집합으로 가고, 영합 게임에서는 그 조건이 minimax 값으로의 수렴과 같다.
+- [상관균형](correlated-equilibrium.md)의 수렴에서 각 참가자가 이 절차를 돌린다. 외부 후회가 $o(T)$ 이므로 경험적 결합분포가 조상관균형(coarse correlated equilibrium) 집합으로 가고, 영합 게임에서는 그 조건이 평균 이득이 minimax 값에 수렴한다는 것과 같다.
 - [선형계획법](linear-programming.md)의 포장 문제와 덮개 문제에서 제약마다 가중치를 두고 위반된 제약의 가중치를 올리면, $O(\varepsilon^{-2}\log m)$ 회차로 $(1+\varepsilon)$ 근사해를 얻는다. $m$ 은 제약 개수다.
 - [AdaBoost](adaboost.md) 같은 부스팅(boosting)에서 분류가 틀린 표본의 가중치를 올리는 갱신이 이 절차이고, 약한 학습기(weak learner)의 이점이 $\gamma$ 이면 훈련오차가 회차에 지수로 줄어든다.
 - [다중 슬롯머신 문제](multi-armed-bandits.md)는 고른 선택지의 손실만 공개되는 판본이다. 손실벡터 전체를 못 보므로 중요도 가중(importance weighting)으로 추정값을 만들어 같은 갱신에 넣고, 후회 상한의 $\log n$ 이 $n$ 으로 바뀐다.
