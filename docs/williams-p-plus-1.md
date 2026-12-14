@@ -10,7 +10,7 @@
 
 Pollard p − 1 방법은 $a^{p-1}\equiv 1\pmod p$ 를 쓴다. 지수 자리에 $p+1$ 이 오는 거듭제곱이 있으면 같은 계산으로 $p+1$ 이 매끄러운 소인수를 찾는다. 법 $p$ 의 정수에서는 이런 수가 $\pm 1$ 뿐이므로, 법 $p$ 에서 제곱근이 없는 정수 $D$ 의 제곱근 $\sqrt D$ 를 붙인 수 $x+y\sqrt D$ 로 넓힌다.
 
-$t^2-Pt+1=0$ 의 두 근을 $\alpha,\beta$ 라 하면 $\alpha\beta=1$ 이고 판별식은 $D=P^2-4$ 다. [Lucas 수열](lucas-sequences.md)의 소수 법의 성질에서 $D$ 가 법 $p$ 의 제곱잉여가 아니면 $\alpha^{p+1}=\alpha\beta=1$ 이다. 그러므로 $p+1$ 이 $k$ 를 나누면 $\alpha^k=1$ 이다.
+$t^2-Pt+1=0$ 의 두 근을 $\alpha$, $\beta$ 라 하면 $\alpha\beta=1$ 이고 판별식은 $D=P^2-4$ 다. [Lucas 수열](lucas-sequences.md)의 소수 법의 성질에서 $D$ 가 법 $p$ 의 제곱잉여가 아니면 $\alpha^{p+1}=\alpha\beta=1$ 이다. 그러므로 $p+1$ 이 $k$ 를 나누면 $\alpha^k=1$ 이다.
 
 $\alpha$ 는 정수가 아니지만 $V_k=\alpha^k+\alpha^{-k}$ 는 정수이고 점화식으로 법 $n$ 에서 계산된다. $\alpha^k=1$ 이면 $V_k\equiv 2\pmod p$ 이므로 $\gcd(V_k-2,n)$ 이 $p$ 의 배수다. $n=40633$, $P=5$ 에서 $D=21$ 은 법 $179$ 의 제곱잉여가 아니다. $V_{2520}\equiv 10384\pmod n$ 이고 $\gcd(10382,40633)=179$ 이다.
 
@@ -18,7 +18,7 @@ $P=3$ 이면 $D=5$ 가 법 $179$ 의 제곱잉여($5\equiv 30^2$)여서 $\alpha$
 
 # 정의
 
-합성수 $n$, 경계 $B$, 정수 $P$ ($P^2-4$ 가 제곱수가 아니다) 를 받는다. 지수 $k$ 는 Pollard p − 1 방법과 같다.
+합성수 $n$, 경계 $B$, $P^2-4$ 가 제곱수가 아닌 정수 $P$ 를 받는다. 지수 $k$ 는 Pollard p − 1 방법과 같다.
 
 $$
 k=\prod_{q\le B}q^{\lfloor\log B/\log q\rfloor}
@@ -29,12 +29,19 @@ $V_k=V_k(P,1)$ 을 법 $n$ 으로 계산하고 $g=\gcd(V_k-2,n)$ 을 구한다. 
 $V_m$ 은 다음 두 식으로 첨자를 두 배로 늘리거나 하나 늘리며 계산한다.
 
 $$
-V_{2m}=V_m^2-2,\qquad V_{2m+1}=V_mV_{m+1}-P
+V_{2m}=V_m^2-2
+$$
+
+$$
+V_{2m+1}=V_mV_{m+1}-P
 $$
 
 직관 절의 $n=40633$, $B=9$, $P=5$ 에서 $k=2520$ 이고 $V_{2520}\equiv 10384$, $g=179$ 이다.
 
 ```javascript
+const mod = (a, n) => ((a % n) + n) % n;
+const gcd = (a, b) => { while (b) [a, b] = [b, a % b]; return a; };
+
 // V_k(P, 1) mod n. (a, b) = (V_m, V_{m+1}) 을 유지하며 k 의 비트를 위에서부터 읽는다.
 function lucasV(k, P, n) {
   let a = P % n, b = mod(P * P - 2n, n);
@@ -60,7 +67,7 @@ function williamsPPlus1(n, k, Ps = [3n, 5n, 7n]) {
 
 정리. $p$ 가 $n$ 의 홀수 소인수이고 $p\nmid D$ 이며 $\varepsilon$ 이 $D$ 의 법 $p$ Legendre 기호(Legendre symbol)라 하자. $p-\varepsilon$ 이 $k$ 를 나누면 $p$ 는 $\gcd(V_k-2,n)$ 을 나눈다.
 
-증명의 요지. $\varepsilon=1$ 이면 $\alpha,\beta\in\mathbb F_p$ 이고 $\alpha^{p-1}=\beta^{p-1}=1$ 이다. $\varepsilon=-1$ 이면 $\alpha^{p+1}=\alpha\beta=1$ 이다. 어느 경우든 $\alpha^k=\beta^k=1$ 이고 $V_k=\alpha^k+\beta^k\equiv 2\pmod p$ 다.
+증명의 요지. $\varepsilon=1$ 이면 $\alpha,\beta\in\mathbb F_p$ 이고 $\alpha^{p-1}=\beta^{p-1}=1$ 이다. $\varepsilon=-1$ 이면 $\alpha^{p+1}=\alpha\beta=1$ 이다. 어느 경우든 $\alpha^k=1$ 이고 $\beta^k=1$ 이며 $V_k=\alpha^k+\beta^k\equiv 2\pmod p$ 다.
 
 $\varepsilon=1$ 인 $P$ 에서는 p − 1 방법을 다시 돌린 것이 된다. 법 $p$ 에서 $P^2-4$ 가 제곱잉여가 아닌 $P$ 는 대략 절반이므로, $P$ 를 세 개 시도하면 모두 실패할 확률은 대략 $1/8$ 이다.
 

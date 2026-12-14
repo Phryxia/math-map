@@ -26,10 +26,10 @@ $$
 (p-1)!\equiv -1\pmod p
 $$
 
-역도 성립하므로, 정수 $n\ge 2$ 에 대해 다음 동치를 소수의 판정으로 쓸 수 있다.
+역도 성립한다. 정수 $n\ge 2$ 가 소수인 것은 다음 합동식과 동치이므로, 이 합동식을 소수의 판정으로 쓸 수 있다.
 
 $$
-(n-1)!\equiv -1\pmod n\iff n\text{ 이 소수}
+(n-1)!\equiv -1\pmod n
 $$
 
 진술은 Waring 이 1770 년에 Wilson 의 이름으로 발표했고, 첫 증명은 Lagrange 가 1771 년에 주었다.[^1]
@@ -44,13 +44,13 @@ $$
 
 ## 다항식 증명
 
-[Fermat 소정리와 Euler 정리](fermat-euler-theorem.md)의 Fermat 소정리로 $1,2,\dots,p-1$ 은 모두 $x^{p-1}-1$ 의 근이다. 법 $p$ 에서 $p-1$ 차 다항식의 근은 $p-1$ 개 이하이므로 다음이 성립한다.
+[Fermat 소정리와 Euler 정리](fermat-euler-theorem.md)의 Fermat 소정리로 $1$ 부터 $p-1$ 까지의 수는 모두 $x^{p-1}-1$ 의 근이다. 법 $p$ 에서 $p-1$ 차 다항식의 근은 $p-1$ 개 이하이므로 다음이 성립한다.
 
 $$
 x^{p-1}-1\equiv(x-1)(x-2)\cdots(x-(p-1))\pmod p
 $$
 
-양변의 상수항을 비교하면 $-1\equiv(-1)^{p-1}(p-1)!$ 이다. $p$ 가 홀수이면 $(-1)^{p-1}=1$ 이고 $p=2$ 에서는 $1\equiv -1$ 이므로 정리가 나온다. 같은 비교를 $x$ 의 다른 계수에 하면 $1,\dots,p-1$ 의 기본 대칭식(elementary symmetric polynomial)이 법 $p$ 로 모두 $0$ 이라는 사실이 나온다.
+양변의 상수항을 비교하면 $-1\equiv(-1)^{p-1}(p-1)!$ 이다. $p$ 가 홀수이면 $(-1)^{p-1}=1$ 이고 $p=2$ 에서는 $1\equiv -1$ 이므로 정리가 나온다. 같은 비교를 $x$ 의 다른 계수에 하면 $1$ 부터 $p-1$ 까지의 수의 기본 대칭식(elementary symmetric polynomial)이 법 $p$ 로 모두 $0$ 이라는 사실이 나온다.
 
 ## 역의 증명
 
@@ -58,13 +58,7 @@ $n$ 이 합성수이면 $(n-1)!\not\equiv -1\pmod n$ 이다. $n=ab$, $1\lt a\le 
 
 ## Gauss 의 일반화
 
-법 $n$ 에서 $n$ 과 서로소인 $1\le a\le n$ 을 모두 곱한 값을 $P_n$ 이라 하면 다음이 성립한다.
-
-$$
-P_n\equiv\begin{cases}-1 & n=2,\ 4,\ p^k,\ 2p^k\cr 1 & \text{그 밖의 }n\end{cases}\pmod n
-$$
-
-여기서 $p$ 는 홀수 소수다. 짝짓기 증명에서 남는 것은 $x^2\equiv 1$ 의 해이고, 해의 곱이 $-1$ 인 것은 해가 $\pm 1$ 둘뿐일 때다. 그런 법이 정확히 [원시근](primitive-roots.md)이 있는 법이다.
+법 $n$ 에서 $n$ 과 서로소인 $1\le a\le n$ 을 모두 곱한 값을 $P_n$ 이라 하자. $p$ 를 홀수 소수라 할 때, $n$ 이 $2$, $4$, $p^k$, $2p^k$ 가운데 하나이면 $P_n\equiv-1\pmod n$ 이고, 그 밖의 $n$ 에서는 $P_n\equiv1\pmod n$ 이다. $n=8$ 이면 $1\cdot3\cdot5\cdot7=105\equiv1$ 이다. 짝짓기 증명에서 남는 것은 $x^2\equiv 1$ 의 해이고, 해의 곱이 $-1$ 인 것은 해가 $\pm 1$ 둘뿐일 때다. 그런 법이 정확히 [원시근](primitive-roots.md)이 있는 법이다.
 
 # 활용
 
