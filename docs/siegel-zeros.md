@@ -46,7 +46,13 @@ $$
 
 정리. 절대상수 $c\gt 0$ 이 있어, 법이 $Q$ 이하인 원시 실수 지표들 가운데 $L(s,\chi)$ 가 $\sigma\gt 1-c/\log Q$ 에 실영점을 갖는 것은 많아야 하나다. 이것을 **Landau–Page 정리(Landau–Page theorem)** 라 한다[^1][^2].
 
-증명의 요지. 직관 절의 계산이다. $\chi_1\ne\chi_2$ 가 모두 그런 영점 $\beta_1,\beta_2$ 를 가지면 $F$ 의 로그 미분에 대한 부등식 $0\le\frac1{\sigma-1}-\frac1{\sigma-\beta_1}-\frac1{\sigma-\beta_2}+O(\log Q)$ 가 $\sigma=1+\delta$, $\delta\asymp 1/\log Q$ 에서 깨진다.
+증명의 요지. 직관 절의 계산이다. $\chi_1\ne\chi_2$ 가 모두 그런 영점 $\beta_1,\beta_2$ 를 가지면 $F$ 의 로그 미분에서 다음 부등식이 나온다.
+
+$$
+0\le\frac1{\sigma-1}-\frac1{\sigma-\beta_1}-\frac1{\sigma-\beta_2}+O(\log Q)
+$$
+
+$\sigma=1+\delta$ 이고 $\delta$ 가 $1/\log Q$ 의 작은 상수배이면 이 부등식이 깨진다.
 
 ## 유효한 상계
 

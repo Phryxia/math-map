@@ -13,7 +13,10 @@ Deligne 은 해의 개수를 코호몰로지 위에 작용하는 Frobenius 사�
 $\alpha$ 와 $\beta$ 를 알면 모든 $n$ 의 개수가 정해진다. $\vert\alpha\vert^2=\alpha\beta=5$ 이므로 $\vert\alpha\vert=\vert\beta\vert=\sqrt5$ 이고, 그래서 해의 개수가 $5^n+1$ 에서 $2\cdot5^{n/2}$ 보다 더 벗어나지 않는다. 개수를 생성함수로 모은 zeta 함수는
 
 $$
-Z(T)=\exp\Bigl(\sum_{n\ge1}N_n\frac{T^n}{n}\Bigr)=\frac{(1-\alpha T)(1-\beta T)}{(1-T)(1-5T)}=\frac{1+3T+5T^2}{(1-T)(1-5T)}
+\begin{aligned}
+Z(T)&=\exp\Bigl(\sum_{n\ge1}N_n\frac{T^n}{n}\Bigr)\cr
+&=\frac{(1-\alpha T)(1-\beta T)}{(1-T)(1-5T)}=\frac{1+3T+5T^2}{(1-T)(1-5T)}
+\end{aligned}
 $$
 
 로 유리함수다. $N_n$ 은 원소가 $5^n$ 개인 체에서의 해의 개수다.
@@ -26,14 +29,16 @@ Deligne 은 상계 $\vert\alpha\vert\le q^{(i+1)/2}$ 를 먼저 얻었다[^3]. �
 
 ## Weil 추측의 Riemann 가설
 
-$X$ 를 $\mathbb F_q$ 위의 차원 $d$ 인 매끄러운 사영다양체라 하자. $\ell\ne p$ 인 소수에 대해 $\ell$ 진 에탈 코호몰로지 $H^i(X_{\overline{\mathbb F_q}},\mathbb Q_\ell)$ 위에 기하적 Frobenius 가 작용하고
+$X$ 를 $\mathbb F_q$ 위의 차원 $d$ 인 매끄러운 사영다양체라 하자. $\ell\ne p$ 인 소수에 대해 $\ell$ 진 에탈 코호몰로지 $H^i(X_{\overline{\mathbb F_q}},\mathbb Q_\ell)$ 위에 기하적 Frobenius 가 작용한다. 그 특성다항식 $P_i$ 와 zeta 함수는 다음과 같다.
 
 $$
-P_i(T)=\det\bigl(1-T\thinspace\mathrm{Frob}\mid H^i\bigr)=\prod_j(1-\alpha_{ij}T),\qquad
-Z(X/\mathbb F_q,T)=\prod_{i=0}^{2d}P_i(T)^{(-1)^{i+1}}
+\begin{aligned}
+P_i(T)&=\det\bigl(1-T\thinspace\mathrm{Frob}\mid H^i\bigr)=\prod_j(1-\alpha_{ij}T)\cr
+Z(X/\mathbb F_q,T)&=\prod_{i=0}^{2d}P_i(T)^{(-1)^{i+1}}
+\end{aligned}
 $$
 
-이다. **Weil 추측(Weil conjectures)** 가운데 [Riemann 가설](riemann-hypothesis.md)에 해당하는 진술은 모든 $i,j$ 와 $\mathbb Q_\ell\hookrightarrow\mathbb C$ 의 모든 매장에 대해 $\vert\alpha_{ij}\vert=q^{i/2}$ 라는 진술이다. 개요의 곡선에서는 $P_0=1-T$, $P_1=1+3T+5T^2$, $P_2=1-5T$ 이고 $P_1$ 의 근의 역수가 절댓값 $\sqrt5$ 다. $T=q^{-s}$ 로 쓰면 이 진술은 $P_i$ 의 영점이 $\mathrm{Re}(s)=i/2$ 위에 있다는 것이 되므로 Riemann 가설이라 부른다.
+**Weil 추측(Weil conjectures)** 가운데 [Riemann 가설](riemann-hypothesis.md)에 해당하는 진술은 모든 $i,j$ 와 $\mathbb Q_\ell\hookrightarrow\mathbb C$ 의 모든 매장에 대해 $\vert\alpha_{ij}\vert=q^{i/2}$ 라는 진술이다. 개요의 곡선에서는 $P_0=1-T$, $P_1=1+3T+5T^2$, $P_2=1-5T$ 이고 $P_1$ 의 근의 역수가 절댓값 $\sqrt5$ 다. $T=q^{-s}$ 로 쓰면 이 진술은 $P_i$ 의 영점이 $\mathrm{Re}(s)=i/2$ 위에 있다는 것이 되므로 Riemann 가설이라 부른다.
 
 ## 무게
 
@@ -43,10 +48,10 @@ $$
 
 ## Ramanujan–Petersson 추측
 
-무게 $k$, 수준 $N$ 의 정규화된 Hecke 고유 첨점형식 $f=\sum a_nq^n$ 에 대해
+무게 $k$, 레벨 $N$ 의 정규화된 Hecke 고유 첨점형식 $f=\sum a_nq^n$ 에 대해, $N$ 을 나누지 않는 모든 소수 $p$ 에서
 
 $$
-\vert a_p\vert\le2\thinspace p^{(k-1)/2}\qquad(p\nmid N)
+\vert a_p\vert\le2\thinspace p^{(k-1)/2}
 $$
 
 이라는 진술을 **Ramanujan–Petersson 추측(Ramanujan–Petersson conjecture)** 이라 한다. $k=12$, $N=1$ 인 판별식 $\Delta=\sum\tau(n)q^n$ 에서는 $\vert\tau(p)\vert\le2p^{11/2}$ 이고, $\tau(2)=-24$ 는 $2\cdot2^{11/2}\approx90.5$ 이하다.
@@ -66,14 +71,19 @@ Deligne 은 *Weil II*(1980)에서 다음을 증명했다. $f$ 가 다양체 사�
 Deligne 은 1969 년에 무게 $k\ge2$ 의 Hecke 고유형식 $f$ 마다 [Galois 표현](galois-representations.md)
 
 $$
-\rho_f:\mathrm{Gal}(\overline{\mathbb Q}/\mathbb Q)\to\mathrm{GL}\_2(\mathbb Q_\ell),
-\qquad
-\mathrm{tr}\thinspace\rho_f(\mathrm{Frob}\_p)=a_p,
-\quad
-\det\rho_f(\mathrm{Frob}\_p)=p^{k-1}
+\rho_f:\mathrm{Gal}(\overline{\mathbb Q}/\mathbb Q)\to\mathrm{GL_2}(\mathbb Q_\ell)
 $$
 
-을 [모듈러 곡선](modular-curves.md) 위 어떤 층의 에탈 코호몰로지에서 구성했다. 그 코호몰로지가 무게 $k-1$ 이므로 Deligne 의 정리에 의해 $\rho_f(\mathrm{Frob}\_p)$ 의 고윳값 $\alpha_p,\beta_p$ 는 $\vert\alpha_p\vert=\vert\beta_p\vert=p^{(k-1)/2}$ 를 만족한다. 따라서
+을 [모듈러 곡선](modular-curves.md) 위 어떤 층의 에탈 코호몰로지에서 구성했다. $N$ 을 나누지 않는 소수 $p$ 에서 이 표현은 다음을 만족한다.
+
+$$
+\begin{aligned}
+\mathrm{tr}\thinspace\rho_f(\mathrm{Frob_p})&=a_p\cr
+\det\rho_f(\mathrm{Frob_p})&=p^{k-1}
+\end{aligned}
+$$
+
+그 코호몰로지가 무게 $k-1$ 이므로 Deligne 의 정리에 의해 $\rho_f(\mathrm{Frob_p})$ 의 고윳값 $\alpha_p,\beta_p$ 는 $\vert\alpha_p\vert=\vert\beta_p\vert=p^{(k-1)/2}$ 를 만족한다. 따라서
 
 $$
 \vert a_p\vert=\vert\alpha_p+\beta_p\vert\le\vert\alpha_p\vert+\vert\beta_p\vert=2p^{(k-1)/2}
@@ -106,7 +116,7 @@ Landau 의 정리(Landau's theorem)는 [Dirichlet 급수](dirichlet-series.md) $
 
 # 활용
 
-- $\Delta$ 는 Hecke 고유형식이므로 $\tau$ 는 곱셈적이고, $\tau(p^2)=\alpha_p^2+\beta_p^2=\tau(p)^2-p^{11}$ 처럼 소수 거듭제곱의 값도 $\alpha_p,\beta_p$ 로 적힌다. 그 결과 $\vert\tau(n)\vert\le d(n)\thinspace n^{11/2}$ 이다. $d(n)$ 은 $n$ 의 약수 개수다. Frobenius 고윳값이 [Hecke 작용소](hecke-operators.md)의 고윳값과 같아지는 자리다.
+- $\Delta$ 는 Hecke 고유형식이므로 $\tau$ 는 곱셈적이고, $\tau(p^2)=\alpha_p^2+\alpha_p\beta_p+\beta_p^2=\tau(p)^2-p^{11}$ 처럼 소수 거듭제곱의 값도 $\alpha_p,\beta_p$ 로 적힌다. 그 결과 $\vert\tau(n)\vert\le d(n)\thinspace n^{11/2}$ 이다. $d(n)$ 은 $n$ 의 약수 개수다. Frobenius 고윳값이 [Hecke 작용소](hecke-operators.md)의 고윳값과 같아지는 자리다.
 - 여러 변수 지수합의 제곱근 크기 상계가 이 정리에서 나온다. Kloosterman 합의 상계 $2\sqrt p$ 는 곡선의 경우인 Weil 의 정리에서 나온다. Katz 의 *Gauss Sums, Kloosterman Sums and Monodromy Groups* 가 이 응용을 정리했다.
 - [모듈러 형식](modular-forms.md)의 계수에 $\vert a_n\vert\le d(n)\thinspace n^{(k-1)/2}$ 의 상계를 준다.
 - 대수기하 부호(algebraic geometry code)의 매개변수는 곡선의 유리점 개수 $N$ 과 종수 $g$ 로 정해지고, Weil 한계 $N\le q+1+2g\sqrt q$ 가 $N$ 의 상한을 준다. Tsfasman–Vlăduţ–Zink 는 유리점이 많은 모듈러 곡선으로 Gilbert–Varshamov 한계(Gilbert–Varshamov bound)를 넘는 부호의 열을 만들었다.

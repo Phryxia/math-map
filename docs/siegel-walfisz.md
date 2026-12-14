@@ -43,7 +43,10 @@ $$
 $q\le\exp(c_1\sqrt{\log x})$ 이면
 
 $$
-\psi(x;q,a)=\frac{x}{\varphi(q)}-\frac{\chi_1(a)}{\varphi(q)}\cdot\frac{x^{\beta_1}}{\beta_1}+O\big(x\exp(-c_2\sqrt{\log x})\big)
+\begin{aligned}
+\psi(x;q,a)&=\frac{x}{\varphi(q)}-\frac{\chi_1(a)}{\varphi(q)}\cdot\frac{x^{\beta_1}}{\beta_1}\cr
+&\quad+O\big(x\exp(-c_2\sqrt{\log x})\big)
+\end{aligned}
 $$
 
 이고, 예외 영점이 없으면 가운데 항이 없다. $c_1,c_2$ 는 계산할 수 있는 절대상수다.[^3]
@@ -84,7 +87,13 @@ $C_A$ 는 존재만 증명되고 증명에서 값이 나오지 않는다.[^3] �
 
 ## 류수의 하한
 
-허이차체 $\mathbb Q(\sqrt D)$ 의 류수는 Dirichlet 의 류수 공식(class number formula)으로 $h(D)=\frac{w\sqrt{\vert D\vert}}{2\pi}L(1,\chi_D)$ 이므로, Siegel 정리에서 모든 $\varepsilon\gt 0$ 에 대해 $h(D)\gt c(\varepsilon)\vert D\vert^{1/2-\varepsilon}$ 이 나온다. 상수가 비유효적이라 이 하한으로는 [류수 1 문제](class-number-one.md)의 판별식 목록을 확정할 수 없다.
+허이차체 $\mathbb Q(\sqrt D)$ 의 류수는 Dirichlet 의 류수 공식(class number formula)으로 다음과 같다. $w$ 는 그 체의 단위근 개수다.
+
+$$
+h(D)=\frac{w\sqrt{\vert D\vert}}{2\pi}L(1,\chi_D)
+$$
+
+그래서 Siegel 정리에서 모든 $\varepsilon\gt 0$ 에 대해 $h(D)\gt c(\varepsilon)\vert D\vert^{1/2-\varepsilon}$ 이 나온다. 상수가 비유효적이라 이 하한으로는 [류수 1 문제](class-number-one.md)의 판별식 목록을 확정할 수 없다.
 
 # 활용
 

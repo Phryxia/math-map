@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (171/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 172 pair-correlation-conjecture.
+상태: 진행 중 (181/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 182 godement-jacquet.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -184,5 +184,15 @@
 | prime-gaps | 아래첨자를 고치고, c 를 임의로 키운 것을 2016 년 두 논문으로, EH 아래 상한을 12(일반화 EH 아래 6)로 바로잡았다 |
 | cramer-conjecture | 수치(0.63, 1229.6, 0.921)와 내용을 확인했고 고칠 곳이 없었다 |
 | riemann-hypothesis | 명시 공식을 aligned 로 나누고, N(100) 주항 계산을 문장으로 풀었으며, 유한체 판본에서 |α|=√q 가 무엇의 크기인지 밝혔다 |
+| pair-correlation-conjecture | F(α,T) 가 min(|α|,1) 로 가는 범위를 α≠0 으로 고치고 α=0 근처 항이 상수 1 을 준다는 것을 밝혔으며, 긴 블록을 나누었다 |
+| selberg-trace-formula | 아래첨자를 고치고, \qquad 로 이은 식을 나누었으며, 예외 영점이 유한 개인 이유를 1/4 미만 고윳값의 유한성으로 바로잡았다 |
+| jacquet-langlands | 아래첨자를 고치고, 1 차원 표현이 Steinberg 의 꼬임에 대응함, Shimura 곡선에 Σ≠∅ 조건, h(11)=2 계산을 넣었다 |
+| siegel-walfisz | ψ(100;4,a) 수치를 확인했고, 예외 영점 점근식을 나누고 류수 공식을 블록으로 뺐다 |
+| siegel-zeros | Landau–Page 증명의 부등식을 블록으로 뺐다. 수치(0.79, 21%)는 맞았다 |
+| linnik-theorem | 명시 공식 블록을 나누고 밀도 추정의 조건을 문장으로 옮겼다 |
+| tate-zeta-integral | 아래첨자와 \vert 를 고치고, 짝으로 이은 식을 나누었으며, 복소 자리 값이 측도 관례에 따라 π 배 달라짐을 적었다 |
+| gauss-sums | 준위를 레벨로 고치고, Jacobi 합 계산과 근 수 식들을 나누었다 |
+| dwork-rationality | 아래첨자를 고치고, Kronecker 판정을 큰 s 에서의 소멸로 바로잡았으며, H₂ 값(−2025)과 Kl 최댓값(7.96)을 계산해 확인했다 |
+| deligne-weil-conjectures | 아래첨자를 고치고, τ(p²)=α²+αβ+β² 로 바로잡았으며, Galois 표현의 조건을 블록으로 나누었다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 다음 문서: 위상순 172 pair-correlation-conjecture.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 다음 문서: 위상순 182 godement-jacquet.

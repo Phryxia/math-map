@@ -9,14 +9,16 @@
 Riemann 의 완비 zeta 함수 $\Lambda(s)=\pi^{-s/2}\Gamma(s/2)\zeta(s)$ 는 $\Lambda(s)=\Lambda(1-s)$ 를 만족한다. 여기서 $\zeta(s)$ 의 Euler 인자 $(1-p^{-s})^{-1}$ 는 소수에서 오고 $\pi^{-s/2}\Gamma(s/2)$ 는 실수 위의 적분에서 오므로, 두 인자가 왜 한 식에 함께 있어야 하는지가 드러나지 않는다. 각 자리 $v$ 에서 국소 zeta 적분을 같은 모양으로 정의하고 자리마다 시험함수를 하나씩 고른다. 유한 자리에서는 정수환의 정의함수 $\mathbf 1_{\mathbb Z_p}$ 이고 무한 자리에서는 Gauss 함수 $e^{-\pi x^2}$ 로, 둘 다 그 자리의 덧셈 [Fourier 변환](fourier-transform.md)에 대해 자기쌍대인 함수다.
 
 $$
-Z_v(f_v,s)=\int_{K_v^\times}f_v(x)\thinspace\vert x\vert\_v^{s}\thickspace d^\times x
+Z_v(f_v,s)=\int_{K_v^\times}f_v(x)\thinspace\vert x\vert_v^{s}\thickspace d^\times x
 $$
 
 두 시험함수의 적분값이 각각 Euler 인자와 감마 인자다.
 
 $$
-Z_p(\mathbf 1_{\mathbb Z_p},s)=\sum_{n\ge0}p^{-ns}=\frac1{1-p^{-s}},\qquad
-Z_\infty(e^{-\pi x^2},s)=2\int_0^\infty e^{-\pi x^2}x^{s}\frac{dx}{x}=\pi^{-s/2}\Gamma(s/2)
+\begin{aligned}
+Z_p(\mathbf 1_{\mathbb Z_p},s)&=\sum_{n\ge0}p^{-ns}=\frac1{1-p^{-s}}\cr
+Z_\infty(e^{-\pi x^2},s)&=2\int_0^\infty e^{-\pi x^2}x^{s}\frac{dx}{x}=\pi^{-s/2}\Gamma(s/2)
+\end{aligned}
 $$
 
 모든 자리에서 곱하면 $\Lambda(s)=Z_\infty(e^{-\pi x^2},s)\prod_pZ_p(\mathbf 1_{\mathbb Z_p},s)$ 이다. 곧 $\Lambda(s)$ 는 아델 위의 함수 $f=e^{-\pi x_\infty^2}\prod_p\mathbf 1_{\mathbb Z_p}$ 를 이델 위에서 적분한 값 하나다. 이 적분에 아델의 Poisson 합공식을 쓰면 $\Lambda(s)=\Lambda(1-s)$ 가 나오고, 수체 $K$ 에서도 자리만 바꿔 같은 계산이 된다. 이 이델 위의 적분이 Tate 의 zeta 적분이고, Tate 의 1950 년 학위논문[^1]이 이 방법을 세웠다.
@@ -55,17 +57,19 @@ Tate 의 zeta 적분은 $\mathbb R_{\gt 0}$ 대신 이델류군 $K^\times\backsl
 
 **Hecke 지표(Hecke character)** 는 이델류군의 연속 준지표 $\chi\colon K^\times\backslash\mathbb A_K^\times\to\mathbb C^\times$ 다. $K^\times$ 에서 자명하다는 조건이 고전적 서술의 "무한 자리에서의 조건 + 법 $\mathfrak m$ 에서의 합동 조건" 을 한꺼번에 담는다.
 
-$f\in\mathcal S(\mathbb A_K)$ 와 Hecke 지표 $\chi$ 에 대해 **대역 zeta 적분(global zeta integral)** 을 정의한다.
+$f\in\mathcal S(\mathbb A_K)$ 와 Hecke 지표 $\chi$ 에 대해 **대역 zeta 적분(global zeta integral)** 을 정의한다. 측도 $d^\times x$ 는 국소 측도 $dx_v/\vert x_v\vert_v$ 들을 정규화해 곱한 것이다.
 
 $$
-Z(f,\chi,s)=\int_{\mathbb A_K^\times}f(x)\thinspace\chi(x)\thinspace|x|\_{\mathbb A}^{s}\thickspace d^\times x,\qquad
-d^\times x=\prod_v\frac{dx_v}{|x_v|\_v}\ (\text{정규화})
+Z(f,\chi,s)=\int_{\mathbb A_K^\times}f(x)\thinspace\chi(x)\thinspace\vert x\vert_{\mathbb A}^{s}\thickspace d^\times x
 $$
 
 $\chi$ 가 유니터리이면 $\mathrm{Re}(s)\gt 1$ 에서 절대수렴한다. $f=\bigotimes f_v$ 이면 적분이 자리마다 쪼개진다.
 
 $$
-Z(f,\chi,s)=\prod_vZ_v(f_v,\chi_v,s),\qquad Z_v(f_v,\chi_v,s)=\int_{K_v^\times}f_v(x)\chi_v(x)|x|\_v^{s}\thinspace d^\times x
+\begin{aligned}
+Z(f,\chi,s)&=\prod_vZ_v(f_v,\chi_v,s)\cr
+Z_v(f_v,\chi_v,s)&=\int_{K_v^\times}f_v(x)\chi_v(x)\vert x\vert_v^{s}\thinspace d^\times x
+\end{aligned}
 $$
 
 # 성질
@@ -89,6 +93,8 @@ $$
 | $v$ 실수 | $e^{-\pi x^2}$ | $\pi^{-s/2}\Gamma(s/2)$ |
 | $v$ 복소수 | $e^{-2\pi\vert z\vert^2}$ | $2(2\pi)^{-s}\Gamma(s)$ |
 
+복소 자리의 값은 측도를 어떻게 정규화하느냐에 따라 상수배가 달라진다. Tate 의 자기쌍대 측도로 계산하면 $(2\pi)^{1-s}\Gamma(s)$ 이고, 표의 값은 이것을 $\pi$ 로 나눈 관례다.
+
 국소 함수방정식(local functional equation)은 각 자리에서 따로 성립한다. $f_v$ 를 바꿔 가며 두 적분의 비를 보면 $f_v$ 에 의존하지 않는 인자가 남는다.
 
 $$
@@ -109,12 +115,12 @@ $\gamma_v$ 는 국소 $L$ 인자의 비와 근 수(root number) $\varepsilon_v(\
 
 증명의 요지는 세 단계다.
 
-1. 이델군을 $|x|\_{\mathbb A}$ 로 층층이 자른다. $\mathbb A_K^\times\cong\mathbb A_K^1\times\mathbb R_{\gt 0}$ 이므로 적분이 $\int_0^\infty\big(\int_{\mathbb A^1}\cdots\big)t^s\thinspace dt/t$ 가 된다.
+1. 이델군을 노름 $\vert x\vert_{\mathbb A}=t$ 의 값으로 층층이 자른다. $\mathbb A_K^\times\cong\mathbb A_K^1\times\mathbb R_{\gt 0}$ 이므로 적분이 노름 1 이델군 $\mathbb A_K^1$ 위의 안쪽 적분과 $t\gt 0$ 위의 바깥 적분으로 나뉜다. 바깥 적분은 안쪽 적분값에 $t^s$ 를 곱해 $dt/t$ 로 적분한다.
 2. $t\ge1$ 부분은 $f$ 의 급감으로 모든 $s$ 에서 수렴하는 정함수다.
 3. $t\lt 1$ 부분에 Riemann–Roch 항등식(Riemann–Roch identity)을 쓴다. $\mathrm{vol}(\mathbb A_K/K)=1$ 인 Poisson 합공식을 $x$ 배 만큼 늘린 것이고 다음과 같다.
 
 $$
-\sum_{\alpha\in K}f(\alpha x)=\frac1{|x|\_{\mathbb A}}\sum_{\alpha\in K}\hat f\negthinspace\left(\frac\alpha x\right)
+\sum_{\alpha\in K}f(\alpha x)=\frac1{\vert x\vert_{\mathbb A}}\sum_{\alpha\in K}\hat f\negthinspace\left(\frac\alpha x\right)
 $$
 
 셋째 단계에서 양변을 $t\lt 1$ 구간에서 적분하면 $x\mapsto x^{-1}$ 치환으로 $t\ge1$ 구간의 $\hat f$ 적분이 나온다. 이 과정에서 $\alpha=0$ 항이 따로 남아 $f(0)/s$ 와 $\hat f(0)/(1-s)$ 꼴의 극 두 개를 만든다.
@@ -123,20 +129,20 @@ $$
 
 ## 측도 정규화와 판별식
 
-$\mathrm{vol}(\mathbb A_K/K)=1$ 이라는 정규화를 국소 측도의 곱으로 풀어 쓰면, 유한 자리에서 $\mathrm{vol}(\mathcal O_v)=1$ 이 아니라 $N\mathfrak d_v^{-1/2}$ 여야 한다. 차분 아이디얼 $\mathfrak d$ 의 노름이 판별식 $|d_K|$ 이므로 전체에서 $|d_K|^{-1/2}$ 가 빠져나오고, $|x|^s$ 를 곱한 뒤에는 $|d_K|^{s/2}$ 로 나타난다. 완비 zeta 함수
+$\mathrm{vol}(\mathbb A_K/K)=1$ 이라는 정규화를 국소 측도의 곱으로 풀어 쓰면, 유한 자리에서 $\mathrm{vol}(\mathcal O_v)=1$ 이 아니라 $N\mathfrak d_v^{-1/2}$ 여야 한다. 차분 아이디얼 $\mathfrak d$ 의 노름이 판별식 $\vert d_K\vert$ 이므로 전체에서 $\vert d_K\vert^{-1/2}$ 가 빠져나오고, $\vert x\vert^s$ 를 곱한 뒤에는 $\vert d_K\vert^{s/2}$ 로 나타난다. 완비 zeta 함수는 다음과 같다.
 
 $$
-\Lambda_K(s)=|d_K|^{s/2}\Big(\pi^{-s/2}\Gamma(s/2)\Big)^{r_1}\Big(2(2\pi)^{-s}\Gamma(s)\Big)^{r_2}\zeta_K(s),\qquad \Lambda_K(s)=\Lambda_K(1-s)
+\Lambda_K(s)=\vert d_K\vert^{s/2}\Big(\pi^{-s/2}\Gamma(s/2)\Big)^{r_1}\Big(2(2\pi)^{-s}\Gamma(s)\Big)^{r_2}\zeta_K(s)
 $$
 
-의 판별식, 감마 인자, $\zeta_K$ 가 모두 국소 적분과 측도 정규화에서 나온다.
+이 함수는 $\Lambda_K(s)=\Lambda_K(1-s)$ 를 만족하고, 그 판별식, 감마 인자, $\zeta_K$ 가 모두 국소 적분과 측도 정규화에서 나온다.
 
 ## 유수와 유수 공식
 
 $\chi$ 가 자명할 때 $s=1$ 의 유수가 $\kappa=\mathrm{vol}(\mathbb A_K^1/K^\times)$ 라는 것이 위 정리의 내용이다. 아델의 [콤팩트성](compactness.md)을 써서 이 부피를 계산하면 류수(class number) $h$, 조절자(regulator) $R$, 1 의 거듭제곱근의 개수 $w$, 판별식으로 표현된다.
 
 $$
-\mathop{\mathrm{Res}}\_{s=1}\zeta_K(s)=\frac{2^{r_1}(2\pi)^{r_2}hR}{w\sqrt{|d_K|}}
+\mathrm{Res_{s=1}}\thinspace\zeta_K(s)=\frac{2^{r_1}(2\pi)^{r_2}hR}{w\sqrt{\vert d_K\vert}}
 $$
 
 이것이 Dirichlet 의 류수 공식(class number formula)이다. $h$ 는 노름 1 이델류군을 아이디얼류로 나눈 조각의 개수, $R$ 은 단원 격자의 기본 영역의 부피이고, $w$ 와 $\sqrt{\vert d_K\vert}$ 는 측도 정규화에서 나온다.
@@ -158,10 +164,10 @@ $\mathbb F_q(T)$ 같은 함수체에서도 아델과 이델이 그대로 정의�
 
 ## 이후의 발전
 
-Godement 와 Jacquet 이 이 논문을 $\mathrm{GL}\_n$ 으로 올렸다. 시험함수를 [행렬](matrices.md) 공간 $M_n(\mathbb A)$ 위에서 잡고 자기동형 표현 $\pi$ 의 행렬 계수를 곱해 적분하면
+Godement 와 Jacquet 이 이 논문을 $\mathrm{GL_n}$ 으로 올렸다. 시험함수를 [행렬](matrices.md) 공간 $M_n(\mathbb A)$ 위에서 잡고 자기동형 표현 $\pi$ 의 행렬 계수를 곱해 적분하면
 
 $$
-Z(f,\pi,s)=\int_{\mathrm{GL}\_n(\mathbb A)}f(g)\thinspace\langle\pi(g)v,\tilde v\rangle\thinspace|\det g|^{s+\frac{n-1}2}\thinspace dg
+Z(f,\pi,s)=\int_{\mathrm{GL_n}(\mathbb A)}f(g)\thinspace\langle\pi(g)v,\tilde v\rangle\thinspace\vert\det g\vert^{s+\frac{n-1}2}\thinspace dg
 $$
 
 가 되고, 같은 논법이 $L(s,\pi)$ 의 해석적 접속과 함수방정식을 준다. $n=1$ 이 Tate 의 zeta 적분이다. [Langlands 강령](langlands-program.md)에서 [Rankin–Selberg 적분](rankin-selberg.md)처럼 자기동형 표현의 $L$ 함수를 군 위의 적분으로 다루는 방법이 이 꼴을 따른다.

@@ -11,7 +11,10 @@ $q$ 와 서로소인 $a$ 를 고르고, $p\equiv a\pmod q$ 인 소수를 찾을 
 $\psi(x;q,a)$ 는 지표마다 [Dirichlet L 함수](dirichlet-l-functions.md) $L(s,\chi)$ 의 영점 $\rho=\beta+i\gamma$ 에서 나오는 항으로 쓰인다.
 
 $$
-\psi(x;q,a)=\frac{x}{\varphi(q)}-\frac1{\varphi(q)}\sum_{\chi}\overline{\chi}(a)\sum_{\rho}\frac{x^\rho}{\rho}+(\text{작은 항})
+\begin{aligned}
+\psi(x;q,a)&=\frac{x}{\varphi(q)}-\frac1{\varphi(q)}\sum_{\chi}\overline{\chi}(a)\sum_{\rho}\frac{x^\rho}{\rho}\cr
+&\quad+(\text{작은 항})
+\end{aligned}
 $$
 
 $x=q^L$ 로 두고 영점이 $\beta\le 1-c/\log q$ 에만 있다고 하면 영점 하나의 항은 주항의 $x^{\beta-1}\le e^{-cL}$ 배 이하다. 그런데 높이 $1$ 이하의 영점만 세어도 지표 $\varphi(q)$ 개에 걸쳐 $\varphi(q)\log q$ 개쯤 있어서, 항마다 $e^{-cL}$ 로 막으면 그 합이 주항보다 작아지는 데 $L$ 이 $\log q$ 의 상수배 이상이어야 한다. 그러면 $x=q^L$ 이 $q$ 의 거듭제곱이 아니다.
@@ -30,10 +33,10 @@ $\gcd(a,q)=1$ 에 대해 $p\equiv a\pmod q$ 인 가장 작은 소수를 $p(q,a)$
 
 법 $q$ 의 모든 지표 $\chi$ 에 걸쳐, $L(s,\chi)$ 의 영점 가운데 $\beta\ge\alpha$, $\vert\gamma\vert\le T$ 인 것의 개수를 $N(\alpha,T,q)$ 라 한다. $q=3$ 이면 주지표의 $L(s,\chi_0)=\zeta(s)(1-3^{-s})$ 는 높이 $1$ 이하에서 실수부 $0$ 인 영점만 갖고, 다른 지표의 첫 영점은 높이 약 $8.04$ 에 있으므로 $N(1/2,1,3)=0$ 이다.
 
-절대상수 $c'$ 에 대한 부등식
+절대상수 $c'$ 에 대해 $T\ge 1$ 에서 성립하는 부등식
 
 $$
-N(\alpha,T,q)\ll(qT)^{c'(1-\alpha)}\qquad(T\ge 1)
+N(\alpha,T,q)\ll(qT)^{c'(1-\alpha)}
 $$
 
 을 **로그 없는 영점 밀도 추정(log-free zero density estimate)** 이라 한다.[^2] 같은 꼴의 추정 가운데 오른쪽에 $\log(qT)$ 의 거듭제곱 인수가 곱해진 것과 구별하는 이름이다.

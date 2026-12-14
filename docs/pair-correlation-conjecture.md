@@ -24,20 +24,23 @@ $T$ 로 미분하면 높이 $T$ 근처에서 단위 길이당 영점이 $\ln(T/2
 
 ## 정규화한 영점
 
-[Riemann 가설](riemann-hypothesis.md) 아래 비자명한 영점을 $\rho=\tfrac12+i\gamma$ 로 쓰면 $\gamma$ 가 [실수](real-numbers.md)다. 정규화한 영점은 다음이다.
+[Riemann 가설](riemann-hypothesis.md) 아래 비자명한 영점을 $\rho=1/2+i\gamma$ 로 쓰면 $\gamma$ 가 [실수](real-numbers.md)다. 정규화한 영점은 다음이다.
 
 $$
 \tilde\gamma=\frac{\gamma}{2\pi}\ln\frac{\gamma}{2\pi}
 $$
 
-높이 $T$ 까지 영점이 $N(T)$ 개 있고 $\tilde\gamma$ 의 최댓값이 $N(T)$ 규모이므로 $\tilde\gamma$ 의 평균 간격은 $1$ 이다. 처음 세 영점 $\gamma\approx 14.135,\ 21.022,\ 25.011$ 은 $\tilde\gamma\approx 1.824,\ 4.041,\ 5.499$ 가 된다.
+높이 $T$ 까지 영점이 $N(T)$ 개 있고 $\tilde\gamma$ 의 최댓값이 $N(T)$ 규모이므로 $\tilde\gamma$ 의 평균 간격은 $1$ 이다. 처음 세 영점 $\gamma\approx 14.135$, $21.022$, $25.011$ 은 각각 $\tilde\gamma\approx 1.824$, $4.041$, $5.499$ 가 된다.
 
 ## 쌍 상관 추측
 
 $0\lt a\lt b$ 인 모든 $a,b$ 에 대해 다음이 성립한다는 추측이다.[^1]
 
 $$
-\lim_{T\to\infty}\frac{1}{N(T)}\char35{}\lbrace (\gamma,\gamma'):\thinspace 0\lt\gamma,\gamma'\le T,\thinspace a\le\tilde\gamma'-\tilde\gamma\le b\rbrace=\int_a^b\left(1-\left(\frac{\sin\pi u}{\pi u}\right)^2\right)du
+\begin{aligned}
+&\lim_{T\to\infty}\frac{1}{N(T)}\char35{}\lbrace (\gamma,\gamma'):\thinspace 0\lt\gamma,\gamma'\le T,\thinspace a\le\tilde\gamma'-\tilde\gamma\le b\rbrace\cr
+&\quad=\int_a^b\left(1-\left(\frac{\sin\pi u}{\pi u}\right)^2\right)du
+\end{aligned}
 $$
 
 피적분 함수는 sine 핵(sine kernel) $K(x,y)=\sin\pi(x-y)/\pi(x-y)$ 를 가진 [결정점과정](determinantal-point-process.md)의 두 점 상관함수다. 무작위 Hermite 행렬의 고윳값을 스펙트럼 안쪽에서 확대하면 같은 과정이 나온다.
@@ -50,7 +53,7 @@ $$
 F(\alpha,T)=\left(\frac{T}{2\pi}\ln T\right)^{-1}\sum_{0\lt\gamma,\gamma'\le T}T^{i\alpha(\gamma-\gamma')}w(\gamma-\gamma')
 $$
 
-$F$ 는 $\alpha$ 에 대해 짝함수이고 음이 아니다. 쌍 상관 추측은 고정된 모든 $\alpha$ 에서 $F(\alpha,T)\to\min(\vert\alpha\vert,1)$ 인 것과 동치다. $\min(\vert\alpha\vert,1)$ 의 [Fourier 변환](fourier-transform.md)의 역변환이 $\delta(u)+1-(\sin\pi u/\pi u)^2$ 이고, 델타 항은 $\gamma=\gamma'$ 인 쌍에서 온다.
+$F$ 는 $\alpha$ 에 대해 짝함수이고 음이 아니다. 쌍 상관 추측은 $0$ 이 아닌 고정된 모든 $\alpha$ 에서 $F(\alpha,T)\to\min(\vert\alpha\vert,1)$ 인 것과 동치다. $F$ 에는 $\alpha=0$ 근처에서만 큰 항 $T^{-2\vert\alpha\vert}\ln T$ 도 있고, 이 항은 $T\to\infty$ 에서 $\delta(\alpha)$ 가 된다. $\min(\vert\alpha\vert,1)+\delta(\alpha)$ 의 [Fourier 변환](fourier-transform.md)의 역변환이 $\delta(u)+1-(\sin\pi u/\pi u)^2$ 이다. $\delta(u)$ 는 $\gamma=\gamma'$ 인 쌍에서 오고, 상수 $1$ 은 $\alpha=0$ 근처의 그 항에서 온다.
 
 # 성질
 
@@ -78,9 +81,9 @@ $F$ 의 같은 범위에서 이웃 영점의 정규화한 간격의 하극한이
 
 # 활용
 
-- Keating 과 Snaith 는 CUE(circular unitary ensemble)의 특성다항식 $\vert\Lambda(\theta)\vert^{2k}$ 의 평균을 [Haar 측도](haar-measure.md)로 계산해 $\frac{1}{T}\int_0^T\vert\zeta(\tfrac12+it)\vert^{2k}dt$ 의 $(\ln T)^{k^2}$ 계수를 예측했다.[^3] $k=1,2$ 에서 이 예측은 고전적으로 증명된 값과 맞는다.
+- Keating 과 Snaith 는 CUE(circular unitary ensemble)의 특성다항식 $\vert\Lambda(\theta)\vert^{2k}$ 의 평균을 [Haar 측도](haar-measure.md)로 계산해, $\vert\zeta(1/2+it)\vert^{2k}$ 을 $0\le t\le T$ 에서 평균한 값의 $(\ln T)^{k^2}$ 계수를 예측했다.[^3] $k=1,2$ 에서 이 예측은 고전적으로 증명된 값과 맞는다.
 - Katz 와 Sarnak 는 [유한체](finite-fields.md) 위 곡선족의 Frobenius 고윳값 통계가 그 족의 monodromy 군으로 정해짐을 증명했다.[^4] 곡선에 대한 Riemann 가설이 증명되어 있어 이 족에서는 영점 통계가 정리이고, 같은 대칭형 분류를 수체의 $L$ 함수족으로 옮긴 것이 저수준 통계 추측이다.
-- [Dirichlet L 함수](dirichlet-l-functions.md)의 족에서 $L(\tfrac12,\chi)\ne 0$ 인 지표의 비율 하한은 저수준 영점 밀도를 계산해 얻는다. 쌍 상관과 같은 가중 합을 족 전체에 대해 평균하는 방식이다.
+- [Dirichlet L 함수](dirichlet-l-functions.md)의 족에서 $L(1/2,\chi)\ne 0$ 인 지표의 비율 하한은 저수준 영점 밀도를 계산해 얻는다. 쌍 상관과 같은 가중 합을 족 전체에 대해 평균하는 방식이다.
 - 임계선 위 영점을 Hermite 행렬의 고윳값으로 보는 이 대응이 [Wigner 반원법칙](wigner-semicircle.md)을 비롯한 무작위 행렬 결과를 $L$ 함수 예측에 쓰는 근거다.
 
 [^1]: H. L. Montgomery, "The pair correlation of zeros of the zeta function", Analytic Number Theory, Proc. Sympos. Pure Math. 24, AMS, 1973, 181-193.
