@@ -30,23 +30,37 @@ $\alpha$ 를 $f$ 의 근으로 둔다. $f(31)=n\equiv 0\pmod n$ 이므로 $\alph
 
 ## 다항식과 준동형
 
-$n$ 은 소수의 거듭제곱이 아닌 홀수 합성수다. 차수 $d$ 와 정수 $m$ 을 골라 $n$ 을 $m$ 진법으로 펼친 계수로 일계수 다항식(monic polynomial)
+$n$ 은 소수의 거듭제곱이 아닌 홀수 합성수다. 차수 $d$ 와 정수 $m$ 을 골라 $n$ 을 $m$ 진법으로 펼친 계수로 일계수 다항식(monic polynomial)을 만든다. $m$ 을 $n$ 의 $d$ 제곱근보다 조금 작게 잡으면 맨 앞 자리가 $1$ 이 되어 일계수가 된다.
 
 $$
-f(x)=x^d+c_{d-1}x^{d-1}+\dots+c_0,\qquad f(m)=n,\quad 0\le c_i\lt m
+\begin{aligned}
+f(x)&=x^d+c_{d-1}x^{d-1}+\dots+c_0\cr
+f(m)&=n\cr
+0&\le c_i\lt m
+\end{aligned}
 $$
 
-을 만든다. $f$ 는 기약이라고 둔다. 기약이 아니면 $f=gh$ 에서 $n=g(m)h(m)$ 이 인수분해를 준다.
+$f$ 는 기약이라고 둔다. 기약이 아니면 $f=gh$ 에서 $n=g(m)h(m)$ 이 인수분해를 준다.
 
 $\alpha$ 를 $f$ 의 복소근 하나로 두고 [대수적 수체](algebraic-number-fields.md) $K=\mathbb Q(\alpha)$ 의 부분환 $\mathbb Z\lbrack\alpha\rbrack$ 을 쓴다. $\varphi:\mathbb Z\lbrack\alpha\rbrack\to\mathbb Z/n\mathbb Z$ 는 $\alpha\mapsto m\bmod n$ 으로 정해지는 환 준동형이다.
 
-$F(a,b)=b^d f(a/b)$ 를 $f$ 의 동차화(homogenization)라 한다. $f$ 가 일계수이므로 $a-b\alpha$ 의 노름은
+$f$ 의 각 항에 $b$ 를 곱해 모든 항의 차수를 $d$ 로 맞춘 다항식을 $f$ 의 동차화(homogenization) $F$ 라 한다.
 
 $$
-N(a-b\alpha)=\prod_{i=1}^d(a-b\alpha_i)=b^d\prod_{i=1}^d\Bigl(\frac ab-\alpha_i\Bigr)=F(a,b)
+F(a,b)=b^d f(a/b)
 $$
 
-이다. 여기서 $\alpha_1,\dots,\alpha_d$ 는 $f$ 의 근이다. 직관 절의 $f$ 에서는 다음과 같다.
+$a-b\alpha$ 의 노름은 $\alpha$ 를 $f$ 의 근 $\alpha_1,\dots,\alpha_d$ 로 바꾼 값들의 곱이다. $f$ 가 일계수이므로 $f(x)$ 가 $x-\alpha_i$ 들의 곱이고, 그래서 노름이 $F(a,b)$ 와 같다.
+
+$$
+\begin{aligned}
+N(a-b\alpha)&=\prod_{i=1}^d(a-b\alpha_i)\cr
+&=b^d\prod_{i=1}^d\Bigl(\frac ab-\alpha_i\Bigr)\cr
+&=b^df(a/b)=F(a,b)
+\end{aligned}
+$$
+
+직관 절의 $f$ 에서는 다음과 같다.
 
 $$
 F(a,b)=a^3+15a^2b+29ab^2+8b^3
@@ -73,8 +87,17 @@ $\gcd(a,b)=1$ 인 쌍 $(a,b)$ 에서 $a-bm$ 이 $B$-매끄럽고 $F(a,b)$ 도 $B
 1. 다항식 선택. $d$ 와 $m$ 을 정해 $f$ 를 만든다.
 2. 체. $b$ 를 고정하고 $a$ 를 구간에서 돌린다. 유리 쪽은 $a\equiv bm\pmod p$ 인 자리에, 대수 쪽은 $a\equiv br\pmod p$ 인 자리에 $\log p$ 를 더한다. 두 합이 모두 큰 자리만 실제로 나누어 관계인지 확인한다.
 3. 선형대수. 관계를 인수 기저의 크기보다 많이 모아, 지수 벡터의 합이 $0$ 인 부분집합 $S$ 를 찾는다.
-4. 제곱근. $y=\sqrt{\prod_{S}(a-bm)}$ 을 정수에서, $\gamma=\sqrt{\prod_{S}(a-b\alpha)}$ 를 $\mathbb Z\lbrack\alpha\rbrack$ 에서 구한다.
+4. 제곱근. 정수 $y$ 와 $\mathbb Z\lbrack\alpha\rbrack$ 의 원소 $\gamma$ 를 아래 식이 성립하게 구한다.
 5. 인수. $\gcd(\varphi(\gamma)-y,n)$ 을 계산한다.
+
+$$
+\begin{aligned}
+y^2&=\prod_{S}(a-bm)\cr
+\gamma^2&=\prod_{S}(a-b\alpha)
+\end{aligned}
+$$
+
+$\varphi(a-b\alpha)=a-bm$ 이므로 $\varphi(\gamma)^2\equiv y^2\pmod n$ 이고, $\varphi(\gamma)\not\equiv\pm y$ 이면 5 단계의 gcd 가 자명하지 않은 인수다.
 
 ```javascript
 // 1 단계. n 을 m 진법으로 펼친 계수가 f 의 계수다. iroot(n, d) 는 n 의 d 제곱근의 정수 부분.
@@ -100,7 +123,13 @@ $\prod_S(a-b\alpha)$ 가 $\mathbb Z\lbrack\alpha\rbrack$ 에서 제곱이면 그
 - 류군(class group)의 $2$-부분이 자명하지 않으면 아이디얼의 제곱근이 주 아이디얼이 아닐 수 있다.
 - 단수군(unit group)의 원소는 아이디얼로는 보이지 않는다. 제곱이 아닌 단수가 곱에 섞일 수 있다.
 
-Adleman 은 셋을 한꺼번에 처리하는 이차 지표(quadratic character)를 주었다. 대수 인수 기저 밖의 쌍 $(q,s)$ 에서 Legendre 기호 $\bigl(\tfrac{a-bs}{q}\bigr)$ 를 지수 벡터에 성분으로 더한다. 제곱이면 이 기호가 모두 $1$ 이므로, 이런 성분을 수십 개 더하면 남는 장애가 높은 확률로 사라진다.[^2]
+Adleman 은 셋을 한꺼번에 처리하는 이차 지표(quadratic character)를 주었다. 대수 인수 기저 밖의 쌍 $(q,s)$ 마다, $a-bs$ 가 법 $q$ 에서 제곱수인지를 나타내는 Legendre 기호를 지수 벡터의 성분으로 더한다.
+
+$$
+\Bigl(\frac{a-bs}{q}\Bigr)\in\lbrace 1,-1\rbrace
+$$
+
+$a-b\alpha$ 를 아이디얼 $(q,\alpha-s)$ 로 나눈 나머지가 $a-bs$ 이므로, $\prod_S(a-b\alpha)$ 가 제곱이면 $S$ 위에서 이 기호들의 곱이 모두 $1$ 이다. 그래서 이런 성분을 수십 개 더하면 남는 장애가 높은 확률로 사라진다.[^2]
 
 ## 복잡도
 
@@ -110,7 +139,13 @@ $$
 L_n\lbrack\alpha,c\rbrack=\exp\Bigl(\bigl(c+o(1)\bigr)(\log n)^\alpha(\log\log n)^{1-\alpha}\Bigr)
 $$
 
-정리. $d=\bigl((3+o(1))\log n/\log\log n\bigr)^{1/3}$ 으로 잡으면 수체 체의 발견적(heuristic) 기대 시간은 $L_n\lbrack 1/3,(64/9)^{1/3}\rbrack$ 이다.[^1]
+$\alpha=1$ 이면 $n$ 의 거듭제곱, $\alpha=0$ 이면 $\log n$ 의 거듭제곱이고, $\alpha$ 가 그 사이에서 시간이 얼마나 빨리 자라는지를 정한다.
+
+정리. 차수를 아래처럼 잡으면 수체 체의 발견적(heuristic) 기대 시간은 $L_n\lbrack 1/3,(64/9)^{1/3}\rbrack$ 이다.[^1]
+
+$$
+d=\Bigl(\bigl(3+o(1)\bigr)\frac{\log n}{\log\log n}\Bigr)^{1/3}
+$$
 
 증명의 요지. $\vert a\vert,\vert b\vert\le u$ 이면 $\vert a-bm\vert\le 2un^{1/d}$ 이고 $\vert F(a,b)\vert\le(d+1)u^dn^{1/d}$ 이다. 두 수의 곱은 $u^{d+1}n^{2/d}$ 정도다.
 

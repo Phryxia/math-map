@@ -22,7 +22,7 @@ $$
 
 ## 곱셈적 위수
 
-$\gcd(n,r)=1$ 일 때 $n$ 의 법 $r$ **곱셈적 위수(multiplicative order)** $\mathrm{ord}\_r(n)$ 은 $n^k\equiv1\pmod r$ 인 가장 작은 양의 정수 $k$ 다. $2,4,8,16$ 을 $5$ 로 나눈 나머지가 $2,4,3,1$ 이므로 $\mathrm{ord}\_5(2)=4$ 다.
+$\gcd(n,r)=1$ 일 때 $n$ 의 법 $r$ **곱셈적 위수(multiplicative order)** $\mathrm{ord_r}(n)$ 은 $n^k\equiv1\pmod r$ 인 가장 작은 양의 정수 $k$ 다. $2,4,8,16$ 을 $5$ 로 나눈 나머지가 $2,4,3,1$ 이므로 $\mathrm{ord_5}(2)=4$ 다.
 
 ## 알고리즘
 
@@ -50,9 +50,9 @@ function aks(n) {
 
 첫 줄의 완전거듭제곱(perfect power) 판정은 $n=a^b$ $(b\gt 1)$ 인 정수 $a,b$ 가 있는지 본다. 둘째 줄의 반복은 $\gcd(r,n)\gt 1$ 인 $r$ 에서도 멈추고, 그런 $r$ 은 다음 반복이 합성수로 판정하거나 $n\le r$ 인 경우로 넘긴다.
 
-$n=561$ 이면 $\log^2 561\approx83.4$ 이고, $r=2$ 에서 $\mathrm{ord}\_2(561)=1$ 이라 $r=3$ 으로 넘어가 $\gcd(3,561)=3$ 에서 반복이 멈춘다. 다음 반복이 $a=3$ 에서 $\gcd(3,561)\gt 1$ 을 보고 합성수로 판정한다.
+$n=561$ 이면 $\log^2 561\approx83.4$ 이고, $r=2$ 에서 $\mathrm{ord_2}(561)=1$ 이라 $r=3$ 으로 넘어가 $\gcd(3,561)=3$ 에서 반복이 멈춘다. 다음 반복이 $a=3$ 에서 $\gcd(3,561)\gt 1$ 을 보고 합성수로 판정한다.
 
-$n=31$ 이면 $\log^2 31\approx24.5$ 이고 $\mathrm{ord}\_{29}(31)=28$ 이라 $r=29$ 에서 멈춘다. $2\le a\le29$ 는 모두 $31$ 과 서로소이고 $31\gt 29$ 이므로 마지막 반복으로 간다. $\ell=\lfloor\sqrt{28}\cdot\log31\rfloor=26$ 이고, $a=1,\dots,26$ 마다 $(X+a)^{31}\equiv X^2+a$ 를 $X^{29}-1$ 과 $31$ 을 법으로 확인한다. $31$ 이 소수이므로 모두 통과해 PRIME 이 나온다.
+$n=31$ 이면 $\log^2 31\approx24.5$ 이다. $r=2,\dots,28$ 에서는 위수가 $24.5$ 이하라 넘어가고, $31\equiv2\pmod{29}$ 이고 $2$ 의 거듭제곱은 $2^{28}$ 에서 처음 $1$ 이 되므로 $\mathrm{ord_{29}}(31)=28$ 이라 $r=29$ 에서 멈춘다. $2\le a\le29$ 는 모두 $31$ 과 서로소이고 $31\gt 29$ 이므로 마지막 반복으로 간다. $\ell=\lfloor\sqrt{28}\cdot\log31\rfloor=26$ 이고, $a=1,\dots,26$ 마다 $(X+a)^{31}\equiv X^2+a$ 를 $X^{29}-1$ 과 $31$ 을 법으로 확인한다. $31$ 이 소수이므로 모두 통과해 PRIME 이 나온다.
 
 # 성질
 
@@ -66,7 +66,15 @@ $$
 
 인 것이 동치다.
 
-증명의 요지. $X^i$ 의 계수는 $\binom ni a^{n-i}$ 다. $n$ 이 소수이면 $0\lt i\lt n$ 에서 $\binom ni\equiv0$ 이고 Fermat 소정리로 $a^n\equiv a$ 다. $n$ 이 합성수이고 $q$ 가 $n$ 의 소인수이며 $q^k$ 가 $n$ 을 정확히 나누면, $q^k$ 는 $\binom nq$ 를 나누지 않고 $a^{n-q}$ 와 서로소이므로 $X^q$ 의 계수가 $n$ 을 법으로 $0$ 이 아니다.
+증명의 요지. $(X+a)^n$ 에서 $X^i$ 의 계수는 $\binom ni a^{n-i}$ 다. $n$ 이 소수이면 $0\lt i\lt n$ 에서 $\binom ni\equiv0$ 이고 Fermat 소정리로 상수항이 $a^n\equiv a$ 다.
+
+$n$ 이 합성수이면 소인수 $q$ 를 하나 잡고, $q^k$ 가 $n$ 을 나누되 $q^{k+1}$ 은 나누지 않는다고 하자. $X^q$ 의 계수에 든 이항계수를 쓰면 다음과 같다.
+
+$$
+\binom nq=\frac{n(n-1)\cdots(n-q+1)}{q!}
+$$
+
+분자에서 $n$ 은 $q^k$ 로 나누어지고, $n-1,\dots,n-q+1$ 은 $n$ 과 $q$ 미만만큼 차이 나서 $q$ 로 나누어지지 않는다. 분모 $q!$ 에는 $q$ 가 한 번 들어 있다. 그래서 $\binom nq$ 를 나누는 $q$ 의 거듭제곱은 정확히 $q^{k-1}$ 이고, $q^k$ 는 $\binom nq$ 를 나누지 않는다. $a$ 는 $n$ 과 서로소라 $a^{n-q}$ 도 $q$ 와 서로소이므로, $X^q$ 의 계수가 $q^k$ 로, 따라서 $n$ 으로 나누어지지 않는다. 우변 $X^n+a$ 에는 $X^q$ 항이 없으므로 합동이 깨진다.
 
 ## 정확성
 
@@ -75,7 +83,7 @@ $$
 $n$ 이 소수이면 앞 절의 동치로 모든 시험을 통과한다. 반대 방향의 증명의 요지는 다음과 같다. $n$ 이 시험을 통과하고 $p$ 가 $n$ 의 소인수라 한다.
 
 1. 수 $m$ 이 다항식 $f$ 에 대해 $f(X)^m\equiv f(X^m)$ 을 $X^r-1$ 과 $p$ 를 법으로 만족하면 $m$ 을 $f$ 에 대해 내성적(introspective)이라 한다. Frobenius 사상(Frobenius map)에서 $f(X)^p\equiv f(X^p)$ 이므로 $p$ 는 모든 $f$ 에 대해 내성적이고, $n$ 은 시험을 통과했으므로 각 $X+a$ 에 대해 내성적이다. 내성적인 수의 곱과 내성적인 다항식의 곱도 내성적이다.
-2. $n^ip^j$ 꼴의 수를 $r$ 로 나눈 나머지들이 이루는 군 $G$ 의 크기를 $t$ 라 하면 $t\ge\mathrm{ord}\_r(n)\gt\log^2n$ 이다.
+2. $n^ip^j$ 꼴의 수를 $r$ 로 나눈 나머지들이 이루는 군 $G$ 의 크기를 $t$ 라 하면 $t\ge\mathrm{ord_r}(n)\gt\log^2n$ 이다. $G$ 가 $n$ 의 거듭제곱의 나머지들을 모두 포함하기 때문이다.
 3. $h$ 를 [원분체](cyclotomic-fields.md)의 원분다항식(cyclotomic polynomial) $\Phi_r$ 의 $\mathbb F_p$ 위 기약인수라 하고, $X+a$ 들의 곱이 $\mathbb F_p\lbrack X\rbrack/(h)$ 에서 이루는 군을 $\mathcal G$ 라 한다. 서로 다른 다항식이 같은 원소가 되지 않음을 세어 $\vert\mathcal G\vert\ge\binom{t+\ell}{t-1}$ 이 나오고, 이 값은 $\ell=\lfloor\sqrt{\varphi(r)}\log n\rfloor$ 에서 $n^{\sqrt t}$ 보다 크다.
 4. $n$ 이 $p$ 의 거듭제곱이 아니면 $n^ip^j$ $(0\le i,j\le\lfloor\sqrt t\rfloor)$ 가운데 둘이 $r$ 을 법으로 같고, 그 둘의 차가 $\mathcal G$ 의 모든 원소를 근으로 갖는 다항식을 주어 $\vert\mathcal G\vert\le n^{\sqrt t}$ 가 나온다.
 
@@ -83,7 +91,7 @@ $n$ 이 소수이면 앞 절의 동치로 모든 시험을 통과한다. 반대 
 
 ## 법 r 의 크기
 
-$\mathrm{ord}\_r(n)\gt\log^2n$ 인 $r\le\max(3,\lceil\log^5n\rceil)$ 이 존재한다.[^1]
+$\mathrm{ord_r}(n)\gt\log^2n$ 인 $r\le\max(3,\lceil\log^5n\rceil)$ 이 존재한다.[^1] 그래서 알고리즘의 둘째 줄 반복은 많아야 $\log^5n$ 번에 끝난다.
 
 $r$ 이 $\log n$ 의 다항식이므로 다항식 하나의 계수가 $r$ 개, 각 계수가 $\log n$ 비트이고, 반복제곱이 곱셈 $\log n$ 번으로 끝난다.
 

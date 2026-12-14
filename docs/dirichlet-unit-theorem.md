@@ -21,11 +21,20 @@ $\sqrt2$ 대신 다른 무리수를 붙이면 켤레의 개수가 바뀌고, 로
 정수환 $\mathcal O_K$ 에서 곱셈 역원을 갖는 원소들의 군 $\mathcal O_K^\times$ 를 **단수군(unit group)** 이라 하고, 그 원소를 단수(unit)라 한다. 단수군에서 실수 벡터 공간으로 가는 **로그 매장(logarithmic embedding)** 을 다음으로 정의한다.
 
 $$
-\lambda\colon\mathcal O_K^\times\to\mathbb R^{r_1+r_2},\qquad
-\lambda(u)=\bigl(\log\lvert\sigma_1(u)\rvert,\dots,\log\lvert\sigma_{r_1}(u)\rvert,\thinspace 2\log\lvert\tau_1(u)\rvert,\dots,2\log\lvert\tau_{r_2}(u)\rvert\bigr)
+\begin{aligned}
+\lambda\colon\mathcal O_K^\times&\to\mathbb R^{r_1+r_2}\cr
+\lambda(u)&=\bigl(\log\lvert\sigma_1(u)\rvert,\dots,\log\lvert\sigma_{r_1}(u)\rvert,\cr
+&\qquad 2\log\lvert\tau_1(u)\rvert,\dots,2\log\lvert\tau_{r_2}(u)\rvert\bigr)
+\end{aligned}
 $$
 
-여기서 $\sigma_i$ 는 실 매장, $\tau_j$ 는 복소 매장의 대표다. 직관 절의 점은 다음과 같다.
+여기서 $\sigma_i$ 는 실 매장, $\tau_j$ 는 복소 매장의 대표다. 복소 매장은 켤레 $\bar\tau_j$ 와 짝을 이루고 둘의 절댓값이 같으므로, 그 쌍을 좌표 하나로 묶고 $2$ 를 곱한다. 그러면 모든 좌표의 합이 노름의 절댓값의 로그가 된다.
+
+$$
+\sum(\lambda(u)\text{ 의 좌표})=\log\lvert N_{K/\mathbb Q}(u)\rvert
+$$
+
+$N_{K/\mathbb Q}(u)$ 는 $u$ 를 모든 매장으로 보낸 값의 곱이다. 직관 절의 점은 다음과 같다.
 
 $$
 \lambda(1+\sqrt2)=\bigl(\log(1+\sqrt2),\log(\sqrt2-1)\bigr)\approx(0.881,-0.881)
@@ -41,17 +50,20 @@ $r=r_1+r_2-1$ 이라 하자. $\mathcal O_K^\times/\mu_K$ 를 생성하는 단수
 
 ## 단수의 판정
 
-$u\in\mathcal O_K$ 가 단수인 것은 $N_{K/\mathbb Q}(u)=\pm1$ 과 동치다. $u v=1$ 이면 $N(u)N(v)=1$ 이고 노름이 정수이므로 $\pm1$ 이다. 거꾸로 $N(u)=\pm1$ 이면 $u$ 의 다른 켤레들의 곱이 $\mathcal O_K$ 에 들어 있는 $\pm u^{-1}$ 이다.
+$u\in\mathcal O_K$ 가 단수인 것은 $N_{K/\mathbb Q}(u)=\pm1$ 과 동치다. $u v=1$ 이면 $N(u)N(v)=1$ 이고 노름이 정수이므로 $\pm1$ 이다. 거꾸로 $N(u)=\pm1$ 이면 $u$ 를 뺀 나머지 켤레들의 곱이 $\pm u^{-1}$ 이다. 이 곱은 대수적 정수들의 곱이라 대수적 정수이고, $\pm u^{-1}$ 은 $K$ 에 있으므로 $\mathcal O_K$ 에 든다.
 
 ## Dirichlet 의 정리
 
 Dirichlet 은 1846 년에 다음 동형을 증명했다.
 
 $$
-\mathcal O_K^\times\cong\mu_K\times\mathbb Z^{r}, \qquad r=r_1+r_2-1
+\begin{aligned}
+\mathcal O_K^\times&\cong\mu_K\times\mathbb Z^{r}\cr
+r&=r_1+r_2-1
+\end{aligned}
 $$
 
-증명의 요지는 세 단계다. 첫째, $\lambda$ 의 핵은 모든 매장에서 절댓값이 $1$ 인 단수들이고, Kronecker 정리(Kronecker's theorem)로 그런 대수적 정수는 $1$ 의 거듭제곱근이다. 둘째, 노름이 $\pm1$ 이므로 상은 좌표의 합이 $0$ 인 $r$ 차원 초평면 $H$ 안에 있고, 유계 영역에 든 대수적 정수가 유한 개이므로 상은 이산이다. 곧 상은 $H$ 안의 [격자](lattices.md)다.
+증명의 요지는 세 단계다. 첫째, $\lambda$ 의 핵은 모든 매장에서 절댓값이 $1$ 인 단수들이고, Kronecker 정리(Kronecker's theorem)로 그런 대수적 정수는 $1$ 의 거듭제곱근이다. 둘째, 단수는 노름이 $\pm1$ 이므로 정의 절의 식에서 좌표의 합이 $\log1=0$ 이다. 그래서 상은 좌표의 합이 $0$ 인 $r$ 차원 초평면 $H$ 안에 있다. 매장 값이 모두 유계인 대수적 정수는 최소다항식의 계수가 유계인 정수라 유한 개이므로 상은 이산이다. 곧 상은 $H$ 안의 [격자](lattices.md)다.
 
 셋째, 그 격자가 $H$ 를 펼친다는 것은 Minkowski 볼록체 정리(Minkowski's convex body theorem)로 노름이 유계인 원소를 충분히 많이 만들어 보인다.
 
@@ -74,10 +86,16 @@ $\mathbb Q(\sqrt d)$ 의 기본단수를 구하는 일은 [Pell 방정식](pell-
 [Dedekind zeta 함수](dedekind-zeta.md) $\zeta_K(s)$ 의 $s=1$ 에서의 유수가 다음과 같다.
 
 $$
-\mathop{\mathrm{Res}}\_{s=1}\zeta_K(s)=\frac{2^{r_1}(2\pi)^{r_2}h_KR_K}{w_K\sqrt{\lvert d_K\rvert}}
+\mathrm{Res_{s=1}}\zeta_K(s)=\frac{2^{r_1}(2\pi)^{r_2}h_KR_K}{w_K\sqrt{\lvert d_K\rvert}}
 $$
 
-$h_K$ 는 류수, $w_K$ 는 $\mu_K$ 의 위수, $d_K$ 는 판별식이다. 유수에는 류수와 조절자가 곱 $h_KR_K$ 로만 나타난다. 실이차체에서는 이 곱이 $\sqrt{d_K}\thinspace L(1,\chi\_{d_K})$ 의 상수배이므로, 기본단수가 크면 류수가 작다.
+$h_K$ 는 류수, $w_K$ 는 $\mu_K$ 의 위수, $d_K$ 는 판별식이다. 유수에는 류수와 조절자가 곱 $h_KR_K$ 로만 나타난다. 실이차체에서는 $r_1=2$, $r_2=0$, $w_K=2$ 이고 유수가 $L(1,\chi_{d_K})$ 이므로 다음이 된다.
+
+$$
+h_KR_K=\frac12\sqrt{d_K}\thinspace L(1,\chi_{d_K})
+$$
+
+$L(1,\chi_{d_K})$ 은 $d_K$ 에 따라 크게 변하지 않으므로, 기본단수가 커서 $R_K$ 가 크면 류수가 작다.
 
 # 활용
 

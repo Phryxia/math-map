@@ -8,15 +8,18 @@
 
 $\mathbb Q$ 의 아벨확대는 $\zeta_n=e^{2\pi i/n}$ 을 붙여 전부 얻는다. [유체론](class-field-theory.md)은 다른 수체 $K$ 에도 아벨확대가 어떻게 생겼는지 알려 주지만, 그 확대를 만드는 수를 주지는 않는다. $K=\mathbb Q(\sqrt{-5})$ 에서는 $6=2\cdot3=(1+\sqrt{-5})(1-\sqrt{-5})$ 처럼 소인수분해가 두 가지로 갈리고, 유체론은 이 어긋남을 없애는 이차확대가 하나 있다고 말한다. 그 확대를 만드는 수를 찾는다.
 
-$\tau=\sqrt{-5}$ 로 격자 $\Lambda=\mathbb Z+\mathbb Z\tau$ 를 잡는다. $\sqrt{-5}$ 를 곱하면 $1\mapsto\tau$, $\tau\mapsto-5$ 이므로 $\sqrt{-5}\thinspace\Lambda\subseteq\Lambda$ 다. 격자를 자기 안으로 보내는 곱하기는 곡선 $\mathbb C/\Lambda$ 에서 자기 자신으로 가는 사상이므로, 이 곡선에는 정수배 말고 $\sqrt{-5}$ 곱하기라는 사상이 있다. $\tau$ 를 $\sqrt 2$ 나 $\pi$ 처럼 이차 [무리수](irrational-numbers.md)가 아닌 수로 바꾸면 이런 곱하기는 정수뿐이다.
+$\tau=\sqrt{-5}$ 로 격자 $\Lambda=\mathbb Z+\mathbb Z\tau$ 를 잡는다. $\sqrt{-5}$ 를 곱하면 $1\mapsto\tau$, $\tau\mapsto-5$ 이므로 $\sqrt{-5}\thinspace\Lambda\subseteq\Lambda$ 다. 격자를 자기 안으로 보내는 곱하기는 곡선 $\mathbb C/\Lambda$ 에서 자기 자신으로 가는 사상이므로, 이 곡선에는 정수배 말고 $\sqrt{-5}$ 곱하기라는 사상이 있다. $\tau$ 를 $i\pi$ 처럼 허수이차 [무리수](irrational-numbers.md)가 아닌 수로 바꾸면 이런 곱하기는 정수뿐이다. 복소수 $\alpha$ 가 $\Lambda$ 를 자기 안으로 보내면 $\alpha\tau$ 와 $\alpha$ 가 $1,\tau$ 의 정수 결합이라 $\tau$ 가 정수 계수 이차방정식을 만족해야 하기 때문이다.
 
-$\mathbb Z\lbrack\sqrt{-5}\rbrack$ 에는 주 아이디얼이 아닌 아이디얼 $(2,1+\sqrt{-5})$ 가 있고, 이 아이디얼을 격자로 보면 $\mathbb Z+\mathbb Z\frac{1+\sqrt{-5}}{2}$ 와 닮은꼴이다. 이 격자도 $\sqrt{-5}$ 곱하기로 닫혀 있다. 두 곡선의 $j$ 값은
+$\mathbb Z\lbrack\sqrt{-5}\rbrack$ 에는 주 아이디얼이 아닌 아이디얼 $(2,1+\sqrt{-5})$ 가 있고, 이 아이디얼을 격자로 보면 $\mathbb Z+\mathbb Z\frac{1+\sqrt{-5}}{2}$ 와 닮은꼴이다. 이 격자도 $\sqrt{-5}$ 곱하기로 닫혀 있다. 두 곡선의 $j$ 값은 다음과 같다.
 
 $$
-j(\sqrt{-5})=632000+282880\sqrt5,\qquad j\Bigl(\tfrac{1+\sqrt{-5}}{2}\Bigr)=632000-282880\sqrt5
+\begin{aligned}
+j(\sqrt{-5})&=632000+282880\sqrt5\cr
+j\Bigl(\tfrac{1+\sqrt{-5}}{2}\Bigr)&=632000-282880\sqrt5
+\end{aligned}
 $$
 
-이고, 둘은 $X^2-1264000X-681472000$ 의 두 근이다. $j(\sqrt{-5})$ 를 $K$ 에 붙이면 $K(\sqrt5)$ 가 되는데, 이것이 유체론이 말한 이차확대다.
+둘의 합은 $1264000$ 이고 곱은 $632000^2-5\times282880^2=-681472000$ 이므로, 둘은 $X^2-1264000X-681472000$ 의 두 근이다. $j(\sqrt{-5})$ 를 $K$ 에 붙이면 $K(\sqrt5)$ 가 되는데, 이것이 유체론이 말한 이차확대다.
 
 # 정의
 
@@ -50,7 +53,7 @@ $$
 
 ## CM 곡선의 분류
 
-$\mathcal O$ 에 의한 CM 곡선은 $\mathcal O$ 의 가역 아이디얼 $\mathfrak a$ 에 대해 $\mathbb C/\mathfrak a$ 와 동형이고, $\mathbb C/\mathfrak a\cong\mathbb C/\mathfrak b$ 는 $\lbrack\mathfrak a\rbrack=\lbrack\mathfrak b\rbrack$ 와 동치다. 그래서 동형류는 $\mathrm{Cl}(\mathcal O)$ 의 원소와 일대일로 대응하고 $h(D)$ 개다. 증명의 요지는 $E\cong\mathbb C/\Lambda$ 에서 $\mathcal O\Lambda\subseteq\Lambda$ 이므로 $\Lambda$ 가 $\mathcal O$ 가군이라는 것이다.
+$\mathcal O$ 에 의한 CM 곡선은 $\mathcal O$ 의 가역 아이디얼 $\mathfrak a$ 에 대해 $\mathbb C/\mathfrak a$ 와 동형이고, $\mathbb C/\mathfrak a\cong\mathbb C/\mathfrak b$ 는 $\lbrack\mathfrak a\rbrack=\lbrack\mathfrak b\rbrack$ 와 동치다. 그래서 동형류는 $\mathrm{Cl}(\mathcal O)$ 의 원소와 일대일로 대응하고 $h(D)$ 개다. 증명의 요지는 다음과 같다. $E\cong\mathbb C/\Lambda$ 이고 $\mathrm{End}(E)\cong\mathcal O$ 이면 $\mathcal O\Lambda\subseteq\Lambda$ 이므로 $\Lambda$ 는 $\mathcal O$ 가군이다. $\Lambda$ 를 상수배해 $K$ 안에 넣으면 $\mathcal O$ 의 분수 아이디얼이 되고, 상수배는 같은 곡선을 주므로 동형류가 아이디얼류와 맞는다.
 
 $H_D(X)$ 의 계수는 정수다. 복소해석으로 정의한 $j$ 값들의 대칭식이 정수가 되고, $H_D$ 는 $\mathbb Q$ 위에서 기약이다.
 
@@ -81,8 +84,10 @@ $h(D)=1$ 이면 $j\in\mathbb Z$ 이므로 CM 곡선을 $\mathbb Q$ 위에서 정
 그래서 $\mathbb Q$ 위 CM 곡선의 [Galois 표현](galois-representations.md)은 $K$ 의 Hecke 지표(Hecke character) $\psi$ 에서 유도된다.
 
 $$
-\rho_{E,\ell}\cong\mathrm{Ind}\_{G_K}^{G_{\mathbb Q}}\psi
+\rho_{E,\ell}\cong\mathrm{Ind_{G_K}^{G_\mathbb{Q}}}\psi
 $$
+
+$G_K$ 와 $G_{\mathbb Q}$ 는 각 체의 절대 Galois 군이고, $\mathrm{Ind}$ 는 지수 $2$ 부분군 $G_K$ 의 1 차원 표현 $\psi$ 를 $G_{\mathbb Q}$ 의 2 차원 표현으로 올리는 유도 표현이다.
 
 이로부터 CM 곡선의 $L$ 함수가 $\psi$ 의 Hecke $L$ 함수와 같다는 Deuring 정리(Deuring's theorem)가 유도된다[^1]. 타원곡선의 모듈러성이 CM 곡선에 대해 먼저 증명된 것도 이 등식에서다.
 
@@ -96,7 +101,13 @@ $E$ 가 $\mathcal O_K$ 에 의한 CM 을 갖고 $p\ge5$ 에서 좋은 환원을 
 | 비활성 | 초특이(supersingular) | $a_p=0$ |
 | 분기 | 초특이 | $a_p=0$ |
 
-초특이일 때 $\tilde E$ 의 자기준동형환은 [사원수 대수](quaternion-algebras.md)의 극대 순서환이다. 분열하는 경우 $\char35{}\tilde E(\mathbb F_p)=p+1-(\pi+\bar\pi)$ 이므로, 점의 개수를 세는 것과 $p$ 를 $K$ 의 노름 $\pi\bar\pi$ 로 쓰는 것이 같은 계산이다.
+초특이일 때 $\tilde E$ 의 자기준동형환은 [사원수 대수](quaternion-algebras.md)의 극대 순서환이다. 분열하는 경우 점의 개수는 다음과 같다.
+
+$$
+\vert\tilde E(\mathbb F_p)\vert=p+1-(\pi+\bar\pi)
+$$
+
+그래서 점의 개수를 세는 것과 $p$ 를 $K$ 의 노름 $\pi\bar\pi$ 로 쓰는 것이 같은 계산이다.
 
 $p=x^2+ny^2$ 꼴의 표현 문제가 이 대응으로 풀린다. 판별식 $-108$ 의 순서환 $\mathbb Z\lbrack\sqrt{-27}\rbrack$ 의 류수는 $3$ 이고, 이 순서환에 대응하는 확대는 $K(\sqrt[3]{2})$ 다. 그 결과 $p=x^2+27y^2$ 은 $p\equiv1\pmod3$ 이고 $2$ 가 $\bmod\thinspace p$ 세제곱잉여인 것과 동치다[^1].
 
@@ -104,13 +115,19 @@ $p=x^2+ny^2$ 꼴의 표현 문제가 이 대응으로 풀린다. 판별식 $-108
 
 ## 류수 1 과 거의 정수
 
-$h(D)=1$ 이면 $H_D(X)=X-j$ 이므로 $j$ 가 정수다. $h(D)=1$ 인 기본판별식은 [류수 1 문제](class-number-one.md)의 답인 $D=-3,-4,-7,-8,-11,-19,-43,-67,-163$ 아홉 개다. $j$ 의 $q$ 전개
+$h(D)=1$ 이면 $H_D(X)=X-j$ 이므로 $j$ 가 정수다. $h(D)=1$ 인 기본판별식은 [류수 1 문제](class-number-one.md)의 답인 아홉 개다.
 
 $$
-j(\tau)=\frac1q+744+196884\thinspace q+\cdots,\qquad q=e^{2\pi i\tau}
+D=-3,-4,-7,-8,-11,-19,-43,-67,-163
 $$
 
-에 $\tau=\frac{1+\sqrt{-163}}{2}$ 를 넣으면 $q=-e^{-\pi\sqrt{163}}$ 이고 $j=-640320^3$ 이다. 셋째 항부터는 $e^{-\pi\sqrt{163}}$ 정도로 작으므로 $e^{\pi\sqrt{163}}$ 은 정수 $640320^3+744$ 와 $10^{-12}$ 보다 덜 차이 난다.
+$j$ 는 $q=e^{2\pi i\tau}$ 의 급수로 전개된다.
+
+$$
+j(\tau)=\frac1q+744+196884\thinspace q+\cdots
+$$
+
+$D=-163$ 의 격자 $\tau=(1+\sqrt{-163})/2$ 를 넣으면 $e^{\pi i}=-1$ 이라 $q=-e^{-\pi\sqrt{163}}$ 이고, $j=-640320^3$ 이다. 셋째 항부터는 $e^{-\pi\sqrt{163}}$ 정도로 작으므로 $e^{\pi\sqrt{163}}$ 은 정수 $640320^3+744$ 와 $10^{-12}$ 보다 덜 차이 난다.
 
 $$
 e^{\pi\sqrt{163}}=262537412640768743.99999999999925\ldots
@@ -124,8 +141,8 @@ Hilbert 의 12 번 문제는 임의의 수체 $K$ 의 $K^{\mathrm{ab}}$ 를 해�
 
 - CM 방법(CM method)은 위수를 지정해 [유한체](finite-fields.md) 위의 타원곡선을 만든다. 원하는 위수 $N=p+1-a$ 에 대해 $4p-a^2=\vert D\vert y^2$ 인 작은 $\vert D\vert$ 를 찾고, $H_D(X)$ 의 $\bmod\thinspace p$ 근 $j_0$ 를 구해 $j$ 값이 $j_0$ 인 곡선을 쓴다. 위수를 [Schoof–Elkies–Atkin 알고리즘](sea-algorithm.md)으로 세는 대신 지정하는 방법이다. $\vert D\vert$ 가 커지면 $H_D$ 의 계수가 커지므로 $\vert D\vert$ 를 작게 잡거나 Weber 함수처럼 값이 작은 불변량을 쓴다.
 - [타원곡선 소수 증명](elliptic-curve-primality-proving.md)은 CM 방법으로 위수를 아는 곡선을 만들어 소수 증명서를 쓴다.
-- [Heegner 점과 Gross–Zagier 공식](heegner-points.md)에서 Heegner 점은 $X_0(N)$ 위의 CM 점을 모듈러 매개화로 옮긴 것이다. 제1 주정리에 의해 이 점은 $H$ 위에서 정의되고 Galois 궤도가 $\mathrm{Cl}(\mathcal O_K)$ 로 적히므로, 자취 $\mathrm{Tr}\_{H/K}$ 로 $K$ 유리점을 얻는다.
-- Deuring 정리는 $\mathrm{GL}\_2$ 의 Galois 표현이 $\mathrm{GL}\_1$ 의 Hecke 지표에서 유도된 자기동형 대상과 짝지어진다는 진술이고, [Langlands 강령](langlands-program.md)의 함자성(functoriality)이 확인된 첫 비자명한 사례다.
+- [Heegner 점과 Gross–Zagier 공식](heegner-points.md)에서 Heegner 점은 $X_0(N)$ 위의 CM 점을 모듈러 매개화로 옮긴 것이다. 제1 주정리에 의해 이 점은 $H$ 위에서 정의되고 Galois 궤도가 $\mathrm{Cl}(\mathcal O_K)$ 로 적히므로, 자취 $\mathrm{Tr_{H/K}}$ 로 $K$ 유리점을 얻는다.
+- Deuring 정리는 $\mathrm{GL_2}$ 의 Galois 표현이 $\mathrm{GL_1}$ 의 Hecke 지표에서 유도된 자기동형 대상과 짝지어진다는 진술이고, [Langlands 강령](langlands-program.md)의 함자성(functoriality)이 확인된 첫 비자명한 사례다.
 
 [^1]: M. Deuring, *Die Typen der Multiplikatorenringe elliptischer Funktionenkörper*, Abh. Math. Sem. Hamburg **14** (1941). 표준 교재는 J. Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves* (1994) 2 장과 D. Cox, *Primes of the Form x²+ny²* (1989). 후자는 류수 1 목록과 p = x²+27y² 예제를 CM 이론으로 다룬다.
 [^2]: R. P. Langlands, *Some contemporary problems with origins in the Jugendtraum*, Mathematical Developments Arising from Hilbert Problems, Proc. Sympos. Pure Math. **28** (1976), 401–418. 유리수체와 허수 이차체 밖에서 Hilbert 의 12 번 문제가 풀리지 않은 채임을 전제로 그 너머의 접근을 논한다.
