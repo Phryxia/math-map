@@ -1,6 +1,6 @@
 # 진행 04-optimization-ml
 
-상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 224/275. 다음 문서는 225번 sequential-posted-pricing.
+상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 234/275. 다음 문서는 235번 counterfactual-regret-minimization.
 순서: `node dev/graph.mjs topo` 순서(묶음 문서만).
 
 ## 끝낸 문서
@@ -159,5 +159,15 @@
 | variational-autoencoder | 인라인 적분을 말로, ELBO와 생성모형 정의를 블록 앞으로, qquad 분리, tfrac 제거, 이중 조사 제거, KL 0.125 재확인 |
 | vickrey-auction | 인라인 분수를 슬래시로, "자리" 교체, 유보 가격 기대 수입 5/12 재확인 |
 | revenue-equivalence-theorem | 인라인 적분 두 곳을 말과 블록으로, 인라인 분수를 슬래시로, 이중 조사와 "자리" 교체, 첫째 가격과 전원 지불 입찰액 재확인 |
+| sequential-posted-pricing | 인라인 합을 말로, 25/64 와 5/12 재확인 |
+| vcg-mechanism | argmax 아래첨자 정리, "자리" 교체, 이중 조사 제거, 보조금 수치 재확인 |
+| combinatorial-auctions | 승자 결정 식과 정수계획을 블록 여럿으로, qquad 와 text 제거, "닿은" 교체, 코어 부등식 재확인 |
+| myerson-satterthwaite-theorem | qquad 분리, 기대 이득 적분 두 블록으로, "자리" 교체, 1/4, 9/64, 27/32 재확인 |
+| von-neumann-minimax-theorem | 아래 값과 위 값 블록 분리, 선형계획을 문장과 블록으로, text 와 밑줄 이스케이프 제거, 2/5 와 1/5 재확인 |
+| adaboost | 밑줄 이스케이프 전부 제거, 부호 목록을 수식 밖으로, 인라인 합과 분수를 말과 블록으로, 가중치와 α 재확인 |
+| blackwell-approachability | qquad 분리, 밑줄 이스케이프 제거, 집합 기호를 말로, "자리" 교체 |
+| colonel-blotto-game | 점검만, 고칠 것 없음, 3/2 와 2/3 재확인 |
+| multicalibration | "자리" 교체, 집합 기호를 말로, 이중 조사 제거, Φ 감소 0.04 재확인 |
+| regret-matching | 밑줄 이스케이프 제거, 정상분포 식을 블록으로, 이중 조사 제목 교체, 가위바위보 누적 후회 재확인 |
 
 ## 남긴 문제(아이겐이 정할 것, 확인하지 못한 것)

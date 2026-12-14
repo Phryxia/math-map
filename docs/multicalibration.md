@@ -2,7 +2,7 @@
 
 # 개요
 
-**다중 보정(multicalibration)** 은 확률을 내놓는 예측기가 전체 집단에서만이 아니라 미리 정한 여러 하위 집단 각각에서도 보정되어 있는 것이다. 환자 전체를 놓고 보면 "재입원 확률 40%" 라고 말한 환자의 40% 가 실제로 재입원했지만, 한 병동에서는 20%, 다른 병동에서는 60% 였을 수 있다. 다중 보정은 집단과 예보값의 쌍마다 실제 비율이 예보값과 맞도록 요구하고, 어긋난 쌍을 찾아 그 자리의 예보를 실제 비율로 고치는 일을 되풀이해 이런 예측기를 만든다.
+**다중 보정(multicalibration)** 은 확률을 내놓는 예측기가 전체 집단에서만이 아니라 미리 정한 여러 하위 집단 각각에서도 보정되어 있는 것이다. 환자 전체를 놓고 보면 "재입원 확률 40%" 라고 말한 환자의 40% 가 실제로 재입원했지만, 한 병동에서는 20%, 다른 병동에서는 60% 였을 수 있다. 다중 보정은 집단과 예보값의 쌍마다 실제 비율이 예보값과 맞도록 요구하고, 어긋난 쌍을 찾아 그 쌍의 예보를 실제 비율로 고치는 일을 되풀이해 이런 예측기를 만든다.
 
 # 직관
 
@@ -10,7 +10,7 @@
 
 병동 A 만 따로 보면 $0.4$ 를 들은 환자 가운데 $0.2$ 만 재입원했다. 병동마다 따로 세면 보정이 깨진다. 병동이 나이대, 성별, 지역처럼 여럿 겹쳐 있으면, 전체에서 맞은 예보가 어느 집단에서 틀렸는지 하나씩 찾아야 한다.
 
-틀린 자리를 찾으면 그 자리의 예보를 실제 비율로 바꾼다. 병동 A 에서 $0.4$ 를 들은 환자의 예보를 $0.2$ 로 바꾸고, 병동 B 에서 $0.4$ 를 들은 환자의 예보를 $0.6$ 으로 바꾼다. 두 번 고친 뒤에는 병동 A, 병동 B, 전체의 어느 쪽에서 세어도 예보값과 실제 비율이 같다.
+틀린 곳을 찾으면 그곳의 예보를 실제 비율로 바꾼다. 병동 A 에서 $0.4$ 를 들은 환자의 예보를 $0.2$ 로 바꾸고, 병동 B 에서 $0.4$ 를 들은 환자의 예보를 $0.6$ 으로 바꾼다. 두 번 고친 뒤에는 병동 A, 병동 B, 전체의 어느 쪽에서 세어도 예보값과 실제 비율이 같다.
 
 # 정의
 
@@ -40,11 +40,11 @@ $$
 
 1. 아무 예측기 $f$ 에서 시작한다.
 2. 위 부등식을 어기는 $S\in\mathcal C$ 와 값 $v$ 를 찾는다. 없으면 멈춘다.
-3. $S_v=\lbrace x\in S : f(x)=v\rbrace$ 위에서 $f$ 를 $\mathbb E\lbrack y\mid x\in S_v\rbrack$ 로 바꾸고 2 단계로 간다.
+3. $S$ 에서 $f(x)=v$ 인 $x$ 들의 집합을 $S_v$ 라 하고, $S_v$ 위에서 $f$ 를 $\mathbb E\lbrack y\mid x\in S_v\rbrack$ 로 바꾸고 2 단계로 간다.
 
 정리(Hébert-Johnson–Kim–Reingold–Rothblum)[^1]. 위 절차는 $1/\alpha^2$ 번 이하로 고친 뒤 멈춘다.
 
-증명의 요지. 참 확률 $p(x)=\mathbb E\lbrack y\mid x\rbrack$ 와의 제곱 오차 $\Phi(f)=\mathbb E(f(x)-p(x))^2$ 를 본다. $S_v$ 의 비율을 $\mu$, $S_v$ 에서의 실제 비율과 $v$ 의 차를 $\Delta$ 라 하면, 한 번 고칠 때 $\Phi$ 는 $\mu\Delta^2$ 만큼 준다. 부등식을 어겼으므로 $\mu\vert\Delta\vert\gt\alpha$ 이고 $\mu\le 1$ 이므로 $\mu\Delta^2\ge(\mu\Delta)^2\gt\alpha^2$ 이다. 처음 $\Phi$ 는 $1$ 이하이므로 고치는 횟수는 $1/\alpha^2$ 이하다.
+증명의 요지. 참 확률 $p(x)=\mathbb E\lbrack y\mid x\rbrack$ 와 $f$ 사이의 제곱 오차 $\Phi(f)=\mathbb E(f(x)-p(x))^2$ 를 본다. $S_v$ 의 비율을 $\mu$, $S_v$ 안의 실제 비율과 $v$ 의 차를 $\Delta$ 라 하면, 한 번 고칠 때 $\Phi$ 는 $\mu\Delta^2$ 만큼 준다. 부등식을 어겼으므로 $\mu\vert\Delta\vert\gt\alpha$ 이고 $\mu\le 1$ 이므로 $\mu\Delta^2\ge(\mu\Delta)^2\gt\alpha^2$ 이다. 처음 $\Phi$ 는 $1$ 이하이므로 고치는 횟수는 $1/\alpha^2$ 이하다.
 
 직관 절에서 처음 $\Phi$ 는 $0.04$ 이고, 병동 A 를 고치면 $0.5\times 0.2^2=0.02$ 만큼 줄고, 병동 B 를 고치면 다시 $0.02$ 줄어 $0$ 이 된다.
 
@@ -66,7 +66,7 @@ $\mathcal C$ 를 가설들의 수준집합을 포함하도록 넓게 잡고 다�
 
 - 공정성 감사. 의료와 대출의 위험 점수가 인종, 성별, 나이와 이들의 교집합처럼 계산 가능한 모든 하위 집단에서 보정되었는지를 이 부등식으로 검사하고, 어긋난 집단을 고치기 알고리즘으로 바로잡는다.
 - [적정 점수 규칙](proper-scoring-rules.md)과 Brier 점수. 고치기 알고리즘의 각 단계는 제곱 손실, 곧 Brier 점수를 줄이므로, 다중 보정을 맞추는 동안 예측기의 정확도가 나빠지지 않는다.
-- [AdaBoost](adaboost.md)와의 비교. 오차와 상관이 큰 집합을 찾아 그 위에서 예측기를 고치는 절차는 약한 학습기를 되풀이해 부르는 부스팅과 같은 꼴이고, 다중 보정은 부스팅의 한 형태로 분석된다.
+- [AdaBoost](adaboost.md)와 견주기. 오차와 상관이 큰 집합을 찾아 그 위에서 예측기를 고치는 절차는 약한 학습기를 되풀이해 부르는 부스팅과 같은 꼴이고, 다중 보정은 부스팅의 한 형태로 분석된다.
 
 [^1]: Ú. Hébert-Johnson, M. P. Kim, O. Reingold, G. N. Rothblum, "Multicalibration: calibration for the (computationally-identifiable) masses", Proceedings of the 35th International Conference on Machine Learning, PMLR 80 (2018), 1939–1948
 [^2]: C. Dwork, M. P. Kim, O. Reingold, G. N. Rothblum, G. Yona, "Outcome indistinguishability", Proceedings of the 53rd Annual ACM Symposium on Theory of Computing (2021), 1095–1108

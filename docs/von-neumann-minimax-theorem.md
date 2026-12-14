@@ -28,10 +28,16 @@ A 가 $1$ 을 확률 $p$ 로 낸다고 밝히면 B 가 $1$ 을 낼 때 A 의 기
 
 ## 아래 값과 위 값
 
-**아래 값(lower value)** 과 **위 값(upper value)** 은 다음과 같다.
+**아래 값(lower value)** 은 다음과 같다.
 
 $$
-\underline v=\max_{x\in\Delta_m}\min_{y\in\Delta_n}x^\top Ay,\qquad\overline v=\min_{y\in\Delta_n}\max_{x\in\Delta_m}x^\top Ay
+\underline v=\max_{x\in\Delta_m}\min_{y\in\Delta_n}x^\top Ay
+$$
+
+**위 값(upper value)** 은 다음과 같다.
+
+$$
+\overline v=\min_{y\in\Delta_n}\max_{x\in\Delta_m}x^\top Ay
 $$
 
 아래 값은 행 참가자가 전략을 먼저 밝혀도 보장하는 값이고, 위 값은 열 참가자가 먼저 밝혀도 막는 값이다. 직관 절에서 순수전략만 쓰면 이 두 값이 $-1$ 과 $1$ 이고, 혼합전략을 쓰면 둘 다 $1/5$ 다.
@@ -50,13 +56,10 @@ $(x^\ast,y^\ast)$ 가 **안장점(saddle point)** 이라는 것은 모든 $x,y$ 
 
 정리(von Neumann)[^1]. 모든 행렬 게임에서 $\underline v=\overline v$ 이다. 이 공통의 값을 게임의 **값(value)** 이라 하고, 값을 주는 $x^\ast$ 와 $y^\ast$ 가 존재하며 그 쌍이 안장점이다.
 
-증명의 요지. 행 참가자의 문제는 다음 [선형계획법](linear-programming.md) 문제다.
+증명의 요지. 행 참가자의 문제는 $x\in\Delta_m$ 이고 모든 $j=1,\dots,n$ 에서 다음 부등식이 성립한다는 조건 아래 $v$ 를 최대로 하는 [선형계획법](linear-programming.md) 문제다.
 
 $$
-\begin{aligned}
-\text{최대화}\quad & v\cr
-\text{제약}\quad & (A^\top x)\_j\ge v\quad(j=1,\dots,n),\quad x\in\Delta_m
-\end{aligned}
+\sum_{i=1}^mA_{ij}x_i\ge v
 $$
 
 $\min_y x^\top Ay$ 는 $y$ 에 대해 일차식이라 단체의 꼭짓점, 곧 순수전략에서 최소가 되므로 이 문제의 값이 $\underline v$ 다. 이 문제의 쌍대 문제를 적으면 $Ay\le w\mathbf 1$ 과 $y\in\Delta_n$ 아래에서 $w$ 를 최소화하는 열 참가자의 문제가 되고, 그 값이 $\overline v$ 다. 두 문제 모두 실행 가능하므로 강한 쌍대성 정리로 두 값이 같다.

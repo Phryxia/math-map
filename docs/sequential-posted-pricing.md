@@ -60,7 +60,7 @@ $$
 \mathrm{OPT}\le\max\Bigl\lbrace\sum_iR_i(q_i):\ \sum_iq_i\le 1\Bigr\rbrace
 $$
 
-최적의 $q_i$ 에서 $p_i=F_i^{-1}(1-q_i)$ 를 가격으로 두고 가격이 높은 손님부터 만나면 $\sum_iR_i(q_i)$ 의 $1-1/e$ 배 이상을 얻는다. Q. Yan 은 이 논증을 상관 격차(correlation gap)로 정리해, 고른 손님들이 [Matroid](matroids.md)의 독립집합이어야 하는 경우에도 같은 비율을 얻었다[^3].
+최적의 $q_i$ 에서 $p_i=F_i^{-1}(1-q_i)$ 를 가격으로 두고 가격이 높은 손님부터 만나면 $R_i(q_i)$ 를 모두 더한 값의 $1-1/e$ 배 이상을 얻는다. Q. Yan 은 이 논증을 상관 격차(correlation gap)로 정리해, 고른 손님들이 [Matroid](matroids.md)의 독립집합이어야 하는 경우에도 같은 비율을 얻었다[^3].
 
 ## 익명 가격
 

@@ -22,25 +22,34 @@ VCG 지불액은 2 가 $5$, 3 이 $4$ 로 합이 $9$ 인데, 1 은 혼자서 $10
 
 물건의 유한집합 $M$ 과 입찰자 $1,\dots,n$ 이 있다. 입찰자 $i$ 의 **가치 함수** 는 묶음 $S\subseteq M$ 마다 음이 아닌 실수 $v_i(S)$ 를 주는 함수이고 $v_i(\varnothing)=0$ 이다. 입찰자는 가치 함수 대신 묶음과 금액의 목록 $b_i$ 를 낸다.
 
-**배분** 은 서로 겹치지 않는 묶음 $S_1,\dots,S_n\subseteq M$ 이고, $S_i$ 가 입찰자 $i$ 가 받는 묶음이다. 각 입찰자가 낸 목록 가운데 많아야 하나의 묶음만 받는다고 놓고 금액 합을 최대로 하는 배분을 찾는 문제를 **승자 결정 문제(winner determination problem)** 라 한다.
+**배분** 은 서로 겹치지 않는 묶음 $S_1,\dots,S_n\subseteq M$ 이고, $S_i$ 가 입찰자 $i$ 가 받는 묶음이다. 각 입찰자가 낸 목록 가운데 많아야 하나의 묶음만 받는다고 놓고, 배분 가운데 다음 합을 최대로 하는 것을 찾는 문제를 **승자 결정 문제(winner determination problem)** 라 한다.
 
 $$
-\max\sum_{i=1}^{n}b_i(S_i)\qquad S_i\cap S_j=\varnothing\quad(i\ne j)
+\sum_{i=1}^{n}b_i(S_i)
 $$
 
-$x_{iS}\in\lbrace 0,1\rbrace$ 를 $i$ 가 묶음 $S$ 를 받는지로 두면 [정수계획법](integer-programming.md)의 문제다.
+$x_{iS}\in\lbrace 0,1\rbrace$ 를 $i$ 가 묶음 $S$ 를 받는지로 두면 [정수계획법](integer-programming.md)의 문제가 된다. 최대로 할 값은 다음과 같다.
 
 $$
-\begin{aligned}
-\max\quad&\sum_{i,S}b_i(S)\thinspace x_{iS}\cr
-\text{s.t. }&\sum_Sx_{iS}\le 1\quad(i=1,\dots,n),\qquad\sum_{i}\sum_{S\ni j}x_{iS}\le 1\quad(j\in M)
-\end{aligned}
+\sum_{i,S}b_i(S)\thinspace x_{iS}
 $$
 
-입찰자 부분집합 $L$ 만으로 얻을 수 있는 가치 합의 최댓값을 $w(L)$ 이라 하자. 승자 결정의 배분이 $S\_1,\dots,S\_n$ 이고 입찰자 $i$ 가 $p_i$ 를 낼 때, 모든 $L$ 에 대해 다음이 성립하면 지불 $p$ 가 **핵(core)** 에 든다고 한다.
+입찰자마다 묶음을 많아야 하나 받는다는 조건은 모든 $i=1,\dots,n$ 에 대해 다음과 같다.
 
 $$
-\sum_{i=1}^{n}p_i+\sum_{i\in L}\bigl(v_i(S_i)-p_i\bigr)\ge w(L),\qquad v_i(S_i)-p_i\ge 0
+\sum_Sx_{iS}\le 1
+$$
+
+물건마다 많아야 한 입찰자에게 간다는 조건은 모든 $j\in M$ 에 대해 다음과 같다.
+
+$$
+\sum_{i}\sum_{S\ni j}x_{iS}\le 1
+$$
+
+입찰자 부분집합 $L$ 만으로 얻을 수 있는 가치 합의 최댓값을 $w(L)$ 이라 하자. 승자 결정의 배분이 $S_1,\dots,S_n$ 이고 입찰자 $i$ 가 $p_i$ 를 낸다. 모든 $i$ 에서 $v_i(S_i)-p_i\ge 0$ 이고 모든 $L$ 에 대해 다음이 성립하면 지불 $p$ 가 **핵(core)** 에 든다고 한다.
+
+$$
+\sum_{i=1}^{n}p_i+\sum_{i\in L}\bigl(v_i(S_i)-p_i\bigr)\ge w(L)
 $$
 
 좌변은 판매자의 수입과 $L$ 의 이득의 합이고, 우변은 판매자와 $L$ 이 따로 거래해 얻을 수 있는 최댓값이다. 직관 절의 예에서 $L=\lbrace 1\rbrace$ 은 $p_2+p_3\ge 10$ 을, $L=\lbrace 1,2\rbrace$ 는 $p_3\ge 4$ 를, $L=\lbrace 1,3\rbrace$ 은 $p_2\ge 5$ 를 준다. 핵은 이 세 부등식과 $p_2\le 6$, $p_3\le 5$ 를 만족하는 $(p_2,p_3)$ 의 집합이고, VCG 지불 $(5,4)$ 는 첫째 부등식을 어겨 핵 밖에 있다.
@@ -49,7 +58,7 @@ $$
 
 ## 승자 결정의 어려움
 
-승자 결정 문제는 각 입찰자가 묶음 하나씩만 낸 경우에 가중 집합 묶음 문제(weighted set packing)와 같다. 그러므로 [NP-난해](np-completeness.md)(NP 는 nondeterministic polynomial time)다. 그래프의 정점마다 입찰자를 두고 그 정점에 닿은 간선의 묶음을 금액 $1$ 로 내게 하면, 이긴 입찰자들은 서로 이웃하지 않는 정점들이다. [클리크 문제](clique-problem.md)의 근사 불가능성에서, 물건이 $m$ 개일 때 임의의 $\varepsilon\gt 0$ 에 대해 $m^{1/2-\varepsilon}$ 배 안으로 근사하는 다항식 시간 알고리즘이 없다(P ≠ NP 가정 아래)[^1].
+승자 결정 문제는 각 입찰자가 묶음 하나씩만 낸 경우에 가중 집합 묶음 문제(weighted set packing)와 같다. 그러므로 [NP-난해](np-completeness.md)(NP 는 nondeterministic polynomial time)다. 그래프의 정점마다 입찰자를 두고 그 정점에 연결된 간선의 묶음을 금액 $1$ 로 내게 하면, 이긴 입찰자들은 서로 이웃하지 않는 정점들이다. [클리크 문제](clique-problem.md)의 근사 불가능성에서, 물건이 $m$ 개일 때 임의의 $\varepsilon\gt 0$ 에 대해 $m^{1/2-\varepsilon}$ 배 안으로 근사하는 다항식 시간 알고리즘이 없다(P ≠ NP 가정 아래)[^1].
 
 ## 핵이 비어 있지 않음
 

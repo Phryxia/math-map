@@ -27,10 +27,10 @@
 
 **직접 메커니즘(direct mechanism)** 은 두 사람의 신고 $(\hat c,\hat v)$ 에 거래 확률 $q(\hat c,\hat v)$, 구매자가 내는 돈 $t_B(\hat c,\hat v)$, 판매자가 받는 돈 $t_S(\hat c,\hat v)$ 를 주는 규칙이다. 직관 절의 VCG 는 $v\gt c$ 일 때 $q=1$, $t_B=c$, $t_S=v$ 인 직접 메커니즘이다. 평균 가격 규칙처럼 값을 적어 내는 어떤 규칙의 균형도, 균형 전략을 규칙 안에 넣으면 같은 결과를 내는 직접 메커니즘이 된다. 이것을 [계시 원리](revelation-principle.md)라 한다.
 
-가치 $v$ 인 구매자의 거래 확률, 지불액, 이득의 기댓값을 다음처럼 쓴다. 기댓값은 판매자의 가치 $c$ 에 대해 잡는다.
+가치 $v$ 인 구매자의 거래 확률과 지불액의 기댓값을 $Q_B(v)=E_c\lbrack q(c,v)\rbrack$, $T_B(v)=E_c\lbrack t_B(c,v)\rbrack$ 로 쓴다. 기댓값은 판매자의 가치 $c$ 에 대해 잡는다. 이득의 기댓값은 다음과 같다.
 
 $$
-Q_B(v)=E_c\lbrack q(c,v)\rbrack,\qquad T_B(v)=E_c\lbrack t_B(c,v)\rbrack,\qquad U_B(v)=vQ_B(v)-T_B(v)
+U_B(v)=vQ_B(v)-T_B(v)
 $$
 
 판매자 쪽도 같은 방법으로 $Q_S(c)$, $T_S(c)$ 를 정하고 이득을 $U_S(c)=T_S(c)-cQ_S(c)$ 로 쓴다. 메커니즘이 만족할 수 있는 조건은 넷이다.
@@ -53,7 +53,11 @@ $$
 [수입 동등성 정리](revenue-equivalence-theorem.md)의 포락선 논증을 두 사람에게 쓴다. Bayes 유인 양립이면 다음이 성립한다.
 
 $$
-U_B(v)=U_B(v_0)+\int_{v_0}^{v}Q_B(t)\thinspace dt,\qquad U_S(c)=U_S(c_1)+\int_{c}^{c_1}Q_S(t)\thinspace dt
+U_B(v)=U_B(v_0)+\int_{v_0}^{v}Q_B(t)\thinspace dt
+$$
+
+$$
+U_S(c)=U_S(c_1)+\int_{c}^{c_1}Q_S(t)\thinspace dt
 $$
 
 균등분포에서 이 식을 $T_B=vQ_B-U_B$ 와 $T_S=cQ_S+U_S$ 에 넣고 기댓값을 잡으면 다음이 나온다.
@@ -62,7 +66,7 @@ $$
 E\lbrack t_B-t_S\rbrack=E\bigl\lbrack q(c,v)\thinspace(2v-1-2c)\bigr\rbrack-U_B(0)-U_S(1)
 $$
 
-가치가 높은 구매자가 낮은 척하지 않게 하려면 그만큼 이득을 남겨 주어야 하므로, 구매자 항은 $v$ 가 아니라 $2v-1=v-(1-v)$ 다. 판매자 항 $2c=c+c$ 도 같다. 일반 분포에서는 $2v-1$ 자리에 $v-(1-F(v))/f(v)$, $2c$ 자리에 $c+G(c)/g(c)$ 가 온다.
+가치가 높은 구매자가 낮은 척하지 않게 하려면 그만큼 이득을 남겨 주어야 하므로, 구매자 항은 $v$ 가 아니라 $2v-1=v-(1-v)$ 다. 판매자 항 $2c=c+c$ 도 같다. 일반 분포에서는 $2v-1$ 대신 $v-(1-F(v))/f(v)$, $2c$ 대신 $c+G(c)/g(c)$ 가 온다.
 
 사후 효율이면 $q=1$ 인 것은 $v\gt c$ 일 때다. $v\gt c$ 일 때 차 $x=v-c$ 는 $(0,1)$ 위에서 밀도 $1-x$ 를 가지므로 다음과 같다.
 

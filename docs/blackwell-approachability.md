@@ -28,10 +28,14 @@ $$
 
 ## 벡터 보수 게임
 
-**벡터 보수 게임(game with vector payoffs)** 은 유한 집합 $I=\lbrace 1,\dots,m\rbrace$, $J=\lbrace 1,\dots,n\rbrace$ 와 함수 $u:I\times J\to\mathbb R^d$ 의 세 짝이다. 나는 $I$ 에서, 상대는 $J$ 에서 고르고, 내가 $i$ 를, 상대가 $j$ 를 고르면 보수 벡터 $u(i,j)$ 가 나온다. 혼합전략 $p\in\Delta_m$, $q\in\Delta_n$ 에 대해 다음과 같이 쓴다.
+**벡터 보수 게임(game with vector payoffs)** 은 유한 집합 $I=\lbrace 1,\dots,m\rbrace$, $J=\lbrace 1,\dots,n\rbrace$ 와 함수 $u:I\times J\to\mathbb R^d$ 의 세 짝이다. 나는 $I$ 에서, 상대는 $J$ 에서 고르고, 내가 $i$ 를, 상대가 $j$ 를 고르면 보수 벡터 $u(i,j)$ 가 나온다. 혼합전략 $p\in\Delta_m$, $q\in\Delta_n$ 에 대해 $u(p,j)$ 와 $u(p,q)$ 를 다음과 같이 쓴다.
 
 $$
-u(p,j)=\sum_{i}p_iu(i,j),\qquad u(p,q)=\sum_{i,j}p_iq_ju(i,j)
+u(p,j)=\sum_{i}p_iu(i,j)
+$$
+
+$$
+u(p,q)=\sum_{i,j}p_iq_ju(i,j)
 $$
 
 이 게임을 되풀이한다. 회 $t$ 에 나는 지난 기록을 보고 $p_t$ 를 정해 $i_t\sim p_t$ 를 뽑고, 상대는 지난 기록을 보고 $i_t$ 는 보지 못한 채 $j_t$ 를 고른다. $T$ 회까지의 **평균 보수(average payoff)** 는 다음 벡터다.
@@ -46,7 +50,7 @@ $$
 
 닫힌 집합 $S\subset\mathbb R^d$ 가 **접근 가능(approachable)** 하다는 것은 나의 전략이 하나 있어서, 상대가 어떤 전략을 쓰든 $\mathrm{dist}(\bar u_T,S)\to 0$ 이 거의 확실히 성립하고, 그 수렴 속도가 상대의 전략에 의존하지 않는다는 뜻이다. 상대의 전략이 하나 있어서 내가 무엇을 하든 $\bar u_T$ 가 $S$ 에서 어떤 $\delta\gt 0$ 이상 떨어진 채로 남으면 $S$ 를 **배제 가능(excludable)** 하다고 한다.
 
-직관 절에서는 사분면 $S=\lbrace x\in\mathbb R^2: x_1\le 0,\ x_2\le 0\rbrace$ 가 접근 가능하다.
+직관 절에서는 $x_1\le 0$ 이고 $x_2\le 0$ 인 점 $x\in\mathbb R^2$ 들의 사분면 $S$ 가 접근 가능하다.
 
 ## Blackwell 조건
 
@@ -58,7 +62,7 @@ $$
 
 $\pi(x)$ 를 지나고 $x-\pi(x)$ 에 수직인 초평면을 그으면, 상대가 무엇을 고르든 $u(p,j)$ 가 $x$ 의 반대편에 놓인다는 것이다.
 
-직관 절의 사분면에서 $\pi(x)$ 는 각 성분을 $\min(x_k,0)$ 으로 바꾼 점이고, $x-\pi(x)$ 는 각 성분을 $\max(x_k,0)$ 으로 바꾼 벡터 $x^{+}$ 다. $p$ 를 $x^{+}$ 를 성분의 합으로 나눈 것으로 두면 $x^{+}\cdot u(p,j)=0$ 이고, $x^{+}$ 와 $\pi(x)$ 는 0 이 아닌 성분의 자리가 겹치지 않아 $x^{+}\cdot\pi(x)=0$ 이다. 그래서 왼쪽 변이 $0$ 이고 조건이 성립한다.
+직관 절의 사분면에서 $\pi(x)$ 는 각 성분을 $\min(x_k,0)$ 으로 바꾼 점이고, $x-\pi(x)$ 는 각 성분을 $\max(x_k,0)$ 으로 바꾼 벡터 $x^{+}$ 다. $p$ 를 $x^{+}$ 를 성분의 합으로 나눈 것으로 두면 $x^{+}\cdot u(p,j)=0$ 이고, $x^{+}$ 와 $\pi(x)$ 는 0 이 아닌 성분의 위치가 겹치지 않아 $x^{+}\cdot\pi(x)=0$ 이다. 그래서 왼쪽 변이 $0$ 이고 조건이 성립한다.
 
 # 성질
 
@@ -72,7 +76,7 @@ $$
 
 여기서 $K$ 는 보수 벡터 $u(i,j)$ 와 그 볼록 껍질의 점을 $S$ 에 사영한 점 사이 거리의 최댓값이다.
 
-증명의 요지. $d_t=\mathrm{dist}(\bar u_t,S)$, $\pi_t=\pi(\bar u_t)$ 라 하자. $\pi_t\in S$ 이므로 $d\_{t+1}$ 은 $\bar u\_{t+1}$ 과 $\pi_t$ 의 거리 이하다. 평균의 갱신은 다음과 같다.
+증명의 요지. $d_t=\mathrm{dist}(\bar u_t,S)$, $\pi_t=\pi(\bar u_t)$ 라 하자. $\pi_t\in S$ 이므로 $d_{t+1}$ 은 $\bar u_{t+1}$ 과 $\pi_t$ 의 거리 이하다. 평균의 갱신은 다음과 같다.
 
 $$
 \bar u_{t+1}=\frac{t}{t+1}\bar u_t+\frac1{t+1}u(i_{t+1},j_{t+1})
@@ -84,7 +88,7 @@ $$
 (t+1)^2d_{t+1}^2\le t^2d_t^2+2t\thinspace(\bar u_t-\pi_t)\cdot\bigl(u(i_{t+1},j_{t+1})-\pi_t\bigr)+K^2
 $$
 
-상대는 $i\_{t+1}$ 을 보지 못하므로 가운데 항의 조건부 기댓값은 $2t\thinspace(\bar u_t-\pi_t)\cdot(u(p,j\_{t+1})-\pi_t)$ 이고 Blackwell 조건으로 $0$ 이하다. 기댓값을 취해 $t=1,\dots,T-1$ 에 걸쳐 더하면 $T^2\thinspace\mathbb E\lbrack d_T^2\rbrack\le TK^2$ 이다. 거의 확실한 수렴은 가운데 항들의 합이 [martingale](martingales.md)이라는 것에서 나온다.
+상대는 $i_{t+1}$ 을 보지 못하므로 가운데 항의 조건부 기댓값은 $u(i_{t+1},j_{t+1})$ 을 $u(p,j_{t+1})$ 로 바꾼 값이고, Blackwell 조건으로 $0$ 이하다. 기댓값을 취해 $t=1,\dots,T-1$ 에 걸쳐 더하면 $T^2\thinspace\mathbb E\lbrack d_T^2\rbrack\le TK^2$ 이다. 거의 확실한 수렴은 가운데 항들의 합이 [martingale](martingales.md)이라는 것에서 나온다.
 
 ## 볼록 집합의 특징짓기
 
@@ -96,7 +100,7 @@ $$
 
 그리고 접근 가능하지 않은 닫힌 볼록집합은 배제 가능하다.
 
-2 에서 Blackwell 조건이 나오는 데 최소최대 정리를 쓴다. $x\notin S$ 에서 $\lambda=x-\pi(x)$ 라 하면 $S$ 가 볼록이므로 $S\subset\lbrace y:\lambda\cdot y\le\lambda\cdot\pi(x)\rbrace$ 이다. 보수가 $\lambda\cdot u(p,q)$ 인 행렬 게임에 최소최대 정리를 쓰면 다음이 나온다.
+2 에서 Blackwell 조건이 나오는 데 최소최대 정리를 쓴다. $x\notin S$ 에서 $\lambda=x-\pi(x)$ 라 하면 $S$ 가 볼록이므로 $S$ 는 $\lambda\cdot y\le\lambda\cdot\pi(x)$ 인 점 $y$ 들의 반공간에 든다. 보수가 $\lambda\cdot u(p,q)$ 인 행렬 게임에 최소최대 정리를 쓰면 다음이 나온다.
 
 $$
 \min_{p}\max_{q}\lambda\cdot u(p,q)=\max_{q}\min_{p}\lambda\cdot u(p,q)\le\lambda\cdot\pi(x)
@@ -116,7 +120,7 @@ Blackwell 정리는 볼록이 아닌 닫힌 집합에서도 성립하지만, 동
 
 # 활용
 
-- 후회 최소화. 행동이 $m$ 개인 [반복 게임](repeated-games.md)에서 각 행동만 썼을 때의 이득과 실제 이득의 차이를 성분으로 둔 벡터를 보수로 놓으면, 외부 후회(external regret)가 $o(T)$ 라는 것은 음의 사분면 $\lbrace x\le 0\rbrace\subset\mathbb R^m$ 에 접근하는 것이다. 직관 절의 전략을 $m$ 개 행동으로 넓힌 것이 Hart–Mas-Colell 의 [후회 맞추기](regret-matching.md)(regret matching)이고, 평균 후회가 $O(\sqrt{m/T})$ 로 줄어든다[^2]. [곱셈 가중치 절차](multiplicative-weights.md)와 같은 일을 하는 다른 절차다.
+- 후회 최소화. 행동이 $m$ 개인 [반복 게임](repeated-games.md)에서 각 행동만 썼을 때의 이득과 실제 이득의 차이를 성분으로 둔 벡터를 보수로 놓으면, 외부 후회(external regret)가 $o(T)$ 라는 것은 $\mathbb R^m$ 에서 모든 성분이 $0$ 이하인 사분면에 접근하는 것이다. 직관 절의 전략을 $m$ 개 행동으로 넓힌 것이 Hart–Mas-Colell 의 [후회 맞추기](regret-matching.md)(regret matching)이고, 평균 후회가 $O(\sqrt{m/T})$ 로 줄어든다[^2]. [곱셈 가중치 절차](multiplicative-weights.md)와 같은 일을 하는 다른 절차다.
 - [상관균형](correlated-equilibrium.md). 행동 $a$ 를 고른 회에만 $b$ 로 바꾸었을 때의 차이를 성분으로 둔 $m(m-1)$ 차원 벡터의 사분면에 접근하면 내부 후회(internal regret)가 $o(T)$ 가 되고, 모든 참가자가 그렇게 하면 경험적 결합분포가 상관균형 집합으로 간다[^2].
 - [보정된 예보](calibrated-forecasting.md). 날마다 비 올 확률을 예보할 때, 예보값마다 실제로 비가 온 비율이 그 예보값에 가까워지게 하는 예보 규칙이 존재한다는 Foster–Vohra 정리가 접근 가능성으로 증명된다[^3].
 - [온라인 볼록 최적화](online-convex-optimization.md). 후회가 작은 온라인 볼록 최적화 절차에서 접근 가능성 전략을 만들 수 있고 그 반대도 된다[^4]. 접근 가능성 전략의 방향 $x-\pi(x)$ 를 온라인 절차가 고르는 점으로 바꿔 놓는 것이 그 변환이다.
