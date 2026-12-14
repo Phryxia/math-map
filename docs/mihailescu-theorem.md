@@ -57,10 +57,13 @@ $$
 Mihăilescu 는 Cassels 정리로 얻은 $x-1=p^{q-1}s^q$ 꼴에서 $x-\zeta$ 의 아이디얼을 [원분체](cyclotomic-fields.md) $\mathbb Q(\zeta)$, $\zeta=e^{2\pi i/p}$ 에서 다뤘다. 첫 단계로 다음 이중 Wieferich 조건(double Wieferich condition)을 얻었다.[^5]
 
 $$
-p^{q-1}\equiv 1\pmod{q^2},\qquad q^{p-1}\equiv 1\pmod{p^2}
+\begin{aligned}
+p^{q-1}&\equiv 1\pmod{q^2}\cr
+q^{p-1}&\equiv 1\pmod{p^2}
+\end{aligned}
 $$
 
-나머지 단계는 원분 단수(cyclotomic unit)와 [Stickelberger 정리](stickelberger.md)의 소멸자, Thaine 정리(Thaine's theorem)를 써서 해가 없음을 보인다.[^5]
+나머지 단계는 원분 단원(cyclotomic unit)과 [Stickelberger 정리](stickelberger.md)의 소멸자, Thaine 정리(Thaine's theorem)를 써서 해가 없음을 보인다.[^5]
 
 # 활용
 

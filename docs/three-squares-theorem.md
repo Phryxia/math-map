@@ -20,10 +20,10 @@ $$
 n=x^2+y^2+z^2
 $$
 
-를 만족하는 정수 $x,y,z$ 가 있다는 뜻이다. 부호와 순서를 구별한 표현의 개수를 다음처럼 쓴다.
+를 만족하는 정수 $x,y,z$ 가 있다는 뜻이다. 유한집합 $S$ 의 원소 개수를 $\vert S\vert$ 로 쓰고, 부호와 순서를 구별한 표현의 개수를 다음처럼 쓴다.
 
 $$
-r_3(n)=\char35{}\lbrace(x,y,z)\in\mathbb Z^3:x^2+y^2+z^2=n\rbrace
+r_3(n)=\vert\lbrace(x,y,z)\in\mathbb Z^3:x^2+y^2+z^2=n\rbrace\vert
 $$
 
 $5=(\pm1)^2+(\pm2)^2+0^2$ 에서 $0$ 의 자리 셋과 나머지 두 자리의 배치 둘, 부호 넷을 세면 $r_3(5)=24$ 이고, $r_3(7)=0$ 이다.
@@ -42,11 +42,11 @@ $4\mid n$ 인 경우는 하강으로 줄인다. 제곱수는 $4$ 를 법으로 $
 
 ## 역방향
 
-제외 조건을 피하는 $n$ 이 실제로 표현된다는 쪽은 Legendre 가 먼저 주장했고 Gauss 가 *Disquisitiones Arithmeticae* 에서 증명했다[^1]. Gauss 의 증명은 [행렬식](determinants.md)이 $1$ 인 양의 정부호 삼변수 [이차형식](quadratic-forms.md)이 모두 $x^2+y^2+z^2$ 와 동치라는 사실을 쓰고, $n$ 을 표현하는 형식을 만드는 단계에서 [이진 이차형식](binary-quadratic-forms.md)의 유형 이론을 쓴다.
+제외 조건을 피하는 $n$ 이 실제로 표현된다는 쪽은 Legendre 가 먼저 주장했고 Gauss 가 *Disquisitiones Arithmeticae* 에서 증명했다[^1]. Gauss 의 증명은 [행렬식](determinants.md)이 $1$ 인 양의 정부호 삼변수 [이차형식](quadratic-forms.md)이 모두 $x^2+y^2+z^2$ 와 동치라는 사실을 쓰고, $n$ 을 표현하는 형식을 만드는 단계에서 [이진 이차형식](binary-quadratic-forms.md)의 류 이론을 쓴다.
 
-## 표현 개수와 유형수
+## 표현 개수와 류수
 
-제곱인자가 없는 $n\gt4$ 에 대해 $h(d)$ 를 판별식 $d$ 인 이진 이차형식의 유형수라 하면 다음이 성립한다[^2].
+제곱인자가 없는 $n\gt4$ 에 대해 $h(d)$ 를 판별식 $d$ 인 원시 양의 정부호 이진 이차형식의 동치류 개수(류수)라 하면 다음이 성립한다[^2].
 
 $$
 r_3(n)=\begin{cases}12\thinspace h(-4n)&n\equiv1,2\pmod 4\cr 24\thinspace h(-n)&n\equiv3\pmod 8\cr 0&n\equiv7\pmod 8\end{cases}
@@ -60,7 +60,7 @@ $n\not\equiv0,4,7\pmod 8$ 인 $n$ 이 커질 때 표현 $(x,y,z)/\sqrt n$ 이 �
 
 # 활용
 
-- [Siegel–Weil 공식](siegel-weil.md). $x^2+y^2+z^2$ 는 그 종(genus)에 유형이 하나뿐이므로 Siegel–Weil 공식의 종 평균이 곧 $r_3(n)$ 이고, 위의 류수 표현은 그 국소 밀도 곱을 계산한 결과다.
+- [Siegel–Weil 공식](siegel-weil.md). $x^2+y^2+z^2$ 는 그 종(genus)에 류가 하나뿐이므로 Siegel–Weil 공식의 종 평균이 곧 $r_3(n)$ 이고, 위의 류수 표현은 그 국소 밀도 곱을 계산한 결과다.
 - 삼각수 정리. $8n+3$ 이 세 제곱수의 합이라는 것에서 모든 정수가 삼각수 세 개의 합이라는 Gauss 의 결과가 나온다. $8n+3$ 의 표현에서 세 좌표가 모두 홀수여야 하기 때문이다.
 
 [^1]: C. F. Gauss, *Disquisitiones Arithmeticae*, Leipzig, 1801, 291 절.

@@ -26,13 +26,19 @@ $\log$ 는 각 $\alpha_i$ 마다 고정한 분지를 쓴다. $B=\max_i\vert b_i\
 
 ## Weil 높이
 
-차수 $d$ 인 대수적 수 $\alpha$ 의 [최소다항식](minimal-polynomial.md)을 $a_0\prod_{i=1}^{d}(x-\alpha^{(i)})$ 라 할 때 **절대 로그 높이(absolute logarithmic height)** 는 다음 값이다. Weil 높이(Weil height)라고도 한다.
+차수 $d$ 인 대수적 수 $\alpha$ 의 켤레를 $\alpha^{(1)},\dots,\alpha^{(d)}$ 라 하고, 계수가 서로소인 정수인 [최소다항식](minimal-polynomial.md)을 다음처럼 쓴다. $a_0$ 은 양의 정수인 최고차 계수다.
+
+$$
+a_0\prod_{i=1}^{d}\left(x-\alpha^{(i)}\right)
+$$
+
+이때 **절대 로그 높이(absolute logarithmic height)** 는 다음 값이다. Weil 높이(Weil height)라고도 한다.
 
 $$
 h(\alpha)=\frac1d\Bigl(\log\vert a_0\vert+\sum_{i=1}^{d}\log\max(1,\vert\alpha^{(i)}\vert)\Bigr)
 $$
 
-$\alpha=p/q$ 가 기약분수이면 $h(\alpha)=\log\max(\vert p\vert,\vert q\vert)$ 이므로 $h(2)=\log 2$, $h(2/3)=\log 3$ 이다. $\sqrt2$ 의 최소다항식은 $x^2-2$ 이고 근 $\pm\sqrt2$ 의 절댓값이 $\sqrt2$ 이므로 $h(\sqrt2)=\tfrac12(\log\sqrt2+\log\sqrt2)=\tfrac12\log 2$ 다.
+$\alpha=p/q$ 가 기약분수이면 $h(\alpha)=\log\max(\vert p\vert,\vert q\vert)$ 이므로 $h(2)=\log 2$, $h(2/3)=\log 3$ 이다. $\sqrt2$ 의 최소다항식은 $x^2-2$ 이고 $a_0=1$ 이다. 두 근 $\pm\sqrt2$ 의 절댓값이 모두 $\sqrt2$ 이므로 괄호 안은 $\log\sqrt2$ 를 두 번 더한 $\log2$ 이고, 이것을 $d=2$ 로 나눈 $h(\sqrt2)$ 는 $\log 2$ 의 절반이다.
 
 # 성질
 
@@ -64,7 +70,7 @@ $B$ 에 대한 의존은 $\log B$ 뿐이다. 그래서 $\vert\Lambda\vert$ 가 $
 
 Gelfond 와 Schneider 의 보조함수 방법(auxiliary function method)을 여러 변수로 확장한다.
 
-$\Lambda$ 가 작다고 가정하고, 계수를 미지수로 둔 지수다항식 $\Phi(z_1,\dots,z_{n-1})$ 을 세운다. 계수가 만족할 조건은 정수 계수 일차 연립방정식이고, 미지수의 개수를 식의 개수보다 많게 잡는다. 미지수가 식보다 많은 정수 계수 연립방정식에 계수의 크기로 상한이 정해지는 자명하지 않은 정수 해가 있다는 것이 Siegel 보조정리(Siegel's lemma)다. 그 해로 만든 $\Phi$ 는 격자점에서 높은 계수의 도함수까지 $0$ 이 된다.
+$\Lambda$ 가 작다고 가정하고, 계수를 미지수로 둔 지수다항식 $\Phi(z_1,\dots,z_{n-1})$ 을 세운다. 계수가 만족할 조건은 정수 계수 일차 연립방정식이고, 미지수의 개수를 식의 개수보다 많게 잡는다. 미지수가 식보다 많은 정수 계수 연립방정식에 계수의 크기로 상한이 정해지는 자명하지 않은 정수 해가 있다는 것이 Siegel 보조정리(Siegel's lemma)다. 그 해로 만든 $\Phi$ 는 격자점에서 높은 차수의 도함수까지 $0$ 이 된다.
 
 여기에 [최대 절댓값 원리](maximum-modulus-principle.md)를 반복 적용해 $\Phi$ 가 $0$ 이 되는 점의 범위를 넓힌다. 이 외삽(extrapolation)을 충분히 반복하면 $0$ 이 아니어야 할 [행렬식](determinants.md)이 $1$ 보다 작아져 모순이 나온다. 모순이 나오는 단계를 추적하면 $\vert\Lambda\vert$ 의 하한이 나온다.
 

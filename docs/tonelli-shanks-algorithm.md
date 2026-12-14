@@ -10,7 +10,7 @@ $p\equiv 3\pmod 4$ 이면 바로 풀린다. [이차 상호법칙](quadratic-reci
 
 $p-1=12=2^2\cdot 3$ 이므로 홀수 부분 $q=3$ 으로 같은 일을 해 본다. $x=a^{(q+1)/2}=10^2\equiv 9$ 로 두면 $x^2=a\cdot a^q$ 이고, $t=a^q=1000\equiv 12\equiv -1$ 이 오차다. 오차 $t$ 가 $1$ 이면 끝났을 텐데 $-1$ 이다.
 
-오차를 지우려고 제곱잉여가 아닌 수 $z=2$ 를 쓴다. $c=z^q=8$ 은 $c^2=64\equiv -1$ 이므로 $t$ 와 같은 위수 $4$ 의 원소의 제곱근 역할을 한다. $x$ 에 $c$ 를 곱하면 $x^2$ 에 $c^2\equiv -1$ 이 곱해져 오차가 $t\cdot c^2\equiv 1$ 이 된다. 새 $x=9\cdot 8=72\equiv 7$ 이고 $7^2=49\equiv 10$ 이다.
+오차를 지우려고 제곱잉여가 아닌 수 $z=2$ 를 쓴다. $c=z^q=8$ 은 $c^2=64\equiv -1$ 이어서 $c^2$ 이 오차 $t$ 와 같은 값이다. $x$ 에 $c$ 를 곱하면 $x^2$ 에 $c^2\equiv -1$ 이 곱해져 오차가 $t\cdot c^2\equiv 1$ 이 된다. 새 $x=9\cdot 8=72\equiv 7$ 이고 $7^2=49\equiv 10$ 이다.
 
 # 정의
 
@@ -47,10 +47,22 @@ function tonelliShanks(a, p, z) {
 반복마다 다음 세 식이 유지된다.
 
 $$
-x^2\equiv a\thinspace t,\qquad c^{2^{m-1}}\equiv -1,\qquad t^{2^{m-1}}\equiv 1
+\begin{aligned}
+x^2&\equiv a\thinspace t\cr
+c^{2^{m-1}}&\equiv -1\cr
+t^{2^{m-1}}&\equiv 1
+\end{aligned}
 $$
 
-처음에는 $x^2=a^{q+1}=a\cdot a^q$ 이고, $c=z^q$ 는 Euler 판정법으로 $c^{2^{s-1}}=z^{(p-1)/2}\equiv -1$ 이며, $t^{2^{s-1}}=a^{(p-1)/2}\equiv 1$ 이다. 반복에서 $t$ 의 위수가 $2^i$ ($i\lt m$) 이면 $b=c^{2^{m-i-1}}$ 의 제곱 $b^2$ 은 위수가 정확히 $2^i$ 이고 $(b^2)^{2^{i-1}}\equiv -1$ 이다. 따라서 $t\thinspace b^2$ 은 $t^{2^{i-1}}\cdot(-1)\equiv 1$ 이 되어 위수가 $2^{i-1}$ 이하로 줄고, $x\thinspace b$ 의 제곱은 $a\thinspace t\thinspace b^2$ 이다.
+처음에는 $x^2=a^{q+1}=a\cdot a^q$ 이고, $c=z^q$ 는 Euler 판정법으로 $c^{2^{s-1}}=z^{(p-1)/2}\equiv -1$ 이며, $t^{2^{s-1}}=a^{(p-1)/2}\equiv 1$ 이다.
+
+반복에서 $t$ 의 위수가 $2^i$ 라 하자. 셋째 식 때문에 $i\lt m$ 이다. $c$ 의 위수가 $2^m$ 이므로 $b=c^{2^{m-i-1}}$ 은 위수가 $2^{i+1}$ 이고, 그 제곱 $b^2$ 은 위수가 정확히 $2^i$ 여서 $(b^2)^{2^{i-1}}\equiv -1$ 이다. $t$ 도 위수가 정확히 $2^i$ 이므로 $t^{2^{i-1}}\equiv-1$ 이고, 둘을 곱하면 다음이 된다.
+
+$$
+(t\thinspace b^2)^{2^{i-1}}\equiv(-1)(-1)=1
+$$
+
+그래서 새 오차 $t\thinspace b^2$ 의 위수는 $2^{i-1}$ 이하로 줄고, 새 $x\thinspace b$ 의 제곱은 $a\thinspace t\thinspace b^2$ 이어서 첫째 식이 유지된다. 새 $c=b^2$ 과 새 $m=i$ 는 둘째 식을 만족한다.
 
 $t$ 의 위수의 지수가 반복마다 줄어들므로 많아야 $s$ 번 반복하면 $t=1$ 이 되고, 그때 $x^2\equiv a$ 다.
 

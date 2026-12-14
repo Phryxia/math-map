@@ -18,14 +18,14 @@ $2$ 와 $3$ 대신 소수들의 유한집합을 고르고 유리수 대신 [대�
 
 ## 자리
 
-$K$ 를 수체라 하자. $K$ 의 **자리(place)** 는 $K$ 위의 절댓값의 동치류다. [소 아이디얼](prime-ideals.md) $\mathfrak p$ 마다 값매김 $v_{\mathfrak p}$ 로 정해지는 **유한 자리(finite place)** 가 있고, $K$ 를 $\mathbb R$ 이나 $\mathbb C$ 에 넣는 매장마다 **무한 자리(infinite place)** 가 있다. $K=\mathbb Q$ 의 유한 자리는 소수 $2,3,5,\dots$ 이고 무한 자리는 보통의 절댓값 $\infty$ 하나다.
+$K$ 를 수체라 하자. $K$ 의 **자리(place)** 는 $K$ 위의 절댓값의 동치류다. [소 아이디얼](prime-ideals.md) $\mathfrak p$ 마다 값매김 $v_{\mathfrak p}$ 로 정해지는 **유한 자리(finite place)** 가 있고, $K$ 를 $\mathbb R$ 에 넣는 매장마다, 그리고 서로 켤레인 $\mathbb C$ 매장 한 쌍마다 **무한 자리(infinite place)** 가 하나씩 있다. $K=\mathbb Q$ 의 유한 자리는 소수 $2,3,5,\dots$ 이고 무한 자리는 보통의 절댓값 $\infty$ 하나다.
 
 ## S 단위
 
 $S$ 를 $K$ 의 무한 자리 전부와 유한 개의 유한 자리를 담은 집합이라 하자. **S-정수환(ring of S-integers)** 은 $S$ 밖의 모든 유한 자리에서 값매김이 음이 아닌 원소의 환이다.
 
 $$
-\mathcal O_{K,S}=\lbrace x\in K:v_{\mathfrak p}(x)\ge 0\thinspace\text{ for all }\mathfrak p\notin S\rbrace
+\mathcal O_{K,S}=\lbrace x\in K:\forall\mathfrak p\notin S,\ v_{\mathfrak p}(x)\ge 0\rbrace
 $$
 
 그 가역원군 $\mathcal O_{K,S}^\ast$ 의 원소를 **S-단위(S-unit)** 라 한다. $K=\mathbb Q$, $S=\lbrace\infty,2,3\rbrace$ 이면 $\mathcal O_{\mathbb Q,S}=\mathbb Z\lbrack 1/6\rbrack$ 이고, S-단위는 직관 절의 $\pm 2^a3^b$ $(a,b\in\mathbb Z)$ 이다. $S$ 가 무한 자리만 담으면 $\mathcal O_{K,S}=\mathcal O_K$ 이고 S-단위는 보통의 단수(unit)다.
@@ -38,10 +38,13 @@ $$
 au+bv=1
 $$
 
-$K=\mathbb Q$, $S=\lbrace\infty,2,3\rbrace$, $a=b=1$ 이면 다음이 해다.
+$K=\mathbb Q$, $S=\lbrace\infty,2,3\rbrace$, $a=b=1$ 이면 다음이 해의 일부다.
 
 $$
-(u,v)=(2,-1),\thickspace(4,-3),\thickspace(9,-8),\thickspace(1/2,1/2),\thickspace(1/4,3/4),\thickspace(1/9,8/9)
+\begin{aligned}
+(u,v)&=(2,-1),\thickspace(4,-3),\thickspace(9,-8)\cr
+(u,v)&=(1/2,1/2),\thickspace(1/4,3/4),\thickspace(1/9,8/9)
+\end{aligned}
 $$
 
 $a,b$ 를 나누는 소 아이디얼을 $S$ 에 넣으면 $a,b$ 가 S-단위가 되고 $au,bv$ 도 S-단위이므로, $a=b=1$ 인 경우로 환원된다.
@@ -54,7 +57,16 @@ $a,b$ 를 나누는 소 아이디얼을 $S$ 에 넣으면 $a,b$ 가 S-단위가 
 
 ## 유한성
 
-$u+v=1$ 의 해는 유한 개다. 생성원 $\varepsilon_1,\dots,\varepsilon_r$ 을 고정하고 $u=\zeta\prod\varepsilon_i^{n_i}$, $v=\zeta'\prod\varepsilon_i^{m_i}$ 로 적는다. 지수가 크면 $S$ 의 어느 자리 $w$ 에서 $\vert u\vert_w$ 가 아주 작거나 아주 크다. 작으면 $\vert v-1\vert_w=\vert u\vert_w$ 가 작아 $\log v=\log\zeta'+\sum m_i\log\varepsilon_i$ 가 $0$ 에 가깝고, 크면 같은 이유로 $\log(-u/v)$ 가 $0$ 에 가깝다.
+$u+v=1$ 의 해는 유한 개다. 자유 부분의 생성원 $\varepsilon_1,\dots,\varepsilon_r$ 을 고정하고, 1 의 거듭제곱근 $\zeta,\zeta'$ 과 정수 지수 $n_i,m_i$ 로 두 해를 다음처럼 적는다.
+
+$$
+\begin{aligned}
+u&=\zeta\prod_{i=1}^r\varepsilon_i^{n_i}\cr
+v&=\zeta'\prod_{i=1}^r\varepsilon_i^{m_i}
+\end{aligned}
+$$
+
+지수가 크면 $S$ 의 어느 자리 $w$ 에서 $\vert u\vert_w$ 가 아주 작거나 아주 크다. 작으면 $v=1-u$ 이므로 $\vert v-1\vert_w=\vert u\vert_w$ 가 작고, $\log v$ 가 $0$ 에 가깝다. $\log v$ 는 $\log\zeta'$ 에 $m_i\log\varepsilon_i$ 를 모두 더한 값이다. 크면 $v$ 가 $-u$ 와 거의 같아 같은 이유로 $\log(-u/v)$ 가 $0$ 에 가깝다.
 
 두 값 모두 로그의 일차형식이다. Baker 정리와 유한 자리에서 쓰는 그 p 진 판(p-adic analogue)은 이 값이 $0$ 이 아니면 지수 크기의 거듭제곱의 역수보다 작지 않다고 준다. 두 한계를 맞추면 $\max(\vert n_i\vert,\vert m_i\vert)$ 가 유계다.
 
@@ -86,7 +98,7 @@ $$
 
 ## 타원곡선의 정수점
 
-Siegel 의 정수점 정리는 [타원곡선](elliptic-curves.md)의 정수점이 유한하다는 진술을 포함한다. Weierstrass 식의 우변을 인수분해해 S-단위 방정식으로 옮기면, 비유효 논법을 쓰지 않고 정수점의 높이에 상계를 얻는다. Baker 방법으로 정수점을 실제로 전부 찾는 알고리즘이 이 환원을 쓴다.
+Siegel 의 정수점 정리는 [타원곡선](elliptic-curves.md)의 정수점이 유한하다는 진술을 포함한다. Weierstrass 식의 우변을 인수분해해 S-단위 방정식으로 옮기면, 비유효 논법을 쓰지 않고 정수점의 높이에 상계를 얻는다. Baker 방법으로 정수점을 실제로 전부 찾는 알고리즘 가운데 이 환원을 쓰는 것이 있다.
 
 ## 항이 여러 개인 단위 방정식
 
