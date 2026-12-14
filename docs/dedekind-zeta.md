@@ -2,7 +2,7 @@
 
 # 개요
 
-**Dedekind zeta 함수(Dedekind zeta function)** 는 수체의 정수환에서 아이디얼을 크기별로 세어 만든 함수로, 정수 대신 아이디얼을 쓴 [Riemann zeta 함수](riemann-zeta.md)다. $\mathbb Z\lbrack i\rbrack$ 에서 노름이 $x$ 이하인 아이디얼의 개수는 반지름 $\sqrt x$ 인 원 안의 격자점 수를 단원 $4$ 개로 나눈 값이므로 $\pi x/4$ 쯤이다. Dedekind zeta 함수 $\zeta_K(s)=\sum_{\mathfrak a}N(\mathfrak a)^{-s}$ 는 이런 개수를 급수로 모으고, $s=1$ 에서의 유수로 류수와 판별식 같은 수체의 불변량을 구한다.
+**Dedekind zeta 함수(Dedekind zeta function)** 는 수체의 정수환에서 아이디얼을 크기별로 세어 만든 함수로, 정수 대신 아이디얼을 쓴 [Riemann zeta 함수](riemann-zeta.md)다. $\mathbb Z\lbrack i\rbrack$ 에서 노름이 $x$ 이하인 아이디얼의 개수는 반지름 $\sqrt x$ 인 원 안의 격자점 수를 단원 $4$ 개로 나눈 값이므로 $\pi x/4$ 쯤이다. Dedekind zeta 함수 $\zeta_K(s)$ 는 아이디얼 $\mathfrak a$ 마다 노름의 $-s$ 제곱을 더해 이런 개수를 급수로 모으고, $s=1$ 에서의 유수로 류수와 판별식 같은 수체의 불변량을 구한다.
 
 # 직관
 
@@ -76,7 +76,11 @@ $$
 \zeta_K(s)=\prod_{\chi}L(s,\chi)
 $$
 
-다. 이차체 $K$ 에서는 $\zeta_K(s)=\zeta(s)L(s,\chi_{d_K})$ 이고, 류수 공식이 [Dirichlet L 함수](dirichlet-l-functions.md)의 $L(1,\chi\_{d_K})$ 를 류수로 준다. 허이차체에서 $L(1,\chi_d)=2\pi h/(w\sqrt{\vert d\vert})$ 이고, 직관 절의 $\mathbb Q(i)$ 에서는 $L(1,\chi\_{-4})=1-\frac13+\frac15-\cdots=\pi/4$ 다.
+다. 이차체 $K$ 에서는 $\zeta_K(s)=\zeta(s)L(s,\chi_{d_K})$ 이고, 류수 공식이 [Dirichlet L 함수](dirichlet-l-functions.md)의 $L(1,\chi_{d_K})$ 를 류수로 준다. 허이차체에서 $L(1,\chi_d)=2\pi h/(w\sqrt{\vert d\vert})$ 이고, 직관 절의 $\mathbb Q(i)$ 에서는 다음과 같다.
+
+$$
+L(1,\chi_{-4})=1-\tfrac13+\tfrac15-\cdots=\frac{\pi}{4}
+$$
 
 ## Brauer–Siegel 정리
 

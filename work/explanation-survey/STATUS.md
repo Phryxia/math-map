@@ -1,12 +1,12 @@
 # 설명 개선 진척
 
-마지막 실행: 2026-12-14 12:28 KST
+마지막 실행: 2026-12-14 13:27 KST
 
 | 묶음 | 끝낸 수 / 전체 수 |
 | - | - |
 | 01-analysis | 333 / 333 |
 | 02-probability | 279 / 279 |
-| 03-number-theory | 151 / 281 |
+| 03-number-theory | 161 / 281 |
 | 04-optimization-ml | 164 / 275 |
 | 05-combinatorics-graph | 104 / 335 |
 | 06-statistics-info-signal-measure | 0 / 279 |
@@ -15,4 +15,4 @@
 | 09-geometry-topology-complex | 0 / 347 |
 | 10-computation | 0 / 314 |
 | 11-foundations | 0 / 101 |
-| 합계 | 1031 / 3112 |
+| 합계 | 1041 / 3112 |

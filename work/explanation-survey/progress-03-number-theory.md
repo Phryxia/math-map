@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (151/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 152 bernoulli-numbers.
+상태: 진행 중 (161/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 162 prime-number-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -164,5 +164,15 @@
 | dirichlet-divisor-problem | 합과 대입식, 유수 계산을 블록으로 빼고 d(n) 의 상계 문장을 바로잡았다 |
 | riemann-zeta | 인라인 합과 분수를 블록으로 빼고 3-4-1 논증의 로그 전개를 적었으며 Eisenstein 급수의 상수항을 ζ(1−k)/2 로 바로잡았다 |
 | apery-theorem | 점화식을 줄 나눔하고 n=0 Beukers 적분의 항별 계산을 적었다. 표와 q_nζ(3)−p_n 값은 계산으로 확인했다 |
+| bernoulli-numbers | 인라인 분수와 합을 블록으로 빼고 두 식 블록을 줄 나눔했다. 점화식의 첨자를 k 로 바로잡고 ζ(1−n) 식의 n=1 예외와 von Staudt–Clausen 증명의 j=n 항을 적었다 |
+| dedekind-zeta | 깨지는 아래첨자를 고치고 L(1,χ₋₄) 급수를 블록으로 뺐다 |
+| artin-l-functions | Frob, Ind, GL 아래첨자를 mathrm 안으로 넣고 Euler 인자 정의를 줄 나눔했다 |
+| eisenstein-series | SL₂, Res 아래첨자와 underbrace 를 고치고 두 식 블록을 줄 나눔했으며 E₂ 와 41472 계산을 블록으로 뺐다. 유수 3/π 의 출처를 적었다 |
+| hilbert-modular-forms | SL₂ 아래첨자를 고치고 역차분, σ_{k−1}, L(f,s) 정의를 블록으로 뺐다 |
+| kubota-leopoldt-zeta | Gauss 합 정의를 블록으로 빼고, 1−ζ_f^a 가 단원이 아닐 수 있어 지표 가중합에서 원분 단수의 로그로 바뀐다고 바로잡았다 |
+| langlands-tunnell | GL₂, PGL₂, Frob, Ind 아래첨자를 고치고 위수 3 지표 ω 를 정의했다 |
+| maass-forms | SL₂, GL 아래첨자와 인라인 분수를 고치고 함수방정식과 스펙트럼 분해 블록을 줄 나눔했다 |
+| multiple-zeta-values | 단면을 단체로 바로잡고 셔플에서 나오는 단어와 개수를 적었으며 안쪽 적분을 블록으로 뺐다 |
+| gauss-circle-problem | 인라인 분수를 고치고 Gauss 상계와 L(1,χ) 주항을 블록으로 뺐다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 다음 문서: 위상순 152 bernoulli-numbers.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 다음 문서: 위상순 162 prime-number-theorem.

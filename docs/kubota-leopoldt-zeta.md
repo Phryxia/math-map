@@ -56,13 +56,19 @@ $$
 L_p(1,\chi)=-\big(1-\chi(p)p^{-1}\big)\frac{\tau(\chi)}{f}\sum_{a=1}^{f-1}\bar\chi(a)\thinspace\log_p(1-\zeta_f^{a})
 $$
 
-$\tau(\chi)=\sum_{a=1}^{f}\chi(a)\zeta_f^{a}$ 는 [Gauss 합](gauss-sums.md), $\log_p$ 는 $p$ 진 로그, $\zeta_f$ 는 원시 $f$ 제 거듭제곱근이다. $\bar\chi(a)$ 는 $a$ 가 $f$ 와 서로소가 아니면 $0$ 이므로 합에 남는 항은 $\gcd(a,f)=1$ 인 $a$ 의 것뿐이다.
+$\log_p$ 는 $p$ 진 로그, $\zeta_f$ 는 원시 $f$ 제 거듭제곱근이고, $\tau(\chi)$ 는 다음 [Gauss 합](gauss-sums.md)이다.
 
-$1-\zeta_f^{a}$ 는 순환체 $\mathbb Q(\zeta_f)$ 의 원분 단수이므로 오른쪽은 단수군의 $\chi$ 성분에서 계산된다. 짝수 지표를 모두 모은 곱이 $p$ 진 류수 공식(p-adic class number formula)이다. 모든 짝수 $\chi$ 에서 $L_p(1,\chi)\ne0$ 이라는 것은 아벨 수체에 대한 Leopoldt 추측(Leopoldt conjecture)과 동치이고, Brumer 가 증명한 [Baker 정리](baker-theorem.md)의 $p$ 진 판본으로 증명되어 있다[^3].
+$$
+\tau(\chi)=\sum_{a=1}^{f}\chi(a)\zeta_f^{a}
+$$
+
+$\bar\chi(a)$ 는 $a$ 가 $f$ 와 서로소가 아니면 $0$ 이므로 합에 남는 항은 $\gcd(a,f)=1$ 인 $a$ 의 것뿐이다.
+
+$\chi$ 가 자명하지 않아 $\bar\chi(a)$ 를 모두 더하면 $0$ 이므로, 합은 $1-\zeta_f^{a}$ 들의 비의 로그로 다시 쓸 수 있다. 그 비는 원분체 $\mathbb Q(\zeta_f)$ 의 원분 단수이므로 오른쪽은 단수군의 $\chi$ 성분에서 계산된다. 짝수 지표를 모두 모은 곱이 $p$ 진 류수 공식(p-adic class number formula)이다. 모든 짝수 $\chi$ 에서 $L_p(1,\chi)\ne0$ 이라는 것은 아벨 수체에 대한 Leopoldt 추측(Leopoldt conjecture)과 동치이고, Brumer 가 증명한 [Baker 정리](baker-theorem.md)의 $p$ 진 판본으로 증명되어 있다[^3].
 
 # 활용
 
-- [Iwasawa 주추측](iwasawa-main-conjecture.md)의 해석적 변. Iwasawa 주추측은 $f_\chi(T)$ 가 생성하는 아이디얼이 순환체의 아이디얼 류군의 특성 아이디얼과 같다는 진술이다. 위의 멱급수 표현이 그 좌변을 준다.
+- [Iwasawa 주추측](iwasawa-main-conjecture.md)의 해석적 변. Iwasawa 주추측은 $f_\chi(T)$ 가 생성하는 아이디얼이 원분체 탑의 아이디얼 류군의 특성 아이디얼과 같다는 진술이다. 위의 멱급수 표현이 그 좌변을 준다.
 - [Herbrand–Ribet 정리와 Eisenstein 합동](herbrand-ribet.md). $2\le k\le p-3$ 인 짝수 $k$ 에서 $L_p(1-k,\omega^k)=-(1-p^{k-1})B_k/k$ 이므로, $p\mid B_k$ 는 이 값이 $p$ 로 나누어지는 것과 같다. Herbrand–Ribet 정리는 이것을 류군의 $\omega^{1-k}$ 성분이 $0$ 이 아닌 것과 동치로 잇는다.
 - [Stickelberger 원소](stickelberger.md). Stickelberger 원소의 계수가 일반화 Bernoulli 수이므로 그 $p$ 진 극한이 이 함수의 보간값이 된다. [Euler 계](euler-systems.md) 논증이 이 대응을 쓴다.
 - [타원곡선](elliptic-curves.md)의 p 진 L 함수. 타원곡선의 [p 진 L 함수](p-adic-l-function.md)는 [모듈러 기호](modular-symbols.md)의 측도로 같은 꼴의 보간 공식을 세운다. 보간하는 특수값이 Bernoulli 수 대신 [모듈러 형식](modular-forms.md)의 주기로 나눈 $L$ 값이다.
