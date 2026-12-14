@@ -18,16 +18,18 @@
 
 $\zeta$ 의 로그 미분이 주는 급수에서 소수 거듭제곱 $p^k$ 가 내놓는 값이 $1$ 이 아니라 $\ln p$ 이므로, 세는 쪽도 $p^k\le x$ 인 소수 거듭제곱마다 $\ln p$ 를 더한 $\psi(x)$ 로 바꾼다. $x$ 이하의 소수가 $x/\ln x$ 개이고 각각이 $\ln x$ 규모를 더하므로 $\psi(x)$ 는 $x$ 규모이고, 소수 정리는 $\psi(x)\sim x$ 와 같은 진술이 된다.
 
-$\psi(x)$ 를 $-\zeta'/\zeta$ 의 복소적분으로 쓰고 경로를 왼쪽으로 밀어 [유수 정리](residue-theorem.md)를 적용하면 $s=1$ 의 극이 주항 $x$ 를 영점 $\rho$ 가 $-x^\rho/\rho$ 를 주고, $\lvert x^\rho\rvert=x^{\mathrm{Re}\thinspace\rho}$ 이므로 실수부가 $1$ 인 영점이 없다는 것만 보이면 영점의 기여가 주항보다 작아진다.
+$\psi(x)$ 를 $-\zeta'/\zeta$ 의 복소적분으로 쓰고 경로를 왼쪽으로 밀어 [유수 정리](residue-theorem.md)를 적용하면 $s=1$ 의 극이 주항 $x$ 를 주고 각 영점 $\rho$ 가 $-x^\rho/\rho$ 를 준다. 그런데 $\lvert x^\rho\rvert=x^{\mathrm{Re}\thinspace\rho}$ 이므로 실수부가 $1$ 인 영점이 없다는 것만 보이면 영점의 기여가 주항보다 작아진다.
 
 # 정의
 
 ## 소수 계수 함수
 
 $$
-\pi(x)=\sum_{p\le x}1,\qquad
-\vartheta(x)=\sum_{p\le x}\ln p,\qquad
-\psi(x)=\sum_{p^k\le x}\ln p
+\begin{aligned}
+\pi(x)&=\sum_{p\le x}1\cr
+\vartheta(x)&=\sum_{p\le x}\ln p\cr
+\psi(x)&=\sum_{p^k\le x}\ln p
+\end{aligned}
 $$
 
 $\vartheta$ 를 Chebyshev 함수(Chebyshev function), $\psi$ 를 둘째 Chebyshev 함수라 한다. $n=p^k$ 이면 $\Lambda(n)=\ln p$, 아니면 $\Lambda(n)=0$ 인 von Mangoldt 함수(von Mangoldt function) $\Lambda$ 로 $\psi(x)=\sum_{n\le x}\Lambda(n)$ 이다. $x=10$ 이면 $\pi(10)=4$, $\vartheta(10)=\ln(2\cdot3\cdot5\cdot7)=\ln 210\approx 5.35$ 이고, $\psi(10)$ 은 $2,4,8$ 에서 $\ln 2$ 씩, $3,9$ 에서 $\ln 3$ 씩, $5,7$ 에서 한 번씩 더해 $\ln 2520\approx 7.83$ 이다.
@@ -59,7 +61,10 @@ $\pi(x)\sim x/\ln x$, $\vartheta(x)\sim x$, $\psi(x)\sim x$ 는 서로 동치다
 ## 명시 공식
 
 $$
-\psi(x)=x-\sum_\rho\frac{x^\rho}{\rho}-\ln(2\pi)-\frac12\ln\big(1-x^{-2}\big)
+\begin{aligned}
+\psi(x)&=x-\sum_\rho\frac{x^\rho}{\rho}\cr
+&\quad-\ln(2\pi)-\frac12\ln\big(1-x^{-2}\big)
+\end{aligned}
 $$
 
 이 등식을 명시 공식(explicit formula)이라 한다. $\psi(x)$ 를 Perron 공식(Perron's formula)으로 $-\zeta'/\zeta$ 의 복소적분으로 쓰고 유수 정리를 적용해 얻는다. 합은 비자명한 영점 $\rho$ 전체에 대한 것이고 $\lvert\gamma\rvert$ 의 오름차순으로 대칭 합을 취한다.
@@ -73,12 +78,15 @@ $\rho=\beta+i\gamma$ 이면 $\lvert x^\rho\rvert=x^\beta$ 이므로 $\beta$ 가 
 명시 공식의 영점 합은 절대수렴하지 않으므로 유한한 높이 $T$ 에서 자르고 꼬리를 따로 추정한다. 잘린 공식은 다음 꼴이다.
 
 $$
-\psi(x)=x+O\Bigl(\frac{x(\ln x)^2}{T}\Bigr)+O\Bigl(\sum_{\lvert\gamma\rvert\le T}\frac{x^\beta}{\lvert\rho\rvert}\Bigr)
+\begin{aligned}
+\psi(x)&=x+O\Bigl(\frac{x(\ln x)^2}{T}\Bigr)\cr
+&\quad+O\Bigl(\sum_{\lvert\gamma\rvert\le T}\frac{x^\beta}{\lvert\rho\rvert}\Bigr)
+\end{aligned}
 $$
 
 무영점 영역(zero-free region)이 $\beta$ 를 $1$ 에서 떼어 놓아 둘째 항을 $x$ 보다 작게 만든다. Hadamard 와 de la Vallée Poussin 이 1896 년에 독립적으로 이 길을 완성했다.
 
-[Tauber 정리](tauberian-theorems.md)를 쓰면 자르기 없이 끝난다. $\sum\Lambda(n)n^{-s}$ 가 $\mathrm{Re}\thinspace s=1$ 까지 정칙으로 연장된다는 사실에서 Newman 의 Tauber 정리가 $\psi(x)\sim x$ 를 바로 준다. 복소해석을 쓰지 않는 Erdős 와 Selberg 의 증명은 1949 년에 나왔다.
+[Tauber 정리](tauberian-theorems.md)를 쓰면 자르기 없이 끝난다. $\sum\Lambda(n)n^{-s}$ 에서 $s=1$ 의 극 $1/(s-1)$ 을 뺀 함수가 $\mathrm{Re}\thinspace s=1$ 까지 정칙으로 연장된다는 사실에서 Newman 의 Tauber 정리가 $\psi(x)\sim x$ 를 바로 준다. 복소해석을 쓰지 않는 Erdős 와 Selberg 의 증명은 1949 년에 나왔다.
 
 ## 오차항
 
@@ -114,7 +122,7 @@ $n$ 자리 난수가 소수일 확률이 대략 $1/(n\ln 10)$ 이므로 [RSA 암
 
 ## 계산 정수론
 
-소수를 일일이 세지 않고 $\pi(x)$ 를 계산하는 Meissel–Lehmer 계열 알고리즘이 $10^{27}$ 규모까지 도달했다. 이 계산이 명시 공식의 수치적 검증과 영점 계산의 검산에 쓰인다.
+소수를 일일이 세지 않고 $\pi(x)$ 를 계산하는 Meissel–Lehmer 계열 알고리즘이 $10^{27}$ 이상의 규모까지 도달했다. 이 계산이 명시 공식의 수치적 검증과 영점 계산의 검산에 쓰인다.
 
 # 연관 문서
 

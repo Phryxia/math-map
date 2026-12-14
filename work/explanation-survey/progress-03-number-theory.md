@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (161/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 162 prime-number-theorem.
+상태: 진행 중 (171/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 172 pair-correlation-conjecture.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -174,5 +174,15 @@
 | maass-forms | SL₂, GL 아래첨자와 인라인 분수를 고치고 함수방정식과 스펙트럼 분해 블록을 줄 나눔했다 |
 | multiple-zeta-values | 단면을 단체로 바로잡고 셔플에서 나오는 단어와 개수를 적었으며 안쪽 적분을 블록으로 뺐다 |
 | gauss-circle-problem | 인라인 분수를 고치고 Gauss 상계와 L(1,χ) 주항을 블록으로 뺐다 |
+| prime-number-theorem | 엉킨 문장을 바로잡고, Tauber 절에서 Λ 급수가 s=1 극을 뺀 뒤에 정칙으로 연장됨을 밝혔으며, 세 세기 함수와 명시 공식을 aligned 로 나눴다 |
+| dirichlet-l-functions | 개요의 인라인 합과 인라인 분수(Legendre 기호, 1/φ(q), 함수방정식 상수, 류수 공식)를 고치고 직교 관계와 Euler 곱을 두 블록으로 나눴다 |
+| chebotarev | Frob 아래첨자를 고치고 Artin 기호를 Frob 표기로 바꿨으며, 근을 갖는 조건에 기약 가정과 반례 (x²−2)(x²−3)(x²−6) 을 넣고 유류를 켤레류로 바로잡았다 |
+| artin-primitive-root-conjecture | 내용과 표기를 확인했고 고칠 곳이 없었다 |
+| green-tao-theorem | 거친 체로 남는 수가 소수보다 log 배가 아니라 상수 배쯤 많음을 바로잡고, 아래첨자와 ν 정의를 고쳐 f≤Cν 의 근거를 적었다 |
+| large-sieve | 아래첨자를 고치고 분포 준위를 분포 레벨로 바꿨으며, ψ(10;3,1) 계산과 산술적 꼴을 블록으로 나눴다 |
+| chen-theorem | 선형 체의 s 를 법의 범위 D 로 정의해 s≤2 에서 하한이 0 임을 바로잡고, 가중 체의 무게를 블록으로 뺐다 |
+| prime-gaps | 아래첨자를 고치고, c 를 임의로 키운 것을 2016 년 두 논문으로, EH 아래 상한을 12(일반화 EH 아래 6)로 바로잡았다 |
+| cramer-conjecture | 수치(0.63, 1229.6, 0.921)와 내용을 확인했고 고칠 곳이 없었다 |
+| riemann-hypothesis | 명시 공식을 aligned 로 나누고, N(100) 주항 계산을 문장으로 풀었으며, 유한체 판본에서 |α|=√q 가 무엇의 크기인지 밝혔다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 다음 문서: 위상순 162 prime-number-theorem.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 다음 문서: 위상순 172 pair-correlation-conjecture.

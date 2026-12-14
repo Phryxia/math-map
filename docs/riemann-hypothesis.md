@@ -6,13 +6,16 @@
 
 # 직관
 
-$x=10^4$ 에서 소수의 개수는 $\pi(x)=1229$ 이고 $\mathrm{Li}(x)=1246.1\ldots$ 라 차이가 $17$ 남짓이며, $x=10^8$ 에서는 $\pi(x)=5761455$ , $\mathrm{Li}(x)=5762209.4\ldots$ 로 차이가 $754$ 다. 소수 정리로는 이 차이가 $x$ 에 비해 작다는 것만 나오고, 차이 자체가 얼마나 커질 수 있는지는 나오지 않는다. 명시 공식(explicit formula)이 그 차이를 영점으로 적는다. Chebyshev 함수 $\psi(x)=\sum_{p^k\le x}\ln p$ 에 대해 다음이 성립한다.
+$x=10^4$ 에서 소수의 개수는 $\pi(x)=1229$ 이고 $\mathrm{Li}(x)=1246.1\ldots$ 라 차이가 $17$ 남짓이며, $x=10^8$ 에서는 $\pi(x)=5761455$, $\mathrm{Li}(x)=5762209.4\ldots$ 로 차이가 $754$ 다. 소수 정리로는 이 차이가 $x$ 에 비해 작다는 것만 나오고, 차이 자체가 얼마나 커질 수 있는지는 나오지 않는다. 명시 공식(explicit formula)이 그 차이를 영점으로 적는다. Chebyshev 함수 $\psi(x)=\sum_{p^k\le x}\ln p$ 에 대해 다음이 성립한다.
 
 $$
-\psi(x)=x-\sum_\rho\frac{x^\rho}{\rho}-\ln(2\pi)-\tfrac12\ln\negthinspace\left(1-x^{-2}\right)
+\begin{aligned}
+\psi(x)&=x-\sum_\rho\frac{x^\rho}{\rho}\cr
+&\quad-\ln(2\pi)-\tfrac12\ln\negthinspace\left(1-x^{-2}\right)
+\end{aligned}
 $$
 
-합은 $\zeta$ 의 비자명한 영점 $\rho=\beta+i\gamma$ 전체를 훑고, 항 하나의 크기가 $\vert x^\rho\vert=x^\beta$ 이므로 오차의 크기는 $\beta$ 가 정한다. 비자명한 영점은 임계띠(critical strip) $0\lt\beta\lt 1$ 안에 있으니 어떤 항도 $x$ 를 넘지 않지만, $\beta$ 가 $1$ 에 가까운 영점이 하나라도 있으면 그 항 하나가 $x^\beta$ 만큼 오차를 키운다. 함수방정식(functional equation)이 영점을 $\mathrm{Re}\thinspace s=1/2$ 에 대해 대칭으로 배치하므로 실수부의 상한은 $1/2$ 아래로 내려갈 수 없다. Riemann 가설은 그 상한이 정확히 $1/2$ , 곧 모든 $\beta$ 가 $1/2$ 이라는 주장이고, 그러면 오차는 $\sqrt x$ 규모가 된다.
+합은 $\zeta$ 의 비자명한 영점 $\rho=\beta+i\gamma$ 전체를 훑고, 항 하나의 크기가 $\vert x^\rho\vert=x^\beta$ 이므로 오차의 크기는 $\beta$ 가 정한다. 비자명한 영점은 임계띠(critical strip) $0\lt\beta\lt 1$ 안에 있으니 어떤 항도 $x$ 를 넘지 않지만, $\beta$ 가 $1$ 에 가까운 영점이 하나라도 있으면 그 항 하나가 $x^\beta$ 만큼 오차를 키운다. 함수방정식(functional equation)이 영점을 $\mathrm{Re}\thinspace s=1/2$ 에 대해 대칭으로 배치하므로 실수부의 상한은 $1/2$ 아래로 내려갈 수 없다. Riemann 가설은 그 상한이 정확히 $1/2$, 곧 모든 $\beta$ 가 $1/2$ 이라는 주장이고, 그러면 오차는 $\sqrt x$ 규모가 된다.
 
 # 정의
 
@@ -24,17 +27,17 @@ $$
 \mathrm{Re}\thinspace\rho=\tfrac12
 $$
 
-자명한 영점 $s=-2,-4,-6,\dots$ 은 이 진술에서 제외한다. 높이가 가장 낮은 비자명한 영점은 $\rho\approx\tfrac12+14.1347i$ 다.
+자명한 영점 $s=-2,-4,-6,\dots$ 은 이 진술에서 제외한다. 높이가 가장 낮은 비자명한 영점은 $\rho\approx 1/2+14.1347i$ 다.
 
 ## 영점 세기 함수
 
-$0\lt\mathrm{Im}\thinspace\rho\le T$ 인 비자명한 영점의 개수를 $N(T)$ , 그 가운데 $\mathrm{Re}\thinspace\rho=1/2$ 인 것의 개수를 $N_0(T)$ 라 쓴다. Riemann–von Mangoldt 공식이 $N(T)$ 를 준다.[^2]
+$0\lt\mathrm{Im}\thinspace\rho\le T$ 인 비자명한 영점의 개수를 $N(T)$, 그 가운데 $\mathrm{Re}\thinspace\rho=1/2$ 인 것의 개수를 $N_0(T)$ 라 쓴다. Riemann–von Mangoldt 공식이 $N(T)$ 를 준다.[^2]
 
 $$
 N(T)=\frac{T}{2\pi}\ln\frac{T}{2\pi e}+O(\ln T)
 $$
 
-$T=100$ 이면 $N(100)=29$ 이고, 공식의 주항은 $\frac{100}{2\pi}\ln\frac{100}{2\pi e}\approx 28.1$ 이다. Riemann 가설은 모든 $T$ 에서 $N_0(T)=N(T)$ 라는 진술이다.
+$T=100$ 이면 $N(100)=29$ 이다. 공식의 주항은 $100/(2\pi)\approx 15.92$ 에 $\ln(100/(2\pi e))\approx 1.767$ 을 곱한 $28.1$ 이고, 오차항 자리에 들어가는 상수 $7/8$ 을 더하면 $29.0$ 이다. Riemann 가설은 모든 $T$ 에서 $N_0(T)=N(T)$ 라는 진술이다.
 
 ## 일반화된 Riemann 가설
 
@@ -47,10 +50,10 @@ $T=100$ 이면 $N(100)=29$ 이고, 공식의 주항은 $\frac{100}{2\pi}\ln\frac
 다음 세 진술은 서로 동치다.[^2]
 
 - 모든 비자명한 영점이 $\mathrm{Re}\thinspace s=1/2$ 위에 있다.
-- $\pi(x)=\mathrm{Li}(x)+O\big(\sqrt x\thinspace\ln x\big)$ .
-- $\psi(x)=x+O\big(\sqrt x\thinspace\ln^2 x\big)$ .
+- $\pi(x)=\mathrm{Li}(x)+O\big(\sqrt x\thinspace\ln x\big)$ 이다.
+- $\psi(x)=x+O\big(\sqrt x\thinspace\ln^2 x\big)$ 이다.
 
-증명의 요지는 명시 공식이다. 실수부의 상한을 $\theta$ 라 하면 합의 크기가 $x^\theta$ 규모이므로 오차 한계가 $x^{\theta+\varepsilon}$ 이 되고, 거꾸로 오차 한계 $x^{\theta+\varepsilon}$ 에서 $\zeta$ 의 Mellin 적분 표현을 $\mathrm{Re}\thinspace s\gt\theta$ 까지 이어 그 범위에 영점이 없음을 얻는다.
+증명의 요지는 명시 공식이다. 실수부의 상한을 $\theta$ 라 하면 합의 크기가 $x^\theta$ 규모이므로 오차 한계가 $x^{\theta+\varepsilon}$ 이 되고, 거꾸로 오차 한계 $x^{\theta+\varepsilon}$ 에서 $-\zeta'/\zeta$ 를 $\psi$ 의 Mellin 적분으로 쓴 표현을 $\mathrm{Re}\thinspace s\gt\theta$ 까지 이어 그 범위에 영점이 없음을 얻는다.
 
 Möbius 함수의 합 $M(x)=\sum_{n\le x}\mu(n)$ 으로 쓴 판본도 동치다. 모든 $\varepsilon\gt 0$ 에 대해 $M(x)=O\big(x^{1/2+\varepsilon}\big)$ 인 것과 Riemann 가설이 같다. $1/\zeta(s)$ 가 $M$ 의 [Mellin 변환](mellin-transform.md)이므로 두 진술이 옮겨진다.
 
@@ -72,7 +75,7 @@ $$
 
 ## 유한체 판본
 
-[유한체](finite-fields.md) $\mathbb F_q$ 위의 종수 $g$ 인 곡선 $C$ 의 zeta 함수에 대해서는 대응하는 진술이 정리다. 영점이 $\vert\alpha\vert=\sqrt q$ 를 만족하고, 점의 개수에 대한 다음 한계가 따라온다.
+[유한체](finite-fields.md) $\mathbb F_q$ 위의 종수 $g$ 인 곡선 $C$ 의 zeta 함수에 대해서는 대응하는 진술이 정리다. zeta 함수는 $T=q^{-s}$ 의 유리함수이고, 그 분자를 $(1-\alpha_1T)\cdots(1-\alpha_{2g}T)$ 로 쓰면 모든 $\alpha_i$ 가 $\vert\alpha_i\vert=\sqrt q$ 를 만족한다. 이것이 영점이 $\mathrm{Re}\thinspace s=1/2$ 위에 있다는 것과 같고, 점의 개수에 대한 다음 한계가 따라온다.
 
 $$
 \left\vert\char35{}C(\mathbb F_q)-(q+1)\right\vert\le 2g\sqrt q
