@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (131/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 132 faure-sequences.
+상태: 진행 중 (141/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 142 orthogonal-modular-forms.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -144,5 +144,15 @@
 | siegel-modular-forms | E₄ 변환에서 분모가 바뀌는 식과 합이 다시 세어지는 이유를 보였다. Saito–Kurokawa L 함수와 격자 theta 급수를 블록으로 옮기고 Koecher 증명의 Y 를 정의했다 |
 | igusa-invariants | 이진 6차형식과 불변량 조건을 블록으로 옮기고 무게가 3d 인 이유를 스칼라 행렬로 보였다. 5차 대칭으로 J₂ 가 0 이 되는 계산을 식으로 적었다 |
 | sobol-sequences | 둘째 좌표 규칙의 문장을 고치고 방향수 점화식을 줄로 나눠 자리 밀기의 뜻을 적었다 |
+| faure-sequences | (0,s) 증명을 (x−c)^k 계수로 다시 써서 특성 b 에서 k! 로 나누던 잘못을 없앴다 |
+| owen-scrambling | 분산 식의 표기를 고치고 기본 상자의 d_j, a_j 를 정의했으며 Owen 분산 상한의 지수를 확실한 s 로 적었다 |
+| hecke-operators | 계수 정의를 b_m 으로 다시 쓰고 지표로 잘못 쓴 지수를 고쳤으며 Eichler–Shimura 절의 정의되지 않은 기호를 없앴다 |
+| eichler-shimura | q 급수와 F, V 관계식을 블록으로 빼고 지수 표기와 V_{k−2} 의 정의를 고쳤다 |
+| hida-theory | Hida 대수를 다이아몬드 작용소가 있는 Γ_1 레벨로 고치고 Λ 진 고유형식과 Eisenstein 족의 특수화를 식으로 보였다 |
+| mahler-measure | 계수 상계의 근거를 M(p)/c 로 고치고 Smyth 정리를 켤레에 역수가 없는 대수적 정수에 대한 진술로 바로잡았다 |
+| modular-symbols | 잉여류를 아래 행으로 읽게 고치고 ± 분해가 첨점 부분에서만 반으로 나뉨을 적었으며 근거 없는 Tamagawa 수 언급을 뺐다 |
+| overconvergent-modular-symbols | 분포 공간을 Tate 대수의 쌍대로 고치고 측도는 보통 경우에만이라고 적었으며 임계 기울기 진술을 바로잡았다 |
+| eigenvariety | 무게 공간이 원판 p−1 개인 이유를 적고 고유곡선 구성의 레벨과 기울기 11 근의 고전성을 바로잡았다 |
+| pisot-numbers | 거듭제곱 합과 Pisot 정리의 합을 블록으로 빼고 Salem 수의 상반성 논증과 Smyth 정리 진술을 바로잡았다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 다음 문서: 위상순 132 faure-sequences.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 다음 문서: 위상순 142 orthogonal-modular-forms.

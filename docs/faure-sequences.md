@@ -32,10 +32,10 @@ $$
 
 ## Pascal 행렬
 
-소수 $b$ 와 $c\in\mathbb Z/b$ 에 대해, $k$ 행 $l$ 열 성분이 다음인 위삼각 행렬을 $P^c$ 로 쓴다. 행과 열의 번호는 $0$ 부터 센다.
+소수 $b$ 와 $c\in\mathbb Z/b$ 에 대해, $k$ 행 $l$ 열 성분이 다음 값인 위삼각 행렬을 $P^c$ 로 쓴다. 행과 열의 번호는 $0$ 부터 세고, $l\lt k$ 이면 이항계수가 $0$ 이라 성분도 $0$ 이다.
 
 $$
-(P^c)\_{kl}=\binom{l}{k}c^{\thinspace l-k}\bmod b
+\binom{l}{k}c^{\thinspace l-k}\bmod b
 $$
 
 $c=1$ 인 $P$ 는 Pascal 삼각형을 위삼각으로 놓은 행렬이고, $P^c$ 는 실제로 $P$ 의 $c$ 제곱이다. $P^0$ 은 단위행렬이다. 직관 절의 표에서 둘째 좌표의 $y_0=a_0+a_1$ 은 $P^1$ 의 첫 행 $(1,1)$ 이고, 셋째 좌표의 $y_0=a_0+2a_1$ 은 $P^2$ 의 첫 행 $(1,2)$ 다.
@@ -45,7 +45,7 @@ $c=1$ 인 $P$ 는 Pascal 삼각형을 위삼각으로 놓은 행렬이고, $P^c$
 $s\le b$ 라 한다. $n$ 의 밑 $b$ 자릿수를 낮은 자리부터 세운 열벡터를 $\boldsymbol a(n)$ 이라 하고, $j=1,\dots,s$ 에 대해 $\boldsymbol y=P^{j-1}\boldsymbol a(n)$ 의 성분을 소수점 아래에 놓은 수
 
 $$
-x_j(n)=\frac{y_0}{b}+\frac{y_1}{b^2}+\frac{y_2}{b^3}+\cdots
+x_j(n)=\sum_{k\ge 0}\frac{y_k}{b^{k+1}}
 $$
 
 를 $n$ 번째 점의 $j$ 번째 좌표로 한다. 이 점의 수열이 차원 $s$, 밑 $b$ 의 Faure 수열이다[^1]. 첫 좌표는 밑 $b$ 의 van der Corput 수열이다. 직관 절의 아홉 점은 $b=s=3$ 인 Faure 수열의 처음 $9$ 개다.
@@ -87,9 +87,23 @@ function faureCoordinate(n, j, b, digits) {
 
 $s\le b$ 이면 Faure 수열은 밑 $b$ 의 (0, s) 수열이다[^1]. 곧 모든 $m$ 과 $k$ 에서 점 $x_{kb^m},\dots,x_{(k+1)b^m-1}$ 이 부피 $b^{-m}$ 인 기본 상자마다 정확히 한 점씩 들어간다.
 
-증명의 요지. Sobol 수열 문서의 그물 조건으로, $d_1+\cdots+d_s=m$ 일 때 $P^{j-1}$ 의 첫 $d_j$ 행을 첫 $m$ 열까지 자른 행들이 일차독립임을 보이면 된다. $P^c$ 의 $k$ 행은 다항식 $g(x)=\sum_{l\lt m}g_lx^l$ 에 대해 $\sum_l\binom lk c^{l-k}g_l=g^{(k)}(c)/k!$ 를 주는 일차형식이다.
+증명의 요지. Sobol 수열 문서의 그물 조건으로, $d_1+\cdots+d_s=m$ 일 때 $P^{j-1}$ 의 첫 $d_j$ 행을 첫 $m$ 열까지 자른 행들이 일차독립임을 보이면 된다. 이 행들은 모두 $m$ 개이고 길이도 $m$ 이라 정사각 행렬을 이룬다. 그래서 모든 행과의 곱이 $0$ 인 0 아닌 벡터 $(g_0,\dots,g_{m-1})$ 가 없음을 보이면 된다.
 
-행들의 일차결합이 $0$ 이 되는 $g\ne 0$ 이 있으면, 차수가 $m$ 미만인 $g$ 가 $\mathbb Z/b$ 의 서로 다른 $s$ 개 점 $0,1,\dots,s-1$ 에서 각각 $d_j$ 위수로 0 이 되어 근의 수가 중복도까지 $m$ 개가 된다. 차수보다 근이 많으므로 모순이다. 이것은 [Hermite 보간](hermite-interpolation.md)의 유일성과 같은 논법이다.
+벡터를 차수가 $m$ 미만인 다항식으로 읽는다.
+
+$$
+g(x)=\sum_{l\lt m}g_lx^l
+$$
+
+$P^c$ 의 $k$ 행과 이 벡터의 곱은 다음 값이다.
+
+$$
+\sum_{l\lt m}\binom lk c^{\thinspace l-k}g_l
+$$
+
+이 값은 $g$ 를 $x-c$ 의 거듭제곱으로 다시 전개했을 때 $(x-c)^k$ 의 계수다. $x^l=((x-c)+c)^l$ 을 이항정리로 펼치면 $(x-c)^k$ 앞에 $\binom lk c^{l-k}$ 가 붙기 때문이다. 따라서 $P^{j-1}$ 의 첫 $d_j$ 행과의 곱이 모두 $0$ 이면 $g$ 는 점 $j-1$ 에서 $d_j$ 위수 이상으로 $0$ 이 된다.
+
+모든 행과의 곱이 $0$ 인 $g\ne 0$ 이 있으면, $g$ 가 $\mathbb Z/b$ 의 서로 다른 $s$ 개 점 $0,1,\dots,s-1$ 에서 각각 $d_j$ 위수로 0 이 되어 근의 수가 중복도까지 $m$ 개가 된다. 차수보다 근이 많으므로 모순이다. 이것은 [Hermite 보간](hermite-interpolation.md)의 유일성과 같은 논법이다.
 
 $s\le b$ 는 점 $0,\dots,s-1$ 이 $\mathbb Z/b$ 안에서 서로 달라야 한다는 조건이다.
 
@@ -102,7 +116,10 @@ $s\le b$ 는 점 $0,\dots,s-1$ 이 $\mathbb Z/b$ 안에서 서로 달라야 한�
 Faure 수열의 처음 $N$ 개 점의 별 불일치도는 다음을 만족한다[^1].
 
 $$
-D_N^\ast\le c_s\frac{(\log N)^s}{N}+O\left(\frac{(\log N)^{s-1}}{N}\right),\qquad c_s=\frac{1}{s!}\left(\frac{b-1}{2\log b}\right)^{s}
+\begin{aligned}
+D_N^\ast&\le c_s\frac{(\log N)^s}{N}+O\left(\frac{(\log N)^{s-1}}{N}\right),\cr
+c_s&=\frac{1}{s!}\left(\frac{b-1}{2\log b}\right)^{s}
+\end{aligned}
 $$
 
 $b$ 를 $s$ 이상인 가장 작은 소수로 잡으면 $b$ 는 $2s$ 보다 작고, $s!$ 이 $((b-1)/(2\log b))^s$ 보다 빨리 자라므로 $s\to\infty$ 에서 $c_s\to 0$ 이다. Halton 수열은 같은 차수의 상수가 $s$ 와 함께 커진다.

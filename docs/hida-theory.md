@@ -18,7 +18,7 @@ $$
 \ell^{k-1}\equiv\ell^{k'-1}\pmod{p^{n+1}}
 $$
 
-$p=5$, $\ell=2$, $k=4$, $k'=8$ 이면 $n=0$ 이고 $9\equiv129\pmod 5$ 다. 무게가 $p$ 진으로 가까우면 고윳값도 $p$ 진으로 가깝고, $n$ 을 키우면 맞는 자릿수가 얼마든지 늘어난다. 그래서 고윳값 $1+\ell^{k-1}$ 은 무게 $k$ 의 $p$ 진 연속함수로 늘어난다.
+$p=5$, $\ell=2$, $k=4$, $k'=8$ 이면 $n=0$ 이고 $9\equiv129\pmod 5$ 다. 무게가 $p$ 진으로 가까우면 고윳값도 $p$ 진으로 가깝고, $n$ 을 키우면 맞는 자릿수가 얼마든지 늘어난다. 그래서 $p-1$ 로 나눈 나머지가 같은 무게들 위에서, 고윳값 $1+\ell^{k-1}$ 은 무게 $k$ 의 $p$ 진 연속함수로 이어진다.
 
 형식 자체를 무게의 함수로 묶으려면 공간의 차원이 걸린다. 무게 $k$ 의 첨점형식 공간의 차원은 $k$ 가 커질수록 늘어나므로 무게마다 형식의 개수가 달라 한 줄로 이을 수 없다. $U_p$ 의 고윳값이 $p$ 로 나누어지는 부분을 버리고 남은 부분만 보면 차원이 무게에 무관해진다. 그 부분들을 무게 변수 위의 가군 하나로 묶은 것이 Hida 의 구성이다.
 
@@ -28,7 +28,7 @@ $p=5$, $\ell=2$, $k=4$, $k'=8$ 이면 $n=0$ 이고 $9\equiv129\pmod 5$ 다. 무�
 
 레벨 $\Gamma_0(Np^r)$ 의 고유형식 $f=\sum a_nq^n$ 의 $U_p$ 고윳값 $a_p$ 가 $p$ 진 단위원, 곧 $v_p(a_p)=0$ 이면 $f$ 가 $p$ 에서 **보통(ordinary)** 이라 한다. $v_p(a_p)$ 를 $f$ 의 **기울기(slope)** 라 하고, 보통 형식은 기울기 $0$ 의 형식이다.
 
-레벨 1 의 $E_k$ 에서 $U_p$ 의 고유형식 두 개가 나온다. $E_k(\tau)-p^{k-1}E_k(p\tau)$ 는 $U_p$ 고윳값이 $1$ 이어서 보통이고, $E_k(\tau)-E_k(p\tau)$ 는 고윳값이 $p^{k-1}$ 이어서 기울기가 $k-1$ 이다. 두 고윳값은 다음 다항식의 근이다.
+레벨 1 의 $E_k$ 에서 $U_p$ 의 고유형식 두 개가 나온다. $E_k(\tau)-p^{k-1}E_k(p\tau)$ 는 $U_p$ 고윳값이 $1$ 이어서 보통이고, $E_k(\tau)-E_k(p\tau)$ 는 고윳값이 $p^{k-1}$ 이어서 기울기가 $k-1$ 이다. 두 고윳값은 $E_k$ 의 $T_p$ 고윳값 $1+p^{k-1}$ 로 만든 Hecke 다항식의 근이고, 그 다항식은 다음처럼 인수분해된다.
 
 $$
 x^2-(1+p^{k-1})x+p^{k-1}=(x-1)(x-p^{k-1})
@@ -52,23 +52,48 @@ $$
 P_k=\bigl(T-((1+p)^k-1)\bigr)
 $$
 
-이 준동형은 전사이므로 $\Lambda/P_k\cong\mathbb Z_p$ 다. $P_k$ 는 $\Lambda$ 의 높이 1 [소 아이디얼](prime-ideals.md)이고, 정수 무게는 이 소 아이디얼들로 나타난다. $k\equiv k'\pmod{(p-1)p^n}$ 이면 $(1+p)^k\equiv(1+p)^{k'}\pmod{p^{n+1}}$ 이므로 두 점 $P_k$, $P_{k'}$ 은 $p$ 진으로 가깝다.
+이 준동형은 전사이므로 $\Lambda/P_k\cong\mathbb Z_p$ 다. $P_k$ 는 $\Lambda$ 의 높이 1 [소 아이디얼](prime-ideals.md)이고, 정수 무게는 이 소 아이디얼들로 나타난다. $1+p$ 를 법 $p^{n+1}$ 로 보면 위수가 $p^n$ 이다. 그래서 $k\equiv k'\pmod{(p-1)p^n}$ 이면 다음이 성립하고, 두 점 $P_k$, $P_{k'}$ 은 $p$ 진으로 가깝다.
+
+$$
+(1+p)^k\equiv(1+p)^{k'}\pmod{p^{n+1}}
+$$
 
 ## Hida 대수
 
-$H_k(Np^r)$ 을 $eS_k(Np^r;\mathbb Z_p)$ 에 작용하는 Hecke 작용소들이 생성하는 $\mathbb Z_p$ 대수라 하면, 레벨을 올리는 사상에 대한 역극한이 **Hida 대수(Hida Hecke algebra)** 다.
+이 절에서는 레벨을 $\Gamma_1(Np^r)$ 로 잡는다. $\Gamma_0(Np^r)$ 에는 다이아몬드 작용소가 없어 아래의 $\Lambda$ 작용을 만들 수 없기 때문이다. $H_k(Np^r)$ 을 $eS_k(\Gamma_1(Np^r);\mathbb Z_p)$ 에 작용하는 Hecke 작용소들이 생성하는 $\mathbb Z_p$ 대수라 하면, 레벨을 올리는 사상에 대한 역극한이 **Hida 대수(Hida Hecke algebra)** 다. 무게를 $2$ 로 고정해 정의하지만, 다른 무게의 정보가 모두 들어 있다는 것이 아래 조절 정리다.
 
 $$
 \mathbf h=\varprojlim_r H_2(Np^r)
 $$
 
-$\mathbf h$ 는 다이아몬드 작용소(diamond operator)를 통해 $\Lambda$ 대수가 된다.
+$\mathbf h$ 는 다이아몬드 작용소(diamond operator)를 통해 $\Lambda$ 대수가 된다. $d\in(\mathbb Z/p^r)^\times$ 마다 다이아몬드 작용소 $\langle d\rangle$ 가 있고, $r$ 에 대한 극한을 잡으면 $1+p\mathbb Z_p$ 의 원소가 작용하기 때문이다.
 
 ## Λ 진 고유형식
 
-$\mathbb I$ 를 $\Lambda$ 위 유한인 정역이라 하자. $\mathbb I$ 계수의 형식 급수 $\mathcal F=\sum_{n\ge1}a_nq^n$ 의 거의 모든 산술 특수화 $\phi\colon\mathbb I\to\bar{\mathbb Q}\_p$ 에서 $\phi(\mathcal F)=\sum\phi(a_n)q^n$ 이 무게 $k(\phi)$ 의 고전 보통 고유형식이면, $\mathcal F$ 를 **Λ 진 고유형식(Λ-adic eigenform)** 이라 한다. $\phi$ 가 $P_k$ 위에 놓이면 $k(\phi)=k$ 다.
+$\mathbb I$ 를 $\Lambda$ 위 유한인 정역이라 하고, $\mathbb I$ 계수의 형식 급수를 다음처럼 둔다.
 
-첨점형식은 아니지만 Eisenstein 급수도 같은 꼴의 족을 이룬다. $k\equiv k_0\pmod{p-1}$ 인 무게만 보고 $\ell=\omega(\ell)(1+p)^{s(\ell)}$ 로 쓰면($\omega$ 는 Teichmüller 지표), $a_\ell=1+\ell^{-1}\omega(\ell)^{k_0}(1+T)^{s(\ell)}\in\Lambda$ 는 $P_k$ 에서 $1+\ell^{k-1}$ 이 된다. 이 족의 무게 $k$ 특수화가 보통 형식 $E_k(\tau)-p^{k-1}E_k(p\tau)$ 다.
+$$
+\mathcal F=\sum_{n\ge1}a_nq^n,\qquad a_n\in\mathbb I
+$$
+
+산술 특수화 $\phi\colon\mathbb I\to\overline{\mathbb Q_p}$ 는 $\Lambda$ 의 어떤 $P_k$ 를 $0$ 으로 보내는 환 준동형이고, 이때 $k(\phi)=k$ 로 쓴다. 거의 모든 산술 특수화에서 계수마다 $\phi$ 를 적용한 급수 $\phi(\mathcal F)$ 가 무게 $k(\phi)$ 의 고전 보통 고유형식이면, $\mathcal F$ 를 **Λ 진 고유형식(Λ-adic eigenform)** 이라 한다.
+
+첨점형식은 아니지만 Eisenstein 급수도 같은 꼴의 족을 이룬다. $k\equiv k_0\pmod{p-1}$ 인 무게만 본다. $p$ 가 아닌 소수 $\ell$ 을 Teichmüller 지표 $\omega$ 와 $p$ 진 정수 $s(\ell)$ 로 $\ell=\omega(\ell)(1+p)^{s(\ell)}$ 처럼 쓰고, $\Lambda$ 의 원소 $a_\ell$ 을 다음처럼 둔다.
+
+$$
+a_\ell=1+\ell^{-1}\omega(\ell)^{k_0}(1+T)^{s(\ell)}
+$$
+
+$P_k$ 에서는 $1+T=(1+p)^k$ 이므로 $(1+T)^{s(\ell)}=\ell^k\omega(\ell)^{-k}$ 이고, $k\equiv k_0\pmod{p-1}$ 이라 $\omega(\ell)^{k_0-k}=1$ 이다.
+
+$$
+\begin{aligned}
+a_\ell\bmod P_k&=1+\ell^{-1}\omega(\ell)^{k_0}\ell^k\omega(\ell)^{-k}\cr
+&=1+\ell^{k-1}
+\end{aligned}
+$$
+
+이 족의 무게 $k$ 특수화가 보통 형식 $E_k(\tau)-p^{k-1}E_k(p\tau)$ 다.
 
 # 성질
 
@@ -80,7 +105,7 @@ $\mathbf h$ 는 $\Lambda$ 위에서 유한 생성이고 평탄이다. $k\ge2$ �
 
 ## 족의 차원
 
-조절 정리로 $\mathbf h$ 의 $\Lambda$ 위 계수가 무게 $k$ 의 보통 형식 공간의 차원과 같다. 계수는 무게에 의존하지 않으므로, $p-1$ 을 법으로 같은 $k\ge2$ 에서 다음 차원이 같다.
+조절 정리로 $\mathbf h$ 의 $\Lambda$ 위 계수(rank)가 무게 $k$ 의 보통 형식 공간의 차원과 같다. 계수는 무게에 의존하지 않으므로, $p-1$ 을 법으로 같은 $k\ge2$ 에서 다음 차원이 같다.
 
 $$
 \dim_{\mathbb Q_p}eS_k(Np^r;\mathbb Q_p)
@@ -93,7 +118,7 @@ $$
 $\mathbb I$ 를 $\mathbf h$ 의 기약 성분이라 하면 다음 연속 표현이 존재한다.
 
 $$
-\rho_{\mathbb I}\colon G_{\mathbb Q}\to\mathrm{GL}\_2(\mathbb I)
+\rho_{\mathbb I}\colon G_{\mathbb Q}\to\mathrm{GL_2}(\mathbb I)
 $$
 
 각 산술 특수화 $\phi$ 에서 $\phi\circ\rho_{\mathbb I}$ 는 고전 형식 $\phi(\mathcal F)$ 에 붙는 [Galois 표현](galois-representations.md)이다. $\ell\nmid Np$ 에서 Frobenius 원소의 대각합은 $a_\ell\in\mathbb I$ 이고, [행렬식](determinants.md)은 무게를 변수로 하는 원분 지표(cyclotomic character)의 거듭제곱이다.
@@ -104,7 +129,7 @@ $p$ 에서의 분해군 $D_p$ 로 제한하면 $\rho_{\mathbb I}$ 는 상삼각�
 
 - [p 진 L 함수](p-adic-l-function.md)의 예외적 영점. Greenberg 와 Stevens 는 Mazur–Tate–Teitelbaum 추측(Mazur–Tate–Teitelbaum conjecture)을 Hida 족 위에서 무게를 변수로 미분해 증명했다[^2]. [Tate 곡선](tate-curve.md)의 $\mathcal L$ 불변량이 그 미분에서 나온다.
 - [Galois 표현의 변형환](deformation-rings.md). $\mathbf h$ 의 국소 성분이 보통 변형환과 동형이라는 $R=\mathbf T$ 정리가 Hida 족 위에서 증명된다. 기울기가 양인 형식까지 포함하는 족은 [고유다양체](eigenvariety.md)가 다룬다.
-- [Fontaine–Mazur 추측](fontaine-mazur.md). Hida 족의 정수 무게 $k\ge2$ 인 점에서 오는 Galois 표현은 조절 정리로 고전 형식의 표현이고 기하적이다. Fontaine–Mazur 추측은 기하적인 2 차원 표현이 모두 이렇게 모듈러 형식에서 온다고 예측한다.
+- [Fontaine–Mazur 추측](fontaine-mazur.md). Hida 족의 정수 무게 $k\ge2$ 인 점에서 오는 Galois 표현은 조절 정리로 고전 형식의 표현이고 기하적이다. Fontaine–Mazur 추측은 기하적이고 기약인 홀수 2 차원 표현이 모두 이렇게 모듈러 형식에서 온다고 예측한다.
 - [Iwasawa 주추측](iwasawa-main-conjecture.md). 족 위에서 정의된 [Euler 계](euler-systems.md)와 족 위의 $p$ 진 $L$ 함수를 비교해 주추측의 두 변을 비교한다.
 
 [^1]: H. Hida, "Galois representations into GL₂(Zₚ[[X]]) attached to ordinary cusp forms", Invent. Math. 85 (1986), 545–613.
