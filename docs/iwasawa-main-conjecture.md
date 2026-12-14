@@ -8,13 +8,13 @@ Iwasawa 는 탑 전체의 류군을 [멱급수](power-series.md) 환 위의 가�
 
 # 직관
 
-$p$ 를 홀소수라 하고 $A_n$ 을 $\mathbb Q(\mu_{p^{n+1}})$ 의 류군의 $p$ 부분이라 하자. $p=37$ 이면 $A_0$ 은 위수 $37$ 의 순환군이다. 층마다 $\char35{}A_n$ 을 따로 계산해서는 $n$ 이 커질 때 이 수가 어떻게 자라는지 알 수 없다.
+$p$ 를 홀소수라 하고 $A_n$ 을 $\mathbb Q(\mu_{p^{n+1}})$ 의 류군의 $p$ 부분이라 하자. 유한군 $A$ 의 위수를 $\vert A\vert$ 로 쓴다. $p=37$ 이면 $A_0$ 은 위수 $37$ 의 순환군이다. 층마다 $\vert A_n\vert$ 을 따로 계산해서는 $n$ 이 커질 때 이 수가 어떻게 자라는지 알 수 없다.
 
 탑의 Galois 군에는 $\mathbb Z_p$ 와 같은 부분 $\Gamma$ 가 있고, 그 생성원 $\gamma$ 가 모든 $A_n$ 에 작용한다. $A_n$ 들을 노름 사상으로 이어 사영극한 $X$ 를 만들고 $T=\gamma-1$ 로 두면, $X$ 는 멱급수환 $\Lambda=\mathbb Z_p\lbrack\lbrack T\rbrack\rbrack$ 위의 가군이 된다. $n$ 번째 층은 $\omega_n=(1+T)^{p^{n}}-1$ 로 나눈 몫 $X/\omega_nX$ 로 돌아온다.
 
-가장 단순한 경우로 $X=\Lambda/(T-p)$ 를 보자. 이 가군에서는 $T$ 가 $p$ 로 작용하므로 $X\cong\mathbb Z_p$ 이고 $\omega_n$ 은 $(1+p)^{p^n}-1$ 배로 작용한다. 이 수는 $p$ 로 정확히 $n+1$ 번 나누어지므로 $\char35{}(X/\omega_nX)=p^{n+1}$ 이고, 층의 크기의 지수는 $n$ 에 대해 일차식으로 자란다.
+가장 단순한 경우로 $X=\Lambda/(T-p)$ 를 보자. 이 가군에서는 $T$ 가 $p$ 로 작용하므로 $X\cong\mathbb Z_p$ 이고 $\omega_n$ 은 $(1+p)^{p^n}-1$ 배로 작용한다. 이 수는 $p$ 로 정확히 $n+1$ 번 나누어지므로 $\vert X/\omega_nX\vert=p^{n+1}$ 이고, 층의 크기의 지수는 $n$ 에 대해 일차식으로 자란다.
 
-일반적인 $X$ 는 유한한 차이를 무시하면 이런 조각들의 직합이고, 조각마다 $X$ 를 정하는 멱급수의 인수 하나가 대응한다. 그래서 $\char35{}A_n$ 의 지수는 큰 $n$ 에서 규칙적인 꼴이 되고, 그 규칙은 멱급수 하나로 정해진다. 주추측은 이 멱급수가 Bernoulli 수를 $p$ 진으로 이어 붙여 만든 [p 진 L 함수](p-adic-l-function.md)와 같다고 말한다.
+일반적인 $X$ 는 유한한 차이를 무시하면 이런 조각들의 직합이고, 조각마다 $X$ 를 정하는 멱급수의 인수 하나가 대응한다. 그래서 $\vert A_n\vert$ 의 지수는 큰 $n$ 에서 규칙적인 꼴이 되고, 그 규칙은 멱급수 하나로 정해진다. 주추측은 이 멱급수가 Bernoulli 수를 $p$ 진으로 이어 붙여 만든 [p 진 L 함수](p-adic-l-function.md)와 같다고 말한다.
 
 # 정의
 
@@ -22,10 +22,14 @@ $p$ 를 홀소수라 하고 $A_n$ 을 $\mathbb Q(\mu_{p^{n+1}})$ 의 류군의 $
 
 $\mathbb Q(\mu_{p^\infty})/\mathbb Q$ 의 Galois 군은 $\Delta\times\Gamma$ 로 쪼개진다. $\Delta\cong(\mathbb Z/p)^{\times}$ 는 위수 $p-1$ 의 유한군이고, $\Gamma\cong\mathbb Z_p$ 다. $\Gamma$ 의 유한 몫에 대응하는 고정체들의 탑 $\mathbb Q_n$ 을 $\mathbb Q$ 의 **원분 Zₚ 확대(cyclotomic Zₚ-extension)** 라 한다.
 
-$\Gamma$ 의 위상 생성원 $\gamma$ 를 고정하면 다음 동형이 있고, 이 환을 [Iwasawa 대수](iwasawa-algebra.md)라 한다.
+$\Gamma$ 의 위상 생성원 $\gamma$ 를 고정하면 $\gamma$ 를 $1+T$ 로 보내는 다음 동형이 있고, 이 환을 [Iwasawa 대수](iwasawa-algebra.md)라 한다.
 
 $$
-\Lambda=\mathbb Z_p\lbrack\lbrack\Gamma\rbrack\rbrack=\varprojlim_n\mathbb Z_p\lbrack\Gamma/\Gamma^{p^{n}}\rbrack\thickspace\cong\thickspace\mathbb Z_p\lbrack\lbrack T\rbrack\rbrack,\qquad \gamma\mapsto 1+T
+\begin{aligned}
+\Lambda=\mathbb Z_p\lbrack\lbrack\Gamma\rbrack\rbrack
+&=\varprojlim_n\mathbb Z_p\lbrack\Gamma/\Gamma^{p^{n}}\rbrack\cr
+&\cong\mathbb Z_p\lbrack\lbrack T\rbrack\rbrack
+\end{aligned}
 $$
 
 직관 절의 $\Lambda/(T-p)$ 는 $\gamma$ 가 $1+p$ 배로 작용하는 $\mathbb Z_p$ 다.
@@ -44,24 +48,33 @@ $$
 X\thickspace\sim\thickspace\bigoplus_{i}\Lambda/(p^{m_i})\oplus\bigoplus_{j}\Lambda/(f_j^{n_j})
 $$
 
-이때 다음 아이디얼을 $X$ 의 **특성 아이디얼(characteristic ideal)** 이라 하고, $\mu$ 와 $\lambda$ 를 $X$ 의 **Iwasawa 불변량(Iwasawa invariants)** 이라 한다.
+이때 다음 아이디얼을 $X$ 의 **특성 아이디얼(characteristic ideal)** 이라 한다.
 
 $$
-\mathrm{char}\_\Lambda(X)=\Big(p^{\sum_i m_i}\prod_j f_j^{n_j}\Big),\qquad
-\mu=\sum_i m_i,\quad \lambda=\sum_j n_j\deg f_j
+\mathrm{char_\Lambda}(X)=\Big(p^{\sum_i m_i}\prod_j f_j^{n_j}\Big)
 $$
 
-$X=\Lambda/(T-p)$ 이면 $\mathrm{char}\_\Lambda(X)=(T-p)$, $\mu=0$, $\lambda=1$ 이다.
+두 수 $\mu$ 와 $\lambda$ 를 $X$ 의 **Iwasawa 불변량(Iwasawa invariants)** 이라 한다. $\mu$ 는 $p$ 거듭제곱 조각의 지수를 모두 더한 값이고, $\lambda$ 는 구별다항식 조각의 차수를 거듭제곱만큼 세어 더한 값이다.
+
+$$
+\mu=\sum_i m_i
+$$
+
+$$
+\lambda=\sum_j n_j\deg f_j
+$$
+
+$X=\Lambda/(T-p)$ 이면 $\mathrm{char_\Lambda}(X)=(T-p)$, $\mu=0$, $\lambda=1$ 이다.
 
 ## Kubota–Leopoldt p 진 L 함수
 
-$\chi$ 를 도체가 $p$ 의 거듭제곱인 Dirichlet 지표라 하자. 다음 보간 성질을 만족하는 $p$ 진 해석함수 $L_p(s,\chi)$ 가 유일하게 존재하고, 이것을 Kubota–Leopoldt $p$ 진 $L$ 함수(Kubota–Leopoldt p-adic L-function)라 한다.
+$\chi$ 를 도체가 $p$ 의 거듭제곱인 Dirichlet 지표라 하자. 모든 $n\ge1$ 에서 다음 보간 성질을 만족하는 $p$ 진 해석함수 $L_p(s,\chi)$ 가 유일하게 존재하고, 이것을 Kubota–Leopoldt $p$ 진 $L$ 함수(Kubota–Leopoldt p-adic L-function)라 한다.
 
 $$
-L_p(1-n,\chi)=-\big(1-\chi\omega^{-n}(p)\thinspace p^{\thinspace n-1}\big)\frac{B_{n,\chi\omega^{-n}}}{n},\qquad n\ge1
+L_p(1-n,\chi)=-\big(1-\chi\omega^{-n}(p)\thinspace p^{\thinspace n-1}\big)\frac{B_{n,\chi\omega^{-n}}}{n}
 $$
 
-$\omega$ 는 Teichmüller 지표이고, $B_{n,\psi}$ 는 일반화 Bernoulli 수(generalized Bernoulli number)다. 이 값들은 [Dirichlet L 함수](dirichlet-l-functions.md)의 음의 정수에서의 값 $L(1-n,\psi)=-B_{n,\psi}/n$ 에서 $p$ 에서의 Euler 인수를 뺀 것이다. $\chi=\omega^k$ 이고 $n\equiv k\pmod{p-1}$ 이면 $\chi\omega^{-n}=1$ 이므로 $L_p(1-n,\omega^k)=-(1-p^{n-1})B_n/n$ 이다.
+$\omega$ 는 Teichmüller 지표이고, $B_{n,\psi}$ 는 일반화 Bernoulli 수(generalized Bernoulli number)다. 이 값들은 [Dirichlet L 함수](dirichlet-l-functions.md)의 음의 정수에서의 값 $L(1-n,\psi)=-B_{n,\psi}/n$ 에서 $p$ 에서의 Euler 인자를 뺀 것이다. $\chi=\omega^k$ 이고 $n\equiv k\pmod{p-1}$ 이면 $\chi\omega^{-n}=1$ 이므로 $L_p(1-n,\omega^k)=-(1-p^{n-1})B_n/n$ 이다.
 
 Mazur 는 $L_p(s,\chi)$ 를 $\Gamma$ 위의 $p$ 진 측도로 실현했고, 측도는 $\Lambda$ 의 원소와 같으므로 $L_p(s,\chi)$ 에 대응하는 멱급수 $f(T,\chi)\in\Lambda$ 가 정해진다.
 
@@ -70,7 +83,7 @@ Mazur 는 $L_p(s,\chi)$ 를 $\Gamma$ 위의 $p$ 진 측도로 실현했고, 측�
 $X_\infty$ 를 $\mathbb Q(\mu_{p^\infty})$ 의 최대 불분기 아벨 $p$ 확대의 Galois 군이라 하고, $\chi$ 를 $\Delta$ 의 홀수 지표, $X_\infty^{(\chi)}$ 를 $\Delta$ 가 $\chi$ 로 작용하는 성분이라 하자. Iwasawa 주추측은 다음 등식이다.
 
 $$
-\mathrm{char}\_\Lambda\big(X_\infty^{(\chi)}\big)=\big(f(T,\chi^{-1}\omega)\big)
+\mathrm{char_\Lambda}\big(X_\infty^{(\chi)}\big)=\big(f(T,\chi^{-1}\omega)\big)
 $$
 
 짝수 지표 쪽은 단수 가군을 순환체 단수(cyclotomic unit)의 부분가군으로 나눈 몫으로 같은 꼴의 등식을 쓴다. 양변은 $\Lambda$ 의 아이디얼이고, 등식은 크기만이 아니라 특성 아이디얼의 일치를 주장한다.
@@ -89,13 +102,17 @@ $X$ 가 비틀림이면 $r=0$ 이다. Weierstrass 준비정리는 $\Lambda$ 의 
 
 ## Iwasawa 성장 공식
 
-수체 $K$ 의 $\mathbb Z_p$ 확대 $K_\infty=\bigcup_nK_n$ ($\lbrack K_n:K\rbrack=p^n$)에서 $A_n$ 을 $K_n$ 의 아이디얼류군의 $p$ 부분, $X=\varprojlim A_n$ 이라 하자. 충분히 큰 $n$ 에서 다음이 성립한다. $\mu,\lambda$ 는 $X$ 의 Iwasawa 불변량이고 $\nu$ 는 정수 상수다.
+수체 $K$ 의 $\mathbb Z_p$ 확대를 $\lbrack K_n:K\rbrack=p^n$ 인 층 $K_n$ 들의 합집합 $K_\infty$ 라 하자. $A_n$ 을 $K_n$ 의 아이디얼류군의 $p$ 부분, $X$ 를 $A_n$ 들의 사영극한이라 하자. 충분히 큰 $n$ 에서 다음이 성립한다. $\mu,\lambda$ 는 $X$ 의 Iwasawa 불변량이고 $\nu$ 는 정수 상수다.
 
 $$
-\mathrm{ord}\_p\char35{}A_n=\mu\thinspace p^{n}+\lambda\thinspace n+\nu
+\begin{aligned}
+\mathrm{ord_p}\vert A_n\vert
+&=\mu\thinspace p^{n}+\lambda\thinspace n\cr
+&\quad+\nu
+\end{aligned}
 $$
 
-증명의 요지. $X=\Lambda/(f)$ 이면 $\char35{}(X/\omega_nX)$ 는 $f$ 와 $\omega_n$ 의 [종결식](resultant.md)의 $p$ 진 부치로 정해진다. 구별다항식의 근은 $p$ 진 절댓값이 $1$ 보다 작고, 그 근에서 $\omega_n$ 의 값의 부치가 $n$ 에 대해 일차로 자라므로 근 $\lambda$ 개가 $\lambda n$ 을 준다. $\Lambda/(p^{m})$ 에서는 $\char35{}(X/\omega_nX)=p^{m\thinspace p^{n}}$ 이어서 $\mu p^{n}$ 이 나온다. 직관 절의 $\Lambda/(T-p)$ 는 $\mu=0$, $\lambda=1$, 지수 $n+1$ 인 경우다.
+증명의 요지. $X=\Lambda/(f)$ 이면 $\vert X/\omega_nX\vert$ 는 $f$ 와 $\omega_n$ 의 [종결식](resultant.md)의 $p$ 진 부치로 정해진다. 구별다항식의 근은 $p$ 진 절댓값이 $1$ 보다 작고, 그 근에서 $\omega_n$ 의 값의 부치가 $n$ 에 대해 일차로 자라므로 근 $\lambda$ 개가 $\lambda n$ 을 준다. $\Lambda/(p^{m})$ 에서는 $\vert X/\omega_nX\vert=p^{m\thinspace p^{n}}$ 이어서 $\mu p^{n}$ 이 나온다. 직관 절의 $\Lambda/(T-p)$ 는 $\mu=0$, $\lambda=1$, 지수 $n+1$ 인 경우다.
 
 ## Ferrero–Washington 정리
 
@@ -111,7 +128,7 @@ $$
 
 Herbrand 가 $\Leftarrow$ 를, Ribet 이 $\Rightarrow$ 를 증명했다. Herbrand 쪽은 [Stickelberger 원소](stickelberger.md)가 류군을 소멸시킨다는 사실에서 나오고, Ribet 쪽은 [Eisenstein 급수](eisenstein-series.md)와 첨점형식의 합동에서 불분기 확대를 만들어 류군의 원소를 얻는다. Mazur–Wiles 는 Ribet 의 방법을 [모듈러 곡선](modular-curves.md)의 탑 전체에 적용해 류군이 $L_p$ 가 정하는 크기 이상임을 보였다. Rubin 은 반대 방향, 곧 류군이 그 크기 이하임을 [Euler 계](euler-systems.md)로 증명했다.
 
-## 순환체 단수와 지표 공식
+## 순환체 단수와 지수 공식
 
 $E$ 를 $\mathbb Q(\mu_{p^{n}})^{+}$ 의 단수군, $C\subset E$ 를 순환체 단수가 생성하는 부분군, $h^+$ 를 $\mathbb Q(\mu_{p^{n}})^{+}$ 의 류수라 하면 다음이 성립한다(Kummer, Sinnott).
 
@@ -119,15 +136,15 @@ $$
 \big\lbrack\thinspace E:C\thinspace\big\rbrack=h^{+}
 $$
 
-$1-\zeta_{p^{n}}$ 은 $p$ 위의 소원소이고, 단수가 되는 것은 비 $\frac{1-\zeta^{a}}{1-\zeta}$ 다. Euler 계 증명에서 이 공식이 두 변의 전체 크기가 같음을 준다. Euler 계로 각 $\chi$ 성분에서 한쪽 부등식을 얻으면, 전체 크기가 같으므로 모든 성분에서 등호가 성립한다.
+$1-\zeta_{p^{n}}$ 은 $p$ 위의 소원소이고, 단수가 되는 것은 $p$ 와 서로소인 $a$ 에 대한 비 $(1-\zeta^{a})/(1-\zeta)$ 다. Euler 계 증명에서 이 공식이 두 변의 전체 크기가 같음을 준다. Euler 계로 각 $\chi$ 성분에서 한쪽 부등식을 얻으면, 전체 크기가 같으므로 모든 성분에서 등호가 성립한다.
 
 ## Rubin 의 증명
 
-1. Euler 계. $c_n=\frac{1-\zeta_{n}^{a}}{1-\zeta_n}$ 들이 $H^1(\mathbb Q(\mu_n),\mathbb Z_p(1))$ 안에서 자취 관계 $\mathrm{cor}(c_{n\ell})=(1-\mathrm{Fr}\_\ell^{-1})c_n$ 을 만족한다. [Kummer 이론](kummer-theory.md)으로 단수군이 $H^1(\cdot,\mathbb Z_p(1))$ 에 들어가므로 이 단수들이 코호몰로지류다.
+1. Euler 계. $c_n=(1-\zeta_{n}^{a})/(1-\zeta_n)$ 들이 $H^1(\mathbb Q(\mu_n),\mathbb Z_p(1))$ 안에서 자취 관계 $\mathrm{cor}(c_{n\ell})=(1-\mathrm{Fr_\ell^{-1}})c_n$ 을 만족한다. [Kummer 이론](kummer-theory.md)으로 단수군이 $H^1(\cdot,\mathbb Z_p(1))$ 에 들어가므로 이 단수들이 코호몰로지류다.
 2. 유도. Kolyvagin 유도 연산자(Kolyvagin derivative operator)로 류 $\kappa_n$ 을 만든다. 각 $\kappa_n$ 은 $n$ 을 나누는 소수 밖에서 국소 조건을 만족한다.
 3. 상호법칙. [Poitou–Tate 완전열](poitou-tate.md)의 대역 상호법칙으로 류군의 원소를 하나씩 제거한다. 소수 $\ell$ 은 [Chebotarev 밀도 정리](chebotarev.md)로 고른다.
-4. 부등식. $\char35{}X_\infty^{(\chi)}$ 가 $L_p$ 쪽이 정하는 크기 이하임을 얻는다. 이 나눔은 $\Lambda$ 의 높이 1 소 아이디얼마다 확인한다.
-5. 등호. 해석적 류수 공식(analytic class number formula)과 지표 공식으로 전체 크기가 같음을 확인해 등호를 얻는다.
+4. 부등식. $X_\infty^{(\chi)}$ 의 특성 아이디얼이 $L_p$ 쪽 멱급수를 나눈다는 것, 곧 류군이 $L_p$ 쪽이 정하는 크기 이하임을 얻는다. 이 나눔은 $\Lambda$ 의 높이 1 소 아이디얼마다 확인한다.
+5. 등호. 해석적 류수 공식(analytic class number formula)과 지수 공식으로 전체 크기가 같음을 확인해 등호를 얻는다.
 
 ## 알려진 열린 문제
 

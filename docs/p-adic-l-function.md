@@ -38,7 +38,11 @@ $\tau(\bar\chi)$ 는 [Gauss 합](gauss-sums.md)이고 부호 $\pm$ 는 $\chi(-1)
 Hecke 작용소 $U_p$ 가 층 사이의 관계를 준다. $b$ 가 $p^{n+1}$ 을 법으로 $a$ 위에 놓인 $p$ 개의 잉여류를 지날 때 다음이 성립한다.
 
 $$
-\sum_{b\equiv a\thinspace(p^n)}\lbrack b/p^{n+1}\rbrack=a_p\lbrack a/p^n\rbrack-\lbrack a/p^{n-1}\rbrack
+\begin{aligned}
+\sum_{b\equiv a\thinspace(p^n)}\lbrack b/p^{n+1}\rbrack
+&=a_p\lbrack a/p^n\rbrack\cr
+&\quad-\lbrack a/p^{n-1}\rbrack
+\end{aligned}
 $$
 
 한 층의 값들을 더하면 아래층의 값이 나오되 $a_p$ 와 $-1$ 이 섞여 나온다.
@@ -47,12 +51,16 @@ $$
 
 $E/\mathbb Q$ 를 도체 $N$ 인 타원곡선, $p\nmid N$ 을 좋은 보통 환원의 소수라 한다.[^1] 보통(ordinary)은 $p\nmid a_p$ 를 뜻하고, 이때 $X^2-a_pX+p$ 의 두 근 가운데 정확히 하나가 $p$ 진 단위다. 그것을 $\alpha$ 라 한다.
 
-준위 $11$ 의 곡선 $y^2+y=x^3-x^2-10x-20$ 은 $a_3=-1$ 이므로 $p=3$ 이 보통이다. $X^2+X+3\equiv X(X+1)\pmod 3$ 이므로 단위근 $\alpha$ 는 $\alpha\equiv -1\pmod 3$ 이다.
+레벨 $11$ 의 곡선 $y^2+y=x^3-x^2-10x-20$ 은 $a_3=-1$ 이므로 $p=3$ 이 보통이다. $X^2+X+3\equiv X(X+1)\pmod 3$ 이므로 단위근 $\alpha$ 는 $\alpha\equiv -1\pmod 3$ 이다.
 
 $\mathbb Z_p^{\times}$ 의 콤팩트 열린 집합 위에서 다음으로 정하는 것이 **Mazur–Swinnerton-Dyer 측도** $\mu_\alpha$ 다.
 
 $$
-\mu_\alpha(a+p^n\mathbb Z_p)=\alpha^{-n}\lbrack a/p^n\rbrack-\alpha^{-(n+1)}\lbrack a/p^{n-1}\rbrack
+\begin{aligned}
+\mu_\alpha(a+p^n\mathbb Z_p)
+&=\alpha^{-n}\lbrack a/p^n\rbrack\cr
+&\quad-\alpha^{-(n+1)}\lbrack a/p^{n-1}\rbrack
+\end{aligned}
 $$
 
 $\alpha$ 가 단위이므로 우변의 $p$ 진 절댓값이 $n$ 에 무관하게 유계다. 유계인 유한가법 함수가 측도이고, $\mathbb Z_p^{\times}$ 위의 연속 함수를 적분할 수 있다.
@@ -65,7 +73,17 @@ $$
 L_p(E,s)=\int_{\mathbb Z_p^{\times}}\langle x\rangle^{\thinspace s-1}\thinspace d\mu_\alpha(x)
 $$
 
-$\langle x\rangle^{s-1}=\exp_p\bigl((s-1)\log_p\langle x\rangle\bigr)$ 는 $s$ 에 대해 $p$ 진 해석적이고, 측도가 유계이므로 적분도 그렇다. 도체 $p^n$ 인 원시 지표 $\chi$ 를 끼운 판본은 $\int\chi(x)\langle x\rangle^{s-1}d\mu_\alpha$ 로 쓰고 $L_p(E,\chi,s)$ 라 한다.
+피적분함수의 거듭제곱은 $p$ 진 지수와 로그로 정의한다.
+
+$$
+\langle x\rangle^{s-1}=\exp_p\bigl((s-1)\log_p\langle x\rangle\bigr)
+$$
+
+이 값은 $s$ 에 대해 $p$ 진 해석적이고, 측도가 유계이므로 적분도 그렇다. 도체 $p^n$ 인 원시 지표 $\chi$ 를 끼운 판본은 피적분함수에 $\chi(x)$ 를 곱해 같은 측도로 적분한 것이고, $L_p(E,\chi,s)$ 라 한다.
+
+$$
+L_p(E,\chi,s)=\int_{\mathbb Z_p^{\times}}\chi(x)\langle x\rangle^{\thinspace s-1}\thinspace d\mu_\alpha(x)
+$$
 
 ## 보간 공식
 
@@ -81,7 +99,7 @@ $$
 L_p(E,1)=\Bigl(1-\frac{1}{\alpha}\Bigr)^{2}\frac{L(E,1)}{\Omega^{+}}
 $$
 
-준위 $11$ 의 곡선은 $L(E,1)/\Omega^{+}=1/5$ 이므로 $L_3(E,1)=(1-\alpha^{-1})^2/5$ 다. $1-\alpha^{-1}\equiv 2\pmod 3$ 이므로 이 값은 $3$ 진 단위이고 $0$ 이 아니다.
+레벨 $11$ 의 곡선은 $L(E,1)/\Omega^{+}=1/5$ 이므로 $L_3(E,1)=(1-\alpha^{-1})^2/5$ 다. $1-\alpha^{-1}\equiv 2\pmod 3$ 이므로 이 값은 $3$ 진 단위이고 $0$ 이 아니다.
 
 주기 $\Omega^{\pm}$ 와 Gauss 합의 정규화는 [^2] 의 규약을 따른다. 이 두 등식이 모든 $\chi$ 에서 성립하는 유계 측도는 하나뿐이므로 $L_p(E,s)$ 는 보간 성질로 결정된다.
 
@@ -94,7 +112,7 @@ $p$ 가 $E$ 에서 분열 곱셈적 환원(split multiplicative reduction)을 �
 Mazur, Tate, Teitelbaum 이 이 영점에서의 미분을 기술하는 불변량을 도입했다[^2]. $q_E\in p\mathbb Z_p$ 를 $E$ 의 [Tate 주기](tate-curve.md)라 할 때 다음이 $\mathcal L$ 불변량($\mathcal L$-invariant)이다.
 
 $$
-\mathcal L(E)=\frac{\log_p q_E}{\mathrm{ord}\_p\thinspace q_E}
+\mathcal L(E)=\frac{\log_p q_E}{\mathrm{ord_p}\thinspace q_E}
 $$
 
 예외적 영점 자리에서 $L_p$ 의 미분이 복소 특수값에 $\mathcal L(E)$ 를 곱한 것이다. Greenberg 와 Stevens 가 Hida 족을 따라 무게를 움직이는 방법으로 증명했다[^3].
@@ -111,13 +129,27 @@ $a_p=0$ 인 경우 Pollack 이 이 함수를 두 조각으로 나눴다[^4]. 두
 
 ## Iwasawa 대수 위의 원소
 
-보통 환원에서 $\mu_\alpha$ 는 $\Gamma=\mathrm{Gal}(\mathbb Q(\mu_{p^\infty})/\mathbb Q(\mu_p))\cong\mathbb Z_p$ 위의 유계 측도이므로, [Iwasawa 대수](iwasawa-algebra.md) $\Lambda=\mathbb Z_p\lbrack\lbrack\Gamma\rbrack\rbrack\cong\mathbb Z_p\lbrack\lbrack T\rbrack\rbrack$ 의 원소로 읽힌다. 이 원소를 $\mathcal L_E\in\Lambda$ 라 쓴다.
+$\Gamma$ 를 원분탑의 Galois 군이라 한다.
+
+$$
+\Gamma=\mathrm{Gal}\bigl(\mathbb Q(\mu_{p^\infty})/\mathbb Q(\mu_p)\bigr)\cong 1+p\mathbb Z_p\cong\mathbb Z_p
+$$
+
+보통 환원에서 $\mu_\alpha$ 를 Teichmüller 성분 하나로 제한하면 $\Gamma$ 위의 유계 측도가 되고, [Iwasawa 대수](iwasawa-algebra.md)의 원소로 읽힌다.
+
+$$
+\Lambda=\mathbb Z_p\lbrack\lbrack\Gamma\rbrack\rbrack\cong\mathbb Z_p\lbrack\lbrack T\rbrack\rbrack
+$$
+
+이 원소를 $\mathcal L_E\in\Lambda$ 라 쓴다.
 
 Weierstrass 예비정리(Weierstrass preparation theorem)에 따라 $\mathcal L_E=p^{\mu}\cdot u\cdot P(T)$ 로 쓴다. $u$ 는 $\Lambda$ 의 단위, $P$ 는 차수 $\lambda$ 인 구별다항식(distinguished polynomial)이다. 두 수 $\mu,\lambda$ 가 $L_p$ 의 영점 개수와 $p$ 나눔을 재는 Iwasawa 불변량이다.
 
 ## 유일성
 
-보간 공식이 요구하는 값은 $\chi$ 가 원분탑의 유한 층 지표를 지날 때 얻는 값들이고, 이 지표들은 $\Lambda$ 의 국소화에서 조밀하다. 두 유계 측도가 같은 값을 주면 차가 조밀한 집합에서 사라지므로 차가 $0$ 이다. 초특이 경우에는 유계성 대신 증가 차수 조건을 쓰고, 부치 조건이 $h\lt 1$ 이면 유일성이 성립한다[^4].
+보간 공식이 요구하는 값은 $\chi$ 가 원분탑의 유한 층 지표를 지날 때 얻는 값들이다. 유계 측도는 $\Lambda$ 의 원소, 곧 $T$ 의 멱급수이고, 지표 $\chi$ 에서의 적분은 그 멱급수에 $T=\chi(\gamma)-1$ 을 넣은 값이다($\gamma$ 는 $\Gamma$ 의 생성원). 이런 점은 무한히 많고, 0 이 아닌 멱급수는 Weierstrass 예비정리에 따라 단위원판 안의 영점이 유한하다. 그래서 두 유계 측도가 모든 $\chi$ 에서 같은 값을 주면 둘의 차는 $0$ 이다.
+
+초특이 경우에는 유계성 대신 증가 차수 조건을 쓴다. $h=\mathrm{ord_p}\thinspace\alpha$ 라 할 때 증가 차수가 $h$ 인 분포는 $h\lt 1$ 이면 보간 값으로 유일하게 정해진다[^4].
 
 # 활용
 
