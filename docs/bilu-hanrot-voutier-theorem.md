@@ -2,7 +2,7 @@
 
 # 개요
 
-**Bilu–Hanrot–Voutier 정리(Bilu–Hanrot–Voutier theorem)** 는 바로 앞 두 항으로 다음 항이 정해지는 [Lucas 수열](lucas-sequences.md)에서 $n$ 번째 항이 $n\gt 30$ 이면 앞 항들에 없던 새 소인수를 반드시 갖는다는 정리다. [Fibonacci 수](fibonacci-numbers.md) $1,1,2,3,5,8,13,21,34,55,89,144$ 를 소인수분해하면 대부분의 항에 처음 보는 소수가 있지만 $8=2^3$ 과 $144=2^4\cdot 3^2$ 에는 없다. 정리는 이런 항이 어느 Lucas 수열에서나 $n\le 30$ 에서만 나온다고 답하고, 항에서 떼어 낸 원분 인수가 앞 항들의 소인수만으로는 이룰 수 없을 만큼 크다는 것을 보여 증명한다.
+**Bilu–Hanrot–Voutier 정리(Bilu–Hanrot–Voutier theorem)** 는 바로 앞 두 항으로 다음 항이 정해지는 [Lucas 수열](lucas-sequences.md)에서 $n$ 번째 항이 $n\gt 30$ 이면 앞 항들에 없던 새 소인수를 반드시 갖는다는 정리다. [Fibonacci 수](fibonacci-numbers.md)를 $F_1$ 부터 $F_{12}$ 까지 소인수분해하면 대부분의 항에 처음 보는 소수가 있지만 $F_6=8=2^3$ 과 $F_{12}=144=2^4\cdot 3^2$ 에는 없다. 정리는 이런 항이 어느 Lucas 수열에서나 $n\le 30$ 에서만 나온다고 답하고, 항에서 떼어 낸 원분 인수가 앞 항들의 소인수만으로는 이룰 수 없을 만큼 크다는 것을 보여 증명한다.
 
 # 직관
 
@@ -11,10 +11,22 @@ Fibonacci 수는 $F_n=(\varphi^n-\psi^n)/(\varphi-\psi)$ 다. $\varphi,\psi$ 를
 $\varphi,\psi$ 대신 $x^2-x+2=0$ 의 두 근을 쓴다.
 
 $$
-\alpha=\frac{1+\sqrt{-7}}{2},\qquad \beta=\frac{1-\sqrt{-7}}{2},\qquad u_n=\frac{\alpha^n-\beta^n}{\alpha-\beta}
+\alpha=\frac{1+\sqrt{-7}}{2},\quad\beta=\frac{1-\sqrt{-7}}{2}
 $$
 
-$u_n$ 은 $u_{n}=u_{n-1}-2u_{n-2}$ 를 만족하는 정수이고 $0,1,1,-1,-3,-1,5,7,-3,-17,-11,23,45,-1,\dots$ 로 이어진다. $u_{13}=-1$ 에는 소인수가 하나도 없다.
+이 두 근으로 Fibonacci 수와 같은 꼴의 수열을 만든다.
+
+$$
+u_n=\frac{\alpha^n-\beta^n}{\alpha-\beta}
+$$
+
+$u_n$ 은 $u_{n}=u_{n-1}-2u_{n-2}$ 를 만족하는 정수다. $u_0$ 부터 $u_{13}$ 까지는 다음과 같다.
+
+$$
+0,\ 1,\ 1,\ -1,\ -3,\ -1,\ 5,\ 7,\ -3,\ -17,\ -11,\ 23,\ 45,\ -1
+$$
+
+$u_{13}=-1$ 에는 소인수가 하나도 없다.
 
 $\alpha$ 와 $\beta$ 는 켤레이므로 절댓값이 $\sqrt 2$ 로 같고, $\alpha/\beta=e^{i\theta}$ 로 쓰면 $\vert\alpha^n-\beta^n\vert=2^{n/2}\vert e^{in\theta}-1\vert$ 다. $13\theta$ 는 $2\pi$ 의 $5$ 배와 $0.03$ 정도만 차이 나서 $\vert e^{13i\theta}-1\vert$ 가 $0.03$ 쯤이다. 그래서 $\vert\alpha^{13}-\beta^{13}\vert$ 는 $2^{13/2}\approx 90$ 에 $0.03$ 을 곱한 $2.6$ 쯤이고, $\vert\alpha-\beta\vert=\sqrt 7$ 로 나누면 $\vert u_{13}\vert=1$ 이다. 두 근의 절댓값이 같으면 $n\theta$ 가 $2\pi$ 의 배수에 가까운 $n$ 마다 항이 작아지고, Zsigmondy 정리의 크기 비교가 막힌다.
 
@@ -54,7 +66,7 @@ $\alpha,\beta$ 가 실수이면 $n\gt 12$ 에서 $u_n$ 이 원시 소인수를 �
 
 ## 원분 인수
 
-$\Phi_d(x,y)$ 를 $d$ 차 원분다항식(cyclotomic polynomial)을 동차화한 것이라 하면 다음이 성립한다.
+$\Phi_d(x,y)$ 를 $d$ 번째 원분다항식(cyclotomic polynomial)을 동차화한 것이라 하면 다음이 성립한다.
 
 $$
 u_n=\prod_{d\mid n,\thinspace d\gt 1}\Phi_d(\alpha,\beta)

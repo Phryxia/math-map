@@ -18,7 +18,7 @@ $C$ 가 관계 하나로 정해지는 곡면에 통째로 들어가지 않으면
 
 ## 특별 부분다양체
 
-곱셈군 $G=(\mathbb C^\times)^n$ 에서 정수 지수의 곱 관계 몇 개로 정해지는 연결 대수적 부분군을 부분토러스(subtorus)라 하고, 부분토러스를 꼬임점만큼 옮긴 것을 이 문맥의 특별 부분다양체라 한다. [아벨 다양체](abelian-varieties.md)에서는 Manin–Mumford 추측의 꼬임 잉여류가, [모듈러 곡선](modular-curves.md)의 곱에서는 [André–Oort 추측](andre-oort-conjecture.md)의 특별 부분다양체가 같은 자리에 온다. 직관 절에서 관계 두 개로 정해지는 곡선이 $(\mathbb C^\times)^3$ 의 1 차원 특별 부분다양체다.
+곱셈군 $G=(\mathbb C^\times)^n$ 에서 정수 지수의 곱 관계 몇 개로 정해지는 연결 대수적 부분군을 부분토러스(subtorus)라 하고, 부분토러스를 꼬임점만큼 옮긴 것을 이 문맥의 특별 부분다양체라 한다. [아벨 다양체](abelian-varieties.md)에서는 Manin–Mumford 추측의 꼬임 잉여류가, [모듈러 곡선](modular-curves.md)의 곱에서는 [André–Oort 추측](andre-oort-conjecture.md)의 특별 부분다양체가 같은 역할을 한다. 직관 절에서 관계 두 개로 정해지는 곡선이 $(\mathbb C^\times)^3$ 의 1 차원 특별 부분다양체다.
 
 ## 비전형 교차
 

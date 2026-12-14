@@ -20,7 +20,7 @@
 
 가환 [대수군](algebraic-groups.md) $A$ 의 점 $P$ 가 어떤 양의 정수 $N$ 에 대해 $NP=0$ 을 만족하면 $P$ 를 **꼬임점(torsion point, 비틀림점)** 이라 한다. 곱셈군 $(\mathbb C^\times)^2$ 에서는 연산이 좌표별 곱셈이고 항등원이 $(1,1)$ 이므로, 꼬임점은 두 좌표가 모두 1 의 거듭제곱근인 점이다. 직관 절에서 찾은 점이 이것이다.
 
-$g$ 차원 복소 아벨 다양체는 $\mathbb C^g$ 를 [격자](lattices.md) $\Lambda$ 로 나눈 것이다. 위수가 $N$ 을 나누는 꼬임점은 $\frac1N\Lambda/\Lambda$ 의 점이고 $N^{2g}$ 개다.
+$g$ 차원 복소 아벨 다양체는 $\mathbb C^g$ 를 [격자](lattices.md) $\Lambda$ 로 나눈 것이다. 위수가 $N$ 을 나누는 꼬임점은 $N$ 을 곱하면 $\Lambda$ 에 들어가는 $\mathbb C^g$ 의 점을 $\Lambda$ 로 나눈 것이다. $\Lambda$ 는 순위가 $2g$ 인 자유 아벨 군이므로 이런 점은 $N^{2g}$ 개다.
 
 ## 꼬임 잉여류
 
@@ -30,11 +30,13 @@ $A$ 의 대수적 부분군 $B$ 가 연결이고 $t$ 가 꼬임점일 때 $t+B$ 
 
 $A$ 를 복소 아벨 다양체, $X\subseteq A$ 를 닫힌 부분다양체, $A_{\mathrm{tors}}$ 를 꼬임점 전체라 한다. 다음 진술을 **Manin–Mumford 추측** 이라 한다.
 
+> $X$ 안에 들어가는 꼬임 잉여류 $t_1+B_1,\dots,t_n+B_n$ 이 유한 개 있어 다음이 성립한다.
+
 $$
-X\cap A_{\mathrm{tors}}=\bigcup_{i=1}^n\bigl(t_i+B_i\bigr)\cap A_{\mathrm{tors}},\qquad t_i+B_i\subseteq X
+X\cap A_{\mathrm{tors}}=\bigcup_{i=1}^n\bigl(t_i+B_i\bigr)\cap A_{\mathrm{tors}}
 $$
 
-$t_i+B_i$ 는 유한 개의 꼬임 잉여류다. $X$ 가 종수 $2$ 이상의 곡선이면 양차원 잉여류를 포함하지 않으므로 $X$ 위의 꼬임점이 유한 개다.
+$X$ 가 종수 $2$ 이상의 곡선이면 양차원 잉여류를 포함하지 않으므로 $X$ 위의 꼬임점이 유한 개다.
 
 # 성질
 

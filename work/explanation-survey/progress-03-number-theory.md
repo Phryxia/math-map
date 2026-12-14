@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (271/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 272 zero-knowledge-proofs.
+상태: 완료 (281/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고쳤고, 49회차에 끝냈다. 다음 신호부터 04 묶음 165번 subgradient-method 로 이어간다.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -284,5 +284,15 @@
 | williams-p-plus-1 | 코드에 mod, gcd 정의를 넣고 qquad 를 나눴다. V₂₅₂₀≡10384, gcd 179, P=3 실패를 node 로 확인했다 |
 | wilson-theorem | 블록 안 \text 동치와 cases 를 문장으로 풀고 n=8 예를 넣었다 |
 | wolstenholme-theorem | qquad 를 나누고 한 줄 곱과 합을 말로 옮겼다. C(21,10) mod 11⁴=1332 는 node 로 확인했다 |
+| zero-knowledge-proofs | 이스케이프한 아래첨자를 고치고 \text 를 쓴 세 쌍을 말로 풀었다. GMW 정리 이름표의 굵은 글씨를 뺐다 |
+| fiat-shamir | 공개키 위조 식의 1/c 지수를 법 q 의 역원으로 블록에 옮겼다. 예의 2⁶≡18≡9·8⁴ (mod 23) 은 node 로 확인했다 |
+| secure-multiparty-computation | 이스케이프한 아래첨자를 고치고 조각 정의와 합의 등식을 블록으로 옮겼다. 정리 이름표의 굵은 글씨를 뺐다 |
+| garbled-circuits | 이스케이프한 아래첨자를 고치고 키 나열과 대응 표기를 문장으로 풀었다 |
+| mordell-lang | 한 줄 $$ 를 나누고 \text 를 쓴 집합을 말로 풀었다. rank 뜻의 계수를 순위로 고쳤다 |
+| manin-mumford-conjecture | qquad 를 나눠 진술을 문장과 블록으로 옮기고 분수 격자를 말로 풀었다 |
+| zilber-pink-conjecture | AI 말투 한 곳을 고쳤다 |
+| zsigmondy-theorem | ord 아래첨자를 고치고 원분 인수 곱을 블록으로, 고전군 위수 곱을 말로 옮겼다 |
+| bilu-hanrot-voutier-theorem | qquad 를 나누고 긴 수열을 블록으로 옮겼다. u₃₀=-24475, Φ₃₀=-5, 13θ 오차 0.029 는 node 로 확인했다 |
+| ramanujan-nagell-equation | qquad 를 나누고 긴 수열을 블록으로 옮겼다. 해 다섯 개(m≤60)와 n≡3,5,13 (mod 21) 은 node 로 확인했다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 41회차에 geometric-langlands 부터 deuring-correspondence 까지 10개를 고쳤다. 42회차에 selmer-tate-shafarevich 부터 kolyvagin-systems 까지 10개를 고쳤다. 43회차에 merel-theorem 부터 p-adic-multiple-zeta-values 까지 10개를 고쳤다. 44회차에 theta-series 부터 s-unit-equation 까지 10개를 고쳤다. 45회차에 schanuel-conjecture 부터 vogan-packets 까지 10개를 고쳤다. 46회차에 arthur-parameters 부터 burgess-bound 까지 10개를 고쳤다. 47회차에 least-quadratic-nonresidue 부터 umbral-moonshine 까지 10개를 고쳤다. 48회차에 mv-cycles 부터 wolstenholme-theorem 까지 10개를 고쳤다. 다음 문서: 위상순 272 zero-knowledge-proofs.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 41회차에 geometric-langlands 부터 deuring-correspondence 까지 10개를 고쳤다. 42회차에 selmer-tate-shafarevich 부터 kolyvagin-systems 까지 10개를 고쳤다. 43회차에 merel-theorem 부터 p-adic-multiple-zeta-values 까지 10개를 고쳤다. 44회차에 theta-series 부터 s-unit-equation 까지 10개를 고쳤다. 45회차에 schanuel-conjecture 부터 vogan-packets 까지 10개를 고쳤다. 46회차에 arthur-parameters 부터 burgess-bound 까지 10개를 고쳤다. 47회차에 least-quadratic-nonresidue 부터 umbral-moonshine 까지 10개를 고쳤다. 48회차에 mv-cycles 부터 wolstenholme-theorem 까지 10개를 고쳤다. 49회차에 zero-knowledge-proofs 부터 ramanujan-nagell-equation 까지 10개를 고쳐 이 묶음을 끝냈다.
