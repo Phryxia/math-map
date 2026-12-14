@@ -22,7 +22,7 @@
 
 1. 사후분포 $P(\theta\mid H_{t-1})$ 에서 $\tilde\theta$ 를 하나 뽑는다.
 2. $A_t=\arg\max_i\mu_i(\tilde\theta)$ 를 고르고 보상 $X_t$ 를 본다.
-3. $H_t=H_{t-1}\cup\lbrace(A_t,X_t)\rbrace$ 로 사후분포를 고친다.
+3. $H_{t-1}$ 에 쌍 $(A_t,X_t)$ 를 더해 $H_t$ 로 두고 사후분포를 고친다.
 
 직관 절에서 $\theta$ 는 두 동전의 앞면 확률이고 $\mu_i(\theta)=\theta_i$ 다.
 
@@ -76,7 +76,7 @@ $A_t$ 와 $A^\ast$ 가 $H_{t-1}$ 에 대해 같은 조건부 분포를 가지므
 
 ## 문제별 후회 한계
 
-> **정리(Agrawal–Goyal).** Bernoulli 팔에 $\mathrm{Beta}(1,1)$ 사전분포를 둔 Thompson 표집은 고정된 $\theta$ 에서 임의의 $\varepsilon\gt 0$ 에 대해 다음을 만족한다.[^3]
+정리(Agrawal–Goyal). Bernoulli 팔에 $\mathrm{Beta}(1,1)$ 사전분포를 둔 Thompson 표집은 고정된 $\theta$ 에서 임의의 $\varepsilon\gt 0$ 에 대해 다음을 만족한다.[^3]
 
 $$
 R_T\le(1+\varepsilon)\sum_{i:\Delta_i\gt 0}\frac{\Delta_i\log T}{\mathrm{KL}(\mu_i\Vert\mu^\ast)}+O\Bigl(\frac{K}{\varepsilon^2}\Bigr)
@@ -88,14 +88,14 @@ $$
 
 ## 문제와 무관한 한계
 
-손해폭에 의존하지 않는 꼴로는 같은 알고리즘의 후회가 $O(\sqrt{KT\log T})$ 이하이고, 사전분포를 정규분포로 바꾸면 $O(\sqrt{KT\log K})$ 이하다.[^3] 정보 비율(information ratio)로 분석하면 Bayes 후회는 $\sqrt{\tfrac12 KT\log K}$ 이하다.[^4] 적대적 판의 [EXP3](exp3.md) 상한 $\sqrt{2TK\log K}$ 와 $\log$ 인수 안에서 같은 차수다.
+손해폭에 의존하지 않는 꼴로는 같은 알고리즘의 후회가 $O(\sqrt{KT\log T})$ 이하이고, 사전분포를 정규분포로 바꾸면 $O(\sqrt{KT\log K})$ 이하다.[^3] 정보 비율(information ratio)로 분석하면 Bayes 후회는 $\sqrt{KT\log K/2}$ 이하다.[^4] 적대적 판의 [EXP3](exp3.md) 상한 $\sqrt{2TK\log K}$ 와 $\log$ 인수 안에서 같은 차수다.
 
 # 활용
 
-- **온라인 실험.** 웹 페이지의 두 판본 가운데 하나를 방문자마다 보이는 A/B 실험에서, 판본별 전환 수를 성공 횟수로 두고 Beta–Bernoulli 판을 돌리면 성적이 나쁜 판본으로 가는 방문자가 실험 도중에 줄어든다. 광고 클릭률 실험에서 UCB 와 견준 결과가 Chapelle–Li 에 있다.[^5]
-- **[문맥 밴딧](contextual-bandits.md).** 보상이 문맥 벡터 $x$ 의 선형함수 $\theta^\top x$ 이면 $\theta$ 에 정규 사전분포를 두고 사후분포에서 $\tilde\theta$ 를 뽑아 $\tilde\theta^\top x$ 가 가장 큰 팔을 고른다. $d$ 차원 문맥에서 후회가 $\log$ 인수를 빼고 $O(d^{3/2}\sqrt T)$ 이하다.[^6]
-- **강화학습의 탐색.** [Markov 결정 과정](markov-decision-process.md)의 전이확률과 보상에 사후분포를 두고, 에피소드마다 모형 하나를 뽑아 그 모형의 최적 정책을 따르는 절차를 사후 표집 강화학습(posterior sampling for reinforcement learning, PSRL)이라 한다.
-- **[Bayes 추론](bayesian-inference.md)의 계산.** 사후분포에서 표본 하나만 있으면 규칙을 돌릴 수 있으므로, 사후분포가 닫힌 꼴이 아닐 때는 [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)나 근사 사후분포에서 뽑은 표본으로 대신한다.
+- 온라인 실험. 웹 페이지의 두 판본 가운데 하나를 방문자마다 보이는 A/B 실험에서, 판본별 전환 수를 성공 횟수로 두고 Beta–Bernoulli 판을 돌리면 성적이 나쁜 판본으로 가는 방문자가 실험 도중에 줄어든다. 광고 클릭률 실험에서 UCB 와 견준 결과가 Chapelle–Li 에 있다.[^5]
+- [문맥 밴딧](contextual-bandits.md). 보상이 문맥 벡터 $x$ 의 선형함수 $\theta^\top x$ 이면 $\theta$ 에 정규 사전분포를 두고 사후분포에서 $\tilde\theta$ 를 뽑아 $\tilde\theta^\top x$ 가 가장 큰 팔을 고른다. $d$ 차원 문맥에서 후회가 $\log$ 인수를 빼고 $O(d^{3/2}\sqrt T)$ 이하다.[^6]
+- 강화학습의 탐색. [Markov 결정 과정](markov-decision-process.md)의 전이확률과 보상에 사후분포를 두고, 에피소드마다 모형 하나를 뽑아 그 모형의 최적 정책을 따르는 절차를 사후 표집 강화학습(posterior sampling for reinforcement learning, PSRL)이라 한다.
+- [Bayes 추론](bayesian-inference.md)의 계산. 사후분포에서 표본 하나만 있으면 규칙을 돌릴 수 있으므로, 사후분포가 닫힌 꼴이 아닐 때는 [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)나 근사 사후분포에서 뽑은 표본으로 대신한다.
 
 [^1]: W. R. Thompson, "On the likelihood that one unknown probability exceeds another in view of the evidence of two samples", Biometrika 25 (1933), 285–294.
 

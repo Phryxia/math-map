@@ -1,6 +1,6 @@
 # 진행 04-optimization-ml
 
-상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 194/275. 다음 문서는 195번 structured-singular-value.
+상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 204/275. 다음 문서는 205번 track-and-stop.
 순서: `node dev/graph.mjs topo` 순서(묶음 문서만).
 
 ## 끝낸 문서
@@ -129,5 +129,15 @@
 | swap-regret | 결합 분포와 손실 합의 합 기호를 말로, 후회 맞추기 수렴 속도 주장을 확인한 범위로 줄임 |
 | algebraic-riccati-equation | 적분 비용을 말로, Hamilton 행렬 정의 순서와 \qquad 정리, K\_ 표기 제거, Newton 예 수치 재확인 |
 | h-infinity-control | \_ 표기 전부 제거, 노름 조건을 말로, 정리 라벨 볼드 제거 |
+| structured-singular-value | \_ 표기 전부 제거, \qquad 블록 분리, 구조와 μ, D 의 집합 표기를 말과 대각 블록으로, 강건 안정 조건을 말로, 예 수치 재확인 |
+| latent-dirichlet-allocation | 생성 과정의 \_ 제거와 문장 정리, 정규화 합과 평균장 q 를 말로, 갱신식 \qquad 분리, 각주 볼드 제거 |
+| anchor-word-algorithm | \_ 표기 제거, \text 와 \qquad 블록을 행렬 하나로, 정리 식과 정의를 나눔, 증명의 합을 말로, LDA 추론 어려움 주장을 MAP 배정 문제로 좁힘, Q 와 C 수치 재확인 |
+| thompson-sampling | 사후 갱신의 집합 표기를 말로, 정리 라벨 볼드와 \tfrac 제거, 활용 볼드 제거, 25/91 재확인 |
+| information-directed-sampling | \qquad 블록 분리, 정보 비율 분자 분모를 가중평균 기호로, 후회 증명을 블록으로, 두 팔 최적 분포 근거를 논문 결과와 볼록성으로 나눔, 수치 재확인 |
+| totally-unimodular-matrices | 블록 뒤 "이고" 시작 문장 정리, 집합 표기를 말로, Ghouila-Houri 문장 순서, \text 제거, 근거 없는 비용 비교 삭제, 각주 볼드 제거 |
+| balanced-matrices | \_ 와 \tfrac 제거, 합 기호와 집합 표기를 말로, 채우기와 덮개 다면체를 먼저 정의, B 의 행렬식과 균형성 재확인 |
+| total-dual-integrality | 정의 문장 순서, 집합 표기를 말로, \_ 제거, 각주 볼드 제거 |
+| matching-polytope | \text 블록을 문장으로, 홀수 집합 부등식 정의 순서, \_ 와 \tfrac 제거, Chvátal 순위로 고침, 각주 볼드 제거 |
+| submodular-flows | \text 블록을 δ 표기로, aligned 와 \qquad 분리, 쌍대 무게 합을 말로, \_ 제거, 직관 예 여섯 집합 재확인 |
 
 ## 남긴 문제(아이겐이 정할 것, 확인하지 못한 것)

@@ -26,11 +26,11 @@ $$
 
 낱말의 종류가 $V$ 개, 주제가 $K$ 개, 문서가 $D$ 개라 한다. **잠재 Dirichlet 할당(latent Dirichlet allocation)** 은 문서 모음이 다음 과정으로 만들어진다고 보는 모형이다.[^1]
 
-1. 주제 $k=1,\dots,K$ 마다 낱말 분포 $\beta\_k\sim\mathrm{Dir}(\eta)$ 를 뽑는다.
-2. 문서 $d$ 마다 주제 비율 $\theta\_d\sim\mathrm{Dir}(\alpha)$ 를 뽑는다.
-3. 문서 $d$ 의 $n$ 번째 낱말 자리마다 주제 $z\_{dn}\sim\mathrm{Cat}(\theta\_d)$ 를 뽑고, 낱말 $w\_{dn}\sim\mathrm{Cat}(\beta\_{z\_{dn}})$ 을 뽑는다.
+1. 주제 $k=1,\dots,K$ 마다 낱말 분포 $\beta_k\sim\mathrm{Dir}(\eta)$ 를 뽑는다.
+2. 문서 $d$ 마다 주제 비율 $\theta_d\sim\mathrm{Dir}(\alpha)$ 를 뽑는다.
+3. 문서 $d$ 의 $n$ 번째 낱말마다 주제 $z_{dn}\sim\mathrm{Cat}(\theta_d)$ 를 뽑는다. 뽑힌 주제가 $k$ 이면 낱말 $w_{dn}$ 을 $\mathrm{Cat}(\beta_k)$ 에서 뽑는다.
 
-$\mathrm{Cat}(p)$ 는 확률 $p$ 로 값을 고르는 범주분포다. 직관 절은 $V=5$, $K=2$ 이고 한 문서의 $\theta\_d=(0.75,0.25)$ 인 경우다.
+$\mathrm{Cat}(p)$ 는 확률 $p$ 로 값을 고르는 범주분포다. 직관 절은 $V=5$, $K=2$ 이고 한 문서의 $\theta_d=(0.75,0.25)$ 인 경우다.
 
 ## 결합분포와 사후분포
 
@@ -46,14 +46,18 @@ $$
 
 ## 사후분포의 계산
 
-사후분포의 정규화 상수 $p(w\mid\alpha,\beta)$ 는 $\theta$ 에 대한 적분 안에 $\sum\_k\theta\_k\beta\_{k,w\_n}$ 의 곱이 들어 있어 닫힌 꼴로 계산되지 않는다.[^1] 그래서 근사 추론을 쓴다.
+사후분포의 정규화 상수 $p(w\mid\alpha,\beta)$ 를 구하려면 $\theta$ 에 대해 적분해야 한다. 적분 안에는 낱말마다 $\theta_k\beta_{k,w_n}$ 을 모든 주제 $k$ 에 걸쳐 더한 값들의 곱이 들어 있어, 이 적분은 닫힌 꼴로 계산되지 않는다.[^1] 그래서 근사 추론을 쓴다.
 
 ## 평균장 변분 추론
 
-D. M. Blei, A. Y. Ng, M. I. Jordan 은 $q(\theta,z)=q(\theta\mid\gamma)\prod\_nq(z\_n\mid\phi\_n)$ 로 두고 증거 하한을 최대화했다.[^1] 갱신식은 다음이다.
+D. M. Blei, A. Y. Ng, M. I. Jordan 은 근사 분포 $q$ 에서 $\theta$ 와 각 $z_n$ 을 서로 독립으로 두었다. $\theta$ 는 매개변수 $\gamma$ 의 Dirichlet 분포, $z_n$ 은 매개변수 $\phi_n$ 의 범주분포를 따르게 하고, 증거 하한을 최대화했다.[^1] 갱신식은 다음 둘이다.
 
 $$
-\phi_{nk}\propto\beta_{k,w_n}\exp\bigl(\psi(\gamma_k)\bigr),\qquad\gamma_k=\alpha_k+\sum_{n=1}^N\phi_{nk}
+\phi_{nk}\propto\beta_{k,w_n}\exp\bigl(\psi(\gamma_k)\bigr)
+$$
+
+$$
+\gamma_k=\alpha_k+\sum_{n=1}^N\phi_{nk}
 $$
 
 $\psi$ 는 감마 함수의 로그 도함수인 digamma 함수(digamma function)다. 첫 식은 낱말 하나의 주제 확률을 문서의 주제 비율로 정하는 직관 절의 계산이고, 둘째 식은 문서의 주제 비율을 낱말들의 주제 확률을 세어 정한다.
@@ -66,15 +70,15 @@ $$
 \Pr\lbrack z_i=k\mid z_{-i},w\rbrack\propto\bigl(n_{dk}+\alpha\bigr)\frac{n_{kw}+\eta}{n_k+V\eta}
 $$
 
-$n\_{dk}$ 는 문서 $d$ 에서 주제 $k$ 로 배정된 낱말 수, $n\_{kw}$ 는 낱말 $w$ 가 주제 $k$ 로 배정된 횟수, $n\_k$ 는 주제 $k$ 로 배정된 낱말 전체의 수이고, 셋 모두 $i$ 번째 낱말을 뺀 수다.
+$n_{dk}$ 는 문서 $d$ 에서 주제 $k$ 로 배정된 낱말 수, $n_{kw}$ 는 낱말 $w$ 가 주제 $k$ 로 배정된 횟수, $n_k$ 는 주제 $k$ 로 배정된 낱말 전체의 수이고, 셋 모두 $i$ 번째 낱말을 뺀 수다.
 
 ## 사전분포의 매개변수
 
-$\alpha$ 의 성분이 $1$ 보다 작으면 Dirichlet 분포가 단체의 꼭짓점 쪽에 몰려, 문서마다 주제 몇 개만 큰 비율을 갖는다. $\eta$ 가 작으면 주제마다 낱말 몇 개만 큰 확률을 갖는다. 사전분포를 빼고 $\theta\_d$ 를 문서마다 따로 추정한 모형이 확률적 잠재 의미 색인(probabilistic latent semantic indexing, pLSI)이다.[^3]
+$\alpha$ 의 성분이 $1$ 보다 작으면 Dirichlet 분포가 단체의 꼭짓점 쪽에 몰려, 문서마다 주제 몇 개만 큰 비율을 갖는다. $\eta$ 가 작으면 주제마다 낱말 몇 개만 큰 확률을 갖는다. 사전분포를 빼고 $\theta_d$ 를 문서마다 따로 추정한 모형이 확률적 잠재 의미 색인(probabilistic latent semantic indexing, pLSI)이다.[^3]
 
 ## 행렬 분해와의 관계
 
-$\theta\_d$ 를 행으로 쌓은 $D\times K$ 행렬과 $\beta\_k$ 를 행으로 쌓은 $K\times V$ 행렬의 곱은 문서마다 낱말이 나올 기대 비율의 행렬이다. 그래서 주제 모형은 문서와 낱말의 횟수 표를 음이 아닌 두 행렬의 곱으로 쓰는 [음이 아닌 행렬 분해](nonnegative-matrix-factorization.md)와 같은 꼴이다. 주제마다 그 주제에만 나오는 낱말이 있으면 주제를 다항식 시간에 확실하게 찾는 [기준 단어 알고리즘](anchor-word-algorithm.md)이 있다(Arora, Ge, Moitra).[^4]
+$\theta_d$ 를 행으로 쌓은 $D\times K$ 행렬과 $\beta_k$ 를 행으로 쌓은 $K\times V$ 행렬의 곱은 문서마다 낱말이 나올 기대 비율의 행렬이다. 그래서 주제 모형은 문서와 낱말의 횟수 표를 음이 아닌 두 행렬의 곱으로 쓰는 [음이 아닌 행렬 분해](nonnegative-matrix-factorization.md)와 같은 꼴이다. 주제마다 그 주제에만 나오는 낱말이 있으면 주제를 다항식 시간에 확실하게 찾는 [기준 단어 알고리즘](anchor-word-algorithm.md)이 있다(Arora, Ge, Moitra).[^4]
 
 # 활용
 
@@ -82,11 +86,11 @@ $\theta\_d$ 를 행으로 쌓은 $D\times K$ 행렬과 $\beta\_k$ 를 행으로 
 - 집단 유전학. 개체의 유전자형을 문서로, 조상 집단을 주제로 두면 같은 모형이 개체마다 조상 집단의 비율을 추정한다. J. K. Pritchard, M. Stephens, P. Donnelly 가 만든 프로그램 STRUCTURE 의 모형이 이것이다.[^5]
 - 추천. 사용자를 문서로, 사용자가 고른 항목을 낱말로 두어 취향의 주제를 찾는다.
 
-[^1]: D. M. Blei, A. Y. Ng, M. I. Jordan, "Latent Dirichlet allocation", *Journal of Machine Learning Research* **3** (2003), 993–1022.
-[^2]: T. L. Griffiths, M. Steyvers, "Finding scientific topics", *Proceedings of the National Academy of Sciences* **101** (2004), 5228–5235.
+[^1]: D. M. Blei, A. Y. Ng, M. I. Jordan, "Latent Dirichlet allocation", *Journal of Machine Learning Research* 3 (2003), 993–1022.
+[^2]: T. L. Griffiths, M. Steyvers, "Finding scientific topics", *Proceedings of the National Academy of Sciences* 101 (2004), 5228–5235.
 [^3]: T. Hofmann, "Probabilistic latent semantic indexing", *Proceedings of the 22nd ACM SIGIR Conference* (1999), 50–57.
 [^4]: S. Arora, R. Ge, A. Moitra, "Learning topic models — going beyond SVD", *Proceedings of the 53rd IEEE Symposium on Foundations of Computer Science* (2012), 1–10.
-[^5]: J. K. Pritchard, M. Stephens, P. Donnelly, "Inference of population structure using multilocus genotype data", *Genetics* **155** (2000), 945–959.
+[^5]: J. K. Pritchard, M. Stephens, P. Donnelly, "Inference of population structure using multilocus genotype data", *Genetics* 155 (2000), 945–959.
 
 # 연관 문서
 
