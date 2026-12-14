@@ -25,10 +25,10 @@ $p$ 가 커질 때 이 시험이 몇 번에서 끝나는지를 정하려면, $1$
 홀수 소수 $p$ 에 대해 다음과 같이 둔다.
 
 $$
-g(p)=\min\lbrace g\ge 1:\mathrm{ord}\_p(g)=p-1\rbrace
+g(p)=\min\lbrace g\ge 1:\mathrm{ord_p}(g)=p-1\rbrace
 $$
 
-$\mathrm{ord}\_p$ 는 원시근 문서의 위수다. 직관 절의 $g(41)=6$ 이 예다. $p$ 가 $1000$ 이하인 홀수 소수 $167$ 개 가운데 $g(p)=2$ 인 것은 $67$ 개다.
+$\mathrm{ord_p}$ 는 원시근 문서의 위수다. 직관 절의 $g(41)=6$ 이 예다. $p$ 가 $1000$ 이하인 홀수 소수 $167$ 개 가운데 $g(p)=2$ 인 것은 $67$ 개다.
 
 더 작은 모든 소수의 값보다 큰 $g(p)$ 가 처음 나타나는 $p$ 는 다음과 같다.
 
@@ -40,15 +40,15 @@ $\mathrm{ord}\_p$ 는 원시근 문서의 위수다. 직관 절의 $g(41)=6$ 이
 
 ## 원시근의 지시함수
 
-$p-1$ 을 나누는 $d$ 마다 위수가 정확히 $d$ 인 곱셈 지표는 $\varphi(d)$ 개다. $p\nmid a$ 이면 다음이 성립한다.
+$p-1$ 을 나누는 $d$ 마다 위수가 정확히 $d$ 인 곱셈 지표는 $\varphi(d)$ 개다. $p\nmid a$ 일 때 다음 값은 $a$ 가 원시근이면 $1$, 원시근이 아니면 $0$ 이다.
 
 $$
-\frac{\varphi(p-1)}{p-1}\sum_{d\mid p-1}\frac{\mu(d)}{\varphi(d)}\sum_{\mathrm{ord}\thinspace\chi=d}\chi(a)=\begin{cases}1&a\text{ 가 원시근}\cr 0&\text{그 밖}\end{cases}
+\frac{\varphi(p-1)}{p-1}\sum_{d\mid p-1}\frac{\mu(d)}{\varphi(d)}\sum_{\mathrm{ord}\thinspace\chi=d}\chi(a)
 $$
 
 이 등식을 Vinogradov 의 지시함수 공식이라 한다. $\mu$ 는 Möbius 함수(Möbius function)다.
 
-증명의 요지. 원시근 $g$ 로 $a=g^k$ 라 쓰면 위수가 $d$ 인 지표들의 합은 $k$ 에 대한 Ramanujan 합(Ramanujan sum) $c_d(k)$ 이고, $\sum_{d\mid p-1}\mu(d)c_d(k)/\varphi(d)$ 는 [Möbius 반전](mobius-inversion.md)으로 $\gcd(k,p-1)=1$ 일 때 $(p-1)/\varphi(p-1)$, 그 밖에서 $0$ 이다. $\gcd(k,p-1)=1$ 은 $g^k$ 가 원시근이라는 조건이다.
+증명의 요지. 원시근 $g$ 로 $a=g^k$ 라 쓰면 위수가 $d$ 인 지표들의 합은 $k$ 에 대한 Ramanujan 합(Ramanujan sum) $c_d(k)$ 이다. $p-1$ 의 약수 $d$ 에 걸쳐 $\mu(d)c_d(k)/\varphi(d)$ 를 더한 값은 [Möbius 반전](mobius-inversion.md)으로 $\gcd(k,p-1)=1$ 일 때 $(p-1)/\varphi(p-1)$, 그 밖에서 $0$ 이다. $\gcd(k,p-1)=1$ 은 $g^k$ 가 원시근이라는 조건이다.
 
 ## Vinogradov 의 상한
 

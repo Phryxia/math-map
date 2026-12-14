@@ -2,13 +2,31 @@
 
 # 개요
 
-**Gross–Kohnen–Zagier 정리(Gross–Kohnen–Zagier theorem)** 는 판별식마다 하나씩 만든 [Heegner 점](heegner-points.md)들을 계수로 삼은 $q$ 급수가 무게 $3/2$ 의 [모듈러 형식](modular-forms.md)이라는 진술이다. [타원곡선](elliptic-curves.md) 위에서 판별식 $-3,-4,-7,\dots$ 마다 Heegner 점을 하나씩 만들면 점이 무한히 많이 나오는데, 이 점들 사이의 관계는 점을 하나씩 계산해서는 보이지 않는다. 정리는 이 점들이 모두 한 점의 유리수배이고, 그 배율이 무게 $3/2$ 형식의 Fourier 계수임을 보인다.
+**Gross–Kohnen–Zagier 정리(Gross–Kohnen–Zagier theorem)** 는 판별식마다 하나씩 만든 [Heegner 점](heegner-points.md)들을 계수로 삼은 $q$ 급수가 무게 $3/2$ 의 [모듈러 형식](modular-forms.md)이라는 진술이다. [타원곡선](elliptic-curves.md) 위에서 판별식 $-3$, $-4$, $-7$ 처럼 판별식마다 Heegner 점을 하나씩 만들면 점이 무한히 많이 나오는데, 이 점들 사이의 관계는 점을 하나씩 계산해서는 보이지 않는다. 정리는 이 점들이 모두 한 점의 유리수배이고, 그 배율이 무게 $3/2$ 형식의 Fourier 계수임을 보인다.
 
 # 직관
 
-$X_0(N)$ 위에는 허수이차체마다 Heegner 점이 있고 허수이차 판별식은 무한히 많다. 이 점들을 $J_0(N)$ 안의 인자류로 옮기면 $y_1,y_2,y_3,\dots$ 가 나온다. [Mordell–Weil 정리](canonical-height.md)로 $J_0(N)(\mathbb Q)$ 는 유한생성이므로 유리수 계수의 선형관계 $\sum_{m\gt 0}c_m\thinspace y_m=0$ 이 무한히 많다. 어느 $(c_m)$ 이 관계인지 하나씩 찾는 길은 끝나지 않는다.
+$X_0(N)$ 위에는 허수이차체마다 Heegner 점이 있고 허수이차 판별식은 무한히 많다. 이 점들을 $J_0(N)$ 안의 인자류로 옮기면 $y_1$, $y_2$, $y_3$ 같은 점들이 끝없이 나온다. [Mordell–Weil 정리](canonical-height.md)로 $J_0(N)(\mathbb Q)$ 는 유한생성이므로, 유리수 $c_m$ 을 골라 $c_my_m$ 들을 더한 것이 $0$ 이 되는 선형관계가 무한히 많다. 어느 계수열 $(c_m)$ 이 관계인지 하나씩 찾는 길은 끝나지 않는다.
 
-관계를 하나씩 찾는 대신 점을 계수로 삼은 급수 $\sum_m y_m q^m$ 을 본다. 이 급수가 유한차원 형식 공간 $S$ 와 $J$ 의 [텐서곱](tensor-products.md) $S\otimes J$ 에 들면 $\sum_m y_mq^m=\sum_j g_j\otimes v_j$ 로 적히고 $y_m=\sum_j a_{g_j}(m)v_j$ 가 된다. 그러면 $\sum_m c_m\thinspace y_m=0$ 은 $S$ 의 모든 $g$ 에 대해 $\sum_m c_m\thinspace a_g(m)=0$ 이라는 조건과 같고 역도 성립한다. 관계를 전부 아는 것이 급수가 어느 공간에 드는지 아는 것으로 바뀐다.
+관계를 하나씩 찾는 대신 점을 계수로 삼은 급수를 본다.
+
+$$
+\sum_m y_m q^m
+$$
+
+이 급수가 유한차원 형식 공간 $S$ 와 $J$ 의 [텐서곱](tensor-products.md) $S\otimes J$ 에 든다고 하자. 그러면 형식 $g_j\in S$ 와 $v_j\in J$ 로 급수를 $g_j\otimes v_j$ 들의 합으로 적을 수 있고, $g_j$ 의 $q^m$ 계수를 $a_{g_j}(m)$ 이라 하면 다음이 된다.
+
+$$
+y_m=\sum_j a_{g_j}(m)\thinspace v_j
+$$
+
+그러면 계수열 $(c_m)$ 이 점들의 관계라는 것은, $S$ 의 모든 $g$ 에 대해 다음이 성립한다는 조건과 같고 역도 성립한다.
+
+$$
+\sum_m c_m\thinspace a_g(m)=0
+$$
+
+관계를 전부 아는 것이 급수가 어느 공간에 드는지 아는 것으로 바뀐다.
 
 # 정의
 
@@ -20,32 +38,30 @@ $$
 J=J_0(N)(\mathbb Q)\otimes\mathbb Q
 $$
 
-라 쓴다. $J_0(N)$ 은 [모듈러 곡선](modular-curves.md) $X_0(N)$ 의 [Jacobi 다양체](jacobian-variety.md)이고, $J$ 는 그 유리점의 군을 유리수 계수로 늘린 유한차원 $\mathbb Q$ 벡터공간이다. $N=37$ 이면 $J_0(37)$ 은 계수가 $1$ 인 타원곡선 $y^2+y=x^3-x$ 와 계수가 $0$ 인 타원곡선의 곱과 동종이므로 $J$ 는 1 차원이다.
+라 쓴다. $J_0(N)$ 은 [모듈러 곡선](modular-curves.md) $X_0(N)$ 의 [Jacobi 다양체](jacobian-variety.md)이고, $J$ 는 그 유리점의 군을 유리수 계수로 늘린 유한차원 $\mathbb Q$ 벡터공간이다. $N=37$ 이면 $J_0(37)$ 은 순위가 $1$ 인 타원곡선 $y^2+y=x^3-x$ 와 순위가 $0$ 인 타원곡선의 곱과 동종이므로 $J$ 는 1 차원이다.
 
 ## Heegner 인자류
 
-$-m$ 이 허수이차 판별식이고 $4N$ 을 법으로 제곱이면 $K=\mathbb Q(\sqrt{-m})$ 이 준위 $N$ 의 Heegner 조건을 만족한다. $K$ 의 Hilbert 류체 $H$ 위에 있는 판별식 $-m$ 의 Heegner 점들을 모두 더하고 차수를 $0$ 으로 맞추려 첨점류를 뺀 뒤 자취를 취한 것이
+$-m$ 이 허수이차 판별식이고 $4N$ 을 법으로 제곱이면 $K=\mathbb Q(\sqrt{-m})$ 이 레벨 $N$ 의 Heegner 조건을 만족한다. 판별식 $-m$ 의 Heegner 점들은 $K$ 의 Hilbert 류체 위에서 정의되고, 이들을 모두 더하면 $\mathbb Q$ 위에서 정의된 인자가 된다. 그 인자에서 차수를 $0$ 으로 맞추려 같은 개수만큼 첨점 $\infty$ 를 뺀 인자의 류를 $y_m\in J$ 로 쓴다. 이것을 판별식 $-m$ 의 **Heegner 인자류(Heegner divisor class)** 라 한다.
 
-$$
-y_m=\mathrm{Tr}\_{H/\mathbb Q}\bigl(\textstyle\sum x_{\mathfrak a}-\deg\cdot\infty\bigr)\quad\in\quad J
-$$
-
-를 판별식 $-m$ 의 **Heegner 인자류(Heegner divisor class)** 라 한다. 조건을 만족하지 않는 $m$ 에는 $y_m=0$ 을 준다. $N=37$ 이면 $-3,-4,-7$ 이 모두 법 $148$ 에서 제곱이므로 $y_3,y_4,y_7$ 이 Heegner 인자류다.
+조건을 만족하지 않는 $m$ 에는 $y_m=0$ 을 준다. $N=37$ 이면 $-3$, $-4$, $-7$ 이 모두 법 $148$ 에서 제곱이므로 $y_3$, $y_4$, $y_7$ 이 Heegner 인자류다.
 
 ## Kohnen 플러스 공간
 
+무게 $3/2$, 레벨 $4N$ 의 첨점형식 가운데, $-m$ 이 $4$ 로 나눈 나머지가 $0$ 이나 $1$ 이 아닌 $m$ 에서 $q^m$ 계수가 모두 $0$ 인 것들의 공간을 **Kohnen 플러스 공간(Kohnen plus space)** 이라 하고 다음으로 쓴다.
+
 $$
-S^+\_{3/2}(\Gamma_0(4N))=\Bigl\lbrace g=\sum a(m)q^m\in S_{3/2}(\Gamma_0(4N)): a(m)\ne0\Rightarrow -m\equiv0,1\pmod 4\Bigr\rbrace
+S_{3/2}^+(\Gamma_0(4N))
 $$
 
-이 공간을 **Kohnen 플러스 공간(Kohnen plus space)** 이라 한다. 계수가 $0$ 이 아닐 수 있는 $m$ 은 $3,4,7,8,11,\dots$ 이다. 계수가 살아남는 $m$ 의 조건이 Heegner 인자류가 $0$ 이 아닐 수 있는 $m$ 의 조건과 맞는다. [Hecke 작용소](hecke-operators.md)가 $y_m$ 들을 섞는 방식도 [Shimura 대응](shimura-correspondence.md)이 무게 $3/2$ 쪽에 주는 Hecke 작용과 맞는다.
+계수가 $0$ 이 아닐 수 있는 $m$ 은 $4$ 로 나눈 나머지가 $0$ 이나 $3$ 인 수, 곧 $3$, $4$, $7$, $8$, $11$ 같은 수다. 계수가 살아남는 $m$ 의 조건이 Heegner 인자류가 $0$ 이 아닐 수 있는 $m$ 의 조건과 맞는다. [Hecke 작용소](hecke-operators.md)가 $y_m$ 들을 섞는 방식도 [Shimura 대응](shimura-correspondence.md)이 무게 $3/2$ 쪽에 주는 Hecke 작용과 맞는다.
 
 ## 정리
 
 Gross–Kohnen–Zagier 정리는 다음 진술이다[^1]. 원래 증명은 Heegner 점들의 높이 짝을 Rankin 적분으로 계산하고, Borcherds 는 [Borcherds 곱](borcherds-products.md)이 만드는 인자로 다시 증명했다[^2].
 
 $$
-\sum_{m\gt 0}y_m\thinspace q^m\quad\in\quad S^+\_{3/2}(\Gamma_0(4N))\otimes J
+\sum_{m\gt 0}y_m\thinspace q^m\quad\in\quad S_{3/2}^+(\Gamma_0(4N))\otimes J
 $$
 
 $N=37$ 처럼 $J$ 가 1 차원이면 모든 $y_m$ 이 한 직선 위에 있는 것은 자명하고, 정리의 내용은 그 배율들이 무게 $3/2$ 형식 하나의 계수라는 것이다.
@@ -54,13 +70,13 @@ $N=37$ 처럼 $J$ 가 1 차원이면 모든 $y_m$ 이 한 직선 위에 있는 �
 
 ## 신형식 성분의 1차원성
 
-무게 $2$ 준위 $N$ 의 신형식 $f$ 가 자르는 $J$ 의 성분을 $J_f$, $y_m$ 의 그 성분을 $y_{m,f}$ 라 하면 $y_f\in J_f$ 와 유리수열 $a(m)$ 이 있어
+무게 $2$ 레벨 $N$ 의 신형식 $f$ 가 자르는 $J$ 의 성분을 $J_f$, $y_m$ 의 그 성분을 $y_{m,f}$ 라 하면 $y_f\in J_f$ 와 유리수열 $a(m)$ 이 있어
 
 $$
 y_{m,f}=a(m)\thinspace y_f
 $$
 
-이고 $\sum_m a(m)q^m$ 은 Shimura 대응이 $f$ 에 짝지은 무게 $3/2$ 의 고유형식이다. 정리의 진술에서 $J$ 를 $J_f$ 로 바꾸면 우변의 형식 공간이 1차원이므로 이 꼴이 나온다.
+이고, $a(m)$ 을 계수로 하는 급수는 Shimura 대응이 $f$ 에 짝지은 무게 $3/2$ 의 고유형식이다. 정리의 진술에서 $J$ 를 $J_f$ 로 바꾸면 우변의 형식 공간이 1차원이므로 이 꼴이 나온다.
 
 ## 함수방정식의 부호
 
@@ -74,9 +90,9 @@ $$
 \mathrm{div}(\Psi_F)=\sum_{m\gt 0}c(-m)\thinspace Z(m)
 $$
 
-인 모듈러 형식 $\Psi_F$ 를 만든다. $\Psi_F$ 가 모듈러 형식이므로 이 인자는 $J_0(N)$ 에서 $0$ 이 되고, 따라서 $\sum_m c(-m)y_m=0$ 이다.
+인 모듈러 형식 $\Psi_F$ 를 만든다. $\Psi_F$ 가 모듈러 형식이므로 이 인자는 $J_0(N)$ 에서 $0$ 이 되고, 따라서 $c(-m)y_m$ 들의 합이 $0$ 이다.
 
-그런 $F$ 가 있을 조건은 [Serre 쌍대성](serre-duality.md)이 주는 유한 개의 선형 조건, 곧 무게 $3/2$ 의 모든 첨점형식 $g$ 에 대해 $\sum_m c(-m)a_g(m)=0$ 이다. 직관 절의 동치로 이것이 정리다.
+그런 $F$ 가 있을 조건은 [Serre 쌍대성](serre-duality.md)이 주는 유한 개의 선형 조건이다. 무게 $3/2$ 의 모든 첨점형식 $g$ 에 대해 $c(-m)a_g(m)$ 들의 합이 $0$ 이어야 한다. 직관 절의 동치로 이것이 정리다.
 
 ## 원래 증명
 
@@ -104,7 +120,7 @@ Heegner 점을 고차원 순환류로 바꾼 같은 모양의 진술이 뒤따�
 
 ## Borcherds 곱의 존재 판정
 
-증명을 거꾸로 읽으면 어떤 Heegner 인자 조합 $\sum c_mZ(m)$ 이 모듈러 형식의 인자인지를 무게 $3/2$ 첨점형식과의 짝 조건으로 판정할 수 있다. 기하 문제가 유한 개의 선형 조건이 된다.
+증명을 거꾸로 읽으면, Heegner 인자 $Z(m)$ 들을 정수 배 해서 더한 조합이 모듈러 형식의 인자인지를 무게 $3/2$ 첨점형식과의 짝 조건으로 판정할 수 있다. 기하 문제가 유한 개의 선형 조건이 된다.
 
 [^1]: B. Gross, W. Kohnen, D. Zagier, *Heegner points and derivatives of L-series. II*, Math. Ann. **278** (1987), 497–562. 무게 3/2 쪽의 배경은 W. Kohnen, *Newforms of half-integral weight*, J. Reine Angew. Math. **333** (1982), 32–72.
 [^2]: R. Borcherds, *The Gross–Kohnen–Zagier theorem in terms of Borcherds products*, Math. Z. **228** (1998), 27–29.

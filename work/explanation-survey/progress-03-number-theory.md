@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (251/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 252 least-quadratic-nonresidue.
+상태: 진행 중 (261/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 262 mv-cycles.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -264,5 +264,15 @@
 | waring-problem | 1001 이 1000+1 인데 여섯 개라고 한 오류를 999=729+216+27+27(세 개 이하 불가, node 확인)로 바꾸고, 긴 합 표기와 qquad 를 말로 풀었으며 주호, 소호를 주 호, 부 호로 맞췄다 |
 | weil-character-sum-bound | `\_` 와 \char35 를 고치고 가법 지표 합을 블록으로, Kloosterman 합을 말로 옮겼으며 정리 머리의 굵은 글씨를 뺐다 |
 | burgess-bound | Pólya–Vinogradov 상한을 약 14800 에서 √p log p 값 약 13800 으로 고치고(구간 합 64 는 node 로 재확인), `\_` 와 공백으로 시작하는 줄, 한 줄 합을 고쳤다 |
+| least-quadratic-nonresidue | `\_` 첨자와 인라인 Legendre 분수를 (a/p) 꼴로, 긴 잉여 목록과 한 줄 합을 말로 고쳤다. 법 23 잉여와 Burgess 지수 0.152 는 그대로 맞다 |
+| least-primitive-root | `\_` 첨자를 고치고 지시함수 공식의 cases 안 \text 를 문장으로 빼냈으며, 한 줄 Möbius 합을 말로 옮겼다 |
+| weil-representation | `\_` 와 `\|\_` 첨자, qquad 로 이은 블록 셋을 쪼개고, 인라인 theta 합과 긴 등식, 네 제곱수 공식을 블록으로 옮겼다 |
+| borcherds-products | 주요부 q⁻³ 형식의 곱이 j 가 아니라 j 의 세제곱근이라는 오류를 고치고(계수 1, 248, 4124 를 node 로 확인), Ψ 정의를 Borcherds 정리 13.3 의 관계식으로 바꾸었으며, 적분 측도의 v 와 대칭공간 점 v 가 겹치던 것을 x, y 로 나눴다 |
+| gross-kohnen-zagier | `\_` 와 \text, 정의 블록 안 조건을 말로 풀고 한 줄 합을 블록으로 옮겼으며, 법 148 제곱 판정은 node 로 확인했다. 계수(rank)를 순위로, 준위를 레벨로 맞췄다 |
+| shimura-correspondence | r₃ 값을 표로 옮기고(node 확인), qquad 와 \text 가 든 블록을 문장과 블록으로 쪼갰으며 `\_` 첨자와 합동수 문제의 계수를 순위로 고쳤다 |
+| siegel-weil | \char35 를 개수 정의로, \text 와 qquad 블록을 문장으로 풀고, r₈ 값을 표로 옮겼다(r₄, r₈, 법 5 해 개수는 node 확인). 활용 목록의 굵은 글씨를 뺐다 |
+| mass-formula | `\_` 첨자와 긴 인라인 이중잉여류, Bernoulli–zeta 관계, 부호 질량 공식을 블록이나 말로 옮겼다. n=8, 24, 32 의 질량은 node 로 다시 계산해 맞았다 |
+| niemeier-lattices | \text 블록을 표로, `\|` 를 \vert 로 바꾸고 Venkov 논증의 한 줄 합을 말로 풀었다. 표 밖의 근계 개수 16 을 17 로 고쳤다 |
+| umbral-moonshine | 타원 종수 계수 목록을 표로, `\_` 첨자를 명령 안으로 옮기고, Jacobi 형식의 지표(index)를 지수로 고쳤다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 41회차에 geometric-langlands 부터 deuring-correspondence 까지 10개를 고쳤다. 42회차에 selmer-tate-shafarevich 부터 kolyvagin-systems 까지 10개를 고쳤다. 43회차에 merel-theorem 부터 p-adic-multiple-zeta-values 까지 10개를 고쳤다. 44회차에 theta-series 부터 s-unit-equation 까지 10개를 고쳤다. 45회차에 schanuel-conjecture 부터 vogan-packets 까지 10개를 고쳤다. 46회차에 arthur-parameters 부터 burgess-bound 까지 10개를 고쳤다. 다음 문서: 위상순 252 least-quadratic-nonresidue.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 41회차에 geometric-langlands 부터 deuring-correspondence 까지 10개를 고쳤다. 42회차에 selmer-tate-shafarevich 부터 kolyvagin-systems 까지 10개를 고쳤다. 43회차에 merel-theorem 부터 p-adic-multiple-zeta-values 까지 10개를 고쳤다. 44회차에 theta-series 부터 s-unit-equation 까지 10개를 고쳤다. 45회차에 schanuel-conjecture 부터 vogan-packets 까지 10개를 고쳤다. 46회차에 arthur-parameters 부터 burgess-bound 까지 10개를 고쳤다. 47회차에 least-quadratic-nonresidue 부터 umbral-moonshine 까지 10개를 고쳤다. 다음 문서: 위상순 262 mv-cycles.
