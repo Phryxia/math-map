@@ -6,7 +6,7 @@
 
 # 직관
 
-[BSD 추측](birch-swinnerton-dyer.md)(Birch–Swinnerton-Dyer)의 선행계수 등식은 좌변에 $L$ 함수의 $r$ 계 도함수를, 우변에 [Néron–Tate 높이](canonical-height.md)로 만든 조절자 $\mathrm{Reg}\_E=\det(\langle P_i,P_j\rangle)$ 를 놓는다. [p 진 L 함수](p-adic-l-function.md) $L_p(E,s)$ 로 같은 등식을 쓰려고 하면 좌변은 $\mathbb Q_p$ 의 원소이고 우변은 실수라 두 값을 같다고 놓을 자리가 없다. $x$ 좌표를 기약분수 $a/b$ 로 쓴 $h(P)=\log\max(\vert a\vert,\vert b\vert)$ 의 로그는 실수이고 $\mathbb Q_p$ 의 원소가 아니다. 로그를 떼고 $\max(\vert a\vert,\vert b\vert)$ 를 $\mathbb Q_p$ 의 원소로 보아도 $4^{-n}h(2^nP)$ 에서 $4^{-n}$ 은 $p\ne 2$ 일 때 $p$ 진 절댓값이 $1$ 이라 항이 작아지지 않아 Tate 의 극한이 수렴하지 않는다.
+[BSD 추측](birch-swinnerton-dyer.md)(Birch–Swinnerton-Dyer)의 선행계수 등식은 좌변에 $L$ 함수의 $r$ 계 도함수를, 우변에 [Néron–Tate 높이](canonical-height.md)로 만든 조절자 $\mathrm{Reg_E}$ 를 놓는다. 조절자는 Mordell–Weil 군의 생성원 $P_1,\dots,P_r$ 끼리의 높이쌍 $\langle P_i,P_j\rangle$ 을 늘어놓은 행렬의 행렬식이다. [p 진 L 함수](p-adic-l-function.md) $L_p(E,s)$ 로 같은 등식을 쓰려고 하면 좌변은 $\mathbb Q_p$ 의 원소이고 우변은 실수라 두 값을 같다고 놓을 자리가 없다. $x$ 좌표를 기약분수 $a/b$ 로 쓴 $h(P)=\log\max(\vert a\vert,\vert b\vert)$ 의 로그는 실수이고 $\mathbb Q_p$ 의 원소가 아니다. 로그를 떼고 $\max(\vert a\vert,\vert b\vert)$ 를 $\mathbb Q_p$ 의 원소로 보아도 $4^{-n}h(2^nP)$ 에서 $4^{-n}$ 은 $p\ne 2$ 일 때 $p$ 진 절댓값이 $1$ 이라 항이 작아지지 않아 Tate 의 극한이 수렴하지 않는다.
 
 막힌 것은 실수 로그와 그 극한이므로, 극한 대신 정준 높이의 국소 분해 $\hat h(P)=\sum_v\lambda_v(P)$ 를 쓴다. $p$ 를 나누지 않는 유한 자리에서 $\lambda_v(P)$ 는 환원의 성분에서 읽는 유리수에 잉여체 크기의 로그 $\log q_v$ 를 곱한 값이고, 이것을 $p$ 진 로그 $\log_p q_v$ 로 바꾸면 그 항이 $\mathbb Q_p$ 에 온다.
 
@@ -16,29 +16,43 @@
 
 ## Iwasawa 로그
 
-$$
-\log_p(1+x)=\sum_{n\ge1}\frac{(-1)^{n-1}x^n}{n}\qquad(x\in p\mathbb Z_p)
-$$
-
-이 급수는 $x\in p\mathbb Z_p$ 에서 수렴한다. $u\in\mathbb Z_p^\ast$ 에는 $u^{p-1}\in 1+p\mathbb Z_p$ 를 써서 $\log_p u=\frac{1}{p-1}\log_p(u^{p-1})$ 로, $\mathbb Q_p^\ast$ 에는 $\log_p p=0$ 으로 확장한다. 이 확장이 **Iwasawa 로그(Iwasawa logarithm)** 다. $p=3$ 이면 다음이 성립한다.
+$x\in p\mathbb Z_p$ 에서 로그를 실수 때와 같은 급수로 정의한다.
 
 $$
-\log_3 4=\log_3(1+3)=3-\tfrac 92+9-\tfrac{81}4+\cdots\equiv 3\pmod 9
+\log_p(1+x)=\sum_{n\ge1}\frac{(-1)^{n-1}x^n}{n}
 $$
+
+이 급수는 $x\in p\mathbb Z_p$ 에서 수렴한다. 단위 $u\in\mathbb Z_p^\ast$ 는 $u^{p-1}\in 1+p\mathbb Z_p$ 이므로 $u^{p-1}$ 의 로그를 $p-1$ 로 나눈 값을 $\log_p u$ 로 둔다.
+
+$$
+\log_p u=\frac{1}{p-1}\log_p\bigl(u^{p-1}\bigr)
+$$
+
+$\mathbb Q_p^\ast$ 의 원소는 $p$ 의 거듭제곱과 단위의 곱이므로 $\log_p p=0$ 으로 두면 전체로 확장된다. 이 확장이 **Iwasawa 로그(Iwasawa logarithm)** 다. $p=3$ 이면 다음이 성립한다.
+
+$$
+\begin{aligned}
+\log_3 4&=\log_3(1+3)\cr
+&=3-\tfrac 92+9-\tfrac{81}4+\cdots\cr
+&\equiv 3\pmod 9
+\end{aligned}
+$$
+
+$n$ 번째 항은 $3^n$ 을 $n$ 으로 나눈 값이다. $n\ge2$ 이면 분자에 든 $3$ 의 개수 $n$ 이 분모 $n$ 에 든 $3$ 의 개수보다 $2$ 이상 많으므로, 둘째 항부터는 모두 $9$ 의 배수다.
 
 그리고 $(-1)^2=1$ 이므로 $\log_3(-1)=\tfrac12\log_3 1=0$ 이다.
 
-높이쌍은 이데일 유군(idele class group) $\mathbb Q^\ast\_{\mathbb A}/\mathbb Q^\ast$ 에서 $\mathbb Q_p$ 로 가는 연속 준동형 $\ell$ 하나를 자료로 받는다. $\mathbb Q$ 위에서 이런 준동형은 상수배를 빼면 하나이고, 순환체의 Galois 군을 거쳐 $\log_p$ 로 가는 것이 그것이다.
+유리수의 이델 군을 $\mathbb A_{\mathbb Q}^\ast$ 로 쓴다. 높이쌍은 이델 유군(idele class group) $\mathbb A_{\mathbb Q}^\ast/\mathbb Q^\ast$ 에서 $\mathbb Q_p$ 로 가는 연속 준동형 $\ell$ 하나를 자료로 받는다. $\mathbb Q$ 위에서 이런 준동형은 상수배를 빼면 하나이고, 순환체의 Galois 군을 거쳐 $\log_p$ 로 가는 것이 그것이다.
 
 ## 국소 높이
 
 $C$ 가 $\mathbb Q$ 위의 종수 $g$ 인 곡선이고 $p$ 에서 좋은 환원을 갖는다. $D_1,D_2$ 는 지지가 서로소인 차수 $0$ 인자다. 자리마다 다음을 둔다.
 
 - $v\nmid p$ 인 유한 자리: $h_v(D_1,D_2)=i_v(D_1,D_2)\log_p q_v$ 다. $i_v$ 는 $v$ 에서의 모델 위에서 두 인자가 갖는 교차수(intersection number)이고 $q_v$ 는 잉여체의 크기다.
-- $v=p$: 잔차가 $\mathrm{Res}\thinspace\omega\_{D_1}=D_1$ 이고 de Rham 클래스가 정해진 부분공간 $W$ 에 놓이는 3종 미분형식(differential of the third kind) $\omega\_{D_1}$ 을 잡아 $h_p(D_1,D_2)=\int_{D_2}\omega\_{D_1}$ 로 둔다. 적분은 Coleman 적분이고 $D_2=\sum_i n_i(Q_i)$ 에 대해 $\int_{D_2}=\sum_i n_i\int^{Q_i}$ 다.
+- $v=p$: 잔차를 모은 인자가 $D_1$ 이고 de Rham 클래스가 정해진 부분공간 $W$ 에 놓이는 3종 미분형식(differential of the third kind) $\omega$ 를 잡는다. $D_2$ 를 점들의 정수 계수 합으로 쓰고, 각 점까지 $\omega$ 를 Coleman 적분해 그 계수를 곱해 더한 값을 $h_p(D_1,D_2)$ 로 둔다.
 - 아르키메데스 자리: 항이 없다.
 
-$W$ 는 $H^1\_{\mathrm{dR}}(C)$ 에서 정칙 형식의 공간에 대한 상보 부분공간이고, 이 선택이 높이쌍을 결정한다. 좋은 순서 환원(good ordinary reduction)에서는 Frobenius 의 [고윳값](eigenvalues.md)이 $p$ 진 단위인 부분공간, 곧 **단위근 부분공간(unit root subspace)** 으로 잡는다.
+$W$ 는 $H_{\mathrm{dR}}^1(C)$ 에서 정칙 형식의 공간에 대한 상보 부분공간이고, 이 선택이 높이쌍을 결정한다. 좋은 순서 환원(good ordinary reduction)에서는 Frobenius 의 [고윳값](eigenvalues.md)이 $p$ 진 단위인 부분공간, 곧 **단위근 부분공간(unit root subspace)** 으로 잡는다.
 
 ## 전역 높이쌍과 p 진 조절자
 
@@ -53,10 +67,10 @@ $y^2=x^3-2$ 의 점 $P=(3,5)$ 에서 $2P=(129/100,\thinspace -383/1000)$ 이다.
 타원곡선에서 $h_p(P)=\langle P,P\rangle_p$ 를 점 $P$ 의 **p 진 높이** 라 하고, 생성원 $P_1,\dots,P_r$ 에 대해
 
 $$
-R_p(E)=\det\bigl(\langle P_i,P_j\rangle_p\bigr)\_{1\le i,j\le r}
+R_p(E)=\det M
 $$
 
-을 **$p$ 진 조절자(p-adic regulator)** 라 한다.[^1]
+을 **$p$ 진 조절자(p-adic regulator)** 라 한다. 여기서 $M$ 은 $i$ 행 $j$ 열 성분이 $\langle P_i,P_j\rangle_p$ 인 $r\times r$ 행렬이다.[^1]
 
 # 성질
 
@@ -68,7 +82,7 @@ $\langle\cdot,\cdot\rangle_p$ 는 쌍선형이고 $h_p(nP)=n^2h_p(P)$ 다.
 
 ## 아르키메데스 항의 소멸
 
-$\mathbb R\_{\gt 0}$ 은 연결이고 나눌 수 있는 군이며 $\mathbb Q_p$ 는 완전 비연결이므로 $\mathbb R^\ast\to\mathbb Q_p$ 인 연속 준동형은 자명하다. 그래서 $p$ 진 높이에는 실주기 $\Omega_E$ 에 대응하는 인자가 없다. 그 자리에는 Frobenius 고윳값으로 적는 $p$ 진 Euler 인자가 온다.
+양의 실수의 곱셈군은 연결이고 나눌 수 있는 군이며 $\mathbb Q_p$ 는 완전 비연결이므로 $\mathbb R^\ast\to\mathbb Q_p$ 인 연속 준동형은 자명하다. 그래서 $p$ 진 높이에는 실주기 $\Omega_E$ 에 대응하는 인자가 없다. 그 자리에는 Frobenius 고윳값으로 적는 $p$ 진 Euler 인자가 온다.
 
 ## Schneider 의 비퇴화 추측
 

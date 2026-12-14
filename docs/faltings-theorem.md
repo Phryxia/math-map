@@ -32,25 +32,25 @@ Faltings 정리는 $K$ 가 수체이고 $C$ 가 $K$ 위의 매끄러운 사영 �
 
 ## Faltings 높이
 
-$A$ 를 수체 $K$ 위의 $g$ 차원 아벨 다양체, $\mathcal A\to\mathrm{Spec}\thinspace O_K$ 를 그 [Néron 모델](neron-models.md), $e$ 를 영 절단이라 한다. 상대 [미분형식](differential-forms.md)의 최고차 외부거듭제곱을 영 절단으로 당긴
+$A$ 를 수체 $K$ 위의 $g$ 차원 아벨 다양체, $\mathcal A\to\mathrm{Spec}\thinspace O_K$ 를 그 [Néron 모델](neron-models.md), $e$ 를 영 절단이라 한다. 상대 [미분형식](differential-forms.md)의 최고차 외부거듭제곱을 영 절단으로 당긴 것은 $O_K$ 위 계수 $1$ [사영가군](projective-modules.md)이다.
 
 $$
-\omega\_{\mathcal A}=e^\ast\Omega^g\_{\mathcal A/O_K}
+\omega_{\mathcal A}=e^\ast\Omega_{\mathcal A/O_K}^g
 $$
 
-는 $O_K$ 위 계수 $1$ [사영가군](projective-modules.md)이다. 각 복소 매장 $\sigma$ 에서
+각 복소 매장 $\sigma$ 에서 $\omega_{\mathcal A}$ 의 원소 $\alpha$ 에 다음 크기를 준다.
 
 $$
-\Vert\alpha\Vert\_\sigma^2=\frac{i^{g^2}}{2^g}\int\_{A\_\sigma(\mathbb C)}\alpha\wedge\bar\alpha
+\Vert\alpha\Vert_\sigma^2=\frac{i^{g^2}}{2^g}\int_{A_\sigma(\mathbb C)}\alpha\wedge\bar\alpha
 $$
 
-로 계량을 주면 $\omega\_{\mathcal A}$ 가 계량 선다발이 되고, [Arakelov 기하](arakelov-geometry.md)의 산술 차수 $\widehat{\deg}$ 를 체의 차수로 나눈
+이 계량으로 $\omega_{\mathcal A}$ 가 계량 선다발이 되고, [Arakelov 기하](arakelov-geometry.md)의 산술 차수 $\widehat{\deg}$ 를 체의 차수로 나눈 값을 **Faltings 높이(Faltings height)** 라 한다.
 
 $$
-h_F(A)=\frac{1}{\lbrack K:\mathbb Q\rbrack}\widehat{\deg}\thinspace\omega\_{\mathcal A}
+h_F(A)=\frac{1}{\lbrack K:\mathbb Q\rbrack}\widehat{\deg}\thinspace\omega_{\mathcal A}
 $$
 
-를 **Faltings 높이(Faltings height)** 라 한다. 체를 확대해도 값이 바뀌지 않는다.
+$A$ 가 모든 소수에서 반안정 환원을 가지면 체를 확대해도 값이 바뀌지 않는다.
 
 ## Shafarevich 추측
 
@@ -70,13 +70,12 @@ $C$ 를 $S$ 밖에서 좋은 환원을 갖는 종수 $g\ge 2$ 곡선이라 한�
 
 ## 동종사상 정리
 
-Faltings 의 동종사상 정리(isogeny theorem)는 다음과 같다. $K$ 가 수체이고 $\ell$ 이 소수이면
+Faltings 의 동종사상 정리(isogeny theorem)는 다음과 같다. $K$ 가 수체이고 $\ell$ 이 소수이면, $K$ 위의 아벨 다양체 $A$, $B$ 에 대해 다음 사상이 동형이다. $T_\ell A$ 는 $A$ 의 $\ell$ 진 Tate 가군이다.
 
 $$
-\mathrm{Hom}(A,B)\otimes\mathbb Z\_\ell\longrightarrow\mathrm{Hom}\_{G_K}(T\_\ell A,T\_\ell B)
+\mathrm{Hom}(A,B)\otimes\mathbb Z_\ell\longrightarrow\mathrm{Hom_{G_K}}(T_\ell A,T_\ell B)
 $$
 
-가 동형이다.
 
 아벨 다양체 사이의 사상이 Tate 가군 위 [Galois 표현](galois-representations.md)의 사상으로 모두 나온다는 진술이고, [유한체](finite-fields.md) 위의 판본이 Tate 의 정리다. Faltings 가 Shafarevich 추측과 같은 논증으로 증명했다.
 
@@ -86,7 +85,7 @@ $$
 
 첫째, 동종사상 $A\to B$ 에서 $h_F(A)$ 와 $h_F(B)$ 의 차가 차수와 $K$ 로 유계다. 한 동종사상류 안에서 Faltings 높이가 갖는 값이 유한 개다.
 
-둘째, $K$, $g$, $B$ 를 고정하면 $h_F(A)\le B$ 인 $K$ 위 $g$ 차원 주편극 아벨 다양체의 동형류가 유한 개다. 편극 아벨 다양체의 모듈라이 공간([Siegel 모듈라이 다양체](siegel-modular-variety.md))에서 Faltings 높이가 표준 선다발의 높이와 유계 차이로 일치하고, 높이가 유계인 대수점이 유한 개라는 Northcott 성질이 결론을 준다.
+둘째, $K$, $g$ 와 상수 $c$ 를 고정하면 $h_F(A)\le c$ 인 $K$ 위 $g$ 차원 주편극 아벨 다양체의 동형류가 유한 개다. 편극 아벨 다양체의 모듈라이 공간([Siegel 모듈라이 다양체](siegel-modular-variety.md))에서 Faltings 높이가 표준 선다발의 높이와 유계 차이로 일치하고, 높이가 유계인 대수점이 유한 개라는 Northcott 성질이 결론을 준다.
 
 두 단계를 합치면 동종사상류 하나에 든 동형류가 유한 개이고, Tate 가군의 반단순성과 유한 평탄 군스킴의 분류로 동종사상류 자체가 유한 개임이 나온다. 여기서 Shafarevich 추측과 동종사상 정리가 함께 따라온다.
 
@@ -102,7 +101,7 @@ Vojta 가 1991 년에 [Diophantine 근사](diophantine-approximation.md)의 방�
 
 # 활용
 
-- $n\ge 4$ 에서 $x^n+y^n=z^n$ 이 정의하는 사영 곡선은 종수가 $(n-1)(n-2)/2\ge 3$ 이므로 유리점이 유한 개다. 지수마다 원시해가 유한 개라는 결론을 Wiles 의 증명보다 먼저 준다.
+- $n\ge 4$ 에서 $x^n+y^n=z^n$ 이 정의하는 사영 곡선은 종수가 $(n-1)(n-2)$ 의 절반이라 $3$ 이상이므로 유리점이 유한 개다. 지수마다 원시해가 유한 개라는 결론을 Wiles 의 증명보다 먼저 준다.
 - 종수가 $2$ 이상인 [모듈러 곡선](modular-curves.md) $X_0(N)$ 의 유리점이 유한 개다. 유리수 위 타원곡선의 비틀림점과 동종사상을 분류하는 논증이 이 유한성을 쓴다.
 - [Chabauty 방법](chabauty-method.md)은 계수가 종수보다 작을 때 유리점을 $p$ 진 적분의 영점으로 세고, [Mordell–Weil 시브](mordell-weil-sieve.md)는 남은 후보를 거른다. 두 방법은 목록이 완결임을 보이는 데 쓰이고, 유한성 자체는 이 정리가 준다.
 - [Mordell–Lang 추측](mordell-lang.md)은 아벨 다양체의 부분다양체와 유한생성 부분군의 교집합을 아벨 부분다양체의 잉여류 유한 개로 적는다. 종수 $2$ 이상 곡선을 Jacobi 다양체에 넣고 부분군을 Mordell–Weil 군으로 잡은 것이 이 정리다.

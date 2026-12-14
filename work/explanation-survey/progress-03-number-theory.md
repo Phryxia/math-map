@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (211/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 212 merel-theorem.
+상태: 진행 중 (221/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 222 theta-series.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -224,5 +224,15 @@
 | iwasawa-main-conjecture | 전부 다시 썼다. Λ, char, μ, λ 를 블록으로 나누고 순환 단수와 지수 공식의 비를 바로잡았다 |
 | kolyvagin-logachev | Selmer 직관 문장을 바로잡고, 지표를 지수로 고쳤으며, 역방향이 일반적으로 증명되지 않았음과 Skinner–Urban 의 판본을 적었다 |
 | kolyvagin-systems | 전부 다시 썼다. 깨진 아래첨자와 qquad 를 고치고, Greenberg–Wiles 와 시소 보조정리를 블록으로 나눴으며, E[p] 의 핵심계수 표를 국소 Euler 표수로 설명했다 |
+| merel-theorem | B(d) 를 비틀림군 위수로 정의하고, winding 원소와 형식적 몰입을 풀어 썼으며, Serre 일양성 서술을 곡선과 무관한 상수로 바로잡았다 |
+| serre-conjecture | 전부 다시 썼다. p 와 ℓ 표기를 통일하고, 무게 공식에 a=b=0 이면 k=p 인 예외를 넣었으며, Fontaine–Mazur 주장에 조건을 붙였다 |
+| fermats-last-theorem | 지수 축소 논증을 바로잡고(홀수 소인수가 없으면 4 의 배수), 도체와 모듈러성 정의를 말로 풀었으며, 깨진 아래첨자를 고쳤다 |
+| chabauty-method | V 정의와 Coleman 적분을 블록으로 옮기고 인라인 적분을 말로 바꿨으며, Coleman 상한의 원소 개수 표기를 고쳤다 |
+| coleman-integration | 전부 다시 썼다. 급수와 원시함수를 aligned 블록으로 나누고, 네 성질을 말과 블록으로 정리했으며, 이차 Chabauty 의 s 를 정의했다 |
+| faltings-theorem | Faltings 높이 정의를 다시 쓰고 반안정 환원 조건을 넣었으며, 동종사상 정리의 Hom 표기와 높이 상한 기호 충돌을 고쳤다 |
+| mordell-weil-sieve | ι 블록을 aligned 로 나누고, 같은 잉여류의 두 점이 같은 원판에 놓이는 이유를 적었으며, 원소 개수 표기와 레벨 표기를 고쳤다 |
+| p-adic-height | Iwasawa 로그 확장을 블록으로 나누고 log_3 4 의 법 9 계산 근거를 적었으며, 조절자 행렬과 3종 미분형식 적분을 말로 풀었다 |
+| chabauty-kim | 전부 다시 썼다. 깨진 아래첨자를 모두 고치고 절단을 K_n 으로 적었으며, 차원 정리 증명의 소멸 함수 서술을 바로잡았다 |
+| p-adic-multiple-zeta-values | 개요의 인라인 급수를 말로 바꾸고, 셔플 관계의 계수 4 와 2 가 나오는 단어를 적었다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 41회차에 geometric-langlands 부터 deuring-correspondence 까지 10개를 고쳤다. 42회차에 selmer-tate-shafarevich 부터 kolyvagin-systems 까지 10개를 고쳤다. 다음 문서: 위상순 212 merel-theorem.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 41회차에 geometric-langlands 부터 deuring-correspondence 까지 10개를 고쳤다. 42회차에 selmer-tate-shafarevich 부터 kolyvagin-systems 까지 10개를 고쳤다. 43회차에 merel-theorem 부터 p-adic-multiple-zeta-values 까지 10개를 고쳤다. 다음 문서: 위상순 222 theta-series.
