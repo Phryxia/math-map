@@ -75,7 +75,7 @@ $$
 s(1,k)=\frac{(k-1)(k-2)}{12k}
 $$
 
-$s(1,3)=1/18$ 이다. 모든 $h$, $k$ 에서 $6k\thinspace s(h,k)$ 는 정수다. $s(2,7)$ 에서는 $42\cdot\frac1{14}=3$ 이다.
+$s(1,3)=1/18$ 이다. 모든 $h$, $k$ 에서 $6k\thinspace s(h,k)$ 는 정수다. $s(2,7)$ 에서는 $42\cdot(1/14)=3$ 이다.
 
 ## 여접 합
 
@@ -89,8 +89,13 @@ $k=3$, $h=1$ 이면 $\cot(\pi/3)=1/\sqrt3$, $\cot(2\pi/3)=-1/\sqrt3$ 이라 합�
 
 # 활용
 
-- [Dedekind eta 함수](dedekind-eta-function.md)의 일반 변환식. $c\gt 0$ 인 $\gamma$ 에서 곱해지는 단위근이 $\exp(\pi i((a+d)/12c-s(d,c)))$ 다.
-- 분할수의 Rademacher 급수. $p(n)$ 을 정확히 주는 급수의 계수가 $\omega\_{h,k}=e^{\pi is(h,k)}$ 를 단 지수합 $A\_k(n)=\sum\_h\omega\_{h,k}e^{-2\pi inh/k}$ 이고, 이 합은 [Kloosterman 합](kloosterman-sums.md)과 같은 꼴이다.
+- [Dedekind eta 함수](dedekind-eta-function.md)의 일반 변환식. $c\gt 0$ 인 $\gamma$ 에서 곱해지는 단위근은 $\pi i$ 에 $(a+d)/(12c)$ 와 $s(d,c)$ 의 차를 곱한 수의 지수함수 값이다.
+- 분할수의 Rademacher 급수. $p(n)$ 을 정확히 주는 급수의 계수가 $\omega_{h,k}=e^{\pi is(h,k)}$ 를 단 지수합 $A_k(n)$ 이고, 이 합은 [Kloosterman 합](kloosterman-sums.md)과 같은 꼴이다. 합은 $k$ 와 서로소인 $h$ 를 법 $k$ 로 지난다.
+
+$$
+A_k(n)=\sum_{h}\omega_{h,k}\thinspace e^{-2\pi inh/k}
+$$
+
 - [렌즈 공간](lens-spaces.md)과 [Hirzebruch 부호수 정리](hirzebruch-signature-theorem.md). 렌즈 공간 $L(k,h)$ 의 부호수 결손(signature defect)과 eta 불변량(eta invariant)이 $s(h,k)$ 로 적힌다.
 - 격자점 세기. 직각삼각형 안의 격자점 개수와 격자 사면체의 [Ehrhart 다항식](ehrhart-polynomial.md) 계수에 Dedekind 합이 나타난다.
 
