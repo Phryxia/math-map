@@ -41,10 +41,16 @@ $v(S\cup\lbrace i\rbrace)-v(S)$ 는 $i$ 가 연합 $S$ 에 들어갈 때 늘린 
 
 ## 핵
 
-배분 $x\in\mathbb R^n$ 이 다음 두 조건을 만족하면 $x$ 가 게임의 **핵(core)** 에 속한다고 한다.
+배분 $x\in\mathbb R^n$ 이 다음 두 조건을 만족하면 $x$ 가 게임의 **핵(core)** 에 속한다고 한다. 첫 조건은 전체의 몫을 남김없이 나눈다는 것이다.
 
 $$
-\sum_{i\in N}x_i=v(N),\qquad \sum_{i\in S}x_i\ge v(S)\quad(S\subseteq N)
+\sum_{i\in N}x_i=v(N)
+$$
+
+둘째 조건은 모든 $S\subseteq N$ 에 대한 것이다.
+
+$$
+\sum_{i\in S}x_i\ge v(S)
 $$
 
 둘째 조건은 어느 연합도 따로 나가서 더 많이 받을 수 없다는 뜻이다. 장갑 게임에서 $x_1+x_2\ge 1$ 과 $x_1+x_2+x_3=1$ 에서 $x_3\le 0$ 이 나오고, $x_3\ge v(\lbrace 3\rbrace)=0$ 이므로 $x_3=0$ 이다. 같은 논증으로 $x_2=0$ 이어서 핵은 한 점 $(1,0,0)$ 뿐이다. Shapley 값 $(2/3,1/6,1/6)$ 은 $x_1+x_2=5/6\lt 1$ 이어서 핵에 속하지 않는다.
@@ -70,10 +76,16 @@ Shapley 값이 네 조건을 만족하는 것은 순서 평균의 꼴에서 바�
 
 ## Harsanyi 배당
 
-게임 $v$ 를 만장일치 게임으로 전개한 계수를 Harsanyi 배당(Harsanyi dividend)이라 한다.
+게임 $v$ 를 만장일치 게임으로 전개한 계수 $d_T$ 를 Harsanyi 배당(Harsanyi dividend)이라 한다.
 
 $$
-v=\sum_{T\neq\varnothing}d_T\thinspace u_T,\qquad d_T=\sum_{S\subseteq T}(-1)^{\lvert T\rvert-\lvert S\rvert}v(S)
+v=\sum_{T\neq\varnothing}d_T\thinspace u_T
+$$
+
+계수는 다음과 같이 구한다.
+
+$$
+d_T=\sum_{S\subseteq T}(-1)^{\lvert T\rvert-\lvert S\rvert}v(S)
 $$
 
 $d_T$ 의 식은 부분집합 순서에서의 [Möbius 반전 공식](mobius-inversion.md)이다. 유일성 증명의 계산을 항마다 적용하면 다음이 나온다.
@@ -86,7 +98,13 @@ $$
 
 ## 핵이 비지 않을 조건
 
-연합들의 모임 $\mathcal B$ 와 양수 $\lambda_S$ 가 모든 $i$ 에서 $\sum_{S\in\mathcal B,\thinspace S\ni i}\lambda_S=1$ 을 만족하면 균형 모임(balanced collection)이라 한다. 각 참가자가 시간을 나누어 여러 연합에 들어가되 쓴 시간의 합이 $1$ 인 상황이다.
+연합들의 모임 $\mathcal B$ 와 양수 $\lambda_S$ 가 모든 참가자 $i$ 에서 다음을 만족하면 균형 모임(balanced collection)이라 한다.
+
+$$
+\sum_{S\in\mathcal B,\thinspace S\ni i}\lambda_S=1
+$$
+
+각 참가자가 시간을 나누어 여러 연합에 들어가되 쓴 시간의 합이 $1$ 인 상황이다.
 
 정리(Bondareva–Shapley)[^2]. 게임의 핵이 비지 않는 것은 모든 균형 모임에서 $\sum_S\lambda_Sv(S)\le v(N)$ 인 것과 동치다.
 
@@ -96,7 +114,13 @@ $$
 
 ## 볼록 게임
 
-$v$ 가 [부분모듈 함수](submodular-functions.md)의 부등호를 뒤집은 초모듈 함수, 곧 모든 $S,T$ 에서 $v(S)+v(T)\le v(S\cup T)+v(S\cap T)$ 이면 볼록 게임(convex game)이라 한다. 연합이 클수록 한 사람이 들어와 늘리는 가치가 크거나 같은 게임이다.
+$v$ 가 [부분모듈 함수](submodular-functions.md)의 부등호를 뒤집은 초모듈 함수이면 볼록 게임(convex game)이라 한다. 곧 모든 $S,T$ 에서 다음이 성립하는 게임이다.
+
+$$
+v(S)+v(T)\le v(S\cup T)+v(S\cap T)
+$$
+
+연합이 클수록 한 사람이 들어와 늘리는 가치가 크거나 같은 게임이다.
 
 정리(Shapley)[^3]. 볼록 게임의 핵은 비지 않는다. 순서 $\pi$ 마다 각 참가자에게 $\pi$ 에서 늘린 가치를 주는 배분이 핵의 꼭짓점이고, 핵의 꼭짓점은 모두 이 꼴이다. 따라서 그 평균인 Shapley 값은 핵에 속한다.
 

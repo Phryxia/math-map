@@ -40,10 +40,15 @@ $\beta_i$ 는 $i$ 를 뺀 사람들이 각자 확률 $1/2$ 로 독립적으로 �
 
 ## Shapley 값과의 비교
 
-Shapley 값과 Banzhaf 지수는 모두 늘린 가치 $v(S\cup\lbrace i\rbrace)-v(S)$ 의 가중평균이고 가중치만 다르다.
+Shapley 값과 Banzhaf 지수는 모두 늘린 가치 $v(S\cup\lbrace i\rbrace)-v(S)$ 의 가중평균이고 가중치만 다르다. Shapley 값은 다음과 같다.
 
 $$
-\varphi_i=\sum_{S\subseteq N\setminus\lbrace i\rbrace}\frac{\lvert S\rvert!\thinspace(n-\lvert S\rvert-1)!}{n!}\bigl(v(S\cup\lbrace i\rbrace)-v(S)\bigr),\qquad
+\varphi_i=\sum_{S\subseteq N\setminus\lbrace i\rbrace}\frac{\lvert S\rvert!\thinspace(n-\lvert S\rvert-1)!}{n!}\bigl(v(S\cup\lbrace i\rbrace)-v(S)\bigr)
+$$
+
+Banzhaf 지수는 다음과 같다.
+
+$$
 \beta_i=\sum_{S\subseteq N\setminus\lbrace i\rbrace}\frac{1}{2^{n-1}}\bigl(v(S\cup\lbrace i\rbrace)-v(S)\bigr)
 $$
 
@@ -53,9 +58,15 @@ Shapley 값은 연합의 크기를 먼저 고르게 뽑고 그 크기의 연합�
 
 Banzhaf 지수는 Shapley 값의 효율성을 만족하지 않는다. 직관 절에서 $\sum_i\beta_i=5/4\ne 1$ 이다.
 
-정리(Dubey–Shapley)[^1]. 단순 게임 위의 지수 가운데 무임 참가자 조건, 대칭성, 이전 조건(transfer), 그리고 $\sum_i\beta_i(v)=\sum_i\eta_i(v)/2^{n-1}$ 을 만족하는 것은 Banzhaf 지수 하나뿐이다.
+정리(Dubey–Shapley)[^1]. 단순 게임 위의 지수 가운데 무임 참가자 조건, 대칭성, 이전 조건(transfer), 그리고 지수의 합이 결정표 수의 합을 $2^{n-1}$ 로 나눈 값과 같다는 조건을 만족하는 것은 Banzhaf 지수 하나뿐이다.
 
-이전 조건은 두 단순 게임 $v,w$ 에 대해 $\beta(\max(v,w))+\beta(\min(v,w))=\beta(v)+\beta(w)$ 라는 조건이다. 단순 게임의 합은 단순 게임이 아니므로 Shapley 값의 가법성 대신 이 조건을 쓴다.
+이전 조건은 두 단순 게임 $v,w$ 에 대해 다음이 성립한다는 조건이다.
+
+$$
+\beta(\max(v,w))+\beta(\min(v,w))=\beta(v)+\beta(w)
+$$
+
+단순 게임의 합은 단순 게임이 아니므로 Shapley 값의 가법성 대신 이 조건을 쓴다.
 
 ## 권력이 없는 의석
 
@@ -75,7 +86,7 @@ $$
 
 # 활용
 
-- 의회와 이사회의 의석 배분. 대표 의석을 인구에 비례해 주면 큰 나라 유권자의 결정 확률이 더 커진다는 것이 Penrose 제곱근 법칙에서 나오고, 유럽연합 각료이사회의 표 배분을 두고 제곱근 가중이 제안되었다.
+- 의회와 이사회의 의석 배분. 대표 의석을 인구에 비례해 주면 큰 나라 유권자의 결정 확률이 더 커진다는 것이 Penrose 제곱근 법칙에서 나오고, 유럽연합 각료이사회의 표 배분을 두고 제곱근 가중을 쓰자는 제안이 나왔다.
 - 주주 의결권. 지분이 큰 주주가 있는 회사에서 작은 주주들의 실제 영향력을 결정표의 수로 잰다.
 - 지수 계산. $\eta_i$ 는 의석 합이 $q-w_i$ 이상 $q-1$ 이하인 $N\setminus\lbrace i\rbrace$ 의 부분집합의 수이고, 의석이 정수이면 부분집합 합의 개수를 세는 동적 계획법으로 의석 총합에 대한 다항시간에 구한다.
 

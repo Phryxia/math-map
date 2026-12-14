@@ -1,6 +1,6 @@
 # 진행 04-optimization-ml
 
-상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 174/275. 다음 문서는 175번 online-newton-step.
+상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 184/275. 다음 문서는 185번 bargaining-set.
 순서: `node dev/graph.mjs topo` 순서(묶음 문서만).
 
 ## 끝낸 문서
@@ -109,5 +109,15 @@
 | adaptive-regret | 적응 후회 최댓값과 구간 후회 증명을 블록으로, 피동 표현 고침 |
 | follow-the-perturbed-leader | 최소화 신탁을 블록으로, 셋째 항이 직관 절 c 와 2 배 차이 나는 까닭 적음, 기댓값 표기 |
 | littlestone-dimension | 반분 방법 틀림 상한을 9 번으로 바로잡음, M_A 와 V_{x,y} 를 블록으로, 위쪽 한계 논증을 모순으로 정리 |
+| online-newton-step | γ, ε 정의와 증명 식을 블록으로, argmin 표기와 밑줄 이스케이프 고침, 최소최대 후회 분수를 말로 |
+| subjective-expected-utility | 식 안 \text 를 사건 R 과 표로, "같은 자리" 표현 고침 |
+| submodular-functions | qquad 조건 나눔, Lovász 확장과 탐욕 정리 식 순서 고침, matroid 계수를 순위로, Feige 결과에 P≠NP 가정 적음 |
+| influence-maximization | 긴 합 식과 최대화 식을 말로, 덮기 함수 식을 블록으로 |
+| polymatroids | 계수를 순위로, 탐욕 점과 쌍대 목적값을 블록으로, 정의 순서 고침, 쌍대 증명에 양수 성분 k 개 조건 적음 |
+| shapley-value | 핵, Harsanyi 배당의 qquad 나눔, 균형 모임과 초모듈 조건을 블록으로 |
+| assignment-game | 핵 조건 블록의 \textstyle 과 나열 정리, 한계 기여를 블록으로, 피동 표현 고침 |
+| banzhaf-index | Shapley 값과 Banzhaf 지수 식 나눔, 이전 조건을 블록으로, 피동 표현 고침 |
+| myerson-value | 식 안 \text 길 표기를 말로, 우가법성 정의와 연결 안정성 논증 정리 |
+| nucleolus | 선형계획의 \text{s.t.} 를 말로, 파산 게임 가치를 블록으로, 대분수를 100/3 으로 |
 
 ## 남긴 문제(아이겐이 정할 것, 확인하지 못한 것)

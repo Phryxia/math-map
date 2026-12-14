@@ -26,13 +26,23 @@ $K\subset\mathbb R^n$ 이 지름 $D$ 인 콤팩트 볼록집합이다. 함수 $f
 
 ## 온라인 Newton 단계
 
-모든 $t$ 에서 $\Vert\nabla f_t\Vert\le G$ 이고 $f_t$ 가 $\alpha$-지수 오목이라 하자. $\gamma=\frac12\min\bigl(\frac1{4GD},\alpha\bigr)$, $\varepsilon=1/(\gamma D)^2$ 로 두고 $A_0=\varepsilon I$ 에서 시작한다. 회 $t$ 마다 $x_t$ 를 고르고 $g_t=\nabla f_t(x_t)$ 를 받아 다음을 한다.
+모든 $t$ 에서 $\Vert\nabla f_t\Vert\le G$ 이고 $f_t$ 가 $\alpha$-지수 오목이라 하자. 두 상수를 다음과 같이 두고 $A_0=\varepsilon I$ 에서 시작한다.
+
+$$
+\gamma=\frac12\min\Bigl(\frac1{4GD},\alpha\Bigr)
+$$
+
+$$
+\varepsilon=\frac1{(\gamma D)^2}
+$$
+
+회 $t$ 마다 $x_t$ 를 고르고 $g_t=\nabla f_t(x_t)$ 를 받아 다음을 한다.
 
 $$
 \begin{aligned}
 A_t&=A_{t-1}+g_tg_t^\top\cr
 y_{t+1}&=x_t-\frac1\gamma A_t^{-1}g_t\cr
-x_{t+1}&=\mathop{\mathrm{argmin}}\_{x\in K}(x-y_{t+1})^\top A_t(x-y_{t+1})
+x_{t+1}&=\arg\min_{x\in K}(x-y_{t+1})^\top A_t(x-y_{t+1})
 \end{aligned}
 $$
 
@@ -42,7 +52,7 @@ $$
 
 ## 지수 오목 함수의 이차 하한
 
-보조정리[^1]. $f$ 가 $\alpha$-지수 오목이고 기울기가 $G$ 이하이며 $\gamma\le\frac12\min\bigl(\frac1{4GD},\alpha\bigr)$ 이면, 모든 $x,y\in K$ 에서 다음이 성립한다.
+보조정리[^1]. $f$ 가 $\alpha$-지수 오목이고 기울기가 $G$ 이하이며 $\gamma$ 가 정의 절의 값 이하이면, 모든 $x,y\in K$ 에서 다음이 성립한다.
 
 $$
 f(x)\ge f(y)+\nabla f(y)^\top(x-y)+\frac\gamma2\bigl(\nabla f(y)^\top(x-y)\bigr)^2
@@ -58,7 +68,19 @@ $$
 R_T\le 5\Bigl(\frac1\alpha+GD\Bigr)n\log T
 $$
 
-증명의 요지. 보조정리로 각 회의 후회를 $g_t^\top(x_t-x^\ast)-\frac\gamma2(g_t^\top(x_t-x^\ast))^2$ 이하로 묶는다. 갱신식에서 $A_t$ 로 잰 거리의 변화를 쓰면 첫 항의 합이 $\frac1{2\gamma}\sum_tg_t^\top A_t^{-1}g_t$ 와 둘째 항의 합으로 갈라지고 둘째 항이 지워진다. 남은 합은 $\log\det A_T/\det A_0$ 이하이고, $A_T$ 의 고윳값들이 $\varepsilon+TG^2$ 이하이므로 $n\log T$ 규모다.
+증명의 요지. 비교점을 $x^\ast$ 라 하면 보조정리로 각 회의 후회를 다음 이하로 묶는다.
+
+$$
+g_t^\top(x_t-x^\ast)-\frac\gamma2\bigl(g_t^\top(x_t-x^\ast)\bigr)^2
+$$
+
+갱신식에서 $A_t$ 로 잰 거리의 변화를 쓰면 첫 항의 합이 둘째 항의 합과 다음 합으로 갈라지고, 둘째 항은 지워진다.
+
+$$
+\frac1{2\gamma}\sum_{t=1}^Tg_t^\top A_t^{-1}g_t
+$$
+
+남은 합의 시그마 부분은 $\log(\det A_T/\det A_0)$ 이하이고, $A_T$ 의 고윳값들이 $\varepsilon+TG^2$ 이하이므로 $n\log T$ 규모다.
 
 ## 계산량
 
@@ -66,7 +88,7 @@ $$
 
 ## 보편 포트폴리오와의 비교
 
-자산 $n$ 개의 로그 손실에서 Cover 의 [보편 포트폴리오](universal-portfolio.md)는 후회 $(n-1)\log T$ 정도를 얻지만 단체 전체 위의 적분을 계산해야 한다. 온라인 Newton 단계는 같은 $n\log T$ 규모를 다항시간에 얻는다. 이 문제의 최소최대 후회는 $\frac{n-1}2\log T+O(1)$ 이다[^2].
+자산 $n$ 개의 로그 손실에서 Cover 의 [보편 포트폴리오](universal-portfolio.md)는 후회 $(n-1)\log T$ 정도를 얻지만 단체 전체 위의 적분을 계산해야 한다. 온라인 Newton 단계는 같은 $n\log T$ 규모를 다항시간에 얻는다. 이 문제의 최소최대 후회는 $\log T$ 에 $(n-1)/2$ 를 곱하고 상수를 더한 크기다[^2].
 
 # 활용
 

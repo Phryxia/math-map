@@ -56,14 +56,10 @@ $I(v)$ 는 콤팩트하고 불만들은 $x$ 의 연속함수이므로 큰 불만
 
 ## 선형계획의 열
 
-Nucleolus 는 [선형계획법](linear-programming.md) 문제를 차례로 풀어 구한다[^2]. 첫 문제는 다음과 같다.
+Nucleolus 는 [선형계획법](linear-programming.md) 문제를 차례로 풀어 구한다[^2]. 첫 문제는 $x\in I(v)$ 이고 공집합과 $N$ 이 아닌 모든 연합 $S$ 에서 다음 제약을 만족하는 $(x,\varepsilon)$ 가운데 $\varepsilon$ 을 가장 작게 하는 것이다.
 
 $$
-\begin{aligned}
-\min\ &\varepsilon\cr
-\text{s.t.}\ &x(S)+\varepsilon\ge v(S)\quad(\varnothing\ne S\ne N),\cr
-&x(N)=v(N),\quad x\in I(v)
-\end{aligned}
+x(S)+\varepsilon\ge v(S)
 $$
 
 최솟값 $\varepsilon_1$ 에서 모든 최적해의 불만이 $\varepsilon_1$ 인 연합들을 등식 $x(S)+\varepsilon_1=v(S)$ 로 고정하고, 남은 연합으로 같은 문제를 다시 푼다. 고정할 때마다 해 집합의 차원이 줄므로 많아야 $n-1$ 번 풀면 해가 한 점으로 줄고, 그 점이 nucleolus 다. 연합이 $2^n-2$ 개여서 제약의 수는 $n$ 에 대해 지수적이다.
@@ -72,11 +68,15 @@ $$
 
 ## 파산 문제
 
-재산 $E$ 를 청구액이 $c_1\le c_2\le\dots\le c_n$ 이고 $\sum_ic_i\ge E$ 인 채권자들에게 나누는 문제를 파산 문제라 한다. 연합 $S$ 의 가치를 다른 채권자들의 청구를 다 갚고 남는 돈 $\max(0,E-\sum_{i\notin S}c_i)$ 으로 두면 협력 게임이 된다.
+재산 $E$ 를 청구액이 $c_1\le c_2\le\dots\le c_n$ 이고 $\sum_ic_i\ge E$ 인 채권자들에게 나누는 문제를 파산 문제라 한다. 연합 $S$ 의 가치를 다른 채권자들의 청구를 다 갚고 남는 돈으로 두면 협력 게임이 된다.
+
+$$
+v(S)=\max\Bigl(0,\thinspace E-\sum_{i\notin S}c_i\Bigr)
+$$
 
 정리(Aumann–Maschler)[^3]. 이 게임의 nucleolus 는 Talmud 의 분배 규칙과 같다.
 
-Talmud 는 청구액이 $100$, $200$, $300$ 인 세 사람에게 재산 $100$ 이면 $33\tfrac13$ 씩, $200$ 이면 $50$, $75$, $75$, $300$ 이면 $50$, $100$, $150$ 을 준다. 재산 $300$ 일 때는 청구액에 비례하고 $100$ 일 때는 똑같이 나누는 이 규칙을 Aumann 과 Maschler 가 nucleolus 로 설명했다.
+Talmud 는 청구액이 $100$, $200$, $300$ 인 세 사람에게 재산 $100$ 이면 $100/3$ 씩, $200$ 이면 $50$, $75$, $75$, $300$ 이면 $50$, $100$, $150$ 을 준다. 재산 $300$ 일 때는 청구액에 비례하고 $100$ 일 때는 똑같이 나누는 이 규칙을 Aumann 과 Maschler 가 nucleolus 로 설명했다.
 
 ## 비용 분담
 

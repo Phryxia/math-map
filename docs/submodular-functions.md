@@ -16,14 +16,16 @@ $A_2$ 를 혼자 고르면 구역이 $3$ 개 는다. $A_1$ 이 구역 $1,2$ 를 
 
 $E$ 는 유한 집합이고 $f:2^E\to\mathbb R$ 는 $E$ 의 부분집합마다 [실수](real-numbers.md)를 주는 함수다. $S\subseteq E$ 와 $e\notin S$ 에 대해 $f(e\mid S)=f(S\cup\lbrace e\rbrace)-f(S)$ 를 한계 이득(marginal gain)이라 한다.
 
-$f$ 가 다음 두 조건 가운데 하나를 만족하면 부분모듈 함수다. 두 조건은 동치다.
+$f$ 가 다음 두 조건 가운데 하나를 만족하면 부분모듈 함수다. 두 조건은 동치다. 첫 조건은 모든 $S,T\subseteq E$ 에 대한 것이다.
 
 $$
-f(S)+f(T)\ge f(S\cup T)+f(S\cap T)\qquad(S,T\subseteq E)
+f(S)+f(T)\ge f(S\cup T)+f(S\cap T)
 $$
 
+둘째 조건은 $S\subseteq T$ 이고 $e\notin T$ 인 모든 경우에 대한 것이다.
+
 $$
-f(e\mid S)\ge f(e\mid T)\qquad(S\subseteq T,\thinspace e\notin T)
+f(e\mid S)\ge f(e\mid T)
 $$
 
 $S\subseteq T$ 에서 $f(S)\le f(T)$ 이면 단조(monotone)라 한다. 부등호가 반대인 함수를 초모듈 함수(supermodular function)라 하고, 등호이면 모듈 함수(modular function)라 한다. 모듈 함수는 원소마다 정한 무게의 합에 상수를 더한 꼴이다.
@@ -33,7 +35,7 @@ $S\subseteq T$ 에서 $f(S)\le f(T)$ 이면 단조(monotone)라 한다. 부등�
 ## 예
 
 - 덮기 함수. 집합 $A_1,\dots,A_m$ 이 주어지면 $f(S)=\lvert\bigcup_{i\in S}A_i\rvert$ 는 단조 부분모듈 함수다.
-- [Matroid](matroids.md) 의 계수 함수 $r$ 은 단조 부분모듈 함수다.
+- [Matroid](matroids.md) 의 순위 함수 $r$ 은 단조 부분모듈 함수다.
 - 절단 함수. 그래프 $G=(V,E)$ 에서 $f(S)$ 를 $S$ 와 $V\setminus S$ 를 잇는 간선의 수로 두면 부분모듈 함수이고 단조가 아니다.
 - [엔트로피](entropy.md). [확률변수](random-variables.md) $X_1,\dots,X_n$ 에서 $f(S)=H(X_i : i\in S)$ 는 단조 부분모듈 함수다. 부분모듈성은 조건부 상호정보 $I(X_A;X_B\mid X_C)\ge 0$ 과 같다.
 
@@ -41,13 +43,13 @@ $S\subseteq T$ 에서 $f(S)\le f(T)$ 이면 단조(monotone)라 한다. 부등�
 
 ## Lovász 확장
 
-$f(\varnothing)=0$ 이라 하자. $x\in\lbrack 0,1\rbrack^E$ 의 성분을 $x_{\sigma(1)}\ge\cdots\ge x_{\sigma(n)}$ 으로 늘어놓고 $S_i=\lbrace\sigma(1),\dots,\sigma(i)\rbrace$ 로 두면
+$f(\varnothing)=0$ 이라 하자. $x\in\lbrack 0,1\rbrack^E$ 의 성분을 $x_{\sigma(1)}\ge\cdots\ge x_{\sigma(n)}$ 으로 늘어놓고 $S_i=\lbrace\sigma(1),\dots,\sigma(i)\rbrace$ 로 둔다. 다음 $\hat f$ 를 $f$ 의 Lovász 확장(Lovász extension)이라 한다.
 
 $$
 \hat f(x)=\sum_{i=1}^n x_{\sigma(i)}\bigl(f(S_i)-f(S_{i-1})\bigr)
 $$
 
-을 $f$ 의 Lovász 확장(Lovász extension)이라 한다. $\theta$ 를 $\lbrack 0,1\rbrack$ 에서 고르게 뽑으면 $\hat f(x)$ 는 $f(\lbrace e : x_e\ge\theta\rbrace)$ 의 기댓값이다. $\hat f$ 는 꼭짓점 $\lbrace 0,1\rbrace^E$ 에서 $f$ 와 같다.
+$\theta$ 를 $\lbrack 0,1\rbrack$ 에서 고르게 뽑으면 $\hat f(x)$ 는 $f(\lbrace e : x_e\ge\theta\rbrace)$ 의 기댓값이다. $\hat f$ 는 꼭짓점 $\lbrace 0,1\rbrace^E$ 에서 $f$ 와 같다.
 
 정리(Lovász). $f$ 가 부분모듈 함수인 것은 $\hat f$ 가 [볼록 함수](convexity.md)인 것과 동치다[^1].
 
@@ -57,21 +59,28 @@ $$
 
 ## 단조 함수의 탐욕적 최대화
 
-정리(Nemhauser–Wolsey–Fisher). $f$ 가 단조 부분모듈 함수이고 $f(\varnothing)=0$ 이면, 한계 이득이 가장 큰 원소를 $k$ 번 고른 집합 $S_k$ 는 $f(S_k)\ge(1-1/e)\max_{\lvert S\rvert\le k}f(S)$ 를 만족한다[^3].
+정리(Nemhauser–Wolsey–Fisher). $f$ 가 단조 부분모듈 함수이고 $f(\varnothing)=0$ 이면, 한계 이득이 가장 큰 원소를 $k$ 번 고른 집합 $S_k$ 는 다음을 만족한다[^3].
 
-증명의 요지. 최적 집합을 $O$, 값을 $\mathrm{OPT}$ 라 한다. 단조성과 부분모듈성에서
+$$
+f(S_k)\ge\Bigl(1-\frac1e\Bigr)\max_{\lvert S\rvert\le k}f(S)
+$$
+
+증명의 요지. 최적 집합을 $O$, 값을 $\mathrm{OPT}$ 라 한다. 단조성과 부분모듈성에서 다음이 나온다.
 
 $$
 \mathrm{OPT}\le f(S_i\cup O)\le f(S_i)+\sum_{e\in O}f(e\mid S_i)\le f(S_i)+k\bigl(f(S_{i+1})-f(S_i)\bigr)
 $$
 
-이다. 마지막 부등식은 탐욕법이 한계 이득이 가장 큰 원소를 고른 데서 나온다. 그래서 첫 부등식이 나오고, 이것을 $k$ 번 되풀이하면 둘째 부등식이 나온다.
+마지막 부등식은 탐욕법이 한계 이득이 가장 큰 원소를 고른 데서 나온다. 이 식을 정리하면 아래 첫 부등식이 나오고, 이것을 $k$ 번 되풀이하면 둘째 부등식이 나온다.
 
 $$
-\begin{aligned}\mathrm{OPT}-f(S_{i+1})&\le(1-1/k)\bigl(\mathrm{OPT}-f(S_i)\bigr)\cr \mathrm{OPT}-f(S_k)&\le(1-1/k)^k\mathrm{OPT}\le e^{-1}\mathrm{OPT}\end{aligned}
+\begin{aligned}
+\mathrm{OPT}-f(S_{i+1})&\le(1-1/k)\bigl(\mathrm{OPT}-f(S_i)\bigr)\cr
+\mathrm{OPT}-f(S_k)&\le(1-1/k)^k\mathrm{OPT}\le e^{-1}\mathrm{OPT}
+\end{aligned}
 $$
 
-U. Feige 는 덮기 함수의 최대화에서 $1-1/e$ 보다 큰 비율을 다항시간에 보장하면 $\mathrm P=\mathrm{NP}$ 임을 증명했다[^4]. 그래서 이 비율은 다항시간 알고리즘으로 개선되지 않는다. 제약이 matroid 의 독립집합일 때는 탐욕법이 $1/2$ 을 보장하고, 연속 탐욕법(continuous greedy)이 $1-1/e$ 를 보장한다.
+U. Feige 는 덮기 함수의 최대화에서 $1-1/e$ 보다 큰 비율을 다항시간에 보장하면 $\mathrm P=\mathrm{NP}$ 임을 증명했다[^4]. 그래서 $\mathrm P\ne\mathrm{NP}$ 이면 이 비율은 다항시간 알고리즘으로 개선되지 않는다. 제약이 matroid 의 독립집합일 때는 탐욕법이 $1/2$ 을 보장하고, 연속 탐욕법(continuous greedy)이 $1-1/e$ 를 보장한다.
 
 ## 일반 최대화
 
@@ -79,7 +88,7 @@ U. Feige 는 덮기 함수의 최대화에서 $1-1/e$ 보다 큰 비율을 다�
 
 # 활용
 
-- [Matroid 교집합 정리](matroid-intersection.md)의 최소최대 공식 $\min_A\bigl(r_1(A)+r_2(E\setminus A)\bigr)$ 는 부분모듈 함수 $r_1(A)+r_2(E\setminus A)$ 의 최소화이고, 이 관점에서 Edmonds 의 [다모듈 다면체](polymatroids.md) 교집합 정리로 일반화된다.
+- [Matroid 교집합 정리](matroid-intersection.md)의 최소최대 공식은 두 순위 함수로 만든 $r_1(A)+r_2(E\setminus A)$ 를 $A$ 에 대해 최소화한다. 이 함수가 부분모듈이므로 공식은 부분모듈 함수의 최소화이고, 이 관점에서 Edmonds 의 [다모듈 다면체](polymatroids.md) 교집합 정리로 일반화된다.
 - 요약과 자료 선택. 문서에서 문장을 고르거나 학습 자료의 부분집합을 고를 때, 덮는 내용의 양을 덮기 함수로 두고 탐욕법을 쓴다.
 - [영향력 최대화](influence-maximization.md). 사회망의 확산 모형에서 처음 고른 사람 집합이 퍼뜨리는 사람 수의 기댓값이 단조 부분모듈 함수이므로 탐욕법이 $1-1/e$ 를 보장한다.
 - 정보이론. 엔트로피의 단조성과 부분모듈성에서 유도되는 부등식을 Shannon 부등식이라 한다. Z. Zhang 과 R. W. Yeung 은 엔트로피 함수가 만족하지만 Shannon 부등식에서 유도되지 않는 부등식을 찾았다.

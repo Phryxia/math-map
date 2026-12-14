@@ -29,13 +29,16 @@ $w(B\cup S)$ 는 [할당 문제](assignment-problem.md)의 최적값이다. 직�
 
 ## 핵
 
-몫 $(u,v)\in\mathbb R^B\times\mathbb R^S$ 가 다음을 만족하면 할당 게임의 핵(core)에 속한다. 핵은 [Shapley 값](shapley-value.md) 문서에서 정의한 것과 같다.
+몫 $(u,v)\in\mathbb R^B\times\mathbb R^S$ 가 다음 두 조건을 만족하면 할당 게임의 핵(core)에 속한다. 핵은 [Shapley 값](shapley-value.md) 문서에서 정의한 것과 같다. 첫 조건은 모든 $i\in B$, $j\in S$ 에서 $u_i\ge 0$, $v_j\ge 0$ 이고 다음이 성립한다는 것이다.
 
 $$
-\begin{aligned}
-&u_i\ge 0,\quad v_j\ge 0,\quad u_i+v_j\ge a_{ij}\quad(i\in B,\thinspace j\in S)\cr
-&\textstyle\sum_{i\in B}u_i+\sum_{j\in S}v_j=w(B\cup S)
-\end{aligned}
+u_i+v_j\ge a_{ij}
+$$
+
+둘째 조건은 전체의 이득을 남김없이 나눈다는 것이다.
+
+$$
+\sum_{i\in B}u_i+\sum_{j\in S}v_j=w(B\cup S)
 $$
 
 모든 무리의 조건 가운데 사는 사람 하나와 파는 사람 하나로 된 무리의 조건만 남겨도 같은 집합이다. 큰 무리의 가치는 짝들의 이득의 합이고, 짝마다 조건이 성립하면 더한 것도 성립한다.
@@ -56,7 +59,11 @@ $$
 
 ## 사는 쪽에 가장 유리한 점
 
-정리(Demange, Leonard)[^2][^3]. 핵에서 사는 사람에게 가장 유리한 점은 각 사는 사람 $i$ 에게 한계 기여 $w(B\cup S)-w(B\cup S\setminus\lbrace i\rbrace)$ 를 준다.
+정리(Demange, Leonard)[^2][^3]. 핵에서 사는 사람에게 가장 유리한 점은 각 사는 사람 $i$ 에게 다음 한계 기여를 준다.
+
+$$
+w(B\cup S)-w(B\cup S\setminus\lbrace i\rbrace)
+$$
 
 이 몫은 [VCG 메커니즘](vcg-mechanism.md)이 사는 사람에게 남기는 이득과 같다. 그래서 이 점을 주는 가격으로 거래하면 사는 사람이 자기 가치를 정직하게 밝히는 것이 지배전략이다. Demange, Gale, Sotomayor 의 오름 경매는 가격을 조금씩 올려 이 점의 가격에서 멈춘다[^4].
 
@@ -67,7 +74,7 @@ $$
 # 활용
 
 - 주택과 노동 시장. 집과 사는 사람, 일자리와 노동자를 한 사람씩 짝짓고 가격이나 임금을 정하는 시장을 할당 게임으로 놓고, 안정한 가격의 범위를 쌍대 선형계획으로 계산한다.
-- 경매 설계. 물건마다 단위 수요인 사는 사람들에게 여러 물건을 파는 경매에서, 사는 쪽에 가장 유리한 핵의 점이 VCG 결과이고 오름 경매로 얻어진다.
+- 경매 설계. 물건마다 단위 수요인 사는 사람들에게 여러 물건을 파는 경매에서, 사는 쪽에 가장 유리한 핵의 점이 VCG 결과이고, 오름 경매로 이 점을 얻는다.
 - [안정 결혼 문제](stable-matching.md)와의 비교. 돈을 주고받지 않는 짝짓기에서는 Gale–Shapley 알고리즘이 한쪽에 가장 유리한 안정 짝짓기를 주고, 할당 게임에서는 격자 구조가 같은 역할을 한다.
 
 [^1]: L. S. Shapley, M. Shubik, "The assignment game I: the core", International Journal of Game Theory 1 (1971), 111–130, https://doi.org/10.1007/BF01753437

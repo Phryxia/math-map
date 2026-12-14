@@ -8,7 +8,7 @@ Myerson 값은 각 연합이 그래프에서 이어진 조각끼리만 벌 수 �
 
 # 직관
 
-세 마을의 게임은 $v(S)=1$ ($\lvert S\rvert\ge 2$), 나머지 $0$ 이다. 길이 $1\text{–}2$ 와 $2\text{–}3$ 에만 있으므로 마을 $1$ 과 $3$ 의 연합은 실제로 둘로 쪼개져 $0+0=0$ 을 번다. 이것만 고친 게임에서 $\lbrace 1,2\rbrace$, $\lbrace 2,3\rbrace$, $\lbrace 1,2,3\rbrace$ 은 $1$ 이고 나머지는 $0$ 이다.
+세 마을의 게임은 두 마을 이상인 연합에서 $v(S)=1$ 이고 나머지에서 $0$ 이다. 길이 마을 $1$ 과 $2$ 사이, 마을 $2$ 와 $3$ 사이에만 있으므로 마을 $1$ 과 $3$ 의 연합은 실제로 둘로 쪼개져 $0+0=0$ 을 번다. 이것만 고친 게임에서 $\lbrace 1,2\rbrace$, $\lbrace 2,3\rbrace$, $\lbrace 1,2,3\rbrace$ 은 $1$ 이고 나머지는 $0$ 이다.
 
 여섯 가지 도착 순서에서 마을 $2$ 가 늘린 가치를 센다. $1,2,3$ 과 $3,2,1$ 에서는 둘째로 와서 $1$ 을 늘리고, $1,3,2$ 와 $3,1,2$ 에서는 마지막에 와서 $0$ 을 $1$ 로 바꾼다. $2$ 가 처음에 오는 두 순서에서는 $0$ 이다.
 
@@ -57,19 +57,19 @@ Myerson 값이 공정한 것은 $w=v^g-v^{g-ij}$ 에서 나온다. 연결 $ij$ �
 
 ## 연결의 안정성
 
-$v$ 가 우가법적(superadditive), 곧 서로소인 $S,T$ 에서 $v(S\cup T)\ge v(S)+v(T)$ 이면 연결을 더해도 두 끝의 Myerson 값이 줄지 않는다[^1].
+서로소인 모든 $S,T$ 에서 $v(S\cup T)\ge v(S)+v(T)$ 이면 $v$ 를 우가법적(superadditive)이라 한다. $v$ 가 우가법적이면 연결을 더해도 두 끝의 Myerson 값이 줄지 않는다[^1]. 곧 모든 $ij\in g$ 에서 다음이 성립한다.
 
 $$
-\mu_i(v,g)\ge\mu_i(v,g-ij)\qquad(ij\in g)
+\mu_i(v,g)\ge\mu_i(v,g-ij)
 $$
 
-$w=v^g-v^{g-ij}$ 는 $i$ 를 포함하지 않는 연합에서 $0$ 이고, $i,j$ 를 포함하는 연합에서는 $g-ij$ 의 두 조각을 합친 것이어서 우가법성으로 $0$ 이상이다. 그래서 $i$ 가 늘린 가치 $w(S\cup\lbrace i\rbrace)-w(S)=w(S\cup\lbrace i\rbrace)$ 가 모두 $0$ 이상이고 $\varphi_i(w)\ge 0$ 이다. 직관 절에서 마을 $1$ 은 길 $1\text{–}2$ 로 $0$ 에서 $1/6$ 으로 올랐다.
+$w=v^g-v^{g-ij}$ 로 둔다. 연결 $ij$ 는 $i$ 와 $j$ 를 모두 포함하는 연합에서만 값을 바꾸므로 나머지 연합에서 $w$ 는 $0$ 이다. $i$ 와 $j$ 를 모두 포함하는 연합에서 $w$ 는 $g-ij$ 의 두 조각을 합친 값과 따로 번 값의 차이어서 우가법성으로 $0$ 이상이다. $i$ 를 포함하지 않는 $S$ 에서 $w(S)=0$ 이므로 $i$ 가 늘린 가치는 $w(S\cup\lbrace i\rbrace)$ 이고 모두 $0$ 이상이어서 $\varphi_i(w)\ge 0$ 이다. 직관 절에서 마을 $1$ 은 마을 $2$ 로 가는 길 덕분에 $0$ 에서 $1/6$ 으로 올랐다.
 
 # 활용
 
 - 망 형성. 참가자가 연결을 맺거나 끊어 그래프를 고르는 모형에서 각 그래프의 배분 규칙으로 Myerson 값을 쓴다. Jackson 과 Wolinsky 는 연결의 두 끝이 모두 원하면 맺고 한쪽이 원하지 않으면 끊는 [쌍 안정성](pairwise-stability.md)을 정의하고, 효율적인 그래프와 안정한 그래프가 어긋나는 예를 보였다[^2].
 - 통신 제약이 있는 비용 분담. 송유관이나 전력망처럼 이어진 시설만 함께 쓸 수 있는 경우에 이어진 조각마다의 비용으로 게임을 고친 뒤 나눈다.
-- [Banzhaf 지수](banzhaf-index.md)와 [Nucleolus](nucleolus.md)도 $v^g$ 에 적용할 수 있다. 공정성으로 특징지어지는 것은 Shapley 값을 쓴 Myerson 값이다.
+- [Banzhaf 지수](banzhaf-index.md)와 [Nucleolus](nucleolus.md)도 $v^g$ 에 적용할 수 있다. 그 가운데 공정성 공리로 유일하게 정해지는 것은 Shapley 값을 쓴 Myerson 값이다.
 
 [^1]: R. B. Myerson, "Graphs and cooperation in games", Mathematics of Operations Research 2 (1977), 225–229, https://doi.org/10.1287/moor.2.3.225
 [^2]: M. O. Jackson, A. Wolinsky, "A strategic model of social and economic networks", Journal of Economic Theory 71 (1996), 44–74, https://doi.org/10.1006/jeth.1996.0108
