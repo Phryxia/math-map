@@ -2,7 +2,7 @@
 
 # 개요
 
-**Track-and-Stop** 은 선택지 여럿 가운데 평균이 가장 큰 것을 정해진 확률 이상으로 맞히는 [최선 팔 식별](best-arm-identification.md) 문제에서, 필요한 시험 횟수의 하한에 점근적으로 닿는 규칙이다. 앞면 확률이 $0.6$ 과 $0.5$ 인 동전을 가려낼 때, 두 동전을 몇 번씩 던져야 가장 빨리 가려지는지는 동전의 확률에 달려 있고 그 확률은 모른다. Track-and-Stop 은 지금까지의 비율로 가장 빠른 배분을 계산해 그 배분을 따라 던지고, 두 동전이 같다는 가설이 충분히 기각되는 순간 멈춘다.
+**Track-and-Stop** 은 선택지 여럿 가운데 평균이 가장 큰 것을 정해진 확률 이상으로 맞히는 [최선 팔 식별](best-arm-identification.md) 문제에서, 기대 시험 횟수가 하한과 점근적으로 같아지는 규칙이다. 앞면 확률이 $0.6$ 과 $0.5$ 인 동전을 가려낼 때, 두 동전을 몇 번씩 던져야 가장 빨리 가려지는지는 동전의 확률에 달려 있고 그 확률은 모른다. Track-and-Stop 은 지금까지의 비율로 가장 빠른 배분을 계산해 그 배분을 따라 던지고, 두 동전이 같다는 가설이 충분히 기각되는 순간 멈춘다.
 
 # 직관
 
@@ -58,22 +58,22 @@ $Z(t)$ 는 $\hat a$ 가 $b$ 보다 못하다는 가설의 일반화 가능도비
 
 ## 점근 최적성
 
-> **정리(Garivier–Kaufmann).** Track-and-Stop 의 멈춤 시각 $\tau_\delta$ 는 다음을 만족한다.[^1]
+정리(Garivier–Kaufmann). Track-and-Stop 의 멈춤 시각 $\tau_\delta$ 는 다음을 만족한다.[^1]
 
 $$
-\limsup\_{\delta\to 0}\frac{\mathbb E\lbrack\tau_\delta\rbrack}{\log(1/\delta)}\le T^\ast(\mu)
+\limsup_{\delta\to 0}\frac{\mathbb E\lbrack\tau_\delta\rbrack}{\log(1/\delta)}\le T^\ast(\mu)
 $$
 
 [최선 팔 식별](best-arm-identification.md)의 하한 $\mathbb E\lbrack\tau_\delta\rbrack\ge T^\ast(\mu)\log(1/(2.4\delta))$ 와 계수까지 같다. 강제 탐색으로 $\hat\mu(t)\to\mu$ 이고, $w^\ast$ 가 $\mu$ 에서 연속이라 $N_a(t)/t\to w_a^\ast(\mu)$ 다. 그러면 $Z(t)/t$ 가 $T^\ast(\mu)^{-1}$ 로 수렴하므로 문턱 $\log(1/\delta)$ 를 넘는 시각이 $T^\ast(\mu)\log(1/\delta)$ 규모다.
 
 ## 계산
 
-$w^\ast(\hat\mu)$ 는 회차마다 다시 계산한다. 지수족에서는 최선 팔과 다른 팔 하나씩의 비교로 줄어, 한 변수 방정식 하나를 [이분법](bisection-method.md)으로 푸는 계산이 된다.[^1] 연속 제거보다 회차당 계산이 많은 대신 기대 시험 횟수가 하한에 붙는다.
+$w^\ast(\hat\mu)$ 는 회차마다 다시 계산한다. 지수족에서는 최선 팔과 다른 팔 하나씩의 비교로 줄어, 한 변수 방정식 하나를 [이분법](bisection-method.md)으로 푸는 계산이 된다.[^1] 연속 제거보다 회차당 계산이 많은 대신 기대 시험 횟수가 점근적으로 하한과 같다.
 
 # 활용
 
-- **A/B 실험의 조기 종료.** 판본 여럿의 전환율을 비교하면서 각 판본에 보낼 방문자 비율을 최적 배분에 맞추고, 가능도비가 문턱을 넘으면 실험을 끝낸다. 두 판본이면 [순차확률비 검정](sequential-probability-ratio-test.md)과 같은 꼴의 멈춤 규칙이다.
-- **임상시험의 처치 선택.** 처치 여럿 가운데 가장 나은 것을 정해진 오류 확률로 고르되, 뒤진 처치에 배정되는 환자 수를 최적 배분 수준으로 줄인다.
+- A/B 실험의 조기 종료. 판본 여럿의 전환율을 비교하면서 각 판본에 보낼 방문자 비율을 최적 배분에 맞추고, 가능도비가 문턱을 넘으면 실험을 끝낸다. 두 판본이면 [순차확률비 검정](sequential-probability-ratio-test.md)과 같은 꼴의 멈춤 규칙이다.
+- 임상시험의 처치 선택. 처치 여럿 가운데 가장 나은 것을 정해진 오류 확률로 고르되, 뒤진 처치에 배정되는 환자 수를 최적 배분 수준으로 줄인다.
 
 [^1]: A. Garivier, E. Kaufmann, "Optimal best arm identification with fixed confidence", Proceedings of the 29th Conference on Learning Theory (2016), 998–1027.
 

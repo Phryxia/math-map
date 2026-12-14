@@ -8,7 +8,7 @@
 
 [Nyquist 판정법](nyquist-criterion.md) 문서의 장치 $G(s)=1/(s+1)^3$ 을 계전기(relay)로 되먹임한다. 계전기는 입력이 양수이면 $1$, 음수이면 $-1$ 을 낸다. 목표값이 $0$ 이면 계전기의 입력은 $e=-y$ 이고, 장치의 출력은 $0$ 둘레에서 진동한다.
 
-진동이 자리 잡아 $e(t)=a\sin\omega t$ 에 가깝다고 한다. 계전기의 출력은 높이가 $\pm 1$ 인 네모파다. 네모파의 [Fourier 급수](fourier-series.md)는 다음이다.
+진동이 일정해져 $e(t)=a\sin\omega t$ 에 가깝다고 한다. 계전기의 출력은 높이가 $\pm 1$ 인 네모파다. 네모파의 [Fourier 급수](fourier-series.md)는 다음이다.
 
 $$
 \frac{4}{\pi}\left(\sin\omega t+\frac13\sin 3\omega t+\frac15\sin 5\omega t+\cdots\right)
@@ -16,20 +16,34 @@ $$
 
 장치는 높은 진동수를 크게 줄이므로 $3\omega$ 이상의 항은 출력에 거의 남지 않는다. 기본 진동수만 보면 계전기는 사인파 $a\sin\omega t$ 를 $(4/\pi)\sin\omega t$ 로 바꾸므로 이득 $4/(\pi a)$ 인 소자와 같다. 진폭이 작으면 이득이 크고, 진폭이 크면 이득이 작다.
 
-이득이 $k$ 인 고리가 사인파를 유지하려면 $kG(i\omega)=-1$ 이어야 한다. $G(i\omega)$ 의 편각이 $-180^\circ$ 인 진동수는 $3\arctan\omega=\pi$ 에서 $\omega=\sqrt 3$ 이고, 그때 $\vert G\vert=1/8$ 이다. 그래서 $4/(\pi a)=8$ 이고 다음이 나온다.
+이득이 $k$ 인 고리가 사인파를 유지하려면 $kG(i\omega)=-1$ 이어야 한다. $G(i\omega)$ 의 편각이 $-180^\circ$ 인 진동수는 $3\arctan\omega=\pi$ 에서 $\omega=\sqrt 3$ 이고, 그때 $\vert G\vert=1/8$ 이다. 그래서 $4/(\pi a)=8$ 이고 진폭과 주기는 다음과 같다.
 
 $$
-a=\frac{1}{2\pi}\approx 0.159,\qquad T=\frac{2\pi}{\sqrt 3}\approx 3.63
+a=\frac{1}{2\pi}\approx 0.159
 $$
 
-진동의 진폭은 약 $0.159$, 주기는 약 $3.63$ 으로 어림된다.
+$$
+T=\frac{2\pi}{\sqrt 3}\approx 3.63
+$$
+
+기술 함수로 진동의 진폭을 약 $0.159$, 주기를 약 $3.63$ 으로 어림한다.
 
 # 정의
 
-비선형 소자 $\phi$ 에 $x(t)=a\sin\omega t$ 를 넣은 출력 $\phi(a\sin\omega t)$ 를 Fourier 급수로 전개하고, 기본 진동수 성분을 $b_1\sin\omega t+a_1\cos\omega t$ 라 한다. 다음 복소수를 $\phi$ 의 기술 함수라 한다[^1].
+비선형 소자 $\phi$ 에 $x(t)=a\sin\omega t$ 를 넣은 출력 $\phi(a\sin\omega t)$ 를 Fourier 급수로 전개하고, 기본 진동수 성분을 $b_1\sin\omega t+a_1\cos\omega t$ 라 한다. 두 계수는 다음과 같다.
 
 $$
-N(a)=\frac{b_1+ia_1}{a},\qquad b_1=\frac{1}{\pi}\int_0^{2\pi}\phi(a\sin\theta)\sin\theta\thinspace d\theta,\qquad a_1=\frac{1}{\pi}\int_0^{2\pi}\phi(a\sin\theta)\cos\theta\thinspace d\theta
+b_1=\frac{1}{\pi}\int_0^{2\pi}\phi(a\sin\theta)\sin\theta\thinspace d\theta
+$$
+
+$$
+a_1=\frac{1}{\pi}\int_0^{2\pi}\phi(a\sin\theta)\cos\theta\thinspace d\theta
+$$
+
+다음 복소수를 $\phi$ 의 **기술 함수** 라 한다[^1].
+
+$$
+N(a)=\frac{b_1+ia_1}{a}
 $$
 
 $\phi$ 가 기억이 없고 홀함수이면 $a_1=0$ 이라 $N(a)$ 는 실수이고 $\omega$ 에 달리지 않는다. 직관 절의 계전기는 높이가 $M$ 이면 다음이다.
@@ -72,9 +86,9 @@ $-1/N(a)$ 를 $a$ 에 따라 움직이는 점으로 보고, Nyquist 선도가 �
 
 # 활용
 
-- 계전기 자동 조율. 제어기 자리에 계전기를 넣어 장치를 진동시키고 진폭 $a$ 와 주기 $T$ 를 잰다. 조화 균형에서 $4M/(\pi a)$ 가 고리가 지속 진동을 시작하는 이득이고 $T$ 가 그 주기이므로, [PID 제어](pid-control.md)(proportional–integral–derivative control) 문서의 Ziegler–Nichols 조율에 이 두 값을 넣는다[^2]. 직관 절에서는 이득 $8$ 과 주기 $3.63$ 이다.
+- 계전기 자동 조율. 제어기 대신 계전기를 넣어 장치를 진동시키고 진폭 $a$ 와 주기 $T$ 를 잰다. 조화 균형에서 $4M/(\pi a)$ 가 고리가 지속 진동을 시작하는 이득이고 $T$ 가 그 주기이므로, [PID 제어](pid-control.md)(proportional–integral–derivative control) 문서의 Ziegler–Nichols 조율에 이 두 값을 넣는다[^2]. 직관 절에서는 이득 $8$ 과 주기 $3.63$ 이다.
 - 포화와 마찰로 생기는 진동. 구동기의 포화, 기어의 틈, 마찰이 있는 위치 제어에서 진동이 생길지와 그 폭을 미리 어림한다.
-- 비선형 안정성 판정과의 비교. [원 판정법](circle-criterion.md)은 기울기 구간의 모든 비선형에 대해 진동이 없음을 증명하고, 기술 함수 법은 특정 비선형에서 진동이 있을 자리를 어림한다.
+- 비선형 안정성 판정과의 비교. [원 판정법](circle-criterion.md)은 기울기 구간의 모든 비선형에 대해 진동이 없음을 증명하고, 기술 함수 법은 특정 비선형에서 진동이 생길지와 그 진폭, 진동수를 어림한다.
 
 [^1]: H. K. Khalil, Nonlinear Systems, 3rd ed., Prentice Hall, 2002, §7.2.
 
