@@ -16,57 +16,61 @@ $J_k$ 의 열이 거의 종속이면 $J_k^{\mathsf T}J_k$ 가 특이에 가깝�
 
 # 정의
 
-비선형 최소제곱 문제는 $r:\mathbb R^n\to\mathbb R^m$ ($m\ge n$) 에 대해
+$r:\mathbb R^n\to\mathbb R^m$ ($m\ge n$) 에 대해 다음 함수를 정한다.
 
 $$
-\min\_{x\in\mathbb R^n} f(x), \qquad f(x)=\tfrac12\Vert r(x)\Vert^2=\tfrac12\sum\_{i=1}^m r_i(x)^2
+f(x)=\frac12\Vert r(x)\Vert^2=\frac12\sum_{i=1}^m r_i(x)^2
 $$
 
-를 푸는 것이다. $r_i$ 를 잔차(residual)라 하고, 모형 $\varphi(t;x)$ 를 자료 $(t_i,y_i)$ 에 맞추는 경우 $r_i(x)=\varphi(t_i;x)-y_i$ 다.
+$f$ 를 $\mathbb R^n$ 위에서 최소화하는 문제를 비선형 최소제곱 문제라 한다. $r_i$ 를 잔차(residual)라 하고, 모형 $\varphi(t;x)$ 를 자료 $(t_i,y_i)$ 에 맞추는 경우 $r_i(x)=\varphi(t_i;x)-y_i$ 다.
 
-직관 절의 지수 맞춤은 $x=(a,b)$, $\varphi(t;x)=ae^{bt}$ 다. 자료가 $(0,1),(1,3),(2,8)$ 이고 $x_0=(1,1)$ 이면 잔차는 $(0,\thinspace e-3,\thinspace e^2-8)\approx(0,-0.282,-0.611)$ 이고 $f(x_0)\approx 0.226$ 이다.
+직관 절의 지수 맞춤은 $x=(a,b)$, $\varphi(t;x)=ae^{bt}$ 다. 자료가 $(0,1),(1,3),(2,8)$ 이고 $x_0=(1,1)$ 이면 잔차는 $0$, $e-3\approx-0.282$, $e^2-8\approx-0.611$ 이고 $f(x_0)\approx 0.226$ 이다.
 
-$J(x)\in\mathbb R^{m\times n}$ 을 $r$ 의 Jacobi 행렬이라 하면 기울기와 [Hessian](hessian.md) 은 다음이다.
+$J(x)\in\mathbb R^{m\times n}$ 을 $r$ 의 Jacobi 행렬이라 하면 기울기는 다음이다.
 
 $$
-\nabla f(x)=J(x)^{\mathsf T}r(x), \qquad \nabla^2 f(x)=J(x)^{\mathsf T}J(x)+\sum\_{i=1}^m r_i(x)\nabla^2 r_i(x)
+\nabla f(x)=J(x)^{\mathsf T}r(x)
+$$
+
+[Hessian](hessian.md) 은 다음이다.
+
+$$
+\nabla^2 f(x)=J(x)^{\mathsf T}J(x)+\sum_{i=1}^m r_i(x)\nabla^2 r_i(x)
 $$
 
 기울기가 Jacobi 행렬과 잔차의 곱만으로 계산되는 점이 일반 최적화 문제와 다르다.
 
 ## Gauss–Newton 법
 
-**Gauss–Newton 법(Gauss–Newton method)** 은 Hessian 의 둘째 항을 버린
+Hessian 의 둘째 항을 버린 다음 방정식을 풀어 $x_{k+1}=x_k+p_k$ 로 가는 반복을 **Gauss–Newton 법(Gauss–Newton method)** 이라 한다.
 
 $$
 J_k^{\mathsf T}J_k\thinspace p_k = -J_k^{\mathsf T}r_k
 $$
 
-를 풀어 $x_{k+1}=x_k+p_k$ 로 가는 반복이다. $J_k$ 의 열 계수가 $n$ 이면(full column rank) $J_k^{\mathsf T}J_k$ 가 양정부호여서 $p_k$ 가 하강방향이다. 이 식은 선형화한 잔차의 제곱합 $\tfrac12\Vert r_k+J_kp\Vert^2$ 를 최소화하는 정규방정식과 같고, 실제로는 $J_k$ 의 QR 분해(QR decomposition)나 [특이값 분해](singular-value-decomposition.md)로 푼다. 위의 지수 맞춤에서 Jacobi 행렬의 행은 $(e^{bt_i},\thinspace at_ie^{bt_i})$ 이고, 첫 걸음은 $p_0\approx(0.0799,\thinspace 0.0021)$ 이며 $f(x_0+p_0)\approx 0.0050$ 이다.
+$J_k$ 의 열 순위가 $n$ 이면(full column rank) $J_k^{\mathsf T}J_k$ 가 양정부호여서 $p_k$ 가 하강방향이다. 이 식은 선형화한 잔차의 제곱합 $\Vert r_k+J_kp\Vert^2/2$ 를 최소화하는 정규방정식과 같고, 실제로는 $J_k$ 의 QR 분해(QR decomposition)나 [특이값 분해](singular-value-decomposition.md)로 푼다. 위의 지수 맞춤에서 Jacobi 행렬의 행은 $(e^{bt_i},\thinspace at_ie^{bt_i})$ 이고, 첫 걸음은 $p_0\approx(0.0799,\thinspace 0.0021)$ 이며 $f(x_0+p_0)\approx 0.0050$ 이다.
 
 ## Levenberg–Marquardt 법
 
-**Levenberg–Marquardt 법(Levenberg–Marquardt method)** 은 감쇠 모수(damping parameter) $\lambda_k\ge 0$ 을 두고
+감쇠 모수(damping parameter) $\lambda_k\ge 0$ 을 두고 다음 방정식을 푸는 반복을 **Levenberg–Marquardt 법(Levenberg–Marquardt method)** 이라 한다.
 
 $$
 (J_k^{\mathsf T}J_k+\lambda_k D_k)\thinspace p_k = -J_k^{\mathsf T}r_k
 $$
 
-를 푸는 반복이다. $D_k$ 는 양정부호 대각행렬로 $I$ 거나 $J_k^{\mathsf T}J_k$ 의 대각성분을 모은 것이다. $\lambda_k$ 는 걸음을 받아들일 때 줄이고 거부할 때 키운다.
+$D_k$ 는 양정부호 대각행렬로 $I$ 거나 $J_k^{\mathsf T}J_k$ 의 대각성분을 모은 것이다. $\lambda_k$ 는 걸음을 받아들일 때 줄이고 거부할 때 키운다.
 
 $\lambda_k\to 0$ 에서 걸음이 Gauss–Newton 걸음이 되고, $\lambda_k\to\infty$ 에서 $-J_k^{\mathsf T}r_k/\lambda_k$ 로 [경사하강법](gradient-descent.md)의 걸음에 비례한다. 위의 지수 맞춤에서 $D_k=I$, $\lambda_0=10$ 이면 $p_0\approx(0.0285,\thinspace 0.0275)$ 로 길이가 Gauss–Newton 걸음의 절반쯤이고, $f$ 는 $0.0088$ 로 준다.
 
 # 성질
 
-## 신뢰영역 부분문제와의 동등성
+## 신뢰영역 부분문제와 같은 걸음
 
-정리. $D_k=I$ 일 때, Levenberg–Marquardt 걸음 $p_k$ 가 $\lambda_k\gt 0$ 에서 정의되면 $p_k$ 는 $\Delta_k=\Vert p_k\Vert$ 로 둔 [신뢰영역 방법](trust-region.md)의 부분문제
+정리. $D_k=I$ 이고 Levenberg–Marquardt 걸음 $p_k$ 가 $\lambda_k\gt 0$ 에서 정의된다고 하자. 그러면 $p_k$ 는 $\Delta_k=\Vert p_k\Vert$ 로 둔 [신뢰영역 방법](trust-region.md)의 다음 부분문제의 전역해다.
 
 $$
-\min\_{\Vert p\Vert\le\Delta_k} \tfrac12\Vert r_k+J_kp\Vert^2
+\min_{\Vert p\Vert\le\Delta_k} \frac12\Vert r_k+J_kp\Vert^2
 $$
-
-의 전역해다.
 
 신뢰영역 부분문제의 전역해의 특성은 어떤 $\lambda\ge 0$ 에서 $(B+\lambda I)p=-g$, 상보성, $B+\lambda I\succeq 0$ 이 성립하는 것이다. $B=J_k^{\mathsf T}J_k$ 는 준양정부호이므로 셋째 조건이 모든 $\lambda\ge 0$ 에서 성립하고, 첫 조건이 Levenberg–Marquardt 방정식이며, $\Delta_k$ 를 $\Vert p_k\Vert$ 로 잡았으므로 상보성도 성립한다.
 
@@ -74,19 +78,25 @@ $$
 
 ## 국소 수렴률
 
-정리. $x^\ast$ 가 극소점이고 $J(x^\ast)$ 의 열 계수가 $n$ 이면 Gauss–Newton 법은 $x^\ast$ 근방에서 선형 수렴하고, 수렴 인자는 버린 Hessian 항 $S(x^\ast)=\sum_ir_i(x^\ast)\nabla^2r_i(x^\ast)$ 의 크기로 정해진다[^1].
+Gauss–Newton 법이 버린 Hessian 항을 다음과 같이 쓴다.
+
+$$
+S(x)=\sum_{i=1}^m r_i(x)\nabla^2r_i(x)
+$$
+
+정리. $x^\ast$ 가 극소점이고 $J(x^\ast)$ 의 열 순위가 $n$ 이면 Gauss–Newton 법은 $x^\ast$ 근방에서 선형 수렴하고, 수렴 인자는 $S(x^\ast)$ 의 크기로 정해진다[^1]. $J$ 와 $S$ 를 $x^\ast$ 에서의 값으로 두면 다음 부등식이 성립한다.
 
 $$
 \Vert x_{k+1}-x^\ast\Vert \le \Vert (J^{\mathsf T}J)^{-1}S\Vert\thinspace\Vert x_k-x^\ast\Vert + O(\Vert x_k-x^\ast\Vert^2)
 $$
 
-이므로 $\Vert (J^{\mathsf T}J)^{-1}S\Vert\lt 1$ 에서 수렴한다. $r(x^\ast)=0$ 인 영잔차 문제(zero-residual problem)에서는 $S(x^\ast)=0$ 이므로 2차 수렴이다. 그래서 잔차가 작은 문제에서 Gauss–Newton 법은 Hessian 을 계산하지 않고도 [Newton 법](newton-method.md)에 가까운 속도를 낸다.
+그러므로 $\Vert (J^{\mathsf T}J)^{-1}S\Vert\lt 1$ 에서 수렴한다. $r(x^\ast)=0$ 인 영잔차 문제(zero-residual problem)에서는 $S(x^\ast)=0$ 이므로 2차 수렴이다. 그래서 잔차가 작은 문제에서 Gauss–Newton 법은 Hessian 을 계산하지 않고도 [Newton 법](newton-method.md)에 가까운 속도를 낸다.
 
 잔차가 큰 문제에서는 $S$ 가 커서 수렴이 느리거나 발산한다. 그 경우 버린 항을 할선 조건(secant condition)으로 근사하는 [준Newton 법](quasi-newton-methods.md)의 갱신을 $J^{\mathsf T}J$ 에 더한다.
 
 ## 전역 수렴
 
-Levenberg–Marquardt 법은 신뢰영역 방법의 특수 경우이므로 그 전역 수렴 정리를 물려받는다. $r$ 이 연속미분가능하고 $J$ 가 유계인 영역에서 $\lim\_{k\to\infty}\Vert J_k^{\mathsf T}r_k\Vert=0$ 이고, 초깃값에 조건이 없다. Gauss–Newton 법 자체는 이 보장이 없고, 걸음이 1차 근사가 맞는 범위를 넘으면 제곱합이 커진다.
+Levenberg–Marquardt 법은 신뢰영역 방법의 특수 경우이므로 그 전역 수렴 정리를 물려받는다. $r$ 이 연속미분가능하고 $J$ 가 유계인 영역에서 $k\to\infty$ 일 때 $\Vert J_k^{\mathsf T}r_k\Vert\to 0$ 이고, 초깃값에 조건이 없다. Gauss–Newton 법 자체는 이 보장이 없고, 걸음이 1차 근사가 맞는 범위를 넘으면 제곱합이 커진다.
 
 ## 모수의 식별 가능성
 

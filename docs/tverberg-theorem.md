@@ -18,13 +18,13 @@ $d$ 차원 공간에서 $r$ 무리로 나누는 데 필요한 점의 수는 $(r-
 
 ## Tverberg 분할
 
-$\mathbb R^d$ 의 점 $x_1,\dots,x_N$ 의 첨자를 서로 겹치지 않는 공집합 아닌 부분 $P_1,\dots,P_r$ 로 나눈 것이
+$\mathbb R^d$ 의 점 $x_1,\dots,x_N$ 의 첨자를 서로 겹치지 않는 공집합 아닌 부분 $P_1,\dots,P_r$ 로 나눈 것이 다음을 만족하면 **Tverberg 분할(Tverberg partition)** 이라 한다.
 
 $$
 \bigcap_{j=1}^r\mathrm{conv}\lbrace x_i : i\in P_j\rbrace\ne\varnothing
 $$
 
-을 만족하면 이를 **Tverberg 분할(Tverberg partition)** 이라 하고, 교집합의 점을 **Tverberg 점(Tverberg point)** 이라 한다. 여기서 $\mathrm{conv}$ 는 볼록 껍질(convex hull)이다.
+여기서 $\mathrm{conv}$ 는 볼록 껍질(convex hull)이다. 교집합의 점을 **Tverberg 점(Tverberg point)** 이라 한다.
 
 직관 절의 점 $1,\dots,5$ 에서 $\lbrace 3\rbrace,\lbrace 1,5\rbrace,\lbrace 2,4\rbrace$ 는 $r=3$ 인 Tverberg 분할이고 Tverberg 점은 $3$ 하나다. 정사각형의 두 대각선은 $r=2$ 인 Tverberg 분할이고 Tverberg 점은 중심이다.
 
@@ -42,19 +42,25 @@ $r=2$ 인 경우, 곧 점 $d+2$ 개를 둘로 나누는 진술은 Radon 정리(R
 
 ## Sarkaria 의 증명
 
-Sarkaria 의 증명은 다음과 같다.[^3] $\mathbb R^{r-1}$ 의 벡터 $v_1,\dots,v_r$ 을 $\sum_jv_j=0$ 이고 그 가운데 어느 $r-1$ 개도 일차독립이 되게 잡는다. 정삼각형이나 정단체의 꼭짓점을 무게중심에서 본 벡터가 그런 예다. 이때 $w_j\in\mathbb R^{d+1}$ 에 대해
+Sarkaria 의 증명은 다음과 같다.[^3] $\mathbb R^{r-1}$ 의 벡터 $v_1,\dots,v_r$ 을 합이 $0$ 이고 그 가운데 어느 $r-1$ 개도 일차독립이 되게 잡는다. 정삼각형이나 정단체의 꼭짓점을 무게중심에서 본 벡터가 그런 예다. 이때 $w_j\in\mathbb R^{d+1}$ 에 대해 다음 동치가 성립한다.
 
 $$
 \sum_{j=1}^r w_j\otimes v_j=0 \iff w_1=w_2=\cdots=w_r
 $$
 
-이다. $y_i=(x_i,1)\in\mathbb R^{d+1}$ 로 두고 $D=(d+1)(r-1)$ 차원 공간 $\mathbb R^{d+1}\otimes\mathbb R^{r-1}$ 에서 $C_i=\lbrace y_i\otimes v_j : j=1,\dots,r\rbrace$ 를 생각한다. $C_i$ 의 평균이 $0$ 이므로 원점은 각 $\mathrm{conv}(C_i)$ 에 들고, 집합의 개수 $N$ 은 $D+1$ 이다.
+$y_i=(x_i,1)\in\mathbb R^{d+1}$ 로 두고 $D=(d+1)(r-1)$ 차원 공간 $\mathbb R^{d+1}\otimes\mathbb R^{r-1}$ 에서 $C_i=\lbrace y_i\otimes v_j : j=1,\dots,r\rbrace$ 를 생각한다. $C_i$ 의 평균이 $0$ 이므로 원점은 각 $\mathrm{conv}(C_i)$ 에 들고, 집합의 개수 $N$ 은 $D+1$ 이다.
 
-다색 Carathéodory 정리로 $j(i)$ 를 골라 $\sum_i\lambda_iy_i\otimes v_{j(i)}=0$, $\lambda_i\ge 0$, $\sum_i\lambda_i=1$ 이 되게 한다. $P_j=\lbrace i : j(i)=j\rbrace$ 로 묶으면 위의 동치에서 $w_j=\sum_{i\in P_j}\lambda_iy_i$ 가 $j$ 에 무관하다. 마지막 좌표에서 $\sum_{i\in P_j}\lambda_i=1/r$ 이 모든 $j$ 에서 같으므로 각 $P_j$ 는 공집합이 아니고, 앞의 $d$ 개 좌표에서 $r\sum_{i\in P_j}\lambda_ix_i$ 가 모든 $\mathrm{conv}\lbrace x_i : i\in P_j\rbrace$ 에 공통인 점이다.
+다색 Carathéodory 정리로 첨자 $j(i)$ 와 합이 $1$ 인 $\lambda_i\ge 0$ 을 골라 다음이 성립하게 한다.
+
+$$
+\sum_{i=1}^N\lambda_iy_i\otimes v_{j(i)}=0
+$$
+
+$P_j=\lbrace i : j(i)=j\rbrace$ 로 묶고 $w_j$ 를 $i\in P_j$ 에 걸친 $\lambda_iy_i$ 의 합으로 두면, 위의 동치에서 $w_j$ 가 $j$ 에 무관하다. 마지막 좌표를 보면 $P_j$ 에 걸친 $\lambda_i$ 의 합이 모든 $j$ 에서 $1/r$ 로 같으므로 각 $P_j$ 는 공집합이 아니다. 앞의 $d$ 개 좌표에 $r$ 을 곱한 점, 곧 $P_j$ 의 점들을 무게 $r\lambda_i$ 로 평균한 점이 모든 $\mathrm{conv}\lbrace x_i : i\in P_j\rbrace$ 에 공통인 점이다.
 
 ## 개수의 최선성
 
-$\mathbb R^d$ 의 점 $(r-1)(d+1)$ 개를 일반 위치(general position)에 두면 Tverberg 분할이 존재하지 않는다. 부분 $P_j$ 의 볼록 껍질은 차원이 $\vert P_j\vert-1$ 인 아핀 부분공간에 들고, 일반 위치에서 이런 부분공간 $r$ 개가 한 점에서 만나려면 여차원의 합 $\sum_j(d-\vert P_j\vert+1)$ 이 $d$ 이하여야 한다. 이는 $\sum_j\vert P_j\vert\ge (r-1)(d+1)+1$ 과 동치다.
+$\mathbb R^d$ 의 점 $(r-1)(d+1)$ 개를 일반 위치(general position)에 두면 Tverberg 분할이 존재하지 않는다. 부분 $P_j$ 의 볼록 껍질은 차원이 $\vert P_j\vert-1$ 인 아핀 부분공간에 들고, 그 여차원은 $d-\vert P_j\vert+1$ 이다. 일반 위치에서 이런 부분공간 $r$ 개가 한 점에서 만나려면 여차원을 모두 더한 값이 $d$ 이하여야 한다. 이는 $\vert P_j\vert$ 를 모두 더한 점의 수가 $(r-1)(d+1)+1$ 이상이라는 조건과 동치다.
 
 ## 중심점
 
@@ -74,11 +80,11 @@ $N=(r-1)(d+1)$ 차원 단체 $\Delta^N$ 에서 $\mathbb R^d$ 로 가는 연속�
 - Helly 정리의 증명에 $r=2$ 인 경우, 곧 Radon 정리를 쓴다.
 - 위상적 Tverberg 정리는 Borsuk–Ulam 정리의 등변 위상수학(equivariant topology) 방법이 조합기하에 쓰이는 예다.
 
-[^1]: H. Tverberg, *A generalization of Radon's theorem*, J. London Math. Soc. **41** (1966), 123–128.
-[^2]: I. Bárány, *A generalization of Carathéodory's theorem*, Discrete Math. **40** (1982), 141–152.
-[^3]: K. S. Sarkaria, *Tverberg's theorem via number fields*, Israel J. Math. **79** (1992), 317–320.
-[^4]: I. Bárány, S. B. Shlosman, A. Szűcs, *On a topological generalization of a theorem of Tverberg*, J. London Math. Soc. (2) **23** (1981), 158–164.
-[^5]: P. V. M. Blagojević, F. Frick, G. M. Ziegler, *Barycenters of polytope skeleta and counterexamples to the topological Tverberg conjecture, via constraints*, J. Eur. Math. Soc. **21** (2019). Frick 의 반례와 그 구성이 정리되어 있다.
+[^1]: H. Tverberg, *A generalization of Radon's theorem*, J. London Math. Soc. 41 (1966), 123–128.
+[^2]: I. Bárány, *A generalization of Carathéodory's theorem*, Discrete Math. 40 (1982), 141–152.
+[^3]: K. S. Sarkaria, *Tverberg's theorem via number fields*, Israel J. Math. 79 (1992), 317–320.
+[^4]: I. Bárány, S. B. Shlosman, A. Szűcs, *On a topological generalization of a theorem of Tverberg*, J. London Math. Soc. (2) 23 (1981), 158–164.
+[^5]: P. V. M. Blagojević, F. Frick, G. M. Ziegler, *Barycenters of polytope skeleta and counterexamples to the topological Tverberg conjecture, via constraints*, J. Eur. Math. Soc. 21 (2019). Frick 의 반례와 그 구성이 정리되어 있다.
 [^6]: M. Özaydin, *Equivariant maps for the symmetric group*, preprint, University of Wisconsin–Madison, 1987.
 
 # 연관 문서

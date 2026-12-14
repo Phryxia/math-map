@@ -1,6 +1,6 @@
 # 진행 04-optimization-ml
 
-상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 214/275. 다음 문서는 215번 trust-region.
+상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 224/275. 다음 문서는 225번 sequential-posted-pricing.
 순서: `node dev/graph.mjs topo` 순서(묶음 문서만).
 
 ## 끝낸 문서
@@ -149,5 +149,15 @@
 | iterative-learning-control | \_ 제거, P 성분 정의를 cases 블록으로, "자리"를 시각으로, 표와 노름 1.732 부터 0.090 까지 재확인 |
 | repetitive-control | \_ 제거, "자리"를 각도와 시각으로, 처음 주기 입력 설명을 모의 실험에 맞게 고침, 근의 위치 문장 정리 |
 | smith-predictor | \_ 제거, "닿는" 표현 교체, Youla 절 제목의 이중 조사 제거, 위상 여유 84.6도와 0.475 초 재확인 |
+| trust-region | 부분문제와 감소 비율을 블록 앞 문장으로 정의, Cauchy 점과 KKT 조건 블록 분리, \_ 제거, "자리", "닿거나" 교체, 각주 굵은 권호 제거, 수치 재확인 |
+| nonlinear-least-squares | 기울기와 Hessian 블록 분리, 열 계수를 열 순위로, S(x) 블록 정의, 극한 인라인을 말로, 잔차 나열을 짧게, GN과 LM 한 걸음 수치 재확인 |
+| trust-region-policy-optimization | 한 줄 블록을 줄 나눔, 방문분포와 평균 KL 블록 정의, D_KL^max 표기, KL 값과 이점 식을 블록으로, "자리" 교체, 활용 굵은 글씨 제거 |
+| tube-based-mpc | "붙여" 교체, Minkowski 합과 Pontryagin 차를 말로, 조건 블록 분리, 종단 집합을 새 기호로, \_ 제거, 보수성 문장 보강 |
+| turnpike-property | \_ 제거, \text 최적화 블록을 합 블록과 문장으로, \char35 정의를 말로, qquad 분리, 인라인 분수와 적분을 블록으로, 표와 15주, -10/3, 1.996 재확인 |
+| tverberg-theorem | 분할 정의를 블록 앞 문장으로, 동치 블록 앞 문장, 인라인 합을 블록과 말로, 각주 굵은 권호 제거 |
+| variance-reduced-gradient-methods | 유한합 블록 앞 문장, SVRG와 SAGA qquad 분리, "자리" 교체, 이중 조사 제거, SVRG와 SAGA 두 걸음 수치 재확인 |
+| variational-autoencoder | 인라인 적분을 말로, ELBO와 생성모형 정의를 블록 앞으로, qquad 분리, tfrac 제거, 이중 조사 제거, KL 0.125 재확인 |
+| vickrey-auction | 인라인 분수를 슬래시로, "자리" 교체, 유보 가격 기대 수입 5/12 재확인 |
+| revenue-equivalence-theorem | 인라인 적분 두 곳을 말과 블록으로, 인라인 분수를 슬래시로, 이중 조사와 "자리" 교체, 첫째 가격과 전원 지불 입찰액 재확인 |
 
 ## 남긴 문제(아이겐이 정할 것, 확인하지 못한 것)

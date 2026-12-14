@@ -2,20 +2,22 @@
 
 # 개요
 
-**변분 오토인코더(variational autoencoder, VAE)** 는 잠재변수 생성모형의 디코더와 근사 사후분포의 인코더를 신경망으로 두고, 로그 가능도의 변분 하계를 함께 최대화해 학습하는 모형이다. 손글씨 숫자 그림을 숨은 좌표 몇 개 $z$ 에서 신경망으로 만들어 내는 모형을 학습하려면 그림이 나올 확률 $p(x)=\int p(x\mid z)p(z)\thinspace dz$ 를 계산해야 하는데, 신경망이 들어간 이 적분은 닫힌 꼴로 풀리지 않는다. 변분 오토인코더는 그림에서 $z$ 를 추정하는 두 번째 신경망을 함께 두고, 이 확률의 로그의 하계를 대신 최대화한다.
+**변분 오토인코더(variational autoencoder, VAE)** 는 잠재변수 생성모형의 디코더와 근사 사후분포의 인코더를 신경망으로 두고, 로그 가능도의 변분 하계를 함께 최대화해 학습하는 모형이다. 손글씨 숫자 그림을 숨은 좌표 몇 개 $z$ 에서 신경망으로 만들어 내는 모형을 학습하려면 그림이 나올 확률 $p(x)$ 를 계산해야 한다. 이 확률은 $p(x\mid z)p(z)$ 를 $z$ 에 대해 적분한 값인데, 신경망이 들어간 이 적분은 닫힌 꼴로 풀리지 않는다. 변분 오토인코더는 그림에서 $z$ 를 추정하는 두 번째 신경망을 함께 두고, 이 확률의 로그의 하계를 대신 최대화한다.
 
 # 직관
 
 [확률적 PCA](probabilistic-pca.md)(principal component analysis)는 잠재변수 $z$ 를 Gauss 분포에서 뽑고 선형변환한 뒤 등방성 잡음을 더해 데이터를 만든다. 선형이라는 가정 덕분에 사후분포 $p(z\mid x)$ 가 Gauss 로 닫힌 형태로 나오고, 최대가능도 해가 고전 PCA 와 일치한다.
 
-$z\mapsto x$ 를 신경망으로 바꾸면 표현력이 늘지만 주변가능도 $p(x)=\int p(x\mid z)p(z)\thinspace dz$ 의 적분이 닫히지 않고 사후분포도 계산할 수 없다. 최대가능도 학습의 두 축이 동시에 막힌다.
+$z\mapsto x$ 를 신경망으로 바꾸면 표현력이 늘지만, $p(x\mid z)p(z)$ 를 $z$ 에 대해 적분한 주변가능도 $p(x)$ 가 닫힌 형태로 나오지 않고 사후분포도 계산할 수 없다. 최대가능도 학습의 두 축이 동시에 막힌다.
 
-$\log p(x)$ 를 직접 계산할 수 없으니 임의의 분포 $q(z)$ 를 끼워 넣고 $\log$ 의 오목성에 [Jensen 부등식](jensen-inequality.md)을 쓴다. 이렇게 얻은 하계가 ELBO(evidence lower bound)이고, 기댓값 안에 로그가 들어가 있으므로 표본으로 추정할 수 있다.
+$\log p(x)$ 를 직접 계산할 수 없으니 임의의 분포 $q(z)$ 를 끼워 넣고 $\log$ 의 오목성에 [Jensen 부등식](jensen-inequality.md)을 쓰면 다음 하계가 나온다.
 
 $$
 \log p(x)=\log\int p(x,z)\thinspace dz=\log\mathbb E_{q}\Big[\frac{p(x,z)}{q(z)}\Big]
 \thinspace\ge\thinspace \mathbb E_{q}\Big[\log\frac{p(x,z)}{q(z)}\Big]
 $$
+
+이 하계를 ELBO(evidence lower bound)라 부른다. 기댓값 안에 로그가 들어가 있으므로 표본으로 추정할 수 있다.
 
 하계와 $\log p(x)$ 의 차이는 $q$ 와 참 사후분포 사이의 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)이므로, $q$ 가 사후분포와 같을 때만 등호가 성립한다. ELBO 를 $q$ 에 대해 최대화하면 사후분포 근사가 되고 $\theta$ 에 대해 최대화하면 가능도가 올라가므로, 목적함수 하나가 추론과 학습을 함께 수행한다.
 
@@ -27,11 +29,13 @@ $$
 
 ## 생성모형
 
+VAE 의 **생성모형(generative model)** 은 다음 결합분포다.
+
 $$
-p_\theta(x,z)=p(z)\thinspace p_\theta(x\mid z),\qquad p(z)=\mathcal N(0,I)
+p_\theta(x,z)=p(z)\thinspace p_\theta(x\mid z)
 $$
 
-VAE 의 **생성모형(generative model)** 은 위의 결합분포이고, $p_\theta(x\mid z)$ 의 모수를 $z$ 에서 계산하는 신경망을 **디코더(decoder)** 라 한다. 연속 데이터면 $\mathcal N(\mu_\theta(z),\sigma^2I)$ 이고, 이진 데이터면 Bernoulli 다. $z$ 와 $x$ 가 1 차원이고 디코더가 $\mu_\theta(z)=2z$ 이면 $x$ 의 주변분포는 $\mathcal N(0,4+\sigma^2)$ 이고, 이것이 확률적 PCA 의 경우다.
+사전분포는 $p(z)=\mathcal N(0,I)$ 로 둔다. $p_\theta(x\mid z)$ 의 모수를 $z$ 에서 계산하는 신경망을 **디코더(decoder)** 라 한다. 연속 데이터면 $\mathcal N(\mu_\theta(z),\sigma^2I)$ 이고, 이진 데이터면 Bernoulli 다. $z$ 와 $x$ 가 1 차원이고 디코더가 $\mu_\theta(z)=2z$ 이면 $x$ 의 주변분포는 $\mathcal N(0,4+\sigma^2)$ 이고, 이것이 확률적 PCA 의 경우다.
 
 ## 변분 사후분포
 
@@ -47,11 +51,13 @@ $\mu_\phi$ 와 $\log\sigma^2_\phi$ 를 출력하는 신경망을 **인코더(enc
 
 ## ELBO
 
+데이터 $x$ 의 ELBO 는 다음 값이다.
+
 $$
 \mathcal L(\theta,\phi;x)=\mathbb E_{q_\phi(z\mid x)}\big[\log p_\theta(x\mid z)\big]-\mathrm{KL}\big(q_\phi(z\mid x)\thinspace\Vert\thinspace p(z)\big)
 $$
 
-이 값을 데이터 $x$ 의 ELBO 라 한다. 첫 항이 복원항(reconstruction term), 둘째가 정칙화항(regularization term)이다. 위의 $\mathbb E_q[\log p(x,z)-\log q(z)]$ 를 정리한 것과 같다.
+첫 항이 복원항(reconstruction term), 둘째가 정칙화항(regularization term)이다. 위의 $\mathbb E_q[\log p(x,z)-\log q(z)]$ 를 정리한 것과 같다.
 
 $q$ 와 $p(z)$ 가 모두 Gauss 이므로 KL 항은 닫힌 형태다.
 
@@ -59,7 +65,7 @@ $$
 \mathrm{KL}=\frac12\sum_{j=1}^d\big(\mu_j^2+\sigma_j^2-1-\log\sigma_j^2\big)
 $$
 
-복원항만 표본으로 추정하면 되고, 실무에서는 표본 하나로도 충분하다. 위의 $q=\mathcal N(0.5,1)$ 이면 KL 항은 $\tfrac12(0.25+1-1-0)=0.125$ 다.
+복원항만 표본으로 추정하면 되고, 실무에서는 표본 하나로도 충분하다. 위의 $q=\mathcal N(0.5,1)$ 이면 KL 항은 $(0.25+1-1-0)/2=0.125$ 다.
 
 ## 재매개화 추정량
 
@@ -96,7 +102,7 @@ $q(z)=\mathbb E_x[q(z\mid x)]$ 는 총합 사후분포다. 첫 항은 잠재변�
 
 ELBO 가 $\log p(x)$ 의 하계일 뿐 표현 학습의 목적함수가 아닌 것이 원인이다. 대응책으로 KL 항에 가중치를 두거나($\beta$ VAE), KL 에 하한을 두어 일정량의 정보를 강제하거나, 디코더의 표현력을 제한한다. $\beta\gt 1$ 은 잠재변수의 축을 분리해 해석 가능한 표현을 준다.
 
-## 확률적 PCA 와의 관계
+## 확률적 PCA 와 같아지는 경우
 
 디코더를 선형 $\mu_\theta(z)=Wz+b$ 로, 관측 잡음을 등방성 Gauss 로 두면 모형 자체가 확률적 PCA 다. 이때 참 사후분포가 Gauss 이므로 변분족이 그것을 포함하고, ELBO 의 최댓값이 실제 $\log p(x)$ 와 같아진다.
 
