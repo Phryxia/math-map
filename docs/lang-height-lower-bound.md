@@ -22,7 +22,7 @@ $$
 
 직관 절의 $y^2=x^3+99$ 는 $\Delta_E=-2^4\cdot 3^7\cdot 11^2$ 이고, 어느 소수 $p$ 에서도 $p^{12}$ 이 $\Delta_E$ 를 나누지 않으므로 이 방정식이 최소다. $2P$ 의 $x$ 좌표가 정수가 아니므로 [Nagell–Lutz 정리](nagell-lutz-theorem.md)에 따라 $P$ 는 비틀림점이 아니다.
 
-수체 $K$ 위에서는 $\log\vert\Delta_E\vert$ 를 최소 판별 아이디얼의 노름의 로그로 바꾸고, 상수 $c$ 가 $K$ 에 의존하는 꼴로 진술한다. $\hat h$ 를 $\tfrac12$ 배로 정규화하는 문헌도 있으므로 $c$ 의 값은 정규화에 따라 달라진다.
+수체 $K$ 위에서는 $\log\vert\Delta_E\vert$ 를 최소 판별 아이디얼의 노름의 로그로 바꾸고, 상수 $c$ 가 $K$ 에 의존하는 꼴로 진술한다. $\hat h$ 를 $1/2$ 배로 정규화하는 문헌도 있으므로 $c$ 의 값은 정규화에 따라 달라진다.
 
 # 성질
 
@@ -46,7 +46,7 @@ $\mathbb Q$ 위의 모든 타원곡선에 대한 진술은 증명되지 않았�
 
 # 활용
 
-- 조절자의 하한. $E(\mathbb Q)$ 를 비틀림으로 나눈 몫은 높이 쌍을 내적으로 하는 [격자](lattices.md)이고, 이 추측은 그 격자의 가장 짧은 벡터의 길이 제곱이 $c\log\vert\Delta_E\vert$ 이상이라는 진술이다. 순위가 $r$ 인 곡선에서 격자 문서의 Minkowski 둘째 정리(Minkowski's second theorem)에 따라 조절자 $\mathrm{Reg}\_E$ 는 연속 최소의 제곱을 곱한 값의 상수배 이상이므로, $(c\log\vert\Delta_E\vert)^r$ 의 상수배 이상이다.
+- 조절자의 하한. $E(\mathbb Q)$ 를 비틀림으로 나눈 몫은 높이 쌍을 내적으로 하는 [격자](lattices.md)이고, 이 추측은 그 격자의 가장 짧은 벡터의 길이 제곱이 $c\log\vert\Delta_E\vert$ 이상이라는 진술이다. 순위가 $r$ 인 곡선에서 격자 문서의 Minkowski 둘째 정리(Minkowski's second theorem)에 따라 조절자 $\mathrm{Reg_E}$ 는 연속 최소의 제곱을 곱한 값의 상수배 이상이므로, $(c\log\vert\Delta_E\vert)^r$ 의 상수배 이상이다.
 - 정수점 개수. Hindry 와 Silverman 은 같은 논문에서 높이 하한으로 높이가 작은 점의 개수를 세어, 정수점의 개수를 순위와 Szpiro 비로 쓴 상계를 얻었다.[^2]
 
 [^1]: S. Lang, *Elliptic Curves: Diophantine Analysis*, Grundlehren der mathematischen Wissenschaften 231, Springer, 1978.

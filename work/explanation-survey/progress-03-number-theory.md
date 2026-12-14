@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (141/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 142 orthogonal-modular-forms.
+상태: 진행 중 (151/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 152 bernoulli-numbers.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -154,5 +154,15 @@
 | overconvergent-modular-symbols | 분포 공간을 Tate 대수의 쌍대로 고치고 측도는 보통 경우에만이라고 적었으며 임계 기울기 진술을 바로잡았다 |
 | eigenvariety | 무게 공간이 원판 p−1 개인 이유를 적고 고유곡선 구성의 레벨과 기울기 11 근의 고전성을 바로잡았다 |
 | pisot-numbers | 거듭제곱 합과 Pisot 정리의 합을 블록으로 빼고 Salem 수의 상반성 논증과 Smyth 정리 진술을 바로잡았다 |
+| orthogonal-modular-forms | 이차형식을 −det 로 바꿔 직관 절의 행렬이 대칭공간 조건을 만족함을 계산으로 보이고, n=1 격자의 서명과 quasi-pullback 을 바로잡았다 |
+| shimura-varieties | 아래첨자 표기를 고치고 Hecke 대응을 레벨 K∩gKg⁻¹ 의 두 사상으로 바로잡았다 |
+| andre-oort-conjecture | 아래첨자 표기와 높이 상한을 말하는 문장을 고쳤다 |
+| szpiro-conjecture | 판별식 지수와 Tate 매개변수의 p 진 지수가 같다는 문장을 바로잡았다 |
+| lang-height-lower-bound | 인라인 분수와 조절자 표기를 고쳤다 |
+| tamagawa-numbers | 아래첨자와 인라인 곱을 고치고 BSD 의 c_v 와 Eichler 질량 공식의 가중치를 바로잡았다 |
+| tate-curve | 정의식과 j 전개, 비분해 경우의 집합을 블록으로 빼고 성분군 계산이 분해 환원에서 성립함을 밝혔다 |
+| dirichlet-divisor-problem | 합과 대입식, 유수 계산을 블록으로 빼고 d(n) 의 상계 문장을 바로잡았다 |
+| riemann-zeta | 인라인 합과 분수를 블록으로 빼고 3-4-1 논증의 로그 전개를 적었으며 Eisenstein 급수의 상수항을 ζ(1−k)/2 로 바로잡았다 |
+| apery-theorem | 점화식을 줄 나눔하고 n=0 Beukers 적분의 항별 계산을 적었다. 표와 q_nζ(3)−p_n 값은 계산으로 확인했다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 다음 문서: 위상순 142 orthogonal-modular-forms.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 다음 문서: 위상순 152 bernoulli-numbers.

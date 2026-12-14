@@ -21,9 +21,11 @@ $$
 $\vert q\vert\lt1$ 인 $q\in K^{\times}$ 에 대해
 
 $$
-s_k(q)=\sum_{n\ge1}\frac{n^kq^n}{1-q^n},\qquad
-a_4(q)=-5\thinspace s_3(q),\qquad
-a_6(q)=-\frac{5\thinspace s_3(q)+7\thinspace s_5(q)}{12}
+\begin{aligned}
+s_k(q)&=\sum_{n\ge1}\frac{n^kq^n}{1-q^n}\cr
+a_4(q)&=-5\thinspace s_3(q)\cr
+a_6(q)&=-\frac{5\thinspace s_3(q)+7\thinspace s_5(q)}{12}
+\end{aligned}
 $$
 
 로 두면 두 급수가 $K$ 에서 수렴하고
@@ -32,15 +34,23 @@ $$
 E_q:\ y^2+xy=x^3+a_4(q)\thinspace x+a_6(q)
 $$
 
-가 $K$ 위의 타원곡선이다. 판별식은 $\Delta=q\prod_{n\ge1}(1-q^n)^{24}$ 이고 [j 불변량](j-invariant.md)은 $q^{-1}+744+196884\thinspace q+\cdots$ 다. 예를 들어 $K=\mathbb Q_5$, $q=5$ 이면 $\Delta$ 는 $5$ 로 정확히 한 번 나뉘고 $j$ 는 $5$ 진 절댓값이 $5$ 다. 계수가 정수이고 $5$ 로 나눈 나머지 방정식이 $y^2+xy=x^3$ 이 되어, 원점에서 접선이 $y=0$ 과 $y=-x$ 두 갈래인 곡선이다.
+가 $K$ 위의 타원곡선이다. 판별식은 $\Delta=q\prod_{n\ge1}(1-q^n)^{24}$ 이고 [j 불변량](j-invariant.md)은 다음과 같다.
+
+$$
+j(E_q)=\frac{1}{q}+744+196884\thinspace q+\cdots
+$$
+
+예를 들어 $K=\mathbb Q_5$, $q=5$ 이면 $\Delta$ 는 $5$ 로 정확히 한 번 나뉘고 $j$ 는 $5$ 진 절댓값이 $5$ 다. $s_k(5)$ 의 항은 모두 $5$ 의 배수이고 $12$ 는 $5$ 진 단원이므로 계수가 $5$ 진 정수이고, $5$ 로 나눈 나머지 방정식이 $y^2+xy=x^3$ 이 되어, 원점에서 접선이 $y=0$ 과 $y=-x$ 두 갈래인 곡선이다.
 
 ## 균등화 사상
 
 $u\in\bar K^{\times}$ 에 대해
 
 $$
-X(u)=\sum_{n\in\mathbb Z}\frac{q^nu}{(1-q^nu)^2}-2\thinspace s_1(q),\qquad
-Y(u)=\sum_{n\in\mathbb Z}\frac{(q^nu)^2}{(1-q^nu)^3}+s_1(q)
+\begin{aligned}
+X(u)&=\sum_{n\in\mathbb Z}\frac{q^nu}{(1-q^nu)^2}-2\thinspace s_1(q)\cr
+Y(u)&=\sum_{n\in\mathbb Z}\frac{(q^nu)^2}{(1-q^nu)^3}+s_1(q)
+\end{aligned}
 $$
 
 가 $u\mapsto(X(u),Y(u))$ 로 동형
@@ -53,7 +63,7 @@ $$
 
 ## Tate 주기
 
-$E/K$ 가 분해 곱셈적 환원(split multiplicative reduction), 곧 나머지 곡선의 특이점에서 두 접선이 $K$ 의 잉여체 위에서 정의되는 환원을 가지면 $E\cong E_q$ 인 $q\in K^{\times}$ 가 유일하게 있고, 이 $q$ 를 $E$ 의 **Tate 주기(Tate period)** $q_E$ 라 한다. $\mathrm{ord}\_p(q_E)=-\mathrm{ord}\_p(j(E))$ 다. 위의 $E_5$ 는 Tate 주기가 $5$ 이고 $\mathrm{ord}\_5(j)=-1$ 이다.
+$E/K$ 가 분해 곱셈적 환원(split multiplicative reduction), 곧 나머지 곡선의 특이점에서 두 접선이 $K$ 의 잉여체 위에서 정의되는 환원을 가지면 $E\cong E_q$ 인 $q\in K^{\times}$ 가 유일하게 있고, 이 $q$ 를 $E$ 의 **Tate 주기(Tate period)** $q_E$ 라 한다. $\mathrm{ord_p}(q_E)=-\mathrm{ord_p}(j(E))$ 다. 위의 $E_5$ 는 Tate 주기가 $5$ 이고 $\mathrm{ord_5}(j)=-1$ 이다.
 
 # 성질
 
@@ -61,11 +71,15 @@ $E/K$ 가 분해 곱셈적 환원(split multiplicative reduction), 곧 나머지
 
 Tate 균등화 정리(Tate's uniformization theorem). $j(E)$ 의 절댓값이 $1$ 보다 크면 $E$ 는 $\bar K$ 위에서 어떤 $E_q$ 와 동형이다. $E$ 가 $K$ 위에서 $E_q$ 와 동형인 것은 $E$ 가 분해 곱셈적 환원을 가질 때다.[^1]
 
-증명의 요지. $j=q^{-1}+744+\cdots$ 를 $q$ 에 대해 형식적으로 뒤집으면 $q=j^{-1}+744\thinspace j^{-2}+\cdots$ 가 나오고, $|j|\gt1$ 에서 이 급수가 수렴한다. 얻은 $q$ 로 $E_q$ 를 세우면 $j(E_q)=j(E)$ 이므로 $\bar K$ 위에서 동형이다. $K$ 위의 동형 여부는 이차 비틀림(quadratic twist)으로 갈리고, 그 비틀림이 자명한 경우가 분해 곱셈적 환원이다. ∎
+증명의 요지. $j=q^{-1}+744+\cdots$ 를 $q$ 에 대해 형식적으로 뒤집으면 $q=j^{-1}+744\thinspace j^{-2}+\cdots$ 가 나오고, $\vert j\vert\gt1$ 에서 이 급수가 수렴한다. 얻은 $q$ 로 $E_q$ 를 세우면 $j(E_q)=j(E)$ 이므로 $\bar K$ 위에서 동형이다. $K$ 위의 동형 여부는 이차 비틀림(quadratic twist)으로 갈리고, 그 비틀림이 자명한 경우가 분해 곱셈적 환원이다. ∎
 
 ## 비분해 환원과 이차 비틀림
 
-$E$ 가 비분해 곱셈적 환원(nonsplit multiplicative reduction)을 가지면 이차 불분기 확대 $K'/K$ 위에서 분해가 되고, $E$ 는 $E_q$ 의 $K'/K$ 에 대한 이차 비틀림이다. 이 경우 $E(K)\cong\lbrace u\in K'^{\times}:N(u)\in q^{\mathbb Z}\rbrace/q^{\mathbb Z}$ 꼴로 쓴다.
+$E$ 가 비분해 곱셈적 환원(nonsplit multiplicative reduction)을 가지면 이차 불분기 확대 $K'/K$ 위에서 분해가 되고, $E$ 는 $E_q$ 의 $K'/K$ 에 대한 이차 비틀림이다. 이 경우 $K'/K$ 의 노름을 $N$ 이라 하면 $E(K)$ 는 다음 꼴로 쓴다.
+
+$$
+E(K)\cong\lbrace u\in K'^{\times}:N(u)\in q^{\mathbb Z}\rbrace/q^{\mathbb Z}
+$$
 
 ## Tate 가군의 모양
 
@@ -75,12 +89,12 @@ $$
 \rho\sim\begin{pmatrix}\chi&\ast\cr 0&1\end{pmatrix}
 $$
 
-꼴이고 $\chi$ 는 원분 지표(cyclotomic character)다. $\ast$ 는 $q$ 의 Kummer 코사이클(Kummer cocycle)이다. $\mathrm{ord}\_p(q)\neq0$ 이므로 $q$ 는 모든 $\ell^n$ 제곱근을 $K$ 안에 갖지 않고, $\ell$ 진 Tate 가군에서 이 확장은 분해되지 않는다. $E\lbrack\ell\rbrack$ 에서는 $q$ 가 $K^{\times}$ 의 $\ell$ 제곱이 아닐 때 분해되지 않는다.
+꼴이고 $\chi$ 는 원분 지표(cyclotomic character)다. $\ast$ 는 $q$ 의 Kummer 코사이클(Kummer cocycle)이다. $\mathrm{ord_p}(q)\neq0$ 이므로 $q$ 는 모든 $\ell^n$ 제곱근을 $K$ 안에 갖지 않고, $\ell$ 진 Tate 가군에서 이 확장은 분해되지 않는다. $E\lbrack\ell\rbrack$ 에서는 $q$ 가 $K^{\times}$ 의 $\ell$ 제곱이 아닐 때 분해되지 않는다.
 
 ## L 불변량
 
 $$
-\mathcal L=\frac{\log_p(q_E)}{\mathrm{ord}\_p(q_E)}
+\mathcal L=\frac{\log_p(q_E)}{\mathrm{ord_p}(q_E)}
 $$
 
 를 $E$ 의 $\mathcal L$ 불변량($\mathcal L$-invariant)이라 한다. $\log_p$ 는 $\log_p(p)=0$ 으로 $K^{\times}$ 전체로 늘린 $p$ 진 로그인 Iwasawa 로그(Iwasawa logarithm)다. 분자와 분모가 모두 Tate 주기로 정해진다.
@@ -93,7 +107,7 @@ $E$ 가 $p$ 에서 분해 곱셈적 환원을 가지면 [p 진 L 함수](p-adic-
 
 ## 곱셈적 환원 곡선의 국소점
 
-균등화에서 환원이 특이점이 아닌 점들의 부분군 $E_0(K)$ 는 $\mathcal O_K^{\times}q^{\mathbb Z}/q^{\mathbb Z}$ 에 대응한다. 그래서 성분군(component group) $E(K)/E_0(K)$ 는 $K^{\times}/\mathcal O_K^{\times}q^{\mathbb Z}\cong\mathbb Z/\mathrm{ord}\_p(q)\mathbb Z$ 이고, 그 크기 $\mathrm{ord}\_p(q)=\mathrm{ord}\_p(\Delta)$ 가 [Birch–Swinnerton-Dyer 추측](birch-swinnerton-dyer.md)에 나오는 국소 Tamagawa 수 $c_p$ 다.
+$E$ 가 분해 곱셈적 환원을 가지면, 균등화에서 환원이 특이점이 아닌 점들의 부분군 $E_0(K)$ 는 $\mathcal O_K^{\times}q^{\mathbb Z}/q^{\mathbb Z}$ 에 대응한다. 그래서 성분군(component group) $E(K)/E_0(K)$ 는 $K^{\times}/\mathcal O_K^{\times}q^{\mathbb Z}\cong\mathbb Z/\mathrm{ord_p}(q)\mathbb Z$ 이고, 그 크기 $\mathrm{ord_p}(q)=\mathrm{ord_p}(\Delta)$ 가 [Birch–Swinnerton-Dyer 추측](birch-swinnerton-dyer.md)에 나오는 국소 Tamagawa 수 $c_p$ 다.
 
 ## 모듈러 곡선의 첨점 근방
 

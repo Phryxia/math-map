@@ -18,7 +18,7 @@
 
 ## 특이 모듈러스
 
-상반평면의 점 $\tau$ 가 허수 이차 [무리수](irrational-numbers.md), 곧 정수 $a,b,c$ 에 대해 $a\tau^2+b\tau+c=0$ 이고 $D=b^2-4ac\lt 0$ 이면 $j(\tau)$ 를 **특이 모듈러스(singular modulus)** 라 한다. $\gcd(a,b,c)=1$ 일 때 $D$ 를 그 [판별식](discriminant.md)이라 한다. $\tau=i$ 는 $\tau^2+1=0$ 이므로 $D=-4$ 이고 $j(i)=1728$ 이다. [Shimura 다양체](shimura-varieties.md)의 특수점은 $\mathrm{GL}\_2$ 의 경우 이런 $\tau$ 들이다.
+상반평면의 점 $\tau$ 가 허수 이차 [무리수](irrational-numbers.md), 곧 정수 $a,b,c$ 에 대해 $a\tau^2+b\tau+c=0$ 이고 $D=b^2-4ac\lt 0$ 이면 $j(\tau)$ 를 **특이 모듈러스(singular modulus)** 라 한다. $\gcd(a,b,c)=1$ 일 때 $D$ 를 그 [판별식](discriminant.md)이라 한다. $\tau=i$ 는 $\tau^2+1=0$ 이므로 $D=-4$ 이고 $j(i)=1728$ 이다. [Shimura 다양체](shimura-varieties.md)의 특수점은 $\mathrm{GL_2}$ 의 경우 이런 $\tau$ 들이다.
 
 ## 특별 부분다양체
 
@@ -35,7 +35,7 @@ $S$ 를 Shimura 다양체, $X\subseteq S$ 를 닫힌 부분다양체라 한다. 
 
 > $X$ 안의 특수점의 Zariski 닫힘은 $X$ 에 들어가는 특별 부분다양체 유한 개의 합집합이다.
 
-$S=\mathbb C^n$ 은 [모듈러 곡선](modular-curves.md) $\mathrm{SL}\_2(\mathbb Z)\backslash\mathbb H$ 를 $j$ 로 $\mathbb C$ 와 같게 놓고 $n$ 개 곱한 Shimura 다양체다.
+$S=\mathbb C^n$ 은 [모듈러 곡선](modular-curves.md) $\mathrm{SL_2}(\mathbb Z)\backslash\mathbb H$ 를 $j$ 로 $\mathbb C$ 와 같게 놓고 $n$ 개 곱한 Shimura 다양체다.
 
 # 성질
 
@@ -48,13 +48,13 @@ André 는 1998 년에 $\mathbb C^2$ 의 기약 곡선 $X$ 가 특별 곡선이 
 Pila 는 2011 년에 $\mathbb C^n$ 의 모든 부분다양체에 대해 진술을 증명했다[^2]. 증명은 Pila–Zannier 의 Manin–Mumford 증명과 같은 순서다.
 
 - 올림. $j$ 를 기본영역에 제한한 함수로 $X$ 를 상반평면의 곱 안의 집합 $Z$ 로 올린다. 이 제한은 o-최소 구조에서 정의 가능하다.
-- 상한. 판별식 $D$ 인 특수점은 $Z$ 안의 이차 무리수 좌표의 점이고, 그 높이는 $\lvert D\rvert$ 의 거듭제곱으로 위에서 눌린다. [Pila–Wilkie 정리](pila-wilkie-theorem.md)의 대수적 점 판에 따라 $Z$ 의 반대수적 부분 밖에 있는 그런 점은 모든 $\varepsilon\gt 0$ 에 대해 $c_\varepsilon\lvert D\rvert^{\varepsilon}$ 개 이하다.
+- 상한. 판별식 $D$ 인 특수점은 $Z$ 안의 이차 무리수 좌표의 점이고, 그 높이의 상한이 $\lvert D\rvert$ 의 거듭제곱이다. [Pila–Wilkie 정리](pila-wilkie-theorem.md)의 대수적 점 판에 따라 $Z$ 의 반대수적 부분 밖에 있는 그런 점은 모든 $\varepsilon\gt 0$ 에 대해 $c_\varepsilon\lvert D\rvert^{\varepsilon}$ 개 이하다.
 - 하한. 판별식 $D$ 인 특이 모듈러스의 $\mathbb Q$ 위 켤레는 류수 $h(D)$ 개이고, Siegel 정리(Siegel's theorem)에 따라 $h(D)\ge c_\varepsilon\lvert D\rvert^{1/2-\varepsilon}$ 이다.
 - 마무리. 두 한계를 견주면 반대수적 부분 밖의 특수점은 $\lvert D\rvert$ 가 유계인 것뿐이다. 반대수적 부분이 특별 부분다양체에서 온다는 것은 $j$ 함수의 Ax–Lindemann 정리(Ax–Lindemann theorem)로 증명한다.
 
 ## Siegel 모듈라이 다양체와 일반 Shimura 다양체
 
-주편극 [아벨 다양체](abelian-varieties.md)의 모듈라이 공간 $\mathcal A_g$ 에서는 Galois 켤레의 하한이 남은 단계였다. Tsimerman 은 평균 Colmez 추측(averaged Colmez conjecture)의 증명을 써서 이 하한을 얻고 $\mathcal A_g$ 의 경우를 증명했다[^3]. Pila, Shankar, Tsimerman 은 특수점의 높이를 Shimura 다양체 일반에서 위에서 눌러 모든 Shimura 다양체의 경우를 증명했다[^4].
+주편극 [아벨 다양체](abelian-varieties.md)의 모듈라이 공간 $\mathcal A_g$ 에서는 Galois 켤레의 하한이 남은 단계였다. Tsimerman 은 평균 Colmez 추측(averaged Colmez conjecture)의 증명을 써서 이 하한을 얻고 $\mathcal A_g$ 의 경우를 증명했다[^3]. Pila, Shankar, Tsimerman 은 Shimura 다양체 일반에서 특수점 높이의 상한을 구해 모든 Shimura 다양체의 경우를 증명했다[^4].
 
 # 활용
 

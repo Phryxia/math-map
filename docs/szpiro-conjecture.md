@@ -70,7 +70,7 @@ Szpiro 추측이 참이면 $N_E\ge11$ 이므로 모든 곡선의 Szpiro 비가 $
 
 - [Néron–Tate 높이와 Mordell–Weil 정리](canonical-height.md): 위 높이 하한이 순위가 큰 곡선에서 조절자(regulator)의 하한을 주고, 정수점 개수의 상계도 같은 논문에서 Szpiro 비로 표현된다.[^3]
 - [Fermat 마지막 정리](fermats-last-theorem.md): $a^p+b^p=c^p$ 의 Frey 곡선(Frey curve) $y^2=x(x-a^p)(x+b^p)$ 은 판별식이 $(abc)^{2p}$ 규모이고 도체가 $\mathrm{rad}(abc)\le\vert abc\vert$ 이하다. Szpiro 추측에서 $\vert abc\vert^{2p}\ll\vert abc\vert^{6+\varepsilon}$ 이므로 $p\ge5$ 인 해는 $\vert abc\vert$ 가 유계라 유한개다.
-- [Tate 곡선](tate-curve.md): 곱셈적 환원인 소수 $p$ 에서 $\mathrm{ord}\_p\Delta_E$ 가 Tate 매개변수 $q$ 의 $p$ 진 값이다. 판별식의 지수가 크다는 것은 $q$ 가 $p$ 진으로 작다는 것이다.
+- [Tate 곡선](tate-curve.md): 곱셈적 환원인 소수 $p$ 에서 최소 판별식의 지수 $\mathrm{ord_p}\Delta_E$ 는 Tate 매개변수 $q$ 의 $p$ 진 지수 $\mathrm{ord_p}q$ 와 같다. 판별식의 지수가 크다는 것은 $q$ 가 $p$ 진으로 작다는 것이다.
 
 [^1]: J. Oesterlé, *Nouvelles approches du «théorème» de Fermat*, Séminaire Bourbaki exp. 694, Astérisque **161–162** (1988), 165–186. Szpiro 의 추측과 abc 추측과의 동치가 여기 정리되어 있다.
 [^2]: J. Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves*, GTM 151, Springer, 1994, IV 장 10 절.
