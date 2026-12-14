@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (191/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 192 geometric-langlands.
+상태: 진행 중 (201/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 202 selmer-tate-shafarevich.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -204,5 +204,15 @@
 | satake-isomorphism | 아래첨자를 고치고, GLₙ 의 지배 쌍대지표를 λ₁≥…≥λₙ 으로 바로잡았으며(Macdonald 공식이 이 순서에서 맞음을 계산으로 확인), 구조상수 세기를 말로 풀었다 |
 | fundamental-lemma | 아래첨자와 underbrace 를 고치고, 전이 인자 용어를 맞췄으며, Hales 의 환원과 Chaudouard–Laumon 의 가중 판을 넣었다 |
 | geometric-satake | 아래첨자를 고치고, MV 순환을 Gr^λ∩S_μ 의 기약성분 폐포로 바로잡았으며, Williamson 반례 연결을 Finkelberg–Mirković 추측으로 바꿨다 |
+| geometric-langlands | 아래첨자를 고치고, Hecke 스택과 고유층 대응 방향을 바로잡았으며, 2024 년 증명의 흐름과 여행 작용소를 넣었다 |
+| fargues-scholze | 곡선과 Bun_G, B(G) 를 정의부터 다시 쓰고, 기본 층의 직관을 넣었으며, 기본 보조정리 링크를 맞는 문장으로 옮겼다 |
+| rankin-selberg | 인라인 합과 적분을 풀고, Satake 매개변수로 Cauchy 항등식을 다시 썼으며, 국소 인자 계산을 확인했다 |
+| sato-tate | 예시 수치를 계산으로 확인하고 초특이 소수 다섯 개를 모두 적었으며, 개수 기호를 이름 붙인 함수로 바꿨다 |
+| lang-trotter | N_p 와 π_{E,r} 를 정의하고, Frobenius 체 추측을 Q(π_p)≅K 로 바로잡았다 |
+| stickelberger | Gauss 합과 Jacobi 합을 블록으로 빼고, p=23 류수 계산과 Kummer 판정을 말로 풀었다 |
+| herbrand-ribet | 인라인 분수와 합을 풀고, p 자리에서 확장이 쪼개져 불분기가 되는 논거를 분명히 했다 |
+| eisenstein-ideal | Eisenstein 몫의 정의를 완비화의 핵으로 바로잡고, 유리점 제거를 형식적 매장 논법으로 다시 썼다 |
+| supersingular-isogeny-graphs | Φ₂ 인수분해를 계산으로 확인하고, 긴 블록을 나눴으며, Castryck–Decru 공격의 복원 대상을 비밀 키로 고쳤다 |
+| deuring-correspondence | 관계식과 대응 블록을 나누고, KLPT 의 발견적 가정과 Ramanujan–Petersson 한계의 증명 출처를 바로잡았다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 다음 문서: 위상순 192 geometric-langlands.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 41회차에 geometric-langlands 부터 deuring-correspondence 까지 10개를 고쳤다. 다음 문서: 위상순 202 selmer-tate-shafarevich.

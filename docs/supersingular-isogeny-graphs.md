@@ -18,13 +18,9 @@ $0$ 에서 나간 세 화살표는 모두 $19$ 로 가고, $1728$ 에서는 두 
 
 ## 초특이 곡선
 
-[타원곡선](elliptic-curves.md) $E/\overline{\mathbb F_p}$ 의 $p$ 비틀림 점은 두 경우뿐이다.
+[타원곡선](elliptic-curves.md) $E/\overline{\mathbb F_p}$ 의 $p$ 비틀림 점의 군 $E\lbrack p\rbrack(\overline{\mathbb F_p})$ 는 $\mathbb Z/p$ 이거나 $0$ 이다. 앞의 경우를 보통(ordinary) 곡선, 뒤의 경우를 **초특이(supersingular)** 곡선이라 한다.
 
-$$
-E\lbrack p\rbrack(\overline{\mathbb F_p})\cong\mathbb Z/p\ \ (\text{보통})\qquad\text{또는}\qquad E\lbrack p\rbrack(\overline{\mathbb F_p})=0\ \ (\text{초특이})
-$$
-
-뒤쪽을 **초특이(supersingular)** 곡선이라 한다. $p\ge5$ 이고 $E$ 가 $\mathbb F_p$ 위에서 정의되면 초특이는 $\char35{}E(\mathbb F_p)=p+1$ 과 동치다. $p=23$ 에서 $y^2=x^3+1$ ($j=0$) 은 $\char35{}E(\mathbb F_{23})=24$ 이므로 초특이다.
+$p\ge5$ 이고 $E$ 가 $\mathbb F_p$ 위에서 정의되면, 초특이는 $E(\mathbb F_p)$ 의 점이 정확히 $p+1$ 개라는 것과 동치다. $p=23$ 에서 $y^2=x^3+1$ ($j=0$) 은 $\mathbb F_{23}$ 위의 점이 $24$ 개이므로 초특이다.
 
 ## 동종사상
 
@@ -32,39 +28,64 @@ $$
 
 ## 그래프
 
+정점 집합 $V$ 는 초특이 곡선의 $j$ 불변량 전체다. 초특이 $j$ 불변량은 모두 $\mathbb F_{p^2}$ 에 있으므로 $V$ 는 유한이다.
+
 $$
-V=\lbrace j\in\mathbb F_{p^2}:\ j\ \text{는 초특이 곡선의 }j\text{ 불변량}\rbrace,\qquad
+V=\lbrace j\in\mathbb F_{p^2}:\ j\ \text{는 초특이 곡선의 }j\text{ 불변량}\rbrace
+$$
+
+화살표는 모듈러 다항식(modular polynomial) $\Phi_\ell$ 로 정한다. $\Phi_\ell(X,Y)$ 는 $j(E_1)$ 과 $j(E_2)$ 가 차수 $\ell$ 의 동종사상으로 이어질 때 $0$ 이 되는 다항식이다.
+
+$$
 j_1\to j_2\iff\Phi_\ell(j_1,j_2)=0
 $$
 
-$\Phi_\ell$ 은 $j(E_1)$ 과 $j(E_2)$ 가 차수 $\ell$ 의 동종사상으로 이어질 때 $0$ 이 되는 모듈러 다항식(modular polynomial)이다. 화살표 $j_1\to j_2$ 의 개수는 $\Phi_\ell(j_1,Y)$ 의 근 $j_2$ 의 중복도다. 이 유향 다중그래프 $G_\ell(p)$ 가 **초특이 동종사상 그래프** 다. 초특이 $j$ 불변량은 모두 $\mathbb F_{p^2}$ 에 있으므로 $V$ 는 유한이다.
+화살표 $j_1\to j_2$ 의 개수는 $\Phi_\ell(j_1,Y)$ 의 근 $j_2$ 의 중복도다. 이 유향 다중그래프 $G_\ell(p)$ 가 **초특이 동종사상 그래프** 다.
 
 $\ell=2$ 의 모듈러 다항식은 다음과 같다.
 
 $$
-\Phi_2(X,Y)=X^3+Y^3-X^2Y^2+1488(X^2Y+XY^2)-162000(X^2+Y^2)+40773375XY+8748000000(X+Y)-157464000000000
+\begin{aligned}
+\Phi_2(X,Y)={}&X^3+Y^3-X^2Y^2\cr
+&+1488(X^2Y+XY^2)-162000(X^2+Y^2)\cr
+&+40773375XY+8748000000(X+Y)\cr
+&-157464000000000
+\end{aligned}
 $$
 
-$p=23$ 에서 $\Phi_2(0,Y)\equiv(Y-19)^3$, $\Phi_2(3,Y)\equiv(Y-3)(Y-19)^2$, $\Phi_2(19,Y)\equiv Y(Y-3)(Y-19)$ 이고, 이것이 직관 절의 그림이다.
+$p=23$ 에서 이 다항식을 줄이면 세 정점에서 다음과 같이 인수분해된다. 이것이 직관 절의 그림이다.
+
+$$
+\begin{aligned}
+\Phi_2(0,Y)&\equiv(Y-19)^3\cr
+\Phi_2(3,Y)&\equiv(Y-3)(Y-19)^2\cr
+\Phi_2(19,Y)&\equiv Y(Y-3)(Y-19)
+\end{aligned}
+$$
 
 # 성질
 
 ## 정점의 개수
 
-정점 수는 다음과 같다.
+정점의 개수 $\vert V\vert$ 는 $p/12$ 의 정수 부분에 보정항 $\varepsilon_p$ 를 더한 값이다.
 
 $$
-\char35{}V=\Big\lfloor\frac p{12}\Big\rfloor+\varepsilon_p,\qquad
-\varepsilon_p=\begin{cases}0&p\equiv1\cr 1&p\equiv5,7\cr 2&p\equiv11\end{cases}\pmod{12}
+\vert V\vert=\Big\lfloor\frac p{12}\Big\rfloor+\varepsilon_p
 $$
 
-$p=23$ 이면 $1+2=3$ 이다. 이 개수는 Eichler 의 [질량 공식](mass-formula.md)
+$\varepsilon_p$ 는 $p$ 를 $12$ 로 나눈 나머지로 정한다.
 
 $$
-\sum_{E\ \text{초특이}}\frac1{\char35{}\mathrm{Aut}(E)}=\frac{p-1}{24}
+\varepsilon_p=\begin{cases}0&p\equiv1\pmod{12}\cr 1&p\equiv5,7\pmod{12}\cr 2&p\equiv11\pmod{12}\end{cases}
 $$
 
-에서 나온다. 대부분의 곡선은 $\char35{}\mathrm{Aut}(E)=2$ 이고, $j=0$ 은 $6$, $j=1728$ 은 $4$ 이므로 이 둘이 초특이일 때 보정항 $\varepsilon_p$ 가 붙는다. $p=23$ 에서는 $\tfrac16+\tfrac14+\tfrac12=\tfrac{22}{24}$ 이다.
+$p=23$ 이면 $1+2=3$ 이다. 이 개수는 Eichler 의 [질량 공식](mass-formula.md)에서 나온다. 초특이 곡선마다 자기동형군의 크기의 역수를 더하면 다음 값이 된다.
+
+$$
+\sum_{E\ \text{초특이}}\frac1{\vert\mathrm{Aut}(E)\vert}=\frac{p-1}{24}
+$$
+
+대부분의 곡선은 자기동형이 $\pm1$ 의 두 개뿐이고, $j=0$ 은 $6$ 개, $j=1728$ 은 $4$ 개다. 그래서 이 둘이 초특이일 때 보정항 $\varepsilon_p$ 가 붙는다. $p=23$ 에서는 1/6, 1/4, 1/2 를 더해 11/12 이고, 이 값이 22/24 와 같다.
 
 ## 정칙성
 
@@ -76,7 +97,7 @@ $\ell\ne p$ 이면 $G_\ell(p)$ 는 연결이다. 곧 임의의 두 초특이 곡
 
 ## Deuring 대응
 
-초특이 곡선의 자기준동형환 $\mathrm{End}(E)$ 는 $p$ 와 $\infty$ 에서만 분지하는 유리 [사원수 대수](quaternion-algebras.md) $B_{p,\infty}$ 의 극대 순서(maximal order)다. 보통 곡선의 자기준동형환은 허수이차체의 순서이므로 가환이고, 초특이 곡선의 것은 비가환이다. $E\mapsto\mathrm{End}(E)$ 는 다음 일대일 대응을 준다.
+초특이 곡선의 자기준동형환 $\mathrm{End}(E)$ 는 $p$ 와 $\infty$ 에서만 분지하는 유리 [사원수 대수](quaternion-algebras.md) $B_{p,\infty}$ 의 극대 순서(maximal order)다. 보통 곡선의 자기준동형환은 허수이차체의 순서이므로 가환이고, 초특이 곡선의 것은 비가환이다. $E\mapsto\mathrm{End}(E)$ 는 초특이 $j$ 불변량을 $j$ 와 $j^p$ 를 같게 보아 모은 것과, $B_{p,\infty}$ 의 극대 순서를 공액으로 모은 것 사이의 일대일 대응을 준다.
 
 $$
 \lbrace\text{초특이 }j\rbrace/(j\sim j^{p})\ \longleftrightarrow\ \lbrace B_{p,\infty}\ \text{의 극대 순서}\rbrace/\text{공액}
@@ -86,19 +107,19 @@ $$
 
 ## Ramanujan 성질
 
-$k$ 정규 그래프의 인접행렬 [고윳값](eigenvalues.md)을 $k=\lambda_1\ge\lambda_2\ge\dots$ 라 하면 Alon–Boppana 정리(Alon–Boppana theorem)로 $\lambda_2\ge2\sqrt{k-1}-o(1)$ 이다. 자명한 고윳값 $\pm k$ 를 뺀 모든 고윳값이 $\vert\lambda\vert\le2\sqrt{k-1}$ 을 만족하는 그래프가 [Ramanujan 그래프의 명시적 구성](ramanujan-graphs.md)의 Ramanujan 그래프다.
+$k$ 정규 그래프의 인접행렬 [고윳값](eigenvalues.md)을 큰 것부터 $\lambda_1=k$, $\lambda_2$, … 라 하면, Alon–Boppana 정리(Alon–Boppana theorem)로 정점이 많아질 때 $\lambda_2$ 는 $2\sqrt{k-1}$ 보다 눈에 띄게 작아질 수 없다. 자명한 고윳값 $\pm k$ 를 뺀 모든 고윳값이 $\vert\lambda\vert\le2\sqrt{k-1}$ 을 만족하는 그래프가 [Ramanujan 그래프의 명시적 구성](ramanujan-graphs.md)의 Ramanujan 그래프다.
 
-$G_\ell(p)$ 의 인접행렬은 $B_{p,\infty}$ 의 Brandt 행렬(Brandt matrix)이고, 자명하지 않은 고윳값은 준위 $p$, 무게 $2$ 의 첨점 형식의 [Hecke 작용소](hecke-operators.md) $T_\ell$ 의 고윳값 $a_\ell$ 이다. [Jacquet–Langlands 대응](jacquet-langlands.md)이 둘을 잇고, 무게 $2$ 의 Ramanujan–Petersson 추정 $\vert a_\ell\vert\le2\sqrt\ell$ 이 Ramanujan 조건이다[^1]. 이 추정은 [Eichler–Shimura 관계](eichler-shimura.md)와 곡선에 대한 Weil 의 정리로 증명된다.
+$G_\ell(p)$ 의 인접행렬은 $B_{p,\infty}$ 의 Brandt 행렬(Brandt matrix)이고, 자명하지 않은 고윳값은 레벨 $p$, 무게 $2$ 의 첨점 형식에 대한 [Hecke 작용소](hecke-operators.md) $T_\ell$ 의 고윳값 $a_\ell$ 이다. [Jacquet–Langlands 대응](jacquet-langlands.md)이 둘을 잇고, 무게 $2$ 의 Ramanujan–Petersson 추정 $\vert a_\ell\vert\le2\sqrt\ell$ 이 Ramanujan 조건이다[^1]. 이 추정은 [Eichler–Shimura 관계](eichler-shimura.md)와 곡선에 대한 Weil 의 정리로 증명된다.
 
 ## 혼합 시간과 지름
 
-Ramanujan 성질에서 $\lambda_2\le2\sqrt\ell$ 이므로 [무작위 걷기](random-walks.md)의 혼합 시간은
+Ramanujan 성질에서 $\lambda_2\le2\sqrt\ell$ 이므로, [무작위 걷기](random-walks.md)는 한 걸음마다 고른 분포와의 차이가 $2\sqrt\ell/(\ell+1)$ 배 이하로 줄어든다. 그래서 혼합 시간은 정점 수의 로그에 비례한다.
 
 $$
-t_{\mathrm{mix}}=O\Big(\frac{\log\char35{}V}{\log\big((\ell+1)/2\sqrt\ell\big)}\Big)=O(\log p)
+t_{\mathrm{mix}}=O\Big(\frac{\log\vert V\vert}{\log\big((\ell+1)/2\sqrt\ell\big)}\Big)=O(\log p)
 $$
 
-이고, 같은 계산으로 임의의 두 정점 사이에 길이 $O(\log p)$ 의 경로가 있다. 이 그래프는 [Expander 그래프](expander-graphs.md)다.
+같은 계산으로 임의의 두 정점 사이에 길이 $O(\log p)$ 의 경로가 있다. 이 그래프는 [Expander 그래프](expander-graphs.md)다.
 
 ## 경로 문제의 계산 비용
 
@@ -125,7 +146,7 @@ SIDH 는 $p=2^{e_A}3^{e_B}-1$ 과 시작 곡선 $E_0$, 기저 $E_0\lbrack2^{e_A}
 2. Alice 가 $E_A$ 와 보조점 $\phi_A(P_B)$, $\phi_A(Q_B)$ 를 공개한다. Bob 도 같은 일을 한다.
 3. 각자 상대의 곡선에서 자기 비밀로 핵을 만들어 걸으면 같은 $j$ 불변량에 도착하고, 그것이 공유 비밀이다.
 
-이 방식을 쓴 SIKE(supersingular isogeny key encapsulation)는 NIST(National Institute of Standards and Technology) 후양자 표준화의 4 차 후보였다. 2022 년 Castryck–Decru 는 Kani 의 정리(Kani's theorem)로 보조점에서 두 곡선의 곱 사이의 차수 $(N,N)$ 동종사상을 만들고, 그 도착 곡면이 두 곡선의 곱으로 갈라지는지를 판정해 Alice 의 비밀을 한 자리씩 복원했다. SIKE 의 가장 작은 매개변수는 개인용 컴퓨터에서 한 시간 남짓에 깨졌고, 제출자들이 후보에서 물러났다.
+이 방식을 쓴 SIKE(supersingular isogeny key encapsulation)는 NIST(National Institute of Standards and Technology) 후양자 표준화의 4 차 후보였다. 2022 년 Castryck–Decru 는 Kani 의 정리(Kani's theorem)를 써서, 공개된 보조점으로 두 타원곡선의 곱 사이의 동종사상을 만들었다. 그 도착 곡면이 두 곡선의 곱으로 갈라지는지를 판정하면 비밀 키의 한 자리가 맞았는지 알 수 있고, 이렇게 비밀 키를 한 자리씩 복원했다. SIKE 의 가장 작은 매개변수는 개인용 컴퓨터에서 한 시간 남짓에 깨졌고, 제출자들이 후보에서 물러났다.
 
 ## CSIDH 와 SQIsign
 
@@ -134,7 +155,7 @@ SIDH 는 $p=2^{e_A}3^{e_B}-1$ 과 시작 곡선 $E_0$, 기저 $E_0\lbrack2^{e_A}
 
 ## 모듈러 형식의 계산
 
-Brandt [행렬](matrices.md)의 고윳값이 준위 $p$ 의 무게 $2$ 첨점 형식의 Hecke 고윳값이므로, 초특이 곡선의 그래프로 [모듈러 형식](modular-forms.md)의 Hecke 고윳값을 계산할 수 있다. [모듈러 기호](modular-symbols.md)와 다른 계산 방법이다.
+Brandt [행렬](matrices.md)의 고윳값이 레벨 $p$ 의 무게 $2$ 첨점 형식의 Hecke 고윳값이므로, 초특이 곡선의 그래프로 [모듈러 형식](modular-forms.md)의 Hecke 고윳값을 계산할 수 있다. [모듈러 기호](modular-symbols.md)와 다른 계산 방법이다.
 
 [^1]: A. Pizer, *Ramanujan graphs and Hecke operators*, Bull. AMS **23** (1990). Eichler–[Selberg 대각합 공식](selberg-trace-formula.md)과 Ramanujan–Petersson 추정으로 이 그래프가 Ramanujan 임을 보인다.
 
