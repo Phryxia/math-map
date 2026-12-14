@@ -2,23 +2,23 @@
 
 # 개요
 
-**Vandiver 추측(Vandiver's conjecture)** 은 $1$ 의 $p$ 제곱근으로 만든 수의 체에서 소인수분해가 깨지는 정도를 재는 류수 가운데, [실수](real-numbers.md)로 된 부분체의 류수가 $p$ 로 나뉘지 않는다는 추측이다. $\zeta_{23}=e^{2\pi i/23}$ 의 정수 계수 다항식으로 쓰이는 수들 사이에서는 소인수분해가 유일하지 않고, 그 깨진 정도를 재는 류수가 $3$ 이다. Kummer 는 류수가 $p$ 로 나뉘지 않으면 $x^p+y^p=z^p$ 에 자연수 해가 없음을 보였으므로, 류수의 $p$ 부분이 언제 $0$ 인지가 문제다.
+**Vandiver 추측(Vandiver's conjecture)** 은 $1$ 의 $p$ 제곱근으로 만든 수의 체에서 소인수분해가 깨지는 정도를 재는 류수 가운데, [실수](real-numbers.md)로 된 부분체의 류수가 $p$ 로 나뉘지 않는다는 추측이다. $\zeta_{23}=e^{2\pi i/23}$ 의 정수 계수 다항식으로 쓰이는 수들 사이에서는 소인수분해가 유일하지 않고, 그 깨진 정도를 재는 류수가 $3$ 이다. Kummer 는 류수가 $p$ 로 나뉘지 않으면 $x^p+y^p=z^p$ 에 자연수 해가 없음을 보였으므로, 류군의 $p$ 부분이 언제 자명한지가 문제다.
 
 류수의 $p$ 부분은 홀수 지표 쪽과 짝수 지표 쪽으로 갈리고, 홀수 쪽은 [Bernoulli 수](bernoulli-numbers.md)로 판정된다. Vandiver 는 짝수 쪽인 실부분체 $\mathbb Q(\zeta_p+\zeta_p^{-1})$ 의 류수가 언제나 $p$ 로 나뉘지 않는다고 추측했다.
 
 # 직관
 
-$p$ 가 홀수이면 복소켤레 $J$ 에 대해 $\frac{1\pm J}2$ 가 $\mathbb Z_p\lbrack J\rbrack$ 의 멱등원이므로, $\mathbb Q(\mu_p)$ 의 류군의 $p$ 부분 $A$ 는 $J$ 가 $-1$ 로 작용하는 부분 $A^{-}$ 와 $+1$ 로 작용하는 부분 $A^{+}$ 로 쪼개진다. 각 부분은 다시 Teichmüller 지표(Teichmüller character) $\omega$ 의 거듭제곱별 성분으로 쪼개진다.
+$p$ 가 홀수이면 $2$ 가 $\mathbb Z_p$ 에서 가역이다. 그래서 복소켤레 $J$ 에 대해 $(1+J)/2$ 와 $(1-J)/2$ 가 $\mathbb Z_p\lbrack J\rbrack$ 의 멱등원이고, $\mathbb Q(\mu_p)$ 의 류군의 $p$ 부분 $A$ 는 $J$ 가 $-1$ 로 작용하는 부분 $A^{-}$ 와 $+1$ 로 작용하는 부분 $A^{+}$ 로 쪼개진다.
 
 $$
-A=A^{-}\oplus A^{+},\qquad
-A^{-}=\bigoplus_{i\ \text{홀}}A^{(\omega^{i})},\quad
-A^{+}=\bigoplus_{i\ \text{짝}}A^{(\omega^{i})}
+A=A^{-}\oplus A^{+}
 $$
+
+각 부분은 다시 Teichmüller 지표(Teichmüller character) $\omega$ 의 거듭제곱별 성분 $A^{(\omega^{i})}$ 로 쪼개진다. $i$ 가 $0$ 부터 $p-2$ 까지 도는 가운데, 홀수 $i$ 의 성분을 모두 직합한 것이 $A^{-}$ 이고 짝수 $i$ 의 성분을 모두 직합한 것이 $A^{+}$ 이다.
 
 $p=37$ 이면 류수가 $37$ 이고 $A$ 는 위수 $37$ 의 순환군이다. 이 군은 $A^{-}$ 쪽 성분 $A^{(\omega^{5})}$ 하나이고, $37$ 이 $B_{32}$ 의 분자를 나누는 것과 짝을 이룬다. [Herbrand–Ribet 정리와 Eisenstein 합동](herbrand-ribet.md)이 $A^{-}$ 의 성분마다 $0$ 인지를 Bernoulli 수로 판정하고, [Iwasawa 주추측](iwasawa-main-conjecture.md)이 그 특성 아이디얼을 $p$ 진 $L$ 함수로 정한다.
 
-$A^{+}$ 쪽에는 이런 판정이 없다. [Stickelberger 원소](stickelberger.md)는 $(1+\sigma_{-1})\theta=\sum_a\sigma_a$ 때문에 $+$ 쪽에서 노름원소만 남아 $A^{+}$ 에 대해 정보를 주지 않는다. $+$ 쪽의 $L$ 값은 $L(0,\chi)=0$ 이고 미분값 $L'(0,\chi)$ 는 단수의 로그로 적힌다. Vandiver 는 $A^{+}$ 가 언제나 $0$ 이라고 추측했고, $p=37$ 에서도 $A^{+}=0$ 이다.
+$A^{+}$ 쪽에는 이런 판정이 없다. [Stickelberger 원소](stickelberger.md) $\theta$ 에 $1+\sigma_{-1}$ 을 곱하면 모든 $\sigma_a$ 의 합인 노름원소가 된다. 그래서 $+$ 쪽에는 노름원소만 남아 $A^{+}$ 에 대해 정보를 주지 않는다. $+$ 쪽의 $L$ 값은 $L(0,\chi)=0$ 이고 미분값 $L'(0,\chi)$ 는 단수의 로그로 적힌다. Vandiver 는 $A^{+}$ 가 언제나 $0$ 이라고 추측했고, $p=37$ 에서도 $A^{+}=0$ 이다.
 
 # 정의
 
@@ -28,7 +28,7 @@ $K=\mathbb Q(\mu_p)$ 와 $K^{+}=\mathbb Q(\zeta_p+\zeta_p^{-1})$ 를 두고 류�
 
 ## Vandiver 추측
 
-Vandiver 추측은 다음 진술이다. 모든 홀소수 $p$ 에 대해 $p\nmid h^{+}$ 이다. 동치로 $A^{+}=0$ 이며, 또 동치로 순환체 단수군 $C$ 가 단수군 $E$ 안에서 지표 $h^{+}$ 를 갖되 그 지표가 $p$ 로 나뉘지 않는다.
+Vandiver 추측은 다음 진술이다. 모든 홀소수 $p$ 에 대해 $p\nmid h^{+}$ 이다. 동치로 $A^{+}=0$ 이다. 순환체 단수군 $C$ 는 $K^{+}$ 의 단수군 $E$ 안에서 지수(index) $h^{+}$ 를 가지므로, 또 동치로 이 지수가 $p$ 로 나뉘지 않는다.
 
 ## 알려진 동치 조건
 
@@ -44,7 +44,7 @@ $p$ 에 대해 다음이 서로 동치다.
 
 | 가정 아래 결론 | 내용 |
 |---|---|
-| $A^{-}$ 의 구조 | 각 성분 $A^{(\omega^{i})}$ 가 순환군 $\mathbb Z_p/B_{1,\omega^{-i}}\mathbb Z_p$ |
+| $A^{-}$ 의 구조 | 홀수 $i$ 의 각 성분 $A^{(\omega^{i})}$ 가 순환군이고 위수가 $B_{1,\omega^{-i}}$ 의 $p$ 부분 |
 | Iwasawa 가군 | $X_\infty^{-}$ 가 $\Lambda$ 위 순환, 특성 멱급수가 $L_p$ 그 자체 |
 | $K_{4k}(\mathbb Z)$ 의 $p$ 부분 | $0$ |
 
@@ -54,7 +54,7 @@ Kurihara 는 $p$ 에 대한 Vandiver 추측이 모든 $k$ 에서 $K_{4k}(\mathbb
 
 - $p$ 가 정칙이면 $h$ 전체가 $p$ 로 나뉘지 않으므로 Vandiver 는 자명하다.
 - 비정칙 $p$ 에 대해서도 $2^{31}$ 미만의 모든 소수에서 반례가 없음이 확인되었다[^1].
-- 각 $B_k$ 가 $p$ 로 나뉠 확률을 $1/p$ 로 보는 발견적 논법(heuristic)으로는 비정칙 소수의 비율이 $1-e^{-1/2}$, 곧 약 39% 이고, 수치와 맞는다. Washington 은 같은 종류의 논법으로 $x$ 이하의 반례 개수를 $\tfrac12\log\log x$ 정도로 어림했다[^1]. 이 어림대로라면 반례는 무한히 많지만 계산으로 닿는 범위에서는 나타나지 않는다.
+- 각 $B_k$ 가 $p$ 로 나뉠 확률을 $1/p$ 로 보는 발견적 논법(heuristic)으로는 비정칙 소수의 비율이 $1-e^{-1/2}$, 곧 약 39% 이고, 수치와 맞는다. Washington 은 같은 종류의 논법으로 $x$ 이하의 반례 개수를 $\log\log x$ 의 절반 정도로 어림했다[^1]. 이 어림대로라면 반례는 무한히 많지만 계산으로 닿는 범위에서는 나타나지 않는다.
 - $\lambda^{+}=\mu^{+}=0$ 은 [Greenberg 추측과 총실수체의 Iwasawa 불변량](greenberg-conjecture.md)의 Greenberg 추측의 특수한 경우다.
 
 ## 주추측이 기술하는 범위
@@ -62,7 +62,7 @@ Kurihara 는 $p$ 에 대한 Vandiver 추측이 모든 $k$ 에서 $K_{4k}(\mathbb
 짝수 지표 $\chi$ 에 대한 주추측은 다음 꼴이다.
 
 $$
-\mathrm{char}\_\Lambda\Big(\big(E_\infty/C_\infty\big)^{(\chi)}\Big)=\mathrm{char}\_\Lambda\Big(X_\infty^{(\chi)}\Big)
+\mathrm{char_\Lambda}\Big(\big(E_\infty/C_\infty\big)^{(\chi)}\Big)=\mathrm{char_\Lambda}\Big(X_\infty^{(\chi)}\Big)
 $$
 
 $E_\infty$ 는 단수의 극한, $C_\infty$ 는 순환체 단수의 극한이다. 좌변은 단수 가운데 순환체 단수가 아닌 것의 크기를 재고 우변은 류군이다. 주추측은 양변의 특성 아이디얼이 같다는 진술이고, Vandiver 추측은 $p$ 에서 양변이 모두 $0$ 이라는 진술이다.
@@ -79,7 +79,7 @@ Kummer 는 정칙소수 $p$ 에 대해 $x^p+y^p=z^p$ 에 자연수 해가 없음
 
 ## 대수적 K 이론
 
-[대수적 K 이론](algebraic-k-theory.md)의 군 $K_n(\mathbb Z)$ 은 Vandiver 추측을 가정하면 모두 계산된다. $K_{4k}(\mathbb Z)=0$ 이고, $K_{4k-2}(\mathbb Z)$ 는 $B_{2k}/k$ 의 분자를 위수로 갖는 순환군이다.
+[대수적 K 이론](algebraic-k-theory.md)의 군 $K_n(\mathbb Z)$ 은 Vandiver 추측을 가정하면 모두 계산된다. $k\ge1$ 에서 $K_{4k}(\mathbb Z)=0$ 이고, $K_{4k-2}(\mathbb Z)$ 는 순환군이며 그 위수의 홀수 부분이 $B_{2k}/k$ 의 분자의 홀수 부분이다.
 
 ## Bernoulli 수의 대규모 계산
 

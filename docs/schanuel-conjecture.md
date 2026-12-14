@@ -6,7 +6,7 @@
 
 # 직관
 
-$e+\pi$ 가 어떤 유리계수 다항식의 근이 아니라는 것을 보이려면, $e$ 와 $\pi$ 를 함께 넣은 다항식 $f(e,\pi)$ 가 $f\ne 0$ 이면 $0$ 이 아니라는 것을 보여야 한다. 이 성질을 대수적 독립이라 한다. $e$ 와 $\pi$ 가 대수적으로 독립이면 $e+\pi$, $e\pi$, $e^2+\pi^3$ 이 모두 초월수다.
+$e+\pi$ 가 어떤 유리계수 다항식의 근이 아니라는 것을 보이려면, $0$ 이 아닌 유리계수 이변수 다항식 $f$ 에 $e$ 와 $\pi$ 를 넣은 값 $f(e,\pi)$ 가 언제나 $0$ 이 아니라는 것을 보이면 충분하다. 이 성질을 대수적 독립이라 한다. $e$ 와 $\pi$ 가 대수적으로 독립이면 $e+\pi$, $e\pi$, $e^2+\pi^3$ 이 모두 초월수다.
 
 $e$ 와 $\pi$ 를 지수함수의 표로 적는다. $z=1$ 이면 $e^z=e$ 이고, $z=\pi i$ 이면 $e^z=-1$ 이다. 네 수 $1,\thinspace\pi i,\thinspace e,\thinspace -1$ 가운데 유리수가 아닌 것은 $\pi i$ 와 $e$ 둘이다.
 
@@ -16,10 +16,10 @@ $e$ 와 $\pi$ 를 지수함수의 표로 적는다. $z=1$ 이면 $e^z=e$ 이고,
 
 # 정의
 
-[초월차수](transcendence-degree.md) $\mathrm{trdeg}\_{\mathbb Q}$ 는 $\mathbb Q$ 위에서 대수적으로 독립인 원소의 최대 개수다. Schanuel 추측은 다음 진술이다. [복소수](complex-numbers.md) $z_1,\dots,z_n$ 이 $\mathbb Q$ 위에서 일차독립이면 다음이 성립한다.
+체 $L$ 의 [초월차수](transcendence-degree.md) $\mathrm{trdeg_{\mathbb Q}}\thinspace L$ 은 $L$ 안에서 $\mathbb Q$ 위에 대수적으로 독립인 원소의 최대 개수다. Schanuel 추측은 다음 진술이다. [복소수](complex-numbers.md) $z_1,\dots,z_n$ 이 $\mathbb Q$ 위에서 일차독립이면 다음이 성립한다.
 
 $$
-\mathrm{trdeg}\_{\mathbb Q}\thinspace\mathbb Q(z_1,\dots,z_n,e^{z_1},\dots,e^{z_n})\ge n
+\mathrm{trdeg_{\mathbb Q}}\thinspace\mathbb Q(z_1,\dots,z_n,e^{z_1},\dots,e^{z_n})\ge n
 $$
 
 S. Schanuel 이 1960 년대에 내놓았고 S. Lang 의 1966 년 책에 실렸다[^1]. 직관 절의 $z_1=1$, $z_2=\pi i$ 는 $\pi i$ 가 실수가 아니므로 $\mathbb Q$ 위에서 일차독립이고, 체는 $\mathbb Q(\pi i,e)$ 이다. 추측은 이 체의 초월차수가 $2$ 라는 것, 곧 $\pi i$ 와 $e$ 가 대수적으로 독립이라는 것이다.
@@ -30,14 +30,14 @@ S. Schanuel 이 1960 년대에 내놓았고 S. Lang 의 1966 년 책에 실렸�
 
 $n=1$ 이면 추측은 $z\ne 0$ 일 때 $z$ 와 $e^z$ 가 둘 다 대수적 수일 수는 없다는 진술이다. 이것이 Hermite–Lindemann 정리(Hermite–Lindemann theorem)이고 증명되어 있다.
 
-$z_1,\dots,z_n$ 이 모두 대수적 수이면 체 $\mathbb Q(z,e^z)$ 의 초월차수는 $\mathbb Q(e^{z_1},\dots,e^{z_n})$ 의 초월차수와 같다. Lindemann–Weierstrass 정리(Lindemann–Weierstrass theorem)가 이 $n$ 개의 값이 대수적으로 독립임을 보이므로, 이 경우 추측이 성립한다[^2].
+$z_1,\dots,z_n$ 이 모두 대수적 수이면 정의의 체에서 $z_i$ 들은 초월차수에 아무것도 보태지 않으므로, 그 초월차수는 $\mathbb Q(e^{z_1},\dots,e^{z_n})$ 의 초월차수와 같다. Lindemann–Weierstrass 정리(Lindemann–Weierstrass theorem)가 이 $n$ 개의 값이 대수적으로 독립임을 보이므로, 이 경우 추측이 성립한다[^2].
 
 ## 로그의 대수적 독립
 
 $\alpha_1,\dots,\alpha_n$ 이 $0$ 이 아닌 대수적 수이고 $\log\alpha_1,\dots,\log\alpha_n$ 이 $\mathbb Q$ 위에서 일차독립이라 한다. $z_i=\log\alpha_i$ 로 두면 $e^{z_i}=\alpha_i$ 가 대수적이므로, 추측은 다음을 함의한다.
 
 $$
-\mathrm{trdeg}\_{\mathbb Q}\thinspace\mathbb Q(\log\alpha_1,\dots,\log\alpha_n)=n
+\mathrm{trdeg_{\mathbb Q}}\thinspace\mathbb Q(\log\alpha_1,\dots,\log\alpha_n)=n
 $$
 
 곧 로그들이 대수적으로 독립이다. [Baker 정리](baker-theorem.md)가 증명한 것은 같은 가정에서 로그들이 대수적 수 위에서 일차독립이라는 것이고, 대수적 독립은 그보다 강한 진술이다.
@@ -47,10 +47,10 @@ $$
 **Ax 정리(Ax's theorem)** 는 추측의 함수판이다. 형식적 멱급수 $y_1,\dots,y_n\in\mathbb C\lbrack\lbrack t\rbrack\rbrack$ 가 있고, 상수항을 뺀 $y_i-y_i(0)$ 들이 $\mathbb Q$ 위에서 일차독립이면 다음이 성립한다.
 
 $$
-\mathrm{trdeg}\_{\mathbb C}\thinspace\mathbb C(y_1,\dots,y_n,e^{y_1},\dots,e^{y_n})\ge n+1
+\mathrm{trdeg_{\mathbb C}}\thinspace\mathbb C(y_1,\dots,y_n,e^{y_1},\dots,e^{y_n})\ge n+1
 $$
 
-J. Ax 가 1971 년에 미분대수로 증명했다[^3]. 수 대신 변수 $t$ 의 함수를 넣으면 추측의 결론이 성립한다. 우변이 $n+1$ 인 것은 $t$ 자신이 하나 더 세어지기 때문이다.
+J. Ax 가 1971 년에 미분대수로 증명했다[^3]. 수 대신 변수 $t$ 의 함수를 넣으면 추측의 결론이 성립하고 하나가 더 붙는다. 그 $1$ 은 $y_i$ 가 $t$ 에 따라 변해서 생긴 몫이다. 여러 변수의 멱급수로 넓힌 Ax 의 일반형에서는 이 자리에 $y_i$ 를 각 변수로 미분한 행렬의 계수(rank)가 들어간다.
 
 ## 실수 지수체의 결정 가능성
 

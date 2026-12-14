@@ -12,7 +12,13 @@ $\mathbb Q$ 에 $1$ 의 $p^{n+1}$ 제곱근을 붙인 체 $\mathbb Q(\mu_{p^{n+1
 
 [Iwasawa 주추측](iwasawa-main-conjecture.md)은 $\lambda^{-}$ 를 $p$ 진 $L$ 함수의 영점 개수로 계산하고 그 값이 자주 양수다. 실수 쪽에는 $\lambda^{+}$ 를 재는 해석적 대응물이 없고 예측은 소멸이다. 한쪽에 공식이 있고 다른 쪽에 소멸 예측만 있는 이 비대칭이 [Vandiver 추측](vandiver-conjecture.md)에도 나타난다. Vandiver 추측은 Greenberg 추측의 특수한 경우를 함의하고, Greenberg 쪽이 더 약하고 일반적이다.
 
-탑의 각 층 류군을 하나로 모은 $X_\infty=\varprojlim A_n$ 은 [Iwasawa 대수](iwasawa-algebra.md) $\Lambda=\mathbb Z_p[[T]]$ 위의 유한생성 비틀림 가군이고, 구조 정리로 $\bigoplus_i\Lambda/(p^{m_i})$ 와 $\bigoplus_j\Lambda/(f_j(T))$ 의 직합에 유사동형이다. $\mu=\sum m_i$ 는 $p$ 로 나뉘는 부분의 크기이고 $\lambda=\sum\deg f_j$ 는 비틀림 [멱급수](power-series.md) 부분의 차수다. 따라서 $\lambda=\mu=0$ 은 $X_\infty$ 가 유한하다는 것이고, 어느 층부터 탑의 류군이 자라지 않는다는 것이다.
+탑의 각 층 류군을 하나로 모은 $X_\infty=\varprojlim A_n$ 은 [Iwasawa 대수](iwasawa-algebra.md) $\Lambda=\mathbb Z_p[[T]]$ 위의 유한생성 비틀림 가군이고, 구조 정리로 다음 가군에 유사동형이다.
+
+$$
+X_\infty\sim\bigoplus_i\Lambda/(p^{m_i})\oplus\bigoplus_j\Lambda/(f_j(T))
+$$
+
+$\mu$ 는 $m_i$ 들의 합으로 $p$ 로 나뉘는 부분의 크기이고, $\lambda$ 는 $f_j$ 들의 차수의 합으로 [멱급수](power-series.md) $f_j$ 쪽 부분의 차수다. 따라서 $\lambda=\mu=0$ 은 $X_\infty$ 가 유한하다는 것이고, 어느 층부터 탑의 류군이 자라지 않는다는 것이다.
 
 허수 순환체에서 $A^{-}$ 는 [Stickelberger 원소](stickelberger.md)를 소멸자로 갖고 그 소멸자의 크기가 $L$ 값으로 주어진다. $L$ 값이 $p$ 로 나뉘는 일이 자주 있으므로 $A^{-}$ 가 비자명해지고 $\lambda^{-}\gt 0$ 이 된다. $A^{+}$ 쪽에는 그런 소멸자가 없고, 단수군이 순환체 단수로 거의 채워져 있으리라는 기대가 $\lambda^{+}=0$ 의 근거다.
 
@@ -20,19 +26,25 @@ $\mathbb Q$ 에 $1$ 의 $p^{n+1}$ 제곱근을 붙인 체 $\mathbb Q(\mu_{p^{n+1
 
 ## 순환 Zp 확대
 
-$\mu_{p^{n}}$ 을 차례로 붙여 만든 $\mathbb Q_\infty=\bigcup\mathbb Q(\mu_{p^{n}})^{+}$ 가 $\mathbb Q$ 의 유일한 $\mathbb Z_p$ 확대다. 일반 수체 $F$ 에 대해 $F_\infty=F\mathbb Q_\infty$ 를 **순환 $\mathbb Z_p$ 확대(cyclotomic $\mathbb Z_p$-extension)** 라 하고, $\Gamma=\mathrm{Gal}(F_\infty/F)\cong\mathbb Z_p$ 로 둔다. $F_n$ 은 $F$ 위의 차수가 $p^n$ 인 중간체다. $F=\mathbb Q$ 이면 $F_n$ 은 직관 절의 $\mathbb Q_n$ 이다.
+$\mu_{p^{n}}$ 을 모두 붙인 체 $\mathbb Q(\mu_{p^\infty})$ 의 Galois 군은 $\mathbb Z_p^\times$ 이고, 이 군은 위수 $p-1$ 의 순환군과 $\mathbb Z_p$ 의 곱이다. 위수 $p-1$ 부분이 고정하는 부분체 $\mathbb Q_\infty$ 가 $\mathbb Q$ 의 유일한 $\mathbb Z_p$ 확대이고, 직관 절의 $\mathbb Q_n$ 들의 합집합이다. 일반 수체 $F$ 에 대해 $F_\infty=F\mathbb Q_\infty$ 를 **순환 $\mathbb Z_p$ 확대(cyclotomic $\mathbb Z_p$-extension)** 라 하고, $\Gamma=\mathrm{Gal}(F_\infty/F)\cong\mathbb Z_p$ 로 둔다. $F_n$ 은 $F$ 위의 차수가 $p^n$ 인 중간체다. $F=\mathbb Q$ 이면 $F_n$ 은 직관 절의 $\mathbb Q_n$ 이다.
 
-총실수체 $F$ 의 $\mathbb Z_p$ 확대 후보는 $1+\delta$ 개이고 $\delta$ 는 $p$ 진 조절자($p$-adic regulator)의 소멸 차수다. Leopoldt 추측(Leopoldt's conjecture) $\delta=0$ 이 참이면 $\mathbb Z_p$ 확대가 순환 확대 하나뿐이고 Greenberg 추측의 진술이 확정된다.
+총실수체 $F$ 의 $\mathbb Z_p$ 확대를 모두 합성한 확대의 Galois 군은 $\mathbb Z_p^{1+\delta}$ 이고, $\delta$ 는 $p$ 진 조절자($p$-adic regulator)의 소멸 차수다. Leopoldt 추측(Leopoldt's conjecture) $\delta=0$ 이 참이면 $\mathbb Z_p$ 확대가 순환 확대 하나뿐이고 Greenberg 추측의 진술이 확정된다.
 
 ## 불변량
 
-$A_n$ 을 $F_n$ 의 류군의 $p$ 부분이라 하고 $X_\infty=\varprojlim A_n$ 이라 하면 $X_\infty$ 는 $\Lambda=\mathbb Z_p[[T]]$ 위의 유한생성 비틀림 가군이다. 그 특성 [아이디얼](ideals-quotient-rings.md)
+$A_n$ 을 $F_n$ 의 류군의 $p$ 부분이라 하고 $X_\infty=\varprojlim A_n$ 이라 하면 $X_\infty$ 는 $\Lambda=\mathbb Z_p[[T]]$ 위의 유한생성 비틀림 가군이다. 그 특성 [아이디얼](ideals-quotient-rings.md)은 구별 다항식(distinguished polynomial) $f$ 로 다음과 같이 쓰인다.
 
 $$
-\mathrm{char}\_\Lambda(X_\infty)=\big(p^{\mu}f(T)\big),\qquad \lambda=\deg f
+\mathrm{char_\Lambda}(X_\infty)=\big(p^{\mu}f(T)\big)
 $$
 
-에서 $\lambda,\mu$ 를 읽고 $\nu$ 는 남은 유한 보정이다. 큰 $n$ 에서 $\lvert A_n\rvert=p^{\lambda n+\mu p^{n}+\nu}$ 가 성립한다(Iwasawa). 직관 절의 $F=\mathbb Q$ 에서는 모든 $A_n$ 이 $0$ 이므로 $X_\infty=0$ 이고 $\lambda=\mu=\nu=0$ 이다.
+여기서 $\mu$ 를 읽고 $\lambda$ 는 $f$ 의 차수다. Iwasawa 는 정수 $\nu$ 가 있어 충분히 큰 $n$ 에서 다음이 성립함을 보였다.
+
+$$
+\lvert A_n\rvert=p^{\lambda n+\mu p^{n}+\nu}
+$$
+
+직관 절의 $F=\mathbb Q$ 에서는 모든 $A_n$ 이 $0$ 이므로 $X_\infty=0$ 이고 $\lambda=\mu=\nu=0$ 이다.
 
 ## Greenberg 추측
 
@@ -42,7 +54,7 @@ Greenberg 가 1976 년에 내놓은 추측은 다음 진술이다. $F$ 가 총�
 
 # 성질
 
-## 아벨체에서의 μ=0
+## 아벨체의 μ=0
 
 Ferrero 와 Washington 이 1979 년에 다음을 증명했다. $F/\mathbb Q$ 가 아벨 확대이면 $\mu_p(F)=0$ 이다.
 
@@ -50,11 +62,7 @@ Ferrero 와 Washington 이 1979 년에 다음을 증명했다. $F/\mathbb Q$ 가
 
 ## Vandiver 와의 관계
 
-$F=\mathbb Q(\mu_p)^{+}$ 로 두면 Vandiver 추측 $A^{+}=0$ 은 곧 $X_\infty^{+}=0$ 을 주고, 따라서 $\lambda^{+}=\mu^{+}=0$ 이다.
-
-$$
-\text{Vandiver}\quad\Longrightarrow\quad\text{Greenberg}\quad(\text{이 }F,p\text{ 에 대해})
-$$
+$F=\mathbb Q(\mu_p)^{+}$ 로 두면 Vandiver 추측 $A^{+}=0$ 은 곧 $X_\infty^{+}=0$ 을 주고, 따라서 $\lambda^{+}=\mu^{+}=0$ 이다. 곧 이 $F$ 와 $p$ 에 대해 Vandiver 추측이 Greenberg 추측을 함의한다.
 
 역은 성립하지 않는다. 유한한 류군이 탑 위에서 자라지 않기만 하면 되므로 $\lambda^{+}=0$ 이면서 $A^{+}\ne0$ 일 수 있다. Greenberg 추측이 더 약한 주장이고 더 넓은 체를 다룬다.
 
@@ -72,15 +80,15 @@ $F=\mathbb Q(\sqrt d)$ 와 $p=3$ 인 경우가 가장 많이 계산되었다. Fu
 
 ## 증명의 장애
 
-$\lambda^{-}$ 는 $p$ 진 $L$ 함수의 영점을 세는 문제로 번역된다. $\lambda^{+}$ 에는 그런 번역이 없다. 주추측이 주는 것은 류군과 단수 지표의 비이고, 비가 1 이라는 정보로는 양쪽이 0 인지 알 수 없다.
+$\lambda^{-}$ 는 $p$ 진 $L$ 함수의 영점을 세는 문제로 번역된다. $\lambda^{+}$ 에는 그런 번역이 없다. 주추측이 주는 것은 류군의 크기와 단수군 안에서 순환체 단수군이 갖는 지수(index)가 같다는 정보다. 둘이 같다는 것만으로는 둘 다 자명한지 알 수 없다.
 
-순환체 단수가 주는 [Euler 계](euler-systems.md)는 주추측 증명에 이미 쓰였고, 그 결론은 류군과 단수 지표의 비까지다.
+순환체 단수가 주는 [Euler 계](euler-systems.md)는 주추측 증명에 이미 쓰였고, 그 결론도 이 두 크기가 같다는 데까지다.
 
 # 활용
 
 ## K 이론 번역
 
-Quillen–Lichtenbaum 이후 $\mathbb Z$ 의 대수적 $K$ 군은 순환체의 [에탈 코호몰로지](etale-cohomology.md)로 계산되고, 짝수 지표 성분의 소멸이 $K_{4k}(\mathbb Z)=0$ 과 맞물린다. Greenberg 추측이 참이면 이 소멸이 탑 전체에서 유지된다. 정수환의 위상적 불변량이 실수체의 Iwasawa 불변량과 이어진다.
+Quillen–Lichtenbaum 이후 $\mathbb Z$ 의 대수적 $K$ 군은 순환체의 [에탈 코호몰로지](etale-cohomology.md)로 계산되고, 짝수 지표 성분의 소멸이 $K_{4k}(\mathbb Z)=0$ 과 맞물린다. Greenberg 추측은 같은 짝수 성분이 탑 위에서 유한하게 머문다는 더 약한 예측이다. 그래서 정수환의 $K$ 군과 실수체의 Iwasawa 불변량이 같은 짝수 성분을 통해 이어진다.
 
 ## 류수 계산의 조기 종료
 
