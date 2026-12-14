@@ -10,7 +10,7 @@ $\mathbb F_5$ 위의 곡선 $E\colon y^2=x^3+x+1$ 의 점을 센다. $x=0,1,2,3,
 
 점의 개수를 $p+1-a_p$ 로 쓰면 $a_5=-3$ 이다. 이 방법은 $x$ 를 $p$ 번 대입하므로 $p$ 가 크면 쓸 수 없다.
 
-대입 없이 $a_p$ 를 구하는 첫 수는 $\mathbb F_p$ 의 원소 $u\ne0$ 이 제곱수인지를 $u^{(p-1)/2}=\pm1$ 로 판정하는 것이다. 그러면 $a_p\equiv-\sum_x f(x)^{(p-1)/2}\pmod p$ 이다. $f^{(p-1)/2}$ 를 전개하면 $\sum_xx^k$ 는 $k\gt 0$ 이고 $(p-1)\mid k$ 일 때만 $-1$ 이고 그 밖에는 $0$ 이므로, $x^{p-1}$ 의 계수 하나만 남는다.
+대입 없이 $a_p$ 를 구하는 첫 수는 $\mathbb F_p$ 의 원소 $u\ne0$ 이 제곱수인지를 $u^{(p-1)/2}=\pm1$ 로 판정하는 것이다. $x$ 마다 $y$ 의 개수는 $1+f(x)^{(p-1)/2}$ 이므로, $a_p$ 는 $f(x)^{(p-1)/2}$ 를 모든 $x\in\mathbb F_p$ 에 대해 더한 값에 $-1$ 을 곱한 것과 $p$ 를 법으로 합동이다. $f^{(p-1)/2}$ 를 전개해 항마다 $x$ 에 대해 더하면, $x^k$ 의 합은 $k\gt 0$ 이고 $(p-1)\mid k$ 일 때만 $-1$ 이고 그 밖에는 $0$ 이다. $f^{(p-1)/2}$ 의 차수가 $2(p-1)$ 보다 작으므로 $x^{p-1}$ 의 계수 하나만 남는다.
 
 $$
 a_p\equiv\big\lbrack\thinspace x^{p-1}\thinspace\big\rbrack\thinspace f(x)^{(p-1)/2}\pmod p
@@ -30,14 +30,22 @@ $x^4$ 계수가 $2$ 이므로 $a_5\equiv2\pmod5$ 이고, 실제로 $-3\equiv2$ �
 
 ## zeta 함수와 점 세기 문제
 
-$C$ 를 $q=p^n$ 인 $\mathbb F_q$ 위의 종수 $g$ 의 매끄러운 사영곡선이라 하자. $C$ 의 zeta 함수는 다음 꼴이다([Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md)).
+$C$ 를 $q=p^n$ 인 $\mathbb F_q$ 위의 종수 $g$ 의 매끄러운 사영곡선이라 하자. $C$ 의 zeta 함수는 다음 꼴이다. 곡선에서는 Weil 이 증명했고, 일반 다양체는 [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md)이 다룬다.
 
 $$
-Z(C,T)=\frac{P(T)}{(1-T)(1-qT)},\qquad
-P(T)=\prod_{j=1}^{2g}(1-\alpha_jT)\in\mathbb Z\lbrack T\rbrack,\quad\vert\alpha_j\vert=\sqrt q
+\begin{aligned}
+Z(C,T)&=\frac{P(T)}{(1-T)(1-qT)}\cr
+P(T)&=\prod_{j=1}^{2g}(1-\alpha_jT)\in\mathbb Z\lbrack T\rbrack
+\end{aligned}
 $$
 
-$P(T)$ 를 계산하는 것을 **점 세기 문제(point counting problem)** 라 한다. $\char35{}C(\mathbb F_{q^k})=q^k+1-\sum_j\alpha_j^k$ 이므로 $P(T)$ 에서 모든 확대체 위의 점 개수가 나온다. 직관 절의 곡선은 $g=1$ 이고 $P(T)=1-a_5T+5T^2=1+3T+5T^2$ 이다.
+여기서 모든 $j$ 에 대해 $\vert\alpha_j\vert=\sqrt q$ 다. $P(T)$ 를 계산하는 것을 **점 세기 문제(point counting problem)** 라 한다. 다음 식으로 $P(T)$ 에서 모든 확대체 위의 점 개수가 나온다.
+
+$$
+\char35{}C(\mathbb F_{q^k})=q^k+1-\sum_{j=1}^{2g}\alpha_j^k
+$$
+
+직관 절의 곡선은 $g=1$ 이고 $P(T)=1-a_5T+5T^2$ 이며, $a_5=-3$ 을 넣으면 $1+3T+5T^2$ 이다.
 
 ## Hasse 불변량
 
@@ -45,7 +53,7 @@ $p$ 가 홀소수이고 $E\colon y^2=f(x)$ 가 $\mathbb F_p$ 위의 타원곡선
 
 ## 약수렴 대수와 Monsky–Washnitzer 코호몰로지
 
-$\mathbb Z_q$ 를 $\mathbb F_q$ 의 [Witt 벡터](witt-vectors.md)의 환이라 하자. $\mathbb F_q$ 대수 $\bar A$ 를 $\mathbb Z_q$ 위로 올린 대수 $A=\mathbb Z_q\lbrack x_1,\dots,x_m\rbrack/I$ 에 대해, **약수렴 대수(weakly complete algebra)** $A^\dagger$ 는 계수가 지수적으로 빨리 $0$ 으로 가는 [멱급수](power-series.md), 곧 어떤 반경 $\rho\gt 1$ 의 원판에서 수렴하는 급수들의 대수다. $A=\mathbb Z_p\lbrack x\rbrack$ 이면 $\sum_ip^ix^i$ 는 반경 $p$ 에서 수렴하므로 $A^\dagger$ 에 속하고, $\sum_ip^ix^{p^i}$ 는 수렴반경이 정확히 $1$ 이므로 속하지 않는다.
+$\mathbb Z_q$ 를 $\mathbb F_q$ 의 [Witt 벡터](witt-vectors.md)의 환이라 하자. $\mathbb F_q$ 대수 $\bar A$ 를 $\mathbb Z_q$ 위로 올린 대수 $A=\mathbb Z_q\lbrack x_1,\dots,x_m\rbrack/I$ 에 대해, **약수렴 대수(weakly complete algebra)** $A^\dagger$ 는 계수가 지수적으로 빨리 $0$ 으로 가는 [멱급수](power-series.md), 곧 어떤 반경 $\rho\gt 1$ 의 원판에서 수렴하는 급수들의 대수다. $A=\mathbb Z_p\lbrack x\rbrack$ 이면 $p^ix^i$ 를 $i\ge0$ 에 대해 더한 급수는 반경 $p$ 에서 수렴하므로 $A^\dagger$ 에 속한다. $p^ix^{p^i}$ 를 더한 급수는 수렴반경이 정확히 $1$ 이므로 속하지 않는다.
 
 $A^\dagger\otimes\mathbb Q$ 의 [de Rham 코호몰로지](de-rham-cohomology.md)를 $\bar A$ 의 **Monsky–Washnitzer 코호몰로지(Monsky–Washnitzer cohomology)** 라 한다. $f$ 가 중근이 없는 $2g+1$ 차 다항식이고 $\bar A$ 가 $y^2=f(x)$ 에서 $y=0$ 인 점을 뺀 아핀 곡선의 좌표환이면, $H^1$ 의 $y\mapsto-y$ 에 대한 음의 부분은 $x^i\thinspace dx/y$ ($0\le i\lt 2g$) 를 기저로 갖는다.
 
@@ -59,11 +67,16 @@ $p\ne2$ 이고 $C\colon y^2=f(x)$, $\deg f=2g+1$ 이며 $f$ 에 중근이 없다
 4. 각 기저원소의 상 $\sigma(x^i\thinspace dx/y)$ 를 환원 공식으로 기저의 일차결합으로 나타내 [행렬](matrices.md) $M$ 을 얻는다.
 5. $\det(1-TM)$ 의 계수를 정수로 복원한다. 그 결과가 $P(T)$ 다.
 
-3 단계의 $\delta$ 는 $\sigma(y)^2=f^\sigma(x^p)$ 에서 나온다. 이 식을 $y^{2p}$ 로 묶으면 다음과 같다.
+3 단계의 $\delta$ 는 $\sigma(y)^2=f^\sigma(x^p)$ 에서 나온다. $f^\sigma$ 는 $f$ 의 계수에 Frobenius 를 적용한 다항식이다. $y^2=f(x)$ 이므로 $f^\sigma(x^p)=y^{2p}(1+\delta)$ 로 쓰면 $\delta$ 는 다음과 같다.
 
 $$
-\sigma(y)=y^p\Big(1+\underbrace{\frac{f^\sigma(x^p)-f(x)^p}{y^{2p}}}\_{=\thinspace\delta}\Big)^{1/2}
-=y^p\sum_{k\ge0}\binom{1/2}{k}\delta^k
+\delta=\frac{f^\sigma(x^p)-f(x)^p}{y^{2p}}
+$$
+
+따라서 $\sigma(y)$ 는 이항급수로 전개된다.
+
+$$
+\sigma(y)=y^p(1+\delta)^{1/2}=y^p\sum_{k\ge0}\binom{1/2}{k}\delta^k
 $$
 
 $\delta$ 의 분자가 $p$ 로 나누어지므로 급수가 $p$ 진으로 수렴하고, 정밀도 $p^N$ 에서는 $k$ 를 $O(N)$ 에서 잘라 유한 합으로 만든다. 4 단계에서 $\sigma(x^i\thinspace dx/y)$ 는 기저가 아닌 $x^k\thinspace dx/y^m$ 꼴의 항을 낸다. 이 항을 기저로 나타내는 환원(reduction)은 $d(x^ay^b)$ 가 코호몰로지에서 $0$ 이라는 관계식을 반복 적용하는 선형대수다.
@@ -72,7 +85,7 @@ $\delta$ 의 분자가 $p$ 로 나누어지므로 급수가 $p$ 진으로 수렴
 
 ## 복원 원리
 
-$m\in\mathbb Z$, $\vert m\vert\le M$ 이고 $p^N\gt 2M$ 이면 $m\bmod p^N$ 에서 $m$ 이 유일하게 정해진다. $P(T)=\sum_ic_iT^i$ 에서 $\vert c_i\vert\le\binom{2g}{i}q^{i/2}$ 이므로 필요한 정밀도는 다음과 같다.
+정수 $m$ 이 $\vert m\vert\le B$ 이고 $p^N\gt 2B$ 이면 $m\bmod p^N$ 에서 $m$ 이 유일하게 정해진다. $P(T)$ 의 $T^i$ 계수를 $c_i$ 라 하면 $\vert c_i\vert\le\binom{2g}{i}q^{i/2}$ 이므로 필요한 정밀도는 다음과 같다.
 
 $$
 N\gt\log_p\Big(2\binom{2g}{g}q^{g/2}\Big)\approx\frac{gn}{2}+O(g)
@@ -100,7 +113,7 @@ $$
 
 ## Dwork 의 방법과의 관계
 
-[Dwork 의 유리성 정리](dwork-rationality.md)은 zeta 함수가 유리함수임을 $p$ 진 해석학으로 증명했다. 그 증명은 완전연속 작용소의 [Fredholm 행렬식](fredholm-determinant.md)으로 zeta 함수를 나타내므로 구성적이지만, 급수의 수렴이 느려 계산에 쓰기 어려웠다. Dwork 의 분해함수 $\theta(x)=\exp(\pi(x-x^p))$ 의 수렴반경 $p^{(p-1)/p^2}\gt 1$ 이 작용소를 완전연속으로 만드는 조건이고, Monsky–Washnitzer 는 1 보다 큰 수렴반경을 대수의 정의에 넣었다.
+[Dwork 의 유리성 정리](dwork-rationality.md)는 zeta 함수가 유리함수임을 $p$ 진 해석학으로 증명했다. 그 증명은 완전연속 작용소의 [Fredholm 행렬식](fredholm-determinant.md)으로 zeta 함수를 나타내므로 구성적이지만, 급수의 수렴이 느려 계산에 쓰기 어려웠다. $\pi^{p-1}=-p$ 인 수 $\pi$ 로 만든 Dwork 의 분해함수 $\theta(x)=\exp(\pi(x-x^p))$ 는 수렴반경이 $p^{(p-1)/p^2}\gt 1$ 이고, 이것이 작용소를 완전연속으로 만드는 조건이다. Monsky–Washnitzer 는 1 보다 큰 수렴반경을 대수의 정의에 넣었다.
 
 ## 다른 점 세기 알고리즘과의 비교
 
@@ -115,11 +128,11 @@ $\mathbb F_{p^n}$ 위의 종수 $g$ 곡선에서 Kedlaya 알고리즘의 비용�
 | Lauder–Wan | $p$ 의 다항식 | 일반 다양체 |
 | Harvey | $\tilde O(p^{1/2})$ | 중간 크기 $p$ |
 
-$p=2$ 에서는 Kedlaya 의 가정 $p\ne2$ 가 성립하지 않아 Mestre 의 [산술기하 평균](arithmetic-geometric-mean.md)(arithmetic-geometric mean, AGM) 방법이나 Satoh 의 정준 올림(canonical lift) 방법을 쓴다.
+$p=2$ 에서는 Kedlaya 의 가정 $p\ne2$ 가 성립하지 않는다. 이때는 Denef–Vercauteren 이 표수 $2$ 로 넓힌 판본이나, Mestre 의 [산술기하 평균](arithmetic-geometric-mean.md)(arithmetic-geometric mean, AGM) 방법, Satoh 의 정준 올림(canonical lift) 방법을 쓴다.
 
 ## 초특이성과 Newton 다각형
 
-종수 $1$ 에서 Hasse 불변량이 $0$ 이면 $a_p\equiv0\pmod p$ 이고, $P(T)=1-a_pT+pT^2$ 의 [Newton 다각형](newton-polygon.md)은 기울기 $\frac12,\frac12$ 인 한 변이다. 직관 절의 곡선은 $a_5=-3$ 이므로 $p=5$ 에서 보통이다. Elkies 는 $\mathbb Q$ 위의 모든 타원곡선이 무한히 많은 소수에서 초특이임을 증명했다.
+종수 $1$ 에서 Hasse 불변량이 $0$ 이면 $a_p\equiv0\pmod p$ 이고, $P(T)=1-a_pT+pT^2$ 의 [Newton 다각형](newton-polygon.md)은 기울기가 둘 다 $1/2$ 인 한 변이다. 직관 절의 곡선은 $a_5=-3$ 이므로 $p=5$ 에서 보통이다. Elkies 는 $\mathbb Q$ 위의 모든 타원곡선이 무한히 많은 소수에서 초특이임을 증명했다.
 
 일반 종수에서는 Frobenius 행렬 $M$ 의 특성다항식의 Newton 다각형이 곡선의 Newton 다각형이다. Kedlaya 알고리즘은 $P(T)$ 전체를 주므로 이 다각형도 계산한다.
 

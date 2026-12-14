@@ -6,19 +6,19 @@
 
 # 직관
 
-법 $p$ 에서 $x$ 와 그 역원 $\bar x$ 가 둘 다 $1$ 과 $H$ 사이에 드는 $x$ 가 몇 개인지 센다. 두 구간의 지표함수를 지수 $e^{2\pi iax/p}$ 들의 합으로 펼치면 개수가
+법 $p$ 에서 $x$ 와 그 역원 $\bar x$ 가 둘 다 $1$ 과 $H$ 사이에 드는 $x$ 가 몇 개인지 센다. 구간 $\lbrack1,H\rbrack$ 의 지표함수를 지수 $e^{2\pi iax/p}$ 들의 합으로 펼치고, 그 Fourier 계수를 $w(a)$ 라 하자. 그러면 개수가
 
 $$
 \sum_{a,b\bmod p}w(a)\thinspace\overline{w(b)}\sum_{x}e^{2\pi i(ax+b\bar x)/p}
 $$
 
-로 적히고 $w$ 는 구간 길이에서 바로 나오는 수다. 남는 것은 안쪽 합이다. $x$ 만 든 $\sum_{x}e^{2\pi iax/p}$ 는 $a$ 가 $p$ 의 배수이면 $p-1$, 아니면 $-1$ 로 끝난다.
+로 적힌다. $w(a)$ 는 구간 길이 $H$ 와 $p$ 만으로 바로 계산되는 수이므로, 남는 것은 안쪽 합이다. 역원이 없이 $e^{2\pi iax/p}$ 만 $x$ 에 대해 더하면, $a$ 가 $p$ 의 배수일 때 $p-1$ 이고 아닐 때 $-1$ 로 끝난다.
 
 역원이 함께 들어가면 그 계산이 되지 않는다. $x$ 를 $tx$ 로 바꾸면 지수가 $atx+bt^{-1}\bar x$ 가 되어 합이 곱 $ab$ 에만 달렸음은 나오지만 크기는 나오지 않는다.
 
 크기만 묻는다. $a$ 를 법 $p$ 전체로 움직여 안쪽 합의 절댓값의 제곱을 더하면 두 변수 $x,y$ 의 합이 되고, $a$ 에 대한 직교성이 $x=y$ 인 항만 남겨 값이 $p(p-1)$ 이다. 항이 $p$ 개이므로 절댓값의 제곱이 평균 $p$ 쯤이고 절댓값은 평균 $\sqrt p$ 쯤이다.
 
-개별 $a$ 에서도 절댓값이 $2\sqrt p$ 를 넘지 않는 것이 Weil 의 상계다. 그 상계를 위 식에 넣으면 $H$ 가 $p^{3/4}$ 보다 클 때 주항이 오차를 넘어 개수의 점근식이 나온다.
+개별 $a$ 에서도 절댓값이 $2\sqrt p$ 를 넘지 않는 것이 Weil 의 상계다. 그 상계를 위 식에 넣으면 주항 $H^2/p$ 와 $\sqrt p$ 에 로그 인자가 붙은 오차가 나오므로, $H$ 가 $p^{3/4}$ 보다 크면 주항이 오차를 넘어 개수의 점근식이 나온다.
 
 # 정의
 
@@ -66,7 +66,7 @@ $$
 K(a,b;c)=K(1,ab;c)
 $$
 
-를 주므로 두 변수 가운데 하나만 남는다. $a\equiv0$ 인 자리에서는 $\bar x$ 가 가역 잉여류를 다시 훑으므로 $K(0,b;c)$ 가 Ramanujan 합 $\sum_{x\in(\mathbb Z/c\mathbb Z)^\ast}e(bx/c)$ 와 같다.
+를 주므로 두 변수 가운데 하나만 남는다. $a\equiv0$ 인 자리에서는 $\bar x$ 가 가역 잉여류를 다시 훑으므로, $K(0,b;c)$ 가 $e(bx/c)$ 를 가역 잉여류 $x$ 전체에 대해 더한 Ramanujan 합과 같다.
 
 ## 곱셈성
 
@@ -86,7 +86,7 @@ $p$ 가 소수이고 $p\nmid ab$ 이면 $\vert K(a,b;p)\vert\le2\sqrt p$ 다[^2]
 
 ## 소수 거듭제곱 법에서의 평가
 
-$p$ 가 홀수 소수, $k\ge2$, $p\nmid n$ 이면 $K(1,n;p^k)$ 는 정류점 방법(stationary phase method)으로 닫힌 꼴로 평가된다. $n$ 이 법 $p$ 에서 이차잉여가 아니면 합이 $0$ 이고, 이차잉여이면 $v^2\equiv n$ 인 두 잉여류 $\pm v$ 가 각각 절댓값 $p^{k/2}$ 를 기여해 $\vert K(1,n;p^k)\vert=2p^{k/2}$ 다. 소수 거듭제곱 법에서는 Weil 상계와 같은 꼴의 상계 $2p^{k/2}$ 가 등호로 성립한다.
+$p$ 가 홀수 소수, $k\ge2$, $p\nmid n$ 이면 $K(1,n;p^k)$ 는 정류점 방법(stationary phase method)으로 닫힌 꼴로 평가된다. $n$ 이 법 $p$ 에서 이차잉여가 아니면 합이 $0$ 이다. 이차잉여이면 $v^2\equiv n$ 인 두 잉여류 $\pm v$ 가 각각 절댓값 $p^{k/2}$ 인 복소수를 기여하므로 $\vert K(1,n;p^k)\vert\le2p^{k/2}$ 다. 두 기여의 위상이 다르므로 등호는 일반적으로 성립하지 않는다. 예를 들어 $K(1,1;9)\approx1.04$ 이고 $2\cdot9^{1/2}=6$ 이다. 소수 거듭제곱 법에서는 Weil 상계와 같은 꼴의 상계가 초등적인 계산으로 나온다.
 
 ## Salié 합의 평가
 
@@ -100,11 +100,11 @@ $$
 
 ## Kloosterman 각의 분포
 
-$p$ 를 고정하고 $a$ 를 $1$ 부터 $p-1$ 까지 움직여 얻은 각 $\theta_a$ 들을 본다. Katz 는 $p\to\infty$ 에서 이 각들이 측도 $\frac{2}{\pi}\sin^2\theta\thinspace d\theta$ 로 [등분포](equidistribution.md)함을 증명했다[^4]. 증명은 Artin–Schreier 덮개가 만드는 층의 모노드로미군(monodromy group)이 $\mathrm{SL}\_2$ 전체임을 보이고 Deligne 의 [Weil 추측 증명](deligne-weil-conjectures.md)을 적용하는 것이다. 한 소수에서 $a$ 를 움직인다는 점이 한 곡선에서 소수를 움직이는 [Sato–Tate 분포](sato-tate.md)와 다르다.
+$p$ 를 고정하고 $a$ 를 $1$ 부터 $p-1$ 까지 움직여 얻은 각 $\theta_a$ 들을 본다. Katz 는 $p\to\infty$ 에서 이 각들이 측도 $(2/\pi)\sin^2\theta\thinspace d\theta$ 로 [등분포](equidistribution.md)함을 증명했다[^4]. 증명은 Kloosterman 합을 대각합으로 갖는 층(Kloosterman 층)의 모노드로미군(monodromy group)이 $\mathrm{SL_2}$ 전체임을 보이고 Deligne 의 [Weil 추측 증명](deligne-weil-conjectures.md)을 적용하는 것이다. 한 소수에서 $a$ 를 움직인다는 점이 한 곡선에서 소수를 움직이는 [Sato–Tate 분포](sato-tate.md)와 다르다.
 
 ## Kloosterman 합의 합
 
-Weil 상계를 항마다 적용하면 $\sum_{c\le C}c^{-1}\vert K(1,n;c)\vert$ 가 $C^{1/2}$ 크기로 끝난다. [Kuznetsov 공식](kuznetsov-formula.md)은 이 합을 [Maass 형식](maass-forms.md)의 Fourier 계수와 Eisenstein 쪽 적분으로 바꾸어 항 사이의 상쇄를 드러낸다[^5]. Linnik 추측(Linnik conjecture)은 $\sum_{c\le C}c^{-1}K(1,n;c)$ 가 모든 $\varepsilon\gt 0$ 에서 $O(C^\varepsilon)$ 라고 진술한다.
+$c^{-1}\vert K(1,n;c)\vert$ 를 $c\le C$ 에서 더한 값은 Weil 상계를 항마다 적용하면 $C^{1/2}$ 에 로그 인자가 붙은 크기로 끝난다. [Kuznetsov 공식](kuznetsov-formula.md)은 이 합을 [Maass 형식](maass-forms.md)의 Fourier 계수와 Eisenstein 쪽 적분으로 바꾸어 항 사이의 상쇄를 드러낸다[^5]. Linnik 추측(Linnik conjecture)은 절댓값 없이 $c^{-1}K(1,n;c)$ 를 $c\le C$ 에서 더한 값이 모든 $\varepsilon\gt 0$ 에서 $O(C^\varepsilon)$ 라고 진술한다.
 
 # 활용
 

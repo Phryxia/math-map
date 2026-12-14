@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (181/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 182 godement-jacquet.
+상태: 진행 중 (191/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 192 geometric-langlands.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -194,5 +194,15 @@
 | gauss-sums | 준위를 레벨로 고치고, Jacobi 합 계산과 근 수 식들을 나누었다 |
 | dwork-rationality | 아래첨자를 고치고, Kronecker 판정을 큰 s 에서의 소멸로 바로잡았으며, H₂ 값(−2025)과 Kl 최댓값(7.96)을 계산해 확인했다 |
 | deligne-weil-conjectures | 아래첨자를 고치고, τ(p²)=α²+αβ+β² 로 바로잡았으며, Galois 표현의 조건을 블록으로 나누었다 |
+| godement-jacquet | 아래첨자와 인라인 합을 고치고, 대칭 거듭제곱 표에 Newton–Thorne(2021)을 넣었으며, 강한 중복도 1 의 근거를 Rankin–Selberg 극으로 바로잡았다 |
+| kedlaya-algorithm | 인라인 합을 말로 풀고, δ 를 따로 정의했으며, 상한 기호를 B 로 바꿔 행렬 M 과 겹치지 않게 했다. F₅ 점 개수와 P(T) 분해를 계산해 확인했다 |
+| kloosterman-sums | 소수 거듭제곱 법에서 등호로 적힌 크기를 2p^{k/2} 이하로 바로잡고, Katz 측도와 Linnik 합을 고쳤다. K(1,1;5), Salié 공식을 계산해 확인했다 |
+| kuznetsov-formula | 주식을 aligned 로 나누고, 역공식 절을 스펙트럼 쪽 판본으로 다시 썼으며, Linnik 상한에 Kuznetsov 의 1/6 을 넣었다 |
+| low-lying-zeros | 직관의 영점 개수 설명을 바로잡고, 명시 공식을 Λ_f 로 고쳤으며, 비소멸 절에 필요한 GRH 를 적었다 |
+| petersson-formula | 준위를 레벨로 고치고, Poincaré 급수와 Petersson 공식을 나누었다. 2.840=1+1.830+0.010 을 계산해 확인했다 |
+| polya-vinogradov-inequality | 아래첨자를 고치고, Gauss 합 정의와 마지막 부등식 사슬을 블록으로 나누었다. p=23 의 S(N) 과 p=10007 의 최댓값 130 을 계산해 확인했다 |
+| satake-isomorphism | 아래첨자를 고치고, GLₙ 의 지배 쌍대지표를 λ₁≥…≥λₙ 으로 바로잡았으며(Macdonald 공식이 이 순서에서 맞음을 계산으로 확인), 구조상수 세기를 말로 풀었다 |
+| fundamental-lemma | 아래첨자와 underbrace 를 고치고, 전이 인자 용어를 맞췄으며, Hales 의 환원과 Chaudouard–Laumon 의 가중 판을 넣었다 |
+| geometric-satake | 아래첨자를 고치고, MV 순환을 Gr^λ∩S_μ 의 기약성분 폐포로 바로잡았으며, Williamson 반례 연결을 Finkelberg–Mirković 추측으로 바꿨다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 다음 문서: 위상순 182 godement-jacquet.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 35회차에 faure-sequences 부터 pisot-numbers 까지 10개를 고쳤다. 36회차에 orthogonal-modular-forms 부터 apery-theorem 까지 10개를 고쳤다. 37회차에 bernoulli-numbers 부터 gauss-circle-problem 까지 10개를 고쳤다. 38회차에 prime-number-theorem 부터 riemann-hypothesis 까지 10개를 고쳤다. 39회차에 pair-correlation-conjecture 부터 deligne-weil-conjectures 까지 10개를 고쳤다. 40회차에 godement-jacquet 부터 geometric-satake 까지 10개를 고쳤다. 다음 문서: 위상순 192 geometric-langlands.
