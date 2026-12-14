@@ -42,7 +42,9 @@ $$
 
 ## 상관균형과의 관계
 
-정리. 유한 게임의 모든 참가자의 교환 후회가 $o(T)$ 이면, 회 $T$ 까지의 결합 분포 $\frac1T\sum_tp^1_t\times\dots\times p^n_t$ 와 상관균형 집합의 거리가 $0$ 으로 간다.
+회 $t$ 에 참가자들의 분포를 곱한 $p^1_t\times\dots\times p^n_t$ 를 회 $T$ 까지 평균한 것을 결합 분포라 하자.
+
+정리. 유한 게임의 모든 참가자의 교환 후회가 $o(T)$ 이면, 결합 분포와 상관균형 집합의 거리가 $0$ 으로 간다.
 
 참가자 $i$ 가 추천 $a$ 를 받았을 때 $\varphi(a)$ 로 바꾸는 이탈은 상관균형의 정의가 막는 이탈과 같다. 결합 분포에서 그 이탈의 이득이 $R^i_T(\varphi)/T$ 이므로, 모든 $\varphi$ 에서 이것이 $0$ 이하로 가면 상관균형 조건이 극한에서 성립한다. 외부 후회만 $o(T)$ 이면 조상관균형(coarse correlated equilibrium)까지만 간다.
 
@@ -62,11 +64,11 @@ $$
 \sum_ap_t(a)\langle q^a_t,\ell_t\rangle=\langle p_tQ_t,\ell_t\rangle=\langle p_t,\ell_t\rangle
 $$
 
-복사본 $a$ 의 외부 후회를 고정된 행동 $\varphi(a)$ 에 대해 쓰고 $a$ 에 걸쳐 더하면, 왼쪽은 $R_T(\varphi)$ 이고 오른쪽은 복사본들의 후회 합 $mR$ 이하다. 곱셈 가중치 절차는 손실 합 $L$ 에 대해 $O(\sqrt{L\log m})$ 후회를 주고, 복사본 $a$ 의 손실 합은 $\sum_tp_t(a)$ 이하이므로 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 합이 $O(\sqrt{Tm\log m})$ 이다.
+복사본 $a$ 의 외부 후회를 고정된 행동 $\varphi(a)$ 에 대해 쓰고 $a$ 에 걸쳐 더하면, 왼쪽은 $R_T(\varphi)$ 이고 오른쪽은 복사본들의 후회 합 $mR$ 이하다. 곱셈 가중치 절차는 손실 합 $L$ 에 대해 $O(\sqrt{L\log m})$ 후회를 주고, 복사본 $a$ 의 손실 합은 $p_t(a)$ 를 모든 회에 걸쳐 더한 값 이하이고 이 값들의 합이 $T$ 이므로 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 합이 $O(\sqrt{Tm\log m})$ 이다.
 
 ## 후회 맞추기와의 비교
 
-[후회 맞추기](regret-matching.md)의 Hart–Mas-Colell 절차는 내부 후회를 직접 줄여 $O(\sqrt T)$ 의 내부 후회를 준다. Blum–Mansour 환원은 아무 외부 후회 절차에서 시작할 수 있다는 점이 다르고, 2 단계의 정상분포가 Blackwell 조건을 정확히 만족하는 혼합전략과 같은 꼴이다.
+[후회 맞추기](regret-matching.md)의 Hart–Mas-Colell 절차는 외부 후회 절차를 거치지 않고 내부 후회를 직접 줄여, 평균 내부 후회를 $0$ 으로 보낸다. Blum–Mansour 환원은 아무 외부 후회 절차에서 시작할 수 있다는 점이 다르고, 2 단계의 정상분포가 Blackwell 조건을 정확히 만족하는 혼합전략과 같은 꼴이다.
 
 # 활용
 

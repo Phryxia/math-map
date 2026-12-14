@@ -1,6 +1,6 @@
 # 진행 04-optimization-ml
 
-상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 184/275. 다음 문서는 185번 bargaining-set.
+상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 194/275. 다음 문서는 195번 structured-singular-value.
 순서: `node dev/graph.mjs topo` 순서(묶음 문서만).
 
 ## 끝낸 문서
@@ -119,5 +119,15 @@
 | banzhaf-index | Shapley 값과 Banzhaf 지수 식 나눔, 이전 조건을 블록으로, 피동 표현 고침 |
 | myerson-value | 식 안 \text 길 표기를 말로, 우가법성 정의와 연결 안정성 논증 정리 |
 | nucleolus | 선형계획의 \text{s.t.} 를 말로, 파산 게임 가치를 블록으로, 대분수를 100/3 으로 |
+| bargaining-set | 맞항의 근거를 바로잡음(남는 몫을 갖는다, 약속 몫이 2/3 미만), 합 기호와 \text, \qquad 블록 정리, kernel 예의 경우 나눔 보강 |
+| owen-value | \_ 표기를 ψ 로, 공리의 합 기호와 가법성을 말로, 정당 예와 비용 분담 문장 고침 |
+| pairwise-stability | 효율성의 합 기호를 말로, 별의 유일성 범위와 불가능 정리의 가치 함수 조건 보강 |
+| bala-goyal-model | \_ 와 )_ 표기 제거, 일방 흐름 효율성 논증을 이득 상한으로 고침 |
+| position-value | 성분 효율성 합 기호를 말로, 연결 기여 균형 예의 음수 손실 표현 고침 |
+| successive-halving | 직관의 누적 에포크 오류 수정(4 → 7), Hyperband 문장 정리, 정리 라벨과 활용 볼드 제거 |
+| support-vector-machine | 한 줄 $$ 와 \_, \text{subject to} 를 모두 블록과 말로, Lagrange 함수 추가, 유일성을 w 로 한정, KKT 해석과 일반화 경계 정리 |
+| swap-regret | 결합 분포와 손실 합의 합 기호를 말로, 후회 맞추기 수렴 속도 주장을 확인한 범위로 줄임 |
+| algebraic-riccati-equation | 적분 비용을 말로, Hamilton 행렬 정의 순서와 \qquad 정리, K\_ 표기 제거, Newton 예 수치 재확인 |
+| h-infinity-control | \_ 표기 전부 제거, 노름 조건을 말로, 정리 라벨 볼드 제거 |
 
 ## 남긴 문제(아이겐이 정할 것, 확인하지 못한 것)

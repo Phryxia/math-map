@@ -38,47 +38,47 @@ $$
 
 ## H∞ 노름과 H∞ 문제
 
-안정한 [전달 함수](transfer-functions.md) $T$ 의 **H∞ 노름(H-infinity norm)** 은 다음 값이다.
+안정한 [전달 함수](transfer-functions.md) $T$ 의 **H∞ 노름(H-infinity norm)** 은 다음 값이다. $\sigma_{\max}$ 는 가장 큰 특이값이다.
 
 $$
-\Vert T\Vert\_\infty=\sup\_{\omega\in\mathbb R}\sigma\_{\max}\bigl(T(i\omega)\bigr)
+\Vert T\Vert_\infty=\sup_{\omega\in\mathbb R}\sigma_{\max}\bigl(T(i\omega)\bigr)
 $$
 
-$\sigma\_{\max}$ 는 가장 큰 특이값이다. 이 값은 에너지가 유한한 모든 입력 $w$ 에 대한 $\Vert z\Vert\_{L^2}/\Vert w\Vert\_{L^2}$ 의 상한과 같다. 직관 절의 배율의 최댓값 $\sqrt{1+K^2}/K$ 가 닫힌 계의 H∞ 노름이다.
+이 값은 에너지가 유한한 모든 입력 $w$ 에 대한 비 $\Vert z\Vert/\Vert w\Vert$ 의 상한과 같다. 여기서 노름은 시간에 걸친 제곱 적분의 제곱근이다. 직관 절의 배율의 최댓값 $\sqrt{1+K^2}/K$ 가 닫힌 계의 H∞ 노름이다.
 
-측정 $y$ 에서 입력 $u$ 를 만드는 제어기 $K$ 가 닫힌 계를 안정하게 하고 $w$ 에서 $z$ 까지의 전달 함수 $T\_{zw}$ 가 $\Vert T\_{zw}\Vert\_\infty\lt\gamma$ 를 만족하게 하는 것을 **H∞ 문제(H-infinity problem)** 라 한다. 이런 $K$ 가 있는 $\gamma$ 의 하한을 최적값 $\gamma^\ast$ 라 한다. 직관 절의 수레에서 일정한 바람이 $\vert z\vert\ge\vert w\vert$ 를 강제하므로 $\gamma^\ast\ge 1$ 이고, 상태 되먹임 $u=-Kx$ 로는 $1$ 에 닿지 않는다.
+측정 $y$ 에서 입력 $u$ 를 만드는 제어기 $K$ 가 닫힌 계를 안정하게 하고, $w$ 에서 $z$ 까지의 전달 함수 $T_{zw}$ 의 H∞ 노름을 $\gamma$ 미만으로 만드는 문제를 **H∞ 문제(H-infinity problem)** 라 한다. 이런 $K$ 가 있는 $\gamma$ 의 하한을 최적값 $\gamma^\ast$ 라 한다. 직관 절의 수레에서 일정한 바람이 $\vert z\vert\ge\vert w\vert$ 를 강제하므로 $\gamma^\ast\ge 1$ 이고, 상태 되먹임 $u=-Kx$ 로는 $1$ 에 닿지 않는다.
 
 # 성질
 
 ## 상태 되먹임
 
-$D\_{12}^{\mathsf T}C\_1=0$, $D\_{12}^{\mathsf T}D\_{12}=I$ 이고, $(A,B\_2)$ 가 안정화 가능하며, $(C\_1,A)$ 가 허수축 위에 관측 불가능한 모드를 갖지 않는다고 하자. 상태를 측정할 때 $\Vert T\_{zw}\Vert\_\infty\lt\gamma$ 인 상태 되먹임이 있을 필요충분조건은 다음 [대수 Riccati 방정식](algebraic-riccati-equation.md)이 $X\succeq 0$ 인 안정화 해를 갖는 것이다[^1].
+$D_{12}^{\mathsf T}C_1=0$, $D_{12}^{\mathsf T}D_{12}=I$ 이고, $(A,B_2)$ 가 안정화 가능하며, $(C_1,A)$ 가 허수축 위에 관측 불가능한 모드를 갖지 않는다고 하자. 상태를 측정할 때 $T_{zw}$ 의 H∞ 노름이 $\gamma$ 미만인 상태 되먹임이 있을 필요충분조건은 다음 [대수 Riccati 방정식](algebraic-riccati-equation.md)이 $X\succeq 0$ 인 안정화 해를 갖는 것이다[^1].
 
 $$
-A^{\mathsf T}X+XA+X\bigl(\gamma^{-2}B\_1B\_1^{\mathsf T}-B\_2B\_2^{\mathsf T}\bigr)X+C\_1^{\mathsf T}C\_1=0
+A^{\mathsf T}X+XA+X\bigl(\gamma^{-2}B_1B_1^{\mathsf T}-B_2B_2^{\mathsf T}\bigr)X+C_1^{\mathsf T}C_1=0
 $$
 
-해가 있으면 $u=-B\_2^{\mathsf T}Xx$ 가 그런 되먹임이다. 선형 이차 조절기의 Riccati 방정식과 다른 것은 가운데 항의 $\gamma^{-2}B\_1B\_1^{\mathsf T}$ 하나다.
+해가 있으면 $u=-B_2^{\mathsf T}Xx$ 가 그런 되먹임이다. 선형 이차 조절기의 Riccati 방정식과 비교하면 가운데 항에 $\gamma^{-2}B_1B_1^{\mathsf T}$ 하나만 더해졌다.
 
 직관 절의 수레에서 이 방정식은 $X^2(\gamma^{-2}-1)+1=0$ 이고, $\gamma\gt 1$ 일 때 $X=\gamma/\sqrt{\gamma^2-1}$ 이다. $\gamma\to\infty$ 이면 $X\to 1$ 로 선형 이차 조절기의 이득이 되고, $\gamma\to 1$ 이면 $X\to\infty$ 다. $X^2=\gamma^2/(\gamma^2-1)\gt 1/(\gamma^2-1)$ 이므로 $K=X$ 는 직관 절의 조건을 만족한다.
 
 증명의 요지. $V(x)=x^{\mathsf T}Xx$ 를 시간으로 미분하고 Riccati 방정식을 쓰면 제곱을 완성할 수 있다.
 
 $$
-\dot V+\vert z\vert^2-\gamma^2\vert w\vert^2=\bigl\vert u+B\_2^{\mathsf T}Xx\bigr\vert^2-\gamma^2\bigl\vert w-\gamma^{-2}B\_1^{\mathsf T}Xx\bigr\vert^2
+\dot V+\vert z\vert^2-\gamma^2\vert w\vert^2=\bigl\vert u+B_2^{\mathsf T}Xx\bigr\vert^2-\gamma^2\bigl\vert w-\gamma^{-2}B_1^{\mathsf T}Xx\bigr\vert^2
 $$
 
-$u=-B\_2^{\mathsf T}Xx$ 이면 우변이 $0$ 이하이고, $x(0)=0$ 에서 적분하면 $\Vert z\Vert^2\le\gamma^2\Vert w\Vert^2$ 이다. 오른쪽 둘째 항에서 $w=\gamma^{-2}B\_1^{\mathsf T}Xx$ 가 가장 나쁜 외란이다. 이 식은 제어기와 외란이 $\Vert z\Vert^2-\gamma^2\Vert w\Vert^2$ 를 두고 겨루는 미분 게임의 값 함수가 $V$ 라는 것을 보인다.
+$u=-B_2^{\mathsf T}Xx$ 이면 우변이 $0$ 이하이고, $x(0)=0$ 에서 적분하면 $\Vert z\Vert^2\le\gamma^2\Vert w\Vert^2$ 이다. 오른쪽 둘째 항에서 $w=\gamma^{-2}B_1^{\mathsf T}Xx$ 가 가장 나쁜 외란이다. 이 식은 제어기와 외란이 $\Vert z\Vert^2-\gamma^2\Vert w\Vert^2$ 를 두고 겨루는 미분 게임의 값 함수가 $V$ 라는 것을 보인다.
 
 ## 출력 되먹임
 
-측정이 $y=C\_2x+D\_{21}w$ 뿐이면 쌍대인 둘째 Riccati 방정식이 필요하다.
+측정이 $y=C_2x+D_{21}w$ 뿐이면 쌍대인 둘째 Riccati 방정식이 필요하다.
 
 $$
-AY+YA^{\mathsf T}+Y\bigl(\gamma^{-2}C\_1^{\mathsf T}C\_1-C\_2^{\mathsf T}C\_2\bigr)Y+B\_1B\_1^{\mathsf T}=0
+AY+YA^{\mathsf T}+Y\bigl(\gamma^{-2}C_1^{\mathsf T}C_1-C_2^{\mathsf T}C_2\bigr)Y+B_1B_1^{\mathsf T}=0
 $$
 
-**정리(Doyle–Glover–Khargonekar–Francis, 1989).** 정규화 가정 아래에서 $\Vert T\_{zw}\Vert\_\infty\lt\gamma$ 인 안정화 제어기가 있을 필요충분조건은 다음 셋이다[^1].
+정리(Doyle–Glover–Khargonekar–Francis, 1989). 정규화 가정 아래에서 $T_{zw}$ 의 H∞ 노름이 $\gamma$ 미만인 안정화 제어기가 있을 필요충분조건은 다음 셋이다[^1].
 
 1. 첫 Riccati 방정식이 안정화 해 $X\succeq 0$ 을 갖는다.
 2. 둘째 Riccati 방정식이 안정화 해 $Y\succeq 0$ 을 갖는다.
@@ -88,7 +88,7 @@ $$
 
 ## 최적값의 계산
 
-$\gamma$ 가 줄면 세 조건 가운데 하나가 처음 깨지는 값이 $\gamma^\ast$ 다. 각 Riccati 방정식의 안정화 해는 Hamilton 행렬이 허수축 위에 고윳값을 갖지 않을 때 존재하므로, [유계 실수 보조정리](bounded-real-lemma.md)의 노름 계산과 같은 방법으로 $\gamma$ 를 이분 탐색한다.
+$\gamma$ 를 줄여 갈 때 세 조건 가운데 하나가 처음 깨지는 값이 $\gamma^\ast$ 다. 각 Riccati 방정식의 안정화 해는 Hamilton 행렬이 허수축 위에 고윳값을 갖지 않을 때 존재하므로, [유계 실수 보조정리](bounded-real-lemma.md)의 노름 계산과 같은 방법으로 $\gamma$ 를 이분 탐색한다.
 
 ## 선형 행렬 부등식 판본
 
@@ -96,7 +96,7 @@ Riccati 방정식 대신 유계 실수 보조정리의 행렬 부등식에 제�
 
 # 활용
 
-- 강건 안정성. 모형 오차를 노름이 $1/\gamma$ 이하인 모르는 부분 $\Delta$ 로 두면, [작은 이득 정리](small-gain-theorem.md)에 따라 $\Vert T\_{zw}\Vert\_\infty\lt\gamma$ 인 제어기는 그런 모든 $\Delta$ 에 대해 닫힌 계를 안정하게 한다.
+- 강건 안정성. 모형 오차를 노름이 $1/\gamma$ 이하인 모르는 부분 $\Delta$ 로 두면, [작은 이득 정리](small-gain-theorem.md)에 따라 $T_{zw}$ 의 H∞ 노름이 $\gamma$ 미만인 제어기는 그런 모든 $\Delta$ 에 대해 닫힌 계를 안정하게 한다.
 - 혼합 감도 설계. 추종 오차, 제어 입력, 측정 잡음의 영향에 진동수마다 다른 가중치를 곱해 $z$ 로 묶고 H∞ 문제를 푼다. 낮은 진동수에서 추종을, 높은 진동수에서 잡음 차단을 요구하는 설계가 한 번에 된다.
 - [고리 모양 다듬기](h-infinity-loop-shaping.md). McFarlane 과 Glover 는 원하는 개루프 모양을 먼저 정하고, 그 모양의 정규화 서로소 분해에 대한 H∞ 문제를 풀어 강건성을 더하는 방법을 만들었다[^3].
 - [적분 이차 제약](integral-quadratic-constraints.md)과 [Zames–Falb 승수](zames-falb-multipliers.md)로 비선형 부분을 다룰 때, 승수를 고른 뒤의 판정은 가중치를 곱한 H∞ 노름 조건이 된다.

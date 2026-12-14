@@ -6,7 +6,7 @@
 
 # 직관
 
-[선형 이차 조절기](linear-quadratic-regulator.md)에서 수레의 위치가 $\dot x=x+u$ 를 따른다고 하자. 힘 $u$ 를 주지 않으면 $x$ 는 $e^t$ 배로 커진다. 비용 $\int_0^\infty(x^2+u^2)\thinspace dt$ 를 가장 작게 하는 입력은 $u=-sx$ 꼴이다. 그 문서의 미분 Riccati 방정식에서 시간에 따라 변하지 않는 해를 찾으면, $s$ 는 다음 방정식을 만족한다.
+[선형 이차 조절기](linear-quadratic-regulator.md)에서 수레의 위치가 $\dot x=x+u$ 를 따른다고 하자. 힘 $u$ 를 주지 않으면 $x$ 는 $e^t$ 배로 커진다. 비용은 $x^2+u^2$ 을 시각 $0$ 부터 무한대까지 적분한 값이고, 이것을 가장 작게 하는 입력은 $u=-sx$ 꼴이다. 그 문서의 미분 Riccati 방정식에서 시간에 따라 변하지 않는 해를 찾으면, $s$ 는 다음 방정식을 만족한다.
 
 $$
 2s-s^2+1=0
@@ -40,16 +40,22 @@ $$
 
 ## Hamilton 행렬
 
-방정식의 계수로 만든 $2n\times 2n$ 행렬
+방정식의 계수로 만든 다음 $2n\times 2n$ 행렬 $H$ 를 이 방정식의 **Hamilton 행렬(Hamiltonian matrix)** 이라 한다.
 
 $$
 H=\begin{pmatrix}A&-G\cr -W&-A^{\mathsf T}\end{pmatrix}
 $$
 
-를 이 방정식의 **Hamilton 행렬(Hamiltonian matrix)** 이라 한다. 직관 절의 $H$ 가 수레의 Hamilton 행렬이다. 다음 $J$ 에 대해 $JH$ 는 대칭행렬이다.
+직관 절의 $H$ 가 수레의 Hamilton 행렬이다. 다음 $J$ 를 두면,
 
 $$
-J=\begin{pmatrix}0&I\cr -I&0\end{pmatrix},\qquad JH=\begin{pmatrix}-W&-A^{\mathsf T}\cr -A&G\end{pmatrix}
+J=\begin{pmatrix}0&I\cr -I&0\end{pmatrix}
+$$
+
+$JH$ 는 다음과 같아 대칭행렬이다.
+
+$$
+JH=\begin{pmatrix}-W&-A^{\mathsf T}\cr -A&G\end{pmatrix}
 $$
 
 ## 안정화 가능성과 검출 가능성
@@ -109,19 +115,13 @@ $A-BK_0$ 의 고윳값의 실수부가 모두 음수인 $K_0$ 에서 시작해 $
 $$
 \begin{aligned}
 &(A-BK_k)^{\mathsf T}X_k+X_k(A-BK_k)=-\bigl(W+K_k^{\mathsf T}VK_k\bigr)\cr
-&K\_{k+1}=V^{-1}B^{\mathsf T}X_k
+&K_{k+1}=V^{-1}B^{\mathsf T}X_k
 \end{aligned}
 $$
 
 첫 식은 [Sylvester 방정식](sylvester-equation.md) 문서의 Lyapunov 방정식(Lyapunov equation)이라 Bartels–Stewart 알고리즘으로 푼다. 이 반복을 **Newton–Kleinman 반복(Newton–Kleinman iteration)** 이라 한다. 안정화 가능성과 검출 가능성 아래에서 모든 $A-BK_k$ 의 고윳값 실수부가 음수로 남고, $X_0\succeq X_1\succeq\cdots$ 이 안정화 해 $X$ 로 이차 수렴한다.[^3]
 
-$R(X)=A^{\mathsf T}X+XA-XGX+W$ 의 [미분](derivative.md)은 $\Delta\mapsto(A-GX)^{\mathsf T}\Delta+\Delta(A-GX)$ 이다. $GX_k=BK\_{k+1}$ 이므로 위 반복은 $R(X)=0$ 에 대한 [Newton 법](newton-method.md)과 같다. 수레에서 Lyapunov 방정식은 $2(1-K)x=-(1+K^2)$ 이고, $K_0=2$ 에서 시작하면 다음이 나온다.
-
-$$
-X_0=\frac52,\qquad X_1=\frac{29}{12},\qquad X_2=\frac{985}{408}
-$$
-
-$1+\sqrt2$ 와의 차는 $0.086$, $0.0025$, $0.0000021$ 로, 걸음마다 맞는 자릿수가 대략 두 배가 된다.
+$R(X)=A^{\mathsf T}X+XA-XGX+W$ 의 [미분](derivative.md)은 $\Delta\mapsto(A-GX)^{\mathsf T}\Delta+\Delta(A-GX)$ 이다. $GX_k=BK_{k+1}$ 이므로 위 반복은 $R(X)=0$ 에 대한 [Newton 법](newton-method.md)과 같다. 수레에서 Lyapunov 방정식은 $2(1-K_k)X_k=-(1+K_k^2)$ 이고 $K_{k+1}=X_k$ 다. $K_0=2$ 에서 시작하면 $X_0=5/2$, $X_1=29/12$, $X_2=985/408$ 이 나온다. $1+\sqrt2$ 와의 차는 $0.086$, $0.0025$, $0.0000021$ 로, 걸음마다 맞는 자릿수가 대략 두 배가 된다.
 
 ## 이산시간 판본
 
@@ -132,7 +132,7 @@ $1+\sqrt2$ 와의 차는 $0.086$, $0.0025$, $0.0000021$ 로, 걸음마다 맞는
 - 선형 이차 조절기의 무한 구간 연속시간 문제. 되먹임 이득 $V^{-1}B^{\mathsf T}X$ 를 안정화 해에서 얻는다.
 - 연속시간 [Kalman 필터](kalman-filter.md)(Kalman–Bucy filter)의 정상 상태. $A$ 를 $A^{\mathsf T}$ 로, $G$ 를 관측 행렬과 관측 잡음 [공분산](covariance.md)으로 만든 행렬로 바꾼 방정식의 안정화 해가 정상 상태 오차 공분산이다.[^1]
 - [H∞ 제어](h-infinity-control.md). $G$ 를 $BV^{-1}B^{\mathsf T}$ 에서 외란 입력 항 $\gamma^{-2}B_1B_1^{\mathsf T}$ 을 뺀 부정부호 행렬로 바꾼 방정식의 안정화 해가 존재하는지로, 외란의 영향을 $\gamma$ 배 이하로 줄이는 되먹임이 있는지 판정한다.[^1]
-- [Lyapunov 안정성](lyapunov-stability.md). $G=0$ 이고 $W$ 가 양의 정부호이면 방정식이 Lyapunov 방정식이 되고, 안정화 해가 닫은 계의 Lyapunov 함수 $x^{\mathsf T}Xx$ 를 준다.
+- [Lyapunov 안정성](lyapunov-stability.md). $G=0$ 이고 $W$ 가 양의 정부호이면 방정식이 Lyapunov 방정식이 되고, 안정화 해가 계 $\dot x=Ax$ 의 Lyapunov 함수 $x^{\mathsf T}Xx$ 를 준다.
 
 [^1]: Kemin Zhou, John C. Doyle, Keith Glover, *Robust and Optimal Control*, Prentice Hall (1996), 13 장, 14 장, 16 장. Hamilton 행렬과 불변 부분공간, 안정화 해의 존재와 유일성, 이산시간 판본, 선형 이차 조절과 Kalman–Bucy 필터, H∞ 제어의 Riccati 방정식.
 [^2]: Alan J. Laub, "A Schur method for solving algebraic Riccati equations", *IEEE Transactions on Automatic Control* 24 (1979), 913–921.
