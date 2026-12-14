@@ -8,14 +8,23 @@
 
 [p 진 Hodge 이론](p-adic-hodge-theory.md)에서 표현 $V$ 가 Hodge–Tate 라는 것은 $\mathbb C_p\otimes V$ 가 $\mathbb C_p(h)$ 꼴의 조각들로 쪼개진다는 것이다. $V$ 가 지표 $\eta$ 하나로 주어진 $1$ 차원 표현이면, 이것은 $\mathbb C_p$ 에 $\eta$ 를 붙여 비튼 것이 어떤 정수 $k$ 의 $\mathbb C_p(k)$ 와 같다는 조건이다. $\eta=\chi^k$ 이면 성립한다. $\eta=\langle\chi\rangle^{1/3}$ 이면 이 조건이 무한차원 체 $\mathbb C_p$ 의 원소에 관한 진술이어서 정의만으로는 판정이 끝나지 않는다.
 
-지표의 지수를 꺼내려고 로그를 취한다. $\eta(\gamma)=\chi(\gamma)^s$ 꼴이면 $\log\eta(\gamma)/\log\chi(\gamma)=s$ 이므로 지수 $s$ 가 수로 나온다. $\chi^k$ 에서는 $k$ 가, $\langle\chi\rangle^{1/3}$ 에서는 $1/3$ 이 나온다.
+지표의 지수를 꺼내려고 로그를 취한다. $\eta(\gamma)=\chi(\gamma)^s$ 꼴이면 로그를 취해 나누었을 때 지수 $s$ 가 수로 나온다.
+
+$$
+\frac{\log\eta(\gamma)}{\log\chi(\gamma)}=s
+$$
+
+$\chi^k$ 에서는 $k$ 가, $\langle\chi\rangle^{1/3}$ 에서는 $1/3$ 이 나온다. $1$ 의 거듭제곱근의 $p$ 진 로그는 $0$ 이므로 $\langle\chi\rangle$ 의 로그는 $\chi$ 의 로그와 같다.
 
 Sen 의 정리는 $\mathbb C_p(\eta)\cong\mathbb C_p(k)$ 인 것과 이 수가 $k$ 인 것이 동치라고 준다. $1/3$ 은 정수가 아니므로 $\langle\chi\rangle^{1/3}$ 은 Hodge–Tate 가 아니다.
 
-차원이 $2$ 이상이면 $\gamma$ 는 수가 아니라 행렬 $A(\gamma)$ 로 작용하고, 같은 계산이 행렬 $\log A(\gamma)/\log\chi(\gamma)$ 를 준다. $\gamma$ 가 다음 $A(\gamma)$ 로 작용하는 표현에서는 이 행렬이 $N$ 이다.
+차원이 $2$ 이상이면 $\gamma$ 는 수가 아니라 행렬 $A(\gamma)$ 로 작용하고, 같은 계산이 행렬 로그 $\log A(\gamma)$ 를 $\log\chi(\gamma)$ 로 나눈 행렬을 준다. $\gamma$ 가 아래 $A(\gamma)$ 로 작용하는 표현을 보자. $A(\gamma)$ 에서 단위행렬을 뺀 행렬은 제곱하면 $0$ 이므로 로그의 멱급수가 첫 항에서 끝나고, 나눈 결과가 $N$ 이다.
 
 $$
-A(\gamma)=\begin{pmatrix}1&\log\chi(\gamma)\cr 0&1\end{pmatrix},\qquad N=\begin{pmatrix}0&1\cr 0&0\end{pmatrix}
+\begin{aligned}
+A(\gamma)&=\begin{pmatrix}1&\log\chi(\gamma)\cr 0&1\end{pmatrix}\cr
+N&=\begin{pmatrix}0&1\cr 0&0\end{pmatrix}
+\end{aligned}
 $$
 
 고윳값 $0,0$ 은 정수지만 행렬이 대각화되지 않고, 이 표현은 Hodge–Tate 가 아니다. 이 행렬을 Sen 작용소라 한다.
@@ -27,14 +36,24 @@ $$
 $K/\mathbb Q_p$ 를 유한 확대라 하고 다음과 같이 둔다.
 
 $$
-K\subset K_\infty=K(\mu_{p^\infty})\subset\bar K,\qquad
-\Gamma=\mathrm{Gal}(K_\infty/K),\qquad
-H_K=\mathrm{Gal}(\bar K/K_\infty)
+\begin{aligned}
+&K\subset K_\infty=K(\mu_{p^\infty})\subset\bar K\cr
+&\Gamma=\mathrm{Gal}(K_\infty/K)\cr
+&H_K=\mathrm{Gal}(\bar K/K_\infty)
+\end{aligned}
 $$
+
+$\mu_{p^\infty}$ 는 $1$ 의 $p$ 거듭제곱 제곱근 전체다.
 
 $\chi:\Gamma\to\mathbb Z_p^\times$ 는 순환분체 지표(cyclotomic character)이고, $\Gamma$ 는 $\chi$ 로 $\mathbb Z_p^\times$ 의 열린 부분군과 동형인 $1$ 차원 $p$ 진 [Lie 군](lie-groups.md)이다. **$\mathbb C_p$ 표현($\mathbb C_p$-representation)** $W$ 는 $G_K$ 가 반선형으로 작용하는 $\mathbb C_p$ 위의 유한차원 벡터공간이다. $p$ 진 표현 $V$ 에서 $W=\mathbb C_p\otimes_{\mathbb Q_p}V$ 를 얻는다.
 
-$x\in\mathbb Z_p^\times$ 를 $x=\omega(x)\langle x\rangle$ 로 쪼개면 $\omega(x)$ 는 $1$ 의 거듭제곱근이고 $\langle x\rangle\in 1+p\mathbb Z_p$ 다($p$ 홀수). $s\in\mathbb Z_p$ 에 대해 $\langle\chi\rangle^s(\gamma)=\exp(s\log\chi(\gamma))$ 는 지표이고, 개요의 $\langle\chi\rangle^{1/3}$ 은 $p\ne 3$ 일 때 $s=1/3$ 인 경우다.
+$x\in\mathbb Z_p^\times$ 를 $x=\omega(x)\langle x\rangle$ 로 쪼개면 $\omega(x)$ 는 $1$ 의 거듭제곱근이고 $\langle x\rangle\in 1+p\mathbb Z_p$ 다($p$ 홀수). $s\in\mathbb Z_p$ 에 대해 다음은 지표다.
+
+$$
+\langle\chi\rangle^s(\gamma)=\exp\bigl(s\log\chi(\gamma)\bigr)
+$$
+
+개요의 $\langle\chi\rangle^{1/3}$ 은 $p\ne 3$ 일 때 $s=1/3$ 인 경우다. $p\ne3$ 이면 $3$ 이 $\mathbb Z_p$ 에서 가역이라 $1/3$ 이 $p$ 진 정수다.
 
 Sen 은 $W$ 에 $\Gamma$ 안정인 $K_\infty$ 위의 유한차원 부분공간 $W_{K_\infty}$ 가 있어 $\mathbb C_p\otimes_{K_\infty}W_{K_\infty}\cong W$ 이고, 그런 부분공간 가운데 가장 큰 것이 유일하다는 것을 증명했다. $H_K$ 의 작용은 Ax–Sen–Tate 정리(Ax–Sen–Tate theorem)로 처리되고, $W_{K_\infty}$ 에는 $\Gamma$ 만 남는다.
 
@@ -66,9 +85,13 @@ $V$ 가 de Rham 이면 Hodge–Tate 이므로, $\Theta$ 의 판정은 de Rham �
 
 ## Tate 의 계산
 
+Tate 는 $\mathbb C_p(k)$ 의 Galois 코호몰로지를 다음과 같이 계산했다.
+
 $$
-H^0(G_K,\mathbb C_p(k))=\begin{cases}K,&k=0\cr 0,&k\neq0\end{cases},\qquad
-H^1(G_K,\mathbb C_p(k))=\begin{cases}K,&k=0\cr 0,&k\neq0\end{cases}
+\begin{aligned}
+H^0(G_K,\mathbb C_p(k))&=\begin{cases}K,&k=0\cr 0,&k\neq0\end{cases}\cr
+H^1(G_K,\mathbb C_p(k))&=\begin{cases}K,&k=0\cr 0,&k\neq0\end{cases}
+\end{aligned}
 $$
 
 $H^0$ 의 계산으로 $\mathbb C_p(k)$ 들은 서로 동형이 아니고, 조각 $\mathbb C_p(k)$ 의 $k$ 가 무게로 정해진다. $H^1(G_K,\mathbb C_p)$ 는 $\log\chi$ 의 류로 생성되며, 이 류가 정의 절의 셋째 예다.
@@ -97,7 +120,7 @@ $\Gamma$ 작용을 미분해 작용소를 얻는 구성은 다른 대상으로 �
 
 ## p 진 국소 Langlands 대응
 
-$\mathrm{GL}\_2(\mathbb Q_p)$ 의 $p$ 진 국소 Langlands 대응(Colmez)에서 Galois 쪽의 Sen 무게가 표현 쪽의 무한소 지표(infinitesimal character)에 대응한다. 무한 자리에서 $(\mathfrak g,K)$ 가군의 무한소 지표가 맡는 역할을 $p$ 진 자리에서 $\Theta$ 가 맡는다.
+$\mathrm{GL_2}(\mathbb Q_p)$ 의 $p$ 진 국소 Langlands 대응(Colmez)에서 Galois 쪽의 Sen 무게가 표현 쪽의 무한소 지표(infinitesimal character)에 대응한다. 무한 자리에서 $(\mathfrak g,K)$ 가군의 무한소 지표가 맡는 역할을 $p$ 진 자리에서 $\Theta$ 가 맡는다.
 
 # 연관 문서
 

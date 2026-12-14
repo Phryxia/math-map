@@ -1,6 +1,6 @@
 # 진행 03-number-theory
 
-상태: 진행 중 (121/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 122 p-adic-hodge-theory.
+상태: 진행 중 (131/281). 12-14 32회차부터 코디네이터 신호마다 02 묶음에 이어 10개씩 고친다. 다음 문서: 132 faure-sequences.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 것이다.
 
@@ -134,5 +134,15 @@
 | number-field-sieve | 다항식 조건과 노름 유도를 aligned 로 나누고 동차화를 말로 먼저 정의했다. 제곱근 단계의 두 식과 gcd 가 인수를 주는 이유, Adleman 이차 지표가 성립하는 이유, 복잡도 함수의 α 의 뜻을 적었다 |
 | ramification-groups | 분해군과 관성군을 따로 정의하고 Frobenius 원소가 켤레류로 정해지는 이유를 적었다. 하첨자 조건의 뜻과 몫 단사 사상을 밝혔다. Herbrand 함수를 블록으로 옮기고 ℚ₂(i) 에서 도약점을 계산했다 |
 | local-class-field-theory | 전부 다시 썼다. 노름군 예의 논증을 보강하고 형식군 공리의 뜻, Lubin–Tate 조건을 블록으로 적었다. 존재 증명의 Δ 를 식으로 보이고 법 π 로 사라지는 이유를 바로잡았다. 깨진 아래첨자를 모두 없앴다 |
+| p-adic-hodge-theory | 전부 다시 썼다. Qₚ(1) 예로 주기 t 가 왜 필요한지 먼저 보이고 정칙 조건, θ, 나눗셈 거듭제곱, σ 반선형을 정의했다. t_N 과 t_H 를 Qₚ(1) 에서 계산하고 qquad 블록과 깨진 아래첨자를 모두 나눴다 |
+| fontaine-mazur | 전부 다시 썼다. χ^s 가 Zₚ 지수에서 연속이 아니라 ⟨χ⟩^s 로 바꿨다. Hodge–Tate 이지만 de Rham 이 아닌 확대의 방향을 바로잡았다(Qₚ 부분, Qₚ(1) 몫). R→T 사상이 생기는 이유를 적었다 |
+| sen-theory | 로그 비와 멱영 행렬의 로그 계산을 블록으로 보이고 1/3 이 p 진 정수인 조건을 적었다. Tate 계산과 정의식의 qquad 를 나눴다 |
+| rigid-analytic-spaces | 지어낸 번역어 친화 준위를 affinoid 공간으로 바꿨다. 열린 잉여 원판이 잔여체 원소마다 필요해 무한히 많다는 점과 허용 덮개가 아닌 이유를 바로잡았다. 끊긴 문장을 고쳤다 |
+| post-quantum-cryptography | Regev 잔차를 전개해 오차 합만 남는 과정을 보였다. ML-KEM 수치가 예시용 m 임을 밝히고 BKZ 블록 크기 기호를 SIS 의 β 와 갈랐다. 평문 LWE 를 기본 LWE 로 고쳤다 |
+| homomorphic-encryption | 금지어 층위를 바꾸고 준동형을 바로잡았다(BGN 은 그 한 예). 잡음 예산의 뜻, DGHV 중심 잉여, 예제 계산을 문장으로 나눴다 |
+| siegel-modular-variety | 정규화 단계를 나눠 적고 Sp 정의와 주합동 부분군을 블록으로 옮겼다. J 작용의 계산과 경계 여차원의 근거를 적었다. 한 줄 $$ 와 깨진 아래첨자를 고쳤다 |
+| siegel-modular-forms | E₄ 변환에서 분모가 바뀌는 식과 합이 다시 세어지는 이유를 보였다. Saito–Kurokawa L 함수와 격자 theta 급수를 블록으로 옮기고 Koecher 증명의 Y 를 정의했다 |
+| igusa-invariants | 이진 6차형식과 불변량 조건을 블록으로 옮기고 무게가 3d 인 이유를 스칼라 행렬로 보였다. 5차 대칭으로 J₂ 가 0 이 되는 계산을 식으로 적었다 |
+| sobol-sequences | 둘째 좌표 규칙의 문장을 고치고 방향수 점화식을 줄로 나눠 자리 밀기의 뜻을 적었다 |
 
-12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 33회차에 aks-primality-test 부터 local-class-field-theory 까지 10개를 고쳤다. 다음 문서: 위상순 122 p-adic-hodge-theory.
+12-12 14:13 아이겐 지시(1시간에 2개)로 멈췄다가 12-14 32회차에 adeles 보강과 cyclotomic-fields 로 이어갔다. 34회차에 p-adic-hodge-theory 부터 sobol-sequences 까지 10개를 고쳤다. 다음 문서: 위상순 132 faure-sequences.

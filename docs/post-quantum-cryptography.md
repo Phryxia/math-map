@@ -38,7 +38,10 @@ $$
 **SIS**(short integer solution)는 균등한 $A\in\mathbb Z_q^{n\times m}$ 이 주어질 때 다음을 만족하는 짧은 비영 정수벡터 $z$ 를 찾는 문제다.
 
 $$
-Az=0 \bmod q,\qquad 0\lt\Vert z\Vert\le\beta
+\begin{aligned}
+&Az=0 \bmod q\cr
+&0\lt\Vert z\Vert\le\beta
+\end{aligned}
 $$
 
 위 세 표본의 $a$ 를 열로 놓은 $2\times 3$ 행렬을 보자.
@@ -62,7 +65,10 @@ $q=17$, $n=2$ 에서 $a=1+2x$, $s=3+5x$ 이면 $x^2=-1$ 이므로 $as=3+11x-10\e
 **Regev 암호(Regev encryption)** 는 공개키 $(A,b=As+e)$ 로 비트 $\mu\in\lbrace 0,1\rbrace$ 를 암호화하는 방식이다. 표본 첨자의 무작위 부분집합 $S$ 를 골라 다음 $(u,v)$ 를 보낸다.
 
 $$
-u=\sum_{i\in S}a_i,\qquad v=\sum_{i\in S}b_i+\mu\Big\lfloor\frac q2\Big\rfloor
+\begin{aligned}
+u&=\sum_{i\in S}a_i\cr
+v&=\sum_{i\in S}b_i+\mu\Big\lfloor\frac q2\Big\rfloor
+\end{aligned}
 $$
 
 복호는 $v-\langle u,s\rangle$ 를 계산해 $0$ 과 $q/2$ 중 가까운 쪽을 고른다.
@@ -101,21 +107,30 @@ RSA 에서는 소수가 특수한 꼴이면 인수분해가 쉬워지듯 무작�
 
 ## 구조화된 변형의 효율
 
-평문 LWE 의 공개키는 $n\times m$ 행렬이라 크기가 $n^2$ 급이다. Ring-LWE 는 키가 $n$ 개 계수로 줄고, 수론 변환(number theoretic transform)으로 곱셈이 $O(n\log n)$ 에 끝난다. 수론 변환은 [고속 Fourier 변환](fft.md)을 [유한체](finite-fields.md)에서 한 것이다. Module-LWE 는 환의 차수를 고정한 채 가군 차수 $d$ 만 바꿔 보안 수준을 조절한다.
+기본 LWE 의 공개키는 $n\times m$ 행렬이라 크기가 $n^2$ 급이다. Ring-LWE 는 키가 $n$ 개 계수로 줄고, 수론 변환(number theoretic transform)으로 곱셈이 $O(n\log n)$ 에 끝난다. 수론 변환은 [고속 Fourier 변환](fft.md)을 [유한체](finite-fields.md)에서 한 것이다. Module-LWE 는 환의 차수를 고정한 채 가군 차수 $d$ 만 바꿔 보안 수준을 조절한다.
 
 구조는 효율을 올리지만 공격 표면도 늘린다. 이상 격자(ideal lattice)에 특화된 공격이 일부 파라미터에서 성공한 전례가 있다.
 
 ## 잡음 예산
 
-Regev 암호의 잔차 $v-\langle u,s\rangle$ 는 $\mu\lfloor q/2\rfloor+\sum_{i\in S}e_i$ 이므로, 오차의 합이 $q/4$ 보다 작으면 정확히 복호된다. 위 예에서 $S=\lbrace 1,3\rbrace$ 의 오차 합은 $1-1=0$, $S=\lbrace 1,2\rbrace$ 의 오차 합은 $1$ 이고 둘 다 $17/4$ 보다 작다. 잡음이 작으면 LWE 가 쉬워지므로 파라미터 선택은 두 요구 사이의 창을 찾는 일이다.
+Regev 암호에서 복호할 때 계산하는 잔차 $v-\langle u,s\rangle$ 를 풀면 다음과 같다. $b_i=\langle a_i,s\rangle+e_i$ 이므로 $s$ 와의 내적 부분이 지워진다.
 
-표본 $m$ 개 가운데 무작위 부분집합을 고르면 평균 $m/2$ 개의 오차가 더해진다. 각 오차가 $|e_i|\le B$ 이면 누적 오차가 $mB/2$ 규모이므로 복호 조건은
+$$
+\begin{aligned}
+v-\langle u,s\rangle&=\sum_{i\in S}\bigl(\langle a_i,s\rangle+e_i\bigr)+\mu\Big\lfloor\frac q2\Big\rfloor-\sum_{i\in S}\langle a_i,s\rangle\cr
+&=\mu\Big\lfloor\frac q2\Big\rfloor+\sum_{i\in S}e_i
+\end{aligned}
+$$
+
+그래서 오차의 합이 $q/4$ 보다 작으면 정확히 복호된다. 위 예에서 $S=\lbrace 1,3\rbrace$ 의 오차 합은 $1-1=0$, $S=\lbrace 1,2\rbrace$ 의 오차 합은 $1$ 이고 둘 다 $17/4$ 보다 작다. 잡음이 작으면 LWE 가 쉬워지므로 파라미터 선택은 두 요구 사이의 창을 찾는 일이다.
+
+표본 $m$ 개 가운데 무작위 부분집합을 고르면 평균 $m/2$ 개의 오차가 더해진다. 각 오차의 절댓값이 $B$ 이하이면 누적 오차는 최악일 때 $mB/2$ 규모이므로 복호 조건은 다음과 같다.
 
 $$
 \frac{mB}2\lt\frac q4
 $$
 
-이다. 표준 키 교환 ML-KEM(module-lattice key encapsulation mechanism)이 쓰는 법 $q=3329$ 와 표본 수 $m=128$ 에서 $B=2$ 이면 왼쪽이 $128$ 이라 한계 $832$ 에 크게 못 미치고, $B=200$ 이면 $12800$ 으로 한계를 넘어 복호가 자주 틀린다.
+표준 키 교환 ML-KEM(module-lattice key encapsulation mechanism)이 쓰는 법 $q=3329$ 를 빌리고 표본 수를 $m=128$ 로 잡아 보자. $B=2$ 이면 왼쪽이 $128$ 이라 한계 $832$ 에 크게 못 미치고, $B=200$ 이면 $12800$ 으로 한계를 넘어 복호가 자주 틀린다.
 
 잡음을 키우면 LWE 가 어려워지는 대신 이 창이 닫힌다. 창을 넓히는 표준적인 방법이 $q$ 를 키우는 것인데, 같은 안전성에 필요한 차원 $n$ 도 함께 커진다.
 
@@ -132,7 +147,7 @@ $$
 - 원시 공격(primal attack): $(A,b)$ 에서 $b$ 가 격자에 아주 가깝다는 사실을 이용해 CVP 를 푼다.
 - 쌍대 공격(dual attack): 쌍대격자(dual lattice)의 짧은 벡터를 찾아 $b$ 와 내적을 취하고, 분포가 균등한지 치우쳤는지로 판정한다.
 
-둘 다 격자 축소(lattice reduction)로 환원되므로 비용이 BKZ(block Korkine–Zolotarev) 축소의 블록 크기 $\beta$ 로 결정된다. $\beta$ 차원 SVP 를 $2^{0.292\beta}$ (고전) 또는 $2^{0.265\beta}$ (양자) 시간에 푼다고 가정하고 목표 보안 수준을 주는 $\beta$ 를 역산한다. 이 상수가 개선될 여지가 있어 파라미터에 여유를 둔다.
+둘 다 격자 축소(lattice reduction)로 환원되므로 비용이 BKZ(block Korkine–Zolotarev) 축소의 블록 크기 $k$ 로 결정된다. SIS 의 길이 한도 $\beta$ 와는 다른 수다. $k$ 차원 SVP 를 $2^{0.292k}$ (고전) 또는 $2^{0.265k}$ (양자) 시간에 푼다고 가정하고 목표 보안 수준을 주는 $k$ 를 역산한다. 이 상수가 개선될 여지가 있어 파라미터에 여유를 둔다.
 
 # 활용
 
@@ -140,7 +155,7 @@ $$
 
 NIST(National Institute of Standards and Technology)가 2024 년에 세 표준을 확정했다. 키 교환용 ML-KEM(CRYSTALS-Kyber)과 서명용 ML-DSA(module-lattice digital signature algorithm, CRYSTALS-Dilithium)가 Module-LWE 와 그 SIS 판에 기반하고, 이름의 M 이 module 이다. 여기서 CRYSTALS 는 Cryptographic Suite for Algebraic Lattices 다.
 
-서명용 SLH-DSA(stateless hash-based digital signature algorithm, SPHINCS+)는 해시 기반이다. Falcon 계열이 뒤이어 표준화되었다.
+서명용 SLH-DSA(stateless hash-based digital signature algorithm, SPHINCS+)는 해시 기반이다. 격자 기반 서명 Falcon 은 FN-DSA 라는 이름으로 뒤이어 표준화가 진행되었다.
 
 ML-KEM-768 의 공개키는 1184 바이트로 타원곡선의 32 바이트보다 크다. 연산은 다항식 곱과 덧셈만 쓰고 큰 수 모듈러 거듭제곱이 없어 더 빠르다.
 
