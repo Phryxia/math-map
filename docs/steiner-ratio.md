@@ -40,7 +40,7 @@ $$
 
 ## 직교 거리
 
-Hwang 정리(Hwang's theorem)는 평면의 직교 거리(rectilinear distance) $d(x,y)=\lvert x_1-y_1\rvert+\lvert x_2-y_2\rvert$ 에서 $\rho=2/3$ 이라는 정리다[^1].
+평면의 직교 거리(rectilinear distance)는 두 점의 좌표 차의 절댓값을 더한 거리다. Hwang 은 이 거리에서 $\rho=2/3$ 임을 보였고, 이것을 Hwang 정리(Hwang's theorem)라 한다[^1].
 
 네 점 $(\pm1,0)$, $(0,\pm1)$ 에서 최소 신장트리는 길이 $2$ 인 변 셋으로 $6$ 이고, 원점을 Steiner 점으로 쓰면 $4$ 이므로 비가 $2/3$ 이다.
 
@@ -58,7 +58,7 @@ Gilbert 와 Pollak 은 $\mathbb R^n$ 에서도 정단체가 가장 작은 비를
 
 # 활용
 
-- 근사비(approximation ratio). 최소 신장트리는 다항시간에 구하므로, 이것을 Steiner 나무의 근사로 쓰면 근사비가 $1/\rho$ 다. Euclid 평면에서 $1/0.824\approx 1.214$ 이하가 증명되어 있다.
+- 근사비(approximation ratio). 최소 신장트리는 다항시간에 구하므로, 이것을 Steiner 나무의 근사로 쓰면 근사비가 $1/\rho$ 다. Euclid 평면에서는 Chung 과 Graham 의 하한으로 근사비가 $1/0.824\approx 1.214$ 이하다.
 - 회로 배선. 집적회로의 배선은 가로와 세로 선분으로만 이으므로 직교 거리의 Steiner 나무 문제이고, 신장트리로 근사할 때 Hwang 의 정리에 따라 손실이 $3/2$ 배 이하다.
 
 [^1]: F. K. Hwang, "On Steiner minimal trees with rectilinear distance", SIAM Journal on Applied Mathematics 30 (1976), 104–114.

@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 233 / 335. 다음 문서는 234번 steiner-ratio.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 243 / 335. 다음 문서는 244번 leonard-pairs.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -241,6 +241,16 @@
 | lower-bound-theorem | \qquad 를 gathered 로, "정리." 정리, "다음과 같다" 교정, 쌓은 다면체 면의 수와 h 식 확인 |
 | shellability | `\_` 제거, "붙" 을 "더하다/만나다/접합하다" 로, "정리." 제거, "다음과 같/증명된다" 교정, 정팔면체 셈 확인 |
 | steiner-tree-problem | `\_` 와 인라인 합 제거, "붙은/막을" 교정, ln 4 근사 설명의 "넷씩" 을 상수 개로 바로잡음 |
+| steiner-ratio | Hwang 정리를 저자 문장으로, 직교 거리 정의 추가, 1.214 하한 출처 문장 교정, 수치 확인 |
+| steinitz-theorem | "자리/정리." 교정, `\_` 제거, 수동태를 능동으로, 단계 설명 다듬음 |
+| stoer-wagner-algorithm | `\text{–}` 를 "s 와 t 를 가르는 최소 절단" 으로, 증명 식 블록 정리, 제목 "견주기", 예시 절단 5 와 3 확인 |
+| strongly-regular-graphs | `\_` 와 \qquad 제거, 블록 뒤 "이다" 구조 교정, Hoffman–Singleton 정리를 저자 문장으로, 긴 인라인 매개변수 풀어 씀, Petersen 고윳값과 Moore 셈 확인 |
+| distance-regular-graphs | `\_` 와 \quad 제거, "에서의/자리" 교정, 순환의 $b_0=2$ 누락 바로잡음, Biggs 공식 예 확인 |
+| association-schemes | 인라인 합과 `(aQ)\_j` 를 성분 서술로, \qquad 제거, 정육면체 $P$ 와 $aQ$ 확인 |
+| hamming-graphs | `\_` 와 \qquad 제거, "자리" 를 "위치" 로, Egawa 결과를 저자 문장으로, 고윳값 셈 확인 |
+| johnson-graphs | \qquad 제거, $b_i$ 설명에서 빼고 넣는 원소의 범위 바로잡음, 제목 "견주기", 고윳값 확인 |
+| eberlein-polynomials | \tfrac 와 `(aQ)\_j` 제거, 블록 소개 문장 정리, 제목 "견주기", $E_j$ 값과 직교 관계 확인 |
+| grassmann-graphs | Gauss 이항계수 표기를 `\left\lbrack{n \atop k}\right\rbrack_q` 로, `\_` 와 \qquad 제거, "정리./증명의 요지." 교정, $c_i$ 설명 바로잡음, 고윳값과 q-Kneser 수치 확인 |
 
 ## 남긴 문제
 
