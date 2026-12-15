@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 273 / 335. 다음 문서는 274번 group-connectivity.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 283 / 335. 다음 문서는 284번 van-der-waerden-inequality.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -281,6 +281,16 @@
 | transportation-problem | `\_` 제거, aligned 와 quad 와 text 블록을 목적식과 gathered 제약으로, 인라인 합을 말과 블록으로, 비용 11 과 9 와 쌍대 값 9 확인 |
 | tutte-3-flow-conjecture | `\_` 제거, 막힘 비유와 증명 요지 세 곳 고침, quad 제거, K_4 와 K_5 방향 확인 |
 | circular-flows | `\_` 제거, 와의 관계 머리 두 곳을 견주기로, 증명 요지 세 곳 고침, 5/2 하한과 2f 값 확인 |
+| group-connectivity | 순환 증명을 원소를 덮는 꼴로, 모듈러 방향의 합 조건을 3 의 배수로 바로잡고 이유를 넣음, 견주기 머리 |
+| group-coloring | `\_` 제거, qquad 와 text 를 문장으로, 겹친 불릿 둘을 나눔, d 의 금지 색 근거 고침 |
+| tutte-embedding | `\_` 제거, 가중 평균 블록 순서와 에너지 합 블록, 정리 문장과 증명 시작 고침, t=4/3 확인 |
+| maxwell-cremona-correspondence | `\_` 제거, 정리와 증명 문장 고침, 기울기와 J 회전과 경계 값 -2 확인 |
+| mean-value-coordinates | `\_` 제거, 인라인 합을 말로, qquad 블록을 gathered 로, 증명 블록 추가, 가중치와 Wachspress 값 node 확인 |
+| tutte-polynomial | 점화식과 경우 나눔 블록을 gathered 로, 다항식 계산 점 아홉을 여덟로 바로잡고 목록 넣음(JVW 초록 확인) |
+| heron-rota-welsh-conjecture | `\_` 제거, 특성 다항식 합을 블록으로, qquad 제거, 정리와 증명 문장 고침, C4 계수 확인 |
+| potts-model | `\_` 제거, 전개와 합 문장 고침, qquad 제거, Ising 가중치에 빠진 1/2 바로잡음, 간선 하나 Z 확인 |
+| two-graphs | 증명과 머리 문장 고침, C5 의 홀수 삼중쌍과 Seidel 고윳값 node 확인 |
+| unit-interval-graphs | `\_` 제거, 닿다를 겹치다로, Roberts 정리와 증명 요지 문장 고침, 피동 셋을 능동으로 |
 
 ## 남긴 문제
 

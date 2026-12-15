@@ -6,7 +6,7 @@
 
 # 직관
 
-$K_4$ 를 $q$ 가지 색으로 칠할 때 꼭짓점을 하나씩 칠하면 $q$, $q-1$, $q-2$, $q-3$ 가지씩 고를 수 있다. 곱을 전개하면 다음과 같다.
+$K_4$ 를 $q$ 가지 색으로 칠할 때 꼭짓점을 하나씩 칠하면 $q$, $q-1$, $q-2$, $q-3$ 가지씩 고를 수 있다. 곱을 전개하면 다음 식이다.
 
 $$
 q(q-1)(q-2)(q-3)=q^4-6q^3+11q^2-6q
@@ -24,14 +24,20 @@ $$
 \chi_M(q)=\sum_{S\subseteq E}(-1)^{\lvert S\rvert}q^{r(E)-r(S)}
 $$
 
-$M$ 에 고리(loop)가 없으면 $\chi_M(q)=\sum\_{k=0}^{r(E)}(-1)^kw_kq^{r(E)-k}$ 로 쓸 때 모든 $w_k$ 가 양수다. $w_k$ 를 제1종 Whitney 수(Whitney number of the first kind)라 한다.
+$M$ 에 고리(loop)가 없으면 특성다항식을 다음 꼴로 쓸 때 모든 $w_k$ 가 양수다.
+
+$$
+\chi_M(q)=\sum_{k=0}^{r(E)}(-1)^kw_kq^{r(E)-k}
+$$
+
+$w_k$ 를 제1종 Whitney 수(Whitney number of the first kind)라 한다.
 
 그래프 $G$ 의 그래프 matroid 에서는 연결성분의 개수를 $c(G)$ 라 할 때 채색 다항식이 $P(G,q)=q^{c(G)}\chi_M(q)$ 이다. $K_4$ 는 $c=1$ 이므로 $\chi_M(q)=q^3-6q^2+11q-6$ 이고 $(w_0,w_1,w_2,w_3)=(1,6,11,6)$ 이다.
 
-Heron–Rota–Welsh 추측은 고리가 없는 모든 matroid 에서 다음이 성립한다는 진술이다.
+Heron–Rota–Welsh 추측은 고리가 없는 모든 matroid 에서, $1$ 이상 $r(E)-1$ 이하의 모든 $k$ 에 대해 다음 부등식이 성립한다는 진술이다.
 
 $$
-w_k^2\ge w\_{k-1}w\_{k+1}\qquad(1\le k\le r(E)-1)
+w_k^2\ge w_{k-1}w_{k+1}
 $$
 
 # 성질
@@ -40,25 +46,25 @@ $$
 
 $E$ 가 비어 있지 않으면 $\chi_M(1)=0$ 이므로 $\bar\chi_M(q)=\chi_M(q)/(q-1)$ 은 다항식이다. 이것을 축소 특성다항식(reduced characteristic polynomial)이라 하고 계수의 절댓값을 $\mu_0,\mu_1,\dots$ 로 쓴다. $K_4$ 에서는 $\bar\chi_M(q)=q^2-5q+6$ 이므로 $(\mu_0,\mu_1,\mu_2)=(1,5,6)$ 이다.
 
-$w_k=\mu_k+\mu\_{k-1}$ 이다. 사이에 $0$ 이 없는 로그 오목 수열에 $(1,1)$ 을 합성곱하면 로그 오목성이 유지되므로, $\mu_k$ 의 로그 오목성에서 $w_k$ 의 로그 오목성이 나온다.
+$w_k=\mu_k+\mu_{k-1}$ 이다. 사이에 $0$ 이 없는 로그 오목 수열에 $(1,1)$ 을 합성곱하면 로그 오목성이 유지되므로, $\mu_k$ 의 로그 오목성에서 $w_k$ 의 로그 오목성이 나온다.
 
 ## Adiprasito–Huh–Katz 정리
 
-정리. 고리가 없는 모든 matroid 에서 $\mu_k$ 와 $w_k$ 는 로그 오목이다.[^1]
+Adiprasito, Huh, Katz 는 고리가 없는 모든 matroid 에서 $\mu_k$ 와 $w_k$ 가 로그 오목임을 증명했다.[^1]
 
-증명의 요지. 랭크가 $r$ 인 matroid 마다 차수 $0$ 부터 $r-1$ 까지의 등급환 $A(M)$ 과 최고 차수의 원소를 실수로 보내는 선형사상 $\deg$ 를 정의한다. $A^1(M)$ 에 원소 $\alpha$, $\beta$ 가 있어 $\mu_k=\deg(\alpha^{r-1-k}\beta^k)$ 이다. Adiprasito, Huh, Katz 는 $A(M)$ 에서 사영 다양체의 Hodge 이론이 주는 세 성질, 곧 [Poincaré 쌍대성](poincare-duality.md), 강한 Lefschetz 정리(hard Lefschetz theorem), Hodge–Riemann 관계(Hodge–Riemann relations)를 증명했다.
+증명은 matroid 마다 환을 만드는 데서 시작한다. 랭크가 $r$ 인 matroid 마다 차수 $0$ 부터 $r-1$ 까지의 등급환 $A(M)$ 과 최고 차수의 원소를 실수로 보내는 선형사상 $\deg$ 를 정의한다. $A^1(M)$ 에 원소 $\alpha$, $\beta$ 가 있어 $\mu_k=\deg(\alpha^{r-1-k}\beta^k)$ 이다. Adiprasito, Huh, Katz 는 $A(M)$ 에서 사영 다양체의 Hodge 이론이 주는 세 성질, 곧 [Poincaré 쌍대성](poincare-duality.md), 강한 Lefschetz 정리(hard Lefschetz theorem), Hodge–Riemann 관계(Hodge–Riemann relations)를 증명했다.
 
-1차 Hodge–Riemann 관계에 따르면 $A^1(M)$ 위 2차형식 $(x,y)\mapsto\deg(\alpha^{r-2-k}\beta^{k-1}xy)$ 가 양의 정부호인 2차원 부분공간을 갖지 않는다. $x=\alpha$, $y=\beta$ 를 넣고 [Alexandrov–Fenchel 부등식](alexandrov-fenchel-inequality.md)의 부호수 보조정리를 쓰면 $\mu_k^2\ge\mu\_{k-1}\mu\_{k+1}$ 이다.
+1차 Hodge–Riemann 관계에 따르면 $A^1(M)$ 위 2차형식 $(x,y)\mapsto\deg(\alpha^{r-2-k}\beta^{k-1}xy)$ 가 양의 정부호인 2차원 부분공간을 갖지 않는다. $x=\alpha$, $y=\beta$ 를 넣고 [Alexandrov–Fenchel 부등식](alexandrov-fenchel-inequality.md)의 부호수 보조정리를 쓰면 $\mu_k^2\ge\mu_{k-1}\mu_{k+1}$ 이다.
 
 ## 앞선 결과
 
-- Huh 는 표수 $0$ 인 체 위에서 표현되는 matroid 에 대해, 사영 초곡면의 특이점에서 정의되는 Milnor 수로 $w_k$ 를 적어 로그 오목성을 증명했다.[^2]
+- Huh 는 표수 $0$ 인 체 위에서 표현되는 matroid 에 대해, 사영 초곡면의 특이점에서 정의되는 Milnor 수로 $w_k$ 를 나타내 로그 오목성을 증명했다.[^2]
 - Huh 와 Katz 는 임의의 체 위에서 표현되는 matroid 로 넓혔다.[^3] 표현되는 matroid 에서는 $A(M)$ 이 실제 대수다양체의 코호몰로지환이어서 Hodge 이론을 그대로 쓸 수 있다.
 
 # 활용
 
-- Read 의 추측. 채색 다항식 계수의 절댓값이 단봉(unimodal)이라는 추측이다.[^4] 양수 로그 오목 수열은 단봉이므로 그래프 matroid 의 경우로 증명된다.
-- 독립집합의 개수. Adiprasito, Huh, Katz 는 같은 결과를 다른 matroid 에 적용해, 크기 $k$ 인 독립집합의 개수 $I_k$ 가 로그 오목이라는 Mason 추측의 약한 판본을 얻었다.[^1] 더 강한 초 로그 오목 판본은 [Lorentzian 다항식](lorentzian-polynomials.md)으로 증명된다.
+- Read 의 추측. 채색 다항식 계수의 절댓값이 단봉(unimodal)이라는 추측이다.[^4] 양수 로그 오목 수열은 단봉이므로 Read 의 추측은 그래프 matroid 의 경우에서 따라 나온다.
+- 독립집합의 개수. Adiprasito, Huh, Katz 는 같은 결과를 다른 matroid 에 적용해, 크기 $k$ 인 독립집합의 개수 $I_k$ 가 로그 오목이라는 Mason 추측의 약한 판본을 얻었다.[^1] 더 강한 초 로그 오목 판본은 [Lorentzian 다항식](lorentzian-polynomials.md)을 써서 증명할 수 있다.
 - 초평면 배열. $\mathbb C^n$ 의 원점을 지나는 초평면 유한 개는 법선벡터들의 matroid 를 정하고, 초평면들을 뺀 여집합의 $k$ 번째 Betti 수가 $w_k$ 다.[^5] 따라서 여집합의 Betti 수가 로그 오목이다.
 
 [^1]: Karim Adiprasito, June Huh and Eric Katz, "Hodge theory for combinatorial geometries", Annals of Mathematics 188 (2018), 381–452.

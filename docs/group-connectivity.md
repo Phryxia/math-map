@@ -14,7 +14,7 @@
 
 ![정점 u, v, w 와 화살표 u→v, v→w, w→u 로 된 고리. 간선 값 t, t+1, t+2 와 각 정점 옆의 수 1](figures/group-connectivity-triangle.svg)
 
-$t$ 를 $0,1,2$ 가운데 무엇으로 잡아도 $t,t+1,t+2$ 가 $0,1,2$ 를 모두 지나므로 값이 $0$ 인 간선이 생긴다. 값을 $4$ 로 나눈 나머지로 쓰면 세 값이 네 나머지 가운데 셋만 차지하므로 남은 자리에 $0$ 을 둘 수 있다. 고리에는 nowhere-zero 흐름이 있지만, 정점마다 정한 양을 맞추는 일은 값의 종류가 넉넉해야 된다.
+$t$ 를 $0,1,2$ 가운데 무엇으로 잡아도 $t,t+1,t+2$ 가 $0,1,2$ 를 모두 지나므로 값이 $0$ 인 간선이 생긴다. 값을 $4$ 로 나눈 나머지로 쓰면 세 값이 네 나머지 가운데 셋만 차지한다. $t=1$ 로 두면 세 값이 $1,2,3$ 이 되어 $0$ 을 피한다. 고리에는 nowhere-zero 흐름이 있지만, 정점마다 정한 양까지 맞추려면 값의 종류가 넉넉해야 한다.
 
 # 정의
 
@@ -32,13 +32,13 @@ $\sum_v b(v)=0$ 인 함수 $b\colon V\to A$ 를 **$A$ 경계 조건($A$-boundary
 
 # 성질
 
-## nowhere-zero 흐름과의 관계
+## nowhere-zero 흐름과 견주기
 
 $G$ 가 $A$ 연결이면 $b=0$ 으로 두어 nowhere-zero $A$ 흐름을 얻는다. 거꾸로는 성립하지 않는다. 직관 절의 고리가 nowhere-zero $\mathbb Z_3$ 흐름을 가지지만 $\mathbb Z_3$ 연결이 아니다.
 
 ## 고리
 
-정점이 $n$ 개인 고리 $C_n$ 은 $\vert A\vert\ge n+1$ 인 것과 $A$ 연결인 것이 동치다. 고리를 한 방향으로 돌게 방향을 정하면, 경계 조건 $b$ 가 정해질 때 간선 값은 $t+c_1,\dots,t+c_n$ 꼴로 정해지고 $c_i$ 는 $b$ 의 부분합이다. 값이 모두 $0$ 이 아니려면 $t$ 가 $-c_1,\dots,-c_n$ 을 피해야 한다. $\vert A\vert\ge n+1$ 이면 피할 자리가 남고, $\vert A\vert\le n$ 이면 $c_i$ 들이 $A$ 의 서로 다른 원소 $n$ 개를 덮도록 $b$ 를 고를 수 있다.
+정점이 $n$ 개인 고리 $C_n$ 은 $\vert A\vert\ge n+1$ 인 것과 $A$ 연결인 것이 동치다. 고리를 한 방향으로 돌게 방향을 정하면, 경계 조건 $b$ 가 정해질 때 간선 값은 $t+c_1,\dots,t+c_n$ 꼴로 정해지고 $c_i$ 는 $b$ 의 부분합이다. 값이 모두 $0$ 이 아니려면 $t$ 가 $-c_1,\dots,-c_n$ 을 피해야 한다. $\vert A\vert\ge n+1$ 이면 피하고도 남는 값이 있다. $\vert A\vert\le n$ 이면 $c_i$ 들이 $A$ 의 모든 원소를 덮도록 $b$ 를 고를 수 있어, 어떤 $t$ 를 잡아도 값이 $0$ 인 간선이 생긴다.
 
 ## 축약
 
@@ -60,8 +60,8 @@ nowhere-zero $A$ 흐름이 있는지는 $\vert A\vert$ 에만 달려 있다. 군
 # 활용
 
 - 흐름 정리의 귀납 증명. 축약 성질로 $\mathbb Z_3$ 연결인 부분그래프를 한 점으로 줄여 최소 반례의 구조를 좁힌다.
-- 모듈러 방향. $\mathbb Z_3$ 연결성은 정점마다 나가는 간선 수와 들어오는 간선 수의 차를 $3$ 으로 나눈 나머지를, 합이 간선 수와 맞기만 하면 어떻게 정해도 그대로 되는 방향이 있다는 진술과 동치다. Tutte 3 흐름 추측 문서의 모듈러 3 방향을 경계 조건이 있는 꼴로 넓힌 것이다.
-- 그래프 색칠과의 쌍대. 평면 그래프에서 nowhere-zero 흐름이 면의 색칠과 대응하듯, 평면 그래프의 군 연결성은 쌍대 그래프의 [군 색칠](group-coloring.md)과 동치다.
+- 모듈러 방향. $\mathbb Z_3$ 연결성은 정점마다 나가는 간선 수와 들어오는 간선 수의 차를 $3$ 으로 나눈 나머지를 합이 $3$ 의 배수가 되게만 정하면, 어떻게 정해도 그 나머지를 따르는 방향이 있다는 진술과 동치다. $\mathbb Z_3$ 에서 $0$ 이 아닌 값은 $1$ 과 $-1$ 뿐이라, 값이 $-1$ 인 간선을 뒤집으면 흐름이 방향과 같아지기 때문이다. Tutte 3 흐름 추측 문서의 모듈러 3 방향을 경계 조건이 있는 꼴로 넓힌 것이다.
+- 그래프 색칠과 쌍대. 평면 그래프에서 nowhere-zero 흐름이 면의 색칠과 대응하듯, 평면 그래프의 군 연결성은 쌍대 그래프의 [군 색칠](group-coloring.md)과 동치다.
 
 [^1]: F. Jaeger, N. Linial, C. Payan, M. Tarsi, "Group connectivity of graphs—a nonhomogeneous analogue of nowhere-zero flow properties", *Journal of Combinatorial Theory, Series B* 56 (1992), 165–182.
 [^2]: L. M. Lovász, C. Thomassen, Y. Wu, C.-Q. Zhang, "Nowhere-zero 3-flows and modulo k-orientations", *Journal of Combinatorial Theory, Series B* 103 (2013), 587–598.
