@@ -16,21 +16,23 @@
 
 $V$ 는 유한 집합이고 $\mathcal F$ 는 $V$ 의 부분집합의 족이다. $(1:b)$ 게임에서 Maker 는 차례마다 아직 차지되지 않은 원소 $1$ 개를, Breaker 는 $b$ 개를 차지한다. Maker 가 어떤 $A\in\mathcal F$ 를 다 차지하면 Maker 가 이기고, 그렇지 않으면 Breaker 가 이긴다. 이것이 **편향 Maker–Breaker 게임**이고, $\mathcal F$ 의 원소를 승리 집합(winning set)이라 한다.
 
-$b$ 를 늘리면 Breaker 의 전략은 그대로 이기므로, Breaker 가 이기는 $b$ 의 집합은 위로 닫혀 있다. 그 최솟값 $b\_{\mathcal F}$ 를 $\mathcal F$ 의 **문턱 편향(threshold bias)** 이라 한다. V. Chvátal 과 P. Erdős 가 1978 년에 완전 그래프의 간선 위에서 이 값을 처음 연구했다[^1].
+$b$ 를 늘리면 Breaker 의 전략은 그대로 이기므로, Breaker 가 이기는 $b$ 의 집합은 위로 닫혀 있다. 그 최솟값 $b_{\mathcal F}$ 를 $\mathcal F$ 의 **문턱 편향(threshold bias)** 이라 한다. V. Chvátal 과 P. Erdős 가 1978 년에 완전 그래프의 간선 위에서 이 값을 처음 연구했다[^1].
 
-$V=\lbrace 1,2,3\rbrace$ 이고 $\mathcal F$ 가 두 원소 부분집합 셋이면, $(1:1)$ 게임에서 Maker 가 $1$, Breaker 가 $2$, Maker 가 $3$ 을 차지해 $\lbrace 1,3\rbrace$ 을 얻으므로 Maker 가 이긴다. $(1:2)$ 게임에서는 Breaker 가 첫 차례에 남은 둘을 모두 차지하므로 Breaker 가 이긴다. 그래서 $b\_{\mathcal F}=2$ 다. 완전 그래프 $K_n$ 의 간선 위에서 $\mathcal F$ 를 연결된 신장 부분그래프(spanning subgraph) 전체로 두면 연결성 게임, [Hamilton 순환](hamiltonian-cycles.md) 전체로 두면 Hamilton 게임, 삼각형 전체로 두면 삼각형 게임이다.
+$V=\lbrace 1,2,3\rbrace$ 이고 $\mathcal F$ 가 두 원소 부분집합 셋이면, $(1:1)$ 게임에서 Maker 가 $1$, Breaker 가 $2$, Maker 가 $3$ 을 차지해 $\lbrace 1,3\rbrace$ 을 얻으므로 Maker 가 이긴다. $(1:2)$ 게임에서는 Breaker 가 첫 차례에 남은 둘을 모두 차지하므로 Breaker 가 이긴다. 그래서 $b_{\mathcal F}=2$ 다. 완전 그래프 $K_n$ 의 간선 위에서 $\mathcal F$ 를 연결된 신장 부분그래프(spanning subgraph) 전체로 두면 연결성 게임, [Hamilton 순환](hamiltonian-cycles.md) 전체로 두면 Hamilton 게임, 삼각형 전체로 두면 삼각형 게임이다.
 
 # 성질
 
 ## Beck 판정
 
+승리 집합의 족 $\mathcal F$ 가 다음 부등식을 만족하면, Maker 가 먼저 두는 $(1:b)$ 게임에서 Breaker 가 이긴다.
+
 $$
 \sum_{A\in\mathcal F}(1+b)^{-\lvert A\rvert}\lt\frac{1}{1+b}
 $$
 
-이면 Maker 가 먼저 두는 $(1:b)$ 게임에서 Breaker 가 이긴다. Breaker 가 먼저 두면 합이 $1$ 보다 작은 것으로 충분하다. J. Beck 이 증명했다[^2]. $b=1$ 이면 [Erdős–Selfridge 정리](erdos-selfridge-theorem.md)다.
+Breaker 가 먼저 두면 합이 $1$ 보다 작은 것으로 충분하다. J. Beck 이 증명했다[^2]. $b=1$ 이면 [Erdős–Selfridge 정리](erdos-selfridge-theorem.md)다.
 
-증명의 요지. 위험 함수(potential function)를 $\Phi=\sum(1+b)^{-\lvert A\setminus M\rvert}$ 로 두고 Breaker 가 만나지 않은 $A$ 만 더한다. 원소의 무게 $w(v)$ 는 $v$ 를 포함하는 항의 합이다. Breaker 는 $b$ 개를 하나씩, 그때마다 무게가 가장 큰 것으로 고른다.
+증명의 요지. Maker 가 차지한 원소의 집합을 $M$ 이라 하고, Breaker 가 차지한 원소와 만나지 않는 승리 집합 $A$ 마다 $(1+b)^{-\lvert A\setminus M\rvert}$ 를 더한 값을 위험 함수(potential function) $\Phi$ 로 둔다. 원소의 무게 $w(v)$ 는 $v$ 를 포함하는 항의 합이다. Breaker 는 $b$ 개를 하나씩, 그때마다 무게가 가장 큰 것으로 고른다.
 
 Maker 가 다음에 $y$ 를 차지하면 $y$ 를 포함하는 항이 $(1+b)$ 배가 되어 $\Phi$ 가 $b\thinspace w(y)$ 만큼 는다. Breaker 가 고른 원소 하나하나의 무게는 그 시점의 $w(y)$ 이상이고 $w(y)$ 는 Breaker 의 수로 줄기만 하므로, Breaker 의 $b$ 수가 줄인 양은 $b\thinspace w(y)$ 이상이다. $\Phi\lt 1$ 이 유지되므로 Maker 는 승리 집합을 채우지 못한다.
 
@@ -38,7 +40,7 @@ Maker 가 다음에 $y$ 를 차지하면 $y$ 를 포함하는 항이 $(1+b)$ 배
 
 연결성 게임의 문턱 편향은 $(1+o(1))\thinspace n/\ln n$ 이다.
 
-- Breaker 쪽. Chvátal 과 Erdős 는 $b\ge(1+\varepsilon)\thinspace n/\ln n$ 이면 Breaker 가 Maker 의 그래프에 고립점(isolated vertex)을 남긴다는 것을 증명했다[^1]. Breaker 는 먼저 Maker 가 건드리지 않은 정점들 사이의 간선을 차지해 정점 집합 하나를 만들고, 그 정점들 각각에 붙은 간선을 나눠 차지해 그 가운데 하나를 고립시킨다.
+- Breaker 쪽. Chvátal 과 Erdős 는 $b\ge(1+\varepsilon)\thinspace n/\ln n$ 이면 Breaker 가 Maker 의 그래프에 고립점(isolated vertex)을 남긴다는 것을 증명했다[^1]. Breaker 는 먼저 Maker 가 건드리지 않은 정점들 사이의 간선을 차지해 정점 집합 하나를 만들고, 그 정점들 각각에 연결된 간선을 나눠 차지해 그 가운데 하나를 고립시킨다.
 - Maker 쪽. H. Gebauer 와 T. Szabó 는 $b\le(1-\varepsilon)\thinspace n/\ln n$ 이면 Maker 가 이긴다는 것을 증명했다[^3].
 
 ## Hamilton 게임과 삼각형 게임

@@ -12,7 +12,7 @@
 
 그래서 게임 도중의 판마다 같은 기댓값을 계산한다. 남은 칸을 아무렇게나 나눈다고 할 때, 나중에 두는 사람이 이미 한 칸을 가진 줄은 다 채워질 수 없으므로 $0$ 을 보태고, 그런 칸이 없고 빈칸이 $j$ 개인 줄은 $2^{-j}$ 을 보탠다. 나중에 두는 사람은 이 합을 가장 많이 줄이는 칸을 고른다. 먼저 두는 사람의 다음 수는 그 칸이 줄였던 양보다 많이 늘리지 못한다.
 
-합은 게임 내내 늘지 않는다. 처음에 $1$ 보다 작으면 판이 다 찼을 때도 $1$ 보다 작다. 판이 다 차면 이 합은 실제로 채워진 줄의 개수이고 정수이므로 $0$ 이다. 이 합을 위험 함수(potential function)라 하고, 기댓값을 한 수씩 줄이지 않게 고르는 방법을 조건부 기댓값 방법(method of conditional expectations)이라 한다.
+합은 게임 내내 늘지 않는다. 처음에 $1$ 보다 작으면 판이 다 찼을 때도 $1$ 보다 작다. 판이 다 차면 이 합은 실제로 채워진 줄의 개수이고 정수이므로 $0$ 이다. 이 합을 위험 함수(potential function)라 하고, 기댓값이 한 수마다 늘지 않게 고르는 방법을 조건부 기댓값 방법(method of conditional expectations)이라 한다.
 
 # 정의
 
@@ -28,13 +28,13 @@ $\mathcal F$ 의 원소를 승리 집합(winning set)이라 한다. $V=\lbrace 1
 
 ## 위험 함수
 
-게임 도중 Maker 가 차지한 원소의 집합을 $M$, Breaker 가 차지한 원소의 집합을 $B$ 라 한다.
+게임 도중 Maker 가 차지한 원소의 집합을 $M$, Breaker 가 차지한 원소의 집합을 $B$ 라 한다. 다음 값을 **위험 함수(potential function)** 라 한다.
 
 $$
 \Phi(M,B)=\sum_{A\in\mathcal F,\ A\cap B=\varnothing}2^{-\lvert A\setminus M\rvert}
 $$
 
-을 **위험 함수(potential function)** 라 한다. 아직 차지되지 않은 원소 $v$ 의 **무게(weight)** 는 $v$ 를 포함하는 항만 더한 값이다.
+아직 차지되지 않은 원소 $v$ 의 **무게(weight)** 는 $v$ 를 포함하는 항만 더한 다음 값이다.
 
 $$
 w(v)=\sum_{A\in\mathcal F,\ v\in A,\ A\cap B=\varnothing}2^{-\lvert A\setminus M\rvert}
@@ -46,11 +46,13 @@ $$
 
 ## Erdős–Selfridge 정리
 
+승리 집합의 족 $\mathcal F$ 가 다음 부등식을 만족하면, Maker 가 먼저 두는 Maker–Breaker 게임에서 Breaker 가 이긴다.
+
 $$
 \sum_{A\in\mathcal F}2^{-\lvert A\rvert}\lt\frac12
 $$
 
-이면 Maker 가 먼저 두는 Maker–Breaker 게임에서 Breaker 가 이긴다. Breaker 가 먼저 두면 합이 $1$ 보다 작은 것으로 충분하다. P. Erdős 와 J. L. Selfridge 가 1973 년에 증명했다[^1].
+Breaker 가 먼저 두면 합이 $1$ 보다 작은 것으로 충분하다. P. Erdős 와 J. L. Selfridge 가 1973 년에 증명했다[^1].
 
 증명의 요지. Breaker 는 매번 무게 $w(x)$ 가 가장 큰 원소 $x$ 를 차지한다. 그러면 $\Phi$ 가 $w(x)$ 만큼 준다.
 

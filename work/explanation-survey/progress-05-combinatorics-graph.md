@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 113 / 335. 다음 문서는 114번 erdos-selfridge-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 123 / 335. 다음 문서는 124번 kneser-addition-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -121,6 +121,16 @@
 | tutte-theorem | "붙은" 셋을 "연결된"으로 |
 | van-der-waerden-theorem | "자리"를 "위치"로, Gowers 상한 블록 앞 "다음" 도입, limsup 인라인 식을 말로, 8 개 색칠과 W(2,3)=9 재확인 |
 | hales-jewett-theorem | "자리"를 "좌표"로, 3×3 색칠에 단색 직선이 없음을 재확인 |
+| erdos-selfridge-theorem | 정리와 위험 함수 블록 앞 "다음" 도입, 블록 뒤 줄 머리 공백 제거, 4n+4<2^n 이 n=5 부터 성립함과 3×3 의 직선 8 개 재확인 |
+| biased-maker-breaker-games | `\_` 제거, Beck 블록 앞 "다음" 도입, 위험 함수 인라인 합을 말로, "붙은"을 "연결된"으로 |
+| rado-theorem | "끝자리"를 "가장 오른쪽 숫자"로, 열 조건 qquad 블록을 두 조건으로 나눔, 인라인 합을 말로, "대비"를 "견주기"로 |
+| szemeredi-theorem | 3진법 "자리"를 "숫자"로, 블록 앞 "다음" 도입, Behrend 하한 블록 문장 재구성, 인라인 측도 식을 말로 |
+| birkhoff-von-neumann-theorem | "자리"를 "성분"으로, 분해 블록 앞 "다음" 도입, 볼록 결합과 비용 합을 말로, 예시 분해 재확인 |
+| combinatorial-nullstellensatz | 집합 표기와 인라인 합을 말로, qquad 블록을 나눔, `\_` 제거, 블록 앞 "다음" 도입, 비교 절 제목을 "견주기"로 |
+| davenport-constant | `\_` 제거, 영합 정의와 인라인 합을 말로, qquad 제거, 비교 절 제목을 "견주기"로 |
+| finite-field-kakeya-sets | `\_` 제거, 개수 합을 블록으로, 직선 정의를 말로, 블록 앞 "다음" 도입, 따옴표 안 식을 문장으로 |
+| frankl-wilson-theorem | `\_` 제거, "닿는다"를 "이른다"로, 인라인 합과 곱을 말이나 블록으로, 블록 앞 "다음" 도입, 단위 거리와 Ramsey 그래프의 잉여 개수 재확인 |
+| gnn-expressivity | `\text` 와 `\_` 제거, MLP 첨자를 `}_` 없이, 블록 앞 "다음" 도입, 인라인 합을 말로, "닿는다"와 "이어 붙여" 교정 |
 
 ## 남긴 문제
 
