@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 143 / 335. 다음 문서는 144번 matroid-union.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 153 / 335. 다음 문서는 154번 junction-trees.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -151,6 +151,16 @@
 | matrix-tree-theorem | "자리"와 "닿는" 교정, 유향 판본의 축소 행렬을 L_{out,r} 로 먼저 정의해 `)_` 제거, 행렬식 8 과 고윳값 재확인 |
 | matroids | 계수 함수의 `\qquad` 블록을 셋으로, 쌍대 계수 식을 블록으로 |
 | binary-matroids | `\text` 제거, 인라인 합을 말로, "자리"를 "성분"으로, "닿다"를 "연결되다"로, 두 표현 행렬과 쌍대회로 재확인 |
+| matroid-union | "붙은", "닿지", "닿는" 교정, 합 matroid 정의에 블록 도입문, 인라인 합을 나열로 |
+| matroid-intersection | 인라인 min 식을 말로, 하한 부등식과 축약 계산을 "다음" 블록으로, "닿는" 교정 |
+| minimum-spanning-tree | 비용 합 계산을 말로, 가중치 합 블록 앞뒤 문장 정리, "~와의" 제목과 "~에서의" 교정 |
+| arborescences | "닿다"와 "자리" 교정, 비용 합을 블록으로 옮기고 정의 문장 정리 |
+| ehrhart-polynomial | `\_`와 `\tfrac` 제거, 긴 인라인 식과 급수를 블록으로, Pick 정리와 상반성 블록 앞뒤 정리, 분할수 식을 말로, h* 두 예와 준다항식 예 재확인 |
+| muirhead-inequality | "붙이면"과 "자리" 교정, 역의 증명과 산술-기하 평균의 인라인 합을 말로, Schur 예의 54 재확인 |
+| nested-dissection | `\_` 제거, "자리"를 "성분"으로 |
+| chordal-graphs | `\text{–}` 간선 표기를 말로, `\_` 제거 |
+| elimination-trees | 한 줄 블록을 나누고 `\text{–}` 간선을 집합 표기로, "닿는다"와 그림 설명의 "붙이고" 교정 |
+| interval-graphs | `\_` 제거, "자리"를 "위치"로 |
 
 ## 남긴 문제
 

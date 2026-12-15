@@ -2,7 +2,7 @@
 
 # 개요
 
-**Matroid 교집합 정리(matroid intersection theorem)** 는 같은 집합 위의 두 [matroid](matroids.md) 에서 양쪽 모두에 독립인 집합의 최대 크기를 주는 공식이다. 일꾼 $a,b$ 와 일 $1,2$ 가 있고 $a$ 는 두 일 모두, $b$ 는 일 $1$ 만 할 수 있을 때, 가장 큰 짝짓기는 "일꾼마다 간선 하나 이하" 와 "일마다 간선 하나 이하" 라는 두 조건을 함께 만족하는 간선 집합 가운데 가장 큰 것이다. 이 정리는 그 최대 크기가 $\min_{A\subseteq E}\bigl(r_1(A)+r_2(E\setminus A)\bigr)$ 와 같음을 보여, 이분 그래프의 [매칭](matchings.md) 같은 문제를 한 공식으로 푼다.
+**Matroid 교집합 정리(matroid intersection theorem)** 는 같은 집합 위의 두 [matroid](matroids.md) 에서 양쪽 모두에 독립인 집합의 최대 크기를 주는 공식이다. 일꾼 $a,b$ 와 일 $1,2$ 가 있고 $a$ 는 두 일 모두, $b$ 는 일 $1$ 만 할 수 있을 때, 가장 큰 짝짓기는 "일꾼마다 간선 하나 이하" 와 "일마다 간선 하나 이하" 라는 두 조건을 함께 만족하는 간선 집합 가운데 가장 큰 것이다. 이 정리는 그 최대 크기가 부분집합 $A$ 에서 잰 첫째 계수와 그 여집합에서 잰 둘째 계수의 합을 가장 작게 한 값과 같음을 보여, 이분 그래프의 [매칭](matchings.md) 같은 문제를 한 공식으로 푼다.
 
 # 직관
 
@@ -36,21 +36,26 @@ $$
 \max_{I\in\mathcal I_1\cap\mathcal I_2}\lvert I\rvert=\min_{A\subseteq E}\bigl(r_1(A)+r_2(E\setminus A)\bigr)
 $$
 
-왼쪽이 오른쪽 이하인 것은 $\lvert I\rvert=\lvert I\cap A\rvert+\lvert I\setminus A\rvert\le r_1(A)+r_2(E\setminus A)$ 에서 나온다.
+왼쪽이 오른쪽 이하인 것은 공통 독립집합 $I$ 와 $A\subseteq E$ 에 대해 성립하는 다음 부등식에서 나온다.
 
-등호의 요지. 공통 독립집합 $I$ 는 $M_2$ 의 어떤 기저 $B_2$ 에 들어 있고, $E\setminus B_2$ 는 $M_2^\ast$ 의 기저다. 그래서 $I\cup(E\setminus B_2)$ 는 $M_1\vee M_2^\ast$ 의 독립집합이고, 거꾸로 $M_1\vee M_2^\ast$ 의 최대 독립집합에서 공통 독립집합이 나온다. 이로부터 공통 독립집합의 최대 크기는 $r(M_1\vee M_2^\ast)-r(M_2^\ast)$ 이다. [Matroid 합 정리](matroid-union.md)의 계수 공식에 $r_2^\ast$ 를 넣으면
+$$
+\lvert I\rvert=\lvert I\cap A\rvert+\lvert I\setminus A\rvert\le r_1(A)+r_2(E\setminus A)
+$$
+
+
+등호의 요지. 공통 독립집합 $I$ 는 $M_2$ 의 어떤 기저 $B_2$ 에 들어 있고, $E\setminus B_2$ 는 $M_2^\ast$ 의 기저다. 그래서 $I\cup(E\setminus B_2)$ 는 $M_1\vee M_2^\ast$ 의 독립집합이고, 거꾸로 $M_1\vee M_2^\ast$ 의 최대 독립집합에서 공통 독립집합이 나온다. 이로부터 공통 독립집합의 최대 크기는 $r(M_1\vee M_2^\ast)-r(M_2^\ast)$ 이다. [Matroid 합 정리](matroid-union.md)의 계수 공식에 $r_2^\ast$ 를 넣으면 다음이 나온다.
 
 $$
 r(M_1\vee M_2^\ast)=\min_{Y\subseteq E}\bigl(\lvert E\setminus Y\rvert+r_1(Y)+\lvert Y\rvert-r_2(E)+r_2(E\setminus Y)\bigr)
 $$
 
-이고, $r(M_2^\ast)=\lvert E\rvert-r_2(E)$ 를 빼면 오른쪽의 최솟값이 남는다.
+여기서 $r(M_2^\ast)=\lvert E\rvert-r_2(E)$ 를 빼면 오른쪽의 최솟값이 남는다.
 
 ## 증가 경로 알고리즘
 
 공통 독립집합 $I$ 에서 교환 그래프(exchange graph)를 만든다. $y\in I$, $x\notin I$ 에 대해 $I-y+x\in\mathcal I_1$ 이면 $y\to x$ 를, $I-y+x\in\mathcal I_2$ 이면 $x\to y$ 를 긋는다. $I+x\in\mathcal I_1$ 인 $x$ 에서 $I+x\in\mathcal I_2$ 인 $x$ 로 가는 가장 짧은 경로를 따라 원소를 바꾸면 $I$ 가 하나 커진다.
 
-경로가 없으면 끝점 쪽에서 거꾸로 닿는 원소의 집합이 최소최대 공식의 $A$ 를 준다. 독립성 신탁 아래 다항시간이고, 원소에 무게를 준 판본도 다항시간에 풀린다.
+경로가 없으면 끝점 쪽에서 거꾸로 이를 수 있는 원소의 집합이 최소최대 공식의 $A$ 를 준다. 독립성 신탁 아래 다항시간이고, 원소에 무게를 준 판본도 다항시간에 풀린다.
 
 ## 세 matroid
 
@@ -58,7 +63,7 @@ matroid 셋의 공통 독립집합의 최대 크기를 구하는 문제는 NP(no
 
 # 활용
 
-- König 정리(Kőnig's theorem). 이분 그래프 $(X\cup Y,E)$ 에서 $M_1$ 을 $X$ 쪽 끝점으로 묶은 분할 matroid, $M_2$ 를 $Y$ 쪽 끝점으로 묶은 분할 matroid 로 두면 공통 독립집합이 매칭이다. $r_1(A)$ 는 $A$ 가 닿는 $X$ 의 정점 수이고 $r_2(E\setminus A)$ 는 $E\setminus A$ 가 닿는 $Y$ 의 정점 수이므로, 오른쪽 최솟값이 최소 정점 덮개의 크기다.
+- König 정리(Kőnig's theorem). 이분 그래프 $(X\cup Y,E)$ 에서 $M_1$ 을 $X$ 쪽 끝점으로 묶은 분할 matroid, $M_2$ 를 $Y$ 쪽 끝점으로 묶은 분할 matroid 로 두면 공통 독립집합이 매칭이다. $r_1(A)$ 는 $A$ 의 간선이 연결된 $X$ 의 정점 수이고 $r_2(E\setminus A)$ 는 $E\setminus A$ 의 간선이 연결된 $Y$ 의 정점 수이므로, 오른쪽 최솟값이 최소 정점 덮개의 크기다.
 - 무지개 신장트리(rainbow spanning tree). 간선에 색이 칠해진 그래프에서 색이 모두 다른 신장트리는 그래프 matroid 와 색으로 묶은 분할 matroid 의 공통 기저다.
 - [유향 신장트리](arborescences.md). 뿌리에서 모든 정점으로 가는 유향 신장트리는, 방향을 무시한 그래프 matroid 와 뿌리 아닌 정점마다 들어오는 간선 하나 이하인 분할 matroid 의 공통 기저다.
 
