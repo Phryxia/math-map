@@ -6,29 +6,35 @@
 
 # 직관
 
-3 차원 공간에서는 정이십면체의 마주 보는 꼭짓점을 이은 직선 여섯 개가 등각이다. $\varphi=(1+\sqrt5)/2$ 이고 $\varphi^2=\varphi+1$ 일 때 방향 벡터
+3 차원 공간에서는 정이십면체의 마주 보는 꼭짓점을 이은 직선 여섯 개가 등각이다. $\varphi=(1+\sqrt5)/2$ 이고 $\varphi^2=\varphi+1$ 이다. 다음 방향 벡터 여섯 개는 길이의 제곱이 $1+\varphi^2=\varphi+2$ 이고, 어느 두 벡터의 내적도 $\varphi$ 나 $-\varphi$ 다.
 
 $$
 (0,1,\varphi),\ (0,1,-\varphi),\ (1,\varphi,0),\ (1,-\varphi,0),\ (\varphi,0,1),\ (-\varphi,0,1)
 $$
 
-은 길이의 제곱이 $1+\varphi^2=\varphi+2$ 이고, 어느 두 벡터의 내적도 $\varphi$ 나 $-\varphi$ 다. 예를 들어 첫째와 둘째의 내적은 $1-\varphi^2=-\varphi$ 다. 길이를 $1$ 로 맞추면 내적의 절댓값은 $\varphi/(\varphi+2)=1/\sqrt5$ 다.
+예를 들어 첫째와 둘째의 내적은 $1-\varphi^2=-\varphi$ 다. 길이를 $1$ 로 맞추면 내적의 절댓값은 $\varphi/(\varphi+2)=1/\sqrt5$ 다.
 
-일곱 번째 직선을 놓을 수 없는 이유는 행렬로 센다. 단위 방향 벡터 $v_i$ 마다 그 직선으로의 정사영 행렬 $P_i=v_iv_i^{\mathsf T}$ 를 만든다. $P_i$ 는 $3\times 3$ 대칭[행렬](matrices.md)이고, 대칭행렬은 대각과 그 위의 성분 $6$ 개로 정해지므로 $3\times 3$ 대칭행렬 전체는 $6$ 차원 [벡터 공간](vector-spaces.md)이다. 행렬 $P_iP_j$ 의 대각합은 $\langle v_i,v_j\rangle^2$ 이므로, 직선 $N$ 개가 서로 각 $\theta$ 를 이루면 $\mathrm{tr}(P_iP_j)$ 는 $i=j$ 에서 $1$, $i\ne j$ 에서 $\alpha^2=\cos^2\theta$ 다.
+일곱 번째 직선을 놓을 수 없는 이유는 행렬로 센다. 단위 방향 벡터 $v_i$ 마다 그 직선 위로 정사영하는 행렬 $P_i=v_iv_i^{\mathsf T}$ 를 만든다. $P_i$ 는 $3\times 3$ 대칭[행렬](matrices.md)이고, 대칭행렬은 대각과 그 위의 성분 $6$ 개로 정해지므로 $3\times 3$ 대칭행렬 전체는 $6$ 차원 [벡터 공간](vector-spaces.md)이다. 행렬 $P_iP_j$ 의 대각합은 $\langle v_i,v_j\rangle^2$ 이므로, 직선 $N$ 개가 서로 각 $\theta$ 를 이루면 $\mathrm{tr}(P_iP_j)$ 는 $i=j$ 에서 $1$, $i\ne j$ 에서 $\alpha^2=\cos^2\theta$ 다.
 
-$\sum_ic_iP_i=0$ 이라 하자. $P_j$ 를 곱하고 대각합을 취하면 $(1-\alpha^2)c_j+\alpha^2\sum_ic_i=0$ 이 모든 $j$ 에서 성립한다. 그러면 $c_j$ 가 모두 같고, $j$ 에 대해 더하면 $\sum_ic_i=0$ 이므로 $c_j=0$ 이다. $P_1,\dots,P_N$ 은 일차독립이고 $N\le 6$ 이다. 정이십면체의 여섯 직선이 이 상한을 달성한다.
+계수 $c_i$ 로 만든 $P_i$ 들의 일차결합이 $0$ 이라 하자. 이 결합에 $P_j$ 를 곱하고 대각합을 취하면 모든 $j$ 에서 다음 식이 성립한다.
+
+$$
+(1-\alpha^2)\thinspace c_j+\alpha^2\sum_ic_i=0
+$$
+
+그러면 $c_j$ 가 모두 같고, $j$ 에 대해 더하면 계수의 합이 $0$ 이므로 $c_j=0$ 이다. $P_1,\dots,P_N$ 은 일차독립이고 $N\le 6$ 이다. 정이십면체의 여섯 직선이 이 상한을 달성한다.
 
 # 정의
 
-$\mathbb R^d$ 의 원점을 지나는 직선 $N$ 개가 있고, 단위 방향 벡터 $v_1,\dots,v_N$ 이 어떤 $0\le\alpha\lt 1$ 에 대해
+$\mathbb R^d$ 의 원점을 지나는 직선 $N$ 개가 있고, 단위 방향 벡터 $v_1,\dots,v_N$ 이 어떤 $0\le\alpha\lt 1$ 에 대해 서로 다른 모든 $i,j$ 에서 다음 식을 만족하면 이 직선들을 각 $\arccos\alpha$ 의 **등각 직선** 이라 한다[^1].
 
 $$
-\vert\langle v_i,v_j\rangle\vert=\alpha\qquad(i\ne j)
+\vert\langle v_i,v_j\rangle\vert=\alpha
 $$
 
-를 만족하면 이 직선들을 각 $\arccos\alpha$ 의 **등각 직선** 이라 한다[^1]. $\mathbb R^d$ 의 등각 직선의 최대 개수를 $N(d)$, 각을 $\arccos\alpha$ 로 고정했을 때의 최대 개수를 $N\_\alpha(d)$ 로 적는다. 직관 절에서 $N(3)\ge 6$ 이다.
+$\mathbb R^d$ 의 등각 직선의 최대 개수를 $N(d)$, 각을 $\arccos\alpha$ 로 고정했을 때의 최대 개수를 $N_\alpha(d)$ 로 적는다. 직관 절에서 $N(3)\ge 6$ 이다.
 
-$S\_{ij}=\langle v_i,v_j\rangle/\alpha$ ($i\ne j$), $S\_{ii}=0$ 인 $N\times N$ 행렬 $S$ 를 이 직선들의 **Seidel 행렬(Seidel matrix)** 이라 한다. 성분은 대각에서 $0$, 나머지에서 $\pm 1$ 이고, $v_i$ 들의 [Gram 행렬](gram-matrix.md)은 $I+\alpha S$ 다.
+$S_{ij}=\langle v_i,v_j\rangle/\alpha$ ($i\ne j$), $S_{ii}=0$ 인 $N\times N$ 행렬 $S$ 를 이 직선들의 **Seidel 행렬(Seidel matrix)** 이라 한다. 성분은 대각에서 $0$, 나머지에서 $\pm 1$ 이고, $v_i$ 들의 [Gram 행렬](gram-matrix.md)은 $I+\alpha S$ 다.
 
 $v_i$ 를 $-v_i$ 로 바꾸어도 직선은 같고 $S$ 의 $i$ 행과 $i$ 열의 부호가 바뀐다. 이 조작을 Seidel 전환(Seidel switching)이라 한다. 직관 절의 여섯 직선의 Seidel 행렬은 [회의 행렬](conference-matrices.md) 문서의 차수 $6$ 의 대칭 회의 행렬과 전환으로 같다.
 
@@ -42,6 +48,8 @@ $v_i$ 를 $-v_i$ 로 바꾸어도 직선은 같고 $S$ 의 $i$ 행과 $i$ 열의
 
 ## 절대 상한
 
+$\mathbb R^d$ 의 등각 직선의 개수는 다음 부등식을 만족한다.
+
 $$
 N(d)\le\frac{d(d+1)}{2}
 $$
@@ -50,13 +58,13 @@ $$
 
 ## 상대 상한
 
-$d\alpha^2\lt 1$ 이면
+$d\alpha^2\lt 1$ 이면 다음 부등식이 성립한다[^1].
 
 $$
-N\_\alpha(d)\le\frac{d(1-\alpha^2)}{1-d\alpha^2}
+N_\alpha(d)\le\frac{d(1-\alpha^2)}{1-d\alpha^2}
 $$
 
-이다[^1]. $M=\sum_iP_i$ 로 두면 $\mathrm{tr}M=N$ 이고 $\mathrm{tr}M^2=N+N(N-1)\alpha^2$ 이다. $M$ 의 고윳값 $d$ 개에 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)을 쓰면 $\mathrm{tr}M^2\ge(\mathrm{tr}M)^2/d$ 이고, 정리하면 위 부등식이다. 등호는 $M=(N/d)I$ 일 때 성립한다. 직관 절의 $d=3$, $\alpha^2=1/5$ 에서 우변은 $3\cdot\frac45/\frac25=6$ 이다.
+모든 $P_i$ 의 합을 $M$ 으로 두면 $\mathrm{tr}M=N$ 이고 $\mathrm{tr}M^2=N+N(N-1)\alpha^2$ 이다. $M$ 의 고윳값 $d$ 개에 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)을 쓰면 $\mathrm{tr}M^2\ge(\mathrm{tr}M)^2/d$ 이고, 정리하면 위 부등식이다. 등호는 $M=(N/d)I$ 일 때 성립한다. 직관 절의 $d=3$, $\alpha^2=1/5$ 에서 우변은 $3\cdot(4/5)/(2/5)=6$ 이다.
 
 ## 각의 홀수 조건
 
@@ -66,11 +74,13 @@ $1/\alpha$ 가 짝수이면 $S+(1/\alpha)I$ 는 법 $2$ 로 $J+I$ 와 같고, $J
 
 ## 작은 차원의 값
 
+작은 차원에서 $N(d)$ 는 다음 값을 가진다[^1].
+
 $$
-N(2)=3,\quad N(3)=N(4)=6,\quad N(5)=10,\quad N(6)=16,\quad N(7)=28
+N(2)=3,\ N(3)=N(4)=6,\ N(5)=10,\ N(6)=16,\ N(7)=28
 $$
 
-이다[^1]. $N(5)=10$ 은 [Petersen 그래프](petersen-graph.md)의 Seidel 행렬이 달성하고, 그 계산은 [강정칙 그래프](strongly-regular-graphs.md) 문서에 있다.
+$N(5)=10$ 은 [Petersen 그래프](petersen-graph.md)의 Seidel 행렬이 달성하고, 그 계산은 [강정칙 그래프](strongly-regular-graphs.md) 문서에 있다.
 
 # 활용
 

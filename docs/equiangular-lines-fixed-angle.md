@@ -9,18 +9,18 @@
 정육면체의 대각선 방향을 다음 네 벡터로 잡는다.
 
 $$
-v_1=(1,1,1),\quad v_2=(-1,-1,1),\quad v_3=(1,-1,1),\quad v_4=(-1,1,1)
+v_1=(1,1,1),\ v_2=(-1,-1,1),\ v_3=(1,-1,1),\ v_4=(-1,1,1)
 $$
 
 길이의 제곱은 모두 $3$ 이다. $v_1$ 과 $v_2$ 의 내적, $v_3$ 과 $v_4$ 의 내적은 $-1$ 이고 나머지 네 쌍의 내적은 $1$ 이다. 길이를 $1$ 로 맞추면 내적의 절댓값은 모두 $1/3$ 이므로 3 차원에 각 $\arccos(1/3)$ 의 직선 네 개가 있다.
 
-내적이 $-1/3$ 인 쌍을 간선으로 이으면 서로 떨어진 간선 두 개로 된 그래프가 나온다. 이 그래프의 인접행렬(adjacency matrix)을 $A$, 성분이 모두 $1$ 인 $4\times 4$ 행렬을 $J$ 로 두면 단위 벡터들의 [Gram 행렬](gram-matrix.md)은 다음과 같다.
+내적이 $-1/3$ 인 쌍을 간선으로 이으면 서로 떨어진 간선 두 개로 된 그래프가 나온다. 이 그래프의 인접행렬(adjacency matrix)을 $A$, 성분이 모두 $1$ 인 $4\times 4$ 행렬을 $J$ 로 두면 단위 벡터들의 [Gram 행렬](gram-matrix.md)은 다음 식으로 쓴다.
 
 $$
 G=\frac23 I+\frac13 J-\frac23 A=\frac23(I-A)+\frac13 J
 $$
 
-간선 하나에 해당하는 $I-A$ 의 블록은 다음과 같고 계수가 $1$ 이다.
+간선 하나에 해당하는 $I-A$ 의 블록은 다음 행렬이고 계수가 $1$ 이다.
 
 $$
 \begin{pmatrix}1&-1\cr -1&1\end{pmatrix}
@@ -34,11 +34,13 @@ $$
 
 $0\lt\alpha\lt 1$ 을 고정하고 $\mathbb R^d$ 에서 각 $\arccos\alpha$ 인 등각 직선의 최대 개수를 $N_\alpha(d)$ 로 적는다. 단위 방향 벡터 $v_1,\dots,v_N$ 에 대해 $\langle v_i,v_j\rangle=-\alpha$ 인 쌍을 간선으로 하는 그래프를 이 벡터들의 그래프라 하고, 그 인접행렬을 $A$ 로 적는다. 직관 절의 네 벡터의 그래프는 서로 떨어진 간선 두 개다.
 
+다음 값을 $\lambda$ 로 둔다.
+
 $$
 \lambda=\frac{1-\alpha}{2\alpha}
 $$
 
-로 두면 Gram 행렬은 다음과 같다.
+그러면 Gram 행렬은 다음 식으로 쓴다.
 
 $$
 G=(1-\alpha)I+\alpha J-2\alpha A=2\alpha\Bigl(\lambda I-A+\frac12 J\Bigr)
@@ -56,13 +58,13 @@ $$
 
 ## 구성에서 나오는 하한
 
-$k=k(\lambda)$ 가 유한이면 모든 $d\ge 1$ 에서
+$k=k(\lambda)$ 가 유한이면 모든 $d\ge 1$ 에서 다음 부등식이 성립한다[^1].
 
 $$
 N_\alpha(d)\ge\Bigl\lfloor\frac{k(d-1)}{k-1}\Bigr\rfloor
 $$
 
-이다[^1]. 스펙트럼 반지름이 $\lambda$ 인 정점 $k$ 개의 그래프 $H$ 를 잡는다. 정점 수가 최소이므로 $H$ 는 연결되어 있고, [Perron–Frobenius 정리](perron-frobenius.md)로 $\lambda$ 는 $H$ 의 단순 고윳값이다.
+스펙트럼 반지름이 $\lambda$ 인 정점 $k$ 개의 그래프 $H$ 를 잡는다. 정점 수가 최소이므로 $H$ 는 연결되어 있고, [Perron–Frobenius 정리](perron-frobenius.md)로 $\lambda$ 는 $H$ 의 단순 고윳값이다.
 
 $d-1=m(k-1)+r$, $0\le r\lt k-1$ 로 쓰고 $H$ 의 복사본 $m$ 개와 고립 정점 $r$ 개로 된 그래프의 인접행렬을 $A$ 로 둔다. $\lambda I-A$ 는 양의 준정부호이고 영공간의 차원이 $m$ 이다. 정의 절의 $G=2\alpha(\lambda I-A+J/2)$ 는 대각이 $1$ 이고 나머지가 $\pm\alpha$ 인 양의 준정부호 행렬이며 계수가 $(mk+r)-m+1=d$ 이하다.
 
@@ -95,8 +97,8 @@ $G$ 가 양의 준정부호이고 계수가 $d$ 이하이면 $\lambda I-A+J/2$ �
 
 # 활용
 
-- 상대 상한이 닿지 않는 범위. [등각 직선](equiangular-lines.md) 문서의 상대 상한은 $d\alpha^2\lt 1$ 일 때만 쓸 수 있으므로 $\alpha$ 를 고정하고 $d$ 를 키우면 쓸 수 없다. 이 정리가 그 범위에서 $N_\alpha(d)$ 를 정한다.
-- 구면 두 거리 집합(spherical two-distance set). 단위 구면 위에서 서로의 내적이 두 값 $a,b$ 만 나오는 점 집합의 최대 크기를, 같은 저자들이 부호 그래프(signed graph)의 고윳값 중복도로 바꾸어 정했다[^4].
+- 상대 상한을 쓸 수 없는 범위. [등각 직선](equiangular-lines.md) 문서의 상대 상한은 $d\alpha^2\lt 1$ 일 때만 쓸 수 있으므로 $\alpha$ 를 고정하고 $d$ 를 키우면 쓸 수 없다. 이 정리가 그 범위에서 $N_\alpha(d)$ 를 정한다.
+- 구면 두 거리 집합(spherical two-distance set). 단위 구면 위에서 두 점의 내적이 두 값 $a,b$ 만 나오는 점 집합의 최대 크기를, 같은 저자들이 부호 그래프(signed graph)의 고윳값 중복도로 바꾸어 정했다[^4].
 - 그래프의 고윳값 중복도. 2 단계의 상한은 그 자체로 최대 차수가 유계인 연결 그래프의 두 번째 고윳값에 관한 정리로 쓰인다.
 
 [^1]: Z. Jiang, J. Tidor, Y. Yao, S. Zhang, Y. Zhao, "Equiangular lines with a fixed angle", *Annals of Mathematics* 194 (2021), 729–743.

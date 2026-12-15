@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 213 / 335. 다음 문서는 214번 sparse-cholesky-factorization.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 223 / 335. 다음 문서는 224번 sphere-packing.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -221,6 +221,16 @@
 | seymour-6-flow-theorem | `\_` 제거, 제목 둘을 "견주기" 로, "이어 붙일" 교정 |
 | shannon-switching-game | "붙이면" 교정, Lehman 정리 문장 정리, 피동 교정 |
 | network-simplex-method | "붙은" 교정, 수치 확인 |
+| sparse-cholesky-factorization | `\_` 제거, \qquad 블록 둘을 나눔, 인라인 합을 말로, "자리/붙인다" 교정, "정리." 를 Liu 이름으로, 수치 확인 |
+| column-elimination-trees | `\_` 제거, 인라인 합과 `\text{–}` 를 말로, "자리" 교정, 제목 "견주기", "정리." 를 George 와 Ng 이름으로 |
+| sparsest-cut | `\_` 제거, `\text{subject to}` 블록을 둘로, 간선 확장을 블록으로, `\tfrac` 교정, 제목 "견주기", 정리 저자 명시, 수치 확인 |
+| minimum-bisection | `\_` 제거, `\text{–}` 교정, 제목 둘 교정, "붙인/자리" 교정, 최적성 논증 보완(한 세 쌍이 갈리면 다른 쪽도 갈림), 수치 확인 |
+| spectral-sparsification | 블록 뒤 "가 성립하면/로 둔다/이면" 을 앞 문장으로, \qquad 제거, 인라인 합을 말로, `\tfrac` 교정, "에서의/유도되는" 교정 |
+| equiangular-lines | `\_` 제거, 블록 앞 "다음" 도입, \qquad 와 \quad 제거, 인라인 합을 블록으로, "로의" 교정, 수치 확인 |
+| equiangular-lines-fixed-angle | \quad 제거, 블록 뒤 "로 두면/이다" 를 앞 문장으로, "닿지/서로의" 교정, 구성 수치 확인 |
+| hoffman-ratio-bound | `\_` 와 `\tfrac` 제거, \qquad 를 gathered 로, "정리." 를 Hoffman 이름으로, 채색수 문장 정리, 수치 확인 |
+| lorentzian-polynomials | `\_` 제거, 인라인 합과 곱을 말로, \qquad 제거, "증명된다" 교정, 제목 "완전 로그 오목성", 계수 식 확인 |
+| schur-horn-theorem | \qquad 를 gathered 로, `\text` 제거하고 Ky Fan 식 정리, "누르면/에서의/다수화된다" 교정, 집합 조건을 말로 |
 
 ## 남긴 문제
 

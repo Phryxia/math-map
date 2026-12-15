@@ -26,7 +26,7 @@
 
 ## 정리
 
-정리. 정점이 $n$ 개인 $k$-정칙 그래프의 인접행렬의 가장 작은 고윳값이 $\lambda\_{\min}$ 이면 다음이 성립한다.
+Hoffman 에 따르면 정점이 $n$ 개인 $k$-정칙 그래프의 인접행렬의 가장 작은 고윳값이 $\lambda_{\min}$ 일 때 다음 부등식이 성립한다.
 
 $$
 \alpha(G)\le\frac{n(-\lambda_{\min})}{k-\lambda_{\min}}
@@ -34,24 +34,27 @@ $$
 
 Petersen 그래프에서 우변은 $10\cdot2/(3+2)=4$ 이고, 직관 절의 독립집합이 등호를 달성한다.
 
-증명의 요지. 독립집합 $S$ 의 크기를 $s$, 지시벡터를 $\mathbf 1\_S$ 로 두고 $x=\mathbf 1\_S-\tfrac sn\mathbf 1$ 이라 한다. $S$ 안에 간선이 없고 각 정점의 이웃이 $k$ 개이므로 다음이 나온다.
+증명의 요지. 독립집합 $S$ 의 크기를 $s$, 지시벡터를 $\mathbf 1_S$ 로 두고 $x=\mathbf 1_S-(s/n)\mathbf 1$ 이라 한다. $S$ 안에 간선이 없고 각 정점의 이웃이 $k$ 개이므로 다음이 나온다.
 
 $$
-x^{\top}Ax=0-2\cdot\frac sn\cdot ks+\frac{s^2}{n^2}\cdot kn=-\frac{ks^2}n,\qquad \Vert x\Vert^2=\frac{s(n-s)}n
+\begin{gathered}
+x^{\top}Ax=0-2\cdot\frac sn\cdot ks+\frac{s^2}{n^2}\cdot kn=-\frac{ks^2}n\cr
+\Vert x\Vert^2=\frac{s(n-s)}n
+\end{gathered}
 $$
 
-$x$ 는 $\mathbf 1$ 과 직교하므로 [Rayleigh 몫](rayleigh-quotient.md)에서 $x^{\top}Ax\ge\lambda\_{\min}\Vert x\Vert^2$ 이다. 두 식을 넣고 $s$ 에 대해 풀면 정리가 나온다.
+$x$ 는 $\mathbf 1$ 과 직교하므로 [Rayleigh 몫](rayleigh-quotient.md)에서 $x^{\top}Ax\ge\lambda_{\min}\Vert x\Vert^2$ 이다. 두 식을 넣고 $s$ 에 대해 풀면 정리가 나온다.
 
 ## 등호의 꼴
 
-등호가 성립하면 $x$ 가 $\lambda\_{\min}$ 의 고유벡터이고, $S$ 밖의 각 정점은 $S$ 안에 이웃이 정확히 $-\lambda\_{\min}$ 개다. Petersen 그래프에서 $S=\lbrace 0,2,8,9\rbrace$ 밖의 여섯 정점은 각각 $S$ 안에 이웃이 $2$ 개다.
+등호가 성립하면 $x$ 가 $\lambda_{\min}$ 의 고유벡터이고, $S$ 밖의 각 정점은 $S$ 안에 이웃이 정확히 $-\lambda_{\min}$ 개다. Petersen 그래프에서 $S=\lbrace 0,2,8,9\rbrace$ 밖의 여섯 정점은 각각 $S$ 안에 이웃이 $2$ 개다.
 
 # 활용
 
 - [Kneser 그래프](kneser-graphs.md)와 [Erdős–Ko–Rado 정리](erdos-ko-rado.md). $K(n,k)$ 의 고윳값을 넣으면 독립수의 상한이 $\binom{n-1}{k-1}$ 이 되고, 서로 만나는 $k$ 원소 부분집합족의 크기 상한이 나온다.
 - [Johnson 그래프](johnson-graphs.md). 같은 연관 체계의 다른 거리 관계에 이 한계를 적용해 집합족의 크기 상한을 얻는다.
 - [강정칙 그래프](strongly-regular-graphs.md). 세 고윳값이 매개변수로 정해지므로 독립수의 상한이 매개변수의 식으로 나온다.
-- [그래프 색칠](graph-coloring.md). 색 하나의 정점들이 독립집합이므로 채색수(chromatic number)는 $n/\alpha(G)\ge1-k/\lambda\_{\min}$ 이상이다.
+- [그래프 색칠](graph-coloring.md). 색 하나의 정점들이 독립집합이므로 채색수(chromatic number)는 $n/\alpha(G)$ 이상이고, 이 값은 다시 $1-k/\lambda_{\min}$ 이상이다.
 
 # 연관 문서
 
