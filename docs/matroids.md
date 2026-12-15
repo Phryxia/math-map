@@ -65,17 +65,21 @@ $M=(E,\mathcal I)$ 의 기저들의 여집합을 기저로 하는 matroid 를 **
 
 ## 계수 함수
 
-계수 함수는 다음을 만족한다.
+계수 함수는 다음 세 조건을 만족한다.
 
 $$
-r(\emptyset)=0,\qquad r(S)\le r(S\cup\lbrace e\rbrace)\le r(S)+1
+r(\emptyset)=0
+$$
+
+$$
+r(S)\le r(S\cup\lbrace e\rbrace)\le r(S)+1
 $$
 
 $$
 r(S\cup T)+r(S\cap T)\le r(S)+r(T)
 $$
 
-거꾸로 이 세 조건을 만족하는 함수 $r$ 이 주어지면 $r(S)=\lvert S\rvert$ 인 $S$ 들이 matroid 의 독립집합족이 된다. 둘째 줄의 부등식이 부분모듈성(submodularity)이고, 계수 함수는 단조인 [부분모듈 함수](submodular-functions.md)다.
+거꾸로 이 세 조건을 만족하는 함수 $r$ 이 주어지면 $r(S)=\lvert S\rvert$ 인 $S$ 들이 matroid 의 독립집합족이 된다. 셋째 조건의 부등식이 부분모듈성(submodularity)이고, 계수 함수는 단조인 [부분모듈 함수](submodular-functions.md)다.
 
 ## 탐욕 정리
 
@@ -87,7 +91,13 @@ $$
 
 ## 쌍대의 성질
 
-$M^\ast$ 의 계수는 $r^\ast(S)=\lvert S\rvert-r(E)+r(E\setminus S)$ 이고 $(M^\ast)^\ast=M$ 이다. 연결된 [평면 그래프](planar-graphs.md)의 그래프 matroid 의 쌍대는 그 쌍대 그래프의 그래프 matroid 와 같다. Whitney 는 그래프 matroid 의 쌍대가 다시 그래프 matroid 인 것과 그래프가 평면 그래프인 것이 동치임을 증명했다.
+$M^\ast$ 의 계수 함수는 다음과 같고, $(M^\ast)^\ast=M$ 이다.
+
+$$
+r^\ast(S)=\lvert S\rvert-r(E)+r(E\setminus S)
+$$
+
+연결된 [평면 그래프](planar-graphs.md)의 그래프 matroid 의 쌍대는 그 쌍대 그래프의 그래프 matroid 와 같다. Whitney 는 그래프 matroid 의 쌍대가 다시 그래프 matroid 인 것과 그래프가 평면 그래프인 것이 동치임을 증명했다.
 
 ## 금지된 마이너
 
