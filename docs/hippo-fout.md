@@ -8,15 +8,21 @@ HiPPO-FouT 는 측정값을 쌓지 않고 창 위의 [Fourier 급수](fourier-se
 
 # 직관
 
-창 $\lbrack t-\theta,t\rbrack$ 의 평균 $a_0(t)=\frac1\theta\int_{t-\theta}^tf(x)\thinspace dx$ 를 미분하면 들어온 값과 나간 값의 차가 나온다.
+창 $\lbrack t-\theta,t\rbrack$ 의 평균은 다음과 같다.
+
+$$
+a_0(t)=\frac1\theta\int_{t-\theta}^tf(x)\thinspace dx
+$$
+
+이것을 미분하면 들어온 값과 나간 값의 차가 나온다.
 
 $$
 a_0'(t)=\frac1\theta\bigl(f(t)-f(t-\theta)\bigr)
 $$
 
-$f(t-\theta)$ 는 이미 지나간 값이라 기억에 없다. [HiPPO-LegT](hippo-legt.md)는 계수로 복원한 함수의 창 왼쪽 끝 값을 그 자리에 넣었다. 삼각함수는 주기가 창의 길이와 같아서 왼쪽 끝 값과 오른쪽 끝 값이 같으므로, 복원한 함수는 $f(t-\theta)$ 와 $f(t)$ 를 가르지 못한다.
+$f(t-\theta)$ 는 이미 지나간 값이라 기억에 없다. [HiPPO-LegT](hippo-legt.md)는 계수로 복원한 함수의 창 왼쪽 끝 값을 그 대신 넣었다. 삼각함수는 주기가 창의 길이와 같아서 왼쪽 끝 값과 오른쪽 끝 값이 같으므로, 복원한 함수는 $f(t-\theta)$ 와 $f(t)$ 를 가르지 못한다.
 
-창을 한 주기로 보고 $f$ 를 주기적으로 이으면 창의 끝에서 $f(t-\theta)$ 와 $f(t)$ 가 만나 끊긴다. 끊긴 점에서 Fourier 급수는 양쪽 값의 평균으로 수렴하므로, 복원한 값 $r$ 은 $\frac12\bigl(f(t)+f(t-\theta)\bigr)$ 에 가깝다. 그래서 $f(t-\theta)$ 자리에 $2r-f(t)$ 를 넣는다.
+창을 한 주기로 보고 $f$ 를 주기적으로 이으면 창의 끝에서 $f(t-\theta)$ 와 $f(t)$ 가 만나 끊긴다. 끊긴 점에서 Fourier 급수는 양쪽 값의 평균으로 수렴하므로, 복원한 값 $r$ 은 $\bigl(f(t)+f(t-\theta)\bigr)/2$ 에 가깝다. 그래서 $f(t-\theta)$ 대신 $2r-f(t)$ 를 넣는다.
 
 계수가 $a_0$ 하나이면 $r=a_0$ 이고 식은 다음이 된다.
 
@@ -36,29 +42,29 @@ $$
 c_k(t)=\frac1\theta\int_{t-\theta}^tf(x)\thinspace e^{-2\pi iks}\thinspace dx
 $$
 
-$\vert k\vert\le M$ 인 계수 $N=2M+1$ 개로 복원한 $\sum_kc_k(t)\thinspace e^{2\pi iks}$ 은 창 위에서 $f$ 를 진동수 $M$ 이하의 삼각다항식으로 근사한 것 가운데 이 내적의 제곱 오차가 가장 작은 것이다. 직관 절의 $a_0$ 은 $c_0$ 이다.
+$\vert k\vert\le M$ 인 계수 $N=2M+1$ 개에 대해 $c_k(t)\thinspace e^{2\pi iks}$ 를 모두 더한 함수는, 창 위에서 $f$ 를 진동수 $M$ 이하의 삼각다항식으로 근사한 것 가운데 이 내적의 제곱 오차가 가장 작은 것이다. 직관 절의 $a_0$ 은 $c_0$ 이다.
 
 ## HiPPO-FouT 방정식
 
-$\mathbf 1$ 을 성분이 모두 $1$ 인 벡터로 둔다. 계수 벡터 $c=(c_{-M},\dots,c_M)$ 이 따르는 다음 선형 미분방정식을 **HiPPO-FouT 방정식** 이라 한다[^1][^2].
+$\mathbf 1$ 을 성분이 모두 $1$ 인 벡터로 두고, $D$ 를 대각 성분이 $2\pi ik$ $(\vert k\vert\le M)$ 인 대각 행렬로 둔다. 계수 벡터 $c=(c_{-M},\dots,c_M)$ 이 따르는 다음 선형 미분방정식을 **HiPPO-FouT 방정식** 이라 한다[^1][^2].
 
 $$
-c'(t)=\frac1\theta\bigl(D-2\thinspace\mathbf 1\mathbf 1^{\top}\bigr)c(t)+\frac2\theta\thinspace\mathbf 1\thinspace f(t),\qquad D=\mathrm{diag}(2\pi ik)\_{\vert k\vert\le M}
+c'(t)=\frac1\theta\bigl(D-2\thinspace\mathbf 1\mathbf 1^{\top}\bigr)c(t)+\frac2\theta\thinspace\mathbf 1\thinspace f(t)
 $$
 
-$M=0$ 이면 직관 절의 식이다. $k$ 번째 줄은 계수 $c_k$ 가 진동수 $k$ 로 돌면서, 지금 값 $f(t)$ 와 창 끝의 복원값 $\sum_jc_j$ 의 차를 받는다는 뜻이다.
+$M=0$ 이면 직관 절의 식이다. 창 끝의 복원값 $r$ 은 모든 계수 $c_j$ 의 합이다. $k$ 번째 줄은 계수 $c_k$ 가 진동수 $k$ 로 돌면서, 지금 값 $f(t)$ 와 $r$ 의 차를 받는다는 뜻이다.
 
 # 성질
 
 ## 방정식의 유도
 
-$c_k$ 를 미분하면 창의 두 끝에서 나오는 항과 $e^{-2\pi iks}$ 가 창과 함께 움직이는 항이 나온다. $s=1$ 과 $s=0$ 에서 $e^{-2\pi iks}=1$ 이고, $\partial_te^{-2\pi iks}=\frac{2\pi ik}{\theta}e^{-2\pi iks}$ 이다.
+$c_k$ 를 미분하면 창의 두 끝에서 나오는 항과 $e^{-2\pi iks}$ 가 창과 함께 움직이는 항이 나온다. $s=1$ 과 $s=0$ 에서 $e^{-2\pi iks}=1$ 이고, $\partial_te^{-2\pi iks}$ 는 $e^{-2\pi iks}$ 에 $2\pi ik/\theta$ 를 곱한 것이다. 그래서 도함수는 다음과 같다.
 
 $$
 c_k'=\frac1\theta\bigl(f(t)-f(t-\theta)\bigr)+\frac{2\pi ik}{\theta}\thinspace c_k
 $$
 
-창 끝의 복원값은 $\sum_jc_j$ 이다. $f(t-\theta)$ 를 $2\sum_jc_j-f(t)$ 로 바꾸면 정의 절의 방정식이 나온다.
+$f(t-\theta)$ 를 $2r-f(t)$ 로 바꾸면 정의 절의 방정식이 나온다.
 
 ## 실수 꼴
 
@@ -66,8 +72,8 @@ $f$ 가 실수값이면 $c_{-k}=\overline{c_k}$ 이다. $a_0=c_0$ 과 $k\ge 1$ �
 
 $$
 \begin{aligned}
-a_0'&=\frac1\theta\Bigl(-2a_0-2\sqrt2\textstyle\sum_ja_j+2f(t)\Bigr)\cr
-a_k'&=\frac1\theta\Bigl(-2\sqrt2\thinspace a_0-4\textstyle\sum_ja_j+2\pi k\thinspace b_k+2\sqrt2\thinspace f(t)\Bigr)\cr
+a_0'&=\frac1\theta\Bigl(-2a_0-2\sqrt2\sum_ja_j+2f(t)\Bigr)\cr
+a_k'&=\frac1\theta\Bigl(-2\sqrt2\thinspace a_0-4\sum_ja_j+2\pi k\thinspace b_k+2\sqrt2\thinspace f(t)\Bigr)\cr
 b_k'&=-\frac{2\pi k}{\theta}\thinspace a_k
 \end{aligned}
 $$
@@ -76,7 +82,7 @@ $$
 
 ## 정확성
 
-방정식에서 근사한 것은 $f(t-\theta)$ 를 $2\sum_jc_j-f(t)$ 로 바꾼 한 자리뿐이다. $f$ 가 주기 $\theta$ 이고 진동수 $M$ 이하인 삼각다항식이면 $f(t-\theta)=f(t)$ 이고 복원값 $\sum_jc_j$ 도 $f(t)$ 이므로 바꾼 값이 정확하다. 그러면 방정식의 해는 정확한 계수다.
+방정식에서 근사한 것은 $f(t-\theta)$ 를 $2r-f(t)$ 로 바꾼 한 곳뿐이다. $f$ 가 주기 $\theta$ 이고 진동수 $M$ 이하인 삼각다항식이면 $f(t-\theta)=f(t)$ 이고 복원값 $r$ 도 $f(t)$ 이므로 바꾼 값이 정확하다. 그러면 방정식의 해는 정확한 계수다.
 
 ## 대각과 계수 1 의 합
 
@@ -92,7 +98,7 @@ $$
 
 ## 시불변성
 
-계수 $1/\theta$ 가 상수이므로 HiPPO-FouT 방정식은 HiPPO-LegT 방정식처럼 선형 시불변 시스템(linear time-invariant system)이다. 입력 $f$ 에서 계수 $c$ 로 가는 사상은 고정된 핵과의 [합성곱](convolution.md)이다.
+계수 $1/\theta$ 가 상수이므로 HiPPO-FouT 방정식은 HiPPO-LegT 방정식처럼 선형 시불변 시스템(linear time-invariant system)이다. 입력 $f$ 에서 계수 $c$ 로 가는 사상은 입력과 고정된 핵의 [합성곱](convolution.md)이다.
 
 # 활용
 

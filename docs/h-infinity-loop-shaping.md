@@ -2,14 +2,14 @@
 
 # 개요
 
-**H∞ 고리 모양 다듬기(H∞ loop shaping)** 는 개루프 이득의 모양을 손으로 정한 뒤, 그 모양에 모형 오차를 견디는 정도를 더하는 제어기를 H∞ 문제 하나로 구하는 설계 방법이다. 적분기 $G(s)=1/s$ 에 상수 이득 $k$ 를 붙이면 모든 $k\gt 0$ 에서 고리가 안정하므로, 안정성만으로는 $k$ 를 고를 수 없다. 이 방법은 장치를 분자와 분모의 두 안정한 인수로 쓰고 두 인수가 함께 틀려도 안정한 오차의 크기를 재어, 그 크기가 가장 큰 제어기를 Riccati 방정식 두 개로 구한다. $1/s$ 에서는 $k=1$ 이 그 제어기다.
+**H∞ 고리 모양 다듬기(H∞ loop shaping)** 는 개루프 이득의 모양을 손으로 정한 뒤, 그 모양에 모형 오차를 견디는 정도를 더하는 제어기를 H∞ 문제 하나로 구하는 설계 방법이다. 적분기 $G(s)=1/s$ 에 상수 이득 $k$ 로 되먹임하면 모든 $k\gt 0$ 에서 고리가 안정하므로, 안정성만으로는 $k$ 를 고를 수 없다. 이 방법은 장치를 분자와 분모의 두 안정한 인수로 쓰고 두 인수가 함께 틀려도 안정한 오차의 크기를 재어, 그 크기가 가장 큰 제어기를 Riccati 방정식 두 개로 구한다. $1/s$ 에서는 $k=1$ 이 그 제어기다.
 
 # 직관
 
-장치 $G(s)=1/s$ 와 제어기 $C=k$ 의 닫힌 고리 극은 $-k$ 다. [Youla 매개화](youla-parametrization.md)의 서로소 분해로 장치를 다음처럼 쓴다.
+장치 $G(s)=1/s$ 와 제어기 $C=k$ 의 닫힌 고리 극은 $-k$ 다. [Youla 매개화](youla-parametrization.md)의 서로소 분해로 장치를 $G=N/M$ 으로 쓰고, 두 인수를 다음처럼 둔다.
 
 $$
-G=\frac{N}{M},\qquad N(s)=\frac{1}{s+1},\qquad M(s)=\frac{s}{s+1}
+N(s)=\frac{1}{s+1},\quad M(s)=\frac{s}{s+1}
 $$
 
 이 분해는 모든 주파수에서 $\lvert N(i\omega)\rvert^2+\lvert M(i\omega)\rvert^2=1$ 을 만족한다. 실제 장치가 모형과 다르다는 것을 $N$ 과 $M$ 에 안정한 오차 $\Delta_N$, $\Delta_M$ 이 더해진 것으로 둔다. $\Delta_M=\delta/(s+1)$ 이면 실제 장치는 $1/(s+\delta)$ 이고, $\delta\lt 0$ 이면 모형에 없던 불안정한 극이 생긴다.
@@ -38,7 +38,7 @@ $$
 
 ## 서로소 인수 오차와 안정 여유
 
-$\Delta_N,\Delta_M\in\mathcal{RH}\_\infty$ 에 대해 장치 $G_\Delta=(N+\Delta_N)/(M+\Delta_M)$ 를 생각한다. 오차의 크기는 두 인수를 나란히 둔 행 벡터의 H∞ 노름이다.
+$\Delta_N,\Delta_M\in\mathcal R\mathcal H_\infty$ 에 대해 장치 $G_\Delta=(N+\Delta_N)/(M+\Delta_M)$ 를 생각한다. 오차의 크기는 두 인수를 나란히 둔 행 벡터의 H∞ 노름이다.
 
 $$
 \Vert\lbrack\Delta_N\quad \Delta_M\rbrack\Vert_\infty=\sup_\omega\sqrt{\lvert\Delta_N(i\omega)\rvert^2+\lvert\Delta_M(i\omega)\rvert^2}

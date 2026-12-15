@@ -10,17 +10,21 @@
 
 [선형 Attention](linear-attention.md)의 인과 판은 낱말 하나를 받을 때마다 상태에 $\phi(\mathbf k_i)\mathbf v_i^{\mathrm T}$ 를 더한다. 더하기만 하므로 처음 낱말과 방금 낱말이 상태에 같은 크기로 남는다. 오래된 원소의 몫을 줄이려면 더하기 전에 상태에 $1$ 보다 작은 수를 곱한다.
 
-상태가 수 하나인 경우를 본다. 입력 $x_0, x_1, x_2$ 를 받아 다음과 같이 상태 $h_k$ 를 고치고, 출력 $y_k$ 를 상태 그대로 둔다.
+상태가 수 하나인 경우를 본다. 입력 $x_0, x_1, x_2$ 를 받아 $h_{-1}=0$ 에서 시작해 다음과 같이 상태 $h_k$ 를 고치고, 출력은 $y_k=h_k$ 로 둔다.
 
-$$h_k=0.5\thinspace h_{k-1}+x_k,\qquad y_k=h_k,\qquad h_{-1}=0$$
+$$
+h_k=0.5\thinspace h_{k-1}+x_k
+$$
 
 입력이 $1, 0, 2$ 이면 상태는 $1$, $0.5\cdot 1+0=0.5$, $0.5\cdot 0.5+2=2.25$ 다. 출력 하나에 곱셈 한 번과 덧셈 한 번이 들고, 저장하는 값은 $h_{k-1}$ 하나다. 이것은 [IIR 필터](iir-filters.md)의 1 차 점화식과 같은 꼴이다.
 
 마지막 상태를 풀어 쓰면 다음과 같다.
 
-$$y_2=0.25\cdot x_0+0.5\cdot x_1+1\cdot x_2=0.25+0+2=2.25$$
+$$
+y_2=0.25\cdot x_0+0.5\cdot x_1+1\cdot x_2=0.25+0+2=2.25
+$$
 
-$y_2$ 는 입력을 거꾸로 놓고 수열 $K=(1,\thinspace 0.5,\thinspace 0.25)$ 를 곱해 더한 값이다. 모든 $k$ 에서 $y_k=\sum_{j\le k}K_{k-j}x_j$ 이므로 출력은 입력과 $K$ 의 이산 합성곱이다.
+$y_2$ 는 입력을 거꾸로 놓고 수열 $K=(1,\thinspace 0.5,\thinspace 0.25)$ 를 곱해 더한 값이다. 모든 $k$ 에서 $y_k$ 는 $K_{k-j}x_j$ 를 $j\le k$ 에 걸쳐 더한 값이므로, 출력은 입력과 $K$ 의 이산 합성곱이다.
 
 곱하는 수 $0.5$ 가 입력에 따라 바뀌지 않으므로 $K$ 는 입력을 보기 전에 정해진다. 그래서 학습할 때는 $K$ 를 먼저 만들고 [고속 Fourier 변환](fft.md)으로 서열 전체의 출력을 한꺼번에 계산하고, 낱말을 하나씩 생성할 때는 점화식으로 계산한다.
 
@@ -32,7 +36,9 @@ $0.5$ 대신 $0.9$ 를 곱하면 $K$ 가 천천히 줄어 먼 과거가 오래 �
 
 **연속 상태 공간 모형(continuous state space model)** 은 입력 신호 $x(t)\in\mathbb R$ 에서 출력 $y(t)\in\mathbb R$ 를 내는 다음 [상미분방정식](ordinary-differential-equations.md)이다.
 
-$$h'(t)=A\thinspace h(t)+B\thinspace x(t),\qquad y(t)=C\thinspace h(t)+D\thinspace x(t)$$
+$$
+h'(t)=A\thinspace h(t)+B\thinspace x(t),\quad y(t)=C\thinspace h(t)+D\thinspace x(t)
+$$
 
 $h(t)\in\mathbb C^N$ 이 상태이고, $A$ 는 $N\times N$ 행렬, $B$ 는 $N\times 1$ 행렬, $C$ 는 $1\times N$ 행렬, $D$ 는 수다. $N$ 을 상태 크기라 한다.
 
@@ -40,9 +46,15 @@ $h(t)\in\mathbb C^N$ 이 상태이고, $A$ 는 $N\times N$ 행렬, $B$ 는 $N\ti
 
 간격 $\Delta\gt 0$ 마다 입력을 받고 그 사이에서 입력이 일정하다고 두면, [행렬 지수](matrix-exponential.md)로 다음 점화식이 나온다. 이것을 **영차 유지 이산화(zero-order hold discretization)** 라 한다.
 
-$$h_k=\bar A\thinspace h_{k-1}+\bar B\thinspace x_k,\qquad y_k=C\thinspace h_k+D\thinspace x_k$$
+$$
+h_k=\bar A\thinspace h_{k-1}+\bar B\thinspace x_k,\quad y_k=C\thinspace h_k+D\thinspace x_k
+$$
 
-$$\bar A=e^{\Delta A},\qquad\bar B=A^{-1}\bigl(e^{\Delta A}-I\bigr)B$$
+여기서 $\bar A$ 와 $\bar B$ 는 다음과 같다.
+
+$$
+\bar A=e^{\Delta A},\quad\bar B=A^{-1}\bigl(e^{\Delta A}-I\bigr)B
+$$
 
 직관 절의 점화식은 $N=1$, $A=-\ln 2$, $B=2\ln 2$, $C=1$, $D=0$, $\Delta=1$ 에서 나온다. $\bar A=e^{-\ln 2}=0.5$ 이고 $\bar B=(0.5-1)\cdot 2\ln 2/(-\ln 2)=1$ 이다.
 
@@ -50,7 +62,9 @@ $$\bar A=e^{\Delta A},\qquad\bar B=A^{-1}\bigl(e^{\Delta A}-I\bigr)B$$
 
 다음 수열 $K=(K_0, K_1, \dots, K_{L-1})$ 을 이 모형의 **합성곱 핵(convolution kernel)** 이라 한다. $L$ 은 서열의 길이다.
 
-$$K_k=C\thinspace\bar A^{k}\thinspace\bar B$$
+$$
+K_k=C\thinspace\bar A^{k}\thinspace\bar B
+$$
 
 직관 절의 예에서 $K_k=0.5^k$ 이고 처음 세 항이 $1, 0.5, 0.25$ 다.
 
@@ -58,7 +72,7 @@ $$K_k=C\thinspace\bar A^{k}\thinspace\bar B$$
 
 **구조적 상태 공간 모형** 은 $A$ 를 계산하기 쉬운 꼴로 제한한 상태 공간 모형이다. Gu, Goel, Ré 의 S4 는 $A$ 를 대각 행렬과 계수 $1$ 행렬의 합으로 두었다[^1]. 이어진 S4D 는 $A=\mathrm{diag}(\lambda_1,\dots,\lambda_N)$ 인 대각 행렬로 두었고, 이때 상태의 성분마다 따로 $h_{k,n}=\bar a_n h_{k-1,n}+\bar b_n x_k$ 를 고친다. 여기서 $\bar a_n=e^{\Delta\lambda_n}$ 이다[^2].
 
-모형의 한 층은 입력 채널 $H$ 개에 서로 다른 $A, B, C, D, \Delta$ 를 가진 상태 공간 모형을 하나씩 따로 걸고, 그 출력에 채널을 섞는 선형 사상과 비선형 함수를 붙인 것이다. $A, B, C, D, \Delta$ 는 학습하는 매개변수다.
+모형의 한 층은 입력 채널 $H$ 개에 서로 다른 $A, B, C, D, \Delta$ 를 가진 상태 공간 모형을 하나씩 따로 걸고, 그 출력 뒤에 채널을 섞는 선형 사상과 비선형 함수를 둔 것이다. $A, B, C, D, \Delta$ 는 학습하는 매개변수다.
 
 # 성질
 
@@ -66,9 +80,17 @@ $$K_k=C\thinspace\bar A^{k}\thinspace\bar B$$
 
 $h_{-1}=0$ 이면 모든 $k$ 에서 다음이 성립한다.
 
-$$y_k=\sum_{j=0}^{k}K_{k-j}\thinspace x_j+D\thinspace x_k$$
+$$
+y_k=\sum_{j=0}^{k}K_{k-j}\thinspace x_j+D\thinspace x_k
+$$
 
-$h_k=\sum_{j\le k}\bar A^{k-j}\bar Bx_j$ 를 $k$ 에 대한 귀납법으로 보인다. $k$ 에서 성립하면 $h_{k+1}=\bar A h_k+\bar Bx_{k+1}=\sum_{j\le k+1}\bar A^{k+1-j}\bar Bx_j$ 다. 양변에 $C$ 를 곱하면 위 식이 나온다.
+먼저 다음 식을 $k$ 에 대한 귀납법으로 보인다.
+
+$$
+h_k=\sum_{j=0}^{k}\bar A^{k-j}\bar Bx_j
+$$
+
+$k$ 에서 성립하면 $h_{k+1}=\bar A h_k+\bar Bx_{k+1}$ 에 대입해 $k+1$ 에서도 같은 꼴이 나온다. 양변에 $C$ 를 곱하고 $D\thinspace x_k$ 를 더하면 처음 식이 나온다.
 
 ## 안정성
 
@@ -78,9 +100,11 @@ $A$ 가 대각이면 $\vert\bar a_n\vert=e^{\Delta\thinspace\mathrm{Re}\thinspac
 
 ## 대각 핵의 계산
 
-$A$ 가 대각이면 핵은 등비수열 $N$ 개의 일차결합이다.
+$A$ 가 대각이면 핵은 다음처럼 등비수열 $N$ 개의 일차결합이다.
 
-$$K_k=\sum_{n=1}^{N}c_n\thinspace\bar b_n\thinspace\bar a_n^{\thinspace k}$$
+$$
+K_k=\sum_{n=1}^{N}c_n\thinspace\bar b_n\thinspace\bar a_n^{\thinspace k}
+$$
 
 핵 전체를 만드는 데 $NL$ 에 비례하는 곱셈이 들고, 고속 Fourier 변환으로 합성곱을 계산하는 데 $L\log L$ 에 비례하는 곱셈이 든다. 점화식으로 계산해도 $NL$ 이지만 $k$ 를 차례로 거쳐야 하므로 병렬로 계산할 수 없다. 대각이 아닌 일반 $A$ 는 $\bar A^k$ 를 거듭 곱해야 해서 $N^2L$ 이 든다. S4 는 대각 더하기 계수 $1$ 꼴에서 핵의 [생성함수](generating-functions.md)를 Cauchy 핵의 계산으로 바꾸어 비용을 줄였다[^1].
 
@@ -88,7 +112,9 @@ $$K_k=\sum_{n=1}^{N}c_n\thinspace\bar b_n\thinspace\bar a_n^{\thinspace k}$$
 
 핵의 [z 변환](z-transform.md)은 다음 유리함수다. 마지막 등호는 $A$ 가 대각일 때다.
 
-$$\sum_{k\ge 0}K_kz^{-k}=C\bigl(I-\bar Az^{-1}\bigr)^{-1}\bar B=\sum_{n=1}^{N}\frac{c_n\bar b_n}{1-\bar a_nz^{-1}}$$
+$$
+\sum_{k\ge 0}K_kz^{-k}=C\bigl(I-\bar Az^{-1}\bigr)^{-1}\bar B=\sum_{n=1}^{N}\frac{c_n\bar b_n}{1-\bar a_nz^{-1}}
+$$
 
 극이 $\bar a_1,\dots,\bar a_N$ 이므로 상태 크기 $N$ 인 상태 공간 모형은 차수 $N$ 인 IIR 필터다. 안정성 절의 조건은 극이 모두 단위원 안에 있다는 조건이다.
 
@@ -98,11 +124,13 @@ Gu 와 Dao 의 Mamba 는 $\Delta$, $B$, $C$ 를 입력 $x_k$ 의 함수로 두�
 
 대신 갱신 $h\mapsto\bar a_kh+\bar b_kx_k$ 를 쌍 $(\bar a_k, \bar b_kx_k)$ 로 적으면 두 갱신의 합성은 다음 쌍이다.
 
-$$(a_2,\thinspace u_2)\circ(a_1,\thinspace u_1)=(a_2a_1,\thinspace a_2u_1+u_2)$$
+$$
+(a_2,\thinspace u_2)\circ(a_1,\thinspace u_1)=(a_2a_1,\thinspace a_2u_1+u_2)
+$$
 
 이 연산은 결합법칙을 만족하므로, 모든 $h_k$ 를 [병렬 접두 합](parallel-prefix-sum.md)과 같은 방법으로 깊이 $\log L$ 의 병렬 계산으로 구한다.
 
-## 선형 Attention 과의 관계
+## 선형 Attention 과 견주기
 
 분모를 뺀 인과 선형 Attention $S_i=S_{i-1}+\phi(\mathbf k_i)\mathbf v_i^{\mathrm T}$ 는 $\bar A=I$ 이고 입력 항이 키와 값에서 정해지는 선택적 상태 공간 모형이다. $\bar A=I$ 이면 $\vert\bar a_n\vert=1$ 이므로 오래된 낱말의 몫이 줄지 않는다. 상태 공간 모형은 $\vert\bar a_n\vert\lt 1$ 로 오래된 몫을 줄인다.
 
