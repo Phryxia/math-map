@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 203 / 335. 다음 문서는 204번 bent-functions.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 213 / 335. 다음 문서는 214번 sparse-cholesky-factorization.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -211,6 +211,16 @@
 | multifrontal-method | 한 줄 `$$` 블록을 여러 줄로, F_j/U_j 블록 분리, 인라인 합을 말로, "자리" 교정 |
 | hadamard-matrices | 정의, 부등식, Paley 블록 앞 도입, 인라인 `\frac14` 와 곱을 말로, `\_` 제거, 제목 "조합적 설계로 옮기기", "붙는다/자리" 교정 |
 | conference-matrices | `\_` 제거, 블록 앞 도입, 제목 "Hadamard 행렬로 두 배 늘리기", srg 매개변수를 문장으로, "붙인/와의" 교정 |
+| bent-functions | 블록 앞 도입과 뒤 "이다/이면" 제거, `\tfrac`·`\qquad` 제거, C(u) 블록 분리, 인라인 합을 말로, "자리" 를 "입력" 으로 |
+| apn-functions | `\_` 제거, 차분 정의 블록을 gathered 로, 전개식 블록 분리, 네 점 조건을 말로, 제목 "굽은 함수와 견주기" |
+| schur-inequality | 개요의 "답한다" 문장 정리, "와의" 교정, 제목 "Muirhead 부등식과 견주기" |
+| secondary-polytopes | `\_` 제거, 정의 블록의 `\text` 를 집합 기호로, 굵은 정리 머리 제거, 인라인 합과 적분, `\tfrac` 을 말로, "자리/와의" 교정 |
+| fiber-polytopes | `\_` 제거, 섬유 다면체 블록의 `\text` 를 단면 집합 기호로 |
+| assmus-mattson-theorem | `\_`·`\quad`·`\text` 제거, (C^⊥)_T 표기를 정의와 함께 바꿈, t-설계 매개변수를 말로, "자리" 를 "좌표" 로 |
+| perfect-graphs | 피동 "증명되었다/유도된다/특징지어진다" 를 능동으로, "붙이면/붙인" 교정 |
+| seymour-6-flow-theorem | `\_` 제거, 제목 둘을 "견주기" 로, "이어 붙일" 교정 |
+| shannon-switching-game | "붙이면" 교정, Lehman 정리 문장 정리, 피동 교정 |
+| network-simplex-method | "붙은" 교정, 수치 확인 |
 
 ## 남긴 문제
 
