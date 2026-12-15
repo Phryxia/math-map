@@ -22,12 +22,18 @@ $(1/2,1/2,0)$ 을 $(1/2,0,1/2)$ 로 바꾸면 사람 $3$ 만 더 받으므로 �
 
 ## 전가와 지배
 
-[Shapley 값](shapley-value.md) 문서의 협력 게임 $(N,v)$ 을 본다. $\sum_i x_i=v(N)$ 이고 모든 $i$ 에서 $x_i\ge v(\lbrace i\rbrace)$ 인 $x\in\mathbb R^n$ 을 전가(imputation)라 하고, 전가 전체를 $I(v)$ 로 쓴다.
+[Shapley 값](shapley-value.md) 문서의 협력 게임 $(N,v)$ 을 본다. 성분의 합이 $v(N)$ 이고 모든 $i$ 에서 $x_i\ge v(\lbrace i\rbrace)$ 인 $x\in\mathbb R^n$ 을 전가(imputation)라 하고, 전가 전체를 $I(v)$ 로 쓴다.
 
-전가 $x$ 가 전가 $y$ 를 연합 $S\ne\varnothing$ 을 통해 **지배한다(dominates)** 는 것은 다음 두 조건이 성립한다는 것이다.
+전가 $x$ 가 전가 $y$ 를 연합 $S\ne\varnothing$ 을 통해 **지배한다(dominates)** 는 것은 두 조건이 성립한다는 것이다. 첫째 조건은 모든 $i\in S$ 에서 다음이 성립하는 것이다.
 
 $$
-x_i\gt y_i\quad(i\in S),\qquad \sum_{i\in S}x_i\le v(S)
+x_i\gt y_i
+$$
+
+둘째 조건은 다음이다.
+
+$$
+\sum_{i\in S}x_i\le v(S)
 $$
 
 첫째 조건은 $S$ 의 모든 사람이 $y$ 보다 $x$ 에서 더 받는다는 것이고, 둘째 조건은 $S$ 가 혼자 힘으로 $x$ 의 몫을 만들 수 있다는 것이다. 어떤 $S$ 를 통해 지배하면 $x$ 가 $y$ 를 지배한다고 하고 $x\succ y$ 로 쓴다.
@@ -47,11 +53,17 @@ von Neumann 과 Morgenstern 은 이것을 게임의 해(solution)라 불렀다.
 
 # 성질
 
-## 핵과의 관계
+## 핵과 안정 집합
 
 정리. 핵은 모든 안정 집합에 포함된다. 핵이 안정 집합이면 그것이 유일한 안정 집합이다.
 
-증명의 요지. $x$ 가 핵에 속하고 $y\succ x$ 가 $S$ 를 통해 성립하면 $\sum_{S}y_i\gt\sum_{S}x_i\ge v(S)$ 가 되어 지배의 둘째 조건과 어긋난다. 그러므로 핵의 원소는 지배되지 않고, 외부 안정성에 따라 모든 안정 집합에 들어간다.
+증명의 요지. $x$ 가 핵에 속하고 $y\succ x$ 가 $S$ 를 통해 성립하면 다음이 되어 지배의 둘째 조건과 어긋난다.
+
+$$
+\sum_{i\in S}y_i\gt\sum_{i\in S}x_i\ge v(S)
+$$
+
+그러므로 핵의 원소는 지배되지 않고, 외부 안정성에 따라 모든 안정 집합에 들어간다.
 
 핵 $C$ 가 안정 집합이고 $V$ 가 다른 안정 집합이면 $C\subseteq V$ 이므로 $V$ 에 $C$ 밖의 원소 $y$ 가 있다. $C$ 의 외부 안정성으로 $y$ 를 지배하는 $x\in C\subseteq V$ 가 있어 $V$ 의 내부 안정성과 어긋난다.
 

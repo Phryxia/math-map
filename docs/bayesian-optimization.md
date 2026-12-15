@@ -24,7 +24,7 @@ $f$ 를 [Gauss 과정](gaussian-processes.md)으로 두고 두 측정값으로 �
 
 ## 사후 평균과 사후 표준편차
 
-$f$ 에 평균함수 $m$, 공분산핵 $k$ 인 Gauss 과정 사전분포를 둔다. 회차 $t$ 까지의 측정점을 $x_1,\dots,x_t$, 측정값 벡터를 $\mathbf y_t$, $K_t=(k(x_i,x_j))$, $\mathbf k_t(x)=(k(x,x_i))\_i$ 라 하면 $f(x)$ 의 사후분포는 다음 평균과 분산을 갖는 정규분포다.
+$f$ 에 평균함수 $m$, 공분산핵 $k$ 인 Gauss 과정 사전분포를 둔다. 회차 $t$ 까지의 측정점을 $x_1,\dots,x_t$, 측정값 벡터를 $\mathbf y_t$ 라 한다. $(i,j)$ 성분이 $k(x_i,x_j)$ 인 행렬을 $K_t$, $i$ 번째 성분이 $k(x,x_i)$ 인 벡터를 $\mathbf k_t(x)$ 라 하면 $f(x)$ 의 사후분포는 다음 평균과 분산을 갖는 정규분포다.
 
 $$
 \mu_t(x)=m(x)+\mathbf k_t(x)^\top(K_t+\sigma^2I)^{-1}(\mathbf y_t-\mathbf m_t)
@@ -34,7 +34,7 @@ $$
 \sigma_t^2(x)=k(x,x)-\mathbf k_t(x)^\top(K_t+\sigma^2I)^{-1}\mathbf k_t(x)
 $$
 
-$\mathbf m_t$ 는 측정점에서의 $m$ 값을 모은 벡터다. 직관 절의 $0.698$ 과 $0.025$ 가 $x=0.25$ 에서의 $\mu_2$ 와 $\sigma_2$ 다.
+$\mathbf m_t$ 는 측정점마다 $m$ 값을 모은 벡터다. 직관 절의 $0.698$ 과 $0.025$ 가 $x=0.25$ 에서 $\mu_2$ 와 $\sigma_2$ 의 값이다.
 
 ## 획득 함수와 Bayes 최적화
 
@@ -53,31 +53,37 @@ $\alpha_t$ 를 최대로 하는 것도 최적화 문제지만, $\alpha_t$ 는 �
 $z=(\mu_t(x)-f_t^{+})/\sigma_t(x)$ 라 하고 표준정규분포의 밀도와 분포함수를 $\varphi$, $\Phi$ 라 하면 다음이 성립한다.
 
 $$
-\mathrm{EI}\_t(x)=\bigl(\mu_t(x)-f_t^{+}\bigr)\Phi(z)+\sigma_t(x)\varphi(z)
+\mathrm{EI_t}(x)=\bigl(\mu_t(x)-f_t^{+}\bigr)\Phi(z)+\sigma_t(x)\varphi(z)
 $$
 
-$f(x)=\mu_t+\sigma_t Z$ 로 두고 $Z\gt -z$ 인 구간에서 $\sigma_t(Z+z)$ 를 적분하면 첫 항은 $\sigma_t z\Phi(z)$ 이고 둘째 항은 $\int_{-z}^\infty u\varphi(u)\thinspace du=\varphi(z)$ 에서 나온다. 첫 항은 평균이 높은 점을, 둘째 항은 표준편차가 큰 점을 키운다.
+$f(x)=\mu_t+\sigma_t Z$ 로 두고 $Z\gt -z$ 인 구간에서 $\sigma_t(Z+z)$ 를 적분하면 첫 항은 $\sigma_t z\Phi(z)$ 이고, 둘째 항은 다음 적분에서 나온다.
+
+$$
+\int_{-z}^\infty u\varphi(u)\thinspace du=\varphi(z)
+$$
+
+첫 항은 평균이 높은 점을, 둘째 항은 표준편차가 큰 점을 키운다.
 
 ## 정보 이득
 
-측정점 집합 $A$ 에서 본 값 $\mathbf y_A$ 가 $f$ 에 대해 주는 상호정보량은 $\tfrac12\log\det(I+\sigma^{-2}K_A)$ 다. 크기 $T$ 인 $A$ 에 대한 이 값의 최댓값을 **최대 정보 이득(maximum information gain)** $\gamma_T$ 라 한다. 선형 핵에서 $\gamma_T=O(d\log T)$ 이고, 제곱지수 핵에서 $\gamma_T=O((\log T)^{d+1})$ 이다.[^1]
+측정점 집합 $A$ 에서 본 값 $\mathbf y_A$ 가 $f$ 에 대해 주는 상호정보량은 $(1/2)\log\det(I+\sigma^{-2}K_A)$ 다. 크기 $T$ 인 $A$ 에 대한 이 값의 최댓값을 **최대 정보 이득(maximum information gain)** $\gamma_T$ 라 한다. 선형 핵에서 $\gamma_T=O(d\log T)$ 이고, 제곱지수 핵에서 $\gamma_T=O((\log T)^{d+1})$ 이다.[^1]
 
 ## GP-UCB 의 후회 한계
 
-> **정리(Srinivas–Krause–Kakade–Seeger).** $D$ 가 유한하고 $f$ 가 사전분포에서 뽑혔으며 $\beta_t=2\log(\lvert D\rvert t^2\pi^2/(6\delta))$ 이면, 확률 $1-\delta$ 이상으로 모든 $T$ 에서 다음이 성립한다.[^1]
+정리(Srinivas–Krause–Kakade–Seeger). $D$ 가 유한하고 $f$ 가 사전분포에서 뽑혔으며 $\beta_t=2\log(\lvert D\rvert t^2\pi^2/(6\delta))$ 이면, 확률 $1-\delta$ 이상으로 모든 $T$ 에서 다음이 성립한다.[^1]
 
 $$
 \sum_{t=1}^T\bigl(f(x^\ast)-f(x_t)\bigr)\le\sqrt{\frac{8}{\log(1+\sigma^{-2})}\thinspace T\beta_T\gamma_T}
 $$
 
-회차 $t$ 의 후회는 신뢰상한끼리 비교해 $2\beta_t^{1/2}\sigma_{t-1}(x_t)$ 이하이고, $\sum_t\sigma_{t-1}^2(x_t)$ 가 정보 이득의 상수배 이하라는 것을 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)에 넣으면 위 식이다. 제곱지수 핵에서는 우변이 $\log$ 인수를 빼고 $\sqrt T$ 규모이므로 평균 후회가 $0$ 으로 가고, 지금까지 잰 점 가운데 가장 좋은 값이 최댓값으로 수렴한다. 선형 핵이면 이 분석은 [문맥 밴딧](contextual-bandits.md)의 신뢰 타원체 분석과 같다.
+회차 $t$ 의 후회는 신뢰상한끼리 비교해 $2\beta_t^{1/2}\sigma_{t-1}(x_t)$ 이하이고, $\sigma_{t-1}^2(x_t)$ 를 $t$ 에 대해 더한 값이 정보 이득의 상수배 이하라는 것을 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)에 넣으면 위 식이다. 제곱지수 핵에서는 우변이 $\log$ 인수를 빼고 $\sqrt T$ 규모이므로 평균 후회가 $0$ 으로 가고, 지금까지 잰 점 가운데 가장 좋은 값이 최댓값으로 수렴한다. 선형 핵이면 이 분석은 [문맥 밴딧](contextual-bandits.md)의 신뢰 타원체 분석과 같다.
 
 # 활용
 
-- **하이퍼파라미터 조정.** 학습률, 정규화 상수, 층의 수처럼 학습을 한 번 끝내야 성적이 나오는 설정을 고른다. Matérn 핵과 기대 개선량을 쓴 절차가 격자 탐색이나 무작위 탐색보다 적은 학습 횟수로 같은 성적에 닿았다.[^2]
-- **실험 설계.** 재료 조성, 반응 온도, 약 조합처럼 한 번의 실험이 비싼 자리에서 다음 실험 조건을 고른다.
-- **제어기 조정.** 로봇이나 공정 제어기의 이득을 실제 장치에서 돌려 보고 성능을 재야 할 때, 장치를 돌리는 횟수를 줄인다.
-- **[최선 팔 식별](best-arm-identification.md)과의 관계.** 하이퍼파라미터 조정처럼 마지막에 고른 점의 값만 중요하면 목표는 누적 후회가 아니라 단순 후회이고, 획득 함수도 그에 맞춰 고른다.
+- 하이퍼파라미터 조정. 학습률, 정규화 상수, 층의 수처럼 학습을 한 번 끝내야 성적이 나오는 설정을 고른다. Matérn 핵과 기대 개선량을 쓴 절차가 격자 탐색이나 무작위 탐색보다 적은 학습 횟수로 같은 성적에 도달했다.[^2]
+- 실험 설계. 재료 조성, 반응 온도, 약 조합처럼 한 번의 실험이 비싼 상황에서 다음 실험 조건을 고른다.
+- 제어기 조정. 로봇이나 공정 제어기의 이득을 실제 장치에서 돌려 보고 성능을 재야 할 때, 장치를 돌리는 횟수를 줄인다.
+- [최선 팔 식별](best-arm-identification.md)과 견주기. 하이퍼파라미터 조정처럼 마지막에 고른 점의 값만 중요하면 목표는 누적 후회가 아니라 단순 후회이고, 획득 함수도 그에 맞춰 고른다.
 
 [^1]: N. Srinivas, A. Krause, S. M. Kakade, M. Seeger, "Gaussian process optimization in the bandit setting: no regret and experimental design", Proceedings of the 27th International Conference on Machine Learning (2010), 1015–1022.
 

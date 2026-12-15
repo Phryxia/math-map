@@ -10,7 +10,7 @@ Dehn 불변량은 정육면체에서 $0$ 이고 정사면체에서 $0$ 이 아�
 
 다각형 두 개의 넓이가 같으면 한쪽을 잘라 붙여 다른 쪽을 만들 수 있다는 것이 [Wallace–Bolyai–Gerwien 정리](wallace-bolyai-gerwien.md)다. 그래서 평면에서는 넓이 하나가 잘라 붙이기의 유일한 장애다.
 
-공간에서 정육면체를 잘라 붙여 정사면체를 만들려 한다고 하자. 조각을 붙이면 조각들의 모서리가 맞닿고, 맞닿은 자리의 이면각이 다시 모인다. 다면체 안쪽의 모서리에서는 각이 모여 $2\pi$ 가 되고, 겉면 위의 모서리에서는 $\pi$ 가 된다.
+공간에서 정육면체를 잘라 붙여 정사면체를 만들려 한다고 하자. 조각을 붙이면 조각들의 모서리가 맞닿고, 맞닿은 곳의 이면각이 다시 모인다. 다면체 안쪽의 모서리에서는 각이 모여 $2\pi$ 가 되고, 겉면 위의 모서리에서는 $\pi$ 가 된다.
 
 $\pi$ 의 유리수배인 각은 이렇게 모으고 나누는 과정에서 생기고 사라질 수 있다. 정육면체의 이면각 $\pi/2$ 는 $\pi$ 의 유리수배이고, 정사면체의 이면각 $\arccos(1/3)$ 은 그렇지 않다. 각을 $\pi$ 의 유리수배를 무시하고 세면 정사면체의 모서리는 잘라 붙여도 지워지지 않는 양을 남긴다.
 
@@ -47,7 +47,7 @@ $\theta=(p/q)\pi$ 이면 $x\otimes\theta=(x/q)\otimes p\pi=0$ 이다. 역은 $\m
 증명의 요지. $\theta=\arccos(1/3)$ 에서 덧셈정리로 다음 점화식이 나온다.
 
 $$
-\cos((n+1)\theta)=\tfrac23\cos(n\theta)-\cos((n-1)\theta)
+\cos((n+1)\theta)=\frac{2}{3}\cos(n\theta)-\cos((n-1)\theta)
 $$
 
 귀납으로 $\cos(n\theta)=a_n/3^n$ 이고 $a_n$ 은 $3$ 의 배수가 아닌 정수다. $n\theta$ 가 $\pi$ 의 정수배이면 $\cos(n\theta)=\pm1$ 이어야 하는데 $n\ge1$ 에서 $a_n/3^n$ 은 정수가 아니다.
@@ -72,7 +72,7 @@ $$
 
 # 활용
 
-- 부피의 정의. 평면에서는 넓이를 잘라 붙여 직사각형으로 옮겨 정의할 수 있다. 공간에서는 Dehn 정리 때문에 각뿔의 부피 공식 $V=\frac13 Sh$ 를 잘라 붙이기만으로 얻을 수 없고, 극한을 쓰는 [Riemann 적분](riemann-integral.md)이나 [Cavalieri 원리](cavalieri-principle.md)가 필요하다.
+- 부피의 정의. 평면에서는 넓이를 잘라 붙여 직사각형으로 옮겨 정의할 수 있다. 공간에서는 Dehn 정리 때문에 각뿔의 부피 공식 $V=Sh/3$ 을 잘라 붙이기만으로 얻을 수 없고, 극한을 쓰는 [Riemann 적분](riemann-integral.md)이나 [Cavalieri 원리](cavalieri-principle.md)가 필요하다.
 - 공간 채우기. 합동인 복사본으로 공간을 빈틈없이 채우는 다면체는 Dehn 불변량이 $0$ 이다. 정육면체는 공간을 채우고, 정사면체는 채우지 못한다.
 
 [^1]: M. Aigner, G. M. Ziegler, *Proofs from THE BOOK*, 6th ed., Springer, 2018, "Hilbert's third problem: decomposing polyhedra" 장.

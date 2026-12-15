@@ -1,6 +1,6 @@
 # 진행 04-optimization-ml
 
-상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 234/275. 다음 문서는 235번 counterfactual-regret-minimization.
+상태: 진행 중(12-12 14:12 속도 제한으로 멈췄다가, 03 묶음을 끝낸 뒤 코디네이터 신호마다 10개씩 이어간다). 끝낸 문서 244/275. 다음 문서는 245번 optimal-transport.
 순서: `node dev/graph.mjs topo` 순서(묶음 문서만).
 
 ## 끝낸 문서
@@ -169,5 +169,15 @@
 | colonel-blotto-game | 점검만, 고칠 것 없음, 3/2 와 2/3 재확인 |
 | multicalibration | "자리" 교체, 집합 기호를 말로, 이중 조사 제거, Φ 감소 0.04 재확인 |
 | regret-matching | 밑줄 이스케이프 제거, 정상분포 식을 블록으로, 이중 조사 제목 교체, 가위바위보 누적 후회 재확인 |
+| counterfactual-regret-minimization | text 와 tfrac 블록을 둘로, 밑줄 이스케이프 제거, "자리" 를 상황으로, 반사실적 값과 균형 1/3, 2/3 재확인 |
+| stochastic-games | tfrac 과 text 제거, 행렬 성분 정의를 블록 앞 문장으로, 노름 밑줄 이스케이프 제거, 값 부등식을 블록으로, 이중 조사와 "자리" 교체, 1/2, 5/8, 21/32, 2/3 재확인 |
+| von-neumann-morgenstern-stable-sets | 지배 조건 qquad 를 두 블록으로, 인라인 합을 말과 블록으로, 이중 조사 제목 교체, V_c 지배 논증 재확인 |
+| vovk-azoury-warmuth | 예측 규칙 qquad 를 세 블록으로, 이중 조사 제목 두 곳 교체, 인라인 합을 말로, w=1/102 와 손실 2.21 재확인 |
+| wallace-bolyai-gerwien | "자리" 교체, 이중 조사 교체, 반 바퀴 회전과 평행사변형 논증 재확인 |
+| dehn-invariant | "자리" 교체, tfrac 과 인라인 frac 제거, 점화식과 3 의 배수 논증 재확인 |
+| walrasian-equilibrium | 밑줄 이스케이프 제거, 인라인 합을 말과 블록으로, tfrac 제거, 이중 조사 제목 교체, 수요와 균형 (3,2) 재확인 |
+| debreu-scarf-theorem | 밑줄 이스케이프 전부 제거, qquad 두 곳을 블록과 문장으로, 집합 기호와 인라인 합을 말과 블록으로, 계약곡선과 효용 0.437, 0.454 재확인 |
+| war-of-attrition | 점검만, 고칠 것 없음, 평균 V/(2c) 와 기대 수입 1/3 재확인 |
+| bayesian-optimization | 밑줄 이스케이프 제거, 행렬과 벡터 정의를 말로, 인라인 적분을 블록으로, tfrac 과 굵은 활용 표지 제거, 이중 조사와 "자리", "닿았다" 교체, 사후 평균과 표준편차 node 로 재확인 |
 
 ## 남긴 문제(아이겐이 정할 것, 확인하지 못한 것)
