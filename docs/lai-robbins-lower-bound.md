@@ -32,16 +32,16 @@ $$
 
 ## 하한
 
-> **정리(Lai–Robbins, Burnetas–Katehakis).** $\mathcal E$ 위에서 일관된 규칙과 $\nu\in\mathcal E^K$ 의 최선이 아닌 팔 $i$ 에 대해 다음이 성립한다.[^1][^2]
+정리(Lai–Robbins, Burnetas–Katehakis). $\mathcal E$ 위에서 일관된 규칙과 $\nu\in\mathcal E^K$ 의 최선이 아닌 팔 $i$ 에 대해 다음이 성립한다.[^1][^2]
 
 $$
-\liminf\_{T\to\infty}\frac{\mathbb E\lbrack N_i(T)\rbrack}{\log T}\ge\frac{1}{K_{\inf}(\nu_i,\mu^\ast)}
+\liminf_{T\to\infty}\frac{\mathbb E\lbrack N_i(T)\rbrack}{\log T}\ge\frac{1}{K_{\inf}(\nu_i,\mu^\ast)}
 $$
 
 후회는 손해폭 $\Delta_i$ 와 고른 횟수의 곱의 합이므로 다음이 따른다.
 
 $$
-\liminf\_{T\to\infty}\frac{R_T(\nu)}{\log T}\ge\sum_{i:\Delta_i\gt 0}\frac{\Delta_i}{K_{\inf}(\nu_i,\mu^\ast)}
+\liminf_{T\to\infty}\frac{R_T(\nu)}{\log T}\ge\sum_{i:\Delta_i\gt 0}\frac{\Delta_i}{K_{\inf}(\nu_i,\mu^\ast)}
 $$
 
 Lai 와 Robbins 는 한 매개변수 분포족에서, Burnetas 와 Katehakis 는 $K_{\inf}$ 를 쓴 일반 분포족에서 증명했다.
@@ -54,7 +54,13 @@ $$
 \mathrm{KL}(P_\nu\Vert P_{\nu'})=\mathbb E_\nu\lbrack N_i(T)\rbrack\thinspace\mathrm{KL}(\nu_i\Vert\lambda_i)
 $$
 
-사건 $A=\lbrace N_i(T)\gt T/2\rbrace$ 에 [Bretagnolle–Huber 부등식](bretagnolle-huber-inequality.md)을 쓰면 $P_\nu(A)+P_{\nu'}(A^c)\ge\tfrac12 e^{-\mathrm{KL}(P_\nu\Vert P_{\nu'})}$ 이다. $\nu$ 에서는 팔 $i$ 를 $T/2$ 번 넘게 고르면 후회가 $\Delta_iT/2$ 이상이고, $\nu'$ 에서는 팔 $i$ 를 $T/2$ 번 이하로 고르면 후회가 $\varepsilon T/2$ 이상이다. 일관성으로 두 확률이 모두 $o(T^{a-1})$ 이므로, 로그를 취해 정리하면 다음이 나온다.
+팔 $i$ 를 $T/2$ 번 넘게 고르는 사건을 $A$ 라 하자. $A$ 에 [Bretagnolle–Huber 부등식](bretagnolle-huber-inequality.md)을 쓰면 다음이 성립한다.
+
+$$
+P_\nu(A)+P_{\nu'}(A^c)\ge\frac12 e^{-\mathrm{KL}(P_\nu\Vert P_{\nu'})}
+$$
+
+$\nu$ 에서는 팔 $i$ 를 $T/2$ 번 넘게 고르면 후회가 $\Delta_iT/2$ 이상이고, $\nu'$ 에서는 팔 $i$ 를 $T/2$ 번 이하로 고르면 후회가 $\varepsilon T/2$ 이상이다. 일관성으로 두 확률이 모두 $o(T^{a-1})$ 이므로, 로그를 취해 정리하면 다음이 나온다.
 
 $$
 \mathbb E_\nu\lbrack N_i(T)\rbrack\thinspace\mathrm{KL}(\nu_i\Vert\lambda_i)\ge(1-a)\log T-O(1)
@@ -72,9 +78,9 @@ $a\to 0$ 으로 보내고 $\lambda_i$ 에 대해 하한을 취하면 정리가 �
 
 # 활용
 
-- **규칙의 평가.** 새 밴딧 규칙의 후회 상한을 $\sum_i\Delta_i/K_{\inf}$ 와 견주어 계수까지 맞는지를 본다. [KL-UCB](kl-ucb.md)의 지표가 KL 발산으로 정의된 것은 이 계수를 맞추려는 것이다.
-- **[최선 팔 식별](best-arm-identification.md).** 같은 측도 바꾸기 논증을 멈춤 시각에 쓰면 고정 신뢰도 문제의 표본 수 하한 $T^\ast(\mu)\log(1/(2.4\delta))$ 가 나온다.
-- **강화학습의 하한.** [Markov 결정 과정](markov-decision-process.md)에서 상태–행동 쌍마다 전이분포를 바꾼 문제를 두고 같은 논증을 쓰면 후회가 $\log T$ 규모 이상이라는 하한과 그 계수가 나온다.
+- 규칙의 평가. 새 밴딧 규칙의 후회 상한을 팔마다 $\Delta_i/K_{\inf}$ 를 더한 값과 견주어 계수까지 맞는지를 본다. [KL-UCB](kl-ucb.md)의 지표가 KL 발산으로 정의된 것은 이 계수를 맞추려는 것이다.
+- [최선 팔 식별](best-arm-identification.md). 같은 측도 바꾸기 논증을 멈춤 시각에 쓰면 고정 신뢰도 문제의 표본 수 하한 $T^\ast(\mu)\log(1/(2.4\delta))$ 가 나온다.
+- 강화학습의 하한. [Markov 결정 과정](markov-decision-process.md)에서 상태–행동 쌍마다 전이분포를 바꾼 문제를 두고 같은 논증을 쓰면 후회가 $\log T$ 규모 이상이라는 하한과 그 계수가 나온다.
 
 [^1]: T. L. Lai, H. Robbins, "Asymptotically efficient adaptive allocation rules", Advances in Applied Mathematics 6 (1985), 4–22.
 

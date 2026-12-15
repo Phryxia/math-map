@@ -4,19 +4,19 @@
 
 **반이산 최적 수송(semi-discrete optimal transport)** 은 평면에 고르게 퍼진 양을 유한 개의 점으로, 점마다 정해진 몫만큼 옮기는 비용이 가장 작은 방법을 찾는 문제다. 정사각형 마을에 빵집이 고르게 퍼져 있고 창고 두 곳이 밀가루를 70% 와 30% 씩 대야 하면, 빵집마다 어느 창고에서 받을지 정해야 한다.
 
-각 빵집을 가까운 창고에 붙이면 몫이 맞지 않는다. 창고마다 가중치를 두어 구역의 경계를 옮기면 몫이 맞고, 그 가중치는 오목함수의 최댓값을 [Newton 법](newton-method.md)으로 찾아 계산된다.
+각 빵집이 가까운 창고에서 받게 하면 몫이 맞지 않는다. 창고마다 가중치를 두어 구역의 경계를 옮기면 몫이 맞고, 그 가중치는 오목함수의 최댓값을 [Newton 법](newton-method.md)으로 찾아 계산된다.
 
 # 직관
 
 마을은 정사각형 $\lbrack 0,1\rbrack^2$ 이고 빵집은 고르게 퍼져 있다. 창고 $A$ 는 $(0.25,0.5)$ 에, $B$ 는 $(0.75,0.5)$ 에 있고, $A$ 가 전체의 $0.7$, $B$ 가 $0.3$ 을 댄다. 빵집에서 창고까지 거리의 제곱을 운송비로 보고 전체 운송비를 가장 작게 하려 한다.
 
-빵집마다 더 가까운 창고에 붙이면 경계는 수직이등분선 $x_1=0.5$ 이고 두 창고가 $0.5$ 씩 맡는다. $B$ 가 $0.2$ 만큼 더 맡아 몫을 넘었으니, 경계를 $B$ 쪽으로 $x_1=0.7$ 까지 옮긴다.
+빵집마다 더 가까운 창고에서 받게 하면 경계는 수직이등분선 $x_1=0.5$ 이고 두 창고가 $0.5$ 씩 맡는다. $B$ 가 $0.2$ 만큼 더 맡아 몫을 넘었으니, 경계를 $B$ 쪽으로 $x_1=0.7$ 까지 옮긴다.
 
-$x_1=0.7$ 위의 빵집은 $A$ 까지 거리의 제곱이 $B$ 까지보다 $(0.45^2-0.05^2)=0.2$ 만큼 크다. 그래서 $A$ 까지 거리의 제곱에서 $0.2$ 를 빼고 $B$ 까지 거리의 제곱과 비교해 더 작은 쪽에 붙이면 경계가 정확히 $x_1=0.7$ 이다. 창고에 붙인 수 $0.2$ 와 $0$ 이 [멱 도형](power-diagrams.md)의 가중치이고, 경계는 멱 도형의 직선 경계다.
+$x_1=0.7$ 위의 빵집은 $A$ 까지 거리의 제곱이 $B$ 까지보다 $(0.45^2-0.05^2)=0.2$ 만큼 크다. 그래서 $A$ 까지 거리의 제곱에서 $0.2$ 를 빼고 $B$ 까지 거리의 제곱과 비교해 더 작은 쪽 창고에서 받게 하면 경계가 정확히 $x_1=0.7$ 이다. 두 창고에 매긴 수 $0.2$ 와 $0$ 이 [멱 도형](power-diagrams.md)의 가중치이고, 경계는 멱 도형의 직선 경계다.
 
 ![정사각형 [0,1]² 을 x=0.5 의 점선과 x=0.7 의 실선이 세로로 가른다. 점 A=(0.25,0.5) 와 B=(0.75,0.5) 가 찍혀 있고, 실선의 왼쪽은 넓이 0.7, 오른쪽은 넓이 0.3 이다](figures/semi-discrete-optimal-transport-square.svg)
 
-그림의 점선은 가까운 창고에 붙인 경계이고, 실선은 몫을 맞춘 경계다. 실선 왼쪽의 빵집이 $A$ 에서, 오른쪽의 빵집이 $B$ 에서 받는다.
+그림의 점선은 가까운 창고로 나눈 경계이고, 실선은 몫을 맞춘 경계다. 실선 왼쪽의 빵집이 $A$ 에서, 오른쪽의 빵집이 $B$ 에서 받는다.
 
 # 정의
 
@@ -28,7 +28,7 @@ $$
 C(T)=\int_\Omega\lvert x-T(x)\rvert^2\rho(x)\thinspace dx .
 $$
 
-[최적 수송](optimal-transport.md)의 Monge 문제에서 출발 분포가 밀도 $\rho$ 이고 도착 분포가 점 질량들 $\sum_i\lambda_i\delta_{p_i}$ 인 경우다. 직관 절에서 $d=2$, $\rho=1$, $n=2$, $\lambda=(0.7,0.3)$ 이다.
+[최적 수송](optimal-transport.md)의 Monge 문제에서 출발 분포가 밀도 $\rho$ 이고 도착 분포가 각 점 $p_i$ 에 질량 $\lambda_i$ 를 둔 이산 분포인 경우다. 직관 절에서 $d=2$, $\rho=1$, $n=2$, $\lambda=(0.7,0.3)$ 이다.
 
 ## 가중치와 멱 영역
 
@@ -46,7 +46,7 @@ $$
 \lvert x-T(x)\rvert^2-w(T(x))\le\lvert x-S(x)\rvert^2-w(S(x)).
 $$
 
-이것을 $\rho$ 로 적분하면 두 사상의 가중치 항은 모두 $\sum_i\lambda_iw_i$ 로 같아 지워지고, $C(T)\le C(S)$ 가 남는다. 직관 절에서 $C(T)=0.0939+0.0303\approx 0.1242$ 다.
+이것을 $\rho$ 로 적분하면 두 사상 모두 가중치 항이 $\lambda_iw_i$ 를 모든 $i$ 에 대해 더한 값으로 같아 지워지고, $C(T)\le C(S)$ 가 남는다. 직관 절에서 $C(T)=0.0939+0.0303\approx 0.1242$ 다.
 
 ## 쌍대 함수
 
@@ -73,7 +73,13 @@ $u$ 는 조각마다 일차인 볼록함수이고, $P_i(w)$ 에서 $i$ 번째 �
 $\rho$ 가 연속이고 모든 멱 영역의 질량이 양수이면 $G$ 는 미분 가능하고, $i\ne j$ 에 대해 다음이 성립한다.[^2]
 
 $$
-\frac{\partial G_i}{\partial w_j}=-\frac{1}{2\lvert p_i-p_j\rvert}\int_{P_i\cap P_j\cap\Omega}\rho\thinspace d\sigma ,\qquad \frac{\partial G_i}{\partial w_i}=-\sum_{j\ne i}\frac{\partial G_i}{\partial w_j}.
+\frac{\partial G_i}{\partial w_j}=-\frac{1}{2\lvert p_i-p_j\rvert}\int_{P_i\cap P_j\cap\Omega}\rho\thinspace d\sigma
+$$
+
+대각 성분은 다음과 같다.
+
+$$
+\frac{\partial G_i}{\partial w_i}=-\sum_{j\ne i}\frac{\partial G_i}{\partial w_j}
 $$
 
 $w_j$ 를 $\varepsilon$ 만큼 올리면 $P_i$ 와 $P_j$ 의 경계가 $p_i$ 쪽으로 $\varepsilon/(2\lvert p_i-p_j\rvert)$ 만큼 옮겨 가서, 경계에 놓인 질량에 그 폭을 곱한 만큼 $P_i$ 가 줄어든다. 직관 절에서 경계의 길이는 $1$, $\lvert p_1-p_2\rvert=0.5$ 이므로 $\partial G_1/\partial w_2=-1$ 이다.
@@ -91,7 +97,7 @@ $w_j$ 를 $\varepsilon$ 만큼 올리면 $P_i$ 와 $P_j$ 의 경계가 $p_i$ 쪽
 # 활용
 
 - 점의 배치. 점 $p_i$ 도 움직일 수 있으면, 운송비는 각 $p_i$ 를 자기 멱 영역의 무게중심으로 옮길 때 줄어든다. 몫이 $1/n$ 로 같은 점 배치를 이 반복으로 만들면 고르게 흩어진 표본점이 되고, 영상의 점묘와 표본 추출에 쓴다.[^3] 몫 조건 없이 같은 반복을 하면 [무게중심 Voronoi 분할](centroidal-voronoi-tessellations.md)이다.
-- 우주론의 초기 밀도 복원. 현재 은하들의 위치를 점 $p_i$ 로, 초기 우주의 고른 밀도를 $\rho$ 로 두고 최적 사상을 구해 각 은하가 처음에 있던 자리를 정한다.[^4]
+- 우주론의 초기 밀도 복원. 현재 은하들의 위치를 점 $p_i$ 로, 초기 우주의 고른 밀도를 $\rho$ 로 두고 최적 사상을 구해 각 은하가 처음에 있던 위치를 정한다.[^4]
 
 [^1]: F. Aurenhammer, F. Hoffmann, B. Aronov, "Minkowski-type theorems and least-squares clustering", *Algorithmica* **20** (1998), 61–76.
 [^2]: J. Kitagawa, Q. Mérigot, B. Thibert, "Convergence of a Newton algorithm for semi-discrete optimal transport", *Journal of the European Mathematical Society* **21** (2019), 2603–2651.

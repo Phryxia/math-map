@@ -12,25 +12,25 @@ $$
 \partial_tp_t+\nabla\cdot(p_tv_t)=0
 $$
 
-목표 속도장 $u_t(x)$ 는 데이터 분포 전체에 대한 기댓값이라 이 식만으로는 계산되지 않는다. 데이터 점 $x_1$ 과 잡음 $x_0$ 을 조건으로 걸고 그 사이를 직선으로 잡으면
+목표 속도장 $u_t(x)$ 는 데이터 분포 전체에 대한 기댓값이라 이 식만으로는 계산되지 않는다. 데이터 점 $x_1$ 과 $p_0$ 에서 뽑은 잡음 $x_0$ 을 조건으로 걸고 그 사이를 다음 직선으로 잡는다.
 
 $$
-x_t=(1-t)x_0+tx_1,\qquad x_0\sim p_0
+x_t=(1-t)x_0+tx_1
 $$
 
-이고 조건부 속도가 $u_t(x\mid x_0,x_1)=x_1-x_0$ 으로 상수다. 1 차원에서 잡음 $x_0=-1$ 과 데이터 점 $x_1=3$ 을 짝지으면 $t=1/2$ 에서 위치는 $x_t=1$, 속도는 $4$ 다. 계산할 수 없던 목표가 두 점의 차이가 된다. 주변 속도장은 그 기댓값 $u_t(x)=\mathbb E\lbrack x_1-x_0\mid x_t=x\rbrack$ 이고, 조건부 목표에 대한 제곱오차와 주변 목표에 대한 제곱오차가 $\theta$ 에 대해 같은 기울기를 준다.
+그러면 조건부 속도가 $u_t(x\mid x_0,x_1)=x_1-x_0$ 으로 상수다. 1 차원에서 잡음 $x_0=-1$ 과 데이터 점 $x_1=3$ 을 짝지으면 $t=1/2$ 에서 위치는 $x_t=1$, 속도는 $4$ 다. 계산할 수 없던 목표가 두 점의 차이가 된다. 주변 속도장은 그 기댓값 $u_t(x)=\mathbb E\lbrack x_1-x_0\mid x_t=x\rbrack$ 이고, 조건부 목표에 대한 제곱오차와 주변 목표에 대한 제곱오차가 $\theta$ 에 대해 같은 기울기를 준다.
 
 # 정의
 
 ## 확률경로와 속도장
 
-$p_0$ 를 사전분포, $p_1$ 을 데이터 분포라 한다. **확률경로(probability path)** 는 $p_0$ 에서 $p_1$ 로 가는 분포의 족 $(p_t)\_{t\in\lbrack 0,1\rbrack}$ 이다. 속도장(velocity field) $u_t$ 가 확률경로를 **생성한다(generate)** 는 것은 [상미분방정식](ordinary-differential-equations.md)
+$p_0$ 를 사전분포, $p_1$ 을 데이터 분포라 한다. **확률경로(probability path)** 는 $0\le t\le1$ 에서 정의되어 $p_0$ 에서 $p_1$ 로 가는 분포의 족 $p_t$ 다. 속도장(velocity field) $u_t$ 가 확률경로를 **생성한다(generate)** 는 것은 초기값 $x(0)$ 을 $p_0$ 에서 뽑을 때 다음 [상미분방정식](ordinary-differential-equations.md)의 해가 모든 $t$ 에서 $x(t)\sim p_t$ 를 만족한다는 것이다.
 
 $$
-\frac{dx}{dt}=u_t(x),\qquad x(0)\sim p_0
+\frac{dx}{dt}=u_t(x)
 $$
 
-의 해가 모든 $t$ 에서 $x(t)\sim p_t$ 를 만족한다는 것이다. 이때 $(p_t,u_t)$ 는 연속방정식을 만족하고, 특히 $x(1)\sim p_1$ 이다.
+이때 $(p_t,u_t)$ 는 연속방정식을 만족하고, 특히 $x(1)\sim p_1$ 이다.
 
 ## 흐름 정합과 조건부 흐름 정합
 
@@ -40,7 +40,7 @@ $$
 \mathcal L_{\mathrm{FM}}(\theta)=\mathbb E_{t\sim U[0,1],\thinspace x\sim p_t}\big\Vert v_\theta(x,t)-u_t(x)\big\Vert^2
 $$
 
-는 $u_t$ 를 모르므로 계산할 수 없다. 결합 $\pi(x_0,x_1)$ 과 조건부 경로를 고른 다음 목적함수가 **조건부 흐름 정합(conditional flow matching, CFM)** 의 손실이다.
+이 손실은 $u_t$ 를 모르므로 계산할 수 없다. 결합 $\pi(x_0,x_1)$ 과 조건부 경로를 고른 다음 목적함수가 **조건부 흐름 정합(conditional flow matching, CFM)** 의 손실이다.
 
 $$
 \mathcal L_{\mathrm{CFM}}(\theta)=\mathbb E_{t,\thinspace(x_0,x_1)\sim\pi,\thinspace x_t}\big\Vert v_\theta(x_t,t)-u_t(x_t\mid x_0,x_1)\big\Vert^2
@@ -50,13 +50,19 @@ $$
 
 ## 스케줄과 결합
 
-일반적인 Gauss 경로는 두 함수 $\alpha_t,\sigma_t$ 로 쓴다.
+일반적인 Gauss 경로는 두 함수 $\alpha_t,\sigma_t$ 로 다음처럼 쓴다.
 
 $$
-x_t=\alpha_tx_1+\sigma_tx_0,\qquad u_t(x_t\mid x_0,x_1)=\alpha_t'x_1+\sigma_t'x_0
+x_t=\alpha_tx_1+\sigma_tx_0
 $$
 
-$(\alpha_t,\sigma_t)=(t,1-t)$ 가 직선 보간이고 $(\sin\frac{\pi t}2,\cos\frac{\pi t}2)$ 가 확산모형의 분산보존 스케줄이다. 경계조건은 $\alpha_0=\sigma_1=0$ 과 $\alpha_1=\sigma_0=1$ 이다.
+이 경로의 조건부 속도는 다음과 같다.
+
+$$
+u_t(x_t\mid x_0,x_1)=\alpha_t'x_1+\sigma_t'x_0
+$$
+
+$(\alpha_t,\sigma_t)=(t,1-t)$ 가 직선 보간이고 $(\sin(\pi t/2),\cos(\pi t/2))$ 가 확산모형의 분산보존 스케줄이다. 경계조건은 $\alpha_0=\sigma_1=0$ 과 $\alpha_1=\sigma_0=1$ 이다.
 
 결합 $\pi$ 는 보통 독립곱 $p_0\otimes p_1$ 이다. 미니배치 안에서 비용행렬 $C_{ij}=\Vert x_0^{(i)}-x_1^{(j)}\Vert^2$ 에 대한 [최적 수송](optimal-transport.md)을 풀어 짝지을 수도 있다. 배치가 작으면 Hungarian 알고리즘(Hungarian algorithm), 크면 [Sinkhorn 알고리즘](sinkhorn.md)을 쓴다.
 
@@ -64,15 +70,17 @@ $(\alpha_t,\sigma_t)=(t,1-t)$ 가 직선 보간이고 $(\sin\frac{\pi t}2,\cos\f
 
 ## 조건부 손실의 기울기
 
-$\mathcal L\_{\mathrm{FM}}$ 과 $\mathcal L\_{\mathrm{CFM}}$ 은 $\theta$ 에 무관한 상수만큼 다르므로 기울기가 같다. 주변 속도장이 조건부 속도의 [조건부 기댓값](conditional-expectation.md) $u_t(x)=\mathbb E\lbrack u_t(x_t\mid x_0,x_1)\mid x_t=x\rbrack$ 이므로, 제곱을 전개하면 $v_\theta$ 가 들어간 항이 두 손실에서 같다.
+두 손실 FM 과 CFM 은 $\theta$ 에 무관한 상수만큼 다르므로 기울기가 같다. 점 $x$ 의 주변 속도장 $u_t(x)$ 가 $x_t=x$ 일 때 조건부 속도의 [조건부 기댓값](conditional-expectation.md)이므로, 제곱을 전개하면 $v_\theta$ 가 들어간 항이 두 손실에서 같다.
 
-## 확산모형과의 관계
+## 확산모형과 견주기
 
-확산모형의 확률흐름 상미분방정식은 특정 $(\alpha_t,\sigma_t)$ 에 대한 흐름 정합과 같다. 점수 $\nabla\log p_t$ 와 속도장은 서로 선형변환으로 옮겨진다.
+확산모형의 확률흐름 상미분방정식은 특정 $(\alpha_t,\sigma_t)$ 에 대한 흐름 정합과 같다. 점수 $\nabla\log p_t$ 와 속도장은 다음 선형변환으로 서로 옮겨진다.
 
 $$
-u_t(x)=\frac{\alpha_t'}{\alpha_t}x+\Big(\sigma_t\sigma_t'-\frac{\alpha_t'}{\alpha_t}\sigma_t^2\Big)\nabla\log p_t(x)
+u_t(x)=\frac{\alpha_t'}{\alpha_t}x+\Big(\frac{\alpha_t'}{\alpha_t}\sigma_t^2-\sigma_t\sigma_t'\Big)\nabla\log p_t(x)
 $$
+
+직선 보간 $(\alpha_t,\sigma_t)=(t,1-t)$ 에서는 점수의 계수가 $(1-t)/t$ 다.
 
 흐름 정합은 확산모형과 같은 대상을 스케줄과 결합을 자유롭게 고를 수 있는 형태로 쓴 것이다. 사전분포가 Gauss 분포일 필요가 없고, 스케줄 설계가 [확률미분방정식](stochastic-differential-equations.md)의 제약에서 풀리며, 결합을 바꿔 궤적을 펼 수 있다.
 
@@ -106,13 +114,13 @@ $$
 
 ## 스케줄과 결합의 비교
 
-$p_0=N(0,1)$ 에서 $p_1=\frac12N(-2,0.3^2)+\frac12N(2,0.3^2)$ 로 가는 1 차원 문제에서는 가우시안 혼합이라 주변 속도장이 닫힌 형태다. 신경망 없이 이상적인 목표 속도장을 직접 적분할 수 있다.
+$p_0=N(0,1)$ 에서 $N(-2,0.3^2)$ 와 $N(2,0.3^2)$ 를 반씩 섞은 $p_1$ 로 가는 1 차원 문제에서는 가우시안 혼합이라 주변 속도장이 닫힌 형태다. 신경망 없이 이상적인 목표 속도장을 직접 적분할 수 있다.
 
 어느 스케줄이든 단계를 두 배로 늘리면 오차가 절반이 되고, 이것이 Euler 법의 1 차 수렴이다. 직선 조건부 경로가 삼각 스케줄보다 오차가 큰 경우도 있다. 조건부 경로가 직선이어도 적분하는 것은 주변 속도장이므로 궤적의 [곡률](curvature.md)은 별개다.
 
-최적 수송 결합에서는 궤적이 직선이라 Euler 한 걸음이 기계 정밀도까지 정확하다. 단계 수를 줄이는 것은 스케줄이 아니라 결합이고, rectified flow 의 반복과 고차원에서의 미니배치 최적 수송이 이 결합을 개선한다.
+최적 수송 결합에서는 궤적이 직선이라 Euler 한 걸음이 기계 정밀도까지 정확하다. 단계 수를 줄이는 것은 스케줄이 아니라 결합이고, rectified flow 의 반복과 고차원에서 쓰는 미니배치 최적 수송이 이 결합을 개선한다.
 
-## 실무에서의 위치
+## 실무에서 쓰는 곳
 
 이미지와 영상 생성모형이 이 틀을 쓴다. 손실이 단순하고 스케줄을 바꾸기 쉬우며 조건부 생성과 안내 기법이 그대로 이식된다. 몇 단계 샘플링이 필요하면 직선화나 증류를 덧붙인다.
 

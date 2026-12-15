@@ -6,9 +6,21 @@
 
 # 직관
 
-유클리드 공간의 경사하강은 한 걸음마다 $x^{k+1}=\arg\min_x\lbrack f(x)+\vert x-x^k\vert^2/(2\tau)\rbrack$ 을 푸는 것과 같고 $\tau\to0$ 에서 $\dot x=-\nabla f(x)$ 가 나온다. $f(x)=x^2/2$ 이면 한 걸음이 $x^{k+1}=x^k/(1+\tau)$ 이고 극한은 $x(t)=x(0)e^{-t}$ 다. 여기서 $\vert x-x^k\vert^2$ 는 공간에 준 거리이므로, 거리를 바꾸면 같은 $f$ 에서 다른 흐름이 나온다.
+유클리드 공간의 경사하강은 한 걸음마다 다음 문제를 푸는 것과 같다.
 
-확률분포에서 같은 걸음을 밟는다. 분포 사이의 거리로 [최적 수송](optimal-transport.md)의 $W_2$ 를 쓰고 줄일 양으로 $\mathcal S(\rho)=\int\rho\log\rho$ 를 쓰면 한 걸음은 $\rho^{k+1}=\arg\min_\rho\lbrack\mathcal S(\rho)+W_2^2(\rho,\rho^k)/(2\tau)\rbrack$ 이다. 수직선의 [정규분포](normal-distribution.md) $N(0,\sigma^2)$ 에서는 $\mathcal S=-\tfrac12\log(2\pi e\sigma^2)$ 이고 두 정규분포 사이의 거리는 $W_2=\vert\sigma-\sigma'\vert$ 다.
+$$
+x^{k+1}=\arg\min_x\Big[f(x)+\frac{\vert x-x^k\vert^2}{2\tau}\Big]
+$$
+
+$\tau\to0$ 에서 $\dot x=-\nabla f(x)$ 가 나온다. $f(x)=x^2/2$ 이면 한 걸음이 $x^{k+1}=x^k/(1+\tau)$ 이고 극한은 $x(t)=x(0)e^{-t}$ 다. 여기서 $\vert x-x^k\vert^2$ 는 공간에 준 거리이므로, 거리를 바꾸면 같은 $f$ 에서 다른 흐름이 나온다.
+
+확률분포에서 같은 걸음을 밟는다. 분포 사이의 거리로 [최적 수송](optimal-transport.md)의 $W_2$ 를 쓰고 줄일 양으로 $\mathcal S(\rho)=\int\rho\log\rho$ 를 쓰면 한 걸음은 다음과 같다.
+
+$$
+\rho^{k+1}=\arg\min_\rho\Big[\mathcal S(\rho)+\frac{W_2^2(\rho,\rho^k)}{2\tau}\Big]
+$$
+
+수직선의 [정규분포](normal-distribution.md) $N(0,\sigma^2)$ 에서는 $\mathcal S=-\log(2\pi e\sigma^2)/2$ 이고 두 정규분포 사이의 거리는 $W_2=\vert\sigma-\sigma'\vert$ 다.
 
 $\rho^k=N(0,\sigma_k^2)$ 에서 정규분포 가운데 최소점을 찾으면 $-1/\sigma+(\sigma-\sigma_k)/\tau=0$ 이므로 다음이 나온다.
 
@@ -30,7 +42,7 @@ $$
 W_2^2(\mu,\nu)=\min\Big\lbrace\int_0^1\negthinspace\negthinspace\int|v_t|^2\rho_t\thinspace dx\thinspace dt\ :\ \partial_t\rho_t+\nabla\negthinspace\cdot\negthinspace(\rho_tv_t)=0,\ \rho_0=\mu,\ \rho_1=\nu\Big\rbrace
 $$
 
-[연속 방정식](continuity-equation.md)이 곡선 $\rho_t$ 의 속도를 속도장 $v_t$ 로 적고, 그 길이의 제곱이 $\int|v_t|^2\rho_t$ 이므로 $\rho$ 에서의 접공간에 내적이 하나 들어간다.
+[연속 방정식](continuity-equation.md)이 곡선 $\rho_t$ 의 속도를 속도장 $v_t$ 로 적고, 그 길이의 제곱이 $\int|v_t|^2\rho_t$ 이므로 $\rho$ 의 접공간에 다음 내적이 하나 들어간다.
 
 $$
 \langle v_1,v_2\rangle_\rho=\int v_1\cdot v_2\thinspace\rho\thinspace dx
@@ -42,22 +54,22 @@ $$
 
 ## 자유에너지와 기울기 흐름
 
-$\mathcal P_2(\mathbb R^d)$ 위의 범함수를 세 항으로 적는다.
+$\mathcal P_2(\mathbb R^d)$ 위의 범함수를 다음 세 항으로 적는다.
 
 $$
-\mathcal F(\rho)=\underbrace{\int V\rho}\_{\text{퍼텐셜}}
-+\underbrace{\frac12\iint W(x-y)\rho(x)\rho(y)}\_{\text{상호작용}}
-+\underbrace{\int\rho\log\rho}\_{\text{내부 에너지}}
+\mathcal F(\rho)=\int V\rho+\frac12\iint W(x-y)\rho(x)\rho(y)+\int\rho\log\rho
 $$
 
-**Wasserstein 기울기 흐름** 은 연속방정식에 속도장 $v=-\nabla\frac{\delta\mathcal F}{\delta\rho}$ 를 넣은 것이다.
+첫 항이 퍼텐셜 에너지, 둘째 항이 상호작용 에너지, 셋째 항이 내부 에너지다.
+
+**Wasserstein 기울기 흐름** 은 연속방정식에 속도장을 넣은 다음 방정식이다. 속도장은 일차 변분 $\delta\mathcal F/\delta\rho$ 의 기울기에 음수를 붙인 것이다.
 
 $$
 \partial_t\rho=\nabla\negthinspace\cdot\negthinspace\Big(\rho\thinspace\nabla\frac{\delta\mathcal F}{\delta\rho}\Big)
 =\nabla\negthinspace\cdot\negthinspace\big(\rho\nabla V\big)+\nabla\negthinspace\cdot\negthinspace\big(\rho(\nabla W\ast\rho)\big)+\Delta\rho
 $$
 
-$W=0$ 이면 [Fokker–Planck 방정식](fokker-planck.md), $V=W=0$ 이면 열방정식, 내부 에너지를 $\frac1{m-1}\int\rho^m$ 으로 바꾸면 다공질 매질 방정식(porous medium equation)이다. 수직선에서 $V(x)=x^2/2$, $W=0$ 이면 흐름은 $\partial_t\rho=\partial_x(x\rho)+\partial_x^2\rho$ 이고, $\mathcal F$ 의 최소점 $\rho\propto e^{-V}$ 곧 $N(0,1)$ 이 정상 상태다.
+$W=0$ 이면 [Fokker–Planck 방정식](fokker-planck.md), $V=W=0$ 이면 열방정식, 내부 에너지를 $\int\rho^m/(m-1)$ 으로 바꾸면 다공질 매질 방정식(porous medium equation)이다. 수직선에서 $V(x)=x^2/2$, $W=0$ 이면 흐름은 $\partial_t\rho=\partial_x(x\rho)+\partial_x^2\rho$ 이고, $\mathcal F$ 의 최소점 $\rho\propto e^{-V}$ 곧 $N(0,1)$ 이 정상 상태다.
 
 ## JKO 스킴
 
@@ -71,15 +83,15 @@ $$
 
 ## 변위 볼록성
 
-$\mu_0,\mu_1$ 사이의 $W_2$ [측지선](geodesics.md) $(\mu_t)\_{t\in[0,1]}$ 을 따라
+$\mu_0,\mu_1$ 사이의 $W_2$ [측지선](geodesics.md) $\mu_t$ 를 따라 $0\le t\le1$ 에서 다음이 성립하면 $\mathcal F$ 를 **$\lambda$ 변위 볼록(λ-displacement convex)** 이라 한다.
 
 $$
 \mathcal F(\mu_t)\le(1-t)\mathcal F(\mu_0)+t\mathcal F(\mu_1)-\frac\lambda2t(1-t)W_2^2(\mu_0,\mu_1)
 $$
 
-이면 $\mathcal F$ 를 **$\lambda$ 변위 볼록(λ-displacement convex)** 이라 한다. 보통의 [볼록성](convexity.md)은 선형 보간 $(1-t)\mu_0+t\mu_1$ 을 따라 재고 여기서는 측지 보간을 따라 잰다.
+보통의 [볼록성](convexity.md)은 선형 보간 $(1-t)\mu_0+t\mu_1$ 을 따라 재고 여기서는 측지 보간을 따라 잰다.
 
-정규분포 $N(0,\sigma_0^2)$ 과 $N(0,\sigma_1^2)$ 사이의 측지선은 $\sigma_t=(1-t)\sigma_0+t\sigma_1$ 인 $N(0,\sigma_t^2)$ 이다. 그 위에서 $\int\frac{x^2}2\rho=\sigma_t^2/2$ 는 $t$ 에 대한 이계도함수가 $(\sigma_1-\sigma_0)^2=W_2^2$ 이어서 $\lambda=1$ 의 부등식을 등호로 만족한다. $\mathcal S=-\log\sigma_t+c$ 는 $t$ 에 대해 볼록이고 $\lambda=0$ 의 부등식을 만족한다.
+정규분포 $N(0,\sigma_0^2)$ 과 $N(0,\sigma_1^2)$ 사이의 측지선은 $\sigma_t=(1-t)\sigma_0+t\sigma_1$ 인 $N(0,\sigma_t^2)$ 이다. 그 위에서 $V=x^2/2$ 의 퍼텐셜 에너지 $\sigma_t^2/2$ 는 $t$ 에 대한 이계도함수가 $(\sigma_1-\sigma_0)^2=W_2^2$ 이어서 $\lambda=1$ 의 부등식을 등호로 만족한다. $\mathcal S=-\log\sigma_t+c$ 는 $t$ 에 대해 볼록이고 $\lambda=0$ 의 부등식을 만족한다.
 
 # 성질
 
@@ -89,7 +101,7 @@ $\mathbb R^d$ 에서 엔트로피 $\mathcal S$ 는 $0$ 변위 볼록이고, $V$ 
 
 ## 엔트로피의 기울기
 
-$\mathcal S(\rho)=\int\rho\log\rho$ 의 일차 변분은 $\frac{\delta\mathcal S}{\delta\rho}=\log\rho+1$ 이므로 기울기 흐름의 속도장이 $-\nabla\log\rho$ 다. 연속방정식에 넣으면 $\rho$ 와 $1/\rho$ 가 상쇄된다.
+$\mathcal S(\rho)=\int\rho\log\rho$ 의 일차 변분은 $\delta\mathcal S/\delta\rho=\log\rho+1$ 이므로 기울기 흐름의 속도장이 $-\nabla\log\rho$ 다. 연속방정식에 넣으면 $\rho$ 와 $1/\rho$ 가 상쇄된다.
 
 $$
 \partial_t\rho=\nabla\negthinspace\cdot\negthinspace\big(\rho\thinspace\nabla\log\rho\big)=\nabla\negthinspace\cdot\negthinspace\Big(\rho\thinspace\frac{\nabla\rho}{\rho}\Big)=\Delta\rho
@@ -101,7 +113,7 @@ $$
 
 JKO 정리(Jordan–Kinderlehrer–Otto theorem)에 따르면 $V$ 가 적당한 성장조건을 만족하고 $\mathcal F(\rho_0)\lt\infty$ 이면, JKO 스킴의 조각별 상수 보간 $\rho^\tau$ 는 $\tau\to0$ 에서 Fokker–Planck 방정식의 유일한 해로 수렴한다.[^1]
 
-각 JKO 단계가 잘 정의된다는 것은 $W_2$ 의 아래반연속성과 $\mathcal F$ 의 콤팩트 준위집합에서 변분법의 직접법으로 나오고, 극한이 해라는 것은 일계 조건을 모아 얻는다. PDE(partial differential equation)의 정칙성 이론을 거치지 않고 존재성이 나온다.
+각 JKO 단계가 잘 정의된다는 것은 $W_2$ 의 아래반연속성과 $\mathcal F$ 의 콤팩트 레벨집합에서 변분법의 직접법으로 나오고, 극한이 해라는 것은 일계 조건을 모아 얻는다. PDE(partial differential equation)의 정칙성 이론을 거치지 않고 존재성이 나온다.
 
 ## 소산 항등식과 지수 수렴
 
@@ -113,22 +125,24 @@ $$
 
 $\mathcal F$ 가 상대 엔트로피이면 $\mathcal I$ 는 [Fisher 정보](fisher-information.md)이고 위 식이 de Bruijn 항등식(de Bruijn identity)과 같은 꼴이다.
 
-$\mathcal F$ 가 $\lambda\gt 0$ 변위 볼록이면 흐름이 지수적으로 수렴한다.
+$\mathcal F$ 가 $\lambda\gt 0$ 변위 볼록이면 흐름이 다음처럼 지수적으로 수렴한다.
 
 $$
-W_2(\rho_t,\rho_\infty)\le e^{-\lambda t}W_2(\rho_0,\rho_\infty),\qquad
+W_2(\rho_t,\rho_\infty)\le e^{-\lambda t}W_2(\rho_0,\rho_\infty)
+$$
+
+$$
 \mathcal F(\rho_t)-\mathcal F(\rho_\infty)\le e^{-2\lambda t}\big(\mathcal F(\rho_0)-\mathcal F(\rho_\infty)\big)
 $$
 
 두 번째 부등식은 상수 $\lambda$ 의 [로그 Sobolev 부등식](log-sobolev-inequality.md)과 소산 항등식을 합쳐 얻는다. Bakry–Émery 판정법(Bakry–Émery criterion) $\nabla^2V\succeq\lambda I$ 가 $\lambda$ 변위 볼록성의 충분조건이다.
 
-## 거리공간에서의 엄밀화
+## 거리공간으로 엄밀화하기
 
-Otto 미적분은 형식적이다. $\mathcal P_2$ 는 무한차원이고 매끄러운 다양체가 아니며 위의 접공간과 계량은 유추다. Ambrosio, Gigli, Savaré 가 이를 거리공간 위의 기울기 흐름 이론으로 엄밀화했고, 기울기 대신 부등식 하나로 흐름을 정의한다.
+Otto 미적분은 형식적이다. $\mathcal P_2$ 는 무한차원이고 매끄러운 다양체가 아니며 위의 접공간과 계량은 유추다. Ambrosio, Gigli, Savaré 가 이를 거리공간 위의 기울기 흐름 이론으로 엄밀화했고, 기울기 대신 모든 $\sigma$ 에 대해 성립하는 다음 부등식 하나로 흐름을 정의한다.
 
 $$
 \frac12\frac{d}{dt}W_2^2(\rho_t,\sigma)+\frac\lambda2W_2^2(\rho_t,\sigma)+\mathcal F(\rho_t)\le\mathcal F(\sigma)
-\quad\text{(모든 }\sigma\text{)}
 $$
 
 이 진화 변분 부등식(evolution variational inequality, EVI)을 만족하는 곡선으로 기울기 흐름을 정의하면 미분구조가 없는 거리공간에서도 존재, 유일성, 축약성이 나온다.
@@ -136,11 +150,11 @@ $$
 # 활용
 
 - 함수부등식. 로그 Sobolev, Talagrand, HWI(entropy H, Wasserstein distance W, Fisher information I) 부등식이 자유에너지의 변위 볼록성에서 따라 나온다.
-- 생성모형. [확산모형](diffusion-models.md)의 역과정은 점수함수(score function)를 따르는 흐름이고, 목표 분포로의 수렴 속도를 소산 항등식으로 분석한다. [흐름 정합](flow-matching.md)처럼 속도장을 학습하는 방법은 $\mathcal P_2$ 위의 곡선을 명시적으로 매개화한다.
+- 생성모형. [확산모형](diffusion-models.md)의 역과정은 점수함수(score function)를 따르는 흐름이고, 목표 분포에 수렴하는 속도를 소산 항등식으로 분석한다. [흐름 정합](flow-matching.md)처럼 속도장을 학습하는 방법은 $\mathcal P_2$ 위의 곡선을 명시적으로 매개화한다.
 - 집단 동역학. 상호작용 항 $W$ 가 있는 흐름이 군집, 화학주성, 자기조직화 모형이 된다. 입자 $N$ 개의 계가 $N\to\infty$ 에서 이 PDE 로 가는 평균장 극한도 같은 틀에서 다룬다.
 - 표집 알고리즘. Langevin Monte Carlo 는 Fokker–Planck 흐름의 시간 이산화이고, $V$ 가 강볼록일 때의 혼합 시간 분석에 $\lambda$ 변위 볼록성을 쓴다.
 
-[^1]: R. Jordan, D. Kinderlehrer, F. Otto, *The Variational Formulation of the Fokker–Planck Equation*, SIAM J. Math. Anal. 29 (1998), 1–17. 스킴의 정의와 τ → 0 수렴은 Theorem 5.1 이다. 변위 볼록성은 R. McCann, *A Convexity Principle for Interacting Gases*, Adv. Math. 128 (1997). 거리공간에서의 엄밀화는 L. Ambrosio, N. Gigli, G. Savaré, *Gradient Flows in Metric Spaces and in the Space of Probability Measures*, Birkhäuser 2005.
+[^1]: R. Jordan, D. Kinderlehrer, F. Otto, *The Variational Formulation of the Fokker–Planck Equation*, SIAM J. Math. Anal. 29 (1998), 1–17. 스킴의 정의와 τ → 0 수렴은 Theorem 5.1 이다. 변위 볼록성은 R. McCann, *A Convexity Principle for Interacting Gases*, Adv. Math. 128 (1997). 거리공간으로 엄밀화한 이론은 L. Ambrosio, N. Gigli, G. Savaré, *Gradient Flows in Metric Spaces and in the Space of Probability Measures*, Birkhäuser 2005.
 
 # 연관 문서
 

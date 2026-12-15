@@ -14,13 +14,16 @@
 - 자동차가 달린다
 - 자동차가 멈춘다
 
-[n-gram 언어 모형](n-gram-language-models.md)의 bigram 모형으로 "고양이가" 다음 낱말의 확률을 구한다. "고양이가" 뒤에는 "잔다" 만 한 번 나왔다. 할인 $D=1/2$ 의 Kneser–Ney 평활에서 덜어 낸 $1/2$ 은 앞에 온 낱말의 종류 수 비율로 나뉜다. "잔다" 는 두 종류, 나머지 셋은 한 종류 뒤에 왔고 서로 다른 낱말 쌍은 다섯이다.
+[n-gram 언어 모형](n-gram-language-models.md)의 bigram 모형으로 "고양이가" 다음 낱말의 확률을 구한다. "고양이가" 뒤에는 "잔다" 만 한 번 나왔다. 할인 $D=1/2$ 의 Kneser–Ney 평활에서 덜어 낸 $1/2$ 은 앞에 온 낱말의 종류 수 비율로 나뉜다. "잔다" 는 두 종류, 나머지 셋은 한 종류 뒤에 왔고 서로 다른 낱말 쌍은 다섯이다. 그래서 "고양이가" 다음에 "잔다" 가 올 확률은 다음과 같다.
 
 $$
-\begin{aligned}
-P(\text{잔다}\mid\text{고양이가})&=\tfrac12+\tfrac12\cdot\tfrac25=0.7,\cr
-P(\text{먹는다}\mid\text{고양이가})&=P(\text{달린다}\mid\text{고양이가})=P(\text{멈춘다}\mid\text{고양이가})=0.1.
-\end{aligned}
+\frac12+\frac12\cdot\frac25=0.7
+$$
+
+"먹는다", "달린다", "멈춘다" 는 "고양이가" 뒤에 나온 적이 없으므로 셋 모두 다음 확률을 받는다.
+
+$$
+\frac12\cdot\frac15=0.1
 $$
 
 "먹는다" 와 "달린다" 가 같은 확률을 받는다. 이 모형에서 낱말은 서로 무관한 기호라서, "고양이가" 가 "자동차가" 보다 "개가" 와 비슷하게 쓰인다는 것이 계산에 들어가지 않는다.
@@ -35,11 +38,7 @@ $$
 
 두 벡터가 이루는 각의 코사인으로 비슷함을 잰다. "개가" 와 "고양이가" 는 $1/\sqrt2\approx0.71$ 이고, "고양이가" 와 "자동차가" 는 $0$ 이다. 다음 낱말을 예측할 때 이 값을 쓰면 "고양이가" 다음의 "먹는다" 는 "개가" 의 셈을 빌려 "달린다" 보다 큰 확률을 받는다.
 
-실제 말뭉치에서는 이 벡터의 길이가 어휘 수(수만)이고 대부분의 성분이 $0$ 이다. 이 표를 [특이값 분해](singular-value-decomposition.md)로 가장 큰 특이값 두 개만 남겨 줄이면 각 낱말이 좌표 두 개짜리 벡터가 된다. 특이값은 $(1+\sqrt5)/2\approx1.62$ 와 $\sqrt2\approx1.41$ 이고, 줄인 벡터는 다음과 같다.
-
-$$
-\text{개가}\mapsto(1.38,\thinspace 0),\qquad\text{고양이가}\mapsto(0.85,\thinspace 0),\qquad\text{자동차가}\mapsto(0,\thinspace 1.41)
-$$
+실제 말뭉치에서는 이 벡터의 길이가 어휘 수(수만)이고 대부분의 성분이 $0$ 이다. 이 표를 [특이값 분해](singular-value-decomposition.md)로 가장 큰 특이값 두 개만 남겨 줄이면 각 낱말이 좌표 두 개짜리 벡터가 된다. 특이값은 $(1+\sqrt5)/2\approx1.62$ 와 $\sqrt2\approx1.41$ 이다. 줄인 벡터는 "개가" 가 $(1.38,0)$, "고양이가" 가 $(0.85,0)$, "자동차가" 가 $(0,1.41)$ 이다.
 
 아래 그림이 세 벡터다. "개가" 와 "고양이가" 는 같은 방향에 있고 코사인이 $1$ 로 올라갔다. "자동차가" 는 그 둘과 직각이다. 낱말마다 이렇게 붙인 짧은 벡터를 단어 임베딩이라 한다.
 
@@ -59,19 +58,15 @@ $$
 
 ## 동시 출현과 점별 상호정보
 
-낱말 $w$ 를 중심으로 앞뒤 $L$ 개 안에 낱말 $c$ 가 나온 횟수를 $n(w,c)$ 라 한다. $c$ 를 $w$ 의 **문맥 낱말(context word)** 이라 하고 $L$ 을 창의 크기라 한다. $n(w)=\sum_c n(w,c)$, $n(c)=\sum_w n(w,c)$, $N=\sum\_{w,c}n(w,c)$ 로 둔다. 직관 절의 표는 창을 뒤쪽 한 낱말로 잡은 $n(w,c)$ 이고 $N=5$ 다.
+낱말 $w$ 를 중심으로 앞뒤 $L$ 개 안에 낱말 $c$ 가 나온 횟수를 $n(w,c)$ 라 한다. $c$ 를 $w$ 의 **문맥 낱말(context word)** 이라 하고 $L$ 을 창의 크기라 한다. $n(w,c)$ 를 모든 $c$ 에 대해 더한 값을 $n(w)$, 모든 $w$ 에 대해 더한 값을 $n(c)$, 모든 쌍에 대해 더한 값을 $N$ 이라 둔다. 직관 절의 표는 창을 뒤쪽 한 낱말로 잡은 $n(w,c)$ 이고 $N=5$ 다.
 
-셈은 자주 나오는 낱말일수록 커서, 어떤 낱말과 함께 나오든 큰 값을 받는다. 그래서 셈을 두 낱말이 서로 독립일 때의 기대값과 견준 **점별 상호정보(pointwise mutual information, PMI)** 를 쓴다.
+셈은 자주 나오는 낱말일수록 커서, 어떤 낱말과 함께 나오든 큰 값을 받는다. 그래서 셈을 두 낱말이 서로 독립일 때의 기댓값과 견준 **점별 상호정보(pointwise mutual information, PMI)** 를 쓴다.
 
 $$
 \mathrm{PMI}(w,c)=\log\frac{P(w,c)}{P(w)P(c)}=\log\frac{n(w,c)\thinspace N}{n(w)\thinspace n(c)}
 $$
 
-직관 절에서 "잔다" 는 "개가" 뒤에도 "고양이가" 뒤에도 한 번씩 왔다. 두 PMI 는 다음과 같다.
-
-$$
-\mathrm{PMI}(\text{고양이가},\text{잔다})=\log\tfrac52\approx0.92,\qquad\mathrm{PMI}(\text{개가},\text{잔다})=\log\tfrac54\approx0.22
-$$
+직관 절에서 "잔다" 는 "개가" 뒤에도 "고양이가" 뒤에도 한 번씩 왔다. "고양이가" 와 "잔다" 의 PMI 는 $\log(5/2)\approx0.92$ 이고, "개가" 와 "잔다" 의 PMI 는 $\log(5/4)\approx0.22$ 다.
 
 "개가" 는 두 번 나왔으므로 "잔다" 와 한 번 함께 나온 것이 덜 특별하다.
 
@@ -99,7 +94,7 @@ $$
 P(v\mid u)=\frac{\exp s_v(u)}{\sum_{v'\in V}\exp s_{v'}(u)}
 $$
 
-임베딩과 신경망의 가중치를 함께 학습 말뭉치의 로그가능도를 최대화하도록 학습한다. 직관 절의 말뭉치에서 "고양이가" 와 "개가" 의 임베딩이 가까우면 $\mathbf x(\text{고양이가})$ 와 $\mathbf x(\text{개가})$ 가 가깝고, 다층 퍼셉트론이 연속함수이므로 두 문맥 뒤의 확률 분포도 가깝다.
+임베딩과 신경망의 가중치를 함께 학습 말뭉치의 로그가능도를 최대화하도록 학습한다. 직관 절의 말뭉치에서 "고양이가" 와 "개가" 의 임베딩이 가까우면 두 문맥의 입력 벡터 $\mathbf x(u)$ 도 가깝고, 다층 퍼셉트론이 연속함수이므로 두 문맥 뒤의 확률 분포도 가깝다.
 
 # 성질
 
@@ -117,18 +112,18 @@ $d$ 가 작으면 skip-gram 은 행렬 $\mathrm{PMI}-\log k$ 의 저계수 분�
 
 ## 벡터의 차와 유추
 
-영어 말뭉치에서 학습한 임베딩에서 $\mathbf v\_{\text{king}}-\mathbf v\_{\text{man}}+\mathbf v\_{\text{woman}}$ 과 코사인 유사도가 가장 큰 낱말이 "queen" 이라는 것이 관찰되었다[^4]. "Paris − France + Italy" 가 "Rome" 이 되는 것처럼 나라와 수도, 동사의 시제에서도 같은 꼴이 관찰된다.
+영어 말뭉치에서 학습한 임베딩에서 $\mathbf v_{\mathrm{king}}-\mathbf v_{\mathrm{man}}+\mathbf v_{\mathrm{woman}}$ 과 코사인 유사도가 가장 큰 낱말이 "queen" 이라는 것이 관찰되었다[^4]. "Paris − France + Italy" 가 "Rome" 이 되는 것처럼 나라와 수도, 동사의 시제에서도 같은 꼴이 관찰된다.
 
 $\mathbf w\cdot\mathbf c=\mathrm{PMI}(w,c)$ 가 성립하는 분해에서 이 꼴은 PMI 의 등식으로 적힌다. 모든 문맥 낱말 $c$ 에 대해 다음이 성립한다고 하자.
 
 $$
-\mathrm{PMI}(\text{king},c)-\mathrm{PMI}(\text{man},c)=\mathrm{PMI}(\text{queen},c)-\mathrm{PMI}(\text{woman},c)
+\mathrm{PMI}(\mathrm{king},c)-\mathrm{PMI}(\mathrm{man},c)=\mathrm{PMI}(\mathrm{queen},c)-\mathrm{PMI}(\mathrm{woman},c)
 $$
 
 그러면 다음 벡터 $\mathbf r$ 가 모든 문맥 벡터와 직교한다.
 
 $$
-\mathbf r=\mathbf v_{\text{king}}-\mathbf v_{\text{man}}-\mathbf v_{\text{queen}}+\mathbf v_{\text{woman}}
+\mathbf r=\mathbf v_{\mathrm{king}}-\mathbf v_{\mathrm{man}}-\mathbf v_{\mathrm{queen}}+\mathbf v_{\mathrm{woman}}
 $$
 
 문맥 벡터들이 $\mathbb R^d$ 를 생성하면 $\mathbf r=0$ 이고 유추의 등식이 정확히 성립한다.
@@ -142,7 +137,7 @@ $$
 - 신경망의 입력층. 낱말을 받는 신경망은 첫 층에서 낱말을 임베딩으로 바꾼다. 임베딩을 미리 학습한 값으로 두거나 신경망 언어 모형처럼 함께 학습한다.
 - 검색과 분류. 문서의 낱말 벡터를 평균해 문서 벡터로 쓰고 코사인 유사도로 가까운 문서를 찾는다.
 - 잠재 의미 분석(latent semantic analysis). 낱말×문서 셈 행렬의 특이값 분해로 낱말과 문서에 같은 차원의 벡터를 준다. 문맥을 창 대신 문서 전체로 잡은 특이값 분해 임베딩이다.
-- 사회적 편향의 측정. "he − she" 방향으로의 사영 길이로 직업 낱말에 들어간 성별 편향을 재고, 그 방향 성분을 빼는 보정이 제안되었다[^5].
+- 사회적 편향의 측정. "he − she" 방향에 대한 사영 길이로 직업 낱말에 들어간 성별 편향을 재고, 그 방향 성분을 빼는 보정이 제안되었다[^5].
 - 낱말 밖의 대상. 그래프의 무작위 보행열을 문장으로, 정점을 낱말로 보고 같은 skip-gram 을 쓰면 정점의 벡터가 나온다(DeepWalk, node2vec).
 
 [^1]: T. Mikolov, I. Sutskever, K. Chen, G. Corrado, J. Dean, "Distributed representations of words and phrases and their compositionality", Advances in Neural Information Processing Systems 26 (2013), 3111–3119.

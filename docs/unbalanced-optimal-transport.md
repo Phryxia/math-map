@@ -8,36 +8,48 @@
 
 수직선의 점 $0$ 에 모래 $1$ 이 있고 점 $d$ 에 같은 양을 받는 구덩이가 있다. 모래를 옮기는 값은 옮긴 양에 거리의 제곱을 곱한 것이다. 최적 수송은 모래를 전부 옮기므로 값이 $d^2$ 이다. 점 $d=10$ 의 구덩이가 잘못 찍힌 자료라도 값은 $100$ 이 되고, 이 점 하나가 값을 정한다.
 
-모래를 일부만 옮기고 나머지는 버리는 것을 허락한다. 옮긴 양을 $p$ 라 하면 모래 쪽에서도 구덩이 쪽에서도 $1-p$ 가 어긋난다. 어긋남마다 벌점 $\tau(p\log p-p+1)$ 을 매기면 값은
+모래를 일부만 옮기고 나머지는 버리는 것을 허락한다. 옮긴 양을 $p$ 라 하면 모래 쪽에서도 구덩이 쪽에서도 $1-p$ 가 어긋난다. 어긋남마다 벌점 $\tau(p\log p-p+1)$ 을 매기면 값은 다음과 같다.
 
 $$
 d^2p+2\tau(p\log p-p+1)
 $$
 
-이다. $p$ 로 미분해 $0$ 으로 두면 $d^2+2\tau\log p=0$ 이므로 $p=e^{-d^2/(2\tau)}$ 이고, 최솟값은 $2\tau\big(1-e^{-d^2/(2\tau)}\big)$ 이다.
+$p$ 로 미분해 $0$ 으로 두면 $d^2+2\tau\log p=0$ 이므로 $p=e^{-d^2/(2\tau)}$ 이고, 최솟값은 $2\tau\big(1-e^{-d^2/(2\tau)}\big)$ 이다.
 
 $\tau=2$ 로 두면 $d=1$ 에서 $p\approx0.78$ 이고 값이 $0.88$ 로 전부 옮기는 값 $1$ 에 가깝다. $d=10$ 에서는 $p=e^{-25}$ 로 거의 옮기지 않고 값이 $4$ 에 가깝다. 거리가 $\sqrt{2\tau}$ 보다 훨씬 멀면 질량을 버리고, 값은 $2\tau$ 를 넘지 않는다.
 
-같은 벌점은 양이 다른 두 분포에도 값을 준다. 점 $0$ 에 모래 $10$ 과 구덩이 $8$ 이 있으면 모래를 전부 옮기는 계획이 없다. 옮긴 양 $p$ 에 벌점 $\tau(p\log\frac p{10}-p+10)+\tau(p\log\frac p8-p+8)$ 을 매기면 미분이 $\tau\log\frac{p^2}{80}$ 이므로 $p=\sqrt{80}\approx8.94$ 다.
+같은 벌점은 양이 다른 두 분포에도 값을 준다. 점 $0$ 에 모래 $10$ 과 구덩이 $8$ 이 있으면 모래를 전부 옮기는 계획이 없다. 옮긴 양 $p$ 에 다음 벌점을 매긴다.
+
+$$
+\tau\Big(p\log\frac p{10}-p+10\Big)+\tau\Big(p\log\frac p8-p+8\Big)
+$$
+
+$p$ 로 미분하면 $\tau\log(p^2/80)$ 이므로 $p=\sqrt{80}\approx8.94$ 다.
 
 # 정의
 
 ## 불균형 문제
 
-$a\in\mathbb R^n_{\gt 0}$, $b\in\mathbb R^m_{\gt 0}$ 은 총질량이 달라도 된다. 비용 [행렬](matrices.md) $C\in\mathbb R^{n\times m}\_{\ge0}$ 과 $\varepsilon\ge0$, $\tau\gt0$ 에 대해
+$a\in\mathbb R^n_{\gt 0}$, $b\in\mathbb R^m_{\gt 0}$ 은 총질량이 달라도 된다. 성분이 음이 아닌 $n\times m$ 비용 [행렬](matrices.md) $C$ 와 $\varepsilon\ge0$, $\tau\gt0$ 에 대해 다음 값을 **불균형 최적 수송(unbalanced optimal transport, UOT)** 의 값이라 한다.[^1]
 
 $$
-\mathrm{UOT}\_{\varepsilon,\tau}(a,b)=\min_{P\ge0}\ \langle C,P\rangle
+\mathrm{UOT_{\varepsilon,\tau}}(a,b)=\min_{P\ge0}\ \langle C,P\rangle
 +\varepsilon\thinspace\mathrm{KL}(P\thinspace\Vert\thinspace a\otimes b)
 +\tau\thinspace\mathrm{KL}(P\mathbf 1\thinspace\Vert\thinspace a)+\tau\thinspace\mathrm{KL}(P^{\mathsf T}\mathbf 1\thinspace\Vert\thinspace b)
 $$
 
-를 **불균형 최적 수송(unbalanced optimal transport, UOT)** 의 값이라 한다.[^1] 여기서 $\mathrm{KL}(\mu\Vert\nu)=\sum_i\big(\mu_i\log\frac{\mu_i}{\nu_i}-\mu_i+\nu_i\big)$ 은 총질량이 다른 측도에도 정의되는 Kullback–Leibler 발산(Kullback–Leibler divergence)이다. $\varepsilon\gt0$ 이면 둘째 항이 [Sinkhorn 알고리즘](sinkhorn.md)의 엔트로피 정규화 항이다.
+여기서 KL 은 총질량이 다른 측도에도 정의되는 다음 Kullback–Leibler 발산(Kullback–Leibler divergence)이다.
+
+$$
+\mathrm{KL}(\mu\Vert\nu)=\sum_i\Big(\mu_i\log\frac{\mu_i}{\nu_i}-\mu_i+\nu_i\Big)
+$$
+
+$\varepsilon\gt0$ 이면 둘째 항이 [Sinkhorn 알고리즘](sinkhorn.md)의 엔트로피 정규화 항이다.
 
 직관 절의 첫 예는 $n=m=1$, $a=b=1$, $C=d^2$, $\varepsilon=0$ 인 경우이고 다음과 같다.
 
 $$
-\mathrm{UOT}\_{0,\tau}(1,1)=2\tau\big(1-e^{-d^2/(2\tau)}\big)
+\mathrm{UOT_{0,\tau}}(1,1)=2\tau\big(1-e^{-d^2/(2\tau)}\big)
 $$
 
 ## 쌍대와 스케일링 반복
@@ -49,27 +61,29 @@ $$
 -\varepsilon\sum_{i,j}a_ib_j\big(e^{(f_i+g_j-C_{ij})/\varepsilon}-1\big)
 $$
 
-$\varepsilon\gt0$ 이면 원문제의 최적해는 $P_{ij}=a_ib_j\thinspace e^{(f_i+g_j-C_{ij})/\varepsilon}$ 이다. $f$ 와 $g$ 를 번갈아 최대화하는 블록 좌표 상승법(block coordinate ascent)의 갱신은
+$\varepsilon\gt0$ 이면 원문제의 최적해는 $P_{ij}=a_ib_j\thinspace e^{(f_i+g_j-C_{ij})/\varepsilon}$ 이다. $f$ 와 $g$ 를 번갈아 최대화하는 블록 좌표 상승법(block coordinate ascent)의 갱신은 다음 두 식이다.
 
 $$
-f_i\leftarrow-\lambda\varepsilon\log\sum_jb_je^{(g_j-C_{ij})/\varepsilon},\qquad
-g_j\leftarrow-\lambda\varepsilon\log\sum_ia_ie^{(f_i-C_{ij})/\varepsilon},\qquad
-\lambda=\frac\tau{\tau+\varepsilon}
+f_i\leftarrow-\lambda\varepsilon\log\sum_jb_je^{(g_j-C_{ij})/\varepsilon}
 $$
 
-이다. $K_{ij}=a_ib_je^{-C_{ij}/\varepsilon}$, $u=e^{f/\varepsilon}$, $v=e^{g/\varepsilon}$ 로 두면 $P=\mathrm{diag}(u)K\mathrm{diag}(v)$ 이고 갱신은 $u\leftarrow(a/Kv)^\lambda$, $v\leftarrow(b/K^{\mathsf T}u)^\lambda$ 다. $\lambda=1$ 이면 Sinkhorn 반복이다.
+$$
+g_j\leftarrow-\lambda\varepsilon\log\sum_ia_ie^{(f_i-C_{ij})/\varepsilon}
+$$
+
+여기서 지수 $\lambda$ 는 $\tau/(\tau+\varepsilon)$ 이다. $K_{ij}=a_ib_je^{-C_{ij}/\varepsilon}$, $u=e^{f/\varepsilon}$, $v=e^{g/\varepsilon}$ 로 두면 $P=\mathrm{diag}(u)K\mathrm{diag}(v)$ 이고 갱신은 $u\leftarrow(a/Kv)^\lambda$, $v\leftarrow(b/K^{\mathsf T}u)^\lambda$ 다. $\lambda=1$ 이면 Sinkhorn 반복이다.
 
 직관 절의 $a=10$, $b=8$, $C=0$ 에서는 $K=80$ 이고 고정점에서 $P=80uv=80^{1/(1+\lambda)}$ 이다. $\varepsilon\to0$ 이면 $\lambda\to1$ 이어서 $P\to\sqrt{80}$ 이 직관 절의 값과 같다.
 
 ## Hellinger–Kantorovich 거리
 
-$\varepsilon=0$, $\tau=1$ 이고 비용을
+$\varepsilon=0$, $\tau=1$ 이고 비용을 다음처럼 잡은 값의 제곱근을 **Hellinger–Kantorovich 거리(Hellinger–Kantorovich distance)** 라 한다.
 
 $$
-C(x,y)=-2\log\cos\big(\min(\vert x-y\vert,\tfrac\pi2)\big)
+C(x,y)=-2\log\cos\Big(\min\big(\vert x-y\vert,\frac\pi2\big)\Big)
 $$
 
-로 잡은 값의 제곱근을 **Hellinger–Kantorovich 거리(Hellinger–Kantorovich distance)** 라 한다. Wasserstein–Fisher–Rao 거리(Wasserstein–Fisher–Rao distance)라고도 부른다. 거리가 $\pi/2$ 이상인 두 점 사이에서는 비용이 무한대여서 질량을 옮기지 않는다. 그래서 질량 $1$ 인 점 $0$ 과 점 $x$($\vert x\vert\ge\pi/2$) 사이에서는 $P=0$ 이고 값이 $\mathrm{KL}(0\Vert1)+\mathrm{KL}(0\Vert1)=2$ 여서 거리는 $\sqrt2$ 다.
+Wasserstein–Fisher–Rao 거리(Wasserstein–Fisher–Rao distance)라고도 부른다. 거리가 $\pi/2$ 이상인 두 점 사이에서는 비용이 무한대여서 질량을 옮기지 않는다. 그래서 질량 $1$ 인 점 $0$ 과 점 $x$($\vert x\vert\ge\pi/2$) 사이에서는 $P=0$ 이고 값이 $\mathrm{KL}(0\Vert1)+\mathrm{KL}(0\Vert1)=2$ 여서 거리는 $\sqrt2$ 다.
 
 # 성질
 
@@ -79,9 +93,9 @@ $\varepsilon\gt0$ 이면 목적함수가 $P$ 에 대해 강볼록이고 아래�
 
 ## 극한
 
-- $\Vert a\Vert\_1=\Vert b\Vert\_1$ 일 때 $\tau\to\infty$ 이면 $\lambda\to1$ 이고 문제가 균형 엔트로피 정규화 최적 수송으로 수렴한다.
+- $\lVert a\rVert_1=\lVert b\rVert_1$ 일 때 $\tau\to\infty$ 이면 $\lambda\to1$ 이고 문제가 균형 엔트로피 정규화 최적 수송으로 수렴한다.
 - $\varepsilon=0$ 이고 $C$ 의 성분이 모두 양수이면 $\tau\to0$ 에서 $P\to0$ 이다.
-- 옮긴 질량은 $\min(\Vert a\Vert\_1,\Vert b\Vert\_1)$ 보다 클 수 있다. 직관 절의 $a=10$, $b=8$ 에서 옮긴 질량이 $\sqrt{80}\gt8$ 이다.
+- 옮긴 질량은 $a$ 와 $b$ 의 총질량 가운데 작은 쪽보다 클 수 있다. 직관 절의 $a=10$, $b=8$ 에서 옮긴 질량이 $\sqrt{80}\gt8$ 이다.
 
 ## 유효 사거리
 
@@ -97,10 +111,10 @@ $\mathrm{UOT}$ 자체는 거리가 아니다. Hellinger–Kantorovich 거리는 
 
 ## 편향 보정
 
-$\varepsilon\gt0$ 이면 $\mathrm{UOT}\_{\varepsilon,\tau}(a,a)\ne0$ 이다. Sinkhorn 발산처럼 다음 값에 총질량 차이에 따른 항을 더한 불균형 Sinkhorn 발산이 정의되어 있다.[^3]
+$\varepsilon\gt0$ 이면 $\mathrm{UOT_{\varepsilon,\tau}}(a,a)\ne0$ 이다. Sinkhorn 발산처럼 다음 값에 총질량 차이에 따른 항을 더한 불균형 Sinkhorn 발산이 정의되어 있다.[^3]
 
 $$
-\mathrm{UOT}(a,b)-\tfrac12\mathrm{UOT}(a,a)-\tfrac12\mathrm{UOT}(b,b)
+\mathrm{UOT}(a,b)-\frac12\mathrm{UOT}(a,a)-\frac12\mathrm{UOT}(b,b)
 $$
 
 # 활용

@@ -17,10 +17,10 @@ $q_t$ 의 정규화상수는 로그를 미분하면 사라지므로 밀도를 �
 **전방 과정(forward process)** 은 데이터 $x_0$ 에 잡음 수준 $t$ 의 Gauss 잡음을 더해 $x_t$ 를 만드는 고정된 확률 과정이고, $x_t$ 의 분포를 $q_t$ 로 적는다. 분산 폭발(variance exploding, VE) 형식은 다음과 같다.
 
 $$
-x_t=x_0+\sqrt t\thinspace\epsilon,\qquad\epsilon\sim\mathcal N(0,I)
+x_t=x_0+\sqrt t\thinspace\epsilon
 $$
 
-$q_t$ 는 데이터 분포에 분산 $t$ 인 Gauss 를 [합성곱](convolution.md)한 것이다. 데이터가 $-1$ 과 $1$ 을 반씩 내는 1 차원 분포이면 $q_t$ 는 $\mathcal N(-1,t)$ 와 $\mathcal N(1,t)$ 를 반씩 섞은 분포이고, $t=100$ 에서 분산 $101$ 의 봉우리 하나로 보여 $\mathcal N(0,100)$ 과 거의 같다.
+여기서 $\epsilon$ 은 $\mathcal N(0,I)$ 를 따르는 잡음이다. $q_t$ 는 데이터 분포에 분산 $t$ 인 Gauss 를 [합성곱](convolution.md)한 것이다. 데이터가 $-1$ 과 $1$ 을 반씩 내는 1 차원 분포이면 $q_t$ 는 $\mathcal N(-1,t)$ 와 $\mathcal N(1,t)$ 를 반씩 섞은 분포이고, $t=100$ 에서 분산 $101$ 의 봉우리 하나로 보여 $\mathcal N(0,100)$ 과 거의 같다.
 
 실무에서는 분산 보존(variance preserving, VP) 형식을 쓴다.
 
@@ -38,17 +38,17 @@ $$
 dx=f(x,t)\thinspace dt+g(t)\thinspace dw
 $$
 
-$w$ 는 [Brown 운동](brownian-motion.md)이다. VE 는 $f=0$, $g(t)=1$ 이고 VP 는 $f=-\tfrac12\beta(t)x$, $g=\sqrt{\beta(t)}$ 다. **점수함수(score function)** 는 $\nabla_x\log q_t(x)$ 다. 위의 $\pm1$ 예에서는 $\nabla_x\log q_t(x)=\bigl(\tanh(x/t)-x\bigr)/t$ 다.
+$w$ 는 [Brown 운동](brownian-motion.md)이다. VE 는 $f=0$, $g(t)=1$ 이고 VP 는 $f=-\beta(t)x/2$, $g=\sqrt{\beta(t)}$ 다. **점수함수(score function)** 는 $\nabla_x\log q_t(x)$ 다. 위의 $\pm1$ 예에서는 $\nabla_x\log q_t(x)=\bigl(\tanh(x/t)-x\bigr)/t$ 다.
 
 ## 확률흐름 ODE
 
 **확률흐름 ODE(probability flow ordinary differential equation)** 는 점수함수로 적히는 다음 [상미분방정식](ordinary-differential-equations.md)이다.
 
 $$
-\frac{dx}{dt}=f(x,t)-\tfrac12g(t)^2\nabla_x\log q_t(x)
+\frac{dx}{dt}=f(x,t)-\frac12g(t)^2\nabla_x\log q_t(x)
 $$
 
-VE 형식의 $\pm1$ 예에서는 $dx/dt=-\tfrac12\bigl(\tanh(x/t)-x\bigr)/t$ 다.
+VE 형식의 $\pm1$ 예에서는 $dx/dt=-\bigl(\tanh(x/t)-x\bigr)/(2t)$ 다.
 
 ## 학습 목적함수
 
@@ -84,7 +84,7 @@ $dt$ 가 음수이고 $\bar w$ 가 역시간 Brown 운동이다. 점수함수를
 
 확률흐름 ODE 의 해는 이 SDE 와 같은 주변분포 $q_t$ 를 갖는다. 잡음 항이 없어 잠재점과 표본이 일대일로 대응하고, 가능도를 연속 정규화 흐름으로 정확히 계산할 수 있다. 이 형식 위에서 고차 ODE 해법으로 단계 수를 줄이는 가속 표본기를 만든다.
 
-## ELBO 와의 관계
+## ELBO 로 본 확산모형
 
 확산모형은 잠재변수가 데이터와 같은 차원이고 전방 과정에 학습할 모수가 없는 계층적 [변분 오토인코더](variational-autoencoder.md)(variational autoencoder, VAE)이므로 ELBO 가 목적함수로 나온다. 확산모형의 ELBO 는 전개하면 각 단계의 KL(Kullback–Leibler) 항 합이다.
 
@@ -102,13 +102,13 @@ $$
 \nabla_x\log q_t(x\mid y)=\nabla_x\log q_t(x)+\nabla_x\log q_t(y\mid x)
 $$
 
-둘째 항을 분류기로 근사하는 것이 분류기 안내(classifier guidance)다. 분류기 없는 안내(classifier-free guidance)는 조건부와 무조건부 모형을 함께 학습한 뒤
+둘째 항을 분류기로 근사하는 것이 분류기 안내(classifier guidance)다. 분류기 없는 안내(classifier-free guidance)는 조건부와 무조건부 모형을 함께 학습한 뒤 다음처럼 외삽한다.
 
 $$
 \tilde\epsilon=\epsilon_\theta(x,t,\varnothing)+s\big(\epsilon_\theta(x,t,y)-\epsilon_\theta(x,t,\varnothing)\big)
 $$
 
-로 외삽한다. $s\gt 1$ 이면 조건에 충실한 표본이 나오고 다양성이 줄어든다. 분포의 봉우리를 뾰족하게 만드는 조작이다. 텍스트 조건 이미지 생성의 품질을 이 값이 좌우한다.
+$s\gt 1$ 이면 조건에 충실한 표본이 나오고 다양성이 줄어든다. 분포의 봉우리를 뾰족하게 만드는 조작이다. 텍스트 조건 이미지 생성의 품질을 이 값이 좌우한다.
 
 ## 표본 생성 횟수
 
