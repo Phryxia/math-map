@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 263 / 335. 다음 문서는 264번 rosenfeld-conjecture.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 273 / 335. 다음 문서는 274번 group-connectivity.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -271,6 +271,16 @@
 | tournaments | `\_` 제거, 닿다와 자리 교정, Landau 정리 도입 문장 정리, 승수와 3-순환 2 개, 왕 확인 |
 | paley-tournaments | `\_` 제거, Graham–Spencer 정리와 증명 요지를 지은이 문장으로, 붙인 교정, T_7 승패와 (q-3)/4 확인 |
 | quasirandom-tournaments | qquad 블록을 gathered 로, 인라인 합을 말로, 이중 조사와 피동 교정, c(0,1)=3 과 -1 확인 |
+| rosenfeld-conjecture | `\_` 제거, 자리와 증명 요지와 정리 머리를 고침, 각주 앞 빈 줄 추가, c,a,d,b 와 R_5 모순 확인 |
+| seymour-second-neighborhood-conjecture | 닿다를 이르다로, 피동 증명을 지은이 문장으로, N+ 와 N++ 값과 중앙 순서 앞 화살표 5개 확인 |
+| sumner-universal-tournament-conjecture | tfrac 을 (2n-3)/2 로, 피동 교정, 에서의 머리 교정, Dross–Havet 21n/8-47/16 확인 |
+| burr-conjecture | 붙이다 교정, tfrac 과 frac 을 슬래시 꼴로, 와의 관계 머리를 견주기로 |
+| tournament-solutions | 닿다와 붙인 교정, 와의 비교를 견주기로, UC={a,b,d} 와 CO={a,b} 확인 |
+| banks-set | 붙인과 줄 세워지는 피동 교정, 과의 포함 머리 교정, BA={a,b,d} 와 알고리즘 결과 b 확인 |
+| slater-set | `\_` 제거, 붙인 교정, 증명 요지 두 곳 고침, 과의 포함 머리 교정, b,a,c,d 의 어긋난 쌍 1개와 세 순환 확인 |
+| transportation-problem | `\_` 제거, aligned 와 quad 와 text 블록을 목적식과 gathered 제약으로, 인라인 합을 말과 블록으로, 비용 11 과 9 와 쌍대 값 9 확인 |
+| tutte-3-flow-conjecture | `\_` 제거, 막힘 비유와 증명 요지 세 곳 고침, quad 제거, K_4 와 K_5 방향 확인 |
+| circular-flows | `\_` 제거, 와의 관계 머리 두 곳을 견주기로, 증명 요지 세 곳 고침, 5/2 하한과 2f 값 확인 |
 
 ## 남긴 문제
 
