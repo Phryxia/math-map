@@ -1,8 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중. 끝낸 문서 104 / 335.
-
-대기: 12-12 14:12 아이겐이 토큰 사용량 때문에 1시간에 2개로 줄이라고 해서 멈췄다. 코디네이터가 새 속도를 알릴 때까지 다음 문서를 시작하지 않는다. 다음 문서는 erdos-stone-theorem 이고, 극한의 존재 절의 평균 논증을 (n−2)·ex(n,H) ≤ n·ex(n−1,H) 식으로 보일 것. 그다음은 graphons(검토해 보니 고칠 것 없음), hypergraph-turan-problem 순서다.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 113 / 335. 다음 문서는 114번 erdos-selfridge-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -114,6 +112,15 @@
 | necklace-splitting | 고칠 것 없음 |
 | turan-theorem | 직관 절의 간선 상한 유도를 기호 정의와 블록 식으로 풀어 씀 |
 | szemeredi-regularity-lemma | 고칠 것 없음 |
+| erdos-stone-theorem | C₅ 에 관한 틀린 문장 바로잡음, 극한의 존재를 (n−2)·ex(n,H) ≤ n·ex(n−1,H) 블록으로 보임, 블록 앞 "다음" 도입, 완전 다분 그래프 표현 정리 |
+| graphons | 아래첨자 이스케이프 제거, cases 안의 \text 를 말로, "번호 붙이"를 "번호를 매기"로, 인라인 분수를 빗금으로, "~마다의" 풀기, cut 노름 1/8 과 넓이 1/2 재확인 |
+| hypergraph-turan-problem | 고칠 것 없음(5/9, Fano 3/4, 0.5617 재확인) |
+| sidorenko-conjecture | 아래첨자 이스케이프 제거, "이어 붙인"을 "이은"으로, 인라인 적분과 합을 말과 블록으로, 블록 뒤 문장을 "다음" 도입으로 재구성 |
+| common-graphs | 아래첨자 이스케이프와 \tfrac 제거, 인라인 합을 블록으로, 제목 "Sidorenko 성질과 견주기", Goodman 계산 1/4 과 n(n−1)²/8 재확인 |
+| stable-regularity-lemma | 아래첨자 이스케이프 제거, 제목 "Szemerédi 정규성 보조정리와 견주기" |
+| tutte-theorem | "붙은" 셋을 "연결된"으로 |
+| van-der-waerden-theorem | "자리"를 "위치"로, Gowers 상한 블록 앞 "다음" 도입, limsup 인라인 식을 말로, 8 개 색칠과 W(2,3)=9 재확인 |
+| hales-jewett-theorem | "자리"를 "좌표"로, 3×3 색칠에 단색 직선이 없음을 재확인 |
 
 ## 남긴 문제
 
