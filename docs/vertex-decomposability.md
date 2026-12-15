@@ -21,7 +21,10 @@
 단체 복합체, 면, 극대면, 순수 복합체의 정의와 기호는 껍질 벗기기 가능성 문서의 것을 쓰고, 극대면의 크기를 $D$ 로 쓴다. 꼭짓점 $v$ 에 대해 다음 두 복합체를 $v$ 의 **지움(deletion)** 과 **링크(link)** 라 한다.
 
 $$
-\mathrm{del}\thinspace v=\lbrace F\in\Delta:\thinspace v\notin F\rbrace,\qquad \mathrm{lk}\thinspace v=\lbrace F\in\Delta:\thinspace v\notin F,\thinspace F\cup\lbrace v\rbrace\in\Delta\rbrace
+\begin{gathered}
+\mathrm{del}\thinspace v=\lbrace F\in\Delta:\thinspace v\notin F\rbrace\cr
+\mathrm{lk}\thinspace v=\lbrace F\in\Delta:\thinspace v\notin F,\thinspace F\cup\lbrace v\rbrace\in\Delta\rbrace
+\end{gathered}
 $$
 
 직관 절의 사각형 테두리에서 $\mathrm{del}\thinspace 1=\langle 23,34\rangle$, $\mathrm{lk}\thinspace 1=\langle 2,4\rangle$ 다.
@@ -45,15 +48,15 @@ $$
 
 ## 껍질 벗기기 가능성
 
-정리. 꼭짓점 분해 가능한 복합체는 shellable 이다[^1].
+꼭짓점 분해 가능한 복합체는 shellable 이다[^1].
 
-증명의 요지. $\mathrm{del}\thinspace v$ 의 shelling 뒤에 $\mathrm{lk}\thinspace v$ 의 shelling 의 각 극대면에 $v$ 를 더한 것을 이어 붙인다. 뒤쪽의 극대면 $G\cup\lbrace v\rbrace$ 가 앞의 것들과 만나는 부분은 $G$ 의 경계와 $G$ 자신으로 생성되고, $G$ 는 $\mathrm{del}\thinspace v$ 에 들어 있어 순수 조건이 유지된다.
+증명은 순서 하나를 만드는 데서 시작한다. $\mathrm{del}\thinspace v$ 의 shelling 을 먼저 놓고, 그 뒤에 $\mathrm{lk}\thinspace v$ 의 shelling 의 각 극대면 $G$ 마다 $G\cup\lbrace v\rbrace$ 를 차례로 잇는다. $G$ 는 $\mathrm{del}\thinspace v$ 의 면이므로, 뒤쪽 극대면 $G\cup\lbrace v\rbrace$ 가 앞의 것들과 만나는 부분은 $G$ 자신과 $G$ 의 경계에 $v$ 를 더한 면들로 생성된다. 이 면들이 모두 크기가 하나 작아서 shelling 조건이 성립한다.
 
 ## 지름의 상한
 
-정리. 꼭짓점이 $n$ 개인 꼭짓점 분해 가능한 복합체의 쌍대 그래프는 지름이 $n-D$ 이하다[^1].
+꼭짓점이 $n$ 개인 꼭짓점 분해 가능한 복합체의 쌍대 그래프는 지름이 $n-D$ 이하다[^1].
 
-증명의 요지. 떨어내는 꼭짓점 $v$ 와 두 극대면 $F,G$ 를 잡고 $n$ 에 대해 귀납한다. 둘 다 $v$ 를 포함하지 않으면 $\mathrm{del}\thinspace v$ 안에서 $n-1-D$ 걸음 이하로 잇는다. 둘 다 $v$ 를 포함하면 $\mathrm{lk}\thinspace v$ 의 극대면 크기가 $D-1$ 이므로 $(n-1)-(D-1)$ 걸음 이하다. 하나만 포함하면 $\mathrm{del}\thinspace v$ 로 한 걸음 건넌 뒤 $n-1-D$ 걸음 이하로 가서, 합이 $n-D$ 이하다.
+증명은 $n$ 에 대한 귀납을 쓴다. 떨어내는 꼭짓점 $v$ 와 두 극대면 $F,G$ 를 잡는다. 둘 다 $v$ 를 포함하지 않으면 $\mathrm{del}\thinspace v$ 안에서 $n-1-D$ 걸음 이하로 잇는다. 둘 다 $v$ 를 포함하면 $\mathrm{lk}\thinspace v$ 의 극대면 크기가 $D-1$ 이므로 $(n-1)-(D-1)$ 걸음 이하다. 하나만 포함하면 $\mathrm{del}\thinspace v$ 로 한 걸음 건넌 뒤 $n-1-D$ 걸음 이하로 가서, 합이 $n-D$ 이하다.
 
 단체 다면체의 경계 복합체에서 이 상한은 쌍대인 단순 다면체에 대한 [Hirsch 추측](hirsch-conjecture.md)의 상한이다. Santos 의 반례가 있으므로 경계 복합체가 꼭짓점 분해 가능하지 않은 단체 다면체가 있다. 그런 다면체의 경계 복합체는 껍질 벗기기 가능성 문서의 Bruggesser–Mani 정리로 shellable 이므로, shellable 이지만 꼭짓점 분해 가능하지 않은 복합체가 있다.
 

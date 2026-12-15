@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 293 / 335. 다음 문서는 294번 vertex-decomposability.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 303 / 335. 다음 문서는 304번 rogers-ramanujan-identities.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -301,6 +301,16 @@
 | kahn-zhao-theorem | 정리 접두와 인라인 분수 합 둘을 블록으로, 로의 머리 고침, 제곱근 단계 추가, C_n 수와 몫 확인 |
 | galvin-tetali-theorem | `\_` 제거, 정리 접두와 Shearer 합을 블록으로, 집합 조건 표기 말로, 각주 위치, 66 과 18 확인 |
 | lll-shearer-bound | `\_` 와 text 제거, 정리와 증명 요지 고침, 귀납 부등식을 블록으로, 벡터 첨자 제거, 0.382 와 1/4 확인 |
+| vertex-decomposability | qquad 블록을 gathered 로, 정리와 증명 요지 접두 고침, shelling 증명 문장 보강, 지름 귀납 확인 |
+| virtual-species | 한 줄 블록 넷을 나눔, 본문 합 기호를 블록으로, 자리 표현과 로의 제목 고침, xe^{-x} 부호와 지수생성함수 값 확인 |
+| vizing-theorem | `\_` 제거, 블록 뒤 이다 고침, 증명 요지와 증명 접두 고침, 닿다 표현 고침, K_n 과 Shannon 하한 확인 |
+| snarks | 붙은 표현과 자리 표현 고침, 홀짝 보조정리 블록 앞 문장으로, 꽃 snark 와 Petersen 이웃 확인 |
+| cycle-double-cover-conjecture | `\_` 제거, 피동 둘 고침, Z2^2 와 Z2^3 흐름의 덮는 횟수 확인 |
+| fulkerson-conjecture | 붙은 표현과 증명 접두 고침, 피동 고침, Petersen 매칭 여섯과 홀짝 계산 확인 |
+| strong-cycle-double-cover-conjecture | `\_` 와 text 제거, 사각형을 말로, 관계 제목을 견주기로, 에서의 셋 고침, K_4 덮개와 A, B 확인 |
+| partitions | qquad 와 tfrac 제거, 본문 곱과 합을 말이나 블록으로, 블록 뒤 이다 고침, 긴 합 줄임, n=400 오차 2.25 퍼센트로 문장 고침, p(5) 확인 |
+| dyson-rank-crank | `\_` 제거, q 포흐하머 기호를 P_n 으로, qquad 블록을 gathered 로, 긴 분할 목록을 순서쌍으로, p(4)와 p(6)의 rank, crank 를 node 로 확인 |
+| plane-partitions | `\_` 제거, qquad 와 본문 합, 곱, 분수 고침, 다음과 같다 고침, 피동 고침, pp 계수와 상자 공식 20 과 행렬식 확인 |
 
 ## 남긴 문제
 
