@@ -6,21 +6,21 @@
 
 # 직관
 
-$2\times n$ 판을 $1\times 2$ 도미노로 빈틈없이 덮는 방법의 수는 판의 칸을 꼭짓점으로, 이웃한 두 칸을 변으로 둔 격자 그래프의 [매칭](matchings.md) 가운데 모든 꼭짓점을 덮는 것, 곧 완전 매칭(perfect matching)의 수다. 이 그래프는 칸을 체스판처럼 두 색으로 나누면 이웃한 칸끼리 색이 다르므로, 이 수는 흰 칸과 검은 칸 사이 인접 행렬의 영구식이고, 영구식은 행렬식에서 부호를 지운 것이다. 행렬식은 빨리 계산되지만 부호가 붙어서 항들이 서로 지워진다.
+$2\times n$ 판을 $1\times 2$ 도미노로 빈틈없이 덮는 방법의 수는 판의 칸을 꼭짓점으로, 이웃한 두 칸을 변으로 둔 격자 그래프의 [매칭](matchings.md) 가운데 모든 꼭짓점을 덮는 것, 곧 완전 매칭(perfect matching)의 수다. 이 그래프는 칸을 체스판처럼 두 색으로 나누면 이웃한 칸끼리 색이 다르므로, 이 수는 흰 칸과 검은 칸 사이 인접 행렬의 영구식이고, 영구식은 행렬식에서 부호를 지운 것이다. 행렬식은 빨리 계산되지만 항마다 부호가 있어서 항들이 서로 지워진다.
 
-부호를 지우는 대신 행렬의 성분에 부호를 미리 붙여, 행렬식의 모든 항이 같은 부호가 되게 할 수 있으면 행렬식의 절댓값이 그대로 매칭 수다. 성분의 부호는 변마다 $+1$ 또는 $-1$ 을 고르는 것이고, 평면 그래프에서는 각 면의 둘레를 따라 부호를 맞추는 규칙 하나로 이 선택이 항상 가능하다.
+부호를 지우는 대신 행렬의 성분에 부호를 미리 정해, 행렬식의 모든 항이 같은 부호가 되게 할 수 있으면 행렬식의 절댓값이 그대로 매칭 수다. 성분의 부호는 변마다 $+1$ 또는 $-1$ 을 고르는 것이고, 평면 그래프에서는 각 면의 둘레를 따라 부호를 맞추는 규칙 하나로 이 선택이 항상 가능하다.
 
 # 정의
 
 ## Pfaffian
 
-$2n\times 2n$ 반대칭 행렬(skew-symmetric matrix) $A$($A^{\mathsf T}=-A$)의 **Pfaffian** 은
+$2n\times 2n$ 반대칭 행렬(skew-symmetric matrix) $A$($A^{\mathsf T}=-A$)의 **Pfaffian** 은 다음 값이다.
 
 $$
 \mathrm{Pf}(A)=\sum_{M}\mathrm{sgn}(M)\prod_{\lbrace i,j\rbrace\in M,\thinspace i\lt j}a_{ij}
 $$
 
-이다. 합은 $\lbrace 1,\dots,2n\rbrace$ 의 완전 매칭 $M=\lbrace\lbrace i_1,j_1\rbrace,\dots,\lbrace i_n,j_n\rbrace\rbrace$ ($i_k\lt j_k$) 전체에 걸치고, $\mathrm{sgn}(M)$ 은 순열 $i_1j_1i_2j_2\cdots i_nj_n$ 의 부호다. A. Cayley 의 정리로 $\mathrm{Pf}(A)^2=\det A$ 다. $4\times 4$ 이면 완전 매칭이 셋이고 $\mathrm{Pf}(A)=a_{12}a_{34}-a_{13}a_{24}+a_{14}a_{23}$ 이다.
+합은 $\lbrace 1,\dots,2n\rbrace$ 의 완전 매칭 $M=\lbrace\lbrace i_1,j_1\rbrace,\dots,\lbrace i_n,j_n\rbrace\rbrace$ ($i_k\lt j_k$) 전체에 걸치고, $\mathrm{sgn}(M)$ 은 순열 $i_1j_1i_2j_2\cdots i_nj_n$ 의 부호다. A. Cayley 의 정리로 $\mathrm{Pf}(A)^2=\det A$ 다. $4\times 4$ 이면 완전 매칭이 셋이고 $\mathrm{Pf}(A)=a_{12}a_{34}-a_{13}a_{24}+a_{14}a_{23}$ 이다.
 
 ## Kasteleyn 방향
 
@@ -32,13 +32,7 @@ $2\times 2$ 판의 그래프는 위 왼쪽 $1$, 위 오른쪽 $2$, 아래 오른
 
 ## Kasteleyn 정리
 
-정리. 꼭짓점이 짝수 개인 평면 그래프 $G$ 에는 Kasteleyn 방향이 있고, 그 방향 $\vec G$ 에 대해
-
-$$
-\lvert\mathrm{Pf}(A(\vec G))\rvert=\text{(}G\text{ 의 완전 매칭 수)}
-$$
-
-이다. P. W. Kasteleyn 이 1961 년과 1967 년에 증명했다[^1]. Pfaffian 의 제곱은 행렬식이므로 이 수는 다항시간에 계산되고, 이 계산법을 Fisher–Kasteleyn–Temperley 알고리즘(FKT algorithm)이라 한다.
+정리. 꼭짓점이 짝수 개인 평면 그래프 $G$ 에는 Kasteleyn 방향이 있고, 그 방향 $\vec G$ 에 대해 $\lvert\mathrm{Pf}(A(\vec G))\rvert$ 는 $G$ 의 완전 매칭 수와 같다. P. W. Kasteleyn 이 1961 년과 1967 년에 증명했다[^1]. Pfaffian 의 제곱은 행렬식이므로 이 수는 다항시간에 계산되고, 이 계산법을 Fisher–Kasteleyn–Temperley 알고리즘(FKT algorithm)이라 한다.
 
 증명의 요지. 존재는 신장트리(spanning tree)의 변에 방향을 아무렇게나 준 뒤, 나머지 변을 바깥에서 안으로 면을 하나씩 닫으며 그 면의 조건이 맞게 정하는 것으로 얻는다. 같음은 두 완전 매칭 $M,M'$ 의 항의 부호를 비교해 보인다. $M\cup M'$ 은 길이가 짝수인 순환들로 나뉘고, 두 항의 부호 비는 순환마다 시계 방향 변 수의 홀짝으로 정해진다.
 
@@ -46,13 +40,13 @@ $$
 
 ## 도미노 덮기의 수
 
-정리. $m\times n$ 판을 도미노로 덮는 방법의 수는
+정리. $m\times n$ 판을 도미노로 덮는 방법의 수는 다음 값이다.
 
 $$
 \prod_{j=1}^{\lceil m/2\rceil}\prod_{k=1}^{\lceil n/2\rceil}\Big(4\cos^2\frac{\pi j}{m+1}+4\cos^2\frac{\pi k}{n+1}\Big)
 $$
 
-이다. H. N. V. Temperley 와 M. E. Fisher 가 Kasteleyn 과 독립적으로 1961 년에 계산했다[^2]. $2\times 2$ 판은 $2$ 가지, $8\times 8$ 판은 $12988816$ 가지다.
+H. N. V. Temperley 와 M. E. Fisher 가 Kasteleyn 과 독립적으로 1961 년에 계산했다[^2]. $2\times 2$ 판은 $2$ 가지, $8\times 8$ 판은 $12988816$ 가지다.
 
 격자의 Kasteleyn 행렬은 일차원 경로 행렬 둘의 [텐서곱](tensor-products.md) 꼴로 쓰여 [고윳값](eigenvalues.md)이 $2\cos$ 꼴로 계산되고, 그 곱이 위 식이다.
 

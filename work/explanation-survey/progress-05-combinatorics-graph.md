@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 183 / 335. 다음 문서는 184번 kahn-lovasz-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 193 / 335. 다음 문서는 194번 roth-theorem-arithmetic-progressions.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -191,6 +191,16 @@
 | permanent | 인라인 곱과 합을 말로, 정의 블록 뒤 "이다" 정리, "붙인" 두 곳 교정 |
 | bregman-inequality | 인라인 분수와 긴 부등식을 말로, `\text` 제거, van der Waerden 적용에 열 합 조건 보충, "누른다" 교정 |
 | hafnian | `\_` 제거, 블록 뒤 "이다" 시작 문장 정리, 적률생성함수를 블록으로, 제목 "과의 관계"와 "붙인" 교정 |
+| kahn-lovasz-theorem | Brègman 단계의 인라인 곱을 말로, "누르는" 교정 |
+| kasteleyn-theorem | Pfaffian 과 도미노 공식을 "다음 값" 블록으로, 정리 블록의 `\text` 를 말로, "붙어/붙여" 교정 |
+| aztec-diamond | `\_` 와 `}_` 제거, 굵은 정리 머리 해제, 제목 "교대 부호 행렬로 세기", "과의 비교" 교정 |
+| push-relabel-algorithm | 한 줄 블록 분리, 높이 함수와 relabel 집합 표기를 말로, "보고되었다"를 능동으로 |
+| cost-scaling-algorithm | `\_` 제거, ε-최적 정의를 블록으로, 순환 비용 문장 정리, "과의 비교" 교정 |
+| quadratic-assignment-problem | `\_` 와 `\text{–}` 제거, "자리"를 위치로, Gilmore–Lawler 문장과 "이름이 붙었다" 교정 |
+| bruck-ryser-chowla | 블록 앞 "다음" 도입과 뒤 "이다" 제거, 두 이차형식 블록 분리, 긴 인라인을 말로, 피동을 능동으로 |
+| ramanujan-graphs | `\_` 제거, Deligne 경계 블록 분리, "닿는/누른다/붙으므로/와의" 교정 |
+| rigidity-theory | "맞붙인" 교정 |
+| cluster-algebras | 직관 절 값들을 gathered 블록으로, 변이 규칙의 cases 와 `\text` 를 말로, "닿는/에서의/붙인" 교정 |
 
 ## 남긴 문제
 

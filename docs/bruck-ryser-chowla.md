@@ -6,13 +6,11 @@
 
 # 직관
 
-[조합적 설계](block-designs.md) 문서의 대칭 설계에서 매개변수 $(v,k,\lambda)=(22,7,2)$ 는 $k(k-1)=42=\lambda(v-1)$ 을 만족한다. 원소를 행, 블록을 열로 두고 원소가 블록에 들어 있으면 $1$, 아니면 $0$ 인 $22\times 22$ 결합행렬 $N$ 을 만든다고 하자. $NN^{\mathsf T}$ 의 $(x,y)$ 성분은 $x$ 와 $y$ 를 함께 담은 블록 수이므로 대각에서 $7$, 나머지에서 $2$ 다. $J$ 를 성분이 모두 $1$ 인 [행렬](matrices.md)이라 하면
+[조합적 설계](block-designs.md) 문서의 대칭 설계에서 매개변수 $(v,k,\lambda)=(22,7,2)$ 는 $k(k-1)=42=\lambda(v-1)$ 을 만족한다. 원소를 행, 블록을 열로 두고 원소가 블록에 들어 있으면 $1$, 아니면 $0$ 인 $22\times 22$ 결합행렬 $N$ 을 만든다고 하자. $NN^{\mathsf T}$ 의 $(x,y)$ 성분은 $x$ 와 $y$ 를 함께 담은 블록 수이므로 대각에서 $7$, 나머지에서 $2$ 다. $J$ 를 성분이 모두 $1$ 인 [행렬](matrices.md)이라 하면 다음이 성립한다.
 
 $$
 NN^{\mathsf T}=5I+2J
 $$
-
-이다.
 
 이 행렬의 [행렬식](determinants.md)을 구한다. 성분이 모두 $1$ 인 벡터에서 $5I+2J$ 의 값은 $5+2\cdot 22=49$ 배이고, 성분의 합이 $0$ 인 벡터 $21$ 차원에서는 $5$ 배다. 따라서 $\det(NN^{\mathsf T})=49\cdot 5^{21}$ 이다.
 
@@ -22,7 +20,7 @@ $$
 
 원소 $v$ 개, 블록 $v$ 개로, 블록마다 원소가 $k$ 개이고 서로 다른 두 원소를 함께 담은 블록이 정확히 $\lambda$ 개인 설계를 대칭 $(v,k,\lambda)$ 설계라 한다. $0\lt\lambda\lt k\lt v-1$ 로 둔다.
 
-$n=k-\lambda$ 를 설계의 **차수(order)** 라 한다. 직관 절의 매개변수는 차수 $5$ 다. 차수 $n$ 인 [유한 사영평면](finite-projective-planes.md)은 대칭 $(n^2+n+1,n+1,1)$ 설계이고 차수가 $n$ 이다.
+$n=k-\lambda$ 를 설계의 **차수(order)** 라 한다. 직관 절의 매개변수는 차수 $5$ 다. 차수 $n$ 인 [유한 사영평면](finite-projective-planes.md)은 $v=n^2+n+1$, $k=n+1$, $\lambda=1$ 인 대칭 설계이고, 설계의 차수도 $n$ 이다.
 
 # 성질
 
@@ -39,27 +37,30 @@ $$
 
 ## 짝수 경우의 증명
 
-결합행렬은 $NN^{\mathsf T}=(k-\lambda)I+\lambda J$ 를 만족한다. 직관 절과 같이 [고윳값](eigenvalues.md)은 $k-\lambda+\lambda v$ 가 한 번, $k-\lambda$ 가 $v-1$ 번이다. 매개변수의 관계 $\lambda(v-1)=k(k-1)$ 에서 $k-\lambda+\lambda v=k^2$ 이므로
+결합행렬은 $NN^{\mathsf T}=(k-\lambda)I+\lambda J$ 를 만족한다. 직관 절과 같이 [고윳값](eigenvalues.md)은 $k-\lambda+\lambda v$ 가 한 번, $k-\lambda$ 가 $v-1$ 번이다. 매개변수의 관계 $\lambda(v-1)=k(k-1)$ 에서 $k-\lambda+\lambda v=k^2$ 이므로 다음이 성립한다.
 
 $$
 (\det N)^2=k^2(k-\lambda)^{v-1}
 $$
 
-이다. $v-1$ 이 홀수이므로 $k-\lambda$ 가 제곱수여야 한다.
+$v-1$ 이 홀수이므로 $k-\lambda$ 가 제곱수여야 한다.
 
 ## 홀수 경우의 증명
 
-$NN^{\mathsf T}=(k-\lambda)I+\lambda J$ 는 유리수 계수의 이차형식
+$NN^{\mathsf T}=(k-\lambda)I+\lambda J$ 는 유리수 계수의 다음 두 이차형식이 $y=N^{\mathsf T}x$ 로 같아진다는 뜻이다[^1].
 
 $$
-y_1^2+\cdots+y_v^2,\qquad (k-\lambda)(x_1^2+\cdots+x_v^2)+\lambda(x_1+\cdots+x_v)^2
+\begin{gathered}
+y_1^2+\cdots+y_v^2\cr
+(k-\lambda)(x_1^2+\cdots+x_v^2)+\lambda(x_1+\cdots+x_v)^2
+\end{gathered}
 $$
 
-이 $y=N^{\mathsf T}x$ 로 같아진다는 뜻이다[^1]. [Lagrange 네 제곱수 정리](four-squares-theorem.md)로 $k-\lambda=a_1^2+a_2^2+a_3^2+a_4^2$ 로 쓰고, Euler 의 네 제곱수 항등식으로 변수 네 개씩 $(k-\lambda)(x_1^2+\cdots+x_4^2)$ 를 $w_1^2+\cdots+w_4^2$ 로 바꾼다. 그 뒤 $y_i$ 를 $w_i$ 나 $-w_i$ 와 같아지도록 유리수 범위에서 차례로 고르면, 남은 변수 하나에 대한 식에서 위의 방정식이 나온다.
+[Lagrange 네 제곱수 정리](four-squares-theorem.md)로 $k-\lambda$ 를 네 제곱수 $a_1^2,\dots,a_4^2$ 의 합으로 쓰고, Euler 의 네 제곱수 항등식으로 변수 네 개씩 $(k-\lambda)(x_1^2+\cdots+x_4^2)$ 를 $w_1^2+\cdots+w_4^2$ 로 바꾼다. 그 뒤 $y_i$ 를 $w_i$ 나 $-w_i$ 와 같아지도록 유리수 범위에서 차례로 고르면, 남은 변수 하나에 대한 식에서 위의 방정식이 나온다.
 
 ## 사영평면
 
-차수 $n$ 의 사영평면은 $v=n^2+n+1$ 이 홀수이고 $(v-1)/2=n(n+1)/2$ 다. $n\equiv 1,2\pmod 4$ 이면 이 값이 홀수여서 방정식이 $x^2+z^2=ny^2$ 이다. 이 식에 $y\ne 0$ 인 정수해가 있는 것은 $n$ 이 두 정수의 제곱의 합인 것과 동치이므로[^1], $n\equiv 1,2\pmod 4$ 인 차수 $n$ 의 사영평면이 있으면 $n$ 은 두 제곱수의 합이다. $n=6$ 은 $6\equiv 2$ 이고 두 제곱수의 합이 아니므로 차수 $6$ 의 사영평면은 없다. $n=10=1+9$ 는 이 조건을 통과하지만 계산기 탐색으로 없음이 증명되었다[^2].
+차수 $n$ 의 사영평면은 $v=n^2+n+1$ 이 홀수이고 $(v-1)/2=n(n+1)/2$ 다. $n\equiv 1,2\pmod 4$ 이면 이 값이 홀수여서 방정식이 $x^2+z^2=ny^2$ 이다. 이 식에 $y\ne 0$ 인 정수해가 있는 것은 $n$ 이 두 정수의 제곱의 합인 것과 동치이므로[^1], $n\equiv 1,2\pmod 4$ 인 차수 $n$ 의 사영평면이 있으면 $n$ 은 두 제곱수의 합이다. $n=6$ 은 $6\equiv 2$ 이고 두 제곱수의 합이 아니므로 차수 $6$ 의 사영평면은 없다. $n=10=1+9$ 는 이 조건을 통과하지만 Lam, Thiel, Swiercz 가 컴퓨터 탐색으로 없음을 증명했다[^2].
 
 ## 홀수 경우의 예
 

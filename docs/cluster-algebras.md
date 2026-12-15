@@ -12,10 +12,15 @@ $$
 x_{m+1}=\frac{x_m+1}{x_{m-1}}
 $$
 
-$x_1=a$, $x_2=b$ 로 두고 계산한다.
+$x_1=a$, $x_2=b$ 로 두고 계산하면 다음 값이 나온다.
 
 $$
-x_3=\frac{b+1}{a},\qquad x_4=\frac{a+b+1}{ab},\qquad x_5=\frac{a+1}{b},\qquad x_6=a,\qquad x_7=b
+\begin{gathered}
+x_3=\frac{b+1}{a}\cr
+x_4=\frac{a+b+1}{ab}\cr
+x_5=\frac{a+1}{b}\cr
+x_6=a,\ x_7=b
+\end{gathered}
 $$
 
 $x_5$ 는 $x_5=(x_4+1)/x_3$ 에서 분자가 $(a+1)(b+1)/(ab)$ 로 인수분해되어 분모의 $b+1$ 이 약분된 결과다. 수열은 주기 $5$ 로 되풀이된다.
@@ -31,26 +36,26 @@ $x_5$ 는 $x_5=(x_4+1)/x_3$ 에서 분자가 $(a+1)(b+1)/(ab)$ 로 인수분해�
 - $\mathbf x=(x_1,\dots,x_n)$ 은 $\mathcal F$ 를 $\mathbb Q$ 위에서 생성하는 대수적으로 독립인 원소들이고, 이것을 **클러스터(cluster)** 라 한다.
 - $B=(b_{ij})$ 는 정수 $n\times n$ [행렬](matrices.md)이고, 양의 대각행렬 $D$ 가 있어 $DB$ 가 교대행렬이다. 이것을 **교환 행렬(exchange matrix)** 이라 한다.
 
-$k\in\lbrace 1,\dots,n\rbrace$ 방향의 **변이(mutation)** $\mu_k$ 는 시드 $(\mathbf x,B)$ 를 $(\mathbf x^\prime,B^\prime)$ 으로 보낸다. $x_k$ 만 바뀌고 다른 $x_i$ 는 그대로다.
+$k\in\lbrace 1,\dots,n\rbrace$ 방향의 **변이(mutation)** $\mu_k$ 는 시드 $(\mathbf x,B)$ 를 $(\mathbf x^\prime,B^\prime)$ 으로 보낸다. $x_k$ 만 바뀌고 다른 $x_i$ 는 그대로다. 새 값 $x_k^\prime$ 은 다음 **교환 관계(exchange relation)** 로 정한다.
 
 $$
 x_k x_k^\prime=\prod_{b_{ik}\gt 0}x_i^{b_{ik}}+\prod_{b_{ik}\lt 0}x_i^{-b_{ik}}
 $$
 
-$$
-b_{ij}^\prime=\begin{cases}-b_{ij} & i=k\text{ 또는 }j=k\cr b_{ij}+\dfrac{\vert b_{ik}\vert b_{kj}+b_{ik}\vert b_{kj}\vert}{2} & \text{그 밖}\end{cases}
-$$
+$B^\prime$ 은 $i=k$ 이거나 $j=k$ 인 성분에서 $b_{ij}^\prime=-b_{ij}$ 이고, 그 밖의 성분에서는 다음 값이다.
 
-첫 식이 **교환 관계(exchange relation)** 다.
+$$
+b_{ij}^\prime=b_{ij}+\frac{\vert b_{ik}\vert b_{kj}+b_{ik}\vert b_{kj}\vert}{2}
+$$
 
 ## 클러스터 대수
 
-초기 시드에서 변이를 유한 번 해서 닿는 시드 전부의 클러스터에 나오는 원소를 **클러스터 변수(cluster variable)** 라 한다. 클러스터 변수 전부로 생성한 $\mathcal F$ 의 $\mathbb Z$ 부분대수가 **클러스터 대수(cluster algebra)** $\mathcal A(B)$ 다.
+초기 시드에서 변이를 유한 번 해서 얻는 시드 전부의 클러스터에 나오는 원소를 **클러스터 변수(cluster variable)** 라 한다. 클러스터 변수 전부로 생성한 $\mathcal F$ 의 $\mathbb Z$ 부분대수가 **클러스터 대수(cluster algebra)** $\mathcal A(B)$ 다.
 
-$B$ 가 교대행렬이면 $B$ 를 꼭짓점 $1,\dots,n$ 위의 화살표 그림으로 적는다. $b_{ij}\gt 0$ 이면 $i$ 에서 $j$ 로 화살표 $b_{ij}$ 개를 긋는다. 이 그림이 **화살집(quiver)** 이다. 꼭짓점 $k$ 에서의 변이는 화살집에서 다음 셋으로 적힌다.
+$B$ 가 교대행렬이면 $B$ 를 꼭짓점 $1,\dots,n$ 위의 화살표 그림으로 적는다. $b_{ij}\gt 0$ 이면 $i$ 에서 $j$ 로 화살표 $b_{ij}$ 개를 긋는다. 이 그림이 **화살집(quiver)** 이다. 꼭짓점 $k$ 방향의 변이를 화살집에서 적으면 다음 세 단계다.
 
 1. 경로 $i\to k\to j$ 마다 화살표 $i\to j$ 를 하나 더한다.
-2. $k$ 에 닿는 화살표의 방향을 모두 뒤집는다.
+2. $k$ 를 끝점으로 갖는 화살표의 방향을 모두 뒤집는다.
 3. 길이 $2$ 인 순환 $i\to j\to i$ 를 생기는 대로 지운다.
 
 직관 절의 점화식은 $n=2$ 이고 $B$ 의 첫 행이 $(0,1)$, 둘째 행이 $(-1,0)$ 일 때 $\mu_1$ 과 $\mu_2$ 를 번갈아 한 것이다. 교환 관계가 $x_1x_1^\prime=1+x_2$ 와 $x_2x_2^\prime=x_1^\prime+1$ 이 된다.
@@ -77,7 +82,7 @@ Laurent 다항식의 계수가 모두 음이 아닌 정수라는 양수성(posit
 
 $B$ 에서 대각성분이 $2$ 이고 비대각성분이 $-\vert b_{ij}\vert$ 인 행렬 $A(B)$ 를 $B$ 의 Cartan 동반(Cartan companion)이라 한다.
 
-Fomin 과 Zelevinsky 의 유한형 분류(finite type classification)에 따르면 클러스터 변수가 유한 개인 것과, 변이로 닿는 어떤 시드의 $A(B)$ 가 유한형 Cartan 행렬인 것이 동치다. 유한형 클러스터 대수는 Dynkin 도형 $A_n,B_n,C_n,D_n,E_6,E_7,E_8,F_4,G_2$ 로 분류된다[^4].
+Fomin 과 Zelevinsky 의 유한형 분류(finite type classification)에 따르면 클러스터 변수가 유한 개인 것과, 변이로 얻는 어떤 시드의 $A(B)$ 가 유한형 Cartan 행렬인 것이 동치다. 유한형 클러스터 대수는 Dynkin 도형 $A_n,B_n,C_n,D_n,E_6,E_7,E_8,F_4,G_2$ 로 분류된다[^4].
 
 이분 꼴의 초기 시드를 잡으면, 초기 변수가 아닌 클러스터 변수는 분모의 지수 벡터로 양의 근과 일대일 대응한다. 그래서 클러스터 변수의 개수는 양의 근의 개수에 랭크(rank) $n$ 을 더한 것이다. 직관 절의 $A_2$ 에서 분모 $a,\thinspace ab,\thinspace b$ 가 양의 근 $\alpha_1,\thinspace\alpha_1+\alpha_2,\thinspace\alpha_2$ 에 대응하고, 클러스터 변수가 $3+2=5$ 개다.
 
@@ -101,7 +106,7 @@ $$
 
 # 활용
 
-- [Grassmann 다양체](grassmannian.md)의 좌표환. Grassmann 다양체 $\mathrm{Gr}(2,n)$ 의 Plücker 좌표(Plücker coordinate) $p_{ij}$ 는 Ptolemy 관계와 같은 꼴의 Plücker 관계를 만족한다. 그래서 $\mathrm{Gr}(2,n)$ 의 동차좌표환이 $A_{n-3}$ 형 클러스터 대수에 경계 변 $p_{i,i+1}$ 을 계수로 붙인 것이다. Scott 은 일반 $\mathrm{Gr}(k,n)$ 의 좌표환에도 클러스터 구조가 있음을 보였다[^5].
+- [Grassmann 다양체](grassmannian.md)의 좌표환. Grassmann 다양체 $\mathrm{Gr}(2,n)$ 의 Plücker 좌표(Plücker coordinate) $p_{ij}$ 는 Ptolemy 관계와 같은 꼴의 Plücker 관계를 만족한다. 그래서 $\mathrm{Gr}(2,n)$ 의 동차좌표환이 $A_{n-3}$ 형 클러스터 대수에 경계 변 $p_{i,i+1}$ 을 계수로 넣은 것이다. Scott 은 일반 $\mathrm{Gr}(k,n)$ 의 좌표환에도 클러스터 구조가 있음을 보였다[^5].
 - 곡면의 좌표. [Teichmüller 공간](teichmuller-space.md)에서 구멍 난 곡면의 이상 삼각분할(ideal triangulation)마다 Penner 의 λ 길이(lambda length)가 좌표를 주고, 두 삼각분할 사이의 뒤집기에서 λ 길이가 Ptolemy 관계로 바뀐다. 곡면의 삼각분할이 클러스터를, 뒤집기가 변이를 준다.
 - [정확한 WKB](exact-wkb.md)(Wentzel–Kramers–Brillouin) 해석. 정확한 WKB 해석의 Delabaere–Dillinger–Pham 공식에서 Stokes 그래프가 바뀔 때 Voros 기호가 받는 변환이 클러스터 변이의 꼴이다.
 

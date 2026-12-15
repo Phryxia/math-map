@@ -2,11 +2,11 @@
 
 # 개요
 
-**Ramanujan 그래프(Ramanujan graph)** 는 정점마다 이웃 수가 같은 그래프 가운데 고윳값으로 잰 섞임이 가능한 한 가장 좋은 그래프다. 정점마다 연결선이 $d$ 개인 통신망을 크게 만들수록, 망 위를 무작위로 걷는 신호가 고르게 퍼지는 빠르기에는 넘을 수 없는 한계가 있다. 그 한계에 닿는 망을 정점 수를 얼마든지 키우며 만드는 것이 문제이고, [행렬](matrices.md)군의 [Cayley 그래프](cayley-graphs.md)로 만들어 그 고윳값을 정수론의 부등식으로 누른다.
+**Ramanujan 그래프(Ramanujan graph)** 는 정점마다 이웃 수가 같은 그래프 가운데 고윳값으로 잰 섞임이 가능한 한 가장 좋은 그래프다. 정점마다 연결선이 $d$ 개인 통신망을 크게 만들수록, 망 위를 무작위로 걷는 신호가 고르게 퍼지는 빠르기에는 넘을 수 없는 한계가 있다. 그 한계에 이르는 망을 정점 수를 얼마든지 키우며 만드는 것이 문제이고, [행렬](matrices.md)군의 [Cayley 그래프](cayley-graphs.md)로 만들어 그 고윳값에 정수론의 부등식으로 상한을 준다.
 
 # 직관
 
-정점마다 연결선이 $3$ 개인 통신망에서 신호가 한 정점에서 출발해 매 단계 이웃 셋 가운데 하나로 무작위로 옮겨 간다. 아래 정의 절의 그림인 [Petersen 그래프](petersen-graph.md)에서 이렇게 걸으면, 각 정점에 있을 확률이 모든 정점에서 $1/10$ 인 고른 상태와의 차이가 한 단계마다 $2/3$ 배 이하로 줄어든다. $2/3$ 의 $2$ 는 인접행렬의 고윳값 가운데 $3$ 을 뺀 것의 절댓값 최대이고, 이 값 $\lambda$ 가 작을수록 신호가 빨리 퍼진다.
+정점마다 연결선이 $3$ 개인 통신망에서 신호가 한 정점에서 출발해 매 단계 이웃 셋 가운데 하나로 무작위로 옮겨 간다. 아래 정의 절의 그림인 [Petersen 그래프](petersen-graph.md)에서 이렇게 걸으면, 각 정점에 있을 확률이 모든 정점에서 $1/10$ 인 고른 상태에서 벗어난 정도가 한 단계마다 $2/3$ 배 이하로 줄어든다. $2/3$ 의 $2$ 는 인접행렬의 고윳값 가운데 $3$ 을 뺀 것의 절댓값 최대이고, 이 값 $\lambda$ 가 작을수록 신호가 빨리 퍼진다.
 
 망을 크게 만들면 $\lambda$ 를 마음대로 줄일 수 없다. 연결선이 $d$ 개인 망에서는 정점 수가 커질수록 $\lambda$ 의 가장 작은 값이 $2\sqrt{d-1}$ 에 가까워지고, $d=3$ 이면 $2\sqrt2\approx 2.83$ 이다. Petersen 그래프처럼 작은 그래프에서 $\lambda\le 2\sqrt{d-1}$ 을 맞추기는 쉽지만, 정점 수를 한없이 키우면서 이 부등식을 지키는 그래프를 만드는 것이 이 문서의 문제다.
 
@@ -28,7 +28,7 @@ $$
 
 ## LPS 구성
 
-LPS(Lubotzky–Phillips–Sarnak) 구성은 다음 Cayley 그래프(Cayley graph)다. $p,q$ 를 $4$ 로 나눈 나머지가 1 인 서로 다른 소수라 하자. $p$ 가 $\mathbb F_q$ 에서 제곱잉여인지에 따라 $\mathrm{PSL}\_2(\mathbb F_q)$ 또는 $\mathrm{PGL}\_2(\mathbb F_q)$ 를 택하고, $x_0^2+x_1^2+x_2^2+x_3^2=p$ 의 해에서 만든 $p+1$ 개의 원소를 생성집합으로 하는 Cayley 그래프가 $X^{p,q}$ 다. 이 그래프는 $(p+1)$ 정규이고 Ramanujan 이다.
+LPS(Lubotzky–Phillips–Sarnak) 구성은 다음 Cayley 그래프(Cayley graph)다. $p,q$ 를 $4$ 로 나눈 나머지가 1 인 서로 다른 소수라 하자. $p$ 가 $\mathbb F_q$ 에서 제곱잉여인지에 따라 $\mathrm{PSL_2}(\mathbb F_q)$ 또는 $\mathrm{PGL_2}(\mathbb F_q)$ 를 택하고, $p$ 를 네 정수 $x_0,\dots,x_3$ 의 제곱의 합으로 쓰는 해에서 만든 $p+1$ 개의 원소를 생성집합으로 하는 Cayley 그래프가 $X^{p,q}$ 다. 이 그래프는 $(p+1)$ 정규이고 Ramanujan 이다.
 
 # 성질
 
@@ -44,10 +44,10 @@ $d$ 정규 무한 나무의 인접작용소는 스펙트럼 반지름이 $2\sqrt
 
 ## LPS 증명의 요지
 
-소수 $p$ 를 [네 제곱수의 합](four-squares-theorem.md)으로 쓰는 방법의 개수가 $8(p+1)$ 이라는 Jacobi 정리가 [사원수 대수](quaternion-algebras.md)에서 $p+1$ 개의 생성원을 준다. 이 Cayley 그래프의 고윳값은 [군의 표현](group-representations.md)으로 계산되고, 사원수 대수 위 자기동형 형식(automorphic form)의 Hecke 고윳값이다. [Jacquet–Langlands 대응](jacquet-langlands.md)으로 이를 무게 2 첨점형식의 계수 $a_p$ 로 옮기면 Deligne 이 증명한 Ramanujan 추측의 경계가 적용되고, 차수가 $d=p+1$ 이므로 그래프 쪽 부등식이 나온다.
+소수 $p$ 를 [네 제곱수의 합](four-squares-theorem.md)으로 쓰는 방법의 개수가 $8(p+1)$ 이라는 Jacobi 정리가 [사원수 대수](quaternion-algebras.md)에서 $p+1$ 개의 생성원을 준다. 이 Cayley 그래프의 고윳값은 [군의 표현](group-representations.md)으로 계산되고, 사원수 대수 위 자기동형 형식(automorphic form)의 Hecke 고윳값이다. [Jacquet–Langlands 대응](jacquet-langlands.md)으로 이를 무게 2 첨점형식의 계수 $a_p$ 로 옮기면 Deligne 이 증명한 Ramanujan 추측의 경계 $\vert a_p\vert\le 2\sqrt p$ 가 적용된다. 차수가 $d=p+1$ 이므로 그래프 쪽에서는 다음 부등식이 나온다.
 
 $$
-\vert a_p\vert\le 2\sqrt p,\qquad d=p+1\ \Rightarrow\ \lambda\le 2\sqrt{d-1}
+\lambda\le 2\sqrt{d-1}
 $$
 
 그래프의 이름은 이 경계에서 왔다. Margulis 도 1988 년에 같은 그래프를 독립적으로 구성했다.
@@ -66,7 +66,7 @@ Marcus, Spielman, Srivastava 는 2015 년에 모든 $d\ge3$ 에 대해 $d$ 정�
 
 ## 무작위 정규 그래프
 
-Friedman 정리(Friedman's theorem)로 무작위 $d$ 정규 그래프는 높은 확률로 $\lambda\le2\sqrt{d-1}+\varepsilon$ 을 만족한다. $\varepsilon$ 이 붙으므로 이 정리는 Ramanujan 그래프의 존재를 주지 않는다.
+Friedman 정리(Friedman's theorem)로 무작위 $d$ 정규 그래프는 높은 확률로 $\lambda\le2\sqrt{d-1}+\varepsilon$ 을 만족한다. $\varepsilon$ 만큼 여유가 있으므로 이 정리는 Ramanujan 그래프의 존재를 주지 않는다.
 
 # 활용
 
