@@ -6,11 +6,13 @@
 
 # 직관
 
-BERT 문서의 미세 조정은 분류용 선형 사상을 붙이고 모형의 모든 가중치를 조금씩 고친다. 학습이 끝나면 각 가중치 행렬 $W_0$ 이 $W_0+\Delta W$ 로 바뀌고, 저장할 것은 $\Delta W$ 다.
+BERT 문서의 미세 조정은 분류용 선형 사상을 더하고 모형의 모든 가중치를 조금씩 고친다. 학습이 끝나면 각 가중치 행렬 $W_0$ 이 $W_0+\Delta W$ 로 바뀌고, 저장할 것은 $\Delta W$ 다.
 
 $3\times 3$ 행렬 하나에서 미세 조정이 다음 변화량을 냈다고 하자.
 
-$$\Delta W=\begin{pmatrix}2&0&-2\cr 4&0&-4\cr 0&0&0\end{pmatrix}$$
+$$
+\Delta W=\begin{pmatrix}2&0&-2\cr 4&0&-4\cr 0&0&0\end{pmatrix}
+$$
 
 둘째 행은 첫째 행의 두 배이고 셋째 행은 $0$ 이므로, 이 행렬은 열벡터 $(1,2,0)^{\mathrm T}$ 와 행벡터 $(2,0,-2)$ 의 곱이다. 수 $9$ 개 대신 $6$ 개를 저장하면 된다.
 
@@ -20,9 +22,11 @@ BERT-base 의 Attention 층 질의 행렬은 $768\times 768$ 이고 수 $589824$
 
 ## 저계수 적응
 
-미리 학습한 가중치 행렬 $W_0\in\mathbb R^{d\times k}$ 와 정수 $r\lt\min(d,k)$ 를 정한다. **저계수 적응** 은 다음 꼴로 층의 출력을 바꾸고, $W_0$ 은 고정한 채 $B$ 와 $A$ 만 학습하는 방법이다[^1].
+미리 학습한 가중치 행렬 $W_0\in\mathbb R^{d\times k}$ 와 정수 $r\lt\min(d,k)$ 를 정한다. **저계수 적응** 은 다음 꼴로 층의 출력을 바꾸고, $W_0$ 은 고정한 채 $B\in\mathbb R^{d\times r}$ 와 $A\in\mathbb R^{r\times k}$ 만 학습하는 방법이다[^1].
 
-$$\mathbf h=W_0\mathbf x+\frac{\alpha}{r}BA\thinspace\mathbf x,\qquad B\in\mathbb R^{d\times r},\quad A\in\mathbb R^{r\times k}$$
+$$
+\mathbf h=W_0\mathbf x+\frac{\alpha}{r}BA\thinspace\mathbf x
+$$
 
 $r$ 을 **적응 계수(adaptation rank)** 라 하고, $\alpha$ 는 $r$ 을 바꿀 때 학습률을 다시 고르지 않도록 곱하는 상수다. 직관 절의 예는 $d=k=3$, $r=1$, $\alpha=1$ 에서 $B=(1,2,0)^{\mathrm T}$, $A=(2,0,-2)$ 인 경우다.
 
@@ -38,25 +42,31 @@ Hu 등은 [Transformer](transformers.md)의 각 층에서 Attention 의 질의 �
 
 ## 표현할 수 있는 변화량
 
-$\lbrace BA: B\in\mathbb R^{d\times r}, A\in\mathbb R^{r\times k}\rbrace$ 는 계수가 $r$ 이하인 $d\times k$ 행렬 전체와 같다.
+$B\in\mathbb R^{d\times r}$ 와 $A\in\mathbb R^{r\times k}$ 를 모두 훑어 얻는 곱 $BA$ 의 모임은 계수가 $r$ 이하인 $d\times k$ 행렬 전체와 같다.
 
 $BA$ 의 열은 $B$ 의 열 $r$ 개의 일차결합이므로 계수가 $r$ 이하다. 거꾸로 계수가 $r$ 이하인 $M$ 은 [특이값 분해](singular-value-decomposition.md) $M=U\Sigma V^{\mathrm T}$ 에서 $0$ 아닌 특이값이 $r$ 개 이하이므로, 앞 $r$ 개의 열만 남겨 $B=U_r\Sigma_r$, $A=V_r^{\mathrm T}$ 로 두면 $M=BA$ 다.
 
 ## 최선의 근사
 
-전체 미세 조정이 낸 변화량 $\Delta W$ 를 계수 $r$ 이하의 행렬로 바꾸어 쓸 때, Frobenius 노름(Frobenius norm)으로 잰 오차가 가장 작은 것은 $\Delta W$ 의 특이값 분해에서 큰 특이값 $r$ 개만 남긴 행렬이다. 이것은 Eckart–Young–Mirsky 정리(Eckart–Young–Mirsky theorem)다. 오차의 제곱은 버린 특이값의 제곱합 $\sum_{i\gt r}\sigma_i^2$ 이다.
+전체 미세 조정이 낸 변화량 $\Delta W$ 를 계수 $r$ 이하의 행렬로 바꾸어 쓸 때, Frobenius 노름(Frobenius norm)으로 잰 오차가 가장 작은 것은 $\Delta W$ 의 특이값 분해에서 큰 특이값 $r$ 개만 남긴 행렬이다. 이것은 Eckart–Young–Mirsky 정리(Eckart–Young–Mirsky theorem)다. 오차의 제곱은 버린 특이값들을 제곱해 모두 더한 값이다.
 
 ## 처음 단계의 기울기
 
-$W=W_0+BA$ 에 대한 손실의 기울기를 $G=\partial\mathcal L/\partial W$ 라 하면 $\alpha=r$ 일 때 다음이 성립한다.
+$W=W_0+BA$ 에 대한 손실의 기울기를 $G=\partial\mathcal L/\partial W$ 라 하면 $\alpha=r$ 일 때 다음 두 식이 성립한다.
 
-$$\frac{\partial\mathcal L}{\partial B}=G\thinspace A^{\mathrm T},\qquad\frac{\partial\mathcal L}{\partial A}=B^{\mathrm T}G$$
+$$
+\frac{\partial\mathcal L}{\partial B}=G\thinspace A^{\mathrm T}
+$$
+
+$$
+\frac{\partial\mathcal L}{\partial A}=B^{\mathrm T}G
+$$
 
 초기값에서 $B=0$ 이므로 $A$ 의 기울기는 $0$ 이고 처음 단계에서는 $B$ 만 움직인다. $B$ 가 $0$ 이 아니게 된 뒤부터 $A$ 도 움직인다.
 
 ## 추론 비용
 
-학습이 끝나면 $W=W_0+\frac{\alpha}{r}BA$ 를 한 번 계산해 저장하므로, 추론할 때 곱셈 수가 원래 모형과 같다. 다른 문제로 바꿀 때는 $\frac{\alpha}{r}BA$ 를 빼고 그 문제의 $\frac{\alpha}{r}B'A'$ 를 더한다.
+학습이 끝나면 $W=W_0+(\alpha/r)BA$ 를 한 번 계산해 저장하므로, 추론할 때 곱셈 수가 원래 모형과 같다. 다른 문제로 바꿀 때는 $(\alpha/r)BA$ 를 빼고 그 문제의 $(\alpha/r)CD$ 를 더한다.
 
 ## 계수에 따른 성능
 

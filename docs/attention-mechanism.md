@@ -6,19 +6,23 @@
 
 # 직관
 
-[단어 임베딩](word-embeddings.md) 문서의 신경망 언어 모형은 앞 $n-1$ 개 낱말의 임베딩을 이어 붙여 [다층 퍼셉트론](multilayer-perceptron.md)에 넣는다. 이어 붙인 벡터에서 각 낱말의 자리가 정해져 있으므로, 주어가 한 칸 앞에 오는 문장과 세 칸 앞에 오는 문장을 서로 다른 가중치로 배워야 한다. 창 밖의 낱말은 아예 보이지 않는다.
+[단어 임베딩](word-embeddings.md) 문서의 신경망 언어 모형은 앞 $n-1$ 개 낱말의 임베딩을 이어 붙여 [다층 퍼셉트론](multilayer-perceptron.md)에 넣는다. 이어 붙인 벡터에서 각 낱말의 위치가 정해져 있으므로, 주어가 한 칸 앞에 오는 문장과 세 칸 앞에 오는 문장을 서로 다른 가중치로 배워야 한다. 창 밖의 낱말은 아예 보이지 않는다.
 
-자리 대신 내용으로 낱말을 고른다. "개가, 공을, 물고" 의 벡터를 둘째 좌표가 다른 짧은 벡터로 두자.
+위치 대신 내용으로 낱말을 고른다. "개가", "공을", "물고" 의 벡터를 차례로 다음 짧은 벡터로 두자.
 
-$$\mathbf k_{\text{개가}}=(1,0),\qquad\mathbf k_{\text{공을}}=(0,1),\qquad\mathbf k_{\text{물고}}=(0.5,0.5)$$
+$$
+\mathbf k_1=(1,0),\quad\mathbf k_2=(0,1),\quad\mathbf k_3=(0.5,0.5)
+$$
 
-"달린다" 자리에서 주어를 찾는 벡터를 $\mathbf q=(2,0)$ 이라 하면, 내적으로 잰 비슷함은 차례로 $2,0,1$ 이다.
+"달린다" 의 위치에서 주어를 찾는 벡터를 $\mathbf q=(2,0)$ 이라 하면, 내적으로 잰 비슷함은 차례로 $2,0,1$ 이다.
 
-점수를 [지수함수](exponential-function.md)에 넣고 합이 $1$ 이 되게 나누면 무게가 나온다.
+점수를 [지수함수](exponential-function.md)에 넣고 합이 $1$ 이 되게 나누면 다음 무게가 나온다.
 
-$$\frac{(e^2,e^0,e^1)}{e^2+e^0+e^1}\approx(0.665,\thinspace 0.090,\thinspace 0.245)$$
+$$
+\frac{(e^2,e^0,e^1)}{e^2+e^0+e^1}\approx(0.665,\thinspace 0.090,\thinspace 0.245)
+$$
 
-세 벡터를 이 무게로 평균하면 $(0.79,\thinspace 0.21)$ 이다. 결과는 "개가" 의 벡터 $(1,0)$ 에 가깝다. "개가" 가 문장의 몇 번째에 있든 계산은 같다. 이렇게 찾는 벡터와의 비슷함으로 무게를 정해 평균하는 계산을 Attention 메커니즘이라 한다.
+세 벡터를 이 무게로 평균하면 $(0.79,\thinspace 0.21)$ 이다. 결과는 "개가" 의 벡터 $(1,0)$ 에 가깝다. "개가" 가 문장의 몇 번째에 있든 계산은 같다. 이렇게 찾는 벡터와 얼마나 비슷한지로 무게를 정해 평균하는 계산을 Attention 메커니즘이라 한다.
 
 # 정의
 
@@ -26,11 +30,15 @@ $$\frac{(e^2,e^0,e^1)}{e^2+e^0+e^1}\approx(0.665,\thinspace 0.090,\thinspace 0.2
 
 **질의(query)** 행렬 $Q\in\mathbb R^{n\times d_k}$, **키(key)** 행렬 $K\in\mathbb R^{m\times d_k}$, **값(value)** 행렬 $V\in\mathbb R^{m\times d_v}$ 에 대해 다음 행렬을 **축척 내적 Attention(scaled dot-product attention)** 이라 한다[^2].
 
-$$\mathrm{Attn}(Q,K,V)=\mathrm{softmax}\Bigl(\frac{QK^{\mathrm T}}{\sqrt{d_k}}\Bigr)V$$
+$$
+\mathrm{Attn}(Q,K,V)=\mathrm{softmax}\Bigl(\frac{QK^{\mathrm T}}{\sqrt{d_k}}\Bigr)V
+$$
 
-softmax 는 행마다 적용한다. $i$ 행 $j$ 열의 무게는 다음과 같고, 출력의 $i$ 행은 $\sum_j a_{ij}\mathbf v_j$ 다.
+softmax 는 행마다 적용한다. $i$ 행 $j$ 열의 무게는 다음과 같고, 출력의 $i$ 행은 값 벡터 $\mathbf v_j$ 를 무게 $a_{ij}$ 로 더한 것이다.
 
-$$a_{ij}=\frac{\exp(\mathbf q_i\cdot\mathbf k_j/\sqrt{d_k})}{\sum_{l}\exp(\mathbf q_i\cdot\mathbf k_l/\sqrt{d_k})}$$
+$$
+a_{ij}=\frac{\exp(\mathbf q_i\cdot\mathbf k_j/\sqrt{d_k})}{\sum_{l}\exp(\mathbf q_i\cdot\mathbf k_l/\sqrt{d_k})}
+$$
 
 직관 절은 $n=1$, $m=3$, $d_k=2$ 이고 $V=K$ 이며, 나누기 $\sqrt{d_k}$ 를 빼고 계산한 것이다.
 
@@ -48,9 +56,11 @@ $W_Q,W_K,W_V$ 를 $h$ 벌 두어 자기 Attention 을 $h$ 번 계산하고, 결�
 
 자기 Attention 은 입력 행의 순서를 바꾸면 출력 행의 순서가 같게 바뀐다. 치환 행렬 $P$ 에 대해 다음이 성립한다.
 
-$$\mathrm{softmax}\bigl(PQK^{\mathrm T}P^{\mathrm T}\bigr)PV=P\thinspace\mathrm{softmax}\bigl(QK^{\mathrm T}\bigr)V$$
+$$
+\mathrm{softmax}\bigl(PQK^{\mathrm T}P^{\mathrm T}\bigr)PV=P\thinspace\mathrm{softmax}\bigl(QK^{\mathrm T}\bigr)V
+$$
 
-행마다의 softmax 는 행의 치환과 열의 치환을 그대로 옮기고, $P^{\mathrm T}P=I$ 다. 그래서 자기 Attention 만으로는 "개가 공을 문다" 와 "공을 개가 문다" 를 가르지 못한다. 낱말 벡터에 자리마다 다른 벡터를 더하는 [위치 부호화](positional-encoding.md)로 순서를 넣는다[^1].
+행마다 적용한 softmax 는 행의 치환과 열의 치환을 그대로 옮기고, $P^{\mathrm T}P=I$ 다. 그래서 자기 Attention 만으로는 "개가 공을 문다" 와 "공을 개가 문다" 를 가르지 못한다. 낱말 벡터에 위치마다 다른 벡터를 더하는 [위치 부호화](positional-encoding.md)로 순서를 넣는다[^1].
 
 ## 축척 상수
 
