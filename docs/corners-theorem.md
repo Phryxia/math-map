@@ -8,7 +8,7 @@
 
 정수에서는 등차수열의 Roth 정리가 일정한 비율 이상의 수를 고르면 $a$, $a+d$, $a+2d$ 꼴의 세 수가 들어 있다고 말한다. 평면에서 같은 물음을 하려면 세 점의 모양을 정해야 한다. 점 $(x,y)$ 와, 거기서 오른쪽으로 $d$ 만큼 간 점, 위로 $d$ 만큼 간 점의 세 점을 모서리라 부른다.
 
-모서리가 없는 집합을 만들어 본다. $0$ 부터 $8$ 까지에서 세 항짜리 등차수열이 없는 집합 $S=\lbrace 0,1,3,4\rbrace$ 를 잡고, $4\times 4$ 격자 $\lbrace 0,1,2,3\rbrace^2$ 에서 $x+2y\in S$ 인 점을 고른다. 다음 여섯 점이 나온다.
+모서리가 없는 집합을 만들어 본다. $0$ 부터 $9$ 까지에서 세 항짜리 등차수열이 없는 집합 $S=\lbrace 0,1,3,4\rbrace$ 를 잡고, $4\times 4$ 격자 $\lbrace 0,1,2,3\rbrace^2$ 에서 $x+2y\in S$ 인 점을 고른다. 다음 여섯 점이 나온다.
 
 $$
 (0,0),\ (1,0),\ (3,0),\ (1,1),\ (2,1),\ (0,2)
@@ -26,7 +26,7 @@ $$
 
 ## Ajtai–Szemerédi 정리
 
-임의의 $\delta\gt 0$ 에 대해 $N\_0(\delta)$ 가 있어서, $N\ge N_0$ 이고 $A\subseteq\lbrace 1,\dots,N\rbrace^2$ 가 $\lvert A\rvert\ge\delta N^2$ 이면 $A$ 는 모서리를 포함한다[^1]. 모서리 없는 집합의 최대 크기는 $o(N^2)$ 이다.
+임의의 $\delta\gt 0$ 에 대해 $N_0(\delta)$ 가 있어서, $N\ge N_0$ 이고 $A\subseteq\lbrace 1,\dots,N\rbrace^2$ 가 $\lvert A\rvert\ge\delta N^2$ 이면 $A$ 는 모서리를 포함한다[^1]. 모서리 없는 집합의 최대 크기는 $o(N^2)$ 이다.
 
 증명의 요지. Solymosi 의 증명은 [Ruzsa–Szemerédi 문제](ruzsa-szemeredi-problem.md)의 상한을 쓴다[^2]. 가로줄 $y=b$, 세로줄 $x=a$, 대각선 $x+y=s$ 를 정점으로 두고, $A$ 의 점마다 그 점을 지나는 세 직선을 서로 이어 삼각형 하나를 만든다. 정점은 $4N$ 개 미만이고 간선은 $3\lvert A\rvert$ 개다.
 
@@ -36,7 +36,7 @@ $$
 
 Ajtai–Szemerédi 정리는 등차수열의 Roth 정리를 함의한다.
 
-증명의 요지. $A\subseteq\lbrace 1,\dots,N\rbrace$ 에 길이 $3$ 의 등차수열이 없다고 하자. $B=\lbrace (x,y)\in\lbrace 1,\dots,N\rbrace^2: x+2y\in A+N\rbrace$ 로 두면 $B$ 의 모서리는 직관 절의 계산으로 $A+N$ 의 등차수열을 주므로 $B$ 는 모서리 없는 집합이다. $A$ 의 원소마다 $x+2y$ 가 그 값이 되는 점이 $N/3$ 개 이상 있으므로 $\lvert B\rvert\ge N\lvert A\rvert/3$ 이고, $\lvert B\rvert=o(N^2)$ 에서 $\lvert A\rvert=o(N)$ 이 나온다.
+증명의 요지. $A\subseteq\lbrace 1,\dots,N\rbrace$ 에 길이 $3$ 의 등차수열이 없다고 하자. $x+2y-N$ 이 $A$ 에 드는 점 $(x,y)\in\lbrace 1,\dots,N\rbrace^2$ 를 모아 $B$ 로 두면, $B$ 의 모서리는 직관 절의 계산으로 $A$ 의 등차수열을 주므로 $B$ 는 모서리 없는 집합이다. $A$ 의 원소마다 $x+2y$ 가 그 값이 되는 점이 $N/3$ 개 이상 있으므로 $\lvert B\rvert\ge N\lvert A\rvert/3$ 이고, $\lvert B\rvert=o(N^2)$ 에서 $\lvert A\rvert=o(N)$ 이 나온다.
 
 ## 크기의 범위
 

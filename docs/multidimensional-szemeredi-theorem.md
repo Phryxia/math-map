@@ -11,7 +11,7 @@
 $N\times N$ 격자에서 $x+y$ 가 짝수인 점을 칠하면 절반이 칠해진다. 한 변이 $\lambda$ 인 축에 평행한 정사각형의 꼭짓점은 다음과 같다.
 
 $$
-(a,b),\quad(a+\lambda,b),\quad(a,b+\lambda),\quad(a+\lambda,b+\lambda)
+(a,b),\ (a+\lambda,b),\ (a,b+\lambda),\ (a+\lambda,b+\lambda)
 $$
 
 좌표합은 $a+b$, $a+b+\lambda$, $a+b+\lambda$, $a+b+2\lambda$ 이므로, $\lambda$ 가 짝수이면 네 점이 모두 같은 색이다. $(1,1),(3,1),(1,3),(3,3)$ 이 칠해진 정사각형이다.
@@ -24,7 +24,7 @@ $x$ 가 짝수인 점만 칠해도 절반이고, $(2,1),(4,1),(2,3),(4,3)$ 이 �
 
 ## 모양과 닮은꼴
 
-유한집합 $F\subset\mathbb Z^d$ 를 **모양(shape)** 이라 한다. $a\in\mathbb Z^d$ 와 양의 정수 $\lambda$ 에 대해 $a+\lambda F=\lbrace a+\lambda v : v\in F\rbrace$ 를 $F$ 의 **닮은꼴(homothetic copy)** 이라 한다. 직관 절의 정사각형은 $F=\lbrace 0,1\rbrace^2$ 의 닮은꼴이다.
+유한집합 $F\subset\mathbb Z^d$ 를 **모양(shape)** 이라 한다. $a\in\mathbb Z^d$ 와 양의 정수 $\lambda$ 에 대해, $F$ 의 각 점 $v$ 를 $a+\lambda v$ 로 옮긴 집합 $a+\lambda F$ 를 $F$ 의 **닮은꼴(homothetic copy)** 이라 한다. 직관 절의 정사각형은 $F=\lbrace 0,1\rbrace^2$ 의 닮은꼴이다.
 
 ## 상밀도
 
@@ -56,7 +56,7 @@ $A$ 로 되돌리면 $x,\thinspace x+n(v_1-v_0),\dots,x+n(v_k-v_0)$ 가 모두 $
 
 W. T. Gowers 와, 독립적으로 B. Nagle, V. Rödl, M. Schacht, J. Skokan 이 초그래프 정규성 보조정리와 제거 보조정리로 유한 판본을 증명했다[^2]. Ajtai–Szemerédi 모서리 정리를 삼각형 제거 보조정리로 증명하는 대응을 $k+1$ 점 모양과 $k+1$ 균등 초그래프로 넓힌 것이다. 이 증명은 $N_0$ 을 $F$ 와 $\delta$ 로 명시적으로 준다.
 
-## 밀도 Hales–Jewett 정리와의 관계
+## 밀도 Hales–Jewett 정리에서 얻기
 
 밀도 판본의 [Hales–Jewett 정리](hales-jewett-theorem.md)는 다차원 Szemerédi 정리를 함의한다. Furstenberg 와 Katznelson 이 에르고드 방법으로 밀도 Hales–Jewett 정리를 증명했다[^3].
 

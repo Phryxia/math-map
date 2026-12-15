@@ -24,9 +24,9 @@ I. Z. Ruzsa 와 E. Szemerédi 가 1978 년에 $\mathrm{RS}(n)=o(n^2)$ 임을 증
 
 증명의 요지. 간선 수가 $e$ 이면 삼각형은 $e/3$ 개이고 $e/3\le n^2$ 이므로 삼각형 수는 $o(n^3)$ 이다. [Szemerédi 정규성 보조정리](szemeredi-regularity-lemma.md)에서 나오는 삼각형 제거 보조정리(triangle removal lemma)로 간선 $\varepsilon n^2$ 개를 지워 삼각형을 모두 없앨 수 있다. 간선 하나를 지우면 삼각형이 하나만 사라지므로 $e/3\le\varepsilon n^2$ 이다. $\varepsilon$ 은 임의이므로 $e=o(n^2)$ 이다.
 
-## Behrend 구성에 의한 하한
+## Behrend 구성으로 얻는 하한
 
-같은 논문에서 $\mathrm{RS}(n)\ge n^2\exp\big(-c\sqrt{\log n}\big)$ 이 증명되었다[^1].
+Ruzsa 와 Szemerédi 는 같은 논문에서 $\mathrm{RS}(n)\ge n^2\exp\big(-c\sqrt{\log n}\big)$ 임도 증명했다[^1].
 
 증명의 요지. $B\subseteq\lbrace 1,\dots,m\rbrace$ 를 길이 $3$ 의 등차수열이 없고 $\lvert B\rvert\ge m\exp(-c\sqrt{\log m})$ 인 Behrend 집합(Behrend set)으로 잡는다. 정점 집합을 $X=\lbrace 1,\dots,m\rbrace$, $Y=\lbrace 1,\dots,2m\rbrace$, $Z=\lbrace 1,\dots,3m\rbrace$ 의 서로소 합으로 두고, $x\in X$ 와 $b\in B$ 마다 삼각형 $(x,\thinspace x+b,\thinspace x+2b)\in X\times Y\times Z$ 의 세 간선을 넣는다. 간선 $xy$ 에서는 $b=y-x$, 간선 $yz$ 에서는 $b=z-y$, 간선 $xz$ 에서는 $b=(z-x)/2$ 로 $b$ 와 $x$ 가 정해지므로 간선마다 심은 삼각형은 하나다.
 
@@ -40,7 +40,7 @@ $\mathrm{RS}(n)=o(n^2)$ 이면 $r_3(N)=o(N)$ 이다. $r_3(N)$ 은 $\lbrace 1,\do
 
 ## 유도 매칭으로 쓴 꼴
 
-그래프의 매칭 $M$ 이 **유도 매칭(induced matching)** 이라는 것은 $M$ 의 정점들 사이의 간선이 $M$ 의 간선뿐이라는 것이다. 양쪽에 정점이 $n$ 개씩인 이분그래프 $H$ 의 간선 집합이 유도 매칭 $n$ 개로 나뉘면 $H$ 의 간선 수는 $o(n^2)$ 이다. 매칭 $M_i$ 마다 새 정점 $w_i$ 를 더하고 $w_i$ 를 $M_i$ 의 모든 정점과 이으면, 각 매칭 간선이 $w_i$ 와 만드는 삼각형 하나에만 들어가는 그래프가 되고, 그래프는 Ruzsa–Szemerédi 그래프가 되어 상한이 옮겨 온다. Behrend 구성의 그래프도 이 꼴로 바꿀 수 있어 이분그래프 쪽에서도 하한 $n^2\exp(-c\sqrt{\log n})$ 이 성립한다.
+그래프의 매칭 $M$ 이 **유도 매칭(induced matching)** 이라는 것은 $M$ 의 정점들 사이의 간선이 $M$ 의 간선뿐이라는 것이다. 양쪽에 정점이 $n$ 개씩인 이분그래프 $H$ 의 간선 집합이 유도 매칭 $n$ 개로 나뉘면 $H$ 의 간선 수는 $o(n^2)$ 이다. 매칭 $M_i$ 마다 새 정점 $w_i$ 를 더하고 $w_i$ 를 $M_i$ 의 모든 정점과 이으면, 새 그래프에서 모든 간선이 매칭 간선과 $w_i$ 가 만드는 삼각형 하나에만 들어간다. 이 그래프는 Ruzsa–Szemerédi 그래프이므로 상한이 옮겨 온다. Behrend 구성의 그래프도 이 꼴로 바꿀 수 있어 이분그래프 쪽에서도 하한 $n^2\exp(-c\sqrt{\log n})$ 이 성립한다.
 
 ## 상한과 하한의 거리
 

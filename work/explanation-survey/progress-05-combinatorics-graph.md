@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 193 / 335. 다음 문서는 194번 roth-theorem-arithmetic-progressions.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 203 / 335. 다음 문서는 204번 bent-functions.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -201,6 +201,16 @@
 | ramanujan-graphs | `\_` 제거, Deligne 경계 블록 분리, "닿는/누른다/붙으므로/와의" 교정 |
 | rigidity-theory | "맞붙인" 교정 |
 | cluster-algebras | 직관 절 값들을 gathered 블록으로, 변이 규칙의 cases 와 `\text` 를 말로, "닿는/에서의/붙인" 교정 |
+| roth-theorem-arithmetic-progressions | `\_` 제거, Fourier 계수와 Λ 블록에 도입, 이분법 절을 새 부등식 블록으로 정리, 인라인 합과 `\qquad` 를 말로, "자리/와의" 교정 |
+| bohr-sets | 정의를 문장으로, 첨자 묶음을 말로, 정칙 정의 블록 도입, 집합 표기의 `\quad` 를 말로 |
+| cap-sets | `\_` 제거, δ 곱과 M_n 상한 블록에 도입, 인라인 합 조건을 말로, Blasiak 피동을 능동으로 |
+| gowers-norms | `\_` 제거, 정의와 항등식 블록마다 "다음" 도입, Gowers–CS 를 말로, 차분 표현 교정 |
+| ruzsa-szemeredi-problem | 제목 "Behrend 구성으로 얻는 하한", 증명 주체를 능동으로, 긴 문장 분리 |
+| corners-theorem | 예의 범위 "0 부터 9 까지"로 정정, `\_` 제거, 집합 B 정의를 말로 |
+| multidimensional-szemeredi-theorem | `\quad` 를 쉼표로, 닮은 사본 정의를 말로, 제목 "밀도 Hales–Jewett 정리에서 얻기" |
+| multifrontal-method | 한 줄 `$$` 블록을 여러 줄로, F_j/U_j 블록 분리, 인라인 합을 말로, "자리" 교정 |
+| hadamard-matrices | 정의, 부등식, Paley 블록 앞 도입, 인라인 `\frac14` 와 곱을 말로, `\_` 제거, 제목 "조합적 설계로 옮기기", "붙는다/자리" 교정 |
+| conference-matrices | `\_` 제거, 블록 앞 도입, 제목 "Hadamard 행렬로 두 배 늘리기", srg 매개변수를 문장으로, "붙인/와의" 교정 |
 
 ## 남긴 문제
 
