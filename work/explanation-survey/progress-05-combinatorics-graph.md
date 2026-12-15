@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 283 / 335. 다음 문서는 284번 van-der-waerden-inequality.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 293 / 335. 다음 문서는 294번 vertex-decomposability.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -291,6 +291,16 @@
 | potts-model | `\_` 제거, 전개와 합 문장 고침, qquad 제거, Ising 가중치에 빠진 1/2 바로잡음, 간선 하나 Z 확인 |
 | two-graphs | 증명과 머리 문장 고침, C5 의 홀수 삼중쌍과 Seidel 고윳값 node 확인 |
 | unit-interval-graphs | `\_` 제거, 닿다를 겹치다로, Roberts 정리와 증명 요지 문장 고침, 피동 셋을 능동으로 |
+| van-der-waerden-inequality | 다음과 같다 두 곳, 증명 요지 넷을 문장으로, 인라인 합과 곱을 블록과 말로, g 곱의 도입 문장 추가, 곱 항등식과 매칭 하한 확인 |
+| mixed-discriminants | 기본 성질의 인라인 합을 말로, 자리를 인수로, 증명 요지 고침, D(A,B) 전개 확인 |
+| linear-recurrences | 인라인 합 둘을 말로, 피동과 다음이다 고침, x^4 나머지 65x-114 와 생성함수 확인 |
+| fibonacci-numbers | qquad 블록 넷을 gathered 와 문장으로, 덧셈 공식이 왼쪽 아래 성분임을 바로잡음, 증명 요지 셋 고침, 코드와 Lamé 확인 |
+| lucas-sequences | aligned 와 qquad 블록 넷을 gathered 로, 증명 요지 고침, V_p 합동 증명 한 문장 추가, Pell 해 확인 |
+| pisano-period | `\_` 와 tfrac 블록을 문장으로, 긴 인라인 수열 줄임, ord 첨자 제거, π 값과 323 node 확인 |
+| capacitated-arc-routing-problem | 와의/로의 머리와 문장 고침, 인라인 max 를 말로, 피동 고침, 두 경로 비용 확인 |
+| kahn-zhao-theorem | 정리 접두와 인라인 분수 합 둘을 블록으로, 로의 머리 고침, 제곱근 단계 추가, C_n 수와 몫 확인 |
+| galvin-tetali-theorem | `\_` 제거, 정리 접두와 Shearer 합을 블록으로, 집합 조건 표기 말로, 각주 위치, 66 과 18 확인 |
+| lll-shearer-bound | `\_` 와 text 제거, 정리와 증명 요지 고침, 귀납 부등식을 블록으로, 벡터 첨자 제거, 0.382 와 1/4 확인 |
 
 ## 남긴 문제
 

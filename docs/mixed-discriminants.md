@@ -2,7 +2,7 @@
 
 # 개요
 
-**혼합 판별식(mixed discriminant)** 은 정사각 행렬 $n$ 개를 섞은 행렬의 [행렬식](determinants.md)에서, 각 행렬이 한 번씩 들어간 부분만 골라낸 값이다. 대각행렬을 넣으면 [영구식](permanent.md)이 되고, 같은 행렬을 $n$ 번 넣으면 행렬식의 $n!$ 배가 된다. 영구식의 하한을 대각이 아닌 행렬로 넓힐 수 있는지 묻는 문제가 이 값으로 적히고, 그 답도 이 값의 하한으로 나온다.
+**혼합 판별식(mixed discriminant)** 은 정사각 행렬 $n$ 개를 섞은 행렬의 [행렬식](determinants.md)에서, 각 행렬이 한 번씩 들어간 부분만 골라낸 값이다. 대각행렬을 넣으면 [영구식](permanent.md)이 되고, 같은 행렬을 $n$ 번 넣으면 행렬식의 $n!$ 배가 된다. 영구식의 하한을 대각이 아닌 행렬로 넓힐 수 있는지는 이 값의 하한을 묻는 문제로 바꿔 쓸 수 있고, 그 답도 이 값의 하한이다.
 
 # 직관
 
@@ -14,7 +14,7 @@ $$
 
 $s^2$ 의 계수는 $\det I=1$, $t^2$ 의 계수는 $\det B=4$ 이다. 가운데 $st$ 의 계수 $5$ 는 $I$ 와 $B$ 를 하나씩 쓴 항이고, 여기서는 $\mathrm{tr}\thinspace B=1+4$ 와 같다.
 
-고윳값이 $\lambda_1,\lambda_2\ge 0$ 인 대칭행렬 $B$ 로 바꾸면 다음과 같다.
+고윳값이 $\lambda_1,\lambda_2\ge 0$ 인 대칭행렬 $B$ 로 바꾸면 전개는 다음 식이다.
 
 $$
 \det(sI+tB)=(s+\lambda_1t)(s+\lambda_2t)
@@ -32,7 +32,7 @@ $$
 D(A_1,\dots,A_n)=\frac{\partial^n}{\partial t_1\cdots\partial t_n}\det\Big(\sum_{i=1}^nt_iA_i\Big)
 $$
 
-$\det(\sum_it_iA_i)$ 는 $t_1,\dots,t_n$ 의 $n$ 차 동차다항식이므로, $D$ 는 $t_1t_2\cdots t_n$ 의 계수다.
+미분하기 전의 행렬식은 $t_1,\dots,t_n$ 의 $n$ 차 동차다항식이므로, $D$ 는 $t_1t_2\cdots t_n$ 의 계수다.
 
 $n=2$ 이면 직관 절의 전개에서 다음이 나온다.
 
@@ -44,16 +44,16 @@ $A=I$, $B=\mathrm{diag}(1,4)$ 이면 $D(I,B)=5$ 이고, $D(I,I)=2\det I=2$, $D(B
 
 ## 이중 확률 행렬 조
 
-양의 준정부호 대칭행렬 $A_1,\dots,A_n$ 이 $\sum_iA_i=I$ 와 $\mathrm{tr}\thinspace A_i=1$ 을 만족하면 이 조를 **이중 확률 조(doubly stochastic tuple)** 라 한다. $A_i=\mathrm{diag}(b_{i1},\dots,b_{in})$ 이면 이 조건은 $(b_{ij})$ 가 이중 확률 행렬이라는 것과 같다. $A_i=I/n$ 인 조가 이중 확률 조다.
+양의 준정부호 대칭행렬 $A_1,\dots,A_n$ 이 $\sum_iA_i=I$ 와 $\mathrm{tr}\thinspace A_i=1$ 을 만족하면 이 조를 **이중 확률 조(doubly stochastic tuple)** 라 한다. $A_i=\mathrm{diag}(b_{i1},\dots,b_{in})$ 이면 이 조건은 $(b_{ij})$ 가 이중 확률 행렬이라는 것과 같다. $A_i=I/n$ 인 조는 이중 확률 조다.
 
 # 성질
 
 ## 기본 성질
 
-- $D$ 는 각 자리에서 선형이고, 자리를 바꿔도 값이 같다.
-- $D(A,\dots,A)=n!\det A$ 이다. $\det(\sum_it_iA)=(\sum_it_i)^n\det A$ 에서 $t_1\cdots t_n$ 의 계수가 $n!\det A$ 다.
-- $A_i=\mathrm{diag}(b_{i1},\dots,b_{in})$ 이면 $\det(\sum_it_iA_i)=\prod_j(\sum_ib_{ij}t_i)$ 이므로 $D(A_1,\dots,A_n)$ 은 행렬 $(b_{ij})$ 의 영구식이다.
-- $A_i$ 가 모두 양의 준정부호이면 $D(A_1,\dots,A_n)\ge 0$ 이다. $A_i=\sum_kv_{ik}v_{ik}^T$ 로 쓰면 $D$ 는 $\det\lbrack v_{1k_1}\cdots v_{nk_n}\rbrack^2$ 꼴의 항의 합이다.
+- $D$ 는 각 인수에 대해 선형이고, 인수의 순서를 바꿔도 값이 같다.
+- $D(A,\dots,A)=n!\det A$ 이다. 모든 $A_i$ 가 $A$ 이면 행렬식은 $(t_1+\cdots+t_n)^n\det A$ 이고, 여기서 $t_1\cdots t_n$ 의 계수가 $n!\det A$ 다.
+- $A_i=\mathrm{diag}(b_{i1},\dots,b_{in})$ 이면 행렬식은 $j$ 마다 $b_{1j}t_1+\cdots+b_{nj}t_n$ 을 곱한 것이므로 $D(A_1,\dots,A_n)$ 은 행렬 $(b_{ij})$ 의 영구식이다.
+- $A_i$ 가 모두 양의 준정부호이면 $D(A_1,\dots,A_n)\ge 0$ 이다. $A_i$ 를 $v_{ik}v_{ik}^T$ 들의 합으로 쓰면 $D$ 는 $\det\lbrack v_{1k_1}\cdots v_{nk_n}\rbrack^2$ 꼴의 항의 합이다.
 
 ## Alexandrov 부등식
 
@@ -75,7 +75,7 @@ $$
 
 R. B. Bapat 가 1989 년에 추측했고(Bapat 추측, Bapat's conjecture)[^3], L. Gurvits 가 2006 년에 증명했다[^4]. 대각행렬의 조에서는 [van der Waerden 부등식](van-der-waerden-inequality.md)이다.
 
-증명의 요지. $p(t)=\det(\sum_it_iA_i)$ 는 양의 준정부호 행렬의 결합의 행렬식이므로 [실안정 다항식](real-stable-polynomials.md)이고, 계수가 양의 준정부호 행렬들의 혼합 판별식이라 음이 아니다. Gurvits 는 이중 확률 조에서 $p$ 의 용량이 $1$ 임을 보였다. van der Waerden 부등식 문서의 Gurvits 정리를 $p$ 에 쓰면 $D=\partial^np/\partial t_1\cdots\partial t_n\ge n!/n^n$ 이다.
+증명은 van der Waerden 부등식 문서의 Gurvits 정리를 쓴다. 정의의 행렬식을 $p(t)$ 로 두면, $p$ 는 양의 준정부호 행렬에 변수를 곱해 더한 행렬의 행렬식이므로 [실안정 다항식](real-stable-polynomials.md)이다. $p$ 의 계수는 양의 준정부호 행렬들의 혼합 판별식이라 음이 아니다. Gurvits 는 이중 확률 조에서 $p$ 의 용량이 $1$ 임을 보였고, Gurvits 정리를 $p$ 에 쓰면 $p$ 의 혼합 미분인 $D$ 가 $n!/n^n$ 이상이다.
 
 # 활용
 
