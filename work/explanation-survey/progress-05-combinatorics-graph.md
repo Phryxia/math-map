@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 163 / 335. 다음 문서는 164번 block-cut-tree.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 173 / 335. 다음 문서는 174번 edge-connectivity-augmentation.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -171,6 +171,16 @@
 | menger-theorem | `\text{–}` 경로 표기를 정점 나열로, `s–t` 를 말로 |
 | chvatal-erdos-theorem | `\_` 제거 |
 | ear-decomposition | "붙이다"를 "더하다"로, "닿다"를 "이르다"로 |
+| block-cut-tree | "붙은", "닿는" 교정 |
+| gallai-edmonds-decomposition | "최대 매칭과의 관계"를 풀어 쓰고, "붙이다"를 "더하다"로, "닿는"을 "이르는"으로 |
+| gomory-hu-tree | `\text{–}` 나무와 절단 표기를 말로, 정의 블록 뒤 "를" 시작 문장을 블록 앞으로, "최대 흐름과의 관계" 제목 교정 |
+| karger-min-cut | 블록 뒤 "이상이다" 꼬리와 긴 인라인 실패 확률 식을 블록으로, "붙어 있던" 교정, "결정적 방법과의 비교" 제목 교정 |
+| lovasz-splitting-off-theorem | "이어 붙이다"와 "닿는" 교정, 순환 표기를 정점 나열로, 정리 머리의 굵은 글씨 제거 |
+| min-cost-flow | `\text{s.t.}` 와 quad 로 쓴 선형계획 블록을 목적과 두 제약으로 나누고, `\_` 제거, `s–t` 를 말로, "닿는"과 "로부터의" 교정 |
+| assignment-problem | `\_` 와 인라인 합 제거, 쌍대 문제 블록에서 `\text{s.t.}` 를 말로, 축소 비용과 약쌍대성 식을 블록으로, "최소 비용 흐름과의 관계" 제목 교정 |
+| bottleneck-assignment-problem | `\_` 제거 |
+| convex-cost-flow | `\text` 와 qquad 로 쓴 문제 블록을 목적과 두 제약으로 나누고, 인라인 합과 적분을 말로, "으로의"와 "과의" 교정 |
+| minimally-k-connected-graphs | `\_` 제거, "닿아 있으므로" 교정, 극소 k 연결 정의 문장 정리 |
 
 ## 남긴 문제
 

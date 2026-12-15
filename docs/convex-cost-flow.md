@@ -27,13 +27,16 @@ $A$ 에 한 대, $B$ 에 두 대인 배분에서 차 한 대를 $B$ 에서 $A$ �
 
 # 정의
 
-유향 그래프 $G=(V,E)$ 의 정점마다 공급량 $\beta(v)$ 가 있고 $\sum_v\beta(v)=0$ 이다. 간선 $e$ 마다 용량 $u_e$ 와 [볼록성](convexity.md) 문서의 볼록함수 $c_e:\lbrack 0,u_e\rbrack\to\mathbb R$ 가 있다. **볼록 비용 흐름 문제** 는 다음이다.
+유향 그래프 $G=(V,E)$ 의 정점마다 공급량 $\beta(v)$ 가 있고 그 합이 $0$ 이다. 간선 $e$ 마다 용량 $u_e$ 와 [볼록성](convexity.md) 문서의 볼록함수 $c_e:\lbrack 0,u_e\rbrack\to\mathbb R$ 가 있다. **볼록 비용 흐름 문제** 는 아래 두 제약을 만족하는 흐름 $f$ 가운데 다음 비용을 가장 작게 하는 것을 찾는 문제다.
 
 $$
-\begin{aligned}
-\text{최소화}\quad&\sum_{e\in E}c_e(f_e)\cr
-\text{제약}\quad&\sum_{e\text{ 가 }v\text{ 에서 나감}}f_e-\sum_{e\text{ 가 }v\text{ 로 들어옴}}f_e=\beta(v),\qquad 0\le f_e\le u_e
-\end{aligned}
+\sum_{e\in E}c_e(f_e)
+$$
+
+첫째 제약은 모든 간선 $e$ 에서 $0\le f_e\le u_e$ 인 것이다. 둘째 제약은 모든 정점 $v$ 에서 다음 공급 조건이 성립하는 것이다. $\delta^{+}(v)$ 와 $\delta^{-}(v)$ 는 $v$ 에서 나가는 간선과 $v$ 로 들어오는 간선의 집합이다.
+
+$$
+\sum_{e\in\delta^{+}(v)}f_e-\sum_{e\in\delta^{-}(v)}f_e=\beta(v)
 $$
 
 $c_e$ 가 정수점에서만 꺾이는 꺾은선 함수이고 용량과 공급량이 정수이면 **정수 볼록 비용 흐름** 이라 한다. 직관 절에서 $\beta(s)=3$, $\beta(t)=-3$ 이고 $c_A(x)=x^2$ 을 정수점 사이에서 직선으로 이은 함수와 $c_B(y)=2y$ 다.
@@ -42,7 +45,7 @@ $c_e$ 가 정수점에서만 꺾이는 꺾은선 함수이고 용량과 공급�
 
 # 성질
 
-## 평행 간선으로의 변환
+## 평행 간선으로 바꾸기
 
 정수 볼록 비용 흐름 문제에서 간선 $e$ 를 용량 $1$ 인 평행 간선 $u_e$ 개로 바꾸고, $k$ 번째 간선의 비용을 $c_e(k)-c_e(k-1)$ 로 둔다. 두 문제의 최소 비용은 같다[^1].
 
@@ -69,10 +72,10 @@ $$
 
 # 활용
 
-- 교통 배분. [가격 무정부](price-of-anarchy.md)의 Wardrop 균형은 지연 함수 $\ell_e$ 의 적분 $c_e(x)=\int_0^x\ell_e$ 를 비용으로 한 볼록 비용 흐름의 해다. 사회적 최적 흐름은 $c_e(x)=x\ell_e(x)$ 가 볼록일 때 그 비용의 볼록 비용 흐름이다. 두 해를 견준 비가 가격 무정부다.
+- 교통 배분. [가격 무정부](price-of-anarchy.md)의 Wardrop 균형은 지연 함수 $\ell_e$ 를 $0$ 부터 $x$ 까지 적분한 값 $c_e(x)$ 를 비용으로 한 볼록 비용 흐름의 해다. 사회적 최적 흐름은 $c_e(x)=x\ell_e(x)$ 가 볼록일 때 그 비용의 볼록 비용 흐름이다. 두 해를 견준 비가 가격 무정부다.
 - 전기 회로. 저항 $r_e$ 인 도선마다 양방향 간선을 두고 비용 $r_ex^2/2$ 를 두면, 공급량이 정해진 볼록 비용 흐름의 해가 회로에 흐르는 전류이고 퍼텐셜에 $-1$ 을 곱한 것이 전위다. 최적성 조건 $r_ef_e=\pi(w)-\pi(v)$ 가 Ohm 법칙(Ohm's law)이다.
 - 생산과 재고 계획. 기간마다 생산량을 늘릴수록 단가가 오르는 비용, 재고를 쌓을수록 늘어나는 보관 비용을 볼록함수로 두면 기간 사이의 물량 이동이 볼록 비용 흐름이다.
-- 행렬 맞추기와 회귀. 정해진 행합과 열합을 갖는 행렬 가운데 주어진 행렬과의 제곱 거리가 가장 작은 것을 찾는 문제는 이분 그래프의 이차 비용 흐름이다.
+- 행렬 맞추기와 회귀. 정해진 행합과 열합을 갖는 행렬 가운데 주어진 행렬까지 제곱 거리가 가장 작은 것을 찾는 문제는 이분 그래프의 이차 비용 흐름이다.
 
 [^1]: R. K. Ahuja, T. L. Magnanti, J. B. Orlin, *Network Flows: Theory, Algorithms, and Applications*, Prentice Hall, 1993, Chapter 14.
 [^2]: L. A. Végh, "A strongly polynomial algorithm for a class of minimum-cost flow problems with separable convex objectives", *SIAM J. Comput.* 45 (2016), 1729–1761.

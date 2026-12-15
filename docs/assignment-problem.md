@@ -36,7 +36,7 @@ $$
 
 ## 할당 문제
 
-$n\times n$ 실수 행렬 $C=(c\_{ij})$ 가 주어질 때, 다음 값을 가장 작게 하는 순열 $\sigma$ 를 찾는 문제를 **할당 문제** 라 한다.
+$n\times n$ 실수 행렬 $C=(c_{ij})$ 가 주어질 때, 다음 값을 가장 작게 하는 순열 $\sigma$ 를 찾는 문제를 **할당 문제** 라 한다.
 
 $$
 \sum_{i=1}^{n}c_{i\sigma(i)}
@@ -46,21 +46,32 @@ $$
 
 ## 선형계획 완화와 쌍대
 
-변수 $x\_{ij}$ 가 $0$ 이상이고 행의 합과 열의 합이 모두 $1$ 인 조건에서 $\sum c\_{ij}x\_{ij}$ 를 최소화하는 문제를 할당 문제의 **선형계획 완화(linear programming relaxation)** 라 한다. 그 쌍대 문제는 다음과 같다.
+변수 $x_{ij}$ 가 $0$ 이상이고 행의 합과 열의 합이 모두 $1$ 인 조건에서 $c_{ij}x_{ij}$ 들의 합을 최소화하는 문제를 할당 문제의 **선형계획 완화(linear programming relaxation)** 라 한다. 그 쌍대 문제는 모든 $i,j$ 에서 $u_i+v_j\le c_{ij}$ 인 조건에서 다음 값을 최대화하는 문제다.
 
 $$
-\max\ \sum_{i}u_i+\sum_{j}v_j\quad\text{s.t.}\quad u_i+v_j\le c_{ij}\quad(\forall i,j)
+\sum_{i}u_i+\sum_{j}v_j
 $$
 
-쌍대 허용해 $(u,v)$ 에서 $\bar c\_{ij}=c\_{ij}-u\_i-v\_j\ge 0$ 을 **축소 비용(reduced cost)** 이라 하고, $\bar c\_{ij}=0$ 인 간선만 모은 부분그래프를 **등식 부분그래프(equality subgraph)** 라 한다.
+쌍대 허용해 $(u,v)$ 에서 다음 값을 **축소 비용(reduced cost)** 이라 한다.
 
-직관 절에서 행과 열에서 뺀 수가 $u,v$ 이고 남은 표가 축소 비용이다. 마지막 표는 $u=(1,3,4)$, $v\_A=-1$, $v\_B=1$, $v\_C=2$ 에서 나오고, 그 등식 부분그래프가 그림의 다섯 선이다.
+$$
+\bar c_{ij}=c_{ij}-u_i-v_j\ge 0
+$$
+
+$\bar c_{ij}=0$ 인 간선만 모은 부분그래프를 **등식 부분그래프(equality subgraph)** 라 한다.
+
+직관 절에서 행과 열에서 뺀 수가 $u,v$ 이고 남은 표가 축소 비용이다. 마지막 표는 $u=(1,3,4)$, $v_A=-1$, $v_B=1$, $v_C=2$ 에서 나오고, 그 등식 부분그래프가 그림의 다섯 선이다.
 
 # 성질
 
 ## 약쌍대성과 최적성
 
-정리. 쌍대 허용해 $(u,v)$ 와 순열 $\sigma$ 에 대해 $\sum\_i c\_{i\sigma(i)}\ge\sum\_i u\_i+\sum\_j v\_j$ 이고, 등식 부분그래프에 완전 매칭 $\sigma$ 가 있으면 등호가 성립해 $\sigma$ 가 최적이다.
+정리. 쌍대 허용해 $(u,v)$ 와 순열 $\sigma$ 에 대해 다음 부등식이 성립하고, 등식 부분그래프에 완전 매칭 $\sigma$ 가 있으면 등호가 성립해 $\sigma$ 가 최적이다.
+
+$$
+\sum_i c_{i\sigma(i)}\ge\sum_i u_i+\sum_j v_j
+$$
+
 
 증명의 요지. 다음 식에서 마지막 합이 $0$ 이상이다.
 
@@ -76,10 +87,10 @@ $$
 
 **헝가리안 방법(Hungarian method)** 은 다음 절차다[^1].
 
-1. $u\_i=\min\_j c\_{ij}$, $v\_j=\min\_i(c\_{ij}-u\_i)$ 로 시작한다.
+1. $u_i$ 를 행 $i$ 의 최솟값으로, $v_j$ 를 열 $j$ 에서 $c_{ij}-u_i$ 의 최솟값으로 두고 시작한다.
 2. 등식 부분그래프의 최대 매칭을 구한다. 크기가 $n$ 이면 멈춘다.
 3. 아니면 등식 부분그래프의 간선을 모두 덮는 최소 정점 덮개, 곧 $0$ 인 칸을 모두 덮는 가장 적은 행과 열을 구한다. König 정리(Kőnig's theorem)로 그 줄 수는 최대 매칭의 크기와 같다.
-4. 덮이지 않은 칸의 축소 비용 가운데 최솟값 $\delta$ 를 구해 덮이지 않은 행의 $u\_i$ 에 $\delta$ 를 더하고 덮인 열의 $v\_j$ 에서 $\delta$ 를 뺀다. 2 로 돌아간다.
+4. 덮이지 않은 칸의 축소 비용 가운데 최솟값 $\delta$ 를 구해 덮이지 않은 행의 $u_i$ 에 $\delta$ 를 더하고 덮인 열의 $v_j$ 에서 $\delta$ 를 뺀다. 2 로 돌아간다.
 
 직관 절의 계산이 이 절차다. 1 단계 뒤의 덮개는 행 $1$ 과 열 $A$ 이고, $\delta=1$ 로 4 단계를 한 번 하면 2 단계에서 크기 $3$ 의 매칭이 나온다.
 
@@ -89,11 +100,11 @@ $$
 
 증명의 요지. 덮이지 않은 칸은 $\delta$ 줄어 $0$ 이상이고, 행과 열이 둘 다 덮인 칸은 $\delta$ 늘고, 하나만 덮인 칸은 그대로다. 덮인 행이 $r$ 개, 덮인 열이 $k-r$ 개이면 $u$ 의 합은 $(n-r)\delta$ 늘고 $v$ 의 합은 $(k-r)\delta$ 줄어 $(n-k)\delta$ 가 남는다. ∎
 
-비용이 정수이면 $\delta\ge 1$ 이므로 쌍대 목적값이 최적값에 닿을 때까지 유한 번에 끝난다. 직관 절에서 $k=2$, $\delta=1$ 이고 목적값은 $9$ 에서 $10$ 으로 늘었다.
+비용이 정수이면 $\delta\ge 1$ 이므로 쌍대 목적값이 최적값에 이를 때까지 유한 번에 끝난다. 직관 절에서 $k=2$, $\delta=1$ 이고 목적값은 $9$ 에서 $10$ 으로 늘었다.
 
-## 최소 비용 흐름과의 관계
+## 최소 비용 흐름으로 풀기
 
-사람마다 공급량 $1$, 일마다 공급량 $-1$ 을 두고 간선 $i\to j$ 의 비용을 $c\_{ij}$ 로 두면 할당 문제는 [최소 비용 흐름](min-cost-flow.md) 문제다. 쌍대 변수 $u,v$ 가 그 문서의 퍼텐셜이고, 등식 부분그래프에서 증가 경로를 찾는 일은 축소 비용으로 잰 최단경로를 찾는 일이다.
+사람마다 공급량 $1$, 일마다 공급량 $-1$ 을 두고 간선 $i\to j$ 의 비용을 $c_{ij}$ 로 두면 할당 문제는 [최소 비용 흐름](min-cost-flow.md) 문제다. 쌍대 변수 $u,v$ 가 그 문서의 퍼텐셜이고, 등식 부분그래프에서 증가 경로를 찾는 일은 축소 비용으로 잰 최단경로를 찾는 일이다.
 
 이 대응으로 연속 최단 경로법을 쓰면 $n$ 번 흘리고, 퍼텐셜로 Dijkstra 알고리즘(Dijkstra's algorithm)을 쓰면 전체가 $O(n^3)$ 시간이다[^2].
 
@@ -103,7 +114,7 @@ $$
 - [원시-쌍대 방법](primal-dual-method.md). 헝가리안 방법은 쌍대 허용해를 유지하며 상보 여유 조건을 만족하는 원시해를 찾는 원시-쌍대 방법이다. 제약행렬이 완전 단일모듈이어서 근사가 아니라 최적해가 나온다.
 - [네트워크 단체법](network-simplex-method.md). 할당 문제를 최소 비용 흐름으로 적으면 기저가 신장 트리이고, 모든 기저 해가 정수이므로 정수 조건 없이 순열을 얻는다.
 - 추적과 자료 연관. 앞 시각의 물체 $n$ 개와 지금 시각의 관측 $n$ 개를 거리의 합이 가장 작게 짝짓는 문제가 할당 문제다.
-- 병목 할당과 이차 할당. 비용의 합 대신 최댓값을 줄이는 [병목 할당 문제](bottleneck-assignment-problem.md)는 이분 탐색과 매칭으로 풀린다. 두 쌍의 짝마다 비용이 붙는 [이차 할당 문제](quadratic-assignment-problem.md)는 [NP-완전성](np-completeness.md) 문서의 NP-난해(NP-hard, nondeterministic polynomial time hard) 문제다[^3].
+- 병목 할당과 이차 할당. 비용의 합 대신 최댓값을 줄이는 [병목 할당 문제](bottleneck-assignment-problem.md)는 이분 탐색과 매칭으로 풀린다. 두 쌍의 짝마다 비용이 매겨지는 [이차 할당 문제](quadratic-assignment-problem.md)는 [NP-완전성](np-completeness.md) 문서의 NP-난해(NP-hard, nondeterministic polynomial time hard) 문제다[^3].
 
 [^1]: H. W. Kuhn, "The Hungarian method for the assignment problem", *Naval Research Logistics Quarterly* **2** (1955), 83–97.
 [^2]: J. Edmonds, R. M. Karp, "Theoretical Improvements in Algorithmic Efficiency for Network Flow Problems", *Journal of the ACM* **19** (1972), https://doi.org/10.1145/321694.321699
