@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 223 / 335. 다음 문서는 224번 sphere-packing.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 233 / 335. 다음 문서는 234번 steiner-ratio.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -231,6 +231,16 @@
 | hoffman-ratio-bound | `\_` 와 `\tfrac` 제거, \qquad 를 gathered 로, "정리." 를 Hoffman 이름으로, 채색수 문장 정리, 수치 확인 |
 | lorentzian-polynomials | `\_` 제거, 인라인 합과 곱을 말로, \qquad 제거, "증명된다" 교정, 제목 "완전 로그 오목성", 계수 식 확인 |
 | schur-horn-theorem | \qquad 를 gathered 로, `\text` 제거하고 Ky Fan 식 정리, "누르면/에서의/다수화된다" 교정, 집합 조건을 말로 |
+| sphere-packing | `\_`, `\tfrac` 제거, \qquad 를 gathered 로, 집합 조건과 theta 합을 블록으로, "누르는/닿는/와의" 교정, 바둑판 밀도 계산과 Leech 구성(잉여류 추가) 바로잡음 |
+| spherical-designs | `\_`, `\tfrac` 제거, 인라인 합을 말로, "정리." 를 저자 이름으로, "에서의" 교정, 정이십면체 평균 확인 |
+| kissing-number | `\_`, `\tfrac` 제거, 인라인 합을 블록이나 말로, "정리." 를 저자 이름으로, "닿/누르고" 교정, 상한 수치 확인 |
+| split-graphs | `\_`, `\text`, `\tfrac` 제거, \qquad 를 gathered 로, "판정된다/과의/다음과 같음" 교정, 분할 거리 확인 |
+| stable-matching-polytope | `\_`, `\text` 제거, 매칭을 쌍 집합으로, "정리." 를 저자 이름으로, "다음과 같다/자리" 교정, 확률 행렬 확인 |
+| stanley-reisner-rings | `\_` 제거, 인라인 곱과 차수 성분 기호 정리, \qquad 를 gathered 로, "정리." 를 저자 이름으로, "붙은/다음과 같/적용된다" 교정, h 벡터 확인 |
+| g-theorem | `\_` 제거, 인라인 집합을 말로, "정리." 를 저자 이름으로, 제목 "구면 단체 분할로 넓히기", 모서리 수 확인 |
+| lower-bound-theorem | \qquad 를 gathered 로, "정리." 정리, "다음과 같다" 교정, 쌓은 다면체 면의 수와 h 식 확인 |
+| shellability | `\_` 제거, "붙" 을 "더하다/만나다/접합하다" 로, "정리." 제거, "다음과 같/증명된다" 교정, 정팔면체 셈 확인 |
+| steiner-tree-problem | `\_` 와 인라인 합 제거, "붙은/막을" 교정, ln 4 근사 설명의 "넷씩" 을 상수 개로 바로잡음 |
 
 ## 남긴 문제
 
