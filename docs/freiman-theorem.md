@@ -14,15 +14,15 @@ $\lbrace 1,\dots,n\rbrace$ 에서 두 수를 더하면 $2$ 부터 $2n$ 까지 $2
 
 # 정의
 
-아벨 군(abelian group)의 부분집합 $A,B$ 에 대해 **합집합(sumset)** 은 $A+B=\lbrace a+b : a\in A,\thinspace b\in B\rbrace$ 이고, $A-B$ 와 $kA=A+\dots+A$ 도 같은 방식으로 정의된다. $\lvert A+A\rvert/\lvert A\rvert$ 를 $A$ 의 **배증 상수(doubling constant)** 라 한다. 직관 절의 $A=\lbrace 0,1,2,10,11,12\rbrace$ 는 $\lvert A+A\rvert=15$ 이므로 배증 상수가 $15/6=5/2$ 이고, $\lbrace 1,\dots,100\rbrace$ 의 배증 상수는 $199/100$ 이다.
+아벨 군(abelian group)의 부분집합 $A,B$ 에 대해, $a\in A$ 와 $b\in B$ 의 합 $a+b$ 를 모두 모은 집합 $A+B$ 를 **합집합(sumset)** 이라 하고, $A-B$ 와 $kA=A+\dots+A$ 도 같은 방식으로 정의된다. $\lvert A+A\rvert/\lvert A\rvert$ 를 $A$ 의 **배증 상수(doubling constant)** 라 한다. 직관 절의 $A=\lbrace 0,1,2,10,11,12\rbrace$ 는 $\lvert A+A\rvert=15$ 이므로 배증 상수가 $15/6=5/2$ 이고, $\lbrace 1,\dots,100\rbrace$ 의 배증 상수는 $199/100$ 이다.
 
-정수 $a,q_1,\dots,q_d$ 와 양의 정수 $L_1,\dots,L_d$ 에 대해
+정수 $a,q_1,\dots,q_d$ 와 양의 정수 $L_1,\dots,L_d$ 에 대해 다음 집합을 차원 $d$ 의 **일반화 등차수열(generalized arithmetic progression)** 이라 한다.
 
 $$
 P=\lbrace a+x_1q_1+\dots+x_dq_d : 0\le x_i\lt L_i\rbrace
 $$
 
-를 차원 $d$ 의 **일반화 등차수열(generalized arithmetic progression)** 이라 한다. $\lvert P\rvert\le L_1\cdots L_d$ 이고, 등호가 성립하면 **고유(proper)** 하다고 한다. 직관 절의 $\lbrace 0,1,2,10,11,12\rbrace$ 는 $a=0$, $q_1=1$, $q_2=10$, $L_1=3$, $L_2=2$ 인 차원 $2$ 의 고유 일반화 등차수열이다. $q_2=2$ 로 바꾸면 $\lbrace 0,1,2,3,4\rbrace$ 가 되어 원소가 $5\lt 6$ 개이므로 고유하지 않다.
+$\lvert P\rvert\le L_1\cdots L_d$ 이고, 등호가 성립하면 **고유(proper)** 하다고 한다. 직관 절의 $\lbrace 0,1,2,10,11,12\rbrace$ 는 $a=0$, $q_1=1$, $q_2=10$, $L_1=3$, $L_2=2$ 인 차원 $2$ 의 고유 일반화 등차수열이다. $q_2=2$ 로 바꾸면 $\lbrace 0,1,2,3,4\rbrace$ 가 되어 원소가 $5\lt 6$ 개이므로 고유하지 않다.
 
 Freiman 정리는 다음 진술이다. 정수의 유한집합 $A$ 가 $\lvert A+A\rvert\le K\lvert A\rvert$ 를 만족하면, $A$ 는 차원 $d(K)$ 이하이고 크기 $f(K)\lvert A\rvert$ 이하인 일반화 등차수열에 포함된다. 여기서 $d(K)$ 와 $f(K)$ 는 $K$ 에만 의존한다. G. A. Freiman 이 1973 년에 증명했다[^1]. 합의 가짓수라는 덧셈의 정보에서 집합의 모양을 정하므로 역정리(inverse theorem)라 부른다.
 
@@ -38,7 +38,13 @@ $$
 a_1+a_1\lt a_1+a_2\lt a_2+a_2\lt a_2+a_3\lt\dots\lt a_n+a_n
 $$
 
-등호이면 $a_{i-1}+a_i\lt a_{i-1}+a_{i+1}\lt a_i+a_{i+1}$ 이고 이 사이에 있는 사슬의 합은 $2a_i$ 뿐이므로 $a_{i-1}+a_{i+1}=2a_i$ 다.
+등호이면 합은 이 사슬의 값뿐이다. 그런데 다음 부등식이 성립한다.
+
+$$
+a_{i-1}+a_i\lt a_{i-1}+a_{i+1}\lt a_i+a_{i+1}
+$$
+
+사슬에서 양 끝 사이에 있는 합은 $2a_i$ 뿐이므로 $a_{i-1}+a_{i+1}=2a_i$ 다.
 
 ## Plünnecke–Ruzsa 부등식
 
@@ -54,15 +60,21 @@ $$
 
 ## Bogolyubov 보조정리
 
-정리(Bogolyubov 보조정리, Bogolyubov's lemma). $A\subseteq\mathbb Z/N$ 이 $\lvert A\rvert=\alpha N$ 이면 $2A-2A$ 는 다음 [Bohr 집합](bohr-sets.md)을 포함한다. $\lvert R\rvert$ 를 이 Bohr 집합의 계수(rank)라 한다.
+정리(Bogolyubov 보조정리, Bogolyubov's lemma). $A\subseteq\mathbb Z/N$ 이 $\lvert A\rvert=\alpha N$ 이면 크기가 $\alpha^{-2}$ 이하인 $R\subseteq\mathbb Z/N$ 이 있어 $2A-2A$ 는 다음 [Bohr 집합](bohr-sets.md)을 포함한다. $\lvert R\rvert$ 를 이 Bohr 집합의 계수(rank)라 한다.
 
 $$
-B(R,1/4)=\lbrace x\in\mathbb Z/N : \lVert rx/N\rVert\le 1/4\quad(r\in R)\rbrace,\qquad\lvert R\rvert\le\alpha^{-2}
+B(R,1/4)=\lbrace x\in\mathbb Z/N : \lVert rx/N\rVert\le 1/4\ \ \forall r\in R\rbrace
 $$
 
 $\lVert t\rVert$ 는 [실수](real-numbers.md) $t$ 와 가장 가까운 정수 사이의 거리다.
 
-증명의 요지. $2A-2A$ 에서 $x$ 를 표현하는 방법의 수는 $1_A$ 의 [이산 Fourier 변환](fourier.md) $\widehat{1_A}$ 로 $N^{-1}\sum_r\lvert\widehat{1_A}(r)\rvert^4e^{2\pi irx/N}$ 이다. $R$ 을 $\lvert\widehat{1_A}(r)\rvert\ge\alpha^{3/2}N$ 인 $r$ 전체로 잡으면 Parseval 등식(Parseval's identity)에서 $\lvert R\rvert\le\alpha^{-2}$ 이다. $x\in B(R,1/4)$ 이면 $R$ 의 항은 실수부가 음이 아니고 나머지 항의 합은 $r=0$ 의 항보다 작으므로 표현의 수가 양수다.
+증명의 요지. $2A-2A$ 에서 $x$ 를 표현하는 방법의 수는 $1_A$ 의 [이산 Fourier 변환](fourier.md) $\widehat{1_A}$ 로 쓰면 다음 값이다.
+
+$$
+\frac1N\sum_r\lvert\widehat{1_A}(r)\rvert^4e^{2\pi irx/N}
+$$
+
+$R$ 을 $\lvert\widehat{1_A}(r)\rvert\ge\alpha^{3/2}N$ 인 $r$ 전체로 잡으면 Parseval 등식(Parseval's identity)에서 $\lvert R\rvert\le\alpha^{-2}$ 이다. $x\in B(R,1/4)$ 이면 $R$ 의 항은 실수부가 음이 아니고 나머지 항의 합은 $r=0$ 의 항보다 작으므로 표현의 수가 양수다.
 
 ## Ruzsa 의 증명
 
@@ -79,7 +91,7 @@ I. Z. Ruzsa 가 아래 보조정리들과 격자의 Minkowski 정리를 써서 F
 
 M.-C. Chang 은 차원을 $K$ 의 상수배로, 크기 상수를 $\exp(CK^2\log^3K)$ 로 줄였다[^4]. T. Sanders 는 Bogolyubov 단계의 Bohr 집합 계수를 $\log K$ 의 다항식으로 줄였다[^5].
 
-다항 Freiman–Ruzsa 추측(polynomial Freiman–Ruzsa conjecture)은 상수가 $K$ 의 다항식이 되는 판본이다. $\mathbb F\_2^n$ 에서는 W. T. Gowers, B. Green, F. Manners, T. Tao 가 증명했다. $A\subseteq\mathbb F\_2^n$ 이 $\lvert A+A\rvert\le K\lvert A\rvert$ 이면 크기가 $\lvert A\rvert$ 이하인 부분군 $H$ 의 잉여류(coset) $2K^{12}$ 개 이하로 $A$ 를 덮을 수 있다[^6].
+다항 Freiman–Ruzsa 추측(polynomial Freiman–Ruzsa conjecture)은 상수가 $K$ 의 다항식이 되는 판본이다. $\mathbb F_2^n$ 에서는 W. T. Gowers, B. Green, F. Manners, T. Tao 가 증명했다. $A\subseteq\mathbb F_2^n$ 이 $\lvert A+A\rvert\le K\lvert A\rvert$ 이면 크기가 $\lvert A\rvert$ 이하인 부분군 $H$ 의 잉여류(coset) $2K^{12}$ 개 이하로 $A$ 를 덮을 수 있다[^6].
 
 # 활용
 

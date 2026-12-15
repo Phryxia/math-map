@@ -22,7 +22,7 @@ $$
 A+B=\lbrace a+b : a\in A,\thinspace b\in B\rbrace
 $$
 
-원소 $g$ 하나와의 합 $A+\lbrace g\rbrace$ 은 $A+g$ 로 쓰고, $A$ 를 $g$ 만큼 옮긴 것이라 한다.
+$A$ 와 원소 하나짜리 집합 $\lbrace g\rbrace$ 의 합 $A+\lbrace g\rbrace$ 은 $A+g$ 로 쓰고, $A$ 를 $g$ 만큼 옮긴 것이라 한다.
 
 예. 직관 절의 $10$ 칸 시계는 $G=\mathbb Z/10\mathbb Z$ 이고, $\lbrace 0,1,5,6\rbrace+\lbrace 0,5\rbrace=\lbrace 0,1,5,6\rbrace$ 이다.
 
@@ -48,14 +48,18 @@ $$
 \lvert A+B\rvert\ge\lvert A+H\rvert+\lvert B+H\rvert-\lvert H\rvert
 $$
 
-$A+H$ 와 $B+H$ 는 각각 $A$, $B$ 와 만나는 $H$ 의 잉여류를 모두 모은 것이다. $H$ 의 잉여류 수로 나누어 읽으면, 덩어리 단위로 센 Cauchy–Davenport 하한이다.
+$A+H$ 와 $B+H$ 는 각각 $A$, $B$ 와 만나는 $H$ 의 잉여류를 모두 모은 것이다. $A+B$, $A+H$, $B+H$ 는 모두 $H$ 의 잉여류로 이루어지므로, 양변을 $\lvert H\rvert$ 로 나누면 잉여류 수로 센 Cauchy–Davenport 하한이 된다.
 
 예. $\mathbb Z/10\mathbb Z$ 에서 $A=\lbrace 0,1,5,6\rbrace$, $B=\lbrace 0,1\rbrace$ 이면 $A+B=\lbrace 0,1,2,5,6,7\rbrace$ 이고 $H=\lbrace 0,5\rbrace$ 다. $A+H=A$, $B+H=\lbrace 0,1,5,6\rbrace$ 이므로 하한은 $4+4-2=6$ 이고 등호가 성립한다.
 
-증명의 요지. $\lvert B\rvert$ 에 대한 귀납법이다. 원소 $e$ 를 골라 $A$ 와 $B$ 를 다음 쌍으로 바꾸는 것을 Dyson $e$-변환(Dyson e-transform)이라 한다.
+증명의 요지. $\lvert B\rvert$ 에 대한 귀납법이다. 원소 $e$ 를 골라 $A$ 와 $B$ 를 다음 두 집합의 쌍으로 바꾸는 것을 Dyson $e$-변환(Dyson e-transform)이라 한다.
 
 $$
-A(e)=A\cup(B+e),\qquad B(e)=B\cap(A-e)
+A(e)=A\cup(B+e)
+$$
+
+$$
+B(e)=B\cap(A-e)
 $$
 
 $B(e)$ 를 $e$ 만큼 옮기면 $A\cap(B+e)$ 이므로 $\lvert A(e)\rvert+\lvert B(e)\rvert=\lvert A\rvert+\lvert B\rvert$ 이고, $A(e)+B(e)\subseteq A+B$ 다. $e\in A-B$ 이면 $B(e)$ 는 공집합이 아니고, $B(e)$ 가 $B$ 보다 작으면 귀납 가정을 쓴다. 모든 $e\in A-B$ 에서 $B(e)=B$ 이면 $B-B\subseteq H(A)\subseteq H$ 가 되어 부등식이 바로 나온다. 귀납 가정이 주는 안정자 $H(A(e)+B(e))$ 가 $H$ 와 다른 경우를 처리하는 것이 증명의 어려운 부분이다[^2].
@@ -77,7 +81,7 @@ $\mathbb Z/p\mathbb Z$ 에서 $\lvert A\rvert,\lvert B\rvert\ge 2$ 이고 $\lver
 
 # 활용
 
-- 영합 문제. [Davenport 상수](davenport-constant.md)처럼 원소열 $g_1,\dots,g_n$ 의 부분합을 다루는 문제에서, 처음 $k$ 항의 부분합과 $0$ 을 모은 집합 $\Sigma_k$ 는 $\Sigma_{k-1}+\lbrace 0,g_k\rbrace$ 다. Kneser 정리를 $B=\lbrace 0,g_k\rbrace$ 에 쓰면 $\Sigma_k$ 가 주기적이지 않은 한 원소 수가 $1$ 이상 는다. 원소 수가 늘지 않는 단계에서는 $\Sigma_k$ 가 $\lbrace 0\rbrace$ 이 아닌 부분군의 잉여류들의 합집합이다.
+- 영합 문제. [Davenport 상수](davenport-constant.md)처럼 원소열 $g_1,\dots,g_n$ 의 부분합을 다루는 문제에서, 처음 $k$ 항의 부분합과 $0$ 을 모은 집합 $\Sigma_k$ 는 $\Sigma_{k-1}+\lbrace 0,g_k\rbrace$ 다. Kneser 정리를 $B=\lbrace 0,g_k\rbrace$ 에 쓰면 $\Sigma_k$ 가 주기적이지 않은 한 원소 수가 $1$ 이상 늘어난다. 원소 수가 늘지 않는 단계에서는 $\Sigma_k$ 가 $\lbrace 0\rbrace$ 이 아닌 부분군의 잉여류들의 합집합이다.
 - 덧셈 조합론. [Freiman 정리](freiman-theorem.md)가 다루는 합집합이 작은 집합의 구조 문제에서, Kneser 정리는 $\lvert A+B\rvert$ 가 $\lvert A\rvert+\lvert B\rvert$ 보다 작은 경우가 부분군의 잉여류 때문에만 생긴다는 것을 보인다.
 - 밀도. Kneser 는 이 정리를 양의 정수 집합의 하부 점근 밀도(lower asymptotic density)에 대한 합집합의 밀도 하한으로 처음 증명했다[^1].
 

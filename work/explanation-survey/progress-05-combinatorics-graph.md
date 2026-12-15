@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 123 / 335. 다음 문서는 124번 kneser-addition-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 133 / 335. 다음 문서는 134번 expander-graphs.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -131,6 +131,16 @@
 | finite-field-kakeya-sets | `\_` 제거, 개수 합을 블록으로, 직선 정의를 말로, 블록 앞 "다음" 도입, 따옴표 안 식을 문장으로 |
 | frankl-wilson-theorem | `\_` 제거, "닿는다"를 "이른다"로, 인라인 합과 곱을 말이나 블록으로, 블록 앞 "다음" 도입, 단위 거리와 Ramsey 그래프의 잉여 개수 재확인 |
 | gnn-expressivity | `\text` 와 `\_` 제거, MLP 첨자를 `}_` 없이, 블록 앞 "다음" 도입, 인라인 합을 말로, "닿는다"와 "이어 붙여" 교정 |
+| kneser-addition-theorem | 원소 하나와의 합을 집합 {g} 의 합으로, 잉여류 수 문장 정리, Dyson 의 qquad 블록을 둘로 나눔, 끊긴 "는다" 교정 |
+| boolean-fourier | `\_` 와 tfrac 제거, 준위를 레벨로, qquad 블록 분리, 블록 앞 "다음" 도입, 인라인 합을 말로, 13/32, 45/64, Inf=1/2 재확인 |
+| freiman-theorem | 집합 조건 합집합을 말로, GAP 와 Bohr 집합 블록 앞 "다음" 도입, qquad 제거, `\_` 제거 |
+| balog-szemeredi-gowers | 에너지를 블록으로, 인라인 합을 말로, E(A,A)=19 재확인, 정리를 두 블록으로, 비교 절 제목을 "함께 쓰기"로 |
+| graph-laplacian | "붙인다"를 "매긴다"로, (Lx)_i 를 말로, 행렬 블록 앞 "다음" 도입, 비교 절 제목을 "견주기"로 |
+| effective-resistance | (Lφ)_i 와 고유분해와 에너지 합을 말로, L^+ 첨자 표기 정리, 블록 앞 "다음" 도입, 비교 절 제목을 "견주기"로, 예시 수치 재확인 |
+| list-coloring | 부등식과 그래프 다항식 블록 앞 "다음" 도입 |
+| majorization | "칸"을 "부분합"으로, 정의를 두 블록으로, 인라인 합을 말로, 4→1 블록 위치 정리 |
+| configuration-model | "붙"을 "두다", "연결되다"로, `\text` 제거, 인라인 합과 곱을 말로, 비교 절 제목 정리, 짝짓기 15개 분해 재확인 |
+| alternating-sign-matrices | `\_` 제거, 본문 볼드 정리 이름을 평문으로, 인라인 분수 연쇄를 말과 사선꼴로, 블록 앞 "다음" 도입, A_3=7 재확인 |
 
 ## 남긴 문제
 
