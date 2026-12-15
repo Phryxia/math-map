@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 173 / 335. 다음 문서는 174번 edge-connectivity-augmentation.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 183 / 335. 다음 문서는 184번 kahn-lovasz-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -181,6 +181,16 @@
 | bottleneck-assignment-problem | `\_` 제거 |
 | convex-cost-flow | `\text` 와 qquad 로 쓴 문제 블록을 목적과 두 제약으로 나누고, 인라인 합과 적분을 말로, "으로의"와 "과의" 교정 |
 | minimally-k-connected-graphs | `\_` 제거, "닿아 있으므로" 교정, 극소 k 연결 정의 문장 정리 |
+| edge-connectivity-augmentation | `\_` 제거, "닿아야" 교정 |
+| minimum-mean-cycle-canceling | `\_` 제거, 축소 비용 식을 블록으로, "붙인" 두 곳 교정 |
+| multicommodity-flow | `\_`, `\text{–}` 쌍 표기, 실수 집합 첨자 제거, qquad 로 묶은 두 제약을 블록 둘로 나눔, dist 첨자 정리 |
+| nash-williams-orientation-theorem | `\_` 제거, 정리 볼드 제거, "닿는" 교정 |
+| nowhere-zero-flows | `\_` 제거, quad(∀v) 블록을 말로, "에서의"와 "과의" 교정, 증명자 명시 |
+| oriented-matroids | `\_` 제거, quad 로 나열한 세 부호를 gathered 블록으로, 첨자 범위 표기를 말로 |
+| krawtchouk-polynomials | `\_`와 `)_` 제거, 블록 뒤 "이다"/"를" 시작 문장 정리, qquad 블록 분리, 인라인 합과 분수와 긴 산술을 말이나 블록으로, "자리"와 "자신과의" 교정 |
+| permanent | 인라인 곱과 합을 말로, 정의 블록 뒤 "이다" 정리, "붙인" 두 곳 교정 |
+| bregman-inequality | 인라인 분수와 긴 부등식을 말로, `\text` 제거, van der Waerden 적용에 열 합 조건 보충, "누른다" 교정 |
+| hafnian | `\_` 제거, 블록 뒤 "이다" 시작 문장 정리, 적률생성함수를 블록으로, 제목 "과의 관계"와 "붙인" 교정 |
 
 ## 남긴 문제
 

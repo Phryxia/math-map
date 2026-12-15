@@ -13,7 +13,7 @@
 정점 넷을 두 쌍으로 나누는 방법은 $\lbrace 12,34\rbrace$, $\lbrace 13,24\rbrace$, $\lbrace 14,23\rbrace$ 셋뿐이다. 간선이 있으면 $1$, 없으면 $0$ 인 인접 행렬 $A$ 로 각 방법의 두 쌍이 모두 간선인지를 곱으로 적으면 다음과 같다.
 
 $$
-A\_{12}A\_{34}+A\_{13}A\_{24}+A\_{14}A\_{23}=1\cdot 1+1\cdot 0+1\cdot 1=2
+A_{12}A_{34}+A_{13}A_{24}+A_{14}A_{23}=1\cdot 1+1\cdot 0+1\cdot 1=2
 $$
 
 그래서 완전 [매칭](matchings.md)은 $\lbrace 12,34\rbrace$ 와 $\lbrace 14,23\rbrace$ 둘이다. 정점이 $2n$ 개이면 정점을 쌍으로 나누는 방법이 $(2n-1)(2n-3)\cdots 3\cdot 1$ 개이고, 그 모두에 대해 곱을 더한 값이 hafnian 이다.
@@ -22,29 +22,29 @@ $$
 
 ## Hafnian
 
-$2n\times 2n$ 대칭행렬 $A$ 의 **hafnian** 은
+$2n\times 2n$ 대칭행렬 $A$ 의 **hafnian** 은 다음 값이다.
 
 $$
-\mathrm{haf}\thinspace A=\sum\_{M}\prod\_{\lbrace i,j\rbrace\in M}A\_{ij}
+\mathrm{haf}\thinspace A=\sum_{M}\prod_{\lbrace i,j\rbrace\in M}A_{ij}
 $$
 
-이다. $M$ 은 $\lbrace 1,\dots,2n\rbrace$ 을 원소 두 개짜리 부분집합 $n$ 개로 나누는 방법 전체를 돈다. 대각 성분은 쓰지 않는다. 직관 절의 식이 $n=2$ 인 경우이고, $2\times 2$ 행렬에서는 $\mathrm{haf}\thinspace A=A\_{12}$ 다.
+$M$ 은 $\lbrace 1,\dots,2n\rbrace$ 을 원소 두 개짜리 부분집합 $n$ 개로 나누는 방법 전체를 돈다. 대각 성분은 쓰지 않는다. 직관 절의 식이 $n=2$ 인 경우이고, $2\times 2$ 행렬에서는 $\mathrm{haf}\thinspace A=A_{12}$ 다.
 
 같은 값을 순열로 쓰면 다음과 같다.
 
 $$
-\mathrm{haf}\thinspace A=\frac1{2^n\thinspace n!}\sum\_{\sigma\in S\_{2n}}\prod\_{i=1}^{n}A\_{\sigma(2i-1)\sigma(2i)}
+\mathrm{haf}\thinspace A=\frac1{2^n\thinspace n!}\sum_{\sigma\in S_{2n}}\prod_{i=1}^{n}A_{\sigma(2i-1)\sigma(2i)}
 $$
 
 짝짓기 하나마다 쌍의 순서 $n!$ 가지와 쌍 안의 순서 $2^n$ 가지가 같은 항을 주므로 $2^n\thinspace n!$ 로 나눈다.
 
 ## 그래프의 완전 매칭
 
-정점이 $2n$ 개인 그래프의 인접 행렬 $A$ 에서 $\mathrm{haf}\thinspace A$ 는 완전 매칭의 수다. 직관 절의 그래프에서 이 값이 $2$ 다. 완전 그래프 $K\_4$ 의 인접 행렬에서는 세 항이 모두 $1$ 이라 $3$ 이다.
+정점이 $2n$ 개인 그래프의 인접 행렬 $A$ 에서 $\mathrm{haf}\thinspace A$ 는 완전 매칭의 수다. 직관 절의 그래프에서 이 값이 $2$ 다. 완전 그래프 $K_4$ 의 인접 행렬에서는 세 항이 모두 $1$ 이라 $3$ 이다.
 
 # 성질
 
-## 영구식과의 관계
+## 영구식과 견주기
 
 $n\times n$ 행렬 $B$ 에 대해 다음이 성립한다.
 
@@ -56,25 +56,31 @@ $$
 
 ## 계산의 어려움
 
-영구식 계산이 #P-완전이라는 Valiant 정리(Valiant's theorem)와 위 관계로, 성분이 $0$ 과 $1$ 인 대칭행렬의 hafnian 계산도 #P-완전이다. 반대칭행렬에서 짝짓기마다 부호를 붙인 Pfaffian 은 제곱이 행렬식이라 다항시간에 계산되고, [Kasteleyn 정리](kasteleyn-theorem.md)는 평면 그래프에서 간선에 방향을 주어 완전 매칭의 수를 Pfaffian 으로 센다. Hafnian 과 Pfaffian 의 관계는 영구식과 행렬식의 관계와 같다.
+영구식 계산이 #P-완전이라는 Valiant 정리(Valiant's theorem)와 위 관계로, 성분이 $0$ 과 $1$ 인 대칭행렬의 hafnian 계산도 #P-완전이다. 반대칭행렬에서 짝짓기마다 부호를 매긴 Pfaffian 은 제곱이 행렬식이라 다항시간에 계산되고, [Kasteleyn 정리](kasteleyn-theorem.md)는 평면 그래프에서 간선에 방향을 주어 완전 매칭의 수를 Pfaffian 으로 센다. Hafnian 과 Pfaffian 의 관계는 영구식과 행렬식의 관계와 같다.
 
 A. Björklund, B. Gupt, N. Quesada 는 $2n\times 2n$ 복소 행렬의 hafnian 을 시간 $O(n^32^n)$ 에 계산하는 알고리즘을 주었다[^1]. 짝짓기를 하나씩 더하면 항이 $(2n-1)(2n-3)\cdots 1$ 개다.
 
 ## Isserlis 정리
 
-평균이 $0$ 이고 공분산행렬이 $\Sigma$ 인 다변량 [정규분포](normal-distribution.md)를 따르는 $X\_1,\dots,X\_{2n}$ 에 대해
+평균이 $0$ 이고 공분산행렬이 $\Sigma$ 인 다변량 [정규분포](normal-distribution.md)를 따르는 $X_1,\dots,X_{2n}$ 에 대해 다음이 성립하고, 홀수 개의 곱의 평균은 $0$ 이다[^2].
 
 $$
-\mathbb E\lbrack X\_1X\_2\cdots X\_{2n}\rbrack=\mathrm{haf}\thinspace\Sigma
+\mathbb E\lbrack X_1X_2\cdots X_{2n}\rbrack=\mathrm{haf}\thinspace\Sigma
 $$
 
-이고, 홀수 개의 곱의 평균은 $0$ 이다[^2]. 이것이 Isserlis 정리(Isserlis' theorem)이고, 물리에서는 Wick 정리(Wick's theorem)라 한다. 변수가 네 개이면 다음과 같다.
+이 결과가 Isserlis 정리(Isserlis' theorem)이고, 물리에서는 Wick 정리(Wick's theorem)라 한다. 변수가 네 개이면 다음과 같다.
 
 $$
-\mathbb E\lbrack X\_1X\_2X\_3X\_4\rbrack=\Sigma\_{12}\Sigma\_{34}+\Sigma\_{13}\Sigma\_{24}+\Sigma\_{14}\Sigma\_{23}
+\mathbb E\lbrack X_1X_2X_3X_4\rbrack=\Sigma_{12}\Sigma_{34}+\Sigma_{13}\Sigma_{24}+\Sigma_{14}\Sigma_{23}
 $$
 
-증명의 요지. 적률생성함수 $\mathbb E\lbrack e^{t^{\mathsf T}X}\rbrack=e^{t^{\mathsf T}\Sigma t/2}$ 를 $t\_1,\dots,t\_{2n}$ 으로 한 번씩 미분해 $t=0$ 에 넣는다. 지수의 이차식에서 미분 두 번이 $\Sigma\_{ij}$ 하나를 내므로, 남는 항은 첨자를 둘씩 짝지은 곱들의 합이다. 모든 $X\_i$ 를 한 표준정규변수 $Z$ 로 두면 $\Sigma$ 의 성분이 모두 $1$ 이라 $\mathbb E\lbrack Z^{2n}\rbrack=(2n-1)(2n-3)\cdots 1$ 이다.
+증명의 요지. 다음 적률생성함수를 $t_1,\dots,t_{2n}$ 으로 한 번씩 미분해 $t=0$ 에 넣는다.
+
+$$
+\mathbb E\lbrack e^{t^{\mathsf T}X}\rbrack=e^{t^{\mathsf T}\Sigma t/2}
+$$
+
+지수의 이차식에서 미분 두 번이 $\Sigma_{ij}$ 하나를 내므로, 남는 항은 첨자를 둘씩 짝지은 곱들의 합이다. 모든 $X_i$ 를 한 표준정규변수 $Z$ 로 두면 $\Sigma$ 의 성분이 모두 $1$ 이라 $\mathbb E\lbrack Z^{2n}\rbrack=(2n-1)(2n-3)\cdots 1$ 이다.
 
 # 활용
 
