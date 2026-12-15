@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 243 / 335. 다음 문서는 244번 leonard-pairs.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 253 / 335. 다음 문서는 254번 terwilliger-algebra.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -251,6 +251,16 @@
 | johnson-graphs | \qquad 제거, $b_i$ 설명에서 빼고 넣는 원소의 범위 바로잡음, 제목 "견주기", 고윳값 확인 |
 | eberlein-polynomials | \tfrac 와 `(aQ)\_j` 제거, 블록 소개 문장 정리, 제목 "견주기", $E_j$ 값과 직교 관계 확인 |
 | grassmann-graphs | Gauss 이항계수 표기를 `\left\lbrack{n \atop k}\right\rbrack_q` 로, `\_` 와 \qquad 제거, "정리./증명의 요지." 교정, $c_i$ 설명 바로잡음, 고윳값과 q-Kneser 수치 확인 |
+| leonard-pairs | `\_` 와 \qquad 제거, "증명의 요지."와 Leonard 정리를 지은이 문장으로, 블록 앞 "다음 ..." 문장 정리, 행렬과 고유벡터, Krawtchouk, 삼중대각 관계식 수치 확인 |
+| paley-graphs | `\_` 제거, srg 매개변수를 v, k, λ, μ 로 풀어 씀, 고유벡터 문장의 인라인 합을 G(ψ) 블록으로, 17 의 제곱수와 공통 이웃, F_9 제곱수 확인 |
+| quasirandom-graphs | 정의 블록을 gathered 로, CGW 정리를 지은이 문장으로, 인라인 λ_i^4 합을 말로, n^4/8 과 q^4/16 확인 |
+| shrikhande-graph | `\_` 제거, "붙인 판/붙여"를 "이은 판/이어"로, 피동 교정, srg(16,6,2,2) 공통 이웃과 고윳값 중복도, 교차 배열 확인 |
+| doob-graphs | underbrace 와 \qquad 제거(S^{□m} 표기), "자리"를 "글자/위치"로, "증명의 요지."와 Egawa 정리 교정, 교차 배열 셈과 D(1,1) 고윳값 표 확인 |
+| tardos-algorithm | 긴 인라인 식을 블록으로, "증명의 요지." 제거, "위로의" 교정, 축소 비용 ±1/300 과 반올림 비용, 퍼텐셜 36, 모순 논법 확인 |
+| lagrange-inversion | 인라인 합과 \frac, 긴 식 정리, 치환 증명을 (wG)'=G+wG' 로 바로잡음, n^{n-1} 과 Catalan 1,2,5 확인 |
+| algebraic-shifting | 한 줄 $$ 블록 둘을 나눔, "정리./증명의 요지." 교정, 긴 인라인 집합 표기 정리, `)_` 제거, 이동된 그래프의 조각과 구멍 셈 확인 |
+| hochster-formula | `\_` 제거, Tor 첨자 순서 교정, 인라인 관계식과 Alexander 쌍대, Hilbert 분자를 블록으로, 정리들을 지은이 문장으로, Betti 수와 h 벡터 (1,2,-1), 깊이 1 확인 |
+| ternary-matroids | 피동 교정, F_7 논법을 셋이 독립이 되어 어긋난다로 바로잡음, "와의 관계" 제목 교정, 행렬식 값 확인 |
 
 ## 남긴 문제
 

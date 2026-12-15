@@ -28,10 +28,13 @@ $t(K_2,G)$ 는 간선의 양 끝 순서쌍의 비율, 곧 간선 밀도다. 네 
 
 ## 준무작위 그래프 열
 
-$0\lt p\lt 1$ 을 고정한다. 정점이 $n$ 개인 그래프 $G_n$ 의 열이 다음을 만족하면 밀도 $p$ 의 **준무작위 그래프 열** 이라 한다.
+$0\lt p\lt 1$ 을 고정한다. 정점이 $n$ 개인 그래프 $G_n$ 의 열이 다음 두 부등식을 만족하면 밀도 $p$ 의 **준무작위 그래프 열** 이라 한다.
 
 $$
-t(K_2,G_n)\ge p-o(1),\qquad t(C_4,G_n)\le p^4+o(1)
+\begin{gathered}
+t(K_2,G_n)\ge p-o(1)\cr
+t(C_4,G_n)\le p^4+o(1)
+\end{gathered}
 $$
 
 $o(1)$ 은 $n\to\infty$ 에서 $0$ 으로 가는 양이다. 개요의 이분 그래프 열은 $p=1/2$ 에서 $t(C_4)\approx 1/8\gt 1/16$ 이므로 준무작위가 아니다. Paley 그래프의 열 $P_q$ 는 $p=1/2$ 의 준무작위 그래프 열이다.
@@ -40,7 +43,7 @@ $o(1)$ 은 $n\to\infty$ 에서 $0$ 으로 가는 양이다. 개요의 이분 그
 
 ## Chung–Graham–Wilson 정리
 
-정점 $n$ 개, 간선 밀도 $p$ 인 그래프 열 $G_n$ 에서 다음 조건들은 서로 동치다[^1]. 이것이 Chung–Graham–Wilson 정리(Chung–Graham–Wilson theorem)다.
+Chung, Graham, Wilson 은 정점 $n$ 개, 간선 밀도 $p$ 인 그래프 열 $G_n$ 에서 다음 조건들이 서로 동치임을 보였다[^1]. 이것을 Chung–Graham–Wilson 정리(Chung–Graham–Wilson theorem)라 한다.
 
 - (C4) $t(C_4,G_n)\le p^4+o(1)$.
 - (고윳값) 인접행렬의 가장 큰 [고윳값](eigenvalues.md)이 $(p+o(1))n$ 이고, 나머지 고윳값의 절댓값이 모두 $o(n)$ 이다.
@@ -51,7 +54,7 @@ $o(1)$ 은 $n\to\infty$ 에서 $0$ 으로 가는 양이다. 개요의 이분 그
 
 ## 증명의 요지
 
-(C4) 에서 (고윳값). 인접행렬 $A$ 의 고윳값을 $\lambda_1\ge\lambda_2\ge\dots$ 라 하면 $\mathrm{hom}(C_4,G)=\mathrm{tr}(A^4)=\sum_i\lambda_i^4$ 이다. $\lambda_1$ 은 평균 차수 $pn$ 이상이므로 $\lambda_1^4\ge p^4n^4$ 이고, 합이 $p^4n^4+o(n^4)$ 이하이면 나머지의 네제곱 합이 $o(n^4)$ 이다.
+(C4) 에서 (고윳값). 인접행렬 $A$ 의 고윳값을 $\lambda_1\ge\lambda_2\ge\dots$ 라 하면 $\mathrm{hom}(C_4,G)=\mathrm{tr}(A^4)$ 이고, 이 값은 고윳값의 네제곱을 모두 더한 값이다. $\lambda_1$ 은 평균 차수 $pn$ 이상이므로 $\lambda_1^4\ge p^4n^4$ 이고, 합이 $p^4n^4+o(n^4)$ 이하이면 나머지의 네제곱 합이 $o(n^4)$ 이다.
 
 (고윳값) 에서 (불일치). $X$ 의 지시벡터를 고유벡터로 전개하면 $\lambda_1$ 의 성분이 $p\vert X\vert^2$ 을 주고, 나머지 성분이 $\max_{i\ge 2}\vert\lambda_i\vert\cdot\vert X\vert$ 이하의 오차를 준다. 이것이 [Expander 그래프](expander-graphs.md) 문서의 혼합 보조정리다.
 
@@ -63,7 +66,7 @@ $o(1)$ 은 $n\to\infty$ 에서 $0$ 으로 가는 양이다. 개요의 이분 그
 
 ## 그래폰
 
-준무작위 그래프 열은 [그래폰](graphons.md)의 cut 거리에서 상수 함수 $p$ 로 수렴하는 그래프 열과 같다. (부분 그래프) 조건의 $t(H,G_n)\to p^{e(H)}$ 가 상수 그래폰의 준동형 밀도 $p^{e(H)}$ 로의 수렴이다.
+준무작위 그래프 열은 [그래폰](graphons.md)의 cut 거리에서 상수 함수 $p$ 로 수렴하는 그래프 열과 같다. (부분 그래프) 조건의 $t(H,G_n)\to p^{e(H)}$ 는 준동형 밀도가 상수 그래폰의 준동형 밀도 $p^{e(H)}$ 로 수렴한다는 뜻이다.
 
 # 활용
 
