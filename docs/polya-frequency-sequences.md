@@ -8,7 +8,7 @@
 
 # 직관
 
-수열 $a\_0,a\_1,a\_2,\dots$ 를 $(i,j)$ 성분이 $a\_{i-j}$ 인 아래삼각 [Toeplitz 행렬](toeplitz-matrices.md)로 늘어놓는다. 음수 번호의 $a\_k$ 는 $0$ 이다. $1,2,1$ 에서 행렬의 왼쪽 위 부분은 다음과 같다.
+수열 $a_0,a_1,a_2,\dots$ 를 $(i,j)$ 성분이 $a_{i-j}$ 인 아래삼각 [Toeplitz 행렬](toeplitz-matrices.md)로 늘어놓는다. 음수 번호의 $a_k$ 는 $0$ 이다. $1,2,1$ 에서 행렬의 왼쪽 위 부분은 다음 행렬이다.
 
 $$
 \begin{pmatrix}1&0&0&0\cr 2&1&0&0\cr 1&2&1&0\cr 0&1&2&1\end{pmatrix}
@@ -28,17 +28,17 @@ $$
 
 ## Pólya 빈도 수열
 
-$k\lt 0$ 이면 $a\_k=0$ 인 음 아닌 실수열 $(a\_k)\_{k\in\mathbb Z}$ 의 Toeplitz 행렬 $\lbrack a\_{i-j}\rbrack\_{i,j\ge 0}$ 이 완전 음 아닌 행렬이면 $(a\_k)$ 를 Pólya 빈도 수열이라 한다. 직관 절의 $1,2,1$ 은 Pólya 빈도 수열이고 $1,1,1$ 은 아니다.
+$k\lt 0$ 이면 $a_k=0$ 인 음 아닌 실수열 $(a_k)$ 를 잡는다. $i,j\ge 0$ 에서 $(i,j)$ 성분이 $a_{i-j}$ 인 Toeplitz 행렬이 완전 음 아닌 행렬이면 $(a_k)$ 를 Pólya 빈도 수열이라 한다. 직관 절의 $1,2,1$ 은 Pólya 빈도 수열이고 $1,1,1$ 은 아니다.
 
 ## 로그 오목과 단봉
 
-모든 $k$ 에서 $a\_k^2\ge a\_{k-1}a\_{k+1}$ 이면 수열이 **로그 오목(log-concave)** 이라 한다. 어떤 번호까지 늘다가 그 뒤로 줄면 **단봉(unimodal)** 이라 한다. 양수 항 사이에 $0$ 이 끼지 않는 로그 오목 수열은 단봉이다. $1,2,1$ 은 로그 오목이고 $1,1,1$ 도 로그 오목이다.
+모든 $k$ 에서 $a_k^2\ge a_{k-1}a_{k+1}$ 이면 수열이 **로그 오목(log-concave)** 이라 한다. 어떤 번호까지 늘다가 그 뒤로 줄면 **단봉(unimodal)** 이라 한다. 양수 항 사이에 $0$ 이 끼지 않는 로그 오목 수열은 단봉이다. $1,2,1$ 은 로그 오목이고 $1,1,1$ 도 로그 오목이다.
 
 # 성질
 
 ## 로그 오목성
 
-$a\_k^2-a\_{k-1}a\_{k+1}$ 은 Toeplitz 행렬의 $2\times 2$ 소행렬식이므로 Pólya 빈도 수열은 로그 오목이다. 직관 절의 $1,1,1$ 이 보이듯 역은 성립하지 않는다.
+$a_k^2-a_{k-1}a_{k+1}$ 은 Toeplitz 행렬의 $2\times 2$ 소행렬식이므로 Pólya 빈도 수열은 로그 오목이다. 직관 절의 $1,1,1$ 이 보이듯 역은 성립하지 않는다.
 
 ## 합성곱에 대한 닫힘
 
@@ -46,31 +46,31 @@ $a\_k^2-a\_{k-1}a\_{k+1}$ 은 Toeplitz 행렬의 $2\times 2$ 소행렬식이므�
 
 ## Aissen–Schoenberg–Whitney–Edrei 정리
 
-**정리.** $a\_0=1$ 인 수열이 Pólya 빈도 수열인 것은 생성함수가 다음 꼴인 것과 동치다[^1][^2].
+Aissen, Schoenberg, Whitney 와 Edrei 는 $a_0=1$ 인 수열이 Pólya 빈도 수열인 것이 생성함수가 다음 꼴인 것과 동치임을 보였다[^1][^2].
 
 $$
-\sum\_{k\ge 0}a\_kz^k=e^{\gamma z}\prod\_{i\ge 1}\frac{1+\alpha\_iz}{1-\beta\_iz}
+\sum_{k\ge 0}a_kz^k=e^{\gamma z}\prod_{i\ge 1}\frac{1+\alpha_iz}{1-\beta_iz}
 $$
 
-여기서 $\gamma\ge 0$, $\alpha\_i,\beta\_i\ge 0$ 이고 $\sum\_i(\alpha\_i+\beta\_i)\lt\infty$ 다. 충분성은 각 인수 $1+\alpha z$, $1/(1-\beta z)=\sum\beta^kz^k$, $e^{\gamma z}$ 의 계수열이 Pólya 빈도 수열이라는 것과 합성곱에 대한 닫힘으로 나온다. 필요성은 Edrei 가 Nevanlinna 의 유리형 함수 이론으로 증명했다.
+여기서 $\gamma\ge 0$, $\alpha_i,\beta_i\ge 0$ 이고 $\alpha_i+\beta_i$ 를 모두 더한 값이 유한하다. 충분성은 각 인수 $1+\alpha z$, $1/(1-\beta z)$, $e^{\gamma z}$ 의 계수열이 Pólya 빈도 수열이라는 것과 합성곱에 대한 닫힘으로 나온다. 필요성은 Edrei 가 Nevanlinna 의 유리형 함수 이론으로 증명했다.
 
-유한 수열이면 $\gamma=0$, $\beta\_i=0$ 이고, 생성함수가 $\prod(1+\alpha\_iz)$ 다. 그래서 유한 수열이 Pólya 빈도 수열인 것은 생성함수의 근이 모두 $0$ 이하의 실수인 것과 동치다.
+유한 수열이면 $\gamma=0$, $\beta_i=0$ 이고, 생성함수가 $1+\alpha_iz$ 들의 곱이다. 그래서 유한 수열이 Pólya 빈도 수열인 것은 생성함수의 근이 모두 $0$ 이하의 실수인 것과 동치다.
 
 ## 실근 다항식의 계수
 
-근이 모두 실수인 $n$ 차 다항식 $\sum\_ka\_kz^k$ 의 계수는 [Maclaurin 부등식](maclaurin-inequality.md)과 함께 쓰이는 Newton 부등식(Newton's inequalities)을 만족하고, 이것은 로그 오목보다 강하다.
+근이 모두 실수인 $n$ 차 다항식의 $z^k$ 계수 $a_k$ 는 다음 Newton 부등식(Newton's inequalities)을 만족한다.
 
 $$
-a\_k^2\ge a\_{k-1}a\_{k+1}\Bigl(1+\frac1k\Bigr)\Bigl(1+\frac1{n-k}\Bigr)
+a_k^2\ge a_{k-1}a_{k+1}\Bigl(1+\frac1k\Bigr)\Bigl(1+\frac1{n-k}\Bigr)
 $$
 
-계수가 음이 아니면 근이 $0$ 이하이므로 위 정리에 따라 Pólya 빈도 수열이기도 하다.
+이 부등식은 로그 오목보다 강하고, [Maclaurin 부등식](maclaurin-inequality.md)과 함께 쓴다. 계수가 음이 아니면 근이 $0$ 이하이므로 위 정리에 따라 Pólya 빈도 수열이기도 하다.
 
 # 활용
 
 - 조합론의 단봉성. 그래프의 매칭 수를 크기별로 센 수열은 매칭 다항식의 근이 모두 실수라는 [Heilmann–Lieb 정리](heilmann-lieb-theorem.md)에 따라 Pólya 빈도 수열이고, 그래서 로그 오목이고 단봉이다.
-- 무한 대칭군의 지표. 무한 대칭군의 극단 지표를 분류한 [Thoma 정리](thoma-theorem.md)의 매개변수가 위 정리의 $\alpha\_i$, $\beta\_i$, $\gamma$ 와 같은 꼴이다.
-- Pólya 빈도 함수. 실수 위의 함수 $f$ 에 대해 $\lbrack f(x\_i-y\_j)\rbrack$ 가 모두 완전 음 아닌 행렬이면 Pólya 빈도 함수라 하고, Schoenberg 는 그 [Laplace 변환](laplace-transform.md)의 역수가 근이 실수인 정함수의 극한이라는 것을 보였다. 이런 함수와의 합성곱은 신호의 부호 변화 수를 늘리지 않는다.
+- 무한 대칭군의 지표. 무한 대칭군의 극단 지표를 분류한 [Thoma 정리](thoma-theorem.md)의 매개변수가 위 정리의 $\alpha_i$, $\beta_i$, $\gamma$ 와 같은 꼴이다.
+- Pólya 빈도 함수. 실수 위의 함수 $f$ 에 대해 $\lbrack f(x_i-y_j)\rbrack$ 가 모두 완전 음 아닌 행렬이면 Pólya 빈도 함수라 한다. Schoenberg 는 그 [Laplace 변환](laplace-transform.md)의 역수가 근이 실수인 정함수의 극한이라는 것을 보였다. 이런 함수로 합성곱을 해도 신호의 부호 변화 수가 늘지 않는다.
 
 [^1]: M. Aissen, I. J. Schoenberg, A. M. Whitney, "On the generating functions of totally positive sequences I", Journal d'Analyse Mathématique 2 (1952), 93–103.
 [^2]: A. Edrei, "On the generating functions of totally positive sequences II", Journal d'Analyse Mathématique 2 (1952), 104–109.

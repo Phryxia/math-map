@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 253 / 335. 다음 문서는 254번 terwilliger-algebra.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 263 / 335. 다음 문서는 264번 rosenfeld-conjecture.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -261,6 +261,16 @@
 | algebraic-shifting | 한 줄 $$ 블록 둘을 나눔, "정리./증명의 요지." 교정, 긴 인라인 집합 표기 정리, `)_` 제거, 이동된 그래프의 조각과 구멍 셈 확인 |
 | hochster-formula | `\_` 제거, Tor 첨자 순서 교정, 인라인 관계식과 Alexander 쌍대, Hilbert 분자를 블록으로, 정리들을 지은이 문장으로, Betti 수와 h 벡터 (1,2,-1), 깊이 1 확인 |
 | ternary-matroids | 피동 교정, F_7 논법을 셋이 독립이 되어 어긋난다로 바로잡음, "와의 관계" 제목 교정, 행렬식 값 확인 |
+| terwilliger-algebra | `\_` 제거, 이중 조사 교정, 대각 행렬과 성분 표기를 말로, 내적 항등식을 블록으로, 큐브 차원 4+2+2 와 dim T 20, 10 확인 |
+| threshold-graphs | `\_` 제거, quad 와 text 제거, Chvátal–Hammer 인라인 합을 말로, EG 등식 블록에 도입 문장, 차수와 생성열, 가중치 확인 |
+| polya-frequency-sequences | `\_` 제거, 괄호 첨자 표기 바꿈, ASWE 정리를 지은이 문장으로, 인라인 합과 곱을 말로, 소행렬식 3 과 -1 확인 |
+| heilmann-lieb-theorem | `\_` 제거, 인라인 분수와 합 정리, 정리를 지은이 문장으로, 근 -1±√2/2 와 C4 매칭 다항식 확인 |
+| totally-nonnegative-grassmannian | `\_` 제거, Gr 첨자를 mathrm 안으로 옮겨 렌더 깨짐 방지, Plücker 관계와 순환 대칭을 블록으로, 정리를 지은이 문장으로, 좌표값과 세포 수 33 확인 |
+| regular-matroids | 피동 교정, "붙이고" 교정, 기저 수 블록 앞뒤 문장 정리, 행렬식 2 와 신장트리 3 확인 |
+| lucchesi-younger-theorem | 부등식계 블록의 quad 와 text 제거, 정리와 증명의 요지를 지은이 문장으로, 피동 교정, 유향 절단 넷과 덮개 확인 |
+| tournaments | `\_` 제거, 닿다와 자리 교정, Landau 정리 도입 문장 정리, 승수와 3-순환 2 개, 왕 확인 |
+| paley-tournaments | `\_` 제거, Graham–Spencer 정리와 증명 요지를 지은이 문장으로, 붙인 교정, T_7 승패와 (q-3)/4 확인 |
+| quasirandom-tournaments | qquad 블록을 gathered 로, 인라인 합을 말로, 이중 조사와 피동 교정, c(0,1)=3 과 -1 확인 |
 
 ## 남긴 문제
 

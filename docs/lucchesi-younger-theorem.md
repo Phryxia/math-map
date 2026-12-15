@@ -28,21 +28,24 @@
 
 ## Lucchesi–Younger 정리
 
-정리. 방향을 무시하면 연결된 유향 그래프에서 유향 절단 덮개의 최소 크기는 서로 겹치지 않는 유향 절단의 최대 개수와 같다[^1].
+Lucchesi 와 Younger 는 방향을 무시하면 연결된 유향 그래프에서 유향 절단 덮개의 최소 크기가 서로 겹치지 않는 유향 절단의 최대 개수와 같음을 보였다[^1].
 
 겹치지 않는 유향 절단 $k$ 개가 있으면 덮개는 각 절단에서 서로 다른 간선을 하나씩 가져야 하므로 최소 크기가 $k$ 이상이다. 등호가 정리의 내용이다.
 
 ## 가중치 판본과 전체 쌍대 정수성
 
-간선마다 음 아닌 정수 가중치 $w$ 가 있을 때, 유향 절단 덮개의 최소 가중치는 각 간선 $e$ 가 많아야 $w(e)$ 개의 절단에 쓰이도록 고른 유향 절단 모임의 최대 크기와 같다. 이것은 부등식계
+간선마다 음 아닌 정수 가중치 $w$ 가 있을 때, 유향 절단 덮개의 최소 가중치는 각 간선 $e$ 가 많아야 $w(e)$ 개의 절단에 쓰이도록 고른 유향 절단 모임의 최대 크기와 같다. 이것은 다음 부등식계가 [전체 쌍대 정수성](total-dual-integrality.md)을 갖는다는 것과 같다.
 
 $$
-x\ge 0,\qquad \sum_{e\in C}x_e\ge 1\quad(C\text{ 는 유향 절단})
+\begin{gathered}
+x_e\ge 0\cr
+\sum_{e\in C}x_e\ge 1
+\end{gathered}
 $$
 
-이 [전체 쌍대 정수성](total-dual-integrality.md)을 갖는다는 것과 같다. Edmonds 와 Giles 는 이 계를 [부분모듈 흐름](submodular-flows.md)의 특수한 경우로 놓고 TDI(totally dual integral) 성질을 증명했다[^2].
+첫째 부등식은 모든 간선 $e$ 에 대해, 둘째 부등식은 모든 유향 절단 $C$ 에 대해 세운다. Edmonds 와 Giles 는 이 계를 [부분모듈 흐름](submodular-flows.md)의 특수한 경우로 놓고 TDI(totally dual integral) 성질을 증명했다[^2].
 
-증명의 요지. 유향 절단의 모임은 교차하는 두 절단 $\delta^{+}(S)$, $\delta^{+}(T)$ 에 대해 $\delta^{+}(S\cap T)$ 와 $\delta^{+}(S\cup T)$ 도 유향 절단이 되는 교차 모임이다. 쌍대 최적해를 교차하지 않는 절단들 위로 옮기는 정리 과정을 거치면 남은 절단의 제약 행렬이 [완전 단일모듈 행렬](totally-unimodular-matrices.md)이 된다. ∎
+이 증명은 유향 절단의 모임이 교차 모임이라는 데서 출발한다. 유향 절단의 모임은 교차하는 두 절단 $\delta^{+}(S)$, $\delta^{+}(T)$ 에 대해 $\delta^{+}(S\cap T)$ 와 $\delta^{+}(S\cup T)$ 도 유향 절단이 되는 교차 모임이다. 쌍대 최적해를 교차하지 않는 절단들 위로 옮기는 정리 과정을 거치면 남은 절단의 제약 행렬이 [완전 단일모듈 행렬](totally-unimodular-matrices.md)이 된다. ∎
 
 ## 평면 그래프의 되먹임 간선 집합
 
@@ -54,8 +57,8 @@ Woodall 추측(Woodall's conjecture)은 유향 절단의 최소 크기가 서로
 
 # 활용
 
-- 도로망의 양방향화. 일방통행 도로망을 강하게 연결된 망으로 만드는 데 바꿔야 하는 도로의 최소 수를 구하고, 겹치지 않는 유향 절단이 그 하한의 증거가 된다. 최소 유향 절단 덮개는 부분모듈 흐름 알고리즘으로 다항 시간에 구해진다.
-- 평면 그래프의 되먹임 간선 집합. 일반 그래프에서 NP-난해(NP-hard, nondeterministic polynomial time hard)인 최소 되먹임 간선 집합 문제가 평면 유향 그래프에서는 위 쌍대로 다항 시간에 풀린다.
+- 도로망의 양방향화. 일방통행 도로망을 강하게 연결된 망으로 만드는 데 바꿔야 하는 도로의 최소 수를 구하고, 겹치지 않는 유향 절단이 그 하한의 증거가 된다. 최소 유향 절단 덮개는 부분모듈 흐름 알고리즘으로 다항 시간에 구할 수 있다.
+- 평면 그래프의 되먹임 간선 집합. 일반 그래프에서 NP-난해(NP-hard, nondeterministic polynomial time hard)인 최소 되먹임 간선 집합 문제가 평면 유향 그래프에서는 위 쌍대로 다항 시간에 풀 수 있다.
 
 [^1]: C. L. Lucchesi, D. H. Younger, "A minimax theorem for directed graphs", *Journal of the London Mathematical Society* (2) **17** (1978), 369–374.
 [^2]: Jack Edmonds, Rick Giles, "A min-max relation for submodular functions on graphs", *Annals of Discrete Mathematics* **1** (1977), 185–204.

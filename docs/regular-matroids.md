@@ -26,7 +26,7 @@ $E$ 위의 matroid $M$ 과 체 $\mathbb F$ 가 있다. 각 원소 $e\in E$ 에 �
 
 모든 체 위에서 표현되는 matroid 를 **정칙 matroid** 라 한다.
 
-모든 정사각 부분행렬의 행렬식이 $0$, $1$, $-1$ 가운데 하나인 [완전 단일모듈 행렬](totally-unimodular-matrices.md)은 성분이 $0$, $1$, $-1$ 이므로 어느 체의 행렬로도 읽힌다. 직관 절의 삼각형 행렬이 그 예이고, 그 열들이 정하는 matroid 는 삼각형의 그래프 matroid 다.
+모든 정사각 부분행렬의 행렬식이 $0$, $1$, $-1$ 가운데 하나인 [완전 단일모듈 행렬](totally-unimodular-matrices.md)은 성분이 $0$, $1$, $-1$ 이므로 어느 체의 행렬로도 읽을 수 있다. 직관 절의 삼각형 행렬이 그 예이고, 그 열들이 정하는 matroid 는 삼각형의 그래프 matroid 다.
 
 # 성질
 
@@ -61,29 +61,29 @@ $F_7$ 이 체 $\mathbb F$ 위에서 표현되면 $\mathbb F$ 의 표수는 $2$ �
 
 **Seymour 분해 정리(Seymour decomposition theorem)** 에 따르면 정칙 matroid 는 모두 그래프 matroid, 쌍대그래프 matroid, 원소 열 개의 matroid $R_{10}$ 에서 시작해 1-합, 2-합, 3-합(1-, 2-, 3-sum)을 되풀이해 얻는다[^2]. $R_{10}$ 은 $\mathbb F_2^5$ 에서 성분 $1$ 이 정확히 셋인 벡터 열 개가 정하는 이진 matroid 이고, 그래프 matroid 도 쌍대그래프 matroid 도 아니다[^3].
 
-1-합은 직합이다. 2-합은 두 matroid 를 원소 하나에서 붙이고 그 원소를 지우는 연산이고, 그래프에서는 두 그래프를 간선 하나에서 붙이고 그 간선을 지우는 것이다. 3-합은 세 원소짜리 회로 하나에서 붙이고 그 세 원소를 지운다.
+1-합은 직합이다. 2-합은 두 matroid 를 원소 하나를 공유하도록 잇고 그 원소를 지우는 연산이고, 그래프에서는 두 그래프를 간선 하나에서 겹쳐 잇고 그 간선을 지우는 것이다. 3-합은 세 원소짜리 회로 하나를 공유하도록 잇고 그 세 원소를 지운다.
 
 ## 기저의 수
 
-$M$ 이 행 계수가 꽉 찬 $r\times n$ 완전 단일모듈 행렬 $A$ 로 표현되면 기저의 수는 다음과 같다.
+$M$ 이 행 계수가 꽉 찬 $r\times n$ 완전 단일모듈 행렬 $A$ 로 표현되면 기저의 수는 다음 행렬식이다.
 
 $$
 \det\bigl(AA^{\mathsf T}\bigr)
 $$
 
-[Cauchy–Binet 공식](cauchy-binet-formula.md)에 따라 이 값은 $r$ 개 열을 고른 정사각 부분행렬의 행렬식 제곱의 합이고, 각 항은 그 열들이 기저이면 $1$, 아니면 $0$ 이다. 직관 절의 삼각형 행렬에서 한 행을 지운 $2\times 3$ 행렬로 계산하면 다음과 같고, 삼각형의 신장트리 세 개와 맞는다.
+[Cauchy–Binet 공식](cauchy-binet-formula.md)에 따라 이 값은 $r$ 개 열을 고른 정사각 부분행렬의 행렬식 제곱의 합이고, 각 항은 그 열들이 기저이면 $1$, 아니면 $0$ 이다. 직관 절의 삼각형 행렬에서 한 행을 지운 $2\times 3$ 행렬로 계산하면 다음 값이 나온다.
 
 $$
 \det\begin{pmatrix}2&-1\cr -1&2\end{pmatrix}=3
 $$
 
-그래프 matroid 에서 이 식은 [행렬-트리 정리](matrix-tree-theorem.md)다.
+이 값은 삼각형의 신장트리 세 개와 맞는다. 그래프 matroid 에서 이 식은 [행렬-트리 정리](matrix-tree-theorem.md)다.
 
 # 활용
 
-- 정수계획. 완전 단일모듈 행렬의 판정은 Seymour 분해 정리로 다항시간에 된다. 행렬을 분해해 그래프 쪽 조각과 $R_{10}$ 조각으로 나누고 조각마다 판정한다[^2].
+- 정수계획. 완전 단일모듈 행렬의 판정은 Seymour 분해 정리로 다항시간에 할 수 있다. 행렬을 분해해 그래프 쪽 조각과 $R_{10}$ 조각으로 나누고 조각마다 판정한다[^2].
 - 금지된 마이너. 이진 matroid 의 $U_{2,4}$, 정칙 matroid 의 $F_7$ 과 $F_7^\ast$ 처럼 마이너로 닫힌 matroid 의 족을 금지된 마이너로 정하는 결과의 한 예다. [평면 그래프](planar-graphs.md)를 두 그래프 $K_5$ 와 $K_{3,3}$ 의 세분으로 정하는 Kuratowski 정리(Kuratowski's theorem)와 같은 꼴이다.
-- 기저 세기. 정칙 matroid 의 기저 수는 행렬식 하나로 계산되므로 다항시간에 센다. 이진 matroid 를 $\mathbb F_2$ 위의 표현으로 같은 계산을 하면 기저 수의 홀짝만 나온다.
+- 기저 세기. 정칙 matroid 의 기저 수는 행렬식 하나로 구할 수 있으므로 다항시간에 센다. 이진 matroid 를 $\mathbb F_2$ 위의 표현으로 같은 계산을 하면 기저 수의 홀짝만 나온다.
 
 [^1]: W. T. Tutte, "A homotopy theorem for matroids, I, II", *Transactions of the American Mathematical Society* 88 (1958), 144–174.
 [^2]: P. D. Seymour, "Decomposition of regular matroids", *Journal of Combinatorial Theory, Series B* 28 (1980), 305–359.
