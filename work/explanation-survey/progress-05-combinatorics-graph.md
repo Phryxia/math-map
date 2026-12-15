@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 153 / 335. 다음 문서는 154번 junction-trees.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 163 / 335. 다음 문서는 164번 block-cut-tree.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -161,6 +161,16 @@
 | chordal-graphs | `\text{–}` 간선 표기를 말로, `\_` 제거 |
 | elimination-trees | 한 줄 블록을 나누고 `\text{–}` 간선을 집합 표기로, "닿는다"와 그림 설명의 "붙이고" 교정 |
 | interval-graphs | `\_` 제거, "자리"를 "위치"로 |
+| junction-trees | 한 줄 블록과 qquad 블록을 나누고 메시지 식을 블록으로, `\text{–}` 간선을 말로, 그림 설명의 "붙은" 교정 |
+| minimum-degree-ordering | `\text{–}` 간선을 말로, `\_` 제거 |
+| network-flow | 정의 블록을 소개 문장 뒤로, quad 대신 말로 쓴 조건, 선형계획 블록을 제약과 목적으로 나눔, `}_` 와 `s–t` 표기를 말로 |
+| dinic-algorithm | `\_` 제거, `\text{–}` 를 말로, "닿지"를 "이르지"로 |
+| erdos-gallai-theorem | `\text{-}` 행렬 표기와 인라인 합을 말로 |
+| fulkerson-chen-anstee-theorem | `\text{-}` 행렬 표기와 인라인 합을 말로, "와의 차이" 제목 교정 |
+| hoffman-circulation-theorem | quad 로 이은 순환 조건 블록을 둘로 나누고, 인라인 합을 말과 블록으로, `\_` 제거 |
+| menger-theorem | `\text{–}` 경로 표기를 정점 나열로, `s–t` 를 말로 |
+| chvatal-erdos-theorem | `\_` 제거 |
+| ear-decomposition | "붙이다"를 "더하다"로, "닿다"를 "이르다"로 |
 
 ## 남긴 문제
 

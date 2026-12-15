@@ -18,37 +18,35 @@
 
 ## 네트워크와 흐름
 
-**네트워크(network)** 는 유향 그래프 $G = (V, E)$ 와 용량(capacity) 함수 $c : E \to \mathbb{R}\_{\ge 0}$ 과 서로 다른 두 정점 출발점(source) $s$ 와 도착점(sink) $t$ 의 조합이다.
+**네트워크(network)** 는 유향 그래프 $G = (V, E)$ 와 간선마다 음이 아닌 실수를 주는 용량(capacity) 함수 $c$ 와 서로 다른 두 정점 출발점(source) $s$ 와 도착점(sink) $t$ 의 조합이다.
 
-**흐름(flow)** 은 다음 두 조건을 만족하는 함수 $f : E \to \mathbb{R}$ 다.
-
-$$
-0 \le f(e) \le c(e) \quad (\forall e \in E)
-$$
+**흐름(flow)** 은 함수 $f : E \to \mathbb{R}$ 로, 모든 간선 $e$ 에서 다음 첫 조건을, $s$ 와 $t$ 가 아닌 모든 정점 $v$ 에서 다음 둘째 조건을 만족하는 것이다.
 
 $$
-\sum_{e \in \delta^{-}(v)} f(e) \thickspace=\thickspace \sum_{e \in \delta^{+}(v)} f(e) \quad (\forall v \in V \setminus \lbrace s, t\rbrace)
+0 \le f(e) \le c(e)
 $$
 
-여기서 $\delta^-(v)$ 와 $\delta^+(v)$ 는 각각 $v$ 로 들어오는 간선 집합과 나가는 간선 집합이다. 첫 조건이 **용량 제약(capacity constraint)**, 둘째가 **흐름 보존(flow conservation)** 이다. 흐름의 **값(value)** 은
+$$
+\sum_{e \in \delta^{-}(v)} f(e) \thickspace=\thickspace \sum_{e \in \delta^{+}(v)} f(e)
+$$
+
+여기서 $\delta^-(v)$ 와 $\delta^+(v)$ 는 각각 $v$ 로 들어오는 간선 집합과 나가는 간선 집합이다. 첫 조건이 **용량 제약(capacity constraint)**, 둘째가 **흐름 보존(flow conservation)** 이다. 흐름의 **값(value)** 은 다음과 같고, 값이 가장 큰 흐름을 **최대 흐름(maximum flow)** 이라 한다.
 
 $$
 |f| \thickspace=\thickspace \sum_{e \in \delta^{+}(s)} f(e) \thickspace-\thickspace \sum_{e \in \delta^{-}(s)} f(e)
 $$
 
-이고, 값이 가장 큰 흐름을 **최대 흐름(maximum flow)** 이라 한다.
-
 직관 절의 그림에서 $a$ 로는 $3$ 이 들어오고 $a\to b$ 로 $1$, $a\to t$ 로 $2$ 가 나가며, $b$ 로는 $2+1=3$ 이 들어오고 $b\to t$ 로 $3$ 이 나가므로 흐름 보존이 성립한다. 값은 $3+2=5$ 다.
 
 ## 절단
 
-$s \in S$ 이고 $t \in T = V \setminus S$ 인 분할 $(S, T)$ 를 **$s\text{–}t$ 절단(s-t cut)** 이라 하고, 그 용량을
+$s \in S$ 이고 $t \in T = V \setminus S$ 인 분할 $(S, T)$ 를 $s$ 와 $t$ 를 가르는 **절단(s-t cut)** 이라 하고, 그 용량을 다음으로 정의한다.
 
 $$
 \mathrm{cap}(S, T) \thickspace=\thickspace \sum_{\substack{e = (u,v) \in E \cr u \in S,\ v \in T}} c(e)
 $$
 
-로 정의한다. $T$ 에서 $S$ 로 가는 간선은 세지 않는다. 그림에서 $S=\lbrace s\rbrace$ 이면 용량이 $3+2=5$ 이고, $S=\lbrace s,a\rbrace$ 이면 $s\to b$, $a\to b$, $a\to t$ 가 건너가 용량이 $2+1+2=5$ 다.
+$T$ 에서 $S$ 로 가는 간선은 세지 않는다. 그림에서 $S=\lbrace s\rbrace$ 이면 용량이 $3+2=5$ 이고, $S=\lbrace s,a\rbrace$ 이면 $s\to b$, $a\to b$, $a\to t$ 가 건너가 용량이 $2+1+2=5$ 다.
 
 ## 잔여 그래프
 
@@ -62,7 +60,7 @@ $G_f$ 에서 $s$ 로부터 $t$ 로 가는 경로를 **증가 경로(augmenting p
 
 ## 약 쌍대성
 
-약 쌍대성(weak duality)은 임의의 흐름 $f$ 와 임의의 $s\text{–}t$ 절단 $(S, T)$ 에 대한 다음 부등식이다.
+약 쌍대성(weak duality)은 임의의 흐름 $f$ 와 임의의 절단 $(S, T)$ 에 대한 다음 부등식이다.
 
 $$
 |f| \thickspace=\thickspace \sum_{\substack{(u,v) \in E \cr u \in S, v \in T}} f(u,v) \thickspace-\thickspace \sum_{\substack{(u,v) \in E \cr u \in T, v \in S}} f(u,v) \thickspace\le\thickspace \mathrm{cap}(S, T)
@@ -93,7 +91,7 @@ $$
 
 (1) 에서 (2) 로. 증가 경로가 있으면 값을 늘릴 수 있으므로 최대가 아니다.
 
-(2) 에서 (3) 로. $S$ 를 $G_f$ 에서 $s$ 로부터 도달 가능한 정점 집합으로, $T = V \setminus S$ 로 둔다. 가정에서 $t \notin S$ 이므로 이는 $s\text{–}t$ 절단이다.
+(2) 에서 (3) 로. $S$ 를 $G_f$ 에서 $s$ 로부터 도달 가능한 정점 집합으로, $T = V \setminus S$ 로 둔다. 가정에서 $t \notin S$ 이므로 이는 $s$ 와 $t$ 를 가르는 절단이다.
 
 $u \in S$ 이고 $v \in T$ 이고 $(u,v) \in E$ 라면 잔여 용량이 0이어야 하므로 $f(u,v) = c(u,v)$ 다. $u \in T$ 이고 $v \in S$ 이고 $(u,v) \in E$ 라면 역방향 잔여 용량이 0이어야 하므로 $f(u,v) = 0$ 이다. 약 쌍대성 보조정리의 등식에 대입하면 $\lvert f \rvert = \mathrm{cap}(S, T)$ 를 얻는다.
 
@@ -109,27 +107,31 @@ Edmonds–Karp 알고리즘(Edmonds–Karp algorithm, 1972[^2])은 증가 경로
 
 [Dinic 알고리즘](dinic-algorithm.md)은 $O(V^2 E)$ 시간이고 용량이 모두 $1$ 이면 $O(E\sqrt{E})$ 시간이다. Goldberg–Tarjan 의 [push–relabel 알고리즘](push-relabel-algorithm.md)은 $O(V^3)$ 시간이고, Chen, Kyng, Liu, Peng, Probst Gutenberg, Sachdeva 는 $E^{1+o(1)}$ 시간 알고리즘을 주었다[^3].
 
-## LP 로서의 흐름과 쌍대성
+## 선형계획 문제로 본 흐름과 쌍대성
 
-최대유량은 [선형계획법](linear-programming.md)(linear programming, LP)의 문제다.
+최대유량은 용량 제약과 흐름 보존을 제약으로 두고 $\lvert f\rvert$ 를 최대로 하는 [선형계획법](linear-programming.md)(linear programming, LP)의 문제다.
 
-$$
-\max \ |f| \quad \text{s.t.} \quad 0 \le f(e) \le c(e), \quad \text{보존식}
-$$
-
-경로마다 변수를 두어 쓸 수도 있다. $P$ 를 모든 $s\text{-}t$ 경로의 집합이라 하고 $x_p \ge 0$ 을 경로 $p$ 에 흘리는 양이라 하면
+경로마다 변수를 두어 쓸 수도 있다. $P$ 를 $s$ 에서 $t$ 로 가는 모든 경로의 집합이라 하고 $x_p \ge 0$ 을 경로 $p$ 에 흘리는 양이라 하자. 모든 간선 $e$ 에서 다음 첫 제약을 지키며 둘째 합을 최대로 하는 LP 가 된다.
 
 $$
-\max \sum_{p \in P} x_p \quad \text{s.t.} \quad \sum_{p \ni e} x_p \le c(e) \ (\forall e), \quad x \ge 0
+\sum_{p \ni e} x_p \le c(e)
 $$
 
-이다. 이 LP 의 쌍대는 간선마다 변수 $y_e \ge 0$ 을 두고
-
 $$
-\min \sum_{e \in E} c(e)\thinspace y_e \quad \text{s.t.} \quad \sum_{e \in p} y_e \ge 1 \ (\forall p \in P), \quad y \ge 0
+\max \sum_{p \in P} x_p
 $$
 
-가 된다. 이것은 모든 $s\text{–}t$ 경로의 길이가 $1$ 이상이 되도록 간선에 길이를 주는 방법 가운데 비용이 최소인 것을 찾는 분수 절단(fractional cut) 문제다.
+이 LP 의 쌍대는 간선마다 변수 $y_e \ge 0$ 을 둔다. 모든 경로 $p\in P$ 에서 다음 첫 제약을 지키며 둘째 합을 최소로 하는 LP 다.
+
+$$
+\sum_{e \in p} y_e \ge 1
+$$
+
+$$
+\min \sum_{e \in E} c(e)\thinspace y_e
+$$
+
+이것은 $s$ 에서 $t$ 로 가는 모든 경로의 길이가 $1$ 이상이 되도록 간선에 길이를 주는 방법 가운데 비용이 최소인 것을 찾는 분수 절단(fractional cut) 문제다.
 
 최대유량 최소절단 정리는 이 LP 의 최적해 가운데 $0/1$ 값인 것이 있다는 정리와 같다. 흐름 문제의 제약 [행렬](matrices.md)인 접합 행렬은 완전 단모듈러(totally unimodular)이므로 꼭짓점이 정수점이다. LP 쌍대성의 일반론은 [Lagrange 쌍대성](lagrange-duality.md)에 있다.
 
@@ -137,9 +139,9 @@ $$
 
 ## Menger 정리
 
-[Menger 정리](menger-theorem.md)(1927)는 유향 그래프에서 $s$ 와 $t$ 를 잇는 간선-서로소 경로의 최대 개수는, 제거하면 $s\text{-}t$ 경로가 모두 끊기는 간선 집합의 최소 크기와 같다는 정리다. 정점 판본도 성립한다.
+[Menger 정리](menger-theorem.md)(1927)는 유향 그래프에서 $s$ 와 $t$ 를 잇는 간선-서로소 경로의 최대 개수는, 제거하면 $s$ 에서 $t$ 로 가는 경로가 모두 끊기는 간선 집합의 최소 크기와 같다는 정리다. 정점 판본도 성립한다.
 
-증명의 요지. 모든 간선 용량을 1로 두면 정수 최대 흐름은 간선-서로소 경로들의 모임으로 분해되고, 최소 절단은 끊는 간선 집합이다. 최대유량 최소절단 정리를 그대로 적용한다. 정점 판본은 각 정점 $v$ 를 $v_{\text{in}} \to v_{\text{out}}$ 용량 1의 간선으로 쪼개는 표준 변환을 먼저 한다. ∎
+증명의 요지. 모든 간선 용량을 1로 두면 정수 최대 흐름은 간선-서로소 경로들의 모임으로 분해되고, 최소 절단은 끊는 간선 집합이다. 최대유량 최소절단 정리를 그대로 적용한다. 정점 판본은 각 정점 $v$ 를 $v_{\mathrm{in}} \to v_{\mathrm{out}}$ 용량 1의 간선으로 쪼개는 표준 변환을 먼저 한다. ∎
 
 그래프의 연결도(connectivity)가 이 정리로 두 정점 사이의 경로 개수로 계산된다.
 
@@ -183,7 +185,7 @@ $$
 - [최소 비용 흐름](min-cost-flow.md)
 - [Hoffman 순환 정리](hoffman-circulation-theorem.md)
 
-### 다른 문제로의 확장
+### 다른 문제로 확장
 
 - [Menger 정리](menger-theorem.md)
 - [다품종 흐름](multicommodity-flow.md)

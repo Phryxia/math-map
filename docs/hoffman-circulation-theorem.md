@@ -22,17 +22,23 @@
 
 유향 [그래프](graphs.md) $G=(V,E)$ 와 두 함수 $l,u:E\to\mathbb R$ 가 모든 간선에서 $l(e)\le u(e)$ 를 만족한다. $l$ 을 **하한(lower bound)**, $u$ 를 **상한(upper bound)** 이라 한다.
 
-다음 두 조건을 만족하는 $f:E\to\mathbb R$ 를 **순환(circulation)** 이라 한다. $\delta^{+}(v)$ 와 $\delta^{-}(v)$ 는 $v$ 에서 나가는 간선과 $v$ 로 들어오는 간선의 집합이다.
+다음 두 조건을 만족하는 $f:E\to\mathbb R$ 를 **순환(circulation)** 이라 한다. $\delta^{+}(v)$ 와 $\delta^{-}(v)$ 는 $v$ 에서 나가는 간선과 $v$ 로 들어오는 간선의 집합이다. 첫째 조건은 모든 간선 $e$ 에서 다음 부등식이 성립하는 것이다.
 
 $$
-l(e)\le f(e)\le u(e)\quad(\forall e\in E),\qquad \sum_{e\in\delta^{+}(v)}f(e)=\sum_{e\in\delta^{-}(v)}f(e)\quad(\forall v\in V)
+l(e)\le f(e)\le u(e)
+$$
+
+둘째 조건은 모든 정점 $v$ 에서 다음 흐름 보존식이 성립하는 것이다.
+
+$$
+\sum_{e\in\delta^{+}(v)}f(e)=\sum_{e\in\delta^{-}(v)}f(e)
 $$
 
 직관 절에서 점선을 더한 그래프의 운행표 $f(a\to b)=2$, $f(b\to c)=f(c\to a)=f(b\to a)=1$ 이 순환이다.
 
 ## 묶음의 경계
 
-정점 집합 $S\subseteq V$ 에 대해 $\delta^{-}(S)$ 는 $S$ 밖에서 $S$ 안으로 들어오는 간선, $\delta^{+}(S)$ 는 $S$ 안에서 밖으로 나가는 간선의 집합이다. 간선 집합 $F$ 에 대해 $l(F)=\sum\_{e\in F}l(e)$, $u(F)=\sum\_{e\in F}u(e)$ 로 쓴다.
+정점 집합 $S\subseteq V$ 에 대해 $\delta^{-}(S)$ 는 $S$ 밖에서 $S$ 안으로 들어오는 간선, $\delta^{+}(S)$ 는 $S$ 안에서 밖으로 나가는 간선의 집합이다. 간선 집합 $F$ 에 대해 $l(F)$ 와 $u(F)$ 는 $F$ 의 간선마다 $l$ 과 $u$ 의 값을 더한 합이다.
 
 직관 절의 실선 그래프에서 $S=\lbrace b\rbrace$ 이면 $\delta^{-}(S)=\lbrace a\to b\rbrace$, $\delta^{+}(S)=\lbrace b\to c\rbrace$ 이고 $l(\delta^{-}(S))=2$, $u(\delta^{+}(S))=1$ 이다.
 
@@ -58,15 +64,27 @@ $$
 e(v)=l(\delta^{-}(v))-l(\delta^{+}(v))
 $$
 
-새 정점 $s^\ast$, $t^\ast$ 를 더하고 $e(v)\gt 0$ 이면 용량 $e(v)$ 인 간선 $s^\ast\to v$, $e(v)\lt 0$ 이면 용량 $-e(v)$ 인 간선 $v\to t^\ast$ 를 둔다. 순환이 존재하는 것은 최대 흐름이 $D=\sum\_{e(v)\gt 0}e(v)$ 인 것, 곧 $s^\ast$ 에서 나가는 간선이 모두 차는 것과 동치다.
+새 정점 $s^\ast$, $t^\ast$ 를 더하고 $e(v)\gt 0$ 이면 용량 $e(v)$ 인 간선 $s^\ast\to v$, $e(v)\lt 0$ 이면 용량 $-e(v)$ 인 간선 $v\to t^\ast$ 를 둔다. $e(v)\gt 0$ 인 정점들의 $e(v)$ 를 더한 값을 $D$ 라 하자. 순환이 존재하는 것은 최대 흐름이 $D$ 인 것, 곧 $s^\ast$ 에서 나가는 간선이 모두 차는 것과 동치다.
 
-절단 $\lbrace s^\ast\rbrace\cup S$ 의 용량이 $D$ 이상이라는 부등식을 정리하면 $\sum\_{v\in S}e(v)\le(u-l)(\delta^{+}(S))$ 이다. 좌변은 $l(\delta^{-}(S))-l(\delta^{+}(S))$ 이므로 이것은 정리의 부등식과 같다. 모든 절단이 $D$ 이상이면 최대 흐름이 $D$ 이고, 용량이 정수이면 정수 최대 흐름이 있다. ∎
+절단 $\lbrace s^\ast\rbrace\cup S$ 의 용량이 $D$ 이상이라는 부등식을 정리하면 다음 식이 된다.
+
+$$
+\sum_{v\in S}e(v)\le(u-l)(\delta^{+}(S))
+$$
+
+좌변은 $l(\delta^{-}(S))-l(\delta^{+}(S))$ 이므로 이것은 정리의 부등식과 같다. 모든 절단이 $D$ 이상이면 최대 흐름이 $D$ 이고, 용량이 정수이면 정수 최대 흐름이 있다. ∎
 
 직관 절의 점선을 더한 그래프에서 $e(a)=-2$, $e(b)=2$, $e(c)=0$ 이다. $s^\ast\to b$ 와 $a\to t^\ast$ 가 용량 $2$ 이고, $b\to a$ 로 $1$, $b\to c\to a$ 로 $1$ 을 흘리면 최대 흐름 $2=D$ 가 나온다. 여기에 $l$ 을 더한 것이 직관 절의 운행표다.
 
 ## 공급과 수요가 있는 흐름
 
-따름정리. 합이 $0$ 인 공급량 $\beta:V\to\mathbb R$ 와 상한 $u\ge 0$ 에 대해, $0\le f\le u$ 이고 모든 정점에서 유출에서 유입을 뺀 값이 $\beta(v)$ 인 흐름이 존재하는 것은 모든 $S\subseteq V$ 에서 $\sum\_{v\in S}\beta(v)\le u(\delta^{+}(S))$ 인 것과 동치다. 이것을 Gale 정리(Gale's theorem)라 한다[^2].
+따름정리. 합이 $0$ 인 공급량 $\beta:V\to\mathbb R$ 와 상한 $u\ge 0$ 에 대해, $0\le f\le u$ 이고 모든 정점에서 유출에서 유입을 뺀 값이 $\beta(v)$ 인 흐름이 존재하는 것은 모든 $S\subseteq V$ 에서 다음 부등식이 성립하는 것과 동치다.
+
+$$
+\sum_{v\in S}\beta(v)\le u(\delta^{+}(S))
+$$
+
+이 따름정리를 Gale 정리(Gale's theorem)라 한다[^2].
 
 증명의 요지. 새 정점 $z$ 를 더하고, $\beta(v)\gt 0$ 이면 하한과 상한이 모두 $\beta(v)$ 인 간선 $z\to v$, $\beta(v)\lt 0$ 이면 하한과 상한이 모두 $-\beta(v)$ 인 간선 $v\to z$ 를 둔 그래프에 Hoffman 순환 정리를 쓴다. ∎
 

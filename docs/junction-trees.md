@@ -6,25 +6,41 @@
 
 # 직관
 
-변수 $A,B,C,D,E$ 가 각각 $0$ 과 $1$ 을 갖고 결합분포가 다섯 퍼텐셜의 곱이다.
+변수 $A,B,C,D,E$ 가 각각 $0$ 과 $1$ 을 갖고 결합분포가 다음 다섯 퍼텐셜의 곱이다.
 
-$$p(a,b,c,d,e)=\frac1Z\psi_{AB}(a,b)\thinspace\psi_{BC}(b,c)\thinspace\psi_{CD}(c,d)\thinspace\psi_{DA}(d,a)\thinspace\psi_{DE}(d,e)$$
+$$
+p(a,b,c,d,e)=\frac1Z\psi_{AB}(a,b)\thinspace\psi_{BC}(b,c)\thinspace\psi_{CD}(c,d)\thinspace\psi_{DA}(d,a)\thinspace\psi_{DE}(d,e)
+$$
 
 [확률 그래프 모형](graphical-models.md)으로 그리면 아래 그림의 검은 실선이고, $A,B,C,D$ 가 순환을 이룬다.
 
-![정점 A, B, C, D 의 사각형과 D 에 붙은 E, B 와 D 를 잇는 빨간 점선](figures/junction-trees-graph.svg)
+![정점 A, B, C, D 의 사각형과 D 에 연결된 E, B 와 D 를 잇는 빨간 점선](figures/junction-trees-graph.svg)
 
-순환이 있으므로 믿음 전파가 주변분포를 준다는 보장이 없다. 대신 변수를 하나씩 합해 없앤다. $A$ 가 든 인수는 $\psi_{AB}$ 와 $\psi_{DA}$ 둘이므로 $A$ 에 대한 합을 이 둘에만 적용한다.
+순환이 있으므로 믿음 전파가 주변분포를 준다는 보장이 없다. 대신 변수를 하나씩 합해 없앤다. $A$ 가 든 인수는 $\psi_{AB}$ 와 $\psi_{DA}$ 둘이므로 $A$ 에 대한 합을 이 둘에만 적용한 다음 인수를 만든다.
 
-$$m_1(b,d)=\sum_a\psi_{AB}(a,b)\thinspace\psi_{DA}(d,a)$$
+$$
+m_1(b,d)=\sum_a\psi_{AB}(a,b)\thinspace\psi_{DA}(d,a)
+$$
 
-새 인수 $m_1$ 이 $B$ 와 $D$ 를 함께 담으므로 그림의 빨간 점선 $B\text{–}D$ 가 생긴다. 점선을 더한 그래프는 [현 그래프](chordal-graphs.md)다.
+새 인수 $m_1$ 이 $B$ 와 $D$ 를 함께 담으므로 그림에서 $B$ 와 $D$ 를 잇는 빨간 점선이 생긴다. 점선을 더한 그래프는 [현 그래프](chordal-graphs.md)다.
 
-이어서 $B$ 와 $C$ 를 합한다.
+이어서 $B$ 와 $C$ 를 차례로 합해 다음 두 인수를 만든다.
 
-$$m_2(c,d)=\sum_b\psi_{BC}(b,c)\thinspace m_1(b,d),\qquad m_3(d)=\sum_c\psi_{CD}(c,d)\thinspace m_2(c,d)$$
+$$
+m_2(c,d)=\sum_b\psi_{BC}(b,c)\thinspace m_1(b,d)
+$$
 
-$E$ 의 주변분포는 $\sum_d m_3(d)\psi_{DE}(d,e)$ 에 비례한다. 각 단계에서 함께 다룬 변수는 $\lbrace A,B,D\rbrace$, $\lbrace B,C,D\rbrace$, $\lbrace C,D\rbrace$, $\lbrace D,E\rbrace$ 이고 많아야 셋이다.
+$$
+m_3(d)=\sum_c\psi_{CD}(c,d)\thinspace m_2(c,d)
+$$
+
+$E$ 의 주변분포는 다음 값에 비례한다.
+
+$$
+\sum_d m_3(d)\thinspace\psi_{DE}(d,e)
+$$
+
+각 단계에서 함께 다룬 변수는 $\lbrace A,B,D\rbrace$, $\lbrace B,C,D\rbrace$, $\lbrace C,D\rbrace$, $\lbrace D,E\rbrace$ 이고 많아야 셋이다.
 
 이 계산은 $E$ 의 주변분포 하나만 준다. $A$ 의 주변분포를 구하려면 다른 쪽부터 다시 합해야 하고, 다섯 변수 전부를 구하면 같은 계산을 다섯 번 한다. 믿음 전파는 나무에서 메시지를 잎에서 뿌리로, 뿌리에서 잎으로 한 번씩 보내 모든 주변분포를 얻었다. 위의 계산은 $E$ 를 향해 한 방향으로만 흘렀다.
 
@@ -44,21 +60,47 @@ $\lbrace A,B,D\rbrace$ 에서 $\lbrace B,C,D\rbrace$ 로 가는 메시지는 공
 
 이 조건을 **running intersection 성질(running intersection property)** 이라 한다. $T$ 의 간선 $C_iC_j$ 에 대해 $S_{ij}=C_i\cap C_j$ 를 그 간선의 **분리자(separator)** 라 한다.
 
-직관 절의 그래프에 점선 $B\text{–}D$ 를 더한 그래프의 극대 클릭은 $\lbrace A,B,D\rbrace$, $\lbrace B,C,D\rbrace$, $\lbrace D,E\rbrace$ 다. $T_1$ 은 접합 나무이고 분리자는 $\lbrace B,D\rbrace$ 와 $\lbrace D\rbrace$ 다. $T_2$ 에서는 $\lbrace A,B,D\rbrace$ 와 $\lbrace B,C,D\rbrace$ 를 잇는 경로 위의 $\lbrace D,E\rbrace$ 가 교집합 $\lbrace B,D\rbrace$ 를 포함하지 않으므로 접합 나무가 아니다.
+직관 절의 그래프에 $B$ 와 $D$ 를 잇는 점선을 더한 그래프의 극대 클릭은 $\lbrace A,B,D\rbrace$, $\lbrace B,C,D\rbrace$, $\lbrace D,E\rbrace$ 다. $T_1$ 은 접합 나무이고 분리자는 $\lbrace B,D\rbrace$ 와 $\lbrace D\rbrace$ 다. $T_2$ 에서는 $\lbrace A,B,D\rbrace$ 와 $\lbrace B,C,D\rbrace$ 를 잇는 경로 위의 $\lbrace D,E\rbrace$ 가 교집합 $\lbrace B,D\rbrace$ 를 포함하지 않으므로 접합 나무가 아니다.
 
 ## 접합 나무 알고리즘
 
-분포가 인수의 곱 $p(x)=\frac1Z\prod_F\psi_F(x_F)$ 이고 각 인수의 변수 집합 $F$ 가 어떤 극대 클릭에 든다고 하자. 인수마다 $F$ 를 포함하는 클릭 하나를 골라 배정하고, $C_i$ 에 배정된 인수들의 곱을 $\phi_i$ 라 한다. 접합 나무의 이웃한 두 클릭 사이의 메시지는 다음과 같다.
+분포가 다음과 같은 인수의 곱이고 각 인수의 변수 집합 $F$ 가 어떤 극대 클릭에 든다고 하자.
 
-$$\mu_{i\to j}(x_{S_{ij}})=\sum_{x_{C_i\setminus S_{ij}}}\phi_i(x_{C_i})\prod_{k\in N(i)\setminus\lbrace j\rbrace}\mu_{k\to i}(x_{S_{ki}})$$
+$$
+p(x)=\frac1Z\prod_F\psi_F(x_F)
+$$
+
+인수마다 $F$ 를 포함하는 클릭 하나를 골라 배정하고, $C_i$ 에 배정된 인수들의 곱을 $\phi_i$ 라 한다. 접합 나무의 이웃한 두 클릭 사이의 메시지는 다음과 같다.
+
+$$
+\mu_{i\to j}(x_{S_{ij}})=\sum_{x_{C_i\setminus S_{ij}}}\phi_i(x_{C_i})\prod_{k\in N(i)\setminus\lbrace j\rbrace}\mu_{k\to i}(x_{S_{ki}})
+$$
 
 $N(i)$ 는 $T$ 에서 $C_i$ 와 이웃한 클릭의 번호들이다. 이웃 하나를 뺀 나머지 모두에게서 메시지를 받은 클릭이 그 이웃에게 메시지를 보낸다. 잎에서 시작하면 모든 간선의 두 방향 메시지가 정해지고, 그 뒤 각 클릭의 믿음을 다음과 같이 둔다.
 
-$$\beta_i(x_{C_i})=\phi_i(x_{C_i})\prod_{k\in N(i)}\mu_{k\to i}(x_{S_{ki}})$$
+$$
+\beta_i(x_{C_i})=\phi_i(x_{C_i})\prod_{k\in N(i)}\mu_{k\to i}(x_{S_{ki}})
+$$
 
 이 절차를 **접합 나무 알고리즘(junction tree algorithm)** 이라 한다.
 
-직관 절의 분포에서 $\psi_{AB},\psi_{DA}$ 를 $C_1=\lbrace A,B,D\rbrace$ 에, $\psi_{BC},\psi_{CD}$ 를 $C_2=\lbrace B,C,D\rbrace$ 에, $\psi_{DE}$ 를 $C_3=\lbrace D,E\rbrace$ 에 배정한다. $\mu_{1\to2}$ 는 $m_1$ 이고, $\mu_{2\to3}(d)=\sum_{b,c}\psi_{BC}\psi_{CD}\mu_{1\to2}$ 는 $m_3$ 이다. 반대 방향으로는 $\mu_{3\to2}(d)=\sum_e\psi_{DE}(d,e)$ 와 $\mu_{2\to1}(b,d)=\sum_c\psi_{BC}\psi_{CD}\mu_{3\to2}$ 를 보낸다. 메시지 네 개로 세 클릭의 믿음이 모두 정해진다.
+직관 절의 분포에서 $\psi_{AB},\psi_{DA}$ 를 $C_1=\lbrace A,B,D\rbrace$ 에, $\psi_{BC},\psi_{CD}$ 를 $C_2=\lbrace B,C,D\rbrace$ 에, $\psi_{DE}$ 를 $C_3=\lbrace D,E\rbrace$ 에 배정한다. $\mu_{1\to2}$ 는 $m_1$ 이고, 다음 $\mu_{2\to3}$ 은 $m_3$ 이다.
+
+$$
+\mu_{2\to3}(d)=\sum_{b,c}\psi_{BC}(b,c)\thinspace\psi_{CD}(c,d)\thinspace\mu_{1\to2}(b,d)
+$$
+
+반대 방향으로는 다음 두 메시지를 보낸다.
+
+$$
+\mu_{3\to2}(d)=\sum_e\psi_{DE}(d,e)
+$$
+
+$$
+\mu_{2\to1}(b,d)=\sum_c\psi_{BC}(b,c)\thinspace\psi_{CD}(c,d)\thinspace\mu_{3\to2}(d)
+$$
+
+메시지 네 개로 세 클릭의 믿음이 모두 정해진다.
 
 # 성질
 
@@ -82,11 +124,13 @@ $G$ 의 극대 클릭들을 정점으로 하고 두 클릭 사이에 가중치 $
 
 증명의 요지. $v$ 를 담는 클릭의 개수를 $n_v$ 라 하자. 생성 나무 $T$ 에서 분리자가 $v$ 를 담는 간선들은 $v$ 를 담는 클릭 $n_v$ 개 위의 숲이므로 많아야 $n_v-1$ 개다. 이것을 정점마다 더하면 다음 부등식이 나온다.
 
-$$\sum_{C_iC_j\in T}\lvert C_i\cap C_j\rvert\le\sum_{v}(n_v-1)$$
+$$
+\sum_{C_iC_j\in T}\lvert C_i\cap C_j\rvert\le\sum_{v}(n_v-1)
+$$
 
 등호는 모든 $v$ 에 대해 그 숲이 나무일 때, 곧 $T$ 가 접합 나무일 때 성립한다. 존재 정리로 등호를 이루는 나무가 있으므로 최댓값은 우변이다.
 
-직관 절의 예에서 가중치는 $\lbrace A,B,D\rbrace\text{–}\lbrace B,C,D\rbrace$ 가 $2$, 나머지 두 쌍이 $1$ 이다. $n_A,n_B,n_C,n_D,n_E$ 는 $1,2,1,3,1$ 이어서 우변은 $3$ 이다. $T_1$ 의 가중치 합은 $3$ 이고 $T_2$ 는 $2$ 다. 최대 가중 생성 나무는 [최소 신장트리](minimum-spanning-tree.md)의 Kruskal 알고리즘에서 가중치의 부호를 바꾸어 구한다.
+직관 절의 예에서 가중치는 $\lbrace A,B,D\rbrace$ 와 $\lbrace B,C,D\rbrace$ 사이가 $2$, 나머지 두 쌍이 $1$ 이다. $n_A,n_B,n_C,n_D,n_E$ 는 $1,2,1,3,1$ 이어서 우변은 $3$ 이다. $T_1$ 의 가중치 합은 $3$ 이고 $T_2$ 는 $2$ 다. 최대 가중 생성 나무는 [최소 신장트리](minimum-spanning-tree.md)의 Kruskal 알고리즘에서 가중치의 부호를 바꾸어 구한다.
 
 ## 정확성
 
