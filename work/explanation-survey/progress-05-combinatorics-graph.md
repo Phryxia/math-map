@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 333 / 335. 다음 문서는 334번 hindman-theorem.
+상태: 끝남(12-16 84회차). 끝낸 문서 335 / 335.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -341,6 +341,8 @@
 | sum-product-problem | `\_` 와 qquad 고침, 유한체 판본 제목, 증명의 요지 두 곳 고침, 긴 인라인을 블록으로, 곱셈 에너지를 E(A) 로 |
 | de-bruijn-erdos-theorem | 이어 붙여를 이어 맞춰로 |
 | chromatic-number-of-the-plane | `\_` 제거, 붙이다와 맞닿은 고침, 환원 제목, 증명의 요지 두 곳 고침, 육각형 거리 √21·0.4 확인 |
+| hindman-theorem | FS(B) 블록의 text 를 말로 풀고, 증명의 시작 문장과 견주기 제목, 피동 고침 |
+| central-sets | 자리 고침, central sets 정리의 합 범위를 말로 옮기고 블록을 다시 씀, 법 m 과 십진 등차수열 예 확인 |
 
 ## 남긴 문제
 

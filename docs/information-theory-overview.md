@@ -39,7 +39,7 @@ graph TD
 시작 문서: [확률변수](random-variables.md).
 
 - [확률변수](random-variables.md) — 정보량은 확률변수의 함수를 평균한 값이다
-- [Shannon 엔트로피](entropy.md) — 연속성, 단조성, 가법성을 요구하면 $-\sum p\log p$ 가 상수배를 빼고 유일하다
+- [Shannon 엔트로피](entropy.md) — 연속성, 단조성, 가법성을 요구하면 각 확률 $p$ 의 $-p\log p$ 를 모두 더한 값이 상수배를 빼고 유일하다
   - [유한형 이동](shifts-of-finite-type.md) — 금지 낱말 목록으로 정한 기호열의 이동. 위상 엔트로피가 전이 행렬의 Perron 고윳값의 로그이고 제한 채널의 용량이다
   - [Rényi 엔트로피](renyi-entropy.md) — 확률을 차수 α 의 거듭제곱 평균으로 평균한 엔트로피, Hartley, Shannon, 충돌, 최소 엔트로피를 잇는 단조 모임, 충돌과 최소 엔트로피의 두 배 관계, Rényi 발산
   - [Hill 수](hill-numbers.md) — 비율의 q 제곱합으로 낸 유효 종 수, 종 수와 Shannon 엔트로피의 지수와 Simpson 지수의 역수를 잇는 차수 q, 차수에 대한 단조성과 Rényi 엔트로피
@@ -78,7 +78,7 @@ graph TD
   - [Polar 부호](polar-codes.md) — 채널을 섞어 거의 완벽한 채널과 쓸모없는 채널로 갈라지게 하는 Kronecker 곱 부호. 소거 채널의 점화식, 양극화 정리, 연속 소거 복호로 용량 달성
 - [율왜곡 이론](rate-distortion-theory.md) — 평균 왜곡을 $D$ 이하로 두었을 때 부호율의 하한이 상호정보량의 제약 최소다
   - [양자화](quantization.md) — 유한 개의 대표값으로 값을 보낸다. 최적 배치의 두 조건이 Lloyd 반복을 준다
-    - [중심 Voronoi 분할](centroidal-voronoi-tessellations.md) — 생성점마다 자기 구역의 무게중심에 놓인 배치, 에너지의 임계점과의 동치, 최소가 아닌 분할, Lloyd 반복의 단조 감소와 1 차원 수렴, 생성점 밀도와 2 차원의 정육각형 구역
+    - [중심 Voronoi 분할](centroidal-voronoi-tessellations.md) — 생성점마다 자기 구역의 무게중심에 놓인 배치, 에너지의 임계점과 동치라는 사실, 최소가 아닌 분할, Lloyd 반복의 단조 감소와 1 차원 수렴, 생성점 밀도와 2 차원의 정육각형 구역
 
 ## 확률과 통계
 
@@ -88,7 +88,7 @@ graph TD
 - [지수족](exponential-families.md) — 로그분배함수의 Legendre 변환이 KL divergence 를 준다
 - [Kelly 기준](kelly-criterion.md) — 되풀이하는 내기에서 로그 성장률을 최대로 하는 비례 내기. 성장률이 엔트로피와 KL divergence 로 적히고 곁정보가 상호정보량만큼 늘린다
   - [보편 포트폴리오](universal-portfolio.md) — 모든 고정 비율 포트폴리오의 결과를 평균하는 전략. 분포를 모르고도 사후 최선과 같은 성장률을 얻고 후회가 log n 규모다
-- [Bretagnolle–Huber 부등식](bretagnolle-huber-inequality.md) — 두 분포를 가르는 판정의 두 오류 합이 KL divergence 의 지수함수의 절반 이상이라는 부등식. 전변동거리의 상한 √(1 − e^(−KL)), Pinsker 부등식과의 비교, 슬롯머신의 후회 하한
+- [Bretagnolle–Huber 부등식](bretagnolle-huber-inequality.md) — 두 분포를 가르는 판정의 두 오류 합이 KL divergence 의 지수함수의 절반 이상이라는 부등식. 전변동거리의 상한 √(1 − e^(−KL)), Pinsker 부등식과 견주기, 슬롯머신의 후회 하한
 
 ## 최적화와 학습
 
