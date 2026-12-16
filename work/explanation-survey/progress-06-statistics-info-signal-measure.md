@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 78 / 279. 다음 문서는 79번 loeb-measure.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 88 / 279. 다음 문서는 89번 competing-risks.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -86,6 +86,16 @@
 | c-components | 이스케이프 밑줄, 블록 곱과 합 범위를 말로, 요지, 다음과 같다, 다음이, 긴 인라인 식 넷, 수동태 |
 | propensity-score | qquad, text, 다음을 둘, 블록 합 범위를 말로, 긴 인라인 식 넷, 다음과 같다, 예시 값 확인 |
 | transportability | 이스케이프 밑줄, d 분리 표기를 말로, 블록 합 범위를 말로, 요지, 다음과 같다 둘, 다음이 둘, 긴 인라인 식, 예시 값 확인 |
+| loeb-measure | 대괄호, qquad 블록 정리, 긴 인라인 식을 말로, 합집합 범위를 말로, 인용 마침표, 요지, ∎ 삭제, 에서의 |
+| iterated-function-systems | qquad 를 gathered 로, 축약 부등식 블록으로, 합집합과 합 범위를 말로, 요지, 인용 마침표, 자릿수열, 붙 |
+| koch-curve | 이스케이프 밑줄, aligned 를 gathered 로, 자리, 붙, Hölder 부등식 말로, 넓이 합 범위를 말로, 닿, 인용 마침표, 넓이 8/5 확인 |
+| sierpinski-carpet | 이스케이프 밑줄, 피동 둘, 붙은 칸, 자리 넷, 인용 마침표 둘 |
+| sierpinski-triangle | 이스케이프 밑줄, qquad 블록, 긴 인라인 점 표기, 다음과 같다, 블록 합 범위를 말로, 자리 넷, 과의, 블록 뒤 빈 줄, 인용 마침표 둘 |
+| egorov-theorem | 대괄호, tfrac, 블록 합집합 범위를 말로, 블록 뒤 조사, 에서의, 로부터의, 과의, 긴 인라인 식, 인라인 합집합 |
+| lusin-theorem | 대괄호, 이스케이프 밑줄, 긴 인라인 측도 식을 말로, 자리 |
+| uniform-integrability | 이스케이프 밑줄, qquad 블록을 gathered 로, text 를 말로, 블록 뒤 조사, 다음을, 요지 둘, 에서의 셋, 과의, 목록 안 블록을 문단으로, 인라인 frac, 대괄호, 인용 마침표 |
+| nelson-aalen-estimator | qquad 둘을 gathered 로, 블록 합과 곱 범위를 말로, 다음과 같다, 다음을, 다음이 둘, 자리, 긴 인라인 식, tfrac, 피동, 예시 값 확인 |
+| kaplan-meier-estimator | 블록 곱과 합 범위를 말로, 인라인 곱을 블록으로, 다음이 셋, 다음과 같다 둘, Greenwood 값 확인 |
 
 ## 남긴 문제
 
