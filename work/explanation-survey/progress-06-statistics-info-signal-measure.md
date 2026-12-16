@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 178 / 279. 다음 문서는 179번 bahadur-representation.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 188 / 279. 다음 문서는 189번 reed-solomon-codes.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -186,6 +186,16 @@
 | t-distribution | 인라인 분수 셋, 다음과 같다, 다음이, 증명의 요지, 각주 위치 둘, 로의 제목 |
 | felsenstein-pruning-algorithm | aligned와 quad, 블록 합 범위 둘, 자리 넷, 증명의 요지, 과의 제목, 다음이 |
 | neighbor-joining | qquad 둘, 인라인 합, 붙 다섯, 와의 둘, 증명의 요지, 다음을 |
+| bahadur-representation | 밑줄 이스케이프 넷, 인라인 정의, 증명의 요지, 블록 도입 |
+| dirichlet-distribution | 인라인 곱과 합, 블록 곱 범위, 기댓값 gathered, 각주 위치 |
+| dirichlet-process | 블록 합 범위 넷, 인라인 경험분포, gathered, 각주 위치 둘, 증명 문장 |
+| indian-buffet-process | 밑줄 이스케이프 셋, 블록 곱 범위, 기댓값 표기, 블록 도입 |
+| hierarchical-dirichlet-process | aligned, 밑줄 이스케이프 일곱, 블록 합 범위 둘, 블록 도입 |
+| quantum-relative-entropy | tfrac, 밑줄 이스케이프 여덟, 긴 인라인, 인라인 합, 정의 순서, 각주 위치 |
+| quantum-chernoff-bound | 인라인 분수, 밑줄 이스케이프 셋, 과의 제목, 에서의, 증명 문장, 블록 도입 |
+| topological-pressure | 밑줄 이스케이프 스물, 인라인 합과 분수, 블록 합 범위 넷, 증명 문장 |
+| unscented-kalman-filter | qquad 넷, tfrac, 밑줄 이스케이프 열, 블록 합 범위, 에서의, 다음을, 기댓값 표기, 각주 위치 |
+| upgma | 자리, 와의 둘, 붙, 다음을 둘, 다음이, 증명의 요지 |
 
 ## 남긴 문제
 

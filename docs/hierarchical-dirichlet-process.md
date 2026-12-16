@@ -23,58 +23,62 @@
 
 ## 계층 모형
 
-기준 분포 $H$, 집중 모수 $\gamma,\alpha\gt0$, 묶음 $j=1,\dots,J$ 에 대해 다음 모형을 **계층적 Dirichlet 과정(hierarchical Dirichlet process)** 이라 한다[^1].
+기준 분포 $H$, 집중 모수 $\gamma,\alpha\gt0$, 묶음 $j=1,\dots,J$ 에 대해 다음 네 관계로 이루어진 모형을 **계층적 Dirichlet 과정(hierarchical Dirichlet process)** 이라 한다[^1].
 
 $$
-\begin{aligned}
-G_0&\sim\mathrm{DP}(\gamma,H),\cr
-G_j\mid G_0&\sim\mathrm{DP}(\alpha,G_0)\quad(j=1,\dots,J),\cr
-\theta_{ji}\mid G_j&\sim G_j,\qquad x_{ji}\mid\theta_{ji}\sim F(\theta_{ji}).
-\end{aligned}
+\begin{gathered}
+G_0\sim\mathrm{DP}(\gamma,H)\cr
+G_j\mid G_0\sim\mathrm{DP}(\alpha,G_0)\cr
+\theta_{ji}\mid G_j\sim G_j\cr
+x_{ji}\mid\theta_{ji}\sim F(\theta_{ji})
+\end{gathered}
 $$
 
-$x\_{ji}$ 는 묶음 $j$ 의 $i$ 번째 관측이고, $F(\theta)$ 는 성분 $\theta$ 가 관측을 내는 분포다. 직관 절에서 묶음은 기사, 관측은 낱말, $\theta$ 는 주제, $F(\theta)$ 는 주제 $\theta$ 가 낱말을 내는 범주분포다.
+둘째 줄의 $G_j$ 는 묶음 $j=1,\dots,J$ 마다 따로 뽑는다. $x_{ji}$ 는 묶음 $j$ 의 $i$ 번째 관측이고, $F(\theta)$ 는 성분 $\theta$ 가 관측을 내는 분포다. 직관 절에서 묶음은 기사, 관측은 낱말, $\theta$ 는 주제, $F(\theta)$ 는 주제 $\theta$ 가 낱말을 내는 범주분포다.
 
 ## 중국집 체인
 
-$G_0$ 와 $G_j$ 를 적분해 없앤 $\theta\_{ji}$ 의 결합분포는 다음 뽑기로 정해진다. 이 뽑기를 **중국집 체인(Chinese restaurant franchise)** 이라 한다.
+$G_0$ 와 $G_j$ 를 적분해 없앤 $\theta_{ji}$ 의 결합분포는 다음 뽑기로 정해진다. 이 뽑기를 **중국집 체인(Chinese restaurant franchise)** 이라 한다.
 
-- 식당 $j$ 의 탁자 $t$ 에 손님 $n\_{jt}$ 명이 있을 때, 새 손님은 탁자 $t$ 에 확률 $n\_{jt}/(\alpha+n\_{j\cdot})$ 로, 새 탁자에 확률 $\alpha/(\alpha+n\_{j\cdot})$ 로 앉는다. $n\_{j\cdot}$ 은 식당 $j$ 의 손님 수다.
-- 요리 $k$ 를 내는 탁자가 모든 식당을 합쳐 $m_k$ 개일 때, 새 탁자는 요리 $k$ 를 확률 $m_k/(\gamma+m\_{\cdot})$ 로, 처음 보는 요리를 확률 $\gamma/(\gamma+m\_{\cdot})$ 로 고르고, 처음 보는 요리는 $H$ 에서 뽑는다. $m\_{\cdot}$ 은 탁자 수의 합이다.
+- 식당 $j$ 의 탁자 $t$ 에 손님 $n_{jt}$ 명이 있을 때, 새 손님은 탁자 $t$ 에 확률 $n_{jt}/(\alpha+n_{j\cdot})$ 로, 새 탁자에 확률 $\alpha/(\alpha+n_{j\cdot})$ 로 앉는다. $n_{j\cdot}$ 은 식당 $j$ 의 손님 수다.
+- 요리 $k$ 를 내는 탁자가 모든 식당을 합쳐 $m_k$ 개일 때, 새 탁자는 요리 $k$ 를 확률 $m_k/(\gamma+m_{\cdot})$ 로, 처음 보는 요리를 확률 $\gamma/(\gamma+m_{\cdot})$ 로 고르고, 처음 보는 요리는 $H$ 에서 뽑는다. $m_{\cdot}$ 은 탁자 수의 합이다.
 
-손님 $i$ 가 앉은 탁자의 요리가 $\theta\_{ji}$ 다. 직관 절의 계산이 이 두 규칙을 한 번씩 쓴 것이다.
+손님 $i$ 가 앉은 탁자의 요리가 $\theta_{ji}$ 다. 직관 절의 계산이 이 두 규칙을 한 번씩 쓴 것이다.
 
 ## 막대 꺾기 표현
 
-$\beta=(\beta_k)$ 를 Dirichlet 과정의 막대 꺾기 표현(stick-breaking representation)에서 집중 모수 $\gamma$ 로 얻은 무게로, $\phi_k$ 를 $H$ 에서 독립으로 뽑으면 $G_0=\sum_k\beta_k\delta\_{\phi_k}$ 다. 각 묶음은 같은 원자 위에 다른 무게를 준다.
+$\beta=(\beta_k)$ 를 Dirichlet 과정의 막대 꺾기 표현(stick-breaking representation)에서 집중 모수 $\gamma$ 로 얻은 무게로, $\phi_k$ 를 $H$ 에서 독립으로 뽑으면 $G_0$ 는 $\beta_k\delta_{\phi_k}$ 들을 모두 더한 측도다. 각 묶음은 같은 원자 위에 다른 무게를 주어 다음 두 관계를 따른다.
 
 $$
-G_j=\sum_{k=1}^\infty\pi_{jk}\delta_{\phi_k},\qquad\pi_j\mid\beta\sim\mathrm{DP}(\alpha,\beta)
+\begin{gathered}
+G_j=\sum\pi_{jk}\delta_{\phi_k}\cr
+\pi_j\mid\beta\sim\mathrm{DP}(\alpha,\beta)
+\end{gathered}
 $$
 
-여기서 $\mathrm{DP}(\alpha,\beta)$ 는 자연수 위의 분포 $\beta$ 를 기준으로 한 Dirichlet 과정이다.
+합은 $k=1$ 부터 끝없이 걸친다. 여기서 $\mathrm{DP}(\alpha,\beta)$ 는 자연수 위의 분포 $\beta$ 를 기준으로 한 Dirichlet 과정이다.
 
 # 성질
 
 ## 묶음 무게의 분포
 
-자연수를 유한 개의 조각 $A_1,\dots,A_r$ 로 나누면
+자연수를 유한 개의 조각 $A_1,\dots,A_r$ 로 나누면 다음 분포 관계가 성립한다.
 
 $$
 \bigl(\pi_j(A_1),\dots,\pi_j(A_r)\bigr)\mid\beta\sim\mathrm{Dir}\bigl(\alpha\beta(A_1),\dots,\alpha\beta(A_r)\bigr)
 $$
 
-이다. Dirichlet 과정의 정의에서 바로 나온다. 그러므로 $E\lbrack\pi\_{jk}\mid\beta\rbrack=\beta_k$ 이고, $\alpha$ 가 클수록 묶음의 무게가 공통 무게 $\beta$ 가까이 모인다.
+이 관계는 Dirichlet 과정의 정의에서 바로 나온다. 그러므로 $\mathbb E\lbrack\pi_{jk}\mid\beta\rbrack=\beta_k$ 이고, $\alpha$ 가 클수록 묶음의 무게가 공통 무게 $\beta$ 가까이 모인다.
 
 ## 탁자 수와 요리 수
 
-손님 $i+1$ 은 확률 $\alpha/(\alpha+i)$ 로 새 탁자를 열므로, 손님 $n$ 명이 온 식당의 탁자 수의 기댓값은
+손님 $i+1$ 은 확률 $\alpha/(\alpha+i)$ 로 새 탁자를 열므로, 손님 $n$ 명이 온 식당의 탁자 수의 기댓값은 다음 값이다.
 
 $$
-\sum_{i=0}^{n-1}\frac{\alpha}{\alpha+i}\approx\alpha\log\Bigl(1+\frac n\alpha\Bigr)
+\sum\frac{\alpha}{\alpha+i}\approx\alpha\log\Bigl(1+\frac n\alpha\Bigr)
 $$
 
-이다. 요리는 탁자를 손님으로 하는 같은 뽑기이므로, 탁자가 모두 $m$ 개이면 요리 수의 기댓값은 $\gamma\log(1+m/\gamma)$ 정도다. 성분 수가 자료의 양에 따라 로그보다 느리게 는다.
+합은 $i=0$ 부터 $n-1$ 까지 걸친다. 요리는 탁자를 손님으로 하는 같은 뽑기이므로, 탁자가 모두 $m$ 개이면 요리 수의 기댓값은 $\gamma\log(1+m/\gamma)$ 정도다. 성분 수가 자료의 양에 따라 로그보다 느리게 는다.
 
 ## 사후 계산
 

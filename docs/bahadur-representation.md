@@ -16,12 +16,12 @@ $\lbrack 0,1\rbrack$ 의 균등분포에서 $n=100$ 개를 뽑고 정렬한다. 
 
 # 정의
 
-$X_1,\dots,X_n$ 이 분포함수 $F$ 에서 독립으로 뽑은 표본이고 $F_n(x)=\frac1n\sum_i\mathbf 1\lbrack X_i\le x\rbrack$ 은 경험분포함수다. $0\lt p\lt 1$ 에 대해 $\xi_p$ 는 $F(\xi_p)=p$ 인 [분위수](quantiles.md)이고, $\hat\xi\_{p,n}$ 은 표본의 $p$ 분위수, 곧 $\lceil np\rceil$ 번째 [순서통계량](order-statistics.md)이다.
+$X_1,\dots,X_n$ 이 분포함수 $F$ 에서 독립으로 뽑은 표본이고, $X_i\le x$ 인 표본의 비율 $F_n(x)$ 는 경험분포함수다. $0\lt p\lt 1$ 에 대해 $\xi_p$ 는 $F(\xi_p)=p$ 인 [분위수](quantiles.md)이고, $\hat\xi_{p,n}$ 은 표본의 $p$ 분위수, 곧 $\lceil np\rceil$ 번째 [순서통계량](order-statistics.md)이다.
 
 $F$ 가 $\xi_p$ 근처에서 두 번 미분가능하고 $f(\xi_p)=F'(\xi_p)\gt 0$ 일 때 다음 식을 **Bahadur 표현** 이라 한다.
 
 $$
-\hat\xi\_{p,n}=\xi_p+\frac{p-F_n(\xi_p)}{f(\xi_p)}+R_n
+\hat\xi_{p,n}=\xi_p+\frac{p-F_n(\xi_p)}{f(\xi_p)}+R_n
 $$
 
 오른쪽 둘째 항은 독립인 $(p-\mathbf 1\lbrack X_i\le\xi_p\rbrack)/f(\xi_p)$ 의 평균이다. 직관 절에서는 $p=1/2$, $f=1$, $F_n(1/2)=0.56$ 이고 둘째 항이 $-0.06$ 이다.
@@ -34,14 +34,14 @@ $$
 
 둘째 항은 크기가 $n^{-1/2}$ 이므로 나머지는 그보다 차수가 작다. Kiefer 는 나머지의 정확한 차수가 $n^{-3/4}(\log\log n)^{3/4}$ 임을 보였다[^2].
 
-증명의 요지. $\vert x-\xi_p\vert\le Cn^{-1/2}\sqrt{\log n}$ 인 구간에서 $F_n(x)-F_n(\xi_p)$ 와 $F(x)-F(\xi_p)$ 의 차를 잰다. 이 차는 길이 $n^{-1/2}\sqrt{\log n}$ 인 구간에 떨어진 표본 수의 요동이어서 표준편차가 $n^{-3/4}(\log n)^{1/4}$ 정도이고, 구간을 잘게 나눈 격자에서 Bernstein 꼴의 꼬리를 합하면 $n^{-3/4}(\log n)^{3/4}$ 가 나온다. $F_n(\hat\xi\_{p,n})$ 이 $p$ 와 $1/n$ 안에서 같다는 것과 $F$ 의 Taylor 전개를 합치면 표현이 나온다.
+증명은 $\vert x-\xi_p\vert\le Cn^{-1/2}\sqrt{\log n}$ 인 구간에서 $F_n(x)-F_n(\xi_p)$ 와 $F(x)-F(\xi_p)$ 의 차를 재는 데서 시작한다. 이 차는 길이 $n^{-1/2}\sqrt{\log n}$ 인 구간에 떨어진 표본 수의 요동이어서 표준편차가 $n^{-3/4}(\log n)^{1/4}$ 정도이고, 구간을 잘게 나눈 격자에서 Bernstein 꼴의 꼬리를 합하면 $n^{-3/4}(\log n)^{3/4}$ 가 나온다. 그러면 $F_n(\hat\xi_{p,n})$ 이 $p$ 와 $1/n$ 안에서 같다는 것과 $F$ 의 Taylor 전개를 합쳐 표현이 나온다.
 
 ## 표본 분위수의 극한정리
 
-$\mathbf 1\lbrack X_i\le\xi_p\rbrack$ 의 분산은 $p(1-p)$ 이므로, 둘째 항에 [중심극한정리](central-limit-theorem.md)를 쓰면 다음이 나온다.
+$\mathbf 1\lbrack X_i\le\xi_p\rbrack$ 의 분산은 $p(1-p)$ 이므로, 둘째 항에 [중심극한정리](central-limit-theorem.md)를 쓰면 다음 분포수렴이 나온다.
 
 $$
-\sqrt n(\hat\xi\_{p,n}-\xi_p)\to N\Bigl(0,\frac{p(1-p)}{f(\xi_p)^2}\Bigr)
+\sqrt n(\hat\xi_{p,n}-\xi_p)\to N\Bigl(0,\frac{p(1-p)}{f(\xi_p)^2}\Bigr)
 $$
 
 순서통계량 문서의 표본 분위수 극한분포와 같은 결과다. 분위수 여럿을 함께 보면, $p\le q$ 에서 $\mathbf 1\lbrack X\le\xi_p\rbrack$ 와 $\mathbf 1\lbrack X\le\xi_q\rbrack$ 의 공분산이 $p(1-q)$ 이므로 극한은 공분산이 $p(1-q)/(f(\xi_p)f(\xi_q))$ 인 다변량 정규분포다. 같은 식에 [반복로그 법칙](law-of-iterated-logarithm.md)을 쓰면 표본 분위수의 반복로그 법칙이 나온다.
