@@ -16,10 +16,10 @@ $F$ 가 $0$ 에서 $1$ 까지 오르는 일은 전부 $C$ 위에서 일어난다
 
 # 정의
 
-$F:\lbrack a,b\rbrack\to\mathbb R$ 가 다음을 만족하면 $F$ 가 **Luzin N 성질** 을 갖는다고 한다[^1].
+$F:\lbrack a,b\rbrack\to\mathbb R$ 가 $\lbrack a,b\rbrack$ 의 모든 부분집합 $E$ 에 대해 다음 함의를 만족하면 $F$ 가 **Luzin N 성질** 을 갖는다고 한다[^1].
 
 $$
-E\subset\lbrack a,b\rbrack,\quad\vert E\vert=0\quad\Longrightarrow\quad\vert F(E)\vert=0
+\vert E\vert=0\Longrightarrow\vert F(E)\vert=0
 $$
 
 $\vert\cdot\vert$ 는 Lebesgue 외측도다. 집합 $A\subset\lbrack a,b\rbrack$ 위에서만 이 조건을 요구하면 $F$ 가 $A$ 위에서 N 성질을 갖는다고 한다.
@@ -32,13 +32,13 @@ $\vert\cdot\vert$ 는 Lebesgue 외측도다. 집합 $A\subset\lbrack a,b\rbrack$
 
 $F$ 가 $\lbrack a,b\rbrack$ 에서 연속인 [유계변동 함수](bounded-variation.md)일 때, $F$ 가 절대연속인 것은 $F$ 가 Luzin N 성질을 갖는 것과 동치다[^1]. 이것이 Banach–Zarecki 정리(Banach–Zarecki theorem)다.
 
-증명의 요지. 절대연속이면 길이 $0$ 인 집합을 길이의 합이 작은 구간들로 덮고, 그 구간들 위에서 $F$ 의 진동의 합이 작으므로 상도 길이가 작은 구간들로 덮인다. 거꾸로 N 성질이 있으면 유계변동 함수의 미분 가능성과 함께 $\vert F(E)\vert\le\int_E\vert F^\prime\vert$ 가 모든 가측집합 $E$ 에서 성립하고, 여기서 절대연속의 정의가 나온다.
+증명은 절대연속인 쪽에서 시작한다. 길이 $0$ 인 집합을 길이의 합이 작은 구간들로 덮으면, 그 구간들 위에서 $F$ 의 진동의 합이 작으므로 상도 길이가 작은 구간들로 덮을 수 있다. 거꾸로 N 성질이 있으면 유계변동 함수의 미분 가능성과 함께 $\vert F(E)\vert\le\int_E\vert F^\prime\vert$ 가 모든 가측집합 $E$ 에서 성립하고, 여기서 절대연속의 정의가 나온다.
 
 직관 절의 Cantor 함수는 연속이고 증가하므로 유계변동이지만 N 성질이 없어 절대연속이 아니다.
 
 ## 미분 가능한 점의 집합
 
-$F$ 가 가측집합 $E$ 의 모든 점에서 유한한 도함수를 가지면 다음이 성립한다[^1].
+$F$ 가 가측집합 $E$ 의 모든 점에서 유한한 도함수를 가지면 다음 부등식이 성립한다[^1].
 
 $$
 \vert F(E)\vert\le\int_E\vert F^\prime\vert

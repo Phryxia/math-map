@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 98 / 279. 다음 문서는 99번 approximate-derivative.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 108 / 279. 다음 문서는 109번 information-criteria.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -106,6 +106,16 @@
 | analytic-signal | 인라인 frac, tfrac, aligned 를 gathered 로, 다음과 같다, 다음이, 닿는 자리, 밑줄 이스케이프, 증명의 요지, 다음 식으로 정해지는 |
 | discrete-cosine-transform | 블록 합 범위와 qquad 를 말로, 블록 소개, 인라인 frac 을 블록으로, 이어 붙인, 자리, 밑줄 이스케이프, 증명의 요지, DCT 값과 거울 등식 확인 |
 | lebesgue-differentiation | 밑줄 이스케이프, 블록 뒤 이므로, 다음이 넷, 블록 합과 합집합 범위를 말로, 증명의 요지 둘, 에서의, 피동 |
+| approximate-derivative | 인라인 합과 합집합을 말로, 밑줄 이스케이프, 와의 제목, 에서의, 증명의 요지, 블록 뒤 문장, 각주 앞 빈 줄 |
+| delsarte-lp-bound | 자리, char35 를 절댓값으로, 인라인 합을 블록으로, 인라인 frac, text 와 quad 블록을 둘로 나누고 제약은 말로, tfrac, 피동, 8/3 확인 |
+| luzin-n-property | 정의 블록 소개, 증명의 요지, 다음이 |
+| macwilliams-identity | 행렬 블록 소개, 밑줄 이스케이프, 블록 합과 곱 범위, 인라인 정의를 블록으로, 붙인, 해밍 쌍대와 자기쌍대 불변 확인 |
+| calibration-estimator | 인라인 합을 블록과 말로, aligned 와 qquad 를 gathered 로, 다음과 같다, 붙여, 수치 확인 |
+| maximum-likelihood | qquad 를 gathered 로, argmax 블록, 밑줄 이스케이프, 다음을, 증명의 요지 둘, 블록 합 범위, 그 자리에, 과의 제목, 피동 |
+| bradley-terry-model | 다음과 같다 셋, 인라인 frac 과 긴 식을 말로, 인라인 합, 블록 합 범위, 닿을, 붙인, 자리, 각주 위치 |
+| em-algorithm | tfrac, qquad 셋을 gathered 로, 블록 합 범위, 인라인 합, 밑줄 이스케이프, 다음과 같다, argmax, 에서의 제목 둘, 닿는다, 자리, 첫 반복 수치 확인 |
+| exponential-families | 블록 뒤 를 와 이다 여섯, text 와 quad 를 말로, 밑줄 이스케이프, 인라인 frac, 블록 합과 곱 범위, 다음과 같다, 각주 위치, 피동 |
+| fisher-information | qquad 를 gathered 로, 밑줄 이스케이프, tfrac, 증명의 요지 셋, 다음이, 와의 제목, 닿는다, 각주 위치, 블록 소개 |
 
 ## 남긴 문제
 
