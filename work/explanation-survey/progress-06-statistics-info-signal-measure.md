@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 48 / 279. 다음 문서는 49번 odometer.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 58 / 279. 다음 문서는 59번 rule-of-succession.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -56,6 +56,16 @@
 | k-automorphisms | qquad 식을 세 줄 gathered 로, 강혼합 요지, 지시함수 표기, 어제를 내일로 바로잡기 |
 | multiple-imputation | qquad 식을 gathered 로, 로부터의, 효율 0.92 와 T 값 확인 |
 | mutual-information-estimation | 범위 없는 합 둘, 인라인 log 분수를 말로, 에서의, 증명 요지, 각주 위치, 예시 값 확인 |
+| odometer | 자리를 숫자와 위치로, 인라인 합을 말로, Kac 적분을 말로, 다음 식 도입, 피동 |
+| oseledets-theorem | 식 도입 문장 셋, GL 밑줄, 증명 요지, 범위 없는 합, 인라인 분수를 말로, 각주 위치 |
+| pesin-entropy-formula | 인라인 분수를 빗금으로, 범위 없는 합, 증명 요지, 점측도 밑줄, 에서의, 각주 위치 |
+| interval-exchange-transformations | 합 두 개를 a_i 와 b_i 로 풀기, 밑줄 이스케이프, 붙이다를 잇다로, 자리 표현, 긴 인라인 구간을 말로 |
+| rate-distortion-theory | qquad 두 곳을 gathered 로, 범위 없는 합, 인라인 분수를 빗금으로, 닿다, 식 뒤 조사 줄, 값 확인 |
+| information-bottleneck | qquad 를 gathered 로, 범위 없는 합, 밑줄 이스케이프, 과의 제목, 닿다, 피동 |
+| quantization | qquad 두 곳을 gathered 로, 인라인 분수를 빗금으로, 과의 제목, 덧붙이다, 1/192 와 0.72 확인 |
+| ratio-estimator | qquad 두 곳, 범위 없는 합, 인라인 합을 말로, tfrac, 과의 제목, 예시 값 전부 다시 계산 |
+| rokhlin-lemma | 증명 요지, 밑줄 이스케이프, 범위 없는 합, 자리 표현, 피동, 표 값 확인 |
+| krieger-generator-theorem | 밑줄 이스케이프, 증명 요지, 로의 제목, 피동 셋, 각주 위치 |
 
 ## 남긴 문제
 

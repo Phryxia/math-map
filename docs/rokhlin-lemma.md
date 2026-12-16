@@ -29,7 +29,7 @@ $20$ 일 가운데 $15$ 일이 사흘 단위에 들어가고 $5$ 일이 남는�
 
 ## 비주기 변환
 
-$\mu$ 의 거의 모든 점 $x$ 와 모든 $k\ge 1$ 에서 $T^kx\ne x$ 이면 $T$ 를 **비주기(aperiodic)** 라 한다. 무리수 회전, [오도미터](odometer.md), [Bernoulli 이동](bernoulli-shift.md)이 비주기다. 회전수가 $1/3$ 인 원의 회전은 모든 점이 $3$ 걸음마다 제자리로 오므로 비주기가 아니다.
+$\mu$ 의 거의 모든 점 $x$ 와 모든 $k\ge 1$ 에서 $T^kx\ne x$ 이면 $T$ 를 **비주기(aperiodic)** 라 한다. 무리수 회전, [오도미터](odometer.md), [Bernoulli 이동](bernoulli-shift.md)이 비주기다. 회전수가 $1/3$ 인 원의 회전은 모든 점이 $3$ 걸음마다 원래 위치로 돌아오므로 비주기가 아니다.
 
 # 성질
 
@@ -37,25 +37,25 @@ $\mu$ 의 거의 모든 점 $x$ 와 모든 $k\ge 1$ 에서 $T^kx\ne x$ 이면 $T
 
 $T$ 가 비주기이면 모든 $n\ge 1$ 과 $\varepsilon\gt 0$ 에 대해 나머지의 측도가 $\varepsilon$ 보다 작은 높이 $n$ 의 Rokhlin 탑이 있다.
 
-증명의 요지($T$ 가 에르고딕일 때). $\mu(A)\lt\varepsilon/n$ 인 양의 측도 집합 $A$ 를 잡는다. 비주기이므로 그런 집합이 있다. Kac 보조정리의 증명처럼 귀환 시간이 $k$ 인 $A$ 의 점들 $A\_k$ 위에 높이 $k$ 의 기둥 $A\_k,TA\_k,\dots,T^{k-1}A\_k$ 를 세우면 기둥들이 $X$ 를 덮는다.
+$T$ 가 에르고딕일 때 증명은 $\mu(A)\lt\varepsilon/n$ 인 양의 측도 집합 $A$ 를 잡는 데서 시작한다. 비주기이므로 그런 집합이 있다. Kac 보조정리의 증명처럼 귀환 시간이 $k$ 인 $A$ 의 점들 $A_k$ 위에 높이 $k$ 의 기둥 $A_k,TA_k,\dots,T^{k-1}A_k$ 를 세우면 기둥들이 $X$ 를 덮는다.
 
-각 기둥에서 $0, n, 2n, \dots$ 층 가운데 위로 $n$ 층이 기둥 안에 남는 것을 모아 $B$ 로 둔다. 기둥마다 남는 층은 $n-1$ 개 이하이고 각 층의 측도는 그 기둥의 바닥 $A\_k$ 와 같으므로, 나머지의 측도는 다음을 넘지 않는다.
+각 기둥에서 $0, n, 2n, \dots$ 층 가운데 위로 $n$ 층이 기둥 안에 남는 것을 모아 $B$ 로 둔다. 기둥마다 남는 층은 $n-1$ 개 이하이고 각 층의 측도는 그 기둥의 바닥 $A_k$ 와 같다. 그래서 나머지의 측도는 모든 $k$ 에 걸쳐 더한 다음 값을 넘지 않는다.
 
 $$
-\sum_k (n-1)\thinspace\mu(A_k)=(n-1)\thinspace\mu(A)\lt\varepsilon
+\sum (n-1)\thinspace\mu(A_k)=(n-1)\thinspace\mu(A)\lt\varepsilon
 $$
 
 직관 절의 표가 이 계산이고, $(n-1)\mu(A)$ 가 "묶음을 시작하는 날의 비율의 $2$ 배" 다.
 
 ## 정확한 탑
 
-나머지를 $0$ 으로 만들 수 있는 변환도 있다. 오도미터에서 $B=\lbrace x: x_0=\dots=x_{m-1}=0\rbrace$ 로 두면 $B,TB,\dots,T^{2^m-1}B$ 가 아래 $m$ 자리의 $2^m$ 가지 값에 하나씩 대응해 공간 전체를 나눈다. 이때 $T^{2^m}B=B$ 이고, 탑의 층마다 값 $e^{2\pi ik/2^m}$ 을 주는 함수가 고유함수가 된다.
+나머지를 $0$ 으로 만들 수 있는 변환도 있다. 오도미터에서 $B=\lbrace x: x_0=\dots=x_{m-1}=0\rbrace$ 로 두면 $B,TB,\dots,T^{2^m-1}B$ 가 아래쪽 숫자 $m$ 개의 $2^m$ 가지 값에 하나씩 대응해 공간 전체를 나눈다. 이때 $T^{2^m}B=B$ 이고, 탑의 층마다 값 $e^{2\pi ik/2^m}$ 을 주는 함수가 고유함수가 된다.
 
 # 활용
 
 - 근사 정리. 측도보존변환 전체에 약위상(weak topology)을 주면, 주어진 비주기 변환과 켤레인 변환들이 비주기 변환 전체에서 조밀하다는 Halmos 켤레 보조정리(Halmos conjugacy lemma)를 Rokhlin 탑으로 증명한다. 비주기 변환을 탑 위의 순환 순열로 근사해 비교한다.
-- 생성분할. 엔트로피가 $\log k$ 보다 작은 에르고딕 변환이 $k$ 개의 조각으로 된 생성분할을 갖는다는 [Krieger 생성자 정리](krieger-generator-theorem.md)의 증명은 높은 Rokhlin 탑의 층마다 이름을 붙이는 방법을 쓴다. 생성분할은 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)를 분할 하나로 계산하게 해 주는 분할이다.
-- Ornstein 이론. Bernoulli 이동 사이의 동형을 만들 때 두 변환에 같은 높이의 Rokhlin 탑을 세우고 층 위의 이름을 맞춰 가는 단계가 되풀이된다.
+- 생성분할. 엔트로피가 $\log k$ 보다 작은 에르고딕 변환이 $k$ 개의 조각으로 된 생성분할을 갖는다는 [Krieger 생성자 정리](krieger-generator-theorem.md)의 증명은 높은 Rokhlin 탑의 층마다 이름을 주는 방법을 쓴다. 생성분할은 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)를 분할 하나로 계산하게 해 주는 분할이다.
+- Ornstein 이론. Bernoulli 이동 사이의 동형을 만들 때 두 변환에 같은 높이의 Rokhlin 탑을 세우고 층 위의 이름을 맞춰 가는 단계를 되풀이한다.
 
 # 연관 문서
 

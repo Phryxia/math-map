@@ -14,49 +14,49 @@
 
 ## 행렬 곱셈 코사이클
 
-$(X,\mathcal B,\mu)$ 가 확률공간이고 $T$ 가 에르고딕(ergodic) 측도보존변환(measure-preserving transformation)이라 한다. [가측함수](measurable-functions.md) $A\colon X\to\mathrm{GL}\_d(\mathbb R)$ 에 대해
+$(X,\mathcal B,\mu)$ 가 확률공간이고 $T$ 가 에르고딕(ergodic) 측도보존변환(measure-preserving transformation)이라 한다. [가측함수](measurable-functions.md) $A\colon X\to\mathrm{GL}(d,\mathbb R)$ 에 대해 다음 곱을 $A$ 가 정하는 **곱셈 코사이클(multiplicative cocycle)** 이라 한다.
 
 $$
 A^{(n)}(x)=A(T^{n-1}x)\cdots A(Tx)A(x)
 $$
 
-를 $A$ 가 정하는 **곱셈 코사이클(multiplicative cocycle)** 이라 한다. $A^{(m+n)}(x)=A^{(n)}(T^mx)A^{(m)}(x)$ 가 성립한다. 직관 절처럼 모든 $x$ 에서 $A(x)=\mathrm{diag}(2,1/2)$ 이면 $A^{(n)}(x)=\mathrm{diag}(2^n,2^{-n})$ 이다.
+$A^{(m+n)}(x)=A^{(n)}(T^mx)A^{(m)}(x)$ 가 성립한다. 직관 절처럼 모든 $x$ 에서 $A(x)=\mathrm{diag}(2,1/2)$ 이면 $A^{(n)}(x)=\mathrm{diag}(2^n,2^{-n})$ 이다.
 
 ## Lyapunov 지수
 
-$v\ne 0$ 에 대해 극한
+$v\ne 0$ 에 대해 다음 극한이 존재하면 이것을 $v$ 의 **Lyapunov 지수(Lyapunov exponent)** 라 한다.
 
 $$
 \lambda(x,v)=\lim_{n\to\infty}\frac1n\log\Vert A^{(n)}(x)v\Vert
 $$
 
-이 존재하면 이것을 $v$ 의 **Lyapunov 지수(Lyapunov exponent)** 라 한다. 위의 상수 코사이클에서 $\lambda(x,(1,0))=\lambda(x,(1,1))=\log 2$ 이고 $\lambda(x,(0,1))=-\log 2$ 다.
+위의 상수 코사이클에서 $\lambda(x,(1,0))=\lambda(x,(1,1))=\log 2$ 이고 $\lambda(x,(0,1))=-\log 2$ 다.
 
 # 성질
 
 ## Oseledets 정리
 
-Oseledets 가 1968 년에 증명한 정리는 다음과 같다.[^1] $\log^+\Vert A\Vert$ 와 $\log^+\Vert A^{-1}\Vert$ 가 적분가능하다고 한다. 그러면 [실수](real-numbers.md) $\lambda_1\gt\lambda_2\gt\cdots\gt\lambda_k$ 와 거의 모든 $x$ 에서 부분공간의 사슬
+Oseledets 가 1968 년에 다음 정리를 증명했다[^1]. $\log^+\Vert A\Vert$ 와 $\log^+\Vert A^{-1}\Vert$ 가 적분가능하다고 한다. 그러면 [실수](real-numbers.md) $\lambda_1\gt\lambda_2\gt\cdots\gt\lambda_k$ 가 있고, 거의 모든 $x$ 에서 다음 부분공간의 사슬이 존재한다.
 
 $$
 \mathbb R^d=V_1(x)\supsetneq V_2(x)\supsetneq\cdots\supsetneq V_k(x)\supsetneq V_{k+1}(x)=0
 $$
 
-이 존재해, $A(x)V_i(x)=V_i(Tx)$ 이고 $v\in V_i(x)\setminus V_{i+1}(x)$ 이면 $\lambda(x,v)=\lambda_i$ 다. 상수 코사이클 $\mathrm{diag}(2,1/2)$ 에서는 $k=2$, $\lambda_1=\log 2$, $\lambda_2=-\log 2$, $V_2(x)$ 가 $y$ 축이다.
+이 사슬에서 $A(x)V_i(x)=V_i(Tx)$ 이고 $v\in V_i(x)\setminus V_{i+1}(x)$ 이면 $\lambda(x,v)=\lambda_i$ 다. 상수 코사이클 $\mathrm{diag}(2,1/2)$ 에서는 $k=2$, $\lambda_1=\log 2$, $\lambda_2=-\log 2$, $V_2(x)$ 가 $y$ 축이다.
 
 $d_i=\dim V_i-\dim V_{i+1}$ 을 $\lambda_i$ 의 **중복도(multiplicity)** 라 한다. $T$ 가 가역이면 $A(x)E_i(x)=E_i(Tx)$ 인 분해 $\mathbb R^d=E_1(x)\oplus\cdots\oplus E_k(x)$ 가 있고, $E_i(x)$ 의 영이 아닌 벡터는 $n\to\pm\infty$ 양쪽에서 지수 $\lambda_i$ 를 갖는다. 이 분해를 **Oseledets 분해(Oseledets splitting)** 라 한다.
 
-증명의 요지. 외대수(exterior algebra)의 $k$ 차 거듭제곱 $\Lambda^kA^{(n)}$ 의 노름은 부분곱셈적이므로, Kingman 정리로 $\frac1n\log\Vert\Lambda^kA^{(n)}(x)\Vert$ 가 상수로 수렴한다. 이 극한이 중복도를 세어 큰 쪽부터 $k$ 개의 지수를 더한 값이다. 행렬 $\bigl((A^{(n)})^{\mathsf T}A^{(n)}\bigr)^{1/2n}$ 이 수렴함을 보이고, 그 극한의 고유공간으로 $V_i$ 를 만든다. 이 증명은 Raghunathan 의 것이다.[^2]
+증명은 외대수(exterior algebra)의 $k$ 차 거듭제곱 $\Lambda^kA^{(n)}$ 의 노름이 부분곱셈적이라는 데서 시작한다. 그래서 Kingman 정리로 $\log\Vert\Lambda^kA^{(n)}(x)\Vert$ 를 $n$ 으로 나눈 값이 상수로 수렴한다. 이 극한이 중복도를 세어 큰 쪽부터 $k$ 개의 지수를 더한 값이다. 행렬 $(A^{(n)})^{\mathsf T}A^{(n)}$ 의 $1/(2n)$ 제곱이 수렴함을 보이고, 그 극한의 고유공간으로 $V_i$ 를 만든다. 이 증명은 Raghunathan 이 냈다[^2].
 
 ## 지수의 합
 
-중복도를 세어 모든 지수를 더하면
+중복도를 세어 모든 지수를 더하면, 곧 $d_i\lambda_i$ 를 $i=1$ 부터 $k$ 까지 더하면 다음 등식이 성립한다.
 
 $$
-\sum_{i=1}^k d_i\lambda_i=\int_X\log\vert\det A(x)\vert\thinspace d\mu(x)
+\sum d_i\lambda_i=\int_X\log\vert\det A(x)\vert\thinspace d\mu(x)
 $$
 
-이다. 상수 코사이클 $\mathrm{diag}(2,1/2)$ 에서는 양변이 $\log 2-\log 2=0=\log 1$ 이다. $\log\vert\det A^{(n)}\vert$ 는 $\log\vert\det A\vert$ 를 궤도를 따라 더한 것이므로 [에르고딕 정리](ergodic-theorem.md)로 이 등식이 나온다.
+상수 코사이클 $\mathrm{diag}(2,1/2)$ 에서는 양변이 $\log 2-\log 2=0=\log 1$ 이다. $\log\vert\det A^{(n)}\vert$ 는 $\log\vert\det A\vert$ 를 궤도를 따라 더한 것이므로 [에르고딕 정리](ergodic-theorem.md)로 이 등식이 나온다.
 
 # 활용
 

@@ -24,7 +24,7 @@ $X$ 가 $\lbrace 1,2,3,4\rbrace$ 에서 균등하고 $Y$ 가 $X\le 2$ 이면 $1$
 
 ## 정보 병목 문제
 
-**정보 병목 문제(information bottleneck problem)** 는 $\beta\gt 0$ 에 대해 다음을 최소로 하는 $p(t\mid x)$ 를 찾는 문제다.
+**정보 병목 문제(information bottleneck problem)** 는 $\beta\gt 0$ 에 대해 다음 값을 최소로 하는 $p(t\mid x)$ 를 찾는 문제다.
 
 $$
 \min_{p(t\mid x)}\thinspace I(X;T)-\beta\thinspace I(T;Y)
@@ -34,13 +34,13 @@ $I$ 는 상호정보량(mutual information)이고 $\beta$ 는 직관 절의 라�
 
 ## 정보 병목 곡선
 
-압축량을 $R=I(X;T)$, 남은 예측 정보를 $I\_Y=I(T;Y)$ 라 하면 **정보 병목 곡선(information bottleneck curve)** 은 다음 함수의 그래프다.
+압축량을 $R=I(X;T)$, 남은 예측 정보를 $I_Y=I(T;Y)$ 라 하면 **정보 병목 곡선(information bottleneck curve)** 은 다음 함수의 그래프다.
 
 $$
-I\_Y^{\max}(R)=\max_{p(t\mid x)\thinspace:\thinspace I(X;T)\le R}I(T;Y)
+I_Y^{\max}(R)=\max_{p(t\mid x)\thinspace:\thinspace I(X;T)\le R}I(T;Y)
 $$
 
-위 예에서 $Y$ 의 사본에 잡음을 섞은 $T$ 를 쓰면 $0\le R\le 1$ 의 모든 $R$ 에서 $I(T;Y)=R$ 이 되므로, 곡선은 $I\_Y^{\max}(R)=\min(R,1)$ 이다.
+위 예에서 $Y$ 의 사본에 잡음을 섞은 $T$ 를 쓰면 $0\le R\le 1$ 의 모든 $R$ 에서 $I(T;Y)=R$ 이 되므로, 곡선은 $I_Y^{\max}(R)=\min(R,1)$ 이다.
 
 # 성질
 
@@ -50,14 +50,14 @@ $$
 
 ## 자기모순 방정식
 
-Lagrange 함수의 정류점은 다음 세 식을 함께 만족한다.[^1]
+Lagrange 함수의 정류점은 다음 세 식을 함께 만족한다[^1]. 두 합은 모든 $x$ 에 걸친다.
 
 $$
-p(t\mid x)=\frac{p(t)}{Z(x,\beta)}\exp\lbrack-\beta\thinspace\mathrm{KL}(p(y\mid x)\Vert p(y\mid t))\rbrack
-$$
-
-$$
-p(t)=\sum_x p(x)\thinspace p(t\mid x),\qquad p(y\mid t)=\frac{1}{p(t)}\sum_x p(x,y)\thinspace p(t\mid x)
+\begin{gathered}
+p(t\mid x)=\frac{p(t)}{Z(x,\beta)}\exp\lbrack-\beta\thinspace\mathrm{KL}(p(y\mid x)\Vert p(y\mid t))\rbrack\cr
+p(t)=\sum p(x)\thinspace p(t\mid x)\cr
+p(y\mid t)=\frac{1}{p(t)}\sum p(x,y)\thinspace p(t\mid x)
+\end{gathered}
 $$
 
 $Z(x,\beta)$ 는 정규화 상수다. [율왜곡 이론](rate-distortion-theory.md)과 목적함수의 꼴이 같지만, 왜곡 측도가 미리 주어지지 않고 $d(x,t)=\mathrm{KL}(p(y\mid x)\Vert p(y\mid t))$ 로 정해진다. 세 식을 번갈아 대입하는 반복이 율왜곡 이론의 Blahut–Arimoto 반복과 같은 꼴이다. 율왜곡 쪽과 달리 이 왜곡은 $p(y\mid t)$ 를 통해 해에 의존하므로 반복마다 바뀐다.
@@ -78,11 +78,11 @@ function informationBottleneck(pxy, beta, cards, iters) {
 
 ## 상한
 
-데이터 처리 부등식(data processing inequality)으로 $I(T;Y)\le I(X;Y)$ 이고 $I(T;Y)\le I(X;T)$ 다. 앞의 것은 $T$ 가 $X$ 를 거쳐 만들어진다는 데서, 뒤의 것은 $T$ 가 담은 비트가 라벨 정보의 상한이라는 데서 나온다. 그래서 곡선은 직선 $I\_Y=R$ 아래와 수평선 $I\_Y=I(X;Y)$ 아래에 있다. 정의 절의 예에서는 이 두 직선이 곡선 자체다.
+데이터 처리 부등식(data processing inequality)으로 $I(T;Y)\le I(X;Y)$ 이고 $I(T;Y)\le I(X;T)$ 다. 앞의 것은 $T$ 를 $X$ 만 보고 만든다는 데서, 뒤의 것은 $T$ 가 담은 비트가 라벨 정보의 상한이라는 데서 나온다. 그래서 곡선은 직선 $I_Y=R$ 아래와 수평선 $I_Y=I(X;Y)$ 아래에 있다. 정의 절의 예에서는 이 두 직선이 곡선 자체다.
 
-## 충분통계량과의 관계
+## 충분통계량과 연결
 
-$I(T;Y)=I(X;Y)$ 를 만족하는 $T$ 가 $Y$ 에 대한 [충분통계량](sufficient-statistics.md)이다. 그런 $T$ 가운데 $I(X;T)$ 가 가장 작은 것이 최소 충분통계량이고, 곡선이 수평선에 닿는 가장 왼쪽 점이 그 값이다. $\beta\to\infty$ 의 해가 이 점으로 간다. 정의 절의 예에서는 둘로 묶은 $T$ 가 최소 충분통계량이고 그 점은 $R=1$ 이다.
+$I(T;Y)=I(X;Y)$ 를 만족하는 $T$ 가 $Y$ 에 대한 [충분통계량](sufficient-statistics.md)이다. 그런 $T$ 가운데 $I(X;T)$ 가 가장 작은 것이 최소 충분통계량이고, 곡선이 수평선과 만나는 가장 왼쪽 점이 그 값이다. $\beta\to\infty$ 의 해가 이 점으로 간다. 정의 절의 예에서는 둘로 묶은 $T$ 가 최소 충분통계량이고 그 점은 $R=1$ 이다.
 
 ## 이산 해의 구조
 
