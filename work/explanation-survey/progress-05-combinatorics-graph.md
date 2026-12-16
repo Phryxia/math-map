@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 303 / 335. 다음 문서는 304번 rogers-ramanujan-identities.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 313 / 335. 다음 문서는 314번 robinson-schensted-knuth.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -311,6 +311,16 @@
 | partitions | qquad 와 tfrac 제거, 본문 곱과 합을 말이나 블록으로, 블록 뒤 이다 고침, 긴 합 줄임, n=400 오차 2.25 퍼센트로 문장 고침, p(5) 확인 |
 | dyson-rank-crank | `\_` 제거, q 포흐하머 기호를 P_n 으로, qquad 블록을 gathered 로, 긴 분할 목록을 순서쌍으로, p(4)와 p(6)의 rank, crank 를 node 로 확인 |
 | plane-partitions | `\_` 제거, qquad 와 본문 합, 곱, 분수 고침, 다음과 같다 고침, 피동 고침, pp 계수와 상자 공식 20 과 행렬식 확인 |
+| rogers-ramanujan-identities | q 포흐하머 기호를 P_n(a;q) 로, qquad 블록을 gathered 로, 본문 분수 고침, 준위를 level 로, 피동 고침, 9 와 8 의 분할 수와 급수 계수 확인 |
+| bailey-lemma | q 포흐하머 기호를 P_m(x;q) 로, 프라임 첨자를 별표로, qquad 블록 나눔, 본문 합을 말로, 다음과 같다 고침, 단위 쌍 n=1 계산 확인 |
+| symmetric-functions | `\_` 제거, qquad 블록 나눔, 표의 합을 말로, 증명의 요지 고침, 본문 곱과 합 고침, 세 근 예의 p2 와 h2 확인 |
+| penrose-tiling | 붙이다와 맞닿다 고침, 증명의 요지 고침, 피동 고침, 연과 화살촉의 각과 분해 개수 확인 |
+| weighted-blossom-algorithm | 선형계획 블록의 text 와 quad 를 말로, 정리와 증명의 요지 고침, 본문 합을 말로, 삼각형 예의 쌍대 값 바꾸기 확인 |
+| schur-polynomials | `\_` 제거, 행렬식 아래첨자 범위를 말로, GL 아래첨자 고침, text 와 qquad 고침, 표현론과의 대응 제목 고침, 읽기 낱말 정의 바로잡음, LLT 특수화 문장 고침, bialternant 와 Jacobi–Trudi 예 확인 |
+| hall-littlewood-polynomials | `\_` 제거, 본문 합을 말로, 붙는 고침, 인용 위치 고침, (2) 와 (1,1) 의 정규화 값 확인 |
+| hook-length-formula | 괄호 목록 quad 고침, 자리 번호를 위치 번호로, 모서리 합의 text 고침, underbrace 고침, 증명의 요지 고침, 닿다 고침, 갈고리 걷기 확률과 갈고리 내용 값 확인 |
+| littlewood-richardson | `\_` 제거, 첨자가 긴 계수를 c(λ,μ;ν) 로, text 와 quad 고침, 붙이다 고침, 관계 제목 고침, c^{321}_{21,21}=2 확인 |
+| pieri-rule | `\_` 제거, 가로 띠 합의 text 고침, qquad 고침, 붙이다 고침, 증명의 요지와 관계 제목 고침, 세 변수 차원 24, 15, 6, 3 을 갈고리 내용 공식으로 확인 |
 
 ## 남긴 문제
 

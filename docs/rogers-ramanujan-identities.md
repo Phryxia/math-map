@@ -17,13 +17,13 @@ $n=1,\dots,9$ 에 대해 두 조건의 분할을 손으로 센다. 이웃한 부
 
 $n=8$ 에서 간격 분할은 $8$, $7+1$, $6+2$, $5+3$ 이고, 나머지 분할은 $6+1+1$, $4+4$, $4$ 하나와 $1$ 넷, $1$ 여덟 개다.
 
-나머지 분할의 개수는 생성함수로 바로 적힌다. 부분 $1,4,6,9,11,\dots$ 마다 몇 번 쓰는지 따로 고르므로, 부분 $m$ 마다 다음 등비급수를 곱한다.
+나머지 분할의 개수는 생성함수로 바로 적을 수 있다. 부분 $1,4,6,9,11,\dots$ 마다 몇 번 쓰는지 따로 고르므로, 부분 $m$ 마다 다음 등비급수를 곱한다.
 
 $$
 1+q^m+q^{2m}+\cdots=\frac1{1-q^m}
 $$
 
-나머지 분할의 개수를 $b_n$ 이라 하면 다음이 나온다.
+나머지 분할의 개수를 $b_n$ 이라 하면 다음 곱이 나온다.
 
 $$
 \sum_{n\ge0}b_nq^n=\prod_{m\equiv\pm1 \pmod 5}\frac1{1-q^m}
@@ -33,7 +33,7 @@ $$
 
 $9$ 는 $8$ 이 되고, $8+1$ 은 $5+0$, $7+2$ 는 $4+1$, $6+3$ 은 $3+2$, $5+3+1$ 은 $0+0+0$ 이 된다.
 
-남은 것은 $n-r^2$ 을 $r$ 개 이하의 부분으로 쪼갠 분할이고, 이 과정은 거꾸로 할 수 있다. 부분이 $r$ 개 이하인 분할은 켤레를 잡으면 부분이 전부 $r$ 이하인 분할이므로 생성함수가 $\frac1{(1-q)(1-q^2)\cdots(1-q^r)}$ 이다. 간격 분할의 개수를 $a_n$ 이라 하고 $r$ 에 대해 더하면 다음이 나온다.
+남은 것은 $n-r^2$ 을 $r$ 개 이하의 부분으로 쪼갠 분할이고, 이 과정은 거꾸로 할 수 있다. 부분이 $r$ 개 이하인 분할은 켤레를 잡으면 부분이 전부 $r$ 이하인 분할이므로 생성함수가 $1-q$ 부터 $1-q^r$ 까지 곱한 것의 역수다. 간격 분할의 개수를 $a_n$ 이라 하고 $r$ 에 대해 더하면 다음 급수가 나온다.
 
 $$
 \sum_{n\ge0}a_nq^n=\sum_{r\ge0}\frac{q^{r^2}}{(1-q)(1-q^2)\cdots(1-q^r)}
@@ -45,29 +45,38 @@ $$
 
 ## q-Pochhammer 기호
 
-**q-Pochhammer 기호(q-Pochhammer symbol)** 는 다음 곱이다.
+**q-Pochhammer 기호(q-Pochhammer symbol)** 는 다음 두 곱이다. 보통은 $(a;q)$ 에 아래첨자 $n$ 을 달아 적지만, 이 문서에서는 $P_n(a;q)$ 로 적는다.
 
 $$
-(a;q)\_n=\prod_{k=0}^{n-1}(1-aq^k),\qquad (a;q)\_\infty=\prod_{k\ge0}(1-aq^k)
+\begin{gathered}
+P_n(a;q)=\prod_{k=0}^{n-1}(1-aq^k)\cr
+P_\infty(a;q)=\prod_{k\ge0}(1-aq^k)
+\end{gathered}
 $$
 
-$(a;q)\_0=1$ 로 둔다. $(q;q)\_2=(1-q)(1-q^2)$ 이고, $(q;q^5)\_\infty=(1-q)(1-q^6)(1-q^{11})\cdots$ 는 $5$ 로 나눈 나머지가 $1$ 인 지수만 모은 곱이다.
+$P_0(a;q)=1$ 로 둔다. $P_2(q;q)=(1-q)(1-q^2)$ 이고, $P_\infty(q;q^5)$ 는 $1-q$, $1-q^6$, $1-q^{11}$ 처럼 $5$ 로 나눈 나머지가 $1$ 인 지수만 모은 곱이다.
 
 ## 두 항등식
 
 **Rogers–Ramanujan 함수(Rogers–Ramanujan functions)** $G$ 와 $H$ 는 다음 급수다.
 
 $$
-G(q)=\sum_{n\ge0}\frac{q^{n^2}}{(q;q)\_n},\qquad H(q)=\sum_{n\ge0}\frac{q^{n^2+n}}{(q;q)\_n}
+\begin{gathered}
+G(q)=\sum_{n\ge0}\frac{q^{n^2}}{P_n(q;q)}\cr
+H(q)=\sum_{n\ge0}\frac{q^{n^2+n}}{P_n(q;q)}
+\end{gathered}
 $$
 
 **Rogers–Ramanujan 항등식** 은 두 급수를 곱으로 쓰는 다음 두 등식이다[^1].
 
 $$
-G(q)=\frac1{(q;q^5)\_\infty(q^4;q^5)\_\infty},\qquad H(q)=\frac1{(q^2;q^5)\_\infty(q^3;q^5)\_\infty}
+\begin{gathered}
+G(q)=\frac1{P_\infty(q;q^5)\thinspace P_\infty(q^4;q^5)}\cr
+H(q)=\frac1{P_\infty(q^2;q^5)\thinspace P_\infty(q^3;q^5)}
+\end{gathered}
 $$
 
-직관 절의 표가 $G$ 의 처음 계수다.
+직관 절의 표가 다음 전개에서 $G$ 의 처음 계수다.
 
 $$
 G(q)=1+q+q^2+q^3+2q^4+2q^5+3q^6+3q^7+4q^8+5q^9+\cdots
@@ -86,10 +95,10 @@ $$
 
 ## 급수 쪽의 함수방정식
 
-$G$ 에 부분의 개수를 세는 변수 $z$ 를 넣는다.
+$G$ 에 부분의 개수를 세는 변수 $z$ 를 넣어 다음 급수를 만든다.
 
 $$
-G(z;q)=\sum_{n\ge0}\frac{z^nq^{n^2}}{(q;q)\_n}
+G(z;q)=\sum_{n\ge0}\frac{z^nq^{n^2}}{P_n(q;q)}
 $$
 
 $z^n$ 의 계수는 부분이 $n$ 개인 간격 분할의 생성함수다. 이 함수는 다음 $q$ 차분방정식(q-difference equation)을 만족하고, $G(0;q)=1$ 과 함께 이 방정식이 $G(z;q)$ 를 하나로 정한다.
@@ -101,7 +110,7 @@ $$
 식으로는 다음 계산에서 나온다. 마지막 등호는 $m=n-1$ 로 바꿔 얻는다.
 
 $$
-G(z;q)-G(zq;q)=\sum_{n\ge1}\frac{z^nq^{n^2}(1-q^n)}{(q;q)\_n}=\sum_{n\ge1}\frac{z^nq^{n^2}}{(q;q)\_{n-1}}=zq\thinspace G(zq^2;q)
+G(z;q)-G(zq;q)=\sum_{n\ge1}\frac{z^nq^{n^2}(1-q^n)}{P_n(q;q)}=\sum_{n\ge1}\frac{z^nq^{n^2}}{P_{n-1}(q;q)}=zq\thinspace G(zq^2;q)
 $$
 
 분할로는 간격 분할을 부분 $1$ 이 없는 것과 있는 것으로 가른다. 부분 $1$ 이 없으면 모든 부분에서 $1$ 을 빼도 간격 분할이므로 $G(zq;q)$ 가 나온다. 부분 $1$ 이 있으면 그것을 떼고($zq$) 나머지 부분이 전부 $3$ 이상이므로 모든 부분에서 $2$ 를 빼서 $G(zq^2;q)$ 가 나온다.
@@ -116,10 +125,10 @@ $$
 \prod_{n\ge1}(1-q^{5n})(1-q^{5n-2})(1-q^{5n-3})=\sum_{j\in\mathbb Z}(-1)^jq^{j(5j+1)/2}
 $$
 
-좌변은 지수가 $5$ 로 나눠 나머지 $0,2,3$ 인 인자의 곱이다. 첫째 항등식의 곱 쪽에 $(q;q)\_\infty$ 를 곱하면 나머지 $1,4$ 인 인자가 약분되어 이 좌변이 남는다. 그러므로 첫째 항등식은 다음 등식과 동치다.
+좌변은 지수가 $5$ 로 나눠 나머지 $0,2,3$ 인 인자의 곱이다. 첫째 항등식의 곱 쪽에 $P_\infty(q;q)$ 를 곱하면 나머지 $1,4$ 인 인자가 약분되어 이 좌변이 남는다. 그러므로 첫째 항등식은 다음 등식과 동치다.
 
 $$
-(q;q)\_\infty\sum_{n\ge0}\frac{q^{n^2}}{(q;q)\_n}=\sum_{j\in\mathbb Z}(-1)^jq^{j(5j+1)/2}=1-q^2-q^3+q^9+q^{11}-\cdots
+P_\infty(q;q)\sum_{n\ge0}\frac{q^{n^2}}{P_n(q;q)}=\sum_{j\in\mathbb Z}(-1)^jq^{j(5j+1)/2}=1-q^2-q^3+q^9+q^{11}-\cdots
 $$
 
 둘째 항등식은 $w=-q^{3/2}$ 를 넣어 같은 방식으로 지수 $j(5j+3)/2$ 의 급수와 동치가 된다. 오른쪽은 [분할수](partitions.md)의 오각수 정리(pentagonal number theorem)와 같은 꼴의 성긴 급수다.
@@ -132,7 +141,7 @@ $k=2$ 에서 $f_j+f_{j+1}\le1$ 은 이웃한 부분의 차이가 $2$ 이상이�
 
 ## Rogers–Ramanujan 연분수
 
-두 함수의 비는 [연분수](continued-fractions.md)로 전개된다.
+두 함수의 비는 다음처럼 [연분수](continued-fractions.md)로 전개할 수 있다.
 
 $$
 R(q)=q^{1/5}\frac{H(q)}{G(q)}=\cfrac{q^{1/5}}{1+\cfrac{q}{1+\cfrac{q^2}{1+\cfrac{q^3}{1+\cdots}}}}
@@ -146,7 +155,7 @@ $$
 
 ## 모듈러성
 
-$q=e^{2\pi i\tau}$ 로 두면 $R$ 은 합동부분군(congruence subgroup) $\Gamma(5)$ 에 대한 모듈러 함수(modular function)이고, 종수가 $0$ 인 [모듈러 곡선](modular-curves.md) $X(5)$ 의 좌표 함수가 된다[^4]. [Dedekind eta 함수](dedekind-eta-function.md) $\eta(\tau)=q^{1/24}(q;q)\_\infty$ 로 다음 관계가 성립한다.
+$q=e^{2\pi i\tau}$ 로 두면 $R$ 은 합동부분군(congruence subgroup) $\Gamma(5)$ 에 대한 모듈러 함수(modular function)이고, 종수가 $0$ 인 [모듈러 곡선](modular-curves.md) $X(5)$ 의 좌표 함수가 된다[^4]. [Dedekind eta 함수](dedekind-eta-function.md) $\eta(\tau)=q^{1/24}P_\infty(q;q)$ 로 다음 관계가 성립한다.
 
 $$
 \frac1{R(q)^5}-11-R(q)^5=\frac{\eta(\tau)^6}{\eta(5\tau)^6}
@@ -156,10 +165,10 @@ $q^{-1/60}G(q)$ 와 $q^{11/60}H(q)$ 도 $\Gamma(5)$ 에 대한 모듈러 함수�
 
 # 활용
 
-- [아핀 Lie 대수](affine-lie-algebras.md). Lepowsky 와 Wilson 은 $A_1^{(1)}$ 의 준위 $3$ 표준 가군의 지표를 정점작용소로 두 가지로 계산해 두 항등식을 증명했다[^5]. 곱 쪽은 지표 공식에서, 급수 쪽은 가군의 기저에서 나온다.
+- [아핀 Lie 대수](affine-lie-algebras.md). Lepowsky 와 Wilson 은 $A_1^{(1)}$ 의 level $3$ 표준 가군의 지표를 정점작용소로 두 가지로 계산해 두 항등식을 증명했다[^5]. 곱 쪽은 지표 공식에서, 급수 쪽은 가군의 기저에서 나온다.
 - [Virasoro 대수](virasoro-algebra.md). 중심 전하 $c=-22/5$ 인 극소 모형(minimal model) $M(2,5)$ 의 두 기약 표현의 지표가 $q^{11/60}H(q)$ 와 $q^{-1/60}G(q)$ 다.
 - 통계역학. Baxter 는 이웃한 칸에 입자를 함께 두지 않는 삼각 격자 모형인 [단단한 육각형 모형](hard-hexagon-model.md)을 풀면서 분배함수를 $G$ 와 $H$ 로 썼다[^6].
-- 분할 항등식. 간격 조건과 나머지 조건을 맞세우는 Schur 정리, Göllnitz–Gordon 항등식 같은 분할 정리가 같은 꼴로 증명된다[^2].
+- 분할 항등식. 간격 조건과 나머지 조건을 맞세우는 Schur 정리, Göllnitz–Gordon 항등식 같은 분할 정리도 같은 방법으로 증명할 수 있다[^2].
 
 [^1]: L. J. Rogers, "Second memoir on the expansion of certain infinite products", *Proc. London Math. Soc.* 25 (1894); L. J. Rogers, S. Ramanujan, "Proof of certain identities in combinatory analysis", *Proc. Cambridge Philos. Soc.* 19 (1919); I. Schur, "Ein Beitrag zur additiven Zahlentheorie und zur Theorie der Kettenbrüche", *Sitzungsber. Preuss. Akad. Wiss.* (1917).
 [^2]: G. Andrews, *The Theory of Partitions* (1976), 7장.
