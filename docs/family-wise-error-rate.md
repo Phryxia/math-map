@@ -16,7 +16,7 @@ $0.004$ 를 기각하고 나면, 그 가설이 참인 귀무가설일 가능성�
 
 ## 가족별 오류율
 
-가설 $H_1,\dots,H_m$ 가운데 참인 귀무가설의 번호 집합을 $I_0$, 그 개수를 $m_0$ 이라 한다. 어떤 절차가 기각한 가설 가운데 $I_0$ 에 속하는 것의 개수를 $V$ 라 하면 가족별 오류율은 다음이다.
+가설 $H_1,\dots,H_m$ 가운데 참인 귀무가설의 번호 집합을 $I_0$, 그 개수를 $m_0$ 이라 한다. 어떤 절차가 기각한 가설 가운데 $I_0$ 에 속하는 것의 개수를 $V$ 라 하면 가족별 오류율은 다음 확률이다.
 
 $$
 \mathrm{FWER}=P(V\ge 1)
@@ -44,17 +44,17 @@ $H_{(1)},\dots,H_{(k-1)}$ 을 기각하는 것을 **Holm 절차(Holm procedure)*
 
 ## Bonferroni 절차의 강한 통제
 
-합집합의 확률을 각 확률의 합으로 누르는 Bonferroni 부등식(Bonferroni inequality)에서 다음이 나온다. [포함배제 원리](inclusion-exclusion.md)를 첫 항에서 끊은 것이다.
+합집합의 확률을 각 확률의 합으로 누르는 Bonferroni 부등식(Bonferroni inequality)에서 다음 부등식이 나온다. Bonferroni 부등식은 [포함배제 원리](inclusion-exclusion.md)를 첫 항에서 끊은 것이다.
 
 $$
-P(V\ge 1)=P\Bigl(\bigcup_{i\in I_0}\lbrace p_i\le\alpha/m\rbrace\Bigr)\le m_0\cdot\frac{\alpha}{m}\le\alpha
+P(V\ge 1)=P\Bigl(\bigcup\lbrace p_i\le\alpha/m\rbrace\Bigr)\le m_0\cdot\frac{\alpha}{m}\le\alpha
 $$
 
-검정 사이의 의존 구조를 쓰지 않으므로 어떤 의존에서도 성립한다.
+합집합은 $i\in I_0$ 에 걸친다. 검정 사이의 의존 구조를 쓰지 않으므로 어떤 의존에서도 성립한다.
 
 ## Holm 절차의 강한 통제
 
-Holm 절차는 어떤 의존 구조에서도 가족별 오류율을 강하게 통제하고, Bonferroni 절차가 기각하는 가설을 모두 기각한다[^1]. $I_0$ 에 속하는 가설 가운데 p-값이 가장 작은 것이 정렬에서 $j$ 번째라 하자. 그 앞의 $j-1$ 개는 모두 $I_0$ 밖이므로 $j-1\le m-m_0$ 이고 $\alpha/(m-j+1)\le\alpha/m_0$ 이다. 참인 귀무가설이 하나라도 기각되려면 이 가설이 기각되어야 하므로 다음이 성립한다.
+Holm 절차는 어떤 의존 구조에서도 가족별 오류율을 강하게 통제하고, Bonferroni 절차가 기각하는 가설을 모두 기각한다[^1]. $I_0$ 에 속하는 가설 가운데 p-값이 가장 작은 것이 정렬에서 $j$ 번째라 하자. 그 앞의 $j-1$ 개는 모두 $I_0$ 밖이므로 $j-1\le m-m_0$ 이고 $\alpha/(m-j+1)\le\alpha/m_0$ 이다. 참인 귀무가설이 하나라도 기각되려면 이 가설이 기각되어야 하므로 다음 부등식이 성립한다.
 
 $$
 P(V\ge 1)\le P\Bigl(\min_{i\in I_0}p_i\le\frac{\alpha}{m_0}\Bigr)\le m_0\cdot\frac{\alpha}{m_0}=\alpha

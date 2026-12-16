@@ -6,10 +6,10 @@
 
 # 직관
 
-가설 $10$ 개를 검정해 p-값을 작은 순서로 늘어놓았다.
+가설 $10$ 개를 검정해 p-값을 작은 순서로 늘어놓았더니 다음 열 개가 나왔다.
 
 $$
-0.001,\ 0.008,\ 0.039,\ 0.041,\ 0.042,\ 0.060,\ 0.074,\ 0.205,\ 0.212,\ 0.216
+0.001,\thinspace 0.008,\thinspace 0.039,\thinspace 0.041,\thinspace 0.042,\thinspace 0.060,\thinspace 0.074,\thinspace 0.205,\thinspace 0.212,\thinspace 0.216
 $$
 
 가설마다 수준 $0.05$ 로 [가설검정](hypothesis-testing.md)을 하면 다섯 개를 기각한다. 그런데 열 개가 모두 참인 귀무가설이어도 p-값이 $0.05$ 아래로 떨어지는 것이 평균 $0.5$ 개 나온다. 하나라도 잘못 기각할 확률을 $0.05$ 이하로 하려면 Bonferroni 보정(Bonferroni correction)대로 $0.05/10=0.005$ 를 문턱으로 쓰고, 그러면 첫째 하나만 기각한다.
@@ -20,23 +20,23 @@ $$
 
 # 정의
 
-가설 $H_1,\dots,H_m$ 가운데 참인 귀무가설이 $m_0$ 개이고, 어떤 절차가 $R$ 개를 기각했으며 그 가운데 참인 귀무가설이 $V$ 개라 한다.
+가설 $H_1,\dots,H_m$ 가운데 참인 귀무가설이 $m_0$ 개이고, 어떤 절차가 $R$ 개를 기각했으며 그 가운데 참인 귀무가설이 $V$ 개라 한다. 다음 값을 **거짓 발견률** 이라 한다.
 
 $$
-\mathrm{FDR}=E\Bigl\lbrack\frac{V}{\max(R,1)}\Bigr\rbrack
+\mathrm{FDR}=\mathbb E\Bigl\lbrack\frac{V}{\max(R,1)}\Bigr\rbrack
 $$
 
-를 **거짓 발견률** 이라 한다. $\mathrm{FWER}=P(V\ge 1)$ 을 [가족별 오류율](family-wise-error-rate.md)(family-wise error rate, FWER)이라 한다.
+$\mathrm{FWER}=P(V\ge 1)$ 을 [가족별 오류율](family-wise-error-rate.md)(family-wise error rate, FWER)이라 한다.
 
-**Benjamini–Hochberg 절차** 는 p-값을 $p_{(1)}\le\cdots\le p_{(m)}$ 으로 정렬하고
+**Benjamini–Hochberg 절차** 는 p-값을 $p_{(1)}\le\cdots\le p_{(m)}$ 으로 정렬하고 다음 $\hat k$ 를 잡는다.
 
 $$
 \hat k=\max\Bigl\lbrace k:p_{(k)}\le\frac{k\alpha}{m}\Bigr\rbrace
 $$
 
-로 두어 $p_{(1)},\dots,p_{(\hat k)}$ 에 해당하는 가설을 기각한다. 그런 $k$ 가 없으면 아무것도 기각하지 않는다.
+그리고 $p_{(1)},\dots,p_{(\hat k)}$ 에 해당하는 가설을 기각한다. 그런 $k$ 가 없으면 아무것도 기각하지 않는다.
 
-직관 절의 p-값 열 개에 $\alpha=0.05$ 를 쓰면 $p\_{(2)}=0.008\le 0.010$ 이고 $k\ge 3$ 에서는 모두 $p\_{(k)}\gt 0.005k$ 이므로 $\hat k=2$, $R=2$ 다. 열 개가 모두 참인 귀무가설이면 $V=R$ 이므로 $V/\max(R,1)$ 은 $R\ge 1$ 일 때 $1$, 아니면 $0$ 이고, 거짓 발견률이 가족별 오류율 $P(V\ge 1)$ 과 같다.
+직관 절의 p-값 열 개에 $\alpha=0.05$ 를 쓰면 $p_{(2)}=0.008\le 0.010$ 이고 $k\ge 3$ 에서는 모두 $p_{(k)}\gt 0.005k$ 이므로 $\hat k=2$, $R=2$ 다. 열 개가 모두 참인 귀무가설이면 $V=R$ 이므로 $V/\max(R,1)$ 은 $R\ge 1$ 일 때 $1$, 아니면 $0$ 이고, 거짓 발견률이 가족별 오류율 $P(V\ge 1)$ 과 같다.
 
 # 성질
 
@@ -48,29 +48,29 @@ Bonferroni 보정은 각 가설을 $\alpha/m$ 으로 검정한다. 합집합의 
 
 ## Benjamini–Hochberg 정리
 
-Benjamini–Hochberg 정리. p-값들이 독립이고 참인 귀무가설의 p-값이 균등분포를 따르면, Benjamini–Hochberg 절차의 거짓 발견률은 $m_0\alpha/m$ 과 같다.[^1]
+Benjamini–Hochberg 정리. p-값들이 독립이고 참인 귀무가설의 p-값이 균등분포를 따르면, Benjamini–Hochberg 절차의 거짓 발견률은 $m_0\alpha/m$ 과 같다[^1].
 
-증명의 요지. 참인 귀무가설 $i$ 하나를 고정한다. $p_i$ 를 $0$ 으로 바꾼 채 같은 절차를 돌렸을 때의 기각 수를 $R^{(i)}$ 라 하면, $p_i\le k\alpha/m$ 일 때 $R=k$ 인 것과 $R^{(i)}=k$ 인 것이 같다. $R^{(i)}$ 는 $p_i$ 와 독립이므로
+증명은 참인 귀무가설 $i$ 하나를 고정하는 데서 시작한다. $p_i$ 를 $0$ 으로 바꾼 채 같은 절차를 돌렸을 때의 기각 수를 $R^{(i)}$ 라 하면, $p_i\le k\alpha/m$ 일 때 $R=k$ 인 것과 $R^{(i)}=k$ 인 것이 같다. 가설 $i$ 가 기각되는 사건의 지시함수를 $\mathbf 1_i$ 라 하자. $R^{(i)}$ 는 $p_i$ 와 독립이므로 다음 등식이 나온다.
 
 $$
-E\Bigl\lbrack\frac{\mathbf 1\lbrace i\text{ 기각}\rbrace}{\max(R,1)}\Bigr\rbrack=\sum_{k=1}^m\frac1k P\Bigl(p_i\le\frac{k\alpha}{m}\Bigr)P(R^{(i)}=k)=\frac{\alpha}{m}\sum_{k=1}^mP(R^{(i)}=k)=\frac\alpha m
+\mathbb E\Bigl\lbrack\frac{\mathbf 1_i}{\max(R,1)}\Bigr\rbrack=\sum\frac1k P\Bigl(p_i\le\frac{k\alpha}{m}\Bigr)P(R^{(i)}=k)=\frac{\alpha}{m}\sum P(R^{(i)}=k)=\frac\alpha m
 $$
 
-이다. 참인 귀무가설 $m_0$ 개에 대해 더하면 $m_0\alpha/m$ 이다. $\square$
+두 합은 $k=1$ 부터 $m$ 까지 걸친다. 그러면 참인 귀무가설 $m_0$ 개에 대해 더해 $m_0\alpha/m$ 이 나온다. $\square$
 
 ## 의존하는 p-값
 
-p-값들이 양의 회귀 의존(positive regression dependency on a subset, PRDS)을 만족하면 Benjamini–Hochberg 절차의 거짓 발견률은 여전히 $m_0\alpha/m$ 이하다. 의존 구조를 전혀 모르면 $\alpha$ 를 $\alpha/\sum_{j=1}^m j^{-1}$ 로 바꾸어 같은 절차를 쓴다. 이 절차를 Benjamini–Yekutieli 절차(Benjamini–Yekutieli procedure)라 한다.[^2] $\sum_{j\le m}j^{-1}$ 은 대략 $\log m$ 이다.
+p-값들이 양의 회귀 의존(positive regression dependency on a subset, PRDS)을 만족하면 Benjamini–Hochberg 절차의 거짓 발견률은 여전히 $m_0\alpha/m$ 이하다. 의존 구조를 전혀 모르면 $\alpha$ 를 $1,1/2,\dots,1/m$ 의 합으로 나눈 값으로 바꾸어 같은 절차를 쓴다. 이 절차를 Benjamini–Yekutieli 절차(Benjamini–Yekutieli procedure)라 한다[^2]. 나누는 합은 대략 $\log m$ 이다.
 
 ## 국소 거짓 발견률
 
-검정 통계량 $z_1,\dots,z_m$ 을 다음 **두 집단 모형(two-groups model)** 의 표본으로 둔다. 각 가설은 확률 $\pi_0$ 로 귀무가설이 참이고 그때 $z$ 의 밀도가 $f_0$ 이며, 확률 $1-\pi_0$ 로 거짓이고 그때 밀도가 $f_1$ 이다. $z$ 의 주변밀도는 다음이다.
+검정 통계량 $z_1,\dots,z_m$ 을 **두 집단 모형(two-groups model)** 의 표본으로 둔다. 각 가설은 확률 $\pi_0$ 로 귀무가설이 참이고 그때 $z$ 의 밀도가 $f_0$ 이며, 확률 $1-\pi_0$ 로 거짓이고 그때 밀도가 $f_1$ 이다. $z$ 의 주변밀도는 다음 함수다.
 
 $$
 f(z)=\pi_0f_0(z)+(1-\pi_0)f_1(z)
 $$
 
-[Bayes 정리](bayes.md)로 통계량이 $z$ 인 가설의 귀무가설이 참일 확률은 $\pi_0f_0(z)/f(z)$ 이고, 이것을 **국소 거짓 발견률(local false discovery rate)** $\mathrm{fdr}(z)$ 라 한다.[^3]
+[Bayes 정리](bayes.md)로 통계량이 $z$ 인 가설의 귀무가설이 참일 확률은 $\pi_0f_0(z)/f(z)$ 이고, 이것을 **국소 거짓 발견률(local false discovery rate)** $\mathrm{fdr}(z)$ 라 한다[^3].
 
 통계량이 $z$ 이상인 가설을 모두 기각할 때 기각한 것 가운데 귀무가설이 참일 확률은 꼬리 면적으로 쓴 다음 값이다.
 

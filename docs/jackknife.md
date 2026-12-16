@@ -26,20 +26,23 @@ $X_1,\dots,X_n$ 은 독립이고 분포가 같은 표본이고 $\hat\theta=T_n(X
 
 ## 한 점 뺀 추정값
 
-$X_i$ 를 뺀 나머지 $n-1$ 개로 계산한 값을 $\hat\theta_{(i)}$ 로 쓰고, 그 평균을 $\hat\theta_{(\cdot)}$ 로 쓴다.
+$X_i$ 를 뺀 나머지 $n-1$ 개로 계산한 값을 $\hat\theta_{(i)}$ 로 쓰고, 그 평균을 다음 값 $\hat\theta_{(\cdot)}$ 로 쓴다.
 
 $$
-\hat\theta_{(\cdot)}=\frac1n\sum_{i=1}^n\hat\theta_{(i)}
+\hat\theta_{(\cdot)}=\frac1n\sum\hat\theta_{(i)}
 $$
 
-직관 절의 예에서 $\hat\theta_{(1)}=16$, $\hat\theta_{(2)}=12.25$, $\hat\theta_{(3)}=2.25$ 이고 $\hat\theta_{(\cdot)}\approx 10.17$ 이다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. 직관 절의 예에서 $\hat\theta_{(1)}=16$, $\hat\theta_{(2)}=12.25$, $\hat\theta_{(3)}=2.25$ 이고 $\hat\theta_{(\cdot)}\approx 10.17$ 이다.
 
 ## 치우침 보정
 
-**Jackknife 치우침 추정량(jackknife bias estimate)** 과 **jackknife 추정량(jackknife estimator)** 은 다음과 같다[^1].
+**Jackknife 치우침 추정량(jackknife bias estimate)** 과 **jackknife 추정량(jackknife estimator)** 은 다음 두 값이다[^1].
 
 $$
-\widehat{\mathrm{bias}}=(n-1)\bigl(\hat\theta_{(\cdot)}-\hat\theta\bigr),\qquad \hat\theta_J=\hat\theta-\widehat{\mathrm{bias}}
+\begin{gathered}
+\widehat{\mathrm{bias}}=(n-1)\bigl(\hat\theta_{(\cdot)}-\hat\theta\bigr)\cr
+\hat\theta_J=\hat\theta-\widehat{\mathrm{bias}}
+\end{gathered}
 $$
 
 예에서 $\widehat{\mathrm{bias}}=2\times 1.17\approx 2.33$ 이고 $\hat\theta_J\approx 6.67$ 이다. 직관 절의 $a/6$ 계산과 같은 식이다.
@@ -48,31 +51,31 @@ $\tilde\theta_i=n\hat\theta-(n-1)\hat\theta_{(i)}$ 를 **유사값(pseudo-value)
 
 ## 분산 추정
 
-**Jackknife 분산 추정량(jackknife variance estimate)** 은 다음과 같다[^2].
+**Jackknife 분산 추정량(jackknife variance estimate)** 은 다음 값이다[^2].
 
 $$
-v_J=\frac{n-1}n\sum_{i=1}^n\bigl(\hat\theta_{(i)}-\hat\theta_{(\cdot)}\bigr)^2
+v_J=\frac{n-1}n\sum\bigl(\hat\theta_{(i)}-\hat\theta_{(\cdot)}\bigr)^2
 $$
 
-유사값의 표본분산을 $n$ 으로 나눈 것과 같다. 예에서 $\hat\theta_{(i)}-\hat\theta_{(\cdot)}$ 는 약 $5.83$, $2.08$, $-7.92$ 이고 제곱의 합은 약 $101.04$ 이므로 $v_J\approx 67.4$ 다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. $v_J$ 는 유사값의 표본분산을 $n$ 으로 나눈 것과 같다. 예에서 $\hat\theta_{(i)}-\hat\theta_{(\cdot)}$ 는 약 $5.83$, $2.08$, $-7.92$ 이고 제곱의 합은 약 $101.04$ 이므로 $v_J\approx 67.4$ 다.
 
 # 성질
 
 ## 1/n 치우침의 제거
 
-추정량의 기댓값이 다음과 같이 전개되면 $\hat\theta_J$ 의 치우침은 $O(n^{-2})$ 이다.
+추정량의 기댓값이 다음 식으로 전개되면 $\hat\theta_J$ 의 치우침은 $O(n^{-2})$ 이다.
 
 $$
 \mathbb E\lbrack\hat\theta\rbrack=\theta+\frac an+\frac b{n^2}+O(n^{-3})
 $$
 
-증명의 요지. $\hat\theta_{(i)}$ 는 크기 $n-1$ 인 표본의 추정량이므로 다음이 성립한다.
+증명은 $\hat\theta_{(i)}$ 가 크기 $n-1$ 인 표본의 추정량이라는 데서 시작한다. 그래서 다음 등식이 성립한다.
 
 $$
 \mathbb E\lbrack\hat\theta_{(\cdot)}\rbrack=\theta+\frac a{n-1}+\frac b{(n-1)^2}+O(n^{-3})
 $$
 
-$\hat\theta_J=n\hat\theta-(n-1)\hat\theta_{(\cdot)}$ 에 넣으면 $a$ 항이 상쇄되고 다음이 남는다.
+그러면 $\hat\theta_J=n\hat\theta-(n-1)\hat\theta_{(\cdot)}$ 에 넣어 $a$ 항이 상쇄되고 다음 식이 남는다.
 
 $$
 \mathbb E\lbrack\hat\theta_J\rbrack-\theta=\frac bn-\frac b{n-1}+O(n^{-2})=-\frac b{n(n-1)}+O(n^{-2})
@@ -80,21 +83,21 @@ $$
 
 치우침이 정확히 $a/n$ 이면 $\hat\theta_J$ 는 불편이다. $\bar X^2$ 이 이 경우이고 $\hat\theta_J=\bar X^2-s^2/n$ 이 된다.
 
-## 표본평균에서의 일치
+## 표본평균에 대한 일치
 
-$\hat\theta=\bar X$ 이면 $\hat\theta_{(i)}-\hat\theta_{(\cdot)}=-(X_i-\bar X)/(n-1)$ 이다. 이것을 $v_J$ 의 식에 넣으면 다음이 나온다.
+$\hat\theta=\bar X$ 이면 $\hat\theta_{(i)}-\hat\theta_{(\cdot)}=-(X_i-\bar X)/(n-1)$ 이다. 이것을 $v_J$ 의 식에 넣으면 다음 등식이 나온다.
 
 $$
-v_J=\frac{1}{n(n-1)}\sum_{i=1}^n(X_i-\bar X)^2=\frac{s^2}n
+v_J=\frac{1}{n(n-1)}\sum(X_i-\bar X)^2=\frac{s^2}n
 $$
 
-표본평균의 분산에 대한 표준적인 추정량과 같다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. 표본평균의 분산에 대한 표준적인 추정량과 같다.
 
-## 매끄러운 함수에서의 일치성
+## 매끄러운 함수에 대한 일치성
 
 $\hat\theta=g(\bar X)$ 이고 $g$ 가 평균에서 연속 미분가능하면 $n v_J$ 는 [델타 방법](delta-method.md)의 점근 분산 $g'(\mu)^2\sigma^2$ 으로 확률수렴한다[^3]. 평균 벡터의 매끄러운 함수로 적히는 상관계수, 비율, 분산비가 이 경우다.
 
-## 표본 중위수에서의 실패
+## 표본 중위수에서 실패하는 경우
 
 $\hat\theta$ 가 표본 중위수이면 $v_J$ 는 일치 추정량이 아니다. 한 점을 빼도 중위수는 가운데 두 순서통계량 가운데 하나로만 바뀌므로 $\hat\theta_{(i)}$ 가 값을 둘만 취한다. B. Efron 은 $n v_J$ 를 점근 분산으로 나눈 비가 상수가 아니라 자유도 $2$ 인 카이제곱 분포를 $2$ 로 나눈 값의 제곱으로 분포수렴함을 보였다[^4]. 관측값을 $d$ 개씩 빼고 $d/\sqrt n\to\infty$, $n-d\to\infty$ 로 두면 이 문제가 사라진다[^5].
 

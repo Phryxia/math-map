@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 198 / 279. 다음 문서는 199번 confidence-intervals.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 208 / 279. 다음 문서는 209번 log-rank-test.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -206,6 +206,16 @@
 | hypothesis-testing | 두 줄 블록 셋, 다음과 같다, 각주 위치, 와의, 인라인 분수, 증명 문장 |
 | bayes-factors | 에서의, 다음과 같다 둘, 각주 위치 셋, 인라인 분수 |
 | chernoff-stein-lemma | 밑줄 이스케이프 여든아홉, text, qquad, 다음과 같다 셋, 인라인 합과 분수, 증명의 요지 |
+| confidence-intervals | 밑줄 이스케이프, dfrac, 블록 도입, 각주 위치, 와의, 붙는다 |
+| family-wise-error-rate | 블록 도입, 합집합 범위, 다음과 같다 |
+| false-discovery-rate | 기댓값 표기, 인라인 합, 각주 위치, 증명의 요지 |
+| fisher-exact-test | 인라인 합, 증명 문장 둘, 과의, 블록 도입 |
+| influence-function | 에서의, 하첨자 괄호, 합 범위, 자리 |
+| jackknife | 합 범위 셋, 블록 도입, 증명의 요지, 에서의 셋 |
+| kolmogorov-smirnov-test | tfrac, 밑줄 이스케이프, 합 범위, 각주 위치 |
+| confidence-sequences | text, 자리, 기댓값 표기, 증명의 요지, 에서의, 각주 위치 |
+| e-values | 인라인 분수, 닿다, text, qquad, 기댓값 표기, 과의, 각주 위치 |
+| likelihood-ratio-test | 밑줄 이스케이프, qquad, tfrac, 증명의 요지, 블록 도입, 각주 위치 |
 
 ## 남긴 문제
 

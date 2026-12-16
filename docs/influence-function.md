@@ -22,7 +22,7 @@
 
 ## 영향함수
 
-점 $x$ 에 질량 $1$ 을 둔 분포를 $\delta_x$ 로 쓴다. $F$ 에서의 $T$ 의 **영향함수** 는 다음 극한이다[^1].
+점 $x$ 에 질량 $1$ 을 둔 분포를 $\delta_x$ 로 쓴다. $F$ 에 대한 $T$ 의 **영향함수** 는 다음 극한이다[^1].
 
 $$
 \mathrm{IF}(x;T,F)=\lim_{\varepsilon\to 0^+}\frac{T\bigl((1-\varepsilon)F+\varepsilon\delta_x\bigr)-T(F)}{\varepsilon}
@@ -35,7 +35,7 @@ $$
 표본에 점 $x$ 하나를 더한 뒤의 변화에 표본 크기를 곱한 다음 값을 **민감도 곡선(sensitivity curve)** 이라 한다.
 
 $$
-\mathrm{SC}\_n(x)=(n+1)\bigl(T_{n+1}(X_1,\dots,X_n,x)-T_n(X_1,\dots,X_n)\bigr)
+\mathrm{SC_n}(x)=(n+1)\bigl(T_{n+1}(X_1,\dots,X_n,x)-T_n(X_1,\dots,X_n)\bigr)
 $$
 
 $\varepsilon=1/(n+1)$, $F=F_n$ 으로 둔 영향함수의 차분 근사다. 직관 절의 그림이 $n=3$ 의 민감도 곡선이다.
@@ -67,16 +67,16 @@ $T$ 가 섞는 분포에 대해 미분가능하면 $\mathbb E_F\lbrack\mathrm{IF
 $T$ 가 충분히 매끄러우면 다음 전개가 성립한다[^2].
 
 $$
-T(F_n)=T(F)+\frac1n\sum_{i=1}^n\mathrm{IF}(X_i;T,F)+o_p(n^{-1/2})
+T(F_n)=T(F)+\frac1n\sum\mathrm{IF}(X_i;T,F)+o_p(n^{-1/2})
 $$
 
-오른쪽 합은 평균 $0$ 인 독립 항의 평균이므로 [중심극한정리](central-limit-theorem.md)에서 다음이 나온다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. 오른쪽 합을 $n$ 으로 나눈 것은 평균 $0$ 인 독립 항의 평균이므로 [중심극한정리](central-limit-theorem.md)에서 다음 분포수렴이 나온다.
 
 $$
 \sqrt n\bigl(T(F_n)-T(F)\bigr)\xrightarrow{d}N\bigl(0,\thinspace\mathbb E_F\lbrack\mathrm{IF}(X)^2\rbrack\bigr)
 $$
 
-평균이면 점근 분산이 $\sigma^2$ 이고, 중앙값이면 $1/(4f(m)^2)$ 이다. 이 전개가 성립하는 조건은 $T$ 의 Hadamard 미분가능성(Hadamard differentiability)이고, 이때 이 결과를 함수 델타 방법(functional delta method)이라 한다. [델타 방법](delta-method.md)의 $g'(\theta)$ 자리에 영향함수가 들어간 꼴이다.
+평균이면 점근 분산이 $\sigma^2$ 이고, 중앙값이면 $1/(4f(m)^2)$ 이다. 이 전개가 성립하는 조건은 $T$ 의 Hadamard 미분가능성(Hadamard differentiability)이고, 이때 이 결과를 함수 델타 방법(functional delta method)이라 한다. [델타 방법](delta-method.md)의 $g'(\theta)$ 대신 영향함수가 들어간 꼴이다.
 
 ## Hampel 의 최적성
 
