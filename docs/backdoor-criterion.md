@@ -6,7 +6,7 @@
 
 # 직관
 
-신장결석 자료에서 결석 크기 $Z$ 는 의사가 어느 치료 $T$ 를 고를지에 영향을 주고, 치료의 성공 $Y$ 에도 영향을 준다. 치료도 성공에 영향을 준다. 이 관계를 화살표로 그리면 다음과 같다.
+신장결석 자료에서 결석 크기 $Z$ 는 의사가 어느 치료 $T$ 를 고를지에 영향을 주고, 치료의 성공 $Y$ 에도 영향을 준다. 치료도 성공에 영향을 준다. 이 관계를 화살표로 그린 것이 다음 그래프다.
 
 ```mermaid
 graph LR
@@ -34,15 +34,30 @@ graph LR
 
 ## 인과 그래프와 개입
 
-변수 $V$ 위의 비순환 유향 그래프 $G$ 에서 각 변수 $X$ 가 부모 $\mathrm{pa}(X)$ 와 다른 변수와 독립인 잡음으로 정해진다고 하자. 그러면 결합분포는 [확률 그래프 모형](graphical-models.md)의 유향 인수분해 $P(v)=\prod_XP(x\mid\mathrm{pa}(x))$ 를 따른다. 이런 $G$ 를 **인과 그래프(causal graph)** 라 한다.
-
-$T$ 를 값 $t$ 로 정하는 **개입(intervention)** $\mathrm{do}(T=t)$ 은 $T$ 를 정하는 식을 상수 $t$ 로 바꾸는 것이다. 개입 아래의 분포는 $T$ 의 인수만 지운 곱이다.
+변수 $V$ 위의 비순환 유향 그래프 $G$ 에서 각 변수 $X$ 가 부모 $\mathrm{pa}(X)$ 와 다른 변수와 독립인 잡음으로 정해진다고 하자. 그러면 결합분포는 [확률 그래프 모형](graphical-models.md)의 다음 유향 인수분해를 따르고, 곱은 모든 변수 $X$ 에 걸친다.
 
 $$
-P(v\mid\mathrm{do}(T=t))=\prod_{X\ne T}P(x\mid\mathrm{pa}(x))\Big\vert_{T=t}
+P(v)=\prod P(x\mid\mathrm{pa}(x))
 $$
 
-이것을 **절단 인수분해(truncated factorization)** 라 한다. 신장결석 그래프에서 $P(y\mid\mathrm{do}(t))=\sum_zP(z)P(y\mid t,z)$ 이고, 직관 절의 $0.833$ 이 $t=\mathrm A$ 인 값이다. 조건부확률 $P(y\mid t)=\sum_zP(z\mid t)P(y\mid t,z)$ 는 $P(z)$ 대신 $P(z\mid t)$ 를 쓰므로 $0.780$ 이다.
+이런 $G$ 를 **인과 그래프(causal graph)** 라 한다.
+
+$T$ 를 값 $t$ 로 정하는 **개입(intervention)** $\mathrm{do}(T=t)$ 은 $T$ 를 정하는 식을 상수 $t$ 로 바꾸는 것이다. 개입 아래의 분포는 $T$ 의 인수만 지운 다음 곱이다. 곱은 $T$ 가 아닌 모든 변수 $X$ 에 걸치고, 각 인수의 $T$ 에는 $t$ 를 넣는다.
+
+$$
+P(v\mid\mathrm{do}(T=t))=\prod P(x\mid\mathrm{pa}(x))
+$$
+
+이것을 **절단 인수분해(truncated factorization)** 라 한다. 신장결석 그래프에서 개입 분포와 조건부확률은 다음 두 식이고, 두 합은 모두 $z$ 의 모든 값에 걸친다.
+
+$$
+\begin{gathered}
+P(y\mid\mathrm{do}(t))=\sum P(z)P(y\mid t,z)\cr
+P(y\mid t)=\sum P(z\mid t)P(y\mid t,z)
+\end{gathered}
+$$
+
+첫 식에서 $t=\mathrm A$ 인 값이 직관 절의 $0.833$ 이다. 둘째 식은 $P(z)$ 대신 $P(z\mid t)$ 를 쓰므로 $0.780$ 이다.
 
 ## 경로의 막힘
 
@@ -68,15 +83,15 @@ $T$ 와 $Y$ 를 잇는 경로 가운데 $T$ 로 들어오는 화살표로 시작
 
 ## 뒷문 조정 공식
 
-$Z$ 가 $(T,Y)$ 에 대해 뒷문 기준을 만족하면 다음이 성립한다[^1].
+$Z$ 가 $(T,Y)$ 에 대해 뒷문 기준을 만족하면 다음 등식이 성립하고[^1], 합은 $z$ 의 모든 값에 걸친다.
 
 $$
-P(y\mid\mathrm{do}(T=t))=\sum_zP(y\mid t,z)\thinspace P(z)
+P(y\mid\mathrm{do}(T=t))=\sum P(y\mid t,z)\thinspace P(z)
 $$
 
-이것이 Simpson 역설 문서의 표준화한 성공률이고, **뒷문 조정 공식(back-door adjustment formula)** 이라 한다. 우변은 관찰 분포만으로 계산되므로 개입 없이 효과를 구한다.
+이것이 Simpson 역설 문서의 표준화한 성공률이고, **뒷문 조정 공식(back-door adjustment formula)** 이라 한다. 우변은 관찰 분포만으로 계산할 수 있으므로 개입 없이 효과를 구한다.
 
-증명의 요지. 조건 1 에서 $Z$ 는 $T$ 의 후손이 아니므로 $T$ 를 바꾸어도 $Z$ 의 분포가 그대로이고, $P(z\mid\mathrm{do}(t))=P(z)$ 다. 조건 2 에서 $Z$ 를 고정하면 $T$ 와 $Y$ 를 잇는 경로 가운데 $T$ 에서 나가는 경로만 열려 있으므로 $P(y\mid\mathrm{do}(t),z)=P(y\mid t,z)$ 다. 두 식을 $z$ 에 대해 더하면 공식이 나온다.
+증명은 두 조건을 하나씩 쓰는 데서 시작한다. 조건 1 에서 $Z$ 는 $T$ 의 후손이 아니므로 $T$ 를 바꾸어도 $Z$ 의 분포가 그대로이고, $P(z\mid\mathrm{do}(t))=P(z)$ 다. 조건 2 에서 $Z$ 를 고정하면 $T$ 와 $Y$ 를 잇는 경로 가운데 $T$ 에서 나가는 경로만 열려 있으므로 $P(y\mid\mathrm{do}(t),z)=P(y\mid t,z)$ 다. 두 식을 $z$ 에 대해 더하면 공식이 나온다.
 
 ## 충돌자로 나누면 생기는 치우침
 
@@ -91,29 +106,29 @@ graph LR
   T --> Y
 ```
 
-뒷문 경로 $T\leftarrow A\to M\leftarrow B\to Y$ 는 충돌자 $M$ 에서 빈 집합으로 이미 막혀 있으므로 빈 집합이 기준을 만족하고, 조정하지 않은 $P(y\mid t)$ 가 효과다. $\lbrace M\rbrace$ 은 이 경로를 열어 기준을 어긴다. $M$ 이 치료 앞에 측정된 변수라도 나누면 치우침이 생긴다. 이 꼴을 M 편향(M-bias)이라 한다.
+뒷문 경로 $T\leftarrow A\to M\leftarrow B\to Y$ 는 충돌자 $M$ 에서 빈 집합으로 이미 막혀 있으므로 빈 집합이 기준을 만족하고, 조정하지 않은 $P(y\mid t)$ 가 효과다. $\lbrace M\rbrace$ 은 이 경로를 열어 기준을 어긴다. $M$ 이 치료 앞에 측정한 변수라도 나누면 치우침이 생긴다. 이 꼴을 M 편향(M-bias)이라 한다.
 
 ## 역확률 가중
 
-뒷문 조정 공식은 다음과 같이도 쓰인다.
+뒷문 조정 공식은 다음 꼴로도 쓸 수 있고, 합은 $z$ 의 모든 값에 걸친다.
 
 $$
-P(y\mid\mathrm{do}(T=t))=\sum_z\frac{P(y,t,z)}{P(t\mid z)}
+P(y\mid\mathrm{do}(T=t))=\sum\frac{P(y,t,z)}{P(t\mid z)}
 $$
 
 각 관측을 그 관측이 받은 치료의 확률 $P(t\mid z)$ 의 역수로 가중해 평균 내는 것이다. 이것을 역확률 가중(inverse probability weighting)이라 한다. $T$ 가 두 값일 때 $e(z)=P(T=1\mid z)$ 를 [성향 점수](propensity-score.md)(propensity score)라 하고, $Z$ 가 뒷문 기준을 만족하면 $Z$ 대신 $e(Z)$ 하나로 나누어 조정해도 같은 값이 나온다[^2].
 
 ## 앞문 기준
 
-뒷문 경로를 막을 변수가 관측되지 않을 때도 효과를 구할 수 있는 경우가 있다. $T$ 에서 $Y$ 로 가는 모든 경로가 관측된 변수 $M$ 을 지나고, $T$ 와 $M$ 사이에 뒷문 경로가 없고, $M$ 과 $Y$ 사이의 뒷문 경로를 $T$ 가 모두 막으면 다음이 성립한다. 이것을 **앞문 기준(front-door criterion)** 이라 한다[^1].
+뒷문 경로를 막을 변수가 관측되지 않을 때도 효과를 구할 수 있는 경우가 있다. $T$ 에서 $Y$ 로 가는 모든 경로가 관측된 변수 $M$ 을 지나고, $T$ 와 $M$ 사이에 뒷문 경로가 없고, $M$ 과 $Y$ 사이의 뒷문 경로를 $T$ 가 모두 막는 조건을 **앞문 기준(front-door criterion)** 이라 한다[^1]. 이 조건이 성립하면 다음 등식이 성립하고, 바깥 합은 $m$ 의 모든 값에, 안쪽 합은 $t'$ 의 모든 값에 걸친다.
 
 $$
-P(y\mid\mathrm{do}(T=t))=\sum_mP(m\mid t)\sum_{t'}P(y\mid m,t')\thinspace P(t')
+P(y\mid\mathrm{do}(T=t))=\sum P(m\mid t)\sum P(y\mid m,t')\thinspace P(t')
 $$
 
 ## do 계산법
 
-뒷문 공식과 앞문 공식은 [do 계산법](do-calculus.md)의 세 규칙으로 유도된다. 세 규칙은 관찰 분포와 개입 분포 사이에서 조건과 개입을 지우거나 바꾸는 조건을 d 분리로 준다. 어떤 개입 분포가 관찰 분포로 정해질 때는 언제나 세 규칙으로 그 식이 유도된다[^3].
+뒷문 공식과 앞문 공식은 [do 계산법](do-calculus.md)의 세 규칙으로 유도할 수 있다. 세 규칙은 관찰 분포와 개입 분포 사이에서 조건과 개입을 지우거나 바꾸는 조건을 d 분리로 준다. 어떤 개입 분포가 관찰 분포로 정해질 때는 언제나 세 규칙으로 그 식을 유도할 수 있다[^3].
 
 # 활용
 

@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 68 / 279. 다음 문서는 69번 strong-measure-zero.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 78 / 279. 다음 문서는 79번 loeb-measure.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -76,6 +76,16 @@
 | stratified-sampling | 밑줄 이스케이프, tfrac, 범위 있는 합 여럿, 인라인 합을 말로, 다음을, 다음과 같다, 예시 값 확인 |
 | cluster-sampling | qquad 둘, tfrac 둘, 인라인 합을 말로, 다음을, 다음과 같다, 예시 값 확인 |
 | double-sampling | 과의, 자리, 다음과 같다 셋, 다음을, 인라인 합, 긴 인라인 식을 블록으로, 예시 값 확인 |
+| strong-measure-zero | 이스케이프 밑줄, 합집합 범위를 말로, 와의 제목, 각주 위치, 증명 끝 기호 |
+| galvin-mycielski-solovay | 이스케이프 밑줄, 합집합 범위를 말로, 자리, 와의, 긴 인라인 합집합, 각주 위치, 요지 |
+| systematic-sampling | 블록 합 범위를 말로, 와의, 아래첨자 이름 바꾸기, 예시 값 확인 |
+| haar-measure | 자리 둘, 인라인 frac 셋, 인라인 합, 다음을, 이스케이프 밑줄, 긴 인라인 집합, 요지 둘, 블록 뒤 조사, 수동태 |
+| arnold-cat-map | 이스케이프 밑줄, qquad 둘, 요지, 붙 둘, 과의, 다음이, 다음과 같다 둘, 긴 인라인 식 셋 |
+| backdoor-criterion | 블록 곱과 합 범위를 말로, 인라인 곱과 합, 요지, 다음과 같다 둘, 다음이 둘, 수동태 |
+| do-calculus | 이스케이프 밑줄, d 분리 표기를 말로, aligned, 요지, 닿 둘, 다음과 같다 둘, 다음이 넷, 각주 위치, 긴 인라인 식, 예시 값 확인 |
+| c-components | 이스케이프 밑줄, 블록 곱과 합 범위를 말로, 요지, 다음과 같다, 다음이, 긴 인라인 식 넷, 수동태 |
+| propensity-score | qquad, text, 다음을 둘, 블록 합 범위를 말로, 긴 인라인 식 넷, 다음과 같다, 예시 값 확인 |
+| transportability | 이스케이프 밑줄, d 분리 표기를 말로, 블록 합 범위를 말로, 요지, 다음과 같다 둘, 다음이 둘, 긴 인라인 식, 예시 값 확인 |
 
 ## 남긴 문제
 

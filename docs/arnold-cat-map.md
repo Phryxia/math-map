@@ -4,7 +4,7 @@
 
 **Arnold 고양이 사상(Arnold's cat map)** 은 정사각형 위의 점 $(x,y)$ 를 $(2x+y,\thinspace x+y)$ 의 소수 부분으로 보내는 사상이다. 정사각형에 그린 원에 이 사상을 한 번 적용하면 원이 비스듬히 길게 늘어나고, 정사각형 밖으로 나간 부분은 반대편 변으로 다시 들어온다. 몇 번 되풀이하면 원은 정사각형 전체에 가는 띠로 흩어진다.
 
-넓이가 변하지 않는데도 그림이 고르게 섞이는 이유는 이 사상의 행렬이 한 방향을 늘리고 다른 방향을 줄이는 데 있고, 그 비율은 행렬의 고윳값으로 계산된다.
+넓이가 변하지 않는데도 그림이 고르게 섞이는 이유는 이 사상의 행렬이 한 방향을 늘리고 다른 방향을 줄이는 데 있고, 그 비율은 행렬의 고윳값으로 계산한다.
 
 # 직관
 
@@ -22,7 +22,7 @@
 
 ## 원환면 위의 사상
 
-정사각형 $\lbrack 0,1)^2$ 의 마주 보는 변을 붙인 [원환면](torus.md)을 $\mathbb T^2=\mathbb R^2/\mathbb Z^2$ 로 적는다. 두 점의 좌표 차가 정수 벡터이면 같은 점이다. 행렬 $A$ 를 다음과 같이 둔다.
+정사각형 $\lbrack 0,1)^2$ 의 마주 보는 변을 이어 만든 [원환면](torus.md)을 $\mathbb T^2=\mathbb R^2/\mathbb Z^2$ 로 적는다. 두 점의 좌표 차가 정수 벡터이면 같은 점이다. 행렬 $A$ 는 다음 행렬이다.
 
 $$
 A=\begin{pmatrix}2&1\cr 1&1\end{pmatrix}
@@ -34,19 +34,22 @@ $$
 
 ## 화소 판본
 
-양의 정수 $N$ 에 대해 $T\_N(i,j)=(2i+j,\thinspace i+j)\bmod N$ 을 $\lbrace 0,\dots,N-1\rbrace^2$ 위의 사상으로 본다. $T\_N(i,j)$ 는 $T(i/N,j/N)$ 에 $N$ 을 곱한 것이므로, 분모가 $N$ 인 점들에 $T$ 를 제한한 것이다. 직관 절의 화소 그림이 $T\_7$ 이다.
+양의 정수 $N$ 에 대해 화소 $(i,j)$ 를 $(2i+j,\thinspace i+j)$ 를 $N$ 으로 나눈 나머지로 보내는 사상을 $T_N$ 이라 하고, $\lbrace 0,\dots,N-1\rbrace^2$ 위의 사상으로 본다. $T_N(i,j)$ 는 $T(i/N,j/N)$ 에 $N$ 을 곱한 것이므로, 분모가 $N$ 인 점들에 $T$ 를 제한한 것이다. 직관 절의 화소 그림이 $T_7$ 이다.
 
 # 성질
 
 ## 늘어나는 방향과 줄어드는 방향
 
-$A$ 의 [고윳값](eigenvalues.md)은 특성다항식 $\lambda^2-3\lambda+1$ 의 근이다. 황금비 $\varphi=(1+\sqrt 5)/2$ 로 적으면 다음과 같다.
+$A$ 의 [고윳값](eigenvalues.md)은 특성다항식 $\lambda^2-3\lambda+1$ 의 근이다. 황금비 $\varphi=(1+\sqrt 5)/2$ 로 적으면 두 고윳값은 다음 값이다.
 
 $$
-\lambda\_u=\frac{3+\sqrt 5}2=\varphi^2\approx 2.618,\qquad \lambda\_s=\frac{3-\sqrt 5}2=\varphi^{-2}\approx 0.382
+\begin{gathered}
+\lambda_u=\frac{3+\sqrt 5}2=\varphi^2\approx 2.618\cr
+\lambda_s=\frac{3-\sqrt 5}2=\varphi^{-2}\approx 0.382
+\end{gathered}
 $$
 
-$\lambda\_u$ 의 고유벡터는 $(\varphi,1)$ 이고 $\lambda\_s$ 의 고유벡터는 $(1,-\varphi)$ 다. $T$ 를 한 번 적용하면 첫째 방향의 길이는 $\varphi^2$ 배가 되고 둘째 방향의 길이는 $\varphi^{-2}$ 배가 된다. 직관 절의 타원은 원을 이 두 방향으로 늘이고 줄인 것이다.
+$\lambda_u$ 의 고유벡터는 $(\varphi,1)$ 이고 $\lambda_s$ 의 고유벡터는 $(1,-\varphi)$ 다. $T$ 를 한 번 적용하면 첫째 방향의 길이는 $\varphi^2$ 배가 되고 둘째 방향의 길이는 $\varphi^{-2}$ 배가 된다. 직관 절의 타원은 원을 이 두 방향으로 늘이고 줄인 것이다.
 
 두 기울기 $1/\varphi$ 와 $-\varphi$ 가 무리수이므로 원점을 지나는 두 고유방향의 직선은 원환면 위에서 닫히지 않고 $\mathbb T^2$ 에서 조밀하다. 그래서 늘어난 띠는 원환면의 어느 열린 집합과도 결국 만난다.
 
@@ -56,13 +59,17 @@ $\vert\det A\vert=1$ 이므로 $T$ 는 $\mathbb T^2$ 의 Lebesgue 측도를 보�
 
 ## 혼합
 
-$T$ 는 [혼합성](mixing.md)의 뜻에서 강혼합이다. 곧 가측집합 $E,F$ 에 대해 $\mu(E\cap T^{-n}F)\to\mu(E)\mu(F)$ 다.
+$T$ 는 [혼합성](mixing.md)의 뜻에서 강혼합이다. 곧 가측집합 $E,F$ 에 대해 $n$ 을 키우면 다음 극한이 성립한다.
 
-증명의 요지. 정수 벡터 $k$ 에 대해 $e\_k(v)=e^{2\pi i\thinspace k\cdot v}$ 로 두면 $e\_k\circ T=e\_{A^{\mathsf T}k}$ 다. $k\ne 0$ 은 줄어드는 고유방향 위에 있지 않으므로(그 방향의 기울기가 무리수다) $\Vert(A^{\mathsf T})^nk\Vert\to\infty$ 이고, 충분히 큰 $n$ 에서 $\int e\_j\cdot(e\_k\circ T^n)\thinspace d\mu=0$ 이다. 삼각다항식이 $L^2$ 에서 조밀하므로 일반 함수로 넘어간다.
+$$
+\mu(E\cap T^{-n}F)\to\mu(E)\mu(F)
+$$
+
+증명은 지수 함수로 이루어진 기저를 쓰는 데서 시작한다. 정수 벡터 $k$ 에 대해 $e_k(v)=e^{2\pi ik\cdot v}$ 로 두면 $e_k\circ T=e_{A^{\mathsf T}k}$ 다. $k\ne 0$ 은 줄어드는 고유방향 위에 있지 않으므로(그 방향의 기울기가 무리수다) $(A^{\mathsf T})^nk$ 의 길이가 한없이 커진다. 그래서 충분히 큰 $n$ 에서 $e_j$ 와 $e_k\circ T^n$ 의 곱을 적분하면 $0$ 이다. 삼각다항식이 $L^2$ 에서 조밀하므로 일반 함수로 넘어간다.
 
 ## 주기점
 
-$T^n$ 의 고정점은 정확히 $\vert\det(A^n-I)\vert$ 개다. $A^nv=v+m$ ($m$ 은 정수 벡터) 인 $v$ 를 세는 것이고, $A^n-I$ 가 가역이므로 그 개수는 정수 격자 $\mathbb Z^2$ 를 $A^n-I$ 로 보낸 격자의 지표 $\vert\det(A^n-I)\vert$ 와 같다. $\det A^n=1$ 이므로 다음이 나온다.
+$T^n$ 의 고정점은 정확히 $\vert\det(A^n-I)\vert$ 개다. $A^nv=v+m$ ($m$ 은 정수 벡터) 인 $v$ 를 세는 것이고, $A^n-I$ 가 가역이므로 그 개수는 정수 격자 $\mathbb Z^2$ 를 $A^n-I$ 로 보낸 격자의 지표 $\vert\det(A^n-I)\vert$ 와 같다. $\det A^n=1$ 이므로 다음 등식이 나온다.
 
 $$
 \vert\det(A^n-I)\vert=\mathrm{tr}(A^n)-2=\varphi^{2n}+\varphi^{-2n}-2
@@ -70,34 +77,38 @@ $$
 
 $n=1,2,3$ 에서 $1,5,16$ 이다. $T$ 의 고정점은 원점 하나다.
 
-주기점은 좌표가 모두 유리수인 점과 같다. $A^nv=v+m$ 을 $v$ 에 대해 풀면 정수 행렬의 역행렬이 곱해지므로 $v$ 의 좌표가 유리수다. 거꾸로 분모가 $N$ 인 점들은 $N^2$ 개의 유한집합이고 $T$ 가 이 집합 위의 전단사이므로 모두 주기점이다. 유리수 점은 조밀하므로 주기점은 $\mathbb T^2$ 에서 조밀하다.
+주기점은 좌표가 모두 유리수인 점과 같다. $A^nv=v+m$ 을 $v$ 에 대해 풀면 정수 행렬의 역행렬을 곱하게 되므로 $v$ 의 좌표가 유리수다. 거꾸로 분모가 $N$ 인 점들은 $N^2$ 개의 유한집합이고 $T$ 가 이 집합 위의 전단사이므로 모두 주기점이다. 유리수 점은 조밀하므로 주기점은 $\mathbb T^2$ 에서 조밀하다.
 
 ## 화소 그림의 주기
 
-[Fibonacci 수](fibonacci-numbers.md) $F\_n$ 을 써서 다음이 성립한다.
+[Fibonacci 수](fibonacci-numbers.md) $F_n$ 을 쓰면 다음 세 등식이 성립한다.
 
 $$
-Q=\begin{pmatrix}1&1\cr 1&0\end{pmatrix},\qquad Q^n=\begin{pmatrix}F\_{n+1}&F\_n\cr F\_n&F\_{n-1}\end{pmatrix},\qquad A=Q^2
+\begin{gathered}
+Q=\begin{pmatrix}1&1\cr 1&0\end{pmatrix}\cr
+Q^n=\begin{pmatrix}F_{n+1}&F_n\cr F_n&F_{n-1}\end{pmatrix}\cr
+A=Q^2
+\end{gathered}
 $$
 
-따라서 $A^n\equiv I\pmod N$ 은 $F\_{2n}\equiv 0$, $F\_{2n+1}\equiv 1\pmod N$ 과 동치이고, 이것은 [Pisano 주기](pisano-period.md) $\pi(N)$ 이 $2n$ 을 나누는 것과 동치다. $N\ge 3$ 이면 $\pi(N)$ 이 짝수이므로 $T\_N$ 의 주기는 $\pi(N)/2$ 다.
+따라서 $A^n\equiv I\pmod N$ 은 $F_{2n}\equiv 0$, $F_{2n+1}\equiv 1\pmod N$ 과 동치이고, 이것은 [Pisano 주기](pisano-period.md) $\pi(N)$ 이 $2n$ 을 나누는 것과 동치다. $N\ge 3$ 이면 $\pi(N)$ 이 짝수이므로 $T_N$ 의 주기는 $\pi(N)/2$ 다.
 
 | N | 7 | 10 | 100 | 101 |
 | --- | --- | --- | --- | --- |
 | 주기 | 8 | 30 | 150 | 25 |
 
-$\pi(7)=16$ 이고 $A^4=Q^8$ 의 성분은 $F\_9=34$, $F\_8=21$, $F\_7=13$ 이라 $7$ 로 나눈 나머지가 $-1,0,-1$ 이다. 곧 $A^4\equiv -I\pmod 7$ 이므로 $T\_7^4$ 는 화소 $(i,j)$ 를 $(-i,-j)\bmod 7$ 로 보내고, 직관 절의 $n=4$ 그림은 $180^\circ$ 돌린 모양이다. 주기는 언제나 $3N$ 이하이고, $3N$ 과 같은 것은 $N=2\cdot 5^k$ ($k\ge 1$) 일 때뿐이다[^1].
+$\pi(7)=16$ 이고 $A^4=Q^8$ 의 성분은 $F_9=34$, $F_8=21$, $F_7=13$ 이라 $7$ 로 나눈 나머지가 $-1,0,-1$ 이다. 곧 $A^4\equiv -I\pmod 7$ 이므로 $T_7^4$ 는 화소 $(i,j)$ 를 $(-i,-j)\bmod 7$ 로 보내고, 직관 절의 $n=4$ 그림은 $180^\circ$ 돌린 모양이다. 주기는 언제나 $3N$ 이하이고, $3N$ 과 같은 것은 $N=2\cdot 5^k$ ($k\ge 1$) 일 때뿐이다[^1].
 
 ## 엔트로피
 
-$T$ 의 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)는 $\log\lambda\_u=\log\varphi^2\approx 0.962$ 다. 원환면의 선형 자기동형사상의 엔트로피는 절댓값이 $1$ 보다 큰 고윳값들의 로그의 합이고, $A$ 에서는 $\lambda\_u$ 하나다.
+$T$ 의 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)는 $\log\lambda_u=\log\varphi^2\approx 0.962$ 다. 원환면의 선형 자기동형사상의 엔트로피는 절댓값이 $1$ 보다 큰 고윳값들의 로그의 합이고, $A$ 에서는 $\lambda_u$ 하나다.
 
 # 활용
 
 - 혼합하는 변환의 예. [혼합성](mixing.md) 문서에서 강혼합의 예로 쓰고, Fourier 계수가 격자 위에서 무한히 멀어지는 것으로 상관의 감쇠를 보인다.
-- 유한형 이동과의 동형. R. Adler 와 B. Weiss 는 원환면을 평행사변형 몇 개로 나눈 Markov 분할(Markov partition)로 $T$ 를 [유한형 이동](shifts-of-finite-type.md)과 측도론적으로 동형인 것으로 바꾸고, 원환면의 자기동형사상 사이에서는 엔트로피가 같은 것과 동형인 것이 동치임을 보였다[^2].
-- Anosov 미분동형사상(Anosov diffeomorphism)의 예. 모든 점에서 접공간이 늘어나는 방향과 줄어드는 방향으로 갈라지는 미분동형사상을 Anosov 미분동형사상이라 하고, $T$ 는 그 가장 간단한 예다. V. Arnold 와 A. Avez 가 에르고딕 이론 교재에서 고양이 그림에 이 사상을 적용한 그림을 실어 이 이름이 붙었다[^3].
-- 화상 뒤섞기. 화소 판본 $T\_N$ 은 그림을 알아볼 수 없게 뒤섞었다가 $\pi(N)/2$ 번 만에 되돌리므로, 화상 암호화 방식의 뒤섞는 단계로 쓰인다.
+- 유한형 이동과 동형. R. Adler 와 B. Weiss 는 원환면을 평행사변형 몇 개로 나눈 Markov 분할(Markov partition)로 $T$ 를 [유한형 이동](shifts-of-finite-type.md)과 측도론적으로 동형인 것으로 바꾸고, 원환면의 자기동형사상 사이에서는 엔트로피가 같은 것과 동형인 것이 동치임을 보였다[^2].
+- Anosov 미분동형사상(Anosov diffeomorphism)의 예. 모든 점에서 접공간이 늘어나는 방향과 줄어드는 방향으로 갈라지는 미분동형사상을 Anosov 미분동형사상이라 하고, $T$ 는 그 가장 간단한 예다. V. Arnold 와 A. Avez 가 에르고딕 이론 교재에서 고양이 그림에 이 사상을 적용한 그림을 실은 데서 이 이름이 나왔다[^3].
+- 화상 뒤섞기. 화소 판본 $T_N$ 은 그림을 알아볼 수 없게 뒤섞었다가 $\pi(N)/2$ 번 만에 되돌리므로, 화상 암호화 방식에서 뒤섞는 단계로 쓴다.
 
 [^1]: F. J. Dyson, H. Falk, "Period of a discrete cat mapping", American Mathematical Monthly 99 (1992), 603–614.
 [^2]: R. L. Adler, B. Weiss, "Entropy, a complete metric invariant for automorphisms of the torus", Proceedings of the National Academy of Sciences 57 (1967), 1573–1576.

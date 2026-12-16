@@ -6,7 +6,7 @@
 
 # 직관
 
-젊은 사람 $100$ 명 가운데 $80$ 명, 나이 든 사람 $100$ 명 가운데 $20$ 명이 운동 프로그램에 참가했다. 석 달 뒤 체중 감소의 평균은 다음과 같다.
+젊은 사람 $100$ 명 가운데 $80$ 명, 나이 든 사람 $100$ 명 가운데 $20$ 명이 운동 프로그램에 참가했다. 석 달 뒤 체중 감소의 평균을 다음 표에 적었다.
 
 | 집단 | 참가자 | 비참가자 |
 | --- | --- | --- |
@@ -17,18 +17,33 @@
 
 연령대마다 나누어 비교하면 $2$ kg 이 나온다. 그러나 나이 말고도 체중, 성별, 직업을 함께 고려하면 칸이 너무 잘게 나뉘어 칸마다 사람이 몇 명 남지 않는다. 칸을 나눈 목적은 참가 여부가 특성에 따라 치우친 것을 없애는 데 있었으니, 특성 대신 참가 확률로 나눈다. 젊은 사람의 참가 확률은 $0.8$, 나이 든 사람은 $0.2$ 다.
 
-참가 확률이 $0.8$ 인 젊은 참가자 한 명은 같은 처지의 $1/0.8=1.25$ 명을 대신하고, 확률이 $0.2$ 인 나이 든 참가자는 $5$ 명을 대신한다. 참가자의 감소량을 이 수로 가중해 $200$ 명으로 나누면 $(80\cdot 1.25\cdot 5+20\cdot 5\cdot 2)/200=3.5$ kg 이고, 전원이 참가했을 때의 평균 $(5+2)/2$ 와 같다. 비참가자는 $1/(1-0.8)=5$ 와 $1/(1-0.2)=1.25$ 로 가중해 $(20\cdot 5\cdot 3+80\cdot 1.25\cdot 0)/200=1.5$ kg 을 얻고, 효과는 $3.5-1.5=2$ kg 이다.
+참가 확률이 $0.8$ 인 젊은 참가자 한 명은 같은 처지의 $1/0.8=1.25$ 명을 대신하고, 확률이 $0.2$ 인 나이 든 참가자는 $5$ 명을 대신한다. 참가자의 감소량을 이 수로 가중해 $200$ 명으로 나누면 다음 값이 나온다.
+
+$$
+\frac{80\cdot 1.25\cdot 5+20\cdot 5\cdot 2}{200}=3.5
+$$
+
+이 $3.5$ kg 은 전원이 참가했을 때의 평균 $(5+2)/2$ 와 같다. 비참가자는 $1/(1-0.8)=5$ 와 $1/(1-0.2)=1.25$ 로 가중해 다음 값을 얻는다.
+
+$$
+\frac{20\cdot 5\cdot 3+80\cdot 1.25\cdot 0}{200}=1.5
+$$
+
+효과는 $3.5-1.5=2$ kg 이다.
 
 # 정의
 
 ## 잠재 결과와 무시가능성
 
-치료 여부 $T\in\lbrace 0,1\rbrace$, 치료 전의 특성 $Z$, 치료가 $t$ 일 때의 결과 $Y(t)$ 를 둔다. $Y(t)$ 를 [국소 평균 처리 효과](local-average-treatment-effect.md) 문서와 같이 잠재 결과라 하고, 관측되는 결과는 $Y=Y(T)$ 다. 평균 처리 효과(average treatment effect)는 $\tau=\mathbb E\lbrack Y(1)-Y(0)\rbrack$ 이다. 직관 절에서 $Z$ 는 연령대이고 $\tau=2$ 다.
+치료 여부 $T\in\lbrace 0,1\rbrace$, 치료 전의 특성 $Z$, 치료가 $t$ 일 때의 결과 $Y(t)$ 를 둔다. $Y(t)$ 를 [국소 평균 처리 효과](local-average-treatment-effect.md) 문서와 같이 잠재 결과라 하고, 관측하는 결과는 $Y=Y(T)$ 다. 평균 처리 효과(average treatment effect) $\tau$ 는 $Y(1)-Y(0)$ 의 기댓값이다. 직관 절에서 $Z$ 는 연령대이고 $\tau=2$ 다.
 
 다음 두 조건을 합쳐 **강한 무시가능성(strong ignorability)** 이라 한다.
 
 $$
-\bigl(Y(0),Y(1)\bigr)\perp T\mid Z,\qquad 0\lt P(T=1\mid Z)\lt 1
+\begin{gathered}
+\bigl(Y(0),Y(1)\bigr)\perp T\mid Z\cr
+0\lt P(T=1\mid Z)\lt 1
+\end{gathered}
 $$
 
 첫 조건은 특성이 같은 사람 사이에서는 치료 여부가 잠재 결과와 독립이라는 것이고, [뒷문 기준](backdoor-criterion.md)을 만족하는 $Z$ 가 이 조건을 준다. 둘째 조건을 **겹침(overlap)** 이라 한다. 직관 절에서는 연령대 안에서 참가가 체중 감소와 무관하다고 놓았고, 두 연령대 모두 참가자와 비참가자가 있다.
@@ -41,14 +56,14 @@ $$
 e(z)=P(T=1\mid Z=z)
 $$
 
-직관 절에서 $e(\text{젊음})=0.8$, $e(\text{나이 듦})=0.2$ 다. 특성의 함수 $b(Z)$ 가 $Z\perp T\mid b(Z)$ 를 만족하면 $b$ 를 **균형 점수(balancing score)** 라 한다. $Z$ 자신은 가장 세밀한 균형 점수이다.
+직관 절에서 젊은 사람의 성향 점수는 $0.8$, 나이 든 사람은 $0.2$ 다. 특성의 함수 $b(Z)$ 가 $Z\perp T\mid b(Z)$ 를 만족하면 $b$ 를 **균형 점수(balancing score)** 라 한다. $Z$ 자신은 가장 세밀한 균형 점수이다.
 
 ## 역확률 가중 추정량
 
-자료 $(Z_i,T_i,Y_i)$ $(i=1,\dots,n)$ 에 대해 다음을 **역확률 가중 추정량(inverse probability weighting estimator)** 이라 한다.
+자료 $(Z_i,T_i,Y_i)$ $(i=1,\dots,n)$ 에 대해 다음 값을 **역확률 가중 추정량(inverse probability weighting estimator)** 이라 하고, 합은 $i=1$ 부터 $n$ 까지 걸친다.
 
 $$
-\hat\tau_{\mathrm{IPW}}=\frac1n\sum_{i=1}^n\Bigl(\frac{T_iY_i}{e(Z_i)}-\frac{(1-T_i)Y_i}{1-e(Z_i)}\Bigr)
+\hat\tau_{\mathrm{IPW}}=\frac1n\sum\Bigl(\frac{T_iY_i}{e(Z_i)}-\frac{(1-T_i)Y_i}{1-e(Z_i)}\Bigr)
 $$
 
 직관 절의 $3.5-1.5$ 가 이 식의 값이다. $e$ 를 모르면 [로지스틱 회귀](logistic-regression.md)처럼 $T$ 를 $Z$ 로 예측하는 모형으로 추정한 $\hat e$ 를 넣는다.
@@ -57,7 +72,7 @@ $$
 
 ## 균형 성질
 
-성향 점수는 균형 점수이고, 모든 균형 점수 $b$ 에 대해 $e(Z)$ 는 $b(Z)$ 의 함수다[^1]. 첫 주장은 다음 계산에서 나온다.
+성향 점수는 균형 점수이고, 모든 균형 점수 $b$ 에 대해 $e(Z)$ 는 $b(Z)$ 의 함수다[^1]. 첫 주장은 다음 등식에서 나온다.
 
 $$
 P\bigl(T=1\mid Z,e(Z)\bigr)=e(Z)=P\bigl(T=1\mid e(Z)\bigr)
@@ -67,7 +82,7 @@ $$
 
 ## Rosenbaum–Rubin 정리
 
-$Z$ 에 대해 강한 무시가능성이 성립하면 $e(Z)$ 에 대해서도 성립한다[^1].
+$Z$ 에 대해 강한 무시가능성이 성립하면 $e(Z)$ 에 대해서도 다음 조건부 독립이 성립한다[^1].
 
 $$
 \bigl(Y(0),Y(1)\bigr)\perp T\mid e(Z)
@@ -77,7 +92,7 @@ $P(T=1\mid Y(0),Y(1),e(Z))$ 를 $Z$ 에 대해 한 번 더 조건부로 쓰면 �
 
 ## 역확률 가중의 불편성
 
-강한 무시가능성 아래에서 $\mathbb E\lbrack TY/e(Z)\rbrack=\mathbb E\lbrack Y(1)\rbrack$ 이다. $TY=TY(1)$ 이고 $Z$ 가 주어지면 $T$ 와 $Y(1)$ 이 독립이므로 다음이 성립한다.
+강한 무시가능성 아래에서 $TY/e(Z)$ 의 기댓값은 $Y(1)$ 의 기댓값과 같다. $TY=TY(1)$ 이고 $Z$ 가 주어지면 $T$ 와 $Y(1)$ 이 독립이므로 다음 등식이 성립한다.
 
 $$
 \mathbb E\Bigl\lbrack\frac{TY(1)}{e(Z)}\Bigm\vert Z\Bigr\rbrack=\frac{e(Z)\thinspace\mathbb E\lbrack Y(1)\mid Z\rbrack}{e(Z)}=\mathbb E\lbrack Y(1)\mid Z\rbrack
@@ -91,10 +106,10 @@ $e(Z)$ 가 $0$ 이나 $1$ 에 가까운 사람이 있으면 가중치 $1/e$ 나 
 
 ## 이중 강건 추정
 
-결과의 회귀 $\mu_t(z)=\mathbb E\lbrack Y\mid T=t,Z=z\rbrack$ 의 추정값 $\hat\mu_t$ 를 함께 쓴 다음 추정량을 증강 역확률 가중 추정량(augmented inverse probability weighting estimator)이라 한다.
+결과의 회귀 $\mu_t(z)$ 는 $T=t$, $Z=z$ 일 때 $Y$ 의 조건부 기댓값이다. 그 추정값 $\hat\mu_t$ 를 함께 쓴 다음 추정량을 증강 역확률 가중 추정량(augmented inverse probability weighting estimator)이라 하고, 합은 $i=1$ 부터 $n$ 까지 걸친다.
 
 $$
-\hat\tau=\frac1n\sum_{i=1}^n\Bigl(\hat\mu_1(Z_i)-\hat\mu_0(Z_i)+\frac{T_i\bigl(Y_i-\hat\mu_1(Z_i)\bigr)}{\hat e(Z_i)}-\frac{(1-T_i)\bigl(Y_i-\hat\mu_0(Z_i)\bigr)}{1-\hat e(Z_i)}\Bigr)
+\hat\tau=\frac1n\sum\Bigl(\hat\mu_1(Z_i)-\hat\mu_0(Z_i)+\frac{T_i\bigl(Y_i-\hat\mu_1(Z_i)\bigr)}{\hat e(Z_i)}-\frac{(1-T_i)\bigl(Y_i-\hat\mu_0(Z_i)\bigr)}{1-\hat e(Z_i)}\Bigr)
 $$
 
 $\hat e$ 와 $\hat\mu_t$ 가운데 하나만 맞아도 일치추정량이다[^3]. 이 성질을 이중 강건성(double robustness)이라 한다.

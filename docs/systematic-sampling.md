@@ -28,10 +28,10 @@ $$
 
 ## 계통 추정량
 
-각 개체의 포함확률은 $1/k$ 이므로 [Horvitz–Thompson 추정량](horvitz-thompson-estimator.md)은 다음과 같다.
+각 개체의 포함확률은 $1/k$ 이므로 [Horvitz–Thompson 추정량](horvitz-thompson-estimator.md)은 다음 값이다. 합은 $S_r$ 에 든 개체 $i$ 에 걸친다.
 
 $$
-\hat t_{\mathrm{sy}}=k\sum_{i\in S_r}y_i
+\hat t_{\mathrm{sy}}=k\sum y_i
 $$
 
 첫 예에서 $r=2$ 이면 네 집의 가구원 합 $26$ 에 $3$ 을 곱해 $\hat t_{\mathrm{sy}}=78$ 이다. 서로 다른 두 개체가 함께 뽑힐 확률은 같은 $S_r$ 에 들면 $1/k$, 아니면 $0$ 이다.
@@ -40,19 +40,19 @@ $$
 
 ## 집락 표집으로 보기
 
-$k$ 개의 표본 $S_1,\dots,S_k$ 는 $U$ 를 겹치지 않게 나누므로, 계통 표집은 크기 $n$ 인 집락 $k$ 개 가운데 하나를 뽑는 [집락 표집](cluster-sampling.md)이다. 집락 합계 $t_r=\sum_{i\in S_r}y_i$ 의 분산을 $S_t^2$ 라 하면 집락 표집의 분산 식에 $M=k$, $m=1$ 을 넣어 다음이 나온다.
+$k$ 개의 표본 $S_1,\dots,S_k$ 는 $U$ 를 겹치지 않게 나누므로, 계통 표집은 크기 $n$ 인 집락 $k$ 개 가운데 하나를 뽑는 [집락 표집](cluster-sampling.md)이다. $S_r$ 에 든 $y_i$ 를 모두 더한 집락 합계를 $t_r$ 이라 하고 그 분산을 $S_t^2$ 라 하면, 집락 표집의 분산 식에 $M=k$, $m=1$ 을 넣어 다음 식이 나온다.
 
 $$
 \mathrm{Var}(\hat t_{\mathrm{sy}})=k(k-1)S_t^2
 $$
 
-첫 예에서 $t_r$ 은 $22$, $26$, $30$ 이고 $S_t^2=16$ 이므로 분산은 $96$ 이다. 같은 수의 개체를 단순무작위로 뽑을 때와의 비는 집락 표집의 설계 효과 식에 집락 크기 $L=n$ 을 넣은 다음 값이다. $\rho\_{\mathrm{sy}}$ 는 같은 계통 표본 안의 급내 상관이다.
+첫 예에서 $t_r$ 은 $22$, $26$, $30$ 이고 $S_t^2=16$ 이므로 분산은 $96$ 이다. 같은 수의 개체를 단순무작위로 뽑을 때의 분산으로 이 값을 나눈 비는, 집락 표집의 설계 효과 식에 집락 크기 $L=n$ 을 넣은 다음 값이다. $\rho_{\mathrm{sy}}$ 는 같은 계통 표본 안의 급내 상관이다.
 
 $$
-\mathrm{deff}=\frac{N-1}{n(k-1)}\bigl(1+(n-1)\rho\_{\mathrm{sy}}\bigr)
+\mathrm{deff}=\frac{N-1}{n(k-1)}\bigl(1+(n-1)\rho_{\mathrm{sy}}\bigr)
 $$
 
-첫 예는 $\rho\_{\mathrm{sy}}=-37/143$ 이고 설계 효과는 $96/312\approx 0.31$ 이다. 같은 표본 안의 값이 서로 다를수록, 곧 $\rho\_{\mathrm{sy}}$ 가 음수일수록 계통 표집이 단순무작위표집보다 정밀하다.
+첫 예는 $\rho_{\mathrm{sy}}=-37/143$ 이고 설계 효과는 $96/312\approx 0.31$ 이다. 같은 표본 안의 값이 서로 다를수록, 곧 $\rho_{\mathrm{sy}}$ 가 음수일수록 계통 표집이 단순무작위표집보다 정밀하다.
 
 ## 분산 추정의 불가능성
 
@@ -64,10 +64,10 @@ $$
 
 ## 자기상관이 있는 모집단
 
-$y_i$ 가 평균과 분산이 일정하고 공분산이 거리 $d$ 에만 의존하는 확률과정의 값이며, 그 상관 $\rho_d$ 가 $d$ 에 대해 감소하고 아래로 볼록하면 기대 분산 사이에 다음 순서가 성립한다[^2].
+$y_i$ 가 평균과 분산이 일정하고 공분산이 거리 $d$ 에만 의존하는 확률과정의 값이며, 그 상관 $\rho_d$ 가 $d$ 에 대해 감소하고 아래로 볼록하다고 하자. 계통 표집, 층화 표집, 단순무작위표집의 분산을 차례로 $V_{\mathrm{sy}}$, $V_{\mathrm{st}}$, $V_{\mathrm{srs}}$ 로 쓰면 기대 분산 사이에 다음 순서가 성립한다[^2].
 
 $$
-\mathbb E\thinspace\mathrm{Var}\_{\mathrm{sy}}\le\mathbb E\thinspace\mathrm{Var}\_{\mathrm{st}}\le\mathbb E\thinspace\mathrm{Var}\_{\mathrm{srs}}
+\mathbb E\thinspace V_{\mathrm{sy}}\le\mathbb E\thinspace V_{\mathrm{st}}\le\mathbb E\thinspace V_{\mathrm{srs}}
 $$
 
 가운데는 이웃한 $k$ 개를 한 층으로 묶어 층마다 하나씩 뽑는 층화 표집이다. 가까운 개체끼리 닮은 모집단에서는 표본을 고르게 펼치는 것이 유리하고, 계통 표집이 가장 고르게 펼친다. 주기가 있는 모집단은 상관이 감소하지 않으므로 이 정리의 가정에서 빠진다.
