@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 88 / 279. 다음 문서는 89번 competing-risks.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 98 / 279. 다음 문서는 99번 approximate-derivative.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -96,6 +96,16 @@
 | uniform-integrability | 이스케이프 밑줄, qquad 블록을 gathered 로, text 를 말로, 블록 뒤 조사, 다음을, 요지 둘, 에서의 셋, 과의, 목록 안 블록을 문단으로, 인라인 frac, 대괄호, 인용 마침표 |
 | nelson-aalen-estimator | qquad 둘을 gathered 로, 블록 합과 곱 범위를 말로, 다음과 같다, 다음을, 다음이 둘, 자리, 긴 인라인 식, tfrac, 피동, 예시 값 확인 |
 | kaplan-meier-estimator | 블록 곱과 합 범위를 말로, 인라인 곱을 블록으로, 다음이 셋, 다음과 같다 둘, Greenwood 값 확인 |
+| competing-risks | 다음과 같다, tfrac, qquad 를 gathered 로, 긴 인라인 식을 블록과 말로, 블록 합 범위를 말로, 자리, 피동, 예시 값 확인 |
+| universal-portfolio | 인라인 분수, 블록 곱 범위를 말로, 긴 인라인 식을 블록으로, square 기호 삭제, 증명의 요지, 각주 위치, 예시 값 확인 |
+| furstenberg-multiple-recurrence | 블록 합 범위를 말로, 긴 교집합과 합집합을 말로, tfrac, 증명의 요지, 자리, 피동 |
+| glivenko-cantelli | 한 줄 블록을 여러 줄로, 블록 소개, 밑줄 이스케이프, 에서의, 붙인, 자리, DKW 문장 정리, 피동, 예시 값 확인 |
+| channel-coding | 자리 넷, 긴 인라인 식을 블록으로, 블록 곱 범위를 말로, qquad 를 gathered 로, text 와 tfrac, 다음과 같다, 다음이, 피동, 반복 부호 값 확인 |
+| golay-codes | 밑줄 이스케이프, 닿는, 자리 다섯, 붙인 셋, 다음과 같다, 긴 인라인 식을 블록으로, 증명의 요지, 피동, 다항식과 위수 확인 |
+| bounded-variation | tfrac, 블록 합 범위를 말로, text 블록을 기호로, 증명의 요지 둘, 다음이 셋, 에서의 둘, 긴 인라인 적분을 블록으로, 피동 |
+| analytic-signal | 인라인 frac, tfrac, aligned 를 gathered 로, 다음과 같다, 다음이, 닿는 자리, 밑줄 이스케이프, 증명의 요지, 다음 식으로 정해지는 |
+| discrete-cosine-transform | 블록 합 범위와 qquad 를 말로, 블록 소개, 인라인 frac 을 블록으로, 이어 붙인, 자리, 밑줄 이스케이프, 증명의 요지, DCT 값과 거울 등식 확인 |
+| lebesgue-differentiation | 밑줄 이스케이프, 블록 뒤 이므로, 다음이 넷, 블록 합과 합집합 범위를 말로, 증명의 요지 둘, 에서의, 피동 |
 
 ## 남긴 문제
 

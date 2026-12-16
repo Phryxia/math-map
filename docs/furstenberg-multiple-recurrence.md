@@ -2,7 +2,7 @@
 
 # 개요
 
-**Furstenberg 다중 되돌이 정리(Furstenberg multiple recurrence theorem)** 는 넓이를 지키며 점들을 옮기는 변환을 되풀이할 때, 넓이가 양수인 집합에서 출발해 같은 간격으로 여러 번 그 집합에 다시 들어오는 점이 있다는 정리다. 원을 각 $\alpha$ 만큼 돌리는 변환에서 호 $E$ 를 잡으면, 어떤 $n\ge 1$ 에 대해 $x$, $x+n\alpha$, $x+2n\alpha$ 가 모두 $E$ 에 드는 점 $x$ 가 있다. 이 정리를 정수 집합으로 옮기면, 밀도가 양수인 정수 집합이 임의로 긴 등차수열을 포함한다는 [Szemerédi 정리](szemeredi-theorem.md)가 증명된다.
+**Furstenberg 다중 되돌이 정리(Furstenberg multiple recurrence theorem)** 는 넓이를 지키며 점들을 옮기는 변환을 되풀이할 때, 넓이가 양수인 집합에서 출발해 같은 간격으로 여러 번 그 집합에 다시 들어오는 점이 있다는 정리다. 원을 각 $\alpha$ 만큼 돌리는 변환에서 호 $E$ 를 잡으면, 어떤 $n\ge 1$ 에 대해 $x$, $x+n\alpha$, $x+2n\alpha$ 가 모두 $E$ 에 드는 점 $x$ 가 있다. 이 정리를 정수 집합으로 옮기면, 밀도가 양수인 정수 집합이 임의로 긴 등차수열을 포함한다는 [Szemerédi 정리](szemeredi-theorem.md)를 증명할 수 있다.
 
 # 직관
 
@@ -16,43 +16,43 @@
 
 $(X,\mathcal B,\mu)$ 가 확률공간이고 $T:X\to X$ 가 [에르고딕 정리](ergodic-theorem.md)의 측도보존변환일 때 네 쌍 $(X,\mathcal B,\mu,T)$ 를 **측도보존계(measure-preserving system)** 라 한다. 원을 $\lbrack 0,1)$ 로 보고 $Tx=x+\alpha\bmod 1$ 로 두면 Lebesgue 측도와 함께 측도보존계다.
 
-$T$ 가 **다중 되돌이(multiple recurrence)** 를 만족한다는 것은 모든 $k\ge 1$ 과 $\mu(E)\gt 0$ 인 모든 $E\in\mathcal B$ 에서
+$T$ 가 **다중 되돌이(multiple recurrence)** 를 만족한다는 것은 모든 $k\ge 1$ 과 $\mu(E)\gt 0$ 인 모든 $E\in\mathcal B$ 가 다음 부등식을 만족한다는 뜻이다. 합은 $n=1$ 부터 $N$ 까지 걸친다.
 
 $$
-\liminf_{N\to\infty}\frac1N\sum_{n=1}^{N}\mu\big(E\cap T^{-n}E\cap\cdots\cap T^{-kn}E\big)\gt 0
+\liminf_{N\to\infty}\frac1N\sum\mu\big(E\cap T^{-n}E\cap\cdots\cap T^{-kn}E\big)\gt 0
 $$
 
-이라는 뜻이다. $\alpha=0$ 이면 $T$ 가 항등사상이라 모든 항이 $\mu(E)$ 이고 평균도 $\mu(E)\gt 0$ 이다. Furstenberg 다중 되돌이 정리는 모든 측도보존계가 다중 되돌이를 만족한다는 진술이고, 각 $k$ 에서 $\mu(E\cap T^{-n}E\cap\cdots\cap T^{-kn}E)\gt 0$ 인 $n\ge 1$ 의 존재보다 강하다.
+$\alpha=0$ 이면 $T$ 가 항등사상이라 모든 항이 $\mu(E)$ 이고 평균도 $\mu(E)\gt 0$ 이다. Furstenberg 다중 되돌이 정리는 모든 측도보존계가 다중 되돌이를 만족한다는 진술이다. 이 진술은 각 $k$ 에서 위 교집합의 측도가 양수인 $n\ge 1$ 이 존재한다는 것보다 강하다.
 
-양의 정수의 부분집합 $A$ 의 **상밀도(upper density)** 는 다음이다.
+양의 정수의 부분집합 $A$ 의 **상밀도(upper density)** 는 다음 상극한이다.
 
 $$
 \overline d(A)=\limsup_{N\to\infty}\frac{\lvert A\cap\lbrace 1,\dots,N\rbrace\rvert}{N}
 $$
 
-짝수 전체의 상밀도는 $\tfrac12$ 이고, 제곱수 전체의 상밀도는 $\sqrt N/N\to 0$ 이므로 $0$ 이다.
+짝수 전체의 상밀도는 $1/2$ 이고, 제곱수 전체의 상밀도는 $\sqrt N/N\to 0$ 이므로 $0$ 이다.
 
 # 성질
 
 ## Poincaré 되돌이 정리
 
-$k=1$ 인 경우가 **Poincaré 되돌이 정리(Poincaré recurrence theorem)** 다[^2]. 직관 절의 비둘기집 논증이 증명이고, 더 강하게 $E$ 의 거의 모든 점 $x$ 가 무한히 많은 $n$ 에서 $T^nx\in E$ 를 만족한다. 되돌아오지 않는 점의 집합 $F=E\setminus\bigcup_{n\ge 1}T^{-n}E$ 는 $F,T^{-1}F,T^{-2}F,\dots$ 가 서로 겹치지 않으므로 측도가 $0$ 이다.
+$k=1$ 인 경우가 **Poincaré 되돌이 정리(Poincaré recurrence theorem)** 다[^2]. 직관 절의 비둘기집 논증이 증명이고, 더 강하게 $E$ 의 거의 모든 점 $x$ 가 무한히 많은 $n$ 에서 $T^nx\in E$ 를 만족한다. 되돌아오지 않는 점의 집합, 곧 $E$ 에서 모든 $n\ge 1$ 의 $T^{-n}E$ 를 뺀 집합 $F$ 는 $F,T^{-1}F,T^{-2}F,\dots$ 가 서로 겹치지 않으므로 측도가 $0$ 이다.
 
 ## 대응 원리
 
-Furstenberg 대응 원리(Furstenberg correspondence principle)에 따르면 $\overline d(A)\gt 0$ 일 때 측도보존계 $(X,\mathcal B,\mu,T)$ 와 $\mu(E)=\overline d(A)$ 인 $E$ 가 존재해, 모든 $n_1,\dots,n_k$ 에서 다음이 성립한다.
+Furstenberg 대응 원리(Furstenberg correspondence principle)에 따르면 $\overline d(A)\gt 0$ 일 때 측도보존계 $(X,\mathcal B,\mu,T)$ 와 $\mu(E)=\overline d(A)$ 인 $E$ 가 존재해, 모든 $n_1,\dots,n_k$ 에서 다음 부등식이 성립한다.
 
 $$
 \overline d\big(A\cap(A-n_1)\cap\cdots\cap(A-n_k)\big)\ge\mu\big(E\cap T^{-n_1}E\cap\cdots\cap T^{-n_k}E\big)
 $$
 
-증명의 요지. $X=\lbrace 0,1\rbrace^{\mathbb Z}$ 에 자리를 하나씩 미는 사상 $T$ 를 두고, $A$ 의 지시열 $x$ 를 잡는다. 상밀도를 주는 수열 $N_i$ 를 따라 점측도의 평균 $\frac1{N_i}\sum_{m=1}^{N_i}\delta_{T^mx}$ 를 만들고 [약수렴](weak-convergence.md)하는 부분수열의 극한을 $\mu$ 로 둔다. $\mu$ 는 $T$ 불변이고, $E=\lbrace\omega:\omega_0=1\rbrace$ 로 두면 $E\cap T^{-n_1}E\cap\cdots$ 가 유한 개 좌표로 정해지는 열린닫힌 집합이므로 측도가 밀도의 극한과 같아진다.
+증명은 $X=\lbrace 0,1\rbrace^{\mathbb Z}$ 에 좌표를 하나씩 미는 사상 $T$ 를 두고, $A$ 의 지시열 $x$ 를 잡는 데서 시작한다. 상밀도를 주는 수열 $N_i$ 를 따라 점측도 $\delta_{T^mx}$ 를 $m=1$ 부터 $N_i$ 까지 평균한 측도를 만들고, [약수렴](weak-convergence.md)하는 부분수열의 극한을 $\mu$ 로 둔다. $\mu$ 는 $T$ 불변이다. $\omega_0=1$ 인 점 $\omega$ 의 집합을 $E$ 로 두면 $E\cap T^{-n_1}E\cap\cdots$ 가 유한 개 좌표로 정해지는 열린닫힌 집합이므로 측도가 밀도의 극한과 같아진다.
 
-이 원리에 다중 되돌이 정리를 $n_j=jn$ 으로 적용하면 $A\cap(A-n)\cap\cdots\cap(A-kn)$ 이 공집합이 아니므로 $A$ 가 길이 $k+1$ 인 등차수열을 포함한다. 이것이 Szemerédi 정리다. H. Furstenberg 가 1977 년에 이 방법으로 Szemerédi 정리의 두 번째 증명을 얻었다[^1].
+이 원리에 다중 되돌이 정리를 $n_j=jn$ 으로 적용하면 $A$, $A-n$, …, $A-kn$ 의 교집합이 공집합이 아니므로 $A$ 가 길이 $k+1$ 인 등차수열을 포함한다. 이것이 Szemerédi 정리다. H. Furstenberg 가 1977 년에 이 방법으로 Szemerédi 정리의 두 번째 증명을 얻었다[^1].
 
 ## 증명의 구조
 
-양극단의 두 계에서는 직접 증명된다.
+양극단의 두 계에서는 직접 증명할 수 있다.
 
 - 약혼합계. [혼합성](mixing.md)의 약혼합을 만족하면 다중 평균이 $\mu(E)^{k+1}$ 로 수렴한다. $\mu(E)^{k+1}\gt 0$ 이므로 성립한다.
 - 콤팩트계. [무리수](irrational-numbers.md) 회전처럼 $T^n$ 이 항등사상에 가까운 $n$ 이 양의 밀도로 있으면, 그런 $n$ 에서 $T^{-jn}E$ 가 모두 $E$ 에 가까우므로 교집합의 측도가 $\mu(E)$ 에 가깝다.
@@ -61,22 +61,22 @@ $$
 
 ## 다중 평균의 수렴
 
-다중 되돌이의 정의에는 평균의 $\liminf$ 가 양수라는 조건만 있다. B. Host 와 B. Kra 는 $L^2$ 에서
+다중 되돌이의 정의에는 평균의 $\liminf$ 가 양수라는 조건만 있다. B. Host 와 B. Kra 는 다음 평균이 $L^2$ 에서 수렴함을 증명했다[^4]. 합은 $n=1$ 부터 $N$ 까지 걸친다.
 
 $$
-\frac1N\sum_{n=1}^{N}f_1(T^nx)f_2(T^{2n}x)\cdots f_k(T^{kn}x)
+\frac1N\sum f_1(T^nx)f_2(T^{2n}x)\cdots f_k(T^{kn}x)
 $$
 
-가 수렴함을 증명했다[^4]. 극한을 정하는 인자는 멱영다양체(nilmanifold) 위의 회전이고, 이 인자를 재는 Host–Kra 반노름(Host–Kra seminorm)은 [Gowers 균등 노름](gowers-norms.md)의 측도보존계 판본이다.
+극한을 정하는 인자는 멱영다양체(nilmanifold) 위의 회전이고, 이 인자를 재는 Host–Kra 반노름(Host–Kra seminorm)은 [Gowers 균등 노름](gowers-norms.md)의 측도보존계 판본이다.
 
 ## 일반화
 
-- 서로 가환인 변환 $T_1,\dots,T_k$ 에서 $\mu(E\cap T_1^{-n}E\cap\cdots\cap T_k^{-n}E)\gt 0$ 인 $n$ 이 존재한다(Furstenberg–Katznelson)[^5]. 대응 원리로 옮기면 $\mathbb Z^d$ 의 양의 상밀도 집합이 모든 유한 모양의 닮은꼴을 포함한다는 [다차원 Szemerédi 정리](multidimensional-szemeredi-theorem.md)가 된다.
-- 정수 계수이고 상수항이 $0$ 인 다항식 $p_1,\dots,p_k$ 에서 $\mu(E\cap T^{-p_1(n)}E\cap\cdots\cap T^{-p_k(n)}E)\gt 0$ 인 $n$ 이 존재한다(Bergelson–Leibman)[^6].
+- 서로 가환인 변환 $T_1,\dots,T_k$ 에서 $E$, $T_1^{-n}E$, …, $T_k^{-n}E$ 의 교집합의 측도가 양수인 $n$ 이 존재한다(Furstenberg–Katznelson)[^5]. 대응 원리로 옮기면 $\mathbb Z^d$ 의 양의 상밀도 집합이 모든 유한 모양의 닮은꼴을 포함한다는 [다차원 Szemerédi 정리](multidimensional-szemeredi-theorem.md)가 된다.
+- 정수 계수이고 상수항이 $0$ 인 다항식 $p_1,\dots,p_k$ 에서 $E$, $T^{-p_1(n)}E$, …, $T^{-p_k(n)}E$ 의 교집합의 측도가 양수인 $n$ 이 존재한다(Bergelson–Leibman)[^6].
 
 # 활용
 
-- Szemerédi 정리. 대응 원리와 이 정리로 증명된다.
+- Szemerédi 정리. 대응 원리와 이 정리로 증명할 수 있다.
 - [van der Waerden 정리](van-der-waerden-theorem.md)의 다항식 판본. Bergelson–Leibman 의 다항식 다중 되돌이에 대응 원리를 적용하면 유한 색칠의 한 색에 $a,a+p_1(n),\dots,a+p_k(n)$ 꼴이 나온다.
 - [Hales–Jewett 정리](hales-jewett-theorem.md)의 밀도판. Furstenberg 와 Katznelson 은 같은 방법을 확장해 밀도 Hales–Jewett 정리를 증명했다[^7].
 
