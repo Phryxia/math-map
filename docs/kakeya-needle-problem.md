@@ -18,7 +18,7 @@
 
 ## 바늘 영역
 
-평면의 집합 $E$ 가 다음 조건을 만족하면 **Kakeya 바늘 집합(Kakeya needle set)** 이라 한다. 길이 $1$ 인 선분을 $E$ 안에서 연속적으로 움직여, 처음 위치와 같은 직선 위에 있으면서 방향이 반대인 위치로 옮길 수 있다. 지름 $1$ 인 원판과 직관 절의 삼첨점 영역이 그 예다. 1917 년 S. Kakeya 가 이런 집합의 넓이의 하한을 물었다.[^1]
+평면의 집합 $E$ 가 다음 조건을 만족하면 **Kakeya 바늘 집합(Kakeya needle set)** 이라 한다. 길이 $1$ 인 선분을 $E$ 안에서 연속적으로 움직여, 처음 위치와 같은 직선 위에 있으면서 방향이 반대인 위치로 옮길 수 있다. 지름 $1$ 인 원판과 직관 절의 삼첨점 영역이 그 예다. 1917 년 S. Kakeya 가 이런 집합의 넓이의 하한을 물었다[^1].
 
 ## Besicovitch 집합
 
@@ -28,25 +28,25 @@ $\mathbb R^n$ 의 집합이 모든 방향의 길이 $1$ 인 선분을 하나 이
 
 ## 넓이가 0 인 Besicovitch 집합
 
-정리(Besicovitch). 평면에 Lebesgue 측도가 $0$ 인 Besicovitch 집합이 있다.[^2]
+정리(Besicovitch). 평면에 Lebesgue 측도가 $0$ 인 Besicovitch 집합이 있다[^2].
 
-증명의 요지. 밑변이 수평인 삼각형을 밑변에서 $2^k$ 개의 가는 삼각형으로 자른다. 이웃한 삼각형끼리 수평으로 밀어 겹치게 하면 모든 조각의 꼭짓점 쪽이 겹쳐 전체 넓이가 줄지만, 조각들이 포함하는 선분의 방향은 그대로다. 이 이동을 되풀이해 만든 모양을 Perron 나무(Perron tree)라 하고, $k$ 를 키우면 넓이가 $0$ 으로 간다. 극한을 잡으면 측도 $0$ 의 집합이 나온다.
+증명은 밑변이 수평인 삼각형을 밑변에서 $2^k$ 개의 가는 삼각형으로 자르는 데서 시작한다. 이웃한 삼각형끼리 수평으로 밀어 겹치게 하면 모든 조각의 꼭짓점 쪽이 겹쳐 전체 넓이가 줄지만, 조각들이 포함하는 선분의 방향은 그대로다. 이 이동을 되풀이해 만든 모양을 Perron 나무(Perron tree)라 하고, $k$ 를 키우면 넓이가 $0$ 으로 간다. 극한을 잡으면 측도 $0$ 의 집합이 나온다.
 
 ## 넓이가 작은 바늘 집합
 
-정리(Besicovitch). 임의의 $\varepsilon\gt 0$ 에 대해 넓이가 $\varepsilon$ 보다 작은 Kakeya 바늘 집합이 있다.[^2]
+정리(Besicovitch). 임의의 $\varepsilon\gt 0$ 에 대해 넓이가 $\varepsilon$ 보다 작은 Kakeya 바늘 집합이 있다[^2].
 
-증명의 요지. 바늘을 자기 방향으로 미는 것은 넓이를 쓰지 않는다. 같은 방향의 두 평행 위치 사이는, 바늘을 먼 곳까지 밀고 조금 돌려 다른 직선에 올린 뒤 되돌아오는 길로 잇는다. 이 길의 넓이는 원하는 만큼 작게 만들 수 있고, J. Pál 의 이 연결(Pál join)로 Perron 나무의 조각들을 이으면 넓이가 작은 바늘 집합이 된다.
+증명은 바늘을 자기 방향으로 밀 때 넓이를 쓰지 않는다는 데서 시작한다. 같은 방향의 두 평행 위치 사이는, 바늘을 먼 곳까지 밀고 조금 돌려 다른 직선에 올린 뒤 되돌아오는 길로 잇는다. 이 길의 넓이는 원하는 만큼 작게 만들 수 있고, J. Pál 의 이 연결(Pál join)로 Perron 나무의 조각들을 이으면 넓이가 작은 바늘 집합이 된다.
 
 ## Hausdorff 차원
 
-정리(Davies). 평면의 Besicovitch 집합은 모두 [Hausdorff 차원](hausdorff-dimension.md)이 $2$ 다.[^3]
+정리(Davies). 평면의 Besicovitch 집합은 모두 [Hausdorff 차원](hausdorff-dimension.md)이 $2$ 다[^3].
 
-넓이는 $0$ 이 될 수 있지만 차원은 줄지 않는다. 모든 $n$ 에서 $\mathbb R^n$ 의 Besicovitch 집합의 Hausdorff 차원이 $n$ 이라는 진술을 Kakeya 추측(Kakeya conjecture)이라 한다. $n=3$ 인 경우는 H. Wang 과 J. Zahl 이 2025 년에 증명했다.[^4]
+넓이는 $0$ 이 될 수 있지만 차원은 줄지 않는다. 모든 $n$ 에서 $\mathbb R^n$ 의 Besicovitch 집합의 Hausdorff 차원이 $n$ 이라는 진술을 Kakeya 추측(Kakeya conjecture)이라 한다. $n=3$ 인 경우는 H. Wang 과 J. Zahl 이 2025 년에 증명했다[^4].
 
 # 활용
 
-- 원판 곱셈자. [Bochner–Riesz 평균](bochner-riesz-means.md)의 $\delta=0$ 경우다. C. Fefferman 은 Besicovitch 집합을 써서, [Fourier 변환](fourier-transform.md)에 단위 공의 지시함수를 곱하는 작용소가 $n\ge 2$ 이고 $p\ne 2$ 일 때 $L^p(\mathbb R^n)$ 에서 유계가 아님을 보였다.[^5] 다차원 [Fourier 급수](fourier-series.md)를 공 모양의 부분합으로 더할 때 $L^p$ 수렴이 실패하는 것이 이 결과에서 나온다.
+- 원판 곱셈자. [Bochner–Riesz 평균](bochner-riesz-means.md)의 $\delta=0$ 경우다. C. Fefferman 은 Besicovitch 집합을 써서, [Fourier 변환](fourier-transform.md)에 단위 공의 지시함수를 곱하는 작용소가 $n\ge 2$ 이고 $p\ne 2$ 일 때 $L^p(\mathbb R^n)$ 에서 유계가 아님을 보였다[^5]. 다차원 [Fourier 급수](fourier-series.md)를 공 모양의 부분합으로 더할 때 $L^p$ 수렴이 실패하는 것이 이 결과에서 나온다.
 - [유한체 Kakeya 집합](finite-field-kakeya-sets.md). 유한체 위의 공간에서 모든 방향의 직선을 포함하는 집합의 크기를 묻는 같은 꼴의 문제이고, Z. Dvir 가 다항식 방법으로 크기의 하한을 증명했다.
 - 조화해석의 극대함수. 방향마다 가는 관을 평균 내는 [Kakeya 극대함수](kakeya-maximal-function.md)의 유계성은 Kakeya 추측을 함의한다. [Fourier 변환의 제한 추측](fourier-restriction-conjecture.md)(restriction conjecture)과 Bochner–Riesz 추측(Bochner–Riesz conjecture)은 각각 이 유계성을 함의한다.
 

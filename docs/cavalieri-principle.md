@@ -22,29 +22,29 @@ $$
 A_t=\lbrace (x,y)\in\mathbb R^2 : (x,y,t)\in A\rbrace
 $$
 
-$\lambda\_2$, $\lambda\_3$ 을 평면과 공간의 Lebesgue 측도라 할 때, Cavalieri 원리는 다음 두 진술이다.
+$\lambda_2$, $\lambda_3$ 을 평면과 공간의 Lebesgue 측도라 하자. Cavalieri 원리의 첫째 진술은 다음 등식이다.
 
 $$
 \lambda_3(A)=\int_{-\infty}^{\infty}\lambda_2(A_t)\thinspace dt
 $$
 
-두 Borel 집합 $A$, $B$ 가 거의 모든 $t$ 에서 $\lambda\_2(A\_t)=\lambda\_2(B\_t)$ 를 만족하면 $\lambda\_3(A)=\lambda\_3(B)$ 다.
+둘째 진술은 이렇다. 두 Borel 집합 $A$, $B$ 가 거의 모든 $t$ 에서 $\lambda_2(A_t)=\lambda_2(B_t)$ 를 만족하면 $\lambda_3(A)=\lambda_3(B)$ 다.
 
-직관 절의 정사각뿔에서 $\lambda\_2(A\_t)=S(1-t/h)^2$ $(0\le t\le h)$ 이고 나머지 $t$ 에서는 $0$ 이다.
+직관 절의 정사각뿔에서 $0\le t\le h$ 이면 $\lambda_2(A_t)=S(1-t/h)^2$ 이고, 나머지 $t$ 에서는 $0$ 이다.
 
 # 성질
 
 ## 증명
 
-정리. Borel 집합 $A\subset\mathbb R^3$ 에 대해 $t\mapsto\lambda\_2(A\_t)$ 는 가측이고 위의 적분 공식이 성립한다[^1].
+정리. Borel 집합 $A\subset\mathbb R^3$ 에 대해 $t\mapsto\lambda_2(A_t)$ 는 가측이고 위의 적분 공식이 성립한다[^1].
 
-증명의 요지. $\mathbb R^3$ 의 Lebesgue 측도는 $\mathbb R^2$ 와 $\mathbb R$ 의 Lebesgue 측도의 [곱측도](product-measure.md)다. 지시함수 $\mathbf 1\_A$ 는 음이 아닌 가측 함수이므로 [Fubini–Tonelli 정리](fubini-tonelli.md)의 Tonelli 쪽을 쓰면, 먼저 $(x,y)$ 로 적분한 값 $\lambda\_2(A\_t)$ 가 $t$ 의 가측 함수이고 그것을 $t$ 로 적분하면 $\lambda\_3(A)$ 다. 둘째 진술은 두 적분의 피적분함수가 거의 어디서나 같다는 데서 나온다.
+증명은 $\mathbb R^3$ 의 Lebesgue 측도가 $\mathbb R^2$ 와 $\mathbb R$ 의 Lebesgue 측도의 [곱측도](product-measure.md)라는 데서 시작한다. 지시함수 $\mathbf 1_A$ 는 음이 아닌 가측 함수이므로 [Fubini–Tonelli 정리](fubini-tonelli.md)의 Tonelli 쪽을 쓰면, 먼저 $(x,y)$ 로 적분한 값 $\lambda_2(A_t)$ 가 $t$ 의 가측 함수이고 그것을 $t$ 로 적분하면 $\lambda_3(A)$ 다. 둘째 진술은 두 적분의 피적분함수가 거의 어디서나 같다는 데서 나온다.
 
 ## 각뿔과 뿔의 부피
 
 정리. 밑면의 넓이가 $S$, 높이가 $h$ 인 뿔의 부피는 $Sh/3$ 이다.
 
-밑면은 평면의 Borel 집합이면 되고, 뿔은 밑면의 점과 꼭대기를 잇는 선분 전체다. 높이 $t$ 의 단면은 밑면을 $1-t/h$ 배로 닮게 줄인 것이므로 넓이가 $S(1-t/h)^2$ 이다. 적분하면 다음이 나온다.
+밑면은 평면의 Borel 집합이면 되고, 뿔은 밑면의 점과 꼭대기를 잇는 선분 전체다. 높이 $t$ 의 단면은 밑면을 $1-t/h$ 배로 닮게 줄인 것이므로 넓이가 $S(1-t/h)^2$ 이다. 적분하면 다음 등식이 나온다.
 
 $$
 \int_0^h S\left(1-\frac th\right)^2 dt=\frac{Sh}{3}
@@ -54,13 +54,13 @@ $$
 
 정리. 반지름 $r$ 인 구의 부피는 $4\pi r^3/3$ 이다.
 
-증명의 요지. 높이 $t$ $(0\le t\le r)$ 에서 반구의 단면은 반지름 $\sqrt{r^2-t^2}$ 인 원판이고 넓이는 $\pi r^2-\pi t^2$ 이다. 반지름 $r$, 높이 $r$ 인 원기둥에서 꼭대기가 원기둥 밑면의 중심에 있는 원뿔을 빼낸 입체는 높이 $t$ 의 단면이 바깥 반지름 $r$, 안 반지름 $t$ 인 고리이므로 넓이가 같다. 그래서 반구의 부피는 원기둥의 부피 $\pi r^3$ 에서 원뿔의 부피 $\pi r^3/3$ 을 뺀 $2\pi r^3/3$ 이다.
+증명은 반구의 단면을 원기둥에서 원뿔을 빼낸 입체의 단면과 견주는 데서 시작한다. $0\le t\le r$ 인 높이 $t$ 에서 반구의 단면은 반지름 $\sqrt{r^2-t^2}$ 인 원판이고 넓이는 $\pi r^2-\pi t^2$ 이다. 반지름 $r$, 높이 $r$ 인 원기둥에서 꼭대기가 원기둥 밑면의 중심에 있는 원뿔을 빼낸 입체는 높이 $t$ 의 단면이 바깥 반지름 $r$, 안 반지름 $t$ 인 고리이므로 넓이가 같다. 그래서 반구의 부피는 원기둥의 부피 $\pi r^3$ 에서 원뿔의 부피 $\pi r^3/3$ 을 뺀 $2\pi r^3/3$ 이다.
 
 이 비교는 Archimedes 가 썼다.
 
 ## 차원을 올린 판본
 
-$\mathbb R^n$ 의 Borel 집합 $A$ 를 마지막 좌표로 자르면 $\lambda\_n(A)=\int\lambda\_{n-1}(A\_t)\thinspace dt$ 다. 반지름 $1$ 인 $n$ 차원 공의 부피를 $\omega\_n$ 이라 하면 높이 $t$ 의 단면은 반지름 $\sqrt{1-t^2}$ 인 $n-1$ 차원 공이므로 다음 점화식이 나온다.
+$\mathbb R^n$ 의 Borel 집합 $A$ 를 마지막 좌표로 자르면, $\lambda_n(A)$ 는 단면의 $\lambda_{n-1}$ 측도를 $t$ 로 적분한 값이다. 반지름 $1$ 인 $n$ 차원 공의 부피를 $\omega_n$ 이라 하면 높이 $t$ 의 단면은 반지름 $\sqrt{1-t^2}$ 인 $n-1$ 차원 공이므로 다음 점화식이 나온다.
 
 $$
 \omega_n=\omega_{n-1}\int_{-1}^{1}(1-t^2)^{(n-1)/2}\thinspace dt
@@ -68,9 +68,9 @@ $$
 
 # 활용
 
-- 다면체의 부피. 각뿔의 부피 공식은 잘라 붙이기만으로는 얻을 수 없다는 것을 [Dehn 불변량](dehn-invariant.md)이 보이고, 그 자리에 Cavalieri 원리를 쓴다.
+- 다면체의 부피. 각뿔의 부피 공식은 다면체를 잘라서 다시 맞추는 방법만으로는 얻을 수 없다는 것을 [Dehn 불변량](dehn-invariant.md)이 보이고, 그 대신 Cavalieri 원리를 쓴다.
 - 확률밀도의 주변화. 두 변수의 결합 밀도를 한 변수로 적분해 주변 밀도를 얻는 계산은 단면의 넓이를 적분하는 것과 같은 Tonelli 정리의 적용이다.
-- 고차원 공의 부피. 위 점화식으로 $\omega\_n$ 을 계산하면 $n$ 이 커질 때 $\omega\_n\to 0$ 임을 확인할 수 있다.
+- 고차원 공의 부피. 위 점화식으로 $\omega_n$ 을 계산하면 $n$ 이 커질 때 $\omega_n\to 0$ 임을 확인할 수 있다.
 
 [^1]: E. M. Stein, R. Shakarchi, *Real Analysis*, Princeton University Press, 2005, 2장 3절.
 

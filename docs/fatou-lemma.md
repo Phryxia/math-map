@@ -16,7 +16,7 @@ $(0,1\rbrack$ 에서 $f_n=n\thinspace\mathbf 1_{(0,1/n)}$ 을 본다. 각 점 $x
 
 ## 진술
 
-[측도](measure.md) 공간 $(X,\Sigma,\mu)$ 에서 $f_n:X\to\lbrack 0,\infty\rbrack$ 가 [가측함수](measurable-functions.md)열이면 다음이 성립한다. 양변에 $\infty$ 도 허용한다.
+[측도](measure.md) 공간 $(X,\Sigma,\mu)$ 에서 $f_n:X\to\lbrack 0,\infty\rbrack$ 가 [가측함수](measurable-functions.md)열이면 다음 부등식이 성립한다. 양변에 $\infty$ 도 허용한다.
 
 $$
 \int_X\liminf_{n\to\infty}f_n\thinspace d\mu\le\liminf_{n\to\infty}\int_X f_n\thinspace d\mu
@@ -30,13 +30,13 @@ $\liminf$ 는 [상극한과 하극한](limits.md)의 하극한이다. 왼쪽은 
 
 ## 증명
 
-$g_n=\inf_{k\ge n}f_k$ 로 둔다. $g_n$ 은 가측이고 $0\le g_1\le g_2\le\cdots$ 이며, 하극한의 정의로 $\lim g_n=\liminf f_n$ 이다. 단조 수렴 정리에서 다음이 나온다.
+$g_n=\inf_{k\ge n}f_k$ 로 둔다. $g_n$ 은 가측이고 $0\le g_1\le g_2\le\cdots$ 이며, 하극한의 정의로 $\lim g_n=\liminf f_n$ 이다. 단조 수렴 정리에서 다음 등식이 나온다.
 
 $$
 \int_X\liminf_n f_n\thinspace d\mu=\lim_{n\to\infty}\int_X g_n\thinspace d\mu
 $$
 
-$k\ge n$ 이면 $g_n\le f_k$ 이므로 $\int g_n\le\inf_{k\ge n}\int f_k$ 다. $n\to\infty$ 로 보내면 오른쪽이 $\liminf\int f_n$ 이 되어 부등식이 나온다.[^1]
+$k\ge n$ 이면 $g_n\le f_k$ 이므로 $\int g_n\le\inf_{k\ge n}\int f_k$ 다. $n\to\infty$ 로 보내면 오른쪽이 $\liminf\int f_n$ 이 되어 부등식이 나온다[^1].
 
 ## 등호가 성립하지 않는 경우
 
@@ -50,22 +50,28 @@ $k\ge n$ 이면 $g_n\le f_k$ 이므로 $\int g_n\le\inf_{k\ge n}\int f_k$ 다. $
 
 ## 역 Fatou 보조정리
 
-적분 가능한 $h$ 가 있어 모든 $n$ 에서 $f_n\le h$ 이면 $h-f_n\ge 0$ 에 Fatou 보조정리를 적용해 다음을 얻는다. 이것을 **역 Fatou 보조정리(reverse Fatou lemma)** 라 한다.
+적분 가능한 $h$ 가 있어 모든 $n$ 에서 $f_n\le h$ 이면 $h-f_n\ge 0$ 에 Fatou 보조정리를 적용해 다음 부등식을 얻는다. 이것을 **역 Fatou 보조정리(reverse Fatou lemma)** 라 한다.
 
 $$
 \limsup_{n\to\infty}\int_X f_n\thinspace d\mu\le\int_X\limsup_{n\to\infty}f_n\thinspace d\mu
 $$
 
-## 확률에서의 꼴
+## 확률에서 쓰는 꼴
 
-[확률변수](random-variables.md) $X_n\ge 0$ 에 대해 $\mathbb E\lbrack\liminf X_n\rbrack\le\liminf\mathbb E\lbrack X_n\rbrack$ 이다. 특히 $X_n\to X$ 가 거의 확실히 성립하고 $\sup_n\mathbb E\lbrack X_n\rbrack\lt\infty$ 이면 $X$ 의 기댓값도 유한하다.
+[확률변수](random-variables.md) $X_n\ge 0$ 에 대해 다음 부등식이 성립한다.
+
+$$
+\mathbb E\lbrack\liminf X_n\rbrack\le\liminf\mathbb E\lbrack X_n\rbrack
+$$
+
+특히 $X_n\to X$ 가 거의 확실히 성립하고 $\sup_n\mathbb E\lbrack X_n\rbrack\lt\infty$ 이면 $X$ 의 기댓값도 유한하다.
 
 # 활용
 
-- [지배 수렴 정리](dominated-convergence.md)의 증명. 지배함수 $G$ 에 대해 $G+f_n\ge 0$ 과 $G-f_n\ge 0$ 에 이 정리를 적용하면 적분값의 하극한과 상극한이 둘 다 $\int f$ 로 조여진다.
+- [지배 수렴 정리](dominated-convergence.md)의 증명. 지배함수 $G$ 에 대해 $G+f_n\ge 0$ 과 $G-f_n\ge 0$ 에 이 정리를 적용하면 적분값의 하극한과 상극한이 둘 다 $\int f$ 와 같아진다.
 - 극한의 적분 가능성. 열이 거의 모든 점에서 수렴하고 적분값이 유계이면 극한 함수가 적분 가능하다. [Martingale](martingales.md) 수렴 정리에서 극한의 적분 가능성, [균등적분가능성](uniform-integrability.md)의 Vitali 수렴 정리에서 극한 $f$ 의 적분 가능성을 이것으로 얻는다.
-- 노름의 하반연속성. $f_n\to f$ 가 거의 모든 점에서 성립하면 $\lvert f_n\rvert^p$ 에 적용해 $\Vert f\Vert\_p\le\liminf\Vert f_n\Vert\_p$ 를 얻는다. [Lᵖ 공간](lp-spaces.md)의 완비성 증명에서 Cauchy 열의 극한이 $L^p$ 에 속함을 이것으로 보인다.
-- 분포 수렴에서의 적률. [Skorokhod 표현 정리](skorokhod-representation.md)로 거의 확실한 수렴으로 옮긴 뒤 적용하면 $\mathbb E\lbrack X^2\rbrack\le\liminf\mathbb E\lbrack X_n^2\rbrack$ 가 나온다.
+- 노름의 하반연속성. $f_n\to f$ 가 거의 모든 점에서 성립하면 $\lvert f_n\rvert^p$ 에 적용해 $\Vert f\Vert_p$ 가 $\Vert f_n\Vert_p$ 들의 하극한 이하임을 얻는다. [Lᵖ 공간](lp-spaces.md)의 완비성 증명에서 Cauchy 열의 극한이 $L^p$ 에 속함을 이것으로 보인다.
+- 분포 수렴과 적률. [Skorokhod 표현 정리](skorokhod-representation.md)로 거의 확실한 수렴으로 옮긴 뒤 적용하면, $\mathbb E\lbrack X^2\rbrack$ 가 $\mathbb E\lbrack X_n^2\rbrack$ 들의 하극한 이하라는 결과가 나온다.
 
 [^1]: Gerald B. Folland, *Real Analysis: Modern Techniques and Their Applications*, 2nd ed., Wiley, 1999, Lemma 2.18(Fatou's lemma)와 그 증명.
 

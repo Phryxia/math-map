@@ -14,30 +14,29 @@
 
 ## 단순함수의 적분
 
-측도 공간(measure space) $(X, \Sigma, \mu)$ 를 고정한다. 지시함수(indicator function) $\mathbf{1}\_A$ 는 $A$ 위에서 값이 $1$ 이고 바깥에서 $0$ 이다. 서로소 가측집합 $A_1, \dots, A_n$ 과 음이 아닌 유한 [실수](real-numbers.md) $c_1, \dots, c_n$ 으로 만든 **단순함수(simple function)** $s$ 에 대해
+측도 공간(measure space) $(X, \Sigma, \mu)$ 를 고정한다. 지시함수(indicator function) $\mathbf 1_A$ 는 $A$ 위에서 값이 $1$ 이고 바깥에서 $0$ 이다. 서로소 가측집합 $A_1, \dots, A_n$ 과 음이 아닌 유한 [실수](real-numbers.md) $c_1, \dots, c_n$ 으로 **단순함수(simple function)** $s$ 와 그 적분을 다음 두 식으로 정한다. 합은 $i=1$ 부터 $n$ 까지다.
 
 $$
-s=\sum_{i=1}^n c_i\mathbf{1}\_{A_i},\qquad
-\int_X s\thinspace d\mu=\sum_{i=1}^n c_i\thinspace\mu(A_i)
+\begin{gathered}s=\sum c_i\mathbf 1_{A_i}\cr \int_X s\thinspace d\mu=\sum c_i\thinspace\mu(A_i)\end{gathered}
 $$
 
-로 정한다. 여기서 $0 \cdot \infty = 0$ 으로 약속한다. $s$ 를 다른 서로소 집합들로 다시 써도 공통 세분을 취하면 같은 값이 나온다. 직관 절의 함수는 $A\_1=\mathbb Q\cap\lbrack 0,1\rbrack$, $A\_2=\lbrack 0,1\rbrack\setminus\mathbb Q$, $c\_1=1$, $c\_2=0$ 인 단순함수이고 적분은 $1\cdot 0+0\cdot 1=0$ 이다.
+여기서 $0 \cdot \infty = 0$ 으로 약속한다. $s$ 를 다른 서로소 집합들로 다시 써도 공통 세분을 취하면 같은 값이 나온다. 직관 절의 함수는 $A_1=\mathbb Q\cap\lbrack 0,1\rbrack$, $A_2=\lbrack 0,1\rbrack\setminus\mathbb Q$, $c_1=1$, $c_2=0$ 인 단순함수이고 적분은 $1\cdot 0+0\cdot 1=0$ 이다.
 
 ## 일반 함수의 적분
 
-음이 아닌 가측함수 $f$ 에 대해
+음이 아닌 가측함수 $f$ 의 적분은 $0\le s\le f$ 인 단순함수 $s$ 전체에 걸친 다음 상한이고, 값으로 $\infty$ 를 허용한다.
 
 $$
-\int_X f\thinspace d\mu=\sup\Bigl\lbrace\int_X s\thinspace d\mu\ :\ 0\le s\le f,\ s\text{ 단순}\Bigr\rbrace
+\int_X f\thinspace d\mu=\sup\int_X s\thinspace d\mu
 $$
 
-로 정의하며 값으로 $\infty$ 를 허용한다. $\lbrack 0,1\rbrack$ 위의 $f(x)=x$ 에서는 $\lbrack k/n,(k+1)/n)$ 위에서 값이 $k/n$ 인 단순함수의 적분이 $\sum\_{k=0}^{n-1}k/n^2=(n-1)/(2n)$ 이고, 이 값들이 $n\to\infty$ 에서 $1/2$ 로 올라가므로 $\int f\thinspace d\mu=1/2$ 다. 실수값 가측함수는 $f^+ = \max(f, 0)$ 과 $f^- = \max(-f, 0)$ 으로 쪼개
+$\lbrack 0,1\rbrack$ 위의 $f(x)=x$ 에서는 $\lbrack k/n,(k+1)/n)$ 위에서 값이 $k/n$ 인 단순함수의 적분이 $k=0$ 부터 $n-1$ 까지 $k/n^2$ 을 더한 $(n-1)/(2n)$ 이다. 이 값들이 $n\to\infty$ 에서 $1/2$ 로 올라가므로 $\int f\thinspace d\mu=1/2$ 다. 실수값 가측함수는 $f^+ = \max(f, 0)$ 과 $f^- = \max(-f, 0)$ 으로 쪼개 다음 식으로 적분을 정한다.
 
 $$
 \int_X f\thinspace d\mu=\int_X f^+\thinspace d\mu-\int_X f^-\thinspace d\mu
 $$
 
-로 정한다. 두 항이 모두 무한대면 정의되지 않는다. $\int \lvert f \rvert\thinspace d\mu \lt\infty$ 이면 $f$ 가 **적분 가능(integrable)** 하고, 그런 함수들의 모임이 $L^1(\mu)$ 다. 가측집합 $E$ 위의 적분은 $\int f \cdot \mathbf{1}\_E\thinspace d\mu$ 다.
+두 항이 모두 무한대면 정의되지 않는다. $\int \lvert f \rvert\thinspace d\mu \lt\infty$ 이면 $f$ 가 **적분 가능(integrable)** 하고, 그런 함수들의 모임이 $L^1(\mu)$ 다. 가측집합 $E$ 위의 적분은 $\int f \cdot \mathbf 1_E\thinspace d\mu$ 다.
 
 ## 거의 어디서나
 
@@ -62,17 +61,17 @@ $$
 
 세 정리 모두 점별 수렴만 가정한다. Riemann 적분에서는 [균등수렴](uniform-convergence.md)이 필요했다. 급수와 적분의 교환, 매개변수 미분과 적분의 교환을 이 정리들로 증명한다.
 
-단조수렴 정리의 따름정리로 음이 아닌 항의 급수와 적분을 항상 교환할 수 있다.
+단조수렴 정리의 따름정리로 음이 아닌 $f_n$ 들의 급수와 적분을 항상 교환할 수 있다. 합은 $n=1$ 부터 끝까지이고, 다음 등식이 성립한다.
 
 $$
-\int_X\sum_{n=1}^\infty f_n\thinspace d\mu=\sum_{n=1}^\infty\int_X f_n\thinspace d\mu\qquad(f_n\ge0)
+\int_X\sum f_n\thinspace d\mu=\sum\int_X f_n\thinspace d\mu
 $$
 
-## Riemann 적분과의 관계
+## Riemann 적분과 견주기
 
 유계함수가 $[a,b]$ 에서 Riemann 적분 가능하면 Lebesgue 적분도 가능하고 두 값이 같다. 역은 성립하지 않는다. 직관 절의 함수는 Lebesgue 적분이 $0$ 이지만 Riemann 적분은 없다.
 
-[이상적분](improper-integral.md)은 다르다. $\int_0^\infty \frac{\sin x}{x}\thinspace dx$ 는 수렴하지만 $\int \frac{\lvert \sin x \rvert}{x}\thinspace dx = \infty$ 라 Lebesgue 적분 가능하지 않다. Lebesgue 적분은 $\lvert f\rvert$ 의 적분이 유한할 때만 정의되므로 조건수렴하는 이상적분은 따로 다룬다.
+[이상적분](improper-integral.md)은 다르다. $\sin x/x$ 를 $0$ 부터 $\infty$ 까지 적분한 이상적분은 수렴하지만 $\lvert\sin x\rvert/x$ 의 적분은 $\infty$ 라 Lebesgue 적분 가능하지 않다. Lebesgue 적분은 $\lvert f\rvert$ 의 적분이 유한할 때만 정의되므로 조건수렴하는 이상적분은 따로 다룬다.
 
 ## 완비성
 
@@ -92,9 +91,9 @@ Riemann 적분 가능한 함수에 같은 노름을 주면 완비가 아니다. 
 
 ## 교환의 조건
 
-$f_n = n \cdot \mathbf{1}\_{(0,1/n)}$ 은 점별로 $0$ 에 수렴하지만 모든 $n$ 에서 적분이 $1$ 이다. 지배함수가 없어서 지배수렴 정리를 쓸 수 없고, Fatou 의 부등식은 여기서 등호가 아니다.[^1]
+$f_n = n \cdot \mathbf 1_{(0,1/n)}$ 은 점별로 $0$ 에 수렴하지만 모든 $n$ 에서 적분이 $1$ 이다. 지배함수가 없어서 지배수렴 정리를 쓸 수 없고, Fatou 의 부등식은 여기서 등호가 아니다[^1].
 
-[^1]: Terence Tao, *245A Notes 3: Integration on abstract measure spaces and the convergence theorems*, §4 정의 10·11·13. 단순함수에서 일반 가측함수로의 확장과 수렴 정리. https://terrytao.wordpress.com/2010/09/25/245a-notes-3-integration-on-abstract-measure-spaces-and-the-convergence-theorems/
+[^1]: Terence Tao, *245A Notes 3: Integration on abstract measure spaces and the convergence theorems*, §4 정의 10·11·13. 단순함수의 적분을 일반 가측함수로 넓히는 방법과 수렴 정리. https://terrytao.wordpress.com/2010/09/25/245a-notes-3-integration-on-abstract-measure-spaces-and-the-convergence-theorems/
 
 # 연관 문서
 

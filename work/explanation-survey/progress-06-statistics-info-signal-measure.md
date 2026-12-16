@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 18 / 279. 다음 문서는 19번 kakeya-needle-problem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 28 / 279. 다음 문서는 29번 pushforward-measure.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -26,6 +26,16 @@
 | caratheodory-extension | 정의 블록의 범위를 말로, 인라인 합 고침, 증명 요지 세 곳, 피동, 각주 위치 |
 | dynkin-system | text 하이픈 제거, 에서의, 와의 관계 제목 두 곳, 증명 요지 세 곳, 피동, 각주 위치 |
 | hausdorff-dimension | quad 와 text 블록을 말로, 붙, 에서의, 와의 제목 두 곳, 증명 요지 세 곳, 긴 인라인 식 고침, 각주 위치, 질량 분포 하한 1/2 확인 |
+| kakeya-needle-problem | 각주 위치 다섯 곳, 증명 요지 두 곳, 삼각근 넓이 π/8 과 정삼각형 1/√3 확인 |
+| measurable-functions | 인라인 frac 고침, 정의와 단순함수 근사를 블록으로, text 제거, 블록 뒤 문장 고침, 와의 제목, 각주 위치 |
+| lebesgue-integral | 단순함수 적분과 일반 적분의 범위를 말로, 인라인 합 고침, 기울어진 1 수정, qquad 제거, 와의 제목, (n-1)/(2n) 확인 |
+| measure-category-decomposition | 반지름을 식에 맞춰 2^(-n-k) 로 고침, 측도 2^(1-k) 이하 확인, 붙 고침, 합집합 범위를 말로, 피동 두 곳 |
+| monotone-convergence | 기울어진 첨자 고침, 인라인 frac 적분을 말로, 다음 문장 고침, 급수 범위를 말로, 에서의 제목, qquad 제거, 피동 |
+| fatou-lemma | 다음 문장 고침, 확률 꼴을 블록으로, 에서의 제목 둘, 기울어진 첨자 고침, 조여진다 고침, 각주 위치 |
+| dominated-convergence | 진술 블록 앞에 소개 문장, qquad 를 gathered 로, 블록 뒤 문장 고침, 인라인 급수를 말로, 에서의 고침, 피동, 각주 위치 |
+| product-measure | 기울어진 첨자 아홉 곳, qquad 를 gathered 로, 긴 인라인 식을 블록이나 말로, text 제거, 와의 제목, 증명 요지 두 곳, 각주 위치 |
+| fubini-tonelli | 한 줄 블록을 나눠 쓰고 소개 문장, qquad 와 tfrac 제거, 인라인 적분식을 말로, 에서의 제목, 붙 고침, 증명 요지 두 곳, π/4 와 1/6, 1/4 확인 |
+| cavalieri-principle | 기울어진 첨자 일곱 곳, 두 진술을 나눠 소개, 잘라 붙이기와 자리 고침, 증명 요지 두 곳, Sh/3 과 2πr³/3 확인 |
 
 ## 남긴 문제
 
