@@ -20,25 +20,28 @@
 
 # 정의
 
-$X\_1,\dots,X\_N$ 을 $k\times m$ 실행렬이라 한다. 각 행렬의 열은 $\mathbb R^k$ 의 표지점 $m$ 개다. 행렬 $X$ 의 **무게중심(centroid)** 은 열의 평균 $\bar x$ 이고, $X$ 의 **중심 크기(centroid size)** 는 각 열에서 $\bar x$ 를 뺀 행렬의 Frobenius 노름 $\Vert X-\bar x\mathbf 1^{\mathsf T}\Vert\_F$ 다.
+$X_1,\dots,X_N$ 을 $k\times m$ 실행렬이라 한다. 각 행렬의 열은 $\mathbb R^k$ 의 표지점 $m$ 개다. 행렬 $X$ 의 **무게중심(centroid)** 은 열의 평균 $\bar x$ 이고, $X$ 의 **중심 크기(centroid size)** 는 각 열에서 $\bar x$ 를 뺀 행렬의 Frobenius 노름 $\Vert X-\bar x\mathbf 1^{\mathsf T}\Vert_F$ 다.
 
-**일반화 Procrustes 분석** 은 무게중심을 원점으로 옮기고 중심 크기를 $1$ 로 맞춘 $Y\_i$ 들에 대해, 회전 $Q\_i$ 와 양수 $s\_i$ 를 다음 합이 가장 작게 고르는 문제다.
+**일반화 Procrustes 분석** 은 무게중심을 원점으로 옮기고 중심 크기를 $1$ 로 맞춘 $Y_i$ 들에 대해, 회전 $Q_i$ 와 양수 $s_i$ 를 다음 첫 줄의 합이 가장 작게 고르는 문제다. 둘째 줄의 $\mu$ 는 맞춘 배치들의 평균이다.
 
 $$
-\sum_{i=1}^{N}\Vert s_iQ_iY_i-\mu\Vert_F^2,\qquad \mu=\frac1N\sum_{i=1}^{N}s_iQ_iY_i
+\begin{gathered}
+\sum\Vert s_iQ_iY_i-\mu\Vert_F^2\cr
+\mu=\frac1N\sum s_iQ_iY_i
+\end{gathered}
 $$
 
-$\mu$ 의 중심 크기를 $1$ 로 두는 제약을 함께 건다. 이 제약이 없으면 모든 $s\_i$ 를 $0$ 으로 보내 합을 $0$ 으로 만들 수 있다. 최소일 때의 $\mu$ 를 **Procrustes 평균 모양(Procrustes mean shape)** 이라 한다. 직관 절에서 $\mu$ 는 중심 크기를 $1$ 로 맞춘 $A$ 다.
+두 합은 $i=1$ 부터 $N$ 까지 걸친다. $\mu$ 의 중심 크기를 $1$ 로 두는 제약을 함께 건다. 이 제약이 없으면 모든 $s_i$ 를 $0$ 으로 보내 합을 $0$ 으로 만들 수 있다. 최소일 때의 $\mu$ 를 **Procrustes 평균 모양(Procrustes mean shape)** 이라 한다. 직관 절에서 $\mu$ 는 중심 크기를 $1$ 로 맞춘 $A$ 다.
 
 # 성질
 
 ## 교대 최적화
 
-$\mu$ 를 고정하면 $Q\_i$ 는 $Y\_i$ 를 $\mu$ 에 맞추는 직교 Procrustes 문제의 해이고, $s\_i$ 는 그 회전 뒤의 최소제곱 배율이다. $Q\_i$, $s\_i$ 를 고정하면 $\mu$ 는 맞춘 배치들의 평균이다. 둘을 번갈아 고치면 합은 단계마다 줄거나 그대로이므로 반복이 멈춘다[^1]. 첫 기준으로는 배치 하나를 고른다.
+$\mu$ 를 고정하면 $Q_i$ 는 $Y_i$ 를 $\mu$ 에 맞추는 직교 Procrustes 문제의 해이고, $s_i$ 는 그 회전 뒤의 최소제곱 배율이다. $Q_i$, $s_i$ 를 고정하면 $\mu$ 는 맞춘 배치들의 평균이다. 둘을 번갈아 고치면 합은 단계마다 줄거나 그대로이므로 반복이 멈춘다[^1]. 첫 기준으로는 배치 하나를 고른다.
 
 ## Procrustes 거리
 
-두 배치를 중심을 맞추고 크기를 $1$ 로 맞춘 뒤 직교행렬로 맞춘 거리를 Procrustes 거리(Procrustes distance)라 한다. 이 최소 거리는 $Y\_1Y\_2^{\mathsf T}$ 의 [특이값](singular-value-decomposition.md)으로 정해진다. 특이값의 합이 $\sigma$ 이면 최소 거리의 제곱은 $2-2\sigma$ 다. 직관 절의 세 삼각형 사이의 Procrustes 거리는 $0$ 이다.
+두 배치를 중심을 맞추고 크기를 $1$ 로 맞춘 뒤 직교행렬로 맞춘 거리를 Procrustes 거리(Procrustes distance)라 한다. 이 최소 거리는 $Y_1Y_2^{\mathsf T}$ 의 [특이값](singular-value-decomposition.md)으로 정해진다. 특이값의 합이 $\sigma$ 이면 최소 거리의 제곱은 $2-2\sigma$ 다. 직관 절의 세 삼각형 사이의 Procrustes 거리는 $0$ 이다.
 
 ## 모양 공간
 

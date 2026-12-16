@@ -16,7 +16,7 @@ $\beta$ 를 조금 올릴 때마다 각 점에 $L(\theta)^{\Delta\beta}$ 를 무
 
 ## 분포의 열
 
-정규화하지 않은 밀도 $\gamma_0,\gamma_1,\dots,\gamma_T$ 와 그 정규화상수 $Z_t=\int\gamma_t$ 가 있고, $\pi_t=\gamma_t/Z_t$ 라 하자. $\pi_0$ 은 직접 뽑을 수 있고 $\pi_T$ 가 목표분포다. 직관 절에서는 $0=\beta_0\lt\beta_1\lt\dots\lt\beta_T=1$ 로 두고 다음을 쓴다.
+정규화하지 않은 밀도 $\gamma_0,\gamma_1,\dots,\gamma_T$ 와 그 정규화상수 $Z_t=\int\gamma_t$ 가 있고, $\pi_t=\gamma_t/Z_t$ 라 하자. $\pi_0$ 은 직접 뽑을 수 있고 $\pi_T$ 가 목표분포다. 직관 절에서는 $0=\beta_0\lt\beta_1\lt\dots\lt\beta_T=1$ 로 두고 다음 밀도를 쓴다.
 
 $$
 \gamma_t(\theta)=p(\theta)\thinspace L(\theta)^{\beta_t}
@@ -24,7 +24,7 @@ $$
 
 ## 알고리즘
 
-SMC 표본기는 $\pi_0$ 에서 입자 $\theta^{(1)},\dots,\theta^{(N)}$ 을 뽑고, $t=1,\dots,T$ 마다 다음 세 단계를 돌린다.[^1]
+SMC 표본기는 $\pi_0$ 에서 입자 $\theta^{(1)},\dots,\theta^{(N)}$ 을 뽑고, $t=1,\dots,T$ 마다 다음 세 단계를 돌린다[^1].
 
 1. 무게. $\tilde w_t^{(i)}=\gamma_t(\theta^{(i)})/\gamma_{t-1}(\theta^{(i)})$ 로 두고 합이 $1$ 이 되게 나눈 것을 $w_t^{(i)}$ 로 쓴다.
 2. 재표집. 입자를 확률 $w_t^{(i)}$ 로 $N$ 번 뽑아 새 입자로 둔다.
@@ -57,17 +57,17 @@ function smcSampler(sample0, logGamma, mcmcMove, T, N, moves) {
 
 ## 정규화상수의 추정
 
-다음 곱은 $Z_T/Z_0$ 의 불편 추정량이다.[^1]
+다음 곱은 $Z_T/Z_0$ 의 불편 추정량이다[^1].
 
 $$
-\widehat{Z_T/Z_0}=\prod_{t=1}^T\frac1N\sum_{i=1}^N\tilde w_t^{(i)}
+\widehat{Z_T/Z_0}=\prod\frac1N\sum\tilde w_t^{(i)}
 $$
 
-$\gamma_t=pL^{\beta_t}$ 이고 $p$ 가 정규화된 사전분포이면 $Z_0=1$ 이고 $Z_T$ 는 모형의 주변 가능도다. 주변 가능도는 [Bayes 추론](bayesian-inference.md)에서 두 모형을 비교하는 [Bayes 인자](bayes-factors.md)의 분자와 분모이고, MCMC 의 표본만으로는 얻기 어렵다. 증명은 [입자 MCMC](particle-mcmc.md) 문서의 불편성과 같은 귀납이다.
+바깥 곱은 $t=1$ 부터 $T$ 까지, 안쪽 합은 $i=1$ 부터 $N$ 까지 걸친다. $\gamma_t=pL^{\beta_t}$ 이고 $p$ 가 정규화된 사전분포이면 $Z_0=1$ 이고 $Z_T$ 는 모형의 주변 가능도다. 주변 가능도는 [Bayes 추론](bayesian-inference.md)에서 두 모형을 비교하는 [Bayes 인자](bayes-factors.md)의 분자와 분모이고, MCMC 의 표본만으로는 얻기 어렵다. 증명은 [입자 MCMC](particle-mcmc.md) 문서의 불편성과 같은 귀납이다.
 
 ## 수렴
 
-입자 수 $N\to\infty$ 에서 가중평균은 $\pi_T$ 아래의 기댓값으로 수렴하고, 평균제곱오차는 $N$ 에 반비례한다.[^2] 상수는 이웃한 $\pi_{t-1}$ 과 $\pi_t$ 가 얼마나 다른지와 MCMC 이동이 얼마나 잘 섞는지에 따라 정해진다. 이웃한 분포가 많이 다르면 1 단계의 무게가 소수의 입자에 몰려 유효 표본 크기가 작아진다.
+입자 수 $N\to\infty$ 에서 가중평균은 $\pi_T$ 아래의 기댓값으로 수렴하고, 평균제곱오차는 $N$ 에 반비례한다[^2]. 상수는 이웃한 $\pi_{t-1}$ 과 $\pi_t$ 가 얼마나 다른지와 MCMC 이동이 얼마나 잘 섞는지에 따라 정해진다. 이웃한 분포가 많이 다르면 1 단계의 무게가 소수의 입자에 몰려 유효 표본 크기가 작아진다.
 
 ## 온도 계획
 

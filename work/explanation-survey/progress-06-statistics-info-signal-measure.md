@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 168 / 279. 다음 문서는 169번 recursive-least-squares.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 178 / 279. 다음 문서는 179번 bahadur-representation.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -176,6 +176,16 @@
 | particle-filter | 밑줄 이스케이프, 인라인 합 셋, 블록 합 범위 둘, 기댓값 기호 둘, 블록 뒤 조사 시작, 각주 위치 둘, 증명의 요지 |
 | particle-mcmc | 밑줄 이스케이프, 블록 곱과 합 범위, 증명의 요지, 각주 위치 여섯, 자리 셋 |
 | rauch-tung-striebel-smoother | 밑줄 이스케이프, qquad, aligned, tfrac, 블록 뒤 조사 시작, 증명의 요지, 다음과 같다, 기댓값 기호 셋 |
+| recursive-least-squares | aligned, 인라인 합 셋, 블록 합 범위 둘, 다음이, 와의 제목 |
+| shifts-of-finite-type | 밑줄 이스케이프, 자리, 블록 뒤 조사 시작, 블록 합 범위, 각주 위치, 증명의 요지, 아래첨자 글자 표기 |
+| smc-samplers | 블록 곱과 합 범위, 각주 위치 셋, 다음을 |
+| generalized-procrustes-analysis | 밑줄 이스케이프, 블록 합 범위, 블록 도입 |
+| probabilistic-pca | qquad 셋, 블록 합 범위 둘, 기댓값 기호, text 위첨자, 와의 제목 |
+| stein-unbiased-risk-estimate | 밑줄 이스케이프, 괄호 아래첨자, 인라인 합 둘, 블록 합 범위, 자리, 붙, 다음이 셋, 각주 위치 셋 |
+| sufficient-statistics | 밑줄 이스케이프, qquad, 인라인 합 넷, 정리 다음이다 넷, 증명의 요지 셋, 다음과 같다, 각주 위치 넷 |
+| t-distribution | 인라인 분수 셋, 다음과 같다, 다음이, 증명의 요지, 각주 위치 둘, 로의 제목 |
+| felsenstein-pruning-algorithm | aligned와 quad, 블록 합 범위 둘, 자리 넷, 증명의 요지, 과의 제목, 다음이 |
+| neighbor-joining | qquad 둘, 인라인 합, 붙 다섯, 와의 둘, 증명의 요지, 다음을 |
 
 ## 남긴 문제
 

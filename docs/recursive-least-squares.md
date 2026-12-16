@@ -8,7 +8,7 @@
 
 # 직관
 
-세 점으로 [선형회귀](linear-regression.md)의 기울기를 구하면 다음과 같다.
+세 점으로 [선형회귀](linear-regression.md)의 기울기를 구하면 다음 값이 나온다.
 
 $$
 \theta=\frac{\sum t_iy_i}{\sum t_i^2}=\frac{2.1+7.8+18.0}{1+4+9}=\frac{27.9}{14}=1.99286
@@ -18,49 +18,55 @@ $$
 
 셋째 점에서 $\theta_2$ 의 예측은 $5.94$ 이고 오차는 $0.06$ 이다. 분모의 합은 $14$ 가 되어 $\theta_3=1.98+(3/14)(0.06)=1.99286$ 이고, 세 점으로 다시 푼 값과 같다.
 
-고친 양은 예측 오차에 $t_k/\sum_{i\le k}t_i^2$ 를 곱한 것이다. 지난 관측은 합 $\sum t_i^2$ 하나로만 남고, 관측 자체를 저장할 필요가 없다.
+고친 양은 예측 오차에 $t_k$ 를 곱하고, 지금까지의 $t_i^2$ 를 모두 더한 값으로 나눈 것이다. 지난 관측은 그 제곱합 하나로만 남고, 관측 자체를 저장할 필요가 없다.
 
 # 정의
 
 ## 갱신식
 
-관측 $y_k\in\mathbb R$ 와 회귀 벡터 $\varphi_k\in\mathbb R^p$ 로 모형 $y_k\approx\varphi_k^{\mathsf T}\theta$ 를 맞춘다. $\theta_0$ 과 양의 정부호 대칭 행렬 $P_0$ 에서 시작해 다음을 차례로 계산하는 절차가 **재귀 최소제곱** 이다.
+관측 $y_k\in\mathbb R$ 와 회귀 벡터 $\varphi_k\in\mathbb R^p$ 로 모형 $y_k\approx\varphi_k^{\mathsf T}\theta$ 를 맞춘다. $\theta_0$ 과 양의 정부호 대칭 행렬 $P_0$ 에서 시작해 다음 세 값을 차례로 계산하는 절차가 **재귀 최소제곱** 이다.
 
 $$
-\begin{aligned}
-K_k&=\frac{P_{k-1}\varphi_k}{\lambda+\varphi_k^{\mathsf T}P_{k-1}\varphi_k}\cr
-\theta_k&=\theta_{k-1}+K_k\left(y_k-\varphi_k^{\mathsf T}\theta_{k-1}\right)\cr
-P_k&=\frac{1}{\lambda}\left(P_{k-1}-K_k\varphi_k^{\mathsf T}P_{k-1}\right)
-\end{aligned}
+\begin{gathered}
+K_k=\frac{P_{k-1}\varphi_k}{\lambda+\varphi_k^{\mathsf T}P_{k-1}\varphi_k}\cr
+\theta_k=\theta_{k-1}+K_k\left(y_k-\varphi_k^{\mathsf T}\theta_{k-1}\right)\cr
+P_k=\frac{1}{\lambda}\left(P_{k-1}-K_k\varphi_k^{\mathsf T}P_{k-1}\right)
+\end{gathered}
 $$
 
-$K_k$ 를 **이득(gain)**, $y_k-\varphi_k^{\mathsf T}\theta_{k-1}$ 을 **예측 오차(prediction error)** 라 한다. 직관 절은 $p=1$, $\varphi_k=t_k$, $\lambda=1$ 이고, $P_0^{-1}=0$ 으로 보면 $P_k=1/\sum_{i\le k}t_i^2$ 이다.
+$K_k$ 를 **이득(gain)**, $y_k-\varphi_k^{\mathsf T}\theta_{k-1}$ 을 **예측 오차(prediction error)** 라 한다. 직관 절은 $p=1$, $\varphi_k=t_k$, $\lambda=1$ 이고, $P_0^{-1}=0$ 으로 보면 $P_k$ 는 지금까지의 $t_i^2$ 를 모두 더한 값의 역수다.
 
 ## 망각 인자
 
 $0\lt\lambda\le 1$ 을 **망각 인자(forgetting factor)** 라 한다. 이 절차는 다음 가중 제곱합을 최소화한다.
 
 $$
-J_k(\theta)=\sum_{i=1}^k\lambda^{k-i}\left(y_i-\varphi_i^{\mathsf T}\theta\right)^2+\lambda^k(\theta-\theta_0)^{\mathsf T}P_0^{-1}(\theta-\theta_0)
+J_k(\theta)=\sum\lambda^{k-i}\left(y_i-\varphi_i^{\mathsf T}\theta\right)^2+\lambda^k(\theta-\theta_0)^{\mathsf T}P_0^{-1}(\theta-\theta_0)
 $$
 
-$\lambda\lt 1$ 이면 오래된 관측일수록 가볍게 친다. $\varphi_k=1$ 로 평균을 추정하면 $P_k$ 는 $1-\lambda$ 로 가고 갱신식은 $\theta_k=\theta_{k-1}+(1-\lambda)(y_k-\theta_{k-1})$ 이 된다.
+합은 $i=1$ 부터 $k$ 까지 걸친다. $\lambda\lt 1$ 이면 오래된 관측일수록 가볍게 친다. $\varphi_k=1$ 로 평균을 추정하면 $P_k$ 는 $1-\lambda$ 로 가고 갱신식은 $\theta_k=\theta_{k-1}+(1-\lambda)(y_k-\theta_{k-1})$ 이 된다.
 
 # 성질
 
-## 일괄 최소제곱과의 동치
+## 일괄 최소제곱과 같은 해
 
-$\theta_k$ 는 $J_k$ 의 최소점이고 $P_k^{-1}$ 은 다음과 같다.
+$\theta_k$ 는 $J_k$ 의 최소점이고 $P_k^{-1}$ 은 다음 식을 만족한다.
 
 $$
-P_k^{-1}=\lambda P_{k-1}^{-1}+\varphi_k\varphi_k^{\mathsf T}=\lambda^kP_0^{-1}+\sum_{i=1}^k\lambda^{k-i}\varphi_i\varphi_i^{\mathsf T}
+P_k^{-1}=\lambda P_{k-1}^{-1}+\varphi_k\varphi_k^{\mathsf T}=\lambda^kP_0^{-1}+\sum\lambda^{k-i}\varphi_i\varphi_i^{\mathsf T}
 $$
 
-귀납법으로 보인다. $J_k$ 의 정규방정식은 $P_k^{-1}\theta_k=\lambda P_{k-1}^{-1}\theta_{k-1}+\varphi_ky_k$ 다. $\lambda P_{k-1}^{-1}=P_k^{-1}-\varphi_k\varphi_k^{\mathsf T}$ 를 넣으면 $\theta_k=\theta_{k-1}+P_k\varphi_k(y_k-\varphi_k^{\mathsf T}\theta_{k-1})$ 이다. $P_k$ 를 [Sherman–Morrison 공식](sherman-morrison.md)으로 $P_{k-1}$ 에서 구하면 정의 절의 $P_k$ 가 나오고, $P_k\varphi_k=K_k$ 다.
+합은 $i=1$ 부터 $k$ 까지 걸친다. 귀납법으로 보인다. $J_k$ 의 정규방정식은 $P_k^{-1}\theta_k=\lambda P_{k-1}^{-1}\theta_{k-1}+\varphi_ky_k$ 다. $\lambda P_{k-1}^{-1}=P_k^{-1}-\varphi_k\varphi_k^{\mathsf T}$ 를 넣으면 $\theta_k=\theta_{k-1}+P_k\varphi_k(y_k-\varphi_k^{\mathsf T}\theta_{k-1})$ 이다. $P_k$ 를 [Sherman–Morrison 공식](sherman-morrison.md)으로 $P_{k-1}$ 에서 구하면 정의 절의 $P_k$ 가 나오고, $P_k\varphi_k=K_k$ 다.
 
 ## 초기값과 정칙화
 
-$\theta_0=0$, $P_0=\delta^{-1}I$ 로 시작하면 $\lambda=1$ 에서 $\theta_k$ 는 $\sum_i(y_i-\varphi_i^{\mathsf T}\theta)^2+\delta\Vert\theta\Vert^2$ 의 최소점, 곧 능형회귀의 추정값과 정확히 같다. $\delta$ 를 작게 잡으면 일괄 최소제곱에 가까워지고, 관측이 $p$ 개 모이기 전에도 $P_k$ 가 정의된다.
+$\theta_0=0$, $P_0=\delta^{-1}I$ 로 시작하면 $\lambda=1$ 에서 $\theta_k$ 는 다음 함수의 최소점, 곧 능형회귀의 추정값과 정확히 같다.
+
+$$
+\sum\left(y_i-\varphi_i^{\mathsf T}\theta\right)^2+\delta\Vert\theta\Vert^2
+$$
+
+합은 $i=1$ 부터 $k$ 까지 걸친다. $\delta$ 를 작게 잡으면 일괄 최소제곱에 가까워지고, 관측이 $p$ 개 모이기 전에도 $P_k$ 가 정의된다.
 
 ## 계산량
 
