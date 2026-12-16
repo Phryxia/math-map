@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 128 / 279. 다음 문서는 129번 minimum-covariance-determinant.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 138 / 279. 다음 문서는 139번 perfect-codes.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -136,6 +136,16 @@
 | balke-pearl-bounds | aligned 셋을 gathered 로, text 를 문장으로, 블록 합 범위, 인라인 합, 다음과 같다, 증명의 요지, 와의 제목, 피동 |
 | marginal-treatment-effect | aligned 를 gathered 로, 밑줄 이스케이프, 다음과 같다, 블록 뒤 조사 시작, 다음 등식, 와의 제목, 피동 |
 | capital-asset-pricing-model | 다음과 같다, 블록 뒤 조사 시작 둘, 밑줄 이스케이프, 인용 위치, 로부터의 제목, 붙다, 와의 |
+| minimum-covariance-determinant | 밑줄 이스케이프 전부, qquad 를 gathered 로, 블록 합 범위, 증명의 요지 셋, 인용 위치, 다음 값, 피동 |
+| nadaraya-watson-estimator | aligned 와 text 를 gathered 로, 블록 합 범위, 다음과 같다, 와의 제목, 에서의 |
+| chi-squared-distribution | 인라인 frac, 인라인 합, qquad, 증명의 요지 둘, 다음 등식, 에서의 |
+| f-distribution | qquad 를 gathered 로, 인라인 dfrac, 증명의 요지 둘, mathrm 아래첨자, 와의 제목 |
+| analysis-of-variance | 제곱합 셋을 gathered 로, 블록 합 범위, 증명의 요지 둘, 블록 뒤 조사 시작, 인용 위치, 로의 |
+| james-stein-estimator | 자리, 양의 부분 식, 문장 재구성, 증명의 요지, 인용 위치, 다음 값 |
+| empirical-bayes | 밑줄 이스케이프, 인라인 합, 다음과 같다 셋, 인용 위치, 피동 |
+| ledoit-wolf-shrinkage | 표시식 둘을 gathered 로, 블록 합 범위, 증명의 요지, 인용 위치, 문장 순서 |
+| linear-mixed-models | 표시식 셋을 gathered 로, 맨 대괄호, 다음과 같다, 다음 등식 |
+| generalized-linear-mixed-models | qquad 를 gathered 로, 맨 대괄호, 인라인 text, 블록 곱 범위, 인라인 합, 다음과 같다, 분열문, 에서의 |
 
 ## 남긴 문제
 

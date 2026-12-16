@@ -21,7 +21,11 @@
 반응 벡터 $y\in\mathbb R^n$ 에 대해 다음 모형을 **선형 혼합모형** 이라 한다.
 
 $$
-y=X\beta+Zb+\varepsilon,\qquad b\sim N(0,G),\quad \varepsilon\sim N(0,R)
+\begin{gathered}
+y=X\beta+Zb+\varepsilon\cr
+b\sim N(0,G)\cr
+\varepsilon\sim N(0,R)
+\end{gathered}
 $$
 
 $b$ 와 $\varepsilon$ 은 독립이다. $X$ 와 $Z$ 는 알려진 설계행렬이다. 모르는 상수 벡터 $\beta$ 를 **고정효과(fixed effect)**, 확률변수 $b$ 를 **임의효과(random effect)** 라 한다. 공분산행렬 $G$ 와 $R$ 을 정하는 모수를 **분산성분(variance component)** 이라 한다.
@@ -30,10 +34,13 @@ $b$ 와 $\varepsilon$ 은 독립이다. $X$ 와 $Z$ 는 알려진 설계행렬�
 
 ## 주변 분포
 
-$b$ 를 적분해 없애면 $y$ 의 분포가 다음과 같다.
+$b$ 를 적분해 없애면 $y$ 는 다음 분포를 따른다.
 
 $$
-y\sim N(X\beta,\thinspace V),\qquad V=ZGZ^{\top}+R
+\begin{gathered}
+y\sim N(X\beta,\thinspace V)\cr
+V=ZGZ^{\top}+R
+\end{gathered}
 $$
 
 임의절편 모형에서 같은 학교의 두 학생은 공분산이 $\sigma_b^2$ 이고 분산이 $\sigma_b^2+\sigma^2$ 다. 그 비 $\sigma_b^2/(\sigma_b^2+\sigma^2)$ 를 **급내 상관계수(intraclass correlation coefficient)** 라 한다. 직관 절에서는 $75/125=0.6$ 이다.
@@ -43,10 +50,13 @@ $$
 분산성분이 주어졌을 때 $\beta$ 의 추정량과 $b$ 의 예측값을 다음처럼 둔다.
 
 $$
-\hat\beta=(X^{\top}V^{-1}X)^{-1}X^{\top}V^{-1}y,\qquad \hat b=GZ^{\top}V^{-1}(y-X\hat\beta)
+\begin{gathered}
+\hat\beta=(X^{\top}V^{-1}X)^{-1}X^{\top}V^{-1}y\cr
+\hat b=GZ^{\top}V^{-1}(y-X\hat\beta)
+\end{gathered}
 $$
 
-$\hat\beta$ 는 일반화 최소제곱 추정량이다. $\hat b$ 를 **최량 선형 불편 예측량(best linear unbiased predictor, BLUP)** 이라 한다. 학교마다 학생 수가 $n$ 으로 같은 임의절편 모형에서는 $\hat b_i$ 가 다음과 같다.
+$\hat\beta$ 는 일반화 최소제곱 추정량이다. $\hat b$ 를 **최량 선형 불편 예측량(best linear unbiased predictor, BLUP)** 이라 한다. 학교마다 학생 수가 $n$ 으로 같은 임의절편 모형에서는 $\hat b_i$ 가 다음 값이다.
 
 $$
 \hat b_i=\frac{\sigma_b^2}{\sigma_b^2+\sigma^2/n}\bigl(\bar y_i-\bar y\bigr)
@@ -74,17 +84,17 @@ $$
 
 ## 사후평균과 축소
 
-$(b,y)$ 는 결합 정규분포를 따르고 $\mathrm{Cov}(b,y)=GZ^{\top}$ 이므로 [정규분포](normal-distribution.md)의 조건부 평균 공식에서 다음이 나온다.
+$(b,y)$ 는 결합 정규분포를 따르고 $\mathrm{Cov}(b,y)=GZ^{\top}$ 이므로 [정규분포](normal-distribution.md)의 조건부 평균 공식에서 다음 등식이 나온다.
 
 $$
-\mathbb E[b\mid y]=GZ^{\top}V^{-1}(y-X\beta)
+\mathbb E\lbrack b\mid y\rbrack=GZ^{\top}V^{-1}(y-X\beta)
 $$
 
 BLUP 는 이 식의 $\beta$ 에 $\hat\beta$ 를 넣은 것이다. 사전분포 $N(0,G)$ 의 분산을 자료에서 추정해 쓰므로 [경험 Bayes](empirical-bayes.md)의 사후평균이고, 각 학교의 평균을 전체 평균 쪽으로 줄인다. 학생 수가 적거나 $\sigma_b^2$ 가 작은 학교일수록 많이 줄어든다.
 
 ## 최량 선형 불편 예측
 
-$y$ 의 일차식 $a^{\top}y$ 가운데 $\mathbb E[a^{\top}y-c^{\top}b]=0$ 을 모든 $\beta$ 에서 만족하는 것들 중에서, $\mathbb E[(a^{\top}y-c^{\top}b)^2]$ 을 가장 작게 하는 것이 $c^{\top}\hat b$ 다[^1]. 정규성을 쓰지 않고 $G$ 와 $R$ 의 값만 쓰는 결과다. [선형회귀](linear-regression.md)의 Gauss–Markov 정리(Gauss–Markov theorem)를 임의효과의 예측으로 넓힌 꼴이다.
+$y$ 의 일차식 $a^{\top}y$ 가운데 $\mathbb E\lbrack a^{\top}y-c^{\top}b\rbrack=0$ 을 모든 $\beta$ 에서 만족하는 것들 중에서, $\mathbb E\lbrack(a^{\top}y-c^{\top}b)^2\rbrack$ 을 가장 작게 하는 것이 $c^{\top}\hat b$ 다[^1]. 정규성을 쓰지 않고 $G$ 와 $R$ 의 값만 쓰는 결과다. [선형회귀](linear-regression.md)의 Gauss–Markov 정리(Gauss–Markov theorem)를 임의효과의 예측으로 넓힌 꼴이다.
 
 ## 분산성분의 제한 최대가능도
 
@@ -94,7 +104,7 @@ $K^{\top}X=0$ 인 행렬 $K$ 로 $y$ 를 $K^{\top}y\sim N(0,K^{\top}VK)$ 로 옮
 
 ## 주변 계수와 조건부 계수
 
-항등 연결의 선형 혼합모형에서는 $\mathbb E[y]=X\beta$ 이므로 고정효과 $\beta$ 가 주변 평균의 계수이기도 하다. 같은 자료에 교환가능 작업 상관을 둔 [일반화 추정방정식](generalized-estimating-equations.md)과 계수의 뜻이 같다. 로짓 연결처럼 연결함수가 비선형이면 임의효과를 적분할 때 계수가 바뀌므로 두 모형의 계수가 다르다.
+항등 연결의 선형 혼합모형에서는 $\mathbb E\lbrack y\rbrack=X\beta$ 이므로 고정효과 $\beta$ 가 주변 평균의 계수이기도 하다. 같은 자료에 교환가능 작업 상관을 둔 [일반화 추정방정식](generalized-estimating-equations.md)과 계수의 뜻이 같다. 로짓 연결처럼 연결함수가 비선형이면 임의효과를 적분할 때 계수가 바뀌므로 두 모형의 계수가 다르다.
 
 # 활용
 

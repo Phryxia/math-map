@@ -18,35 +18,35 @@
 
 ## 추정량
 
-$(X_1,Y_1),\dots,(X_n,Y_n)$ 이 독립이고 같은 분포를 따르며, $X$ 는 밀도 $f_X$ 를 갖는다. 회귀함수를 $m(x)=\mathbb E\lbrack Y\mid X=x\rbrack$ 로 쓴다. 핵 $K$ 와 띠폭 $h\gt 0$ 에 대해 다음을 **Nadaraya–Watson 추정량** 이라 한다[^1][^2].
+$(X_1,Y_1),\dots,(X_n,Y_n)$ 이 독립이고 같은 분포를 따르며, $X$ 는 밀도 $f_X$ 를 갖는다. 회귀함수를 $m(x)=\mathbb E\lbrack Y\mid X=x\rbrack$ 로 쓴다. 핵 $K$ 와 띠폭 $h\gt 0$ 에 대해 다음 값을 **Nadaraya–Watson 추정량** 이라 한다[^1][^2].
 
 $$
-\hat m_h(x)=\frac{\sum_{i=1}^nK\bigl((x-X_i)/h\bigr)\thinspace Y_i}{\sum_{i=1}^nK\bigl((x-X_i)/h\bigr)}
+\hat m_h(x)=\frac{\sum K\bigl((x-X_i)/h\bigr)\thinspace Y_i}{\sum K\bigl((x-X_i)/h\bigr)}
 $$
 
-직관 절의 첫 계산은 $\lbrack -1,1\rbrack$ 에서 $1/2$ 인 상자 핵과 $h=1$ 에서 $\hat m_1(3)=4$, $\hat m_1(1)=2.5$ 다.
+분자와 분모의 합은 $i=1$ 부터 $n$ 까지 걸친다. 직관 절의 첫 계산은 $\lbrack -1,1\rbrack$ 에서 $1/2$ 인 상자 핵과 $h=1$ 에서 $\hat m_1(3)=4$, $\hat m_1(1)=2.5$ 다.
 
 ## 국소 상수 적합
 
 $\hat m_h(x)$ 는 다음 가중 최소제곱 문제의 해다.
 
 $$
-\hat m_h(x)=\mathop{\mathrm{arg\thinspace min}}\_{c}\sum_{i=1}^nK\Bigl(\frac{x-X_i}{h}\Bigr)(Y_i-c)^2
+\hat m_h(x)=\arg\min_c\sum K\Bigl(\frac{x-X_i}{h}\Bigr)(Y_i-c)^2
 $$
 
-점 $x$ 근처의 자료에 상수 하나를 맞춘 것이다. 상수 대신 일차식 $c_0+c_1(X_i-x)$ 를 맞추고 $c_0$ 을 추정값으로 쓰는 것을 **국소 선형 회귀(local linear regression)** 라 한다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. 점 $x$ 근처의 자료에 상수 하나를 맞춘 것이다. 상수 대신 일차식 $c_0+c_1(X_i-x)$ 를 맞추고 $c_0$ 을 추정값으로 쓰는 것을 **국소 선형 회귀(local linear regression)** 라 한다.
 
 # 성질
 
 ## 편향과 분산
 
-$\sigma^2(x)=\mathrm{Var}(Y\mid X=x)$ 로 쓰고, $\mu_2(K)$ 와 $R(K)$ 는 핵밀도추정 문서의 것이다. $m$ 과 $f_X$ 가 두 번 연속미분가능하고 $f_X(x)\gt 0$, $h\to 0$, $nh\to\infty$ 이면 다음이 성립한다[^3].
+$\sigma^2(x)=\mathrm{Var}(Y\mid X=x)$ 로 쓰고, $\mu_2(K)$ 와 $R(K)$ 는 핵밀도추정 문서의 것이다. $m$ 과 $f_X$ 가 두 번 연속미분가능하고 $f_X(x)\gt 0$, $h\to 0$, $nh\to\infty$ 이면 편향과 분산이 다음 두 근사를 따른다[^3].
 
 $$
-\begin{aligned}
-\text{편향} &\approx h^2\mu_2(K)\Bigl(\frac{m''(x)}{2}+\frac{m'(x)f_X'(x)}{f_X(x)}\Bigr) \cr
-\text{분산} &\approx \frac{\sigma^2(x)R(K)}{nh\thinspace f_X(x)}
-\end{aligned}
+\begin{gathered}
+\mathbb E\lbrack\hat m_h(x)\rbrack-m(x)\approx h^2\mu_2(K)\Bigl(\frac{m''(x)}{2}+\frac{m'(x)f_X^\prime(x)}{f_X(x)}\Bigr)\cr
+\mathrm{Var}\bigl(\hat m_h(x)\bigr)\approx\frac{\sigma^2(x)R(K)}{nh\thinspace f_X(x)}
+\end{gathered}
 $$
 
 분산은 $x$ 근처의 관측 수 $nhf_X(x)$ 에 반비례한다. 편향의 둘째 항은 관측이 $x$ 의 한쪽에 더 많이 몰려 있을 때 생긴다. $m$ 이 증가하는데 오른쪽에 관측이 더 많으면, 오른쪽의 큰 $Y$ 들이 평균을 끌어올린다.
@@ -59,13 +59,13 @@ $X$ 가 $\lbrack 0,1\rbrack$ 에만 있으면 $x=0$ 에서는 오른쪽 관측�
 
 ## 국소 선형 회귀의 편향
 
-국소 선형 회귀의 편향은 안쪽 점에서 $h^2\mu_2(K)m''(x)/2$ 이고, 경계에서도 $h^2$ 의 차수다[^3]. 일차식을 맞추면 한쪽에 몰린 관측이 기울기로 흡수되어 Nadaraya–Watson 추정량의 둘째 편향 항과 경계 편향이 없어진다. 분산의 주된 항은 같다.
+국소 선형 회귀의 편향은 안쪽 점에서 $h^2\mu_2(K)m''(x)/2$ 이고, 경계에서도 $h^2$ 의 차수다[^3]. 일차식을 맞추면 한쪽에 몰린 관측의 영향을 기울기가 흡수해 Nadaraya–Watson 추정량의 둘째 편향 항과 경계 편향이 없어진다. 분산의 주된 항은 같다.
 
 # 활용
 
-- [Attention 메커니즘](attention-mechanism.md). 축척 내적 Attention 의 출력은 키 $\mathbf k_j$ 를 관측의 위치, 값 $\mathbf v_j$ 를 반응으로 두고 가중치 $\exp(\mathbf q\cdot\mathbf k_j/\sqrt{d_k})$ 로 평균한 것이다. 질의 $\mathbf q$ 에서의 Nadaraya–Watson 추정량과 같은 꼴이다.
+- [Attention 메커니즘](attention-mechanism.md). 축척 내적 Attention 의 출력은 키 $\mathbf k_j$ 를 관측의 위치, 값 $\mathbf v_j$ 를 반응으로 두고 가중치 $\exp(\mathbf q\cdot\mathbf k_j/\sqrt{d_k})$ 로 평균한 것이다. 질의 $\mathbf q$ 에서 낸 Nadaraya–Watson 추정량과 같은 꼴이다.
 - 산점도 평활. 국소 선형 회귀에 삼중 세제곱 핵(tricube kernel)과 가까운 이웃의 비율로 정한 띠폭을 쓴 LOESS(locally estimated scatterplot smoothing)가 자료의 추세선을 그리는 표준 방법이다.
-- [핵 능형회귀](kernel-ridge-regression.md)와의 비교. 둘 다 핵을 쓰지만 핵 능형회귀는 전체 자료에 하나의 함수를 맞추는 정칙화 문제이고, Nadaraya–Watson 추정량은 점마다 따로 평균을 낸다.
+- [핵 능형회귀](kernel-ridge-regression.md)와 견주기. 둘 다 핵을 쓰지만 핵 능형회귀는 전체 자료에 하나의 함수를 맞추는 정칙화 문제이고, Nadaraya–Watson 추정량은 점마다 따로 평균을 낸다.
 - 조건부 분포의 추정. $Y_i$ 대신 $\mathbf 1\lbrace Y_i\le y\rbrace$ 를 넣으면 조건부 분포함수 $\mathbb P(Y\le y\mid X=x)$ 의 추정량이 된다.
 
 [^1]: E. A. Nadaraya, "On estimating regression", Theory of Probability and Its Applications 9 (1964), 141–142, https://doi.org/10.1137/1109020

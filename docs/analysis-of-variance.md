@@ -20,17 +20,23 @@
 
 집단 $k$ 개에서 집단 $i$ 의 관측 $Y_{ij}$ ($j=1,\dots,n_i$) 를 얻고 $n=n_1+\cdots+n_k$ 이다. 모형은 $Y_{ij}=\mu_i+\varepsilon_{ij}$ 이고 $\varepsilon_{ij}$ 는 서로 독립이며 $N(0,\sigma^2)$ 를 따른다. 귀무가설(null hypothesis)은 $H_0:\mu_1=\cdots=\mu_k$ 이다.
 
-집단 평균을 $\bar Y_i$, 전체 평균을 $\bar Y$ 라 하고 세 제곱합을 정한다.
+집단 평균을 $\bar Y_i$, 전체 평균을 $\bar Y$ 라 하고 다음 세 제곱합을 정한다.
 
 $$
-\mathrm{SST}=\sum_{i,j}(Y_{ij}-\bar Y)^2,\qquad\mathrm{SSB}=\sum_in_i(\bar Y_i-\bar Y)^2,\qquad\mathrm{SSW}=\sum_{i,j}(Y_{ij}-\bar Y_i)^2
+\begin{gathered}
+\mathrm{SST}=\sum(Y_{ij}-\bar Y)^2\cr
+\mathrm{SSB}=\sum n_i(\bar Y_i-\bar Y)^2\cr
+\mathrm{SSW}=\sum(Y_{ij}-\bar Y_i)^2
+\end{gathered}
 $$
 
-$\mathrm{SST}$ 는 전체 제곱합(total sum of squares), $\mathrm{SSB}$ 는 집단 사이 제곱합(between-group sum of squares), $\mathrm{SSW}$ 는 집단 안 제곱합(within-group sum of squares)이다. 검정통계량은 다음이고, 이것이 $F(k-1,n-k)$ 의 상위 $\alpha$ [분위수](quantiles.md)보다 크면 $H_0$ 을 기각한다. 이 절차를 일원 분산분석(one-way ANOVA)이라 한다.
+$\mathrm{SST}$ 와 $\mathrm{SSW}$ 의 합은 모든 관측 $(i,j)$ 에 걸치고, $\mathrm{SSB}$ 의 합은 집단 $i=1,\dots,k$ 에 걸친다. $\mathrm{SST}$ 는 전체 제곱합(total sum of squares), $\mathrm{SSB}$ 는 집단 사이 제곱합(between-group sum of squares), $\mathrm{SSW}$ 는 집단 안 제곱합(within-group sum of squares)이다. 검정통계량은 다음 비다.
 
 $$
 F=\frac{\mathrm{SSB}/(k-1)}{\mathrm{SSW}/(n-k)}
 $$
+
+이 값이 $F(k-1,n-k)$ 의 상위 $\alpha$ [분위수](quantiles.md)보다 크면 $H_0$ 을 기각한다. 이 절차를 일원 분산분석(one-way ANOVA)이라 한다.
 
 직관 절의 비료 자료는 $k=3$, $n_i=3$, $n=9$ 이고 $\bar Y_i=5,7,9$, $\bar Y=7$ 이다. $\mathrm{SST}=30$, $\mathrm{SSB}=24$, $\mathrm{SSW}=6$ 이고 $F=(24/2)/(6/6)=12$ 다. $F(2,6)$ 의 상위 $0.05$ 분위수는 $5.14$ 이므로 $H_0$ 을 기각한다.
 
@@ -40,23 +46,25 @@ $$
 
 $\mathrm{SST}=\mathrm{SSB}+\mathrm{SSW}$ 이다.
 
-증명의 요지. $Y_{ij}-\bar Y=(Y_{ij}-\bar Y_i)+(\bar Y_i-\bar Y)$ 를 제곱해 더하면 교차항이 $2\sum_i(\bar Y_i-\bar Y)\sum_j(Y_{ij}-\bar Y_i)$ 이고, 안쪽 합이 $0$ 이다.
+증명은 $Y_{ij}-\bar Y=(Y_{ij}-\bar Y_i)+(\bar Y_i-\bar Y)$ 를 제곱해 더하는 데서 시작한다. 교차항은 집단마다 $2(\bar Y_i-\bar Y)$ 에 편차 $Y_{ij}-\bar Y_i$ 를 $j$ 에 대해 더한 값을 곱한 것이고, 그 편차의 합이 $0$ 이다.
 
-자료를 $\mathbb R^n$ 의 벡터로 보면 이 분해는 [선형회귀](linear-regression.md)의 정사영이다. 집단을 나타내는 지시변수들이 펼치는 $k$ 차원 부분공간으로의 사영이 집단 평균 벡터이고, 상수 벡터가 펼치는 $1$ 차원 부분공간으로의 사영이 전체 평균 벡터다. $\mathrm{SSB}$ 와 $\mathrm{SSW}$ 는 서로 직교하는 두 성분의 길이의 제곱이고, 분해는 Pythagoras 정리다.
+자료를 $\mathbb R^n$ 의 벡터로 보면 이 분해는 [선형회귀](linear-regression.md)의 정사영이다. 집단을 나타내는 지시변수들이 펼치는 $k$ 차원 부분공간에 내린 사영이 집단 평균 벡터이고, 상수 벡터가 펼치는 $1$ 차원 부분공간에 내린 사영이 전체 평균 벡터다. $\mathrm{SSB}$ 와 $\mathrm{SSW}$ 는 서로 직교하는 두 성분의 길이의 제곱이고, 분해는 Pythagoras 정리다.
 
 ## 귀무가설 아래의 분포
 
-$H_0$ 아래 $\mathrm{SSB}/\sigma^2\sim\chi^2_{k-1}$ 과 $\mathrm{SSW}/\sigma^2\sim\chi^2_{n-k}$ 는 독립이고, 따라서 $F\sim F(k-1,n-k)$ 이다.[^1]
+$H_0$ 아래 $\mathrm{SSB}/\sigma^2\sim\chi^2_{k-1}$ 과 $\mathrm{SSW}/\sigma^2\sim\chi^2_{n-k}$ 는 독립이고, 따라서 $F\sim F(k-1,n-k)$ 이다[^1].
 
-증명의 요지. 오차 벡터 $\varepsilon/\sigma$ 는 독립 표준정규 좌표를 갖고, 직교 사영으로 나눈 성분들은 독립인 표준정규 좌표를 사영의 차원만큼 갖는다. $H_0$ 아래 $\mathrm{SSB}$ 는 차원 $k-1$ 인 부분공간, $\mathrm{SSW}$ 는 차원 $n-k$ 인 부분공간의 성분이다. 이것은 [카이제곱 분포](chi-squared-distribution.md)의 표본분산 정리와 같은 회전 논증이다.
+증명은 오차 벡터 $\varepsilon/\sigma$ 가 독립 표준정규 좌표를 갖는다는 데서 시작한다. 직교 사영으로 나눈 성분들은 독립인 표준정규 좌표를 사영의 차원만큼 갖는다. $H_0$ 아래 $\mathrm{SSB}$ 는 차원 $k-1$ 인 부분공간, $\mathrm{SSW}$ 는 차원 $n-k$ 인 부분공간의 성분이다. 이것은 [카이제곱 분포](chi-squared-distribution.md)의 표본분산 정리와 같은 회전 논증이다.
 
 ## 평균제곱의 기댓값
 
-$\mathbb E\lbrack\mathrm{SSW}/(n-k)\rbrack=\sigma^2$ 은 $H_0$ 과 관계없이 성립한다. 반면 처리 간 제곱합의 기댓값은 다음과 같고, $\bar\mu=\sum_in_i\mu_i/n$ 이다.
+$\mathbb E\lbrack\mathrm{SSW}/(n-k)\rbrack=\sigma^2$ 은 $H_0$ 과 관계없이 성립한다. $n_i\mu_i$ 를 모두 더해 $n$ 으로 나눈 가중 평균을 $\bar\mu$ 라 하면, 집단 사이 제곱합의 평균제곱은 다음 기댓값을 갖는다.
 
 $$
-\mathbb E\lbrack\mathrm{SSB}/(k-1)\rbrack=\sigma^2+\frac1{k-1}\sum_in_i(\mu_i-\bar\mu)^2
+\mathbb E\lbrack\mathrm{SSB}/(k-1)\rbrack=\sigma^2+\frac1{k-1}\sum n_i(\mu_i-\bar\mu)^2
 $$
+
+합은 집단 $i=1,\dots,k$ 에 걸친다.
 
 평균들이 다르면 분자가 커지므로 $F$ 의 큰 값에서 기각한다.
 
