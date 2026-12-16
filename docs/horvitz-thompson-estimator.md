@@ -18,20 +18,23 @@
 
 ## 표본 설계와 포함확률
 
-유한 모집단 $U=\lbrace 1,\dots,N\rbrace$ 의 개체 $k$ 마다 값 $y_k$ 가 있고, 합계 $t=\sum_{k\in U}y_k$ 를 추정한다. $U$ 의 부분집합 $s$ 마다 그것이 표본 $S$ 로 뽑힐 확률 $p(s)$ 를 정한 것을 **표본 설계(sampling design)** 라 한다. 다음 값들을 각각 1차, 2차 **포함확률(inclusion probability)** 이라 한다.
+유한 모집단 $U=\lbrace 1,\dots,N\rbrace$ 의 개체 $k$ 마다 값 $y_k$ 가 있고, 모든 개체의 $y_k$ 를 더한 합계 $t$ 를 추정한다. $U$ 의 부분집합 $s$ 마다 그것이 표본 $S$ 로 뽑힐 확률 $p(s)$ 를 정한 것을 **표본 설계(sampling design)** 라 한다. 다음 값들을 각각 1차, 2차 **포함확률(inclusion probability)** 이라 한다.
 
 $$
-\pi_k=P(k\in S),\qquad \pi_{kl}=P(k\in S,\thinspace l\in S)
+\begin{gathered}
+\pi_k=P(k\in S)\cr
+\pi_{kl}=P(k\in S,\thinspace l\in S)
+\end{gathered}
 $$
 
 직관 절은 $N=3$ 이고 한 원소 집합만 뽑는 설계여서 $\pi_k$ 가 $0.2$, $0.3$, $0.5$ 이고, $k\ne l$ 이면 $\pi_{kl}=0$ 이다.
 
 ## 추정량
 
-모든 $k$ 에서 $\pi_k\gt 0$ 일 때 다음을 **Horvitz–Thompson 추정량** 이라 한다[^1].
+모든 $k$ 에서 $\pi_k\gt 0$ 일 때, 표본 $S$ 에 든 $k$ 에 걸쳐 더한 다음 값을 **Horvitz–Thompson 추정량** 이라 한다[^1].
 
 $$
-\hat t_{\mathrm{HT}}=\sum_{k\in S}\frac{y_k}{\pi_k}
+\hat t_{\mathrm{HT}}=\sum\frac{y_k}{\pi_k}
 $$
 
 $1/\pi_k$ 를 개체 $k$ 의 **설계 가중치(design weight)** 라 한다. 뽑힌 개체 하나가 모집단에서 $1/\pi_k$ 개를 대신한다는 뜻이다. 직관 절에서 둘째 농장이 뽑히면 가중치가 $1/0.3$ 이고 추정값이 $66.7$ 이다.
@@ -40,20 +43,26 @@ $1/\pi_k$ 를 개체 $k$ 의 **설계 가중치(design weight)** 라 한다. 뽑
 
 ## 불편성
 
-$I_k$ 를 $k\in S$ 일 때 $1$ 인 지시변수라 하면 $\hat t_{\mathrm{HT}}=\sum_{k\in U}I_ky_k/\pi_k$ 이고 $\mathbb E\lbrack I_k\rbrack=\pi_k$ 이다. [확률변수](random-variables.md)의 기댓값의 선형성에서 $\mathbb E\lbrack\hat t_{\mathrm{HT}}\rbrack=\sum_{k\in U}y_k=t$ 가 나온다. 무작위성은 표본 설계에서만 오고 $y_k$ 에 대한 분포 가정은 쓰지 않는다.
+$I_k$ 를 $k\in S$ 일 때 $1$ 인 지시변수라 하자. 그러면 추정량은 모집단 $U$ 의 모든 $k$ 에 걸친 다음 합이고, $\mathbb E\lbrack I_k\rbrack=\pi_k$ 이다.
+
+$$
+\hat t_{\mathrm{HT}}=\sum\frac{I_ky_k}{\pi_k}
+$$
+
+[확률변수](random-variables.md)의 기댓값의 선형성에서 추정량의 기댓값은 모든 $y_k$ 의 합 $t$ 가 된다. 무작위성은 표본 설계에서만 오고 $y_k$ 에 대한 분포 가정은 쓰지 않는다.
 
 ## 분산
 
-$\mathrm{Cov}(I_k,I_l)=\pi_{kl}-\pi_k\pi_l$ 이고 $\pi_{kk}=\pi_k$ 이므로 다음이 성립한다.
+$\mathrm{Cov}(I_k,I_l)=\pi_{kl}-\pi_k\pi_l$ 이고 $\pi_{kk}=\pi_k$ 이므로, 모집단의 모든 쌍 $(k,l)$ 에 걸쳐 더하는 다음 등식이 성립한다.
 
 $$
-\mathrm{Var}(\hat t_{\mathrm{HT}})=\sum_{k\in U}\sum_{l\in U}(\pi_{kl}-\pi_k\pi_l)\frac{y_k}{\pi_k}\frac{y_l}{\pi_l}
+\mathrm{Var}(\hat t_{\mathrm{HT}})=\sum\sum(\pi_{kl}-\pi_k\pi_l)\frac{y_k}{\pi_k}\frac{y_l}{\pi_l}
 $$
 
-표본 크기가 $n$ 으로 고정된 설계에서는 $\sum_l(\pi_{kl}-\pi_k\pi_l)=0$ 을 써서 다음 꼴로 바뀐다. 이것을 Sen–Yates–Grundy 꼴이라 한다[^2].
+표본 크기가 $n$ 으로 고정된 설계에서는 각 $k$ 마다 $\pi_{kl}-\pi_k\pi_l$ 을 모든 $l$ 에 걸쳐 더하면 $0$ 이다. 이것을 써서 $k\ne l$ 인 쌍에 걸쳐 더하는 다음 꼴로 바꿀 수 있고, 이것을 Sen–Yates–Grundy 꼴이라 한다[^2].
 
 $$
-\mathrm{Var}(\hat t_{\mathrm{HT}})=\frac12\sum_{k\ne l}(\pi_k\pi_l-\pi_{kl})\Bigl(\frac{y_k}{\pi_k}-\frac{y_l}{\pi_l}\Bigr)^2
+\mathrm{Var}(\hat t_{\mathrm{HT}})=\frac12\sum(\pi_k\pi_l-\pi_{kl})\Bigl(\frac{y_k}{\pi_k}-\frac{y_l}{\pi_l}\Bigr)^2
 $$
 
 $y_k/\pi_k$ 가 모든 $k$ 에서 같으면 분산이 $0$ 이다. 직관 절에서 확률을 수확량에 비례하게 잡았을 때 추정값이 언제나 $90$ 인 것이 이 경우다. 그래서 크기에 비례하는 확률로 뽑는 설계는 $y_k$ 가 크기에 거의 비례할 때 분산이 작다.
@@ -64,7 +73,7 @@ $y_k/\pi_k$ 가 모든 $k$ 에서 같으면 분산이 $0$ 이다. 직관 절에�
 
 ## Hájek 추정량
 
-모집단 크기 $N$ 도 $\hat N=\sum_{k\in S}1/\pi_k$ 로 추정되므로, 평균을 $\hat t_{\mathrm{HT}}/\hat N$ 로 추정할 수 있다. 이것을 Hájek 추정량(Hájek estimator)이라 한다. 비율이어서 약간 치우치지만, $y_k$ 가 $\pi_k$ 와 상관이 없을 때 $\hat t_{\mathrm{HT}}/N$ 보다 분산이 작은 경우가 많다[^3].
+모집단 크기 $N$ 도 표본의 $1/\pi_k$ 를 모두 더한 값 $\hat N$ 으로 추정할 수 있으므로, 평균을 $\hat t_{\mathrm{HT}}/\hat N$ 로 추정할 수 있다. 이것을 Hájek 추정량(Hájek estimator)이라 한다. 비율이어서 약간 치우치지만, $y_k$ 가 $\pi_k$ 와 상관이 없을 때 $\hat t_{\mathrm{HT}}/N$ 보다 분산이 작은 경우가 많다[^3].
 
 # 활용
 

@@ -18,14 +18,14 @@
 
 ## 복원 확률비례 표집
 
-유한 모집단 $U$ 의 개체 $k$ 마다 값 $y_k$ 와 뽑을 확률 $p_k\gt 0$ 이 있고 $\sum_{k\in U}p_k=1$ 이다. 확률 $p_k$ 로 개체 하나를 뽑는 일을 독립으로 $n$ 번 되풀이하는 설계를 **복원 확률비례 표집(probability proportional to size sampling with replacement)** 이라 한다. $j$ 번째에 뽑힌 개체를 $k_j$ 라 한다.
+유한 모집단 $U$ 의 개체 $k$ 마다 값 $y_k$ 와 뽑을 확률 $p_k\gt 0$ 이 있고, 모든 $p_k$ 를 더하면 $1$ 이다. 확률 $p_k$ 로 개체 하나를 뽑는 일을 독립으로 $n$ 번 되풀이하는 설계를 **복원 확률비례 표집(probability proportional to size sampling with replacement)** 이라 한다. $j$ 번째에 뽑힌 개체를 $k_j$ 라 한다.
 
 ## 추정량
 
-$z_j=y_{k_j}/p_{k_j}$ 로 두고 다음을 Hansen–Hurwitz 추정량이라 한다[^1].
+$z_j=y_{k_j}/p_{k_j}$ 로 두고, $j=1$ 부터 $n$ 까지 더한 다음 평균을 Hansen–Hurwitz 추정량이라 한다[^1].
 
 $$
-\hat t_{\mathrm{HH}}=\frac1n\sum_{j=1}^{n}z_j
+\hat t_{\mathrm{HH}}=\frac1n\sum z_j
 $$
 
 같은 개체가 두 번 뽑히면 두 번 센다. 직관 절은 $n=2$, $p=(0.2,0.3,0.5)$ 이고, 셋째와 둘째 농장이 뽑히면 $z_1=120$, $z_2\approx 66.7$, $\hat t_{\mathrm{HH}}\approx 93.3$ 이다.
@@ -34,32 +34,32 @@ $$
 
 ## 불편성과 분산
 
-$z_1,\dots,z_n$ 은 독립이고 분포가 같으며, 하나의 기댓값은 $\sum_kp_k\cdot y_k/p_k=t$ 다. 그러므로 $\hat t_{\mathrm{HH}}$ 는 불편이고 분산은 다음과 같다.
+$z_1,\dots,z_n$ 은 독립이고 분포가 같으며, 하나의 기댓값은 모든 $k$ 에 걸쳐 $p_k$ 와 $y_k/p_k$ 의 곱을 더한 $t$ 다. 그러므로 $\hat t_{\mathrm{HH}}$ 는 불편이고, 분산은 모집단 $U$ 의 모든 $k$ 에 걸쳐 더한 다음 식이다.
 
 $$
-\mathrm{Var}(\hat t_{\mathrm{HH}})=\frac1n\sum_{k\in U}p_k\Bigl(\frac{y_k}{p_k}-t\Bigr)^2
+\mathrm{Var}(\hat t_{\mathrm{HH}})=\frac1n\sum p_k\Bigl(\frac{y_k}{p_k}-t\Bigr)^2
 $$
 
 직관 절에서 합은 $320+163.3+450\approx 933.3$ 이고 $n=2$ 로 나누면 약 $466.7$ 이다. $p_k$ 가 $y_k$ 에 정확히 비례하면 모든 $z_j$ 가 $t$ 여서 분산이 $0$ 이다.
 
 ## 분산의 불편추정량
 
-$z_j$ 가 독립이고 분포가 같으므로 표본분산을 $n$ 으로 나눈 값이 분산의 불편추정량이다. $n\ge 2$ 이면 된다.
+$z_j$ 가 독립이고 분포가 같으므로 표본분산을 $n$ 으로 나눈 값이 분산의 불편추정량이다. $n\ge 2$ 이면 $j=1$ 부터 $n$ 까지 더한 다음 식을 쓴다.
 
 $$
-\widehat{\mathrm{Var}}(\hat t_{\mathrm{HH}})=\frac{1}{n(n-1)}\sum_{j=1}^{n}\bigl(z_j-\hat t_{\mathrm{HH}}\bigr)^2
+\widehat{\mathrm{Var}}(\hat t_{\mathrm{HH}})=\frac{1}{n(n-1)}\sum\bigl(z_j-\hat t_{\mathrm{HH}}\bigr)^2
 $$
 
 직관 절의 표본에서 이 값은 $(26.7^2+26.7^2)/2\approx 711$ 이다. Horvitz–Thompson 추정량의 분산 추정에 필요한 두 개체의 공동 포함확률이 이 식에는 없다.
 
-## 비복원 설계와의 비교
+## 비복원 설계와 견주기
 
 $n$ 개를 비복원으로 뽑아 포함확률이 $\pi_k=np_k$ 인 설계가 있으면, 그 Horvitz–Thompson 추정량은 $\hat t_{\mathrm{HH}}$ 와 같은 기댓값을 갖고 분산이 대개 더 작다. 복원 설계는 같은 개체를 두 번 조사하는 데 표본을 쓰기 때문이다. 단순무작위표집의 경우 $p_k=1/N$ 이고 $\sigma^2$ 이 분모를 $N$ 으로 둔 모집단 분산이면 복원 판의 분산은 $N^2\sigma^2/n$ 이고 비복원 판은 여기에 $(N-n)/(N-1)$ 을 곱한 것이다. $n/N$ 이 작으면 두 분산의 차이가 작아서, 비복원으로 뽑고 분산은 이 식으로 어림하는 일이 흔하다.
 
 # 활용
 
 - 다단 표집의 분산 추정. 일차 추출 단위를 크기에 비례하게 뽑는 [집락 표집](cluster-sampling.md)에서, 집락마다 추정한 합계를 뽑힐 확률로 나눈 값을 $z_j$ 로 보고 위의 분산 추정량을 쓴다. 둘째 단계 이하의 표집이 어떻게 되었든 이 식이 전체 분산의 불편추정량이 되고, 이것이 최종 집락 분산 추정이다.
-- [중요도 표집](importance-sampling.md). 적분 $\int f$ 를 밀도 $q$ 에서 독립으로 뽑은 점의 $f/q$ 평균으로 어림하는 것은 연속 모집단에서의 Hansen–Hurwitz 추정량이고, $q$ 가 $\vert f\vert$ 에 비례할 때 분산이 가장 작다.
+- [중요도 표집](importance-sampling.md). 적분 $\int f$ 를 밀도 $q$ 에서 독립으로 뽑은 점의 $f/q$ 평균으로 어림하는 것은 Hansen–Hurwitz 추정량을 연속 모집단에 옮긴 것이고, $q$ 가 $\vert f\vert$ 에 비례할 때 분산이 가장 작다.
 - 감사 표본. 금액이 큰 거래를 자주 뽑도록 거래 금액에 비례하는 확률로 복원 추출하는 금액 단위 표집(monetary unit sampling)은 오류 금액의 합계를 이 추정량으로 어림한다.
 [^1]: M. H. Hansen, W. N. Hurwitz, "On the theory of sampling from finite populations", *Annals of Mathematical Statistics* 14 (1943), 333–362.
 

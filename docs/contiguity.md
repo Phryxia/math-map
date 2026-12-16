@@ -22,7 +22,7 @@ $P_n$ 아래에서 확률이 $0$ 으로 가는 사건, 예를 들어 $\lbrace\sq
 
 ## 가능도비
 
-$dQ_n/dP_n$ 은 $Q_n$ 의 $P_n$ 에 대한 [Radon–Nikodym 정리](radon-nikodym.md)의 도함수이고, $Q_n$ 이 $P_n$ 에 절대연속이 아니면 절대연속인 부분의 도함수로 둔다. 직관 절에서는 다음과 같다.
+$dQ_n/dP_n$ 은 $Q_n$ 의 $P_n$ 에 대한 [Radon–Nikodym 정리](radon-nikodym.md)의 도함수이고, $Q_n$ 이 $P_n$ 에 절대연속이 아니면 절대연속인 부분의 도함수로 둔다. 직관 절에서는 다음 등식이 성립한다.
 
 $$
 \log\frac{dQ_n}{dP_n}=h\sqrt n\bar X-\frac{h^2}2
@@ -47,7 +47,7 @@ $P_n$ 아래에서 이 값은 정확히 $N(-h^2/2,h^2)$ 를 따른다.
 
 $P_n$ 아래에서 $\log(dQ_n/dP_n)$ 이 $N(\mu,\sigma^2)$ 로 약수렴하면, $Q_n\triangleleft P_n$ 인 것과 $\mu=-\sigma^2/2$ 인 것이 동치다[^1]. $V=e^{N(\mu,\sigma^2)}$ 의 평균이 $e^{\mu+\sigma^2/2}$ 이므로 첫째 보조정리의 둘째 조건에서 나온다. 이때 두 열은 서로 인접하다.
 
-직관 절은 $\mu=-h^2/2$, $\sigma^2=h^2$ 이므로 이 조건을 만족한다. [국소 점근 정규성](local-asymptotic-normality.md)을 갖는 모형에서는 $\theta$ 와 $\theta+h/\sqrt n$ 의 가능도비가 같은 꼴로 수렴하므로, $P^n_\theta$ 와 $P^n\_{\theta+h/\sqrt n}$ 이 언제나 서로 인접하다.
+직관 절은 $\mu=-h^2/2$, $\sigma^2=h^2$ 이므로 이 조건을 만족한다. [국소 점근 정규성](local-asymptotic-normality.md)을 갖는 모형에서는 $\theta$ 와 $\theta+h/\sqrt n$ 의 가능도비가 같은 꼴로 수렴하므로, $P^n_\theta$ 와 $P^n_{\theta+h/\sqrt n}$ 이 언제나 서로 인접하다.
 
 ## 극한분포의 이전
 
@@ -55,8 +55,8 @@ $Q_n\triangleleft P_n$ 이면 $P_n$ 아래에서 성립하는 확률수렴과 �
 
 # 활용
 
-- 국소 대립가설에서의 검정력. 귀무가설에서 정한 검정의 극한 행동을 $\theta+h/\sqrt n$ 의 대립가설로 옮겨, 검정력의 극한을 $h$ 의 함수로 계산한다. 두 검정의 Pitman 효율이 이 극한으로 정해진다.
-- 효율의 하한. 국소 점근 정규 모형의 Hájek 합성곱 정리와 국소 점근 최소최대 정리는 인접한 모형들 사이에서 추정량의 분포를 옮기는 논법으로 증명된다.
+- 국소 대립가설 아래의 검정력. 귀무가설에서 정한 검정의 극한 행동을 $\theta+h/\sqrt n$ 의 대립가설로 옮겨, 검정력의 극한을 $h$ 의 함수로 계산한다. 두 검정의 Pitman 효율이 이 극한으로 정해진다.
+- 효율의 하한. 국소 점근 정규 모형의 Hájek 합성곱 정리와 국소 점근 최소최대 정리는 인접한 모형들 사이에서 추정량의 분포를 옮기는 논법으로 증명한다.
 - 근사식의 이전. 귀무가설 아래에서 보인 $o_P(1)$ 오차가 인접한 대립가설 아래에서도 $o_P(1)$ 이므로, 대립가설 아래의 근사를 다시 증명하지 않는다.
 
 [^1]: A. W. van der Vaart, *Asymptotic Statistics*, Cambridge University Press (1998), 6장.

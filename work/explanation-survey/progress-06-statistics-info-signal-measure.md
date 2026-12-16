@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 28 / 279. 다음 문서는 29번 pushforward-measure.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 38 / 279. 다음 문서는 39번 kac-lemma.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -36,6 +36,16 @@
 | product-measure | 기울어진 첨자 아홉 곳, qquad 를 gathered 로, 긴 인라인 식을 블록이나 말로, text 제거, 와의 제목, 증명 요지 두 곳, 각주 위치 |
 | fubini-tonelli | 한 줄 블록을 나눠 쓰고 소개 문장, qquad 와 tfrac 제거, 인라인 적분식을 말로, 에서의 제목, 붙 고침, 증명 요지 두 곳, π/4 와 1/6, 1/4 확인 |
 | cavalieri-principle | 기울어진 첨자 일곱 곳, 두 진술을 나눠 소개, 잘라 붙이기와 자리 고침, 증명 요지 두 곳, Sh/3 과 2πr³/3 확인 |
+| pushforward-measure | 긴 집합 식을 말로, 가법성 식을 범위 없는 합으로, 모든 식에 소개 문장, 첨자 앞 괄호와 text 고침 |
+| radon-nikodym | 확률 적분을 말로, Lebesgue 분해 조건을 말로 먼저, 견주기 제목 둘, 중요도 표집 문단 위치, 첨자 고침 |
+| change-of-measure | 빠진 밀도비 식 exp(8−4x) 추가, 증명 요지, 범위 없는 합, 가중치 3 과 0.6, 4.5, 1/3 과 5/3 확인 |
+| contiguity | 다음과 같다, 첨자, 에서의, 피동 고침, 수치 확인 |
+| bayesian-inference | 소개 문장, underbrace 와 분수 고침, 측도론과 빈도주의 제목, 0.023/0.298/0.679, 0.113, 구간 0.390~0.891 확인 |
+| horvitz-thompson-estimator | 합을 말로, qquad 를 gathered 로, 불편성 식, 114 와 4200 과 933 확인 |
+| hansen-hurwitz-estimator | 합을 말로, 범위 없는 합, 비복원 설계와 견주기, 933.3 과 466.7 과 711 확인 |
+| kl-divergence | underbrace 식을 교차 엔트로피와 엔트로피의 차로, 목록 안 식을 문단으로, 0.531 과 0.266 과 Bernoulli 값 확인 |
+| kelly-criterion | qquad 를 gathered 로, 긴 인라인을 식으로, 증명 요지, 견주기 제목, g(0.2)≈0.020 과 0.4 확인 |
+| ergodic-theorem | 범위 없는 합, tfrac 을 빗금으로, 증명 요지 두 곳, Gauss 측도를 말로, 회전 예시 값 확인 |
 
 ## 남긴 문제
 
