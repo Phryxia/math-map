@@ -6,7 +6,7 @@
 
 # 직관
 
-보기가 네 개인 문항을 능력이 $\theta$ 인 학생이 푼다. 학생이 답을 알 확률이 $1/(1+e^{-(\theta-b)})$ 이고, 모르면 넷 가운데 하나를 찍는다면 맞힐 확률은 다음이다.
+보기가 네 개인 문항을 능력이 $\theta$ 인 학생이 푼다. 학생이 답을 알 확률이 $1/(1+e^{-(\theta-b)})$ 이고, 모르면 넷 가운데 하나를 찍는다면 맞힐 확률은 다음 값이다.
 
 $$
 \frac14+\frac34\cdot\frac{1}{1+e^{-(\theta-b)}}
@@ -20,7 +20,7 @@ $b=0$ 이면 능력 $\theta=0$ 인 학생은 $0.25+0.75\cdot 0.5=0.625$ 로 맞�
 
 수험자 $p$ 의 능력을 $\theta_p\in\mathbb R$, 문항 $i$ 에 대한 응답을 $X_{pi}\in\lbrace 0,1\rbrace$ 로 쓴다. 능력이 주어지면 한 수험자의 응답들이 서로 독립이라고 두고, 이것을 **국소 독립성(local independence)** 이라 한다.
 
-**3모수 로지스틱 모형(three-parameter logistic model)** 은 다음이다.
+정답 확률을 다음 곡선으로 두는 모형을 **3모수 로지스틱 모형(three-parameter logistic model)** 이라 한다.
 
 $$
 P_i(\theta)=P(X_{pi}=1\mid\theta_p=\theta)=c_i+\frac{1-c_i}{1+e^{-a_i(\theta-b_i)}}
@@ -38,7 +38,7 @@ $a_i\gt 0$ 를 **변별도(discrimination)**, $b_i$ 를 **난이도(difficulty)*
 
 ## 문항 정보 함수
 
-2모수 모형에서 한 문항의 응답이 $\theta$ 에 대해 주는 [Fisher 정보](fisher-information.md)는 다음이다.
+2모수 모형에서 한 문항의 응답이 $\theta$ 에 대해 주는 [Fisher 정보](fisher-information.md)는 다음 값이다.
 
 $$
 I_i(\theta)=a_i^2P_i(\theta)\bigl(1-P_i(\theta)\bigr)
@@ -46,7 +46,7 @@ $$
 
 이것을 **문항 정보 함수(item information function)** 라 한다. $\theta=b_i$ 에서 최댓값 $a_i^2/4$ 를 가지므로, 변별도가 큰 문항은 난이도 근처의 수험자를 더 정확히 잰다. 직관 절에서 변별도가 $2$ 인 문항은 변별도가 $1$ 인 문항보다 정보의 최댓값이 $4$ 배다.
 
-3모수 모형에서는 다음이다.[^1]
+3모수 모형에서는 다음 값이 된다[^1].
 
 $$
 I_i(\theta)=a_i^2\thinspace\frac{1-P_i(\theta)}{P_i(\theta)}\Bigl(\frac{P_i(\theta)-c_i}{1-c_i}\Bigr)^2
@@ -56,21 +56,21 @@ $c_i\gt 0$ 이면 찍어서 맞힐 수 있으므로 정보가 줄고, 줄어드�
 
 ## 시험 정보와 능력의 표준오차
 
-국소 독립성에서 시험 전체의 정보는 문항 정보의 합 $I(\theta)=\sum_iI_i(\theta)$ 이고, 능력의 최대가능도 추정량의 표준오차는 근사적으로 $1/\sqrt{I(\theta)}$ 다. 시험이 재는 정확도는 수험자의 능력에 따라 다르고, 문항의 난이도가 몰린 구간에서 가장 정확하다.
+국소 독립성에서 시험 전체의 정보 $I(\theta)$ 는 문항 정보 $I_i(\theta)$ 를 모두 더한 값이고, 능력의 최대가능도 추정량의 표준오차는 근사적으로 $1/\sqrt{I(\theta)}$ 다. 시험이 재는 정확도는 수험자의 능력에 따라 다르고, 문항의 난이도가 몰린 구간에서 가장 정확하다.
 
 ## 충분통계량
 
-2모수 모형에서 수험자 $p$ 의 응답의 확률은 $\exp\bigl(\theta_p\sum_ia_ix_{pi}\bigr)$ 와 $\theta_p$ 만의 함수와 $x$ 만의 함수의 곱이므로, 문항 모수를 알 때 가중 점수 $\sum_ia_ix_{pi}$ 가 $\theta_p$ 의 [충분통계량](sufficient-statistics.md)이다. Rasch 모형은 모든 $a_i$ 가 같아 맞힌 개수가 충분통계량이고, 3모수 모형은 이런 간단한 충분통계량이 없다.
+$a_ix_{pi}$ 를 모든 문항에 대해 더한 가중 점수를 $s_p$ 라 한다. 2모수 모형에서 수험자 $p$ 의 응답의 확률은 $e^{\theta_ps_p}$ 와 $\theta_p$ 만의 함수와 $x$ 만의 함수의 곱이므로, 문항 모수를 알 때 $s_p$ 가 $\theta_p$ 의 [충분통계량](sufficient-statistics.md)이다. Rasch 모형은 모든 $a_i$ 가 같아 맞힌 개수가 충분통계량이고, 3모수 모형은 이런 간단한 충분통계량이 없다.
 
 ## 주변 최대가능도
 
 수험자마다 능력 모수를 따로 두면 수험자가 늘수록 모수가 늘어 문항 모수의 추정이 일치하지 않는다. 대신 능력을 분포 $g$ 를 따르는 확률변수로 두고 적분한 다음 주변 가능도를 문항 모수에 대해 최대로 한다.
 
 $$
-L=\prod_p\int\prod_iP_i(\theta)^{x_{pi}}\bigl(1-P_i(\theta)\bigr)^{1-x_{pi}}g(\theta)\thinspace d\theta
+L=\prod\int\prod P_i(\theta)^{x_{pi}}\bigl(1-P_i(\theta)\bigr)^{1-x_{pi}}g(\theta)\thinspace d\theta
 $$
 
-적분을 몇 개의 점에서의 합으로 근사하고 [기댓값 최대화 알고리즘](em-algorithm.md)으로 최대화하는 방법이 Bock–Aitkin 방법이다.[^2]
+바깥 곱은 수험자 $p$ 에, 안쪽 곱은 문항 $i$ 에 걸친다. 적분을 몇 개의 점에서 잰 값의 가중합으로 근사하고 [기댓값 최대화 알고리즘](em-algorithm.md)으로 최대화하는 방법이 Bock–Aitkin 방법이다[^2].
 
 # 활용
 

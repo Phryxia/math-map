@@ -16,17 +16,23 @@
 
 ## Spearman 순위상관
 
-관측 $(x_1,y_1),\dots,(x_n,y_n)$ 에 동순위가 없다고 둔다. $x_i$ 의 순위를 $R_i$, $y_i$ 의 순위를 $S_i$ 라 할 때, $R$ 과 $S$ 의 상관계수를 **Spearman 순위상관(Spearman's rank correlation)** $\rho_S$ 라 한다. $d_i=R_i-S_i$ 로 쓰면 다음이 성립한다.
+관측 $(x_1,y_1),\dots,(x_n,y_n)$ 에 동순위가 없다고 둔다. $x_i$ 의 순위를 $R_i$, $y_i$ 의 순위를 $S_i$ 라 할 때, $R$ 과 $S$ 의 상관계수를 **Spearman 순위상관(Spearman's rank correlation)** $\rho_S$ 라 한다. $d_i=R_i-S_i$ 로 쓰면 다음 등식이 성립한다.
 
 $$
-\rho_S=1-\frac{6\sum_{i=1}^nd_i^2}{n(n^2-1)}
+\rho_S=1-\frac{6\sum d_i^2}{n(n^2-1)}
 $$
 
-순위의 평균은 $(n+1)/2$, 분산의 $n$ 배는 $n(n^2-1)/12$ 이므로, $\sum_iR_iS_i=\sum_iR_i^2-\frac12\sum_id_i^2$ 를 상관계수의 식에 넣으면 이 꼴이 된다. 직관 절의 수학과 과학은 $n=5$, $\sum d_i^2=4$ 이고 $\rho_S=0.8$ 이다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. 순위의 평균은 $(n+1)/2$, 분산의 $n$ 배는 $n(n^2-1)/12$ 이다. 여기에 다음 등식을 상관계수의 식에 넣으면 이 꼴이 된다.
+
+$$
+\sum R_iS_i=\sum R_i^2-\frac12\sum d_i^2
+$$
+
+직관 절의 수학과 과학은 $n=5$ 이고 $d_i^2$ 를 모두 더한 값이 $4$ 이므로 $\rho_S=0.8$ 이다.
 
 ## Kendall 순위상관
 
-두 관측 $i\ne j$ 에서 $(x_i-x_j)(y_i-y_j)\gt 0$ 이면 그 쌍이 **일치(concordant)** 한다고 하고, $\lt 0$ 이면 **불일치(discordant)** 한다고 한다. 일치하는 쌍의 수를 $N_c$, 불일치하는 쌍의 수를 $N_d$ 라 할 때 다음을 **Kendall 순위상관(Kendall's tau)** 이라 한다.
+두 관측 $i\ne j$ 에서 $(x_i-x_j)(y_i-y_j)\gt 0$ 이면 그 쌍이 **일치(concordant)** 한다고 하고, $\lt 0$ 이면 **불일치(discordant)** 한다고 한다. 일치하는 쌍의 수를 $N_c$, 불일치하는 쌍의 수를 $N_d$ 라 할 때 다음 값을 **Kendall 순위상관(Kendall's tau)** 이라 한다.
 
 $$
 \tau=\frac{N_c-N_d}{\binom n2}
@@ -46,23 +52,30 @@ $$
 
 ## 독립일 때의 분포
 
-$X$ 와 $Y$ 가 독립이고 연속이면 $Y$ 의 순위는 $X$ 의 순위와 무관한 균등한 무작위 순열이다. 그래서 $\rho_S$ 와 $\tau$ 의 분포는 $X$, $Y$ 의 분포와 상관없이 $n$ 만으로 정해지고, 다음이 성립한다.[^1]
+$X$ 와 $Y$ 가 독립이고 연속이면 $Y$ 의 순위는 $X$ 의 순위와 무관한 균등한 무작위 순열이다. 그래서 $\rho_S$ 와 $\tau$ 의 분포는 $X$, $Y$ 의 분포와 상관없이 $n$ 만으로 정해지고, 다음 등식이 성립한다[^1].
 
 $$
-\mathbb E\lbrack\rho_S\rbrack=\mathbb E\lbrack\tau\rbrack=0,\qquad\mathrm{Var}(\rho_S)=\frac{1}{n-1},\qquad\mathrm{Var}(\tau)=\frac{2(2n+5)}{9n(n-1)}
+\begin{gathered}
+\mathbb E\lbrack\rho_S\rbrack=\mathbb E\lbrack\tau\rbrack=0\cr
+\mathrm{Var}(\rho_S)=\frac{1}{n-1}\cr
+\mathrm{Var}(\tau)=\frac{2(2n+5)}{9n(n-1)}
+\end{gathered}
 $$
 
 $n\to\infty$ 에서 둘 다 정규분포로 근사된다. 이것으로 두 변수가 독립이라는 귀무가설의 [가설검정](hypothesis-testing.md)을 하고, 분포가 정규분포가 아니어도 같은 표를 쓴다. 직관 절의 $n=5$ 에서 $\tau$ 의 표준편차는 약 $0.41$ 이므로 $\tau=0.6$ 은 독립에서 크게 벗어난 값이 아니다.
 
 ## 두 순위상관의 관계
 
-동순위가 없으면 $-1\le 3\tau-2\rho_S\le 1$ 이다.[^1] 직관 절에서 $3\cdot 0.6-2\cdot 0.8=0.2$ 다. 모집단에서는 연속인 $(X,Y)$ 의 [코퓰라](copulas.md) $C$ 로 다음과 같이 쓴다.
+동순위가 없으면 $-1\le 3\tau-2\rho_S\le 1$ 이다[^1]. 직관 절에서 $3\cdot 0.6-2\cdot 0.8=0.2$ 다. 모집단에서는 연속인 $(X,Y)$ 의 [코퓰라](copulas.md) $C$ 로 두 순위상관을 다음 식으로 쓴다.
 
 $$
-\rho_S=12\int_0^1\int_0^1C(u,v)\thinspace du\thinspace dv-3,\qquad\tau=4\thinspace\mathbb E\lbrack C(U,V)\rbrack-1
+\begin{gathered}
+\rho_S=12\int_0^1\int_0^1C(u,v)\thinspace du\thinspace dv-3\cr
+\tau=4\thinspace\mathbb E\lbrack C(U,V)\rbrack-1
+\end{gathered}
 $$
 
-표본 $\rho_S$ 와 $\tau$ 는 이 두 양의 추정량이다. 이변량 정규분포에서 상관계수가 $\rho$ 이면 $\tau=\frac2\pi\arcsin\rho$ 다.
+표본 $\rho_S$ 와 $\tau$ 는 이 두 양의 추정량이다. 이변량 정규분포에서 상관계수가 $\rho$ 이면 $\tau=(2/\pi)\arcsin\rho$ 다.
 
 # 활용
 

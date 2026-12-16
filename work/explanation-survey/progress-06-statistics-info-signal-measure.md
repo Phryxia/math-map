@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 148 / 279. 다음 문서는 149번 area-formula.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 158 / 279. 다음 문서는 159번 reed-muller-codes.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -156,6 +156,16 @@
 | coherent-risk-measures | 블록 뒤 조사 시작 둘, qquad, 긴 인라인, 증명의 요지, 밑줄 이스케이프, 다음이, 기댓값 기호 |
 | quasi-likelihood | qquad 를 gathered 로 둘, 블록 합 범위 셋, 인라인 합 다섯, 맨 대괄호, 다음과 같다, 다음이 |
 | generalized-estimating-equations | qquad 를 gathered 로 셋, 블록 합 범위, 인라인 합 셋, 긴 인라인 둘, 맨 대괄호 |
+| area-formula | 밑줄 이스케이프, 블록 뒤 조사 시작 셋, 자리 다섯, 증명의 요지, 다음이 넷, 블록 합 범위, 긴 인라인 |
+| rank-correlation | 블록 합 범위, 인라인 합 둘, qquad 를 gathered 로 둘, 다음과 같이, 다음을, 각주 위치, 인라인 분수 |
+| rasch-model | 다음이 다섯, 다음을, 블록 곱과 합 범위, 인라인 합 셋, 각주 위치 셋, 과의 |
+| item-response-theory | 다음이 넷, 인라인 합 셋, 블록 곱 범위, 에서의, 각주 위치 둘 |
+| regression-discontinuity | 에서의 셋, 블록 앞 소개, 다음은 |
+| regularization | 밑줄 이스케이프, 블록 뒤 조사 시작 셋, text 와 quad, qquad, 블록 합 범위, 에서의 |
+| riemann-stieltjes-integral | 밑줄 이스케이프, 블록 합 범위 셋, 인라인 합 둘, tfrac, 증명의 요지 둘, 다음이 넷, 에서의, 과의, 자리 둘, 기댓값 기호 |
+| information-geometry | 밑줄 이스케이프, tfrac, 블록 뒤 조사 시작, 다음이, 각주 위치 둘, 으로의, 과의 |
+| riesz-markov-kakutani | 밑줄 이스케이프, tfrac, 맨 대괄호, text 를 문장으로, 블록 뒤 조사 시작 둘, 증명의 요지 둘, 인라인 분수와 합, 으로의 |
+| schnabel-estimator | 밑줄 이스케이프, 블록 뒤 조사 시작 셋, 블록 합 범위, 인라인 합 둘, 다음을, 과의 |
 
 ## 남긴 문제
 

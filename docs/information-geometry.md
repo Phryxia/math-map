@@ -8,7 +8,7 @@
 
 두 분포가 얼마나 다른지를 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)로 잰다. 정규분포족에서 평균을 고정하고 분산을 $\sigma^2=1$ 에서 $\sigma^2=1.21$ 로 옮긴다. 모수를 분산 $\sigma^2$ 로 잡으면 두 점의 유클리드 거리가 $0.21$ 이고, 표준편차 $\sigma$ 로 잡으면 $0.1$ 이다. 같은 두 분포인데 모수를 바꿔 적었다는 이유로 거리가 달라지므로, 모수 공간의 유클리드 거리는 분포 사이의 거리가 아니다.
 
-$\theta$ 에서 $\theta+\delta$ 로 옮길 때 KL divergence 는 $\tfrac12\delta^{\mathsf T}I(\theta)\delta$ 에 3차 오차를 더한 값이다. 모수를 $\theta\mapsto\eta$ 로 바꿔 적으면 $\delta$ 는 [Jacobi 행렬](jacobian-matrix.md) $J$ 를 곱한 만큼 바뀌고 $I$ 는 $J^{-\mathsf T}IJ^{-1}$ 로 바뀌므로 [이차형식](quadratic-forms.md)의 값이 그대로다. 각 점에 이 이차형식을 놓으면 모수 선택에 의존하지 않는 [Riemann 계량](riemannian-metrics.md)이 된다. 이 계량으로 [곡선의 길이](arc-length.md)를 재면 분산 $1$ 과 $1.21$ 사이의 거리는 분산으로 적든 표준편차로 적든 같은 값 $\sqrt2\log 1.1\approx 0.135$ 다.
+$\theta$ 에서 $\theta+\delta$ 로 옮길 때 KL divergence 는 $\delta^{\mathsf T}I(\theta)\delta/2$ 에 3차 오차를 더한 값이다. 모수를 $\theta\mapsto\eta$ 로 바꿔 적으면 $\delta$ 는 [Jacobi 행렬](jacobian-matrix.md) $J$ 를 곱한 만큼 바뀌고 $I$ 는 $J^{-\mathsf T}IJ^{-1}$ 로 바뀌므로 [이차형식](quadratic-forms.md)의 값이 그대로다. 각 점에 이 이차형식을 놓으면 모수 선택에 의존하지 않는 [Riemann 계량](riemannian-metrics.md)이 된다. 이 계량으로 [곡선의 길이](arc-length.md)를 재면 분산 $1$ 과 $1.21$ 사이의 거리는 분산으로 적든 표준편차로 적든 같은 값 $\sqrt2\log 1.1\approx 0.135$ 다.
 
 # 정의
 
@@ -21,34 +21,34 @@ $\theta$ 에서 $\theta+\delta$ 로 옮길 때 KL divergence 는 $\tfrac12\delta
 **Fisher–Rao 계량(Fisher–Rao metric)** 은 점 $\theta$ 의 접공간에 다음 내적을 주는 Riemann 계량이다.
 
 $$
-g_{ij}(\theta)=\mathbb E\_{\theta}\big\lbrack \partial_i\log f(X;\theta)\thinspace \partial_j\log f(X;\theta)\big\rbrack
+g_{ij}(\theta)=\mathbb E_{\theta}\big\lbrack \partial_i\log f(X;\theta)\thinspace \partial_j\log f(X;\theta)\big\rbrack
 $$
 
 우변이 Fisher 정보행렬 $I(\theta)$ 의 성분이다. 양정의성은 점수함수의 성분들이 선형독립인 것과 같고, 정칙 조건 아래 성립한다.
 
-평균이 $0$ 인 정규분포족에서 $\partial\_\sigma\log f=-1/\sigma+x^2/\sigma^3$ 이므로 $g(\sigma)=2/\sigma^2$ 이고, 분산 좌표에서는 $g(v)=1/(2v^2)$ 이다. 길이 $\int\_1^{1.1}\sqrt2/\sigma\thinspace d\sigma$ 와 $\int\_1^{1.21}1/(\sqrt2 v)\thinspace dv$ 는 둘 다 $\sqrt2\log 1.1$ 이다.
+평균이 $0$ 인 정규분포족에서 $\partial_\sigma\log f=-1/\sigma+x^2/\sigma^3$ 이므로 $g(\sigma)=2/\sigma^2$ 이고, 분산 좌표에서는 $g(v)=1/(2v^2)$ 이다. 길이 $\int_1^{1.1}\sqrt2/\sigma\thinspace d\sigma$ 와 $\int_1^{1.21}1/(\sqrt2 v)\thinspace dv$ 는 둘 다 $\sqrt2\log 1.1$ 이다.
 
 ## 쌍대 접속
 
 **지수접속(exponential connection)** $\nabla^{(e)}$ 와 **혼합접속(mixture connection)** $\nabla^{(m)}$ 은 각각 로그밀도의 아핀결합과 밀도의 아핀결합을 측지선으로 갖는 아핀접속이다. 그 [측지선](geodesics.md)을 $e$ 측지선, $m$ 측지선이라 한다.
 
-Bernoulli 분포 $p=0.1$ 과 $p=0.5$ 를 잇는 $m$ 측지선은 $(1-t)\cdot 0.1+t\cdot 0.5$ 이므로 $t=1/2$ 에서 $p=0.3$ 이다. $e$ 측지선은 로그 오즈 $\log(p/(1-p))$ 의 아핀결합이므로 $t=1/2$ 에서 로그 오즈가 $(\log(1/9)+0)/2$ 이고 $p=0.25$ 다. 두 접속은 계량 $g$ 에 대해 쌍대이고, [벡터장](vector-fields.md) $X,Y,Z$ 에서 다음이 성립하는 것이 그 정의다.
+Bernoulli 분포 $p=0.1$ 과 $p=0.5$ 를 잇는 $m$ 측지선은 $(1-t)\cdot 0.1+t\cdot 0.5$ 이므로 $t=1/2$ 에서 $p=0.3$ 이다. $e$ 측지선은 로그 오즈 $\log(p/(1-p))$ 의 아핀결합이므로 $t=1/2$ 에서 로그 오즈가 $(\log(1/9)+0)/2$ 이고 $p=0.25$ 다. 두 접속은 계량 $g$ 에 대해 쌍대이고, [벡터장](vector-fields.md) $X,Y,Z$ 에서 다음 등식이 성립하는 것이 그 정의다.
 
 $$
-Z\thinspace g(X,Y)=g\big(\nabla^{(e)}\_ZX,\thinspace Y\big)+g\big(X,\thinspace\nabla^{(m)}\_ZY\big)
+Z\thinspace g(X,Y)=g\big(\nabla_Z^{(e)}X,\thinspace Y\big)+g\big(X,\thinspace\nabla_Z^{(m)}Y\big)
 $$
 
-둘의 평균은 $g$ 의 Levi-Civita 접속이다.[^2]
+둘의 평균은 $g$ 의 Levi-Civita 접속이다[^2].
 
 # 성질
 
 ## Chentsov 정리
 
-Chentsov 정리(Chentsov's theorem)는 다음이다. 통계적 다양체 위의 Riemann 계량이 충분통계량으로의 변환에서 불변이면 Fisher–Rao 계량의 상수배다. 유한 표본공간에서 Markov 사상(Markov morphism)에 대한 불변성으로 진술하며, 증명은 불변성을 표본공간의 세분과 치환에 차례로 적용해 계량의 성분을 하나의 자유도로 줄이는 것이다.[^1] 통계적 추론에서 [충분통계량](sufficient-statistics.md)이 정보를 잃지 않는다는 요구만으로 계량이 정해진다.
+Chentsov 정리(Chentsov's theorem)에 따르면, 통계적 다양체 위의 Riemann 계량이 충분통계량으로 가는 변환에서 불변이면 Fisher–Rao 계량의 상수배다. 유한 표본공간에서 Markov 사상(Markov morphism)에 대한 불변성으로 진술하며, 증명은 불변성을 표본공간의 세분과 치환에 차례로 적용해 계량의 성분을 하나의 자유도로 줄이는 것이다[^1]. 통계적 추론에서 [충분통계량](sufficient-statistics.md)이 정보를 잃지 않는다는 요구만으로 계량이 정해진다.
 
 ## 지수족의 평평함
 
-[지수족](exponential-families.md)은 자연모수 $\theta$ 좌표에서 $e$ 평평(e-flat)하다. 로그밀도가 $\theta$ 의 아핀함수이므로 이 좌표에서 지수접속의 접속계수가 전부 $0$ 이다. 로그분배함수를 $\psi$ 라 하면 평균모수(mean parameter) $\eta=\nabla\psi(\theta)$ 좌표에서는 $m$ 평평(m-flat)하다. 두 좌표는 [볼록 공액](convex-conjugate.md)으로 맺어진다.
+[지수족](exponential-families.md)은 자연모수 $\theta$ 좌표에서 $e$ 평평(e-flat)하다. 로그밀도가 $\theta$ 의 아핀함수이므로 이 좌표에서 지수접속의 접속계수가 전부 $0$ 이다. 로그분배함수를 $\psi$ 라 하면 평균모수(mean parameter) $\eta=\nabla\psi(\theta)$ 좌표에서는 $m$ 평평(m-flat)하다. 두 좌표는 다음 [볼록 공액](convex-conjugate.md)으로 맺어진다.
 
 $$
 \psi^{\ast}(\eta)=\sup_{\theta}\big(\langle\theta,\eta\rangle-\psi(\theta)\big)
@@ -58,23 +58,23 @@ $$
 
 ## Bregman divergence 와 Pythagoras 정리
 
-KL divergence 는 지수족에서 로그분배함수를 생성함수로 하는 [Bregman divergence](bregman-divergence.md)다.
+KL divergence 는 지수족에서 로그분배함수를 생성함수로 하는 [Bregman divergence](bregman-divergence.md)이고, 다음 등식으로 쓴다.
 
 $$
-D\_{\mathrm{KL}}(p\_{\theta\_1}\thinspace\Vert\thinspace p\_{\theta\_2})=\psi(\theta\_2)-\psi(\theta\_1)-\langle\theta\_2-\theta\_1,\thinspace\nabla\psi(\theta\_1)\rangle
+D_{\mathrm{KL}}(p_{\theta_1}\thinspace\Vert\thinspace p_{\theta_2})=\psi(\theta_2)-\psi(\theta_1)-\langle\theta_2-\theta_1,\thinspace\nabla\psi(\theta_1)\rangle
 $$
 
-세 점 $p,q,r$ 에서 $q$ 와 $p$ 를 잇는 $m$ 측지선과 $q$ 와 $r$ 을 잇는 $e$ 측지선이 $q$ 에서 직교하면 등식
+세 점 $p,q,r$ 에서 $q$ 와 $p$ 를 잇는 $m$ 측지선과 $q$ 와 $r$ 을 잇는 $e$ 측지선이 $q$ 에서 직교하면 다음 등식이 성립한다.
 
 $$
-D\_{\mathrm{KL}}(p\thinspace\Vert\thinspace q)+D\_{\mathrm{KL}}(q\thinspace\Vert\thinspace r)=D\_{\mathrm{KL}}(p\thinspace\Vert\thinspace r)
+D_{\mathrm{KL}}(p\thinspace\Vert\thinspace q)+D_{\mathrm{KL}}(q\thinspace\Vert\thinspace r)=D_{\mathrm{KL}}(p\thinspace\Vert\thinspace r)
 $$
 
-이 성립한다. Bregman divergence 의 세 항을 전개하면 교차항이 직교조건으로 사라진다. 이 등식으로부터 부분다양체 위에서 divergence 를 최소화하는 점이 측지선 사영의 발로 주어진다는 것이 유도된다.
+Bregman divergence 의 세 항을 전개하면 교차항이 직교조건으로 사라진다. 이 등식에서 부분다양체 위에서 divergence 를 최소화하는 점이 측지선 사영의 발이라는 결과가 나온다.
 
 ## 자연 경사법
 
-자연 경사법(natural gradient)은 다음 방향으로 걷는 방법이다. 분포족 위에서 손실 $L(\theta)$ 를 줄일 때, 계량으로 길이를 잰 작은 공 안에서 가장 많이 줄이는 방향은 $-I(\theta)^{-1}\nabla L(\theta)$ 다. 유클리드 최급강하 방향 $-\nabla L$ 과 달리 이 방향은 모수 선택에 의존하지 않는다. 걸음의 크기를 KL divergence 로 제한한 최적화의 1차 해도 같은 식이다.
+자연 경사법(natural gradient)은 분포족 위에서 손실 $L(\theta)$ 를 줄일 때, 계량으로 길이를 잰 작은 공 안에서 가장 많이 줄이는 방향 $-I(\theta)^{-1}\nabla L(\theta)$ 로 걷는 방법이다. 유클리드 최급강하 방향 $-\nabla L$ 과 달리 이 방향은 모수 선택에 의존하지 않는다. 걸음의 크기를 KL divergence 로 제한한 최적화의 1차 해도 같은 식이다.
 
 # 활용
 
