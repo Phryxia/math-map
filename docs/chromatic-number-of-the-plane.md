@@ -20,31 +20,31 @@ $\mathbb R^n$ 의 **단위 거리 그래프(unit distance graph)** 는 점 전�
 
 평면의 점 몇 개를 고르고 그 가운데 거리가 $1$ 인 쌍을 이은 유한 그래프도 단위 거리 그래프라 부른다. 직관 절의 정삼각형과 마름모 두 개로 만든 정점 $7$ 개, 간선 $11$ 개의 단위 거리 그래프를 **Moser 방추(Moser spindle)** 라 한다.
 
-$\chi(\mathbb R^2)$ 를 정하는 문제를 **Hadwiger–Nelson 문제(Hadwiger–Nelson problem)** 라 한다. 각 색의 점 집합이 Lebesgue 가측이어야 한다는 조건을 붙인 채색수를 **가측 채색수(measurable chromatic number)** $\chi\_m(\mathbb R^n)$ 이라 한다. 수직선의 위 칠하기는 색마다 구간의 합집합이므로 $\chi\_m(\mathbb R^1)=2$ 다.
+$\chi(\mathbb R^2)$ 를 정하는 문제를 **Hadwiger–Nelson 문제(Hadwiger–Nelson problem)** 라 한다. 각 색의 점 집합이 Lebesgue 가측이어야 한다는 조건을 더한 채색수를 **가측 채색수(measurable chromatic number)** $\chi_m(\mathbb R^n)$ 이라 한다. 수직선의 위 칠하기는 색마다 구간의 합집합이므로 $\chi_m(\mathbb R^1)=2$ 다.
 
 # 성질
 
-## 유한 부분그래프로의 환원
+## 유한 부분그래프로 줄이기
 
-[de Bruijn–Erdős 정리](de-bruijn-erdos-theorem.md)와 [선택 공리](axiom-of-choice.md)로 $\chi(\mathbb R^n)$ 은 유한 부분그래프의 채색수의 최댓값과 같다. 정의에서 $\chi\_m(\mathbb R^n)\ge\chi(\mathbb R^n)$ 이다.
+[de Bruijn–Erdős 정리](de-bruijn-erdos-theorem.md)와 [선택 공리](axiom-of-choice.md)로 $\chi(\mathbb R^n)$ 은 유한 부분그래프의 채색수의 최댓값과 같다. 정의에서 $\chi_m(\mathbb R^n)\ge\chi(\mathbb R^n)$ 이다.
 
 ## 상한 7
 
 $\chi(\mathbb R^2)\le 7$ 이다.
 
-증명의 요지. 평면을 한 변의 길이가 $0.4$ 인 정육각형으로 덮고, 한 육각형과 그 이웃 여섯에 서로 다른 색을 주는 무늬를 평행이동으로 되풀이한다. 한 육각형의 지름은 $0.8\lt 1$ 이다. 같은 색 육각형의 중심 사이 거리는 $\sqrt{21}\cdot 0.4\approx 1.83$ 이므로, 같은 색의 두 육각형에 속한 점 사이 거리는 $1.83-0.8\gt 1$ 이다.
+증명은 정육각형 무늬를 칠하는 데서 시작한다. 평면을 한 변의 길이가 $0.4$ 인 정육각형으로 덮고, 한 육각형과 그 이웃 여섯에 서로 다른 색을 주는 무늬를 평행이동으로 되풀이한다. 한 육각형의 지름은 $0.8\lt 1$ 이다. 같은 색 육각형의 중심 사이 거리는 $\sqrt{21}\cdot 0.4\approx 1.83$ 이므로, 같은 색의 두 육각형에 속한 점 사이 거리는 $1.83-0.8\gt 1$ 이다.
 
-경계의 점은 맞닿은 육각형 하나의 색을 받는다. 색마다의 점 집합이 가측이므로 $\chi\_m(\mathbb R^2)\le 7$ 이기도 하다.
+경계의 점은 그 점에서 만나는 육각형 가운데 하나의 색을 받는다. 색마다의 점 집합이 가측이므로 $\chi_m(\mathbb R^2)\le 7$ 이기도 하다.
 
 ## 하한 5
 
 de Grey 는 네 색으로 칠할 수 없는 정점 $1581$ 개의 단위 거리 그래프를 찾았다. 따라서 $\chi(\mathbb R^2)\ge 5$ 다[^1].
 
-증명의 요지. Moser 방추를 여러 겹 회전하고 평행이동해 붙인 그래프를 만들고, 그 그래프에 네 색 칠하기가 없다는 것을 컴퓨터로 충족 가능성(satisfiability)을 판정해 확인한다.
+증명은 Moser 방추를 여러 겹 회전하고 평행이동해 합친 그래프를 만드는 데서 시작한다. 그 그래프에 네 색 칠하기가 없다는 것은 컴퓨터로 충족 가능성(satisfiability)을 판정해 확인한다.
 
 ## 가측 채색수
 
-K. J. Falconer 는 색마다의 점 집합이 가측이면 $5$ 색이 필요함을 보였다. 곧 $\chi\_m(\mathbb R^2)\ge 5$ 다[^2]. 이 결과는 de Grey 의 하한보다 먼저 나왔고, 증명은 측도의 밀도 논법이다.
+K. J. Falconer 는 색마다의 점 집합이 가측이면 $5$ 색이 필요함을 보였다. 곧 $\chi_m(\mathbb R^2)\ge 5$ 다[^2]. 이 결과는 de Grey 의 하한보다 먼저 나왔고, 증명은 측도의 밀도 논법이다.
 
 ## 높은 차원
 

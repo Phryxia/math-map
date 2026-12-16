@@ -24,15 +24,15 @@
 
 ## XYZ 부등식
 
-유한 부분순서 집합 $P$ 의 세 원소 $x, y, z$ 에 대해 무작위 선형 확장은 다음을 만족한다[^1].
+유한 부분순서 집합 $P$ 의 세 원소 $x, y, z$ 에 대해 무작위 선형 확장은 다음 부등식을 만족한다[^1]. 왼쪽의 $\wedge$ 는 두 사건이 함께 일어나는 것을 뜻한다.
 
 $$
-P(x \lt y \text{ and } x \lt z) \ge P(x \lt y)\thinspace P(x \lt z)
+P(x \lt y \wedge x \lt z) \ge P(x \lt y)\thinspace P(x \lt z)
 $$
 
-$P(x \lt y)$ 가 양수이면 $P(x \lt z \mid x \lt y) \ge P(x \lt z)$ 와 같다. 순서를 뒤집은 부분순서에 쓰면 $P(y \lt x \text{ and } z \lt x) \ge P(y \lt x)\thinspace P(z \lt x)$ 도 성립한다.
+$P(x \lt y)$ 가 양수이면 $P(x \lt z \mid x \lt y) \ge P(x \lt z)$ 와 같다. 순서를 뒤집은 부분순서에 쓰면 $y \lt x$ 와 $z \lt x$ 에 대해서도 같은 꼴의 부등식이 성립한다.
 
-증명의 요지[^2]. $N$ 을 크게 잡고, $a \lt b$ 이면 $\omega(a) \lt \omega(b)$ 인 함수 $\omega : P \to \lbrace 1, \dots, N\rbrace$ 전체를 $\Lambda$ 라 한다. $\omega$ 를 $-\omega(x)$ 와 차이들 $\omega(v) - \omega(x)$ 의 묶음으로 보고 자리마다 비교하는 순서를 두면, $\Lambda$ 는 자리별 최댓값과 최솟값에 대해 닫힌 분배격자다.
+증명은 선형 확장을 정수 값 함수로 바꾸는 데서 시작한다[^2]. $N$ 을 크게 잡고, $a \lt b$ 이면 $\omega(a) \lt \omega(b)$ 인 함수 $\omega : P \to \lbrace 1, \dots, N\rbrace$ 전체를 $\Lambda$ 라 한다. $\omega$ 를 $-\omega(x)$ 와 차이들 $\omega(v) - \omega(x)$ 의 묶음으로 보고 성분마다 비교하는 순서를 두면, $\Lambda$ 는 성분별 최댓값과 최솟값에 대해 닫힌 분배격자다.
 
 이 순서에서 사건 $\omega(x) \lt \omega(y)$ 와 $\omega(x) \lt \omega(z)$ 는 둘 다 증가 사건이다. $\Lambda$ 위의 균등분포는 $\Lambda$ 가 최댓값과 최솟값에 대해 닫혀 있으므로 FKG 격자 조건을 만족하고, FKG 정리로 두 사건이 양의 상관을 갖는다. $N \to \infty$ 이면 $\omega$ 가 단사일 확률이 $1$ 로 가고, 단사인 $\omega$ 가 정하는 순서는 무작위 선형 확장과 분포가 같다.
 

@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 323 / 335. 다음 문서는 324번 kkl-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 333 / 335. 다음 문서는 334번 hindman-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -331,6 +331,16 @@
 | windy-postman-problem | text 와 quad 의 정수계획을 목적식과 gathered 제약으로, 붙다 고침, 증명의 요지 두 곳 고침, 긴 비용 나열을 말로, 길이 8 인 세 걸음과 쪼갬 등식 확인 |
 | hypercontractivity | `\_` 제거, 인라인 frac 과 곱과 합을 말로, qquad 고침, 준위를 차수로, 증명의 요지 네 곳 고침, Nelson 반군을 블록으로, E f^4 와 꼬리 지수 확인 |
 | invariance-principle-polynomials | `\_` 제거, 영향력을 I_i, 안정성을 Stab(f,ρ) 로, tfrac 고침, 준위를 차수로, 증명의 요지 고침, Borell 부호 확률 확인 |
+| kkl-theorem | `\_` 제거, 영향력을 I_i(f), 총 영향력을 I(f) 로, qquad 블록 나눔, 준위를 차수로, 인라인 합을 말로, 초축약성 증명의 지수 계산 확인 |
+| friedgut-junta-theorem | `\_` 제거, Maj_3 을 세 좌표의 다수결로, 준위를 차수로, 인라인 합을 블록과 말로, 영향력 1/2 을 정확값으로, 둘째 무게의 상한 계산 확인 |
+| xyz-inequality | \text 를 ∧ 로, 증명의 요지 고침, 자리를 성분으로 |
+| youngs-lattice | `\_` 와 qquad 고침, 붙이다를 더하다로, 증명의 요지 고침, 인라인 합을 말로, 계수와 항의 계수 구별, 3+2+3=8 확인 |
+| differential-posets | qquad 고침, 붙이다와 자리 고침, 증명의 요지 두 곳 고침, 인라인 합과 다음과 같다 고침, 계수 4 의 e 값 3,1,2,3,1 확인 |
+| zarankiewicz-problem | tfrac 와 공백 명령 고침, 닿는다를 이른다로, 각주 위치 고침, 긴 인라인 곱을 말로, 합의 범위를 말로 |
+| szemeredi-trotter | 자리 네 곳 고침, 블록 뒤 이다 고침, 점과 직선 수의 문자를 개요와 맞춤, 교차수 계산 다시 확인, 견주기 제목 |
+| sum-product-problem | `\_` 와 qquad 고침, 유한체 판본 제목, 증명의 요지 두 곳 고침, 긴 인라인을 블록으로, 곱셈 에너지를 E(A) 로 |
+| de-bruijn-erdos-theorem | 이어 붙여를 이어 맞춰로 |
+| chromatic-number-of-the-plane | `\_` 제거, 붙이다와 맞닿은 고침, 환원 제목, 증명의 요지 두 곳 고침, 육각형 거리 √21·0.4 확인 |
 
 ## 남긴 문제
 
