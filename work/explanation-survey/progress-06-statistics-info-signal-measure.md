@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 108 / 279. 다음 문서는 109번 information-criteria.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 118 / 279. 다음 문서는 119번 lepski-method.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -116,6 +116,16 @@
 | em-algorithm | tfrac, qquad 셋을 gathered 로, 블록 합 범위, 인라인 합, 밑줄 이스케이프, 다음과 같다, argmax, 에서의 제목 둘, 닿는다, 자리, 첫 반복 수치 확인 |
 | exponential-families | 블록 뒤 를 와 이다 여섯, text 와 quad 를 말로, 밑줄 이스케이프, 인라인 frac, 블록 합과 곱 범위, 다음과 같다, 각주 위치, 피동 |
 | fisher-information | qquad 를 gathered 로, 밑줄 이스케이프, tfrac, 증명의 요지 셋, 다음이, 와의 제목, 닿는다, 각주 위치, 블록 소개 |
+| information-criteria | 한 줄 블록 분리, BIC 값 -9.18 을 -9.19 로, tfrac, 에서의, 와의 제목 둘, 피동, 블록 소개, 아래첨자 |
+| lincoln-petersen-estimator | 블록 소개, 아래 조건들, 아래첨자, 문장 재구성 |
+| jolly-seber-model | aligned 와 qquad 를 gathered 로, 정의 순서, 아래 조건들, 와의 제목, 피동 |
+| linear-regression | qquad 를 gathered 로, underbrace, 밑줄 이스케이프, 증명의 요지, 블록 소개, 각주 위치, 붙이다, 아래첨자 |
+| bias-variance-decomposition | 블록 소개, 에서의 넷, 밑줄 이스케이프, 쪼개다 |
+| cross-validation | 밑줄 이스케이프, 블록 뒤 를 와 이다, 블록 합 범위, 에서의 셋, 증명의 요지, 각주 위치 셋, 자리, 와의 |
+| difference-in-differences | 다음과 같다, 문장 재구성 |
+| generalized-linear-models | text, qquad 를 gathered 로, 블록 합 범위, 인라인 합, 다음과 같다, 다음이, 자리, 피동, 블록 소개 |
+| instrumental-variables | 다음과 같다, 다음 셋, 밑줄 이스케이프, 에서의 제목, 다음이, 피동 |
+| kernel-density-estimation | qquad 와 aligned 를 gathered 로, tfrac, 블록 합 범위, 인라인 합, 증명의 요지, 자리, 에서의, 상자 핵 효율 7% 를 8% 로, 피동 |
 
 ## 남긴 문제
 

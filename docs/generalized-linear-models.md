@@ -10,27 +10,27 @@
 
 그래서 예측값을 발병 확률로 쓸 수 없다. 오차의 등분산 가정도 맞지 않는다. $y_i$ 가 확률 $p_i$ 의 Bernoulli 이면 분산이 $p_i(1-p_i)$ 이고 평균과 함께 변한다.
 
-확률 $p_i$ 를 직선에 바로 올려놓아서 구간을 벗어났으니, $p_i$ 를 [실수](real-numbers.md) 전체로 퍼뜨린 뒤에 직선을 올린다. 비율 $p_i/(1-p_i)$ 는 $p_i$ 가 $0$ 에서 $1$ 로 갈 때 $0$ 에서 $+\infty$ 로 가고, 로그를 취하면 $-\infty$ 에서 $+\infty$ 로 간다. 그래서 $\log(p_i/(1-p_i))=\beta_0+\beta_1 x_i$ 로 둔다. $p_i$ 에 대해 풀면 $p_i=1/(1+e^{-\beta_0-\beta_1x_i})$ 이고 어떤 계수에서도 값이 $(0,1)$ 안이다.
+확률 $p_i$ 를 직선에 바로 두어서 구간을 벗어났으니, $p_i$ 를 [실수](real-numbers.md) 전체로 퍼뜨린 뒤에 직선을 둔다. 비율 $p_i/(1-p_i)$ 는 $p_i$ 가 $0$ 에서 $1$ 로 갈 때 $0$ 에서 $+\infty$ 로 가고, 로그를 취하면 $-\infty$ 에서 $+\infty$ 로 간다. 그래서 $\log(p_i/(1-p_i))=\beta_0+\beta_1 x_i$ 로 둔다. $p_i$ 에 대해 풀면 $p_i=1/(1+e^{-\beta_0-\beta_1x_i})$ 이고 어떤 계수에서도 값이 $(0,1)$ 안이다.
 
-Bernoulli 밀도를 다음처럼 적는다.
+Bernoulli 밀도는 다음 등식으로 다시 쓸 수 있다.
 
 $$
 p^y(1-p)^{1-y}=\exp\Bigl(y\log\frac{p}{1-p}+\log(1-p)\Bigr)
 $$
 
-그러면 지수에서 $y$ 에 곱해지는 양이 $\log(p/(1-p))$ 다. [지수족](exponential-families.md)에서 이 양을 자연모수라 하므로, 위에서 직선을 올려놓은 자리는 Bernoulli 의 자연모수다. 반응분포를 [Poisson 분포](poisson-distribution.md)로 바꾸면 자연모수가 $\log\lambda_i$ 이고 같은 규칙이 $\log\lambda_i=\beta_0+\beta_1x_i$ 를 준다. 반응분포의 자연모수에 직선을 두는 이 규칙을 정준연결이라 부른다.
+그러면 지수에서 $y$ 에 곱해지는 양이 $\log(p/(1-p))$ 다. [지수족](exponential-families.md)에서 이 양을 자연모수라 하므로, 위에서 직선을 둔 곳은 Bernoulli 의 자연모수다. 반응분포를 [Poisson 분포](poisson-distribution.md)로 바꾸면 자연모수가 $\log\lambda_i$ 이고 같은 규칙이 $\log\lambda_i=\beta_0+\beta_1x_i$ 를 준다. 반응분포의 자연모수에 직선을 두는 이 규칙을 정준연결이라 부른다.
 
 # 정의
 
 일반화선형모형은 세 가지로 정해진다.
 
-반응 $y_i$ 는 자연모수 $\theta_i$ 의 지수족을 따른다.
+반응 $y_i$ 는 자연모수 $\theta_i$ 의 다음 지수족을 따른다.
 
 $$
 p(y_i\mid\theta_i)=h(y_i)\exp\big(\theta_i y_i-A(\theta_i)\big)
 $$
 
-설명변수 $x_i\in\mathbb R^d$ 와 계수 $\beta$ 로 만든 $\eta_i=x_i^{\top}\beta$ 를 **선형예측자(linear predictor)** 라 한다. 평균 $\mu_i=\mathbb E[y_i]$ 를 선형예측자에 잇는 단조함수 $g$ 를 **연결함수(link function)** 라 한다.
+설명변수 $x_i\in\mathbb R^d$ 와 계수 $\beta$ 로 만든 $\eta_i=x_i^{\top}\beta$ 를 **선형예측자(linear predictor)** 라 한다. 평균 $\mu_i=\mathbb E\lbrack y_i\rbrack$ 를 다음 식처럼 선형예측자에 잇는 단조함수 $g$ 를 **연결함수(link function)** 라 한다.
 
 $$
 g(\mu_i)=\eta_i=x_i^{\top}\beta
@@ -38,7 +38,7 @@ $$
 
 지수족에서 $\mu_i=A'(\theta_i)$ 이므로, $g=(A')^{-1}$ 로 잡으면 $\theta_i=\eta_i$ 가 된다. 이 $g$ 를 **정준연결함수(canonical link function)** 라 하고, 아래의 성질은 모두 이 경우를 말한다.
 
-직관 절의 발병 모형은 반응이 Bernoulli, $x_i=(1,\text{검사값})$, $g(\mu)=\log(\mu/(1-\mu))$ 인 경우다. 계수가 $\beta=(-4,1)$ 이면 검사값 $4$ 인 환자는 $\eta=0$ 이어서 $\mu=0.5$ 이고, 검사값 $6$ 인 환자는 $\eta=2$ 이어서 $\mu=1/(1+e^{-2})\approx 0.88$ 이다. 이 모형을 [로지스틱 회귀](logistic-regression.md)라 한다.
+직관 절의 발병 모형은 반응이 Bernoulli, 검사값이 $s_i$ 일 때 $x_i=(1,s_i)$, $g(\mu)=\log(\mu/(1-\mu))$ 인 경우다. 계수가 $\beta=(-4,1)$ 이면 검사값 $4$ 인 환자는 $\eta=0$ 이어서 $\mu=0.5$ 이고, 검사값 $6$ 인 환자는 $\eta=2$ 이어서 $\mu=1/(1+e^{-2})\approx 0.88$ 이다. 이 모형을 [로지스틱 회귀](logistic-regression.md)라 한다.
 
 ## 반응분포별 정준연결
 
@@ -53,17 +53,20 @@ $$
 
 ## 분산함수
 
-지수족에서 $\mathrm{Var}(y_i)=A''(\theta_i)$ 이고, $\theta_i$ 를 $\mu_i$ 로 바꿔 쓰면 분산이 평균의 함수가 된다. 이 함수 $V$ 를 **분산함수(variance function)** 라 한다.
+지수족에서 $\mathrm{Var}(y_i)=A''(\theta_i)$ 이고, $\theta_i$ 를 $\mu_i$ 로 바꿔 쓰면 분산이 평균의 함수가 된다. 이 함수 $V$ 를 **분산함수(variance function)** 라 하며, 분산과 분산함수는 다음 두 식이다.
 
 $$
-\mathrm{Var}(y_i)=\phi\thinspace V(\mu_i),\qquad V=A''\circ(A')^{-1}
+\begin{gathered}
+\mathrm{Var}(y_i)=\phi\thinspace V(\mu_i)\cr
+V=A''\circ(A')^{-1}
+\end{gathered}
 $$
 
 $\phi$ 는 산포모수(dispersion parameter)이고, Bernoulli 와 Poisson 에서는 $\phi=1$ 이다. Bernoulli 에서 $V(\mu)=\mu(1-\mu)$, Poisson 에서 $V(\mu)=\mu$, 정규에서 $V(\mu)=1$ 이다. 발병 모형의 검사값 $6$ 인 환자는 분산이 $0.88\cdot 0.12\approx 0.11$ 이고, 검사값 $4$ 인 환자는 $0.25$ 다.
 
 ## 이탈도
 
-관측마다 모수를 따로 두어 $\hat\mu_i=y_i$ 로 맞춘 모형을 포화모형(saturated model)이라 한다. 포화모형의 로그가능도에서 적합모형의 로그가능도를 뺀 값의 두 배를 **이탈도(deviance)** 라 한다.
+관측마다 모수를 따로 두어 $\hat\mu_i=y_i$ 로 맞춘 모형을 포화모형(saturated model)이라 한다. **이탈도(deviance)** 는 포화모형의 로그가능도에서 적합모형의 로그가능도를 뺀 값의 두 배, 곧 다음 값이다.
 
 $$
 D=2\big(\ell_{\mathrm{sat}}-\ell(\hat\beta)\big)
@@ -75,23 +78,23 @@ Bernoulli 반응에서는 $\ell_{\mathrm{sat}}=0$ 이므로 $D=-2\ell(\hat\beta)
 
 ## 로그가능도의 오목성
 
-정준연결에서 로그가능도는 다음과 같다.
+정준연결에서 로그가능도는 다음 합이다.
 
 $$
-\ell(\beta)=\sum_{i=1}^{n}\big(y_i\thinspace x_i^{\top}\beta-A(x_i^{\top}\beta)\big)+\text{const}
+\ell(\beta)=\sum\big(y_i\thinspace x_i^{\top}\beta-A(x_i^{\top}\beta)\big)+c
 $$
 
-$A$ 가 볼록이고 $\beta\mapsto x_i^{\top}\beta$ 가 선형이므로 $A(x_i^{\top}\beta)$ 는 $\beta$ 의 볼록함수다. 따라서 $\ell$ 은 오목하고 국소 최대가 전역 최대다. 설계행렬 $X$ 가 열완전계수(full column rank)이고 지수족이 최소 표현이면 $\ell$ 이 엄격오목이라 최대점이 유일하다.
+합은 $i=1$ 부터 $n$ 까지 걸치고, $c$ 는 $\beta$ 와 무관한 상수다. $A$ 가 볼록이고 $\beta\mapsto x_i^{\top}\beta$ 가 선형이므로 $A(x_i^{\top}\beta)$ 는 $\beta$ 의 볼록함수다. 따라서 $\ell$ 은 오목하고 국소 최대가 전역 최대다. 설계행렬 $X$ 가 열완전계수(full column rank)이고 지수족이 최소 표현이면 $\ell$ 이 엄격오목이라 최대점이 유일하다.
 
 ## 점수방정식
 
-$\ell$ 을 미분하면 $A'(\eta_i)=\mu_i$ 이므로 다음이 나온다.
+$\ell$ 을 미분하면 $A'(\eta_i)=\mu_i$ 이므로 다음 점수방정식이 나온다.
 
 $$
 \nabla\ell(\beta)=X^{\top}\big(y-\mu(\beta)\big)=0
 $$
 
-설명변수로 가중한 적합값의 합이 관측값의 합과 같다. 절편을 넣으면 첫 좌표가 $\sum_i y_i=\sum_i\hat\mu_i$ 를 준다. 이 식은 지수족의 최대가능도 조건 "평균모수가 표본평균과 같다" 에 해당한다.
+설명변수로 가중한 적합값의 합이 관측값의 합과 같다. 절편을 넣으면 첫 좌표는 관측값 $y_i$ 의 합과 적합값 $\hat\mu_i$ 의 합이 같다는 식이다. 이 식은 지수족의 최대가능도 조건 "평균모수가 표본평균과 같다" 에 해당한다.
 
 ## 반복 가중최소제곱
 
@@ -115,7 +118,7 @@ function irls(X, y, A1, A2, steps) {
 
 ## 이탈도 차이의 근사
 
-중첩된 두 모형의 이탈도 차이는 정칙 조건에서 자유도가 모수 개수 차이인 [카이제곱 분포](chi-squared-distribution.md)로 근사된다. 그래서 [가설검정](hypothesis-testing.md)의 [가능도비 검정](likelihood-ratio-test.md)으로 회귀 모형을 비교한다.
+중첩된 두 모형의 이탈도 차이는 정칙 조건에서 자유도가 모수 개수 차이인 [카이제곱 분포](chi-squared-distribution.md)로 근사할 수 있다. 그래서 [가설검정](hypothesis-testing.md)의 [가능도비 검정](likelihood-ratio-test.md)으로 회귀 모형을 비교한다.
 
 ## 추정값의 존재
 

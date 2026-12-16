@@ -8,7 +8,7 @@
 
 # 직관
 
-사람의 절반은 건강에 신경 쓰고($U=1$) 절반은 그렇지 않다($U=0$). 권유 $Z$ 는 동전으로 정한다. 복용 $T$ 의 확률은 다음 표와 같다.
+사람의 절반은 건강에 신경 쓰고($U=1$) 절반은 그렇지 않다($U=0$). 권유 $Z$ 는 동전으로 정한다. 복용 $T$ 의 확률은 다음 표의 값이다.
 
 | 복용 확률 | 권유 받음 | 권유 못 받음 |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ graph LR
 
 ## 도구변수의 조건
 
-치료 $T$, 결과 $Y$, 관찰하지 못한 교란 요인 $U$ 가 있을 때 변수 $Z$ 가 다음 셋을 만족하면 $Z$ 를 **도구변수** 라 한다.
+치료 $T$, 결과 $Y$, 관찰하지 못한 교란 요인 $U$ 가 있을 때 변수 $Z$ 가 아래 조건들을 만족하면 $Z$ 를 **도구변수** 라 한다.
 
 1. 관련성(relevance). $Z$ 가 $T$ 와 상관이 있다.
 2. 배제 제약(exclusion restriction). $Z$ 는 $T$ 를 거치지 않고는 $Y$ 에 영향을 주지 않는다.
@@ -43,29 +43,29 @@ graph LR
 
 ## Wald 추정량
 
-$Z$ 가 $0$ 과 $1$ 의 두 값이면 다음을 **Wald 추정량(Wald estimator)** 이라 한다.
+$Z$ 가 $0$ 과 $1$ 의 두 값이면 다음 값을 **Wald 추정량(Wald estimator)** 이라 한다.
 
 $$
-\beta\_{\mathrm{Wald}}=\frac{E\lbrack Y\mid Z=1\rbrack-E\lbrack Y\mid Z=0\rbrack}{E\lbrack T\mid Z=1\rbrack-E\lbrack T\mid Z=0\rbrack}
+\beta_{\mathrm{Wald}}=\frac{E\lbrack Y\mid Z=1\rbrack-E\lbrack Y\mid Z=0\rbrack}{E\lbrack T\mid Z=1\rbrack-E\lbrack T\mid Z=0\rbrack}
 $$
 
 직관 절에서 분자는 $0.8$, 분모는 $0.4$ 이고 값은 $2$ 다. 자료에서는 기댓값을 집단 평균으로 바꾼다.
 
 ## 두 단계 최소제곱
 
-치료와 도구변수가 여럿이면 [선형회귀](linear-regression.md)를 두 번 한다. 먼저 치료의 열 $X$ 를 도구변수의 열 $W$ 에 회귀시켜 적합값 $\hat X=W(W^\top W)^{-1}W^\top X$ 를 얻고, 다음으로 $Y$ 를 $\hat X$ 에 회귀시킨다. 이것을 **두 단계 최소제곱(two-stage least squares, 2SLS)** 이라 하고, 추정량은 다음과 같다.
+치료와 도구변수가 여럿이면 [선형회귀](linear-regression.md)를 두 번 한다. 먼저 치료의 열 $X$ 를 도구변수의 열 $W$ 에 회귀시켜 적합값 $\hat X=W(W^\top W)^{-1}W^\top X$ 를 얻고, 다음으로 $Y$ 를 $\hat X$ 에 회귀시킨다. 이것을 **두 단계 최소제곱(two-stage least squares, 2SLS)** 이라 한다. 추정량은 다음 식이다.
 
 $$
-\hat\beta\_{\mathrm{2SLS}}=(\hat X^\top X)^{-1}\hat X^\top Y
+\hat\beta_{\mathrm{2SLS}}=(\hat X^\top X)^{-1}\hat X^\top Y
 $$
 
 도구변수의 수와 치료의 수가 같으면 $\hat\beta=(W^\top X)^{-1}W^\top Y$ 이고, 치료와 도구변수가 하나씩이면 표본 공분산의 비 $\widehat{\mathrm{Cov}}(Z,Y)/\widehat{\mathrm{Cov}}(Z,T)$ 다.
 
 # 성질
 
-## 선형 모형에서의 일치성
+## 선형 모형의 일치성
 
-$Y=\alpha+\beta T+\varepsilon$ 이고 $\varepsilon$ 이 $U$ 를 담아 $T$ 와는 상관이 있지만 $Z$ 와는 상관이 없다고 한다. 양변과 $Z$ 의 공분산을 취하면 $\mathrm{Cov}(Z,\varepsilon)=0$ 이므로 다음이 나온다.
+$Y=\alpha+\beta T+\varepsilon$ 이고 $\varepsilon$ 이 $U$ 를 담아 $T$ 와는 상관이 있지만 $Z$ 와는 상관이 없다고 하자. 양변과 $Z$ 의 공분산을 취하면 $\mathrm{Cov}(Z,\varepsilon)=0$ 이므로 다음 등식이 나온다.
 
 $$
 \beta=\frac{\mathrm{Cov}(Z,Y)}{\mathrm{Cov}(Z,T)}
@@ -75,7 +75,7 @@ $$
 
 ## 약한 도구변수
 
-$\mathrm{Cov}(Z,T)$ 가 $0$ 에 가까우면 분모의 표본 오차가 커져 추정량의 분산이 커지고, 유한 표본에서 최소제곱 추정량 쪽으로 치우친다. 첫 단계 회귀의 $F$ 통계량이 $10$ 보다 작으면 약한 도구변수로 보는 경험 규칙이 쓰인다(Staiger–Stock 1997).
+$\mathrm{Cov}(Z,T)$ 가 $0$ 에 가까우면 분모의 표본 오차가 커져 추정량의 분산이 커지고, 유한 표본에서 최소제곱 추정량 쪽으로 치우친다. 첫 단계 회귀의 $F$ 통계량이 $10$ 보다 작으면 약한 도구변수로 보는 경험 규칙이 있다(Staiger–Stock 1997).
 
 ## 국소 평균 처리 효과
 
