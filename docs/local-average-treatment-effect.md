@@ -4,7 +4,7 @@
 
 **국소 평균 처리 효과(local average treatment effect, LATE)** 는 권유를 받느냐에 따라 치료를 받기도 하고 안 받기도 하는 사람들만의 평균 치료 효과다. 비타민을 먹으라는 문자를 동전 던지기로 보냈더니, 문자와 상관없이 늘 먹는 사람, 늘 안 먹는 사람, 문자를 받아야 먹는 사람이 섞여 있다고 하자. 효과가 사람마다 다르면 [도구변수](instrumental-variables.md)의 Wald 추정량은 전체 평균 효과가 아니다.
 
-문자가 복용을 줄이는 사람이 없다고 가정하면, Wald 추정량은 문자를 받아야 먹는 사람들의 평균 효과와 정확히 같다. 이 사람들이 누구인지는 하나하나 가릴 수 없지만, 그들의 비율과 평균은 자료에서 구해진다.
+문자가 복용을 줄이는 사람이 없다고 가정하면, Wald 추정량은 문자를 받아야 먹는 사람들의 평균 효과와 정확히 같다. 이 사람들이 누구인지는 하나하나 가릴 수 없지만, 그들의 비율과 평균은 자료에서 구할 수 있다.
 
 # 직관
 
@@ -31,7 +31,7 @@ $(T(0),T(1))$ 에 따라 사람을 네 부류로 나눈다. 표의 칸은 각 �
 
 직관 절의 문자를 받아야 먹는 사람이 순응자다. $T(1)\ge T(0)$ 이 모든 사람에게 성립하는 것, 곧 거스르는 사람이 없는 것을 **단조성(monotonicity)** 이라 한다.
 
-순응자의 평균 효과를 **국소 평균 처리 효과** 라 한다.
+순응자의 평균 효과, 곧 다음 값을 **국소 평균 처리 효과** 라 한다.
 
 $$
 \mathrm{LATE}=E\lbrack Y(1)-Y(0)\mid T(1)\gt T(0)\rbrack
@@ -43,13 +43,13 @@ $$
 
 ## Imbens–Angrist 정리
 
-$Z$ 가 $(T(0),T(1),Y(0),Y(1))$ 과 독립이고, 단조성이 성립하고, 순응자의 비율이 $0$ 보다 크면 Wald 추정량은 국소 평균 처리 효과와 같다[^1].
+$Z$ 가 $(T(0),T(1),Y(0),Y(1))$ 과 독립이고, 단조성이 성립하고, 순응자의 비율이 $0$ 보다 크면 Wald 추정량이 국소 평균 처리 효과와 같다는 다음 등식이 성립한다[^1].
 
 $$
 \frac{E\lbrack Y\mid Z=1\rbrack-E\lbrack Y\mid Z=0\rbrack}{E\lbrack T\mid Z=1\rbrack-E\lbrack T\mid Z=0\rbrack}=E\lbrack Y(1)-Y(0)\mid T(1)\gt T(0)\rbrack
 $$
 
-$Y(T(z))=Y(0)+T(z)\thinspace(Y(1)-Y(0))$ 이다. 독립성으로 $E\lbrack Y\mid Z=z\rbrack=E\lbrack Y(T(z))\rbrack$ 이므로 분자는 다음과 같다.
+$Y(T(z))=Y(0)+T(z)\thinspace(Y(1)-Y(0))$ 이다. 독립성으로 $E\lbrack Y\mid Z=z\rbrack=E\lbrack Y(T(z))\rbrack$ 이므로 분자는 다음 기댓값이다.
 
 $$
 E\lbrack (T(1)-T(0))(Y(1)-Y(0))\rbrack
@@ -63,7 +63,7 @@ $$
 
 ## 순응자의 평균 결과
 
-순응자는 한 사람씩 가려지지 않지만, 순응자의 잠재 결과의 평균은 자료에서 구해진다[^2].
+순응자를 한 사람씩 가릴 수는 없지만, 순응자의 잠재 결과의 평균은 자료에서 구할 수 있다[^2]. $Y(1)$ 의 평균은 다음 식이다.
 
 $$
 E\lbrack Y(1)\mid T(1)\gt T(0)\rbrack=\frac{E\lbrack YT\mid Z=1\rbrack-E\lbrack YT\mid Z=0\rbrack}{E\lbrack T\mid Z=1\rbrack-E\lbrack T\mid Z=0\rbrack}

@@ -6,7 +6,7 @@
 
 # 직관
 
-공부 시간 $x$ 와 합격 여부 $y\in\lbrace 0,1\rbrace$ 를 모은 자료에 [일반화선형모형](generalized-linear-models.md) 문서의 발병 모형과 같은 꼴을 맞춘다. 계수가 $\beta_0=-4$, $\beta_1=1$ 로 나왔다고 하자. 합격 확률 $p$ 는 다음과 같다.
+공부 시간 $x$ 와 합격 여부 $y\in\lbrace 0,1\rbrace$ 를 모은 자료에 [일반화선형모형](generalized-linear-models.md) 문서의 발병 모형과 같은 꼴을 맞춘다. 계수가 $\beta_0=-4$, $\beta_1=1$ 로 나왔다고 하자. 합격 확률 $p$ 는 다음 식이다.
 
 $$
 p=\frac{1}{1+e^{-(-4+x)}}
@@ -36,30 +36,35 @@ $$
 
 확률 $p$ 에 대해 $p/(1-p)$ 를 **오즈(odds)**, $\log\bigl(p/(1-p)\bigr)$ 를 **로그 오즈(log odds)** 또는 로짓(logit)이라 한다. 모형은 로그 오즈가 $x^{\top}\beta$ 라는 것과 같다. 두 확률의 오즈의 비를 **오즈비(odds ratio)** 라 한다. 직관 절에서 한 시간 차이의 오즈비가 $e$ 다.
 
-자료 $(x_i,y_i)$ $(i=1,\dots,n)$ 의 음의 로그가능도를 **로지스틱 손실(logistic loss)** 이라 한다. $p_i=\sigma(x_i^{\top}\beta)$ 라 하면 다음과 같다.
+자료 $(x_i,y_i)$ $(i=1,\dots,n)$ 의 음의 로그가능도를 **로지스틱 손실(logistic loss)** 이라 한다. $p_i=\sigma(x_i^{\top}\beta)$ 라 하면 로지스틱 손실은 다음 합이다.
 
 $$
-L(\beta)=-\sum_{i=1}^n\Bigl(y_i\log p_i+(1-y_i)\log(1-p_i)\Bigr)
+L(\beta)=-\sum\Bigl(y_i\log p_i+(1-y_i)\log(1-p_i)\Bigr)
 $$
 
-각 항은 관측 분포와 모형 분포의 교차 엔트로피(cross-entropy)이므로 교차 엔트로피 손실이라고도 한다. $\hat\beta$ 는 $L$ 을 최소로 하는 값이다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. 각 항은 관측 분포와 모형 분포의 교차 엔트로피(cross-entropy)이므로 교차 엔트로피 손실이라고도 한다. $\hat\beta$ 는 $L$ 을 최소로 하는 값이다.
 
 # 성질
 
 ## 로지스틱 함수의 항등식
 
-$\sigma(-t)=1-\sigma(t)$ 이고 $\sigma'(t)=\sigma(t)\bigl(1-\sigma(t)\bigr)$ 다. 첫째 식에서 $s_i=2y_i-1\in\lbrace -1,1\rbrace$ 로 두면 손실이 다음 꼴로 적힌다.
+$\sigma(-t)=1-\sigma(t)$ 이고 $\sigma'(t)=\sigma(t)\bigl(1-\sigma(t)\bigr)$ 다. 첫째 식에서 $s_i=2y_i-1\in\lbrace -1,1\rbrace$ 로 두면 손실을 다음 합으로 적을 수 있다.
 
 $$
-L(\beta)=\sum_{i=1}^n\log\bigl(1+e^{-s_ix_i^{\top}\beta}\bigr)
+L(\beta)=\sum\log\bigl(1+e^{-s_ix_i^{\top}\beta}\bigr)
 $$
+
+합은 $i=1$ 부터 $n$ 까지 걸친다.
 
 ## 기울기와 볼록성
 
-둘째 식으로 미분하면 다음이 나온다.
+둘째 식으로 미분하면 다음 기울기와 Hessian 이 나온다.
 
 $$
-\nabla L(\beta)=X^{\top}(p-y),\qquad\nabla^2L(\beta)=X^{\top}WX
+\begin{gathered}
+\nabla L(\beta)=X^{\top}(p-y)\cr
+\nabla^2L(\beta)=X^{\top}WX
+\end{gathered}
 $$
 
 $X$ 는 $x_i^{\top}$ 를 행으로 쌓은 행렬이고 $W=\mathrm{diag}\bigl(p_i(1-p_i)\bigr)$ 다. $W$ 의 대각 성분이 양수이므로 [Hessian 행렬](hessian.md)이 양의 준정부호이고 $L$ 은 볼록이다. 그래서 [경사하강법](gradient-descent.md)과 [Newton 법](newton-method.md)이 국소 최소에 갇히지 않는다. Newton 법의 각 단계는 일반화선형모형 문서의 반복 가중최소제곱 한 번이다.
@@ -74,21 +79,21 @@ $\varepsilon$ 이 표준 [로지스틱 분포](logistic-distribution.md)를 따�
 
 ## 완전 분리와 정칙화
 
-어떤 $\beta$ 가 모든 $i$ 에서 $s_ix_i^{\top}\beta\gt 0$ 을 만족하면 자료가 **완전 분리(complete separation)** 되었다고 한다. 이때 $t\to\infty$ 에서 $L(t\beta)\to 0$ 이고 $L$ 은 양수이므로 최소점이 없다. 직관 절에서 $4$ 시간 미만은 모두 불합격, 초과는 모두 합격이면 $\beta_1$ 이 한없이 커진다.
+어떤 $\beta$ 가 모든 $i$ 에서 $s_ix_i^{\top}\beta\gt 0$ 을 만족하면 그 자료를 **완전 분리(complete separation)** 된 자료라 한다. 이때 $t\to\infty$ 에서 $L(t\beta)\to 0$ 이고 $L$ 은 양수이므로 최소점이 없다. 직관 절에서 $4$ 시간 미만은 모두 불합격, 초과는 모두 합격이면 $\beta_1$ 이 한없이 커진다.
 
 $L$ 에 $\lambda\Vert\beta\Vert^2/2$ $(\lambda\gt 0)$ 를 더하면 함수가 엄격볼록이고 무한대에서 발산하므로 최소점이 하나 존재한다. 이것이 로지스틱 회귀의 [정칙화](regularization.md)다.
 
 ## 다항 로지스틱 회귀
 
-부류가 $K$ 개이면 부류마다 계수 $\beta_k$ 를 두고 다음과 같이 둔다.
+부류가 $K$ 개이면 부류마다 계수 $\beta_k$ 를 두고 다음 확률을 쓴다.
 
 $$
-P(y=k\mid x)=\frac{e^{x^{\top}\beta_k}}{\sum_{j=1}^Ke^{x^{\top}\beta_j}}
+P(y=k\mid x)=\frac{e^{x^{\top}\beta_k}}{\sum e^{x^{\top}\beta_j}}
 $$
 
-우변의 함수를 **softmax 함수(softmax function)** 라 하고, 이 모형을 다항 로지스틱 회귀(multinomial logistic regression)라 한다. $K=2$ 이면 $\beta=\beta_1-\beta_0$ 인 로지스틱 회귀와 같다. 반응이 [다항분포](multinomial-distribution.md)인 일반화선형모형의 정준연결이 이 모형을 준다.
+분모의 합은 $j=1$ 부터 $K$ 까지 걸친다. 우변의 함수를 **softmax 함수(softmax function)** 라 하고, 이 모형을 다항 로지스틱 회귀(multinomial logistic regression)라 한다. $K=2$ 이면 $\beta=\beta_1-\beta_0$ 인 로지스틱 회귀와 같다. 반응이 [다항분포](multinomial-distribution.md)인 일반화선형모형의 정준연결이 이 모형을 준다.
 
-## 사례 대조 표집에서의 불변성
+## 사례 대조 표집의 불변성
 
 $y=1$ 인 개체와 $y=0$ 인 개체를 서로 다른 비율로 뽑아도 절편을 뺀 계수의 최대가능도 추정은 그대로이고 절편만 표집 비율의 로그만큼 바뀐다[^1]. 드문 질병의 환자와 비환자를 따로 모은 사례 대조 연구(case-control study)에서도 오즈비를 추정할 수 있는 근거다.
 

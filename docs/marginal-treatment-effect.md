@@ -8,7 +8,7 @@
 
 [국소 평균 처리 효과](local-average-treatment-effect.md) 문서의 비타민 예를 이어 간다. 사람마다 귀찮음의 정도 $u$ 가 $0$ 과 $1$ 사이에 고르게 퍼져 있고, 복용률이 $p$ 가 되도록 문자를 보내면 귀찮음이 $p$ 이하인 사람이 먹는다. 먹지 않을 때의 건강 점수는 모두 $5$ 이고, 귀찮음이 $u$ 인 사람이 먹으면 점수가 $4-4u$ 오른다.
 
-복용률이 $p$ 일 때 평균 점수는 먹은 사람들의 상승분을 더해 다음과 같다.
+복용률이 $p$ 일 때 평균 점수는 먹은 사람들의 상승분을 더한 다음 식이다.
 
 $$
 E\lbrack Y\mid p\rbrack=5+\int_0^p(4-4u)\thinspace du=5+4p-2p^2
@@ -28,25 +28,25 @@ $$
 T=\mathbf 1\lbrack U_D\le P(Z)\rbrack
 $$
 
-$U_D$ 는 $0$ 과 $1$ 사이의 균등분포를 따르고 $Z$ 와 독립인 변수로, 치료를 꺼리는 정도다. 직관 절의 귀찮음 $u$ 가 $U_D$ 다.
+$U_D$ 는 $0$ 과 $1$ 사이의 균등분포를 따르고 $Z$ 와 독립인 변수로, 치료를 꺼리는 정도다. 직관 절의 귀찮음 $u$ 가 $U_D$ 다. 다음 값을 **한계 처리 효과** 라 한다.
 
 $$
 \mathrm{MTE}(u)=E\lbrack Y(1)-Y(0)\mid U_D=u\rbrack
 $$
 
-를 **한계 처리 효과** 라 한다. 직관 절에서 $\mathrm{MTE}(u)=4-4u$ 다.
+직관 절에서 $\mathrm{MTE}(u)=4-4u$ 다.
 
 # 성질
 
 ## 국소 도구변수 공식
 
-$Z$ 가 $(U_D,Y(0),Y(1))$ 과 독립이면, $P(Z)$ 가 취하는 값의 집합 안의 $p$ 에서 다음이 성립한다[^1].
+$Z$ 가 $(U_D,Y(0),Y(1))$ 과 독립이면, $P(Z)$ 가 취하는 값의 집합 안의 $p$ 에서 다음 등식이 성립한다[^1].
 
 $$
 \mathrm{MTE}(p)=\frac{d}{dp}E\lbrack Y\mid P(Z)=p\rbrack
 $$
 
-독립성과 치료 규칙에서 다음이 나온다.
+독립성과 치료 규칙에서 다음 등식이 나온다.
 
 $$
 E\lbrack Y\mid P(Z)=p\rbrack=\int_0^p E\lbrack Y(1)\mid U_D=u\rbrack\thinspace du+\int_p^1 E\lbrack Y(0)\mid U_D=u\rbrack\thinspace du
@@ -56,25 +56,25 @@ $$
 
 ## 평균 효과의 가중 평균 표현
 
-평균 치료 효과(average treatment effect, ATE), 국소 평균 처리 효과(local average treatment effect, LATE), 치료받은 사람의 평균 효과(average treatment effect on the treated, ATT)는 모두 한계 처리 효과의 가중 평균이다[^2].
+평균 치료 효과(average treatment effect, ATE), 국소 평균 처리 효과(local average treatment effect, LATE), 치료받은 사람의 평균 효과(average treatment effect on the treated, ATT)는 모두 다음 세 등식처럼 한계 처리 효과의 가중 평균이다[^2].
 
 $$
-\begin{aligned}
-\mathrm{ATE}&=\int_0^1\mathrm{MTE}(u)\thinspace du\cr
-\mathrm{LATE}(p',p)&=\frac{1}{p-p'}\int\_{p'}^{p}\mathrm{MTE}(u)\thinspace du\cr
-\mathrm{ATT}&=\int_0^1\mathrm{MTE}(u)\thinspace\frac{P(P(Z)\gt u)}{E\lbrack P(Z)\rbrack}\thinspace du
-\end{aligned}
+\begin{gathered}
+\mathrm{ATE}=\int_0^1\mathrm{MTE}(u)\thinspace du\cr
+\mathrm{LATE}(p',p)=\frac{1}{p-p'}\int_{p'}^{p}\mathrm{MTE}(u)\thinspace du\cr
+\mathrm{ATT}=\int_0^1\mathrm{MTE}(u)\thinspace\frac{P(P(Z)\gt u)}{E\lbrack P(Z)\rbrack}\thinspace du
+\end{gathered}
 $$
 
 $\mathrm{LATE}(p',p)$ 는 성향 점수를 $p'$ 에서 $p$ 로 올렸을 때 새로 치료를 받는 사람들의 평균 효과다. 직관 절의 $2.6$ 은 $\mathrm{LATE}(0.2,0.5)$ 다. ATT 의 가중치는 귀찮음이 $u$ 인 사람이 치료받을 확률에 비례하므로 꺼림이 작은 쪽에 무게가 실린다.
 
 ## 식별되는 범위
 
-국소 도구변수 공식은 $P(Z)$ 가 취하는 값에서만 한계 처리 효과를 정한다. 직관 절처럼 성향 점수가 $0.2$ 에서 $0.8$ 사이만 움직이면 ATE 의 적분 가운데 $\lbrack 0,0.2\rbrack$ 과 $\lbrack 0.8,1\rbrack$ 구간이 자료로 정해지지 않는다. ATE 를 식별하려면 $P(Z)$ 의 값이 $0$ 과 $1$ 에 얼마든지 가까워야 한다[^2].
+국소 도구변수 공식은 $P(Z)$ 가 취하는 값에서만 한계 처리 효과를 정한다. 직관 절처럼 성향 점수가 $0.2$ 에서 $0.8$ 사이만 움직이면 ATE 의 적분 가운데 $\lbrack 0,0.2\rbrack$ 과 $\lbrack 0.8,1\rbrack$ 구간을 자료로 정할 수 없다. ATE 를 식별하려면 $P(Z)$ 의 값이 $0$ 과 $1$ 에 얼마든지 가까워야 한다[^2].
 
-## 단조성과의 동치
+## 단조성과 동치인 꼴
 
-이진 도구변수에서 국소 평균 처리 효과 문서의 독립성과 단조성은 정의 절의 꼴 $T=\mathbf 1\lbrack U_D\le P(Z)\rbrack$ 로 치료가 정해진다는 가정과 동치다[^3]. 그래서 한계 처리 효과는 Imbens–Angrist 정리와 같은 가정 위에서 정의된다.
+이진 도구변수에서 국소 평균 처리 효과 문서의 독립성과 단조성은 정의 절의 꼴 $T=\mathbf 1\lbrack U_D\le P(Z)\rbrack$ 로 치료가 정해진다는 가정과 동치다[^3]. 그래서 한계 처리 효과를 Imbens–Angrist 정리와 같은 가정 위에서 정의할 수 있다.
 
 # 활용
 

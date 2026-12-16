@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 118 / 279. 다음 문서는 119번 lepski-method.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 128 / 279. 다음 문서는 129번 minimum-covariance-determinant.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -126,6 +126,16 @@
 | generalized-linear-models | text, qquad 를 gathered 로, 블록 합 범위, 인라인 합, 다음과 같다, 다음이, 자리, 피동, 블록 소개 |
 | instrumental-variables | 다음과 같다, 다음 셋, 밑줄 이스케이프, 에서의 제목, 다음이, 피동 |
 | kernel-density-estimation | qquad 와 aligned 를 gathered 로, tfrac, 블록 합 범위, 인라인 합, 증명의 요지, 자리, 에서의, 상자 핵 효율 7% 를 8% 로, 피동 |
+| lepski-method | 선택 규칙의 text 를 문장으로, 다음이, 다음 등식, 피동 |
+| local-asymptotic-normality | 밑줄 이스케이프, 블록 곱 범위, 인라인 합, qquad 를 문장으로, LAN 정의 재구성, 피동 |
+| local-average-treatment-effect | 다음 값, 다음 기댓값, 다음 등식, 피동 |
+| logistic-regression | qquad 를 gathered 로, 블록 합 범위, softmax 분모 범위, 사례 대조 제목, 피동 |
+| m-estimators | 인라인 합, arg min 표기, Huber 를 gathered 와 cases 로, 증명의 요지 셋, 인용 위치, 다음 수렴 |
+| breakdown-point | 다음 값, 자리, 증명의 요지, LMS 중앙값 범위, 에서의, 긴 인라인 수식, 피동 |
+| manski-bounds | 다음 값, 피동 |
+| balke-pearl-bounds | aligned 셋을 gathered 로, text 를 문장으로, 블록 합 범위, 인라인 합, 다음과 같다, 증명의 요지, 와의 제목, 피동 |
+| marginal-treatment-effect | aligned 를 gathered 로, 밑줄 이스케이프, 다음과 같다, 블록 뒤 조사 시작, 다음 등식, 와의 제목, 피동 |
+| capital-asset-pricing-model | 다음과 같다, 블록 뒤 조사 시작 둘, 밑줄 이스케이프, 인용 위치, 로부터의 제목, 붙다, 와의 |
 
 ## 남긴 문제
 

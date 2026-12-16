@@ -16,7 +16,7 @@
 
 ## 추정값의 열
 
-띠폭 $h_1\gt h_2\gt\dots\gt h_K$ 에서 얻은 추정값을 $\hat f_1,\dots,\hat f_K$ 라 한다. 참값 $f$ 에 대해 다음과 같이 쪼갠다.
+띠폭 $h_1\gt h_2\gt\dots\gt h_K$ 에서 얻은 추정값을 $\hat f_1,\dots,\hat f_K$ 라 한다. 참값 $f$ 에 대한 오차를 다음 등식처럼 나눈다.
 
 $$
 \hat f_k-f=b_k+\xi_k
@@ -26,13 +26,13 @@ $b_k$ 는 편향이고 $\xi_k$ 는 평균이 $0$ 인 잡음이다. 잡음의 크
 
 ## 선택 규칙
 
-상수 $c\gt 0$ 에 대해 다음 조건을 만족하는 가장 작은 $k$ 를 $\hat k$ 로 고르고 $\hat f_{\hat k}$ 를 추정값으로 쓴다. 이것을 **Lepski 방법** 이라 한다[^1].
+상수 $c\gt 0$ 를 정하고, $j\gt k$ 인 모든 $j$ 에서 다음 부등식이 성립하는 가장 작은 $k$ 를 $\hat k$ 로 고른다.
 
 $$
-\vert\hat f_k-\hat f_j\vert\le c\thinspace\sigma_j\quad\text{for all } j\gt k
+\vert\hat f_k-\hat f_j\vert\le c\thinspace\sigma_j
 $$
 
-직관 절은 $K=3$, $c=2$ 인 경우다. $k=1$ 은 $j=2$ 에서 $0.16\gt 0.14$ 로 어긋나고, $k=2$ 는 $j=3$ 에서 $0.04\le 0.20$ 이므로 $\hat k=2$ 다.
+그리고 $\hat f_{\hat k}$ 를 추정값으로 쓴다. 이것을 **Lepski 방법** 이라 한다[^1]. 직관 절은 $K=3$, $c=2$ 인 경우다. $k=1$ 은 $j=2$ 에서 $0.16\gt 0.14$ 로 어긋나고, $k=2$ 는 $j=3$ 에서 $0.04\le 0.20$ 이므로 $\hat k=2$ 다.
 
 # 성질
 
@@ -40,13 +40,13 @@ $$
 
 $\vert b_{k}\vert\le\sigma_{k}$ 를 만족하는 가장 작은 $k$ 를 $k^\ast$ 라 한다. 편향과 잡음이 맞먹는 띠폭이고, 편향을 알았다면 골랐을 띠폭이다.
 
-정리. 모든 $j$ 에서 $\vert\xi_j\vert\le\kappa\sigma_j$ 이고 $c\ge 2+2\kappa$ 이면 다음이 성립한다.
+정리. 모든 $j$ 에서 $\vert\xi_j\vert\le\kappa\sigma_j$ 이고 $c\ge 2+2\kappa$ 이면 다음 부등식이 성립한다.
 
 $$
 \vert\hat f_{\hat k}-f\vert\le(c+1+\kappa)\thinspace\sigma_{k^\ast}
 $$
 
-증명. $j\gt k^\ast$ 이면 $\vert b_j\vert\le\vert b_{k^\ast}\vert\le\sigma_{k^\ast}\le\sigma_j$ 이므로 다음이 성립한다.
+증명. $j\gt k^\ast$ 이면 $\vert b_j\vert\le\vert b_{k^\ast}\vert\le\sigma_{k^\ast}\le\sigma_j$ 이므로 다음 부등식이 성립한다.
 
 $$
 \vert\hat f_{k^\ast}-\hat f_j\vert\le\vert b_{k^\ast}\vert+\vert b_j\vert+\kappa\sigma_{k^\ast}+\kappa\sigma_j\le(2+2\kappa)\sigma_j
@@ -68,7 +68,7 @@ $f$ 가 $\beta$ 번 미분가능하면 $\vert b_k\vert$ 가 $h_k^\beta$ 에 비�
 
 # 활용
 
-- 핵 추정량의 띠폭 선택. 핵밀도추정과 [Nadaraya–Watson 추정량](nadaraya-watson-estimator.md)에서 점마다 띠폭을 따로 고르는 데 쓴다. 매끄러운 곳에서는 넓은 띠폭이, 꺾인 곳 근처에서는 좁은 띠폭이 골라진다.
+- 핵 추정량의 띠폭 선택. 핵밀도추정과 [Nadaraya–Watson 추정량](nadaraya-watson-estimator.md)에서 점마다 띠폭을 따로 고르는 데 쓴다. 규칙은 매끄러운 곳에서 넓은 띠폭을, 꺾인 곳 근처에서 좁은 띠폭을 고른다.
 - 역문제의 정칙화 매개변수. 정칙화 세기가 다른 해들을 같은 방식으로 비교해, 잡음 수준만 알고 해의 매끄러움을 모를 때 정칙화 세기를 고른다. 이 쓰임에서는 균형 원리(balancing principle)라 부른다.
 - 모형 선택. 차원이 다른 모형들을 편향이 작아지는 순서로 늘어놓으면 같은 비교로 모형을 고를 수 있고, [최소최대 하한](minimax-lower-bounds.md)과 맞먹는 적응 오차를 얻는다.
 
