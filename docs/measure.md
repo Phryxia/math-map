@@ -50,7 +50,7 @@ $$
 
 뒤의 조건이 가산 가법성(countable additivity)이다. $(X, \Sigma, \mu)$ 를 측도 공간(measure space)이라 하고, $\mu(X) = 1$ 이면 확률 공간(probability space)이라 한다.
 
-직관 절의 계산은 가산 가법성을 쓴 것이다. 유리수 집합은 한 점 $\lbrace q\_n\rbrace$ 들의 서로소 합집합이고 한 점의 길이가 $0$ 이므로 $\mu(\mathbb Q\cap\lbrack 0,1\rbrack)=\sum\_n 0=0$ 이다.
+직관 절의 계산은 가산 가법성을 쓴 것이다. 유리수 집합은 한 점 $\lbrace q_n\rbrace$ 들의 서로소 합집합이고 한 점의 길이가 $0$ 이다. 그래서 $\mu(\mathbb Q\cap\lbrack 0,1\rbrack)$ 은 $0$ 을 셀 수 있는 만큼 더한 값이고, $0$ 이다.
 
 ## 표준적인 예
 
@@ -70,7 +70,7 @@ $$
 ## 기본 성질
 
 - 단조성(monotonicity). $A \subseteq B$ 이면 $\mu(A) \le \mu(B)$ 다. $B$ 를 $A$ 와 $B \setminus A$ 로 나누고 가산 가법성을 쓴다.
-- 가산 열등가법성(countable subadditivity). 서로소가 아니어도 $\mu(\bigcup A_n) \le \sum \mu(A_n)$ 이다. 겹치는 부분을 잘라 내 서로소로 만든 뒤 단조성을 쓴다. 확률론의 합집합 한계가 이 부등식이다.
+- 가산 열등가법성(countable subadditivity). 서로소가 아니어도 $\bigcup A_n$ 의 측도는 $\mu(A_n)$ 들의 합 이하다. 겹치는 부분을 잘라 내 서로소로 만든 뒤 단조성을 쓴다. 확률론의 합집합 한계가 이 부등식이다.
 - 연속성(continuity of measure). 증가하는 열 $A_1 \subseteq A_2 \subseteq \cdots$ 에 대해 $\mu(\bigcup A_n) = \lim \mu(A_n)$ 이다. 감소하는 열에서는 어느 하나의 측도가 유한할 때만 같은 결론이 난다. $A_n = [n, \infty)$ 는 각 측도가 무한인데 교집합이 공집합이다.
 
 ## 영집합
@@ -83,7 +83,7 @@ $$
 
 실수 직선의 모든 부분집합에 평행이동 불변인 측도를 줄 수는 없다. $\lbrack 0,1)$ 의 두 수를 차가 유리수이면 같은 묶음에 넣고, 묶음마다 대표를 하나씩 골라([선택공리](axiom-of-choice.md)) 모은 집합을 $V$ 라 한다. $V$ 를 $\lbrack 0,1)$ 의 유리수 $q$ 만큼 옮기고 $1$ 을 넘는 부분을 앞으로 되감은 집합 $V_q$ 들은 서로소이고 합치면 $\lbrack 0,1)$ 이다.
 
-유리수는 셀 수 있으므로 가산 가법성에 따라 $1=\sum_q \mu(V_q)$ 다. 평행이동 불변이면 $\mu(V_q)$ 는 모두 $\mu(V)$ 와 같아서, 이 합은 $\mu(V)=0$ 이면 $0$ 이고 $\mu(V)\gt 0$ 이면 $\infty$ 다.
+유리수는 셀 수 있으므로 가산 가법성에 따라 $\mu(V_q)$ 를 모든 유리수 $q$ 에 걸쳐 더한 값이 $1$ 이다. 평행이동 불변이면 $\mu(V_q)$ 는 모두 $\mu(V)$ 와 같아서, 이 합은 $\mu(V)=0$ 이면 $0$ 이고 $\mu(V)\gt 0$ 이면 $\infty$ 다.
 
 어느 쪽도 $1$ 이 아니므로 $V$ 에는 길이를 줄 수 없다. 이 $V$ 가 [Vitali 집합](vitali-set.md)이다. 그래서 Lebesgue 측도는 모든 부분집합이 아니라 $\sigma$ 대수 위에서 정의한다.
 
@@ -101,11 +101,11 @@ $$
 
 ## 확률론의 기초
 
-확률은 전체 측도가 $1$ 인 측도다. 결과가 유한 개인 확률, 셀 수 있는 무한 개인 확률, 연속인 확률이 한 정의에 들어오고, [확률변수](random-variables.md)는 [가측함수](measurable-functions.md), 기댓값은 적분, [조건부 기댓값](conditional-expectation.md)은 부분 $\sigma$ 대수 위로의 사영이 된다. 확률과정과 martingale 이론은 $\sigma$ 대수를 지금까지 알게 된 정보로 해석한다.
+확률은 전체 측도가 $1$ 인 측도다. 결과가 유한 개인 확률, 셀 수 있는 무한 개인 확률, 연속인 확률이 한 정의에 들어오고, [확률변수](random-variables.md)는 [가측함수](measurable-functions.md), 기댓값은 적분, [조건부 기댓값](conditional-expectation.md)은 부분 $\sigma$ 대수에 대한 사영이 된다. 확률과정과 martingale 이론은 $\sigma$ 대수를 지금까지 알게 된 정보로 해석한다.
 
 ## 다른 측도
 
-[Hausdorff 측도](hausdorff-dimension.md)는 프랙탈의 차원을 재고, [Haar 측도](haar-measure.md)는 군 위에서 평행이동 불변인 측도를 준다. [상측도](pushforward-measure.md)는 확률변수가 유도하는 분포를 만든다. 두 측도의 관계를 밀도로 표현하는 것이 [Radon–Nikodym 정리](radon-nikodym.md)다.[^1]
+[Hausdorff 측도](hausdorff-dimension.md)는 프랙탈의 차원을 재고, [Haar 측도](haar-measure.md)는 군 위에서 평행이동 불변인 측도를 준다. [상측도](pushforward-measure.md)는 확률변수가 유도하는 분포를 만든다. [Radon–Nikodym 정리](radon-nikodym.md)는 한 측도를 다른 측도에 대한 밀도로 나타낸다[^1].
 
 [^1]: Terence Tao, *A quick review of measure and integration theory* (245B Notes 0). 가측공간·측도·확률측도와 기본 예시. https://terrytao.wordpress.com/2009/01/01/245b-notes-0-a-quick-review-of-measure-and-integration-theory/
 
