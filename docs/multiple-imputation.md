@@ -30,10 +30,14 @@
 
 $Y_{\mathrm{mis}}$ 의 사후예측분포 $p(Y_{\mathrm{mis}}\mid Y_{\mathrm{obs}})$ 에서 독립으로 $M$ 번 뽑은 $Y_{\mathrm{mis}}^{(1)},\dots,Y_{\mathrm{mis}}^{(M)}$ 으로 빈칸을 채우는 것을 **다중대체** 라 한다. [Bayes 추론](bayesian-inference.md)에서 사후예측분포를 뽑는 것은 모수를 사후분포에서 한 번 뽑고 그 모수로 빠진 값을 뽑는 두 단계다.
 
-$m$ 번째 완성 자료에서 구한 추정값을 $\hat Q_m$, 그 분산 추정값을 $U_m$ 이라 한다. 다음 값들을 둔다.
+$m$ 번째 완성 자료에서 구한 추정값을 $\hat Q_m$, 그 분산 추정값을 $U_m$ 이라 한다. $m=1$ 부터 $M$ 까지 더해 다음 세 값을 둔다.
 
 $$
-\bar Q=\frac1M\sum_{m=1}^M\hat Q_m,\qquad \bar U=\frac1M\sum_{m=1}^M U_m,\qquad B=\frac{1}{M-1}\sum_{m=1}^M(\hat Q_m-\bar Q)^2
+\begin{gathered}
+\bar Q=\frac1M\sum\hat Q_m\cr
+\bar U=\frac1M\sum U_m\cr
+B=\frac{1}{M-1}\sum(\hat Q_m-\bar Q)^2
+\end{gathered}
 $$
 
 $\bar Q$ 를 추정값으로, 다음 $T$ 를 그 분산으로 쓰는 것을 **Rubin 결합 규칙(Rubin's rules)** 이라 한다[^2].
@@ -48,23 +52,23 @@ $$
 
 ## 무시가능성
 
-무작위 결측이고 자료의 모수와 결측 메커니즘의 모수가 서로 제약하지 않으면, $Y_{\mathrm{obs}}$ 만의 가능도와 사후분포가 결측 메커니즘을 무시하고 계산한 것과 같다[^1]. 관측된 것의 분포는 다음과 같다.
+무작위 결측이고 자료의 모수와 결측 메커니즘의 모수가 서로 제약하지 않으면, $Y_{\mathrm{obs}}$ 만의 가능도와 사후분포가 결측 메커니즘을 무시하고 계산한 것과 같다[^1]. 관측된 것의 분포는 다음 적분이다.
 
 $$
 p(Y_{\mathrm{obs}},R)=\int p(Y\mid\theta)\thinspace p(R\mid Y,\psi)\thinspace dY_{\mathrm{mis}}
 $$
 
-무작위 결측이면 $p(R\mid Y,\psi)=p(R\mid Y_{\mathrm{obs}},\psi)$ 가 적분 밖으로 나오고, 남는 적분 $p(Y_{\mathrm{obs}}\mid\theta)$ 만 $\theta$ 를 포함한다. 그래서 무작위 결측에서는 빈칸을 $Y_{\mathrm{obs}}$ 로부터의 예측분포로 채우면 되고, 결측 여부를 모형에 넣을 필요가 없다. 같은 이유로 [기댓값 최대화 알고리즘](em-algorithm.md)도 무작위 결측에서 결측 메커니즘 없이 최대가능도 추정값을 준다.
+무작위 결측이면 $p(R\mid Y,\psi)=p(R\mid Y_{\mathrm{obs}},\psi)$ 가 적분 밖으로 나오고, 남는 적분 $p(Y_{\mathrm{obs}}\mid\theta)$ 만 $\theta$ 를 포함한다. 그래서 무작위 결측에서는 빈칸을 $Y_{\mathrm{obs}}$ 로 만든 예측분포로 채우면 되고, 결측 여부를 모형에 넣을 필요가 없다. 같은 이유로 [기댓값 최대화 알고리즘](em-algorithm.md)도 무작위 결측에서 결측 메커니즘 없이 최대가능도 추정값을 준다.
 
 ## 결합 규칙의 유도
 
-$Q$ 의 사후분산을 빠진 값에 대해 조건부로 나누면 다음이 성립한다.
+$Q$ 의 사후분산을 빠진 값에 대해 조건부로 나누면 다음 등식이 성립한다.
 
 $$
 \mathrm{Var}(Q\mid Y_{\mathrm{obs}})=\mathbb E\bigl\lbrack\mathrm{Var}(Q\mid Y_{\mathrm{obs}},Y_{\mathrm{mis}})\bigr\rbrack+\mathrm{Var}\bigl(\mathbb E\lbrack Q\mid Y_{\mathrm{obs}},Y_{\mathrm{mis}}\rbrack\bigr)
 $$
 
-첫 항은 완성 자료 안의 분산의 평균이어서 $\bar U$ 로, 둘째 항은 채운 자료마다의 추정값의 흩어짐이어서 $B$ 로 추정한다. 첫 항과 둘째 항의 바깥 기댓값과 분산은 $Y_{\mathrm{mis}}$ 의 사후예측분포에 대한 것이다. $M$ 이 유한하면 $\bar Q$ 자체가 $B/M$ 만큼 흔들리므로 $(1+1/M)B$ 가 된다.
+첫 항은 완성 자료 안의 분산의 평균이어서 $\bar U$ 로, 둘째 항은 채운 자료마다 낸 추정값의 흩어짐이어서 $B$ 로 추정한다. 첫 항과 둘째 항의 바깥 기댓값과 분산은 $Y_{\mathrm{mis}}$ 의 사후예측분포에 대한 것이다. $M$ 이 유한하면 $\bar Q$ 자체가 $B/M$ 만큼 흔들리므로 $(1+1/M)B$ 가 된다.
 
 ## 빠진 정보의 비율과 대체 횟수
 

@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 38 / 279. 다음 문서는 39번 kac-lemma.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 48 / 279. 다음 문서는 49번 odometer.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -46,6 +46,16 @@
 | kl-divergence | underbrace 식을 교차 엔트로피와 엔트로피의 차로, 목록 안 식을 문단으로, 0.531 과 0.266 과 Bernoulli 값 확인 |
 | kelly-criterion | qquad 를 gathered 로, 긴 인라인을 식으로, 증명 요지, 견주기 제목, g(0.2)≈0.020 과 0.4 확인 |
 | ergodic-theorem | 범위 없는 합, tfrac 을 빗금으로, 증명 요지 두 곳, Gauss 측도를 말로, 회전 예시 값 확인 |
+| kac-lemma | 밑줄 이스케이프, 범위 없는 합, 인라인 분수를 빗금과 말로, 증명 요지, 각주 위치, 날짜 예시 값 확인 |
+| kingman-subadditive-ergodic | 식 도입 문장, 인라인 합을 말로, 증명 요지, 대각 행렬 예시 값 확인, 줄 앞 공백 |
+| mixing | 식 도입 문장, tfrac, Cesàro 합 범위를 말로, 자리 표현, 1/8 값 확인 |
+| bakers-map | quad 와 aligned 를 gathered 로, 자리 표현, 견주기 제목 셋, 피동, 예시 값 확인 |
+| chacon-transformation | 밑줄 이스케이프 전부, qquad, 폭의 합을 빗금으로, 증명 요지, 폭 1/3 과 2/27 확인 |
+| kolmogorov-sinai-entropy | 대괄호, 합과 결합의 범위를 말로, 인라인 log 분수 두 곳 |
+| bernoulli-shift | 자리 표현, qquad 식을 gathered 로, 범위 없는 합, 주사위 예시 바로잡기, 피동 |
+| k-automorphisms | qquad 식을 세 줄 gathered 로, 강혼합 요지, 지시함수 표기, 어제를 내일로 바로잡기 |
+| multiple-imputation | qquad 식을 gathered 로, 로부터의, 효율 0.92 와 T 값 확인 |
+| mutual-information-estimation | 범위 없는 합 둘, 인라인 log 분수를 말로, 에서의, 증명 요지, 각주 위치, 예시 값 확인 |
 
 ## 남긴 문제
 

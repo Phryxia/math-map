@@ -10,7 +10,7 @@
 
 비 온 다음 날 비가 올 확률이 $0.9$, 맑은 다음 날 맑을 확률이 $0.6$ 인 날씨를 생각한다. 오래 지켜보면 맑은 날의 비율은 $0.2$ 다. 비율을 $q$ 라 하면 맑은 날은 맑은 날 다음의 $0.6$ 과 비 온 날 다음의 $0.1$ 에서 오므로 $q=0.6q+0.1(1-q)$ 이고, 이를 풀면 $q=0.2$ 다.
 
-맑은 날 다음 맑은 날까지의 평균을 날씨를 따라가며 계산한다. 다음 날도 맑으면($0.6$) $1$ 일이다. 비가 오면($0.4$) 비가 그치기까지 평균 $1/0.1=10$ 일이 더 걸려 모두 $11$ 일이다. 평균은 다음과 같다.
+맑은 날 다음 맑은 날까지의 평균을 날씨를 따라가며 계산한다. 다음 날도 맑으면($0.6$) $1$ 일이다. 비가 오면($0.4$) 비가 그치기까지 평균 $1/0.1=10$ 일이 더 걸려 모두 $11$ 일이다. 평균은 다음 식이다.
 
 $$
 0.6\cdot 1+0.4\cdot 11=5=\frac{1}{0.2}
@@ -26,7 +26,7 @@ $$
 
 ## 귀환 시간
 
-확률공간 $(X,\mathcal B,\mu)$ 의 측도보존변환 $T$ 와 $\mu(A)\gt 0$ 인 집합 $A$ 를 둔다. $x\in A$ 의 **귀환 시간(return time)** 은 다음과 같다.
+확률공간 $(X,\mathcal B,\mu)$ 의 측도보존변환 $T$ 와 $\mu(A)\gt 0$ 인 집합 $A$ 를 둔다. $x\in A$ 의 **귀환 시간(return time)** 은 다음 값이다.
 
 $$
 r_A(x)=\min\lbrace n\ge 1: T^nx\in A\rbrace
@@ -36,31 +36,31 @@ $$
 
 ## 유도 변환
 
-$A$ 의 점을 처음 돌아온 자리로 보내는 사상 $T_A(x)=T^{r_A(x)}x$ 를 $A$ 위의 **유도 변환(induced transformation)** 이라 한다. 직관 절에서 $T\_A$ 는 맑은 날의 기록에서 다음 맑은 날의 기록으로 건너뛴다.
+$A$ 의 점을 처음 돌아온 점으로 보내는 사상 $T_A(x)=T^{r_A(x)}x$ 를 $A$ 위의 **유도 변환(induced transformation)** 이라 한다. 직관 절에서 $T_A$ 는 맑은 날의 기록에서 다음 맑은 날의 기록으로 건너뛴다.
 
 # 성질
 
 ## Kac 보조정리
 
-$T$ 가 에르고딕(ergodic)이면 다음이 성립한다.
+$T$ 가 에르고딕(ergodic)이면 다음 등식이 성립한다.
 
 $$
 \int_A r_A\thinspace d\mu=1
 $$
 
-양변을 $\mu(A)$ 로 나누면, $A$ 에서 출발한 귀환 시간의 평균이 $1/\mu(A)$ 다.[^1]
+양변을 $\mu(A)$ 로 나누면, $A$ 에서 출발한 귀환 시간의 평균이 $1/\mu(A)$ 다[^1].
 
-증명의 요지($T$ 가 가역일 때). $A_n=\lbrace x\in A: r_A(x)=n\rbrace$ 로 두면 $0\le k\lt n$ 인 $T^kA_n$ 들은 서로 겹치지 않는다. 에르고딕성으로 거의 모든 점은 과거에 $A$ 를 지났으므로, 이 집합들이 영집합을 빼고 $X$ 를 덮는다. $T$ 가 측도를 보존하므로 $\mu(T^kA_n)=\mu(A_n)$ 이고, 다음이 나온다.
+$T$ 가 가역일 때 증명은 $A$ 를 귀환 시간으로 나누는 데서 시작한다. $A_n=\lbrace x\in A: r_A(x)=n\rbrace$ 로 두면 $0\le k\lt n$ 인 $T^kA_n$ 들은 서로 겹치지 않는다. 에르고딕성으로 거의 모든 점은 과거에 $A$ 를 지났으므로, 이 집합들이 영집합을 빼고 $X$ 를 덮는다. $T$ 가 측도를 보존하므로 $\mu(T^kA_n)=\mu(A_n)$ 이고, $n\ge 1$ 에 걸쳐 더하면 다음 등식이 나온다.
 
 $$
-1=\mu(X)=\sum_{n\ge 1}n\thinspace\mu(A_n)=\int_A r_A\thinspace d\mu
+1=\mu(X)=\sum n\thinspace\mu(A_n)=\int_A r_A\thinspace d\mu
 $$
 
 직관 절의 그림이 이 덮기다. 맑은 날 하나와 그 뒤의 비 온 날들이 한 묶음이고, 묶음들이 기록 전체를 나눈다.
 
 ## 에르고딕이 아닌 변환
 
-$T$ 가 가역이고 에르고딕이 아니면 $\int\_A r\_A\thinspace d\mu$ 는 $A$ 를 언젠가 지나는 점들의 집합의 측도와 같고, $1$ 이하다. 회전수가 $1/3$ 인 원의 회전에서 $A=\lbrack 0,1/6)$ 이면 모든 점이 $3$ 걸음 만에 돌아오므로 적분은 $3\cdot\frac16=\frac12$ 이고, 이는 $A$ 의 세 회전상의 합집합의 길이다.
+$T$ 가 가역이고 에르고딕이 아니면 $r_A$ 의 $A$ 위 적분은 $A$ 를 언젠가 지나는 점들의 집합의 측도와 같고, $1$ 이하다. 회전수가 $1/3$ 인 원의 회전에서 $A=\lbrack 0,1/6)$ 이면 모든 점이 $3$ 걸음 만에 돌아오므로 적분은 $3\cdot 1/6=1/2$ 이고, 이는 $A$ 의 세 회전상의 합집합의 길이다.
 
 ## 귀환 시간의 유한성
 
@@ -68,13 +68,13 @@ $r_A$ 는 $A$ 의 거의 모든 점에서 유한하다. 이것은 [Furstenberg �
 
 ## 유도 변환의 불변 측도
 
-$T\_A$ 는 $A$ 위의 정규화한 측도 $\mu(\cdot)/\mu(A)$ 를 보존하고, $T$ 가 에르고딕이면 $T\_A$ 도 에르고딕이다. 반대로 $(A,T\_A)$ 와 귀환 시간 $r\_A$ 만 알면 직관 절의 묶음들을 다시 쌓아 $(X,T)$ 를 복원한다. 이 쌓기를 Kakutani 탑(Kakutani tower)이라 한다.
+$T_A$ 는 $A$ 위의 정규화한 측도 $\mu(\cdot)/\mu(A)$ 를 보존하고, $T$ 가 에르고딕이면 $T_A$ 도 에르고딕이다. 반대로 $(A,T_A)$ 와 귀환 시간 $r_A$ 만 알면 직관 절의 묶음들을 다시 쌓아 $(X,T)$ 를 되살릴 수 있다. 이 쌓기를 Kakutani 탑(Kakutani tower)이라 한다.
 
 # 활용
 
 - [Markov 연쇄](markov-chains.md)의 귀환 시간. 정상분포 $\pi$ 를 갖는 기약 연쇄에서 상태 $k$ 로 돌아오는 평균 시간은 $1/\pi(k)$ 다. [Ehrenfest 모형](ehrenfest-model.md)은 이것으로 공이 한쪽에 모두 모인 상태의 귀환 시간이 $2^N$ 임을 계산한다.
 - 되돌이와 비가역성. 측도를 보존하는 계는 거의 모든 상태로 돌아오지만, 측도가 작은 상태로 돌아오는 평균 시간은 그 측도의 역수만큼 길다. 기체 분자가 한쪽에 모이는 상태가 관측되지 않는 것을 이 크기로 설명한다.
-- 데이터 압축. 정상 에르고딕 정보원의 기록에서 처음 $n$ 글자가 다시 나타나기까지의 시간 $R\_n$ 에 대해 $\frac1n\log R\_n$ 이 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)로 간다는 것을 Ornstein 과 Weiss 가 증명했다.[^2] 길이 $n$ 의 낱말 $w$ 에서 Kac 보조정리가 평균 $1/\mu(w)$ 를 주고, Shannon–McMillan–Breiman 정리(Shannon–McMillan–Breiman theorem)가 $\mu(w)$ 를 $e^{-nh}$ 정도로 주는 것과 맞는다. [Lempel–Ziv 압축](lempel-ziv.md)의 압축률 분석이 이 결과를 쓴다.
+- 데이터 압축. 정상 에르고딕 정보원의 기록에서 처음 $n$ 글자가 다시 나타나기까지의 시간을 $R_n$ 이라 하자. Ornstein 과 Weiss 는 $\log R_n$ 을 $n$ 으로 나눈 값이 [Kolmogorov–Sinai 엔트로피](kolmogorov-sinai-entropy.md)로 간다는 것을 증명했다[^2]. 길이 $n$ 의 낱말 $w$ 에서 Kac 보조정리가 평균 $1/\mu(w)$ 를 주고, Shannon–McMillan–Breiman 정리(Shannon–McMillan–Breiman theorem)가 $\mu(w)$ 를 $e^{-nh}$ 정도로 주는 것과 맞는다. [Lempel–Ziv 압축](lempel-ziv.md)의 압축률 분석이 이 결과를 쓴다.
 
 [^1]: M. Kac, "On the notion of recurrence in discrete stochastic processes", Bull. Amer. Math. Soc. 53 (1947), 1002–1010.
 [^2]: D. Ornstein, B. Weiss, "Entropy and data compression schemes", IEEE Trans. Inform. Theory 39 (1993), 78–83.
