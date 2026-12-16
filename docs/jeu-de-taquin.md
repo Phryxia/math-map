@@ -6,19 +6,19 @@
 
 # 직관
 
-첫 행은 첫 칸이 비고 둘째 칸이 $2$, 둘째 행은 $1,3$ 인 대각표를 본다. 아래에서 $\cdot$ 이 빈칸이다.
+첫 행은 첫 칸이 비고 둘째 칸이 $2$, 둘째 행은 $1,3$ 인 대각표를 본다. 다음은 이 대각표를 미는 과정이고, $\cdot$ 이 빈칸이다.
 
 $$
 \begin{matrix}\cdot&2\cr 1&3\end{matrix}
-\quad\longrightarrow\quad
+\longrightarrow
 \begin{matrix}1&2\cr \cdot&3\end{matrix}
-\quad\longrightarrow\quad
+\longrightarrow
 \begin{matrix}1&2\cr 3&\end{matrix}
 $$
 
 빈칸의 오른쪽은 $2$, 아래는 $1$ 이다. 작은 쪽인 $1$ 을 빈칸으로 올리면 행과 열이 계속 커진다. $2$ 를 왼쪽으로 옮기면 $2$ 아래에 $1$ 이 놓여 열이 위에서 아래로 줄어든다.
 
-빈칸은 $1$ 이 있던 자리로 내려갔고, 이제 오른쪽에 $3$ 만 있다. $3$ 을 왼쪽으로 옮기면 빈칸이 오른쪽 아래 끝으로 빠져 사라지고, 첫 행 $1,2$, 둘째 행 $3$ 인 대각표가 남는다. 처음 대각표를 아래 행부터 왼쪽에서 오른쪽으로 읽으면 $1,3,2$ 이고, 이것을 RSK 로 삽입해도 같은 대각표가 나온다.
+빈칸은 $1$ 이 있던 칸으로 내려갔고, 이제 오른쪽에 $3$ 만 있다. $3$ 을 왼쪽으로 옮기면 빈칸이 오른쪽 아래 끝으로 빠져 사라지고, 첫 행 $1,2$, 둘째 행 $3$ 인 대각표가 남는다. 처음 대각표를 아래 행부터 왼쪽에서 오른쪽으로 읽으면 $1,3,2$ 이고, 이것을 RSK 로 삽입해도 같은 대각표가 나온다.
 
 # 정의
 
@@ -30,7 +30,7 @@ $$
 
 $\mu$ 의 모서리 칸 $c$ 를 비운다. 빈칸의 오른쪽 칸과 아래 칸 가운데 수가 작은 쪽을 빈칸으로 옮기고, 한쪽에만 칸이 있으면 그 칸을 옮긴다. 옮긴 칸이 새 빈칸이 되고, 빈칸의 오른쪽과 아래에 칸이 없을 때까지 되풀이한 뒤 빈칸을 지운다.
 
-이 과정을 $c$ 로의 **안쪽 미끄러짐(inward slide)** 이라 한다. 결과는 다시 기울어진 대각표다. 직관 절의 두 화살표가 칸 $(1,1)$ 로의 안쪽 미끄러짐 한 번이다.
+이 과정을 칸 $c$ 를 채우는 **안쪽 미끄러짐(inward slide)** 이라 한다. 결과는 다시 기울어진 대각표다. 직관 절의 두 화살표가 칸 $(1,1)$ 을 채우는 안쪽 미끄러짐 한 번이다.
 
 ## 정렬
 
@@ -40,20 +40,24 @@ $\mu$ 의 모서리 칸 $c$ 를 비운다. 빈칸의 오른쪽 칸과 아래 칸
 
 ## 순서 무관성
 
-어떤 순서로 안쪽 미끄러짐을 해도 $\mathrm{rect}(T)$ 는 같다[^1]. 증명의 요지. $T$ 를 아래 행부터 읽은 낱말 $w(T)$ 를 잡는다. 미끄러짐 한 번은 $w(T)$ 를 [Knuth 동치](knuth-equivalence.md)를 이루는 Knuth 관계(Knuth relation), 곧 세 글자 바꾸기 $yzx\leftrightarrow yxz$ $(x\lt y\le z)$ 와 $xzy\leftrightarrow zxy$ $(x\le y\lt z)$ 로만 바꾼다. Knuth 관계로 이어진 두 낱말은 RSK 삽입 대각표가 같고, 보통의 대각표 $P$ 는 $w(P)$ 의 삽입 대각표가 $P$ 자신이다. 그래서 $\mathrm{rect}(T)=P(w(T))$ 이고 순서와 무관하다.
+어떤 순서로 안쪽 미끄러짐을 해도 $\mathrm{rect}(T)$ 는 같다[^1]. 증명은 $T$ 를 아래 행부터 읽은 낱말 $w(T)$ 에서 시작한다. 미끄러짐 한 번은 $w(T)$ 를 [Knuth 동치](knuth-equivalence.md)를 이루는 Knuth 관계(Knuth relation)로만 바꾼다. Knuth 관계는 $x\lt y\le z$ 일 때 $yzx$ 와 $yxz$ 를, $x\le y\lt z$ 일 때 $xzy$ 와 $zxy$ 를 맞바꾸는 세 글자 바꾸기다.
 
-## RSK 와의 관계
+Knuth 관계로 이어진 두 낱말은 RSK 삽입 대각표가 같고, 보통의 대각표 $P$ 는 $w(P)$ 의 삽입 대각표가 $P$ 자신이다. 그래서 $\mathrm{rect}(T)=P(w(T))$ 이고 순서와 무관하다.
+
+## RSK 와 견주기
 
 순열 $\sigma$ 를 반대각선 위에 놓은 기울어진 대각표, 곧 $\sigma(1),\dots,\sigma(n)$ 을 한 칸씩 왼쪽 아래에서 오른쪽 위로 놓은 것을 정렬하면 $P(\sigma)$ 가 나온다. 이 대각표를 아래 행부터 읽은 낱말이 $\sigma(1),\dots,\sigma(n)$ 이다. 직관 절의 $1,3,2$ 에서도 정렬과 삽입이 같은 대각표를 주었다.
 
 ## Littlewood–Richardson 계수
 
-[Littlewood–Richardson 규칙](littlewood-richardson.md)의 계수 $c^\lambda_{\mu\nu}$ 는 모양 $\nu$ 의 보통의 대각표 $P$ 하나를 고를 때, 모양 $\lambda/\mu$ 의 기울어진 대각표 가운데 정렬이 $P$ 인 것의 수와 같다. 이 수가 $P$ 의 선택과 무관하다는 것도 순서 무관성에서 나온다. $\lambda=(2,1)$, $\mu=(1)$ 이면 모양 $(2,1)/(1)$ 의 대각표는 둘이고, 정렬하면 하나는 모양 $(2)$, 하나는 모양 $(1,1)$ 이 된다. 그래서 $c^{(2,1)}\_{(1),(2)}=1$ 이고 $c^{(2,1)}\_{(1),(1,1)}=1$ 이다.
+[Littlewood–Richardson 규칙](littlewood-richardson.md)의 계수 $c^\lambda_{\mu\nu}$ 는 모양 $\nu$ 의 보통의 대각표 $P$ 하나를 고를 때, 모양 $\lambda/\mu$ 의 기울어진 대각표 가운데 정렬이 $P$ 인 것의 수와 같다. 이 수가 $P$ 의 선택과 무관하다는 것도 순서 무관성에서 나온다.
+
+$\lambda=(2,1)$, $\mu=(1)$ 이면 모양 $(2,1)/(1)$ 의 표준 대각표는 둘이고, 정렬하면 하나는 모양 $(2)$, 하나는 모양 $(1,1)$ 이 된다. 그래서 $\nu=(2)$ 의 계수와 $\nu=(1,1)$ 의 계수가 모두 $1$ 이다.
 
 # 활용
 
 - [Robinson–Schensted–Knuth 대응](robinson-schensted-knuth.md)의 성질 증명. Schützenberger 는 역순열 대칭성 $P(\sigma^{-1})=Q(\sigma)$ 를 jeu de taquin 으로 증명했다.
-- 대각표 위의 연산. 표준 대각표에서 $1$ 을 지우고 그 칸으로 안쪽 미끄러짐을 한 뒤, 빈칸이 빠져나간 바깥 칸에 $n+1$ 을 적고 모든 수를 $1$ 씩 줄이는 연산을 승진(promotion)이라 한다. 승진을 칸 수를 줄여 가며 되풀이해 얻는 대합을 진화(evacuation)라 한다. 직사각형 모양의 표준 대각표 위에서 승진이 이루는 순환군의 궤도가 순환 체 현상(cyclic sieving phenomenon)의 예다.
+- 대각표 위의 연산. 표준 대각표에서 $1$ 을 지우고 그 칸을 채우는 안쪽 미끄러짐을 한 뒤, 빈칸이 빠져나간 바깥 칸에 $n+1$ 을 적고 모든 수를 $1$ 씩 줄이는 연산을 승진(promotion)이라 한다. 승진을 칸 수를 줄여 가며 되풀이해 얻는 대합을 진화(evacuation)라 한다. 직사각형 모양의 표준 대각표 위에서 승진이 이루는 순환군의 궤도가 순환 체 현상(cyclic sieving phenomenon)의 예다.
 
 [^1]: M.-P. Schützenberger, La correspondance de Robinson, in *Combinatoire et représentation du groupe symétrique*, Lecture Notes in Math. 579, Springer (1977), 59–113. W. Fulton, *Young Tableaux*, Cambridge University Press (1997), 1–2 장.
 

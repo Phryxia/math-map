@@ -1,6 +1,6 @@
 # 진행 05-combinatorics-graph
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 313 / 335. 다음 문서는 314번 robinson-schensted-knuth.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 323 / 335. 다음 문서는 324번 kkl-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. markdown-it 은 12-12 아이겐 승인으로 설치했고 render-check 도 커밋 전에 돌린다.
 
@@ -321,6 +321,16 @@
 | hook-length-formula | 괄호 목록 quad 고침, 자리 번호를 위치 번호로, 모서리 합의 text 고침, underbrace 고침, 증명의 요지 고침, 닿다 고침, 갈고리 걷기 확률과 갈고리 내용 값 확인 |
 | littlewood-richardson | `\_` 제거, 첨자가 긴 계수를 c(λ,μ;ν) 로, text 와 quad 고침, 붙이다 고침, 관계 제목 고침, c^{321}_{21,21}=2 확인 |
 | pieri-rule | `\_` 제거, 가로 띠 합의 text 고침, qquad 고침, 붙이다 고침, 증명의 요지와 관계 제목 고침, 세 변수 차원 24, 15, 6, 3 을 갈고리 내용 공식으로 확인 |
+| robinson-schensted-knuth | `\_` 제거, qquad 두 곳을 gathered 로, 자리와 붙다 고침, 증명의 요지 고침, 인라인 합을 말로, 31425 의 P, Q 와 역순열 24135, S_3 대합 4 개 확인 |
+| gessel-identity | `\_` 와 `)_` 제거, qquad 두 곳 고침, 다음과 같다와 증명의 요지 제목 고침, 인용 위치 고침, x^6 계수 5/36 확인 |
+| jeu-de-taquin | quad 화살표 고침, 자리와 로의 고침, 증명의 요지 풀어 씀, 관계 제목 고침, LR 계수 첨자를 말로, 132 정렬과 (2,1)/(1) 정렬 확인 |
+| knuth-equivalence | `\_` 제거, Pl(n) 표기, aligned quad 블록을 gathered 와 범위 문장으로, 자리와 붙다 고침, 증명의 요지 두 곳 고침, 213, 231, 132, 312, 121, 211 삽입 확인 |
+| crystal-bases | `\_` 제거, gl(n) 표기, qquad 블록을 gathered 로, 자리와 와의 고침, 증명의 요지 고침, 괄호 규칙 화살표와 LR 최고 가중치 조건 확인 |
+| littelmann-path-model | `\_` 제거, sl(n) 표기, 닿다 고침, 최솟값과 반사 구간을 말로, 결정 기저와의 제목 고침, sl(2) 의 세 경로 재계산 |
+| longest-increasing-subsequence | `\_` 와 `'_` 제거, 켤레 첫 열을 λ^t_1 로, TW 를 F_2 로, 자리와 붙다 고침, L 과 t 수열, 감소 길이 3 확인 |
+| windy-postman-problem | text 와 quad 의 정수계획을 목적식과 gathered 제약으로, 붙다 고침, 증명의 요지 두 곳 고침, 긴 비용 나열을 말로, 길이 8 인 세 걸음과 쪼갬 등식 확인 |
+| hypercontractivity | `\_` 제거, 인라인 frac 과 곱과 합을 말로, qquad 고침, 준위를 차수로, 증명의 요지 네 곳 고침, Nelson 반군을 블록으로, E f^4 와 꼬리 지수 확인 |
+| invariance-principle-polynomials | `\_` 제거, 영향력을 I_i, 안정성을 Stab(f,ρ) 로, tfrac 고침, 준위를 차수로, 증명의 요지 고침, Borell 부호 확률 확인 |
 
 ## 남긴 문제
 
