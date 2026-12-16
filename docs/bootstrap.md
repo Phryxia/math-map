@@ -8,11 +8,13 @@
 
 $\lbrack 0,1\rbrack$ 에서 표본 $X_1,\dots,X_n$ 을 뽑아 표본 중위수 $T_n$ 을 계산하고 그 표준편차를 알고자 한다. 표본평균이면 $\mathrm{Var}(\bar X)=\sigma^2/n$ 이고 $\sigma^2$ 을 표본분산으로 바꾸면 끝난다. 중위수의 분산은 이 길로 가지 않는다.
 
-중위수의 분산을 정의대로 쓰면
+중위수의 분산을 정의대로 쓰면 다음 적분이다.
 
-$$\mathrm{Var}\_P(T_n) = \int (T_n(x_1,\dots,x_n) - E\_P T_n)^2\thinspace dP(x_1)\cdots dP(x_n)$$
+$$
+\mathrm{Var_P}(T_n)=\int(T_n(x_1,\dots,x_n)-\mathbb E_PT_n)^2\thinspace dP(x_1)\cdots dP(x_n)
+$$
 
-이고 적분이 $P$ 에 대한 것이다. $P$ 를 모르니 값이 나오지 않는다. 표본평균에서는 이 적분이 $\sigma^2/n$ 으로 접혀 미지량이 하나만 남았지만, 중위수에서는 접히지 않는다.
+이 적분은 $P$ 에 대한 것이다. $P$ 를 모르니 값이 나오지 않는다. 표본평균에서는 이 적분이 $\sigma^2/n$ 으로 접혀 미지량이 하나만 남았지만, 중위수에서는 접히지 않는다.
 
 적분의 $P$ 를 경험 분포(empirical distribution) $P_n$ 으로 바꾼다. $P_n$ 은 표본점 $n$ 개에 질량 $1/n$ 을 둔 분포이므로 적분이 유한합이 된다. 표본점을 중복 허용으로 $n$ 개 고르는 모든 경우에 중위수를 계산해 그 분산을 내면 값이 나온다. 경우의 수가 $n^n$ 이라 전부 세는 대신 $P_n$ 에서 표본을 $B$ 번 뽑아 그 표본분산을 쓴다.
 
@@ -24,11 +26,13 @@ $P_n$ 이 $P$ 에 가까우므로 이 값이 참 분산에 가깝다. 중위수�
 
 표본 $X_1,\dots,X_n$ 에서 복원추출로 $n$ 개를 뽑은 $X_1^{\ast},\dots,X_n^{\ast}$ 을 **붓스트랩 표본(bootstrap sample)** 이라 한다. 각 $X_i^{\ast}$ 는 경험 측도 $P_n$ 에서 독립으로 뽑은 것과 같고, 원래 표본을 조건으로 고정했을 때의 분포가 $P_n$ 이다.
 
-재표본의 경험 측도를 $P_n^{\ast}$ 로 쓴다. 표본점 $X_i$ 가 재표본에 들어간 횟수를 $M_i$ 라 하면 $(M_1,\dots,M_n)$ 은 시행 $n$ 번, 칸 $n$ 개의 [다항분포](multinomial-distribution.md)를 따르고
+재표본의 경험 측도를 $P_n^{\ast}$ 로 쓴다. 표본점 $X_i$ 가 재표본에 들어간 횟수를 $M_i$ 라 하면 $(M_1,\dots,M_n)$ 은 시행 $n$ 번, 칸 $n$ 개의 [다항분포](multinomial-distribution.md)를 따르고, $P_n^{\ast}$ 는 다음 측도다.
 
-$$P_n^{\ast} = \frac1n\sum_{i=1}^n M_i\thinspace\delta_{X_i}$$
+$$
+P_n^{\ast}=\frac1n\sum M_i\thinspace\delta_{X_i}
+$$
 
-다.
+합은 $i=1$ 부터 $n$ 까지 걸친다.
 
 ## 붓스트랩 분포
 
@@ -57,17 +61,17 @@ function bootstrapDistribution(sample, statistic, B) {
 
 붓스트랩 분포의 $\alpha/2$ [분위수](quantiles.md)와 $1-\alpha/2$ 분위수를 양 끝으로 하는 구간을 **백분위 구간(percentile interval)** 이라 한다. $T_n^{\ast}$ 의 값을 정렬했을 때 $\lceil B\alpha/2\rceil$ 번째와 $\lceil B(1-\alpha/2)\rceil$ 번째 값이다.
 
-$T_n^{\ast}$ 의 분위수를 $q^{\ast}\_{\alpha/2}$, $q^{\ast}\_{1-\alpha/2}$ 라 할 때 $T_n^{\ast}-T_n$ 의 분포로 $T_n-T(P)$ 의 분포를 근사해 얻는 구간 $\lbrack 2T_n-q^{\ast}\_{1-\alpha/2},\thinspace 2T_n-q^{\ast}\_{\alpha/2}\rbrack$ 를 기본 구간(basic interval)이라 한다. 통계량을 표준오차 추정치로 나눈 뒤 같은 절차를 밟으면 $t$ 붓스트랩 구간(bootstrap-t interval)이다.
+$T_n^{\ast}$ 의 분위수를 $q_{\alpha/2}^{\ast}$, $q_{1-\alpha/2}^{\ast}$ 라 할 때 $T_n^{\ast}-T_n$ 의 분포로 $T_n-T(P)$ 의 분포를 근사해 얻는 구간 $\lbrack 2T_n-q_{1-\alpha/2}^{\ast},\thinspace 2T_n-q_{\alpha/2}^{\ast}\rbrack$ 를 기본 구간(basic interval)이라 한다. 통계량을 표준오차 추정치로 나눈 뒤 같은 절차를 밟으면 $t$ 붓스트랩 구간(bootstrap-t interval)이다.
 
 # 성질
 
-## 표본평균에서의 타당성
+## 표본평균에 대한 타당성
 
-$E X^2\lt\infty$ 이면 조건부 분포 $\sqrt n\thinspace (\bar X^{\ast}-\bar X)$ 가 거의 확실하게 $N(0,\sigma^2)$ 으로 [약수렴](weak-convergence.md)한다[^1].
+$\mathbb EX^2\lt\infty$ 이면 조건부 분포 $\sqrt n\thinspace (\bar X^{\ast}-\bar X)$ 가 거의 확실하게 $N(0,\sigma^2)$ 으로 [약수렴](weak-convergence.md)한다[^1].
 
-증명의 요지. $\sqrt n\thinspace (\bar X^{\ast}-\bar X) = n^{-1/2}\sum_{i=1}^n (M_i-1)X_i$ 이고 다항 횟수 $M_i$ 는 평균 $1$, 분산 $1-1/n$ 을 갖는다. 원래 표본을 고정하면 이 합의 조건부 분산이 표본분산이고, [큰 수의 법칙](law-of-large-numbers.md)이 그것을 $\sigma^2$ 으로 보낸다. Lindeberg 조건(Lindeberg condition)은 거의 확실하게 $\max_i\vert X_i\vert/\sqrt n\to 0$ 인 것에서 나오고, 이것은 $EX^2\lt\infty$ 에서 따른다.
+증명은 $\sqrt n\thinspace (\bar X^{\ast}-\bar X)$ 를 $(M_i-1)X_i$ 들의 합에 $n^{-1/2}$ 을 곱한 값으로 쓰는 데서 시작한다. 다항 횟수 $M_i$ 는 평균 $1$, 분산 $1-1/n$ 을 갖는다. 그러면 원래 표본을 고정할 때 이 합의 조건부 분산이 표본분산이고, [큰 수의 법칙](law-of-large-numbers.md)이 그것을 $\sigma^2$ 으로 보낸다. Lindeberg 조건(Lindeberg condition)은 거의 확실하게 $\max_i\vert X_i\vert/\sqrt n\to 0$ 인 것에서 나오고, 이것은 $\mathbb EX^2\lt\infty$ 에서 따른다.
 
-## Donsker 족에서의 타당성
+## Donsker 족에 대한 타당성
 
 함수족 $\mathcal F$ 가 Donsker 족(Donsker class)이면 $\sqrt n\thinspace (P_n^{\ast}-P_n)$ 이 $\ell^\infty(\mathcal F)$ 에서 경험 과정의 극한 $\mathbb G$ 와 같은 [Gauss 과정](gaussian-processes.md)으로 조건부 약수렴한다[^1].
 
@@ -97,7 +101,7 @@ $E X^2\lt\infty$ 이면 조건부 분포 $\sqrt n\thinspace (\bar X^{\ast}-\bar 
 
 모형을 재표본으로 적합하고 뽑히지 않은 점에서 오차를 재면 [교차검증](cross-validation.md)과 같은 역할을 한다. 재표본에 한 번도 들어가지 않을 확률이 $(1-1/n)^n\to e^{-1}$ 이므로 평가에 쓰이는 점이 전체의 약 37% 다.
 
-[^1]: A. W. van der Vaart, J. A. Wellner, *Weak Convergence and Empirical Processes*, Springer (1996), §3.6 — 경험 과정의 붓스트랩과 Donsker 족에서의 조건부 수렴.
+[^1]: A. W. van der Vaart, J. A. Wellner, *Weak Convergence and Empirical Processes*, Springer (1996), §3.6 — 경험 과정의 붓스트랩과 Donsker 족에 대한 조건부 수렴.
 [^2]: P. J. Bickel, D. A. Freedman, "Some asymptotic theory for the bootstrap", Annals of Statistics 9 (1981), 1196–1217 — 표본 최대값에서 붓스트랩 분포가 극한을 갖지 않는 계산.
 [^3]: B. Efron, R. J. Tibshirani, *An Introduction to the Bootstrap*, Chapman and Hall (1993), §14 — 백분위 구간과 BCa 구간의 피복확률 차수.
 

@@ -4,7 +4,7 @@
 
 **중심 Voronoi 분할(centroidal Voronoi tessellation)** 은 점마다 가장 가까운 곳을 모은 구역으로 영역을 나누었을 때, 각 점이 자기 구역의 무게중심에 놓인 배치다. 정사각형 공원에 매점 두 곳을 열고 손님은 가장 가까운 매점으로 걸어간다고 하자. 매점을 어디에 두어야 손님들이 걷는 거리의 제곱을 합한 값이 작아지는가가 물음이다.
 
-매점을 자기 손님들의 평균 위치로 옮기고, 옮긴 자리로 손님을 다시 나누는 일을 되풀이하면 걷는 거리가 줄어든다. 되풀이가 멈춘 배치가 중심 Voronoi 분할이고, 가장 좋은 배치는 반드시 이 꼴이다.
+매점을 자기 손님들의 평균 위치로 옮기고, 옮긴 위치로 손님을 다시 나누는 일을 되풀이하면 걷는 거리가 줄어든다. 되풀이가 멈춘 배치가 중심 Voronoi 분할이고, 가장 좋은 배치는 반드시 이 꼴이다.
 
 # 직관
 
@@ -24,20 +24,23 @@ $p$ 의 손님은 띠 $\lbrack 0,0.3\rbrack\times\lbrack 0,1\rbrack$ 에 있고 
 
 ## 생성점과 구역
 
-영역 $\Omega\subset\mathbb R^d$ 위에 음이 아닌 밀도 $\rho$ 를 둔다. 서로 다른 점 $z_1,\dots,z_k\in\Omega$ 를 **생성점(generator)** 이라 하고, $z_i$ 의 구역 $V_i$ 는 $\Omega$ 의 점 가운데 $z_i$ 가 가장 가까운 것들의 집합이다.
+영역 $\Omega\subset\mathbb R^d$ 위에 음이 아닌 밀도 $\rho$ 를 둔다. 서로 다른 점 $z_1,\dots,z_k\in\Omega$ 를 **생성점(generator)** 이라 하고, $z_i$ 의 구역 $V_i$ 는 $\Omega$ 의 점 가운데 $z_i$ 가 가장 가까운 것들을 모은 다음 집합이다.
 
 $$
-V_i=\lbrace y\in\Omega:\ \lvert y-z_i\rvert\le\lvert y-z_j\rvert\quad\forall j\rbrace
+V_i=\lbrace y\in\Omega:\lvert y-z_i\rvert\le\lvert y-z_j\rvert\rbrace
 $$
 
-직관 절에서 $\Omega$ 는 단위 정사각형, $\rho=1$, $k=2$ 이고 처음 구역은 $V_1=\lbrack 0,0.3\rbrack\times\lbrack 0,1\rbrack$ 이다.
+조건의 부등식은 모든 $j$ 에서 성립해야 한다. 직관 절에서 $\Omega$ 는 단위 정사각형, $\rho=1$, $k=2$ 이고 처음 구역은 $V_1=\lbrack 0,0.3\rbrack\times\lbrack 0,1\rbrack$ 이다.
 
 ## 무게중심
 
-구역 $V_i$ 의 **질량(mass)** $m_i$ 와 **무게중심(mass centroid)** $z_i^\ast$ 는 다음이다.
+구역 $V_i$ 의 **질량(mass)** $m_i$ 와 **무게중심(mass centroid)** $z_i^\ast$ 는 다음 두 값이다.
 
 $$
-m_i=\int_{V_i}\rho(y)\thinspace dy,\qquad z_i^\ast=\frac{1}{m_i}\int_{V_i}y\thinspace\rho(y)\thinspace dy
+\begin{gathered}
+m_i=\int_{V_i}\rho(y)\thinspace dy\cr
+z_i^\ast=\frac{1}{m_i}\int_{V_i}y\thinspace\rho(y)\thinspace dy
+\end{gathered}
 $$
 
 직관 절의 처음 배치에서 $m_1=0.3$, $z_1^\ast=(0.15,0.5)$ 다. 무게중심은 구역 안 손님들의 평균 위치다.
@@ -48,19 +51,19 @@ $$
 
 ## 에너지
 
-생성점 $z=(z_1,\dots,z_k)$ 의 **에너지(energy)** 는 손님마다 가장 가까운 생성점까지의 제곱거리를 밀도로 더한 값이다.
+생성점 $z=(z_1,\dots,z_k)$ 의 **에너지(energy)** 는 손님마다 가장 가까운 생성점까지의 제곱거리를 밀도로 더한 값으로, 다음 식으로 적는다.
 
 $$
-E(z)=\sum_{i=1}^k\int_{V_i}\rho(y)\thinspace\lvert y-z_i\rvert^2\thinspace dy
+E(z)=\sum\int_{V_i}\rho(y)\thinspace\lvert y-z_i\rvert^2\thinspace dy
 $$
 
-직관 절의 수 $0.1587$, $0.1092$, $5/48$ 이 각 배치의 $E$ 다. [양자화](quantization.md)의 왜곡과 같은 양이고, $\rho$ 가 확률밀도이면 정확히 그 왜곡이다.
+합은 $i=1$ 부터 $k$ 까지 걸친다. 직관 절의 수 $0.1587$, $0.1092$, $5/48$ 이 각 배치의 $E$ 다. [양자화](quantization.md)의 왜곡과 같은 양이고, $\rho$ 가 확률밀도이면 정확히 그 왜곡이다.
 
 # 성질
 
 ## 에너지의 임계점
 
-$E$ 를 생성점으로 미분하면 다음이 나온다.[^1]
+$E$ 를 생성점으로 미분하면 다음 등식이 나온다[^1].
 
 $$
 \frac{\partial E}{\partial z_i}=2m_i\thinspace(z_i-z_i^\ast)
@@ -80,25 +83,25 @@ $$
 
 직관 절의 반복에서 두 생성점의 $x$ 좌표를 $a\lt b$ 라 하면 반복은 경계 $m=(a+b)/2$ 만으로 정해진다. 새 생성점의 $x$ 좌표가 $m/2$ 와 $(1+m)/2$ 이므로 새 경계는 $m/2+1/4$ 이고, 경계와 $1/2$ 의 차이가 단계마다 절반이 된다.
 
-1 차원 구간에서 밀도의 로그가 오목하면 중심 Voronoi 분할은 하나뿐이고(Fleischer 1964) Lloyd 반복은 그것으로 지수적 속도로 수렴한다(Kieffer 1982).[^2] 2 차원 이상에서 반복은 직관 절 오른쪽 그림 같은 최소가 아닌 분할에 머물 수 있다.
+1 차원 구간에서 밀도의 로그가 오목하면 중심 Voronoi 분할은 하나뿐이고(Fleischer 1964) Lloyd 반복은 그것으로 지수적 속도로 수렴한다(Kieffer 1982)[^2]. 2 차원 이상에서 반복은 직관 절 오른쪽 그림 같은 최소가 아닌 분할에 머물 수 있다.
 
 ## 생성점이 많을 때의 구역
 
-생성점이 많으면 밀도가 구역 하나 안에서 거의 상수다. 이때 에너지를 최소로 하는 배치의 생성점 밀도는 $\rho^{d/(d+2)}$ 에 비례한다.[^3] $d=1$ 이면 양자화 문서의 고해상도 근사가 주는 $\rho^{1/3}$ 이다.
+생성점이 많으면 밀도가 구역 하나 안에서 거의 상수다. 이때 에너지를 최소로 하는 배치의 생성점 밀도는 $\rho^{d/(d+2)}$ 에 비례한다[^3]. $d=1$ 이면 양자화 문서의 고해상도 근사가 주는 $\rho^{1/3}$ 이다.
 
-**Gersho 추측(Gersho's conjecture)** 은 $k\to\infty$ 일 때 에너지를 최소로 하는 배치의 구역이 거의 모두 한 볼록다면체와 합동이 된다는 추측이다.[^3] 2 차원에서는 그 다면체가 정육각형이고, 균등 밀도 $\rho=1$ 인 넓이 $A$ 의 영역에서 다음이 성립한다(Fejes Tóth, Newman).[^4]
+**Gersho 추측(Gersho's conjecture)** 은 $k\to\infty$ 일 때 에너지를 최소로 하는 배치의 구역이 거의 모두 한 볼록다면체와 합동이 된다는 추측이다[^3]. 2 차원에서는 그 다면체가 정육각형이고, 균등 밀도 $\rho=1$ 인 넓이 $A$ 의 영역에서 다음 극한이 성립한다(Fejes Tóth, Newman)[^4].
 
 $$
 \lim_{k\to\infty}\frac{k\thinspace E_k}{A^2}=\frac{5}{18\sqrt3}\approx 0.1604
 $$
 
-$E_k$ 는 생성점 $k$ 개의 최소 에너지다. 같은 넓이의 정사각형 구역으로 덮으면 이 값이 $1/6\approx 0.1667$ 이다. 3 차원 이상에서 Gersho 추측은 증명되지 않았다.[^1]
+$E_k$ 는 생성점 $k$ 개의 최소 에너지다. 같은 넓이의 정사각형 구역으로 덮으면 이 값이 $1/6\approx 0.1667$ 이다. 3 차원 이상에서 Gersho 추측은 증명되지 않았다[^1].
 
 # 활용
 
-- 격자 생성. 생성점을 마디로 두고 [Delaunay 삼각분할](delaunay-triangulation.md)을 그리면 각이 고른 삼각형을 얻는다. [유한요소법](finite-element-method.md)의 격자를 만들 때 밀도 $\rho$ 를 격자를 촘촘히 할 곳에서 크게 둔다.[^1]
-- 점묘. 사진의 어두운 정도를 밀도로 두고 중심 Voronoi 분할을 구해 생성점에 점을 찍으면, 점이 뭉치거나 줄지어 서지 않고 고르게 퍼진 점묘가 된다.[^5]
-- 센서 배치. 로봇마다 자기 구역의 무게중심을 향해 움직이게 하면 이웃 로봇의 위치만으로 Lloyd 반복이 돌아가고, 무리 전체가 중심 Voronoi 분할로 모인다.[^6]
+- 격자 생성. 생성점을 마디로 두고 [Delaunay 삼각분할](delaunay-triangulation.md)을 그리면 각이 고른 삼각형을 얻는다. [유한요소법](finite-element-method.md)의 격자를 만들 때 밀도 $\rho$ 를 격자를 촘촘히 할 곳에서 크게 둔다[^1].
+- 점묘. 사진의 어두운 정도를 밀도로 두고 중심 Voronoi 분할을 구해 생성점에 점을 찍으면, 점이 뭉치거나 줄지어 서지 않고 고르게 퍼진 점묘가 된다[^5].
+- 센서 배치. 로봇마다 자기 구역의 무게중심을 향해 움직이게 하면 이웃 로봇의 위치만으로 Lloyd 반복이 돌아가고, 무리 전체가 중심 Voronoi 분할로 모인다[^6].
 - [k 평균 군집화](k-means.md). 밀도 $\rho$ 를 유한 개의 표본점으로 바꾼 것이 $k$ 평균 문제이고, 그 국소 최적해가 표본점 위의 중심 Voronoi 분할이다.
 
 [^1]: Q. Du, V. Faber, M. Gunzburger, "Centroidal Voronoi tessellations: applications and algorithms", *SIAM Review* **41** (1999), 637–676.

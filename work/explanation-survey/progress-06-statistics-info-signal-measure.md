@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 188 / 279. 다음 문서는 189번 reed-solomon-codes.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 198 / 279. 다음 문서는 199번 confidence-intervals.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -196,6 +196,16 @@
 | topological-pressure | 밑줄 이스케이프 스물, 인라인 합과 분수, 블록 합 범위 넷, 증명 문장 |
 | unscented-kalman-filter | qquad 넷, tfrac, 밑줄 이스케이프 열, 블록 합 범위, 에서의, 다음을, 기댓값 표기, 각주 위치 |
 | upgma | 자리, 와의 둘, 붙, 다음을 둘, 다음이, 증명의 요지 |
+| reed-solomon-codes | 밑줄 이스케이프 아흔여섯, 자리, 인라인 합과 곱, 블록 합과 곱 범위, 증명 문장 둘, 각주 위치, 대괄호 아래첨자 |
+| bch-codes | 밑줄 이스케이프 스물셋, 긴 인라인 식, 붙, 인라인 곱, 증명 문장, 와의 |
+| calibrated-forecasting | 블록 합 범위 셋, 다음이, 증명 문장, 인라인 합 |
+| centroidal-voronoi-tessellations | 자리, quad, 블록 합 범위, 두 줄 블록, 각주 위치 |
+| delta-method | 인라인 분수 다섯, 자리 둘, 에서의, 증명의 요지, tfrac |
+| empirical-process | 한 줄 블록, 밑줄 이스케이프 스물셋, 기댓값 표기, 인라인 평균, 증명 문장, 에서의 |
+| bootstrap | 밑줄 이스케이프 여섯, 블록 범위 둘, 에서의 둘, 기댓값 표기, 증명 문장 |
+| hypothesis-testing | 두 줄 블록 셋, 다음과 같다, 각주 위치, 와의, 인라인 분수, 증명 문장 |
+| bayes-factors | 에서의, 다음과 같다 둘, 각주 위치 셋, 인라인 분수 |
+| chernoff-stein-lemma | 밑줄 이스케이프 여든아홉, text, qquad, 다음과 같다 셋, 인라인 합과 분수, 증명의 요지 |
 
 ## 남긴 문제
 
