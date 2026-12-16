@@ -16,35 +16,35 @@
 
 ## 위험가치
 
-손실 $L$ 의 분포함수를 $F$ 라 하고 $0\lt\alpha\lt 1$ 이라 한다. 수준 $\alpha$ 의 **위험가치(value at risk)** 는
+손실 $L$ 의 분포함수를 $F$ 라 하고 $0\lt\alpha\lt 1$ 이라 한다. 다음 값을 수준 $\alpha$ 의 **위험가치(value at risk)** 라 한다.
 
 $$
-\mathrm{VaR}\_\alpha(L)=\inf\lbrace\ell\in\mathbb R:F(\ell)\ge\alpha\rbrace
+\mathrm{VaR_\alpha}(L)=\inf\lbrace\ell\in\mathbb R:F(\ell)\ge\alpha\rbrace
 $$
 
-이고, $L$ 의 $\alpha$-분위수다. 직관 절의 채권 하나는 $\mathrm{VaR}\_{0.95}=0$, 두 채권을 합친 포지션은 $\mathrm{VaR}\_{0.95}=100$ 이다.
+위험가치는 $L$ 의 $\alpha$-분위수다. 직관 절의 채권 하나는 $\mathrm{VaR_{0.95}}=0$, 두 채권을 합친 포지션은 $\mathrm{VaR_{0.95}}=100$ 이다.
 
 ## 기대 결손
 
-$E\lvert L\rvert\lt\infty$ 일 때 수준 $\alpha$ 의 **기대 결손(expected shortfall)** 은
+$\mathbb E\lvert L\rvert\lt\infty$ 일 때 다음 값을 수준 $\alpha$ 의 **기대 결손(expected shortfall)** 이라 한다.
 
 $$
-\mathrm{ES}\_\alpha(L)=\frac1{1-\alpha}\int_\alpha^1\mathrm{VaR}\_u(L)\thinspace du
+\mathrm{ES_\alpha}(L)=\frac1{1-\alpha}\int_\alpha^1\mathrm{VaR_u}(L)\thinspace du
 $$
 
-이다. 조건부 위험가치(conditional value at risk, CVaR)라고도 한다. 채권 하나는 $u\gt 0.96$ 에서만 $\mathrm{VaR}\_u=100$ 이므로 $\mathrm{ES}\_{0.95}=0.04\cdot 100/0.05=80$ 이다. 두 채권은 $0.9216\lt u\le 0.9984$ 에서 $100$, 그 위에서 $200$ 이므로 다음과 같다.
+조건부 위험가치(conditional value at risk, CVaR)라고도 한다. 채권 하나는 $u\gt 0.96$ 에서만 $\mathrm{VaR_u}=100$ 이므로 $\mathrm{ES_{0.95}}=0.04\cdot 100/0.05=80$ 이다. 두 채권은 $0.9216\lt u\le 0.9984$ 에서 $100$, 그 위에서 $200$ 이므로 기대 결손은 다음 값이다.
 
 $$
-\mathrm{ES}\_{0.95}=\frac{0.0484\cdot 100+0.0016\cdot 200}{0.05}=103.2
+\mathrm{ES_{0.95}}=\frac{0.0484\cdot 100+0.0016\cdot 200}{0.05}=103.2
 $$
 
 이 값은 직관 절의 꼬리 평균과 같다.
 
-$F$ 가 연속이면 $\mathrm{ES}\_\alpha(L)=E\lbrack L\mid L\ge\mathrm{VaR}\_\alpha(L)\rbrack$ 이다.
+$F$ 가 연속이면 $\mathrm{ES_\alpha}(L)=\mathbb E\lbrack L\mid L\ge\mathrm{VaR_\alpha}(L)\rbrack$ 이다.
 
 ## 정합 위험 측도
 
-[확률변수](random-variables.md) $L$ 에 [실수](real-numbers.md)를 주는 함수 $\varrho$ 가 다음 넷을 만족하면 [정합 위험 측도](coherent-risk-measures.md)(coherent risk measure)라 한다. $L$ 은 손실이므로 클수록 나쁘다. P. Artzner, F. Delbaen, J.-M. Eber, D. Heath 가 이 공리를 정했다[^1].
+[확률변수](random-variables.md) $L$ 에 [실수](real-numbers.md)를 주는 함수 $\varrho$ 가 다음 네 공리를 만족하면 [정합 위험 측도](coherent-risk-measures.md)(coherent risk measure)라 한다. $L$ 은 손실이므로 클수록 나쁘다. P. Artzner, F. Delbaen, J.-M. Eber, D. Heath 가 이 공리를 정했다[^1].
 
 - 단조성(monotonicity). $L\le L'$ 이면 $\varrho(L)\le\varrho(L')$ 이다.
 - 현금 불변성(cash invariance). 상수 $c$ 에 대해 $\varrho(L+c)=\varrho(L)+c$ 이다.
@@ -63,31 +63,34 @@ $F$ 가 연속이면 $\mathrm{ES}\_\alpha(L)=E\lbrack L\mid L\ge\mathrm{VaR}\_\a
 
 정리(Acerbi–Tasche). 기대 결손은 정합 위험 측도다[^2].
 
-증명의 요지. $(1-\alpha)\thinspace\mathrm{ES}\_\alpha(L)$ 는 $0\le\varphi\le 1$, $E\varphi=1-\alpha$ 인 확률변수 $\varphi$ 에 대한 $E\lbrack L\varphi\rbrack$ 의 최댓값이다. 최댓값은 $L$ 이 큰 쪽 꼬리에 $\varphi=1$ 을 주어 얻는다. 합의 최댓값은 최댓값의 합을 넘지 않으므로 부분가법성이 나오고, 나머지 공리는 이 표현에서 바로 나온다.
+증명은 $(1-\alpha)\thinspace\mathrm{ES_\alpha}(L)$ 를 최댓값으로 표현하는 데서 시작한다. 이 값은 $0\le\varphi\le 1$, $\mathbb E\varphi=1-\alpha$ 인 확률변수 $\varphi$ 에 대한 $\mathbb E\lbrack L\varphi\rbrack$ 의 최댓값이다. 최댓값은 $L$ 이 큰 쪽 꼬리에 $\varphi=1$ 을 주어 얻는다. 합의 최댓값은 최댓값의 합을 넘지 않으므로 부분가법성이 나오고, 나머지 공리는 이 표현에서 바로 나온다.
 
 ## Rockafellar–Uryasev 공식
 
-정리(Rockafellar–Uryasev). 다음이 성립하고, 오른쪽의 최소는 $c=\mathrm{VaR}\_\alpha(L)$ 에서 이루어진다[^3].
+정리(Rockafellar–Uryasev). 다음 등식이 성립하고, 오른쪽의 최소는 $c=\mathrm{VaR_\alpha}(L)$ 에서 이루어진다[^3].
 
 $$
-\mathrm{ES}\_\alpha(L)=\min_{c\in\mathbb R}\Bigl\lbrace c+\frac1{1-\alpha}E\lbrack(L-c)^{+}\rbrack\Bigr\rbrace
+\mathrm{ES_\alpha}(L)=\min_{c\in\mathbb R}\Bigl\lbrace c+\frac1{1-\alpha}\mathbb E\lbrack(L-c)^{+}\rbrack\Bigr\rbrace
 $$
 
 $c$ 로 미분한 값이 $1-P(L\gt c)/(1-\alpha)$ 이므로 $P(L\le c)=\alpha$ 에서 $0$ 이다. 이 $c$ 가 $\alpha$-분위수이고, 대입하면 꼬리의 평균이 나온다. 포지션 $x$ 의 손실 $L(x)$ 가 $x$ 의 일차식이고 시나리오가 유한 개이면, 이 식으로 기대 결손을 최소화하는 포지션 선택이 [선형계획법](linear-programming.md)이 된다.
 
 ## 정규분포
 
-$L\sim N(\mu,\sigma^2)$ 이면 표준정규 분포함수 $\Phi$ 와 밀도 $\phi$ 에 대해 다음이 성립한다.
+$L\sim N(\mu,\sigma^2)$ 이고 $\Phi$ 와 $\phi$ 가 표준정규 분포함수와 밀도이면 다음 두 등식이 성립한다.
 
 $$
-\mathrm{VaR}\_\alpha(L)=\mu+\sigma\Phi^{-1}(\alpha),\qquad\mathrm{ES}\_\alpha(L)=\mu+\sigma\frac{\phi(\Phi^{-1}(\alpha))}{1-\alpha}
+\begin{gathered}
+\mathrm{VaR_\alpha}(L)=\mu+\sigma\Phi^{-1}(\alpha)\cr
+\mathrm{ES_\alpha}(L)=\mu+\sigma\frac{\phi(\Phi^{-1}(\alpha))}{1-\alpha}
+\end{gathered}
 $$
 
 $\alpha=0.975$ 에서 기대 결손은 $\mu+2.338\sigma$ 이고, $\alpha=0.99$ 의 위험가치 $\mu+2.326\sigma$ 와 거의 같다.
 
 ## 유도 가능성
 
-손실 함수 $S$ 가 있어 예측값 $x$ 에 대한 $E\thinspace S(x,L)$ 의 최소점이 측도의 값이면 그 측도를 **유도 가능(elicitable)** 하다고 한다. 위험가치는 [분위수 회귀](quantile-regression.md)의 확인 함수 $S(x,\ell)=\rho_\alpha(\ell-x)$ 로 유도 가능하다. 기대 결손은 홀로 유도 가능하지 않고[^4], 위험가치와 짝으로는 유도 가능하다[^5]. 그래서 기대 결손 예측의 사후 검증은 위험가치와 함께 한다.
+손실 함수 $S$ 가 있어 예측값 $x$ 에 대한 $\mathbb E\thinspace S(x,L)$ 의 최소점이 측도의 값이면 그 측도를 **유도 가능(elicitable)** 하다고 한다. 위험가치는 [분위수 회귀](quantile-regression.md)의 확인 함수 $S(x,\ell)=\rho_\alpha(\ell-x)$ 로 유도 가능하다. 기대 결손은 홀로 유도 가능하지 않고[^4], 위험가치와 짝으로는 유도 가능하다[^5]. 그래서 기대 결손 예측의 사후 검증은 위험가치와 함께 한다.
 
 # 활용
 

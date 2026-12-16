@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 138 / 279. 다음 문서는 139번 perfect-codes.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 148 / 279. 다음 문서는 149번 area-formula.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -146,6 +146,16 @@
 | ledoit-wolf-shrinkage | 표시식 둘을 gathered 로, 블록 합 범위, 증명의 요지, 인용 위치, 문장 순서 |
 | linear-mixed-models | 표시식 셋을 gathered 로, 맨 대괄호, 다음과 같다, 다음 등식 |
 | generalized-linear-mixed-models | qquad 를 gathered 로, 맨 대괄호, 인라인 text, 블록 곱 범위, 인라인 합, 다음과 같다, 분열문, 에서의 |
+| perfect-codes | 자리 셋, 블록 합 범위 둘, 다음과 같이, 증명의 요지, 에서의 |
+| plackett-luce-model | 인라인 frac 과 표의 frac, 인라인 합, 블록 합과 곱 범위, 밑줄 이스케이프, 증명의 요지, 다음과 같다 둘, 자리 둘, 뽑히다 |
+| proper-scoring-rules | 인라인 text, 표의 인라인 합을 표시식으로, 긴 인라인 적분, 증명의 요지, 다음을 둘, 인용 위치 셋, 와의 제목 |
+| isotonic-regression | text 와 qquad 표시식을 문장과 블록으로, 밑줄 이스케이프, 인라인 합, 긴 인라인 둘, 증명의 요지 둘, 인용 위치, 자리, 로의 |
+| grenander-estimator | 블록 뒤 조사 시작, 밑줄 이스케이프, 인라인 합과 곱, 긴 인라인, 증명의 요지, 인용 위치 셋 |
+| quantile-regression | 인라인 frac 과 합, 맨 대괄호, text 와 quad 표시식을 gathered 로, 블록 뒤 조사 시작 둘, 증명의 요지, 다음을, 인용 위치 |
+| expected-shortfall | 밑줄 이스케이프를 mathrm 아래첨자로, 블록 뒤 조사 시작 둘, qquad 를 gathered 로, 증명의 요지, 다음과 같다, 기댓값 기호 |
+| coherent-risk-measures | 블록 뒤 조사 시작 둘, qquad, 긴 인라인, 증명의 요지, 밑줄 이스케이프, 다음이, 기댓값 기호 |
+| quasi-likelihood | qquad 를 gathered 로 둘, 블록 합 범위 셋, 인라인 합 다섯, 맨 대괄호, 다음과 같다, 다음이 |
+| generalized-estimating-equations | qquad 를 gathered 로 셋, 블록 합 범위, 인라인 합 셋, 긴 인라인 둘, 맨 대괄호 |
 
 ## 남긴 문제
 

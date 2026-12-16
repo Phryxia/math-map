@@ -12,7 +12,7 @@
 
 이 구간은 자료에 비해 좁다. 평균에서 떨어진 정도는 $-2, 4, -4, 2, 0$ 이고 제곱해 더하면 $40$ 이어서 표본분산이 $40/4=10$ 이다. Poisson 분포는 분산이 평균 $4$ 와 같아야 하는데 실제 흩어짐은 그 $2.5$ 배다. Fisher 정보 $20$ 은 분산이 $4$ 라는 가정에서 나온 값이라 표준오차가 실제보다 작다.
 
-분포가 분산까지 정해 버려서 막혔으니, 분포를 정하지 않고 분산을 평균의 상수배 $\phi\mu$ 로 둔다. 계수를 구하는 방정식 $\sum_i(y_i-\mu)/\mu=0$ 은 양변에 $\phi$ 를 곱해도 해가 같으므로 $\hat\mu=4$ 는 그대로다. $\phi$ 는 관측마다 $(y_i-\hat\mu)^2/\hat\mu$ 를 더한 $40/4=10$ 을 자유도 $4$ 로 나눈 $2.5$ 로 추정한다. 표준오차를 $\sqrt{2.5}$ 배 하면 $0.354$ 이고, 신뢰구간은 $\log\mu$ 에서 $1.386\pm 0.693$, $\mu$ 로 바꾸면 $(2.00,\thinspace 8.00)$ 이다.
+분포가 분산까지 정해 버려서 막혔으니, 분포를 정하지 않고 분산을 평균의 상수배 $\phi\mu$ 로 둔다. 계수를 구하는 방정식은 관측마다 $(y_i-\mu)/\mu$ 를 더해 $0$ 으로 두는 식이고, 양변에 $\phi$ 를 곱해도 해가 같으므로 $\hat\mu=4$ 는 그대로다. $\phi$ 는 관측마다 $(y_i-\hat\mu)^2/\hat\mu$ 를 더한 $40/4=10$ 을 자유도 $4$ 로 나눈 $2.5$ 로 추정한다. 표준오차를 $\sqrt{2.5}$ 배 하면 $0.354$ 이고, 신뢰구간은 $\log\mu$ 에서 $1.386\pm 0.693$, $\mu$ 로 바꾸면 $(2.00,\thinspace 8.00)$ 이다.
 
 # 정의
 
@@ -21,7 +21,10 @@
 관측 $y_1,\dots,y_n$ 이 독립이고, 계수 $\beta\in\mathbb R^p$ 와 설명변수 $x_i$ 에 대해 다음 두 식만 가정한다.
 
 $$
-\mathbb E[y_i]=\mu_i(\beta),\qquad \mathrm{Var}(y_i)=\phi\thinspace V(\mu_i)
+\begin{gathered}
+\mathbb E\lbrack y_i\rbrack=\mu_i(\beta)\cr
+\mathrm{Var}(y_i)=\phi\thinspace V(\mu_i)
+\end{gathered}
 $$
 
 $\mu_i(\beta)$ 는 [일반화선형모형](generalized-linear-models.md)처럼 $g(\mu_i)=x_i^{\top}\beta$ 로 정해지는 평균이다. $V$ 는 알려진 양의 함수로 **분산함수(variance function)** 라 하고, $\phi\gt 0$ 은 모르는 상수로 **산포모수(dispersion parameter)** 라 한다. 분포의 다른 성질은 가정하지 않는다. 직관 절의 벌레 수는 $g=\log$, $x_i=1$, $V(\mu)=\mu$ 인 경우다.
@@ -33,44 +36,47 @@ $\phi\gt 1$ 이어서 분산이 분산함수가 주는 값보다 큰 것을 **�
 $D_i=\partial\mu_i/\partial\beta\in\mathbb R^p$ 라 하자. 다음 함수를 **준점수(quasi-score)** 라 한다.
 
 $$
-U(\beta)=\sum_{i=1}^n D_i\thinspace\frac{y_i-\mu_i(\beta)}{\phi\thinspace V(\mu_i(\beta))}
+U(\beta)=\sum D_i\thinspace\frac{y_i-\mu_i(\beta)}{\phi\thinspace V(\mu_i(\beta))}
 $$
 
-$U(\beta)=0$ 의 해 $\hat\beta$ 를 **준가능도 추정량(quasi-likelihood estimator)** 이라 한다. 준점수를 적분한 다음 함수를 **준로그가능도(quasi-log-likelihood)** 라 한다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. $U(\beta)=0$ 의 해 $\hat\beta$ 를 **준가능도 추정량(quasi-likelihood estimator)** 이라 한다. 준점수를 적분한 다음 함수를 **준로그가능도(quasi-log-likelihood)** 라 한다.
 
 $$
 Q(\mu;y)=\int_{y}^{\mu}\frac{y-t}{\phi\thinspace V(t)}\thinspace dt
 $$
 
-$\partial Q/\partial\mu=(y-\mu)/(\phi V(\mu))$ 이므로 $\sum_i Q(\mu_i;y_i)$ 를 $\beta$ 로 미분한 것이 $U$ 다. $V(\mu)=\mu$ 이면 다음과 같다.
+$\partial Q/\partial\mu=(y-\mu)/(\phi V(\mu))$ 이므로 관측마다 $Q(\mu_i;y_i)$ 를 더한 값을 $\beta$ 로 미분한 것이 $U$ 다. $V(\mu)=\mu$ 이면 준로그가능도는 다음 식이다.
 
 $$
 Q(\mu;y)=\frac{1}{\phi}\bigl(y\log\mu-\mu-y\log y+y\bigr)
 $$
 
-$\mu$ 를 포함한 항은 Poisson 로그가능도 $y\log\mu-\mu$ 를 $\phi$ 로 나눈 것이다. 직관 절의 방정식 $\sum_i(y_i-\mu)/\mu=0$ 은 $D_i=\mu$ 를 곱하고 $\phi$ 로 나눈 준점수다.
+$\mu$ 를 포함한 항은 Poisson 로그가능도 $y\log\mu-\mu$ 를 $\phi$ 로 나눈 것이다. 직관 절의 방정식은 $D_i=\mu$ 를 곱하고 $\phi$ 로 나눈 준점수다.
 
 ## 산포모수의 추정
 
 계수가 $p$ 개일 때 $\phi$ 를 다음 값으로 추정한다.
 
 $$
-\hat\phi=\frac{1}{n-p}\sum_{i=1}^n\frac{(y_i-\hat\mu_i)^2}{V(\hat\mu_i)}
+\hat\phi=\frac{1}{n-p}\sum\frac{(y_i-\hat\mu_i)^2}{V(\hat\mu_i)}
 $$
 
-합은 [Pearson 카이제곱 검정](pearson-chi-squared-test.md)의 통계량과 같은 꼴이다. 직관 절에서는 $n=5$, $p=1$ 이고 합이 $10$ 이어서 $\hat\phi=2.5$ 다.
+합은 $i=1$ 부터 $n$ 까지 걸치고, [Pearson 카이제곱 검정](pearson-chi-squared-test.md)의 통계량과 같은 꼴이다. 직관 절에서는 $n=5$, $p=1$ 이고 합이 $10$ 이어서 $\hat\phi=2.5$ 다.
 
 # 성질
 
 ## 준점수의 두 항등식
 
-$\mathbb E[y_i]=\mu_i$ 와 $\mathrm{Var}(y_i)=\phi V(\mu_i)$ 만으로 다음이 나온다.
+$\mathbb E\lbrack y_i\rbrack=\mu_i$ 와 $\mathrm{Var}(y_i)=\phi V(\mu_i)$ 만으로 다음 두 항등식이 나온다.
 
 $$
-\mathbb E[U(\beta)]=0,\qquad \mathrm{Var}\bigl(U(\beta)\bigr)=-\mathbb E\Bigl[\frac{\partial U}{\partial\beta^{\top}}\Bigr]=\frac{1}{\phi}\sum_{i=1}^n\frac{D_iD_i^{\top}}{V(\mu_i)}
+\begin{gathered}
+\mathbb E\lbrack U(\beta)\rbrack=0\cr
+\mathrm{Var}\bigl(U(\beta)\bigr)=-\mathbb E\Bigl\lbrack\frac{\partial U}{\partial\beta^{\top}}\Bigr\rbrack=\frac{1}{\phi}\sum\frac{D_iD_i^{\top}}{V(\mu_i)}
+\end{gathered}
 $$
 
-첫 식은 $\mathbb E[y_i-\mu_i]=0$ 에서 나온다. 둘째 식의 분산은 관측이 독립이고 $\mathrm{Var}(y_i-\mu_i)=\phi V(\mu_i)$ 이어서 나온다. $U$ 를 미분하면 $y_i-\mu_i$ 가 곱해진 항과 $-D_iD_i^{\top}/(\phi V(\mu_i))$ 가 나오는데, 앞의 것은 기댓값이 $0$ 이다. 이 두 식은 로그가능도의 점수가 만족하는 식과 같으므로, 준점수는 분포를 몰라도 점수처럼 다룬다[^1].
+합은 $i=1$ 부터 $n$ 까지 걸친다. 첫 식은 $\mathbb E\lbrack y_i-\mu_i\rbrack=0$ 에서 나온다. 둘째 식의 분산은 관측이 독립이고 $\mathrm{Var}(y_i-\mu_i)=\phi V(\mu_i)$ 이어서 나온다. $U$ 를 미분하면 $y_i-\mu_i$ 가 곱해진 항과 $-D_iD_i^{\top}/(\phi V(\mu_i))$ 가 나오는데, 앞의 것은 기댓값이 $0$ 이다. 이 두 식은 로그가능도의 점수가 만족하는 식과 같으므로, 준점수는 분포를 몰라도 점수처럼 다룬다[^1].
 
 ## 계수 추정과 산포모수
 
@@ -78,7 +84,7 @@ $U(\beta)=0$ 의 양변에 $\phi$ 를 곱하면 $\phi$ 가 사라지므로 $\hat
 
 ## 점근분포
 
-$I=\phi^{-1}\sum_i D_iD_i^{\top}/V(\mu_i)$ 라 하자. 평균과 분산의 모형이 맞고 정칙 조건이 성립하면 $n\to\infty$ 에서 다음이 성립한다[^2].
+$D_iD_i^{\top}/V(\mu_i)$ 를 모든 $i$ 에 대해 더하고 $\phi$ 로 나눈 행렬을 $I$ 라 하자. 평균과 분산의 모형이 맞고 정칙 조건이 성립하면 $n\to\infty$ 에서 다음 근사가 성립한다[^2].
 
 $$
 \hat\beta\approx N\bigl(\beta,\thinspace I^{-1}\bigr)
@@ -88,14 +94,14 @@ $$
 
 ## 선형 추정방정식 가운데 최적성
 
-$y_i-\mu_i$ 의 일차결합 $\sum_i a_i(\beta)(y_i-\mu_i)=0$ 꼴의 추정방정식에서 얻은 추정량 가운데, 점근분산이 가장 작은 것은 $a_i=D_i/V(\mu_i)$ 로 잡은 준점수의 해다[^2]. 평균과 분산만 알 때 선형 불편 추정량 가운데 최소제곱이 최소분산이라는 Gauss–Markov 정리(Gauss–Markov theorem)와 같은 꼴의 결과다.
+$y_i-\mu_i$ 의 일차결합, 곧 $a_i(\beta)(y_i-\mu_i)$ 를 모두 더해 $0$ 으로 두는 꼴의 추정방정식에서 얻은 추정량 가운데, 점근분산이 가장 작은 것은 $a_i=D_i/V(\mu_i)$ 로 잡은 준점수의 해다[^2]. 평균과 분산만 알 때 선형 불편 추정량 가운데 최소제곱이 최소분산이라는 Gauss–Markov 정리(Gauss–Markov theorem)와 같은 꼴의 결과다.
 
 ## 과대산포의 원인
 
-구역마다 평균이 다른데 그 차이가 설명변수에 없으면 과대산포가 생긴다. $y\mid\lambda$ 가 평균 $\lambda$ 의 Poisson 분포이고 $\lambda$ 가 평균 $\mu$, 분산 $\tau^2$ 인 확률변수이면 다음이 성립한다.
+구역마다 평균이 다른데 그 차이가 설명변수에 없으면 과대산포가 생긴다. $y\mid\lambda$ 가 평균 $\lambda$ 의 Poisson 분포이고 $\lambda$ 가 평균 $\mu$, 분산 $\tau^2$ 인 확률변수이면 다음 등식이 성립한다.
 
 $$
-\mathrm{Var}(y)=\mathbb E[\mathrm{Var}(y\mid\lambda)]+\mathrm{Var}(\mathbb E[y\mid\lambda])=\mu+\tau^2
+\mathrm{Var}(y)=\mathbb E\lbrack\mathrm{Var}(y\mid\lambda)\rbrack+\mathrm{Var}(\mathbb E\lbrack y\mid\lambda\rbrack)=\mu+\tau^2
 $$
 
 $\tau^2=c\mu$ 이면 분산이 $(1+c)\mu$ 여서 $V(\mu)=\mu$, $\phi=1+c$ 인 준가능도 모형이다. $\lambda$ 가 형상모수 $k$ 의 [감마분포](gamma-distribution.md)를 따르면 $\tau^2=\mu^2/k$ 이고 $y$ 는 음이항분포(negative binomial distribution)를 따른다. 이때 분산 $\mu+\mu^2/k$ 는 $\mu$ 의 상수배가 아니므로 분산함수를 $V(\mu)=\mu+\mu^2/k$ 로 바꾼다.

@@ -23,7 +23,10 @@
 대상 $i=1,\dots,m$ 에서 $n_i$ 번 잰 반응을 $y_i=(y_{i1},\dots,y_{in_i})^{\top}$ 라 하자. 대상끼리는 독립이고, 각 관측의 평균과 분산만 다음처럼 가정한다.
 
 $$
-g(\mu_{ij})=x_{ij}^{\top}\beta,\qquad \mathrm{Var}(y_{ij})=\phi\thinspace V(\mu_{ij})
+\begin{gathered}
+g(\mu_{ij})=x_{ij}^{\top}\beta\cr
+\mathrm{Var}(y_{ij})=\phi\thinspace V(\mu_{ij})
+\end{gathered}
 $$
 
 $g$ 는 [일반화선형모형](generalized-linear-models.md)의 연결함수이고, $V$ 와 $\phi$ 는 [준가능도](quasi-likelihood.md)의 분산함수와 산포모수다. 같은 대상 안의 관측 사이의 상관은 모형에 넣지 않는다. 이 $\beta$ 는 설명변수가 같은 대상 전체의 평균 반응을 설명하는 계수여서 **주변 모형(marginal model)** 의 계수라 한다. 직관 절의 예는 $g$ 가 항등함수, $x_{ij}=1$, $V\equiv 1$ 이고 $\beta=\mu$ 인 경우다.
@@ -33,7 +36,10 @@ $g$ 는 [일반화선형모형](generalized-linear-models.md)의 연결함수이
 $n_i\times n_i$ 상관행렬 $R(\alpha)$ 를 고르고 다음 행렬을 **작업 공분산행렬(working covariance matrix)** 이라 한다.
 
 $$
-V_i=\phi\thinspace A_i^{1/2}R(\alpha)A_i^{1/2},\qquad A_i=\mathrm{diag}\bigl(V(\mu_{i1}),\dots,V(\mu_{in_i})\bigr)
+\begin{gathered}
+V_i=\phi\thinspace A_i^{1/2}R(\alpha)A_i^{1/2}\cr
+A_i=\mathrm{diag}\bigl(V(\mu_{i1}),\dots,V(\mu_{in_i})\bigr)
+\end{gathered}
 $$
 
 $R(\alpha)$ 를 **작업 상관행렬(working correlation matrix)** 이라 한다. 실제 상관과 같을 필요는 없다. 흔히 쓰는 꼴은 셋이다.
@@ -47,34 +53,43 @@ $R(\alpha)$ 를 **작업 상관행렬(working correlation matrix)** 이라 한�
 $D_i=\partial\mu_i/\partial\beta^{\top}$ 를 $n_i\times p$ 행렬이라 하자. 다음 방정식의 해 $\hat\beta$ 를 **일반화 추정방정식 추정량** 이라 한다.
 
 $$
-\sum_{i=1}^m D_i^{\top}V_i^{-1}\bigl(y_i-\mu_i(\beta)\bigr)=0
+\sum D_i^{\top}V_i^{-1}\bigl(y_i-\mu_i(\beta)\bigr)=0
 $$
 
-$n_i=1$ 이면 준가능도의 준점수 방정식과 같다. 직관 절에서 작업 상관을 독립으로 두면 $D_i=(1,1)^{\top}$, $V_i=\phi I$ 이고 방정식은 $\sum_{i,j}(y_{ij}-\mu)=0$ 이어서 해가 여섯 값의 평균 $4$ 다.
+합은 $i=1$ 부터 $m$ 까지 걸친다. $n_i=1$ 이면 준가능도의 준점수 방정식과 같다. 직관 절에서 작업 상관을 독립으로 두면 $D_i=(1,1)^{\top}$, $V_i=\phi I$ 이고, 방정식은 여섯 값 모두에서 $y_{ij}-\mu$ 를 더해 $0$ 으로 두는 식이어서 해가 여섯 값의 평균 $4$ 다.
 
 ## 샌드위치 분산
 
 다음 두 행렬을 둔다.
 
 $$
-B=\sum_{i=1}^m D_i^{\top}V_i^{-1}D_i,\qquad M=\sum_{i=1}^m D_i^{\top}V_i^{-1}(y_i-\hat\mu_i)(y_i-\hat\mu_i)^{\top}V_i^{-1}D_i
+\begin{gathered}
+B=\sum D_i^{\top}V_i^{-1}D_i\cr
+M=\sum D_i^{\top}V_i^{-1}(y_i-\hat\mu_i)(y_i-\hat\mu_i)^{\top}V_i^{-1}D_i
+\end{gathered}
 $$
 
-$B^{-1}MB^{-1}$ 을 $\hat\beta$ 의 **강건 분산 추정량(robust variance estimator)** 또는 샌드위치 분산이라 하고, $B^{-1}$ 을 모형 기반 분산이라 한다. 직관 절에서 $\phi=1$ 로 두면 $B=6$ 이고, $M$ 은 아이마다 잔차를 더한 값의 제곱을 더한 $56$ 이다. 샌드위치 분산은 $56/36\approx 1.56$ 이다.
+두 합은 $i=1$ 부터 $m$ 까지 걸친다. $B^{-1}MB^{-1}$ 을 $\hat\beta$ 의 **강건 분산 추정량(robust variance estimator)** 또는 샌드위치 분산이라 하고, $B^{-1}$ 을 모형 기반 분산이라 한다. 직관 절에서 $\phi=1$ 로 두면 $B=6$ 이고, $M$ 은 아이마다 잔차를 더한 값의 제곱을 더한 $56$ 이다. 샌드위치 분산은 $56/36\approx 1.56$ 이다.
 
 ## 상관 모수의 추정
 
-$\phi$ 와 $\alpha$ 는 Pearson 잔차 $r_{ij}=(y_{ij}-\hat\mu_{ij})/\sqrt{V(\hat\mu_{ij})}$ 의 적률로 추정한다. 관측 수를 $N=\sum_i n_i$ 라 하면 $\hat\phi=\sum_{i,j}r_{ij}^2/(N-p)$ 이다. 교환가능 상관에서는 한 대상 안의 서로 다른 두 잔차의 곱을 평균한 값을 $\hat\phi$ 로 나누어 $\hat\alpha$ 로 쓴다. 추정 절차는 $\hat\beta$ 와 $(\hat\phi,\hat\alpha)$ 를 번갈아 갱신한다.
+$\phi$ 와 $\alpha$ 는 Pearson 잔차 $r_{ij}=(y_{ij}-\hat\mu_{ij})/\sqrt{V(\hat\mu_{ij})}$ 의 적률로 추정한다. $n_i$ 를 모두 더한 관측 수를 $N$ 이라 하면, $\hat\phi$ 는 모든 $r_{ij}^2$ 의 합을 $N-p$ 로 나눈 값이다. 교환가능 상관에서는 한 대상 안의 서로 다른 두 잔차의 곱을 평균한 값을 $\hat\phi$ 로 나누어 $\hat\alpha$ 로 쓴다. 추정 절차는 $\hat\beta$ 와 $(\hat\phi,\hat\alpha)$ 를 번갈아 갱신한다.
 
 # 성질
 
 ## 작업 상관과 무관한 일치성
 
-평균 모형 $g(\mu_{ij})=x_{ij}^{\top}\beta$ 가 맞으면 $\mathbb E[y_i-\mu_i(\beta)]=0$ 이므로 추정방정식의 각 항은 어떤 $V_i$ 에서도 기댓값이 $0$ 이다. 그래서 $\alpha$ 와 $\phi$ 의 추정량이 정칙 조건을 만족하면 $m\to\infty$ 에서 $\hat\beta$ 는 $\beta$ 로 수렴하고, 작업 상관이 틀려도 이 결론은 바뀌지 않는다[^1]. 반응의 분산 모형이나 상관 구조가 틀리면 바뀌는 것은 추정량의 분산이다.
+평균 모형 $g(\mu_{ij})=x_{ij}^{\top}\beta$ 가 맞으면 $\mathbb E\lbrack y_i-\mu_i(\beta)\rbrack=0$ 이므로 추정방정식의 각 항은 어떤 $V_i$ 에서도 기댓값이 $0$ 이다. 그래서 $\alpha$ 와 $\phi$ 의 추정량이 정칙 조건을 만족하면 $m\to\infty$ 에서 $\hat\beta$ 는 $\beta$ 로 수렴하고, 작업 상관이 틀려도 이 결론은 바뀌지 않는다[^1]. 반응의 분산 모형이나 상관 구조가 틀리면 바뀌는 것은 추정량의 분산이다.
 
 ## 샌드위치 분산의 일치성
 
-같은 조건에서 $\sqrt m(\hat\beta-\beta)$ 는 정규분포로 수렴하고, 그 분산을 $m$ 으로 나눈 것을 $B^{-1}MB^{-1}$ 이 일치적으로 추정한다[^1]. 증명은 [M-추정량](m-estimators.md)의 점근정규성과 같다. 추정방정식을 $\beta$ 에서 Taylor 전개하면 기울기의 기댓값이 $-B$ 이고, 대상끼리 독립이므로 [중심극한정리](central-limit-theorem.md)를 대상 단위의 합에 쓰면 방정식 값의 분산이 $\sum_i D_i^{\top}V_i^{-1}\mathrm{Cov}(y_i)V_i^{-1}D_i$ 이다. $M$ 은 $\mathrm{Cov}(y_i)$ 를 대상 하나의 잔차 외적으로 바꾼 것이다.
+같은 조건에서 $\sqrt m(\hat\beta-\beta)$ 는 정규분포로 수렴하고, 그 분산을 $m$ 으로 나눈 것을 $B^{-1}MB^{-1}$ 이 일치적으로 추정한다[^1]. 증명은 [M-추정량](m-estimators.md)의 점근정규성과 같다. 추정방정식을 $\beta$ 에서 Taylor 전개하면 기울기의 기댓값이 $-B$ 이고, 대상끼리 독립이므로 [중심극한정리](central-limit-theorem.md)를 대상 단위의 합에 쓰면 방정식 값의 분산이 다음 합이다.
+
+$$
+\sum D_i^{\top}V_i^{-1}\mathrm{Cov}(y_i)V_i^{-1}D_i
+$$
+
+합은 $i=1$ 부터 $m$ 까지 걸친다. $M$ 은 $\mathrm{Cov}(y_i)$ 를 대상 하나의 잔차 외적으로 바꾼 것이다.
 
 ## 작업 상관이 맞을 때의 효율
 
@@ -82,7 +97,13 @@ $V_i$ 가 참 공분산 $\mathrm{Cov}(y_i)$ 와 같으면 $M$ 의 기댓값이 $
 
 ## 주변 계수와 대상별 계수
 
-로그 연결이나 로짓 연결에서 주변 모형의 $\beta$ 는 대상마다 다른 절편 $b_i$ 를 넣은 모형 $g(\mathbb E[y_{ij}\mid b_i])=x_{ij}^{\top}\beta^{\ast}+b_i$ 의 $\beta^{\ast}$ 와 다르다. 로짓 연결에서는 $b_i$ 의 분산이 클수록 $\lvert\beta\rvert$ 가 $\lvert\beta^{\ast}\rvert$ 보다 작다[^3]. 일반화 추정방정식의 계수는 "흡연하는 어머니를 둔 아이 전체의 발작 확률" 을 비교하고, 대상별 모형의 계수는 "같은 아이에서 흡연 여부만 바꾼 발작 확률" 을 비교한다.
+로그 연결이나 로짓 연결에서 주변 모형의 $\beta$ 는 대상마다 다른 절편 $b_i$ 를 넣은 다음 모형의 $\beta^{\ast}$ 와 다르다.
+
+$$
+g(\mathbb E\lbrack y_{ij}\mid b_i\rbrack)=x_{ij}^{\top}\beta^{\ast}+b_i
+$$
+
+로짓 연결에서는 $b_i$ 의 분산이 클수록 $\lvert\beta\rvert$ 가 $\lvert\beta^{\ast}\rvert$ 보다 작다[^3]. 일반화 추정방정식의 계수는 "흡연하는 어머니를 둔 아이 전체의 발작 확률" 을 비교하고, 대상별 모형의 계수는 "같은 아이에서 흡연 여부만 바꾼 발작 확률" 을 비교한다.
 
 ## 결측과 대상 수
 
