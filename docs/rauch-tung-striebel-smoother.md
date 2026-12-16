@@ -16,54 +16,60 @@
 
 ## 고정 구간 평활
 
-[Kalman 필터](kalman-filter.md)와 같은 선형 Gauss 상태공간 모형 $x_k=Fx\_{k-1}+w_k$, $z_k=Hx_k+v_k$ 에서 관측 $z_1,\dots,z_N$ 을 다 받았다고 한다. $\hat x\_{k\mid N}$ 과 $P\_{k\mid N}$ 은 $z_1,\dots,z_N$ 을 조건으로 준 $x_k$ 의 조건부 평균과 조건부 공분산이다. 이것을 $k=1,\dots,N$ 전부에 대해 구하는 문제를 **고정 구간 평활(fixed-interval smoothing)** 이라 한다.
+[Kalman 필터](kalman-filter.md)와 같은 선형 Gauss 상태공간 모형 $x_k=Fx_{k-1}+w_k$, $z_k=Hx_k+v_k$ 에서 관측 $z_1,\dots,z_N$ 을 다 받았다고 한다. $\hat x_{k\mid N}$ 과 $P_{k\mid N}$ 은 $z_1,\dots,z_N$ 을 조건으로 준 $x_k$ 의 조건부 평균과 조건부 공분산이다. 이것을 $k=1,\dots,N$ 전부에 대해 구하는 문제를 **고정 구간 평활(fixed-interval smoothing)** 이라 한다.
 
-$k=N$ 에서는 필터의 결과 $\hat x\_{N\mid N}$, $P\_{N\mid N}$ 이 답이다. 직관 절의 예는 $N=2$ 이고 구할 것은 $\hat x\_{1\mid 2}$ 와 $P\_{1\mid 2}$ 다.
+$k=N$ 에서는 필터의 결과 $\hat x_{N\mid N}$, $P_{N\mid N}$ 이 답이다. 직관 절의 예는 $N=2$ 이고 구할 것은 $\hat x_{1\mid 2}$ 와 $P_{1\mid 2}$ 다.
 
 ## 후향 재귀
 
-**Rauch–Tung–Striebel 평활기** 는 필터를 $k=1,\dots,N$ 으로 돌려 $\hat x\_{k\mid k}$, $P\_{k\mid k}$, $\hat x\_{k+1\mid k}$, $P\_{k+1\mid k}$ 를 저장한 뒤, $k=N-1,\dots,1$ 의 순서로 다음을 계산하는 절차다.[^1]
+**Rauch–Tung–Striebel 평활기** 는 필터를 $k=1,\dots,N$ 으로 돌려 $\hat x_{k\mid k}$, $P_{k\mid k}$, $\hat x_{k+1\mid k}$, $P_{k+1\mid k}$ 를 저장한 뒤, $k=N-1,\dots,1$ 의 순서로 두 단계를 계산하는 절차다[^1]. 먼저 다음 행렬 $C_k$ 를 계산하고, 이것을 **평활 이득(smoother gain)** 이라 한다.
 
 $$
-C_k=P\_{k\mid k}F^{\mathsf T}P\_{k+1\mid k}^{-1}
+C_k=P_{k\mid k}F^{\mathsf T}P_{k+1\mid k}^{-1}
 $$
 
-$$
-\hat x\_{k\mid N}=\hat x\_{k\mid k}+C_k\bigl(\hat x\_{k+1\mid N}-\hat x\_{k+1\mid k}\bigr),\qquad
-P\_{k\mid N}=P\_{k\mid k}+C_k\bigl(P\_{k+1\mid N}-P\_{k+1\mid k}\bigr)C_k^{\mathsf T}
-$$
-
-$C_k$ 를 **평활 이득(smoother gain)** 이라 한다. 괄호 안의 $\hat x\_{k+1\mid N}-\hat x\_{k+1\mid k}$ 는 다음 시점의 추정이 나중 관측으로 얼마나 바뀌었는지다.
-
-직관 절의 예에서 $P\_{1\mid 1}=4$, $P\_{2\mid 1}=5$ 이므로 $C_1=4/5$ 다. 필터가 낸 $\hat x\_{2\mid 2}=35/3$, $P\_{2\mid 2}=5/6$ 을 넣으면
+이 이득으로 다음 두 값을 계산한다.
 
 $$
-\hat x\_{1\mid 2}=10+\tfrac45\bigl(\tfrac{35}3-10\bigr)=\tfrac{34}3,\qquad
-P\_{1\mid 2}=4+\tfrac{16}{25}\bigl(\tfrac56-5\bigr)=\tfrac43
+\begin{gathered}
+\hat x_{k\mid N}=\hat x_{k\mid k}+C_k\bigl(\hat x_{k+1\mid N}-\hat x_{k+1\mid k}\bigr)\cr
+P_{k\mid N}=P_{k\mid k}+C_k\bigl(P_{k+1\mid N}-P_{k+1\mid k}\bigr)C_k^{\mathsf T}
+\end{gathered}
 $$
 
-이고 직관 절의 값과 같다.
+괄호 안의 $\hat x_{k+1\mid N}-\hat x_{k+1\mid k}$ 는 다음 시점의 추정이 나중 관측으로 얼마나 바뀌었는지다.
+
+직관 절의 예에서 $P_{1\mid 1}=4$, $P_{2\mid 1}=5$ 이므로 $C_1=4/5$ 다. 필터가 낸 $\hat x_{2\mid 2}=35/3$, $P_{2\mid 2}=5/6$ 을 넣으면 다음 두 값이 나온다.
+
+$$
+\begin{gathered}
+\hat x_{1\mid 2}=10+\frac45\Bigl(\frac{35}3-10\Bigr)=\frac{34}3\cr
+P_{1\mid 2}=4+\frac{16}{25}\Bigl(\frac56-5\Bigr)=\frac43
+\end{gathered}
+$$
+
+두 값은 직관 절의 값과 같다.
 
 # 성질
 
 ## 최적성
 
-잡음이 Gauss 이면 $\hat x\_{k\mid N}$ 은 [조건부 기댓값](conditional-expectation.md) $E\lbrack x_k\mid z_1,\dots,z_N\rbrack$ 이고 $P\_{k\mid N}$ 은 그 조건부 공분산이다.
+잡음이 Gauss 이면 $\hat x_{k\mid N}$ 은 [조건부 기댓값](conditional-expectation.md) $\mathbb E\lbrack x_k\mid z_1,\dots,z_N\rbrack$ 이고 $P_{k\mid N}$ 은 그 조건부 공분산이다.
 
-증명의 요지는 Markov 성질(Markov property)이다. $x\_{k+1}$ 이 주어지면 $z\_{k+1},\dots,z_N$ 은 $x_k$ 와 조건부 독립(conditionally independent)이므로, $x_k$ 의 조건부분포는 $z_1,\dots,z_k$ 와 $x\_{k+1}$ 만으로 정해진다. $(x_k,x\_{k+1})$ 의 결합분포가 Gauss 이므로 그 조건부 평균과 조건부 공분산은 다음과 같다.
+증명은 Markov 성질(Markov property)에서 시작한다. $x_{k+1}$ 이 주어지면 $z_{k+1},\dots,z_N$ 은 $x_k$ 와 조건부 독립(conditionally independent)이므로, $x_k$ 의 조건부분포는 $z_1,\dots,z_k$ 와 $x_{k+1}$ 만으로 정해진다. $(x_k,x_{k+1})$ 의 결합분포가 Gauss 이므로 그 조건부 평균과 조건부 공분산은 차례로 다음 두 식이다.
 
 $$
-\begin{aligned}
-&\hat x\_{k\mid k}+C_k(x\_{k+1}-\hat x\_{k+1\mid k}) \cr
-&P\_{k\mid k}-C_kP\_{k+1\mid k}C_k^{\mathsf T}
-\end{aligned}
+\begin{gathered}
+\hat x_{k\mid k}+C_k(x_{k+1}-\hat x_{k+1\mid k})\cr
+P_{k\mid k}-C_kP_{k+1\mid k}C_k^{\mathsf T}
+\end{gathered}
 $$
 
-여기서 $x\_{k+1}$ 을 $z_1,\dots,z_N$ 에 대해 평균하면 조건부 기댓값의 반복 성질(tower property)과 전체 분산 공식(law of total variance)으로 후향 재귀가 나온다.
+여기서 $x_{k+1}$ 을 $z_1,\dots,z_N$ 에 대해 평균하면 조건부 기댓값의 반복 성질(tower property)과 전체 분산 공식(law of total variance)으로 후향 재귀가 나온다.
 
 ## 분산의 감소
 
-$P\_{k+1\mid N}\preceq P\_{k+1\mid k}$ 이므로 $P\_{k\mid N}\preceq P\_{k\mid k}$ 다. 여기서 $A\preceq B$ 는 $B-A$ 가 양의 준정부호라는 뜻이다. 관측을 더 쓰면 불확실성이 줄어들고, 예에서는 분산이 $4$ 에서 $4/3$ 으로 줄었다.
+$P_{k+1\mid N}\preceq P_{k+1\mid k}$ 이므로 $P_{k\mid N}\preceq P_{k\mid k}$ 다. 여기서 $A\preceq B$ 는 $B-A$ 가 양의 준정부호라는 뜻이다. 관측을 더 쓰면 불확실성이 줄어들고, 예에서는 분산이 $4$ 에서 $4/3$ 으로 줄었다.
 
 ## 계산량
 
@@ -71,7 +77,7 @@ $P\_{k+1\mid N}\preceq P\_{k+1\mid k}$ 이므로 $P\_{k\mid N}\preceq P\_{k\mid 
 
 # 활용
 
-- [기댓값 최대화 알고리즘](em-algorithm.md)으로 상태공간 모형의 $F$, $Q$, $R$ 을 추정할 때 E 단계가 이 평활기다. M 단계에 필요한 $E\lbrack x_kx_k^{\mathsf T}\rbrack$ 와 $E\lbrack x\_{k+1}x_k^{\mathsf T}\rbrack$ 가 $\hat x\_{k\mid N}$, $P\_{k\mid N}$, $C_k$ 로 적힌다.
+- [기댓값 최대화 알고리즘](em-algorithm.md)으로 상태공간 모형의 $F$, $Q$, $R$ 을 추정할 때 E 단계가 이 평활기다. M 단계에 필요한 $\mathbb E\lbrack x_kx_k^{\mathsf T}\rbrack$ 와 $\mathbb E\lbrack x_{k+1}x_k^{\mathsf T}\rbrack$ 가 $\hat x_{k\mid N}$, $P_{k\mid N}$, $C_k$ 로 적힌다.
 - [은닉 Markov 모형](hidden-markov-model.md)의 후향 알고리즘과 사후 주변분포 계산이 상태가 유한집합일 때의 같은 절차다. 상태가 선형 Gauss 이면 합이 위의 행렬 공식이 된다.
 - 위성 항법 기록이나 관성 측정 기록에서 실시간 추정이 필요 없을 때 궤적 전체를 다시 추정하는 데 쓴다.
 

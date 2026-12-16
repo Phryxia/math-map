@@ -6,7 +6,7 @@
 
 # 직관
 
-위치 $x$ 를 두 번 잰다. 첫 측정이 $z_1=10$ 이고 오차의 분산이 $\sigma_1^2=4$ , 둘째 측정이 $z_2=12$ 이고 분산이 $\sigma_2^2=1$ 이다. 두 측정이 독립이면 가능도의 곱의 로그가 지수의 합이므로 아래를 최소화한다.
+위치 $x$ 를 두 번 잰다. 첫 측정이 $z_1=10$ 이고 오차의 분산이 $\sigma_1^2=4$ , 둘째 측정이 $z_2=12$ 이고 분산이 $\sigma_2^2=1$ 이다. 두 측정이 독립이면 가능도의 곱의 로그가 지수의 합이므로 다음 식을 최소화한다.
 
 $$
 \frac{(x-10)^2}{4}+\frac{(x-12)^2}{1}
@@ -22,10 +22,13 @@ $$
 
 ## 선형 Gauss 상태공간 모형
 
-상태 $x_k\in\mathbb R^n$ 과 관측 $z_k\in\mathbb R^m$ 이 다음을 따른다.
+상태 $x_k\in\mathbb R^n$ 과 관측 $z_k\in\mathbb R^m$ 이 다음 식을 따른다.
 
 $$
-x_k=F x\_{k-1}+w_k,\qquad z_k=Hx_k+v_k
+\begin{gathered}
+x_k=F x_{k-1}+w_k\cr
+z_k=Hx_k+v_k
+\end{gathered}
 $$
 
 $w_k\sim N(0,Q)$ 와 $v_k\sim N(0,R)$ 은 서로 독립인 Gauss 잡음이다. 이 모형을 **선형 Gauss 상태공간 모형(linear Gaussian state-space model)** 이라 하고, $F$ 를 **전이행렬(transition matrix)**, $H$ 를 **관측행렬(observation matrix)** 이라 한다.
@@ -34,84 +37,95 @@ $w_k\sim N(0,Q)$ 와 $v_k\sim N(0,R)$ 은 서로 독립인 Gauss 잡음이다. �
 
 ## 필터링 분포
 
-$\hat x\_{k\mid j}$ 와 $P\_{k\mid j}$ 를 관측 $z_1,\dots,z_j$ 를 조건으로 준 $x_k$ 의 조건부 평균과 조건부 공분산이라 한다. Kalman 필터는 $\hat x\_{k\mid k}$ 와 $P\_{k\mid k}$ 를 $k$ 에 대해 순차적으로 계산하는 절차다.
+$\hat x_{k\mid j}$ 와 $P_{k\mid j}$ 를 관측 $z_1,\dots,z_j$ 를 조건으로 준 $x_k$ 의 조건부 평균과 조건부 공분산이라 한다. Kalman 필터는 $\hat x_{k\mid k}$ 와 $P_{k\mid k}$ 를 $k$ 에 대해 순차적으로 계산하는 절차다.
 
 ## 예측과 갱신
 
-$$
-\hat x\_{k\mid k-1}=F\hat x\_{k-1\mid k-1},\qquad P\_{k\mid k-1}=FP\_{k-1\mid k-1}F^{\mathsf T}+Q
-$$
+예측 단계에서 다음 두 값을 계산한다.
 
 $$
-K_k=P\_{k\mid k-1}H^{\mathsf T}\bigl(HP\_{k\mid k-1}H^{\mathsf T}+R\bigr)^{-1}
+\begin{gathered}
+\hat x_{k\mid k-1}=F\hat x_{k-1\mid k-1}\cr
+P_{k\mid k-1}=FP_{k-1\mid k-1}F^{\mathsf T}+Q
+\end{gathered}
 $$
 
+다음 행렬 $K_k$ 를 **Kalman 이득(Kalman gain)** 이라 한다.
+
 $$
-\hat x\_{k\mid k}=\hat x\_{k\mid k-1}+K_k\bigl(z_k-H\hat x\_{k\mid k-1}\bigr),\qquad
-P\_{k\mid k}=(I-K_kH)P\_{k\mid k-1}
+K_k=P_{k\mid k-1}H^{\mathsf T}\bigl(HP_{k\mid k-1}H^{\mathsf T}+R\bigr)^{-1}
 $$
 
-$K_k$ 를 **Kalman 이득(Kalman gain)** 이라 한다. 괄호 안 $z_k-H\hat x\_{k\mid k-1}$ 은 관측과 예측의 차이이고 **혁신(innovation)** 이라 한다.
+갱신 단계에서 다음 두 값을 계산한다.
+
+$$
+\begin{gathered}
+\hat x_{k\mid k}=\hat x_{k\mid k-1}+K_k\bigl(z_k-H\hat x_{k\mid k-1}\bigr)\cr
+P_{k\mid k}=(I-K_kH)P_{k\mid k-1}
+\end{gathered}
+$$
+
+괄호 안 $z_k-H\hat x_{k\mid k-1}$ 은 관측과 예측의 차이이고 **혁신(innovation)** 이라 한다.
 
 예측에 관측과 예측의 차이를 행렬로 곱해 더하는 꼴은 [Luenberger 관측기](luenberger-observer.md)와 같다. Kalman 이득은 그 행렬을 걸음마다 오차 공분산이 가장 작아지도록 고른 것이다.
 
-위의 1차원 예에서 첫 측정 뒤 $\hat x\_{1\mid 1}=10$, $P\_{1\mid 1}=4$ 라 하자. 예측 단계는 $\hat x\_{2\mid 1}=10$, $P\_{2\mid 1}=4+1=5$ 를 준다. $z_2=12$ 를 받으면 $K_2=5/(5+1)=5/6$, 혁신은 $2$ 이므로 $\hat x\_{2\mid 2}=10+(5/6)\cdot 2\approx 11.67$ 이고 $P\_{2\mid 2}=(1-5/6)\cdot 5=5/6$ 이다. $Q=0$ 이면 직관 절의 $11.6$ 과 $0.8$ 이 나온다.
+위의 1차원 예에서 첫 측정 뒤 $\hat x_{1\mid 1}=10$, $P_{1\mid 1}=4$ 라 하자. 예측 단계는 $\hat x_{2\mid 1}=10$, $P_{2\mid 1}=4+1=5$ 를 준다. $z_2=12$ 를 받으면 $K_2=5/(5+1)=5/6$, 혁신은 $2$ 이므로 $\hat x_{2\mid 2}=10+(5/6)\cdot 2\approx 11.67$ 이고 $P_{2\mid 2}=(1-5/6)\cdot 5=5/6$ 이다. $Q=0$ 이면 직관 절의 $11.6$ 과 $0.8$ 이 나온다.
 
 # 성질
 
 ## 최적성
 
-잡음이 Gauss 이면 $\hat x\_{k\mid k}$ 가 [조건부 기댓값](conditional-expectation.md) $E\lbrack x_k\mid z_1,\dots,z_k\rbrack$ 과 같고, 제곱오차를 최소화하는 추정량이다.
+잡음이 Gauss 이면 $\hat x_{k\mid k}$ 가 [조건부 기댓값](conditional-expectation.md) $\mathbb E\lbrack x_k\mid z_1,\dots,z_k\rbrack$ 과 같고, 제곱오차를 최소화하는 추정량이다.
 
-증명의 요지는 Gauss 분포의 조건부분포가 다시 Gauss 라는 것이다. $(x_k,z_k)$ 의 결합분포가 Gauss 이므로 조건부 평균이 $z_k$ 의 일차식이고, 그 계수가 공분산행렬의 [Schur 보수](schur-complement.md)로 적힌다. 그 계수가 $K_k$ 다.
+증명은 Gauss 분포의 조건부분포가 다시 Gauss 라는 데서 시작한다. $(x_k,z_k)$ 의 결합분포가 Gauss 이므로 조건부 평균이 $z_k$ 의 일차식이고, 그 계수가 공분산행렬의 [Schur 보수](schur-complement.md)로 적힌다. 그 계수가 $K_k$ 다.
 
 Gauss 가정을 빼고 잡음의 2 차 모멘트만 가정하면 같은 식이 선형 추정량 가운데 최소 분산을 주는 것으로 남는다.
 
 ## 정보 형식과 랭크 갱신
 
-공분산의 역행렬 $P^{-1}$ 을 정보행렬(information matrix)이라 한다. 갱신 단계를 정보행렬로 쓰면 덧셈이 된다.
+공분산의 역행렬 $P^{-1}$ 을 정보행렬(information matrix)이라 한다. 갱신 단계를 정보행렬로 쓰면 다음 덧셈이 된다.
 
 $$
-P\_{k\mid k}^{-1}=P\_{k\mid k-1}^{-1}+H^{\mathsf T}R^{-1}H
+P_{k\mid k}^{-1}=P_{k\mid k-1}^{-1}+H^{\mathsf T}R^{-1}H
 $$
 
 오른쪽 둘째 항의 랭크가 관측 차원 $m$ 이하이므로, [Sherman–Morrison 공식](sherman-morrison.md)을 [행렬](matrices.md)로 확장한 Woodbury 항등식(Woodbury identity)으로 이 식과 $K_k$ 의 정의가 서로 유도된다. 관측 차원이 상태 차원보다 작으면 $m\times m$ 역행렬 하나만 계산하는 $K_k$ 쪽이 싸고, 관측이 많으면 덧셈으로 끝나는 정보 형식이 싸다.
 
 ## 수치적 안정성
 
-$P\_{k\mid k}=(I-K_kH)P\_{k\mid k-1}$ 은 뺄셈이라 반올림오차가 쌓이면 대칭성이나 양의 준정부호성이 깨진다. Joseph 형식(Joseph form)
+$P_{k\mid k}=(I-K_kH)P_{k\mid k-1}$ 은 뺄셈이라 반올림오차가 쌓이면 대칭성이나 양의 준정부호성이 깨진다. 다음 Joseph 형식(Joseph form)은 합동변환과 덧셈만 쓰므로 대칭과 부호를 보존한다[^1].
 
 $$
-P\_{k\mid k}=(I-K_kH)P\_{k\mid k-1}(I-K_kH)^{\mathsf T}+K_kRK_k^{\mathsf T}
+P_{k\mid k}=(I-K_kH)P_{k\mid k-1}(I-K_kH)^{\mathsf T}+K_kRK_k^{\mathsf T}
 $$
 
-은 합동변환과 덧셈만 쓰므로 대칭과 부호를 보존한다.[^1] $P$ 대신 그 Cholesky 인자를 갱신하는 제곱근 필터(square-root filter)는 조건수를 제곱근으로 줄인다.
+$P$ 대신 그 Cholesky 인자를 갱신하는 제곱근 필터(square-root filter)는 조건수를 제곱근으로 줄인다.
 
 ## 정상 상태
 
-$F$ , $H$ , $Q$ , $R$ 이 $k$ 에 무관하고 계가 가관측(observable)이고 [가제어](controllability.md)(controllable)이면 $P\_{k\mid k-1}$ 이 [대수 Riccati 방정식](algebraic-riccati-equation.md)(algebraic Riccati equation)의 유일한 양의 정부호 해로 수렴한다. 이때 $K_k$ 도 상수가 되고 필터가 시간불변 선형 시스템이 된다.[^1]
+$F$ , $H$ , $Q$ , $R$ 이 $k$ 에 무관하고 계가 가관측(observable)이고 [가제어](controllability.md)(controllable)이면 $P_{k\mid k-1}$ 이 [대수 Riccati 방정식](algebraic-riccati-equation.md)(algebraic Riccati equation)의 유일한 양의 정부호 해로 수렴한다. 이때 $K_k$ 도 상수가 되고 필터가 시간불변 선형 시스템이 된다[^1].
 
-## LQR 과의 쌍대성
+## LQR 과 맺는 쌍대 관계
 
-예측 공분산만 따라가면 두 단계가 한 식으로 합쳐진다.
+예측 공분산만 따라가면 두 단계가 다음 한 식으로 합쳐진다.
 
 $$
-P\_{k+1\mid k}=FP\_{k\mid k-1}F^{\mathsf T}-FP\_{k\mid k-1}H^{\mathsf T}\bigl(HP\_{k\mid k-1}H^{\mathsf T}+R\bigr)^{-1}HP\_{k\mid k-1}F^{\mathsf T}+Q
+P_{k+1\mid k}=FP_{k\mid k-1}F^{\mathsf T}-FP_{k\mid k-1}H^{\mathsf T}\bigl(HP_{k\mid k-1}H^{\mathsf T}+R\bigr)^{-1}HP_{k\mid k-1}F^{\mathsf T}+Q
 $$
 
-[선형 이차 조절기](linear-quadratic-regulator.md)(linear–quadratic regulator, LQR)는 $x\_{k+1}=Ax_k+Bu_k$ 에서 비용 $\sum_k\bigl(x_k^{\mathsf T}Wx_k+u_k^{\mathsf T}Vu_k\bigr)$ 를 최소화하는 제어 $u_k$ 를 고르는 문제다. 남은 비용이 $x_k^{\mathsf T}S_kx_k$ 꼴이고, [Hamilton–Jacobi–Bellman 방정식](hamilton-jacobi-bellman.md)의 이산 판본인 [동적 계획법](dynamic-programming.md)의 재귀에서 다음이 유도된다.
+[선형 이차 조절기](linear-quadratic-regulator.md)(linear–quadratic regulator, LQR)는 $x_{k+1}=Ax_k+Bu_k$ 에서 걸음마다 $x_k^{\mathsf T}Wx_k+u_k^{\mathsf T}Vu_k$ 를 더한 비용을 최소화하는 제어 $u_k$ 를 고르는 문제다. 남은 비용이 $x_k^{\mathsf T}S_kx_k$ 꼴이고, [Hamilton–Jacobi–Bellman 방정식](hamilton-jacobi-bellman.md)의 이산 판본인 [동적 계획법](dynamic-programming.md)의 재귀에서 다음 재귀가 유도된다.
 
 $$
 S_k=A^{\mathsf T}S_{k+1}A-A^{\mathsf T}S_{k+1}B\bigl(B^{\mathsf T}S_{k+1}B+V\bigr)^{-1}B^{\mathsf T}S_{k+1}A+W
 $$
 
-최적 제어는 다음과 같다.
+최적 제어는 다음 값이다.
 
 $$
 u_k=-\bigl(B^{\mathsf T}S_{k+1}B+V\bigr)^{-1}B^{\mathsf T}S_{k+1}Ax_k
 $$
 
-두 재귀는 $A\leftrightarrow F^{\mathsf T}$, $B\leftrightarrow H^{\mathsf T}$, $W\leftrightarrow Q$, $V\leftrightarrow R$ 로 바꾸면 같은 식이 된다. Kalman 필터는 $k$ 가 커지는 쪽으로, LQR 은 마지막 시점에서 $k$ 가 작아지는 쪽으로 돈다. 제어 이득은 Kalman 이득에 $F$ 를 곱한 $FK_k$ 의 전치에 대응한다. 같은 바꿔치기로 $(F,H)$ 가 가관측인 것과 $(F^{\mathsf T},H^{\mathsf T})$ 가 가제어인 것이 동치이므로, 정상 상태 절의 두 조건이 LQR 에서는 자리를 바꿔 나타난다.[^2]
+두 재귀는 $A\leftrightarrow F^{\mathsf T}$, $B\leftrightarrow H^{\mathsf T}$, $W\leftrightarrow Q$, $V\leftrightarrow R$ 로 바꾸면 같은 식이 된다. Kalman 필터는 $k$ 가 커지는 쪽으로, LQR 은 마지막 시점에서 $k$ 가 작아지는 쪽으로 돈다. 제어 이득은 Kalman 이득에 $F$ 를 곱한 $FK_k$ 의 전치에 대응한다. 같은 바꿔치기로 $(F,H)$ 가 가관측인 것과 $(F^{\mathsf T},H^{\mathsf T})$ 가 가제어인 것이 동치이므로, 정상 상태 절의 두 조건이 LQR 에서는 역할을 바꿔 나타난다[^2].
 
 # 활용
 

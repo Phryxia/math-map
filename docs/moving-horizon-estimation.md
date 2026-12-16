@@ -24,48 +24,50 @@ $$
 
 # 정의
 
-상태와 관측이 다음을 따른다.
+상태와 관측이 다음 식을 따른다.
 
 $$
-x_k=Fx\_{k-1}+w_k,\qquad z_k=Hx_k+v_k
+\begin{gathered}
+x_k=Fx_{k-1}+w_k\cr
+z_k=Hx_k+v_k
+\end{gathered}
 $$
 
 $w_k$ 와 $v_k$ 는 공분산이 $Q$, $R$ 인 잡음이고, 상태는 집합 $\mathcal X$ 에, 잡음 $w_k$ 는 집합 $\mathcal W$ 에 든다고 안다.
 
-시각 $k$ 에 구간 길이 $N$ 의 **이동 구간 추정** 은 다음 문제를 푼다. 미지수는 구간의 시작 상태 $\chi\_{k-N}$ 과 잡음 $\omega\_{k-N+1},\dots,\omega_k$ 이고, $\chi_i=F\chi\_{i-1}+\omega_i$ 로 정해진다.
+시각 $k$ 에 구간 길이 $N$ 의 **이동 구간 추정** 은 구간의 시작 상태 $\chi_{k-N}$ 과 잡음 $\omega_{k-N+1},\dots,\omega_k$ 를 미지수로 두고, $\chi_i=F\chi_{i-1}+\omega_i$ 로 구간의 상태를 정한 뒤 다음 비용을 최소화한다.
 
 $$
-\begin{aligned}
-\text{최소화}\quad &\Gamma\_{k-N}(\chi\_{k-N})+\sum_{i=k-N+1}^{k}\Bigl(\omega_i^{\mathsf T}Q^{-1}\omega_i+(z_i-H\chi_i)^{\mathsf T}R^{-1}(z_i-H\chi_i)\Bigr)\cr
-\text{조건}\quad &\chi_i\in\mathcal X,\qquad \omega_i\in\mathcal W
-\end{aligned}
+\Gamma_{k-N}(\chi_{k-N})+\sum\Bigl(\omega_i^{\mathsf T}Q^{-1}\omega_i+(z_i-H\chi_i)^{\mathsf T}R^{-1}(z_i-H\chi_i)\Bigr)
 $$
 
-해의 끝점 $\chi_k$ 를 추정값 $\hat x_k$ 로 쓰고, 다음 시각에 구간을 한 칸 밀어 다시 푼다. 첫 항 $\Gamma\_{k-N}$ 을 **도착 비용(arrival cost)** 이라 하고, 구간 밖으로 밀려난 측정값들의 정보를 시작 상태에 대한 비용으로 줄인 것이다. 흔히 $\Gamma\_{k-N}(\chi)=(\chi-\bar x)^{\mathsf T}\Pi^{-1}(\chi-\bar x)$ 의 이차식을 쓰고, $\bar x$ 와 $\Pi$ 는 앞선 추정에서 가져온다.
+합은 $i=k-N+1$ 부터 $k$ 까지 걸친다. 조건은 구간의 모든 $i$ 에서 $\chi_i\in\mathcal X$ 이고 $\omega_i\in\mathcal W$ 인 것이다.
+
+해의 끝점 $\chi_k$ 를 추정값 $\hat x_k$ 로 쓰고, 다음 시각에 구간을 한 칸 밀어 다시 푼다. 첫 항 $\Gamma_{k-N}$ 을 **도착 비용(arrival cost)** 이라 하고, 구간 밖으로 밀려난 측정값들의 정보를 시작 상태에 대한 비용으로 줄인 것이다. 흔히 $\Gamma_{k-N}(\chi)=(\chi-\bar x)^{\mathsf T}\Pi^{-1}(\chi-\bar x)$ 의 이차식을 쓰고, $\bar x$ 와 $\Pi$ 는 앞선 추정에서 가져온다.
 
 직관 절은 측정 직전의 예측을 도착 비용 $(x-0.1)^2$ 으로, 측정 한 번을 측정 항 $(-0.5-x)^2$ 으로 두고 $\mathcal X=\lbrack 0,\infty)$ 로 둔 경우다.
 
 # 성질
 
-## Kalman 필터와의 관계
+## Kalman 필터와 맺는 관계
 
-$\mathcal X$ 와 $\mathcal W$ 가 전체 공간이고 잡음이 Gauss 분포이며, 도착 비용의 $\bar x$, $\Pi$ 를 Kalman 필터의 예측 평균과 공분산 $\hat x\_{k-N\mid k-N-1}$, $P\_{k-N\mid k-N-1}$ 로 두면, 이동 구간 추정의 $\hat x_k$ 는 Kalman 필터의 $\hat x\_{k\mid k}$ 와 같다.
+$\mathcal X$ 와 $\mathcal W$ 가 전체 공간이고 잡음이 Gauss 분포이며, 도착 비용의 $\bar x$, $\Pi$ 를 Kalman 필터의 예측 평균과 공분산 $\hat x_{k-N\mid k-N-1}$, $P_{k-N\mid k-N-1}$ 로 두면, 이동 구간 추정의 $\hat x_k$ 는 Kalman 필터의 $\hat x_{k\mid k}$ 와 같다.
 
-증명의 요지. 비용은 구간의 상태들에 대한 사후 밀도의 음의 로그에 상수를 더한 것이다. 사후 분포가 Gauss 분포이므로 최솟점은 사후 평균이고, 그 끝점이 [조건부 기댓값](conditional-expectation.md) $E\lbrack x_k\mid z_1,\dots,z_k\rbrack$ 이다.
+증명은 비용이 구간의 상태들에 대한 사후 밀도의 음의 로그에 상수를 더한 것이라는 데서 시작한다. 사후 분포가 Gauss 분포이므로 최솟점은 사후 평균이고, 그 끝점이 [조건부 기댓값](conditional-expectation.md) $\mathbb E\lbrack x_k\mid z_1,\dots,z_k\rbrack$ 이다.
 
 ## 도착 비용의 갱신
 
-도착 비용은 보통 이차식 $\Gamma\_{k-N}(x)=(x-\bar x)^{\mathsf T}\Pi^{-1}(x-\bar x)$ 로 두고, 구간을 밀 때마다 $\bar x$ 와 $\Pi$ 를 갱신한다. 두 방식이 쓰인다[^2].
+도착 비용은 보통 이차식 $\Gamma_{k-N}(x)=(x-\bar x)^{\mathsf T}\Pi^{-1}(x-\bar x)$ 로 두고, 구간을 밀 때마다 $\bar x$ 와 $\Pi$ 를 갱신한다. 두 방식이 쓰인다[^2].
 
-**필터 갱신(filtering update)** 은 $\Pi$ 를 Kalman 필터의 예측 공분산 점화식으로 갱신한다.
+**필터 갱신(filtering update)** 은 $\Pi$ 를 Kalman 필터의 예측 공분산과 같은 다음 점화식으로 갱신한다.
 
 $$
-\Pi\_{+}=F\bigl(\Pi-\Pi H^{\mathsf T}(H\Pi H^{\mathsf T}+R)^{-1}H\Pi\bigr)F^{\mathsf T}+Q
+\Pi_{+}=F\bigl(\Pi-\Pi H^{\mathsf T}(H\Pi H^{\mathsf T}+R)^{-1}H\Pi\bigr)F^{\mathsf T}+Q
 $$
 
 $\bar x$ 는 구간에서 막 빠져나간 측정 하나로 Kalman 갱신과 예측을 한 값이다. 스칼라 $F=H=Q=R=1$ 에서 $\Pi=1$ 로 시작하면 $\Pi$ 는 $1.5$, $1.6$, $1.615$ 로 가고, 극한은 $\Pi^2=\Pi+1$ 의 양의 근 $1.618$ 이다.
 
-**평활 갱신(smoothing update)** 은 한 시각 앞의 구간 문제에서 이미 구한 $x\_{k-N}$ 의 추정값을 $\bar x$ 로 쓴다. 이 추정값은 구간에 남아 있는 측정값까지 써서 구한 것이므로, 그 측정값들이 도착 비용과 측정 항에 두 번 들어간다. 평활 갱신은 그 측정값들의 몫을 도착 비용에서 빼는 항을 더해 이 중복을 지운다[^2]. 조건이 있을 때는 평활 갱신이 조건으로 잘린 지난 추정값을 그대로 이어 쓰므로, 필터 갱신보다 조건의 정보를 더 많이 남긴다.
+**평활 갱신(smoothing update)** 은 한 시각 앞의 구간 문제에서 이미 구한 $x_{k-N}$ 의 추정값을 $\bar x$ 로 쓴다. 이 추정값은 구간에 남아 있는 측정값까지 써서 구한 것이므로, 그 측정값들이 도착 비용과 측정 항에 두 번 들어간다. 평활 갱신은 그 측정값들의 몫을 도착 비용에서 빼는 항을 더해 이 중복을 지운다[^2]. 조건이 있을 때는 평활 갱신이 조건으로 잘린 지난 추정값을 그대로 이어 쓰므로, 필터 갱신보다 조건의 정보를 더 많이 남긴다.
 
 ## 이차 계획
 

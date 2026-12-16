@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 158 / 279. 다음 문서는 159번 reed-muller-codes.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 168 / 279. 다음 문서는 169번 recursive-least-squares.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -166,6 +166,16 @@
 | information-geometry | 밑줄 이스케이프, tfrac, 블록 뒤 조사 시작, 다음이, 각주 위치 둘, 으로의, 과의 |
 | riesz-markov-kakutani | 밑줄 이스케이프, tfrac, 맨 대괄호, text 를 문장으로, 블록 뒤 조사 시작 둘, 증명의 요지 둘, 인라인 분수와 합, 으로의 |
 | schnabel-estimator | 밑줄 이스케이프, 블록 뒤 조사 시작 셋, 블록 합 범위, 인라인 합 둘, 다음을, 과의 |
+| reed-muller-codes | 밑줄 이스케이프, 긴 인라인 식 둘, 블록 합 범위, 증명의 요지, 자리, 붙인 |
+| polar-codes | 밑줄 이스케이프, text 를 문장으로, qquad, 다음과 같은, 증명의 요지, 와의 |
+| self-dual-codes | 자리, qquad, aligned, 에서의, 블록 합 범위, 밑줄 이스케이프, 증명의 요지 둘, 다음이, 다음을 |
+| kalman-filter | 밑줄 이스케이프, qquad 셋, 블록 도입 문장, 기댓값 기호, 증명의 요지, 블록 뒤 조사 시작, 각주 위치 셋, 인라인 합, 다음과 같다, 자리, 과의 |
+| ensemble-kalman-filter | 밑줄 이스케이프, 긴 인라인 식, tfrac, qquad, 블록 합 범위, 각주 위치 셋, 로의, 붙 |
+| extended-kalman-filter | 밑줄 이스케이프, 인라인 dfrac, qquad 넷, 블록 도입 문장, 에서의, 각주 위치 둘 |
+| moving-horizon-estimation | 밑줄 이스케이프, qquad, aligned 와 text, 블록 합 범위, 와의, 증명의 요지, 기댓값 기호 |
+| particle-filter | 밑줄 이스케이프, 인라인 합 셋, 블록 합 범위 둘, 기댓값 기호 둘, 블록 뒤 조사 시작, 각주 위치 둘, 증명의 요지 |
+| particle-mcmc | 밑줄 이스케이프, 블록 곱과 합 범위, 증명의 요지, 각주 위치 여섯, 자리 셋 |
+| rauch-tung-striebel-smoother | 밑줄 이스케이프, qquad, aligned, tfrac, 블록 뒤 조사 시작, 증명의 요지, 다음과 같다, 기댓값 기호 셋 |
 
 ## 남긴 문제
 

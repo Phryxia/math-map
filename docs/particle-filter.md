@@ -16,29 +16,29 @@
 
 ## 필터링 재귀
 
-상태 $x_k$ 와 관측 $z_k$ 가 전이밀도 $p(x_k\mid x\_{k-1})$ 와 관측밀도 $p(z_k\mid x_k)$ 로 주어지는 상태공간 모형에서, 필터링 분포 $p(x_k\mid z\_{1:k})$ 는 다음 재귀를 만족한다.
+상태 $x_k$ 와 관측 $z_k$ 가 전이밀도 $p(x_k\mid x_{k-1})$ 와 관측밀도 $p(z_k\mid x_k)$ 로 주어지는 상태공간 모형에서, 필터링 분포 $p(x_k\mid z_{1:k})$ 는 다음 재귀를 만족한다.
 
 $$
-p(x_k\mid z\_{1:k})\propto p(z_k\mid x_k)\int p(x_k\mid x\_{k-1})\thinspace p(x\_{k-1}\mid z\_{1:k-1})\thinspace dx\_{k-1}
+p(x_k\mid z_{1:k})\propto p(z_k\mid x_k)\int p(x_k\mid x_{k-1})\thinspace p(x_{k-1}\mid z_{1:k-1})\thinspace dx_{k-1}
 $$
 
 적분은 예측이고 $p(z_k\mid x_k)$ 를 곱하는 것은 갱신이다. 전이와 관측이 선형 Gauss 이면 두 분포가 Gauss 로 남아 [Kalman 필터](kalman-filter.md)의 공식이 되고, 그렇지 않으면 이 적분이 닫힌 꼴로 계산되지 않는다.
 
 ## 부트스트랩 입자 필터
 
-**입자(particle)** 는 표본점 $x_k^{(i)}$ 와 무게 $w_k^{(i)}\ge 0$ 의 쌍이고 $\sum_iw_k^{(i)}=1$ 이다. **부트스트랩 입자 필터(bootstrap particle filter)** 는 입자 $N$ 개로 시점마다 다음 세 단계를 돌린다.[^1]
+**입자(particle)** 는 표본점 $x_k^{(i)}$ 와 무게 $w_k^{(i)}\ge 0$ 의 쌍이고, 무게를 모두 더하면 $1$ 이다. **부트스트랩 입자 필터(bootstrap particle filter)** 는 입자 $N$ 개로 시점마다 다음 세 단계를 돌린다[^1].
 
-1. 예측. 각 $i$ 마다 $x_k^{(i)}$ 를 $p(x_k\mid x\_{k-1}^{(i)})$ 에서 뽑는다.
-2. 무게. $\tilde w_k^{(i)}=p(z_k\mid x_k^{(i)})$ 로 두고 $w_k^{(i)}=\tilde w_k^{(i)}/\sum_j\tilde w_k^{(j)}$ 로 나눈다.
+1. 예측. 각 $i$ 마다 $x_k^{(i)}$ 를 $p(x_k\mid x_{k-1}^{(i)})$ 에서 뽑는다.
+2. 무게. $\tilde w_k^{(i)}=p(z_k\mid x_k^{(i)})$ 로 두고, 각 값을 $\tilde w_k^{(j)}$ 들의 합으로 나눠 $w_k^{(i)}$ 로 둔다.
 3. 재표집. $x_k^{(1)},\dots,x_k^{(N)}$ 에서 확률 $w_k^{(i)}$ 로 $N$ 번 뽑아 새 입자로 두고 무게를 모두 $1/N$ 로 둔다.
 
-2 단계는 전이분포를 제안분포로 쓴 [중요도 표집](importance-sampling.md)이고, 관측밀도가 중요도 무게다. 함수 $\varphi$ 의 [조건부 기댓값](conditional-expectation.md)은 2 단계 뒤의 가중평균으로 근사한다.
+2 단계는 전이분포를 제안분포로 쓴 [중요도 표집](importance-sampling.md)이고, 관측밀도가 중요도 무게다. 함수 $\varphi$ 의 [조건부 기댓값](conditional-expectation.md)은 2 단계 뒤의 다음 가중평균으로 근사한다.
 
 $$
-E\lbrack\varphi(x_k)\mid z\_{1:k}\rbrack\approx\sum_{i=1}^Nw_k^{(i)}\varphi(x_k^{(i)})
+\mathbb E\lbrack\varphi(x_k)\mid z_{1:k}\rbrack\approx\sum w_k^{(i)}\varphi(x_k^{(i)})
 $$
 
-직관 절의 계산은 $N=5$ 인 2 단계이고, $\varphi(x)=x$ 로 둔 가중평균이 약 $0.89$ 다.
+합은 $i=1$ 부터 $N$ 까지 걸친다. 직관 절의 계산은 $N=5$ 인 2 단계이고, $\varphi(x)=x$ 로 둔 가중평균이 약 $0.89$ 다.
 
 ```javascript
 // 한 시점의 부트스트랩 입자 필터. sampleTransition(x)는 p(x_k | x_{k-1}=x)에서 한 점을 뽑고,
@@ -67,26 +67,26 @@ function drawIndex(weights) {
 
 ## 수렴
 
-$\varphi$ 가 유계이고 관측밀도가 유계이며 양수이면, 고정된 시점 $k$ 에서 가중평균은 $N\to\infty$ 일 때 $E\lbrack\varphi(x_k)\mid z\_{1:k}\rbrack$ 로 수렴하고 평균제곱오차는 $C_k/N$ 이하다.[^2] 상수 $C_k$ 는 $k$ 와 모형에 따라 정해진다. 증명의 요지는 $N$ 개 표본의 평균이 기댓값으로 수렴한다는 [큰 수의 법칙](law-of-large-numbers.md)을 시점마다 차례로 쓰는 것이다. 무게를 나누고 재표집하는 단계가 입자 사이에 의존성을 만들어 시점마다 오차의 상수가 커지고, 그 누적이 $C_k$ 다.
+$\varphi$ 가 유계이고 관측밀도가 유계이며 양수이면, 고정된 시점 $k$ 에서 가중평균은 $N\to\infty$ 일 때 $\mathbb E\lbrack\varphi(x_k)\mid z_{1:k}\rbrack$ 로 수렴하고 평균제곱오차는 $C_k/N$ 이하다[^2]. 상수 $C_k$ 는 $k$ 와 모형에 따라 정해진다. 증명은 $N$ 개 표본의 평균이 기댓값으로 수렴한다는 [큰 수의 법칙](law-of-large-numbers.md)을 시점마다 차례로 쓰는 데서 시작한다. 무게를 나누고 재표집하는 단계가 입자 사이에 의존성을 만들어 시점마다 오차의 상수가 커지고, 그 누적이 $C_k$ 다.
 
 ## 무게의 퇴화와 유효 표본 크기
 
-3 단계 없이 무게를 곱해 나가면 몇 시점 만에 무게가 입자 하나에 거의 다 몰린다. 남은 입자들은 계산만 하고 추정에 쓰이지 않는다. 무게가 얼마나 몰렸는지는 **유효 표본 크기(effective sample size)**
+3 단계 없이 무게를 곱해 나가면 몇 시점 만에 무게가 입자 하나에 거의 다 몰린다. 남은 입자들은 계산만 하고 추정에 쓰이지 않는다. 무게가 얼마나 몰렸는지는 다음 **유효 표본 크기(effective sample size)** 로 잰다.
 
 $$
-N\_{\mathrm{eff}}=\Bigl(\sum_{i=1}^N\bigl(w^{(i)}\bigr)^2\Bigr)^{-1}
+N_{\mathrm{eff}}=\Bigl(\sum\bigl(w^{(i)}\bigr)^2\Bigr)^{-1}
 $$
 
-로 잰다. 무게가 고르면 $N\_{\mathrm{eff}}=N$, 한 입자에 다 몰리면 $1$ 이다. 직관 절의 다섯 무게에서는 약 $4.25$ 다. $N\_{\mathrm{eff}}$ 가 $N/2$ 같은 문턱 아래로 내려갈 때만 재표집하는 방식도 쓴다.
+합은 $i=1$ 부터 $N$ 까지 걸친다. 무게가 고르면 $N_{\mathrm{eff}}=N$, 한 입자에 다 몰리면 $1$ 이다. 직관 절의 다섯 무게에서는 약 $4.25$ 다. $N_{\mathrm{eff}}$ 가 $N/2$ 같은 문턱 아래로 내려갈 때만 재표집하는 방식도 쓴다.
 
 ## 차원
 
-상태의 차원이 커지면 무게 하나가 거의 $1$ 이 되지 않게 하는 데 필요한 입자 수가 차원에 대해 지수적으로 늘어난다.[^3] 그래서 기상 예보처럼 상태가 수백만 차원인 문제에서는 입자 필터 대신 [앙상블 Kalman 필터](ensemble-kalman-filter.md)를 쓴다.
+상태의 차원이 커지면 무게 하나가 거의 $1$ 이 되지 않게 하는 데 필요한 입자 수가 차원에 대해 지수적으로 늘어난다[^3]. 그래서 기상 예보처럼 상태가 수백만 차원인 문제에서는 입자 필터 대신 [앙상블 Kalman 필터](ensemble-kalman-filter.md)를 쓴다.
 
 # 활용
 
 - 로봇의 위치 추정. 지도 위 여러 곳이 같은 센서 값을 주어 위치 분포가 여러 봉우리를 가질 때 입자로 그 봉우리들을 함께 유지한다. 이것을 Monte Carlo 위치 추정(Monte Carlo localization)이라 한다.
-- 비선형 상태공간 모형의 가능도 계산. 2 단계에서 나누기 전 무게의 평균 $\frac1N\sum_i\tilde w_k^{(i)}$ 가 $p(z_k\mid z\_{1:k-1})$ 의 불편 추정량을 주고, 그 곱을 [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)의 수용 확률에 넣어 모수를 추정한다. 이 방법이 [입자 MCMC](particle-mcmc.md)다.
+- 비선형 상태공간 모형의 가능도 계산. 2 단계에서 나누기 전 무게를 모두 더해 $N$ 으로 나눈 평균이 $p(z_k\mid z_{1:k-1})$ 의 불편 추정량을 주고, 그 곱을 [Markov 연쇄 Monte Carlo](markov-chain-monte-carlo.md)의 수용 확률에 넣어 모수를 추정한다. 이 방법이 [입자 MCMC](particle-mcmc.md)다.
 - [은닉 Markov 모형](hidden-markov-model.md)처럼 상태가 유한집합이면 재귀의 적분이 합이 되어 정확히 계산되므로 입자 필터가 필요 없다. 입자 필터는 상태가 연속이고 모형이 선형 Gauss 가 아닌 경우를 위한 방법이다.
 
 [^1]: N. J. Gordon, D. J. Salmond, and A. F. M. Smith, "Novel approach to nonlinear/non-Gaussian Bayesian state estimation", *IEE Proceedings F* 140 (1993), 107–113.
