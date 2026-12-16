@@ -22,7 +22,7 @@ $$
 
 직관 절의 동전은 $n=3$, $S_3=3$ 이므로 다음 앞면의 확률이 $4/5$ 다. 열 번 던져 앞면이 $7$ 번이면 $8/12=2/3$ 이고, 빈도 $0.7$ 보다 $1/2$ 쪽에 가깝다.
 
-범주가 $m$ 개이고 $n$ 번 가운데 범주 $j$ 가 $n_j$ 번 나왔으면, 범주 확률 벡터의 사전분포를 단체 위의 균등분포로 둘 때 다음이 범주 $j$ 일 확률은 $(n_j+1)/(n+m)$ 이다. 일반적으로 $\lambda\gt 0$ 에 대해 $(n_j+\lambda)/(n+m\lambda)$ 로 정하는 예측을 **가산 평활(additive smoothing)** 이라 하고, $\lambda=1$ 인 경우를 더하기 1 평활(add-one smoothing)이라 한다. 주사위를 $10$ 번 던져 눈 $1$ 이 한 번도 나오지 않았으면 더하기 1 평활은 다음에 $1$ 이 나올 확률을 $(0+1)/(10+6)=1/16$ 으로 준다.
+범주가 $m$ 개이고 $n$ 번 가운데 범주 $j$ 가 $n_j$ 번 나왔으면, 범주 확률 벡터의 사전분포를 단체 위의 균등분포로 둘 때 다음 시행이 범주 $j$ 일 확률은 $(n_j+1)/(n+m)$ 이다. 일반적으로 $\lambda\gt 0$ 에 대해 $(n_j+\lambda)/(n+m\lambda)$ 로 정하는 예측을 **가산 평활(additive smoothing)** 이라 하고, $\lambda=1$ 인 경우를 더하기 1 평활(add-one smoothing)이라 한다. 주사위를 $10$ 번 던져 눈 $1$ 이 한 번도 나오지 않았으면 더하기 1 평활은 다음에 $1$ 이 나올 확률을 $(0+1)/(10+6)=1/16$ 으로 준다.
 
 # 성질
 
@@ -32,7 +32,7 @@ $$
 
 ## 성공 횟수의 분포
 
-$s=0,1,\dots,n$ 마다 $P(S_n=s)=1/(n+1)$ 이다. 증명은 Beta 적분의 계산이다.
+$s=0,1,\dots,n$ 마다 $P(S_n=s)=1/(n+1)$ 이다. 증명은 다음 Beta 적분의 계산이다.
 
 $$
 P(S_n=s)=\binom ns\int_0^1p^s(1-p)^{n-s}\thinspace dp=\binom ns\frac{s!\thinspace(n-s)!}{(n+1)!}=\frac1{n+1}
@@ -42,15 +42,18 @@ $$
 
 ## 부호 길이의 후회
 
-관측열 $x^n$ 에 대해, 이 규칙으로 차례로 예측한 확률의 곱은 $P_{\mathrm L}(x^n)=1/\bigl((n+1)\binom ns\bigr)$ 이다. 사후에 고른 최선의 $p$ 로 계산한 확률 $\hat p^s(1-\hat p)^{n-s}$ ($\hat p=s/n$) 와 견주면
+관측열 $x^n$ 에 대해, 이 규칙으로 차례로 예측한 확률의 곱은 $P_{\mathrm L}(x^n)=1/\bigl((n+1)\binom ns\bigr)$ 이다. 사후에 고른 최선의 $p$ 로 계산한 확률 $\hat p^s(1-\hat p)^{n-s}$ ($\hat p=s/n$) 와 견주면 다음 식이 나온다.
 
 $$
-\log\frac{\hat p^s(1-\hat p)^{n-s}}{P_{\mathrm L}(x^n)}=\log(n+1)+\log\Bigl(\binom ns\hat p^s(1-\hat p)^{n-s}\Bigr)\le\log(n+1)
+\begin{gathered}
+\log\frac{\hat p^s(1-\hat p)^{n-s}}{P_{\mathrm L}(x^n)}=\log(n+1)+\log\Bigl(\binom ns\hat p^s(1-\hat p)^{n-s}\Bigr)\cr
+\le\log(n+1)
+\end{gathered}
 $$
 
-이다. 둘째 항은 [이항분포](binomial-distribution.md)의 한 확률의 로그이므로 $0$ 이하다.
+우변 첫 줄의 둘째 항은 [이항분포](binomial-distribution.md)의 한 확률의 로그이므로 $0$ 이하다.
 
-사전분포를 매개변수 $(1/2,1/2)$ 인 [베타분포](beta-distribution.md)로 바꾸어 $(S_n+1/2)/(n+1)$ 로 예측하면 이 차가 $\frac12\log n+O(1)$ 로 줄어든다. 이 예측을 **Krichevsky–Trofimov 추정량(Krichevsky–Trofimov estimator)** 이라 한다.[^1]
+사전분포를 매개변수 $(1/2,1/2)$ 인 [베타분포](beta-distribution.md)로 바꾸어 $(S_n+1/2)/(n+1)$ 로 예측하면 이 차가 $(1/2)\log n+O(1)$ 로 줄어든다. 이 예측을 **Krichevsky–Trofimov 추정량(Krichevsky–Trofimov estimator)** 이라 한다[^1].
 
 # 활용
 

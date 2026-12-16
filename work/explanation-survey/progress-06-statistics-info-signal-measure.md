@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 58 / 279. 다음 문서는 59번 rule-of-succession.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 68 / 279. 다음 문서는 69번 strong-measure-zero.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -66,6 +66,16 @@
 | ratio-estimator | qquad 두 곳, 범위 없는 합, 인라인 합을 말로, tfrac, 과의 제목, 예시 값 전부 다시 계산 |
 | rokhlin-lemma | 증명 요지, 밑줄 이스케이프, 범위 없는 합, 자리 표현, 피동, 표 값 확인 |
 | krieger-generator-theorem | 밑줄 이스케이프, 증명 요지, 로의 제목, 피동 셋, 각주 위치 |
+| rule-of-succession | 다음이, 증명 첫 문장, 후회 식 gathered, 인라인 frac, 각주 위치 |
+| good-turing-estimator | 다음과 같다, qquad, 범위 없는 합, 인라인 합을 말로, 에서의와 과의 제목, 피동, 예시 값 확인 |
+| chao1-estimator | 밑줄 이스케이프 넷, 범위 없는 합, 긴 인라인 부등식을 블록으로, 다음을, 블록 뒤 조사 |
+| rarefaction | 밑줄 이스케이프, 범위 없는 합, 에서의 둘, 끝 기울기 이유 한 문장, 예시 값 확인 |
+| salem-singular-function | 자리를 숫자로, qquad, 인라인 합을 말로, 증명 요지, 와의 제목, 피동 |
+| signed-measures | 밑줄 이스케이프, qquad 둘, text 와 범위 있는 합, 맨 대괄호, 인라인 frac, 인라인 합, 증명 요지, 피동 |
+| steinhaus-theorem | 밑줄 이스케이프, 증명 요지, 과의, 각주 위치 셋, 긴 인라인 식 |
+| stratified-sampling | 밑줄 이스케이프, tfrac, 범위 있는 합 여럿, 인라인 합을 말로, 다음을, 다음과 같다, 예시 값 확인 |
+| cluster-sampling | qquad 둘, tfrac 둘, 인라인 합을 말로, 다음을, 다음과 같다, 예시 값 확인 |
+| double-sampling | 과의, 자리, 다음과 같다 셋, 다음을, 인라인 합, 긴 인라인 식을 블록으로, 예시 값 확인 |
 
 ## 남긴 문제
 

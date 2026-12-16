@@ -10,7 +10,7 @@
 
 [층화 표집](stratified-sampling.md)의 단순무작위표집처럼 열두 명에서 여섯 명을 아무렇게나 뽑아 평균에 $12$ 를 곱하면, 추정값이 $54$ 에서 떨어진 거리를 제곱해 평균 낸 값은 $64.4$ 다. 그런데 여섯 명이 네 반에 흩어지면 네 교실을 모두 찾아가야 한다.
 
-교실을 두 곳만 가려고 네 반에서 두 반을 뽑아 그 반의 여섯 명을 전부 조사한다. 뽑힌 두 반은 네 반의 절반이므로 두 반의 점수 합에 $2$ 를 곱한다. 두 반을 고르는 방법 여섯 가지의 추정값은 다음과 같다.
+교실을 두 곳만 가려고 네 반에서 두 반을 뽑아 그 반의 여섯 명을 전부 조사한다. 뽑힌 두 반은 네 반의 절반이므로 두 반의 점수 합에 $2$ 를 곱한다. 두 반을 고르는 방법 여섯 가지의 추정값을 다음 표에 적었다.
 
 | 뽑힌 반 | A, B | A, C | A, D | B, C | B, D | C, D |
 | ------- | ---- | ---- | ---- | ---- | ---- | ---- |
@@ -24,26 +24,29 @@
 
 ## 집락과 일단 집락 표집
 
-유한 모집단 $U$ 의 개체 $k$ 마다 값 $y_k$ 가 있고 합계 $t=\sum_{k\in U}y_k$ 를 추정한다. $U$ 를 겹치지 않는 부분집합 $U_1,\dots,U_M$ 으로 나눈 것을 **집락(cluster)** 또는 **일차 추출 단위(primary sampling unit)** 라 하고, $U_i$ 의 크기를 $N_i$, 합계를 $t_i=\sum_{k\in U_i}y_k$ 라 한다. 집락 $M$ 개 가운데 $m$ 개를 단순무작위로 뽑고 뽑힌 집락의 개체를 모두 조사하는 설계를 **일단 집락 표집(one-stage cluster sampling)** 이라 한다.
+유한 모집단 $U$ 의 개체 $k$ 마다 값 $y_k$ 가 있고, 모든 $y_k$ 를 더한 합계 $t$ 를 추정한다. $U$ 를 겹치지 않는 부분집합 $U_1,\dots,U_M$ 으로 나눈 것을 **집락(cluster)** 또는 **일차 추출 단위(primary sampling unit)** 라 한다. $U_i$ 의 크기를 $N_i$ 라 하고, $U_i$ 에 든 $y_k$ 를 모두 더한 집락 합계를 $t_i$ 라 한다. 집락 $M$ 개 가운데 $m$ 개를 단순무작위로 뽑고 뽑힌 집락의 개체를 모두 조사하는 설계를 **일단 집락 표집(one-stage cluster sampling)** 이라 한다.
 
 직관 절은 $M=4$, $N_i=3$, $m=2$ 인 경우이고, 첫 배치에서 집락 합계는 $t_A=6$, $t_B=9$, $t_C=18$, $t_D=21$ 이다.
 
 ## 집락 추정량
 
-뽑힌 집락의 집합을 $S$ 라 할 때 다음을 일단 집락 표집의 추정량으로 쓴다.
+뽑힌 집락의 집합을 $S$ 라 할 때 다음 값을 일단 집락 표집의 추정량으로 쓴다. 합은 $S$ 에 든 집락 $i$ 에 걸친다.
 
 $$
-\hat t_{\mathrm{cl}}=\frac{M}{m}\sum_{i\in S}t_i
+\hat t_{\mathrm{cl}}=\frac{M}{m}\sum t_i
 $$
 
-개체 $k\in U_i$ 가 뽑힐 확률은 집락 $U_i$ 가 뽑힐 확률 $\pi_k=m/M$ 과 같으므로 $\hat t_{\mathrm{cl}}=\sum_{k}y_k/\pi_k$ 이고, 이 추정량은 이 설계의 [Horvitz–Thompson 추정량](horvitz-thompson-estimator.md)이다. 반 A 와 C 가 뽑히면 $\hat t_{\mathrm{cl}}=2(6+18)=48$ 이다.
+개체 $k\in U_i$ 가 뽑힐 확률은 집락 $U_i$ 가 뽑힐 확률 $\pi_k=m/M$ 과 같다. 그래서 $\hat t_{\mathrm{cl}}$ 은 표본의 모든 개체에 대해 $y_k/\pi_k$ 를 더한 값이고, 이 설계의 [Horvitz–Thompson 추정량](horvitz-thompson-estimator.md)이다. 반 A 와 C 가 뽑히면 $\hat t_{\mathrm{cl}}=2(6+18)=48$ 이다.
 
 ## 급내 상관
 
-모든 집락의 크기가 $L$ 로 같고 $N=ML$ 이라 하자. 모집단 평균을 $\bar Y$, 집락 $i$ 의 평균을 $\bar Y_i$ 라 할 때 전체 제곱합과 집락 안 제곱합을 다음과 같이 둔다.
+모든 집락의 크기가 $L$ 로 같고 $N=ML$ 이라 하자. 모집단 평균을 $\bar Y$, 집락 $i$ 의 평균을 $\bar Y_i$ 라 할 때 전체 제곱합과 집락 안 제곱합을 다음 두 식으로 둔다. 첫 식의 합은 모집단의 모든 개체에 걸치고, 둘째 식은 모든 집락 $i$ 와 그 안의 개체 $k$ 에 걸쳐 더한다.
 
 $$
-\mathrm{SST}=\sum_{k\in U}(y_k-\bar Y)^2,\qquad \mathrm{SSW}=\sum_{i=1}^{M}\sum_{k\in U_i}(y_k-\bar Y_i)^2
+\begin{gathered}
+\mathrm{SST}=\sum(y_k-\bar Y)^2\cr
+\mathrm{SSW}=\sum\sum(y_k-\bar Y_i)^2
+\end{gathered}
 $$
 
 다음 값을 **급내 상관(intraclass correlation)** 이라 한다.
@@ -62,29 +65,32 @@ $$
 
 ## 집락 추정량의 분산
 
-$\hat t_{\mathrm{cl}}$ 은 집락 합계 $t_1,\dots,t_M$ 을 값으로 하는 크기 $M$ 의 모집단에서 $m$ 개를 단순무작위로 뽑아 평균에 $M$ 을 곱한 것이다. 그러므로 단순무작위표집의 분산 식을 집락 합계에 그대로 쓴다.
+$\hat t_{\mathrm{cl}}$ 은 집락 합계 $t_1,\dots,t_M$ 을 값으로 하는 크기 $M$ 의 모집단에서 $m$ 개를 단순무작위로 뽑아 평균에 $M$ 을 곱한 것이다. 그러므로 단순무작위표집의 분산 식을 집락 합계에 그대로 써서 다음 두 식을 얻는다. 합은 $i=1$ 부터 $M$ 까지 더한다.
 
 $$
-\mathrm{Var}(\hat t_{\mathrm{cl}})=M^2\Bigl(1-\frac mM\Bigr)\frac{S_t^2}{m},\qquad S_t^2=\frac{1}{M-1}\sum_{i=1}^{M}\Bigl(t_i-\frac tM\Bigr)^2
+\begin{gathered}
+\mathrm{Var}(\hat t_{\mathrm{cl}})=M^2\Bigl(1-\frac mM\Bigr)\frac{S_t^2}{m}\cr
+S_t^2=\frac{1}{M-1}\sum\Bigl(t_i-\frac tM\Bigr)^2
+\end{gathered}
 $$
 
-첫 배치에서 집락 합계의 편차는 $-7.5$, $-4.5$, $4.5$, $7.5$ 이므로 $S_t^2=153/3=51$ 이고 분산은 $16\cdot\tfrac12\cdot\tfrac{51}{2}=204$ 다. 이 식에는 집락 합계끼리의 차이만 있고 집락 안의 흩어짐은 없다. 층화 표집의 분산 식에 층 안의 흩어짐만 있는 것과 반대다.
+첫 배치에서 집락 합계의 편차는 $-7.5$, $-4.5$, $4.5$, $7.5$ 이므로 $S_t^2=153/3=51$ 이고 분산은 $16\cdot(1/2)\cdot(51/2)=204$ 다. 이 식에는 집락 합계끼리의 차이만 있고 집락 안의 흩어짐은 없다. 층화 표집의 분산 식에 층 안의 흩어짐만 있는 것과 반대다.
 
 ## 설계 효과와 급내 상관
 
-집락의 크기가 $L$ 로 같으면 [분산분석](analysis-of-variance.md)의 분해 $\mathrm{SST}=\mathrm{SSW}+\mathrm{SSB}$ 에서 집락 사이 제곱합은 $\mathrm{SSB}=(M-1)S_t^2/L$ 이다. 급내 상관의 정의에서 $\mathrm{SSW}$ 를 $\rho$ 로 쓰고 이 분해에 넣으면 다음이 나온다.
+집락의 크기가 $L$ 로 같다고 하자. [분산분석](analysis-of-variance.md)처럼 전체 제곱합을 집락 안 제곱합과 집락 사이 제곱합 $\mathrm{SSB}$ 로 나누면 $\mathrm{SSB}=(M-1)S_t^2/L$ 이다. 급내 상관의 정의에서 $\mathrm{SSW}$ 를 $\rho$ 로 쓰고 이 분해에 넣으면 다음 식이 나온다.
 
 $$
 S_t^2=\frac{\mathrm{SST}}{M-1}\bigl(1+(L-1)\rho\bigr)
 $$
 
-이것을 분산 식에 넣고 개체 $mL$ 개를 단순무작위로 뽑은 분산 $M^2L(1-m/M)S^2/m$ 으로 나누면 설계 효과가 나온다. 여기서 $S^2=\mathrm{SST}/(N-1)$ 이다.
+$S^2=\mathrm{SST}/(N-1)$ 로 두면, 개체 $mL$ 개를 단순무작위로 뽑은 분산은 $M^2L(1-m/M)S^2/m$ 이다. 집락 추정량의 분산을 이 값으로 나누면 설계 효과로 다음 식이 나온다.
 
 $$
 \mathrm{deff}=\frac{N-1}{L(M-1)}\bigl(1+(L-1)\rho\bigr)
 $$
 
-첫 배치에서는 $\tfrac{11}{9}\cdot\tfrac{153}{59}\approx 3.17$ 이다. $M$ 이 크면 앞의 인자는 $1$ 에 가까워 $\mathrm{deff}\approx 1+(L-1)\rho$ 가 되고, 이것을 Kish 의 설계 효과라 한다[^1]. 집락 크기 $L=30$ 에 $\rho=0.1$ 만 되어도 설계 효과는 $3.9$ 이므로, 개체 $n$ 개를 집락으로 조사한 정밀도는 단순무작위로 $n/3.9$ 개를 조사한 것과 같다.
+첫 배치에서는 $(11/9)\cdot(153/59)\approx 3.17$ 이다. $M$ 이 크면 앞의 인자는 $1$ 에 가까워 $\mathrm{deff}\approx 1+(L-1)\rho$ 가 되고, 이것을 Kish 의 설계 효과라 한다[^1]. 집락 크기 $L=30$ 에 $\rho=0.1$ 만 되어도 설계 효과는 $3.9$ 이므로, 개체 $n$ 개를 집락으로 조사한 정밀도는 단순무작위로 $n/3.9$ 개를 조사한 것과 같다.
 
 ## 급내 상관의 범위
 
@@ -92,23 +98,26 @@ $\mathrm{SSW}\le\mathrm{SST}$ 이므로 $\rho\ge 1-L/(L-1)=-1/(L-1)$ 이다. 이
 
 ## 이단 표집
 
-뽑힌 집락 $i$ 안에서 다시 $N_i$ 개 가운데 $n_i$ 개를 단순무작위로 뽑는 설계를 **이단 표집(two-stage sampling)** 이라 한다. 집락 $i$ 의 표본 평균을 $\bar y_i$ 라 할 때 추정량은 다음과 같다.
+뽑힌 집락 $i$ 안에서 다시 $N_i$ 개 가운데 $n_i$ 개를 단순무작위로 뽑는 설계를 **이단 표집(two-stage sampling)** 이라 한다. 집락 $i$ 의 표본 평균을 $\bar y_i$ 라 할 때 추정량은 다음 값이다. 합은 뽑힌 집락 $i$ 에 걸친다.
 
 $$
-\hat t_{2}=\frac Mm\sum_{i\in S}N_i\bar y_i
+\hat t_{2}=\frac Mm\sum N_i\bar y_i
 $$
 
-첫 단계에서 뽑힌 집락을 고정한 [조건부 기댓값](conditional-expectation.md)은 $\hat t_{\mathrm{cl}}$ 이므로 전분산 공식(law of total variance)으로 분산이 두 단계의 몫으로 나뉜다. $S_i^2$ 는 집락 $i$ 안의 모집단 분산이다.
+첫 단계에서 뽑힌 집락을 고정한 [조건부 기댓값](conditional-expectation.md)은 $\hat t_{\mathrm{cl}}$ 이다. 그래서 전분산 공식(law of total variance)으로 분산을 두 단계의 몫으로 나누면 다음 식이 된다. $S_i^2$ 는 집락 $i$ 안의 모집단 분산이고, 둘째 줄의 합은 $i=1$ 부터 $M$ 까지 더한다.
 
 $$
-\mathrm{Var}(\hat t_2)=M^2\Bigl(1-\frac mM\Bigr)\frac{S_t^2}{m}+\frac Mm\sum_{i=1}^{M}N_i^2\Bigl(1-\frac{n_i}{N_i}\Bigr)\frac{S_i^2}{n_i}
+\begin{gathered}
+\mathrm{Var}(\hat t_2)=M^2\Bigl(1-\frac mM\Bigr)\frac{S_t^2}{m}+{}\cr
+\frac Mm\sum N_i^2\Bigl(1-\frac{n_i}{N_i}\Bigr)\frac{S_i^2}{n_i}
+\end{gathered}
 $$
 
 첫째 항은 일단 집락 표집의 분산이고 둘째 항은 집락 안에서 일부만 본 몫이다. $\rho$ 가 클수록 집락 안 개체끼리 닮아 $S_i^2$ 가 작으므로, 집락 안에서 많이 뽑는 것보다 집락을 더 많이 뽑는 쪽이 분산을 줄인다.
 
 ## 분산의 추정
 
-일단 집락 표집에서는 $S_t^2$ 대신 뽑힌 집락 합계의 표본분산 $s_t^2$ 를 넣으면 불편추정량이 된다. 그러려면 $m\ge 2$ 여야 한다. 이단 표집에서 집락 합계 대신 추정한 합계 $N_i\bar y_i$ 의 표본분산을 첫째 항에 넣으면, 그 값의 기댓값에 둘째 항의 일부가 이미 들어 있다. $m/M$ 이 작으면 이 첫째 항 하나로 전체 분산을 어림하고, 이것을 최종 집락(ultimate cluster) 근사라 한다.
+일단 집락 표집에서는 $S_t^2$ 대신 뽑힌 집락 합계의 표본분산 $s_t^2$ 를 넣으면 불편추정량을 얻는다. 그러려면 $m\ge 2$ 여야 한다. 이단 표집에서 집락 합계 대신 추정한 합계 $N_i\bar y_i$ 의 표본분산을 첫째 항에 넣으면, 그 값의 기댓값에 둘째 항의 일부가 이미 들어 있다. $m/M$ 이 작으면 이 첫째 항 하나로 전체 분산을 어림하고, 이것을 최종 집락(ultimate cluster) 근사라 한다.
 
 # 활용
 

@@ -14,37 +14,43 @@
 
 # 정의
 
-표본에서 본 종류의 수를 $S\_{\mathrm{obs}}$, 정확히 $k$ 번 나온 종류의 수를 $f_k$ 라 한다. $f_2\gt0$ 이면 **Chao1 추정량(Chao1 estimator)** 은
+표본에서 본 종류의 수를 $S_{\mathrm{obs}}$, 정확히 $k$ 번 나온 종류의 수를 $f_k$ 라 한다. $f_2\gt0$ 이면 **Chao1 추정량(Chao1 estimator)** 은 다음 값이다[^1].
 
 $$
 \hat S_{\mathrm{Chao1}}=S_{\mathrm{obs}}+\frac{f_1^2}{2f_2}
 $$
 
-이다[^1]. $f_2=0$ 이면 표본 크기를 $N$ 이라 할 때 치우침을 고친 다음 꼴을 쓴다.
+$f_2=0$ 이면 표본 크기를 $N$ 이라 할 때 치우침을 고친 다음 꼴을 쓴다.
 
 $$
 \hat S_{\mathrm{Chao1}}=S_{\mathrm{obs}}+\frac{N-1}{N}\cdot\frac{f_1(f_1-1)}{2(f_2+1)}
 $$
 
-직관 절에서 $S\_{\mathrm{obs}}=5$, $f_1=3$, $f_2=1$ 이므로 $\hat S\_{\mathrm{Chao1}}=9.5$ 다.
+직관 절의 표본은 본 종이 5, $f_1=3$, $f_2=1$ 이므로 추정량은 9.5 다.
 
 # 성질
 
 ## 하한의 증명
 
-종류 $s$ 가 표본에 나오는 횟수가 평균 $\lambda_s$ 인 [Poisson 분포](poisson-distribution.md)를 따른다고 둔다. 정확히 $k$ 번 나온 종류 수의 기댓값은
+종류 $s$ 가 표본에 나오는 횟수가 평균 $\lambda_s$ 인 [Poisson 분포](poisson-distribution.md)를 따른다고 둔다. 그러면 정확히 $k$ 번 나온 종류 수의 기댓값은 다음 식이다. 합은 모든 종류 $s$ 에 걸친다.
 
 $$
-E\lbrack f_k\rbrack=\sum_s e^{-\lambda_s}\frac{\lambda_s^k}{k!}
+E\lbrack f_k\rbrack=\sum e^{-\lambda_s}\frac{\lambda_s^k}{k!}
 $$
 
-이다. 벡터 $\bigl(e^{-\lambda_s/2}\bigr)\_s$ 와 $\bigl(e^{-\lambda_s/2}\lambda_s\bigr)\_s$ 에 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)을 쓰면
+$s$ 번째 성분이 $e^{-\lambda_s/2}$ 인 벡터와 $e^{-\lambda_s/2}\lambda_s$ 인 벡터에 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)을 쓰면 다음 부등식이 나온다.
 
 $$
-\Bigl(\sum_s e^{-\lambda_s}\lambda_s\Bigr)^2\le\Bigl(\sum_s e^{-\lambda_s}\Bigr)\Bigl(\sum_s e^{-\lambda_s}\lambda_s^2\Bigr)
+\Bigl(\sum e^{-\lambda_s}\lambda_s\Bigr)^2\le\Bigl(\sum e^{-\lambda_s}\Bigr)\Bigl(\sum e^{-\lambda_s}\lambda_s^2\Bigr)
 $$
 
-이고, 이것은 $E\lbrack f_1\rbrack^2\le E\lbrack f_0\rbrack\cdot 2E\lbrack f_2\rbrack$ 다. 그러므로 보지 못한 종류 수의 기댓값 $E\lbrack f_0\rbrack$ 은 $E\lbrack f_1\rbrack^2/(2E\lbrack f_2\rbrack)$ 이상이다. 등호는 모든 $\lambda_s$ 가 같을 때 성립한다.
+세 합은 차례로 $E\lbrack f_1\rbrack$, $E\lbrack f_0\rbrack$, $2E\lbrack f_2\rbrack$ 이므로 이 부등식을 다음처럼 다시 쓸 수 있다.
+
+$$
+E\lbrack f_0\rbrack\ge\frac{E\lbrack f_1\rbrack^2}{2E\lbrack f_2\rbrack}
+$$
+
+$E\lbrack f_0\rbrack$ 은 보지 못한 종류 수의 기댓값이다. 등호는 모든 $\lambda_s$ 가 같을 때 성립한다.
 
 ## 하한의 의미
 
@@ -52,7 +58,7 @@ $$
 
 ## 분산
 
-Chao 는 $f_2\gt0$ 일 때 분산의 추정으로 다음을 주었다[^2].
+Chao 는 $f_2\gt0$ 일 때 분산의 추정으로 다음 식을 주었다[^2].
 
 $$
 \widehat{\mathrm{Var}}=f_2\Bigl(\frac12\Bigl(\frac{f_1}{f_2}\Bigr)^2+\Bigl(\frac{f_1}{f_2}\Bigr)^3+\frac14\Bigl(\frac{f_1}{f_2}\Bigr)^4\Bigr)
