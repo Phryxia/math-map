@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 39 / 272. 다음 문서는 40번 iterative-refinement.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 49 / 272. 다음 문서는 50번 dvoretzky-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -47,6 +47,16 @@
 | backward-error-analysis | qquad, 인라인 분수, 다음이, 다음을 |
 | floating-point-arithmetic | qquad, 다음이 |
 | hilbert-matrix | 이스케이프 밑줄, 괄호 뒤 밑줄, qquad, 다음과 같다, 다음이 |
+| iterative-refinement | 되었다, 다음을, 에서의 제목 |
+| kahan-summation | qquad, 디스플레이 합 범위, 다음으로, 과의 |
+| krylov-subspace-methods | 자리, qquad, 다음과 같이, 다음이, 다음을, 각주 위치, 닿았다 |
+| conjugate-gradient | 인라인 분수, 닿, qquad, quad, 긴 인라인 식, 다음을, 다음과 같다, 증명의 요지, 과의 |
+| minimal-polynomial | 이스케이프 밑줄, qquad, 증명의 요지, 인라인 곱, 디스플레이 합 범위, 도입 없는 블록, 과의 제목, 닿는다 |
+| controllability | 이스케이프 밑줄, 블록 뒤 조사, 증명의 요지, 인라인 합, 다음과 같다, 각주 위치, 자리, 붙인 |
+| luenberger-observer | 이스케이프 밑줄, qquad, 증명의 요지, 다음을, 다음과 같다 |
+| minimal-realization | 이스케이프 밑줄, qquad, quad, 인라인 합, 다음과 같다, 다음이, 증명의 요지 |
+| open-mapping-theorem | text, 인라인 합집합, 인라인 합, 괄호 뒤 밑줄, 자리, 블록 뒤 이다, 다음과 같다, 각주 위치 |
+| closed-range-theorem | 이스케이프 밑줄, 긴 인라인 식, qquad, 조건 괄호, 와의, 각주 위치, 증명의 요지 |
 
 ## 남긴 문제
 

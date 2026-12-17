@@ -6,9 +6,15 @@
 
 # 직관
 
-유한차원에서 $Ax=b$ 가 풀리는 것은 $A^{\top}y=0$ 인 모든 $y$ 에서 $\langle b,y\rangle=0$ 인 것과 같다. $\mathbb R^3$ 의 $A=\mathrm{diag}(1,1,0)$ 과 $b=(1,2,0)$ 으로 확인하면 $A^{\top}y=0$ 의 해는 $y=(0,0,t)$ 이고 $\langle b,y\rangle=0$ 이며 실제로 $x=(1,2,0)$ 이 해다. 풀리는지 알려면 쌍대 쪽 방정식의 해와의 직교만 보면 된다.
+유한차원에서 $Ax=b$ 가 풀리는 것은 $A^{\top}y=0$ 인 모든 $y$ 에서 $\langle b,y\rangle=0$ 인 것과 같다. $\mathbb R^3$ 의 $A=\mathrm{diag}(1,1,0)$ 과 $b=(1,2,0)$ 으로 확인하면 $A^{\top}y=0$ 의 해는 $y=(0,0,t)$ 이고 $\langle b,y\rangle=0$ 이며 실제로 $x=(1,2,0)$ 이 해다. 풀리는지 알려면 쌍대 쪽 방정식의 해와 직교하는지만 보면 된다.
 
-무한차원 [Banach 공간](banach-spaces.md) $\ell^2$ 에서 $T(x\_1,x\_2,\dots)=(x\_1,x\_2/2,x\_3/3,\dots)$ 로 같은 확인을 해 본다. $T$ 는 자기수반이고 단사이므로 $\ker T^\ast=0$ 이고, 모든 $b\in\ell^2$ 가 직교조건을 만족한다. 그런데 $b=(1,1/2,1/3,\dots)$ 는 $\ell^2$ 에 들지만 $Tx=b$ 를 풀면 $x\_n/n=1/n$ 에서 $x\_n=1$ 이고 이 수열은 $\ell^2$ 에 없다. 직교조건을 만족하면서 풀리지 않는다.
+무한차원 [Banach 공간](banach-spaces.md) $\ell^2$ 에서 다음 대각 작용소로 같은 확인을 해 본다.
+
+$$
+T(x_1,x_2,x_3,\dots)=(x_1,x_2/2,x_3/3,\dots)
+$$
+
+$T$ 는 자기수반이고 단사이므로 $\ker T^\ast=0$ 이고, 모든 $b\in\ell^2$ 가 직교조건을 만족한다. 그런데 $b=(1,1/2,1/3,\dots)$ 는 $\ell^2$ 에 들지만 $Tx=b$ 를 풀면 $x_n/n=1/n$ 에서 $x_n=1$ 이고 이 수열은 $\ell^2$ 에 없다. 직교조건을 만족하면서 풀리지 않는다.
 
 직교조건이 가리키는 집합은 치역의 폐포다. $T$ 의 치역은 유한 수열을 모두 포함하므로 조밀하고, 위 $b$ 가 치역에 없으므로 닫혀 있지 않다. 폐포와 치역이 다른 만큼 직교조건이 가해성보다 약하다. 치역이 닫혀 있으면 두 집합이 같아져 유한차원과 같은 직교조건이 가해성의 판정이 된다.
 
@@ -16,10 +22,10 @@
 
 ## 쌍대작용소
 
-$T\in\mathcal B(X,Y)$ 의 **쌍대작용소(dual operator)** $T^\ast:Y^\ast\to X^\ast$ 는 합성으로 정의한다. $X^\ast$, $Y^\ast$ 는 [쌍대 공간](dual-space.md)이다.
+$X^\ast$, $Y^\ast$ 가 [쌍대 공간](dual-space.md)일 때 $T\in\mathcal B(X,Y)$ 의 **쌍대작용소(dual operator)** $T^\ast:Y^\ast\to X^\ast$ 는 합성으로 정의한다. 곧 $g\in Y^\ast$ 마다 다음 식으로 둔다.
 
 $$
-T^\ast g=g\circ T\qquad(g\in Y^\ast)
+T^\ast g=g\circ T
 $$
 
 - $\mathbb R^3$ 에서 $g(y)=\langle y,w\rangle$ 로 범함수를 벡터 $w$ 와 같이 보면 $(T^\ast g)(x)=\langle Ax,w\rangle=\langle x,A^{\top}w\rangle$ 이므로 $T^\ast$ 는 $A^{\top}$ 이다.
@@ -27,12 +33,16 @@ $$
 
 ## 소멸자
 
-부분공간 $M\subseteq X$ 와 $N\subseteq X^\ast$ 의 **소멸자(annihilator)** 는 다음이다.
+부분공간 $M\subseteq X$ 와 $N\subseteq X^\ast$ 의 **소멸자(annihilator)** 는 다음 두 집합이다.
 
 $$
-M^\perp=\lbrace f\in X^\ast:f(x)=0\thinspace(x\in M)\rbrace,\qquad
-{}^\perp N=\lbrace x\in X:f(x)=0\thinspace(f\in N)\rbrace
+\begin{gathered}
+M^\perp=\lbrace f\in X^\ast:f(x)=0\rbrace \cr
+{}^\perp N=\lbrace x\in X:f(x)=0\rbrace
+\end{gathered}
 $$
+
+첫째 집합의 조건은 모든 $x\in M$ 에서, 둘째 집합의 조건은 모든 $f\in N$ 에서 성립해야 한다.
 
 - 직관 절의 $A=\mathrm{diag}(1,1,0)$ 에서 $\ker A^{\top}$ 는 $(0,0,t)$ 들이고, ${}^\perp(\ker A^{\top})$ 는 셋째 좌표가 $0$ 인 벡터 전체로 $A$ 의 치역과 같다.
 
@@ -44,14 +54,14 @@ $\Vert T^\ast\Vert=\Vert T\Vert$ 다. $M^\perp$ 와 ${}^\perp N$ 은 노름으�
 
 ## 닫힌 치역 정리
 
-$X,Y$ 가 Banach 공간이고 $T\in\mathcal B(X,Y)$ 이면 다음 넷이 동치다.[^1]
+$X,Y$ 가 Banach 공간이고 $T\in\mathcal B(X,Y)$ 이면 아래 네 조건은 서로 동치다[^1].
 
 - $\mathrm{ran}\thinspace T$ 가 닫혀 있다.
 - $\mathrm{ran}\thinspace T^\ast$ 가 닫혀 있다.
 - $\mathrm{ran}\thinspace T={}^\perp(\ker T^\ast)$ 다.
 - $\mathrm{ran}\thinspace T^\ast=(\ker T)^\perp$ 다.
 
-증명의 요지. $\mathrm{ran}\thinspace T\subseteq{}^\perp(\ker T^\ast)$ 는 정의에서 바로 나오고, 오른쪽이 닫힌 부분공간이므로 치역의 폐포도 거기에 들어간다. 반대 포함은 치역의 폐포가 ${}^\perp(\ker T^\ast)$ 와 같다는 것으로, 닫힌 부분공간과 그 소멸자의 소멸자가 일치한다는 성질이다. 치역이 닫혀 있으면 폐포가 치역이므로 셋째 등식을 얻는다. 쌍대 쪽 등식은 몫사상 $X/\ker T\to\mathrm{ran}\thinspace T$ 가 전단사 유계작용소이고, 치역이 닫혀 있어 Banach 공간이므로 [열린 사상 정리](open-mapping-theorem.md)가 그 역의 유계성을 주는 데서 나온다.
+증명은 $\mathrm{ran}\thinspace T\subseteq{}^\perp(\ker T^\ast)$ 가 정의에서 바로 나온다는 데서 시작한다. 오른쪽이 닫힌 부분공간이므로 치역의 폐포도 거기에 들어간다. 반대 포함은 치역의 폐포가 ${}^\perp(\ker T^\ast)$ 와 같다는 것으로, 닫힌 부분공간과 그 소멸자의 소멸자가 일치한다는 성질이다. 치역이 닫혀 있으면 폐포가 치역이므로 셋째 등식을 얻는다. 쌍대 쪽 등식은 몫사상 $X/\ker T\to\mathrm{ran}\thinspace T$ 가 전단사 유계작용소이고, 치역이 닫혀 있어 Banach 공간이므로 [열린 사상 정리](open-mapping-theorem.md)가 그 역의 유계성을 주는 데서 나온다.
 
 ## 하한 유계성
 

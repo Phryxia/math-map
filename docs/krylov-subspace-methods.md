@@ -2,19 +2,19 @@
 
 # 개요
 
-**Krylov 부분공간 방법(Krylov subspace method)** 은 [행렬](matrices.md)과 벡터의 곱만 되풀이해 연립일차방정식을 풀거나 [고윳값](eigenvalues.md)을 근사하는 반복법이다. 미지수가 백만 개인 방정식의 행렬은 대부분 성분이 $0$ 이어서 저장할 수는 있지만, 소거법으로 풀면 $0$ 이던 자리가 채워져 메모리가 모자란다. 행렬을 바꾸지 않고 $b, Ab, A^2b,\dots$ 를 차례로 계산하면 곱셈만으로 벡터 몇십 개가 나온다. 이 방법은 그 벡터들의 일차결합 가운데 오차가 가장 작은 것을 근사해로 고른다.
+**Krylov 부분공간 방법(Krylov subspace method)** 은 [행렬](matrices.md)과 벡터의 곱만 되풀이해 연립일차방정식을 풀거나 [고윳값](eigenvalues.md)을 근사하는 반복법이다. 미지수가 백만 개인 방정식의 행렬은 대부분 성분이 $0$ 이어서 저장할 수는 있지만, 소거법으로 풀면 $0$ 이던 성분이 채워져 메모리가 모자란다. 행렬을 바꾸지 않고 $b, Ab, A^2b,\dots$ 를 차례로 계산하면 곱셈만으로 벡터 몇십 개가 나온다. 이 방법은 그 벡터들의 일차결합 가운데 오차가 가장 작은 것을 근사해로 고른다.
 
 # 직관
 
-격자 위의 편미분방정식을 이산화하면 미지수가 $n = 10^6$ 개인 선형계가 나오고, 각 격자점이 이웃 넷과만 관계하므로 $A$ 의 한 행에는 비영 원소가 다섯 개뿐이다. [LU 분해](matrix-factorizations.md)(lower–upper)로 풀면 소거가 원래 $0$ 이던 자리를 채운다. 2차원 격자를 줄 단위로 번호 매기면 소거 뒤 $L$ 의 비영 원소가 $n^{3/2}$ 개까지 늘어 저장할 수가 $10^9$ 개, 연산이 $10^{12}$ 번이다. 반면 $Av$ 를 계산하는 데는 곱셈이 $5n = 5 \times 10^6$ 번 든다.
+격자 위의 편미분방정식을 이산화하면 미지수가 $n = 10^6$ 개인 선형계가 나오고, 각 격자점이 이웃 넷과만 관계하므로 $A$ 의 한 행에는 비영 원소가 다섯 개뿐이다. [LU 분해](matrix-factorizations.md)(lower–upper)로 풀면 소거가 원래 $0$ 이던 성분을 채운다. 2차원 격자를 줄 단위로 번호 매기면 소거 뒤 $L$ 의 비영 원소가 $n^{3/2}$ 개까지 늘어 저장할 수가 $10^9$ 개, 연산이 $10^{12}$ 번이다. 반면 $Av$ 를 계산하는 데는 곱셈이 $5n = 5 \times 10^6$ 번 든다.
 
-$A$ 의 특성다항식을 다음과 같이 쓴다.
+$A$ 의 특성다항식을 다음 다항식으로 쓴다.
 
 $$
 \lambda^n+c_{n-1}\lambda^{n-1}+\cdots+c_0
 $$
 
-Cayley–Hamilton 정리(Cayley–Hamilton theorem)로 다음이 성립한다.
+Cayley–Hamilton 정리(Cayley–Hamilton theorem)로 다음 등식이 성립한다.
 
 $$
 A^n + c_{n-1}A^{n-1} + \dots + c_0 I = 0
@@ -28,10 +28,13 @@ $$
 
 해 $x = A^{-1}b$ 는 따라서 $b, Ab, \dots, A^{n-1}b$ 의 일차결합이고, 이 벡터들은 곱셈만으로 얻는다.
 
-$A$ 와 $b$ 를 다음과 같이 둔다.
+$A$ 와 $b$ 를 다음 행렬과 벡터로 둔다.
 
 $$
-A = \begin{pmatrix}2&1\cr 1&3\end{pmatrix},\qquad b = (1,0)
+\begin{gathered}
+A = \begin{pmatrix}2&1\cr 1&3\end{pmatrix} \cr
+b = (1,0)
+\end{gathered}
 $$
 
 이때 특성다항식이 $\lambda^2 - 5\lambda + 5$ 이므로 $A^{-1} = (5I - A)/5$ 다. $Ab = (2,1)$ 이므로 $x = (5b - Ab)/5 = (3/5, -1/5)$ 이고, $Ax = (1,0)$ 으로 맞는다. 해가 $b$ 와 $Ab$ 두 벡터의 일차결합으로 나왔다.
@@ -52,13 +55,16 @@ $$
 
 ## Arnoldi 반복과 Lanczos 반복
 
-$q_1 = v/\Vert v\Vert$ 에서 시작해 $Aq_j$ 를 앞의 기저에 [직교](inner-product-spaces.md)화하고 길이를 $1$ 로 맞춰 $q_{j+1}$ 을 얻는 절차를 **Arnoldi 반복(Arnoldi iteration)** 이라 한다. 결과는 열 $q_1, \dots, q_m$ 이 정규직교기저(orthonormal basis)인 $Q_m$ 과, 주대각선보다 두 줄 이상 아래의 성분이 $0$ 인 상 Hessenberg 행렬(upper Hessenberg matrix) $\tilde H_m$ 이다. 둘은 다음을 만족한다.
+$q_1 = v/\Vert v\Vert$ 에서 시작해 $Aq_j$ 를 앞의 기저에 [직교](inner-product-spaces.md)화하고 길이를 $1$ 로 맞춰 $q_{j+1}$ 을 얻는 절차를 **Arnoldi 반복(Arnoldi iteration)** 이라 한다. 결과는 열 $q_1, \dots, q_m$ 이 정규직교기저(orthonormal basis)인 $Q_m$ 과, 주대각선보다 두 줄 이상 아래의 성분이 $0$ 인 상 Hessenberg 행렬(upper Hessenberg matrix) $\tilde H_m$ 이다. 둘은 다음 두 식을 만족한다.
 
 $$
-A Q_m \thinspace=\thinspace Q_{m+1} \tilde H_m, \qquad Q_m^{\top} A Q_m \thinspace=\thinspace H_m
+\begin{gathered}
+A Q_m \thinspace=\thinspace Q_{m+1} \tilde H_m \cr
+Q_m^{\top} A Q_m \thinspace=\thinspace H_m
+\end{gathered}
 $$
 
-$A$ 가 대칭이면 $H_m$ 이 [삼중대각](tridiagonal-systems.md)이 되어 직교화가 바로 앞 두 벡터에만 걸린다. 이 형태를 [Lanczos 반복](lanczos-iteration.md)이라 한다.[^1]
+$A$ 가 대칭이면 $H_m$ 이 [삼중대각](tridiagonal-systems.md)이 되어 직교화가 바로 앞 두 벡터에만 걸린다. 이 형태를 [Lanczos 반복](lanczos-iteration.md)이라 한다[^1].
 
 직관 절의 $A$ 와 $v = b = (1,0)$ 에서 $q_1 = (1,0)$, $Aq_1 = (2,1)$ 이다. $q_1$ 방향 성분 $2$ 를 빼면 $(0,1)$ 이 남으므로 $q_2 = (0,1)$ 이고, $Q_2 = I$ 라서 $H_2 = A$ 다. $A$ 가 대칭이므로 $H_2$ 는 대각 $2, 3$ 과 부대각 $1$ 로 된 삼중대각행렬이다.
 
@@ -73,7 +79,7 @@ function lanczos(matvec, b, m) {
     alpha[j] = dot(q[j], w)
     w = sub(w, add(scale(q[j], alpha[j]), scale(qPrev, betaPrev)))
     betaPrev = norm(w)
-    if (betaPrev === 0) break              // 불변 부분공간에 닿았다
+    if (betaPrev === 0) break              // 불변 부분공간에 이르렀다
     beta[j] = betaPrev
     qPrev = q[j]
     q.push(scale(w, 1 / betaPrev))
@@ -84,7 +90,7 @@ function lanczos(matvec, b, m) {
 
 ## 근사해를 고르는 조건
 
-$x_0$ 를 초기 추측(initial guess), $r_0 = b - Ax_0$ 를 초기 잔차(residual)라 하고 $x_m \in x_0 + \mathcal K_m(A, r_0)$ 를 찾는다. $x_m$ 을 고르는 두 조건은 다음과 같다.
+$x_0$ 를 초기 추측(initial guess), $r_0 = b - Ax_0$ 를 초기 잔차(residual)라 하고 $x_m \in x_0 + \mathcal K_m(A, r_0)$ 를 찾는다. $x_m$ 을 고르는 두 조건은 아래 표와 같다.
 
 | 조건 | 식 | 방법 |
 | --- | --- | --- |
@@ -93,7 +99,7 @@ $x_0$ 를 초기 추측(initial guess), $r_0 = b - Ax_0$ 를 초기 잔차(resid
 
 여기서 $r_m = b - Ax_m$ 이다. 첫째를 **Galerkin 조건(Galerkin condition)**, 둘째를 **최소잔차 조건(minimal residual condition)** 이라 한다.
 
-$A$ 가 대칭 양정부호일 때 Galerkin 조건으로 $x_m$ 을 고르는 방법이 공액기울기법(conjugate gradient method, CG)이다.[^2] 일반 행렬에서 Arnoldi 기저 위에서 최소잔차 조건으로 고르는 방법이 **GMRES** 다.[^3] 대칭 행렬에서 Lanczos 기저 위에서 최소잔차 조건으로 고르는 방법은 [MINRES](minres.md)(minimal residual method)다.
+$A$ 가 대칭 양정부호일 때 Galerkin 조건으로 $x_m$ 을 고르는 방법이 공액기울기법(conjugate gradient method, CG)이다[^2]. 일반 행렬에서 Arnoldi 기저 위에서 최소잔차 조건으로 고르는 방법이 **GMRES** 다[^3]. 대칭 행렬에서 Lanczos 기저 위에서 최소잔차 조건으로 고르는 방법은 [MINRES](minres.md)(minimal residual method)다.
 
 직관 절의 예에서 $x_0 = 0$ 이면 $r_0 = b$ 이고 $x_1 = t(1,0)$, $r_1 = (1-2t, -t)$ 다. Galerkin 조건 $r_1 \perp (1,0)$ 은 $t = 1/2$ 을 주고, 최소잔차 조건 $(1-2t)^2 + t^2$ 최소는 $t = 2/5$ 를 준다. 두 조건이 다른 $x_1$ 을 고른다. $m = 2$ 에서는 $\mathcal K_2$ 가 평면 전체이므로 두 조건 모두 정확한 해 $(3/5, -1/5)$ 를 준다.
 
@@ -109,7 +115,7 @@ $v, Av, A^2v, \dots$ 는 반복할수록 절댓값이 가장 큰 고윳값의 �
 
 ## 공액기울기법의 수렴
 
-**정리.** $A$ 가 대칭 양정부호이고 조건수(condition number)가 $\kappa$ 이면 다음이 성립한다.
+**정리.** $A$ 가 대칭 양정부호이고 조건수(condition number)가 $\kappa$ 이면 다음 부등식이 성립한다.
 
 $$
 \Vert x - x_m\Vert_A \thinspace\le\thinspace 2\left(\frac{\sqrt\kappa - 1}{\sqrt\kappa + 1}\right)^m \Vert x - x_0\Vert_A
@@ -125,7 +131,7 @@ $\Vert y\Vert_A = \sqrt{y^{\top}Ay}$ 를 $A$-노름이라 한다. Galerkin 조�
 
 $\mathcal K_m(A, r_0)$ 의 차원은 $m$ 이 $d$ 에 이를 때까지 $1$ 씩 늘다가 그 뒤로 멈추고, $\mathcal K_d$ 가 $A$-불변이므로 해가 그 안에 있다. ∎
 
-[부동소수점 산술](floating-point-arithmetic.md)에서는 이 성질이 성립하지 않는다. Lanczos 반복이 만든 벡터들은 어떤 고윳값 방향의 성분이 커지면서 직교성을 잃고, 그 결과 같은 Ritz 값이 여러 번 나타난다.[^4] 대책은 재직교화(reorthogonalization)이고, 선형계를 푸는 용도에서는 유한 종료를 포기하고 반복법으로 쓴다.
+[부동소수점 산술](floating-point-arithmetic.md)에서는 이 성질이 성립하지 않는다. Lanczos 반복이 만든 벡터들은 어떤 고윳값 방향의 성분이 커지면서 직교성을 잃고, 그 결과 같은 Ritz 값이 여러 번 나타난다[^4]. 대책은 재직교화(reorthogonalization)이고, 선형계를 푸는 용도에서는 유한 종료를 포기하고 반복법으로 쓴다.
 
 ## Ritz 값
 

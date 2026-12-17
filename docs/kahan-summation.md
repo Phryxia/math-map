@@ -60,10 +60,13 @@ $a+b=t-c$ 이므로 두 부동소수점 수의 합은 부동소수점 수 둘의
 단위 반올림을 $u$ 라 하면 Kahan 합산의 계산값 $\hat s$ 는 다음 꼴이다[^1].
 
 $$
-\hat s=\sum_{i=1}^n x_i(1+\mu_i),\qquad \vert\mu_i\vert\le 2u+O(nu^2)
+\begin{gathered}
+\hat s=\sum x_i(1+\mu_i) \cr
+\vert\mu_i\vert\le 2u+O(nu^2)
+\end{gathered}
 $$
 
-앞에서부터 차례로 더하는 합은 $\vert\theta_i\vert\le\gamma_{n-1}\approx(n-1)u$ 였다. Kahan 합산은 후방 오차의 일차 항이 $n$ 에 의존하지 않는다. 합의 조건수를 $\kappa$ 라 하면 상대오차는 다음으로 묶인다.
+합은 $i=1$ 부터 $n$ 까지 걸친다. 앞에서부터 차례로 더하는 합은 $\vert\theta_i\vert\le\gamma_{n-1}\approx(n-1)u$ 였다. Kahan 합산은 후방 오차의 일차 항이 $n$ 에 의존하지 않는다. 합의 조건수를 $\kappa$ 라 하면 상대오차는 다음 부등식으로 묶인다.
 
 $$
 \frac{\vert\hat s-s\vert}{\vert s\vert}\le\bigl(2u+O(nu^2)\bigr)\thinspace\kappa
@@ -94,7 +97,7 @@ function neumaierSum(xs: number[]): number {
 
 - 긴 누적합. 시간 간격 $h$ 를 수만 번 더해 시각을 구하는 [상미분방정식](ordinary-differential-equations.md)의 시간 진행, 표본 평균을 내는 Monte Carlo 적분처럼 같은 크기의 작은 수를 큰 합에 거듭 더하는 계산에서 오차가 덧셈 횟수에 비례해 쌓이지 않는다.
 - 내적과 잔차. 내적의 곱 $x_iy_i$ 를 Kahan 합산으로 더하면 선형계의 잔차 $b-A\hat x$ 처럼 큰 항이 지워지는 계산의 정확도가 오른다. 곱의 반올림 오차까지 따로 구해 더하는 보정 내적(compensated dot product)도 같은 방법이다[^4].
-- 쌍별 합산(pairwise summation)과의 선택. 입력을 반으로 나눠 따로 더한 뒤 합치는 쌍별 합산은 후방 오차가 $\gamma_{\lceil\log_2 n\rceil}$ 규모이고 덧셈 횟수가 그대로다. Kahan 합산은 덧셈 하나에 연산 넷을 쓰는 대신 상수가 $n$ 에 무관하다.
+- 쌍별 합산(pairwise summation)과 비교. 입력을 반으로 나눠 따로 더한 뒤 합치는 쌍별 합산은 후방 오차가 $\gamma_{\lceil\log_2 n\rceil}$ 규모이고 덧셈 횟수가 그대로다. Kahan 합산은 덧셈 하나에 연산 넷을 쓰는 대신 상수가 $n$ 에 무관하다.
 
 [^1]: N. J. Higham, *Accuracy and Stability of Numerical Algorithms*, 2nd ed., SIAM, 2002, Section 4.3. 알고리즘의 원래 출처는 W. Kahan, "Further remarks on reducing truncation errors", *Comm. ACM* 8 (1965), 40.
 [^2]: T. J. Dekker, "A floating-point technique for extending the available precision", *Numer. Math.* 18 (1971), 224–242.
