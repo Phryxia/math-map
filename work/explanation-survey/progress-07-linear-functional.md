@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 69 / 272. 다음 문서는 70번 gurarii-kadec-macaev-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 79 / 272. 다음 문서는 80번 schur-decomposition.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -77,6 +77,16 @@
 | incomplete-lu | 자리, 준위, qquad, 이스케이프 밑줄, 블록 뒤 조사, 각주 위치 |
 | quasi-minimal-residual | qquad, 인라인 분수, 다음과 같다, 괄호 뒤 밑줄, 다음이, 과의 제목, 와의, 붙인 |
 | rademacher-type | 붙여, 인라인 합, 블록 뒤 조사, 와의, 증명의 요지, 다음과 같다 |
+| gurarii-kadec-macaev-theorem | 붙여, 자리, 다음이, 인라인 합, 블록 합의 범위 |
+| reproducing-kernel-hilbert-space | 전부 다시 씀: 한 줄 블록, 블록 합의 범위, 블록 뒤 조사, \_, 에서의, 와의, 증명의 요지, 인라인 합 |
+| choquet-theorem | 인라인 합, 증명의 요지, 와의 관계, 에서의, 다음이, .[^ 인용 |
+| complex-interpolation | 전부 다시 씀: \_ 다수, 긴 인라인 수식, 증명의 요지, 과의 비교, 붙이고, 다음이 |
+| s-step-conjugate-gradient | qquad, aligned, 인라인 frac, 붙는, 코드 주석 자리, 에서의, 증명의 요지, 다음과 같다, 코드 소개 |
+| schauder-bases | 자리, 인라인 합, 블록 합의 범위, 증명의 요지, 다음을, 다음이 |
+| schauder-fixed-point | 소개 없는 블록, 블록 뒤 조사, tfrac, 인라인 frac, 블록 합의 범위, \_, 붙인, 와의 관계 |
+| leray-schauder-degree | \_, 긴 인라인 수식, 블록 합의 범위, 블록 뒤 조사, 붙여, 자리, 다음을 |
+| bifurcation-theory | qquad, 자리, 증명의 요지, 다음과 같다, 긴 인라인 수식 |
+| schur-complement | tfrac, \_, 블록 뒤 조사, 다음과 같이, .[^ 인용 |
 
 ## 남긴 문제
 

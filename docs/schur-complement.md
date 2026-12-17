@@ -12,13 +12,13 @@ $$
 \begin{pmatrix}A&B\cr C&D\end{pmatrix}\begin{pmatrix}x\cr y\end{pmatrix}=\begin{pmatrix}f\cr g\end{pmatrix}
 $$
 
-$A$ 가 가역이면 첫 줄에서 $x=A^{-1}(f-By)$ 가 나온다. 이것을 둘째 줄 $Cx+Dy=g$ 에 넣으면
+$A$ 가 가역이면 첫 줄에서 $x=A^{-1}(f-By)$ 가 나온다. 이것을 둘째 줄 $Cx+Dy=g$ 에 넣으면 다음 식이 된다.
 
 $$
 (D-CA^{-1}B)\thinspace y=g-CA^{-1}f
 $$
 
-가 된다. $x$ 가 사라져 $y$ 만의 계가 남고, 계수 행렬이 $D$ 에서 $D-CA^{-1}B$ 로 바뀌었다. 블록이 $1\times1$ 이면 이 계산은 [Gauss 소거](gaussian-elimination.md)의 한 단계다. $a$ 로 첫 행을 나눠 첫 열을 지우면 남은 부분이 $D-cb/a$ 이고, 위 식에서 $A=a$, $B=b$, $C=c$ 인 경우다.
+$x$ 가 사라져 $y$ 만의 계가 남고, 계수 행렬이 $D$ 에서 $D-CA^{-1}B$ 로 바뀌었다. 블록이 $1\times1$ 이면 이 계산은 [Gauss 소거](gaussian-elimination.md)의 한 단계다. $a$ 로 첫 행을 나눠 첫 열을 지우면 남은 부분이 $D-cb/a$ 이고, 위 식에서 $A=a$, $B=b$, $C=c$ 인 경우다.
 
 # 정의
 
@@ -30,13 +30,13 @@ $$
 
 $A$ 가 가역일 때 $M/A=D-CA^{-1}B$ 를 $A$ 에 대한 $M$ 의 **Schur 보수(Schur complement)** 라 한다. $D$ 가 가역이면 $M/D=A-BD^{-1}C$ 로 같은 정의를 반대쪽에 쓴다.
 
-$M$ 을 다음과 같이 둔다.
+예로 다음 행렬 $M$ 을 둔다.
 
 $$
 M=\begin{pmatrix}2&1\cr 1&3\end{pmatrix}
 $$
 
-$A=2$ 이면 $M/A=3-1\cdot\tfrac12\cdot1=\tfrac52$ 다. $Mx=(f,g)$ 에서 $x\_1$ 을 소거하면 $\tfrac52 x\_2=g-\tfrac12 f$ 가 남는다.
+$A=2$ 이면 $M/A=3-1\cdot(1/2)\cdot1=5/2$ 다. $Mx=(f,g)$ 에서 첫 성분 $x_1$ 을 소거하면 $(5/2)x_2=g-f/2$ 가 남는다.
 
 # 성질
 
@@ -52,13 +52,13 @@ $$
 
 ## 행렬식
 
-블록 분해에서 양 끝의 [행렬식](determinants.md)이 $1$ 이므로
+블록 분해에서 양 끝의 [행렬식](determinants.md)이 $1$ 이므로 다음 등식이 성립한다.
 
 $$
 \det M=\det A\cdot\det(M/A)
 $$
 
-이다. $2\times2$ 행렬에서 $ad-bc=a(d-cb/a)$ 인 것이 이 공식의 가장 작은 경우다.
+$2\times2$ 행렬에서 $ad-bc=a(d-cb/a)$ 인 것이 이 공식의 가장 작은 경우다.
 
 ## 가역성과 역행렬
 
@@ -72,9 +72,9 @@ $$
 
 ## 양의 정부호성
 
-$M$ 이 대칭이고 $A$ 가 가역이면, $M\succ0$ 인 것과 $A\succ0$ 이면서 $M/A\succ0$ 인 것이 같다.[^1]
+$M$ 이 대칭이고 $A$ 가 가역이면, $M\succ0$ 인 것과 $A\succ0$ 이면서 $M/A\succ0$ 인 것이 같다[^1].
 
-증명은 블록 분해다. 대칭인 경우 $C=B^{\mathsf T}$ 이므로 분해가 $M=L\thinspace\mathrm{diag}(A,M/A)\thinspace L^{\mathsf T}$ 꼴이 되고, 합동변환이 부호를 보존한다. 같은 논증으로 양수, 음수, $0$ 인 [고윳값](eigenvalues.md)의 개수가 $A$ 와 $M/A$ 의 것을 더한 값과 같다.[^1]
+증명은 블록 분해다. 대칭인 경우 $C=B^{\mathsf T}$ 이므로 분해가 $M=L\thinspace\mathrm{diag}(A,M/A)\thinspace L^{\mathsf T}$ 꼴이 되고, 합동변환이 부호를 보존한다. 같은 논증으로 양수, 음수, $0$ 인 [고윳값](eigenvalues.md)의 개수가 $A$ 와 $M/A$ 의 것을 더한 값과 같다[^1].
 
 # 활용
 

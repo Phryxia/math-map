@@ -6,13 +6,13 @@
 
 # 직관
 
-수열 $x=(1,1/2,1/3,\dots)$ 를 [Lᵖ 공간](lp-spaces.md)의 한 경우인 $\ell^2$ 의 원소로 본다. $e_n$ 을 $n$ 번째 자리만 $1$ 인 수열이라 하고 앞의 $N$ 항까지 더한 $S_N=\sum_{n\le N}e_n/n$ 을 만들면, $x-S_N$ 은 $N$ 번째 뒤의 자리만 남은 수열이다. 그 노름은 다음과 같고 $N\to\infty$ 에서 $0$ 으로 간다.
+수열 $x=(1,1/2,1/3,\dots)$ 를 [Lᵖ 공간](lp-spaces.md)의 한 경우인 $\ell^2$ 의 원소로 본다. $e_n$ 을 $n$ 번째 성분만 $1$ 인 수열이라 하고 $e_n/n$ 을 $n=1$ 부터 $N$ 까지 더한 벡터를 $S_N$ 이라 하면, $x-S_N$ 은 $N$ 번째 뒤의 성분만 남은 수열이다. 그 노름은 다음 값이다.
 
 $$
-\Vert x-S_N\Vert_2=\Bigl(\sum_{n\gt N}\frac1{n^2}\Bigr)^{1/2}
+\Vert x-S_N\Vert_2=\Bigl(\sum\frac1{n^2}\Bigr)^{1/2}
 $$
 
-그래서 $x=\sum_ne_n/n$ 이 $\ell^2$ 에서 성립한다. 같은 계산을 모든 항이 $1$ 인 수열 $y=(1,1,1,\dots)$ 에 최댓값 노름으로 하면, $y-S_N$ 은 $N$ 번째 뒤의 자리가 모두 $1$ 이어서 노름이 늘 $1$ 이다. 최댓값 노름의 공간 $\ell^\infty$ 에서는 $y$ 가 단위벡터의 급수로 쓰이지 않는다.
+합은 $n=N+1$ 부터 $\infty$ 까지 걸치고, 이 값은 $N\to\infty$ 에서 $0$ 으로 간다. 그래서 $\ell^2$ 에서 $x$ 는 $e_n/n$ 들의 급수와 같다. 같은 계산을 모든 항이 $1$ 인 수열 $y=(1,1,1,\dots)$ 에 최댓값 노름으로 하면, $y-S_N$ 은 $N$ 번째 뒤의 성분이 모두 $1$ 이어서 노름이 늘 $1$ 이다. 최댓값 노름의 공간 $\ell^\infty$ 에서는 $y$ 가 단위벡터의 급수로 쓰이지 않는다.
 
 무한차원 공간에서 "기저" 는 유한 일차결합이 아니라 노름으로 수렴하는 급수로 원소를 적는 벡터열이다. 그런 벡터열이 있는지, 더하는 순서를 바꿔도 수렴하는지는 공간마다 다르다.
 
@@ -20,23 +20,25 @@ $$
 
 ## Schauder 기저
 
-Banach 공간 $X$ 의 벡터열 $(e_n)$ 이 다음을 만족하면 **Schauder 기저** 라 한다. 모든 $x\in X$ 에 대해 스칼라열 $(a_n)$ 이 하나뿐으로 존재해 다음이 노름으로 수렴한다.
+Banach 공간 $X$ 의 벡터열 $(e_n)$ 이 있고, 모든 $x\in X$ 에 대해 스칼라열 $(a_n)$ 이 하나뿐으로 존재해 다음 급수가 노름으로 수렴한다고 하자.
 
 $$
-x=\sum_{n=1}^\infty a_ne_n
+x=\sum a_ne_n
 $$
 
-$1\le p\lt\infty$ 에서 단위벡터열은 $\ell^p$ 의 Schauder 기저이고, $a_n$ 은 $x$ 의 $n$ 번째 자리다. 수렴하는 수열의 극한이 $0$ 인 수열들의 공간 $c_0$ 에서도 단위벡터열이 Schauder 기저다.
+합은 $n=1$ 부터 $\infty$ 까지 걸친다. 이때 $(e_n)$ 을 **Schauder 기저** 라 한다.
+
+$1\le p\lt\infty$ 에서 단위벡터열은 $\ell^p$ 의 Schauder 기저이고, $a_n$ 은 $x$ 의 $n$ 번째 성분이다. 수렴하는 수열의 극한이 $0$ 인 수열들의 공간 $c_0$ 에서도 단위벡터열이 Schauder 기저다.
 
 ## 좌표 범함수와 기저 상수
 
-$a_n$ 을 $x$ 에 대응시키는 함수를 $e_n^\ast$ 로 쓰고 **좌표 범함수(coordinate functional)** 라 한다. 앞의 $N$ 항까지의 합 $P_Nx=\sum_{n\le N}e_n^\ast(x)e_n$ 을 **부분합 사영(partial sum projection)** 이라 한다. $\ell^2$ 에서 $P_N$ 은 $N$ 번째 뒤의 자리를 $0$ 으로 바꾸는 사상이다.
+$a_n$ 을 $x$ 에 대응시키는 함수를 $e_n^\ast$ 로 쓰고 **좌표 범함수(coordinate functional)** 라 한다. $x$ 의 급수에서 앞 $N$ 항까지 더한 벡터를 $P_Nx$ 로 쓰고, $P_N$ 을 **부분합 사영(partial sum projection)** 이라 한다. 그 항은 $e_n^\ast(x)e_n$ 이다. $\ell^2$ 에서 $P_N$ 은 $N$ 번째 뒤의 성분을 $0$ 으로 바꾸는 사상이다.
 
 $K=\sup_N\Vert P_N\Vert$ 를 **기저 상수(basis constant)** 라 한다. 아래 성질 절의 정리가 $K$ 가 유한함을 보인다. $\ell^p$ 와 $c_0$ 의 단위벡터열은 $K=1$ 이다.
 
 ## 무조건 기저
 
-Schauder 기저 $(e_n)$ 에서 모든 $x$ 의 급수가 항의 순서를 어떻게 바꿔도 수렴하면 $(e_n)$ 을 **무조건 기저(unconditional basis)** 라 한다. 이것은 모든 부호열 $\varepsilon_n\in\lbrace -1,1\rbrace$ 에 대해 $\sum_n\varepsilon_na_ne_n$ 이 수렴하는 것과 동치다. $\ell^p$ 의 단위벡터열은 부호를 바꿔도 노름이 같으므로 무조건 기저다.
+Schauder 기저 $(e_n)$ 에서 모든 $x$ 의 급수가 항의 순서를 어떻게 바꿔도 수렴하면 $(e_n)$ 을 **무조건 기저(unconditional basis)** 라 한다. 이것은 각 항 $a_ne_n$ 에 부호 $\varepsilon_n\in\lbrace -1,1\rbrace$ 를 곱한 급수가 모든 부호열에 대해 수렴하는 것과 동치다. $\ell^p$ 의 단위벡터열은 부호를 바꿔도 노름이 같으므로 무조건 기저다.
 
 # 성질
 
@@ -44,13 +46,15 @@ Schauder 기저 $(e_n)$ 에서 모든 $x$ 의 급수가 항의 순서를 어떻�
 
 Schauder 기저의 부분합 사영은 유계이고 $\sup_N\Vert P_N\Vert\lt\infty$ 다. 그래서 $e_n^\ast$ 도 유계 선형범함수다. Banach 가 증명했다[^1].
 
-증명의 요지. $\vert\vert\vert x\vert\vert\vert=\sup_N\Vert P_Nx\Vert$ 로 두면 급수가 수렴하므로 유한하고 $\Vert x\Vert\le\vert\vert\vert x\vert\vert\vert$ 다. 이 노름으로도 $X$ 가 완비임을 계수열의 Cauchy 성으로 확인한다. 항등사상이 두 완비 노름 사이의 연속 전단사이므로 [열린 사상 정리](open-mapping-theorem.md)로 역도 연속이고, $\Vert P_Nx\Vert\le\vert\vert\vert x\vert\vert\vert\le C\Vert x\Vert$ 다.
+증명은 새 노름 $\vert\vert\vert x\vert\vert\vert=\sup_N\Vert P_Nx\Vert$ 를 두는 데서 시작한다. 급수가 수렴하므로 이 값은 유한하고 $\Vert x\Vert\le\vert\vert\vert x\vert\vert\vert$ 다. 이 노름으로도 $X$ 가 완비임을 계수열의 Cauchy 성으로 확인한다. 항등사상이 두 완비 노름 사이의 연속 전단사이므로 [열린 사상 정리](open-mapping-theorem.md)로 역도 연속이고, $\Vert P_Nx\Vert\le\vert\vert\vert x\vert\vert\vert\le C\Vert x\Vert$ 다.
 
-무조건 기저에서는 같은 논법으로 상수 $K_u$ 가 있어 모든 부호열에 대해 다음이 성립한다. $K_u$ 를 **무조건 상수(unconditional constant)** 라 한다.
+무조건 기저에서는 같은 논법으로 상수 $K_u$ 가 있어 모든 부호열에 대해 다음 부등식이 성립한다.
 
 $$
-\Bigl\Vert\sum_n\varepsilon_na_ne_n\Bigr\Vert\le K_u\Bigl\Vert\sum_na_ne_n\Bigr\Vert
+\Bigl\Vert\sum\varepsilon_na_ne_n\Bigr\Vert\le K_u\Bigl\Vert\sum a_ne_n\Bigr\Vert
 $$
+
+두 합은 모든 $n$ 에 걸친다. $K_u$ 를 **무조건 상수(unconditional constant)** 라 한다.
 
 ## 분리 가능성과 기저 문제
 
@@ -62,7 +66,7 @@ Schauder 기저가 있는 공간은 분리 가능하다. 계수가 유리수인 
 
 $[0,1)$ 위의 Haar 계는 상수함수 $h_0=1$ 과, 이진 구간 $I=\lbrack k2^{-j},(k+1)2^{-j})$ 의 왼쪽 절반에서 $1$, 오른쪽 절반에서 $-1$, 밖에서 $0$ 인 함수 $h_I$ 들을 구간이 긴 것부터 늘어놓은 것이다. $1\le p\lt\infty$ 에서 Haar 계는 $L^p\lbrack 0,1)$ 의 Schauder 기저이고 기저 상수가 $1$ 이다. 앞의 $N$ 항까지의 합 $P_Nf$ 는 $[0,1)$ 을 이진 구간 몇 개로 나누고 각 조각에서 $f$ 의 평균을 취한 계단함수이기 때문이다.
 
-$f(x)=x$ 이면 $h_0$ 의 계수는 평균 $1/2$ 이고 $h_{\lbrack 0,1)}$ 의 계수는 다음과 같다.
+$f(x)=x$ 이면 $h_0$ 의 계수는 평균 $1/2$ 이고 $h_{\lbrack 0,1)}$ 의 계수는 다음 값이다.
 
 $$
 \int_0^{1/2}x\thinspace dx-\int_{1/2}^1x\thinspace dx=\frac18-\frac38=-\frac14

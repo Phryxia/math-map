@@ -2,7 +2,7 @@
 
 # 개요
 
-**분기 이론(bifurcation theory)** 은 방정식의 매개변수를 바꿀 때 해가 어느 값에서 갈라져 나오는지 다루는 이론이다. 방정식 $x^3-\lambda x=0$ 은 $\lambda\le 0$ 이면 해가 $x=0$ 하나이고 $\lambda\gt 0$ 이면 $0,\pm\sqrt\lambda$ 세 개라서, $\lambda=0$ 에서 해 둘이 새로 갈라져 나온다. 해를 $\lambda$ 의 함수로 이어 주는 음함수 정리(implicit function theorem)가 실패하는 자리를 먼저 찾고, 그 가운데 실제로 해가 갈라지는 곳을 판정한다.
+**분기 이론(bifurcation theory)** 은 방정식의 매개변수를 바꿀 때 해가 어느 값에서 갈라져 나오는지 다루는 이론이다. 방정식 $x^3-\lambda x=0$ 은 $\lambda\le 0$ 이면 해가 $x=0$ 하나이고 $\lambda\gt 0$ 이면 $0,\pm\sqrt\lambda$ 세 개라서, $\lambda=0$ 에서 해 둘이 새로 갈라져 나온다. 해를 $\lambda$ 의 함수로 이어 주는 음함수 정리(implicit function theorem)가 실패하는 곳을 먼저 찾고, 그 가운데 실제로 해가 갈라지는 곳을 판정한다.
 
 # 직관
 
@@ -45,7 +45,7 @@ $D_xF(\lambda_0,0)$ 이 가역이면 $(\lambda_0,0)$ 은 분기점이 아니다.
 
 Krasnosel'skii 정리(Krasnosel'skii's theorem)에 따르면, $\lambda_0$ 이 홀수 대수적 중복도를 가진 특성값이면 $(\lambda_0,0)$ 은 분기점이다[^1].
 
-증명의 요지는 직관 절의 계산과 같다. $\lambda$ 가 특성값이 아니면 작은 공 위에서 $I-\lambda L$ 의 Leray–Schauder 차수는 $(-1)^{\beta(\lambda)}$ 이고, $\beta(\lambda)$ 는 $0$ 과 $\lambda$ 사이에 있는 특성값의 대수적 중복도의 합이다. $N$ 이 높은 차수의 항이므로 작은 공 위에서 $F(\lambda,\cdot)$ 의 차수도 같다.
+증명은 직관 절의 계산과 같은 방식으로 한다. $\lambda$ 가 특성값이 아니면 작은 공 위에서 $I-\lambda L$ 의 Leray–Schauder 차수는 $(-1)^{\beta(\lambda)}$ 이고, $\beta(\lambda)$ 는 $0$ 과 $\lambda$ 사이에 있는 특성값의 대수적 중복도의 합이다. $N$ 이 높은 차수의 항이므로 작은 공 위에서 $F(\lambda,\cdot)$ 의 차수도 같다.
 
 $\lambda$ 가 $\lambda_0$ 을 지나면 $\beta$ 가 홀수만큼 바뀌어 차수의 부호가 바뀐다. 분기가 없다면 작은 공의 경계에 해가 없어 호모토피 불변성으로 차수가 일정해야 하므로 모순이다.
 
@@ -62,13 +62,16 @@ Krasnosel'skii 정리가 분기점 근처의 해만 말하는 데 비해, 이 �
 
 ## Crandall–Rabinowitz 정리
 
-Crandall–Rabinowitz 정리(Crandall–Rabinowitz theorem)는 다음과 같다. $F$ 가 $C^2$ 이고 $D_xF(\lambda_0,0)$ 의 핵이 $v_0$ 이 생성하는 1 차원 공간, 치역이 여차원 $1$ 이라 하자. 횡단 조건(transversality condition) $D_\lambda D_xF(\lambda_0,0)v_0\notin\mathrm{ran}\thinspace D_xF(\lambda_0,0)$ 이 성립하면, $(\lambda_0,0)$ 근방의 $0$ 이 아닌 해는 한 연속 곡선
+Crandall–Rabinowitz 정리(Crandall–Rabinowitz theorem)의 내용은 이렇다. $F$ 가 $C^2$ 이고 $D_xF(\lambda_0,0)$ 의 핵이 $v_0$ 이 생성하는 1 차원 공간, 치역이 여차원 $1$ 이라 하자. 횡단 조건(transversality condition)은 $D_\lambda D_xF(\lambda_0,0)v_0$ 이 $D_xF(\lambda_0,0)$ 의 치역에 들지 않는다는 조건이다. 이 조건이 성립하면 $(\lambda_0,0)$ 근방의 $0$ 이 아닌 해는 다음 연속 곡선 위에 있다[^3].
 
 $$
-s\mapsto(\lambda(s),\thinspace sv_0+o(s)),\qquad\lambda(0)=\lambda_0
+\begin{gathered}
+s\mapsto(\lambda(s),\thinspace sv_0+o(s))\cr
+\lambda(0)=\lambda_0
+\end{gathered}
 $$
 
-위에 있다[^3]. 차수 대신 음함수 정리를 한 번 더 써서 증명하므로, 해의 가지가 하나이고 매끄럽다는 정보까지 준다.
+차수 대신 음함수 정리를 한 번 더 써서 증명하므로, 해의 가지가 하나이고 매끄럽다는 정보까지 준다.
 
 # 활용
 
