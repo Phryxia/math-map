@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 129 / 272. 다음 문서는 130번 minres.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 139 / 272. 다음 문서는 140번 column-subset-selection.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -137,6 +137,16 @@
 | jacobi-davidson | 붙, 표시식 도입 셋, 다음을, qquad, 과의, 자리, 닿, 각주 분리 |
 | krylov-schur | 역슬래시 밑줄 셋, 다음과 같다, 다음을, 자리, 과의, 각주 분리 |
 | lobpcg | 역슬래시 밑줄, qquad, 다음과 같이, 붙, 과의 둘, 되어 있다, 각주 분리 |
+| minres | 닿, argmin 표시식을 문장으로, 표시식 도입 둘, 자리, 각주 분리 |
+| numerical-range | 인라인 분수 둘, 인라인 합, qquad, 와의, 표시식 도입 셋, 각주 분리 |
+| joint-numerical-range | 역슬래시 밑줄 여럿, text, 표시식 도입, 각주 분리 |
+| logarithmic-norm | aligned, qquad, 역슬래시 밑줄, 표시식 도입 다섯, 각주 분리 |
+| real-interpolation | 괄호 뒤 첨자, 증명의 요지 셋, 첨자 순서, 극한 달린 합, 표시식 도입 |
+| lorentz-spaces | 역슬래시 밑줄, 인라인 합 둘, 증명의 요지, 표시식 도입 |
+| real-stable-polynomials | 인라인 합 여럿, 긴 인라인 수식, 증명의 요지, 표시식 도입, 각주 분리 |
+| kadison-singer-problem | 다음과 같다, 인라인 합 셋, 극한 달린 합, 증명의 요지, 다음이, 각주 분리 |
+| saddle-point-preconditioning | 붙 둘, 닿 둘, qquad 셋, 증명의 요지, 다음과 같다, 인라인 분수 둘, 각주 분리 |
+| singular-value-decomposition | qquad 여섯, 극한 달린 합 넷, 다음과 같다 둘, 자리, 으로의, 와의, 에서의, 증명 개요, 각주 분리 |
 
 ## 남긴 문제
 
