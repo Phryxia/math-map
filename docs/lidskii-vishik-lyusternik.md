@@ -6,13 +6,16 @@
 
 # 직관
 
-다음 행렬은 고윳값이 $0$ 이고 고유벡터가 $e_1$ 하나뿐이다.
+다음 두 행렬을 본다.
 
 $$
-J=\begin{pmatrix}0&1\cr 0&0\end{pmatrix},\qquad E=\begin{pmatrix}a&b\cr c&d\end{pmatrix}
+\begin{gathered}
+J=\begin{pmatrix}0&1\cr 0&0\end{pmatrix}\cr
+E=\begin{pmatrix}a&b\cr c&d\end{pmatrix}
+\end{gathered}
 $$
 
-$J+\varepsilon E$ 의 특성다항식은 다음이다.
+$J$ 는 고윳값이 $0$ 이고 고유벡터가 $e_1$ 하나뿐이며, $E$ 는 섭동의 방향이다. $J+\varepsilon E$ 의 특성다항식은 다음 다항식이다.
 
 $$
 \lambda^2-\varepsilon(a+d)\lambda+\varepsilon^2(ad-bc)-\varepsilon c
@@ -27,7 +30,10 @@ $c=0$ 이면 특성다항식이 $(\lambda-\varepsilon a)(\lambda-\varepsilon d)$
 $\lambda$ 가 $n\times n$ 행렬 $A$ 의 고윳값이고, [Jordan 표준형](jordan-canonical-form.md) $A=PJP^{-1}$ 에서 $\lambda$ 의 Jordan 블록이 크기 $m$ 인 것 하나뿐이라 하자. 그 블록이 $J$ 의 처음 $m$ 행과 열을 차지하도록 두고 다음 두 벡터를 정한다.
 
 $$
-x=Pe_1,\qquad y^{\ast}=e_m^{\mathsf T}P^{-1}
+\begin{gathered}
+x=Pe_1\cr
+y^{\ast}=e_m^{\mathsf T}P^{-1}
+\end{gathered}
 $$
 
 $x$ 는 오른쪽 고유벡터, $y$ 는 왼쪽 고유벡터이고 $y^{\ast}x=0$ 이다($m\ge 2$). 직관 절은 $P=I$, $m=2$ 이고 $x=e_1$, $y=e_2$, $y^{\ast}Ex=c$ 다.
@@ -36,17 +42,17 @@ $x$ 는 오른쪽 고유벡터, $y$ 는 왼쪽 고유벡터이고 $y^{\ast}x=0$ 
 
 ## 첫 항 공식
 
-$E$ 가 고정된 행렬이고 $y^{\ast}Ex\ne 0$ 이면 $A+\varepsilon E$ 는 $\lambda$ 근처에 고윳값 $m$ 개를 가지고 다음이 성립한다[^1][^2].
+$E$ 가 고정된 행렬이고 $y^{\ast}Ex\ne 0$ 이면 $A+\varepsilon E$ 는 $\lambda$ 근처에 고윳값 $m$ 개를 가지고, 그 고윳값은 다음 식으로 주어진다[^1][^2].
 
 $$
-\lambda_j(\varepsilon)=\lambda+\omega^j(y^{\ast}Ex)^{1/m}\varepsilon^{1/m}+o(\varepsilon^{1/m}),\qquad j=0,\dots,m-1
+\lambda_j(\varepsilon)=\lambda+\omega^j(y^{\ast}Ex)^{1/m}\varepsilon^{1/m}+o(\varepsilon^{1/m})
 $$
 
-$\omega=e^{2\pi i/m}$ 이고 $(y^{\ast}Ex)^{1/m}$ 은 $m$ 제곱근 하나다. 갈라진 고윳값은 $\lambda$ 를 중심으로 반지름 $\vert y^{\ast}Ex\vert^{1/m}\varepsilon^{1/m}$ 인 원 위에 정 $m$ 각형으로 놓인다.
+여기서 $j=0,\dots,m-1$ 이고 $\omega=e^{2\pi i/m}$ 이며, $(y^{\ast}Ex)^{1/m}$ 은 $m$ 제곱근 하나다. 갈라진 고윳값은 $\lambda$ 를 중심으로 반지름 $\vert y^{\ast}Ex\vert^{1/m}\varepsilon^{1/m}$ 인 원 위에 정 $m$ 각형으로 놓인다.
 
-증명의 요지. $P^{-1}EP$ 로 바꾸어 $A$ 를 Jordan 블록으로 둔다. 크기 $m$ 인 블록 $J_m(\lambda)$ 에 대해 $\det(zI-J_m(\lambda)-\varepsilon F)$ 를 $z-\lambda=\mu$ 로 전개하면 $\mu^m-\varepsilon F_{m1}$ 이 남고, 나머지 항은 모두 $\varepsilon\mu^k$ ($k\ge 1$) 이거나 $\varepsilon^2$ 이상이다. $F_{m1}=y^{\ast}Ex$ 이므로 $\mu^m\approx\varepsilon y^{\ast}Ex$ 다.
+증명은 $E$ 를 $P^{-1}EP$ 로 바꾸어 $A$ 를 Jordan 블록으로 두는 데서 시작한다. 그러면 크기 $m$ 인 블록 $J_m(\lambda)$ 에 대해 $\det(zI-J_m(\lambda)-\varepsilon F)$ 를 $z-\lambda=\mu$ 로 전개하면 $\mu^m-\varepsilon F_{m1}$ 이 남고, 나머지 항은 모두 $\varepsilon\mu^k$ ($k\ge 1$) 이거나 $\varepsilon^2$ 이상이다. $F_{m1}=y^{\ast}Ex$ 이므로 $\mu^m\approx\varepsilon y^{\ast}Ex$ 다.
 
-## 고윳값 조건수와의 관계
+## 고윳값 조건수와 비교
 
 $m\ge 2$ 이면 $\vert\lambda_j(\varepsilon)-\lambda\vert/\varepsilon$ 이 $\varepsilon\to 0$ 에서 무한대로 가므로, [고윳값 조건수](eigenvalue-condition-number.md) $\kappa(\lambda)=\Vert x\Vert\Vert y\Vert/\vert y^{\ast}x\vert$ 의 분모 $y^{\ast}x=0$ 과 맞는다. 단순 고윳값에서는 같은 공식이 $m=1$ 인 경우로 1차 섭동 $\lambda+\varepsilon y^{\ast}Ex/y^{\ast}x$ 가 된다.
 

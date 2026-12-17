@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 89 / 272. 다음 문서는 90번 jordan-chevalley-decomposition.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 99 / 272. 다음 문서는 100번 mixed-finite-element-method.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -97,6 +97,16 @@
 | sherman-morrison | \_, 긴 인라인 수식, 블록 뒤 조사, 붙어도, .[^ 인용 |
 | slerp | 과의, 증명의 요지, 다음이 |
 | jordan-canonical-form | \_, qquad, 다음과 같다, 증명의 요지, 인라인 곱, 자리, 붙는, 과의, 에서의, 중복 괄호 |
+| jordan-chevalley-decomposition | \_, qquad, 다음과 같이, 다음이, 증명의 요지, 인라인 곱, .[^ 인용 |
+| lidskii-vishik-lyusternik | qquad, 다음이다, 증명의 요지, 와의 제목 |
+| krylov-approximation-of-matrix-functions | 닿아, 과의, 에서의 제목, 자리, 다음이다, .[^ 인용, 블록 뒤 문장 끊김 |
+| rational-canonical-form | \_, 인라인 직합, 블록 첨자 직합, 자리, 에서의, 과의 제목, 다음과 같이, 다음과 같다, 증명의 요지, 블록 뒤 조사, 중복 괄호 |
+| sobolev-spaces | \_, 블록 첨자 합, 자리, 에서의, 증명의 요지, 다음과 같다, 블록 뒤 조사 |
+| fractional-sobolev-spaces | \_, qquad, tfrac, 로의, 다음이다, 증명의 요지 |
+| lax-milgram | \_, tfrac, 긴 인라인 수식, 자리, 와의, 다음과 같다, 증명의 요지, .[^ 인용, 블록 뒤 조사, 강제성 범위 λ≥0 보강 |
+| finite-element-method | \_, qquad, \text, 인라인 합, 블록 첨자 합, 에서의, 자리, 닿는, 증명의 요지, .[^ 인용, 블록 뒤 조사 |
+| a-posteriori-error-estimator | \_, \quad, 인라인 frac, 블록 첨자 합, 긴 인라인 수식, 와의, 자리, 닿는다, 증명의 요지, .[^ 인용 |
+| lions-stampacchia | \_, 인라인 frac, 에서의, 와의 제목, 증명의 요지, .[^ 인용, 블록 뒤 조사 |
 
 ## 남긴 문제
 
