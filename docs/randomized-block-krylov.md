@@ -17,7 +17,7 @@ $A=\mathrm{diag}(3,1,1/2)$ 의 가장 큰 특이값은 $3$ 이고, 계수 $1$ �
 $A$ 가 $m\times n$ 실행렬, $\Omega$ 가 $n\times k$ Gauss 시험 행렬, $q\ge 0$ 이 정수이면 다음 $m\times k(q+1)$ 행렬을 **블록 Krylov 행렬(block Krylov matrix)** 이라 한다.
 
 $$
-K=\bigl\lbrack\thinspace A\Omega,\ (AA^{\mathsf T})A\Omega,\ \dots,\ (AA^{\mathsf T})^qA\Omega\thinspace\bigr\rbrack
+K=\bigl\lbrack\thinspace A\Omega,\thinspace (AA^{\mathsf T})A\Omega,\thinspace \dots,\thinspace (AA^{\mathsf T})^qA\Omega\thinspace\bigr\rbrack
 $$
 
 $K$ 의 열을 QR 분해로 정규직교화한 $Q$ 를 얻고, $Q^{\mathsf T}AA^{\mathsf T}Q$ 의 상위 $k$ 개 고유벡터를 열로 둔 $\tilde U$ 로 $Z=Q\tilde U$ 를 만든다. $ZZ^{\mathsf T}A$ 를 계수 $k$ 근사로 쓰는 방법을 무작위 블록 Krylov 방법이라 한다[^1]. 직관 절은 $k=1$, $q=1$ 이고 $K$ 의 두 열이 $(3,1,1/2)$ 와 $(27,1,1/8)$ 이다.
@@ -28,7 +28,7 @@ $K$ 의 열공간은 $p(AA^{\mathsf T})A\Omega$ 꼴의 벡터 전체다. $p$ 는
 
 ## 간격과 무관한 수렴
 
-$q=\Theta(\log n/\sqrt\varepsilon)$ 이면 확률 $0.99$ 이상으로 다음이 성립한다[^1].
+$q=\Theta(\log n/\sqrt\varepsilon)$ 이면 확률 $0.99$ 이상으로 다음 부등식이 성립한다[^1].
 
 $$
 \Vert A-ZZ^{\mathsf T}A\Vert\le(1+\varepsilon)\sigma_{k+1}
@@ -36,7 +36,7 @@ $$
 
 같은 상한을 거듭제곱 판본으로 얻으려면 $q=\Theta(\log n/\varepsilon)$ 이 든다[^1]. 두 상한 모두 $\sigma_k$ 와 $\sigma_{k+1}$ 의 차를 쓰지 않는다. 차가 작으면 상위 방향 하나하나를 맞히지는 못해도, 오차의 노름은 최적값의 $1+\varepsilon$ 배 안에 든다.
 
-증명의 요지. 구간 $\lbrack 0,(1+\varepsilon)\sigma_{k+1}\rbrack$ 에서 절댓값이 $1$ 이하이고 그 밖에서 빨리 커지는 다항식을 [Chebyshev 다항식](chebyshev-polynomials.md)으로 만들면, 차수가 $1/\sqrt\varepsilon$ 에 비례해도 $\sigma\ge(1+\varepsilon)\sigma_{k+1}$ 에서 $n$ 의 거듭제곱 배만큼 커진다. 단항식 $x^q$ 로 같은 배율을 얻으려면 차수가 $1/\varepsilon$ 에 비례해야 한다. $K$ 의 열공간에 Chebyshev 다항식으로 만든 벡터가 들어 있으므로 그 공간의 최선은 그 벡터만큼 좋다.
+증명은 구간 $\lbrack 0,(1+\varepsilon)\sigma_{k+1}\rbrack$ 에서 절댓값이 $1$ 이하이고 그 밖에서 빨리 커지는 다항식을 [Chebyshev 다항식](chebyshev-polynomials.md)으로 만드는 데서 시작한다. 그러면 차수가 $1/\sqrt\varepsilon$ 에 비례해도 $\sigma\ge(1+\varepsilon)\sigma_{k+1}$ 에서 $n$ 의 거듭제곱 배만큼 커진다. 단항식 $x^q$ 로 같은 배율을 얻으려면 차수가 $1/\varepsilon$ 에 비례해야 한다. $K$ 의 열공간에 Chebyshev 다항식으로 만든 벡터가 들어 있으므로 그 공간의 최선은 그 벡터만큼 좋다.
 
 ## 비용
 

@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 149 / 272. 다음 문서는 150번 orthogonal-procrustes.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 159 / 272. 다음 문서는 160번 fredholm-determinant.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -157,6 +157,16 @@
 | nearest-kronecker-product | 밑줄 이스케이프 다수, 정리 표지, 증명의 요지, 인라인 합 둘, 자리, 각주 분리 |
 | nonnegative-matrix-factorization | tfrac, qquad 셋, 다음을, 극한 달린 합, 밑줄 이스케이프, 블록 소개 둘, 각주 분리 |
 | polar-decomposition | 다음과 같다 둘, 증명의 요지 둘, 밑줄 이스케이프, tfrac, 와의, 인용 위치, 각주 분리 |
+| orthogonal-procrustes | 블록 소개, 긴 인라인 식을 블록으로, 밑줄 이스케이프, 증명의 요지, 인용 위치, 각주 분리 |
+| partial-isometries | 밑줄 이스케이프, 자리, 로의 셋, 블록 소개 둘, gathered |
+| principal-component-analysis | lVert, 정리 표지, 극한 달린 합 둘, 블록 소개 넷, 로의, 와의 곱, 링크 띄어쓰기 |
+| kernel-pca | lVert, 붙다, 극한 달린 합, 블록 소개, argmin, 와의 둘, 긴 인라인 합 |
+| qdwh-iteration | 밑줄 이스케이프 다수, 정리 표지, 증명의 요지, 블록 소개 넷, 정렬 기호 제거, 각주 분리 |
+| randomized-svd | 와의 곱, 되었다, 블록 소개 셋, 극한 달린 합, 증명의 요지, 각주 분리 |
+| randomized-block-krylov | 역슬래시 공백, 인용 위치, 증명의 요지 |
+| randomized-nystrom-approximation | 와의 곱 셋, 붙다, 블록 소개 넷, 증명의 요지, 와의, 극한 달린 합, 각주 분리 |
+| restricted-invertibility | 블록 소개 셋, 인용 위치, 증명의 요지 |
+| schatten-ideals | 밑줄 이스케이프 다수, 인라인 합과 분수, qquad, 증명의 요지, 붙다, 블록 소개 다섯 |
 
 ## 남긴 문제
 
