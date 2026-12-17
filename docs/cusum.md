@@ -6,14 +6,14 @@
 
 # 직관
 
-부품의 길이 오차가 바뀌기 전에는 정규분포 $N(0,1)$, 바뀐 뒤에는 $N(1,1)$ 을 따른다. 관측 $x$ 하나의 로그 가능도비는 $\log\bigl(f_1(x)/f_0(x)\bigr)=x-\tfrac12$ 이다. 여섯 개의 관측이 $0.3,\thinspace -0.8,\thinspace 0.1,\thinspace 1.4,\thinspace 0.9,\thinspace 1.7$ 로 들어왔고, 실제로는 넷째부터 바뀌었다.
+부품의 길이 오차가 바뀌기 전에는 정규분포 $N(0,1)$, 바뀐 뒤에는 $N(1,1)$ 을 따른다. 관측 $x$ 하나의 로그 가능도비는 $\log\bigl(f_1(x)/f_0(x)\bigr)=x-1/2$ 이다. 여섯 개의 관측이 $0.3,\thinspace -0.8,\thinspace 0.1,\thinspace 1.4,\thinspace 0.9,\thinspace 1.7$ 로 들어왔고, 실제로는 넷째부터 바뀌었다.
 
 [순차확률비 검정](sequential-probability-ratio-test.md)을 처음부터 돌려 로그 가능도비를 누적하면 $-0.2,\thinspace -1.5,\thinspace -1.9,\thinspace -1.0,\thinspace -0.6,\thinspace 0.6$ 이다. 문턱을 $2$ 로 두면 여섯째에도 경보가 울리지 않는다. 바뀌기 전의 세 관측이 합을 $-1.9$ 까지 끌어내려, 바뀐 뒤의 관측이 그만큼을 먼저 메워야 하기 때문이다.
 
-변화가 넷째에서 일어났다는 것을 알았다면 넷째부터 더해 $0.9,\thinspace 1.3,\thinspace 2.5$ 를 얻고 여섯째에 경보를 울린다. 변화 시각을 모르므로 가능한 시작점마다 합을 구해 가장 큰 것을 본다. 가장 큰 합은 지금까지의 합이 음수가 되는 순간 그 앞을 버리고 다시 시작한 합과 같다. 그래서 다음 규칙 하나로 계산된다.
+변화가 넷째에서 일어났다는 것을 알았다면 넷째부터 더해 $0.9,\thinspace 1.3,\thinspace 2.5$ 를 얻고 여섯째에 경보를 울린다. 변화 시각을 모르므로 가능한 시작점마다 합을 구해 가장 큰 것을 본다. 가장 큰 합은 지금까지의 합이 음수가 되는 순간 그 앞을 버리고 다시 시작한 합과 같다. 그래서 $W_0=0$ 에서 시작하는 다음 점화식 하나로 계산된다.
 
 $$
-W_n=\max\bigl(0,\thinspace W_{n-1}+x_n-\tfrac12\bigr),\qquad W_0=0
+W_n=\max\bigl(0,\thinspace W_{n-1}+x_n-1/2\bigr)
 $$
 
 여섯 관측에서 $W_n$ 은 $0,\thinspace 0,\thinspace 0,\thinspace 0.9,\thinspace 1.3,\thinspace 2.5$ 이고, 문턱 $2$ 를 여섯째에 넘는다.
@@ -28,19 +28,19 @@ $\nu=\infty$ 이면 변화가 일어나지 않는다. $P_\nu$ 와 $\mathbb E_\nu
 
 ## 누적합 통계량과 정지 규칙
 
-$\ell(x)=\log\bigl(f_1(x)/f_0(x)\bigr)$ 로 두고 다음을 **누적합 통계량(CUSUM statistic)** 이라 한다.
+$\ell(x)=\log\bigl(f_1(x)/f_0(x)\bigr)$ 로 두고, 부분합 $S_n=\ell(X_1)+\cdots+\ell(X_n)$ 과 $S_0=0$ 을 쓴다. 다음 값을 **누적합 통계량(CUSUM statistic)** 이라 한다.
 
 $$
-W_n=\max_{1\le k\le n+1}\sum_{i=k}^{n}\ell(X_i)
+W_n=\max_{0\le k\le n}\bigl(S_n-S_k\bigr)
 $$
 
-$k=n+1$ 인 빈 합은 $0$ 이다. 이 값은 점화식 $W_n=\max(0,\thinspace W_{n-1}+\ell(X_n))$ 으로 계산되고, 이 점화식은 [Lindley 방정식](lindley-equation.md)과 같은 꼴이다. 문턱 $h\gt 0$ 에 대해 다음 정지시간(stopping time)에서 경보를 울리는 절차를 **누적합 검정** 이라 한다[^1].
+$S_n-S_k$ 는 $k+1$ 번째부터 $n$ 번째까지의 로그 가능도비를 더한 값이고, $k=n$ 이면 $0$ 이다. 이 값은 점화식 $W_n=\max(0,\thinspace W_{n-1}+\ell(X_n))$ 으로 계산되고, 이 점화식은 [Lindley 방정식](lindley-equation.md)과 같은 꼴이다. 문턱 $h\gt 0$ 에 대해 다음 정지시간(stopping time)에서 경보를 울리는 절차를 **누적합 검정** 이라 한다[^1].
 
 $$
 \tau_h=\min\lbrace n\ge 1:\thinspace W_n\ge h\rbrace
 $$
 
-직관 절의 예는 $\ell(x)=x-\tfrac12$, $h=2$ 이고 $\tau_h=6$ 이다.
+직관 절의 예는 $\ell(x)=x-1/2$, $h=2$ 이고 $\tau_h=6$ 이다.
 
 ## 성능의 두 척도
 
@@ -64,23 +64,23 @@ $W_n$ 이 $0$ 에서 출발해 다시 $0$ 으로 돌아오거나 $h$ 를 넘을 
 
 정리. $\mathbb E_\infty\lbrack\tau_h\rbrack\ge e^h$ 다[^2].
 
-증명의 요지. $f_0$ 아래에서 누적 가능도비는 평균 $1$ 인 [martingale](martingales.md)이므로, 하나의 검정이 위 문턱 $h$ 에 닿을 확률은 Ville 부등식(Ville's inequality)으로 $e^{-h}$ 이하다. 검정마다 독립이므로 위 문턱에 닿기까지 시작하는 검정의 수는 평균 $e^h$ 이상이고, 검정 하나는 관측을 하나 이상 쓴다.
+증명은 $f_0$ 아래에서 누적 가능도비가 평균 $1$ 인 [martingale](martingales.md)이라는 데서 시작한다. 그러면 하나의 검정이 위 문턱 $h$ 에 이를 확률은 Ville 부등식(Ville's inequality)으로 $e^{-h}$ 이하다. 검정마다 독립이므로 위 문턱에 이르기까지 시작하는 검정의 수는 평균 $e^h$ 이상이고, 검정 하나는 관측을 하나 이상 쓴다.
 
 ## 지연과 KL divergence
 
-$h\to\infty$ 에서 다음이 성립한다.
+$h\to\infty$ 에서 다음 등식이 성립한다.
 
 $$
 \mathbb E_1\lbrack\tau_h\rbrack=\frac{h}{D(f_1\Vert f_0)}\bigl(1+o(1)\bigr)
 $$
 
-$D$ 는 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)다. $f_1$ 아래에서 $\ell(X_i)$ 의 평균이 $D(f_1\Vert f_0)$ 이므로 $W_n$ 은 관측마다 평균 그만큼 오르고, [Wald 항등식](wald-identity.md)으로 $h$ 에 닿는 평균 시각이 나온다. 직관 절의 예에서 $D=\tfrac12$ 이므로 문턱 $h$ 에 대한 평균 지연은 약 $2h$ 다. 거짓 경보 평균 간격을 $\gamma$ 로 맞추려면 $h=\log\gamma$ 면 충분하므로, 지연은 $\log\gamma$ 에 비례해 느리게 자란다.
+$D$ 는 [KL divergence](kl-divergence.md)(Kullback–Leibler divergence)다. $f_1$ 아래에서 $\ell(X_i)$ 의 평균이 $D(f_1\Vert f_0)$ 이므로 $W_n$ 은 관측마다 평균 그만큼 오르고, [Wald 항등식](wald-identity.md)으로 $h$ 에 이르는 평균 시각이 나온다. 직관 절의 예에서 $D=1/2$ 이므로 문턱 $h$ 에 대한 평균 지연은 약 $2h$ 다. 거짓 경보 평균 간격을 $\gamma$ 로 맞추려면 $h=\log\gamma$ 면 충분하므로, 지연은 $\log\gamma$ 에 비례해 느리게 자란다.
 
 ## 최적성
 
 정리. 거짓 경보 평균 간격이 $\gamma$ 이상인 모든 정지 규칙 가운데, 거짓 경보 평균 간격이 정확히 $\gamma$ 인 누적합 검정이 최악 지연 $\bar D$ 를 최소로 한다[^3].
 
-Lorden 은 $\gamma\to\infty$ 에서 누적합 검정의 최악 지연이 하한 $\log\gamma/D(f_1\Vert f_0)$ 에 다가간다는 점근 최적성을 보였고[^2], Moustakides 가 모든 $\gamma$ 에서의 최적성을 보였다[^3]. 증명은 최악 지연 문제를 [최적 정지](optimal-stopping.md) 문제로 바꾸어 푼다.
+Lorden 은 $\gamma\to\infty$ 에서 누적합 검정의 최악 지연이 하한 $\log\gamma/D(f_1\Vert f_0)$ 에 다가간다는 점근 최적성을 보였고[^2], Moustakides 가 모든 $\gamma$ 에 대해 최적임을 보였다[^3]. 증명은 최악 지연 문제를 [최적 정지](optimal-stopping.md) 문제로 바꾸어 푼다.
 
 # 활용
 

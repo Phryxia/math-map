@@ -19,24 +19,27 @@
 관측 $X_1,X_2,\dots$ 는 변화 시각 $\nu$ 가 주어지면 서로 독립이고, $\nu$ 앞에서 밀도 $f_0$, $\nu$ 부터 밀도 $f_1$ 을 따른다. 변화 시각은 다음 기하분포를 따른다.
 
 $$
-P(\nu=k)=\rho(1-\rho)^{k-1},\qquad k=1,2,\dots
+P(\nu=k)=\rho(1-\rho)^{k-1}
 $$
 
-직관 절의 예는 $f_0=N(0,1)$, $f_1=N(1,1)$, $\rho=0.1$ 이다.
+$k$ 는 $1,2,\dots$ 의 값을 취한다. 직관 절의 예는 $f_0=N(0,1)$, $f_1=N(1,1)$, $\rho=0.1$ 이다.
 
 ## 사후확률
 
-$\pi_n=P(\nu\le n\mid X_1,\dots,X_n)$ 을 변화의 **사후확률(posterior probability)** 이라 한다. $L=f_1/f_0$ 이라 하면 $\pi_0=0$ 에서 다음 점화식으로 계산된다.
+$\pi_n=P(\nu\le n\mid X_1,\dots,X_n)$ 을 변화의 **사후확률(posterior probability)** 이라 한다. $L=f_1/f_0$ 이라 하면 $\pi_0=0$ 에서 다음 두 점화식으로 계산된다.
 
 $$
-\pi_n=\frac{\tilde\pi_nL(X_n)}{\tilde\pi_nL(X_n)+1-\tilde\pi_n},\qquad \tilde\pi_n=\pi_{n-1}+(1-\pi_{n-1})\rho
+\begin{gathered}
+\tilde\pi_n=\pi_{n-1}+(1-\pi_{n-1})\rho\cr
+\pi_n=\frac{\tilde\pi_nL(X_n)}{\tilde\pi_nL(X_n)+1-\tilde\pi_n}
+\end{gathered}
 $$
 
 $\tilde\pi_n$ 은 $n$ 번째 관측을 보기 전의 확률이다. 직관 절의 두 단계가 이 두 식이다.
 
 ## Shiryaev 문제
 
-거짓 경보 하나의 비용을 $1$, 변화 뒤 늦어진 관측 하나의 비용을 $c\gt 0$ 으로 둔다. 정지시간(stopping time) $\tau$ 의 위험은 다음이다.
+거짓 경보 하나의 비용을 $1$, 변화 뒤 늦어진 관측 하나의 비용을 $c\gt 0$ 으로 둔다. 정지시간(stopping time) $\tau$ 의 위험은 다음 값이다.
 
 $$
 R(\tau)=P(\tau\lt\nu)+c\thinspace\mathbb E\bigl\lbrack(\tau-\nu)^+\bigr\rbrack
@@ -50,23 +53,23 @@ $R(\tau)$ 를 최소로 하는 $\tau$ 를 찾는 문제를 **Shiryaev 문제(Shi
 
 정리. 어떤 문턱 $A^\ast\in(0,1)$ 이 있어서 $\tau^\ast=\min\lbrace n:\pi_n\ge A^\ast\rbrace$ 가 Shiryaev 문제의 해다[^1].
 
-증명의 요지. $P(\tau\lt\nu)=\mathbb E\lbrack 1-\pi_\tau\rbrack$ 이고, $(\tau-\nu)^+$ 는 $n\lt\tau$ 가운데 $\nu\le n$ 인 $n$ 의 개수이므로 다음이 성립한다.
+증명은 위험을 사후확률로 다시 쓰는 데서 시작한다. $P(\tau\lt\nu)=\mathbb E\lbrack 1-\pi_\tau\rbrack$ 이고, $(\tau-\nu)^+$ 는 $n\lt\tau$ 가운데 $\nu\le n$ 인 $n$ 의 개수이므로 다음 등식이 성립한다.
 
 $$
-R(\tau)=\mathbb E\Bigl\lbrack 1-\pi_\tau+c\sum_{n=0}^{\tau-1}\pi_n\Bigr\rbrack
+R(\tau)=\mathbb E\Bigl\lbrack 1-\pi_\tau+c\sum\pi_n\Bigr\rbrack
 $$
 
-$(\pi_n)$ 은 Markov 과정이므로 이것은 $\pi_n$ 을 상태로 한 [최적 정지](optimal-stopping.md) 문제다. 값함수가 $\pi$ 의 오목함수이고 $\pi=1$ 에서 멈추는 것이 최적이므로, 멈추는 영역은 $\lbrack A^\ast,1\rbrack$ 꼴의 구간이다.
+합은 $n=0$ 부터 $\tau-1$ 까지 걸친다. 그러면 $(\pi_n)$ 이 Markov 과정이므로 이것은 $\pi_n$ 을 상태로 한 [최적 정지](optimal-stopping.md) 문제다. 값함수가 $\pi$ 의 오목함수이고 $\pi=1$ 에서 멈추는 것이 최적이므로, 멈추는 영역은 $\lbrack A^\ast,1\rbrack$ 꼴의 구간이다.
 
 ## Shiryaev–Roberts 통계량
 
-$\Phi_n=\pi_n/(1-\pi_n)$ 은 변화가 일어났을 오즈다. 점화식으로 $\Phi_n=L(X_n)(\Phi_{n-1}+\rho)/(1-\rho)$ 이다. $\rho\to 0$ 이면 $\Phi_n/\rho$ 는 다음 통계량으로 간다.
+$\Phi_n=\pi_n/(1-\pi_n)$ 은 변화가 일어났을 오즈다. 점화식으로 $\Phi_n=L(X_n)(\Phi_{n-1}+\rho)/(1-\rho)$ 이다. $\rho\to 0$ 이면 $\Phi_n/\rho$ 는 $R_0=0$ 에서 시작하는 다음 통계량으로 간다.
 
 $$
-R_n=\sum_{k=1}^{n}\prod_{i=k}^{n}L(X_i)=(1+R_{n-1})L(X_n),\qquad R_0=0
+R_n=(1+R_{n-1})L(X_n)
 $$
 
-이것을 **Shiryaev–Roberts 통계량(Shiryaev–Roberts statistic)** 이라 한다. 직관 절의 관측에서 $R_n$ 은 차례로 0.82, 0.50, 1.00, 4.93, 8.84, 32.67 이다.
+풀어 쓰면 $R_n$ 은 시작점 $k=1,\dots,n$ 마다 $L(X_k)$ 부터 $L(X_n)$ 까지 곱한 값을 모두 더한 값이다. 이것을 **Shiryaev–Roberts 통계량(Shiryaev–Roberts statistic)** 이라 한다. 직관 절의 관측에서 $R_n$ 은 차례로 0.82, 0.50, 1.00, 4.93, 8.84, 32.67 이다.
 
 누적합 통계량은 시작점 $k$ 마다의 곱 가운데 가장 큰 것의 로그이고, Shiryaev–Roberts 통계량은 그 곱을 모두 더한 것이다. 변화 시각에 사전분포를 두면 최댓값 대신 합이 나온다. 변화가 일어나지 않을 때 $R_n-n$ 은 [martingale](martingales.md)이고, 이로부터 문턱 $B$ 에 대한 거짓 경보 평균 간격이 $B$ 이상이다[^2].
 

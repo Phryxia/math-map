@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 218 / 279. 다음 문서는 219번 quadratic-edf-statistics.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 228 / 279. 다음 문서는 229번 kalman-bucy-filter.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -226,6 +226,16 @@
 | conformal-prediction | 붙이다, 증명의 요지, 블록 도입 둘, 와의 |
 | conformal-risk-control | 붙이다 다섯, 다음과 같다, 인라인 합과 분수, 기댓값 표기, 자리 둘, 과의 |
 | mondrian-conformal-prediction | 다음과 같다, 블록 도입 |
+| quadratic-edf-statistics | 밑줄 이스케이프, 디스플레이 합 범위, 인라인 합, 증명의 요지, 각주 위치 |
+| schoenfeld-residuals | 다음과 같다, 디스플레이 합 범위, 인라인 합과 분수, 증명의 요지, 기댓값 표기 |
+| sequential-probability-ratio-test | 한 줄 블록 일곱, qquad, text, 증명의 요지 넷, 다음을, 다음이다, 인라인 합, 곱 범위, 각주 위치 |
+| cusum | tfrac 넷, qquad, 닿다 셋, 에서의, 다음을, 증명의 요지, 다음이, 합 범위 |
+| bayesian-change-detection | qquad 셋, 증명의 요지, 다음이, 디스플레이 합과 곱 범위 |
+| group-sequential-design | 한 줄 블록 둘, 다음을, 각주 위치 셋 |
+| sign-test | 블록 도입, 디스플레이 합 범위 |
+| hill-estimator | 다음과 같다, tfrac, 디스플레이 합 범위, 에서의 둘, 증명의 요지, 각주 위치 넷 |
+| rescaled-range | 밑줄 이스케이프 넷, tfrac 여섯, 인라인 합, qquad, 디스플레이 합 범위, 기댓값 표기, 와의, 각주 위치 일곱 |
+| detrended-fluctuation-analysis | 밑줄 이스케이프 넷, 디스플레이 합 범위, tfrac 둘, 에서의, 과의, 다음과 같이, 되었다 둘, 각주 위치 일곱 |
 
 ## 남긴 문제
 

@@ -26,13 +26,13 @@ Cox 비례위험 모형 문서의 자료를 쓴다. 새 치료 쪽은 3, 7 개�
 
 ## Schoenfeld 잔차
 
-Cox 비례위험 모형 문서의 기호를 쓴다. 사망 시각 $t_j$ 에 사망한 사람을 $i_j$, $t_j$ 직전의 위험집합을 $R_j$, 공변량을 $x_i\in\mathbb R^p$ 로 쓴다. 위험집합의 가중 평균은 다음과 같다.
+Cox 비례위험 모형 문서의 기호를 쓴다. 사망 시각 $t_j$ 에 사망한 사람을 $i_j$, $t_j$ 직전의 위험집합을 $R_j$, 공변량을 $x_i\in\mathbb R^p$ 로 쓴다. 위험집합에서 $e^{\beta^{\mathsf T}x_i}$ 로 가중한 공변량의 평균은 다음 벡터다.
 
 $$
-\bar x_j(\beta)=\frac{\sum_{i\in R_j}x_ie^{\beta^{\mathsf T}x_i}}{\sum_{i\in R_j}e^{\beta^{\mathsf T}x_i}}
+\bar x_j(\beta)=\frac{\sum x_ie^{\beta^{\mathsf T}x_i}}{\sum e^{\beta^{\mathsf T}x_i}}
 $$
 
-시각 $t_j$ 의 **Schoenfeld 잔차** 는 다음 벡터다[^1].
+두 합은 $i\in R_j$ 에 걸친다. 시각 $t_j$ 의 **Schoenfeld 잔차** 는 다음 벡터다[^1].
 
 $$
 r_j=x_{i_j}-\bar x_j(\hat\beta)
@@ -58,21 +58,21 @@ $$
 
 ## 합이 영
 
-Cox 비례위험 모형 문서의 점수 $U(\beta)$ 는 $\sum_j(x_{i_j}-\bar x_j(\beta))$ 다. $\hat\beta$ 에서 $U(\hat\beta)=0$ 이므로 Schoenfeld 잔차의 합은 $0$ 이다.
+Cox 비례위험 모형 문서의 점수 $U(\beta)$ 는 사망 시각마다 $x_{i_j}-\bar x_j(\beta)$ 를 더한 값이다. $\hat\beta$ 에서 $U(\hat\beta)=0$ 이므로 Schoenfeld 잔차의 합은 $0$ 이다.
 
 ## 평균이 영
 
-모형이 맞고 $\beta$ 가 참값이면, 시각 $t_j$ 직전까지의 기록과 그 시각에 한 명이 사망한다는 사실을 조건으로 둘 때 사망자가 $i$ 일 확률은 $e^{\beta^{\mathsf T}x_i}/\sum_{k\in R_j}e^{\beta^{\mathsf T}x_k}$ 다. 그러므로 $x_{i_j}$ 의 조건부 기댓값은 $\bar x_j(\beta)$ 이고, $x_{i_j}-\bar x_j(\beta)$ 의 조건부 평균은 $0$, 조건부 공분산은 $V_j(\beta)$ 다.
+모형이 맞고 $\beta$ 가 참값이면, 시각 $t_j$ 직전까지의 기록과 그 시각에 한 명이 사망한다는 사실을 조건으로 둘 때 사망자가 $i$ 일 확률은 $e^{\beta^{\mathsf T}x_i}$ 를 위험집합 $R_j$ 의 모든 $k$ 에 걸친 $e^{\beta^{\mathsf T}x_k}$ 의 합으로 나눈 값이다. 그러므로 $x_{i_j}$ 의 조건부 기댓값은 $\bar x_j(\beta)$ 이고, $x_{i_j}-\bar x_j(\beta)$ 의 조건부 평균은 $0$, 조건부 공분산은 $V_j(\beta)$ 다.
 
 ## 시간에 따라 변하는 계수
 
-정리. 참 모형의 계수가 시각에 따라 $\beta(t)$ 로 변하면 다음이 근사적으로 성립한다[^2].
+정리. 참 모형의 계수가 시각에 따라 $\beta(t)$ 로 변하면 다음 근사가 성립한다[^2].
 
 $$
-E\big\lbrack r_j^{\ast}\big\rbrack\approx\beta(t_j)
+\mathbb E\big\lbrack r_j^{\ast}\big\rbrack\approx\beta(t_j)
 $$
 
-증명의 요지. 시각 $t_j$ 의 조건부 기댓값 $\bar x_j(\beta(t_j))$ 를 $\hat\beta$ 근처에서 1 차 Taylor 전개하면 $\bar x_j(\hat\beta)+V_j(\hat\beta)(\beta(t_j)-\hat\beta)$ 다. 이를 $r_j$ 의 정의에 넣고 $V_j^{-1}$ 을 곱하면 된다.
+증명은 시각 $t_j$ 의 조건부 기댓값 $\bar x_j(\beta(t_j))$ 를 $\hat\beta$ 근처에서 1 차 Taylor 전개하는 데서 시작한다. 전개한 값은 $\bar x_j(\hat\beta)+V_j(\hat\beta)(\beta(t_j)-\hat\beta)$ 다. 그러면 이를 $r_j$ 의 정의에 넣고 $V_j^{-1}$ 을 곱하면 된다.
 
 그래서 $r_j^{\ast}$ 의 $k$ 번째 성분을 $t_j$ 에 대해 그린 점들을 매끄럽게 이으면 $\beta_k(t)$ 의 모양이 나온다. 비례위험 가정이 맞으면 이 곡선은 수평선이다.
 

@@ -18,9 +18,11 @@
 
 ## 군축차 검정
 
-**군축차 검정(group sequential test)** 은 다음 절차다. 누적 표본 크기 $n_1\lt n_2\lt\dots\lt n_K$ 의 각 시점에서 검정통계량 $Z_k$ 를 계산하고 경계 $c_1,\dots,c_K$ 를 정한다. $\lvert Z_k\rvert\ge c_k$ 인 첫 $k$ 에서 귀무가설을 기각하고 멈추며, $K$ 번째까지 넘지 않으면 기각하지 않는다. 경계는 전체 1 종 오류율이 목표값과 같도록 잡는다.
+**군축차 검정(group sequential test)** 은 다음 절차다. 누적 표본 크기 $n_1\lt n_2\lt\dots\lt n_K$ 의 각 시점에서 검정통계량 $Z_k$ 를 계산하고 경계 $c_1,\dots,c_K$ 를 정한다. $\lvert Z_k\rvert\ge c_k$ 인 첫 $k$ 에서 귀무가설을 기각하고 멈추며, $K$ 번째까지 넘지 않으면 기각하지 않는다. 경계는 전체 1 종 오류율이 목표값과 같도록 다음 등식에 맞추어 잡는다.
 
-$$P_0\lbrace \exists k:\thinspace\lvert Z_k\rvert\ge c_k\rbrace=\alpha$$
+$$
+P_0\lbrace \exists k:\thinspace\lvert Z_k\rvert\ge c_k\rbrace=\alpha
+$$
 
 $t_k=n_k/n_K$ 를 **정보 비율(information fraction)** 이라 한다. 귀무가설 아래에서 $Z_k$ 들의 결합분포는 $j\le k$ 에 대해 $\mathrm{Cov}(Z_j,Z_k)=\sqrt{t_j/t_k}$ 인 다변량 [정규분포](normal-distribution.md)로 근사된다.
 
@@ -28,18 +30,20 @@ $t_k=n_k/n_K$ 를 **정보 비율(information fraction)** 이라 한다. 귀무�
 
 ## 알파 소비 함수
 
-$\alpha^\ast:\lbrack 0,1\rbrack\to\lbrack 0,\alpha\rbrack$ 가 증가하고 $\alpha^\ast(0)=0$, $\alpha^\ast(1)=\alpha$ 이면 **알파 소비 함수(alpha spending function)** 라 한다. 시점 $t_k$ 의 경계 $c_k$ 는 다음을 만족하도록 차례로 정한다.
+$\alpha^\ast:\lbrack 0,1\rbrack\to\lbrack 0,\alpha\rbrack$ 가 증가하고 $\alpha^\ast(0)=0$, $\alpha^\ast(1)=\alpha$ 이면 **알파 소비 함수(alpha spending function)** 라 한다. 시점 $t_k$ 의 경계 $c_k$ 는 다음 등식을 만족하도록 차례로 정한다.
 
-$$P_0\lbrace \exists j\le k:\thinspace\lvert Z_j\rvert\ge c_j\rbrace=\alpha^\ast(t_k)$$
+$$
+P_0\lbrace \exists j\le k:\thinspace\lvert Z_j\rvert\ge c_j\rbrace=\alpha^\ast(t_k)
+$$
 
-$c_1,\dots,c_{k-1}$ 이 정해진 뒤 $c_k$ 를 푸는 재귀이므로, 분석 횟수와 시점을 미리 정하지 않아도 된다.[^3]
+$c_1,\dots,c_{k-1}$ 이 정해진 뒤 $c_k$ 를 푸는 재귀이므로, 분석 횟수와 시점을 미리 정하지 않아도 된다[^3].
 
 $\alpha=0.05$ 에서 $\alpha^\ast(t)=\alpha t$ 를 쓰면 첫 분석 $t_1=0.2$ 에서 쓸 오류율이 $0.01$ 이므로 $P_0(\lvert Z_1\rvert\ge c_1)=0.01$ 에서 $c_1=2.576$ 이다. 둘째 경계 $c_2$ 는 첫 분석에서 멈추지 않은 경로까지 합한 누적 기각확률이 $0.02$ 가 되도록 정한다.
 
 ## 두 경계족
 
-- Pocock 경계(Pocock boundary)는 모든 $k$ 에서 $c_k$ 가 같은 경계다.[^1] $\alpha=0.05$, $K=5$ 에서 $c_k=2.413$ 이고, 이 값은 분석마다 $p\lt 0.0158$ 을 요구하는 것과 같다.
-- O'Brien–Fleming 경계(O'Brien–Fleming boundary)는 $c_k=c/\sqrt{t_k}$ 꼴의 경계다.[^2] $\alpha=0.05$, $K=5$ 에서 $c=2.040$ 이고 경계는 차례로 $4.562$, $3.226$, $2.634$, $2.281$, $2.040$ 이다. 마지막 문턱이 고정 표본 검정의 $1.96$ 에 가깝다.
+- Pocock 경계(Pocock boundary)는 모든 $k$ 에서 $c_k$ 가 같은 경계다[^1]. $\alpha=0.05$, $K=5$ 에서 $c_k=2.413$ 이고, 이 값은 분석마다 $p\lt 0.0158$ 을 요구하는 것과 같다.
+- O'Brien–Fleming 경계(O'Brien–Fleming boundary)는 $c_k=c/\sqrt{t_k}$ 꼴의 경계다[^2]. $\alpha=0.05$, $K=5$ 에서 $c=2.040$ 이고 경계는 차례로 $4.562$, $3.226$, $2.634$, $2.281$, $2.040$ 이다. 마지막 문턱이 고정 표본 검정의 $1.96$ 에 가깝다.
 
 # 성질
 
