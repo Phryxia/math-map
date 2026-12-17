@@ -14,10 +14,13 @@ $2t^2-1$ 은 Chebyshev 다항식 $T_2$ 이고 $7=T_2(2)$ 다. 걸음 수 $k$ 에
 
 # 정의
 
-$A$ 를 고윳값이 $\lbrack a,b\rbrack$ ($0\lt a\lt b$) 에 있는 대칭 양정부호 행렬이라 하자. Chebyshev 반복의 $k$ 번째 근사해 $x_k$ 는 오차가 다음 다항식으로 정해지는 벡터다[^1].
+$A$ 를 고윳값이 $\lbrack a,b\rbrack$ ($0\lt a\lt b$) 에 있는 대칭 양정부호 행렬이라 하자. Chebyshev 반복의 $k$ 번째 근사해 $x_k$ 는 오차가 다음 두 식으로 정해지는 벡터다[^1].
 
 $$
-e_k=p_k(A)e_0,\qquad p_k(\lambda)=\frac{T_k\bigl((b+a-2\lambda)/(b-a)\bigr)}{T_k\bigl((b+a)/(b-a)\bigr)}
+\begin{gathered}
+e_k=p_k(A)e_0\cr
+p_k(\lambda)=\frac{T_k\bigl((b+a-2\lambda)/(b-a)\bigr)}{T_k\bigl((b+a)/(b-a)\bigr)}
+\end{gathered}
 $$
 
 직관 절은 $a=1$, $b=3$, $k=2$ 이고 $p_2(\lambda)=T_2(2-\lambda)/T_2(2)$ 다.
@@ -25,7 +28,7 @@ $$
 $T_{k+1}(t)=2tT_k(t)-T_{k-1}(t)$ 로부터 $x_k$ 는 세 항 점화식으로 계산된다. $\theta=(b+a)/2$, $\delta=(b-a)/2$, $\sigma=\theta/\delta$ 로 둔다.
 
 ```javascript
-// 고윳값이 [a, b] 에 있는 대칭 양정부호 A. matvec(v) 가 A 와 벡터의 곱을 준다
+// 고윳값이 [a, b] 에 있는 대칭 양정부호 A. matvec(v) 가 A 를 벡터 v 에 곱한 결과를 준다
 function chebyshev(matvec, b, x0, a, bb, steps) {
   const theta = (bb + a) / 2, delta = (bb - a) / 2, sigma = theta / delta;
   let x = x0, r = sub(b, matvec(x0));
@@ -52,13 +55,13 @@ $p(0)=1$ 인 차수 $k$ 이하의 다항식 가운데 $\max_{a\le\lambda\le b}\v
 
 ## 수렴률
 
-$\kappa=b/a$ 라 하면 다음 부등식이 있다.
+$\kappa=b/a$ 라 하면 다음 부등식이 성립한다.
 
 $$
 T_k\left(\frac{\kappa+1}{\kappa-1}\right)\ge\frac12\left(\frac{\sqrt\kappa+1}{\sqrt\kappa-1}\right)^k
 $$
 
-그러므로 다음이 성립한다[^1].
+그러므로 다음 부등식이 성립한다[^1].
 
 $$
 \Vert e_k\Vert\le\frac{1}{T_k\bigl((b+a)/(b-a)\bigr)}\Vert e_0\Vert\le 2\Bigl(\frac{\sqrt\kappa-1}{\sqrt\kappa+1}\Bigr)^k\Vert e_0\Vert
@@ -66,7 +69,7 @@ $$
 
 직관 절은 $\kappa=3$ 이고 걸음당 배율이 점근적으로 $(\sqrt3-1)/(\sqrt3+1)\approx 0.268$ 이다. 보폭을 고정한 반복의 최적 배율 $(\kappa-1)/(\kappa+1)=1/2$ 보다 작다.
 
-## 공액기울기법과의 비교
+## 공액기울기법과 비교
 
 [공액기울기법](conjugate-gradient.md)은 $A$ 노름에서 같은 상한을 $a$, $b$ 없이 얻고, 고윳값이 몰려 있으면 더 빨리 수렴한다. 대신 걸음마다 내적 두 번이 든다. Chebyshev 반복은 내적이 없어서, 벡터가 여러 처리기에 나뉜 병렬 계산에서 전체 합을 모으는 통신을 하지 않는다.
 
@@ -81,7 +84,9 @@ $$
 - 고윳값 계산의 거르기. 원하지 않는 고윳값의 구간에서 작은 Chebyshev 다항식을 부분공간 반복의 각 걸음에 곱해, 원하는 고윳값 방향의 성분을 상대적으로 키운다.
 
 [^1]: Y. Saad, *Iterative Methods for Sparse Linear Systems*, 2nd ed., SIAM (2003), 12.3 절.
+
 [^2]: T. A. Manteuffel, "The Tchebychev iteration for nonsymmetric linear systems", *Numerische Mathematik* 28 (1977), 307–327.
+
 [^3]: M. Adams, M. Brezina, J. Hu, R. Tuminaro, "Parallel multigrid smoothing: polynomial versus Gauss–Seidel", *Journal of Computational Physics* 188 (2003), 593–610.
 
 # 연관 문서

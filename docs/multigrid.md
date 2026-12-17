@@ -8,7 +8,13 @@
 
 구간 $\lbrack 0,1\rbrack$ 을 간격 $h=1/8$ 로 나눈 안쪽 일곱 점에서 $-u''=f$ 를 차분으로 바꾼 계 $Ax=b$ 를 반복법으로 푼다. 반복은 각 점의 값을, 자기 값과 이웃 두 점 평균의 평균으로 고친다. 근사의 오차 $e$ 는 $f=0$ 일 때의 같은 반복을 따르고, 양 끝 바깥의 값은 $0$ 이다.
 
-오차가 들쭉날쭉한 $e=(1,-1,1,-1,1,-1,1)$ 이면 안쪽 점마다 이웃 평균이 자기 값의 반대 부호여서, 한 번의 반복 뒤 오차가 $(1/4,0,0,0,0,0,1/4)$ 이 된다. 오차가 완만한 $e_j=\sin(j\pi/8)$, 곧 약 $(0.38,\thinspace 0.71,\thinspace 0.92,\thinspace 1,\thinspace 0.92,\thinspace 0.71,\thinspace 0.38)$ 이면 이웃 평균이 자기 값과 거의 같다. 한 번의 반복은 오차에 $(1+\cos(\pi/8))/2\approx 0.96$ 을 곱할 뿐이다. 정사각 격자의 [Poisson 방정식](poisson-equation.md)에서도 같은 일이 나서, 가장 완만한 오차는 한 번에 $1-O(h^2)$ 배로만 줄어든다.
+오차가 들쭉날쭉한 $e=(1,-1,1,-1,1,-1,1)$ 이면 안쪽 점마다 이웃 평균이 자기 값의 반대 부호여서, 한 번의 반복 뒤 오차가 $(1/4,0,0,0,0,0,1/4)$ 이 된다. 오차가 완만한 $e_j=\sin(j\pi/8)$ 이면 이웃 평균이 자기 값과 거의 같다. 이 오차는 대략 다음 벡터다.
+
+$$
+(0.38,\thinspace 0.71,\thinspace 0.92,\thinspace 1,\thinspace 0.92,\thinspace 0.71,\thinspace 0.38)
+$$
+
+한 번의 반복은 오차에 $(1+\cos(\pi/8))/2\approx 0.96$ 을 곱할 뿐이다. 정사각 격자의 [Poisson 방정식](poisson-equation.md)에서도 같은 일이 나서, 가장 완만한 오차는 한 번에 $1-O(h^2)$ 배로만 줄어든다.
 
 완만한 오차를 짝수 번째 점 셋, 곧 간격 $1/4$ 의 격자에서 보면 $(0.71,\thinspace 1,\thinspace 0.71)$ 이다. 이 격자에서는 같은 반복이 오차에 $(1+\cos(\pi/4))/2\approx 0.85$ 를 곱하고, 한 단계 더 성긴 간격 $1/2$ 의 격자에는 점이 하나뿐이어서 그 방정식은 바로 풀린다. 격자를 성기게 할수록 같은 오차가 더 들쭉날쭉해지고 미지수는 절반으로 준다. 2차원 격자에서는 미지수가 4분의 1로 준다.
 
@@ -16,23 +22,23 @@
 
 ## 완화
 
-계 $Ax=b$ 의 현재 근사 $x$ 에 간단한 반복을 $\nu$ 번 적용하는 것을 **완화(relaxation)** 라 한다. $D$ 가 $A$ 의 대각부분일 때
+계 $Ax=b$ 의 현재 근사 $x$ 에 간단한 반복을 $\nu$ 번 적용하는 것을 **완화(relaxation)** 라 한다. $D$ 가 $A$ 의 대각부분일 때 다음 반복을 **감쇠 Jacobi 반복(damped Jacobi iteration)** 이라 한다.
 
 $$
 x\mapsto x+\omega D^{-1}(b-Ax)
 $$
 
-를 **감쇠 Jacobi 반복(damped Jacobi iteration)** 이라 한다. 직관 절의 반복은 $\omega=1/2$ 인 감쇠 Jacobi 반복이다. 완화가 오차에 곱하는 행렬을 $S$ 라 쓰면 오차는 $e\mapsto S^{\nu}e$ 로 바뀐다. 감쇠 Jacobi 반복이면 $S=I-\omega D^{-1}A$ 다.
+직관 절의 반복은 $\omega=1/2$ 인 감쇠 Jacobi 반복이다. 완화가 오차에 곱하는 행렬을 $S$ 라 쓰면 오차는 $e\mapsto S^{\nu}e$ 로 바뀐다. 감쇠 Jacobi 반복이면 $S=I-\omega D^{-1}A$ 다.
 
 ## 격자 사이의 옮김
 
-촘촘한 격자의 벡터를 성긴 격자로 보내는 [선형사상](linear-maps.md) $R$ 을 **제한(restriction)**, 반대 방향의 $P$ 를 **보간(prolongation)** 이라 한다. 성긴 격자의 계수행렬 $A_c$ 를 다음과 같이 정한 것을 **Galerkin 곱(Galerkin product)** 이라 한다.
+촘촘한 격자의 벡터를 성긴 격자로 보내는 [선형사상](linear-maps.md) $R$ 을 **제한(restriction)**, 반대 방향의 $P$ 를 **보간(prolongation)** 이라 한다. 성긴 격자의 계수행렬 $A_c$ 를 다음 식으로 정한 것을 **Galerkin 곱(Galerkin product)** 이라 한다.
 
 $$
 A_c=RAP
 $$
 
-직관 절의 일곱 점에서 간격 $1/4$ 의 세 점으로 갈 때, 보간 $P$ 는 성긴 점의 값을 그 자리에 놓고 사이의 점에 양옆 값의 평균을 놓는다. 제한 $R$ 은 성긴 점 $2i$ 에 다음 값을 놓는다.
+직관 절의 일곱 점에서 간격 $1/4$ 의 세 점으로 갈 때, 보간 $P$ 는 성긴 점의 값을 같은 위치에 놓고 사이의 점에 양옆 값의 평균을 놓는다. 제한 $R$ 은 성긴 점 $2i$ 에 다음 값을 놓는다.
 
 $$
 \frac{e_{2i-1}+2e_{2i}+e_{2i+1}}{4}
@@ -77,21 +83,24 @@ $$
 
 ## 수렴
 
-다음 두 조건을 각각 완화 성질(smoothing property)과 근사 성질(approximation property)이라 한다.[^1]
+다음 두 조건을 각각 완화 성질(smoothing property)과 근사 성질(approximation property)이라 한다[^1].
 
 $$
-\Vert AS^{\nu}\Vert\le\eta(\nu)h^{-2},\qquad \Vert A^{-1}-PA_c^{-1}R\Vert\le Ch^{2}
+\begin{gathered}
+\Vert AS^{\nu}\Vert\le\eta(\nu)h^{-2}\cr
+\Vert A^{-1}-PA_c^{-1}R\Vert\le Ch^{2}
+\end{gathered}
 $$
 
-**정리(Hackbusch).** 두 조건이 성립하고 $\eta(\nu)\to 0$ 이면, 충분히 큰 $\nu$ 에서 두 단계 방법(two-grid method)의 오차 감소 인자가 $C\eta(\nu)\lt 1$ 로 묶이고 이 값은 $h$ 에 의존하지 않는다.
+Hackbusch 의 정리에 따르면 두 조건이 성립하고 $\eta(\nu)\to 0$ 이면, 충분히 큰 $\nu$ 에서 두 단계 방법(two-grid method)의 오차 감소 인자가 $C\eta(\nu)\lt 1$ 로 묶이고 이 값은 $h$ 에 의존하지 않는다.
 
-증명의 요지는 두 노름을 곱하는 것이다. 두 단계 반복의 오차 연산자는 $(A^{-1}-PA_c^{-1}R)AS^{\nu}$ 이고, 앞 인자를 근사 성질로 뒤 인자를 완화 성질로 묶으면 $h^{2}\cdot h^{-2}=1$ 이 되어 $h$ 가 사라진다. V 사이클은 성긴 단계를 정확히 풀지 않고 재귀로 근사하므로 여기에 한 단계 더 귀납이 필요하다. ∎
+증명은 두 노름을 곱하는 데서 시작한다. 두 단계 반복의 오차 연산자는 $(A^{-1}-PA_c^{-1}R)AS^{\nu}$ 이고, 앞 인자를 근사 성질로 뒤 인자를 완화 성질로 묶으면 $h^{2}\cdot h^{-2}=1$ 이 되어 $h$ 가 사라진다. V 사이클은 성긴 단계를 정확히 풀지 않고 재귀로 근사하므로 여기에 한 단계 더 귀납이 필요하다.
 
 수렴률이 $h$ 와 무관하다는 것이 이 방법의 성질이다. [공액기울기법](conjugate-gradient.md)의 반복 횟수는 조건수의 제곱근에 비례해 $h^{-1}$ 규모로 늘어난다.
 
 ## 대수적 다중격자
 
-격자가 명시적으로 없으면 [행렬](matrices.md) 성분만으로 단계를 만든다. $\vert a_{ij}\vert$ 가 같은 행의 다른 성분에 비해 크면 변수 $i$ 와 $j$ 가 강하게 결합되었다고 보고, 강한 결합 관계에서 극대독립집합(maximal independent set)에 가까운 것을 골라 성긴 변수 집합으로 삼는다. 보간은 성긴 변수의 값으로 촘촘한 변수를 표현하되 계수를 행의 성분에서 읽는다.[^2]
+격자가 명시적으로 없으면 [행렬](matrices.md) 성분만으로 단계를 만든다. $\vert a_{ij}\vert$ 가 같은 행의 다른 성분에 비해 크면 변수 $i$ 와 $j$ 가 강하게 결합됐다고 보고, 강한 결합 관계에서 극대독립집합(maximal independent set)에 가까운 것을 골라 성긴 변수 집합으로 삼는다. 보간은 성긴 변수의 값으로 촘촘한 변수를 표현하되 계수를 행의 성분에서 읽는다[^2].
 
 # 활용
 
@@ -100,6 +109,7 @@ $$
 - [그래프 Laplacian](graph-laplacian.md). [대수적 다중격자](algebraic-multigrid.md)를 [그래프](graphs.md)의 Laplacian 계에 적용하면 성긴 단계가 정점을 뭉친 그래프가 된다.
 
 [^1]: Wolfgang Hackbusch, *Multi-Grid Methods and Applications*, Springer Series in Computational Mathematics 4 (1985), 6–7장. 완화 성질과 근사 성질에서 두 단계 수렴을 얻고 V 사이클로 확장하는 논증이 이 장에 있다.
+
 [^2]: John W. Ruge, Klaus Stüben, *Algebraic multigrid*, in Multigrid Methods, SIAM Frontiers in Applied Mathematics 3 (1987), 73–130.
 
 # 연관 문서

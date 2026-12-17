@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 159 / 272. 다음 문서는 160번 fredholm-determinant.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 169 / 272. 다음 문서는 170번 domain-decomposition.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -167,6 +167,16 @@
 | randomized-nystrom-approximation | 와의 곱 셋, 붙다, 블록 소개 넷, 증명의 요지, 와의, 극한 달린 합, 각주 분리 |
 | restricted-invertibility | 블록 소개 셋, 인용 위치, 증명의 요지 |
 | schatten-ideals | 밑줄 이스케이프 다수, 인라인 합과 분수, qquad, 증명의 요지, 붙다, 블록 소개 다섯 |
+| fredholm-determinant | 인라인 곱과 합, 극한 붙은 합과 곱, lVert, 블록 소개 여섯, 와의, 붙다, 인용 위치 |
+| lidskii-theorem | 극한 붙은 합, 증명의 요지, 에서의, 정리 표지, 인용 위치, 각주 간격 |
+| nuclear-operators | 인라인 합, 정의 두 조건 묶기, 정리 표지, 블록 소개 넷, 각주 간격 |
+| absolutely-summing-operators | 인라인 합, 극한 붙은 합, 정리 표지 셋, 증명의 요지, 각주 간격 |
+| jkmr-eigenvalue-theorem | tfrac, 극한 붙은 합, 인용 위치 다수, 블록 소개 |
+| single-pass-low-rank-approximation | qquad 넷, 블록 소개 여섯, 와의 곱, 극한 붙은 합, 증명의 요지 |
+| stationary-iterative-methods | 블록 묶기 넷, 인라인 분수, 증명의 요지, 블록 소개, 각주 간격 |
+| chebyshev-iteration | 블록 묶기, 블록 소개 둘, 와의 비교 제목, 각주 간격 |
+| multigrid | 긴 인라인 벡터, 블록 소개 셋, 정리 표지, 증명의 요지, 되었다, 인용 위치 |
+| algebraic-multigrid | 극한 붙은 합, 괄호 뒤 밑줄, 블록 소개 다섯, 정리 표지, 되었다, 인용 위치 |
 
 ## 남긴 문제
 
