@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 9 / 272. 다음 문서는 10번 alternating-projections.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 19 / 272. 다음 문서는 20번 krein-milman.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -17,6 +17,16 @@
 | inner-product-spaces | qquad, quad, tfrac, 로의, 다음이, 다음과 같다, 각주 위치, 인라인 합, 디스플레이 합 범위 |
 | cauchy-schwarz | 이스케이프 밑줄, 자리, 에서의, 다음이, 긴 인라인 식, 인라인 합 |
 | hilbert-spaces | 이스케이프 밑줄, qquad, quad, tfrac, 로의, 에서의, 다음을, 증명의 요지, 각주 위치, 블록 뒤 조사, 디스플레이 합 범위 |
+| alternating-projections | 쉼표 앞 공백, 증명의 요지, 로의 사영, 에서의 제목, 인라인 분수 |
+| dykstra-algorithm | aligned, 긴 인라인 식, 에서의, 로의, 과의 제목 |
+| halperin-theorem | 이스케이프 밑줄, 블록 뒤 조사, 각주 위치, 인라인 합, 디스플레이 곱 범위, 인라인 분수, 로의 |
+| hutchinson-trace-estimator | 와의, 블록 뒤 조사, 이스케이프 밑줄, 디스플레이 합 범위, 도입 없는 블록, 다음이, text, 긴 인라인 식, E 기호 |
+| kaczmarz-method | 닿고, 로의, 이스케이프 밑줄, 인라인 합, 에서의 제목, 증명의 요지, 괄호 뒤 밑줄, 인라인 분수, 과의 제목 |
+| linear-maps | 에서의, qquad, quad, 다음과 같다, 다음이, 디스플레이 합 범위, 각주 위치 |
+| dual-space | 한 줄 블록, 이스케이프 밑줄, 에서의, 인라인 합, tfrac, 다음이, 과의 제목, 자리, 렌더 깨짐 |
+| hahn-banach-theorem | 이스케이프 밑줄, qquad, 다음이, 증명의 요지, 각주 위치, 와의 제목, 준위 |
+| bishop-phelps-theorem | 닿지, 인라인 합, 이스케이프 밑줄, 에서의, 증명의 요지 제목, 와의 제목, 로의 제목 |
+| holomorphic-functional-calculus | 자리, 인라인 합, dfrac, 와의 제목, 증명의 요지, 도입 없는 블록, 각주 위치, 로의 |
 
 ## 남긴 문제
 

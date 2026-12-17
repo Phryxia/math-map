@@ -2,25 +2,25 @@
 
 # 개요
 
-**정칙 함수 계산(holomorphic functional calculus)** 은 복소수에서 정의된 [정칙함수](holomorphic-functions.md) $f$ 에 행렬이나 작용소 $a$ 를 넣어 $f(a)$ 를 정의하는 방법이다. 행렬 $A$ 의 로그를 거듭제곱급수 $\log(1+x)=x-x^2/2+\cdots$ 로 정의하려 하면, $A-I$ 의 고윳값이 $1$ 보다 크기만 해도 급수가 발산한다. 정칙 함수 계산은 급수 대신 Cauchy 적분 공식의 $1/(\lambda-z)$ 자리에 $(\lambda-a)^{-1}$ 을 넣어, $f$ 가 $a$ 의 고윳값 근처에서 정칙이기만 하면 $f(a)$ 를 정의한다.
+**정칙 함수 계산(holomorphic functional calculus)** 은 복소수에서 정의된 [정칙함수](holomorphic-functions.md) $f$ 에 행렬이나 작용소 $a$ 를 넣어 $f(a)$ 를 정의하는 방법이다. 행렬 $A$ 의 로그를 거듭제곱급수 $\log(1+x)=x-x^2/2+\cdots$ 로 정의하려 하면, $A-I$ 의 고윳값이 $1$ 보다 크기만 해도 급수가 발산한다. 정칙 함수 계산은 급수 대신 Cauchy 적분 공식의 $1/(\lambda-z)$ 대신 $(\lambda-a)^{-1}$ 을 넣어, $f$ 가 $a$ 의 고윳값 근처에서 정칙이기만 하면 $f(a)$ 를 정의한다.
 
 # 직관
 
-행렬 $A=\mathrm{diag}(1,3)$ 의 로그를 구한다. 급수 $\sum_{n\ge 1}(-1)^{n+1}(A-I)^n/n$ 은 대각성분이 $0$ 과 $2$ 이므로 둘째 성분에서 발산한다. 그런데 대각행렬이면 $\mathrm{diag}(\log 1,\log 3)$ 을 로그로 쓰면 되고, 이것은 지수함수를 씌우면 $A$ 로 돌아온다. 대각화되지 않는 행렬에서는 이 방법도 쓸 수 없다.
+행렬 $A=\mathrm{diag}(1,3)$ 의 로그를 구한다. $(-1)^{n+1}(A-I)^n/n$ 을 $n\ge 1$ 에 걸쳐 더한 급수는 대각성분이 $0$ 과 $2$ 이므로 둘째 성분에서 발산한다. 그런데 대각행렬이면 $\mathrm{diag}(\log 1,\log 3)$ 을 로그로 쓰면 되고, 이것은 지수함수를 씌우면 $A$ 로 돌아온다. 대각화되지 않는 행렬에서는 이 방법도 쓸 수 없다.
 
-수 $z$ 에서 Cauchy 적분 공식(Cauchy integral formula)은 $z$ 를 둘러싸는 곡선 $\Gamma$ 위에서 다음을 준다.
+수 $z$ 에서 Cauchy 적분 공식(Cauchy integral formula)은 $z$ 를 둘러싸는 곡선 $\Gamma$ 위에서 다음 식을 준다.
 
 $$
 f(z)=\frac{1}{2\pi i}\oint_\Gamma\frac{f(\lambda)}{\lambda-z}\thinspace d\lambda
 $$
 
-첫 행이 $(1,1)$, 둘째 행이 $(0,1)$ 이어서 대각화되지 않는 행렬 $A$ 에서 $z$ 를 $A$ 로 바꾼다. $(\lambda I-A)^{-1}$ 은 다음과 같다.
+첫 행이 $(1,1)$, 둘째 행이 $(0,1)$ 이어서 대각화되지 않는 행렬 $A$ 에서 $z$ 를 $A$ 로 바꾼다. $(\lambda I-A)^{-1}$ 은 다음 행렬이다.
 
 $$
-(\lambda I-A)^{-1}=\begin{pmatrix}\dfrac{1}{\lambda-1}&\dfrac{1}{(\lambda-1)^2}\cr 0&\dfrac{1}{\lambda-1}\end{pmatrix}
+(\lambda I-A)^{-1}=\begin{pmatrix}\frac{1}{\lambda-1}&\frac{1}{(\lambda-1)^2}\cr 0&\frac{1}{\lambda-1}\end{pmatrix}
 $$
 
-성분마다 Cauchy 적분 공식과 도함수 공식을 쓰면 다음이 나온다.
+성분마다 Cauchy 적분 공식과 도함수 공식을 쓰면 다음 식이 나온다.
 
 $$
 f(A)=\frac{1}{2\pi i}\oint_\Gamma f(\lambda)(\lambda I-A)^{-1}\thinspace d\lambda=\begin{pmatrix}f(1)&f^\prime(1)\cr 0&f(1)\end{pmatrix}
@@ -40,17 +40,23 @@ $\lambda\mapsto(\lambda 1-a)^{-1}$ 은 $\sigma(a)$ 밖에서 연속이므로 적
 
 # 성질
 
-## 다항식과 급수와의 일치
+## 다항식, 급수와 일치함
 
-$f$ 가 다항식이면 위 적분은 $a$ 를 대입해 계산한 $f(a)$ 와 같다. $f(z)=\sum_nc_nz^n$ 의 수렴반지름이 스펙트럼 반지름보다 크면 $f(a)=\sum_nc_na^n$ 이다.
+$f$ 가 다항식이면 위 적분은 $a$ 를 대입해 계산한 $f(a)$ 와 같다. $f$ 가 $c_nz^n$ 들의 합인 거듭제곱급수이고 그 수렴반지름이 스펙트럼 반지름보다 크면, $f(a)$ 는 $c_na^n$ 들의 합이다.
 
-증명의 요지. $\vert\lambda\vert$ 가 큰 원 위에서 $(\lambda 1-a)^{-1}=\sum_na^n\lambda^{-n-1}$ 이고, 항별로 적분하면 $\oint\lambda^{k-n-1}d\lambda$ 가 $n=k$ 에서만 $2\pi i$ 다.
+증명은 $\vert\lambda\vert$ 가 큰 원 위에서 다음 전개를 쓰는 데서 시작한다.
+
+$$
+(\lambda 1-a)^{-1}=\sum a^n\lambda^{-n-1}
+$$
+
+합은 $n=0$ 부터 걸친다. 그러면 항별로 적분할 때 $\lambda^{k-n-1}$ 의 적분은 $n=k$ 에서만 $2\pi i$ 이고 나머지는 $0$ 이다.
 
 ## 대수 준동형
 
 $U$ 위의 정칙함수 전체 $\mathcal O(U)$ 에서 $\mathcal A$ 로 가는 사상 $f\mapsto f(a)$ 는 곱을 보존하는 대수 준동형이다. 곧 $(fg)(a)=f(a)g(a)$ 이고 $1\mapsto 1$, $z\mapsto a$ 다. $f_n$ 이 $U$ 의 콤팩트 부분집합에서 균등수렴하면 $f_n(a)$ 가 $f(a)$ 로 노름수렴한다.
 
-곱의 보존은 분해작용소 항등식(resolvent identity)에서 나온다.
+곱의 보존은 다음 분해작용소 항등식(resolvent identity)에서 나온다.
 
 $$
 (\lambda 1-a)^{-1}-(\mu 1-a)^{-1}=(\mu-\lambda)(\lambda 1-a)^{-1}(\mu 1-a)^{-1}
@@ -60,19 +66,21 @@ $$
 
 ## 스펙트럼 사상 정리
 
+$f(a)$ 의 스펙트럼은 다음 등식으로 $a$ 의 스펙트럼에서 정해진다.
+
 $$
 \sigma(f(a))=f(\sigma(a))
 $$
 
-이것이 스펙트럼 사상 정리(spectral mapping theorem)다.[^1] 직관 절에서 $\sigma(\log A)=\lbrace\log 1\rbrace=\lbrace 0\rbrace$ 이고, $\log A$ 는 멱영이므로 스펙트럼이 $\lbrace 0\rbrace$ 이다.
+이것이 스펙트럼 사상 정리(spectral mapping theorem)다[^1]. 직관 절에서 $\sigma(\log A)=\lbrace\log 1\rbrace=\lbrace 0\rbrace$ 이고, $\log A$ 는 멱영이므로 스펙트럼이 $\lbrace 0\rbrace$ 이다.
 
-증명의 요지. $\mu=f(\lambda_0)$ 이고 $\lambda_0\in\sigma(a)$ 이면 $f(z)-\mu=(z-\lambda_0)g(z)$ 인 정칙함수 $g$ 가 있어 $f(a)-\mu=(a-\lambda_0)g(a)$ 이고, 이것이 역원을 가지면 $a-\lambda_0$ 도 역원을 가지게 되어 모순이다. 반대로 $\mu\notin f(\sigma(a))$ 이면 $1/(f-\mu)$ 가 $\sigma(a)$ 근처에서 정칙이고, 그것을 넣은 원소가 $f(a)-\mu$ 의 역원이다.
+증명은 두 방향으로 나뉜다. $\mu=f(\lambda_0)$ 이고 $\lambda_0\in\sigma(a)$ 이면 $f(z)-\mu=(z-\lambda_0)g(z)$ 인 정칙함수 $g$ 가 있어 $f(a)-\mu=(a-\lambda_0)g(a)$ 이고, 이것이 역원을 가지면 $a-\lambda_0$ 도 역원을 가지게 되어 모순이다. 반대로 $\mu\notin f(\sigma(a))$ 이면 $1/(f-\mu)$ 가 $\sigma(a)$ 근처에서 정칙이고, 그것을 넣은 원소가 $f(a)-\mu$ 의 역원이다.
 
 ## Riesz 사영
 
 $\sigma(a)$ 가 서로 떨어진 두 닫힌 집합 $\sigma_1,\sigma_2$ 의 합집합이면, $\sigma_1$ 근처에서 $1$ 이고 $\sigma_2$ 근처에서 $0$ 인 정칙함수 $e$ 를 넣은 $P=e(a)$ 를 **Riesz 사영(Riesz projection)** 이라 한다. $e^2=e$ 이므로 $P^2=P$ 이고, $P$ 는 $a$ 와 교환한다.
 
-$a$ 가 $n\times n$ 행렬이면 $P$ 는 $\sigma_1$ 에 속한 고윳값들의 일반화 고유공간으로의 사영이고, 그 핵은 $\sigma_2$ 쪽 일반화 고유공간이다. $\mathrm{diag}(1,3)$ 에서 $\sigma_1=\lbrace 1\rbrace$ 로 두면 $P=\mathrm{diag}(1,0)$ 이다.
+$a$ 가 $n\times n$ 행렬이면 $P$ 는 $\sigma_1$ 에 속한 고윳값들의 일반화 고유공간 위로 내리는 사영이고, 그 핵은 $\sigma_2$ 쪽 일반화 고유공간이다. $\mathrm{diag}(1,3)$ 에서 $\sigma_1=\lbrace 1\rbrace$ 로 두면 $P=\mathrm{diag}(1,0)$ 이다.
 
 # 활용
 

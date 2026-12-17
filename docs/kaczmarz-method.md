@@ -8,51 +8,61 @@
 
 두 식 $x=1$ 과 $x+y=2$ 의 해는 $(1,1)$ 이다. 평면에서 두 식은 각각 직선이고, 해는 두 직선의 교점이다. $(0,0)$ 에서 시작해 첫 직선 $x=1$ 의 가장 가까운 점으로 옮기면 $(1,0)$ 이다.
 
-$(1,0)$ 은 둘째 식에서 $x+y=1$ 이라 $1$ 이 모자란다. 직선 $x+y=2$ 에 수직인 방향 $(1,1)$ 로 옮겨야 가장 가까운 점에 닿고, 모자란 양 $1$ 을 $(1,1)$ 의 길이의 제곱 $2$ 로 나눈 만큼 옮기면 $(1.5,\thinspace 0.5)$ 다. 다시 첫 식으로 옮기면 $(1,\thinspace 0.5)$ , 둘째 식으로 $(1.25,\thinspace 0.75)$ 다.
+$(1,0)$ 은 둘째 식에서 $x+y=1$ 이라 $1$ 이 모자란다. 직선 $x+y=2$ 에 수직인 방향 $(1,1)$ 로 옮겨야 가장 가까운 점에 이르고, 모자란 양 $1$ 을 $(1,1)$ 의 길이의 제곱 $2$ 로 나눈 만큼 옮기면 $(1.5,\thinspace 0.5)$ 다. 다시 첫 식으로 옮기면 $(1,\thinspace 0.5)$, 둘째 식으로 $(1.25,\thinspace 0.75)$ 다.
 
-첫 식 위의 점이 $(1,0)$ , $(1,\thinspace 0.5)$ , $(1,\thinspace 0.75),\dots$ 로 해까지의 거리가 한 바퀴마다 절반이 된다. 두 직선이 $45^\circ$ 로 만나므로 [교대 사영](alternating-projections.md)의 비율 $\cos^245^\circ=1/2$ 이 그대로 나타난다. 식이 여럿이면 직선 대신 초평면으로 차례로 옮기고, 이 반복을 Kaczmarz 방법이라 부른다.
+첫 식 위의 점이 $(1,0)$, $(1,\thinspace 0.5)$, $(1,\thinspace 0.75),\dots$ 로 해까지의 거리가 한 바퀴마다 절반이 된다. 두 직선이 $45^\circ$ 로 만나므로 [교대 사영](alternating-projections.md)의 비율 $\cos^245^\circ=1/2$ 이 그대로 나타난다. 식이 여럿이면 직선 대신 초평면으로 차례로 옮기고, 이 반복을 Kaczmarz 방법이라 부른다.
 
 # 정의
 
-$A\in\mathbb R^{m\times n}$ 의 행을 $a_1^\top,\dots,a_m^\top$ 이라 하고 $Ax=b$ 를 푼다. 식 $i$ 의 해집합은 초평면 $H_i=\lbrace x:\langle a_i,x\rangle=b_i\rbrace$ 이고, 그 위로의 사영은 다음이다.
+$A\in\mathbb R^{m\times n}$ 의 행을 $a_1^\top,\dots,a_m^\top$ 이라 하고 $Ax=b$ 를 푼다. 식 $i$ 의 해집합은 초평면 $H_i=\lbrace x:\langle a_i,x\rangle=b_i\rbrace$ 이고, 그 위로 내리는 사영은 다음 식이다.
 
 $$
 P_ix=x+\frac{b_i-\langle a_i,x\rangle}{\Vert a_i\Vert^2}\thinspace a_i
 $$
 
-**Kaczmarz 방법** 은 $x_{k+1}=P_{i_k}x_k$ 를 되풀이하는 반복이다. 순환 판본은 $i_k=(k\bmod m)+1$ 로 행을 차례로 쓴다. **무작위 Kaczmarz 방법(randomized Kaczmarz method)** 은 매 걸음 $i_k=i$ 를 확률 $\Vert a_i\Vert^2/\Vert A\Vert\_F^2$ 로 독립적으로 고른다.
+**Kaczmarz 방법** 은 $x_{k+1}=P_{i_k}x_k$ 를 되풀이하는 반복이다. 순환 판본은 $i_k=(k\bmod m)+1$ 로 행을 차례로 쓴다. **무작위 Kaczmarz 방법(randomized Kaczmarz method)** 은 매 걸음 $i_k=i$ 를 확률 $\Vert a_i\Vert^2/\Vert A\Vert_F^2$ 로 독립적으로 고른다.
 
-$\Vert A\Vert\_F^2=\sum_i\Vert a_i\Vert^2$ 는 성분 제곱의 합이다. 직관 절은 $a_1=(1,0)$ , $b_1=1$ , $a_2=(1,1)$ , $b_2=2$ 의 순환 판본이다.
+$\Vert A\Vert_F^2$ 는 성분 제곱의 합이고, 행 노름 제곱 $\Vert a_i\Vert^2$ 들의 합과 같다. 직관 절은 $a_1=(1,0)$, $b_1=1$, $a_2=(1,1)$, $b_2=2$ 의 순환 판본이다.
 
 # 성질
 
-## 일관된 계에서의 수렴
+## 일관된 계에서 수렴
 
 정리. $Ax=b$ 에 해가 있으면 순환 Kaczmarz 방법은 해집합 위에서 $x_0$ 에 가장 가까운 점으로 수렴한다[^1].
 
-해집합과 각 $H_i$ 가 아핀 부분공간이므로, 해 하나를 원점으로 옮기면 부분공간들로의 정사영을 차례로 곱하는 반복이다. 교대 사영 문서의 von Neumann 정리를 부분공간 $m$ 개로 넓힌 [Halperin 정리](halperin-theorem.md)가 이 극한을 준다.
+해집합과 각 $H_i$ 가 아핀 부분공간이므로, 해 하나를 원점으로 옮기면 부분공간들 위로 내리는 정사영을 차례로 곱하는 반복이다. 교대 사영 문서의 von Neumann 정리를 부분공간 $m$ 개로 넓힌 [Halperin 정리](halperin-theorem.md)가 이 극한을 준다.
 
 ## 무작위 판본의 수렴률
 
-정리. $A$ 의 열이 일차독립이고 $Ax^\star=b$ 이면 무작위 Kaczmarz 방법은 다음을 만족한다[^2].
+정리. $A$ 의 열이 일차독립이고 $Ax^\star=b$ 이면 무작위 Kaczmarz 방법은 다음 부등식을 만족한다[^2].
 
 $$
-E\Vert x_k-x^\star\Vert^2\le\Bigl(1-\frac{\sigma_{\min}(A)^2}{\Vert A\Vert\_F^2}\Bigr)^k\Vert x_0-x^\star\Vert^2
+\mathbb E\Vert x_k-x^\star\Vert^2\le\Bigl(1-\frac{\sigma_{\min}(A)^2}{\Vert A\Vert_F^2}\Bigr)^k\Vert x_0-x^\star\Vert^2
 $$
 
 $\sigma_{\min}(A)$ 는 $A$ 의 가장 작은 [특이값](singular-value-decomposition.md)이다.
 
-증명의 요지. $e_k=x_k-x^\star$ 로 두면 $x^\star\in H_i$ 이므로 $e_{k+1}$ 은 $e_k$ 를 $a_i$ 에 수직인 부분공간으로 정사영한 것이고, $\Vert e_{k+1}\Vert^2=\Vert e_k\Vert^2-\langle a_i,e_k\rangle^2/\Vert a_i\Vert^2$ 다. $i$ 에 대한 기댓값을 취하면 뺄 양의 평균이 $\Vert Ae_k\Vert^2/\Vert A\Vert\_F^2$ 이고, 이것은 $\sigma_{\min}(A)^2\Vert e_k\Vert^2/\Vert A\Vert\_F^2$ 이상이다.
+증명은 $e_k=x_k-x^\star$ 로 두는 데서 시작한다. $x^\star\in H_i$ 이므로 $e_{k+1}$ 은 $e_k$ 를 $a_i$ 에 수직인 부분공간으로 정사영한 것이고, 다음 등식이 성립한다.
+
+$$
+\Vert e_{k+1}\Vert^2=\Vert e_k\Vert^2-\frac{\langle a_i,e_k\rangle^2}{\Vert a_i\Vert^2}
+$$
+
+그러면 $i$ 에 대한 기댓값을 취했을 때 뺄 양의 평균은 다음 값이고, 이것은 $\sigma_{\min}(A)^2\Vert e_k\Vert^2$ 를 $\Vert A\Vert_F^2$ 로 나눈 값 이상이다.
+
+$$
+\frac{\Vert Ae_k\Vert^2}{\Vert A\Vert_F^2}
+$$
 
 비율은 행의 순서와 무관하다. 순환 판본은 행의 순서가 나쁘면 이웃한 초평면이 거의 평행해 느려질 수 있는데, 무작위로 고르면 이 의존이 사라진다.
 
 ## 해가 없는 계
 
-$Ax=b$ 에 해가 없으면 반복은 한 점으로 수렴하지 않는다. 무작위 판본은 최소제곱해 $x_{\mathrm{LS}}$ 주위에서 반지름이 잔차 $\max_i\vert(Ax\_{\mathrm{LS}}-b)\_i\vert/\Vert a_i\Vert$ 에 비례하는 영역까지 같은 비율로 다가간 뒤 그 안에서 머문다[^3].
+$Ax=b$ 에 해가 없으면 반복은 한 점으로 수렴하지 않는다. 최소제곱해 $x_{\mathrm{LS}}$ 의 잔차를 $r=Ax_{\mathrm{LS}}-b$ 라 하자. 무작위 판본은 $x_{\mathrm{LS}}$ 주위에서, 반지름이 $\vert r_i\vert/\Vert a_i\Vert$ 들의 최댓값에 비례하는 영역까지 같은 비율로 다가간 뒤 그 안에서 머문다[^3].
 
-## 확률적 경사하강법과의 관계
+## 확률적 경사하강법과 맺는 관계
 
-$f(x)=\frac12\sum_i(\langle a_i,x\rangle-b_i)^2$ 에서 항 $i$ 의 기울기는 $(\langle a_i,x\rangle-b_i)a_i$ 다. 항 하나를 골라 보폭 $1/\Vert a_i\Vert^2$ 로 [확률적 경사하강법](stochastic-gradient-descent.md)의 걸음을 밟으면 $P_ix$ 와 같다. 그래서 Kaczmarz 방법은 보폭을 행의 크기에 맞춘 확률적 경사하강법이다.
+$f(x)$ 를 $(\langle a_i,x\rangle-b_i)^2/2$ 들의 합이라 하면 항 $i$ 의 기울기는 $(\langle a_i,x\rangle-b_i)a_i$ 다. 항 하나를 골라 보폭 $1/\Vert a_i\Vert^2$ 로 [확률적 경사하강법](stochastic-gradient-descent.md)의 걸음을 밟으면 $P_ix$ 와 같다. 그래서 Kaczmarz 방법은 보폭을 행의 크기에 맞춘 확률적 경사하강법이다.
 
 # 활용
 
