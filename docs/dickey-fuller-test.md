@@ -6,13 +6,17 @@
 
 # 직관
 
-환율 $x_t$ 를 $T=100$ 일 동안 기록했다. 오늘의 변화 $\Delta x_t=x_t-x_{t-1}$ 을 어제 값 $x_{t-1}$ 에 상수항 없이 회귀했더니 다음이 나왔다고 하자.
+환율 $x_t$ 를 $T=100$ 일 동안 기록했다. 오늘의 변화 $\Delta x_t=x_t-x_{t-1}$ 을 어제 값 $x_{t-1}$ 에 상수항 없이 회귀했더니 다음 세 값이 나왔다고 하자.
 
 $$
-\sum_{t}x_{t-1}^2=2500,\qquad \sum_{t}x_{t-1}\Delta x_t=-100,\qquad \hat\sigma=1
+\begin{gathered}
+\sum x_{t-1}^2=2500\cr
+\sum x_{t-1}\Delta x_t=-100\cr
+\hat\sigma=1
+\end{gathered}
 $$
 
-기울기는 $\hat\gamma=-100/2500=-0.04$ 이고 표준오차는 $\hat\sigma/\sqrt{2500}=0.02$ 이다. $t$ 통계량은 $-0.04/0.02=-2.0$ 이다. 기울기가 음수이면 어제 높았던 값이 오늘 내려온다는 뜻이고, 무작위 걷기이면 기울기가 $0$ 이다.
+두 합은 자료의 모든 $t$ 에 걸친다. 기울기는 $\hat\gamma=-100/2500=-0.04$ 이고 표준오차는 $\hat\sigma/\sqrt{2500}=0.02$ 이다. $t$ 통계량은 $-0.04/0.02=-2.0$ 이다. 기울기가 음수이면 어제 높았던 값이 오늘 내려온다는 뜻이고, 무작위 걷기이면 기울기가 $0$ 이다.
 
 정규분포 표로 보면 한쪽 5% 기각값이 $-1.645$ 이므로 $-2.0$ 은 무작위 걷기를 기각한다. 그런데 계열이 실제로 무작위 걷기이면 $\hat\gamma$ 는 $0$ 근처에 고르게 퍼지지 않는다. 무작위 걷기 $x_t$ 를 [Brown 운동](brownian-motion.md) $W$ 로 근사하면 $\hat\gamma$ 의 부호는 $W(1)^2-1$ 의 부호와 같고, $W(1)$ 이 표준정규분포를 따르므로 $\hat\gamma\lt 0$ 일 확률은 약 $0.68$ 이다.
 
@@ -25,11 +29,11 @@ $$
 $\gamma=\rho-1$ 이라 할 때 다음 세 회귀식 가운데 하나를 최소제곱으로 맞춘다.
 
 $$
-\begin{aligned}
-\Delta x_t&=\gamma x_{t-1}+\varepsilon_t\cr
-\Delta x_t&=\mu+\gamma x_{t-1}+\varepsilon_t\cr
-\Delta x_t&=\mu+\delta t+\gamma x_{t-1}+\varepsilon_t
-\end{aligned}
+\begin{gathered}
+\Delta x_t=\gamma x_{t-1}+\varepsilon_t\cr
+\Delta x_t=\mu+\gamma x_{t-1}+\varepsilon_t\cr
+\Delta x_t=\mu+\delta t+\gamma x_{t-1}+\varepsilon_t
+\end{gathered}
 $$
 
 귀무가설은 단위근(unit root) $\gamma=0$, 곧 $x_t$ 가 [ARIMA 모형](arima-models.md)(autoregressive integrated moving average)의 무작위 걷기라는 것이고, 대립가설은 $\gamma\lt 0$ 이다. 첫 식은 평균이 $0$ 인 정상 계열을, 둘째 식은 평균이 $0$ 이 아닌 정상 계열을, 셋째 식은 추세 주변의 정상 계열을 대립가설로 둔다. 직관 절의 계산은 첫 식이다.
@@ -40,26 +44,28 @@ $\hat\gamma$ 를 최소제곱 표준오차로 나눈 $\tau=\hat\gamma/\mathrm{se
 
 ## 증강 Dickey–Fuller 검정
 
-$\varepsilon_t$ 가 서로 상관되어 있으면 차분의 시차항을 더한 회귀식을 쓴다.
+$\varepsilon_t$ 가 서로 상관되어 있으면 차분의 시차항을 더한 다음 회귀식을 쓴다.
 
 $$
-\Delta x_t=\mu+\gamma x_{t-1}+\sum_{i=1}^{p}\phi_i\Delta x_{t-i}+\varepsilon_t
+\Delta x_t=\mu+\gamma x_{t-1}+\sum\phi_i\Delta x_{t-i}+\varepsilon_t
 $$
 
-이 회귀의 $\gamma$ 에 대한 $\tau$ 통계량으로 하는 검정을 **증강 Dickey–Fuller 검정(augmented Dickey–Fuller test, ADF test)** 이라 한다. 시차항이 오차의 상관을 흡수해 $\varepsilon_t$ 를 백색잡음에 가깝게 만든다.
+합은 $i=1$ 부터 $p$ 까지 걸친다. 이 회귀의 $\gamma$ 에 대한 $\tau$ 통계량으로 하는 검정을 **증강 Dickey–Fuller 검정(augmented Dickey–Fuller test, ADF test)** 이라 한다. 시차항이 오차의 상관을 흡수해 $\varepsilon_t$ 를 백색잡음에 가깝게 만든다.
 
 # 성질
 
 ## 극한분포
 
-D. A. Dickey 와 W. A. Fuller 는 귀무가설 아래 두 통계량의 극한이 Brown 운동의 범함수임을 보였다[^1]. 상수항이 없는 회귀에서는 다음이다.
+D. A. Dickey 와 W. A. Fuller 는 귀무가설 아래 두 통계량의 극한이 Brown 운동의 범함수임을 보였다[^1]. 상수항이 없는 회귀에서는 다음 두 수렴이 성립한다.
 
 $$
-T\hat\gamma\to\frac{W(1)^2-1}{2\int_0^1 W(s)^2\thinspace ds},\qquad
+\begin{gathered}
+T\hat\gamma\to\frac{W(1)^2-1}{2\int_0^1 W(s)^2\thinspace ds}\cr
 \tau\to\frac{W(1)^2-1}{2\bigl(\int_0^1 W(s)^2\thinspace ds\bigr)^{1/2}}
+\end{gathered}
 $$
 
-$\sum x_{t-1}^2$ 이 $T$ 가 아니라 $T^2$ 의 크기로 자라므로 $\hat\gamma$ 는 $\sqrt T$ 가 아니라 $T$ 의 속도로 $0$ 에 다가간다. 상수항이나 추세를 넣으면 $W$ 를 그 항에 회귀한 잔차 과정으로 바꾼 범함수가 나온다.
+$x_{t-1}^2$ 들의 합이 $T$ 가 아니라 $T^2$ 의 크기로 자라므로 $\hat\gamma$ 는 $\sqrt T$ 가 아니라 $T$ 의 속도로 $0$ 에 다가간다. 상수항이나 추세를 넣으면 $W$ 를 그 항에 회귀한 잔차 과정으로 바꾼 범함수가 나온다.
 
 ## 기각값
 

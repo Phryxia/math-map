@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 258 / 279. 다음 문서는 259번 arfima-models.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 268 / 279. 다음 문서는 269번 spectral-estimation.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -266,6 +266,16 @@
 | levinson-durbin-algorithm | 이스케이프 밑줄, 괄호 뒤 밑줄 표기, 인라인 분수, 디스플레이 합 범위, 인라인 합 |
 | autoregressive-models | 이스케이프 밑줄, qquad, 디스플레이 합 범위, 인라인 합, 다음과 같다, 각주 위치 |
 | arma-models | 이스케이프 밑줄, qquad, 디스플레이 합 범위, 인라인 합, 다음과 같이, 각주 위치 |
+| arfima-models | 이스케이프 밑줄, qquad, 다음과 같다, 인라인 분수, 인라인 합, 자리, 각주 위치 |
+| arima-models | 이스케이프 밑줄, 붙다, 과의, qquad, 긴 인라인 식, 각주 위치 |
+| arma-state-space | 이스케이프 밑줄, qquad, 와의, 다음과 같다, 디스플레이 합 범위, 인라인 합, 각주 위치 |
+| dickey-fuller-test | aligned, qquad, 디스플레이 합 범위, 다음이, 인라인 합 |
+| garch-models | 이스케이프 밑줄, aligned, 다음과 같다, 증명의 요지, 자리, 과의, 디스플레이 합 범위, 기댓값 표기, 각주 위치 |
+| egarch-models | 이스케이프 밑줄, 과의, 긴 인라인 식, 기댓값 표기, 각주 위치 |
+| geweke-porter-hudak-estimator | 이스케이프 밑줄, qquad, 다음과 같다, 붙다, 과의, 디스플레이 합 범위, 인라인 합, 인라인 분수, 각주 위치 |
+| kpss-test | qquad, 다음과 같다, 다음이, 디스플레이 합 범위, 인라인 합, 자리 |
+| lattice-filter | 이스케이프 밑줄, 괄호 뒤 밑줄 표기, tfrac, 인라인 분수, qquad, 와의, 디스플레이 합 범위, 인라인 합 |
+| lms-algorithm | 자리, 인라인 분수, 긴 인라인 식, qquad, 디스플레이 도입, 다음과 같다 |
 
 ## 남긴 문제
 

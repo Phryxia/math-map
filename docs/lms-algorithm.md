@@ -2,21 +2,21 @@
 
 # 개요
 
-**LMS 알고리즘(least mean squares algorithm)** 은 측정값이 하나 들어올 때마다 필터의 가중치를 조금씩 고쳐 가는 방법이다. 전화기의 스피커 소리가 방 벽에 부딪혀 마이크로 되돌아오면 상대방은 자기 목소리를 메아리로 듣는데, 되돌아오는 경로가 방마다 달라 미리 계산해 둔 필터로는 메아리를 지울 수 없다. LMS 알고리즘은 메아리를 지운 뒤 남은 소리를 보고 가중치를 그 자리에서 고쳐, 경로를 모르는 채로 [Wiener 필터](wiener-filter.md)의 가중치에 다가간다.
+**LMS 알고리즘(least mean squares algorithm)** 은 측정값이 하나 들어올 때마다 필터의 가중치를 조금씩 고쳐 가는 방법이다. 전화기의 스피커 소리가 방 벽에 부딪혀 마이크로 되돌아오면 상대방은 자기 목소리를 메아리로 듣는데, 되돌아오는 경로가 방마다 달라 미리 계산해 둔 필터로는 메아리를 지울 수 없다. LMS 알고리즘은 메아리를 지운 뒤 남은 소리를 보고 가중치를 바로바로 고쳐, 경로를 모르는 채로 [Wiener 필터](wiener-filter.md)의 가중치에 다가간다.
 
 # 직관
 
-입력 $x\lbrack n\rbrack$ 은 평균 $0$, 분산 $1$ 이고 시점끼리 무상관이다. 목표는 $d\lbrack n\rbrack=\frac12x\lbrack n\rbrack+w\lbrack n\rbrack$ 이고, $w\lbrack n\rbrack$ 는 $x$ 와 무상관인 분산 $\frac14$ 의 잡음이다. 가중치 하나 $h$ 로 $d\lbrack n\rbrack$ 를 $hx\lbrack n\rbrack$ 로 추정하면 Wiener 필터의 가중치는 $h^\ast=\mathbb E\lbrack d\lbrack n\rbrack x\lbrack n\rbrack\rbrack/\mathbb E\lbrack x\lbrack n\rbrack^2\rbrack=\frac12$ 이다. 그러나 계수 $\frac12$ 를 모르면 이 기댓값을 계산할 수 없다.
+입력 $x\lbrack n\rbrack$ 은 평균 $0$, 분산 $1$ 이고 시점끼리 무상관이다. 목표는 $d\lbrack n\rbrack=x\lbrack n\rbrack/2+w\lbrack n\rbrack$ 이고, $w\lbrack n\rbrack$ 는 $x$ 와 무상관인 분산 $1/4$ 의 잡음이다. 가중치 하나 $h$ 로 $d\lbrack n\rbrack$ 를 $hx\lbrack n\rbrack$ 로 추정하면, Wiener 필터의 가중치 $h^\ast$ 는 $\mathbb E\lbrack d\lbrack n\rbrack x\lbrack n\rbrack\rbrack$ 를 $\mathbb E\lbrack x\lbrack n\rbrack^2\rbrack$ 로 나눈 $1/2$ 이다. 그러나 계수 $1/2$ 를 모르면 이 기댓값을 계산할 수 없다.
 
-오차의 제곱 평균 $J(h)=\mathbb E\lbrack(d\lbrack n\rbrack-hx\lbrack n\rbrack)^2\rbrack$ 의 기울기는 $-2\thinspace\mathbb E\lbrack e\lbrack n\rbrack x\lbrack n\rbrack\rbrack$ 이고, $e\lbrack n\rbrack=d\lbrack n\rbrack-hx\lbrack n\rbrack$ 는 지금의 추정 오차다. 기댓값을 모르니 이번 시점의 값 $e\lbrack n\rbrack x\lbrack n\rbrack$ 하나로 대신하고, [확률적 경사하강법](stochastic-gradient-descent.md)처럼 보폭 $\mu$ 만큼 내려간다.
+오차의 제곱 평균 $J(h)=\mathbb E\lbrack(d\lbrack n\rbrack-hx\lbrack n\rbrack)^2\rbrack$ 의 기울기는 $-2\thinspace\mathbb E\lbrack e\lbrack n\rbrack x\lbrack n\rbrack\rbrack$ 이고, $e\lbrack n\rbrack=d\lbrack n\rbrack-hx\lbrack n\rbrack$ 는 지금의 추정 오차다. 기댓값을 모르니 이번 시점의 값 $e\lbrack n\rbrack x\lbrack n\rbrack$ 하나로 대신하고, [확률적 경사하강법](stochastic-gradient-descent.md)처럼 보폭 $\mu$ 만큼 내려간다. 곧 가중치를 다음 식으로 고친다.
 
 $$
 h_{n+1}=h_n+\mu\thinspace e\lbrack n\rbrack\thinspace x\lbrack n\rbrack
 $$
 
-$h_n$ 이 주어졌을 때 $\mathbb E\lbrack e\lbrack n\rbrack x\lbrack n\rbrack\rbrack=\frac12-h_n$ 이므로 평균으로는 $h_{n+1}-\frac12=(1-\mu)(h_n-\frac12)$ 다. $\mu=0.1$, $h_0=0$ 이면 $\mathbb E h_n=\frac12(1-0.9^n)$ 이고 $20$ 걸음 뒤 약 $0.44$ 다. 한 번의 갱신은 곱셈 두 번이고 기댓값을 한 번도 계산하지 않는다.
+$h_n$ 이 주어졌을 때 $\mathbb E\lbrack e\lbrack n\rbrack x\lbrack n\rbrack\rbrack=1/2-h_n$ 이므로 평균으로는 $h_{n+1}-1/2=(1-\mu)(h_n-1/2)$ 다. $\mu=0.1$, $h_0=0$ 이면 $\mathbb E h_n=(1-0.9^n)/2$ 이고 $20$ 걸음 뒤 약 $0.44$ 다. 한 번의 갱신은 곱셈 두 번이고 기댓값을 한 번도 계산하지 않는다.
 
-아래 그림은 $\mathbb E h_n=\frac12(1-0.9^n)$ 을 $n=0$ 부터 $30$ 까지 그린 것이다. 막대 끝이 점선 $\frac12$ 로 다가간다.
+아래 그림은 $\mathbb E h_n=(1-0.9^n)/2$ 을 $n=0$ 부터 $30$ 까지 그린 것이다. 막대 끝이 점선 $1/2$ 로 다가간다.
 
 ![n=0 의 0 에서 시작해 점선 1/2 아래로 다가가며 늘어나는 막대들](figures/lms-algorithm-mean-weight.svg)
 
@@ -24,13 +24,16 @@ $h_n$ 이 주어졌을 때 $\mathbb E\lbrack e\lbrack n\rbrack x\lbrack n\rbrack
 
 ## LMS 알고리즘
 
-차수 $M$ 의 [FIR 필터](fir-filters.md)(finite impulse response)로 목표 수열 $d\lbrack n\rbrack$ 를 입력 수열 $x\lbrack n\rbrack$ 에서 추정한다. 입력 벡터를 $\mathbf x_n=(x\lbrack n\rbrack,x\lbrack n-1\rbrack,\dots,x\lbrack n-M\rbrack)^\top$, 시점 $n$ 의 가중치 벡터를 $\mathbf h_n$ 이라 하자. **LMS 알고리즘** 은 다음 갱신을 시점마다 되풀이한다[^1]. 상수 $\mu\gt 0$ 을 **보폭(step size)** 이라 한다.
+차수 $M$ 의 [FIR 필터](fir-filters.md)(finite impulse response)로 목표 수열 $d\lbrack n\rbrack$ 를 입력 수열 $x\lbrack n\rbrack$ 에서 추정한다. 입력 벡터를 $\mathbf x_n=(x\lbrack n\rbrack,x\lbrack n-1\rbrack,\dots,x\lbrack n-M\rbrack)^\top$, 시점 $n$ 의 가중치 벡터를 $\mathbf h_n$ 이라 하자. **LMS 알고리즘** 은 다음 두 갱신을 시점마다 되풀이한다[^1]. 상수 $\mu\gt 0$ 을 **보폭(step size)** 이라 한다.
 
 $$
-e\lbrack n\rbrack=d\lbrack n\rbrack-\mathbf h_n^\top\mathbf x_n,\qquad\mathbf h_{n+1}=\mathbf h_n+\mu\thinspace e\lbrack n\rbrack\thinspace\mathbf x_n
+\begin{gathered}
+e\lbrack n\rbrack=d\lbrack n\rbrack-\mathbf h_n^\top\mathbf x_n\cr
+\mathbf h_{n+1}=\mathbf h_n+\mu\thinspace e\lbrack n\rbrack\thinspace\mathbf x_n
+\end{gathered}
 $$
 
-직관 절은 $M=0$ 인 경우다. 갱신 방향 $e\lbrack n\rbrack\mathbf x_n$ 은 Wiener 필터의 평균제곱오차 $J(\mathbf h)$ 의 기울기 $2(R\mathbf h-\mathbf p)$ 에 $-\frac12$ 을 곱한 것의 한 표본 추정값이다. $R$ 은 $\mathbf x_n$ 의 자기상관 행렬, $\mathbf p=\mathbb E\lbrack d\lbrack n\rbrack\mathbf x_n\rbrack$ 다.
+직관 절은 $M=0$ 인 경우다. 갱신 방향 $e\lbrack n\rbrack\mathbf x_n$ 은 Wiener 필터의 평균제곱오차 $J(\mathbf h)$ 의 기울기 $2(R\mathbf h-\mathbf p)$ 에 $-1/2$ 을 곱한 것의 한 표본 추정값이다. $R$ 은 $\mathbf x_n$ 의 자기상관 행렬, $\mathbf p=\mathbb E\lbrack d\lbrack n\rbrack\mathbf x_n\rbrack$ 다.
 
 ```javascript
 // x, d: 입력과 목표 수열. M: 차수. mu: 보폭
@@ -48,7 +51,7 @@ function lms(x, d, M, mu) {
 
 ## 정규화 LMS
 
-**정규화 LMS(normalized LMS)** 는 보폭을 입력 벡터의 크기로 나눈다. $\varepsilon\gt 0$ 은 $\mathbf x_n=0$ 근처에서 나눗셈을 막는 작은 상수다.
+**정규화 LMS(normalized LMS)** 는 보폭을 입력 벡터의 크기로 나눈 다음 갱신을 쓴다. $\varepsilon\gt 0$ 은 $\mathbf x_n=0$ 근처에서 나눗셈을 막는 작은 상수다.
 
 $$
 \mathbf h_{n+1}=\mathbf h_n+\frac{\tilde\mu}{\varepsilon+\Vert\mathbf x_n\Vert^2}\thinspace e\lbrack n\rbrack\thinspace\mathbf x_n
@@ -60,13 +63,13 @@ $$
 
 ## 평균의 수렴
 
-$\mathbf x_n$ 이 과거의 입력과 독립이라는 **독립 가정(independence assumption)** 을 두면, $\mathbf h_n$ 은 $\mathbf x_n$ 과 독립이고 Wiener 해 $\mathbf h^\ast=R^{-1}\mathbf p$ 에 대해
+$\mathbf x_n$ 이 과거의 입력과 독립이라는 **독립 가정(independence assumption)** 을 두면, $\mathbf h_n$ 은 $\mathbf x_n$ 과 독립이다. 그러면 Wiener 해 $\mathbf h^\ast=R^{-1}\mathbf p$ 에 대해 다음 등식이 성립한다.
 
 $$
 \mathbb E\mathbf h_{n+1}-\mathbf h^\ast=(I-\mu R)(\mathbb E\mathbf h_n-\mathbf h^\ast)
 $$
 
-이 성립한다. $R$ 의 [고윳값](eigenvalues.md)을 $\lambda_1,\dots,\lambda_{M+1}$ 이라 하면 고유벡터 방향의 성분은 한 걸음마다 $1-\mu\lambda_i$ 배가 된다. 따라서 $\mathbb E\mathbf h_n\to\mathbf h^\ast$ 인 것은 다음과 동치다.
+$R$ 의 [고윳값](eigenvalues.md)을 $\lambda_1,\dots,\lambda_{M+1}$ 이라 하면 고유벡터 방향의 성분은 한 걸음마다 $1-\mu\lambda_i$ 배가 된다. 따라서 $\mathbb E\mathbf h_n\to\mathbf h^\ast$ 인 것은 다음 조건과 동치다.
 
 $$
 0\lt\mu\lt\frac{2}{\lambda_{\max}}
@@ -80,13 +83,13 @@ $R$ 의 대각성분은 모두 $r_x\lbrack 0\rbrack$ 이므로 $\lambda_{\max}\l
 
 ## 초과 평균제곱오차
 
-보폭이 고정이면 $\mathbf h_n$ 은 $\mathbf h^\ast$ 에 멈추지 않고 그 근처에서 흔들린다. 그 결과 평균제곱오차는 Wiener 필터의 최솟값 $J_{\min}$ 보다 크고, $\mu$ 가 작을 때 극한값은 근사적으로 다음과 같다[^2].
+보폭이 고정이면 $\mathbf h_n$ 은 $\mathbf h^\ast$ 에 멈추지 않고 그 근처에서 흔들린다. 그 결과 평균제곱오차는 Wiener 필터의 최솟값 $J_{\min}$ 보다 크고, $\mu$ 가 작을 때 극한값은 근사적으로 다음 값이다[^2].
 
 $$
 J_\infty\approx J_{\min}\Bigl(1+\frac{\mu}{2}\mathrm{tr}\thinspace R\Bigr)
 $$
 
-$J_\infty/J_{\min}-1$ 을 **조정 오차(misadjustment)** 라 한다. 직관 절에서 $J_{\min}=\frac14$, $\mathrm{tr}\thinspace R=1$ 이므로 $\mu=0.1$ 이면 $J_\infty\approx 0.2625$ 다. $\mu$ 를 키우면 빨리 수렴하고 조정 오차가 커지며, 줄이면 그 반대다.
+$J_\infty/J_{\min}-1$ 을 **조정 오차(misadjustment)** 라 한다. 직관 절에서 $J_{\min}=1/4$, $\mathrm{tr}\thinspace R=1$ 이므로 $\mu=0.1$ 이면 $J_\infty\approx 0.2625$ 다. $\mu$ 를 키우면 빨리 수렴하고 조정 오차가 커지며, 줄이면 그 반대다.
 
 # 활용
 

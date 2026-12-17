@@ -6,17 +6,17 @@
 
 # 직관
 
-자기회귀 모형 문서의 $x\_n=\phi x\_{n-1}+\varepsilon\_n$ 에서 하루 떨어진 자기상관은 $\phi$ 이고 $k$ 일 떨어진 것은 $\phi^k$ 다. $\phi=0.4286$ 이면 열흘 떨어진 상관은 $0.00021$, 백 일 떨어진 상관은 $10^{-37}$ 쯤이다.
+자기회귀 모형 문서의 $x_n=\phi x_{n-1}+\varepsilon_n$ 에서 하루 떨어진 자기상관은 $\phi$ 이고 $k$ 일 떨어진 것은 $\phi^k$ 다. $\phi=0.4286$ 이면 열흘 떨어진 상관은 $0.00021$, 백 일 떨어진 상관은 $10^{-37}$ 쯤이다.
 
 하루 떨어진 상관이 같은 $0.4286$ 이면서 열흘 뒤에도 $0.17$, 백 일 뒤에도 $0.07$ 이 남는 시계열을 만들고 싶다. 자기회귀 모형은 지난 값 몇 개만 쓰므로 상관이 기하급수로 끊긴다. 그래서 지난 값을 전부 쓰되 무게가 거듭제곱으로 줄게 한다.
 
-$B$ 를 하루 전으로 옮기는 연산 $Bx\_n=x\_{n-1}$ 이라 하면, 하루 차분은 $(1-B)x\_n=x\_n-x\_{n-1}$ 이다. $(1-B)^{0.3}$ 을 이항급수로 펼치면 계수가 다음과 같이 거듭제곱 속도로 줄어든다.
+$B$ 를 하루 전으로 옮기는 연산 $Bx_n=x_{n-1}$ 이라 하면, 하루 차분은 $(1-B)x_n=x_n-x_{n-1}$ 이다. $(1-B)^{0.3}$ 을 이항급수로 펼치면 계수는 거듭제곱 속도로 줄어드는 다음 수열이다.
 
 $$
 1,\thinspace -0.3,\thinspace -0.105,\thinspace -0.0595,\thinspace -0.0402,\thinspace \dots
 $$
 
-$(1-B)^{0.3}x\_n=\varepsilon\_n$ 으로 정한 시계열의 자기상관이 $k=1,2,10,100$ 에서 $0.4286$, $0.3277$, $0.173$, $0.069$ 다.
+$(1-B)^{0.3}x_n=\varepsilon_n$ 으로 정한 시계열의 자기상관이 $k=1,2,10,100$ 에서 $0.4286$, $0.3277$, $0.173$, $0.069$ 다.
 
 # 정의
 
@@ -25,23 +25,29 @@ $(1-B)^{0.3}x\_n=\varepsilon\_n$ 으로 정한 시계열의 자기상관이 $k=1
 실수 $d\gt -1$ 에 대해 **분수 차분(fractional differencing)** 은 다음 연산이다.
 
 $$
-(1-B)^d=\sum\_{k\ge 0}\pi\_kB^k,\qquad \pi\_0=1,\quad \pi\_k=\pi\_{k-1}\frac{k-1-d}{k}
+\begin{gathered}
+(1-B)^d=\sum\pi_kB^k\cr
+\pi_0=1,\thinspace \pi_k=\pi_{k-1}\frac{k-1-d}{k}
+\end{gathered}
 $$
 
-계수는 이항계수 $\binom dk(-1)^k$ 이다. $d$ 가 음이 아닌 정수이면 급수가 유한해 보통의 차분이 되고, 그 밖에는 계수가 모두 $0$ 이 아니다. 직관 절의 계수는 $d=0.3$ 인 경우다.
+합은 $k\ge 0$ 에 걸친다. 계수는 이항계수 $\binom dk(-1)^k$ 이다. $d$ 가 음이 아닌 정수이면 급수가 유한해 보통의 차분이 되고, 그 밖에는 계수가 모두 $0$ 이 아니다. 직관 절의 계수는 $d=0.3$ 인 경우다.
 
 ## ARFIMA(p, d, q) 모형
 
-두 다항식을 다음과 같이 둔다.
+자기회귀 다항식과 이동평균 다항식을 다음 두 식으로 둔다.
 
 $$
-\phi(z)=1-\phi\_1z-\cdots-\phi\_pz^p,\qquad \theta(z)=1+\theta\_1z+\cdots+\theta\_qz^q
+\begin{gathered}
+\phi(z)=1-\phi_1z-\cdots-\phi_pz^p\cr
+\theta(z)=1+\theta_1z+\cdots+\theta_qz^q
+\end{gathered}
 $$
 
-$\varepsilon\_n$ 이 백색잡음일 때, 다음을 만족하는 약정상 과정을 ARFIMA($p,d,q$) 모형이라 한다.[^1]
+$\varepsilon_n$ 이 백색잡음일 때, 다음 식을 만족하는 약정상 과정을 ARFIMA($p,d,q$) 모형이라 한다[^1].
 
 $$
-\phi(B)(1-B)^dx\_n=\theta(B)\varepsilon\_n
+\phi(B)(1-B)^dx_n=\theta(B)\varepsilon_n
 $$
 
 $d=0$ 이면 [ARMA 모형](arma-models.md)이다. 직관 절의 시계열은 $p=q=0$, $d=0.3$ 인 ARFIMA($0,0.3,0$) 이다.
@@ -50,33 +56,36 @@ $d=0$ 이면 [ARMA 모형](arma-models.md)이다. 직관 절의 시계열은 $p=
 
 ## 정상성과 가역성
 
-$\phi$ 와 $\theta$ 의 근이 모두 단위원 밖에 있다고 하자. $d\lt\frac12$ 이면 약정상 해가 하나뿐이고, $d\gt-\frac12$ 이면 $\varepsilon\_n$ 을 지난 $x$ 의 급수로 적을 수 있다.[^2] ARFIMA($0,d,0$) 의 잡음 급수는 $(1-B)^{-d}$ 의 계수 $\psi\_k=\psi\_{k-1}(k-1+d)/k$ 를 쓰고, $\psi\_k$ 가 $k^{d-1}$ 의 속도로 줄어 $d\lt\frac12$ 일 때 제곱합이 유한하다.
+$\phi$ 와 $\theta$ 의 근이 모두 단위원 밖에 있다고 하자. $d\lt 1/2$ 이면 약정상 해가 하나뿐이고, $d\gt -1/2$ 이면 $\varepsilon_n$ 을 지난 $x$ 의 급수로 적을 수 있다[^2]. ARFIMA($0,d,0$) 의 잡음 급수는 $(1-B)^{-d}$ 의 계수 $\psi_k=\psi_{k-1}(k-1+d)/k$ 를 쓴다. $\psi_k$ 가 $k^{d-1}$ 의 속도로 줄어 $d\lt 1/2$ 일 때 제곱합이 유한하다.
 
 ## 자기상관
 
 ARFIMA($0,d,0$) 의 자기상관은 다음 점화식을 따른다.
 
 $$
-\rho(0)=1,\qquad \rho(k)=\rho(k-1)\frac{k-1+d}{k-d}
+\begin{gathered}
+\rho(0)=1\cr
+\rho(k)=\rho(k-1)\frac{k-1+d}{k-d}
+\end{gathered}
 $$
 
-$k$ 가 크면 다음 꼴로 줄어든다.[^2]
+$k$ 가 크면 자기상관은 다음 꼴로 줄어든다[^2].
 
 $$
 \rho(k)\sim\frac{\Gamma(1-d)}{\Gamma(d)}k^{2d-1}
 $$
 
-$0\lt d\lt\frac12$ 이면 $2d-1\gt -1$ 이므로 $\sum\_k\rho(k)$ 가 발산한다. 자기상관의 합이 발산하는 정상 과정을 **장기 의존(long-range dependence)** 이라 한다. 자기회귀 모형의 자기상관은 합이 유한하다.
+$0\lt d\lt 1/2$ 이면 $2d-1\gt -1$ 이므로 자기상관들의 합이 발산한다. 자기상관의 합이 발산하는 정상 과정을 **장기 의존(long-range dependence)** 이라 한다. 자기회귀 모형의 자기상관은 합이 유한하다.
 
 ## 스펙트럼 밀도와 Hurst 지수
 
-ARFIMA($0,d,0$) 의 스펙트럼 밀도는 다음과 같다.
+ARFIMA($0,d,0$) 의 스펙트럼 밀도는 다음 함수다.
 
 $$
 f(\omega)=\frac{\sigma^2}{2\pi}\Bigl(2\sin\frac\omega2\Bigr)^{-2d}
 $$
 
-$\omega\to 0$ 에서 $\omega^{-2d}$ 로 발산한다. 부분합 $\sum\_{n\le N}x\_n$ 의 분산은 $N^{2d+1}$ 로 커지므로 $H=d+\frac12$ 가 [자기유사 과정](self-similar-processes.md)의 Hurst 지수(Hurst exponent) 자리에 온다. [재조정 범위 분석](rescaled-range.md)이 추정하는 $H$ 가 이 값이다.
+$\omega\to 0$ 에서 $\omega^{-2d}$ 로 발산한다. 처음 $N$ 개 값의 부분합은 분산이 $N^{2d+1}$ 로 커지므로, $H=d+1/2$ 가 [자기유사 과정](self-similar-processes.md)의 Hurst 지수(Hurst exponent)와 같은 역할을 한다. [재조정 범위 분석](rescaled-range.md)이 추정하는 $H$ 가 이 값이다.
 
 # 활용
 
