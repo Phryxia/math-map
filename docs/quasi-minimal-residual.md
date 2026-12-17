@@ -6,21 +6,24 @@
 
 # 직관
 
-다음 계의 해는 $x^\ast=(10,-3,1)$ 이다.
+다음 $A$ 와 $b$ 로 만든 계 $Ax=b$ 의 해는 $x^\ast=(10,-3,1)$ 이다.
 
 $$
-A=\begin{pmatrix}1&3&0\cr 0&1&3\cr 0&0&1\end{pmatrix},\qquad b=(1,0,1)
+\begin{gathered}
+A=\begin{pmatrix}1&3&0\cr 0&1&3\cr 0&0&1\end{pmatrix} \cr
+b=(1,0,1)
+\end{gathered}
 $$
 
 쌍공액기울기법을 그림자 잔차 $\tilde r_0=b$ 로 돌리면 잔차의 길이는 $1.414$, $3.000$, $1.818$, $0$ 이다. 첫 걸음에 $Ab=(1,3,1)$ 이고 $b^{\mathsf T}Ab=2$ 이므로 걸음 길이가 $1$ 이 되어 $x_1=b$, $r_1=b-Ab=(0,-3,0)$ 이다. 근사해가 Petrov–Galerkin 조건 하나로 정해져서, 잔차의 길이를 줄이는지는 따지지 않는다.
 
-첫 걸음의 근사해는 $v_1=b/\sqrt2$ 방향의 $x=yv_1$ 이다. $Av_1=v_1+\frac{3}{\sqrt2}v_2$, $v_2=(0,1,0)$ 이므로 잔차는 다음과 같다.
+첫 걸음의 근사해는 $v_1=b/\sqrt2$ 방향의 $x=yv_1$ 이다. $Av_1=v_1+(3/\sqrt2)v_2$, $v_2=(0,1,0)$ 이므로 잔차는 다음 벡터다.
 
 $$
 b-Ayv_1=(\sqrt2-y)v_1-\frac{3}{\sqrt2}y\thinspace v_2
 $$
 
-$v_1$ 과 $v_2$ 의 계수 벡터 $(\sqrt2-y,\ -3y/\sqrt2)$ 의 길이를 최소화하면 $y=2\sqrt2/11$ 이고 $x_1=\frac{2}{11}(1,0,1)$ 이다. 잔차의 길이는 $1.279$ 로, 쌍공액기울기법의 $3$ 보다 작다.
+$v_1$ 과 $v_2$ 의 계수 벡터 $(\sqrt2-y,\ -3y/\sqrt2)$ 의 길이를 최소화하면 $y=2\sqrt2/11$ 이고 $x_1=(2/11)(1,0,1)$ 이다. 잔차의 길이는 $1.279$ 로, 쌍공액기울기법의 $3$ 보다 작다.
 
 같은 일을 걸음마다 하면 잔차의 길이는 $1.414$, $1.279$, $1.046$, $0$ 으로 줄고 셋째 걸음에 해가 나온다. 일반적으로 $v_1,v_2,\dots$ 가 서로 직교하지 않으므로 계수 벡터의 길이는 잔차의 길이와 다르다. 그래도 계수 벡터를 최소화하는 일은 작은 행렬 하나로 끝나고 기저를 저장할 필요가 없다.
 
@@ -38,15 +41,18 @@ $\tilde T_m$ 은 대각에 $\alpha_j$, 바로 아래에 $\delta_j\gt 0$, 바로 
 
 ## 준최소 잔차법
 
-준최소 잔차법의 $m$ 번째 근사해는 다음이다[^1].
+준최소 잔차법의 $m$ 번째 근사해는 다음 두 식으로 정한다[^1].
 
 $$
-x_m=x_0+V_my_m,\qquad y_m=\mathop{\mathrm{argmin}}\_{y\in\mathbb R^m}\Vert\beta e_1-\tilde T_my\Vert
+\begin{gathered}
+x_m=x_0+V_my_m \cr
+y_m=\arg\min\Vert\beta e_1-\tilde T_my\Vert
+\end{gathered}
 $$
 
-잔차는 $r_m=V_{m+1}(\beta e_1-\tilde T_my_m)$ 이고, 최소화한 값 $\tau_m=\Vert\beta e_1-\tilde T_my_m\Vert$ 를 **준잔차(quasi-residual)** 의 길이라 한다. 직관 절에서 $\tau_1=\sqrt{198}/11=1.279$ 다.
+최소는 $y\in\mathbb R^m$ 전체에 걸쳐 잡는다. 잔차는 $r_m=V_{m+1}(\beta e_1-\tilde T_my_m)$ 이고, 최소화한 값 $\tau_m=\Vert\beta e_1-\tilde T_my_m\Vert$ 를 **준잔차(quasi-residual)** 의 길이라 한다. 직관 절에서 $\tau_1=\sqrt{198}/11=1.279$ 다.
 
-$\tilde T_m$ 의 QR 분해(QR decomposition, 직교 행렬과 위삼각 행렬의 곱)를 [Givens 회전](givens-rotation.md)으로 걸음마다 하나씩 갱신하면, 위삼각 인수가 대각과 그 위 두 줄에만 성분을 가지므로 $x_m$ 을 방향 세 개의 점화식으로 갱신한다. 절차는 다음과 같다.
+$\tilde T_m$ 의 QR 분해(QR decomposition, 직교 행렬과 위삼각 행렬의 곱)를 [Givens 회전](givens-rotation.md)으로 걸음마다 하나씩 갱신하면, 위삼각 인수가 대각과 그 위 두 줄에만 성분을 가지므로 $x_m$ 을 방향 세 개의 점화식으로 갱신한다. 아래 코드가 그 절차다.
 
 ```javascript
 function qmr(matVec, matVecT, b, rTilde, maxIter, tol) {
@@ -88,7 +94,7 @@ function qmr(matVec, matVecT, b, rTilde, maxIter, tol) {
 
 ## 준잔차의 단조성과 잔차 상한
 
-$\tilde T_{m-1}$ 은 $\tilde T_m$ 의 왼쪽 위 블록이므로 $y_{m-1}$ 에 $0$ 을 붙인 벡터가 $m$ 번째 최소제곱 문제의 후보이고, $\tau_m\le\tau_{m-1}$ 이다. $V_{m+1}$ 의 열은 길이가 $1$ 이라 $\Vert V_{m+1}\Vert\le\sqrt{m+1}$ 이므로 다음이 성립한다[^1].
+$\tilde T_{m-1}$ 은 $\tilde T_m$ 의 왼쪽 위 블록이므로 $y_{m-1}$ 뒤에 $0$ 을 이어 둔 벡터가 $m$ 번째 최소제곱 문제의 후보이고, $\tau_m\le\tau_{m-1}$ 이다. $V_{m+1}$ 의 열은 길이가 $1$ 이라 $\Vert V_{m+1}\Vert\le\sqrt{m+1}$ 이므로 다음 부등식이 성립한다[^1].
 
 $$
 \Vert r_m\Vert\le\sqrt{m+1}\thinspace\tau_m
@@ -96,9 +102,9 @@ $$
 
 $V_{m+1}$ 의 열이 정규직교이면 등호가 되어 GMRES 와 같다. GMRES 의 잔차 $r_m^{G}$ 와 비교하면 $\Vert r_m\Vert\le\kappa(V_{m+1})\Vert r_m^{G}\Vert$ 이고, $\kappa$ 는 조건수다[^1].
 
-## 쌍공액기울기법과의 관계
+## 쌍공액기울기법과 맺는 관계
 
-쌍공액기울기법의 잔차는 $v_{m+1}$ 의 상수배이고 그 길이 $\rho_m$ 과 준잔차 $\tau_m$ 사이에 다음이 성립한다[^2].
+쌍공액기울기법의 잔차는 $v_{m+1}$ 의 상수배이고 그 길이 $\rho_m$ 과 준잔차 $\tau_m$ 사이에 다음 등식이 성립한다[^2].
 
 $$
 \frac{1}{\tau_m^2}=\frac{1}{\tau_{m-1}^2}+\frac{1}{\rho_m^2}
@@ -112,11 +118,11 @@ $\gamma_j=w_{j+1}^{\mathsf T}v_{j+1}$ 의 분모가 $0$ 이 되는 Lanczos 붕�
 
 ## 전치를 쓰지 않는 판본
 
-CGS(conjugate gradient squared)의 기저에 같은 준최소화를 쓰면 $A^{\mathsf T}$ 없이 한 걸음에 $A$ 와의 곱 두 번을 쓰는 TFQMR(transpose-free QMR)이 된다[^4].
+CGS(conjugate gradient squared)의 기저에 같은 준최소화를 쓰면 $A^{\mathsf T}$ 없이 한 걸음에 $A$ 를 두 번 곱하는 TFQMR(transpose-free QMR)이 된다[^4].
 
 # 활용
 
-- 복소 대칭 계. 전자기파와 음향의 Helmholtz 방정식을 흡수 경계와 함께 이산화하면 $A^{\mathsf T}=A$ 인 복소 행렬이 나온다. $w_1=\bar v_1$ 로 두면 $w_j=\bar v_j$ 가 되어 $A^{\mathsf T}$ 와의 곱이 필요 없고, 한 걸음에 곱 한 번으로 준최소 잔차법을 쓴다[^5].
+- 복소 대칭 계. 전자기파와 음향의 Helmholtz 방정식을 흡수 경계와 함께 이산화하면 $A^{\mathsf T}=A$ 인 복소 행렬이 나온다. $w_1=\bar v_1$ 로 두면 $w_j=\bar v_j$ 가 되어 $A^{\mathsf T}$ 를 곱할 필요가 없고, 한 걸음에 곱 한 번으로 준최소 잔차법을 쓴다[^5].
 - 대칭이 아닌 희소 계. 쌍공액기울기법의 잔차가 크게 오르내려 멈춤 판정이 어려운 계에서, 같은 비용으로 준잔차가 단조 감소하는 준최소 잔차법을 쓴다. 준잔차에 $\sqrt{m+1}$ 을 곱한 값으로 실제 잔차를 계산하지 않고 멈출 수 있다.
 - 모형 축소와 함께 푸는 계. 비대칭 Lanczos 반복의 $T_m$ 으로 전달함수의 [Padé 근사](pade-approximants.md)를 만들 때, 같은 기저로 주파수 응답의 선형계를 함께 푼다.
 

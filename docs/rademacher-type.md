@@ -2,13 +2,19 @@
 
 # 개요
 
-**Rademacher type(Rademacher type)** 은 벡터에 무작위로 부호를 붙여 더했을 때 합이 얼마나 빨리 자라는지로 [Banach 공간](banach-spaces.md)을 나누는 성질이다. 표준 단위벡터 $n$ 개에 동전을 던져 $\pm$ 부호를 붙여 더하면, 보통의 Euclid 길이로 잰 합은 평균적으로 $\sqrt n$ 정도이지만 좌표 절댓값의 합으로 재면 부호와 상관없이 $n$ 이다. type 은 이 합의 크기를 $n^{1/p}$ 로 위에서 묶을 수 있는 지수 $p$ 로 공간을 분류한다.
+**Rademacher type(Rademacher type)** 은 벡터에 무작위로 부호를 정해 더했을 때 합이 얼마나 빨리 자라는지로 [Banach 공간](banach-spaces.md)을 나누는 성질이다. 표준 단위벡터 $n$ 개에 동전을 던져 $\pm$ 부호를 정해 더하면, 보통의 Euclid 길이로 잰 합은 평균적으로 $\sqrt n$ 정도이지만 좌표 절댓값의 합으로 재면 부호와 상관없이 $n$ 이다. type 은 이 합의 크기를 $n^{1/p}$ 로 위에서 묶을 수 있는 지수 $p$ 로 공간을 분류한다.
 
 # 직관
 
-[Hilbert 공간](hilbert-spaces.md)에서는 평행사변형 법칙으로 $E\Vert\sum_j\varepsilon_jx_j\Vert^2=\sum_j\Vert x_j\Vert^2$ 이다. 부호가 독립이고 평균이 $0$ 이므로 전개하면 교차항이 사라지고, 무작위 부호 합의 크기는 단위벡터 $n$ 개에서 $\sqrt n$ 이다.
+[Hilbert 공간](hilbert-spaces.md)에서는 평행사변형 법칙으로 다음 등식이 성립한다.
 
-$\ell^1$ 에서 표준 단위벡터 $e_1,\dots,e_n$ 을 쓰면 부호가 어떻든 $\Vert\sum_j\varepsilon_je_j\Vert_1=n$ 이다. 합이 $\sqrt n$ 이 아니라 $n$ 으로 자라므로 상쇄가 전혀 일어나지 않는다. $\ell^\infty$ 에서는 반대로 $\Vert\sum_j\varepsilon_je_j\Vert_\infty=1$ 이어서 합이 전혀 자라지 않는다.
+$$
+E\Bigl\Vert\sum\varepsilon_jx_j\Bigr\Vert^2=\sum\Vert x_j\Vert^2
+$$
+
+두 합은 $j=1$ 부터 $n$ 까지 걸친다. 부호가 독립이고 평균이 $0$ 이므로 전개하면 교차항이 사라지고, 무작위 부호 합의 크기는 단위벡터 $n$ 개에서 $\sqrt n$ 이다.
+
+$\ell^1$ 에서 표준 단위벡터 $e_1,\dots,e_n$ 에 부호 $\varepsilon_j$ 를 곱해 더한 합을 $s$ 라 하면, 부호가 어떻든 $\Vert s\Vert_1=n$ 이다. 합이 $\sqrt n$ 이 아니라 $n$ 으로 자라므로 상쇄가 전혀 일어나지 않는다. $\ell^\infty$ 에서는 반대로 $\Vert s\Vert_\infty=1$ 이어서 합이 전혀 자라지 않는다.
 
 같은 단위벡터 $n$ 개의 무작위 부호 합이 공간에 따라 $1$, $\sqrt n$, $n$ 사이에서 자란다. 위에서 $n^{1/p}$ 로 묶이는 것이 type $p$, 아래에서 $n^{1/q}$ 로 묶이는 것이 cotype $q$ 다.
 
@@ -16,19 +22,19 @@ $\ell^1$ 에서 표준 단위벡터 $e_1,\dots,e_n$ 을 쓰면 부호가 어떻�
 
 $X$ 를 Banach 공간이라 하고, 서로 독립이고 각각 확률 $1/2$ 로 $\pm1$ 인 [확률변수](random-variables.md) $\varepsilon_1,\varepsilon_2,\dots$ 를 Rademacher 열(Rademacher sequence)이라 한다.
 
-$1\le p\le 2$ 일 때 상수 $T$ 가 있어 모든 유한 개의 $x_1,\dots,x_n\in X$ 에서
+$1\le p\le 2$ 일 때 상수 $T$ 가 있어 모든 유한 개의 $x_1,\dots,x_n\in X$ 에서 다음 부등식이 성립하면 $X$ 가 **type $p$(type p)** 라 한다.
 
 $$
-\Bigl(E\Bigl\Vert\sum_{j=1}^n\varepsilon_jx_j\Bigr\Vert^2\Bigr)^{1/2}\le T\Bigl(\sum_{j=1}^n\Vert x_j\Vert^p\Bigr)^{1/p}
+\Bigl(E\Bigl\Vert\sum\varepsilon_jx_j\Bigr\Vert^2\Bigr)^{1/2}\le T\Bigl(\sum\Vert x_j\Vert^p\Bigr)^{1/p}
 $$
 
-가 성립하면 $X$ 가 **type $p$(type p)** 라 한다. $2\le q\lt\infty$ 일 때 상수 $C$ 가 있어
+$2\le q\lt\infty$ 일 때 상수 $C$ 가 있어 다음 부등식이 성립하면 $X$ 가 **cotype $q$(cotype q)** 라 한다.
 
 $$
-\Bigl(\sum_{j=1}^n\Vert x_j\Vert^q\Bigr)^{1/q}\le C\Bigl(E\Bigl\Vert\sum_{j=1}^n\varepsilon_jx_j\Bigr\Vert^2\Bigr)^{1/2}
+\Bigl(\sum\Vert x_j\Vert^q\Bigr)^{1/q}\le C\Bigl(E\Bigl\Vert\sum\varepsilon_jx_j\Bigr\Vert^2\Bigr)^{1/2}
 $$
 
-가 성립하면 $X$ 가 **cotype $q$(cotype q)** 라 한다.
+두 부등식에서 합은 모두 $j=1$ 부터 $n$ 까지 걸친다.
 
 - 직관 절의 등식으로 Hilbert 공간은 $T=1$ 로 type $2$ 이고 $C=1$ 로 cotype $2$ 다.
 - $\ell^1$ 에서 $x_j=e_j$ 로 두면 좌변이 $n$, type $p$ 의 우변이 $Tn^{1/p}$ 이므로 $p\gt 1$ 에서는 type $p$ 가 아니다.
@@ -42,15 +48,15 @@ $$
 
 ## Kahane 부등식
 
-Kahane 부등식(Kahane's inequality)에 따르면 $0\lt p,q\lt\infty$ 마다 상수 $K_{p,q}$ 가 있어 모든 Banach 공간 $X$ 와 $x_j\in X$ 에서
+Kahane 부등식(Kahane's inequality)에 따르면 $0\lt p,q\lt\infty$ 마다 상수 $K_{p,q}$ 가 있어 모든 Banach 공간 $X$ 와 $x_j\in X$ 에서 다음 부등식이 성립한다[^1].
 
 $$
-\Bigl(E\Bigl\Vert\sum_j\varepsilon_jx_j\Bigr\Vert^p\Bigr)^{1/p}\le K_{p,q}\Bigl(E\Bigl\Vert\sum_j\varepsilon_jx_j\Bigr\Vert^q\Bigr)^{1/q}
+\Bigl(E\Bigl\Vert\sum\varepsilon_jx_j\Bigr\Vert^p\Bigr)^{1/p}\le K_{p,q}\Bigl(E\Bigl\Vert\sum\varepsilon_jx_j\Bigr\Vert^q\Bigr)^{1/q}
 $$
 
-이다[^1]. 따라서 정의의 지수 $2$ 를 어느 $0\lt r\lt\infty$ 로 바꿔도 같은 type 과 cotype 이 나온다. 스칼라에서는 Khintchine 부등식이 이 동등성과 함께 $\ell^2$ 노름과의 동등성을 주지만, 벡터에서는 직관 절의 $\ell^1$ 과 $\ell^\infty$ 예처럼 $\ell^2$ 와의 동등성이 성립하지 않는다.
+따라서 정의의 지수 $2$ 를 어느 $0\lt r\lt\infty$ 로 바꿔도 같은 type 과 cotype 이 나온다. 스칼라에서는 Khintchine 부등식이 이 동등성과 함께 $\ell^2$ 노름과 동등하다는 사실도 준다. 벡터에서는 직관 절의 $\ell^1$ 과 $\ell^\infty$ 예처럼 $\ell^2$ 노름과 동등하지 않다.
 
-증명의 요지는 꼬리 확률의 추정이다. $S=\sum_j\varepsilon_jx_j$ 의 독립 사본 두 개를 더하는 대칭화와 Lévy 부등식(Lévy's inequality)으로 $P(\Vert S\Vert\gt 3t)$ 를 $P(\Vert S\Vert\gt t)^2$ 의 상수배로 누르는 부등식을 얻고, 이것을 반복하면 $\Vert S\Vert$ 의 꼬리가 중앙값의 배수에서 기하급수로 줄어든다.
+증명은 꼬리 확률을 추정하는 데서 시작한다. 무작위 부호 합을 $S$ 라 하고, $S$ 의 독립 사본 두 개를 더하는 대칭화와 Lévy 부등식(Lévy's inequality)으로 $P(\Vert S\Vert\gt 3t)$ 를 $P(\Vert S\Vert\gt t)^2$ 의 상수배로 누르는 부등식을 얻는다. 그러면 이것을 반복해 $\Vert S\Vert$ 의 꼬리가 중앙값의 배수에서 기하급수로 줄어든다.
 
 ## Hilbert 공간과 Kwapień 정리
 
@@ -58,20 +64,28 @@ Hilbert 공간은 직관 절의 등식으로 type $2$ 이고 cotype $2$ 다. 역
 
 ## Lᵖ 공간의 type 과 cotype
 
-$1\le p\lt\infty$ 에서 [Lᵖ 공간](lp-spaces.md) $L^p(\mu)$ 는 다음과 같다.
+$1\le p\lt\infty$ 에서 [Lᵖ 공간](lp-spaces.md) $L^p(\mu)$ 의 type 과 cotype 은 다음 표의 값이다.
 
 | 범위 | type | cotype |
 | --- | --- | --- |
 | $1\le p\le 2$ | $p$ | $2$ |
 | $2\le p\lt\infty$ | $2$ | $p$ |
 
-$p\ge 2$ 의 경우의 증명. 점마다 Khintchine 부등식을 쓰고 $\omega$ 에 대해 적분하면
+$p\ge 2$ 의 경우는 이렇게 증명한다. 점마다 Khintchine 부등식을 쓰고 $\omega$ 에 대해 적분하면 다음 부등식이 나온다.
 
 $$
-E\Bigl\Vert\sum_j\varepsilon_jf_j\Bigr\Vert_p^p=\int E\Bigl\vert\sum_j\varepsilon_jf_j(\omega)\Bigr\vert^p\thinspace d\mu(\omega)\le B_p^p\int\Bigl(\sum_j\vert f_j\vert^2\Bigr)^{p/2}d\mu
+E\Bigl\Vert\sum\varepsilon_jf_j\Bigr\Vert_p^p=\int E\Bigl\vert\sum\varepsilon_jf_j(\omega)\Bigr\vert^p\thinspace d\mu(\omega)\le B_p^p\int\Bigl(\sum\vert f_j\vert^2\Bigr)^{p/2}d\mu
 $$
 
-이다. 우변은 $\Vert\sum_j\vert f_j\vert^2\Vert_{p/2}^{p/2}$ 이고 $p/2\ge 1$ 이므로 $L^{p/2}$ 의 삼각부등식으로 $(\sum_j\Vert f_j\Vert_p^2)^{p/2}$ 이하다. 이것이 type $2$ 다. 하계 쪽은 Khintchine 하계와 $(\sum_j\vert f_j\vert^2)^{p/2}\ge\sum_j\vert f_j\vert^p$ 에서 $E\Vert\sum_j\varepsilon_jf_j\Vert_p^p\ge A_p^p\sum_j\Vert f_j\Vert_p^p$ 가 나오고, Kahane 부등식으로 지수를 $2$ 로 바꾸면 cotype $p$ 다.
+합은 모두 $j$ 에 걸친다. $\vert f_j\vert^2$ 을 모두 더한 함수를 $g$ 라 하면 우변의 적분은 $\Vert g\Vert_{p/2}^{p/2}$ 이다. $p/2\ge 1$ 이므로 $L^{p/2}$ 의 삼각부등식으로 $\Vert g\Vert_{p/2}$ 는 $\Vert f_j\Vert_p^2$ 의 합 이하다. 이것이 type $2$ 다.
+
+하계 쪽은 Khintchine 하계와, $g^{p/2}$ 가 $\vert f_j\vert^p$ 의 합 이상이라는 사실에서 다음 부등식이 나온다.
+
+$$
+E\Bigl\Vert\sum\varepsilon_jf_j\Bigr\Vert_p^p\ge A_p^p\sum\Vert f_j\Vert_p^p
+$$
+
+Kahane 부등식으로 지수를 $2$ 로 바꾸면 cotype $p$ 다.
 
 $L^1$ 은 type $1$ 보다 나은 type 을 갖지 않고, $\ell^\infty$ 와 $c_0$ 은 유한한 cotype 을 갖지 않는다.
 

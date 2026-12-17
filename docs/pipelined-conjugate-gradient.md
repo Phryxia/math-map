@@ -22,33 +22,43 @@
 
 ## 전역 축약과 동기화 지점
 
-**전역 축약(global reduction)** 은 프로세서마다 가진 값을 모두 더하고 그 합을 모든 프로세서에 알리는 통신이다. 전역 축약의 결과가 올 때까지 어느 프로세서도 다음 계산을 시작할 수 없는 자리를 **동기화 지점(synchronization point)** 이라 한다. 직관 절의 공액기울기법은 반복마다 동기화 지점이 둘이다.
+**전역 축약(global reduction)** 은 프로세서마다 가진 값을 모두 더하고 그 합을 모든 프로세서에 알리는 통신이다. 전역 축약의 결과가 올 때까지 어느 프로세서도 다음 계산을 시작할 수 없는 곳을 **동기화 지점(synchronization point)** 이라 한다. 직관 절의 공액기울기법은 반복마다 동기화 지점이 둘이다.
 
 축약을 보내 놓고 결과를 나중에 받는 통신을 **비차단 축약(non-blocking reduction)** 이라 한다. 보낸 때와 받는 때 사이에는 그 결과를 쓰지 않는 계산을 할 수 있다.
 
 ## Chronopoulos–Gear 공액기울기법
 
-$x_0$ 에서 $r_0=b-Ax_0$, $w_0=Ar_0$ 으로 두고 $k=0,1,2,\dots$ 에서 다음을 되풀이하는 반복을 **Chronopoulos–Gear 공액기울기법(Chronopoulos–Gear conjugate gradient method)** 이라 한다[^1].
+$x_0$ 에서 $r_0=b-Ax_0$, $w_0=Ar_0$ 으로 두고 $k=0,1,2,\dots$ 에서 다음 아홉 식을 차례로 되풀이하는 반복을 **Chronopoulos–Gear 공액기울기법(Chronopoulos–Gear conjugate gradient method)** 이라 한다[^1].
 
 $$
-\begin{aligned}
-\gamma_k&=r_k^{\mathsf T}r_k,\qquad \delta_k=w_k^{\mathsf T}r_k,\qquad \beta_k=\frac{\gamma_k}{\gamma_{k-1}},\qquad \alpha_k=\frac{\gamma_k}{\delta_k-\beta_k\gamma_k/\alpha_{k-1}}\cr
-p_k&=r_k+\beta_kp_{k-1},\qquad s_k=w_k+\beta_ks_{k-1}\cr
-x_{k+1}&=x_k+\alpha_kp_k,\qquad r_{k+1}=r_k-\alpha_ks_k,\qquad w_{k+1}=Ar_{k+1}
-\end{aligned}
+\begin{gathered}
+\gamma_k=r_k^{\mathsf T}r_k \cr
+\delta_k=w_k^{\mathsf T}r_k \cr
+\beta_k=\frac{\gamma_k}{\gamma_{k-1}} \cr
+\alpha_k=\frac{\gamma_k}{\delta_k-\beta_k\gamma_k/\alpha_{k-1}} \cr
+p_k=r_k+\beta_kp_{k-1} \cr
+s_k=w_k+\beta_ks_{k-1} \cr
+x_{k+1}=x_k+\alpha_kp_k \cr
+r_{k+1}=r_k-\alpha_ks_k \cr
+w_{k+1}=Ar_{k+1}
+\end{gathered}
 $$
 
 $k=0$ 에서는 $\beta_0=0$, $\alpha_0=\gamma_0/\delta_0$, $p_0=r_0$, $s_0=w_0$ 이다. 두 내적 $\gamma_k$ 와 $\delta_k$ 가 모두 $r_k$ 와 $w_k$ 로 계산되므로 반복마다 동기화 지점이 하나다. 곱 $w_{k+1}=Ar_{k+1}$ 은 $\alpha_k$ 가 나온 뒤에야 할 수 있어서 곱과 축약은 겹치지 않는다.
 
 ## 파이프라인 공액기울기법
 
-Chronopoulos–Gear 공액기울기법의 곱 $w_{k+1}=Ar_{k+1}$ 을 다음 점화식으로 바꾸고, 곱 $q_k=Aw_k$ 를 $\gamma_k$, $\delta_k$ 의 축약과 동시에 하는 반복을 파이프라인 공액기울기법이라 한다[^2].
+Chronopoulos–Gear 공액기울기법의 곱 $w_{k+1}=Ar_{k+1}$ 을 다음 세 식의 점화식으로 바꾸고, 곱 $q_k=Aw_k$ 를 $\gamma_k$, $\delta_k$ 의 축약과 동시에 하는 반복을 파이프라인 공액기울기법이라 한다[^2].
 
 $$
-q_k=Aw_k,\qquad z_k=q_k+\beta_kz_{k-1},\qquad w_{k+1}=w_k-\alpha_kz_k
+\begin{gathered}
+q_k=Aw_k \cr
+z_k=q_k+\beta_kz_{k-1} \cr
+w_{k+1}=w_k-\alpha_kz_k
+\end{gathered}
 $$
 
-$k=0$ 에서는 $z_0=q_0$ 이다. 절차는 다음과 같다. `startAllreduce` 는 비차단 축약을 보내고, `wait` 는 그 결과를 받는다.
+$k=0$ 에서는 $z_0=q_0$ 이다. 아래 코드가 그 절차다. `startAllreduce` 는 비차단 축약을 보내고, `wait` 는 그 결과를 받는다.
 
 ```javascript
 function pipelinedCG(matVec, b, x, tol, maxIter) {
@@ -79,10 +89,13 @@ function pipelinedCG(matVec, b, x, tol, maxIter) {
 }
 ```
 
-공액기울기법 문서의 예를 다음과 같이 두고 $x_0=0$ 에서 시작한다.
+공액기울기법 문서의 예인 다음 $A$ 와 $b$ 를 두고 $x_0=0$ 에서 시작한다.
 
 $$
-A=\begin{pmatrix}2&1\cr 1&3\end{pmatrix},\qquad b=(1,0)
+\begin{gathered}
+A=\begin{pmatrix}2&1\cr 1&3\end{pmatrix} \cr
+b=(1,0)
+\end{gathered}
 $$
 
 $r_0=(1,0)$, $w_0=(2,1)$ 에서 $\gamma_0=1$, $\delta_0=2$ 이므로 $\alpha_0=1/2$ 이다. 축약과 함께 계산한 $q_0=(5,5)$ 가 $z_0$ 이고, $x_1=(1/2,0)$, $r_1=(0,-1/2)$, $w_1=(-1/2,-3/2)$ 이 나온다. $w_1$ 은 곱 없이 점화식으로 얻었지만 $Ar_1$ 과 같다.
@@ -91,17 +104,21 @@ $r_0=(1,0)$, $w_0=(2,1)$ 에서 $\gamma_0=1$, $\delta_0=2$ 이므로 $\alpha_0=1
 
 # 성질
 
-## 정확한 산술에서의 동치
+## 정확한 산술일 때의 동치
 
 정확한 산술에서 파이프라인 공액기울기법의 $x_k$, $r_k$, $p_k$, $\alpha_k$, $\beta_k$ 는 공액기울기법의 것과 같고, $s_k=Ap_k$, $w_k=Ar_k$, $z_k=As_k$ 다[^2].
 
-증명의 요지. $k$ 에 대한 귀납법이다. $p_k$, $r_{k+1}$ 의 점화식 양변에 $A$ 를 곱하면 다음이 나오고, 이것이 $s_k$, $z_k$, $w_{k+1}$ 의 점화식이다.
+증명은 $k$ 에 대한 귀납법으로 한다. $p_k$, $r_{k+1}$ 의 점화식 양변에 $A$ 를 곱하면 다음 세 식이 나오고, 이것이 $s_k$, $z_k$, $w_{k+1}$ 의 점화식이다.
 
 $$
-Ap_k=w_k+\beta_kAp_{k-1},\qquad As_k=q_k+\beta_kAs_{k-1},\qquad Ar_{k+1}=w_k-\alpha_kAs_k
+\begin{gathered}
+Ap_k=w_k+\beta_kAp_{k-1} \cr
+As_k=q_k+\beta_kAs_{k-1} \cr
+Ar_{k+1}=w_k-\alpha_kAs_k
+\end{gathered}
 $$
 
-남은 것은 $\alpha_k$ 의 분모가 $p_k^{\mathsf T}Ap_k$ 와 같다는 것이다. 공액기울기법의 A-공액성 $p_{k-1}^{\mathsf T}Ap_k=0$ 에서 다음이 나온다.
+남은 것은 $\alpha_k$ 의 분모가 $p_k^{\mathsf T}Ap_k$ 와 같다는 것이다. 공액기울기법의 A-공액성 $p_{k-1}^{\mathsf T}Ap_k=0$ 에서 다음 등식이 나온다.
 
 $$
 p_k^{\mathsf T}Ap_k=r_k^{\mathsf T}Ap_k=\delta_k+\beta_kr_k^{\mathsf T}Ap_{k-1}
@@ -132,9 +149,9 @@ $Ap_{k-1}=(r_{k-1}-r_k)/\alpha_{k-1}$ 이고 잔차끼리 직교하므로 $r_k^{
 # 활용
 
 - 분산 메모리 계산기의 큰 대칭 양정부호 계. [유한요소법](finite-element-method.md)으로 만든 강성행렬처럼 프로세서 수천 개에 나눠 푸는 계에서 쓴다. 과학 계산 라이브러리 PETSc(Portable, Extensible Toolkit for Scientific Computation)의 Krylov 풀이 모음에 잔차 바꾸기 판과 함께 들어 있다.
-- 전처리와의 결합. [전처리](preconditioning.md) 행렬 $M$ 을 쓰는 판에서는 $M^{-1}r_k$ 와 $M^{-1}w_k$ 를 점화식으로 갱신하고, 전처리 적용과 곱을 축약과 동시에 한다[^2]. 반복 하나의 시간은 축약 시간과, 곱과 전처리 적용을 더한 시간 가운데 긴 쪽이다.
-- [다항식 전처리](polynomial-preconditioning.md)와의 비교. 다항식 전처리는 곱 여러 번마다 축약을 한 번만 하도록 축약의 횟수를 줄이고, 파이프라인 판은 축약을 곱과 동시에 진행한다. 두 방법은 함께 쓸 수 있다.
-- [s 단계 공액기울기법](s-step-conjugate-gradient.md)과의 비교. s 단계 판은 반복 s 번의 축약을 한 번으로 묶어 축약의 횟수를 줄이고, 파이프라인 판은 반복마다 축약을 한 번 하되 곱과 동시에 진행한다.
+- 전처리와 결합. [전처리](preconditioning.md) 행렬 $M$ 을 쓰는 판에서는 $M^{-1}r_k$ 와 $M^{-1}w_k$ 를 점화식으로 갱신하고, 전처리 적용과 곱을 축약과 동시에 한다[^2]. 반복 하나의 시간은 축약 시간과, 곱과 전처리 적용을 더한 시간 가운데 긴 쪽이다.
+- [다항식 전처리](polynomial-preconditioning.md)와 비교. 다항식 전처리는 곱 여러 번마다 축약을 한 번만 하도록 축약의 횟수를 줄이고, 파이프라인 판은 축약을 곱과 동시에 진행한다. 두 방법은 함께 쓸 수 있다.
+- [s 단계 공액기울기법](s-step-conjugate-gradient.md)과 비교. s 단계 판은 반복 s 번의 축약을 한 번으로 묶어 축약의 횟수를 줄이고, 파이프라인 판은 반복마다 축약을 한 번 하되 곱과 동시에 진행한다.
 - 비대칭 계. [GMRES](gmres.md)(generalized minimal residual method)의 Arnoldi 직교화에도 같은 방법으로 곱과 축약을 겹친 파이프라인 GMRES 가 있다[^5].
 
 [^1]: A. T. Chronopoulos and C. W. Gear, "s-step iterative methods for symmetric linear systems", *Journal of Computational and Applied Mathematics* 25 (1989), 153–168.

@@ -6,19 +6,22 @@
 
 # 직관
 
-다음 계의 해는 $x^\ast=(0,1)$ 이다.
+다음 $A$ 와 $b$ 로 만든 계 $Ax=b$ 의 해는 $x^\ast=(0,1)$ 이다.
 
 $$
-A=\begin{pmatrix}2&1\cr 0&1\end{pmatrix},\qquad b=(1,1)
+\begin{gathered}
+A=\begin{pmatrix}2&1\cr 0&1\end{pmatrix} \cr
+b=(1,1)
+\end{gathered}
 $$
 
 첫 걸음의 전처리는 $M_1=\mathrm{diag}(2,1)$, 둘째 걸음은 $M_2=I$ 라 하자. 안쪽 풀이가 걸음마다 다른 근사를 준 경우다. 오른쪽 전처리 GMRES 처럼 $v_1=b/\Vert b\Vert=(1,1)/\sqrt2$ 에서 시작해, 전처리한 벡터 $z_1=M_1^{-1}v_1=(1/2,1)/\sqrt2$ 에 $A$ 를 곱하면 $Az_1=(2,1)/\sqrt2$ 다. $v_1$ 성분 $3/2$ 를 빼면 길이 $1/2$ 인 벡터가 남아 $v_2=(1,-1)/\sqrt2$ 다.
 
-둘째 걸음에서 $z_2=M_2^{-1}v_2=v_2$ 이고 $Az_2=v_2$ 이므로 더 늘어나는 방향이 없다. 두 걸음의 관계는 $Az_1=\frac32v_1+\frac12v_2$, $Az_2=v_2$ 이고, $A(y_1z_1+y_2z_2)=b=\sqrt2v_1$ 을 풀면 $y_1=2\sqrt2/3$, $y_2=-\sqrt2/3$ 이다.
+둘째 걸음에서 $z_2=M_2^{-1}v_2=v_2$ 이고 $Az_2=v_2$ 이므로 더 늘어나는 방향이 없다. 두 걸음의 관계는 $Az_1=(3/2)v_1+(1/2)v_2$, $Az_2=v_2$ 이고, $A(y_1z_1+y_2z_2)=b=\sqrt2v_1$ 을 풀면 $y_1=2\sqrt2/3$, $y_2=-\sqrt2/3$ 이다.
 
 오른쪽 전처리 GMRES 는 $x=M^{-1}(y_1v_1+y_2v_2)$ 로 해를 되찾는다. $y_1v_1+y_2v_2=(1/3,1)$ 이고, $M=M_1$ 이면 $x=(1/6,1)$, $M=I$ 이면 $x=(1/3,1)$ 이다. 잔차는 각각 $(-1/3,0)$, $(-2/3,0)$ 으로 둘 다 해가 아니다. 위의 $y$ 는 $z_1$, $z_2$ 에 대해 푼 계수인데, 한 행렬 $M^{-1}$ 은 $v_1$ 을 $z_1$ 로, $v_2$ 를 $z_2$ 로 동시에 보내지 않는다.
 
-저장해 둔 $z_1$, $z_2$ 로 직접 결합하면 다음이 나온다.
+저장해 둔 $z_1$, $z_2$ 로 직접 결합하면 다음 해가 나온다.
 
 $$
 x=y_1z_1+y_2z_2=\Bigl(\frac13,\frac23\Bigr)+\Bigl(-\frac13,\frac13\Bigr)=(0,1)
@@ -28,19 +31,22 @@ $$
 
 # 정의
 
-$x_0$ 을 초기 추측, $r_0=b-Ax_0$, $\beta=\Vert r_0\Vert$, $v_1=r_0/\beta$ 라 하자. $j=1,\dots,m$ 에서 걸음마다 정해지는 전처리 $M_j$ 로 $z_j=M_j^{-1}v_j$ 를 계산하고, $Az_j$ 를 $v_1,\dots,v_j$ 에 직교화해 $h_{ij}$ 와 $v_{j+1}$ 을 얻는다. $Z_m=(z_1,\dots,z_m)$, $V_{m+1}=(v_1,\dots,v_{m+1})$ 은 다음을 만족한다.
+$x_0$ 을 초기 추측, $r_0=b-Ax_0$, $\beta=\Vert r_0\Vert$, $v_1=r_0/\beta$ 라 하자. $j=1,\dots,m$ 에서 걸음마다 정해지는 전처리 $M_j$ 로 $z_j=M_j^{-1}v_j$ 를 계산하고, $Az_j$ 를 $v_1,\dots,v_j$ 에 직교화해 $h_{ij}$ 와 $v_{j+1}$ 을 얻는다. $Z_m=(z_1,\dots,z_m)$, $V_{m+1}=(v_1,\dots,v_{m+1})$ 은 다음 등식을 만족한다.
 
 $$
 AZ_m=V_{m+1}\tilde H_m
 $$
 
-여기서 $\tilde H_m$ 은 $(m+1)\times m$ 상 Hessenberg 행렬이다. 유연 GMRES 의 $m$ 번째 근사해는 다음이다[^1].
+여기서 $\tilde H_m$ 은 $(m+1)\times m$ 상 Hessenberg 행렬이다. 유연 GMRES 의 $m$ 번째 근사해는 다음 두 식으로 정한다[^1].
 
 $$
-x_m=x_0+Z_my_m,\qquad y_m=\mathop{\mathrm{argmin}}\_{y\in\mathbb R^m}\Vert\beta e_1-\tilde H_my\Vert
+\begin{gathered}
+x_m=x_0+Z_my_m \cr
+y_m=\arg\min\Vert\beta e_1-\tilde H_my\Vert
+\end{gathered}
 $$
 
-직관 절에서 $\beta=\sqrt2$ 이고 $h_{11}=3/2$, $h_{21}=1/2$, $h_{12}=0$, $h_{22}=1$, $h_{32}=0$ 이다. $\tilde H_2$ 의 위 $2\times 2$ 블록으로 $\beta e_1$ 을 정확히 풀어 $y_2=(2\sqrt2/3,-\sqrt2/3)$ 이 나온다. 절차는 다음과 같다.
+최소는 $y\in\mathbb R^m$ 전체에 걸쳐 잡는다. 직관 절에서 $\beta=\sqrt2$ 이고 $h_{11}=3/2$, $h_{21}=1/2$, $h_{12}=0$, $h_{22}=1$, $h_{32}=0$ 이다. $\tilde H_2$ 의 위 $2\times 2$ 블록으로 $\beta e_1$ 을 정확히 풀어 $y_2=(2\sqrt2/3,-\sqrt2/3)$ 이 나온다. 아래 코드가 그 절차다.
 
 ```javascript
 function flexibleGMRES(matVec, precond, b, x0, m) {
@@ -69,13 +75,13 @@ function flexibleGMRES(matVec, precond, b, x0, m) {
 
 ## 잔차의 최소성
 
-$x=x_0+Z_my$ 이면 $b-Ax=V_{m+1}(\beta e_1-\tilde H_my)$ 이고 $V_{m+1}$ 의 열이 정규직교이므로 다음이 성립한다.
+$x=x_0+Z_my$ 이면 $b-Ax=V_{m+1}(\beta e_1-\tilde H_my)$ 이고 $V_{m+1}$ 의 열이 정규직교이므로 다음 등식이 성립한다.
 
 $$
-\Vert b-Ax_m\Vert=\min_{y\in\mathbb R^m}\Vert b-A(x_0+Z_my)\Vert
+\Vert b-Ax_m\Vert=\min_y\Vert b-A(x_0+Z_my)\Vert
 $$
 
-$x_m$ 은 $x_0$ 에 $Z_m$ 의 열공간을 더한 집합 위에서 잔차의 길이가 가장 작은 점이다. 그 집합이 걸음마다 커지므로 $\Vert b-Ax_m\Vert$ 는 단조 감소한다. 다만 $Z_m$ 의 열공간은 일반적으로 어떤 행렬의 Krylov 부분공간도 아니어서, [Krylov 부분공간 방법](krylov-subspace-methods.md)의 다항식 꼴 수렴 상한은 그대로 쓰이지 않는다.
+최소는 $y\in\mathbb R^m$ 전체에 걸쳐 잡는다. $x_m$ 은 $x_0$ 에 $Z_m$ 의 열공간을 더한 집합 위에서 잔차의 길이가 가장 작은 점이다. 그 집합이 걸음마다 커지므로 $\Vert b-Ax_m\Vert$ 는 단조 감소한다. 다만 $Z_m$ 의 열공간은 일반적으로 어떤 행렬의 Krylov 부분공간도 아니어서, [Krylov 부분공간 방법](krylov-subspace-methods.md)의 다항식 꼴 수렴 상한은 그대로 쓰이지 않는다.
 
 ## 고정된 전처리에서
 

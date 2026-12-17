@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 59 / 272. 다음 문서는 60번 leslie-matrices.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 69 / 272. 다음 문서는 70번 gurarii-kadec-macaev-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -67,6 +67,16 @@
 | bicgstab | qquad, aligned, tfrac, 와의, 과의 제목, 닿, 다음과 같다, 다음을, 다음이, 도입 없는 블록 |
 | householder-reflection | 도입 없는 블록, 인라인 분수, qquad, 다음과 같다, 블록 뒤 조사, 와의, 수식 뒤 괄호, 과의 제목, 이스케이프 밑줄 |
 | perron-frobenius | 이스케이프 밑줄, 괄호 뒤 밑줄, 한 줄 블록, qquad, 인라인 합, 다음이, 증명의 요지, 쉼표 앞 공백 |
+| leslie-matrices | 한 줄 블록, 다음과 같다, 인라인 합, 인라인 분수, 블록의 합 범위 |
+| peter-weyl | 인라인 합, 인라인 분수, 자리, 블록 뒤 조사, qquad, 괄호 뒤 밑줄, 다음이, 인라인 직합, 도입 없는 블록 |
+| pipelined-conjugate-gradient | aligned, qquad, 자리, 다음을, 다음과 같다, 다음과 같이, 에서의, 증명의 요지, 다음이, 와의, 과의 |
+| power-iteration | qquad, 인라인 분수, 와의, 증명의 요지, 인라인 합, 다음이 |
+| chebyshev-filtered-subspace-iteration | 붙어, 도입 없는 블록, qquad, 다음을, 다음이, 와의 |
+| preconditioning | qquad, 자리, 각주 위치, 다음과 같다, 이스케이프 밑줄, 블록 뒤 조사, 으로의 |
+| flexible-gmres | qquad, 인라인 분수, 다음이, 다음을, 괄호 뒤 밑줄, 다음과 같다 |
+| incomplete-lu | 자리, 준위, qquad, 이스케이프 밑줄, 블록 뒤 조사, 각주 위치 |
+| quasi-minimal-residual | qquad, 인라인 분수, 다음과 같다, 괄호 뒤 밑줄, 다음이, 과의 제목, 와의, 붙인 |
+| rademacher-type | 붙여, 인라인 합, 블록 뒤 조사, 와의, 증명의 요지, 다음과 같다 |
 
 ## 남긴 문제
 

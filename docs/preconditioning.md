@@ -10,15 +10,18 @@
 
 $M = A$ 로 잡으면 계수행렬이 $I$ 가 되어 한 번에 끝나지만, $M^{-1}v$ 를 구하는 것이 원래 문제다. 그래서 $M$ 은 $A$ 에 가까우면서 $M^{-1}v$ 가 싸야 한다.
 
-대각 원소만 남긴 $M = \mathrm{diag}(A)$ 는 행마다 크기가 크게 다른 행렬의 조건수를 줄인다. 아래 왼쪽의 $A$ 는 고윳값이 약 $100.01$ 과 $0.99$ 여서 조건수가 약 $101$ 이다. $M = \mathrm{diag}(100, 1)$ 이면 아래 오른쪽의 $M^{-1}A$ 는 고윳값이 $1 \pm 1/10$ 이 되어 조건수가 $11/9$ 로 내려간다.
+대각 원소만 남긴 $M = \mathrm{diag}(A)$ 는 행마다 크기가 크게 다른 행렬의 조건수를 줄인다. 다음 두 행렬에서 첫째인 $A$ 는 고윳값이 약 $100.01$ 과 $0.99$ 여서 조건수가 약 $101$ 이다. $M = \mathrm{diag}(100, 1)$ 이면 둘째인 $M^{-1}A$ 는 고윳값이 $1 \pm 1/10$ 이 되어 조건수가 $11/9$ 로 내려간다.
 
 $$
-A = \begin{pmatrix}100&1\cr 1&1\end{pmatrix},\qquad M^{-1}A = \begin{pmatrix}1&1/100\cr 1&1\end{pmatrix}
+\begin{gathered}
+A = \begin{pmatrix}100&1\cr 1&1\end{pmatrix} \cr
+M^{-1}A = \begin{pmatrix}1&1/100\cr 1&1\end{pmatrix}
+\end{gathered}
 $$
 
-5점 차분 행렬에서는 대각이 전부 $4/h^2$ 로 같아 $M^{-1}A$ 가 $A$ 의 상수배가 되고 조건수가 줄지 않는다. 격자점 사이의 이웃 관계를 담으려면 소거를 해야 하는데, 소거는 $0$ 이던 자리를 채운다. 그래서 채움을 $A$ 의 $0$ 아닌 자리로 제한하고 나머지는 버린다.
+5점 차분 행렬에서는 대각이 전부 $4/h^2$ 로 같아 $M^{-1}A$ 가 $A$ 의 상수배가 되고 조건수가 줄지 않는다. 격자점 사이의 이웃 관계를 담으려면 소거를 해야 하는데, 소거는 $0$ 이던 성분에 값을 채운다. 그래서 채움을 $A$ 에서 $0$ 이 아닌 위치로 제한하고 나머지는 버린다.
 
-남는 $M = LL^{\top}$ 는 $A$ 와 같은 자리에만 $0$ 아닌 성분을 갖고, $M^{-1}v$ 는 삼각계를 두 번 풀어 얻는다. 버린 성분이 작으면 $M$ 이 $A$ 에 가깝고, 격자 문제의 조건수가 $h^{-1}$ 규모까지 내려간다.[^1]
+남는 $M = LL^{\top}$ 는 $A$ 와 같은 위치에만 $0$ 아닌 성분을 갖고, $M^{-1}v$ 는 삼각계를 두 번 풀어 얻는다. 버린 성분이 작으면 $M$ 이 $A$ 에 가깝고, 격자 문제의 조건수가 $h^{-1}$ 규모까지 내려간다[^1].
 
 # 정의
 
@@ -27,18 +30,25 @@ $$
 가역행렬 $M$ 에 대해 다음 세 계를 각각 **왼쪽 전처리(left preconditioning)**, **오른쪽 전처리(right preconditioning)**, **양쪽 전처리(split preconditioning)** 라 한다.
 
 $$
-M^{-1}Ax = M^{-1}b, \qquad AM^{-1}y = b \thinspace\thinspace (x = M^{-1}y), \qquad L^{-1}AL^{-\top}y = L^{-1}b
+\begin{gathered}
+M^{-1}Ax = M^{-1}b \cr
+AM^{-1}y = b \cr
+L^{-1}AL^{-\top}y = L^{-1}b
+\end{gathered}
 $$
 
-셋째 형태는 $M = LL^{\top}$ 로 쪼갤 때 쓴다. $M$ 을 **전처리 행렬(preconditioner)** 이라 한다.
+둘째 계에서는 $x = M^{-1}y$ 로 해를 되찾는다. 셋째 형태는 $M = LL^{\top}$ 로 쪼갤 때 쓴다. $M$ 을 **전처리 행렬(preconditioner)** 이라 한다.
 
-직관 절의 $A$ 와 $M = \mathrm{diag}(100,1)$ 에서 왼쪽 전처리의 계수행렬은 다음과 같다.
+직관 절의 $A$ 와 $M = \mathrm{diag}(100,1)$ 에서 $A$ 와 왼쪽 전처리의 계수행렬은 다음 두 행렬이다.
 
 $$
-A = \begin{pmatrix}100&1\cr 1&1\end{pmatrix},\qquad M^{-1}A = \begin{pmatrix}1&1/100\cr 1&1\end{pmatrix}
+\begin{gathered}
+A = \begin{pmatrix}100&1\cr 1&1\end{pmatrix} \cr
+M^{-1}A = \begin{pmatrix}1&1/100\cr 1&1\end{pmatrix}
+\end{gathered}
 $$
 
-$L = \mathrm{diag}(10, 1)$ 로 쪼개면 양쪽 전처리의 계수행렬은 다음과 같다.
+$L = \mathrm{diag}(10, 1)$ 로 쪼개면 양쪽 전처리의 계수행렬은 다음 행렬이다.
 
 $$
 L^{-1}AL^{-\top} = \begin{pmatrix}1&1/10\cr 1/10&1\end{pmatrix}
@@ -80,29 +90,29 @@ $A$ 가 대칭 양정부호이면 양쪽 전처리의 계수행렬 $L^{-1}AL^{-\
 
 ## 스펙트럼 등가
 
-**정리.** $A$ 와 $M$ 이 대칭 양정부호이고 모든 $x \neq 0$ 에서
+**정리.** $A$ 와 $M$ 이 대칭 양정부호이고 모든 $x \neq 0$ 에서 다음 부등식이 성립한다고 하자.
 
 $$
-c\_1 \thinspace x^{\top} M x \thinspace\le\thinspace x^{\top} A x \thinspace\le\thinspace c\_2 \thinspace x^{\top} M x
+c_1 \thinspace x^{\top} M x \thinspace\le\thinspace x^{\top} A x \thinspace\le\thinspace c_2 \thinspace x^{\top} M x
 $$
 
-이면 $\kappa(M^{-1}A) \le c\_2/c\_1$ 이다.
+그러면 $\kappa(M^{-1}A) \le c_2/c_1$ 이다.
 
-$M^{-1}A$ 는 $M$-내적에서 대칭이므로 고윳값이 [실수](real-numbers.md)이고 [Rayleigh 몫](rayleigh-quotient.md) $x^{\top}Ax / x^{\top}Mx$ 의 범위 안에 있다. 그 범위가 $\lbrack c\_1, c\_2\rbrack$ 이다. ∎
+$M^{-1}A$ 는 $M$-내적에서 대칭이므로 고윳값이 [실수](real-numbers.md)이고 [Rayleigh 몫](rayleigh-quotient.md) $x^{\top}Ax / x^{\top}Mx$ 의 범위 안에 있다. 그 범위가 $\lbrack c_1, c_2\rbrack$ 이다. ∎
 
-이 조건을 만족하는 $A$ 와 $M$ 을 **스펙트럼 등가(spectrally equivalent)** 라 한다. 직관 절의 예에서는 $c\_1 = 9/10$, $c\_2 = 11/10$ 이다.
+이 조건을 만족하는 $A$ 와 $M$ 을 **스펙트럼 등가(spectrally equivalent)** 라 한다. 직관 절의 예에서는 $c_1 = 9/10$, $c_2 = 11/10$ 이다.
 
-반복 횟수는 $\sqrt{c\_2/c\_1}$ 에 비례하므로, 격자 간격에 무관한 $c\_1, c\_2$ 를 주는 $M$ 을 찾는 것이 전처리 설계의 목표다.
+반복 횟수는 $\sqrt{c_2/c_1}$ 에 비례하므로, 격자 간격에 무관한 $c_1, c_2$ 를 주는 $M$ 을 찾는 것이 전처리 설계의 목표다.
 
 ## 고전적 분할
 
-$A = D - E - F$ 를 대각, 아래삼각, 위삼각으로의 분할이라 할 때 $M = D$ 가 Jacobi, $M = D - E$ 가 Gauss–Seidel, $M = (D - \omega E)D^{-1}(D - \omega F)/(2 - \omega)$ 가 SSOR(symmetric successive over-relaxation) 전처리다. 직관 절의 $M = \mathrm{diag}(A)$ 가 Jacobi 전처리다.
+$A = D - E - F$ 를 대각, 아래삼각, 위삼각 부분으로 나눈 분할이라 할 때 $M = D$ 가 Jacobi, $M = D - E$ 가 Gauss–Seidel, $M = (D - \omega E)D^{-1}(D - \omega F)/(2 - \omega)$ 가 SSOR(symmetric successive over-relaxation) 전처리다. 직관 절의 $M = \mathrm{diag}(A)$ 가 Jacobi 전처리다.
 
-같은 $M$ 이 [정지 반복법](stationary-iterative-methods.md) $x\_{k+1} = x\_k + M^{-1}(b - Ax\_k)$ 를 정의한다. 이 반복은 $\rho(I - M^{-1}A) \lt 1$ 일 때 수렴하고, 여기서 $\rho$ 는 스펙트럼 반지름(spectral radius)이다. 전처리로 쓸 때는 수렴이 아니라 $M^{-1}A$ 의 고윳값이 모이는지만 문제가 된다.
+같은 $M$ 이 [정지 반복법](stationary-iterative-methods.md) $x_{k+1} = x_k + M^{-1}(b - Ax_k)$ 를 정의한다. 이 반복은 $\rho(I - M^{-1}A) \lt 1$ 일 때 수렴하고, 여기서 $\rho$ 는 스펙트럼 반지름(spectral radius)이다. 전처리로 쓸 때는 수렴이 아니라 $M^{-1}A$ 의 고윳값이 모이는지만 문제가 된다.
 
 ## 불완전 분해
 
-$0$ 아닌 성분을 둘 자리의 집합을 정하고 [Gauss 소거](gaussian-elimination.md)를 하되 그 밖에 생기는 값을 버린 것이 [불완전 LU 분해](incomplete-lu.md)(incomplete lower–upper factorization)다. 대칭 양정부호에서 같은 절차를 Cholesky 분해에 적용한 것이 불완전 Cholesky 분해(incomplete Cholesky factorization)이고, 직관 절의 $M = LL^{\top}$ 가 이것이다.
+$0$ 아닌 성분을 둘 위치의 집합을 정하고 [Gauss 소거](gaussian-elimination.md)를 하되 그 밖에 생기는 값을 버린 것이 [불완전 LU 분해](incomplete-lu.md)(incomplete lower–upper factorization)다. 대칭 양정부호에서 같은 절차를 Cholesky 분해에 적용한 것이 불완전 Cholesky 분해(incomplete Cholesky factorization)이고, 직관 절의 $M = LL^{\top}$ 가 이것이다.
 
 버린 값 때문에 $LU$ 가 $A$ 와 같지 않지만 저장량이 $A$ 와 같은 차수로 고정되고 $M^{-1}v$ 가 삼각계 두 번 풀이로 계산된다. 무늬를 넓히면 $M$ 이 $A$ 에 가까워지는 대신 저장량이 늘어난다.
 

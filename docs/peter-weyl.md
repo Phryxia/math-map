@@ -6,32 +6,32 @@
 
 # 직관
 
-유한군에서 임의의 내적 $\langle\cdot,\cdot\rangle_0$ 을 군 평균 $\frac1{\lvert G\rvert}\sum_{g\in G}\langle gu,gv\rangle_0$ 으로 대칭화하면 불변 내적이 나온다. 그러면 표현이 유니터리가 되고 부분표현의 직교보공간이 다시 부분표현이므로 완전가약성이 따라온다. 콤팩트 군에서는 이 합을 Haar 적분 $\int_G\langle gu,gv\rangle_0\thinspace dg$ 로 바꾸며, [콤팩트성](compactness.md)은 측도의 전체 질량이 유한해야 평균이 정의되는 자리에 쓰인다. $G=\mathbb R$ 에서는 전체 질량이 무한이어서 이 논법이 무너지고, 유니터리 표현이 직합이 아니라 직적분으로 분해되어 [연속 스펙트럼](bounded-operators.md)이 나온다.
+유한군에서 임의의 내적 $\langle\cdot,\cdot\rangle_0$ 을 군 평균으로 대칭화하면 불변 내적이 나온다. 군 평균은 $\langle gu,gv\rangle_0$ 을 모든 $g\in G$ 에 대해 더해 $\lvert G\rvert$ 로 나눈 값이다. 그러면 표현이 유니터리가 되고 부분표현의 직교보공간이 다시 부분표현이므로 완전가약성이 따라온다. 콤팩트 군에서는 이 합을 Haar 적분 $\int_G\langle gu,gv\rangle_0\thinspace dg$ 로 바꾼다. 평균이 정의되려면 측도의 전체 질량이 유한해야 하고, [콤팩트성](compactness.md)이 그 조건을 준다. $G=\mathbb R$ 에서는 전체 질량이 무한이어서 이 논법이 무너지고, 유니터리 표현이 직합이 아니라 직적분으로 분해되어 [연속 스펙트럼](bounded-operators.md)이 나온다.
 
 콤팩트 Lie 군에서 이 적분에 쓰는 불변 [측도](measure.md)가 [Haar 측도](haar-measure.md)이고, 함수들은 [Hilbert 공간](hilbert-spaces.md) $L^2(G)$ 의 원소로 다룬다.
 
 표현 $\rho:G\to\mathrm{GL}(V)$ 와 기저를 고정하면 함수 $\rho_{ij}(g)$ 가 나오고 이것이 행렬계수다. $G=S^1$ 이고 $\rho_n(\theta)=e^{in\theta}$ 이면 행렬계수가 $e^{in\theta}$ 자신이므로, Fourier 급수는 모든 $L^2$ 함수가 행렬계수의 급수라는 진술이다. $S^1$ 의 기약표현은 $\rho_n$ 들뿐이고 모두 1 차원이다.
 
-회전군에서는 차원이 $2l+1$ 인 기약표현마다 행렬계수가 $(2l+1)^2$ 개 나오고, 이것들이 같은 자리를 채운다. 유한군에서도 기약표현마다 $(\dim V_i)^2$ 개의 행렬계수가 나오고, 그 개수를 더하면 $\lvert G\rvert=\sum(\dim V_i)^2$ 이다.
+회전군에서는 차원이 $2l+1$ 인 기약표현마다 행렬계수가 $(2l+1)^2$ 개 나오고, 이것들이 Fourier 급수의 $e^{in\theta}$ 와 같은 역할을 한다. 유한군에서도 기약표현마다 $(\dim V_i)^2$ 개의 행렬계수가 나오고, 그 개수를 모든 기약표현에 걸쳐 더하면 $\lvert G\rvert$ 가 된다.
 
 # 정의
 
 ## Haar 측도
 
-국소 콤팩트 [위상군](topological-groups.md) $G$ 위의 Radon 측도 가운데 왼쪽 평행이동에 대해 불변인 것
+국소 콤팩트 [위상군](topological-groups.md) $G$ 위의 Radon 측도 가운데 왼쪽 평행이동에 대해 불변인 것, 곧 다음 등식을 만족하는 것을 **Haar 측도(Haar measure)** 라 한다.
 
 $$
-\int_Gf(hg)\thinspace dg=\int_Gf(g)\thinspace dg\qquad(\forall h\in G)
+\int_Gf(hg)\thinspace dg=\int_Gf(g)\thinspace dg
 $$
 
-을 **Haar 측도(Haar measure)** 라 한다. $G$ 가 콤팩트이면 $\int_G1\thinspace dg=1$ 로 정규화한다.
+이 등식은 모든 $h\in G$ 에 대해 성립해야 한다. $G$ 가 콤팩트이면 $\int_G1\thinspace dg=1$ 로 정규화한다.
 
 - 유한군에서는 각 점에 $1/\lvert G\rvert$ 를 주는 측도다.
 - $S^1$ 에서는 $d\theta/2\pi$ 다.
 
 ## 행렬계수와 지표
 
-유한차원 표현 $(\rho,V)$ 와 기저를 고정해 얻는 함수 $\rho_{ij}(g)=\big(\rho(g)\big)\_{ij}$ 를 **행렬계수(matrix coefficient)** 라 하고, $\chi_\rho(g)=\mathrm{tr}\rho(g)$ 를 **지표(character)** 라 한다. 켤레불변인 함수를 **류함수(class function)** 라 한다.
+유한차원 표현 $(\rho,V)$ 와 기저를 고정해 얻는 함수, 곧 $\rho(g)$ 의 $(i,j)$ 성분 $\rho_{ij}(g)$ 를 **행렬계수(matrix coefficient)** 라 하고, $\chi_\rho(g)=\mathrm{tr}\rho(g)$ 를 **지표(character)** 라 한다. 켤레불변인 함수를 **류함수(class function)** 라 한다.
 
 - $S^1$ 의 $\rho_n(\theta)=e^{in\theta}$ 는 행렬계수와 지표가 모두 $e^{in\theta}$ 다.
 - $\mathrm{SU}(2)$ 의 표준 2 차원 표현에서 $g=\mathrm{diag}(e^{i\theta},e^{-i\theta})$ 의 지표는 $2\cos\theta$ 이고, 지표는 켤레불변이므로 류함수다.
@@ -40,7 +40,7 @@ $$
 
 ## Haar 측도의 존재와 직교관계
 
-국소 콤팩트 위상군에는 Haar 측도가 상수배를 빼고 유일하게 존재한다. $G$ 가 콤팩트이면 Haar 측도는 유한이고 오른쪽 불변이기도 하다(유니모듈러, unimodular). 기약표현의 지표는 콤팩트 군에서도 유한군과 같은 직교관계를 만족한다.
+국소 콤팩트 위상군에는 Haar 측도가 상수배를 빼고 유일하게 존재한다. $G$ 가 콤팩트이면 Haar 측도는 유한이고 오른쪽 불변이기도 하다(유니모듈러, unimodular). 기약표현의 지표는 콤팩트 군에서도 유한군과 같은 다음 직교관계를 만족한다.
 
 $$
 \int_G\chi_i(g)\overline{\chi_j(g)}\thinspace dg=\delta_{ij}
@@ -48,15 +48,19 @@ $$
 
 ## 정리의 세 형태
 
-콤팩트 군 $G$ 에 대해 다음이 성립한다.
+콤팩트 군 $G$ 에 대해 다음 세 형태가 성립한다.
 
 - 대수적 형태. 모든 기약 유니터리 표현은 유한차원이고, 동형류가 가산개다. 모든 유니터리 표현은 기약표현의 Hilbert 직합이다.
-- 해석적 형태. 행렬계수들이 $C(G)$ 에서 균등노름으로 조밀하고, $L^2(G)$ 의 정규직교기저를 이룬다. 곧
+- 해석적 형태. 행렬계수들이 $C(G)$ 에서 균등노름으로 조밀하고, $L^2(G)$ 의 정규직교기저를 이룬다. 곧 $L^2(G)$ 는 다음 두 식이 말하는 분해를 갖는다.
 
 $$
-L^2(G)=\widehat{\bigoplus_{i\in\hat G}}\thinspace\mathrm{End}(V_i),\qquad
+\begin{gathered}
+L^2(G)=\widehat{\bigoplus}\thinspace\mathrm{End}(V_i) \cr
 \dim\mathrm{End}(V_i)=(\dim V_i)^2
+\end{gathered}
 $$
+
+직합은 기약표현의 동형류 $i\in\hat G$ 전체에 걸치고, 모자는 Hilbert 공간으로 완비화한 것을 뜻한다.
 
 - 구조적 형태. $G$ 가 콤팩트 Lie 군이면 충실한 유한차원 표현이 존재한다. 곧 모든 콤팩트 Lie 군은 어떤 $\mathrm U(n)$ 의 닫힌 부분군이다.
 
@@ -73,7 +77,7 @@ $$
 | $\mathrm{SO}(3)$ | 정수 스핀 $\ell$ 의 $(2\ell+1)$ 차원 | 구면조화함수 전개 |
 | 유한군 $G$ | $V_i$ | 정칙표현 분해 |
 
-$\mathrm{SO}(3)$ 의 경우 $L^2(S^2)=L^2(\mathrm{SO}(3)/\mathrm{SO}(2))$ 이므로 $\mathrm{SO}(2)$ 불변 벡터만 남고, 각 $\ell$ 에서 1 차원씩 기여해 $\bigoplus_\ell V_\ell$ 이 된다. 구면조화함수 $Y_\ell^m$ 이 정확히 그 기저다.
+$\mathrm{SO}(3)$ 의 경우 $L^2(S^2)=L^2(\mathrm{SO}(3)/\mathrm{SO}(2))$ 이므로 $\mathrm{SO}(2)$ 불변 벡터만 남고, 각 $\ell$ 에서 1 차원씩 기여해 모든 $\ell$ 에 걸친 $V_\ell$ 의 직합이 된다. 구면조화함수 $Y_\ell^m$ 이 정확히 그 기저다.
 
 ## 콤팩트가 아닌 군
 
@@ -89,7 +93,7 @@ $\mathrm{SO}(3)$ 의 경우 $L^2(S^2)=L^2(\mathrm{SO}(3)/\mathrm{SO}(2))$ 이므
 
 ## 비가환 Fourier 해석
 
-군 위의 함수를 기약표현으로 전개하는 것이 비가환 Fourier 변환이다.
+군 위의 함수를 기약표현으로 전개하는 것이 비가환 Fourier 변환이고, 그 변환은 다음 식이다.
 
 $$
 \hat f(\rho)=\int_Gf(g)\rho(g)^{-1}dg\in\mathrm{End}(V_\rho)

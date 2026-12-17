@@ -6,9 +6,11 @@
 
 # 직관
 
-개체를 어린 개체와 어른 두 나이대로 나누고, 해 $t$ 의 두 수를 열벡터 $x_t=(y_t,a_t)$ 로 쓴다. 어린 개체는 하나씩, 어른은 넷씩 새끼를 낳고, 어린 개체의 절반이 살아 어른이 되며 어른은 번식 뒤 죽는다. 다음 해의 수는 다음과 같다.
+개체를 어린 개체와 어른 두 나이대로 나누고, 해 $t$ 의 두 수를 열벡터 $x_t=(y_t,a_t)$ 로 쓴다. 어린 개체는 하나씩, 어른은 넷씩 새끼를 낳고, 어린 개체의 절반이 살아 어른이 되며 어른은 번식 뒤 죽는다. 그래서 다음 해의 수는 다음 식으로 정해진다.
 
-$$\begin{pmatrix}y_{t+1}\cr a_{t+1}\end{pmatrix}=\begin{pmatrix}1&4\cr 1/2&0\end{pmatrix}\begin{pmatrix}y_t\cr a_t\end{pmatrix}$$
+$$
+\begin{pmatrix}y_{t+1}\cr a_{t+1}\end{pmatrix}=\begin{pmatrix}1&4\cr 1/2&0\end{pmatrix}\begin{pmatrix}y_t\cr a_t\end{pmatrix}
+$$
 
 어린 개체 $10$ 마리에서 시작하면 $(10,0)$, $(10,5)$, $(30,5)$, $(50,15)$, $(110,25)$, $(210,55)$ 가 된다. 총수는 $10,15,35,65,135,265$ 로 해마다 두 배에 가까워지고, 어린 개체와 어른의 비는 $210:55\approx 3.8$ 에서 $4$ 로 다가간다. 행렬의 고윳값은 $\lambda^2-\lambda-2=0$ 의 근 $2$ 와 $-1$ 이고, 고윳값 $2$ 의 고유벡터가 $(4,1)$ 이다.
 
@@ -28,9 +30,11 @@ $f_k\gt 0$ 이면 $L$ 은 기약이고, 서로 이웃한 두 나이대에서 $f_
 
 나이대 $i$ 까지 살아남는 비율을 $\ell_1=1$, $\ell_i=s_1\cdots s_{i-1}$ 로 두면 $\lambda$ 는 다음 방정식의 유일한 양의 근이다.
 
-$$\sum_{i=1}^k f_i\thinspace\ell_i\thinspace\lambda^{-i}=1$$
+$$
+\sum f_i\thinspace\ell_i\thinspace\lambda^{-i}=1
+$$
 
-특성다항식 $\det(\lambda I-L)$ 을 첫 행으로 전개하면 $\lambda^k-\sum_i f_i\ell_i\lambda^{k-i}$ 이므로 이 방정식이 나온다. 좌변이 $\lambda\gt 0$ 에서 감소하므로 양의 근은 하나다. 직관 절에서는 $1\cdot 1/2+4\cdot\frac12/4=1$ 로 $\lambda=2$ 가 근이다. 좌변에 $\lambda=1$ 을 넣은 값 $\sum_i f_i\ell_i$ 는 한 개체가 평생 낳는 새끼 수의 평균이고, 이 값이 $1$ 보다 큰 것과 $\lambda\gt 1$ 이 동치다.
+합은 $i=1$ 부터 $k$ 까지 걸친다. 특성다항식 $\det(\lambda I-L)$ 을 첫 행으로 전개하면 $\lambda^k$ 에서 각 $i$ 의 $f_i\ell_i\lambda^{k-i}$ 를 모두 뺀 식이 되므로 이 방정식이 나온다. 좌변이 $\lambda\gt 0$ 에서 감소하므로 양의 근은 하나다. 직관 절에서는 $1\cdot (1/2)+4\cdot(1/2)/4=1$ 로 $\lambda=2$ 가 근이다. 좌변에 $\lambda=1$ 을 넣은 값, 곧 $f_i\ell_i$ 를 모두 더한 값은 한 개체가 평생 낳는 새끼 수의 평균이고, 이 값이 $1$ 보다 큰 것과 $\lambda\gt 1$ 이 동치다.
 
 ## 안정 나이 분포의 식
 
