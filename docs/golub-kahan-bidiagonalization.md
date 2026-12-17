@@ -8,7 +8,7 @@ $$
 A=\begin{pmatrix}1&3&4\cr 0&1&0\cr 0&0&1\end{pmatrix}
 $$
 
-이중대각화는 특이값을 바꾸지 않는 직교 변환만으로 $A$ 를 다음처럼 성분이 두 줄뿐인 꼴로 만들고, 특이값 계산은 이 작은 꼴에서 반복한다.
+이중대각화는 특이값을 바꾸지 않는 직교 변환만으로 $A$ 를 다음 행렬처럼 성분이 두 줄뿐인 꼴로 만들고, 특이값 계산은 이 작은 꼴에서 반복한다.
 
 $$
 \begin{pmatrix}1&-5&0\cr 0&1&0\cr 0&0&1\end{pmatrix}
@@ -18,13 +18,13 @@ $$
 
 [특이값 분해](singular-value-decomposition.md)의 특이값은 $U^{\mathsf T}AV$ 꼴의 변환, 곧 왼쪽과 오른쪽에 직교행렬을 곱해도 바뀌지 않는다. 그래서 $A$ 의 0 아닌 성분을 직교 변환으로 최대한 지운 뒤 특이값을 구한다. 지우는 도구는 [Householder 반사](householder-reflection.md)다.
 
-$A$ 의 첫 열은 이미 대각 아래가 $0$ 이다. 첫 행의 대각 오른쪽 $(3,4)$ 는 오른쪽에서 곱하는 반사로 지운다. 둘째와 셋째 좌표에서 Householder 벡터 $v=(8,4)$ 의 반사는 다음과 같다.
+$A$ 의 첫 열은 이미 대각 아래가 $0$ 이다. 첫 행의 대각 오른쪽 $(3,4)$ 는 오른쪽에서 곱하는 반사로 지운다. 둘째와 셋째 좌표에서 Householder 벡터 $v=(8,4)$ 의 반사는 다음 행렬이다.
 
 $$
 H=\begin{pmatrix}-3/5&-4/5\cr -4/5&3/5\end{pmatrix}
 $$
 
-이 반사를 열에 곱하면 $(3,4)$ 가 $(-5,0)$ 이 된다. 첫 열은 이 반사에 걸리지 않으므로 그 열의 $0$ 은 그대로다.
+이 반사를 열에 곱하면 $(3,4)$ 가 $(-5,0)$ 이 된다. 첫 열은 이 반사에 걸리지 않으므로 그 열의 $0$ 은 그대로다. 곱한 결과는 다음 행렬이다.
 
 $$
 A\begin{pmatrix}1&0\cr 0&H\end{pmatrix}=\begin{pmatrix}1&-5&0\cr 0&-3/5&-4/5\cr 0&-4/5&3/5\end{pmatrix}
@@ -36,13 +36,13 @@ $$
 
 $m\times n$ 행렬 $B$ ($m\ge n$) 가 $i\ne j$ 이고 $j\ne i+1$ 인 모든 성분이 $0$ 이면 $B$ 를 **위 이중대각행렬(upper bidiagonal matrix)** 이라 한다. 대각 성분을 $d_1,\dots,d_n$, 위 대각 성분을 $f_1,\dots,f_{n-1}$ 로 쓴다. 직관 절의 결과는 $d=(1,1,1)$, $f=(-5,0)$ 이다.
 
-$m\times n$ 실행렬 $A$ ($m\ge n$) 를 직교행렬 $U$ ($m\times m$), $V$ ($n\times n$) 와 위 이중대각행렬 $B$ 로
+$m\times n$ 실행렬 $A$ ($m\ge n$) 를 직교행렬 $U$ ($m\times m$), $V$ ($n\times n$) 와 위 이중대각행렬 $B$ 로 다음 등식처럼 쓰는 것을 $A$ 의 이중대각화라 한다.
 
 $$
 A=UBV^{\mathsf T}
 $$
 
-로 쓰는 것을 $A$ 의 이중대각화라 한다. Golub–Kahan 이중대각화는 $U$ 와 $V$ 를 Householder 반사의 곱으로 만드는 다음 절차다[^1].
+Golub–Kahan 이중대각화는 $U$ 와 $V$ 를 Householder 반사의 곱으로 만드는 다음 절차다[^1].
 
 ```javascript
 // k = 1..n. 왼쪽 반사로 k 열의 대각 아래를, 오른쪽 반사로 k 행의 위 대각 오른쪽을 지운다
@@ -62,9 +62,9 @@ for (let k = 1; k <= n; k++) {
 
 ## 존재와 연산량
 
-모든 $m\times n$ 실행렬 ($m\ge n$) 은 이중대각화를 갖는다. 위 절차가 왼쪽 반사 $n$ 개와 오른쪽 반사 $n-2$ 개로 $B$ 를 만들기 때문이다. 연산량은 $U$, $V$ 를 행렬로 만들지 않을 때 약 $4mn^2-\frac43 n^3$ 번이다[^1].
+모든 $m\times n$ 실행렬 ($m\ge n$) 은 이중대각화를 갖는다. 위 절차가 왼쪽 반사 $n$ 개와 오른쪽 반사 $n-2$ 개로 $B$ 를 만들기 때문이다. 연산량은 $U$, $V$ 를 행렬로 만들지 않을 때 약 $4mn^2-4n^3/3$ 번이다[^1].
 
-$m$ 이 $n$ 보다 훨씬 크면 먼저 [행렬 분해](matrix-factorizations.md)의 QR 분해(orthogonal-triangular decomposition) $A=QR$ 을 하고 $n\times n$ 의 $R$ 을 이중대각화한다. 연산량은 약 $2mn^2+2n^3$ 번이고 $m\gt\frac53 n$ 이면 이쪽이 적다[^2].
+$m$ 이 $n$ 보다 훨씬 크면 먼저 [행렬 분해](matrix-factorizations.md)의 QR 분해(orthogonal-triangular decomposition) $A=QR$ 을 하고 $n\times n$ 의 $R$ 을 이중대각화한다. 연산량은 약 $2mn^2+2n^3$ 번이고 $m\gt 5n/3$ 이면 이쪽이 적다[^2].
 
 ## 특이값의 보존
 
@@ -80,9 +80,9 @@ $$
 
 $B$ 를 직교 변환 유한 번으로 대각행렬로 만들 수는 없다. 대각행렬이 되면 대각 성분이 특이값이고, 특이값의 제곱은 $n$ 차 다항식 $\det(B^{\mathsf T}B-tI)$ 의 근이라 일반적으로 사칙연산과 거듭제곱근의 유한 번 조합으로 쓰이지 않는다. 그래서 특이값은 $B$ 에서 시작하는 반복으로 구하고, 이중대각 꼴은 그 반복이 유지하는 꼴이다.
 
-## 삼중대각행렬과의 관계
+## 삼중대각행렬과 비교
 
-$B^{\mathsf T}B$ 는 대칭 삼중대각행렬이다. 크기 $2n$ 의 행렬 $H$ 를 다음과 같이 둔다.
+$B^{\mathsf T}B$ 는 대칭 삼중대각행렬이다. 크기 $2n$ 의 행렬 $H$ 를 다음 행렬로 둔다.
 
 $$
 H=\begin{pmatrix}0&B\cr B^{\mathsf T}&0\end{pmatrix}
@@ -96,13 +96,16 @@ $H$ 의 행과 열을 $1,n+1,2,n+2,\dots$ 순으로 재배열하면 대각이 $0
 
 ## Lanczos 이중대각화
 
-$U$ 와 $V$ 의 첫 열들을 차례로 정하는 점화식으로도 이중대각행렬을 얻는다. $\beta_1u_1=b$ 에서 시작해
+$U$ 와 $V$ 의 첫 열들을 차례로 정하는 점화식으로도 이중대각행렬을 얻는다. $\beta_1u_1=b$ 에서 시작해 다음 점화식을 따른다.
 
 $$
-\alpha_kv_k=A^{\mathsf T}u_k-\beta_kv_{k-1},\qquad \beta_{k+1}u_{k+1}=Av_k-\alpha_ku_k
+\begin{gathered}
+\alpha_kv_k=A^{\mathsf T}u_k-\beta_kv_{k-1}\cr
+\beta_{k+1}u_{k+1}=Av_k-\alpha_ku_k
+\end{gathered}
 $$
 
-로 두고 $\alpha_k$, $\beta_{k+1}$ 은 각 벡터의 길이를 $1$ 로 맞추는 양수로 잡는다[^1]. 이 절차는 $A$ 와 $A^{\mathsf T}$ 를 벡터에 곱하는 계산만 쓰므로 큰 희소 행렬(sparse matrix)에 쓴다. 생성하는 $u_k$ 와 $v_k$ 는 $AA^{\mathsf T}$ 와 $A^{\mathsf T}A$ 의 [Krylov 부분공간](krylov-subspace-methods.md)의 정규직교기저이고, $\alpha$ 와 $\beta$ 가 이중대각행렬의 성분이다.
+$\alpha_k$, $\beta_{k+1}$ 은 각 벡터의 길이를 $1$ 로 맞추는 양수로 잡는다[^1]. 이 절차는 $A$ 와 $A^{\mathsf T}$ 를 벡터에 곱하는 계산만 쓰므로 큰 희소 행렬(sparse matrix)에 쓴다. 생성하는 $u_k$ 와 $v_k$ 는 $AA^{\mathsf T}$ 와 $A^{\mathsf T}A$ 의 [Krylov 부분공간](krylov-subspace-methods.md)의 정규직교기저이고, $\alpha$ 와 $\beta$ 가 이중대각행렬의 성분이다.
 
 # 활용
 

@@ -8,10 +8,13 @@ LSMR 은 LSQR 과 같은 부분공간에서 판정값 자체를 최소화하므�
 
 # 직관
 
-다음 $A$ 와 $b$ 에서 해는 $x=(3,1/3)$ 이다.
+다음 행렬 $A$ 와 벡터 $b$ 에서 해는 $x=(3,1/3)$ 이다.
 
 $$
-A=\begin{pmatrix}1&0\cr 0&3\end{pmatrix},\qquad b=(3,1)
+\begin{gathered}
+A=\begin{pmatrix}1&0\cr 0&3\end{pmatrix}\cr
+b=(3,1)
+\end{gathered}
 $$
 
 첫 단계의 근사해는 $A^{\mathsf T}b=(3,3)$ 방향, 곧 $x=y(1,1)$ 꼴에서 고른다. 이때 잔차는 $r=(3-y,1-3y)$ 이고 $A^{\mathsf T}r=(3-y,3-9y)$ 다.
@@ -24,25 +27,37 @@ LSMR 은 $\Vert A^{\mathsf T}r\Vert^2=(3-y)^2+(3-9y)^2$ 을 최소화한다. $y=
 
 # 정의
 
-[Golub–Kahan 이중대각화](golub-kahan-bidiagonalization.md)의 Lanczos 판본으로 LSQR 과 같은 벡터 $u_k$, $v_k$ 와 $(k+1)\times k$ 아래 이중대각행렬 $B_k$ 를 만든다. 다음 두 식이 성립한다.
+[Golub–Kahan 이중대각화](golub-kahan-bidiagonalization.md)의 Lanczos 판본으로 LSQR 과 같은 벡터 $u_k$, $v_k$ 와 $(k+1)\times k$ 아래 이중대각행렬 $B_k$ 를 만든다. 다음 두 등식이 성립한다.
 
 $$
-AV_k=U_{k+1}B_k,\qquad A^{\mathsf T}U_{k+1}=V_{k+1}L_{k+1}^{\mathsf T}
+\begin{gathered}
+AV_k=U_{k+1}B_k\cr
+A^{\mathsf T}U_{k+1}=V_{k+1}L_{k+1}^{\mathsf T}
+\end{gathered}
 $$
 
-여기서 $L_{k+1}$ 은 $B_k$ 오른쪽에 열 $\alpha_{k+1}e_{k+1}$ 을 붙인 정사각 아래 이중대각행렬이다. 두 식에서 다음이 나온다.
+여기서 $L_{k+1}$ 은 $B_k$ 오른쪽에 열 $\alpha_{k+1}e_{k+1}$ 을 덧붙인 정사각 아래 이중대각행렬이다. 두 등식에서 다음 두 등식이 나온다.
 
 $$
-A^{\mathsf T}AV_k=V_{k+1}\begin{pmatrix}B_k^{\mathsf T}B_k\cr \alpha_{k+1}\beta_{k+1}e_k^{\mathsf T}\end{pmatrix},\qquad A^{\mathsf T}b=\alpha_1\beta_1v_1
+\begin{gathered}
+A^{\mathsf T}AV_k=V_{k+1}\begin{pmatrix}B_k^{\mathsf T}B_k\cr \alpha_{k+1}\beta_{k+1}e_k^{\mathsf T}\end{pmatrix}\cr
+A^{\mathsf T}b=\alpha_1\beta_1v_1
+\end{gathered}
 $$
 
-LSMR 의 $k$ 번째 근사해는 다음이다[^1].
+LSMR 의 $k$ 번째 근사해는 다음 벡터다[^1].
 
 $$
-x_k=V_ky_k,\qquad y_k=\mathop{\mathrm{arg\thinspace min}}\_{y}\left\Vert\alpha_1\beta_1e_1-\begin{pmatrix}B_k^{\mathsf T}B_k\cr \alpha_{k+1}\beta_{k+1}e_k^{\mathsf T}\end{pmatrix}y\right\Vert
+x_k=V_ky_k
 $$
 
-$V_{k+1}$ 의 열이 정규직교이므로 괄호 안의 길이가 $\Vert A^{\mathsf T}(b-Ax)\Vert$ 와 같다. 직관 절의 첫 단계에서 $v_1=(1,1)/\sqrt2$ 이고 $y_1v_1=(15/41)(1,1)$ 이다.
+여기서 $y_k$ 는 다음 길이를 최소화하는 $y$ 다.
+
+$$
+\left\Vert\alpha_1\beta_1e_1-\begin{pmatrix}B_k^{\mathsf T}B_k\cr \alpha_{k+1}\beta_{k+1}e_k^{\mathsf T}\end{pmatrix}y\right\Vert
+$$
+
+$V_{k+1}$ 의 열이 정규직교이므로 $x=V_ky$ 에서 이 길이가 $\Vert A^{\mathsf T}(b-Ax)\Vert$ 와 같다. 직관 절의 첫 단계에서 $v_1=(1,1)/\sqrt2$ 이고 $y_1v_1=(15/41)(1,1)$ 이다.
 
 # 성질
 
@@ -56,12 +71,15 @@ $v_1,\dots,v_k$ 는 $A^{\mathsf T}A$ 와 $A^{\mathsf T}b$ 의 Krylov 부분공�
 
 $\mathcal K_k$ 가 $k$ 에 대해 커지므로 $\Vert A^{\mathsf T}r_k\Vert$ 는 단조 감소한다. Fong 과 Saunders 는 $\Vert r_k\Vert$ 도 단조 감소함을 보였다[^1]. LSQR 에서는 $\Vert r_k\Vert$ 만 단조 감소하고 $\Vert A^{\mathsf T}r_k\Vert$ 는 오르내릴 수 있다.
 
-## LSQR 과의 비교
+## LSQR 과 비교
 
-같은 단계 $k$ 에서 두 방법의 근사해는 같은 부분공간에 있고 각자의 양을 최소화하므로 다음이 성립한다.
+같은 단계 $k$ 에서 두 방법의 근사해는 같은 부분공간에 있고 각자의 양을 최소화하므로 다음 두 부등식이 성립한다.
 
 $$
-\Vert r_k^{\mathrm{LSQR}}\Vert\le\Vert r_k^{\mathrm{LSMR}}\Vert,\qquad \Vert A^{\mathsf T}r_k^{\mathrm{LSMR}}\Vert\le\Vert A^{\mathsf T}r_k^{\mathrm{LSQR}}\Vert
+\begin{gathered}
+\Vert r_k^{\mathrm{LSQR}}\Vert\le\Vert r_k^{\mathrm{LSMR}}\Vert\cr
+\Vert A^{\mathsf T}r_k^{\mathrm{LSMR}}\Vert\le\Vert A^{\mathsf T}r_k^{\mathrm{LSQR}}\Vert
+\end{gathered}
 $$
 
 직관 절에서 $2.530\le 2.636$, $2.650\le 3.394$ 다. 판정값을 $\Vert A^{\mathsf T}r_k\Vert\le\varepsilon\Vert A\Vert\Vert r_k\Vert$ 로 두면 LSMR 이 같거나 더 이른 단계에서 멈추는 일이 많다[^1].

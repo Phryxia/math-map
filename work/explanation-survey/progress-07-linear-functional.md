@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 139 / 272. 다음 문서는 140번 column-subset-selection.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 149 / 272. 다음 문서는 150번 orthogonal-procrustes.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -147,6 +147,16 @@
 | kadison-singer-problem | 다음과 같다, 인라인 합 셋, 극한 달린 합, 증명의 요지, 다음이, 각주 분리 |
 | saddle-point-preconditioning | 붙 둘, 닿 둘, qquad 셋, 증명의 요지, 다음과 같다, 인라인 분수 둘, 각주 분리 |
 | singular-value-decomposition | qquad 여섯, 극한 달린 합 넷, 다음과 같다 둘, 자리, 으로의, 와의, 에서의, 증명 개요, 각주 분리 |
+| column-subset-selection | 극한 달린 합, 인라인 합 둘, 으로의, 닿, 증명의 요지, 긴 인라인 수식 |
+| eigensystem-realization-algorithm | 밑줄 이스케이프 다수, 다음과 같다, aligned, 증명의 요지, 각주 분리 |
+| golub-kahan-bidiagonalization | 다음과 같다 셋, 앞 공백 줄, 인라인 분수 둘, 와의, aligned |
+| dqds-algorithm | 밑줄 이스케이프, aligned, 다음과 같다 둘, 따옴표, 각주 분리 |
+| lsqr | qquad, 붙, aligned, argmin, 에서의 |
+| lsmr | qquad, 다음과 같다 둘, argmin, 붙, 과의 |
+| moore-penrose-pseudoinverse | tfrac, quad, qquad, aligned, 다음과 같다, 으로의, 자리, 증명의 요지 |
+| nearest-kronecker-product | 밑줄 이스케이프 다수, 정리 표지, 증명의 요지, 인라인 합 둘, 자리, 각주 분리 |
+| nonnegative-matrix-factorization | tfrac, qquad 셋, 다음을, 극한 달린 합, 밑줄 이스케이프, 블록 소개 둘, 각주 분리 |
+| polar-decomposition | 다음과 같다 둘, 증명의 요지 둘, 밑줄 이스케이프, tfrac, 와의, 인용 위치, 각주 분리 |
 
 ## 남긴 문제
 
