@@ -28,13 +28,13 @@ $X_1,\dots,X_m$ 과 $Y_1,\dots,Y_n$ 은 서로 독립이고, $Y_j$ 는 연속 �
 
 ## 두 표본 추정량
 
-$mn$ 개의 차이 $D_{ij}=X_i-Y_j$ 의 중앙값을 $\Delta$ 의 **Hodges–Lehmann 추정량** 이라 한다[^1].
+$mn$ 개의 차이 $D_{ij}=X_i-Y_j$ 의 중앙값, 곧 다음 값을 $\Delta$ 의 **Hodges–Lehmann 추정량** 이라 한다[^1].
 
 $$
-\hat\Delta=\mathop{\mathrm{med}}\_{i,j}\thinspace(X_i-Y_j)
+\hat\Delta=\mathop{\mathrm{med}}\thinspace(X_i-Y_j)
 $$
 
-직관 절의 예에서 $\hat\Delta=4.5$ 다. 정의는 Wilcoxon 순위합 검정을 뒤집은 것이다. 귀무가설 $\Delta=\Delta_0$ 의 검정통계량 $U(\Delta_0)$ 이 귀무분포의 중심 $mn/2$ 에 오는 $\Delta_0$ 가 $\hat\Delta$ 다.
+중앙값은 모든 쌍 $(i,j)$ 에 걸쳐 잡는다. 직관 절의 예에서 $\hat\Delta=4.5$ 다. 정의는 Wilcoxon 순위합 검정을 뒤집은 것이다. 귀무가설 $\Delta=\Delta_0$ 의 검정통계량 $U(\Delta_0)$ 이 귀무분포의 중심 $mn/2$ 에 오는 $\Delta_0$ 가 $\hat\Delta$ 다.
 
 ## 한 표본 추정량
 
@@ -48,13 +48,13 @@ $U$ 의 귀무분포에서 $\Pr(U\le k-1)\le\alpha/2$ 인 가장 큰 $k$ 를 잡
 
 ## 점근 분산
 
-$m/N\to\lambda\in(0,1)$ 이고 $F$ 의 밀도 $f$ 가 $\int f^2\lt\infty$ 를 만족하면 $\hat\Delta$ 는 점근 정규이고 분산은 다음과 같다[^1].
+$m/N\to\lambda\in(0,1)$ 이고 $F$ 의 밀도 $f$ 가 $\int f^2\lt\infty$ 를 만족하면 $\hat\Delta$ 는 점근 정규이고 분산은 다음 값이다[^1].
 
 $$
 \mathrm{Var}(\hat\Delta)\approx\Bigl(\frac1m+\frac1n\Bigr)\frac{1}{12\bigl(\int f(x)^2\thinspace dx\bigr)^2}
 $$
 
-정규분포 $N(0,\sigma^2)$ 에서는 $\int f^2=1/(2\sigma\sqrt\pi)$ 이므로 분산이 $(1/m+1/n)\pi\sigma^2/3$ 이다. 평균의 차의 분산 $(1/m+1/n)\sigma^2$ 과의 비인 효율은 $3/\pi\approx 0.955$ 다.
+정규분포 $N(0,\sigma^2)$ 에서는 $\int f^2=1/(2\sigma\sqrt\pi)$ 이므로 분산이 $(1/m+1/n)\pi\sigma^2/3$ 이다. 평균의 차의 분산 $(1/m+1/n)\sigma^2$ 을 이 값으로 나눈 효율은 $3/\pi\approx 0.955$ 다.
 
 ## Hodges–Lehmann 하한
 

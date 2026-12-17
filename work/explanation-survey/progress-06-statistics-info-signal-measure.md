@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 228 / 279. 다음 문서는 229번 kalman-bucy-filter.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 238 / 279. 다음 문서는 239번 slepian-sequences.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -236,6 +236,16 @@
 | hill-estimator | 다음과 같다, tfrac, 디스플레이 합 범위, 에서의 둘, 증명의 요지, 각주 위치 넷 |
 | rescaled-range | 밑줄 이스케이프 넷, tfrac 여섯, 인라인 합, qquad, 디스플레이 합 범위, 기댓값 표기, 와의, 각주 위치 일곱 |
 | detrended-fluctuation-analysis | 밑줄 이스케이프 넷, 디스플레이 합 범위, tfrac 둘, 에서의, 과의, 다음과 같이, 되었다 둘, 각주 위치 일곱 |
+| kalman-bucy-filter | 디스플레이 도입, 두 방정식 gathered, 필터 식 gathered, 증명의 요지 |
+| bretagnolle-huber-inequality | 밑줄 이스케이프, 디스플레이 도입 둘, 자리, 인라인 frac 둘, 와의 |
+| minimax-lower-bounds | 밑줄 이스케이프, 디스플레이 도입, 증명의 요지, 인라인 합, 자리 |
+| trimmed-mean | 디스플레이 합 범위, 디스플레이 도입 셋, 효율 문장 |
+| wilcoxon-rank-sum-test | 자리, 증명의 요지 둘, 두 등식 gathered, 인라인 frac 둘, 디스플레이 합 범위, 각주 위치 둘 |
+| wilcoxon-signed-rank-test | 붙다, 디스플레이 합 범위, 인라인 합, 두 등식 gathered, 증명의 요지 |
+| hodges-lehmann-estimator | 첨자 중앙값, 디스플레이 도입 둘, 효율 문장 |
+| theil-sen-estimator | 와의 |
+| window-functions | quad 목록 둘, 인라인 frac 여섯, 디스플레이 합 범위 넷, 붙다, 자리, 로의 둘, 다음과 같다 둘, tfrac, 인라인 합 |
+| dolph-chebyshev-window | 디스플레이 도입 다섯, 디스플레이 합 범위, 다음이, 닿다, 증명의 요지, 인라인 합 |
 
 ## 남긴 문제
 

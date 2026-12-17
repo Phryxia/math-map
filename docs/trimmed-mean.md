@@ -16,13 +16,13 @@
 
 ## 절사평균
 
-표본을 크기순으로 놓은 순서통계량을 $x_{(1)}\le\cdots\le x_{(n)}$ 로 쓴다. $0\le\alpha\lt 1/2$ 에 대해 $g=\lfloor\alpha n\rfloor$ 로 두면 **α 절사평균(α-trimmed mean)** 은 다음과 같다.
+표본을 크기순으로 놓은 순서통계량을 $x_{(1)}\le\cdots\le x_{(n)}$ 로 쓴다. $0\le\alpha\lt 1/2$ 에 대해 $g=\lfloor\alpha n\rfloor$ 로 두면 **α 절사평균(α-trimmed mean)** 은 다음 값이다.
 
 $$
-\bar x_\alpha=\frac1{n-2g}\sum_{i=g+1}^{n-g}x_{(i)}
+\bar x_\alpha=\frac1{n-2g}\sum x_{(i)}
 $$
 
-직관 절의 예는 $n=5$, $\alpha=0.2$, $g=1$ 이고 $\bar x_{0.2}=7.5$ 다. $\alpha=0$ 이면 평균이고, $\alpha$ 가 $1/2$ 에 가까우면 중앙값이 된다.
+합은 $i=g+1$ 부터 $n-g$ 까지 걸친다. 직관 절의 예는 $n=5$, $\alpha=0.2$, $g=1$ 이고 $\bar x_{0.2}=7.5$ 다. $\alpha=0$ 이면 평균이고, $\alpha$ 가 $1/2$ 에 가까우면 중앙값이 된다.
 
 분포 $F$ 의 분위수 함수 $F^{-1}$ 로는 다음 범함수다.
 
@@ -42,7 +42,7 @@ $\bar x_\alpha$ 의 유한 표본 [붕괴점](breakdown-point.md)은 $(g+1)/n$ �
 
 ## 영향함수
 
-$F$ 가 $0$ 에 대칭이고 $q=F^{-1}(1-\alpha)$ 이면 $T_\alpha$ 의 [영향함수](influence-function.md)는 다음과 같다[^1].
+$F$ 가 $0$ 에 대칭이고 $q=F^{-1}(1-\alpha)$ 이면 $T_\alpha$ 의 [영향함수](influence-function.md)는 다음 함수다[^1].
 
 $$
 \mathrm{IF}(x)=\frac{\max\lbrace -q,\thinspace\min\lbrace x,q\rbrace\rbrace}{1-2\alpha}
@@ -52,13 +52,13 @@ $x$ 를 구간 $\lbrack -q,q\rbrack$ 로 자르고 $1-2\alpha$ 로 나눈 꼴이
 
 ## 점근 분산
 
-대칭인 $F$ 에서 $\sqrt n(\bar x_\alpha-T_\alpha(F))$ 는 정규분포로 분포수렴하고, 점근 분산은 영향함수의 제곱 평균이다[^1].
+대칭인 $F$ 에서 $\sqrt n(\bar x_\alpha-T_\alpha(F))$ 는 정규분포로 분포수렴하고, 점근 분산은 영향함수의 제곱 평균인 다음 값이다[^1].
 
 $$
 \sigma_\alpha^2=\frac1{(1-2\alpha)^2}\Bigl(\int_{-q}^{q}x^2\thinspace dF(x)+2\alpha q^2\Bigr)
 $$
 
-표준정규분포에서 $\alpha=0.1$ 이면 $\sigma_\alpha^2\approx 1.060$, $\alpha=0.25$ 이면 약 $1.195$ 다. 평균의 분산 $1$ 과의 비인 효율은 각각 약 $0.94$ 와 $0.84$ 이고, 중앙값의 $2/\pi\approx 0.64$ 보다 높다.
+표준정규분포에서 $\alpha=0.1$ 이면 $\sigma_\alpha^2\approx 1.060$, $\alpha=0.25$ 이면 약 $1.195$ 다. 평균의 분산 $1$ 을 이 값으로 나눈 효율은 각각 약 $0.94$ 와 $0.84$ 이고, 중앙값의 $2/\pi\approx 0.64$ 보다 높다.
 
 ## Bickel–Lehmann 하한
 

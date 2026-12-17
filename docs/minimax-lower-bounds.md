@@ -28,10 +28,10 @@ $$
 
 ## 추정에서 검정으로
 
-$\theta_1,\dots,\theta_M\in\Theta$ 가 서로 $d(\theta_i,\theta_j)\ge 2\delta$ 이면, 추정량 $\hat\theta$ 에서 가장 가까운 $\theta_j$ 의 번호 $\psi$ 를 고르는 검정이 생긴다. $\psi\ne j$ 이면 $d(\hat\theta,\theta_j)\ge\delta$ 이므로 다음이 성립한다.
+$\theta_1,\dots,\theta_M\in\Theta$ 가 서로 $d(\theta_i,\theta_j)\ge 2\delta$ 이면, 추정량 $\hat\theta$ 에서 가장 가까운 $\theta_j$ 의 번호 $\psi$ 를 고르는 검정이 생긴다. $\psi\ne j$ 이면 $d(\hat\theta,\theta_j)\ge\delta$ 이므로 다음 부등식이 성립한다.
 
 $$
-R^\ast\ge\delta\thinspace\inf_\psi\max_j P\_{\theta_j}(\psi\ne j)
+R^\ast\ge\delta\thinspace\inf_\psi\max_j P_{\theta_j}(\psi\ne j)
 $$
 
 하한은 $\lbrace 1,\dots,M\rbrace$ 에 값을 갖는 모든 검정에 걸친다. 아래 세 방법은 오른쪽의 검정 오류를 서로 다른 방식으로 아래에서 누른다.
@@ -40,37 +40,37 @@ $$
 
 ## Le Cam 의 두 점 방법
 
-$M=2$ 이면 두 오류의 평균의 최솟값이 $(1-d\_{\mathrm{TV}}(P\_{\theta_1},P\_{\theta_2}))/2$ 이므로 다음이 나온다[^1].
+$M=2$ 일 때 두 분포 사이의 전변동거리를 $\tau$ 로 쓰면, 두 오류의 평균의 최솟값이 $(1-\tau)/2$ 이므로 다음 부등식이 나온다[^1].
 
 $$
-R^\ast\ge\frac{\delta}{2}\bigl(1-d\_{\mathrm{TV}}(P\_{\theta_1},P\_{\theta_2})\bigr)
+R^\ast\ge\frac{\delta}{2}(1-\tau)
 $$
 
 직관 절의 계산이 이 경우다. 표본이 독립이면 전변동거리 대신 곱에서 더해지는 KL divergence 나 [Hellinger 거리](hellinger-distance.md)로 계산하고 Pinsker 부등식 등으로 옮긴다.
 
 ## Fano 방법
 
-$M\ge 3$ 이고 모든 $i,j$ 에서 $\mathrm{KL}(P\_{\theta_i}\Vert P\_{\theta_j})\le\beta$ 이면 다음이 성립한다[^2].
+$M\ge 3$ 이고 모든 $i,j$ 에서 $\mathrm{KL}(P_{\theta_i}\Vert P_{\theta_j})\le\beta$ 이면 다음 부등식이 성립한다[^2].
 
 $$
 R^\ast\ge\delta\Bigl(1-\frac{\beta+\log 2}{\log M}\Bigr)
 $$
 
-증명의 요지. 번호 $J$ 를 고르게 뽑고 표본 $X$ 를 $P\_{\theta_J}$ 에서 뽑으면, [채널 부호화](channel-coding.md)의 Fano 부등식으로 $P(\psi(X)\ne J)\ge 1-(I(J;X)+\log 2)/\log M$ 이다. 상호정보량 $I(J;X)$ 는 쌍마다의 KL divergence 의 평균 이하이므로 $\beta$ 이하다.
+증명은 번호 $J$ 를 고르게 뽑고 표본 $X$ 를 $P_{\theta_J}$ 에서 뽑는 데서 시작한다. 그러면 [채널 부호화](channel-coding.md)의 Fano 부등식으로 $P(\psi(X)\ne J)\ge 1-(I(J;X)+\log 2)/\log M$ 이다. 상호정보량 $I(J;X)$ 는 쌍마다 구한 KL divergence 의 평균 이하이므로 $\beta$ 이하다.
 
 두 점 방법은 분포 둘만 쓰므로 차원에 따라 커지는 하한을 주지 못한다. Fano 방법은 서로 떨어진 점을 $M=e^{ck}$ 개 고를 수 있는 $k$ 차원 문제에서 $\log M$ 이 차원만큼 커지는 것을 쓴다.
 
 ## Assouad 방법
 
-$\lbrace -1,1\rbrace^k$ 의 각 $v$ 에 모수 $\theta_v$ 를 두고, 손실이 좌표마다 나뉘어 어떤 추정량에서든 $d(\hat\theta,\theta_v)\ge\delta\sum_j\mathbf 1\lbrack\hat v_j\ne v_j\rbrack$ 를 만족하는 $\hat v$ 가 있다고 하자. 한 좌표만 다른 $v,w$ 에서 $d\_{\mathrm{TV}}(P\_{\theta_v},P\_{\theta_w})\le\alpha$ 이면 다음이 성립한다[^3].
+$\lbrace -1,1\rbrace^k$ 의 각 $v$ 에 모수 $\theta_v$ 를 두고, 손실이 좌표마다 나뉜다고 하자. 곧 어떤 추정량에서든 부호 벡터 $\hat v$ 가 있어서, $d(\hat\theta,\theta_v)$ 가 $\hat v_j\ne v_j$ 인 좌표의 개수에 $\delta$ 를 곱한 값 이상이다. 한 좌표만 다른 $v,w$ 에서 $P_{\theta_v}$ 와 $P_{\theta_w}$ 의 전변동거리가 $\alpha$ 이하이면 다음 부등식이 성립한다[^3].
 
 $$
 R^\ast\ge\frac{k\delta}{2}(1-\alpha)
 $$
 
-증명의 요지. $v$ 를 고르게 뽑으면 위험은 좌표마다의 오류 확률의 합 이상이고, 좌표 $j$ 의 오류는 $j$ 번째만 다른 두 분포를 가르는 두 점 검정의 오류다.
+증명은 $v$ 를 고르게 뽑으면 위험이 좌표마다 구한 오류 확률의 합 이상이라는 데서 시작한다. 그러면 좌표 $j$ 의 오류는 $j$ 번째만 다른 두 분포를 가르는 두 점 검정의 오류이고, 두 점 방법의 하한이 좌표마다 적용된다.
 
-$k$ 차원 정규분포 $N(\theta,I)$ 의 평균을 표본 $n$ 개로 추정하고 손실을 제곱오차 $\Vert\hat\theta-\theta\Vert^2$ 로 두자. $\theta_v=\delta v$ 로 잡으면 부호가 틀린 좌표마다 $\delta^2$ 이상을 잃으므로 위 정리의 $\delta$ 자리에 $\delta^2$ 이 들어간다. $\delta=1/(2\sqrt n)$ 이면 한 좌표만 다른 두 분포의 KL divergence 가 $1/2$, 전변동거리가 $1/2$ 이하이고, 하한 $k/(16n)$ 이 나온다. 표본평균의 위험 $k/n$ 과 차수가 같다.
+$k$ 차원 정규분포 $N(\theta,I)$ 의 평균을 표본 $n$ 개로 추정하고 손실을 제곱오차 $\Vert\hat\theta-\theta\Vert^2$ 로 두자. $\theta_v=\delta v$ 로 잡으면 부호가 틀린 좌표마다 $\delta^2$ 이상을 잃으므로 위 정리에서 $\delta$ 대신 $\delta^2$ 이 들어간다. $\delta=1/(2\sqrt n)$ 이면 한 좌표만 다른 두 분포의 KL divergence 가 $1/2$, 전변동거리가 $1/2$ 이하이고, 하한 $k/(16n)$ 이 나온다. 표본평균의 위험 $k/n$ 과 차수가 같다.
 
 # 활용
 

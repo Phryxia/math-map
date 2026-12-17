@@ -8,7 +8,7 @@
 
 물체의 위치 $x$ 가 시간당 분산 $q=1$ 로 무작위하게 떠돈다. 센서는 위치를 연속으로 읽고, 짧은 시간 $\Delta$ 동안의 측정을 평균하면 위치에 분산 $r/\Delta$ ($r=1$) 의 잡음이 더해진 값이 나온다. 이산 Kalman 필터를 간격 $\Delta$ 로 돌려 본다. 처음 위치는 정확히 안다고 두어 오차 분산 $p=0$ 에서 시작한다.
 
-예측 단계에서 분산은 $p+q\Delta$ 가 되고, 갱신 단계에서 분산 $r/\Delta$ 의 측정과 합치면 다음이 된다.
+예측 단계에서 분산은 $p+q\Delta$ 가 되고, 갱신 단계에서 분산 $r/\Delta$ 의 측정과 합치면 다음 값이 된다.
 
 $$
 p\leftarrow\frac{(p+q\Delta)\thinspace r/\Delta}{p+q\Delta+r/\Delta}=p+q\Delta-\frac{p^2}{r}\Delta+O(\Delta^2)
@@ -22,10 +22,13 @@ $\Delta$ 로 나누고 $\Delta\to 0$ 으로 보내면 $\dot p=q-p^2/r=1-p^2$ 이
 
 ## 연속시간 선형 Gauss 모형
 
-상태 $x_t\in\mathbb R^n$ 과 누적 관측 $z_t\in\mathbb R^m$ 이 다음 [확률미분방정식](stochastic-differential-equations.md)을 따른다.
+상태 $x_t\in\mathbb R^n$ 과 누적 관측 $z_t\in\mathbb R^m$ 이 다음 두 [확률미분방정식](stochastic-differential-equations.md)을 따른다.
 
 $$
-dx_t=Ax_t\thinspace dt+dw_t,\qquad dz_t=Hx_t\thinspace dt+dv_t
+\begin{gathered}
+dx_t=Ax_t\thinspace dt+dw_t\cr
+dz_t=Hx_t\thinspace dt+dv_t
+\end{gathered}
 $$
 
 $w_t$ 와 $v_t$ 는 서로 독립인 Wiener 과정(Wiener process), 곧 [Brown 운동](brownian-motion.md)이고 단위 시간당 공분산이 각각 $Q$ 와 $R$ ($R$ 은 양의 정부호) 이다. $x_0$ 은 평균 $\hat x_0$, 공분산 $P_0$ 의 Gauss 분포이고 $w$, $v$ 와 독립이다.
@@ -37,14 +40,13 @@ $w_t$ 와 $v_t$ 는 서로 독립인 Wiener 과정(Wiener process), 곧 [Brown �
 다음 두 방정식으로 $\hat x_t$ 와 $P_t$ 를 정하는 절차를 **Kalman–Bucy 필터** 라 한다[^1].
 
 $$
-d\hat x_t=A\hat x_t\thinspace dt+K_t\bigl(dz_t-H\hat x_t\thinspace dt\bigr),\qquad K_t=P_tH^{\mathsf T}R^{-1}
-$$
-
-$$
+\begin{gathered}
+d\hat x_t=A\hat x_t\thinspace dt+K_t\bigl(dz_t-H\hat x_t\thinspace dt\bigr)\cr
 \dot P_t=AP_t+P_tA^{\mathsf T}+Q-P_tH^{\mathsf T}R^{-1}HP_t
+\end{gathered}
 $$
 
-둘째 식을 **Riccati 미분방정식(Riccati differential equation)** 이라 하고, $K_t$ 를 Kalman 이득이라 한다. 직관 절의 예에서 둘째 식은 $\dot p=1-p^2$ 이고 $K_t=\tanh t$ 다.
+여기서 $K_t=P_tH^{\mathsf T}R^{-1}$ 이다. 둘째 식을 **Riccati 미분방정식(Riccati differential equation)** 이라 하고, $K_t$ 를 Kalman 이득이라 한다. 직관 절의 예에서 둘째 식은 $\dot p=1-p^2$ 이고 $K_t=\tanh t$ 다.
 
 # 성질
 
@@ -52,7 +54,7 @@ $$
 
 정리. 정의 절의 모형에서 $\hat x_t$ 는 관측 $\lbrace z_s:s\le t\rbrace$ 를 조건으로 한 $x_t$ 의 조건부 기댓값이고, $P_t$ 는 오차 $x_t-\hat x_t$ 의 공분산이다[^1].
 
-증명의 요지. 이산 Kalman 필터의 최적성이 간격 $\Delta$ 마다 성립하고, 직관 절의 계산처럼 $\Delta\to 0$ 에서 예측과 갱신이 위의 두 미분방정식으로 모인다. 혁신 $dz_t-H\hat x_t\thinspace dt$ 가 공분산 $R$ 의 Wiener 과정의 증분이라는 것을 보이는 증명도 있다.
+증명은 이산 Kalman 필터의 최적성이 간격 $\Delta$ 마다 성립한다는 데서 시작한다. 그러면 직관 절의 계산처럼 $\Delta\to 0$ 에서 예측과 갱신이 위의 두 미분방정식으로 모인다. 혁신 $dz_t-H\hat x_t\thinspace dt$ 가 공분산 $R$ 의 Wiener 과정의 증분이라는 것을 보이는 증명도 있다.
 
 $P_t$ 의 방정식에는 관측값 $z_t$ 가 들어 있지 않다. 그러므로 이득 $K_t$ 를 측정 전에 미리 계산해 둘 수 있다.
 
@@ -64,7 +66,7 @@ $$
 AP+PA^{\mathsf T}+Q-PH^{\mathsf T}R^{-1}HP=0
 $$
 
-이 방정식은 [선형 이차 조절기](linear-quadratic-regulator.md)의 Riccati 방정식에서 $A$ 를 $A^{\mathsf T}$ 로, 입력 행렬을 $H^{\mathsf T}$ 로 바꾼 것이다. 1차원에서 $A=a$, $H=1$ 이면 양의 해는 다음이다.
+이 방정식은 [선형 이차 조절기](linear-quadratic-regulator.md)의 Riccati 방정식에서 $A$ 를 $A^{\mathsf T}$ 로, 입력 행렬을 $H^{\mathsf T}$ 로 바꾼 것이다. 1차원에서 $A=a$, $H=1$ 이면 양의 해는 다음 값이다.
 
 $$
 p_\infty=r\Bigl(a+\sqrt{a^2+q/r}\Bigr)
