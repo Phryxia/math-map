@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 99 / 272. 다음 문서는 100번 mixed-finite-element-method.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 109 / 272. 다음 문서는 110번 crossed-products.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -107,6 +107,16 @@
 | finite-element-method | \_, qquad, \text, 인라인 합, 블록 첨자 합, 에서의, 자리, 닿는, 증명의 요지, .[^ 인용, 블록 뒤 조사 |
 | a-posteriori-error-estimator | \_, \quad, 인라인 frac, 블록 첨자 합, 긴 인라인 수식, 와의, 자리, 닿는다, 증명의 요지, .[^ 인용 |
 | lions-stampacchia | \_, 인라인 frac, 에서의, 와의 제목, 증명의 요지, .[^ 인용, 블록 뒤 조사 |
+| mixed-finite-element-method | \_, 정의와 inf-sup 와 안정성 식 표시, 오차 상수 의존성과 직관의 차수 바로잡음, 증명의 요지, 에서의 |
+| schwartz-distributions | 분포 부등식 합 범위 문장, 곱셈 공식 표시, 증명의 요지, 와의 제목, Dirac 상수 |
+| elliptic-regularity | Fourier 항등식 표시, 합 범위 문장, H_loc 첨자 순서, 경계 정칙성에 계수 조건 추가, De Giorgi 상수 의존성, 자리 |
+| schauder-estimates | 표시 도입, 인라인 frac, 연속법 증명을 g=0 환원과 최대원리로 보완, .[^ 인용, 각주 분리 |
+| schwartz-kernel-theorem | 적분작용소와 텐서곱 표시, 존재 증명 산문화, 와의 제목, 자리, 각주 분리 |
+| spectral-theorem | tfrac, qquad 와 text 를 gathered 로, 스펙트럼 분해 합 범위, 최소최대 표시, 각주 분리 |
+| bounded-operators | 스펙트럼 정의의 text 제거, Neumann 급수 표시와 합 범위, 콤팩트 스펙트럼 증명 바로잡음, 다음과 같다 |
+| c-star-algebras | \_, C* 항등식 도입, Gelfand 증명, GNS 항등식 표시, 와의 제목, 각주 분리 |
+| compact-operators | 유계성 문장, 로의, 증명의 요지 둘, 스펙트럼 전개의 qquad 와 합 첨자, 다음과 같다 |
+| approximation-property | 다음을, 와의 제목, 로의, 인라인 sum 을 대각합 표시로, 활용 목록 산문화, 각주 분리 |
 
 ## 남긴 문제
 
