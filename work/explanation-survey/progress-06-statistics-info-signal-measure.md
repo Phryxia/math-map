@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 208 / 279. 다음 문서는 209번 log-rank-test.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 218 / 279. 다음 문서는 219번 quadratic-edf-statistics.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -216,6 +216,16 @@
 | confidence-sequences | text, 자리, 기댓값 표기, 증명의 요지, 에서의, 각주 위치 |
 | e-values | 인라인 분수, 닿다, text, qquad, 기댓값 표기, 과의, 각주 위치 |
 | likelihood-ratio-test | 밑줄 이스케이프, qquad, tfrac, 증명의 요지, 블록 도입, 각주 위치 |
+| log-rank-test | 블록 합 범위 둘, qquad, 블록 도입, 과의 |
+| cox-proportional-hazards | 블록 합과 곱 범위, qquad, 다음과 같다, 블록 도입, 인라인 합 |
+| accelerated-failure-time | 인라인 합, 블록 곱 범위, 블록 도입 넷, 과의 |
+| fine-gray-model | 한 줄 블록 넷, text, 다음과 같다 셋, 블록 도입, 과의 |
+| frailty-models | tfrac, 인라인 분수, qquad, text, 블록 도입 여섯, 각주 위치 여섯 |
+| pearson-chi-squared-test | 인라인 분수와 합, 다음과 같다 둘, 증명의 요지, 블록 합 범위, 과의, 으로의, 각주 위치 |
+| permutation-test | 붙다 여섯, 자리, 증명의 요지, 블록 도입, 과의 |
+| conformal-prediction | 붙이다, 증명의 요지, 블록 도입 둘, 와의 |
+| conformal-risk-control | 붙이다 다섯, 다음과 같다, 인라인 합과 분수, 기댓값 표기, 자리 둘, 과의 |
+| mondrian-conformal-prediction | 다음과 같다, 블록 도입 |
 
 ## 남긴 문제
 

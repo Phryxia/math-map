@@ -24,19 +24,19 @@
 
 두 집단 A, B 의 중도절단 자료에서 사망이 관찰된 시각을 $t_1\lt t_2\lt\cdots$ 로 쓴다. 시각 $t_j$ 직전에 관찰 중인 사람 수를 $Y_{Aj}$, $Y_{Bj}$, 그 합을 $Y_j$ 로, 시각 $t_j$ 의 사망 수를 $d_{Aj}$, $d_{Bj}$, 그 합을 $d_j$ 로 쓴다. 위험집합의 뜻은 [Nelson–Aalen 추정량](nelson-aalen-estimator.md)과 같다.
 
-귀무가설은 두 집단의 위험률이 모든 시각에서 같다는 것이다. 집단 A 의 관찰 사망 수에서 기대 사망 수를 뺀 합을 $U$ 라 한다.
+귀무가설은 두 집단의 위험률이 모든 시각에서 같다는 것이다. 집단 A 의 관찰 사망 수에서 기대 사망 수를 뺀 값을 모두 더한 다음 합을 $U$ 라 한다.
 
 $$
-U=\sum_j\Big(d_{Aj}-\frac{Y_{Aj}d_j}{Y_j}\Big)
+U=\sum\Big(d_{Aj}-\frac{Y_{Aj}d_j}{Y_j}\Big)
 $$
 
-$U$ 의 분산 추정량은 다음이다.
+$U$ 의 분산 추정량은 다음 값이다.
 
 $$
-V=\sum_j\frac{Y_{Aj}Y_{Bj}d_j(Y_j-d_j)}{Y_j^2(Y_j-1)}
+V=\sum\frac{Y_{Aj}Y_{Bj}d_j(Y_j-d_j)}{Y_j^2(Y_j-1)}
 $$
 
-로그순위 통계량은 $Z=U/\sqrt V$ 이고, 귀무가설에서 $Z$ 는 근사적으로 표준정규분포를, $Z^2$ 은 자유도 $1$ 의 [카이제곱 분포](chi-squared-distribution.md)를 따른다[^1][^2]. 직관 절의 자료에서는 $U=-0.738$ 이다. 시각마다 $d_j=1$ 이므로 $V$ 의 각 항은 $Y_{Aj}Y_{Bj}/Y_j^2$ 이고 합이 $1.217$ 이다. $Z\approx -0.669$ 이고 양측 p 값은 약 $0.50$ 이어서 귀무가설을 기각하지 않는다.
+두 합은 사망이 관찰된 모든 시각 $t_j$ 에 걸친다. 로그순위 통계량은 $Z=U/\sqrt V$ 이고, 귀무가설에서 $Z$ 는 근사적으로 표준정규분포를, $Z^2$ 은 자유도 $1$ 의 [카이제곱 분포](chi-squared-distribution.md)를 따른다[^1][^2]. 직관 절의 자료에서는 $U=-0.738$ 이다. 시각마다 $d_j=1$ 이므로 $V$ 의 각 항은 $Y_{Aj}Y_{Bj}/Y_j^2$ 이고 합이 $1.217$ 이다. $Z\approx -0.669$ 이고 양측 p 값은 약 $0.50$ 이어서 귀무가설을 기각하지 않는다.
 
 # 성질
 
@@ -61,14 +61,14 @@ $$
 두 집단을 합친 자료의 [Kaplan–Meier 추정량](kaplan-meier-estimator.md)을 $\hat S$ 로 두고 다음 가중치를 쓰는 검정들을 Fleming–Harrington 검정족(Fleming–Harrington class)이라 한다[^5].
 
 $$
-W_j=\hat S(t_j-)^{\rho}\thinspace\big(1-\hat S(t_j-)\big)^{\gamma},\qquad \rho,\gamma\ge 0
+W_j=\hat S(t_j-)^{\rho}\thinspace\big(1-\hat S(t_j-)\big)^{\gamma}
 $$
 
-$\rho=\gamma=0$ 이면 로그순위 검정이다. $\rho\gt 0$, $\gamma=0$ 이면 생존자가 많은 이른 시각의 차이에, $\rho=0$, $\gamma\gt 0$ 이면 생존자가 줄어든 늦은 시각의 차이에 무게를 둔다. 치료 효과가 늦게 나타나리라 예상되면 $\gamma\gt 0$ 인 판본을 미리 정해 쓴다.
+두 지수 $\rho$, $\gamma$ 는 $0$ 이상이다. $\rho=\gamma=0$ 이면 로그순위 검정이다. $\rho\gt 0$, $\gamma=0$ 이면 생존자가 많은 이른 시각의 차이에, $\rho=0$, $\gamma\gt 0$ 이면 생존자가 줄어든 늦은 시각의 차이에 무게를 둔다. 치료 효과가 늦게 나타나리라 예상되면 $\gamma\gt 0$ 인 판본을 미리 정해 쓴다.
 
 두 집단의 위험률 비가 시간에 상관없이 일정한 비례위험(proportional hazards) 대립가설에서, 로그순위 검정은 국소적으로 가장 검정력이 큰 순위 검정이다[^2]. 위험률 곡선이 교차하면 편차의 부호가 시각에 따라 바뀌어 서로 지워지고 검정력이 떨어진다.
 
-## Cox 모형과의 관계
+## Cox 모형과 맺는 관계
 
 동시 사망이 없으면 로그순위 통계량은 집단을 나타내는 이진 공변량 하나를 둔 [Cox 비례위험 모형](cox-proportional-hazards.md)에서 회귀계수가 $0$ 이라는 가설의 점수 검정(score test)과 같다[^3].
 

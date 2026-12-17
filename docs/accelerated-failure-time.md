@@ -14,7 +14,7 @@
 
 ## 모형
 
-대상 $i$ 의 공변량을 $x_i$ 라 할 때 수명 $T_i$ 가 다음을 만족한다고 두는 것이 가속 수명 모형이다.
+대상 $i$ 의 공변량을 $x_i$ 라 할 때 수명 $T_i$ 가 다음 등식을 만족한다고 두는 것이 가속 수명 모형이다.
 
 $$
 \log T_i=\mu+\gamma^{\mathsf T}x_i+\sigma\varepsilon_i
@@ -38,19 +38,19 @@ $\varepsilon$ 의 분포를 정하면 $T$ 의 분포가 정해진다.
 
 ## 중도절단 가능도
 
-대상 $i$ 의 관찰 $(X_i,\delta_i)$ 에서 사망이 관찰되면 밀도 $f(X_i\mid x_i)$ 를, 중도절단되면 생존확률 $S(X_i\mid x_i)$ 를 곱한다.
+대상 $i$ 의 관찰 $(X_i,\delta_i)$ 에서 사망이 관찰되면 밀도 $f(X_i\mid x_i)$ 를, 중도절단되면 생존확률 $S(X_i\mid x_i)$ 를 곱해 다음 가능도를 얻는다.
 
 $$
-L=\prod_if(X_i\mid x_i)^{\delta_i}\thinspace S(X_i\mid x_i)^{1-\delta_i}
+L=\prod f(X_i\mid x_i)^{\delta_i}\thinspace S(X_i\mid x_i)^{1-\delta_i}
 $$
 
-이 가능도를 최대로 하는 모수가 추정량이다. 지수분포에서 한 집단의 위험률이 $\lambda$ 이면 $\log L=d\log\lambda-\lambda\sum_iX_i$ 이고, 최댓값은 $\hat\lambda=d/\sum_iX_i$ 다. 여기서 $d$ 는 관찰된 사망 수다. 직관 절의 $3/20$ 과 $2/24$ 가 이 추정량이다.
+곱은 모든 대상 $i$ 에 걸친다. 이 가능도를 최대로 하는 모수가 추정량이다. 관찰 시간 $X_i$ 들의 합을 $\tau$, 관찰된 사망 수를 $d$ 라 하자. 지수분포에서 한 집단의 위험률이 $\lambda$ 이면 $\log L=d\log\lambda-\lambda\tau$ 이고, 최댓값은 $\hat\lambda=d/\tau$ 다. 직관 절의 $3/20$ 과 $2/24$ 가 이 추정량이다.
 
 # 성질
 
 ## 위험률로 쓴 모형
 
-$S(t\mid x)=S_0(te^{-\gamma^{\mathsf T}x})$ 를 미분하면 위험률은 다음이다.
+$S(t\mid x)=S_0(te^{-\gamma^{\mathsf T}x})$ 를 미분하면 위험률은 다음 함수다.
 
 $$
 \alpha(t\mid x)=e^{-\gamma^{\mathsf T}x}\thinspace\alpha_0\big(te^{-\gamma^{\mathsf T}x}\big)
@@ -60,7 +60,7 @@ $$
 
 ## Weibull 분포의 특별한 위치
 
-Weibull 분포 $S_0(t)=\exp(-(\lambda t)^\rho)$ 에서 시간비 $e^\gamma$ 를 적용하면 다음이 나온다.
+Weibull 분포 $S_0(t)=\exp(-(\lambda t)^\rho)$ 에서 시간비 $e^\gamma$ 를 적용하면 다음 등식이 나온다.
 
 $$
 S_0(te^{-\gamma})=\exp\big(-(\lambda t)^\rho e^{-\rho\gamma}\big)=S_0(t)^{e^{-\rho\gamma}}
@@ -68,13 +68,13 @@ $$
 
 이것은 위험비 $e^{-\rho\gamma}$ 인 비례위험 모형이기도 하다. 거꾸로 가속 수명 모형이면서 비례위험 모형인 것은 Weibull 분포뿐이다[^1]. 모든 배율 $c$ 에서 $S_0(ct)=S_0(t)^{k(c)}$ 이면 누적 위험률 $H_0=-\log S_0$ 가 $H_0(ct)=k(c)H_0(t)$ 를 만족하고, 이 방정식의 단조인 해는 거듭제곱 함수 $at^\rho$ 뿐이다. 이 마지막 단계는 [Cauchy 함수방정식](cauchy-functional-equation.md)의 곱셈 꼴이다.
 
-## Cox 모형과의 비교
+## Cox 모형과 비교
 
 Cox 모형은 기준 위험률의 모양을 정하지 않고 위험비만 추정한다. 가속 수명 모형은 $\varepsilon$ 의 분포를 정해야 하지만, 추정한 모수로 중앙 수명과 분위수를 바로 계산한다. 두 집단의 생존 곡선을 $\log t$ 축에 그렸을 때 가로로 평행이동한 꼴이면 가속 수명 모형이, 집단별 [Kaplan–Meier 추정량](kaplan-meier-estimator.md)으로 그린 $\log(-\log S)$ 곡선이 세로로 평행이동한 꼴이면 비례위험 모형이 맞는다.
 
 # 활용
 
-- 가속 수명 시험(accelerated life testing). 부품을 사용 조건보다 높은 온도나 전압에서 시험해 빨리 고장 나게 하고, 시간비로 사용 조건의 수명을 외삽한다. 온도의 시간비는 Arrhenius 법칙(Arrhenius law)에 따라 다음으로 둔다.
+- 가속 수명 시험(accelerated life testing). 부품을 사용 조건보다 높은 온도나 전압에서 시험해 빨리 고장 나게 하고, 시간비로 사용 조건의 수명을 외삽한다. 온도의 시간비는 Arrhenius 법칙(Arrhenius law)에 따라 다음 값으로 둔다.
 
 $$
 \exp\Big(\frac{E_a}{k}\Big(\frac{1}{T_{\mathrm{use}}}-\frac{1}{T_{\mathrm{stress}}}\Big)\Big)
