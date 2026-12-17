@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 79 / 272. 다음 문서는 80번 schur-decomposition.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 89 / 272. 다음 문서는 90번 jordan-chevalley-decomposition.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -87,6 +87,16 @@
 | leray-schauder-degree | \_, 긴 인라인 수식, 블록 합의 범위, 블록 뒤 조사, 붙여, 자리, 다음을 |
 | bifurcation-theory | qquad, 자리, 증명의 요지, 다음과 같다, 긴 인라인 수식 |
 | schur-complement | tfrac, \_, 블록 뒤 조사, 다음과 같이, .[^ 인용 |
+| schur-decomposition | qquad, 다음과 같이, 증명의 요지, 블록 뒤 조사, 인라인 합 |
+| kronecker-product | \_, qquad, 인라인 합, 자리, 이어 붙인, 다음이, 증명의 요지, 블록 뒤 조사 |
+| pseudospectra | \_, qquad, \text, 블록 합집합 범위, 다음이, 긴 인라인 수식 |
+| qr-algorithm | qquad, 다음과 같다, )\_ 첨자 |
+| lr-algorithm | \_, qquad, 다음을, 과의, 닮음 등식 설명 보강 |
+| qd-algorithm | \_, qquad, 인라인 frac 과 합, )\_ 첨자, 과의, 붙었다, 이어 붙이는 |
+| grothendieck-inequality | \_, aligned, qquad, 블록 합의 범위, 인라인 합, 붙여, 내적 부호 설명 바로잡음 |
+| sherman-morrison | \_, 긴 인라인 수식, 블록 뒤 조사, 붙어도, .[^ 인용 |
+| slerp | 과의, 증명의 요지, 다음이 |
+| jordan-canonical-form | \_, qquad, 다음과 같다, 증명의 요지, 인라인 곱, 자리, 붙는, 과의, 에서의, 중복 괄호 |
 
 ## 남긴 문제
 
