@@ -22,7 +22,7 @@ $$
 
 해는 $c_0=-1/6$, $c_1=1$ 이고, 가장 가까운 직선은 $x-1/6$ 이다. 계수 행렬의 성분은 $x^i$ 와 $x^j$ 를 곱해 적분한 값 $1/(i+j+1)$ 이다.
 
-이차식 $c_0+c_1x+c_2x^2$ 로 $\lbrack 0,1\rbrack$ 위의 어떤 함수를 근사하면 같은 방법으로 $3\times 3$ 행렬이 나온다. 이 행렬의 역행렬은 다음과 같다.
+이차식 $c_0+c_1x+c_2x^2$ 로 $\lbrack 0,1\rbrack$ 위의 어떤 함수를 근사하면 같은 방법으로 $3\times 3$ 행렬이 나온다. 이 행렬의 역행렬을 구하면 다음 등식이 나온다.
 
 $$
 \begin{pmatrix}1&1/2&1/3\cr 1/2&1/3&1/4\cr 1/3&1/4&1/5\end{pmatrix}^{-1}=\begin{pmatrix}9&-36&30\cr -36&192&-180\cr 30&-180&180\end{pmatrix}
@@ -30,7 +30,7 @@ $$
 
 우변의 둘째 성분이 적분을 계산하다 $0.001$ 틀리면 계수는 역행렬의 둘째 열에 $0.001$ 을 곱한 만큼, 곧 $(-0.036,\thinspace 0.192,\thinspace -0.18)$ 만큼 움직인다. 우변의 오차가 $c_1$ 에서 $192$ 배가 된다.
 
-배율이 커지는 이유는 $\lbrack 0,1\rbrack$ 에서 $x^4$ 와 $x^5$ 의 그래프가 거의 겹친다는 데 있다. 두 함수를 벡터로 보고 위의 적분을 내적으로 쓰면 사잇각의 코사인은 다음이다.
+배율이 커지는 이유는 $\lbrack 0,1\rbrack$ 에서 $x^4$ 와 $x^5$ 의 그래프가 거의 겹친다는 데 있다. 두 함수를 벡터로 보고 위의 적분을 내적으로 쓰면 사잇각의 코사인은 다음 값이다.
 
 $$
 \frac{1/10}{\sqrt{(1/9)(1/11)}}=\frac{\sqrt{99}}{10}\approx 0.995
@@ -40,25 +40,25 @@ $$
 
 # 정의
 
-$n\times n$ **Hilbert 행렬** $H_n$ 은 성분이 다음인 행렬이다.
+$n\times n$ **Hilbert 행렬** $H_n=(h_{ij})$ 은 $(i,j)$ 성분이 다음 값인 행렬이다.
 
 $$
-(H_n)\_{ij}=\frac{1}{i+j-1},\qquad 1\le i,j\le n
+h_{ij}=\frac{1}{i+j-1}
 $$
 
-직관 절의 두 계수 행렬이 $H_2$ 와 $H_3$ 이다. $H_n$ 은 $\lbrack 0,1\rbrack$ 위의 내적 $\langle f,g\rangle=\int_0^1fg\thinspace dx$ 에 대한 단항식 $1,x,\dots,x^{n-1}$ 의 [Gram 행렬](gram-matrix.md)이고, 수열 $1,1/2,1/3,\dots$ 으로 만든 [Hankel 행렬](hankel-matrices.md)이다. 이 수열은 $\lbrack 0,1\rbrack$ 위 균등분포의 적률 $\int_0^1x^k\thinspace dx$ 다.
+여기서 $i$ 와 $j$ 는 $1$ 부터 $n$ 까지다. 직관 절의 두 계수 행렬이 $H_2$ 와 $H_3$ 이다. $H_n$ 은 $\lbrack 0,1\rbrack$ 위의 내적 $\langle f,g\rangle=\int_0^1fg\thinspace dx$ 에 대한 단항식 $1,x,\dots,x^{n-1}$ 의 [Gram 행렬](gram-matrix.md)이고, 수열 $1,1/2,1/3,\dots$ 으로 만든 [Hankel 행렬](hankel-matrices.md)이다. 이 수열은 $\lbrack 0,1\rbrack$ 위 균등분포의 적률 $\int_0^1x^k\thinspace dx$ 다.
 
 # 성질
 
 ## 양의 정부호성
 
-$H_n$ 은 양의 정부호다. 벡터 $c$ 의 성분을 계수로 하는 다항식을 다음과 같이 둔다.
+$H_n$ 은 양의 정부호다. 벡터 $c$ 의 성분을 계수로 하는 다항식을 다음 $p$ 로 둔다.
 
 $$
 p(x)=c_1+c_2x+\cdots+c_nx^{n-1}
 $$
 
-$c\ne 0$ 이면 $p$ 가 $0$ 이 아니므로 다음이 양수다.
+$c\ne 0$ 이면 $p$ 가 $0$ 이 아니므로 다음 값이 양수다.
 
 $$
 c^{\mathsf T}H_nc=\int_0^1p(x)^2\thinspace dx
@@ -66,27 +66,30 @@ $$
 
 ## 행렬식
 
-$H_n$ 은 성분이 $1/(x_i-y_j)$ 꼴인 [Cauchy 행렬](cauchy-matrices.md)에서 $x_i=i$, $y_j=1-j$ 인 경우다. Cauchy 행렬의 [행렬식](determinants.md) 공식에 넣으면 다음이 나온다[^1].
+$H_n$ 은 성분이 $1/(x_i-y_j)$ 꼴인 [Cauchy 행렬](cauchy-matrices.md)에서 $x_i=i$, $y_j=1-j$ 인 경우다. Cauchy 행렬의 [행렬식](determinants.md) 공식에 넣으면 다음 두 식이 나온다[^1].
 
 $$
-\det H_n=\frac{c_n^4}{c_{2n}},\qquad c_n=1!\thinspace 2!\cdots(n-1)!
+\begin{gathered}
+\det H_n=\frac{c_n^4}{c_{2n}} \cr
+c_n=1!\thinspace 2!\cdots(n-1)!
+\end{gathered}
 $$
 
 $n=2$ 이면 $c_2=1$, $c_4=1!\thinspace 2!\thinspace 3!=12$ 이므로 $\det H_2=1/12$ 이고, 직접 계산한 $1/3-1/4$ 와 같다. $n=3$ 이면 $\det H_3=2^4/34560=1/2160$ 이다.
 
 ## 정수 역행렬
 
-$H_n^{-1}$ 의 성분은 모두 정수이고, 다음 식으로 주어진다[^1].
+역행렬을 $H_n^{-1}=(g_{ij})$ 로 적으면 그 성분은 모두 정수이고, 다음 식으로 주어진다[^1].
 
 $$
-(H_n^{-1})\_{ij}=(-1)^{i+j}(i+j-1)\binom{n+i-1}{n-j}\binom{n+j-1}{n-i}\binom{i+j-2}{i-1}^2
+g_{ij}=(-1)^{i+j}(i+j-1)\binom{n+i-1}{n-j}\binom{n+j-1}{n-i}\binom{i+j-2}{i-1}^2
 $$
 
 $n=2$ 이면 역행렬은 $4$, $-6$, $-6$, $12$ 를 성분으로 한다. 역행렬 성분을 모두 더하면 $n^2$ 이다. 직관 절의 $H_3^{-1}$ 에서 아홉 성분의 합이 $9$ 다.
 
 ## 노름의 상한
 
-모든 $n$ 에서 2 노름이 $\Vert H_n\Vert\_2\lt\pi$ 이고, $n\to\infty$ 일 때 $\pi$ 에 다가간다. 무한 Hilbert 행렬이 수열 공간 $\ell^2$ 위의 유계 작용소이고 노름이 $\pi$ 라는 [Hilbert 부등식](hilbert-inequality.md)에서 나온다. $(H_n)\_{11}=1$ 이므로 $\Vert H_n\Vert\_2\ge 1$ 이다.
+모든 $n$ 에서 2 노름이 $\Vert H_n\Vert_2\lt\pi$ 이고, $n\to\infty$ 일 때 $\pi$ 에 다가간다. 무한 Hilbert 행렬이 수열 공간 $\ell^2$ 위의 유계 작용소이고 노름이 $\pi$ 라는 [Hilbert 부등식](hilbert-inequality.md)에서 나온다. $h_{11}=1$ 이므로 $\Vert H_n\Vert_2\ge 1$ 이다.
 
 ## 조건수의 증가
 
@@ -95,7 +98,10 @@ $H_n$ 은 대칭이고 양의 정부호이므로 2 노름 조건수는 가장 �
 조건수는 다음 비율로 커진다[^2]. $C$ 는 $n$ 에 의존하지 않는 상수다.
 
 $$
-\kappa_2(H_n)\approx C\frac{(1+\sqrt2)^{4n}}{\sqrt n},\qquad (1+\sqrt2)^4\approx 34
+\begin{gathered}
+\kappa_2(H_n)\approx C\frac{(1+\sqrt2)^{4n}}{\sqrt n} \cr
+(1+\sqrt2)^4\approx 34
+\end{gathered}
 $$
 
 | 크기 | 2 노름 조건수 |

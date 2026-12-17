@@ -8,7 +8,7 @@
 
 # 직관
 
-평면 $\mathbb R^2$ 에 두 노름 $\Vert x\Vert\_\infty=\max(\vert x_1\vert,\vert x_2\vert)$ 와 $\vert x\vert=\sqrt{x_1^2+x_2^2}$ 를 준다. 단위구는 꼭짓점이 $(\pm 1,\pm 1)$ 인 정사각형 $Q$ 와 단위 원판 $D$ 다. $Q$ 에 선형 변환 $T$ 를 가해 평행사변형 $T(Q)$ 를 만들고, $D\subseteq T(Q)\subseteq cD$ 가 되는 가장 작은 $c$ 를 찾는다.
+평면 $\mathbb R^2$ 에 두 노름 $\Vert x\Vert_\infty=\max(\vert x_1\vert,\vert x_2\vert)$ 와 $\vert x\vert=\sqrt{x_1^2+x_2^2}$ 를 준다. 단위구는 꼭짓점이 $(\pm 1,\pm 1)$ 인 정사각형 $Q$ 와 단위 원판 $D$ 다. $Q$ 에 선형 변환 $T$ 를 가해 평행사변형 $T(Q)$ 를 만들고, $D\subseteq T(Q)\subseteq cD$ 가 되는 가장 작은 $c$ 를 찾는다.
 
 $T$ 가 항등이면 $D$ 는 $Q$ 안에 있고, $Q$ 의 꼭짓점은 원점에서 $\sqrt 2$ 떨어져 있으므로 $c=\sqrt 2$ 다.
 
@@ -20,13 +20,13 @@ $T$ 가 항등이면 $D$ 는 $Q$ 안에 있고, $Q$ 의 꼭짓점은 원점에�
 
 # 정의
 
-차원이 같은 노름 공간 $X$, $Y$ 의 **Banach–Mazur 거리** 는 다음이다.
+차원이 같은 노름 공간 $X$, $Y$ 의 **Banach–Mazur 거리** 는 다음 값이다.
 
 $$
-d(X,Y)=\inf\left\lbrace\Vert T\Vert\thinspace\Vert T^{-1}\Vert : T:X\to Y\text{ 는 선형 동형사상}\right\rbrace
+d(X,Y)=\inf\Vert T\Vert\thinspace\Vert T^{-1}\Vert
 $$
 
-$\Vert T\Vert$ 는 $T$ 의 작용소 노름이다. 단위구 $B\_X$, $B\_Y$ 로는 $B\_Y\subseteq T(B\_X)\subseteq cB\_Y$ 인 선형 동형사상 $T$ 가 있는 $c$ 의 하한이다. $\ell\_p^n$ 은 $\mathbb R^n$ 에 노름 $(\sum_i\vert x_i\vert^p)^{1/p}$ 를 준 공간이고 $\ell\_\infty^n$ 은 최대 노름이다. 직관 절의 계산은 $d(\ell\_\infty^2,\ell\_2^2)=\sqrt 2$, $d(\ell\_\infty^2,\ell\_1^2)=1$ 이다.
+하한은 $X$ 에서 $Y$ 로 가는 모든 선형 동형사상 $T$ 에 걸친다. $\Vert T\Vert$ 는 $T$ 의 작용소 노름이다. 단위구 $B_X$, $B_Y$ 로 쓰면 $B_Y\subseteq T(B_X)\subseteq cB_Y$ 인 선형 동형사상 $T$ 가 있는 $c$ 의 하한이다. $\ell_p^n$ 은 $\mathbb R^n$ 에 $\vert x_i\vert^p$ 들의 합의 $1/p$ 제곱을 노름으로 준 공간이고 $\ell_\infty^n$ 은 최대 노름이다. 직관 절의 계산은 $d(\ell_\infty^2,\ell_2^2)=\sqrt 2$, $d(\ell_\infty^2,\ell_1^2)=1$ 이다.
 
 # 성질
 
@@ -40,27 +40,27 @@ $\Vert T\Vert$ 는 $T$ 의 작용소 노름이다. 단위구 $B\_X$, $B\_Y$ 로�
 
 ## Euclid 공간까지의 거리
 
-모든 $n$ 차원 노름 공간 $X$ 는 $d(X,\ell\_2^n)\le\sqrt n$ 이다.
+모든 $n$ 차원 노름 공간 $X$ 는 $d(X,\ell_2^n)\le\sqrt n$ 이다.
 
-증명의 요지. $B\_X$ 에 담긴 부피가 가장 큰 타원체는 [John 타원체](john-ellipsoid.md)이고, 대칭 John 정리에 따르면 그 타원체를 $\sqrt n$ 배 한 것이 $B\_X$ 를 담는다. 타원체를 단위공으로 보내는 선형 사상이 $T$ 다. ∎
+증명은 $B_X$ 에 담긴 부피가 가장 큰 타원체에서 시작한다. 그 타원체는 [John 타원체](john-ellipsoid.md)이고, 대칭 John 정리에 따르면 그 타원체를 $\sqrt n$ 배 한 것이 $B_X$ 를 담는다. 타원체를 단위공으로 보내는 선형 사상이 $T$ 다. ∎
 
 삼각부등식과 합치면 모든 $n$ 차원 노름 공간 $X$, $Y$ 에서 $d(X,Y)\le n$ 이다.
 
 ## 정육면체
 
-$d(\ell\_\infty^n,\ell\_2^n)=\sqrt n$ 이다.
+$d(\ell_\infty^n,\ell_2^n)=\sqrt n$ 이다.
 
-증명의 요지. 항등사상이 $\sqrt n$ 을 준다. 거꾸로 $B\subseteq T(\lbrack -1,1\rbrack^n)\subseteq cB$ 라 하자. $T(\lbrack -1,1\rbrack^n)$ 은 $v_i=Te_i$ 로 펼친 평행체이고, $(v_i)$ 의 쌍대 기저 $(w_i)$ 로 $\lbrace x:\vert\langle w_i,x\rangle\vert\le 1\rbrace$ 이다. 단위공을 담으므로 $\vert w_i\vert\le 1$ 이고, Hadamard 부등식(Hadamard's inequality)으로 $\vert\det(w_1,\dots,w_n)\vert\le 1$ 이므로 $\vert\det(v_1,\dots,v_n)\vert\ge 1$ 이다. 꼭짓점 $\sum_i\pm v_i$ 의 길이의 제곱을 부호에 대해 평균하면 $\sum_i\vert v_i\vert^2$ 이므로 이 값은 $c^2$ 이하다.
+증명은 두 방향으로 나뉜다. 항등사상이 $\sqrt n$ 을 준다. 거꾸로 $B\subseteq T(\lbrack -1,1\rbrack^n)\subseteq cB$ 라 하자. $T(\lbrack -1,1\rbrack^n)$ 은 $v_i=Te_i$ 로 펼친 평행체이고, $(v_i)$ 의 쌍대 기저 $(w_i)$ 로 $\lbrace x:\vert\langle w_i,x\rangle\vert\le 1\rbrace$ 이다. 단위공을 담으므로 $\vert w_i\vert\le 1$ 이고, Hadamard 부등식(Hadamard's inequality)으로 $\vert\det(w_1,\dots,w_n)\vert\le 1$ 이므로 $\vert\det(v_1,\dots,v_n)\vert\ge 1$ 이다. 꼭짓점, 곧 $\pm v_i$ 들의 합의 길이의 제곱을 부호에 대해 평균하면 $\vert v_i\vert^2$ 들의 합이므로 이 값은 $c^2$ 이하다.
 
-Hadamard 부등식과 [산술-기하 평균 부등식](am-gm-inequality.md)에서 다음이 나온다.
+Hadamard 부등식과 [산술-기하 평균 부등식](am-gm-inequality.md)에서 다음 부등식이 나온다.
 
 $$
-\vert\det(v_1,\dots,v_n)\vert\le\prod_i\vert v_i\vert\le\left(\frac{1}{n}\sum_i\vert v_i\vert^2\right)^{n/2}\le\left(\frac{c^2}{n}\right)^{n/2}
+\vert\det(v_1,\dots,v_n)\vert\le\prod\vert v_i\vert\le\left(\frac{1}{n}\sum\vert v_i\vert^2\right)^{n/2}\le\left(\frac{c^2}{n}\right)^{n/2}
 $$
 
-두 부등식을 합치면 $1\le(c^2/n)^{n/2}$ 이고 $c\ge\sqrt n$ 이다. ∎
+곱과 합은 $i=1$ 부터 $n$ 까지 걸친다. 두 부등식을 합치면 $1\le(c^2/n)^{n/2}$ 이고 $c\ge\sqrt n$ 이다. ∎
 
-직관 절의 넓이 비교가 $n=2$ 의 경우다. 쌍대성으로 $d(\ell\_1^n,\ell\_2^n)=\sqrt n$ 이다.
+직관 절의 넓이 비교가 $n=2$ 의 경우다. 쌍대성으로 $d(\ell_1^n,\ell_2^n)=\sqrt n$ 이다.
 
 ## Gluskin 정리
 
@@ -68,9 +68,9 @@ $n$ 차원 노름 공간 전체에서 $d$ 의 최댓값은 $n$ 이하이고, Glu
 
 # 활용
 
-- [Dvoretzky 정리](dvoretzky-theorem.md). 차원이 큰 노름 공간에는 Euclid 공간과의 Banach–Mazur 거리가 $1+\varepsilon$ 이하인 부분공간이 차원 $c(\varepsilon)\log n$ 이상으로 존재한다.
+- [Dvoretzky 정리](dvoretzky-theorem.md). 차원이 큰 노름 공간에는 Euclid 공간까지의 Banach–Mazur 거리가 $1+\varepsilon$ 이하인 부분공간이 차원 $c(\varepsilon)\log n$ 이상으로 존재한다.
 - 사영 상수. [Banach 공간](banach-spaces.md)의 $n$ 차원 부분공간은 노름이 $\sqrt n$ 이하인 사영의 상이다([Kadec–Snobar 정리](kadec-snobar-theorem.md)). 증명에 Euclid 공간까지의 거리 $\sqrt n$ 을 쓴다.
-- 유한 차원 Banach 공간의 국소 이론. 무한 차원 공간의 성질을 유한 차원 부분공간들이 $\ell\_p^n$ 과 얼마나 가까운지로 나타낸다.
+- 유한 차원 Banach 공간의 국소 이론. 무한 차원 공간의 성질을 유한 차원 부분공간들이 $\ell_p^n$ 과 얼마나 가까운지로 나타낸다.
 
 [^1]: E. D. Gluskin, "The diameter of the Minkowski compactum is roughly equal to n", *Functional Analysis and Its Applications* **15** (1981), 57–58.
 

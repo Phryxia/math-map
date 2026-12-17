@@ -8,7 +8,7 @@
 
 # 직관
 
-수열 $1,1,2,3,5$ 를 길이 3 인 창으로 한 칸씩 밀어 행으로 쌓는다.
+수열 $1,1,2,3,5$ 를 길이 $3$ 인 창으로 한 칸씩 밀어 행으로 쌓으면 다음 행렬이 된다.
 
 $$
 H=\begin{pmatrix}1&1&2\cr 1&2&3\cr 2&3&5\end{pmatrix}
@@ -34,17 +34,19 @@ $$
 
 ## Kronecker 정리
 
-무한 Hankel 행렬의 계수가 유한한 $r$ 인 것과, [생성함수](generating-functions.md) $\sum_{n\ge 0}h_nz^{-n-1}$ 이 극점을 중복도까지 세어 $r$ 개 가진 유리함수인 것이 동치다. 이것을 **Kronecker 정리(Kronecker's theorem)** 라 한다.
+무한 Hankel 행렬의 계수가 유한한 $r$ 인 것과, [생성함수](generating-functions.md), 곧 $n\ge 0$ 에 걸친 $h_nz^{-n-1}$ 들의 합이 극점을 중복도까지 세어 $r$ 개 가진 유리함수인 것이 동치다. 이것을 **Kronecker 정리(Kronecker's theorem)** 라 한다.
 
 유리함수인 것은 수열이 $n=0$ 부터 차수 $r$ 인 [선형 점화식](linear-recurrences.md)을 만족하는 것과 같다. 점화식이 있으면 $r+1$ 번째 열부터 각 열이 앞의 $r$ 개 열의 일차결합이라 계수가 $r$ 이하이고, 최소 점화식의 차수가 정확히 $r$ 이면 앞의 $r$ 개 열이 일차독립이다. Fibonacci 수열의 생성함수는 분모가 $z^2-z-1$ 이라 극점이 두 개다.
 
 ## 적률 행렬
 
-$h_n$ 이 실수 위 확률측도 $\mu$ 의 적률 $\int x^n\thinspace d\mu$ 이면 모든 벡터 $c$ 에서 다음이 성립하므로 Hankel 행렬은 양의 준정부호다.
+$h_n$ 이 실수 위 확률측도 $\mu$ 의 적률 $\int x^n\thinspace d\mu$ 이면 모든 벡터 $c$ 에서 다음 부등식이 성립하므로 Hankel 행렬은 양의 준정부호다.
 
 $$
-c^{\mathsf T}Hc=\int\Bigl(\sum_ic_ix^i\Bigr)^2\thinspace d\mu\ge 0
+c^{\mathsf T}Hc=\int\Bigl(\sum c_ix^i\Bigr)^2\thinspace d\mu\ge 0
 $$
+
+합은 $H$ 의 행 번호 $i$ 전체에 걸친다.
 
 역으로 모든 Hankel 행렬이 양의 준정부호인 수열은 적률 수열이고, 이것이 [Hamburger 적률 문제](hamburger-moment-problem.md)의 답이다.
 

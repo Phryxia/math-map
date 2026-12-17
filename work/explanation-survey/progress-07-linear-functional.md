@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 29 / 272. 다음 문서는 30번 gaussian-elimination.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 39 / 272. 다음 문서는 40번 iterative-refinement.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -37,6 +37,16 @@
 | cross-product | 다음이, 다음을, 붙인 |
 | eigenvalues | 다음과 같이, qquad, 도입 없는 블록, 디스플레이 합 범위, 디스플레이 곱 범위, 증명 개요 |
 | eigenvalue-condition-number | qquad, 과의 제목 |
+| gaussian-elimination | qquad, 되었으니, 붙인, 자리, 증명의 요지 |
+| gershgorin-circle-theorem | 디스플레이 합 범위, 증명의 요지, 인라인 합, 부호 붙은 |
+| gram-matrix | 디스플레이 합 범위, 디스플레이 곱 범위, 인라인 합, 인라인 곱 |
+| hankel-matrices | 도입 없는 블록, 인라인 합, 디스플레이 합 범위 |
+| banach-mazur-distance | 이스케이프 밑줄, 인라인 합, 증명의 요지, 디스플레이 곱 범위, 와의 |
+| kadec-snobar-theorem | 이스케이프 밑줄, 로의 사영, text, 에서의 제목, 와의 제목, 증명의 요지, 디스플레이 합 범위 |
+| matrix-factorizations | qquad, 도입 없는 블록, 블록 뒤 조사, 자리, 다음과 같이, 다음을, 각주 위치 |
+| backward-error-analysis | qquad, 인라인 분수, 다음이, 다음을 |
+| floating-point-arithmetic | qquad, 다음이 |
+| hilbert-matrix | 이스케이프 밑줄, 괄호 뒤 밑줄, qquad, 다음과 같다, 다음이 |
 
 ## 남긴 문제
 

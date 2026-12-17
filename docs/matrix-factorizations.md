@@ -6,19 +6,23 @@
 
 # 직관
 
-$Ax = b$ 를 [Gauss 소거법](gaussian-elimination.md)으로 풀면 $A$ 를 위삼각 꼴로 만든 뒤 뒤에서부터 대입한다. $n\times n$ 행렬에서 소거는 곱셈이 약 $n^3/3$ 번 들고 대입은 약 $n^2$ 번 든다. 우변 $b$ 만 바꿔 천 번 풀면 소거도 천 번 한다.
+$Ax = b$ 를 [Gauss 소거법](gaussian-elimination.md)으로 풀면 $A$ 를 위삼각 꼴로 만든 뒤 뒤에서부터 대입한다. $n\times n$ 행렬에서 소거는 곱셈이 약 $n^3/3$ 번 들고 대입은 약 $n^2$ 번 든다. 우변 $b$ 만 바꿔 천 번 풀면 소거도 천 번 한다. 다음 행렬 $A$ 로 이 과정을 따라가 본다.
 
 $$
 A = \begin{pmatrix}2&1\cr 4&5\end{pmatrix}
 $$
 
-에서 둘째 행에서 첫째 행의 $2$ 배를 빼면 $U$ 가 된다. 이 한 단계는 $A$ 의 왼쪽에 $E$ 를 곱하는 것과 같다.
+둘째 행에서 첫째 행의 $2$ 배를 빼면 $U$ 가 된다. 이 한 단계는 $A$ 의 왼쪽에 $E$ 를 곱하는 것과 같고, $U$, $E$, $L=E^{-1}$ 은 차례로 다음 세 행렬이다.
 
 $$
-U = \begin{pmatrix}2&1\cr 0&3\end{pmatrix},\qquad E = \begin{pmatrix}1&0\cr -2&1\end{pmatrix},\qquad L = E^{-1} = \begin{pmatrix}1&0\cr 2&1\end{pmatrix}
+\begin{gathered}
+U = \begin{pmatrix}2&1\cr 0&3\end{pmatrix} \cr
+E = \begin{pmatrix}1&0\cr -2&1\end{pmatrix} \cr
+L = E^{-1} = \begin{pmatrix}1&0\cr 2&1\end{pmatrix}
+\end{gathered}
 $$
 
-$EA=U$ 의 양변에 $L$ 을 곱하면 $A = LU$ 이고, 소거에서 쓴 계수 $2$ 가 $L$ 의 그 자리에 그대로 적힌다.
+$EA=U$ 의 양변에 $L$ 을 곱하면 $A = LU$ 이고, 소거에서 쓴 계수 $2$ 가 $L$ 의 같은 위치에 그대로 적힌다.
 
 $b = (3, 9)$ 이면 $Ly = b$ 를 위에서부터 풀어 $y_1 = 3$, $y_2 = 9 - 2\cdot 3 = 3$ 을 얻고, $Ux = y$ 를 아래에서부터 풀어 $x_2 = 1$, $x_1 = (3-1)/2 = 1$ 을 얻는다. 우변이 바뀌어도 $L$ 과 $U$ 는 그대로이므로 이 두 번의 대입만 다시 한다. 대입은 $n^2$ 번의 연산으로 끝난다.
 
@@ -38,45 +42,52 @@ LU 분해가 없는 행렬도 있다. 첫 행이 $(0,1)$, 둘째 행이 $(1,1)$ 
 
 **치환행렬(permutation matrix)** 은 항등행렬의 행 순서를 바꾼 행렬이다. 왼쪽에 곱하면 행의 순서가 같은 방식으로 바뀐다. 위의 $B$ 에 두 행을 맞바꾸는 $P$ 를 곱하면 $PB$ 는 첫 행이 $(1,1)$, 둘째 행이 $(0,1)$ 인 위삼각행렬이므로 $L = I$ 다.
 
-행 교환을 허용한 분해
+행 교환을 허용한 다음 분해를 **피벗팅을 쓴 LU 분해(LU decomposition with pivoting)** 라 한다.
 
 $$
 PA = LU
 $$
 
-를 **피벗팅을 쓴 LU 분해(LU decomposition with pivoting)** 라 한다. 소거의 각 단계에서 그 열의 남은 성분 가운데 절댓값이 가장 큰 것이 있는 행을 맨 위로 올리는 규칙을 **부분 피벗팅(partial pivoting)** 이라 한다. 직관 절의 $A$ 는 첫 열이 $2, 4$ 이므로 부분 피벗팅이 두 행을 먼저 바꾼다. 그러면 $PA$ 에서 둘째 행에서 첫째 행의 $1/2$ 배를 빼 다음 $U$, $L$ 을 얻는다.
+소거의 각 단계에서 그 열의 남은 성분 가운데 절댓값이 가장 큰 것이 있는 행을 맨 위로 올리는 규칙을 **부분 피벗팅(partial pivoting)** 이라 한다. 직관 절의 $A$ 는 첫 열이 $2, 4$ 이므로 부분 피벗팅이 두 행을 먼저 바꾼다. 그러면 $PA$ 에서 둘째 행에서 첫째 행의 $1/2$ 배를 빼 다음 $U$, $L$ 을 얻는다.
 
 $$
-PA = \begin{pmatrix}4&5\cr 2&1\end{pmatrix},\qquad U = \begin{pmatrix}4&5\cr 0&-3/2\end{pmatrix},\qquad L = \begin{pmatrix}1&0\cr 1/2&1\end{pmatrix}
+\begin{gathered}
+PA = \begin{pmatrix}4&5\cr 2&1\end{pmatrix} \cr
+U = \begin{pmatrix}4&5\cr 0&-3/2\end{pmatrix} \cr
+L = \begin{pmatrix}1&0\cr 1/2&1\end{pmatrix}
+\end{gathered}
 $$
 
 ## Cholesky 분해
 
-**양의 정부호(positive definite)** 행렬은 $0$ 이 아닌 모든 벡터 $x$ 에 대해 $x^{\top}Ax \gt 0$ 인 대칭행렬이다. **Cholesky 분해(Cholesky decomposition)** 는 양의 정부호 행렬 $A$ 를 대각성분이 양수인 아래삼각행렬 $L$ 로
+**양의 정부호(positive definite)** 행렬은 $0$ 이 아닌 모든 벡터 $x$ 에 대해 $x^{\top}Ax \gt 0$ 인 대칭행렬이다. **Cholesky 분해(Cholesky decomposition)** 는 양의 정부호 행렬 $A$ 를 대각성분이 양수인 아래삼각행렬 $L$ 로 다음 꼴로 쓰는 것이다.
 
 $$
 A = LL^{\top}
 $$
 
-꼴로 쓰는 것이다. 다음 $C$ 는 $x^{\top}Cx = (2x_1 + x_2)^2 + 4x_2^2$ 이므로 양의 정부호이고, $L$ 로 $LL^{\top} = C$ 다.
+다음 $C$ 는 $x^{\top}Cx = (2x_1 + x_2)^2 + 4x_2^2$ 이므로 양의 정부호이고, 함께 적은 $L$ 로 $LL^{\top} = C$ 다.
 
 $$
-C = \begin{pmatrix}4&2\cr 2&5\end{pmatrix},\qquad L = \begin{pmatrix}2&0\cr 1&2\end{pmatrix}
+\begin{gathered}
+C = \begin{pmatrix}4&2\cr 2&5\end{pmatrix} \cr
+L = \begin{pmatrix}2&0\cr 1&2\end{pmatrix}
+\end{gathered}
 $$
 
 ## QR 분해
 
-벡터들이 **정규직교(orthonormal)** 라는 것은 각각의 길이가 $1$ 이고 서로의 [내적](inner-product-spaces.md)이 $0$ 이라는 것이다. **QR 분해(orthogonal-triangular decomposition)** 는 $m \times n$ 행렬 $A$ 를 $A = QR$ 로 쓰는 것이다. 여기서 $Q$ 는 열이 정규직교인 $m\times n$ 행렬이고 $R$ 은 $n\times n$ 위삼각행렬이다.
+벡터들이 **정규직교(orthonormal)** 라는 것은 각각의 길이가 $1$ 이고 서로의 [내적](inner-product-spaces.md)이 $0$ 이라는 것이다. **QR 분해(orthogonal-triangular decomposition)** 는 $m \times n$ 행렬 $A$ 를 $A = QR$ 로 쓰는 것이다. 여기서 $Q$ 는 열이 정규직교인 $m\times n$ 행렬이고 $R$ 은 $n\times n$ 위삼각행렬이다. 다음 분해가 그 예다.
 
 $$
 \begin{pmatrix}3&0\cr 4&5\end{pmatrix} = \frac{1}{5}\begin{pmatrix}3&-4\cr 4&3\end{pmatrix}\begin{pmatrix}5&4\cr 0&3\end{pmatrix}
 $$
 
-에서 $Q$ 의 두 열 $(3,4)/5$ 와 $(-4,3)/5$ 는 길이가 $1$ 이고 내적이 $-12/25 + 12/25 = 0$ 이다.
+$Q$ 의 두 열 $(3,4)/5$ 와 $(-4,3)/5$ 는 길이가 $1$ 이고 내적이 $-12/25 + 12/25 = 0$ 이다.
 
 ## 조건수
 
-가역행렬 $A$ 의 **조건수(condition number)** 는 [작용소 노름](banach-spaces.md)으로 다음과 같이 정의한다.
+가역행렬 $A$ 의 **조건수(condition number)** 는 [작용소 노름](banach-spaces.md)으로 다음 식으로 정의한다.
 
 $$
 \kappa(A) = \lVert A\rVert\thinspace\lVert A^{-1}\rVert
@@ -88,7 +99,7 @@ $D = \mathrm{diag}(1,1/100)$ 은 2 노름에서 $\lVert D\rVert = 1$, $\lVert D^
 
 ## 분해의 존재와 유일성
 
-**정리.** $A$ 의 모든 선행 주소행렬식(leading principal minor)이 $0$ 이 아니면 $A = LU$ 가 존재하고 유일하다.[^1]
+**정리.** $A$ 의 모든 선행 주소행렬식(leading principal minor)이 $0$ 이 아니면 $A = LU$ 가 존재하고 유일하다[^1].
 
 소거의 각 단계는 한 행의 배수를 다른 행에서 빼는 것이고, 대각성분이 $1$ 인 아래삼각행렬을 왼쪽에서 곱하는 것과 같다. 선행 주소행렬식이 $0$ 이 아니면 행 교환 없이 소거가 끝나고, 그 행렬들의 곱 $M$ 으로 $MA = U$ 가 위삼각이 된다. $L = M^{-1}$ 도 대각성분이 $1$ 인 아래삼각행렬이므로 $A = LU$ 다. 유일성은 $L_1U_1 = L_2U_2$ 에서 $L_2^{-1}L_1 = U_2U_1^{-1}$ 이 아래삼각이면서 위삼각이므로 대각행렬이고, 대각성분이 $1$ 이므로 항등행렬인 것에서 나온다. ∎
 
@@ -110,7 +121,7 @@ $D = \mathrm{diag}(1,1/100)$ 은 2 노름에서 $\lVert D\rVert = 1$, $\lVert D^
 
 ## 오차의 증폭
 
-**정리.** $Ax = b$ 의 우변을 $b + \delta b$ 로 흔들면 해의 상대오차가 다음을 넘지 않는다.
+**정리.** $Ax = b$ 의 우변을 $b + \delta b$ 로 흔들면 해의 상대오차가 다음 부등식을 만족한다.
 
 $$
 \frac{\lVert \delta x\rVert}{\lVert x\rVert} \thinspace\le\thinspace \kappa(A)\thinspace\frac{\lVert \delta b\rVert}{\lVert b\rVert}
