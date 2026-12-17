@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 278 / 279. 다음 문서는 279번 vitali-set.
+상태: 끝. 끝낸 문서 279 / 279. 다음은 07-linear-functional 묶음이다.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -286,6 +286,7 @@
 | whittle-estimator | 이스케이프 밑줄, 다음을, 과의, 각주 위치, 인라인 분수, 인라인 합, 디스플레이 합 범위 |
 | local-whittle-estimator | 이스케이프 밑줄, 다음과 같다, 다음이, 붙이면, 인라인 분수, 각주 위치, 디스플레이 합 범위 |
 | zero-inflated-models | tfrac, qquad, quad, 다음과 같이, 다음과 같다, 인라인 합 |
+| vitali-set | 한 줄 디스플레이, tfrac, 각주 위치, 인라인 서로소 합집합, 디스플레이 합 범위, 디스플레이 도입 |
 
 ## 남긴 문제
 

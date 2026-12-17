@@ -8,7 +8,7 @@
 
 개요의 문제를 계산한다. 직선 $y=x$ 위의 점은 $t(1,1)$ 꼴이고, $(3,1)$ 에서 $t(1,1)$ 로 가는 벡터는 $(t-3,\thinspace t-1)$ 이다. 이 벡터가 직선과 수직이 되는 $t$ 를 찾으려면 수직을 수로 판정하는 방법이 있어야 한다.
 
-평면의 두 벡터 $(a,b)$, $(c,d)$ 에 $ac+bd$ 를 대응시킨다. 이 값은 피타고라스 정리에서 나온다. 두 벡터와 그 차가 만드는 삼각형에서 다음이 성립한다.
+평면의 두 벡터 $(a,b)$, $(c,d)$ 에 $ac+bd$ 를 대응시킨다. 이 값은 피타고라스 정리에서 나온다. 두 벡터와 그 차가 만드는 삼각형에서 다음 등식이 성립한다.
 
 $$
 (a-c)^2+(b-d)^2=(a^2+b^2)+(c^2+d^2)-2(ac+bd)
@@ -20,32 +20,39 @@ $(t-3,\thinspace t-1)$ 과 $(1,1)$ 에 이 값을 계산하면 $(t-3)+(t-1)=2t-4
 
 # 정의
 
-$V$ 를 [실수](real-numbers.md)체 또는 [복소수](complex-numbers.md)체 위의 벡터 공간이라 하자. **내적(inner product)** 은 $V$ 의 두 벡터에 스칼라 $\langle u,v\rangle$ 를 주는 함수로 첫 인수에 대한 선형성, 켤레대칭성, 양의 정부호성을 만족하는 것이다.[^1] 윗줄은 복소켤레이고 실수 위에서는 켤레가 항등이라 대칭성이 된다.
+$V$ 를 [실수](real-numbers.md)체 또는 [복소수](complex-numbers.md)체 위의 벡터 공간이라 하자. **내적(inner product)** 은 $V$ 의 두 벡터에 스칼라 $\langle u,v\rangle$ 를 주는 함수로 첫 인수에 대한 선형성, 켤레대칭성, 양의 정부호성을 만족하는 것이다[^1]. 세 성질은 차례로 다음 식들이다.
 
 $$
-\langle \alpha u+\beta w,\ v\rangle=\alpha\langle u,v\rangle+\beta\langle w,v\rangle
+\begin{gathered}
+\langle \alpha u+\beta w,v\rangle=\alpha\langle u,v\rangle+\beta\langle w,v\rangle \cr
+\langle u,v\rangle=\overline{\langle v,u\rangle} \cr
+\langle v,v\rangle\ge 0 \cr
+\langle v,v\rangle=0\iff v=0
+\end{gathered}
 $$
 
-$$
-\langle u,v\rangle=\overline{\langle v,u\rangle},\qquad
-\langle v,v\rangle\ge 0,\quad \langle v,v\rangle=0\iff v=0
-$$
+윗줄은 복소켤레이고 실수 위에서는 켤레가 항등이라 대칭성이 된다.
 
-직관 절의 $\langle(a,b),(c,d)\rangle=ac+bd$ 가 내적이고, $\langle(3,1),(1,1)\rangle=4$ 다. 내적이 주어진 벡터 공간이 내적 공간이다. **노름(norm)** 과 거리는 다음으로 정의한다.
+직관 절의 $\langle(a,b),(c,d)\rangle=ac+bd$ 가 내적이고, $\langle(3,1),(1,1)\rangle=4$ 다. 내적이 주어진 벡터 공간이 내적 공간이다. **노름(norm)** 과 거리는 다음 두 식으로 정의한다.
 
 $$
-\lVert v\rVert=\sqrt{\langle v,v\rangle},\qquad d(u,v)=\lVert u-v\rVert
+\begin{gathered}
+\lVert v\rVert=\sqrt{\langle v,v\rangle} \cr
+d(u,v)=\lVert u-v\rVert
+\end{gathered}
 $$
 
 $\lVert(3,1)\rVert=\sqrt{10}$ 이고, $(3,1)$ 과 $(2,2)$ 의 거리는 $\sqrt2$ 다.
 
-두 벡터의 내적이 $0$ 이면 **직교(orthogonal)** 한다고 한다. $(1,1)$ 과 $(1,-1)$ 은 직교한다. **정규직교집합(orthonormal set)** 은 노름이 $1$ 이고 서로 직교하는 벡터들의 모임이고, 그것이 기저이면 **정규직교기저(orthonormal basis)** 라 한다.
+두 벡터의 내적이 $0$ 이면 **직교(orthogonal)** 한다고 한다. $(1,1)$ 과 $(1,-1)$ 은 직교한다. **정규직교집합(orthonormal set)** 은 노름이 $1$ 이고 서로 직교하는 벡터들의 모임이고, 그것이 기저이면 **정규직교기저(orthonormal basis)** 라 한다. 정규직교기저의 원소 $e_i$ 들은 다음 등식을 만족한다.
 
 $$
 \langle e_i,e_j\rangle=\delta_{ij}
 $$
 
-$\tfrac{1}{\sqrt2}(1,1)$, $\tfrac{1}{\sqrt2}(1,-1)$ 은 평면의 정규직교기저다. 복소 $n$ 짝에서는 켤레 점곱 $\sum_i u_i\overline{v_i}$ 가 내적이고, 구간에서 제곱적분 가능한 함수들에는 적분 내적이 있다.
+여기서 $\delta_{ij}$ 는 $i=j$ 이면 $1$, 아니면 $0$ 이다.
+
+$(1,1)/\sqrt2$, $(1,-1)/\sqrt2$ 은 평면의 정규직교기저다. 복소 $n$ 짝에서는 켤레 점곱, 곧 $u_i\overline{v_i}$ 들의 합이 내적이고, 구간에서 제곱적분 가능한 함수들에는 다음 적분 내적이 있다.
 
 $$
 \langle f,g\rangle=\int_a^b f(x)\overline{g(x)}\thinspace dx
@@ -57,13 +64,13 @@ $$
 
 ## Cauchy–Schwarz 부등식
 
-임의의 $u,v$ 에 대해 다음 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)이 성립하고 등호는 $u$ 와 $v$ 가 선형종속일 때만 성립한다.[^1]
+임의의 $u,v$ 에 대해 다음 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)이 성립하고 등호는 $u$ 와 $v$ 가 선형종속일 때만 성립한다[^1].
 
 $$
 |\langle u,v\rangle|\le \lVert u\rVert\thinspace\lVert v\rVert
 $$
 
-$v=0$ 이면 자명하다. $v\ne0$ 이면 $u$ 에서 $v$ 방향 성분을 뺀 벡터의 노름 제곱이 음이 아니다.
+$v=0$ 이면 자명하다. $v\ne0$ 이면 $u$ 에서 $v$ 방향 성분을 뺀 벡터의 노름 제곱이 음이 아니므로 다음 식이 성립한다.
 
 $$
 0\le\Big\lVert u-\frac{\langle u,v\rangle}{\lVert v\rVert^2}v\Big\rVert^2
@@ -74,12 +81,16 @@ $$
 
 ## 노름의 성질
 
-삼각부등식은 양변을 제곱하고 Cauchy–Schwarz 를 적용하면 나오므로 내적 공간은 항상 [거리 공간](metric-spaces.md)이다. 직교하면 Pythagoras 등식이, 일반적으로는 평행사변형 법칙이 성립한다.
+삼각부등식은 양변을 제곱하고 Cauchy–Schwarz 를 적용하면 나오므로 내적 공간은 항상 [거리 공간](metric-spaces.md)이다. 삼각부등식과 Pythagoras 등식은 다음 두 식이다.
 
 $$
-\lVert u+v\rVert\le\lVert u\rVert+\lVert v\rVert,
-\qquad \langle u,v\rangle=0\Rightarrow \lVert u+v\rVert^2=\lVert u\rVert^2+\lVert v\rVert^2
+\begin{gathered}
+\lVert u+v\rVert\le\lVert u\rVert+\lVert v\rVert \cr
+\lVert u+v\rVert^2=\lVert u\rVert^2+\lVert v\rVert^2
+\end{gathered}
 $$
+
+둘째 식은 $\langle u,v\rangle=0$ 일 때 성립한다. 일반적으로는 다음 평행사변형 법칙이 성립한다.
 
 $$
 \lVert u+v\rVert^2+\lVert u-v\rVert^2=2\lVert u\rVert^2+2\lVert v\rVert^2
@@ -89,45 +100,56 @@ $$
 
 ## Gram–Schmidt 과정
 
-선형독립인 $v_1,\dots,v_n$ 이 생성하는 공간과 같은 공간을 생성하는 정규직교기저를 귀납적으로 만든다.[^2] $k$ 번째 단계에서 이미 만든 정규직교벡터 방향 성분을 뺀다.
+선형독립인 $v_1,\dots,v_n$ 이 생성하는 공간과 같은 공간을 생성하는 정규직교기저를 귀납적으로 만든다[^2]. $k$ 번째 단계에서는 이미 만든 정규직교벡터 방향 성분을 빼고 길이를 $1$ 로 맞추는 다음 두 식을 쓴다.
 
 $$
-w_k=v_k-\sum_{j=1}^{k-1}\langle v_k,e_j\rangle e_j,
-\qquad e_k=\frac{w_k}{\lVert w_k\rVert}
+\begin{gathered}
+w_k=v_k-\sum\langle v_k,e_j\rangle e_j \cr
+e_k=\frac{w_k}{\lVert w_k\rVert}
+\end{gathered}
 $$
 
-$w_k=0$ 은 $v_k$ 가 앞 벡터들이 생성하는 공간에 있다는 뜻이므로 선형독립 가정 아래 일어나지 않는다. [행렬](matrices.md) 언어로는 열이 독립인 행렬의 QR 분해(orthogonal–triangular decomposition)다. 정규직교기저에서는 좌표가 내적으로 읽히고 노름이 좌표 제곱합이 된다(Parseval 등식).
+합은 $j=1$ 부터 $k-1$ 까지 걸친다. $w_k=0$ 은 $v_k$ 가 앞 벡터들이 생성하는 공간에 있다는 뜻이므로 선형독립 가정 아래 일어나지 않는다. [행렬](matrices.md) 언어로는 열이 독립인 행렬의 QR 분해(orthogonal–triangular decomposition)다. 정규직교기저에서는 좌표가 내적으로 읽히고 노름이 좌표 제곱합이 된다(Parseval 등식). 두 사실은 다음 식들이다.
 
 $$
-v=\sum_{i=1}^{n}\langle v,e_i\rangle e_i,
-\qquad \lVert v\rVert^2=\sum_{i=1}^{n}|\langle v,e_i\rangle|^2
+\begin{gathered}
+v=\sum\langle v,e_i\rangle e_i \cr
+\lVert v\rVert^2=\sum|\langle v,e_i\rangle|^2
+\end{gathered}
 $$
+
+합은 $i=1$ 부터 $n$ 까지 걸친다.
 
 ## 정사영과 최선의 근사
 
-$W$ 를 유한차원 부분공간, $e_1,\dots,e_m$ 을 $W$ 의 정규직교기저라 하면 $W$ 로의 정사영은 다음과 같다.
+$W$ 를 유한차원 부분공간, $e_1,\dots,e_m$ 을 $W$ 의 정규직교기저라 하면 $W$ 위로 내리는 정사영은 다음 식이다.
 
 $$
-P_W v=\sum_{i=1}^{m}\langle v,e_i\rangle e_i
+P_W v=\sum\langle v,e_i\rangle e_i
 $$
 
-$v-P_W v$ 는 $W$ 의 모든 원소와 직교하므로 $W$ 의 임의의 $w$ 에 대해 Pythagoras 로 다음을 얻는다. $P_W v$ 가 $W$ 안에서 $v$ 에 가장 가까운 유일한 점이다.
+합은 $i=1$ 부터 $m$ 까지 걸친다. $v-P_W v$ 는 $W$ 의 모든 원소와 직교하므로 $W$ 의 임의의 $w$ 에 대해 Pythagoras 로 다음 식을 얻는다.
 
 $$
-\lVert v-w\rVert^2=\lVert v-P_Wv\rVert^2+\lVert P_Wv-w\rVert^2\ \ge\ \lVert v-P_Wv\rVert^2
+\lVert v-w\rVert^2=\lVert v-P_Wv\rVert^2+\lVert P_Wv-w\rVert^2\ge\lVert v-P_Wv\rVert^2
 $$
 
-직교여공간을 $W$ 에 직교하는 벡터 전체로 정의하면 유한차원에서 공간이 직교분해된다.
+따라서 $P_W v$ 가 $W$ 안에서 $v$ 에 가장 가까운 유일한 점이다.
+
+직교여공간을 $W$ 에 직교하는 벡터 전체로 정의하면 유한차원에서 공간이 직교분해된다. 분해와 차원은 다음 두 식이다.
 
 $$
-V=W\oplus W^{\perp},\qquad \dim W+\dim W^{\perp}=\dim V
+\begin{gathered}
+V=W\oplus W^{\perp} \cr
+\dim W+\dim W^{\perp}=\dim V
+\end{gathered}
 $$
 
 # 활용
 
 ## 최소제곱
 
-$A$ 의 열이 생성하는 부분공간으로 $b$ 를 정사영하면 과결정 연립방정식의 최소제곱해를 얻고, 직교조건 $A^{\mathsf T}(b-Ax)=0$ 이 정규방정식이 된다.
+$A$ 의 열이 생성하는 부분공간 위로 $b$ 를 정사영하면 과결정 연립방정식의 최소제곱해를 얻고, 직교조건 $A^{\mathsf T}(b-Ax)=0$ 이 다음 정규방정식이 된다.
 
 $$
 A^{\mathsf T}A\thinspace x=A^{\mathsf T}b

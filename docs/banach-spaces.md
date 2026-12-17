@@ -16,12 +16,14 @@ $f_n$ 을 $x\le 1/2$ 에서 $0$, $x\ge 1/2+1/n$ 에서 $1$ 이고 그 사이에�
 
 ## 노름공간과 Banach 공간
 
-벡터 공간 $X$ 위의 **노름(norm)** 은 다음을 만족하는 함수 $\lVert\cdot\rVert:X\to\lbrack 0,\infty)$ 다.
+벡터 공간 $X$ 위의 **노름(norm)** 은 다음 세 조건을 만족하는 함수 $\lVert\cdot\rVert:X\to\lbrack 0,\infty)$ 다.
 
 $$
-\lVert x\rVert=0\iff x=0,\qquad
-\lVert\alpha x\rVert=\vert\alpha\vert\lVert x\rVert,\qquad
+\begin{gathered}
+\lVert x\rVert=0\iff x=0 \cr
+\lVert\alpha x\rVert=\vert\alpha\vert\lVert x\rVert \cr
 \lVert x+y\rVert\le\lVert x\rVert+\lVert y\rVert
+\end{gathered}
 $$
 
 노름을 준 벡터 공간을 **노름공간(normed space)** 이라 한다. $d(x,y)=\lVert x-y\rVert$ 가 거리를 주고, 이 거리에 대해 [완비](completeness.md)인 노름공간을 **Banach 공간**이라 한다.
@@ -33,7 +35,7 @@ $$
 | $\mathbb R^n$ | 임의의 노름 | 예 |
 | $C\lbrack 0,1\rbrack$ | $\sup\vert f\vert$ | 예 |
 | $C\lbrack 0,1\rbrack$ | $\int\vert f\vert$ | 아니오 |
-| $1\le p\lt\infty$ 의 $\ell^p$ | $(\sum\vert x_n\vert^p)^{1/p}$ | 예 |
+| $1\le p\lt\infty$ 의 $\ell^p$ | $\vert x_n\vert^p$ 들의 합의 $p$ 제곱근 | 예 |
 | $\ell^\infty$, $c_0$ | $\sup\vert x_n\vert$ | 예 |
 | $\lbrack 0,1\rbrack$ 위의 다항식 전체 | $\sup\vert f\vert$ | 아니오 |
 
@@ -41,13 +43,11 @@ $L^p$ 공간은 [Lᵖ 공간](lp-spaces.md)에서 다룬다. 노름이 내적에
 
 ## 쌍대공간
 
-$X$ 위의 유계 선형범함수 전체 $X^\ast$ 에 작용소 노름(operator norm)
+$X$ 위의 유계 선형범함수 전체 $X^\ast$ 에 다음 작용소 노름(operator norm)을 준 것을 $X$ 의 [쌍대 공간](dual-space.md)이라 한다.
 
 $$
 \lVert f\rVert=\sup_{\lVert x\rVert\le1}\vert f(x)\vert
 $$
-
-을 준 것을 $X$ 의 [쌍대 공간](dual-space.md)이라 한다.
 
 - $X=C\lbrack 0,1\rbrack$ 에 $\sup$ 노름을 주면 $f(g)=g(0)$ 은 $\vert f(g)\vert\le\lVert g\rVert_\infty$ 이고 $g=1$ 에서 등호이므로 $\lVert f\rVert=1$ 이다.
 
@@ -71,11 +71,11 @@ $X$ 가 Banach, $\lbrace T_\alpha\rbrace\subset\mathcal B(X,Y)$ 가 모든 $x$ �
 
 $T\in\mathcal B(X,Y)$ 가 전사이면 $T$ 는 열린 사상이고, 특히 전단사이면 $T^{-1}$ 도 유계다.
 
-증명의 요지는 다음과 같다. $Y=\bigcup_n T(nB_X)$ 에 [Baire 범주 정리](baire-category.md)를 적용해 $\overline{T(B_X)}$ 가 내부를 가짐을 얻고, 완비성으로 폐포를 벗겨 낸다. 둘째 단계가 절대수렴 급수의 수렴을 쓰므로 $X$ 의 완비성이 필요하다. 자세한 증명은 [열린 사상 정리](open-mapping-theorem.md)에 있다.
+증명은 $Y$ 를 $T(nB_X)$ 들의 합집합으로 쓰고 [Baire 범주 정리](baire-category.md)를 적용하는 데서 시작한다. 그러면 $\overline{T(B_X)}$ 가 내부를 가지고, 완비성으로 폐포를 벗겨 낸다. 둘째 단계가 절대수렴 급수의 수렴을 쓰므로 $X$ 의 완비성이 필요하다. 자세한 증명은 [열린 사상 정리](open-mapping-theorem.md)에 있다.
 
 역사상 정리(inverse mapping theorem)로 전단사 유계작용소의 역은 유계다. 닫힌 그래프 정리(closed graph theorem)로 $T:X\to Y$ 가 선형이고 그래프가 닫혀 있으면 $T$ 가 유계다. 뒤의 것은 유계성을 직접 보이는 대신 $x_n\to x$ 이고 $Tx_n\to y$ 일 때 $y=Tx$ 임만 확인하게 해 준다.
 
-## 유한차원과의 차이
+## 유한차원과 다른 점
 
 - 모든 노름이 동치인 것은 유한차원에서만 참이다.
 - 닫힌 유계집합이 콤팩트한 것도 유한차원에서만 참이며, Riesz 보조정리(Riesz's lemma)가 단위구의 콤팩트성과 유한차원성의 동치를 준다.
@@ -107,7 +107,7 @@ $T\in\mathcal B(X,Y)$ 가 전사이면 $T$ 는 열린 사상이고, 특히 전�
 
 에너지 범함수를 최소화할 때 반사적 Banach 공간에서 약수렴 부분열을 뽑고 범함수의 약하한반연속성을 확인한다. 함수공간의 선택이 이 두 조건의 성립 여부를 결정한다.
 
-## Hilbert 공간과의 비교
+## Hilbert 공간과 비교
 
 Banach 공간에는 직교성, 사영 정리, 쌍대공간과 자기 자신의 동일시가 없다. 내적이 이 셋을 준다. $L^1$ 이나 $L^\infty$ 를 다루는 문제에서는 위 세 정리가 주된 도구가 된다.
 

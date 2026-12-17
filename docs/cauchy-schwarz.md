@@ -8,11 +8,17 @@
 
 평면에서 두 벡터의 점곱은 $\lVert u\rVert\lVert v\rVert\cos\theta$ 이므로 점곱을 노름의 곱으로 나누면 $-1$ 과 $1$ 사이의 값이 나온다. 개요의 $(1,2)$, $(3,4)$ 에서 이 값은 $11/(5\sqrt5)\approx 0.98$ 이고 끼인각의 코사인이다. [내적 공간](inner-product-spaces.md)에는 각도가 따로 정의되어 있지 않으므로, 각도를 이 비로 정의하려면 비가 그 범위에 들어간다는 것을 내적의 공리만으로 확인해야 한다.
 
-확인에 쓰는 것은 양의 정부호성 하나다. [실수](real-numbers.md) $t$ 마다 $\lVert u-tv\rVert^2\ge 0$ 이고, 좌변을 내적의 선형성으로 펼치면 $t$ 의 이차식 $\lVert v\rVert^2t^2-2\langle u,v\rangle t+\lVert u\rVert^2$ 이 된다. 이차식이 모든 실수에서 음이 아니므로 판별식이 $0$ 이하이고, 그것을 정리하면 $\langle u,v\rangle^2\le\lVert u\rVert^2\lVert v\rVert^2$ 이다. $t$ 는 $v$ 방향으로 $u$ 를 얼마나 덜어낼지를 정하는 값이고, 가장 많이 덜어낸 자리에서 남는 길이가 부등식의 여유다.
+확인에 쓰는 것은 양의 정부호성 하나다. [실수](real-numbers.md) $t$ 마다 $\lVert u-tv\rVert^2\ge 0$ 이고, 좌변을 내적의 선형성으로 펼치면 $t$ 의 다음 이차식이 된다.
+
+$$
+\lVert v\rVert^2t^2-2\langle u,v\rangle t+\lVert u\rVert^2
+$$
+
+이 이차식이 모든 실수에서 음이 아니므로 판별식이 $0$ 이하이고, 그것을 정리하면 $\langle u,v\rangle^2\le\lVert u\rVert^2\lVert v\rVert^2$ 이다. $t$ 는 $v$ 방향으로 $u$ 를 얼마나 덜어낼지를 정하는 값이고, 가장 많이 덜어낸 지점에서 남는 길이가 부등식의 여유다.
 
 # 정의
 
-내적 공간 $V$ 의 임의의 $u,v$ 에 대해 다음이 성립한다.
+내적 공간 $V$ 의 임의의 $u,v$ 에 대해 다음 부등식이 성립한다.
 
 $$
 \lvert\langle u,v\rangle\rvert\le\lVert u\rVert\thinspace\lVert v\rVert
@@ -20,13 +26,19 @@ $$
 
 $v\ne 0$ 일 때 등호가 성립하는 것은 $u=\lambda v$ 인 스칼라 $\lambda$ 가 존재하는 것과 동치다.
 
-$u=(1,2)$, $v=(3,4)$ 에서 좌변은 $11$, 우변은 $\sqrt5\cdot5$ 이고 $11^2=121\le125=(5\sqrt5)^2$ 이다. $u=(1,2)$, $v=(2,4)=2u$ 에서는 좌변이 $10$, 우변이 $\sqrt5\cdot\sqrt{20}=10$ 으로 등호가 성립한다. $\mathbb R^n$ 의 점곱에 적용하면 $\left(\sum_i a_ib_i\right)^2\le\left(\sum_i a_i^2\right)\left(\sum_i b_i^2\right)$ 이다.
+$u=(1,2)$, $v=(3,4)$ 에서 좌변은 $11$, 우변은 $\sqrt5\cdot5$ 이고 $11^2=121\le125=(5\sqrt5)^2$ 이다. $u=(1,2)$, $v=(2,4)=2u$ 에서는 좌변이 $10$, 우변이 $\sqrt5\cdot\sqrt{20}=10$ 으로 등호가 성립한다. $\mathbb R^n$ 의 점곱에 적용하면 다음 부등식이 된다.
+
+$$
+\left(\sum a_ib_i\right)^2\le\left(\sum a_i^2\right)\left(\sum b_i^2\right)
+$$
+
+합은 모두 $i=1$ 부터 $n$ 까지 걸친다.
 
 # 성질
 
 ## 사영에 의한 증명
 
-$v\ne 0$ 이라 하고 $\lambda=\langle u,v\rangle/\lVert v\rVert^2$ 로 두면 $w=u-\lambda v$ 는 $v$ 와 직교한다. 노름의 정의와 직교성에서 다음을 얻는다.
+$v\ne 0$ 이라 하고 $\lambda=\langle u,v\rangle/\lVert v\rVert^2$ 로 두면 $w=u-\lambda v$ 는 $v$ 와 직교한다. 노름의 정의와 직교성에서 다음 등식을 얻는다.
 
 $$
 \lVert u\rVert^2=\lVert w\rVert^2+\lvert\lambda\rvert^2\lVert v\rVert^2
@@ -48,13 +60,13 @@ $$
 
 | 내적 | 부등식 |
 | --- | --- |
-| 실수 $n$ 짝의 점곱 | $\left(\sum\_i a_ib_i\right)^2\le\sum\_i a_i^2\sum\_i b_i^2$ |
-| 적분 내적 | $\left(\int\_a^b fg\right)^2\le\int\_a^b f^2\int\_a^b g^2$ |
+| 실수 $n$ 짝의 점곱 | $a_ib_i$ 들의 합의 제곱이 $a_i^2$ 들의 합과 $b_i^2$ 들의 합의 곱 이하 |
+| 적분 내적 | $\left(\int_a^b fg\right)^2\le\int_a^b f^2\int_a^b g^2$ |
 | 대각합 내적 | $\lvert\mathrm{tr}(A^\ast B)\rvert^2\le\mathrm{tr}(A^\ast A)\thinspace\mathrm{tr}(B^\ast B)$ |
 
 지수 $p=q=2$ 인 [Hölder 부등식](holder-inequality.md)이 첫 두 줄과 같은 식을 준다. Hölder 부등식은 측도공간의 적분으로 진술되고 켤레지수 조건 $1/p+1/q=1$ 을 쓰므로, 내적이 없는 공간에서도 성립하는 더 넓은 정리다.
 
-## 반정부호 내적에서의 성립
+## 반정부호 내적에서도 성립함
 
 양의 정부호성 대신 $\langle v,v\rangle\ge 0$ 만 가정해도 부등식은 성립한다. 위 사영 증명이 $\lVert v\rVert=0$ 인 경우를 따로 다루면 되기 때문이다. 이때 등호 조건은 선형종속성과 동치가 아니다.
 
