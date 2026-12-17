@@ -6,9 +6,9 @@
 
 # 직관
 
-수열 $x\lbrack n\rbrack=\cos(\pi n/2)$ $(0\le n\le 15)$ 의 길이 16 이산 Fourier 변환에서 $X\lbrack 4\rbrack$ 하나만 필요하다. 정의대로 계산하면 $X\lbrack 4\rbrack=\sum_{n=0}^{15}x\lbrack n\rbrack e^{-2\pi i\cdot 4n/16}$ 이고, 항마다 [복소수](complex-numbers.md) $e^{-i\pi n/2}$ 를 곱한다.
+수열 $x\lbrack n\rbrack=\cos(\pi n/2)$ $(0\le n\le 15)$ 의 길이 16 이산 Fourier 변환에서 $X\lbrack 4\rbrack$ 하나만 필요하다. 정의대로 계산하면 $X\lbrack 4\rbrack$ 는 $x\lbrack n\rbrack e^{-2\pi i\cdot 4n/16}$ 을 $n=0$ 부터 $15$ 까지 더한 값이고, 항마다 [복소수](complex-numbers.md) $e^{-i\pi n/2}$ 를 곱한다.
 
-$r=e^{i\pi/2}=i$ 로 두면 $r^{16}=1$ 이므로 $e^{-i\pi n/2}=r^{16-n}$ 이다. 그러면 $X\lbrack 4\rbrack=\sum_n x\lbrack n\rbrack r^{16-n}$ 은 $r$ 에서 계산한 다항식의 값이다. [Horner 법](horner-method.md)대로 $y\lbrack n\rbrack=r\thinspace y\lbrack n-1\rbrack+x\lbrack n\rbrack$, $y\lbrack -1\rbrack=0$ 을 $n=15$ 까지 돌리면 $X\lbrack 4\rbrack=r\thinspace y\lbrack 15\rbrack$ 이다. 이 점화식은 극이 $r$ 인 1차 [IIR 필터](iir-filters.md)(infinite impulse response)다.
+$r=e^{i\pi/2}=i$ 로 두면 $r^{16}=1$ 이므로 $e^{-i\pi n/2}=r^{16-n}$ 이다. 그러면 $X\lbrack 4\rbrack$ 는 $x\lbrack n\rbrack r^{16-n}$ 들의 합, 곧 $r$ 에서 계산한 다항식의 값이다. [Horner 법](horner-method.md)대로 $y\lbrack n\rbrack=r\thinspace y\lbrack n-1\rbrack+x\lbrack n\rbrack$, $y\lbrack -1\rbrack=0$ 을 $n=15$ 까지 돌리면 $X\lbrack 4\rbrack=r\thinspace y\lbrack 15\rbrack$ 이다. 이 점화식은 극이 $r$ 인 1차 [IIR 필터](iir-filters.md)(infinite impulse response)다.
 
 $r$ 이 복소수라 이 점화식은 칸마다 복소수 곱셈을 한다. 전달함수 $1/(1-rz^{-1})$ 의 분모와 분자에 $1-\bar rz^{-1}$ 을 곱하면 분모가 실수 계수 $1-2\cos\theta\thinspace z^{-1}+z^{-2}$ 가 된다($\theta=\pi/2$). 그래서 실수 점화식 $s\lbrack n\rbrack=x\lbrack n\rbrack+2\cos\theta\thinspace s\lbrack n-1\rbrack-s\lbrack n-2\rbrack$ 을 돌리고, 마지막에 한 번만 복소수를 곱한다.
 
@@ -53,7 +53,7 @@ $$
 \frac{1}{1-rz^{-1}}=\frac{1-\bar rz^{-1}}{(1-rz^{-1})(1-\bar rz^{-1})}=\frac{1-\bar rz^{-1}}{1-2\cos\theta\thinspace z^{-1}+z^{-2}}
 $$
 
-[z 변환](z-transform.md)의 [합성곱](convolution.md) 정리로 읽으면, 직관 절의 $y$ 는 $s$ 에 $1-\bar rz^{-1}$ 을 거친 것, 곧 $y\lbrack n\rbrack=s\lbrack n\rbrack-\bar r\thinspace s\lbrack n-1\rbrack$ 이다. 따라서 $r\thinspace y\lbrack N-1\rbrack=r\thinspace s\lbrack N-1\rbrack-s\lbrack N-2\rbrack$ 이다. $r\thinspace y\lbrack N-1\rbrack=\sum_n x\lbrack n\rbrack r^{N-n}$ 이고 $\theta=2\pi k/N$ 이면 $r^N=1$ 이므로 이것은 $\sum_n x\lbrack n\rbrack e^{-2\pi ikn/N}=X\lbrack k\rbrack$ 다.
+[z 변환](z-transform.md)의 [합성곱](convolution.md) 정리로 읽으면, 직관 절의 $y$ 는 $s$ 에 $1-\bar rz^{-1}$ 을 거친 것, 곧 $y\lbrack n\rbrack=s\lbrack n\rbrack-\bar r\thinspace s\lbrack n-1\rbrack$ 이다. 따라서 $r\thinspace y\lbrack N-1\rbrack=r\thinspace s\lbrack N-1\rbrack-s\lbrack N-2\rbrack$ 이다. $r\thinspace y\lbrack N-1\rbrack$ 은 $x\lbrack n\rbrack r^{N-n}$ 들의 합이고, $\theta=2\pi k/N$ 이면 $r^N=1$ 이므로 이 합은 $x\lbrack n\rbrack e^{-2\pi ikn/N}$ 들의 합, 곧 $X\lbrack k\rbrack$ 다.
 
 ## 크기의 계산
 
@@ -67,11 +67,11 @@ $\lvert r a-b\rvert^2=a^2+b^2-2\thinspace\mathrm{Re}(r)\thinspace ab$ 를 $a=s\l
 
 ## 계산량
 
-$x$ 가 실수이면 점화식은 한 칸에 실수 곱셈 한 번과 덧셈 두 번이다. 계수 $M$ 개를 구하면 곱셈이 약 $MN$ 번이다. [고속 Fourier 변환](fft.md)은 계수 $N$ 개를 모두 $O(N\log N)$ 번의 연산으로 계산하므로, $M$ 이 $\log\_2N$ 정도보다 작으면 Goertzel 알고리즘의 연산이 적다[^1]. 점화식은 들어오는 값마다 바로 갱신하므로 신호 전체를 저장하지 않는다.
+$x$ 가 실수이면 점화식은 한 칸에 실수 곱셈 한 번과 덧셈 두 번이다. 계수 $M$ 개를 구하면 곱셈이 약 $MN$ 번이다. [고속 Fourier 변환](fft.md)은 계수 $N$ 개를 모두 $O(N\log N)$ 번의 연산으로 계산하므로, $M$ 이 $\log_2N$ 정도보다 작으면 Goertzel 알고리즘의 연산이 적다[^1]. 점화식은 들어오는 값마다 바로 갱신하므로 신호 전체를 저장하지 않는다.
 
 ## 정수가 아닌 주파수
 
-$\theta$ 가 $2\pi/N$ 의 정수배가 아니면 $r^N\ne 1$ 이고, 출력은 $\sum_n x\lbrack n\rbrack r^{N-n}=e^{i\theta N}\sum_n x\lbrack n\rbrack e^{-i\theta n}$ 이다. 크기는 [z 변환](z-transform.md) 문서의 이산시간 Fourier 변환(discrete-time Fourier transform, DTFT) $X(e^{i\theta})$ 의 크기와 같다. 그래서 $N$ 이 2 의 거듭제곱일 필요가 없고, 원하는 주파수를 격자에 맞추려고 $N$ 을 바꿀 필요도 없다.
+$\theta$ 가 $2\pi/N$ 의 정수배가 아니면 $r^N\ne 1$ 이고, 출력은 $x\lbrack n\rbrack r^{N-n}$ 들의 합이고, 이것은 $x\lbrack n\rbrack e^{-i\theta n}$ 들의 합에 $e^{i\theta N}$ 을 곱한 값이다. 크기는 [z 변환](z-transform.md) 문서의 이산시간 Fourier 변환(discrete-time Fourier transform, DTFT) $X(e^{i\theta})$ 의 크기와 같다. 그래서 $N$ 이 2 의 거듭제곱일 필요가 없고, 원하는 주파수를 격자에 맞추려고 $N$ 을 바꿀 필요도 없다.
 
 ## 단위원 위의 극
 

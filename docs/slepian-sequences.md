@@ -6,21 +6,24 @@
 
 # 직관
 
-수열 $w=(w_0,w_1,w_2)$ 의 스펙트럼 $\hat w(\omega)=\sum_tw_te^{-i\omega t}$ 의 세기 $\lvert\hat w(\omega)\rvert^2$ 를 $\lbrack -\pi,\pi\rbrack$ 전체에서 평균하면 $w_0^2+w_1^2+w_2^2$ 이다. 같은 평균을 $\lbrack -\pi/2,\pi/2\rbrack$ 에서만 더하면
+수열 $w=(w_0,w_1,w_2)$ 의 스펙트럼 $\hat w(\omega)$ 는 $w_te^{-i\omega t}$ 들을 $t=0,1,2$ 에 걸쳐 더한 값이다. 그 세기 $\lvert\hat w(\omega)\rvert^2$ 를 $\lbrack -\pi,\pi\rbrack$ 전체에서 평균하면 $w_0^2+w_1^2+w_2^2$ 이다. 같은 적분을 $\lbrack -\pi/2,\pi/2\rbrack$ 에서만 하면 다음 등식이 성립한다.
 
 $$
-\frac1{2\pi}\int_{-\pi/2}^{\pi/2}\lvert\hat w(\omega)\rvert^2d\omega=\sum_{m,n}w_mw_n\thinspace\frac1{2\pi}\int_{-\pi/2}^{\pi/2}e^{i\omega(m-n)}d\omega
+\frac1{2\pi}\int_{-\pi/2}^{\pi/2}\lvert\hat w(\omega)\rvert^2d\omega=\sum w_mw_n\thinspace\frac1{2\pi}\int_{-\pi/2}^{\pi/2}e^{i\omega(m-n)}d\omega
 $$
 
-이다. 적분은 $m=n$ 이면 $\frac12$, $\lvert m-n\rvert=1$ 이면 $\frac1\pi$, $\lvert m-n\rvert=2$ 이면 $0$ 이다. 그래서 범위 안에 모이는 비율은
+합은 $m,n=0,1,2$ 에 걸친다. 오른쪽의 적분은 $m=n$ 이면 $1/2$, $\lvert m-n\rvert=1$ 이면 $1/\pi$, $\lvert m-n\rvert=2$ 이면 $0$ 이다. 그래서 범위 안에 모이는 비율은 아래 행렬 $K$ 로 만든 다음 값이다.
 
 $$
-\frac{w^{\mathsf T}Kw}{w^{\mathsf T}w},\qquad K=\begin{pmatrix}1/2&1/\pi&0\cr 1/\pi&1/2&1/\pi\cr 0&1/\pi&1/2\end{pmatrix}
+\begin{gathered}
+\frac{w^{\mathsf T}Kw}{w^{\mathsf T}w}\cr
+K=\begin{pmatrix}1/2&1/\pi&0\cr 1/\pi&1/2&1/\pi\cr 0&1/\pi&1/2\end{pmatrix}
+\end{gathered}
 $$
 
-이다. 직사각형 창 $w=(1,1,1)$ 을 넣으면 $(\frac32+\frac4\pi)/3\approx 0.924$ 다.
+직사각형 창 $w=(1,1,1)$ 을 넣으면 $(3/2+4/\pi)/3\approx 0.924$ 다.
 
-이 비율은 $K$ 의 [Rayleigh 몫](rayleigh-quotient.md)이므로 가장 큰 값은 $K$ 의 가장 큰 고윳값이고, 그 고유벡터에서 얻는다. $K$ 의 고윳값은 $\frac12+\frac{\sqrt2}\pi$, $\frac12$, $\frac12-\frac{\sqrt2}\pi$ 이고, 가장 큰 $\frac12+\frac{\sqrt2}\pi\approx 0.950$ 의 고유벡터가 $(1/\sqrt2,1,1/\sqrt2)$ 다. $K(1/\sqrt2,1,1/\sqrt2)^{\mathsf T}$ 를 직접 곱하면 각 성분이 $\frac12+\frac{\sqrt2}\pi$ 배가 된다.
+이 비율은 $K$ 의 [Rayleigh 몫](rayleigh-quotient.md)이므로 가장 큰 값은 $K$ 의 가장 큰 고윳값이고, 그 고유벡터에서 얻는다. $K$ 의 고윳값은 $1/2+\sqrt2/\pi$, $1/2$, $1/2-\sqrt2/\pi$ 이고, 가장 큰 $1/2+\sqrt2/\pi\approx 0.950$ 의 고유벡터가 $(1/\sqrt2,1,1/\sqrt2)$ 다. $K(1/\sqrt2,1,1/\sqrt2)^{\mathsf T}$ 를 직접 곱하면 각 성분이 $1/2+\sqrt2/\pi$ 배가 된다.
 
 길이를 $8$ 로, 범위를 $\lvert\omega\rvert\le\pi/4$ 로 바꾸어도 같은 방법이 통한다. 아래 그림의 왼쪽이 그 경우의 가장 큰 고유벡터이고, 오른쪽은 그 스펙트럼 세기와 직사각형 창의 스펙트럼 세기다. 옅은 띠가 범위 $\lbrack 0,\pi/4\rbrack$ 이고, 띠 안에 모이는 비율은 직사각형 창이 $0.908$, 왼쪽 수열이 $0.983$ 이다. 띠 밖에서 푸른 실선이 붉은 점선보다 빨리 내려간다.
 
@@ -30,23 +33,24 @@ $$
 
 ## 집중 행렬
 
-길이 $N$ 과 범위의 반폭 $0\lt W\lt\pi$ 를 정한다. 성분이
+길이 $N$ 과 범위의 반폭 $0\lt W\lt\pi$ 를 정한다. 성분이 다음 두 식으로 주어지는 $N\times N$ 실대칭 [Toeplitz 행렬](toeplitz-matrices.md)(Toeplitz matrix)을 집중 행렬(concentration matrix)이라 한다.
 
 $$
-K_{mn}=\frac{\sin\bigl(W(m-n)\bigr)}{\pi(m-n)}\quad(m\ne n),\qquad K_{nn}=\frac W\pi,\qquad 0\le m,n\le N-1
+\begin{gathered}
+K_{mn}=\frac{\sin\bigl(W(m-n)\bigr)}{\pi(m-n)}\cr
+K_{nn}=\frac W\pi
+\end{gathered}
 $$
 
-인 $N\times N$ 실대칭 [Toeplitz 행렬](toeplitz-matrices.md)(Toeplitz matrix)을 집중 행렬(concentration matrix)이라 한다. 직관 절의 $K$ 는 $N=3$, $W=\pi/2$ 인 집중 행렬이다. 실수열 $w$ 의
+첫 식은 $m\ne n$ 인 성분이고, 첨자는 $0\le m,n\le N-1$ 에 걸친다. 직관 절의 $K$ 는 $N=3$, $W=\pi/2$ 인 집중 행렬이다. 실수열 $w$ 에 대해 다음 값을 $w$ 의 집중도(concentration)라 한다.
 
 $$
 \lambda(w)=\frac{w^{\mathsf T}Kw}{w^{\mathsf T}w}=\frac{\int_{-W}^{W}\lvert\hat w(\omega)\rvert^2d\omega}{\int_{-\pi}^{\pi}\lvert\hat w(\omega)\rvert^2d\omega}
 $$
 
-를 $w$ 의 집중도(concentration)라 한다.
-
 ## Slepian 수열
 
-$K$ 의 고윳값을 $\lambda_0\gt\lambda_1\gt\dots\gt\lambda_{N-1}$ 로 적고, $\lambda_k$ 에 속하는 노름 $1$ 의 고유벡터를 $v^{(k)}$ 라 한다. $v^{(0)},\dots,v^{(N-1)}$ 을 길이 $N$, 반폭 $W$ 의 **Slepian 수열** 또는 이산 장구 회전타원체 수열(discrete prolate spheroidal sequences, DPSS)이라 한다[^1]. 부호는 $\sum_tv^{(k)}\_t$ 나 첫 기울기가 양수가 되게 정한다. 직관 절에서 $v^{(0)}=(1/2,1/\sqrt2,1/2)$ 이고 $\lambda_0=\frac12+\frac{\sqrt2}\pi$ 다.
+$K$ 의 고윳값을 $\lambda_0\gt\lambda_1\gt\dots\gt\lambda_{N-1}$ 로 적고, $\lambda_k$ 에 속하는 노름 $1$ 의 고유벡터를 $v^{(k)}$ 라 한다. $v^{(0)},\dots,v^{(N-1)}$ 을 길이 $N$, 반폭 $W$ 의 **Slepian 수열** 또는 이산 장구 회전타원체 수열(discrete prolate spheroidal sequences, DPSS)이라 한다[^1]. 부호는 $v^{(k)}$ 의 성분의 합이나 첫 기울기가 양수가 되게 정한다. 직관 절에서 $v^{(0)}=(1/2,1/\sqrt2,1/2)$ 이고 $\lambda_0=1/2+\sqrt2/\pi$ 다.
 
 # 성질
 
@@ -56,21 +60,21 @@ $K$ 의 고윳값을 $\lambda_0\gt\lambda_1\gt\dots\gt\lambda_{N-1}$ 로 적고,
 
 ## 고윳값의 합과 개수
 
-고윳값은 모두 $0$ 과 $1$ 사이에 있다. 집중도가 비율이기 때문이다. 대각합에서
+고윳값은 모두 $0$ 과 $1$ 사이에 있다. 집중도가 비율이기 때문이다. 대각합에서 다음 등식이 나온다.
 
 $$
-\sum_{k=0}^{N-1}\lambda_k=\frac{NW}{\pi}
+\sum\lambda_k=\frac{NW}{\pi}
 $$
 
-이다. 직관 절에서 세 고윳값의 합은 $\frac32$ 다. $N$ 이 크면 고윳값은 처음 약 $NW/\pi$ 개가 $1$ 가까이, 나머지가 $0$ 가까이 몰리고, 그 사이에 걸친 고윳값은 $\log N$ 에 비례하는 개수뿐이다[^1]. 길이 $N$ 의 수열로 범위 $\lbrack -W,W\rbrack$ 에 거의 다 모이는 서로 직교하는 수열은 약 $NW/\pi$ 개다.
+합은 $k=0$ 부터 $N-1$ 까지 걸친다. 직관 절에서 세 고윳값의 합은 $3/2$ 다. $N$ 이 크면 고윳값은 처음 약 $NW/\pi$ 개가 $1$ 가까이, 나머지가 $0$ 가까이 몰리고, 그 사이에 걸친 고윳값은 $\log N$ 에 비례하는 개수뿐이다[^1]. 길이 $N$ 의 수열로 범위 $\lbrack -W,W\rbrack$ 에 거의 다 모이는 서로 직교하는 수열은 약 $NW/\pi$ 개다.
 
 ## 고윳값의 단순성과 대칭
 
-$K$ 의 고윳값은 서로 다르고, $v^{(k)}$ 는 $k$ 가 짝수이면 좌우 대칭, 홀수이면 반대칭이다. $K$ 는 삼중대각행렬과 교환하고 그 삼중대각행렬의 고윳값이 서로 달라서다[^1]. 직관 절에서 $v^{(0)}$ 은 대칭, 고윳값 $\frac12$ 의 고유벡터 $(1,0,-1)/\sqrt2$ 는 반대칭이다.
+$K$ 의 고윳값은 서로 다르고, $v^{(k)}$ 는 $k$ 가 짝수이면 좌우 대칭, 홀수이면 반대칭이다. $K$ 는 삼중대각행렬과 교환하고 그 삼중대각행렬의 고윳값이 서로 달라서다[^1]. 직관 절에서 $v^{(0)}$ 은 대칭, 고윳값 $1/2$ 의 고유벡터 $(1,0,-1)/\sqrt2$ 는 반대칭이다.
 
 ## 이중 직교성
 
-$v^{(j)}$ 와 $v^{(k)}$ 는 $\mathbb R^N$ 에서 직교하고, 스펙트럼도 범위 $\lbrack -W,W\rbrack$ 위에서 직교한다.
+$v^{(j)}$ 와 $v^{(k)}$ 는 $\mathbb R^N$ 에서 직교하고, 스펙트럼도 범위 $\lbrack -W,W\rbrack$ 위에서 직교한다. 곧 다음 등식이 성립한다.
 
 $$
 \frac1{2\pi}\int_{-W}^{W}\hat v^{(j)}(\omega)\thinspace\overline{\hat v^{(k)}(\omega)}\thinspace d\omega=v^{(j)\mathsf T}Kv^{(k)}=\lambda_k\thinspace\delta_{jk}

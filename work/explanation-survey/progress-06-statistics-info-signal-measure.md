@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 238 / 279. 다음 문서는 239번 slepian-sequences.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 248 / 279. 다음 문서는 249번 multirate-signal-processing.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -246,6 +246,16 @@
 | theil-sen-estimator | 와의 |
 | window-functions | quad 목록 둘, 인라인 frac 여섯, 디스플레이 합 범위 넷, 붙다, 자리, 로의 둘, 다음과 같다 둘, tfrac, 인라인 합 |
 | dolph-chebyshev-window | 디스플레이 도입 다섯, 디스플레이 합 범위, 다음이, 닿다, 증명의 요지, 인라인 합 |
+| slepian-sequences | 인라인 합, 디스플레이 합 범위, 인라인 분수, 이스케이프 밑줄, 디스플레이 도입 |
+| kaiser-window | quad 목록, 이스케이프 밑줄, text, 증명의 요지, 에서의, 긴 인라인 식 |
+| pitman-yor-process | 인라인 분수, dfrac, 인라인 곱, 디스플레이 합과 곱 범위, 와의 |
+| z-transform | tfrac, 인라인 분수, 디스플레이 도입, 디스플레이 합 범위, 증명의 요지, 과의 |
+| cepstrum | 자리, 인라인 분수, tfrac, 인라인 합, 이스케이프 밑줄, qquad |
+| fir-filters | 붙다, 인라인 분수, tfrac, 디스플레이 합과 곱 범위, 인라인 합 |
+| iir-filters | 디스플레이 도입, 디스플레이 합 범위, 붙다 |
+| butterworth-filter | 인라인 분수, 디스플레이 곱 범위, qquad, 이스케이프 밑줄, dfrac, 와의 |
+| goertzel-algorithm | 인라인 합, 이스케이프 밑줄 |
+| matched-filter | 자리, 이스케이프 밑줄, 긴 인라인 식, qquad, 증명의 요지, 인라인 합, 인라인 분수 |
 
 ## 남긴 문제
 
