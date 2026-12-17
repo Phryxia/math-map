@@ -30,10 +30,13 @@ $$
 
 ## 1 차 섭동
 
-$\lambda$ 가 단순 고윳값이면 $A+tE$ 의 고윳값 $\lambda(t)$ 가 $t=0$ 근방에서 $\lambda(0)=\lambda$ 인 미분가능한 함수로 정해지고 다음이 성립한다[^1].
+$\lambda$ 가 단순 고윳값이면 $A+tE$ 의 고윳값 $\lambda(t)$ 가 $t=0$ 근방에서 $\lambda(0)=\lambda$ 인 미분가능한 함수로 정해지고 다음 두 식이 성립한다[^1].
 
 $$
-\lambda'(0)=\frac{y^\ast Ex}{y^\ast x},\qquad\vert\lambda'(0)\vert\le\kappa(\lambda)\Vert E\Vert
+\begin{gathered}
+\lambda'(0)=\frac{y^\ast Ex}{y^\ast x} \cr
+\vert\lambda'(0)\vert\le\kappa(\lambda)\Vert E\Vert
+\end{gathered}
 $$
 
 $(A+tE)x(t)=\lambda(t)x(t)$ 를 $t$ 로 미분하고 왼쪽에 $y^\ast$ 를 곱하면 $y^\ast(A-\lambda)x'(0)=0$ 이 지워져 첫 식이 나온다. $E=yx^\ast/(\Vert x\Vert\thinspace\Vert y\Vert)$ 이면 둘째 식이 등호다. 그래서 크기 $\varepsilon$ 의 섭동은 고윳값을 대략 $\kappa(\lambda)\varepsilon$ 까지 옮긴다.
@@ -50,7 +53,7 @@ $A=V\Lambda V^{-1}$ 이고 $V$ 의 열이 길이 $1$ 이면 $V^{-1}$ 의 행이 
 
 $\lambda$ 가 크기 $m$ 인 Jordan 블록에 있으면 크기 $\varepsilon$ 의 섭동이 고윳값을 $\varepsilon^{1/m}$ 의 차수로 옮기고, $\kappa(\lambda)$ 는 정의되지 않는다. 오른쪽 위 성분만 $1$ 인 $2\times 2$ 행렬은 왼쪽 아래에 $\varepsilon$ 을 넣으면 고윳값이 $\pm\sqrt\varepsilon$ 이다. 단순 고윳값 두 개가 가까워지면 $y^\ast x$ 가 $0$ 으로 가고 $\kappa(\lambda)$ 가 커진다. 첫 행이 $(1,1)$, 둘째 행이 $(0,1+\delta)$ 인 행렬의 두 고윳값은 $\kappa=\sqrt{1+\delta^2}/\delta$ 다.
 
-## 의사스펙트럼과의 관계
+## 의사스펙트럼과 맺는 관계
 
 작은 $\varepsilon$ 에서 단순 고윳값 $\lambda$ 근처의 [의사스펙트럼](pseudospectra.md) $\Lambda_\varepsilon(A)$ 는 반지름이 약 $\kappa(\lambda)\varepsilon$ 인 원판이다[^2]. 고윳값 조건수는 의사스펙트럼의 $\varepsilon\to 0$ 극한의 크기를 고윳값마다 따로 준다.
 

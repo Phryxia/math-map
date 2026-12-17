@@ -27,14 +27,16 @@ $$
 =\alpha\det(\dots,u,\dots)+\beta\det(\dots,v,\dots)
 $$
 
-둘째와 셋째는 **교대성(alternating property)** 과 정규화다.
+둘째와 셋째는 차례로 다음 두 조건, 곧 **교대성(alternating property)** 과 정규화다.
 
 $$
-a_i=a_j\ (i\neq j)\ \Longrightarrow\ \det A=0,
-\qquad \det I_n=1
+\begin{gathered}
+a_i=a_j\ (i\neq j)\ \Longrightarrow\ \det A=0 \cr
+\det I_n=1
+\end{gathered}
 $$
 
-직관 절의 세 규칙이 이 세 조건이다. $(2,0)=2(1,0)$, $(1,3)=(1,0)+3(0,1)$ 로 열을 쪼개 선형성을 쓰면 다음이 나온다.
+직관 절의 세 규칙이 이 세 조건이다. $(2,0)=2(1,0)$, $(1,3)=(1,0)+3(0,1)$ 로 열을 쪼개 선형성을 쓰면 다음 값이 나온다.
 
 $$
 \det\begin{pmatrix}2&1\cr 0&3\end{pmatrix}=2\cdot1\cdot\det(e_1,e_1)+2\cdot3\cdot\det(e_1,e_2)=0+6=6
@@ -50,23 +52,25 @@ $$
 
 ## 유일성과 Leibniz 공식
 
-세 조건을 만족하는 함수는 존재하며 유일하고[^1], **Leibniz 공식(Leibniz formula)** 으로 주어진다. $S_n$ 은 $n$ 차 [대칭군](symmetric-groups.md), $\mathrm{sgn}$ 은 순열의 부호(짝순열이면 $1$ , 홀순열이면 $-1$ )다.
+세 조건을 만족하는 함수는 존재하며 유일하고[^1], 다음 **Leibniz 공식(Leibniz formula)** 으로 주어진다.
 
 $$
-\det A=\sum_{\sigma\in S_n}\mathrm{sgn}(\sigma)\prod_{i=1}^{n}a_{i\thinspace\sigma(i)}
+\det A=\sum\mathrm{sgn}(\sigma)\prod a_{i\thinspace\sigma(i)}
 $$
 
-각 열을 표준기저로 전개하면 다중선형성으로 $n^n$ 개의 항이 생기고, 교대성이 인덱스가 중복된 항을 모두 $0$ 으로 만들어 인덱스가 순열인 항만 남는다. 순열을 인접 교환의 합성으로 분해하면 각 항의 부호가 $\mathrm{sgn}(\sigma)$ 가 되어 Leibniz 공식이 나온다. 같은 논증은 조금 더 강한 사실을 준다: 열들에 대한 임의의 교대 다중선형 함수 $D$ 는 $D(I)$ 배의 행렬식과 같다[^1].
+합은 $n$ 차 [대칭군](symmetric-groups.md) $S_n$ 의 모든 순열 $\sigma$ 에 걸치고, 곱은 $i=1$ 부터 $n$ 까지 걸친다. $\mathrm{sgn}$ 은 순열의 부호(짝순열이면 $1$, 홀순열이면 $-1$)다.
+
+각 열을 표준기저로 전개하면 다중선형성으로 $n^n$ 개의 항이 생기고, 교대성이 인덱스가 중복된 항을 모두 $0$ 으로 만들어 인덱스가 순열인 항만 남는다. 순열을 인접 교환의 합성으로 분해하면 각 항의 부호가 $\mathrm{sgn}(\sigma)$ 가 되어 Leibniz 공식이 나온다. 같은 논증에서 조금 더 강한 사실이 나온다. 열들에 대한 임의의 교대 다중선형 함수 $D$ 는 $D(I)$ 배의 행렬식과 같다[^1].
 
 ## 여인수 전개
 
-고정한 행 $i$ 에 대해 **여인수 전개(cofactor expansion, Laplace 전개)** 가 성립한다[^2].
+고정한 행 $i$ 에 대해 다음 **여인수 전개(cofactor expansion, Laplace 전개)** 가 성립한다[^2].
 
 $$
-\det A=\sum_{j=1}^{n}(-1)^{i+j}a_{ij}\det A_{ij}
+\det A=\sum(-1)^{i+j}a_{ij}\det A_{ij}
 $$
 
-$n=2$ 에서 첫 행으로 전개하면 다음과 같다.
+합은 $j=1$ 부터 $n$ 까지 걸친다. $n=2$ 에서 첫 행으로 전개하면 다음 값이 된다.
 
 $$
 \det\begin{pmatrix}2&1\cr 0&3\end{pmatrix}=2\cdot3-1\cdot0=6
@@ -74,28 +78,32 @@ $$
 
 ## 곱셈성
 
-$A$ 를 고정하면 $AB$ 의 열은 $Ab_j$ 이므로, $B$ 에 대응시키는 함수 $\det(AB)$ 는 $B$ 의 열에 대해 교대 다중선형이다. 위 유일성 논증을 적용하면 이 함수는 그 값이 항등행렬에서 $\det A$ 인 $\det$ 의 상수배다.
+$A$ 를 고정하면 $AB$ 의 열은 $Ab_j$ 이므로, $B$ 에 대응시키는 함수 $\det(AB)$ 는 $B$ 의 열에 대해 교대 다중선형이다. 위 유일성 논증을 적용하면 이 함수는 그 값이 항등행렬에서 $\det A$ 인 $\det$ 의 상수배이고, 따라서 다음 등식이 성립한다.
 
 $$
 \det(AB)=\det A\cdot\det B
 $$
 
-따라서 $A$ 가 가역이면 $\det(A^{-1})$ 는 $\det A$ 의 역수다. Leibniz 공식에서 $\sigma$ 를 $\sigma^{-1}$ 로 바꾸어 합하면 전치에 대한 불변성도 나오므로, 행에 대한 모든 성질은 열에 대한 성질과 그대로 대응된다.
+따라서 $A$ 가 가역이면 $\det(A^{-1})$ 는 $\det A$ 의 역수다. Leibniz 공식에서 $\sigma$ 를 $\sigma^{-1}$ 로 바꾸어 합하면 다음 전치 불변성도 나온다.
 
 $$
 \det(A^{\mathsf T})=\det A
 $$
 
+그래서 행에 대한 모든 성질은 열에 대한 성질과 그대로 대응된다.
+
 ## 가역성 판정
 
-행렬식이 $0$ 이 아닌 것, 열들이 선형독립인 것, $A$ 가 가역인 것은 서로 동치다. 열이 종속이면 한 열이 나머지의 선형결합이고 다중선형성과 교대성으로 행렬식이 $0$ 이 된다. 반대 방향은 adjugate 가 역행렬을 직접 만들어 준다.
+행렬식이 $0$ 이 아닌 것, 열들이 선형독립인 것, $A$ 가 가역인 것은 서로 동치다. 열이 종속이면 한 열이 나머지의 선형결합이고 다중선형성과 교대성으로 행렬식이 $0$ 이 된다. 반대 방향은 다음 식의 adjugate 가 역행렬을 직접 만들어 준다.
 
 $$
-A^{-1}=\frac{1}{\det A}\mathrm{adj}(A),
-\qquad (\mathrm{adj}A)\_{ij}=(-1)^{i+j}\det A_{ji}
+\begin{gathered}
+A^{-1}=\frac{1}{\det A}\mathrm{adj}(A) \cr
+c_{ij}=(-1)^{i+j}\det A_{ji}
+\end{gathered}
 $$
 
-같은 공식에서 Cramer 공식이 나온다. $A^{(i)}$ 를 $A$ 의 $i$ 번째 열을 $b$ 로 교체한 행렬이라 하면 $Ax=b$ 의 해는 다음과 같다.
+여기서 $c_{ij}$ 는 $\mathrm{adj}(A)$ 의 $(i,j)$ 성분이다. 같은 공식에서 Cramer 공식이 나온다. $A^{(i)}$ 를 $A$ 의 $i$ 번째 열을 $b$ 로 교체한 행렬이라 하면 $Ax=b$ 의 해는 다음 식으로 주어진다.
 
 $$
 x_i=\frac{\det A^{(i)}}{\det A}
@@ -103,12 +111,16 @@ $$
 
 ## 부피와 방향
 
-실행렬 $A$ 에 대해 단위입방체의 상은 부피가 $\lvert\det A\rvert$ 인 평행육면체이고, 더 일반적으로 Lebesgue [측도](measure.md)는 선형사상 $A$ 아래에서 $\lvert\det A\rvert$ 배로 변한다. $\det A$ 가 양수면 방향을 보존한다. $m\le n$ 인 벡터 $m$ 개가 만드는 $m$ 차원 부피는 [Gram 행렬](gram-matrix.md)의 행렬식으로 주어지며, 여기서 괄호는 [내적](inner-product-spaces.md)이다.
+실행렬 $A$ 에 대해 단위입방체의 상은 부피가 $\lvert\det A\rvert$ 인 평행육면체이고, 더 일반적으로 Lebesgue [측도](measure.md)는 선형사상 $A$ 아래에서 $\lvert\det A\rvert$ 배로 변한다. $\det A$ 가 양수면 방향을 보존한다. $m\le n$ 인 벡터 $m$ 개가 만드는 $m$ 차원 부피는 [Gram 행렬](gram-matrix.md)의 행렬식으로 다음처럼 주어진다.
 
 $$
-\mathrm{vol}\_m(a_1,\dots,a_m)=\sqrt{\det G},
-\qquad G_{ij}=\langle a_i,a_j\rangle
+\begin{gathered}
+\mathrm{vol}(a_1,\dots,a_m)=\sqrt{\det G} \cr
+G_{ij}=\langle a_i,a_j\rangle
+\end{gathered}
 $$
+
+여기서 $\mathrm{vol}$ 은 $m$ 차원 부피이고, 괄호는 [내적](inner-product-spaces.md)이다.
 
 ## 흔한 오해
 
@@ -118,17 +130,17 @@ $$
 
 ## 특성다항식
 
-행렬식은 고윳값 문제를 다항식 문제로 바꾼다.
+행렬식은 고윳값 문제를 다항식 문제로 바꾼다. 다음 특성다항식의 근이 [고윳값](eigenvalues.md)이다.
 
 $$
 \chi_A(\lambda)=\det(\lambda I-A)
 $$
 
-의 근이 [고윳값](eigenvalues.md)이다. 전개하면 $\lambda^{n-1}$ 의 계수가 대각합의 부호 반대이고 상수항이 $(-1)^n\det A$ 이므로, 대각합과 행렬식은 고윳값의 합과 곱이다.
+전개하면 $\lambda^{n-1}$ 의 계수가 대각합의 부호 반대이고 상수항이 $(-1)^n\det A$ 이므로, 대각합과 행렬식은 고윳값의 합과 곱이다.
 
 ## 계산
 
-실제 계산은 [Gauss 소거](gaussian-elimination.md)(LU 분해, lower–upper decomposition)로 $O(n^3)$ 에 한다. 한 행에 다른 행의 배수를 더하는 연산은 행렬식을 보존하고 행 교환은 부호만 뒤집으므로, 소거 후 얻은 삼각행렬의 대각 성분 곱에 교환 횟수의 부호를 붙이면 된다.
+실제 계산은 [Gauss 소거](gaussian-elimination.md)(LU 분해, lower–upper decomposition)로 $O(n^3)$ 에 한다. 한 행에 다른 행의 배수를 더하는 연산은 행렬식을 보존하고 행 교환은 부호만 뒤집으므로, 소거 후 얻은 삼각행렬의 대각 성분 곱에 교환 횟수의 부호를 곱하면 된다.
 
 ## 그래프와 조합론
 

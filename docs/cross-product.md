@@ -8,7 +8,7 @@
 
 평면 위의 두 변 $u=(-1,2,0)$, $v=(-1,0,3)$ 에 모두 수직인 $n=(a,b,c)$ 를 찾는다. [내적](inner-product-spaces.md)이 $0$ 이어야 하므로 $-a+2b=0$, $-a+3c=0$ 이고, $a=6t$, $b=3t$, $c=2t$ 꼴의 벡터가 전부 답이다. $t=1$ 로 두면 $n=(6,3,2)$ 이고, 평면은 $6x+3y+2z=6$ 이다. 세 점을 넣으면 모두 $6$ 이 나온다.
 
-수직인 방향은 길이를 정하지 않아 $t$ 가 남았다. 벡터곱은 길이를 평행사변형의 넓이로 정한 하나의 답이다. 넓이는 $\vert u\vert\vert v\vert\sin\theta$ 이고, $\sin^2\theta=1-\cos^2\theta$ 를 내적으로 쓰면 다음이 나온다.
+수직인 방향은 길이를 정하지 않아 $t$ 가 남았다. 벡터곱은 길이를 평행사변형의 넓이로 정한 하나의 답이다. 넓이는 $\vert u\vert\vert v\vert\sin\theta$ 이고, $\sin^2\theta=1-\cos^2\theta$ 를 내적으로 쓰면 넓이의 제곱이 다음 값으로 나온다.
 
 $$
 \vert u\vert^2\vert v\vert^2-(u\cdot v)^2=5\cdot10-1^2=49
@@ -18,13 +18,13 @@ $$
 
 # 정의
 
-$u=(u_1,u_2,u_3)$ 와 $v=(v_1,v_2,v_3)$ 의 벡터곱은 다음이다[^1].
+$u=(u_1,u_2,u_3)$ 와 $v=(v_1,v_2,v_3)$ 의 벡터곱은 다음 벡터다[^1].
 
 $$
 u\times v=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1)
 $$
 
-성분은 다음 행렬에서 한 열을 지운 $2\times2$ [행렬식](determinants.md)에 부호를 번갈아 붙인 것이다.
+성분은 다음 행렬에서 한 열을 지운 $2\times2$ [행렬식](determinants.md)에 부호를 번갈아 곱한 것이다.
 
 $$
 \begin{pmatrix}u_1&u_2&u_3\cr v_1&v_2&v_3\end{pmatrix}
@@ -58,7 +58,7 @@ $w\cdot(u\times v)$ 는 $w$, $u$, $v$ 를 행으로 하는 $3\times3$ 행렬의 
 
 ## Jacobi 항등식
 
-벡터곱은 다음을 만족한다.
+벡터곱은 다음 항등식을 만족한다.
 
 $$
 u\times(v\times w)+v\times(w\times u)+w\times(u\times v)=0

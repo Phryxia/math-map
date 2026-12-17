@@ -8,15 +8,15 @@
 
 $\lbrace 1,\dots,n\rbrace$ 위의 확률분포 전체는 좌표가 음이 아니고 합이 $1$ 인 벡터의 집합이다. 이 집합의 꼭짓점은 한 점에 질량을 모두 준 분포 $n$ 개이고, 나머지 분포는 그 $n$ 개의 볼록조합이다. 선형함수의 최대를 찾으려면 꼭짓점 $n$ 개만 비교하면 된다.
 
-콤팩트 거리공간 $K$ 위의 확률측도 전체로 넘어가면 점질량이 무한히 많다. 점질량들의 볼록조합은 유한 개의 점에 질량이 몰린 측도뿐이므로, $\lbrack 0,1\rbrack$ 위의 Lebesgue 측도는 그 조합에 들지 않는다. 그런데 $\lbrack 0,1\rbrack$ 을 $n$ 등분하고 각 구간에서 점 $x\_k$ 를 하나씩 뽑아 질량 $1/n$ 을 주면, [연속함수](continuity.md) $f$ 에 대한 적분이 Riemann 합 $\frac1n\sum\_k f(x\_k)$ 이고 이것이 $\int f\thinspace dx$ 로 수렴한다. 유한조합의 열이 [약하게 수렴](weak-convergence.md)해 Lebesgue 측도를 준다.
+콤팩트 거리공간 $K$ 위의 확률측도 전체로 넘어가면 점질량이 무한히 많다. 점질량들의 볼록조합은 유한 개의 점에 질량이 몰린 측도뿐이므로, $\lbrack 0,1\rbrack$ 위의 Lebesgue 측도는 그 조합에 들지 않는다. 그런데 $\lbrack 0,1\rbrack$ 을 $n$ 등분하고 각 구간에서 점 $x_k$ 를 하나씩 뽑아 질량 $1/n$ 을 주면, [연속함수](continuity.md) $f$ 에 대한 적분이 $f(x_k)$ 들의 평균인 Riemann 합이고 이것이 $\int f\thinspace dx$ 로 수렴한다. 유한조합의 열이 [약하게 수렴](weak-convergence.md)해 Lebesgue 측도를 준다.
 
-유한조합만으로는 모자라고 그 극한까지 넣으면 닿는다. 그래서 볼록껍질 대신 닫힌 볼록껍질을 재구성의 목표로 삼는다. 남은 것은 극점이 점질량뿐이라는 것과, 닫힌 볼록껍질이 집합 전체라는 것을 확인하는 일이다.
+유한조합만으로는 모자라고 그 극한까지 넣으면 이른다. 그래서 볼록껍질 대신 닫힌 볼록껍질을 재구성의 목표로 삼는다. 남은 것은 극점이 점질량뿐이라는 것과, 닫힌 볼록껍질이 집합 전체라는 것을 확인하는 일이다.
 
 # 정의
 
 ## 극점
 
-볼록집합 $K$ 의 점 $x$ 가 **극점(extreme point)** 이라는 것은 다음이 성립하는 것이다.
+볼록집합 $K$ 의 점 $x$ 가 **극점(extreme point)** 이라는 것은 다음 조건이 성립하는 것이다.
 
 $$
 x=ty+(1-t)z,\thinspace y,z\in K,\thinspace 0\lt t\lt 1\thinspace\Longrightarrow\thinspace y=z=x
@@ -45,15 +45,15 @@ $K$ 의 공집합이 아닌 볼록 부분집합 $F$ 가 **면(face)** 이라는 
 
 ## Krein–Milman 정리
 
-$X$ 가 국소볼록(locally convex) Hausdorff 위상벡터공간이고 $K\subseteq X$ 가 콤팩트 볼록집합이면 $K=\overline{\mathrm{co}}\thinspace(\mathrm{ext}\thinspace K)$ 다.[^1]
+$X$ 가 국소볼록(locally convex) Hausdorff 위상벡터공간이고 $K\subseteq X$ 가 콤팩트 볼록집합이면 $K=\overline{\mathrm{co}}\thinspace(\mathrm{ext}\thinspace K)$ 다[^1].
 
-증명의 요지는 두 단계다. 첫째로 $K$ 의 공집합이 아닌 닫힌 면이 극점을 포함한다. 닫힌 면들을 포함관계로 정렬하면 사슬의 교집합이 콤팩트성으로 공집합이 아니고 다시 닫힌 면이므로, [Zorn 보조정리](axiom-of-choice.md)가 극소 닫힌 면 $F$ 를 준다.
+증명은 두 단계로 나뉜다. 첫째로 $K$ 의 공집합이 아닌 닫힌 면이 극점을 포함한다. 닫힌 면들을 포함관계로 정렬하면 사슬의 교집합이 콤팩트성으로 공집합이 아니고 다시 닫힌 면이므로, [Zorn 보조정리](axiom-of-choice.md)가 극소 닫힌 면 $F$ 를 준다.
 
 $F$ 에 두 점이 있으면 [Hahn–Banach 정리](hahn-banach-theorem.md)의 분리정리가 그 둘에서 값이 다른 연속 선형범함수 $f$ 를 주고, $f$ 가 $F$ 에서 최대가 되는 점들의 집합이 $F$ 보다 작은 닫힌 면이어서 극소성에 어긋난다. 따라서 $F$ 는 한 점이고 그 점이 극점이다.
 
-둘째로 $C=\overline{\mathrm{co}}\thinspace(\mathrm{ext}\thinspace K)$ 가 $K$ 와 같다. $C\subseteq K$ 는 $K$ 가 닫힌 볼록집합이므로 성립한다. $x\_0\in K\setminus C$ 가 있으면 분리정리가 $f(x\_0)\gt \sup\_{y\in C}f(y)$ 인 연속 선형범함수 $f$ 를 준다.
+둘째로 $C=\overline{\mathrm{co}}\thinspace(\mathrm{ext}\thinspace K)$ 가 $K$ 와 같다. $C\subseteq K$ 는 $K$ 가 닫힌 볼록집합이므로 성립한다. $x_0\in K\setminus C$ 가 있으면 분리정리가 $f(x_0)\gt \sup_{y\in C}f(y)$ 인 연속 선형범함수 $f$ 를 준다.
 
-$f$ 가 $K$ 에서 최대가 되는 점들의 집합은 닫힌 면이므로 극점 하나를 포함하고, 그 극점은 $C$ 에 들어 있으면서 $f$ 값이 $f(x\_0)$ 이상이다. 두 부등식이 어긋난다.
+$f$ 가 $K$ 에서 최대가 되는 점들의 집합은 닫힌 면이므로 극점 하나를 포함하고, 그 극점은 $C$ 에 들어 있으면서 $f$ 값이 $f(x_0)$ 이상이다. 두 부등식이 어긋난다.
 
 ## 극점에서 나는 최대
 
@@ -65,7 +65,7 @@ Milman 역정리(Milman's converse)에 따르면 $K$ 가 콤팩트 볼록집합�
 
 ## 극점이 없는 단위구
 
-$L^1\lbrack 0,1\rbrack$ 의 닫힌 단위구에는 극점이 없다. $\Vert f\Vert\_1=1$ 인 $f$ 에 대해 $\int\_0^c\vert f\vert=1/2$ 인 $c$ 를 잡고 $f$ 를 $\lbrack 0,c\rbrack$ 과 $\lbrack c,1\rbrack$ 에서 각각 두 배로 키운 두 함수를 만들면, 둘 다 단위구에 들고 그 중점이 $f$ 다. 쌍대공간의 단위구는 [Banach–Alaoglu 정리](banach-alaoglu.md)로 약별 콤팩트하고 Krein–Milman 정리로 극점을 가지므로, $L^1\lbrack 0,1\rbrack$ 은 어떤 노름공간의 쌍대공간과도 등거리 동형이 아니다.
+$L^1\lbrack 0,1\rbrack$ 의 닫힌 단위구에는 극점이 없다. $\Vert f\Vert_1=1$ 인 $f$ 에 대해 $\int_0^c\vert f\vert=1/2$ 인 $c$ 를 잡고 $f$ 를 $\lbrack 0,c\rbrack$ 과 $\lbrack c,1\rbrack$ 에서 각각 두 배로 키운 두 함수를 만들면, 둘 다 단위구에 들고 그 중점이 $f$ 다. 쌍대공간의 단위구는 [Banach–Alaoglu 정리](banach-alaoglu.md)로 약별 콤팩트하고 Krein–Milman 정리로 극점을 가지므로, $L^1\lbrack 0,1\rbrack$ 은 어떤 노름공간의 쌍대공간과도 등거리 동형이 아니다.
 
 ## 극점의 꼴
 

@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 19 / 272. 다음 문서는 20번 krein-milman.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 29 / 272. 다음 문서는 30번 gaussian-elimination.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -27,6 +27,16 @@
 | hahn-banach-theorem | 이스케이프 밑줄, qquad, 다음이, 증명의 요지, 각주 위치, 와의 제목, 준위 |
 | bishop-phelps-theorem | 닿지, 인라인 합, 이스케이프 밑줄, 에서의, 증명의 요지 제목, 와의 제목, 로의 제목 |
 | holomorphic-functional-calculus | 자리, 인라인 합, dfrac, 와의 제목, 증명의 요지, 도입 없는 블록, 각주 위치, 로의 |
+| krein-milman | 이스케이프 밑줄, 인라인 합, 인라인 분수, 닿는, 각주 위치, 증명의 요지 |
+| lp-spaces | 이스케이프 밑줄, 도입 없는 블록, 다음과 같다, 쉼표 앞 공백, 블록 뒤 조사, 각주 위치, 인라인 합, 로의 |
+| holder-inequality | 한 줄 블록, 이스케이프 밑줄, 와의 제목, 긴 인라인 식, 증명의 요지, 인라인 곱 |
+| matrices | qquad, 괄호 뒤 밑줄, 디스플레이 합 범위, 도입 없는 블록, 인라인 합, 증명의 요지, 각주 위치 |
+| determinants | qquad, 디스플레이 합 범위, 디스플레이 곱 범위, 다음과 같다, 도입 없는 블록, 블록 뒤 조사, 괄호 뒤 밑줄, 붙이면 |
+| cauchy-binet-formula | 자리, 이스케이프 밑줄, 괄호 뒤 밑줄, 다음이, 디스플레이 합 범위, 증명의 요지, 인라인 합 |
+| cauchy-matrices | 다음이, 디스플레이 곱 범위, 증명의 요지, 인라인 곱, 괄호 뒤 밑줄, 디스플레이 합 범위, 닿는다, 인라인 합 |
+| cross-product | 다음이, 다음을, 붙인 |
+| eigenvalues | 다음과 같이, qquad, 도입 없는 블록, 디스플레이 합 범위, 디스플레이 곱 범위, 증명 개요 |
+| eigenvalue-condition-number | qquad, 과의 제목 |
 
 ## 남긴 문제
 
