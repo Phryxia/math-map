@@ -11,7 +11,7 @@
 $q_1$ 에는 고유벡터 $e_1$, $e_2$, $e_3$ 방향의 성분이 같은 크기로 들어 있다. $\mu=1.184$ 로 두고 $(A-\mu I)q_1$ 을 만들면 고윳값이 $\mu$ 에 가까운 방향의 성분이 작아지고 먼 방향의 성분이 커진다. 정규화하면 다음 벡터가 나오고, 성분이 $e_3$ 쪽으로 몰렸다.
 
 $$
-v^+=\frac{(A-\mu I)q_1}{\Vert(A-\mu I)q_1\Vert}=(-0.092,\ 0.408,\ 0.908)
+v^+=\frac{(A-\mu I)q_1}{\Vert(A-\mu I)q_1\Vert}=(-0.092,0.408,0.908)
 $$
 
 이 벡터를 만드는 데 $A$ 를 다시 곱할 필요가 없다. Lanczos 점화식에서 $Aq_1=2q_1+\beta_1q_2$ 이므로 $(A-\mu I)q_1=(2-\mu)q_1+\beta_1q_2$ 이고, $2-\mu=\beta_1=\sqrt{2/3}$ 이어서 $v^+=(q_1+q_2)/\sqrt2$ 다. 저장한 두 벡터를 더하기만 하면 된다.
@@ -22,7 +22,7 @@ $v^+$ 에서 다시 두 걸음을 돌리고 같은 일을 되풀이한다. 주�
 
 ## Arnoldi 분해
 
-$n\times n$ 행렬 $A$ 에 대해 열이 정규직교인 $V_m=(v_1,\dots,v_m)$, $m\times m$ 상 Hessenberg 행렬 $H_m$, $V_m^{\mathsf T}f_m=0$ 인 벡터 $f_m$ 이 다음을 만족하면 이것을 길이 $m$ 의 **Arnoldi 분해(Arnoldi factorization)** 라 한다.
+$n\times n$ 행렬 $A$ 에 대해 열이 정규직교인 $V_m=(v_1,\dots,v_m)$, $m\times m$ 상 Hessenberg 행렬 $H_m$, $V_m^{\mathsf T}f_m=0$ 인 벡터 $f_m$ 이 다음 등식을 만족하면 이것을 길이 $m$ 의 **Arnoldi 분해(Arnoldi factorization)** 라 한다.
 
 $$
 AV_m=V_mH_m+f_me_m^{\mathsf T}
@@ -32,19 +32,25 @@ Arnoldi 반복을 $v_1$ 에서 $m$ 걸음 돌리면 이 분해가 나오고 $f_m
 
 ## 암묵적 재시작
 
-원하는 고윳값의 수를 $k$, $m=k+p$ 라 하자. $p$ 개의 수 $\mu_1,\dots,\mu_p$ 를 **이동(shift)** 으로 골라, $j=1,\dots,p$ 에서 이동 QR 걸음을 차례로 쓴다.
+원하는 고윳값의 수를 $k$, $m=k+p$ 라 하자. $p$ 개의 수 $\mu_1,\dots,\mu_p$ 를 **이동(shift)** 으로 골라, $j=1,\dots,p$ 에서 다음 이동 QR 걸음을 차례로 쓴다.
 
 $$
-H-\mu_jI=Q_jR_j,\qquad H\leftarrow Q_j^{\mathsf T}HQ_j,\qquad V\leftarrow VQ_j
+\begin{gathered}
+H-\mu_jI=Q_jR_j
+\cr
+H\leftarrow Q_j^{\mathsf T}HQ_j
+\cr
+V\leftarrow VQ_j
+\end{gathered}
 $$
 
-$Q=Q_1\cdots Q_p$ 라 하면 다음이 성립하고, $e_m^{\mathsf T}Q$ 는 처음 $k-1$ 개 성분이 $0$ 이다.
+$Q=Q_1\cdots Q_p$ 라 하면 다음 등식이 성립하고, $e_m^{\mathsf T}Q$ 는 처음 $k-1$ 개 성분이 $0$ 이다.
 
 $$
 AV_mQ=(V_mQ)(Q^{\mathsf T}H_mQ)+f_me_m^{\mathsf T}Q
 $$
 
-그래서 $V_mQ$ 의 처음 $k$ 열을 $V_k^+$, $Q^{\mathsf T}H_mQ$ 의 왼쪽 위 $k\times k$ 블록을 $H_k^+$ 로 두면 길이 $k$ 의 Arnoldi 분해가 남는다.
+그래서 $V_mQ$ 의 처음 $k$ 열을 $V_k^+$, $Q^{\mathsf T}H_mQ$ 의 왼쪽 위 $k\times k$ 블록을 $H_k^+$ 로 두면 다음 길이 $k$ 의 Arnoldi 분해가 남는다.
 
 $$
 AV_k^+=V_k^+H_k^++f_k^+e_k^{\mathsf T}
@@ -54,7 +60,7 @@ $$
 
 직관 절은 $k=p=1$ 이고 $\mu=2-\sqrt{2/3}$ 이다. $H_2-\mu I$ 는 모든 성분이 $\sqrt{2/3}$ 이므로 $Q$ 의 첫 열은 $(1,1)/\sqrt2$ 이고, $V_2Q$ 의 첫 열이 $v^+=(q_1+q_2)/\sqrt2$ 다. $Q^{\mathsf T}H_2Q$ 는 대각이 $2\pm\sqrt{2/3}$ 인 대각행렬이라 $H_1^+=(2.817)$ 이다.
 
-한 주기의 절차는 다음과 같다. 새로 드는 $A$ 와의 곱은 주기마다 $p$ 번이다.
+다음 코드가 한 주기의 절차다. 주기마다 새로 하는 행렬-벡터 곱은 $p$ 번이다.
 
 ```javascript
 function implicitlyRestartedArnoldi(matVec, v1, k, p, tol, maxCycles) {
@@ -80,19 +86,19 @@ function implicitlyRestartedArnoldi(matVec, v1, k, p, tol, maxCycles) {
 
 ## 다항식 거르기
 
-$\psi(z)=(z-\mu_1)\cdots(z-\mu_p)$ 라 하면 재시작한 분해의 첫 벡터는 다음과 같다[^1].
+$\psi(z)=(z-\mu_1)\cdots(z-\mu_p)$ 라 하면 재시작한 분해의 첫 벡터는 다음 벡터다[^1].
 
 $$
 v_1^+=\frac{\psi(A)v_1}{\Vert\psi(A)v_1\Vert}
 $$
 
-그리고 $V_k^+$ 는 $v_1^+$ 에서 Arnoldi 반복을 $k$ 걸음 돌려 얻는 기저와 같다. 증명의 요지. Arnoldi 분해에서 다음이 나온다.
+그리고 $V_k^+$ 는 $v_1^+$ 에서 Arnoldi 반복을 $k$ 걸음 돌려 얻는 기저와 같다. 증명은 Arnoldi 분해에서 다음 등식을 얻는 데서 시작한다.
 
 $$
 (A-\mu_1I)V_m=V_m(H_m-\mu_1I)+f_me_m^{\mathsf T}=V_mQ_1R_1+f_me_m^{\mathsf T}
 $$
 
-$m\gt 1$ 이면 첫 열에서 $(A-\mu_1I)v_1=(V_mQ_1e_1)(R_1)\_{11}$ 이다. 이동마다 이 계산을 되풀이하면 $\psi(A)v_1$ 이 나온다.
+$m\gt 1$ 이면 첫 열을 비교해 $(A-\mu_1I)v_1$ 이 $V_mQ_1e_1$ 의 상수배임을 안다. 이동마다 이 계산을 되풀이하면 $\psi(A)v_1$ 이 나온다.
 
 $v_1$ 을 고유벡터로 전개하면 고윳값 $\lambda$ 쪽 성분에 $\psi(\lambda)$ 가 곱해진다. $\mu_j$ 가 원하지 않는 고윳값 근처에 있으면 그 성분이 줄고, 주기를 거듭하면 $\psi$ 가 계속 곱해져 원하는 고유벡터들이 펼치는 공간으로 $v_1$ 이 다가간다. 직관 절의 $v^+$ 에서 $e_1$ 성분은 $0.577$ 에서 $0.092$ 로 줄었다.
 
@@ -102,10 +108,14 @@ $v_1$ 을 고유벡터로 전개하면 고윳값 $\lambda$ 쪽 성분에 $\psi(\
 
 ## Ritz 쌍의 잔차
 
-$H_my=\theta y$, $\Vert y\Vert=1$ 이면 Ritz 벡터 $x=V_my$ 의 잔차는 다음과 같다.
+$H_my=\theta y$, $\Vert y\Vert=1$ 이면 Ritz 벡터 $x=V_my$ 의 잔차는 다음 두 식으로 주어진다.
 
 $$
-Ax-\theta x=f_m(e_m^{\mathsf T}y),\qquad \Vert Ax-\theta x\Vert=\Vert f_m\Vert\thinspace\vert e_m^{\mathsf T}y\vert
+\begin{gathered}
+Ax-\theta x=f_m(e_m^{\mathsf T}y)
+\cr
+\Vert Ax-\theta x\Vert=\Vert f_m\Vert\thinspace\vert e_m^{\mathsf T}y\vert
+\end{gathered}
 $$
 
 $A$ 를 곱하지 않고 작은 행렬의 고유벡터 마지막 성분만으로 수렴을 판정한다. 직관 절의 첫 주기에서 $\Vert f_2\Vert=\beta_2=1/\sqrt3$, $\vert e_2^{\mathsf T}y\vert=1/\sqrt2$ 이므로 $2.817$ 의 잔차는 $1/\sqrt6=0.408$ 이다.
@@ -117,12 +127,15 @@ $A$ 를 곱하지 않고 작은 행렬의 고유벡터 마지막 성분만으로
 # 활용
 
 - 희소 고윳값 라이브러리. ARPACK(Arnoldi package)은 이 방법을 구현하고, 수치 계산 환경의 희소 행렬 고윳값 함수가 대부분 이것을 부른다[^2]. 대칭 행렬에서는 $H_m$ 이 삼중대각이라 암묵적 재시작 Lanczos 방법이 된다.
-- 그래프의 작은 고윳값. [Laplacian 행렬](graph-laplacian.md)의 가장 작은 고윳값 몇 개와 고유벡터를 스펙트럼 군집에 쓴다. 작은 고윳값은 서로 붙어 있어 수렴이 느리므로 $(A-\sigma I)^{-1}$ 에 이 방법을 쓰는 이동-역(shift-invert) 변환과 함께 쓴다.
+- 그래프의 작은 고윳값. [Laplacian 행렬](graph-laplacian.md)의 가장 작은 고윳값 몇 개와 고유벡터를 스펙트럼 군집에 쓴다. 작은 고윳값은 서로 가까이 모여 있어 수렴이 느리므로 $(A-\sigma I)^{-1}$ 에 이 방법을 쓰는 이동-역(shift-invert) 변환과 함께 쓴다.
 - 흐름의 선형 안정성. 정상 유동 주위에서 선형화한 [Jacobi 행렬](jacobian-matrix.md)은 대칭이 아니고, 실수부가 가장 큰 고윳값 몇 개가 유동의 안정성을 정한다[^4]. 원하는 Ritz 값을 실수부 순서로 골라 같은 절차를 쓴다.
 
 [^1]: D. C. Sorensen, "Implicit application of polynomial filters in a k-step Arnoldi method", *SIAM Journal on Matrix Analysis and Applications* 13 (1992), 357–385.
+
 [^2]: R. B. Lehoucq, D. C. Sorensen, C. Yang, *ARPACK Users' Guide: Solution of Large-Scale Eigenvalue Problems with Implicitly Restarted Arnoldi Methods*, SIAM (1998).
+
 [^3]: G. W. Stewart, "A Krylov–Schur algorithm for large eigenproblems", *SIAM Journal on Matrix Analysis and Applications* 23 (2001), 601–614.
+
 [^4]: Y. Saad, *Numerical Methods for Large Eigenvalue Problems*, revised ed., SIAM (2011).
 
 # 연관 문서

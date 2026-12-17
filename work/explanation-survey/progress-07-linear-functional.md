@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 119 / 272. 다음 문서는 120번 rayleigh-quotient.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 129 / 272. 다음 문서는 130번 minres.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -127,6 +127,16 @@
 | baum-connes-conjecture | 첨자 순서, 진술 표시식 도입, 인라인 bigoplus, 각주 분리 |
 | paraproducts | tfrac, 역슬래시 밑줄, 첨자 순서, 합 첨자, 다음이, 증명의 요지 셋, 핵과의, 표시식 도입 |
 | fast-poisson-solver | 역슬래시 밑줄, qquad 둘, 과의, 다음과 같다, 증명의 요지, 인라인 frac, 자리, 붙, 각주 분리 |
+| rayleigh-quotient | 긴 인라인 식을 표시식으로, 인라인 합, Courant–Fischer 도입과 증명, 그래프 Laplacian 합 첨자, 표시식 도입, 각주 분리 |
+| cauchy-interlacing | 붙, 정의 문장 순서, 증명을 max-min 과 min-max 두 표시식으로, 역방향 증명의 곱 첨자, 표시식 도입, 각주 분리 |
+| interlacing-families | 붙, 합 첨자, qquad, 증명 문장, 되었다, 표시식 도입, 각주 분리 |
+| lanczos-iteration | 표시식 도입, gathered, 노름 표기, 에서의, 과의, 증명 문장 |
+| harmonic-ritz-values | 다음과 같다, 증명 문장, 붙, 에서의, 각주 분리 |
+| hybrid-gmres | qquad, aligned, 첨자 뒤 첨자, 표시식 도입, 과의, 각주 분리 |
+| implicitly-restarted-arnoldi | 역슬래시 공백, QR 걸음 gathered, 첨자 뒤 첨자, 붙, 표시식 도입, 각주 분리 |
+| jacobi-davidson | 붙, 표시식 도입 셋, 다음을, qquad, 과의, 자리, 닿, 각주 분리 |
+| krylov-schur | 역슬래시 밑줄 셋, 다음과 같다, 다음을, 자리, 과의, 각주 분리 |
+| lobpcg | 역슬래시 밑줄, qquad, 다음과 같이, 붙, 과의 둘, 되어 있다, 각주 분리 |
 
 ## 남긴 문제
 

@@ -8,7 +8,7 @@
 
 # 직관
 
-$A=\mathrm{diag}(1,2,3)$, $b=(1,1,1)$, $x_0=0$ 으로 $Ax=b$ 를 푼다. GMRES 를 두 걸음 돌리면 $p(0)=1$ 인 이차식 가운데 $\Vert p(A)b\Vert$ 를 가장 작게 하는 잔차 다항식이 나온다.
+$A=\mathrm{diag}(1,2,3)$, $b=(1,1,1)$, $x_0=0$ 으로 $Ax=b$ 를 푼다. GMRES 를 두 걸음 돌리면 $p(0)=1$ 인 이차식 가운데 $\Vert p(A)b\Vert$ 를 가장 작게 하는 다음 잔차 다항식이 나온다.
 
 $$
 p(z)=1-\frac{21}{19}z+\frac5{19}z^2
@@ -21,7 +21,11 @@ $A$ 의 고윳값에서 $p(1)=3/19$, $p(2)=-3/19$, $p(3)=1/19$ 이다. 잔차는
 다항식을 곱하는 일은 근으로 한다. $p$ 의 근은 $\rho_1=1.319$, $\rho_2=2.881$ 이고 $p(z)=(1-z/\rho_1)(1-z/\rho_2)$ 이다. 근 하나마다 다음 갱신을 하면 잔차에 $I-A/\rho$ 가 곱해진다.
 
 $$
-x\leftarrow x+\frac1\rho r,\qquad r\leftarrow r-\frac1\rho Ar
+\begin{gathered}
+x\leftarrow x+\frac1\rho r
+\cr
+r\leftarrow r-\frac1\rho Ar
+\end{gathered}
 $$
 
 # 정의
@@ -43,10 +47,10 @@ Nachtigal, Reichel, Trefethen 의 혼합 GMRES 방법은 다음 두 단계로 �
 
 ## 주기당 감소율
 
-$m$ 주기 뒤의 잔차는 $p_k(A)^mr_k$ 다. $A$ 가 대각화 가능하고 $A=V\Lambda V^{-1}$ 이면 다음이 성립한다.
+$m$ 주기 뒤의 잔차는 $p_k(A)^mr_k$ 다. $A$ 가 대각화 가능하고 $A=V\Lambda V^{-1}$ 이면 다음 부등식이 성립한다.
 
 $$
-\Vert p_k(A)^m\Vert\le\kappa(V)\max\_{\lambda}\lvert p_k(\lambda)\rvert^m
+\Vert p_k(A)^m\Vert\le\kappa(V)\max_{\lambda}\lvert p_k(\lambda)\rvert^m
 $$
 
 최댓값은 $A$ 의 고윳값 위에서 잡는다. 그래서 고윳값에서 $\lvert p_k\rvert\lt 1$ 이면 주기마다 잔차가 일정한 비율로 준다. 직관 절에서는 $A$ 가 대각이라 $\kappa(V)=1$ 이고 비율은 $3/19=0.158$ 이다.
@@ -63,13 +67,14 @@ $$
 \Bigl(1-\frac z\rho\Bigr)\Bigl(1-\frac z{\bar\rho}\Bigr)=1-\frac{2\alpha}{\lvert\rho\rvert^2}z+\frac1{\lvert\rho\rvert^2}z^2
 $$
 
-두 근을 한 번에 처리하는 갱신은 다음과 같다. 잔차에는 위 이차식에 $A$ 를 넣은 행렬이 곱해지고, 행렬-벡터 곱은 $Ar$ 과 $A(Ar)$ 의 두 번이다.
+두 근을 한 번에 처리하는 다음 갱신은 잔차에 위 이차식에 $A$ 를 넣은 행렬을 곱한다. 행렬-벡터 곱은 $Ar$ 과 $A(Ar)$ 의 두 번이다.
 
 $$
-\begin{aligned}
-x&\leftarrow x+\frac{2\alpha}{\lvert\rho\rvert^2}r-\frac1{\lvert\rho\rvert^2}Ar\cr
-r&\leftarrow r-\frac{2\alpha}{\lvert\rho\rvert^2}Ar+\frac1{\lvert\rho\rvert^2}A^2r
-\end{aligned}
+\begin{gathered}
+x\leftarrow x+\frac{2\alpha}{\lvert\rho\rvert^2}r-\frac1{\lvert\rho\rvert^2}Ar
+\cr
+r\leftarrow r-\frac{2\alpha}{\lvert\rho\rvert^2}Ar+\frac1{\lvert\rho\rvert^2}A^2r
+\end{gathered}
 $$
 
 고윳값이 $1\pm i$ 인 $2\times 2$ 실수 행렬에서는 GMRES 두 걸음의 잔차 다항식이 특성다항식 $z^2-2z+2$ 를 $p(0)=1$ 로 맞춘 $1-z+z^2/2$ 다. $\alpha=1$, $\lvert\rho\rvert^2=2$ 이므로 위 식의 계수 $2\alpha/\lvert\rho\rvert^2=1$ 과 $1/\lvert\rho\rvert^2=1/2$ 가 이 다항식의 계수와 같다.
@@ -86,9 +91,10 @@ $p_k$ 는 $r_0$ 의 성분이 큰 고윳값에서 작아지도록 정해진다. 
 
 - 병렬 계산의 비대칭 계. 내적을 모으는 통신이 병목인 분산 계산에서 GMRES 걸음 수를 줄이고 나머지를 둘째 단계로 채운다.
 - [다항식 전처리](polynomial-preconditioning.md). $1-zq(z)=p_k(z)$ 인 다항식 $q$ 로 $q(A)$ 를 전처리 행렬로 두고 바깥 Krylov 방법을 돌린다.
-- [비대칭 Chebyshev 반복](nonsymmetric-chebyshev-iteration.md)과의 비교. 비대칭 Chebyshev 반복은 고윳값을 덮는 타원을 알아야 걸음 크기가 정해지고, 혼합 방법은 타원 대신 GMRES 가 찾은 다항식을 그대로 쓴다.
+- [비대칭 Chebyshev 반복](nonsymmetric-chebyshev-iteration.md)과 비교. 비대칭 Chebyshev 반복은 고윳값을 덮는 타원을 알아야 걸음 크기가 정해지고, 혼합 방법은 타원 대신 GMRES 가 찾은 다항식을 그대로 쓴다.
 
 [^1]: N. M. Nachtigal, L. Reichel, L. N. Trefethen, "A hybrid GMRES algorithm for nonsymmetric linear systems", *SIAM Journal on Matrix Analysis and Applications* 13 (1992), 796–825.
+
 [^2]: L. Reichel, "The application of Leja points to Richardson iteration and polynomial preconditioning", *Linear Algebra and its Applications* 154–156 (1991), 389–414.
 
 # 연관 문서

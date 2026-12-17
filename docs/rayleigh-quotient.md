@@ -6,9 +6,15 @@
 
 # 직관
 
-원 위의 점을 $(\cos\theta,\sin\theta)$ 로 쓰면 $2x^2+2xy+2y^2=2+\sin 2\theta$ 이다. 최댓값은 $\theta=\pi/4$ 에서 $3$, 최솟값은 $\theta=-\pi/4$ 에서 $1$ 이다. 변수가 셋 이상이면 점을 각도 하나로 쓸 수 없어서 이 계산을 그대로 할 수 없다.
+원 위의 점을 $(\cos\theta,\sin\theta)$ 로 쓰면 이차식은 다음 값이 된다.
 
-식을 [행렬](matrices.md)로 쓰면 $2x^2+2xy+2y^2=v^{\mathsf T}Av$ 이고 $v=(x,y)$ 이며 $A$ 는 다음과 같다.
+$$
+2x^2+2xy+2y^2=2+\sin 2\theta
+$$
+
+최댓값은 $\theta=\pi/4$ 에서 $3$, 최솟값은 $\theta=-\pi/4$ 에서 $1$ 이다. 변수가 셋 이상이면 점을 각도 하나로 쓸 수 없어서 이 계산을 그대로 할 수 없다.
+
+식을 [행렬](matrices.md)로 쓰면 $2x^2+2xy+2y^2=v^{\mathsf T}Av$ 이고 $v=(x,y)$ 이며 $A$ 는 다음 행렬이다.
 
 $$
 A=\begin{pmatrix}2&1\cr 1&2\end{pmatrix}
@@ -52,17 +58,17 @@ $c\ne 0$ 이면 $R_A(cx)=R_A(x)$ 다. 그래서 $R_A$ 의 값은 단위구면 �
 
 ## Rayleigh 원리
 
-$A$ 의 고윳값을 $\lambda_1\ge\lambda_2\ge\cdots\ge\lambda_n$ 이라 하면 모든 $x\ne 0$ 에서 다음이 성립한다.
+$A$ 의 고윳값을 $\lambda_1\ge\lambda_2\ge\cdots\ge\lambda_n$ 이라 하면 모든 $x\ne 0$ 에서 다음 부등식이 성립한다.
 
 $$
 \lambda_n\le R_A(x)\le\lambda_1
 $$
 
-등호는 $x$ 가 각각 $\lambda_n$, $\lambda_1$ 의 고유벡터일 때만 성립한다. 증명의 요지. 정규직교 고유벡터 $u_i$ 로 $x=\sum c_iu_i$ 라 쓰면 $R_A(x)=\sum\lambda_ic_i^2/\sum c_i^2$ 이고, 이것은 $\lambda_i$ 의 가중평균이다. 이 원리를 **Rayleigh 원리(Rayleigh principle)** 라 한다[^1].
+등호는 $x$ 가 각각 $\lambda_n$, $\lambda_1$ 의 고유벡터일 때만 성립한다. 증명은 $x$ 를 정규직교 고유벡터 $u_i$ 로 전개하는 데서 시작한다. 계수를 $c_i$ 라 하면 $R_A(x)$ 는 $\lambda_i$ 를 무게 $c_i^2$ 로 평균한 값이다. 이 원리를 **Rayleigh 원리(Rayleigh principle)** 라 한다[^1].
 
 ## 정류점
 
-$R_A$ 의 기울기는 다음과 같다.
+$R_A$ 의 기울기는 다음 벡터다.
 
 $$
 \nabla R_A(x)=\frac{2}{x^{\mathsf T}x}\bigl(Ax-R_A(x)\thinspace x\bigr)
@@ -72,7 +78,7 @@ $$
 
 ## 2차 정확도
 
-$u$ 가 고윳값 $\lambda$ 의 단위 고유벡터이고 $e\perp u$ 이면 다음이 성립한다.
+$u$ 가 고윳값 $\lambda$ 의 단위 고유벡터이고 $e\perp u$ 이면 다음 등식이 성립한다.
 
 $$
 R_A(u+\varepsilon e)-\lambda=\varepsilon^2\thinspace\frac{e^{\mathsf T}Ae-\lambda\thinspace e^{\mathsf T}e}{1+\varepsilon^2e^{\mathsf T}e}
@@ -82,13 +88,13 @@ $$
 
 ## Courant–Fischer 정리
 
-중간 고윳값도 Rayleigh 몫의 극값으로 나타난다. **Courant–Fischer 정리(Courant–Fischer theorem)** 는 다음을 말한다[^2].
+중간 고윳값도 Rayleigh 몫의 극값으로 나타난다. **Courant–Fischer 정리(Courant–Fischer theorem)** 는 다음 등식이다[^2]. 여기서 $V$ 와 $W$ 는 $\mathbb R^n$ 의 부분공간이다.
 
 $$
 \lambda_k=\max_{\dim V=k}\thinspace\min_{x\in V\setminus\lbrace 0\rbrace}R_A(x)=\min_{\dim W=n-k+1}\thinspace\max_{x\in W\setminus\lbrace 0\rbrace}R_A(x)
 $$
 
-증명의 요지. $V$ 를 $u_1,\dots,u_k$ 의 생성공간으로 잡으면 $V$ 위의 최솟값이 $\lambda_k$ 다. 차원이 $k$ 인 아무 $V$ 는 $u_k,\dots,u_n$ 의 생성공간과 $0$ 이 아닌 벡터를 공유하고, 그 벡터에서 $R_A\le\lambda_k$ 다.
+증명은 $V$ 를 $u_1,\dots,u_k$ 의 생성공간으로 잡는 데서 시작한다. 그러면 $V$ 위의 최솟값이 $\lambda_k$ 다. 차원이 $k$ 인 아무 $V$ 는 $u_k,\dots,u_n$ 의 생성공간과 $0$ 이 아닌 벡터를 공유하고, 그 벡터에서 $R_A\le\lambda_k$ 다.
 
 이 정리에서 두 부등식이 나온다. 하나는 대칭행렬 $E$ 를 더하면 각 고윳값이 $E$ 의 고윳값 범위만큼만 움직인다는 다음 [Weyl 부등식](weyl-eigenvalue-inequality.md)이다.
 
@@ -126,20 +132,28 @@ $\mu$ 가 고윳값에 가까워지면 $A-\mu I$ 가 특이행렬에 가까워�
 
 ## 그래프 분할
 
-[그래프 Laplacian](graph-laplacian.md) $L$ 에서 $x^{\mathsf T}Lx=\sum_{ij\in E}(x_i-x_j)^2$ 이다. 정점을 두 무리로 나눌 때 무리 하나에 $+1$, 다른 무리에 $-1$ 을 주면 이 합은 두 무리를 잇는 간선 수의 $4$ 배다. 값을 $\pm 1$ 대신 실수로 풀어 주고 상수 벡터에 직교하는 $x$ 에서 $R_L(x)$ 를 최소화하면 최솟값은 둘째로 작은 고윳값이고, 그 고유벡터(Fiedler 벡터)의 부호로 정점을 나눈다. [Cheeger 부등식](cheeger-inequality.md)이 이렇게 나눈 결과의 질을 보장한다.
+[그래프 Laplacian](graph-laplacian.md) $L$ 은 다음 등식을 만족한다.
+
+$$
+x^{\mathsf T}Lx=\sum(x_i-x_j)^2
+$$
+
+합은 간선 $ij$ 전체에 걸친다. 정점을 두 무리로 나눌 때 무리 하나에 $+1$, 다른 무리에 $-1$ 을 주면 이 합은 두 무리를 잇는 간선 수의 $4$ 배다. 값을 $\pm 1$ 대신 실수로 풀어 주고 상수 벡터에 직교하는 $x$ 에서 $R_L(x)$ 를 최소화하면 최솟값은 둘째로 작은 고윳값이고, 그 고유벡터(Fiedler 벡터)의 부호로 정점을 나눈다. [Cheeger 부등식](cheeger-inequality.md)이 이렇게 나눈 결과의 질을 보장한다.
 
 ## 진동수와 변분법
 
 양 끝이 고정된 길이 $\pi$ 의 줄에서 가장 낮은 진동수의 제곱에 비례하는 값은 $\int_0^\pi f'(t)^2dt\big/\int_0^\pi f(t)^2dt$ 의 최솟값이고, 이것은 작용소 $-d^2/dt^2$ 의 Rayleigh 몫이다. 최솟값은 $f=\sin t$ 에서 $1$ 이다. Rayleigh 는 진동하는 계의 가장 낮은 진동수를 시험함수 하나로 위에서 추정하는 데 이 몫을 썼다[^1]. 같은 최소화가 [Wirtinger 부등식](wirtinger-inequality.md)의 최적 상수와 [Sturm–Liouville 문제](sturm-liouville.md)의 첫 고윳값을 준다.
 
-시험함수를 유한차원 공간 $V$ 에서만 고르면 고윳값을 작은 것부터 $\mu_1\le\mu_2\le\cdots$ 로 세면, Courant–Fischer 정리에 따라 $V$ 위에서 같은 극값으로 얻은 $k$ 번째 값은 $\mu_k$ 이상이다. 이 방법을 **Rayleigh–Ritz 방법(Rayleigh–Ritz method)** 이라 하고, [유한요소법](finite-element-method.md)의 고윳값 계산이 이 방법이다.
+작용소의 고윳값을 작은 것부터 $\mu_1\le\mu_2\le\cdots$ 로 센다. 시험함수를 유한차원 공간 $V$ 에서만 고르면, Courant–Fischer 정리에 따라 $V$ 위에서 같은 극값으로 얻은 $k$ 번째 값은 $\mu_k$ 이상이다. 이 방법을 **Rayleigh–Ritz 방법(Rayleigh–Ritz method)** 이라 하고, [유한요소법](finite-element-method.md)의 고윳값 계산이 이 방법이다.
 
 ## 반복법의 수렴률
 
 [전처리](preconditioning.md)된 행렬 $M^{-1}A$ 의 고윳값은 일반화 Rayleigh 몫 $R_{A,M}$ 의 값 범위에 있다. 그 범위의 양 끝의 비가 조건수(condition number)이고, 켤레기울기법(conjugate gradient method)의 수렴 속도를 정한다.
 
 [^1]: J. W. Strutt, Baron Rayleigh, *The Theory of Sound*, Vol. 1, Macmillan (1877).
+
 [^2]: R. A. Horn, C. R. Johnson, *Matrix Analysis*, 2nd ed., Cambridge University Press (2013), 4.2절과 4.3절.
+
 [^3]: B. N. Parlett, *The Symmetric Eigenvalue Problem*, SIAM (1998), 4장.
 
 # 연관 문서

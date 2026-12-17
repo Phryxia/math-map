@@ -12,9 +12,9 @@ $$
 A=\begin{pmatrix}0&1&0\cr 1&0&1\cr 0&1&0\end{pmatrix}
 $$
 
-$A(1,\sqrt2,1)=\sqrt2(1,\sqrt2,1)$, $A(1,0,-1)=0$, $A(1,-\sqrt2,1)=-\sqrt2(1,-\sqrt2,1)$ 이므로 [고윳값](eigenvalues.md)은 $\sqrt2,0,-\sqrt2$ 다. 셋째 행과 셋째 열을 지운 $B$ 는 대각 성분이 $0$, 나머지 성분이 $1$ 인 행렬이고, 정점 $3$ 을 지운 그래프의 인접행렬이고 고윳값은 $1,-1$ 이다. 두 목록을 크기순으로 섞으면 $\sqrt2\ge 1\ge 0\ge -1\ge-\sqrt2$ 다.
+$A(1,\sqrt2,1)=\sqrt2(1,\sqrt2,1)$, $A(1,0,-1)=0$, $A(1,-\sqrt2,1)=-\sqrt2(1,-\sqrt2,1)$ 이므로 [고윳값](eigenvalues.md)은 $\sqrt2,0,-\sqrt2$ 다. 셋째 행과 셋째 열을 지운 $B$ 는 대각 성분이 $0$, 나머지 성분이 $1$ 인 행렬이다. $B$ 는 정점 $3$ 을 지운 그래프의 인접행렬이고, 고윳값은 $1,-1$ 이다. 두 목록을 크기순으로 섞으면 $\sqrt2\ge 1\ge 0\ge -1\ge-\sqrt2$ 다.
 
-이 순서가 왜 나오는지는 [Rayleigh 몫](rayleigh-quotient.md) $R_A(x)=x^{\mathsf T}Ax/x^{\mathsf T}x$ 로 본다. $y\in\mathbb R^2$ 에 $0$ 을 붙인 $x=(y_1,y_2,0)$ 에서 $x^{\mathsf T}Ax=y^{\mathsf T}By$ 이므로 $R_B(y)=R_A(x)$ 다.
+이 순서가 왜 나오는지는 [Rayleigh 몫](rayleigh-quotient.md) $R_A(x)=x^{\mathsf T}Ax/x^{\mathsf T}x$ 로 본다. $y\in\mathbb R^2$ 에 $0$ 을 덧붙인 $x=(y_1,y_2,0)$ 에서 $x^{\mathsf T}Ax=y^{\mathsf T}By$ 이므로 $R_B(y)=R_A(x)$ 다.
 
 $B$ 의 가장 큰 고윳값은 $R_B$ 의 최댓값이고, 이것은 셋째 좌표가 $0$ 인 벡터로만 잰 $R_A$ 의 최댓값이다. 더 적은 벡터에서 잰 최댓값이므로 $A$ 의 가장 큰 고윳값 $\sqrt2$ 이하다. 같은 논법으로 $B$ 의 가장 작은 고윳값 $-1$ 은 $-\sqrt2$ 이상이다.
 
@@ -28,13 +28,13 @@ $n\times n$ 행렬 $A$ 와 첨자 집합 $I\subseteq\lbrace 1,\dots,n\rbrace$ �
 
 ## 끼움
 
-실대칭행렬의 고윳값은 중복도까지 세어 큰 것부터 $\lambda_1\ge\lambda_2\ge\dots\ge\lambda_n$ 으로 적는다. 수열 $\mu_1\ge\dots\ge\mu_{n-1}$ 이 $\lambda_1\ge\dots\ge\lambda_n$ 과
+실대칭행렬의 고윳값은 중복도까지 세어 큰 것부터 $\lambda_1\ge\lambda_2\ge\dots\ge\lambda_n$ 으로 적는다. 수열 $\mu_1\ge\dots\ge\mu_{n-1}$ 이 다음 부등식을 만족하면 $\mu$ 가 $\lambda$ 에 **끼운다(interlace)** 고 한다.
 
 $$
 \lambda_1\ge\mu_1\ge\lambda_2\ge\mu_2\ge\dots\ge\mu_{n-1}\ge\lambda_n
 $$
 
-을 만족하면 $\mu$ 가 $\lambda$ 에 **끼운다(interlace)** 고 한다. 직관 절의 $1,-1$ 은 $\sqrt2,0,-\sqrt2$ 에 끼운다. $I=\lbrace 1,3\rbrace$ 의 영행렬 고윳값 $0,0$ 도 $\sqrt2\ge 0\ge 0\ge 0\ge-\sqrt2$ 이므로 끼운다.
+직관 절의 $1,-1$ 은 $\sqrt2,0,-\sqrt2$ 에 끼운다. $I=\lbrace 1,3\rbrace$ 의 영행렬 고윳값 $0,0$ 도 $\sqrt2\ge 0\ge 0\ge 0\ge-\sqrt2$ 이므로 끼운다.
 
 # 성질
 
@@ -42,13 +42,23 @@ $$
 
 $A$ 가 $n\times n$ 실대칭행렬이고 $B$ 가 $A$ 의 $(n-1)\times(n-1)$ 주부분행렬이면 $B$ 의 고윳값 $\mu_1\ge\dots\ge\mu_{n-1}$ 은 $A$ 의 고윳값에 끼운다[^1]. 복소 Hermite 행렬에서도 같다.
 
-증명의 요지. $B$ 가 $i$ 번째 행과 열을 지운 것이라 하고 $H=\lbrace x: x_i=0\rbrace$ 로 둔다. 직관 절처럼 $H$ 위에서 $R_A$ 는 $R_B$ 와 같다.
+증명은 $B$ 가 $i$ 번째 행과 열을 지운 것이라 하고 $H=\lbrace x: x_i=0\rbrace$ 로 두는 데서 시작한다. 직관 절처럼 $H$ 위에서 $R_A$ 는 $R_B$ 와 같다. Courant–Fischer 정리에서 $\lambda_k$ 는 다음 값이다.
 
-Courant–Fischer 정리는 $\lambda_k=\max_{\dim V=k}\min_{x\in V\setminus\lbrace 0\rbrace}R_A(x)$ 이고, $\mu_k$ 는 같은 식에서 $V$ 를 $H$ 의 부분공간으로 제한한 것이다. 후보가 줄어든 최댓값이므로 $\mu_k\le\lambda_k$ 다. 최소최대 꼴 $\mu_k=\min_{W\subseteq H,\ \dim W=n-k}\max_{x\in W\setminus\lbrace 0\rbrace}R_A(x)$ 도 $W$ 를 $\mathbb R^n$ 의 $(n-k)$ 차원 부분공간 전체로 넓히면 $\lambda_{k+1}$ 이 되므로 $\mu_k\ge\lambda_{k+1}$ 이다.
+$$
+\lambda_k=\max_{\dim V=k}\thinspace\min_{x\in V\setminus\lbrace 0\rbrace}R_A(x)
+$$
+
+$\mu_k$ 는 같은 식에서 $V$ 를 $H$ 의 부분공간으로 제한한 것이다. 후보가 줄어든 최댓값이므로 $\mu_k\le\lambda_k$ 다. $\mu_k$ 는 다음 최소최대 꼴로도 쓸 수 있다.
+
+$$
+\mu_k=\min_{W\subseteq H,\thinspace\dim W=n-k}\thinspace\max_{x\in W\setminus\lbrace 0\rbrace}R_A(x)
+$$
+
+이 식에서 $W$ 를 $\mathbb R^n$ 의 $(n-k)$ 차원 부분공간 전체로 넓히면 값이 $\lambda_{k+1}$ 이 되므로 $\mu_k\ge\lambda_{k+1}$ 이다.
 
 ## 여러 행을 지운 경우
 
-$B$ 가 $A$ 의 $m\times m$ 주부분행렬이면, $1\le k\le m$ 에서 다음이 성립한다.
+$B$ 가 $A$ 의 $m\times m$ 주부분행렬이면, $1\le k\le m$ 에서 다음 부등식이 성립한다.
 
 $$
 \lambda_k\ge\mu_k\ge\lambda_{k+n-m}
@@ -64,19 +74,19 @@ $P$ 가 $n\times m$ 행렬이고 $P^{\mathsf T}P=I_m$ 이면 $B=P^{\mathsf T}AP$
 
 $\lambda_1\ge\dots\ge\lambda_n$ 과 이에 끼우는 $\mu_1\ge\dots\ge\mu_{n-1}$ 이 주어지면, 고윳값이 $\lambda$ 이고 마지막 행과 열을 지운 주부분행렬의 고윳값이 $\mu$ 인 실대칭행렬이 존재한다[^1].
 
-증명의 요지. $\mu$ 가 서로 다르고 $\lambda$ 와 겹치지 않는 경우를 본다. $D=\mathrm{diag}(\mu_1,\dots,\mu_{n-1})$ 로 두고 $A$ 를 다음과 같이 놓는다.
+증명은 $\mu$ 가 서로 다르고 $\lambda$ 와 겹치지 않는 경우에서 시작한다. $D=\mathrm{diag}(\mu_1,\dots,\mu_{n-1})$ 로 두고 $A$ 를 다음 행렬로 놓는다.
 
 $$
 A=\begin{pmatrix}D&y\cr y^{\mathsf T}&a\end{pmatrix}
 $$
 
-그러면
+$q(t)$ 를 $t-\mu_j$ 들의 곱, $q_j(t)=q(t)/(t-\mu_j)$ 라 하면 $A$ 의 특성다항식은 다음 식이다.
 
 $$
-\det(tI-A)=(t-a)\prod_j(t-\mu_j)-\sum_jy_j^2\prod_{l\ne j}(t-\mu_l)
+\det(tI-A)=(t-a)\thinspace q(t)-\sum y_j^2\thinspace q_j(t)
 $$
 
-이다. $a=\sum_i\lambda_i-\sum_j\mu_j$ 로 두고, $t=\mu_j$ 에서 이 식이 $\prod_i(\mu_j-\lambda_i)$ 와 같도록 $y_j^2=-\prod_i(\mu_j-\lambda_i)/\prod_{l\ne j}(\mu_j-\mu_l)$ 로 둔다. 끼움 조건에서 분자와 분모의 부호가 반대라 $y_j^2\gt 0$ 이다.
+합은 $j=1,\dots,n-1$ 에 걸친다. 목표 특성다항식을 $p(t)=(t-\lambda_1)\cdots(t-\lambda_n)$ 이라 하자. $a$ 를 $\lambda_i$ 의 합에서 $\mu_j$ 의 합을 뺀 값으로 두고, $t=\mu_j$ 에서 위 식이 $p(\mu_j)$ 와 같도록 $y_j^2=-p(\mu_j)/q_j(\mu_j)$ 로 둔다. 끼움 조건에서 $p(\mu_j)$ 의 부호는 $(-1)^j$, $q_j(\mu_j)$ 의 부호는 $(-1)^{j-1}$ 이므로 $y_j^2\gt 0$ 이다.
 
 두 다항식은 $t^n$ 과 $t^{n-1}$ 의 계수가 같고 $n-1$ 개 점 $\mu_j$ 에서 값이 같으므로 일치한다. 겹치는 경우는 극한으로 얻는다.
 
@@ -88,6 +98,7 @@ $$
 - 삼중대각 대칭행렬의 고윳값 계산. 앞의 $k\times k$ 주부분행렬들의 특성다항식은 차례로 서로의 근에 끼우므로 [Sturm 정리](sturm-theorem.md)의 Sturm 열(Sturm sequence)과 같은 부호 성질을 갖는다. 부호가 바뀌는 횟수로 주어진 값보다 큰 고윳값의 개수를 세고, [이분법](bisection-method.md)으로 고윳값을 찾는다.
 
 [^1]: Roger A. Horn, Charles R. Johnson, *Matrix Analysis*, 2nd ed., Cambridge University Press, 2013, 4.3 절. 끼움 정리, 역의 성립, Poincaré 분리 정리가 있다.
+
 [^2]: Andries E. Brouwer, Willem H. Haemers, *Spectra of Graphs*, Springer, 2012, 3 장.
 
 # 연관 문서

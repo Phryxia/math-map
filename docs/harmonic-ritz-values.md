@@ -12,7 +12,7 @@ $B=A-2.2I=\mathrm{diag}(-1.2,-0.2,0.8)$ 로 두고 $B^{-1}$ 의 관점에서 다
 
 # 정의
 
-열이 정규직교인 $V$ 가 부분공간의 기저이고 $\sigma$ 가 목표값이라 하자. $W=(A-\sigma I)V$ 로 두고, 다음을 만족하는 $\mu$ 와 $y\ne 0$ 에 대해 $\tilde\theta=\sigma+\mu$ 를 조화 Ritz 값, $u=Vy$ 를 **조화 Ritz 벡터(harmonic Ritz vector)** 라 한다[^1].
+열이 정규직교인 $V$ 가 부분공간의 기저이고 $\sigma$ 가 목표값이라 하자. $W=(A-\sigma I)V$ 로 두고, 다음 등식을 만족하는 $\mu$ 와 $y\ne 0$ 에 대해 $\tilde\theta=\sigma+\mu$ 를 조화 Ritz 값, $u=Vy$ 를 **조화 Ritz 벡터(harmonic Ritz vector)** 라 한다[^1].
 
 $$
 W^{\mathsf T}Wy=\mu\thinspace W^{\mathsf T}Vy
@@ -24,19 +24,19 @@ $$
 
 ## 잔차 상한
 
-$\Vert u\Vert=1$ 인 조화 Ritz 벡터는 다음을 만족한다[^2].
+$\Vert u\Vert=1$ 인 조화 Ritz 벡터는 다음 부등식을 만족한다[^2].
 
 $$
 \Vert(A-\sigma I)u\Vert\le\vert\tilde\theta-\sigma\vert
 $$
 
-증명의 요지. $(A-\sigma I)u$ 는 $W$ 의 열공간에 있으므로 정의의 직교 조건에서 $\Vert(A-\sigma I)u\Vert^2=\mu\thinspace u^{\mathsf T}(A-\sigma I)^{\mathsf T}u$ 이다. 오른쪽은 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 $\vert\mu\vert\thinspace\Vert(A-\sigma I)u\Vert$ 이하다.
+증명은 $(A-\sigma I)u$ 가 $W$ 의 열공간에 있다는 데서 시작한다. 그러면 정의의 직교 조건에서 $\Vert(A-\sigma I)u\Vert^2=\mu\thinspace u^{\mathsf T}(A-\sigma I)^{\mathsf T}u$ 이다. 오른쪽은 [Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 $\vert\mu\vert\thinspace\Vert(A-\sigma I)u\Vert$ 이하다.
 
 $A$ 가 대칭이면 $\min_i\vert\lambda_i-\sigma\vert\le\Vert(A-\sigma I)u\Vert$ 이므로, 목표값에 가까운 조화 Ritz 값은 목표값 근처에 실제 고윳값이 있음을 보장한다. 보통의 Ritz 값에는 이런 보장이 없고, 직관 절의 $2$ 가 그 예다. 직관 절에서 $\Vert Bv\Vert=1.02\le 5.2$ 다.
 
-## 끝 고윳값으로서의 수렴
+## 목표값 근처부터 수렴
 
-$1/\mu$ 는 $(A-\sigma I)^{-1}$ 의 Ritz 값이고, $(A-\sigma I)^{-1}$ 의 고윳값 $1/(\lambda_i-\sigma)$ 가운데 절댓값이 가장 큰 것은 $\sigma$ 에 가장 가까운 $\lambda_i$ 에서 나온다. [Lanczos 반복](lanczos-iteration.md)에서 Ritz 값이 스펙트럼의 끝에서 먼저 수렴하듯, 조화 Ritz 값은 $\sigma$ 에 가까운 고윳값부터 수렴한다. 역행렬을 계산하지 않고 $A$ 와의 곱만으로 이 성질을 얻는다.
+$1/\mu$ 는 $(A-\sigma I)^{-1}$ 의 Ritz 값이고, $(A-\sigma I)^{-1}$ 의 고윳값 $1/(\lambda_i-\sigma)$ 가운데 절댓값이 가장 큰 것은 $\sigma$ 에 가장 가까운 $\lambda_i$ 에서 나온다. [Lanczos 반복](lanczos-iteration.md)에서 Ritz 값이 스펙트럼의 끝에서 먼저 수렴하듯, 조화 Ritz 값은 $\sigma$ 에 가까운 고윳값부터 수렴한다. 역행렬을 계산하지 않고 $A$ 를 곱하는 계산만으로 이 성질을 얻는다.
 
 ## GMRES 잔차 다항식의 근
 
@@ -50,7 +50,9 @@ $\sigma=0$ 이고 $V$ 가 Krylov 부분공간 $\mathcal K_m(A,r_0)$ 의 기저�
 - 고윳값 구간의 판정. 대칭행렬에서 조화 Ritz 값과 잔차 상한으로 목표값 근처의 구간에 고윳값이 있는지 반복 중에 판정한다.
 
 [^1]: R. B. Morgan, "Computing interior eigenvalues of large matrices", *Linear Algebra and its Applications* 154–156 (1991), 289–309.
+
 [^2]: C. C. Paige, B. N. Parlett, H. A. van der Vorst, "Approximate solutions and eigenvalue bounds from Krylov subspaces", *Numerical Linear Algebra with Applications* 2 (1995), 115–133.
+
 [^3]: R. B. Morgan, "GMRES with deflated restarting", *SIAM Journal on Scientific Computing* 24 (2002), 20–37.
 
 # 연관 문서
