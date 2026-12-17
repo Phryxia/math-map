@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 109 / 272. 다음 문서는 110번 crossed-products.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 119 / 272. 다음 문서는 120번 rayleigh-quotient.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -117,6 +117,16 @@
 | c-star-algebras | \_, C* 항등식 도입, Gelfand 증명, GNS 항등식 표시, 와의 제목, 각주 분리 |
 | compact-operators | 유계성 문장, 로의, 증명의 요지 둘, 스펙트럼 전개의 qquad 와 합 첨자, 다음과 같다 |
 | approximation-property | 다음을, 와의 제목, 로의, 인라인 sum 을 대각합 표시로, 활용 목록 산문화, 각주 분리 |
+| crossed-products | 합 첨자, 공변 표현 도입, 에서의 제목, 단순성 조건에 무한 공간 명시, 각주 분리 |
+| finite-frames | 역슬래시 밑줄, tfrac, 재구성 예 표시식, 합 첨자, 증명의 요지, 다음과 같이, 각주 분리 |
+| fredholm-operators | S 와 S* 표시식, Toeplitz 도입, Fredholm 대안 서술, 붙, Gohberg–Krein 도입, 증명의 요지 |
+| kantorovich-inequality | tfrac, 되었다, a 와 b 표시식, 표시식 도입, GLS 문장 |
+| besov-spaces | 역슬래시 밑줄, 첨자 순서, 합 첨자, 와의 제목, 핵과의, 증명의 요지 넷, qquad 조건 |
+| nystrom-method | 개요의 인라인 적분식, qquad, tfrac, 합 첨자, 자리, 문장 중간 표시식, 증명의 요지 |
+| operator-k-theory | 로의, 붙, 첨자 뒤 첨자, 여섯 항 완전열 그림을 gathered 두 줄로, 각주 분리 |
+| baum-connes-conjecture | 첨자 순서, 진술 표시식 도입, 인라인 bigoplus, 각주 분리 |
+| paraproducts | tfrac, 역슬래시 밑줄, 첨자 순서, 합 첨자, 다음이, 증명의 요지 셋, 핵과의, 표시식 도입 |
+| fast-poisson-solver | 역슬래시 밑줄, qquad 둘, 과의, 다음과 같다, 증명의 요지, 인라인 frac, 자리, 붙, 각주 분리 |
 
 ## 남긴 문제
 

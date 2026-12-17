@@ -26,7 +26,7 @@ $G$ 가 공간 $X$ 에 작용하고 모든 점의 근방 $U$ 에 대해 $gU\cap 
 
 **K 호몰로지(K-homology)** 는 [위상 K 이론](topological-k-theory.md)과 쌍대인 호몰로지 이론이다. Kasparov 의 정의에서 그 원소는 공간 위의 함수가 작용하는 [Hilbert 공간](hilbert-spaces.md)과 그 함수들과 [콤팩트 작용소](compact-operators.md)를 빼고 교환하는 [Fredholm 작용소](fredholm-operators.md)의 쌍으로 표현된다. $G$ 작용과 교환하는 쌍으로 같은 구성을 하고 $G$ 콤팩트 부분공간에 대한 극한을 잡은 것이 **동변 K 호몰로지(equivariant K-homology)** $K^G_\ast(\underline EG)$ 다. $G$ 에 꼬임원이 없으면 $K^G_\ast(\underline EG)\cong K_\ast(BG)$ 다.
 
-- $G=\mathbb Z$ 이면 $K^{\mathbb Z}\_\ast(\mathbb R)\cong K_\ast(S^1)$ 이고 $K_0=K_1=\mathbb Z$ 다.
+- $G=\mathbb Z$ 이면 $K_\ast^{\mathbb Z}(\mathbb R)\cong K_\ast(S^1)$ 이고 $K_0=K_1=\mathbb Z$ 다.
 
 ## 조립 사상
 
@@ -34,13 +34,11 @@ $\underline EG$ 위의 동변 K 호몰로지 원소, 예를 들어 고유 $G$ �
 
 ## 추측의 진술
 
-Baum–Connes 추측은 모든 이산군 $G$ 에 대해 조립 사상
+Baum–Connes 추측은 모든 이산군 $G$ 에 대해 다음 조립 사상이 동형사상이라는 추측이다[^1].
 
 $$
 \mu\colon K^G_\ast(\underline EG)\longrightarrow K_\ast(C^\ast_r(G))
 $$
-
-이 동형사상이라는 추측이다[^1].
 
 - $G=\mathbb Z$ 에서 양변은 직관 절의 계산대로 $K_0=K_1=\mathbb Z$ 이고, $\mu$ 는 원 위의 [Dirac 작용소](dirac-operator.md)의 류를 $C(S^1)$ 의 $K_1$ 생성원인 함수 $z$ 의 류로 보낸다. C 스타 대수 $A$ 에 작용하는 $G$ 에 대해 $K_\ast(A\rtimes_r G)$ 를 우변으로 하는 판을 **계수가 있는 Baum–Connes 추측(Baum–Connes conjecture with coefficients)** 이라 한다.
 
@@ -48,7 +46,7 @@ $$
 
 ## 유한군
 
-$G$ 가 유한이면 $\underline EG$ 는 한 점이고 $K^G_0(\mathrm{pt})$ 는 $G$ 의 표현환 $R(G)$, 곧 유한차원 표현의 동형류로 만든 [Grothendieck 군](grothendieck-group.md)이다. 한편 $C^\ast_r(G)$ 는 기약 표현마다 [행렬](matrices.md) 대수 하나를 둔 직합 $\bigoplus_\pi M_{\dim\pi}(\mathbb C)$ 이므로 $K_0$ 이 기약 표현의 개수만큼의 $\mathbb Z$ 이고 $R(G)$ 와 같다. $\mu$ 가 동형이다. $BG$ 의 K 호몰로지는 이 값과 다르므로, 꼬임원이 있는 군에서는 $EG$ 대신 $\underline EG$ 를 써야 한다.
+$G$ 가 유한이면 $\underline EG$ 는 한 점이고 $K^G_0(\mathrm{pt})$ 는 $G$ 의 표현환 $R(G)$, 곧 유한차원 표현의 동형류로 만든 [Grothendieck 군](grothendieck-group.md)이다. 한편 $C^\ast_r(G)$ 는 기약 표현 $\pi$ 마다 [행렬](matrices.md) 대수 $M_{\dim\pi}(\mathbb C)$ 하나를 두고 모두 직합한 것이므로 $K_0$ 이 기약 표현의 개수만큼의 $\mathbb Z$ 이고 $R(G)$ 와 같다. $\mu$ 가 동형이다. $BG$ 의 K 호몰로지는 이 값과 다르므로, 꼬임원이 있는 군에서는 $EG$ 대신 $\underline EG$ 를 써야 한다.
 
 ## 증명된 경우
 
@@ -72,8 +70,11 @@ Gromov 의 무작위 군에서 계수가 있는 Baum–Connes 추측은 성립�
 - 교차곱의 K 군 계산. 계수가 있는 판이 성립하는 군에서는 교차곱 $A\rtimes_r G$ 의 K 군을 동변 K 호몰로지로 계산한다. $G=\mathbb Z$ 일 때 이 계산이 Pimsner–Voiculescu [완전열](exact-sequences.md)과 같다.
 
 [^1]: A. Valette, *Introduction to the Baum–Connes Conjecture*, Lectures in Mathematics ETH Zürich, Birkhäuser (2002). 추측의 원래 진술은 P. Baum, A. Connes, N. Higson, Classifying space for proper actions and K-theory of group C\*-algebras, *Contemp. Math.* 167 (1994), 241–291.
+
 [^2]: N. Higson, G. Kasparov, E-theory and KK-theory for groups which act properly and isometrically on Hilbert space, *Invent. Math.* 144 (2001), 23–74.
+
 [^3]: V. Lafforgue, K-théorie bivariante pour les algèbres de Banach et conjecture de Baum–Connes, *Invent. Math.* 149 (2002), 1–95. I. Mineyev, G. Yu, The Baum–Connes conjecture for hyperbolic groups, *Invent. Math.* 149 (2002), 97–122.
+
 [^4]: N. Higson, V. Lafforgue, G. Skandalis, Counterexamples to the Baum–Connes conjecture, *Geom. Funct. Anal.* 12 (2002), 330–354.
 
 # 연관 문서
