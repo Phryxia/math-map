@@ -16,17 +16,24 @@ $b, Ab, A^2b,\dots$ 를 그대로 쓰면 벡터들이 한 방향으로 몰려 �
 
 # 정의
 
-$x_0$ 을 초기 추측, $r_0=b-Ax_0$, $\beta=\Vert r_0\Vert$ 라 하자. GMRES 의 $m$ 번째 근사해 $x_m$ 은 [Krylov 부분공간 방법](krylov-subspace-methods.md)의 Krylov 부분공간 위에서 잔차의 2 노름을 최소화하는 벡터다[^1].
+$x_0$ 을 초기 추측, $r_0=b-Ax_0$, $\beta=\Vert r_0\Vert$ 라 하자. GMRES 의 $m$ 번째 근사해 $x_m$ 은 [Krylov 부분공간 방법](krylov-subspace-methods.md)의 Krylov 부분공간 위에서 잔차의 2 노름을 최소화하는 다음 벡터다[^1].
 
 $$
-x_m=\mathop{\mathrm{argmin}}\_{x\in x_0+\mathcal K_m(A,r_0)}\Vert b-Ax\Vert
+x_m=\arg\min\Vert b-Ax\Vert
 $$
 
-Arnoldi 반복(Arnoldi iteration)이 주는 $AQ_m=Q_{m+1}\tilde H_m$ 에서 $x=x_0+Q_my$ 로 쓰면 $b-Ax=Q_{m+1}(\beta e_1-\tilde H_my)$ 이고, $Q_{m+1}$ 의 열이 정규직교이므로 문제는 $(m+1)\times m$ 최소제곱 문제가 된다.
+최소는 $x_0+\mathcal K_m(A,r_0)$ 에 드는 $x$ 전체에 걸쳐 잡는다.
+
+Arnoldi 반복(Arnoldi iteration)이 주는 $AQ_m=Q_{m+1}\tilde H_m$ 에서 $x=x_0+Q_my$ 로 쓰면 $b-Ax=Q_{m+1}(\beta e_1-\tilde H_my)$ 이고, $Q_{m+1}$ 의 열이 정규직교이므로 문제는 다음 $(m+1)\times m$ 최소제곱 문제가 된다.
 
 $$
-y_m=\mathop{\mathrm{argmin}}\_{y\in\mathbb R^m}\Vert\beta e_1-\tilde H_my\Vert,\qquad x_m=x_0+Q_my_m
+\begin{gathered}
+y_m=\arg\min\Vert\beta e_1-\tilde H_my\Vert \cr
+x_m=x_0+Q_my_m
+\end{gathered}
 $$
+
+최소는 $y\in\mathbb R^m$ 전체에 걸쳐 잡는다.
 
 직관 절은 $x_0=0$, $\beta=1$, $\tilde H_1=(1,1)^{\mathsf T}$ 이고 $y_1=1/2$ 이다. $\tilde H_m$ 은 위 Hessenberg 행렬이므로 [Givens 회전](givens-rotation.md) $m$ 개로 위삼각 꼴이 되고, 회전을 같이 쓴 $\beta e_1$ 의 마지막 성분의 절댓값이 $\Vert b-Ax_m\Vert$ 다. 직관 절의 $45°$ 회전이 $c=s=1/\sqrt2$ 인 Givens 회전이다.
 
@@ -47,7 +54,7 @@ function gmres(matvec, b, x0, m, tol) {
     const h = [];
     for (let i = 0; i <= k; i++) { h[i] = dot(Q[i], w); w = sub(w, scale(Q[i], h[i])); }
     h[k + 1] = norm(w);
-    const hNext = h[k + 1];             // 회전 전의 값. 0 이면 정확한 해에 닿았다
+    const hNext = h[k + 1];             // 회전 전의 값. 0 이면 정확한 해에 이르렀다
     for (let i = 0; i < k; i++) applyRotation(rot[i], h, i);   // 새 열에 앞의 회전을 쓴다
     rot[k] = givens(h[k], h[k + 1]);
     applyRotation(rot[k], h, k);                                // h[k+1] 을 0 으로 만든다
@@ -66,7 +73,7 @@ function gmres(matvec, b, x0, m, tol) {
 
 ## 다항식 꼴의 최소화
 
-$x_m-x_0\in\mathcal K_m(A,r_0)$ 이므로 $r_m=p(A)r_0$ 이고 $p$ 는 차수 $m$ 이하, $p(0)=1$ 인 다항식이다. 그런 다항식의 집합을 $\mathcal P_m$ 이라 하면 다음이 성립한다.
+$x_m-x_0\in\mathcal K_m(A,r_0)$ 이므로 $r_m=p(A)r_0$ 이고 $p$ 는 차수 $m$ 이하, $p(0)=1$ 인 다항식이다. 그런 다항식의 집합을 $\mathcal P_m$ 이라 하면 다음 등식이 성립한다.
 
 $$
 \Vert r_m\Vert=\min_{p\in\mathcal P_m}\Vert p(A)r_0\Vert
@@ -76,17 +83,19 @@ $$
 
 ## 유한 종료
 
-$A$ 가 가역이면 GMRES 는 $r_0$ 의 [최소다항식](minimal-polynomial.md)의 차수, 곧 $q(A)r_0=0$ 인 최고차 계수 $1$ 의 다항식 $q$ 의 가장 작은 차수에서 정확한 해에 닿는다. 이 차수는 $n$ 이하다. $q(0)\ne 0$ 이므로 $q(z)/q(0)$ 이 $\mathcal P_m$ 에 들고 $r_0$ 을 $0$ 으로 보낸다.
+$A$ 가 가역이면 GMRES 는 $r_0$ 의 [최소다항식](minimal-polynomial.md)의 차수, 곧 $q(A)r_0=0$ 인 최고차 계수 $1$ 의 다항식 $q$ 의 가장 작은 차수에서 정확한 해에 이른다. 이 차수는 $n$ 이하다. $q(0)\ne 0$ 이므로 $q(z)/q(0)$ 이 $\mathcal P_m$ 에 들고 $r_0$ 을 $0$ 으로 보낸다.
 
 같은 걸음에서 Arnoldi 반복의 $h_{m+1,m}$ 이 $0$ 이 된다. 직관 절에서는 $Aq_2=(1,0)$ 에서 $q_1$, $q_2$ 성분을 빼면 $0$ 이 남아 $h_{32}=0$ 이고 $m=2$ 에서 끝난다.
 
 ## 고윳값에 의한 상한
 
-$A=V\Lambda V^{-1}$ 로 대각화되면 $p(A)=Vp(\Lambda)V^{-1}$ 이므로 다음이 성립한다[^1].
+$A=V\Lambda V^{-1}$ 로 대각화되면 $p(A)=Vp(\Lambda)V^{-1}$ 이므로 다음 부등식이 성립한다[^1].
 
 $$
-\frac{\Vert r_m\Vert}{\Vert r_0\Vert}\le\kappa(V)\min_{p\in\mathcal P_m}\max_i\vert p(\lambda_i)\vert,\qquad\kappa(V)=\Vert V\Vert\thinspace\Vert V^{-1}\Vert
+\frac{\Vert r_m\Vert}{\Vert r_0\Vert}\le\kappa(V)\min_{p\in\mathcal P_m}\max_i\vert p(\lambda_i)\vert
 $$
+
+여기서 $\kappa(V)=\Vert V\Vert\thinspace\Vert V^{-1}\Vert$ 이다.
 
 정규행렬은 $V$ 를 유니터리로 잡아 $\kappa(V)=1$ 이다. [고윳값](eigenvalues.md)이 중심 $c$, 반지름 $\rho\lt\vert c\vert$ 인 원판 안에 있으면 $p(z)=(1-z/c)^m$ 으로 상한 $\kappa(V)(\rho/\vert c\vert)^m$ 이 나온다.
 
@@ -98,7 +107,7 @@ Greenbaum–Pták–Strakoš 정리(Greenbaum–Pták–Strakoš theorem). 증�
 
 ## 재시작과 정체
 
-$A$ 가 두 좌표를 맞바꾸는 행렬이고 $b=(1,0)$, $x_0=0$ 이면 $Ab=(0,1)$ 이 $b$ 와 직교하므로 $\Vert b-\alpha Ab\Vert^2=1+\alpha^2$ 은 $\alpha=0$ 에서 가장 작다. GMRES(1) 은 $x_1=0$ 을 내고 재시작해도 같은 계산을 되풀이해 움직이지 않는다. 재시작 없는 GMRES 는 $m=2$ 에서 정확한 해 $(0,1)$ 에 닿는다. 재시작은 저장량을 $m+1$ 개의 벡터로 묶는 대신 이런 정체를 허용한다.
+$A$ 가 두 좌표를 맞바꾸는 행렬이고 $b=(1,0)$, $x_0=0$ 이면 $Ab=(0,1)$ 이 $b$ 와 직교하므로 $\Vert b-\alpha Ab\Vert^2=1+\alpha^2$ 은 $\alpha=0$ 에서 가장 작다. GMRES(1) 은 $x_1=0$ 을 내고 재시작해도 같은 계산을 되풀이해 움직이지 않는다. 재시작 없는 GMRES 는 $m=2$ 에서 정확한 해 $(0,1)$ 에 이른다. 재시작은 저장량을 $m+1$ 개의 벡터로 묶는 대신 이런 정체를 허용한다.
 
 ## 연산량과 짧은 점화식
 

@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 49 / 272. 다음 문서는 50번 dvoretzky-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 59 / 272. 다음 문서는 60번 leslie-matrices.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -57,6 +57,16 @@
 | minimal-realization | 이스케이프 밑줄, qquad, quad, 인라인 합, 다음과 같다, 다음이, 증명의 요지 |
 | open-mapping-theorem | text, 인라인 합집합, 인라인 합, 괄호 뒤 밑줄, 자리, 블록 뒤 이다, 다음과 같다, 각주 위치 |
 | closed-range-theorem | 이스케이프 밑줄, 긴 인라인 식, qquad, 조건 괄호, 와의, 각주 위치, 증명의 요지 |
+| dvoretzky-theorem | 이스케이프 밑줄, text, 블록 뒤 이다, 블록 뒤 조사, 인라인 합, 자리, 으로의 |
+| orthogonal-matrices | 에서의, 다음이, 다음을, qquad |
+| euler-rotation-theorem | 다음이, 다음으로, 이스케이프 밑줄, 인라인 분수 |
+| euler-angles | aligned, text, 자리, 붙은, qquad, 다음으로, 다음이, 증명의 요지 |
+| givens-rotation | qquad, 괄호 뒤 밑줄, 블록 뒤 조사, 자리, 수식 뒤 괄호, 인라인 분수, 붙인 |
+| gmres | 괄호 뒤 밑줄, 도입 없는 블록, qquad, 닿, 다음이 |
+| biconjugate-gradient | qquad, aligned, 다음과 같이, 다음과 같다, 다음을, 다음이, 되었다, 와의, 자리, 인라인 분수 |
+| bicgstab | qquad, aligned, tfrac, 와의, 과의 제목, 닿, 다음과 같다, 다음을, 다음이, 도입 없는 블록 |
+| householder-reflection | 도입 없는 블록, 인라인 분수, qquad, 다음과 같다, 블록 뒤 조사, 와의, 수식 뒤 괄호, 과의 제목, 이스케이프 밑줄 |
+| perron-frobenius | 이스케이프 밑줄, 괄호 뒤 밑줄, 한 줄 블록, qquad, 인라인 합, 다음이, 증명의 요지, 쉼표 앞 공백 |
 
 ## 남긴 문제
 

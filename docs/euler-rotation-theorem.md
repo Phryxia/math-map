@@ -36,7 +36,7 @@ $\mathbf n$ 에 수직인 평면의 정규직교기저 $\mathbf u$, $\mathbf v$ 
 
 ## 축과 각의 계산
 
-기저를 바꾸어도 대각합은 바뀌지 않으므로 증명의 블록 행렬에서 다음이 나온다.
+기저를 바꾸어도 대각합은 바뀌지 않으므로 증명의 블록 행렬에서 다음 등식이 나온다.
 
 $$
 \mathrm{tr}\thinspace R=1+2\cos\theta
@@ -46,15 +46,15 @@ $$
 
 ## Rodrigues 공식
 
-축 $\mathbf n$ 둘레의 각 $\theta$ 회전은 벡터 $\mathbf v$ 를 다음으로 보낸다.
+축 $\mathbf n$ 둘레의 각 $\theta$ 회전은 벡터 $\mathbf v$ 를 다음 벡터로 보낸다.
 
 $$
 R\mathbf v=\cos\theta\thinspace\mathbf v+\sin\theta\thinspace(\mathbf n\times\mathbf v)+(1-\cos\theta)(\mathbf n\cdot\mathbf v)\thinspace\mathbf n
 $$
 
-이것을 Rodrigues 공식(Rodrigues' rotation formula)이라 한다. $\mathbf v$ 를 $\mathbf n$ 방향 성분 $(\mathbf n\cdot\mathbf v)\mathbf n$ 과 수직 성분 $\mathbf v\_\perp$ 로 나누면 앞 성분은 그대로이다. $\mathbf v\_\perp$ 와 $\mathbf n\times\mathbf v$ 는 길이가 같고 서로 수직이므로, 그 평면에서 $\theta$ 만큼 돌린 벡터는 $\cos\theta\thinspace\mathbf v\_\perp+\sin\theta\thinspace(\mathbf n\times\mathbf v)$ 다. 두 성분을 더하면 공식이 나온다.
+이것을 Rodrigues 공식(Rodrigues' rotation formula)이라 한다. $\mathbf v$ 를 $\mathbf n$ 방향 성분 $(\mathbf n\cdot\mathbf v)\mathbf n$ 과 수직 성분 $\mathbf v_\perp$ 로 나누면 앞 성분은 그대로이다. $\mathbf v_\perp$ 와 $\mathbf n\times\mathbf v$ 는 길이가 같고 서로 수직이므로, 그 평면에서 $\theta$ 만큼 돌린 벡터는 $\cos\theta\thinspace\mathbf v_\perp+\sin\theta\thinspace(\mathbf n\times\mathbf v)$ 다. 두 성분을 더하면 공식이 나온다.
 
-직관 절의 회전에 $\mathbf v=(1,0,0)$ 을 넣으면 세 항이 $(-\frac12,0,0)$, $(0,\frac12,-\frac12)$, $(\frac12,\frac12,\frac12)$ 이고 합은 $(0,1,0)$ 이다. $R$ 의 첫째 열과 같다.
+직관 절의 회전에 $\mathbf v=(1,0,0)$ 을 넣으면 세 항이 $(-1/2,0,0)$, $(0,1/2,-1/2)$, $(1/2,1/2,1/2)$ 이고 합은 $(0,1,0)$ 이다. $R$ 의 첫째 열과 같다.
 
 ## 합성과 비가환성
 

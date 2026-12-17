@@ -12,9 +12,9 @@ $$
 Q=\begin{pmatrix}3/5&-4/5\cr 4/5&3/5\end{pmatrix}
 $$
 
-$Q$ 는 $(1,0)$ 을 첫째 열 $(3/5,4/5)$ 로, $(0,1)$ 을 둘째 열 $(-4/5,3/5)$ 로 보낸다. 두 열은 길이가 $1$ 이고 내적이 $-12/25+12/25=0$ 이어서 서로 수직이다. 좌표축 두 개가 길이와 직각을 지킨 채 같은 각만큼 돌아갔으므로, $Q$ 는 평면 전체를 돌린다. 점 $(5,0)$ 은 $(3,4)$ 로 가고 원점에서의 거리 $5$ 가 그대로다.
+$Q$ 는 $(1,0)$ 을 첫째 열 $(3/5,4/5)$ 로, $(0,1)$ 을 둘째 열 $(-4/5,3/5)$ 로 보낸다. 두 열은 길이가 $1$ 이고 내적이 $-12/25+12/25=0$ 이어서 서로 수직이다. 좌표축 두 개가 길이와 직각을 지킨 채 같은 각만큼 돌아갔으므로, $Q$ 는 평면 전체를 돌린다. 점 $(5,0)$ 은 $(3,4)$ 로 가고 원점까지 거리 $5$ 는 그대로다.
 
-돌린 점 $(3,4)$ 를 되돌리려면 $Q$ 의 역행렬이 있어야 한다. 열들이 서로 수직이고 길이가 $1$ 이므로, $Q$ 의 전치 $Q^{\mathsf T}$ 를 곱하면 각 성분이 열끼리의 내적이 되어 $Q^{\mathsf T}Q$ 는 단위행렬이다. 실제로 다음이 나온다.
+돌린 점 $(3,4)$ 를 되돌리려면 $Q$ 의 역행렬이 있어야 한다. 열들이 서로 수직이고 길이가 $1$ 이므로, $Q$ 의 전치 $Q^{\mathsf T}$ 를 곱하면 각 성분이 열끼리의 내적이 되어 $Q^{\mathsf T}Q$ 는 단위행렬이다. 실제로 다음 등식이 나온다.
 
 $$
 Q^{\mathsf T}\begin{pmatrix}3\cr 4\end{pmatrix}=\begin{pmatrix}9/5+16/5\cr -12/5+12/5\end{pmatrix}=\begin{pmatrix}5\cr 0\end{pmatrix}
@@ -22,7 +22,7 @@ $$
 
 # 정의
 
-실수 성분의 $n\times n$ [행렬](matrices.md) $Q$ 가 다음을 만족하면 직교행렬이라 한다[^1].
+실수 성분의 $n\times n$ [행렬](matrices.md) $Q$ 가 다음 식을 만족하면 직교행렬이라 한다[^1].
 
 $$
 Q^{\mathsf T}Q=I
@@ -46,19 +46,22 @@ $\det(Q^{\mathsf T}Q)=\det(Q)^2=1$ 이므로 [행렬식](determinants.md)은 $1$
 
 ## 평면의 직교행렬
 
-$2\times 2$ 직교행렬은 다음 두 꼴뿐이다.
+$2\times 2$ 직교행렬은 다음 두 행렬 꼴뿐이다.
 
 $$
-\begin{pmatrix}\cos\theta&-\sin\theta\cr \sin\theta&\cos\theta\end{pmatrix},\qquad \begin{pmatrix}\cos\theta&\sin\theta\cr \sin\theta&-\cos\theta\end{pmatrix}
+\begin{gathered}
+\begin{pmatrix}\cos\theta&-\sin\theta\cr \sin\theta&\cos\theta\end{pmatrix} \cr
+\begin{pmatrix}\cos\theta&\sin\theta\cr \sin\theta&-\cos\theta\end{pmatrix}
+\end{gathered}
 $$
 
-첫째 열이 단위벡터 $(\cos\theta,\sin\theta)$ 이고 둘째 열은 그에 수직인 단위벡터 두 개 가운데 하나이기 때문이다. 왼쪽은 행렬식이 $1$ 인 각 $\theta$ 의 회전이고, 오른쪽은 행렬식이 $-1$ 인 각 $\theta/2$ 방향 직선에 대한 반사다. 직관 절의 $Q$ 는 $\cos\theta=3/5$, $\sin\theta=4/5$ 인 회전이다.
+첫째 열이 단위벡터 $(\cos\theta,\sin\theta)$ 이고 둘째 열은 그에 수직인 단위벡터 두 개 가운데 하나이기 때문이다. 첫째는 행렬식이 $1$ 인 각 $\theta$ 의 회전이고, 둘째는 행렬식이 $-1$ 인 각 $\theta/2$ 방향 직선에 대한 반사다. 직관 절의 $Q$ 는 $\cos\theta=3/5$, $\sin\theta=4/5$ 인 회전이다.
 
 ## 고윳값과 공간의 회전
 
 직교행렬의 복소 [고윳값](eigenvalues.md) $\lambda$ 는 $\vert\lambda\vert=1$ 을 만족한다. 고유벡터 $v$ 에서 $\Vert Qv\Vert=\vert\lambda\vert\Vert v\Vert$ 이고 길이가 보존되기 때문이다.
 
-$3\times 3$ 이고 행렬식이 $1$ 이면 고윳값 $1$ 이 존재한다. $Q-I=Q(I-Q^{\mathsf T})$ 이므로 다음이 성립하고, 따라서 $\det(Q-I)=0$ 이다.
+$3\times 3$ 이고 행렬식이 $1$ 이면 고윳값 $1$ 이 존재한다. $Q-I=Q(I-Q^{\mathsf T})$ 이므로 다음 등식이 성립하고, 따라서 $\det(Q-I)=0$ 이다.
 
 $$
 \det(Q-I)=\det(Q)\det(I-Q^{\mathsf T})=\det(I-Q)=-\det(Q-I)

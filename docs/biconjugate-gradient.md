@@ -6,24 +6,30 @@
 
 # 직관
 
-$A$ 와 $b$ 를 다음과 같이 두면 해는 $x^\ast=(-1,1)$ 이다.
+$A$ 와 $b$ 를 다음 두 값으로 두면 해는 $x^\ast=(-1,1)$ 이다.
 
 $$
-A=\begin{pmatrix}1&2\cr 0&1\end{pmatrix},\qquad b=(1,1)
+\begin{gathered}
+A=\begin{pmatrix}1&2\cr 0&1\end{pmatrix} \cr
+b=(1,1)
+\end{gathered}
 $$
 
 공액기울기법을 $x_0=0$ 에서 그대로 돌리면 $x_1=(1/2,1/2)$, $x_2=(0,2)$ 이고 잔차의 길이는 $1.41$, $0.71$, $3.16$, $9.85$ 로 커진다. 대칭 행렬에서 두 걸음에 해가 나왔던 것은 $r_2$ 가 두 방향 $p_0$, $p_1$ 에 모두 직교해서 $r_2=0$ 이었기 때문이다. 여기서는 $p_0=(1,1)$, $r_2=(-3,-1)$ 이므로 $p_0^{\mathsf T}r_2=-4$ 다.
 
-$p_0^{\mathsf T}r_2=p_0^{\mathsf T}r_1-\alpha_1p_0^{\mathsf T}Ap_1$ 이고 첫 항은 $0$ 이므로, 직교하려면 $p_0^{\mathsf T}Ap_1=0$ 이어야 한다. 공액기울기법의 $\beta$ 공식은 이 조건을 맞추도록 유도되었지만 유도에서 $A^{\mathsf T}=A$ 를 썼다. 이 예에서는 $p_1=(-1/4,3/4)$, $Ap_1=(5/4,3/4)$ 이고 $p_0^{\mathsf T}Ap_1=2$ 다.
+$p_0^{\mathsf T}r_2=p_0^{\mathsf T}r_1-\alpha_1p_0^{\mathsf T}Ap_1$ 이고 첫 항은 $0$ 이므로, 직교하려면 $p_0^{\mathsf T}Ap_1=0$ 이어야 한다. 공액기울기법의 $\beta$ 공식은 이 조건을 맞추도록 유도됐지만 유도에서 $A^{\mathsf T}=A$ 를 썼다. 이 예에서는 $p_1=(-1/4,3/4)$, $Ap_1=(5/4,3/4)$ 이고 $p_0^{\mathsf T}Ap_1=2$ 다.
 
 잔차를 $p_0$, $p_1$ 이 아니라 따로 만든 두 벡터 $\tilde p_0$, $\tilde p_1$ 에 직교하게 맞춘다. 조건 $\tilde p_0^{\mathsf T}Ap_1=0$ 은 $(A^{\mathsf T}\tilde p_0)^{\mathsf T}p_1=0$ 과 같으므로, $\tilde p$ 쪽 벡터열을 $A$ 대신 $A^{\mathsf T}$ 로 갱신하면 공액기울기법과 같은 꼴의 점화식이 된다. 두 벡터열이 서로를 상대로 직교성을 지키고, 어느 쪽도 옛 벡터를 저장하지 않는다.
 
 $\tilde r_0=\tilde p_0=b$ 로 두고 계산한다. 첫 걸음은 공액기울기법과 같아 $x_1=(1/2,1/2)$, $r_1=(-1/2,1/2)$ 이다. 둘째 벡터열은 $A^{\mathsf T}\tilde p_0=(1,3)$ 으로 갱신해 $\tilde r_1=(1/2,-1/2)$ 이 된다. 그러면 $\beta_0=\tilde r_1^{\mathsf T}r_1/\tilde r_0^{\mathsf T}r_0=-1/4$ 이고 $p_1=(-3/4,1/4)$, $\tilde p_1=(1/4,-3/4)$ 이다.
 
-$Ap_1=(-1/4,1/4)$ 이므로 $\tilde p_0^{\mathsf T}Ap_1=0$ 이 맞는다. 걸음 길이와 둘째 근사해는 다음과 같다.
+$Ap_1=(-1/4,1/4)$ 이므로 $\tilde p_0^{\mathsf T}Ap_1=0$ 이 맞는다. 걸음 길이와 둘째 근사해는 다음 두 값이다.
 
 $$
-\alpha_1=\frac{\tilde r_1^{\mathsf T}r_1}{\tilde p_1^{\mathsf T}Ap_1}=\frac{-1/2}{-1/4}=2,\qquad x_2=(1/2,1/2)+2(-3/4,1/4)=(-1,1)
+\begin{gathered}
+\alpha_1=\frac{\tilde r_1^{\mathsf T}r_1}{\tilde p_1^{\mathsf T}Ap_1}=\frac{-1/2}{-1/4}=2 \cr
+x_2=(1/2,1/2)+2(-3/4,1/4)=(-1,1)
+\end{gathered}
 $$
 
 두 걸음에 해가 나왔다.
@@ -35,24 +41,31 @@ $$
 $x_0$ 을 초기 추측, $r_0=b-Ax_0$ 이라 하고 $\tilde r_0^{\mathsf T}r_0\ne 0$ 인 벡터 $\tilde r_0$ 을 하나 고른다. $\tilde r_0$ 을 **그림자 잔차(shadow residual)** 라 한다. [Krylov 부분공간 방법](krylov-subspace-methods.md)의 Krylov 부분공간 $\mathcal K_m(A,r_0)$ 과 $\mathcal K_m(A^{\mathsf T},\tilde r_0)$ 에 대해, 다음 두 조건을 만족하는 $x_m$ 을 쌍공액기울기법의 $m$ 번째 근사해라 한다[^1].
 
 $$
-x_m\in x_0+\mathcal K_m(A,r_0),\qquad b-Ax_m\perp\mathcal K_m(A^{\mathsf T},\tilde r_0)
+\begin{gathered}
+x_m\in x_0+\mathcal K_m(A,r_0) \cr
+b-Ax_m\perp\mathcal K_m(A^{\mathsf T},\tilde r_0)
+\end{gathered}
 $$
 
 잔차가 근사해를 찾는 공간과 다른 공간에 직교하는 이 조건을 **Petrov–Galerkin 조건(Petrov–Galerkin condition)** 이라 한다. 직관 절에서 $\mathcal K_1(A^{\mathsf T},b)$ 는 $b=(1,1)$ 이 펼치는 직선이고 $r_1=(-1/2,1/2)$ 은 거기에 직교한다.
 
 ## 점화식
 
-$p_0=r_0$, $\tilde p_0=\tilde r_0$ 으로 두고 $k=0,1,2,\dots$ 에서 다음을 되풀이한다[^2].
+$p_0=r_0$, $\tilde p_0=\tilde r_0$ 으로 두고 $k=0,1,2,\dots$ 에서 다음 일곱 식을 차례로 되풀이한다[^2].
 
 $$
-\begin{aligned}
-\alpha_k&=\frac{\tilde r_k^{\mathsf T}r_k}{\tilde p_k^{\mathsf T}Ap_k},\qquad x_{k+1}=x_k+\alpha_kp_k,\cr
-r_{k+1}&=r_k-\alpha_kAp_k,\qquad \tilde r_{k+1}=\tilde r_k-\alpha_kA^{\mathsf T}\tilde p_k,\cr
-\beta_k&=\frac{\tilde r_{k+1}^{\mathsf T}r_{k+1}}{\tilde r_k^{\mathsf T}r_k},\qquad p_{k+1}=r_{k+1}+\beta_kp_k,\qquad \tilde p_{k+1}=\tilde r_{k+1}+\beta_k\tilde p_k
-\end{aligned}
+\begin{gathered}
+\alpha_k=\frac{\tilde r_k^{\mathsf T}r_k}{\tilde p_k^{\mathsf T}Ap_k} \cr
+x_{k+1}=x_k+\alpha_kp_k \cr
+r_{k+1}=r_k-\alpha_kAp_k \cr
+\tilde r_{k+1}=\tilde r_k-\alpha_kA^{\mathsf T}\tilde p_k \cr
+\beta_k=\frac{\tilde r_{k+1}^{\mathsf T}r_{k+1}}{\tilde r_k^{\mathsf T}r_k} \cr
+p_{k+1}=r_{k+1}+\beta_kp_k \cr
+\tilde p_{k+1}=\tilde r_{k+1}+\beta_k\tilde p_k
+\end{gathered}
 $$
 
-직관 절의 값 $\alpha_0=1/2$, $\beta_0=-1/4$, $\alpha_1=2$ 가 이 식에서 나온다. 한 걸음에 $A$ 와의 곱 한 번, $A^{\mathsf T}$ 와의 곱 한 번이 들고, 저장하는 벡터는 $x,r,\tilde r,p,\tilde p$ 와 두 곱의 결과다.
+직관 절의 값 $\alpha_0=1/2$, $\beta_0=-1/4$, $\alpha_1=2$ 가 이 식에서 나온다. 한 걸음에 $A$ 를 곱하는 일 한 번, $A^{\mathsf T}$ 를 곱하는 일 한 번이 들고, 저장하는 벡터는 $x,r,\tilde r,p,\tilde p$ 와 두 곱의 결과다.
 
 ```javascript
 function biCG(matVec, matVecT, b, x, rTilde, tol, maxIter) {
@@ -83,13 +96,16 @@ function biCG(matVec, matVecT, b, x, rTilde, tol, maxIter) {
 
 ## 쌍직교성
 
-붕괴가 없으면 $i\ne j$ 에서 다음이 성립한다[^2].
+붕괴가 없으면 $i\ne j$ 에서 다음 두 등식이 성립한다[^2].
 
 $$
-\tilde r_i^{\mathsf T}r_j=0,\qquad \tilde p_i^{\mathsf T}Ap_j=0
+\begin{gathered}
+\tilde r_i^{\mathsf T}r_j=0 \cr
+\tilde p_i^{\mathsf T}Ap_j=0
+\end{gathered}
 $$
 
-앞의 것을 **쌍직교성(biorthogonality)**, 뒤의 것을 **쌍공액성(biconjugacy)** 이라 한다. 증명은 공액기울기법의 잔차 직교성 증명과 같은 $k$ 에 대한 귀납법이고, 대칭성을 쓰던 자리마다 $\tilde p_i^{\mathsf T}Ap_j=(A^{\mathsf T}\tilde p_i)^{\mathsf T}p_j$ 를 쓴다. 직관 절에서 $\tilde r_0^{\mathsf T}r_1=0$, $\tilde r_1^{\mathsf T}r_0=0$, $\tilde p_0^{\mathsf T}Ap_1=0$ 이다. $r_0,\dots,r_{n-1}$ 이 $0$ 이 아니면 쌍직교성 때문에 일차독립이므로, 붕괴가 없으면 정확한 산술에서 $n$ 걸음 안에 $r_m=0$ 이 된다.
+앞의 것을 **쌍직교성(biorthogonality)**, 뒤의 것을 **쌍공액성(biconjugacy)** 이라 한다. 증명은 공액기울기법의 잔차 직교성 증명과 같은 $k$ 에 대한 귀납법이고, 대칭성을 쓰던 곳마다 $\tilde p_i^{\mathsf T}Ap_j=(A^{\mathsf T}\tilde p_i)^{\mathsf T}p_j$ 를 쓴다. 직관 절에서 $\tilde r_0^{\mathsf T}r_1=0$, $\tilde r_1^{\mathsf T}r_0=0$, $\tilde p_0^{\mathsf T}Ap_1=0$ 이다. $r_0,\dots,r_{n-1}$ 이 $0$ 이 아니면 쌍직교성 때문에 일차독립이므로, 붕괴가 없으면 정확한 산술에서 $n$ 걸음 안에 $r_m=0$ 이 된다.
 
 ## 잔차 다항식
 
@@ -105,10 +121,13 @@ $A^{\mathsf T}=A$ 이고 $\tilde r_0=r_0$ 이면 두 벡터열이 일치해 $\ti
 
 ## 붕괴
 
-$r_k\ne 0$ 인데 $\tilde r_k^{\mathsf T}r_k=0$ 이면 $\beta$ 를 계산할 수 없고, $\tilde p_k^{\mathsf T}Ap_k=0$ 이면 $\alpha$ 를 계산할 수 없다. 앞의 것을 **Lanczos 붕괴(Lanczos breakdown)**, 뒤의 것을 **피벗 붕괴(pivot breakdown)** 라 한다. 다음 계에서 $\tilde r_0=b$ 로 두면 첫 걸음 뒤 $r_1=(-1/2,1/2)$ 인데 $\tilde r_1=b-\frac12A^{\mathsf T}b=0$ 이 되어 Lanczos 붕괴가 난다.
+$r_k\ne 0$ 인데 $\tilde r_k^{\mathsf T}r_k=0$ 이면 $\beta$ 를 계산할 수 없고, $\tilde p_k^{\mathsf T}Ap_k=0$ 이면 $\alpha$ 를 계산할 수 없다. 앞의 것을 **Lanczos 붕괴(Lanczos breakdown)**, 뒤의 것을 **피벗 붕괴(pivot breakdown)** 라 한다. 다음 계에서 $\tilde r_0=b$ 로 두면 첫 걸음 뒤 $r_1=(-1/2,1/2)$ 인데 $\tilde r_1=b-(1/2)A^{\mathsf T}b=0$ 이 되어 Lanczos 붕괴가 난다.
 
 $$
-A=\begin{pmatrix}2&1\cr 0&1\end{pmatrix},\qquad b=(1,1)
+\begin{gathered}
+A=\begin{pmatrix}2&1\cr 0&1\end{pmatrix} \cr
+b=(1,1)
+\end{gathered}
 $$
 
 같은 계에서 $\tilde r_0=(1,0)$ 으로 두면 $\alpha_0=1/3$, $\alpha_1=3/2$ 이고 두 걸음에 해 $(0,1)$ 이 나온다. 붕괴의 근처에서 분모가 $0$ 에 가까우면 반올림 오차가 커지므로, 블록 단계로 건너뛰는 미리보기 Lanczos(look-ahead Lanczos)가 쓰인다[^3].
@@ -118,10 +137,13 @@ $$
 $\tilde r_k$ 는 $\varphi_k$ 의 계수를 정하는 데만 쓰이므로, $\tilde r_k^{\mathsf T}r_k=\tilde r_0^{\mathsf T}\varphi_k(A)^2r_0$ 처럼 $A$ 의 다항식만으로 다시 쓸 수 있다. 이 식을 그대로 써서 잔차를 $\varphi_k(A)^2r_0$ 로 두는 것이 **CGS(conjugate gradient squared)** 이고, 수렴하면 빠르지만 오르내림도 제곱으로 커진다[^4]. [BiCGSTAB](bicgstab.md)(biconjugate gradient stabilized)은 잔차를 다음 꼴로 둔다[^5].
 
 $$
-r_k=\psi_k(A)\varphi_k(A)r_0,\qquad \psi_k(z)=(1-\omega_1z)(1-\omega_2z)\cdots(1-\omega_kz)
+\begin{gathered}
+r_k=\psi_k(A)\varphi_k(A)r_0 \cr
+\psi_k(z)=(1-\omega_1z)(1-\omega_2z)\cdots(1-\omega_kz)
+\end{gathered}
 $$
 
-$\omega_k$ 는 그 걸음에서 잔차의 길이를 최소화하는 값이다. 두 방법 모두 한 걸음에 $A$ 와의 곱이 두 번 들고 $A^{\mathsf T}$ 를 쓰지 않는다. $T_m$ 위의 최소제곱으로 잔차의 오르내림을 줄이는 방법은 [준최소 잔차법](quasi-minimal-residual.md)(quasi-minimal residual method, QMR)이다[^6].
+$\omega_k$ 는 그 걸음에서 잔차의 길이를 최소화하는 값이다. 두 방법 모두 한 걸음에 $A$ 를 곱하는 일이 두 번 들고 $A^{\mathsf T}$ 를 쓰지 않는다. $T_m$ 위의 최소제곱으로 잔차의 오르내림을 줄이는 방법은 [준최소 잔차법](quasi-minimal-residual.md)(quasi-minimal residual method, QMR)이다[^6].
 
 # 활용
 
