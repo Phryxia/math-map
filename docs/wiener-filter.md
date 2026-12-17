@@ -6,25 +6,25 @@
 
 # 직관
 
-진짜 온도 $s\lbrack n\rbrack$ 는 평균이 $0$ 이고 분산이 $1$ 이며, 이웃한 두 시점의 [공분산](covariance.md)이 $\mathrm{Cov}(s\lbrack n\rbrack,s\lbrack n-1\rbrack)=\frac12$ 이다. 측정값은 $x\lbrack n\rbrack=s\lbrack n\rbrack+v\lbrack n\rbrack$ 이고, 오차 $v\lbrack n\rbrack$ 는 평균 $0$, 분산 $1$ 이며 시점끼리도 $s$ 와도 무상관이다.
+진짜 온도 $s\lbrack n\rbrack$ 는 평균이 $0$ 이고 분산이 $1$ 이며, 이웃한 두 시점의 [공분산](covariance.md)이 $\mathrm{Cov}(s\lbrack n\rbrack,s\lbrack n-1\rbrack)=1/2$ 이다. 측정값은 $x\lbrack n\rbrack=s\lbrack n\rbrack+v\lbrack n\rbrack$ 이고, 오차 $v\lbrack n\rbrack$ 는 평균 $0$, 분산 $1$ 이며 시점끼리도 $s$ 와도 무상관이다.
 
 측정값을 그대로 쓰면 오차의 제곱 평균은 $\mathbb E\lbrack v\lbrack n\rbrack^2\rbrack=1$ 이다.
 
-두 값의 평균 $\frac12(x\lbrack n\rbrack+x\lbrack n-1\rbrack)$ 을 쓰면 오차의 제곱 평균은 다음과 같다.
+두 값의 평균 $(x\lbrack n\rbrack+x\lbrack n-1\rbrack)/2$ 를 쓰면 오차의 제곱 평균은 다음 값이다.
 
 $$
-\tfrac14\mathbb E\bigl\lbrack(s\lbrack n\rbrack-s\lbrack n-1\rbrack)^2\bigr\rbrack+\tfrac14\cdot 2=\tfrac14+\tfrac12=\tfrac34
+\frac14\mathbb E\bigl\lbrack(s\lbrack n\rbrack-s\lbrack n-1\rbrack)^2\bigr\rbrack+\frac14\cdot 2=\frac14+\frac12=\frac34
 $$
 
-가중치를 $h_0,h_1$ 로 두고 추정값 $h_0x\lbrack n\rbrack+h_1x\lbrack n-1\rbrack$ 의 제곱오차 평균을 $h_0,h_1$ 의 이차식으로 전개한다. 두 변수로 각각 미분해 $0$ 으로 놓으면 다음 연립방정식이 나온다. 계수는 측정값끼리의 공분산 $\mathbb E\lbrack x\lbrack n\rbrack^2\rbrack=2$, $\mathbb E\lbrack x\lbrack n\rbrack x\lbrack n-1\rbrack\rbrack=\frac12$ 이고, 우변은 온도와 측정값의 공분산 $1$, $\frac12$ 이다.
+가중치를 $h_0,h_1$ 로 두고 추정값 $h_0x\lbrack n\rbrack+h_1x\lbrack n-1\rbrack$ 의 제곱오차 평균을 $h_0,h_1$ 의 이차식으로 전개한다. 두 변수로 각각 미분해 $0$ 으로 놓으면 다음 연립방정식이 나온다. 계수는 측정값끼리의 공분산 $\mathbb E\lbrack x\lbrack n\rbrack^2\rbrack=2$, $\mathbb E\lbrack x\lbrack n\rbrack x\lbrack n-1\rbrack\rbrack=1/2$ 이고, 우변은 온도와 측정값의 공분산 $1$, $1/2$ 이다.
 
 $$
-\begin{pmatrix}2&\tfrac12\cr\tfrac12&2\end{pmatrix}\begin{pmatrix}h_0\cr h_1\end{pmatrix}=\begin{pmatrix}1\cr\tfrac12\end{pmatrix}
+\begin{pmatrix}2&\frac12\cr\frac12&2\end{pmatrix}\begin{pmatrix}h_0\cr h_1\end{pmatrix}=\begin{pmatrix}1\cr\frac12\end{pmatrix}
 $$
 
-해는 $h_0=\frac7{15}$, $h_1=\frac2{15}$ 이고 제곱오차 평균은 $1-(\frac7{15}\cdot 1+\frac2{15}\cdot\frac12)=\frac7{15}$ 이다. 두 값의 평균보다 작다. 현재 측정값에 큰 가중치를 주고, 온도와 덜 닮은 한 칸 전 측정값에는 작은 가중치를 준다.
+해는 $h_0=7/15$, $h_1=2/15$ 이고 제곱오차 평균은 $1-(7/15+1/15)=7/15$ 이다. 두 값의 평균보다 작다. 현재 측정값에 큰 가중치를 주고, 온도와 덜 닮은 한 칸 전 측정값에는 작은 가중치를 준다.
 
-아래 그림은 이 조건을 만족하는 온도와 측정값을 한 번 뽑아, 회색 막대로 측정값, 파란 실선으로 온도, 빨간 점선으로 추정값 $\frac7{15}x\lbrack n\rbrack+\frac2{15}x\lbrack n-1\rbrack$ 을 그린 것이다. 추정값은 측정값보다 진폭이 작고 온도의 오르내림을 따라간다.
+아래 그림은 이 조건을 만족하는 온도와 측정값을 한 번 뽑아, 회색 막대로 측정값, 파란 실선으로 온도, 빨간 점선으로 추정값 $(7x\lbrack n\rbrack+2x\lbrack n-1\rbrack)/15$ 를 그린 것이다. 추정값은 측정값보다 진폭이 작고 온도의 오르내림을 따라간다.
 
 ![n=0 부터 39 까지 회색 막대로 그린 측정값, 파란 실선으로 그린 온도, 빨간 점선으로 그린 추정값](figures/wiener-filter-estimate.svg)
 
@@ -32,61 +32,61 @@ $$
 
 ## 광의 정상 과정
 
-실수값 [확률변수](random-variables.md)의 수열 $x\lbrack n\rbrack$ $(n\in\mathbb Z)$ 가 모든 $n$ 에서 $\mathbb E\thinspace x\lbrack n\rbrack=0$ 이고 $\mathbb E\lbrack x\lbrack n\rbrack x\lbrack n-k\rbrack\rbrack$ 가 $n$ 에 의존하지 않으면 **광의 정상 과정(wide-sense stationary process)** 이라 한다. 이때
+실수값 [확률변수](random-variables.md)의 수열 $x\lbrack n\rbrack$ $(n\in\mathbb Z)$ 가 모든 $n$ 에서 $\mathbb E\thinspace x\lbrack n\rbrack=0$ 이고 $\mathbb E\lbrack x\lbrack n\rbrack x\lbrack n-k\rbrack\rbrack$ 가 $n$ 에 의존하지 않으면 **광의 정상 과정(wide-sense stationary process)** 이라 한다. 이때 다음 함수를 **자기상관(autocorrelation)** 이라 한다.
 
 $$
 r_x\lbrack k\rbrack=\mathbb E\lbrack x\lbrack n\rbrack x\lbrack n-k\rbrack\rbrack
 $$
 
-를 **자기상관(autocorrelation)** 이라 한다. 두 과정 $d,x$ 에 대해 $r_{dx}\lbrack k\rbrack=\mathbb E\lbrack d\lbrack n\rbrack x\lbrack n-k\rbrack\rbrack$ 가 $n$ 에 의존하지 않으면 이것을 **상호상관(cross-correlation)** 이라 한다. 직관 절의 측정값은 $r_x\lbrack 0\rbrack=2$, $r_x\lbrack\pm 1\rbrack=\frac12$ 이고, $d=s$ 로 두면 $r_{dx}\lbrack 0\rbrack=1$, $r_{dx}\lbrack 1\rbrack=\frac12$ 이다.
+두 과정 $d,x$ 에 대해 $r_{dx}\lbrack k\rbrack=\mathbb E\lbrack d\lbrack n\rbrack x\lbrack n-k\rbrack\rbrack$ 가 $n$ 에 의존하지 않으면 이것을 **상호상관(cross-correlation)** 이라 한다. 직관 절의 측정값은 $r_x\lbrack 0\rbrack=2$, $r_x\lbrack\pm 1\rbrack=1/2$ 이고, $d=s$ 로 두면 $r_{dx}\lbrack 0\rbrack=1$, $r_{dx}\lbrack 1\rbrack=1/2$ 이다.
 
 ## Wiener 필터
 
-관측 과정 $x$ 와 목표 과정 $d$ 가 광의 정상이고 상호상관을 가질 때, 차수 $M$ 의 FIR 필터 가운데 **평균제곱오차(mean squared error)**
+관측 과정 $x$ 와 목표 과정 $d$ 가 광의 정상이고 상호상관을 가진다고 하자. 차수 $M$ 의 FIR 필터의 계수 $h=(h_0,\dots,h_M)$ 에 대해 다음 값을 **평균제곱오차(mean squared error)** 라 한다.
 
 $$
-J(h)=\mathbb E\Bigl\lbrack\Bigl(d\lbrack n\rbrack-\sum_{k=0}^{M}h_k\thinspace x\lbrack n-k\rbrack\Bigr)^2\Bigr\rbrack
+J(h)=\mathbb E\Bigl\lbrack\Bigl(d\lbrack n\rbrack-\sum h_k\thinspace x\lbrack n-k\rbrack\Bigr)^2\Bigr\rbrack
 $$
 
-를 최소로 하는 계수 $h=(h_0,\dots,h_M)$ 를 갖는 것을 차수 $M$ 의 **Wiener 필터** 라 한다. 직관 절은 $M=1$, $d=s$ 인 경우다.
+합은 $k=0$ 부터 $M$ 까지 걸친다. 이 값을 최소로 하는 계수를 갖는 FIR 필터를 차수 $M$ 의 **Wiener 필터** 라 한다. 직관 절은 $M=1$, $d=s$ 인 경우다.
 
 ## Wiener–Hopf 방정식
 
-$R$ 을 $(i,j)$ 성분이 $r_x\lbrack i-j\rbrack$ 인 $(M+1)\times(M+1)$ 행렬, $p$ 를 $k$ 번째 성분이 $r_{dx}\lbrack k\rbrack$ 인 벡터라 하자. 연립방정식
+$R$ 을 $(i,j)$ 성분이 $r_x\lbrack i-j\rbrack$ 인 $(M+1)\times(M+1)$ 행렬, $p$ 를 $k$ 번째 성분이 $r_{dx}\lbrack k\rbrack$ 인 벡터라 하자. 다음 연립방정식을 **Wiener–Hopf 방정식(Wiener–Hopf equation)** 이라 한다.
 
 $$
 Rh=p
 $$
 
-를 **Wiener–Hopf 방정식(Wiener–Hopf equation)** 이라 한다. $R$ 은 대각선을 따라 성분이 같은 [Toeplitz 행렬](toeplitz-matrices.md)(Toeplitz matrix)이다. 직관 절의 연립방정식이 $M=1$ 의 Wiener–Hopf 방정식이다.
+$R$ 은 대각선을 따라 성분이 같은 [Toeplitz 행렬](toeplitz-matrices.md)(Toeplitz matrix)이다. 직관 절의 연립방정식이 $M=1$ 의 Wiener–Hopf 방정식이다.
 
 # 성질
 
 ## 최적성의 조건
 
-$h$ 가 Wiener 필터의 계수인 것은 $h$ 가 Wiener–Hopf 방정식을 만족하는 것과 동치다. $J$ 를 전개하면
+$h$ 가 Wiener 필터의 계수인 것은 $h$ 가 Wiener–Hopf 방정식을 만족하는 것과 동치다. $J$ 를 전개하면 다음 식이 나온다.
 
 $$
 J(h)=r_d\lbrack 0\rbrack-2p^\top h+h^\top Rh
 $$
 
-이고 기울기는 $2(Rh-p)$ 다. $R$ 은 벡터 $(x\lbrack n\rbrack,\dots,x\lbrack n-M\rbrack)$ 의 공분산행렬이므로 양의 준정부호이고, $J$ 는 볼록한 이차함수다. 따라서 기울기가 $0$ 인 점이 최소점이다. $R$ 이 양의 정부호이면 해는 $h=R^{-1}p$ 하나뿐이다.
+기울기는 $2(Rh-p)$ 다. $R$ 은 벡터 $(x\lbrack n\rbrack,\dots,x\lbrack n-M\rbrack)$ 의 공분산행렬이므로 양의 준정부호이고, $J$ 는 볼록한 이차함수다. 따라서 기울기가 $0$ 인 점이 최소점이다. $R$ 이 양의 정부호이면 해는 $h=R^{-1}p$ 하나뿐이다.
 
 ## 직교 원리
 
-오차 $e\lbrack n\rbrack=d\lbrack n\rbrack-\sum_kh_kx\lbrack n-k\rbrack$ 에 대해 Wiener–Hopf 방정식은
+오차 $e\lbrack n\rbrack$ 를 $d\lbrack n\rbrack$ 에서 필터 출력을 뺀 값이라 하자. 그러면 Wiener–Hopf 방정식은 다음 등식과 같다.
 
 $$
-\mathbb E\lbrack e\lbrack n\rbrack\thinspace x\lbrack n-k\rbrack\rbrack=0\qquad(0\le k\le M)
+\mathbb E\lbrack e\lbrack n\rbrack\thinspace x\lbrack n-k\rbrack\rbrack=0
 $$
 
-과 같다. 이것을 **직교 원리(orthogonality principle)** 라 한다. 평균이 $0$ 인 확률변수의 공간에서 $\mathbb E\lbrack XY\rbrack$ 는 내적이므로, Wiener 필터의 출력은 $d\lbrack n\rbrack$ 를 $x\lbrack n\rbrack,\dots,x\lbrack n-M\rbrack$ 이 펼치는 부분공간에 정사영한 것이다. 이 사실을 쓰면 최소 오차는
+여기서 $0\le k\le M$ 이다. 이것을 **직교 원리(orthogonality principle)** 라 한다. 평균이 $0$ 인 확률변수의 공간에서 $\mathbb E\lbrack XY\rbrack$ 는 내적이므로, Wiener 필터의 출력은 $d\lbrack n\rbrack$ 를 $x\lbrack n\rbrack,\dots,x\lbrack n-M\rbrack$ 이 펼치는 부분공간에 정사영한 것이다. 이 사실을 쓰면 최소 오차는 다음 값이다.
 
 $$
 J_{\min}=\mathbb E\lbrack e\lbrack n\rbrack d\lbrack n\rbrack\rbrack=r_d\lbrack 0\rbrack-p^\top h
 $$
 
-이다. 직관 절의 $\frac7{15}$ 가 이 식으로 나왔다.
+직관 절의 $7/15$ 가 이 식으로 나왔다.
 
 ## 계산량
 
@@ -94,13 +94,13 @@ $$
 
 ## 주파수 영역의 해
 
-과거와 미래의 모든 관측 $x\lbrack n-k\rbrack$ $(k\in\mathbb Z)$ 을 쓰는 무한 길이 필터에서는 직교 원리가 모든 $k$ 에 대해
+과거와 미래의 모든 관측 $x\lbrack n-k\rbrack$ $(k\in\mathbb Z)$ 을 쓰는 무한 길이 필터에서는 직교 원리가 모든 $k$ 에 대해 다음 등식이 된다.
 
 $$
-\sum_{j\in\mathbb Z}h_j\thinspace r_x\lbrack k-j\rbrack=r_{dx}\lbrack k\rbrack
+\sum h_j\thinspace r_x\lbrack k-j\rbrack=r_{dx}\lbrack k\rbrack
 $$
 
-가 된다. 좌변은 [합성곱](convolution.md)이므로 이산시간 [Fourier 변환](fourier-transform.md)을 취하면 곱이 된다. $S_x(\omega)=\sum_kr_x\lbrack k\rbrack e^{-i\omega k}$ 를 $x$ 의 **전력 스펙트럼 밀도(power spectral density)**, 같은 꼴의 $S_{dx}$ 를 상호 전력 스펙트럼 밀도라 하면 해는 다음과 같다.
+합은 모든 정수 $j$ 에 걸친다. 좌변은 [합성곱](convolution.md)이므로 이산시간 [Fourier 변환](fourier-transform.md)을 취하면 곱이 된다. $r_x\lbrack k\rbrack e^{-i\omega k}$ 들을 모든 $k$ 에 대해 더한 $S_x(\omega)$ 를 $x$ 의 **전력 스펙트럼 밀도(power spectral density)**, 같은 꼴의 $S_{dx}$ 를 상호 전력 스펙트럼 밀도라 하면 해는 다음 함수다.
 
 $$
 H(e^{i\omega})=\frac{S_{dx}(\omega)}{S_x(\omega)}
@@ -112,7 +112,7 @@ $x=s+v$ 이고 $s$ 와 $v$ 가 무상관이며 $d=s$ 이면 $S_{dx}=S_s$, $S_x=S
 
 - 잡음 제거. 녹음과 영상에서 잡음의 전력 스펙트럼 밀도를 추정해 주파수마다 $S_s/(S_s+S_v)$ 를 곱한다.
 - 선형 예측. $d\lbrack n\rbrack=x\lbrack n+1\rbrack$ 로 두면 $p$ 의 성분이 $r_x\lbrack k+1\rbrack$ 이 되고, Wiener–Hopf 방정식의 해가 다음 값을 과거 값의 가중합으로 예측하는 계수다. 음성 부호화가 이 계수를 프레임마다 보낸다.
-- 영상 복원. 흐림 필터 $G$ 를 거친 뒤 잡음이 붙은 영상에서는 $H=\overline{G}S_s/(\lvert G\rvert^2S_s+S_v)$ 가 같은 방법으로 나온다. $S_v=0$ 이면 $H=1/G$ 이고, 잡음이 있으면 $G$ 가 작은 주파수를 크게 키우지 않는다.
+- 영상 복원. 흐림 필터 $G$ 를 거친 뒤 잡음이 더해진 영상에서는 $H=\overline{G}S_s/(\lvert G\rvert^2S_s+S_v)$ 가 같은 방법으로 나온다. $S_v=0$ 이면 $H=1/G$ 이고, 잡음이 있으면 $G$ 가 작은 주파수를 크게 키우지 않는다.
 - 적응 필터. 자기상관을 모를 때 Wiener–Hopf 방정식을 풀지 않고 $J$ 의 기울기 $2(Rh-p)$ 를 관측 하나로 추정해 계수를 조금씩 고치는 방법이 [LMS 알고리즘](lms-algorithm.md)(least mean squares)이다. 계수는 Wiener 필터의 해 근처로 수렴한다.
 - [Kalman 필터](kalman-filter.md)는 상태공간 모형에서 같은 평균제곱오차를 시점마다 재귀로 최소화한다. 모형이 시불변이고 정상 상태에 이르면 과거 관측만 쓰는 Wiener 필터와 같은 필터가 된다.
 

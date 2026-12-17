@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 248 / 279. 다음 문서는 249번 multirate-signal-processing.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 258 / 279. 다음 문서는 259번 arfima-models.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -256,6 +256,16 @@
 | butterworth-filter | 인라인 분수, 디스플레이 곱 범위, qquad, 이스케이프 밑줄, dfrac, 와의 |
 | goertzel-algorithm | 인라인 합, 이스케이프 밑줄 |
 | matched-filter | 자리, 이스케이프 밑줄, 긴 인라인 식, qquad, 증명의 요지, 인라인 합, 인라인 분수 |
+| multirate-signal-processing | 되었다, 인라인 분수, 경우 나눔, 디스플레이 합 범위, qquad, 인라인 합, tfrac |
+| half-band-filter | 자리, 인라인 분수, 디스플레이 도입, 디스플레이 합 범위, 조건 문장화 |
+| parks-mcclellan-algorithm | 와의, 닿다, 자리, 인라인 분수, 디스플레이 합 범위, 증명의 요지 |
+| wavelet-transform | 자리, 인라인 분수, 인라인 bigcup, 이스케이프 밑줄, 디스플레이 합 범위 |
+| lifting-scheme | 자리, 인라인 분수, 이스케이프 밑줄, 디스플레이 합과 곱 범위, 인라인 합, 증명의 요지 |
+| biorthogonal-wavelets | 과의, 자리, 인라인과 표 분수, 디스플레이 합 범위, tfrac, 붙다 |
+| wiener-filter | 인라인 분수, 디스플레이 도입, 디스플레이 합 범위, 붙다 |
+| levinson-durbin-algorithm | 이스케이프 밑줄, 괄호 뒤 밑줄 표기, 인라인 분수, 디스플레이 합 범위, 인라인 합 |
+| autoregressive-models | 이스케이프 밑줄, qquad, 디스플레이 합 범위, 인라인 합, 다음과 같다, 각주 위치 |
+| arma-models | 이스케이프 밑줄, qquad, 디스플레이 합 범위, 인라인 합, 다음과 같이, 각주 위치 |
 
 ## 남긴 문제
 

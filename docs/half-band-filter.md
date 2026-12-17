@@ -6,38 +6,44 @@
 
 # 직관
 
-수열 $x_0,x_1,x_2,\dots$ 의 표본 사이에 $0$ 을 하나씩 끼워 $x_0,0,x_1,0,x_2,\dots$ 를 만든다. [다중률 신호처리](multirate-signal-processing.md)의 업샘플링 $\uparrow 2$ 다. 이 수열에 대칭 필터 $h$ 를 걸어 $0$ 자리를 채운다. 원래 표본 자리의 출력이 $x_k$ 그대로이려면, 그 자리에서 $h$ 가 만나는 것은 가운데 계수와 짝수 칸 떨어진 계수뿐이므로 가운데 계수가 $1$ 이고 짝수 칸 떨어진 계수가 모두 $0$ 이어야 한다.
+수열 $x_0,x_1,x_2,\dots$ 의 표본 사이에 $0$ 을 하나씩 끼워 $x_0,0,x_1,0,x_2,\dots$ 를 만든다. [다중률 신호처리](multirate-signal-processing.md)의 업샘플링 $\uparrow 2$ 다. 이 수열에 대칭 필터 $h$ 를 걸어 $0$ 이 놓인 위치를 채운다. 원래 표본 위치의 출력이 $x_k$ 그대로이려면, 그 위치에서 $h$ 가 만나는 것은 가운데 계수와 짝수 칸 떨어진 계수뿐이므로 가운데 계수가 $1$ 이고 짝수 칸 떨어진 계수가 모두 $0$ 이어야 한다.
 
-사이의 값을 두 이웃의 평균 $\frac12(x_k+x_{k+1})$ 로 채우면 필터는 $(\frac12,1,\frac12)$ 다. 이웃 네 개를 지나는 3 차 다항식의 가운데 값으로 채우면 가중치가 $(-\frac1{16},\frac9{16},\frac9{16},-\frac1{16})$ 이고 필터는
+사이의 값을 두 이웃의 평균 $(x_k+x_{k+1})/2$ 로 채우면 필터는 $(1/2,1,1/2)$ 다. 이웃 네 개를 지나는 3 차 다항식의 가운데 값으로 채우면 가중치가 $(-1/16,9/16,9/16,-1/16)$ 이고 필터는 다음 수열이다.
 
 $$
-\Bigl(-\tfrac1{16},\ 0,\ \tfrac9{16},\ 1,\ \tfrac9{16},\ 0,\ -\tfrac1{16}\Bigr)
+\Bigl(-\frac1{16},\thinspace 0,\thinspace \frac9{16},\thinspace 1,\thinspace \frac9{16},\thinspace 0,\thinspace -\frac1{16}\Bigr)
 $$
 
-다. 두 필터 모두 가운데를 빼고 짝수 칸 떨어진 계수가 $0$ 이다.
+두 필터 모두 가운데를 빼고 짝수 칸 떨어진 계수가 $0$ 이다.
 
-이 필터들을 $2$ 로 나누면 가운데 계수가 $\frac12$ 가 되고, 주파수 응답은 계수 3 개짜리가 $\frac12+\frac12\cos\omega$, 계수 7 개짜리가 $\frac12+\frac9{16}\cos\omega-\frac1{16}\cos3\omega$ 다. 아래 그림의 왼쪽은 계수 7 개짜리를 $2$ 로 나눈 계수이고, 오른쪽은 두 응답이다. 두 곡선 모두 $\omega=0$ 에서 $1$, $\pi$ 에서 $0$ 이고 검은 점 $(\pi/2,\frac12)$ 을 지나며 그 점에 대해 점대칭이다.
+이 필터들을 $2$ 로 나누면 가운데 계수가 $1/2$ 이 되고, 주파수 응답은 계수 3 개짜리가 $1/2+(1/2)\cos\omega$, 계수 7 개짜리가 $1/2+(9/16)\cos\omega-(1/16)\cos3\omega$ 다. 아래 그림의 왼쪽은 계수 7 개짜리를 $2$ 로 나눈 계수이고, 오른쪽은 두 응답이다. 두 곡선 모두 $\omega=0$ 에서 $1$, $\pi$ 에서 $0$ 이고 검은 점 $(\pi/2,1/2)$ 을 지나며 그 점에 대해 점대칭이다.
 
 ![왼쪽은 n=-3 부터 3 에서 -1/32, 0, 9/32, 1/2, 9/32, 0, -1/32 높이의 막대, 오른쪽은 0 에서 1 로 시작해 π/2 에서 1/2 를 지나 π 에서 0 이 되는 두 곡선](figures/half-band-filter-taps.svg)
 
 # 정의
 
-가운데를 $n=0$ 으로 두고 계수를 $h\lbrack n\rbrack=h\lbrack -n\rbrack$ 로 적는 실수 대칭 FIR 필터가
+가운데를 $n=0$ 으로 두고 계수를 $h\lbrack n\rbrack=h\lbrack -n\rbrack$ 로 적는 실수 대칭 FIR 필터가 다음 두 조건을 만족하면 **반대역 필터** 라 한다.
 
 $$
-h\lbrack 0\rbrack=\frac12,\qquad h\lbrack 2k\rbrack=0\quad(k\ne 0)
+\begin{gathered}
+h\lbrack 0\rbrack=\frac12\cr
+h\lbrack 2k\rbrack=0
+\end{gathered}
 $$
 
-을 만족하면 **반대역 필터** 라 한다. 가운데를 기준으로 쓴 주파수 응답은 다음과 같다.
+둘째 조건은 $k\ne 0$ 인 모든 정수 $k$ 에 대한 것이다. 가운데를 기준으로 쓴 주파수 응답은 다음 함수다.
 
 $$
-H(\omega)=\sum_nh\lbrack n\rbrack e^{-i\omega n}=\frac12+2\sum_{k\ge 1}h\lbrack 2k-1\rbrack\cos\bigl((2k-1)\omega\bigr)
+H(\omega)=\sum h\lbrack n\rbrack e^{-i\omega n}=\frac12+2\sum h\lbrack 2k-1\rbrack\cos\bigl((2k-1)\omega\bigr)
 $$
 
-직관 절의 두 필터를 $2$ 로 나눈 다음 두 계수열이 반대역 필터다.
+첫 합은 모든 정수 $n$ 에, 둘째 합은 $k\ge 1$ 에 걸친다. 직관 절의 두 필터를 $2$ 로 나눈 다음 두 계수열이 반대역 필터다.
 
 $$
-\bigl(\tfrac14,\tfrac12,\tfrac14\bigr),\qquad \bigl(-\tfrac1{32},0,\tfrac9{32},\tfrac12,\tfrac9{32},0,-\tfrac1{32}\bigr)
+\begin{gathered}
+\Bigl(\frac14,\thinspace\frac12,\thinspace\frac14\Bigr)\cr
+\Bigl(-\frac1{32},\thinspace 0,\thinspace\frac9{32},\thinspace\frac12,\thinspace\frac9{32},\thinspace 0,\thinspace -\frac1{32}\Bigr)
+\end{gathered}
 $$
 
 길이는 $4K-1$ 꼴이고, 계수 7 개짜리는 $K=2$ 다.
@@ -46,39 +52,39 @@ $$
 
 ## 상보성
 
-$h$ 가 반대역 필터인 것은
+$h$ 가 반대역 필터인 것은 다음 등식과 동치다.
 
 $$
-H(\omega)+H(\pi-\omega)=1\qquad(0\le\omega\le\pi)
+H(\omega)+H(\pi-\omega)=1
 $$
 
-과 동치다. 다음 식에서 알 수 있다.
+여기서 $0\le\omega\le\pi$ 이다. 동치인 까닭은 다음 등식에서 알 수 있다.
 
 $$
-H(\omega)+H(\omega+\pi)=\sum_nh\lbrack n\rbrack\bigl(1+(-1)^n\bigr)e^{-i\omega n}=2\sum_kh\lbrack 2k\rbrack e^{-2i\omega k}
+H(\omega)+H(\omega+\pi)=\sum h\lbrack n\rbrack\bigl(1+(-1)^n\bigr)e^{-i\omega n}=2\sum h\lbrack 2k\rbrack e^{-2i\omega k}
 $$
 
-이것이 상수 $1$ 인 것은 $h\lbrack 0\rbrack=\frac12$ 이고 나머지 짝수 계수가 $0$ 인 것과 같다.
+두 합은 각각 모든 정수 $n$ 과 $k$ 에 걸친다. 이것이 상수 $1$ 인 것은 $h\lbrack 0\rbrack=1/2$ 이고 나머지 짝수 계수가 $0$ 인 것과 같다.
 
-$H$ 가 짝함수이고 주기가 $2\pi$ 이므로 $H(\omega+\pi)=H(\pi-\omega)$ 다. 그래서 $H(\pi/2)=\frac12$ 이고, 통과대역 $\lbrack 0,\omega_p\rbrack$ 와 저지대역 $\lbrack\pi-\omega_p,\pi\rbrack$ 의 경계가 $\pi/2$ 에 대해 대칭이며 두 띠의 오차의 최댓값이 같다.
+$H$ 가 짝함수이고 주기가 $2\pi$ 이므로 $H(\omega+\pi)=H(\pi-\omega)$ 다. 그래서 $H(\pi/2)=1/2$ 이고, 통과대역 $\lbrack 0,\omega_p\rbrack$ 와 저지대역 $\lbrack\pi-\omega_p,\pi\rbrack$ 의 경계가 $\pi/2$ 에 대해 대칭이며 두 띠의 오차의 최댓값이 같다.
 
 ## 계산량
 
-길이 $4K-1$ 의 반대역 필터는 $0$ 이 아닌 계수가 가운데 하나와 홀수 칸의 $2K$ 개다. 대칭이라 홀수 칸의 서로 다른 값은 $K$ 개다. 출력 하나에 드는 곱셈은 같은 길이의 일반 대칭 필터의 절반쯤이다. 계수 7 개짜리는 $\frac12$ 과 $\frac9{32}$, $-\frac1{32}$ 세 번이다.
+길이 $4K-1$ 의 반대역 필터는 $0$ 이 아닌 계수가 가운데 하나와 홀수 칸의 $2K$ 개다. 대칭이라 홀수 칸의 서로 다른 값은 $K$ 개다. 출력 하나에 드는 곱셈은 같은 길이의 일반 대칭 필터의 절반쯤이다. 계수 7 개짜리는 $1/2$ 과 $9/32$, $-1/32$ 세 번이다.
 
 ## 다위상 성분
 
-$D=2$ 의 다위상 분해 $H(z)=E_0(z^2)+z^{-1}E_1(z^2)$ 에서 짝수 계수로 된 $E_0$ 은 $\frac12$ 에 지연을 곱한 것뿐이다. 2 배 데시메이션의 다위상 구현에서 한 갈래는 곱셈 한 번이고, 나머지 계산은 $E_1$ 한 갈래에 몰린다. 2 배 보간에서는 원래 표본이 그대로 지나가고 사이의 값만 $E_1$ 로 계산한다. 직관 절의 구성과 같다.
+$D=2$ 의 다위상 분해 $H(z)=E_0(z^2)+z^{-1}E_1(z^2)$ 에서 짝수 계수로 된 $E_0$ 은 $1/2$ 에 지연을 곱한 것뿐이다. 2 배 데시메이션의 다위상 구현에서 한 갈래는 곱셈 한 번이고, 나머지 계산은 $E_1$ 한 갈래에 몰린다. 2 배 보간에서는 원래 표본이 그대로 지나가고 사이의 값만 $E_1$ 로 계산한다. 직관 절의 구성과 같다.
 
 ## 최대로 평탄한 반대역 필터
 
-$\omega=\pi$ 에서 $H$ 가 $2K$ 겹 영점을 갖는 길이 $4K-1$ 의 반대역 필터는 하나뿐이고, 그 홀수 계수는 이웃 $2K$ 개를 지나는 $2K-1$ 차 [다항식 보간](polynomial-interpolation.md)의 가운데 가중치의 절반이다[^1]. 상보성 때문에 $\omega=0$ 에서도 $H-1$ 이 $2K$ 겹 영점을 갖는다. 계수 7 개짜리는 $K=2$ 이고
+$\omega=\pi$ 에서 $H$ 가 $2K$ 겹 영점을 갖는 길이 $4K-1$ 의 반대역 필터는 하나뿐이고, 그 홀수 계수는 이웃 $2K$ 개를 지나는 $2K-1$ 차 [다항식 보간](polynomial-interpolation.md)의 가운데 가중치의 절반이다[^1]. 상보성 때문에 $\omega=0$ 에서도 $H-1$ 이 $2K$ 겹 영점을 갖는다. 계수 7 개짜리는 $K=2$ 이고 응답이 다음 곱으로 인수분해된다.
 
 $$
 H(\omega)=\cos^4\frac\omega2\Bigl(1+2\sin^2\frac\omega2\Bigr)
 $$
 
-로 인수분해된다. 이 인수분해에서 $H(\omega)=\lvert M(\omega)\rvert^2$ 을 만족하는 길이 4 의 $M$ 을 고르면 Daubechies 웨이블릿(Daubechies wavelet)의 필터 $\frac1{4\sqrt2}(1+\sqrt3,\ 3+\sqrt3,\ 3-\sqrt3,\ 1-\sqrt3)$ 이 나온다. 이 필터의 자기상관을 $2$ 로 나누면 계수 7 개짜리 반대역 필터와 같다.
+이 인수분해에서 $H(\omega)=\lvert M(\omega)\rvert^2$ 을 만족하는 길이 4 의 $M$ 을 고르면, $(1+\sqrt3,3+\sqrt3,3-\sqrt3,1-\sqrt3)$ 을 $4\sqrt2$ 로 나눈 Daubechies 웨이블릿(Daubechies wavelet)의 필터가 나온다. 이 필터의 자기상관을 $2$ 로 나누면 계수 7 개짜리 반대역 필터와 같다.
 
 ## 등리플 설계
 
