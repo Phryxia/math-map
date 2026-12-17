@@ -1,6 +1,6 @@
 # 진행 06-statistics-info-signal-measure
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 268 / 279. 다음 문서는 269번 spectral-estimation.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 278 / 279. 다음 문서는 279번 vitali-set.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -276,6 +276,16 @@
 | kpss-test | qquad, 다음과 같다, 다음이, 디스플레이 합 범위, 인라인 합, 자리 |
 | lattice-filter | 이스케이프 밑줄, 괄호 뒤 밑줄 표기, tfrac, 인라인 분수, qquad, 와의, 디스플레이 합 범위, 인라인 합 |
 | lms-algorithm | 자리, 인라인 분수, 긴 인라인 식, qquad, 디스플레이 도입, 다음과 같다 |
+| spectral-estimation | 디스플레이 합 범위, qquad, 인라인 분수, 인라인 합, 디스플레이 도입 |
+| short-time-fourier-transform | 이스케이프 밑줄, 디스플레이 합 범위, qquad, tfrac, 인라인 분수, 인라인 합, 증명의 요지, 다음이, 다음과 같다 |
+| modified-discrete-cosine-transform | 자리, qquad, tfrac, 인라인 분수, 증명의 요지, 다음과 같다, 이스케이프 밑줄 |
+| stochastic-volatility | aligned, 다음이, 과의, 각주 위치, 기댓값 기호 |
+| vector-autoregression | 이스케이프 밑줄, 각주 위치, 인라인 합, 디스플레이 도입 |
+| cointegration | 이스케이프 밑줄, qquad, 다음과 같다, 다음이, 되었다, 과의, 각주 위치, 인용 부호 뒤 식, 디스플레이 합 범위 |
+| johansen-test | qquad, 와의, 다음과 같다, aligned, 인라인 합, 디스플레이 합 범위 |
+| whittle-estimator | 이스케이프 밑줄, 다음을, 과의, 각주 위치, 인라인 분수, 인라인 합, 디스플레이 합 범위 |
+| local-whittle-estimator | 이스케이프 밑줄, 다음과 같다, 다음이, 붙이면, 인라인 분수, 각주 위치, 디스플레이 합 범위 |
+| zero-inflated-models | tfrac, qquad, quad, 다음과 같이, 다음과 같다, 인라인 합 |
 
 ## 남긴 문제
 

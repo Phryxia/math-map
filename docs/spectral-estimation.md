@@ -11,10 +11,10 @@
 이산 Fourier 변환 $X\lbrack k\rbrack$ 를 계산해 $\lvert X\lbrack k\rbrack\rvert^2/N$ 을 본다. 기댓값은 다음 식에서 $1$ 이다.
 
 $$
-\mathbb E\lvert X\lbrack k\rbrack\rvert^2=\sum_t\sum_s\mathbb E\lbrack x\lbrack t\rbrack x\lbrack s\rbrack\rbrack\thinspace e^{-2\pi ik(t-s)/N}=N
+\mathbb E\lvert X\lbrack k\rbrack\rvert^2=\sum\sum\mathbb E\lbrack x\lbrack t\rbrack x\lbrack s\rbrack\rbrack\thinspace e^{-2\pi ik(t-s)/N}=N
 $$
 
-그러나 $0\lt k\lt N/2$ 에서 $X\lbrack k\rbrack/\sqrt N$ 의 실수부와 허수부는 분산 $\frac12$ 인 독립 정규변수이고, $\lvert X\lbrack k\rbrack\rvert^2/N$ 은 평균 $1$ 인 [지수분포](exponential-distribution.md)를 따른다.
+두 합은 $t$ 와 $s$ 가 각각 $0$ 부터 $N-1$ 까지 걸친다. 그러나 $0\lt k\lt N/2$ 에서 $X\lbrack k\rbrack/\sqrt N$ 의 실수부와 허수부는 분산 $1/2$ 인 독립 정규변수이고, $\lvert X\lbrack k\rbrack\rvert^2/N$ 은 평균 $1$ 인 [지수분포](exponential-distribution.md)를 따른다.
 
 표준편차도 $1$ 이고 $N$ 을 늘려도 줄지 않는다. $N$ 을 늘리면 계산되는 주파수의 수만 늘어난다.
 
@@ -28,23 +28,26 @@ $N=1024$ 개를 길이 $128$ 인 구간 $8$ 개로 나눈다. 구간마다 $\lve
 
 ## 주기도
 
-광의 정상 과정에서 얻은 측정값 $x\lbrack 0\rbrack,\dots,x\lbrack N-1\rbrack$ 에 대해
+광의 정상 과정에서 얻은 측정값 $x\lbrack 0\rbrack,\dots,x\lbrack N-1\rbrack$ 에 대해 다음 함수를 **주기도(periodogram)** 라 한다.
 
 $$
-I_N(\omega)=\frac1N\Bigl\lvert\sum_{t=0}^{N-1}x\lbrack t\rbrack\thinspace e^{-i\omega t}\Bigr\rvert^2
+I_N(\omega)=\frac1N\Bigl\lvert\sum x\lbrack t\rbrack\thinspace e^{-i\omega t}\Bigr\rvert^2
 $$
 
-를 **주기도(periodogram)** 라 한다. 주파수 $\omega_k=2\pi k/N$ 에서는 $I_N(\omega_k)=\lvert X\lbrack k\rbrack\rvert^2/N$ 이고, [고속 Fourier 변환](fft.md)으로 $N$ 개 주파수의 값을 $O(N\log N)$ 번의 연산으로 얻는다. 직관 절의 $\lvert X\lbrack k\rbrack\rvert^2/N$ 이 주기도다.
+합은 $t=0$ 부터 $N-1$ 까지 걸친다. 주파수 $\omega_k=2\pi k/N$ 에서는 $I_N(\omega_k)=\lvert X\lbrack k\rbrack\rvert^2/N$ 이고, [고속 Fourier 변환](fft.md)으로 $N$ 개 주파수의 값을 $O(N\log N)$ 번의 연산으로 얻는다. 직관 절의 $\lvert X\lbrack k\rbrack\rvert^2/N$ 이 주기도다.
 
 ## 창을 곱한 주기도
 
-[창함수](window-functions.md)(window function) $w\lbrack 0\rbrack,\dots,w\lbrack L-1\rbrack$ 를 곱한 주기도는
+[창함수](window-functions.md)(window function) $w\lbrack 0\rbrack,\dots,w\lbrack L-1\rbrack$ 를 곱한 주기도는 다음 함수다.
 
 $$
-\hat S(\omega)=\frac{1}{LU}\Bigl\lvert\sum_{t=0}^{L-1}w\lbrack t\rbrack\thinspace x\lbrack t\rbrack\thinspace e^{-i\omega t}\Bigr\rvert^2,\qquad U=\frac1L\sum_{t=0}^{L-1}w\lbrack t\rbrack^2
+\begin{gathered}
+\hat S(\omega)=\frac{1}{LU}\Bigl\lvert\sum w\lbrack t\rbrack\thinspace x\lbrack t\rbrack\thinspace e^{-i\omega t}\Bigr\rvert^2\cr
+U=\frac1L\sum w\lbrack t\rbrack^2
+\end{gathered}
 $$
 
-이다. $U$ 로 나누어 무상관 입력에서 기댓값이 $r_x\lbrack 0\rbrack$ 가 되게 한다. 모든 $w\lbrack t\rbrack=1$ 이면 주기도와 같다. Hann 창(Hann window) $w\lbrack t\rbrack=\frac12-\frac12\cos(2\pi t/(L-1))$ 은 양 끝에서 $0$ 이 된다.
+두 합은 $t=0$ 부터 $L-1$ 까지 걸친다. $U$ 로 나누어 무상관 입력에서 기댓값이 $r_x\lbrack 0\rbrack$ 가 되게 한다. 모든 $w\lbrack t\rbrack=1$ 이면 주기도와 같다. Hann 창(Hann window) $w\lbrack t\rbrack=(1-\cos(2\pi t/(L-1)))/2$ 은 양 끝에서 $0$ 이 된다.
 
 ## Bartlett 방법과 Welch 방법
 
@@ -54,29 +57,29 @@ $$
 
 ## 주기도의 기댓값
 
-$\mathbb E\thinspace I_N(\omega)$ 는 $S_x$ 와 [Fejér 핵](fejer-kernel.md) $F_{N-1}$ 의 [합성곱](convolution.md)이다.
+$\mathbb E\thinspace I_N(\omega)$ 는 $S_x$ 와 [Fejér 핵](fejer-kernel.md) $F_{N-1}$ 의 [합성곱](convolution.md)이다. 곧 다음 등식이 성립한다.
 
 $$
-\mathbb E\thinspace I_N(\omega)=\sum_{\lvert k\rvert\lt N}\Bigl(1-\frac{\lvert k\rvert}{N}\Bigr)r_x\lbrack k\rbrack\thinspace e^{-i\omega k}=\frac1{2\pi}\int_{-\pi}^{\pi}S_x(\omega-\theta)\thinspace F_{N-1}(\theta)\thinspace d\theta
+\mathbb E\thinspace I_N(\omega)=\sum\Bigl(1-\frac{\lvert k\rvert}{N}\Bigr)r_x\lbrack k\rbrack\thinspace e^{-i\omega k}=\frac1{2\pi}\int_{-\pi}^{\pi}S_x(\omega-\theta)\thinspace F_{N-1}(\theta)\thinspace d\theta
 $$
 
-이중합 $\sum_t\sum_s r_x\lbrack t-s\rbrack e^{-i\omega(t-s)}$ 에서 $t-s=k$ 인 쌍이 $N-\lvert k\rvert$ 개이므로 첫 등식이 나온다. $\sum_k\lvert r_x\lbrack k\rbrack\rvert\lt\infty$ 이면 $N\to\infty$ 에서 $\mathbb E\thinspace I_N(\omega)\to S_x(\omega)$ 이다. 주기도는 점근적으로 불편이다.
+합은 $\lvert k\rvert\lt N$ 인 정수 $k$ 에 걸친다. 주기도의 기댓값은 $r_x\lbrack t-s\rbrack e^{-i\omega(t-s)}$ 를 모든 $t$, $s$ 쌍에 대해 더한 값을 $N$ 으로 나눈 것이다. 그 이중합에서 $t-s=k$ 인 쌍이 $N-\lvert k\rvert$ 개이므로 첫 등식이 나온다. $\lvert r_x\lbrack k\rbrack\rvert$ 들의 합이 유한하면 $N\to\infty$ 에서 $\mathbb E\thinspace I_N(\omega)\to S_x(\omega)$ 이다. 주기도는 점근적으로 불편이다.
 
 ## 누설
 
 $F_{N-1}$ 의 중앙 봉우리는 폭이 $4\pi/N$ 이고 그 밖에 작은 봉우리가 이어진다. 그래서 한 주파수의 강한 성분이 주기도에서는 이웃 주파수로 번진다. 이 현상을 **누설(leakage)** 이라 한다.
 
-창을 곱하면 핵이 $\lvert\sum_tw\lbrack t\rbrack e^{-i\theta t}\rvert^2$ 으로 바뀐다. Hann 창은 가장 큰 곁봉우리를 직사각형 창의 약 $-13$ dB 에서 약 $-31$ dB 로 낮추고, 중앙 봉우리의 폭을 두 배로 넓힌다.
+창을 곱하면 핵이 $w\lbrack t\rbrack e^{-i\theta t}$ 들의 합의 절댓값 제곱으로 바뀐다. Hann 창은 가장 큰 곁봉우리를 직사각형 창의 약 $-13$ dB 에서 약 $-31$ dB 로 낮추고, 중앙 봉우리의 폭을 두 배로 넓힌다.
 
 ## 비일치성
 
-$S_x$ 가 연속이고 측정값이 정규 과정이면 $0\lt\omega\lt\pi$ 에서
+$S_x$ 가 연속이고 측정값이 정규 과정이면 $0\lt\omega\lt\pi$ 에서 $N\to\infty$ 일 때 다음 수렴이 성립한다.
 
 $$
-\mathrm{Var}\thinspace I_N(\omega)\to S_x(\omega)^2\qquad(N\to\infty)
+\mathrm{Var}\thinspace I_N(\omega)\to S_x(\omega)^2
 $$
 
-이다. 분산이 $0$ 으로 가지 않으므로 주기도는 일치 추정량(consistent estimator)이 아니다. 직관 절에서 표준편차가 $N$ 과 무관하게 $1$ 이었던 것이 이 사실의 $S_x=1$ 인 경우다.
+분산이 $0$ 으로 가지 않으므로 주기도는 일치 추정량(consistent estimator)이 아니다. 직관 절에서 표준편차가 $N$ 과 무관하게 $1$ 이었던 것이 이 사실의 $S_x=1$ 인 경우다.
 
 ## 분산과 분해능
 
