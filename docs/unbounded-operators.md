@@ -24,7 +24,7 @@
 
 ## 수반
 
-$\mathcal D(T)\subset H$ 가 조밀하고 $T:\mathcal D(T)\to H$ 가 선형이라 하자. **수반작용소(adjoint operator)** $T^\ast$ 의 정의역은 다음이다.
+$\mathcal D(T)\subset H$ 가 조밀하고 $T:\mathcal D(T)\to H$ 가 선형이라 하자. **수반작용소(adjoint operator)** $T^\ast$ 의 정의역은 다음 집합이다.
 
 $$
 \mathcal D(T^\ast)=\big\lbrace g\in H:\ \exists h\in H,\ \langle Tf,g\rangle=\langle f,h\rangle\ \ \forall f\in\mathcal D(T)\big\rbrace
@@ -38,11 +38,7 @@ $T_0$ 에서 $g\in\mathcal D_{\max}$ 이면 [부분적분](integration-by-parts.
 
 $\mathcal D(S)\subseteq\mathcal D(T)$ 이고 $\mathcal D(S)$ 에서 $T=S$ 이면 $T$ 를 $S$ 의 **확장(extension)** 이라 하고 $S\subseteq T$ 로 쓴다. $T_0\subseteq T_\theta\subseteq T_{\max}$ 다.
 
-정의역 안의 모든 $f,g$ 에서 $\langle Tf,g\rangle=\langle f,Tg\rangle$ 이면 $T$ 가 **대칭(symmetric)** 이라 하고, $T=T^\ast$ 이면 정의역까지 같다는 뜻에서 **자기수반(self-adjoint)** 이라 한다.
-
-$$
-T\ \text{대칭}\iff T\subseteq T^\ast,\qquad T\ \text{자기수반}\iff T=T^\ast
-$$
+정의역 안의 모든 $f,g$ 에서 $\langle Tf,g\rangle=\langle f,Tg\rangle$ 이면 $T$ 가 **대칭(symmetric)** 이라 하고, $T=T^\ast$ 이면 정의역까지 같다는 뜻에서 **자기수반(self-adjoint)** 이라 한다. 수반으로 쓰면 대칭은 $T\subseteq T^\ast$ 와 같고, 자기수반은 $T=T^\ast$ 와 같다.
 
 $T_0$ 은 대칭이지만 위 계산에서 $T_0^\ast\supseteq T_{\max}\ne T_0$ 이므로 자기수반이 아니다. $T_\theta$ 는 자기수반이다. $T_{\max}$ 는 $f=x$, $g=1$ 에서 $\langle T_{\max}f,g\rangle=\int_0^1(-i)\thinspace dx=-i$ 이고 $\langle f,T_{\max}g\rangle=0$ 이므로 대칭이 아니다.
 
@@ -58,10 +54,13 @@ $f_n\to f$, $f_n'\to h$ 가 $L^2$ 에서 성립하면 $f$ 의 미분이 $h$ 이�
 
 ## 결손지수
 
-대칭 작용소 $T$ 에 대해 다음을 **결손공간(deficiency subspace)**, 그 차원을 **결손지수(deficiency index)** 라 한다.
+대칭 작용소 $T$ 에 대해 다음 두 식의 $K_\pm$ 를 **결손공간(deficiency subspace)**, 그 차원 $n_\pm$ 를 **결손지수(deficiency index)** 라 한다.
 
 $$
-K_\pm=\ker(T^\ast\mp i),\qquad n_\pm=\dim K_\pm
+\begin{gathered}
+K_\pm=\ker(T^\ast\mp i)\cr
+n_\pm=\dim K_\pm
+\end{gathered}
 $$
 
 $T_0$ 에서 $T_0^\ast f=\pm if$ 는 $-if'=\pm if$, 곧 $f=e^{\mp x}$ 이고 둘 다 $L^2[0,1]$ 에 있으므로 $n_+=n_-=1$ 이다.
@@ -98,38 +97,40 @@ $T_0$ 은 $n_+=n_-=1$ 이므로 자기수반 확장이 원 하나만큼 있다. 
 
 ## 스펙트럼 정리
 
-[스펙트럼 정리](spectral-theorem.md)는 비유계인 자기수반 작용소에도 성립한다. 자기수반 작용소 $T$ 에 대해 사영값 측도(projection-valued measure) $E$ 가 유일하게 존재해 다음이 성립한다.
+[스펙트럼 정리](spectral-theorem.md)는 비유계인 자기수반 작용소에도 성립한다. 자기수반 작용소 $T$ 에 대해 사영값 측도(projection-valued measure) $E$ 가 유일하게 존재해 다음 두 식이 성립한다.
 
 $$
-T=\int_{\mathbb R}\lambda\thinspace dE(\lambda),\qquad
+\begin{gathered}
+T=\int_{\mathbb R}\lambda\thinspace dE(\lambda)\cr
 \mathcal D(T)=\Big\lbrace f:\int\lambda^2\thinspace d\langle E(\lambda)f,f\rangle\lt\infty\Big\rbrace
+\end{gathered}
 $$
 
 유계인 경우와 달리 정의역이 스펙트럼 측도로부터 결정된다. 동치인 형태로, 모든 자기수반 작용소는 어떤 측도공간 위에서 실함수를 곱하는 작용소와 유니터리 동치다. $T_\theta$ 는 기저 $e^{i(2\pi n+\theta)x}$ 에서 수열에 $2\pi n+\theta$ 를 곱하는 작용소다.
 
 ## Stone 정리
 
-Stone 정리(Stone's theorem). 자기수반 작용소와 강연속 유니터리 일매개군(strongly continuous one-parameter unitary group)이 일대일로 대응한다.
+Stone 정리(Stone's theorem)에 따르면 자기수반 작용소와 강연속 유니터리 일매개군(strongly continuous one-parameter unitary group)이 일대일로 대응한다.
 
-$T$ 가 자기수반이면 $U(t)=e^{-itT}$ 가 유니터리군이고, 역으로 강연속 유니터리군 $U(t)$ 가 주어지면
+$T$ 가 자기수반이면 $U(t)=e^{-itT}$ 가 유니터리군이다. 역으로 강연속 유니터리군 $U(t)$ 가 주어지면 다음 극한이 존재하는 $f$ 들 위에서 자기수반 작용소 $T$ 가 정의되고 $U(t)=e^{-itT}$ 다.
 
 $$
 Tf=\lim_{t\to0}\frac{i\big(U(t)f-f\big)}{t}
 $$
 
-가 존재하는 $f$ 들 위에서 자기수반 작용소를 정의하며 $U(t)=e^{-itT}$ 다. $T_\theta$ 에 대응하는 $U(t)$ 는 함수를 $t$ 만큼 평행이동하고 $1$ 을 넘은 부분을 $e^{-i\theta}$ 배해 $0$ 쪽으로 붙이는 사상이다.
+$T_\theta$ 에 대응하는 $U(t)$ 는 함수를 $t$ 만큼 평행이동하고 $1$ 을 넘은 부분을 $e^{-i\theta}$ 배해 $0$ 쪽으로 다시 넣는 사상이다.
 
 유니터리군의 생성원은 반드시 자기수반이므로, 시간 발전이 확률을 보존한다는 것과 Hamilton 작용소가 자기수반이라는 것이 같은 진술이다.
 
 ## Kato–Rellich 정리
 
-Kato–Rellich 정리(Kato–Rellich theorem). $T$ 가 자기수반이고 $V$ 가 대칭이며 $T$ 에 대해 상대적으로 유계(relatively bounded), 곧 $\mathcal D(T)\subseteq\mathcal D(V)$ 이고 어떤 $a\lt 1$ 과 $b$ 에 대해
+Kato–Rellich 정리(Kato–Rellich theorem)는 자기수반 작용소에 작은 대칭 작용소를 더한 경우를 다룬다. $\mathcal D(T)\subseteq\mathcal D(V)$ 이고 어떤 $a\lt 1$ 과 $b$ 에 대해 다음 부등식이 성립하면 $V$ 를 $T$ 에 대해 상대적으로 유계(relatively bounded)라 하자.
 
 $$
-\lVert Vf\rVert\le a\lVert Tf\rVert+b\lVert f\rVert
+\Vert Vf\Vert\le a\Vert Tf\Vert+b\Vert f\Vert
 $$
 
-이면 $T+V$ 가 $\mathcal D(T)$ 위에서 자기수반이다.
+이 정리에 따르면 $T$ 가 자기수반이고 $V$ 가 대칭이며 $T$ 에 대해 상대적으로 유계이면 $T+V$ 가 $\mathcal D(T)$ 위에서 자기수반이다.
 
 자유 Hamilton 작용소 $-\Delta$ 는 [Fourier 변환](fourier-transform.md)으로 곱셈 작용소가 되어 자기수반이고, 여기에 위치에너지를 더한 것이 자기수반인지를 위 조건으로 판정한다. Coulomb 위치에너지 $-1/\vert x\vert$ 가 $\mathbb R^3$ 에서 조건을 만족하므로 수소 원자의 Hamilton 작용소가 자기수반이다.
 

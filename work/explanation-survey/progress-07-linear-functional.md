@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 199 / 272. 다음 문서는 200번 staggered-grid.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 209 / 272. 다음 문서는 210번 analytic-semigroups.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -207,6 +207,16 @@
 | exterior-algebra | 한 줄 블록 다수, qquad, 밑줄 이스케이프, }_ 아래첨자, 인라인 합, 붙이면, 붙은 제목, 다음이 셋 |
 | grassmannian | 한 줄 블록 둘, qquad, 밑줄 이스케이프 다수, }_ 아래첨자, 자리 셋, 정리 라벨, 다음과 같다 |
 | chorin-projection-method | qquad 다수, quad, text, 자리 둘, 붙이고, 정리 라벨 둘, 인용 위치 넷, 각주 간격, 직관 절의 모이는 곳과 빠지는 곳이 뒤바뀐 것 바로잡음 |
+| staggered-grid | 밑줄 아래첨자 둘, 수반 등식을 내적으로, 자리 둘, 다음 순서로, 각주 간격 |
+| toeplitz-matrices | qquad, 블록 속 합 한계 둘, 인라인 합, 붙이고, 정리 라벨, 다음이 셋 |
+| totally-nonnegative-matrices | 밑줄 이스케이프 다수, 인라인 합, 인라인 분수, 정리 라벨 둘, 다음이, 다음과 같이, 각주 간격 |
+| tridiagonal-systems | qquad 다섯, 자리 둘, 정리 라벨 둘, 증명의 요지, 블록 뒤 조사 둘, 다음과 같다 둘, 인용 위치 |
+| divide-and-conquer-eigenvalue-algorithm | qquad, 자리 둘, 붙일 둘, 닿는다, 블록 속 합과 곱 한계 둘, 인라인 합 둘, 인용 위치 아홉, 다음이 넷 |
+| mrrr-algorithm | aligned 둘, qquad 둘, 자리 다섯, 에서의, 블록 뒤 조사, 블록 속 합 한계, 증명의 요지, 다음이 다섯, 각주 간격 |
+| triebel-lizorkin-spaces | 밑줄 이스케이프 다수, }_ 아래첨자 넷, 자리 셋, 와의 셋, 로의, 정리 라벨 넷, 증명의 요지 둘, 블록 속 합 한계 셋, 인라인 합 |
+| conic-sections | qquad, 에서의 제목, 증명의 요지, 다음을, 다음이 |
+| unbounded-operators | text 와 qquad, qquad 둘, 블록 뒤 조사 둘, 붙이는, 정리 라벨 둘, lVert, 다음을, 다음이 둘 |
+| c0-semigroups | 밑줄 이스케이프 다수, tfrac, 블록 속 합 한계, 인라인 합, 정리 라벨 다섯, 증명의 요지, 다음과 같다, 다음이 셋, 각주 간격, 첫 항이 정의되지 않는다는 문장을 n=1 항으로 바로잡음 |
 
 ## 남긴 문제
 
