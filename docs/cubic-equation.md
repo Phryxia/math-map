@@ -12,7 +12,7 @@ $$
 (t+1)^3-3(t+1)^2+6(t+1)-8=t^3+3t-4
 $$
 
-$t^3+3t-4=0$ 에는 아직 일차항이 남아 제곱근 하나로는 풀리지 않는다. 근을 두 수의 합 $t=u+v$ 로 놓으면 다음이 성립한다.
+$t^3+3t-4=0$ 에는 아직 일차항이 남아 제곱근 하나로는 풀리지 않는다. 근을 두 수의 합 $t=u+v$ 로 놓으면 다음 등식이 성립한다.
 
 $$
 t^3=u^3+v^3+3uv(u+v)=u^3+v^3+3uv\thinspace t
@@ -54,17 +54,23 @@ $$
 
 ## 세 근
 
-$u^3=-q/2+\sqrt{q^2/4+p^3/27}$ 인 $u\ne0$ 을 하나 고르고 $v=-p/(3u)$ 로 두면, 세 근은 다음이다. 여기서 $\omega=(-1+\sqrt3\thinspace i)/2$ 는 $\omega^3=1$ 인 [복소수](complex-numbers.md)다.
+$u^3=-q/2+\sqrt{q^2/4+p^3/27}$ 인 $u\ne0$ 을 하나 고르고 $v=-p/(3u)$ 로 두면, 세 근은 다음 세 값이다. 여기서 $\omega=(-1+\sqrt3\thinspace i)/2$ 는 $\omega^3=1$ 인 [복소수](complex-numbers.md)다.
 
 $$
-t_1=u+v,\qquad t_2=\omega u+\omega^2v,\qquad t_3=\omega^2u+\omega v
+\begin{gathered}
+t_1=u+v\cr
+t_2=\omega u+\omega^2v\cr
+t_3=\omega^2u+\omega v
+\end{gathered}
 $$
 
-$u$ 를 $\omega u$ 로 바꾸면 $v$ 는 $\omega^2v$ 로 바뀌어 $uv=-p/3$ 이 유지된다. 그래서 $u^3$ 의 세제곱근 세 개가 근 세 개를 준다. 직관 절의 예에서 $u=(1+\sqrt5)/2$, $v=(1-\sqrt5)/2$ 이고, $t^3+3t-4$ 는 다음처럼 인수분해되고, $t_2$, $t_3$ 은 이차인수의 근 $(-1\pm\sqrt{15}\thinspace i)/2$ 다.
+$u$ 를 $\omega u$ 로 바꾸면 $v$ 는 $\omega^2v$ 로 바뀌어 $uv=-p/3$ 이 유지된다. 그래서 $u^3$ 의 세제곱근 세 개가 근 세 개를 준다. 직관 절의 예에서 $u=(1+\sqrt5)/2$, $v=(1-\sqrt5)/2$ 이고, $t^3+3t-4$ 는 다음처럼 인수분해된다.
 
 $$
 t^3+3t-4=(t-1)(t^2+t+4)
 $$
+
+$t_2$, $t_3$ 은 이차인수의 근 $(-1\pm\sqrt{15}\thinspace i)/2$ 다.
 
 ## 판별식과 실근의 개수
 
@@ -78,7 +84,7 @@ $\Delta\gt 0$ 이면 Cardano 공식의 제곱근 안이 음수다. 실근이 셋
 
 ## 삼각함수 풀이
 
-$p\lt 0$ 이고 $\Delta\gt 0$ 이면 [삼각함수](trigonometric-functions.md)로 세 근을 복소수 없이 쓸 수 있다. 삼배각 공식 $4\cos^3\varphi-3\cos\varphi=\cos3\varphi$ 에 맞추려고 $t=2\sqrt{-p/3}\cos\varphi$ 로 놓으면, 방정식은 다음이 된다.
+$p\lt 0$ 이고 $\Delta\gt 0$ 이면 [삼각함수](trigonometric-functions.md)로 세 근을 복소수 없이 쓸 수 있다. 삼배각 공식 $4\cos^3\varphi-3\cos\varphi=\cos3\varphi$ 에 맞추려고 $t=2\sqrt{-p/3}\cos\varphi$ 로 놓으면, 방정식은 다음 등식이 된다.
 
 $$
 \cos3\varphi=\frac{3q}{2p}\sqrt{\frac{-3}{p}}
@@ -88,7 +94,7 @@ $t^3-15t-4=0$ 이면 $p=-15$, $q=-4$ 이고 우변은 $2/(5\sqrt5)$ 다. $3\varp
 
 ## 근호 풀이와 대칭군
 
-Cardano 공식은 계수에서 사칙연산과 제곱근, 세제곱근으로 근을 만든다. 근을 바꾸는 순열 전체인 [대칭군](symmetric-groups.md) $S\_3$ 이 교대군 $A\_3$ 과 몫 $S\_3/A\_3$ 으로 나뉘는 것이 이 두 단계에 대응한다. 제곱근 $\sqrt\Delta$ 를 더하면 순열이 $A\_3$ 으로 줄고, 세제곱근을 더하면 근이 모두 나온다.
+Cardano 공식은 계수에서 사칙연산과 제곱근, 세제곱근으로 근을 만든다. 근을 바꾸는 순열 전체인 [대칭군](symmetric-groups.md) $S_3$ 이 교대군 $A_3$ 과 몫 $S_3/A_3$ 으로 나뉘는 것이 이 두 단계에 대응한다. 제곱근 $\sqrt\Delta$ 를 더하면 순열이 $A_3$ 으로 줄고, 세제곱근을 더하면 근이 모두 나온다.
 
 [사차방정식](quartic-equation.md)도 같은 방법으로 삼차방정식 하나와 이차방정식들로 줄어 근의 공식(Ferrari 의 방법, Ferrari's method)이 있다. 오차 이상의 일반 방정식에는 근의 공식이 없다. 이것이 [Abel–Ruffini 정리](abel-ruffini-theorem.md)다.
 
@@ -100,6 +106,7 @@ Cardano 공식은 계수에서 사칙연산과 제곱근, 세제곱근으로 근
 - Abel–Ruffini 정리: 삼차와 사차의 근의 공식이 근 순열군의 가해성에서 나오는 것을 일반화해, 오차 이상에서는 일반적인 공식이 없음을 증명한다.
 
 [^1]: D. A. Cox, *Galois Theory*, 2nd ed., Wiley, 2012, 1 장.
+
 [^2]: Cox, 앞의 책, 8.6 절. 이 정리는 Hölder 가 1891 년에 증명했다.
 
 # 연관 문서

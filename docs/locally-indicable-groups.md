@@ -22,15 +22,15 @@ Klein 병의 기본군 $K=\langle a,b\mid bab^{-1}=a^{-1}\rangle$ 에서 $a\maps
 
 ## 좌순서
 
-> **정리.** 국소적으로 지시 가능한 군은 [좌순서 군](left-orderable-groups.md)이다.
+> 국소적으로 지시 가능한 군은 [좌순서 군](left-orderable-groups.md)이다.
 
-증명의 요지. Burns–Hale 정리는 항등원만이 아닌 모든 유한생성 부분군이 자명하지 않은 좌순서 군 위로 가는 전사를 가지면 $G$ 가 좌순서 군이라는 것이다. $\mathbb Z$ 는 보통의 대소로 좌순서 군이다.
+증명은 Burns–Hale 정리에서 바로 나온다. 이 정리는 항등원만이 아닌 모든 유한생성 부분군이 자명하지 않은 좌순서 군 위로 가는 전사를 가지면 $G$ 가 좌순서 군이라는 것이고, $\mathbb Z$ 는 보통의 대소로 좌순서 군이다.
 
 ## 확대에 닫혀 있음
 
-> **정리.** $N$ 이 $G$ 의 정규부분군이고 $N$ 과 $G/N$ 이 국소적으로 지시 가능하면 $G$ 도 그렇다.
+> $N$ 이 $G$ 의 정규부분군이고 $N$ 과 $G/N$ 이 국소적으로 지시 가능하면 $G$ 도 그렇다.
 
-증명. 항등원만이 아닌 유한생성 부분군 $H\le G$ 를 잡는다. $H$ 의 $G/N$ 에서의 상이 자명하지 않으면 그 상은 $G/N$ 의 유한생성 부분군이므로 $\mathbb Z$ 위로 가고, 합성하면 $H\to\mathbb Z$ 가 전사다. 상이 자명하면 $H\le N$ 이므로 $N$ 의 조건에서 전사가 나온다.
+증명은 항등원만이 아닌 유한생성 부분군 $H\le G$ 를 잡는 데서 시작한다. $H$ 를 $G/N$ 으로 보낸 상이 자명하지 않으면 그 상은 $G/N$ 의 유한생성 부분군이므로 $\mathbb Z$ 위로 가고, 합성하면 $H\to\mathbb Z$ 가 전사다. 상이 자명하면 $H\le N$ 이므로 $N$ 의 조건에서 전사가 나온다.
 
 Klein 병 군은 $\langle a\rangle\cong\mathbb Z$ 와 $K/\langle a\rangle\cong\mathbb Z$ 의 확대이므로 이 정리로도 국소적으로 지시 가능하다.
 
@@ -43,7 +43,7 @@ Klein 병 군은 $\langle a\rangle\cong\mathbb Z$ 와 $K/\langle a\rangle\cong\m
 
 ## 국소적으로 지시 가능하지 않은 좌순서 군
 
-좌순서 군이 국소적으로 지시 가능할 필요는 없다. 다음 군은 [삼각군](triangle-groups.md) $\Delta(2,3,7)$ 을 $\widetilde{\mathrm{SL}\_2\mathbb R}$ 로 올린 것이다.
+좌순서 군이 국소적으로 지시 가능할 필요는 없다. 다음 군은 [삼각군](triangle-groups.md) $\Delta(2,3,7)$ 을 $\widetilde{\mathrm{SL}(2,\mathbb R)}$ 로 올린 것이다.
 
 $$
 \Gamma=\langle a,b,c\mid a^2=b^3=c^7=abc\rangle
@@ -57,8 +57,11 @@ $\Gamma$ 는 실직선 위에 순서를 보존하며 충실하게 작용하므�
 - 매듭군의 좌순서. 매듭군이 국소적으로 지시 가능하므로 좌순서 정리에서 매듭군이 좌순서 군이고, 그 군환에 영인자가 없다.
 
 [^1]: J. Howie, "On locally indicable groups", *Mathematische Zeitschrift* 180 (1982), 445–461. S. D. Brodskii, "Equations over groups, and groups with one defining relation", *Siberian Mathematical Journal* 25 (1984), 235–251.
+
 [^2]: J. Howie, H. Short, "The band-sum problem", *Journal of the London Mathematical Society* 31 (1985), 571–576.
+
 [^3]: G. M. Bergman, "Right orderable groups that are not locally indicable", *Pacific Journal of Mathematics* 147 (1991), 243–248.
+
 [^4]: G. Higman, "The units of group-rings", *Proceedings of the London Mathematical Society* 46 (1940), 231–248.
 
 # 연관 문서

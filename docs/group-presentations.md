@@ -16,19 +16,19 @@ $\langle a\mid a^n\rangle$ 은 위수 $n$ 의 순환군이고 $\langle a\mid\thi
 
 ## 자유군
 
-집합 $S$ 위의 **자유군(free group)** $F(S)$ 는 $S$ 의 원소와 그 역원을 나열한 유한 낱말 가운데 $ss^{-1}$ 과 $s^{-1}s$ 를 지우는 소거를 더 할 수 없는 것들의 집합이고, 연산은 이어붙인 뒤 소거하는 것이다. $S$ 의 크기를 자유군의 **계수(rank)** 라 한다.
+집합 $S$ 위의 **자유군(free group)** $F(S)$ 는 $S$ 의 원소와 그 역원을 나열한 유한 낱말 가운데 $ss^{-1}$ 과 $s^{-1}s$ 를 지우는 소거를 더 할 수 없는 것들의 집합이고, 연산은 두 낱말을 이은 뒤 소거하는 것이다. $S$ 의 크기를 자유군의 **계수(rank)** 라 한다.
 
 $S=\lbrace a,b\rbrace$ 에서 $ab$ 와 $b^{-1}a$ 를 곱하면 $abb^{-1}a$ 에서 $bb^{-1}$ 을 지워 $aa=a^2$ 이 된다. $ab$ 와 $ba$ 는 소거할 것이 없는 서로 다른 낱말이므로 $F(S)$ 에서 $ab\ne ba$ 다. $S=\lbrace a\rbrace$ 이면 낱말은 $a^n$ ($n\in\mathbb Z$) 뿐이고 $F(S)$ 는 $\mathbb Z$ 와 동형이다.
 
 ## 표시
 
-$S$ 를 집합, $R\subseteq F(S)$ 를 부분집합이라 하자. $R$ 의 **정규폐포(normal closure)** $\langle\langle R\rangle\rangle$ 은 $R$ 의 원소들의 켤레가 생성하는 $F(S)$ 의 정규부분군이다. 군
+$S$ 를 집합, $R\subseteq F(S)$ 를 부분집합이라 하자. $R$ 의 **정규폐포(normal closure)** $\langle\langle R\rangle\rangle$ 은 $R$ 의 원소들의 켤레가 생성하는 $F(S)$ 의 정규부분군이다. 다음 몫군을 생성원 $S$ 와 관계자 $R$ 의 **표시**로 주어진 군이라 한다.
 
 $$
 \langle S\mid R\rangle=F(S)/\langle\langle R\rangle\rangle
 $$
 
-를 생성원 $S$ 와 관계자 $R$ 의 **표시**로 주어진 군이라 한다. $S$ 와 $R$ 이 모두 유한이면 **유한표시(finite presentation)** 라 한다.
+$S$ 와 $R$ 이 모두 유한이면 **유한표시(finite presentation)** 라 한다.
 
 관계자 $r\in R$ 을 등식으로 적는 관행이 있다. $\langle a,b\mid aba^{-1}b^{-1}\rangle$ 과 $\langle a,b\mid ab=ba\rangle$ 는 같은 군 $\mathbb Z^2$ 를 가리킨다.
 
@@ -47,11 +47,11 @@ $$
 
 ## 자유군의 보편성질
 
-임의의 군 $G$ 와 임의의 함수 $f\colon S\to G$ 에 대해, $S$ 위에서 $f$ 와 일치하는 준동형 $F(S)\to G$ 가 유일하게 존재한다. 낱말 $s\_1^{\pm1}\cdots s\_k^{\pm1}$ 을 $f(s\_1)^{\pm1}\cdots f(s\_k)^{\pm1}$ 로 보내면 된다. 이 성질이 $F(S)$ 를 동형을 제외하고 결정하고, 계수가 같은 자유군끼리만 동형이다.
+임의의 군 $G$ 와 임의의 함수 $f\colon S\to G$ 에 대해, $S$ 위에서 $f$ 와 일치하는 준동형 $F(S)\to G$ 가 유일하게 존재한다. 낱말 $s_1^{\pm1}\cdots s_k^{\pm1}$ 을 $f(s_1)^{\pm1}\cdots f(s_k)^{\pm1}$ 로 보내면 된다. 이 성질이 $F(S)$ 를 동형을 제외하고 결정하고, 계수가 같은 자유군끼리만 동형이다.
 
 ## von Dyck 정리
 
-**정리.** $G=\langle S\mid R\rangle$ 이고 $H$ 가 군이라 하자. 사상 $f\colon S\to H$ 가 모든 $r\in R$ 에서 $f(r)=e$ 를 만족하면 $f$ 는 준동형 $G\to H$ 로 유일하게 확장된다.
+von Dyck 의 정리에 따르면, $G=\langle S\mid R\rangle$ 이고 $H$ 가 군일 때 사상 $f\colon S\to H$ 가 모든 $r\in R$ 에서 $f(r)=e$ 를 만족하면 $f$ 는 준동형 $G\to H$ 로 유일하게 확장된다.
 
 증명은 자유군의 보편성질로 $F(S)\to H$ 를 얻은 뒤, 가정에서 그 핵이 $R$ 을 포함하고 핵이 정규부분군이므로 $\langle\langle R\rangle\rangle$ 을 포함함을 보는 것이다. 몫의 보편성질이 나머지를 준다.
 
@@ -70,7 +70,7 @@ $$
 
 ## 낱말 문제의 결정불가능성
 
-**정리 (Novikov, Boone).** 유한표시 군 $G$ 와 그 표시가 주어졌을 때 입력 낱말 $w$ 가 $G$ 에서 항등원인지 판정하는 알고리즘이 존재하지 않는 $G$ 가 있다[^2].
+Novikov 와 Boone 의 정리에 따르면, 표시까지 주어져도 입력 낱말 $w$ 가 $G$ 에서 항등원인지 판정하는 알고리즘이 없는 유한표시 군 $G$ 가 있다[^2].
 
 증명은 Turing 기계의 [정지 문제](halting-problem.md)를 낱말 문제로 부호화한다. 기계의 구성을 생성원으로, 한 걸음 전이를 관계자로 옮기면 계산의 이력이 낱말의 변형이 되고, 정지 여부가 특정 낱말의 항등원 여부가 된다.
 
@@ -80,7 +80,7 @@ $$
 
 ## Nielsen–Schreier 정리
 
-**정리.** 자유군의 부분군은 자유군이다. 계수 $n$ 의 자유군에서 지표 $k$ 의 부분군은 계수 $k(n-1)+1$ 의 자유군이다.
+Nielsen 과 Schreier 의 정리에 따르면 자유군의 부분군은 자유군이다. 계수 $n$ 의 자유군에서 지표 $k$ 의 부분군은 계수 $k(n-1)+1$ 의 자유군이다.
 
 위상적 증명이 짧다. 계수 $n$ 의 자유군은 꽃다발 [그래프](graphs.md)의 [기본군](fundamental-group.md)이고, 부분군은 [덮개공간](covering-spaces.md)의 기본군이며, 그래프의 덮개는 다시 그래프다. 그래프의 기본군은 자유군이고, 지표 $k$ 의 덮개는 간선이 $kn$ 개 정점이 $k$ 개이므로 계수가 $kn-k+1$ 이다.
 
@@ -89,12 +89,12 @@ $$
 - [땋임군](braid-groups.md)은 다음 Artin 표시로 정의된다.
 
 $$
-\langle\sigma_1,\dots,\sigma_{n-1}\mid\sigma_i\sigma_{i+1}\sigma_i=\sigma_{i+1}\sigma_i\sigma_{i+1},\thinspace \sigma_i\sigma_j=\sigma_j\sigma_i\thinspace(\vert i-j\vert\ge2)\rangle
+\langle\sigma_1,\dots,\sigma_{n-1}\mid\sigma_i\sigma_{i+1}\sigma_i=\sigma_{i+1}\sigma_i\sigma_{i+1},\thinspace \sigma_i\sigma_j=\sigma_j\sigma_i\rangle
 $$
 
-두 관계자가 각각 가닥의 교차와 멀리 떨어진 교차의 교환을 적는다.
+첫째 관계는 모든 $i$ 에, 둘째 관계는 $\vert i-j\vert\ge2$ 인 $i,j$ 에 건다. 두 관계자가 각각 가닥의 교차와 멀리 떨어진 교차의 교환을 적는다.
 
-- 기본군의 계산에서 [Seifert–van Kampen 정리](seifert-van-kampen.md)는 두 열린집합의 기본군의 표시를 합치고 교집합에서 오는 관계자를 더한다. 곡면군 $\langle a_1,b_1,\dots,a_g,b_g\mid\prod_i\lbrack a_i,b_i\rbrack\rangle$ 이 이렇게 나온다.
+- 기본군의 계산에서 [Seifert–van Kampen 정리](seifert-van-kampen.md)는 두 열린집합의 기본군의 표시를 합치고 교집합에서 오는 관계자를 더한다. 곡면군이 이렇게 나오며, 생성원 $a_1,b_1,\dots,a_g,b_g$ 와, 교환자 $\lbrack a_i,b_i\rbrack$ 를 $i=1,\dots,g$ 에 걸쳐 차례로 곱한 관계자 하나로 표시된다.
 - [Coxeter 군](coxeter-groups.md)은 $\langle s_1,\dots,s_n\mid(s_is_j)^{m_{ij}}\rangle$ 꼴의 표시로 정의되며, [근계](root-systems.md)의 [Weyl 군](weyl-groups.md)이 그 예다.
 - 계산 군론의 [Todd–Coxeter 알고리즘](todd-coxeter.md)은 표시와 부분군이 주어졌을 때 잉여류를 하나씩 채워 지표를 구한다. 지표가 유한하면 반드시 끝나지만, 무한하면 끝나지 않으며 낱말 문제의 결정불가능성이 그 이유다.
 

@@ -9,7 +9,10 @@
 다음 두 행렬이 평면에 작용한다.
 
 $$
-A=\begin{pmatrix}1&2\cr 0&1\end{pmatrix},\qquad B=\begin{pmatrix}1&0\cr 2&1\end{pmatrix}
+\begin{gathered}
+A=\begin{pmatrix}1&2\cr 0&1\end{pmatrix}\cr
+B=\begin{pmatrix}1&0\cr 2&1\end{pmatrix}
+\end{gathered}
 $$
 
 $X_1=\lbrace(x,y):\vert x\vert\gt\vert y\vert\rbrace$, $X_2=\lbrace(x,y):\vert x\vert\lt\vert y\vert\rbrace$ 로 둔다. $n\ne0$ 이면 $A^n(x,y)=(x+2ny,\ y)$ 이고, $(x,y)\in X_2$ 에서 $\vert x+2ny\vert\ge2\vert y\vert-\vert x\vert\gt\vert y\vert$ 이므로 $A^n$ 은 $X_2$ 를 $X_1$ 안으로 보낸다. 같은 계산으로 $B^n$ 은 $X_1$ 을 $X_2$ 안으로 보낸다.
@@ -20,11 +23,11 @@ $X_1=\lbrace(x,y):\vert x\vert\gt\vert y\vert\rbrace$, $X_2=\lbrace(x,y):\vert x
 
 ## 자유곱
 
-군 $H_1$, $H_2$ 의 **자유곱(free product)** $H_1\ast H_2$ 는 $H_1$ 과 $H_2$ 의 항등원이 아닌 원소를 번갈아 늘어놓은 유한열 전체에, 이어 붙인 뒤 같은 군의 원소가 이웃하면 곱하고 항등원이 되면 지우는 곱을 준 군이다. $H_1=\langle a\rangle$, $H_2=\langle b\rangle$ 가 무한순환군이면 $H_1\ast H_2$ 는 [군의 표시](group-presentations.md) 문서의 두 문자 자유군이다.
+군 $H_1$, $H_2$ 의 **자유곱(free product)** $H_1\ast H_2$ 는 $H_1$ 과 $H_2$ 의 항등원이 아닌 원소를 번갈아 늘어놓은 유한열 전체에, 두 열을 이은 뒤 같은 군의 원소가 이웃하면 곱하고 항등원이 되면 지우는 곱을 준 군이다. $H_1=\langle a\rangle$, $H_2=\langle b\rangle$ 가 무한순환군이면 $H_1\ast H_2$ 는 [군의 표시](group-presentations.md) 문서의 두 문자 자유군이다.
 
 ## 탁구 보조정리
 
-군 $G$ 가 집합 $S$ 에 [작용](group-actions.md)하고 $H_1$, $H_2$ 가 $G$ 의 부분군이며 $\vert H_1\vert\ge3$, $\vert H_2\vert\ge2$ 라 하자. $S$ 의 공집합이 아닌 두 부분집합 $X_1$, $X_2$ 가 서로 겹치지 않고 다음을 만족한다고 하자.
+군 $G$ 가 집합 $S$ 에 [작용](group-actions.md)하고 $H_1$, $H_2$ 가 $G$ 의 부분군이며 $\vert H_1\vert\ge3$, $\vert H_2\vert\ge2$ 라 하자. $S$ 의 공집합이 아닌 두 부분집합 $X_1$, $X_2$ 가 서로 겹치지 않고 다음 두 조건을 만족한다고 하자.
 
 - 항등원이 아닌 $h\in H_1$ 은 $h(X_2)\subset X_1$ 을 만족한다.
 - 항등원이 아닌 $h\in H_2$ 는 $h(X_1)\subset X_2$ 를 만족한다.
@@ -33,7 +36,7 @@ $X_1=\lbrace(x,y):\vert x\vert\gt\vert y\vert\rbrace$, $X_2=\lbrace(x,y):\vert x
 
 # 성질
 
-## 증명의 요지
+## 보조정리의 증명
 
 $H_1\ast H_2$ 에서 $G$ 로 가는 준동형이 단사임을 보이면 된다. $H_1$ 의 원소로 시작하고 끝나는 교대열 $w=h_1k_1h_2\cdots k_{m-1}h_m$ 은 $X_2$ 의 점을 오른쪽부터 차례로 $X_1$, $X_2$, $\dots$ 로 보내 $X_1$ 에 떨어뜨린다. $X_1$ 과 $X_2$ 가 겹치지 않으므로 $w$ 는 항등원이 아니다.
 
@@ -63,6 +66,7 @@ $\mathrm{PSL}(2,\mathbb Z)$ 는 위수 $2$ 인 원소 $z\mapsto-1/z$ 와 위수 
 - 역설적 분해. [Banach–Tarski 분해](banach-tarski.md)는 3 차원 회전군 안의 두 문자 자유군을 쓴다.
 
 [^1]: P. de la Harpe, *Topics in Geometric Group Theory*, University of Chicago Press (2000), II 장.
+
 [^2]: J. Tits, *Free subgroups in linear groups*, Journal of Algebra 20 (1972), 250–270.
 
 # 연관 문서

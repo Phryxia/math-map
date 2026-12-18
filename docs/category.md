@@ -2,7 +2,7 @@
 
 # 개요
 
-**범주(category)** 는 대상들과 그 사이의 화살표들을 모으고, 화살표를 이어 붙이는 규칙을 정한 구조다. 집합과 [함수](functions.md), 군과 준동형, 공간과 [연속함수](continuity.md)는 서로 다른 대상을 다루지만, 셋 다 화살표를 이어 붙일 수 있고 세 개를 이을 때 어느 둘을 먼저 잇든 결과가 같다. 범주는 이 공통점만 남겨 두고 곱이나 동형 같은 구성을 원소 대신 화살표로 정의해, 여러 분야의 같은 꼴의 구성을 한 번에 다룬다.
+**범주(category)** 는 대상들과 그 사이의 화살표들을 모으고, 화살표를 잇는 규칙을 정한 구조다. 집합과 [함수](functions.md), 군과 준동형, 공간과 [연속함수](continuity.md)는 서로 다른 대상을 다루지만, 셋 다 화살표를 이을 수 있고 세 개를 이을 때 어느 둘을 먼저 잇든 결과가 같다. 범주는 이 공통점만 남겨 두고 곱이나 동형 같은 구성을 원소 대신 화살표로 정의해, 여러 분야의 같은 꼴의 구성을 한 번에 다룬다.
 
 # 직관
 
@@ -22,10 +22,13 @@
 
 ## 공리
 
-범주 $C$ 는 **대상(object)** 들의 모임, 각 대상 쌍 $(A, B)$ 에 대한 **사상(morphism)** 들의 모임 $\mathrm{Hom}(A, B)$, **합성(composition)** $\mathrm{Hom}(B,C) \times \mathrm{Hom}(A,B) \to \mathrm{Hom}(A,C)$, 각 대상의 **항등사상(identity morphism)** $\mathrm{id}\_A$ 로 이루어지고 다음을 만족한다.
+범주 $C$ 는 **대상(object)** 들의 모임, 각 대상 쌍 $(A, B)$ 에 대한 **사상(morphism)** 들의 모임 $\mathrm{Hom}(A, B)$, **합성(composition)** $\mathrm{Hom}(B,C) \times \mathrm{Hom}(A,B) \to \mathrm{Hom}(A,C)$, 각 대상의 **항등사상(identity morphism)** $1_A$ 로 이루어지고 다음 두 식을 만족한다.
 
 $$
-h\circ(g\circ f)=(h\circ g)\circ f,\qquad f\circ\mathrm{id}\_A=f=\mathrm{id}\_B\circ f
+\begin{gathered}
+h\circ(g\circ f)=(h\circ g)\circ f\cr
+f\circ 1_A=f=1_B\circ f
+\end{gathered}
 $$
 
 각 $\mathrm{Hom}(A, B)$ 가 집합이면 **국소적으로 작은 범주(locally small category)**, 대상 전체까지 집합이면 **작은 범주(small category)** 다. 직관 절의 집합과 함수는 범주를 이루고, $\mathrm{Hom}(\lbrace\ast\rbrace,\lbrace 0,1\rbrace)$ 는 원소가 둘인 집합이다. 모든 집합의 범주는 작지 않지만 국소적으로 작다. 사상이 반드시 함수일 필요는 없다.
@@ -44,7 +47,7 @@ $$
 
 ## 사상으로 정의되는 개념
 
-- $f\colon A\to B$ 가 **동형사상(isomorphism)** 이라는 것은 $g \circ f = \mathrm{id}\_A$ 와 $f \circ g = \mathrm{id}\_B$ 를 만족하는 $g$ 가 있다는 것이다.
+- $f\colon A\to B$ 가 **동형사상(isomorphism)** 이라는 것은 $g \circ f = 1_A$ 와 $f \circ g = 1_B$ 를 만족하는 $g$ 가 있다는 것이다.
 - $f$ 가 **단사사상(monomorphism, mono)** 이라는 것은 $f \circ g = f \circ h \Rightarrow g = h$ 가 성립한다는 것이다.
 - $f$ 가 **전사사상(epimorphism, epi)** 이라는 것은 $g \circ f = h \circ f \Rightarrow g = h$ 가 성립한다는 것이다.
 - **시작대상(initial object)** 은 모든 대상으로 가는 사상이 정확히 하나인 대상이고, **종단대상(terminal object)** 은 모든 대상에서 오는 사상이 정확히 하나인 대상이다.
@@ -83,7 +86,7 @@ $\mathbf{Set}$ 에서 단사사상은 단사함수, 전사사상은 전사함수
 
 ## 함자와 수반
 
-두 범주 사이의 대응인 [함자](functors.md), 함자 사이의 비교인 [자연변환](natural-transformations.md), 최적 근사 관계인 [수반](adjunctions.md)이 범주의 공리로 정의된다. 대수적 위상수학(algebraic topology)은 공간을 대수적 대상으로 옮길 때 함자를 쓰고, 프로그래밍 언어의 타입 이론(type theory)은 계산의 효과를 [monad](monads.md) 로 쓴다.[^1]
+두 범주 사이의 대응인 [함자](functors.md), 함자 사이의 비교인 [자연변환](natural-transformations.md), 최적 근사 관계인 [수반](adjunctions.md)이 범주의 공리로 정의된다. 대수적 위상수학(algebraic topology)은 공간을 대수적 대상으로 옮길 때 함자를 쓰고, 프로그래밍 언어의 타입 이론(type theory)은 계산의 효과를 [monad](monads.md) 로 쓴다[^1].
 
 [^1]: Emily Riehl, *Category Theory in Context*, Chapter 1. 범주·사상·동형과 구체적 예시. https://math.jhu.edu/~eriehl/context/
 

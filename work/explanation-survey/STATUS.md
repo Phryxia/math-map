@@ -1,6 +1,6 @@
 # 설명 개선 진척
 
-마지막 실행: 2026-12-18 19:28 KST
+마지막 실행: 2026-12-18 20:27 KST
 
 | 묶음 | 끝낸 수 / 전체 수 |
 | - | - |
@@ -11,8 +11,8 @@
 | 05-combinatorics-graph | 335 / 335 |
 | 06-statistics-info-signal-measure | 279 / 279 |
 | 07-linear-functional | 272 / 272 |
-| 08-algebra | 7 / 296 |
+| 08-algebra | 17 / 296 |
 | 09-geometry-topology-complex | 0 / 347 |
 | 10-computation | 0 / 314 |
 | 11-foundations | 0 / 101 |
-| 합계 | 2061 / 3112 |
+| 합계 | 2071 / 3112 |
