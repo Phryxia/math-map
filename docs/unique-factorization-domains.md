@@ -28,29 +28,27 @@ $\mathbb Z$ 에서 $2$ 는 기약원이자 소원이다. 직관 절의 $\mathbb 
 정역 $R$ 가 **유일분해정역(unique factorization domain, UFD)** 이라는 것은 $0$ 이 아닌 모든 비단위 $a$ 가 다음 꼴로 쓰이고, 그 표현이 인수의 순서와 단위원 배수를 무시하면 유일하다는 뜻이다.
 
 $$
-a = u\thinspace p_1\cdots p_m,\qquad u\in R^{\times},\ p_i \text{ 기약}
+a = u\thinspace p_1\cdots p_m
 $$
+
+여기서 $u\in R^{\times}$ 이고 각 $p_i$ 는 기약원이다.
 
 $\mathbb Z$ 는 유일분해정역이고, $6$ 의 두 분해를 가진 $\mathbb Z[\sqrt{-5}]$ 는 유일분해정역이 아니다.
 
 **주아이디얼정역(principal ideal domain, PID)** 은 모든 [아이디얼](ideals-quotient-rings.md)이 한 원소로 생성되는 정역이다. $\mathbb Z$ 의 아이디얼은 $n\mathbb Z$ 꼴이라 $\mathbb Z$ 는 PID 다.
 
-[유클리드 정역](euclidean-domains.md)(Euclidean domain, ED)은 함수 $N\colon R\setminus\lbrace 0\rbrace \to \mathbb Z\_{\ge 0}$ 가 있어 $b \ne 0$ 인 임의의 $a,b$ 에 대해 $a=qb+r$ 이고 $r=0$ 이거나 $N(r)\lt N(b)$ 인 $q,r$ 가 존재하는 정역이다. $\mathbb Z$ 는 $N(a)=\vert a\vert$ 로, 체 위의 다항식환은 $N(f)=\deg f$ 로 유클리드 정역이다.
+[유클리드 정역](euclidean-domains.md)(Euclidean domain, ED)은 함수 $N\colon R\setminus\lbrace 0\rbrace \to \mathbb Z_{\ge 0}$ 가 있어 $b \ne 0$ 인 임의의 $a,b$ 에 대해 $a=qb+r$ 이고 $r=0$ 이거나 $N(r)\lt N(b)$ 인 $q,r$ 가 존재하는 정역이다. $\mathbb Z$ 는 $N(a)=\vert a\vert$ 로, 체 위의 다항식환은 $N(f)=\deg f$ 로 유클리드 정역이다.
 
 # 성질
 
 ## 포함 사슬
 
-$$
-\text{체} \subset \text{ED} \subset \text{PID} \subset \text{UFD} \subset \text{정역}
-$$
-
-네 포함은 모두 진부분이다. 각 칸을 가르는 예는 다음과 같다.
+체는 ED 이고, ED 는 PID, PID 는 UFD, UFD 는 정역이다. 네 포함은 모두 진부분이고, 아래 표가 각 칸을 가르는 예다.
 
 | 환 | ED | PID | UFD | 가르는 이유 |
 | --- | --- | --- | --- | --- |
 | $\mathbb Z,\ k[x]$ | 예 | 예 | 예 | 나눗셈 정리 |
-| $\mathbb Z\bigl[\tfrac{1+\sqrt{-19}}{2}\bigr]$ | 아니오 | 예 | 예 | Euclid 함수가 없는 PID[^1] |
+| $\mathbb Z\lbrack(1+\sqrt{-19})/2\rbrack$ | 아니오 | 예 | 예 | Euclid 함수가 없는 PID[^1] |
 | $k[x,y]$ | 아니오 | 아니오 | 예 | $(x,y)$ 가 주아이디얼이 아니다 |
 | $\mathbb Z[\sqrt{-5}]$ | 아니오 | 아니오 | 아니오 | $6$ 의 두 분해 |
 
@@ -68,11 +66,11 @@ $I \ne 0$ 을 아이디얼이라 하고 $N$ 값이 최소인 $b \in I\setminus\l
 
 $p$ 가 소원인 것과 $(p)$ 가 [소 아이디얼](prime-ideals.md)인 것은 동치다. 임의의 정역에서 소원은 기약이다. $p=ab$ 이면 $p\mid ab$ 이므로 $p\mid a$ 라 하고 $a=pc$ 로 쓰면 $p=pcb$ 에서 $cb=1$ 이 되어 $b$ 가 단위원이다.
 
-역은 UFD 에서만 성립한다. 두 성질이 갈라지는 자리가 $\mathbb Z[\sqrt{-5}]$ 이고, $2$ 는 기약이지만 $2 \mid (1+\sqrt{-5})(1-\sqrt{-5})$ 이면서 두 인수 어느 쪽도 나누지 않으므로 소원이 아니다.
+역은 UFD 에서만 성립한다. 두 성질이 갈라지는 예가 $\mathbb Z[\sqrt{-5}]$ 이고, $2$ 는 기약이지만 $2 \mid (1+\sqrt{-5})(1-\sqrt{-5})$ 이면서 두 인수 어느 쪽도 나누지 않으므로 소원이 아니다.
 
 ## Gauss 정리
 
-$R$ 가 UFD 이면 $R[x]$ 도 UFD 다[^2]. 증명의 축은 원시다항식(primitive polynomial)의 곱이 원시라는 [Gauss 보조정리](gauss-lemma-polynomials.md)이고, 이것으로부터 $\mathrm{Frac}(R)[x]$ 에서의 분해가 같은 차수의 $R[x]$ 에서의 분해로 바뀐다. 이 보조정리를 써서 정수 계수 다항식의 기약성을 계수의 나눗셈으로 판정하는 것이 [Eisenstein 판정법](eisenstein-criterion.md)이다.
+$R$ 가 UFD 이면 $R[x]$ 도 UFD 다[^2]. 증명의 축은 원시다항식(primitive polynomial)의 곱이 원시라는 [Gauss 보조정리](gauss-lemma-polynomials.md)이고, 이것으로 $\mathrm{Frac}(R)[x]$ 의 분해가 같은 차수의 $R[x]$ 분해로 바뀐다. 이 보조정리를 써서 정수 계수 다항식의 기약성을 계수의 나눗셈으로 판정하는 것이 [Eisenstein 판정법](eisenstein-criterion.md)이다.
 
 PID 는 이 성질을 갖지 않는다. $\mathbb Z$ 는 PID 이지만 $\mathbb Z[x]$ 에서 $(2,x)$ 는 주아이디얼이 아니다. 따라서 변수를 늘려도 남는 것은 UFD 조건이고, $k[x_1,\dots,x_n]$ 이 UFD 인 근거가 이것이다.
 
@@ -91,6 +89,7 @@ PID 는 이 성질을 갖지 않는다. $\mathbb Z$ 는 PID 이지만 $\mathbb Z
 UFD 에서는 두 원소의 최대공약수가 지수별 최솟값으로 정의되고 단위원 배수를 무시하면 유일하다. PID 에서는 여기에 더해 $\gcd(a,b)=d$ 가 $(a,b)=(d)$ 를 만족하므로 $d=ax+by$ 꼴로 쓰인다. ED 에서는 그 $x,y$ 를 유클리드 알고리즘의 확장형으로 실제로 계산한다.
 
 [^1]: P. M. Cohn, "On the structure of the GL₂ of a ring", Publications mathématiques de l'IHÉS 30 (1966), 5–53. Z[(1+√−19)/2] 가 유클리드 정역이 아닌 PID 라는 확인. http://www.numdam.org/item/PMIHES_1966__30__5_0/
+
 [^2]: S. Lang, *Algebra*, 3rd ed., Springer GTM 211, Chapter IV §2. Gauss 보조정리와 R UFD ⇒ R[x] UFD.
 
 # 연관 문서

@@ -16,10 +16,13 @@ $$
 x^4+10x+5=(x^2+ax+b)(x^2+cx+d)
 $$
 
-전개해 계수를 맞추면 다음이 나온다.
+전개해 계수를 맞추면 다음 네 등식이 나온다.
 
 $$
-a+c=0,\qquad ac+b+d=0,\qquad ad+bc=10,\qquad bd=5
+\begin{gathered}
+a+c=0,\thinspace ac+b+d=0\cr
+ad+bc=10,\thinspace bd=5
+\end{gathered}
 $$
 
 $c=-a$ 이므로 $b+d=a^2$ 이고, $bd=5$ 에서 $b+d$ 는 $6$ 이나 $-6$ 이다. $a^2=\pm6$ 인 정수 $a$ 가 없으므로 이 경우도 없다. 계산은 끝났지만 상수항의 약수마다 경우를 나누었고, 차수가 크면 나눌 경우가 그만큼 늘어난다.
@@ -38,13 +41,13 @@ Gauss 보조정리로부터 정수 계수 다항식이 [다항식환](polynomial
 
 ## Eisenstein 다항식
 
-$f\in\mathbb Z[x]$ 를 다음과 같이 쓴다.
+$n\ge1$ 이고 $f\in\mathbb Z[x]$ 를 다음 식으로 쓴다.
 
 $$
-f(x)=a_nx^n+a_{n-1}x^{n-1}+\dots+a_1x+a_0,\qquad n\ge1
+f(x)=a_nx^n+a_{n-1}x^{n-1}+\dots+a_1x+a_0
 $$
 
-[소수](primes.md) $p$ 가 다음 세 조건을 만족하면 $f$ 를 **p 에서의 Eisenstein 다항식(Eisenstein polynomial at p)** 이라 한다.
+[소수](primes.md) $p$ 가 다음 세 조건을 만족하면 $f$ 를 **p 에 대한 Eisenstein 다항식(Eisenstein polynomial at p)** 이라 한다.
 
 1. $p\nmid a_n$
 2. $i=0,1,\dots,n-1$ 에 대해 $p\mid a_i$
@@ -64,25 +67,25 @@ $3x^2+6$ 은 $p=2$ 에서 Eisenstein 다항식이므로 $\mathbb Q[x]$ 에서 �
 
 $f$ 가 $p$ 에서 Eisenstein 다항식이고 $\mathbb Q[x]$ 에서 차수 $r,s\ge1$ 인 두 다항식의 곱이라고 하자. Gauss 보조정리로 $f=gh$ 인 $g,h\in\mathbb Z[x]$ 가 있고 차수는 $r$ 과 $s$ 다. $g$ 의 최고차 계수와 상수항을 $b_r, b_0$, $h$ 의 것을 $c_s, c_0$ 이라 한다.
 
-계수를 법 $p$ 로 줄이는 사상 $\mathbb Z[x]\to\mathbb F\_p[x]$ 을 막대로 적는다. 조건 1, 2 에서 $\bar f=\bar a_nx^n$ 이고 $\bar a_n\ne0$ 이다. $b_rc_s=a_n$ 이 $p$ 의 배수가 아니므로 $\bar g$ 와 $\bar h$ 의 차수는 $r$ 과 $s$ 그대로다.
+계수를 법 $p$ 로 줄이는 사상 $\mathbb Z[x]\to\mathbb F_p[x]$ 을 막대로 적는다. 조건 1, 2 에서 $\bar f=\bar a_nx^n$ 이고 $\bar a_n\ne0$ 이다. $b_rc_s=a_n$ 이 $p$ 의 배수가 아니므로 $\bar g$ 와 $\bar h$ 의 차수는 $r$ 과 $s$ 그대로다.
 
-[유한체](finite-fields.md) $\mathbb F\_p$ 위의 다항식환은 [유일분해정역](unique-factorization-domains.md)이고 $x$ 는 기약이므로, $\bar g\bar h=\bar a_nx^n$ 에서 $\bar g=\bar b_rx^r$, $\bar h=\bar c_sx^s$ 이다. $r,s\ge1$ 이므로 $\bar b_0=\bar c_0=0$ 이고, $p\mid b_0$, $p\mid c_0$ 에서 $p^2\mid b_0c_0=a_0$ 이다. 이것은 조건 3 에 어긋난다.
+[유한체](finite-fields.md) $\mathbb F_p$ 위의 다항식환은 [유일분해정역](unique-factorization-domains.md)이고 $x$ 는 기약이므로, $\bar g\bar h=\bar a_nx^n$ 에서 $\bar g=\bar b_rx^r$, $\bar h=\bar c_sx^s$ 이다. $r,s\ge1$ 이므로 $\bar b_0=\bar c_0=0$ 이고, $p\mid b_0$, $p\mid c_0$ 에서 $p^2\mid b_0c_0=a_0$ 이다. 이것은 조건 3 에 어긋난다.
 
 ## 정역 위의 판정법
 
-증명은 정수의 성질 가운데 $p\mathbb Z$ 가 [소 아이디얼](prime-ideals.md)이라는 것만 썼다. 그래서 다음이 성립한다[^2]. $R$ 가 정역이고 $P$ 가 $R$ 의 소 아이디얼이며, $R[x]$ 의 원소 $f$ 가 다음 꼴이라고 하자.
+증명은 정수의 성질 가운데 $p\mathbb Z$ 가 [소 아이디얼](prime-ideals.md)이라는 것만 썼다. 그래서 다음 명제가 성립한다[^2]. $R$ 가 정역이고 $P$ 가 $R$ 의 소 아이디얼이며, $R[x]$ 의 원소 $f$ 가 다음 꼴이라고 하자.
 
 $$
-f(x)=x^n+a_{n-1}x^{n-1}+\dots+a_0,\qquad a_0,\dots,a_{n-1}\in P,\qquad a_0\notin P^2
+f(x)=x^n+a_{n-1}x^{n-1}+\dots+a_0
 $$
 
-그러면 $f$ 는 $R[x]$ 에서 기약이다. $R=k[t]$, $P=(t)$ 로 두면 $x^n-t$ 가 $k[t][x]$ 에서 기약이고, $R$ 가 유일분해정역이면 Gauss 보조정리로 분수체 $k(t)$ 위에서도 기약이다.
+여기서 $a_0,\dots,a_{n-1}\in P$ 이고 $a_0\notin P^2$ 이다. 그러면 $f$ 는 $R[x]$ 에서 기약이다. $R=k[t]$, $P=(t)$ 로 두면 $x^n-t$ 가 $k[t][x]$ 에서 기약이고, $R$ 가 유일분해정역이면 Gauss 보조정리로 분수체 $k(t)$ 위에서도 기약이다.
 
 ## 변수 이동
 
 정수 $c$ 에 대해 $f(x)\mapsto f(x+c)$ 는 $\mathbb Q[x]$ 의 환 자기동형이고 차수를 보존한다. 그래서 $f(x)$ 가 기약인 것과 $f(x+c)$ 가 기약인 것은 동치다. $f$ 자신이 Eisenstein 다항식이 아니어도 $f(x+c)$ 가 그러면 $f$ 는 기약이다.
 
-$x^2+1$ 은 상수항이 $1$ 이라 어느 소수에서도 Eisenstein 다항식이 아니다. $x$ 를 $x+1$ 로 바꾸면 다음이 나오고, 이것은 $p=2$ 에서 Eisenstein 다항식이므로 $x^2+1$ 은 기약이다.
+$x^2+1$ 은 상수항이 $1$ 이라 어느 소수에서도 Eisenstein 다항식이 아니다. $x$ 를 $x+1$ 로 바꾸면 다음 식이 나오고, 이것은 $p=2$ 에서 Eisenstein 다항식이므로 $x^2+1$ 은 기약이다.
 
 $$
 (x+1)^2+1=x^2+2x+2
@@ -96,13 +99,15 @@ $$
 \Phi_p(x)=\frac{x^p-1}{x-1}=x^{p-1}+x^{p-2}+\dots+x+1
 $$
 
-$x$ 를 $x+1$ 로 바꾸고 이항정리로 전개하면 다음이 나온다.
+$x$ 를 $x+1$ 로 바꾸고 이항정리로 전개하면 다음 등식이 나온다.
 
 $$
-\Phi_p(x+1)=\frac{(x+1)^p-1}{x}=\sum_{k=1}^{p}\binom{p}{k}x^{k-1}
+\Phi_p(x+1)=\frac{(x+1)^p-1}{x}=\sum\binom{p}{k}x^{k-1}
 $$
 
-$1\le k\le p-1$ 에서 $\binom pk$ 는 $p$ 의 배수이고, 최고차 계수는 $\binom pp=1$, 상수항은 $\binom p1=p$ 다. 그래서 $\Phi_p(x+1)$ 은 $p$ 에서 Eisenstein 다항식이고 $\Phi_p$ 는 기약이다. $p=5$ 이면 다음과 같다.
+합은 $k=1$ 부터 $p$ 까지 걸친다.
+
+$1\le k\le p-1$ 에서 $\binom pk$ 는 $p$ 의 배수이고, 최고차 계수는 $\binom pp=1$, 상수항은 $\binom p1=p$ 다. 그래서 $\Phi_p(x+1)$ 은 $p$ 에서 Eisenstein 다항식이고 $\Phi_p$ 는 기약이다. $p=5$ 이면 다음 식이 된다.
 
 $$
 \Phi_5(x+1)=x^4+5x^3+10x^2+10x+5
@@ -110,22 +115,24 @@ $$
 
 ## 법 p 로 줄이는 판정
 
-Eisenstein 판정법은 $\bar f$ 가 $x^n$ 의 상수배로 완전히 무너지는 경우를 다룬다. 반대 끝은 $\bar f$ 가 $\mathbb F\_p[x]$ 에서 기약인 경우다. $p\nmid a_n$ 이고 $\bar f$ 가 $\mathbb F\_p[x]$ 에서 기약이면 $f$ 는 $\mathbb Q[x]$ 에서 기약이다. $f=gh$ 이면 $\bar f=\bar g\bar h$ 이고 차수가 보존되기 때문이다.
+Eisenstein 판정법은 $\bar f$ 가 $x^n$ 의 상수배로 완전히 무너지는 경우를 다룬다. 반대 끝은 $\bar f$ 가 $\mathbb F_p[x]$ 에서 기약인 경우다. $p\nmid a_n$ 이고 $\bar f$ 가 $\mathbb F_p[x]$ 에서 기약이면 $f$ 는 $\mathbb Q[x]$ 에서 기약이다. $f=gh$ 이면 $\bar f=\bar g\bar h$ 이고 차수가 보존되기 때문이다.
 
-$x^3-x-1$ 은 어느 소수에서도 Eisenstein 다항식이 아니다. 상수항 $-1$ 을 나누는 소수가 없기 때문이다. 법 $2$ 로 줄이면 $x^3+x+1$ 이고, $\mathbb F\_2$ 의 두 원소 $0,1$ 에서 값이 $1$ 이라 근이 없다. 삼차식이 근이 없으면 기약이므로 $x^3-x-1$ 은 $\mathbb Q[x]$ 에서 기약이다.
+$x^3-x-1$ 은 어느 소수에서도 Eisenstein 다항식이 아니다. 상수항 $-1$ 을 나누는 소수가 없기 때문이다. 법 $2$ 로 줄이면 $x^3+x+1$ 이고, $\mathbb F_2$ 의 두 원소 $0,1$ 에서 값이 $1$ 이라 근이 없다. 삼차식이 근이 없으면 기약이므로 $x^3-x-1$ 은 $\mathbb Q[x]$ 에서 기약이다.
 
-## Newton 다각형과의 관계
+## Newton 다각형과 관계
 
-$p$ 에서의 Eisenstein 다항식은 [Newton 다각형](newton-polygon.md)이 점 $(0,1)$ 과 $(n,0)$ 을 잇는 선분 하나인 다항식이다. 그 선분 위에 정수 좌표 점이 끝점 둘뿐이므로 [p 진수](p-adic-numbers.md)체 $\mathbb Q\_p$ 위에서도 기약이고, 근 $\alpha$ 의 $p$ 진 부치는 $1/n$ 이다.
+$p$ 에 대한 Eisenstein 다항식은 [Newton 다각형](newton-polygon.md)이 점 $(0,1)$ 과 $(n,0)$ 을 잇는 선분 하나인 다항식이다. 그 선분 위에 정수 좌표 점이 끝점 둘뿐이므로 [p 진수](p-adic-numbers.md)체 $\mathbb Q_p$ 위에서도 기약이고, 근 $\alpha$ 의 $p$ 진 부치는 $1/n$ 이다.
 
 # 활용
 
 - [원분체](cyclotomic-fields.md). $\Phi_p$ 가 기약이므로 원시 $p$ 제곱근 $\zeta_p$ 의 [최소다항식](minimal-polynomial.md)이 $\Phi_p$ 이고 $\lbrack\mathbb Q(\zeta_p):\mathbb Q\rbrack=p-1$ 이다.
 - [체의 확대](field-extensions.md). $x^n-2$ 가 기약이므로 $\lbrack\mathbb Q(\sqrt[n]2):\mathbb Q\rbrack=n$ 이다. 따라서 $\mathbb Q$ 에는 모든 차수 $n$ 의 확대가 존재한다.
-- 국소체의 완전분기 확대(totally ramified extension). $\mathbb Q\_p$ 위의 Eisenstein 다항식의 근 하나를 붙인 확대는 분기지수가 차수와 같은 확대이고, 역으로 완전분기 확대는 균등화원(uniformizer)의 최소다항식으로 Eisenstein 다항식을 가진다[^3]. [국소 유체론](local-class-field-theory.md)의 Lubin–Tate 확대가 이 꼴로 구성된다.
+- 국소체의 완전분기 확대(totally ramified extension). $\mathbb Q_p$ 위의 Eisenstein 다항식의 근 하나를 더한 확대는 분기지수가 차수와 같은 확대이고, 역으로 완전분기 확대는 균등화원(uniformizer)의 최소다항식으로 Eisenstein 다항식을 가진다[^3]. [국소 유체론](local-class-field-theory.md)의 Lubin–Tate 확대가 이 꼴로 구성된다.
 
 [^1]: S. Lang, *Algebra*, 3rd ed., Springer GTM 211, Chapter IV §2. Gauss 보조정리와 그 따름정리.
+
 [^2]: D. S. Dummit, R. M. Foote, *Abstract Algebra*, 3rd ed., Wiley, 2004, §9.4 Proposition 13 과 Corollary 14.
+
 [^3]: J.-P. Serre, *Local Fields*, Springer GTM 67, Chapter I §6. 완전분기 확대와 Eisenstein 다항식.
 
 # 연관 문서

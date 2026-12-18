@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 47 / 296. 다음 문서는 48번 toric-varieties.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 57 / 296. 다음 문서는 58번 error-correcting-codes.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -55,6 +55,16 @@
 | garside-normal-form | aligned 를 gathered 로, 되었다 둘 |
 | amenable-groups | 밑줄 이스케이프 전부, 한 줄 표시식, 인라인 분수, 정리 표기 넷, 인용 위치, 자유군 조각 정의 보탬 |
 | folner-functions | 자리, 한 줄 표시식 넷, 정리 표기, 증명의 요지 |
+| toric-varieties | 밑줄 이스케이프, text 표시식, 정리 표기, 증명의 요지, qquad |
+| toric-ideals | qquad, 밑줄 이스케이프, 증명 시작 문장, 각주 간격 |
+| unique-factorization-domains | text 포함 사슬 표시식을 문장으로, tfrac, 자리 |
+| euclidean-domains | 정의를 문장과 표시식으로, quad 표시식, 붙이다, tfrac |
+| gauss-lemma-polynomials | tfrac, 밑줄 이스케이프, 표시식 도입 |
+| eisenstein-criterion | 등식 넷을 gathered 로, qquad, 밑줄 이스케이프, 합의 범위 |
+| rational-root-theorem | tfrac, qquad, 표시식 도입 |
+| field-extensions | 긴 인라인 식, 분해체 곱의 범위, 정리 표기, 밑줄 이스케이프 |
+| finite-fields | 밑줄 이스케이프 전부, qquad, 증명 개요, 따름정리, 합의 범위, 긴 인라인 식 둘 |
+| abelian-varieties | 긴 인라인 식, 표시식 뒤 조사 다섯, 정리 표기, 끝 표시, 밑줄 이스케이프 |
 
 ## 남긴 문제
 
