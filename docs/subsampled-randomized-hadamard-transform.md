@@ -8,9 +8,9 @@
 
 $y=e_1=(1,0,0,0)$ 에서 성분 하나를 똑같은 확률로 골라 길이를 짐작한다. 고른 성분에 $\sqrt4=2$ 를 곱하면 길이 제곱의 기댓값이 $\Vert y\Vert^2=1$ 이 되지만, 실제 값은 확률 $1/4$ 로 $4$, 확률 $3/4$ 로 $0$ 이다. 한 성분에 몰린 벡터는 고르기만으로 길이를 알 수 없다.
 
-Walsh–Hadamard 변환의 행렬 $H_4$ 를 $2$ 로 나누면 직교행렬이다. $\frac12H_4e_1=\frac12(1,1,1,1)$ 은 길이가 그대로 $1$ 이고 성분이 고르게 퍼졌다. 이 벡터에서 어느 성분을 골라 $2$ 를 곱해도 값이 $\pm 1$ 이라 길이 제곱이 정확히 $1$ 이다.
+Walsh–Hadamard 변환의 행렬 $H_4$ 를 $2$ 로 나누면 직교행렬이다. $H_4e_1/2=(1,1,1,1)/2$ 은 길이가 그대로 $1$ 이고 성분이 고르게 퍼졌다. 이 벡터에서 어느 성분을 골라 $2$ 를 곱해도 값이 $\pm 1$ 이라 길이 제곱이 정확히 $1$ 이다.
 
-$H_4$ 의 열도 성분이 고른 벡터이므로, $y=\frac12(1,1,1,1)$ 처럼 $H_4$ 의 열과 평행한 벡터는 $\frac12H_4$ 가 $e_1$ 하나에 몰아 버린다. 성분 부호를 무작위로 먼저 바꾸면 어느 고정된 벡터도 높은 확률로 $H_4$ 의 열과 평행하지 않게 된다. 그래서 부호 바꾸기, 섞기, 고르기의 순서로 한다.
+$H_4$ 의 열도 성분이 고른 벡터이므로, $y=(1,1,1,1)/2$ 처럼 $H_4$ 의 열과 평행한 벡터는 $H_4/2$ 가 $e_1$ 하나에 몰아 버린다. 성분 부호를 무작위로 먼저 바꾸면 어느 고정된 벡터도 높은 확률로 $H_4$ 의 열과 평행하지 않게 된다. 그래서 부호 바꾸기, 섞기, 고르기의 순서로 한다.
 
 # 정의
 
@@ -28,7 +28,7 @@ $HDy$ 는 고속 Walsh–Hadamard 변환으로 $O(n\log n)$ 에 계산된다. �
 
 ## 레버리지 점수의 평탄화
 
-$U$ 가 열이 정규직교인 $n\times d$ 행렬이면, 확률 $1-\delta$ 이상으로 $HDU$ 의 모든 행이 다음을 만족한다[^1].
+$U$ 가 열이 정규직교인 $n\times d$ 행렬이면, 확률 $1-\delta$ 이상으로 $HDU$ 의 모든 행이 다음 부등식을 만족한다[^1].
 
 $$
 \Vert e_i^{\mathsf T}HDU\Vert^2\le\frac1n\Bigl(\sqrt d+\sqrt{8\log(n/\delta)}\Bigr)^2
@@ -36,17 +36,17 @@ $$
 
 $HD$ 는 직교행렬이므로 $HDU$ 의 열공간은 $HDA$ 의 열공간이고, 위 값은 $HDA$ 의 각 행의 [레버리지 점수](leverage-score-sampling.md)다. 레버리지 합이 $d$ 이므로 평균은 $d/n$ 이고, 위 상한은 그 평균의 로그배 안이다. 곧 결맞음 $\mu$ 가 $O(1+\log(n/\delta)/d)$ 이다.
 
-증명의 요지. 고정된 $i$ 에서 $e_i^{\mathsf T}HDU$ 는 $D$ 의 대각 성분 $n$ 개에 대한 함수이고, 각 성분이 이 벡터의 길이에 주는 영향이 $1/\sqrt n$ 배로 작다. 그래서 길이가 평균 $\sqrt{d/n}$ 근처에 집중한다. $n$ 개의 행에 합집합 상한을 쓰면 $\log(n/\delta)$ 이 나온다.
+증명은 고정된 $i$ 에서 $e_i^{\mathsf T}HDU$ 를 $D$ 의 대각 성분 $n$ 개에 대한 함수로 보는 데서 시작한다. 각 성분이 이 벡터의 길이에 주는 영향은 $1/\sqrt n$ 배로 작다. 그래서 길이가 평균 $\sqrt{d/n}$ 근처에 집중한다. $n$ 개의 행에 합집합 상한을 쓰면 $\log(n/\delta)$ 이 나온다.
 
 ## 부분공간 매장
 
 $m\ge C\bigl(\sqrt d+\sqrt{\log(n/\delta)}\bigr)^2\log(d/\delta)/\varepsilon^2$ 이면 $S$ 는 확률 $1-2\delta$ 이상으로 $U$ 의 열공간의 $\varepsilon$ [부분공간 매장](subspace-embeddings.md)이다. $C$ 는 절대상수다[^1].
 
-증명의 요지. 평탄화 뒤에는 모든 행의 레버리지가 거의 같으므로, 똑같은 확률로 고르는 것이 레버리지 점수 표본추출과 상수배 안에서 같다. 레버리지 점수 표본추출의 [행렬 Chernoff 부등식](matrix-chernoff-inequality.md) 논증에서 항의 상한 $d/m$ 이 평탄화 상한의 $n$ 배를 $m$ 으로 나눈 값으로 바뀐다.
+증명은 평탄화 뒤에 모든 행의 레버리지가 거의 같다는 데서 시작한다. 그래서 똑같은 확률로 고르는 것이 레버리지 점수 표본추출과 상수배 안에서 같다. 레버리지 점수 표본추출의 [행렬 Chernoff 부등식](matrix-chernoff-inequality.md) 논증에서 항의 상한 $d/m$ 이 평탄화 상한의 $n$ 배를 $m$ 으로 나눈 값으로 바뀐다.
 
-## 다른 스케치와의 비교
+## 다른 스케치와 비교
 
-$n\times d$ 행렬을 $m$ 행으로 줄이는 비용과 필요한 $m$ 은 다음과 같다. $\log$ 인수와 $\delta$ 는 뺀 크기다.
+$n\times d$ 행렬을 $m$ 행으로 줄이는 비용과 필요한 $m$ 을 아래 표에 적는다. $\log$ 인수와 $\delta$ 는 뺀 크기다.
 
 | 스케치 | 줄이는 비용 | 필요한 행의 수 |
 | --- | --- | --- |
@@ -61,7 +61,9 @@ $n\times d$ 행렬을 $m$ 행으로 줄이는 비용과 필요한 $m$ 은 다음
 - 빠른 Johnson–Lindenstrauss 변환. 점 유한 개의 거리를 지키는 [Johnson–Lindenstrauss 보조정리](johnson-lindenstrauss-lemma.md)의 사상을 Gauss 행렬 대신 이 꼴로 만들면 점 하나를 옮기는 비용이 $O(n\log n)$ 이다.
 
 [^1]: J. A. Tropp, "Improved analysis of the subsampled randomized Hadamard transform", *Advances in Adaptive Data Analysis* 3 (2011), 115–126.
+
 [^2]: N. Halko, P.-G. Martinsson and J. A. Tropp, "Finding structure with randomness: probabilistic algorithms for constructing approximate matrix decompositions", *SIAM Review* 53 (2011), 217–288.
+
 [^3]: H. Avron, P. Maymounkov and S. Toledo, "Blendenpik: supercharging LAPACK's least-squares solver", *SIAM Journal on Scientific Computing* 32 (2010), 1217–1236.
 
 # 연관 문서

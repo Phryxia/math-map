@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 239 / 272. 다음 문서는 240번 sarason-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 249 / 272. 다음 문서는 250번 davis-kahan-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -247,6 +247,16 @@
 | von-neumann-algebras | qquad 둘을 gathered 로, text, 정리 표지, 증명의 요지, 로의, mathrm 뒤 밑줄, 각주 간격 |
 | von-neumann-inequality | 밑줄 이스케이프 다수, qquad 를 gathered 로, 에서의 셋, 로의 둘, 자리, 정리 표지 셋, 증명의 요지 둘, 압축 노름 방향 오류, 각주 간격 |
 | bidisk-pick-interpolation | 밑줄 이스케이프 다수, tfrac, 인라인 frac, 괄호 뒤 밑줄, 정리 표지, 로의, 다음이 셋, 각주 간격 |
+| sarason-theorem | 밑줄 이스케이프, 다음 세 식과 두 식을 gathered 로, 다음 행렬, 로의 사영, 괄호 뒤 밑줄, 정리 표지, 증명의 요지, 각주 간격 |
+| wahba-problem | 되었다, 인라인 합, 표시 합의 첨자, 다음 행렬 셋, 정리 표지, 증명의 요지, 와의 제목, 각주 간격 |
+| subsampled-randomized-hadamard-transform | 인라인 frac, 다음 부등식, 증명의 요지 둘, 와의 제목, 다음과 같이, 각주 간격 |
+| artificial-compressibility-method | 붙여 둘, 자리, aligned 를 gathered 로, 밑줄 이스케이프, 정리 표지, 인라인 frac, 다음 식 셋, 인용 위치 |
+| nuclear-spaces | 인라인 합, 표시 합의 첨자, qquad 조건을 문장으로, 밑줄 이스케이프, 에서의 제목, 에서의, tfrac |
+| weak-topology | 다음 값, 표시 합의 첨자, 다음 집합, 에서의 둘, 와의 제목, 다음이, 에서의 제목, 각주 간격 |
+| welch-bound | tfrac 다수, 다음을, 정리 표지, 증명의 요지, 표시 합의 첨자 둘, 에서의 제목 |
+| weno-schemes | 밑줄 이스케이프 다수, 인라인 frac, qquad 둘을 gathered 로, 다음이다 둘, 표시 합의 첨자, 인라인 합 둘, 에서의 제목, 인용 위치, 경계값 첨자 렌더 오류 |
+| subfactors | mathrm 뒤 밑줄, 이때 꼴 표시식 둘, 붙인 둘, tfrac 대신 인라인 frac, 로의 둘, 인라인 합, qquad 둘을 gathered 로, 정리 문장 뒤 이고, 증명의 요지, text, 각주 간격 |
+| weyl-eigenvalue-inequality | qquad 둘을 gathered 로, 표시식 뒤 로 쓴다와 이다 다섯, 밑줄 이스케이프 다수, 증명의 요지 둘, 인라인 합, 표시 합의 첨자, 되었다 |
 
 ## 남긴 문제
 
