@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 259 / 272. 다음 문서는 260번 banach-alaoglu.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 269 / 272. 다음 문서는 270번 uniformly-convex-spaces.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -267,6 +267,16 @@
 | wilkinson-polynomial | qquad 를 gathered 로, 표시 곱과 합의 첨자, 인라인 곱과 합, 다음이 성립, 동반행렬 도입, 자리, 긴 인라인 식, 각주 간격 |
 | colleague-matrix | 밑줄 이스케이프, qquad 와 tfrac 을 gathered 로, 다음과 같다, 인라인 frac 다수, 인라인 합 셋, 증명의 요지, 표시식 뒤 이다와 만족하는, 각주 간격 |
 | wold-decomposition | 다음과 같이, 자리, 인라인 합, qquad 를 gathered 로, 증명의 요지, 이어 붙이면, 로의 사영, 표시 합의 첨자, 각주 간격 |
+| banach-alaoglu | 표시식 도입, 인라인 합, 평가 사상과 선형 조건을 gathered 로, 정리 제목, 증명의 요지, 표시 곱과 합의 첨자, 밑줄 이스케이프, 에서의, 각주 간격 |
+| div-curl-lemma | 밑줄 이스케이프, 인라인 div 합, 정리 표기, 표시식 도입, 와의 제목, 붙으면, 과의 쌍대성, H^{-1}_loc 렌더 |
+| homogenization | 밑줄 이스케이프, tfrac, 정리 표기, 증명의 요지, 표시식 뒤 등호 문장, 인라인 교정자 합, mathrm div 첨자 |
+| h-convergence | tfrac, 조건을 gathered 로, text 표시식, 자리, 정리 표기, 긴 인라인 등식, 1차원 H 극한 표시식, 와의 제목 |
+| hashin-shtrikman-bounds | aligned 를 gathered 로, 자리, 정리 표기, 증명의 요지 둘, Keller–Dykhne 등식 도입 |
+| krein-smulian-theorem | 인라인 합, 와의 짝, 정리 표기, 로의 사상, 와의 교집합, 각주 간격 |
+| reflexive-spaces | 밑줄 이스케이프, 인라인 합, J 정의 표시식, sup 문장, 인용 위치 |
+| goldstine-theorem | 인라인 합, 정리 표기, 증명의 요지, 모순 부분을 표시식으로, 각주 간격 |
+| james-basis-theorem | 자리, 인라인 합, 표시식 도입, 정리 표기, 증명의 요지 둘, 부호 합 문장, 각주 간격 |
+| stochastic-homogenization | tfrac, 에서의, 표시식 도입, 정리 표기, 증명의 요지 둘, 자리 |
 
 ## 남긴 문제
 

@@ -8,7 +8,7 @@
 
 $c_0$ 의 단위벡터 $e_n$ 으로 부분합 $S_N=e_1+\cdots+e_N$ 을 만든다. 최댓값 노름으로 $\Vert S_N\Vert=1$ 이라 부분합은 유계이지만, $\Vert S_M-S_N\Vert=1$ 이어서 수렴하지 않는다. 계수 $(1,1,1,\dots)$ 는 $c_0$ 의 원소가 아니고 $\ell^\infty$ 의 원소다. [반사 공간](reflexive-spaces.md) 문서의 표준 매장으로 보면 $\ell^\infty$ 는 $c_0$ 의 이중쌍대이므로, $c_0$ 는 이중쌍대의 원소 $(1,1,1,\dots)$ 를 놓친다.
 
-$\ell^1$ 에서는 반대쪽이 막힌다. 모든 자리를 더하는 범함수 $f(x)=\sum_nx_n$ 은 $\ell^\infty=(\ell^1)^\ast$ 의 원소 $(1,1,1,\dots)$ 이다. $N$ 번째 뒤의 자리에만 값이 있는 $x$ 로 $f$ 를 재면 $f(e_{N+1})=1$ 이라, $f$ 의 크기는 끝부분에서 줄지 않는다. 좌표 범함수의 유한 일차결합은 끝부분에서 $0$ 이므로 $f$ 에 노름으로 가까워질 수 없고, 좌표 범함수는 $(\ell^1)^\ast$ 를 다 덮지 못한다.
+$\ell^1$ 에서는 반대쪽이 막힌다. 모든 좌표를 더하는 범함수 $f$ 는 $\ell^\infty=(\ell^1)^\ast$ 의 원소 $(1,1,1,\dots)$ 이다. $N$ 번째 뒤의 좌표에만 값이 있는 $x$ 로 $f$ 를 재면 $f(e_{N+1})=1$ 이라, $f$ 의 크기는 끝부분에서 줄지 않는다. 좌표 범함수의 유한 일차결합은 끝부분에서 $0$ 이므로 $f$ 에 노름으로 가까워질 수 없고, 좌표 범함수는 $(\ell^1)^\ast$ 를 다 덮지 못한다.
 
 $1\lt p\lt\infty$ 의 $\ell^p$ 에서는 두 막힘이 모두 없다. 부분합이 유계이면 계수가 $\ell^p$ 에 있어 급수가 수렴하고, $(\ell^p)^\ast=\ell^q$ 의 원소는 끝부분의 노름이 $0$ 으로 간다.
 
@@ -18,13 +18,13 @@ Banach 공간 $X$ 의 Schauder 기저 $(e_n)$, 좌표 범함수 $(e_n^\ast)$, �
 
 ## 유계 완비 기저
 
-스칼라열 $(a_n)$ 에서 $\sup_N\Vert\sum_{n\le N}a_ne_n\Vert\lt\infty$ 이면 언제나 $\sum_na_ne_n$ 이 수렴할 때, $(e_n)$ 을 **유계 완비 기저(boundedly complete basis)** 라 한다.
+스칼라열 $(a_n)$ 에서 부분합 $a_1e_1+\cdots+a_Ne_N$ 의 노름이 $N$ 에 대해 유계이면 언제나 급수 $a_1e_1+a_2e_2+\cdots$ 가 수렴할 때, $(e_n)$ 을 **유계 완비 기저(boundedly complete basis)** 라 한다.
 
-예. $\ell^1$ 의 단위벡터열은 유계 완비다. 부분합이 유계이면 $\sum_n\vert a_n\vert\lt\infty$ 이기 때문이다. $c_0$ 의 단위벡터열은 직관 절의 $a_n=1$ 때문에 유계 완비가 아니다.
+예. $\ell^1$ 의 단위벡터열은 유계 완비다. 부분합이 유계이면 $\vert a_n\vert$ 의 합이 유한하기 때문이다. $c_0$ 의 단위벡터열은 직관 절의 $a_n=1$ 때문에 유계 완비가 아니다.
 
 ## 수축 기저
 
-모든 $f\in X^\ast$ 에서 다음이 성립하면 $(e_n)$ 을 **수축 기저(shrinking basis)** 라 한다.
+모든 $f\in X^\ast$ 에서 다음 극한이 성립하면 $(e_n)$ 을 **수축 기저(shrinking basis)** 라 한다.
 
 $$
 \lim_{N\to\infty}\Vert f\vert_{\overline{\mathrm{span}}\lbrace e_n:n\gt N\rbrace}\Vert=0
@@ -38,11 +38,11 @@ $f$ 를 $N$ 번째 뒤의 기저벡터들이 생성하는 닫힌 부분공간으
 
 ## 반사성의 판정
 
-정리. Schauder 기저 $(e_n)$ 이 있는 Banach 공간 $X$ 가 반사적인 것은 $(e_n)$ 이 수축 기저이면서 유계 완비 기저인 것과 동치다[^1].
+Schauder 기저 $(e_n)$ 이 있는 Banach 공간 $X$ 가 반사적인 것은 $(e_n)$ 이 수축 기저이면서 유계 완비 기저인 것과 동치다[^1].
 
-증명의 요지. 수축 기저이면 $(e_n^\ast)$ 가 $X^\ast$ 의 기저이므로, $F\in X^{\ast\ast}$ 는 값 $a_n=F(e_n^\ast)$ 로 정해진다. $g\in X^\ast$ 에 대해 $g(\sum_{n\le N}a_ne_n)=F(P_N^\ast g)$ 이므로 부분합의 노름은 $K\Vert F\Vert$ 이하이고, $K$ 는 기저 상수다. 유계 완비이므로 $x=\sum_na_ne_n$ 이 수렴하고, $x$ 와 $F$ 는 $X^\ast$ 의 기저 위에서 같은 값을 가져 $F$ 는 $x$ 의 표준 매장이다.
+증명은 수축 기저이면 $(e_n^\ast)$ 가 $X^\ast$ 의 기저라는 데서 시작한다. 그래서 $F\in X^{\ast\ast}$ 는 값 $a_n=F(e_n^\ast)$ 로 정해진다. $g\in X^\ast$ 를 부분합 $S_N=a_1e_1+\cdots+a_Ne_N$ 에 쓴 값은 $F(P_N^\ast g)$ 이므로 부분합의 노름은 $K\Vert F\Vert$ 이하이고, $K$ 는 기저 상수다. 유계 완비이므로 급수의 합 $x$ 가 수렴하고, $x$ 와 $F$ 는 $X^\ast$ 의 기저 위에서 같은 값을 가져 $F$ 는 $x$ 의 표준 매장이다.
 
-반대 방향에서는 반사 공간의 유계열이 약수렴하는 부분열을 갖는다는 것을 쓴다. 부분합 $S_N=\sum_{n\le N}a_ne_n$ 이 유계이면 약수렴하는 부분열의 극한 $x$ 에서 $e_n^\ast(x)=a_n$ 이므로, $\sum_na_ne_n$ 은 $x$ 의 기저 전개로 수렴한다. 수축이 아니면 $f\in X^\ast$ 와 $\varepsilon\gt 0$ 이 있어 지지가 점점 뒤로 가는 노름 $1$ 의 블록 $u_k$ 에서 $f(u_k)\gt\varepsilon$ 이다. 좌표마다 $u_k$ 는 $0$ 으로 가므로 약한 극한은 $0$ 뿐이어서 모순이다.
+반대 방향에서는 반사 공간의 유계열이 약수렴하는 부분열을 갖는다는 것을 쓴다. 부분합 $S_N=a_1e_1+\cdots+a_Ne_N$ 이 유계이면 약수렴하는 부분열의 극한 $x$ 에서 $e_n^\ast(x)=a_n$ 이므로, 급수는 $x$ 의 기저 전개로 수렴한다. 수축이 아니면 $f\in X^\ast$ 와 $\varepsilon\gt 0$ 이 있어 지지가 점점 뒤로 가는 노름 $1$ 의 블록 $u_k$ 에서 $f(u_k)\gt\varepsilon$ 이다. 좌표마다 $u_k$ 는 $0$ 으로 가므로 약한 극한은 $0$ 뿐이어서 모순이다.
 
 ## 쌍대 기저
 
@@ -52,14 +52,14 @@ $(e_n)$ 이 수축 기저이면 $(e_n^\ast)$ 는 $X^\ast$ 의 유계 완비 기�
 
 ## 무조건 기저
 
-정리. Schauder 기저 문서의 무조건 기저 $(e_n)$ 에서 다음이 성립한다[^1].
+Schauder 기저 문서의 무조건 기저 $(e_n)$ 에서 다음 두 명제가 성립한다[^1].
 
 - $(e_n)$ 이 유계 완비가 아니면 $X$ 는 $c_0$ 와 동형인 부분공간을 갖는다.
 - $(e_n)$ 이 수축 기저가 아니면 $X$ 는 $\ell^1$ 과 동형인 부분공간을 갖는다.
 
 따라서 무조건 기저가 있는 Banach 공간은 $c_0$ 와도 $\ell^1$ 과도 동형인 부분공간을 갖지 않을 때, 그리고 그때에만 반사적이다.
 
-증명의 요지. 유계 완비가 아니면 부분합이 유계인데 수렴하지 않는 급수가 있고, 그 급수에서 노름이 $\varepsilon$ 이상인 블록 $u_k$ 들을 고를 수 있다. 무조건 상수로 $\Vert\sum_k\varepsilon_ku_k\Vert$ 가 부호와 상관없이 유계이므로 $\Vert\sum_kc_ku_k\Vert$ 는 $\max_k\vert c_k\vert$ 와 동치인 노름이 되고, $(u_k)$ 가 생성하는 공간이 $c_0$ 와 동형이다. 수축이 아닌 경우는 쌍대 쪽에서 같은 논법으로 $\ell^1$ 을 얻는다.
+증명은 유계 완비가 아니면 부분합이 유계인데 수렴하지 않는 급수가 있다는 데서 시작한다. 그 급수에서 노름이 $\varepsilon$ 이상인 블록 $u_k$ 들을 고를 수 있다. 무조건 상수로, 각 $u_k$ 에 부호 $\varepsilon_k=\pm 1$ 을 곱해 더한 합의 노름이 부호와 상관없이 유계다. 그래서 $c_ku_k$ 를 더한 합의 노름은 $\vert c_k\vert$ 의 최댓값과 동치인 노름이 되고, $(u_k)$ 가 생성하는 공간이 $c_0$ 와 동형이다. 수축이 아닌 경우는 쌍대 쪽에서 같은 논법으로 $\ell^1$ 을 얻는다.
 
 ## James 공간
 
@@ -72,7 +72,9 @@ $c_0$ 도 $\ell^1$ 도 부분공간으로 갖지 않는데 반사적이 아닌 �
 - 무조건 기저가 없는 공간. $L^1\lbrack 0,1\rbrack$ 은 $c_0$ 와 동형인 부분공간을 갖지 않으므로, 무조건 기저가 있다면 그것이 유계 완비이고 $L^1\lbrack 0,1\rbrack$ 이 어떤 쌍대 공간과 동형이 된다. $L^1\lbrack 0,1\rbrack$ 은 어떤 쌍대 공간과도 동형이 아니므로 무조건 기저가 없다[^3].
 
 [^1]: R. C. James, "Bases and reflexivity of Banach spaces", Annals of Mathematics 52 (1950), 518–527.
+
 [^2]: R. C. James, "A non-reflexive Banach space isometric with its second conjugate space", Proceedings of the National Academy of Sciences 37 (1951), 174–177.
+
 [^3]: F. Albiac, N. J. Kalton, *Topics in Banach Space Theory*, Graduate Texts in Mathematics 233, Springer (2006), 3장.
 
 # 연관 문서

@@ -10,7 +10,7 @@
 
 칸의 폭을 $\varepsilon$ 이라 하고, $j$ 번째 칸의 전도율 $a_j$ 를 독립인 동전 던지기로 $1$ 이나 $4$ 로 정한다. 막대 위의 전도율은 $a_\varepsilon(x)=a_{\lfloor x/\varepsilon\rfloor}$ 다. [H 수렴](h-convergence.md)의 1차원 공식에 따르면, $1/a_\varepsilon$ 이 어떤 함수로 약별 수렴할 때 그 함수의 역수가 극한 전도율이다.
 
-구간 $\lbrack s,t\rbrack$ 위에서 $1/a_\varepsilon$ 의 적분은 그 구간에 든 약 $(t-s)/\varepsilon$ 개 칸의 $1/a_j$ 에 $\varepsilon$ 을 곱해 더한 값이다. [큰 수의 법칙](law-of-large-numbers.md)으로 이 값은 거의 확실하게 $(t-s)$ 에 기댓값 $E\lbrack 1/a\rbrack=\tfrac12\cdot 1+\tfrac12\cdot\tfrac14=\tfrac58$ 을 곱한 값으로 간다. 그러므로 $1/a_\varepsilon$ 은 상수 $5/8$ 로 약별 수렴하고, 극한 전도율은 거의 모든 동전열에서 $8/5$ 다.
+구간 $\lbrack s,t\rbrack$ 위에서 $1/a_\varepsilon$ 의 적분은 그 구간에 든 약 $(t-s)/\varepsilon$ 개 칸의 $1/a_j$ 에 $\varepsilon$ 을 곱해 더한 값이다. [큰 수의 법칙](law-of-large-numbers.md)으로 이 값은 거의 확실하게 $(t-s)$ 에 기댓값 $E\lbrack 1/a\rbrack=1/2+1/8=5/8$ 을 곱한 값으로 간다. 그러므로 $1/a_\varepsilon$ 은 상수 $5/8$ 로 약별 수렴하고, 극한 전도율은 거의 모든 동전열에서 $8/5$ 다.
 
 극한이 무작위가 아닌 상수인 까닭은 평균을 내는 칸이 점점 많아지기 때문이다. 2차원 이상에서는 극한 계수를 $1/a$ 의 평균으로 적는 공식이 없다. 주기 균질화에서 한 주기 위의 셀 문제를 풀었듯이, 무작위 배치 전체를 하나의 공간으로 보고 그 위에서 셀 문제를 푼다.
 
@@ -26,7 +26,7 @@ $(\Omega,\mathcal F,P)$ 는 확률공간이고, $\mathbb R^n$ 의 각 원소 $x$
 
 ## 교정자와 균질화 계수
 
-함수 $\varphi:\Omega\to\mathbb R$ 에서 $x\mapsto\varphi(\tau_x\omega)$ 의 기울기를 $x=0$ 에서 잰 장을 $D\varphi$ 라 한다. $L^2_{\mathrm{pot}}$ 은 매끄러운 $\varphi$ 의 $D\varphi$ 들이 이루는 집합의 $L^2(\Omega)^n$ 에서의 닫힘이다. 벡터 $e\in\mathbb R^n$ 마다 **교정자(corrector)** 의 기울기 $\xi_e\in L^2_{\mathrm{pot}}$ 는 모든 $\eta\in L^2_{\mathrm{pot}}$ 에서 다음을 만족하는 원소다.
+함수 $\varphi:\Omega\to\mathbb R$ 에서 $x\mapsto\varphi(\tau_x\omega)$ 의 기울기를 $x=0$ 에서 잰 장을 $D\varphi$ 라 한다. $L^2_{\mathrm{pot}}$ 은 매끄러운 $\varphi$ 의 $D\varphi$ 들이 이루는 집합을 $L^2(\Omega)^n$ 안에서 닫은 것이다. 벡터 $e\in\mathbb R^n$ 마다 **교정자(corrector)** 의 기울기 $\xi_e\in L^2_{\mathrm{pot}}$ 는 모든 $\eta\in L^2_{\mathrm{pot}}$ 에서 다음 등식을 만족하는 원소다.
 
 $$
 E\bigl\lbrack A_0(e+\xi_e)\cdot\eta\bigr\rbrack=0
@@ -44,13 +44,13 @@ $\Omega$ 가 원환면이면 $\xi_e$ 는 셀 문제의 해의 기울기 $\nabla_
 
 ## 확률적 균질화 정리
 
-정리(Kozlov, Papanicolaou–Varadhan). 계수가 정상이고 에르고딕이면 거의 모든 $\omega$ 에서 $A(x/\varepsilon,\omega)$ 는 $\varepsilon\to 0$ 일 때 상수 행렬 $A^\ast$ 로 H 수렴한다[^2][^3].
+Kozlov 와 Papanicolaou–Varadhan 의 정리에 따르면, 계수가 정상이고 에르고딕이면 거의 모든 $\omega$ 에서 $A(x/\varepsilon,\omega)$ 는 $\varepsilon\to 0$ 일 때 상수 행렬 $A^\ast$ 로 H 수렴한다[^2][^3].
 
-증명의 요지. $x\mapsto\xi_e(\tau_x\omega)$ 는 어떤 함수 $\chi_e(x,\omega)$ 의 기울기다. 에르고딕 정리와 $E\lbrack\xi_e\rbrack=0$ 에서 $\varepsilon\chi_e(x/\varepsilon,\omega)$ 는 거의 확실하게 국소 $L^2$ 에서 $0$ 으로 간다. 그러면 $x\cdot e+\varepsilon\chi_e(x/\varepsilon)$ 이 주기 경우의 진동 시험 함수 노릇을 하고, 흐름 $A(e+\xi_e)$ 의 극한도 에르고딕 정리로 $A^\ast e$ 다. 나머지는 [div–curl 보조정리](div-curl-lemma.md)로 하는 균질화 정리의 증명과 같다.
+증명은 $x\mapsto\xi_e(\tau_x\omega)$ 가 어떤 함수 $\chi_e(x,\omega)$ 의 기울기라는 데서 시작한다. 에르고딕 정리와 $E\lbrack\xi_e\rbrack=0$ 에서 $\varepsilon\chi_e(x/\varepsilon,\omega)$ 는 거의 확실하게 국소 $L^2$ 에서 $0$ 으로 간다. 그러면 $x\cdot e+\varepsilon\chi_e(x/\varepsilon)$ 이 주기 경우의 진동 시험 함수 노릇을 하고, 흐름 $A(e+\xi_e)$ 의 극한도 에르고딕 정리로 $A^\ast e$ 다. 나머지는 [div–curl 보조정리](div-curl-lemma.md)로 하는 균질화 정리의 증명과 같다.
 
 ## 변분 꼴과 경계
 
-대칭인 $A_0$ 에서 균질화 계수는 다음 최소화로 정해진다.
+대칭인 $A_0$ 에서 균질화 계수는 다음 최소화 식으로 정해진다.
 
 $$
 A^\ast e\cdot e=\min_{\eta\in L^2_{\mathrm{pot}}}E\bigl\lbrack A_0(e+\eta)\cdot(e+\eta)\bigr\rbrack
@@ -69,8 +69,8 @@ $\xi_e$ 는 정상이지만 $\chi_e$ 자신은 일반적으로 정상이 아니�
 # 활용
 
 - 무작위 복합 재료와 다공성 암석. 미세 구조를 통계로만 아는 재료의 유효 전도율과 유효 투과율을 $A^\ast$ 로 정한다. 수치로는 큰 상자 하나에서 셀 문제를 풀어 근사하고, 그 상자를 대표 체적 요소(representative volume element, RVE)라 한다. RVE 근사의 오차가 상자 크기에 따라 줄어드는 속도는 교정자의 크기에 달려 있다.
-- 무작위 환경의 무작위 걷기. 간선마다 무작위 전도도를 준 격자 위의 [무작위 걷기](random-walks.md)는 긴 시간 척도에서 공분산 $2A^\ast$ 인 [Brown 운동](brownian-motion.md)처럼 움직인다. [Kipnis–Varadhan 정리](kipnis-varadhan-theorem.md)가 환경에 대해 평균한 꼴을 주고, 교정자로 걷기를 마팅게일과 작은 오차로 나누는 것이 증명의 요지다.
-- [침투](percolation.md) 군집 위의 확산. 초임계 침투의 무한 군집 위에서 걷기를 균질화하면 유효 확산 계수가 나온다. 전도도가 $0$ 인 간선이 있어 계수 조건이 깨지므로 군집의 기하로 그 자리를 메운다.
+- 무작위 환경의 무작위 걷기. 간선마다 무작위 전도도를 준 격자 위의 [무작위 걷기](random-walks.md)는 긴 시간 척도에서 공분산 $2A^\ast$ 인 [Brown 운동](brownian-motion.md)처럼 움직인다. [Kipnis–Varadhan 정리](kipnis-varadhan-theorem.md)가 환경에 대해 평균한 꼴을 주고, 교정자로 걷기를 마팅게일과 작은 오차로 나누는 데서 증명이 시작한다.
+- [침투](percolation.md) 군집 위의 확산. 초임계 침투의 무한 군집 위에서 걷기를 균질화하면 유효 확산 계수가 나온다. 전도도가 $0$ 인 간선이 있어 계수 조건이 깨지므로 군집의 기하로 그 조건을 대신한다.
 
 [^1]: V. V. Jikov, S. M. Kozlov, O. A. Oleinik, *Homogenization of Differential Operators and Integral Functionals*, Springer (1994), Chapter 7.
 

@@ -12,15 +12,15 @@ H 수렴은 이런 계수의 열에도 극한 계수를 정한다. 칸이 얇아
 
 이 전도율을 $a_k(x)$ 라 한다. 칸마다 비율이 달라서 $a_k$ 는 주기함수가 아니다.
 
-방정식 $-(a_ku_k')'=f$, $u_k(0)=u_k(1)=0$ 을 본다. 흐름 $\sigma_k=a_ku_k'$ 은 $-\sigma_k'=f$ 를 만족하므로, $F(x)=\int_0^xf(t)\thinspace dt$ 로 두면 $\sigma_k=c_k-F$ 다. 기울기는 $u_k'=(c_k-F)/a_k$ 이고, 양 끝의 경계조건에서 $\int_0^1u_k'=0$ 이므로 상수 $c_k$ 는 다음과 같다.
+방정식 $-(a_ku_k')'=f$, $u_k(0)=u_k(1)=0$ 을 본다. 흐름 $\sigma_k=a_ku_k'$ 은 $-\sigma_k'=f$ 를 만족하므로, $F(x)=\int_0^xf(t)\thinspace dt$ 로 두면 $\sigma_k=c_k-F$ 다. 기울기는 $u_k'=(c_k-F)/a_k$ 이고, 양 끝의 경계조건에서 $\int_0^1u_k'=0$ 이므로 상수 $c_k$ 는 다음 값이다.
 
 $$
 c_k=\frac{\int_0^1F(x)/a_k(x)\thinspace dx}{\int_0^11/a_k(x)\thinspace dx}
 $$
 
-$k$ 가 커지면 $1/a_k$ 는 칸 하나 위의 평균으로 [약하게 수렴](weak-convergence.md)한다. 위치 $x$ 근처의 칸에서 그 평균은 $x\cdot 1+(1-x)\cdot\tfrac14=\tfrac{1+3x}{4}$ 다. 그러므로 $c_k$ 는 어떤 상수 $c$ 로 가고, $\sigma_k$ 는 $\sigma=c-F$ 로 고르게 수렴하고, $u_k'$ 은 $\sigma\cdot\tfrac{1+3x}{4}$ 로 약하게 수렴한다.
+$k$ 가 커지면 $1/a_k$ 는 칸 하나 위의 평균으로 [약하게 수렴](weak-convergence.md)한다. 위치 $x$ 근처의 칸에서 그 평균은 $x\cdot 1+(1-x)/4=(1+3x)/4$ 다. 그러므로 $c_k$ 는 어떤 상수 $c$ 로 가고, $\sigma_k$ 는 $\sigma=c-F$ 로 고르게 수렴하고, $u_k'$ 은 $\sigma(1+3x)/4$ 로 약하게 수렴한다.
 
-극한 $u$ 는 $\sigma=\tfrac{4}{1+3x}u'$ 과 $-\sigma'=f$ 를 만족한다. 막대는 전도율 $a^\ast(x)=4/(1+3x)$ 인 한 재료처럼 행동한다. $x=1/2$ 에서 이 값은 균질화의 층 막대와 같은 $8/5$ 이고, $a_k$ 의 칸 평균 $4-3x$ 와는 다르다.
+극한 $u$ 는 $\sigma=4u'/(1+3x)$ 과 $-\sigma'=f$ 를 만족한다. 막대는 전도율 $a^\ast(x)=4/(1+3x)$ 인 한 재료처럼 행동한다. $x=1/2$ 에서 이 값은 균질화의 층 막대와 같은 $8/5$ 이고, $a_k$ 의 칸 평균 $4-3x$ 와는 다르다.
 
 이 계산은 주기를 쓰지 않았다. 극한 계수는 해의 극한과 흐름의 극한을 잇는 관계로 정해졌다.
 
@@ -28,31 +28,43 @@ $k$ 가 커지면 $1/a_k$ 는 칸 하나 위의 평균으로 [약하게 수렴](
 
 ## 계수의 집합
 
-$\Omega\subset\mathbb R^n$ 은 유계 열린집합이고 $0\lt\alpha\le\beta$ 다. $M(\alpha,\beta;\Omega)$ 는 다음을 거의 모든 $x\in\Omega$ 와 모든 $\xi\in\mathbb R^n$ 에서 만족하는 가측 행렬값 함수 $A:\Omega\to\mathbb R^{n\times n}$ 의 집합이다.
+$\Omega\subset\mathbb R^n$ 은 유계 열린집합이고 $0\lt\alpha\le\beta$ 다. $M(\alpha,\beta;\Omega)$ 는 다음 두 부등식을 거의 모든 $x\in\Omega$ 와 모든 $\xi\in\mathbb R^n$ 에서 만족하는 가측 행렬값 함수 $A:\Omega\to\mathbb R^{n\times n}$ 의 집합이다.
 
 $$
-A(x)\xi\cdot\xi\ge\alpha\vert\xi\vert^2,\qquad A(x)\xi\cdot\xi\ge\beta^{-1}\vert A(x)\xi\vert^2
+\begin{gathered}
+A(x)\xi\cdot\xi\ge\alpha\vert\xi\vert^2\cr
+A(x)\xi\cdot\xi\ge\beta^{-1}\vert A(x)\xi\vert^2
+\end{gathered}
 $$
 
 둘째 조건에서 $\vert A(x)\xi\vert\le\beta\vert\xi\vert$ 가 나온다. 대칭인 $A$ 에서는 두 조건이 고윳값이 $\lbrack\alpha,\beta\rbrack$ 에 든다는 것과 동치다. 직관 절의 $a_k$ 는 값이 $1$ 과 $4$ 사이이므로 $M(1,4;(0,1))$ 에 든다.
 
 ## H 수렴
 
-$A_k,A^\ast\in M(\alpha,\beta;\Omega)$ 라 하자. 모든 $f\in H^{-1}(\Omega)$ 에서 다음이 성립하면 $A_k$ 가 $A^\ast$ 로 **H 수렴한다** 고 한다[^1]. $u_k\in H^1_0(\Omega)$ 는 $-\mathrm{div}(A_k\nabla u_k)=f$ 의 해이고, $u$ 는 $-\mathrm{div}(A^\ast\nabla u)=f$ 의 $H^1_0(\Omega)$ 해다. 두 해는 [Lax–Milgram 정리](lax-milgram.md)로 하나씩 있다.
+$A_k,A^\ast\in M(\alpha,\beta;\Omega)$ 라 하자. 모든 $f\in H^{-1}(\Omega)$ 에서 다음 두 약수렴이 성립하면 $A_k$ 가 $A^\ast$ 로 **H 수렴한다** 고 한다[^1].
 
 $$
-u_k\rightharpoonup u\ \text{ in } H^1_0(\Omega),\qquad A_k\nabla u_k\rightharpoonup A^\ast\nabla u\ \text{ in } L^2(\Omega)^n
+\begin{gathered}
+u_k\rightharpoonup u\cr
+A_k\nabla u_k\rightharpoonup A^\ast\nabla u
+\end{gathered}
 $$
 
-$A^\ast$ 를 $A_k$ 의 **H 극한(H-limit)** 이라 한다. 직관 절의 계산은 $a_k$ 가 $a^\ast(x)=4/(1+3x)$ 로 H 수렴한다는 것을 보인다. $f\in H^{-1}(0,1)$ 은 $g\in L^2$ 에 대해 $f=-g'$ 꼴이므로 $F$ 자리에 $-g$ 를 넣으면 같은 계산이 된다.
+첫째는 $H^1_0(\Omega)$ 에서, 둘째는 $L^2(\Omega)^n$ 에서 약하게 수렴한다는 뜻이다. $u_k\in H^1_0(\Omega)$ 는 $-\mathrm{div}(A_k\nabla u_k)=f$ 의 해이고, $u$ 는 $-\mathrm{div}(A^\ast\nabla u)=f$ 의 $H^1_0(\Omega)$ 해다. 두 해는 [Lax–Milgram 정리](lax-milgram.md)로 하나씩 있다.
+
+$A^\ast$ 를 $A_k$ 의 **H 극한(H-limit)** 이라 한다. 직관 절의 계산은 $a_k$ 가 $a^\ast(x)=4/(1+3x)$ 로 H 수렴한다는 것을 보인다. $f\in H^{-1}(0,1)$ 은 $g\in L^2$ 에 대해 $f=-g'$ 꼴이므로 $F$ 대신 $-g$ 를 넣으면 같은 계산이 된다.
 
 # 성질
 
 ## 콤팩트성 정리
 
-정리(Murat–Tartar). $M(\alpha,\beta;\Omega)$ 의 모든 열은 H 수렴하는 부분열을 가지고, 그 H 극한은 $M(\alpha,\beta;\Omega)$ 에 든다[^1].
+Murat 과 Tartar 의 콤팩트성 정리에 따르면, $M(\alpha,\beta;\Omega)$ 의 모든 열은 H 수렴하는 부분열을 가지고 그 H 극한은 $M(\alpha,\beta;\Omega)$ 에 든다[^1].
 
-증명의 요지. 해 $u_k$ 와 흐름 $A_k\nabla u_k$ 의 노름은 $f$ 의 노름의 상수배로 유계다. $H^{-1}(\Omega)$ 가 가분이므로 대각선 논법으로 모든 $f$ 에서 해와 흐름이 함께 약하게 수렴하는 부분열을 고른다. 전치 계수 $A_k^\top$ 의 방정식을 풀어 $\nabla w_k^j\rightharpoonup e_j$ 인 시험 함수 $w_k^j$ 를 만들고, 그 흐름 $A_k^\top\nabla w_k^j$ 의 약극한 $\eta^j$ 를 $A^\ast$ 의 $j$ 번째 행으로 둔다. [div–curl 보조정리](div-curl-lemma.md)를 $A_k\nabla u_k\cdot\nabla w_k^j=\nabla u_k\cdot A_k^\top\nabla w_k^j$ 의 두 쪽에 쓰면 흐름의 극한의 $j$ 성분이 $\eta^j\cdot\nabla u$ 다.
+증명은 해 $u_k$ 와 흐름 $A_k\nabla u_k$ 의 노름이 $f$ 의 노름의 상수배로 유계라는 데서 시작한다. $H^{-1}(\Omega)$ 가 가분이므로 대각선 논법으로 모든 $f$ 에서 해와 흐름이 함께 약하게 수렴하는 부분열을 고른다. 전치 계수 $A_k^\top$ 의 방정식을 풀어 $\nabla w_k^j\rightharpoonup e_j$ 인 시험 함수 $w_k^j$ 를 만들고, 그 흐름 $A_k^\top\nabla w_k^j$ 의 약극한 $\eta^j$ 를 $A^\ast$ 의 $j$ 번째 행으로 둔다. [div–curl 보조정리](div-curl-lemma.md)를 다음 등식의 두 쪽에 쓰면 흐름의 극한의 $j$ 성분이 $\eta^j\cdot\nabla u$ 다.
+
+$$
+A_k\nabla u_k\cdot\nabla w_k^j=\nabla u_k\cdot A_k^\top\nabla w_k^j
+$$
 
 ## 유일성과 국소성
 
@@ -60,35 +72,35 @@ H 극한은 하나다. $A_k$ 와 $B_k$ 가 각각 $A^\ast$ 와 $B^\ast$ 로 H �
 
 ## 에너지의 수렴
 
-$A_k$ 가 $A^\ast$ 로 H 수렴하면 해의 에너지가 수렴한다.
+$A_k$ 가 $A^\ast$ 로 H 수렴하면 다음 에너지 수렴이 성립한다.
 
 $$
 \int_\Omega A_k\nabla u_k\cdot\nabla u_k\thinspace dx\to\int_\Omega A^\ast\nabla u\cdot\nabla u\thinspace dx
 $$
 
-증명. 방정식에 $u_k$ 를 시험 함수로 넣으면 왼쪽은 $\langle f,u_k\rangle$ 이다. $u_k\rightharpoonup u$ 이므로 이 값은 $\langle f,u\rangle$ 로 가고, 그것은 극한 방정식에 $u$ 를 넣은 오른쪽이다.
+증명은 방정식에 $u_k$ 를 시험 함수로 넣는 데서 시작한다. 그러면 왼쪽은 $\langle f,u_k\rangle$ 이다. $u_k\rightharpoonup u$ 이므로 이 값은 $\langle f,u\rangle$ 로 가고, 그것은 극한 방정식에 $u$ 를 넣은 오른쪽이다.
 
 ## 1차원의 H 극한
 
-$n=1$ 에서 $a_k$ 가 H 수렴할 필요충분조건은 $1/a_k$ 가 $L^\infty$ 에서 약별 수렴하는 것이고, H 극한은 그 약별 극한의 역수다.
+$n=1$ 에서 $a_k$ 가 H 수렴할 필요충분조건은 $1/a_k$ 가 $L^\infty$ 에서 약별 수렴하는 것이다. 그 약별 극한을 $h$ 라 하면 H 극한은 다음 함수다.
 
 $$
-a^\ast=\Bigl(\mathop{\mathrm{w^\ast\text{-}lim}}\_{k\to\infty}\frac{1}{a_k}\Bigr)^{-1}
+a^\ast=\frac{1}{h}
 $$
 
 충분조건은 직관 절의 계산이다. $1/a_k$ 는 $L^\infty$ 에서 $1/\alpha$ 로 유계이므로 [Banach–Alaoglu 정리](banach-alaoglu.md)로 약별 수렴하는 부분열을 가지고, 1차원의 콤팩트성 정리는 여기서 바로 나온다. $a_k$ 자신의 약별 극한은 H 극한이 아니다. 직관 절에서 앞의 것은 $4-3x$ 이고 뒤의 것은 $4/(1+3x)$ 다.
 
-## 다른 수렴과의 비교
+## 다른 수렴과 비교
 
 $A_k$ 가 거의 모든 점에서 $A$ 로 수렴하면 $A_k$ 는 $A$ 로 H 수렴한다[^2]. 계수가 진동하지 않으면 H 극한은 점별 극한이다.
 
-정리. $A_k$ 가 대칭이고 $A_k$ 와 $A_k^{-1}$ 이 각각 $A^+$ 와 $(A^-)^{-1}$ 로 약별 수렴하면, H 극한 $A^\ast$ 는 대칭이고 이차형식의 순서로 다음을 만족한다[^2].
+$A_k$ 가 대칭이고 $A_k$ 와 $A_k^{-1}$ 이 각각 $A^+$ 와 $(A^-)^{-1}$ 로 약별 수렴하면, H 극한 $A^\ast$ 는 대칭이고 이차형식의 순서로 다음 부등식을 만족한다[^2].
 
 $$
 A^-\le A^\ast\le A^+
 $$
 
-균질화의 Voigt–Reuss 경계는 주기 계수에서의 이 부등식이다. 1차원에서는 왼쪽이 등호다.
+균질화의 Voigt–Reuss 경계는 이 부등식을 주기 계수에 쓴 경우다. 1차원에서는 왼쪽이 등호다.
 
 ## 주기 계수의 H 극한
 
