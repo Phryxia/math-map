@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 37 / 296. 다음 문서는 38번 lamplighter-groups.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 47 / 296. 다음 문서는 48번 toric-varieties.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -45,6 +45,16 @@
 | semidirect-products | 다음과 같다, 긴 인라인 식, 자리 |
 | solvable-groups | 정리 표기 다섯, 증명의 요지, 문장 끊긴 표시식 둘, 닿, 에서의, 인용 위치, 되었다, Burnside 정리 서술 바로잡음 |
 | growth-of-groups | 닿 여럿, 다음이, 합 범위를 문장으로, 각주 간격 |
+| lamplighter-groups | 자리 여럿, 붙, 표시식 안 조건을 문장으로, 각주 간격 |
+| sylow-theorems | Syl 첨자 표시식 없앰, 정리 표기 셋, 표시식 도입, 곱 범위를 문장으로, ∎, 인용 위치 |
+| frattini-subgroup | text 표시식 없앰, 다음을, 인용 위치 |
+| symmetric-groups | 닿, 자리, 곱 범위를 문장으로, 정리 표기, 증명의 요지, 인용 위치 |
+| conjugacy-classes | 인라인 교집합 풀어 씀, 합과 곱 범위를 문장으로, 정리 표기, 에서의, 자리 |
+| tits-alternative | 증명의 요지 제목, 어색한 판정 문장 |
+| iwasawa-algebra | text, 인라인 곱과 합 풀어 씀, 정리 표기 셋, ∎ 셋, 와의, 로서의, 다음과 같이 |
+| garside-normal-form | aligned 를 gathered 로, 되었다 둘 |
+| amenable-groups | 밑줄 이스케이프 전부, 한 줄 표시식, 인라인 분수, 정리 표기 넷, 인용 위치, 자유군 조각 정의 보탬 |
+| folner-functions | 자리, 한 줄 표시식 넷, 정리 표기, 증명의 요지 |
 
 ## 남긴 문제
 

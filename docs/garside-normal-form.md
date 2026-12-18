@@ -10,10 +10,13 @@ $B_3$ 의 두 낱말 $\sigma_1\sigma_2\sigma_1^{-1}$ 과 $\sigma_2^{-1}\sigma_1\
 
 역원을 없앤다. $\Delta=\sigma_1\sigma_2\sigma_1=\sigma_2\sigma_1\sigma_2$ 로 두면 $\sigma_1^{-1}=\sigma_2\sigma_1\Delta^{-1}$ 이고 $\sigma_2^{-1}=\sigma_1\sigma_2\Delta^{-1}$ 이다. 또 $\Delta^{-1}\sigma_1=\sigma_2\Delta^{-1}$, $\Delta^{-1}\sigma_2=\sigma_1\Delta^{-1}$ 이므로 $\Delta^{-1}$ 을 낱말의 맨 앞으로 옮길 수 있다.
 
-첫 낱말은 첫 줄의 꼴이 되고, 둘째 낱말은 둘째 줄의 꼴이 된다.
+첫 낱말은 다음 식의 첫 줄처럼, 둘째 낱말은 둘째 줄처럼 바뀐다.
 
 $$
-\begin{aligned}\sigma_1\sigma_2\sigma_2\sigma_1\Delta^{-1}&=\Delta^{-1}\sigma_2\sigma_1\sigma_1\sigma_2\cr \sigma_1\sigma_2\Delta^{-1}\sigma_1\sigma_2&=\sigma_1\sigma_2\sigma_2\sigma_1\Delta^{-1}=\Delta^{-1}\sigma_2\sigma_1\sigma_1\sigma_2\end{aligned}
+\begin{gathered}
+\sigma_1\sigma_2\sigma_2\sigma_1\Delta^{-1}=\Delta^{-1}\sigma_2\sigma_1\sigma_1\sigma_2\cr
+\sigma_1\sigma_2\Delta^{-1}\sigma_1\sigma_2=\sigma_1\sigma_2\sigma_2\sigma_1\Delta^{-1}=\Delta^{-1}\sigma_2\sigma_1\sigma_1\sigma_2
+\end{gathered}
 $$
 
 두 결과가 글자 그대로 같으므로 두 낱말은 같은 땋임이다.
@@ -50,7 +53,7 @@ $$
 
 여기서 $r\in\mathbb Z$ 이고 $A_1,\dots,A_m$ 은 $1$ 도 $\Delta$ 도 아닌 단순 땋임이며, 모든 $i$ 에서 $S(A_{i+1})\subseteq F(A_i)$ 다. 마지막 조건은 $A_{i+1}$ 의 앞 글자를 $A_i$ 로 옮겨 $A_i$ 를 더 키울 수 없다는 뜻이다.
 
-직관 절의 두 낱말은 $\Delta^{-1}(\sigma_2\sigma_1)(\sigma_1\sigma_2)$ 가 되었다. $A_1=\sigma_2\sigma_1$, $A_2=\sigma_1\sigma_2$ 로 두면 $S(A_2)=\lbrace 1\rbrace$ 이 $F(A_1)=\lbrace 1\rbrace$ 에 속하므로 이것이 왼쪽 정규형이고, $r=-1$, $m=2$ 다. 반면 $(\sigma_1)(\sigma_2)$ 는 $S(\sigma_2)=\lbrace 2\rbrace$ 가 $F(\sigma_1)=\lbrace 1\rbrace$ 에 속하지 않아 정규형이 아니고, 정규형은 한 조각 $\sigma_1\sigma_2$ 다.
+직관 절의 두 낱말은 $\Delta^{-1}(\sigma_2\sigma_1)(\sigma_1\sigma_2)$ 가 됐다. $A_1=\sigma_2\sigma_1$, $A_2=\sigma_1\sigma_2$ 로 두면 $S(A_2)=\lbrace 1\rbrace$ 이 $F(A_1)=\lbrace 1\rbrace$ 에 속하므로 이것이 왼쪽 정규형이고, $r=-1$, $m=2$ 다. 반면 $(\sigma_1)(\sigma_2)$ 는 $S(\sigma_2)=\lbrace 2\rbrace$ 가 $F(\sigma_1)=\lbrace 1\rbrace$ 에 속하지 않아 정규형이 아니고, 정규형은 한 조각 $\sigma_1\sigma_2$ 다.
 
 # 성질
 
@@ -77,7 +80,7 @@ $\beta$ 의 [켤레류](conjugacy-classes.md) 가운데 $\mathrm{inf}$ 가 최�
 # 활용
 
 - 낱말 문제의 계산. 땋임의 동위 판정과 땋임으로 표시된 [사상류](mapping-class-group.md)의 비교가 정규형 계산으로 이루어진다.
-- 땋임군 암호. 켤레 문제를 어려운 문제로 놓은 키 교환 방식이 제안되었고, 초정상 집합과 그 개량으로 켤레 문제를 푸는 공격이 그 안전성을 판정하는 데 쓰였다.
+- 땋임군 암호. 켤레 문제를 어려운 문제로 놓은 키 교환 방식이 제안됐고, 초정상 집합과 그 개량으로 켤레 문제를 푸는 공격이 그 안전성을 판정하는 데 쓰였다.
 - 땋임의 분류. 주기적, 환원 가능, 유사 Anosov(pseudo-Anosov) 땋임을 가르는 Nielsen–Thurston 분류(Nielsen–Thurston classification)를 계산하는 알고리즘이 초정상 집합을 줄인 켤레류의 부분집합을 쓴다.
 
 [^1]: F. Garside, The braid group and other groups, *Quart. J. Math. Oxford* **20** (1969), 235–254.

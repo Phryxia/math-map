@@ -18,17 +18,13 @@ $\lbrace 1,r^2\rbrace$ 로 나눈 몫 $D_4/\lbrace 1,r^2\rbrace$ 는 원소가 �
 
 ## Frattini 부분군
 
-군 $G$ 의 진부분군 $M$ 이 $M\lt H\lt G$ 인 부분군 $H$ 를 갖지 않으면 $M$ 을 **극대 부분군(maximal subgroup)** 이라 한다. 극대 부분군 전체의 교집합을 다음과 같이 쓰고 $G$ 의 **Frattini 부분군** 이라 한다. 극대 부분군이 없으면 $\Phi(G)=G$ 로 둔다.
-
-$$
-\Phi(G)=\bigcap_{M\thinspace\text{극대}}M
-$$
+군 $G$ 의 진부분군 $M$ 이 $M\lt H\lt G$ 인 부분군 $H$ 를 갖지 않으면 $M$ 을 **극대 부분군(maximal subgroup)** 이라 한다. 극대 부분군 전체의 교집합을 $\Phi(G)$ 로 쓰고 $G$ 의 **Frattini 부분군** 이라 한다. 극대 부분군이 없으면 $\Phi(G)=G$ 로 둔다.
 
 직관 절에서 $\Phi(D_4)=\lbrace 1,r^2\rbrace$ 다. 덧셈군 $\mathbb Z$ 의 극대 부분군은 소수 $p$ 에 대한 $p\mathbb Z$ 이므로 $\Phi(\mathbb Z)=0$ 이다. 덧셈군 $\mathbb Q$ 에는 극대 부분군이 없어서 $\Phi(\mathbb Q)=\mathbb Q$ 다.
 
 ## 비생성원
 
-$g\in G$ 가 다음을 만족하면 **비생성원(non-generator)** 이라 한다. 부분집합 $S$ 와 $g$ 가 함께 $G$ 를 생성할 때마다 $S$ 만으로도 $G$ 를 생성한다. 직관 절의 $r^2$ 이 비생성원이다.
+$g\in G$ 가 다음 조건을 만족하면 **비생성원(non-generator)** 이라 한다. 부분집합 $S$ 와 $g$ 가 함께 $G$ 를 생성할 때마다 $S$ 만으로도 $G$ 를 생성한다. 직관 절의 $r^2$ 이 비생성원이다.
 
 # 성질
 
@@ -50,7 +46,7 @@ $P$ 를 $\Phi(G)$ 의 Sylow 부분군이라 한다. [정규화군](normalizer.md
 
 ## Burnside 기저 정리
 
-$p$ 가 소수이고 $G$ 가 위수 $p^n$ 인 군이면 다음이 성립한다. 이것이 **Burnside 기저 정리(Burnside basis theorem)** 다.
+$p$ 가 소수이고 $G$ 가 위수 $p^n$ 인 군이면 다음 세 성질이 성립한다. 이것이 **Burnside 기저 정리(Burnside basis theorem)** 다.
 
 - $\Phi(G)$ 는 $p$ 제곱 원소와 교환자가 생성하는 부분군 $G^p\lbrack G,G\rbrack$ 다.
 - $G/\Phi(G)$ 는 $\mathbb F_p$ 위의 벡터 공간이고, 그 차원을 $d$ 라 한다.
@@ -66,7 +62,7 @@ $p$ 가 소수이고 $G$ 가 위수 $p^n$ 인 군이면 다음이 성립한다. 
 
 ## Galois 군의 생성원 수
 
-Burnside 기저 정리는 사유한 $p$ 군(pro-p group)에서도 성립한다. 체의 최대 $p$ 확대의 Galois 군 $G$ 에서 최소 생성원 수는 $G/\Phi(G)$ 의 차원이고, 이것은 [Galois 코호몰로지](galois-cohomology.md)의 $H^1(G,\mathbb F_p)$ 의 차원과 같다.[^1]
+Burnside 기저 정리는 사유한 $p$ 군(pro-p group)에서도 성립한다. 체의 최대 $p$ 확대의 Galois 군 $G$ 에서 최소 생성원 수는 $G/\Phi(G)$ 의 차원이고, 이것은 [Galois 코호몰로지](galois-cohomology.md)의 $H^1(G,\mathbb F_p)$ 의 차원과 같다[^1].
 
 [^1]: J. Neukirch, A. Schmidt, K. Wingberg, *Cohomology of Number Fields*, 2nd ed., Grundlehren der mathematischen Wissenschaften 323, Springer, 2008, Chapter III §9.
 

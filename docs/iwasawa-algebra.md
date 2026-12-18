@@ -14,13 +14,13 @@ $t=1+T$ 로 바꾸면 $n$ 번째 군환이 $\mathbb Z_p\lbrack T\rbrack/((1+T)^{
 
 ## 완비 군환
 
-$\Gamma$ 가 위수 무한 순환 $\text{pro-}p$ 군이고 $\Gamma_n=\Gamma^{p^n}$ 이면 **완비 군환(completed group ring)** 은 $\mathbb Z_p\lbrack\lbrack\Gamma\rbrack\rbrack=\varprojlim_n\mathbb Z_p\lbrack\Gamma/\Gamma_n\rbrack$ 이다. 이 환을 $\Lambda$ 로 쓴다.
+$\Gamma$ 가 위수 무한인 순환 pro-p 군이고 $\Gamma_n=\Gamma^{p^n}$ 이라 하자. 몫 군환 $\mathbb Z_p\lbrack\Gamma/\Gamma_n\rbrack$ 들의 역극한을 **완비 군환(completed group ring)** $\mathbb Z_p\lbrack\lbrack\Gamma\rbrack\rbrack$ 이라 하고, 이 환을 $\Lambda$ 로 쓴다.
 
 $\Gamma/\Gamma_n\cong\mathbb Z/p^n$ 이고 그 생성원을 $1+T$ 로 적으면 $\mathbb Z_p\lbrack\Gamma/\Gamma_n\rbrack=\mathbb Z_p\lbrack T\rbrack/((1+T)^{p^n}-1)$ 이다. 직관 절에서 층마다 류군 $A_n$ 에 작용하던 환이 이것이고, $\Lambda$ 는 이 환들의 역극한이다.
 
 ## 특이 다항식
 
-$\mathbb Z_p$ 계수 다항식 $P$ 를 다음과 같이 쓴다.
+$\mathbb Z_p$ 계수 다항식 $P$ 를 다음 식으로 쓴다.
 
 $$
 P(T)=T^d+a_{d-1}T^{d-1}+\cdots+a_0\in\mathbb Z_p\lbrack T\rbrack
@@ -42,41 +42,41 @@ $$
 
 ## 특성 아이디얼
 
-비틀림 유한생성 $\Lambda$ 모듈 $M$ 이 $\bigoplus_i\Lambda/(g_i)$ 와 유사동형일 때 $\mathrm{char}(M)=(\prod_i g_i)$ 를 $M$ 의 **특성 아이디얼(characteristic ideal)** 이라 한다.
+비틀림 유한생성 $\Lambda$ 모듈 $M$ 이 순환 모듈 $\Lambda/(g_i)$ 들의 직합과 유사동형이라 하자. 모든 $g_i$ 의 곱이 생성하는 아이디얼을 $M$ 의 **특성 아이디얼(characteristic ideal)** 이라 하고 $\mathrm{char}(M)$ 로 쓴다.
 
 $M=\Lambda/(T)\oplus\Lambda/(p^2)$ 이면 $\mathrm{char}(M)=(p^2T)$ 다.
 
 # 성질
 
-## 멱급수환과의 동형
+## 멱급수환과 동형
 
 생성원 $\gamma$ 를 $1+T$ 로 보내는 사상이 $\mathbb Z_p\lbrack\lbrack\Gamma\rbrack\rbrack\cong\mathbb Z_p\lbrack\lbrack T\rbrack\rbrack$ 을 준다. 각 층의 [다항식환](polynomial-rings.md) 몫 $\mathbb Z_p\lbrack T\rbrack/((1+T)^{p^n}-1)$ 이 $\mathbb Z_p\lbrack\lbrack T\rbrack\rbrack/((1+T)^{p^n}-1)$ 과 같고, $(1+T)^{p^n}-1$ 이 특이 다항식이므로 그 역극한이 형식 멱급수환이다.
 
 ## Weierstrass 준비 정리
 
-**정리.** $0\neq f\in\Lambda$ 는 $f=p^{\mu}UP$ 로 유일하게 쓰인다. $\mu\ge0$ 은 정수, $U$ 는 $\Lambda$ 의 단위, $P$ 는 특이 다항식이다[^1].
+$0\neq f\in\Lambda$ 는 $f=p^{\mu}UP$ 로 유일하게 쓰인다. $\mu\ge0$ 은 정수, $U$ 는 $\Lambda$ 의 단위, $P$ 는 특이 다항식이다[^1].
 
-$f$ 의 계수에서 $p$ 의 공통 인자를 $p^\mu$ 로 빼면 남은 급수의 계수 가운데 $p$ 로 나뉘지 않는 것이 있다. 그 가운데 차수가 가장 낮은 자리를 $d$ 라 하면 $f/p^\mu$ 를 $\bmod p$ 에서 읽은 것이 $T^d$ 의 단위배다. Hensel 식 올림으로 이 분해를 $\bmod p^k$ 마다 이어 올린다. ∎
+$f$ 의 계수에서 $p$ 의 공통 인자를 $p^\mu$ 로 빼면 남은 급수의 계수 가운데 $p$ 로 나뉘지 않는 것이 있다. 그 가운데 가장 낮은 차수를 $d$ 라 하면 $f/p^\mu$ 를 $\bmod p$ 에서 읽은 것이 $T^d$ 의 단위배다. Hensel 식 올림으로 이 분해를 $\bmod p^k$ 마다 이어 올린다.
 
 ## 구조 정리
 
-**정리.** 유한생성 $\Lambda$ 모듈 $M$ 은 다음과 유사동형이다[^2].
+유한생성 $\Lambda$ 모듈 $M$ 은 다음 모듈과 유사동형이다[^2].
 
 $$
 \Lambda^{r}\oplus\bigoplus_{i=1}^{s}\Lambda/(p^{m_i})\oplus\bigoplus_{j=1}^{t}\Lambda/(P_j^{n_j})
 $$
 
-$P_j$ 는 서로 다른 기약 특이 다항식이고 $r,s,t,m_i,n_j$ 는 $M$ 으로 정해진다. 그래서 특성 아이디얼은 분해의 선택과 무관하다. $\Lambda$ 가 2차원 [정칙 국소환](regular-local-rings.md)이므로 높이 1 소아이디얼마다 국소화하면 이산 부치환이 되고, 거기서 얻은 불변량을 모은 것이 이 분해다. ∎
+$P_j$ 는 서로 다른 기약 특이 다항식이고 $r,s,t,m_i,n_j$ 는 $M$ 으로 정해진다. 그래서 특성 아이디얼은 분해의 선택과 무관하다. $\Lambda$ 가 2차원 [정칙 국소환](regular-local-rings.md)이므로 높이 1 소아이디얼마다 국소화하면 이산 부치환이 되고, 거기서 얻은 불변량을 모은 것이 이 분해다.
 
-## 국소환으로서의 구조
+## 국소환 구조
 
 $\Lambda$ 는 극대 아이디얼 $(p,T)$ 를 갖는 완비 [Noether](noetherian-rings.md) 국소환이고 [Krull 차원](krull-dimension.md)이 $2$ 다. 높이 1 소아이디얼은 $(p)$ 와 기약 특이 다항식이 생성하는 것이다.
 
 ## 류수 공식
 
-**정리(Iwasawa).** $\mathbb Z_p$ 확대의 $n$ 번째 층의 류수에서 $p$ 부분을 $p^{e_n}$ 이라 하면, 어떤 $\lambda,\mu,\nu$ 와 충분히 큰 모든 $n$ 에서 $e_n=\lambda n+\mu p^n+\nu$ 다[^3].
+$\mathbb Z_p$ 확대의 $n$ 번째 층의 류수에서 $p$ 부분을 $p^{e_n}$ 이라 하자. Iwasawa 에 따르면, 어떤 정수 $\lambda,\mu,\nu$ 가 있어 충분히 큰 모든 $n$ 에서 $e_n=\lambda n+\mu p^n+\nu$ 다[^3].
 
-$X=\varprojlim A_n$ 에 구조 정리를 적용해 $\mu=\sum_i m_i$ , $\lambda=\sum_j n_j\deg P_j$ 로 두면, $A_n=X/((1+T)^{p^n}-1)X$ 의 크기가 각 직합성분에서 계산된다. $\Lambda/(p^m)$ 성분이 $p^{m p^n}$ 을, $\Lambda/(P^n)$ 성분이 $p^{n\deg P}$ 를 각 층에서 보탠다. ∎
+$X=\varprojlim A_n$ 에 구조 정리를 적용한다. $\mu$ 는 모든 $m_i$ 의 합으로, $\lambda$ 는 모든 $n_j\deg P_j$ 의 합으로 둔다. 그러면 $A_n=X/((1+T)^{p^n}-1)X$ 의 크기가 각 직합성분에서 계산된다. $\Lambda/(p^m)$ 성분이 $p^{m p^n}$ 을, $\Lambda/(P^n)$ 성분이 $p^{n\deg P}$ 를 각 층에서 보탠다.
 
 # 활용
 
