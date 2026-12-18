@@ -14,13 +14,13 @@ $F=XYZ$ 를 미분해 $0$ 이 되는 연산자를 찾는다. 이차에서는 $x^
 
 # 정의
 
-$S=k\lbrack x_1,\dots,x_n\rbrack$ 이 $D=k\lbrack X_1,\dots,X_n\rbrack$ 에 $x_i\mapsto\partial/\partial X_i$ 로 작용한다고 하자. $s$ 차 동차 다항식 $F\in D$ 에 대해
+$S=k\lbrack x_1,\dots,x_n\rbrack$ 이 $D=k\lbrack X_1,\dots,X_n\rbrack$ 에 $x_i\mapsto\partial/\partial X_i$ 로 작용한다고 하자. $s$ 차 동차 다항식 $F\in D$ 에 대해 다음 아이디얼을 $F$ 의 **소멸 아이디얼(annihilator ideal)** 이라 한다.
 
 $$
 \mathrm{Ann}(F)=\lbrace g\in S:g\cdot F=0\rbrace
 $$
 
-를 $F$ 의 **소멸 아이디얼(annihilator ideal)** 이라 하고, $A_F=S/\mathrm{Ann}(F)$ 를 $F$ 의 몫환이라 한다. $F$ 를 $A_F$ 의 **역계** 라 한다. 표수가 양수이면 미분 대신 축약(contraction)으로 작용시키고 $D$ 를 나눗셈 거듭제곱 환으로 둔다.
+그리고 $A_F=S/\mathrm{Ann}(F)$ 를 $F$ 의 몫환이라 한다. $F$ 를 $A_F$ 의 **역계** 라 한다. 표수가 양수이면 미분 대신 축약(contraction)으로 작용시키고 $D$ 를 나눗셈 거듭제곱 환으로 둔다.
 
 직관 절에서 $F=XYZ$ 이고 $A_F=S/(x^2,y^2,z^2)$ 이다.
 
@@ -28,13 +28,13 @@ $$
 
 ## Macaulay 정리
 
-> **정리.** $A_F$ 는 소클 차수가 $s$ 인 차수 붙은 Artin Gorenstein 환이다. 거꾸로 $S$ 의 차수 붙은 Artin Gorenstein 몫환은 모두 어떤 동차 다항식 $F$ 의 $A_F$ 이고, $F$ 는 상수배를 빼고 하나로 정해진다[^1].
+Macaulay 정리에 따르면, $A_F$ 는 소클 차수가 $s$ 인 차수 붙은 Artin Gorenstein 환이다. 거꾸로 $S$ 의 차수 붙은 Artin Gorenstein 몫환은 모두 어떤 동차 다항식 $F$ 의 $A_F$ 이고, $F$ 는 상수배를 빼고 하나로 정해진다[^1].
 
-증명의 요지. $g\in S_i$ 와 $h\in S\_{s-i}$ 에 $gh\cdot F\in k$ 를 대응시키는 짝짓기는 $A_F$ 에서 비퇴화다. 그래서 $A_F$ 의 $s$ 차 부분이 $1$ 차원이고, 모든 원소가 곱해서 그 부분에 닿으므로 소클이 $1$ 차원이다. 거꾸로 Gorenstein 몫환의 소클 생성원에 대응하는 $D$ 의 원소가 $F$ 다.
+증명은 짝짓기에서 시작한다. $g\in S_i$ 와 $h\in S_{s-i}$ 에 $gh\cdot F\in k$ 를 대응시키는 짝짓기는 $A_F$ 에서 비퇴화다. 그래서 $A_F$ 의 $s$ 차 부분이 $1$ 차원이고, $0$ 이 아닌 동차원마다 곱해서 $s$ 차 부분의 $0$ 이 아닌 원소를 만드는 짝이 있으므로 소클은 $s$ 차 부분뿐이라 $1$ 차원이다. 거꾸로 Gorenstein 몫환의 소클 생성원에 대응하는 $D$ 의 원소가 $F$ 다.
 
 ## Hilbert 함수의 대칭
 
-같은 짝짓기로 $\dim(A_F)\_i=\dim(A_F)\_{s-i}$ 다. 직관 절의 $1,3,3,1$ 이 그 예다.
+$A_F$ 의 $i$ 차 부분을 $A_{F,i}$ 로 쓰면, 같은 짝짓기로 $\dim A_{F,i}=\dim A_{F,s-i}$ 다. 직관 절의 $1,3,3,1$ 이 그 예다.
 
 ## 생성원이 다섯인 예
 
@@ -42,7 +42,7 @@ $F=X^2+Y^2+Z^2$ 이면 $s=2$ 이고, 이차 연산자 가운데 $F$ 를 $0$ 으�
 
 # 활용
 
-- [Waring 계수](waring-rank.md). $F$ 를 일차식의 $s$ 제곱의 합으로 쓰는 최소 개수를 정할 때, $\mathrm{Ann}(F)$ 에 들어 있는 점 집합의 아이디얼을 찾는 문제로 바꾼다. 이것을 Apolarity 보조정리(apolarity lemma)라 한다.
+- [Waring 계수](waring-rank.md). $F$ 를 일차식의 $s$ 제곱의 합으로 쓰는 최소 개수를 정할 때, $\mathrm{Ann}(F)$ 에 들어 있는 점 집합의 아이디얼을 찾는 문제로 바꾼다. 이 환원의 근거를 Apolarity 보조정리(apolarity lemma)라 한다.
 - Gorenstein 환의 분류. 작은 차원의 Artin Gorenstein 환을 $F$ 의 사영변환 류로 분류하고, Hilbert 함수가 될 수 있는 수열을 조사한다.
 - 강한 Lefschetz 성질. $A_F$ 에서 일차식 곱의 사상이 최대 계수인지를 $F$ 의 Hessian 행렬식으로 판정한다.
 

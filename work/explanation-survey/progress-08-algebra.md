@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 107 / 296. 다음 문서는 108번 japanese-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 117 / 296. 다음 문서는 118번 resultant.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -115,6 +115,16 @@
 | injective-modules | 자리, 정리 표지와 증명 끝 기호, 매장 증명에 단사 매장 보충, Frobenius 문장 수정, 곱 범위 문장, 동치 문장 |
 | morita-equivalence | text 를 Mod(R) 로, qquad, End 와 Hom 을 mathop 으로, 밑줄 이스케이프, Morita 정리와 Eilenberg–Watts 문장, Brauer 군 문장 |
 | carnot-theorem | 물음 문장, 다음이 셋, 소제목 이중 조사, 외심 부등식 문장 |
+| japanese-theorem | aligned 를 gathered 로, 다음과 같다, 증명의 요지, 표시식 합 범위 문장 |
+| kesten-criterion | 개요 문장, 다음과 같다, 인라인 합을 표시식으로, 동치 문장, 단어 길이 r 정의, p 와 q 정의, Ramanujan 조건 |
+| regular-local-rings | 정의 표시식 도입, 정리와 따름정리 표지, 증명의 요지와 증명 끝 기호, 이중 조사, 주석 위치와 빈 줄 |
+| cohen-macaulay-rings | 정칙열 정의 문장, 이중 조사, 깊이 부등식 증명 보강, 한 줄 표시식, 동치 문장 둘 |
+| discrete-valuation-rings | qquad 를 gathered 로, 밑줄 이스케이프, 동치 목록 도입, 표준형 표시식 도입, 증명 끝 기호, 곡선의 매끄러운 점, 정규성 판정 수정 |
+| dedekind-domains | 자리와 층위, text 몫을 I(R)/P(R) 로, tfrac, 인라인 합과 곱, 두 원소 생성 조건을 동치 목록에서 빼서 따름 사실로, 사영 부분 수정, 부치를 부값으로 |
+| gorenstein-rings | 밑줄 이스케이프, Hom 과 Ext 와 injdim 을 mathop 으로, 정의 표시식 도입, 정리 표지, 증명의 요지, 이중 조사 |
+| complete-intersection-rings | 정의 문장, 여차원의 A 선택 조건, 밑줄 이스케이프, Gulliksen 문장, Avramov 문장 수정, André–Quillen 동치, 행렬 인수분해 문장, 인라인 합 |
+| hilbert-samuel-multiplicity | 밑줄 이스케이프 여럿, 정리 표지, 증명의 요지, Nagata 조건을 딸림 소 아이디얼로, 동치 문장, 주석 사이 빈 줄 |
+| macaulay-inverse-systems | 표시식 뒤 조사, 정리 표지, 증명의 요지, 소클 논증, 괄호 밑줄 |
 
 ## 남긴 문제
 
