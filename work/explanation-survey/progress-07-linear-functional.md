@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 229 / 272. 다음 문서는 230번 hybridizable-discontinuous-galerkin-method.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 239 / 272. 다음 문서는 240번 sarason-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -237,6 +237,16 @@
 | godunov-method | 밑줄 이스케이프 다수, 자리 셋, 닿, 에서의 둘, 인라인 frac, 인라인 합, 인용 위치 넷 |
 | discontinuous-galerkin-method | aligned, 밑줄 이스케이프, 블록 앞 도입, 다음이 둘, 다음을, 합 한계를 문장으로, 인라인 합, 마다의, 과의, 자리, 각주 간격 |
 | hll-solver | 밑줄 이스케이프 다수, 다음과 같다, 플럭스 정의 순서, 인용 위치 넷 |
+| hybridizable-discontinuous-galerkin-method | aligned 를 gathered 로, 블록 앞 도입, 블록 뒤 문장 순서, 마다의, 과의, 각주 간격 |
+| interior-penalty-method | 붙잡는, 인라인 합, 합 한계를 문장으로, 증명의 요지, 각주 간격 |
+| lax-wendroff-theorem | 밑줄 이스케이프 다수, 자리 둘, 보존형을 gathered 로, 합 한계를 문장으로, 증명의 요지, 인용 위치 |
+| muscl-method | 밑줄 이스케이프 다수, minmod 를 식과 문장으로, 블록 뒤 조건을 문장으로, 과의, 인라인 frac, 인라인 합, 자리, 인용 위치 다수 |
+| eno-schemes | 밑줄 이스케이프 다수, 차이 정의를 gathered 로, 블록 앞 도입, 첨자 순서, 인용 위치 |
+| piecewise-parabolic-method | 밑줄 이스케이프 다수, qquad 셋을 gathered 로, 인라인 frac, 다음과 같다, 다음이 둘, 과의, 인용 위치 다수 |
+| roe-solver | 밑줄 이스케이프 다수, qquad 를 gathered 로, 인라인 frac, 블록 앞 도입, 인용 위치 다섯 |
+| von-neumann-algebras | qquad 둘을 gathered 로, text, 정리 표지, 증명의 요지, 로의, mathrm 뒤 밑줄, 각주 간격 |
+| von-neumann-inequality | 밑줄 이스케이프 다수, qquad 를 gathered 로, 에서의 셋, 로의 둘, 자리, 정리 표지 셋, 증명의 요지 둘, 압축 노름 방향 오류, 각주 간격 |
+| bidisk-pick-interpolation | 밑줄 이스케이프 다수, tfrac, 인라인 frac, 괄호 뒤 밑줄, 정리 표지, 로의, 다음이 셋, 각주 간격 |
 
 ## 남긴 문제
 
