@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 219 / 272. 다음 문서는 220번 godunov-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 229 / 272. 다음 문서는 230번 hybridizable-discontinuous-galerkin-method.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -227,6 +227,16 @@
 | crank-nicolson-method | 밑줄 이스케이프 다수, 다음과 같다 둘, 와의, 에서의, 인용 위치 셋, 각주 간격 |
 | alternating-direction-implicit-method | 밑줄 이스케이프 다수, qquad, aligned, tfrac 다수, 다음과 같다 둘, 으로의, 인용 위치 넷, 각주 간격 |
 | lax-wendroff-method | 밑줄 이스케이프 다수, 블록 앞 도입, 다음과 같다 셋, qquad, 인라인 frac, 인라인 합, 인용 위치 셋, f(u) 뒤 밑줄을 편미분 기호로 |
+| godunov-theorem | 밑줄 이스케이프 다수, 합 한계를 문장으로, 계수 셋을 gathered 로, 인라인 합을 말로, 증명의 요지, 편미분 기호, 인용 위치 |
+| tvd-schemes | 밑줄 이스케이프, 합 한계를 문장으로, 블록 앞 도입 넷, 자리 둘, 증명의 요지, 와의, 인용 위치 |
+| ssp-runge-kutta-methods | aligned 셋을 gathered 로, 인라인 tfrac, 첨자 괄호, 증명의 요지, 삼중 합 한계를 문장으로, 되었다, 인용 위치 |
+| uniform-boundedness | text 와 quad, 블록 뒤 이면, 인라인 frac 넷, 인라인 합, 밑줄 이스케이프, 정리 표지, 증명의 요지, 에서의, 과의, 긴 인라인 수식, 인용 위치, 각주 간격 |
+| unique-continuation | 블록 뒤 를 둘, qquad, 합 한계를 문장으로, 인라인 합 둘, 밑줄 이스케이프 셋, 에서의, 붙인, 각주 간격 |
+| vandermonde-matrices | aligned, 다음과 같다, 곱 한계를 문장으로, 증명의 요지, quad, 인라인 합, 에서의, 각주 간격 |
+| toda-flow | 밑줄 이스케이프 다수, qquad 넷을 gathered 로, 다음이 셋, 인라인 frac, 정리 표지, 과의, 각주 간격 |
+| godunov-method | 밑줄 이스케이프 다수, 자리 셋, 닿, 에서의 둘, 인라인 frac, 인라인 합, 인용 위치 넷 |
+| discontinuous-galerkin-method | aligned, 밑줄 이스케이프, 블록 앞 도입, 다음이 둘, 다음을, 합 한계를 문장으로, 인라인 합, 마다의, 과의, 자리, 각주 간격 |
+| hll-solver | 밑줄 이스케이프 다수, 다음과 같다, 플럭스 정의 순서, 인용 위치 넷 |
 
 ## 남긴 문제
 

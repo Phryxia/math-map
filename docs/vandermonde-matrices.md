@@ -11,11 +11,11 @@ Vandermonde 행렬의 행렬식은 고른 수들의 차를 모두 곱한 값이�
 $a+bx+cx^2$ 이 $(1,2)$, $(2,3)$, $(3,6)$ 을 지나야 하므로 $x$ 에 $1,2,3$ 을 넣어 다음 연립방정식을 얻는다.
 
 $$
-\begin{aligned}
-a+b+c&=2\cr
-a+2b+4c&=3\cr
-a+3b+9c&=6
-\end{aligned}
+\begin{gathered}
+a+b+c=2\cr
+a+2b+4c=3\cr
+a+3b+9c=6
+\end{gathered}
 $$
 
 첫 식을 둘째와 셋째 식에서 빼면 $b+3c=1$, $2b+8c=4$ 이고, 여기서 $c=1$, $b=-2$, $a=3$ 이 나온다. 이차식은 $3-2x+x^2$ 이다.
@@ -54,16 +54,18 @@ $\det V(x_1,\dots,x_n)$ 을 **Vandermonde 행렬식(Vandermonde determinant)** �
 
 ## 차의 곱 공식
 
-Vandermonde 행렬식은 다음과 같다.
+Vandermonde 행렬식에는 다음 등식이 성립한다.
 
 $$
-\det V(x_1,\dots,x_n)=\prod_{1\le i\lt j\le n}(x_j-x_i)
+\det V(x_1,\dots,x_n)=\prod(x_j-x_i)
 $$
 
-증명의 요지. 오른쪽 열부터 차례로, $j$ 번째 열에서 $j-1$ 번째 열의 $x_1$ 배를 뺀다. 그러면 첫 행은 $(1,0,\dots,0)$ 이 되고, $i$ 번째 행은 다음이 된다.
+곱은 $1\le i\lt j\le n$ 인 모든 쌍 $(i,j)$ 에 걸친다.
+
+증명은 오른쪽 열부터 차례로, $j$ 번째 열에서 $j-1$ 번째 열의 $x_1$ 배를 빼는 데서 시작한다. 그러면 첫 행은 $(1,0,\dots,0)$ 이 되고, $i$ 번째 행은 다음 행이 된다.
 
 $$
-\left(1,\quad x_i-x_1,\quad x_i(x_i-x_1),\quad\dots,\quad x_i^{n-2}(x_i-x_1)\right)
+\bigl(1,\ x_i-x_1,\ x_i(x_i-x_1),\ \dots,\ x_i^{n-2}(x_i-x_1)\bigr)
 $$
 
 첫 행으로 전개하고 $i\ge 2$ 행에서 $x_i-x_1$ 을 묶어 내면 $\det V(x_2,\dots,x_n)$ 이 남으므로, $n$ 에 대한 귀납법으로 공식이 나온다.
@@ -84,16 +86,17 @@ $x_i$ 와 $x_j$ 를 맞바꾸면 $V$ 의 두 행이 맞바뀌어 행렬식의 �
 
 Vandermonde 연립방정식은 일반 [Gauss 소거법](gaussian-elimination.md)으로 $O(n^3)$ 번의 연산이 들지만, 보간 다항식의 Newton 꼴을 쓰는 Björck–Pereyra 알고리즘(Björck–Pereyra algorithm)은 $O(n^2)$ 번으로 푼다[^1].
 
-마디점이 $1$ 의 $n$ 제곱근 $\omega^k$ $(\omega=e^{2\pi i/n})$ 이면 $V$ 의 두 열의 내적이 $\sum_k\omega^{k(l-j)}=n\delta_{jl}$ 이므로 $V/\sqrt n$ 이 유니터리이고 조건수(condition number)가 $1$ 이다. 마디점이 모두 실수이면 조건수가 $n$ 에 대해 지수적으로 자란다[^2].
+$\omega=e^{2\pi i/n}$ 이라 하자. 마디점이 $1$ 의 $n$ 제곱근 $\omega^k$ 이면 $V$ 의 두 열의 내적은 $\omega^{k(l-j)}$ 를 $k$ 에 걸쳐 더한 값이고 이 값이 $n\delta_{jl}$ 이므로 $V/\sqrt n$ 이 유니터리이고 조건수(condition number)가 $1$ 이다. 마디점이 모두 실수이면 조건수가 $n$ 에 대해 지수적으로 자란다[^2].
 
 # 활용
 
 - [이산 Fourier 변환](fourier.md). 이산 Fourier 변환의 행렬은 $1$ 의 $n$ 제곱근으로 만든 Vandermonde 행렬이다.
 - 부호의 최소 거리. [Reed–Solomon 부호](reed-solomon-codes.md)와 [BCH 부호](bch-codes.md)(Bose–Chaudhuri–Hocquenghem code)는 검사 행렬의 열을 골라 만든 정사각 행렬이 Vandermonde 행렬이라 가역이라는 것으로 최소 거리를 하한한다.
 - [Schur 다항식](schur-polynomials.md). Schur 다항식은 교대다항식을 Vandermonde 행렬식으로 나눈 몫으로 정의된다.
-- 다항식 항등식의 검사. [Schwartz–Zippel 보조정리](schwartz-zippel-lemma.md)는 Vandermonde 행렬식처럼 전개하면 항이 많은 다항식 항등식을 무작위 점에서의 값으로 검사한다.
+- 다항식 항등식의 검사. [Schwartz–Zippel 보조정리](schwartz-zippel-lemma.md)는 Vandermonde 행렬식처럼 전개하면 항이 많은 다항식 항등식을 무작위 점에서 낸 값으로 검사한다.
 
 [^1]: Å. Björck, V. Pereyra, "Solution of Vandermonde systems of equations", *Mathematics of Computation* 24 (1970), 893–903.
+
 [^2]: W. Gautschi, G. Inglese, "Lower bounds for the condition number of Vandermonde matrices", *Numerische Mathematik* 52 (1988), 241–250.
 
 # 연관 문서
