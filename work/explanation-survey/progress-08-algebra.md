@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 97 / 296. 다음 문서는 98번 normal-extensions.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 107 / 296. 다음 문서는 108번 japanese-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -105,6 +105,16 @@
 | abelian-categories | 자리를 위치로, Hom 을 mathop 으로, 상과 쌍상 표시식, 증명 끝 기호, Freyd–Mitchell 문장 |
 | derived-categories | 밑줄 이스케이프 여럿, 한 줄 표시식 넷, 증명 끝 기호, 동치 문장, 준동형을 유사동형으로(군 준동형과 겹침), 고깔 n 차 항 |
 | monoidal-categories | 밑줄 이스케이프, 다음을, 삼각형 등식 표시식, 인라인 합, 정리 표지, 증명의 요지, Yang–Baxter 표시식, 주석 사이 빈 줄 |
+| normal-extensions | 동치 문장 넷, 다음 부등식, 오른쪽 괄호 밑줄, 유한체 표기 |
+| hart-inversor | 다음 등식, 증명 표지, Ptolemy 문장, 반전 후 점대칭 문장 |
+| kempe-universality-theorem | 좌표 표시식을 gathered 로, 붙이다를 잇다로, 증명 표지, 합 범위 문장, 주석 사이 빈 줄 |
+| poncelet-porism | 닿다를 접하다로, 동치 문장 셋, Fuss 문장, 역 증명 문장 |
+| bicentric-quadrilateral | 닿다를 접하다로, Pitot 문장, 넓이 식 도입, Fuss 문장, 증명 표지, 소제목 이중 조사 |
+| cayley-criterion | 행렬 표시식을 gathered 로, tfrac, aligned 를 표시식 둘로, qquad, 자리, 증명 표지, 닿다를 접하다로 |
+| projective-modules | 밑줄 이스케이프, Hom 을 mathop 으로, 정리 표지, 국소 자유 동치 문장, 자리 |
+| injective-modules | 자리, 정리 표지와 증명 끝 기호, 매장 증명에 단사 매장 보충, Frobenius 문장 수정, 곱 범위 문장, 동치 문장 |
+| morita-equivalence | text 를 Mod(R) 로, qquad, End 와 Hom 을 mathop 으로, 밑줄 이스케이프, Morita 정리와 Eilenberg–Watts 문장, Brauer 군 문장 |
+| carnot-theorem | 물음 문장, 다음이 셋, 소제목 이중 조사, 외심 부등식 문장 |
 
 ## 남긴 문제
 

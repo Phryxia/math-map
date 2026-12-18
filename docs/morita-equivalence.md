@@ -18,13 +18,13 @@ $e_{21}$ 은 $e_{11}M$ 을 $e_{22}M$ 으로 보내고 $e_{12}$ 는 그 반대로
 
 ## Morita 동치
 
-환 $R$ 위의 왼쪽 [가군](modules.md)과 그 준동형이 이루는 범주를 $R\text{-}\mathrm{Mod}$ 로 쓴다. 두 환 $R$, $S$ 에 대해 $R\text{-}\mathrm{Mod}$ 와 $S\text{-}\mathrm{Mod}$ 가 [자연변환](natural-transformations.md)으로 정의한 범주의 동치이면 $R$ 과 $S$ 를 **Morita 동치(Morita equivalent)** 라 한다.
+환 $R$ 위의 왼쪽 [가군](modules.md)과 그 준동형이 이루는 범주를 $\mathrm{Mod}(R)$ 로 쓴다. 두 환 $R$, $S$ 에 대해 $\mathrm{Mod}(R)$ 와 $\mathrm{Mod}(S)$ 가 [자연변환](natural-transformations.md)으로 정의한 범주의 동치이면 $R$ 과 $S$ 를 **Morita 동치(Morita equivalent)** 라 한다.
 
 직관 절의 대응에서 $F(V)=V\oplus V$ 와 $G(M)=e_{11}M$ 은 [함자](functors.md)이고 $GF(V)\cong V$, $FG(M)\cong M$ 이 자연동형이다. 그래서 $k$ 와 $M_2(k)$ 는 Morita 동치다. 같은 논증으로 모든 환 $R$ 과 $n\times n$ 행렬환 $M_n(R)$ 은 Morita 동치다.
 
 ## 사영 생성원
 
-$R$ 가군 $P$ 가 다음 셋을 만족하면 **사영 생성원(progenerator)** 이라 한다.
+$R$ 가군 $P$ 가 다음 세 조건을 만족하면 **사영 생성원(progenerator)** 이라 한다.
 
 - 유한생성이다.
 - 사영가군이다.
@@ -36,24 +36,24 @@ $R^n$ 은 사영 생성원이다. $M_2(k)$ 위에서는 열벡터 공간 $k^2$ �
 
 ## Morita 정리
 
-**Morita 정리(Morita's theorem)** 는 다음이다.[^1] 두 환 $R$, $S$ 가 Morita 동치인 것은 어떤 사영 생성원 $P$ 에 대해 $S$ 가 자기준동형환 $\mathrm{End}\_R(P)$ 의 반대환과 동형인 것과 동치다. 이때 동치 함자는 다음 꼴이다.
+**Morita 정리(Morita's theorem)** 에 따르면, 두 환 $R$, $S$ 가 Morita 동치일 필요충분조건은 어떤 사영 생성원 $P$ 에 대해 $S$ 가 자기준동형환 $\mathop{\mathrm{End}}\nolimits_R(P)$ 의 반대환과 동형이라는 것이다[^1]. 이때 동치 함자는 $\mathrm{Mod}(R)$ 에서 $\mathrm{Mod}(S)$ 로 가는 다음 함자다.
 
 $$
-R\text{-}\mathrm{Mod}\to S\text{-}\mathrm{Mod},\qquad M\mapsto\mathrm{Hom}\_R(P,M)
+M\mapsto\mathop{\mathrm{Hom}}\nolimits_R(P,M)
 $$
 
-$P=R^n$ 이면 반대환이 $M_n(R)$ 이고, 위 함자는 $M$ 을 $M^n$ 으로 보낸다. 직관 절에서 $R=M_2(k)$, $P=k^2$ 로 두면 $\mathrm{End}\_R(P)=k$ 이고 $\mathrm{Hom}\_R(k^2,M)$ 이 $e_{11}M$ 이다.
+$P=R^n$ 이면 반대환이 $M_n(R)$ 이고, 위 함자는 $M$ 을 $M^n$ 으로 보낸다. 직관 절에서 $R=M_2(k)$, $P=k^2$ 로 두면 $\mathop{\mathrm{End}}\nolimits_R(P)=k$ 이고 $\mathop{\mathrm{Hom}}\nolimits_R(k^2,M)$ 이 $e_{11}M$ 이다.
 
-가군 범주 사이의 덧셈을 보존하는 동치는 모두 쌍가군과의 텐서곱 $M\mapsto Q\otimes\_R M$ 으로 주어진다. 이것이 Eilenberg–Watts 정리(Eilenberg–Watts theorem)이고, Morita 정리의 증명에서 [텐서곱](tensor-products.md)과 Hom 함자를 오가는 데 쓴다.
+Eilenberg–Watts 정리(Eilenberg–Watts theorem)에 따르면, 가군 범주 사이의 덧셈을 보존하는 동치는 모두 어떤 쌍가군 $Q$ 와 텐서곱하는 함자 $M\mapsto Q\otimes_R M$ 이다. 이 정리는 Morita 정리의 증명에서 [텐서곱](tensor-products.md)과 Hom 함자를 오가는 데 쓴다.
 
 ## 보존되는 성질
 
-범주의 동치는 사상과 합성만으로 정의되는 성질을 보존한다. 그래서 Morita 동치인 환 사이에서 다음이 대응한다.
+범주의 동치는 사상과 합성만으로 정의되는 성질을 보존한다. 그래서 Morita 동치인 환 사이에서 다음 다섯 가지가 대응한다.
 
 - 단순가군, 사영가군, 단사가군, 유한생성 가군.
 - 양쪽 아이디얼의 격자.
 - 중심. $Z(R)\cong Z(S)$ 이다.
-- 반단순, Noether, Artin 같은 사슬 조건.
+- 반단순성, 그리고 Noether, Artin 같은 사슬 조건.
 - 사영가군의 동형류로 만든 [대수적 K 이론](algebraic-k-theory.md)의 군 $K_0$.
 
 가환이라는 성질과 영인자가 없다는 성질은 보존되지 않는다. $k$ 는 가환인 체이고 $M_2(k)$ 는 둘 다 아니다. 가환환 둘은 중심이 자기 자신이므로 Morita 동치이면 동형이다.
@@ -62,11 +62,11 @@ $P=R^n$ 이면 반대환이 $M_n(R)$ 이고, 위 함자는 $M$ 을 $M^n$ 으로 
 
 ## 반단순환의 분류
 
-Wedderburn–Artin 정리(Wedderburn–Artin theorem)에 따르면 [반단순환](semisimple-rings.md)은 나눗셈환 $D_i$ 위의 행렬환의 곱 $\prod M_{n_i}(D_i)$ 이다. 각 $M_{n_i}(D_i)$ 는 $D_i$ 와 Morita 동치이므로, 반단순환의 가군 이론은 나눗셈환 위의 벡터 공간 이론의 곱이다.
+Wedderburn–Artin 정리(Wedderburn–Artin theorem)에 따르면 [반단순환](semisimple-rings.md)은 나눗셈환 $D_i$ 위의 행렬환 $M_{n_i}(D_i)$ 들의 유한 곱이다. 각 $M_{n_i}(D_i)$ 는 $D_i$ 와 Morita 동치이므로, 반단순환의 가군 이론은 나눗셈환 위의 벡터 공간 이론의 곱이다.
 
 ## Brauer 군
 
-체 $K$ 위의 중심단순대수 $A$, $B$ 가 $M_n(A)\cong M_m(B)$ 를 만족하면 같은 류로 묶은 것이 [Brauer 군](brauer-groups.md)의 원소다. 중심단순대수 사이에서 이 관계는 Morita 동치와 같다. 그래서 Brauer 군의 원소는 [나눗셈 대수](division-algebras.md) 하나로 대표된다.
+[Brauer 군](brauer-groups.md)의 원소는 체 $K$ 위의 중심단순대수 가운데 $M_n(A)\cong M_m(B)$ 를 만족하는 $A$, $B$ 를 같은 류로 묶은 동치류다. 중심단순대수 사이에서 이 관계는 Morita 동치와 같다. 그래서 Brauer 군의 원소는 [나눗셈 대수](division-algebras.md) 하나로 대표된다.
 
 ## 군환의 블록
 

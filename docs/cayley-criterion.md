@@ -8,37 +8,39 @@
 
 [Poncelet 폐형 정리](poncelet-porism.md) 문서의 두 원을 쓴다. 바깥 원 $C$ 는 반지름 $R=5/2$, 안쪽 원 $D$ 는 반지름 $r=1$ 이고, 두 중심의 거리는 $d=\sqrt5/2$ 다. 좌표를 옮겨 $C$ 의 중심을 원점에, $D$ 의 중심을 $(d,0)$ 에 둔다.
 
-원의 방정식 $x^2+y^2-R^2=0$ 은 $(x,y,1)$ 에 대칭행렬을 양쪽에서 곱한 꼴로 적힌다. 두 원의 행렬은 다음과 같다.
+원의 방정식 $x^2+y^2-R^2=0$ 은 $(x,y,1)$ 에 대칭행렬을 양쪽에서 곱한 꼴로 적힌다. 두 원의 행렬은 다음 두 행렬이다.
 
 $$
-C=\begin{pmatrix}1&0&0\cr 0&1&0\cr 0&0&-R^2\end{pmatrix},\qquad
+\begin{gathered}
+C=\begin{pmatrix}1&0&0\cr 0&1&0\cr 0&0&-R^2\end{pmatrix}\cr
 D=\begin{pmatrix}1&0&-d\cr 0&1&0\cr -d&0&d^2-r^2\end{pmatrix}
+\end{gathered}
 $$
 
-$R=5/2$, $r=1$, $d^2=5/4$ 를 넣으면 $tC+D$ 의 행렬식은 다음과 같다.
+$R=5/2$, $r=1$, $d^2=5/4$ 를 넣으면 $tC+D$ 의 행렬식은 다음 값이다.
 
 $$
-\det(tC+D)=-\Bigl(1+7t+\tfrac{49}{4}t^2+\tfrac{25}{4}t^3\Bigr)
+\det(tC+D)=-\Bigl(1+7t+\frac{49}{4}t^2+\frac{25}{4}t^3\Bigr)
 $$
 
-앞의 부호와 상수배는 판정에 쓰이지 않으므로 괄호 안의 다항식 $g(t)$ 의 제곱근을 $t=0$ 에서 전개한다. $g(t)=(1+\tfrac72t)^2+\tfrac{25}{4}t^3$ 이므로 다음이 나온다.
+앞의 부호와 상수배는 판정에 쓰이지 않으므로 괄호 안의 다항식 $g(t)$ 의 제곱근을 $t=0$ 에서 전개한다. $g(t)=(1+7t/2)^2+25t^3/4$ 이므로 다음 전개가 나온다.
 
 $$
-\sqrt{g(t)}=1+\tfrac72t+0\cdot t^2+\cdots
+\sqrt{g(t)}=1+\frac72t+0\cdot t^2+\cdots
 $$
 
-$t^2$ 의 계수가 $0$ 이다. 이 두 원은 직각삼각형 $(0,0)$, $(4,0)$, $(0,3)$ 의 외접원과 내접원이고, 꺾은선은 세 단계에서 닫힌다. Cayley 조건에서 세 단계에서 닫히는 조건이 이 $t^2$ 의 계수가 $0$ 인 것이다.
+$t^2$ 의 계수가 $0$ 이다. 이 두 원은 직각삼각형 $(0,0)$, $(4,0)$, $(0,3)$ 의 외접원과 내접원이고, 꺾은선은 세 단계에서 닫힌다. Cayley 조건에 따르면 세 단계에서 닫힐 필요충분조건은 이 $t^2$ 의 계수가 $0$ 이라는 것이다.
 
-정사각형의 두 원 $R=\sqrt2$, $r=1$, $d=0$ 에서는 $tC+D$ 가 대각행렬이고 행렬식이 다음과 같다.
+정사각형의 두 원 $R=\sqrt2$, $r=1$, $d=0$ 에서는 $tC+D$ 가 대각행렬이고 행렬식은 다음 값이다.
 
 $$
 \det(tC+D)=-(1+t)^2(1+2t)
 $$
 
-제곱근의 전개는 다음과 같다.
+제곱근을 전개하면 다음 급수가 나온다.
 
 $$
-(1+t)\sqrt{1+2t}=1+2t+\tfrac12t^2+0\cdot t^3-\tfrac18t^4+\cdots
+(1+t)\sqrt{1+2t}=1+2t+\frac12t^2+0\cdot t^3-\frac18t^4+\cdots
 $$
 
 $t^2$ 의 계수가 $0$ 이 아니어서 삼각형으로는 닫히지 않고, $t^3$ 의 계수가 $0$ 이어서 네 단계에서 닫힌다.
@@ -61,16 +63,19 @@ $A_0=\sqrt{\det D}\ne 0$ 이므로 제곱근은 $t=0$ 근처에서 거듭제곱�
 
 ## 조건
 
-$C$ 에 내접하고 $D$ 에 외접하는 Poncelet 꺾은선이 $n$ 단계에서 닫히는 조건을 **Cayley 조건** 이라 한다. $n\ge 3$ 일 때 조건은 다음과 같다.
+$C$ 에 내접하고 $D$ 에 외접하는 Poncelet 꺾은선이 $n$ 단계에서 닫히는 조건을 **Cayley 조건** 이라 한다. $n\ge 3$ 이고 $n=2m+1$ 이면 조건은 다음 등식이다.
 
 $$
-\begin{aligned}
-n=2m+1:&\quad \det\begin{pmatrix}A_2&\cdots&A_{m+1}\cr \vdots&&\vdots\cr A_{m+1}&\cdots&A_{2m}\end{pmatrix}=0\cr
-n=2m:&\quad \det\begin{pmatrix}A_3&\cdots&A_{m+1}\cr \vdots&&\vdots\cr A_{m+1}&\cdots&A_{2m-1}\end{pmatrix}=0
-\end{aligned}
+\det\begin{pmatrix}A_2&\cdots&A_{m+1}\cr \vdots&&\vdots\cr A_{m+1}&\cdots&A_{2m}\end{pmatrix}=0
 $$
 
-각 행렬은 $i+j$ 가 같은 자리에 같은 수가 오는 [Hankel 행렬](hankel-matrices.md)이다. 처음 몇 개는 다음과 같다.
+$n\ge 3$ 이고 $n=2m$ 이면 조건은 다음 등식이다.
+
+$$
+\det\begin{pmatrix}A_3&\cdots&A_{m+1}\cr \vdots&&\vdots\cr A_{m+1}&\cdots&A_{2m-1}\end{pmatrix}=0
+$$
+
+각 행렬은 $i+j$ 가 같은 위치에 같은 수가 오는 [Hankel 행렬](hankel-matrices.md)이다. 처음 네 조건은 다음 표에 있다.
 
 | 단계 | 조건 |
 | --- | --- |
@@ -85,35 +90,35 @@ $$
 
 ## Cayley 정리
 
-일반적인 위치의 두 원뿔곡선에 대해, $C$ 에 내접하고 $D$ 에 외접하는 꺾은선이 $n$ 단계에서 닫히는 것은 정의 절의 조건과 동치다. Cayley 가 1853 년에 진술했고, Griffiths 와 Harris 가 타원곡선의 덧셈으로 증명했다[^1].
+일반적인 위치의 두 원뿔곡선에 대해, $C$ 에 내접하고 $D$ 에 외접하는 꺾은선이 $n$ 단계에서 닫힐 필요충분조건은 정의 절의 조건이다. Cayley 가 1853 년에 진술했고, Griffiths 와 Harris 가 타원곡선의 덧셈으로 증명했다[^1].
 
-증명의 요지. Poncelet 폐형 정리 문서의 대응 곡선 $E$ 는 다음 곡선과 같은 타원곡선이다.
+증명은 대응 곡선을 방정식으로 적는 데서 시작한다. Poncelet 폐형 정리 문서의 대응 곡선 $E$ 는 다음 곡선과 같은 타원곡선이다.
 
 $$
 y^2=\det(tC+D)
 $$
 
-이 곡선의 무한원점을 $O$, $t=0$ 인 점 $(0,A_0)$ 을 $P_0$ 이라 하면, 꺾은선의 한 단계는 $P_0-O$ 만큼의 평행이동이다. 그래서 $n$ 단계에서 닫히는 것은 $n(P_0-O)=0$, 곧 $O$ 에서만 극을 갖고 그 위수가 $n$ 이하이며 $P_0$ 에서 위수 $n$ 의 영점을 갖는 유리함수가 있는 것과 동치다.
+이 곡선의 무한원점을 $O$, $t=0$ 인 점 $(0,A_0)$ 을 $P_0$ 이라 하면, 꺾은선의 한 단계는 $P_0-O$ 만큼의 평행이동이다. 그래서 $n$ 단계에서 닫힐 필요충분조건은 $n(P_0-O)=0$ 이고, 이 조건은 $O$ 에서만 극을 갖고 그 위수가 $n$ 이하이며 $P_0$ 에서 위수 $n$ 의 영점을 갖는 유리함수가 있다는 조건과 같다.
 
 $n=2m+1$ 이면 [Riemann–Roch 정리](riemann-roch.md)에 따라 그런 함수는 다음 꼴이다.
 
 $$
-f=p(t)+q(t)\thinspace y,\qquad \deg p\le m,\quad \deg q\le m-1
+f=p(t)+q(t)\thinspace y
 $$
 
-$t$ 가 $P_0$ 의 국소 좌표이고 $y=\sum A_kt^k$ 이므로, $f$ 의 전개에서 $t^0,\dots,t^{2m}$ 의 계수가 모두 $0$ 이어야 한다. $p$ 의 계수로 $t^0,\dots,t^m$ 의 계수를 지울 수 있고, 남은 $t^{m+1},\dots,t^{2m}$ 의 $m$ 개 식은 $q$ 의 $m$ 개 계수에 대한 연립일차방정식이다. 그 계수행렬이 $A_2,\dots,A_{2m}$ 의 Hankel 행렬이므로, $0$ 이 아닌 $q$ 가 있는 것은 그 [행렬식](determinants.md)이 $0$ 인 것과 동치다. $n=2m$ 이면 $\deg q\le m-2$ 로 같은 계산을 하고, $A_3,\dots,A_{2m-1}$ 의 행렬이 나온다.
+여기서 $\deg p\le m$, $\deg q\le m-1$ 이다. $t$ 가 $P_0$ 의 국소 좌표이고 $y$ 가 $A_0+A_1t+A_2t^2+\cdots$ 로 전개되므로, $f$ 의 전개에서 $t^0,\dots,t^{2m}$ 의 계수가 모두 $0$ 이어야 한다. $p$ 의 계수로 $t^0,\dots,t^m$ 의 계수를 지울 수 있고, 남은 $t^{m+1},\dots,t^{2m}$ 의 $m$ 개 식은 $q$ 의 $m$ 개 계수에 대한 연립일차방정식이다. 그 계수행렬이 $A_2,\dots,A_{2m}$ 의 Hankel 행렬이므로, $0$ 이 아닌 $q$ 가 있을 필요충분조건은 그 [행렬식](determinants.md)이 $0$ 이라는 것이다. $n=2m$ 이면 $\deg q\le m-2$ 로 같은 계산을 하고, $A_3,\dots,A_{2m-1}$ 의 행렬이 나온다.
 
 ## Euler 삼각형 공식과 Fuss 관계
 
-반지름 $R$ 인 원 안에 반지름 $r$ 인 원이 있고 두 중심의 거리가 $d$ 이면, 직관 절의 행렬로 다음이 나온다.
+반지름 $R$ 인 원 안에 반지름 $r$ 인 원이 있고 두 중심의 거리가 $d$ 이면, 직관 절의 행렬에서 다음 행렬식이 나온다.
 
 $$
-\det(tC+D)=-r^2(1+t)\bigl(1+\alpha t+\beta t^2\bigr),\qquad \alpha=\frac{R^2+r^2-d^2}{r^2},\quad \beta=\frac{R^2}{r^2}
+\det(tC+D)=-r^2(1+t)\bigl(1+\alpha t+\beta t^2\bigr)
 $$
 
-$t^2$ 의 계수는 $(\alpha+\beta)/2-(1+\alpha)^2/8$ 이고, 이것이 $0$ 인 식은 $(R^2-d^2)^2=4R^2r^2$ 으로 정리된다. 안쪽 원이 바깥 원 안에 있으므로 $R^2-d^2=2Rr$ 이고, 이것이 [Euler 삼각형 공식](euler-triangle-formula.md)이다.
+여기서 $\alpha=(R^2+r^2-d^2)/r^2$, $\beta=R^2/r^2$ 이다. $t^2$ 의 계수는 $(\alpha+\beta)/2-(1+\alpha)^2/8$ 이고, 이 계수가 $0$ 이라는 식을 정리하면 $(R^2-d^2)^2=4R^2r^2$ 이다. 안쪽 원이 바깥 원 안에 있으므로 $R^2-d^2=2Rr$ 이고, 이 등식이 [Euler 삼각형 공식](euler-triangle-formula.md)이다.
 
-같은 행렬에서 $A_3=0$ 은 Poncelet 폐형 정리 문서의 Fuss 관계와 같다.
+같은 행렬에서 $A_3=0$ 을 정리하면 Poncelet 폐형 정리 문서의 다음 Fuss 관계가 나온다.
 
 $$
 \frac{1}{(R-d)^2}+\frac{1}{(R+d)^2}=\frac{1}{r^2}
@@ -121,18 +126,18 @@ $$
 
 ## 같은 중심의 두 원
 
-$d=0$ 이면 꺾은선은 회전이므로 $n$ 단계에서 닫히는 것은 $r=R\cos(k\pi/n)$ 인 정수 $k$ 가 있는 것과 같다. 이때 Cayley 계수는 다음 전개의 계수다.
+$d=0$ 이면 꺾은선은 회전이므로, $n$ 단계에서 닫힐 필요충분조건은 $r=R\cos(k\pi/n)$ 인 정수 $k$ 가 있다는 것이다. 이때 Cayley 계수는 다음 전개의 계수다.
 
 $$
-\sqrt{(1+t)^2\bigl(1+\beta t\bigr)}=(1+t)\sqrt{1+\beta t},\qquad \beta=\frac{R^2}{r^2}
+\sqrt{(1+t)^2\bigl(1+\beta t\bigr)}=(1+t)\sqrt{1+\beta t}
 $$
 
-$\beta=2$ 이면 $A_3=0$ 이고 $r=R\cos(\pi/4)$ 의 정사각형이다. $\beta=4$ 이면 $A_2=0$ 이고 $r=R\cos(\pi/3)$ 의 정삼각형이다.
+여기서 $\beta=R^2/r^2$ 이다. $\beta=2$ 이면 $A_3=0$ 이고 $r=R\cos(\pi/4)$ 의 정사각형이다. $\beta=4$ 이면 $A_2=0$ 이고 $r=R\cos(\pi/3)$ 의 정삼각형이다.
 
 # 활용
 
 - [쌍심 사각형](bicentric-quadrilateral.md)과 쌍심 다각형. 한 원에 내접하고 다른 원에 외접하는 $n$ 각형이 있을 조건을 $R$, $r$, $d$ 의 식으로 쓸 때 Cayley 계수를 전개한다. $3$ 과 $4$ 에서 Euler 삼각형 공식과 Fuss 관계가 나오고, $5$ 와 $6$ 에서도 같은 방법으로 두 원의 관계식이 나온다.
-- [타원 당구](elliptic-billiards.md)의 주기 궤도. 당구대 타원을 $C$ 로, 공의 궤적이 닿는 공초점 원뿔곡선을 $D$ 로 놓으면, 주기 $n$ 의 궤도가 있는 조건이 Cayley 조건이다.
+- [타원 당구](elliptic-billiards.md)의 주기 궤도. 당구대 타원을 $C$ 로, 공의 궤적이 접하는 공초점 원뿔곡선을 $D$ 로 놓으면, 주기 $n$ 의 궤도가 있는 조건이 Cayley 조건이다.
 - 타원곡선의 비틀림 점. 증명의 계산은 $y^2=f(t)$ 꼴 곡선 위의 점이 위수 $n$ 인지를 그 점에서 전개한 $y$ 의 계수로 판정하는 방법이다.
 
 [^1]: P. Griffiths, J. Harris, On Cayley's explicit solution to Poncelet's porism, L'Enseignement Mathématique 24 (1978), 31–40.
