@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 17 / 296. 다음 문서는 18번 rings.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 27 / 296. 다음 문서는 28번 noetherian-rings.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -25,6 +25,16 @@
 | ping-pong-lemma | qquad 표시식 gathered, 붙, 다음을, 증명의 요지 제목, 각주 간격 |
 | cubic-equation | 다음이 셋, qquad 표시식 gathered, 인수분해 문장 나눔, 밑줄 이스케이프, 각주 간격 |
 | quartic-equation | 표시식 도입 둘, 자리, 밑줄 이스케이프 |
+| rings | 다음을, qquad 표시식 gathered 셋, 문장 끊긴 표시식 둘, 자리, 표시식 도입, 인용 위치 |
+| ideals-quotient-rings | qquad 표시식 gathered 둘, 문장 끊긴 표시식 넷, 긴 인라인 식, tfrac, 와의, 인용 위치 |
+| prime-ideals | text 를 문장으로 둘, 문장 끊긴 표시식, qquad 표시식 gathered, 인용 위치 |
+| fields | 밑줄 이스케이프, cases 와 text 를 문장으로, qquad 와 forall 표시식, 다음이, 각주 간격 |
+| division-algebras | text, 다음과 같다, qquad 표시식 gathered, 증명의 요지, tfrac, 밑줄 이스케이프, 자리 |
+| localization-rings | 정리 표기 넷, 증명의 요지 넷, 에서의 여럿, 와의, 과의, 붙, 자리, 문장 끊긴 표시식, text, 밑줄 이스케이프, 각주 간격 |
+| polynomial-rings | 인라인 합과 합 범위, qquad 와 text 표시식, 긴 인라인 식 둘, 밑줄 이스케이프, 에서의, 와의, 각주 간격 |
+| algebraic-varieties | text, 자리 둘, 정리 표기, 로의, 인용 위치 |
+| algebraic-groups | 밑줄 이스케이프, SL GL O 표기, 정리 표기 일곱, 붙, 자리 셋, Bruhat 합 범위를 문장으로, 각주 간격 |
+| laurent-polynomials | 인라인 합, 다음이, 로서의, 다음과 같다 |
 
 ## 남긴 문제
 

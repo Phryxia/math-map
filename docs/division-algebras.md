@@ -6,7 +6,7 @@
 
 # 직관
 
-복소수는 실수에 $i$ 를 더해 평면에 곱셈과 나눗셈을 준다. 같은 방법으로 3차원 공간에 나눗셈을 주려면 $1, i, j$ 를 기저로 두고 $i^2=j^2=-1$ 로 놓은 뒤 $ij$ 가 무엇인지 정해야 한다. $ij$ 도 이 공간의 원소이므로 $ij=a+bi+cj$ 로 쓸 수 있어야 한다. 양변에 왼쪽에서 $i$ 를 곱한다.
+복소수는 실수에 $i$ 를 더해 평면에 곱셈과 나눗셈을 준다. 같은 방법으로 3차원 공간에 나눗셈을 주려면 $1, i, j$ 를 기저로 두고 $i^2=j^2=-1$ 로 놓은 뒤 $ij$ 가 무엇인지 정해야 한다. $ij$ 도 이 공간의 원소이므로 $ij=a+bi+cj$ 로 쓸 수 있어야 한다. 양변에 왼쪽에서 $i$ 를 곱하면 다음 식이 나온다.
 
 $$
 -j=i(ij)=i(a+bi+cj)=-b+ai+c(a+bi+cj)=(ca-b)+(a+cb)i+c^2j
@@ -14,7 +14,7 @@ $$
 
 $j$ 의 계수를 비교하면 $c^2=-1$ 인데 $c$ 는 실수다. 그러므로 $ij$ 는 $1, i, j$ 의 조합이 아니다. 새 원소 $k=ij$ 를 더해 4차원으로 간다.
 
-남은 것은 $ji$ 다. $ji=ij$ 로 놓으면 결합성에서 $k^2=(ij)(ij)=i(ji)j=(ii)(jj)=1$ 이 나온다. 그러면 $(k-1)(k+1)=0$ 이고 $k\neq\pm 1$ 이므로 영인자가 생겨 나눗셈이 깨진다. 그래서 $ji=-ij$ 여야 하고, 가환성을 버린 자리에서 사원수가 나온다.
+남은 것은 $ji$ 다. $ji=ij$ 로 놓으면 결합성에서 $k^2=(ij)(ij)=i(ji)j=(ii)(jj)=1$ 이 나온다. 그러면 $(k-1)(k+1)=0$ 이고 $k\neq\pm 1$ 이므로 영인자가 생겨 나눗셈이 깨진다. 그래서 $ji=-ij$ 여야 하고, 이렇게 가환성을 버려야 사원수가 나온다.
 
 # 정의
 
@@ -24,7 +24,7 @@ $j$ 의 계수를 비교하면 $c^2=-1$ 인데 $c$ 는 실수다. 그러므로 $
 
 곱이 결합적이고 단위원이 있는 나눗셈 대수를 **나눗셈환(division ring)** 이라 한다. 가환인 나눗셈환이 [체](fields.md)다.
 
-$Z(A)=\lbrace z\in A:za=az\thinspace\text{ 모든 } a\in A\rbrace$ 를 $A$ 의 **중심(center)** 이라 한다. $A$ 가 $Z(A)$ 위에서 유한차원이면 그 차원의 제곱근 $n$ 을 $A$ 의 **차수(degree)** 라 한다. 아래 사원수 $\mathbb H$ 의 중심은 $\mathbb R$ 이고 $\dim\_{\mathbb R}\mathbb H=4$ 이므로 차수는 $2$ 다.
+모든 $a\in A$ 에 대해 $za=az$ 인 원소 $z$ 의 집합 $Z(A)$ 를 $A$ 의 **중심(center)** 이라 한다. $A$ 가 $Z(A)$ 위에서 유한차원이면 그 차원의 제곱근 $n$ 을 $A$ 의 **차수(degree)** 라 한다. 아래 사원수 $\mathbb H$ 의 중심은 $\mathbb R$ 이고 $\mathbb R$ 위 차원이 $4$ 이므로 차수는 $2$ 다.
 
 ## 사원수
 
@@ -34,13 +34,16 @@ $$
 i^2=j^2=k^2=ijk=-1
 $$
 
-켤레와 노름은 다음과 같다.
+실수 $a,b,c,d$ 로 쓴 사원수 $x$ 의 켤레 $\bar x$ 와 노름 $N(x)$ 는 다음 두 식으로 정의한다.
 
 $$
-\overline{a+bi+cj+dk}=a-bi-cj-dk,\qquad N(x)=x\bar x=a^2+b^2+c^2+d^2
+\begin{gathered}
+\overline{a+bi+cj+dk}=a-bi-cj-dk\cr
+N(a+bi+cj+dk)=a^2+b^2+c^2+d^2
+\end{gathered}
 $$
 
-$x\neq 0$ 이면 $N(x)\gt 0$ 이므로 $x^{-1}=\bar x/N(x)$ 가 있다.
+곱을 전개하면 $N(x)=x\bar x$ 이고, $x\neq 0$ 이면 $N(x)\gt 0$ 이므로 $x^{-1}=\bar x/N(x)$ 가 있다.
 
 ## 합성 대수
 
@@ -72,15 +75,15 @@ Cayley–Dickson 이중화는 단계마다 성질 하나를 잃는다. $\mathbb 
 
 유한 나눗셈환은 가환이므로 [유한체](finite-fields.md)다.
 
-증명은 중심을 $\mathbb F_q$ 로 두고 차수를 $n$ 이라 하여 $\vert A\vert=q^{n^2}$ 로 쓴 뒤 곱셈군 $A^\ast$ 의 [켤레류](conjugacy-classes.md) 방정식을 세우는 것이다. 비중심 원소의 중심화군의 크기가 $q^d-1$ 꼴이고 $d$ 는 $n^2$ 의 진약수이므로, 원분다항식 $\Phi\_{n^2}(q)$ 가 $q-1$ 을 나누어야 한다. $n\gt 1$ 이면 $\vert\Phi\_{n^2}(q)\vert\gt q-1$ 이라 모순이다.
+증명은 중심을 $\mathbb F_q$ 로 두고 차수를 $n$ 이라 하여 $\vert A\vert=q^{n^2}$ 로 쓴 뒤 곱셈군 $A^\ast$ 의 [켤레류](conjugacy-classes.md) 방정식을 세우는 것이다. 비중심 원소의 중심화군의 크기가 $q^d-1$ 꼴이고 $d$ 는 $n^2$ 의 진약수이므로, 원분다항식 $\Phi_{n^2}(q)$ 가 $q-1$ 을 나누어야 한다. $n\gt 1$ 이면 $\vert\Phi_{n^2}(q)\vert\gt q-1$ 이라 모순이다.
 
 ## Frobenius 정리
 
 $\mathbb R$ 위의 유한차원 결합 나눗셈 대수는 $\mathbb R$, $\mathbb C$, $\mathbb H$ 세 가지다.
 
-증명의 요지는 차원을 세는 것이다. $a\in A$ 마다 $\mathbb R\lbrack a\rbrack$ 는 유한차원 가환 나눗셈 대수이므로 $\mathbb R$ 의 유한확대이고, 따라서 $\mathbb R$ 또는 $\mathbb C$ 다. 그러므로 $V=\lbrace a\in A:a^2\in\mathbb R,\thinspace a^2\le 0\rbrace$ 의 원소는 제곱이 음수인 것이고, $A=\mathbb R\oplus V$ 가 벡터공간 분해임을 확인할 수 있다.
+증명은 차원을 세는 데서 시작한다. $a\in A$ 마다 $\mathbb R\lbrack a\rbrack$ 는 유한차원 가환 나눗셈 대수이므로 $\mathbb R$ 의 유한확대이고, 따라서 $\mathbb R$ 또는 $\mathbb C$ 다. 그러므로 $V=\lbrace a\in A:a^2\in\mathbb R,\thinspace a^2\le 0\rbrace$ 의 원소는 제곱이 음수인 것이고, $A=\mathbb R\oplus V$ 가 벡터공간 분해임을 확인할 수 있다.
 
-$V$ 에 $\langle a,b\rangle=-\tfrac12(ab+ba)$ 로 내적을 주면 직교기저의 원소들이 사원수의 관계를 만족한다. 직교기저가 셋 이상이면 넷째 원소가 앞 셋의 곱으로 결정되므로 $\dim V\le 3$ 이다.
+$V$ 에 $\langle a,b\rangle=-(ab+ba)/2$ 로 내적을 주면 직교기저의 원소들이 사원수의 관계를 만족한다. 직교기저가 셋 이상이면 넷째 원소가 앞 셋의 곱으로 결정되므로 $\dim V\le 3$ 이다.
 
 ## Hurwitz 정리
 

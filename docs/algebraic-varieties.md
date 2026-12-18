@@ -8,7 +8,7 @@
 
 평면의 원 $C=\lbrace(x,y):x^2+y^2=1\rbrace$ 위에서만 값을 보는 다항식을 생각한다. $x^2+y^2-1$ 은 $C$ 의 모든 점에서 $0$ 이고, 이 다항식의 배수도 전부 $0$ 이다. $C$ 위에서 서로 다른 값을 주는 다항식만 남기려면 $\mathbb R\lbrack x,y\rbrack$ 를 그 배수들로 나누면 된다.
 
-거꾸로 아이디얼에서 해집합으로 가는 길도 있다. $\lbrace x\rbrace$ 가 생성한 아이디얼과 $\lbrace x^2\rbrace$ 가 생성한 아이디얼은 다르지만 해집합은 둘 다 $y$ 축이다. 두 대응이 서로의 역이 되지 못하는 자리가 거듭제곱이고, 어떤 거듭제곱이 아이디얼에 들어가는 원소를 전부 모아 아이디얼을 키우면 두 길이 맞물린다.
+거꾸로 아이디얼에서 해집합으로 가는 길도 있다. $\lbrace x\rbrace$ 가 생성한 아이디얼과 $\lbrace x^2\rbrace$ 가 생성한 아이디얼은 다르지만 해집합은 둘 다 $y$ 축이다. 두 대응이 서로의 역이 되지 못하는 원인이 거듭제곱이고, 어떤 거듭제곱이 아이디얼에 들어가는 원소를 전부 모아 아이디얼을 키우면 두 길이 맞물린다.
 
 # 정의
 
@@ -17,7 +17,7 @@ $k$ 를 체, $k\lbrack x_1,\dots,x_n\rbrack$ 을 $n$ 변수 [다항식환](polyn
 $S\subseteq k\lbrack x_1,\dots,x_n\rbrack$ 에 대해 다음 집합을 $S$ 의 **아핀 대수적 집합(affine algebraic set)** 이라 한다.
 
 $$
-V(S)=\lbrace a\in\mathbb A^n:f(a)=0\thinspace\text{ 모든 } f\in S \text{ 에 대해}\rbrace
+V(S)=\lbrace a\in\mathbb A^n:f(a)=0,\ \forall f\in S\rbrace
 $$
 
 거꾸로 $X\subseteq\mathbb A^n$ 에 대해 $I(X)$ 를 $X$ 에서 항상 $0$ 인 다항식 전체라 한다.
@@ -40,7 +40,7 @@ $I(X)$ 는 아이디얼이다. $X$ 에서 $0$ 인 두 다항식의 합과, 그�
 
 ## 영점정리
 
-**정리([Hilbert 영점 정리](hilbert-nullstellensatz.md)).** $k$ 가 대수적으로 닫힌 체이고 $J$ 가 $k\lbrack x_1,\dots,x_n\rbrack$ 의 아이디얼이면 $I(V(J))=\sqrt J$ 다.[^1]
+[Hilbert 영점 정리](hilbert-nullstellensatz.md)에 따르면, $k$ 가 대수적으로 닫힌 체이고 $J$ 가 $k\lbrack x_1,\dots,x_n\rbrack$ 의 아이디얼일 때 $I(V(J))=\sqrt J$ 다[^1].
 
 여기서 $\sqrt J$ 는 어떤 거듭제곱이 $J$ 에 들어가는 원소 전체이고 **근기**라 한다. 따라서 $V$ 와 $I$ 는 근기 아이디얼과 대수적 집합 사이의 서로 역인 대응이고, 포함 관계를 뒤집는다.
 
@@ -58,13 +58,13 @@ $I(X)$ 는 아이디얼이다. $X$ 에서 $0$ 인 두 다항식의 합과, 그�
 
 유한 합집합과 임의 교집합이 다시 대수적 집합이므로, 대수적 집합을 닫힌집합으로 삼으면 $\mathbb A^n$ 에 위상이 생긴다.
 
-이 위상은 성기다. $\mathbb A^1$ 의 닫힌집합은 유한집합과 전체뿐이고, 비지 않은 두 열린집합은 반드시 만난다. 거리공간에서 오는 직관이 통하지 않는 자리이며, 사영의 상이 열리지도 닫히지도 않는 [구성가능 집합](constructible-sets.md)이 되는 것도 이 때문이다.
+이 위상은 성기다. $\mathbb A^1$ 의 닫힌집합은 유한집합과 전체뿐이고, 비지 않은 두 열린집합은 반드시 만난다. 거리공간에서 오는 직관이 여기서는 통하지 않으며, 사영의 상이 열리지도 닫히지도 않는 [구성가능 집합](constructible-sets.md)이 되는 것도 이 때문이다.
 
 # 활용
 
 - **기하와 대수의 사전.** 점은 극대 아이디얼, 기약 다양체는 소 아이디얼, 포함 관계는 뒤집힌 포함 관계에 대응한다. 다양체의 차원은 좌표환의 [Krull 차원](krull-dimension.md)이다.
 - **곡선의 산술.** [타원곡선](elliptic-curves.md)은 차수 3 의 평면 사영 곡선 가운데 특이점이 없는 것이고, 그 위의 유리점을 세는 문제가 [BSD 추측](birch-swinnerton-dyer.md)(Birch–Swinnerton-Dyer)이다.
-- **스킴으로의 확장.** 좌표환 대신 임의의 가환환에서 출발해 소 아이디얼 전체를 점으로 삼으면 스킴이 된다. 근기를 취하지 않아 $k\lbrack x\rbrack/(x^2)$ 같은 환도 대상이 되고, 중복도를 담은 기하를 다룬다.
+- **스킴으로 확장.** 좌표환 대신 임의의 가환환에서 출발해 소 아이디얼 전체를 점으로 삼으면 스킴이 된다. 근기를 취하지 않아 $k\lbrack x\rbrack/(x^2)$ 같은 환도 대상이 되고, 중복도를 담은 기하를 다룬다.
 
 [^1]: D. Eisenbud, *Commutative Algebra with a View Toward Algebraic Geometry* (1995), 1.6절. 기약 분해와 Hilbert 기저정리는 같은 책 1.4절. 고전적 서술은 I. R. Shafarevich, *Basic Algebraic Geometry 1* (3판, 2013) 1장.
 

@@ -20,23 +20,30 @@ $6$ 을 법으로 계산하는 것은 $6$ 의 배수 전체를 $0$ 으로 보는
 
 ## 환
 
-**환(ring)** 은 덧셈과 곱셈 두 연산을 갖고 두 연산이 분배법칙으로 묶인 집합이다. 아래에서 환은 단위원을 가진 결합환을 뜻한다. 집합 $R$ 과 두 연산 $+$ , $\cdot$ 가 다음을 만족한다.
+**환(ring)** 은 덧셈과 곱셈 두 연산을 갖고 두 연산이 분배법칙으로 묶인 집합이다. 아래에서 환은 단위원을 가진 결합환을 뜻한다. 집합 $R$ 과 두 연산 $+$ , $\cdot$ 가 다음 세 조건을 만족한다.
 
 - $(R,+)$ 는 교환군이다. 항등원은 $0$ , $a$ 의 역원은 $-a$ 다.
 - $(R, \cdot)$ 는 결합법칙을 만족하고 단위원 $1$ 을 가진다.
-- 분배법칙이 성립한다.
+- 아래의 분배법칙이 성립한다.
+
+분배법칙은 다음 두 등식이다.
 
 $$
-a(b+c)=ab+ac,\qquad(a+b)c=ac+bc
+\begin{gathered}
+a(b+c)=ab+ac\cr
+(a+b)c=ac+bc
+\end{gathered}
 $$
 
 곱셈의 교환법칙과 $0$ 아닌 원소의 곱셈 역원은 요구하지 않는다. 곱셈이 교환적이면 **가환환(commutative ring)** 이다. 문헌에 따라 단위원을 요구하지 않는 관례도 있다.
 
-$\mathbb Z$ 는 가환환이다. 실수 성분 $2\times2$ 행렬 전체는 행렬의 덧셈과 곱셈으로 환이지만 가환환이 아니다.
+$\mathbb Z$ 는 가환환이다. 실수 성분 $2\times2$ 행렬 전체는 행렬의 덧셈과 곱셈으로 환이지만 가환환이 아니다. 다음 두 곱이 서로 다르기 때문이다.
 
 $$
-\begin{pmatrix}0&1\cr 0&0\end{pmatrix}\begin{pmatrix}0&0\cr 1&0\end{pmatrix}=\begin{pmatrix}1&0\cr 0&0\end{pmatrix},\qquad
+\begin{gathered}
+\begin{pmatrix}0&1\cr 0&0\end{pmatrix}\begin{pmatrix}0&0\cr 1&0\end{pmatrix}=\begin{pmatrix}1&0\cr 0&0\end{pmatrix}\cr
 \begin{pmatrix}0&0\cr 1&0\end{pmatrix}\begin{pmatrix}0&1\cr 0&0\end{pmatrix}=\begin{pmatrix}0&0\cr 0&1\end{pmatrix}
+\end{gathered}
 $$
 
 ## 부분 구조와 사상
@@ -62,43 +69,47 @@ $I \subseteq R$ 이 덧셈 부분군이고 임의의 $r \in R$ , $a \in I$ 에 �
 
 ## 공리의 직접적 따름정리
 
-모든 환에서 $0a=a0=0$ 이다. 분배법칙에서
+모든 환에서 $0a=a0=0$ 이다. 분배법칙에서 다음 등식이 나오므로 덧셈군에서 $a0$ 를 소거하면 된다.
 
 $$
 a0=a(0+0)=a0+a0
 $$
 
-이고 덧셈군에서 $a0$ 를 소거한다. 곱셈에 역원이 없어도 덧셈군의 소거는 가능하다. 같은 방식으로 $(-a)b=-(ab)$ 와 $(-a)(-b)=ab$ 가 나온다. 음수끼리의 곱이 양수인 것은 분배법칙의 따름정리다.
+곱셈에 역원이 없어도 덧셈군의 소거는 가능하다. 같은 방식으로 $(-a)b=-(ab)$ 와 $(-a)(-b)=ab$ 가 나온다. 음수끼리의 곱이 양수인 것은 분배법칙의 따름정리다.
 
 가역원 전체 $R^\times$ 는 곱셈에 대해 군을 이룬다. $1$ 을 포함하는 아이디얼은 $r=r\cdot1$ 로 $R$ 전체이므로, $R$ 이 아닌 아이디얼은 부분환이 아니다.
 
 ## 소거의 실패
 
-$\mathbb Z/6\mathbb Z$ 에서 대괄호를 합동류라 하면
+$\mathbb Z/6\mathbb Z$ 에서 대괄호로 합동류를 적으면 다음 세 식이 성립한다.
 
 $$
-[2][3]=[0],\qquad [2][1]=[2][4],\qquad [1]\ne[4]
+\begin{gathered}
+[2][3]=[0]\cr
+[2][1]=[2][4]\cr
+[1]\ne[4]
+\end{gathered}
 $$
 
 곱이 $0$ 이어도 한 인수가 $0$ 이 아니고, $0$ 아닌 인수를 양변에서 지울 수도 없다. 소거가 가능한 조건은 곱하는 원소가 가역이거나 환이 정역인 것이다. 정역에서 $ab = ac$ 이고 $a \ne 0$ 이면 $a(b-c) = 0$ 에서 $b = c$ 가 나온다.
 
-$m$ 이 소수이면 영인자가 없고 $0$ 을 뺀 전부가 가역이므로 $\mathbb{Z}/p\mathbb{Z}$ 는 체다. 유한 정역이 항상 체라는 정리의 특수한 경우이고, 증명에는 유한성에서 $x \mapsto ax$ 가 단사이면 전사라는 것을 쓴다.
+$m$ 이 소수 $p$ 이면 영인자가 없고 $0$ 을 뺀 전부가 가역이므로 $\mathbb{Z}/p\mathbb{Z}$ 는 체다. 유한 정역이 항상 체라는 정리의 특수한 경우이고, 증명에는 유한성에서 $x \mapsto ax$ 가 단사이면 전사라는 것을 쓴다.
 
 ## 특성
 
 $1$ 을 반복해 더해 $0$ 이 되는 최소의 양의 정수가 환의 특성이고, 그런 수가 없으면 특성이 $0$ 이다. $\mathbb{Z}$ 는 특성 $0$ , $\mathbb{Z}/m\mathbb{Z}$ 는 특성 $m$ 이다. 정역의 특성은 $0$ 이거나 소수다. $n = ab$ 로 쪼개지면 $(a \cdot 1)(b \cdot 1) = 0$ 이 되어 영인자가 생기기 때문이다.
 
-특성이 소수 $p$ 인 가환환에서는
+특성이 소수 $p$ 인 가환환에서는 다음 등식이 성립한다.
 
 $$
 (x+y)^p=x^p+y^p
 $$
 
-가 성립한다. 이항계수 $\binom pk$ 가 $0\lt k\lt p$ 에서 $p$ 로 나누어지기 때문이다. 이 사상이 Frobenius 준동형이고 [유한체](finite-fields.md)와 [Galois 이론](galois-theory.md)에서 쓰인다.
+이항계수 $\binom pk$ 가 $0\lt k\lt p$ 에서 $p$ 로 나누어지기 때문이다. 이 사상이 Frobenius 준동형이고 [유한체](finite-fields.md)와 [Galois 이론](galois-theory.md)에서 쓰인다.
 
 ## 준동형과 아이디얼의 대응
 
-환 준동형의 핵 $\ker f=\lbrace a:f(a)=0\rbrace$ 은 아이디얼이고, 역으로 모든 아이디얼은 몫사상의 핵이다. 군의 정규부분군과 같은 자리이고 제1 동형정리도 같은 형태다.
+환 준동형의 핵 $\ker f=\lbrace a:f(a)=0\rbrace$ 은 아이디얼이고, 역으로 모든 아이디얼은 몫사상의 핵이다. 아이디얼은 군의 정규부분군과 같은 역할을 하고, 제1 동형정리도 다음처럼 같은 형태다.
 
 $$
 R/\ker f\thickspace\cong\thickspace\mathrm{im}f
@@ -122,7 +133,7 @@ $6$ 을 법으로 $2x = 2$ 를 풀 때 양변을 $2$ 로 나누면 해를 잃는
 
 ## 비가환환
 
-행렬환, [군환](group-rings.md), 미분작용소환은 곱셈이 교환적이지 않다. 왼쪽 아이디얼과 오른쪽 아이디얼이 갈라지고 영인자가 흔하다. [가군](modules.md)이 중심 대상이 되고 [군의 표현](group-representations.md)론이 군환 위의 가군론으로 번역된다.[^1]
+행렬환, [군환](group-rings.md), 미분작용소환은 곱셈이 교환적이지 않다. 왼쪽 아이디얼과 오른쪽 아이디얼이 갈라지고 영인자가 흔하다. [가군](modules.md)이 중심 대상이 되고 [군의 표현](group-representations.md)론이 군환 위의 가군론으로 번역된다[^1].
 
 [^1]: Thomas W. Judson, *Abstract Algebra: Theory and Applications*, Rings. 환의 공리와 기본 성질. 본문은 단위원을 추가로 요구하는 관례를 따른다. https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_%28Judson%29/16%3A_Rings/16.03%3A_Rings
 

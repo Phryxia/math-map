@@ -22,13 +22,12 @@ $k[x,y]$ 에서 $(x)$ 는 $y$ 축이라는 직선이고 기약이므로 소이�
 
 ## 소와 극대
 
-항등원을 가진 가환환 $R$ 의 진아이디얼 $P$ 가 모든 $a, b \in R$ 에 대해
+항등원을 가진 가환환 $R$ 의 진아이디얼 $P$ 가 모든 $a, b \in R$ 에 대해 다음 조건을 만족하면 **소 아이디얼(prime ideal)** 이다.
 
 $$
-ab\in P\quad\Longrightarrow\quad a\in P\ \text{또는}\ b\in P
+ab\in P\implies(a\in P\lor b\in P)
 $$
 
-를 만족하면 **소 아이디얼(prime ideal)** 이다.
 
 $\mathbb Z$ 에서 $(7)$ 은 소 아이디얼이다. $7\mid ab$ 이면 Euclid 보조정리(Euclid's lemma)로 $7\mid a$ 또는 $7\mid b$ 다. $(6)$ 은 $2\cdot3\in(6)$ 이지만 $2,3\notin(6)$ 이라 소 아이디얼이 아니다. $\mathbb Z$ 가 정역이므로 $(0)$ 도 소 아이디얼이다.
 
@@ -48,10 +47,7 @@ $\mathrm{Spec}\thinspace\mathbb Z$ 는 $(0)$ 과 소수 $p$ 마다의 $(p)$ 로 
 
 ## 몫환을 쓴 판정
 
-$$
-P\ \text{소}\iff R/P\ \text{정역},\qquad
-M\ \text{극대}\iff R/M\ \text{체}
-$$
+$P$ 가 소인 것은 $R/P$ 가 정역인 것과 동치이고, $M$ 이 극대인 것은 $R/M$ 이 체인 것과 동치다.
 
 첫 번째는 몫환에서 $[a][b] = [0]$ 이 $ab \in P$ 와 같다는 데서 나온다. 두 번째는 대응 정리를 쓴다. $R/M$ 의 아이디얼이 $M$ 을 포함하는 $R$ 의 아이디얼과 대응하므로, $M$ 이 극대인 것과 $R/M$ 의 아이디얼이 $(0)$ 과 전체뿐인 것이 같고, 가환환이 그런 것과 체인 것이 동치다.
 
@@ -59,13 +55,16 @@ $$
 
 모든 체는 정역이므로 모든 극대 아이디얼은 소 아이디얼이다. 역은 일반적으로 거짓이다.
 
-$\mathbb{Z}$ 에서 $(0)$ 은 소이지만 극대가 아니다. $\mathbb{Z}/(0) = \mathbb{Z}$ 가 정역이지만 체가 아니기 때문이다. $k[x,y]$ 에서는
+$\mathbb{Z}$ 에서 $(0)$ 은 소이지만 극대가 아니다. $\mathbb{Z}/(0) = \mathbb{Z}$ 가 정역이지만 체가 아니기 때문이다. $k[x,y]$ 에서는 다음 두 동형이 성립한다.
 
 $$
-k[x,y]/(x)\cong k[y],\qquad k[x,y]/(x,y)\cong k
+\begin{gathered}
+k[x,y]/(x)\cong k[y]\cr
+k[x,y]/(x,y)\cong k
+\end{gathered}
 $$
 
-이므로 $(x)$ 는 소이고 극대가 아니며 $(x,y)$ 는 극대다.
+그래서 $(x)$ 는 소이고 극대가 아니며 $(x,y)$ 는 극대다.
 
 $\mathbb{Z}$ 에서는 $(0)$ 을 빼면 소와 극대가 일치하고 Krull 차원이 $1$ 이다. $k[x,y]$ 에는 $(0) \subsetneq (x) \subsetneq (x,y)$ 라는 길이 $2$ 의 사슬이 있어 차원이 $2$ 다.
 
@@ -100,7 +99,7 @@ $k$ 가 대수적으로 닫힌 체이면 $k[x_1,\dots,x_n]$ 의 극대 아이디
 
 ## 차원과 구조
 
-소 아이디얼의 사슬 $P_0 \subsetneq P_1 \subsetneq \cdots \subsetneq P_d$ 의 최대 길이가 Krull 차원이다. 체는 $0$ , $\mathbb{Z}$ 와 $k[x]$ 는 $1$ , $k[x_1,\ldots,x_n]$ 은 $n$ 이다. 이 정의는 좌표도 위상도 쓰지 않고 대수적 조건만으로 공간의 차원을 준다.[^1]
+소 아이디얼의 사슬 $P_0 \subsetneq P_1 \subsetneq \cdots \subsetneq P_d$ 의 최대 길이가 Krull 차원이다. 체는 $0$ , $\mathbb{Z}$ 와 $k[x]$ 는 $1$ , $k[x_1,\ldots,x_n]$ 은 $n$ 이다. 이 정의는 좌표도 위상도 쓰지 않고 대수적 조건만으로 공간의 차원을 준다[^1].
 
 [^1]: MIT OpenCourseWare 18.703, *Lecture 18: Prime and Maximal Ideals*, Definition-Lemma 18.1, Definition 18.6, Theorem 18.8 과 Corollary 18.9. https://ocw.mit.edu/courses/18-703-modern-algebra-spring-2013/247dc7bcf731827674f4a2338f929a7a_MIT18_703S13_pra_l_18.pdf
 

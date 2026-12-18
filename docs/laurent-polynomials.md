@@ -8,7 +8,7 @@ $z=e^{i\theta}$ 로 두면 $\cos\theta=(z+z^{-1})/2$ 이고, 이런 식은 $z$ �
 
 # 직관
 
-$\cos^2\theta$ 를 $\cos 2\theta$ 로 적으려 한다. $z=e^{i\theta}$ 이면 $z^{-1}=e^{-i\theta}$ 이고 $\cos\theta=(z+z^{-1})/2$ 이므로 다음이 나온다.
+$\cos^2\theta$ 를 $\cos 2\theta$ 로 적으려 한다. $z=e^{i\theta}$ 이면 $z^{-1}=e^{-i\theta}$ 이고 $\cos\theta=(z+z^{-1})/2$ 이므로 다음 식이 나온다.
 
 $$
 \cos^2\theta=\frac{(z+z^{-1})^2}{4}=\frac{z^2+2+z^{-2}}{4}
@@ -20,7 +20,7 @@ $z^2+z^{-2}=2\cos 2\theta$ 이므로 $\cos^2\theta=(1+\cos 2\theta)/2$ 다. 전�
 
 ## Laurent 다항식환
 
-가환환 $R$ 위의 Laurent 다항식은 정수 $n$ 마다 계수 $a_n\in R$ 를 주되 유한 개만 $0$ 이 아닌 형식적 합 $\sum_{n\in\mathbb Z}a_nx^n$ 이다. 덧셈은 계수별로, 곱셈은 $x^mx^n=x^{m+n}$ 과 분배법칙으로 정한다. 이 환을 $R\lbrack x,x^{-1}\rbrack$ 로 쓴다.
+가환환 $R$ 위의 Laurent 다항식은 정수 $n$ 마다 계수 $a_n\in R$ 를 주되 유한 개만 $0$ 이 아니게 하고, 항 $a_nx^n$ 을 모두 더한 형식적 합이다. 덧셈은 계수별로, 곱셈은 $x^mx^n=x^{m+n}$ 과 분배법칙으로 정한다. 이 환을 $R\lbrack x,x^{-1}\rbrack$ 로 쓴다.
 
 직관 절의 $z+z^{-1}$ 과 $z^2+2+z^{-2}$ 는 $\mathbb C\lbrack z,z^{-1}\rbrack$ 의 원소다.
 
@@ -30,9 +30,9 @@ $R\lbrack x_1^{\pm1},\dots,x_n^{\pm1}\rbrack$ 은 지수 벡터 $a\in\mathbb Z^n
 
 # 성질
 
-## 국소화로서의 Laurent 다항식환
+## 국소화로 본 Laurent 다항식환
 
-$R\lbrack x,x^{-1}\rbrack$ 은 [다항식환](polynomial-rings.md) $R\lbrack x\rbrack$ 을 곱셈 집합 $\lbrace 1,x,x^2,\dots\rbrace$ 로 [국소화](localization-rings.md)한 환이다. 모든 원소가 $f\in R\lbrack x\rbrack$ 와 $k\ge 0$ 으로 $f(x)/x^k$ 꼴이고, 개요의 예는 다음과 같다.
+$R\lbrack x,x^{-1}\rbrack$ 은 [다항식환](polynomial-rings.md) $R\lbrack x\rbrack$ 을 곱셈 집합 $\lbrace 1,x,x^2,\dots\rbrace$ 로 [국소화](localization-rings.md)한 환이다. 모든 원소가 $f\in R\lbrack x\rbrack$ 와 $k\ge 0$ 으로 $f(x)/x^k$ 꼴이고, 개요의 예는 다음 꼴이다.
 
 $$
 x^{-2}+3+5x=\frac{1+3x^2+5x^3}{x^2}

@@ -8,13 +8,13 @@
 
 환에서 새 구조를 만드는 방법은 부분 구조를 잘라 내는 것과 일부 원소를 $0$ 으로 보는 것 두 가지이고, 아이디얼은 후자에 쓰인다. $0$ 으로 볼 원소들의 집합은 덧셈에 닫혀 있어야 하고, $0$ 에 무엇을 곱해도 $0$ 이어야 하므로 환 전체의 원소를 곱해도 그 집합 안에 남아야 한다. 이 흡수 조건이 군에서 정규부분군이 하던 역할을 대신한다.
 
-몫을 만들려면 $x \equiv x'$ 이고 $y \equiv y'$ 일 때 $xy \equiv x'y'$ 가 성립해야 한다. $x' = x + a$ 와 $y' = y + b$ 를 $a, b \in I$ 로 두면 두 곱의 차가 다음과 같다.
+몫을 만들려면 $x \equiv x'$ 이고 $y \equiv y'$ 일 때 $xy \equiv x'y'$ 가 성립해야 한다. $x' = x + a$ 와 $y' = y + b$ 를 $a, b \in I$ 로 두면 두 곱의 차는 다음 값이다.
 
 $$
 x'y'-xy=xb+ay+ab
 $$
 
-이것이 $I$ 에 있어야 하는데 $xb$ 와 $ay$ 는 $I$ 바깥의 원소를 곱한 것이어서, 덧셈 부분군이라는 조건만으로는 $I$ 에 남는다는 보장이 없다. 흡수 조건이 이 계산을 통과시킨다. 그래서 부분환과 아이디얼은 다른 것이고, $\mathbb Z \subset \mathbb Q$ 는 부분환이지만 $\tfrac12 \cdot 1 = \tfrac12 \notin \mathbb Z$ 이므로 아이디얼이 아니다. 아이디얼로 나누는 것은 그 아이디얼의 원소를 $0$ 이라고 선언하는 것이다.
+이 값이 $I$ 에 있어야 하는데 $xb$ 와 $ay$ 는 $I$ 바깥의 원소를 곱한 것이어서, 덧셈 부분군이라는 조건만으로는 $I$ 에 남는다는 보장이 없다. 흡수 조건이 이 계산을 통과시킨다. 그래서 부분환과 아이디얼은 다른 것이고, $\mathbb Z \subset \mathbb Q$ 는 부분환이지만 $(1/2) \cdot 1 = 1/2 \notin \mathbb Z$ 이므로 아이디얼이 아니다. 아이디얼로 나누는 것은 그 아이디얼의 원소를 $0$ 이라고 선언하는 것이다.
 
 | 환 | 아이디얼 | 몫 | 선언한 관계 |
 |---|---|---|---|
@@ -29,13 +29,16 @@ $$
 
 ## 아이디얼
 
-환 $R$ 의 부분집합 $I$ 가 덧셈에 관해 부분군이고, 모든 $r \in R$ 과 $a \in I$ 에 대해
+환 $R$ 의 부분집합 $I$ 가 덧셈에 관해 부분군이고, 모든 $r \in R$ 과 $a \in I$ 에 대해 다음 두 조건을 만족하면 양쪽 **아이디얼(ideal)** 이라 한다.
 
 $$
-ra\in I,\qquad ar\in I
+\begin{gathered}
+ra\in I\cr
+ar\in I
+\end{gathered}
 $$
 
-를 만족하면 양쪽 **아이디얼(ideal)** 이라 한다. 가환환에서는 두 조건이 같다. 한쪽만 요구하면 왼쪽 아이디얼(left ideal), 오른쪽 아이디얼(right ideal)이며 비가환환에서는 셋이 모두 다르다. $I\neq R$ 인 아이디얼을 **진아이디얼(proper ideal)** 이라 한다.
+가환환에서는 두 조건이 같다. 한쪽만 요구하면 왼쪽 아이디얼(left ideal), 오른쪽 아이디얼(right ideal)이며 비가환환에서는 셋이 모두 다르다. $I\neq R$ 인 아이디얼을 **진아이디얼(proper ideal)** 이라 한다.
 
 직관 절의 $n\mathbb Z$ 는 $\mathbb Z$ 의 아이디얼이다. $n$ 의 배수끼리 더하면 $n$ 의 배수이고, $nk$ 에 정수 $r$ 을 곱한 $n(rk)$ 도 $n$ 의 배수다. $n\ge2$ 이면 $1\notin n\mathbb Z$ 라 진아이디얼이다.
 
@@ -45,16 +48,24 @@ $\mathbb Z$ 에서 $(4,6)$ 은 $4x+6y$ 꼴의 정수 전체이고, $2=4\cdot(-1)
 
 ## 몫환
 
-$x - y \in I$ 를 [동치관계](equivalence-relations.md)로 삼고 $x$ 의 동치류를 $x + I$ 로 쓴다. 모든 동치류의 집합 $R/I$ 에 연산을 대표원으로 정의한다.
+$x - y \in I$ 를 [동치관계](equivalence-relations.md)로 삼고 $x$ 의 동치류를 $x + I$ 로 쓴다. 모든 동치류의 집합 $R/I$ 에 대표원으로 다음 두 연산을 정의한다.
 
 $$
-(x+I)+(y+I)=(x+y)+I,\qquad
+\begin{gathered}
+(x+I)+(y+I)=(x+y)+I\cr
 (x+I)(y+I)=xy+I
+\end{gathered}
 $$
 
 이 연산이 대표원의 선택에 의존하지 않는 것은 직관 절의 계산과 흡수 조건에서 나온다. 이 연산으로 환이 되는 $R/I$ 를 **몫환(quotient ring)** 이라 한다. $x \mapsto x + I$ 로 주어지는 $q : R \to R/I$ 를 **표준 사영(canonical projection)** 이라 한다.
 
-$\mathbb Z/6\mathbb Z$ 에서 $(2+6\mathbb Z)(5+6\mathbb Z)=10+6\mathbb Z=4+6\mathbb Z$ 다. 대표원을 $8$ 과 $11$ 로 바꾸면 $88=6\cdot14+4$ 이므로 같은 $4+6\mathbb Z$ 가 나온다.
+$\mathbb Z/6\mathbb Z$ 에서는 다음 곱이 나온다.
+
+$$
+(2+6\mathbb Z)(5+6\mathbb Z)=10+6\mathbb Z=4+6\mathbb Z
+$$
+
+대표원을 $8$ 과 $11$ 로 바꾸면 $88=6\cdot14+4$ 이므로 같은 $4+6\mathbb Z$ 가 나온다.
 
 ## 아이디얼의 합, 교집합, 곱
 
@@ -72,19 +83,18 @@ $1 \in I$ 이면 모든 $r \in R$ 에 대해 $r = r\cdot 1 \in I$ 이므로 $I =
 
 환 준동형 $\varphi : R \to S$ 의 핵은 아이디얼이다. $\varphi(a) = 0$ 이면 $\varphi(ra) = \varphi(r)\varphi(a) = 0$ 이므로 흡수 조건이 자동으로 성립한다. 역으로 표준 사영 $q$ 는 전사 환 준동형이고 그 핵은 $I$ 이므로, 모든 아이디얼은 준동형의 핵이다.
 
-$I \subseteq \ker \varphi$ 인 모든 준동형은 표준 사영을 통해 유일하게 분해된다. 곧 유일한 $\psi : R/I \to S$ 가 있어
+$I \subseteq \ker \varphi$ 인 모든 준동형은 표준 사영을 통해 유일하게 분해된다. 곧 다음 등식을 만족하는 $\psi : R/I \to S$ 가 유일하게 있다.
 
 $$
 \varphi=\psi\circ q
 $$
 
-를 만족한다. 이 보편성이 몫환을 특징짓는다. 특히 $I = \ker \varphi$ 이면 $\psi$ 가 단사이므로 제1 동형정리(first isomorphism theorem)
+이 보편성이 몫환을 특징짓는다. 특히 $I = \ker \varphi$ 이면 $\psi$ 가 단사이므로 다음 제1 동형정리(first isomorphism theorem)를 얻는다.
 
 $$
 R/\ker\varphi\thickspace\cong\thickspace\mathrm{im}\varphi
 $$
 
-를 얻는다.
 
 ## 대응 정리
 
@@ -107,13 +117,13 @@ $\mathbb Z$ 가 주 아이디얼 정역(principal ideal domain, PID)이고 대�
 
 ## 중국인의 나머지 정리
 
-$I + J = R$ 이면 두 아이디얼이 서로소(coprime)라 하고
+$I + J = R$ 이면 두 아이디얼이 서로소(coprime)라 하고, 이때 다음 동형이 성립한다.
 
 $$
 R/(I\cap J)\thickspace\cong\thickspace R/I\times R/J
 $$
 
-가 성립한다. 정수에서 $\gcd(m,n) = 1$ 일 때의 [중국인의 나머지 정리](chinese-remainder-theorem.md)가 이 진술의 특수한 경우다. 몫환을 더 작은 조각의 곱으로 쪼개는 이 정리는 [다항식 보간](polynomial-interpolation.md), RSA(Rivest–Shamir–Adleman)의 복호 가속, 병렬 산술 구현에 그대로 쓰인다.
+정수에서 $\gcd(m,n) = 1$ 일 때의 [중국인의 나머지 정리](chinese-remainder-theorem.md)가 이 진술의 특수한 경우다. 몫환을 더 작은 조각의 곱으로 쪼개는 이 정리는 [다항식 보간](polynomial-interpolation.md), RSA(Rivest–Shamir–Adleman)의 복호 가속, 병렬 산술 구현에 그대로 쓰인다.
 
 # 활용
 
@@ -125,11 +135,11 @@ $\mathbb R[x]/(x^2+1) \cong \mathbb C$ 가 복소수의 대수적 정의다. $i$
 
 어떤 대수 구조를 "생성원 몇 개와 그들이 만족하는 관계식" 으로 정의하는 방식은 자유 대상을 관계가 생성한 아이디얼로 나눈 것이다. [군의 표시](group-presentations.md), 텐서 대수에서 [외대수](exterior-algebra.md)를 얻는 과정, 프로그래밍 언어의 대수적 자료형이 같은 패턴을 따른다. [Gröbner 기저](groebner-bases.md)는 이렇게 제시된 아이디얼에서 "이 원소가 아이디얼에 속하는가" 를 실제로 계산해 주는 알고리즘이다.
 
-## 기하와의 사전
+## 기하와 맺는 대응
 
 다항식을 함수로 보면 $(y-x^2)$ 로 나누는 것은 정의역을 포물선으로 제한하는 것이다.
 
-[다항식환](polynomial-rings.md)의 아이디얼과 대수적 집합이 서로 뒤집힌 순서로 대응한다. 큰 아이디얼이 작은 집합에 해당하고, 소 아이디얼이 기약 다양체에, 극대 아이디얼이 점에 해당한다. 몫환 $k[x_1,\dots,x_n]/I$ 는 그 다양체 위의 다항식 함수들의 환이며, 이 사전을 정확히 진술한 것이 [Hilbert 영점 정리](hilbert-nullstellensatz.md)다. 대수와 기하를 서로 번역하는 데 아이디얼을 쓴다.[^1]
+[다항식환](polynomial-rings.md)의 아이디얼과 대수적 집합이 서로 뒤집힌 순서로 대응한다. 큰 아이디얼이 작은 집합에 해당하고, 소 아이디얼이 기약 다양체에, 극대 아이디얼이 점에 해당한다. 몫환 $k[x_1,\dots,x_n]/I$ 는 그 다양체 위의 다항식 함수들의 환이며, 이 사전을 정확히 진술한 것이 [Hilbert 영점 정리](hilbert-nullstellensatz.md)다. 대수와 기하를 서로 번역하는 데 아이디얼을 쓴다[^1].
 
 [^1]: MIT OpenCourseWare 18.703, *Lecture 16: Ring Homomorphisms and Ideals*, Definition-Lemma 16.4, Proposition 16.5, Theorem 16.6–16.7. https://ocw.mit.edu/courses/18-703-modern-algebra-spring-2013/3d284ce730e27a52b1fbdb5cbcebedf6_MIT18_703S13_pra_l_16.pdf
 
