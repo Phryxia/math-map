@@ -6,7 +6,7 @@
 
 # 직관
 
-$-\varepsilon u\_{xx}-u\_{yy}=f$ 를 간격 $h$ 의 정사각 격자에서 $5$ 점 차분(five-point stencil)으로 이산화하면, $\varepsilon$ 이 작을 때 좌우 이웃과의 결합이 위아래 이웃과의 결합보다 훨씬 약하다. 격자점마다 하나씩 값을 고치는 감쇠 Jacobi 반복(damped Jacobi iteration)이 진동수 $\theta=(\theta_1,\theta_2)$ 의 Fourier 모드에 곱하는 수, 곧 [Fourier 국소 해석](local-fourier-analysis.md)의 기호(symbol)는 다음과 같다.
+$-\varepsilon u_{xx}-u_{yy}=f$ 를 간격 $h$ 의 정사각 격자에서 $5$ 점 차분(five-point stencil)으로 이산화하면, $\varepsilon$ 이 작을 때 좌우 이웃을 잇는 결합이 위아래 이웃을 잇는 결합보다 훨씬 약하다. 격자점마다 하나씩 값을 고치는 감쇠 Jacobi 반복(damped Jacobi iteration)이 진동수 $\theta=(\theta_1,\theta_2)$ 의 Fourier 모드에 곱하는 수, 곧 [Fourier 국소 해석](local-fourier-analysis.md)의 기호(symbol)는 다음 값이다.
 
 $$
 \tilde S_h(\theta)=1-\omega\thinspace\frac{2\varepsilon(1-\cos\theta_1)+2(1-\cos\theta_2)}{2\varepsilon+2}
@@ -20,7 +20,7 @@ $x$ 방향으로 진동하는 오차는 잔차가 $\varepsilon$ 배로 작아 �
 
 ## 모형 문제
 
-$-\varepsilon u\_{xx}-u\_{yy}=f$ 를 간격 $h$ 의 정사각 격자에서 $5$ 점 차분으로 이산화한 것을 비등방(anisotropic) **모형 문제(model problem)** 라 한다. 한 격자점의 방정식에 이웃이 곱해지는 계수를 늘어놓은 **스텐실(stencil)** 은 다음과 같다.
+$-\varepsilon u_{xx}-u_{yy}=f$ 를 간격 $h$ 의 정사각 격자에서 $5$ 점 차분으로 이산화한 것을 비등방(anisotropic) **모형 문제(model problem)** 라 한다. 한 격자점의 방정식에 이웃이 곱해지는 계수를 늘어놓은 **스텐실(stencil)** 은 다음 행렬이다.
 
 $$
 \frac{1}{h^2}\begin{pmatrix}0&-1&0\cr-\varepsilon&2\varepsilon+2&-\varepsilon\cr0&-1&0\end{pmatrix}
@@ -62,29 +62,29 @@ $x$ 방향 줄과 $y$ 방향 줄을 번갈아 한 번씩 훑는 것을 **교대 
 
 ## 방향의 선택
 
-강하게 결합된 방향을 따라 줄을 놓아야 한다. $x=x_i$ 를 고정한 $y$ 방향 줄을 동시에 푸는 Jacobi 의 기호는 다음과 같다.
+강하게 결합된 방향을 따라 줄을 놓아야 한다. $x=x_i$ 를 고정한 $y$ 방향 줄을 동시에 푸는 Jacobi 의 기호는 다음 값이다.
 
 $$
 \tilde S_h(\theta)=\frac{2\varepsilon\cos\theta_1}{2\varepsilon+2-2\cos\theta_2}
 $$
 
-$\theta_2$ 가 $0$ 에서 떨어져 있으면 분모가 $2$ 정도이고 분자는 $\varepsilon$ 정도이므로 $\varepsilon\to0$ 에서 기호가 $0$ 으로 간다. $-\varepsilon u\_{xx}-u\_{yy}$ 에서 $\varepsilon\ll1$ 이면 결합이 강한 쪽이 $y$ 방향이므로 $y$ 방향 줄을 잡는다. 줄을 $x$ 방향으로 놓으면 $\theta_1$ 과 $\theta_2$ 의 자리가 바뀌어 $\varepsilon\to0$ 에서 평활률(smoothing factor)이 $1$ 로 간다.[^1]
+$\theta_2$ 가 $0$ 에서 떨어져 있으면 분모가 $2$ 정도이고 분자는 $\varepsilon$ 정도이므로 $\varepsilon\to0$ 에서 기호가 $0$ 으로 간다. $-\varepsilon u_{xx}-u_{yy}$ 에서 $\varepsilon\ll1$ 이면 결합이 강한 쪽이 $y$ 방향이므로 $y$ 방향 줄을 잡는다. 줄을 $x$ 방향으로 놓으면 $\theta_1$ 과 $\theta_2$ 의 역할이 바뀌어 $\varepsilon\to0$ 에서 평활률(smoothing factor)이 $1$ 로 간다[^1].
 
 ## 남는 모드
 
-$y$ 방향 줄의 기호는 $\theta_2=0$ 에서 $\cos\theta_1$ 이므로 $\varepsilon$ 과 무관하게 $\theta=(\pi,0)$ 근처가 줄지 않는다. Jacobi 형에서는 이 모드가 그대로 남고, 줄을 $x$ 순서로 훑는 Gauss–Seidel 형에서는 기호가
+$y$ 방향 줄의 기호는 $\theta_2=0$ 에서 $\cos\theta_1$ 이므로 $\varepsilon$ 과 무관하게 $\theta=(\pi,0)$ 근처가 줄지 않는다. Jacobi 형에서는 이 모드가 그대로 남는다. 줄을 $x$ 순서로 훑는 Gauss–Seidel 형에서는 기호가 다음 값이다.
 
 $$
 \tilde S_h(\theta)=\frac{\varepsilon e^{\mathrm i\theta_1}}{2\varepsilon+2-2\cos\theta_2-\varepsilon e^{-\mathrm i\theta_1}}
 $$
 
-이고 $\theta=(\pi,0)$ 에서 값이 $-1/3$ 이다. 같은 선 완화라도 훑는 순서가 이 모드의 감쇠를 가른다.
+$\theta=(\pi,0)$ 에서 이 값은 $-1/3$ 이다. 같은 선 완화라도 훑는 순서가 이 모드의 감쇠를 가른다.
 
 ## 반좌표 성긴화
 
-줄을 세우는 대신 강한 결합 방향으로만 격자를 성기게 하는 방법이 [반좌표 성긴화](semicoarsening.md)다. $\varepsilon\ll1$ 이면 $y$ 방향만 $2h$ 로 늘리고 $x$ 방향은 그대로 둔다. 점 완화가 줄이지 못하던 모드가 성긴 격자에 그대로 표현되므로 성긴 격자 보정이 맡는다.[^1]
+줄을 세우는 대신 강한 결합 방향으로만 격자를 성기게 하는 방법이 [반좌표 성긴화](semicoarsening.md)다. $\varepsilon\ll1$ 이면 $y$ 방향만 $2h$ 로 늘리고 $x$ 방향은 그대로 둔다. 점 완화가 줄이지 못하던 모드가 성긴 격자에 그대로 표현되므로 성긴 격자 보정이 맡는다[^1].
 
-두 방법은 비용이 다른 자리에 든다. 선 완화는 평활자(smoother)를 비싸게 만들고, 반좌표 성긴화는 격자 계층의 점 개수를 늘린다.
+두 방법은 비용이 다른 곳에 든다. 선 완화는 평활자(smoother)를 비싸게 만들고, 반좌표 성긴화는 격자 계층의 점 개수를 늘린다.
 
 ## 연산량
 
@@ -94,7 +94,7 @@ $$
 
 ## 비등방 확산
 
-계수가 방향마다 다른 확산 방정식에서 선 완화가 표준 평활자다. 확산 계수가 자리마다 달라 방향이 고정되지 않으면 교대 선 완화를 쓴다.
+계수가 방향마다 다른 확산 방정식에서 선 완화가 표준 평활자다. 확산 계수가 위치마다 달라 방향이 고정되지 않으면 교대 선 완화를 쓴다.
 
 ## 늘어난 격자
 
@@ -102,7 +102,7 @@ $$
 
 ## 3 차원의 평면 완화
 
-3 차원에서 두 방향이 함께 강하게 결합되면 줄 대신 평면 위의 미지수를 동시에 푼다. 이것을 평면 완화(plane relaxation)라 한다. 평면 하나를 푸는 것이 2 차원 문제이므로 그 안에서 다시 [다중격자](multigrid.md)를 돌린다.[^1]
+3 차원에서 두 방향이 함께 강하게 결합되면 줄 대신 평면 위의 미지수를 동시에 푼다. 이것을 평면 완화(plane relaxation)라 한다. 평면 하나를 푸는 것이 2 차원 문제이므로 그 안에서 다시 [다중격자](multigrid.md)를 돌린다[^1].
 
 [^1]: U. Trottenberg, C. Oosterlee, A. Schüller, *Multigrid*, Academic Press (2001), 5 장. 비등방 문제의 평활률 계산, 선 완화와 반좌표 성긴화의 비교, 3 차원 평면 완화가 실려 있다. 선 완화를 평활자로 쓰는 착상은 A. Brandt, *Multi-level adaptive solutions to boundary-value problems*, Math. Comp. **31** (1977), 333–390 에 있다.
 

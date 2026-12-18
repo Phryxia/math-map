@@ -22,7 +22,7 @@ $$
 
 두 걸음의 배율 $p(\lambda)$ 는 $p(0)=1$ 인 이차다항식이다. Chebyshev 반복은 고윳값 구간을 $\lbrack -1,1\rbrack$ 로 보내는 변수에서 $T_2$ 를 썼다.
 
-여기서는 두 고윳값을 잇는 선분을 $\lbrack -1,1\rbrack$ 로 보내는 $t=(2-\lambda)/i$ 를 쓴다. $\lambda=2+i$ 는 $t=-1$, $\lambda=2-i$ 는 $t=1$, $\lambda=0$ 은 $t=-2i$ 로 간다. $T_2(t)=2t^2-1$ 을 $\lambda=0$ 에서의 값 $T_2(-2i)=-9$ 로 나누면 다음과 같다.
+여기서는 두 고윳값을 잇는 선분을 $\lbrack -1,1\rbrack$ 로 보내는 $t=(2-\lambda)/i$ 를 쓴다. $\lambda=2+i$ 는 $t=-1$, $\lambda=2-i$ 는 $t=1$, $\lambda=0$ 은 $t=-2i$ 로 간다. $T_2(t)=2t^2-1$ 을 $\lambda=0$ 일 때의 값 $T_2(-2i)=-9$ 로 나누면 다음 다항식이 나온다.
 
 $$
 p(\lambda)=\frac{T_2\bigl((2-\lambda)/i\bigr)}{T_2(-2i)}=\frac{2(2-\lambda)^2+1}{9}
@@ -46,10 +46,13 @@ $$
 
 ## 반복
 
-$A$ 의 고윳값이 $0$ 을 포함하지 않는 타원 $E_R(d,c)$ 안에 있다고 하자. 비대칭 Chebyshev 반복의 $k$ 번째 근사해 $x_k$ 는 오차 $e_k=x_k-x^\ast$ 가 다음 다항식으로 정해지는 벡터다[^1].
+$A$ 의 고윳값이 $0$ 을 포함하지 않는 타원 $E_R(d,c)$ 안에 있다고 하자. 비대칭 Chebyshev 반복의 $k$ 번째 근사해 $x_k$ 는 오차 $e_k=x_k-x^\ast$ 가 다음 두 식으로 정해지는 벡터다[^1].
 
 $$
-e_k=p_k(A)e_0,\qquad p_k(z)=\frac{T_k\bigl((d-z)/c\bigr)}{T_k(d/c)}
+\begin{gathered}
+e_k=p_k(A)e_0\cr
+p_k(z)=\frac{T_k\bigl((d-z)/c\bigr)}{T_k(d/c)}
+\end{gathered}
 $$
 
 $c$ 가 실수이고 $R=1$ 이면 $d\pm c$ 가 $b$ 와 $a$ 인 Chebyshev 반복이다.
@@ -99,10 +102,10 @@ $p(0)=1$ 인 다항식 $p$ 와 원점을 감싸는 닫힌 곡선 $\Gamma$ 에 �
 
 ## 비정규 행렬
 
-$A=V\Lambda V^{-1}$ 로 대각화되면 다음이 성립한다.
+$A=V\Lambda V^{-1}$ 로 대각화되고 $\kappa(V)=\Vert V\Vert\thinspace\Vert V^{-1}\Vert$ 라 하면 다음 부등식이 성립한다.
 
 $$
-\Vert e_k\Vert\le\kappa(V)\max_{\lambda}\vert p_k(\lambda)\vert\thinspace\Vert e_0\Vert,\qquad \kappa(V)=\Vert V\Vert\thinspace\Vert V^{-1}\Vert
+\Vert e_k\Vert\le\kappa(V)\max_{\lambda}\vert p_k(\lambda)\vert\thinspace\Vert e_0\Vert
 $$
 
 $\lambda$ 는 $A$ 의 고윳값 전체를 돈다. 고유벡터가 거의 평행해 $\kappa(V)$ 가 크면 상한이 작아지기 전에 오차가 먼저 커질 수 있다. 직관 절의 행렬은 직교 행렬의 상수배라 $\kappa(V)=1$ 이다.
@@ -122,8 +125,11 @@ $d$ 와 $c$ 는 고윳값의 위치에서 정한다. Manteuffel 의 적응 방�
 - 비대칭 고윳값 문제의 거르기. 원하지 않는 고윳값을 감싼 타원에서 작은 $p_k$ 를 Arnoldi 반복의 시작 벡터에 곱해 원하는 고윳값 방향의 성분을 상대적으로 키운다[^4].
 
 [^1]: T. A. Manteuffel, "The Tchebychev iteration for nonsymmetric linear systems", *Numerische Mathematik* 28 (1977), 307–327.
+
 [^2]: B. Fischer and R. Freund, "Chebyshev polynomials are not always optimal", *Journal of Approximation Theory* 65 (1991), 261–272.
+
 [^3]: T. A. Manteuffel, "Adaptive procedure for estimating parameters for the nonsymmetric Tchebychev iteration", *Numerische Mathematik* 31 (1978), 183–208.
+
 [^4]: Y. Saad, "Chebyshev acceleration techniques for solving nonsymmetric eigenvalue problems", *Mathematics of Computation* 42 (1984), 567–588.
 
 # 연관 문서

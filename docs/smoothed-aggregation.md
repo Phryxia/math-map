@@ -12,7 +12,7 @@
 
 여섯 모드를 처음부터 넣고 보간을 짠다. 변수를 덩어리로 나누고 각 덩어리 안에서 여섯 벡터의 성분을 잘라 열로 세우면 열공간이 여섯 모드를 담는다. 그런데 이렇게 만든 열은 덩어리 경계에서 끊기는 계단이라 $\Vert Pv\Vert_A$ 가 크고, 성긴 행렬 $P^\top AP$ 의 조건이 나빠진다. 완화 한 번을 열에 적용해 계단을 눕히면, $Ab=0$ 이므로 완화가 $b$ 를 바꾸지 않아 여섯 모드는 그대로 남는다.
 
-한 줄로 이어진 정점 여섯 개의 [그래프 Laplacian](graph-laplacian.md)으로 보인다.
+한 줄로 이어진 정점 여섯 개의 다음 [그래프 Laplacian](graph-laplacian.md)으로 보인다.
 
 $$
 A=\begin{pmatrix}1&-1&&&&\cr -1&2&-1&&&\cr &-1&2&-1&&\cr &&-1&2&-1&\cr &&&-1&2&-1\cr &&&&-1&1\end{pmatrix}
@@ -30,19 +30,22 @@ $$
 
 ## 후보 벡터와 임시 보간
 
-$B\in\mathbb R^{n\times k}$ 의 열을 **후보 벡터(candidate vector)** 라 한다. 완화가 줄이지 못하는 모드를 넣는 자리이고, 탄성에서는 강체운동 $k=6$, Poisson 문제(Poisson problem)에서는 상수벡터 $k=1$ 이다. 직관 절의 예에서는 $B=(1,1,1,1,1,1)^\top$ 이다.
+$B\in\mathbb R^{n\times k}$ 의 열을 **후보 벡터(candidate vector)** 라 한다. 완화가 줄이지 못하는 모드를 넣는 곳이고, 탄성에서는 강체운동 $k=6$, Poisson 문제(Poisson problem)에서는 상수벡터 $k=1$ 이다. 직관 절의 예에서는 $B=(1,1,1,1,1,1)^\top$ 이다.
 
 **임시 보간(tentative prolongator)** $\hat P\in\mathbb R^{n\times mk}$ 는 $j$ 번째 열 묶음이 $B$ 의 $A_j$ 행만 남기고 나머지를 $0$ 으로 채운 뒤 정규직교화한 것이다. 직관 절의 예에서 $\hat P$ 의 두 열은 $(1,1,1,0,0,0)/\sqrt 3$ 과 $(0,0,0,1,1,1)/\sqrt 3$ 이다.
 
 ## 평활 보간
 
-$D=\mathrm{diag}(A)$ 라 하고 감쇠 Jacobi 완화(damped Jacobi relaxation) $S=I-\omega D^{-1}A$ 를 잡는다. **평활 보간(smoothed prolongator)** $P$ 와 성긴 행렬 $A_c$ 는
+$D=\mathrm{diag}(A)$ 라 하고 감쇠 Jacobi 완화(damped Jacobi relaxation) $S=I-\omega D^{-1}A$ 를 잡는다. **평활 보간(smoothed prolongator)** $P$ 와 성긴 행렬 $A_c$ 는 다음 두 식으로 정한다.
 
 $$
-P=S\hat P,\qquad A_c=P^\top AP
+\begin{gathered}
+P=S\hat P\cr
+A_c=P^\top AP
+\end{gathered}
 $$
 
-다. $\omega$ 는 $D^{-1}A$ 의 스펙트럼 반지름(spectral radius) 추정값 $\varrho$ 로 $\omega=4/(3\varrho)$ 로 잡는다.
+$\omega$ 는 $D^{-1}A$ 의 스펙트럼 반지름(spectral radius) 추정값 $\varrho$ 로 $\omega=4/(3\varrho)$ 로 잡는다.
 
 직관 절의 예에서 $D^{-1}A$ 의 스펙트럼 반지름은 $2$ 이므로 $\omega=2/3$ 이다. 첫 열 $(1,1,1,0,0,0)$ 에 대해 $D^{-1}A$ 를 곱하면 $(0,\thinspace 0,\thinspace 1/2,\thinspace -1/2,\thinspace 0,\thinspace 0)$ 이므로, $S$ 를 곱한 결과가 직관 절의 $(1,\thinspace 1,\thinspace 2/3,\thinspace 1/3,\thinspace 0,\thinspace 0)$ 이다. $P$ 의 열은 이것을 $\sqrt 3$ 으로 나눈 것이다.
 
@@ -54,13 +57,13 @@ $$
 
 ## 후보 벡터의 보존
 
-$B$ 의 각 열이 $\hat P$ 의 열들의 조합이므로 $B=\hat PR$ 인 $R\in\mathbb R^{mk\times k}$ 가 있다. $AB=0$ 이면
+$B$ 의 각 열이 $\hat P$ 의 열들의 조합이므로 $B=\hat PR$ 인 $R\in\mathbb R^{mk\times k}$ 가 있다. $AB=0$ 이면 다음 등식이 성립한다.
 
 $$
 PR=S\hat PR=SB=B-\omega D^{-1}AB=B
 $$
 
-이므로 $P$ 의 열공간이 $B$ 의 열공간을 포함한다. 완화를 몇 번 걸어도 같다.
+그러므로 $P$ 의 열공간이 $B$ 의 열공간을 포함한다. 완화를 몇 번 걸어도 같다.
 
 ## 성긴 계의 크기
 
@@ -68,15 +71,15 @@ $$
 
 ## 근사 성질
 
-임시 보간만 쓰면 보간 오차가 $\Vert\cdot\Vert_A$ 에서 응집의 지름에 비례해 커진다. 완화를 한 번 걸면 $P$ 의 열이 국소적으로 $A$ 조화적($A$-harmonic)에 가까워지고, 요소 강성 행렬이 기준 요소와 스펙트럼 등가라는 가정 아래 2차 타원 문제에서 V 사이클 조건수가 격자 간격에 무관한 상수에 $\log$ 인자 하나만 붙은 값으로 묶인다.[^1]
+임시 보간만 쓰면 보간 오차가 $\Vert\cdot\Vert_A$ 에서 응집의 지름에 비례해 커진다. 완화를 한 번 걸면 $P$ 의 열이 국소적으로 $A$ 조화적($A$-harmonic)에 가까워지고, 요소 강성 행렬이 기준 요소와 스펙트럼 등가라는 가정 아래 2차 타원 문제에서 V 사이클 조건수가 격자 간격에 무관한 상수에 $\log$ 인자 하나만 곱한 값으로 묶인다[^1].
 
 ## 완화의 비용
 
-$S\hat P$ 는 희소 행렬 곱 하나다. $\hat P$ 의 열마다 $A$ 의 행 몇 개만 닿으므로 $P$ 의 희소성이 응집 하나에 이웃 응집을 더한 범위로 유지된다. 완화를 두 번 이상 걸면 $P$ 가 급히 조밀해져 성긴 행렬의 비용이 커진다.
+$S\hat P$ 는 희소 행렬 곱 하나다. $\hat P$ 의 열마다 $A$ 의 행 몇 개만 관여하므로 $P$ 의 희소성이 응집 하나에 이웃 응집을 더한 범위로 유지된다. 완화를 두 번 이상 걸면 $P$ 가 급히 조밀해져 성긴 행렬의 비용이 커진다.
 
 # 활용
 
-- 탄성과 껍질. 강체운동 여섯 개를 후보 벡터로 넣는다. 껍질 요소(shell element)에서는 굽힘 모드(bending mode)가 더 붙어 $k$ 가 커진다.
+- 탄성과 껍질. 강체운동 여섯 개를 후보 벡터로 넣는다. 껍질 요소(shell element)에서는 굽힘 모드(bending mode)가 더해져 $k$ 가 커진다.
 - [Maxwell 방정식](maxwell-equations.md). 에지 요소(edge element)로 짠 계에서 회전 연산자(curl)의 핵이 기울기 장(gradient field) 전체이므로 그 공간의 국소 기저를 후보 벡터로 넣는다.
 - 후보 벡터를 모르는 경우. 상수벡터 하나로 시작해 몇 번의 사이클로 남은 오차를 뽑아 후보 벡터에 더하는 방식으로 $B$ 를 갱신한다.
 - 그래프 Laplacian. 후보 벡터가 상수벡터 하나이고 응집이 그래프의 정점 묶음이므로, 성긴 행렬이 묶인 그래프의 Laplacian 에 완화를 한 번 씌운 것이 된다.

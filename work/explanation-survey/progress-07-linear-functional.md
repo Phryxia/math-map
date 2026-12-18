@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 169 / 272. 다음 문서는 170번 domain-decomposition.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 179 / 272. 다음 문서는 180번 navier-stokes-equations.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -177,6 +177,16 @@
 | chebyshev-iteration | 블록 묶기, 블록 소개 둘, 와의 비교 제목, 각주 간격 |
 | multigrid | 긴 인라인 벡터, 블록 소개 셋, 정리 표지, 증명의 요지, 되었다, 인용 위치 |
 | algebraic-multigrid | 극한 붙은 합, 괄호 뒤 밑줄, 블록 소개 다섯, 정리 표지, 되었다, 인용 위치 |
+| domain-decomposition | 블록 소개 셋, 극한 붙은 합, 과의, 붙다 둘, 인용 위치 |
+| full-approximation-scheme | 블록 소개 다섯, 와의 제목 둘, 다음과 같다, 겹친 문장, 인용 위치, 각주 간격 |
+| full-multigrid | 정리 표지 둘, 증명의 요지 둘, 블록 줄 위치, 밑줄 이스케이프, 와의 |
+| local-fourier-analysis | 블록 안 text 둘, 인라인 분수와 합, 다음과 같다, 에서의, 와의 |
+| line-relaxation | 밑줄 이스케이프, 다음과 같다 셋, 와의, 자리 셋, 인용 위치 |
+| nonsymmetric-chebyshev-iteration | qquad 둘, 에서의, 다음과 같다, 다음이, 각주 간격 |
+| polynomial-preconditioning | 인라인 합, 와의 곱 넷, 블록 소개 둘, 각주 간격 |
+| semicoarsening | 밑줄 이스케이프, 와의 제목, 와의, 인용 위치 |
+| smoothed-aggregation | qquad, 블록 소개 셋, 자리, 붙다 둘, 닿다, 인용 위치 |
+| stokes-equations | 밑줄 이스케이프 다수, text 와 qquad, 긴 인라인 적분, 정리 표지, 증명의 요지, 인라인 분수, 블록 소개 다섯, 인용 위치 |
 
 ## 남긴 문제
 
