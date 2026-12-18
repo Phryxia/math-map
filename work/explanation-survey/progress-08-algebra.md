@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 27 / 296. 다음 문서는 28번 noetherian-rings.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 37 / 296. 다음 문서는 38번 lamplighter-groups.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -35,6 +35,16 @@
 | algebraic-varieties | text, 자리 둘, 정리 표기, 로의, 인용 위치 |
 | algebraic-groups | 밑줄 이스케이프, SL GL O 표기, 정리 표기 일곱, 붙, 자리 셋, Bruhat 합 범위를 문장으로, 각주 간격 |
 | laurent-polynomials | 인라인 합, 다음이, 로서의, 다음과 같다 |
+| noetherian-rings | 긴 인라인 사슬, tfrac, 정리 표기, 증명의 요지, 문장 조각 |
+| groebner-bases | 밑줄 이스케이프 여럿, 정리 표기 넷, 증명의 요지, aligned 를 gathered 로, 다음과 같다, 다음을 둘, 각주 간격 |
+| krull-dimension | 밑줄 이스케이프, 정리 표기 넷, 증명 끝 표시 셋, 문장 끊긴 표시식 셋, 자리, 와의, 인용 위치, 각주 간격 |
+| hilbert-functions | 밑줄 이스케이프 여럿, 붙, qquad 표시식 gathered, 합 범위를 문장으로, 인라인 합, 정리 표기 둘, 증명의 요지, 다음과 같다, 각주 간격 |
+| partial-fraction-decomposition | 다음과 같다 둘, 합 범위와 조건을 문장으로, 인라인 합, 긴 인라인 식, 다음이, 에서의, qquad 표시식 gathered |
+| projective-varieties | qquad 표시식 나눔, text 를 forall 로, 자리 둘, 과의, 문장 끊긴 표시식 둘, 인용 위치 |
+| segre-embedding | qquad 표시식 gathered, 밑줄 이스케이프, 와의 |
+| semidirect-products | 다음과 같다, 긴 인라인 식, 자리 |
+| solvable-groups | 정리 표기 다섯, 증명의 요지, 문장 끊긴 표시식 둘, 닿, 에서의, 인용 위치, 되었다, Burnside 정리 서술 바로잡음 |
+| growth-of-groups | 닿 여럿, 다음이, 합 범위를 문장으로, 각주 간격 |
 
 ## 남긴 문제
 

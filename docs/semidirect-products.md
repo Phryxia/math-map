@@ -8,13 +8,19 @@
 
 정사각형을 $90^\circ$ 돌리는 회전을 $r$, 한 대각선 방향 축으로 뒤집는 것을 $s$ 로 둔다. 정사각형의 대칭 여덟 개는 $r^as^e$, $a\in\lbrace0,1,2,3\rbrace$, $e\in\lbrace0,1\rbrace$ 로 한 번씩 적힌다.
 
-뒤집고 돌리고 다시 뒤집으면 반대 방향으로 돈 것과 같아서 $srs=r^{-1}$ 이다. 그래서 $s$ 를 $r^b$ 의 오른쪽으로 옮기면 $r^b$ 가 $r^{-b}$ 로 바뀐다. 두 원소의 곱은 다음과 같다.
+뒤집고 돌리고 다시 뒤집으면 반대 방향으로 돈 것과 같아서 $srs=r^{-1}$ 이다. 그래서 $s$ 를 $r^b$ 의 오른쪽으로 옮기면 $r^b$ 가 $r^{-b}$ 로 바뀐다. 두 원소의 곱은 다음 식이다.
 
 $$
 (r^as^e)(r^bs^f)=r^{a+(-1)^eb}s^{e+f}
 $$
 
-쌍 $(a,e)$ 로 적으면 $(a,e)(b,f)=(a+(-1)^eb,\ e+f)$ 다. 둘째 성분은 그냥 더하지만, 첫째 성분은 $e$ 가 $1$ 이면 $b$ 의 부호를 바꾸고 더한다. 회전군 $\mathbb Z/4$ 와 뒤집기 군 $\mathbb Z/2$ 를 성분마다 곱한 직접곱이었다면 $(a+b,\ e+f)$ 였을 것이다.
+쌍 $(a,e)$ 로 적으면 다음 곱이 된다.
+
+$$
+(a,e)(b,f)=(a+(-1)^eb,\thinspace e+f)
+$$
+
+둘째 성분은 그냥 더하지만, 첫째 성분은 $e$ 가 $1$ 이면 $b$ 의 부호를 바꾸고 더한다. 회전군 $\mathbb Z/4$ 와 뒤집기 군 $\mathbb Z/2$ 를 성분마다 곱한 직접곱이었다면 $(a+b,\ e+f)$ 였을 것이다.
 
 # 정의
 
@@ -55,7 +61,7 @@ $\mathbb Z/4$ 는 정규부분군 $\lbrace0,2\rbrace\cong\mathbb Z/2$ 와 몫 $\
 
 # 활용
 
-- 화환곱. [등불지기 군](lamplighter-groups.md)은 $\bigoplus_{\mathbb Z}\mathbb Z/2$ 와 $\mathbb Z$ 의 반직접곱이고, $\mathbb Z$ 가 자리를 옮기며 작용한다.
+- 화환곱. [등불지기 군](lamplighter-groups.md)은 $\bigoplus_{\mathbb Z}\mathbb Z/2$ 와 $\mathbb Z$ 의 반직접곱이고, $\mathbb Z$ 가 첨자를 옮기며 작용한다.
 - 결정군. [Bieberbach 정리](bieberbach-theorems.md)의 결정군은 평행이동의 격자를 정규부분군으로 갖고, 등거리변환군 $\mathbb R^n\rtimes O(n)$ 안에 놓인다.
 - 확대의 분류. 위수가 서로소인 정규부분군과 몫을 갖는 유한군은 언제나 반직접곱이다. 이것이 군 확대 문서의 Schur–Zassenhaus 정리다.
 - [등거리변환군](isometry-groups.md)과 [Coxeter 군](coxeter-groups.md)의 구조를 평행이동 부분과 고정점을 갖는 부분으로 나누어 적을 때 쓴다.

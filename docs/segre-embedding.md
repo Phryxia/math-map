@@ -15,22 +15,25 @@ $\mathbb P^1$ 의 점 $(a_0:a_1)$ 과 $(b_0:b_1)$ 의 쌍을 네 곱 $(a_0b_0:a_
 $N=(m+1)(n+1)-1$ 이라 하자. 다음 사상을 **Segre 사상(Segre map)** 이라 하고, 그 상을 **Segre 다양체(Segre variety)** 라 한다.
 
 $$
-\sigma:\mathbb P^m\times\mathbb P^n\to\mathbb P^N,\qquad\bigl((x_i),(y_j)\bigr)\mapsto(x_iy_j)\_{i,j}
+\begin{gathered}
+\sigma:\mathbb P^m\times\mathbb P^n\to\mathbb P^N\cr
+\sigma\bigl((x_i),(y_j)\bigr)=(x_iy_j)
+\end{gathered}
 $$
 
-$\mathbb P^N$ 의 좌표를 $(m+1)\times(n+1)$ 행렬 $(z\_{ij})$ 로 보면 상은 계수가 $1$ 인 행렬의 모임이다. 직관 절은 $m=n=1$ 이다.
+상의 좌표는 모든 $i,j$ 에 걸친 곱 $x_iy_j$ 다. $\mathbb P^N$ 의 좌표를 $(m+1)\times(n+1)$ 행렬 $(z_{ij})$ 로 보면 상은 계수가 $1$ 인 행렬의 모임이다. 직관 절은 $m=n=1$ 이다.
 
 # 성질
 
 ## 방정식
 
-Segre 다양체의 아이디얼은 행렬 $(z\_{ij})$ 의 $2\times 2$ 소행렬식 $z\_{ij}z\_{kl}-z\_{il}z\_{kj}$ 들로 생성된다[^1]. 계수가 $1$ 인 것은 모든 $2\times 2$ 소행렬식이 $0$ 인 것과 동치이기 때문이다. 그래서 [사영다양체](projective-varieties.md) 둘의 곱은 Segre 다양체의 닫힌 부분집합으로서 다시 사영다양체다.
+Segre 다양체의 아이디얼은 행렬 $(z_{ij})$ 의 $2\times 2$ 소행렬식 $z_{ij}z_{kl}-z_{il}z_{kj}$ 들로 생성된다[^1]. 계수가 $1$ 인 것은 모든 $2\times 2$ 소행렬식이 $0$ 인 것과 동치이기 때문이다. 그래서 [사영다양체](projective-varieties.md) 둘의 곱은 Segre 다양체의 닫힌 부분집합으로서 다시 사영다양체다.
 
 ## 매장과 차수
 
 $\sigma$ 는 단사이다. 행렬의 $0$ 이 아닌 열 하나가 $(x_i)$ 를, $0$ 이 아닌 행 하나가 $(y_j)$ 를 상수배를 빼고 복원한다. 차수는 $\binom{m+n}{m}$ 이다. $\mathbb P^1\times\mathbb P^1$ 은 차수 $2$ 로 이차곡면이고, $\mathbb P^1\times\mathbb P^2\subset\mathbb P^5$ 는 차수 $3$ 의 삼차 두루마리다.
 
-## 최소 차수와의 관계
+## 최소 차수 다양체
 
 $\mathbb P^1\times\mathbb P^n$ 의 Segre 상은 여차원 $n$, 차수 $n+1$ 이라 [최소 차수 다양체](varieties-of-minimal-degree.md)이고, 두루마리 $S(1,\dots,1)$ 이다. 그 아이디얼은 $2\times(n+1)$ 행렬의 소행렬식이므로 [Eagon–Northcott 복합체](eagon-northcott-complex.md)가 분해를 준다.
 

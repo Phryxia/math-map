@@ -6,7 +6,7 @@
 
 # 직관
 
-$2$ 차, $3$ 차, $4$ 차 방정식에는 근의 공식이 있고 $5$ 차에는 없다. $4$ 와 $5$ 사이에서 무엇이 갈리는지를 군에서 읽는다. 근호로 푼다는 것은 계수에서 출발해 어떤 수의 $n$ 제곱근을 하나씩 추가하는 것이고, 한 층을 올릴 때마다 남은 대칭이 줄며 그 층에서 줄어드는 몫은 순환군이므로 가환이다. 그러므로 근호로 풀리는 방정식의 [Galois 군](galois-theory.md)에는 가환인 몫을 차례로 떼어 자명군까지 내려가는 부분군의 사슬이 있어야 하고, $4$ 차에서는 $S_4$ 의 정규부분군 $A_4$ 를 떼면 몫이 $\mathbb Z/2$ 이고 $A_4$ 안의 Klein 군 $V_4$ 를 떼면 몫이 $\mathbb Z/3$ 이며 $V_4$ 자신이 가환이다.
+$2$ 차, $3$ 차, $4$ 차 방정식에는 근의 공식이 있고 $5$ 차에는 없다. $4$ 와 $5$ 사이에서 무엇이 갈리는지를 군에서 읽는다. 근호로 푼다는 것은 계수에서 출발해 어떤 수의 $n$ 제곱근을 하나씩 추가하는 것이고, 한 층을 올릴 때마다 남은 대칭이 줄며 그 층에서 줄어드는 몫은 순환군이므로 가환이다. 그러므로 근호로 풀리는 방정식의 [Galois 군](galois-theory.md)에는 가환인 몫을 차례로 떼어 자명군까지 내려가는 부분군의 사슬이 있어야 하고, $4$ 차에서는 $S_4$ 의 정규부분군 $A_4$ 를 떼면 몫이 $\mathbb Z/2$ 이고 $A_4$ 안의 Klein 군 $V_4$ 를 떼면 몫이 $\mathbb Z/3$ 이며 $V_4$ 자신이 가환이다. 그래서 $4$ 차에는 다음 사슬이 있다.
 
 $$
 S_4\thinspace\rhd\thinspace A_4\thinspace\rhd\thinspace V_4\thinspace\rhd\thinspace 1
@@ -38,58 +38,58 @@ $[G,G]$ 는 $G$ 의 정규부분군이고, 몫 $G/[G,G]$ 는 $G$ 의 가환인 �
 
 ## 정규열 판정
 
-$G$ 가 가해군일 필요충분조건은 몫이 전부 가환인 정규열
+$G$ 가 가해군일 필요충분조건은 몫이 전부 가환인 다음 정규열이 있는 것이다.
 
 $$
 G=G_0\ \rhd\ G_1\ \rhd\ \dots\ \rhd\ G_n=1
 $$
 
-이 있는 것이다. 유도열이 그런 열이므로 한 방향은 곧바로 나오고, 반대 방향은 $G_i/G_{i+1}$ 이 가환이라는 조건에서 $G^{(i)}\le G_i$ 를 귀납으로 얻는다.
+유도열이 그런 열이므로 한 방향은 곧바로 나오고, 반대 방향은 $G_i/G_{i+1}$ 이 가환이라는 조건에서 $G^{(i)}\le G_i$ 를 귀납으로 얻는다.
 
 ## 부분군과 몫의 유전
 
-**정리.** $G$ 가 가해군이면 모든 부분군과 모든 몫군이 가해군이다. 거꾸로 정규부분군 $N$ 과 몫 $G/N$ 이 둘 다 가해군이면 $G$ 도 가해군이다.
+$G$ 가 가해군이면 모든 부분군과 모든 몫군이 가해군이다. 거꾸로 정규부분군 $N$ 과 몫 $G/N$ 이 둘 다 가해군이면 $G$ 도 가해군이다.
 
 $H\le G$ 이면 $H^{(k)}\le G^{(k)}$ 이므로 부분군 쪽이 나온다. 몫 쪽은 $(G/N)^{(k)}=G^{(k)}N/N$ 에서 나온다. 확장 쪽은 $(G/N)^{(m)}=1$ 이 $G^{(m)}\le N$ 을 주고 $N^{(n)}=1$ 과 합치면 $G^{(m+n)}=1$ 이 된다.
 
 ## 멱영과 가해의 포함
 
-**정리.** 멱영군은 가해군이다. 역은 성립하지 않는다.
+멱영군은 가해군이다. 역은 성립하지 않는다.
 
 유도열은 앞 항끼리 교환자를 잡고 하강 중심열은 앞 항과 $G$ 전체의 교환자를 잡으므로 하강 중심열이 더 천천히 줄어든다.
 
-$G^{(k)}\le\gamma_{k+1}(G)$ 를 $k$ 에 대한 귀납으로 보인다. $k=0$ 에서 양변이 $G$ 다. $G^{(k)}\le\gamma_{k+1}(G)$ 이면
+$G^{(k)}\le\gamma_{k+1}(G)$ 를 $k$ 에 대한 귀납으로 보인다. $k=0$ 에서 양변이 $G$ 다. $G^{(k)}\le\gamma_{k+1}(G)$ 이면 다음 부등식이 성립하고 귀납이 끝난다.
 
 $$
 G^{(k+1)}=\lbrack G^{(k)},G^{(k)}\rbrack\le\lbrack\gamma_{k+1}(G),G\rbrack=\gamma_{k+2}(G)
 $$
 
-이므로 귀납이 끝난다. 역의 반례는 $S_3$ 다. $S_3\rhd A_3\rhd 1$ 의 몫이 $\mathbb Z/2$ 와 $\mathbb Z/3$ 이라 가해군이지만, $[A_3,S_3]=A_3$ 이므로 하강 중심열이 $A_3$ 에서 멈추고 자명군에 닿지 않는다.
+역의 반례는 $S_3$ 다. $S_3\rhd A_3\rhd 1$ 의 몫이 $\mathbb Z/2$ 와 $\mathbb Z/3$ 이라 가해군이지만, $[A_3,S_3]=A_3$ 이므로 하강 중심열이 $A_3$ 에서 멈추고 자명군에 이르지 않는다.
 
 ## 유한 멱영군의 분해
 
-**정리.** 유한군 $G$ 가 멱영군일 필요충분조건은 모든 [Sylow 부분군](sylow-theorems.md)이 정규인 것이고, 이때 $G$ 는 그 Sylow 부분군들의 직적이다.
+유한군 $G$ 가 멱영군일 필요충분조건은 모든 [Sylow 부분군](sylow-theorems.md)이 정규인 것이고, 이때 $G$ 는 그 Sylow 부분군들의 직적이다.
 
-증명의 요지는 멱영군에서 진부분군이 자기 [정규화군](normalizer.md)보다 진부분군이라는 성질이다. Sylow 부분군 $P$ 의 정규화군 $N_G(P)$ 는 자기 정규화군이므로 이 성질에서 $N_G(P)=G$ 가 되고 $P$ 가 정규다. 소수마다 정규 Sylow 부분군이 하나씩 있고 서로 자명하게 만나므로 직적이 된다.
+증명은 멱영군에서 진부분군이 자기 [정규화군](normalizer.md)보다 진부분군이라는 성질에서 시작한다. Sylow 부분군 $P$ 의 정규화군 $N_G(P)$ 는 자기 정규화군이므로 이 성질에서 $N_G(P)=G$ 가 되고 $P$ 가 정규다. 소수마다 정규 Sylow 부분군이 하나씩 있고 서로 자명하게 만나므로 직적이 된다.
 
 ## 가해성의 판정 정리
 
-**Burnside.** 위수가 $p^aq^b$ 인 유한군은 가해군이다([Burnside 의 pᵃqᵇ 정리](burnside-pq-theorem.md)).[^1] 소인수가 둘 이하이면 단순군이 될 수 없다는 뜻이다.
+[Burnside 의 pᵃqᵇ 정리](burnside-pq-theorem.md)에 따르면, 위수가 $p^aq^b$ 인 유한군은 가해군이다[^1]. 위수의 소인수가 둘 이하인 비가환 단순군은 없다는 뜻이다.
 
-**Feit–Thompson.** 홀수 위수의 유한군은 가해군이다.[^2] 곧 비가환 유한 단순군의 위수는 짝수이고, [유한 단순군의 분류](finite-simple-groups.md)가 이 정리 위에서 진행되었다.
+Feit 와 Thompson 의 정리에 따르면, 홀수 위수의 유한군은 가해군이다[^2]. 곧 비가환 유한 단순군의 위수는 짝수이고, [유한 단순군의 분류](finite-simple-groups.md)가 이 정리 위에서 진행됐다.
 
 # 활용
 
 - Galois 이론의 가해성 판정에서 쓴다. 표수 $0$ 의 체 위 다항식이 거듭제곱근으로 풀릴 필요충분조건은 분해체의 Galois 군이 가해군인 것이다. $S_5$ 가 가해가 아니므로 $5$ 차 일반 방정식에 근의 공식이 없다.
 - 유한 단순군의 분류에서 합성인자의 정의와 함께 쓴다. 합성인자가 전부 소수 위수 순환군인 군이 가해군이고, 나머지 군의 합성인자에 비가환 단순군이 나타난다.
 - [Lie 대수](lie-algebras.md)의 가해성과 멱영성이 같은 꼴의 유도열과 하강 중심열로 정의된다. Lie 대수의 Killing 형식 판정이 군 쪽 판정 정리의 대응물이다.
-- 정수론의 [역 Galois 문제](inverse-galois-problem.md)에서 가해군은 이미 해결된 부류다. Shafarevich 가 모든 가해군이 $\mathbb Q$ 위의 Galois 군으로 실현됨을 보였다.[^3]
+- 정수론의 [역 Galois 문제](inverse-galois-problem.md)에서 가해군은 이미 해결된 부류다. Shafarevich 가 모든 가해군이 $\mathbb Q$ 위의 Galois 군으로 실현됨을 보였다[^3].
 
 [^1]: W. Burnside, On groups of order pᵅqᵝ, *Proceedings of the London Mathematical Society* (2) 1 (1904), 388–392. 지표 이론을 쓴 원 증명이고 뒤에 표현론을 쓰지 않는 증명도 나왔다.
 
-[^2]: W. Feit and J. G. Thompson, Solvability of groups of odd order, *Pacific Journal of Mathematics* 13 (1963), 775–1029. 한 논문이 학술지 한 호를 채웠고 유한 단순군 분류의 출발 지점이 되었다.
+[^2]: W. Feit and J. G. Thompson, Solvability of groups of odd order, *Pacific Journal of Mathematics* 13 (1963), 775–1029. 한 논문이 학술지 한 호를 채웠고 유한 단순군 분류의 출발점이 됐다.
 
-[^3]: I. R. Shafarevich, Construction of fields of algebraic numbers with given solvable Galois group, *Izvestiya Akademii Nauk SSSR* 18 (1954), 525–578. 뒤에 2 부분군 처리의 오류가 발견되어 보정되었다.
+[^3]: I. R. Shafarevich, Construction of fields of algebraic numbers with given solvable Galois group, *Izvestiya Akademii Nauk SSSR* 18 (1954), 525–578. 뒤에 2 부분군 처리의 오류가 발견되어 보정됐다.
 
 # 연관 문서
 
@@ -106,7 +106,7 @@ $$
 - [군의 증가](growth-of-groups.md)
 - [Tits 대안](tits-alternative.md)
 
-### 다른 분야에서의 쓰임
+### 다른 분야의 쓰임
 
 - [Abel–Ruffini 정리](abel-ruffini-theorem.md)
 - [Barrington 정리](barrington-theorem.md)

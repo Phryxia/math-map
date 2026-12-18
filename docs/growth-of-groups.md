@@ -2,21 +2,21 @@
 
 # 개요
 
-**군의 증가(growth of a group)** 는 생성원을 $n$ 번 이하 곱해서 닿는 원소의 개수가 $n$ 에 따라 얼마나 빨리 늘어나는지를 말한다. 정수 격자에서 가로세로로 한 칸씩 $n$ 번 이하 움직이면 닿는 점이 $2n^2+2n+1$ 개다. 갈림길마다 길이 넷으로 갈라지는 나무에서는 $n$ 걸음 안에 $2\cdot 3^n-1$ 개의 꼭짓점에 닿는다. 두 군이 같은 군인지, 어떤 부분군을 갖는지 가리려 할 때 이 개수의 자라는 빠르기가 생성원을 바꿔도 변하지 않는 불변량이 된다.
+**군의 증가(growth of a group)** 는 생성원을 $n$ 번 이하 곱해서 얻는 원소의 개수가 $n$ 에 따라 얼마나 빨리 늘어나는지를 말한다. 정수 격자에서 가로세로로 한 칸씩 $n$ 번 이하 움직여 이를 수 있는 점이 $2n^2+2n+1$ 개다. 갈림길마다 길이 넷으로 갈라지는 나무에서는 $n$ 걸음 안에 $2\cdot 3^n-1$ 개의 꼭짓점에 이른다. 두 군이 같은 군인지, 어떤 부분군을 갖는지 가리려 할 때 이 개수의 자라는 빠르기가 생성원을 바꿔도 변하지 않는 불변량이 된다.
 
 # 직관
 
-$\mathbb Z^2$ 을 $(\pm1,0)$, $(0,\pm1)$ 로 생성한다. $n$ 걸음 안에 닿는 점은 $\vert a\vert+\vert b\vert\le n$ 인 $(a,b)$ 이고, 원점을 중심으로 한 마름모 안의 격자점 $2n^2+2n+1$ 개다.
+$\mathbb Z^2$ 을 $(\pm1,0)$, $(0,\pm1)$ 로 생성한다. $n$ 걸음 안에 이를 수 있는 점은 $\vert a\vert+\vert b\vert\le n$ 인 $(a,b)$ 이고, 원점을 중심으로 한 마름모 안의 격자점 $2n^2+2n+1$ 개다.
 
 두 문자 $a$, $b$ 로 생성한 자유군에서는 $a$ 바로 뒤에 $a^{-1}$ 이 오지 않는 낱말이 서로 다른 원소다. 길이 $1$ 인 낱말은 $4$ 개이고, 길이가 하나 늘 때마다 직전 글자를 지우는 글자 하나를 빼고 $3$ 가지로 이어진다. 그래서 길이 $k\ge1$ 인 원소가 $4\cdot 3^{k-1}$ 개이고, 길이 $n$ 이하인 원소는 $2\cdot3^n-1$ 개다.
 
-$\mathbb Z^2$ 의 생성원에 $(1,1)$ 을 더하면 마름모가 육각형으로 바뀌고 개수도 바뀐다. 그래도 새 생성원 $(1,1)$ 이 옛 생성원 두 개의 곱이므로, 새 생성원으로 $n$ 걸음 안에 닿는 점은 옛 생성원으로 $2n$ 걸음 안에 닿는다. 개수가 $n^2$ 의 상수배로 자란다는 사실은 생성원을 바꿔도 남는다.
+$\mathbb Z^2$ 의 생성원에 $(1,1)$ 을 더하면 마름모가 육각형으로 바뀌고 개수도 바뀐다. 그래도 새 생성원 $(1,1)$ 이 옛 생성원 두 개의 곱이므로, 새 생성원으로 $n$ 걸음 안에 이를 수 있는 점은 옛 생성원으로 $2n$ 걸음 안에 이를 수 있다. 개수가 $n^2$ 의 상수배로 자란다는 사실은 생성원을 바꿔도 남는다.
 
 # 정의
 
 ## 증가 함수
 
-$G$ 를 유한집합 $S$ 로 생성되는 군이라 하고, [Cayley 그래프](cayley-graphs.md) 문서의 낱말 거리로 항등원과 $g$ 의 거리를 $\vert g\vert_S$ 로 적는다. $S$ 에 대한 **증가 함수(growth function)** 는 다음이다.
+$G$ 를 유한집합 $S$ 로 생성되는 군이라 하고, [Cayley 그래프](cayley-graphs.md) 문서의 낱말 거리로 항등원과 $g$ 의 거리를 $\vert g\vert_S$ 로 적는다. $S$ 에 대한 **증가 함수(growth function)** 는 다음 함수다.
 
 $$
 \beta_S(n)=\vert\lbrace g\in G:\vert g\vert_S\le n\rbrace\vert
@@ -57,10 +57,10 @@ $G$ 가 지수 증가를 하는 것은 $\lambda_S\gt 1$ 과 동치이고, 이 �
 [가해군](solvable-groups.md) 문서의 하강 중심열 $\gamma_k(G)$ 가 끝나는 유한생성 멱영군은 다항식 증가를 하고, 차수는 다음 Bass–Guivarc'h 공식(Bass–Guivarc'h formula)이 준다[^1].
 
 $$
-d(G)=\sum_{k\ge1}k\cdot\mathrm{rank}\bigl(\gamma_k(G)/\gamma_{k+1}(G)\bigr)
+d(G)=\sum k\cdot\mathrm{rank}\bigl(\gamma_k(G)/\gamma_{k+1}(G)\bigr)
 $$
 
-$\mathrm{rank}$ 는 유한생성 가환군의 꼬임 없는 부분의 계수다. 상수 $0\lt c\lt C$ 가 있어 $cn^{d(G)}\le\beta_S(n)\le Cn^{d(G)}$ 이다. $\mathbb Z^d$ 에서는 $d(G)=d$ 이고, [Heisenberg 군](heisenberg-group.md) 문서의 이산 Heisenberg 군에서는 몫이 $\mathbb Z^2$ 과 $\mathbb Z$ 이므로 $d(G)=1\cdot2+2\cdot1=4$ 다.
+합은 $k\ge1$ 에 걸친다. $\mathrm{rank}$ 는 유한생성 가환군의 꼬임 없는 부분의 계수다. 상수 $0\lt c\lt C$ 가 있어 $cn^{d(G)}\le\beta_S(n)\le Cn^{d(G)}$ 이다. $\mathbb Z^d$ 에서는 $d(G)=d$ 이고, [Heisenberg 군](heisenberg-group.md) 문서의 이산 Heisenberg 군에서는 몫이 $\mathbb Z^2$ 과 $\mathbb Z$ 이므로 $d(G)=1\cdot2+2\cdot1=4$ 다.
 
 ## Milnor–Wolf 정리
 
@@ -86,9 +86,13 @@ Grigorchuk 는 이진 나무에 작용하는 유한생성군 가운데 증가 �
 - 거리 공간의 차원. 이산 Heisenberg 군의 증가 차수 $4$ 는 Heisenberg 군에 Carnot–Carathéodory 거리를 준 공간의 [Hausdorff 차원](hausdorff-dimension.md)과 같다.
 
 [^1]: H. Bass, *The degree of polynomial growth of finitely generated nilpotent groups*, Proceedings of the London Mathematical Society 25 (1972), 603–614.
+
 [^2]: J. Milnor, *A note on curvature and fundamental group*, Journal of Differential Geometry 2 (1968), 1–7. J. A. Wolf, *Growth of finitely generated solvable groups and curvature of Riemannian manifolds*, Journal of Differential Geometry 2 (1968), 421–446.
+
 [^3]: M. Gromov, *Groups of polynomial growth and expanding maps*, Publications Mathématiques de l'IHÉS 53 (1981), 53–73.
+
 [^4]: R. I. Grigorchuk, *Degrees of growth of finitely generated groups and the theory of invariant means*, Izvestiya Akademii Nauk SSSR, Seriya Matematicheskaya 48 (1984), 939–985.
+
 [^5]: W. Woess, *Random Walks on Infinite Graphs and Groups*, Cambridge University Press (2000), 3 장과 14 장.
 
 # 연관 문서
