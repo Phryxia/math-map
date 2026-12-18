@@ -6,7 +6,7 @@
 
 # 직관
 
-$L^2(\mathbb R)$ 위의 열 반군은 $u_t=u_{xx}$ 의 해를 주고, 생성원은 $Af=f''$ 이다. 격자 간격 $h$ 로 이계 미분을 차분으로 바꾼 작용소는 다음과 같다.
+$L^2(\mathbb R)$ 위의 열 반군은 $u_t=u_{xx}$ 의 해를 주고, 생성원은 $Af=f''$ 이다. 격자 간격 $h$ 로 이계 미분을 차분으로 바꾼 작용소는 다음 작용소다.
 
 $$
 (A_hf)(x)=\frac{f(x+h)-2f(x)+f(x-h)}{h^2}
@@ -38,50 +38,52 @@ Fourier 변환이 없는 공간에서는 같은 계산을 할 수 없다. 그래
 
 ## 분해작용소의 수렴
 
-$T_n$, $T$ 가 안정한 강연속 반군이고 생성원이 $A_n$, $A$ 라 하자. $\lambda\gt\omega$ 에서 다음 둘은 동치다.[^1]
+$T_n$, $T$ 가 안정한 강연속 반군이고 생성원이 $A_n$, $A$ 라 하자. $\lambda\gt\omega$ 에서 다음 두 조건은 동치다[^1].
 
 1. 모든 $x$ 에서 $(\lambda-A_n)^{-1}x\to(\lambda-A)^{-1}x$ 다.
 2. 모든 $x$ 와 $t_0\gt 0$ 에서 $\sup_{0\le t\le t_0}\Vert T_n(t)x-T(t)x\Vert\to 0$ 이다.
 
 2 에서 1 은 분해작용소가 반군의 [Laplace 변환](laplace-transform.md)이라는 데서 나온다. 적분 구간을 $\lbrack 0,t_0\rbrack$ 와 나머지로 나누고 나머지는 $e^{-(\lambda-\omega)t_0}$ 로 누른다.
 
-## 핵에서의 생성원 수렴
+## 핵 위의 생성원 수렴
 
-$D$ 가 $A$ 의 핵이고 $D\subset\mathcal D(A_n)$ 이며 모든 $y\in D$ 에서 $A_ny\to Ay$ 이면, 앞 절의 두 조건이 성립한다.[^1] 이것이 정리의 주된 형태다.
+$D$ 가 $A$ 의 핵이고 $D\subset\mathcal D(A_n)$ 이며 모든 $y\in D$ 에서 $A_ny\to Ay$ 이면, 앞 절의 두 조건이 성립한다[^1]. 이것이 정리의 주된 형태다.
 
-증명의 요지. $D$ 가 핵이므로 $(\lambda-A)D$ 는 $X$ 에서 조밀하다. $x=(\lambda-A)y$, $y\in D$ 이면 다음이 성립한다.
+증명은 $D$ 가 핵이므로 $(\lambda-A)D$ 가 $X$ 에서 조밀하다는 데서 시작한다. $x=(\lambda-A)y$, $y\in D$ 이면 다음 등식이 성립한다.
 
 $$
 (\lambda-A_n)^{-1}x-(\lambda-A)^{-1}x=(\lambda-A_n)^{-1}(A_ny-Ay)
 $$
 
-안정성에서 $\Vert(\lambda-A_n)^{-1}\Vert\le M/(\lambda-\omega)$ 이므로 오른쪽이 $0$ 으로 간다. 조밀한 집합에서의 수렴과 균등한 상한으로 모든 $x$ 에서의 수렴이 나온다.
+안정성에서 $\Vert(\lambda-A_n)^{-1}\Vert\le M/(\lambda-\omega)$ 이므로 오른쪽이 $0$ 으로 간다. 조밀한 집합에서 수렴하고 상한이 $n$ 에 대해 균등하므로 모든 $x$ 에서 수렴한다.
 
 직관 절의 차분 근사는 $D=C_c^\infty(\mathbb R)$, $M=1$, $\omega=0$ 인 경우다.
 
 ## Chernoff 곱 공식
 
-$V(t)$, $t\ge 0$ 가 $V(0)=I$ 인 유계 작용소이고, 모든 $t$ 와 $k$ 에서 $\Vert V(t)^k\Vert\le Me^{\omega kt}$ 라 하자. $A$ 의 핵 $D$ 의 모든 $y$ 에서 $(V(t)y-y)/t\to Ay$ ($t\to 0^+$) 이면 다음이 성립한다. 이것을 **Chernoff 곱 공식(Chernoff product formula)** 이라 한다.[^2]
+$V(t)$, $t\ge 0$ 가 $V(0)=I$ 인 유계 작용소이고, 모든 $t$ 와 $k$ 에서 $\Vert V(t)^k\Vert\le Me^{\omega kt}$ 라 하자. $A$ 의 핵 $D$ 의 모든 $y$ 에서 $t\to 0^+$ 일 때 $(V(t)y-y)/t\to Ay$ 이면 다음 등식이 성립한다. 이것을 **Chernoff 곱 공식(Chernoff product formula)** 이라 한다[^2].
 
 $$
 \lim_{n\to\infty}V(t/n)^nx=T(t)x
 $$
 
-증명의 요지. $A_n=\frac{n}{t}(V(t/n)-I)$ 은 유계이고 $e^{tA_n}$ 이 안정하다. 핵에서의 생성원 수렴으로 $e^{tA_n}x\to T(t)x$ 이고, $e^{tA_n}x$ 와 $V(t/n)^nx$ 의 차가 $0$ 으로 간다.
+증명은 $A_n=(n/t)(V(t/n)-I)$ 로 두는 데서 시작한다. $A_n$ 은 유계이고 $e^{tA_n}$ 이 안정하다. 앞 절의 생성원 수렴으로 $e^{tA_n}x\to T(t)x$ 이고, $e^{tA_n}x$ 와 $V(t/n)^nx$ 의 차가 $0$ 으로 간다.
 
 두 특수한 경우가 있다.
 
 - $V(t)=e^{tA}e^{tB}$ 이면 [Lie–Trotter 곱 공식](lie-trotter-formula.md) $e^{t(A+B)}x=\lim(e^{tA/n}e^{tB/n})^nx$ 다.
-- $V(t)=(I-tA)^{-1}$ 이면 $T(t)x=\lim_{n\to\infty}(I-\tfrac tnA)^{-n}x$ 다. 시간 간격 $t/n$ 의 뒤쪽 [Euler 방법](euler-method.md)이 수렴한다는 진술이고, 실수 $e^{ta}=\lim(1-ta/n)^{-n}$ 의 작용소판이다.
+- $V(t)=(I-tA)^{-1}$ 이면 $T(t)x=\lim_{n\to\infty}(I-(t/n)A)^{-n}x$ 다. 시간 간격 $t/n$ 의 뒤쪽 [Euler 방법](euler-method.md)이 수렴한다는 진술이고, 실수 $e^{ta}=\lim(1-ta/n)^{-n}$ 의 작용소판이다.
 
 # 활용
 
 - 차분 방법의 수렴. 진화 방정식의 차분 근사가 일관성(consistency), 곧 핵에서 생성원으로 수렴하는 성질과 안정성을 함께 가지면 해가 수렴한다. 선형 문제에서 거꾸로 수렴하는 근사는 안정하다는 것까지 합친 것이 [Lax 동치 정리](lax-equivalence-theorem.md)다.
-- Markov 과정의 수렴. 직관 절의 $A_h$ 는 간격 $h$ 의 격자 위에서 시간당 $1/h^2$ 의 비율로 양옆에 뛰는 연속시간 무작위 행보의 생성원이다. 정리로 이 행보의 전이 반군이 분산 $2t$ 인 [Brown 운동](brownian-motion.md)의 전이 반군으로 수렴한다. 같은 방법으로 [Feller 과정](feller-processes.md)의 생성원 수렴에서 과정의 분포 수렴을 얻는다.[^3]
+- Markov 과정의 수렴. 직관 절의 $A_h$ 는 간격 $h$ 의 격자 위에서 시간당 $1/h^2$ 의 비율로 양옆에 뛰는 연속시간 무작위 행보의 생성원이다. 정리로 이 행보의 전이 반군이 분산 $2t$ 인 [Brown 운동](brownian-motion.md)의 전이 반군으로 수렴한다. 같은 방법으로 [Feller 과정](feller-processes.md)의 생성원 수렴에서 과정의 분포 수렴을 얻는다[^3].
 - 분할 방법. 두 생성원의 합 $A+B$ 가 만드는 반군을 각 반군을 번갈아 적용해 계산하는 수치 방법의 수렴이 Chernoff 곱 공식에서 나온다.
 
 [^1]: K.-J. Engel, R. Nagel, *One-Parameter Semigroups for Linear Evolution Equations*, Graduate Texts in Mathematics 194, Springer (2000), §III.4. 안정성, 핵, Trotter–Kato 근사 정리.
+
 [^2]: P. R. Chernoff, "Note on Product Formulas for Operator Semigroups", *Journal of Functional Analysis* 2 (1968), 238–242.
+
 [^3]: H. F. Trotter, "Approximation of Semi-groups of Operators", *Pacific Journal of Mathematics* 8 (1958), 887–919.
 
 # 연관 문서

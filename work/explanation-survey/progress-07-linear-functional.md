@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 209 / 272. 다음 문서는 210번 analytic-semigroups.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 219 / 272. 다음 문서는 220번 godunov-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -217,6 +217,16 @@
 | conic-sections | qquad, 에서의 제목, 증명의 요지, 다음을, 다음이 |
 | unbounded-operators | text 와 qquad, qquad 둘, 블록 뒤 조사 둘, 붙이는, 정리 라벨 둘, lVert, 다음을, 다음이 둘 |
 | c0-semigroups | 밑줄 이스케이프 다수, tfrac, 블록 속 합 한계, 인라인 합, 정리 라벨 다섯, 증명의 요지, 다음과 같다, 다음이 셋, 각주 간격, 첫 항이 정의되지 않는다는 문장을 n=1 항으로 바로잡음 |
+| analytic-semigroups | qquad, 다음을 만족하는, 다음 셋 동치, 증명의 요지, 다음이 성립 셋, 인용 위치, Duhamel 식 도입, 각주 간격 |
+| friedrichs-extension | 블록 뒤 조사 넷, lvert, tfrac, qquad 둘, 증명의 요지, 다음과 같다, 인용 위치 둘, min 아래 첨자 조건을 문장으로 옮김 |
+| lie-trotter-formula | 밑줄 이스케이프 다수, qquad 둘, 다음과 같다 둘, 정리 라벨 둘, 증명의 요지, 블록 속 합 한계, 인라인 frac 둘, 에서의, 인라인 합, 각주 간격 |
+| limit-point-limit-circle | tfrac 다수, 붙이다 다섯, 자리, qquad, 블록 뒤 조사 둘, lvert 둘, 정리 라벨 넷, 증명의 요지 둘, 와의, 인라인 frac, 인용 위치 둘 |
+| trotter-kato-theorem | 다음과 같다, 다음 둘, 에서의 넷, 증명의 요지 둘, 인라인 frac, tfrac, 인용 위치 넷, 각주 간격 |
+| lax-equivalence-theorem | 밑줄 이스케이프, 블록 앞 도입, qquad, 증명의 요지 둘, 다음과 같다, 블록 속 합 한계, 에서의, 와의, 인용 위치 둘, 각주 간격, 네 배로 줄인다는 말을 4 분의 1 로 바로잡음 |
+| cfl-condition | 밑줄 이스케이프 다수, 블록 앞 도입, 다음과 같다, 인용 위치 다섯, 인라인 frac 다수, 괄호 조건 |
+| crank-nicolson-method | 밑줄 이스케이프 다수, 다음과 같다 둘, 와의, 에서의, 인용 위치 셋, 각주 간격 |
+| alternating-direction-implicit-method | 밑줄 이스케이프 다수, qquad, aligned, tfrac 다수, 다음과 같다 둘, 으로의, 인용 위치 넷, 각주 간격 |
+| lax-wendroff-method | 밑줄 이스케이프 다수, 블록 앞 도입, 다음과 같다 셋, qquad, 인라인 frac, 인라인 합, 인용 위치 셋, f(u) 뒤 밑줄을 편미분 기호로 |
 
 ## 남긴 문제
 

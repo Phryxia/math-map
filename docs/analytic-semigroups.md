@@ -10,7 +10,7 @@ $L^2(\mathbb R)$ 위의 두 반군을 [Fourier 변환](fourier-transform.md)으�
 
 이동 반군 $(T(t)f)(x)=f(x+t)$ 는 $\hat f(\xi)$ 에 $e^{it\xi}$ 를 곱하고, 생성원 $A=d/dx$ 는 $i\xi$ 를 곱한다. $AT(t)$ 는 $i\xi e^{it\xi}$ 를 곱하는데 그 크기 $\vert\xi\vert$ 는 유계가 아니다. 그래서 어떤 $t\gt 0$ 에서도 $T(t)f$ 가 미분가능하다는 보장이 없고, 꺾인 점이 그대로 밀려 간다.
 
-열 반군은 $u_t=u_{xx}$ 의 해를 주고, $\hat f(\xi)$ 에 $e^{-t\xi^2}$ 를 곱한다. 생성원 $A=d^2/dx^2$ 는 $-\xi^2$ 를 곱하고, $AT(t)$ 는 $-\xi^2e^{-t\xi^2}$ 를 곱한다. $s=\xi^2$ 로 두면 $se^{-ts}$ 의 최댓값은 $s=1/t$ 에서의 $1/(et)$ 이므로 다음이 나온다.
+열 반군은 $u_t=u_{xx}$ 의 해를 주고, $\hat f(\xi)$ 에 $e^{-t\xi^2}$ 를 곱한다. 생성원 $A=d^2/dx^2$ 는 $-\xi^2$ 를 곱하고, $AT(t)$ 는 $-\xi^2e^{-t\xi^2}$ 를 곱한다. $s=\xi^2$ 로 두면 $se^{-ts}$ 의 최댓값은 $s=1/t$ 일 때 $1/(et)$ 이므로 다음 등식이 나온다.
 
 $$
 \Vert AT(t)\Vert=\frac1{et}
@@ -24,7 +24,7 @@ $t\gt 0$ 이면 $T(t)f$ 가 언제나 생성원의 정의역에 들고, 미분�
 
 ## 해석 반군
 
-$0\lt\theta\le\pi/2$ 에 대해 부채꼴을 $\Sigma_\theta=\lbrace z\in\mathbb C\setminus\lbrace 0\rbrace:\vert\arg z\vert\lt\theta\rbrace$ 로 쓴다. [Banach 공간](banach-spaces.md) $X$ 위의 강연속 반군 $T$ 가 다음을 만족하는 $T(z)$, $z\in\Sigma_\theta\cup\lbrace 0\rbrace$ 로 확장되면 각 $\theta$ 의 **해석 반군** 이라 한다.[^1]
+$0\lt\theta\le\pi/2$ 에 대해 부채꼴을 $\Sigma_\theta=\lbrace z\in\mathbb C\setminus\lbrace 0\rbrace:\vert\arg z\vert\lt\theta\rbrace$ 로 쓴다. [Banach 공간](banach-spaces.md) $X$ 위의 강연속 반군 $T$ 가 다음 세 조건을 만족하는 $T(z)$, $z\in\Sigma_\theta\cup\lbrace 0\rbrace$ 로 확장되면 각 $\theta$ 의 **해석 반군** 이라 한다[^1].
 
 1. $z\mapsto T(z)$ 는 $\Sigma_\theta$ 에서 작용소 노름에 대해 [정칙 함수](holomorphic-functions.md)다.
 2. $z_1,z_2\in\Sigma_\theta$ 이면 $T(z_1+z_2)=T(z_1)T(z_2)$ 다.
@@ -34,10 +34,10 @@ $T(z)$ 가 각 $\Sigma_{\theta'}$ 에서 유계이면 **유계 해석 반군(bou
 
 ## 부채꼴 작용소
 
-닫힌 작용소 $A$ 와 $0\lt\delta\le\pi/2$, $M\ge 1$ 이 있어 부채꼴 $\Sigma_{\pi/2+\delta}$ 가 $A$ 의 분해집합에 들고 그 위에서 다음이 성립하면 $A$ 를 **부채꼴 작용소(sectorial operator)** 라 한다.
+닫힌 작용소 $A$ 와 $0\lt\delta\le\pi/2$, $M\ge 1$ 이 있어 부채꼴 $\Sigma_{\pi/2+\delta}$ 가 $A$ 의 분해집합에 들고 그 위의 모든 $\lambda$ 에서 다음 부등식이 성립하면 $A$ 를 **부채꼴 작용소(sectorial operator)** 라 한다.
 
 $$
-\Vert(\lambda-A)^{-1}\Vert\le\frac{M}{\vert\lambda\vert}\qquad(\lambda\in\Sigma_{\pi/2+\delta})
+\Vert(\lambda-A)^{-1}\Vert\le\frac{M}{\vert\lambda\vert}
 $$
 
 열 반군의 생성원 $A=d^2/dx^2$ 은 $-\xi^2$ 을 곱하므로 스펙트럼이 $(-\infty,0\rbrack$ 이고, $(\lambda-A)^{-1}$ 은 $1/(\lambda+\xi^2)$ 을 곱한다. $\vert\arg\lambda\vert\lt\pi-\varepsilon$ 이면 $\vert\lambda+\xi^2\vert\ge\vert\lambda\vert\sin\varepsilon$ 이므로 $M=1/\sin\varepsilon$ 으로 부채꼴 작용소다. 이동 반군의 생성원은 스펙트럼이 허수축 전체라 어떤 $\delta\gt 0$ 에서도 부채꼴 작용소가 아니다.
@@ -46,7 +46,7 @@ $$
 
 ## 해석 반군의 판정
 
-$T$ 가 생성원 $A$ 를 갖는 유계 강연속 반군이면 다음 셋은 동치다.[^1]
+$T$ 가 생성원 $A$ 를 갖는 유계 강연속 반군이면 다음 세 조건은 동치다[^1].
 
 1. $T$ 는 어떤 각의 유계 해석 반군으로 확장된다.
 2. $A$ 는 부채꼴 작용소다.
@@ -54,7 +54,7 @@ $T$ 가 생성원 $A$ 를 갖는 유계 강연속 반군이면 다음 셋은 동
 
 직관 절의 $\Vert AT(t)\Vert=1/(et)$ 가 셋째 조건이다.
 
-2 에서 1 로 가는 증명의 요지. $\Gamma$ 를 분해집합 안에서 음의 실수축을 둘러싸는 경로로 잡고 다음을 정의한다.
+둘째 조건에서 첫째 조건으로 가는 증명은 $\Gamma$ 를 분해집합 안에서 음의 실수축을 둘러싸는 경로로 잡는 데서 시작한다. 이 경로로 다음 작용소를 정의한다.
 
 $$
 T(z)=\frac1{2\pi i}\int_\Gamma e^{z\lambda}(\lambda-A)^{-1}\thinspace d\lambda
@@ -64,7 +64,7 @@ $z$ 가 부채꼴 $\Sigma_\delta$ 에 있으면 $\Gamma$ 의 두 끝에서 $e^{z
 
 ## 매끄럽게 만드는 성질
 
-$T$ 가 유계 해석 반군이면 $t\gt 0$ 에서 $T(t)X\subset\mathcal D(A^n)$ 이 모든 $n$ 에서 성립하고, 상수 $C$ 가 있어 다음이 성립한다.[^2]
+$T$ 가 유계 해석 반군이면 $t\gt 0$ 에서 $T(t)X\subset\mathcal D(A^n)$ 이 모든 $n$ 에서 성립하고, 상수 $C$ 가 있어 다음 부등식이 성립한다[^2].
 
 $$
 \Vert A^nT(t)\Vert\le\left(\frac{Cn}{t}\right)^n
@@ -80,7 +80,7 @@ $A^nT(t)=(AT(t/n))^n$ 에 판정 정리의 셋째 조건을 쓴다. $t\mapsto T(
 
 ## 스펙트럼 사상 정리
 
-해석 반군에서는 $t\gt 0$ 마다 다음이 성립한다.[^1]
+해석 반군에서는 $t\gt 0$ 마다 다음 등식이 성립한다[^1].
 
 $$
 \sigma(T(t))\setminus\lbrace 0\rbrace=e^{t\sigma(A)}
@@ -90,8 +90,8 @@ $$
 
 # 활용
 
-- 포물형 방정식. 계수가 매끄럽고 균등 타원형인 이계 미분작용소는 $L^p$ 공간과 연속함수 공간에서 해석 반군을 생성한다.[^2] 열방정식의 해가 $t\gt 0$ 에서 매끄러워지는 것이 매끄럽게 만드는 성질 절의 부등식이다.
-- 비선형 포물형 방정식. $u'=Au+F(u)$ 의 해를 [Duhamel 원리](duhamel-principle.md)의 공식의 고정점으로 구한다.
+- 포물형 방정식. 계수가 매끄럽고 균등 타원형인 이계 미분작용소는 $L^p$ 공간과 연속함수 공간에서 해석 반군을 생성한다[^2]. 열방정식의 해가 $t\gt 0$ 에서 매끄러워지는 것이 매끄럽게 만드는 성질 절의 부등식이다.
+- 비선형 포물형 방정식. $u'=Au+F(u)$ 의 해는 [Duhamel 원리](duhamel-principle.md)에서 나온 다음 식의 고정점으로 구한다.
 
 $$
 u(t)=T(t)u_0+\int_0^tT(t-s)F(u(s))\thinspace ds
@@ -102,6 +102,7 @@ $\Vert AT(t)\Vert\le C/t$ 가 있으면 $F$ 가 $u$ 의 미분을 포함해도 �
 - 선형화 안정성. 반응확산 방정식의 평형점에서 선형화한 작용소가 해석 반군을 생성하면, 스펙트럼 사상 정리로 스펙트럼이 왼쪽 반평면에 있는지만 보고 평형점의 안정성을 판정한다.
 
 [^1]: K.-J. Engel, R. Nagel, *One-Parameter Semigroups for Linear Evolution Equations*, Graduate Texts in Mathematics 194, Springer (2000), §II.4.a 와 §IV.3. 해석 반군의 정의와 판정 정리, 스펙트럼 사상 정리.
+
 [^2]: A. Pazy, *Semigroups of Linear Operators and Applications to Partial Differential Equations*, Springer (1983), §2.5 와 §7.2. 해석 반군의 미분 상한과 타원형 작용소가 생성하는 반군.
 
 # 연관 문서
