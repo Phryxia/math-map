@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 87 / 296. 다음 문서는 88번 exact-sequences.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 97 / 296. 다음 문서는 98번 normal-extensions.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -95,6 +95,16 @@
 | erdos-mordell-inequality | tfrac, 증명 도입, 에서의, 으로의 |
 | modules | qquad 셋, 밑줄 이스케이프, 인라인 합, 정리 표지, 증명 끝 기호, 내용 없는 다음처럼, Smith 표준형 예 추가 |
 | cellular-algebras | 밑줄 이스케이프 여럿, 표시식 합 범위, 인라인 합, 정리 표지, 증명의 요지, 이념을 아이디얼로 |
+| exact-sequences | 자리를 위치로, 밑줄 이스케이프, 한 줄 표시식, 표시식 합 범위, 귀납 증명 정리, 뱀 보조정리 열 도입 |
+| chain-complexes | 자리를 위치로, 밑줄 이스케이프, 정리 표지와 증명 끝 기호, 긴 완전열 도입, Euler 합 범위, Tor 를 mathop 으로 |
+| nakayama-lemma | 밑줄 이스케이프, 근기 교집합 범위, 동치 문장, 귀류 증명 도입, 행렬식 꼴 |
+| artin-rees-lemma | 표시식 도입, 정리 표지, 증명 표지, Krull 교집합 정리 문장, 완비화 문장 |
+| napoleon-theorem | 표시식 도입, 증명 도입, 붙은을 곱한으로, 인라인 분수, 수치 확인 |
+| natural-transformations | 괄호 뒤 밑줄, 표시식 도입, GL 표기, 역행렬 예 바로잡음, 인용 위치 |
+| limits-colimits | 붙인다를 합친다로, 표시식 도입, 당김 표시식 순서, 등화자 표시식 곱 범위, Hom 을 mathop 으로 |
+| abelian-categories | 자리를 위치로, Hom 을 mathop 으로, 상과 쌍상 표시식, 증명 끝 기호, Freyd–Mitchell 문장 |
+| derived-categories | 밑줄 이스케이프 여럿, 한 줄 표시식 넷, 증명 끝 기호, 동치 문장, 준동형을 유사동형으로(군 준동형과 겹침), 고깔 n 차 항 |
+| monoidal-categories | 밑줄 이스케이프, 다음을, 삼각형 등식 표시식, 인라인 합, 정리 표지, 증명의 요지, Yang–Baxter 표시식, 주석 사이 빈 줄 |
 
 ## 남긴 문제
 

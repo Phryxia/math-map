@@ -6,7 +6,7 @@
 
 # 직관
 
-[사슬 복합체](chain-complexes.md)가 $n$ 자리에서 완전하다는 것은 $\mathrm{Im}\thinspace d_{n+1}=\ker d_n$ 이다. 여기서 상은 원소의 집합 $\lbrace d_{n+1}(x):x\in C_{n+1}\rbrace$ 로 정의했다. 층의 범주에서 같은 말을 하려면 원소를 꺼낼 수 없으므로 상을 다른 방법으로 지목해야 한다.
+[사슬 복합체](chain-complexes.md)가 위치 $n$ 에서 완전하다는 것은 $\mathrm{Im}\thinspace d_{n+1}=\ker d_n$ 이라는 뜻이다. 여기서 상은 원소의 집합 $\lbrace d_{n+1}(x):x\in C_{n+1}\rbrace$ 로 정의했다. 층의 범주에서 같은 말을 하려면 원소를 꺼낼 수 없으므로 상을 다른 방법으로 지목해야 한다.
 
 가군 사상 $f:M\to N$ 에서 상을 핵(kernel)과 여핵(cokernel)만으로 찾아 본다. 여핵은 $\mathrm{coker}\thinspace f=N/\mathrm{Im}\thinspace f$ 이고, 사영 사상 $\pi:N\to N/\mathrm{Im}\thinspace f$ 의 핵은 $\mathrm{Im}\thinspace f$ 다. 그래서 $\mathrm{Im}\thinspace f=\ker\pi$ 다. 아벨군 사이의 $2$ 배 사상 $\mathbb Z\to\mathbb Z$ 에서는 $\pi:\mathbb Z\to\mathbb Z/2\mathbb Z$ 이고 $\ker\pi=2\mathbb Z$ 가 상이다.
 
@@ -20,11 +20,11 @@
 
 ## 가법 범주
 
-**가법 범주(additive category)** 는 다음을 만족하는 범주 $\mathcal A$ 다.
+**가법 범주(additive category)** 는 다음 세 조건을 만족하는 범주 $\mathcal A$ 다.
 
 - 영대상(zero object) $0$ 이 있다.
 - 임의의 두 대상이 쌍곱(biproduct)을 갖는다.
-- 각 $\mathrm{Hom}\_{\mathcal A}(X,Y)$ 가 아벨군이고 합성이 두 변수에 대해 쌍선형이다.
+- 각 $\mathop{\mathrm{Hom}}\nolimits_{\mathcal A}(X,Y)$ 가 아벨군이고 합성이 두 변수에 대해 쌍선형이다.
 
 아벨군의 범주에서 영대상은 $\lbrace 0\rbrace$, $\mathbb Z$ 와 $\mathbb Z$ 의 쌍곱은 $\mathbb Z\oplus\mathbb Z$ 이고, 두 준동형의 합은 $(f+g)(x)=f(x)+g(x)$ 다.
 
@@ -40,15 +40,20 @@
 
 ## 상과 여상
 
-사상 $f:X\to Y$ 의 **상(image)** 과 **여상(coimage)** 은
+사상 $f:X\to Y$ 의 **상(image)** 과 **여상(coimage)** 은 다음 두 대상이다.
 
-$$\mathrm{im}\thinspace f=\ker(Y\to\mathrm{coker}\thinspace f),\qquad \mathrm{coim}\thinspace f=\mathrm{coker}(\ker f\to X)$$
+$$
+\begin{gathered}
+\mathrm{im}\thinspace f=\ker(Y\to\mathrm{coker}\thinspace f)\cr
+\mathrm{coim}\thinspace f=\mathrm{coker}(\ker f\to X)
+\end{gathered}
+$$
 
-이다. $2$ 배 사상 $\mathbb Z\to\mathbb Z$ 에서 상은 $2\mathbb Z\to\mathbb Z$ 이고, 핵이 $0$ 이므로 여상은 $\mathbb Z$ 자신이다.
+$2$ 배 사상 $\mathbb Z\to\mathbb Z$ 에서 상은 $2\mathbb Z\to\mathbb Z$ 이고, 핵이 $0$ 이므로 여상은 $\mathbb Z$ 자신이다.
 
 ## 완전열
 
-$X\xrightarrow{\thinspace f\thinspace}Y\xrightarrow{\thinspace g\thinspace}Z$ 가 $Y$ 에서 **완전(exact)** 하다는 것은 $\mathrm{im}\thinspace f\to Y$ 와 $\ker g\to Y$ 가 같은 부분대상(subobject)을 주는 것이다. $\mathbb Z\xrightarrow{\thinspace 2\thinspace}\mathbb Z\to\mathbb Z/2\mathbb Z$ 는 가운데 $\mathbb Z$ 에서 완전하다. 상과 핵이 둘 다 $2\mathbb Z$ 다.
+$X\xrightarrow{\thinspace f\thinspace}Y\xrightarrow{\thinspace g\thinspace}Z$ 가 $Y$ 에서 **완전(exact)** 하다는 것은 $\mathrm{im}\thinspace f\to Y$ 와 $\ker g\to Y$ 가 같은 부분대상(subobject)을 준다는 뜻이다. $\mathbb Z\xrightarrow{\thinspace 2\thinspace}\mathbb Z\to\mathbb Z/2\mathbb Z$ 는 가운데 $\mathbb Z$ 에서 완전하다. 상과 핵이 둘 다 $2\mathbb Z$ 다.
 
 # 성질
 
@@ -60,21 +65,21 @@ $X\xrightarrow{\thinspace f\thinspace}Y\xrightarrow{\thinspace g\thinspace}Z$ �
 
 아벨 범주의 사상 $f$ 는 $X\to\mathrm{coim}\thinspace f\to\mathrm{im}\thinspace f\to Y$ 로 분해되고, 가운데 표준 사상 $\mathrm{coim}\thinspace f\to\mathrm{im}\thinspace f$ 는 동형이다.
 
-$X\to\mathrm{coim}\thinspace f$ 는 전사사상이고 $\mathrm{im}\thinspace f\to Y$ 는 단사사상이다. 둘째 조건에서 단사사상 $\mathrm{im}\thinspace f\to Y$ 가 어떤 사상의 핵이므로 $f$ 가 그 핵을 거쳐 $\mathrm{im}\thinspace f$ 로 올라가고, 셋째 조건에서 전사사상 $X\to\mathrm{coim}\thinspace f$ 가 어떤 사상의 여핵이므로 그 올라간 사상이 $\mathrm{coim}\thinspace f$ 를 지난다. 양쪽에서 얻은 두 사상이 서로 역이다. ∎
+$X\to\mathrm{coim}\thinspace f$ 는 전사사상이고 $\mathrm{im}\thinspace f\to Y$ 는 단사사상이다. 둘째 조건에서 단사사상 $\mathrm{im}\thinspace f\to Y$ 가 어떤 사상의 핵이므로 $f$ 가 그 핵을 거쳐 $\mathrm{im}\thinspace f$ 로 올라가고, 셋째 조건에서 전사사상 $X\to\mathrm{coim}\thinspace f$ 가 어떤 사상의 여핵이므로 그 올라간 사상이 $\mathrm{coim}\thinspace f$ 를 지난다. 양쪽에서 얻은 두 사상이 서로 역이다.
 
 ## 쌍대성
 
 $\mathcal A$ 가 아벨 범주이면 반대 범주 $\mathcal A^{\mathrm{op}}$ 도 아벨 범주이고, 핵과 여핵, 상과 여상, 단사사상과 전사사상이 서로 바뀐다.
 
-가법 범주의 세 조건이 반대 범주에서 그대로 성립하고, 아벨 범주의 뒤 두 조건이 서로의 쌍대다. ∎
+가법 범주의 세 조건이 반대 범주에서 그대로 성립하고, 아벨 범주의 뒤 두 조건이 서로의 쌍대다.
 
 그래서 아벨 범주에서 증명한 명제의 쌍대는 따로 증명하지 않아도 성립한다.
 
 ## Freyd–Mitchell 매장정리
 
-Freyd–Mitchell 매장정리(Freyd–Mitchell embedding theorem). 작은 아벨 범주 $\mathcal A$ 에 대해 환 $R$ 과 충실충만한(fully faithful) 완전 함자(exact functor) $\mathcal A\to R\text{-}\mathbf{Mod}$ 가 존재한다.
+Freyd–Mitchell 매장정리(Freyd–Mitchell embedding theorem)에 따르면, 작은 아벨 범주 $\mathcal A$ 에 대해 환 $R$ 과 충실충만한(fully faithful) 완전 함자(exact functor) $\mathcal A\to\mathrm{Mod}(R)$ 가 존재한다. 여기서 $\mathrm{Mod}(R)$ 은 $R$ 가군의 범주다.
 
-이 함자가 핵, 여핵, 완전열을 보존하고 반사하므로, 유한 개의 대상과 사상만 쓰는 가환도 명제는 가군 범주에서 원소를 써서 증명하면 된다. 뱀 보조정리(snake lemma)와 다섯 보조정리(five lemma)를 아벨 범주에서 쓰는 근거가 이 정리다.
+이 함자가 핵, 여핵, 완전열을 보존하고 반사하므로, 유한 개의 대상과 사상만 쓰는 가환도 명제는 가군 범주에서 원소를 써서 증명하면 된다. 이 정리가 뱀 보조정리(snake lemma)와 다섯 보조정리(five lemma)를 아벨 범주에서 쓰는 근거다.
 
 ## 예
 

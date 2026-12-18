@@ -6,7 +6,7 @@
 
 # 직관
 
-두 집합 $A$ 와 $B$ 의 정보를 모두 담되 그 이상은 덧붙이지 않는 대상이 곱집합 $A \times B$ 다. 이 조건을 검증하는 것이 보편성질이다. $A$ 로도 가고 $B$ 로도 가는 사상을 가진 대상 $c$ 는 반드시 $A \times B$ 를 한 번 경유해야 하고 그 경유 방법은 하나뿐이다. $A=\lbrace 0,1\rbrace$, $B=\lbrace a,b\rbrace$, $c=\lbrace\ast\rbrace$ 이고 $f(\ast)=1$, $g(\ast)=b$ 이면, 경유하는 함수는 $\ast\mapsto(1,b)$ 하나뿐이다.
+두 집합 $A$ 와 $B$ 의 정보를 모두 담되 그 이상은 덧붙이지 않는 대상이 곱집합 $A \times B$ 다. 보편성질은 이 조건을 검증한다. $A$ 로도 가고 $B$ 로도 가는 사상을 가진 대상 $c$ 는 반드시 $A \times B$ 를 한 번 경유해야 하고 그 경유 방법은 하나뿐이다. $A=\lbrace 0,1\rbrace$, $B=\lbrace a,b\rbrace$, $c=\lbrace\ast\rbrace$ 이고 $f(\ast)=1$, $g(\ast)=b$ 이면, 경유하는 함수는 $\ast\mapsto(1,b)$ 하나뿐이다.
 
 ```mermaid
 graph TD
@@ -19,15 +19,15 @@ graph TD
 
 $A \times B \times \mathbb{Z}$ 는 $A$ 와 $B$ 로 가는 사상을 갖지만 보편적이지 않다. $c$ 에서 오는 사상을 만들려면 $\mathbb{Z}$ 성분을 임의로 정해야 해서 유일성이 깨진다. $A$ 혼자서는 $B$ 로 갈 방법이 없어 후보가 아니다.
 
-쌍대극한은 화살표를 뒤집은 것이다. 곱이 정보를 나란히 담는다면 합(coproduct)은 두 대상을 겹치지 않게 붙인다. 동등자(equalizer)가 식이 성립하는 부분을 잘라 내는 반면 쌍대동등자(coequalizer)는 식이 성립하도록 원소를 동일시해 몫을 만든다. 부분구조를 만드는 구성은 대개 극한 쪽에, 몫을 만드는 구성은 쌍대극한 쪽에 있다.
+쌍대극한은 화살표를 뒤집은 것이다. 곱이 정보를 나란히 담는다면 합(coproduct)은 두 대상을 겹치지 않게 합친다. 동등자(equalizer)가 식이 성립하는 부분을 잘라 내는 반면 쌍대동등자(coequalizer)는 식이 성립하도록 원소를 동일시해 몫을 만든다. 부분구조를 만드는 구성은 대개 극한 쪽에, 몫을 만드는 구성은 쌍대극한 쪽에 있다.
 
 # 정의
 
 ## 도형과 원뿔
 
-작은 범주 $J$ 를 도형의 모양이라 하고, [함자](functors.md) $D : J \to C$ 를 $C$ 안의 $J$ 모양 **도형(diagram)** 이라 한다. 대상 $c \in C$ 에 대해 모든 대상을 $c$ 로, 모든 사상을 $\mathrm{id}\_c$ 로 보내는 상수 함자(constant functor)를 $\Delta c : J \to C$ 로 쓴다.
+작은 범주 $J$ 를 도형의 모양이라 하고, [함자](functors.md) $D : J \to C$ 를 $C$ 안의 $J$ 모양 **도형(diagram)** 이라 한다. 대상 $c \in C$ 에 대해 모든 대상을 $c$ 로, 모든 사상을 $\mathrm{id}_c$ 로 보내는 상수 함자(constant functor)를 $\Delta c : J \to C$ 로 쓴다.
 
-$D$ 위의 **원뿔(cone)** 은 [자연변환](natural-transformations.md) $\lambda : \Delta c \Rightarrow D$ 다. 성분으로 풀면 $J$ 의 각 대상 $j$ 마다 사상 $\lambda_j : c \to D(j)$ 가 있고 $J$ 의 각 사상 $u : j \to j'$ 마다 다음이 성립한다.
+$D$ 위의 **원뿔(cone)** 은 [자연변환](natural-transformations.md) $\lambda : \Delta c \Rightarrow D$ 다. 성분으로 풀면 $J$ 의 각 대상 $j$ 마다 사상 $\lambda_j : c \to D(j)$ 가 있고 $J$ 의 각 사상 $u : j \to j'$ 마다 다음 등식이 성립한다.
 
 $$
 D(u)\circ\lambda_j=\lambda_{j'}
@@ -37,13 +37,13 @@ $\Delta c$ 가 $u$ 를 항등사상으로 보내므로 자연성 사각형의 �
 
 ## 극한
 
-$D$ 의 **극한** 은 다음 보편성질을 만족하는 원뿔 $\lambda : \Delta(\lim D) \Rightarrow D$ 다. 임의의 원뿔 $\mu : \Delta c \Rightarrow D$ 에 대해 사상 $h : c \to \lim D$ 가 유일하게 존재해 모든 $j$ 에서 다음이 성립한다.
+$D$ 의 **극한** 은 다음 보편성질을 만족하는 원뿔 $\lambda : \Delta(\lim D) \Rightarrow D$ 다. 임의의 원뿔 $\mu : \Delta c \Rightarrow D$ 에 대해 사상 $h : c \to \lim D$ 가 유일하게 존재해 모든 $j$ 에서 다음 등식이 성립한다.
 
 $$
 \lambda_j\circ h=\mu_j
 $$
 
-원뿔들을 대상으로 하고 이 등식을 만족하는 $h$ 를 사상으로 하는 범주에서 극한은 종단대상이다. **쌍대극한** 은 반대 범주 $C^{\mathrm{op}}$ 에서의 극한이며, 성분으로 쓰면 여원뿔(cocone) $D(j) \to \mathrm{colim} D$ 들 가운데 시작대상이다. 직관 절의 예에서 극한은 $A\times B$ 와 두 사영이고, $h$ 는 $\ast\mapsto(1,b)$ 다.
+원뿔들을 대상으로 하고 이 등식을 만족하는 $h$ 를 사상으로 하는 범주에서 극한은 종단대상이다. **쌍대극한** 은 반대 범주 $C^{\mathrm{op}}$ 의 극한이며, 성분으로 쓰면 여원뿔(cocone) $D(j) \to \mathrm{colim} D$ 들 가운데 시작대상이다. 직관 절의 예에서 극한은 $A\times B$ 와 두 사영이고, $h$ 는 $\ast\mapsto(1,b)$ 다.
 
 ## 이름이 붙은 사례
 
@@ -52,14 +52,16 @@ $$
 | 대상 둘, 사상 없음 | 곱 $A \times B$ | 합 $A + B$ |
 | 대상 없음 | 종단대상 $1$ | 시작대상 $0$ |
 | $f, g : a \rightrightarrows b$ | 동등자 $\mathrm{eq}(f,g)$ | 쌍대동등자 $\mathrm{coeq}(f,g)$ |
-| $a \to c \leftarrow b$ 와 $a \leftarrow c \to b$ | 당김(pullback) $A \times_C B$ | 밀어냄(pushout) $A +\_C B$ |
+| $a \to c \leftarrow b$ 와 $a \leftarrow c \to b$ | 당김(pullback) $A \times_C B$ | 밀어냄(pushout) $A +_C B$ |
 | 사슬 $a_0 \to a_1 \to \cdots$ | 역극한(inverse limit) | 직접극한(direct limit) |
 
-집합의 범주에서 당김은 다음과 같다. $A=\lbrace 1,2\rbrace$, $B=\lbrace 3,4\rbrace$, $C=\lbrace 0,1\rbrace$ 이고 $f$, $g$ 가 홀짝을 주는 함수이면 $A\times_C B=\lbrace(1,3),(2,4)\rbrace$ 다.
+집합의 범주에서 당김은 다음 집합이다.
 
 $$
 A\times_C B=\lbrace(a,b)\in A\times B\mid f(a)=g(b)\rbrace
 $$
+
+$A=\lbrace 1,2\rbrace$, $B=\lbrace 3,4\rbrace$, $C=\lbrace 0,1\rbrace$ 이고 $f$, $g$ 가 홀짝을 주는 함수이면 $A\times_C B=\lbrace(1,3),(2,4)\rbrace$ 다.
 
 ```mermaid
 graph TD
@@ -77,33 +79,33 @@ graph TD
 
 ## 곱과 동등자를 쓴 구성
 
-$C$ 에 모든 작은 곱과 모든 동등자가 있으면 임의의 작은 도형의 극한이 존재한다.
+$C$ 에 모든 작은 곱과 모든 동등자가 있으면 임의의 작은 도형의 극한이 존재하고, 그 극한은 다음 동등자다.
 
 $$
-\lim D=\mathrm{eq}\Big(\prod_{j}D(j)\thinspace\rightrightarrows\thinspace\prod_{u:j\to j'}D(j')\Big)
+\lim D=\mathrm{eq}\Big(\prod D(j)\thinspace\rightrightarrows\thinspace\prod D(j')\Big)
 $$
 
-두 사상은 $u : j \to j'$ 성분에서 각각 $D(u) \circ \pi_j$ 와 $\pi_{j'}$ 다. 두 사상이 일치하는 부분이 원뿔 조건을 만족하는 성분들의 모음이다. 유한 극한만 필요하면 유한 곱과 동등자로 충분하고, 당김과 종단대상만 있어도 같은 결론이 나온다.
+첫째 곱은 $J$ 의 모든 대상 $j$ 에 걸치고, 둘째 곱은 $J$ 의 모든 사상 $u:j\to j'$ 에 걸친다. 두 사상은 $u : j \to j'$ 성분에서 각각 $D(u) \circ \pi_j$ 와 $\pi_{j'}$ 다. 두 사상이 일치하는 부분이 원뿔 조건을 만족하는 성분들의 모음이다. 유한 극한만 필요하면 유한 곱과 동등자로 충분하고, 당김과 종단대상만 있어도 같은 결론이 나온다.
 
 ## Hom 함자의 극한 보존
 
 극한의 정의를 $\mathrm{Hom}$ 으로 읽으면 다음 자연동형이 된다.
 
 $$
-\mathrm{Hom}\_C(c,\lim D)\cong\lim_j\mathrm{Hom}\_C(c,D(j))
+\mathop{\mathrm{Hom}}\nolimits_C(c,\lim D)\cong\lim_j\mathop{\mathrm{Hom}}\nolimits_C(c,D(j))
 $$
 
-왼쪽은 $c$ 에서 극한으로 가는 사상, 오른쪽은 $c$ 위의 원뿔들의 집합이고, 보편성질이 이 둘의 일대일 대응이다. 집합의 극한은 구체적으로 계산되므로 이 식이 추상적 극한을 집합 수준의 계산으로 내린다. 반변 쪽에서는 화살표가 뒤집혀 쌍대극한을 극한으로 바꾼다.
+왼쪽은 $c$ 에서 극한으로 가는 사상, 오른쪽은 $c$ 위의 원뿔들의 집합이고, 보편성질이 이 둘의 일대일 대응이다. 집합의 극한은 구체적으로 계산되므로 이 식이 추상적 극한을 집합 수준의 계산으로 내린다. 반변 쪽에서는 화살표가 뒤집혀, 다음 동형이 쌍대극한을 극한으로 바꾼다.
 
 $$
-\mathrm{Hom}\_C(\mathrm{colim}D,c)\cong\lim_j\mathrm{Hom}\_C(D(j),c)
+\mathop{\mathrm{Hom}}\nolimits_C(\mathrm{colim}\thinspace D,c)\cong\lim_j\mathop{\mathrm{Hom}}\nolimits_C(D(j),c)
 $$
 
 ## 극한과 쌍대극한의 비대칭
 
 극한은 성분마다 독립적으로 계산된다. 집합의 곱에서 원소를 고르는 일이 좌표마다 따로 일어나는 것과 같다. 쌍대극한은 그렇지 않다.
 
-군의 합은 원소쌍이 아니라 자유곱이고 위상공간의 밀어냄은 붙임 공간이다. 극한 쪽이 계산하기 쉬운 이유가 이 차이다.
+군의 합은 원소쌍이 아니라 자유곱이고 위상공간의 밀어냄은 붙임 공간이다. 그래서 극한 쪽이 계산하기 쉽다.
 
 # 활용
 
