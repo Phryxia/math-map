@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 57 / 296. 다음 문서는 58번 error-correcting-codes.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 67 / 296. 다음 문서는 68번 cartan-subalgebras.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -65,6 +65,16 @@
 | field-extensions | 긴 인라인 식, 분해체 곱의 범위, 정리 표기, 밑줄 이스케이프 |
 | finite-fields | 밑줄 이스케이프 전부, qquad, 증명 개요, 따름정리, 합의 범위, 긴 인라인 식 둘 |
 | abelian-varieties | 긴 인라인 식, 표시식 뒤 조사 다섯, 정리 표기, 끝 표시, 밑줄 이스케이프 |
+| error-correcting-codes | 자리, 붙, 밑줄 이스케이프, 표시식 gathered, 합 범위를 문장으로, 표시식 도입 |
+| groebner-fans | 밑줄 이스케이프, in 첨자 표기, 정리 표기, 증명 시작 문장, 각주 간격 |
+| hamming-codes | 자리, 붙, 밑줄 이스케이프 |
+| haagerup-property | 밑줄 이스케이프, 합 범위를 문장으로, 정리 표기, SL 표기, 와의, 각주 간격 |
+| inscribed-angle-theorem | 표시식 도입, 증명 시작 문장, 에서의 |
+| lang-steinberg-theorem | GL 표기, 대수적 폐포 첨자, 인용 위치 넷, 증명 시작 문장, 표시식 도입 |
+| functors | 붙, 항등사상과 Hom 첨자, 표시식 gathered, 에서의, B한 것은 A다 |
+| chow-theorem | 붙, 정리 표기, 동차 전개 합 범위를 문장으로 |
+| lie-algebras | 밑줄 이스케이프 여럿, tfrac, quad 와 qquad, text 표시식을 문장으로, 와의, 자리, 붙, 표시식 도입 여럿 |
+| engel-theorem | 밑줄 이스케이프 전부, 증명의 요지, 인용 위치, 인라인 분수, 제목 앞 빈 줄 |
 
 ## 남긴 문제
 

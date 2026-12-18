@@ -2,13 +2,13 @@
 
 # 개요
 
-**함자(functor)** 는 한 종류의 수학적 대상과 그 사이의 사상을 다른 종류의 대상과 사상으로 옮기는 대응이다. 원판과, 가운데에 구멍이 뚫린 원판이 서로 연속적으로 변형되지 않는다는 것을 그림만으로 보이기는 어렵다. 각 공간에 고리가 구멍을 감는 횟수들의 군인 [기본군](fundamental-group.md)을 붙이면 원판에는 자명군, 구멍 뚫린 원판에는 정수군이 붙고 두 군은 동형이 아니다. 함자는 공간 사이의 연속사상을 군 사이의 준동형으로 옮기므로 공간에 대한 질문을 군에 대한 질문으로 바꾸어 푼다.
+**함자(functor)** 는 한 종류의 수학적 대상과 그 사이의 사상을 다른 종류의 대상과 사상으로 옮기는 대응이다. 원판과, 가운데에 구멍이 뚫린 원판이 서로 연속적으로 변형되지 않는다는 것을 그림만으로 보이기는 어렵다. 각 공간에 고리가 구멍을 감는 횟수들의 군인 [기본군](fundamental-group.md)을 대응시키면 원판에는 자명군, 구멍 뚫린 원판에는 정수군이 대응하고 두 군은 동형이 아니다. 함자는 공간 사이의 연속사상을 군 사이의 준동형으로 옮기므로 공간에 대한 질문을 군에 대한 질문으로 바꾸어 푼다.
 
 # 직관
 
 [벡터 공간](vector-spaces.md) $\mathbb R^2$ 에서 자기 자신으로 가는 [선형사상](linear-maps.md) $f(a,b)=(b,a)$ 에서 벡터의 덧셈과 상수배를 잊으면, 순서쌍의 집합 위의 함수 $(a,b)\mapsto(b,a)$ 가 남는다. 벡터 공간마다 바탕집합을, 선형사상마다 같은 규칙의 함수를 대응시키는 것이다. 선형사상 둘을 합성한 뒤 잊어도, 잊은 뒤 함수로 합성해도 같은 함수가 나온다.
 
-반대 방향으로는 집합 $\lbrace p,q\rbrace$ 에 $p$, $q$ 를 기저로 하는 벡터 공간 $\mathbb R^2$ 를 붙인다. 함수 $\lbrace p,q\rbrace\to\lbrace r\rbrace$ 는 기저를 기저로 보내는 선형사상 $\mathbb R^2\to\mathbb R$, 곧 $(a,b)\mapsto a+b$ 로 옮겨진다. 두 경우 모두 대상을 옮기면 사상이 따라가고, 합성과 항등사상이 그대로 옮겨진다. 이런 대응을 [범주](category.md) 사이의 함자라 한다.
+반대 방향으로는 집합 $\lbrace p,q\rbrace$ 에 $p$, $q$ 를 기저로 하는 벡터 공간 $\mathbb R^2$ 를 대응시킨다. 함수 $\lbrace p,q\rbrace\to\lbrace r\rbrace$ 는 기저를 기저로 보내는 선형사상 $\mathbb R^2\to\mathbb R$, 곧 $(a,b)\mapsto a+b$ 로 옮겨진다. 두 경우 모두 대상을 옮기면 사상이 따라가고, 합성과 항등사상이 그대로 옮겨진다. 이런 대응을 [범주](category.md) 사이의 함자라 한다.
 
 ## 불변량
 
@@ -18,27 +18,30 @@
 
 ## 공변 함자
 
-범주 $C$ , $D$ 에 대해 **공변 함자(covariant functor)** $F : C \to D$ 는 $C$ 의 각 대상 $A$ 에 $D$ 의 대상 $F(A)$ 를, 각 사상 $f : A \to B$ 에 사상 $F(f) : F(A) \to F(B)$ 를 대응시키되 다음을 만족하는 것이다.
+범주 $C$ , $D$ 에 대해 **공변 함자(covariant functor)** $F : C \to D$ 는 $C$ 의 각 대상 $A$ 에 $D$ 의 대상 $F(A)$ 를, 각 사상 $f : A \to B$ 에 사상 $F(f) : F(A) \to F(B)$ 를 대응시키되 다음 두 등식을 만족하는 것이다.
 
 $$
-F(g\circ f)=F(g)\circ F(f),\qquad F(\mathrm{id}\_A)=\mathrm{id}\_{F(A)}
+\begin{gathered}
+F(g\circ f)=F(g)\circ F(f)\cr
+F(\mathop{\mathrm{id}}\nolimits_A)=\mathop{\mathrm{id}}\nolimits_{F(A)}
+\end{gathered}
 $$
 
 직관 절의 첫 대응은 벡터 공간의 범주에서 집합의 범주로 가는 공변 함자이고, 이것을 **망각 함자(forgetful functor)** 라 한다. 둘째 대응은 집합의 범주에서 벡터 공간의 범주로 가는 공변 함자이고, **자유 함자(free functor)** 라 한다.
 
 ## 반변 함자
 
-**반변 함자(contravariant functor)** 는 각 사상 $f : A \to B$ 에 $F(f) : F(B) \to F(A)$ 를 대응시키고 다음을 만족하는 대응이다. 항등사상 조건은 공변 함자와 같다.
+**반변 함자(contravariant functor)** 는 각 사상 $f : A \to B$ 에 $F(f) : F(B) \to F(A)$ 를 대응시키고 다음 등식을 만족하는 대응이다. 항등사상 조건은 공변 함자와 같다.
 
 $$
 F(g\circ f)=F(f)\circ F(g)
 $$
 
-반변 함자는 반대 범주에서의 공변 함자 $C^{\mathrm{op}} \to D$ 와 같다. 벡터 공간에 쌍대공간을 대응시키는 $V \mapsto V^\ast$ 와, 집합에 멱집합을 대응시키되 사상을 역상으로 보내는 대응이 그 예다. 같은 멱집합도 직접상으로 보내면 공변, 역상으로 보내면 반변이라 서로 다른 함자다.
+반변 함자는 반대 범주에서 출발하는 공변 함자 $C^{\mathrm{op}} \to D$ 와 같다. 벡터 공간에 쌍대공간을 대응시키는 $V \mapsto V^\ast$ 와, 집합에 멱집합을 대응시키되 사상을 역상으로 보내는 대응이 그 예다. 같은 멱집합도 직접상으로 보내면 공변, 역상으로 보내면 반변이라 서로 다른 함자다.
 
 ## Hom 함자
 
-대상 $c$ 를 고정한 **Hom 함자(Hom functor)** $\mathrm{Hom}\_C(c, -)$ 는 대상 $d$ 를 집합 $\mathrm{Hom}(c, d)$ 로, 사상 $f : d \to d'$ 를 뒤에 $f$ 를 합성하는 사상으로 보내는 공변 함자다. 두 번째 변수를 고정한 $\mathrm{Hom}\_C(-, d)$ 는 앞에 합성하는 반변 함자다. 집합의 범주에서 $c=\lbrace\ast\rbrace$ 이면 $\mathrm{Hom}(\lbrace\ast\rbrace, A)$ 는 $A$ 의 원소와 일대일로 대응한다. [Yoneda lemma](yoneda-lemma.md) 가 이 두 함자를 다룬다.
+대상 $c$ 를 고정한 **Hom 함자(Hom functor)** $\mathop{\mathrm{Hom}}\nolimits_C(c, -)$ 는 대상 $d$ 를 집합 $\mathrm{Hom}(c, d)$ 로, 사상 $f : d \to d'$ 를 뒤에 $f$ 를 합성하는 사상으로 보내는 공변 함자다. 두 번째 변수를 고정한 $\mathop{\mathrm{Hom}}\nolimits_C(-, d)$ 는 앞에 합성하는 반변 함자다. 집합의 범주에서 $c=\lbrace\ast\rbrace$ 이면 $\mathrm{Hom}(\lbrace\ast\rbrace, A)$ 는 $A$ 의 원소와 일대일로 대응한다. [Yoneda lemma](yoneda-lemma.md) 가 이 두 함자를 다룬다.
 
 ## 충실성과 충만성
 
@@ -58,13 +61,13 @@ $$
 
 ## 동형의 보존
 
-$f$ 의 역을 $g$ 라 하면 다음이 성립한다.
+$f$ 의 역을 $g$ 라 하면 다음 등식이 성립한다.
 
 $$
-F(g)\circ F(f)=F(g\circ f)=F(\mathrm{id}\_A)=\mathrm{id}\_{F(A)}
+F(g)\circ F(f)=F(g\circ f)=F(\mathop{\mathrm{id}}\nolimits_A)=\mathop{\mathrm{id}}\nolimits_{F(A)}
 $$
 
-반대 순서도 같으므로 $F(f)$ 는 동형이다. 역은 성립하지 않는다. 모든 것을 대상 하나와 항등사상 하나뿐인 범주로 보내는 함자에서는 비가역 사상도 항등사상이 된다. 함자가 잃는 정보의 양을 재는 것이 위의 충실성과 충만성이다.
+반대 순서도 같으므로 $F(f)$ 는 동형이다. 역은 성립하지 않는다. 모든 것을 대상 하나와 항등사상 하나뿐인 범주로 보내는 함자에서는 비가역 사상도 항등사상이 된다. 위의 충실성과 충만성은 함자가 잃는 정보의 양을 잰다.
 
 그림의 가환성은 합성이 같다는 등식이고 함자가 합성을 보존하므로 가환 그림도 보존된다. 그래서 도형(diagram)을 작은 범주에서 오는 함자로 정의할 수 있다.
 
@@ -91,7 +94,7 @@ $$
 
 ## 프로그래밍
 
-타입과 함수를 범주로 보면 제네릭 컨테이너(generic container)가 함자이고 `map` 이 사상 대응이다. 함자 법칙은 컨테이너를 그대로 두고 내용만 바꾼다는 조건이고, 이에 따라 `map(g, map(f, xs))` 를 `map(g∘f, xs)` 로 바꾸는 최적화가 안전하다.[^1]
+타입과 함수를 범주로 보면 제네릭 컨테이너(generic container)가 함자이고 `map` 이 사상 대응이다. 함자 법칙은 컨테이너를 그대로 두고 내용만 바꾼다는 조건이고, 이에 따라 `map(g, map(f, xs))` 를 `map(g∘f, xs)` 로 바꾸는 최적화가 안전하다[^1].
 
 [^1]: The Stacks Project, Definition 4.2.8 (tag 001B). 대상·사상 대응과 합성·항등 보존 조건. https://stacks.math.columbia.edu/tag/001B
 
