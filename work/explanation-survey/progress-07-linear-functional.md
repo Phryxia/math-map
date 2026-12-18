@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 189 / 272. 다음 문서는 190번 matrix-sign-function.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 199 / 272. 다음 문서는 200번 staggered-grid.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -197,6 +197,16 @@
 | sketch-and-precondition | 와의 셋, 증명의 요지, 다음이, 각주 간격 |
 | subspace-identification | 밑줄 이스케이프 다수, qquad 둘, 로의, 에서의 제목, 와의 제목, 자리, 증명의 요지, 다음과 같다, 각주 간격 |
 | sylvester-equation | 밑줄 이스케이프 다수, qquad 셋, 블록 속 합 한계, 블록 뒤 조사 셋, 증명의 요지, 다음과 같다, 각주 간격 |
+| matrix-sign-function | quad 블록을 문장으로, 밑줄 이스케이프, 다음이, 다음을, 인용 위치, 각주 간격 |
+| matrix-square-root | qquad 둘, 밑줄 이스케이프, 다음이 셋, 다음을, 와의 제목, 인용 위치 넷, 각주 간격 |
+| schur-parlett-method | 밑줄 이스케이프 다수, 블록 속 합 한계 둘, 인라인 합 둘, 다음과 같, 다음이 둘, 인용 위치 넷 |
+| spectral-divide-and-conquer | 자리, 다음이다, 각주 간격 |
+| stein-equation | 블록 뒤 조사 셋, qquad, 밑줄 이스케이프, 블록 속 합 한계, 인라인 합 둘, 증명의 요지 둘, 자리, 되었다 |
+| balanced-truncation | qquad 다수, aligned, tfrac, 밑줄 이스케이프, 닿는다, 와의, 자리 둘, 붙인, 블록 속 합 한계 둘, 인라인 합 넷, 증명의 요지 셋, 다음을, 각주 간격 |
+| takagi-factorization | tfrac 셋, 블록 뒤 조사, 밑줄 이스케이프 다수, 블록 속 합 한계, 인라인 합 둘, 증명의 요지, 다음이 둘 |
+| exterior-algebra | 한 줄 블록 다수, qquad, 밑줄 이스케이프, }_ 아래첨자, 인라인 합, 붙이면, 붙은 제목, 다음이 셋 |
+| grassmannian | 한 줄 블록 둘, qquad, 밑줄 이스케이프 다수, }_ 아래첨자, 자리 셋, 정리 라벨, 다음과 같다 |
+| chorin-projection-method | qquad 다수, quad, text, 자리 둘, 붙이고, 정리 라벨 둘, 인용 위치 넷, 각주 간격, 직관 절의 모이는 곳과 빠지는 곳이 뒤바뀐 것 바로잡음 |
 
 ## 남긴 문제
 

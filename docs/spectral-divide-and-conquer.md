@@ -26,7 +26,7 @@ $q_1=(1,-1)/\sqrt2$ 에 수직인 단위벡터 $q_2=(1,1)/\sqrt2$ 를 더해 직
 
 ## 분할 한 걸음
 
-$A$ 는 $n\times n$ 행렬이고 직선 $\mathrm{Re}\thinspace\lambda=c$ 위에 고윳값이 없다. 스펙트럼 분할의 한 걸음은 다음이다.
+$A$ 는 $n\times n$ 행렬이고 직선 $\mathrm{Re}\thinspace\lambda=c$ 위에 고윳값이 없다. 스펙트럼 분할의 한 걸음은 다음 세 단계로 이뤄진다.
 
 1. $S=\mathrm{sign}(A-cI)$ 를 Newton 반복으로 구하고 $P=(I-S)/2$ 를 만든다.
 2. $P$ 의 열공간의 정규직교 기저 $Q_1$ 을 열 피벗 QR 분해로 구하고, 직교 여공간의 기저 $Q_2$ 를 더해 $Q=(Q_1\ Q_2)$ 를 만든다.
@@ -58,7 +58,7 @@ $P$ 의 열공간은 $A$ 의 불변 부분공간이다. $S$ 는 $A$ 와 교환�
 
 ## 조건과 실패
 
-직선 가까이에 고윳값이 있으면 Newton 반복이 느려지고 $P$ 의 계수를 판정하기 어렵다. 부호 함수의 조건수는 $A-cI$ 의 고윳값이 허수축에서 떨어진 거리와 고유벡터의 비정규성에 따라 커진다. 그래서 직선은 고윳값의 분포를 보고 고윳값이 드문 자리에 긋는다.
+직선 가까이에 고윳값이 있으면 Newton 반복이 느려지고 $P$ 의 계수를 판정하기 어렵다. 부호 함수의 조건수는 $A-cI$ 의 고윳값이 허수축에서 떨어진 거리와 고유벡터의 비정규성에 따라 커진다. 그래서 직선은 고윳값의 분포를 보고 고윳값이 드문 곳에 긋는다.
 
 ## 대칭행렬
 
@@ -71,7 +71,9 @@ $A$ 가 대칭이면 $\mathrm{sign}(A-cI)$ 는 $A-cI$ 의 극분해(polar decomp
 - 계산 복잡도. Banks, Garza-Vargas, Kulkarni, Srivastava 는 작은 무작위 섭동을 더해 고윳값을 흩은 뒤 이 방법을 써서, 행렬 곱셈과 거의 같은 시간에 행렬을 근사적으로 대각화하는 알고리즘을 얻었다[^3].
 
 [^1]: Z. Bai, J. Demmel, M. Gu, "An inverse free parallel spectral divide and conquer algorithm for nonsymmetric eigenproblems", *Numerische Mathematik* 76 (1997), 279–308.
+
 [^2]: Y. Nakatsukasa, N. J. Higham, "Stable and efficient spectral divide and conquer algorithms for the symmetric eigenvalue decomposition and the SVD", *SIAM Journal on Scientific Computing* 35 (2013), A1325–A1349.
+
 [^3]: J. Banks, J. Garza-Vargas, A. Kulkarni, N. Srivastava, "Pseudospectral shattering, the sign function, and diagonalization in nearly matrix multiplication time", *Foundations of Computational Mathematics* 23 (2023).
 
 # 연관 문서
