@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 249 / 272. 다음 문서는 250번 davis-kahan-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 259 / 272. 다음 문서는 260번 banach-alaoglu.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -257,6 +257,16 @@
 | weno-schemes | 밑줄 이스케이프 다수, 인라인 frac, qquad 둘을 gathered 로, 다음이다 둘, 표시 합의 첨자, 인라인 합 둘, 에서의 제목, 인용 위치, 경계값 첨자 렌더 오류 |
 | subfactors | mathrm 뒤 밑줄, 이때 꼴 표시식 둘, 붙인 둘, tfrac 대신 인라인 frac, 로의 둘, 인라인 합, qquad 둘을 gathered 로, 정리 문장 뒤 이고, 증명의 요지, text, 각주 간격 |
 | weyl-eigenvalue-inequality | qquad 둘을 gathered 로, 표시식 뒤 로 쓴다와 이다 다섯, 밑줄 이스케이프 다수, 증명의 요지 둘, 인라인 합, 표시 합의 첨자, 되었다 |
+| davis-kahan-theorem | 밑줄 이스케이프, 다음 등식과 부등식 셋, 표시식 뒤 이다, 증명의 요지, 와의 제목, 긴 인라인 식 둘을 표시식으로 |
+| invariant-subspace-perturbation | 대각 성분의 차 자리, 분열문, 블록 행렬 도입, 증명의 요지 셋, Stewart 세 양을 gathered 로, 에서의 제목, 밑줄 이스케이프, 각주 간격 |
+| weyl-lemma | 인라인 frac, 다음 등식 도입 둘, 증명의 요지, 인용 위치, 각주 간격 |
+| weyl-majorant-theorem | 두 행렬을 gathered 로, 표시 곱과 합의 첨자, 증명의 요지 제목, 인라인 합, 밑줄 이스케이프, 각주 간격 |
+| golden-thompson-inequality | 두 행렬을 gathered 로, 다음 식 도입, 증명의 요지 제목, 곱하는 자리, Lieb 정리 표지, 인라인 합, 밑줄 이스케이프, 각주 간격 |
+| weyl-titchmarsh-m-function | 문제를 gathered 로, 초기 조건 넷을 gathered 로, 에서의, 증명 끝 표시, Herglotz 표현 문장, 전개식 쌍을 gathered 로, 인용 위치 |
+| wiener-tauberian-theorem | 다음 식 도입, 두 진술 문장 정리, 밑줄 이스케이프, 와의 합성, 인라인 Fourier 합, 인용 위치, 각주 간격 |
+| wilkinson-polynomial | qquad 를 gathered 로, 표시 곱과 합의 첨자, 인라인 곱과 합, 다음이 성립, 동반행렬 도입, 자리, 긴 인라인 식, 각주 간격 |
+| colleague-matrix | 밑줄 이스케이프, qquad 와 tfrac 을 gathered 로, 다음과 같다, 인라인 frac 다수, 인라인 합 셋, 증명의 요지, 표시식 뒤 이다와 만족하는, 각주 간격 |
+| wold-decomposition | 다음과 같이, 자리, 인라인 합, qquad 를 gathered 로, 증명의 요지, 이어 붙이면, 로의 사영, 표시 합의 첨자, 각주 간격 |
 
 ## 남긴 문제
 
