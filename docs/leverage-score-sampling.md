@@ -23,12 +23,12 @@ $$
 $A$ 가 계수 $d$ 인 $n\times d$ 행렬이고 $U$ 가 $A$ 의 열공간의 정규직교 기저를 열로 둔 $n\times d$ 행렬이면, 행 $i$ 의 **레버리지 점수(leverage score)** 는 다음 값이다.
 
 $$
-\ell_i=\Vert e_i^{\mathsf T}U\Vert^2=\bigl(A(A^{\mathsf T}A)^{-1}A^{\mathsf T}\bigr)\_{ii}
+\ell_i=\Vert e_i^{\mathsf T}U\Vert^2=e_i^{\mathsf T}A(A^{\mathsf T}A)^{-1}A^{\mathsf T}e_i
 $$
 
 $U^{\mathsf T}U=I$ 이므로 $\ell_1+\cdots+\ell_n=d$ 이고 각 $\ell_i$ 는 $0$ 과 $1$ 사이다. 직관 절에서 $U$ 의 열은 $(1,0,0,0)$ 과 $(0,1,1,1)/\sqrt3$ 이고, 행마다 제곱합이 $1$, $1/3$, $1/3$, $1/3$ 이다.
 
-레버리지 점수의 최댓값에 $n/d$ 를 곱한 값 $\mu=\frac nd\max_i\ell_i$ 를 $A$ 의 **결맞음(coherence)** 이라 한다. $1\le\mu\le n/d$ 이고, 직관 절에서 $\mu=2$ 로 가장 큰 값이다.
+레버리지 점수의 최댓값에 $n/d$ 를 곱한 값 $\mu=(n/d)\max_i\ell_i$ 를 $A$ 의 **결맞음(coherence)** 이라 한다. $1\le\mu\le n/d$ 이고, 직관 절에서 $\mu=2$ 로 가장 큰 값이다.
 
 ## 레버리지 점수 표본추출
 
@@ -42,13 +42,13 @@ $p_i=\ell_i/d$ 로 두고, 행 번호 $i_1,\dots,i_m$ 을 확률 $p_i$ 로 독�
 
 $m\ge Cd\log(d/\delta)/\varepsilon^2$ 이면 레버리지 점수 표본추출 행렬 $S$ 는 확률 $1-\delta$ 이상으로 $A$ 의 열공간의 $\varepsilon$ [부분공간 매장](subspace-embeddings.md)이다. $C$ 는 절대상수다[^1].
 
-증명의 요지. 다음 합의 고윳값이 모두 $1\pm\varepsilon$ 안에 있음을 보이면 된다.
+증명은 다음 합의 고윳값이 모두 $1\pm\varepsilon$ 안에 있음을 보이는 데서 시작한다.
 
 $$
-U^{\mathsf T}S^{\mathsf T}SU=\frac1m\sum_{t=1}^m\frac{U^{\mathsf T}e_{i_t}e_{i_t}^{\mathsf T}U}{p_{i_t}}
+U^{\mathsf T}S^{\mathsf T}SU=\frac1m\sum\frac{U^{\mathsf T}e_{i_t}e_{i_t}^{\mathsf T}U}{p_{i_t}}
 $$
 
-각 항은 양의 준정부호이고 기댓값이 $I/m$ 이다. 항의 가장 큰 고윳값은 $\ell_{i_t}/(mp_{i_t})=d/m$ 이다. [행렬 Chernoff 부등식](matrix-chernoff-inequality.md)을 $\mu\_{\min}=\mu\_{\max}=1$, 항의 상한 $d/m$ 으로 쓰면 고윳값이 $1\pm\varepsilon$ 밖으로 나갈 확률이 $2d\thinspace e^{-c\varepsilon^2m/d}$ 이하다.
+합은 $t=1,\dots,m$ 에 걸친다. 각 항은 양의 준정부호이고 기댓값이 $I/m$ 이다. 항의 가장 큰 고윳값은 $\ell_{i_t}/(mp_{i_t})=d/m$ 이다. [행렬 Chernoff 부등식](matrix-chernoff-inequality.md)을 $\mu_{\min}=\mu_{\max}=1$, 항의 상한 $d/m$ 으로 쓰면 고윳값이 $1\pm\varepsilon$ 밖으로 나갈 확률이 $2d\thinspace e^{-c\varepsilon^2m/d}$ 이하다.
 
 레버리지 대신 똑같은 확률 $p_i=1/n$ 을 쓰면 항의 상한이 $n\ell_i/m$ 의 최댓값, 곧 $\mu d/m$ 이 된다. 같은 증명에서 $m$ 에 결맞음 $\mu$ 가 곱해지고, 직관 절처럼 $\mu$ 가 $n/d$ 에 가까우면 행을 거의 다 뽑아야 한다.
 
@@ -70,7 +70,9 @@ $AR^{-1}$ 의 특이값이 $1$ 근처에 있고 $G$ 가 [Johnson–Lindenstrauss
 - 회귀 진단. 선형회귀에서 레버리지가 큰 관측은 적합값을 혼자 끌어당기는 영향점의 후보다. 표본추출은 같은 수를 반대로 써서, 혼자 해를 정하는 행을 반드시 남긴다.
 
 [^1]: P. Drineas, M. W. Mahoney and S. Muthukrishnan, "Sampling algorithms for l2 regression and applications", *Proceedings of the Seventeenth Annual ACM-SIAM Symposium on Discrete Algorithms* (2006), 1127–1136.
+
 [^2]: P. Drineas, M. Magdon-Ismail, M. W. Mahoney and D. P. Woodruff, "Fast approximation of matrix coherence and statistical leverage", *Journal of Machine Learning Research* 13 (2012), 3475–3506.
+
 [^3]: M. W. Mahoney and P. Drineas, "CUR matrix decompositions for improved data analysis", *Proceedings of the National Academy of Sciences* 106 (2009), 697–702.
 
 # 연관 문서

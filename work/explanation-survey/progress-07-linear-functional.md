@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 179 / 272. 다음 문서는 180번 navier-stokes-equations.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 189 / 272. 다음 문서는 190번 matrix-sign-function.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -187,6 +187,16 @@
 | semicoarsening | 밑줄 이스케이프, 와의 제목, 와의, 인용 위치 |
 | smoothed-aggregation | qquad, 블록 소개 셋, 자리, 붙다 둘, 닿다, 인용 위치 |
 | stokes-equations | 밑줄 이스케이프 다수, text 와 qquad, 긴 인라인 적분, 정리 표지, 증명의 요지, 인라인 분수, 블록 소개 다섯, 인용 위치 |
+| navier-stokes-equations | 밑줄 이스케이프 다수, text 와 qquad, 인라인 합 셋, 인라인 분수, 에서의, 정리 표지 둘, 증명의 요지, 블록 소개 넷, 인용 위치 |
+| monotone-operators | 밑줄 이스케이프, qquad, 자리 셋, 로의, 닿다, 정리 표지 넷, 증명의 요지, 괄호 앞 밑줄, 각주 간격 |
+| browder-minty | 밑줄 이스케이프, aligned 와 text, tfrac 셋, 정리 표지 둘, 증명의 요지 둘, 각주 간격 |
+| subspace-embeddings | argmin 밑줄, 인라인 분수, 붙다 둘, 자리, 증명의 요지 둘, 블록 소개 셋, 각주 간격 |
+| leverage-score-sampling | 괄호 뒤 밑줄, 인라인 분수, 블록 속 합 한계, 증명의 요지, 각주 간격 |
+| cur-decomposition | 밑줄 이스케이프, 괄호 뒤 밑줄, 로의 둘, 다음이 셋, 증명의 요지 둘, 각주 간격 |
+| hierarchical-matrices | 다음과 같다, 다음을, 블록 속 합 한계, 증명의 요지, 각주 간격 |
+| sketch-and-precondition | 와의 셋, 증명의 요지, 다음이, 각주 간격 |
+| subspace-identification | 밑줄 이스케이프 다수, qquad 둘, 로의, 에서의 제목, 와의 제목, 자리, 증명의 요지, 다음과 같다, 각주 간격 |
+| sylvester-equation | 밑줄 이스케이프 다수, qquad 셋, 블록 속 합 한계, 블록 뒤 조사 셋, 증명의 요지, 다음과 같다, 각주 간격 |
 
 ## 남긴 문제
 

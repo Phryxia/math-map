@@ -6,7 +6,7 @@
 
 # 직관
 
-점 $0,1,\dots,n-1$ 사이의 상호작용을 $K_{ij}=1/(1+\vert i-j\vert)$ 로 둔다. 점 $0,1,2,3$ 과 점 $8,9,10,11$ 사이의 블록은 다음과 같다.
+점 $0,1,\dots,n-1$ 사이의 상호작용을 $K_{ij}=1/(1+\vert i-j\vert)$ 로 둔다. 점 $0,1,2,3$ 과 점 $8,9,10,11$ 사이의 블록은 다음 행렬이다.
 
 $$
 \begin{pmatrix}1/9&1/10&1/11&1/12\cr 1/8&1/9&1/10&1/11\cr 1/7&1/8&1/9&1/10\cr 1/6&1/7&1/8&1/9\end{pmatrix}
@@ -26,7 +26,7 @@ $$
 
 ## 허용 조건
 
-$\eta\gt 0$ 에 대해 블록 $\tau\times\sigma$ 가 다음을 만족하면 **허용(admissible)** 이라 한다.
+$\eta\gt 0$ 에 대해 블록 $\tau\times\sigma$ 가 다음 부등식을 만족하면 **허용(admissible)** 이라 한다.
 
 $$
 \min\bigl(\mathrm{diam}(\tau),\mathrm{diam}(\sigma)\bigr)\le\eta\thinspace\mathrm{dist}(\tau,\sigma)
@@ -52,17 +52,17 @@ $U_{\tau\sigma}$ 는 $\vert\tau\vert\times k$ 행렬, $V_{\tau\sigma}$ 는 $\ver
 
 한 마디 $\tau$ 가 행 쪽으로 들어가는 잎의 개수가 $C$ 이하이고 나무의 깊이가 $O(\log n)$ 이면, 계수 $k$ 의 계층 행렬의 저장량과 행렬-벡터 곱의 곱셈 수는 $O(Ckn\log n)$ 이다[^1].
 
-증명의 요지. 나무의 한 층에서 마디들은 $\lbrace 0,\dots,n-1\rbrace$ 를 겹치지 않게 나누므로 크기의 합이 $n$ 이다. 잎 $\tau\times\sigma$ 하나는 $k(\vert\tau\vert+\vert\sigma\vert)$ 개의 수를 저장하고, 한 마디가 드는 잎이 $C$ 개 이하이므로 한 층의 저장량은 $2Ckn$ 이하다. 층이 $O(\log n)$ 개다. 곱 $Mx$ 는 잎마다 $U(V^{\mathsf T}x\vert_\sigma)$ 를 계산하므로 곱셈 수가 저장량과 같다.
+증명은 나무의 한 층에서 마디들이 $\lbrace 0,\dots,n-1\rbrace$ 를 겹치지 않게 나눈다는 데서 시작한다. 그래서 한 층의 마디 크기의 합이 $n$ 이다. 잎 $\tau\times\sigma$ 하나는 $k(\vert\tau\vert+\vert\sigma\vert)$ 개의 수를 저장하고, 한 마디가 드는 잎이 $C$ 개 이하이므로 한 층의 저장량은 $2Ckn$ 이하다. 층이 $O(\log n)$ 개다. 곱 $Mx$ 는 잎마다 $U(V^{\mathsf T}x\vert_\sigma)$ 를 계산하므로 곱셈 수가 저장량과 같다.
 
 ## 허용 블록의 근사 오차
 
-$K(x,y)=1/(1+\vert x-y\vert)$ 이고 $\tau$ 의 점이 모두 $\sigma$ 의 점보다 왼쪽에 있다고 하자. $c$ 를 $\tau$ 의 가운데 점으로 두고 [Taylor 정리](taylor-theorem.md)의 전개를 $x$ 에 대해 하면 다음이 나온다.
+$K(x,y)=1/(1+\vert x-y\vert)$ 이고 $\tau$ 의 점이 모두 $\sigma$ 의 점보다 왼쪽에 있다고 하자. $c$ 를 $\tau$ 의 가운데 점으로 두고 [Taylor 정리](taylor-theorem.md)의 전개를 $x$ 에 대해 하면 다음 급수가 나온다.
 
 $$
-\frac1{1+y-x}=\sum_{l=0}^{\infty}\frac{(x-c)^l}{(1+y-c)^{l+1}}
+\frac1{1+y-x}=\sum\frac{(x-c)^l}{(1+y-c)^{l+1}}
 $$
 
-각 항이 $x$ 의 함수와 $y$ 의 함수의 곱이므로, 처음 $k$ 항을 남긴 블록은 계수가 $k$ 이하다. $d=\mathrm{diam}(\tau)$, $D=\mathrm{dist}(\tau,\sigma)$ 라 하면 $\vert x-c\vert\le d/2$, $1+y-c\ge D+d/2$ 이다. 허용 조건 $d\le\eta D$ 에서 항의 공비가 다음 값 이하다.
+합은 $l=0,1,2,\dots$ 에 걸친다. 각 항이 $x$ 의 함수와 $y$ 의 함수의 곱이므로, 처음 $k$ 항을 남긴 블록은 계수가 $k$ 이하다. $d=\mathrm{diam}(\tau)$, $D=\mathrm{dist}(\tau,\sigma)$ 라 하면 $\vert x-c\vert\le d/2$, $1+y-c\ge D+d/2$ 이다. 허용 조건 $d\le\eta D$ 에서 항의 공비가 다음 값 이하다.
 
 $$
 q=\frac{d/2}{D+d/2}\le\frac{\eta}{2+\eta}
@@ -86,7 +86,9 @@ $$
 - [빠른 다중극 방법](fast-multipole-method.md). 같은 Taylor 전개 대신 다중극 전개를 쓰고, 자식 마디의 기저를 부모 마디에서 다시 쓰는 중첩 기저로 비용을 $O(n)$ 으로 낮춘다. 계층 행렬에 이 중첩 기저를 더한 형식을 ℋ² 행렬(H² matrix)이라 한다.
 
 [^1]: W. Hackbusch, "A sparse matrix arithmetic based on H-matrices. Part I: Introduction to H-matrices", *Computing* 62 (1999), 89–108.
+
 [^2]: M. Bebendorf and W. Hackbusch, "Existence of H-matrix approximants to the inverse FE-matrix of elliptic operators with L∞-coefficients", *Numerische Mathematik* 95 (2003), 1–28.
+
 [^3]: M. Bebendorf, "Approximation of boundary element matrices", *Numerische Mathematik* 86 (2000), 565–589.
 
 # 연관 문서

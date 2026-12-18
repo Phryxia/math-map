@@ -21,7 +21,7 @@ LSQR 의 오차는 반복마다 $(\kappa-1)/(\kappa+1)$ 배 정도로 줄어든�
 $A$ 를 계수 $d$ 인 $n\times d$ 행렬, $n\gg d$ 라 한다. $S$ 를 $m\times n$ 무작위 행렬로 두고 다음 세 단계를 **스케치 전처리** 라 한다.
 
 1. 스케치 $SA$ 를 계산하고 [행렬 분해](matrix-factorizations.md)의 QR 분해 $SA=QR$ 을 한다. $R$ 은 $d\times d$ 상삼각 행렬이다.
-2. $\min_y\Vert AR^{-1}y-b\Vert$ 를 LSQR 로 푼다. $AR^{-1}$ 을 만들지 않고, 반복마다 $R$ 의 삼각 풀이와 $A$ 와의 곱을 한다.
+2. $\min_y\Vert AR^{-1}y-b\Vert$ 를 LSQR 로 푼다. $AR^{-1}$ 을 만들지 않고, 반복마다 $R$ 의 삼각 풀이를 하고 $A$ 를 벡터에 곱한다.
 3. $x=R^{-1}y$ 로 되돌린다.
 
 직관 절에서 $S$ 의 세 행은 $(1,-1,1,0)$, $(0,1,1,-1)$, $(1,0,-1,1)$ 이다. $S$ 로는 [부분공간 매장](subspace-embeddings.md)의 Gauss 스케치, CountSketch, [부분표본 무작위 Hadamard 변환](subsampled-randomized-hadamard-transform.md)을 쓴다.
@@ -36,7 +36,7 @@ $$
 \Bigl\lbrack\frac1{\sqrt{1+\varepsilon}},\thinspace\frac1{\sqrt{1-\varepsilon}}\Bigr\rbrack
 $$
 
-증명의 요지. 아무 $y$ 에서 $\Vert SAR^{-1}y\Vert=\Vert Qy\Vert=\Vert y\Vert$ 이다. $AR^{-1}y$ 는 $A$ 의 열공간에 있으므로 매장 조건에서 다음이 나온다.
+증명은 아무 $y$ 에서 $\Vert SAR^{-1}y\Vert=\Vert Qy\Vert=\Vert y\Vert$ 라는 데서 시작한다. $AR^{-1}y$ 는 $A$ 의 열공간에 있으므로 매장 조건에서 다음 부등식이 나온다.
 
 $$
 (1-\varepsilon)\Vert AR^{-1}y\Vert^2\le\Vert y\Vert^2\le(1+\varepsilon)\Vert AR^{-1}y\Vert^2
@@ -48,18 +48,19 @@ $$
 
 조건수가 $\sqrt3$ 이하이면 LSQR 의 오차가 반복마다 $(\sqrt3-1)/(\sqrt3+1)\approx 0.27$ 배 이하로 줄어, 정밀도 $\delta$ 에 반복 $O(\log(1/\delta))$ 번이면 된다. 반복 한 번은 $A$ 와 $A^{\mathsf T}$ 의 곱과 $R$ 의 삼각 풀이 두 번이다. $S$ 를 부분표본 무작위 Hadamard 변환으로 두면 스케치에 $O(nd\log n)$, QR 분해에 $O(md^2)$, 반복에 $O(nd\log(1/\delta))$ 가 들어, 직접 QR 분해의 $O(nd^2)$ 보다 $d$ 가 클 때 빠르다.
 
-## 스케치하고 풀기와의 차이
+## 스케치하고 풀기와 비교
 
 부분공간 매장 문서의 스케치하고 풀기는 작은 문제 $\min_x\Vert SAx-Sb\Vert$ 의 해를 그대로 쓰므로, 잔차가 최적의 $(1+\varepsilon)$ 배 정도이고 $\varepsilon$ 을 줄이려면 $m$ 이 $1/\varepsilon^2$ 에 비례해 커진다. 스케치 전처리는 스케치로 방향만 재고 원래 문제를 반복해서 풀므로, $m$ 을 $d$ 의 상수배로 고정하고도 원하는 정밀도까지 간다.
 
 # 활용
 
 - Blendenpik. 무작위 부호와 이산 코사인 변환 같은 빠른 변환으로 행을 섞은 뒤 행을 고르게 뽑아 스케치를 만들고, 그 $R$ 로 전처리한 LSQR 로 조밀한 최소제곱 문제를 LAPACK(Linear Algebra Package) 의 직접 풀이보다 빠르게 푼다[^1].
-- LSRN. Gauss 스케치를 쓰고 $SA$ 의 특이값 분해로 전처리 행렬을 만든다. 스케치가 $A$ 와의 곱만 쓰므로 $A$ 가 희소하거나 여러 기계에 나뉘어 있어도 같은 방법으로 돈다[^2].
+- LSRN. Gauss 스케치를 쓰고 $SA$ 의 특이값 분해로 전처리 행렬을 만든다. 스케치가 $A$ 를 곱하는 연산만 쓰므로 $A$ 가 희소하거나 여러 기계에 나뉘어 있어도 같은 방법으로 돈다[^2].
 - [전처리](preconditioning.md) 일반. 전처리 행렬을 문제의 구조가 아니라 무작위 스케치에서 얻는 방법이고, 정확도는 부분공간 매장의 $\varepsilon$ 만으로 정해진다.
 - [선형회귀](linear-regression.md). 관측이 아주 많은 회귀 문제의 정확한 최소제곱 해를 정규방정식 없이 얻는다.
 
 [^1]: H. Avron, P. Maymounkov and S. Toledo, "Blendenpik: supercharging LAPACK's least-squares solver", *SIAM Journal on Scientific Computing* 32 (2010), 1217–1236.
+
 [^2]: X. Meng, M. A. Saunders and M. W. Mahoney, "LSRN: a parallel iterative solver for strongly over- or underdetermined systems", *SIAM Journal on Scientific Computing* 36 (2014), C95–C118.
 
 # 연관 문서
