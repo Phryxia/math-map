@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 117 / 296. 다음 문서는 118번 resultant.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 127 / 296. 다음 문서는 128번 semisimple-rings.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -125,6 +125,16 @@
 | complete-intersection-rings | 정의 문장, 여차원의 A 선택 조건, 밑줄 이스케이프, Gulliksen 문장, Avramov 문장 수정, André–Quillen 동치, 행렬 인수분해 문장, 인라인 합 |
 | hilbert-samuel-multiplicity | 밑줄 이스케이프 여럿, 정리 표지, 증명의 요지, Nagata 조건을 딸림 소 아이디얼로, 동치 문장, 주석 사이 빈 줄 |
 | macaulay-inverse-systems | 표시식 뒤 조사, 정리 표지, 증명의 요지, 소클 논증, 괄호 밑줄 |
+| resultant | aligned 를 gathered 로, 동치 문장 셋, 표시식 곱 범위 문장, Res 첨자를 mathop 으로, 다음과 같다, 주석 대시 |
+| root-systems | 표시식 도입과 뒤 조사, qquad, 인라인 tfrac, 표의 sl 표기를 괄호로, 지표 공식 합 범위 문장, 이중 조사, ADE 모듈러 불변량 항목 수정 |
+| affine-lie-algebras | qquad 표시식 넷을 gathered 로, 밑줄 이스케이프, 정리 표지 넷, 증명의 요지, 실근 궤도 문장 수정, 오각수 정리와 삼중곱 구분 수정, 하는 이유다 |
+| chevalley-basis | tfrac, aligned 와 qquad, 증명의 요지, β−α 계산 수정, 표시식 합 범위, 주석 위치 |
+| chevalley-groups | qquad 를 gathered 로, 인라인 합, 표시식 곱 범위 문장, GL 과 PSL 을 괄호 표기로, 증명의 요지, 주석 위치 |
+| coxeter-groups | 표시식 뒤 조사 둘, 정리 표지 셋, 동치 문장, 교환 조건 동치 수정, 되었다 |
+| harish-chandra-induction | GL 을 괄호 표기로, Ind 를 mathop 으로, 수반 등식 도입, 동치 문장, 이중 조사, 주석 위치 |
+| iwahori-hecke-algebras | cases 를 두 경우 문장으로, 인라인 이중 합, 표시식 합 범위, 자리, 이중 조사, 밑줄 이스케이프 |
+| routh-theorem | qquad 와 aligned 를 gathered 로, 다음과 같다, 동치 문장, 이중 조사 |
+| schur-multipliers | qquad, 표시식 뒤 조사, 정리 표지, 동치 문장, 이유다, Steinberg 군 문장을 안정 기본행렬군으로 수정, 이중 조사 |
 
 ## 남긴 문제
 
