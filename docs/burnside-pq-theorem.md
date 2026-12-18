@@ -18,7 +18,7 @@ $G$ 를 유한군, $\chi_1,\dots,\chi_r$ 을 기약지표, $\chi_1$ 을 자명�
 
 [복소수](complex-numbers.md) $\alpha$ 가 최고차항 계수가 $1$ 인 정수계수 다항식의 근이면 **대수적 정수(algebraic integer)** 라 한다. $\sqrt2$ 는 $x^2-2$ 의 근이고 $(1+\sqrt5)/2$ 는 $x^2-x-1$ 의 근이므로 대수적 정수다. $1/2$ 은 대수적 정수가 아니다.
 
-정리의 진술은 다음과 같다[^1].
+Burnside 가 증명한 정리는 다음 진술이다[^1].
 
 > $p,q$ 가 소수이고 $a,b\ge 0$ 일 때, 위수가 $p^aq^b$ 인 유한군은 가해군이다.
 
@@ -32,33 +32,33 @@ $G$ 를 유한군, $\chi_1,\dots,\chi_r$ 을 기약지표, $\chi_1$ 을 자명�
 
 $\chi(g)$ 는 대수적 정수다. $g$ 의 위수를 $m$ 이라 하면 $\rho(g)^m=I$ 이므로 $\rho(g)$ 의 [고윳값](eigenvalues.md)은 $1$ 의 $m$ 제곱근이고, $\chi(g)$ 는 그 합이다.
 
-$\chi$ 가 기약지표이고 $K$ 가 $g$ 의 켤레류이면 $\vert K\vert\chi(g)/\chi(1)$ 도 대수적 정수다[^2]. 류합 $\widehat K=\sum_{x\in K}x$ 는 [군환](group-rings.md)의 중심에 속하므로 Schur 보조정리(Schur's lemma)에 따라 기약표현에서 스칼라 $\omega_\chi(\widehat K)$ 로 작용한다. 대각합을 비교하면 $\omega_\chi(\widehat K)=\vert K\vert\chi(g)/\chi(1)$ 이다. 류합들의 정수 계수 일차결합은 곱셈으로 닫힌 유한생성 가군이므로 $\omega_\chi(\widehat K)$ 는 대수적 정수다.
+$\chi$ 가 기약지표이고 $K$ 가 $g$ 의 켤레류이면 $\vert K\vert\chi(g)/\chi(1)$ 도 대수적 정수다[^2]. 류합 $\widehat K$ 는 $K$ 의 원소를 모두 더한 것이고, [군환](group-rings.md)의 중심에 속하므로 Schur 보조정리(Schur's lemma)에 따라 기약표현에서 스칼라 $\omega_\chi(\widehat K)$ 로 작용한다. 대각합을 비교하면 $\omega_\chi(\widehat K)=\vert K\vert\chi(g)/\chi(1)$ 이다. 류합들의 정수 계수 일차결합은 곱셈으로 닫힌 유한생성 가군이므로 $\omega_\chi(\widehat K)$ 는 대수적 정수다.
 
 ## Burnside 의 지표값 보조정리
 
-**Burnside 의 지표값 보조정리(Burnside's lemma on character values)**. $\chi$ 가 표현 $\rho$ 의 기약지표이고 $\gcd(\vert K\vert,\chi(1))=1$ 이면 $\chi(g)=0$ 이거나 $\rho(g)$ 가 스칼라 [행렬](matrices.md)이다.
+**Burnside 의 지표값 보조정리(Burnside's lemma on character values)** 에 따르면, $\chi$ 가 표현 $\rho$ 의 기약지표이고 $\gcd(\vert K\vert,\chi(1))=1$ 이면 $\chi(g)=0$ 이거나 $\rho(g)$ 가 스칼라 [행렬](matrices.md)이다.
 
-정수 $u,v$ 로 $u\vert K\vert+v\chi(1)=1$ 을 잡으면
+정수 $u,v$ 로 $u\vert K\vert+v\chi(1)=1$ 을 잡으면 다음 수 $\alpha$ 는 대수적 정수다.
 
 $$
 \alpha=\frac{\chi(g)}{\chi(1)}=u\frac{\vert K\vert\chi(g)}{\chi(1)}+v\chi(g)
 $$
 
-는 대수적 정수다. $\alpha$ 는 $1$ 의 거듭제곱근 $\chi(1)$ 개의 평균이므로 $\vert\alpha\vert\le 1$ 이고, 등호는 고윳값이 모두 같을 때, 곧 $\rho(g)$ 가 스칼라일 때뿐이다. $\alpha$ 의 켤레들도 같은 꼴의 평균이므로 절댓값이 $1$ 이하다.
+$\alpha$ 는 $1$ 의 거듭제곱근 $\chi(1)$ 개의 평균이므로 $\vert\alpha\vert\le 1$ 이고, 등호는 고윳값이 모두 같을 때, 곧 $\rho(g)$ 가 스칼라일 때뿐이다. $\alpha$ 의 켤레들도 같은 꼴의 평균이므로 절댓값이 $1$ 이하다.
 
 켤레 전부의 곱은 유리수인 대수적 정수, 곧 정수이고 절댓값이 $1$ 보다 작으면 $0$ 이다. 따라서 $\vert\alpha\vert\lt 1$ 이면 $\alpha=0$ 이다.
 
 ## 소수 거듭제곱 크기의 켤레류
 
-**정리.** 유한군 $G$ 의 켤레류 $K\ne\lbrace 1\rbrace$ 의 크기가 소수 거듭제곱 $p^k$ ($k\ge 1$)이면 $G$ 는 단순군이 아니다.
+유한군 $G$ 의 켤레류 $K\ne\lbrace 1\rbrace$ 의 크기가 소수 거듭제곱 $p^k$ ($k\ge 1$)이면 $G$ 는 단순군이 아니다.
 
-$G$ 가 비가환 단순군이라 하고 $g\in K$ 를 잡는다. 자명하지 않은 기약표현 $\rho_i$ 의 핵은 정규부분군이므로 자명하고, $\rho_i(g)$ 가 스칼라이면 $g$ 가 중심에 속해 $g=1$ 이 된다. 따라서 $p\nmid\chi_i(1)$ 인 자명하지 않은 $\chi_i$ 에서는 지표값 보조정리로 $\chi_i(g)=0$ 이다. 열 직교관계를 $g$ 의 열과 항등원의 열에 쓰면
+$G$ 가 비가환 단순군이라 하고 $g\in K$ 를 잡는다. 자명하지 않은 기약표현 $\rho_i$ 의 핵은 정규부분군이므로 자명하고, $\rho_i(g)$ 가 스칼라이면 $g$ 가 중심에 속해 $g=1$ 이 된다. 따라서 $p\nmid\chi_i(1)$ 인 자명하지 않은 $\chi_i$ 에서는 지표값 보조정리로 $\chi_i(g)=0$ 이다. 열 직교관계를 $g$ 의 열과 항등원의 열에 쓰면 다음 등식이 나온다.
 
 $$
-0=\sum_{i=1}^r\chi_i(1)\chi_i(g)=1+\sum_{p\mid\chi_i(1)}\chi_i(1)\chi_i(g)
+0=\sum\chi_i(1)\chi_i(g)=1+\sum\chi_i(1)\chi_i(g)
 $$
 
-이다. 양변을 $p$ 로 나누면 $-1/p=\sum_{p\mid\chi_i(1)}(\chi_i(1)/p)\chi_i(g)$ 가 대수적 정수들의 합이 되는데, $-1/p$ 는 정수가 아닌 유리수이므로 모순이다. $K$ 의 크기가 $p^k$ 이면 $\gcd(\vert K\vert,\chi_i(1))=1$ 과 $p\nmid\chi_i(1)$ 이 같은 조건이라는 점을 썼다.
+첫 합은 모든 기약지표 $\chi_i$ 에 걸치고, 둘째 합은 $p\mid\chi_i(1)$ 인 $\chi_i$ 에만 걸친다. 양변을 $p$ 로 나누면 $-1/p$ 가 대수적 정수 $\chi_i(1)/p$ 와 $\chi_i(g)$ 의 곱들을 더한 값이 되는데, $-1/p$ 는 정수가 아닌 유리수이므로 모순이다. $K$ 의 크기가 $p^k$ 이면 $\gcd(\vert K\vert,\chi_i(1))=1$ 과 $p\nmid\chi_i(1)$ 이 같은 조건이라는 점을 썼다.
 
 ## 정리의 증명
 
@@ -76,7 +76,9 @@ Goldschmidt(1970)와 Matsuyama(1973)가 지표를 쓰지 않는 군론적 증명
 - 가해군 판정. 위수 $p^aq^b$ 인 군은 합성열의 인자가 전부 소수 위수 순환군이므로 Galois 군이 이 위수인 표수 $0$ 의 체 위 다항식은 거듭제곱근으로 풀린다.
 
 [^1]: W. Burnside, On groups of order pᵅqᵝ, *Proceedings of the London Mathematical Society* (2) 1 (1904), 388–392.
+
 [^2]: I. M. Isaacs, *Character Theory of Finite Groups*, Academic Press, 1976, Chapter 3 — 류합의 중심 지표, Burnside 의 지표값 보조정리(Theorem 3.8), pᵃqᵇ 정리(Theorem 3.10).
+
 [^3]: D. M. Goldschmidt, A group theoretic proof of the pᵃqᵇ theorem for odd primes, *Mathematische Zeitschrift* 113 (1970), 373–375. H. Matsuyama, Solvability of groups of order 2ᵃpᵇ, *Osaka Journal of Mathematics* 10 (1973), 375–378.
 
 # 연관 문서

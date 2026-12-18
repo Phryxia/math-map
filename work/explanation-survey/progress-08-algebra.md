@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 67 / 296. 다음 문서는 68번 cartan-subalgebras.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 77 / 296. 다음 문서는 78번 induced-representations.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -75,6 +75,16 @@
 | chow-theorem | 붙, 정리 표기, 동차 전개 합 범위를 문장으로 |
 | lie-algebras | 밑줄 이스케이프 여럿, tfrac, quad 와 qquad, text 표시식을 문장으로, 와의, 자리, 붙, 표시식 도입 여럿 |
 | engel-theorem | 밑줄 이스케이프 전부, 증명의 요지, 인용 위치, 인라인 분수, 제목 앞 빈 줄 |
+| cartan-subalgebras | 아래첨자 sl 과 ad, text 조건을 문장으로, qquad, 표시식 도입, 반단순 절 재구성, 인용 위치, 각주 빈 줄 |
+| lies-theorem | 밑줄 이스케이프, 닿, 정리 표지, 증명 절과 귀납법 문장, 부분공간 정의를 말로 |
+| group-representations | 표시식 도입, qquad, 정리 표지와 증명 끝 기호, Schur 를 문장으로, 합 범위 문장, Hom 표기, 각주 빈 줄 |
+| character-table | 밑줄 이스케이프, 자리, 내적 정의를 말로, 합 범위 없는 표시식, 차수 공식, 인용 위치 |
+| brauer-characters | 표시식 합 범위, 분해를 말로, 블록 정의 문장, 인용 위치 |
+| burnside-pq-theorem | 류합을 말로, 보조정리와 정리 표지, 열 직교 표시식, 인라인 분수, 각주 빈 줄 |
+| finite-simple-groups | 합성열 표시식, 자리, 붙, 아래첨자 PSL, 우연 동형 gathered, 표시식 앞 공백, 됐다 |
+| group-extensions | 붙, qquad 셋, 표시식 뒤 조사, 다음을과 다음이, 정리 표지, 밑줄 이스케이프, 결과의 것이 문형 |
+| group-rings | 인라인 합 여럿, 표시식 합 범위, 자리, 붙, qquad, 증명 끝 기호, 준동형인 것은 문형 |
+| heron-formula | qquad, aligned, 다음과 같다 셋, 긴 인라인 식, 자릿수를 유효숫자로 |
 
 ## 남긴 문제
 

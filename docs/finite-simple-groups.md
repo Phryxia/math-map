@@ -10,13 +10,13 @@
 
 정규부분군이 자기 자신과 자명군뿐이고 위수가 1 보다 큰 군을 단순군(simple group)이라 한다. 정규부분군이 있으면 몫군을 만들어 쪼갤 수 있으니, 단순군은 더 쪼갤 수 없는 군이다.
 
-Jordan–Hölder 정리(Jordan–Hölder theorem)에 따르면 유한군 $G$ 의 합성열
+유한군 $G$ 의 다음 사슬에서 각 몫 $G_{i+1}/G_i$ 가 단순군이면 이 사슬을 합성열이라 한다.
 
 $$
-1=G_0\triangleleft G_1\triangleleft\cdots\triangleleft G_k=G,\qquad G_{i+1}/G_i\ \text{단순}
+1=G_0\triangleleft G_1\triangleleft\cdots\triangleleft G_k=G
 $$
 
-에서 나오는 단순군 목록은 열을 어떻게 잡든 순서와 동형을 빼고 유일하다. 곧 모든 유한군에는 유일하게 정해진 소인수분해가 있고, 그 소인수 자리에 단순군이 있다.
+Jordan–Hölder 정리(Jordan–Hölder theorem)에 따르면, 합성열에서 나오는 단순군 목록은 열을 어떻게 잡든 순서와 동형을 빼고 유일하다. 곧 모든 유한군에는 유일하게 정해진 소인수분해가 있고, 단순군이 그 소인수 역할을 한다.
 
 그러면 단순군을 전부 알 수 있는가를 묻는다. 답이 유한 단순군 분류 정리다[^1].
 
@@ -28,7 +28,7 @@ $$
 
 위수 12 인 군 둘을 본다. $A_4$ 의 합성열 $1\triangleleft\mathbb Z/2\triangleleft V_4\triangleleft A_4$ 의 조각은 $\mathbb Z/2,\mathbb Z/2,\mathbb Z/3$ 이고 순환군 $\mathbb Z/12$ 의 조각도 같다. 두 군은 동형이 아니므로 조각 목록만으로는 군이 정해지지 않는다. 정수의 소인수분해와 다른 점이다.
 
-조각이 무엇인지 모르면 붙이는 문제를 시작할 수 없으므로 분류는 두 단계로 나뉜다. 어떤 단순군이 있는지가 분류 정리의 몫이고, 주어진 조각을 어떻게 붙일 수 있는지가 [군 확대](group-extensions.md) 문제이며 [코호몰로지](cohomology.md)가 다룬다.
+조각이 무엇인지 모르면 조각을 이어 군을 만드는 문제를 시작할 수 없으므로 분류는 두 단계로 나뉜다. 분류 정리는 어떤 단순군이 있는지를 정한다. 주어진 조각을 어떻게 이어 군을 만들 수 있는지는 [군 확대](group-extensions.md) 문제이고 [코호몰로지](cohomology.md)가 다룬다.
 
 # 정의
 
@@ -54,11 +54,11 @@ Jordan–Hölder 정리에 의해 유한군의 합성인자는 순서와 중복�
 
 ## 분류 정리의 네 갈래
 
-분류 정리의 목록은 다음과 같다.
+분류 정리의 목록은 다음 네 갈래다.
 
 - 순환군 $\mathbb Z/p$ 는 $p$ 가 소수일 때 유일한 가환 단순군이다.
 - 교대군 $A_n$ 은 $n\ge5$ 에서 단순하다. $n=5$ 에서 위수 60 이고 이것이 최소 비가환 단순군이다.
-- Lie 형 군(group of Lie type). [유한체](finite-fields.md) $\mathbb F_q$ 위의 [Lie 대수](lie-algebras.md)에서 만든 [Chevalley 군](chevalley-groups.md)과 그 [뒤틀린 변종](twisted-chevalley-groups.md)이다. 고전형 $A_n(q)=\mathrm{PSL}\_{n+1}(q)$, $B_n(q)$, $C_n(q)$, $D_n(q)$ 와 예외형 $G_2(q),F_4(q),E_6(q),E_7(q),E_8(q)$ 가 있고, 도표 자기동형으로 뒤튼 ${}^2A_n(q),\thinspace{}^2D_n(q),\thinspace{}^3D_4(q),\thinspace{}^2E_6(q)$ 와 Suzuki 군 ${}^2B_2(q)$ 와 Ree 군 ${}^2G_2(q),\thinspace{}^2F_4(q)$ 가 이어진다. 모두 16 개 족이다.
+- Lie 형 군(group of Lie type). [유한체](finite-fields.md) $\mathbb F_q$ 위의 [Lie 대수](lie-algebras.md)에서 만든 [Chevalley 군](chevalley-groups.md)과 그 [뒤틀린 변종](twisted-chevalley-groups.md)이다. 고전형 $A_n(q)=\mathrm{PSL}(n+1,q)$, $B_n(q)$, $C_n(q)$, $D_n(q)$ 와 예외형 $G_2(q),F_4(q),E_6(q),E_7(q),E_8(q)$ 가 있고, 도표 자기동형으로 뒤튼 ${}^2A_n(q),\thinspace{}^2D_n(q),\thinspace{}^3D_4(q),\thinspace{}^2E_6(q)$ 와 Suzuki 군 ${}^2B_2(q)$ 와 Ree 군 ${}^2G_2(q),\thinspace{}^2F_4(q)$ 가 이어진다. 모두 16 개 족이다.
 - 산재군(sporadic group) 26 개. 위 어디에도 속하지 않는 것들.
 
 Dynkin 도표 분류가 여기서 다시 나타난다. 연속군의 분류 목록이 그대로 유한군의 분류 목록 대부분을 이룬다. 복소 단순 Lie 대수의 분류와 유한 단순군 분류가 같은 조합적 구조를 공유한다는 뜻이다.
@@ -67,13 +67,13 @@ Dynkin 도표 분류가 여기서 다시 나타난다. 연속군의 분류 목�
 
 26 개 중 5 개는 1861–1873 년에 Mathieu 가 다중추이 순열군을 찾다가 발견했다. $M_{11},M_{12},M_{22},M_{23},M_{24}$ 다. 나머지 21 개는 1965 년 이후 20 년 사이에 쏟아져 나왔다.
 
-괴물군 $\mathbb M$ 의 부분군의 몫으로 얻어지는 20 개를 행복한 가족(happy family)이라 부르고, 남은 6 개
+괴물군 $\mathbb M$ 의 부분군의 몫으로 얻어지는 20 개를 행복한 가족(happy family)이라 부르고, 남은 다음 6 개를 파리아(pariah)라 부른다.
 
 $$
-J_1,\ J_3,\ J_4,\ \mathrm{Ru},\ \mathrm{O'N},\ \mathrm{Ly}
+J_1,\thinspace J_3,\thinspace J_4,\thinspace \mathrm{Ru},\thinspace \mathrm{O'N},\thinspace \mathrm{Ly}
 $$
 
-를 파리아(pariah)라 부른다. 행복한 가족은 다시 세 층으로 나뉘는데, 첫 층이 [Mathieu 군](mathieu-groups.md) 5 개([Golay 부호](golay-codes.md)에서 나온다), 둘째 층이 [Leech 격자](leech-lattice.md)의 Conway 군과 그 관련 군들, 셋째 층이 괴물 주변이다. [구 채우기](sphere-packing.md)에서 본 24 차원 Leech 격자가 여기서도 중심에 있다.
+행복한 가족은 다시 세 층으로 나뉘는데, 첫 층이 [Mathieu 군](mathieu-groups.md) 5 개([Golay 부호](golay-codes.md)에서 나온다), 둘째 층이 [Leech 격자](leech-lattice.md)의 Conway 군과 그 관련 군들, 셋째 층이 괴물 주변이다. [구 채우기](sphere-packing.md)에서 본 24 차원 Leech 격자가 여기서도 중심에 있다.
 
 ## A₅ 의 단순성과 켤레류
 
@@ -85,23 +85,25 @@ $$
 
 ## 작은 위수의 우연한 동형
 
-분류 목록에는 겹침이 있다. 같은 군이 두 갈래에 나타나는 경우다.
+분류 목록에는 겹침이 있다. 같은 군이 두 갈래에 나타나는 경우이고, 다음 동형들이 그 예다.
 
 $$
-A_5\cong\mathrm{PSL}\_2(4)\cong\mathrm{PSL}\_2(5),\qquad
-A_6\cong\mathrm{PSL}\_2(9),\qquad
-A_8\cong\mathrm{PSL}\_4(2)
+\begin{gathered}
+A_5\cong\mathrm{PSL}(2,4)\cong\mathrm{PSL}(2,5)\cr
+A_6\cong\mathrm{PSL}(2,9)\cr
+A_8\cong\mathrm{PSL}(4,2)
+\end{gathered}
 $$
 
-$\mathrm{PSL}\_2(7)\cong\mathrm{PSL}\_3(2)$ 도 있다. 위수 168 인 이 군은 [Klein 사차곡선](klein-quartic.md)의 자기동형군이자 Fano 평면의 자기동형군이다. 작은 위수에서는 서로 다른 구성이 자꾸 같은 군을 낳고, 위수가 커지면 이런 우연이 사라진다.
+$\mathrm{PSL}(2,7)\cong\mathrm{PSL}(3,2)$ 도 있다. 위수 168 인 이 군은 [Klein 사차곡선](klein-quartic.md)의 자기동형군이자 Fano 평면의 자기동형군이다. 작은 위수에서는 서로 다른 구성이 자꾸 같은 군을 낳고, 위수가 커지면 이런 우연이 사라진다.
 
 ## Feit–Thompson 정리
 
-> **정리.** 홀수 위수 유한군은 가해군이다.
+Feit–Thompson 정리에 따르면, 홀수 위수 유한군은 가해군이다.
 
-동치인 진술이 비가환 단순군의 위수가 짝수라는 것이다. 1963 년에 발표되었고 증명이 255 쪽으로 저널 한 호를 통째로 차지했다.
+동치인 진술은 비가환 단순군의 위수가 짝수라는 것이다. 1963 년에 발표됐고 증명이 255 쪽으로 저널 한 호를 통째로 차지했다.
 
-짝수 위수라는 것은 [Cauchy 정리](cauchy-theorem-groups.md)로 위수 2 인 원소 $t$ 가 있다는 뜻이고, 그러면 [중심화군](normalizer.md) $C_G(t)$ 를 들여다볼 수 있다. Brauer 가 위수 2 인 원소의 중심화군의 동형류를 고정하면 그것을 갖는 단순군이 유한개뿐임을 보였으므로, 분류가 가능한 중심화군을 나열하고 각각에서 군을 복원하는 유한한 작업으로 바뀐다. 그 유한이 매우 컸다.
+짝수 위수라는 것은 [Cauchy 정리](cauchy-theorem-groups.md)로 위수 2 인 원소 $t$ 가 있다는 뜻이고, 그러면 [중심화군](normalizer.md) $C_G(t)$ 를 들여다볼 수 있다. Brauer 가 위수 2 인 원소의 중심화군의 동형류를 고정하면 그것을 갖는 단순군이 유한개뿐임을 보였으므로, 분류가 가능한 중심화군을 나열하고 각각에서 군을 복원하는 유한한 작업으로 바뀐다. 그 작업의 양이 매우 컸다.
 
 ## 국소해석
 
@@ -123,7 +125,7 @@ $\mathrm{PSL}\_2(7)\cong\mathrm{PSL}\_3(2)$ 도 있다. 위수 168 인 이 군�
 4. **표준 부분군에서 복원**: 중심화군의 동형류가 주어지면 군을 유한개로 좁히고, 각각을 개별 논문이 처리한다.
 5. **준박형 경우**: 2004 년에 Aschbacher–Smith 가 마무리한 마지막 구멍이다.
 
-증명의 길이 자체가 문제로 남아 있다. 한 사람이 전부 검증할 수 없는 정리를 어디까지 믿을 것인가 하는 물음이 계속 제기되었고, Gorenstein–Lyons–Solomon 의 "2 세대 증명" 프로젝트가 논리를 재정비해 10 권 남짓으로 줄이는 작업을 40 년째 진행 중이다.
+증명의 길이 자체가 문제로 남아 있다. 한 사람이 전부 검증할 수 없는 정리를 어디까지 믿을 것인가 하는 물음이 계속 나왔고, Gorenstein–Lyons–Solomon 의 "2 세대 증명" 프로젝트가 논리를 재정비해 10 권 남짓으로 줄이는 작업을 40 년째 진행 중이다.
 
 ## ATLAS
 
@@ -151,7 +153,7 @@ Mathieu 군 $M_{24}$ 는 확장 이진 Golay 부호 $[24,12,8]$ 의 자기동형
 
 분류 정리는 순열군론의 여러 정리에 직접 쓰인다. 2-추이 순열군의 분류, 원시 순열군의 O'Nan–Scott 정리, 유한 단순군의 극대부분군 목록이 모두 분류에 의존한다. 계산 대수 시스템(GAP, Magma)의 군 알고리즘도 이 목록을 데이터로 갖고 있다.
 
-"분류 정리를 쓰면" 이라는 단서가 붙은 정리가 많은 이유다. 15000 쪽을 인용하는 한 줄이 되는 셈이라, 분류에 의존하지 않는 증명을 따로 찾는 연구도 이어진다.
+그래서 "분류 정리를 쓰면" 이라는 단서를 단 정리가 많다. 15000 쪽을 인용하는 한 줄이 되는 셈이라, 분류에 의존하지 않는 증명을 따로 찾는 연구도 이어진다.
 
 [^1]: 개괄은 M. Aschbacher, "The Status of the Classification of the Finite Simple Groups", *Notices AMS* 51 (2004) 와 R. Solomon, "A Brief History of the Classification of the Finite Simple Groups", *Bull. AMS* 38 (2001). 교과서는 D. Gorenstein, *Finite Simple Groups: An Introduction to Their Classification* (1982). 데이터는 J. Conway 외, *ATLAS of Finite Groups* (1985). Feit–Thompson 은 *Pacific J. Math.* 13 (1963).
 
