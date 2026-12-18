@@ -12,9 +12,9 @@ $\mathbb Z$ 의 아이디얼 $(2)$ 에서 시작해 더 작은 아이디얼로 �
 
 $\mathbb Z/12$ 에서 같은 일을 한다. $4$ 가 생성하는 아이디얼은 $\lbrace 0,4,8\rbrace$ 이고, $8$ 이 생성하는 아이디얼도 $\lbrace 0,4,8\rbrace$ 이다. 그래서 사슬 $(2)\supsetneq(4)=(8)$ 은 $(4)$ 에서 멈춘다. $\mathbb Z/12$ 의 아이디얼은 $12$ 의 약수 $1,2,3,4,6,12$ 가 생성하는 여섯 개뿐이라 어떤 사슬도 유한 번에 멈춘다.
 
-멈추는 자리에 가장 작은 아이디얼 $(4)=\lbrace 0,4,8\rbrace$ 와 $(6)=\lbrace 0,6\rbrace$ 이 있다. 둘 다 자신보다 작은 아이디얼로는 $0$ 만 포함한다. 이 조각들의 원소 개수는 $3$ 과 $2$ 이고, $\mathbb Z/12$ 는 $(1)\supsetneq(2)\supsetneq(6)\supsetneq(0)$ 처럼 개수가 $2,3,2$ 배씩 줄어드는 사슬로 내려간다. 곱 $2\cdot 3\cdot 2=12$ 는 $12$ 의 소인수분해다.
+사슬이 멈추는 곳에 가장 작은 아이디얼 $(4)=\lbrace 0,4,8\rbrace$ 와 $(6)=\lbrace 0,6\rbrace$ 이 있다. 둘 다 자신보다 작은 아이디얼로는 $0$ 만 포함한다. 이 조각들의 원소 개수는 $3$ 과 $2$ 이고, $\mathbb Z/12$ 는 $(1)\supsetneq(2)\supsetneq(6)\supsetneq(0)$ 처럼 개수가 $2,3,2$ 배씩 줄어드는 사슬로 내려간다. 곱 $2\cdot 3\cdot 2=12$ 는 $12$ 의 소인수분해다.
 
-줄여 가는 사슬이 언제나 멈추는 환이 Artin 환이다. 원소가 무한히 많아도 된다. 체 $k$ 위의 $k\lbrack x\rbrack/(x^3)$ 는 $k$ 위 벡터 공간으로 $3$ 차원이고, 아이디얼은 부분공간이므로 사슬이 진하게 줄 때마다 차원이 $1$ 이상 준다.
+줄여 가는 사슬이 언제나 멈추는 환이 Artin 환이다. 원소가 무한히 많아도 된다. 체 $k$ 위의 $k\lbrack x\rbrack/(x^3)$ 는 $k$ 위 벡터 공간으로 $3$ 차원이고, 아이디얼은 부분공간이므로 사슬이 진부분으로 줄 때마다 차원이 $1$ 이상 준다.
 
 # 정의
 
@@ -58,20 +58,20 @@ $\mathbb Z/12$ 에서 $J=(2)\cap(3)=(6)$ 이고 $6^2=36\equiv 0$ 이므로 $J^2=
 
 Hopkins–Levitzki 정리(Hopkins–Levitzki theorem)에 따라 왼쪽 Artin 환은 왼쪽 [Noether 환](noetherian-rings.md)이다[^1].
 
-증명의 요지. $J=J(R)$ 이 $J^n=0$ 을 만족하므로 $R\supseteq J\supseteq J^2\supseteq\cdots\supseteq J^n=0$ 이다. 각 몫 $J^i/J^{i+1}$ 은 $J$ 가 $0$ 으로 작용하므로 $R/J$ 가군이고, $R/J$ 가 반단순환이라 반단순가군이다. 반단순가군이 Artin 이면 단순가군 유한 개의 직합이고, 그런 가군은 길이가 유한하다. 길이가 유한한 몫들을 쌓은 $R$ 도 길이가 유한하므로 오름사슬 조건을 만족한다.
+증명은 근기의 거듭제곱 사슬로 한다. $J=J(R)$ 이 $J^n=0$ 을 만족하므로 $R\supseteq J\supseteq J^2\supseteq\cdots\supseteq J^n=0$ 이다. 각 몫 $J^i/J^{i+1}$ 은 $J$ 가 $0$ 으로 작용하므로 $R/J$ 가군이고, $R/J$ 가 반단순환이라 반단순가군이다. 반단순가군이 Artin 이면 단순가군 유한 개의 직합이고, 그런 가군은 길이가 유한하다. 길이가 유한한 몫들을 쌓은 $R$ 도 길이가 유한하므로 오름사슬 조건을 만족한다.
 
 $\mathbb Z/12$ 에서 사슬은 $\mathbb Z/12\supseteq(6)\supseteq 0$ 이고, 몫은 길이 $2$ 인 $\mathbb Z/6$ 과 길이 $1$ 인 $(6)\cong\mathbb Z/2$ 다. 합이 길이 $3$ 이다. 역은 성립하지 않는다. $\mathbb Z$ 는 Noether 환이지만 Artin 환이 아니다.
 
 ## 가환 Artin 환의 판정
 
-가환환 $R$ 에 대해 다음 둘은 동치다(Akizuki 정리, Akizuki's theorem)[^2].
+가환환 $R$ 에 대해 다음 두 조건은 서로 동치다(Akizuki 정리, Akizuki's theorem)[^2].
 
 - $R$ 은 Artin 환이다.
 - $R$ 은 Noether 환이고 모든 소 아이디얼이 극대다. 곧 [Krull 차원](krull-dimension.md)이 $0$ 이다.
 
 $\mathbb Z$ 는 Noether 환이지만 소 아이디얼 사슬 $0\subsetneq(2)$ 가 있어 Krull 차원이 $1$ 이고, Artin 환이 아니다.
 
-## 국소환의 곱으로의 분해
+## 국소환의 곱으로 분해하기
 
 가환 Artin 환은 극대 아이디얼이 하나뿐인 Artin 환 유한 개의 곱과 동형이다. 극대 아이디얼이 $\mathfrak m_1,\dots,\mathfrak m_n$ 이면 $(\mathfrak m_1\cdots\mathfrak m_n)^k=0$ 인 $k$ 가 있고, 중국인의 나머지 정리로 다음 분해가 나온다.
 
@@ -89,7 +89,7 @@ $\mathbb Z/12$ 에서는 $\mathbb Z/12\cong\mathbb Z/4\times\mathbb Z/3$ 이다.
 
 [^1]: C. Hopkins, "Rings with minimal condition for left ideals", Annals of Mathematics 40 (1939), 712–730; J. Levitzki, "On rings which satisfy the minimum condition for the right-hand ideals", Compositio Mathematica 7 (1940), 214–222. 현대적 진술과 증명은 T. Y. Lam, *A First Course in Noncommutative Rings*, 2nd ed., Theorem 4.15.
 
-[^2]: M. Atiyah and I. Macdonald, *Introduction to Commutative Algebra*, Theorem 8.5. 국소 Artin 환의 곱으로의 분해는 같은 책 Theorem 8.7.
+[^2]: M. Atiyah and I. Macdonald, *Introduction to Commutative Algebra*, Theorem 8.5. 국소 Artin 환의 곱으로 분해하는 정리는 같은 책 Theorem 8.7.
 
 # 연관 문서
 

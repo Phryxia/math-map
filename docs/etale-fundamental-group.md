@@ -6,11 +6,11 @@
 
 # 직관
 
-유한체 위의 곡선에 기본군을 주려고 한다. 위상 [기본군](fundamental-group.md)은 공간 안에 원을 그려 놓고 한 점으로 줄일 수 있는지 묻는 것인데, Zariski 위상에서 열린집합은 유한 개의 점을 뺀 것이고 비어 있지 않은 두 열린집합이 반드시 만나므로 원을 그려 넣을 자리가 없다. 루프를 쓰지 않고 같은 군이 나오는지 [복소수](complex-numbers.md) 쪽에서 확인한다.
+유한체 위의 곡선에 기본군을 주려고 한다. 위상 [기본군](fundamental-group.md)은 공간 안에 원을 그려 놓고 한 점으로 줄일 수 있는지 묻는 것인데, Zariski 위상에서 열린집합은 유한 개의 점을 뺀 것이고 비어 있지 않은 두 열린집합이 반드시 만나므로 원을 그려 넣을 수 없다. 루프를 쓰지 않고 같은 군이 나오는지 [복소수](complex-numbers.md) 쪽에서 확인한다.
 
-$\mathbb C^{\times}$ 의 연결 [덮개공간](covering-spaces.md)은 $z\mapsto z^n$ 뿐이고 $n$ 번째 덮개의 자기동형군은 $\mu_n\cong\mathbb Z/n$ 이며, $n\mid m$ 일 때 $\mathbb Z/m\to\mathbb Z/n$ 이 따라온다. 이 역계의 극한이 $\hat{\mathbb Z}=\varprojlim\mathbb Z/n$ 이고, 위상 기본군 $\mathbb Z$ 의 유한위상 완비화가 덮개의 자기동형군만 세어 나왔다.
+$\mathbb C^{\times}$ 의 유한 연결 [덮개공간](covering-spaces.md)은 $z\mapsto z^n$ 뿐이고 $n$ 번째 덮개의 자기동형군은 $\mu_n\cong\mathbb Z/n$ 이며, $n\mid m$ 일 때 $\mathbb Z/m\to\mathbb Z/n$ 이 따라온다. 이 역계의 극한이 $\hat{\mathbb Z}=\varprojlim\mathbb Z/n$ 이고, 위상 기본군 $\mathbb Z$ 의 유한위상 완비화가 덮개의 자기동형군만 세어 나왔다.
 
-덮개 $z\mapsto z^n$ 은 환 사상 $k\lbrack t,t^{-1}\rbrack\to k\lbrack u,u^{-1}\rbrack$ , $t\mapsto u^n$ 이다. 위상을 쓰지 않고 이 사상만으로 덮개임을 판정하려면 각 점 위의 섬유가 $n$ 개로 갈라져야 하고, 그 조건이 미분 $nu^{n-1}$ 의 가역성이다. 표수가 $0$ 이면 모든 $n$ 에서 성립해 위의 계산이 그대로 재현되고, 표수 $p$ 에서는 $p\mid n$ 일 때 $nu^{n-1}=0$ 이라 조건이 깨진다. 대신 미분이 $py^{p-1}-1=-1$ 인 $y^p-y=t$ 처럼 표수 $p$ 에서만 조건을 통과하는 덮개가 새로 생긴다.
+덮개 $z\mapsto z^n$ 은 환 사상 $k\lbrack t,t^{-1}\rbrack\to k\lbrack u,u^{-1}\rbrack$, $t\mapsto u^n$ 이다. 위상을 쓰지 않고 이 사상만으로 덮개임을 판정하려면 각 점 위의 섬유가 $n$ 개로 갈라져야 하고, 그 조건이 미분 $nu^{n-1}$ 의 가역성이다. 표수가 $0$ 이면 모든 $n$ 에서 성립해 위의 계산이 그대로 재현되고, 표수 $p$ 에서는 $p\mid n$ 일 때 $nu^{n-1}=0$ 이라 조건이 깨진다. 대신 미분이 $py^{p-1}-1=-1$ 인 $y^p-y=t$ 처럼 표수 $p$ 에서만 조건을 통과하는 덮개가 새로 생긴다.
 
 # 정의
 
@@ -24,17 +24,17 @@ $X$ 위의 유한 에탈 사상 전체가 범주를 이룬다. 사상은 $X$ 위
 
 ## 섬유 함자
 
-$\bar b\colon\mathrm{Spec}\thinspace\bar k\to X$ 를 기하적 점이라 한다. 각 유한 에탈 덮개 $Y\to X$ 에 그 점 위의 섬유를 대응시키는 것이 **섬유 함자(fiber functor)** 다.
+$\bar b\colon\mathrm{Spec}\thinspace\bar k\to X$ 를 기하적 점이라 한다. 각 유한 에탈 덮개 $Y\to X$ 에 그 점 위의 섬유를 대응시키는 다음 함자를 **섬유 함자(fiber functor)** 라 한다.
 
 $$
-F_{\bar b}(Y)=\mathrm{Hom}\_X(\bar b,Y)
+F_{\bar b}(Y)=\mathop{\mathrm{Hom}}\nolimits_X(\bar b,Y)
 $$
 
 $F_{\bar b}(Y)$ 는 유한집합이고 그 크기가 덮개의 차수다. 표수 $0$ 에서 $t\mapsto u^n$ 의 섬유는 $t=1$ 위에서 $1$ 의 $n$ 제곱근 $n$ 개다.
 
 ## 에탈 기본군
 
-**에탈 기본군(étale fundamental group)** 은 섬유 함자의 자기동형군이다.
+**에탈 기본군(étale fundamental group)** 은 섬유 함자의 다음 자기동형군이다.
 
 $$
 \pi_1^{\mathrm{et}}(X,\bar b)=\mathrm{Aut}(F_{\bar b})
@@ -46,7 +46,7 @@ $$
 
 ## 에탈의 미분 판정
 
-아핀 조각에서 $\mathcal O_Y$ 가 $\mathcal O_X$ 가군으로 유한 계수 자유이고 상대 미분 가군이 사라지는 것이 유한 에탈과 같다.
+아핀 조각에서 $\mathcal O_Y$ 가 $\mathcal O_X$ 가군으로 유한 계수 자유일 때, $Y\to X$ 가 유한 에탈일 필요충분조건은 상대 미분 가군이 다음처럼 사라진다는 것이다.
 
 $$
 \Omega_{Y/X}=0
@@ -54,7 +54,7 @@ $$
 
 ## Grothendieck 의 주정리
 
-$X$ 가 연결 도식이면 $F_{\bar b}$ 가 다음 두 범주의 동치를 준다[^1].
+$X$ 가 연결 도식이면 $F_{\bar b}$ 가 다음 표의 두 범주 사이에 동치를 준다[^1].
 
 | 유한 에탈 덮개 | π₁ᵉᵗ 집합 |
 |---|---|
@@ -65,10 +65,9 @@ $X$ 가 연결 도식이면 $F_{\bar b}$ 가 다음 두 범주의 동치를 준�
 
 덮개 하나를 군의 부분군 하나로 옮기는 대응이므로 Galois 대응의 도식 판본이다.
 
-
 ## 체 위의 경우
 
-$X=\mathrm{Spec}\thinspace K$ 라 하자. $K$ 위의 유한 에탈 대수는 유한 분리확대의 유한 곱이고, 연결인 것은 유한 분리확대 하나다. 주정리의 대응이 [Galois 이론](galois-theory.md)의 기본 정리가 된다.
+$X=\mathrm{Spec}\thinspace K$ 라 하자. $K$ 위의 유한 에탈 대수는 유한 분리확대의 유한 곱이고, 연결인 것은 유한 분리확대 하나다. 주정리의 대응이 [Galois 이론](galois-theory.md)의 기본 정리가 되고, 다음 동형이 성립한다.
 
 $$
 \pi_1^{\mathrm{et}}(\mathrm{Spec}\thinspace K)\cong\mathrm{Gal}(K^{\mathrm{sep}}/K)
@@ -76,17 +75,17 @@ $$
 
 ## 복소다양체
 
-$X$ 가 $\mathbb C$ 위 유한형 연결 도식이면, 해석적 공간 $X(\mathbb C)$ 의 유한 덮개가 모두 대수적이다. 이것이 Riemann 존재정리이고[^2], 다음을 준다.
+$X$ 가 $\mathbb C$ 위 유한형 연결 도식이면, 해석적 공간 $X(\mathbb C)$ 의 유한 덮개가 모두 대수적이다. 이 사실을 Riemann 존재정리라 하고[^2], 이 정리로 다음 동형을 얻는다.
 
 $$
 \pi_1^{\mathrm{et}}(X,\bar b)\cong\widehat{\pi_1(X(\mathbb C),b)}
 $$
 
-우변은 위상 기본군의 유한위상 완비화다. 유한 덮개만 보므로 무한 지표 부분군의 정보는 남지 않는다. $\pi_1(X(\mathbb C))$ 가 유한위상군으로 단사가 아닐 수 있고, 그때 에탈 기본군은 위상 기본군보다 작다.
+우변은 위상 기본군의 유한위상 완비화다. 유한 덮개만 보므로 무한 지표 부분군의 정보는 남지 않는다. 위상 기본군에서 그 유한위상 완비화로 가는 사상은 단사가 아닐 수 있고, 그때 에탈 기본군은 위상 기본군보다 정보가 적다.
 
 ## 기본 완전열
 
-$k$ 를 체, $X$ 를 $k$ 위 기하적 연결인 유한형 도식, $\bar b$ 를 기하적 점이라 한다. 다음이 완전하다[^1].
+$k$ 를 체, $X$ 를 $k$ 위 기하적 연결인 유한형 도식, $\bar b$ 를 기하적 점이라 한다. 다음 열은 완전열이다[^1].
 
 $$
 1\to\pi_1^{\mathrm{et}}(X_{\bar k},\bar b)\to\pi_1^{\mathrm{et}}(X,\bar b)\to\mathrm{Gal}(\bar k/k)\to1
@@ -96,24 +95,18 @@ $$
 
 ## 표수 p 의 야생 분기
 
-위의 계산을 $\bar{\mathbb F}\_p$ 위에서 하면 다음이 나온다.
+위의 계산을 $\bar{\mathbb F}_p$ 위에서 하면 두 가지가 달라진다. $\mathbb G_m$ 의 에탈 기본군에서 위수가 $p$ 와 서로소인 유한 몫만 모은 최대 몫은 $\hat{\mathbb Z}^{(p')}$ 이고, 아핀 직선 $\mathbb A^1$ 의 에탈 기본군은 자명하지 않다.
 
-$$
-\pi_1^{\mathrm{et}}(\mathbb G\_{m,\bar{\mathbb F}\_p})=\hat{\mathbb Z}^{(p')},
-\qquad
-\pi_1^{\mathrm{et}}(\mathbb A^1\_{\bar{\mathbb F}\_p})\neq1
-$$
-
-$t\mapsto u^p$ 가 에탈이 아니므로 왼쪽에서 $p$ 성분이 빠진다. 오른쪽이 자명하지 않은 것은 [Artin–Schreier](artin-schreier-theory.md) 덮개 $y^p-y=f(t)$ 때문이다. 복소수 위의 $\mathbb A^1$ 은 단순연결이므로 이 현상은 표수 $p$ 에서만 나온다.
+$t\mapsto u^p$ 가 에탈이 아니므로 Kummer 덮개에서 $p$ 성분이 빠진다. $\mathbb A^1$ 의 에탈 기본군이 자명하지 않은 것은 [Artin–Schreier](artin-schreier-theory.md) 덮개 $y^p-y=f(t)$ 때문이고, 같은 덮개가 $\mathbb G_m$ 위에도 있어 $\mathbb G_m$ 의 에탈 기본군 전체는 $\hat{\mathbb Z}^{(p')}$ 보다 훨씬 크다. 복소수 위의 $\mathbb A^1$ 은 단순연결이므로 이 현상은 표수 $p$ 에서만 나온다.
 
 $\ell\neq p$ 인 $\ell$ 성분은 표수 $0$ 으로 올릴 때 보존된다. $\ell$ 진 [에탈 코호몰로지](etale-cohomology.md)가 이 성분을 쓴다.
 
 # 활용
 
-- **Tate 가군.** [아벨 다양체](abelian-varieties.md) $A$ 에서 연결 유한 에탈 덮개는 곱셈 $\lbrack n\rbrack\colon A\to A$ 로 얻는 것뿐이므로 $\pi_1^{\mathrm{et}}(A\_{\bar k})\cong\prod\_\ell T\_\ell A$ 다. [Galois 표현](galois-representations.md)이 다루는 대상이 기하적 기본군 그 자체다.
-- **에탈 코호몰로지의 1 차.** 유한 아벨군 계수의 1 차 코호몰로지가 연속 준동형의 군 $\mathrm{Hom}\_{\mathrm{cont}}(\pi_1^{\mathrm{et}}(X),\mathbb Z/n)$ 이다. [Weil 추측](deligne-weil-conjectures.md)의 증명이 쓰는 코호몰로지의 저차를 이 군으로 계산한다.
-- **[Chabauty–Kim 방법](chabauty-kim.md).** 기하적 기본군의 $\mathbb Q_p$ 계수 단일값 몫을 하강 중심열로 자르고, 각 층에서 유리점의 상을 Selmer 다양체 안에 가둔다. 층을 깊게 잡을수록 조건이 느슨해지는 것이 이 방법의 구조다[^3].
-- **절 추측.** 수체 위 쌍곡곡선에서 유리점의 집합과 기본 [완전열](exact-sequences.md)의 절의 켤레류 집합이 일대일 대응한다는 것이 Grothendieck 의 절 추측이다[^4].
+- **Tate 가군.** [아벨 다양체](abelian-varieties.md) $A$ 에서 연결 유한 에탈 덮개는 곱셈 $\lbrack n\rbrack\colon A\to A$ 로 얻는 것뿐이므로, $A_{\bar k}$ 의 에탈 기본군은 모든 소수 $\ell$ 에 걸친 Tate 가군 $T_\ell A$ 의 곱과 동형이다. [Galois 표현](galois-representations.md)은 이 기하적 기본군에 대한 Galois 작용을 다룬다.
+- **에탈 코호몰로지의 1 차.** 유한 아벨군 계수의 1 차 코호몰로지가 연속 준동형의 군 $\mathop{\mathrm{Hom}}\nolimits_{\mathrm{cont}}(\pi_1^{\mathrm{et}}(X),\mathbb Z/n)$ 이다. [Weil 추측](deligne-weil-conjectures.md)의 증명이 쓰는 코호몰로지의 저차를 이 군으로 계산한다.
+- **[Chabauty–Kim 방법](chabauty-kim.md).** 기하적 기본군의 $\mathbb Q_p$ 계수 단일값 몫을 하강 중심열로 자르고, 각 층에서 유리점의 상을 Selmer 다양체 안에 가둔다. 층을 깊게 잡을수록 유리점의 상을 가두는 조건이 많아지고, 충분히 깊은 층에서 유리점이 유한함을 얻는다[^3].
+- **절 추측.** Grothendieck 의 절 추측에 따르면, 수체 위 쌍곡곡선에서 유리점의 집합과 기본 [완전열](exact-sequences.md)의 절의 켤레류 집합이 일대일 대응한다[^4].
 
 [^1]: A. Grothendieck, *Revêtements étales et groupe fondamental (SGA 1)*, Lecture Notes in Math. **224**, Springer (1971). 주정리는 Exposé V, 기본 완전열은 Exposé IX 다.
 

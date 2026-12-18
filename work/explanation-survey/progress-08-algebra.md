@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 127 / 296. 다음 문서는 128번 semisimple-rings.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 137 / 296. 다음 문서는 138번 hilbert-irreducibility-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -135,6 +135,16 @@
 | iwahori-hecke-algebras | cases 를 두 경우 문장으로, 인라인 이중 합, 표시식 합 범위, 자리, 이중 조사, 밑줄 이스케이프 |
 | routh-theorem | qquad 와 aligned 를 gathered 로, 다음과 같다, 동치 문장, 이중 조사 |
 | schur-multipliers | qquad, 표시식 뒤 조사, 정리 표지, 동치 문장, 이유다, Steinberg 군 문장을 안정 기본행렬군으로 수정, 이중 조사 |
+| semisimple-rings | Wedderburn–Artin 문장, 자리, 동치 문장, End 를 mathop 으로, 증명 끝 기호, 증명의 요지, 표시식 합 범위, 인라인 합 |
+| jacobson-radical | text 첨자 표시식 삭제, 동치 문장 셋, 이중 조사 |
+| artinian-rings | 자리, 증명의 요지, 동치 목록 도입, 이중 조사 둘 |
+| krull-schmidt-theorem | 같은 변환 문장, 정리 진술 도입, Fitting 문장, 인라인 합, 증명 절 제목과 밑줄, 이중 조사, 표시식 도입 |
+| separable-extensions | 밑줄 이스케이프 여럿, Tr 을 mathop 으로, 동치 문장 여섯, text 표시식을 문장으로, 주석 사이 빈 줄 |
+| galois-theory | text 와 qquad 표시식 여럿, 동치 조건을 목록으로, Galois 대응 표시식 분리, 밑줄 이스케이프, 증명 개요 표지, 동치 문장, 주석 대시 |
+| abel-ruffini-theorem | 다음이, 자리, 동치 문장, 증명의 요지 둘, 주석 대시와 빈 줄 |
+| artin-schreier-theory | 밑줄 이스케이프 여럿, 붙이다, qquad, 정리 표지 셋, 증명의 요지 셋, 인라인 합, Tr 과 N 을 mathop 으로, 이중 조사 |
+| constructible-numbers | 동치 문장 넷, 증명의 요지 다섯, 자리, 이중 조사, 주석 대시와 빈 줄 |
+| etale-fundamental-group | qquad, 밑줄 이스케이프, Gm 의 에탈 기본군 진술 수정, Chabauty–Kim 조건 방향 수정, 완비화 단사 문장, 동치 문장, 인라인 곱 |
 
 ## 남긴 문제
 
