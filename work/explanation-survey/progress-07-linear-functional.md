@@ -1,6 +1,6 @@
 # 진행 07-linear-functional
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 269 / 272. 다음 문서는 270번 uniformly-convex-spaces.
+상태: 끝. 끝낸 문서 272 / 272. 다음은 08-algebra 묶음이다.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-07 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -277,6 +277,9 @@
 | goldstine-theorem | 인라인 합, 정리 표기, 증명의 요지, 모순 부분을 표시식으로, 각주 간격 |
 | james-basis-theorem | 자리, 인라인 합, 표시식 도입, 정리 표기, 증명의 요지 둘, 부호 합 문장, 각주 간격 |
 | stochastic-homogenization | tfrac, 에서의, 표시식 도입, 정리 표기, 증명의 요지 둘, 자리 |
+| uniformly-convex-spaces | 밑줄 이스케이프, 표시식 도입, 개요 문장 나눔, 와의, 정리 표기, 증명의 요지, 인용 위치 |
+| banach-saks-property | 정의 표시식의 합 범위를 문장으로, 정리 표기 넷, 증명의 요지, 와의, 각주 간격 |
+| zolotarev-rational-approximation | 밑줄 이스케이프, 닿, 표시식 도입과 gathered, 곱과 합 범위를 문장으로, 정리 표기, 증명의 요지 둘, 인라인 곱 |
 
 ## 남긴 문제
 

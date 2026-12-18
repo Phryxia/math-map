@@ -38,13 +38,13 @@ $S$ 가 $G$ 를 생성하면, $g$ 와 $h$ 사이의 **낱말 거리(word metric)
 
 $\mathrm{Cay}(G,S)$ 가 연결인 것은 $S$ 가 $G$ 를 생성하는 것과 동치다. $e$ 에서 $g$ 로 가는 경로 $e,s_1,s_1s_2,\dots$ 의 마지막 점이 $g=s_1s_2\cdots s_k$ 이기 때문이다.
 
-모든 정점의 차수는 $\vert S\vert$ 다. $g$ 의 이웃은 $gs$ $(s\in S)$ 이고 $s$ 가 다르면 $gs$ 도 다르다. 직관 절의 그래프는 모든 점의 차수가 $3$ 이다.
+모든 정점의 차수는 $\vert S\vert$ 다. $g$ 의 이웃은 $s\in S$ 마다 하나씩인 $gs$ 이고 $s$ 가 다르면 $gs$ 도 다르다. 직관 절의 그래프는 모든 점의 차수가 $3$ 이다.
 
 ## 정점 추이성
 
 $h\in G$ 를 왼쪽에 곱하는 사상 $g\mapsto hg$ 는 변 $\lbrace g,gs\rbrace$ 를 변 $\lbrace hg,hgs\rbrace$ 로 보내므로 그래프의 자기동형사상이다. $h=g'g^{-1}$ 으로 두면 $g$ 가 $g'$ 으로 가므로, 자기동형사상군이 정점 위에 추이적으로 작용한다. 이런 그래프를 **정점 추이 그래프(vertex-transitive graph)** 라 한다.
 
-직관 절에서 왼쪽 곱은 카드의 이름을 바꾸는 것이다. A 와 B 의 이름을 맞바꾸면 ABC 는 BAC 로, BCA 는 ACB 로 가고, 바깥 삼각형과 안쪽 삼각형이 자리를 바꾼다.
+직관 절에서 왼쪽 곱은 카드의 이름을 바꾸는 것이다. A 와 B 의 이름을 맞바꾸면 ABC 는 BAC 로, BCA 는 ACB 로 가고, 바깥 삼각형과 안쪽 삼각형이 위치를 바꾼다.
 
 ## Sabidussi 정리
 
@@ -54,20 +54,20 @@ $h\in G$ 를 왼쪽에 곱하는 사상 $g\mapsto hg$ 는 변 $\lbrace g,gs\rbra
 
 ## 아벨 군의 Cayley 그래프의 고윳값
 
-$G$ 가 유한 아벨 군이면 인접행렬의 고유벡터를 군에서 바로 얻는다. 준동형 $\chi:G\to\mathbb C^\times$ 를 $G$ 의 **지표(character)** 라 한다. 인접행렬 $A$ 는 $(Af)(g)=\sum_{s\in S}f(gs)$ 로 작용하므로 다음이 성립한다.
+$G$ 가 유한 아벨 군이면 인접행렬의 고유벡터를 군에서 바로 얻는다. 준동형 $\chi:G\to\mathbb C^\times$ 를 $G$ 의 **지표(character)** 라 한다. 인접행렬 $A$ 를 곱한 $(Af)(g)$ 는 $f(gs)$ 를 모든 $s\in S$ 에 걸쳐 더한 값이므로 다음 등식이 성립한다.
 
 $$
-(A\chi)(g)=\sum_{s\in S}\chi(g)\chi(s)=\Big(\sum_{s\in S}\chi(s)\Big)\chi(g)
+(A\chi)(g)=\sum\chi(g)\chi(s)=\Big(\sum\chi(s)\Big)\chi(g)
 $$
 
-곧 지표 $\chi$ 는 고윳값 $\sum_{s\in S}\chi(s)$ 의 고유벡터다. 유한 아벨 군의 지표는 $\vert G\vert$ 개이고 서로 직교하므로[^3], 이것이 고윳값 전부다.
+두 합은 모두 $s\in S$ 에 걸친다. 곧 지표 $\chi$ 는 $\chi(s)$ 를 모든 $s\in S$ 에 걸쳐 더한 값을 고윳값으로 갖는 고유벡터다. 유한 아벨 군의 지표는 $\vert G\vert$ 개이고 서로 직교하므로[^3], 이것이 고윳값 전부다.
 
 [초입방체 그래프](hypercube-graphs.md) $Q_n$ 은 $G=(\mathbb Z/2)^n$ 과 표준 단위 벡터 $n$ 개의 Cayley 그래프다. 지표는 $\chi_u(x)=(-1)^{u\cdot x}$ 이고 고윳값은 $u$ 의 $1$ 이 $i$ 개일 때 $n-2i$ 다.
 
-[Shrikhande 그래프](shrikhande-graph.md)는 $G=\mathbb Z/4\times\mathbb Z/4$ 와 $S=\lbrace\pm(1,0),\pm(0,1),\pm(1,1)\rbrace$ 의 Cayley 그래프다. 지표 $\chi\_{(a,b)}(x,y)=i^{ax+by}$ 의 고윳값은 다음과 같다.
+[Shrikhande 그래프](shrikhande-graph.md)는 $G=\mathbb Z/4\times\mathbb Z/4$ 와 $S=\lbrace\pm(1,0),\pm(0,1),\pm(1,1)\rbrace$ 의 Cayley 그래프다. 지표 $\chi_{(a,b)}(x,y)=i^{ax+by}$ 의 고윳값은 다음 값이다.
 
 $$
-\lambda\_{(a,b)}=2\cos\frac{\pi a}{2}+2\cos\frac{\pi b}{2}+2\cos\frac{\pi(a+b)}{2}
+\lambda_{(a,b)}=2\cos\frac{\pi a}{2}+2\cos\frac{\pi b}{2}+2\cos\frac{\pi(a+b)}{2}
 $$
 
 $(a,b)=(0,0)$ 에서 $6$, $(1,0)$, $(3,0)$, $(0,1)$, $(0,3)$, $(1,3)$, $(3,1)$ 의 여섯에서 $2$, 나머지 아홉에서 $-2$ 다.
@@ -84,7 +84,9 @@ $S$ 와 $S'$ 이 둘 다 $G$ 를 생성하는 유한집합이면, $S$ 의 원소
 - 퍼즐의 최소 수. 퍼즐의 배치가 군을 이루면 최소 수는 Cayley 그래프의 거리이고, 모든 배치를 푸는 데 필요한 수는 그래프의 지름이다. Rubik 큐브는 면을 $90^\circ$ 나 $180^\circ$ 돌리는 것을 한 수로 셀 때 지름이 $20$ 이다[^2].
 
 [^1]: C. Godsil, G. Royle, *Algebraic Graph Theory*, Springer, 2001, 3 장.
+
 [^2]: T. Rokicki, H. Kociemba, M. Davidson, J. Dethridge, "The diameter of the Rubik's Cube group is twenty", *SIAM Journal on Discrete Mathematics* 27 (2013), 1082–1105.
+
 [^3]: L. Babai, "Spectra of Cayley graphs", *Journal of Combinatorial Theory, Series B* 27 (1979), 180–189.
 
 # 연관 문서

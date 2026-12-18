@@ -51,7 +51,7 @@ graph TD
   - [아벨 범주](abelian-categories.md): 핵과 여핵으로 상을 지목해 완전열을 원소 없이 쓰는 범주, Freyd–Mitchell 매장정리
   - [유도 범주](derived-categories.md): 준동형을 뒤집어 분해와 가군을 같은 대상으로 만든 범주, 삼각 구조와 유도 함자의 올림
 - [수반](adjunctions.md): 자유 구성과 망각 함자의 쌍, 단위와 쌍대단위
-  - [층](sheaves.md): 국소 데이터를 붙이는 조건을 만족하는 전층, 줄기와 층화
+  - [층](sheaves.md): 국소 데이터를 이어 하나로 만드는 조건을 만족하는 전층, 줄기와 층화
   - [토포스](topos-theory.md): 집합의 범주를 공리로 뽑아낸 범주, 부분대상 분류자와 내부 논리
 
 ## Monad 와 대수
@@ -76,7 +76,7 @@ graph TD
 
 - [무한 범주](infinity-categories.md): 사상 사이의 사상을 모든 차수에서 갖는 범주, 안쪽 Kan 조건
 
-호몰로지 대수 쪽 응용은 [de Rham 코호몰로지](de-rham-cohomology.md)와 [대수적 K 이론](algebraic-k-theory.md)에, 프로그래밍 언어와의 대응은 [Curry–Howard 대응](curry-howard.md)에 있다.
+호몰로지 대수 쪽 응용은 [de Rham 코호몰로지](de-rham-cohomology.md)와 [대수적 K 이론](algebraic-k-theory.md)에, 프로그래밍 언어와 맺는 대응은 [Curry–Howard 대응](curry-howard.md)에 있다.
 
 # 연관 문서
 
