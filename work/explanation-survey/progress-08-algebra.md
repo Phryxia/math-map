@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 77 / 296. 다음 문서는 78번 induced-representations.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 87 / 296. 다음 문서는 88번 exact-sequences.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -85,6 +85,16 @@
 | group-extensions | 붙, qquad 셋, 표시식 뒤 조사, 다음을과 다음이, 정리 표지, 밑줄 이스케이프, 결과의 것이 문형 |
 | group-rings | 인라인 합 여럿, 표시식 합 범위, 자리, 붙, qquad, 증명 끝 기호, 준동형인 것은 문형 |
 | heron-formula | qquad, aligned, 다음과 같다 셋, 긴 인라인 식, 자릿수를 유효숫자로 |
+| induced-representations | 밑줄 이스케이프 여럿, 표시식 합 범위, 정리 표지, 인용 위치, 각주 빈 줄 |
+| jordan-finite-linear-groups | GL 아래첨자, 정리 표지, 증명의 요지, 에서의, 각주 빈 줄 |
+| kaplansky-conjectures | 단원 논증 보강, 표시식 뒤 조사, 쉼표 띄움 |
+| mathieu-groups | 밑줄 이스케이프 여럿, 자리, 붙, 중복 문장, 5중 추이 문장 교정, 와의 |
+| menelaus-theorem | dfrac, 정리 표지, 표시식 줄 나눔, 에서의 |
+| euler-line | 정리 표지, 증명의 요지 둘, 표시식 뒤 조사, 동치 문형 |
+| euler-triangle-formula | tfrac, aligned, 닿, 다음 X 도입, 동치 문형 |
+| erdos-mordell-inequality | tfrac, 증명 도입, 에서의, 으로의 |
+| modules | qquad 셋, 밑줄 이스케이프, 인라인 합, 정리 표지, 증명 끝 기호, 내용 없는 다음처럼, Smith 표준형 예 추가 |
+| cellular-algebras | 밑줄 이스케이프 여럿, 표시식 합 범위, 인라인 합, 정리 표지, 증명의 요지, 이념을 아이디얼로 |
 
 ## 남긴 문제
 

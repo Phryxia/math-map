@@ -22,7 +22,7 @@
 
 ## 부호 있는 비
 
-서로 다른 두 점 $P$, $Q$ 를 지나는 직선 위의 점 $X\ne Q$ 에 대해 다음을 만족하는 실수 $\lambda$ 를 **부호 있는 비(signed ratio)** 라 하고 $\dfrac{PX}{XQ}$ 로 쓴다.
+서로 다른 두 점 $P$, $Q$ 를 지나는 직선 위의 점 $X\ne Q$ 에 대해 다음 등식을 만족하는 실수 $\lambda$ 를 **부호 있는 비(signed ratio)** 라 하고 $PX/XQ$ 로 쓴다.
 
 $$
 X-P=\lambda\thinspace(Q-X)
@@ -32,7 +32,7 @@ $X$ 가 선분 $PQ$ 안에 있으면 $\lambda\gt 0$ 이고, 바깥에 있으면 
 
 ## Menelaus 정리
 
-삼각형 $ABC$ 의 직선 $BC$, $CA$, $AB$ 위에 꼭짓점이 아닌 점 $D$, $E$, $F$ 가 있다. 세 점이 한 직선 위에 있는 것은 다음과 동치다.
+삼각형 $ABC$ 의 직선 $BC$, $CA$, $AB$ 위에 꼭짓점이 아닌 점 $D$, $E$, $F$ 가 있다. Menelaus 정리에 따르면, 세 점이 한 직선 위에 있을 필요충분조건은 다음 등식이다.
 
 $$
 \frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=-1
@@ -42,7 +42,7 @@ $$
 
 ## Ceva 정리
 
-같은 조건에서 세 직선 $AD$, $BE$, $CF$ 가 한 점에서 만나거나 모두 평행한 것은 다음과 동치다. 이것이 **Ceva 정리(Ceva's theorem)** 다.
+**Ceva 정리(Ceva's theorem)** 에 따르면, 같은 조건에서 세 직선 $AD$, $BE$, $CF$ 가 한 점에서 만나거나 모두 평행할 필요충분조건은 다음 등식이다.
 
 $$
 \frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1
@@ -54,10 +54,14 @@ $$
 
 ## 부호 있는 거리로 하는 증명
 
-횡단선 $\ell$ 을 $\varphi(x,y)=0$ 꼴로 쓴다. $\varphi$ 는 일차함수 $\alpha x+\beta y+\gamma$ 다. $a=\varphi(A)$, $b=\varphi(B)$, $c=\varphi(C)$ 로 두면, $D=(B+\lambda C)/(1+\lambda)$ 이고 $\varphi(D)=0$ 이므로 $b+\lambda c=0$ 이다. 따라서 다음이 나온다.
+횡단선 $\ell$ 을 $\varphi(x,y)=0$ 꼴로 쓴다. $\varphi$ 는 일차함수 $\alpha x+\beta y+\gamma$ 다. $a=\varphi(A)$, $b=\varphi(B)$, $c=\varphi(C)$ 로 두면, $D=(B+\lambda C)/(1+\lambda)$ 이고 $\varphi(D)=0$ 이므로 $b+\lambda c=0$ 이다. 세 변에 같은 계산을 하면 다음 세 등식이 나온다.
 
 $$
-\frac{BD}{DC}=-\frac bc,\qquad\frac{CE}{EA}=-\frac ca,\qquad\frac{AF}{FB}=-\frac ab
+\begin{gathered}
+\frac{BD}{DC}=-\frac bc\cr
+\frac{CE}{EA}=-\frac ca\cr
+\frac{AF}{FB}=-\frac ab
+\end{gathered}
 $$
 
 세 식을 곱하면 $-1$ 이다. 직관 절의 직선 $\varphi=x+2y-2$ 에서는 $a=-2$, $b=2$, $c=6$ 이고, 세 비는 $-2/6$, $-6/(-2)$, $-(-2)/2$ 로 $-1/3$, $3$, $1$ 이다.
@@ -72,7 +76,7 @@ $$
 
 ## 삼각형의 중심
 
-Ceva 정리로 삼각형의 세 선이 한 점에서 만나는 것이 증명된다. 변의 길이를 $a=BC$, $b=CA$, $c=AB$ 로 둔다.
+Ceva 정리로 삼각형의 세 중선, 세 각의 이등분선, 세 수선이 각각 한 점에서 만남을 증명한다. 변의 길이를 $a=BC$, $b=CA$, $c=AB$ 로 둔다.
 
 | 세 선 | 비 $BD/DC$ | 만나는 점 |
 | --- | --- | --- |
@@ -80,9 +84,9 @@ Ceva 정리로 삼각형의 세 선이 한 점에서 만나는 것이 증명된�
 | 각의 이등분선 | $c/b$ | 내심 |
 | 수선 | $\tan C/\tan B$ | 수심 |
 
-이등분선의 비 $c/b$ 는 각의 이등분선 정리(angle bisector theorem)다. 세 비를 곱하면 $(c/b)(a/c)(b/a)=1$ 이다.
+이등분선의 비 $c/b$ 는 각의 이등분선 정리(angle bisector theorem)에서 나온다. 세 비를 곱하면 $(c/b)(a/c)(b/a)=1$ 이다.
 
-## 아핀 변환에서의 불변성
+## 아핀 변환에 대한 불변성
 
 가역 아핀 변환 $x\mapsto Mx+t$ 는 직선을 직선으로 보내고, 한 직선 위의 부호 있는 비를 보존한다. 어느 삼각형이든 아핀 변환으로 $A=(0,0)$, $B=(1,0)$, $C=(0,1)$ 로 옮길 수 있으므로, 두 정리는 이 삼각형 하나에서 확인하면 된다. 사영 변환은 부호 있는 비를 보존하지 않으므로, 사영기하에서는 비 대신 복비(cross-ratio)를 쓴다.
 

@@ -35,38 +35,41 @@ $$
 
 ## 내심의 무게중심 좌표
 
-내심은 꼭짓점에 마주 보는 변의 길이를 가중치로 준 평균이다.
+내심은 각 꼭짓점에 마주 보는 변의 길이를 가중치로 준 다음 평균이다.
 
 $$
 I=\frac{aA+bB+cC}{a+b+c}
 $$
 
-증명의 요지. [Menelaus 정리](menelaus-theorem.md) 문서의 각의 이등분선 정리로 $A$ 에서 그은 이등분선의 발은 $D=(bB+cC)/(b+c)$ 이고 $BD=ac/(b+c)$ 다. 삼각형 $ABD$ 에서 $B$ 의 이등분선에 같은 정리를 쓰면 $AI:ID=c:BD=(b+c):a$ 이므로 위 식이 나온다. 직관 절의 $13$, $14$, $15$ 삼각형에서 $(14A+15B+13C)/42=(6,4)$ 다.
+증명은 각의 이등분선 정리에서 시작한다. [Menelaus 정리](menelaus-theorem.md) 문서의 이 정리로 $A$ 에서 그은 이등분선의 발은 $D=(bB+cC)/(b+c)$ 이고 $BD=ac/(b+c)$ 다. 삼각형 $ABD$ 에서 $B$ 의 이등분선에 같은 정리를 쓰면 $AI:ID=c:BD=(b+c):a$ 이므로 위 식이 나온다. 직관 절의 $13$, $14$, $15$ 삼각형에서 $(14A+15B+13C)/42=(6,4)$ 다.
 
 ## 넓이와 두 반지름
 
-넓이는 두 반지름으로 다음과 같이 적힌다.
+넓이를 두 반지름으로 적으면 다음 두 등식이 된다.
 
 $$
-S=rs,\qquad abc=4RS
+\begin{gathered}
+S=rs\cr
+abc=4RS
+\end{gathered}
 $$
 
 첫째 식은 삼각형을 $IBC$, $ICA$, $IAB$ 세 조각으로 나누면 나온다. 세 조각의 높이가 모두 $r$ 이므로 넓이의 합은 $r(a+b+c)/2$ 다.
 
-둘째 식은 사인 법칙(law of sines) $c=2R\sin C$ 와 $S=\tfrac12 ab\sin C$ 를 곱해 $\sin C$ 를 소거하면 나온다. 직관 절의 직각삼각형에서 $S=6$, $s=6$ 이고 $abc=60=4\cdot\tfrac52\cdot 6$ 이다.
+둘째 식은 사인 법칙(law of sines) $c=2R\sin C$ 와 $S=ab\sin C/2$ 를 곱해 $\sin C$ 를 소거하면 나온다. 직관 절의 직각삼각형에서 $S=6$, $s=6$ 이고 $abc=60=4\cdot(5/2)\cdot 6$ 이다.
 
 ## Euler 삼각형 공식의 증명
 
-외심을 원점에 둔다. $\vert A\vert=\vert B\vert=\vert C\vert=R$ 이므로 $c^2=\vert A-B\vert^2=2R^2-2A\cdot B$, 곧 $A\cdot B=R^2-c^2/2$ 이다. $B\cdot C$, $C\cdot A$ 도 같다. 이것을 [내적](inner-product-spaces.md)의 전개에 넣는다.
+외심을 원점에 둔다. $\vert A\vert=\vert B\vert=\vert C\vert=R$ 이므로 $c^2=\vert A-B\vert^2=2R^2-2A\cdot B$, 곧 $A\cdot B=R^2-c^2/2$ 이다. $B\cdot C$, $C\cdot A$ 도 같다. 이 값들을 [내적](inner-product-spaces.md)의 전개에 넣으면 다음 식이 된다.
 
 $$
-\begin{aligned}
-\vert aA+bB+cC\vert^2&=R^2(a^2+b^2+c^2)+2\left(ab\thinspace A\cdot B+bc\thinspace B\cdot C+ca\thinspace C\cdot A\right)\cr
-&=R^2(a+b+c)^2-abc(a+b+c)
-\end{aligned}
+\begin{gathered}
+\vert aA+bB+cC\vert^2=R^2(a^2+b^2+c^2)+2\left(ab\thinspace A\cdot B+bc\thinspace B\cdot C+ca\thinspace C\cdot A\right)\cr
+=R^2(a+b+c)^2-abc(a+b+c)
+\end{gathered}
 $$
 
-양변을 $(a+b+c)^2$ 으로 나누면 다음이 나온다.
+양변을 $(a+b+c)^2$ 으로 나누면 다음 등식이 나온다.
 
 $$
 OI^2=R^2-\frac{abc}{a+b+c}
@@ -76,11 +79,11 @@ $abc=4RS$ 와 $a+b+c=2S/r$ 을 넣으면 $abc/(a+b+c)=2Rr$ 이다. 직관 절의
 
 ## Euler 부등식의 등호
 
-$R=2r$ 인 것은 정삼각형인 것과 동치다. $R=2r$ 이면 $OI=0$ 이므로 내심이 외심이다. 그러면 $A$ 의 이등분선이 $O$ 를 지나고, $O$ 는 $AB$ 와 $AC$ 에서 거리가 같으므로 두 현 $AB$, $AC$ 의 길이가 같다. 같은 논법을 $B$ 에도 쓰면 세 변이 같다.
+$R=2r$ 일 필요충분조건은 정삼각형이라는 것이다. $R=2r$ 이면 $OI=0$ 이므로 내심이 외심이다. 그러면 $A$ 의 이등분선이 $O$ 를 지나고, $O$ 는 $AB$ 와 $AC$ 에서 거리가 같으므로 두 현 $AB$, $AC$ 의 길이가 같다. 같은 논법을 $B$ 에도 쓰면 세 변이 같다.
 
 ## 변의 길이로 쓴 Euler 부등식
 
-$r=S/s$, $R=abc/(4S)$ 와 [Heron 공식](heron-formula.md) $S^2=s(s-a)(s-b)(s-c)$ 를 넣으면 $R\ge 2r$ 은 다음과 동치다.
+$r=S/s$, $R=abc/(4S)$ 와 [Heron 공식](heron-formula.md) $S^2=s(s-a)(s-b)(s-c)$ 를 넣으면 $R\ge 2r$ 은 다음 부등식과 동치다.
 
 $$
 (b+c-a)(c+a-b)(a+b-c)\le abc
@@ -90,13 +93,13 @@ $8S^2\le abc\thinspace s$ 의 양변을 $s$ 로 나누고 $2(s-a)=b+c-a$ 를 쓰
 
 ## 방접원
 
-$A$ 의 맞은편 변 $BC$ 와 두 변 $AB$, $AC$ 의 연장선에 닿는 원을 $A$ 의 **방접원(excircle)** 이라 하고, 그 중심 $I_a$ 를 **방심(excenter)** 이라 하고, 반지름을 $r_a$ 로 쓴다. 이때 다음이 성립한다.
+$A$ 의 맞은편 변 $BC$ 와 두 변 $AB$, $AC$ 의 연장선에 접하는 원을 $A$ 의 **방접원(excircle)** 이라 하고, 그 중심 $I_a$ 를 **방심(excenter)** 이라 하고, 반지름을 $r_a$ 로 쓴다. 이때 다음 등식이 성립한다.
 
 $$
 OI_a^2=R(R+2r_a)
 $$
 
-증명은 위와 같다. 방심의 무게중심 좌표는 다음과 같다.
+증명은 위와 같은 방법으로 하고, 방심의 다음 무게중심 좌표를 쓴다.
 
 $$
 I_a=\frac{-aA+bB+cC}{b+c-a}
@@ -106,7 +109,7 @@ $$
 
 # 활용
 
-- 두 원 안팎에 놓인 삼각형. 반지름 $R$ 인 원 안에 반지름 $r$ 인 원이 있고 두 중심의 거리 $d$ 가 $d^2=R^2-2Rr$ 를 만족하면, 바깥 원 위의 어느 점에서 시작해 안쪽 원의 접선을 따라가도 세 번 만에 출발점으로 돌아온다. 이것이 [Poncelet 폐형 정리](poncelet-porism.md)의 삼각형 경우이고, 이 공식이 그 조건이다.
+- 두 원 안팎에 놓인 삼각형. 반지름 $R$ 인 원 안에 반지름 $r$ 인 원이 있고 두 중심의 거리 $d$ 가 $d^2=R^2-2Rr$ 를 만족하면, 바깥 원 위의 어느 점에서 시작해 안쪽 원의 접선을 따라가도 세 번 만에 출발점으로 돌아온다. 이 성질은 [Poncelet 폐형 정리](poncelet-porism.md)의 삼각형 경우이고, Euler 삼각형 공식이 그 조건이다.
 - 삼각형 부등식의 증명. 변의 길이로 쓴 Euler 부등식은 세 변의 대칭 다항 부등식이고, [Schur 부등식](schur-inequality.md)의 $t=1$ 경우와 같다. 올림피아드 기하의 길이 부등식은 $R$, $r$, $s$ 를 써서 이 부등식으로 바꿔 증명된다.
 - [Euler 직선](euler-line.md) 문서의 Feuerbach 정리. 구점원의 중심 $N$ 과 내심 사이의 거리 $NI=R/2-r$ 를 계산할 때 $O$, $H$, $I$ 를 같은 무게중심 좌표로 놓고 이 문서와 같은 내적 전개를 쓴다.
 
