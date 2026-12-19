@@ -16,15 +16,14 @@
 
 ## 완비 거리화 가능성
 
-위상공간 $X$ 의 위상을 주는 완비 거리가 존재하면 $X$ 를 **완비 거리화 가능(completely metrizable)** 하다고 한다. 가산 조밀부분집합이 있으면 **가분(separable)** 이라 한다. 가분이고 완비 거리화 가능한 위상공간을 Polish 공간이라 한다.[^1] Sierpiński, Kuratowski, Tarski 등 폴란드 학파가 체계적으로 연구해 이 이름이 붙었다.
+위상공간 $X$ 의 위상을 주는 완비 거리가 존재하면 $X$ 를 **완비 거리화 가능(completely metrizable)** 하다고 한다. 가산 조밀부분집합이 있으면 **가분(separable)** 이라 한다. 가분이고 완비 거리화 가능한 위상공간을 Polish 공간이라 한다[^1]. Sierpiński, Kuratowski, Tarski 등 폴란드 학파가 체계적으로 연구해 이 이름이 생겼다.
 
 ## 예
 
 - $\mathbb R^n$, $\mathbb C^n$, 그 닫힌 부분집합.
 - 가분 [Banach 공간](banach-spaces.md). 상한 노름의 $C(\lbrack 0,1\rbrack)$, $1\le p\lt\infty$ 인 $\ell^p$ 와 $L^p(\lbrack 0,1\rbrack)$.
-- [Cantor 집합](cantor-set.md)과 위상동형인 Cantor 공간(Cantor space) $\mathcal C=\lbrace 0,1\rbrace^{\mathbb N}$ 과 수열 공간 $\mathcal N=\mathbb N^{\mathbb N}$. 둘 다 곱위상을 주고, 두 수열이 처음 달라지는 자리가 $n$ 이면 거리를 $2^{-n}$ 으로 둔다. 기술집합론에서는 $\mathcal N$ 을 Baire 공간(Baire space)이라 부른다. Baire 범주 정리의 Baire 공간과는 다른 뜻이다.
+- [Cantor 집합](cantor-set.md)과 위상동형인 Cantor 공간(Cantor space) $\mathcal C=\lbrace 0,1\rbrace^{\mathbb N}$ 과 수열 공간 $\mathcal N=\mathbb N^{\mathbb N}$. 둘 다 곱위상을 주고, 두 수열이 처음 달라지는 위치가 $n$ 이면 거리를 $2^{-n}$ 으로 둔다. 기술집합론에서는 $\mathcal N$ 을 Baire 공간(Baire space)이라 부른다. Baire 범주 정리의 Baire 공간과는 다른 뜻이다.
 - 콤팩트 거리공간. 콤팩트이면 완비이고 가분이다.
-
 - 직관의 $(0,1)$ 과 무리수 전체.
 
 $\mathbb Q$ 는 직관 절의 논증으로 Polish 공간이 아니다. 상한 노름의 $\ell^\infty$ 는 완비이지만 가분이 아니다.
@@ -33,15 +32,15 @@ $\mathbb Q$ 는 직관 절의 논증으로 Polish 공간이 아니다. 상한 �
 
 ## 부분공간
 
-Polish 공간 $X$ 의 부분집합 $A$ 가 Polish 공간인 것과 $A$ 가 $G\_\delta$ 집합, 곧 열린집합 가산 개의 교집합인 것은 동치다(Alexandrov).
+Polish 공간 $X$ 의 부분집합 $A$ 가 Polish 공간일 필요충분조건은 $A$ 가 $G_\delta$ 집합, 곧 열린집합 가산 개의 교집합이라는 것이다(Alexandrov).
 
-증명의 요지. 열린집합 $U\ne X$ 에서는 다음 $d\_U$ 가 같은 위상을 주는 완비 거리다.
+증명은 열린집합 하나에서 시작한다. 열린집합 $U\ne X$ 에서는 다음 $d_U$ 가 같은 위상을 주는 완비 거리다.
 
 $$
-d\_U(x,y)=d(x,y)+\left\vert \frac{1}{d(x,X\setminus U)}-\frac{1}{d(y,X\setminus U)}\right\vert
+d_U(x,y)=d(x,y)+\left\vert \frac{1}{d(x,X\setminus U)}-\frac{1}{d(y,X\setminus U)}\right\vert
 $$
 
-직관 절의 $(0,1)$ 이 이 경우다. $G\_\delta$ 집합 $\bigcap_n U_n$ 은 $\prod_n U_n$ 의 대각선에 해당하는 닫힌 부분집합과 위상동형이다. 역으로 완비 거리화 가능한 부분집합이 $G\_\delta$ 라는 것은 완비 거리로 잰 진동이 $0$ 인 점의 집합을 보아 얻는다.
+직관 절의 $(0,1)$ 이 이 경우다. 열린집합 $U_n$ 들의 교집합인 $G_\delta$ 집합은 곱공간 $U_0\times U_1\times\cdots$ 의 대각선에 해당하는 닫힌 부분집합과 위상동형이다. 역으로 완비 거리화 가능한 부분집합이 $G_\delta$ 라는 것은 완비 거리로 잰 진동이 $0$ 인 점의 집합을 보아 얻는다.
 
 Polish 공간의 가산 곱과 가산 서로소 합도 Polish 공간이다.
 
@@ -49,7 +48,7 @@ Polish 공간의 가산 곱과 가산 서로소 합도 Polish 공간이다.
 
 공집합이 아닌 Polish 공간은 모두 $\mathcal N$ 의 연속 전사상이다.
 
-증명의 요지. $X$ 를 지름 $1$ 이하인 닫힌집합 가산 개 $F_0,F_1,\dots$ 로 덮고, 각 $F_i$ 를 다시 지름 $1/2$ 이하인 닫힌집합 가산 개로 덮는 일을 되풀이한다. 수열 $(i_0,i_1,\dots)\in\mathcal N$ 에 $F_{i_0}\cap F_{i_0i_1}\cap\cdots$ 의 한 점을 대응시키면 완비성으로 그 점이 존재하고 하나뿐이다.
+증명은 $X$ 를 작은 닫힌집합으로 거듭 덮는 데서 시작한다. $X$ 를 지름 $1$ 이하인 닫힌집합 가산 개 $F_0,F_1,\dots$ 로 덮고, 각 $F_i$ 를 다시 지름 $1/2$ 이하인 닫힌집합 가산 개로 덮는 일을 되풀이한다. 수열 $(i_0,i_1,\dots)\in\mathcal N$ 에 $F_{i_0}\cap F_{i_0i_1}\cap\cdots$ 의 한 점을 대응시키면 완비성으로 그 점이 존재하고 하나뿐이다.
 
 ## Cantor–Bendixson 정리와 기수
 
@@ -71,11 +70,11 @@ Polish 공간 $X$ 는 고립점이 없는 닫힌집합 $P$ 와 가산 열린집�
 
 ## 확률측도의 공간
 
-$S$ 가 Polish 공간이면 $S$ 위의 확률측도 전체는 [약수렴](weak-convergence.md)의 위상으로 다시 Polish 공간이고, Prokhorov 정리(Prokhorov's theorem)로 그 부분집합이 상대콤팩트인 것과 긴밀한(tight) 것이 동치다. [Skorokhod 표현정리](skorokhod-representation.md)와 [de Finetti 정리](de-finetti-theorem.md)도 상태공간을 Polish 공간으로 둔다.
+$S$ 가 Polish 공간이면 $S$ 위의 확률측도 전체는 [약수렴](weak-convergence.md)의 위상으로 다시 Polish 공간이고, Prokhorov 정리(Prokhorov's theorem)로 그 부분집합이 상대콤팩트일 필요충분조건은 긴밀하다(tight)는 것이다. [Skorokhod 표현정리](skorokhod-representation.md)와 [de Finetti 정리](de-finetti-theorem.md)도 상태공간을 Polish 공간으로 둔다.
 
 ## 조건부 분포
 
-$S$ 가 Polish 공간이면 $S$ 값 [확률변수](random-variables.md)의 정칙 조건부 분포가 존재한다. 각 $\omega$ 에서 $A\mapsto P(X\in A\mid\mathcal G)(\omega)$ 가 확률측도가 되도록 [조건부 기댓값](conditional-expectation.md)의 버전을 고를 수 있다. 증명은 Borel 동형 정리로 $S$ 를 $\lbrack 0,1\rbrack$ 의 Borel 부분집합으로 바꾼 뒤 유리수에서의 분포함수를 맞춘다.
+$S$ 가 Polish 공간이면 $S$ 값 [확률변수](random-variables.md)의 정칙 조건부 분포가 존재한다. 각 $\omega$ 에서 $A\mapsto P(X\in A\mid\mathcal G)(\omega)$ 가 확률측도가 되도록 [조건부 기댓값](conditional-expectation.md)의 버전을 고를 수 있다. 증명은 Borel 동형 정리로 $S$ 를 $\lbrack 0,1\rbrack$ 의 Borel 부분집합으로 바꾼 뒤 유리수 점들에서 분포함수를 맞춘다.
 
 [^1]: 이 문서의 정리 전체의 서술은 A. S. Kechris, *Classical Descriptive Set Theory*, Springer Graduate Texts in Mathematics 156 (1995), 3, 6, 7, 15 절.
 

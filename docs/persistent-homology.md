@@ -8,7 +8,7 @@
 
 평면의 정사각형 꼭짓점 네 개 $a=(0,0)$, $b=(1,0)$, $c=(1,1)$, $d=(0,1)$ 을 놓는다. 변의 길이는 $1$ 이고 대각선의 길이는 $\sqrt 2$ 다. 기준 거리 $r$ 을 정해, 거리가 $r$ 이하인 두 점을 선분으로 잇고, 세 점이 서로 모두 이어지면 삼각형을 채우고, 네 점이 서로 모두 이어지면 사면체를 채운다.
 
-$r\lt 1$ 이면 이어진 것이 없어 조각이 넷이다. $r$ 이 $1$ 에 닿으면 네 변이 생겨 조각이 하나가 되고, 네 변이 고리 하나를 이룬다. 대각선이 아직 없으므로 채워진 삼각형이 없고 고리는 구멍으로 남는다. $r$ 이 $\sqrt 2$ 에 닿으면 대각선 둘이 생기고 네 점이 서로 모두 이어지므로 사면체가 채워져 구멍이 사라진다.
+$r\lt 1$ 이면 이어진 것이 없어 조각이 넷이다. $r$ 이 $1$ 에 이르면 네 변이 생겨 조각이 하나가 되고, 네 변이 고리 하나를 이룬다. 대각선이 아직 없으므로 채워진 삼각형이 없고 고리는 구멍으로 남는다. $r$ 이 $\sqrt 2$ 에 이르면 대각선 둘이 생기고 네 점이 서로 모두 이어지므로 사면체가 채워져 구멍이 사라진다.
 
 조각 넷은 $r=0$ 에서 생기고, 그 가운데 셋은 $r=1$ 에서 다른 조각에 합쳐져 사라지며, 하나는 끝까지 남는다. 구멍은 $r=1$ 에서 생겨 $r=\sqrt 2$ 에서 사라진다. 이 기록을 구간으로 적으면 조각은 $\lbrack 0,1)$ 셋과 $\lbrack 0,\infty)$ 하나, 구멍은 $\lbrack 1,\sqrt 2)$ 하나다.
 
@@ -18,17 +18,13 @@ $r\lt 1$ 이면 이어진 것이 없어 조각이 넷이다. $r$ 이 $1$ 에 닿
 
 ## 여과
 
-단체복합체의 증가열 $K_0\subseteq K_1\subseteq\cdots\subseteq K_m$ 을 **여과(filtration)** 라 한다. 실수 $r$ 로 첨자를 붙인 증가족 $(K_r)$ 도 같은 이름으로 부른다. 직관 절의 복합체들은 $r\lt 1$, $1\le r\lt\sqrt 2$, $r\ge\sqrt 2$ 에서 바뀌는 여과다.
+단체복합체의 증가열 $K_0\subseteq K_1\subseteq\cdots\subseteq K_m$ 을 **여과(filtration)** 라 한다. 실수 $r$ 로 첨자를 매긴 증가족 $(K_r)$ 도 같은 이름으로 부른다. 직관 절의 복합체들은 $r\lt 1$, $1\le r\lt\sqrt 2$, $r\ge\sqrt 2$ 에서 바뀌는 여과다.
 
 [거리 공간](metric-spaces.md)의 유한 부분집합 $X$ 와 $r\ge 0$ 에 대해 **Vietoris–Rips 복합체(Vietoris–Rips complex)** $\mathrm{VR}(X,r)$ 은 지름이 $r$ 이하인 $X$ 의 공집합이 아닌 부분집합들을 단체로 하는 단체복합체다. 직관 절의 규칙이 이것이다. $r\le s$ 이면 $\mathrm{VR}(X,r)\subseteq\mathrm{VR}(X,s)$ 이므로 $r$ 을 키우면 여과가 된다.
 
 ## 지속 호몰로지 군
 
-호몰로지는 체 $\mathbb F$ 를 계수로 쓴다. 보통 $\mathbb F=\mathbb Z/2$ 다. $i\le j$ 이면 포함사상 $K_i\hookrightarrow K_j$ 가 선형사상 $f^{i,j}\colon H_k(K_i)\to H_k(K_j)$ 를 유도한다. 그 상을 **지속 호몰로지 군(persistent homology group)** $H_k^{i,j}$ 이라 하고, 차원을 **지속 Betti 수(persistent Betti number)** $\beta_k^{i,j}$ 라 한다.
-
-$$
-H_k^{i,j}=\mathrm{im}\thinspace f^{i,j},\qquad\beta_k^{i,j}=\dim H_k^{i,j}
-$$
+호몰로지는 체 $\mathbb F$ 를 계수로 쓴다. 보통 $\mathbb F=\mathbb Z/2$ 다. $i\le j$ 이면 포함사상 $K_i\hookrightarrow K_j$ 가 선형사상 $f^{i,j}\colon H_k(K_i)\to H_k(K_j)$ 를 유도한다. 그 상 $H_k^{i,j}=\mathrm{im}\thinspace f^{i,j}$ 를 **지속 호몰로지 군(persistent homology group)** 이라 하고, 그 차원 $\beta_k^{i,j}=\dim H_k^{i,j}$ 를 **지속 Betti 수(persistent Betti number)** 라 한다.
 
 $\beta_k^{i,j}$ 는 $K_i$ 에 이미 있던 $k$ 차 류 가운데 $K_j$ 까지 살아남은 것의 수다. 직관 절에서 $\beta_0^{0,1}=1$ 은 조각 넷 가운데 $r=1$ 까지 따로 남는 것이 하나뿐이라는 뜻이다.
 
@@ -42,13 +38,13 @@ $\beta_k^{i,j}$ 는 $K_i$ 에 이미 있던 $k$ 차 류 가운데 $K_j$ 까지 �
 
 ## 구조 정리
 
-체 계수의 유한 여과에서 각 $k$ 의 지속 호몰로지는 구간들의 중복집합 하나로 정해지고, 그 구간 목록은 유일하다(Zomorodian–Carlsson, 2005)[^1]. 지속 Betti 수는 구간 목록으로 다음과 같이 적힌다.
+체 계수의 유한 여과에서 각 $k$ 의 지속 호몰로지는 구간들의 중복집합 하나로 정해지고, 그 구간 목록은 유일하다(Zomorodian–Carlsson, 2005)[^1]. 지속 Betti 수는 구간 목록으로 다음 식처럼 적힌다.
 
 $$
 \beta_k^{i,j}=\char35{}\lbrace\lbrack b,d)\thinspace:\thinspace b\le i,\ j\lt d\rbrace
 $$
 
-증명의 요지. 모든 $H_k(K_i)$ 를 모은 직합에 다항식 $t$ 의 작용을 $f^{i,i+1}$ 로 주면 다항식환 $\mathbb F\lbrack t\rbrack$ 위의 유한생성 등급 가군이 된다. $\mathbb F\lbrack t\rbrack$ 는 주 아이디얼 정역이므로 유한생성 가군의 구조 정리로 $\mathbb F\lbrack t\rbrack$ 의 이동과 $\mathbb F\lbrack t\rbrack/(t^{n})$ 의 이동의 직합으로 분해된다. 앞의 것이 구간 $\lbrack b,\infty)$, 뒤의 것이 구간 $\lbrack b,b+n)$ 이다.
+증명은 지속 호몰로지를 하나의 가군으로 보는 데서 시작한다. 모든 $H_k(K_i)$ 를 모은 직합에 다항식 $t$ 의 작용을 $f^{i,i+1}$ 로 주면 다항식환 $\mathbb F\lbrack t\rbrack$ 위의 유한생성 등급 가군이 된다. $\mathbb F\lbrack t\rbrack$ 는 주 아이디얼 정역이므로 유한생성 가군의 구조 정리로 $\mathbb F\lbrack t\rbrack$ 의 이동과 $\mathbb F\lbrack t\rbrack/(t^{n})$ 의 이동의 직합으로 분해된다. 앞의 것이 구간 $\lbrack b,\infty)$, 뒤의 것이 구간 $\lbrack b,b+n)$ 이다.
 
 ## 경계 행렬의 축약
 
@@ -80,12 +76,13 @@ function reduce(D) {
 
 ## 안정성
 
-두 지속 도형 사이의 **병목 거리(bottleneck distance)** $d_B$ 는 한 도형의 점을 다른 도형의 점이나 대각선 $\lbrace b=d\rbrace$ 위의 점에 일대일로 짝지을 때, 짝지은 두 점의 좌표 차의 최댓값을 가장 작게 한 값이다. 단체마다 들어오는 시점을 주는 두 함수 $f$, $g$ 가 같은 복합체 위의 여과를 정하면 다음이 성립한다(Cohen-Steiner–Edelsbrunner–Harer, 2007)[^3].
+두 지속 도형 사이의 **병목 거리(bottleneck distance)** $d_B$ 는 한 도형의 점을 다른 도형의 점이나 대각선 $\lbrace b=d\rbrace$ 위의 점에 일대일로 짝지을 때, 짝지은 두 점의 좌표 차의 최댓값을 가장 작게 한 값이다. 단체마다 들어오는 시점을 주는 두 함수 $f$, $g$ 가 같은 복합체 위의 여과를 정하면 다음 부등식이 성립한다(Cohen-Steiner–Edelsbrunner–Harer, 2007)[^3].
 
 $$
-d_B\bigl(\mathrm{Dgm}(f),\mathrm{Dgm}(g)\bigr)\le\max_{\sigma}\vert f(\sigma)-g(\sigma)\vert
+d_B\bigl(\mathrm{Dgm}(f),\mathrm{Dgm}(g)\bigr)\le\max\vert f(\sigma)-g(\sigma)\vert
 $$
 
+최댓값은 모든 단체 $\sigma$ 에 걸친다.
 점 집합의 각 점을 $\varepsilon$ 이하만큼 옮기면 두 점 사이의 거리는 $2\varepsilon$ 이하만큼 바뀌므로, Vietoris–Rips 여과의 지속 도형은 병목 거리로 $2\varepsilon$ 이하만큼 움직인다. 측정 오차가 작으면 긴 구간은 긴 구간으로 남고, 도형에서 대각선 가까이 있던 점만 생기거나 없어진다.
 
 # 활용
@@ -95,7 +92,9 @@ $$
 - 시계열. 신호 $x(t)$ 를 지연 좌표 $(x(t),x(t+\tau),\dots,x(t+(m-1)\tau))$ 로 옮긴 점구름은 주기 신호이면 고리 모양이다. 1 차 바코드의 가장 긴 구간의 길이로 주기성의 세기를 잰다.
 
 [^1]: A. Zomorodian, G. Carlsson, "Computing persistent homology", Discrete & Computational Geometry 33 (2005), 249–274.
+
 [^2]: H. Edelsbrunner, D. Letscher, A. Zomorodian, "Topological persistence and simplification", Discrete & Computational Geometry 28 (2002), 511–533.
+
 [^3]: D. Cohen-Steiner, H. Edelsbrunner, J. Harer, "Stability of persistence diagrams", Discrete & Computational Geometry 37 (2007), 103–120.
 
 # 연관 문서

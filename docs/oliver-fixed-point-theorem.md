@@ -22,13 +22,13 @@
 
 Smith 정리(Smith theorem)는 $p$-군 $P$ 가 $\mathbb Z/p$-비순환인 유한 단체 복합체 $X$ 에 단체적으로 작용하면 $X^P$ 도 $\mathbb Z/p$-비순환이고, 특히 비어 있지 않다는 것이다[^2]. 선분의 예에서 $X^{\mathbb Z/2}$ 는 점 하나라 $\mathbb Z/2$-비순환이다.
 
-증명의 요지는 다음이다. $p$-군 $P$ 는 위수 $p$ 의 중심 부분군 $Z$ 를 가지고 $X^P=(X^Z)^{P/Z}$ 이므로, 위수에 대한 귀납법으로 위수 $p$ 의 순환군에 대해 증명하면 된다. 고정되지 않은 단체는 크기 $p$ 의 궤도로 나뉜다. [사슬 복합체](chain-complexes.md)를 고정된 부분과 자유로운 부분으로 나누고 $\mathbb Z/p$ 계수에서 두 부분의 호몰로지를 잇는 Smith 완전열(Smith sequence)로 결론이 나온다.
+증명은 위수 $p$ 의 순환군으로 줄이는 데서 시작한다. $p$-군 $P$ 는 위수 $p$ 의 중심 부분군 $Z$ 를 가지고 $X^P=(X^Z)^{P/Z}$ 이므로, 위수에 대한 귀납법으로 위수 $p$ 의 순환군에 대해 증명하면 된다. 고정되지 않은 단체는 크기 $p$ 의 궤도로 나뉜다. [사슬 복합체](chain-complexes.md)를 고정된 부분과 자유로운 부분으로 나누고 $\mathbb Z/p$ 계수에서 두 부분의 호몰로지를 잇는 Smith 완전열(Smith sequence)로 결론이 나온다.
 
 ## Oliver 정리
 
 Oliver 정리는 유한군 $G$ 가 $p$-군인 정규부분군 $P$ 를 가지고 $G/P$ 가 순환군이며, $G$ 가 $\mathbb Z/p$-비순환인 유한 단체 복합체 $X$ 에 단체적으로 작용하면 $\chi(X^G)=1$ 이라는 것이다[^1].
 
-증명의 요지는 다음이다. $Y=X^P$ 는 Smith 정리로 $\mathbb Z/p$-비순환이다. 보편 계수 정리로 $Y$ 의 정수 계수 축소 호몰로지는 자유 부분의 계수(rank)가 $0$ 이므로 유리수 계수 축소 호몰로지가 $0$ 이다.
+증명은 $P$ 의 고정점 집합에서 시작한다. $Y=X^P$ 는 Smith 정리로 $\mathbb Z/p$-비순환이다. 보편 계수 정리로 $Y$ 의 정수 계수 축소 호몰로지는 자유 부분의 계수(rank)가 $0$ 이므로 유리수 계수 축소 호몰로지가 $0$ 이다.
 
 $G/P$ 의 생성원 $g$ 가 $Y$ 에 작용하고 $Y^g=X^G$ 다. 유리수 계수의 Lefschetz 수는 $0$ 차의 대각합 $1$ 뿐이다.
 
@@ -36,13 +36,14 @@ $G/P$ 의 생성원 $g$ 가 $Y$ 에 작용하고 $Y^g=X^G$ 다. 유리수 계수
 
 ## 군의 조건
 
-Oliver 는 다음도 보였다. $G$ 가 정규부분군 $P\trianglelefteq H\trianglelefteq G$ 로 $P$ 는 $p$-군, $H/P$ 는 순환군, $G/H$ 는 $q$-군인 꼴($p,q$ 는 소수)이 아니면, $G$ 가 고정점 없이 작용하는 유한 축약 가능 복합체가 있다[^1].
+Oliver 는 이 조건이 꼭 필요하다는 것도 보였다. $G$ 가 정규부분군 $P\trianglelefteq H\trianglelefteq G$ 로 $P$ 는 $p$-군, $H/P$ 는 순환군, $G/H$ 는 $q$-군인 꼴($p,q$ 는 소수)이 아니면, $G$ 가 고정점 없이 작용하는 유한 축약 가능 복합체가 있다[^1].
 
 # 활용
 
 - [Aanderaa–Karp–Rosenberg 추측](evasiveness-conjecture.md). J. Kahn, M. Saks, D. Sturtevant 는 회피적(evasive)이 아닌 단조 그래프 성질의 복합체가 축약 가능함을 보이고, $n$ 이 소수의 거듭제곱일 때 [유한체](finite-fields.md)의 아핀 변환군에 이 정리를 적용해 고정점이 있다는 결론으로 모순을 만들었다.
 
 [^1]: R. Oliver, "Fixed-point sets of group actions on finite acyclic complexes", Commentarii Mathematici Helvetici 50 (1975), 155–177.
+
 [^2]: P. A. Smith, "Fixed-point theorems for periodic transformations", American Journal of Mathematics 63 (1941), 1–8.
 
 # 연관 문서
