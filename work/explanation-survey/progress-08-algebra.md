@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 157 / 296. 다음 문서는 158번 stewart-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 167 / 296. 다음 문서는 168번 group-cohomology.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -165,6 +165,16 @@
 | spherical-harmonics | 반정수 j 범위 수정, qquad 넷, 표시식 합 한계, 인라인 frac 과 합, 표시식 뒤 조사 넷, 이중 조사 둘 |
 | steinberg-representation | 대각화를 반단순으로 수정, Borel–Serre 건물을 유리수 위로 수정, GL 밑줄, Ind 첨자, 표시식 합 한계, qquad, 붙 |
 | alvis-curtis-duality | Lusztig 유도의 부호 ε 문장 추가, GL 밑줄, 표시식 합 한계, 이중 조사 둘 |
+| stewart-theorem | qquad 둘, 다음이 셋, 표시식 뒤 문장 정리, 체바 선분을 Ceva 선분으로 |
+| steiner-lehmus-theorem | aligned, qquad, 증명 표지, 다음이 둘, 동치 문장, 활용 앞 빈 줄 |
+| quasirandom-groups | Z_n 을 Z/n 으로, PSL·SL 밑줄, 정리 표지, 증명의 요지, 인라인 합, 동치 문장, 이중 조사, 주석 빈 줄 |
+| tannaka-duality | 반전가능 층을 perverse 층으로 수정, 섬유함자 없을 때 문장 수정, Rep·Vec 첨자, 표시식 뒤 조사 넷, ∎ 둘, 주석 빈 줄 |
+| formal-laurent-series | 인라인 합 다수, 표시식 합 한계, qquad 둘, 괄호 뒤 밑줄, ∎, 다음이, 다음을, 이중 조사 |
+| tensor-products | 정의·정리 표지, 증명의 요지, qquad 다섯, quad, text, 표시식 뒤 조사 일곱, 표시식 직합 한계, Hom·Tor 첨자, 이중 조사 셋 |
+| derived-functors | 보편계수 정리의 Tor 위치를 오른쪽 항으로 수정, 사영 차원 정의 수정, qquad, Tor·Ext·Hom 첨자, 동치 문장 셋, 자리 둘 |
+| clifford-algebras | 정리 표지 넷, 증명의 요지 넷, ∎ 넷, 홀수 차원 주기성 진술 명확화, 인라인 합, 표시식 합 한계, Cl 첨자, 이중 조사 |
+| flat-modules | 동치 문장 여섯, Tor 첨자, 국소화 밑줄, 인라인 frac, 완비화 아이디얼 명시 |
+| flag-varieties | 밑줄 이스케이프 다수, char35 를 vert 로, 표시식 합·곱 한계, qquad, 표시식 뒤 조사 넷, 이중 조사 둘, 다음과 같다 |
 
 ## 남긴 문제
 

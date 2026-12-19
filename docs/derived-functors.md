@@ -8,13 +8,13 @@
 
 짧은 완전열 $0 \to A \to B \to C \to 0$ 에 함자 $F$ 를 적용하면 완전성이 한쪽 끝에서 깨진다. $F = - \otimes_{\mathbb Z} \mathbb Z/2\mathbb Z$ 와 곱하기 $2$ 로 주어지는 열 $0 \to \mathbb Z \to \mathbb Z \to \mathbb Z/2\mathbb Z \to 0$ 이 그 예다. 적용 결과는 $\mathbb Z/2\mathbb Z \to \mathbb Z/2\mathbb Z \to \mathbb Z/2\mathbb Z \to 0$ 이고 첫 사상이 영사상이므로 왼쪽 끝의 단사성이 깨진다.
 
-깨진 자리에 무엇을 놓으면 완전열이 이어지는지가 유도 함자가 답하는 물음이다. 위 예에서 그 자리에 놓이는 가군이 $\mathrm{Tor}\_1^{\mathbb Z}(\mathbb Z/2\mathbb Z, \mathbb Z/2\mathbb Z) \cong \mathbb Z/2\mathbb Z$ 다. [사영가군](projective-modules.md) 위에서는 $\mathrm{Hom}$ 이 완전하고 자유가군 위에서는 텐서곱이 완전하므로, 함자를 가군에 직접 적용하는 대신 그런 가군들의 완전열로 덮어 덮개에 적용한 뒤 호몰로지를 취한다.
+깨진 곳에 무엇을 놓으면 완전열이 이어지는지가 유도 함자가 답하는 물음이다. 위 예에서 그곳에 놓이는 가군이 $\mathop{\mathrm{Tor}}\nolimits_1^{\mathbb Z}(\mathbb Z/2\mathbb Z, \mathbb Z/2\mathbb Z) \cong \mathbb Z/2\mathbb Z$ 다. [사영가군](projective-modules.md) 위에서는 $\mathrm{Hom}$ 이 완전하고 자유가군 위에서는 텐서곱이 완전하므로, 함자를 가군에 직접 적용하는 대신 그런 가군들의 완전열로 덮어 덮개에 적용한 뒤 호몰로지를 취한다.
 
 # 정의
 
 ## 사영 분해
 
-가군 $M$ 의 **사영 분해(projective resolution)** 는 각 $P_n$ 이 사영가군인 완전열이다.
+가군 $M$ 의 **사영 분해(projective resolution)** 는 각 $P_n$ 이 사영가군인 다음 꼴의 완전열이다.
 
 $$
 \cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \xrightarrow{\varepsilon} M \to 0
@@ -44,17 +44,20 @@ $$
 R^nG(M) = H^n\bigl(G(I^\bullet)\bigr)
 $$
 
-$G=\mathrm{Hom}\_{\mathbb Z}(\mathbb Z/2\mathbb Z,-)$, $M=\mathbb Z$ 이면 위의 단사 분해에서 $G(\mathbb Q)=0$ 이고 $G(\mathbb Q/\mathbb Z)\cong\mathbb Z/2\mathbb Z$ 다. 후자는 $1$ 을 $1/2$ 로 보내는 사상이 생성한다. 그래서 $R^0G(\mathbb Z)=0$, $R^1G(\mathbb Z)\cong\mathbb Z/2\mathbb Z$ 다.
+$G=\mathop{\mathrm{Hom}}\nolimits_{\mathbb Z}(\mathbb Z/2\mathbb Z,-)$, $M=\mathbb Z$ 이면 위의 단사 분해에서 $G(\mathbb Q)=0$ 이고 $G(\mathbb Q/\mathbb Z)\cong\mathbb Z/2\mathbb Z$ 다. 후자는 $1$ 을 $1/2$ 로 보내는 사상이 생성한다. 그래서 $R^0G(\mathbb Z)=0$, $R^1G(\mathbb Z)\cong\mathbb Z/2\mathbb Z$ 다.
 
 ## Tor 와 Ext
 
 환 $R$ 위의 두 가군 $M, N$ 에 대해 **Tor** 와 **Ext** 는 다음 유도 함자다.
 
 $$
-\mathrm{Tor}\_n^R(M, N) = L_n(- \otimes_R N)(M), \qquad \mathrm{Ext}\_R^n(M, N) = R^n \mathrm{Hom}\_R(M, -)(N)
+\begin{gathered}
+\mathop{\mathrm{Tor}}\nolimits_n^R(M, N) = L_n(- \otimes_R N)(M)\cr
+\mathop{\mathrm{Ext}}\nolimits_R^n(M, N) = R^n \mathop{\mathrm{Hom}}\nolimits_R(M, -)(N)
+\end{gathered}
 $$
 
-위의 두 계산이 $\mathrm{Tor}\_1^{\mathbb Z}(\mathbb Z/2\mathbb Z,\mathbb Z/2\mathbb Z)\cong\mathbb Z/2\mathbb Z$ 와 $\mathrm{Ext}^1\_{\mathbb Z}(\mathbb Z/2\mathbb Z,\mathbb Z)\cong\mathbb Z/2\mathbb Z$ 다.
+위의 두 계산이 $\mathop{\mathrm{Tor}}\nolimits_1^{\mathbb Z}(\mathbb Z/2\mathbb Z,\mathbb Z/2\mathbb Z)\cong\mathbb Z/2\mathbb Z$ 와 $\mathop{\mathrm{Ext}}\nolimits^1_{\mathbb Z}(\mathbb Z/2\mathbb Z,\mathbb Z)\cong\mathbb Z/2\mathbb Z$ 다.
 
 # 성질
 
@@ -66,7 +69,7 @@ $$
 
 두 사영 분해 사이에는 항등사상을 덮는 사슬 사상이 존재하고, 그런 사슬 사상은 사슬 호모토피를 무시하면 유일하다. 가법 함자는 사슬 호모토피를 보존하므로 호몰로지가 같다. 따라서 $L_nF(M)$ 은 분해의 선택에 무관하다. $\mathrm{Ext}$ 는 둘째 변수의 단사 분해 대신 첫째 변수의 사영 분해로도 계산되며 두 결과가 자연동형이다.
 
-증명의 요지는 사영성의 올림 성질이다. $P_n$ 이 사영이므로 전사 위로 가는 사상은 항상 올라가고, 두 올림의 차는 다음 단계에서 호모토피를 준다.
+증명은 사영성의 올림 성질로 한다. $P_n$ 이 사영이므로 전사 위로 가는 사상은 항상 올라가고, 두 올림의 차는 다음 단계에서 호모토피를 준다.
 
 ## 0 차 항
 
@@ -82,7 +85,7 @@ $$
 \cdots \to L_1F(C) \to F(A) \to F(B) \to F(C) \to 0
 $$
 
-왼쪽 완전 $G$ 에 대해서는 방향이 반대인 열을 얻는다.
+왼쪽 완전 $G$ 에 대해서는 방향이 반대인 다음 열을 얻는다.
 
 $$
 0 \to G(A) \to G(B) \to G(C) \to R^1G(A) \to \cdots
@@ -92,35 +95,35 @@ $$
 
 ## Tor 의 대칭성
 
-$\mathrm{Tor}\_n^R(M, N) \cong \mathrm{Tor}\_n^R(N, M)$ 이 성립한다. 첫 변수를 분해하든 둘째 변수를 분해하든 같은 값을 얻는다는 사실에서 따라오며, 두 분해를 동시에 쓴 이중 복합체의 전체 복합체를 두 방향으로 계산하면 증명된다.
+$\mathop{\mathrm{Tor}}\nolimits_n^R(M, N) \cong \mathop{\mathrm{Tor}}\nolimits_n^R(N, M)$ 이 성립한다. 첫 변수를 분해하든 둘째 변수를 분해하든 같은 값을 얻는다는 사실에서 따라오며, 두 분해를 동시에 쓴 이중 복합체의 전체 복합체를 두 방향으로 계산하면 증명된다.
 
-정수환 위의 유한생성 가군에서는 값이 명시적이다.
+정수환 위의 유한생성 가군에서는 값이 다음 식으로 명시적으로 주어진다.
 
 $$
-\mathrm{Tor}\_1^{\mathbb Z}(\mathbb Z/m\mathbb Z, \mathbb Z/n\mathbb Z) \cong \mathbb Z/\gcd(m, n)\mathbb Z
+\mathop{\mathrm{Tor}}\nolimits_1^{\mathbb Z}(\mathbb Z/m\mathbb Z, \mathbb Z/n\mathbb Z) \cong \mathbb Z/\gcd(m, n)\mathbb Z
 $$
 
-$n \ge 2$ 에서는 $\mathrm{Tor}\_n^{\mathbb Z} = 0$ 이다. $\mathbb Z$ 가 주 [아이디얼](ideals-quotient-rings.md) 정역이라 모든 가군이 길이 1 의 자유 분해를 가지기 때문이다.
+$n \ge 2$ 에서는 $\mathop{\mathrm{Tor}}\nolimits_n^{\mathbb Z} = 0$ 이다. $\mathbb Z$ 가 주 [아이디얼](ideals-quotient-rings.md) 정역이라 모든 가군이 길이 1 의 자유 분해를 가지기 때문이다.
 
 ## 소멸을 쓴 특성화
 
 유도 함자의 소멸이 가군의 성질을 판정한다.
 
-- $M$ 이 평탄가군인 것과 모든 $N$ 에 대해 $\mathrm{Tor}\_1^R(M, N) = 0$ 인 것이 동치다.
-- $M$ 이 사영가군인 것과 모든 $N$ 에 대해 $\mathrm{Ext}\_R^1(M, N) = 0$ 인 것이 동치다.
-- $N$ 이 단사가군인 것과 모든 $M$ 에 대해 $\mathrm{Ext}\_R^1(M, N) = 0$ 인 것이 동치다.
+- $M$ 이 평탄가군일 필요충분조건은 모든 $N$ 에 대해 $\mathop{\mathrm{Tor}}\nolimits_1^R(M, N) = 0$ 이라는 것이다.
+- $M$ 이 사영가군일 필요충분조건은 모든 $N$ 에 대해 $\mathop{\mathrm{Ext}}\nolimits_R^1(M, N) = 0$ 이라는 것이다.
+- $N$ 이 단사가군일 필요충분조건은 모든 $M$ 에 대해 $\mathop{\mathrm{Ext}}\nolimits_R^1(M, N) = 0$ 이라는 것이다.
 
-$M$ 의 사영 차원은 $\mathrm{Ext}\_R^n(M, -)$ 이 소멸하기 시작하는 가장 작은 $n$ 이고, 환 $R$ 의 대역 차원은 모든 가군의 사영 차원의 상한이다. 대역 차원이 $0$ 인 환이 [반단순환](semisimple-rings.md)이다.
+$M$ 의 사영 차원은 $\mathop{\mathrm{Ext}}\nolimits_R^{n+1}(M, -)$ 이 모두 $0$ 이 되는 가장 작은 $n$ 이고, 환 $R$ 의 대역 차원은 모든 가군의 사영 차원의 상한이다. 대역 차원이 $0$ 인 환이 [반단순환](semisimple-rings.md)이다.
 
 ## 확대의 분류
 
-$\mathrm{Ext}\_R^1(C, A)$ 의 원소는 $0 \to A \to B \to C \to 0$ 꼴 확대의 동치류와 일대일로 대응하며, 영원소가 분열 확대에 대응한다.[^1] 이 대응이 기호 $\mathrm{Ext}$ 의 이름을 설명한다.
+$\mathop{\mathrm{Ext}}\nolimits_R^1(C, A)$ 의 원소는 $0 \to A \to B \to C \to 0$ 꼴 확대의 동치류와 일대일로 대응하며, 영원소가 분열 확대에 대응한다[^1]. 이 대응이 기호 $\mathrm{Ext}$ 의 이름을 설명한다.
 
 # 활용
 
-- **보편계수 정리.** 사슬 복합체의 정수 계수 호몰로지에서 임의 계수 호몰로지를 얻는 짧은 완전열의 가운데 항에 $\mathrm{Tor}\_1^{\mathbb Z}$ 항이 들어간다. 계수를 바꿀 때 생기는 비틀림 보정이 이 항이다.
-- **군 [코호몰로지](cohomology.md).** 군 $G$ 의 코호몰로지는 [군환](group-rings.md) 위의 $\mathrm{Ext}$ 로 정의한다. $H^n(G, M) = \mathrm{Ext}\_{\mathbb Z G}^n(\mathbb Z, M)$ 이고, $H^2$ 가 [군의 확대](group-extensions.md)를 분류한다.
-- **평탄성 판정.** 가군의 평탄성을 직접 검사하는 대신 $\mathrm{Tor}\_1$ 의 소멸을 확인한다. [국소화](localization-rings.md)가 평탄이라는 사실을 이 판정으로 보인다.
+- **보편계수 정리.** 사슬 복합체의 정수 계수 호몰로지에서 임의 계수 호몰로지를 얻는 짧은 완전열의 오른쪽 항이 $\mathop{\mathrm{Tor}}\nolimits_1^{\mathbb Z}$ 항이다. 계수를 바꿀 때 생기는 비틀림 보정이 이 항이다.
+- **군 [코호몰로지](cohomology.md).** 군 $G$ 의 코호몰로지는 [군환](group-rings.md) 위의 $\mathrm{Ext}$ 로 정의한다. $H^n(G, M) = \mathop{\mathrm{Ext}}\nolimits_{\mathbb Z G}^n(\mathbb Z, M)$ 이고, $H^2$ 가 [군의 확대](group-extensions.md)를 분류한다.
+- **평탄성 판정.** 가군의 평탄성을 직접 검사하는 대신 $\mathop{\mathrm{Tor}}\nolimits_1$ 의 소멸을 확인한다. [국소화](localization-rings.md)가 평탄이라는 사실을 이 판정으로 보인다.
 - **국소환의 차원 이론.** [Noether 환](noetherian-rings.md)의 국소환에서 정칙성은 유한 대역 차원과 동치이고, 증명에 [Koszul 복합체](koszul-complex.md)로 계산한 $\mathrm{Tor}$ 을 쓴다.
 
 [^1]: Weibel, *An Introduction to Homological Algebra*, Cambridge University Press, 1994, 3.4 절.
