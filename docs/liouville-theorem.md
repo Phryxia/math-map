@@ -6,7 +6,7 @@
 
 # 직관
 
-[정칙함수](holomorphic-functions.md)는 원 안의 값이 원 둘레의 값으로 정해진다. Cauchy 적분 공식을 미분하면 중심 $a$ 에서의 도함수는 반지름 $R$ 인 원 둘레의 값의 평균을 $R$ 로 나눈 꼴이다.
+[정칙함수](holomorphic-functions.md)는 원 안의 값이 원 둘레의 값으로 정해진다. Cauchy 적분 공식을 미분하면 중심 $a$ 의 도함수는 반지름 $R$ 인 원 둘레의 값의 평균을 $R$ 로 나눈 꼴이다.
 
 원 둘레에서 $\vert f\vert$ 가 $M$ 을 넘지 않으면 $\vert f'(a)\vert\le M/R$ 이다. $f$ 가 평면 전체에서 정칙이면 원을 얼마든지 크게 그릴 수 있다. $M$ 이 $R$ 에 상관없이 하나로 정해져 있으면 $R$ 을 키울수록 $M/R$ 이 $0$ 으로 가고, $f'(a)=0$ 이다. 모든 점에서 도함수가 $0$ 이므로 $f$ 는 상수다.
 
@@ -26,7 +26,7 @@ $\sin z$ 에서는 이 논증이 막힌다. 반지름 $R$ 인 원 위의 $\vert\
 
 ## Cauchy 부등식
 
-$f$ 가 중심 $a$, 반지름 $R$ 인 닫힌 원판을 포함하는 영역에서 정칙이고 원 둘레에서 $\vert f\vert\le M$ 이면 다음이 성립한다[^1].
+$f$ 가 중심 $a$, 반지름 $R$ 인 닫힌 원판을 포함하는 영역에서 정칙이고 원 둘레에서 $\vert f\vert\le M$ 이면 다음 부등식이 성립한다[^1].
 
 $$
 \vert f^{(k)}(a)\vert\le\frac{k!\thinspace M}{R^k}
@@ -38,13 +38,13 @@ Cauchy 적분 공식을 $k$ 번 미분한 식에서 적분의 절댓값을 원 �
 
 유계인 전해석함수는 상수다[^1].
 
-증명의 요지. $\vert f\vert\le M$ 이면 모든 $a$ 와 모든 $R$ 에서 Cauchy 부등식으로 $\vert f'(a)\vert\le M/R$ 이고, $R\to\infty$ 로 $f'(a)=0$ 이다. 복소평면은 연결되어 있으므로 $f$ 는 상수다.
+증명은 Cauchy 부등식에서 반지름을 키우는 것이다. $\vert f\vert\le M$ 이면 모든 $a$ 와 모든 $R$ 에서 Cauchy 부등식으로 $\vert f'(a)\vert\le M/R$ 이고, $R\to\infty$ 로 $f'(a)=0$ 이다. 복소평면은 연결되어 있으므로 $f$ 는 상수다.
 
 ## 다항식 증가
 
 어떤 $C$ 와 정수 $n\ge 0$ 에 대해 $\vert f(z)\vert\le C(1+\vert z\vert)^n$ 인 전해석함수는 차수가 $n$ 이하인 다항식이다.
 
-증명의 요지. 중심 $a$, 반지름 $R$ 인 원 위에서 $\vert z\vert\le\vert a\vert+R$ 이므로 Cauchy 부등식에 $k=n+1$ 을 넣으면 다음이 나온다.
+증명은 Cauchy 부등식을 $n+1$ 계 도함수에 쓰는 것이다. 중심 $a$, 반지름 $R$ 인 원 위에서 $\vert z\vert\le\vert a\vert+R$ 이므로 Cauchy 부등식에 $k=n+1$ 을 넣으면 다음 부등식이 나온다.
 
 $$
 \vert f^{(n+1)}(a)\vert\le\frac{(n+1)!\thinspace C(1+\vert a\vert+R)^n}{R^{n+1}}
@@ -64,7 +64,7 @@ $$
 - [타원함수](elliptic-functions.md). 두 방향으로 주기를 갖는 전해석함수는 주기 평행사변형 위의 값이 전부이므로 유계이고 상수다. 그래서 상수가 아닌 타원함수는 극을 가져야 한다.
 - [Banach 대수](banach-algebras.md)의 스펙트럼. 복소 Banach 대수의 원소 $a$ 의 스펙트럼이 비어 있으면 $\lambda\mapsto(a-\lambda)^{-1}$ 에 [Hahn–Banach 정리](hahn-banach-theorem.md)가 주는 선형범함수를 합성한 함수가 유계인 전해석함수가 되어 $0$ 이다. 그래서 스펙트럼은 비어 있지 않다.
 
-[^1]: E. M. Stein, R. Shakarchi, Complex Analysis, Princeton Lectures in Analysis II, Princeton University Press 2003, Chapter 2 §4 — Cauchy 부등식, Liouville 정리, 대수학의 기본정리.
+[^1]: E. M. Stein, R. Shakarchi, Complex Analysis, Princeton Lectures in Analysis II, Princeton University Press 2003, Chapter 2 §4. Cauchy 부등식, Liouville 정리, 대수학의 기본정리를 다룬다.
 
 # 연관 문서
 

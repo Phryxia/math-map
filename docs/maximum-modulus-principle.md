@@ -22,7 +22,7 @@ $f$ 가 영역 $\Omega$ 에서 [정칙함수](holomorphic-functions.md)일 때, 
 
 ## 평균값 등식
 
-$f$ 가 닫힌 원판 $\vert z-a\vert\le r$ 을 포함하는 열린집합에서 정칙이면 다음이 성립한다.
+$f$ 가 닫힌 원판 $\vert z-a\vert\le r$ 을 포함하는 열린집합에서 정칙이면 다음 등식이 성립한다.
 
 $$
 f(a)=\frac{1}{2\pi}\int_0^{2\pi}f(a+re^{i\theta})\thinspace d\theta
@@ -32,15 +32,15 @@ Cauchy 적분 공식에 $z=a+re^{i\theta}$, $dz=ire^{i\theta}d\theta$ 를 넣으
 
 ## 최대 절댓값 원리
 
-*정리.* $f$ 가 영역 $\Omega$ 에서 정칙이고 $\vert f\vert$ 가 어떤 점 $a\in\Omega$ 에서 국소 최대이면 $f$ 는 $\Omega$ 에서 상수다[^1].
+$f$ 가 영역 $\Omega$ 에서 정칙이고 $\vert f\vert$ 가 어떤 점 $a\in\Omega$ 에서 국소 최대이면 $f$ 는 $\Omega$ 에서 상수다[^1].
 
-*증명의 요지.* $a$ 근방의 작은 반지름 $r$ 마다 평균값 등식에서 다음이 성립한다.
+증명은 평균값 등식에서 시작한다. $a$ 근방의 작은 반지름 $r$ 마다 평균값 등식에서 다음 부등식이 성립한다.
 
 $$
 \vert f(a)\vert\le\frac{1}{2\pi}\int_0^{2\pi}\vert f(a+re^{i\theta})\vert\thinspace d\theta\le\vert f(a)\vert
 $$
 
-두 부등식이 모두 등호이므로 원 위에서 $\vert f\vert=\vert f(a)\vert$ 다. 그러므로 $\vert f\vert$ 는 $a$ 의 근방에서 상수이고, Cauchy–Riemann 방정식에서 $f$ 가 그 근방에서 상수다. [해석적 연속](analytic-continuation.md)의 항등정리로 $f$ 는 $\Omega$ 전체에서 상수다. ∎
+두 부등식이 모두 등호이므로 원 위에서 $\vert f\vert=\vert f(a)\vert$ 다. 그러므로 $\vert f\vert$ 는 $a$ 의 근방에서 상수이고, Cauchy–Riemann 방정식에서 $f$ 가 그 근방에서 상수다. [해석적 연속](analytic-continuation.md)의 항등정리로 $f$ 는 $\Omega$ 전체에서 상수다.
 
 ## 유계 영역의 꼴
 
@@ -54,7 +54,7 @@ $f$ 가 영역에서 정칙이고 영점이 없으면 $1/f$ 에 정리를 적용
 
 ## Hadamard 세 원 정리
 
-$f$ 가 고리 $r\_1\lt\vert z\vert\lt r\_2$ 를 포함하는 닫힌 고리에서 정칙이고 $M(r)=\max\_{\vert z\vert=r}\vert f(z)\vert$ 로 두면, $\log M(r)$ 은 $\log r$ 의 볼록함수다(Hadamard three-circle theorem)[^1]. 증명은 실수 $\lambda$ 를 골라 $\vert z\vert^\lambda\vert f(z)\vert$ 의 최댓값을 두 경계원에서 같게 만든 뒤 최대 절댓값 원리를 쓴다.
+$f$ 가 닫힌 고리 $r_1\le\vert z\vert\le r_2$ 를 포함하는 열린집합에서 정칙이라 하자. 원 $\vert z\vert=r$ 위의 $\vert f\vert$ 의 최댓값을 $M(r)$ 로 두면, $\log M(r)$ 은 $\log r$ 의 볼록함수다(Hadamard three-circle theorem)[^1]. 증명은 실수 $\lambda$ 를 골라 $\vert z\vert^\lambda\vert f(z)\vert$ 의 최댓값을 두 경계원에서 같게 만든 뒤 최대 절댓값 원리를 쓴다.
 
 # 활용
 
@@ -64,7 +64,7 @@ $f$ 가 고리 $r\_1\lt\vert z\vert\lt r\_2$ 를 포함하는 닫힌 고리에�
 - [Rouché 정리](rouche-theorem.md)에서 나오는 열린 사상 성질은 이 원리의 다른 증명을 준다. 상이 열린집합이면 $\vert f\vert$ 가 더 큰 값을 근방에서 취한다.
 - [Baker 정리](baker-theorem.md)의 증명은 보조 함수에 이 원리를 반복 적용해 영점의 수를 늘린다.
 
-[^1]: J. B. Conway, *Functions of One Complex Variable I*, 2nd ed., Springer, 1978, Chapter VI §1, §3 — 최대 절댓값 원리와 Hadamard 세 원 정리.
+[^1]: J. B. Conway, *Functions of One Complex Variable I*, 2nd ed., Springer, 1978, Chapter VI §1, §3. 최대 절댓값 원리와 Hadamard 세 원 정리를 다룬다.
 
 # 연관 문서
 

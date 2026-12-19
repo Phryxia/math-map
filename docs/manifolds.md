@@ -2,27 +2,23 @@
 
 # 개요
 
-**다양체(manifold)** 는 국소적으로 Euclidean 공간과 구별할 수 없는 [위상 공간](topology.md)이다. 구면 위의 함수를 미분하려면 좌표가 필요한데, 구면은 평면 위에 한 장으로 펼 수 없어 전체를 덮는 좌표계 하나를 잡을 수 없다. 다양체는 작은 영역마다 좌표계를 붙이고 겹치는 부분에서 좌표 변환이 맞물리도록 요구해, 이런 대상에서도 미분을 정의한다.
+**다양체(manifold)** 는 국소적으로 Euclidean 공간과 구별할 수 없는 [위상 공간](topology.md)이다. 구면 위의 함수를 미분하려면 좌표가 필요한데, 구면은 평면 위에 한 장으로 펼 수 없어 전체를 덮는 좌표계 하나를 잡을 수 없다. 다양체는 작은 영역마다 좌표계를 정하고 겹치는 부분에서 좌표 변환이 맞물리도록 요구해, 이런 대상에서도 미분을 정의한다.
 
 # 직관
 
-지구 표면의 한 점 근처는 평면과 구별되지 않는다. 지도책은 지구 전체를 여러 장의 평면 지도로 덮고, 겹치는 지역에서 한 지도의 좌표를 다른 지도의 좌표로 옮기는 규칙을 적어 둔다. 다양체를 다룰 때 쓰는 것도 이 둘, 곧 낱장의 지도와 겹치는 자리의 변환 규칙이다.
+지구 표면의 한 점 근처는 평면과 구별되지 않는다. 지도책은 지구 전체를 여러 장의 평면 지도로 덮고, 겹치는 지역에서 한 지도의 좌표를 다른 지도의 좌표로 옮기는 규칙을 적어 둔다. 다양체를 다룰 때 쓰는 것도 이 둘, 곧 낱장의 지도와 겹치는 곳의 변환 규칙이다.
 
-원 $x^2+y^2=1$ 전체를 하나의 좌표로 덮으려 하면 시작점과 끝점이 붙어 실패한다. 북극 $(0,1)$ 을 뺀 조각은 북극에서 쏜 직선이 $x$ 축과 만나는 점 $u=x/(1-y)$ 로 직선 전체에 펼쳐지고, 남극 $(0,-1)$ 을 뺀 조각은 $v=x/(1+y)$ 로 펼쳐진다. 두 조각이 겹치는 곳에서는 $uv=x^2/(1-y^2)=1$ 이므로 $v=1/u$ 다.
+원 $x^2+y^2=1$ 전체를 하나의 좌표로 덮으려 하면 시작점과 끝점이 같은 점이 되어 실패한다. 북극 $(0,1)$ 을 뺀 조각은 북극에서 쏜 직선이 $x$ 축과 만나는 점 $u=x/(1-y)$ 로 직선 전체에 펼쳐지고, 남극 $(0,-1)$ 을 뺀 조각은 $v=x/(1+y)$ 로 펼쳐진다. 두 조각이 겹치는 곳에서는 $uv=x^2/(1-y^2)=1$ 이므로 $v=1/u$ 다.
 
 좌표를 바꾸는 규칙 $u\mapsto 1/u$ 는 $u\ne0$ 에서 정의된 실함수이므로 미분할 수 있는지를 다변수 미적분으로 판정한다. 원 위의 함수를 미분하는 일은 이 판정을 거쳐 좌표 위의 함수를 미분하는 일로 바뀐다.
 
 # 정의
 
-$M$ 을 위상공간, $n$ 을 음이 아닌 정수라 하자. $M$ 이 Hausdorff 이고 제2 가산(second countable)이며 국소적으로 Euclidean 이면 $M$ 을 $n$ 차원 **위상다양체(topological manifold)** 라 한다[^1]. 국소 Euclidean 조건은 다음이다.
+$M$ 을 위상공간, $n$ 을 음이 아닌 정수라 하자. $M$ 이 Hausdorff 이고 제2 가산(second countable)이며 국소적으로 Euclidean 이면 $M$ 을 $n$ 차원 **위상다양체(topological manifold)** 라 한다[^1]. 국소적으로 Euclidean 이라는 것은 모든 점 $p$ 마다 $p$ 를 포함하는 열린집합 $U$ 와, $U$ 에서 $\mathbb R^n$ 의 열린집합 $\varphi(U)$ 로 가는 위상동형(homeomorphism) $\varphi$ 가 있다는 뜻이다.
 
-$$
-\forall p\in M\ \exists\thinspace U\subseteq M \text{ 열린집합},\ p\in U,\ \exists\thinspace \varphi:U\xrightarrow{\ \cong\ }\varphi(U)\subseteq\mathbb{R}^{n}
-$$
+쌍 $(U,\varphi)$ 를 **좌표근방(chart)** 이라 하고 $\varphi$ 를 국소좌표계라 한다. 직관 절의 원에서 북극을 뺀 조각과 $u=x/(1-y)$ 가 좌표근방이다.
 
-화살표는 위상동형(homeomorphism)이고 상 집합은 $\mathbb{R}^n$ 의 열린집합이다. 쌍 $(U,\varphi)$ 를 **좌표근방(chart)** 이라 하고 $\varphi$ 를 국소좌표계라 한다. 직관 절의 원에서 북극을 뺀 조각과 $u=x/(1-y)$ 가 좌표근방이다.
-
-$M$ 을 덮는 좌표근방들의 모음을 **지도책(atlas)** 이라 하고, 두 좌표근방이 겹칠 때 좌표를 바꾸는 함수를 **좌표변환(transition map)** 이라 한다.
+$M$ 을 덮는 좌표근방들의 모음을 **지도책(atlas)** 이라 한다. 두 좌표근방 $(U_\alpha,\varphi_\alpha)$, $(U_\beta,\varphi_\beta)$ 가 겹칠 때 좌표를 바꾸는 다음 함수를 **좌표변환(transition map)** 이라 한다.
 
 $$
 \varphi_\beta\circ\varphi_\alpha^{-1}:\ \varphi_\alpha(U_\alpha\cap U_\beta)\longrightarrow \varphi_\beta(U_\alpha\cap U_\beta)
@@ -36,33 +32,25 @@ $$
 
 위상다양체에 매끄러운 구조를 지정한 것을 **매끄러운 다양체(smooth manifold)** 라 한다. 원의 좌표변환 $1/u$ 는 $u\ne0$ 에서 무한히 미분가능하므로 두 좌표근방은 매끄러운 지도책이고, 원은 매끄러운 다양체다.
 
-$M$, $N$ 을 매끄러운 다양체라 하자. 각 점에서 적절한 좌표근방으로 표현한 합성이 매끄러우면 $F:M\to N$ 을 **매끄러운 사상(smooth map)** 이라 한다.
-
-$$
-\psi\circ F\circ\varphi^{-1}\ \text{가 } C^{\infty}
-$$
+$M$, $N$ 을 매끄러운 다양체, $F:M\to N$ 을 사상이라 하자. 각 점 $p$ 에서 $p$ 의 좌표근방 $(U,\varphi)$ 와 $F(p)$ 의 좌표근방 $(V,\psi)$ 를 잡아 합성 $\psi\circ F\circ\varphi^{-1}$ 이 무한히 미분가능하면 $F$ 를 **매끄러운 사상(smooth map)** 이라 한다.
 
 원을 평면에 넣는 포함사상은 좌표 $u$ 로 적으면 $u\mapsto\bigl(2u/(u^2+1),(u^2-1)/(u^2+1)\bigr)$ 이고, 좌표 $v$ 로도 같은 꼴이므로 매끄러운 사상이다.
 
 ## 접공간
 
-점 $p$ 에서의 **접공간(tangent space)** $T_pM$ 은 매끄러운 함수에 수를 대응시키는 [선형사상](linear-maps.md) 가운데 곱에 대해 Leibniz 규칙을 만족하는 것, 곧 $p$ 에서의 derivation 전체다.
+점 $p$ 의 **접공간(tangent space)** $T_pM$ 은 매끄러운 함수에 수를 대응시키는 [선형사상](linear-maps.md) $X:C^{\infty}(M)\to\mathbb R$ 가운데, 모든 $f,g$ 에 대해 다음 Leibniz 규칙을 만족하는 것 전체다. 이런 사상을 $p$ 의 derivation 이라 한다.
 
 $$
-T_pM=\bigl\lbrace\thinspace X:C^{\infty}(M)\to\mathbb{R}\ \big|\ X \text{ 는 선형},\ X(fg)=X(f)\thinspace g(p)+f(p)\thinspace X(g)\thinspace\bigr\rbrace
+X(fg)=X(f)\thinspace g(p)+f(p)\thinspace X(g)
 $$
 
-오른쪽 조건이 Leibniz 규칙이다. 좌표근방의 좌표 $x^i$ 에 대해 $\left.\partial/\partial x^{i}\right|\_{p}$ 는 $f$ 를 좌표로 적은 함수 $f\circ\varphi^{-1}$ 의 $i$ 번째 편도함수의 $\varphi(p)$ 에서의 값으로 보내는 derivation 이다. 원의 남극 $p=(0,-1)$ 에서 좌표 $u$ 는 $u=0$ 이고, $f(x,y)=x$ 이면 $f$ 를 $u$ 로 적은 함수가 $2u/(u^2+1)$ 이므로 $\left.\partial/\partial u\right|\_{p}f=2$ 다.
+좌표근방의 좌표 $x^i$ 에 대해 derivation $D_i$ 를 $f$ 를 좌표로 적은 함수 $f\circ\varphi^{-1}$ 의 $i$ 번째 편도함수의 점 $\varphi(p)$ 의 값으로 정한다. 원의 남극 $p=(0,-1)$ 에서 좌표 $u$ 는 $u=0$ 이고, $f(x,y)=x$ 이면 $f$ 를 $u$ 로 적은 함수가 $2u/(u^2+1)$ 이므로 좌표 $u$ 의 derivation 은 $f$ 를 $2$ 로 보낸다.
 
 # 성질
 
 ## 접공간의 차원
 
-$T_pM$ 은 [벡터 공간](vector-spaces.md)이고 차원은 $n$ 이며, 좌표근방 $(U,\varphi)$ 의 좌표 $x$ 로부터 다음이 기저가 된다.
-
-$$
-\left.\frac{\partial}{\partial x^{1}}\right|\_{p},\ \dots,\ \left.\frac{\partial}{\partial x^{n}}\right|\_{p}
-$$
+$T_pM$ 은 [벡터 공간](vector-spaces.md)이고 차원은 $n$ 이다. 좌표근방 $(U,\varphi)$ 의 좌표 $x^1,\dots,x^n$ 에 대응하는 derivation $D_1,\dots,D_n$ 이 기저다.
 
 ## Hausdorff 조건과 제2 가산 조건
 
@@ -74,19 +62,13 @@ $$
 
 ## 정규값 정리
 
-$F:M\to N$ 을 매끄러운 사상, $c\in N$ 이라 하자. $F$ 의 미분사상이 $F^{-1}(c)$ 의 모든 점에서 전사이면 $c$ 를 정규값(regular value)이라 하고, 역상은 $M$ 의 부분다양체이며 차원은 다음과 같다[^1].
+$F:M\to N$ 을 매끄러운 사상, $c\in N$ 이라 하자. $F$ 의 미분사상이 $F^{-1}(c)$ 의 모든 점에서 전사이면 $c$ 를 정규값(regular value)이라 하고, 역상은 $M$ 의 부분다양체이며 차원은 다음 값이다[^1].
 
 $$
 \dim F^{-1}(c)=\dim M-\dim N
 $$
 
-좌표의 제곱합을 취하는 함수에서 $1$ 은 정규값이므로
-
-$$
-S^{n}=\Bigl\lbrace\thinspace x\in\mathbb{R}^{n+1}\ \Big|\ \textstyle\sum_{i=1}^{n+1}x_i^{2}=1\thinspace\Bigr\rbrace
-$$
-
-는 $n$ 차원 매끄러운 다양체다. 같은 방식으로 [직교행렬](orthogonal-matrices.md) 전체와 [행렬식](determinants.md)이 1 인 [행렬](matrices.md) 전체가 다양체가 된다.
+$\mathbb R^{n+1}$ 에서 좌표의 제곱합 $x_1^2+\cdots+x_{n+1}^2$ 을 취하는 함수에서 $1$ 은 정규값이다. 그래서 그 역상인 구면 $S^n$ 은 $n$ 차원 매끄러운 다양체다. 같은 방식으로 [직교행렬](orthogonal-matrices.md) 전체와 [행렬식](determinants.md)이 1 인 [행렬](matrices.md) 전체가 다양체가 된다.
 
 ## 표준 예시
 
@@ -111,7 +93,8 @@ $$
 - [Lie 군](lie-groups.md)은 군 연산이 매끄러운 다양체다. [군](groups.md)의 구조와 다양체 구조가 양립하므로 [군 작용](group-actions.md)을 미분적으로 다룬다.
 - 위상적 불변량은 다양체를 조각으로 분해해 계산한다. [기본군](fundamental-group.md)과 단체 호몰로지가 대표적이다.
 
-[^1]: J. M. Lee, *Introduction to Smooth Manifolds*, 2nd ed., Ch. 1 (다양체·chart·atlas), Ch. 3 (접공간), Ch. 5 (정규값 정리와 부분다양체). 정의의 요약은 USTC 강의노트에서도 확인할 수 있다. http://staff.ustc.edu.cn/~wangzuoq/Courses/21F-Manifolds/Notes/Lec02.pdf
+[^1]: J. M. Lee, *Introduction to Smooth Manifolds*, 2nd ed., Ch. 1 (다양체, chart, atlas), Ch. 3 (접공간), Ch. 5 (정규값 정리와 부분다양체). 정의의 요약은 USTC 강의노트에서도 확인할 수 있다. http://staff.ustc.edu.cn/~wangzuoq/Courses/21F-Manifolds/Notes/Lec02.pdf
+
 [^2]: J. Milnor, "On manifolds homeomorphic to the 7-sphere", *Annals of Mathematics* 64 (1956), 399–405. https://doi.org/10.2307/1969983
 
 # 연관 문서
