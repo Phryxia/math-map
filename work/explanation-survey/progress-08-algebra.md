@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 167 / 296. 다음 문서는 168번 group-cohomology.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 177 / 296. 다음 문서는 178번 galois-cohomology.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -175,6 +175,16 @@
 | clifford-algebras | 정리 표지 넷, 증명의 요지 넷, ∎ 넷, 홀수 차원 주기성 진술 명확화, 인라인 합, 표시식 합 한계, Cl 첨자, 이중 조사 |
 | flat-modules | 동치 문장 여섯, Tor 첨자, 국소화 밑줄, 인라인 frac, 완비화 아이디얼 명시 |
 | flag-varieties | 밑줄 이스케이프 다수, char35 를 vert 로, 표시식 합·곱 한계, qquad, 표시식 뒤 조사 넷, 이중 조사 둘, 다음과 같다 |
+| group-cohomology | 한 줄 표시식, Ext·Hom 첨자, cases 를 목록으로, 지표를 지수로, H^n 은 위수가 아니라 지수가 G 의 위수를 나눔, 증명 표지, 이유다, 자리 |
+| hilbert-theorem-90 | 정리 표지, 표시식 합·곱 한계, GL 괄호, Tr 첨자, Brauer 항목을 H^2 와 순환 경우 몫으로 다시 씀 |
+| koszul-complex | 밑줄 이스케이프, 표시식 합 한계, 정리 표지와 ∎, 깊이 공식에 M/IM≠0 조건, Tor 첨자, P^n 항목 핵을 Ω^p(p) 로 |
+| hilbert-syzygy-theorem | 밑줄 이스케이프 다수, qquad·quad, 정리 표지와 증명의 요지, 표시식 합 한계, 차수 붙은을 Hilbert 함수 문서의 차수가 있는으로 통일, 동치 문장 둘, 자리 |
+| buchsbaum-eisenbud-structure-theorem | 정리 표지와 증명의 요지, 소클 판정은 유한 차원 몫환에 한정, 분해 길이 3 에 Auslander–Buchsbaum 근거, Pf 첨자, 와의, 자리 |
+| castelnuovo-mumford-regularity | 밑줄 이스케이프, 정리 표지 둘과 증명의 요지, 증명에 j≤reg+i 명시, Mumford 정의 인과 문장 고침, 닿다, 다음과 같다 |
+| generic-initial-ideals | 밑줄 이스케이프, GL 괄호, 인라인 합, 직관 예에 표수 2 제외, 정리 표지 셋, 동치 문장, 표시식 합 한계, Betti 비교 문장 |
+| hilbert-burch-theorem | 정리 표지와 증명의 요지, 붙이다, 동치 문장, 밑줄 이스케이프 |
+| eagon-northcott-complex | aligned 와 & 를 gathered 로, 정리 표지, 자리를 항으로, 인라인 합, 이유다, 퇴화 자리를 퇴화 궤적으로 |
+| kummer-theory | 순환 확대 증명 오류 고침(ζ⁻¹ 대신 ζ 로 σ(b)=ζb), 비퇴화 근거를 σ 쪽과 a 쪽으로 나눔, 분기 항목을 n 과 서로소인 부분으로 한정, qquad, 정리·따름정리 표지, 붙이다, 굵은 항목 |
 
 ## 남긴 문제
 

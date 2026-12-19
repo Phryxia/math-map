@@ -12,7 +12,7 @@ $$
 \begin{pmatrix}a_1 & a_2 & a_3\cr b_1 & b_2 & b_3\end{pmatrix}
 $$
 
-행 $(a_1,a_2,a_3)$ 를 셋째 행으로 붙인 $3\times 3$ 행렬은 같은 행이 둘이라 행렬식이 $0$ 이다. 그 행렬식을 셋째 행으로 전개하면 $a_1\Delta_1-a_2\Delta_2+a_3\Delta_3=0$ 이 나온다. 둘째 행으로도 같은 관계가 나오므로 세 소행렬식 사이에 관계가 둘 있다.
+행 $(a_1,a_2,a_3)$ 를 셋째 행으로 더한 $3\times 3$ 행렬은 같은 행이 둘이라 행렬식이 $0$ 이다. 그 행렬식을 셋째 행으로 전개하면 $a_1\Delta_1-a_2\Delta_2+a_3\Delta_3=0$ 이 나온다. 둘째 행으로도 같은 관계가 나오므로 세 소행렬식 사이에 관계가 둘 있다.
 
 [유리 정규 곡선](rational-normal-curves.md)의 꼬인 삼차곡선에서는 $a=(x_0,x_1,x_2)$, $b=(x_1,x_2,x_3)$ 이고, 이 두 관계가 자유 분해의 둘째 단계다. 행렬이 커지면 관계 사이의 관계가 다시 생기고, 그 개수를 행렬의 크기로 센 것이 Eagon–Northcott 복합체다.
 
@@ -21,21 +21,21 @@ $$
 $R$ 을 가환환, $F=R^f$, $G=R^g$ ($f\ge g$) 라 하고 $\varphi:F\to G$ 를 $g\times f$ 행렬로 주어진 사상이라 하자. $I_g(\varphi)$ 는 $g\times g$ 소행렬식 전체가 생성하는 아이디얼이다. $D_k(G^\ast)$ 를 $G^\ast$ 의 $k$ 차 나눗셈 거듭제곱(divided power)이라 하면, 다음 복합체를 **Eagon–Northcott 복합체** 라 한다.
 
 $$
-\begin{aligned}
-0\to\bigwedge^{f}F\otimes D\_{f-g}(G^\ast)\to\cdots\to\bigwedge^{g+1}F\otimes D_1(G^\ast)&\cr
-\to\bigwedge^{g}F\xrightarrow{\ \wedge^g\varphi\ }\bigwedge^{g}G=R&
-\end{aligned}
+\begin{gathered}
+0\to\bigwedge^{f}F\otimes D_{f-g}(G^\ast)\to\cdots\to\bigwedge^{g+1}F\otimes D_1(G^\ast)\cr
+\to\bigwedge^{g}F\xrightarrow{\ \wedge^g\varphi\ }\bigwedge^{g}G=R
+\end{gathered}
 $$
 
-$i\ge 1$ 번째 자리는 $\bigwedge^{g+i-1}F\otimes D\_{i-1}(G^\ast)$ 이고 길이는 $f-g+1$ 이다. 마지막 사상은 $g$ 개 기저 벡터의 쐐기곱을 그 열들의 소행렬식으로 보내므로 상이 $I_g(\varphi)$ 다.
+$i\ge 1$ 번째 항은 $\bigwedge^{g+i-1}F\otimes D_{i-1}(G^\ast)$ 이고 길이는 $f-g+1$ 이다. 마지막 사상은 $g$ 개 기저 벡터의 쐐기곱을 그 열들의 소행렬식으로 보내므로 상이 $I_g(\varphi)$ 다.
 
-직관 절은 $g=2$, $f=3$ 이고, 자리의 계수가 $\binom32=3$, $\binom33\cdot 2=2$ 다.
+직관 절은 $g=2$, $f=3$ 이고, 두 항의 계수가 $\binom32=3$, $\binom33\cdot 2=2$ 다.
 
 # 성질
 
 ## 완전성
 
-> **정리.** $I_g(\varphi)$ 의 깊이는 많아야 $f-g+1$ 이다. 깊이가 정확히 $f-g+1$ 이면 Eagon–Northcott 복합체는 $R/I_g(\varphi)$ 의 자유 분해다[^1].
+Eagon 과 Northcott 에 따르면, $I_g(\varphi)$ 의 깊이는 많아야 $f-g+1$ 이고, 깊이가 정확히 $f-g+1$ 이면 Eagon–Northcott 복합체는 $R/I_g(\varphi)$ 의 자유 분해다[^1].
 
 그래서 이 경우 $R/I_g(\varphi)$ 는 사영 차원이 $f-g+1$ 이고, $R$ 이 Cohen–Macaulay 이면 $R/I_g(\varphi)$ 도 Cohen–Macaulay 다.
 
@@ -43,7 +43,7 @@ $i\ge 1$ 번째 자리는 $\bigwedge^{g+i-1}F\otimes D\_{i-1}(G^\ast)$ 이고 �
 
 - $g=1$ 이면 $\varphi$ 는 원소 $f$ 개의 행이고, 복합체는 그 원소열의 [Koszul 복합체](koszul-complex.md)다.
 - $f=g+1$ 이면 길이가 $2$ 이고, [Hilbert–Burch 정리](hilbert-burch-theorem.md)의 분해다.
-- $g=2$, $f=d$ 이면 $i$ 번째 자리의 계수는 $\binom{d}{i+1}\cdot i$ 이고, 유리 정규 곡선의 Betti 수와 같다.
+- $g=2$, $f=d$ 이면 $i$ 번째 항의 계수는 $\binom{d}{i+1}\cdot i$ 이고, 유리 정규 곡선의 Betti 수와 같다.
 
 ## 선형성
 
@@ -52,8 +52,8 @@ $\varphi$ 의 성분이 모두 일차식이면 첫 사상은 $g$ 차식이고 �
 # 활용
 
 - 행렬식 다양체. 일반적인 $g\times f$ 행렬에서 계수가 $g-1$ 이하인 행렬의 다양체는 여차원이 $f-g+1$ 이고, 이 복합체가 그 아이디얼을 분해한다.
-- 유리 정규 두루마리. [최소 차수 다양체](varieties-of-minimal-degree.md)의 두루마리는 $2\times\sum_ia_i$ 행렬의 소행렬식으로 정의되므로 분해가 이 복합체이고, 이것이 최소 차수 다양체의 분해가 선형인 이유다.
-- 퇴화 자리의 계산. 벡터다발 사이의 사상이 계수를 잃는 자리의 류를 계산하는 Porteous 공식의 대수적 바탕이 이 분해다.
+- 유리 정규 두루마리. [최소 차수 다양체](varieties-of-minimal-degree.md)의 두루마리는 $2\times(a_1+\cdots+a_k)$ 행렬의 소행렬식으로 정의되므로 분해가 이 복합체다. 그래서 최소 차수 다양체의 분해는 선형이다.
+- 퇴화 궤적의 계산. 벡터다발 사이의 사상이 계수가 떨어지는 곳, 곧 퇴화 궤적(degeneracy locus)의 류를 계산하는 Porteous 공식의 대수적 바탕이 이 분해다.
 
 [^1]: J. A. Eagon, D. G. Northcott, "Ideals defined by matrices and a certain complex associated with them", *Proceedings of the Royal Society of London, Series A* 269 (1962), 188–204. 현대적 서술은 D. Eisenbud, *Commutative Algebra with a View Toward Algebraic Geometry*, Graduate Texts in Mathematics 150, Springer, 1995, A2.6 절.
 

@@ -12,13 +12,17 @@ $$
 N=1+t+t^2+\cdots+t^{m-1}
 $$
 
-두 사상을 번갈아 놓은 다음 줄이 $Q$ 의 [군환](group-rings.md) 위에서 그 일을 한다.
+두 사상을 번갈아 놓은 다음 열이 $Q$ 의 [군환](group-rings.md) 위에서 그 일을 한다.
 
-$$\cdots\xrightarrow{N}\mathbb Z Q\xrightarrow{t-1}\mathbb Z Q\xrightarrow{N}\mathbb Z Q\xrightarrow{t-1}\mathbb Z Q\xrightarrow{\varepsilon}\mathbb Z\to 0$$
+$$
+\cdots\xrightarrow{N}\mathbb Z Q\xrightarrow{t-1}\mathbb Z Q\xrightarrow{N}\mathbb Z Q\xrightarrow{t-1}\mathbb Z Q\xrightarrow{\varepsilon}\mathbb Z\to 0
+$$
 
-각 항을 $A$ 로 보내는 $Q$ 동변 준동형은 $1$ 의 상 하나로 정해지므로 $\mathbb Z Q$ 가 있던 자리마다 $A$ 가 놓이고, 사상은 방향만 뒤집혀 같은 두 개가 번갈아 나온다.
+각 항을 $A$ 로 보내는 $Q$ 동변 준동형은 $1$ 의 상 하나로 정해지므로 $\mathbb Z Q$ 가 있던 위치마다 $A$ 가 놓이고, 사상은 방향만 뒤집혀 같은 두 개가 번갈아 나온다. 곧 다음 복합체가 나온다.
 
-$$A\xrightarrow{t-1}A\xrightarrow{N}A\xrightarrow{t-1}A\to\cdots$$
+$$
+A\xrightarrow{t-1}A\xrightarrow{N}A\xrightarrow{t-1}A\to\cdots
+$$
 
 $A=\mathbb Z$ 이고 작용이 자명하면 $t-1$ 은 $0$ 이고 $N$ 은 $m$ 배다. 그러면 차수 $0$ 에서 $\mathbb Z$, 홀수 차수에서 $\ker(m)=0$, $2$ 이상의 짝수 차수에서 $\mathbb Z/m$ 이 나온다. 만 개의 미지수 없이 차수 $2$ 의 답이 $\mathbb Z/m$ 으로 나왔고, 이것이 확대의 동치류의 개수다.
 
@@ -26,15 +30,17 @@ $A=\mathbb Z$ 이고 작용이 자명하면 $t-1$ 은 $0$ 이고 $N$ 은 $m$ 배
 
 $G$ 를 군, $\mathbb Z G$ 를 그 군환, $A$ 를 [가군](modules.md)으로 본 $G$ 가군이라 하자. $\mathbb Z$ 에 자명한 작용을 줄 때 **군 코호몰로지** 는 다음 가환군이다.
 
-$$H^n(G,A)=\mathrm{Ext}^n\_{\mathbb Z G}(\mathbb Z,A)$$
+$$
+H^n(G,A)=\mathop{\mathrm{Ext}}\nolimits^n_{\mathbb Z G}(\mathbb Z,A)
+$$
 
-곧 $\mathbb Z$ 의 사영 분해 $P\_\bullet\to\mathbb Z$ 를 하나 잡고 복합체 $\mathrm{Hom}\_{\mathbb Z G}(P\_\bullet,A)$ 의 $n$ 번째 코호몰로지를 취한 것이다[^1].
+곧 $\mathbb Z$ 의 사영 분해 $P_\bullet\to\mathbb Z$ 를 하나 잡고 복합체 $\mathop{\mathrm{Hom}}\nolimits_{\mathbb Z G}(P_\bullet,A)$ 의 $n$ 번째 코호몰로지를 취한 것이다[^1].
 
-직관 절의 줄이 위수 $m$ 인 순환군 $Q$ 에 대한 $\mathbb Z$ 의 사영 분해다. $A=\mathbb Z$ 에 자명한 작용을 주면 Hom 을 취한 복합체가 $\mathbb Z\xrightarrow{0}\mathbb Z\xrightarrow{m}\mathbb Z\xrightarrow{0}\mathbb Z\to\cdots$ 이므로 $H^0(Q,\mathbb Z)=\mathbb Z$ 이고, 홀수 차수에서 $0$, $2$ 이상의 짝수 차수에서 $\mathbb Z/m$ 이다.
+직관 절의 열이 위수 $m$ 인 순환군 $Q$ 에 대한 $\mathbb Z$ 의 사영 분해다. $A=\mathbb Z$ 에 자명한 작용을 주면 Hom 을 취한 복합체가 $\mathbb Z\xrightarrow{0}\mathbb Z\xrightarrow{m}\mathbb Z\xrightarrow{0}\mathbb Z\to\cdots$ 이므로 $H^0(Q,\mathbb Z)=\mathbb Z$ 이고, 홀수 차수에서 $0$, $2$ 이상의 짝수 차수에서 $\mathbb Z/m$ 이다.
 
 ## 막대 분해
 
-**막대 분해(bar resolution)** 는 $P\_n$ 을 $G^n$ 을 기저로 하는 자유 $\mathbb Z G$ 가군으로 둔 $\mathbb Z$ 의 사영 분해다. 이 분해에서 복합체는 $C^n(G,A)=\lbrace f:G^n\to A\rbrace$ 와 군 확대에서 쓰는 코경계 공식이다.
+**막대 분해(bar resolution)** 는 $n$ 번째 항을 $G^n$ 을 기저로 하는 자유 $\mathbb Z G$ 가군으로 둔 $\mathbb Z$ 의 사영 분해다. 이 분해에서 복합체는 $C^n(G,A)=\lbrace f:G^n\to A\rbrace$ 와 군 확대에서 쓰는 코경계 공식이다.
 
 $n=1$ 에서 코경계는 $(\delta f)(g,h)=g\cdot f(h)-f(gh)+f(g)$ 이다. 작용이 자명하면 $\delta f=0$ 은 $f(gh)=f(g)+f(h)$ 이고, $0$ 차 코사슬 $a\in A$ 의 코경계는 $g\cdot a-a=0$ 이므로 $H^1(G,A)=\mathrm{Hom}(G,A)$ 다. $G=Q$, $A=\mathbb Z$ 이면 유한 위수 원소를 $\mathbb Z$ 로 보내는 준동형은 $0$ 뿐이므로 $H^1(Q,\mathbb Z)=0$ 이고, 직관 절의 분해로 구한 값과 같다.
 
@@ -44,9 +50,11 @@ $n=1$ 에서 코경계는 $(\delta f)(g,h)=g\cdot f(h)-f(gh)+f(g)$ 이다. 작�
 
 [유도 함자](derived-functors.md)의 일반론으로 $H^n(G,A)$ 는 사영 분해의 선택에 무관하다. 막대 분해가 모든 군에 있으므로 모든 군에서 정의되고, 특정 군에서는 더 짧은 분해로 계산한다.
 
-$H^n(G,-)$ 은 $G$ 가군에서 가환군으로 가는 함자이고, 짧은 [완전열](exact-sequences.md) $0\to A\to B\to C\to 0$ 은 긴 완전열을 준다.
+$H^n(G,-)$ 은 $G$ 가군에서 가환군으로 가는 함자이고, 짧은 [완전열](exact-sequences.md) $0\to A\to B\to C\to 0$ 은 다음 긴 완전열을 준다.
 
-$$\cdots\to H^n(G,A)\to H^n(G,B)\to H^n(G,C)\to H^{n+1}(G,A)\to\cdots$$
+$$
+\cdots\to H^n(G,A)\to H^n(G,B)\to H^n(G,C)\to H^{n+1}(G,A)\to\cdots
+$$
 
 ## 낮은 차수
 
@@ -54,27 +62,31 @@ $H^0(G,A)=A^G$ 는 불변원소의 군이고, $H^1(G,A)$ 는 꼬인 준동형(cr
 
 ## Shapiro 보조정리
 
-$H\le G$ 이고 $B$ 가 $H$ 가군이면 다음이 성립한다.
+$H\le G$ 이고 $B$ 가 $H$ 가군이면 다음 동형이 성립한다.
 
-$$H^n(G,\mathrm{Hom}\_{\mathbb Z H}(\mathbb Z G,B))\cong H^n(H,B)$$
+$$
+H^n\big(G,\mathop{\mathrm{Hom}}\nolimits_{\mathbb Z H}(\mathbb Z G,B)\big)\cong H^n(H,B)
+$$
 
-증명의 요지. $\mathbb Z G$ 가 $\mathbb Z H$ 위에서 자유이므로 $\mathbb Z$ 의 사영 $G$ 분해는 사영 $H$ 분해이기도 하다. [수반](adjunctions.md) 관계 $\mathrm{Hom}\_{\mathbb Z G}(P,\mathrm{Hom}\_{\mathbb Z H}(\mathbb Z G,B))\cong\mathrm{Hom}\_{\mathbb Z H}(P,B)$ 가 두 복합체를 같은 것으로 만든다.
+증명은 $\mathbb Z G$ 가 $\mathbb Z H$ 위에서 자유라는 데서 시작한다. 그래서 $\mathbb Z$ 의 사영 $G$ 분해는 사영 $H$ 분해이기도 하다. [수반](adjunctions.md) 관계 $\mathop{\mathrm{Hom}}\nolimits_{\mathbb Z G}(P,\mathop{\mathrm{Hom}}\nolimits_{\mathbb Z H}(\mathbb Z G,B))\cong\mathop{\mathrm{Hom}}\nolimits_{\mathbb Z H}(P,B)$ 가 두 복합체를 같은 것으로 만든다.
 
-## 유한군에서의 소멸
+## 유한군의 소멸
 
 $G$ 가 위수 $m$ 인 유한군이면 $n\ge 1$ 에서 $m\cdot H^n(G,A)=0$ 이다.
 
-증명의 요지. 부분군 $H\le G$ 의 지표가 유한하면 제한 $\mathrm{res}:H^n(G,A)\to H^n(H,A)$ 와 코르스트릭션(corestriction) $\mathrm{cor}$ 이 있고 $\mathrm{cor}\circ\mathrm{res}$ 가 $\lbrack G:H\rbrack$ 배다. $H$ 를 자명군으로 두면 $n\ge 1$ 에서 $H^n(1,A)=0$ 이므로 $\mathrm{res}$ 가 $0$ 이고, 따라서 $m$ 배가 $0$ 이다.
+증명은 제한과 corestriction 을 쓴다. 부분군 $H\le G$ 의 지수가 유한하면 제한 $\mathrm{res}:H^n(G,A)\to H^n(H,A)$ 와 그 반대 방향의 corestriction $\mathrm{cor}$ 이 있고 $\mathrm{cor}\circ\mathrm{res}$ 가 $\lbrack G:H\rbrack$ 배다. $H$ 를 자명군으로 두면 $n\ge 1$ 에서 $H^n(1,A)=0$ 이므로 $\mathrm{res}$ 가 $0$ 이고, 따라서 $m$ 배가 $0$ 이다.
 
-따라서 $A$ 가 유한생성이면 $n\ge 1$ 의 $H^n(G,A)$ 는 위수가 $\lvert G\rvert$ 를 나누는 유한군이다. $\lvert G\rvert$ 가 $A$ 에서 가역이면 $n\ge 1$ 의 코호몰로지가 모두 $0$ 이고, 이것이 표수가 군의 위수를 나누지 않을 때 표현이 완전가약인 이유다.
+따라서 $A$ 가 유한생성이면 $n\ge 1$ 의 $H^n(G,A)$ 는 지수(exponent)가 $\lvert G\rvert$ 를 나누는 유한군이다. 위수 자체는 $\lvert G\rvert$ 를 나누지 않을 수 있다. $\lvert G\rvert$ 가 $A$ 에서 가역이면 $n\ge 1$ 의 코호몰로지가 모두 $0$ 이고, 그래서 표수가 군의 위수를 나누지 않으면 표현이 완전가약이다.
 
 ## 순환군의 주기성
 
-$G$ 가 위수 $m$ 인 순환군이면 직관 절의 분해가 주기 $2$ 이므로 $k\ge 1$ 에서 $H^{k+2}(G,A)\cong H^k(G,A)$ 이고, 값은 다음으로 주어진다.
+$G$ 가 위수 $m$ 인 순환군이면 직관 절의 분해가 주기 $2$ 이므로 $k\ge 1$ 에서 $H^{k+2}(G,A)\cong H^k(G,A)$ 다. 생성원을 $t$, $N=1+t+\cdots+t^{m-1}$ 이라 하면 값은 차수에 따라 갈린다.
 
-$$H^k(G,A)=\begin{cases}A^G & k=0\cr \ker N/(t-1)A & k\ \text{ 홀수}\cr A^G/NA & k\ \text{ 짝수},\ k\ge 2\end{cases}$$
+- $k=0$ 이면 $A^G$ 다.
+- $k$ 가 홀수이면 $N$ 의 핵을 $(t-1)A$ 로 나눈 몫이다.
+- $k$ 가 $2$ 이상의 짝수이면 $A^G/NA$ 다.
 
-여기서 $t$ 는 생성원이고 $N=1+t+\cdots+t^{m-1}$ 이다. 짝수 차수의 값 $A^G/NA$ 를 [Herbrand 몫](tate-cohomology.md)의 계산에 쓴다.
+짝수 차수의 값 $A^G/NA$ 를 [Herbrand 몫](tate-cohomology.md)의 계산에 쓴다.
 
 # 활용
 
