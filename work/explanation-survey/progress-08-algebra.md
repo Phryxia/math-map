@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 197 / 296. 다음 문서는 198번 luroth-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 207 / 296. 다음 문서는 208번 unipotent-characters.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -205,6 +205,16 @@
 | tate-cohomology | cases 를 목록으로, 인라인 합 셋, 한 줄 표시식 셋, qquad, Herbrand 몫에 순환군 조건, 유한 가군의 h=1 근거, 코호몰로지 자명성 판정에 Sylow 부분군 조건, Br(L/K) 서술 |
 | tits-buildings | GL·SL·PGL 괄호, 인라인 bigsqcup, 붙인을 쐐기합으로, 와의 |
 | transcendence-degree | 밑줄 이스케이프, 정리 표지 둘과 증명의 요지, 동치 문장, 표시식 뒤 조사 둘, 에서의 |
+| luroth-theorem | 정리 표지, 인라인 분수, PGL 괄호, 대칭 논법을 계수 비교로 바꾼 증명 수정, P^4 의 삼차 삼중체 |
+| noether-normalization | 정리 표지, 동치 문장, trdeg 연산자, 콜론 목록, 올의 점 개수에 중복도 |
+| hilbert-nullstellensatz | 밑줄 이스케이프, \text, 표시 합의 첨자, 정리 표지, 동치 문장, Kollár 상계의 차수 조건, 인라인 합과 곱 |
+| noether-problem | 정리 표지와 ∎, 와의, 각주 대시, 각주 사이 빈 줄 |
+| positivstellensatz | 정리 표지, 표시 합의 첨자, 동치 문장 일곱, 인라인 합, 자리, 되었다, 각주 사이 빈 줄 |
+| triangle-groups | qquad 를 gathered 로, 에서의, 콜론 목록 |
+| elliptic-billiards | 닿다를 접하다와 이르다로, 증명 표지 |
+| morley-trisector-theorem | 인라인 분수, 붙은, 와의, 다음과 같다, 좌표와 변 길이 수치 확인 |
+| tropical-varieties | 밑줄 이스케이프, 인라인 합, max 와 bigcap 첨자, 자리, 와의, 각주 사이 빈 줄 |
+| twisted-chevalley-groups | 밑줄 이스케이프와 군 괄호, 다음과 같다, 각주 위치, qquad 와 곱 첨자 표시식 분리 |
 
 ## 남긴 문제
 

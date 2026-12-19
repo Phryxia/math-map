@@ -26,11 +26,11 @@ $\mathbb Q(x,y)$ 에서 $x$ 와 $y$ 를 맞바꾸는 군 $G=\lbrace 1,\sigma\rbr
 
 $S_n$ 이 $x_1,\dots,x_n$ 을 모두 맞바꾸면 고정체는 기본대칭다항식 $e_1,\dots,e_n$ 의 유리함수체 $\mathbb Q(e_1,\dots,e_n)$ 이다. 직관 절의 논증을 $n$ 개 변수로 넓힌 것이고, 그 정리는 [Artin 의 고정체 정리](artin-fixed-field-theorem.md)의 대칭 유리함수 절에 있다.
 
-## 역 Galois 문제와의 관계
+## 역 Galois 문제와 맺는 관계
 
-*정리.* $\mathbb Q(x_1,\dots,x_n)^G$ 가 $\mathbb Q(t_1,\dots,t_n)$ 이면 $G$ 는 $\mathbb Q$ 위에서 Galois 군으로 실현된다[^1].
+$\mathbb Q(x_1,\dots,x_n)^G$ 가 $\mathbb Q(t_1,\dots,t_n)$ 이면 $G$ 는 $\mathbb Q$ 위에서 Galois 군으로 실현된다[^1].
 
-*증명의 요지.* $\mathbb Q(x_1,\dots,x_n)$ 은 $\mathbb Q(t_1,\dots,t_n)$ 위에서 Galois 군이 $G$ 인 확대다. 원시원소의 최소다항식은 $t_1,\dots,t_n$ 을 계수에 갖고, Hilbert 기약성 정리의 Galois 군의 판으로 $t_i$ 에 유리수를 넣어도 Galois 군이 $G$ 로 남는 값이 있다. ∎
+증명은 Galois 확대에서 시작한다. $\mathbb Q(x_1,\dots,x_n)$ 은 $\mathbb Q(t_1,\dots,t_n)$ 위에서 Galois 군이 $G$ 인 확대다. 원시원소의 최소다항식은 $t_1,\dots,t_n$ 을 계수에 갖고, Hilbert 기약성 정리의 Galois 군의 판으로 $t_i$ 에 유리수를 넣어도 Galois 군이 $G$ 로 남는 값이 있다.
 
 ## 부정적인 답
 
@@ -41,9 +41,11 @@ $S_n$ 이 $x_1,\dots,x_n$ 을 모두 맞바꾸면 고정체는 기본대칭다�
 - [역 Galois 문제](inverse-galois-problem.md)에서 대칭군의 실현이 이 길을 쓴다. 대칭군은 위 대칭군 절로 답이 긍정이다.
 - 바닥체를 $\mathbb C$ 로 둔 판은 몫다양체 $\mathbb C^n/G$ 가 유리다양체인지를 묻는 물음이고, 부정적인 답의 증명에는 [Brauer 군](brauer-groups.md)으로 만든 불변량을 쓴다[^3].
 
-[^1]: J.-P. Serre, *Topics in Galois Theory*, Jones and Bartlett, 1992, Chapter 4 — Noether 문제와 Hilbert 기약성 정리에 의한 실현.
+[^1]: J.-P. Serre, *Topics in Galois Theory*, Jones and Bartlett, 1992, Chapter 4. Noether 문제와 Hilbert 기약성 정리로 하는 실현을 다룬다.
+
 [^2]: R. G. Swan, "Invariant rational functions and a problem of Steenrod", *Inventiones Mathematicae* 7 (1969) 148–158.
-[^3]: D. J. Saltman, "Noether's problem over an algebraically closed field", *Inventiones Mathematicae* 77 (1984) 71–84 — 분지 없는 Brauer 군으로 만든 반례.
+
+[^3]: D. J. Saltman, "Noether's problem over an algebraically closed field", *Inventiones Mathematicae* 77 (1984) 71–84. 분지 없는 Brauer 군으로 만든 반례다.
 
 # 연관 문서
 

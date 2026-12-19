@@ -6,15 +6,15 @@
 
 # 직관
 
-성분이 $\mathbb F_{q^2}$ 의 원소이고 행렬식이 $1$ 인 행렬의 군 $\mathrm{SL}\_{n+1}(\mathbb F_{q^2})$ 에는 자기동형이 둘 있다. 하나는 성분마다 $x\mapsto x^q$ 를 적용하는 $A\mapsto\bar A$ 이고, 다른 하나는 $A\mapsto(A^\top)^{-1}$ 이다. 둘째는 Dynkin 도표 $A_n$ 을 좌우로 뒤집는 대칭에서 온다. 단순근 $\varepsilon_i-\varepsilon_{i+1}$ 의 근 부분군 $I+tE_{i,i+1}$ 을 $I-tE_{i+1,i}$ 로 보내고, 반대 순서로 번호를 다시 매기면 $i$ 번째 단순근이 $n+1-i$ 번째로 간다.
+성분이 $\mathbb F_{q^2}$ 의 원소이고 행렬식이 $1$ 인 행렬의 군 $\mathrm{SL}(n+1,\mathbb F_{q^2})$ 에는 자기동형이 둘 있다. 하나는 성분마다 $x\mapsto x^q$ 를 적용하는 $A\mapsto\bar A$ 이고, 다른 하나는 $A\mapsto(A^\top)^{-1}$ 이다. 둘째는 Dynkin 도표 $A_n$ 을 좌우로 뒤집는 대칭에서 온다. 단순근 $\varepsilon_i-\varepsilon_{i+1}$ 의 근 부분군 $I+tE_{i,i+1}$ 을 $I-tE_{i+1,i}$ 로 보내고, 반대 순서로 번호를 다시 매기면 $i$ 번째 단순근이 $n+1-i$ 번째로 간다.
 
-첫째의 고정점은 $\mathrm{SL}\_{n+1}(\mathbb F_q)$ 이고, 중심으로 나누면 이미 Chevalley 군이다. 둘을 합친 $\sigma(A)=(\bar A^\top)^{-1}$ 의 고정점은 다음 조건을 만족하는 행렬이다.
+첫째의 고정점은 $\mathrm{SL}(n+1,\mathbb F_q)$ 이고, 중심으로 나누면 이미 Chevalley 군이다. 둘을 합친 $\sigma(A)=(\bar A^\top)^{-1}$ 의 고정점은 다음 조건을 만족하는 행렬이다.
 
 $$
 \bar A^\top A=I
 $$
 
-이것이 [유한체](finite-fields.md) 위의 유니터리 군(unitary group) $\mathrm{SU}\_{n+1}(q)$ 이고, 중심으로 나눈 것을 $\mathrm{PSU}\_{n+1}(q)$ 로 쓴다. $q=2$, $n=1$ 이면 $\mathbb F_4$ 위의 $2\times 2$ 행렬 가운데 이 조건과 행렬식 $1$ 을 만족하는 것은 $6$ 개다.
+이것이 [유한체](finite-fields.md) 위의 유니터리 군(unitary group) $\mathrm{SU}(n+1,q)$ 이고, 중심으로 나눈 것을 $\mathrm{PSU}(n+1,q)$ 로 쓴다. $q=2$, $n=1$ 이면 $\mathbb F_4$ 위의 $2\times 2$ 행렬 가운데 이 조건과 행렬식 $1$ 을 만족하는 것은 $6$ 개다.
 
 # 정의
 
@@ -26,7 +26,7 @@ $\Phi$ 는 기약 근계, $G(K)$ 는 그 Chevalley 군이다. $\rho$ 는 단순�
 
 **뒤틀린 Chevalley 군** ${}^kX_n(K)$ 는 양근의 근 부분군들이 생성하는 부분군 $U$ 와 음근의 것 $V$ 에서 $\sigma$ 가 고정하는 원소들이 생성하는 $G(K)$ 의 부분군이다. $k$ 는 $\rho$ 의 위수다. $K=\mathbb F_{q^k}$ 이고 $\theta(t)=t^q$ 이면 ${}^kX_n(q)$ 로 쓴다.
 
-직관 절의 $\sigma$ 는 $\Phi=A_n$, $\rho$ 가 도표의 뒤집기, $\theta(t)=t^q$ 인 경우이고 ${}^2A_n(q)=\mathrm{PSU}\_{n+1}(q)$ 다.
+직관 절의 $\sigma$ 는 $\Phi=A_n$, $\rho$ 가 도표의 뒤집기, $\theta(t)=t^q$ 인 경우이고 ${}^2A_n(q)=\mathrm{PSU}(n+1,q)$ 다.
 
 ## 근 길이가 다른 경우
 
@@ -38,11 +38,11 @@ $B_2$, $G_2$, $F_4$ 의 Dynkin 도표에는 긴 근과 짧은 근을 맞바꾸�
 
 ## 목록
 
-기약 근계의 Dynkin 도표에 위수 $2$ 나 $3$ 인 대칭이 있는 경우는 다음뿐이다.[^1]
+기약 근계의 Dynkin 도표에 위수 $2$ 나 $3$ 인 대칭이 있는 경우는 다음 표의 것뿐이다[^1].
 
 | 기호 | 도표의 대칭 | 체 | 다른 이름 |
 | --- | --- | --- | --- |
-| ${}^2A_n(q)$, $n\ge 2$ | 뒤집기 | $\mathbb F_{q^2}$ | 유니터리 군 $\mathrm{PSU}\_{n+1}(q)$ |
+| ${}^2A_n(q)$, $n\ge 2$ | 뒤집기 | $\mathbb F_{q^2}$ | 유니터리 군 $\mathrm{PSU}(n+1,q)$ |
 | ${}^2D_n(q)$, $n\ge 4$ | 끝의 두 꼭짓점 맞바꾸기 | $\mathbb F_{q^2}$ | 비분해(non-split) 직교군 |
 | ${}^3D_4(q)$ | 세 팔의 순환 | $\mathbb F_{q^3}$ | Steinberg triality 군 |
 | ${}^2E_6(q)$ | 뒤집기 | $\mathbb F_{q^2}$ | |
@@ -52,26 +52,32 @@ $B_2$, $G_2$, $F_4$ 의 Dynkin 도표에는 긴 근과 짧은 근을 맞바꾸�
 
 ## 위수
 
-유니터리 군과 Suzuki 군의 위수는 다음과 같다.[^1]
+유니터리 군의 위수는 다음 값이다[^1].
 
 $$
-\vert\mathrm{PSU}\_n(q)\vert=\frac{1}{\gcd(n,q+1)}\thinspace q^{n(n-1)/2}\prod_{i=2}^{n}\bigl(q^i-(-1)^i\bigr),\qquad \vert{}^2B_2(q)\vert=q^2(q^2+1)(q-1)
+\vert\mathrm{PSU}(n,q)\vert=\frac{1}{\gcd(n,q+1)}\thinspace q^{n(n-1)/2}\prod\bigl(q^i-(-1)^i\bigr)
 $$
 
-[Chevalley 군](chevalley-groups.md)의 $\mathrm{PSL}\_n(q)$ 위수 공식에서 $q$ 를 $-q$ 로 바꾸고 부호를 맞춘 꼴이다. $\mathrm{PSU}\_3(3)$ 의 위수는 $27\cdot 8\cdot 28/1=6048$ 이고, ${}^2B_2(8)$ 의 위수는 $64\cdot 65\cdot 7=29120$ 이다.
+곱은 $i=2,\dots,n$ 에 걸친다. Suzuki 군의 위수는 다음 값이다.
+
+$$
+\vert{}^2B_2(q)\vert=q^2(q^2+1)(q-1)
+$$
+
+[Chevalley 군](chevalley-groups.md)의 $\mathrm{PSL}(n,q)$ 위수 공식에서 $q$ 를 $-q$ 로 바꾸고 부호를 맞춘 꼴이다. $\mathrm{PSU}(3,3)$ 의 위수는 $27\cdot 8\cdot 28/1=6048$ 이고, ${}^2B_2(8)$ 의 위수는 $64\cdot 65\cdot 7=29120$ 이다.
 
 ${}^2B_2(q)$ 의 위수는 $3$ 으로 나누어떨어지지 않는다. $q=2^{2m+1}$ 이면 $q\equiv 2$, $q^2+1\equiv 2$, $q-1\equiv 1 \pmod 3$ 이기 때문이다.
 
 ## 단순성
 
-${}^kX_n(q)$ 는 다음 넷을 빼면 단순군이다.[^2]
+${}^kX_n(q)$ 는 다음 넷을 빼면 단순군이다[^2].
 
 - ${}^2A_2(2)$. 위수 $72$ 이고 가해군이다.
 - ${}^2B_2(2)$. 위수 $20$ 이고 가해군이다.
-- ${}^2G_2(3)$. 위수 $1512$ 이고, 교환자 부분군이 지수 $3$ 인 $\mathrm{PSL}\_2(\mathbb F_8)$ 이다.
+- ${}^2G_2(3)$. 위수 $1512$ 이고, 교환자 부분군이 지수 $3$ 인 $\mathrm{PSL}(2,\mathbb F_8)$ 이다.
 - ${}^2F_4(2)$. 교환자 부분군이 지수 $2$ 인 단순군이고, 이것을 Tits 군(Tits group)이라 한다.
 
-증명은 Chevalley 군과 같은 길을 간다. $\sigma$ 의 고정점에서도 Bruhat 분해가 성립하고, 그 [Weyl 군](weyl-groups.md)은 원래 Weyl 군에서 $\rho$ 와 교환하는 원소들이다.[^2]
+증명은 Chevalley 군과 같은 길을 간다. $\sigma$ 의 고정점에서도 Bruhat 분해가 성립하고, 그 [Weyl 군](weyl-groups.md)은 원래 Weyl 군에서 $\rho$ 와 교환하는 원소들이다[^2].
 
 # 활용
 

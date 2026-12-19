@@ -14,7 +14,7 @@
 
 ## 유리함수의 차수
 
-$k$ 를 체, $t$ 를 $k$ 위의 변수라 하자. $u\in k(t)$ 를 서로소인 다항식 $g,h\in k\lbrack t\rbrack$ 로 $u=g/h$ 라 쓸 때 $\deg u=\max(\deg g,\deg h)$ 를 $u$ 의 **차수(degree)** 라 한다. $\deg t^2=2$, $\deg(t+1/t)=\deg\frac{t^2+1}{t}=2$ 다.
+$k$ 를 체, $t$ 를 $k$ 위의 변수라 하자. $u\in k(t)$ 를 서로소인 다항식 $g,h\in k\lbrack t\rbrack$ 로 $u=g/h$ 라 쓸 때 $\deg u=\max(\deg g,\deg h)$ 를 $u$ 의 **차수(degree)** 라 한다. $\deg t^2=2$ 이고, $t+1/t=(t^2+1)/t$ 이므로 $\deg(t+1/t)=2$ 다.
 
 ## 단순 초월 확대
 
@@ -24,9 +24,9 @@ $k$ 를 체, $t$ 를 $k$ 위의 변수라 하자. $u\in k(t)$ 를 서로소인 �
 
 ## 차수 보조정리
 
-**보조정리.** $u\in k(t)\setminus k$ 이면 $\lbrack k(t):k(u)\rbrack=\deg u$ 다.
+$u\in k(t)\setminus k$ 이면 $\lbrack k(t):k(u)\rbrack=\deg u$ 다.
 
-증명의 요지. $u=g/h$ 이면 $t$ 는 다음 다항식의 근이다.
+증명은 $u=g/h$ 로 쓰는 데서 시작한다. 그러면 $t$ 는 다음 다항식의 근이다.
 
 $$
 P(X)=g(X)-u\thinspace h(X)\in k(u)\lbrack X\rbrack
@@ -36,9 +36,9 @@ $P$ 의 $X$ 에 대한 차수는 $\deg u$ 다. $P$ 를 $k\lbrack u,X\rbrack$ 의
 
 ## Lüroth 정리
 
-**정리.** 체 $K$ 가 $k\subsetneq K\subseteq k(t)$ 를 만족하면 $K=k(u)$ 인 $u\in k(t)$ 가 있다. 이때 $\lbrack k(t):K\rbrack=\deg u$ 다[^1].
+Lüroth 정리에 따르면, 체 $K$ 가 $k\subsetneq K\subseteq k(t)$ 를 만족하면 $K=k(u)$ 인 $u\in k(t)$ 가 있다. 이때 $\lbrack k(t):K\rbrack=\deg u$ 다[^1].
 
-증명의 요지. $K$ 에 $k$ 밖의 원소가 있으므로 차수 보조정리로 $t$ 는 $K$ 위에서 대수적이다. $t$ 의 $K$ 위 최소다항식을 다음과 같이 쓴다.
+증명은 $t$ 의 최소다항식에서 시작한다. $K$ 에 $k$ 밖의 원소가 있으므로 차수 보조정리로 $t$ 는 $K$ 위에서 대수적이다. $t$ 의 $K$ 위 최소다항식을 다음 꼴로 쓴다.
 
 $$
 m(X)=X^n+a_1X^{n-1}+\cdots+a_n
@@ -54,13 +54,13 @@ $$
 
 $Q(t,t)=0$ 이므로 $m(X)$ 가 $Q$ 를 $K\lbrack X\rbrack$ 에서 나눈다. $m$ 의 분모를 없앤 $t$ 에 대한 원시다항식 $F(t,X)$ 는 $u$ 를 계수의 비로 가지므로 $t$ 에 대한 차수가 $\deg u$ 이상이다. Gauss 보조정리로 $Q=FR$ 인 $R\in k\lbrack t,X\rbrack$ 이 있고, $Q$ 의 $t$ 차수가 $\deg u$ 이하이므로 $R$ 은 $X$ 만의 다항식이다.
 
-$Q$ 는 $t$ 와 $X$ 를 바꾸면 부호만 바뀌므로 $X$ 만의 다항식인 인수가 없고, $R$ 은 상수다. 그래서 $n=\deg_XF=\deg_XQ=\deg u$ 다.
+$X$ 만의 다항식 $r(X)$ 가 $Q$ 를 나누면, $Q$ 를 $t$ 의 다항식으로 보았을 때 그 계수인 $g(X)$ 와 $h(X)$ 의 일차결합들을 모두 나누므로 $g$ 와 $h$ 를 함께 나눈다. $g,h$ 는 서로소이므로 $r$ 은 상수이고, $R$ 도 상수다. 그래서 $n=\deg_XF=\deg_XQ=\deg u$ 다.
 
 직관 절에서 $t$ 의 $K$ 위 최소다항식은 $X^2-t^2$ 이고, 계수 $-t^2$ 이 $k$ 밖에 있으므로 $K=k(t^2)$ 이다.
 
 ## 자기동형
 
-$k(t)$ 의 $k$ 위 자기동형 $\varphi$ 는 $k(\varphi(t))=k(t)$ 이므로 차수 보조정리로 $\deg\varphi(t)=1$ 이다. 그래서 $\varphi(t)=(at+b)/(ct+d)$, $ad-bc\ne 0$ 이고, 자기동형군은 $\mathrm{PGL}\_2(k)$ 다. 복소수에서 이것은 [Möbius 변환](mobius-transformations.md)의 군이다.
+$k(t)$ 의 $k$ 위 자기동형 $\varphi$ 는 $k(\varphi(t))=k(t)$ 이므로 차수 보조정리로 $\deg\varphi(t)=1$ 이다. 그래서 $\varphi(t)=(at+b)/(ct+d)$, $ad-bc\ne 0$ 이고, 자기동형군은 $\mathrm{PGL}(2,k)$ 다. 복소수에서 이것은 [Möbius 변환](mobius-transformations.md)의 군이다.
 
 ## 유한군의 고정체
 
@@ -68,7 +68,7 @@ $k(t)$ 의 $k$ 위 자기동형 $\varphi$ 는 $k(\varphi(t))=k(t)$ 이므로 차
 
 ## 높은 차원
 
-변수가 둘인 $\mathbb C(s,t)$ 에서는 $\mathbb C(s,t)$ 가 그 위의 유한 확대인 부분체가 다시 두 변수 유리함수체다. 이것은 곡면에 대한 [Castelnuovo 유리성 판정법](castelnuovo-rationality-criterion.md)에서 나온다. 변수가 셋이면 성립하지 않고, [삼차원 Fano 다양체](fano-threefolds.md)인 삼차 초곡면의 함수체가 반례다.
+변수가 둘인 $\mathbb C(s,t)$ 에서는 $\mathbb C(s,t)$ 가 그 위의 유한 확대인 부분체가 다시 두 변수 유리함수체다. 이것은 곡면에 대한 [Castelnuovo 유리성 판정법](castelnuovo-rationality-criterion.md)에서 나온다. 변수가 셋이면 성립하지 않고, [삼차원 Fano 다양체](fano-threefolds.md)인 $\mathbb P^4$ 의 매끄러운 삼차 초곡면의 함수체가 반례다.
 
 # 활용
 
