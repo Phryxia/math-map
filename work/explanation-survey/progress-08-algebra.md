@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 187 / 296. 다음 문서는 188번 drinfeld-curve.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 197 / 296. 다음 문서는 198번 luroth-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -195,6 +195,16 @@
 | property-np | aligned 와 & 둘, qquad, 직합·합 한계, 정리 표지 둘과 증명의 요지 둘, 동치 문장 셋, Tor 첨자, 자리 |
 | set-theoretic-complete-intersection | text, 표시식 뒤 조사, 정리 표지 넷, Storch 연도 서술(같은 해 아님), 연결성 대우 문장 고침, 와의, 에 의한 |
 | deligne-lusztig-theory | 밑줄 이스케이프 다수, GL 괄호, 합 한계, 표시식 밖 첨자 깨짐 방지, 증명의 요지, Lusztig 분류를 쌍대군 반단순류와 중심화군 멱단 지표로 |
+| drinfeld-curve | 밑줄 이스케이프, SL 괄호, 표시식 밖 첨자 깨짐을 V_θ 표기로, 다음과 같다 |
+| serre-duality | 밑줄 이스케이프, 인라인 합, 개요의 선다발을 벡터다발로, K-D 단면을 극을 허용한 미분형식으로 바로잡음, 평면곡선 제한 표기, 와의 |
+| springer-correspondence | 밑줄 이스케이프 다수, GL·SL 괄호, 표시식 합·직합 한계, qquad, 인라인 합, 다음과 같다 |
+| gromov-witten-invariants | Kontsevich 점화식 계수 오류 고침(d1²d2, d1³ 을 d1²d2², d1³d2 로, node 로 N_4=620 확인), 안정 사상 정의역을 노드 곡선으로, 한 줄 표시식 넷, 표시식 합 한계, 자리 |
+| kummer-surfaces | tfrac, 붙이다, Nikulin 정리 표지 |
+| noether-lefschetz-theorem | 정리 표지 |
+| quantum-cohomology | 한 줄 표시식 셋, 표시식 이중합 한계, 증명의 요지, 로서, 굵은 항목 |
+| tate-cohomology | cases 를 목록으로, 인라인 합 셋, 한 줄 표시식 셋, qquad, Herbrand 몫에 순환군 조건, 유한 가군의 h=1 근거, 코호몰로지 자명성 판정에 Sylow 부분군 조건, Br(L/K) 서술 |
+| tits-buildings | GL·SL·PGL 괄호, 인라인 bigsqcup, 붙인을 쐐기합으로, 와의 |
+| transcendence-degree | 밑줄 이스케이프, 정리 표지 둘과 증명의 요지, 동치 문장, 표시식 뒤 조사 둘, 에서의 |
 
 ## 남긴 문제
 

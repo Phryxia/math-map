@@ -22,7 +22,7 @@ $L/K$ 를 [체의 확대](field-extensions.md)라 한다.
 
 ## 초월기저와 초월차수
 
-**초월기저(transcendence basis)** 는 $K$ 위에서 대수적으로 독립이고 $L$ 이 $K(S)$ 위에서 대수적이 되는 $S\subseteq L$ 이다. **초월차수(transcendence degree)** 는 초월기저의 크기이고 $\mathrm{trdeg}\_K L$ 로 쓴다.
+**초월기저(transcendence basis)** 는 $K$ 위에서 대수적으로 독립이고 $L$ 이 $K(S)$ 위에서 대수적이 되는 $S\subseteq L$ 이다. **초월차수(transcendence degree)** 는 초월기저의 크기이고 $\mathop{\mathrm{trdeg}}\nolimits_K L$ 로 쓴다.
 
 직관 절에서 $\lbrace t\rbrace$ 와 $\lbrace s\rbrace$ 가 둘 다 $\mathbb Q(t,s)/\mathbb Q$ 의 초월기저이므로 초월차수는 $1$ 이다. $\mathbb Q(x,y)/\mathbb Q$ 의 초월기저는 $\lbrace x,y\rbrace$ 이고 초월차수는 $2$ 다. $\mathbb Q(\sqrt2)/\mathbb Q$ 의 초월기저는 공집합이고 초월차수는 $0$ 이다.
 
@@ -32,25 +32,25 @@ $L/K$ 를 [체의 확대](field-extensions.md)라 한다.
 
 ## 독립 집합이 생성하는 체
 
-$S$ 가 $K$ 위에서 대수적으로 독립이면 $K(S)$ 는 $S$ 를 변수로 하는 유리함수체와 동형이다. $\mathrm{trdeg}\_K L=0$ 인 것은 $L/K$ 가 대수 확대인 것과 동치다.
+$S$ 가 $K$ 위에서 대수적으로 독립이면 $K(S)$ 는 $S$ 를 변수로 하는 유리함수체와 동형이다. $\mathop{\mathrm{trdeg}}\nolimits_K L=0$ 일 필요충분조건은 $L/K$ 가 대수 확대라는 것이다.
 
 ## 교환 정리
 
-**정리.** 초월기저가 존재하고 모든 초월기저의 크기가 같다.[^1]
+초월기저는 존재하고, 모든 초월기저의 크기가 같다[^1].
 
-*증명의 요지.* 대수적으로 독립인 집합의 사슬의 합집합은 대수적으로 독립이므로 [선택공리](axiom-of-choice.md)의 Zorn 보조정리로 극대 독립 집합이 있고, 그것이 초월기저다. 크기가 같다는 것은 교환 성질에서 나온다. $y$ 가 $K(S\cup\lbrace x\rbrace)$ 위에서 대수적이고 $K(S)$ 위에서는 아니면 $x$ 가 $K(S\cup\lbrace y\rbrace)$ 위에서 대수적이다. 이 성질로 한 기저의 원소를 다른 기저의 원소로 하나씩 바꿔 넣는다.
+증명은 존재에서 시작한다. 대수적으로 독립인 집합의 사슬의 합집합은 대수적으로 독립이므로 [선택공리](axiom-of-choice.md)의 Zorn 보조정리로 극대 독립 집합이 있고, 그것이 초월기저다. 크기가 같다는 것은 교환 성질에서 나온다. $y$ 가 $K(S\cup\lbrace x\rbrace)$ 위에서 대수적이고 $K(S)$ 위에서는 아니면 $x$ 가 $K(S\cup\lbrace y\rbrace)$ 위에서 대수적이다. 이 성질로 한 기저의 원소를 다른 기저의 원소로 하나씩 바꿔 넣는다.
 
 교환 성질은 일차독립의 교환 성질과 같은 꼴이고, 대수적 독립은 [Matroid](matroids.md)의 예다.
 
-## 탑에서의 덧셈
+## 탑에서 성립하는 덧셈
 
-$K\subseteq L\subseteq M$ 이면
+$K\subseteq L\subseteq M$ 이면 다음 등식이 성립한다.
 
 $$
-\mathrm{trdeg}\_K M=\mathrm{trdeg}\_L M+\mathrm{trdeg}\_K L
+\mathop{\mathrm{trdeg}}\nolimits_K M=\mathop{\mathrm{trdeg}}\nolimits_L M+\mathop{\mathrm{trdeg}}\nolimits_K L
 $$
 
-이다. $L/K$ 의 초월기저와 $M/L$ 의 초월기저의 합집합이 $M/K$ 의 초월기저다.
+$L/K$ 의 초월기저와 $M/L$ 의 초월기저의 합집합이 $M/K$ 의 초월기저다.
 
 ## 대수적으로 닫힌 체의 분류
 
@@ -60,28 +60,29 @@ $\mathbb C$ 의 $\mathbb Q$ 위 초월차수는 $\mathbb C$ 의 기수 $2^{\alep
 
 ## 대수다양체의 차원
 
-체 $k$ 위의 기약 [대수다양체](algebraic-varieties.md) $X$ 의 함수체를 $k(X)$ 라 하면
+체 $k$ 위의 기약 [대수다양체](algebraic-varieties.md) $X$ 의 함수체를 $k(X)$ 라 하면 차원은 다음 값이다.
 
 $$
-\dim X=\mathrm{trdeg}\_k\thinspace k(X)
+\dim X=\mathop{\mathrm{trdeg}}\nolimits_k\thinspace k(X)
 $$
 
-이고, 이 값이 좌표환의 [Krull 차원](krull-dimension.md)과 같다. 증명은 [Noether 정규화](noether-normalization.md)로 좌표환을 [다항식환](polynomial-rings.md) $k\lbrack y_1,\dots,y_d\rbrack$ 위의 유한 가군으로 만들어 $d$ 를 양쪽에서 읽는다.
+이 값은 좌표환의 [Krull 차원](krull-dimension.md)과 같다. 증명은 [Noether 정규화](noether-normalization.md)로 좌표환을 [다항식환](polynomial-rings.md) $k\lbrack y_1,\dots,y_d\rbrack$ 위의 유한 가군으로 만들어 $d$ 를 양쪽에서 읽는다.
 
 ## Lindemann–Weierstrass 정리
 
-**Lindemann–Weierstrass 정리(Lindemann–Weierstrass theorem).** 대수적 수 $\alpha_1,\dots,\alpha_n$ 이 $\mathbb Q$ 위에서 일차독립이면 $e^{\alpha_1},\dots,e^{\alpha_n}$ 은 $\mathbb Q$ 위에서 대수적으로 독립이다.[^2]
+**Lindemann–Weierstrass 정리(Lindemann–Weierstrass theorem)** 에 따르면, 대수적 수 $\alpha_1,\dots,\alpha_n$ 이 $\mathbb Q$ 위에서 일차독립이면 $e^{\alpha_1},\dots,e^{\alpha_n}$ 은 $\mathbb Q$ 위에서 대수적으로 독립이다[^2].
 
-$n=1$, $\alpha_1=1$ 에서 $e$ 가 초월수이고, $\alpha_1=\pi i$ 로 두면 $e^{\pi i}=-1$ 이 대수적이므로 $\pi i$ 가, 따라서 $\pi$ 가 초월수다. [복소수](complex-numbers.md) $z_1,\dots,z_n$ 이 $\mathbb Q$ 위에서 일차독립이면 $\mathrm{trdeg}\_{\mathbb Q}\mathbb Q(z_1,\dots,z_n,e^{z_1},\dots,e^{z_n})\ge n$ 이라는 진술이 [Schanuel 추측](schanuel-conjecture.md)이다.
+$n=1$, $\alpha_1=1$ 에서 $e$ 가 초월수이고, $\alpha_1=\pi i$ 로 두면 $e^{\pi i}=-1$ 이 대수적이므로 $\pi i$ 가, 따라서 $\pi$ 가 초월수다. [복소수](complex-numbers.md) $z_1,\dots,z_n$ 이 $\mathbb Q$ 위에서 일차독립이면 $\mathop{\mathrm{trdeg}}\nolimits_{\mathbb Q}\mathbb Q(z_1,\dots,z_n,e^{z_1},\dots,e^{z_n})\ge n$ 이라는 진술이 [Schanuel 추측](schanuel-conjecture.md)이다.
 
 # 활용
 
-- [Morley 범주성 정리](morley-categoricity.md): 표수 $0$ 인 대수적으로 닫힌 체의 이론에서 크기 $\kappa\gt\aleph_0$ 인 모형은 초월차수가 $\kappa$ 인 것 하나뿐이므로 비가산 범주적이다.
-- Krull 차원: 체 위의 유한생성 정역의 Krull 차원이 분수체의 초월차수다.
-- [Riemann 곡면](riemann-surfaces.md): 콤팩트 Riemann 곡면이 $\mathbb C$ 위 초월차수 $1$ 의 함수체와 일대일로 대응한다.
-- [초월수](transcendental-numbers.md): 수의 집합이 대수적으로 독립인지를 묻는 정리들이 초월차수의 하한으로 진술된다.
+- [Morley 범주성 정리](morley-categoricity.md). 표수 $0$ 인 대수적으로 닫힌 체의 이론에서 크기 $\kappa\gt\aleph_0$ 인 모형은 초월차수가 $\kappa$ 인 것 하나뿐이므로 비가산 범주적이다.
+- Krull 차원. 체 위의 유한생성 정역의 Krull 차원이 분수체의 초월차수다.
+- [Riemann 곡면](riemann-surfaces.md). 콤팩트 Riemann 곡면이 $\mathbb C$ 위 초월차수 $1$ 의 함수체와 일대일로 대응한다.
+- [초월수](transcendental-numbers.md). 수의 집합이 대수적으로 독립인지를 묻는 정리들이 초월차수의 하한으로 진술된다.
 
 [^1]: S. Lang, *Algebra*, 개정 3판, Graduate Texts in Mathematics 211, Springer, 2002, 8장 1절.
+
 [^2]: A. Baker, *Transcendental Number Theory*, Cambridge University Press, 1975, 1장.
 
 # 연관 문서

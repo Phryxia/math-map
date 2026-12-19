@@ -20,13 +20,15 @@ $X$ 를 매끄러운 사영다양체라 하고 $\lbrace T_i\rbrace$ 를 $H^\ast(
 
 $X=\mathbb P^2$ 이면 $H_2$ 가 직선의 류 $\ell$ 로 생성되고 유효류는 $d\ell$ ($d\ge0$) 이다. $q=q^\ell$ 로 적으면 $\Lambda=\mathbb Q\lbrack\lbrack q\rbrack\rbrack$ 다.
 
-**양자곱(quantum product)** 은 $H^\ast(X,\mathbb Q)\otimes\Lambda$ 위의 곱
+**양자곱(quantum product)** 은 $H^\ast(X,\mathbb Q)\otimes\Lambda$ 위의 다음 곱이다.
 
-$$\gamma_1\ast\gamma_2=\sum\_\beta\sum_i\langle\gamma_1,\gamma_2,T_i\rangle\_{0,\beta}\thinspace T^i\thinspace q^\beta$$
+$$
+\gamma_1\ast\gamma_2=\sum\langle\gamma_1,\gamma_2,T_i\rangle_{0,\beta}\thinspace T^i\thinspace q^\beta
+$$
 
-이고, $\langle\cdot\rangle\_{0,\beta}$ 는 종수 $0$ 의 Gromov–Witten 불변량이다.
+합은 모든 유효류 $\beta$ 와 모든 $i$ 에 걸치고, $\langle\cdot\rangle_{0,\beta}$ 는 종수 $0$ 의 Gromov–Witten 불변량이다.
 
-$\mathbb P^2$ 에서 $H\ast H^2$ 를 계산한다. 차원을 맞추면 $\beta=\ell$, $T_i=H^2$, $T^i=1$ 항만 남고, $\langle H,H^2,H^2\rangle\_{0,\ell}$ 은 두 점을 지나는 직선이 주어진 직선과 만나는 수 $1$ 이다. $\beta=0$ 항은 컵곱 $H\cdot H^2=H^3=0$ 이므로 $H\ast H^2=q$ 다.
+$\mathbb P^2$ 에서 $H\ast H^2$ 를 계산한다. 차원을 맞추면 $\beta=\ell$, $T_i=H^2$, $T^i=1$ 항만 남고, $\langle H,H^2,H^2\rangle_{0,\ell}$ 은 두 점을 지나는 직선이 주어진 직선과 만나는 수 $1$ 이다. $\beta=0$ 항은 컵곱 $H\cdot H^2=H^3=0$ 이므로 $H\ast H^2=q$ 다.
 
 **양자 코호몰로지 환(quantum cohomology ring)** 은 이 곱을 준 $QH^\ast(X)=H^\ast(X,\mathbb Q)\otimes\Lambda$ 다.
 
@@ -40,15 +42,17 @@ $\beta=0$ 항이 컵곱이므로 $q=0$ 에서 양자곱은 컵곱이다.
 
 양자곱은 결합적이고 가환이며 $1$ 이 단위원이다.
 
-증명의 요지. $(\gamma_1\ast\gamma_2)\ast\gamma_3$ 와 $\gamma_1\ast(\gamma_2\ast\gamma_3)$ 의 차이는 네 점 불변량 $\langle\gamma_1,\gamma_2,\gamma_3,\gamma_4\rangle\_{0,\beta}$ 를 [모듈라이 공간](moduli-space.md) $\overline{\mathcal M}\_{0,4}$ 의 경계로 쪼갠 결과다. $\overline{\mathcal M}\_{0,4}$ 는 $\mathbb P^1$ 이고 그 경계점 세 개가 네 표시점을 둘씩 나누는 세 가지 방식에 대응한다. 경계점은 $\mathbb P^1$ 안에서 서로 호몰로지류가 같으므로 두 방식의 쪼갠 합이 일치한다.
+증명은 네 점 불변량에서 시작한다. $(\gamma_1\ast\gamma_2)\ast\gamma_3$ 와 $\gamma_1\ast(\gamma_2\ast\gamma_3)$ 의 차이는 네 점 불변량 $\langle\gamma_1,\gamma_2,\gamma_3,\gamma_4\rangle_{0,\beta}$ 를 [모듈라이 공간](moduli-space.md) $\overline{\mathcal M_{0,4}}$ 의 경계로 쪼갠 결과다. $\overline{\mathcal M_{0,4}}$ 는 $\mathbb P^1$ 이고 그 경계점 세 개가 네 표시점을 둘씩 나누는 세 가지 방식에 대응한다. 경계점은 $\mathbb P^1$ 안에서 서로 호몰로지류가 같으므로 두 방식의 쪼갠 합이 일치한다.
 
-이 일치를 좌표로 적은 것이 WDVV(Witten–Dijkgraaf–Verlinde–Verlinde) 방정식이다. 불변량을 미지수로 보면 이 방정식이 점화식이 되어 낮은 차수의 불변량에서 높은 차수의 것을 결정한다.[^1]
+이 일치를 좌표로 적은 것이 WDVV(Witten–Dijkgraaf–Verlinde–Verlinde) 방정식이다. 불변량을 미지수로 보면 이 방정식이 점화식이 되어 낮은 차수의 불변량에서 높은 차수의 것을 결정한다[^1].
 
 ## 사영공간의 양자 코호몰로지
 
-$X=\mathbb P^n$ 에서 양자 코호몰로지 환은 하나의 관계식으로 적힌다.
+$X=\mathbb P^n$ 에서 양자 코호몰로지 환은 다음처럼 하나의 관계식으로 적힌다.
 
-$$QH^\ast(\mathbb P^n)=\mathbb Q\lbrack H,q\rbrack/(H^{n+1}-q)$$
+$$
+QH^\ast(\mathbb P^n)=\mathbb Q\lbrack H,q\rbrack/(H^{n+1}-q)
+$$
 
 컵곱에서는 $H^{n+1}=0$ 이고 양자곱에서는 $H^{n+1}=q$ 다. 차이를 주는 것은 직선류 하나짜리 유효류에 대한 세 점 불변량이고, 그 값이 $\mathbb P^n$ 의 점 둘을 지나는 직선이 하나라는 셈이다.
 
@@ -56,17 +60,19 @@ $n=2$ 에서 $QH^\ast(\mathbb P^2)=\mathbb Q\lbrack H,q\rbrack/(H^3-q)$ 이고, 
 
 ## Frobenius 구조
 
-$H^\ast(X)$ 위에 Poincaré 쌍대가 주는 쌍선형형식과 양자곱을 함께 두면 쌍선형형식이 곱과 양립한다.
+$H^\ast(X)$ 위에 Poincaré 쌍대가 주는 쌍선형형식과 양자곱을 함께 두면, 쌍선형형식이 다음 등식으로 곱과 양립한다.
 
-$$\langle\gamma_1\ast\gamma_2,\gamma_3\rangle=\langle\gamma_1,\gamma_2\ast\gamma_3\rangle$$
+$$
+\langle\gamma_1\ast\gamma_2,\gamma_3\rangle=\langle\gamma_1,\gamma_2\ast\gamma_3\rangle
+$$
 
 변형 매개변수를 $H^2(X)$ 뿐 아니라 코호몰로지 전체로 넓히면 각 점에서 이런 곱이 하나씩 생기고, 그 족이 Frobenius 다양체의 구조를 이룬다. WDVV 방정식이 그 구조를 정하는 미분방정식이다.
 
 # 활용
 
-- **열거기하의 셈.** 결합성에서 나오는 점화식으로 유리곡선의 수를 계산한다. $\mathbb P^2$ 의 차수 $d$ 유리곡선이 점 $3d-1$ 개를 지나는 수가 이 점화식으로 결정되고, 고전적으로 알려진 차수 $1,2,3$ 의 값과 맞는다.
-- **거울대칭.** Calabi–Yau 다양체의 양자 코호몰로지에서 나오는 미분방정식이 거울짝의 주기 적분이 만족하는 방정식과 일치한다. 양쪽을 짝지으면 곡선 셈이 주기 적분의 계산으로 바뀐다.
-- **심플렉틱 불변량.** Gromov–Witten 불변량이 심플렉틱 구조만으로 정해지므로 양자 코호몰로지 환도 그렇다. 두 사영다양체의 양자 코호몰로지가 다르면 [심플렉틱 다양체](symplectic-manifolds.md)로서도 다르다.
+- 열거기하의 셈. 결합성에서 나오는 점화식으로 유리곡선의 수를 계산한다. $\mathbb P^2$ 의 차수 $d$ 유리곡선이 점 $3d-1$ 개를 지나는 수가 이 점화식으로 결정되고, 고전적으로 알려진 차수 $1,2,3$ 의 값과 맞는다.
+- 거울대칭. Calabi–Yau 다양체의 양자 코호몰로지에서 나오는 미분방정식이 거울짝의 주기 적분이 만족하는 방정식과 일치한다. 양쪽을 짝지으면 곡선 셈이 주기 적분의 계산으로 바뀐다.
+- 심플렉틱 불변량. Gromov–Witten 불변량이 심플렉틱 구조만으로 정해지므로 양자 코호몰로지 환도 그렇다. 두 사영다양체의 양자 코호몰로지가 다르면 [심플렉틱 다양체](symplectic-manifolds.md)로 보아도 서로 다르다.
 
 [^1]: M. Kontsevich and Yu. Manin, "Gromov–Witten Classes, Quantum Cohomology, and Enumerative Geometry", Communications in Mathematical Physics **164** (1994), 525–562.
 

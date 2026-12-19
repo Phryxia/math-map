@@ -2,17 +2,17 @@
 
 # 개요
 
-**Serre 쌍대성(Serre duality)** 은 콤팩트 복소다양체 위에서 선다발의 높은 차수 코호몰로지를 표준다발과의 짝의 낮은 차수 코호몰로지의 쌍대 공간으로 바꾸는 정리다. Riemann 구에서 무한원점에 이중 영점을 갖는 함수들의 첫째 코호몰로지가 몇 차원인지 물으면, 정의대로 계산하려면 겹친 영역의 Laurent 급수를 따져야 한다.
+**Serre 쌍대성(Serre duality)** 은 콤팩트 복소다양체 위에서 벡터다발의 높은 차수 코호몰로지를, 쌍대 다발에 표준다발을 텐서곱한 다발의 낮은 차수 코호몰로지의 쌍대 공간으로 바꾸는 정리다. Riemann 구에서 무한원점에 이중 영점을 갖는 함수들의 첫째 코호몰로지가 몇 차원인지 물으면, 정의대로 계산하려면 겹친 영역의 Laurent 급수를 따져야 한다.
 
 Serre 쌍대성은 이 물음을 미분형식을 세는 일로 바꾼다. 쌍을 이루는 방법은 함수와 형식을 곱해 유수를 취하는 것이다.
 
 # 직관
 
-Riemann 구 $\mathbb P^1$ 을 $z\ne\infty$ 인 $U\_0$ 과 $z\ne 0$ 인 $U\_1$ 로 덮는다. $D=-n\lbrack\infty\rbrack$ $(n\ge 1)$ 에 대해 $\mathcal O(D)$ 의 단면은 $\infty$ 에서 $n$ 차 이상의 영점을 갖는 함수다. [층 코호몰로지](sheaf-cohomology.md)의 Čech 계산에서 $H^1(\mathcal O(D))$ 는 $U\_0\cap U\_1$ 위의 Laurent 급수 $\sum a\_mz^m$ 를 $U\_0$ 의 함수와 $U\_1$ 의 함수의 합으로 나눈 몫이다.
+Riemann 구 $\mathbb P^1$ 을 $z\ne\infty$ 인 $U_0$ 과 $z\ne 0$ 인 $U_1$ 로 덮는다. $D=-n\lbrack\infty\rbrack$ $(n\ge 1)$ 에 대해 $\mathcal O(D)$ 의 단면은 $\infty$ 에서 $n$ 차 이상의 영점을 갖는 함수다. [층 코호몰로지](sheaf-cohomology.md)의 Čech 계산에서 $H^1(\mathcal O(D))$ 는 $U_0\cap U_1$ 위의 Laurent 급수 $\cdots+a_{-1}z^{-1}+a_0+a_1z+\cdots$ 를 $U_0$ 의 함수와 $U_1$ 의 함수의 합으로 나눈 몫이다.
 
-$U\_0$ 의 함수는 $m\ge 0$ 인 항만 갖고, $U\_1$ 의 함수는 $\infty$ 에서 $n$ 차 영점이 있으므로 $m\le -n$ 인 항만 갖는다. 남는 항은 $z^{-1},\dots,z^{-(n-1)}$ 이고 $H^1(\mathcal O(D))$ 는 $n-1$ 차원이다.
+$U_0$ 의 함수는 $m\ge 0$ 인 항 $z^m$ 만 갖고, $U_1$ 의 함수는 $\infty$ 에서 $n$ 차 영점이 있으므로 $m\le -n$ 인 항만 갖는다. 남는 항은 $z^{-1},\dots,z^{-(n-1)}$ 이고 $H^1(\mathcal O(D))$ 는 $n-1$ 차원이다.
 
-반대쪽에서 표준인자는 $K=-2\lbrack\infty\rbrack$ 이므로 $K-D=(n-2)\lbrack\infty\rbrack$ 이고, $\mathcal O(K-D)$ 의 단면인 정칙 미분형식은 $dz,z\thinspace dz,\dots,z^{n-2}dz$ 로 $n-1$ 개다. 남는 항 $z^{-k}$ 과 형식 $z^{k-1}dz$ 를 곱하면 $dz/z$ 이고 유수가 $1$ 이다. 두 공간이 유수로 짝지어져 차원이 같다.
+반대쪽에서 표준인자는 $K=-2\lbrack\infty\rbrack$ 이므로 $K-D=(n-2)\lbrack\infty\rbrack$ 이다. $\mathcal O(K-D)$ 의 단면은 $\infty$ 에서 $n$ 차까지 극을 허용한 미분형식이고, $dz,z\thinspace dz,\dots,z^{n-2}dz$ 로 $n-1$ 개다. 남는 항 $z^{-k}$ 과 형식 $z^{k-1}dz$ 를 곱하면 $dz/z$ 이고 유수가 $1$ 이다. 두 공간이 유수로 짝지어져 차원이 같다.
 
 # 정의
 
@@ -52,12 +52,12 @@ $E=\Omega^p$ 로 두면 $\Omega^{p\vee}\otimes K_X\cong\Omega^{n-p}$ 이므로 $
 
 ## 쌍대 층
 
-$X$ 가 매끄럽지 않아도 Cohen–Macaulay 사영다양체이면 쌍대 층 $\omega_X$ 가 있어 $H^i(X,\mathcal F)\cong\mathrm{Ext}^{n-i}(\mathcal F,\omega_X)^\vee$ 가 모든 연접층 $\mathcal F$ 에 대해 성립한다[^2]. $X$ 가 [Gorenstein 환](gorenstein-rings.md)으로 국소적으로 적히면 $\omega_X$ 는 선다발이다. 평면의 $d$ 차 곡선은 특이점이 있어도 $\omega=\mathcal O(d-3)\vert\_X$ 이고, 이것은 [딸림 공식](adjunction-formula.md)과 같은 꼴이다.
+$X$ 가 매끄럽지 않아도 Cohen–Macaulay 사영다양체이면 쌍대 층 $\omega_X$ 가 있어 $H^i(X,\mathcal F)\cong\mathrm{Ext}^{n-i}(\mathcal F,\omega_X)^\vee$ 가 모든 연접층 $\mathcal F$ 에 대해 성립한다[^2]. $X$ 가 [Gorenstein 환](gorenstein-rings.md)으로 국소적으로 적히면 $\omega_X$ 는 선다발이다. 평면의 $d$ 차 곡선 $X$ 는 특이점이 있어도 $\omega_X$ 가 $\mathcal O(d-3)$ 을 $X$ 로 제한한 것과 같고, 이것은 [딸림 공식](adjunction-formula.md)과 같은 꼴이다.
 
 # 활용
 
 - 곡선의 Riemann–Roch 정리. $h^1$ 을 $\ell(K-D)$ 로 바꿔, 함수 공간의 차원을 미분형식의 개수로 적는다.
-- 모듈러 형식의 존재 조건. 모듈러 곡선에서 주어진 주요부를 갖는 약정칙 형식이 있을 조건은, 쌍대성으로 모든 첨점형식과의 유수 쌍이 $0$ 인 것이 된다. [Borcherds 곱](borcherds-products.md)과 [Gross–Kohnen–Zagier 정리](gross-kohnen-zagier.md)가 이 조건을 쓴다.
+- 모듈러 형식의 존재 조건. 모듈러 곡선에서 주어진 주요부를 갖는 약정칙 형식이 있을 조건은, 쌍대성으로 모든 첨점형식과 맺는 유수 쌍이 $0$ 이라는 조건이 된다. [Borcherds 곱](borcherds-products.md)과 [Gross–Kohnen–Zagier 정리](gross-kohnen-zagier.md)가 이 조건을 쓴다.
 - 최고차 코호몰로지. [Borel–Weil–Bott 정리](borel-weil-bott.md)에서 깃발 다양체의 표준다발의 최고차 코호몰로지는 쌍대성으로 $H^0(\mathcal O)$ 의 쌍대와 같고, 그래서 $\mathbb C$ 다.
 - 소멸 정리. 풍부한 선다발 $L$ 에 대한 [Kodaira 소멸 정리](kodaira-vanishing-theorem.md)의 결론 $H^i(K\otimes L)=0$ $(i\gt 0)$ 은 쌍대성으로 $H^i(L^{-1})=0$ $(i\lt n)$ 과 같다.
 
