@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 177 / 296. 다음 문서는 178번 galois-cohomology.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 187 / 296. 다음 문서는 188번 drinfeld-curve.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -185,6 +185,16 @@
 | hilbert-burch-theorem | 정리 표지와 증명의 요지, 붙이다, 동치 문장, 밑줄 이스케이프 |
 | eagon-northcott-complex | aligned 와 & 를 gathered 로, 정리 표지, 자리를 항으로, 인라인 합, 이유다, 퇴화 자리를 퇴화 궤적으로 |
 | kummer-theory | 순환 확대 증명 오류 고침(ζ⁻¹ 대신 ζ 로 σ(b)=ζb), 비퇴화 근거를 σ 쪽과 a 쪽으로 나눔, 분기 항목을 n 과 서로소인 부분으로 한정, qquad, 정리·따름정리 표지, 붙이다, 굵은 항목 |
+| galois-cohomology | 밑줄 이스케이프, qquad·quad, 표시식 뒤로 이어지는 문장 넷, 극한·합집합 한계, μ_n⊆K 조건, H^n(K^sep)=0 근거를 정규 기저 정리로, 인라인 dfrac 와 char35, GL·PGL·O 괄호, 동치 문장 |
+| local-cohomology | text 와 한 줄 표시식, 직합 한계, 깊이 증명의 동형 주장 오류 고침(x 곱 단사 논법으로), 국소 쌍대성에 완비화, 생성원 하한 근거, 정리 표지와 ∎, 와의 |
+| hartshorne-lichtenbaum | text 둘, 직관 절의 ara 와 dim R/I 연결 문장 고침, 증명 요지를 확인된 사실(최고차 오른쪽 완전)로 바꿈, 둘째 소멸 정리를 Peskine–Szpiro·Ogus 의 실제 내용으로, m 준소, 정리 표지 |
+| milnor-k-theory | text, qquad, 표시식 직합 한계, 정리 표지, 동치 문장 둘, Bloch 군 항목에 비틀림 조건, Brauer 항목에 μ_m 조건, 붙이다 |
+| moduli-space | text 와 한 줄 표시식 셋, 차원 공식에 H^0=0 과 g≥2 조건, Narasimhan–Seshadri 에 차수 0 조건, 진부분다발, 붙이기, 증명의 요지, 굵은 항목 |
+| geometric-invariant-theory | 한 줄 표시식 셋, 직합 한계, GL·SL 괄호, 반안정에 양의 차수, Kempf–Ness 를 닫힌 궤도로, 자리, 붙이다, 굵은 항목 |
+| hilbert-scheme | text, 한 줄 표시식 셋, Hilb^n(P^3) 특이 범위를 n≥8 에서 n≥4 로 고치고 근거 추가, Mumford 성분을 모든 점에서 축소되지 않은 성분으로, 자리 둘 |
+| property-np | aligned 와 & 둘, qquad, 직합·합 한계, 정리 표지 둘과 증명의 요지 둘, 동치 문장 셋, Tor 첨자, 자리 |
+| set-theoretic-complete-intersection | text, 표시식 뒤 조사, 정리 표지 넷, Storch 연도 서술(같은 해 아님), 연결성 대우 문장 고침, 와의, 에 의한 |
+| deligne-lusztig-theory | 밑줄 이스케이프 다수, GL 괄호, 합 한계, 표시식 밖 첨자 깨짐 방지, 증명의 요지, Lusztig 분류를 쌍대군 반단순류와 중심화군 멱단 지표로 |
 
 ## 남긴 문제
 
