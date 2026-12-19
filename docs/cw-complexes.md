@@ -14,9 +14,11 @@
 
 ## 세포 붙이기
 
-$D^n$ 은 $n$ 차원 닫힌 원판이고 그 경계 $\partial D^n$ 은 $S^{n-1}$ 이다. 위상공간 $Y$ 와 연속사상 $\varphi\colon S^{n-1}\to Y$ 에 대해 $Y$ 에 $n$ 차원 세포를 붙인 공간은 다음 몫공간(quotient space)이다.
+$D^n$ 은 $n$ 차원 닫힌 원판이고 그 경계 $\partial D^n$ 은 $S^{n-1}$ 이다. 위상공간 $Y$ 와 연속사상 $\varphi\colon S^{n-1}\to Y$ 에 대해 $Y$ 에 $n$ 차원 세포를 붙인 공간은 서로소 합집합 $Y\sqcup D^n$ 에서 각 $x\in S^{n-1}$ 을 $\varphi(x)$ 와 같게 본 다음 몫공간(quotient space)이다.
 
-$$Y\cup_\varphi D^n=\bigl(Y\sqcup D^n\bigr)\big/\bigl(x\sim\varphi(x)\thinspace\text{ for }x\in S^{n-1}\bigr)$$
+$$
+Y\cup_\varphi D^n=\bigl(Y\sqcup D^n\bigr)\big/\bigl(x\sim\varphi(x)\bigr)
+$$
 
 $\varphi$ 를 **붙임사상(attaching map)** 이라 한다. 점 하나 $Y$ 에 상수사상 $\varphi\colon S^1\to Y$ 로 원판 $D^2$ 를 붙이면 직관 절의 구면 $S^2$ 다.
 
@@ -25,13 +27,10 @@ $\varphi$ 를 **붙임사상(attaching map)** 이라 한다. 점 하나 $Y$ 에 
 **CW 복합체(CW complex)** 는 세포를 차원 순으로 붙여 만든 위상공간이다. **골격(skeleton)** $X^{(n)}$ 을 귀납으로 정의한다.
 
 - $X^{(0)}$ 은 이산공간(discrete space)이고 그 점 하나하나가 **0-세포(0-cell)** 다.
-- $X^{(n)}$ 은 $X^{(n-1)}$ 에 원판 $D^n\_\alpha$ 들을 붙임사상 $\varphi\_\alpha\colon S^{n-1}\to X^{(n-1)}$ 로 붙인 것이다.
+- $X^{(n)}$ 은 $X^{(n-1)}$ 에 원판 $D_\alpha^n$ 들을 붙임사상 $\varphi_\alpha\colon S^{n-1}\to X^{(n-1)}$ 로 붙인 것이다. 곧 $X^{(n-1)}$ 과 모든 $D_\alpha^n$ 의 서로소 합집합에서 경계점 $x$ 를 $\varphi_\alpha(x)$ 와 같게 본 몫공간이다.
+- $X$ 는 모든 골격 $X^{(n)}$ 의 합집합이다. $A\subseteq X$ 가 닫힌집합일 필요충분조건은 모든 $n$ 에서 $A\cap X^{(n)}$ 이 $X^{(n)}$ 의 닫힌집합이라는 것이다.
 
-$$X^{(n)}=\Bigl(X^{(n-1)}\sqcup\coprod_\alpha D^n\_\alpha\Bigr)\Big/\bigl(x\sim\varphi\_\alpha(x)\bigr)$$
-
-- $X=\bigcup\_n X^{(n)}$ 이고, $A\subseteq X$ 가 닫힌집합인 것은 모든 $n$ 에서 $A\cap X^{(n)}$ 이 $X^{(n)}$ 의 닫힌집합인 것과 같다.
-
-$D^n\_\alpha$ 의 내부가 $X$ 로 가는 상을 **$n$-세포(n-cell)** 라 하고 $e^n\_\alpha$ 로 쓴다. 몫사상이 유도하는 $\Phi\_\alpha\colon D^n\_\alpha\to X$ 를 **특성사상(characteristic map)** 이라 한다. 세포의 개수가 유한하면 **유한 CW 복합체(finite CW complex)** 라 한다. 직관 절의 $S^2$ 에서 $X^{(0)}=X^{(1)}$ 은 점 하나이고 $X^{(2)}=S^2$ 이며, 2-세포는 $S^2$ 에서 그 점을 뺀 것이고, 특성사상은 테두리를 그 점으로 오므리는 몫사상 $D^2\to S^2$ 다.
+$D_\alpha^n$ 의 내부가 $X$ 로 가는 상을 **$n$-세포(n-cell)** 라 하고 $e_\alpha^n$ 으로 쓴다. 몫사상이 유도하는 $\Phi_\alpha\colon D_\alpha^n\to X$ 를 **특성사상(characteristic map)** 이라 한다. 세포의 개수가 유한하면 **유한 CW 복합체(finite CW complex)** 라 한다. 직관 절의 $S^2$ 에서 $X^{(0)}=X^{(1)}$ 은 점 하나이고 $X^{(2)}=S^2$ 이며, 2-세포는 $S^2$ 에서 그 점을 뺀 것이고, 특성사상은 테두리를 그 점으로 오므리는 몫사상 $D^2\to S^2$ 다.
 
 이름은 두 조건에서 왔다. 세포마다 그 닫힘이 유한 개의 세포만 만나고(closure-finite), $X$ 의 위상이 골격들이 주는 약위상(weak topology)이다. 세포가 유한 개이면 두 조건이 자동으로 성립한다.
 
@@ -46,33 +45,33 @@ $D^n\_\alpha$ 의 내부가 $X$ 로 가는 상을 **$n$-세포(n-cell)** 라 하
 
 ## 세포 사슬복합체
 
-$n$-세포의 개수를 $c_n$ 이라 하면 상대 호몰로지(relative homology)는 자유 아벨군(free abelian group)이다.
-
-$$C^{\mathrm{CW}}\_n(X)=H_n\bigl(X^{(n)},X^{(n-1)}\bigr)\cong\mathbb Z^{c_n}$$
-
-기저는 $n$-세포다. 경계사상 $d_n\colon C^{\mathrm{CW}}\_n\to C^{\mathrm{CW}}\_{n-1}$ 은 [Brouwer 차수](brouwer-degree.md)로 정의된다.
-
-$$d_n(e^n\_\alpha)=\sum_\beta d\_{\alpha\beta}\thinspace e^{n-1}\_\beta$$
-
-$d\_{\alpha\beta}$ 는 다음 합성의 차수다.
+$n$-세포의 개수를 $c_n$ 이라 하면 골격 쌍의 상대 호몰로지(relative homology)는 다음 자유 아벨군(free abelian group)이다.
 
 $$
-S^{n-1}\xrightarrow{\varphi\_\alpha}X^{(n-1)}\to X^{(n-1)}/X^{(n-2)}\to S^{n-1}
+C_n^{\mathrm{CW}}(X)=H_n\bigl(X^{(n)},X^{(n-1)}\bigr)\cong\mathbb Z^{c_n}
+$$
+
+기저는 $n$-세포다. 경계사상 $d_n\colon C_n^{\mathrm{CW}}\to C_{n-1}^{\mathrm{CW}}$ 은 [Brouwer 차수](brouwer-degree.md)로 정의하며, 각 $n$-세포를 다음 합으로 보낸다.
+
+$$
+d_n(e_\alpha^n)=\sum d_{\alpha\beta}\thinspace e_\beta^{n-1}
+$$
+
+합은 모든 $(n-1)$-세포 $e_\beta^{n-1}$ 에 걸친다. 계수 $d_{\alpha\beta}$ 는 다음 합성의 차수다.
+
+$$
+S^{n-1}\xrightarrow{\varphi_\alpha}X^{(n-1)}\to X^{(n-1)}/X^{(n-2)}\to S^{n-1}
 $$
 
 마지막 사상은 $\beta$ 번째 세포만 남기고 나머지 세포를 한 점으로 보낸다.
 
-이 [사슬 복합체](chain-complexes.md)의 호몰로지는 특이 호몰로지(singular homology)와 동형이다. $H^{\mathrm{CW}}\_n(X)\cong H_n(X)$.[^1]
+이 [사슬 복합체](chain-complexes.md)의 호몰로지 $H_n^{\mathrm{CW}}(X)$ 는 특이 호몰로지(singular homology) $H_n(X)$ 와 동형이다[^1].
 
-증명의 요지는 쌍 $\bigl(X^{(n)},X^{(n-1)}\bigr)$ 의 긴 [완전열](exact-sequences.md)(long exact sequence)이다. $i\gt n$ 에서 $H_i\bigl(X^{(n)}\bigr)=0$ 이고 $i\le n-1$ 에서 $H_i\bigl(X^{(n)}\bigr)\cong H_i(X)$ 이므로, 완전열의 항들이 세포 사슬복합체의 핵과 상으로 바뀐다.
+증명은 쌍 $\bigl(X^{(n)},X^{(n-1)}\bigr)$ 의 긴 [완전열](exact-sequences.md)(long exact sequence)에서 시작한다. $i\gt n$ 에서 $H_i\bigl(X^{(n)}\bigr)=0$ 이고 $i\le n-1$ 에서 $H_i\bigl(X^{(n)}\bigr)\cong H_i(X)$ 이므로, 완전열의 항들이 세포 사슬복합체의 핵과 상으로 바뀐다.
 
 ## 사영공간의 호몰로지
 
-$\mathbb{RP}^n$ 에서 $k$-세포의 붙임사상은 이중덮개다. 대척점을 바꾸는 사상의 차수가 $(-1)^k$ 이므로 붙임사상의 차수는 $1+(-1)^k$ 다. 그러므로 경계사상이 교대한다.
-
-$$d_k=\begin{cases}2 & k\text{ 가 짝수}\cr 0 & k\text{ 가 홀수}\end{cases}$$
-
-여기서 정수 계수 호몰로지가 나온다.
+$\mathbb{RP}^n$ 에서 $k$-세포의 붙임사상은 이중덮개다. 대척점을 바꾸는 사상의 차수가 $(-1)^k$ 이므로 붙임사상의 차수는 $1+(-1)^k$ 다. 그러므로 경계사상 $d_k$ 는 $k$ 가 짝수이면 $2$ 배, 홀수이면 $0$ 으로 교대한다. 여기서 정수 계수 호몰로지가 나온다.
 
 | k | Hₖ(RPⁿ) |
 | --- | --- |
@@ -86,21 +85,19 @@ $$d_k=\begin{cases}2 & k\text{ 가 짝수}\cr 0 & k\text{ 가 홀수}\end{cases}
 
 ## Euler 지표
 
-유한 CW 복합체에서 [Euler 지표](euler-characteristic.md)는 세포 수의 교대합이다.
-
-$$\chi(X)=\sum_n(-1)^n c_n$$
+유한 CW 복합체에서 [Euler 지표](euler-characteristic.md) $\chi(X)$ 는 세포 수의 교대합 $c_0-c_1+c_2-\cdots$ 이다.
 
 세포 호몰로지가 특이 호몰로지와 동형이므로 이 값은 Betti 수(Betti number)의 교대합과 같다. 그러므로 세포 분할을 어떻게 잡아도 변하지 않는다. 원환면은 $1-2+1=0$, $\mathbb{RP}^2$ 는 $1-1+1=1$ 이다.
 
 ## Whitehead 정리
 
-Whitehead 정리(Whitehead theorem)는 다음이다. 연결 CW 복합체 사이의 연속사상 $f\colon X\to Y$ 가 모든 $n\ge 1$ 에서 [호모토피군](homotopy-groups.md)의 동형 $\pi_n(X)\to\pi_n(Y)$ 를 유도하면 $f$ 는 [호모토피 동치](homotopy-equivalence.md)다.[^1]
+Whitehead 정리(Whitehead theorem)에 따르면, 연결 CW 복합체 사이의 연속사상 $f\colon X\to Y$ 가 모든 $n\ge 1$ 에서 [호모토피군](homotopy-groups.md)의 동형 $\pi_n(X)\to\pi_n(Y)$ 를 유도하면 $f$ 는 [호모토피 동치](homotopy-equivalence.md)다[^1].
 
 증명은 $X$ 의 세포를 차원 순으로 훑으며 역사상을 만든다. $n$-세포 위에서 역사상을 정하는 장애가 $\pi_n$ 에 있고 가정이 그것을 없앤다. 약위상이므로 단계마다 만든 호모토피가 $X$ 전체에서 이어진다.
 
 ## CW 근사
 
-CW 근사 정리(CW approximation theorem)는 다음이다. 위상공간 $X$ 마다 CW 복합체 $Z$ 와 모든 호모토피군의 동형을 유도하는 사상 $Z\to X$ 가 있다.[^1]
+CW 근사 정리(CW approximation theorem)에 따르면, 위상공간 $X$ 마다 CW 복합체 $Z$ 와 모든 호모토피군의 동형을 유도하는 사상 $Z\to X$ 가 있다[^1].
 
 $X$ 의 호모토피군에 생성원마다 세포를 하나 두고, 관계마다 한 차원 높은 세포로 막는 구성을 반복한다. 호모토피군만 보는 논의는 이 정리로 CW 복합체의 경우로 환원된다.
 
@@ -110,7 +107,7 @@ $X$ 의 호모토피군에 생성원마다 세포를 하나 두고, 관계마다
 - [Postnikov 탑](postnikov-tower.md)은 연결 CW 복합체마다 존재하고 호모토피 동치를 무시하면 유일하다.
 - [장애 이론](obstruction-theory.md)은 골격 $X^{(n)}$ 을 따라 사상을 세포 하나씩 늘리고, 다음 세포로 넘어가는 장애를 코호몰로지류로 읽는다.
 - [스펙트럼 열](spectral-sequences.md)의 Serre 판은 밑공간의 CW 구조로 전체공간을 여과해 얻는다. $p$ 골격의 역상까지를 $p$ 단계로 잡는다.
-- [Reidemeister 비틀림](reidemeister-torsion.md)은 보편덮개의 세포 사슬복합체에 표현을 먹여 정의하고, 그 값이 CW 구조에 의존하지 않는다.
+- [Reidemeister 비틀림](reidemeister-torsion.md)은 보편덮개의 세포 사슬복합체에 표현을 계수로 넣어 정의하고, 그 값이 CW 구조에 의존하지 않는다.
 
 [^1]: A. Hatcher, *Algebraic Topology*, Cambridge University Press, 2002. 세포 호몰로지는 정리 2.35, Whitehead 정리는 정리 4.5, CW 근사는 정리 4.13 이다.
 

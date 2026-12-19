@@ -2,7 +2,7 @@
 
 # 개요
 
-**호모토피 동치(homotopy equivalence)** 는 두 공간을 연속 변형으로 서로 바꿀 수 있다는 관계다. 반지름 $1$ 인 원과 $2$ 인 원 사이의 고리 모양 땅은 원보다 두껍지만, 땅을 안쪽 원으로 짓눌러도 구멍을 도는 고리는 그대로 남는다. 이 관계는 기본군과 호몰로지를 바꾸지 않으므로, 두꺼운 공간의 불변량은 그 공간과 호모토피 동치인 얇은 공간에서 계산한다.
+**호모토피 동치(homotopy equivalence)** 는 두 공간을 연속 변형으로 서로 바꿀 수 있다는 관계다. 반지름 $1$ 인 원과 $2$ 인 원 사이의 고리 모양 땅은 원보다 두껍지만, 땅을 안쪽 원으로 밀어 넣어도 구멍을 도는 고리는 그대로 남는다. 이 관계는 기본군과 호몰로지를 바꾸지 않으므로, 두꺼운 공간의 불변량은 그 공간과 호모토피 동치인 얇은 공간에서 계산한다.
 
 # 직관
 
@@ -22,31 +22,23 @@ $$
 
 ## 사상의 호모토피
 
-$X,Y$ 가 위상공간이고 $f,g\colon X\to Y$ 가 연속사상일 때, $f$ 에서 $g$ 로 가는 **호모토피(homotopy)** 는 다음을 만족하는 연속사상 $H\colon X\times\lbrack 0,1\rbrack\to Y$ 다.
+$X,Y$ 가 위상공간이고 $f,g\colon X\to Y$ 가 연속사상이라 하자. $f$ 에서 $g$ 로 가는 **호모토피(homotopy)** 는 모든 $x$ 에서 $H(x,0)=f(x)$, $H(x,1)=g(x)$ 인 연속사상 $H\colon X\times\lbrack 0,1\rbrack\to Y$ 다.
 
-$$
-H(x,0)=f(x),\qquad H(x,1)=g(x)
-$$
-
-호모토피가 있으면 $f$ 와 $g$ 가 **호모토픽(homotopic)** 하다고 하고 $f\simeq g$ 로 쓴다. 직관 절의 $H$ 는 $A$ 의 항등사상에서 $i\circ r$ 로 가는 호모토피이므로 $\mathrm{id}\_A\simeq i\circ r$ 이다.
+호모토피가 있으면 $f$ 와 $g$ 가 **호모토픽(homotopic)** 하다고 하고 $f\simeq g$ 로 쓴다. 직관 절의 $H$ 는 $A$ 의 항등사상에서 $i\circ r$ 로 가는 호모토피이므로 $1_A\simeq i\circ r$ 이다.
 
 ## 호모토피 동치
 
-연속사상 $f\colon X\to Y$ 에 대해 다음을 만족하는 연속사상 $g\colon Y\to X$ 가 있으면 $f$ 를 **호모토피 동치** 라 하고, $g$ 를 $f$ 의 **호모토피 역(homotopy inverse)** 이라 한다.
-
-$$
-g\circ f\simeq\mathrm{id}\_X,\qquad f\circ g\simeq\mathrm{id}\_Y
-$$
+연속사상 $f\colon X\to Y$ 에 대해 $g\circ f\simeq 1_X$ 이고 $f\circ g\simeq 1_Y$ 인 연속사상 $g\colon Y\to X$ 가 있으면 $f$ 를 **호모토피 동치** 라 하고, $g$ 를 $f$ 의 **호모토피 역(homotopy inverse)** 이라 한다.
 
 호모토피 동치가 있으면 $X$ 와 $Y$ 가 호모토피 동치라 하고 $X\simeq Y$ 로 쓴다. 직관 절에서 $r$ 은 호모토피 동치이고 $i$ 가 그 호모토피 역이다. $r\circ i$ 는 항등사상과 같고, $i\circ r$ 은 $H$ 로 항등사상과 호모토픽하다.
 
 ## 변형 수축
 
-부분공간 $B\subset X$ 에 대해 다음을 만족하는 호모토피 $H\colon X\times\lbrack 0,1\rbrack\to X$ 가 있으면 $B$ 를 $X$ 의 **변형 수축(deformation retract)** 이라 한다.
+부분공간 $B\subset X$ 에 대해 호모토피 $H\colon X\times\lbrack 0,1\rbrack\to X$ 가 아래 세 조건을 만족하면 $B$ 를 $X$ 의 **변형 수축(deformation retract)** 이라 한다.
 
-$$
-H(x,0)=x,\qquad H(x,1)\in B,\qquad H(b,t)=b\quad(b\in B)
-$$
+- 모든 $x\in X$ 에서 $H(x,0)=x$ 다.
+- 모든 $x\in X$ 에서 $H(x,1)\in B$ 다.
+- 모든 $b\in B$ 와 $t$ 에서 $H(b,t)=b$ 다.
 
 직관 절의 $H$ 에서 $\vert z\vert=1$ 이면 $H(z,t)=z$ 이므로, 안쪽 원은 $A$ 의 변형 수축이다. [Möbius 띠](mobius-strip.md)의 중심원도 Möbius 띠의 변형 수축이다. 변형 수축의 포함사상은 호모토피 동치이고, $H(\cdot,1)$ 이 그 호모토피 역이다.
 
@@ -58,25 +50,25 @@ $$
 
 ## 동치관계
 
-호모토피 동치는 위상공간 사이의 [동치관계](equivalence-relations.md)다. $f\colon X\to Y$ 와 $f'\colon Y\to Z$ 가 호모토피 역 $g, g'$ 을 가지면 다음이 성립하므로 $f'\circ f$ 의 호모토피 역은 $g\circ g'$ 이다.
+호모토피 동치는 위상공간 사이의 [동치관계](equivalence-relations.md)다. $f\colon X\to Y$ 와 $f'\colon Y\to Z$ 가 호모토피 역 $g, g'$ 을 가지면 다음 호모토피가 성립하므로 $f'\circ f$ 의 호모토피 역은 $g\circ g'$ 이다.
 
 $$
-g\circ g'\circ f'\circ f\simeq g\circ\mathrm{id}\_Y\circ f=g\circ f\simeq\mathrm{id}\_X
+g\circ g'\circ f'\circ f\simeq g\circ 1_Y\circ f=g\circ f\simeq 1_X
 $$
 
-첫 단계는 $g'\circ f'$ 에서 $\mathrm{id}\_Y$ 로 가는 호모토피 $K$ 의 양쪽에 $g$ 와 $f$ 를 합성한 $g\circ K(f(x),t)$ 다. 반대쪽 합성도 같다.
+첫 단계는 $g'\circ f'$ 에서 $1_Y$ 로 가는 호모토피 $K$ 의 양쪽에 $g$ 와 $f$ 를 합성한 $g\circ K(f(x),t)$ 다. 반대쪽 합성도 같다.
 
 ## 기본군의 불변성
 
-$f\colon X\to Y$ 가 호모토피 동치이면 유도 준동형 $f\_\ast\colon\pi_1(X,x_0)\to\pi_1(Y,f(x_0))$ 은 동형이다.
+$f\colon X\to Y$ 가 호모토피 동치이면 유도 준동형 $f_\ast\colon\pi_1(X,x_0)\to\pi_1(Y,f(x_0))$ 은 동형이다.
 
-증명의 요지. 호모토피 $H$ 로 $\varphi\simeq\psi$ 이면, 기준점이 지나는 경로 $h(t)=H(x_0,t)$ 를 써서 $\psi\_\ast$ 는 $\varphi\_\ast$ 에 $\lbrack\gamma\rbrack\mapsto\lbrack\bar h\ast\gamma\ast h\rbrack$ 꼴의 동형을 합성한 것이다. $g\circ f\simeq\mathrm{id}\_X$ 에서 $g\_\ast\circ f\_\ast$ 가 동형이므로 $f\_\ast$ 는 단사이고, $f\circ g\simeq\mathrm{id}\_Y$ 에서 $f\_\ast\circ g\_\ast$ 가 동형이므로 $f\_\ast$ 는 전사다.
+증명은 호모토픽한 두 사상이 유도하는 준동형을 견주는 데서 시작한다. 호모토피 $H$ 로 $\varphi\simeq\psi$ 이면, 기준점이 지나는 경로 $h(t)=H(x_0,t)$ 를 써서 $\psi_\ast$ 는 $\varphi_\ast$ 에 $\lbrack\gamma\rbrack\mapsto\lbrack\bar h\ast\gamma\ast h\rbrack$ 꼴의 동형을 합성한 것이다. $g\circ f\simeq 1_X$ 에서 $g_\ast\circ f_\ast$ 가 동형이므로 $f_\ast$ 는 단사이고, $f\circ g\simeq 1_Y$ 에서 $f_\ast\circ g_\ast$ 가 동형이므로 $f_\ast$ 는 전사다.
 
 ## 호몰로지와 Euler 지표의 불변성
 
 호모토픽한 두 사상은 [단체 호몰로지](homology.md)에 같은 준동형을 유도한다. 그래서 호모토피 동치는 모든 차수의 호몰로지군의 동형을 주고, 호몰로지로 계산되는 [Euler 지표](euler-characteristic.md)도 같다. 원환 영역과 원의 Euler 지표는 둘 다 $0$ 이다.
 
-## 위상동형과의 관계
+## 위상동형과 견주기
 
 위상동형은 호모토피 동치이지만 역은 성립하지 않는다. 직선 $\mathbb R$ 과 한 점은 축약 가능하므로 호모토피 동치이지만, 직선은 무한집합이고 한 점은 아니므로 위상동형이 아니다. 호모토피 동치는 차원을 지키지 않는다. 원판과 한 점이 호모토피 동치다.
 

@@ -14,13 +14,7 @@ $n\ge2$ 의 호모토피군은 처음부터 아벨군이라 버릴 순서가 없
 
 ## Hurewicz 준동형
 
-$S^n$ 의 기본류를 $\lbrack S^n\rbrack\in H_n(S^n)\cong\mathbb Z$ 의 생성원으로 고정한다. 점을 가진 공간 $X$ 에서 **Hurewicz 준동형(Hurewicz homomorphism)** 은
-
-$$
-h\colon\pi_n(X)\longrightarrow H_n(X),\qquad \lbrack f\rbrack\longmapsto f\_{\ast}\lbrack S^n\rbrack
-$$
-
-이다. 호모토피인 사상은 같은 호몰로지 사상을 유도하므로 잘 정의되고, $n\ge1$ 에서 준동형이다. 항등사상 $S^n\to S^n$ 의 류는 $\lbrack S^n\rbrack$ 으로 가고, $S^1\vee S^1$ 에서 첫 원을 한 바퀴 도는 고리 $a$ 는 $H_1=\mathbb Z^2$ 의 원소 $(1,0)$ 으로 간다.
+$S^n$ 의 기본류를 $\lbrack S^n\rbrack\in H_n(S^n)\cong\mathbb Z$ 의 생성원으로 고정한다. 점을 가진 공간 $X$ 에서 **Hurewicz 준동형(Hurewicz homomorphism)** $h\colon\pi_n(X)\to H_n(X)$ 는 사상 $f\colon S^n\to X$ 의 류 $\lbrack f\rbrack$ 를 $f_\ast\lbrack S^n\rbrack$ 으로 보낸다. 호모토피인 사상은 같은 호몰로지 사상을 유도하므로 잘 정의되고, $n\ge1$ 에서 준동형이다. 항등사상 $S^n\to S^n$ 의 류는 $\lbrack S^n\rbrack$ 으로 가고, $S^1\vee S^1$ 에서 첫 원을 한 바퀴 도는 고리 $a$ 는 $H_1=\mathbb Z^2$ 의 원소 $(1,0)$ 으로 간다.
 
 ## 연결성
 
@@ -30,23 +24,21 @@ $X$ 가 **$k$ 연결($k$-connected)** 이라는 것은 $0\le i\le k$ 인 모든 
 
 ## 1 차원
 
-$X$ 가 경로연결이면 $h\colon\pi_1(X)\to H_1(X)$ 는 전사이고 핵은 교환자 부분군 $\lbrack\pi_1,\pi_1\rbrack$ 이다. 따라서
+$X$ 가 경로연결이면 $h\colon\pi_1(X)\to H_1(X)$ 는 전사이고 핵은 교환자 부분군 $\lbrack\pi_1,\pi_1\rbrack$ 이다. 따라서 다음 동형이 성립한다[^2].
 
 $$
 H_1(X)\cong\pi_1(X)/\lbrack\pi_1(X),\pi_1(X)\rbrack
 $$
 
-이다.[^2]
-
-$S^1\vee S^1$ 에서 자유군 $F_2$ 의 아벨화가 $\mathbb Z^2$ 이다. 유향 종수 $g$ 곡면에서는 기본군의 관계식 $\prod_{i=1}^g\lbrack a_i,b_i\rbrack=1$ 이 아벨화에서 자명해져 $H_1\cong\mathbb Z^{2g}$ 이다.
+$S^1\vee S^1$ 에서 자유군 $F_2$ 의 아벨화가 $\mathbb Z^2$ 이다. 유향 종수 $g$ 곡면에서는 기본군의 관계식 $\lbrack a_1,b_1\rbrack\cdots\lbrack a_g,b_g\rbrack=1$ 이 아벨화에서 자명해져 $H_1\cong\mathbb Z^{2g}$ 이다.
 
 ## 고차원
 
-$n\ge2$ 이고 $X$ 가 $(n-1)$ 연결이면 $0\lt i\lt n$ 에서 $\tilde H_i(X)=0$ 이고 $h\colon\pi_n(X)\to H_n(X)$ 는 동형이며, $h\colon\pi_{n+1}(X)\to H_{n+1}(X)$ 는 전사다.[^2]
+$n\ge2$ 이고 $X$ 가 $(n-1)$ 연결이면 $0\lt i\lt n$ 에서 $\tilde H_i(X)=0$ 이고 $h\colon\pi_n(X)\to H_n(X)$ 는 동형이며, $h\colon\pi_{n+1}(X)\to H_{n+1}(X)$ 는 전사다[^2]. Hurewicz 가 1935–1936년 논문에서 이 정리를 증명했다[^1].
 
-증명의 요지는 다음이다. [CW 복합체](cw-complexes.md)(CW complex, closure-finite weak topology)로 근사하면 $X$ 를 $0$ 세포 하나와 $n$ 차원 이상의 세포만으로 된 복합체로 잡을 수 있다. 그러면 $n+1$ 골격까지만 보면 되고, $n$ 골격은 구면 $S^n$ 들의 쐐기합(wedge sum) $\bigvee S^n$ 이다.
+증명은 [CW 복합체](cw-complexes.md)(CW complex, closure-finite weak topology)로 근사하는 데서 시작한다. 근사하면 $X$ 를 $0$ 세포 하나와 $n$ 차원 이상의 세포만으로 된 복합체로 잡을 수 있다. 그러면 $n+1$ 골격까지만 보면 되고, $n$ 골격은 구면 $S^n$ 여럿의 쐐기합(wedge sum)이다.
 
-$n\ge2$ 에서 $\pi_n(\bigvee S^n)$ 과 $H_n(\bigvee S^n)$ 은 둘 다 세포마다 $\mathbb Z$ 하나씩인 자유 아벨군이고 $h$ 가 그 사이의 항등이다. $n+1$ 세포를 붙이면 두 군 모두 붙임 사상들이 생성하는 부분군으로 나누어지므로 몫도 같다.
+$n\ge2$ 에서 이 쐐기합의 $\pi_n$ 과 $H_n$ 은 둘 다 세포마다 $\mathbb Z$ 하나씩인 자유 아벨군이고 $h$ 가 그 사이의 항등이다. $n+1$ 세포를 붙이면 두 군 모두 붙임 사상들이 생성하는 부분군으로 나누어지므로 몫도 같다.
 
 ## 따름정리
 
@@ -57,7 +49,7 @@ $n\ge2$ 에서 $\pi_n(\bigvee S^n)$ 과 $H_n(\bigvee S^n)$ 은 둘 다 세포마
 
 ## Serre 류의 판본
 
-Serre 는 아벨군의 모임인 Serre 류(Serre class) $\mathcal C$ 를 정해 $\mathcal C$ 에 속하는 군을 $0$ 처럼 다루는 판본을 증명했다. 단순연결 $X$ 에서 $i\lt n$ 인 $\pi_i(X)$ 가 모두 $\mathcal C$ 에 속하면 $i\lt n$ 인 $H_i(X)$ 도 그렇고, $h\colon\pi_n\to H_n$ 의 핵과 여핵이 $\mathcal C$ 에 속한다.[^3] $\mathcal C$ 를 꼬임 아벨군 전체로 잡으면 유리수 계수에서의 Hurewicz 정리가 된다.
+Serre 는 아벨군의 모임인 Serre 류(Serre class) $\mathcal C$ 를 정해 $\mathcal C$ 에 속하는 군을 $0$ 처럼 다루는 판본을 증명했다. 단순연결 $X$ 에서 $i\lt n$ 인 $\pi_i(X)$ 가 모두 $\mathcal C$ 에 속하면 $i\lt n$ 인 $H_i(X)$ 도 그렇고, $h\colon\pi_n\to H_n$ 의 핵과 여핵이 $\mathcal C$ 에 속한다[^3]. $\mathcal C$ 를 꼬임 아벨군 전체로 잡으면 유리수 계수 판본의 Hurewicz 정리가 된다.
 
 # 활용
 
@@ -66,7 +58,9 @@ Serre 는 아벨군의 모임인 Serre 류(Serre class) $\mathcal C$ 를 정해 
 - [Postnikov 탑](postnikov-tower.md). $(n-1)$ 연결 공간 $X$ 의 탑에서 첫 사상 $X\to K(\pi_n(X),n)$ 은 $H^n(X;\pi_n(X))\cong\mathrm{Hom}(H_n(X),\pi_n(X))$ 에서 Hurewicz 동형의 역에 대응하는 류가 정한다. 이 동형은 보편계수 정리(universal coefficient theorem)에서 나온다.
 
 [^1]: W. Hurewicz, *Beiträge zur Topologie der Deformationen I–IV*, Proc. Akad. Wetensch. Amsterdam **38–39** (1935–1936).
+
 [^2]: A. Hatcher, *Algebraic Topology*, Cambridge University Press, 2002, 정리 2A.1 과 정리 4.32, 4.37.
+
 [^3]: J.-P. Serre, *Groupes d'homotopie et classes de groupes abéliens*, Ann. of Math. **58** (1953), 258–294.
 
 # 연관 문서

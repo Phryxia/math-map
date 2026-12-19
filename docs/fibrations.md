@@ -16,17 +16,13 @@ $S^2$ 에 같은 방법을 쓰려면 덮개가 있어야 하는데 $S^2$ 는 단
 
 ## 호모토피 올림 성질
 
-연속사상 $p\colon E\to B$ 가 공간 $X$ 에 대해 **호모토피 올림 성질(homotopy lifting property)** 을 가진다는 것은, 사상 $f\colon X\to E$ 와 호모토피 $H\colon X\times\lbrack 0,1\rbrack\to B$ 가 $H(\cdot,0)=p\circ f$ 를 만족할 때마다 다음을 만족하는 $\tilde H$ 가 있다는 것이다.
-
-$$
-\tilde H\colon X\times\lbrack 0,1\rbrack\to E,\qquad \tilde H(\cdot,0)=f,\qquad p\circ\tilde H=H
-$$
+연속사상 $p\colon E\to B$ 가 공간 $X$ 에 대해 **호모토피 올림 성질(homotopy lifting property)** 을 가진다는 것은, 사상 $f\colon X\to E$ 와 호모토피 $H\colon X\times\lbrack 0,1\rbrack\to B$ 가 $H(\cdot,0)=p\circ f$ 를 만족할 때마다, $\tilde H(\cdot,0)=f$ 이고 $p\circ\tilde H=H$ 인 호모토피 $\tilde H\colon X\times\lbrack 0,1\rbrack\to E$ 가 있다는 것이다.
 
 곱공간의 사영 $p\colon B\times F\to B$ 는 모든 $X$ 에 대해 이 성질을 가진다. $f=(f_B,f_F)$ 이면 $\tilde H(x,t)=\bigl(H(x,t),f_F(x)\bigr)$ 가 올림이다.
 
 ## 올화
 
-모든 공간 $X$ 에 대해 호모토피 올림 성질을 가지는 $p$ 를 **Hurewicz 올화(Hurewicz fibration)** 라 하고, 모든 정육면체 $X=\lbrack 0,1\rbrack^k$ 에 대해 가지는 $p$ 를 **Serre 올화(Serre fibration)** 라 한다. $B$ 가 경로연결일 때 한 점의 역상 $F=p^{-1}(b\_0)$ 를 **올(fiber)** 이라 하고, 이 자료를 $F\to E\to B$ 로 쓴다. 직관 절의 사상 $S^3\to S^2$ 는 Serre 올화이고 올이 $S^1$ 이며, 이것을 **Hopf 올화(Hopf fibration)** 라 한다.
+모든 공간 $X$ 에 대해 호모토피 올림 성질을 가지는 $p$ 를 **Hurewicz 올화(Hurewicz fibration)** 라 하고, 모든 정육면체 $X=\lbrack 0,1\rbrack^k$ 에 대해 가지는 $p$ 를 **Serre 올화(Serre fibration)** 라 한다. $B$ 가 경로연결일 때 한 점의 역상 $F=p^{-1}(b_0)$ 를 **올(fiber)** 이라 하고, 이 자료를 $F\to E\to B$ 로 쓴다. 직관 절의 사상 $S^3\to S^2$ 는 Serre 올화이고 올이 $S^1$ 이며, 이것을 **Hopf 올화(Hopf fibration)** 라 한다.
 
 ## 올다발
 
@@ -36,13 +32,13 @@ $$
 
 ## 호모토피군의 긴 완전열
 
-$p\colon E\to B$ 가 Serre 올화이고 $F=p^{-1}(b\_0)$ 이면 다음은 완전열이다.
+$p\colon E\to B$ 가 Serre 올화이고 $F=p^{-1}(b_0)$ 이면 다음 열은 완전열이다.
 
 $$
 \cdots\to\pi_n(F)\to\pi_n(E)\xrightarrow{\ p_\ast\ }\pi_n(B)\to\pi_{n-1}(F)\to\cdots\to\pi_0(E)
 $$
 
-증명의 요지는 $p_\ast\colon\pi_n(E,F,e_0)\to\pi_n(B,b\_0)$ 가 모든 $n\ge 1$ 에서 동형임을 보이는 것이다. 전사성은 $B$ 안의 공 사상을 경계가 $F$ 에 놓이도록 올리는 것이고, 단사성은 두 올림을 잇는 $B$ 안의 호모토피를 다시 올리는 것이다. 둘 다 정육면체에 대한 올림 성질을 한 번씩 쓴다.
+증명은 $p_\ast\colon\pi_n(E,F,e_0)\to\pi_n(B,b_0)$ 가 모든 $n\ge 1$ 에서 동형임을 보이는 데서 시작한다. 전사성은 $B$ 안의 공 사상을 경계가 $F$ 에 놓이도록 올리는 것이고, 단사성은 두 올림을 잇는 $B$ 안의 호모토피를 다시 올리는 것이다. 둘 다 정육면체에 대한 올림 성질을 한 번씩 쓴다.
 
 그다음 쌍 $(E,F)$ 의 긴 완전열에서 $\pi_n(E,F)$ 를 $\pi_n(B)$ 로 바꾸면 위 열이 된다. 경계 사상 $\pi_n(B)\to\pi_{n-1}(F)$ 는 $B$ 안의 공 사상을 올린 뒤 그 경계를 올 안의 구면 사상으로 보는 것이다.
 
@@ -54,7 +50,7 @@ Hopf 올화에서는 $\pi_n(S^1)\to\pi_n(S^3)\to\pi_n(S^2)\to\pi_{n-1}(S^1)$ 이
 
 ## 덮개공간의 긴 완전열
 
-덮개공간 $\tilde X\to X$ 는 올이 이산인 올화이고 올림이 유일하다. $n\ge 1$ 에서 $\pi_n(F)=0$ 이므로 긴 완전열에서 $n\ge 2$ 이면 $\pi_n(\tilde X)\cong\pi_n(X)$ 이다. 낮은 차수에서는 $0\to\pi_1(\tilde X)\to\pi_1(X)\to\pi_0(F)\to\pi_0(\tilde X)$ 이므로 $\tilde X$ 가 연결이면 $\pi_1(\tilde X)\to\pi_1(X)$ 가 단사이고 그 상의 지표가 올의 원소 수다.
+덮개공간 $\tilde X\to X$ 는 올이 이산인 올화이고 올림이 유일하다. $n\ge 1$ 에서 $\pi_n(F)=0$ 이므로 긴 완전열에서 $n\ge 2$ 이면 $\pi_n(\tilde X)\cong\pi_n(X)$ 이다. 낮은 차수에서는 $0\to\pi_1(\tilde X)\to\pi_1(X)\to\pi_0(F)\to\pi_0(\tilde X)$ 이므로 $\tilde X$ 가 연결이면 $\pi_1(\tilde X)\to\pi_1(X)$ 가 단사이고 그 상의 지수가 올의 원소 수다.
 
 ## 사상의 올화 치환
 
@@ -64,11 +60,11 @@ $$
 E_f=\lbrace (x,\gamma)\in X\times Y^{\lbrack 0,1\rbrack}:\gamma(0)=f(x)\rbrace
 $$
 
-$x$ 를 $(x,\text{상수경로})$ 로 보내는 사상 $i$ 는 [호모토피 동치](homotopy-equivalence.md)이고 $f=q\circ i$ 이다. 그러므로 모든 사상은 호모토피 동치를 무시하면 올화로 바꿔 쓸 수 있다. $q$ 의 올을 $f$ 의 **호모토피 올(homotopy fiber)** 이라 한다.
+$x$ 를 $x$ 와 $f(x)$ 에 머무는 상수경로의 쌍으로 보내는 사상 $i$ 는 [호모토피 동치](homotopy-equivalence.md)이고 $f=q\circ i$ 이다. 그러므로 모든 사상은 호모토피 동치를 무시하면 올화로 바꿔 쓸 수 있다. $q$ 의 올을 $f$ 의 **호모토피 올(homotopy fiber)** 이라 한다.
 
 ## 경로 올화
 
-$B$ 의 밑점에서 시작하는 경로 전체의 공간 $PB$ 에서 $\gamma\mapsto\gamma(1)$ 은 올화이고 올은 고리공간(loop space) $\Omega B$ 다. $PB$ 는 경로를 시작점 쪽으로 줄여 수축가능하므로 긴 완전열에서 $\pi_n(PB)=0$ 이고 다음을 얻는다.
+$B$ 의 밑점에서 시작하는 경로 전체의 공간 $PB$ 에서 $\gamma\mapsto\gamma(1)$ 은 올화이고 올은 고리공간(loop space) $\Omega B$ 다. $PB$ 는 경로를 시작점 쪽으로 줄여 수축가능하므로 긴 완전열에서 $\pi_n(PB)=0$ 이고 다음 동형을 얻는다.
 
 $$
 \pi_n(\Omega B)\cong\pi_{n+1}(B)

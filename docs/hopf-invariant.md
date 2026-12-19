@@ -2,29 +2,25 @@
 
 # 개요
 
-**Hopf 불변량(Hopf invariant)** 은 차원이 다른 구면 사이의 사상 $f:S^{2n-1}\to S^n$ 에 붙이는 정수 불변량이다. 원에서 원으로 가는 사상은 몇 번 감는지로 세지만, Hopf 사상 $S^3\to S^2$ 에 같은 셈을 하려면 $H\_3(S^2)$ 를 보아야 하고 이 군이 $0$ 이라 어느 사상에서도 정수가 나오지 않는다. Hopf 불변량은 사상을 따라 공을 붙여 만든 공간의 [코호몰로지](cohomology.md)에서, 차수 $n$ 생성원의 제곱이 차수 $2n$ 생성원의 몇 배인지로 정수를 읽는다.
+**Hopf 불변량(Hopf invariant)** 은 차원이 다른 구면 사이의 사상 $f:S^{2n-1}\to S^n$ 에 매기는 정수 불변량이다. 원에서 원으로 가는 사상은 몇 번 감는지로 세지만, Hopf 사상 $S^3\to S^2$ 에 같은 셈을 하려면 $H_3(S^2)$ 를 보아야 하고 이 군이 $0$ 이라 어느 사상에서도 정수가 나오지 않는다. Hopf 불변량은 사상을 따라 공을 붙여 만든 공간의 [코호몰로지](cohomology.md)에서, 차수 $n$ 생성원의 제곱이 차수 $2n$ 생성원의 몇 배인지로 정수를 읽는다.
 
 # 직관
 
-원에서 원으로 가는 사상은 몇 번 감는지로 센다. $f:S^1\to S^1$ 이 유도하는 $f\_\ast:H\_1(S^1)\to H\_1(S^1)$ 이 정수배이고 그 정수가 차수다. Hopf 사상 $S^3\to S^2$ 에 같은 것을 하려면 $H\_3(S^3)\to H\_3(S^2)$ 를 보아야 하는데 $H\_3(S^2)=0$ 이라 어느 사상에서도 정수가 나오지 않는다.
+원에서 원으로 가는 사상은 몇 번 감는지로 센다. $f:S^1\to S^1$ 이 유도하는 $f_\ast:H_1(S^1)\to H_1(S^1)$ 이 정수배이고 그 정수가 차수다. Hopf 사상 $S^3\to S^2$ 에 같은 것을 하려면 $H_3(S^3)\to H_3(S^2)$ 를 보아야 하는데 $H_3(S^2)=0$ 이라 어느 사상에서도 정수가 나오지 않는다.
 
-사상에서 수가 나오지 않으니 사상으로 붙인 공간을 본다. $S^2$ 에 4 차원 공을 $f$ 를 따라 붙여 $C_f$ 를 만들면 코호몰로지는 어느 $f$ 에서나 차수 $0,2,4$ 에 $\mathbb Z$ 하나씩이고, 달라지는 것은 곱이다. 차수 $2$ 의 생성원 $\alpha$ 를 제곱하면 차수 $4$ 에 놓이므로, 차수 $4$ 의 생성원을 $\beta$ 라 할 때 $\alpha\cup\alpha=m\beta$ 인 정수 $m$ 이 하나 정해지고 이것이 Hopf 불변량이다. 상수사상에서는 붙인 공이 한 점에서만 닿아 $C_f$ 가 $S^2$ 와 $S^4$ 를 한 점에서 붙인 것이라 $m=0$ 이고, Hopf 사상에서는 $C_f$ 가 복소 사영평면 $\mathbb{CP}^2$ 라 $m=1$ 이므로 두 사상은 호모토픽하지 않다.
+사상에서 수가 나오지 않으니 사상으로 붙인 공간을 본다. $S^2$ 에 4 차원 공을 $f$ 를 따라 붙여 $C_f$ 를 만들면 코호몰로지는 어느 $f$ 에서나 차수 $0,2,4$ 에 $\mathbb Z$ 하나씩이고, 달라지는 것은 곱이다. 차수 $2$ 의 생성원 $\alpha$ 를 제곱하면 차수 $4$ 에 놓이므로, 차수 $4$ 의 생성원을 $\beta$ 라 할 때 $\alpha\cup\alpha=m\beta$ 인 정수 $m$ 이 하나 정해지고 이것이 Hopf 불변량이다. 상수사상에서는 붙인 공의 테두리 전체가 한 점으로 가서 $C_f$ 가 $S^2$ 와 $S^4$ 를 한 점에서 붙인 것이라 $m=0$ 이고, Hopf 사상에서는 $C_f$ 가 복소 사영평면 $\mathbb{CP}^2$ 라 $m=1$ 이므로 두 사상은 호모토픽하지 않다.
 
 # 정의
 
 ## 사상뿔
 
-$f:S^{2n-1}\to S^n$ 의 **사상뿔(mapping cone)** $C_f=S^n\cup_f e^{2n}$ 은 $S^n$ 에 $2n$ 차원 공을 $f$ 를 따라 붙인 공간이다. 그 정수계수 코호몰로지는 다음 차수에서 $\mathbb Z$ 이고 나머지 차수에서는 $0$ 이다.
-
-$$
-H^k(C_f;\mathbb Z)=\mathbb Z\qquad (k=0,\thinspace n,\thinspace 2n)
-$$
+$f:S^{2n-1}\to S^n$ 의 **사상뿔(mapping cone)** $C_f=S^n\cup_f e^{2n}$ 은 $S^n$ 에 $2n$ 차원 공을 $f$ 를 따라 붙인 공간이다. 그 정수계수 코호몰로지 $H^k(C_f;\mathbb Z)$ 는 $k=0,n,2n$ 에서 $\mathbb Z$ 이고 나머지 차수에서는 $0$ 이다.
 
 직관 절에서 상수사상의 사상뿔은 $S^2\vee S^4$ 이고 Hopf 사상의 사상뿔은 $\mathbb{CP}^2$ 다.
 
 ## Hopf 불변량
 
-$n$ 이 짝수이고 $\alpha,\beta$ 가 $H^n(C_f)$ 와 $H^{2n}(C_f)$ 의 생성원이면, $\alpha\cup\alpha\in H^{2n}(C_f)$ 이므로 다음을 만족하는 정수 $H(f)$ 가 하나 정해진다.
+$n$ 이 짝수이고 $\alpha,\beta$ 가 $H^n(C_f)$ 와 $H^{2n}(C_f)$ 의 생성원이면, $\alpha\cup\alpha\in H^{2n}(C_f)$ 이므로 다음 식을 만족하는 정수 $H(f)$ 가 하나 정해진다.
 
 $$
 \alpha\cup\alpha=H(f)\thinspace\beta
@@ -40,7 +36,7 @@ $n$ 이 홀수이면 컵곱의 등급 교환법칙에서 $\alpha\cup\alpha=(-1)^
 
 ## 준동형
 
-$H:\pi\_{2n-1}(S^n)\to\mathbb Z$ 는 준동형이다. $f$ 를 호모토피로 움직이면 사상뿔이 [호모토피 동치](homotopy-equivalence.md)로 바뀌므로 $H(f)$ 는 호모토피류에만 의존한다. 두 사상의 합의 사상뿔은 두 사상뿔을 $S^n$ 위에서 붙인 것과 호모토피 동치이고, 그 위에서 컵곱이 조각마다 계산된다.
+$H:\pi_{2n-1}(S^n)\to\mathbb Z$ 는 준동형이다. $f$ 를 호모토피로 움직이면 사상뿔이 [호모토피 동치](homotopy-equivalence.md)로 바뀌므로 $H(f)$ 는 호모토피류에만 의존한다. 두 사상의 합 $f+g$ 의 사상뿔에서, 두 사상뿔 $C_f$ 와 $C_g$ 를 $S^n$ 위에서 붙인 공간으로 가는 사상이 있다. 붙인 공간에서는 컵곱이 두 $2n$ 세포마다 따로 계산되므로, 이 사상으로 견주면 $H(f+g)=H(f)+H(g)$ 가 나온다.
 
 ## Hopf 사상 셋
 
@@ -48,13 +44,13 @@ $\eta:S^3\to S^2$ , $\nu:S^7\to S^4$ , $\sigma:S^{15}\to S^8$ 의 Hopf 불변량
 
 ## Whitehead 곱의 불변량
 
-$\iota_n$ 을 항등사상의 호모토피류라 하면 짝수 $n$ 에서 $H(\lbrack\iota_n,\iota_n\rbrack)=\pm 2$ 다. 여기서 $\lbrack\cdot,\cdot\rbrack$ 는 Whitehead 곱(Whitehead product)이다. 그러므로 $H$ 의 상은 $2\mathbb Z$ 를 포함하고, 짝수 $n$ 에서 $\pi\_{2n-1}(S^n)$ 은 무한군이다. Serre 정리로 이 군은 $\mathbb Z$ 와 유한군의 직합이다.
+$\iota_n$ 을 항등사상의 호모토피류라 하면 짝수 $n$ 에서 $H(\lbrack\iota_n,\iota_n\rbrack)=\pm 2$ 다. 여기서 $\lbrack\cdot,\cdot\rbrack$ 는 Whitehead 곱(Whitehead product)이다. 그러므로 $H$ 의 상은 $2\mathbb Z$ 를 포함하고, 짝수 $n$ 에서 $\pi_{2n-1}(S^n)$ 은 무한군이다. Serre 정리로 이 군은 $\mathbb Z$ 와 유한군의 직합이다.
 
 ## Adams 정리
 
-Adams 정리(Adams' theorem)는 $H(f)=1$ 인 $f:S^{2n-1}\to S^n$ 이 $n=1,2,4,8$ 일 때만 있다는 것이다. $n=1$ 에서는 $\mathbb Z/2$ 계수 판본을 쓴다.[^1]
+Adams 정리(Adams' theorem)는 $H(f)=1$ 인 $f:S^{2n-1}\to S^n$ 이 $n=1,2,4,8$ 일 때만 있다는 것이다. $n=1$ 에서는 $\mathbb Z/2$ 계수 판본을 쓴다[^1].
 
-증명의 요지는 다음이다. $H(f)$ 가 홀수이면 $\mathbb Z/2$ 계수에서 [Steenrod 제곱](steenrod-operations.md) $\mathrm{Sq}^n$ 이 $\alpha$ 를 $\beta$ 로 보낸다. $n$ 이 $2$ 의 거듭제곱이 아니면 Adem 관계(Adem relations)가 $\mathrm{Sq}^n$ 을 더 낮은 제곱들의 합성의 합으로 쓰는데, 사상뿔에는 중간 차수의 코호몰로지가 없어 각 합성이 $0$ 이다.
+증명은 $\mathbb Z/2$ 계수로 내려가는 데서 시작한다. $H(f)$ 가 홀수이면 $\mathbb Z/2$ 계수에서 [Steenrod 제곱](steenrod-operations.md) $\mathrm{Sq}^n$ 이 $\alpha$ 를 $\beta$ 로 보낸다. $n$ 이 $2$ 의 거듭제곱이 아니면 Adem 관계(Adem relations)가 $\mathrm{Sq}^n$ 을 더 낮은 제곱들의 합성의 합으로 쓰는데, 사상뿔에는 중간 차수의 코호몰로지가 없어 각 합성이 $0$ 이다.
 
 $n=2^k$ 인 경우는 2차 코호몰로지 연산(secondary cohomology operation) $\Phi_{i,j}$ 를 만들어 $k\le 3$ 으로 줄인다. [위상 K 이론](topological-k-theory.md)의 [Adams 연산](adams-operations.md)을 쓰면 같은 결론이 $\psi^2\psi^3=\psi^3\psi^2$ 의 계수 비교로 나온다.
 

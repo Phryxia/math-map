@@ -14,10 +14,10 @@ $S^3$ 에서 $S^2$ 로 가는 사상은 차원이 줄어드는 사상이라 차�
 
 ## 호모토피군
 
-$(X,x_0)$ 을 밑점 있는 위상공간으로 둔다. $n\ge1$ 에 대해 **$n$ 차 호모토피군($n$-th homotopy group)** $\pi_n(X,x_0)$ 은 밑점을 보존하는 연속사상 $f\colon(S^n,s_0)\to(X,x_0)$ 들의 밑점 보존 호모토피류의 집합이다. 연산은 $S^n$ 의 적도를 한 점으로 눌러 만든 쐐기합 $S^n\vee S^n$ 을 거쳐 정의한다.
+$(X,x_0)$ 을 밑점 있는 위상공간으로 둔다. $n\ge1$ 에 대해 **$n$ 차 호모토피군($n$-th homotopy group)** $\pi_n(X,x_0)$ 은 밑점을 보존하는 연속사상 $f\colon(S^n,s_0)\to(X,x_0)$ 들의 밑점 보존 호모토피류의 집합이다. 연산은 $S^n$ 의 적도를 한 점으로 눌러 만든 쐐기합 $S^n\vee S^n$ 을 거쳐 정의한다. 그 압착 사상을 $c$ 라 하면 두 원소의 합은 다음 합성으로 정한다.
 
 $$
-S^n\xrightarrow{\thinspace\text{압착}\thinspace}S^n\vee S^n\xrightarrow{\thinspace f\vee g\thinspace}X
+S^n\xrightarrow{\thinspace c\thinspace}S^n\vee S^n\xrightarrow{\thinspace f\vee g\thinspace}X
 $$
 
 이 합성의 호모토피류가 $\lbrack f\rbrack+\lbrack g\rbrack$ 다. $n=1$ 이면 기본군의 연접과 같다. 직관 절의 항등사상 $S^2\to S^2$ 는 $\pi_2(S^2)$ 의 원소이고, 비 $z_1/z_2$ 로 정의한 Hopf 사상(Hopf map) $S^3\to S^2$ 는 $\pi_3(S^2)$ 의 원소다.
@@ -30,7 +30,7 @@ $$
 
 ## 가환성
 
-$n\ge2$ 이면 $\pi_n(X,x_0)$ 은 가환군이다. 증명의 요지는 다음이다. $n\ge2$ 에서는 압착을 서로 다른 두 좌표 방향으로 할 수 있고 두 연산이 서로 교환한다.
+$n\ge2$ 이면 $\pi_n(X,x_0)$ 은 가환군이다. 증명은 압착 방향을 둘 고르는 데서 시작한다. $n\ge2$ 에서는 압착을 서로 다른 두 좌표 방향으로 할 수 있고 두 연산이 서로 교환한다.
 
 같은 집합 위의 두 이항연산이 항등원을 공유하고 서로 교환하면 두 연산은 일치하고 가환이다. 이것을 Eckmann–Hilton 논법(Eckmann–Hilton argument)이라 한다.
 
@@ -44,7 +44,7 @@ $$
 \cdots\to\pi_n(F)\to\pi_n(E)\to\pi_n(B)\to\pi_{n-1}(F)\to\cdots
 $$
 
-Hopf 올다발 $S^1\to S^3\to S^2$ 에 적용하면 $n\ge2$ 에서 $\pi_n(S^1)=0$ 이므로 $n\ge3$ 에서 $\pi_n(S^3)\cong\pi_n(S^2)$ 이다. 특히 다음을 얻는다.
+Hopf 올다발 $S^1\to S^3\to S^2$ 에 적용하면 $n\ge2$ 에서 $\pi_n(S^1)=0$ 이므로 $n\ge3$ 에서 $\pi_n(S^3)\cong\pi_n(S^2)$ 이다. 특히 다음 동형을 얻는다.
 
 $$
 \pi_3(S^2)\cong\pi_3(S^3)\cong\mathbb Z
@@ -54,7 +54,7 @@ $$
 
 $\pi_n(S^n)\cong\mathbb Z$ 이고 사상의 차수가 동형을 준다. $k\lt n$ 이면 $\pi_k(S^n)=0$ 이다.
 
-$k\gt n$ 에서는 $\pi_4(S^2)=\mathbb Z/2$ , $\pi_4(S^3)=\mathbb Z/2$ , $\pi_6(S^3)=\mathbb Z/12$ 처럼 유한군이 나온다. Serre 는 $k\gt n$ 에서 $\pi_k(S^n)$ 이 유한군임을 보였다. 예외는 $n$ 이 짝수이고 $k=2n-1$ 인 경우이고, 이때 $\pi_k(S^n)$ 은 $\mathbb Z$ 와 유한군의 직합이다.[^1]
+$k\gt n$ 에서는 $\pi_4(S^2)=\mathbb Z/2$ , $\pi_4(S^3)=\mathbb Z/2$ , $\pi_6(S^3)=\mathbb Z/12$ 처럼 유한군이 나온다. Serre 는 $k\gt n$ 에서 $\pi_k(S^n)$ 이 유한군임을 보였다. 예외는 $n$ 이 짝수이고 $k=2n-1$ 인 경우이고, 이때 $\pi_k(S^n)$ 은 $\mathbb Z$ 와 유한군의 직합이다[^1].
 
 $\pi_{n+k}(S^n)$ 은 $n\gt k+1$ 에서 $n$ 에 무관하고([Freudenthal 매달기 정리](freudenthal-suspension.md)), 그 값을 $k$ 차 안정 호모토피군(stable homotopy group)이라 한다.
 
@@ -62,7 +62,7 @@ $\pi_{n+k}(S^n)$ 은 $n\gt k+1$ 에서 $n$ 에 무관하고([Freudenthal 매달�
 
 Whitehead 정리(Whitehead theorem)는 연결 [CW 복합체](cw-complexes.md)(CW complex, closure-finite weak topology) 사이의 연속사상 $f\colon X\to Y$ 가 모든 $n$ 에서 $\pi_n$ 의 동형을 유도하면 $f$ 가 [호모토피 동치](homotopy-equivalence.md)라는 것이다. 동형은 하나의 사상으로 유도되어야 한다. $\mathbb{RP}^2\times S^3$ 과 $S^2\times\mathbb{RP}^3$ 은 기본군이 $\mathbb Z/2$ 이고 보편덮개가 둘 다 $S^2\times S^3$ 이라 모든 호모토피군이 같지만, $H_2$ 가 각각 $0$ 과 $\mathbb Z$ 라 호모토피 동치가 아니다.
 
-## 호몰로지와의 관계
+## 호몰로지와 견주기
 
 [Hurewicz 정리](hurewicz-theorem.md)로 $X$ 가 $(n-1)$ 연결이고 $n\ge2$ 이면 $\pi_n(X)\to H_n(X)$ 가 동형이다. 그 위의 차수에서는 두 군이 다르다. 호몰로지는 절단 정리(excision theorem)를 만족하고 호모토피군은 만족하지 않으므로, 호모토피군은 공간을 조각으로 나눠 계산할 수 없다. $S^2$ 에서 $H_3=0$ 이지만 $\pi_3=\mathbb Z$ 다.
 
