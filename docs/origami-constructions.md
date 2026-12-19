@@ -10,14 +10,17 @@
 
 [작도 가능한 수](constructible-numbers.md)에서 자와 컴퍼스의 교점은 일차방정식과 이차방정식의 해였다. 그래서 그려지는 수는 사칙연산과 제곱근으로 적히고, $\sqrt[3]{2}$ 는 그려지지 않았다.
 
-종이를 접어 점 $P$ 를 직선 $\ell$ 위에 올리는 접는 선은 여러 개다. 접은 뒤 $P$ 가 떨어지는 자리를 $\ell$ 을 따라 움직이면 접는 선도 따라 움직인다. 접는 선 위의 점은 $P$ 와 $\ell$ 위의 떨어진 자리에서 같은 거리에 있다. 포물선은 $P$ 와 $\ell$ 에서 같은 거리에 있는 점들이므로, 이 접는 선들은 모두 초점(focus)이 $P$ 이고 준선(directrix)이 $\ell$ 인 포물선에 접한다.
+종이를 접어 점 $P$ 를 직선 $\ell$ 위에 올리는 접는 선은 여러 개다. 접은 뒤 $P$ 가 떨어지는 위치를 $\ell$ 을 따라 움직이면 접는 선도 따라 움직인다. 접는 선 위의 점은 $P$ 와 $\ell$ 위의 그 위치에서 같은 거리에 있다. 포물선은 $P$ 와 $\ell$ 에서 같은 거리에 있는 점들이므로, 이 접는 선들은 모두 초점(focus)이 $P$ 이고 준선(directrix)이 $\ell$ 인 포물선에 접한다.
 
 점 둘을 직선 둘 위에 동시에 올리는 접는 선은 두 포물선에 함께 접하는 직선이다. 점 $P_1=(-2,0)$ 을 직선 $x=2$ 위에, 점 $P_2=(0,1)$ 을 직선 $y=-1$ 위에 올린다고 하자. 두 포물선은 $y^2=-8x$ 와 $x^2=4y$ 이다.
 
-기울기가 $m$ 인 직선 $y=mx+c$ 가 $y^2=-8x$ 에 접하는 것은 $c=-2/m$ 일 때이고, $x^2=4y$ 에 접하는 것은 $c=-m^2$ 일 때다. 두 조건이 함께 성립하면 다음이 나온다.
+기울기가 $m$ 인 직선 $y=mx+c$ 가 $y^2=-8x$ 에 접하는 것은 $c=-2/m$ 일 때이고, $x^2=4y$ 에 접하는 것은 $c=-m^2$ 일 때다. 두 조건이 함께 성립하면 다음 등식이 나온다.
 
 $$
--\frac{2}{m}=-m^2,\qquad m^3=2
+\begin{gathered}
+-\frac{2}{m}=-m^2\cr
+m^3=2
+\end{gathered}
 $$
 
 접는 선의 기울기가 $\sqrt[3]{2}$ 이므로, 이 접는 선과 좌표축이 만드는 직각삼각형의 두 변의 비로 길이 $\sqrt[3]{2}$ 가 그려진다.
@@ -50,9 +53,9 @@ $$
 
 ## Alperin 의 판정
 
-*정리.* 복소수 $z$ 가 종이접기로 작도 가능한 것과, $z$ 를 포함하는 체의 사슬 $\mathbb Q=K_0\subset K_1\subset\cdots\subset K_n$ 에서 모든 $j$ 에 대해 $\lbrack K_j:K_{j-1}\rbrack$ 이 $2$ 또는 $3$ 인 것이 존재하는 것은 동치다[^2].
+Alperin 의 정리에 따르면, 복소수 $z$ 가 종이접기로 작도 가능할 필요충분조건은 $z$ 를 포함하는 체의 사슬 $\mathbb Q=K_0\subset K_1\subset\cdots\subset K_n$ 가운데 모든 $j$ 에서 $\lbrack K_j:K_{j-1}\rbrack$ 이 $2$ 또는 $3$ 인 것이 있다는 것이다[^2].
 
-*증명의 요지.* 앞 절에 따라 접기 한 번은 이전 좌표들이 생성하는 체 위에서 차수 $1$, $2$, $3$ 인 방정식을 푼다. 거꾸로 제곱근은 자와 컴퍼스의 작도를 접기로 옮겨 얻는다. 양수 $r$ 의 세제곱근은 직관 절의 점 $P_1$ 을 $(-r,0)$ 으로, 직선 $x=2$ 를 $x=r$ 로 바꾸면 접는 선의 기울기로 나오고, 복소수의 세제곱근은 이것과 다음 절의 각의 삼등분으로 얻는다. 차수 $3$ 확대의 원소는 삼차방정식의 근이고, Cardano 공식(Cardano's formula)으로 제곱근과 세제곱근을 써서 적힌다. ∎
+증명은 다음 두 방향으로 한다. 앞 절에 따라 접기 한 번은 이전 좌표들이 생성하는 체 위에서 차수 $1$, $2$, $3$ 인 방정식을 푼다. 거꾸로 제곱근은 자와 컴퍼스의 작도를 접기로 옮겨 얻는다. 양수 $r$ 의 세제곱근은 직관 절의 점 $P_1$ 을 $(-r,0)$ 으로, 직선 $x=2$ 를 $x=r$ 로 바꾸면 접는 선의 기울기로 나오고, 복소수의 세제곱근은 이것과 다음 절의 각의 삼등분으로 얻는다. 차수 $3$ 확대의 원소는 삼차방정식의 근이고, Cardano 공식(Cardano's formula)으로 제곱근과 세제곱근을 써서 적힌다.
 
 따라서 $z$ 가 종이접기로 작도 가능하면 $\lbrack\mathbb Q(z):\mathbb Q\rbrack$ 은 $2^a3^b$ 꼴이다. $\sqrt[5]{2}$ 는 차수가 $5$ 이므로 종이접기로도 그려지지 않는다.
 
@@ -64,7 +67,7 @@ $$
 
 $2^u3^v+1$ 꼴의 소수를 **Pierpont 소수(Pierpont prime)** 라 한다. $5, 7, 13, 17, 19, 37$ 이 그 예다.
 
-*정리.* 정 $n$ 각형이 종이접기로 작도 가능한 것과 $n=2^a3^bp_1\cdots p_k$ 이고 $p_1,\dots,p_k$ 가 $3$ 보다 큰 서로 다른 Pierpont 소수인 것은 동치다[^3].
+Gleason 의 정리에 따르면, 정 $n$ 각형이 종이접기로 작도 가능할 필요충분조건은 $n=2^a3^bp_1\cdots p_k$ 이고 $p_1,\dots,p_k$ 가 $3$ 보다 큰 서로 다른 Pierpont 소수라는 것이다[^3].
 
 $7=2\cdot 3+1$ 이므로 정 $7$ 각형은 종이접기로 그려진다. 정 $11$ 각형은 $11-1=10$ 이 $2^u3^v$ 꼴이 아니므로 그려지지 않는다.
 
@@ -73,9 +76,11 @@ $7=2\cdot 3+1$ 이므로 정 $7$ 각형은 종이접기로 그려진다. 정 $11
 - 세 고전 작도 문제 가운데 정육면체 배적과 각의 삼등분이 종이접기로 풀린다. 원적 문제는 $\sqrt\pi$ 가 [초월수](transcendental-numbers.md)이므로 종이접기로도 풀리지 않는다.
 - [원뿔곡선](conic-sections.md)을 그리는 도구로 하는 작도도 Alperin 의 판정과 같은 체를 준다[^2]. 공리 6 의 접는 선이 두 포물선의 공통 접선이므로, 포물선을 그릴 수 있으면 같은 점을 찍는다.
 
-[^1]: R. C. Alperin, R. J. Lang, "One-, two-, and multi-fold origami axioms", in *Origami⁴*, A K Peters, 2009, 371–393 — 일곱 공리의 완전성.
-[^2]: R. C. Alperin, "A mathematical theory of origami constructions and numbers", *New York Journal of Mathematics* 6 (2000) 119–133 — 종이접기 작도 가능한 수의 체와 원뿔곡선 작도.
-[^3]: A. M. Gleason, "Angle trisection, the heptagon, and the triskaidecagon", *American Mathematical Monthly* 95 (1988) 185–194 — 각의 삼등분을 허용할 때 작도되는 정다각형의 판정.
+[^1]: R. C. Alperin, R. J. Lang, "One-, two-, and multi-fold origami axioms", in *Origami⁴*, A K Peters, 2009, 371–393. 일곱 공리의 완전성.
+
+[^2]: R. C. Alperin, "A mathematical theory of origami constructions and numbers", *New York Journal of Mathematics* 6 (2000) 119–133. 종이접기 작도 가능한 수의 체와 원뿔곡선 작도.
+
+[^3]: A. M. Gleason, "Angle trisection, the heptagon, and the triskaidecagon", *American Mathematical Monthly* 95 (1988) 185–194. 각의 삼등분을 허용할 때 작도되는 정다각형의 판정.
 
 # 연관 문서
 

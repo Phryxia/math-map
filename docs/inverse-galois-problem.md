@@ -4,7 +4,7 @@
 
 **역 Galois 문제(inverse Galois problem)** 는 주어진 유한군이 유리수체 $\mathbb Q$ 의 어떤 Galois 확대의 Galois 군으로 나타나는지를 묻는 문제다. 다항식 하나를 주면 그 근들을 맞바꾸는 대칭의 군이 정해진다. 거꾸로 위수 $3$ 인 순환군을 먼저 정해 두고, 근들의 대칭이 정확히 이 군인 유리수 계수 다항식을 찾을 수 있는가가 이런 물음이다.
 
-군마다 그 군을 대칭으로 갖는 체를 직접 만들어 답한다. 아벨군은 원분체의 부분체로, 대칭군은 근의 개수만큼 변수를 둔 다항식에 유리수를 대입해 얻는다.
+지금까지 알려진 답은 군마다 그 군을 대칭으로 갖는 체를 직접 만들어 얻었다. 아벨군은 원분체의 부분체로, 대칭군은 근의 개수만큼 변수를 둔 다항식에 유리수를 대입해 얻는다.
 
 # 직관
 
@@ -12,7 +12,7 @@
 
 $\zeta=e^{2\pi i/7}$ 로 두면 [원분체](cyclotomic-fields.md) $\mathbb Q(\zeta)$ 의 Galois 군은 $(\mathbb Z/7\mathbb Z)^\times$ 이고, 이 군은 위수 $6$ 인 순환군이다. 그 안의 위수 $2$ 부분군 $\lbrace\pm 1\rbrace$ 는 $\zeta$ 를 $\zeta^{-1}$ 로 보내는 켤레를 가리키고, 이 부분군이 고정하는 체는 $\mathbb Q(\zeta+\zeta^{-1})$ 이다.
 
-[Galois 이론](galois-theory.md)의 대응으로 $\mathbb Q(\zeta+\zeta^{-1})$ 의 Galois 군은 몫군 $(\mathbb Z/7\mathbb Z)^\times/\lbrace\pm1\rbrace$ 이고, 이것이 위수 $3$ 인 순환군이다. $\zeta+\zeta^{-1}=2\cos(2\pi/7)$ 의 최소다항식은 다음과 같다.
+[Galois 이론](galois-theory.md)의 대응으로 $\mathbb Q(\zeta+\zeta^{-1})$ 의 Galois 군은 몫군 $(\mathbb Z/7\mathbb Z)^\times/\lbrace\pm1\rbrace$ 이고, 이것이 위수 $3$ 인 순환군이다. $\zeta+\zeta^{-1}=2\cos(2\pi/7)$ 의 최소다항식은 다음 다항식이다.
 
 $$
 x^3+x^2-2x-1
@@ -30,9 +30,9 @@ $$
 
 ## 아벨군
 
-*정리.* 모든 유한 아벨군은 $\mathbb Q$ 위에서 실현된다.
+모든 유한 아벨군은 $\mathbb Q$ 위에서 실현된다.
 
-*증명의 요지.* $G\cong\mathbb Z/n_1\times\cdots\times\mathbb Z/n_k$ 로 쓴다. Dirichlet 의 산술수열의 소수 정리([Dirichlet L 함수](dirichlet-l-functions.md))로 $p_i\equiv 1\pmod{n_i}$ 인 서로 다른 소수 $p_1,\dots,p_k$ 를 잡는다. $(\mathbb Z/p_i\mathbb Z)^\times$ 는 위수 $p_i-1$ 인 순환군이므로 $\mathbb Z/n_i$ 로 가는 전사 준동형이 있다. $m=p_1\cdots p_k$ 이면 $\mathrm{Gal}(\mathbb Q(\zeta_m)/\mathbb Q)\cong\prod(\mathbb Z/p_i\mathbb Z)^\times$ 가 $G$ 위로 가고, 그 핵의 고정체가 $G$ 를 실현한다. ∎
+증명은 $G\cong\mathbb Z/n_1\times\cdots\times\mathbb Z/n_k$ 로 쓰는 데서 시작한다. 산술수열의 소수에 관한 Dirichlet 정리([Dirichlet L 함수](dirichlet-l-functions.md))로 $p_i\equiv 1\pmod{n_i}$ 인 서로 다른 소수 $p_1,\dots,p_k$ 를 잡는다. $(\mathbb Z/p_i\mathbb Z)^\times$ 는 위수 $p_i-1$ 인 순환군이므로 $\mathbb Z/n_i$ 로 가는 전사 준동형이 있다. $m=p_1\cdots p_k$ 이면 $\mathbb Q(\zeta_m)/\mathbb Q$ 의 Galois 군은 각 $(\mathbb Z/p_i\mathbb Z)^\times$ 의 곱과 동형이다. 이 군에서 $G$ 위로 가는 전사 준동형이 생기고, 그 핵의 고정체가 $G$ 를 실현한다.
 
 직관 절은 $n_1=3$, $p_1=7$ 인 경우다.
 
@@ -69,10 +69,13 @@ Shafarevich 는 모든 [가해군](solvable-groups.md)이 $\mathbb Q$ 위에서 
 - [Artin 의 고정체 정리](artin-fixed-field-theorem.md)의 활용 절이 이 문제를 바닥체가 $\mathbb Q$ 인 판으로 가리킨다. 그 정리가 주는 바닥체 $K^G$ 를 $\mathbb Q$ 로 내리는 것이 Noether 문제의 길이다.
 - [군 확대](group-extensions.md)의 매장 문제는 몫군 $Q$ 를 실현하는 확대를 $G$ 를 실현하는 확대 안에 넣는 물음이고, Shafarevich 의 가해군 실현은 매장 문제를 되풀이해 푸는 방식으로 증명된다.
 
-[^1]: J.-P. Serre, *Topics in Galois Theory*, Jones and Bartlett, 1992, Introduction, Chapter 3, Chapter 4 — 문제의 진술과 열려 있다는 서술, Hilbert 기약성 정리와 Sₙ, Aₙ 의 실현.
-[^2]: R. G. Swan, "Invariant rational functions and a problem of Steenrod", *Inventiones Mathematicae* 7 (1969) 148–158 — 위수 47 인 순환군의 Noether 문제의 부정적 답.
-[^3]: J. Neukirch, A. Schmidt, K. Wingberg, *Cohomology of Number Fields*, 2nd ed., Springer, 2008, Chapter IX §6 — 가해군의 실현에 관한 Shafarevich 정리.
-[^4]: G. Malle, B. H. Matzat, *Inverse Galois Theory*, 2nd ed., Springer, 2018, Chapter II — 강체 방법과 산재 단순군의 실현.
+[^1]: J.-P. Serre, *Topics in Galois Theory*, Jones and Bartlett, 1992, Introduction, Chapter 3, Chapter 4. 문제의 진술과 열려 있다는 서술, Hilbert 기약성 정리와 Sₙ, Aₙ 의 실현.
+
+[^2]: R. G. Swan, "Invariant rational functions and a problem of Steenrod", *Inventiones Mathematicae* 7 (1969) 148–158. 위수 47 인 순환군에서 Noether 문제의 답이 부정이라는 결과.
+
+[^3]: J. Neukirch, A. Schmidt, K. Wingberg, *Cohomology of Number Fields*, 2nd ed., Springer, 2008, Chapter IX §6. 가해군의 실현에 관한 Shafarevich 정리.
+
+[^4]: G. Malle, B. H. Matzat, *Inverse Galois Theory*, 2nd ed., Springer, 2018, Chapter II. 강체 방법과 산재 단순군의 실현.
 
 # 연관 문서
 

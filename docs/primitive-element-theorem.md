@@ -6,21 +6,24 @@
 
 # 직관
 
-$\gamma=\sqrt2+\sqrt3$ 이라 한다. $\gamma$ 는 $\mathbb Q(\sqrt2,\sqrt3)$ 에 들어 있으므로 $\mathbb Q(\gamma)$ 는 $\mathbb Q(\sqrt2,\sqrt3)$ 에 포함된다. 거꾸로 $\sqrt2$ 와 $\sqrt3$ 이 $\gamma$ 의 유리수 계수 다항식으로 적히는지 본다. $\gamma$ 를 세제곱하면 다음이 나온다.
+$\gamma=\sqrt2+\sqrt3$ 이라 한다. $\gamma$ 는 $\mathbb Q(\sqrt2,\sqrt3)$ 에 들어 있으므로 $\mathbb Q(\gamma)$ 는 $\mathbb Q(\sqrt2,\sqrt3)$ 에 포함된다. 거꾸로 $\sqrt2$ 와 $\sqrt3$ 이 $\gamma$ 의 유리수 계수 다항식으로 적히는지 본다. $\gamma$ 를 세제곱하면 다음 등식이 나온다.
 
 $$
 \gamma^3=2\sqrt2+6\sqrt3+9\sqrt2+3\sqrt3=11\sqrt2+9\sqrt3
 $$
 
-$\gamma^3$ 에서 $9\gamma$ 를 빼면 $\sqrt3$ 이 사라지고, $11\gamma$ 에서 $\gamma^3$ 을 빼면 $\sqrt2$ 가 사라진다.
+$\gamma^3$ 에서 $9\gamma$ 를 빼면 $\sqrt3$ 이 사라지고, $11\gamma$ 에서 $\gamma^3$ 을 빼면 $\sqrt2$ 가 사라진다. 그래서 두 수가 다음 식으로 적힌다.
 
 $$
-\sqrt2=\frac{\gamma^3-9\gamma}{2},\qquad \sqrt3=\frac{11\gamma-\gamma^3}{2}
+\begin{gathered}
+\sqrt2=\frac{\gamma^3-9\gamma}{2}\cr
+\sqrt3=\frac{11\gamma-\gamma^3}{2}
+\end{gathered}
 $$
 
 그래서 $\sqrt2$ 와 $\sqrt3$ 이 $\mathbb Q(\gamma)$ 에 들어 있고 $\mathbb Q(\gamma)=\mathbb Q(\sqrt2,\sqrt3)$ 이다.
 
-이 계산이 된 것은 $\sqrt2$ 와 $\sqrt3$ 의 계수 $11$ 과 $9$ 가 달라서다. $\gamma=\sqrt2+0\cdot\sqrt3$ 으로 고르면 $\gamma^3=2\gamma$ 가 되어 $\sqrt3$ 이 나오지 않는다. $\sqrt2$ 와 $\sqrt3$ 의 부호를 바꾼 네 수 $\pm\sqrt2\pm\sqrt3$ 이 서로 다르면 $\gamma$ 하나로 두 수를 가려낼 수 있고, $c\ne0$ 인 유리수 $c$ 에 대해 $\sqrt2+c\sqrt3$ 이 모두 그렇다.
+이 계산이 된 것은 $\sqrt2$ 와 $\sqrt3$ 의 계수 $11$ 과 $9$ 가 달라서다. $\gamma=\sqrt2+0\cdot\sqrt3$ 으로 고르면 $\gamma^3=2\gamma$ 가 되어 $\sqrt3$ 이 나오지 않는다. $\gamma=\sqrt2+c\sqrt3$ 에서 부호를 바꾼 네 수 $\pm\sqrt2\pm c\sqrt3$ 이 서로 다르면 $\gamma$ 하나로 두 수를 가려낼 수 있다. 유리수 $c$ 가 $0$ 이 아니면 언제나 그렇다.
 
 # 정의
 
@@ -30,7 +33,7 @@ $$
 
 ## 분리 확대
 
-최소다항식이 분해체에서 중근을 갖지 않는 대수적 원소를 분리원소(separable element)라 하고, 모든 원소가 분리원소인 대수적 확대를 [분리 확대](separable-extensions.md)라 한다. $\mathbb Q$ 위의 대수적 확대는 모두 분리 확대다. 표수 $p$ 의 체 $\mathbb F\_p(t)$ 위에서는 $x^p-t$ 가 기약이지만 분해체에서 $(x-t^{1/p})^p$ 로 쪼개져 중근을 가지므로 $t^{1/p}$ 는 분리원소가 아니다.
+최소다항식이 분해체에서 중근을 갖지 않는 대수적 원소를 분리원소(separable element)라 하고, 모든 원소가 분리원소인 대수적 확대를 [분리 확대](separable-extensions.md)라 한다. $\mathbb Q$ 위의 대수적 확대는 모두 분리 확대다. 표수 $p$ 의 체 $\mathbb F_p(t)$ 위에서는 $x^p-t$ 가 기약이지만 분해체에서 $(x-t^{1/p})^p$ 로 쪼개져 중근을 가지므로 $t^{1/p}$ 는 분리원소가 아니다.
 
 ## 정리의 진술
 
@@ -38,7 +41,7 @@ $K/k$ 가 유한 분리 확대이면 $K/k$ 는 단순 확대다[^1]. 표수 $0$ 
 
 # 성질
 
-## 무한체에서의 증명
+## 무한체일 때의 증명
 
 $K=k(\alpha,\beta)$ 이고 $\beta$ 가 분리원소인 경우를 보이면 생성원 수에 대한 귀납으로 정리가 나온다. $\alpha$ 와 $\beta$ 의 최소다항식을 $f$ 와 $g$ 라 하고, 분해체에서 $f$ 의 근을 $\alpha=\alpha_1,\dots,\alpha_r$, $g$ 의 근을 $\beta=\beta_1,\dots,\beta_s$ 라 한다. $\beta$ 가 분리원소이므로 $\beta_j$ 는 서로 다르다.
 
@@ -52,15 +55,15 @@ $j\ne1$ 에 대해 $\alpha_i+c\beta_j=\alpha+c\beta$ 가 되는 $c$ 는 많아�
 
 $k$ 가 유한체이면 $K$ 도 유한체다. [유한체](finite-fields.md)의 곱셈군 $K^\times$ 는 순환군이므로 그 생성원 $\gamma$ 의 거듭제곱이 $0$ 이 아닌 원소를 모두 지나고, $K=k(\gamma)$ 다. 무한체의 증명이 쓴 $c$ 의 선택은 여기서 필요하지 않다.
 
-## 중간체에 의한 판정
+## 중간체 개수로 하는 판정
 
-**Steinitz 의 원시원소 판정(Steinitz's primitive element criterion)** 은 유한 확대 $K/k$ 가 단순 확대인 것과 $K$ 와 $k$ 사이의 중간체가 유한개인 것이 동치라는 정리다[^2]. 단순 확대 $k(\gamma)$ 의 중간체 $L$ 은 $\gamma$ 의 $L$ 위 최소다항식의 계수로 생성되고, 그 최소다항식은 $\gamma$ 의 $k$ 위 최소다항식의 일계수 인수이므로 중간체는 유한개다.
+**Steinitz 의 원시원소 판정(Steinitz's primitive element criterion)** 에 따르면, 유한 확대 $K/k$ 가 단순 확대일 필요충분조건은 $K$ 와 $k$ 사이의 중간체가 유한개라는 것이다[^2]. 단순 확대 $k(\gamma)$ 의 중간체 $L$ 은 $\gamma$ 의 $L$ 위 최소다항식의 계수로 생성되고, 그 최소다항식은 $\gamma$ 의 $k$ 위 최소다항식의 일계수 인수이므로 중간체는 유한개다.
 
 유한 분리 확대는 Galois 폐포(Galois closure) 안에 들어가고, [Galois 이론](galois-theory.md)의 대응으로 중간체가 유한군의 부분군과 짝지어진다. 그래서 중간체가 유한개이고, 원시원소 정리의 다른 증명이 된다. $\mathbb Q(\sqrt2,\sqrt3)$ 의 Galois 군은 $\sqrt2$ 와 $\sqrt3$ 의 부호를 따로 바꾸는 위수 $4$ 의 군이고, 진부분군 셋에 대응하는 중간체는 $\mathbb Q(\sqrt2)$, $\mathbb Q(\sqrt3)$, $\mathbb Q(\sqrt6)$ 이다.
 
 ## 비분리 확대의 반례
 
-$k=\mathbb F\_p(s,t)$ 를 두 변수 유리함수체라 하고 $K=k(s^{1/p},t^{1/p})$ 라 한다. $K/k$ 의 차수는 $p^2$ 이다. 표수 $p$ 에서 $(a+b)^p=a^p+b^p$ 이므로 $K$ 의 모든 원소 $\gamma$ 에 대해 $\gamma^p\in k$ 이고, $\gamma$ 는 $x^p-\gamma^p$ 의 근이라 $\lbrack k(\gamma):k\rbrack\le p$ 다. 그래서 $K/k$ 는 단순 확대가 아니다.
+$k=\mathbb F_p(s,t)$ 를 두 변수 유리함수체라 하고 $K=k(s^{1/p},t^{1/p})$ 라 한다. $K/k$ 의 차수는 $p^2$ 이다. 표수 $p$ 에서 $(a+b)^p=a^p+b^p$ 이므로 $K$ 의 모든 원소 $\gamma$ 에 대해 $\gamma^p\in k$ 이고, $\gamma$ 는 $x^p-\gamma^p$ 의 근이라 $\lbrack k(\gamma):k\rbrack\le p$ 다. 그래서 $K/k$ 는 단순 확대가 아니다.
 
 Steinitz 의 판정과 맞추어 보면 이 확대의 중간체는 무한개다. $a\in k$ 마다 $k(s^{1/p}+a\thinspace t^{1/p})$ 가 차수 $p$ 의 중간체이고, $a$ 가 다르면 이 중간체도 다르다.
 
@@ -72,6 +75,7 @@ Steinitz 의 판정과 맞추어 보면 이 확대의 중간체는 무한개다.
 - 최소다항식의 계산. 여러 원소로 생성된 확대의 차수를 원시원소 하나의 최소다항식 차수로 구한다. $\mathbb Q(\sqrt2,\sqrt3)$ 의 차수 $4$ 는 $\sqrt2+\sqrt3$ 의 최소다항식 $x^4-10x^2+1$ 의 차수다.
 
 [^1]: S. Lang, *Algebra*, 3rd ed., Springer GTM 211, Chapter V §4, Theorem 4.6.
+
 [^2]: E. Steinitz, "Algebraische Theorie der Körper", J. reine angew. Math. 137 (1910), 167–309. 현대적 서술은 Lang, 같은 책, Chapter V §4, Theorem 4.6 의 증명.
 
 # 연관 문서

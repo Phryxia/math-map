@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 137 / 296. 다음 문서는 138번 hilbert-irreducibility-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 147 / 296. 다음 문서는 148번 simson-line.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -145,6 +145,16 @@
 | artin-schreier-theory | 밑줄 이스케이프 여럿, 붙이다, qquad, 정리 표지 셋, 증명의 요지 셋, 인라인 합, Tr 과 N 을 mathop 으로, 이중 조사 |
 | constructible-numbers | 동치 문장 넷, 증명의 요지 다섯, 자리, 이중 조사, 주석 대시와 빈 줄 |
 | etale-fundamental-group | qquad, 밑줄 이스케이프, Gm 의 에탈 기본군 진술 수정, Chabauty–Kim 조건 방향 수정, 완비화 단사 문장, 동치 문장, 인라인 곱 |
+| hilbert-irreducibility-theorem | Hilbert 체 정의를 모든 기약 분리 다항식으로 수정, 얇은 집합을 사상 유한 개의 합으로 수정, 정리 표지, 증명의 요지, 닿, 주석 대시 |
+| algebraic-k-theory | K3(Z)=Z/48 과 ζ 분모 관계 수정(24 의 두 배), Borel 정규화자를 조절자로, Matsumoto 관계에 쌍선형성 추가, 표시식 뒤 조사 넷, text, quad, tfrac, 밑줄 이스케이프 |
+| bloch-group | Borel 정리를 ζ_k*(1-n) 과 ζ_k(2) 로 수정, 부피가 초월수라는 미증명 주장 삭제, Neumann–Yang 원소를 유리수 계수로, Suslin 정리에 표수 0, qquad, 정리 표지, 인라인 합 |
+| origami-constructions | qquad, 정리 표지 둘, 증명의 요지, 동치 문장 둘, 자리, 주석 대시와 빈 줄 |
+| primitive-element-theorem | qquad, 켤레 네 수를 c 포함으로 수정, 밑줄 이스케이프, 동치 문장, 에서의, 다음이 |
+| artin-fixed-field-theorem | text, qquad, 표시식 곱 한계, 인라인 곱, 자기동형 개수 부등식 문장 수정, 증명의 요지, 주석 빈 줄 |
+| inverse-galois-problem | 미해결 문제라는 점에 맞게 개요 수정, 정리 표지, 증명의 요지, 인라인 곱, 다음과 같다, 주석 대시와 빈 줄 |
+| real-closed-fields | 3 에서 1 증명을 노름 등식으로 보강, 진대수 확대 문장 수정, 정리 표지 셋, 동치 문장, 증명의 요지, 붙, 밑줄 이스케이프 |
+| sheaves | 줄기 표시식 극한 첨자, 밑줄 이스케이프, 동치 문장, 자리 셋, 에서의, ∎ 셋 |
+| infinity-categories | 동치 문장 둘, 괄호 뒤 밑줄, Map 첨자, 자리, ∎ 둘 |
 
 ## 남긴 문제
 
