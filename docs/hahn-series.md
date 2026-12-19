@@ -11,12 +11,15 @@
 Puiseux 급수체에 없는 근을 담으려고 지수를 아무 유리수나 허용해 본다. 다음 두 급수를 곱한다.
 
 $$
-f=t+t^{1/2}+t^{1/3}+\cdots,\qquad g=t^{-1}+t^{-1/2}+t^{-1/3}+\cdots
+\begin{gathered}
+f=t+t^{1/2}+t^{1/3}+\cdots\cr
+g=t^{-1}+t^{-1/2}+t^{-1/3}+\cdots
+\end{gathered}
 $$
 
 $t^{1/n}\cdot t^{-1/n}=t^0$ 이 모든 $n$ 에서 나오므로 곱의 상수항은 $1$ 을 무한히 더한 것이라 정해지지 않는다.
 
-막힌 이유는 $f$ 의 지수 $1,\tfrac12,\tfrac13,\dots$ 이 끝없이 내려가는 데 있다. 가장 작은 지수가 없으니 곱의 상수항을 만드는 짝이 무한히 생긴다.
+막힌 이유는 $f$ 의 지수 $1,1/2,1/3,\dots$ 이 끝없이 내려가는 데 있다. 가장 작은 지수가 없으니 곱의 상수항을 만드는 짝이 무한히 생긴다.
 
 그래서 지수가 끝없이 내려가는 것만 막는다. 개요의 근은 지수가 $-1/p,-1/p^2,\dots$ 으로 올라가며 $0$ 에 다가간다. 어느 지수들을 골라도 그 가운데 가장 작은 것이 있다. 이런 급수 둘을 곱하면 지수 $\gamma$ 를 만드는 짝 $\alpha+\beta=\gamma$ 가 유한 개뿐이라 계수가 유한합으로 나온다.
 
@@ -28,15 +31,17 @@ $t^{1/n}\cdot t^{-1/n}=t^0$ 이 모든 $n$ 에서 나오므로 곱의 상수항�
 
 함수 $f:\Gamma\to k$ 의 **지주(support)** 는 $f(\gamma)\ne 0$ 인 $\gamma$ 의 집합이다. 지주가 정렬순서(well-order)인 것, 곧 공집합이 아닌 모든 부분집합이 최솟값을 갖는 것을 **정렬된 지주(well-ordered support)** 라 한다. 정렬순서는 [서수](ordinals.md)를 정의하는 순서와 같다.
 
-직관 절의 $f$ 의 지주 $\lbrace 1,\tfrac12,\tfrac13,\dots\rbrace$ 는 최솟값이 없어 정렬되지 않았다. 개요의 근의 지주 $\lbrace -1/p,-1/p^2,\dots\rbrace$ 는 정렬되어 있다.
+직관 절의 $f$ 의 지주 $\lbrace 1,1/2,1/3,\dots\rbrace$ 는 최솟값이 없어 정렬되지 않았다. 개요의 근의 지주 $\lbrace -1/p,-1/p^2,\dots\rbrace$ 는 정렬되어 있다.
 
 ## Hahn 급수체
 
-체 $k$ 와 군 $\Gamma$ 에 대한 **Hahn 급수체(Hahn series field)** $k((t^\Gamma))$ 는 지주가 정렬된 함수 $f:\Gamma\to k$ 전체다. $f$ 를 $\sum_\gamma f(\gamma)t^\gamma$ 로 적고, 덧셈은 계수별로, 곱셈은 다음 식으로 정의한다.
+체 $k$ 와 군 $\Gamma$ 에 대한 **Hahn 급수체(Hahn series field)** $k((t^\Gamma))$ 는 지주가 정렬된 함수 $f:\Gamma\to k$ 전체다. $f$ 를 지주의 $\gamma$ 마다 $f(\gamma)t^\gamma$ 를 더한 급수로 적고, 덧셈은 계수별로, 곱셈은 다음 식으로 정의한다.
 
 $$
-(fg)(\gamma)=\sum_{\alpha+\beta=\gamma}f(\alpha)g(\beta)
+(fg)(\gamma)=\sum f(\alpha)g(\beta)
 $$
+
+합은 $\alpha+\beta=\gamma$ 인 짝 전체에 걸친다.
 
 $\Gamma=\mathbb Z$ 이면 지주가 정렬된 것과 음의 지수가 유한 개인 것이 같아서 $k((t^{\mathbb Z}))$ 는 [형식적 Laurent 급수](formal-laurent-series.md)체 $k((t))$ 다.
 
@@ -54,7 +59,7 @@ $f$, $g$ 의 지주 $A$, $B$ 가 정렬되어 있으면 각 $\gamma$ 에 대해 
 
 $k((t^\Gamma))$ 는 체다[^1].
 
-역원은 다음과 같이 만든다. $0$ 이 아닌 $f$ 를 $f=at^{\gamma}(1-h)$ 로 적는다. 여기서 $a$ 는 최저차 계수, $\gamma=v(f)$ 이고 $v(h)\gt 0$ 이다. 그러면 $1-h$ 의 역원은 다음 합이다.
+역원은 $0$ 이 아닌 $f$ 를 $f=at^{\gamma}(1-h)$ 로 적어 만든다. 여기서 $a$ 는 최저차 계수, $\gamma=v(f)$ 이고 $v(h)\gt 0$ 이다. 그러면 $1-h$ 의 역원은 다음 합이다.
 
 $$
 \frac{1}{1-h}=1+h+h^2+\cdots
@@ -68,7 +73,7 @@ $k$ 가 대수적으로 닫힌 체이고 $\Gamma$ 가 나눗셈이 되는 군, �
 
 $\Gamma=\mathbb Q$ 이면 Puiseux 급수체 $k\lbrace\lbrace t\rbrace\rbrace$ 가 $k((t^{\mathbb Q}))$ 에 들어간다. 표수 $0$ 에서는 Newton–Puiseux 정리(Newton–Puiseux theorem)에 따라 $k((t))$ 의 [대수적 폐포](algebraic-closure.md)가 Puiseux 급수체 자체이고, 표수 $p$ 에서는 대수적 폐포가 Puiseux 급수체보다 크며 $k((t^{\mathbb Q}))$ 안에 있다. 개요의 근이 그 차이에 속한다.
 
-표수 $p$ 에서 $\overline{\mathbb F}\_p((t^{\mathbb Q}))$ 의 원소 가운데 어느 것이 $\mathbb F_p((t))$ 위에서 대수적인지는 Kedlaya 가 지주와 계수의 조건으로 기술했다[^4].
+표수 $p$ 에서 $\overline{\mathbb F_p}((t^{\mathbb Q}))$ 의 원소 가운데 어느 것이 $\mathbb F_p((t))$ 위에서 대수적인지는 Kedlaya 가 지주와 계수의 조건으로 기술했다[^4].
 
 ## 순서
 

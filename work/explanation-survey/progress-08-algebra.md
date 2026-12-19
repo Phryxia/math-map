@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 287 / 296. 다음 문서는 288번 algebraic-closure.
+상태: 끝. 끝낸 문서 296 / 296. 다음은 09-geometry-topology-complex 묶음이다.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -295,6 +295,15 @@
 | fglm-algorithm | 밑줄 이스케이프, 정리 표지, 증명의 요지, 인라인 합 |
 | homotopy-continuation | qquad, 정리 표지, 증명의 요지, γ 가 음의 실수여도 최고차 계수가 0 이 됨을 넣어 나쁜 반직선을 바로잡음, 붙, 각주 위치와 빈 줄 |
 | sparse-resultant | 밑줄 이스케이프, qquad, 정리 표지, 고전 종결식이 일차식 예에서 같다는 점과 정사각형 예 추가, 근의 곱 공식 상수를 계수의 식으로, Newton 다면체와 Canny–Emiris 행렬식 서술 바로잡음 |
+| algebraic-closure | text, 정리 표지 대신 증명 문장, 동치 둘, 대괄호, 각주 대시 |
+| puiseux-series | qquad, 인라인 합과 분수, 다음과 같다, 증명의 요지, 에서의 |
+| hahn-series | qquad, tfrac, 인라인 합, 표시식 합 첨자, 다음과 같이, 밑줄 이스케이프 |
+| plane-curve-singularities | 밑줄 이스케이프, tfrac, qquad, 표시식 합 첨자, 동치, 자리, 목록 안 표시식을 문장으로, 과의 |
+| zhu-algebra | 밑줄 이스케이프, qquad, 인용 정리 표지, 첨자 연산자, sl2 레벨 예를 Heisenberg VOA 예로, 미분방정식을 Serre 미분 꼴로, 강유리 조건에 자기쌍대, 격자 VOA 의 Zhu 대수를 반단순 대수로, 지표 공간 표현, 유리성과 C2 여유한 관계, Miyamoto 확장, Schellekens 후보 축소 서술을 바로잡음 |
+| modular-tensor-categories | 밑줄 이스케이프, qquad, 표시식 뒤 문장 이음, 동치, 다음과 같다, 붙, 레벨 첨자를 말로, 랭크 유한성 증명의 합동 부분군 서술을 바로잡음 |
+| anyons | 밑줄 이스케이프, qquad, 다음과 같다, 표시식 뒤 문장 이음, Ocneanu 강성, BQP 완전성의 출처 구분을 바로잡음, 자리 |
+| schellekens-list | 밑줄 이스케이프, text, 정리 표지, 표시식 뒤 문장 이음, c/24 정수 주장을 c 가 8 의 배수로, 오비폴드 위수 단정 삭제, Umbral moonshine 출처를 Niemeier 격자로, 보손 끈 차원을 바로잡음, 붙 |
+| differential-galois-theory | 밑줄 이스케이프, 정리 표지, 동치, 증명의 요지, 자리, 붙, Galois 대응의 정규 조건을 F/K 쪽으로, 덧셈군이 GL(2) 에 든다는 점을 바로잡음 |
 
 ## 남긴 문제
 
