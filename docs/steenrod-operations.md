@@ -22,11 +22,13 @@
 - $\mathrm{Sq}^0$ 은 항등사상이다.
 - $x$ 의 차수가 $n$ 이면 $\mathrm{Sq}^n x=x\cup x$ 다.
 - $i\gt n$ 이면 $\mathrm{Sq}^i x=0$ 이다.
-- Cartan 공식(Cartan formula)이 성립한다.
+- Cartan 공식(Cartan formula), 곧 다음 식이 성립한다.
 
 $$
-\mathrm{Sq}^k(x\cup y)=\sum_{i+j=k}\mathrm{Sq}^i x\cup\mathrm{Sq}^j y
+\mathrm{Sq}^k(x\cup y)=\sum\mathrm{Sq}^i x\cup\mathrm{Sq}^j y
 $$
+
+합은 $i+j=k$ 인 모든 쌍 $(i,j)$ 에 걸친다.
 
 $\mathbb{CP}^2$ 의 $\alpha$ 에서는 세 번째 조건으로 $\mathrm{Sq}^2\alpha=\alpha\cup\alpha$ 이고, $H^3(\mathbb{CP}^2;\mathbb Z/2)=0$ 이므로 $\mathrm{Sq}^1\alpha=0$ 이다.
 
@@ -34,7 +36,7 @@ $\mathbb{CP}^2$ 의 $\alpha$ 에서는 세 번째 조건으로 $\mathrm{Sq}^2\al
 
 ## 안정 코호몰로지 연산
 
-차수마다 정해진 연산 $\theta\_n:H^n(X)\to H^{n+i}(X)$ 의 족이 모든 $X$ 에서 현수 동형 $H^n(X)\cong H^{n+1}(\Sigma X)$ 와 교환하면 이 족을 **안정 코호몰로지 연산(stable cohomology operation)** 이라 한다. 컵제곱 $x\mapsto x\cup x$ 는 $\Sigma\mathbb{CP}^2$ 에서 $0$ 이 되지만 $\mathbb{CP}^2$ 에서는 $0$ 이 아니므로 안정 연산이 아니다.
+차수마다 정해진 연산 $\theta_n:H^n(X)\to H^{n+i}(X)$ 의 족이 모든 $X$ 에서 현수 동형 $H^n(X)\cong H^{n+1}(\Sigma X)$ 와 교환하면 이 족을 **안정 코호몰로지 연산(stable cohomology operation)** 이라 한다. 컵제곱 $x\mapsto x\cup x$ 는 $\Sigma\mathbb{CP}^2$ 에서 $0$ 이 되지만 $\mathbb{CP}^2$ 에서는 $0$ 이 아니므로 안정 연산이 아니다.
 
 ## 홀수 소수의 Steenrod 거듭제곱
 
@@ -52,13 +54,13 @@ $\mathrm{Sq}^i$ 는 현수 동형과 교환하므로 안정 코호몰로지 연�
 
 ## Adem 관계
 
-$a\lt 2b$ 이면 다음이 성립한다(Adem relation).
+$a\lt 2b$ 이면 다음 Adem 관계(Adem relation)가 성립한다.
 
 $$
-\mathrm{Sq}^a\mathrm{Sq}^b=\sum_{c=0}^{\lfloor a/2\rfloor}\binom{b-c-1}{a-2c}\mathrm{Sq}^{a+b-c}\mathrm{Sq}^c
+\mathrm{Sq}^a\mathrm{Sq}^b=\sum\binom{b-c-1}{a-2c}\mathrm{Sq}^{a+b-c}\mathrm{Sq}^c
 $$
 
-이항계수는 $\mathbb Z/2$ 에서 계산한다. 따라서 $n$ 이 $2$ 의 거듭제곱이 아니면 $\mathrm{Sq}^n$ 이 더 낮은 제곱들의 합성의 합으로 적힌다. $a=1$, $b=2$ 이면 $\mathrm{Sq}^1\mathrm{Sq}^2=\mathrm{Sq}^3$ 이 가장 작은 예다. $\mathbb{RP}^\infty$ 에서 $\mathrm{Sq}^1\mathrm{Sq}^2(t^3)=\mathrm{Sq}^1(t^5)=t^6$ 이고 $\mathrm{Sq}^3(t^3)=t^6$ 이다.
+합은 $c=0$ 부터 $\lfloor a/2\rfloor$ 까지 걸치고, 이항계수는 $\mathbb Z/2$ 에서 계산한다. 따라서 $n$ 이 $2$ 의 거듭제곱이 아니면 $\mathrm{Sq}^n$ 이 더 낮은 제곱들의 합성의 합으로 적힌다. $a=1$, $b=2$ 이면 $\mathrm{Sq}^1\mathrm{Sq}^2=\mathrm{Sq}^3$ 이 가장 작은 예다. $\mathbb{RP}^\infty$ 에서 $\mathrm{Sq}^1\mathrm{Sq}^2(t^3)=\mathrm{Sq}^1(t^5)=t^6$ 이고 $\mathrm{Sq}^3(t^3)=t^6$ 이다.
 
 ## Steenrod 대수
 
@@ -66,9 +68,9 @@ $$
 
 ## Serre 의 계산
 
-허용 단항식 $\mathrm{Sq}^I=\mathrm{Sq}^{i_1}\cdots\mathrm{Sq}^{i_k}$ 의 초과(excess)를 $e(I)=i_1-i_2-\cdots-i_k$ 로 둔다. [Eilenberg–MacLane 공간](eilenberg-maclane-spaces.md) $K(\mathbb Z/2,n)$ 의 기본류를 $\iota\_n$ 이라 하면, $H^\ast(K(\mathbb Z/2,n);\mathbb Z/2)$ 는 $e(I)\lt n$ 인 허용 단항식에 대한 $\mathrm{Sq}^I\iota\_n$ 들이 생성하는 다항식 대수다. $n=1$ 이면 $e(I)\lt 1$ 인 것은 빈 단항식뿐이고, $H^\ast(\mathbb{RP}^\infty;\mathbb Z/2)=\mathbb Z/2\lbrack\iota\_1\rbrack$ 이 나온다.
+허용 단항식 $\mathrm{Sq}^I=\mathrm{Sq}^{i_1}\cdots\mathrm{Sq}^{i_k}$ 의 초과(excess)를 $e(I)=i_1-i_2-\cdots-i_k$ 로 둔다. [Eilenberg–MacLane 공간](eilenberg-maclane-spaces.md) $K(\mathbb Z/2,n)$ 의 기본류를 $\iota_n$ 이라 하면, $H^\ast(K(\mathbb Z/2,n);\mathbb Z/2)$ 는 $e(I)\lt n$ 인 허용 단항식에 대한 $\mathrm{Sq}^I\iota_n$ 들이 생성하는 다항식 대수다. $n=1$ 이면 $e(I)\lt 1$ 인 것은 빈 단항식뿐이고, $H^\ast(\mathbb{RP}^\infty;\mathbb Z/2)=\mathbb Z/2\lbrack\iota_1\rbrack$ 이 나온다.
 
-증명의 요지. $K(\mathbb Z/2,n-1)\to PK\to K(\mathbb Z/2,n)$ 이 [올화](fibrations.md)이고 전체공간이 수축가능하므로, 그 [스펙트럼 수열](spectral-sequences.md)에서 밑공간의 코호몰로지가 올의 것으로부터 차수별로 결정된다. $n$ 에 대한 귀납으로 생성원의 목록이 허용 단항식과 일치한다.
+증명은 경로 올화에서 시작한다. $K(\mathbb Z/2,n-1)\to PK\to K(\mathbb Z/2,n)$ 이 [올화](fibrations.md)이고 전체공간이 수축가능하므로, 그 [스펙트럼 수열](spectral-sequences.md)에서 밑공간의 코호몰로지가 올의 것으로부터 차수별로 결정된다. $n$ 에 대한 귀납으로 생성원의 목록이 허용 단항식과 일치한다.
 
 ## Wu 공식
 

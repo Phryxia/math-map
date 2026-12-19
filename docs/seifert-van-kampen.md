@@ -28,45 +28,45 @@ $\mathbb Z=\langle a\rangle$ 와 $\mathbb Z=\langle b\rangle$ 의 자유곱은 $
 
 ## 정리의 진술
 
-Seifert–van Kampen 정리는 다음 진술이다. 위상공간 $X$ 가 열린집합 $U$ 와 $V$ 의 합집합이고 $U$, $V$, $U\cap V$ 가 모두 경로연결(path-connected)이며 $x\_0\in U\cap V$ 이면
+위상공간 $X$ 가 열린집합 $U$ 와 $V$ 의 합집합이고 $U$, $V$, $U\cap V$ 가 모두 경로연결(path-connected)이며 $x_0\in U\cap V$ 라 하자. Seifert–van Kampen 정리에 따르면 다음 동형이 성립한다.
 
 $$
-\pi\_1(X,x\_0)\cong\frac{\pi\_1(U,x\_0)\ast\pi\_1(V,x\_0)}{N}
+\pi_1(X,x_0)\cong\frac{\pi_1(U,x_0)\ast\pi_1(V,x_0)}{N}
 $$
 
-이다. 여기서 $i\_U$ 와 $i\_V$ 는 포함사상이 유도한 준동형이고, $N$ 은 $U\cap V$ 의 고리 $\gamma$ 마다 원소 $i\_U(\gamma)\thinspace i\_V(\gamma)^{-1}$ 을 모은 집합의 정규폐포다.
+여기서 $i_U$ 와 $i_V$ 는 포함사상이 유도한 준동형이고, $N$ 은 $U\cap V$ 의 고리 $\gamma$ 마다 원소 $i_U(\gamma)\thinspace i_V(\gamma)^{-1}$ 을 모은 집합의 정규폐포다.
 
-직관 절의 토러스에서 $U$ 는 한 점을 뺀 토러스, $V$ 는 작은 원판이다. $\pi\_1(U)=\langle a,b\mid\thinspace\rangle$, $\pi\_1(V)=1$ 이고, $U\cap V$ 의 고리 $\gamma$ 는 $i\_U(\gamma)=aba^{-1}b^{-1}$, $i\_V(\gamma)=1$ 이다. 따라서 $\pi\_1$ 은 $\langle a,b\mid aba^{-1}b^{-1}\rangle\cong\mathbb Z^2$ 이다.
+직관 절의 토러스에서 $U$ 는 한 점을 뺀 토러스, $V$ 는 작은 원판이다. $\pi_1(U)=\langle a,b\mid\thinspace\rangle$, $\pi_1(V)=1$ 이고, $U\cap V$ 의 고리 $\gamma$ 는 $i_U(\gamma)=aba^{-1}b^{-1}$, $i_V(\gamma)=1$ 이다. 따라서 토러스의 $\pi_1$ 은 $\langle a,b\mid aba^{-1}b^{-1}\rangle\cong\mathbb Z^2$ 이다.
 
 # 성질
 
-## 증명의 요지
+## 증명
 
-고리 $\gamma\colon\lbrack 0,1\rbrack\to X$ 를 잡으면 $\gamma^{-1}(U)$ 와 $\gamma^{-1}(V)$ 가 $\lbrack 0,1\rbrack$ 의 열린 덮개이므로 구간을 유한 개로 잘라 각 조각이 $U$ 나 $V$ 안에 들어가게 할 수 있다. 자른 점들을 $U\cap V$ 의 경로로 $x\_0$ 에 이으면 $\gamma$ 가 $U$ 안의 고리와 $V$ 안의 고리의 곱으로 적히고, 이것이 자유곱에서 오는 사상의 전사성이다.
+고리 $\gamma\colon\lbrack 0,1\rbrack\to X$ 를 잡으면 $\gamma^{-1}(U)$ 와 $\gamma^{-1}(V)$ 가 $\lbrack 0,1\rbrack$ 의 열린 덮개이므로 구간을 유한 개로 잘라 각 조각이 $U$ 나 $V$ 안에 들어가게 할 수 있다. 자른 점들을 $U\cap V$ 의 경로로 $x_0$ 에 이으면 $\gamma$ 가 $U$ 안의 고리와 $V$ 안의 고리의 곱으로 적히고, 이것이 자유곱에서 오는 사상의 전사성이다.
 
 핵이 정확히 $N$ 이라는 것은 호모토피를 사각형에서 쪼개어 얻는다. 두 낱말이 $X$ 에서 호모토픽하면 그 호모토피 $\lbrack 0,1\rbrack^2\to X$ 를 격자로 잘라 각 칸이 $U$ 나 $V$ 안에 들어가게 하고, 칸 하나를 지날 때마다 낱말이 $N$ 의 원소를 곱한 만큼만 바뀐다.
 
 ## 여러 조각의 덮개
 
-열린 덮개 $\lbrace U\_\alpha\rbrace$ 의 각 원소와 각 교집합 $U\_\alpha\cap U\_\beta$ 가 경로연결이고 모두 $x\_0$ 을 포함하며, 세 겹 교집합 $U\_\alpha\cap U\_\beta\cap U\_\gamma$ 도 경로연결이면, $\pi\_1(X,x\_0)$ 은 $\pi\_1(U\_\alpha,x\_0)$ 들의 자유곱을 $U\_\alpha\cap U\_\beta$ 의 고리가 주는 관계의 정규폐포로 나눈 군이다.
+열린 덮개의 원소 $U_\alpha$ 들과 두 겹 교집합 $U_\alpha\cap U_\beta$ 가 경로연결이고 모두 $x_0$ 을 포함하며, 세 겹 교집합 $U_\alpha\cap U_\beta\cap U_\gamma$ 도 경로연결이라 하자. 그러면 $\pi_1(X,x_0)$ 은 $\pi_1(U_\alpha,x_0)$ 들의 자유곱을 $U_\alpha\cap U_\beta$ 의 고리가 주는 관계의 정규폐포로 나눈 군이다.
 
 ## 쐐기합
 
-두 경로연결 공간 $X$, $Y$ 를 각각의 점 $x$, $y$ 에서 붙인 공간을 쐐기합(wedge sum) $X\vee Y$ 라 한다. $x$ 와 $y$ 가 각각 그 점으로 변형수축되는 열린 근방을 가지면 $\pi\_1(X\vee Y)\cong\pi\_1(X)\ast\pi\_1(Y)$ 다. 8자 공간은 $S^1\vee S^1$ 이고 기본군은 $\mathbb Z\ast\mathbb Z$ 다.
+두 경로연결 공간 $X$, $Y$ 를 각각의 점 $x$, $y$ 에서 붙인 공간을 쐐기합(wedge sum) $X\vee Y$ 라 한다. $x$ 와 $y$ 가 각각 그 점으로 변형수축되는 열린 근방을 가지면 $\pi_1(X\vee Y)\cong\pi_1(X)\ast\pi_1(Y)$ 다. 8자 공간은 $S^1\vee S^1$ 이고 기본군은 $\mathbb Z\ast\mathbb Z$ 다.
 
-증명의 요지. 붙인 점의 근방을 양쪽에 조금씩 넣어 $U$ 와 $V$ 를 만들면 각각이 $X$ 와 $Y$ 로 수축하고 교집합이 한 점으로 수축한다. 교집합의 기본군이 자명하므로 $N$ 이 자명군이다.
+증명은 붙인 점의 근방을 양쪽에 조금씩 넣어 $U$ 와 $V$ 를 만드는 데서 시작한다. 그러면 각각이 $X$ 와 $Y$ 로 수축하고 교집합이 한 점으로 수축한다. 교집합의 기본군이 자명하므로 $N$ 이 자명군이다.
 
 ## 2차원 세포의 부착
 
-경로연결 공간 $X$ 에 사상 $\varphi\colon S^1\to X$ 를 따라 2차원 세포를 붙여 얻은 공간 $X'$ 의 기본군은 $\pi\_1(X)$ 를 $\lbrack\varphi\rbrack$ 의 정규폐포로 나눈 몫이다. 원 $S^1=\langle a\rangle$ 에 $a^2$ 을 따라 세포를 붙이면 [실사영공간](real-projective-space.md) $\mathbb{RP}^2$ 이 나오고 기본군은 $\mathbb Z/2$ 다.
+경로연결 공간 $X$ 에 사상 $\varphi\colon S^1\to X$ 를 따라 2차원 세포를 붙여 얻은 공간 $X'$ 의 기본군은 $\pi_1(X)$ 를 $\lbrack\varphi\rbrack$ 의 정규폐포로 나눈 몫이다. 원 $S^1=\langle a\rangle$ 에 $a^2$ 을 따라 세포를 붙이면 [실사영공간](real-projective-space.md) $\mathbb{RP}^2$ 이 나오고 기본군은 $\mathbb Z/2$ 다.
 
-증명의 요지. $U$ 를 세포의 내부, $V$ 를 $X$ 에 세포의 경계 근방을 더한 것으로 잡는다. $U$ 는 원판이라 기본군이 자명하다. 교집합은 고리 모양이라 기본군이 $\mathbb Z$ 이고, 그 생성원이 $V$ 에서 $\lbrack\varphi\rbrack$ 로 읽힌다. 따라서 $N$ 이 $\lbrack\varphi\rbrack$ 의 정규폐포다.
+증명은 $U$ 를 세포의 내부, $V$ 를 $X$ 에 세포의 경계 근방을 더한 것으로 잡는 데서 시작한다. $U$ 는 원판이라 기본군이 자명하다. 교집합은 고리 모양이라 기본군이 $\mathbb Z$ 이고, 그 생성원이 $V$ 에서 $\lbrack\varphi\rbrack$ 로 읽힌다. 따라서 $N$ 이 $\lbrack\varphi\rbrack$ 의 정규폐포다.
 
 따름정리로 모든 유한표시군(finitely presented group)이 어떤 2차원 [CW 복합체](cw-complexes.md)(closure-finite weak topology)의 기본군이다. 생성원마다 원을 하나 쓰고 관계마다 2차원 세포를 하나 붙이면 된다.
 
 ## 교집합의 경로연결 조건
 
-$S^1$ 을 두 열린 호 $U$, $V$ 로 덮으면 $U$ 와 $V$ 가 각각 구간이라 기본군이 자명하다. 교집합은 두 조각으로 갈라져 경로연결이 아니다. 자유곱이 자명군인데 $\pi\_1(S^1)=\mathbb Z$ 이므로 경로연결 조건이 없으면 정리의 결론이 성립하지 않는다.
+$S^1$ 을 두 열린 호 $U$, $V$ 로 덮으면 $U$ 와 $V$ 가 각각 구간이라 기본군이 자명하다. 교집합은 두 조각으로 갈라져 경로연결이 아니다. 자유곱이 자명군인데 $\pi_1(S^1)=\mathbb Z$ 이므로 경로연결 조건이 없으면 정리의 결론이 성립하지 않는다.
 
 # 활용
 

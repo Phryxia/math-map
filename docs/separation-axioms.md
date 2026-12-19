@@ -14,7 +14,7 @@
 
 ## 계열
 
-[위상 공간](topology.md) $X$ 에 대해 다음을 정의한다.
+[위상 공간](topology.md) $X$ 에 대해 아래 표의 조건들을 정의한다.
 
 | 조건 | 요구 |
 | --- | --- |
@@ -33,18 +33,19 @@
 
 ## 계열의 함의
 
-$T_1$ 은 한 점 집합이 닫혀 있다는 것과 동치다. 계열은 위로 갈수록 강하고 $T_4\Rightarrow T_3\Rightarrow T_2\Rightarrow T_1\Rightarrow T_0$ 이다. $T_1$ 이 없으면 비분리 위상(indiscrete topology)도 정칙 조건과 정규 조건을 만족해 계열이 함의 관계를 이루지 않는다.
+$T_1$ 일 필요충분조건은 한 점 집합이 모두 닫혀 있다는 것이다. 계열은 위로 갈수록 강하고 $T_4\Rightarrow T_3\Rightarrow T_2\Rightarrow T_1\Rightarrow T_0$ 이다. $T_1$ 이 없으면 비분리 위상(indiscrete topology)도 정칙 조건과 정규 조건을 만족해 계열이 함의 관계를 이루지 않는다.
 
 ## 콤팩트 Hausdorff
 
 $X$ 가 [콤팩트](compactness.md)이고 Hausdorff 이면 $T_4$ 다. 콤팩트 공간의 닫힌 부분집합은 콤팩트이고, 콤팩트 집합과 그 밖의 점은 Hausdorff 조건을 유한 번 써서 겹치지 않는 열린집합으로 갈린다. 같은 논법을 두 콤팩트 집합에 쓰면 정규성이 나온다.
+
 ## Urysohn 보조정리
 
 $X$ 가 정규이고 $A,B$ 가 겹치지 않는 닫힌집합이면, $f\colon X\to\lbrack0,1\rbrack$ 이 연속이고 $A$ 에서 $0$ , $B$ 에서 $1$ 인 것이 존재한다.
 
-증명의 요지. $\lbrack0,1\rbrack$ 안의 유리수로 색인된 열린집합족 $U_q$ 를 $p\lt q$ 이면 $\overline{U_p}\subseteq U_q$ 가 되도록 정규성을 반복 적용해 만든다. $f(x)=\inf\lbrace q:x\in U_q\rbrace$ 로 두면 이 포함관계가 $f$ 의 연속을 준다.
+증명은 열린집합족 하나를 만드는 데서 시작한다. $\lbrack0,1\rbrack$ 안의 유리수로 색인된 열린집합족 $U_q$ 를 $p\lt q$ 이면 $\overline{U_p}\subseteq U_q$ 가 되도록 정규성을 반복 적용해 만든다. $f(x)=\inf\lbrace q:x\in U_q\rbrace$ 로 두면 이 포함관계가 $f$ 의 연속을 준다.
 
-닫힌집합을 가르는 연속함수의 존재가 정규성과 동치라는 뜻이다. 역방향은 $f^{-1}(\lbrack 0,1/2))$ 과 $f^{-1}((1/2,1\rbrack)$ 이 갈라 주는 열린집합이다.
+곧 $T_1$ 공간이 정규일 필요충분조건은 겹치지 않는 닫힌집합을 가르는 연속함수가 언제나 존재한다는 것이다. 역방향은 $f^{-1}(\lbrack 0,1/2))$ 과 $f^{-1}((1/2,1\rbrack)$ 이 갈라 주는 열린집합이다.
 
 ## Tietze 확장 정리
 
@@ -56,7 +57,7 @@ Urysohn 보조정리로 만든 함수를 써서 오차를 $2/3$ 배씩 줄이는
 
 제2 가산이고 정칙인 위상공간은 거리화 가능하다.
 
-증명의 요지. 가산 기저의 쌍마다 Urysohn 보조정리로 함수를 하나씩 얻어 $X$ 를 $\lbrack0,1\rbrack^{\mathbb N}$ 에 심는다. 이 곱공간은 거리화 가능하므로 상 위의 거리를 $X$ 의 거리로 쓴다.
+증명은 $X$ 를 곱공간에 심는 것이다. 가산 기저의 쌍마다 Urysohn 보조정리로 함수를 하나씩 얻어 $X$ 를 $\lbrack0,1\rbrack^{\mathbb N}$ 에 심는다. 이 곱공간은 거리화 가능하므로 상 위의 거리를 $X$ 의 거리로 쓴다.
 
 ## 유전되지 않는 성질
 
@@ -69,7 +70,7 @@ Urysohn 보조정리로 만든 함수를 써서 오차를 $2/3$ 배씩 줄이는
 - Urysohn 보조정리가 정규 공간 위에 충분히 많은 연속함수를 준다. 그 함수들이 만드는 대수에 [Stone–Weierstrass 정리](stone-weierstrass.md)를 적용해 근사를 얻는다.
 - 점과 닫힌집합을 연속함수로 가를 수 있는 완전정칙 공간(completely regular space)을 $\lbrack0,1\rbrack$ 값 연속함수들의 곱에 심고 닫힘을 취하면 [Stone–Čech 콤팩트화](stone-cech-compactification.md)가 된다. Tychonoff 정리가 그 곱의 콤팩트성을 보증한다.
 - 단위공이 약 $\ast$ 위상에서 콤팩트라는 [Banach–Alaoglu 정리](banach-alaoglu.md)의 증명이 Tychonoff 정리를 쓴다([Banach 공간](banach-spaces.md)).
-- Hausdorff 조건이 없으면 수렴하는 점열의 극한이 유일하지 않고 단위 분할(partition of unity)이 만들어지지 않는다. 그래서 [다양체](manifolds.md)의 정의에 이 조건을 넣는다.
+- Hausdorff 조건이 없으면 수렴하는 점열의 극한이 유일하지 않을 수 있고 단위 분할(partition of unity)을 만들지 못할 수 있다. 그래서 [다양체](manifolds.md)의 정의에 이 조건을 넣는다.
 
 # 연관 문서
 

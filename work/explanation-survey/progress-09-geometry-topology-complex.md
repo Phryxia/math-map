@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 41 / 347. 다음 문서는 42번 real-projective-space.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 51 / 347. 다음 문서는 52번 mobius-strip.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -49,6 +49,16 @@
 | oliver-fixed-point-theorem | 증명의 요지 둘, 다음도, 각주 빈 줄 |
 | persistent-homology | 닿 둘, 붙, qquad 표시식, 다음과 같이, 증명의 요지, 표시식 최댓값 첨자, 각주 빈 줄 |
 | polish-spaces | 밑줄 이스케이프 여섯, 인라인 교집합과 곱, 동치 둘, 증명의 요지 둘, 자리, 에서의, 붙, 각주 위치 |
+| real-projective-space | 닿 둘, quad 와 qquad 표시식, 다음과 같다, 증명의 요지 둘, 과의, 밑줄 이스케이프 |
+| seifert-van-kampen | 밑줄 이스케이프 서른 곳 남짓, 표시식 뒤 문장 이음, 정리 진술 도입, 증명의 요지 셋 |
+| separation-axioms | 다음을, 동치 둘, 증명의 요지 둘, 제목 앞 빈 줄, Hausdorff 가 없을 때의 문장을 가능성으로 바로잡음 |
+| dugundji-extension-theorem | 정리 표지, 증명의 요지, cases 와 표시식 합 첨자, 붙 셋, 각주 위치, 절 제목을 내용에 맞춤 |
+| simplicial-approximation | 동치, 붙 둘, 다음을, 인라인 분수 넷, 인라인 합 둘, 밑줄 이스케이프, 증명의 요지 둘 |
+| cellular-approximation | 증명의 요지 둘, 없는 보조정리 언급, 자리 |
+| spectral-sequences | 자리 열 곳 남짓, qquad 표시식, 표시식 뒤 문장 이음 셋, 다음이, 증명의 요지 |
+| steenrod-operations | 표시식 합 첨자 둘, 다음이, 밑줄 이스케이프 넷, 증명의 요지 |
+| topological-groups | text 와 qquad 표시식 둘, 밑줄 이스케이프 열 남짓, 인라인 곱, 동치 둘, 근방 기저 조건에 교집합 조건 추가 |
+| torus | 대괄호, 로서의, 다음과 같다 셋, 증명의 요지 둘, 붙 |
 
 ## 남긴 문제
 

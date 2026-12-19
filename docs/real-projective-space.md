@@ -2,11 +2,11 @@
 
 # 개요
 
-**실사영공간(real projective space)** $\mathbb{RP}^n$ 은 $\mathbb R^{n+1}$ 에서 원점을 지나는 직선 전체의 공간이다. 평면에서 원점을 지나는 직선은 기울기로 정해지는데, 기울기를 $+\infty$ 로 보내도 $-\infty$ 로 보내도 같은 수직선에 닿으므로 직선 전체는 실직선의 양 끝을 붙인 원이다. 공간의 직선은 단위구면 위 맞은편 두 점의 쌍으로 정해지므로, 반구 하나를 그리고 테두리의 맞은편 점끼리 붙이면 직선 전체의 공간이 나온다.
+**실사영공간(real projective space)** $\mathbb{RP}^n$ 은 $\mathbb R^{n+1}$ 에서 원점을 지나는 직선 전체의 공간이다. 평면에서 원점을 지나는 직선은 기울기로 정해지는데, 기울기를 $+\infty$ 로 보내도 $-\infty$ 로 보내도 같은 수직선으로 가므로 직선 전체는 실직선의 양 끝을 붙인 원이다. 공간의 직선은 단위구면 위 맞은편 두 점의 쌍으로 정해지므로, 반구 하나를 그리고 테두리의 맞은편 점끼리 붙이면 직선 전체의 공간이 나온다.
 
 # 직관
 
-평면에서 원점을 지나는 직선 하나는 기울기 하나로 정해진다. 기울기는 [실수](real-numbers.md) 전체를 훑고 수직선 하나가 남는다. 기울기를 키워 $+\infty$ 로 보내도, 줄여 $-\infty$ 로 보내도 같은 수직선에 닿는다. 그래서 직선 전체의 집합은 실선의 양 끝을 붙인 것이고 원이 된다.
+평면에서 원점을 지나는 직선 하나는 기울기 하나로 정해진다. 기울기는 [실수](real-numbers.md) 전체를 훑고 수직선 하나가 남는다. 기울기를 키워 $+\infty$ 로 보내도, 줄여 $-\infty$ 로 보내도 같은 수직선으로 간다. 그래서 직선 전체의 집합은 실선의 양 끝을 붙인 것이고 원이 된다.
 
 차원을 올려 $\mathbb R^3$ 에서 같은 일을 한다. 원점을 지나는 직선은 방향벡터 하나로 정해지고 그 길이를 $1$ 로 맞추면 단위구면의 점이다. 그런데 $v$ 와 $-v$ 가 같은 직선을 주므로 직선 전체의 집합은 구면에서 대척점 쌍을 한 점으로 본 것이다.
 
@@ -54,7 +54,7 @@ $$
 
 ## 정수 계수 호몰로지
 
-세포가 차원마다 하나이므로 세포 사슬군(cellular chain group)은 $C_k\cong\mathbb Z$ ($0\le k\le n$)다. 붙이는 사상이 이중덮개라 경계 연산자의 차수는 다음과 같다.
+세포가 차원마다 하나이므로 세포 사슬군(cellular chain group)은 $C_k\cong\mathbb Z$ ($0\le k\le n$)다. 붙이는 사상이 이중덮개라 경계 연산자의 차수는 다음 값이다.
 
 $$
 \partial_k=1+(-1)^k
@@ -74,27 +74,23 @@ $\mathbb{RP}^1\cong S^1$ 에서 $H_1=\mathbb Z$ 이고, $\mathbb{RP}^2$ 에서 $
 
 ## Z/2 계수 코호몰로지환
 
-계수를 $\mathbb Z/2$ 로 바꾸면 경계 연산자의 차수 $1+(-1)^k$ 가 모든 $k$ 에서 $0$ 이 되므로 [코호몰로지](cohomology.md)가 사슬군과 같다.
+계수를 $\mathbb Z/2$ 로 바꾸면 경계 연산자의 차수 $1+(-1)^k$ 가 모든 $k$ 에서 $0$ 이 되므로 [코호몰로지](cohomology.md)가 사슬군과 같다. 곧 $0\le k\le n$ 에서 $H^k(\mathbb{RP}^n;\mathbb Z/2)\cong\mathbb Z/2$ 다.
+
+컵곱(cup product)을 넣으면 환 구조가 차수 $1$ 인 원소 $t$ 로 만든 다음 절단 다항식환(truncated polynomial ring)이다.
 
 $$
-H^k(\mathbb{RP}^n;\mathbb Z/2)\cong\mathbb Z/2\quad(0\le k\le n)
+H^\ast(\mathbb{RP}^n;\mathbb Z/2)\cong\mathbb Z/2\lbrack t\rbrack/(t^{n+1})
 $$
 
-컵곱(cup product)을 넣으면 환 구조가 절단 다항식환(truncated polynomial ring)이다.
-
-$$
-H^\ast(\mathbb{RP}^n;\mathbb Z/2)\cong\mathbb Z/2\lbrack t\rbrack/(t^{n+1}),\qquad\deg t=1
-$$
-
-증명의 요지. 1 차 생성원 $t$ 의 $k$ 제곱이 $k$ 차 생성원임을 $n$ 에 대한 귀납으로 본다. 포함 $\mathbb{RP}^{n-1}\hookrightarrow\mathbb{RP}^n$ 이 $k\lt n$ 에서 코호몰로지의 동형을 주므로 낮은 차수의 곱은 한 차원 아래에서 결정된다. 최고차에서 $t^n\ne 0$ 인 것은 $\mathbb{RP}^n$ 이 $\mathbb Z/2$ 계수로 [Poincaré 쌍대성](poincare-duality.md)을 만족하는 닫힌 [다양체](manifolds.md)라는 데서 나온다.
+증명은 1 차 생성원 $t$ 의 $k$ 제곱이 $k$ 차 생성원임을 $n$ 에 대한 귀납으로 보는 것이다. 포함 $\mathbb{RP}^{n-1}\hookrightarrow\mathbb{RP}^n$ 이 $k\lt n$ 에서 코호몰로지의 동형을 주므로 낮은 차수의 곱은 한 차원 아래에서 결정된다. 최고차에서 $t^n\ne 0$ 인 것은 $\mathbb{RP}^n$ 이 $\mathbb Z/2$ 계수로 [Poincaré 쌍대성](poincare-duality.md)을 만족하는 닫힌 [다양체](manifolds.md)라는 데서 나온다.
 
 ## 방향 가능성
 
 $\mathbb{RP}^n$ 은 $n$ 이 홀수일 때만 방향 가능(orientable)하다.
 
-증명의 요지. 이중덮개의 덮개변환(deck transformation)은 대척 사상(antipodal map) $a(v)=-v$ 뿐이고 그 차수는 $(-1)^{n+1}$ 이다. 몫이 방향 가능할 필요충분조건은 덮개변환이 방향을 보존하는 것이므로 $(-1)^{n+1}=1$ , 곧 $n$ 이 홀수여야 한다. 위 호몰로지 표에서 $H_n$ 이 $n$ 홀수일 때만 $\mathbb Z$ 인 것이 같은 사실이다.
+증명은 이중덮개의 덮개변환에서 시작한다. 이중덮개의 덮개변환(deck transformation)은 대척 사상(antipodal map) $a(v)=-v$ 뿐이고 그 차수는 $(-1)^{n+1}$ 이다. 몫이 방향 가능할 필요충분조건은 덮개변환이 방향을 보존하는 것이므로 $(-1)^{n+1}=1$ , 곧 $n$ 이 홀수여야 한다. 위 호몰로지 표에서 $H_n$ 이 $n$ 홀수일 때만 $\mathbb Z$ 인 것이 같은 사실이다.
 
-## 복사영공간과의 대조
+## 복사영공간과 견주기
 
 복사영공간(complex projective space) $\mathbb{CP}^n$ 은 같은 구성을 $\mathbb C^{n+1}$ 에서 한 것이고, 세포가 짝수 차원마다 하나씩 놓인다. 세포가 짝수 차원에만 있으므로 경계 연산자가 전부 영사상이고 비틀림(torsion)이 생기지 않는다.
 
@@ -102,7 +98,7 @@ $\mathbb{RP}^n$ 은 $n$ 이 홀수일 때만 방향 가능(orientable)하다.
 | --- | --- | --- |
 | 실차원 | $n$ | $2n$ |
 | 세포 | 차원 $0,1,\dots,n$ 에 하나씩 | 차원 $0,2,\dots,2n$ 에 하나씩 |
-| 정수 호몰로지 | $\mathbb Z/2$ 비틀림이 생긴다 | $H\_{2k}\cong\mathbb Z$, 나머지 $0$ |
+| 정수 호몰로지 | $\mathbb Z/2$ 비틀림이 생긴다 | $H_{2k}\cong\mathbb Z$, 나머지 $0$ |
 | 코호몰로지환 | $\mathbb Z/2\lbrack t\rbrack/(t^{n+1})$, $\deg t=1$ | $\mathbb Z\lbrack u\rbrack/(u^{n+1})$, $\deg u=2$ |
 | 방향 가능성 | $n$ 이 홀수일 때만 | 항상 |
 
