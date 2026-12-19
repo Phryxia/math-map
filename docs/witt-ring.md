@@ -26,21 +26,19 @@ $\mathbb H$ 는 $x^2-y^2=0$ 인 $x=y=1$ 이 있으므로 비등방이 아니다.
 
 ## Witt 환
 
-성질 절의 Witt 분해가 주는 비등방 부분 $q_{\mathrm{an}}$ 으로, 비퇴화 형식의 동형류에서 $q\sim q'$ 를 $q_{\mathrm{an}}\cong q'\_{\mathrm{an}}$ 으로 정의한다. 이 동치류의 집합에 $\perp$ 를 덧셈, $\otimes$ 를 곱셈으로 주면 가환환이 되고, 이것이 $W(K)$ 다.
+성질 절의 Witt 분해가 주는 비등방 부분을 $q_{\mathrm{an}}$ 이라 하자. 비퇴화 형식의 동형류에서 $q\sim q'$ 를 두 형식의 비등방 부분이 동형이라는 관계로 정의한다. 이 동치류의 집합에 $\perp$ 를 덧셈, $\otimes$ 를 곱셈으로 주면 가환환이 되고, 이것이 $W(K)$ 다.
 
 $\mathbb R$ 위에서 $\langle 1,-1\rangle=\mathbb H$ 의 비등방 부분은 $0$ 이므로 그 류는 영원소이고, $\langle 1\rangle\perp\langle -1\rangle\sim 0$ 이다.
 
 ## Pfister 형식
 
-$a_1,\dots,a_n\in K^{\times}$ 에 대해
+$a_1,\dots,a_n\in K^{\times}$ 에 대해 다음 형식을 $n$ 겹 **Pfister 형식(Pfister form)** 이라 한다.
 
 $$
-\langle\langle a_1,\dots,a_n\rangle\rangle=\bigotimes_{i=1}^{n}\big(\langle 1\rangle\perp\langle -a_i\rangle\big)
+\langle\langle a_1,\dots,a_n\rangle\rangle=\bigotimes\big(\langle 1\rangle\perp\langle -a_i\rangle\big)
 $$
 
-를 $n$ 겹 **Pfister 형식(Pfister form)** 이라 한다.
-
-$\langle\langle a\rangle\rangle=\langle 1,-a\rangle$ 이다. $\mathbb R$ 위의 다음 형식은 네 제곱의 합이다.
+텐서곱은 $i=1,\dots,n$ 에 걸친다. $\langle\langle a\rangle\rangle=\langle 1,-a\rangle$ 이다. $\mathbb R$ 위의 다음 형식은 네 제곱의 합이다.
 
 $$
 \langle\langle -1,-1\rangle\rangle=\langle 1,1\rangle\otimes\langle 1,1\rangle=\langle 1,1,1,1\rangle
@@ -50,15 +48,13 @@ $$
 
 ## Witt 분해와 소거
 
-**정리(Witt 분해, Witt decomposition).** 모든 비퇴화 형식 $q$ 는
+Witt 분해(Witt decomposition)에 따르면, 모든 비퇴화 형식 $q$ 는 다음 꼴로 쓰이고 비등방 형식 $q_{\mathrm{an}}$ 과 정수 $m\ge0$ 이 유일하게 정해진다.
 
 $$
 q\cong q_{\mathrm{an}}\perp m\mathbb H
 $$
 
-로 쓰이고, 비등방 형식 $q_{\mathrm{an}}$ 과 정수 $m\ge0$ 이 유일하게 정해진다.
-
-**정리(Witt 소거, Witt cancellation).** $q_1\perp q\cong q_2\perp q$ 이면 $q_1\cong q_2$ 다.
+Witt 소거(Witt cancellation)에 따르면 $q_1\perp q\cong q_2\perp q$ 이면 $q_1\cong q_2$ 다.
 
 ## Witt 환의 연산
 
@@ -68,29 +64,32 @@ $$
 
 차원을 $2$ 로 나눈 나머지를 보내는 사상 $W(K)\to\mathbb Z/2$ 는 환 준동형이고, 그 핵 $I=I(K)$ 를 **기본 아이디얼**이라 한다. $I$ 는 짝수 차원 형식의 류로 이루어진다.
 
-거듭제곱 $I\supseteq I^2\supseteq I^3\supseteq\cdots$ 의 처음 두 층이 고전적 불변량이다.
+거듭제곱 $I\supseteq I^2\supseteq I^3\supseteq\cdots$ 의 처음 두 층이 고전적 불변량이고, 다음 두 동형이 있다.
 
 $$
-I/I^2\cong K^{\times}/(K^{\times})^{2},\qquad I^2/I^3\cong\mathrm{Br}\_2(K)
+\begin{gathered}
+I/I^2\cong K^{\times}/(K^{\times})^{2}\cr
+I^2/I^3\cong{\mathrm{Br}}_2(K)
+\end{gathered}
 $$
 
-앞의 동형은 판별식이, 뒤의 동형은 Hasse–Witt 불변량이 준다. $I^{n}$ 은 $n$ 겹 Pfister 형식들로 가법적으로 생성된다.[^1]
+앞의 동형은 판별식이, 뒤의 동형은 Hasse–Witt 불변량이 준다. $I^{n}$ 은 $n$ 겹 Pfister 형식들로 가법적으로 생성된다[^1].
 
 ## Milnor 추측
 
-여과의 모든 층이 [Galois 코호몰로지](galois-cohomology.md)와 같다는 것이 Milnor 의 추측이고, Voevodsky 가 증명했다.[^2]
+여과의 모든 층이 [Galois 코호몰로지](galois-cohomology.md)와 같다는 다음 동형이 Milnor 의 추측이고, Voevodsky 가 증명했다[^2].
 
 $$
 I^{n}/I^{n+1}\cong H^{n}\big(K,\mathbb Z/2\big)
 $$
 
-$n=0,1,2$ 는 차원, 판별식, Hasse–Witt 불변량이고 그 위는 이들의 고차 유사물이다. 같은 논문의 또 다른 동형이 [Milnor K 이론](milnor-k-theory.md)의 군 $K^{M}\_n(K)/2$ 를 같은 코호몰로지와 맺는다.
+$n=0,1,2$ 는 차원, 판별식, Hasse–Witt 불변량이고 그 위는 이들의 고차 유사물이다. 같은 논문의 또 다른 동형이 [Milnor K 이론](milnor-k-theory.md)의 군 $K_n^{M}(K)/2$ 를 같은 코호몰로지와 맺는다.
 
 ## Pfister 형식의 등방성
 
-**정리(Pfister).** Pfister 형식이 등방이면 쌍곡이다.
+Pfister 에 따르면 Pfister 형식이 등방이면 쌍곡이다.
 
-$\langle\langle a\rangle\rangle=\langle 1,-a\rangle$ 이 등방인 것은 $a$ 가 $K$ 에서 제곱인 것과 같고, 그때 이 형식은 $\mathbb H$ 다. 일반 $n$ 에서는 Pfister 형식이 표현하는 $0$ 이 아닌 값들이 군을 이룬다는 성질로 귀납한다.
+$\langle\langle a\rangle\rangle=\langle 1,-a\rangle$ 이 등방일 필요충분조건은 $a$ 가 $K$ 에서 제곱이라는 것이고, 그때 이 형식은 $\mathbb H$ 다. 일반 $n$ 에서는 Pfister 형식이 표현하는 $0$ 이 아닌 값들이 군을 이룬다는 성질로 귀납한다.
 
 ## 구체적인 Witt 환
 
@@ -100,26 +99,27 @@ $\langle\langle a\rangle\rangle=\langle 1,-a\rangle$ 이 등방인 것은 $a$ �
 | $\mathbb R$ | $\mathbb Z$ | 부호수 $r-s$ |
 | $\mathbb F_q$, $q\equiv1\thinspace(4)$ | $\mathbb F_2\lbrack C_2\rbrack$ | 차원 나머지와 판별식 |
 | $\mathbb F_q$, $q\equiv3\thinspace(4)$ | $\mathbb Z/4$ | 차원 나머지와 판별식 |
-| $\mathbb Q_p$ | 위수 16 의 환 | 차원, 판별식, Hasse 불변량 |
+| $\mathbb Q_p$, $p$ 홀수 | 위수 16 의 환 | 차원, 판별식, Hasse 불변량 |
 
-[유한체](finite-fields.md)에서는 비등방 형식의 차원이 $2$ 를 넘지 못하므로 $W(\mathbb F_q)$ 의 위수가 $4$ 다.
+$\mathbb Q_2$ 의 Witt 환은 위수가 32 다. [유한체](finite-fields.md)에서는 비등방 형식의 차원이 $2$ 를 넘지 못하므로 $W(\mathbb F_q)$ 의 위수가 $4$ 다.
 
 ## 비틀림과 순서
 
 $K$ 에 순서가 하나라도 있으면(형식적 실체) 그 순서마다 부호수 준동형 $W(K)\to\mathbb Z$ 가 있다.
 
-**정리(Pfister 의 국소-전역 원리).** $W(K)$ 의 원소가 비틀림인 것과 모든 순서에서 부호수가 $0$ 인 것이 동치다.
+Pfister 의 국소-전역 원리에 따르면, $W(K)$ 의 원소가 비틀림일 필요충분조건은 모든 순서에서 부호수가 $0$ 이라는 것이다.
 
-형식적 실체가 아닌 체에서는 순서가 없으므로 $W(K)$ 가 전부 비틀림이고, 비틀림 부분군의 위수는 언제나 $2$ 의 거듭제곱이다. 소아이디얼의 집합에 Zariski 위상을 주면 $K$ 의 순서 공간이 나온다.
+형식적 실체가 아닌 체에서는 순서가 없으므로 $W(K)$ 가 전부 비틀림이고, 비틀림 원소의 위수는 언제나 $2$ 의 거듭제곱이다. $W(K)$ 의 소아이디얼 스펙트럼은 $K$ 의 순서 공간과 맺어진다.
 
 # 활용
 
-- **수체 위의 분류.** $\mathbb Q$ 위의 형식은 차원, 판별식, Hasse 불변량, 부호수로 결정된다. $W(\mathbb Q)\to W(\mathbb R)\times\prod_p W(\mathbb Q_p)$ 가 단사라는 것이 Hasse–Minkowski 정리의 Witt 환 판본이고, 단사성의 증명에 [Brauer 군](brauer-groups.md)의 불변량 사상이 쓰인다.
-- **대수적 $K$ 이론.** Milnor 추측이 $I^{n}/I^{n+1}$, $K^{M}\_n(K)/2$, $H^{n}(K,\mathbb Z/2)$ 세 쪽을 맺으므로 이차형식의 계산이 $K$ 이론의 계산으로 옮겨진다.
-- **수술 이론.** 다양체의 [수술 장애](surgery-theory.md)가 [기본군](fundamental-group.md)의 [군환](group-rings.md) 위 이차형식의 Witt 군에 값을 갖는다. 짝수 차원의 장애군이 그 Witt 군이다.
-- **실대수기하.** $W(K)$ 의 소아이디얼 스펙트럼이 $K$ 의 순서 공간과 맺어지므로, [실폐체](real-closed-fields.md) 위의 반대수집합을 다루는 데 쓰인다.
+- 수체 위의 분류. $\mathbb Q$ 위의 형식은 차원, 판별식, Hasse 불변량, 부호수로 결정된다. $W(\mathbb Q)$ 에서 $W(\mathbb R)$ 과 모든 $W(\mathbb Q_p)$ 의 곱으로 가는 사상이 단사라는 것이 Hasse–Minkowski 정리의 Witt 환 판본이다. Hasse 불변량은 [Brauer 군](brauer-groups.md)의 원소로 읽는다.
+- 대수적 $K$ 이론. Milnor 추측이 $I^{n}/I^{n+1}$, $K_n^{M}(K)/2$, $H^{n}(K,\mathbb Z/2)$ 세 쪽을 맺으므로 이차형식의 계산이 $K$ 이론의 계산으로 옮겨진다.
+- 수술 이론. 다양체의 [수술 장애](surgery-theory.md)가 [기본군](fundamental-group.md)의 [군환](group-rings.md) 위 이차형식의 Witt 군에 값을 갖는다. 짝수 차원의 장애군이 그 Witt 군이다.
+- 실대수기하. $W(K)$ 의 소아이디얼 스펙트럼이 $K$ 의 순서 공간과 맺어지므로, [실폐체](real-closed-fields.md) 위의 반대수집합을 다루는 데 쓰인다.
 
 [^1]: T. Y. Lam, *Introduction to Quadratic Forms over Fields*, Graduate Studies in Mathematics 67, American Mathematical Society, 2005. Witt 분해와 소거는 1 장, 기본 아이디얼과 Pfister 형식은 2 장과 10 장이다.
+
 [^2]: V. Voevodsky, "Motivic cohomology with Z/2 coefficients", Publ. Math. IHÉS 98 (2003), 59–104. Iⁿ/Iⁿ⁺¹ 쪽 진술은 D. Orlov, A. Vishik, V. Voevodsky, "An exact sequence for Kᴹ∗/2 with applications to quadratic forms", Ann. of Math. 165 (2007), 1–13.
 
 # 연관 문서

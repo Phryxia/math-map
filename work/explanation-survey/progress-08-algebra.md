@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 267 / 296. 다음 문서는 268번 jones-wenzl-idempotents.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 277 / 296. 다음 문서는 278번 topos-theory.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -275,6 +275,16 @@
 | p-cores | 동치 둘, 줄 안 곱, 자리, 다음이, 각주 사이 빈 줄 |
 | broue-conjecture | text, 동치, 밑줄 이스케이프, 각주 위치와 빈 줄 |
 | temperley-lieb-algebras | 밑줄 이스케이프 열넷, qquad, quad, 정리 표지 둘, 증명의 요지 둘, 표시식 뒤 문장 이음, 반단순성 예외값을 2cos(πj/ℓ) 꼴 전체로 바로잡음, 자리 |
+| jones-wenzl-idempotents | 밑줄 이스케이프, 정리 표지, 표시식 정리, δ=0 논증과 Reshetikhin–Turaev 단순 대상 범위(f_0..f_{ℓ-2})를 1 의 거듭제곱근 규약에 맞게 바로잡음 |
+| weyl-groups | 밑줄 이스케이프, Chevalley 정리 표지, 다음과 같다 |
+| witt-ring | W(Q_p) 의 위수(홀수 p 에서 16, p=2 에서 32), 비틀림 원소의 위수가 2 의 거듭제곱임을 바로잡고 근거 없는 Brauer 서술 삭제, 정리 표지, 동치, 각주 빈 줄 |
+| witt-vectors | 자리올림 설명(옛 식은 0), Artin–Schreier–Witt 둘째 성분 부호, Dieudonné 대응을 p-가분군으로 바로잡음, 한 줄 표시식, 정리 표지, 각주 대시 |
+| yoneda-lemma | 1_A 표기, Hom 첨자, Dedekind–MacNeille 서술을 하향집합 격자 매장으로 바로잡음, 자유군은 공변 함자를 표현함 |
+| adjunctions | 전면 재작성(gathered 표시식, ∎, 정리 표지, 1_x 표기, 극한 첨자), 보편 구성 예 정리 |
+| monads | 1_X 표기, gathered 표시식, 다음과 같이, 이어 붙 |
+| kleisli-eilenberg-moore | 표시식 소개 문장, T-대수 표시식, 비교 함자 식, 쌍대극한 서술 바로잡음, 되었다 |
+| representable-functors | 1_A 표기, Hom 첨자, 동치, groupoid 서술 |
+| algebraic-stacks | 밑줄 이스케이프, text, 동치, 붙, 에서의, 다음을, 각주 빈 줄, Deligne–Mumford 판정 조건을 기하적 점의 유한 축소 자기동형군으로 바로잡음 |
 
 ## 남긴 문제
 

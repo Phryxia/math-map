@@ -22,13 +22,13 @@ monad $T$ 를 고정한다. $T$ 의 **분해(resolution)** 는 $T = GF$ 이고 u
 
 ## Kleisli 범주
 
-**Kleisli 범주(Kleisli category)** $\mathcal C_T$ 의 대상은 $\mathcal C$ 의 대상과 같다. 사상은 다음이다.
+**Kleisli 범주(Kleisli category)** $\mathcal C_T$ 의 대상은 $\mathcal C$ 의 대상과 같다. 사상의 집합은 다음 집합이다.
 
 $$
 \mathcal C_T(X,Y)=\mathcal C(X,T(Y))
 $$
 
-항등사상은 $\eta_X$ 이고, $f : X \to T(Y)$ 와 $g : Y \to T(Z)$ 의 합성은 다음이다.
+항등사상은 $\eta_X$ 이고, $f : X \to T(Y)$ 와 $g : Y \to T(Z)$ 의 합성은 다음 사상이다.
 
 $$
 g\odot f=\mu_Z\circ T(g)\circ f
@@ -43,8 +43,13 @@ $$
 **Eilenberg–Moore 범주(Eilenberg–Moore category)** $\mathcal C^T$ 의 대상은 $T$ 대수 $(A, a: T(A)\to A)$ 로 다음 두 법칙을 만족하는 것이다.
 
 $$
-a\circ\eta_A=\mathrm{id}\_A,\qquad a\circ\mu_A=a\circ T(a)
+\begin{gathered}
+a\circ\eta_A=1_A\cr
+a\circ\mu_A=a\circ T(a)
+\end{gathered}
 $$
+
+여기서 $1_A$ 는 $A$ 의 항등사상이다.
 
 사상 $(A,a) \to (B,b)$ 는 $h : A \to B$ 로 $h\circ a = b\circ T(h)$ 를 만족하는 것이다. 망각 함자 $G^T : \mathcal C^T \to \mathcal C$ 는 $(A,a)\mapsto A$ 이다. $(T(X), \mu_X)$ 꼴 대수를 **자유대수(free algebra)** 라 하고, $X$ 를 $(T(X), \mu_X)$ 로 보내는 함자를 자유 함자 $F^T$ 라 한다.
 
@@ -52,10 +57,10 @@ $$
 
 ## 비교 함자
 
-분해 $F \dashv G : \mathcal D \to \mathcal C$ 의 counit 을 $\varepsilon$ 이라 할 때, 다음 함자 $K$ 를 **비교 함자(comparison functor)** 라 한다.
+분해 $F \dashv G : \mathcal D \to \mathcal C$ 의 counit 을 $\varepsilon$ 이라 할 때, 대상 $D$ 를 아래 대수로 보내는 함자 $K:\mathcal D\to\mathcal C^T$ 를 **비교 함자(comparison functor)** 라 한다.
 
 $$
-K:\mathcal D\to\mathcal C^T,\qquad D\mapsto\big(G(D),\thinspace G(\varepsilon_D)\big)
+K(D)=\big(G(D),\thinspace G(\varepsilon_D)\big)
 $$
 
 자유군 수반에서 $K$ 는 군 $H$ 를 $H$ 의 원소의 집합과, 원소를 글자로 쓴 낱말을 $H$ 의 곱으로 계산하는 사상의 쌍으로 보낸다.
@@ -70,7 +75,7 @@ monad 의 결합법칙과 단위법칙으로부터 Kleisli 합성 $\odot$ 의 �
 
 $\mathcal C_T$ 는 $\mathrm{Adj}(T)$ 의 시작대상이고 $\mathcal C^T$ 는 종단대상이다. $F_T\dashv G_T$ 와 $F^T\dashv G^T$ 는 수반이고, 비교 함자 $K$ 는 $\mathrm{Adj}(T)$ 의 사상이다.
 
-종단성은 위의 $K$ 가 존재하고 유일함에서 나온다. 조건 $G^TK = G$ 가 $K$ 의 바탕 대상을 $G(D)$ 로, $KF = F^T$ 가 자유대수 위에서의 값을 강제하고 나머지는 자연성으로 결정된다.
+종단성은 위의 $K$ 가 존재하고 유일함에서 나온다. 조건 $G^TK = G$ 가 $K$ 의 바탕 대상을 $G(D)$ 로, $KF = F^T$ 가 자유대수 위의 값을 강제하고 나머지는 자연성으로 결정된다.
 
 시작성도 같은 방식이다. $L : \mathcal C_T \to \mathcal D$ 를 $X \mapsto F(X)$ 로 두면 조건이 이 정의를 강제한다. Kleisli 사상 $f : X \to T(Y)$ 는 $F(X) \to F(Y)$ 로 $\varepsilon_{F(Y)}\circ F(f)$ 를 통해 옮겨진다.
 
@@ -82,13 +87,13 @@ $$
 \mathcal C^T\big((T(X),\mu_X),(T(Y),\mu_Y)\big)\cong\mathcal C(X,T(Y))=\mathcal C_T(X,Y)
 $$
 
-왼쪽에서 오른쪽은 $\eta_X$ 와의 합성이고 오른쪽에서 왼쪽은 확장 연산 $(-)^\ast$ 이며, 두 구성이 서로 역이다.
+왼쪽에서 오른쪽은 $\eta_X$ 를 뒤에서 합성하는 사상이고 오른쪽에서 왼쪽은 확장 연산 $(-)^\ast$ 이며, 두 구성이 서로 역이다.
 
 ## 극한과 쌍대극한
 
-$\mathcal C^T$ 는 $\mathcal C$ 가 가진 모든 극한을 가지며 망각 함자가 그것을 보존하고 반사한다. 대수의 곱은 바탕 대상의 곱에 성분별 구조를 준 것이다. 쌍대극한은 일반적으로 존재가 보장되지 않고, 군의 자유곱이 집합의 합집합과 다른 것이 그 예다.
+$\mathcal C^T$ 는 $\mathcal C$ 가 가진 모든 극한을 가지며 망각 함자가 그것을 보존하고 반사한다. 대수의 곱은 바탕 대상의 곱에 성분별 구조를 준 것이다. 쌍대극한은 일반적으로 존재가 보장되지 않고, 존재해도 망각 함자가 보존하지 않는다. 군의 자유곱이 바탕집합의 서로소 합집합과 다른 것이 그 예다.
 
-$\mathcal C_T$ 는 $\mathcal C$ 의 쌍대극한을 물려받지만 극한은 대개 갖지 못한다.
+$\mathcal C_T$ 는 $\mathcal C$ 의 쌍대곱을 물려받지만 극한은 대개 갖지 못한다.
 
 ## Monadicity
 
@@ -100,7 +105,7 @@ $\mathcal C_T$ 는 $\mathcal C$ 의 쌍대극한을 물려받지만 극한은 �
 |---|---|
 | $\mathbf{Grp}\to\mathbf{Set}$ | 예 |
 | $\mathbf{Ring}\to\mathbf{Set}$ | 예 |
-| $R\text{-}\mathbf{Mod}\to\mathbf{Set}$ | 예 |
+| $R$ 가군의 범주 $\to\mathbf{Set}$ | 예 |
 | $\mathbf{Top}\to\mathbf{Set}$ | 아니오 |
 | $\mathbf{Field}\to\mathbf{Set}$ | 아니오 |
 
@@ -112,7 +117,7 @@ $\mathcal C_T$ 는 $\mathcal C$ 의 쌍대극한을 물려받지만 극한은 �
 
 ## 프로그래밍의 do 표기
 
-Kleisli 범주는 효과를 가진 계산의 범주다. `return` 이 $\eta$ 이고 $\gt\gt =$ 가 확장 연산이며, do 표기는 Kleisli 합성의 연쇄를 명령형처럼 보이게 쓴 문법이다.
+Kleisli 범주는 효과를 가진 계산의 범주다. `return` 이 $\eta$ 이고 `>>=` 가 확장 연산이며, do 표기는 Kleisli 합성의 연쇄를 명령형처럼 보이게 쓴 문법이다.
 
 monad 법칙이 이 표기의 정당성이다. 결합법칙이 do 블록을 어디서 끊어 함수로 빼내도 의미가 같음을, 단위법칙이 `return` 을 넣고 빼도 같음을 보장한다.
 
@@ -128,7 +133,7 @@ Kleisli 범주를 층층이 쌓아 여러 효과를 조합하는 것이 monad �
 
 ## 의미론
 
-부분성, 비결정성, 확률, 상태, 입출력 같은 계산 효과를 monad 로 모형화하면 프로그램의 의미가 Kleisli 사상이 된다. 서로 다른 효과를 같은 틀에서 비교하고 프로그램 변환의 정당성을 범주적 등식으로 환원할 수 있다. Moggi 의 계산의 monad 의미론이며 함수형 언어 설계에 반영되었다.
+부분성, 비결정성, 확률, 상태, 입출력 같은 계산 효과를 monad 로 모형화하면 프로그램의 의미가 Kleisli 사상이 된다. 서로 다른 효과를 같은 틀에서 비교하고 프로그램 변환의 정당성을 범주적 등식으로 환원할 수 있다. Moggi 의 계산의 monad 의미론이며 함수형 언어 설계에 들어갔다.
 
 # 연관 문서
 

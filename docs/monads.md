@@ -8,7 +8,7 @@
 
 수 하나에 수의 목록을 주는 두 함수 $f(n)=\lbrack n,n+1\rbrack$ 과 $g(m)=\lbrack m,10m\rbrack$ 을 이으려 한다. $f(1)=\lbrack 1,2\rbrack$ 은 목록이고 $g$ 는 수를 받으므로 $g(f(1))$ 은 정의되지 않는다.
 
-목록의 원소마다 $g$ 를 적용하면 $\lbrack g(1),g(2)\rbrack=\lbrack\lbrack 1,10\rbrack,\lbrack 2,20\rbrack\rbrack$ 이 나온다. 목록이 두 겹이 되어 $g$ 같은 함수를 다시 이을 수 없으니, 안쪽 목록을 이어 붙여 한 겹의 $\lbrack 1,10,2,20\rbrack$ 으로 만든다. 이 펼치기로 $f$ 와 $g$ 를 이은 함수 $1\mapsto\lbrack 1,10,2,20\rbrack$ 이 정해진다.
+목록의 원소마다 $g$ 를 적용하면 $\lbrack g(1),g(2)\rbrack=\lbrack\lbrack 1,10\rbrack,\lbrack 2,20\rbrack\rbrack$ 이 나온다. 목록이 두 겹이 되어 $g$ 같은 함수를 다시 이을 수 없으니, 안쪽 목록들을 차례로 이어 한 겹의 $\lbrack 1,10,2,20\rbrack$ 으로 만든다. 이 펼치기로 $f$ 와 $g$ 를 이은 함수 $1\mapsto\lbrack 1,10,2,20\rbrack$ 이 정해진다.
 
 펼치기는 두 조건을 지켜야 한다. 목록이 세 겹이면 바깥 두 겹을 먼저 펼치든 안쪽 두 겹을 먼저 펼치든 결과가 같아야 한다. 수 $x$ 를 길이 1 인 목록 $\lbrack x\rbrack$ 으로 감쌌다가 펼치면 아무것도 바뀌지 않아야 한다. 감싸기와 펼치기가 이 두 조건을 지키는 구성을 monad 라 한다.
 
@@ -16,10 +16,13 @@
 
 ## 세 쌍 (T, η, μ)
 
-범주 $\mathcal C$ 위의 **monad** 는 [함자](functors.md) $T : \mathcal C \to \mathcal C$ 와 [자연변환](natural-transformations.md) $\eta : \mathrm{id}\_{\mathcal C} \Rightarrow T$ , $\mu : T \circ T \Rightarrow T$ 로 다음 두 등식을 모든 대상에서 만족하는 것이다.
+범주 $\mathcal C$ 위의 **monad** 는 [함자](functors.md) $T : \mathcal C \to \mathcal C$ 와 [자연변환](natural-transformations.md) $\eta : 1_{\mathcal C} \Rightarrow T$, $\mu : T \circ T \Rightarrow T$ 로 다음 두 등식을 모든 대상에서 만족하는 것이다. 여기서 $1$ 은 항등 함자나 항등 자연변환이다.
 
 $$
-\mu\circ T\mu=\mu\circ\mu T,\qquad \mu\circ T\eta=\mathrm{id}\_T=\mu\circ\eta T
+\begin{gathered}
+\mu\circ T\mu=\mu\circ\mu T\cr
+\mu\circ T\eta=1_T=\mu\circ\eta T
+\end{gathered}
 $$
 
 $\eta$ 를 **unit**, $\mu$ 를 **곱셈(multiplication)** 이라 하고, 첫 등식을 **결합법칙(associativity law)**, 둘째 등식을 **단위법칙(unit law)** 이라 한다. $T\mu$ 는 성분이 $T(\mu_X)$ 인 자연변환이고 $\mu T$ 는 성분이 $\mu_{T(X)}$ 인 자연변환이다. 결합법칙은 같은 $T^3(X) \to T(X)$ 를 만드는 두 방법이 일치한다는 등식이다.
@@ -32,10 +35,13 @@ graph LR
   B -->|"μ"| X
 ```
 
-직관 절의 목록에서 $T(X)=\mathrm{List}(X)$ 는 $X$ 의 원소로 된 유한 목록 전체의 집합이고, $\eta_X$ 는 원소를 길이 1 인 목록으로 감싸며 $\mu_X$ 는 목록의 목록을 이어 붙인다.
+직관 절의 목록에서 $T(X)=\mathrm{List}(X)$ 는 $X$ 의 원소로 된 유한 목록 전체의 집합이고, $\eta_X$ 는 원소를 길이 1 인 목록으로 감싸며 $\mu_X$ 는 목록의 목록을 차례로 잇는다. 두 사상은 예를 들어 다음 값을 낸다.
 
 $$
-\eta_X(x)=\lbrack x\rbrack,\qquad \mu_X\big(\lbrack\lbrack 1,2\rbrack,\lbrack\thinspace\rbrack,\lbrack 3\rbrack\rbrack\big)=\lbrack 1,2,3\rbrack
+\begin{gathered}
+\eta_X(x)=\lbrack x\rbrack\cr
+\mu_X\big(\lbrack\lbrack 1,2\rbrack,\lbrack\thinspace\rbrack,\lbrack 3\rbrack\rbrack\big)=\lbrack 1,2,3\rbrack
+\end{gathered}
 $$
 
 세 겹 목록 $\lbrack\lbrack\lbrack 1\rbrack,\lbrack 2\rbrack\rbrack,\lbrack\lbrack 3\rbrack\rbrack\rbrack$ 에서 $T\mu$ 로 안쪽을 먼저 펼치면 $\lbrack\lbrack 1,2\rbrack,\lbrack 3\rbrack\rbrack$, $\mu T$ 로 바깥을 먼저 펼치면 $\lbrack\lbrack 1\rbrack,\lbrack 2\rbrack,\lbrack 3\rbrack\rbrack$ 이고, 둘 다 $\mu$ 를 거쳐 $\lbrack 1,2,3\rbrack$ 이 된다. 이것이 결합법칙이다.
@@ -46,7 +52,7 @@ $$
 
 | T | 담는 정보 | μ 가 하는 일 |
 |---|---|---|
-| `List` | 결과 여러 개 | 결과 목록의 목록을 이어 붙인다 |
+| `List` | 결과 여러 개 | 결과 목록의 목록을 차례로 잇는다 |
 | $X\mapsto X\sqcup\lbrace\ast\rbrace$ (`Maybe`) | 실패할 수 있음 | 두 겹 가운데 한 겹이라도 실패이면 실패를 준다 |
 | $X \mapsto (X \times S)^S$ | 상태를 읽고 쓰기 | 상태 변화를 순서대로 잇는다 |
 | $X \mapsto$ 확률분포 | 무작위성 | 분포의 혼합을 하나의 분포로 |
@@ -54,10 +60,13 @@ $$
 
 ## T 대수
 
-Monad $T$ 에 대한 **T 대수(T-algebra)** 는 대상 $A$ 와 사상 $a : T(A) \to A$ 로 다음을 만족하는 것이다.
+Monad $T$ 에 대한 **T 대수(T-algebra)** 는 대상 $A$ 와 사상 $a : T(A) \to A$ 로 다음 두 등식을 만족하는 것이다.
 
 $$
-a\circ\eta_A=\mathrm{id}\_A,\qquad a\circ\mu_A=a\circ T(a)
+\begin{gathered}
+a\circ\eta_A=1_A\cr
+a\circ\mu_A=a\circ T(a)
+\end{gathered}
 $$
 
 $a$ 는 쌓아 둔 것을 값 하나로 계산하는 사상이고, 두 조건은 그 계산이 $\eta$ 와 $\mu$ 와 맞는다는 뜻이다. $T$ 대수와 그 사이의 사상들이 이루는 범주를 **Eilenberg–Moore 범주(Eilenberg–Moore category)** $\mathcal C^T$ 라 한다.
@@ -72,29 +81,33 @@ $a$ 는 쌓아 둔 것을 값 하나로 계산하는 사상이고, 두 조건은
 
 ## Kleisli 형태
 
-$\mu$ 대신 확장 연산 $(-)^\ast$ 를 쓰는 동치인 정의가 있다. 대상마다 $\eta_X : X \to T(X)$ 를 주고 각 사상 $f : X \to T(Y)$ 에 $f^\ast : T(X) \to T(Y)$ 를 대응시키되 다음을 요구한다.
+$\mu$ 대신 확장 연산 $(-)^\ast$ 를 쓰는 동치인 정의가 있다. 대상마다 $\eta_X : X \to T(X)$ 를 주고 각 사상 $f : X \to T(Y)$ 에 $f^\ast : T(X) \to T(Y)$ 를 대응시키되 다음 세 등식을 요구한다.
 
 $$
-f^\ast\circ\eta_X=f,\qquad \eta_X^\ast=\mathrm{id}\_{T(X)},\qquad (g^\ast\circ f)^\ast=g^\ast\circ f^\ast
+\begin{gathered}
+f^\ast\circ\eta_X=f\cr
+\eta_X^\ast=1_{T(X)}\cr
+(g^\ast\circ f)^\ast=g^\ast\circ f^\ast
+\end{gathered}
 $$
 
-$T(f) = (\eta \circ f)^\ast$ 와 $\mu = (\mathrm{id}\_{T(X)})^\ast$ 를 정의하면 앞의 정의가 복원되고, 반대로 $f^\ast = \mu \circ T(f)$ 로 두면 이쪽이 복원된다. 직관 절에서 $f$ 와 $g$ 를 이은 함수가 $g^\ast\circ f$ 이고, $g^\ast(\lbrack 1,2\rbrack)=\lbrack 1,10,2,20\rbrack$ 이다. 프로그래밍 언어의 `return` 과 `bind` 가 $\eta$ 와 $(-)^\ast$ 다.
+$T(f) = (\eta \circ f)^\ast$ 와 $\mu = (1_{T(X)})^\ast$ 를 정의하면 앞의 정의가 복원되고, 반대로 $f^\ast = \mu \circ T(f)$ 로 두면 이쪽이 복원된다. 직관 절에서 $f$ 와 $g$ 를 이은 함수가 $g^\ast\circ f$ 이고, $g^\ast(\lbrack 1,2\rbrack)=\lbrack 1,10,2,20\rbrack$ 이다. 프로그래밍 언어의 `return` 과 `bind` 가 $\eta$ 와 $(-)^\ast$ 다.
 
 ## 수반에서 나오는 monad
 
-[수반](adjunctions.md) $F \dashv G$ 에 unit $\eta$ 와 counit $\varepsilon$ 이 있으면 $T = GF$ 와 $\mu = G\varepsilon F$ 가 monad 법칙을 만족한다. 삼각항등식으로부터 단위법칙이 유도되고 $\varepsilon$ 의 자연성으로부터 결합법칙이 유도된다. [자유군](groups.md) 수반의 monad 는 집합에 형식적 낱말을 붙이는 연산, [가군](modules.md)의 자유 수반의 monad 는 형식적 선형결합을 취하는 연산이다.
+[수반](adjunctions.md) $F \dashv G$ 에 unit $\eta$ 와 counit $\varepsilon$ 이 있으면 $T = GF$ 와 $\mu = G\varepsilon F$ 가 monad 법칙을 만족한다. 삼각항등식으로부터 단위법칙이 유도되고 $\varepsilon$ 의 자연성으로부터 결합법칙이 유도된다. [자유군](groups.md) 수반의 monad 는 집합에서 형식적 낱말의 집합을 만드는 연산, [가군](modules.md)의 자유 수반의 monad 는 형식적 선형결합을 취하는 연산이다.
 
 ## monad 의 수반 분해
 
 역방향은 유일하지 않다. $T=GF$ 가 되는 수반 $F\dashv G$ 가 여럿 있고, 그 전체가 하나의 범주를 이루며 양 끝이 있다. 시작대상(initial object)이 사상을 $X\to T(Y)$ 로 바꾼 Kleisli 범주(Kleisli category) $\mathcal C_T$ 이고 종단대상(terminal object)이 Eilenberg–Moore 범주 $\mathcal C^T$ 다. 두 구성과 그 사이의 비교 함자는 [Kleisli 범주와 Eilenberg–Moore 범주](kleisli-eilenberg-moore.md) 문서에 있다.
 
-## 대수 이론으로서의 monad
+## 대수 이론인 monad
 
 `List` 의 $T$ 대수는 결합적 곱과 항등원을 가진 집합, 곧 monoid 다. 집합의 범주 위의 monad 가운데 유한 항수의 연산과 등식으로 주어지는 것들은 대수 구조와 일대일로 대응한다. monoid, 군, 환, 가군, 볼록결합이 모두 어떤 monad 의 대수 범주다. 체는 역원을 부분적으로만 취할 수 있어 등식만으로 서술되지 않으므로 이렇게 나오지 않는다.
 
 ## 쌍대 개념
 
-화살표를 뒤집으면 comonad $(W, \varepsilon : W \Rightarrow \mathrm{id}, \delta : W \Rightarrow W^2)$ 가 된다. monad 가 값을 정보와 함께 담는 쪽이라면 comonad 는 담긴 것에서 값을 꺼내고 담긴 정보를 복제하는 쪽이며, 스트림과 이웃을 보는 계산이 그 예다.
+화살표를 뒤집으면 comonad $(W, \varepsilon : W \Rightarrow 1, \delta : W \Rightarrow W^2)$ 가 된다. monad 가 값을 정보와 함께 담는 쪽이라면 comonad 는 담긴 것에서 값을 꺼내고 담긴 정보를 복제하는 쪽이며, 스트림과 이웃을 보는 계산이 그 예다.
 
 # 활용
 
