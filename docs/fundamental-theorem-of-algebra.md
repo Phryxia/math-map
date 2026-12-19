@@ -36,7 +36,7 @@ $x^4+1$ 은 $\zeta=e^{i\pi/4}$ 로 $(x-\zeta)(x-\zeta^3)(x-\zeta^5)(x-\zeta^7)$ 
 
 d'Alembert 와 Argand 의 증명이다. $\vert z\vert$ 가 크면 $\vert f(z)\vert$ 가 크므로, $\vert f\vert$ 는 충분히 큰 닫힌 원판 안의 어떤 점 $z_0$ 에서 평면 전체의 최솟값을 갖는다.
 
-$f(z_0)\ne 0$ 이라 한다. $z_0$ 에서 전개하면 다음이 나온다. $k\ge 1$ 이고 $c\ne 0$ 이다.
+$f(z_0)\ne 0$ 이라 한다. $z_0$ 에서 전개하면 $k\ge 1$ 과 $c\ne 0$ 에 대해 다음 전개가 나온다.
 
 $$
 f(z_0+h)=f(z_0)+ch^k+O(\vert h\vert^{k+1})
@@ -58,9 +58,9 @@ $f$ 에 근이 없으면 $1/f$ 는 평면 전체에서 정칙이고, $\vert z\ve
 
 이 증명은 해석학의 사실로 실수의 두 성질만 쓴다. 양의 실수는 실수 제곱근을 갖고, 홀수 차수 실계수 다항식은 [중간값 정리](intermediate-value-theorem.md)로 실근을 갖는다.
 
-증명의 요지. 계수를 켤레로 바꾼 다항식 $\bar f$ 에 대해 $f\bar f$ 는 실계수이므로 실계수 다항식만 보면 된다. 그 분해체 $L$ 에 $i$ 를 더한 체의 Galois 군을 $G$ 라 한다. [Sylow 정리](sylow-theorems.md)로 $G$ 의 Sylow $2$ 부분군의 고정체는 $\mathbb R$ 위의 홀수 차수 확대인데, 홀수 차수 실계수 기약다항식은 실근을 가지므로 그 확대는 $\mathbb R$ 자신이고 $G$ 는 $2$ 군이다.
+증명은 실계수 다항식으로 줄이는 데서 시작한다. 계수를 켤레로 바꾼 다항식 $\bar f$ 에 대해 $f\bar f$ 는 실계수이므로 실계수 다항식만 보면 된다. 실계수 다항식 $f$ 에 $x^2+1$ 을 곱한 다항식의 $\mathbb R$ 위 분해체를 $L$ 이라 하면 $L$ 은 $\mathbb C$ 를 포함하고, 그 Galois 군을 $G$ 라 한다. [Sylow 정리](sylow-theorems.md)로 $G$ 의 Sylow $2$ 부분군의 고정체는 $\mathbb R$ 위의 홀수 차수 확대인데, 홀수 차수 실계수 기약다항식은 실근을 가지므로 그 확대는 $\mathbb R$ 자신이고 $G$ 는 $2$ 군이다.
 
-$L\ne\mathbb C$ 이면 [Galois 이론](galois-theory.md)으로 $\mathbb C$ 의 이차 확대가 나오는데, 복소수는 모두 제곱근을 가지므로 이차 확대는 없다[^2]. 같은 증명이 [실폐체](real-closed-fields.md) $F$ 에 대해 $F(i)$ 가 대수적으로 닫혀 있음을 보인다.
+$L\ne\mathbb C$ 이면 $L/\mathbb C$ 의 Galois 군이 자명하지 않은 $2$ 군이라 지표 $2$ 인 부분군을 갖고, [Galois 이론](galois-theory.md)으로 $\mathbb C$ 의 이차 확대가 나온다. 그런데 복소수는 모두 제곱근을 가지므로 이차 확대는 없다[^2]. 같은 증명이 [실폐체](real-closed-fields.md) $F$ 에 대해 $F(i)$ 가 대수적으로 닫혀 있음을 보인다.
 
 ## 실계수 다항식
 
@@ -72,7 +72,8 @@ $L\ne\mathbb C$ 이면 [Galois 이론](galois-theory.md)으로 $\mathbb C$ 의 �
 - [부분분수 분해](partial-fraction-decomposition.md). 실계수 유리함수의 분모를 실수 위의 일차식과 이차식으로 쪼개어, 유리함수의 적분을 로그와 역탄젠트로 적는다.
 - 상수계수 선형 미분방정식. 특성방정식의 근이 복소수 안에 모두 있으므로 해가 $x^ke^{\lambda x}$ 꼴의 결합으로 적힌다.
 
-[^1]: B. Fine, G. Rosenberger, The Fundamental Theorem of Algebra, Springer Undergraduate Texts in Mathematics, 1997 — 최솟값, Liouville, 위상, Galois 이론에 의한 증명.
+[^1]: B. Fine, G. Rosenberger, The Fundamental Theorem of Algebra, Springer Undergraduate Texts in Mathematics, 1997. 최솟값, Liouville, 위상, Galois 이론에 의한 증명을 다룬다.
+
 [^2]: E. Artin 의 증명. S. Lang, Algebra, revised 3rd ed., Springer, Graduate Texts in Mathematics 211 (2002), Chapter VI §2 를 따른다.
 
 # 연관 문서

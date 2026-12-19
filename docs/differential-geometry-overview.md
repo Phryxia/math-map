@@ -54,7 +54,7 @@ graph TD
 먼저 읽을 것: [미분](derivative.md)(해석 개관), [위상 공간](topology.md)(위상 개관). 시작 문서: [다양체](manifolds.md).
 
 - [다양체](manifolds.md): 국소적으로 유클리드 공간인 위상공간과 매끄러운 구조
-- [벡터다발](vector-bundles.md): 점마다 붙인 벡터 공간, 전이함수와 접속, 곡률
+- [벡터다발](vector-bundles.md): 점마다 하나씩 둔 벡터 공간, 전이함수와 접속, 곡률
 - [접다발](tangent-bundle.md): 접공간을 모은 다발, 좌표변환의 [Jacobi 행렬](jacobian-matrix.md)이 전이함수, 평행화 가능성
 - [단위분할](partitions-of-unity.md): 국소에서 정의한 대상을 전역으로 붙이는 매끄러운 무게 함수족
 - [Sard 정리](sard-theorem.md): 매끄러운 사상의 임계값 집합이 측도 $0$ 이라는 정리, 정칙값을 일반적 위치로 고르는 근거
@@ -76,7 +76,7 @@ graph TD
 먼저 읽을 갈래: 다양체와 미분형식. 먼저 읽을 것: [Lie 대수](lie-algebras.md)(대수 개관), [덮개공간](covering-spaces.md), [de Rham 코호몰로지](de-rham-cohomology.md)(위상 개관). 시작 문서: [Lie 군](lie-groups.md).
 
 - [Lie 군](lie-groups.md): 군 구조와 매끄러운 구조를 함께 가진 공간
-  - [Heisenberg 군](heisenberg-group.md): 평면 이동에 휩쓴 넓이를 셋째 좌표로 붙인 3 차원 멱영 Lie 군, 확대와 Carnot–Carathéodory 거리, 반지름의 4 제곱으로 자라는 공의 부피, 이산 군의 4 차 증가
+  - [Heisenberg 군](heisenberg-group.md): 평면 이동에 휩쓴 넓이를 셋째 좌표로 더한 3 차원 멱영 Lie 군, 확대와 Carnot–Carathéodory 거리, 반지름의 4 제곱으로 자라는 공의 부피, 이산 군의 4 차 증가
     - [Carnot 군](carnot-groups.md): 첫 층과 그 괄호로 층을 이룬 Lie 대수를 갖는 군, 층의 차수만큼의 확대, 공과 상자의 비교, 동차 차원, 거의 모든 점에서 존재하는 Pansu 미분
 - [등질공간](homogeneous-spaces.md): 군이 추이적으로 작용하는 다양체, 안정자로 적은 잉여류 공간과 불변 텐서장
 - [접속](connection.md): 다발 단면을 미분하는 규칙, 평행이동과 비틀림, Levi-Civita 접속의 유일성
@@ -98,7 +98,7 @@ graph TD
   - [심플렉틱 적분기](symplectic-integrators.md): 심플렉틱 2형식을 보존하는 수치 사상, leapfrog 와 수정 Hamiltonian 이 주는 유계 에너지 오차
     - [심플렉틱 Runge–Kutta 방법](symplectic-runge-kutta-methods.md): 계수가 bᵢaᵢⱼ + bⱼaⱼᵢ = bᵢbⱼ 를 만족해 한 걸음 사상이 심플렉틱인 Runge–Kutta 방법, 이차 불변량 보존, 양함수 방법의 불가능성, Gauss 방법
       - [분할 Runge–Kutta 방법](partitioned-runge-kutta-methods.md): 위치와 운동량에 다른 Runge–Kutta 계수를 쓰는 방법, 분할 심플렉틱 조건, Lobatto IIIA–IIIB 쌍과 Störmer–Verlet 방법, 분리 가능한 Hamilton 함수의 양함수 심플렉틱 방법
-        - [RATTLE 방법](rattle-method.md): 고정된 거리를 지키는 계를 Störmer–Verlet 걸음과 위치·속도 두 번의 제약 힘 보정으로 푸는 방법, SHAKE 방법, 제약 다양체 위의 심플렉틱성, Lobatto IIIA–IIIB 쌍과의 관계
+        - [RATTLE 방법](rattle-method.md): 고정된 거리를 지키는 계를 Störmer–Verlet 걸음과 위치·속도 두 번의 제약 힘 보정으로 푸는 방법, SHAKE 방법, 제약 다양체 위의 심플렉틱성, Lobatto IIIA–IIIB 쌍과 맺는 관계
 - [적분가능계](integrable-systems.md): 자유도만큼의 대합적 보존량, Arnold–Liouville 정리와 작용-각 좌표
   - [Birkhoff 정규형](birkhoff-normal-form.md): 교란 Hamilton 함수에서 비공명 모드를 소거하는 정준변환, 소분모와 최적 절단
 - [Kolmogorov–Arnold–Moser 정리](kam-theorem.md): 교란에서 살아남는 불변 원환면, Diophantine 조건과 작은 분모
@@ -134,13 +134,13 @@ graph TD
   - [양의 질량 정리](positive-mass-theorem.md): 스칼라 곡률이 음이 아닌 점근적으로 평탄한 3 다양체의 무한원 질량은 음이 아니다, 극소곡면 증명과 스피너 증명
   - [Yamabe 문제](yamabe-problem.md): 등각류 안에서 스칼라 곡률이 상수인 계량의 존재, 임계 Sobolev 지수와 Aubin 판정
   - [Nash 매장 정리](nash-embedding-theorem.md): 모든 Riemann 다양체가 유클리드 공간에 길이를 지키며 놓인다는 정리, 매끄러운 경우의 차원과 C¹ 경우의 Nash–Kuiper 정리
-    - [h 원리](h-principle.md): 도함수 자리를 자유롭게 둔 형식적 해가 실제 해로 변형된다는 성질, Smale–Hirsch 정리와 구면 뒤집기, 넉넉한 관계의 볼록 적분
+    - [h 원리](h-principle.md): 도함수를 자유로운 변수로 둔 형식적 해가 실제 해로 변형된다는 성질, Smale–Hirsch 정리와 구면 뒤집기, 넉넉한 관계의 볼록 적분
 - [Laplace–Beltrami 연산자](laplace-beltrami-operator.md): 계량으로 정의한 기울기의 발산, 콤팩트 다양체의 스펙트럼과 Lichnerowicz·Cheeger 하한, 스펙트럼이 정하는 것
   - [Weyl 법칙](weyl-law.md): 고윳값이 λ 이하인 것의 개수가 부피와 차원으로 정해지는 점근식, 정육면체의 격자점 계산과 Dirichlet–Neumann 괄호 매김, 열 대각합
     - [양자 혼돈](quantum-chaos.md): 측지선 흐름이 혼돈적일 때 Laplace 고윳값의 간격 통계와 고유함수의 분포, Shnirelman 정리
     - [Courant 마디 영역 정리](courant-nodal-domain-theorem.md): k 번째 Dirichlet 고유함수의 마디 영역은 k 개 이하다, 유일 연속 정리를 쓴 증명과 Weyl 법칙과 Faber–Krahn 부등식에서 나오는 Pleijel 정리
       - [Bogomolny–Schmit 추측](bogomolny-schmit-conjecture.md): 혼돈적인 영역의 고유함수가 갖는 마디 영역의 개수를 임계 결합 침투의 클러스터 개수로 예측한 값 (3√3−5)/π 와 Nazarov–Sodin 정리
-    - [Pólya 추측](polya-conjecture.md): Dirichlet 고윳값 개수가 Weyl 주항 이하라는 진술, 평면을 덮는 영역과 공에서의 증명, Li–Yau 부등식
+    - [Pólya 추측](polya-conjecture.md): Dirichlet 고윳값 개수가 Weyl 주항 이하라는 진술, 평면을 덮는 영역과 공에서 성립한다는 증명, Li–Yau 부등식
   - [열핵 전개](heat-kernel-asymptotics.md): 짧은 시간에서 열핵을 시간의 거듭제곱으로 전개한 식, 곡률로 정해지는 계수와 곡면의 [Euler 지표](euler-characteristic.md), Varadhan 공식
     - [제타 정규화 행렬식](zeta-regularized-determinant.md)
     - [등스펙트럼 다양체](isospectral-manifolds.md): 고윳값이 중복도까지 같고 등거리가 아닌 다양체, Milnor 의 16 차원 평탄 원환면과 Sunada 의 Gassmann 삼중쌍, 평면의 등스펙트럼 다각형: 고윳값 zeta 함수의 원점 도함수로 정한 Laplace 작용소의 행렬식, 열핵 전개와 해석적 비틀림
@@ -175,10 +175,10 @@ graph TD
       - [Miyaoka–Yau 부등식](miyaoka-yau-inequality.md): c₁ 이 음인 복소 곡면의 Chern 수가 c₁² ≤ 3c₂ 를 만족하고 등호는 공의 몫뿐이라는 정리, Kähler–Einstein 계량의 곡률 적분으로 보인 증명
       - [극값 Kähler 계량](extremal-kahler-metrics.md): 한 Kähler 류 안에서 스칼라 곡률의 제곱 적분을 가장 작게 하는 계량, 정칙인 곡률 기울기, cscK 계량과 Cauchy–Schwarz 하한, Futaki 불변량과 Matsushima–Lichnerowicz 정리, 한 점에서 부풀린 사영평면의 Calabi 계량, 유일성
   - [K3 곡면](k3-surfaces.md): 어디서도 0 이 아닌 정칙 2 형식을 갖고 정칙 1 형식이 없는 콤팩트 복소곡면, 사차곡면의 19 개 매개변수, Euler 표수 24 와 b₂ = 22, 짝수 단모듈러 K3 격자, 주기와 전역 Torelli 정리, Picard 수. 위상 개관의 교차형식을 먼저 읽는다
-    - [Enriques 곡면](enriques-surfaces.md): 정칙 1, 2 형식이 없고 표준다발의 제곱만 자명한 곡면, 고정점 없는 대합으로 나눈 K3 곡면의 몫, 기본군 Z/2, Euler 표수 12, 격자 U ⊕ E₈(−1), Castelnuovo 판정법으로 본 유리곡면과의 구별
+    - [Enriques 곡면](enriques-surfaces.md): 정칙 1, 2 형식이 없고 표준다발의 제곱만 자명한 곡면, 고정점 없는 대합으로 나눈 K3 곡면의 몫, 기본군 Z/2, Euler 표수 12, 격자 U ⊕ E₈(−1), Castelnuovo 판정법으로 유리곡면과 가르기
 - [지표 정리](index-theorem.md): 타원작용소의 해석적 지표가 위상적 지표와 같다
   - [Riemann–Roch 정리](riemann-roch.md): 곡선 위 선다발의 단면 차원을 세는 공식
-- [K-안정성](k-stability.md): Fano 다양체의 시험 배치마다 붙는 Donaldson–Futaki 불변량의 부호, 토릭 Fano 다양체의 무게중심 판정, Chen–Donaldson–Sun 정리, Fujita–Li 값매김 판정법과 한 점에서 부풀린 사영평면의 β = −4/3, K-모듈라이. 대수 개관의 Fano 다양체를 먼저 읽는다
+- [K-안정성](k-stability.md): Fano 다양체의 시험 배치마다 매겨지는 Donaldson–Futaki 불변량의 부호, 토릭 Fano 다양체의 무게중심 판정, Chen–Donaldson–Sun 정리, Fujita–Li 값매김 판정법과 한 점에서 부풀린 사영평면의 β = −4/3, K-모듈라이. 대수 개관의 Fano 다양체를 먼저 읽는다
   - [Tian α 불변량](tian-alpha-invariant.md): 반표준 인자의 로그 정준 문턱의 하한, 사영직선의 1/2 와 사영평면의 1/3, α > n/(n+1) 이면 Kähler–Einstein 계량이 있다는 Tian 의 판정, Eckardt 점으로 갈리는 삼차곡면의 2/3 과 3/4, 평균 중복도로 정한 δ 불변량과 Blum–Jonsson 부등식
 - [Dirac 작용소](dirac-operator.md): 스피너 다발의 공변미분에 Clifford 곱을 합성한 1 계 작용소, Weitzenböck 공식과 소멸 정리
 
@@ -190,7 +190,7 @@ graph TD
   - [Donaldson 불변량](donaldson-invariants.md): 순간자 모듈라이의 교차수, 대각화 정리와 소실 정리
 - [Seiberg–Witten 이론](seiberg-witten-theory.md): 4 차원 다양체의 $\mathrm{spin}^c$ 구조마다 꼬인 Dirac 방정식과 곡률 방정식을 묶은 모듈라이 공간의 불변량
 - [Chern–Simons 이론](chern-simons.md): 3 차원 다양체 위의 위상적 게이지 이론
-  - [Wess–Zumino–Witten 모형](wess-zumino-witten.md): 경계의 공형장론과의 대응
+  - [Wess–Zumino–Witten 모형](wess-zumino-witten.md): 경계의 공형장론과 맺는 대응
 
 # 연관 문서
 

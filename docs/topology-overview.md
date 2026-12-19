@@ -2,7 +2,7 @@
 
 # 개요
 
-위상수학(topology)은 늘리고 구부려도 변하지 않는 성질을 다루는 분야다. 찰흙으로 빚은 커피잔은 주물러서 도넛으로 만들 수 있지만 공은 구멍이 없어서 도넛으로 만들 수 없다는 것을, 모든 주무르기를 따져 보지 않고 확인하는 것이 물음이다. 두 공간에 주물러도 변하지 않는 수나 군을 붙여, 그 값이 다르면 두 공간이 서로 바뀌지 않는다고 판정한다.
+위상수학(topology)은 늘리고 구부려도 변하지 않는 성질을 다루는 분야다. 찰흙으로 빚은 커피잔은 주물러서 도넛으로 만들 수 있지만 공은 구멍이 없어서 도넛으로 만들 수 없다는 것을, 모든 주무르기를 따져 보지 않고 확인하는 것이 물음이다. 두 공간에 주물러도 변하지 않는 수나 군을 매겨, 그 값이 다르면 두 공간이 서로 바뀌지 않는다고 판정한다.
 
 처음 읽는 사람은 [거리 공간](metric-spaces.md)에서 시작한다.
 
@@ -52,8 +52,8 @@ graph TD
 - [위상군](topological-groups.md): 연산이 연속인 군, 항등원 근방이 위상 전체를 정한다
   - [격자 부분군](lattice-subgroups.md): 몫이 유한 부피인 이산 부분군, 기본 영역과 공부피
 - [Polish 공간](polish-spaces.md): 완비 거리로 위상을 줄 수 있는 가분 공간, Gδ 부분공간과 수열 공간의 연속상, Borel 동형 정리
-- [Smale 말굽](smale-horseshoe.md): 정사각형을 늘이고 접어 다시 얹는 사상, 영영 남는 점들이 이루는 집합과 그 넓이 0, 0 과 1 의 여정으로 만드는 이동 사상과의 켤레, 2ⁿ 개의 주기점과 횡단 호모클리닉 점
-  - [Hénon 사상](henon-map.md): 평면의 점 (x, y) 를 (1−ax²+y, bx) 로 보내는 사상, 넓이를 b 배로 줄이는 Jacobi 행렬식, 안장점과 로지스틱 사상으로의 환원, a 가 클 때의 말굽과 Benedicks–Carleson 의 이상한 끌개
+- [Smale 말굽](smale-horseshoe.md): 정사각형을 늘이고 접어 다시 얹는 사상, 영영 남는 점들이 이루는 집합과 그 넓이 0, 0 과 1 의 여정으로 만드는 이동 사상과 켤레라는 것, 2ⁿ 개의 주기점과 횡단 호모클리닉 점
+  - [Hénon 사상](henon-map.md): 평면의 점 (x, y) 를 (1−ax²+y, bx) 로 보내는 사상, 넓이를 b 배로 줄이는 Jacobi 행렬식, 안장점과 로지스틱 사상으로 줄이기, a 가 클 때의 말굽과 Benedicks–Carleson 의 이상한 끌개
 
 ## 기본군과 덮개공간
 
@@ -62,7 +62,7 @@ graph TD
 - [기본군](fundamental-group.md): 한 점을 지나는 닫힌 경로를 연속 변형으로 동일시해 얻는 군
   - [Seifert–van Kampen 정리](seifert-van-kampen.md): 열린 두 조각의 기본군에서 전체의 기본군을 계산하는 정리
   - [호모토피 동치](homotopy-equivalence.md): 두 합성이 항등사상과 호모토픽한 사상 쌍, 변형 수축과 축약 가능한 공간, 기본군과 호몰로지의 불변성, Whitehead 정리
-- [덮개공간](covering-spaces.md): 경로를 유일하게 올릴 수 있는 사상, 기본군의 부분군과의 대응
+- [덮개공간](covering-spaces.md): 경로를 유일하게 올릴 수 있는 사상, 기본군의 부분군과 맺는 대응
   - [감김수](winding-number.md): 닫힌 경로가 한 점 둘레를 도는 횟수, 각의 올림과 복소적분, 편각 원리
     - [Whitney–Graustein 정리](whitney-graustein-theorem.md): 평면의 정칙 닫힌 곡선이 접선의 회전수로 정칙 호모토피 분류된다는 정리, 8 자 곡선의 회전수 0 과 Hopf 의 회전 정리
 - [호모토피군](homotopy-groups.md): 고차원 구면에서 오는 사상을 연속 변형으로 분류한 군
@@ -96,18 +96,18 @@ graph TD
 먼저 읽을 갈래: 호몰로지와 코호몰로지. 시작 문서: [Brouwer 고정점 정리](brouwer-fixed-point.md).
 
 - [Brouwer 고정점 정리](brouwer-fixed-point.md): 닫힌 공의 연속 자기사상에 고정점이 있다는 정리
-  - [Sperner 보조정리](sperner-lemma.md): 삼각형을 쪼개고 꼭짓점에 이름을 붙여 얻는 조합적 증명
-  - [Kakutani 고정점 정리](kakutani-fixed-point.md): 집합값 사상으로의 확장, 균형의 존재 증명에 쓰인다
+  - [Sperner 보조정리](sperner-lemma.md): 삼각형을 쪼개고 꼭짓점에 이름을 매겨 얻는 조합적 증명
+  - [Kakutani 고정점 정리](kakutani-fixed-point.md): Brouwer 정리를 집합값 사상으로 넓힌 것, 균형의 존재 증명에 쓰인다
   - [Borsuk–Ulam 정리](borsuk-ulam.md): 구면의 연속사상이 대척점 쌍에서 같은 값을 갖는다는 정리
   - [Lefschetz 고정점 정리](lefschetz-fixed-point.md): 유도 준동형의 대각합으로 고정점의 존재를 판정하는 정리
   - [Oliver 고정점 정리](oliver-fixed-point-theorem.md): p-군 정규부분군과 순환 몫을 가진 군이 Z/p-비순환 복합체에 작용하면 고정 부분복합체의 Euler 지표가 1 이라는 정리, Smith 정리와 Hopf 대각합 공식
-  - [Brouwer 차수](brouwer-degree.md): 경계에서 값을 피하는 사상에 붙는 정수, 해를 부호와 함께 센다
+  - [Brouwer 차수](brouwer-degree.md): 경계에서 값을 피하는 사상에 매겨지는 정수, 해를 부호와 함께 센다
 
 ## 다양체와 de Rham 이론
 
 먼저 읽을 갈래: 호몰로지와 코호몰로지. 시작 문서: [다양체](manifolds.md).
 
-- [다양체](manifolds.md): 작은 영역마다 좌표계를 붙여 미적분을 옮기는 공간
+- [다양체](manifolds.md): 작은 영역마다 좌표계를 정해 미적분을 옮기는 공간
   - [털난 공 정리](hairy-ball-theorem.md): 짝수 차원 구면의 접벡터장에 영점이 있다는 정리, 항등사상과 대척사상의 차수 비교
   - [Lusternik–Schnirelmann 범주](lusternik-schnirelmann-category.md): 공간 안에서 줄어드는 열린 집합으로 덮는 최소 개수, 컵 길이 하한, 구면과 [원환면](torus.md)과 사영공간의 값, 매끄러운 함수의 임계점 수의 하한. 미분기하 개관의 Morse 이론을 먼저 읽는다
 - [미분형식](differential-forms.md): 적분 정리 넷을 한 정리로 묶는 반대칭 텐서
@@ -139,10 +139,10 @@ graph TD
 먼저 읽을 갈래: 다양체와 de Rham 이론. 시작 문서: [올화](fibrations.md).
 
 - [올화](fibrations.md): 호모토피를 올릴 수 있는 사상, 올과 밑공간과 전체공간을 잇는 긴 완전열
-  - [Hopf 불변량](hopf-invariant.md): 차원이 다른 구면 사이의 사상에 붙는 정수
+  - [Hopf 불변량](hopf-invariant.md): 차원이 다른 구면 사이의 사상에 매겨지는 정수
   - [스펙트럼 수열](spectral-sequences.md): 페이지를 차례로 고쳐 가며 코호몰로지를 계산하는 도구
   - [Leray–Hirsch 정리](leray-hirsch-theorem.md): 올의 코호몰로지류가 전체공간으로 늘어나면 다발의 코호몰로지가 밑공간과 올의 텐서곱과 가군으로 같다는 정리, 사영다발 공식
-  - [Milnor 올화](milnor-fibration.md): 고립 특이점의 매듭 여집합을 함숫값의 편각으로 가른 올다발, Milnor 올과 모노드로미, 구 μ 개의 한 점 합과의 호모토피 동치, 모노드로미의 특성다항식인 Alexander 다항식, Brieskorn 구면. 먼저 평면 곡선 특이점(대수 개관)을 읽는다
+  - [Milnor 올화](milnor-fibration.md): 고립 특이점의 매듭 여집합을 함숫값의 편각으로 가른 올다발, Milnor 올과 모노드로미, 구 μ 개의 한 점 합과 호모토피 동치라는 것, 모노드로미의 특성다항식인 Alexander 다항식, Brieskorn 구면. 먼저 평면 곡선 특이점(대수 개관)을 읽는다
 - [단순 집합](simplicial-sets.md): 차수마다 단체의 집합과 면 사상을 적은 조합적 자료
   - [Kan 복합체](kan-complexes.md): 모든 뿔이 채워지는 단순 집합, 호모토피를 자료 안에서 끝낸다
 - [Steenrod 연산](steenrod-operations.md): 현수를 지나도 남는 코호몰로지 연산, Adem 관계
@@ -160,12 +160,12 @@ graph TD
 
 먼저 읽을 갈래: 호모토피론의 도구. 시작 문서: [Stiefel–Whitney 류](stiefel-whitney-classes.md).
 
-- [Stiefel–Whitney 류](stiefel-whitney-classes.md): 실 벡터다발에 붙는 계수 2 의 특성류, 방향가능성과 스핀 구조의 판정
+- [Stiefel–Whitney 류](stiefel-whitney-classes.md): 실 벡터다발에 매겨지는 계수 2 의 특성류, 방향가능성과 스핀 구조의 판정
 - [Pontryagin 류](pontryagin-classes.md): 다발을 복소화해 얻는 정수 계수 특성류
-- [Thom 공간](thom-space.md): 섬유마다 무한원점을 붙인 공간, 차수를 랭크만큼 올리는 동형
+- [Thom 공간](thom-space.md): 섬유마다 무한원점을 더한 공간, 차수를 랭크만큼 올리는 동형
 - [코보디즘](cobordism.md): 분리합이 어떤 콤팩트 다양체의 경계가 되는 동치관계
 - [Hirzebruch 부호수 정리](hirzebruch-signature-theorem.md): 부호수를 특성류의 다항식으로 적는 공식
-  - [Novikov 추측](novikov-conjecture.md): 기본군의 분류공간에서 당긴 류와 짝지은 고차 부호수의 호모토피 불변성, Baum–Connes 조립 사상에서의 유도
+  - [Novikov 추측](novikov-conjecture.md): 기본군의 분류공간에서 당긴 류와 짝지은 고차 부호수의 호모토피 불변성, Baum–Connes 조립 사상에서 끌어내기
   - [Rokhlin 정리](rokhlin-theorem.md): 닫힌 매끄러운 4 차원 스핀 다양체의 부호수가 16 의 배수라는 정리, Dirac 지표의 짝수성에 의한 증명, 호몰로지 3 구면의 Rokhlin 불변량
 - [Furuta 10/8 정리](furuta-10-8-theorem.md): 닫힌 매끄러운 스핀 4 다양체에서 둘째 Betti 수가 부호수의 10/8 배에 2 를 더한 값 이상이라는 부등식, Seiberg–Witten 방정식의 Pin(2) 대칭에 의한 증명
 - [곱셈적 종수](multiplicative-genera.md): 멱급수 하나가 정하는 코보디즘 환의 환 준동형
