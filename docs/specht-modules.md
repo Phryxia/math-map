@@ -20,11 +20,13 @@
 
 ## Specht 다항식
 
-$\lambda\vdash n$ 의 Young 도형의 칸에 $1,\dots,n$ 을 한 번씩, 크기 순서 조건 없이 채운 것을 모양 $\lambda$ 의 Young 대각표(Young tableau)라 한다. 대각표 $T$ 의 **Specht 다항식(Specht polynomial)** 은 열마다 그 열의 번호에서 위의 것 $a$ 와 아래의 것 $b$ 를 골라 만든 차 $x_a-x_b$ 를 모두 곱한 것이다.
+$\lambda\vdash n$ 의 Young 도형의 칸에 $1,\dots,n$ 을 한 번씩, 크기 순서 조건 없이 채운 것을 모양 $\lambda$ 의 Young 대각표(Young tableau)라 한다. 대각표 $T$ 의 **Specht 다항식(Specht polynomial)** 은 열마다 그 열의 번호에서 위의 것 $a$ 와 아래의 것 $b$ 를 골라 만든 차 $x_a-x_b$ 를 모두 곱한 다음 다항식이다.
 
 $$
-\Delta_T=\prod_{\text{열 }C}\ \prod_{\substack{a,b\in C\cr a\text{ 가 }b\text{ 위}}}(x_a-x_b)
+\Delta_T=\prod(x_a-x_b)
 $$
+
+곱은 각 열 $C$ 에서 $a$ 가 $b$ 위에 놓인 쌍 $(a,b)$ 전체에 걸친다.
 
 첫 행이 $1,2$ 이고 둘째 행이 $3$ 인 대각표에서 첫 열은 $1,3$ 이므로 $\Delta_T=x_1-x_3$ 이다. 첫 행이 $2,3$ 이고 둘째 행이 $1$ 이면 $\Delta_T=x_2-x_1$ 이다.
 
@@ -38,7 +40,7 @@ $S_n$ 은 다항식환 $\mathbb C\lbrack x_1,\dots,x_n\rbrack$ 에 $x_a\mapsto x
 
 ## 기약표현의 분류
 
-$\lambda$ 가 $n$ 의 분할 전체를 지날 때 $S^\lambda$ 는 서로 동형이 아닌 기약표현이고, $S_n$ 의 복소 기약표현은 이것이 전부다[^2]. 증명의 요지. James 의 부분가군 정리(submodule theorem)로 $S^\lambda$ 의 부분표현은 $0$ 이나 $S^\lambda$ 이고, 지배순서(dominance order)를 써서 $\lambda\ne\mu$ 이면 $S^\lambda\not\cong S^\mu$ 임을 보인다. 기약표현의 수는 [켤레류](conjugacy-classes.md)의 수이고 $S_n$ 의 켤레류는 순환 꼴, 곧 분할과 대응하므로 빠진 기약표현이 없다.
+$\lambda$ 가 $n$ 의 분할 전체를 지날 때 $S^\lambda$ 는 서로 동형이 아닌 기약표현이고, $S_n$ 의 복소 기약표현은 이것이 전부다[^2]. 증명은 James 의 부분가군 정리에서 시작한다. James 의 부분가군 정리(submodule theorem)로 $S^\lambda$ 의 부분표현은 $0$ 이나 $S^\lambda$ 이고, 지배순서(dominance order)를 써서 $\lambda\ne\mu$ 이면 $S^\lambda\not\cong S^\mu$ 임을 보인다. 기약표현의 수는 [켤레류](conjugacy-classes.md)의 수이고 $S_n$ 의 켤레류는 순환 꼴, 곧 분할과 대응하므로 빠진 기약표현이 없다.
 
 ## 표준 기저와 차원
 
@@ -46,11 +48,13 @@ $T$ 가 모양 $\lambda$ 의 표준 Young 대각표 전체를 지날 때 $\Delta
 
 ## 분기 규칙
 
-$S^\lambda$ 를 $n$ 을 고정하는 부분군 $S_{n-1}$ 로 제한하면, $\lambda$ 의 모서리 칸 $c$ 하나를 지운 모양들의 Specht 가군의 직합이 된다. 이것을 분기 규칙(branching rule)이라 한다.
+$S^\lambda$ 를 $n$ 을 고정하는 부분군 $S_{n-1}$ 로 제한하면, $\lambda$ 의 모서리 칸 $c$ 하나를 지운 모양들의 Specht 가군의 직합이 된다. 이것을 분기 규칙(branching rule)이라 하고, 식으로는 다음 동형이다.
 
 $$
-S^\lambda\big\vert\_{S_{n-1}}\cong\bigoplus_{c\ \text{모서리}}S^{\lambda-c}
+\mathop{\mathrm{Res}}\nolimits_{S_{n-1}}S^\lambda\cong\bigoplus S^{\lambda-c}
 $$
+
+직합은 $\lambda$ 의 모서리 칸 $c$ 전체에 걸친다.
 
 $S^{(2,1)}$ 를 $1,2$ 를 맞바꾸는 $S_2$ 로 제한하면 $(x_1-x_3)+(x_2-x_3)$ 은 고정되고 $x_1-x_2$ 는 부호가 바뀐다. 두 모서리를 지운 $(2)$ 와 $(1,1)$ 의 자명표현과 부호표현이다. 차원을 세면 갈고리 길이 공식 문서의 모서리 점화식이 나온다.
 
@@ -60,20 +64,20 @@ $\lambda'$ 을 $\lambda$ 의 켤레 분할이라 하면 $S^{\lambda'}\cong S^\la
 
 ## Frobenius 지표 공식
 
-$S^\lambda$ 의 지표를 $\chi^\lambda$ 라 하고, 순환 꼴이 $\mu$ 인 원소에서의 값을 $\chi^\lambda(\mu)$ 로 쓴다. 멱합 대칭함수 $p_\mu$ 를 [Schur 다항식](schur-polynomials.md)으로 전개한 계수가 지표의 값이다. 이것이 Frobenius 지표 공식(Frobenius character formula)이다.
+$S^\lambda$ 의 지표를 $\chi^\lambda$ 라 하고, 순환 꼴이 $\mu$ 인 원소에서 갖는 값을 $\chi^\lambda(\mu)$ 로 쓴다. 멱합 대칭함수 $p_\mu$ 를 [Schur 다항식](schur-polynomials.md)으로 전개한 계수가 지표의 값이다. 이것이 다음 Frobenius 지표 공식(Frobenius character formula)이다.
 
 $$
-p_\mu=\sum_{\lambda\vdash n}\chi^\lambda(\mu)\thinspace s_\lambda
+p_\mu=\sum\chi^\lambda(\mu)\thinspace s_\lambda
 $$
 
-$n=3$ 이면 다음과 같다.
+합은 $\lambda\vdash n$ 에 걸친다. $n=3$ 이면 다음 세 전개가 된다.
 
 $$
-\begin{aligned}
-p_{(1,1,1)}&=s_{(3)}+2s_{(2,1)}+s_{(1,1,1)}\cr
-p_{(2,1)}&=s_{(3)}-s_{(1,1,1)}\cr
-p_{(3)}&=s_{(3)}-s_{(2,1)}+s_{(1,1,1)}
-\end{aligned}
+\begin{gathered}
+p_{(1,1,1)}=s_{(3)}+2s_{(2,1)}+s_{(1,1,1)}\cr
+p_{(2,1)}=s_{(3)}-s_{(1,1,1)}\cr
+p_{(3)}=s_{(3)}-s_{(2,1)}+s_{(1,1,1)}
+\end{gathered}
 $$
 
 계수를 읽으면 $\chi^{(2,1)}$ 의 값은 항등원, 호환, 3-순환에서 $2,0,-1$ 이다.
@@ -81,11 +85,12 @@ $$
 # 활용
 
 - [지표표](character-table.md). $S_n$ 의 지표표의 행은 $\chi^\lambda$ 이고, 열은 순환 꼴 $\mu$ 다. Frobenius 지표 공식으로 각 칸이 계산된다.
-- [Schur–Weyl 쌍대성](schur-weyl-duality.md). $(\mathbb C^m)^{\otimes n}$ 에서 $S_n$ 쪽의 기약 성분이 $S^\lambda$ 이고, 그 짝이 $\mathrm{GL}\_m$ 의 기약표현이다.
+- [Schur–Weyl 쌍대성](schur-weyl-duality.md). $(\mathbb C^m)^{\otimes n}$ 에서 $S_n$ 쪽의 기약 성분이 $S^\lambda$ 이고, 그 짝이 $\mathrm{GL}(m)$ 의 기약표현이다.
 - [세포대수](cellular-algebras.md). [군환](group-rings.md) $\mathbb Z\lbrack S_n\rbrack$ 의 세포 가군이 정수 위의 Specht 가군이다.
 - 양의 표수의 표현. 표수 $p$ 의 체 위에서는 $S^\lambda$ 가 기약이 아닐 수 있다. 표수 $3$ 에서 $S^{(2,1)}$ 의 원소 $(x_1-x_3)+(x_2-x_3)=x_1+x_2-2x_3$ 은 $x_1+x_2+x_3$ 과 같아 $S_3$ 이 고정하므로 자명표현을 부분표현으로 가진다. James 는 같은 행이 $p$ 개 이상 반복되지 않는 분할 $\lambda$ 마다 $S^\lambda$ 의 몫으로 기약표현 하나를 만들었고, 표수 $p$ 의 기약표현은 이것이 전부다[^2].
 
 [^1]: W. Specht, Die irreduziblen Darstellungen der symmetrischen Gruppe, *Math. Z.* **39** (1935), 696–711.
+
 [^2]: G. D. James, *The Representation Theory of the Symmetric Groups*, Lecture Notes in Math. 682, Springer (1978). B. Sagan, *The Symmetric Group*, 2nd ed., Springer (2001), 2 장.
 
 # 연관 문서

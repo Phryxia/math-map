@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 257 / 296. 다음 문서는 258번 green-functions-finite-groups.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 267 / 296. 다음 문서는 268번 jones-wenzl-idempotents.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -265,6 +265,16 @@
 | category-o | cases, text, qquad, 반지배 무게에서 KL 지표식의 합 범위와 다항식 첨자, Bruhat 지시함수 방향, 큰 사영가군과 Verma 사영의 자리를 바로잡음, 여과 맨 위 몫 |
 | beilinson-bernstein | 겹친 링크 깨짐, 밑줄 이스케이프, text, 정리 표지와 증명 표지, 선다발을 비틀린 D 가군으로 바로잡음, 준위, 와의 제목 |
 | jantzen-filtration | 다음과 같다, 줄 안 합과 곱의 범위, 증명의 요지, 동치 둘, 각주 사이 빈 줄 |
+| green-functions-finite-groups | 밑줄 이스케이프 스물, qquad, 증명의 요지, 다음이 다섯, 줄 안 합, 과의 제목, 표시식 합 범위, 각주 사이 빈 줄 |
+| schubert-calculus | 밑줄 이스케이프, quad, 표시식 뒤 문장 이음, Gr(3,6) 의 42 를 두 줄 직사각형 Catalan 으로 묶던 서술, Schur 사상 방향, 양자 코호몰로지 융합 규칙을 U(k) 레벨 n-k 로 바로잡음 |
+| schur-weyl-duality | 밑줄 이스케이프, qquad, quad, 자리 열하나, 정리 표지, 대시, k=3 에서 중복도 2 가 S3 쪽이 아니라 GL 쪽 표현의 것임을 바로잡음 |
+| brauer-algebras | text, qquad, 밑줄 이스케이프, 자리, 다음과 같다, TL 이 Brauer 의 몫이 아니라 부분대수임을 바로잡음, 분할 대수 차원을 B(2k) 로 |
+| partition-algebras | 밑줄 이스케이프, 정리 표지, 증명의 요지, 동치, 붙이는, WL 비교를 같은 수준이라고 알려진 결과로 약하게 고침 |
+| specht-modules | text, aligned, 밑줄 이스케이프, 증명의 요지, 다음과 같다, 각주 사이 빈 줄 |
+| murnaghan-nakayama-rule | text, qquad, 증명의 요지, 동치, 에서의 넷, 줄 안 합, 증명 절의 s 기호 불일치 |
+| p-cores | 동치 둘, 줄 안 곱, 자리, 다음이, 각주 사이 빈 줄 |
+| broue-conjecture | text, 동치, 밑줄 이스케이프, 각주 위치와 빈 줄 |
+| temperley-lieb-algebras | 밑줄 이스케이프 열넷, qquad, quad, 정리 표지 둘, 증명의 요지 둘, 표시식 뒤 문장 이음, 반단순성 예외값을 2cos(πj/ℓ) 꼴 전체로 바로잡음, 자리 |
 
 ## 남긴 문제
 

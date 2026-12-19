@@ -28,11 +28,13 @@ Brauer 제1 주정리(Brauer's first main theorem)에 따르면, 결손군이 $D
 
 ## 추측
 
-$B$ 가 $kG$ 의 블록이고 결손군 $D$ 가 가환이며 $b$ 가 $kN_G(D)$ 의 Brauer 대응 블록이면, 유한 생성 가군의 유계 유도 범주 사이에 삼각 범주의 동치가 있다.[^1]
+$B$ 가 $kG$ 의 블록이고 결손군 $D$ 가 가환이며 $b$ 가 $kN_G(D)$ 의 Brauer 대응 블록이면, 유한 생성 가군의 유계 유도 범주 사이에 다음 삼각 범주의 동치가 있다[^1].
 
 $$
-D^b(B\text{-}\mathrm{mod})\simeq D^b(b\text{-}\mathrm{mod})
+D^b(\mathrm{mod}\thinspace B)\simeq D^b(\mathrm{mod}\thinspace b)
 $$
+
+여기서 $\mathrm{mod}\thinspace B$ 는 유한 생성 $B$ 가군의 범주다.
 
 이런 동치를 **유도 동치(derived equivalence)** 라 한다. Rickard 의 정리에 따르면 유도 동치는 $B\otimes b^{\mathrm{op}}$ 가군의 복합체 하나, 곧 경사 복합체(tilting complex)로 주어진다.
 
@@ -40,7 +42,7 @@ $$
 
 ## 유도 동치가 보존하는 것
 
-유도 동치인 두 블록은 중심이 동형이고, 단순 가군이 생성하는 [Grothendieck 군](grothendieck-group.md)의 계수가 같다. 그래서 기약 지표의 수 $k(B)=\dim Z(B)$ 와 단순 가군의 수 $l(B)$ 가 같다. 직관 절의 $k=3$, $l=2$ 가 이것이다. 지표 수준에서는 두 블록의 지표군 사이에 부호를 붙인 일대일 대응인 완전 등거리(perfect isometry)가 생긴다.
+유도 동치인 두 블록은 중심이 동형이고, 단순 가군이 생성하는 [Grothendieck 군](grothendieck-group.md)의 계수가 같다. 그래서 기약 지표의 수 $k(B)=\dim Z(B)$ 와 단순 가군의 수 $l(B)$ 가 같다. 직관 절의 $k=3$, $l=2$ 가 이것이다. 지표 수준에서는 두 블록의 지표군 사이에 부호를 매긴 일대일 대응인 완전 등거리(perfect isometry)가 생긴다.
 
 ## 가환이라는 가정
 
@@ -49,11 +51,11 @@ $$
 ## 증명된 경우
 
 - 결손군이 순환군인 블록. Rickard 가 Brauer 나무를 써서 경사 복합체를 만들었다.
-- 대칭군의 블록. 결손군이 가환인 것은 무게 $w$ 가 $p$ 보다 작은 것과 동치다. Chuang–Kessar 는 무게가 $w\lt p$ 인 블록 가운데 Rouquier 블록(Rouquier block)이라 부르는 하나에서 추측이 성립함을 보였고, Chuang–Rouquier 는 무게가 같은 대칭군 블록끼리 모두 유도 동치임을 보였다. 둘을 합치면 대칭군에서 추측이 성립한다.[^2]
+- 대칭군의 블록. 결손군이 가환일 필요충분조건은 무게 $w$ 가 $p$ 보다 작다는 것이다. Chuang–Kessar 는 무게가 $w\lt p$ 인 블록 가운데 Rouquier 블록(Rouquier block)이라 부르는 하나에서 추측이 성립함을 보였고, Chuang–Rouquier 는 무게가 같은 대칭군 블록끼리 모두 유도 동치임을 보였다. 둘을 합치면 대칭군에서 추측이 성립한다[^2].
 
 ## sl₂ 범주화
 
-Chuang–Rouquier 의 증명은 대칭군의 가군 범주들에 $\mathfrak{sl}\_2$ 범주화(sl₂-categorification)를 세운다. 대칭군의 블록들은 [아핀 Lie 대수](affine-lie-algebras.md)의 한 표현의 무게 공간에 대응하고, 무게가 같은 블록은 아핀 Weyl 군의 단순 반사를 거듭해 서로 옮겨진다. 단순 반사 하나마다 $\mathfrak{sl}\_2$ 작용이 있고, 그 반사를 범주 수준에서 실현한 복합체가 이웃한 두 블록의 유도 동치를 준다. 이 복합체를 Rickard 복합체(Rickard complex)라 한다.
+Chuang–Rouquier 의 증명은 대칭군의 가군 범주들에 $\mathfrak{sl}(2)$ 범주화(sl₂-categorification)를 세운다. 대칭군의 블록들은 [아핀 Lie 대수](affine-lie-algebras.md)의 한 표현의 무게 공간에 대응하고, 무게가 같은 블록은 아핀 Weyl 군의 단순 반사를 거듭해 서로 옮겨진다. 단순 반사 하나마다 $\mathfrak{sl}(2)$ 작용이 있고, 그 반사를 범주 수준에서 실현한 복합체가 이웃한 두 블록의 유도 동치를 준다. 이 복합체를 Rickard 복합체(Rickard complex)라 한다.
 
 # 활용
 
@@ -62,6 +64,7 @@ Chuang–Rouquier 의 증명은 대칭군의 가군 범주들에 $\mathfrak{sl}\
 - [p 핵](p-cores.md). 대칭군에서 블록은 p 핵으로, 유도 동치류는 무게로 분류된다.
 
 [^1]: M. Broué, Isométries parfaites, types de blocs, catégories dérivées, *Astérisque* **181–182** (1990), 61–92.
+
 [^2]: J. Chuang, R. Kessar, Symmetric groups, wreath products, Morita equivalences, and Broué's abelian defect group conjecture, *Bull. London Math. Soc.* **34** (2002), 174–184. J. Chuang, R. Rouquier, Derived equivalences for symmetric groups and sl₂-categorification, *Ann. of Math.* **167** (2008), 245–298.
 
 # 연관 문서

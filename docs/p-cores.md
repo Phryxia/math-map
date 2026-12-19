@@ -34,7 +34,7 @@ $$
 
 $\omega_\chi(C)$ 는 $C$ 의 원소 전체의 합이 표현에서 작용하는 스칼라이고, 대수적 정수다. 대칭군에서는 지표값이 정수이므로 $\omega_\chi(C)$ 도 정수다. 대칭군의 두 기약 지표 $\chi,\psi$ 가 모든 켤레류 $C$ 에서 $\omega_\chi(C)\equiv\omega_\psi(C)\pmod p$ 를 만족하면 같은 **p 블록(p-block)** 에 든다고 한다[^1]. 일반 유한군에서는 법 $p$ 대신 $p$ 를 포함하는 대수적 정수환의 극대 아이디얼을 법으로 쓴다.
 
-$S_3$ 의 켤레류 크기는 항등원 $1$, 호환 $3$, 3-순환 $2$ 다. [지표표](character-table.md)에서 다음이 나온다.
+$S_3$ 의 켤레류 크기는 항등원 $1$, 호환 $3$, 3-순환 $2$ 다. [지표표](character-table.md)에서 다음 값이 나온다.
 
 | 지표 | 항등원 | 호환 | 3-순환 |
 | --- | --- | --- | --- |
@@ -50,13 +50,13 @@ $S_3$ 의 켤레류 크기는 항등원 $1$, 호환 $3$, 3-순환 $2$ 다. [지�
 
 분할 $\lambda=(\lambda_1,\dots,\lambda_k)$ 에 대해 $\beta_i=\lambda_i+k-i$ 로 둔 서로 다른 수의 집합을 $\lambda$ 의 $\beta$ 수(beta-numbers)라 한다. $\lambda$ 에서 $p$ 띠를 떼는 것은 $\beta$ 수 하나 $\beta_i$ 를 $\beta_i-p$ 로 바꾸는 것과 같다. 단, $\beta_i-p\ge 0$ 이고 $\beta_i-p$ 가 이미 $\beta$ 수가 아니어야 한다[^2].
 
-수 $0,1,2,\dots$ 를 $p$ 로 나눈 나머지에 따라 $p$ 개의 막대에 꿰고, $\beta$ 수 자리에 구슬을 놓은 것을 주판(abacus)이라 한다. $p$ 띠를 떼는 것은 구슬 하나를 같은 막대에서 한 칸 위로 올리는 것이다. 구슬을 모두 위로 밀어 올리면 $p$ 핵이 나오고, 결과는 올리는 순서와 무관하다. 무게는 구슬이 올라간 칸 수의 합이다.
+수 $0,1,2,\dots$ 를 $p$ 로 나눈 나머지에 따라 $p$ 개의 막대에 꿰고, $\beta$ 수의 위치에 구슬을 놓은 것을 주판(abacus)이라 한다. $p$ 띠를 떼는 것은 구슬 하나를 같은 막대에서 한 칸 위로 올리는 것이다. 구슬을 모두 위로 밀어 올리면 $p$ 핵이 나오고, 결과는 올리는 순서와 무관하다. 무게는 구슬이 올라간 칸 수의 합이다.
 
 $\lambda=(3,2)$, $k=2$ 이면 $\beta$ 수는 $4,2$ 다. $p=2$ 이면 둘 다 나머지 $0$ 의 막대에 있다. $2$ 를 $0$ 으로, $4$ 를 $2$ 로 올리면 $\beta$ 수 $2,0$ 이 남고 분할 $(1)$ 이 된다.
 
 ## 갈고리 길이
 
-$\lambda$ 가 $p$ 핵인 것은 $\lambda$ 의 어느 칸의 갈고리 길이도 $p$ 로 나누어떨어지지 않는 것과 동치다[^2]. 이때 [갈고리 길이 공식](hook-length-formula.md) $f^\lambda=n!/\prod h$ 에서 분모에 $p$ 가 없으므로, $f^\lambda$ 가 $n!$ 과 같은 횟수만큼 $p$ 로 나누어떨어진다.
+$\lambda$ 가 $p$ 핵일 필요충분조건은 $\lambda$ 의 어느 칸의 갈고리 길이도 $p$ 로 나누어떨어지지 않는다는 것이다[^2]. 이때 [갈고리 길이 공식](hook-length-formula.md)은 $f^\lambda$ 를 $n!$ 을 갈고리 길이들의 곱으로 나눈 값으로 주는데, 분모에 $p$ 가 없으므로 $f^\lambda$ 가 $n!$ 과 같은 횟수만큼 $p$ 로 나누어떨어진다.
 
 $(2,1)$ 의 갈고리 길이는 $3,1,1$ 이고 짝수가 없으므로 2 핵이다. $f^{(2,1)}=2$ 와 $3!=6$ 이 모두 $2$ 로 한 번 나누어떨어진다. 계단 꼴 $(k,k-1,\dots,1)$ 의 갈고리 길이는 모두 홀수이고, 2 핵은 계단 꼴뿐이다.
 
@@ -68,7 +68,7 @@ $(3)$ 의 내용은 $0,1,2$ 이고 $(1,1,1)$ 의 내용은 $0,-1,-2$ 다. 법 $2
 
 ## Nakayama 추측
 
-$\chi^\lambda$ 와 $\chi^\mu$ 가 같은 $p$ 블록에 드는 것은 $\lambda$ 와 $\mu$ 의 $p$ 핵이 같은 것과 동치다. Nakayama 가 추측했고[^3] Brauer 와 Robinson 이 증명했다[^4]. 이름은 Nakayama 추측(Nakayama conjecture)으로 남았다. 정의 절의 $S_3$ 표가 $p=2,3$ 에서 이것을 보인다.
+$\chi^\lambda$ 와 $\chi^\mu$ 가 같은 $p$ 블록에 들 필요충분조건은 $\lambda$ 와 $\mu$ 의 $p$ 핵이 같다는 것이다. Nakayama 가 추측했고[^3] Brauer 와 Robinson 이 증명했다[^4]. 이름은 Nakayama 추측(Nakayama conjecture)으로 남았다. 정의 절의 $S_3$ 표가 $p=2,3$ 에서 이것을 보인다.
 
 ## 무게와 결손군
 
@@ -80,10 +80,15 @@ $p$ 블록의 지표들은 $p$ 핵과 함께 무게 $w$ 도 같다. 무게가 $w
 - 분할의 셈. 모든 양의 정수 $n$ 은 $t\ge 4$ 이면 크기가 $n$ 인 $t$ 핵을 가진다[^6]. 증명은 $t$ 핵의 개수의 [생성함수](generating-functions.md)를 [모듈러 형식](modular-forms.md)으로 보고 그 계수가 양수임을 보인다.
 
 [^1]: G. James, A. Kerber, *The Representation Theory of the Symmetric Group*, Addison-Wesley (1981), 6.1 절.
+
 [^2]: G. James, A. Kerber, *The Representation Theory of the Symmetric Group*, Addison-Wesley (1981), 2.7 절과 6.2 절.
+
 [^3]: T. Nakayama, On some modular properties of irreducible representations of a symmetric group I, II, *Jap. J. Math.* **17** (1941), 165–184, 411–423.
+
 [^4]: R. Brauer, On a conjecture by Nakayama, *Trans. Roy. Soc. Canada Sect. III* **41** (1947), 11–19. G. de B. Robinson, On a conjecture by Nakayama, *Trans. Roy. Soc. Canada Sect. III* **41** (1947), 20–25.
+
 [^5]: J. Chuang, R. Rouquier, Derived equivalences for symmetric groups and sl₂-categorification, *Ann. of Math.* **167** (2008), 245–298.
+
 [^6]: A. Granville, K. Ono, Defect zero p-blocks for finite simple groups, *Trans. Amer. Math. Soc.* **348** (1996), 331–347.
 
 # 연관 문서
