@@ -14,23 +14,15 @@
 
 ## 고리와 경로 호모토피
 
-$X$ 를 위상공간, $x_0\in X$ 를 기준점(base point)으로 둔다. $x_0$ 에 기반한 **고리(loop)** 는 [연속함수](continuity.md) $f\colon\lbrack 0,1\rbrack\to X$ 로 $f(0)=f(1)=x_0$ 인 것이다. 두 고리 $f,g$ 가 **경로 호모토피(path-homotopic)** 라는 것은 다음을 만족하는 연속함수 $H$ 가 있다는 것이다.
-
-$$
-H\colon\lbrack 0,1\rbrack\times\lbrack 0,1\rbrack\to X,\quad H(s,0)=f(s),\thinspace H(s,1)=g(s),\thinspace H(0,t)=H(1,t)=x_0
-$$
+$X$ 를 위상공간, $x_0\in X$ 를 기준점(base point)으로 둔다. $x_0$ 에 기반한 **고리(loop)** 는 [연속함수](continuity.md) $f\colon\lbrack 0,1\rbrack\to X$ 로 $f(0)=f(1)=x_0$ 인 것이다. 두 고리 $f,g$ 가 **경로 호모토피(path-homotopic)** 라는 것은 연속함수 $H\colon\lbrack 0,1\rbrack\times\lbrack 0,1\rbrack\to X$ 가 있어 $H(s,0)=f(s)$, $H(s,1)=g(s)$ 이고 모든 $t$ 에서 $H(0,t)=H(1,t)=x_0$ 이라는 것이다.
 
 직관 절의 $H(s,t)=(1-t)f(s)+tx_0$ 는 $\mathbb R^2$ 의 고리 $f$ 와 상수 고리 사이의 경로 호모토피다.
 
 ## 기본군
 
-경로 호모토피는 고리들 사이의 [동치관계](equivalence-relations.md)이고, $f$ 의 동치류를 $\lbrack f\rbrack$ 로 쓴다. 두 고리의 **연접(concatenation)** 은 $f$ 를 두 배 빠르게 돈 뒤 $g$ 를 두 배 빠르게 도는 고리다.
+경로 호모토피는 고리들 사이의 [동치관계](equivalence-relations.md)이고, $f$ 의 동치류를 $\lbrack f\rbrack$ 로 쓴다. 두 고리의 **연접(concatenation)** $f\ast g$ 는 $f$ 를 두 배 빠르게 돈 뒤 $g$ 를 두 배 빠르게 도는 고리다. 곧 $0\le s\le 1/2$ 에서 $f(2s)$, $1/2\le s\le 1$ 에서 $g(2s-1)$ 이다.
 
-$$
-(f\ast g)(s)=\begin{cases} f(2s), & 0\le s\le \tfrac12\cr g(2s-1), & \tfrac12\le s\le 1\end{cases}
-$$
-
-**기본군(fundamental group)** $\pi_1(X,x_0)$ 은 $x_0$ 기반 고리의 동치류 전체에 연산 $\lbrack f\rbrack\cdot\lbrack g\rbrack=\lbrack f\ast g\rbrack$ 를 준 군이다.[^1] 원점을 뺀 평면에서 $f(s)=(\cos 2\pi s,\sin 2\pi s)$ 이면 $f\ast f$ 는 원을 두 번 도는 고리이고, $\lbrack f\rbrack^2=\lbrack f\ast f\rbrack$ 이다.
+**기본군(fundamental group)** $\pi_1(X,x_0)$ 은 $x_0$ 기반 고리의 동치류 전체에 연산 $\lbrack f\rbrack\cdot\lbrack g\rbrack=\lbrack f\ast g\rbrack$ 를 준 군이다[^1]. 원점을 뺀 평면에서 $f(s)=(\cos 2\pi s,\sin 2\pi s)$ 이면 $f\ast f$ 는 원을 두 번 도는 고리이고, $\lbrack f\rbrack^2=\lbrack f\ast f\rbrack$ 이다.
 
 ## 유도 준동형과 단순연결
 
@@ -44,11 +36,11 @@ $$
 
 ## 기준점과 함자성
 
-$X$ 가 경로연결이면 $x_0$ 에서 $x_1$ 로 가는 경로 $\gamma$ 가 $\lbrack f\rbrack\mapsto\lbrack\bar\gamma\ast f\ast\gamma\rbrack$ 로 동형 $\pi_1(X,x_0)\cong\pi_1(X,x_1)$ 을 준다. 그래서 기준점을 생략하고 $\pi_1(X)$ 로 적기도 한다. $(\mathrm{id}\_X)\_\ast$ 는 항등준동형이고 $(k\circ h)\_\ast=k\_\ast\circ h\_\ast$ 이므로 기본군은 점 달린 위상공간의 [범주](category.md)에서 군의 범주로 가는 [함자](functors.md)다. 그러므로 위상동형인 두 공간의 기본군은 동형이다.
+$X$ 가 경로연결이면 $x_0$ 에서 $x_1$ 로 가는 경로 $\gamma$ 가 $\lbrack f\rbrack\mapsto\lbrack\bar\gamma\ast f\ast\gamma\rbrack$ 로 동형 $\pi_1(X,x_0)\cong\pi_1(X,x_1)$ 을 준다. 그래서 기준점을 생략하고 $\pi_1(X)$ 로 적기도 한다. 항등사상이 유도하는 준동형은 항등준동형이고, 합성 $k\circ h$ 가 유도하는 준동형은 $k_\ast\circ h_\ast$ 이므로 기본군은 점 달린 위상공간의 [범주](category.md)에서 군의 범주로 가는 [함자](functors.md)다. 그러므로 위상동형인 두 공간의 기본군은 동형이다.
 
 ## 원의 기본군
 
-원의 기본군은 정수군과 동형이고, 동형사상은 고리에 [감김수](winding-number.md)를 대응시킨다.[^2]
+원의 기본군은 정수군과 동형이고, 동형사상은 고리에 [감김수](winding-number.md)를 대응시킨다[^2].
 
 $$
 \pi_1(S^1)\cong\mathbb{Z}
@@ -69,7 +61,7 @@ $$
 
 ## 2차원 Brouwer 고정점 정리
 
-닫힌 원판 $D^2$ 에서 자신으로 가는 연속사상은 고정점을 가진다.[^3] 고정점이 없으면 각 점 $x$ 에 $f(x)$ 에서 $x$ 로 향하는 반직선이 경계와 만나는 점을 대응시켜 수축(retraction) $r\colon D^2\to S^1$ 을 얻는다. 경계의 포함사상 $i$ 에 대해 $r\circ i=\mathrm{id}\_{S^1}$ 이므로 다음 합성이 항등준동형이다.
+닫힌 원판 $D^2$ 에서 자신으로 가는 연속사상은 고정점을 가진다[^3]. 고정점이 없으면 각 점 $x$ 에 $f(x)$ 에서 $x$ 로 향하는 반직선이 경계와 만나는 점을 대응시켜 수축(retraction) $r\colon D^2\to S^1$ 을 얻는다. 경계의 포함사상 $i$ 에 대해 $r\circ i=1_{S^1}$ 이므로 다음 합성이 항등준동형이다.
 
 $$
 \pi_1(S^1)\xrightarrow{\thinspace i_\ast\thinspace}\pi_1(D^2)\xrightarrow{\thinspace r_\ast\thinspace}\pi_1(S^1)
@@ -90,7 +82,9 @@ $$
 - 덮개공간의 분류. 경로연결, 국소 경로연결, 반국소 단순연결인 공간의 연결 덮개공간은 기본군의 부분군의 [켤레류](conjugacy-classes.md)와 대응한다. 이 대응을 [그래프](graphs.md)의 덮개에 쓰면 자유군의 부분군이 자유군이라는 Nielsen–Schreier 정리(Nielsen–Schreier theorem)가 증명된다.
 
 [^1]: J. R. Munkres, *Topology*, 2nd ed., §51–52 (경로 호모토피와 기본군), §53–54 (피복공간과 올림 보조정리). 같은 내용의 강의노트: A. Landesman, "Notes on the fundamental group". https://people.math.harvard.edu/~landesman/assets/fundamental-group.pdf
+
 [^2]: 원의 기본군이 정수군임을 지수 덮개와 올림 보조정리로 증명한 서술. S. Dooley, "Basic algebraic topology: the fundamental group of a circle", UChicago REU(Research Experiences for Undergraduates). https://www.math.uchicago.edu/~may/VIGRE/VIGRE2011/REUPapers/Dooley.pdf
+
 [^3]: 기본군의 함자 성질로 수축의 부재를 보이고 2차원 Brouwer 정리를 얻는 논법. N. Gill, "The fundamental group and the Brouwer fixed point theorem", UChicago REU. http://math.uchicago.edu/~may/REU2013/REUPapers/Gill.pdf
 
 # 연관 문서
@@ -112,7 +106,7 @@ $$
 - [Seifert–van Kampen 정리](seifert-van-kampen.md)
 - [Brouwer 고정점 정리](brouwer-fixed-point.md)
 
-### 다른 분야에서의 쓰임
+### 다른 분야의 쓰임
 
 - [매듭 불변량](knot-invariants.md)
 - [Riemann–Hilbert 대응](riemann-hilbert-correspondence.md)

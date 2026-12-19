@@ -16,7 +16,7 @@ $I_k$ 들은 한 점 $x$ 로 줄어든다. $x$ 도 덮개의 어느 $U_{i_0}$ �
 
 # 정의
 
-어떤 $R$ 에 대해 $K\subseteq\lbrack -R,R\rbrack^n$ 이면 $K\subseteq\mathbb R^n$ 을 **유계(bounded)** 라 한다. 여집합 $\mathbb R^n\setminus K$ 가 열린집합이면 $K$ 를 **닫힌집합(closed set)** 이라 한다. $K$ 의 점으로 된 수렴하는 [수열의 극한](limits.md)이 모두 $K$ 에 드는 것과 같다.
+어떤 $R$ 에 대해 $K\subseteq\lbrack -R,R\rbrack^n$ 이면 $K\subseteq\mathbb R^n$ 을 **유계(bounded)** 라 한다. 여집합 $\mathbb R^n\setminus K$ 가 열린집합이면 $K$ 를 **닫힌집합(closed set)** 이라 한다. 이 조건은 $K$ 의 점으로 된 수렴하는 [수열의 극한](limits.md)이 모두 $K$ 에 드는 것과 같다.
 
 - $\lbrack 0,1\rbrack$ 은 닫혀 있고 유계다.
 - $(0,1)$ 은 유계이지만 닫혀 있지 않다. $1/n\in(0,1)$ 의 극한 $0$ 이 $(0,1)$ 밖에 있다.
@@ -26,25 +26,21 @@ $I_k$ 들은 한 점 $x$ 로 줄어든다. $x$ 도 덮개의 어느 $U_{i_0}$ �
 
 ## 정리의 진술
 
-$\mathbb R^n$ 의 부분집합 $K$ 에 대해 다음이 성립한다[^1].
+$\mathbb R^n$ 의 부분집합 $K$ 가 콤팩트할 필요충분조건은 $K$ 가 닫혀 있고 유계라는 것이다[^1].
 
-$$
-K\thickspace \text{콤팩트}\iff K\thickspace \text{닫혀 있고 유계}
-$$
+$(0,1)$ 은 구간 $(1/n,1)$ ($n\ge2$) 들로 된 덮개에 유한 부분덮개가 없고, $\lbrack 0,\infty)$ 는 구간 $(-1,n)$ ($n\ge1$) 들로 된 덮개에 유한 부분덮개가 없다.
 
-$(0,1)$ 은 덮개 $\lbrace(1/n,1)\rbrace\_{n\ge2}$ 에 유한 부분덮개가 없고, $\lbrack 0,\infty)$ 는 덮개 $\lbrace(-1,n)\rbrace\_{n\ge1}$ 에 유한 부분덮개가 없다.
-
-## 증명의 요지
+## 증명
 
 닫힘과 유계에서 콤팩트성이 나오는 방향은 구간 반분과 같은 논증을 $n$ 차원에서 쓴다. 상자 $\lbrack -R,R\rbrack^n$ 을 각 변의 중점으로 $2^n$ 개로 쪼개고 유한 개로 덮이지 않는 조각을 고르기를 되풀이한다. 상자가 콤팩트하면 그 닫힌 부분집합인 $K$ 도 콤팩트하다.
 
 거꾸로 $K$ 가 콤팩트하면 반지름 $m=1,2,\dots$ 인 공들의 덮개에서 유한 부분덮개를 뽑아 $K$ 가 유계임을 얻는다. $\mathbb R^n$ 이 Hausdorff 공간(Hausdorff space)이므로 콤팩트 부분집합은 닫혀 있다.
 
-## 점열 조건과의 동치
+## 점열 콤팩트성으로 증명하기
 
 $K$ 가 닫혀 있고 유계이면 $K$ 의 수열은 유계이므로 [Bolzano–Weierstrass 정리](bolzano-weierstrass.md)가 수렴하는 부분수열을 준다. $K$ 가 닫혀 있어 그 극한이 $K$ 에 있으므로 $K$ 는 점열 콤팩트다. 거리 공간에서 점열 콤팩트와 콤팩트가 동치이므로 이 경로로도 정리가 증명된다.
 
-## 일반 거리 공간에서의 실패
+## 일반 거리 공간의 반례
 
 유리수 공간 $\mathbb Q$ 에서 $\mathbb Q\cap\lbrack 0,1\rbrack$ 은 닫혀 있고 유계이지만 콤팩트가 아니다. $\sqrt2/2$ 로 다가가는 수열이 $\mathbb Q$ 안에 극한을 갖지 않으므로 점열 콤팩트가 아니다.
 
@@ -52,7 +48,7 @@ $K$ 가 닫혀 있고 유계이면 $K$ 의 수열은 유계이므로 [Bolzano–
 
 ## 증명 강도
 
-[역수학](reverse-mathematics.md)에서 닫힌 유계 구간의 이 정리는 [2차 산술](second-order-arithmetic.md)의 체계 $\mathrm{WKL}\_0$ 와 동치다[^2]. 그 체계의 공리가 [약한 König 보조정리](weak-konig-lemma.md), 곧 무한한 2진 나무에 무한 경로가 있다는 진술이다. 반분으로 만든 구간의 열이 2진 나무의 경로에 대응한다.
+[역수학](reverse-mathematics.md)에서 닫힌 유계 구간에 대한 이 정리는 기본 체계 $\mathrm{RCA_0}$ 위에서 [2차 산술](second-order-arithmetic.md)의 체계 $\mathrm{WKL_0}$ 와 동치다[^2]. 그 체계의 공리가 [약한 König 보조정리](weak-konig-lemma.md), 곧 무한한 2진 나무에 무한 경로가 있다는 진술이다. 반분으로 만든 구간의 열이 2진 나무의 경로에 대응한다.
 
 # 활용
 
@@ -62,7 +58,7 @@ $K$ 가 닫혀 있고 유계이면 $K$ 의 수열은 유계이므로 [Bolzano–
 
 [^1]: W. Rudin, *Principles of Mathematical Analysis*, 3rd ed., Theorem 2.41.
 
-[^2]: S. G. Simpson, *Subsystems of Second Order Arithmetic*, 2nd ed., Theorem IV.1.2 — 닫힌 유계 구간의 덮개 콤팩트성과 약한 König 보조정리의 동치.
+[^2]: S. G. Simpson, *Subsystems of Second Order Arithmetic*, 2nd ed., Theorem IV.1.2 에서 닫힌 유계 구간의 덮개 콤팩트성이 약한 König 보조정리와 동치임을 보인다.
 
 # 연관 문서
 

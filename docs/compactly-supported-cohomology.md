@@ -8,21 +8,21 @@
 
 $\mathbb R$ 은 1 차원 유향 다양체이고 호몰로지는 $H_0=\mathbb Z$, $H_1=0$ 이며 [코호몰로지](cohomology.md)도 $H^0=\mathbb Z$, $H^1=0$ 이다. 닫힌 다양체에서 성립하는 [Poincaré 쌍대성](poincare-duality.md)이 $H^0\cong H_1$ 을 요구하면 $\mathbb Z$ 와 $0$ 을 같다고 해야 하므로 어긋난다. 기본류가 있어야 쌍대성 사상을 세우는데 $H_1(\mathbb R)=0$ 이라 기본류가 없다.
 
-$\mathbb R$ 위의 1 형식 $f\thinspace dx$ 를 지지가 콤팩트한 것으로 한정해 본다. 이것이 지지가 콤팩트한 함수의 미분 $dg$ 이면 $\int\_{\mathbb R}f\thinspace dx=g(\infty)-g(-\infty)=0$ 이다. 거꾸로 적분이 $0$ 이면 $g(x)=\int\_{-\infty}^xf$ 가 지지가 콤팩트하다. 그래서 적분이 콤팩트 지지 1 형식의 공간을 정확한 것으로 나눈 몫에서 $\mathbb R$ 로 가는 동형을 주고, 1 차에서 $0$ 이 아닌 군이 나온다.
+$\mathbb R$ 위의 1 형식 $f\thinspace dx$ 를 지지가 콤팩트한 것으로 한정해 본다. 이것이 지지가 콤팩트한 함수의 미분 $dg$ 이면 $\mathbb R$ 전체에서 $f$ 를 적분한 값은 $g(\infty)-g(-\infty)=0$ 이다. 거꾸로 적분이 $0$ 이면, $g(x)$ 를 $-\infty$ 에서 $x$ 까지 $f$ 를 적분한 값으로 둘 때 $g$ 는 지지가 콤팩트하다. 그래서 적분이 콤팩트 지지 1 형식의 공간을 정확한 것으로 나눈 몫에서 $\mathbb R$ 로 가는 동형을 주고, 1 차에서 $0$ 이 아닌 군이 나온다.
 
 # 정의
 
 ## 직접극한 정의
 
-$X$ 를 국소 콤팩트 Hausdorff 공간이라 한다. 콤팩트 부분집합들을 포함으로 순서 짓고 다음 직접극한을 **콤팩트 지지 코호몰로지** 라 한다.[^1]
+$X$ 를 국소 콤팩트 Hausdorff 공간이라 한다. 콤팩트 부분집합들을 포함으로 순서 짓고 다음 직접극한을 **콤팩트 지지 코호몰로지** 라 한다[^1].
 
 $$
-H_c^k(X;R)=\varinjlim\_{K\subset X}H^k(X,X\setminus K;R)
+H_c^k(X;R)=\varinjlim H^k(X,X\setminus K;R)
 $$
 
-$K\subset K'$ 에서 $H^k(X,X\setminus K)\to H^k(X,X\setminus K')$ 이 유도되고, 극한은 이 사상들에 대한 것이다.
+극한은 $X$ 의 콤팩트 부분집합 $K$ 에 걸친다. $K\subset K'$ 에서 $H^k(X,X\setminus K)\to H^k(X,X\setminus K')$ 이 유도되고, 극한은 이 사상들에 대한 것이다.
 
-$X=\mathbb R$ 에서 $K=\lbrack -a,a\rbrack$ 로 잡으면 $\mathbb R\setminus K$ 는 반직선 둘이다. 쌍의 긴 [완전열](exact-sequences.md)은 다음과 같다.
+$X=\mathbb R$ 에서 $K=\lbrack -a,a\rbrack$ 로 잡으면 $\mathbb R\setminus K$ 는 반직선 둘이다. 쌍의 긴 [완전열](exact-sequences.md)에서 다음 부분을 본다.
 
 $$
 H^0(\mathbb R)\to H^0(\mathbb R\setminus K)\to H^1(\mathbb R,\mathbb R\setminus K)\to H^1(\mathbb R)=0
@@ -50,7 +50,7 @@ $X$ 가 콤팩트이면 $K=X$ 가 극한의 최대 원소이므로 $H_c^k(X;R)=H
 
 ## 유클리드 공간
 
-$H_c^k(\mathbb R^n;R)$ 은 $k=n$ 에서 $R$ 이고 나머지 차수에서 $0$ 이다. 정의의 극한에서 $K$ 를 공으로 잡으면 $H^k(\mathbb R^n,\mathbb R^n\setminus K)$ 이 $H^k$ 의 축소된 구면 코호몰로지와 같아지고, 포함사상이 유도하는 사상이 모두 동형이기 때문이다.
+$H_c^k(\mathbb R^n;R)$ 은 $k=n$ 에서 $R$ 이고 나머지 차수에서 $0$ 이다. 정의의 극한에서 $K$ 를 공으로 잡으면 $H^k(\mathbb R^n,\mathbb R^n\setminus K;R)$ 이 구면의 축소 코호몰로지 $\tilde H^{k-1}(S^{n-1};R)$ 과 같아지고, 포함사상이 유도하는 사상이 모두 동형이기 때문이다.
 
 보통 코호몰로지는 $k=0$ 에서만 $R$ 이므로 두 이론이 다르다.
 
@@ -64,7 +64,7 @@ $$
 
 ## 비콤팩트 쌍대성
 
-$M$ 이 유향 $n$ 차원 다양체이면 콤팩트가 아니어도 모든 $k$ 에서 $H_c^k(M;R)\cong H\_{n-k}(M;R)$ 다.
+$M$ 이 유향 $n$ 차원 다양체이면 콤팩트가 아니어도 모든 $k$ 에서 $H_c^k(M;R)\cong H_{n-k}(M;R)$ 다.
 
 $M=\mathbb R^n$ 에서 좌변은 $k=n$ 에서 $R$ 이고 우변은 $H_0=R$ 이므로 양쪽이 맞는다.
 
@@ -72,7 +72,7 @@ $M=\mathbb R^n$ 에서 좌변은 $k=n$ 에서 $R$ 이고 우변은 $H_0=R$ 이�
 
 - Poincaré 쌍대성 정리의 증명이 이 이론으로 진술을 넓혀 열린 집합마다 귀납을 돌린다. 좌표 근방에서 확인한 뒤 Mayer–Vietoris 열과 직접극한으로 전체로 옮긴다.
 - [층 코호몰로지](sheaf-cohomology.md)에서 콤팩트 지지 코호몰로지가 고유 직상 함자(proper direct image functor)의 유도 함자(derived functor)로 나온다. Verdier 쌍대성(Verdier duality)은 Poincaré 쌍대성을 층에 대해 일반화한 것이다.
-- 비콤팩트 다양체의 Euler 표수를 콤팩트 지지 코호몰로지의 교대합으로 정의한다. 이 정의는 열린 집합으로 자르면 더해지므로 포함–배제가 성립한다.
+- 비콤팩트 다양체의 Euler 지표를 콤팩트 지지 코호몰로지의 교대합으로 정의한다. 이 정의는 열린 집합으로 자르면 더해지므로 포함–배제가 성립한다.
 
 [^1]: A. Hatcher, *Algebraic Topology*, Cambridge University Press (2002), 3.3절. 콤팩트 지지 코호몰로지의 정의, 유클리드 공간의 계산과 비콤팩트 쌍대성 정리가 이 절에 있다.
 
