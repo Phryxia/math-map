@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 207 / 296. 다음 문서는 208번 unipotent-characters.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 217 / 296. 다음 문서는 218번 varignon-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -215,6 +215,16 @@
 | morley-trisector-theorem | 인라인 분수, 붙은, 와의, 다음과 같다, 좌표와 변 길이 수치 확인 |
 | tropical-varieties | 밑줄 이스케이프, 인라인 합, max 와 bigcap 첨자, 자리, 와의, 각주 사이 빈 줄 |
 | twisted-chevalley-groups | 밑줄 이스케이프와 군 괄호, 다음과 같다, 각주 위치, qquad 와 곱 첨자 표시식 분리 |
+| unipotent-characters | 밑줄 이스케이프와 GL 괄호, qquad, 표시 합과 곱의 첨자, 인라인 합과 곱, 위수의 p' 부분을 말로, Ind 연산자, 각주 위치, 붙은 이름 |
+| universal-enveloping-algebra | sl 괄호, 대괄호, tfrac 과 인라인 분수, 인라인 직합, 표시 합 첨자, 정리 표지, 다음이, 자리 |
+| highest-weight-modules | sl 괄호, 대괄호, qquad 와 직합 첨자, 인라인 직합 둘과 곱, 정리 표지 셋, 다음이, 자리, 분류 정리를 최고무게 정리로 바로잡음, 국소 멱영 |
+| harish-chandra-isomorphism | sl 괄호, tfrac 과 인라인 분수, 정리와 따름정리 표지, 증명의 요지, 자리, 성분으로의, 점작용 용어 통일 |
+| lie-algebra-cohomology | 대괄호, qquad, aligned 를 gathered 로, 합 첨자, Ext 와 Hom 과 ad 연산자, 정리 표지, 동치다, 각주 사이 빈 줄 |
+| levi-decomposition | sl 과 gl 과 SL 괄호, 대괄호, 다음과 같다 셋, 정리 표지 둘, 증명의 요지 |
+| ado-theorem | ad 연산자, 대괄호, quad 표시식, 정리 표지, 증명의 요지 제목, 딸림표현과의, GL 과 SL 괄호 |
+| quantum-groups | 한 줄 표시식 넷과 표시식 뒤 이어지는 문장, qquad, 정의와 정리 표지, R 행렬 고윳값을 성분 교환 합성으로 바로잡음, 1 의 거듭제곱근에서 ℓ 홀수 조건, 쌍대 Coxeter 수, 준위, 에서의, 각주 사이 빈 줄 |
+| van-aubel-theorem | 밑줄 이스케이프, 붙인, 증명의 요지 |
+| petr-douglas-neumann-theorem | 밑줄 이스케이프, quad 와 tfrac 표시식, 합 첨자, 다음과 같이, 증명의 요지 |
 
 ## 남긴 문제
 
