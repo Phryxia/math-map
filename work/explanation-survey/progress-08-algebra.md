@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 277 / 296. 다음 문서는 278번 topos-theory.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 287 / 296. 다음 문서는 288번 algebraic-closure.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -285,6 +285,16 @@
 | kleisli-eilenberg-moore | 표시식 소개 문장, T-대수 표시식, 비교 함자 식, 쌍대극한 서술 바로잡음, 되었다 |
 | representable-functors | 1_A 표기, Hom 첨자, 동치, groupoid 서술 |
 | algebraic-stacks | 밑줄 이스케이프, text, 동치, 붙, 에서의, 다음을, 각주 빈 줄, Deligne–Mumford 판정 조건을 기하적 점의 유한 축소 자기동형군으로 바로잡음 |
+| topos-theory | 앰퍼샌드 배열 표시식을 당김 동형으로, ∎ 증명을 Paré 의 모나드 함자 논법으로 바로잡음, Kripke 의미론은 부분순서, 불 토포스 조건, 자리 |
+| thoma-theorem | 밑줄 이스케이프, qquad, 정리 표지, 증명의 요지, 인라인 합, 표시식 극한 첨자, 에서의, 동치, 각주 빈 줄 |
+| infinite-unitary-group-characters | 밑줄 이스케이프, aligned, tfrac, qquad, 정리 표지, 증명의 요지, 인라인 합과 합집합, 동치, 각주 빈 줄 |
+| zariski-decomposition | 정리 표지, 증명의 요지, 인라인 직합, 극한 첨자, 음의 부분을 (−1) 곡선만이 아닌 예외 곡선 전체로, 꽃잎 변환을 flip 으로 바로잡음 |
+| zassenhaus-formula | 밑줄 이스케이프, qquad, 인라인 분수, 대괄호, 각주 위치, 와의 |
+| zero-dimensional-ideals | 밑줄 이스케이프, 정리 표지 넷, 증명의 요지 둘, 인라인 곱, 유한성 판정의 단항식 순서 조건, Bézout 의 아핀 교점 조건, 각주 빈 줄 |
+| bernstein-kushnirenko | qquad, 인라인 합, in_w 첨자, 정리 진술 문장, 와의, 붙, 각주 위치와 빈 줄 |
+| fglm-algorithm | 밑줄 이스케이프, 정리 표지, 증명의 요지, 인라인 합 |
+| homotopy-continuation | qquad, 정리 표지, 증명의 요지, γ 가 음의 실수여도 최고차 계수가 0 이 됨을 넣어 나쁜 반직선을 바로잡음, 붙, 각주 위치와 빈 줄 |
+| sparse-resultant | 밑줄 이스케이프, qquad, 정리 표지, 고전 종결식이 일차식 예에서 같다는 점과 정사각형 예 추가, 근의 곱 공식 상수를 계수의 식으로, Newton 다면체와 Canny–Emiris 행렬식 서술 바로잡음 |
 
 ## 남긴 문제
 
