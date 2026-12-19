@@ -42,7 +42,7 @@ $\mathbb R^n$ 에서 $\mathbb R^n$ 으로 가는 사상의 [Brouwer 차수](brou
 
 $\mathbb R^m$ 과 $\mathbb R^n$ 이 위상동형이면 $m=n$ 이다. 이것을 **차원 불변성(invariance of dimension)** 이라 한다.
 
-증명의 요지. $m\lt n$ 이고 $h:\mathbb R^n\to\mathbb R^m$ 이 위상동형사상이라 하자. $\mathbb R^m$ 을 $\mathbb R^n$ 의 처음 $m$ 개 좌표로 넣는 포함사상 $\iota$ 와 합성한 $\iota\circ h$ 는 $\mathbb R^n$ 에서 $\mathbb R^n$ 으로 가는 단사 연속사상이다. 영역 불변성으로 상 $\iota(\mathbb R^m)$ 은 $\mathbb R^n$ 에서 열려 있어야 하지만, 마지막 좌표가 $0$ 인 점들의 집합은 열린 집합이 아니다.
+증명은 귀류법이다. $m\lt n$ 이고 $h:\mathbb R^n\to\mathbb R^m$ 이 위상동형사상이라 하자. $\mathbb R^m$ 을 $\mathbb R^n$ 의 처음 $m$ 개 좌표로 넣는 포함사상 $\iota$ 와 합성한 $\iota\circ h$ 는 $\mathbb R^n$ 에서 $\mathbb R^n$ 으로 가는 단사 연속사상이다. 영역 불변성으로 상 $\iota(\mathbb R^m)$ 은 $\mathbb R^n$ 에서 열려 있어야 하지만, 마지막 좌표가 $0$ 인 점들의 집합은 열린 집합이 아니다.
 
 Cantor 는 $\mathbb R$ 에서 $\mathbb R^2$ 로 가는 전단사를 만들었고, [공간 채움 곡선](space-filling-curves.md)인 Peano 곡선은 구간에서 정사각형으로 가는 연속 전사다. 두 사상 가운데 어느 것도 위상동형사상이 아니므로 차원 불변성과 모순되지 않는다.
 
@@ -65,6 +65,7 @@ $S^n$ 에서 $\mathbb R^n$ 으로 가는 단사 연속사상은 존재하지 않
 - 전사성 증명. [Teichmüller 정리](teichmuller-theorem.md)에서 Bers 의 논법은 이차 미분 공간의 열린 단위공에서 차원이 같은 [Teichmüller 공간](teichmuller-space.md)으로 가는 사상 $\Phi$ 가 단사, 연속, 고유(proper)임을 보인다. 영역 불변성으로 상이 열려 있고 고유성으로 상이 닫혀 있으므로, Teichmüller 공간이 연결이라는 것과 함께 $\Phi$ 가 전사다.
 
 [^1]: A. Hatcher, *Algebraic Topology*, Cambridge University Press, 2002, 2B 절 Proposition 2B.1 과 Theorem 2B.3.
+
 [^2]: J. Schauder, "Invarianz des Gebietes in Funktionalräumen", Studia Mathematica 1 (1929), 123–139.
 
 # 연관 문서

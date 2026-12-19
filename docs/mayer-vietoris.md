@@ -14,26 +14,29 @@
 
 ## 작은 사슬 복합체
 
-$X=A\cup B$ 가 열린집합 $A$ 와 $B$ 의 합집합일 때, 특이 사슬 복합체 $C\_\ast(X)$ 안에서 상이 $A$ 에 들어가는 특이 단체와 $B$ 에 들어가는 특이 단체가 생성하는 부분복합체를 다음으로 쓴다.
+$X=A\cup B$ 가 열린집합 $A$ 와 $B$ 의 합집합일 때, 특이 사슬 복합체 $C_\ast(X)$ 안에서 상이 $A$ 에 들어가는 특이 단체와 $B$ 에 들어가는 특이 단체가 생성하는 부분복합체를 다음 기호로 쓴다.
 
 $$
-C\_\ast^{A,B}(X)=C\_\ast(A)+C\_\ast(B)
+C_\ast^{A,B}(X)=C_\ast(A)+C_\ast(B)
 $$
 
-직관 절의 구면에서 구면 전체로 가는 특이 2 단체는 $C\_2^{A,B}(S^2)$ 에 들지 않고, 북반구 안의 특이 단체와 남반구 안의 특이 단체의 합은 $C\_2^{A,B}(S^2)$ 에 든다.
+직관 절의 구면에서 구면 전체로 가는 특이 2 단체는 $C_2^{A,B}(S^2)$ 에 들지 않고, 북반구 안의 특이 단체와 남반구 안의 특이 단체의 합은 $C_2^{A,B}(S^2)$ 에 든다.
 
 ## Mayer–Vietoris 열
 
-포함사상에서 오는 두 사슬 사상을 다음으로 둔다.
+포함사상에서 오는 다음 두 사슬 사상을 둔다.
 
 $$
-\varphi(c)=(c,-c),\qquad \psi(a,b)=a+b
+\begin{gathered}
+\varphi(c)=(c,-c)\cr
+\psi(a,b)=a+b
+\end{gathered}
 $$
 
-순환 $z\in C\_n^{A,B}(X)$ 를 $z=a+b$ ($a$ 는 $A$ 의 사슬, $b$ 는 $B$ 의 사슬) 로 쓰면 $\partial a=-\partial b$ 는 $A\cap B$ 의 순환이다. 그 호몰로지류를 $\partial\lbrack z\rbrack$ 로 두어 얻는 $\partial\colon H\_n(X)\to H\_{n-1}(A\cap B)$ 를 **연결 준동형(connecting homomorphism)** 이라 하고, $\varphi\_\ast$, $\psi\_\ast$, $\partial$ 로 이은 다음 열을 **Mayer–Vietoris 열** 이라 한다.
+순환 $z\in C_n^{A,B}(X)$ 를 $z=a+b$ ($a$ 는 $A$ 의 사슬, $b$ 는 $B$ 의 사슬) 로 쓰면 $\partial a=-\partial b$ 는 $A\cap B$ 의 순환이다. 그 호몰로지류를 $\partial\lbrack z\rbrack$ 로 두어 얻는 $\partial\colon H_n(X)\to H_{n-1}(A\cap B)$ 를 **연결 준동형(connecting homomorphism)** 이라 하고, $\varphi_\ast$, $\psi_\ast$, $\partial$ 로 이은 다음 열을 **Mayer–Vietoris 열** 이라 한다.
 
 $$
-\cdots\to H\_n(A\cap B)\xrightarrow{\varphi\_\ast}H\_n(A)\oplus H\_n(B)\xrightarrow{\psi\_\ast}H\_n(X)\xrightarrow{\partial}H\_{n-1}(A\cap B)\to\cdots\to H\_0(X)\to 0
+\cdots\to H_n(A\cap B)\xrightarrow{\varphi_\ast}H_n(A)\oplus H_n(B)\xrightarrow{\psi_\ast}H_n(X)\xrightarrow{\partial}H_{n-1}(A\cap B)\to\cdots\to H_0(X)\to 0
 $$
 
 직관 절의 구면에서 기본류 $\lbrack S^2\rbrack$ 를 북반구 쪽 조각 $a$ 와 남반구 쪽 조각 $b$ 로 나누면 $\partial a$ 는 적도를 한 바퀴 도는 순환이고, $\partial\lbrack S^2\rbrack$ 는 $H_1(A\cap B)\cong\mathbb Z$ 의 생성원이다.
@@ -42,51 +45,51 @@ $$
 
 ## 사슬 수준의 짧은 완전열
 
-다음은 사슬 복합체의 짧은 완전열이다.
+사슬 복합체 사이에 다음 짧은 완전열이 있다.
 
 $$
-0\to C\_\ast(A\cap B)\xrightarrow{\varphi}C\_\ast(A)\oplus C\_\ast(B)\xrightarrow{\psi}C\_\ast^{A,B}(X)\to 0
+0\to C_\ast(A\cap B)\xrightarrow{\varphi}C_\ast(A)\oplus C_\ast(B)\xrightarrow{\psi}C_\ast^{A,B}(X)\to 0
 $$
 
-$\varphi$ 의 단사성과 $\psi$ 의 전사성은 정의에서 바로 나오고, $\mathrm{im}\thinspace\varphi=\ker\psi$ 는 $a+b=0$ 인 쌍이 $a=-b\in C\_\ast(A)\cap C\_\ast(B)=C\_\ast(A\cap B)$ 를 만족한다는 것이다. 연결 준동형은 대표원 $a,b$ 의 선택과 무관하다.
+$\varphi$ 의 단사성과 $\psi$ 의 전사성은 정의에서 바로 나오고, $\mathrm{im}\thinspace\varphi=\ker\psi$ 는 $a+b=0$ 인 쌍이 $a=-b\in C_\ast(A)\cap C_\ast(B)=C_\ast(A\cap B)$ 를 만족한다는 것이다. 연결 준동형은 대표원 $a,b$ 의 선택과 무관하다.
 
 ## 작은 사슬 정리
 
-$A$ 와 $B$ 가 열린집합이면 포함사상 $C\_\ast^{A,B}(X)\hookrightarrow C\_\ast(X)$ 는 호몰로지의 동형을 유도한다. 증명은 중심세분(barycentric subdivision)을 반복해 각 단체를 $A$ 또는 $B$ 안에 들어가는 조각으로 쪼개고, 세분이 항등사상과 사슬 호모토픽함을 보이는 것이다.
+$A$ 와 $B$ 가 열린집합이면 포함사상 $C_\ast^{A,B}(X)\hookrightarrow C_\ast(X)$ 는 호몰로지의 동형을 유도한다. 증명은 중심세분(barycentric subdivision)을 반복해 각 단체를 $A$ 또는 $B$ 안에 들어가는 조각으로 쪼개고, 세분이 항등사상과 사슬 호모토픽함을 보이는 것이다.
 
 ## 완전성
 
-Mayer–Vietoris 정리(Mayer–Vietoris theorem)는 Mayer–Vietoris 열이 완전열이라는 것이다. 위 짧은 완전열의 긴 호몰로지 완전열에서 $C\_\ast^{A,B}(X)$ 의 호몰로지를 작은 사슬 정리로 $H\_\ast(X)$ 로 바꾸면 나온다. $A\cap B$ 가 비어 있지 않으면 축소 호몰로지에서도 같은 열이 완전하다.
+Mayer–Vietoris 정리(Mayer–Vietoris theorem)는 Mayer–Vietoris 열이 완전열이라는 것이다. 위 짧은 완전열의 긴 호몰로지 완전열에서 $C_\ast^{A,B}(X)$ 의 호몰로지를 작은 사슬 정리로 $H_\ast(X)$ 로 바꾸면 나온다. $A\cap B$ 가 비어 있지 않으면 축소 호몰로지에서도 같은 열이 완전하다.
 
 ## 구면의 호몰로지
 
-$n\ge 2$ 에서 $S^n$ 을 두 반구 $A$, $B$ 로 덮으면 각각 $\mathbb R^n$ 과 위상동형이라 축소 호몰로지가 모두 $0$ 이고 $A\cap B$ 는 $S^{n-1}$ 과 호모토피 동치다. 축소 판본의 긴 완전열에서 양 끝이 $0$ 이므로 모든 $k$ 에서 다음이 성립한다.
+$n\ge 2$ 에서 $S^n$ 을 두 반구 $A$, $B$ 로 덮으면 각각 $\mathbb R^n$ 과 위상동형이라 축소 호몰로지가 모두 $0$ 이고 $A\cap B$ 는 $S^{n-1}$ 과 호모토피 동치다. 축소 판본의 긴 완전열에서 양 끝이 $0$ 이므로 모든 $k$ 에서 다음 동형이 성립한다.
 
 $$
-\tilde H\_k(S^n)\cong\tilde H\_{k-1}(S^{n-1})
+\tilde H_k(S^n)\cong\tilde H_{k-1}(S^{n-1})
 $$
 
-$\tilde H\_k(S^1)$ 이 $k=1$ 에서 $\mathbb Z$ 이고 그 밖에서 $0$ 이므로 귀납으로 $H\_k(S^n)$ 은 $k=0$ 과 $k=n$ 에서 $\mathbb Z$ 이고 그 밖에서 $0$ 이다.
+$\tilde H_k(S^1)$ 이 $k=1$ 에서 $\mathbb Z$ 이고 그 밖에서 $0$ 이므로 귀납으로 $H_k(S^n)$ 은 $k=0$ 과 $k=n$ 에서 $\mathbb Z$ 이고 그 밖에서 $0$ 이다.
 
 ## 쐐기합
 
-기점이 좋은 근방을 갖는 공간 $X$, $Y$ 에 대해 다음이 성립한다.
+기점이 좋은 근방을 갖는 공간 $X$, $Y$ 에 대해 다음 동형이 성립한다.
 
 $$
-\tilde H\_n(X\vee Y)\cong\tilde H\_n(X)\oplus\tilde H\_n(Y)
+\tilde H_n(X\vee Y)\cong\tilde H_n(X)\oplus\tilde H_n(Y)
 $$
 
 기점의 근방을 각각 $X$, $Y$ 쪽으로 조금 키운 두 열린집합을 잡으면 교집합이 수축가능하므로 축소 판본의 열에서 양 끝이 $0$ 이다.
 
 ## 코호몰로지 판본
 
-[코호몰로지](cohomology.md)에서는 화살표의 방향이 뒤집힌다.
+[코호몰로지](cohomology.md)에서는 화살표의 방향이 뒤집혀 다음 열이 된다.
 
 $$
 \cdots\to H^n(X)\to H^n(A)\oplus H^n(B)\to H^n(A\cap B)\xrightarrow{\delta}H^{n+1}(X)\to\cdots
 $$
 
-각 차수에서 $C\_n^{A,B}(X)$ 는 자유 아벨군이라 사슬 수준의 짧은 완전열이 분할되고, 그래서 $\mathrm{Hom}(\cdot,G)$ 를 적용해도 완전하다. [de Rham 코호몰로지](de-rham-cohomology.md)에서는 [미분형식](differential-forms.md)의 복합체에 같은 열을 세우고 연결 준동형을 [단위분할](partitions-of-unity.md)로 만든다.
+각 차수에서 $C_n^{A,B}(X)$ 는 자유 아벨군이라 사슬 수준의 짧은 완전열이 분할되고, 그래서 $\mathrm{Hom}(\cdot,G)$ 를 적용해도 완전하다. [de Rham 코호몰로지](de-rham-cohomology.md)에서는 [미분형식](differential-forms.md)의 복합체에 같은 열을 세우고 연결 준동형을 [단위분할](partitions-of-unity.md)로 만든다.
 
 ## 열린집합이 아닌 덮개
 

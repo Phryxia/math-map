@@ -26,21 +26,28 @@ $ad-bc\neq0$ 인 [Möbius 변환](mobius-transformations.md) $T(z)=(az+b)/(cz+d)
 
 ## Schwarz 보조정리
 
-Schwarz 보조정리(Schwarz lemma). $\mathbb D=\lbrace z:\vert z\vert\lt 1\rbrace$ 에서 정칙이고 $f(\mathbb D)\subset\mathbb D$, $f(0)=0$ 인 $f$ 는 모든 $z\in\mathbb D$ 에서
+Schwarz 보조정리(Schwarz lemma)에 따르면, $\mathbb D=\lbrace z:\vert z\vert\lt 1\rbrace$ 에서 정칙이고 $f(\mathbb D)\subset\mathbb D$, $f(0)=0$ 인 $f$ 는 모든 $z\in\mathbb D$ 에서 다음 두 부등식을 만족한다.
 
-$$\vert f(z)\vert\le\vert z\vert,\qquad \vert f'(0)\vert\le1$$
+$$
+\begin{gathered}
+\vert f(z)\vert\le\vert z\vert\cr
+\vert f'(0)\vert\le1
+\end{gathered}
+$$
 
-을 만족한다. 어느 한 점에서 등호가 성립하면 $f(z)=e^{i\theta}z$ 인 회전이다.
+$0$ 이 아닌 어느 한 점에서 첫 부등식의 등호가 성립하거나 $\vert f'(0)\vert=1$ 이면 $f(z)=e^{i\theta}z$ 인 회전이다.
 
 증명에 [최대 절댓값 원리](maximum-modulus-principle.md)를 쓴다. $g(z)=f(z)/z$ 는 $0$ 에서 제거 가능한 특이점을 가지므로 $\mathbb D$ 에서 정칙이고, 반지름 $r$ 의 원 위에서 $\vert g\vert\le1/r$ 이다. $r\to1$ 로 보내면 $\vert g\vert\le1$ 이다.
 
 ## 원판의 자기동형군
 
-$\mathbb D$ 의 전단사 등각사상은 정확히
+$\mathbb D$ 의 전단사 등각사상은 정확히 $a\in\mathbb D$ 와 $\theta\in\mathbb R$ 로 적은 다음 꼴의 사상이다.
 
-$$\varphi(z)=e^{i\theta}\thinspace\frac{z-a}{1-\bar az},\qquad a\in\mathbb D,\thinspace \theta\in\mathbb R$$
+$$
+\varphi(z)=e^{i\theta}\thinspace\frac{z-a}{1-\bar az}
+$$
 
-꼴이다. Schwarz 보조정리를 $\varphi$ 와 그 역에 함께 적용해 얻는다. 이 군이 [쌍곡평면](hyperbolic-plane.md)의 [등거리변환군](isometry-groups.md)이므로 원판 위의 Poincaré 계량(Poincaré metric)이 등각사상으로 보존된다.
+Schwarz 보조정리를 $\varphi$ 와 그 역에 함께 적용해 얻는다. 이 군이 [쌍곡평면](hyperbolic-plane.md)의 [등거리변환군](isometry-groups.md)이므로 원판 위의 Poincaré 계량(Poincaré metric)이 등각사상으로 보존된다.
 
 ## Riemann 사상정리
 
@@ -52,7 +59,7 @@ $\Omega\subsetneq\mathbb C$ 가 공집합이 아닌 단순연결 영역이면 $\
 
 - [조화함수](harmonic-functions.md): 조화성은 등각사상으로 보존된다. 임의의 단순연결 영역의 [Dirichlet 문제](dirichlet-problem.md)를 원판으로 옮겨 Poisson 공식으로 푼다.
 - [균일화 정리](riemann-surfaces.md): Riemann 사상정리의 곡면판이다. 모든 단순연결 Riemann 곡면은 구면, 평면, 원판 셋 중 하나와 등각동치다.
-- [모듈러 형식](modular-forms.md): 상반평면 위의 $\mathrm{SL}\_2(\mathbb Z)$ 작용이 Möbius 변환이고, 그 몫이 [모듈러 곡선](modular-curves.md)이다.
+- [모듈러 형식](modular-forms.md): 상반평면 위의 $\mathrm{SL}(2,\mathbb Z)$ 작용이 Möbius 변환이고, 그 몫이 [모듈러 곡선](modular-curves.md)이다.
 - [쌍곡 3차원 다양체](hyperbolic-3-manifolds.md): $\widehat{\mathbb C}$ 의 Möbius 변환군이 쌍곡 3차원 공간의 등거리변환군과 같아서, 무한원 구면 위의 등각구조가 다양체의 기하를 결정한다.
 
 [^1]: W. Rudin, *Real and Complex Analysis*, 3rd ed., 14.8절.

@@ -22,13 +22,9 @@ $X$ 의 **Lusternik–Schnirelmann 범주** $\mathrm{cat}(X)$ 는 $X$ 안에서 
 
 ## 컵 길이 하한
 
-$X$ 의 [코호몰로지](cohomology.md)에서 양의 차수 원소 $\alpha_1,\dots,\alpha_k$ 의 컵곱 $\alpha_1\cup\cdots\cup\alpha_k$ 가 $0$ 이 아닌 가장 큰 $k$ 를 **컵 길이(cup length)** 라 한다. 다음이 성립한다.
+$X$ 의 [코호몰로지](cohomology.md)에서 양의 차수 원소 $\alpha_1,\dots,\alpha_k$ 의 컵곱 $\alpha_1\cup\cdots\cup\alpha_k$ 가 $0$ 이 아닌 가장 큰 $k$ 를 **컵 길이(cup length)** 라 한다. $\mathrm{cat}(X)$ 는 컵 길이 이상이다.
 
-$$
-\mathrm{cat}(X)\ge\text{컵 길이}
-$$
-
-증명의 요지. $X=U_0\cup\dots\cup U_k$ 이고 각 $U_i$ 가 $X$ 안에서 축약 가능하면, 양의 차수 원소 $\alpha_i$ 는 $U_i$ 로 제한하면 $0$ 이므로 상대 코호몰로지 $H^\ast(X,U_i)$ 의 원소로 끌어올려진다. 상대 컵곱으로 $\alpha_0\cup\cdots\cup\alpha_k$ 는 $H^\ast(X,U_0\cup\dots\cup U_k)=H^\ast(X,X)=0$ 에서 온다. 그러므로 $k+1$ 개의 곱은 언제나 $0$ 이고 컵 길이는 $k$ 이하다.
+증명은 상대 코호몰로지로 곱을 끌어올리는 것이다. $X=U_0\cup\dots\cup U_k$ 이고 각 $U_i$ 가 $X$ 안에서 축약 가능하면, 양의 차수 원소 $\alpha_i$ 는 $U_i$ 로 제한하면 $0$ 이므로 상대 코호몰로지 $H^\ast(X,U_i)$ 의 원소로 끌어올려진다. 상대 컵곱으로 $\alpha_0\cup\cdots\cup\alpha_k$ 는 $H^\ast(X,U_0\cup\dots\cup U_k)=H^\ast(X,X)=0$ 에서 온다. 그러므로 $k+1$ 개의 곱은 언제나 $0$ 이고 컵 길이는 $k$ 이하다.
 
 ## 계산 예
 
@@ -43,7 +39,7 @@ $$
 
 닫힌 매끄러운 다양체 $M$ 위의 매끄러운 함수 $f$ 는 임계점을 $\mathrm{cat}(M)+1$ 개 이상 갖는다(Lusternik–Schnirelmann, 1934)[^1].
 
-증명의 요지. $j=0,1,\dots,\mathrm{cat}(M)$ 에 대해 $c_j$ 를 $M$ 안의 범주가 $j$ 이상인 닫힌 집합 $A$ 들에 걸친 $\max_A f$ 의 최솟값으로 둔다. 기울기 흐름이 아래 등위 집합 $\lbrace f\le c\rbrace$ 을 임계값이 없는 구간에서 아래로 변형하므로 각 $c_j$ 는 임계값이다. $c_j=c_{j+1}$ 이면 그 높이의 임계점 집합이 범주 $1$ 이상이어서 무한 집합이다. 그러므로 서로 다른 임계점이 $\mathrm{cat}(M)+1$ 개 이상이다.
+증명은 범주마다 최소최대값을 잡는 데서 시작한다. $j=0,1,\dots,\mathrm{cat}(M)$ 에 대해 $c_j$ 를, $M$ 안의 범주가 $j$ 이상인 닫힌 집합 $A$ 마다 $A$ 위의 $f$ 의 최댓값을 잡고 그 값들의 최솟값으로 둔다. 기울기 흐름이 아래 등위 집합 $\lbrace f\le c\rbrace$ 을 임계값이 없는 구간에서 아래로 변형하므로 각 $c_j$ 는 임계값이다. $c_j=c_{j+1}$ 이면 그 높이의 임계점 집합이 범주 $1$ 이상이어서 무한 집합이다. 그러므로 서로 다른 임계점이 $\mathrm{cat}(M)+1$ 개 이상이다.
 
 $T^2$ 위의 함수는 임계점이 셋 이상이다. [Morse 이론](morse-theory.md)의 Morse 부등식은 임계점이 모두 비퇴화인 함수에 대해 Betti 수의 합 $1+2+1=4$ 를 하한으로 주고, 비퇴화 조건이 없으면 임계점이 셋인 함수가 있다.
 

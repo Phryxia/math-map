@@ -40,7 +40,7 @@ $$
 
 ## Morera 정리
 
-$U$ 를 복소평면의 열린집합, $f:U\to\mathbb C$ 를 [연속함수](continuity.md)로 둔다. $U$ 에 포함되는 모든 닫힌 삼각형 $T$ 에서 다음이 성립하면 $f$ 는 $U$ 에서 정칙이다[^1].
+$U$ 를 복소평면의 열린집합, $f:U\to\mathbb C$ 를 [연속함수](continuity.md)로 둔다. $U$ 에 포함되는 모든 닫힌 삼각형 $T$ 에서 다음 식이 성립하면 $f$ 는 $U$ 에서 정칙이다[^1].
 
 $$
 \oint_{\partial T}f(z)\thinspace dz=0
@@ -50,9 +50,9 @@ $$
 
 # 성질
 
-## 증명의 요지
+## Morera 정리의 증명
 
-정칙성은 각 점의 근방에서 정해지므로 $U$ 에 포함되는 열린 원판 $D$ 하나에서 보이면 된다. $D$ 의 중심 $z_0$ 에서 출발하는 선분 적분으로 $F(z)=\int_{\lbrack z_0,z\rbrack}f(w)\thinspace dw$ 를 정의한다. $z$ 와 $z+h$ 가 $D$ 에 있으면 꼭짓점이 $z_0$, $z$, $z+h$ 인 삼각형이 $D$ 에 포함되므로 가정에서 다음이 나온다.
+증명은 원시함수를 만드는 데서 시작한다. 정칙성은 각 점의 근방에서 정해지므로 $U$ 에 포함되는 열린 원판 $D$ 하나에서 보이면 된다. $D$ 의 중심 $z_0$ 에서 출발하는 선분 적분으로 $F(z)=\int_{\lbrack z_0,z\rbrack}f(w)\thinspace dw$ 를 정의한다. $z$ 와 $z+h$ 가 $D$ 에 있으면 꼭짓점이 $z_0$, $z$, $z+h$ 인 삼각형이 $D$ 에 포함되므로 가정에서 다음 식이 나온다.
 
 $$
 F(z+h)-F(z)=\int_{\lbrack z,z+h\rbrack}f(w)\thinspace dw
@@ -61,14 +61,14 @@ $$
 상수 $f(z)$ 를 같은 선분에서 적분하면 $hf(z)$ 이므로 다음 부등식이 성립한다.
 
 $$
-\left\lvert\frac{F(z+h)-F(z)}{h}-f(z)\right\rvert\le\max_{w\in\lbrack z,z+h\rbrack}\lvert f(w)-f(z)\rvert
+\left\lvert\frac{F(z+h)-F(z)}{h}-f(z)\right\rvert\le\max\lvert f(w)-f(z)\rvert
 $$
 
-$f$ 가 연속이므로 $h\to 0$ 에서 우변이 $0$ 으로 가고 $F'=f$ 다. $F$ 는 $D$ 에서 정칙이고, 정칙함수는 Cauchy 적분 공식(Cauchy integral formula)으로 무한 번 미분가능하므로 $f=F'$ 도 정칙이다.
+우변의 최댓값은 선분 $\lbrack z,z+h\rbrack$ 위의 $w$ 에 걸친다. $f$ 가 연속이므로 $h\to 0$ 에서 우변이 $0$ 으로 가고 $F'=f$ 다. $F$ 는 $D$ 에서 정칙이고, 정칙함수는 Cauchy 적분 공식(Cauchy integral formula)으로 무한 번 미분가능하므로 $f=F'$ 도 정칙이다.
 
 ## 정칙성의 적분 판정
 
-열린집합 $U$ 에서 연속인 $f$ 에 대해 다음 둘은 동치다.
+열린집합 $U$ 에서 연속인 $f$ 에 대해 아래 두 조건은 서로 필요충분조건이다.
 
 1. $f$ 가 $U$ 에서 정칙이다.
 2. $U$ 에 포함되는 모든 닫힌 삼각형에서 $f$ 의 둘레 적분이 $0$ 이다.
@@ -85,15 +85,15 @@ $f$ 가 연속이므로 $h\to 0$ 에서 우변이 $0$ 으로 가고 $F'=f$ 다. 
 
 함수열 $f_n$ 이 $U$ 의 모든 콤팩트 부분집합 위에서 $f$ 로 [균등수렴](uniform-convergence.md)하는 것을 **국소 균등수렴(locally uniform convergence)** 이라 한다. **Weierstrass 수렴 정리(Weierstrass convergence theorem)** 는 정칙함수열의 국소 균등수렴 극한이 정칙이라는 정리다[^1].
 
-증명은 Morera 정리 하나로 끝난다. 균등수렴 극한이므로 $f$ 는 연속이다. 닫힌 삼각형 $T$ 는 [콤팩트](compactness.md)이므로 그 둘레에서 $f_n\to f$ 가 균등수렴하고, 적분과 극한을 바꾸면 다음이 나온다.
+증명은 Morera 정리 하나로 끝난다. 균등수렴 극한이므로 $f$ 는 연속이다. 닫힌 삼각형 $T$ 는 [콤팩트](compactness.md)이므로 그 둘레에서 $f_n\to f$ 가 균등수렴하고, 적분과 극한을 바꾸면 $n\to\infty$ 의 극한으로 다음 식이 나온다.
 
 $$
-\oint_{\partial T}f(z)\thinspace dz=\lim_{n\to\infty}\oint_{\partial T}f_n(z)\thinspace dz=0
+\oint_{\partial T}f(z)\thinspace dz=\lim\oint_{\partial T}f_n(z)\thinspace dz=0
 $$
 
 도함수열 $f_n'$ 도 $f'$ 로 국소 균등수렴한다. Cauchy 적분 공식이 도함수를 원 둘레의 적분으로 쓰므로 그 적분에 극한을 넣으면 된다.
 
-- [Riemann zeta 함수](riemann-zeta.md) $\zeta(z)=\sum_{n\ge 1}n^{-z}$ 는 $\mathrm{Re}\thinspace z\gt 1$ 에서 정칙이다. 부분합은 정칙이고, $\mathrm{Re}\thinspace z\ge\sigma\gt 1$ 에서 $\lvert n^{-z}\rvert\le n^{-\sigma}$ 이므로 Weierstrass M 판정법으로 균등수렴한다.
+- [Riemann zeta 함수](riemann-zeta.md) $\zeta(z)=1+2^{-z}+3^{-z}+\cdots$ 는 $\mathrm{Re}\thinspace z\gt 1$ 에서 정칙이다. 부분합은 정칙이고, $\mathrm{Re}\thinspace z\ge\sigma\gt 1$ 에서 $\lvert n^{-z}\rvert\le n^{-\sigma}$ 이므로 Weierstrass M 판정법으로 균등수렴한다.
 - [Hurwitz 정리](hurwitz-theorem.md)는 극한 $f$ 가 정칙이고 $f_n'\to f'$ 라는 이 정리의 결론 위에서 영점의 개수를 극한으로 옮긴다. [Montel 정리](montel-theorem.md)도 뽑은 부분열의 극한이 정칙이라는 데 이 정리를 쓴다.
 
 ## 매개변수 적분
@@ -108,13 +108,9 @@ $$
 
 ## Schwarz 반사 원리
 
-$U$ 가 실축에 대해 대칭인 열린집합이고 $U^+$ 가 $U$ 의 상반평면 부분이라 하자. $f$ 가 $U^+$ 에서 정칙이고, $U^+$ 와 실축 부분 $U\cap\mathbb R$ 의 합집합에서 연속이며, $U\cap\mathbb R$ 에서 실숫값을 가지면 다음 $g$ 는 $U$ 에서 정칙이다. 이것이 **Schwarz 반사 원리(Schwarz reflection principle)** 다[^1].
+$U$ 가 실축에 대해 대칭인 열린집합이고 $U^+$ 가 $U$ 의 상반평면 부분이라 하자. $f$ 가 $U^+$ 에서 정칙이고, $U^+$ 와 실축 부분 $U\cap\mathbb R$ 의 합집합에서 연속이며, $U\cap\mathbb R$ 에서 실숫값을 가진다고 하자. $\mathrm{Im}\thinspace z\ge 0$ 에서는 $g(z)=f(z)$, $\mathrm{Im}\thinspace z\lt 0$ 에서는 $g(z)=\overline{f(\bar z)}$ 로 정한 $g$ 는 $U$ 에서 정칙이다. 이것이 **Schwarz 반사 원리(Schwarz reflection principle)** 다[^1].
 
-$$
-g(z)=\begin{cases}f(z)&\mathrm{Im}\thinspace z\ge 0\cr\overline{f(\bar z)}&\mathrm{Im}\thinspace z\lt 0\end{cases}
-$$
-
-$f$ 가 실축에서 실숫값이므로 두 식이 실축에서 맞물려 $g$ 는 연속이다. 상반평면이나 하반평면 안의 삼각형에서는 $g$ 가 정칙이므로 둘레 적분이 $0$ 이다. 실축에 닿는 삼각형은 실축으로 잘라 조각마다 실축에서 조금 떨어진 삼각형으로 근사하고, 연속성으로 극한을 취하면 둘레 적분이 $0$ 이다. Morera 정리로 $g$ 는 정칙이다.
+$f$ 가 실축에서 실숫값이므로 두 식이 실축에서 맞물려 $g$ 는 연속이다. 상반평면이나 하반평면 안의 삼각형에서는 $g$ 가 정칙이므로 둘레 적분이 $0$ 이다. 실축과 만나는 삼각형은 실축으로 잘라 조각마다 실축에서 조금 떨어진 삼각형으로 근사하고, 연속성으로 극한을 취하면 둘레 적분이 $0$ 이다. Morera 정리로 $g$ 는 정칙이다.
 
 [^1]: E. M. Stein, R. Shakarchi, Complex Analysis, Princeton University Press, 2003, 2장 5절.
 

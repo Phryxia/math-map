@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 71 / 347. 다음 문서는 72번 circle-inversion.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 81 / 347. 다음 문서는 82번 minimal-surfaces.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -79,6 +79,16 @@
 | lattice-subgroups | 밑줄 이스케이프 다수, 첨자 붙은 서로소 합집합, 다음과 같다, 다음을, 증명의 요지 다섯, 동치, 유한 지표 증명의 잉여류 방향 고침 |
 | maximum-modulus-principle | 정리 이름표, 증명의 요지, 끝 표시, 첨자 붙은 최댓값, 밑줄 이스케이프, 다음이 둘, 각주의 대시 |
 | mobius-transformations | 밑줄 이스케이프 다수, 다음과 같다 둘, 다음이 둘, 증명의 요지, 동치, 포물형 고정점 설명 |
+| circle-inversion | 자리 둘, 과의, qquad 표시식, 다음과 같다 셋, 동치, 밑줄 이스케이프, 닿 |
+| apollonius-problem | qquad 표시식 둘, 밑줄 이스케이프 다수, 다음과 같다, 다음을, 닿 |
+| conformal-mapping | 한 줄 qquad 표시식 둘과 표시식 뒤 문장 이어짐, Schwarz 등호 조건 보완, 밑줄 이스케이프 |
+| descartes-circle-theorem | aligned 표시식, 첨자 붙은 합 표시식, 밑줄 이스케이프 다수, 증명의 요지, 다음과 같다 둘, 다음이 둘, 다음을 둘, 닿 셋 |
+| mayer-vietoris | 밑줄 이스케이프 다수, qquad 표시식, 다음이 둘, 표시식 소개 문장 |
+| jordan-curve-theorem | 명제의 요지 둘, 각주 위치 넷, 로의, 붙인, 다음이, 각주 사이 빈 줄 |
+| invariance-of-domain | 증명의 요지, 각주 사이 빈 줄 |
+| morera-theorem | 증명의 요지 제목, cases 표시식, 첨자 붙은 최댓값과 극한, 인라인 합, 동치, 다음이 셋, 닿 |
+| morse-theory | 표시식 뒤 문장 이어짐, 소개 없는 표시식, qquad 표시식 둘, 첨자 붙은 합 다수, 밑줄 이스케이프, 준위 둘, 증명의 요지, 다음이 |
+| lusternik-schnirelmann-category | text 표시식, 증명의 요지 둘, 인라인 첨자 최댓값, 다음이 |
 
 ## 남긴 문제
 

@@ -16,7 +16,7 @@
 
 # 정의
 
-**Jordan 곡선(Jordan curve)** 또는 **단순 닫힌 곡선(simple closed curve)** 은 원 $S^1$ 에서 평면 $\mathbb R^2$ 로 가는 단사 연속사상의 상이다. $S^1$ 이 콤팩트하므로 이 사상은 상 위로의 위상동형사상이고, Jordan 곡선은 원과 위상동형인 평면의 부분집합이다.
+**Jordan 곡선(Jordan curve)** 또는 **단순 닫힌 곡선(simple closed curve)** 은 원 $S^1$ 에서 평면 $\mathbb R^2$ 로 가는 단사 연속사상의 상이다. $S^1$ 이 콤팩트하므로 이 사상은 그 상으로 가는 위상동형사상이고, Jordan 곡선은 원과 위상동형인 평면의 부분집합이다.
 
 - 단위원 $\lbrace x^2+y^2=1\rbrace$ 과 정사각형의 테두리는 Jordan 곡선이다. 직관의 다각형과 Koch 눈송이도 Jordan 곡선이다.
 - 8 자 모양 곡선은 Jordan 곡선이 아니다. 가운데 점을 두 번 지나므로 원에서 가는 사상이 단사가 아니다.
@@ -26,20 +26,20 @@
 
 ## 정리의 진술
 
-$C\subseteq\mathbb R^2$ 가 Jordan 곡선이면 $\mathbb R^2\setminus C$ 는 정확히 두 개의 [연결](connectedness.md) 성분을 갖는다. 그 가운데 하나는 유계이고 다른 하나는 유계가 아니며, $C$ 는 두 성분 각각의 경계다.[^1] 유계인 성분을 $C$ 의 **내부(interior)**, 유계가 아닌 성분을 **외부(exterior)** 라 한다. 단위원의 내부는 열린 단위원판이고 외부는 $\lbrace x^2+y^2\gt 1\rbrace$ 이다.
+$C\subseteq\mathbb R^2$ 가 Jordan 곡선이면 $\mathbb R^2\setminus C$ 는 정확히 두 개의 [연결](connectedness.md) 성분을 갖는다. 그 가운데 하나는 유계이고 다른 하나는 유계가 아니며, $C$ 는 두 성분 각각의 경계다[^1]. 유계인 성분을 $C$ 의 **내부(interior)**, 유계가 아닌 성분을 **외부(exterior)** 라 한다. 단위원의 내부는 열린 단위원판이고 외부는 $\lbrace x^2+y^2\gt 1\rbrace$ 이다.
 
 ## 구면 안의 원판과 구면
 
-증명은 평면에 무한원점을 붙인 구면 $S^2$ 에서 한다. 다음 두 명제를 $k$ 에 대한 귀납법으로 보인다. $\tilde H_i$ 는 축약 호몰로지(reduced homology)이고 $\tilde H_0(X)=0$ 은 $X$ 가 경로 연결이라는 것과 같다.[^1]
+증명은 평면에 무한원점을 더한 구면 $S^2$ 에서 한다. 아래 두 명제를 $k$ 에 대한 귀납법으로 보인다. $\tilde H_i$ 는 축약 호몰로지(reduced homology)이고 $\tilde H_0(X)=0$ 은 $X$ 가 경로 연결이라는 것과 같다[^1].
 
 1. $h:D^k\to S^n$ 이 단사 연속이면 모든 $i$ 에서 $\tilde H_i(S^n\setminus h(D^k))=0$ 이다.
 2. $h:S^k\to S^n$ 이 단사 연속이고 $k\lt n$ 이면 $\tilde H_{n-k-1}(S^n\setminus h(S^k))\cong\mathbb Z$ 이고 나머지 $i$ 에서 $\tilde H_i(S^n\setminus h(S^k))=0$ 이다.
 
-명제 1 의 요지. $D^k$ 를 정육면체 $I^k$ 로 보고 마지막 좌표로 반씩 자른다. 두 반쪽의 상의 바깥을 $A$, $B$ 라 하면 $A\cap B$ 는 $I^k$ 의 상의 바깥이고 $A\cup B$ 는 가운데 단면 $I^{k-1}$ 의 상의 바깥이다. 귀납 가정으로 $A\cup B$ 의 축약 호몰로지가 $0$ 이므로 Mayer–Vietoris 완전열에서 $\tilde H_i(A\cap B)\cong\tilde H_i(A)\oplus\tilde H_i(B)$ 다.
+명제 1 의 증명은 원판을 반씩 자르는 데서 시작한다. $D^k$ 를 정육면체 $I^k$ 로 보고 마지막 좌표로 반씩 자른다. 두 반쪽의 상의 바깥을 $A$, $B$ 라 하면 $A\cap B$ 는 $I^k$ 의 상의 바깥이고 $A\cup B$ 는 가운데 단면 $I^{k-1}$ 의 상의 바깥이다. 귀납 가정으로 $A\cup B$ 의 축약 호몰로지가 $0$ 이므로 Mayer–Vietoris 완전열에서 $\tilde H_i(A\cap B)\cong\tilde H_i(A)\oplus\tilde H_i(B)$ 다.
 
 $0$ 이 아닌 원소가 있으면 둘 중 한 반쪽에서도 $0$ 이 아니고, 반으로 자르기를 되풀이하면 한 점으로 줄어드는 구간들이 나온다. 그 점의 단면 바깥에서는 원소가 $0$ 이고, 사슬은 콤팩트 집합 위에 있으므로 유한 단계에서 이미 $0$ 이 되어 모순이다.
 
-명제 2 의 요지. $S^k$ 를 두 반구 $D^k_+$, $D^k_-$ 로 나누면 교집합은 적도 $S^{k-1}$ 이다. 두 반구의 상의 바깥 $A$, $B$ 는 명제 1 로 축약 호몰로지가 $0$ 이고, $A\cap B=S^n\setminus h(S^k)$, $A\cup B=S^n\setminus h(S^{k-1})$ 이다. Mayer–Vietoris 완전열로 다음이 나온다.
+명제 2 의 증명은 구면을 두 반구로 나누는 데서 시작한다. $S^k$ 를 두 반구 $D^k_+$, $D^k_-$ 로 나누면 교집합은 적도 $S^{k-1}$ 이다. 두 반구의 상의 바깥 $A$, $B$ 는 명제 1 로 축약 호몰로지가 $0$ 이고, $A\cap B=S^n\setminus h(S^k)$, $A\cup B=S^n\setminus h(S^{k-1})$ 이다. Mayer–Vietoris 완전열로 다음 동형이 나온다.
 
 $$
 \tilde H_i(S^n\setminus h(S^k))\cong\tilde H_{i+1}(S^n\setminus h(S^{k-1}))
@@ -55,9 +55,9 @@ $n=2$, $k=1$ 이면 $\tilde H_0(S^2\setminus C)\cong\mathbb Z$ 이므로 $S^2\se
 
 ## Schoenflies 정리
 
-평면에서는 더 강한 결론이 성립한다. Schoenflies 정리(Schoenflies theorem)는 Jordan 곡선의 내부와 곡선을 합친 집합이 닫힌 원판과 위상동형이라는 정리다. 평면 전체의 위상동형사상으로 Jordan 곡선을 원으로 옮길 수 있다는 것과 같다.[^2]
+평면에서는 더 강한 결론이 성립한다. Schoenflies 정리(Schoenflies theorem)는 Jordan 곡선의 내부와 곡선을 합친 집합이 닫힌 원판과 위상동형이라는 정리다. 평면 전체의 위상동형사상으로 Jordan 곡선을 원으로 옮길 수 있다는 것과 같다[^2].
 
-3 차원에서는 Schoenflies 정리의 대응 명제가 성립하지 않는다. Alexander 뿔 달린 구면(Alexander horned sphere)은 $S^2$ 와 위상동형인 $\mathbb R^3$ 의 부분집합인데, 외부의 [기본군](fundamental-group.md)이 자명하지 않으므로 외부는 닫힌 공의 바깥과 위상동형이 아니다.[^2]
+3 차원에서는 Schoenflies 정리의 대응 명제가 성립하지 않는다. Alexander 뿔 달린 구면(Alexander horned sphere)은 $S^2$ 와 위상동형인 $\mathbb R^3$ 의 부분집합인데, 외부의 [기본군](fundamental-group.md)이 자명하지 않으므로 외부는 닫힌 공의 바깥과 위상동형이 아니다[^2].
 
 # 활용
 
@@ -67,6 +67,7 @@ $n=2$, $k=1$ 이면 $\tilde H_0(S^2\setminus C)\cong\mathbb Z$ 이므로 $S^2\se
 - 복소해석의 감김수: Jordan 곡선을 한 번 따라 도는 닫힌 경로의 [감김수](winding-number.md)는 내부의 점에서 $\pm 1$ 이고 외부의 점에서 $0$ 이다. Cauchy 적분 공식을 Jordan 곡선 위에서 쓸 때 이 값을 쓴다.
 
 [^1]: A. Hatcher, *Algebraic Topology*, Cambridge University Press, 2002, 2B 절 Proposition 2B.1 과 Corollary 2B.2.
+
 [^2]: J. R. Munkres, *Topology*, 2nd ed., Prentice Hall, 2000, 63 절(Jordan 곡선 정리)과 64 절. Alexander 뿔 달린 구면은 J. W. Alexander, *An example of a simply connected surface bounding a region which is not simply connected*, Proceedings of the National Academy of Sciences **10** (1924), 8–10.
 
 # 연관 문서
