@@ -8,13 +8,13 @@
 
 원 위의 함수는 $e^{in\theta}$ 로 전개된다. $e^{in\theta}$ 는 평면의 다항식 $(x+iy)^n$ 을 단위원에 제한한 함수이고, $(x+iy)^n$ 은 $\partial_x^2+\partial_y^2$ 를 걸면 $n(n-1)(x+iy)^{n-2}(1+i^2)=0$ 이 되는 $n$ 차 동차다항식이다. 구면에서도 같은 조건을 만족하는 다항식을 구면에 제한한 함수를 기저로 쓴다.
 
-$\mathbb R^3$ 의 $\ell$ 차 동차다항식 가운데 $\Delta p=0$ 인 것을 조화다항식이라 하고, 이것을 단위구면에 제한한 함수가 구면조화함수다. $\ell$ 차 동차다항식의 공간은 $\binom{\ell+2}2$ 차원이고, $\Delta$ 가 이를 $\ell-2$ 차 동차다항식의 공간으로 보낸다. 이 사상이 전사이므로
+$\mathbb R^3$ 의 $\ell$ 차 동차다항식 가운데 $\Delta p=0$ 인 것을 조화다항식이라 하고, 이것을 단위구면에 제한한 함수가 구면조화함수다. $\ell$ 차 동차다항식의 공간은 $\binom{\ell+2}2$ 차원이고, $\Delta$ 가 이를 $\ell-2$ 차 동차다항식의 공간으로 보낸다. 이 사상이 전사이므로 그 핵 $\mathcal H_\ell$ 의 차원은 다음 값이다.
 
 $$
-\dim\mathcal H_\ell=\binom{\ell+2}2-\binom\ell2=(2\ell+1)
+\dim\mathcal H_\ell=\binom{\ell+2}2-\binom\ell2=2\ell+1
 $$
 
-이고, 구면조화함수의 공간은 $2\ell+1$ 차원이다.
+그래서 차수 $\ell$ 의 구면조화함수의 공간은 $2\ell+1$ 차원이다.
 
 동차다항식 전체를 구면에 제한하면 겹침이 생긴다. $x^2+y^2+z^2$ 이 구면에서 1 이므로 $r^2\cdot q$ 꼴은 $q$ 와 같은 함수다. 조화 조건이 이 잉여를 제거하고, $P_\ell=\mathcal H_\ell\oplus r^2P_{\ell-2}$ 가 그 분해다.
 
@@ -28,40 +28,41 @@ $\ell=0$ 이면 상수함수이고 $\ell=1$ 이면 $x,y,z$ 의 일차결합이�
 
 ## 구면좌표의 기저
 
-[구면좌표](spherical-coordinates.md) $(\theta,\varphi)$ 에서 $Y_{\ell m}$ 은 다음 함수다.
+[구면좌표](spherical-coordinates.md) $(\theta,\varphi)$ 에서 $-\ell\le m\le\ell$ 인 정수 $m$ 마다 $Y_{\ell m}$ 을 다음 함수로 둔다.
 
 $$
-Y_{\ell m}(\theta,\varphi)=\sqrt{\frac{2\ell+1}{4\pi}\frac{(\ell-m)!}{(\ell+m)!}}\thickspace P_\ell^m(\cos\theta)\thinspace e^{im\varphi},
-\qquad -\ell\le m\le\ell
+Y_{\ell m}(\theta,\varphi)=\sqrt{\frac{2\ell+1}{4\pi}\frac{(\ell-m)!}{(\ell+m)!}}\thickspace P_\ell^m(\cos\theta)\thinspace e^{im\varphi}
 $$
 
 $P_\ell^m$ 은 버금 Legendre 함수(associated Legendre function)다. 지수 $m$ 은 $z$ 축 둘레 회전에 대한 $\mathrm{SO}(2)$ 의 문자를 고른 것이다.
 
-$\ell=0$ 이면 $Y_{00}=1/\sqrt{4\pi}$ 이다. $\ell=1$, $m=0$ 이면 $P_1^0(t)=t$ 이므로 $Y_{10}=\sqrt{3/(4\pi)}\thinspace\cos\theta$ 이고, 구면에서 $\cos\theta=z$ 이므로 정의 절 첫머리의 $z$ 의 상수배다.
+$\ell=0$ 이면 $Y_{00}=1/\sqrt{4\pi}$ 이다. $\ell=1$, $m=0$ 이면 $P_1^0(t)=t$ 이므로 $Y_{10}=\sqrt{3/(4\pi)}\thinspace\cos\theta$ 이고, 구면에서 $\cos\theta=z$ 이므로 앞 절의 $\ell=1$ 예 가운데 $z$ 의 상수배다.
 
 # 성질
 
 ## 기저와 차원
 
-$Y_{\ell m}$ $(-\ell\le m\le\ell)$ 은 $\mathcal H_\ell$ 의 정규직교기저이고, $2\ell+1$ 개의 $m$ 값이 $\mathcal H_\ell$ 의 차원을 채운다.
+$-\ell\le m\le\ell$ 인 $Y_{\ell m}$ 들은 $\mathcal H_\ell$ 의 정규직교기저이고, $2\ell+1$ 개의 $m$ 값이 $\mathcal H_\ell$ 의 차원을 채운다.
 
 ## 고윳값 방정식
+
+구면조화함수는 구면 Laplace 작용소 $\Delta_{S^2}$ 의 다음 고윳값 방정식을 만족한다.
 
 $$
 \Delta_{S^2}Y_{\ell m}=-\ell(\ell+1)Y_{\ell m}
 $$
 
-$\mathbb R^3$ 에서 $\Delta=\partial_r^2+\frac2r\partial_r+\frac1{r^2}\Delta_{S^2}$ 이므로, $p=r^\ell Y$ 에 $\Delta p=0$ 을 대입하면 $\Delta_{S^2}Y=-\ell(\ell+1)Y$ 가 나온다. 조화다항식이라는 대수적 조건과 Laplace 고유함수라는 해석적 조건이 같은 것이다.
+$\mathbb R^3$ 에서 $\Delta=\partial_r^2+(2/r)\partial_r+r^{-2}\Delta_{S^2}$ 이므로, $p=r^\ell Y$ 에 $\Delta p=0$ 을 대입하면 $\Delta_{S^2}Y=-\ell(\ell+1)Y$ 가 나온다. 조화다항식이라는 대수적 조건과 Laplace 고유함수라는 해석적 조건이 같은 것이다.
 
 ## 덧셈정리
 
 덧셈정리(addition theorem)는 다음 등식이다.
 
 $$
-\sum_{m=-\ell}^\ell Y_{\ell m}(\hat x)\overline{Y_{\ell m}(\hat y)}=\frac{2\ell+1}{4\pi}P_\ell(\hat x\cdot\hat y)
+\sum Y_{\ell m}(\hat x)\overline{Y_{\ell m}(\hat y)}=\frac{2\ell+1}{4\pi}P_\ell(\hat x\cdot\hat y)
 $$
 
-좌변은 $\mathcal H_\ell$ 로의 사영을 주는 핵이고 우변은 두 방향의 내적에만 의존한다. 사영이 회전불변 작용소이므로 그 핵은 불변량 $\hat x\cdot\hat y$ 의 함수이고, 그 함수가 $\ell$ 번째 [Legendre 다항식](legendre-polynomials.md)이다.
+합은 $m=-\ell$ 부터 $\ell$ 까지에 걸친다. 좌변은 $\mathcal H_\ell$ 위로 가는 사영의 핵이고 우변은 두 방향의 내적에만 의존한다. 사영이 회전불변 작용소이므로 그 핵은 불변량 $\hat x\cdot\hat y$ 의 함수이고, 그 함수가 $\ell$ 번째 [Legendre 다항식](legendre-polynomials.md)이다.
 
 ## 기약성
 
@@ -69,7 +70,7 @@ $$
 
 $\Delta_{S^2}$ 의 $-\ell(\ell+1)$ 고유공간이 $\mathcal H_\ell$ 이고, [고윳값](eigenvalues.md)이 서로 다르므로 고유공간끼리 직교한다.
 
-구면 Laplace 작용소는 회전과 교환하므로 그 고유공간이 표현의 불변 부분공간이 되고, Schur 보조정리(Schur's lemma)가 기약 조각으로의 분해를 강제한다. 원에서 $\mathrm{SO}(2)$ 의 기약표현이 1 차원 문자 $e^{in\theta}$ 인 것과 같은 논리이고, 군이 비아벨이 되면서 조각의 차원이 $2\ell+1$ 로 커진다.
+구면 Laplace 작용소는 회전과 교환하므로 그 고유공간이 표현의 불변 부분공간이 되고, Schur 보조정리(Schur's lemma)로 표현을 기약 조각으로 나눈 분해와 맞물린다. 원에서 $\mathrm{SO}(2)$ 의 기약표현이 1 차원 문자 $e^{in\theta}$ 인 것과 같은 논리이고, 군이 비아벨이 되면서 조각의 차원이 $2\ell+1$ 로 커진다.
 
 | | 원 S¹ | 구면 S² |
 |---|---|---|
@@ -82,48 +83,53 @@ $\Delta_{S^2}$ 의 $-\ell(\ell+1)$ 고유공간이 $\mathcal H_\ell$ 이고, [�
 
 ## 완비성과 근사
 
-$L^2(S^2)$ 에 $\mathrm{SO}(3)$ 가 작용하고, 이 [Hilbert 공간](hilbert-spaces.md)이 [기약표현](group-representations.md) $\mathcal H_\ell$ 들의 직교합으로 쪼개진다.
+$L^2(S^2)$ 에 $\mathrm{SO}(3)$ 가 작용하고, 이 [Hilbert 공간](hilbert-spaces.md)이 [기약표현](group-representations.md) $\mathcal H_\ell$ 들의 다음 직교합으로 쪼개진다.
 
 $$
-L^2(S^2)=\widehat{\bigoplus_{\ell\ge0}}\thinspace\mathcal H_\ell,\qquad \dim\mathcal H_\ell=2\ell+1
+L^2(S^2)=\widehat{\bigoplus}\thinspace\mathcal H_\ell
 $$
 
-$\lbrace Y_{\ell m}\rbrace$ 이 $L^2(S^2)$ 의 정규직교기저다. 다항식이 구면 위에서 조밀하다는 [Stone–Weierstrass 정리](stone-weierstrass.md)의 논증과 위의 분해를 합치면 나온다. 따라서
+직교합은 $\ell\ge0$ 전체에 걸치고, 모자 기호는 직교합을 완비화한다는 뜻이다. 각 조각의 차원은 $2\ell+1$ 이다.
+
+$\lbrace Y_{\ell m}\rbrace$ 이 $L^2(S^2)$ 의 정규직교기저다. 다항식이 구면 위에서 조밀하다는 [Stone–Weierstrass 정리](stone-weierstrass.md)의 논증과 위의 분해를 합치면 나온다. 따라서 $L^2(S^2)$ 의 함수 $f$ 는 다음 전개를 갖는다.
 
 $$
-f=\sum_{\ell\ge0}\sum_{m=-\ell}^\ell a_{\ell m}Y_{\ell m},\qquad
+\begin{gathered}
+f=\sum a_{\ell m}Y_{\ell m}\cr
 a_{\ell m}=\int_{S^2}f\thinspace\overline{Y_{\ell m}}\thinspace d\sigma
+\end{gathered}
 $$
 
-이고 $\Vert f\Vert^2=\sum|a_{\ell m}|^2$ 다. $f$ 가 매끄러우면 계수가 빠르게 감소하므로 낮은 $\ell$ 만 남겨도 좋은 근사가 된다.
+합은 $\ell\ge0$ 과 $-\ell\le m\le\ell$ 전체에 걸친다. $\Vert f\Vert^2$ 은 모든 $\vert a_{\ell m}\vert^2$ 의 합이다. $f$ 가 매끄러우면 계수가 빠르게 감소하므로 낮은 $\ell$ 만 남겨도 좋은 근사가 된다.
 
 ## 회전불변 작용소와 Funk–Hecke
 
-회전과 교환하는 [유계 작용소](bounded-operators.md)는 각 $\mathcal H_\ell$ 에서 스칼라 $\lambda_\ell$ 배다. 특히 핵이 $k(\hat x\cdot\hat y)$ 꼴인 적분작용소에서
+회전과 교환하는 [유계 작용소](bounded-operators.md)는 각 $\mathcal H_\ell$ 에서 스칼라 $\lambda_\ell$ 배다. 특히 핵이 $k(\hat x\cdot\hat y)$ 꼴인 적분작용소에서 다음 두 등식이 성립한다.
 
 $$
-\int_{S^2}k(\hat x\cdot\hat y)Y_{\ell m}(\hat y)\thinspace d\sigma(\hat y)=\lambda_\ell\thinspace Y_{\ell m}(\hat x),
-\qquad
+\begin{gathered}
+\int_{S^2}k(\hat x\cdot\hat y)Y_{\ell m}(\hat y)\thinspace d\sigma(\hat y)=\lambda_\ell\thinspace Y_{\ell m}(\hat x)\cr
 \lambda_\ell=2\pi\int_{-1}^1k(t)P_\ell(t)\thinspace dt
+\end{gathered}
 $$
 
-가 성립한다. Funk–Hecke 정리다. 구면 위의 [합성곱](convolution.md)이 $\ell$ 마다 하나의 곱셈으로 대각화된다는 뜻이며, 원에서 합성곱이 Fourier 계수의 곱이 되는 것의 구면판이다.
+이것이 Funk–Hecke 정리다. 구면 위의 [합성곱](convolution.md)이 $\ell$ 마다 하나의 곱셈으로 대각화된다는 뜻이며, 원에서 합성곱이 Fourier 계수의 곱이 되는 것의 구면판이다.
 
 ## SU(2) 와 반정수
 
-$\mathrm{SU}(2)\to\mathrm{SO}(3)$ 는 핵이 $\lbrace\pm I\rbrace$ 인 이중덮개다. $\mathrm{SU}(2)$ 의 기약표현은 각 차원마다 하나씩, 곧 최고무게 $j\in\frac12\mathbb Z$ 마다 $2j+1$ 차원짜리 [최고무게 가군](highest-weight-modules.md)이 있다.
+$\mathrm{SU}(2)\to\mathrm{SO}(3)$ 는 핵이 $\lbrace\pm I\rbrace$ 인 이중덮개다. $\mathrm{SU}(2)$ 의 기약표현은 각 차원마다 하나씩, 곧 최고무게 $j=0,1/2,1,3/2,\dots$ 마다 $2j+1$ 차원짜리 [최고무게 가군](highest-weight-modules.md)이 있다.
 
-이 가운데 $-I$ 가 자명하게 작용하는 것, 곧 $j$ 가 정수인 것만 $\mathrm{SO}(3)$ 의 표현으로 내려온다. 그것이 $\mathcal H_\ell$ 들이다. $j$ 가 반정수인 표현은 $\mathrm{SO}(3)$ 의 표현이 아니라 사영표현이고, 물리에서 스핀 $\frac12$ 입자가 여기에 해당한다. 구면조화함수에 반정수 차수가 없는 것과 전자가 스피너인 것은 모두 $\pi_1(\mathrm{SO}(3))=\mathbb Z/2$ 에서 나온다.
+이 가운데 $-I$ 가 자명하게 작용하는 것, 곧 $j$ 가 정수인 것만 $\mathrm{SO}(3)$ 의 표현으로 내려온다. 그것이 $\mathcal H_\ell$ 들이다. $j$ 가 반정수인 표현은 $\mathrm{SO}(3)$ 의 표현이 아니라 사영표현이고, 물리에서 스핀 $1/2$ 입자가 여기에 해당한다. 구면조화함수에 반정수 차수가 없는 것과 전자가 스피너인 것은 모두 $\pi_1(\mathrm{SO}(3))=\mathbb Z/2$ 에서 나온다.
 
 ## 고차원
 
-$S^{n-1}$ 에서도 같은 구조가 성립한다. $\mathbb R^n$ 의 $\ell$ 차 조화다항식이 $\mathrm{SO}(n)$ 의 기약표현을 이루고 차원은
+$S^{n-1}$ 에서도 같은 구조가 성립한다. $\mathbb R^n$ 의 $\ell$ 차 조화다항식이 $\mathrm{SO}(n)$ 의 기약표현을 이루고, 그 차원은 다음 값이다.
 
 $$
 \binom{n+\ell-1}{\ell}-\binom{n+\ell-3}{\ell-2}
 $$
 
-이다. Legendre 다항식 자리에는 Gegenbauer 다항식이 들어간다. $n=3$ 에서 위의 공식이 $2\ell+1$ 로 줄어든다.
+Legendre 다항식 대신 Gegenbauer 다항식이 들어간다. $n=3$ 에서 위의 공식이 $2\ell+1$ 로 줄어든다.
 
 # 활용
 

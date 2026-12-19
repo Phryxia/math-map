@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 147 / 296. 다음 문서는 148번 simson-line.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 157 / 296. 다음 문서는 158번 stewart-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -155,6 +155,16 @@
 | real-closed-fields | 3 에서 1 증명을 노름 등식으로 보강, 진대수 확대 문장 수정, 정리 표지 셋, 동치 문장, 증명의 요지, 붙, 밑줄 이스케이프 |
 | sheaves | 줄기 표시식 극한 첨자, 밑줄 이스케이프, 동치 문장, 자리 셋, 에서의, ∎ 셋 |
 | infinity-categories | 동치 문장 둘, 괄호 뒤 밑줄, Map 첨자, 자리, ∎ 둘 |
+| simson-line | qquad, 동치 문장 둘, 증명의 요지, 다음이, 이중 조사 |
+| miquel-theorem | aligned 둘(원 이름은 문장으로), 다음과 같다 둘, 동치 문장, 증명의 요지 둘, 다음이 셋 |
+| clifford-circle-theorem | aligned 넷, quad, tfrac, 다음과 같다 넷, 증명의 요지 셋, 다음이 둘(수치는 직접 계산해 확인) |
+| smith-normal-form | qquad 둘, 다음과 같다 둘, 증명의 요지, 동치 문장, 자리, 되었다 둘 |
+| finitely-generated-modules | 기약 대각화를 Smith 표준형으로, 유일성 논증을 p^iM/p^{i+1}M 차원으로 보강, qquad 와 text, 표시식 합 한계, 인라인 합, 이중 조사 |
+| baker-campbell-hausdorff | tfrac 다수, aligned, 다음이 다섯, 다음과 같다 셋, 인라인 합, 주석 빈 줄 |
+| solovay-kitaev | 나열 비용 설명 수정(ε^-3), 재귀의 정확도 설명 수정(√ε 아님), 밑줄 이스케이프, qquad 둘, 정리 표지, 표시식 sup 첨자 |
+| spherical-harmonics | 반정수 j 범위 수정, qquad 넷, 표시식 합 한계, 인라인 frac 과 합, 표시식 뒤 조사 넷, 이중 조사 둘 |
+| steinberg-representation | 대각화를 반단순으로 수정, Borel–Serre 건물을 유리수 위로 수정, GL 밑줄, Ind 첨자, 표시식 합 한계, qquad, 붙 |
+| alvis-curtis-duality | Lusztig 유도의 부호 ε 문장 추가, GL 밑줄, 표시식 합 한계, 이중 조사 둘 |
 
 ## 남긴 문제
 

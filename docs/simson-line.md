@@ -32,19 +32,22 @@ $P$ 가 삼각형 $ABC$ 의 외접원 위에 있을 때 $D$, $E$, $F$ 를 지나
 
 ## Simson–Wallace 정리
 
-$D$, $E$, $F$ 가 한 직선 위에 있는 것은 $P$ 가 외접원 위에 있는 것과 동치다. 이것이 **Simson–Wallace 정리(Simson–Wallace theorem)** 다.
+**Simson–Wallace 정리(Simson–Wallace theorem)** 에 따르면, $D$, $E$, $F$ 가 한 직선 위에 있을 필요충분조건은 $P$ 가 외접원 위에 있다는 것이다.
 
-증명의 요지. 직선 사이의 각을 $\pi$ 를 법으로 하는 유향각 $\angle(\ell,m)$ 으로 잰다. $\angle PEC$ 와 $\angle PDC$ 가 직각이므로 $P,D,C,E$ 는 $PC$ 를 지름으로 하는 원 위에 있고, 같은 이유로 $P,A,F,E$ 는 $PA$ 를 지름으로 하는 원 위에 있다. 원주각이 같다는 사실로 다음이 나온다.
+증명에서는 직선 사이의 각을 $\pi$ 를 법으로 하는 유향각 $\angle(\ell,m)$ 으로 잰다. $\angle PEC$ 와 $\angle PDC$ 가 직각이므로 $P,D,C,E$ 는 $PC$ 를 지름으로 하는 원 위에 있고, 같은 이유로 $P,A,F,E$ 는 $PA$ 를 지름으로 하는 원 위에 있다. 원주각이 같다는 사실로 다음 두 등식이 나온다.
 
 $$
-\angle(ED,EP)=\angle(CB,CP),\qquad\angle(EF,EP)=\angle(AB,AP)
+\begin{gathered}
+\angle(ED,EP)=\angle(CB,CP)\cr
+\angle(EF,EP)=\angle(AB,AP)
+\end{gathered}
 $$
 
-$D,E,F$ 가 한 직선 위에 있는 것은 두 왼쪽 각이 같은 것이고, 이는 두 오른쪽 각이 같은 것, 곧 $A,B,C,P$ 가 한 원 위에 있는 것과 동치다.
+$D,E,F$ 가 한 직선 위에 있으면 두 왼쪽 각이 같고, 그 역도 성립한다. 두 오른쪽 각이 같다는 조건은 원주각 정리로 $A,B,C,P$ 가 한 원 위에 있다는 조건과 같다.
 
 ## 수선의 발 삼각형의 넓이
 
-외접원의 중심을 $O$, 반지름을 $R$ 이라 하면 다음이 성립한다.
+외접원의 중심을 $O$, 반지름을 $R$ 이라 하면 다음 등식이 성립한다.
 
 $$
 \mathrm{Area}(DEF)=\frac{\vert R^2-OP^2\vert}{4R^2}\thinspace\mathrm{Area}(ABC)
@@ -52,7 +55,7 @@ $$
 
 $OP=R$ 일 때만 넓이가 $0$ 이므로 Simson–Wallace 정리가 다시 나온다. $P=O$ 이면 세 발이 변의 중점이고 넓이는 $\mathrm{Area}(ABC)/4$ 다.
 
-## 수심과의 관계
+## 수심과 맺는 관계
 
 $P$ 의 Simson 직선은 선분 $PH$ 의 중점을 지난다. 이 중점은 [Euler 직선](euler-line.md) 문서의 구점원 위에 있다. 직관 절에서 $PH$ 의 중점 $(-3/2,-3/2)$ 이 $y=-3x-6$ 위에 있고, 구점원의 중심 $N=H/2=(0,1/2)$ 에서 거리가 $5/2=R/2$ 다.
 
