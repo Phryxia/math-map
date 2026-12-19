@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 247 / 296. 다음 문서는 248번 discriminant.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 257 / 296. 다음 문서는 258번 green-functions-finite-groups.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -255,6 +255,16 @@
 | virasoro-algebra | 2 단계 Gram 행렬식의 상수항이 c/2 로 틀려 c/16 으로 바로잡음, tfrac, dfrac, qquad, 동치, 정리 표지, 코셋 구성 문장, 삼각분해 아래첨자 렌더 깨짐 |
 | vertex-operator-algebras | 밑줄 이스케이프, qquad, 다음과 같다, 동치, 자리, 되었다, 짝수 유니모듈러 격자 지표가 늘 모듈러 함수라는 서술을 랭크 24 배수로 바로잡음, Zhu 정리를 지표가 펼치는 공간의 불변성으로 |
 | viviani-theorem | qquad, tfrac, 다음과 같다 둘 |
+| discriminant | 동치 다섯, 증명의 요지, 이차형식 판별식 문장이 뜻이 흐려 다시 씀, 줄 안 곱 셋, 각주 사이 빈 줄 |
+| waring-rank | 정리 표지 둘, 밑줄 이스케이프, 다음과 같이, 줄 안 합, 곱의 범위, XY 의 Sylvester 예에서 생성원 고르는 이유를 밝힘, 각주 사이 빈 줄 |
+| alexander-hirschowitz-theorem | 밑줄 이스케이프, text 가 든 완전열을 기호 R 과 T 로, 정리 표지, 증명의 요지 제목 |
+| weyl-complete-reducibility | 밑줄 이스케이프, text, 줄 안 분수, 정리 표지 둘, 동치 둘, 증명 1 단계에 W 가 자명표현인 경우를 보탬 |
+| weyl-character-formula | 밑줄 이스케이프, qquad 와 quad, 자리 셋, 표시식 뒤 문장 이음, Weyl 적분 공식이 류함수에서만 성립함을 밝힘, Lusztig 추측 반례가 작은 p 가 아니라 큰 p 에서도 나온다고 바로잡음, 되었다 |
+| borel-weil-bott | 밑줄 이스케이프, qquad, text, tfrac, 정리 표지, 정칙이 아닌 지배적 무게에서 궤도와 매장이 G/B 가 아님을 밝힘, 표수 p 에서 남는 것은 Kempf 소멸로 바로잡음 |
+| kazhdan-lusztig | cases, 밑줄 이스케이프, μ 계수와 셀 정의, E8 Atlas 계산이 실형식의 KLV 다항식임을 바로잡음, Lusztig 추측 기대 범위, 부록 공저자를 Kontorovich 와 McNamara 로 바로잡음, 되었다 |
+| category-o | cases, text, qquad, 반지배 무게에서 KL 지표식의 합 범위와 다항식 첨자, Bruhat 지시함수 방향, 큰 사영가군과 Verma 사영의 자리를 바로잡음, 여과 맨 위 몫 |
+| beilinson-bernstein | 겹친 링크 깨짐, 밑줄 이스케이프, text, 정리 표지와 증명 표지, 선다발을 비틀린 D 가군으로 바로잡음, 준위, 와의 제목 |
+| jantzen-filtration | 다음과 같다, 줄 안 합과 곱의 범위, 증명의 요지, 동치 둘, 각주 사이 빈 줄 |
 
 ## 남긴 문제
 

@@ -14,9 +14,9 @@ $$
 
 $e_1$ 의 직선은 보존되고, 다른 직선이 보존되려면 그 직선의 벡터 $v=ae_1+be_2$ ($b\neq0$) 에 대해 $Ev=be_1$ 이 $v$ 의 상수배여야 한다. $be_1$ 은 $v$ 의 상수배가 아니므로 보존되는 보충 직선이 없다.
 
-$\mathfrak{sl}\_2$ 에서 같은 상황, 곧 표현 $V$ 와 보존되는 부분공간 $W$ 가 있고 $W$ 가 $n+1$ 차원 기약표현, 몫 $V/W$ 가 $m+1$ 차원 기약표현인 경우를 본다. [보편포락대수](universal-enveloping-algebra.md)의 Casimir 원소 $C=EF+FE+\frac12H^2$ 는 $\mathfrak{sl}\_2$ 의 작용과 교환하고, $n+1$ 차원 기약표현 위에서 상수 $\frac12n(n+2)$ 배다. 그러므로 $C$ 는 $W$ 위에서 $\frac12n(n+2)$ 배, $V/W$ 위에서 $\frac12m(m+2)$ 배로 작용한다.
+$\mathfrak{sl}(2)$ 에서 같은 상황, 곧 표현 $V$ 와 보존되는 부분공간 $W$ 가 있고 $W$ 가 $n+1$ 차원 기약표현, 몫 $V/W$ 가 $m+1$ 차원 기약표현인 경우를 본다. [보편포락대수](universal-enveloping-algebra.md)의 Casimir 원소 $C=EF+FE+H^2/2$ 는 $\mathfrak{sl}(2)$ 의 작용과 교환하고, $n+1$ 차원 기약표현 위에서 상수 $n(n+2)/2$ 배다. 그러므로 $C$ 는 $W$ 위에서 $n(n+2)/2$ 배, $V/W$ 위에서 $m(m+2)/2$ 배로 작용한다.
 
-$m\neq n$ 이면 두 값이 다르다. $C-\frac12m(m+2)$ 는 $W$ 위에서 가역이고 $V/W$ 위에서 $0$ 이므로, 그 핵은 $W$ 와 $0$ 만 공유하고 차원이 $m+1$ 이다. $C$ 가 작용과 교환하므로 이 핵은 보존되는 부분공간이고, $V=W\oplus\ker\big(C-\frac12m(m+2)\big)$ 이다. 위삼각 행렬들의 Lie 대수는 불변 쌍선형형식이 퇴화해 이런 원소를 만들 수 없다.
+$m\neq n$ 이면 두 값이 다르다. $C-m(m+2)/2$ 는 $W$ 위에서 가역이고 $V/W$ 위에서 $0$ 이므로, 그 핵은 $W$ 와 $0$ 만 공유하고 차원이 $m+1$ 이다. $C$ 가 작용과 교환하므로 이 핵은 보존되는 부분공간이고, $V$ 는 $W$ 와 이 핵의 직합이다. 위삼각 행렬들의 Lie 대수는 불변 쌍선형형식이 퇴화해 이런 원소를 만들 수 없다.
 
 # 정의
 
@@ -30,33 +30,33 @@ $m\neq n$ 이면 두 값이 다르다. $C-\frac12m(m+2)$ 는 $W$ 위에서 가�
 
 ## 정리의 진술
 
-**정리.** $\mathfrak g$ 가 복소 반단순 Lie 대수이면 $\mathfrak g$ 의 유한차원 표현은 모두 완전가약이다.[^1]
+Weyl 의 정리에 따르면, $\mathfrak g$ 가 복소 반단순 Lie 대수일 때 $\mathfrak g$ 의 유한차원 표현은 모두 완전가약이다[^1].
 
 ## 보충공간으로 쓴 조건
 
-$V$ 가 유한차원이면 완전가약인 것과, 보존되는 부분공간 $W\subset V$ 마다 보존되는 보충공간 $W'$ 이 있어 $V=W\oplus W'$ 인 것이 동치다. 직관 절의 계산은 둘째 조건을 확인한 것이다.
+$V$ 가 유한차원일 때, $V$ 가 완전가약일 필요충분조건은 보존되는 부분공간 $W\subset V$ 마다 보존되는 보충공간 $W'$ 이 있어 $V=W\oplus W'$ 이라는 것이다. 직관 절의 계산은 둘째 조건을 확인한 것이다.
 
 ## 표현의 Casimir 작용소
 
-$\varphi:\mathfrak g\to\mathfrak{gl}(V)$ 가 충실한 표현이면 $\beta(X,Y)=\mathrm{tr}(\varphi(X)\varphi(Y))$ 는 $\mathfrak g$ 위의 비퇴화 불변 대칭 쌍선형형식이다. 기저 $X_i$ 와 $\beta$ 에 대한 쌍대기저 $X^i$ 로 다음을 둔다.
+$\varphi:\mathfrak g\to\mathfrak{gl}(V)$ 가 충실한 표현이면 $\beta(X,Y)=\mathrm{tr}(\varphi(X)\varphi(Y))$ 는 $\mathfrak g$ 위의 비퇴화 불변 대칭 쌍선형형식이다. 기저 $X_i$ 와 $\beta$ 에 대한 쌍대기저 $X^i$ 로 다음 작용소를 둔다.
 
 $$
-c_\varphi=\sum_{i=1}^{\dim\mathfrak g}\varphi(X_i)\varphi(X^i)
+c_\varphi=\sum\varphi(X_i)\varphi(X^i)
 $$
 
-$c_\varphi$ 는 모든 $\varphi(X)$ 와 교환하고 $\mathrm{tr}\thinspace c_\varphi=\dim\mathfrak g$ 다. $V$ 가 기약이면 Schur 보조정리(Schur's lemma)로 $c_\varphi$ 는 상수 $\dim\mathfrak g/\dim V$ 배이고, 이 값은 $0$ 이 아니다. 충실하지 않은 표현은 핵의 보충 아이디얼에 같은 구성을 쓴다.
+합은 $i=1,\dots,\dim\mathfrak g$ 에 걸친다. $c_\varphi$ 는 모든 $\varphi(X)$ 와 교환하고 $\mathrm{tr}\thinspace c_\varphi=\dim\mathfrak g$ 다. $V$ 가 기약이면 Schur 보조정리(Schur's lemma)로 $c_\varphi$ 는 상수 $\dim\mathfrak g/\dim V$ 배이고, 이 값은 $0$ 이 아니다. 충실하지 않은 표현은 핵의 보충 아이디얼에 같은 구성을 쓴다.
 
-## 증명의 요지
+## 증명
 
-1. 몫이 $1$ 차원 자명표현인 경우. $W\subset V$ 가 기약이고 $\mathfrak g$ 가 $V/W$ 에 $0$ 으로 작용하면, $c_\varphi$ 는 $\varphi(X)$ 들의 곱의 합이므로 $V$ 를 $W$ 안으로 보내고 $W$ 위에서는 $0$ 이 아닌 상수배다. 따라서 $\ker c_\varphi$ 가 $1$ 차원 보존 보충공간이다.
+1. 몫이 $1$ 차원 자명표현인 경우. $W\subset V$ 가 기약이고 $\mathfrak g$ 가 $V/W$ 에 $0$ 으로 작용한다고 하자. $W$ 가 자명표현이면 $\mathfrak g=\lbrack\mathfrak g,\mathfrak g\rbrack$ 이므로 $\mathfrak g$ 가 $V$ 전체에 $0$ 으로 작용하고, 아무 보충공간이나 보존된다. 그렇지 않으면 $c_\varphi$ 는 $\varphi(X)$ 들의 곱의 합이므로 $V$ 를 $W$ 안으로 보내고 $W$ 위에서는 $0$ 이 아닌 상수배다. 따라서 $\ker c_\varphi$ 가 $1$ 차원 보존 보충공간이다.
 2. 몫이 $1$ 차원 자명표현이고 $W$ 가 기약이 아닌 경우는 $\dim W$ 에 대한 귀납으로 1 로 줄인다.
-3. 일반의 경우. $W\subset V$ 에 대해 $\mathrm{Hom}(V,W)$ 의 부분공간 $\mathcal V=\lbrace f:f\vert_W\text{ 가 상수배}\rbrace$ 와 $\mathcal W=\lbrace f:f\vert_W=0\rbrace$ 을 잡는다. 둘 다 $\mathfrak g$ 의 작용 $(X\cdot f)(v)=Xf(v)-f(Xv)$ 로 보존되고 $\mathcal V/\mathcal W$ 는 $1$ 차원 자명표현이다. 2 로 $\mathcal W$ 의 보존 보충공간이 생기고, 그 생성원 $f$ 를 $f\vert_W=\mathrm{id}$ 로 정규화하면 $f$ 는 $\mathfrak g$ 의 작용과 교환하는 사영이다. $\ker f$ 가 $W$ 의 보존 보충공간이다.
+3. 일반의 경우. $W\subset V$ 에 대해 $\mathrm{Hom}(V,W)$ 안에서, $W$ 위에서 상수배인 $f$ 들의 부분공간 $\mathcal V$ 와 $W$ 위에서 $0$ 인 $f$ 들의 부분공간 $\mathcal W$ 를 잡는다. 둘 다 $\mathfrak g$ 의 작용 $(X\cdot f)(v)=Xf(v)-f(Xv)$ 로 보존되고 $\mathcal V/\mathcal W$ 는 $1$ 차원 자명표현이다. 2 로 $\mathcal W$ 의 보존 보충공간이 생기고, 그 생성원 $f$ 를 $W$ 위에서 항등사상이 되게 정규화하면 $f$ 는 $\mathfrak g$ 의 작용과 교환하는 사영이다. $\ker f$ 가 $W$ 의 보존 보충공간이다.
 
 ## Whitehead 첫째 보조정리
 
-**Whitehead 첫째 보조정리(Whitehead's first lemma).** 반단순 $\mathfrak g$ 의 유한차원 표현 $V$ 에 대해 $\mathfrak g$ 에서 $V$ 로 가는 [선형사상](linear-maps.md) $\delta$ 가 $\delta([X,Y])=X\delta(Y)-Y\delta(X)$ 를 만족하면 $\delta(X)=Xv$ 인 $v\in V$ 가 있다.
+Whitehead 첫째 보조정리(Whitehead's first lemma)에 따르면, 반단순 $\mathfrak g$ 의 유한차원 표현 $V$ 에 대해 $\mathfrak g$ 에서 $V$ 로 가는 [선형사상](linear-maps.md) $\delta$ 가 $\delta(\lbrack X,Y\rbrack)=X\delta(Y)-Y\delta(X)$ 를 만족하면 $\delta(X)=Xv$ 인 $v\in V$ 가 있다.
 
-표현의 짧은 [완전열](exact-sequences.md) $0\to W\to V\to U\to0$ 에서 선형 보충공간 둘의 차이는 $\mathrm{Hom}(U,W)$ 에 값을 갖는 이런 $\delta$ 를 준다. 보조정리를 $\mathrm{Hom}(U,W)$ 에 쓰면 보존되는 보충공간이 나오므로, 이 보조정리는 완전가약성과 동치다. [Lie 대수 코호몰로지](lie-algebra-cohomology.md)로 쓰면 보조정리는 $H^1(\mathfrak g,V)=0$ 이다.
+표현의 짧은 [완전열](exact-sequences.md) $0\to W\to V\to U\to0$ 에서 선형 보충공간 둘의 차이는 $\mathrm{Hom}(U,W)$ 에 값을 갖는 이런 $\delta$ 를 준다. 보조정리를 $\mathrm{Hom}(U,W)$ 에 쓰면 보존되는 보충공간이 나오므로 완전가약성이 이 보조정리에서 따라 나오고, 거꾸로 완전가약성에서 보조정리도 따라 나온다. [Lie 대수 코호몰로지](lie-algebra-cohomology.md)로 쓰면 보조정리는 $H^1(\mathfrak g,V)=0$ 이다.
 
 ## 성립하지 않는 경우
 

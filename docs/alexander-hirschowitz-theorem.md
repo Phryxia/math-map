@@ -16,12 +16,12 @@ $L_i$ 를 평면의 점 $p_i$ 로 보면, $L_i^3M$ 꼴 전부와 미분 쌍으�
 
 체는 대수적으로 닫혀 있고 표수가 $0$ 이라 한다. $\mathbb P^n$ 의 점의 성질이 **일반적(general)** 이라는 것은 그 성질이 어떤 진부분 닫힌 집합 밖의 모든 점에서 성립한다는 것이다.
 
-$\mathbb P^n$ 의 일반적인 점 $p_1,\dots,p_r$ 에 대해 각 $p_i$ 에서 값과 일차 편미분이 모두 $0$ 인 $s$ 차 형식들의 벡터 공간을 $\mathcal L\_{n,s}(2^r)$ 이라 쓴다. 이런 형식이 정하는 초곡면은 $p_i$ 를 **이중점(double point)** 으로 갖는다. 직관 절에서 $C^2$ 이 $\mathcal L\_{2,4}(2^5)$ 의 원소다.
+$\mathbb P^n$ 의 일반적인 점 $p_1,\dots,p_r$ 에 대해 각 $p_i$ 에서 값과 일차 편미분이 모두 $0$ 인 $s$ 차 형식들의 벡터 공간을 $\mathcal L_{n,s}(2^r)$ 이라 쓴다. 이런 형식이 정하는 초곡면은 $p_i$ 를 **이중점(double point)** 으로 갖는다. 직관 절에서 $C^2$ 이 $\mathcal L_{2,4}(2^5)$ 의 원소다.
 
 조건 하나가 차원을 하나씩 줄인다고 보면 다음 값이 나온다.
 
 $$
-\mathrm{edim}\thinspace\mathcal L\_{n,s}(2^r)=\max\Bigl(0,\ \binom{n+s}{n}-r(n+1)\Bigr)
+\mathrm{edim}\thinspace{\mathcal L}_{n,s}(2^r)=\max\Bigl(0,\ \binom{n+s}{n}-r(n+1)\Bigr)
 $$
 
 이 값을 **기대 차원(expected dimension)** 이라 한다. 실제 차원은 항상 기대 차원 이상이다. 직관 절의 경우는 기대 차원이 $15-15=0$ 인데 실제 차원이 $1$ 이다.
@@ -30,7 +30,7 @@ $$
 
 ## 정리의 진술
 
-> **정리.** $\dim\mathcal L\_{n,s}(2^r)$ 는 기대 차원과 같다. 예외는 $s=2$ 이고 $2\le r\le n$ 인 경우와 아래 표의 네 경우뿐이다[^1].
+Alexander 와 Hirschowitz 는 1995 년에 $\dim\mathcal L_{n,s}(2^r)$ 가 기대 차원과 같음을 증명했다. 예외는 $s=2$ 이고 $2\le r\le n$ 인 경우와 아래 표의 네 경우뿐이다[^1].
 
 $s=2$ 에서는 $r$ 개 점에서 특이한 이차형식이 그 점들이 펼치는 부분공간 전체에서 특이하므로, 조건들이 서로 독립이 아니다.
 
@@ -49,20 +49,20 @@ $s=2$ 에서는 $r$ 개 점에서 특이한 이차형식이 그 점들이 펼치
 
 ## Waring 계수로 옮긴 꼴
 
-$s$ 차 [Veronese 매장](veronese-embedding.md)의 상을 $V$ 라 하고 $N=\binom{n+s}{n}-1$ 이라 한다. [할선 다양체](secant-varieties.md) 문서의 Terracini 보조정리로 $\sigma_r(V)$ 의 접공간을 적으면 다음이 나온다.
+$s$ 차 [Veronese 매장](veronese-embedding.md)의 상을 $V$ 라 하고 $N=\binom{n+s}{n}-1$ 이라 한다. [할선 다양체](secant-varieties.md) 문서의 Terracini 보조정리로 $\sigma_r(V)$ 의 접공간을 적으면 다음 등식이 나온다.
 
 $$
-\dim\sigma_r(V)=N-\dim\mathcal L\_{n,s}(2^r)
+\dim\sigma_r(V)=N-\dim{\mathcal L}_{n,s}(2^r)
 $$
 
-그래서 일반 형식의 [Waring 계수](waring-rank.md)는 $\mathcal L\_{n,s}(2^r)=0$ 이 되는 가장 작은 $r$ 이다. 정리를 이 꼴로 옮기면 일반 형식의 Waring 계수는 $\lceil\binom{n+s}{n}/(n+1)\rceil$ 이고, 예외는 $s=2$ 와 $(n,s)=(2,4),(3,4),(4,4),(4,3)$ 이다. 뒤의 넷에서는 이 값보다 $1$ 크다. 같은 말로, $V$ 가 결손인 $r$ 은 위 예외의 $r$ 뿐이다.
+그래서 일반 형식의 [Waring 계수](waring-rank.md)는 $\mathcal L_{n,s}(2^r)=0$ 이 되는 가장 작은 $r$ 이다. 정리를 이 꼴로 옮기면 일반 형식의 Waring 계수는 $\lceil\binom{n+s}{n}/(n+1)\rceil$ 이고, 예외는 $s=2$ 와 $(n,s)=(2,4),(3,4),(4,4),(4,3)$ 이다. 뒤의 넷에서는 이 값보다 $1$ 크다. 같은 말로, $V$ 가 결손인 $r$ 은 위 예외의 $r$ 뿐이다.
 
-## 증명의 요지
+## 증명 방법
 
-차원은 점의 배치에 대해 위로 반연속이므로, 기대 차원을 갖는 특수한 배치 하나를 찾으면 일반적인 배치에서도 기대 차원이다. 초평면 $H$ 를 잡아 점 일부를 $H$ 위로 옮기면 다음 완전열이 생긴다.
+차원은 점의 배치에 대해 위로 반연속이므로, 기대 차원을 갖는 특수한 배치 하나를 찾으면 일반적인 배치에서도 기대 차원이다. 초평면 $H$ 를 잡아 점 일부를 $H$ 위로 옮긴다. 형식을 $H$ 에 제한하면 $H$ 위의 조건 $T$ 가 남고, $H$ 의 방정식으로 나눈 몫에는 $s-1$ 차의 잔여 조건 $R$ 이 남는다. 그래서 다음 완전열이 생긴다.
 
 $$
-0\to\mathcal L\_{n,s-1}(\text{잔여 조건})\to\mathcal L\_{n,s}(2^r)\to\mathcal L\_{H,s}(H\text{ 위의 조건})
+0\to{\mathcal L}_{n,s-1}(R)\to{\mathcal L}_{n,s}(2^r)\to{\mathcal L}_{H,s}(T)
 $$
 
 양 끝의 차원을 $n$ 과 $s$ 에 대한 귀납법으로 알면 가운데의 차원이 정해진다. 이것을 **Horace 방법(Horace method)** 이라 한다. 조건의 수가 $n+1$ 로 나누어떨어지지 않으면 이 방법이 맞지 않아, 이중점 하나를 $H$ 쪽 조건과 잔여 조건으로 쪼개는 미분 Horace 방법(differential Horace method)을 쓴다[^1].
