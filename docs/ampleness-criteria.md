@@ -2,9 +2,9 @@
 
 # 개요
 
-**풍부한 선다발의 수치 판정법(numerical criteria for ampleness)** 은 선다발이 사영공간으로의 매장을 주는지를 곡선과의 교차수로 판정하는 정리들이다. 사영평면을 한 점에서 부풀린 곡면 위의 선다발 $aH-bE$ 가운데 어느 것이 곡면을 사영공간에 넣는지 단면을 일일이 계산하지 않고 알고 싶다.
+**풍부한 선다발의 수치 판정법(numerical criteria for ampleness)** 은 선다발이 사영공간에 넣는 매장을 주는지를 곡선들과 맺는 교차수로 판정하는 정리들이다. 사영평면을 한 점에서 부풀린 곡면 위의 선다발 $aH-bE$ 가운데 어느 것이 곡면을 사영공간에 넣는지 단면을 일일이 계산하지 않고 알고 싶다.
 
-판정법은 이 물음을 곡선 두 개와의 교차수 $b$ 와 $a-b$ 가 양인지로 답한다.
+판정법은 이 물음을 두 곡선과 만나는 교차수 $b$ 와 $a-b$ 가 양인지로 답한다.
 
 # 직관
 
@@ -12,9 +12,9 @@
 
 선다발 $H$ 의 단면은 직선의 방정식이고, 이것이 주는 사상은 $X\to\mathbb P^2$ 이다. 이 사상은 $E$ 전체를 점 $p$ 로 보낸다. $H\cdot E=0$ 이므로 $E$ 위에서 $H$ 의 단면이 상수이기 때문이다.
 
-선다발 $2H-E$ 의 단면은 $p$ 를 지나는 원뿔곡선이고, $6-1=5$ 개의 계수가 사상 $X\to\mathbb P^4$ 를 준다. 이 사상은 매장이고 상은 차수 $(2H-E)^2=4-1=3$ 인 곡면이다. $E$ 와 $F$ 와의 교차수는 $(2H-E)\cdot E=1$, $(2H-E)\cdot F=1$ 로 둘 다 양이다.
+선다발 $2H-E$ 의 단면은 $p$ 를 지나는 원뿔곡선이고, $6-1=5$ 개의 계수가 사상 $X\to\mathbb P^4$ 를 준다. 이 사상은 매장이고 상은 차수 $(2H-E)^2=4-1=3$ 인 곡면이다. $E$ 와 $F$ 에 대한 교차수는 $(2H-E)\cdot E=1$, $(2H-E)\cdot F=1$ 로 둘 다 양이다.
 
-$X$ 위의 곡선은 모두 $E$ 와 $F$ 의 음이 아닌 결합과 류가 같다. 그래서 $aH-bE$ 가 모든 곡선과 양으로 만나는 것은 $(aH-bE)\cdot E=b\gt 0$ 과 $(aH-bE)\cdot F=a-b\gt 0$ 인 것과 같다. 매장을 주는 선다발이 정확히 이 조건으로 갈린다는 것이 이 문서의 정리들이다.
+$X$ 위의 곡선은 모두 $E$ 와 $F$ 의 음이 아닌 결합과 류가 같다. 그래서 $aH-bE$ 가 모든 곡선과 양으로 만날 필요충분조건은 $(aH-bE)\cdot E=b\gt 0$ 과 $(aH-bE)\cdot F=a-b\gt 0$ 이다. 매장을 주는 선다발이 정확히 이 조건으로 갈린다는 것이 이 문서의 정리들이다.
 
 # 정의
 
@@ -28,15 +28,15 @@ $N^1(X)$ 를 선다발을 교차수가 같은 것끼리 묶어 실계수로 늘�
 
 ## Nakai–Moishezon 판정법
 
-정리(Nakai–Moishezon 판정법, Nakai–Moishezon criterion). $L$ 이 풍부한 것은 $X$ 의 모든 양의 차원 기약 부분다양체 $V$ 에 대해 $L^{\dim V}\cdot V\gt 0$ 인 것과 동치다[^1].
+Nakai–Moishezon 판정법(Nakai–Moishezon criterion)에 따르면, $L$ 이 풍부할 필요충분조건은 $X$ 의 모든 양의 차원 기약 부분다양체 $V$ 에 대해 $L^{\dim V}\cdot V\gt 0$ 이라는 것이다[^1].
 
 곡면에서는 조건이 $L^2\gt 0$ 과 모든 곡선 $C$ 에서 $L\cdot C\gt 0$ 이다. 직관 절의 $2H-E$ 는 $L^2=3$ 이고 $E$, $F$ 와 $1$ 로 만난다.
 
-곡선과의 교차수가 모두 양이어도 $L^2\gt 0$ 이 빠지면 풍부하지 않을 수 있다. 종수 $2$ 이상인 곡선 위의 어떤 [선직곡면](ruled-surfaces.md)에는 모든 곡선과 양으로 만나지만 자기교차수가 $0$ 인 선다발이 있다(Mumford 의 예, Mumford's example)[^1].
+곡선과 만나는 교차수가 모두 양이어도 $L^2\gt 0$ 이 빠지면 풍부하지 않을 수 있다. 종수 $2$ 이상인 곡선 위의 어떤 [선직곡면](ruled-surfaces.md)에는 모든 곡선과 양으로 만나지만 자기교차수가 $0$ 인 선다발이 있다(Mumford 의 예, Mumford's example)[^1].
 
 ## Kleiman 판정법
 
-정리(Kleiman 판정법, Kleiman's criterion). $L$ 이 풍부한 것은 $\overline{\mathrm{NE}}(X)$ 의 $0$ 이 아닌 모든 원소 $z$ 에 대해 $L\cdot z\gt 0$ 인 것과 동치다. 풍부 원뿔은 nef 원뿔의 내부이고, nef 원뿔은 풍부 원뿔의 닫힘이다[^1].
+Kleiman 판정법(Kleiman's criterion)에 따르면, $L$ 이 풍부할 필요충분조건은 $\overline{\mathrm{NE}}(X)$ 의 $0$ 이 아닌 모든 원소 $z$ 에 대해 $L\cdot z\gt 0$ 이라는 것이다. 풍부 원뿔은 nef 원뿔의 내부이고, nef 원뿔은 풍부 원뿔의 닫힘이다[^1].
 
 Mumford 의 예는 곡선의 류는 모두 양으로 만나지만, 곡선의 류의 극한인 $\overline{\mathrm{NE}}(X)$ 의 경계 원소와는 $0$ 으로 만난다. Kleiman 판정법은 곡선 대신 그 닫힘을 보아 이 경우를 걸러 낸다.
 
@@ -44,13 +44,13 @@ Mumford 의 예는 곡선의 류는 모두 양으로 만나지만, 곡선의 류
 
 ## Seshadri 판정법
 
-정리(Seshadri 판정법, Seshadri's criterion). $L$ 이 풍부한 것은 양수 $\varepsilon$ 이 있어, 모든 점 $x$ 와 $x$ 를 지나는 모든 기약 곡선 $C$ 에 대해 $L\cdot C\ge\varepsilon\thinspace\mathrm{mult}\_xC$ 인 것과 동치다[^1].
+Seshadri 판정법(Seshadri's criterion)에 따르면, $L$ 이 풍부할 필요충분조건은 양수 $\varepsilon$ 이 있어 모든 점 $x$ 와 $x$ 를 지나는 모든 기약 곡선 $C$ 에 대해 $L\cdot C\ge\varepsilon\thinspace\mathop{\mathrm{mult}}\nolimits_xC$ 라는 것이다[^1].
 
-$\mathrm{mult}\_xC$ 는 $x$ 에서 $C$ 의 중복도다. 이 조건에서 가장 큰 $\varepsilon$ 을 점마다 잰 것이 [Seshadri 상수](seshadri-constants.md)(Seshadri constant)다.
+$\mathop{\mathrm{mult}}\nolimits_xC$ 는 $x$ 에서 $C$ 의 중복도다. 이 조건에서 가장 큰 $\varepsilon$ 을 점마다 잰 것이 [Seshadri 상수](seshadri-constants.md)(Seshadri constant)다.
 
 ## 코호몰로지 판정법
 
-정리(Cartan–Serre–Grothendieck). $L$ 이 풍부한 것은 모든 연접층 $\mathcal F$ 에 대해 충분히 큰 $m$ 에서 $H^i(X,\mathcal F\otimes L^m)=0$ $(i\gt 0)$ 인 것과 동치다[^2].
+Cartan–Serre–Grothendieck 에 따르면, $L$ 이 풍부할 필요충분조건은 모든 연접층 $\mathcal F$ 에 대해 충분히 큰 $m$ 에서 $H^i(X,\mathcal F\otimes L^m)=0$ $(i\gt 0)$ 이라는 것이다[^2].
 
 이 소멸은 [층 코호몰로지](sheaf-cohomology.md)의 Serre 소멸 정리(Serre vanishing theorem)이고, 풍부성을 교차수가 아닌 단면의 개수로 판정한다.
 
