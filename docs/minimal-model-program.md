@@ -28,33 +28,35 @@ $f:X\to Y$ 가 연결된 올을 갖는 사상이고 $\dim Y\lt\dim X$, $-K_X$ �
 
 # 성질
 
-## 곡면에서의 종료
+## 곡면에서 절차가 끝나는 이유
 
 (−1) 곡선을 하나 수축할 때마다 둘째 Betti 수가 $1$ 줄고 $K^2$ 가 $1$ 는다. 둘째 Betti 수는 $1$ 이상이므로 수축은 유한 번에 끝나고, 끝의 곡면에는 (−1) 곡선이 없다. 직관 절의 $X$ 는 $b_2=3$ 에서 시작해 $\mathbb P^2$ 의 $b_2=1$ 이나 $\mathbb P^1\times\mathbb P^1$ 의 $b_2=2$ 에서 멈췄다.
 
 ## 곡면의 끝 모형
 
-정리. 매끄러운 사영 곡면 $X$ 의 [Kodaira 차원](kodaira-dimension.md)이 $0$ 이상이면 $X$ 의 극소 모형이 있고 동형을 빼고 하나뿐이다. (−1) 곡선이 없는 곡면이 이 극소 모형이다[^2].
+매끄러운 사영 곡면 $X$ 의 [Kodaira 차원](kodaira-dimension.md)이 $0$ 이상이면 $X$ 의 극소 모형이 있고 동형을 빼고 하나뿐이다. (−1) 곡선이 없는 곡면이 이 극소 모형이다[^2].
 
-정리(Enriques). Kodaira 차원이 $-\infty$ 이고 (−1) 곡선이 없는 곡면은 $\mathbb P^2$ 이거나 곡선 위의 [선직곡면](ruled-surfaces.md)이다[^2].
+Enriques 에 따르면, Kodaira 차원이 $-\infty$ 이고 (−1) 곡선이 없는 곡면은 $\mathbb P^2$ 이거나 곡선 위의 [선직곡면](ruled-surfaces.md)이다[^2].
 
-$\kappa=-\infty$ 에서는 끝 모형이 하나로 정해지지 않는다. 직관 절의 $\mathbb P^2$ 와 $\mathbb P^1\times\mathbb P^1$ 외에도, 사영직선 위의 선직곡면 가운데 [Hirzebruch 곡면](hirzebruch-surfaces.md) $F_n$ $(n\ne 1)$ 이 모두 극소이고 서로 쌍유리 동치다.
+$\kappa=-\infty$ 에서는 끝 모형이 하나로 정해지지 않는다. 직관 절의 $\mathbb P^2$ 와 $\mathbb P^1\times\mathbb P^1$ 외에도, 사영직선 위의 선직곡면 가운데 [Hirzebruch 곡면](hirzebruch-surfaces.md) $\mathbb F_n$ $(n\ne 1)$ 이 모두 극소이고 서로 쌍유리 동치다.
 
 ## 원뿔 정리
 
 $X$ 위의 곡선을 실계수로 더한 류들이 이루는 볼록 뿔의 닫힘을 $\overline{\mathrm{NE}}(X)$ 라 한다. 이것을 곡선의 원뿔(cone of curves)이라 한다.
 
-정리(Mori 원뿔 정리, Mori's cone theorem). 매끄러운 사영 다양체 $X$ 에 대해 유리곡선 $C_1,C_2,\dots$ 이 있어 다음이 성립하고, 각 $C_i$ 는 $0\lt -K_X\cdot C_i\le\dim X+1$ 을 만족한다[^3].
+Mori 원뿔 정리(Mori's cone theorem)에 따르면, 매끄러운 사영 다양체 $X$ 에 대해 유리곡선 $C_1,C_2,\dots$ 이 있어 다음 등식이 성립한다[^3].
 
 $$
-\overline{\mathrm{NE}}(X)=\overline{\mathrm{NE}}(X)\_{K_X\ge 0}+\sum_i\mathbb R_{\ge 0}\lbrack C_i\rbrack
+\overline{\mathrm{NE}}(X)={\overline{\mathrm{NE}}(X)}_{K_X\ge 0}+\sum\mathbb R_{\ge 0}\lbrack C_i\rbrack
 $$
+
+첫째 항은 $\overline{\mathrm{NE}}(X)$ 가운데 $K_X$ 와 음이 아니게 만나는 부분이고, 합은 모든 $i$ 에 걸친다. 각 $C_i$ 는 $0\lt -K_X\cdot C_i\le\dim X+1$ 을 만족한다.
 
 $K_X$ 와 음으로 만나는 쪽의 반직선 $\mathbb R_{\ge 0}\lbrack C_i\rbrack$ 를 **극선(extremal ray)** 이라 한다. 곡면에서 극선은 (−1) 곡선, 선직곡면의 올, $\mathbb P^2$ 의 직선이 주는 반직선이다. 직관 절의 $X$ 에서는 $E_1$, $E_2$, $L$ 세 곡선이 극선을 주고, $\overline{\mathrm{NE}}(X)$ 는 이 셋으로 생성된다.
 
 ## 수축과 꽃잎 변환
 
-정리(수축 정리, contraction theorem). 극선 $R$ 마다 $R$ 에 류가 속하는 곡선을 정확히 점으로 보내는 사상 $\varphi_R:X\to Y$ 가 있다[^1].
+수축 정리(contraction theorem)에 따르면, 극선 $R$ 마다 $R$ 에 류가 속하는 곡선을 정확히 점으로 보내는 사상 $\varphi_R:X\to Y$ 가 있다[^1].
 
 수축은 세 가지다.
 
@@ -66,9 +68,9 @@ $K_X$ 와 음으로 만나는 쪽의 반직선 $\mathbb R_{\ge 0}\lbrack C_i\rbr
 
 ## 존재와 종료
 
-삼차원에서 꽃잎 변환의 존재는 Mori 가 증명했고[^4], 꽃잎 변환이 무한히 이어지지 않는다는 것도 삼차원에서 증명되었다[^1]. 일반 차원에서는 다음이 증명되었다.
+삼차원에서 꽃잎 변환의 존재는 Mori 가 증명했고[^4], 꽃잎 변환이 무한히 이어지지 않는다는 것은 Shokurov 가 삼차원에서 증명했다[^1].
 
-정리(Birkar–Cascini–Hacon–McKernan). 매끄러운 사영 다양체 $X$ 가 일반형이면 $X$ 의 극소 모형이 있다. $X$ 가 유리곡선으로 덮이면(uniruled) $X$ 는 Mori 올뭉치와 쌍유리 동치다[^5].
+일반 차원에서는 Birkar–Cascini–Hacon–McKernan 의 정리가 있다. 매끄러운 사영 다양체 $X$ 가 일반형이면 $X$ 의 극소 모형이 있고, $X$ 가 유리곡선으로 덮이면(uniruled) $X$ 는 Mori 올뭉치와 쌍유리 동치다[^5].
 
 극소 모형 $X'$ 에서 $K_{X'}$ 의 어떤 거듭제곱이 단면으로 생성된다는 진술이 풍부성 추측(abundance conjecture)이다. 곡면에서는 끝 모형의 분류로 성립한다.
 

@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 237 / 296. 다음 문서는 238번 minimal-model-program.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 247 / 296. 다음 문서는 248번 discriminant.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -245,6 +245,16 @@
 | pappus-theorem | 밑줄 이스케이프, 다음과 같다, 자리, 정리 표지 셋과 증명의 요지 둘, 동치 둘, 과의 제목, 각주 사이 빈 줄 |
 | ruled-surfaces | 붙다 둘, 밑줄 이스케이프, 정리 표지, 다음과 같다 셋, qquad, 단면 C₀ 이 어느 성분 쪽인지 표기 관례에 기대던 문장을 덜어냄 |
 | hirzebruch-surfaces | 밑줄 이스케이프, quad 표시식, 붙인, 정리 표지, 다음과 같다, 과의 제목 |
+| minimal-model-program | 정리 표지 다섯, 에서의 제목, 증명되었다를 증명한 사람과 해로 고침, 원뿔 정리 표시식의 합 범위를 문장으로 |
+| flops | 밑줄 이스케이프, 붙다, qquad, 정리 표지를 Kollár 등 증명자 문장으로, 각주 사이 빈 줄 |
+| seshadri-constants | inf 표시식을 집합으로, mult 연산자, 와의와 에서의, 동치, 다음을 |
+| veronese-embedding | 표시식 한 줄 정리, Horikawa 곡면 서술을 그런 곡면이 있다로 약하게 고침 |
+| rational-normal-curves | qquad 셋, 줄 안 합을 풀어 씀, 정리 표지, 과의, 정칙성 대상을 S/I 로 밝힘 |
+| secant-varieties | bigcup 범위를 문장으로, 에서의, 다음을, 와의 제목, 정리 표지, 각주 사이 빈 줄 |
+| varieties-of-minimal-degree | 줄 안 합을 풀어 씀, 정리 표지를 문장으로, 닿다, Hirzebruch 곡면 기호 |
+| virasoro-algebra | 2 단계 Gram 행렬식의 상수항이 c/2 로 틀려 c/16 으로 바로잡음, tfrac, dfrac, qquad, 동치, 정리 표지, 코셋 구성 문장, 삼각분해 아래첨자 렌더 깨짐 |
+| vertex-operator-algebras | 밑줄 이스케이프, qquad, 다음과 같다, 동치, 자리, 되었다, 짝수 유니모듈러 격자 지표가 늘 모듈러 함수라는 서술을 랭크 24 배수로 바로잡음, Zhu 정리를 지표가 펼치는 공간의 불변성으로 |
+| viviani-theorem | qquad, tfrac, 다음과 같다 둘 |
 
 ## 남긴 문제
 

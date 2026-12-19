@@ -18,13 +18,16 @@ $$
 
 # 정의
 
-$n,d\ge 1$ 이고 $N=\binom{n+d}{d}-1$ 이라 하자. $n+1$ 개 변수의 $d$ 차 단항식 $N+1$ 개로 점을 보내는 사상
+$n,d\ge 1$ 이고 $N=\binom{n+d}{d}-1$ 이라 하자. $n+1$ 개 변수의 $d$ 차 단항식 $N+1$ 개로 점을 보내는 다음 사상을 **Veronese 사상(Veronese map)** 이라 하고, 그 상을 Veronese 다양체라 한다.
 
 $$
-\nu_d:\mathbb P^n\to\mathbb P^N,\qquad x\mapsto(x^\alpha)\_{\vert\alpha\vert=d}
+\begin{gathered}
+\nu_d:\mathbb P^n\to\mathbb P^N\cr
+x\mapsto(x^\alpha)
+\end{gathered}
 $$
 
-를 **Veronese 사상(Veronese map)** 이라 하고, 그 상을 Veronese 다양체라 한다. $n=2$, $d=2$ 의 상 $\nu_2(\mathbb P^2)\subset\mathbb P^5$ 를 **Veronese 곡면(Veronese surface)** 이라 한다. $n=1$ 이면 상은 [유리 정규 곡선](rational-normal-curves.md)이다.
+좌표 $x^\alpha$ 는 $\vert\alpha\vert=d$ 인 단항식 전체를 돈다. $n=2$, $d=2$ 의 상 $\nu_2(\mathbb P^2)\subset\mathbb P^5$ 를 **Veronese 곡면(Veronese surface)** 이라 한다. $n=1$ 이면 상은 [유리 정규 곡선](rational-normal-curves.md)이다.
 
 # 성질
 
@@ -51,7 +54,7 @@ Veronese 곡면의 두 점을 잇는 직선들의 합집합은 위 행렬의 계
 # 활용
 
 - 차수를 일차로 바꾸기. $d$ 차 초곡면에 관한 진술을 $\nu_d$ 로 초평면에 관한 진술로 옮긴다. 일반적인 위치의 점을 지나는 초곡면의 개수 세기가 그 예다.
-- [Horikawa 곡면](horikawa-surfaces.md). $p_g=6$ 인 Horikawa 곡면의 표준 사상의 상이 Veronese 곡면이다.
+- [Horikawa 곡면](horikawa-surfaces.md). $p_g=6$ 인 Horikawa 곡면 가운데 표준 사상의 상이 Veronese 곡면인 것이 있다.
 - 텐서와 대칭 행렬. 대칭 텐서의 계수 $1$ 인 것들이 Veronese 다양체이고, [할선 다양체](secant-varieties.md)가 대칭 텐서의 계수 분해 문제에 나타난다.
 
 [^1]: J. Harris, *Algebraic Geometry: A First Course*, Graduate Texts in Mathematics 133, Springer, 1992, 2 강과 9 강.
