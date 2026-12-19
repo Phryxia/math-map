@@ -1,6 +1,6 @@
 # 진행 08-algebra
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 217 / 296. 다음 문서는 218번 varignon-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 227 / 296. 다음 문서는 228번 cubic-surfaces.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-08 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -225,6 +225,16 @@
 | quantum-groups | 한 줄 표시식 넷과 표시식 뒤 이어지는 문장, qquad, 정의와 정리 표지, R 행렬 고윳값을 성분 교환 합성으로 바로잡음, 1 의 거듭제곱근에서 ℓ 홀수 조건, 쌍대 Coxeter 수, 준위, 에서의, 각주 사이 빈 줄 |
 | van-aubel-theorem | 밑줄 이스케이프, 붙인, 증명의 요지 |
 | petr-douglas-neumann-theorem | 밑줄 이스케이프, quad 와 tfrac 표시식, 합 첨자, 다음과 같이, 증명의 요지 |
+| varignon-theorem | 인라인 tfrac, 증명의 요지, 다음과 같다 |
+| moduli-of-vector-bundles | 한 줄 표시식 셋과 이어지는 문장, 붙이다, 에서의, 증명의 요지, 안정 다발의 단순성 증명을 모순이 서도록 다시 씀, 공역류를 켤레류로, Higgs 다발 설명, 굵은 목록 표지, 각주 위치 |
+| d-modules | 밑줄 이스케이프, tfrac, 인라인 합, End 연산자, 각주 위치와 빈 줄 |
+| hitchin-fibration | 붙이다, 밑줄 이스케이프, qquad 와 직합 첨자, 표시식 뒤 이어지는 문장, 합 첨자, 군 괄호, 각주 사이 빈 줄 |
+| bruhat-tits-buildings | 군 괄호, qquad 둘, bigsqcup 첨자, 인라인 합, 다음과 같이, 붙인, 각주 위치와 빈 줄 |
+| intersection-theory | 밑줄 이스케이프, Tor 와 length 연산자, 표시식 뒤 이어지는 문장 다섯, 합 첨자 둘, 인라인 직합, 정리 표지와 증명의 요지, 에서의 둘, 와의, 붙여, 굵은 목록 표지, tfrac, 각주 사이 빈 줄 |
+| adjunction-formula | 다음이 넷, qquad, 합 첨자, 표 머리의 n 을 사영공간 차원으로 |
+| blow-ups | 밑줄 이스케이프, qquad 둘, 정리 표지 셋과 증명의 요지 셋, 붙인다, 닿는다, 과의 둘, 표시식 안 공백 이스케이프 |
+| cayley-bacharach-theorem | 밑줄 이스케이프, 보조정리와 정리 표지, 증명의 요지 |
+| cremona-group | 밑줄 이스케이프와 군 괄호, Cr 연산자, qquad 와 합 첨자, 정리 표지, 다음과 같다, 빈자리, 으로의, 과의 |
 
 ## 남긴 문제
 
