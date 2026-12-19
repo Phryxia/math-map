@@ -16,10 +16,15 @@
 
 ## 곡선의 곡률과 비틀림
 
-$\mathbb R^3$ 의 곡선 $\gamma$ 가 [호길이로 매개화](arc-length.md)되어 속도의 크기가 항상 $1$ 이라 한다. **단위접벡터(unit tangent vector)** $T$, **곡률** $\kappa$, **주법선(principal normal)** $N$, **종법선(binormal)** $B$ 는 다음이다.
+$\mathbb R^3$ 의 곡선 $\gamma$ 가 [호길이로 매개화](arc-length.md)되어 속도의 크기가 항상 $1$ 이라 한다. **단위접벡터(unit tangent vector)** $T$, **곡률** $\kappa$, **주법선(principal normal)** $N$, **종법선(binormal)** $B$ 는 다음 식으로 정한다.
 
 $$
-T=\gamma',\qquad \kappa=\lVert T'\rVert,\qquad N=\frac{T'}{\kappa},\qquad B=T\times N
+\begin{gathered}
+T=\gamma'\cr
+\kappa=\lVert T'\rVert\cr
+N=\frac{T'}{\kappa}\cr
+B=T\times N
+\end{gathered}
 $$
 
 곡률이 어디서도 $0$ 이 아니면 이 세 벡터는 각 점에서 [내적 공간](inner-product-spaces.md) $\mathbb R^3$ 의 정규직교기저를 이룬다. $B'$ 는 $N$ 의 배수이고, $B'=-\tau N$ 으로 정한 $\tau$ 가 **비틀림(torsion)** 이다. 비틀림은 곡선이 한 평면에서 벗어나는 정도를 잰다.
@@ -29,28 +34,32 @@ $$
 호길이가 아닌 일반 매개변수에서는 다음 공식을 쓴다.
 
 $$
-\kappa=\frac{\lVert \gamma'\times\gamma''\rVert}{\lVert\gamma'\rVert^{3}},\qquad
+\begin{gathered}
+\kappa=\frac{\lVert \gamma'\times\gamma''\rVert}{\lVert\gamma'\rVert^{3}}\cr
 \tau=\frac{(\gamma'\times\gamma'')\cdot\gamma'''}{\lVert\gamma'\times\gamma''\rVert^{2}}
+\end{gathered}
 $$
 
 나선 $\gamma(t)=(a\cos t,a\sin t,bt)$ 에서 $\lVert\gamma'\rVert^2=a^2+b^2$, $\gamma'\times\gamma''=(ab\sin t,-ab\cos t,a^2)$, $(\gamma'\times\gamma'')\cdot\gamma'''=a^2b$ 이므로 $\kappa=a/(a^2+b^2)$, $\tau=b/(a^2+b^2)$ 다. $b=0$ 이면 원의 $\kappa=1/a$, $\tau=0$ 이 나온다.
 
 ## 곡면의 두 기본형식
 
-곡면의 국소 매개화 $r(u,v)$ 와 단위법벡터 $n$ 을 고정한다. **제1 기본형식(first fundamental form)** $\mathrm{I}$ 는 접벡터의 길이를 재고, **제2 기본형식(second fundamental form)** $\mathrm{II}$ 는 법선 방향으로 휘는 정도를 잰다.
+곡면의 국소 매개화 $r(u,v)$ 와 단위법벡터 $n$ 을 고정한다. **제1 기본형식(first fundamental form)** $\mathrm{I}$ 는 접벡터의 길이를 재고, **제2 기본형식(second fundamental form)** $\mathrm{II}$ 는 법선 방향으로 휘는 정도를 잰다. 성분을 $E=r_u\cdot r_u$, $F=r_u\cdot r_v$, $G=r_v\cdot r_v$ 와 $e=r_{uu}\cdot n$, $f=r_{uv}\cdot n$, $g=r_{vv}\cdot n$ 으로 두면 두 형식은 다음 두 행렬이다.
 
 $$
-\mathrm{I}=\begin{pmatrix}E&F\cr F&G\end{pmatrix},\quad E=r_u\cdot r_u,\quad F=r_u\cdot r_v,\quad G=r_v\cdot r_v
+\begin{gathered}
+\mathrm{I}=\begin{pmatrix}E&F\cr F&G\end{pmatrix}\cr
+\mathrm{II}=\begin{pmatrix}e&f\cr f&g\end{pmatrix}
+\end{gathered}
 $$
 
-$$
-\mathrm{II}=\begin{pmatrix}e&f\cr f&g\end{pmatrix},\quad e=r_{uu}\cdot n,\quad f=r_{uv}\cdot n,\quad g=r_{vv}\cdot n
-$$
-
-**모양 연산자(shape operator)** 는 [행렬](matrices.md) $\mathrm{I}^{-1}\mathrm{II}$ 이고, 그 [고윳값](eigenvalues.md) $k_1,k_2$ 가 **주곡률(principal curvatures)** 이다. 모양 연산자는 [Gauss 사상](gauss-map.md) $n$ 의 미분에 음수를 붙인 것이다. **Gauss 곡률(Gaussian curvature)** $K$ 와 **평균곡률(mean curvature)** $H$ 는 모양 연산자의 [행렬식](determinants.md)과 대각합의 절반이다.
+**모양 연산자(shape operator)** 는 [행렬](matrices.md) $\mathrm{I}^{-1}\mathrm{II}$ 이고, 그 [고윳값](eigenvalues.md) $k_1,k_2$ 가 **주곡률(principal curvatures)** 이다. 모양 연산자는 [Gauss 사상](gauss-map.md) $n$ 의 미분의 부호를 바꾼 것이다. **Gauss 곡률(Gaussian curvature)** $K$ 와 **평균곡률(mean curvature)** $H$ 는 모양 연산자의 [행렬식](determinants.md)과 대각합의 절반이고, 주곡률과 두 형식으로 적으면 다음 식이다.
 
 $$
-K=k_1k_2=\frac{eg-f^{2}}{EG-F^{2}},\qquad H=\frac{k_1+k_2}{2}
+\begin{gathered}
+K=k_1k_2=\frac{eg-f^{2}}{EG-F^{2}}\cr
+H=\frac{k_1+k_2}{2}
+\end{gathered}
 $$
 
 반지름 $r$ 인 원기둥 $r(u,v)=(r\cos u,r\sin u,v)$ 에 안쪽 법선 $n=(-\cos u,-\sin u,0)$ 을 잡으면 $E=r^2$, $F=0$, $G=1$, $e=r$, $f=g=0$ 이다. 모양 연산자는 $\mathrm{diag}(1/r,0)$ 이고 $K=0$, $H=1/(2r)$ 이다. 반지름 $r$ 인 구면 $r(u,v)=(r\sin u\cos v,r\sin u\sin v,r\cos u)$ 에 안쪽 법선을 잡으면 $E=r^2$, $F=0$, $G=r^2\sin^2u$, $e=r$, $f=0$, $g=r\sin^2u$ 이므로 모양 연산자가 $\mathrm{diag}(1/r,1/r)$ 이고 $K=1/r^2$, $H=1/r$ 이다. 직관 절의 두 방향 곡률이 이 주곡률이다.
@@ -67,7 +76,7 @@ $K$ 의 부호에 따라 곡면은 점 근처에서 다음 모양이다.
 
 ## Frenet–Serret 공식
 
-호길이로 매개화되고 곡률이 $0$ 이 아닌 곡선의 $T,N,B$ 는 다음을 만족한다. 이것을 Frenet–Serret 공식(Frenet–Serret formulas)이라 한다[^1].
+호길이로 매개화되고 곡률이 $0$ 이 아닌 곡선의 $T,N,B$ 는 다음 식을 만족한다. 이것을 Frenet–Serret 공식(Frenet–Serret formulas)이라 한다[^1].
 
 $$
 \begin{pmatrix}T'\cr N'\cr B'\end{pmatrix}
@@ -91,13 +100,13 @@ $$
 
 ## Gauss–Bonnet 공식
 
-$R$ 이 곡면 위의 조각이고 경계가 조각마다 매끄러운 닫힌 곡선이면 다음이 성립한다[^3].
+$R$ 이 곡면 위의 조각이고 경계가 조각마다 매끄러운 닫힌 곡선이면 다음 식이 성립한다[^3].
 
 $$
-\iint_{R}K\thinspace dA+\oint_{\partial R}\kappa_g\thinspace ds+\sum_i \alpha_i=2\pi\chi(R)
+\iint_{R}K\thinspace dA+\oint_{\partial R}\kappa_g\thinspace ds+\sum\alpha_i=2\pi\chi(R)
 $$
 
-여기서 $\kappa_g$ 는 경계의 측지곡률(geodesic curvature), $\alpha_i$ 는 꼭짓점에서의 외각, $\chi$ 는 [Euler 지표](euler-characteristic.md)다. 경계가 없는 콤팩트 방향 곡면에서는 경계항이 사라지고 다음이 된다. 이것이 [Gauss–Bonnet 정리](gauss-bonnet.md)다.
+여기서 $\kappa_g$ 는 경계의 측지곡률(geodesic curvature), $\alpha_i$ 는 경계의 각 꼭짓점의 외각이고 합은 모든 꼭짓점에 걸친다. $\chi$ 는 [Euler 지표](euler-characteristic.md)다. 경계가 없는 콤팩트 방향 곡면에서는 경계항이 사라지고 다음 식이 된다. 이것이 [Gauss–Bonnet 정리](gauss-bonnet.md)다.
 
 $$
 \iint_{M}K\thinspace dA=2\pi\chi(M)=2\pi(2-2g)
@@ -119,7 +128,9 @@ $$
 - 곡선의 곡률은 경로 평활화와 모서리 검출에, 곡면의 주곡률은 형상 분류에 쓰인다.
 
 [^1]: Frenet–Serret 공식과 일반 매개변수 공식. Wolfram MathWorld, "Frenet Formulas". https://mathworld.wolfram.com/FrenetFormulas.html
+
 [^2]: Theorema Egregium: Gauss 곡률이 Riemann metric의 불변량이라는 Gauss(1827)의 결과. 개요와 Brioschi 공식은 O. Jaïbi, "Gaussian Curvature and The Gauss–Bonnet Theorem", Leiden bachelor thesis, §2. https://math.leidenuniv.nl/scripties/JaibiBach.pdf
+
 [^3]: Gauss–Bonnet 공식의 경계·꼭짓점 항을 포함한 진술. Wolfram MathWorld, "Gauss–Bonnet Formula". https://mathworld.wolfram.com/Gauss–BonnetFormula.html
 
 # 연관 문서

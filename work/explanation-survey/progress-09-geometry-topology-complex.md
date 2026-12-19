@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 51 / 347. 다음 문서는 52번 mobius-strip.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 61 / 347. 다음 문서는 62번 four-vertex-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -59,6 +59,16 @@
 | steenrod-operations | 표시식 합 첨자 둘, 다음이, 밑줄 이스케이프 넷, 증명의 요지 |
 | topological-groups | text 와 qquad 표시식 둘, 밑줄 이스케이프 열 남짓, 인라인 곱, 동치 둘, 근방 기저 조건에 교집합 조건 추가 |
 | torus | 대괄호, 로서의, 다음과 같다 셋, 증명의 요지 둘, 붙 |
+| mobius-strip | aligned 표시식, 증명의 요지 넷, 로서의, 로의, 닿 둘, 자리, 다음과 같다, 동치 |
+| classification-of-surfaces | 밑줄 이스케이프와 qquad 표시식, text 표시식, 첨자 붙은 곱 표시식, qquad 넷, 증명의 요지 제목 둘, 로부터의, 과의, 자리, 다음과 같이 |
+| mapping-class-group | 밑줄 이스케이프(GL, SL, Diff), 한 줄 표시식 둘, 증명의 요지, 각주 위치, 원환면에서 대각합 2 인 경우 설명 보완 |
+| seifert-surfaces | 정리 인용 블록 둘, 동치, 밑줄 이스케이프 다수, 막이 붙다 다수, 자리, 다음과 같다, 각주 사이 빈 줄 |
+| alexander-polynomial | 붙는, 부호를 붙여, 과의, 표시식 뒤 문장 이어짐 둘, 다음이, 삼엽매듭 종수 근거 보완 |
+| fibered-knots | 밑줄 이스케이프, 에서의, 다음과 같다, 동치, Milnor 올화의 함수 명시, 주기성 판정 근거를 단위근으로 고침 |
+| torus-knots | 밑줄 이스케이프 다수, 자리, 다음과 같다 둘, 다음이, 증명의 요지, colored Jones 증가율 표현 |
+| seifert-fibered-spaces | 첨자 붙은 합 표시식 둘, 다음과 같이 둘, text 와 띄움 표시식, SL 밑줄 이스케이프, tfrac 셋, 다음을 |
+| space-filling-curves | 밑줄 이스케이프, 극한 표시식 뒤 문장 이어짐, 각주 위치 둘, 동치 |
+| curvature | qquad 표시식 다섯, 다음을, 첨자 붙은 합 표시식, 에서의, 음수를 붙인, 각주 사이 빈 줄 |
 
 ## 남긴 문제
 
