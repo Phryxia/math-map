@@ -26,9 +26,9 @@ $\tilde H_i$ 는 축약 호몰로지, $\tilde H^j$ 는 축약 [코호몰로지](
 
 # 성질
 
-## 증명의 요지
+## 증명
 
-$U=S^n\setminus K$ 로 두고 쌍 $(S^n,U)$ 의 긴 완전열을 쓴다.
+증명은 쌍의 긴 완전열로 문제를 상대 호몰로지로 옮기는 데서 시작한다. $U=S^n\setminus K$ 로 두고 쌍 $(S^n,U)$ 의 다음 긴 완전열을 쓴다.
 
 $$
 \tilde H_{i+1}(S^n)\to H_{i+1}(S^n,U)\to\tilde H_i(U)\to\tilde H_i(S^n)
@@ -44,10 +44,13 @@ $$
 
 ## 매듭과 링크
 
-$S^3$ 안에 서로 만나지 않는 원 $r$ 개로 된 링크(link) $L$ 을 넣으면 다음이 나온다.
+$S^3$ 안에 서로 만나지 않는 원 $r$ 개로 된 링크(link) $L$ 을 넣으면 다음 두 동형이 나온다.
 
 $$
-H_1(S^3\setminus L)\cong\mathbb Z^r,\qquad H_2(S^3\setminus L)\cong\mathbb Z^{r-1}
+\begin{gathered}
+H_1(S^3\setminus L)\cong\mathbb Z^r\cr
+H_2(S^3\setminus L)\cong\mathbb Z^{r-1}
+\end{gathered}
 $$
 
 $H_1$ 의 생성원은 각 성분을 한 번 감는 작은 고리다. 바깥의 고리 $c$ 를 $(\mathrm{lk}(c,K_1),\dots,\mathrm{lk}(c,K_r))$ 로 보내는 사상이 동형이다. 그래서 매듭 바깥의 호몰로지는 매듭을 구별하지 못하고, 매듭을 구별하려면 바깥의 [기본군](fundamental-group.md)이나 [매듭 불변량](knot-invariants.md)이 필요하다.

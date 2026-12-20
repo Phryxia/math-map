@@ -24,13 +24,13 @@ $X\subset\mathbb P^N$ 을 $n$ 차원 매끄러운 [사영다양체](projective-v
 
 ## 아핀 다양체의 Morse 이론
 
-정리(Andreotti–Frankel). $\mathbb C^M$ 안의 $n$ 차원 매끄러운 아핀 다양체 $V$ 는 차원이 $n$ 이하인 [CW 복합체](cw-complexes.md)와 호모토피 동치다[^1]. 그래서 $k\gt n$ 이면 $H_k(V;\mathbb Z)=0$ 이다.
+Andreotti–Frankel 정리에 따르면, $\mathbb C^M$ 안의 $n$ 차원 매끄러운 아핀 다양체 $V$ 는 차원이 $n$ 이하인 [CW 복합체](cw-complexes.md)와 호모토피 동치다[^1]. 그래서 $k\gt n$ 이면 $H_k(V;\mathbb Z)=0$ 이다.
 
-증명의 요지. 일반적인 점 $p$ 를 잡아 $f(z)=\vert z-p\vert^2$ 를 $V$ 위의 [Morse 함수](morse-theory.md)로 쓴다. 임계점에서 실 Hesse 형식 $h$ 는 접공간의 복소구조 $J$ 에 대해 $h(v,v)+h(Jv,Jv)=4\vert v\vert^2$ 을 만족한다. 좌변은 $f$ 의 복소 Hesse 형식의 $4$ 배이고, 정칙 매장으로 제한해도 $\vert z-p\vert^2$ 의 복소 Hesse 형식은 $\vert v\vert^2$ 그대로다. $h$ 가 음의 정부호인 부분공간 $W$ 는 $W\cap JW=0$ 이므로 실차원이 $n$ 이하이고, 모든 임계점의 지표가 $n$ 이하다.
+증명은 거리 제곱 함수의 임계점 지표를 재는 것이다. 일반적인 점 $p$ 를 잡아 $f(z)=\vert z-p\vert^2$ 를 $V$ 위의 [Morse 함수](morse-theory.md)로 쓴다. 임계점에서 실 Hesse 형식 $h$ 는 접공간의 복소구조 $J$ 에 대해 $h(v,v)+h(Jv,Jv)=4\vert v\vert^2$ 을 만족한다. 좌변은 $f$ 의 복소 Hesse 형식의 $4$ 배이고, 정칙 매장으로 제한해도 $\vert z-p\vert^2$ 의 복소 Hesse 형식은 $\vert v\vert^2$ 그대로다. $h$ 가 음의 정부호인 부분공간 $W$ 는 $W\cap JW=0$ 이므로 실차원이 $n$ 이하이고, 모든 임계점의 지표가 $n$ 이하다.
 
 ## 초평면 정리의 증명
 
-$X\setminus Y$ 는 $\mathbb P^N\setminus H\cong\mathbb C^N$ 안의 $n$ 차원 매끄러운 아핀 다양체다. [Poincaré 쌍대성](poincare-duality.md)의 상대 판본(Lefschetz 쌍대성, Lefschetz duality)으로 다음이 나온다.
+$X\setminus Y$ 는 $\mathbb P^N\setminus H\cong\mathbb C^N$ 안의 $n$ 차원 매끄러운 아핀 다양체다. [Poincaré 쌍대성](poincare-duality.md)의 상대 판본(Lefschetz 쌍대성, Lefschetz duality)으로 다음 동형이 나온다.
 
 $$
 H^i(X,Y;\mathbb Z)\cong H_{2n-i}(X\setminus Y;\mathbb Z)
@@ -48,14 +48,14 @@ $\mathbb P^{n+1}$ 안의 매끄러운 초곡면 $Y$ 를 차수 $d$ 의 [Veronese
 
 ## Picard 군
 
-정리(Grothendieck–Lefschetz). 풍부한 매끄러운 인자 $Y\subset X$ 가 $\dim Y\ge 3$ 이면 $\mathrm{Pic}(X)\to\mathrm{Pic}(Y)$ 가 동형이다[^2].
+Grothendieck–Lefschetz 정리에 따르면, 풍부한 매끄러운 인자 $Y\subset X$ 가 $\dim Y\ge 3$ 이면 $\mathrm{Pic}(X)\to\mathrm{Pic}(Y)$ 가 동형이다[^2].
 
 $\dim Y=2$ 이면 이 동형이 성립하지 않는다. $\mathbb P^3$ 의 이차곡면은 $\mathrm{Pic}=\mathbb Z^2$ 다. 차수 $4$ 이상의 매우 일반적인 곡면에서는 $\mathrm{Pic}=\mathbb Z H$ 이다([Noether–Lefschetz 정리](noether-lefschetz-theorem.md)).
 
 # 활용
 
 - [Fano 다양체](fano-varieties.md)의 Picard 수. $\mathbb P^4$ 의 매끄러운 삼차와 사차 초곡면은 Grothendieck–Lefschetz 정리로 $\mathrm{Pic}=\mathbb Z$ 이므로 Fano 다양체 분류 표의 Picard 수 $1$ 인 족에 든다.
-- Hodge 이론적 증명. [Kodaira 소멸 정리](kodaira-vanishing-theorem.md)의 Akizuki–Nakano 판본으로 $H^q(X,\Omega^p)\to H^q(Y,\Omega^p\_Y)$ 가 $p+q\le n-2$ 에서 동형임을 보이면, Hodge 분해로 복소계수 판본이 나온다.
+- Hodge 이론적 증명. [Kodaira 소멸 정리](kodaira-vanishing-theorem.md)의 Akizuki–Nakano 판본으로 $H^q(X,\Omega^p)\to H^q(Y,\Omega_Y^p)$ 가 $p+q\le n-2$ 에서 동형임을 보이면, Hodge 분해로 복소계수 판본이 나온다.
 - Lefschetz 연필과 소멸 사이클. 초평면 단면을 한 매개변수로 움직이면 특이한 단면에서 [소멸 사이클](vanishing-cycles.md)이 나타나고, 가운데 차수의 코호몰로지가 이 사이클들로 생성된다. [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md)은 에탈 코호몰로지에서 같은 구조를 쓴다.
 - 기본군의 계산. 고차원 다양체의 기본군을 충분히 일반적인 곡면 단면의 기본군으로 줄여 계산한다. 평면곡선의 여집합에 대한 Zariski–van Kampen 방법이 이 판본을 쓴다.
 

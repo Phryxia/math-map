@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 81 / 347. 다음 문서는 82번 minimal-surfaces.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 91 / 347. 다음 문서는 92번 casey-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -89,6 +89,16 @@
 | morera-theorem | 증명의 요지 제목, cases 표시식, 첨자 붙은 최댓값과 극한, 인라인 합, 동치, 다음이 셋, 닿 |
 | morse-theory | 표시식 뒤 문장 이어짐, 소개 없는 표시식, qquad 표시식 둘, 첨자 붙은 합 다수, 밑줄 이스케이프, 준위 둘, 증명의 요지, 다음이 |
 | lusternik-schnirelmann-category | text 표시식, 증명의 요지 둘, 인라인 첨자 최댓값, 다음이 |
+| minimal-surfaces | qquad 표시식, 다음이 셋, 동치 둘, 증명의 요지, 인라인 tfrac, 밑줄 이스케이프, 각주 사이 빈 줄 |
+| mean-curvature-flow | 밑줄 이스케이프 다수, 표시식 뒤 문장 이어짐 둘, 소개 없는 표시식, 다음이, 증명의 요지, 정리 이름표, 닿, 각주 사이 빈 줄 |
+| partitions-of-unity | 밑줄 이스케이프 다수, qquad 표시식과 표시식 뒤 문장 이어짐, tfrac 다수, 인라인 합 셋, 붙다 셋, 에서의 |
+| peaucellier-lipkin-linkage | 다음이, 자리, 닿, OP 와 OQ 의 움직이는 범위 고침 |
+| phragmen-lindelof | 정리 이름표, 증명의 요지, 끝 표시, 다음을, 다음이, 밑줄 이스케이프, 각주의 대시 |
+| carlson-theorem | qquad 표시식, 정리 이름표, 증명의 요지, 끝 표시, 에서의 다섯, 다음을, 다음이, 각주의 대시와 빈 줄 |
+| poincare-duality | qquad 표시식, 밑줄 이스케이프 넷, 과의 셋, 에서의, 증명의 요지, 각주 위치, cap 곱 경계 공식의 부호 고침 |
+| alexander-duality | 증명의 요지 제목, qquad 표시식, 다음이, 표시식 소개 문장 |
+| lefschetz-hyperplane-theorem | 정리 이름표 둘, 증명의 요지, 다음이, 밑줄 이스케이프 |
+| ptolemy-inequality | qquad 표시식, 밑줄 이스케이프, 증명의 요지, 동치 셋, 다음이 둘, 다음을 |
 
 ## 남긴 문제
 
