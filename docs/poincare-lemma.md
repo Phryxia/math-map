@@ -8,7 +8,7 @@
 
 힘 $(P,Q)=(2xy,\thinspace x^2)$ 를 [미분형식](differential-forms.md) $\omega=2xy\thinspace dx+x^2\thinspace dy$ 로 쓴다. 퍼텐셜 $f$ 는 $df=\omega$ 인 함수, 곧 $\partial f/\partial x=2xy$ 이고 $\partial f/\partial y=x^2$ 인 함수다. 이런 $f$ 가 있으면 혼합 편미분이 같아야 하므로 $\partial P/\partial y=\partial Q/\partial x$ 이고, 여기서는 둘 다 $2x$ 다. 형식으로는 $d\omega=0$ 이다.
 
-이 조건만으로 $f$ 를 만든다. 원점에서 점 $(x,y)$ 까지 선분 $t\mapsto(tx,ty)$, $0\le t\le 1$ 을 따라 $\omega$ 를 적분한 값을 $f(x,y)$ 로 둔다. 선분 위에서 $dx=x\thinspace dt$, $dy=y\thinspace dt$ 이므로 다음이 나온다.
+이 조건만으로 $f$ 를 만든다. 원점에서 점 $(x,y)$ 까지 선분 $t\mapsto(tx,ty)$, $0\le t\le 1$ 을 따라 $\omega$ 를 적분한 값을 $f(x,y)$ 로 둔다. 선분 위에서 $dx=x\thinspace dt$, $dy=y\thinspace dt$ 이므로 다음 적분이 나온다.
 
 $$
 f(x,y)=\int_0^1\big(2(tx)(ty)\cdot x+(tx)^2\cdot y\big)\thinspace dt=\int_0^1 3t^2x^2y\thinspace dt=x^2y
@@ -32,27 +32,27 @@ $d\omega=0$ 인 형식을 **닫힌 형식(closed form)**, 어떤 $\eta$ 로 $\om
 
 ## 원뿔 작용소
 
-$U$ 가 원점에 대해 별 모양일 때 $k$ 형식 $\omega$ ($k\ge 1$) 의 **원뿔 작용소(cone operator)** $K\omega$ 는 다음 $(k-1)$ 형식이다.
+$U$ 가 원점에 대해 별 모양일 때 $k$ 형식 $\omega$ ($k\ge 1$) 의 **원뿔 작용소(cone operator)** $K\omega$ 는 점 $x$ 의 벡터 $v_1,\dots,v_{k-1}$ 에 다음 값을 주는 $(k-1)$ 형식이다.
 
 $$
-(K\omega)\_x(v_1,\dots,v_{k-1})=\int_0^1 t^{k-1}\thinspace\omega_{tx}(x,v_1,\dots,v_{k-1})\thinspace dt
+K\omega(v_1,\dots,v_{k-1})=\int_0^1 t^{k-1}\thinspace\omega(x,v_1,\dots,v_{k-1})\thinspace dt
 $$
 
-점 $x$ 를 원점과 잇는 방향 $x$ 를 첫 인수로 넣고, 선분 위의 점 $tx$ 에서 형식의 값을 모아 적분한다. 인자 $t^{k-1}$ 은 나머지 $k-1$ 개 인수가 점 $tx$ 에서 길이가 $t$ 배로 줄어든 것을 보정한다. 호모토피 작용소(homotopy operator)라고도 부른다.
+적분 안의 $\omega$ 는 점 $tx$ 에서 계산한다. 점 $x$ 를 원점과 잇는 방향 $x$ 를 첫 인수로 넣고, 선분 위의 점 $tx$ 에서 형식의 값을 모아 적분한다. 인자 $t^{k-1}$ 은 나머지 $k-1$ 개 인수가 점 $tx$ 에서 길이가 $t$ 배로 줄어든 것을 보정한다. 호모토피 작용소(homotopy operator)라고도 부른다.
 
 $k=1$ 이면 $(K\omega)(x)=\int_0^1\omega_{tx}(x)\thinspace dt$ 이고 직관 절의 선분 적분이다. 직관 절의 $\omega$ 에서 $K\omega=x^2y$ 다.
 
-$k=2$ 이고 $\omega=dx\wedge dy$ 이면 $\omega(x,v)=x_1v_2-x_2v_1$ 이므로 다음이 나온다.
+$k=2$ 이고 $\omega=dx\wedge dy$ 이면 $\omega(x,v)=x_1v_2-x_2v_1$ 이므로 다음 식이 나온다.
 
 $$
-K(dx\wedge dy)=\int_0^1 t\thinspace dt\cdot(x\thinspace dy-y\thinspace dx)=\tfrac12(x\thinspace dy-y\thinspace dx)
+K(dx\wedge dy)=\int_0^1 t\thinspace dt\cdot(x\thinspace dy-y\thinspace dx)=\frac12(x\thinspace dy-y\thinspace dx)
 $$
 
 # 성질
 
 ## 호모토피 공식
 
-원점에 대해 별 모양인 $U$ 위의 $k$ 형식 $\omega$ ($k\ge 1$) 에 대해 다음이 성립한다.
+원점에 대해 별 모양인 $U$ 위의 $k$ 형식 $\omega$ ($k\ge 1$) 에 대해 다음 등식이 성립한다.
 
 $$
 \omega=d(K\omega)+K(d\omega)
@@ -60,17 +60,19 @@ $$
 
 $0$ 형식 $f$ 에는 $K(df)=f-f(0)$ 이 성립한다.
 
-증명의 요지. 선형이므로 $\omega=f\thinspace dx^{i_1}\wedge\cdots\wedge dx^{i_k}$ 한 항만 보면 된다. $d(K\omega)$ 와 $K(d\omega)$ 를 좌표로 전개하면 $x^{i_j}$ 를 미분한 항과 $f$ 를 미분한 항만 남고, 둘을 더하면 다음이 나온다.
+증명은 $K$ 가 선형이므로 $\omega=f\thinspace dx^{i_1}\wedge\cdots\wedge dx^{i_k}$ 한 항만 보면 된다는 데서 시작한다. $d(K\omega)$ 와 $K(d\omega)$ 를 좌표로 전개하면 $x^{i_j}$ 를 미분한 항과 $f$ 를 미분한 항만 남는다. 둘을 더한 계수는 다음 적분이다.
 
 $$
-\int_0^1\Big(k\thinspace t^{k-1}f(tx)+t^k\sum_i x^i\frac{\partial f}{\partial x^i}(tx)\Big)\thinspace dt=\int_0^1\frac{d}{dt}\big(t^kf(tx)\big)\thinspace dt=f(x)
+\int_0^1\Big(k\thinspace t^{k-1}f(tx)+t^k\sum x^i\frac{\partial f}{\partial x^i}(tx)\Big)\thinspace dt=\int_0^1\frac{d}{dt}\big(t^kf(tx)\big)\thinspace dt=f(x)
 $$
+
+합은 $i=1,\dots,n$ 에 걸친다.
 
 ## Poincaré 보조정리
 
 원점에 대해 별 모양인 $U$ 에서 $k\ge 1$ 인 닫힌 형식 $\omega$ 는 완전하고, $\eta=K\omega$ 가 $d\eta=\omega$ 를 만족한다. 호모토피 공식에서 $d\omega=0$ 을 넣으면 바로 나온다. [de Rham 코호몰로지](de-rham-cohomology.md)로 쓰면 $k\ge 1$ 에서 $H^k_{\mathrm{dR}}(U)=0$ 이다.
 
-$\mathbb R^2$ 의 $\omega=dx\wedge dy$ 는 닫혀 있고, 정의 절의 계산으로 $K\omega=\tfrac12(x\thinspace dy-y\thinspace dx)$ 다. 미분하면 $\tfrac12(dx\wedge dy-dy\wedge dx)=dx\wedge dy$ 로 $\omega$ 가 나온다.
+$\mathbb R^2$ 의 $\omega=dx\wedge dy$ 는 닫혀 있고, 정의 절의 계산으로 $K\omega=(x\thinspace dy-y\thinspace dx)/2$ 다. 미분하면 $(dx\wedge dy-dy\wedge dx)/2=dx\wedge dy$ 로 $\omega$ 가 나온다.
 
 ## 퍼텐셜의 비유일성
 

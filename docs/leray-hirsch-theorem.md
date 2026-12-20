@@ -18,9 +18,9 @@ Klein 병의 정수 계수 코호몰로지는 $\mathbb Z,\mathbb Z,\mathbb Z/2$ 
 
 연속사상 $p\colon E\to B$ 가 공간 $F$ 를 올로 하는 **올다발(fiber bundle)** 이라는 것은, $B$ 의 각 점에 열린 근방 $U$ 와 위상동형 $p^{-1}(U)\cong U\times F$ 가 있어 이 동형이 $p$ 를 첫 성분의 사영으로 보낸다는 것이다. 올다발은 [올화](fibrations.md)다. 직관 절의 $K\to S^1$ 은 올이 $S^1$ 인 올다발이고, 밑공간의 작은 호 위에서는 곱이지만 전체로는 곱이 아니다.
 
-## 올로의 제한
+## 올에 제한하기
 
-$b\_0\in B$ 위의 올 $F=p^{-1}(b\_0)$ 의 포함사상을 $i\colon F\to E$ 라 한다. 류 $c\in H^k(E;R)$ 의 제한 $i^\ast c\in H^k(F;R)$ 이 올의 코호몰로지에서 어떤 류인지를 본다. 직관 절의 $b$ 는 $i^\ast b$ 가 $H^1(S^1;\mathbb Z/2)$ 의 생성원인 류다.
+$b_0\in B$ 위의 올 $F=p^{-1}(b_0)$ 의 포함사상을 $i\colon F\to E$ 라 한다. 류 $c\in H^k(E;R)$ 의 제한 $i^\ast c\in H^k(F;R)$ 이 올의 코호몰로지에서 어떤 류인지를 본다. 직관 절의 $b$ 는 $i^\ast b$ 가 $H^1(S^1;\mathbb Z/2)$ 의 생성원인 류다.
 
 # 성질
 
@@ -31,15 +31,15 @@ $p\colon E\to B$ 가 올이 $F$ 인 올다발이고 $R$ 가 가환환이며 다�
 - 각 $n$ 에서 $H^n(F;R)$ 이 유한생성 자유 $R$ 가군이다.
 - 류 $c_j\in H^{k_j}(E;R)$ 들이 있어, 모든 올에서 제한 $i^\ast c_j$ 들이 $H^\ast(F;R)$ 의 기저를 이룬다.
 
-그러면 다음 사상은 $R$ 가군의 동형이다.
+그러면 $\beta\otimes i^\ast c_j$ 를 $p^\ast\beta\cup c_j$ 로 보내는 다음 사상은 $R$ 가군의 동형이다.
 
 $$
-\Phi\colon H^\ast(B;R)\otimes_RH^\ast(F;R)\to H^\ast(E;R),\qquad \beta\otimes i^\ast c_j\mapsto p^\ast\beta\cup c_j
+\Phi\colon H^\ast(B;R)\otimes_RH^\ast(F;R)\to H^\ast(E;R)
 $$
 
 $\Phi$ 는 $H^\ast(B;R)$ 가군의 동형이기도 하다. $H^\ast(E;R)$ 은 $c_j$ 들을 기저로 하는 자유 $H^\ast(B;R)$ 가군이다. Klein 병에서 $R=\mathbb Z/2$, $c_1=1$, $c_2=b$ 로 두면 조건이 성립하고, $H^\ast(K;\mathbb Z/2)$ 은 $1$ 과 $b$ 를 기저로 하는 자유 $H^\ast(S^1;\mathbb Z/2)$ 가군이다.
 
-증명의 요지. $B$ 가 유한 [CW 복합체](cw-complexes.md)(closure-finite weak topology)이면 세포의 개수에 대한 귀납법이다. 다발이 곱인 열린 집합 위에서는 $\Phi$ 가 Künneth 동형이다. 두 열린 집합의 합집합 위에서는 양쪽의 [Mayer–Vietoris 완전열](mayer-vietoris.md)을 $\Phi$ 가 잇고, 다섯 보조정리(five lemma)로 동형이 늘어난다. 일반적인 $B$ 는 CW 근사와 극한으로 넘어간다.
+증명은 $B$ 가 유한 [CW 복합체](cw-complexes.md)(closure-finite weak topology)일 때 세포의 개수에 대한 귀납법에서 시작한다. 다발이 곱인 열린 집합 위에서는 $\Phi$ 가 Künneth 동형이다. 두 열린 집합의 합집합 위에서는 양쪽의 [Mayer–Vietoris 완전열](mayer-vietoris.md)을 $\Phi$ 가 잇고, 다섯 보조정리(five lemma)로 동형이 늘어난다. 일반적인 $B$ 는 CW 근사와 극한으로 넘어간다.
 
 ## 환 동형이 아님
 
@@ -49,7 +49,7 @@ $K$ 는 방향을 줄 수 없는 닫힌 곡면이어서 $\mathbb Z/2$ 계수의 
 
 ## 스펙트럼 수열로 본 조건
 
-[스펙트럼 수열](spectral-sequences.md)로는 다음과 같다. 정리의 두 조건 아래 Serre 스펙트럼 수열의 $E_2$ 항이 $H^\ast(B;R)\otimes H^\ast(F;R)$ 이고, 올의 류가 전체공간으로 늘어나므로 모든 미분이 $0$ 이어서 $E_2=E_\infty$ 다. 직관 절의 정수 계수 Klein 병에서는 밑공간의 기본군이 올의 코호몰로지에 $-1$ 로 작용해 $E_2$ 항부터 곱의 꼴이 아니다.
+[스펙트럼 수열](spectral-sequences.md)로 보면, 정리의 두 조건 아래 Serre 스펙트럼 수열의 $E_2$ 항이 $H^\ast(B;R)\otimes H^\ast(F;R)$ 이고, 올의 류가 전체공간으로 늘어나므로 모든 미분이 $0$ 이어서 $E_2=E_\infty$ 다. 직관 절의 정수 계수 Klein 병에서는 밑공간의 기본군이 올의 코호몰로지에 $-1$ 로 작용해 $E_2$ 항부터 곱의 꼴이 아니다.
 
 ## 사영다발 공식
 
@@ -62,6 +62,7 @@ $E\to B$ 가 계수 $n$ 인 복소 [벡터다발](vector-bundles.md)이면, 각 
 - [깃발다양체](flag-varieties.md). $\mathbb C^n$ 의 완전 깃발 다양체는 사영다발을 $n-1$ 번 쌓은 공간이고, Leray–Hirsch 정리를 되풀이해 코호몰로지가 자유 가군이며 계수 합이 $n!$ 임을 얻는다.
 
 [^1]: A. Hatcher, *Algebraic Topology*, Cambridge University Press, 2002, 정리 4D.1. 같은 절이 사영다발과 깃발다발의 코호몰로지를 계산한다.
+
 [^2]: A. Grothendieck, "La théorie des classes de Chern", *Bulletin de la Société Mathématique de France* 86 (1958).
 
 # 연관 문서

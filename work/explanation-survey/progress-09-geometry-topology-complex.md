@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 181 / 347. 다음 문서는 182번 chern-simons.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 191 / 347. 다음 문서는 192번 clifford-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -189,6 +189,16 @@
 | teichmuller-theorem | 자리, 표시식 뒤 문장 셋, qquad, 다음이 셋, 증명의 요지 둘, 인라인 inf, 각주 위치 둘 |
 | differential-forms | 에서의 둘, 첨자 붙은 합, 인라인 합 둘, 다음과 같다, 다음이 둘, 첨자 표기, 소개 없는 표시식, 표시식 뒤 문장 둘, 동치 문장, 인라인 frac, 정리과 조사 |
 | de-rham-cohomology | 첨자 표기와 qquad 둘, 인라인 frac 과 직합, 증명의 요지, cases, 첨자 붙은 합, 소개 없는 표시식 |
+| chern-simons | tfrac 셋, 첨자 표기, 표시식 뒤 문장 셋, text, 다음과 같다 셋, 인라인 frac 둘, 자리, 붙 둘, 과의, 각주 빈 줄 |
+| casson-invariant | 표시식 뒤 문장, tfrac 넷, text, 다음이 둘, 번호 목록 속 표시식, 인라인 합, 각주 위치와 빈 줄, 과의, 에서의, 붙 셋, 되었다 |
+| hodge-theory | 첨자 표기, 표시식 뒤 문장 여덟, 소개 없는 표시식 셋, qquad, text, 다음이, 인라인 직합, 붙 셋, Kähler 항등식 설명을 ∂̄ Laplace 작용소의 두 배로 바로잡음 |
+| index-theorem | 첨자 표기, 표시식 뒤 문장 둘, qquad, 인라인 frac 셋, 인라인 합, Rokhlin 정리에 Dirac 지표가 짝수라는 조건을 보탬 |
+| kunneth-formula | 첨자 표기, qquad 셋, 첨자 붙은 직합 여섯, 다음과 같다 둘, 증명의 요지, 자리, 인라인 합, 붙 |
+| leray-hirsch-theorem | 로의 제목, 첨자 표기, qquad, 증명의 요지, 다음과 같다, 각주 빈 줄 |
+| moduli-of-curves | 첨자 표기 여럿, text, 증명의 요지, 각주 위치 둘, 와의 제목, 소개 없는 표시식 |
+| poincare-lemma | 첨자 표기, tfrac 셋, 다음이 넷, 증명의 요지, 첨자 붙은 합 |
+| dolbeault-grothendieck-lemma | 인라인 frac 둘, qquad, 첨자 붙은 합, 다음을, 증명의 요지 둘, 와의 제목, 첨자 표기, 에서의, 각주 빈 줄, Dolbeault 코호몰로지를 Kähler 에 한정한 서술을 복소다양체로 바로잡음 |
+| riemann-roch | 인라인 합 셋, 첨자 표기, qquad, 표시식 뒤 문장, 인라인 frac, 에서의 제목, 빈 줄 둘, 쉼표 앞 공백, 붙 |
 
 ## 남긴 문제
 

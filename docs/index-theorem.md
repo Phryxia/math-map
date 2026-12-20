@@ -12,16 +12,16 @@ $a$ 가 $0$ 이 아닌 작은 실수이면 $e^{-ax}$ 가 주기함수가 아니�
 
 곡면에서도 같은 차이를 센다. 콤팩트 곡면 $M$ 에서 $D=d+d^\ast$ 를 짝수 차수 형식에서 홀수 차수 형식으로 가는 작용소로 두면, [Hodge 이론](hodge-theory.md)으로 해공간과 풀리지 않는 방향이 조화형식으로 적힌다. 차이는 $b_0-b_1+b_2$, 곧 [Euler 지표](euler-characteristic.md) $\chi(M)$ 이다.
 
-[Gauss–Bonnet 정리](gauss-bonnet.md)는 같은 수를 [곡률](curvature.md)의 적분 $\frac1{2\pi}\int_MK\thinspace dA$ 로 준다. 해를 세는 쪽과 곡률을 적분하는 쪽이 같은 수를 준다.
+[Gauss–Bonnet 정리](gauss-bonnet.md)는 같은 수를 Gauss [곡률](curvature.md) $K$ 의 적분을 $2\pi$ 로 나눈 값으로 준다. 해를 세는 쪽과 곡률을 적분하는 쪽이 같은 수를 준다.
 
 # 정의
 
 ## 타원 작용소
 
-$E,F$ 가 콤팩트 다양체 $M$ 위의 [벡터다발](vector-bundles.md)이고 $D\colon\Gamma(E)\to\Gamma(F)$ 가 $m$ 계 미분작용소일 때, 최고차 계수만 남기고 $\partial/\partial x^j$ 를 $i\xi_j$ 로 바꾼 것이 **주기호(principal symbol)** 다.
+$E,F$ 가 콤팩트 다양체 $M$ 위의 [벡터다발](vector-bundles.md)이고 $D\colon\Gamma(E)\to\Gamma(F)$ 가 $m$ 계 미분작용소라 하자. 최고차 계수만 남기고 $\partial/\partial x^j$ 를 $i\xi_j$ 로 바꾼 것이 **주기호(principal symbol)** 이고, 여접다발의 점 $(x,\xi)\in T^\ast M$ 마다 다음 선형사상을 준다.
 
 $$
-\sigma_D(x,\xi)\colon E_x\to F_x,\qquad (x,\xi)\in T^\ast M
+\sigma_D(x,\xi)\colon E_x\to F_x
 $$
 
 모든 $\xi\ne0$ 에서 $\sigma_D(x,\xi)$ 가 동형이면 $D$ 가 **타원적(elliptic)** 이다. 직관 절의 $d/dx+a$ 는 기호가 $i\xi$ 이므로 타원적이다. Laplace 작용소는 기호가 $-\vert\xi\vert^2$ 라 타원적이고, 파동 작용소는 $\xi$ 가 빛원뿔 위에서 퇴화해 타원적이지 않다.
@@ -31,24 +31,24 @@ $$
 타원 작용소 $D$ 의 **해석적 지표(analytic index)** 는 다음 정수다.
 
 $$
-\mathrm{ind}\_{\mathrm{an}}(D)=\dim\ker D-\dim\mathrm{coker}\thinspace D
+\mathrm{ind}_{\mathrm{an}}(D)=\dim\ker D-\dim\mathrm{coker}\thinspace D
 $$
 
 직관 절의 $d/dx+a$ 는 $a=0$ 에서 $1-1=0$, 작은 $a\ne 0$ 에서 $0-0=0$ 이다. 곡면의 $d+d^\ast$ 는 $\chi(M)$ 이다.
 
 ## 위상적 지표
 
-**위상적 지표(topological index)** 는 기호만으로 만든다. $\sigma_D$ 가 $T^\ast M$ 위에서 콤팩트 받침을 갖는 $K$ 이론 류 $\lbrack\sigma_D\rbrack\in K(T^\ast M)$ 를 정의하고, 이를 한 점의 $K$ 이론으로 밀어내려 정수를 얻는다. 특성류로 쓰면
+**위상적 지표(topological index)** 는 기호만으로 만든다. $\sigma_D$ 가 $T^\ast M$ 위에서 콤팩트 받침을 갖는 $K$ 이론 류 $\lbrack\sigma_D\rbrack\in K(T^\ast M)$ 를 정의하고, 이를 한 점의 $K$ 이론으로 밀어내려 정수를 얻는다. 특성류로 쓰면 다음 식이다.
 
 $$
-\mathrm{ind}\_{\mathrm{top}}(D)=(-1)^{\dim M}\int_{T^\ast M}\mathrm{ch}(\lbrack\sigma_D\rbrack)\thinspace\mathrm{Td}(TM\otimes\mathbb C)
+\mathrm{ind}_{\mathrm{top}}(D)=(-1)^{\dim M}\int_{T^\ast M}\mathrm{ch}(\lbrack\sigma_D\rbrack)\thinspace\mathrm{Td}(TM\otimes\mathbb C)
 $$
 
-이고 $\mathrm{ch}$ 는 Chern 지표(Chern character), $\mathrm{Td}$ 는 [곱셈적 종수](multiplicative-genera.md)의 하나인 Todd 류(Todd class)다. 곡면의 $d+d^\ast$ 에서는 이 적분이 Euler 류의 적분, 곧 $\frac1{2\pi}\int_MK\thinspace dA$ 가 된다.
+여기서 $\mathrm{ch}$ 는 Chern 지표(Chern character), $\mathrm{Td}$ 는 [곱셈적 종수](multiplicative-genera.md)의 하나인 Todd 류(Todd class)다. 곡면의 $d+d^\ast$ 에서는 이 적분이 Euler 류의 적분, 곧 Gauss 곡률의 적분을 $2\pi$ 로 나눈 값이 된다.
 
 ## 지표 정리
 
-콤팩트 다양체 위의 모든 타원 작용소에서 $\mathrm{ind}\_{\mathrm{an}}(D)=\mathrm{ind}\_{\mathrm{top}}(D)$ 다. 이것이 Atiyah–Singer 지표 정리다. 곡면의 $d+d^\ast$ 에서는 Gauss–Bonnet 정리 $\chi(M)=\frac1{2\pi}\int_MK\thinspace dA$ 다.
+콤팩트 다양체 위의 모든 타원 작용소에서 해석적 지표와 위상적 지표가 같다. 이것이 Atiyah–Singer 지표 정리다. 곡면의 $d+d^\ast$ 에서는 $\chi(M)$ 이 Gauss 곡률의 적분을 $2\pi$ 로 나눈 값이라는 Gauss–Bonnet 정리다.
 
 # 성질
 
@@ -60,13 +60,13 @@ $$
 
 원래 증명은 [코보디즘](cobordism.md)으로 일반 경우를 이미 아는 경우로 환원한다. $K$ 이론을 쓰는 증명은 두 지표가 모두 $K(T^\ast M)$ 위의 준동형이며 몇 가지 공리를 만족함을 보인 뒤, 그 공리가 준동형을 유일하게 결정함을 쓴다.
 
-세 번째가 열핵 방법이다. 0 이 아닌 고윳값들이 양쪽에서 짝을 이뤄 상쇄되므로 항등식
+세 번째가 열핵 방법이다. 0 이 아닌 고윳값들이 양쪽에서 짝을 이뤄 상쇄되므로 다음 항등식이 모든 $t\gt 0$ 에서 성립한다.
 
 $$
 \mathrm{ind}(D)=\mathrm{tr}\thinspace e^{-tD^\ast D}-\mathrm{tr}\thinspace e^{-tDD^\ast}
 $$
 
-이 모든 $t\gt 0$ 에서 성립한다. 좌변이 $t$ 에 무관하므로 $t\to0$ 극한을 취하면 [열핵 전개](heat-kernel-asymptotics.md)에서 특성류 적분이 나온다. 초대칭을 쓰는 물리학의 논증이 같은 구조를 따른다.
+좌변이 $t$ 에 무관하므로 $t\to0$ 극한을 취하면 [열핵 전개](heat-kernel-asymptotics.md)에서 특성류 적분이 나온다. 초대칭을 쓰는 물리학의 논증이 같은 구조를 따른다.
 
 ## 지표의 호모토피 불변성
 
@@ -80,12 +80,12 @@ $$
 |---|---|---|
 | de Rham $d+d^\ast$ | $\chi(M)$ | Euler 류의 적분 (Gauss–Bonnet) |
 | 부호수 작용소 | $\mathrm{sign}(M)$ | $L$ 종수 ([Hirzebruch 부호수 정리](hirzebruch-signature-theorem.md)) |
-| Dolbeault $\bar\partial+\bar\partial^\ast$ | $\sum(-1)^q\dim H^q(M,\mathcal O)$ | Todd 류 ([Riemann–Roch 정리](riemann-roch.md)) |
+| Dolbeault $\bar\partial+\bar\partial^\ast$ | $\dim H^q(M,\mathcal O)$ 의 교대합 | Todd 류 ([Riemann–Roch 정리](riemann-roch.md)) |
 | [Dirac 작용소](dirac-operator.md) | $\mathrm{ind}\thinspace{\not}D$ | $\hat A$ 종수 |
 
 de Rham 복합체의 지표는 $\chi(M)$ 이고, 같은 수를 [벡터장](vector-fields.md)의 영점 지표 합으로 세는 것이 [Poincaré–Hopf 정리](poincare-hopf.md)다.
 
-스핀 다양체에서 $\mathrm{ind}\thinspace{\not}D=\hat A(M)$ 이고 좌변이 정수이므로 $\hat A$ 종수가 정수다. 이 정수성은 위상만으로 자명하지 않으며, 이 정수성에서 4 차원 스핀 다양체의 부호수가 16 으로 나누어진다는 [Rokhlin 정리](rokhlin-theorem.md)가 따라온다.
+스핀 다양체에서 $\mathrm{ind}\thinspace{\not}D=\hat A(M)$ 이고 좌변이 정수이므로 $\hat A$ 종수가 정수다. 이 정수성은 위상만으로 자명하지 않다. 4 차원에서는 $\hat A(M)=-\mathrm{sign}(M)/8$ 이고, Dirac 작용소의 핵과 여핵이 사원수 구조 때문에 짝수 차원이라 지표도 짝수다. 둘을 합치면 4 차원 스핀 다양체의 부호수가 16 으로 나누어진다는 [Rokhlin 정리](rokhlin-theorem.md)가 나온다.
 
 양의 스칼라 곡률을 가지면 Lichnerowicz 공식(Lichnerowicz formula)으로 $\ker{\not}D=0$ 이므로 $\hat A(M)=0$ 이어야 한다. 곡률에 대한 기하적 가정이 위상적 장애를 만든다.
 
