@@ -24,7 +24,7 @@ Euler 표수로 특이한 올의 개수를 센다. 사영평면의 Euler 표수�
 
 ## Kodaira 의 특이 올 분류
 
-Kodaira 정리. 상대 극소 타원 곡면의 중복이 아닌 특이 올은 다음 가운데 하나다[^1].
+Kodaira 정리에 따르면, 상대 극소 타원 곡면의 중복이 아닌 특이 올은 표의 종류 가운데 하나다[^1].
 
 | 종류 | 올의 모양 | Euler 표수 | 성분 수 |
 | --- | --- | --- | --- |
@@ -38,25 +38,29 @@ Kodaira 정리. 상대 극소 타원 곡면의 중복이 아닌 특이 올은 �
 | $\mathrm{III}^\ast$ | 유리곡선 $8$ 개 | $9$ | $8$ |
 | $\mathrm{II}^\ast$ | 유리곡선 $9$ 개 | $10$ | $9$ |
 
-성분이 여럿인 올에서 성분마다 점을 찍고 만나는 성분끼리 이으면 확장 Dynkin 도형이 나온다. $\mathrm I_n$, $\mathrm I_n^\ast$, $\mathrm{IV}^\ast$, $\mathrm{III}^\ast$, $\mathrm{II}^\ast$ 는 차례로 $\tilde A\_{n-1}$, $\tilde D\_{n+4}$, $\tilde E\_6$, $\tilde E\_7$, $\tilde E\_8$ 이다. 직관 절의 $12$ 개 올은 $\mathrm I_1$ 이다.
+성분이 여럿인 올에서 성분마다 점을 찍고 만나는 성분끼리 이으면 확장 Dynkin 도형이 나온다. $\mathrm I_n$, $\mathrm I_n^\ast$, $\mathrm{IV}^\ast$, $\mathrm{III}^\ast$, $\mathrm{II}^\ast$ 는 차례로 $\tilde A_{n-1}$, $\tilde D_{n+4}$, $\tilde E_6$, $\tilde E_7$, $\tilde E_8$ 이다. 직관 절의 $12$ 개 올은 $\mathrm I_1$ 이다.
 
 ## Euler 표수와 Noether 공식
 
-매끄러운 올의 Euler 표수가 $0$ 이므로 곡면의 Euler 표수는 특이 올의 Euler 표수의 합이다.
+매끄러운 올의 Euler 표수가 $0$ 이므로 곡면의 Euler 표수는 다음 식처럼 특이 올의 Euler 표수의 합이다.
 
 $$
-e(X)=\sum_{c\in C}e\bigl(f^{-1}(c)\bigr)
+e(X)=\sum e\bigl(f^{-1}(c)\bigr)
 $$
+
+합은 $C$ 의 모든 점 $c$ 에 걸치고, 0 이 아닌 항은 특이 올에서만 나온다.
 
 상대 극소 타원 곡면은 $K_X^2=0$ 이므로 [Noether 공식](noether-formula.md)에서 $e(X)=12\chi(\mathcal O_X)$ 다. 직관 절의 곡면은 $\chi(\mathcal O_X)=1$, $e(X)=12$ 다.
 
 ## 표준다발 공식
 
-Kodaira 표준다발 공식(Kodaira's canonical bundle formula). 상대 극소 타원 곡면 $f:X\to C$ 의 중복 올이 $m\_iF\_i$ 이면 다음이 성립한다. $L$ 은 $C$ 위의 차수 $\chi(\mathcal O_X)$ 인 선다발이다[^1].
+Kodaira 표준다발 공식(Kodaira's canonical bundle formula)에 따르면, 상대 극소 타원 곡면 $f:X\to C$ 의 중복 올이 $m_iF_i$ 일 때 다음 식이 성립한다[^1].
 
 $$
-K_X=f^\ast(K_C\otimes L)\otimes\mathcal O_X\Bigl(\sum_i(m_i-1)F_i\Bigr)
+K_X=f^\ast(K_C\otimes L)\otimes\mathcal O_X\Bigl(\sum(m_i-1)F_i\Bigr)
 $$
+
+$L$ 은 $C$ 위의 차수 $\chi(\mathcal O_X)$ 인 선다발이고, 합은 모든 중복 올에 걸친다.
 
 ## Kodaira 차원
 

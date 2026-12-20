@@ -6,19 +6,19 @@
 
 # 직관
 
-$X=\mathbb C\setminus\lbrace 0\rbrace$ 에서 $e^g=z$ 인 [정칙함수](holomorphic-functions.md) $g$, 곧 로그를 찾는다. $X$ 를 방향 $0$, $2\pi/3$, $4\pi/3$ 을 향한 열린 반평면 셋 $U\_0$, $U\_1$, $U\_2$ 로 덮는다. 각 반평면에서는 편각을 길이 $\pi$ 인 구간 하나로 고를 수 있으므로 로그 $g\_k$ 가 있다. $U\_0$ 에서는 편각을 $(-\pi/2,\pi/2)$, $U\_1$ 에서는 $(\pi/6,7\pi/6)$, $U\_2$ 에서는 $(5\pi/6,11\pi/6)$ 에서 고른다.
+$X=\mathbb C\setminus\lbrace 0\rbrace$ 에서 $e^g=z$ 인 [정칙함수](holomorphic-functions.md) $g$, 곧 로그를 찾는다. $X$ 를 방향 $0$, $2\pi/3$, $4\pi/3$ 을 향한 열린 반평면 셋 $U_0$, $U_1$, $U_2$ 로 덮는다. 각 반평면에서는 편각을 길이 $\pi$ 인 구간 하나로 고를 수 있으므로 로그 $g_k$ 가 있다. $U_0$ 에서는 편각을 $(-\pi/2,\pi/2)$, $U_1$ 에서는 $(\pi/6,7\pi/6)$, $U_2$ 에서는 $(5\pi/6,11\pi/6)$ 에서 고른다.
 
-두 반평면이 겹치는 곳은 부채꼴 하나이고, 거기서 $g\_j-g\_i$ 는 $2\pi i$ 의 정수배다. 그 정수를 $c\_{ij}$ 라 하면 $U\_0\cap U\_1$ 과 $U\_1\cap U\_2$ 에서는 두 편각 구간이 같은 값을 주므로 $c\_{01}=c\_{12}=0$ 이다. $U\_0\cap U\_2$ 는 편각이 $-\pi/2$ 와 $-\pi/6$ 사이인 부채꼴이고, $U\_2$ 의 편각은 $U\_0$ 의 편각보다 $2\pi$ 크므로 $c\_{02}=1$ 이다.
+두 반평면이 겹치는 곳은 부채꼴 하나이고, 거기서 $g_j-g_i$ 는 $2\pi i$ 의 정수배다. 그 정수를 $c_{ij}$ 라 하면 $U_0\cap U_1$ 과 $U_1\cap U_2$ 에서는 두 편각 구간이 같은 값을 주므로 $c_{01}=c_{12}=0$ 이다. $U_0\cap U_2$ 는 편각이 $-\pi/2$ 와 $-\pi/6$ 사이인 부채꼴이고, $U_2$ 의 편각은 $U_0$ 의 편각보다 $2\pi$ 크므로 $c_{02}=1$ 이다.
 
-전역 로그 $g$ 가 있으면 $b\_k=(g\_k-g)/2\pi i$ 가 정수이고 $c\_{ij}=b\_j-b\_i$ 로 쓰인다. 그러면 $c\_{01}+c\_{12}-c\_{02}=0$ 이어야 하는데 실제 값은 $-1$ 이다. 로그를 어떻게 골라도 $g\_k$ 를 $2\pi i$ 의 정수배만큼 바꾸는 것뿐이고, 이 합은 바뀌지 않는다. 따라서 $X$ 에는 전역 로그가 없다.
+전역 로그 $g$ 가 있으면 $b_k=(g_k-g)/2\pi i$ 가 정수이고 $c_{ij}=b_j-b_i$ 로 쓰인다. 그러면 $c_{01}+c_{12}-c_{02}=0$ 이어야 하는데 실제 값은 $-1$ 이다. 로그를 어떻게 골라도 $g_k$ 를 $2\pi i$ 의 정수배만큼 바꾸는 것뿐이고, 이 합은 바뀌지 않는다. 따라서 $X$ 에는 전역 로그가 없다.
 
-겹치는 곳마다 정수를 하나씩 단 자료 $(c\_{ij})$ 를 모으고, $b\_j-b\_i$ 로 쓰이는 것들을 몫으로 버리면 군이 하나 남는다. 위 계산은 이 군이 $0$ 이 아님을 보이고, 이 군이 정수 값 층의 $H^1$ 이다.
+겹치는 곳마다 정수를 하나씩 단 자료 $(c_{ij})$ 를 모으고, $b_j-b_i$ 로 쓰이는 것들을 몫으로 버리면 군이 하나 남는다. 위 계산은 이 군이 $0$ 이 아님을 보이고, 이 군이 정수 값 층의 $H^1$ 이다.
 
 # 정의
 
-## 유도 함자로서의 정의
+## 유도 함자로 본 정의
 
-위상공간 $X$ 위의 아벨군 값 [층](sheaves.md)의 [범주](category.md)는 [아벨 범주](abelian-categories.md)이고 단사 대상(injective object)을 충분히 갖는다. 층 $\mathcal F$ 의 단사 분해 $0 \to \mathcal F \to \mathcal I^0 \to \mathcal I^1 \to \cdots$ 를 잡고 전역 단면 [함자](functors.md)(global section functor) $\Gamma(X,-)$ 를 적용한 복합체의 [코호몰로지](cohomology.md)를 **층 코호몰로지** 라 한다.
+위상공간 $X$ 위의 아벨군 값 [층](sheaves.md)의 [범주](category.md)는 [아벨 범주](abelian-categories.md)이고 단사 대상(injective object)을 충분히 갖는다. 층 $\mathcal F$ 의 단사 분해 $0 \to \mathcal F \to \mathcal I^0 \to \mathcal I^1 \to \cdots$ 를 잡고 전역 단면 [함자](functors.md)(global section functor) $\Gamma(X,-)$ 를 적용한다. 그렇게 얻은 복합체의 다음 [코호몰로지](cohomology.md)를 **층 코호몰로지** 라 한다.
 
 $$
 H^i(X, \mathcal F) \thinspace=\thinspace H^i(\Gamma(X, \mathcal I^\bullet))
@@ -28,9 +28,9 @@ $$
 
 ## Čech 코호몰로지
 
-열린덮개 $\mathcal U = \lbrace U\_i\rbrace$ 에 대해 $p$ 차 사슬을 $\prod_{i\_0 \lt \cdots \lt i\_p} \mathcal F(U\_{i\_0} \cap \cdots \cap U\_{i\_p})$ 로 두고, 교대합으로 정한 공동경계(coboundary)로 만든 복합체의 코호몰로지를 $\check{H}^p(\mathcal U, \mathcal F)$ 라 한다. 덮개를 세분해 가며 극한을 취한 것이 **Čech 코호몰로지(Čech cohomology)** $\check{H}^p(X, \mathcal F)$ 다.
+열린덮개 $\mathcal U = \lbrace U_i\rbrace$ 에 대해, $p$ 차 사슬은 첨자 $i_0 \lt \cdots \lt i_p$ 마다 교집합 $U_{i_0} \cap \cdots \cap U_{i_p}$ 위의 단면을 하나씩 고른 것이다. 교대합으로 정한 공동경계(coboundary)로 만든 복합체의 코호몰로지를 $\check{H}^p(\mathcal U, \mathcal F)$ 라 한다. 덮개를 세분해 가며 극한을 취한 것이 **Čech 코호몰로지(Čech cohomology)** $\check{H}^p(X, \mathcal F)$ 다.
 
-직관 절의 덮개에서 세 반평면이 함께 겹치는 곳은 없으므로 2 차 사슬은 $0$ 이다. $0$ 차 사슬은 $(b\_0,b\_1,b\_2)\in\mathbb Z^3$, $1$ 차 사슬은 $(c\_{01},c\_{12},c\_{02})\in\mathbb Z^3$ 이고, 공동경계는 $(b\_1-b\_0,\thinspace b\_2-b\_1,\thinspace b\_2-b\_0)$ 이다. 그 상은 $(x,y,x+y)$ 꼴 전체이므로 $(c\_{01},c\_{12},c\_{02})\mapsto c\_{02}-c\_{01}-c\_{12}$ 가 동형 $\check H^1(\mathcal U,\mathbb Z)\cong\mathbb Z$ 를 준다. 로그의 자료 $(0,0,1)$ 은 생성원 $1$ 로 간다.
+직관 절의 덮개에서 세 반평면이 함께 겹치는 곳은 없으므로 2 차 사슬은 $0$ 이다. $0$ 차 사슬은 $(b_0,b_1,b_2)\in\mathbb Z^3$, $1$ 차 사슬은 $(c_{01},c_{12},c_{02})\in\mathbb Z^3$ 이고, 공동경계는 $(b_1-b_0,\thinspace b_2-b_1,\thinspace b_2-b_0)$ 이다. 그 상은 $(x,y,x+y)$ 꼴 전체이므로, $1$ 차 사슬을 $c_{02}-c_{01}-c_{12}$ 로 보내는 사상이 동형 $\check H^1(\mathcal U,\mathbb Z)\cong\mathbb Z$ 를 준다. 로그의 자료 $(0,0,1)$ 은 생성원 $1$ 로 간다.
 
 ## 비순환층
 
@@ -58,7 +58,7 @@ $\mathcal F$ 의 비순환 분해 $0 \to \mathcal F \to \mathcal A^0 \to \mathca
 
 ## Leray 정리
 
-덮개 $\mathcal U$ 의 모든 유한 교집합 $U\_{i\_0} \cap \cdots \cap U\_{i\_p}$ 에서 $q \ge 1$ 이면 $H^q(\cdot, \mathcal F) = 0$ 일 때 $\check{H}^p(\mathcal U, \mathcal F) \cong H^p(X, \mathcal F)$ 다[^1].
+덮개 $\mathcal U$ 의 모든 유한 교집합 위에서 $q \ge 1$ 차 코호몰로지 $H^q(\cdot, \mathcal F)$ 가 $0$ 이면 $\check{H}^p(\mathcal U, \mathcal F) \cong H^p(X, \mathcal F)$ 다[^1].
 
 분리 스킴(separated scheme)의 아핀 열린 덮개는 준연접층(quasi-coherent sheaf)에 대해 이 조건을 만족하고, 다양체의 측지 볼록 열린 덮개는 상수층에 대해 이 조건을 만족한다. 직관 절의 반평면과 그 교집합인 부채꼴은 볼록이므로 $H^1(\mathbb C\setminus\lbrace 0\rbrace,\mathbb Z)\cong\mathbb Z$ 다.
 
@@ -72,12 +72,12 @@ $X$ 가 차원 $n$ 인 Noether 위상공간(Noetherian topological space)이면 
 
 - de Rham 정리와 Dolbeault 정리(Dolbeault theorem)가 비순환 분해의 두 경우다. 상수층을 [미분형식](differential-forms.md)의 세밀층으로 분해하면 [de Rham 코호몰로지](de-rham-cohomology.md)가, 정칙함수의 층을 $(0,q)$ 형식의 층으로 분해하면 Dolbeault 코호몰로지가 나온다.
 - 복소다양체에서 지수열의 긴 완전열이 선다발을 분류한다. $H^1(X,\mathcal O^{\ast})$ 가 [Picard 군](picard-group.md)이고, $H^2(X,\mathbb Z)$ 로 가는 연결 사상이 첫 Chern 류(first Chern class)다.
-- 연접층의 [Euler 지표](euler-characteristic.md) $\sum_i (-1)^i \dim H^i(X,\mathcal F)$ 가 [Riemann–Roch](riemann-roch.md) 공식의 왼쪽 항이다. 고차 항의 소멸을 보이면 전역 단면의 차원이 계산된다.
+- 연접층의 [Euler 지표](euler-characteristic.md), 곧 $\dim H^i(X,\mathcal F)$ 의 교대합이 [Riemann–Roch](riemann-roch.md) 공식의 왼쪽 항이다. 고차 항의 소멸을 보이면 전역 단면의 차원이 계산된다.
 - [에탈 코호몰로지](etale-cohomology.md)는 에탈 위상 위에서 같은 구성을 한 것이다. [유한체](finite-fields.md) 위 다양체의 점의 개수가 Frobenius 의 대각합으로 적히고, 이 공식이 [Deligne 의 Weil 추측 증명](deligne-weil-conjectures.md)에 쓰인다.
 
 [^1]: J. Leray, "L'anneau spectral et l'anneau filtré d'homologie d'un espace localement compact et d'une application continue", *Journal de Mathématiques Pures et Appliquées* 29 (1950), 1–139.
 
-[^2]: A. Grothendieck, "Sur quelques points d'algèbre homologique", *Tôhoku Mathematical Journal* 9 (1957), 119–221. 아벨 범주의 유도 함자와 Noether 공간에서의 소멸 정리가 이 논문의 내용이다.
+[^2]: A. Grothendieck, "Sur quelques points d'algèbre homologique", *Tôhoku Mathematical Journal* 9 (1957), 119–221. 아벨 범주의 유도 함자와 Noether 공간 위의 소멸 정리가 이 논문의 내용이다.
 
 # 연관 문서
 

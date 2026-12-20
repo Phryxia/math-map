@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 191 / 347. 다음 문서는 192번 clifford-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 201 / 347. 다음 문서는 202번 jacobian-variety.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -199,6 +199,16 @@
 | poincare-lemma | 첨자 표기, tfrac 셋, 다음이 넷, 증명의 요지, 첨자 붙은 합 |
 | dolbeault-grothendieck-lemma | 인라인 frac 둘, qquad, 첨자 붙은 합, 다음을, 증명의 요지 둘, 와의 제목, 첨자 표기, 에서의, 각주 빈 줄, Dolbeault 코호몰로지를 Kähler 에 한정한 서술을 복소다양체로 바로잡음 |
 | riemann-roch | 인라인 합 셋, 첨자 표기, qquad, 표시식 뒤 문장, 인라인 frac, 에서의 제목, 빈 줄 둘, 쉼표 앞 공백, 붙 |
+| clifford-theorem | 자리, 정리 이름표, 다음이, 증명의 요지, 첨자 표기 |
+| kodaira-dimension | 다음이 든 목록 항목, 첨자 표기 셋, 다음을, 증명의 요지, cases 를 말로, 다음과 같이, 정리 이름표 둘 |
+| bielliptic-surfaces | qquad, 로의, text, 첨자 표기, 증명의 요지, 자리 제목, tfrac, 인 것과 둘 |
+| castelnuovo-rationality-criterion | 첨자 표기, 정리 이름표, 다음과 같다, 되었다, 따름정리 이름표, 증명의 요지, 거꾸로의 |
+| elliptic-surfaces | 정리 이름표 둘, 첨자 표기 둘, 표시식 합 첨자 |
+| noether-formula | 첨자 표기, 표시식 소개, 와의 제목 |
+| sheaf-cohomology | 전면 재작성: 첨자 표기, 로서의 제목, 인라인 곱과 합, 에서의 |
+| etale-cohomology | 전면 재작성: text, 표시식 첨자, 각주, 되었고, 인라인 수식 둘이 한 줄에서 렌더가 깨지던 것 고침 |
+| perverse-sheaves | 전면 재작성. 상수층 이동이 갈라진다는 서술을 조성 인자로 바로잡음 |
+| picard-group | 다음이, 각주 위치, 다음을, 동치를 필요충분조건으로 |
 
 ## 남긴 문제
 

@@ -12,7 +12,9 @@ Kodaira 차원은 $m$ 차 거듭제곱의 공간의 차원이 $m$ 의 몇 제곱
 
 - $g=0$ 이면 $\deg mK=-2m\lt 0$ 이므로 $P_m=0$ 이다.
 - $g=1$ 이면 $K=0$ 이므로 $P_m=1$ 이다.
-- $g\ge 2$, $m\ge 2$ 이면 $\deg mK\gt 2g-2$ 이므로 Riemann–Roch 정리에서 다음이 나온다.
+- $g\ge 2$, $m\ge 2$ 이면 $\deg mK\gt 2g-2$ 이다.
+
+이 마지막 경우에 Riemann–Roch 정리에서 다음 식이 나온다.
 
 $$
 P_m=m(2g-2)+1-g=(2m-1)(g-1)
@@ -20,11 +22,11 @@ $$
 
 $g=2$ 이면 $P_2,P_3,P_4$ 가 $3,5,7$ 이고 $m$ 에 비례해 자란다. 세 경우의 $P_m$ 은 차례로 늘 $0$, 일정, $m$ 의 일차로 자라고, 이 자라는 차수를 $-\infty$, $0$, $1$ 로 적는다.
 
-두 곡선의 곱 $C\_1\times C\_2$ 에서는 $dz^m\thinspace dw^m$ 꼴의 대상이 두 곡선의 것의 곱으로 적혀 $P_m(C\_1\times C\_2)=P_m(C\_1)P_m(C\_2)$ 다. 종수 $2$ 곡선 둘의 곱은 $P_m=(2m-1)^2$ 으로 $m$ 의 이차로 자라고, 원환면과 종수 $2$ 곡선의 곱은 $P_m=2m-1$ 로 일차로 자란다.
+두 곡선의 곱 $C_1\times C_2$ 에서는 $dz^m\thinspace dw^m$ 꼴의 대상이 두 곡선의 것의 곱으로 적혀, 곱의 $P_m$ 이 두 곡선의 $P_m$ 의 곱이다. 종수 $2$ 곡선 둘의 곱은 $P_m=(2m-1)^2$ 으로 $m$ 의 이차로 자라고, 원환면과 종수 $2$ 곡선의 곱은 $P_m=2m-1$ 로 일차로 자란다.
 
 # 정의
 
-$X$ 를 $n$ 차원 연결 콤팩트 복소다양체, $K_X$ 를 정칙 $n$ 형식의 선다발이라 한다. $m\ge 1$ 에 대해 다음을 $X$ 의 **다중종수(plurigenus)** 라 한다.
+$X$ 를 $n$ 차원 연결 콤팩트 복소다양체, $K_X$ 를 정칙 $n$ 형식의 선다발이라 한다. $m\ge 1$ 에 대해 다음 수를 $X$ 의 **다중종수(plurigenus)** 라 한다.
 
 $$
 P_m(X)=\dim H^0(X,K_X^{\otimes m})
@@ -32,7 +34,7 @@ $$
 
 모든 $m$ 에서 $P_m=0$ 이면 $\kappa(X)=-\infty$ 로 둔다. 그렇지 않으면 $P_m(X)/m^k$ 가 $m$ 에 대해 유계인 가장 작은 정수 $k\ge 0$ 을 $X$ 의 **Kodaira 차원** $\kappa(X)$ 라 한다. 직관 절의 곡선은 종수 $0,1,2$ 이상에 따라 $\kappa=-\infty,0,1$ 이고, 종수 $2$ 곡선 둘의 곱은 $\kappa=2$ 다.
 
-$P_m\gt 0$ 인 $m$ 에서 $K_X^{\otimes m}$ 의 단면의 기저 $s\_0,\dots,s\_N$ 은 사상 $x\mapsto(s\_0(x):\dots:s\_N(x))$ 를 정한다. 이것을 **다중표준사상(pluricanonical map)** 이라 하고, $\kappa(X)$ 는 이 사상들의 상의 차원 가운데 가장 큰 것과 같다[^1].
+$P_m\gt 0$ 인 $m$ 에서 $K_X^{\otimes m}$ 의 단면의 기저 $s_0,\dots,s_N$ 은 점 $x$ 를 동차좌표 $(s_0(x):\dots:s_N(x))$ 로 보내는 사상을 정한다. 이것을 **다중표준사상(pluricanonical map)** 이라 하고, $\kappa(X)$ 는 이 사상들의 상의 차원 가운데 가장 큰 것과 같다[^1].
 
 $\kappa(X)=n$ 인 다양체를 **일반형(general type)** 이라 한다.
 
@@ -48,7 +50,7 @@ $\kappa=0$ 이어도 $P_1=0$ 일 수 있다. [Enriques 곡면](enriques-surfaces
 
 두 매끄러운 사영 다양체가 쌍유리 동치이면 다중종수가 모두 같고, 따라서 Kodaira 차원이 같다.
 
-증명의 요지. 쌍유리 사상 $f:X\dashrightarrow Y$ 는 여차원 $2$ 이상의 닫힌 집합 밖에서 정의된다. $K_Y^{\otimes m}$ 의 단면을 $f$ 로 당기면 그 집합 밖에서 $K_X^{\otimes m}$ 의 단면이 되고, [Hartogs 확장 정리](hartogs-extension-theorem.md)로 $X$ 전체로 이어진다. 역사상에도 같은 논법을 쓰면 두 공간이 같은 차원이다.
+증명은 쌍유리 사상 $f:X\dashrightarrow Y$ 가 여차원 $2$ 이상의 닫힌 집합 밖에서 정의된다는 데서 시작한다. $K_Y^{\otimes m}$ 의 단면을 $f$ 로 당기면 그 집합 밖에서 $K_X^{\otimes m}$ 의 단면이 되고, [Hartogs 확장 정리](hartogs-extension-theorem.md)로 $X$ 전체로 이어진다. 역사상에도 같은 논법을 쓰면 두 공간이 같은 차원이다.
 
 ## 곱과 덮개
 
@@ -58,17 +60,13 @@ $X'\to X$ 가 분기점 없는 유한 덮개이면 $\kappa(X')=\kappa(X)$ 다[^1
 
 ## 초곡면
 
-$\mathbb{CP}^{n+1}$ 안의 매끄러운 $d$ 차 초곡면 $X$ 는 [딸림 공식](adjunction-formula.md)으로 $K_X=\mathcal O(d-n-2)\vert\_X$ 다. 따라서 다음이 성립한다.
-
-$$
-\kappa(X)=\begin{cases}-\infty & d\lt n+2\cr 0 & d=n+2\cr n & d\gt n+2\end{cases}
-$$
+$\mathbb{CP}^{n+1}$ 안의 매끄러운 $d$ 차 초곡면 $X$ 는 [딸림 공식](adjunction-formula.md)으로 $K_X$ 는 $\mathcal O(d-n-2)$ 를 $X$ 에 제한한 선다발이다. 따라서 $d\lt n+2$ 이면 $\kappa(X)=-\infty$, $d=n+2$ 이면 $\kappa(X)=0$, $d\gt n+2$ 이면 $\kappa(X)=n$ 이다.
 
 $n=1$ 이면 평면 이차곡선, 삼차곡선, 사차 이상의 곡선이 종수 $0$, $1$, $2$ 이상과 맞고, $n=2$, $d=4$ 이면 사차곡면이 K3 곡면으로 $\kappa=0$ 이다.
 
 ## 곡면의 분류
 
-Enriques–Kodaira 분류(Enriques–Kodaira classification). 극소 대수곡면은 Kodaira 차원에 따라 다음과 같이 나뉜다[^2].
+Enriques–Kodaira 분류(Enriques–Kodaira classification)에 따르면, 극소 대수곡면은 Kodaira 차원에 따라 표처럼 나뉜다[^2].
 
 | Kodaira 차원 | 곡면 |
 | --- | --- |
@@ -81,7 +79,7 @@ $\kappa=0$ 인 넷은 모두 $K^{\otimes 12}$ 가 자명하다. $\kappa=-\infty$
 
 ## Iitaka 추측
 
-Iitaka 추측(Iitaka conjecture). 매끄러운 사영 다양체 사이의 올이 연결된 전사 $f:X\to Y$ 와 일반 올 $F$ 에 대해 다음이 성립한다.
+Iitaka 추측(Iitaka conjecture)은 매끄러운 사영 다양체 사이의 올이 연결된 전사 $f:X\to Y$ 와 일반 올 $F$ 가 다음 부등식을 만족한다는 추측이다.
 
 $$
 \kappa(X)\ge\kappa(F)+\kappa(Y)

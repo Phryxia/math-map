@@ -26,7 +26,7 @@ $X$ 가 매끄러운 다양체이면 여차원 $1$ 인 기약 부분다양체의
 
 ## 코호몰로지 기술
 
-[층 코호몰로지](sheaf-cohomology.md)로 다음이 성립한다.
+[층 코호몰로지](sheaf-cohomology.md)로 쓰면 다음 동형이 있다.
 
 $$
 \mathrm{Pic}(X)\ \cong\ H^1(X,\mathcal O_X^{\ast})
@@ -36,11 +36,11 @@ $$
 
 ## Divisor 와 가역층
 
-$X$ 가 매끄러우면 $D\mapsto\mathcal O(D)$ 가 동형 $\mathrm{Cl}(X)\cong\mathrm{Pic}(X)$ 를 준다.[^1] $\mathbb P^1$ 에서 한 점 $p$ 의 divisor 는 $\mathcal O(1)$ 로 간다.
+$X$ 가 매끄러우면 $D\mapsto\mathcal O(D)$ 가 동형 $\mathrm{Cl}(X)\cong\mathrm{Pic}(X)$ 를 준다[^1]. $\mathbb P^1$ 에서 한 점 $p$ 의 divisor 는 $\mathcal O(1)$ 로 간다.
 
 ## 지수열
 
-복소다양체에서 $0\to\mathbb Z\to\mathcal O_X\to\mathcal O_X^{\ast}\to 0$ 의 긴 [완전열](exact-sequences.md)이 다음을 준다.
+복소다양체에서 $0\to\mathbb Z\to\mathcal O_X\to\mathcal O_X^{\ast}\to 0$ 의 긴 [완전열](exact-sequences.md)이 다음 열을 준다.
 
 $$
 H^1(X,\mathbb Z)\to H^1(X,\mathcal O_X)\to\mathrm{Pic}(X)\xrightarrow{c_1}H^2(X,\mathbb Z)\to H^2(X,\mathcal O_X)
@@ -52,7 +52,7 @@ $$
 
 종수 $g$ 인 콤팩트 Riemann 면에서 divisor 의 차수가 군 준동형 $\deg:\mathrm{Pic}(X)\to\mathbb Z$ 를 주고 이것은 전사다. 핵 $\mathrm{Pic}^0(X)$ 는 차원 $g$ 인 복소 토러스이고 [Jacobi 다양체](jacobian-variety.md)라 한다.
 
-Abel 정리(Abel's theorem)는 차수 $0$ 인 divisor 가 주 divisor 인 것과 Abel–Jacobi 사상(Abel–Jacobi map)으로 보낸 값이 $0$ 인 것이 동치라는 것이다. 원환면에서 $p-q$ 가 주 divisor 가 아닌 것이 이 판정의 한 경우다.
+Abel 정리(Abel's theorem)에 따르면, 차수 $0$ 인 divisor 가 주 divisor 일 필요충분조건은 Abel–Jacobi 사상(Abel–Jacobi map)으로 보낸 값이 $0$ 이라는 것이다. 원환면에서 $p-q$ 가 주 divisor 가 아닌 것이 이 판정의 한 경우다.
 
 ## 사영공간
 

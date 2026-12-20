@@ -12,7 +12,7 @@ $E$ 와 $F$ 를 타원곡선이라 하고 $a$ 를 $E$ 의 위수 $2$ 인 점이�
 
 $E\times F$ 의 정칙 $1$ 형식은 $dx$, $dy$ 이고 정칙 $2$ 형식은 $dx\wedge dy$ 다. $\sigma$ 는 $dx$ 를 그대로 두고 $dy$ 를 $-dy$ 로 보내므로, $S$ 로 내려가는 $1$ 형식은 $dx$ 하나이고 $dx\wedge dy$ 는 부호가 바뀌어 내려가지 않는다. 그래서 $S$ 의 $q$ 는 $1$, $p_g$ 는 $0$ 이다.
 
-$(dx\wedge dy)^{\otimes 2}$ 는 $\sigma$ 에 불변이므로 $S$ 로 내려가고 어디서도 $0$ 이 아니다. 표준다발 $K_S$ 는 자명하지 않지만 $2K_S$ 는 자명하다. 곱 $E\times F$ 가 $q=2$, $p_g=1$ 인 아벨 곡면인 것과 다르다.
+$(dx\wedge dy)^{\otimes 2}$ 는 $\sigma$ 에 불변이므로 $S$ 로 내려가고 어디서도 $0$ 이 아니다. 표준다발 $K_S$ 는 자명하지 않지만 $2K_S$ 는 자명하다. 곱 $E\times F$ 는 $q=2$, $p_g=1$ 인 아벨 곡면이어서 이와 다르다.
 
 # 정의
 
@@ -30,17 +30,20 @@ $G$ 가 $E$ 에서 평행이동이므로 고정점이 없고, 따라서 $G$ 는 
 
 ## 두 올 구조
 
-두 성분으로의 사영이 $S$ 에서 두 사상을 준다.
+$E\times F$ 의 두 성분 사영이 $S$ 에서 다음 두 사상을 준다.
 
 $$
-\Phi:S\to E/G,\qquad \Psi:S\to F/G\cong\mathbb P^1
+\begin{gathered}
+\Phi:S\to E/G \cr
+\Psi:S\to F/G\cong\mathbb P^1
+\end{gathered}
 $$
 
-$\Phi$ 의 올은 모두 $F$ 와 동형이고, $E/G$ 는 타원곡선이다. $\Psi$ 의 일반적인 올은 $E$ 이고, $G$ 의 원소가 고정하는 $F$ 의 점 위에서는 $E/(\text{안정자})$ 를 여러 번 센 다중 올이 된다. 직관 절의 예에서 $y\mapsto -y$ 의 고정점은 $F$ 의 위수 $2$ 인 점 넷이므로, $\Psi$ 는 다중도 $2$ 인 올을 넷 갖는 [타원 곡면](elliptic-surfaces.md)이다.
+$\Phi$ 의 올은 모두 $F$ 와 동형이고, $E/G$ 는 타원곡선이다. $\Psi$ 의 일반적인 올은 $E$ 이고, $G$ 의 원소가 고정하는 $F$ 의 점 위에서는 $E$ 를 그 점의 안정자로 나눈 곡선을 여러 번 센 다중 올이 된다. 직관 절의 예에서 $y\mapsto -y$ 의 고정점은 $F$ 의 위수 $2$ 인 점 넷이므로, $\Psi$ 는 다중도 $2$ 인 올을 넷 갖는 [타원 곡면](elliptic-surfaces.md)이다.
 
 ## 불변량
 
-쌍타원 곡면은 $q=1$, $p_g=0$ 이고, 위상적 Euler 표수는 $e(E\times F)/\lvert G\rvert=0$ 이다[^1]. Betti 수는 $b\_1=2$, $b\_2=2$ 다.
+쌍타원 곡면은 $q=1$, $p_g=0$ 이고, 위상적 Euler 표수는 $e(E\times F)/\lvert G\rvert=0$ 이다[^1]. Betti 수는 $b_1=2$, $b_2=2$ 다.
 
 [Noether 공식](noether-formula.md)으로 확인한다. $K_S$ 가 수치적으로 $0$ 이므로 $K^2=0$ 이고 $(K^2+e)/12=0$ 이다. 이것은 $1-q+p_g=1-1+0$ 과 같다.
 
@@ -60,9 +63,9 @@ $G$ 와 $F$ 위의 작용은 다음 일곱 꼴뿐이다(Bagnera–de Franchis �
 
 $\varepsilon$ 는 $F$ 의 위수 $2$ 인 점이다. 둘째 생성원은 $F$ 에서 평행이동이고, 첫째 생성원의 고정점들을 서로 옮긴다. $K_S$ 의 위수는 첫째 생성원이 $dy$ 에 곱하는 수의 위수와 같다.
 
-증명의 요지. $F/G\cong\mathbb P^1$ 이려면 $G$ 의 어떤 원소가 $F$ 에서 고정점을 가져야 하고, 타원곡선의 자기동형 가운데 고정점이 있는 것은 위수 $2,3,4,6$ 의 회전이다. $G$ 는 $E$ 의 평행이동들로 이루어져 가환이므로, $F$ 위의 평행이동 $y\mapsto y+t$ 는 회전 $\rho$ 와 가환해야 하고 $\rho(t)=t$ 다. 그래서 회전의 고정점만큼의 평행이동만 남는다.
+증명은 $F/G\cong\mathbb P^1$ 이려면 $G$ 의 어떤 원소가 $F$ 에서 고정점을 가져야 한다는 데서 시작한다. 타원곡선의 자기동형 가운데 고정점이 있는 것은 위수 $2,3,4,6$ 의 회전이다. $G$ 는 $E$ 의 평행이동들로 이루어져 가환이므로, $F$ 위의 평행이동 $y\mapsto y+t$ 는 회전 $\rho$ 와 가환해야 하고 $\rho(t)=t$ 다. 그래서 회전의 고정점만큼의 평행이동만 남는다.
 
-## Kodaira 차원 0 곡면 사이의 자리
+## Kodaira 차원 0 곡면 사이의 위치
 
 Kodaira 차원이 $0$ 인 극소 곡면은 다음 넷이다[^2].
 
@@ -73,13 +76,13 @@ Kodaira 차원이 $0$ 인 극소 곡면은 다음 넷이다[^2].
 | [아벨 다양체](abelian-varieties.md)인 곡면 | 2 | 1 | 1 |
 | 쌍타원 곡면 | 1 | 0 | 2, 3, 4, 6 |
 
-$q$ 와 $p_g$ 의 쌍이 넷을 가른다. 쌍타원 곡면은 $E\times F$ 를 덮개로 갖는 유한 몫이고, Enriques 곡면이 K3 곡면의 몫인 것과 같은 관계다.
+$q$ 와 $p_g$ 의 쌍이 넷을 가른다. 쌍타원 곡면은 $E\times F$ 를 덮개로 갖는 유한 몫이고, Enriques 곡면도 K3 곡면의 몫이라 같은 관계다.
 
 # 활용
 
 - 곡면의 분류. Kodaira 차원 $0$ 인 곡면의 목록을 완성하는 마지막 종류이고, Enriques–Kodaira 분류의 표에서 $q=1$ 인 칸을 채운다.
 - 산술. Skorobogatov 는 쌍타원 곡면에서 Brauer–Manin 장애로 설명되지 않는 [Hasse 원리](hasse-principle.md)의 실패를 만들었다. 이 내용은 [Brauer 군](brauer-groups.md)의 활용 절에 있다.
-- 다중 올의 예. 타원 곡면의 표준다발 공식에서 직관 절의 $\Psi$ 는 밑곡선 $\mathbb P^1$ 에서 올 $-2$ 개, 다중도 $2$ 인 올 넷에서 올 $4\cdot\tfrac12=2$ 개를 받아 $K_S$ 가 수치적으로 $0$ 이 된다.
+- 다중 올의 예. 타원 곡면의 표준다발 공식에서 직관 절의 $\Psi$ 는 밑곡선 $\mathbb P^1$ 에서 올 $-2$ 개, 다중도 $2$ 인 올 넷에서 올 $4\cdot(1/2)=2$ 개를 받아 $K_S$ 가 수치적으로 $0$ 이 된다.
 
 [^1]: A. Beauville, *Complex Algebraic Surfaces*, 2nd ed., London Mathematical Society Student Texts 34, Cambridge University Press, 1996, Chapter VI, List VI.20.
 
