@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 131 / 347. 다음 문서는 132번 hardy-spaces.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 141 / 347. 다음 문서는 142번 nevanlinna-pick-interpolation.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -139,6 +139,16 @@
 | harmonic-measure | 한 줄 표시식 여섯, 첨자 표기, 닿 둘, 에서의, 자리, 증명의 요지, 다음이, Carleman 원리 문장의 방향 바로잡음, 각주 사이 빈 줄 |
 | jensen-formula | 첨자 표기, 정리와 따름정리 꼬리표, 증명의 요지, 첨자 붙은 합 셋, 인라인 합과 곱, 다음과 같다, 붙는다, 각주 대시와 빈 줄 |
 | blaschke-products | 첨자 표기, 첨자 붙은 곱, 인라인 합 넷과 곱, 인라인 frac, 정리 꼬리표 둘, 증명의 요지 둘, 각주 대시와 빈 줄 |
+| hardy-spaces | 첨자 표기, 첨자 붙은 합과 sup, 인라인 합 다섯, 인라인 lim, 정리 꼬리표, 다음이, 각주 대시와 빈 줄, Toeplitz 지표의 부호와 비영 조건 바로잡음 |
+| bergman-spaces | 첨자 표기, 첨자 붙은 합 둘, 인라인 합 넷과 frac, 다음이 셋, 다음과 같다, 증명의 요지, 동치 하나, 붙는다, 각주 빈 줄, 재생핵 첨자와 등호 조건 정리 |
+| carleson-measures | 대괄호 넷, 첨자 표기, 첨자 붙은 합과 sup, 인라인 합 셋, 다음을 셋, 다음과 같고, 동치 셋, 각주 빈 줄 |
+| corona-theorem | 첨자 표기, 인라인 sup 과 합 셋, qquad 둘, 에서의 둘, 동치 하나, 증명의 요지 제목, 다음과 같다, 각주 위치 둘과 빈 줄 |
+| interpolating-sequences | 첨자 표기, 첨자 붙은 곱, 인라인 곱과 합, 인라인 sup 둘, qquad, 다음을 둘, 다음이, 다음과 같다, 에서의, 동치 하나, 과의, 각주 위치 |
+| laplace-beltrami-operator | 첨자 표기 전부, 첨자 붙은 합, 표시식 뒤 문장 다섯, 인라인 합 셋과 frac, 각주 빈 줄, 렌더가 깨진 정의 문장 나눔, Weyl 법칙의 ω 설명 보충 |
+| cheeger-inequality | 첨자 붙은 inf, 표시식 뒤 문장 다섯, 인라인 몫 둘, 각주 빈 줄 |
+| heat-kernel-asymptotics | 첨자 붙은 합 여섯, qquad 셋, 표시식 뒤 문장 아홉, 첨자 붙은 lim, 인라인 frac, 다음이 둘, 각주 빈 줄 |
+| isospectral-manifolds | 군 첨자 표기, 인라인 합, 동치 둘, 표현 차원 문장 바로잡음, Niemeier 격자를 16 차원이라 한 잘못 바로잡고 24 차원 예로 고침, 각주 빈 줄 |
+| makarov-theorem | 첨자 표기, 닿 여섯, 자리 다섯, 증명의 요지 제목, 다음과 같다, 첨자 붙은 limsup, tfrac 둘, 각주 위치 여섯과 빈 줄 |
 
 ## 남긴 문제
 

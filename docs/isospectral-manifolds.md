@@ -14,9 +14,9 @@
 
 # 정의
 
-닫힌 Riemann 다양체 $(M,g)$, $(M^\prime,g^\prime)$ 의 $-\Delta$ 고윳값을 중복도만큼 되풀이해 $\lambda_0\le\lambda_1\le\cdots$, $\lambda_0^\prime\le\lambda_1^\prime\le\cdots$ 로 적는다. 모든 $k$ 에서 $\lambda_k=\lambda_k^\prime$ 이면 두 다양체가 **등스펙트럼(isospectral)** 이라 한다. 열 대각합 $\sum_ke^{-t\lambda_k}$ 가 모든 $t\gt 0$ 에서 같은 것과 동치다.
+닫힌 Riemann 다양체 $(M,g)$, $(M^\prime,g^\prime)$ 의 $-\Delta$ 고윳값을 중복도만큼 되풀이해 $\lambda_0\le\lambda_1\le\cdots$, $\lambda_0^\prime\le\lambda_1^\prime\le\cdots$ 로 적는다. 모든 $k$ 에서 $\lambda_k=\lambda_k^\prime$ 이면 두 다양체가 **등스펙트럼(isospectral)** 이라 한다. 두 다양체가 등스펙트럼일 필요충분조건은 $e^{-t\lambda_k}$ 를 모든 $k$ 에 걸쳐 더한 열 대각합이 모든 $t\gt 0$ 에서 같다는 것이다.
 
-등거리인 두 다양체는 등스펙트럼이다. 길이 $a$ 인 원의 고윳값은 $(2\pi k/a)^2$, $k\in\mathbb Z$ 이므로, 길이 $a$ 와 $b$ 인 두 원이 등스펙트럼인 것은 $a=b$ 인 것과 같고 그때 둘은 등거리다. 직관 절의 $\mathbb R^{16}/(E_8\oplus E_8)$ 과 $\mathbb R^{16}/D_{16}^+$ 는 등스펙트럼이지만 등거리가 아니다.
+등거리인 두 다양체는 등스펙트럼이다. 길이 $a$ 인 원의 고윳값은 $(2\pi k/a)^2$, $k\in\mathbb Z$ 이므로, 길이 $a$ 와 $b$ 인 두 원이 등스펙트럼일 필요충분조건은 $a=b$ 이고 그때 둘은 등거리다. 직관 절의 $\mathbb R^{16}/(E_8\oplus E_8)$ 과 $\mathbb R^{16}/D_{16}^+$ 는 등스펙트럼이지만 등거리가 아니다.
 
 고윳값 목록에서 정해지는 양을 **스펙트럼 불변량(spectral invariant)** 이라 한다. 원의 길이는 첫 양의 고윳값 $(2\pi/a)^2$ 에서 정해지므로 스펙트럼 불변량이다. 등스펙트럼인 다양체끼리 어떤 성질이 늘 같으면 그 성질을 스펙트럼이 정한다고 한다.
 
@@ -36,9 +36,9 @@ J. Milnor 가 직관 절의 16 차원 쌍으로 등거리가 아닌 등스펙트
 
 $G$ 가 닫힌 다양체 $M$ 에 등거리변환으로 자유롭게 작용하고 $(G,H_1,H_2)$ 가 Gassmann 삼중쌍이면 $M/H_1$ 과 $M/H_2$ 는 등스펙트럼이다. 이것이 T. Sunada 가 증명한 Sunada 정리(Sunada's theorem)다[^2]. 여기서 $M\to M/H$ 는 [덮개공간](covering-spaces.md)이다.
 
-$M/H$ 의 고유함수는 $M$ 의 $H$ 불변 고유함수다. $E_\lambda$ 를 $M$ 의 고윳값 $\lambda$ 의 고유공간이라 하면 $M/H$ 에서 $\lambda$ 의 중복도는 $\dim E_\lambda^H$ 이고, Frobenius 상호법칙(Frobenius reciprocity)으로 이것은 $\mathbb C\lbrack G/H\rbrack$ 와 $E_\lambda$ 가 공유하는 [군의 표현](group-representations.md)의 차원과 같다. 두 순열표현이 동형이므로 중복도가 같다.
+$M/H$ 의 고유함수는 $M$ 의 $H$ 불변 고유함수다. $E_\lambda$ 를 $M$ 의 고윳값 $\lambda$ 의 고유공간이라 하면 $M/H$ 에서 $\lambda$ 의 중복도는 $\dim E_\lambda^H$ 이고, Frobenius 상호법칙(Frobenius reciprocity)으로 이것은 $\mathbb C\lbrack G/H\rbrack$ 에서 $E_\lambda$ 로 가는 $G$ [표현](group-representations.md) 사상 공간의 차원과 같다. 두 순열표현이 동형이므로 중복도가 같다.
 
-$H_1,H_2$ 가 켤레이면 $M/H_1$ 과 $M/H_2$ 는 등거리다. 그래서 켤레가 아닌 거의 켤레 쌍이 필요하다. 가장 작은 예 가운데 하나는 $G=\mathrm{GL}\_3(\mathbb F_2)$ 이고, $H_1$ 은 [유한 사영평면](finite-projective-planes.md) Fano 평면의 한 점의 안정자, $H_2$ 는 한 직선의 안정자다.
+$H_1,H_2$ 가 켤레이면 $M/H_1$ 과 $M/H_2$ 는 등거리다. 그래서 켤레가 아닌 거의 켤레 쌍이 필요하다. 가장 작은 예 가운데 하나는 $G=\mathrm{GL}(3,\mathbb F_2)$ 이고, $H_1$ 은 [유한 사영평면](finite-projective-planes.md) Fano 평면의 한 점의 안정자, $H_2$ 는 한 직선의 안정자다.
 
 ## 평면 영역
 
@@ -51,14 +51,20 @@ C. Gordon, D. Webb, S. Wolpert 는 Fano 평면의 Gassmann 삼중쌍으로 Sunad
 # 활용
 
 - Gassmann 삼중쌍 $(G,H_1,H_2)$ 에서 $G$ 를 Galois 군으로 하는 확대의 두 고정체, 곧 두 [대수적 수체](algebraic-number-fields.md)는 [Dedekind zeta 함수](dedekind-zeta.md)가 같다. R. Perlis 는 zeta 함수가 같은 두 수체가 이렇게 나타남을 보였다[^7].
-- [Niemeier 격자](niemeier-lattices.md)의 16 차원 두 격자가 Milnor 의 쌍을 준다.
+- 24 차원 짝수 유니모듈러 격자인 [Niemeier 격자](niemeier-lattices.md)에서도 같은 방식이 통한다. 무게 $12$ 인 모듈러 형식의 공간은 2 차원이라 theta 급수가 노름 $2$ 벡터의 개수로 정해지고, 그 개수가 같은 두 Niemeier 격자, 예를 들어 근계가 $D_4^6$ 인 격자와 $A_5^4D_4$ 인 격자는 등스펙트럼이고 등거리가 아닌 24 차원 원환면을 준다.
 
 [^1]: J. Milnor, "Eigenvalues of the Laplace operator on certain manifolds", Proc. Nat. Acad. Sci. USA 51 (1964), 542.
+
 [^2]: T. Sunada, "Riemannian coverings and isospectral manifolds", Ann. of Math. 121 (1985), 169–186.
+
 [^3]: A. Schiemann, "Ternary positive definite quadratic forms are determined by their theta series", Math. Ann. 308 (1997), 507–517.
+
 [^4]: J. H. Conway, N. J. A. Sloane, "Four-dimensional lattices with the same theta series", Internat. Math. Res. Notices 1992, no. 4, 93–96.
+
 [^5]: C. Gordon, D. Webb, S. Wolpert, "Isospectral plane domains and surfaces via Riemannian orbifolds", Invent. Math. 110 (1992), 1–22.
+
 [^6]: M.-F. Vignéras, "Variétés riemanniennes isospectrales et non isométriques", Ann. of Math. 112 (1980), 21–32.
+
 [^7]: R. Perlis, "On the equation ζK(s) = ζK′(s)", J. Number Theory 9 (1977), 342–360.
 
 # 연관 문서
