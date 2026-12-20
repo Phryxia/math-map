@@ -44,17 +44,17 @@ Miyaoka–Yau 부등식 $c_1^2\le 3c_2$ 에 $c_1^2=K^2$ 와 Noether 공식의 $c
 
 극소 일반형 곡면은 $K^2\ge 1$ 과 $\chi\ge 1$ 을 만족한다[^1].
 
-증명의 요지. $m\ge 2$ 이면 [Kodaira 소멸 정리](kodaira-vanishing-theorem.md)를 넓힌 Kawamata–Viehweg 소멸 정리(Kawamata–Viehweg vanishing theorem)로 $mK$ 의 $1$ 차, $2$ 차 코호몰로지가 $0$ 이다. 곡면의 [Riemann–Roch 정리](riemann-roch.md)로 $h^0(mK)=\chi+m(m-1)K^2/2$ 이고, 일반형이면 이 값이 $m^2$ 의 크기로 자라므로 $K^2\gt 0$ 이다. 그러면 Miyaoka–Yau 부등식으로 $e\ge K^2/3\gt 0$ 이고, Noether 공식으로 $\chi=(K^2+e)/12\gt 0$ 이다.
+증명은 소멸 정리에서 시작한다. $m\ge 2$ 이면 [Kodaira 소멸 정리](kodaira-vanishing-theorem.md)를 넓힌 Kawamata–Viehweg 소멸 정리(Kawamata–Viehweg vanishing theorem)로 $mK$ 의 $1$ 차, $2$ 차 코호몰로지가 $0$ 이다. 곡면의 [Riemann–Roch 정리](riemann-roch.md)로 $h^0(mK)=\chi+m(m-1)K^2/2$ 이고, 일반형이면 이 값이 $m^2$ 의 크기로 자라므로 $K^2\gt 0$ 이다. 그러면 Miyaoka–Yau 부등식으로 $e\ge K^2/3\gt 0$ 이고, Noether 공식으로 $\chi=(K^2+e)/12\gt 0$ 이다.
 
 ## Noether 부등식
 
-극소 일반형 곡면은 $K^2\ge 2p_g-4$ 를 만족한다. 이를 **Noether 부등식** 이라 한다[^1]. $p_g=\chi-1+q\ge\chi-1$ 이므로 다음이 따라 나온다.
+극소 일반형 곡면은 $K^2\ge 2p_g-4$ 를 만족한다. 이를 **Noether 부등식** 이라 한다[^1]. $p_g=\chi-1+q\ge\chi-1$ 이므로 다음 부등식이 따라 나온다.
 
 $$
 K^2\ge 2\chi-6
 $$
 
-증명의 요지. $p_g\le 2$ 이면 우변이 $0$ 이하라 양수성에서 나온다. $p_g\ge 3$ 이면 정칙 $2$ 형식들의 비로 표준 사상 $\varphi_K:X\dashrightarrow\mathbb{CP}^{p_g-1}$ 을 만든다. 상이 곡면이면 그 상은 초평면에 들지 않으므로 차수가 $p_g-2$ 이상이고, $K^2$ 는 사상의 차수와 상의 차수의 곱 이상이다.
+증명은 $p_g$ 의 크기로 경우를 나눈다. $p_g\le 2$ 이면 우변이 $0$ 이하라 양수성에서 나온다. $p_g\ge 3$ 이면 정칙 $2$ 형식들의 비로 표준 사상 $\varphi_K:X\dashrightarrow\mathbb{CP}^{p_g-1}$ 을 만든다. 상이 곡면이면 그 상은 초평면에 들지 않으므로 차수가 $p_g-2$ 이상이고, $K^2$ 는 사상의 차수와 상의 차수의 곱 이상이다.
 
 사상의 차수가 $2$ 이상이면 $K^2\ge 2(p_g-2)$ 이다. 사상이 쌍유리이면 Castelnuovo 의 부등식으로 $K^2\ge 3p_g-7$ 이고, $p_g\ge 3$ 에서 이 값은 $2p_g-4$ 이상이다. 상이 곡선인 경우에도 같은 부등식이 성립한다[^1].
 
@@ -62,7 +62,7 @@ $$
 
 ## Bogomolov–Miyaoka–Yau 부등식
 
-극소 일반형 곡면은 다음을 만족한다. 이를 **Bogomolov–Miyaoka–Yau 부등식(Bogomolov–Miyaoka–Yau inequality)** 이라 한다.
+극소 일반형 곡면은 다음 부등식을 만족한다. 이를 **Bogomolov–Miyaoka–Yau 부등식(Bogomolov–Miyaoka–Yau inequality)** 이라 한다.
 
 $$
 K^2\le 9\chi
@@ -72,7 +72,7 @@ $$
 
 ## 부호수와 기울기 8
 
-[Hirzebruch 부호수 정리](hirzebruch-signature-theorem.md)의 $\tau=(K^2-2e)/3$ 에 $e=12\chi-K^2$ 를 넣으면 다음이 나온다.
+[Hirzebruch 부호수 정리](hirzebruch-signature-theorem.md)의 $\tau=(K^2-2e)/3$ 에 $e=12\chi-K^2$ 를 넣으면 다음 등식이 나온다.
 
 $$
 \tau=K^2-8\chi
@@ -91,8 +91,11 @@ Persson 은 $2\chi-6\le K^2\le 8\chi$ 를 만족하는 정수 쌍의 대부분�
 - 곡면의 존재 문제. 정해진 $(\chi,K^2)$ 의 곡면을 찾을 때 Noether 부등식과 Bogomolov–Miyaoka–Yau 부등식 밖의 점은 처음부터 제외한다. Godeaux 곡면처럼 $p_g=q=0$ 인 일반형 곡면은 $\chi=1$ 이므로 $1\le K^2\le 9$ 이고, $K^2$ 의 값마다 따로 분류한다.
 
 [^1]: W. Barth, K. Hulek, C. Peters and A. Van de Ven, *Compact Complex Surfaces*, 2nd ed., Springer, 2004, Chapter VII.
+
 [^2]: Eiji Horikawa, "Algebraic surfaces of general type with small c₁², I", *Annals of Mathematics* 104 (1976), 357–387.
+
 [^3]: Ulf Persson, "Chern invariants of surfaces of general type", *Compositio Mathematica* 43 (1981), 3–58.
+
 [^4]: Xavier Roulleau and Giancarlo Urzúa, "Chern slopes of simply connected complex surfaces of general type are dense in [2,3]", *Annals of Mathematics* 182 (2015), 287–306.
 
 # 연관 문서

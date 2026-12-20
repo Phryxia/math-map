@@ -18,37 +18,40 @@
 
 $X$ 는 [CW 복합체](cw-complexes.md)(CW complex, closure-finite weak topology)이고 $X^{(n)}$ 은 차원 $n$ 이하인 세포 전체다. $Y$ 는 경로연결이고 $\pi_1(Y)$ 가 모든 $\pi_n(Y)$ 에 자명하게 작용한다고 가정한다.
 
-$f\colon X^{(n)}\to Y$ 가 주어져 있다. 각 $(n+1)$ 세포 $e$ 의 붙임사상 $\varphi_e\colon S^n\to X^{(n)}$ 에 대해 합성 $f\circ\varphi_e$ 가 $\pi_n(Y)$ 의 원소를 정한다. 이 대응을 **장애 코사슬(obstruction cochain)** 이라 한다.
+$f\colon X^{(n)}\to Y$ 가 주어져 있다. 각 $(n+1)$ 세포 $e$ 의 붙임사상 $\varphi_e\colon S^n\to X^{(n)}$ 에 대해 합성 $f\circ\varphi_e$ 가 $\pi_n(Y)$ 의 원소를 정한다. 이 대응을 **장애 코사슬(obstruction cochain)** 이라 하고, 다음 두 식으로 적는다. 위는 $c(f)$ 가 사는 곳이고 아래는 세포 $e$ 에서 값이다.
 
 $$
-c(f)\in C^{n+1}(X;\pi_n(Y)),\qquad c(f)(e)=\lbrack f\circ\varphi_e\rbrack
+\begin{gathered}
+c(f)\in C^{n+1}(X;\pi_n(Y))\cr
+c(f)(e)=\lbrack f\circ\varphi_e\rbrack
+\end{gathered}
 $$
 
 $X=D^2$ 를 0 세포 하나, 1 세포 하나, 2 세포 하나로 쌓고 $X^{(1)}=S^1$ 에서 $Y=S^1$ 로 가는 항등사상 $f$ 를 잡으면, 2 세포의 붙임사상은 $S^1$ 을 한 번 도는 사상이라 $c(f)(e^2)=1\in\pi_1(S^1)=\mathbb Z$ 다. $\pi_1(Y)$ 의 작용이 자명하지 않으면 계수가 국소계(local system)가 되고 코호몰로지도 국소계수 코호몰로지로 바꾼다.
 
 ## 장애류
 
-성질 절에서 보듯 $c(f)$ 는 코사이클이고, 그 코호몰로지류를 **장애류(obstruction class)** 라 한다.
+성질 절에서 보듯 $c(f)$ 는 코사이클이다. 그 코호몰로지류인 다음 류를 **장애류(obstruction class)** 라 한다.
 
 $$
 \mathfrak o(f)=\lbrack c(f)\rbrack\in H^{n+1}(X;\pi_n(Y))
 $$
 
-$X=D^2$ 의 예에서는 $C^1\to C^2$ 의 코경계가 1 세포를 2 세포의 경계에 한 번 놓으므로 $c(f)$ 는 코경계이고 $\mathfrak o(f)=0$ 이다. $f$ 를 1 세포 위에서 바꾸면 $D^2$ 위로 늘어나지만, 경계 원 위에서 바꾸지 않으면 늘어나지 않는다.
+$X=D^2$ 의 예에서는 $C^1\to C^2$ 의 코경계가 1 세포를 2 세포의 경계에 한 번 놓으므로 $c(f)$ 는 코경계이고 $\mathfrak o(f)=0$ 이다. $f$ 를 1 세포 위에서 상수사상으로 바꾸면 $D^2$ 위로 늘어난다. 1 세포 위의 $f$ 를 그대로 두면 $c(f)\ne 0$ 이므로 늘어나지 않는다.
 
 # 성질
 
 ## 확장 정리
 
-$c(f)$ 는 코사이클이다. $f\colon X^{(n)}\to Y$ 를 $X^{(n-1)}$ 에서 바꾸지 않고 $X^{(n+1)}$ 로 늘릴 수 있는 것과 $c(f)=0$ 인 것이 동치다. $X^{(n-1)}$ 위에서만 그대로 두고 $n$ 세포 위에서 바꾸는 것을 허용하면, 늘릴 수 있는 것과 $\mathfrak o(f)=0$ 인 것이 동치다.[^1]
+$c(f)$ 는 코사이클이다. $f\colon X^{(n)}\to Y$ 를 바꾸지 않고 $X^{(n+1)}$ 로 늘릴 수 있을 필요충분조건은 $c(f)=0$ 이라는 것이다. $X^{(n-1)}$ 위에서만 그대로 두고 $n$ 세포 위에서 바꾸는 것을 허용하면, 늘릴 수 있을 필요충분조건은 $\mathfrak o(f)=0$ 이라는 것이다[^1].
 
-증명의 요지는 다음이다. 앞 문장은 정의에서 나온다. $c(f)(e)=0$ 이면 $f\circ\varphi_e$ 가 상수사상과 호모토픽하고, 그 호모토피를 세포 $e$ 위에 펴면 확장이 나온다.
+앞 문장은 정의에서 나온다. $c(f)(e)=0$ 이면 $f\circ\varphi_e$ 가 상수사상과 호모토픽하고, 그 호모토피를 세포 $e$ 위에 펴면 확장이 나온다.
 
-뒤 문장은 $f$ 를 $n$ 세포 위에서 바꿀 때 코사슬이 어떻게 바뀌는지로 나온다. 코사슬 $d\in C^n(X;\pi_n(Y))$ 하나마다 $X^{(n-1)}$ 에서 $f$ 와 일치하는 새 사상 $f_d$ 가 있고 $c(f_d)=c(f)+\delta d$ 를 만족한다. 그러므로 어떤 $f_d$ 에 대해 $c(f_d)=0$ 인 것은 $c(f)$ 가 코경계인 것과 같다.
+뒤 문장은 $f$ 를 $n$ 세포 위에서 바꿀 때 코사슬이 어떻게 바뀌는지로 나온다. 코사슬 $d\in C^n(X;\pi_n(Y))$ 하나마다 $X^{(n-1)}$ 에서 $f$ 와 일치하는 새 사상 $f_d$ 가 있고 $c(f_d)=c(f)+\delta d$ 를 만족한다. 그러므로 어떤 $f_d$ 에 대해 $c(f_d)=0$ 일 필요충분조건은 $c(f)$ 가 코경계라는 것이다.
 
 ## 단면의 장애
 
-올이 $F$ 인 올다발 $p\colon E\to B$ 의 단면은 항등사상의 올림이므로 같은 판정을 받는다. $B$ 의 $n$ 골격 위에 단면이 있을 때 $(n+1)$ 골격으로 늘리는 장애는 다음에 있다.
+올이 $F$ 인 올다발 $p\colon E\to B$ 의 단면은 항등사상의 올림이므로 같은 판정을 받는다. $B$ 의 $n$ 골격 위에 단면이 있을 때 $(n+1)$ 골격으로 늘리는 장애는 다음 군에 있다.
 
 $$
 H^{n+1}(B;\pi_n(F))
@@ -72,7 +75,7 @@ $Y=K(G,n)$ 이면 $\pi_i(Y)$ 가 $i=n$ 에서만 $0$ 이 아니므로 확장의 
 
 - 벡터장과 Euler 류(Euler class). 차수 $n$ 인 실[벡터다발](vector-bundles.md)에서 영점 없는 단면을 찾는 문제는 올이 $\mathbb R^n\setminus\lbrace 0\rbrace\simeq S^{n-1}$ 인 다발의 단면 문제다. 첫 장애가 $H^n(B;\mathbb Z)$ 의 Euler 류이고, [접다발](tangent-bundle.md)에 적용하면 이 류의 값이 [Euler 지표](euler-characteristic.md)이고, $\chi(S^2)=2\ne 0$ 이므로 $S^2$ 에는 영점 없는 접벡터장이 없다.
 - [Stiefel–Whitney 류](stiefel-whitney-classes.md). 차수 $n$ 다발에서 서로 일차독립인 단면 $k$ 개를 찾는 문제의 첫 장애가 $w_{n-k+1}$ 이다. [특성류](characteristic-classes.md)는 이런 단면 문제의 장애류로 해석된다.
-- [Postnikov 탑](postnikov-tower.md). 탑의 한 단계 $X_n\to X_{n-1}$ 은 올이 $K(\pi_n(X),n)$ 인 올다발이고, 그 올다발을 정하는 $k$-불변량이 $H^{n+1}(X_{n-1};\pi_n(X))$ 의 원소다. 사상을 한 단계씩 올릴 때 나오는 장애가 그 류와의 비교로 계산된다.
+- [Postnikov 탑](postnikov-tower.md). 탑의 한 단계 $X_n\to X_{n-1}$ 은 올이 $K(\pi_n(X),n)$ 인 올다발이고, 그 올다발을 정하는 $k$-불변량이 $H^{n+1}(X_{n-1};\pi_n(X))$ 의 원소다. 사상을 한 단계씩 올릴 때 나오는 장애는 그 류를 사상으로 당긴 것이다.
 - 사상의 올림. 올다발 $p\colon E\to B$ 와 사상 $g\colon X\to B$ 에 대해 $g$ 를 $E$ 로 올리는 문제는 $g$ 로 끌어온 다발의 단면 문제와 같다. [덮개공간](covering-spaces.md)의 올림 판정은 $F$ 가 이산일 때의 경우다.
 
 [^1]: Hatcher, *Algebraic Topology*, 4.3 절.

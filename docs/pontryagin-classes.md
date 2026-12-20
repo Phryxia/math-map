@@ -18,7 +18,7 @@ $\mathbb C$ 쪽만 [복소수](complex-numbers.md) 켤레로 바꾸는 사상이
 
 ## Pontryagin 류
 
-밑공간 $M$ 위의 실 [벡터다발](vector-bundles.md) $E$ 의 $i$ 번째 **Pontryagin 류** 는 다음이다.[^1]
+밑공간 $M$ 위의 실 [벡터다발](vector-bundles.md) $E$ 의 $i$ 번째 **Pontryagin 류** 는 다음 류다[^1].
 
 $$
 p_i(E) \thinspace=\thinspace (-1)^i c_{2i}(E\otimes\mathbb C) \thinspace\in\thinspace H^{4i}(M;\mathbb Z)
@@ -34,23 +34,23 @@ $$
 
 ## Pontryagin 근
 
-복소 다발 $V$ 를 실 다발로 보면 $V\otimes\mathbb C\cong V\oplus\overline V$ 다. $V$ 의 Chern 근을 $x_1,\dots,x_n$ 이라 하면 오른쪽의 Chern 근은 $\pm x_j$ 이므로
+복소 다발 $V$ 를 실 다발로 보면 $V\otimes\mathbb C\cong V\oplus\overline V$ 다. $V$ 의 Chern 근을 $x_1,\dots,x_n$ 이라 하면 오른쪽의 Chern 근은 $\pm x_j$ 이므로 전 Pontryagin 류는 다음 곱이다.
 
 $$
-p(V) \thinspace=\thinspace \prod_j (1+x_j^2)
+p(V) \thinspace=\thinspace \prod (1+x_j^2)
 $$
 
-이고 $p_i(V)$ 는 $x_j^2$ 의 $i$ 차 기본대칭식이다. 실 다발 $E$ 에서도 분할 원리로 형식변수 $y_1,\dots,y_m$ 을 두어 $p_i(E)$ 를 그 기본대칭식으로 적는데, 이 $y_j$ 를 **Pontryagin 근(Pontryagin roots)** 이라 한다. $\mathbb{CP}^n$ 의 접다발은 안정적으로 $\mathcal O(1)^{\oplus(n+1)}$ 이므로 Pontryagin 근이 $a^2$ 하나를 $n+1$ 번 되풀이한 것이다.
+곱은 $j=1,\dots,n$ 에 걸친다. $p_i(V)$ 는 $x_j^2$ 의 $i$ 차 기본대칭식이다. 실 다발 $E$ 에서도 분할 원리로 형식변수 $y_1,\dots,y_m$ 을 두어 $p_i(E)$ 를 그 기본대칭식으로 적는데, 이 $y_j$ 를 **Pontryagin 근(Pontryagin roots)** 이라 한다. $\mathbb{CP}^n$ 의 접다발은 안정적으로 $\mathcal O(1)^{\oplus(n+1)}$ 이므로 Pontryagin 근이 $a^2$ 하나를 $n+1$ 번 되풀이한 것이다.
 
 ## Pontryagin 수
 
-$4n$ 차원 닫힌 방향 다양체 $M$ 과 $n$ 의 분할 $I = (i_1,\dots,i_k)$ 에 대해
+$4n$ 차원 닫힌 방향 다양체 $M$ 과 $n$ 의 분할 $I = (i_1,\dots,i_k)$ 에 대해 다음 정수를 **Pontryagin 수(Pontryagin number)** 라 한다.
 
 $$
 p_I\lbrack M\rbrack \thinspace=\thinspace \langle p_{i_1}(M)\cdots p_{i_k}(M), \lbrack M\rbrack\rangle \thinspace\in\thinspace \mathbb Z
 $$
 
-를 **Pontryagin 수(Pontryagin number)** 라 한다. $p_i$ 의 곱은 차수가 $4$ 의 배수이므로 차원이 $4$ 의 배수가 아닌 다양체에는 Pontryagin 수가 없다. $\mathbb{CP}^2$ 에서 $p_1\lbrack\mathbb{CP}^2\rbrack=3$ 이다.
+$p_i$ 의 곱은 차수가 $4$ 의 배수이므로 차원이 $4$ 의 배수가 아닌 다양체에는 Pontryagin 수가 없다. $\mathbb{CP}^2$ 에서 $p_1\lbrack\mathbb{CP}^2\rbrack=3$ 이다.
 
 # 성질
 
@@ -72,19 +72,19 @@ $p(E\oplus F) - p(E)\thinspace p(F)$ 는 2 꼬임 원소다.
 
 ## 법 2 환원
 
-$p_i(E)$ 의 법 2 환원은 $w_{2i}(E)^2$ 이다.[^1]
+$p_i(E)$ 의 법 2 환원은 $w_{2i}(E)^2$ 이다[^1].
 
 복소 다발의 $c_j$ 를 법 2 로 환원하면 밑에 깔린 실 다발의 $w_{2j}$ 가 되므로 $p_i(E)$ 의 환원은 $w_{4i}(E\otimes\mathbb C)$ 다. 실 다발로 보면 $E\otimes\mathbb C\cong E\oplus E$ 이므로 $w(E\otimes\mathbb C) = w(E)^2$ 이고, 법 2 에서 제곱의 교차항이 사라지므로 그 $4i$ 차 성분이 $w_{2i}(E)^2$ 다.
 
 ## 복소사영공간의 전 Pontryagin 류
 
-$H^\ast(\mathbb{CP}^n;\mathbb Z) = \mathbb Z\lbrack a\rbrack/(a^{n+1})$ 에서 Euler 열이 $T\mathbb{CP}^n\oplus\mathcal O \cong \mathcal O(1)^{\oplus(n+1)}$ 을 주고, $\mathcal O(1)$ 의 Chern 근은 $a$ 다. 이 코호몰로지 환에는 꼬임이 없으므로 곱 공식이 등식이고, Pontryagin 근 공식에서
+$H^\ast(\mathbb{CP}^n;\mathbb Z) = \mathbb Z\lbrack a\rbrack/(a^{n+1})$ 에서 Euler 열이 $T\mathbb{CP}^n\oplus\mathcal O \cong \mathcal O(1)^{\oplus(n+1)}$ 을 주고, $\mathcal O(1)$ 의 Chern 근은 $a$ 다. 이 코호몰로지 환에는 꼬임이 없으므로 곱 공식이 등식이고, Pontryagin 근 공식에서 다음 등식이 나온다.
 
 $$
 p(T\mathbb{CP}^n) \thinspace=\thinspace (1+a^2)^{n+1}
 $$
 
-이다. $n=2$ 에서 $p_1 = 3a^2$ 이고 $L_1 = p_1/3 = a^2$ 이라 부호수가 $1$ 이다. $n=4$ 에서 $p_1 = 5a^2$, $p_2 = 10a^4$ 이고 $L_2 = (7p_2 - p_1^2)/45 = a^4$ 이라 역시 부호수가 $1$ 이다.
+$n=2$ 에서 $p_1 = 3a^2$ 이고 $L_1 = p_1/3 = a^2$ 이라 부호수가 $1$ 이다. $n=4$ 에서 $p_1 = 5a^2$, $p_2 = 10a^4$ 이고 $L_2 = (7p_2 - p_1^2)/45 = a^4$ 이라 역시 부호수가 $1$ 이다.
 
 ## 구와 실사영공간
 
@@ -94,25 +94,28 @@ $T\mathbb{RP}^n\oplus\varepsilon^1\cong(n+1)\gamma$ 에서 $\gamma$ 는 동어�
 
 ## 유리 Pontryagin 류의 위상 불변성
 
-Novikov 정리(Novikov's theorem)는 두 닫힌 매끄러운 다양체가 위상동형이면 접다발의 유리 Pontryagin 류가 그 동형으로 대응한다는 것이다.[^2]
+Novikov 정리(Novikov's theorem)는 두 닫힌 매끄러운 다양체가 위상동형이면 접다발의 유리 Pontryagin 류가 그 동형으로 대응한다는 것이다[^2].
 
 Pontryagin 류의 정의는 접다발을 쓰므로 미분구조에 의존해 보이지만, 유리수 계수에서는 위상형만으로 정해진다.
 
 ## 방향 코보디즘 환
 
-Thom 정리로 $4n$ 차원 닫힌 방향 다양체 $M$ 의 모든 Pontryagin 수가 $0$ 인 것과 $\lbrack M\rbrack$ 이 $\Omega^{SO}\_{4n}\otimes\mathbb Q$ 에서 $0$ 인 것이 동치다. 여기서 $\Omega^{SO}\_\ast$ 는 방향 [코보디즘](cobordism.md) 환이다.[^3]
+Thom 정리에 따르면, $4n$ 차원 닫힌 방향 다양체 $M$ 의 모든 Pontryagin 수가 $0$ 일 필요충분조건은 $\lbrack M\rbrack$ 이 $\Omega_{4n}^{SO}\otimes\mathbb Q$ 에서 $0$ 이라는 것이다. 여기서 $\Omega_\ast^{SO}$ 는 방향 [코보디즘](cobordism.md) 환이다[^3].
 
-$\Omega^{SO}\_\ast\otimes\mathbb Q$ 는 $\lbrack\mathbb{CP}^{2i}\rbrack$ 들의 [다항식환](polynomial-rings.md)이다. Pontryagin 수가 이 환의 각 차수에서 $\mathbb Q$ 로 가는 선형함수를 전부 주므로, 유리 코보디즘류와 Pontryagin 수의 목록은 서로를 결정한다.
+$\Omega_\ast^{SO}\otimes\mathbb Q$ 는 $\lbrack\mathbb{CP}^{2i}\rbrack$ 들의 [다항식환](polynomial-rings.md)이다. Pontryagin 수가 이 환의 각 차수에서 $\mathbb Q$ 로 가는 선형함수를 전부 주므로, 유리 코보디즘류와 Pontryagin 수의 목록은 서로를 결정한다.
 
 ## L 류와 Â 류
 
-Pontryagin 근 $y_j$ 의 [멱급수](power-series.md)로 두 류를 정의한다.
+Pontryagin 근 $y_j$ 의 [멱급수](power-series.md)로 다음 두 류 $L$ 과 $\hat A$ 를 정의한다.
 
 $$
-L \thinspace=\thinspace \prod_j \frac{\sqrt{y_j}}{\tanh\sqrt{y_j}}, \qquad \hat A \thinspace=\thinspace \prod_j \frac{\sqrt{y_j}/2}{\sinh(\sqrt{y_j}/2)}
+\begin{gathered}
+L \thinspace=\thinspace \prod \frac{\sqrt{y_j}}{\tanh\sqrt{y_j}}\cr
+\hat A \thinspace=\thinspace \prod \frac{\sqrt{y_j}/2}{\sinh(\sqrt{y_j}/2)}
+\end{gathered}
 $$
 
-두 곱의 각 인자는 $\sqrt{y_j}$ 의 짝수 거듭제곱만 가지므로 $y_j$ 의 멱급수이고, 곱이 $y_j$ 들의 대칭식이므로 전개 결과가 $p_i$ 의 유리계수 다항식이다. 처음 항은 $L_1 = p_1/3$ 과 $\hat A_1 = -p_1/24$ 다.
+두 곱은 모든 $j$ 에 걸친다. 두 곱의 각 인자는 $\sqrt{y_j}$ 의 짝수 거듭제곱만 가지므로 $y_j$ 의 멱급수이고, 곱이 $y_j$ 들의 대칭식이므로 전개 결과가 $p_i$ 의 유리계수 다항식이다. 처음 항은 $L_1 = p_1/3$ 과 $\hat A_1 = -p_1/24$ 다.
 
 # 활용
 

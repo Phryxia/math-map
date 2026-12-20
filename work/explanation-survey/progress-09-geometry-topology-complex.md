@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 241 / 347. 다음 문서는 242번 geodesic-comparison-theorems.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 251 / 347. 다음 문서는 252번 postnikov-tower.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -249,6 +249,16 @@
 | connection | 전면 재작성: 첨자 표기, 표시식 합과 극한의 첨자, 인라인 합, qquad 와 aligned 를 gathered 로, 다음과 같다 둘, 다음이, 자리 둘, tfrac, 각주 위치, 에서의, 과의 |
 | geodesics | 전면 재작성: 첨자 표기, qquad 둘, 표시식 변분의 첨자, 인라인 frac, 다음이 동치, 각주 위치 넷, 붙어 |
 | jacobi-fields | 전면 재작성: 표시식 지수사상 미분의 첨자, 동치, 각주 위치 셋과 빈 줄, 붙어. 2 차 변분을 에너지 범함수 기준으로 바로잡음, 켤레점 중복도가 n−1 이하인 이유를 보탬 |
+| geodesic-comparison-theorems | 첨자 표기, 표시식 도입, cases 를 gathered 로, 각주 위치 넷과 빈 줄, 에서의, 와의, 인라인 첨자 sec |
+| miyaoka-yau-inequality | 전면 재작성: qquad 셋을 gathered 로, 첨자 표기, 다음과 같다, 닿, 정리 이름표 둘, 증명의 요지, 다음이, 범피복을 보편덮개로, 각주 위치와 빈 줄. 가짜 사영평면 문장에서 Prasad–Yeung 의 몫을 군의 종류 분류로 좁힘. 5 차 곡면 수치와 3c₂−c₁²=2d(d−1)² 를 확인 |
+| geography-of-surfaces | 증명의 요지 둘, 다음이 셋, 다음을, 각주 사이 빈 줄. Persson, Roulleau–Urzúa 기울기와 b⁺, b⁻ 식을 확인 |
+| pontryagin-classes | 다음이다, 표시식 뒤 문장 이어짐 셋, 각주 위치 셋, 동치, 인라인 첨자 Ω, qquad 를 gathered 로, 표시식 곱의 첨자. L₂ 계산을 확인 |
+| principal-bundles | 전면 재작성: GL_r 을 GL(r,ℝ) 로, 자리 둘, 각주 위치, qquad 를 gathered 로, 인라인 frac 과 tfrac, 동치 둘, 증명의 요지 넷, 와의, 로의. 스핀 구조를 축소가 아닌 들어 올림으로 바로잡음 |
+| classifying-spaces | 전면 재작성: 첨자 표기, GL_r 을 GL(r,ℝ) 로, ∎ 셋, 자리, 와의. "분류공간의 코호몰로지는 다항식환" 을 BU(n), BO(n) 으로 좁힘 |
+| bott-periodicity | 전면 재작성: 첨자 표기, 인라인 bigcup, qquad 를 gathered 로, 표시식 뒤 문장 이어짐 둘, 다음이, 증명의 요지, 와의, 각주 사이 빈 줄. 축약 K 군 문장을 K(X)=[X,ℤ×BU] 로 바로잡음 |
+| eilenberg-maclane-spaces | 표현 정리 문장과 qquad, 각주 위치 둘, 도입 없는 표시식, 각주 사이 빈 줄 |
+| j-homomorphism | 전면 재작성: 첨자 표기, 표시식 뒤 문장 이어짐, 다음과 같다, 각주 사이 빈 줄. Bernoulli 분모와 낮은 차수 표를 확인 |
+| obstruction-theory | 장애 코사슬 qquad 를 gathered 로, 표시식 도입, 동치 셋, 증명의 요지, 다음에, 와의. D² 예의 끝 문장을 1 세포 위 f 를 바꾸는 경우와 그대로 두는 경우로 바로잡음 |
 
 ## 남긴 문제
 

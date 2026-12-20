@@ -39,10 +39,10 @@ $G$ 와 $n$ 이 정해지면 $K(G,n)$ 은 존재하고 [호모토피 동치](hom
 
 ## 표현가능성
 
-Eilenberg 와 MacLane 의 표현 정리는 다음이다. $X$ 가 CW 복합체이고 $G$ 가 아벨군이면 다음은 $X$ 에 대해 자연스러운 전단사다.[^1]
+Eilenberg 와 MacLane 의 표현 정리에 따르면, $X$ 가 CW 복합체이고 $G$ 가 아벨군일 때 사상 $f$ 를 $f^{\ast}\iota$ 로 보내는 다음 사상은 $X$ 에 대해 자연스러운 전단사다[^1].
 
 $$
-\lbrack X,K(G,n)\rbrack\ \longrightarrow\ H^n(X;G),\qquad f\mapsto f^{\ast}\iota
+\lbrack X,K(G,n)\rbrack\ \longrightarrow\ H^n(X;G)
 $$
 
 증명은 세포에 대한 귀납이다. $X$ 의 $(n-1)$ 골격을 한 점으로 보내면 $n$ 차 세포 위의 사상을 정하는 자료는 $G$ 에 값을 갖는 $n$ 차 코사슬이고, 그 사상을 $(n+1)$ 차 세포 위로 늘리는 장애는 그 코사슬의 코경계다. 그래서 코사이클이 늘릴 수 있는 사상에 대응하고, 두 사상 사이의 호모토피는 코경계만큼의 차이에 대응한다. 차수가 $n+1$ 보다 높은 세포에서는 $\pi_i(K)=0$ 이라 늘리기에 장애가 없다.
@@ -51,9 +51,11 @@ $$
 
 $H^n(-;G)$ 에서 $H^m(-;G')$ 로 가는 [자연변환](natural-transformations.md) 전체는 $H^m(K(G,n);G')$ 과 일대일 대응한다. 표현가능성에 [Yoneda 보조정리](yoneda-lemma.md)(Yoneda lemma)를 적용한 결과다.
 
-그러므로 코호몰로지 연산(cohomology operation)을 찾는 문제는 한 공간의 코호몰로지 계산이다. Serre 는 $K(\mathbb Z/2,n)$ 의 mod 2 코호몰로지를 [스펙트럼 수열](spectral-sequences.md)로 계산해 [Steenrod 제곱](steenrod-operations.md)이 그 코호몰로지를 생성함을 보였다.[^2]
+그러므로 코호몰로지 연산(cohomology operation)을 찾는 문제는 한 공간의 코호몰로지 계산이다. Serre 는 $K(\mathbb Z/2,n)$ 의 mod 2 코호몰로지를 [스펙트럼 수열](spectral-sequences.md)로 계산해 [Steenrod 제곱](steenrod-operations.md)이 그 코호몰로지를 생성함을 보였다[^2].
 
 ## 고리 공간
+
+$K(G,n)$ 의 고리 공간은 다음 호모토피 동치로 한 차수 낮은 Eilenberg–MacLane 공간이다.
 
 $$
 \Omega K(G,n)\ \simeq\ K(G,n-1)
@@ -72,6 +74,7 @@ $$
 - [장애 이론](obstruction-theory.md). 사상을 Postnikov 탑을 따라 한 단계씩 올릴 때 각 단계의 장애가 $k$-불변량이 당겨진 $H^{n+1}$ 의 원소다.
 
 [^1]: Samuel Eilenberg, Saunders MacLane, *Relations between homology and homotopy groups of spaces*, Annals of Mathematics 46 (1945), 480–509.
+
 [^2]: Jean-Pierre Serre, *Cohomologie modulo 2 des complexes d'Eilenberg–MacLane*, Commentarii Mathematici Helvetici 27 (1953), 198–232.
 
 # 연관 문서
