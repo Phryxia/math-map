@@ -6,7 +6,7 @@
 
 # 직관
 
-쌍곡 기하가 들어가는 닫힌 3 다양체 $M_1$, $M_2$ 를 하나씩 잡고, 각각에서 공을 하나씩 떼어 경계 구면을 붙인 연결합 $M_1\char35{} M_2$ 를 만든다. 붙인 자리의 구면은 두 조각을 가르고, 어느 쪽으로도 한 점으로 오그라들지 않는다. 쌍곡 기하가 들어간 닫힌 3 다양체의 보편덮개는 쌍곡 공간 $\mathbb H^3$ 이고 그 안의 구면은 모두 한 점으로 오그라드므로, $M_1\char35{} M_2$ 에는 쌍곡 기하가 들어가지 않는다.
+쌍곡 기하가 들어가는 닫힌 3 다양체 $M_1$, $M_2$ 를 하나씩 잡고, 각각에서 공을 하나씩 떼어 경계 구면을 붙인 연결합 $M_1\char35{} M_2$ 를 만든다. 붙인 곳의 구면은 두 조각을 가르고, 어느 쪽으로도 한 점으로 오그라들지 않는다. 쌍곡 기하가 들어간 닫힌 3 다양체의 보편덮개는 쌍곡 공간 $\mathbb H^3$ 이고 그 안의 구면은 모두 한 점으로 오그라드므로, $M_1\char35{} M_2$ 에는 쌍곡 기하가 들어가지 않는다.
 
 원환면도 같은 일을 한다. 오그라들지 않는 원환면이 들어 있으면 [기본군](fundamental-group.md) 안에 $\mathbb Z^2$ 가 들어가는데, 닫힌 쌍곡 다양체의 기본군에는 그런 부분군이 없다. 그러므로 먼저 이런 구면을 따라 자르고, 다음에 이런 원환면을 따라 자른다. 더 자를 것이 없을 때 조각마다 기하가 들어간다는 것이 기하화 정리다.
 
@@ -14,7 +14,7 @@
 
 ## 모형 기하
 
-단순연결 [Riemann 다양체](riemannian-metrics.md) $X$ 와 그 위에 작용하는 [Lie 군](lie-groups.md) $G$ 의 쌍 $(X,G)$ 가 다음을 만족하면 **모형 기하(model geometry)** 라 한다.
+단순연결 [Riemann 다양체](riemannian-metrics.md) $X$ 와 그 위에 작용하는 [Lie 군](lie-groups.md) $G$ 의 쌍 $(X,G)$ 가 아래 세 조건을 만족하면 **모형 기하(model geometry)** 라 한다.
 
 1. $G$ 가 등거리사상으로 추이적으로 작용하고 점 고정군이 콤팩트다.
 2. $X/\Gamma$ 가 콤팩트인 이산 부분군 $\Gamma\le G$ 가 존재한다.
@@ -35,7 +35,7 @@
 | $\mathbb H^3$ | 상수 $-1$ | 6 | 대부분의 매듭 여집합 |
 | $S^2\times\mathbb R$ | 혼합 | 4 | $S^2\times S^1$ |
 | $\mathbb H^2\times\mathbb R$ | 혼합 | 4 | 쌍곡 곡면 $\times S^1$ |
-| $\widetilde{\mathrm{SL}\_2\mathbb R}$ | 꼬인 곱 | 4 | 쌍곡 곡면 위의 단위 접다발 |
+| $\widetilde{\mathrm{SL}(2,\mathbb R)}$ | 꼬인 곱 | 4 | 쌍곡 곡면 위의 단위 접다발 |
 | $\mathrm{Nil}$ | 멱영 | 4 | 원환면 위의 비자명 원다발 |
 | $\mathrm{Sol}$ | 가해 | 3 | Anosov 사상의 사상원환면 |
 
@@ -58,11 +58,11 @@ $S^2\times S^1$ 이 아닌 닫힌 소수 3 다양체 안에는 비압축 원환�
 
 ## 기하화 정리
 
-닫힌 방향 가능 3 다양체를 소수 분해와 JSJ 분해로 자른 조각은 각각 여덟 모형 기하 가운데 하나를 갖는다. Thurston 이 추측했고 Perelman 이 증명했다. atoroidal 이고 기본군이 무한인 조각이 쌍곡 기하를 갖는다는 것이 증명에서 가장 어려운 부분이다.
+닫힌 방향 가능 3 다양체를 소수 분해와 JSJ 분해로 자른 조각은 각각 여덟 모형 기하 가운데 하나를 갖는다. Thurston 이 추측했고 Perelman 이 증명했다. atoroidal 이고 기본군이 무한이며 Seifert 올뭉치가 아닌 조각이 쌍곡 기하를 갖는다는 것이 증명에서 가장 어려운 부분이다.
 
 ## 모형 기하의 분류 방법
 
-3 차원 모형 기하는 점 하나를 고정하는 등거리군의 크기로 갈린다. 고정군이 $\mathrm{SO}(3)$ 전부이면 모든 방향이 같아 상수 곡률 기하 $S^3$, $\mathbb E^3$, $\mathbb H^3$ 셋이 된다. $\mathrm{SO}(2)$ 이면 한 방향이 특별해 2 차원 기하에 직선을 곱하거나 꼬아 올린 $S^2\times\mathbb R$, $\mathbb H^2\times\mathbb R$, $\widetilde{\mathrm{SL}\_2\mathbb R}$, $\mathrm{Nil}$ 이 된다.
+3 차원 모형 기하는 점 하나를 고정하는 등거리군의 크기로 갈린다. 고정군이 $\mathrm{SO}(3)$ 전부이면 모든 방향이 같아 상수 곡률 기하 $S^3$, $\mathbb E^3$, $\mathbb H^3$ 셋이 된다. $\mathrm{SO}(2)$ 이면 한 방향이 특별해 2 차원 기하에 직선을 곱하거나 꼬아 올린 $S^2\times\mathbb R$, $\mathbb H^2\times\mathbb R$, $\widetilde{\mathrm{SL}(2,\mathbb R)}$, $\mathrm{Nil}$ 이 된다.
 
 유한군만 남으면 $\mathrm{Sol}$ 이다. 등거리군 차원 6, 4, 3 이 이 세 경우에 대응한다.
 
@@ -70,8 +70,8 @@ $S^2\times S^1$ 이 아닌 닫힌 소수 3 다양체 안에는 비압축 원환�
 
 $\mathbb H^3$ 을 뺀 일곱 기하의 닫힌 다양체는 분류되어 있다.
 
-- $S^3$, $\mathbb E^3$, $S^2\times\mathbb R$, $\mathbb H^2\times\mathbb R$, $\widetilde{\mathrm{SL}\_2\mathbb R}$, $\mathrm{Nil}$ 의 여섯은 Seifert 올뭉치이고, 밑공간인 2 차원 오비폴드(orbifold)와 몇 개의 수치 불변량으로 결정된다.
-- $\mathrm{Sol}$ 다양체는 원 위의 원환면 다발이고 붙임사상이 $\mathrm{SL}\_2(\mathbb Z)$ 의 쌍곡 원소인 것, 또는 그 몫이다.
+- $S^3$, $\mathbb E^3$, $S^2\times\mathbb R$, $\mathbb H^2\times\mathbb R$, $\widetilde{\mathrm{SL}(2,\mathbb R)}$, $\mathrm{Nil}$ 의 여섯은 Seifert 올뭉치이고, 밑공간인 2 차원 오비폴드(orbifold)와 몇 개의 수치 불변량으로 결정된다.
+- $\mathrm{Sol}$ 다양체는 원 위의 원환면 다발이고 붙임사상이 $\mathrm{SL}(2,\mathbb Z)$ 의 쌍곡 원소인 것, 또는 그 몫이다.
 
 Seifert 올뭉치의 기하는 밑 오비폴드의 [Euler 지표](euler-characteristic.md)의 부호와 다발의 Euler 수가 $0$ 인지로 정해진다.
 
@@ -79,7 +79,7 @@ Seifert 올뭉치의 기하는 밑 오비폴드의 [Euler 지표](euler-characte
 |---|---|---|
 | $\gt 0$ | $S^2\times\mathbb R$ | $S^3$ |
 | $=0$ | $\mathbb E^3$ | $\mathrm{Nil}$ |
-| $\lt 0$ | $\mathbb H^2\times\mathbb R$ | $\widetilde{\mathrm{SL}\_2\mathbb R}$ |
+| $\lt 0$ | $\mathbb H^2\times\mathbb R$ | $\widetilde{\mathrm{SL}(2,\mathbb R)}$ |
 
 [곡면의 분류](classification-of-surfaces.md)에서 Euler 지표의 부호가 기하를 정하는 것과 같은 꼴이고, 다발의 꼬임이 열 하나를 더한다.
 
@@ -87,21 +87,21 @@ Seifert 올뭉치의 기하는 밑 오비폴드의 [Euler 지표](euler-characte
 
 ## Poincaré 추측
 
-단순연결 닫힌 3 다양체는 $S^3$ 와 미분동형이다. 단순연결이면 오그라들지 않는 구면도 원환면도 없어 분해가 자기 자신에서 끝나고, 유한 기본군을 가진 기하는 $S^3$ 뿐이다. 그 몫이 단순연결이려면 $\Gamma$ 가 자명해야 하므로 다양체가 $S^3$ 다.
+단순연결 닫힌 3 다양체는 $S^3$ 와 미분동형이다. 단순연결이면 소수 인자도 모두 단순연결이고 비압축 원환면이 없어, 각 인자에 기하가 통째로 들어간다. 유한 기본군을 가진 기하는 $S^3$ 뿐이고, 그 몫이 단순연결이려면 $\Gamma$ 가 자명해야 하므로 각 인자가 $S^3$ 이고 연결합도 $S^3$ 이다.
 
 3 차원에서는 위상다양체마다 매끄러운 구조가 유일하므로 결론이 미분동형이다. [s-코보디즘 정리](s-cobordism.md)로 고차원에서 얻은 결론은 위상동형까지였다.
 
 ## Ricci 흐름
 
-Perelman 의 증명은 계량을 직접 찾지 않고 임의의 계량에서 출발해 [Ricci 흐름](ricci-flow.md) 방정식
+Perelman 의 증명은 계량을 직접 찾지 않고 임의의 계량에서 출발해 다음 [Ricci 흐름](ricci-flow.md) 방정식을 따라 계량을 바꾼다.
 
 $$
 \frac{\partial g}{\partial t}=-2\thinspace\mathrm{Ric}(g)
 $$
 
-을 따라 계량을 바꾼다. Hamilton 은 양의 Ricci 곡률 계량에서 출발하면 흐름을 다시 척도화한 것이 상수 곡률 계량으로 수렴함을 보였다.
+Hamilton 은 양의 Ricci 곡률 계량에서 출발하면 흐름을 다시 척도화한 것이 상수 곡률 계량으로 수렴함을 보였다.
 
-일반적으로는 유한 시간에 곡률이 발산하는 특이점이 생긴다. Perelman 은 그 특이점 근처가 가늘어지는 $S^2\times\mathbb R$ 모양임을 보이고, 그 자리를 잘라 낸 뒤 흐름을 다시 시작하는 수술을 동반한 Ricci 흐름을 세웠다. 잘라 내는 구면이 소수 분해의 구면이다. 유한 시간 안에 수술이 유한 번만 일어난다는 것과, 오래 흐른 뒤 남은 부분이 기하 조각으로 갈린다는 것이 증명의 두 단계다.
+일반적으로는 유한 시간에 곡률이 발산하는 특이점이 생긴다. Perelman 은 그 특이점 근처가 가늘어지는 $S^2\times\mathbb R$ 모양임을 보이고, 그 부분을 잘라 낸 뒤 흐름을 다시 시작하는 수술을 동반한 Ricci 흐름을 세웠다. 잘라 내는 구면이 소수 분해의 구면이다. 유한 시간 안에 수술이 유한 번만 일어난다는 것과, 오래 흐른 뒤 남은 부분이 기하 조각으로 갈린다는 것이 증명의 두 단계다.
 
 # 활용
 
@@ -111,7 +111,7 @@ $$
 
 | 여집합의 유형 | 매듭 | 기하 |
 |---|---|---|
-| Seifert 올뭉치 | [원환면 매듭](torus-knots.md) | $\widetilde{\mathrm{SL}\_2\mathbb R}$ 또는 $\mathbb H^2\times\mathbb R$ |
+| Seifert 올뭉치 | [원환면 매듭](torus-knots.md) | $\widetilde{\mathrm{SL}(2,\mathbb R)}$ 또는 $\mathbb H^2\times\mathbb R$ |
 | JSJ 분해로 잘림 | 위성 매듭 | 조각마다 다름 |
 | atoroidal | 쌍곡 매듭 | $\mathbb H^3$ |
 

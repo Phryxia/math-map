@@ -14,7 +14,7 @@ $h(z)=3z$ 를 더하면 $i$ 의 상은 $2^a3^bi$ 꼴이다. $\ln 3/\ln 2$ 가 �
 
 ## Fuchs 군
 
-$\mathrm{PSL}\_2(\mathbb R)$ 에 행렬 성분으로 위상을 준다. **Fuchs 군** 은 $\mathrm{PSL}\_2(\mathbb R)$ 의 이산 부분군, 곧 항등원의 어떤 근방이 항등원 말고 다른 원소를 담지 않는 부분군이다. 직관 절의 $\langle g\rangle$ 은 Fuchs 군이고, $\langle g,h\rangle$ 은 $\mathrm{diag}(\sqrt{2^a3^b},\thinspace 1/\sqrt{2^a3^b})$ 꼴의 원소가 항등원에 얼마든지 가까워 Fuchs 군이 아니다. [모듈러 군](modular-group.md)은 성분이 정수라 이산이므로 Fuchs 군이다.
+$\mathrm{PSL}(2,\mathbb R)$ 에 행렬 성분으로 위상을 준다. **Fuchs 군** 은 $\mathrm{PSL}(2,\mathbb R)$ 의 이산 부분군, 곧 항등원의 어떤 근방이 항등원 말고 다른 원소를 담지 않는 부분군이다. 직관 절의 $\langle g\rangle$ 은 Fuchs 군이고, $\langle g,h\rangle$ 은 $\mathrm{diag}(\sqrt{2^a3^b},\thinspace 1/\sqrt{2^a3^b})$ 꼴의 원소가 항등원에 얼마든지 가까워 Fuchs 군이 아니다. [모듈러 군](modular-group.md)은 성분이 정수라 이산이므로 Fuchs 군이다.
 
 ## 기본 영역
 
@@ -24,7 +24,7 @@ Fuchs 군 $\Gamma$ 의 **기본 영역(fundamental domain)** 은 $\mathbb H$ 의
 
 ## 이산성과 고유 불연속성
 
-$\mathrm{PSL}\_2(\mathbb R)$ 의 부분군 $\Gamma$ 가 Fuchs 군인 것은, $\mathbb H$ 의 모든 콤팩트 집합 $K$ 에 대해 $gK\cap K\ne\varnothing$ 인 $g\in\Gamma$ 가 유한 개인 것과 동치다[^1]. 뒤의 조건을 작용이 **고유 불연속(properly discontinuous)** 이라 한다. 이 조건에서 몫 $\Gamma\backslash\mathbb H$ 의 각 점은 원판이나 원판을 유한 회전군으로 나눈 꼴의 근방을 갖는다.
+$\mathrm{PSL}(2,\mathbb R)$ 의 부분군 $\Gamma$ 가 Fuchs 군일 필요충분조건은, $\mathbb H$ 의 모든 콤팩트 집합 $K$ 에 대해 $gK\cap K\ne\varnothing$ 인 $g\in\Gamma$ 가 유한 개라는 것이다[^1]. 뒤의 조건을 작용이 **고유 불연속(properly discontinuous)** 이라 한다. 이 조건에서 몫 $\Gamma\backslash\mathbb H$ 의 각 점은 원판이나 원판을 유한 회전군으로 나눈 꼴의 근방을 갖는다.
 
 ## 원소의 종류
 
@@ -32,16 +32,19 @@ Möbius 변환의 대각합 분류에서 실계수 변환은 타원형, 포물�
 
 ## 넓이 공식
 
-공부피가 유한한 Fuchs 군 $\Gamma$ 의 몫이 종수 $g$ 인 곡면이고, 위수 $m\_1,\dots,m\_r$ 인 타원형 고정점과 첨점 $s$ 개를 가지면 공부피는 다음이다.
+공부피가 유한한 Fuchs 군 $\Gamma$ 의 몫이 종수 $g$ 인 곡면이고, 위수 $m_1,\dots,m_r$ 인 타원형 고정점과 첨점 $s$ 개를 가지면 공부피는 다음 값이다.
 
 $$
-\mathrm{Area}(\Gamma\backslash\mathbb H)=2\pi\left(2g-2+s+\sum\_{i=1}^r\left(1-\frac1{m\_i}\right)\right)
+\mathrm{Area}(\Gamma\backslash\mathbb H)=2\pi\left(2g-2+s+\sum\left(1-\frac1{m_i}\right)\right)
 $$
 
-모듈러 군은 $g=0$ 이고 위수 $2$, $3$ 인 고정점과 첨점 $1$ 개를 가지며, [삼각군](triangle-groups.md) $\Delta(2,3,7)$ 은 $g=0$ 이고 위수 $2$, $3$, $7$ 인 고정점을 가진다. 두 공부피는 다음과 같고, 앞의 것은 모듈러 군 문서의 넓이와 같다.
+합은 $i=1,\dots,r$ 에 걸친다. 모듈러 군은 $g=0$ 이고 위수 $2$, $3$ 인 고정점과 첨점 $1$ 개를 가지며, [삼각군](triangle-groups.md) $\Delta(2,3,7)$ 은 $g=0$ 이고 위수 $2$, $3$, $7$ 인 고정점을 가진다. 두 공부피는 차례로 다음 두 값이고, 앞의 것은 모듈러 군 문서의 넓이와 같다.
 
 $$
-2\pi\left(-2+1+\frac12+\frac23\right)=\frac\pi3,\qquad 2\pi\left(-2+\frac12+\frac23+\frac67\right)=\frac{\pi}{21}
+\begin{gathered}
+2\pi\left(-2+1+\frac12+\frac23\right)=\frac\pi3\cr
+2\pi\left(-2+\frac12+\frac23+\frac67\right)=\frac{\pi}{21}
+\end{gathered}
 $$
 
 괄호 안이 양수가 되는 값 가운데 가장 작은 것이 $1/42$ 이므로, 공부피가 유한한 Fuchs 군의 공부피는 $\pi/21$ 이상이다[^1].
@@ -54,7 +57,7 @@ $$
 
 - [Teichmüller 공간](teichmuller-space.md): 종수 $g$ 곡면의 쌍곡 구조는 기본군을 Fuchs 군으로 보내는 표현의 켤레류로 적히고, 그 공간이 Teichmüller 공간이다.
 - [Selberg 대각합 공식](selberg-trace-formula.md): 공부피가 유한한 Fuchs 군의 몫 위에서 Laplace 고윳값의 합을 쌍곡형 원소의 켤레류, 곧 닫힌 측지선의 길이로 적는다.
-- [격자 부분군](lattice-subgroups.md): 공부피가 유한한 Fuchs 군은 $\mathrm{PSL}\_2(\mathbb R)$ 의 격자 부분군이다.
+- [격자 부분군](lattice-subgroups.md): 공부피가 유한한 Fuchs 군은 $\mathrm{PSL}(2,\mathbb R)$ 의 격자 부분군이다.
 - [Klein 사차곡선](klein-quartic.md): 공부피 $\pi/21$ 인 $\Delta(2,3,7)$ 의 지수 $168$ 인 꼬임 없는 정규부분군의 몫이고, 넓이는 $168\pi/21=8\pi=4\pi(3-1)$ 이다.
 
 [^1]: S. Katok, *Fuchsian Groups*, University of Chicago Press, 1992, Ch. 2 와 Ch. 4.

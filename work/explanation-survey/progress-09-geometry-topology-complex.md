@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 101 / 347. 다음 문서는 102번 riemannian-metrics.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 111 / 347. 다음 문서는 112번 ricci-solitons.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -109,6 +109,16 @@
 | riemann-hurwitz-formula | 첨자 붙은 합 넷, 인라인 합 셋, qquad 표시식 둘, 표시식 뒤 이어지는 문장 셋, 증명의 요지, 로의 둘, 에서의, 각주 대시 |
 | hyperelliptic-curves | qquad 표시식, 표시식 뒤 이어지는 문장, 증명의 요지, 로의, 다음을, PGL 표기, 각주 대시 |
 | klein-quartic | qquad 표시식, 표시식 뒤 이어지는 문장 둘, 닿 넷, 로서의, 과의, 각주 위치 둘, PGL/PSL 표기, 다음과 같다 |
+| riemannian-metrics | 첨자 붙은 합 넷, qquad 표시식 둘, 표시식 뒤 이어지는 문장, 다음과 같다 넷, 다음이 둘, 증명의 요지 셋, 에서의 다섯, 밑줄 이스케이프 다수, 구면좌표의 위도와 극각 차이 보충 |
+| gauss-bonnet | 첨자 붙은 합, 자리 둘, 에서의 둘, 다음과 같다, 와의, Theorema Egregium 진술 바로잡음 |
+| hyperbolic-3-manifolds | qquad 표시식 다섯, 첨자 붙은 곱과 합, 표시식 뒤 이어지는 문장 넷, 다음과 같다 둘, PSL 표기, 종수 2 바지 조각 넷을 둘로, 꼬인형 이동거리를 실수부로, 부피 극한 방향과 Bianchi 군 진술 바로잡음 |
+| hyperbolic-plane | qquad 표시식 둘, 다음이 넷, 증명의 요지, 에서의, 밑줄 이스케이프, PSL 표기 |
+| fuchsian-groups | qquad 표시식, 첨자 붙은 합, 다음과 같다, 동치 하나, PSL 표기 |
+| poincare-polygon-theorem | qquad 표시식, 첨자 붙은 합, 증명의 요지, 다음과 같다, 자리 둘, 밑줄 이스케이프 다수 |
+| dirichlet-domains | qquad 표시식 둘, 첨자 붙은 교집합, 증명의 요지, 와의, 다음과 같다, 밑줄 이스케이프 다수 |
+| positive-mass-theorem | 첨자 붙은 극한과 합, qquad 표시식, 표시식 뒤 이어지는 문장 넷, 다음을, tfrac, 각주 대시와 빈 줄, Schwarzschild 계수를 2m 으로 고침 |
+| ricci-flow | qquad 표시식 셋, tfrac 둘, 표시식 뒤 이어지는 문장 넷, 증명의 요지 둘, 다음을, 닿 둘, 자리 셋, 인라인 sup 와 min, 각주 위치 다섯 |
+| geometrization | SL 표기 여섯, 표시식 뒤 이어지는 문장, 자리 둘, 다음을, 쌍곡 조각 조건에 Seifert 제외 보충, Poincaré 추측 논증 보충 |
 
 ## 남긴 문제
 
