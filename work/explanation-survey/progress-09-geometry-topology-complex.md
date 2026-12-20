@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 121 / 347. 다음 문서는 122번 bianchi-groups.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 131 / 347. 다음 문서는 132번 hardy-spaces.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -129,6 +129,16 @@
 | borel-caratheodory-theorem | 첨자 붙은 max 둘, 증명의 요지, 에서의 둘, 다음이 둘, 직관 예의 A 극한 보충 |
 | julia-caratheodory-theorem | 첨자 붙은 하극한, qquad 표시식, 다음과 같다, 다음이 둘, 에서의 다섯, 각주 위치 둘 |
 | kobayashi-hyperbolicity | 인라인 합, 다음을, 동치 하나, 각주 위치, Kobayashi 추측의 차수 조건 바로잡음 |
+| bianchi-groups | 군 첨자 표기, 생성원 표시식 gathered, tfrac, text, 다음을, 다음 식 도입 |
+| simplicial-sets | 전체 다시 씀: 단체 항등식 gathered, 첨자 붙은 쌍합, 증명의 요지, 경계를 교대합 낱말로 |
+| kan-complexes | 자리, 동치 둘, 증명의 요지 셋, 와의 제목, 첨자 표기 |
+| smale-horseshoe | 첨자 표기, tfrac 셋, cases 표시식, 다음과 같고, 다음을, 증명의 요지 둘, 과의 제목 셋, 자리, 각주 사이 빈 줄 |
+| henon-map | 첨자 표기, 다음과 같다, 로의 제목, 역사상을 표시식 밖 문장으로, 각주 사이 빈 줄 |
+| harmonic-functions | 한 줄 표시식 다섯, 첨자 붙은 합, qquad, 표시식 뒤 문장, 과의 제목, 닿, Poisson 핵 적분값 2π 로 밝힘, Harnack 따름을 평면으로 한정 |
+| dirichlet-problem | text 와 qquad 표시식 둘, 첨자 붙은 limsup 과 sup, 에서의, 닿, 각주 위치 셋, 평면 외부 공 장벽 보충, Brown 운동 정칙 판정을 필요충분조건으로 |
+| harmonic-measure | 한 줄 표시식 여섯, 첨자 표기, 닿 둘, 에서의, 자리, 증명의 요지, 다음이, Carleman 원리 문장의 방향 바로잡음, 각주 사이 빈 줄 |
+| jensen-formula | 첨자 표기, 정리와 따름정리 꼬리표, 증명의 요지, 첨자 붙은 합 셋, 인라인 합과 곱, 다음과 같다, 붙는다, 각주 대시와 빈 줄 |
+| blaschke-products | 첨자 표기, 첨자 붙은 곱, 인라인 합 넷과 곱, 인라인 frac, 정리 꼬리표 둘, 증명의 요지 둘, 각주 대시와 빈 줄 |
 
 ## 남긴 문제
 
