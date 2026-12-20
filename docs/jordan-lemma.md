@@ -16,7 +16,7 @@ $z=Re^{i\theta}$ 에서 $\lvert e^{iz}\rvert=e^{-R\sin\theta}$ 이다. $\theta$ 
 
 ## Jordan 부등식
 
-$0\le\theta\le\pi/2$ 에서 다음이 성립한다. 이것을 **Jordan 부등식(Jordan's inequality)** 이라 한다.
+$0\le\theta\le\pi/2$ 에서 다음 부등식이 성립한다. 이것을 **Jordan 부등식(Jordan's inequality)** 이라 한다.
 
 $$
 \sin\theta\ge\frac{2\theta}{\pi}
@@ -26,7 +26,7 @@ $\sin\theta$ 는 이 구간에서 위로 볼록하므로 그래프가 두 끝점
 
 ## Jordan 보조정리
 
-$a\gt 0$ 이고 $g$ 가 반원 $C_R$ 위에서 연속이라 하자. $M_R$ 을 $C_R$ 위의 $\lvert g\rvert$ 의 최댓값으로 두면 다음이 성립한다[^1].
+$a\gt 0$ 이고 $g$ 가 반원 $C_R$ 위에서 연속이라 하자. $M_R$ 을 $C_R$ 위의 $\lvert g\rvert$ 의 최댓값으로 두면 다음 부등식이 성립한다[^1].
 
 $$
 \left\lvert\int_{C_R}e^{iaz}g(z)\thinspace dz\right\rvert\le\frac{\pi}{a}M_R
@@ -36,9 +36,9 @@ $R\to\infty$ 에서 $M_R\to 0$ 이면 반원 위 적분은 $0$ 으로 간다. $g
 
 # 성질
 
-## 증명의 요지
+## 증명
 
-$z=Re^{i\theta}$ 로 매개화하면 $\lvert dz\rvert=R\thinspace d\theta$ 이고 $\lvert e^{iaz}\rvert=e^{-aR\sin\theta}$ 이다. $\sin\theta$ 가 $\theta=\pi/2$ 에 대해 대칭이므로 적분을 반으로 접고 Jordan 부등식을 쓴다.
+$z=Re^{i\theta}$ 로 매개화하면 $\lvert dz\rvert=R\thinspace d\theta$ 이고 $\lvert e^{iaz}\rvert=e^{-aR\sin\theta}$ 이다. $\sin\theta$ 가 $\theta=\pi/2$ 에 대해 대칭이므로 적분을 반으로 접고 Jordan 부등식을 쓰면 다음 부등식이 나온다.
 
 $$
 \int_0^\pi e^{-aR\sin\theta}R\thinspace d\theta=2R\int_0^{\pi/2}e^{-aR\sin\theta}\thinspace d\theta\le 2R\int_0^{\pi/2}e^{-2aR\theta/\pi}\thinspace d\theta=\frac{\pi}{a}\left(1-e^{-aR}\right)
@@ -52,10 +52,10 @@ $a\lt 0$ 이면 $e^{iaz}$ 는 하반평면에서 작아지므로 하반평면의
 
 ## 작은 반원 보조정리
 
-$f$ 가 $z_0$ 에서 1 차 극을 갖고, $C_\varepsilon$ 이 $z_0$ 를 중심으로 하고 반지름이 $\varepsilon$ 인 상반평면 쪽 반원을 시계 방향으로 도는 경로이면 다음이 성립한다[^1].
+$f$ 가 $z_0$ 에서 1 차 극을 갖고, $C_\varepsilon$ 이 $z_0$ 를 중심으로 하고 반지름이 $\varepsilon$ 인 상반평면 쪽 반원을 시계 방향으로 도는 경로이면 다음 등식이 성립한다[^1]. 극한은 $\varepsilon\to 0$ 에 걸치고, $\mathrm{Res}(f,z_0)$ 는 $f$ 의 $z_0$ 의 유수다.
 
 $$
-\lim_{\varepsilon\to 0}\int_{C_\varepsilon}f(z)\thinspace dz=-\pi i\thinspace\mathrm{Res}\_{z=z_0}f
+\lim\int_{C_\varepsilon}f(z)\thinspace dz=-\pi i\thinspace\mathrm{Res}(f,z_0)
 $$
 
 $f(z)=c/(z-z_0)+h(z)$ 로 쓰면 $h$ 는 $z_0$ 근처에서 유계라서 그 적분은 $0$ 으로 가고, $c/(z-z_0)$ 의 반원 적분은 $-\pi i c$ 다. 실축 위에 1 차 극이 있을 때 경로를 그 극 위로 작은 반원만큼 비켜 가는 데 쓴다.
@@ -76,7 +76,7 @@ $\cos x/x$ 는 홀함수라서 두 구간에서 지워지고 $\sin x/x$ 는 짝�
 
 ## 분모와 분자의 차수가 하나 차이 나는 Fourier 적분
 
-$x\sin x/(x^2+1)$ 처럼 유리함수 부분이 $1/x$ 정도로만 줄어드는 적분은 단순한 상한으로 반원 위 적분을 누를 수 없다. Jordan 보조정리에서 $g(z)=z/(z^2+1)$ 은 $M_R\le R/(R^2-1)\to 0$ 이므로 반원 위 적분이 $0$ 으로 간다. 상반평면의 극 $z=i$ 에서 유수를 계산하면 다음이 나온다.
+$x\sin x/(x^2+1)$ 처럼 유리함수 부분이 $1/x$ 정도로만 줄어드는 적분은 단순한 상한으로 반원 위 적분을 누를 수 없다. Jordan 보조정리에서 $g(z)=z/(z^2+1)$ 은 $M_R\le R/(R^2-1)\to 0$ 이므로 반원 위 적분이 $0$ 으로 간다. 상반평면의 극 $z=i$ 에서 유수를 계산하면 다음 값이 나온다.
 
 $$
 \int_{-\infty}^{\infty}\frac{x e^{ix}}{x^2+1}\thinspace dx=2\pi i\cdot\frac{ie^{-1}}{2i}=\frac{\pi i}{e}
@@ -86,7 +86,7 @@ $$
 
 ## Laplace 역변환
 
-[Laplace 변환](laplace-transform.md)의 Bromwich 적분은 수직선 위의 적분이다. $t\gt 0$ 에서 $e^{st}$ 는 왼쪽 반평면에서 작아지므로 왼쪽으로 큰 반원을 그려 닫고, 하반평면과 다른 방향 절의 변형으로 그 반원 위 적분을 $0$ 으로 보낸다. 그러면 역변환이 $F(s)e^{st}$ 의 극에서의 유수의 합이 된다.
+[Laplace 변환](laplace-transform.md)의 Bromwich 적분은 수직선 위의 적분이다. $t\gt 0$ 에서 $e^{st}$ 는 왼쪽 반평면에서 작아지므로 왼쪽으로 큰 반원을 그려 닫고, 하반평면과 다른 방향 절의 변형으로 그 반원 위 적분을 $0$ 으로 보낸다. 그러면 역변환이 $F(s)e^{st}$ 의 극들의 유수를 모두 더한 값이 된다.
 
 [^1]: J. W. Brown, R. V. Churchill, Complex Variables and Applications, 8th ed., McGraw-Hill, 2009, 7장.
 

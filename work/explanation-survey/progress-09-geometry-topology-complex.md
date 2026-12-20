@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 151 / 347. 다음 문서는 152번 symmetric-spaces.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 161 / 347. 다음 문서는 162번 denjoy-wolff-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -159,6 +159,16 @@
 | surgery-theory | 표시식 뒤 문장과 아래첨자 붙은 합집합, 관다발을 관 근방으로, 다음이, 다음과 같다, 장애 정리 문장 정리 |
 | exotic-spheres | 표시식 뒤 문장, 한 줄 표시식, 다음을, 다음이, 각주 위치 넷, 되었다 둘, 에서의 |
 | nehari-theorem | 첨자 표기, 첨자 붙은 합 넷과 inf 둘, 표시식 뒤 문장, 다음이 둘, 다음과 같다, 증명의 요지 둘, 동치 셋, 인라인 frac 과 합, 로서의, 각주 빈 줄 |
+| symmetric-spaces | 군 첨자 표기, 미분 첨자, 에서의 셋, qquad 와 quad 표시식 gathered, 동치 하나, 다음과 같다, 증명의 요지 다섯, 각주 위치 둘 |
+| analytic-continuation | 한 줄 표시식 셋, 첨자 붙은 합 둘, cases, 표시식 뒤 문장 셋, 대괄호, 로의 셋, 에서의 둘, 증명의 요지, 인라인 합 둘 |
+| hartogs-extension-theorem | 표시식 앞 도입, 다음과 같다 |
+| residue-theorem | 인라인 frac 다섯, cases 표시식을 문장으로, 첨자 붙은 합 셋과 lim 둘, qquad, text 셋, Res 첨자를 Res(f,c) 로, 다음이 넷, 다음과 같이, 에서의 넷, 인라인 합 셋 |
+| elliptic-functions | 한 줄 표시식 여섯, 첨자 붙은 합 둘, qquad, 표시식 뒤 문장 넷, 인라인 합, sin 이 타원함수가 아닌 이유 바로잡음, Liouville 정리가 넷인데 셋이라 한 문장 바로잡음 |
+| jordan-lemma | 다음이 넷, 증명의 요지 제목, 첨자 붙은 lim 과 Res, 에서의 |
+| lemniscatic-sine | 한 줄 표시식 다섯, qquad 둘, 표시식 뒤 문장, 다음이, 다음과 같이, 닿, 증명의 요지, 동치, 첨자 표기, 인라인 합, 각주 빈 줄 |
+| rouche-theorem | 첨자 표기, 정리 꼬리표 둘, 증명의 요지 둘과 ∎, 다음이 여섯, 첨자 붙은 합과 min, 인라인 합, 각주 대시와 빈 줄 |
+| hurwitz-theorem | 첨자 표기, 정리와 따름정리 꼬리표, 증명의 요지 둘과 ∎, 첨자 붙은 min, 자리 둘, 과의 제목, 경계 영점 반례가 결론을 깨지 않던 것을 z-1+1/n 으로 바로잡음 |
+| montel-theorem | 첨자 표기, 표시식 뒤 문장, 증명의 요지, 인라인 sup, 에서의, 자리 |
 
 ## 남긴 문제
 

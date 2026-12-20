@@ -32,7 +32,7 @@ $f$ 가 $a$ 에서 [정칙함수](holomorphic-functions.md)이고 $f(a)=0$ 일 �
 
 ## 편각 원리
 
-$D$ 가 원판이고 $f$ 가 $\overline D$ 를 포함하는 열린집합에서 정칙이며 경계 $\partial D$ 위에서 $f\neq 0$ 이면 다음이 성립한다.
+$D$ 가 원판이고 $f$ 가 $\overline D$ 를 포함하는 열린집합에서 정칙이며 경계 $\partial D$ 위에서 $f\neq 0$ 이면 다음 등식이 성립한다.
 
 $$
 N(f;D)=\frac{1}{2\pi i}\oint_{\partial D}\frac{f'(z)}{f(z)}\thinspace dz=n(f\circ\partial D,0)
@@ -42,29 +42,29 @@ $f'/f$ 는 중복도 $m$ 인 영점에서 유수 $m$ 을 가지므로 유수 정
 
 ## Rouché 정리
 
-*정리.* $f$, $g$ 가 $\overline D$ 를 포함하는 열린집합에서 정칙이고 $\partial D$ 위의 모든 점에서 $\vert g(z)\vert\lt\vert f(z)\vert$ 이면 $N(f+g;D)=N(f;D)$ 다[^1].
+$f$, $g$ 가 $\overline D$ 를 포함하는 열린집합에서 정칙이고 $\partial D$ 위의 모든 점에서 $\vert g(z)\vert\lt\vert f(z)\vert$ 이면 $N(f+g;D)=N(f;D)$ 다[^1].
 
-*증명의 요지.* $t\in\lbrack 0,1\rbrack$ 마다 $f\_t=f+tg$ 로 둔다. $\partial D$ 위에서 다음이 성립한다.
+증명은 $t\in\lbrack 0,1\rbrack$ 마다 $f_t=f+tg$ 로 두는 데서 시작한다. $\partial D$ 위에서 다음 부등식이 성립한다.
 
 $$
-\vert f\_t(z)\vert\ge\vert f(z)\vert-\vert g(z)\vert\gt 0
+\vert f_t(z)\vert\ge\vert f(z)\vert-\vert g(z)\vert\gt 0
 $$
 
-그러므로 $N(f\_t;D)$ 는 편각 원리의 적분으로 쓰인다. 피적분함수 $f\_t'/f\_t$ 는 $(z,t)$ 에 대해 연속이고 분모가 $0$ 에서 떨어져 있으므로 적분값은 $t$ 의 연속함수다. 정수값 연속함수는 $\lbrack 0,1\rbrack$ 에서 상수이므로 $N(f\_0;D)=N(f\_1;D)$ 다. ∎
+그러므로 $N(f_t;D)$ 는 편각 원리의 적분으로 쓰인다. 피적분함수 $f_t'/f_t$ 는 $(z,t)$ 에 대해 연속이고 분모가 $0$ 에서 떨어져 있으므로 적분값은 $t$ 의 연속함수다. 정수값 연속함수는 $\lbrack 0,1\rbrack$ 에서 상수이므로 $N(f_0;D)=N(f_1;D)$ 다.
 
 부등식이 경계의 한 점에서라도 등호가 되면 결론이 깨진다. 단위원판에서 $f(z)=1$, $g(z)=z$ 는 $z=1$ 에서 $\vert g\vert=\vert f\vert$ 이고, $f$ 는 영점이 없지만 $f+g=1+z$ 는 경계 위의 점 $-1$ 에 영점을 갖는다.
 
 ## 대칭형 Rouché 정리
 
-*정리.* $f$, $g$ 가 $\overline D$ 를 포함하는 열린집합에서 정칙이고 $\partial D$ 위에서 다음이 성립하면 $N(f;D)=N(g;D)$ 다[^2].
+$f$, $g$ 가 $\overline D$ 를 포함하는 열린집합에서 정칙이고 $\partial D$ 위에서 다음 부등식이 성립하면 $N(f;D)=N(g;D)$ 다[^2].
 
 $$
 \vert f(z)+g(z)\vert\lt\vert f(z)\vert+\vert g(z)\vert
 $$
 
-*증명의 요지.* 부등식은 $f(z)$, $g(z)$ 가 둘 다 $0$ 이 아니고 $f(z)/g(z)$ 가 양의 실수가 아님을 뜻한다. 그러므로 $\partial D$ 에서 $-f/g$ 는 반직선 $(-\infty,0\rbrack$ 을 피하고, $(-f/g)\circ\partial D$ 는 원점을 감지 않는다. 편각 원리를 $f$ 와 $g$ 에 따로 적용하면 감김수의 차가 $N(f;D)-N(g;D)$ 이므로 이 값은 $0$ 이다. ∎
+증명은 이 부등식이 $f(z)$, $g(z)$ 가 둘 다 $0$ 이 아니고 $f(z)/g(z)$ 가 양의 실수가 아님을 뜻한다는 데서 시작한다. 그러므로 $\partial D$ 에서 $-f/g$ 는 반직선 $(-\infty,0\rbrack$ 을 피하고, $(-f/g)\circ\partial D$ 는 원점을 감지 않는다. 편각 원리를 $f$ 와 $g$ 에 따로 적용하면 감김수의 차가 $N(f;D)-N(g;D)$ 이므로 이 값은 $0$ 이다.
 
-앞 절의 조건 $\vert g\vert\lt\vert f\vert$ 에서는 다음이 성립한다.
+앞 절의 조건 $\vert g\vert\lt\vert f\vert$ 에서는 다음 부등식이 성립한다.
 
 $$
 \vert(f+g)+(-f)\vert=\vert g\vert\lt\vert f\vert\le\vert f+g\vert+\vert f\vert
@@ -74,7 +74,7 @@ $$
 
 ## 초월방정식의 근
 
-$\lambda\gt 1$ 일 때 방정식 $ze^{\lambda-z}=1$ 은 단위원판 안에 근을 정확히 하나 갖는다. $\vert z\vert=1$ 에서 다음이 성립한다.
+$\lambda\gt 1$ 일 때 방정식 $ze^{\lambda-z}=1$ 은 단위원판 안에 근을 정확히 하나 갖는다. $\vert z\vert=1$ 에서 다음 부등식이 성립한다.
 
 $$
 \vert ze^{\lambda-z}\vert=e^{\lambda-\mathrm{Re}\thinspace z}\ge e^{\lambda-1}\gt 1
@@ -84,34 +84,35 @@ $f(z)=ze^{\lambda-z}$, $g(z)=-1$ 로 두면 정리의 조건이 맞고, $f$ 의 
 
 ## 열린 사상 성질
 
-상수가 아닌 정칙함수 $f$ 가 $f(a)=w\_0$ 을 만족하고 $f-w\_0$ 이 $a$ 에서 중복도 $m$ 의 영점을 가지면, $w\_0$ 에 충분히 가까운 $w$ 마다 방정식 $f(z)=w$ 는 $a$ 근처에 해를 중복도까지 세어 $m$ 개 갖는다.
+상수가 아닌 정칙함수 $f$ 가 $f(a)=w_0$ 을 만족하고 $f-w_0$ 이 $a$ 에서 중복도 $m$ 의 영점을 가지면, $w_0$ 에 충분히 가까운 $w$ 마다 방정식 $f(z)=w$ 는 $a$ 근처에 해를 중복도까지 세어 $m$ 개 갖는다.
 
-영점은 고립되어 있으므로 작은 원판 $D$ 를 잡으면 $\overline D$ 에서 $f-w\_0$ 의 영점은 $a$ 하나이고, $\delta=\min\_{\partial D}\vert f-w\_0\vert\gt 0$ 이다. $\vert w-w\_0\vert\lt\delta$ 이면 $f-w=(f-w\_0)+(w\_0-w)$ 에 정리를 적용해 $N(f-w;D)=m$ 을 얻는다. 그러므로 $f(D)$ 는 $w\_0$ 을 중심으로 하는 원판을 포함하고, 정칙함수는 열린집합을 열린집합으로 보낸다. $m=1$ 이면 $a$ 근처에서 $f$ 가 단사이므로 정칙인 역함수를 갖는다.
+영점은 고립되어 있으므로 작은 원판 $D$ 를 잡으면 $\overline D$ 에서 $f-w_0$ 의 영점은 $a$ 하나이고, $\partial D$ 위 $\vert f-w_0\vert$ 의 최솟값 $\delta$ 는 양수다. $\vert w-w_0\vert\lt\delta$ 이면 $f-w=(f-w_0)+(w_0-w)$ 에 정리를 적용해 $N(f-w;D)=m$ 을 얻는다. 그러므로 $f(D)$ 는 $w_0$ 을 중심으로 하는 원판을 포함하고, 정칙함수는 열린집합을 열린집합으로 보낸다. $m=1$ 이면 $a$ 근처에서 $f$ 가 단사이므로 정칙인 역함수를 갖는다.
 
 ## 다항식의 근
 
-차수 $n$ 인 다항식을 다음과 같이 쓴다.
+차수 $n$ 인 다항식을 다음 꼴로 쓴다.
 
 $$
-p(z)=z^n+a\_{n-1}z^{n-1}+\cdots+a\_1z+a\_0
+p(z)=z^n+a_{n-1}z^{n-1}+\cdots+a_1z+a_0
 $$
 
-$R\gt 1+\sum_k\vert a\_k\vert$ 이면 $\vert z\vert=R$ 에서 다음이 성립한다.
+$R$ 이 $1$ 에 $\vert a_0\vert,\dots,\vert a_{n-1}\vert$ 를 모두 더한 값보다 크면 $\vert z\vert=R$ 에서 다음 부등식이 성립한다. 합은 $k\lt n$ 에 걸친다.
 
 $$
-\vert p(z)-z^n\vert\le\sum_{k\lt n}\vert a\_k\vert R^k\le R^{n-1}\sum_{k\lt n}\vert a\_k\vert\lt R^n=\vert z^n\vert
+\vert p(z)-z^n\vert\le\sum\vert a_k\vert R^k\le R^{n-1}\sum\vert a_k\vert\lt R^n=\vert z^n\vert
 $$
 
 정리에서 $N(p;\lbrace\vert z\vert\lt R\rbrace)=N(z^n;\lbrace\vert z\vert\lt R\rbrace)=n$ 이다. $p$ 의 근은 모두 원판 $\vert z\vert\lt R$ 안에 있고 중복도까지 세어 $n$ 개다. 이것으로 [대수학의 기본정리](fundamental-theorem-of-algebra.md)가 증명된다.
 
 # 활용
 
-- [Hurwitz 정리](hurwitz-theorem.md)의 증명에 쓴다. 국소 균등수렴하는 $f\_n\to f$ 에서 큰 $n$ 의 $f\_n-f$ 가 경계 위에서 $\vert f\vert$ 보다 작아지므로 $f\_n$ 과 $f$ 의 영점 개수가 같다.
+- [Hurwitz 정리](hurwitz-theorem.md)의 증명에 쓴다. 국소 균등수렴하는 $f_n\to f$ 에서 큰 $n$ 의 $f_n-f$ 가 경계 위에서 $\vert f\vert$ 보다 작아지므로 $f_n$ 과 $f$ 의 영점 개수가 같다.
 - 다항식의 근이 계수에 연속적으로 의존한다는 것을 보인다. 근 $a$ 의 중복도가 $m$ 이면 $a$ 둘레의 작은 원 위에서 $\vert p\vert$ 의 최솟값보다 작게 계수를 바꾼 다항식은 그 원 안에 근 $m$ 개를 갖는다.
 - 수치해석에서 반복법을 시작하기 전에 원판이나 고리 안의 근 개수를 정한다. 직관 절의 $z^5+3z+1$ 처럼 경계 위에서 큰 항을 골라 비교한다.
 - 열린 사상 성질에서 정칙함수의 [최대 절댓값 원리](maximum-modulus-principle.md)가 나온다. $\vert f\vert$ 가 내부의 점 $a$ 에서 최대이면 $f(a)$ 둘레의 원판이 상에 들어가야 하므로 $f$ 는 상수다.
 
-[^1]: J. B. Conway, *Functions of One Complex Variable I*, 2nd ed., Springer, 1978, Chapter V §3 — 편각 원리와 Rouché 정리.
+[^1]: J. B. Conway, *Functions of One Complex Variable I*, 2nd ed., Springer, 1978, Chapter V §3. 편각 원리와 Rouché 정리.
+
 [^2]: I. Glicksberg, "A remark on Rouché's theorem", *Amer. Math. Monthly* 83 (1976), 186–187.
 
 # 연관 문서

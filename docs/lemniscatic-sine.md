@@ -8,9 +8,11 @@
 
 # 직관
 
-Bernoulli 렘니스케이트(lemniscate of Bernoulli)는 [극좌표](polar-coordinates.md)로 $r^2=\cos 2\theta$ 인 곡선이고, 원점에서 교차하는 두 고리로 되어 있다. 원점에서 출발해 원점과의 거리가 $r$ 인 점까지 곡선을 따라간 길이는 다음이다.
+Bernoulli 렘니스케이트(lemniscate of Bernoulli)는 [극좌표](polar-coordinates.md)로 $r^2=\cos 2\theta$ 인 곡선이고, 원점에서 교차하는 두 고리로 되어 있다. 원점에서 출발해 원점까지 거리가 $r$ 인 점까지 곡선을 따라간 길이는 다음 적분이다.
 
-$$s(r)=\int_0^r\frac{dt}{\sqrt{1-t^4}}$$
+$$
+s(r)=\int_0^r\frac{dt}{\sqrt{1-t^4}}
+$$
 
 원의 경우 같은 계산에서 $\int_0^x dt/\sqrt{1-t^2}=\arcsin x$ 가 나온다. 원의 호의 길이를 뒤집은 함수가 $\sin$ 이므로, 렘니스케이트에서는 $s(r)$ 을 뒤집은 함수 $r=\mathrm{sl}(s)$ 를 쓴다.
 
@@ -18,27 +20,35 @@ $$s(r)=\int_0^r\frac{dt}{\sqrt{1-t^4}}$$
 
 # 정의
 
-**렘니스케이트 사인** 은 $s(r)=\int_0^r dt/\sqrt{1-t^4}$ 의 역함수 $\mathrm{sl}$ 이다. $0\le s\le\varpi/2$ 에서 $\mathrm{sl}$ 은 $0$ 에서 $1$ 로 증가하고, 다음 미분방정식을 만족한다.
+**렘니스케이트 사인** 은 $s(r)=\int_0^r dt/\sqrt{1-t^4}$ 의 역함수 $\mathrm{sl}$ 이다. $0\le s\le\varpi/2$ 에서 $\mathrm{sl}$ 은 $0$ 에서 $1$ 로 증가하고, $\mathrm{sl}(0)=0$ 과 다음 미분방정식을 만족한다.
 
-$$\mathrm{sl}'(s)=\sqrt{1-\mathrm{sl}(s)^4},\qquad\mathrm{sl}(0)=0$$
+$$
+\mathrm{sl}'(s)=\sqrt{1-\mathrm{sl}(s)^4}
+$$
 
-렘니스케이트 코사인은 $\mathrm{cl}(s)=\mathrm{sl}(\varpi/2-s)$ 다. 직관 절의 곡선에서 원점부터 길이 $\varpi/2$ 를 가면 원점에서 가장 먼 점 $(1,0)$ 에 닿고 $\mathrm{sl}(\varpi/2)=1$ 이다. 길이 $\varpi$ 를 가면 원점으로 돌아와 $\mathrm{sl}(\varpi)=0$ 이다.
+렘니스케이트 코사인은 $\mathrm{cl}(s)=\mathrm{sl}(\varpi/2-s)$ 다. 직관 절의 곡선에서 원점부터 길이 $\varpi/2$ 를 가면 원점에서 가장 먼 점 $(1,0)$ 에 이르고 $\mathrm{sl}(\varpi/2)=1$ 이다. 길이 $\varpi$ 를 가면 원점으로 돌아와 $\mathrm{sl}(\varpi)=0$ 이다.
 
-렘니스케이트 상수는 [감마 함수](gamma-function.md)로 다음과 같이 적힌다[^1].
+렘니스케이트 상수는 [감마 함수](gamma-function.md)로 다음 식처럼 적힌다[^1].
 
-$$\varpi=2\int_0^1\frac{dt}{\sqrt{1-t^4}}=\frac{\Gamma(1/4)^2}{2\sqrt{2\pi}}$$
+$$
+\varpi=2\int_0^1\frac{dt}{\sqrt{1-t^4}}=\frac{\Gamma(1/4)^2}{2\sqrt{2\pi}}
+$$
 
 # 성질
 
 ## 덧셈 정리
 
-다음이 성립한다[^1].
+렘니스케이트 사인은 다음 덧셈 정리를 만족한다[^1].
 
-$$\mathrm{sl}(a+b)=\frac{\mathrm{sl}\thinspace a\thinspace\mathrm{sl}'b+\mathrm{sl}\thinspace b\thinspace\mathrm{sl}'a}{1+\mathrm{sl}^2a\thinspace\mathrm{sl}^2b}$$
+$$
+\mathrm{sl}(a+b)=\frac{\mathrm{sl}\thinspace a\thinspace\mathrm{sl}'b+\mathrm{sl}\thinspace b\thinspace\mathrm{sl}'a}{1+\mathrm{sl}^2a\thinspace\mathrm{sl}^2b}
+$$
 
-$a=b$ 로 두면 호의 길이를 두 배로 늘린 점의 거리가 원래 거리 $r$ 의 대수식으로 나온다. 이것이 Fagnano 의 배가 공식(Fagnano's doubling formula)이다.
+$a=b=s$ 로 두고 $r=\mathrm{sl}(s)$ 라 하면, 호의 길이를 두 배로 늘린 점의 거리가 원래 거리 $r$ 의 다음 대수식으로 나온다. 이것이 Fagnano 의 배가 공식(Fagnano's doubling formula)이다.
 
-$$\mathrm{sl}(2s)=\frac{2r\sqrt{1-r^4}}{1+r^4},\qquad r=\mathrm{sl}(s)$$
+$$
+\mathrm{sl}(2s)=\frac{2r\sqrt{1-r^4}}{1+r^4}
+$$
 
 ## 두 주기와 Gauss 정수
 
@@ -52,17 +62,18 @@ $i$ 배가 격자를 보존하므로, [Gauss 정수](gaussian-integers.md) $\alp
 
 ## Abel 의 등분 정리
 
-렘니스케이트를 길이가 같은 $n$ 개의 호로 나누는 점을 자와 컴퍼스로 작도할 수 있는 필요충분조건은 $n$ 이 $2$ 의 거듭제곱과 서로 다른 Fermat 소수(Fermat prime)들의 곱인 것이다. 이것을 Abel 정리(Abel's theorem on the lemniscate)라 하고, 정 $n$ 각형의 작도 조건과 같은 꼴이다[^2].
+렘니스케이트를 길이가 같은 $n$ 개의 호로 나누는 점을 자와 컴퍼스로 작도할 수 있는 필요충분조건은 $n$ 이 $2$ 의 거듭제곱과 서로 다른 Fermat 소수(Fermat prime)들의 곱이라는 것이다. 이것을 Abel 정리(Abel's theorem on the lemniscate)라 하고, 정 $n$ 각형의 작도 조건과 같은 꼴이다[^2].
 
-증명의 요지. 등분점은 $\mathrm{sl}(2\varpi k/n)$ 이고, 이 값들은 $\mathbb Q(i)$ 위에서 $\mathrm{sl}(ns)$ 를 $\mathrm{sl}(s)$ 로 쓴 식의 근이다. 이 근들을 $\mathbb Q(i)$ 에 더한 체의 Galois 군이 가환이고, 그 차수가 $2$ 의 거듭제곱인 것과 $n$ 의 조건이 동치다. 차수가 $2$ 의 거듭제곱이면 [작도 가능한 수](constructible-numbers.md)다.
+증명은 등분점의 값 $\mathrm{sl}(2\varpi k/n)$ 에서 시작한다. 이 값들은 $\mathbb Q(i)$ 위에서 $\mathrm{sl}(ns)$ 를 $\mathrm{sl}(s)$ 로 쓴 식의 근이다. 이 근들을 $\mathbb Q(i)$ 에 더한 체의 Galois 군은 가환이고, 그 차수가 $2$ 의 거듭제곱일 필요충분조건이 $n$ 에 대한 위 조건이다. 차수가 $2$ 의 거듭제곱이면 [작도 가능한 수](constructible-numbers.md)다.
 
 # 활용
 
-- [Eisenstein 급수](eisenstein-series.md)의 값. 격자 $\mathbb Z+\mathbb Zi$ 의 Eisenstein 급수 $G\_4$ 는 $\varpi^4/15$ 다. Hurwitz 는 $\sum'(m+ni)^{-4k}$ 를 $\varpi^{4k}$ 의 유리수배로 쓰고, 그 유리수를 Hurwitz 수(Hurwitz numbers)라 했다.
+- [Eisenstein 급수](eisenstein-series.md)의 값. 격자 $\mathbb Z+\mathbb Zi$ 의 Eisenstein 급수 $G_4$ 는 $\varpi^4/15$ 다. Hurwitz 는 $0$ 이 아닌 Gauss 정수 $m+ni$ 에 걸친 $(m+ni)^{-4k}$ 의 합을 $\varpi^{4k}$ 의 유리수배로 쓰고, 그 유리수를 Hurwitz 수(Hurwitz numbers)라 했다.
 - 류체론의 예. Gauss 정수 환 위에서 $\mathrm{sl}$ 의 등분값을 $\mathbb Q(i)$ 에 더한 체는 $\mathbb Q(i)$ 의 가환 확대를 이루고, 원분체가 $\mathbb Q$ 의 가환 확대를 주는 것과 같은 꼴이다. 허수 이차체 위에서 이 꼴을 일반화한 것이 Kronecker 의 청춘의 꿈(Kronecker's Jugendtraum)이다.
 - 원주율과 산술기하 평균. $\varpi$ 와 $\pi$ 의 비가 Gauss 상수이므로 $\varpi$ 는 산술기하 평균으로 빠르게 계산된다.
 
 [^1]: C. L. Siegel, *Topics in Complex Function Theory*, Vol. I, Wiley, 1969, 1장.
+
 [^2]: M. Rosen, "Abel's theorem on the lemniscate", *American Mathematical Monthly* **88** (1981), 387–395.
 
 # 연관 문서

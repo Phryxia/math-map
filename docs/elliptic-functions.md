@@ -14,31 +14,37 @@ $\sin z$ 는 주기 $2\pi$ 하나를 가지므로 폭 $2\pi$ 인 띠 위의 값�
 
 ## 주기 격자와 타원함수
 
-$\omega_1,\omega_2\in\mathbb C$ 가 $\mathbb R$ 위에서 독립일 때
+$\omega_1,\omega_2\in\mathbb C$ 가 $\mathbb R$ 위에서 독립일 때 다음 집합을 **격자(lattice)** 라 한다.
 
-$$\Lambda=\mathbb Z\omega_1+\mathbb Z\omega_2$$
+$$
+\Lambda=\mathbb Z\omega_1+\mathbb Z\omega_2
+$$
 
-를 **격자(lattice)** 라 한다. 유리형함수 $f$ 가 모든 $\omega\in\Lambda$ 에 대해 $f(z+\omega)=f(z)$ 를 만족하면 $f$ 를 격자 $\Lambda$ 에 대한 **타원함수** 라 한다. 격자 $\Lambda$ 에 대한 타원함수 전체는 체를 이룬다. 직관 절의 격자는 $\Lambda=\mathbb Z+\mathbb Zi$ 다. $\sin z$ 는 $\sin(z+2\pi i)\ne\sin z$ 이므로 어떤 격자에 대해서도 타원함수가 아니다.
+유리형함수 $f$ 가 모든 $\omega\in\Lambda$ 에 대해 $f(z+\omega)=f(z)$ 를 만족하면 $f$ 를 격자 $\Lambda$ 에 대한 **타원함수** 라 한다. 격자 $\Lambda$ 에 대한 타원함수 전체는 체를 이룬다. 직관 절의 격자는 $\Lambda=\mathbb Z+\mathbb Zi$ 다. $\sin z$ 의 주기는 $2\pi$ 의 정수배뿐이어서 서로 독립인 두 주기가 없으므로, 어떤 격자에 대해서도 타원함수가 아니다.
 
 **기본 평행사변형(fundamental parallelogram)** 은 $\lbrace a+s\omega_1+t\omega_2:0\le s,t\lt 1\rbrace$ 이고, 타원함수의 값은 이 영역에서 전부 결정된다. $\Lambda=\mathbb Z+\mathbb Zi$, $a=0$ 이면 직관 절의 정사각형이다.
 
 ## Weierstrass 페 함수
 
-$$\wp(z)=\frac1{z^2}+\sum_{\omega\in\Lambda\setminus\lbrace 0\rbrace}\left(\frac1{(z-\omega)^2}-\frac1{\omega^2}\right)$$
+다음 함수 $\wp$ 는 격자점마다 위수 $2$ 의 극을 갖는 짝 타원함수다. 합은 $0$ 이 아닌 격자점 $\omega$ 전체에 걸친다.
 
-는 격자점마다 위수 $2$ 의 극을 갖는 짝 타원함수다. 뺄셈항 $1/\omega^2$ 이 급수를 절대수렴하게 한다. 도함수
+$$
+\wp(z)=\frac1{z^2}+\sum\left(\frac1{(z-\omega)^2}-\frac1{\omega^2}\right)
+$$
 
-$$\wp'(z)=-2\sum_{\omega\in\Lambda}\frac1{(z-\omega)^3}$$
+뺄셈항 $1/\omega^2$ 이 급수를 절대수렴하게 한다. 도함수는 다음 홀 타원함수다. 합은 모든 격자점 $\omega$ 에 걸친다.
 
-은 홀 타원함수다.
+$$
+\wp'(z)=-2\sum\frac1{(z-\omega)^3}
+$$
 
-격자의 [Eisenstein 급수](eisenstein-series.md)는 $k\ge3$ 에서 $G_k(\Lambda)=\sum_{\omega\in\Lambda\setminus\lbrace 0\rbrace}\omega^{-k}$ 다. 홀수 $k$ 에서는 $\omega$ 와 $-\omega$ 가 상쇄되어 $0$ 이다. $\Lambda=\mathbb Z+\mathbb Zi$ 이면 $i\Lambda=\Lambda$ 이므로 $G_6(\Lambda)=G_6(i\Lambda)=i^{-6}G_6(\Lambda)=-G_6(\Lambda)$ 이고, $G_6(\Lambda)=0$ 이다.
+격자의 [Eisenstein 급수](eisenstein-series.md) $G_k(\Lambda)$ 는 $k\ge3$ 에서 $\omega^{-k}$ 를 $0$ 이 아닌 격자점 전체에 걸쳐 더한 합이다. 홀수 $k$ 에서는 $\omega$ 와 $-\omega$ 가 상쇄되어 $0$ 이다. $\Lambda=\mathbb Z+\mathbb Zi$ 이면 $i\Lambda=\Lambda$ 이므로 $G_6(\Lambda)=G_6(i\Lambda)=i^{-6}G_6(\Lambda)=-G_6(\Lambda)$ 이고, $G_6(\Lambda)=0$ 이다.
 
 # 성질
 
 ## Liouville 정리
 
-타원함수에 대해 다음 Liouville 정리(Liouville's theorems)가 성립한다. 기본 평행사변형의 경계에서 [유수 정리](residue-theorem.md)로 적분하면 마주 보는 변의 기여가 주기성으로 상쇄되고, 그 값이 $0$ 이라는 데서 셋이 모두 나온다.
+타원함수에 대해 다음 Liouville 정리(Liouville's theorems)가 성립한다. 첫째는 직관 절의 논증이다. 나머지 셋은 기본 평행사변형의 경계에서 $f$, $f'/f$, $zf'/f$ 를 [유수 정리](residue-theorem.md)로 적분하면 마주 보는 변의 기여가 주기성으로 상쇄된다는 데서 나온다.
 
 - 극이 없는 타원함수는 상수다.
 - 기본 평행사변형 안 극의 유수 합은 $0$ 이다. 따라서 위수 $1$ 의 극 하나만 갖는 타원함수는 없다.
@@ -49,23 +55,27 @@ $\wp$ 는 위수 $2$ 이므로 가장 간단한 비상수 타원함수다.
 
 ## 미분방정식
 
-$\wp$ 의 Laurent 전개를 $0$ 근방에서 계산해 $\wp'^2-4\wp^3+g_2\wp+g_3$ 이 극이 없고 $0$ 에서 값이 $0$ 임을 보이면, 첫 Liouville 정리로 이 함수가 항등적으로 $0$ 이다.
+$\wp$ 의 Laurent 전개를 $0$ 근방에서 계산해 $\wp'^2-4\wp^3+g_2\wp+g_3$ 이 극이 없고 $0$ 에서 값이 $0$ 임을 보이면, 첫 Liouville 정리로 이 함수가 항등적으로 $0$ 이다. 여기서 $g_2=60G_4$, $g_3=140G_6$ 이고, 결과는 다음 미분방정식이다.
 
-$$\wp'^2=4\wp^3-g_2\wp-g_3,\qquad g_2=60G_4,\quad g_3=140G_6$$
+$$
+\wp'^2=4\wp^3-g_2\wp-g_3
+$$
 
 [판별식](discriminant.md) $\Delta=g_2^3-27g_3^2$ 은 격자마다 $0$ 이 아니므로 우변의 삼차식은 중근을 갖지 않는다. $\Lambda=\mathbb Z+\mathbb Zi$ 이면 $g_3=140G_6=0$ 이므로 관계식은 $\wp'^2=4\wp^3-g_2\wp$ 다.
 
 ## 원환면과 타원곡선
 
-사상 $z\mapsto(\wp(z),\wp'(z))$ 는 $\mathbb C/\Lambda$ 에서 사영평면의 곡선
+사상 $z\mapsto(\wp(z),\wp'(z))$ 는 $\mathbb C/\Lambda$ 에서 다음 사영평면 곡선으로 가는 쌍정칙 동형(biholomorphism)이고, 격자점은 무한원점으로 간다.
 
-$$y^2=4x^3-g_2x-g_3$$
+$$
+y^2=4x^3-g_2x-g_3
+$$
 
-으로 가는 쌍정칙 동형(biholomorphism)이고, 격자점은 무한원점으로 간다. 덧셈군 $\mathbb C/\Lambda$ 의 구조가 곡선 위의 현과 접선으로 정의되는 군 구조와 일치한다. 그 대응이 $\wp$ 의 덧셈정리
+덧셈군 $\mathbb C/\Lambda$ 의 구조가 곡선 위의 현과 접선으로 정의되는 군 구조와 일치한다. 그 대응은 $\wp$ 의 다음 덧셈정리로 나타난다.
 
-$$\wp(z_1+z_2)=\frac14\left(\frac{\wp'(z_1)-\wp'(z_2)}{\wp(z_1)-\wp(z_2)}\right)^2-\wp(z_1)-\wp(z_2)$$
-
-로 나타난다.
+$$
+\wp(z_1+z_2)=\frac14\left(\frac{\wp'(z_1)-\wp'(z_2)}{\wp(z_1)-\wp(z_2)}\right)^2-\wp(z_1)-\wp(z_2)
+$$
 
 ## 타원함수체의 구조
 

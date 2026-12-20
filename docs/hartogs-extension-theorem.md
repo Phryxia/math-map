@@ -10,7 +10,7 @@
 
 ![가로축 |z|, 세로축 |w| 인 정사각형에서 왼쪽 띠와 위쪽 띠를 칠한 L 자 영역 H 와 칠하지 않은 영역 K, 위쪽 띠 안의 점선 |w| = r](figures/hartogs-extension-theorem-figure.svg)
 
-$f$ 가 $H$ 에서 정칙이라 하자. 그림의 점선처럼 $1-\varepsilon\lt r\lt 1$ 인 $r$ 을 고르면 원 $\lvert w\rvert=r$ 은 모든 $z$ 에 대해 $H$ 안에 있다. 그래서 $w$ 에 대한 Cauchy 적분을 모든 $\lvert z\rvert\lt 1$ 에서 쓸 수 있다.
+$f$ 가 $H$ 에서 정칙이라 하자. 그림의 점선처럼 $1-\varepsilon\lt r\lt 1$ 인 $r$ 을 고르면 원 $\lvert w\rvert=r$ 은 모든 $z$ 에 대해 $H$ 안에 있다. 그래서 $w$ 에 대한 다음 Cauchy 적분을 모든 $\lvert z\rvert\lt 1$ 에서 쓸 수 있다.
 
 $$
 F(z,w)=\frac{1}{2\pi i}\oint_{\lvert\eta\rvert=r}\frac{f(z,\eta)}{\eta-w}\thinspace d\eta
@@ -34,7 +34,7 @@ $0\lt\varepsilon\lt 1$ 에 대해, $\Delta^2$ 의 점 가운데 $\lvert z\rvert\
 
 ## Hartogs 확장 정리
 
-Hartogs 도형에서 정칙인 함수는 $\Delta^2$ 에서 정칙인 함수로 하나뿐인 방법으로 연장된다. 일반 꼴은 다음과 같다[^1].
+Hartogs 도형에서 정칙인 함수는 $\Delta^2$ 에서 정칙인 함수로 하나뿐인 방법으로 연장된다. 일반 꼴은 아래 문단의 진술이다[^1].
 
 $n\ge 2$ 이고 $U\subseteq\mathbb C^n$ 이 열린집합, $K\subset U$ 가 [콤팩트](compactness.md) 집합이며 $U\setminus K$ 가 연결이라 하자. $U\setminus K$ 에서 정칙인 함수는 $U$ 에서 정칙인 함수로 하나뿐인 방법으로 연장된다.
 
