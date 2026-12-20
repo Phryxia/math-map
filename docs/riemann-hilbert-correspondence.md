@@ -4,7 +4,7 @@
 
 **Riemann–Hilbert 대응(Riemann–Hilbert correspondence)** 은 특이점 몇 개를 뺀 복소평면 위의 선형 미분방정식과, 그 해를 특이점 둘레로 한 바퀴 돌렸을 때 해가 바뀌는 방식을 서로 맞바꾸는 대응이다. 방정식 $xy'=\tfrac12 y$ 의 해 $\sqrt x$ 는 원점 둘레를 한 바퀴 돌고 나면 $-\sqrt x$ 가 된다. 해를 식으로 쓸 수 없는 방정식에서도 이 부호 같은 정보는 남는다.
 
-이 대응은 방정식을 해가 바뀌는 방식을 적은 행렬 몇 개로 바꾸고, 거꾸로 행렬 몇 개를 주면 그것을 해의 바뀜으로 갖는 방정식이 하나로 정해진다는 것을 보인다. 그래서 방정식에 관한 물음이 행렬에 관한 물음으로 풀린다.
+이 대응은 방정식을 해가 바뀌는 방식을 적은 행렬 몇 개로 바꾼다. 거꾸로 행렬 몇 개를 주면, 특이점 근처에서 해가 거듭제곱만큼만 커지는 방정식 가운데 그것을 해의 바뀜으로 갖는 것이 미지함수를 바꾸는 차이를 빼고 하나로 정해진다. 그래서 방정식에 관한 물음이 행렬에 관한 물음으로 풀린다.
 
 # 직관
 
@@ -64,7 +64,7 @@ $$
 
 ## Riemann–Hilbert 대응
 
-$\mathbb P^1$ 에서 $S$ 를 뺀 곳 위의 계 가운데 계수가 유리함수이고 $S$ 의 모든 점이 정칙 특이점인 것을 유리 게이지 동치로 모은 류와, $\pi_1(\mathbb P^1\setminus S)$ 의 $n$ 차원 표현의 [켤레류](conjugacy-classes.md) 사이에 일대일 대응이 있다[^1]. 계는 모노드로미 표현으로 보낸다.
+복소평면에 무한원점을 더한 복소 사영직선을 $\mathbb P^1=\mathbb C\cup\lbrace\infty\rbrace$ 로 쓰고, 여기서는 $S$ 를 $\mathbb P^1$ 의 유한집합으로 보아 무한원점도 넣을 수 있게 한다. $\mathbb P^1$ 에서 $S$ 를 뺀 곳 위의 계 가운데 계수가 유리함수이고 $S$ 의 모든 점이 정칙 특이점인 것을 유리 게이지 동치로 모은 류와, $\pi_1(\mathbb P^1\setminus S)$ 의 $n$ 차원 표현의 [켤레류](conjugacy-classes.md) 사이에 일대일 대응이 있다[^1]. 계는 모노드로미 표현으로 보낸다.
 
 증명의 요지. 단사성은 모노드로미가 같은 두 계의 기본해 행렬 $\Phi_1,\Phi_2$ 에서 나온다. $\Phi_1\Phi_2^{-1}$ 은 고리를 돌아도 바뀌지 않아 $\mathbb P^1\setminus S$ 에서 정칙이고, 정칙 특이 조건 때문에 각 특이점에서 거듭제곱만큼만 커지므로 극으로 끝나는 유리함수 행렬이다. 전사성은 국소에서 $x^{B}=\exp(B\log x)$ 꼴의 해를 갖는 계를 만들어 붙이는 것이다. 이렇게 얻은 해석적 벡터다발이 $\mathbb P^1$ 위에서 대수적이라는 데 GAGA 원리(géométrie algébrique et géométrie analytique)를 쓴다.
 
@@ -96,7 +96,7 @@ Gauss 초기하 방정식(hypergeometric equation)은 $0,1,\infty$ 에만 정칙
 
 ## D 가군의 Riemann–Hilbert 대응
 
-Kashiwara 와 Mebkhout 은 대응을 편미분방정식계로 넓혔다. 매끄러운 복소 대수다양체 $X$ 위에서 정칙 홀로노믹 $\mathcal D$ 가군(regular holonomic $\mathcal D$-module)의 유도범주는 구성가능층(constructible sheaf)의 유도범주와 동치이고, 이 동치는 해의 [층](sheaves.md)을 주는 de Rham [함자](functors.md)로 주어진다[^4]. 정칙 홀로노믹 가군 하나는 [편향층](perverse-sheaves.md)(perverse sheaf) 하나로 간다. 특이점이 점이 아니라 부분다양체이고, 해의 바뀜이 표현 대신 층으로 적힌다.
+Kashiwara 와 Mebkhout 은 대응을 편미분방정식계로 넓혔다. 매끄러운 복소 대수다양체 $X$ 위에서 정칙 홀로노믹 $\mathcal D$ 가군(regular holonomic $\mathcal D$-module)의 유도범주는 구성가능층(constructible sheaf)의 유도범주와 동치이고, 이 동치는 de Rham [함자](functors.md)로 주어지고, 해의 [층](sheaves.md)을 주는 해 함자로도 주어진다[^4]. 정칙 홀로노믹 가군 하나는 [편향층](perverse-sheaves.md)(perverse sheaf) 하나로 간다. 특이점이 점이 아니라 부분다양체이고, 해의 바뀜이 표현 대신 층으로 적힌다.
 
 # 활용
 

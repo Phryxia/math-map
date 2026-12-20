@@ -6,7 +6,7 @@
 
 # 직관
 
-방향 지어지고 [Riemann 계량](riemannian-metrics.md)을 가진 다양체의 정규직교 틀다발은 전이함수 $g_{\alpha\beta}\colon U_\alpha\cap U_\beta\to\mathrm{SO}(n)$ 로 결정된다. $\mathrm{Spin}(n)\to\mathrm{SO}(n)$ 이 이중덮개이므로 각 $g_{\alpha\beta}$ 를 $\tilde g_{\alpha\beta}$ 로 들어 올릴 수 있고, 들어 올림은 겹침마다 부호 두 가지다. 올린 것들이 다시 다발의 전이함수가 되려면 삼중 겹침에서 $\tilde g_{\alpha\beta}\tilde g_{\beta\gamma}\tilde g_{\gamma\alpha}=1$ 이어야 한다.
+방향 지어지고 [Riemann 계량](riemannian-metrics.md)을 가진 다양체의 정규직교 틀다발은 전이함수 $g_{\alpha\beta}\colon U_\alpha\cap U_\beta\to\mathrm{SO}(n)$ 로 결정된다. 겹침 $U_\alpha\cap U_\beta$ 가 모두 축약 가능하도록 덮개를 고르면, $\mathrm{Spin}(n)\to\mathrm{SO}(n)$ 이 이중덮개이므로 각 $g_{\alpha\beta}$ 를 $\tilde g_{\alpha\beta}$ 로 들어 올릴 수 있고, 들어 올림은 겹침마다 부호 두 가지다. 올린 것들이 다시 다발의 전이함수가 되려면 삼중 겹침에서 $\tilde g_{\alpha\beta}\tilde g_{\beta\gamma}\tilde g_{\gamma\alpha}=1$ 이어야 한다.
 
 이 곱은 원래 전이함수의 조건에서 $\mathrm{SO}(n)$ 의 항등으로 내려가므로 $\pm 1$ 뿐이다. 겹침마다 부호를 바꿔 모든 삼중 겹침에서 $+1$ 로 맞출 수 있는지가 문제이고, 맞출 수 없는 장애가 $\mathbb Z/2$ 계수 코호몰로지의 한 류로 남는다. 그 류가 둘째 Stiefel–Whitney 류다.
 
@@ -55,7 +55,7 @@ $E$ 가 스핀 구조를 갖는 것은 $w_1(E)=0$ 이고 $w_2(E)=0$ 인 것과 �
 
 $w_1(E)=w_2(E)=0$ 이면 스핀 구조의 동형류 전체에 $H^1(M;\mathbb Z/2)$ 가 자유롭고 추이적으로 작용한다.
 
-증명의 요지. 스핀 구조 둘의 들어 올림을 비교하면 겹침마다 부호 $\eta_{\alpha\beta}$ 가 나오고, 두 쪽 모두 코사이클 조건을 만족하므로 $\eta$ 는 Čech 1 코사이클이다. 경계만큼 다른 두 코사이클이 동형인 구조를 주므로 작용이 자유롭고, 임의의 1 코사이클을 한 구조의 들어 올림에 곱하면 다른 구조가 나오므로 추이적이다.
+증명의 요지. 스핀 구조 둘의 들어 올림을 비교하면 겹침마다 부호 $\eta_{\alpha\beta}$ 가 나오고, 두 쪽 모두 코사이클 조건을 만족하므로 $\eta$ 는 Čech 1 코사이클이다. 두 구조가 동형인 것은 비교한 $\eta$ 가 경계인 것과 같으므로, 작용이 코호몰로지류에서 잘 정의되고 자유롭다. 임의의 1 코사이클을 한 구조의 들어 올림에 곱하면 다른 구조가 나오므로 추이적이다.
 
 따라서 $H^1(M;\mathbb Z/2)=0$ 인 다양체의 스핀 구조는 있으면 하나다. 원 $S^1$ 은 $H^1(S^1;\mathbb Z/2)=\mathbb Z/2$ 이므로 스핀 구조가 둘이고, 정의 절의 두 이중덮개가 그 둘이다.
 
@@ -69,7 +69,7 @@ $w_1(E)=w_2(E)=0$ 이면 스핀 구조의 동형류 전체에 $H^1(M;\mathbb Z/2
 
 Levi-Civita [접속](connection.md)은 덮개를 통해 $P\_{\mathrm{Spin}}$ 으로 올라가고 스피너 다발 $S$ 위의 접속을 준다. 이 공변미분에 [Clifford 대수](clifford-algebras.md)의 곱을 합성한 1 계 작용소가 Dirac 작용소이고, 그 제곱이 접속 Laplace 작용소(connection Laplacian)에 스칼라 곡률의 $1/4$ 을 더한 것이다.
 
-스칼라 곡률이 양이면 이 등식의 우변이 양의 정부호이므로 Dirac 작용소의 핵이 $0$ 이다.
+콤팩트 스핀 다양체에서 스칼라 곡률이 양이면 이 등식의 우변이 양의 정부호이므로 Dirac 작용소의 핵이 $0$ 이다.
 
 # 활용
 

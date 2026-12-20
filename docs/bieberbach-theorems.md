@@ -34,7 +34,7 @@ $\mathrm{Isom}(\mathbb R^n)$ 의 이산 부분군 $\Gamma$ 의 몫 $\mathbb R^n/
 
 비틀림 원소(torsion element), 곧 위수가 유한한 항등원 아닌 원소가 없는 결정군을 **Bieberbach 군(Bieberbach group)** 이라 한다.
 
-위 정사각형 무늬의 군은 $(R,0)^4=(I,0)$ 이므로 Bieberbach 군이 아니다. $A=\mathrm{diag}(1,-1)$ 로 두고 $(I,(0,1))$ 과 미끄럼 반사 $g=(A,(1/2,0))$ 이 생성하는 군을 보면 $g^2=(I,(1,0))$ 이고, 고정점이 있는 원소가 없어 Bieberbach 군이다. 평행이동 부분군은 $\mathbb Z^2$ 이고 점군은 $\lbrace I,A\rbrace\cong\mathbb Z/2$ 다.
+위 정사각형 무늬의 군은 $(R,0)^4=(I,0)$ 이므로 Bieberbach 군이 아니다. $A=\mathrm{diag}(1,-1)$ 로 두고 $(I,(0,1))$ 과 미끄럼 반사 $g=(A,(1/2,0))$ 이 생성하는 군을 보면 $g^2=(I,(1,0))$ 이다. 이 군의 원소는 $(I,(k,m))$ 이나 $(A,(k+\tfrac12,m))$ 꼴이고, 뒤쪽은 첫 좌표를 $k+\tfrac12$ 만큼 옮기므로 고정점이 없다. 위수가 유한한 등거리변환은 고정점을 가지므로 이 군에는 비틀림 원소가 없고, Bieberbach 군이다. 평행이동 부분군은 $\mathbb Z^2$ 이고 점군은 $\lbrace I,A\rbrace\cong\mathbb Z/2$ 다.
 
 # 성질
 

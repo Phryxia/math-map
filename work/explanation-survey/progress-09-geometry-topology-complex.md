@@ -259,6 +259,16 @@
 | eilenberg-maclane-spaces | 표현 정리 문장과 qquad, 각주 위치 둘, 도입 없는 표시식, 각주 사이 빈 줄 |
 | j-homomorphism | 전면 재작성: 첨자 표기, 표시식 뒤 문장 이어짐, 다음과 같다, 각주 사이 빈 줄. Bernoulli 분모와 낮은 차수 표를 확인 |
 | obstruction-theory | 장애 코사슬 qquad 를 gathered 로, 표시식 도입, 동치 셋, 증명의 요지, 다음에, 와의. D² 예의 끝 문장을 1 세포 위 f 를 바꾸는 경우와 그대로 두는 경우로 바로잡음 |
+| postnikov-tower | 세포를 붙여도 바뀌지 않는 호모토피군의 차수를 바로잡음, 직관에 K(G,n) 과 ι 정의, 3 유형이 곱과 다른 근거(H⁴) 추가, 2 유형 분류를 k₂ 하나로 정해지는 것으로 다시 씀 |
+| riemann-hilbert-correspondence | 대응 정리의 S 를 P¹ 의 유한집합으로 맞추고 P¹ 정의, 개요에 정칙 특이 조건과 동치를 빼는 단서, de Rham 함자와 해 함자를 나눔 |
+| schlesinger-equations | ΣAᵢ=0 가정을 무한원점 유수 A∞ 로 바꿔 Painlevé VI 절과 맞춤, 역 정리를 비공명 조건으로 |
+| space-forms | Γ 가 유한인 이유를 모형 구면의 콤팩트성으로, 넓이 4π(g−1) 에 곡률 −1 조건 |
+| bieberbach-theorems | 미끄럼 반사 군의 원소 꼴과 비틀림이 없는 근거 추가 |
+| spin-structures | 들어 올림에 축약 가능한 겹침 조건, 개수 증명의 자유성 근거, 소멸에 콤팩트 조건 |
+| dirac-operator | 직관의 지표 논법을 자기수반인 D 대신 D⁺ 로 |
+| seiberg-witten-theory | 선험적 추정을 max(0, max(−κ)) 로 바로잡고 최대점 논법을 풀어 씀, Thom 추측을 CP² 로 좁힘 |
+| stiefel-whitney-classes | 고칠 것 없음 |
+| synge-theorem | 고칠 것 없음 |
 
 ## 남긴 문제
 

@@ -50,7 +50,7 @@ $$
 
 ## 구면형 공간형
 
-$\kappa\gt 0$ 이면 $M$ 은 콤팩트이므로 $\Gamma$ 는 유한군이다.
+$\kappa\gt 0$ 이면 모형 구면이 콤팩트이고 $\Gamma$ 가 진불연속으로 작용하므로 $\Gamma$ 는 유한군이고, $M$ 도 콤팩트다.
 
 - $n$ 이 짝수이면 $\Gamma$ 는 자명하거나 위수 $2$ 이고, $M$ 은 구면 $S^n$ 이나 [실사영공간](real-projective-space.md) $\mathbb{RP}^n$ 이다. $n+1$ 이 홀수이므로 [행렬식](determinants.md)이 $1$ 인 직교변환은 [고윳값](eigenvalues.md) $1$ 을 가져 구면 위에 고정점이 있다. 그래서 $\Gamma$ 의 항등원 아닌 원소는 행렬식이 $-1$ 이고, 그런 두 원소의 곱은 행렬식이 $1$ 이므로 항등원이다.
 - $n=3$ 이면 $\Gamma$ 는 $\mathrm{SO}(4)$ 의 유한 부분군 가운데 $S^3$ 에 고정점 없이 작용하는 것이다. 순환군이 주는 몫이 [렌즈 공간](lens-spaces.md)이고, 이진 정이십면체군이 주는 몫이 Poincaré 호몰로지 구면이다.
@@ -67,7 +67,7 @@ $$
 \kappa\cdot\mathrm{area}(\Sigma)=2\pi\chi(\Sigma)
 $$
 
-가 정한다. 구면과 사영평면만 $\kappa\gt 0$, 원환면과 Klein 병만 $\kappa=0$ 이고, $\chi(\Sigma)\lt 0$ 인 나머지 곡면은 모두 쌍곡 공간형이다. 종수 $g\ge 2$ 인 방향가능 곡면은 쌍곡평면을 $\mathrm{PSL}\_2(\mathbb R)$ 의 이산 부분군으로 나눈 몫이고, 넓이는 $4\pi(g-1)$ 이다.
+가 정한다. 구면과 사영평면만 $\kappa\gt 0$, 원환면과 Klein 병만 $\kappa=0$ 이고, $\chi(\Sigma)\lt 0$ 인 나머지 곡면은 모두 쌍곡 공간형이다. 종수 $g\ge 2$ 인 방향가능 곡면은 쌍곡평면을 $\mathrm{PSL}\_2(\mathbb R)$ 의 이산 부분군으로 나눈 몫이다. 곡률을 $-1$ 로 맞추면 $\chi=2-2g$ 이므로 넓이는 $4\pi(g-1)$ 이다.
 
 $n\ge 3$ 에서 닫힌 쌍곡 공간형은 기본군이 같으면 등거리다(Mostow 강성, Mostow rigidity)[^3]. [쌍곡 3 다양체](hyperbolic-3-manifolds.md)가 이 경우다.
 

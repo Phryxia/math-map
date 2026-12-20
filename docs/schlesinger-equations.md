@@ -22,7 +22,7 @@ $$
 \frac{\partial Y}{\partial x}=\sum_{i=1}^m\frac{A_i(a)}{x-a_i}Y
 $$
 
-$A_i(a)$ 는 $a$ 에 정칙으로 의존하는 $n\times n$ 행렬이고, 무한원점이 특이점이 아니도록 $\sum_i A_i=0$ 이라 한다. $a$ 를 움직일 때 기본해 행렬 $Y(x,a)$ 를 적당히 골라 모노드로미 행렬들이 $a$ 에 의존하지 않게 할 수 있으면, 이 족을 **등모노드로미 변형(isomonodromic deformation)** 이라 한다. 직관 절의 1차원 방정식은 $\alpha_1,\alpha_2$ 를 고정하면 등모노드로미 변형이다.
+$A_i(a)$ 는 $a$ 에 정칙으로 의존하는 $n\times n$ 행렬이다. 무한원점의 유수 행렬은 $A_\infty=-\sum_iA_i$ 이고, $A_\infty=0$ 이면 무한원점은 특이점이 아니며 $A_\infty\ne 0$ 이면 무한원점도 특이점이다. $a$ 를 움직일 때 기본해 행렬 $Y(x,a)$ 를 적당히 골라 모노드로미 행렬들이 $a$ 에 의존하지 않게 할 수 있으면, 이 족을 **등모노드로미 변형(isomonodromic deformation)** 이라 한다. 직관 절의 1차원 방정식은 $\alpha_1,\alpha_2$ 를 고정하면 등모노드로미 변형이다.
 
 ## Schlesinger 방정식
 
@@ -41,7 +41,7 @@ $\lbrack A_i,A_j\rbrack=A_iA_j-A_jA_i$ 는 교환자다. 1차원에서는 모든
 
 ## Schlesinger 정리
 
-$A_i(a)$ 가 Schlesinger 방정식을 만족하면 족은 등모노드로미 변형이다. 거꾸로 각 $A_i$ 의 두 [고윳값](eigenvalues.md)의 차가 정수가 아닌 등모노드로미 변형은 Schlesinger 방정식을 만족한다[^1].
+$A_i(a)$ 가 Schlesinger 방정식을 만족하면 족은 등모노드로미 변형이다. 거꾸로 각 $A_i$ 에서 어느 두 [고윳값](eigenvalues.md)의 차도 $0$ 이 아닌 정수가 아닌 등모노드로미 변형은 Schlesinger 방정식을 만족한다[^1].
 
 증명의 요지. 기본해 행렬이 $a_j$ 에 대해 다음을 만족한다고 놓는다.
 
@@ -61,7 +61,7 @@ $\lbrack A,B_j\rbrack$ 의 항 $1/((x-a_i)(x-a_j))$ 를 [부분분수 분해](pa
 
 Schlesinger 방정식에서 다음이 따라 나온다.
 
-- $\sum_iA_i$ 는 $a$ 에 의존하지 않는다. 각 $a_j$ 에 대한 미분을 $i$ 에 대해 더하면 교환자 항이 서로 지워진다.
+- $\sum_iA_i$, 곧 $-A_\infty$ 는 $a$ 에 의존하지 않는다. 각 $a_j$ 에 대한 미분을 $i$ 에 대해 더하면 교환자 항이 서로 지워진다.
 - 각 $A_i$ 의 고윳값은 $a$ 에 의존하지 않는다. $\partial A_i/\partial a_j$ 가 $\lbrack A_i,X\rbrack$ 꼴이므로 $\mathrm{tr}\thinspace A_i^k$ 의 미분이 $\mathrm{tr}\thinspace\lbrack A_i^k,X\rbrack=0$ 이다.
 
 ## Hamilton 구조와 tau 함수
