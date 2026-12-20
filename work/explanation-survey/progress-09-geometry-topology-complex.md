@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 91 / 347. 다음 문서는 92번 casey-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 101 / 347. 다음 문서는 102번 riemannian-metrics.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -99,6 +99,16 @@
 | alexander-duality | 증명의 요지 제목, qquad 표시식, 다음이, 표시식 소개 문장 |
 | lefschetz-hyperplane-theorem | 정리 이름표 둘, 증명의 요지, 다음이, 밑줄 이스케이프 |
 | ptolemy-inequality | qquad 표시식, 밑줄 이스케이프, 증명의 요지, 동치 셋, 다음이 둘, 다음을 |
+| casey-theorem | 밑줄 이스케이프 다수, 닿 셋, 증명의 요지, 첨자 붙은 곱, 다음이 둘, 역의 진술에 접선 선택과 부호 조건 보충 |
+| intersection-form | 연결합 첨자, 각주 위치, 동치 하나, 단모듈러의 기저 조건을 정수 기저로 고침 |
+| kirby-calculus | cases 표시식, 준위집합, 증명의 요지 둘, 동치 둘, 와의, 밑줄 이스케이프, E8 도형의 교차형식을 -E8 로 고침 |
+| he-schramm-theorem | 정리 이름표 셋, 증명의 요지, 첨자 붙은 상한과 합, 동치 셋, 닿 둘, 다음이 |
+| reidemeister-torsion | 첨자 붙은 곱, 표시식 뒤 이어지는 문장 둘, 증명의 요지, 와의 둘, 붙는, 각주 위치, GL 표기 |
+| riemann-hilbert-problem | qquad 표시식 셋, 밑줄 이스케이프, 에서의, 다음이, 각주 위치 셋, 끝점 증가 조건을 성분 지수 -1/2 로 고침 |
+| riemann-surfaces | text 표시식, 첨자 붙은 합, tfrac, 다음이, 표시식 뒤 이어지는 문장, PSL 표기, 대수곡선 실현 진술 보충 |
+| riemann-hurwitz-formula | 첨자 붙은 합 넷, 인라인 합 셋, qquad 표시식 둘, 표시식 뒤 이어지는 문장 셋, 증명의 요지, 로의 둘, 에서의, 각주 대시 |
+| hyperelliptic-curves | qquad 표시식, 표시식 뒤 이어지는 문장, 증명의 요지, 로의, 다음을, PGL 표기, 각주 대시 |
+| klein-quartic | qquad 표시식, 표시식 뒤 이어지는 문장 둘, 닿 넷, 로서의, 과의, 각주 위치 둘, PGL/PSL 표기, 다음과 같다 |
 
 ## 남긴 문제
 
