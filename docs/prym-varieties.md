@@ -4,7 +4,7 @@
 
 **Prym 다양체(Prym variety)** 는 곡면의 이중 덮개에서 아래 곡면에서 오지 않는 부분만 떼어 낸 아벨 다양체다. 구멍 셋을 한 줄로 늘어놓은 곡면을 가운데 구멍을 지나는 축으로 반 바퀴 돌리면 곡면이 자기 자신에 겹치고, 돌림으로 같아지는 점끼리 묶은 곡면은 구멍이 둘이다. 위 곡면의 [Jacobi 다양체](jacobian-variety.md)는 차원이 $3$ 이고 그 가운데 $2$ 차원은 아래 곡면의 것이므로, 돌림이 부호를 바꾸는 나머지 $1$ 차원이 남는다.
 
-Prym 다양체는 이 나머지를 모아, 곡선의 Jacobi 다양체만으로는 닿지 않는 주편극 [아벨 다양체](abelian-varieties.md)를 곡선의 자료로 다룬다.
+Prym 다양체는 이 나머지를 모아, 곡선의 Jacobi 다양체만으로는 얻지 못하는 주편극 [아벨 다양체](abelian-varieties.md)를 곡선의 자료로 다룬다.
 
 # 직관
 
@@ -20,7 +20,7 @@ Jacobi 다양체 $J(\tilde C)$ 도 같은 방식으로 나뉜다. $J(C)$ 를 끌
 
 $C$ 를 종수 $g\ge 2$ 의 곡선, $\pi:\tilde C\to C$ 를 분기하지 않는 연결 이중 덮개, $\sigma$ 를 그 덮개 변환이라 한다. [Riemann–Hurwitz 공식](riemann-hurwitz-formula.md)으로 $2g(\tilde C)-2=2(2g-2)$ 이므로 $\tilde C$ 의 종수는 $2g-1$ 이다. 이런 덮개는 $J(C)$ 의 $0$ 이 아닌 $2$ 등분점 $\eta$ 와 일대일로 대응한다.
 
-divisor 를 아래로 밀어 보내는 사상 $\sum n_iP_i\mapsto\sum n_i\pi(P_i)$ 이 군 준동형 $\mathrm{Nm}:J(\tilde C)\to J(C)$ 를 준다. 이것을 **노름 사상(norm map)** 이라 한다. 끌어올림 $\pi^\ast:J(C)\to J(\tilde C)$ 와는 $\mathrm{Nm}\circ\pi^\ast=2$, $\pi^\ast\circ\mathrm{Nm}=1+\sigma$ 의 관계가 있다.
+divisor 의 각 점을 $\pi$ 로 보내고 계수는 그대로 두는 사상이 군 준동형 $\mathrm{Nm}:J(\tilde C)\to J(C)$ 를 준다. 이것을 **노름 사상(norm map)** 이라 한다. 끌어올림 $\pi^\ast:J(C)\to J(\tilde C)$ 와는 $\mathrm{Nm}\circ\pi^\ast=2$, $\pi^\ast\circ\mathrm{Nm}=1+\sigma$ 의 관계가 있다.
 
 ## Prym 다양체
 
@@ -40,19 +40,19 @@ $0$ 이 아닌 $2$ 등분점 $\eta$ 를 갖춘 종수 $g$ 곡선의 쌍 $(C,\eta
 
 ## 주편극
 
-Mumford 정리(Mumford's theorem). $J(\tilde C)$ 의 theta divisor $\tilde\Theta$ 를 $P$ 에 제한하면 어떤 주편극 $\Xi$ 의 두 배와 대수적으로 동치다[^1].
+Mumford 정리(Mumford's theorem)에 따르면, $J(\tilde C)$ 의 theta divisor $\tilde\Theta$ 를 $P$ 에 제한한 divisor 는 어떤 주편극 $\Xi$ 의 두 배와 대수적으로 동치다[^1]. 제한한 divisor 를 $\tilde\Theta_P$ 라 쓰면 다음 동치가 성립한다.
 
 $$
-\tilde\Theta\vert\_P\equiv 2\thinspace\Xi
+\tilde\Theta_P\equiv 2\thinspace\Xi
 $$
 
-직관 절의 경우 $P$ 는 $3$ 차원 $J(\tilde C)$ 안의 타원곡선이고, $\tilde\Theta$ 와의 교차수가 $2$ 다. 타원곡선의 주편극은 점 하나이므로 제한된 편극은 그 두 배다.
+직관 절의 경우 $P$ 는 $3$ 차원 $J(\tilde C)$ 안의 타원곡선이고, $P$ 와 $\tilde\Theta$ 의 교차수가 $2$ 다. 타원곡선의 주편극은 점 하나이므로 제한된 편극은 그 두 배다.
 
 ## 차원 비교
 
-$\mathcal R_g$ 와 $\mathcal A_{g-1}$ 의 차원은 다음과 같다.
+아래 표는 $\mathcal R_g$ 와 $\mathcal A_{g-1}$ 의 차원을 종수별로 견준다.
 
-| 종수 | Prym 쌍의 수 | 아벨 다양체의 수 |
+| 종수 | $\mathcal R_g$ 의 차원 | $\mathcal A_{g-1}$ 의 차원 |
 | ---- | ------------ | ---------------- |
 | $4$  | $9$          | $6$              |
 | $5$  | $12$         | $10$             |

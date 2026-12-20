@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 201 / 347. 다음 문서는 202번 jacobian-variety.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 211 / 347. 다음 문서는 212번 hopf-surfaces.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -209,6 +209,16 @@
 | etale-cohomology | 전면 재작성: text, 표시식 첨자, 각주, 되었고, 인라인 수식 둘이 한 줄에서 렌더가 깨지던 것 고침 |
 | perverse-sheaves | 전면 재작성. 상수층 이동이 갈라진다는 서술을 조성 인자로 바로잡음 |
 | picard-group | 다음이, 각주 위치, 다음을, 동치를 필요충분조건으로 |
+| jacobian-variety | 전면 재작성: 첨자 표기, qquad, 표시식 합 첨자, 인라인 합 둘, 다음이, 자리, 와의, 정리 이름표 둘, ∎ 둘, 각주 위치. Jacobi 역 정리 증명에 일반 divisor 에서 미분이 가역이라는 근거를 넣음 |
+| intermediate-jacobian | 첨자 표기, 표시식 소개, 각주 사이 빈 줄 |
+| prym-varieties | 닿, 인라인 합, 정리 이름표, 첨자 표기, 와의, 다음과 같다, 표 머리를 개수에서 차원으로 바로잡음 |
+| riemann-singularity-theorem | qquad, 첨자 표기 둘, 정리 이름표 둘, 다음이 둘, 증명의 요지, cases 와 text 를 말로. 접원뿔이 정준곡선을 담는다는 말에 중복도 2 이상 조건을 넣음 |
+| brill-noether-theory | 전면 재작성: 다음이, 다음과 같다, 증명의 요지, 자리 둘, 표시식 곱 첨자 둘, 인라인 frac, 정리 이름표 다섯, 따름정리, 첨자 표기. 활용의 매장을 사상의 존재로 바로잡음 |
+| schottky-problem | 전면 재작성: 첨자 표기 아홉, 에서의, 다음과 같다 셋, qquad 셋, cases, text, tfrac, 표시식 합 첨자 셋, 증명의 요지, 정리 이름표 |
+| symplectic-manifolds | 전면 재작성: 한 줄 표시식 다섯, 표시식 뒤 문장, 표시식 합 첨자 셋, qquad, 첨자 표기, 다음과 같다, 인라인 합, 증명의 요지, 준위, 붙, 각주 위치 넷, 각주 사이 빈 줄 |
+| kahler-manifolds | 전면 재작성: 인라인 frac 넷, 인라인 합 넷, qquad 셋, 첨자 표기 둘, 다음이 둘, 다음과 같다, 자리, 인 것과, 표시식 합 첨자. Calabi 추측의 유일성을 Kähler 류마다로, Dolbeault 와 Betti 수 관계의 과장을 바로잡음 |
+| albanese-variety | 전면 재작성: 첨자 표기, 인라인 첨자 적분, 와의 제목, 로의. unipotent 를 단일값으로 옮긴 것, Pic^0 출처, Albanese 상이 원환면이라는 서술을 바로잡음 |
+| calabi-conjecture | 전면 재작성: 첨자 표기, 인라인 합, 인라인 frac, 자리, 정리 이름표, 로의 제목, qquad, 붙, 각주 위치 다섯, 각주 사이 빈 줄 |
 
 ## 남긴 문제
 

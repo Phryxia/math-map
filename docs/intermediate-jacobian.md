@@ -46,10 +46,10 @@ $H^{3,0}(X)=0$ 이면 $J(X)=H^{1,2}/H^3(X,\mathbb Z)$ 이고, $H^3$ 위의 교�
 
 ## 부풀림 공식
 
-점 하나에서 부풀리면 $J(X)$ 가 바뀌지 않고, 매끄러운 곡선 $C$ 를 따라 부풀리면 $J(C)$ 가 곱해진다.
+점 하나에서 부풀리면 $J(X)$ 가 바뀌지 않는다. 매끄러운 곡선 $C$ 를 따라 부풀린 다양체를 $\tilde X$ 라 하면 다음 동형처럼 $J(C)$ 가 곱해진다.
 
 $$
-J(\mathrm{Bl}\_CX)\cong J(X)\times J(C)
+J(\tilde X)\cong J(X)\times J(C)
 $$
 
 $\mathbb P^3$ 은 $H^3=0$ 이므로 $J(\mathbb P^3)=0$ 이다. $X$ 가 유리이면 쌍유리 사상을 점과 곡선의 부풀림으로 풀어 $J(X)$ 가 곡선들의 Jacobi 다양체의 곱이라는 것이 나온다[^2]. 이것이 Clemens–Griffiths 판정법(Clemens–Griffiths criterion)이다.
@@ -67,7 +67,9 @@ $J(X)$ 와 그 theta 인자로부터 $X$ 가 복원된다. 이것이 삼차 초�
 - 대수적 순환. Griffiths 는 일반적인 오차 삼차원 초곡면에서 Abel–Jacobi 사상의 값으로, 호몰로지가 $0$ 이지만 대수적으로 $0$ 과 동치가 아닌 $1$ 차원 순환을 찾았다[^3].
 
 [^1]: C. Voisin, *Hodge Theory and Complex Algebraic Geometry I*, Cambridge University Press, 2002, 12 장.
+
 [^2]: C. H. Clemens, P. A. Griffiths, "The intermediate Jacobian of the cubic threefold", Annals of Mathematics 95 (1972), 281–356.
+
 [^3]: P. A. Griffiths, "On the periods of certain rational integrals I, II", Annals of Mathematics 90 (1969), 460–541.
 
 # 연관 문서
