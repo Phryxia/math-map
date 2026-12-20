@@ -28,38 +28,41 @@ $$
 
 ## Fenchel 정리
 
-닫힌 공간 곡선의 전곡률은 $2\pi$ 이상이고, 등호는 곡선이 평면 위의 볼록 곡선일 때만 성립한다.[^1] 이것을 **Fenchel 정리(Fenchel's theorem)** 라 한다.
+닫힌 공간 곡선의 전곡률은 $2\pi$ 이상이고, 등호는 곡선이 평면 위의 볼록 곡선일 때만 성립한다[^1]. 이것을 **Fenchel 정리(Fenchel's theorem)** 라 한다.
 
-증명의 요지. 단위벡터 $u$ 에 대해 $\langle\gamma,u\rangle$ 는 곡선 위의 높이이고 그 도함수가 $\langle T,u\rangle$ 다. 곡선이 닫혀 있으므로 높이는 최대와 최소를 갖고, 그래서 $\langle T,u\rangle$ 는 적어도 두 번 $0$ 이 된다. 곧 접선 지표는 $u$ 에 수직인 모든 대원과 적어도 두 번 만난다.
+증명은 높이 함수에서 시작한다. 단위벡터 $u$ 에 대해 $\langle\gamma,u\rangle$ 는 곡선 위의 높이이고 그 도함수가 $\langle T,u\rangle$ 다. 곡선이 닫혀 있으므로 높이는 최대와 최소를 갖고, 그래서 $\langle T,u\rangle$ 는 적어도 두 번 $0$ 이 된다. 곧 접선 지표는 $u$ 에 수직인 모든 대원과 적어도 두 번 만난다.
 
-구면 위 곡선 $C$ 의 길이 $\ell(C)$ 는 $C$ 가 대원 $u^\perp$ 와 만나는 횟수 $n(u)$ 로 다음과 같이 적힌다. 이것은 [Crofton 공식](crofton-formula.md)의 구면 판본이다.
+구면 위 곡선 $C$ 의 길이 $\ell(C)$ 는 $C$ 가 대원 $u^\perp$ 와 만나는 횟수 $n(u)$ 로 다음 식처럼 적힌다. 이것은 [Crofton 공식](crofton-formula.md)의 구면 판본이다.
 
 $$
 \ell(C)=\frac14\int_{S^2}n(u)\thinspace dA(u)
 $$
 
-$n(u)\ge 2$ 를 넣으면 길이는 $\frac14\cdot 2\cdot 4\pi=2\pi$ 이상이다.
+$n(u)\ge 2$ 를 넣으면 길이는 $1/4$ 에 $2$ 와 $4\pi$ 를 곱한 $2\pi$ 이상이다.
 
 ## Fáry–Milnor 정리
 
-매듭진 닫힌 곡선의 전곡률은 $4\pi$ 보다 크다.[^2][^3] 이것을 **Fáry–Milnor 정리(Fáry–Milnor theorem)** 라 한다. [매듭 불변량](knot-invariants.md)에서처럼 매듭(knot)은 공간의 단순 닫힌 곡선이고, 자기 자신과 만나지 않게 움직여 원으로 바꿀 수 있는 매듭을 풀린 매듭(unknot)이라 한다.
+매듭진 닫힌 곡선의 전곡률은 $4\pi$ 보다 크다[^2][^3]. 이것을 **Fáry–Milnor 정리(Fáry–Milnor theorem)** 라 한다. [매듭 불변량](knot-invariants.md)에서처럼 매듭(knot)은 공간의 단순 닫힌 곡선이고, 자기 자신과 만나지 않게 움직여 원으로 바꿀 수 있는 매듭을 풀린 매듭(unknot)이라 한다.
 
-증명의 요지. Fenchel 정리의 증명에서 $n(u)$ 는 높이 함수 $\langle\gamma,u\rangle$ 의 임계점 수이고, 구면 Crofton 공식으로 $n(u)$ 의 평균은 $4K/(4\pi)=K/\pi$ 다. $K\lt 4\pi$ 이면 평균이 $4$ 보다 작으므로 $n(u)\le 3$ 인 방향 $u$ 가 있다. 최대와 최소가 번갈아 나오므로 $n(u)$ 는 짝수이고, 그래서 $n(u)=2$ 다.
+증명은 Fenchel 정리의 평균 논법을 다시 쓰는 데서 시작한다. Fenchel 정리의 증명에서 $n(u)$ 는 높이 함수 $\langle\gamma,u\rangle$ 의 임계점 수이고, 구면 Crofton 공식으로 $n(u)$ 의 평균은 $4K/(4\pi)=K/\pi$ 다. $K\lt 4\pi$ 이면 평균이 $4$ 보다 작으므로 $n(u)\le 3$ 인 방향 $u$ 가 있다. 최대와 최소가 번갈아 나오므로 $n(u)$ 는 짝수이고, 그래서 $n(u)=2$ 다.
 
-그 방향의 높이는 최대 하나와 최소 하나만 가지므로 곡선은 올라가는 호와 내려가는 호 두 개로 나뉜다. 이런 곡선은 높이마다 수평면과 두 점에서 만나고, 그 두 점을 잇는 선분들을 모으면 곡선이 경계인 원판이 되어 풀린 매듭이다. $K=4\pi$ 인 경우는 Milnor 가 따로 다루어 같은 결론을 얻었다.[^3]
+그 방향의 높이는 최대 하나와 최소 하나만 가지므로 곡선은 올라가는 호와 내려가는 호 두 개로 나뉜다. 이런 곡선은 높이마다 수평면과 두 점에서 만나고, 그 두 점을 잇는 선분들을 모으면 곡선이 경계인 원판이 되어 풀린 매듭이다. $K=4\pi$ 인 경우는 Milnor 가 따로 다루어 같은 결론을 얻었다[^3].
 
-## 꼭짓점 수와의 관계
+## 꼭짓점 수와 견주기
 
 볼록 평면 곡선은 전곡률이 $2\pi$ 이므로 Fenchel 정리의 등호 경우다. 이런 곡선의 곡률이 극값을 갖는 점의 수는 [네 꼭짓점 정리](four-vertex-theorem.md)로 넷 이상이다.
 
 # 활용
 
-- 매듭의 교량수(bridge number). 매듭 유형 $\mathcal K$ 를 나타내는 곡선들의 전곡률 하한은 $2\pi b(\mathcal K)$ 다. 여기서 $b(\mathcal K)$ 는 높이 함수의 극대 수를 그 유형 안에서 가장 작게 한 값이다.[^3] 증명은 Fáry–Milnor 정리와 같이 구면 Crofton 공식으로 평균을 낸다. 세잎 매듭은 교량수가 $2$ 이므로 전곡률 하한이 $4\pi$ 다.
-- 극소곡면. 경계 곡선의 전곡률이 $4\pi$ 이하이면 그 곡선을 경계로 하는 [극소곡면](minimal-surfaces.md)은 위상 유형과 관계없이 자기 자신과 만나지 않는다. Fáry–Milnor 정리와 같은 상수 $4\pi$ 가 나타난다.[^4]
+- 매듭의 교량수(bridge number). 매듭 유형 $\mathcal K$ 를 나타내는 곡선들의 전곡률 하한은 $2\pi b(\mathcal K)$ 다. 여기서 $b(\mathcal K)$ 는 높이 함수의 극대 수를 그 유형 안에서 가장 작게 한 값이다[^3]. 증명은 Fáry–Milnor 정리와 같이 구면 Crofton 공식으로 평균을 낸다. 세잎 매듭은 교량수가 $2$ 이므로 전곡률 하한이 $4\pi$ 다.
+- 극소곡면. 경계 곡선의 전곡률이 $4\pi$ 이하이면 그 곡선을 경계로 하는 [극소곡면](minimal-surfaces.md)은 위상 유형과 관계없이 자기 자신과 만나지 않는다. Fáry–Milnor 정리와 같은 상수 $4\pi$ 가 나타난다[^4].
 
 [^1]: W. Fenchel, "Über Krümmung und Windung geschlossener Raumkurven", *Mathematische Annalen* 101, 1929, pp. 238–252.
+
 [^2]: I. Fáry, "Sur la courbure totale d'une courbe gauche faisant un nœud", *Bulletin de la Société Mathématique de France* 77, 1949, pp. 128–138.
+
 [^3]: J. W. Milnor, "On the total curvature of knots", *Annals of Mathematics* 52, 1950, pp. 248–257.
+
 [^4]: T. Ekholm, B. White, D. Wienholtz, "Embeddedness of minimal surfaces with total boundary curvature at most 4π", *Annals of Mathematics* 155, 2002, pp. 209–234.
 
 # 연관 문서

@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 221 / 347. 다음 문서는 222번 kodaira-embedding-theorem.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 231 / 347. 다음 문서는 232번 jury-criterion.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -229,6 +229,16 @@
 | kodaira-vanishing-theorem | 다음이 둘, 첨자 표기 셋, 정리 이름표, qquad, 에서의 |
 | lefschetz-1-1-theorem | 인 것과, 첨자 표기 열, 에서의, 정리 이름표 |
 | hodge-conjecture | 첨자 표기, 표시식 직합과 합 첨자, 인라인 합, 다음과 같이, 추측 이름표, 로의 제목 |
+| kodaira-embedding-theorem | 전면 재작성: 첨자 표기 열둘, 정리 이름표, 증명의 요지 제목, 첨자 붙은 올 표기, 각주 앞 빈 줄 |
+| moment-map | 전면 재작성: 한 줄 표시식 셋, 표시식 뒤 문장 둘, tfrac, 첨자 표기, 다음이, 증명의 요지, 자리, 에서의, 각주 위치 둘, 각주 사이 빈 줄 |
+| bowen-formula | 전면 재작성: 다음과 같다, 표시식 합과 극한 첨자 다섯, 다음이 넷, 증명의 요지, 인라인 frac, 각주 위치 넷, 각주 사이 빈 줄, 에서의. Julia 집합 위 f^n 고정점 수를 2^n 에서 2^n−1 로 바로잡음 |
+| total-curvature-of-curves | 전면 재작성: 각주 위치 다섯, 증명의 요지 둘, 다음과 같이, 인라인 frac, 와의 제목, 각주 사이 빈 줄 |
+| nyquist-criterion | 다음과 같다, 동치, 증명의 요지, 첨자 표기, 각주 사이 빈 줄 |
+| bode-plot | 전면 재작성: 첨자 표기 열둘, 다음과 같다, qquad, 다음이, 닿. 이득 8 배 경계 서술을 정확히 |
+| bode-sensitivity-integral | 다음이 셋, 표시식 합 첨자, 증명의 요지, 인라인 합 여섯, 각주 사이 빈 줄 |
+| root-locus | 전면 재작성: 첨자 표기, 다음과 같다 셋, qquad, 동치, 표시식 합 첨자, 다음이, 인라인 합, 각주 사이 빈 줄 |
+| routh-hurwitz-criterion | 전면 재작성: 첨자 표기 서른 넘게, qquad 셋, 다음이, 증명의 요지, 동치, 붙, 각주 사이 빈 줄 |
+| hermite-biehler-theorem | 다음이, 인라인 합, aligned 와 &, 정리 이름표, 동치, 증명의 요지, 인라인 곱, 에서의, 닿 |
 
 ## 남긴 문제
 

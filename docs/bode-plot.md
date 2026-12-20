@@ -8,25 +8,28 @@ Bode 선도는 크기와 주파수를 모두 로그로 그려, 인수의 곱으�
 
 # 직관
 
-[Nyquist 판정법](nyquist-criterion.md) 문서의 $G(s)=1/(s+1)^3$ 에서 크기의 데시벨 값과 위상은 다음과 같다.
+[Nyquist 판정법](nyquist-criterion.md) 문서의 $G(s)=1/(s+1)^3$ 에서 크기의 데시벨 값과 위상은 다음 두 식으로 주어진다.
 
 $$
-20\log\_{10}\vert G(i\omega)\vert=-30\log\_{10}(1+\omega^2),\qquad\arg G(i\omega)=-3\arctan\omega
+\begin{gathered}
+20\log_{10}\vert G(i\omega)\vert=-30\log_{10}(1+\omega^2)\cr
+\arg G(i\omega)=-3\arctan\omega
+\end{gathered}
 $$
 
-$\omega\ll 1$ 이면 크기는 $0$ dB 이다. $\omega\gg 1$ 이면 크기가 $-60\log\_{10}\omega$ 에 가까워, 주파수가 $10$ 배가 될 때마다 $60$ dB 씩 준다. 로그 눈금에서는 기울기 $-60$ 의 직선이다.
+$\omega\ll 1$ 이면 크기는 $0$ dB 이다. $\omega\gg 1$ 이면 크기가 $-60\log_{10}\omega$ 에 가까워, 주파수가 $10$ 배가 될 때마다 $60$ dB 씩 준다. 로그 눈금에서는 기울기 $-60$ 의 직선이다.
 
-아래 그림의 위쪽이 크기, 아래쪽이 위상이고 가로축은 $\omega$ 의 로그 눈금이다. 빨간 점선은 위상이 $-180^\circ$ 가 되는 $\omega=\sqrt3$ 이고, 거기서 크기는 $-30\log\_{10}4\approx-18.1$ dB 이다.
+아래 그림의 위쪽이 크기, 아래쪽이 위상이고 가로축은 $\omega$ 의 로그 눈금이다. 빨간 점선은 위상이 $-180^\circ$ 가 되는 $\omega=\sqrt3$ 이고, 거기서 크기는 $-30\log_{10}4\approx-18.1$ dB 이다.
 
 ![위쪽은 0 dB 에서 ω=1 근처부터 꺾여 내려가는 크기 곡선, 아래쪽은 0도에서 −270도로 내려가는 위상 곡선, ω=√3 에서 크기 −18.1 과 위상 −180도에 표시한 점](figures/bode-plot-cubic.svg)
 
-$-18.1$ dB 는 $20\log\_{10}8$ 이다. 이득을 $8$ 배까지 키워도 위상이 $-180^\circ$ 인 곳의 크기가 $0$ dB 에 닿지 않으므로, Nyquist 판정법의 경계 $k=8$ 이 이 그림에서 바로 읽힌다.
+$-18.1$ dB 는 $20\log_{10}8$ 이다. 이득을 $8$ 배보다 작게 키우는 동안에는 위상이 $-180^\circ$ 인 곳의 크기가 $0$ dB 아래에 머무르고 $8$ 배에서 $0$ dB 가 되므로, Nyquist 판정법의 경계 $k=8$ 이 이 그림에서 바로 읽힌다.
 
 # 정의
 
-전달 함수 $G(s)$ 와 $\omega\gt 0$ 에 대해 다음 두 그래프를 가로축 $\log\_{10}\omega$ 위에 그린 것을 **Bode 선도** 라 한다[^1].
+전달 함수 $G(s)$ 와 $\omega\gt 0$ 에 대해 다음 두 그래프를 가로축 $\log_{10}\omega$ 위에 그린 것을 **Bode 선도** 라 한다[^1].
 
-- 크기 선도. 세로축은 $20\log\_{10}\vert G(i\omega)\vert$ 이고 단위를 데시벨(decibel, dB)이라 한다.
+- 크기 선도. 세로축은 $20\log_{10}\vert G(i\omega)\vert$ 이고 단위를 데시벨(decibel, dB)이라 한다.
 - 위상 선도. 세로축은 $\arg G(i\omega)$ 이고, $\omega$ 에 대해 연속이 되도록 $2\pi$ 의 배수를 골라 잇는다.
 
 주파수가 $10$ 배가 되는 간격을 디케이드(decade)라 한다. 직관 절의 크기 곡선은 높은 주파수에서 디케이드마다 $-60$ dB 다.
@@ -35,11 +38,11 @@ $-18.1$ dB 는 $20\log\_{10}8$ 이다. 이득을 $8$ 배까지 키워도 위상�
 
 ## 곱이 합이 되는 성질
 
-$G=G\_1G\_2$ 이면 $\log\vert G\vert=\log\vert G\_1\vert+\log\vert G\_2\vert$ 이고 $\arg G=\arg G\_1+\arg G\_2$ 다. 그래서 전달 함수를 일차와 이차 인수로 쪼개 각 인수의 선도를 더하면 전체 선도가 된다. 직관 절의 선도는 $1/(s+1)$ 의 선도를 세 번 더한 것이다.
+$G=G_1G_2$ 이면 $\log\vert G\vert=\log\vert G_1\vert+\log\vert G_2\vert$ 이고 $\arg G=\arg G_1+\arg G_2$ 다. 그래서 전달 함수를 일차와 이차 인수로 쪼개 각 인수의 선도를 더하면 전체 선도가 된다. 직관 절의 선도는 $1/(s+1)$ 의 선도를 세 번 더한 것이다.
 
 ## 꺾인 직선 근사
 
-인수 $1/(1+s/a)$ 의 크기는 $\omega\ll a$ 에서 $0$ dB, $\omega\gg a$ 에서 디케이드마다 $-20$ dB 인 직선에 가깝다. 두 직선은 $\omega=a$ 에서 만나고, 이 점을 꺾임 주파수(corner frequency)라 한다. 꺾임 주파수에서 실제 크기는 $-10\log\_{10}2\approx-3.01$ dB 이고 위상은 $-45^\circ$ 다.
+인수 $1/(1+s/a)$ 의 크기는 $\omega\ll a$ 에서 $0$ dB, $\omega\gg a$ 에서 디케이드마다 $-20$ dB 인 직선에 가깝다. 두 직선은 $\omega=a$ 에서 만나고, 이 점을 꺾임 주파수(corner frequency)라 한다. 꺾임 주파수에서 실제 크기는 $-10\log_{10}2\approx-3.01$ dB 이고 위상은 $-45^\circ$ 다.
 
 영점 인수 $1+s/a$ 는 부호가 반대다. 극 하나마다 높은 주파수의 기울기가 $-20$ dB, 영점 하나마다 $+20$ dB 바뀐다.
 
@@ -49,10 +52,10 @@ $G=G\_1G\_2$ 이면 $\log\vert G\vert=\log\vert G\_1\vert+\log\vert G\_2\vert$ �
 
 ## Bode 이득–위상 관계
 
-$G$ 가 오른쪽 반평면에 극과 영점이 없고 $G(0)\gt 0$ 이면 위상이 크기로 정해진다. $u=\log(\omega/\omega\_0)$ 로 두면 다음이 성립한다[^1].
+$G$ 가 오른쪽 반평면에 극과 영점이 없고 $G(0)\gt 0$ 이면 위상이 크기로 정해진다. $u=\log(\omega/\omega_0)$ 로 두면 다음 등식이 성립한다[^1].
 
 $$
-\arg G(i\omega\_0)=\frac1\pi\int\_{-\infty}^{\infty}\frac{d\log\vert G\vert}{du}\thinspace\log\coth\frac{\vert u\vert}{2}\thinspace du
+\arg G(i\omega_0)=\frac1\pi\int_{-\infty}^{\infty}\frac{d\log\vert G\vert}{du}\thinspace\log\coth\frac{\vert u\vert}{2}\thinspace du
 $$
 
 $\log\coth(\vert u\vert/2)$ 의 적분이 $\pi^2/2$ 이므로, 크기 기울기가 넓은 범위에서 디케이드마다 $-20n$ dB 이면 위상은 $-90n^\circ$ 에 가깝다. 직관 절의 높은 주파수에서 $n=3$, 위상 $-270^\circ$ 다.

@@ -29,49 +29,53 @@ Routh–Hurwitz 판정법은 계수로 만든 표의 첫 열의 부호만 보고
 
 ## Routh 표
 
-다항식을 다음처럼 쓴다.
+$a_0\gt 0$ 인 다항식을 다음처럼 쓴다.
 
 $$
-p(s)=a\_0s^n+a\_1s^{n-1}+\dots+a\_n,\qquad a\_0\gt 0
+p(s)=a_0s^n+a_1s^{n-1}+\dots+a_n
 $$
 
-첫 두 줄을 $(a\_0,a\_2,a\_4,\dots)$ 와 $(a\_1,a\_3,a\_5,\dots)$ 로 두고, 위의 두 줄 $(r\_1,r\_2,\dots)$ 와 $(t\_1,t\_2,\dots)$ 에서 다음 줄을 다음 식으로 만든다.
+첫 두 줄을 $(a_0,a_2,a_4,\dots)$ 와 $(a_1,a_3,a_5,\dots)$ 로 두고, 위의 두 줄 $(r_1,r_2,\dots)$ 와 $(t_1,t_2,\dots)$ 에서 다음 줄을 다음 식으로 만든다.
 
 $$
-\Bigl(\frac{t\_1r\_2-r\_1t\_2}{t\_1},\thinspace\frac{t\_1r\_3-r\_1t\_3}{t\_1},\thinspace\dots\Bigr)
+\Bigl(\frac{t_1r_2-r_1t_2}{t_1},\thinspace\frac{t_1r_3-r_1t_3}{t_1},\thinspace\dots\Bigr)
 $$
 
 줄이 $n+1$ 개가 될 때까지 되풀이한 표를 **Routh 표(Routh array)** 라 한다. 직관 절의 표가 $n=3$ 인 경우다.
 
 ## Hurwitz 행렬
 
-$n\times n$ 행렬 $H$ 의 $(i,j)$ 성분을 $a\_{2j-i}$ 로 두고, 첨자가 $0$ 부터 $n$ 사이가 아니면 $0$ 으로 둔 것을 **Hurwitz 행렬(Hurwitz matrix)** 이라 한다. 왼쪽 위 $k\times k$ 소행렬식 $\Delta\_k$ 를 Hurwitz 행렬식이라 한다. 직관 절의 다항식에서 다음이 나온다.
+$n\times n$ 행렬 $H$ 의 $(i,j)$ 성분을 $a_{2j-i}$ 로 두고, 첨자가 $0$ 부터 $n$ 사이가 아니면 $0$ 으로 둔 것을 **Hurwitz 행렬(Hurwitz matrix)** 이라 한다. 왼쪽 위 $k\times k$ 소행렬식 $\Delta_k$ 를 Hurwitz 행렬식이라 한다. 직관 절의 다항식에서 다음 세 값이 나온다.
 
 $$
-\Delta\_1=3,\qquad\Delta\_2=\det\begin{pmatrix}3&1+k\cr 1&3\end{pmatrix}=8-k,\qquad\Delta\_3=(1+k)(8-k)
+\begin{gathered}
+\Delta_1=3\cr
+\Delta_2=\det\begin{pmatrix}3&1+k\cr 1&3\end{pmatrix}=8-k\cr
+\Delta_3=(1+k)(8-k)
+\end{gathered}
 $$
 
 # 성질
 
 ## Routh–Hurwitz 판정법
 
-$a\_0\gt 0$ 일 때 다음 셋은 동치다[^1][^2].
+$a_0\gt 0$ 일 때 다음 셋은 동치다[^1][^2].
 
 - $p$ 가 Hurwitz 안정이다.
 - Routh 표의 첫째 칸이 모두 양수다.
-- Hurwitz 행렬식 $\Delta\_1,\dots,\Delta\_n$ 이 모두 양수다.
+- Hurwitz 행렬식 $\Delta_1,\dots,\Delta_n$ 이 모두 양수다.
 
-첫째 칸에 $0$ 이 없으면 첫째 칸의 부호가 바뀌는 횟수가 오른쪽 반평면의 근의 개수다. Routh 표의 첫째 칸은 위에서부터 $a\_0,\Delta\_1,\Delta\_2/\Delta\_1,\dots,\Delta\_n/\Delta\_{n-1}$ 이므로 둘째와 셋째 조건이 같다.
+첫째 칸에 $0$ 이 없으면 첫째 칸의 부호가 바뀌는 횟수가 오른쪽 반평면의 근의 개수다. Routh 표의 첫째 칸은 위에서부터 $a_0,\Delta_1,\Delta_2/\Delta_1,\dots,\Delta_n/\Delta_{n-1}$ 이므로 둘째와 셋째 조건이 같다.
 
-증명의 요지. $a\_1,a\_3,\dots$ 이 붙은 항의 합을 $g(s)$ 라 하자. $a\_1\gt 0$ 일 때 $p$ 에서 $(a\_0/a\_1)\thinspace s\thinspace g(s)$ 를 빼면 차수가 $n-1$ 인 다항식 $p\_1$ 이 나오고, Routh 표에서 $p\_1$ 의 표는 $p$ 의 표에서 첫 줄을 뺀 것이다. $p$ 가 Hurwitz 안정인 것은 $p\_1$ 이 Hurwitz 안정인 것과 동치다[^3]. 이것은 허수축 위에서 $p(i\omega)$ 의 편각이 $\omega$ 가 $-\infty$ 에서 $\infty$ 로 가는 동안 $n\pi$ 만큼 늘어나는 것을 [Sturm 정리](sturm-theorem.md)의 부호 변화로 세는 것과 같다.
+증명은 차수를 하나 낮추는 데서 시작한다. 계수 $a_1,a_3,\dots$ 가 곱해진 항의 합을 $g(s)$ 라 하자. $a_1\gt 0$ 일 때 $p$ 에서 $(a_0/a_1)\thinspace s\thinspace g(s)$ 를 빼면 차수가 $n-1$ 인 다항식 $p_1$ 이 나오고, Routh 표에서 $p_1$ 의 표는 $p$ 의 표에서 첫 줄을 뺀 것이다. $p$ 가 Hurwitz 안정일 필요충분조건은 $p_1$ 이 Hurwitz 안정이라는 것이다[^3]. 이것은 허수축 위에서 $p(i\omega)$ 의 편각이 $\omega$ 가 $-\infty$ 에서 $\infty$ 로 가는 동안 $n\pi$ 만큼 늘어나는 것을 [Sturm 정리](sturm-theorem.md)의 부호 변화로 세는 것과 같다.
 
 ## 2차와 3차
 
-$n=2$ 이면 계수가 모두 양수인 것만으로 충분하다. $n=3$ 이면 $a\_0,a\_1,a\_2,a\_3\gt 0$ 에 $a\_1a\_2\gt a\_0a\_3$ 이 더해진다. 직관 절의 조건 $9\gt 1+k$ 가 이것이다.
+$n=2$ 이면 계수가 모두 양수인 것만으로 충분하다. $n=3$ 이면 $a_0,a_1,a_2,a_3\gt 0$ 에 $a_1a_2\gt a_0a_3$ 이 더해진다. 직관 절의 조건 $9\gt 1+k$ 가 이것이다.
 
 ## Liénard–Chipart 판정법
 
-계수가 모두 양수이면 Hurwitz 행렬식의 절반만 보아도 된다. $a\_i\gt 0$ 이고 $\Delta\_{n-1},\Delta\_{n-3},\dots$ 가 양수이면 Hurwitz 안정이다. 이것을 Liénard–Chipart 판정법(Liénard–Chipart criterion)이라 한다[^3].
+계수가 모두 양수이면 Hurwitz 행렬식의 절반만 보아도 된다. $a_i\gt 0$ 이고 $\Delta_{n-1},\Delta_{n-3},\dots$ 가 양수이면 Hurwitz 안정이다. 이것을 Liénard–Chipart 판정법(Liénard–Chipart criterion)이라 한다[^3].
 
 # 활용
 
@@ -80,7 +84,9 @@ $n=2$ 이면 계수가 모두 양수인 것만으로 충분하다. $n=3$ 이면 
 - 이산시간 계. 단위원 안에 근이 있는지는 $z=(1+s)/(1-s)$ 로 바꾼 다항식에 이 판정법을 쓰거나, 같은 꼴의 [Jury 판정법](jury-criterion.md)을 쓴다.
 
 [^1]: E. J. Routh, *A Treatise on the Stability of a Given State of Motion*, Macmillan, 1877.
+
 [^2]: A. Hurwitz, "Über die Bedingungen, unter welchen eine Gleichung nur Wurzeln mit negativen reellen Theilen besitzt", *Mathematische Annalen* 46 (1895), 273–284.
+
 [^3]: F. R. Gantmacher, *The Theory of Matrices*, Vol. 2, Chelsea, 1959, 15 장.
 
 # 연관 문서
