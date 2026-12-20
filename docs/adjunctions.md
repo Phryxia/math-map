@@ -270,5 +270,6 @@ $$
 
 - [Monad](monads.md)
 - [토포스](topos-theory.md)
+- [Kan 확장](kan-extensions.md)
 
 #category_theory #algebra #logic

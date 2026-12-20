@@ -123,5 +123,6 @@ $$
 
 - [아벨 범주](abelian-categories.md)
 - [토포스](topos-theory.md)
+- [Kan 확장](kan-extensions.md)
 
 #category_theory #set_theory #algebra #construction
