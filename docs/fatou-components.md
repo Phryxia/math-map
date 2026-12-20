@@ -33,25 +33,25 @@ $z^2$ 의 두 성분은 주기 $1$ 인 주기 성분이다. $z^2-1$ 에서 $0$ �
 
 ## Sullivan 의 방황 영역 정리
 
-> Sullivan 의 방황 영역 정리(no wandering domains theorem). 차수 $d\ge 2$ 유리함수의 Fatou 집합에는 방황 영역이 없다.[^1]
+Sullivan 의 방황 영역 정리(no wandering domains theorem)에 따르면, 차수 $d\ge 2$ 유리함수의 Fatou 집합에는 방황 영역이 없다[^1].
 
-증명의 요지는 방황 영역에서 매개변수 족을 만들어 차원을 세는 것이다. 방황 영역 $U$ 가 있다고 하자. $U$ 위에 Beltrami 계수(Beltrami coefficient)를 자유롭게 주고, 궤도를 따라 상과 원상으로 옮겨 $f$ 불변인 계수 $\mu$ 로 늘린다. $U$ 가 방황 영역이므로 궤도가 자기 자신으로 돌아오지 않고, 따라서 옮기는 과정에서 조건이 충돌하지 않는다.
+증명은 방황 영역에서 매개변수 족을 만들어 차원을 세는 데서 시작한다. 방황 영역 $U$ 가 있다고 하자. $U$ 위에 Beltrami 계수(Beltrami coefficient)를 자유롭게 주고, 궤도를 따라 상과 원상으로 옮겨 $f$ 불변인 계수 $\mu$ 로 늘린다. $U$ 가 방황 영역이므로 궤도가 자기 자신으로 돌아오지 않고, 따라서 옮기는 과정에서 조건이 충돌하지 않는다.
 
-가측 Riemann 사상 정리(measurable Riemann mapping theorem)가 $\mu$ 를 실현하는 [준등각 사상](quasiconformal-maps.md) $h\_\mu$ 를 주고, $h\_\mu\circ f\circ h\_\mu^{-1}$ 이 다시 차수 $d$ 유리함수가 된다. $U$ 위의 Beltrami 계수를 고르는 자유도는 무한차원인데 차수 $d$ 유리함수 전체는 $2d+1$ 차원이므로, 서로 다른 계수가 같은 함수를 주는 방향이 있어야 한다. 그 방향을 추적하면 $U$ 가 방황 영역이라는 가정에 모순이 나온다.
+가측 Riemann 사상 정리(measurable Riemann mapping theorem)가 $\mu$ 를 실현하는 [준등각 사상](quasiconformal-maps.md) $h$ 를 주고, $h\circ f\circ h^{-1}$ 이 다시 차수 $d$ 유리함수가 된다. $U$ 위의 Beltrami 계수를 고르는 자유도는 무한차원인데 차수 $d$ 유리함수 전체는 $2d+1$ 차원이므로, 서로 다른 계수가 같은 함수를 주는 방향이 있어야 한다. 그 방향을 추적하면 $U$ 가 방황 영역이라는 가정에 모순이 나온다.
 
 ## 주기 성분의 분류
 
-> 주기 Fatou 성분은 유인 영역, 포물선 영역, Siegel 원판, Herman 환 가운데 하나다.
+주기 Fatou 성분은 유인 영역, 포물선 영역, Siegel 원판, Herman 환 가운데 하나다.
 
-증명의 요지는 $U$ 위에서 $g=f^p$ 의 궤도의 극한집합을 보는 것이다. [Montel 정리](montel-theorem.md)로 $g^n$ 의 부분열이 수렴하고, 극한이 상수이면 그 값이 $U$ 안의 고정점이거나 $\partial U$ 의 고정점이어서 앞의 두 유형이 나온다. 극한이 상수가 아니면 $g$ 가 $U$ 의 등각 자기동형이고, 단순연결이면 원판의 회전, 아니면 환의 회전이다.
+증명은 $U$ 위에서 $g=f^p$ 의 궤도의 극한집합을 보는 데서 시작한다. [Montel 정리](montel-theorem.md)로 $g^n$ 의 부분열이 수렴하고, 극한이 상수이면 그 값이 $U$ 안의 고정점이거나 $\partial U$ 의 고정점이어서 앞의 두 유형이 나온다. 극한이 상수가 아니면 $g$ 가 $U$ 의 등각 자기동형이고, 단순연결이면 원판의 회전, 아니면 환의 회전이다.
 
-유인 영역과 포물선 영역은 임계점을 포함하거나 그 궤도를 경계에 가지므로 임계점 개수 $2d-2$ 가 개수를 제한한다. Siegel 원판과 Herman 환은 임계점을 포함하지 않고, 그 경계는 임계점 궤도의 폐포에 포함된다. Siegel 원판이 존재하는 승수는 [Siegel 선형화 정리](siegel-linearization.md)가 회전수의 Diophantine 조건으로 준다.
+유인 영역이나 포물선 영역의 주기 순환마다 그 순환의 성분 안에 임계점이 적어도 하나 있으므로, 임계점 개수 $2d-2$ 가 그런 순환의 개수를 제한한다. Siegel 원판과 Herman 환은 임계점을 포함하지 않고, 그 경계는 임계점 궤도의 폐포에 포함된다. Siegel 원판이 존재하는 승수는 [Siegel 선형화 정리](siegel-linearization.md)가 회전수의 Diophantine 조건으로 준다.
 
 # 활용
 
 ## 유리사상의 동역학 분해
 
-Riemann 구면의 동역학을 Julia 집합 위의 혼돈 부분과 Fatou 집합 위의 규칙적 부분으로 가르고, 뒤쪽을 이 분류가 전부 적어 준다. 성분의 개수가 유한하고 각 유형이 임계점으로 제한되므로 차수 $d$ 가 정해지면 Fatou 쪽 구조의 가능한 모양이 유한 개다.
+Riemann 구면의 동역학을 Julia 집합 위의 혼돈 부분과 Fatou 집합 위의 규칙적 부분으로 가르고, 뒤쪽을 이 분류가 전부 적어 준다. 주기 성분의 순환은 유한 개이고 각 유형이 임계점으로 제한되므로 차수 $d$ 가 정해지면 Fatou 쪽 구조의 가능한 모양이 유한 개다.
 
 ## Newton 법의 수렴 영역
 
@@ -61,7 +61,7 @@ Riemann 구면의 동역학을 Julia 집합 위의 혼돈 부분과 Fatou 집합
 
 준등각 변형으로 얻은 족이 유리함수 공간 안의 부분다양체가 되고, 그 차원을 세는 논증이 [Mandelbrot 집합](mandelbrot-set.md)의 쌍곡 성분 연구에 쓰인다. 쌍곡 성분 안에서 모든 사상이 준등각으로 서로 옮겨지므로 Julia 집합의 위상형이 같다.
 
-[^1]: D. Sullivan, "Quasiconformal homeomorphisms and dynamics I", *Annals of Mathematics* 122 (1985), 401–418. 분류 전체의 서술은 J. Milnor, *Dynamics in One Complex Variable*, 3rd ed. (2006), §16 — 주기 성분의 네 유형과 방황 영역 정리.
+[^1]: D. Sullivan, "Quasiconformal homeomorphisms and dynamics I", *Annals of Mathematics* 122 (1985), 401–418. 분류 전체의 서술은 J. Milnor, *Dynamics in One Complex Variable*, 3rd ed. (2006), §16 에 주기 성분의 네 유형과 방황 영역 정리가 있다.
 
 # 연관 문서
 

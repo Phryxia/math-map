@@ -20,13 +20,13 @@ $c$ 를 바꾸며 $f_c$ 의 Julia 집합을 보면 두 모양이 나온다. 하�
 
 ## Mandelbrot 집합
 
-$f_c(z)=z^2+c$ 의 $n$ 번 합성을 $f_c^n$ 으로 쓴다. $z=0$ 은 $f_c'(z)=2z$ 가 $0$ 이 되는 유일한 유한 **임계점(critical point)** 이다.
+$f_c(z)=z^2+c$ 의 $n$ 번 합성을 $f_c^n$ 으로 쓴다. $z=0$ 은 $f_c'(z)=2z$ 가 $0$ 이 되는 유일한 유한 **임계점(critical point)** 이다. 임계점의 궤도 $f_c^n(0)$ 이 $n$ 에 대해 유계인 $c$ 전체가 다음 **Mandelbrot 집합** $M$ 이다.
 
 $$
-M=\lbrace c\in\mathbb C:\sup_n\vert f_c^n(0)\vert\lt\infty\rbrace
+M=\lbrace c\in\mathbb C:\sup\vert f_c^n(0)\vert\lt\infty\rbrace
 $$
 
-이 **Mandelbrot 집합** 이다. $c=-1$ 은 궤도가 $0,-1$ 을 돌므로 $M$ 에 속한다. $c=1$ 은 $f_1^3(0)=5$ 에서 이미 $2$ 를 넘고 그 뒤로 커지기만 하므로 $M$ 에 속하지 않는다.
+상한은 $n\ge 1$ 에 걸친다. $c=-1$ 은 궤도가 $0,-1$ 을 돌므로 $M$ 에 속한다. $c=1$ 은 $f_1^3(0)=5$ 에서 이미 $2$ 를 넘고 그 뒤로 커지기만 하므로 $M$ 에 속하지 않는다.
 
 ## 쌍곡 성분
 
@@ -44,19 +44,19 @@ $\vert z\vert\gt 2$ 이고 $\vert z\vert\ge\vert c\vert$ 이면 $\vert f_c(z)\ve
 
 ## 연결성
 
-$M$ 은 연결이다. 이것이 **Douady–Hubbard 연결성 정리(Douady–Hubbard connectedness theorem)** 다.[^1]
+$M$ 은 연결이다. 이것이 **Douady–Hubbard 연결성 정리(Douady–Hubbard connectedness theorem)** 다[^1].
 
-증명의 요지. $c\notin M$ 일 때 $\Phi(c)=\lim_n\bigl(f_c^n(0)\bigr)^{1/2^n}$ 이 잘 정의되고, $\Phi$ 가 $\hat{\mathbb C}\setminus M$ 을 $\lbrace\vert w\vert\gt 1\rbrace\cup\lbrace\infty\rbrace$ 로 등각동형으로 보낸다. 여집합이 단순연결이므로 $M$ 은 연결이다.
+증명은 $c\notin M$ 에서 함수 $\Phi$ 를 만드는 데서 시작한다. $f_c^n(c)$ 의 $2^n$ 제곱근을 $c$ 근처에서 $c$ 와 비슷한 가지로 골라 $n\to\infty$ 로 보낸 극한을 $\Phi(c)$ 라 하면, 이 극한이 잘 정의되고 $\Phi$ 가 $\hat{\mathbb C}\setminus M$ 을 $\lbrace\vert w\vert\gt 1\rbrace\cup\lbrace\infty\rbrace$ 로 등각동형으로 보낸다. 여집합이 단순연결이므로 $M$ 은 연결이다.
 
 ## 연결성 이분법
 
-$c\in M$ 인 것과 $f_c$ 의 Julia 집합이 연결인 것은 동치다. $c\notin M$ 이면 Julia 집합은 Cantor 집합과 위상동형이다.
+$c\in M$ 일 필요충분조건은 $f_c$ 의 Julia 집합이 연결이라는 것이다. $c\notin M$ 이면 Julia 집합은 Cantor 집합과 위상동형이다.
 
-증명의 요지. 큰 원판을 $f_c^{-1}$ 로 거듭 당겨 [채워진 Julia 집합](julia-set.md)을 원상의 교집합으로 얻는다. 임계점의 궤도가 원판 안에 머물면 각 단계의 원상이 연결이다. 임계점이 빠져나가면 원상이 두 조각으로 갈라지고, 이를 반복해 Cantor 집합이 된다.
+증명은 큰 원판을 $f_c^{-1}$ 로 거듭 당겨 [채워진 Julia 집합](julia-set.md)을 원상의 교집합으로 얻는 데서 시작한다. 임계점의 궤도가 원판 안에 머물면 각 단계의 원상이 연결이다. 임계점이 빠져나가면 원상이 두 조각으로 갈라지고, 이를 반복해 Cantor 집합이 된다.
 
 ## 쌍곡 성분의 구조
 
-주기 $p$ 쌍곡 성분 $W$ 에서 승수 사상 $\lambda:W\to\mathbb D$ 는 단위원판 $\mathbb D$ 로 가는 등각동형이다.[^1] $\lambda^{-1}(0)$ 인 $c$ 가 성분의 중심이고, 그곳에서 임계점이 주기 궤도에 들어간다. 정의 절의 $c=0$ 과 $c=-1$ 이 각각 주기 $1$ 성분과 주기 $2$ 성분의 중심이다.
+주기 $p$ 쌍곡 성분 $W$ 에서 승수 사상 $\lambda:W\to\mathbb D$ 는 단위원판 $\mathbb D$ 로 가는 등각동형이다[^1]. $\lambda^{-1}(0)$ 인 $c$ 가 성분의 중심이고, 그곳에서 임계점이 주기 궤도에 들어간다. 정의 절의 $c=0$ 과 $c=-1$ 이 각각 주기 $1$ 성분과 주기 $2$ 성분의 중심이다.
 
 주기 $1$ 성분은 고정점 $(1-\sqrt{1-4c})/2$ 의 승수 $1-\sqrt{1-4c}$ 로 $\vert 1-\sqrt{1-4c}\vert\lt 1$ 이라 적히는 심장꼴(cardioid)이다. 주기 $2$ 성분은 $\vert c+1\vert\lt 1/4$ 인 원판이다.
 
@@ -64,17 +64,17 @@ $c\in M$ 인 것과 $f_c$ 의 Julia 집합이 연결인 것은 동치다. $c\not
 
 ## 알려진 열린 문제
 
-$M$ 이 국소연결(locally connected)인지는 알려져 있지 않다.[^2] 국소연결이면 $M$ 의 모든 내부 성분이 쌍곡 성분이라는 진술이 따라오고, $\Phi$ 의 역사상이 경계까지 연속으로 확장된다.
+$M$ 이 국소연결(locally connected)인지는 알려져 있지 않다[^2]. 국소연결이면 $M$ 의 모든 내부 성분이 쌍곡 성분이라는 진술이 따라오고, $\Phi$ 의 역사상이 경계까지 연속으로 확장된다.
 
 # 활용
 
 - 이차 다항식의 분류. 이차 다항식 전체는 아핀 켤레로 $f_c$ 족으로 줄어들고, $c$ 가 $M$ 의 어디에 있는지로 $f_c$ 의 동역학을 나눈다. 쌍곡 성분 안의 $c$ 에서는 끌어당기는 주기 궤도가 하나 있고 임계점의 궤도가 그리로 끌려간다.
-- Julia 집합의 차원. $\partial M$ 의 [Hausdorff 차원](hausdorff-dimension.md)은 $2$ 다.[^3] 같은 논문이 대응하는 Julia 집합의 Hausdorff 차원이 $2$ 인 $c$ 가 $\partial M$ 에서 조밀하다는 것도 보인다.
-- 작은 사본. $f_c$ 의 높은 반복 $f_c^p$ 를 작은 원판에서 이차 다항식처럼 보는 재규격화(renormalization)가 $M$ 과 위상동형인 작은 집합을 $M$ 안에 만든다.[^4] 이런 사본은 $\partial M$ 의 모든 점 근처에 나타나고, 다른 다항식 족의 매개변수 공간에서도 나타난다.
+- Julia 집합의 차원. $\partial M$ 의 [Hausdorff 차원](hausdorff-dimension.md)은 $2$ 다[^3]. 같은 논문이 대응하는 Julia 집합의 Hausdorff 차원이 $2$ 인 $c$ 가 $\partial M$ 에서 조밀하다는 것도 보인다.
+- 작은 사본. $f_c$ 의 높은 반복 $f_c^p$ 를 작은 원판에서 이차 다항식처럼 보는 재규격화(renormalization)가 $M$ 과 위상동형인 작은 집합을 $M$ 안에 만든다[^4]. 이런 사본은 $\partial M$ 의 모든 점 근처에 나타나고, 다른 다항식 족의 매개변수 공간에서도 나타난다.
 
-[^1]: A. Douady and J. H. Hubbard, "Étude dynamique des polynômes complexes", Publications Mathématiques d'Orsay (1984–85), I 부 — 균일화 Φ 와 연결성, 승수 사상.
+[^1]: A. Douady and J. H. Hubbard, "Étude dynamique des polynômes complexes", Publications Mathématiques d'Orsay (1984–85), I 부에 균일화 사상 Φ, 연결성, 승수 사상이 있다.
 
-[^2]: J. Milnor, *Dynamics in One Complex Variable*, 3rd ed. (2006) — 국소연결 추측을 미해결로 명시하고 쌍곡성 조밀 추측과의 관계를 적는다. 추측은 Douady 와 Hubbard 의 위 논문에서 제기되었다.
+[^2]: J. Milnor, *Dynamics in One Complex Variable*, 3rd ed. (2006) 은 국소연결 추측을 미해결로 적고, 이 추측이 쌍곡성 조밀 추측을 함의한다는 것을 설명한다. 추측은 Douady 와 Hubbard 의 위 논문에서 처음 나왔다.
 
 [^3]: M. Shishikura, "The Hausdorff dimension of the boundary of the Mandelbrot set and Julia sets", *Annals of Mathematics* 147 (1998), 225–267.
 

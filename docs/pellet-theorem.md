@@ -14,11 +14,13 @@
 
 ## Pellet 다항식
 
-$p(z)=\sum_{j=0}^na_jz^j$ 는 복소수 계수이고 $a_0a_n\ne0$ 이다. $1\le k\le n-1$ 인 $k$ 에 대해 다음 실수 다항식을 만든다.
+$p(z)=a_nz^n+\cdots+a_1z+a_0$ 는 복소수 계수이고 $a_0a_n\ne0$ 이다. $1\le k\le n-1$ 인 $k$ 에 대해 다음 실수 다항식을 만든다.
 
 $$
-q_k(x)=\lvert a_k\rvert x^k-\sum_{j\ne k}\lvert a_j\rvert x^j
+q_k(x)=\lvert a_k\rvert x^k-\sum\lvert a_j\rvert x^j
 $$
+
+합은 $0\le j\le n$ 이고 $j\ne k$ 인 $j$ 에 걸친다.
 
 $a_k\ne0$ 이면 $q_k$ 의 계수열은 부호 변화가 둘이므로 [Descartes 부호 법칙](descartes-rule-of-signs.md)으로 양의 근이 둘이거나 없다.
 
@@ -26,7 +28,7 @@ $a_k\ne0$ 이면 $q_k$ 의 계수열은 부호 변화가 둘이므로 [Descartes
 
 ## Pellet 정리
 
-정리. $q_k$ 가 양의 근 $R_1\lt R_2$ 를 가지면, $p$ 는 닫힌 원판 $\lvert z\rvert\le R_1$ 에 근을 정확히 $k$ 개(중복도를 센다) 갖고, 원환 $R_1\lt\lvert z\rvert\lt R_2$ 에는 근이 없다.
+$q_k$ 가 양의 근 $R_1\lt R_2$ 를 가지면, $p$ 는 닫힌 원판 $\lvert z\rvert\le R_1$ 에 근을 정확히 $k$ 개(중복도를 센다) 갖고, 원환 $R_1\lt\lvert z\rvert\lt R_2$ 에는 근이 없다.
 
 직관 절의 예에서 $R_1=0.1001$, $R_2=3.111$ 이다.
 
@@ -34,15 +36,17 @@ $a_k\ne0$ 이면 $q_k$ 의 계수열은 부호 변화가 둘이므로 [Descartes
 
 ## Rouché 정리에 의한 증명
 
-증명의 요지. $R_1\lt r\lt R_2$ 이면 $q_k(r)\gt0$ 이다. 그래서 $\lvert z\rvert=r$ 위에서 다음이 성립한다.
+증명은 $R_1\lt r\lt R_2$ 이면 $q_k(r)\gt0$ 이라는 데서 시작한다. 그래서 $\lvert z\rvert=r$ 위에서 다음 부등식이 성립한다.
 
 $$
-\left\lvert\sum_{j\ne k}a_jz^j\right\rvert\le\sum_{j\ne k}\lvert a_j\rvert r^j\lt\lvert a_k\rvert r^k=\lvert a_kz^k\rvert
+\left\lvert\sum a_jz^j\right\rvert\le\sum\lvert a_j\rvert r^j\lt\lvert a_k\rvert r^k=\lvert a_kz^k\rvert
 $$
+
+두 합은 모두 $j\ne k$ 인 $j$ 에 걸친다.
 
 [Rouché 정리](rouche-theorem.md)로 $p$ 와 $a_kz^k$ 는 $\lvert z\rvert\lt r$ 안에 같은 개수의 근을 갖고, 그 수는 $k$ 다. 원 위에서 $p\ne0$ 이므로 원환의 모든 원에 근이 없다. $r$ 을 $R_1$ 쪽으로 보내면 닫힌 원판 $\lvert z\rvert\le R_1$ 에 근이 $k$ 개다.
 
-## Cauchy 근 한계와의 관계
+## Cauchy 근 한계와 견주기
 
 $k=n$ 으로 놓으면 $q_n$ 은 [Cauchy 근 한계](cauchy-root-bound.md)의 Cauchy 다항식이고, 양근이 하나뿐이라 원환은 무한대까지 뻗는다. 그때의 결론 "모든 $n$ 개의 근이 양근 안에 있다" 가 Cauchy 다항식의 양근에 관한 정리다. $k=0$ 이면 같은 논법이 근의 하한을 준다. Pellet 정리는 그 사이의 $k$ 에서 근을 크기에 따라 두 무리로 가른다.
 

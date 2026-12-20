@@ -16,7 +16,7 @@ $T$ 는 상반평면에 맞춰 찾은 식이다. 반달 모양이나 한 선분�
 
 $\mathbb D=\lbrace z\in\mathbb C:\vert z\vert\lt 1\rbrace$ 라 쓴다. 영역 안의 모든 닫힌 경로가 영역 안에서 한 점으로 줄어들면 그 영역을 **단순연결(simply connected)** 이라 한다. 두 영역 사이에 전단사 정칙함수가 있으면 두 영역을 **등각동치(conformally equivalent)** 라 한다.
 
-Riemann 사상정리는 다음이다. $\Omega\subsetneq\mathbb C$ 가 공집합이 아닌 단순연결 영역이고 $z_0\in\Omega$ 이면, $f(z_0)=0$ 과 $f'(z_0)\gt 0$ 을 만족하는 전단사 [등각사상](conformal-mapping.md) $f:\Omega\to\mathbb D$ 가 유일하게 하나 있다[^1].
+Riemann 사상정리에 따르면, $\Omega\subsetneq\mathbb C$ 가 공집합이 아닌 단순연결 영역이고 $z_0\in\Omega$ 이면, $f(z_0)=0$ 과 $f'(z_0)\gt 0$ 을 만족하는 전단사 [등각사상](conformal-mapping.md) $f:\Omega\to\mathbb D$ 가 유일하게 하나 있다[^1].
 
 상반평면 $\Omega=\lbrace\mathrm{Im}\thinspace z\gt 0\rbrace$ 와 $z_0=i$ 에서는 직관 절의 $T$ 가 $T(i)=0$ 을 만족하지만 $T'(z)=2i/(z+i)^2$ 에서 $T'(i)=-i/2$ 이므로 둘째 조건을 만족하지 않는다. $f=iT$, 곧 $f(z)=i(z-i)/(z+i)$ 는 $f(i)=0$, $f'(i)=1/2\gt 0$ 이므로 이 정리의 사상이다. 정규화 조건 둘을 떼면 $e^{i\theta}T$ 처럼 $\mathbb D$ 의 자기동형을 합성한 것들이 모두 사상이 된다.
 
@@ -26,9 +26,9 @@ Riemann 사상정리는 다음이다. $\Omega\subsetneq\mathbb C$ 가 공집합�
 
 $\Omega$ 가 단순연결이고 $g$ 가 $\Omega$ 에서 정칙이며 영점이 없으면 $g=h^2$ 인 정칙함수 $h$ 가 $\Omega$ 에 있다.
 
-증명의 요지. $g'/g$ 는 $\Omega$ 에서 정칙이고, 단순연결 영역에서 정칙함수의 닫힌 경로 적분이 사라지므로 원시함수 $L$ 을 갖는다. $(ge^{-L})'=0$ 이므로 $g=ce^{L}$ 이고 상수 $c$ 를 $L$ 에 흡수하면 $g=e^{L}$ 이다. $h=e^{L/2}$ 를 잡는다.
+증명은 $g'/g$ 가 $\Omega$ 에서 정칙이라는 데서 시작한다. 단순연결 영역에서 정칙함수의 닫힌 경로 적분이 사라지므로 $g'/g$ 는 원시함수 $L$ 을 갖는다. $(ge^{-L})'=0$ 이므로 $g=ce^{L}$ 이고 상수 $c$ 를 $L$ 에 흡수하면 $g=e^{L}$ 이다. $h=e^{L/2}$ 를 잡는다.
 
-증명에서 단순연결은 이 자리에만 쓰인다. 구멍이 있는 영역에서는 $g(z)=z$ 가 반례다. 원환에서 $z$ 의 정칙 제곱근은 없다.
+증명에서 단순연결은 이 단계에만 쓰인다. 구멍이 있는 영역에서는 $g(z)=z$ 가 반례다. 원환에서 $z$ 의 정칙 제곱근은 없다.
 
 ## 극값 문제
 
@@ -42,17 +42,19 @@ $h(z_1)=-h(z_2)$ 를 제곱해도 $z_1=z_2$ 가 나오고 그때 $h(z_1)=0$ 인�
 
 $\mathcal F$ 의 함수는 모두 $\vert f\vert\lt 1$ 이므로 $\mathcal F$ 는 국소 유계이고, [Montel 정리](montel-theorem.md)에 따라 정규족이다. Cauchy 추정(Cauchy estimate)에서 $M\lt\infty$ 가 나온다.
 
-$\vert f_n'(z_0)\vert\to M$ 인 수열 $(f_n)\subset\mathcal F$ 에서 국소 균등수렴하는 부분열을 뽑아 극한 $f$ 를 얻는다. 극한은 정칙이고 $f'(z_0)=M\gt 0$ 이므로 상수가 아니다. [Hurwitz 정리](hurwitz-theorem.md)에 따르면 단사 정칙함수열의 비상수 극한은 단사이고, $\vert f\vert\le 1$ 과 [최대값 원리](maximum-principle.md)가 $f(\Omega)\subseteq\mathbb D$ 를 준다. 그래서 $f\in\mathcal F$ 이고 $\vert f'(z_0)\vert=M$ 이다.
+$\vert f_n'(z_0)\vert\to M$ 인 수열 $(f_n)\subset\mathcal F$ 에서 국소 균등수렴하는 부분열을 뽑아 극한 $f$ 를 얻는다. 극한은 정칙이고 $\vert f'(z_0)\vert=M\gt 0$ 이므로 상수가 아니다. [Hurwitz 정리](hurwitz-theorem.md)에 따르면 단사 정칙함수열의 비상수 극한은 단사이고, $\vert f\vert\le 1$ 과 [최대값 원리](maximum-principle.md)가 $f(\Omega)\subseteq\mathbb D$ 를 준다. 그래서 $f\in\mathcal F$ 이고 $\vert f'(z_0)\vert=M$ 이다.
 
 ## 극대원의 전사성
 
 $f$ 가 전사가 아니라 하고 $w_0\in\mathbb D\setminus f(\Omega)$ 를 잡는다. $c\in\mathbb D$ 마다 $\varphi_c(z)=(z-c)/(1-\bar cz)$ 는 $\mathbb D$ 의 자기동형이다.
 
-$\varphi_{w_0}\circ f$ 는 $\Omega$ 에서 영점이 없으므로 보조정리가 정칙 제곱근 $g$ 를 주고, $g$ 는 단사인 함수의 제곱근이므로 단사다. $F=\varphi_{g(z_0)}\circ g$ 는 $\mathcal F$ 에 들고
+$\varphi_{w_0}\circ f$ 는 $\Omega$ 에서 영점이 없으므로 보조정리가 정칙 제곱근 $g$ 를 주고, $g$ 는 단사인 함수의 제곱근이므로 단사다. $F=\varphi_{g(z_0)}\circ g$ 는 $\mathcal F$ 에 들고, 그 도함수는 다음 등식을 만족한다.
 
-$$\vert F'(z_0)\vert=\frac{1+\vert w_0\vert}{2\sqrt{\vert w_0\vert}}\thinspace M$$
+$$
+\vert F'(z_0)\vert=\frac{1+\vert w_0\vert}{2\sqrt{\vert w_0\vert}}\thinspace M
+$$
 
-이다. $\varphi_c'(0)=1-\vert c\vert^2$ 와 $\varphi_c'(c)=1/(1-\vert c\vert^2)$ 를 $g^2=\varphi_{w_0}\circ f$ 의 양변을 미분한 식에 넣어 얻는다. $0\lt t\lt 1$ 이면 $1+t\gt 2\sqrt t$ 이므로 $\vert F'(z_0)\vert\gt M$ 이고 $M$ 의 정의에 모순이다. 따라서 $f$ 는 $\mathbb D$ 위로 전사다.
+이 등식은 $\varphi_c'(0)=1-\vert c\vert^2$ 와 $\varphi_c'(c)=1/(1-\vert c\vert^2)$ 를 $g^2=\varphi_{w_0}\circ f$ 의 양변을 미분한 식에 넣어 얻는다. $0\lt t\lt 1$ 이면 $1+t\gt 2\sqrt t$ 이므로 $\vert F'(z_0)\vert\gt M$ 이고 $M$ 의 정의에 모순이다. 따라서 $f$ 는 $\mathbb D$ 위로 전사다.
 
 도함수를 키우는 이 조작을 Koebe 사상(Koebe map)이라 한다. 제곱근이 원판의 상을 넓히고 자기동형이 중심을 원점으로 옮긴다.
 
@@ -68,17 +70,19 @@ Riemann 구면 $\widehat{\mathbb C}$ 까지 넣으면 단순연결 영역의 등
 
 ## 경계 대응
 
-$\partial\Omega$ 가 [Jordan 곡선](jordan-curve-theorem.md)이면 [Carathéodory–Torhorst 정리](caratheodory-torhorst-theorem.md)로 Riemann 사상은 $\overline\Omega$ 에서 $\overline{\mathbb D}$ 로 가는 위상동형으로 확장된다[^2]. 경계에서의 값이 정해지므로 원판에서 푼 경계값 문제를 $\Omega$ 로 옮길 수 있다.
+$\partial\Omega$ 가 [Jordan 곡선](jordan-curve-theorem.md)이면 [Carathéodory–Torhorst 정리](caratheodory-torhorst-theorem.md)로 Riemann 사상은 $\overline\Omega$ 에서 $\overline{\mathbb D}$ 로 가는 위상동형으로 확장된다[^2]. 경계 위의 값이 정해지므로 원판에서 푼 경계값 문제를 $\Omega$ 로 옮길 수 있다.
 
-경계가 Jordan 곡선이 아니면 위상동형으로 확장되지 않을 수 있다. 한 선분을 떼어낸 원판에서는 떼어낸 선분의 양쪽 변이 경계의 서로 다른 두 호에 대응하므로, 사상이 경계까지 단사로 늘어나지 않는다.
+경계가 Jordan 곡선이 아니면 위상동형으로 확장되지 않을 수 있다. 한 선분을 떼어낸 원판에서는 떼어낸 선분의 양쪽 변이 단위원의 서로 다른 두 호에 대응한다. 그래서 $\mathbb D$ 에서 $\Omega$ 로 가는 역사상은 경계까지 연속으로 늘어나지만 단사가 아니다.
 
 ## Schwarz–Christoffel 공식
 
-다각형 영역에서는 [Schwarz–Christoffel 공식](schwarz-christoffel-formula.md)으로 식이 적분꼴로 나온다.
+다각형 영역에서는 [Schwarz–Christoffel 공식](schwarz-christoffel-formula.md)으로 사상이 다음 적분꼴로 나온다.
 
-$$f(z)=A+C\int_0^z\prod_{k=1}^{n}(\zeta-x_k)^{\alpha_k-1}\thinspace d\zeta$$
+$$
+f(z)=A+C\int_0^z\prod(\zeta-x_k)^{\alpha_k-1}\thinspace d\zeta
+$$
 
-이 사상은 상반평면을 내각이 $\pi\alpha_k$ 인 $n$ 각형으로 옮긴다. $x_k$ 는 꼭짓점에 대응하는 실축 위의 점이고, 그 위치는 변의 길이가 정하는 초월방정식의 해다. 길이를 지정하면 $x_k$ 를 수치로만 구한다.
+곱은 $k=1,\dots,n$ 에 걸친다. 이 사상은 상반평면을 내각이 $\pi\alpha_k$ 인 $n$ 각형으로 옮긴다. $x_k$ 는 꼭짓점에 대응하는 실축 위의 점이고, 그 위치는 변의 길이가 정하는 초월방정식의 해다. 길이를 지정하면 $x_k$ 를 수치로만 구한다.
 
 # 활용
 
