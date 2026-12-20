@@ -16,7 +16,7 @@
 
 ## 공변미분
 
-벡터다발 $\pi\colon E\to M$ 위의 **접속**은 벡터장 $X$ 와 단면 $s$ 에 단면 $\nabla_X s$ 를 대응시키는 사상으로, 다음 셋을 만족한다.[^1]
+벡터다발 $\pi\colon E\to M$ 위의 **접속**은 벡터장 $X$ 와 단면 $s$ 에 단면 $\nabla_X s$ 를 대응시키는 사상으로, 다음 셋을 만족한다[^1].
 
 - $X$ 에 대해 함수 계수로 선형이다. $\nabla_{fX+gY}s=f\thinspace\nabla_X s+g\thinspace\nabla_Y s$ 다.
 - $s$ 에 대해 덧셈을 보존한다.
@@ -26,50 +26,56 @@ $\nabla_X s$ 를 $X$ 방향의 **공변미분(covariant derivative)** 이라 한
 
 ## 접속계수
 
-국소 자명화 위의 틀 $\lbrace e_1,\dots,e_r\rbrace$ 과 좌표 $(x^1,\dots,x^n)$ 을 고정한다. **접속계수(connection coefficients)** $\Gamma^b\_{ia}$ 는 기저의 공변미분을 다시 기저로 적은 성분이다.
+국소 자명화 위의 틀 $\lbrace e_1,\dots,e_r\rbrace$ 과 좌표 $(x^1,\dots,x^n)$ 을 고정한다. **접속계수(connection coefficients)** $\Gamma^b_{ia}$ 는 기저의 공변미분을 다시 기저로 적은 성분이고, 다음 식으로 정한다.
 
 $$
-\nabla_{\partial_i}e_a=\sum_b \Gamma^b\_{ia}\thinspace e_b
+\nabla_{\partial_i}e_a=\sum\Gamma^b_{ia}\thinspace e_b
 $$
 
-단면 $s=\sum_a s^a e_a$ 의 공변미분은 성분의 미분에 이 계수가 붙은 항을 더한 것이다.
+합은 $b$ 에 걸친다. 단면 $s$ 의 성분을 $s^a$ 라 하면, 공변미분은 성분의 미분에 이 계수를 곱한 항을 더한 다음 식이다.
 
 $$
-\nabla_{\partial_i}s=\sum_b\Bigl(\partial_i s^b+\sum_a \Gamma^b\_{ia}\thinspace s^a\Bigr)e_b
+\nabla_{\partial_i}s=\sum\Bigl(\partial_i s^b+\sum\Gamma^b_{ia}\thinspace s^a\Bigr)e_b
 $$
 
-평면의 접속을 극좌표 틀 $(\partial_r,\partial_\theta)$ 로 적으면 $\nabla_{\partial_r}\partial_r=0$, $\nabla_{\partial_r}\partial_\theta=\nabla_{\partial_\theta}\partial_r=(1/r)\thinspace\partial_\theta$, $\nabla_{\partial_\theta}\partial_\theta=-r\thinspace\partial_r$ 이다. 0 이 아닌 계수는 $\Gamma^\theta\_{r\theta}=\Gamma^\theta\_{\theta r}=1/r$ 과 $\Gamma^r\_{\theta\theta}=-r$ 뿐이다. 직관 절의 $\partial_x$ 에 둘째 식을 쓰면 $\theta$ 성분이 $\sin\theta/r^2+(1/r)(-\sin\theta/r)=0$, $r$ 성분이 $0$ 이다.
+바깥 합은 $b$ 에, 안쪽 합은 $a$ 에 걸친다. 평면의 접속을 극좌표 틀 $(\partial_r,\partial_\theta)$ 로 적으면 $\nabla_{\partial_r}\partial_r=0$, $\nabla_{\partial_r}\partial_\theta=\nabla_{\partial_\theta}\partial_r=(1/r)\thinspace\partial_\theta$, $\nabla_{\partial_\theta}\partial_\theta=-r\thinspace\partial_r$ 이다. 0 이 아닌 계수는 $\Gamma^\theta_{r\theta}=\Gamma^\theta_{\theta r}=1/r$ 과 $\Gamma^r_{\theta\theta}=-r$ 뿐이다. 직관 절의 $\partial_x$ 에 둘째 식을 쓰면 $\theta$ 성분이 $\sin\theta/r^2+(1/r)(-\sin\theta/r)=0$, $r$ 성분이 $0$ 이다.
 
-접속계수를 [행렬](matrices.md)값 1형식 $A=(A^b\_a)$, $A^b\_a=\sum_i \Gamma^b\_{ia}\thinspace dx^i$ 로 묶으면 접속은 $\nabla=d+A$ 꼴이고, 이 $A$ 를 **접속형식(connection form)** 이라 한다. 여기서 1형식은 [미분형식](differential-forms.md)의 차수 1 인 것이다. 극좌표 틀에서는 $A^r\_r=0$, $A^r\_\theta=-r\thinspace d\theta$, $A^\theta\_r=d\theta/r$, $A^\theta\_\theta=dr/r$ 이다.
+접속계수를 [행렬](matrices.md)값 1형식 $A=(A^b_a)$ 로 묶는다. $A^b_a$ 는 $\Gamma^b_{ia}\thinspace dx^i$ 를 $i$ 에 대해 더한 것이다. 그러면 접속은 $\nabla=d+A$ 꼴이고, 이 $A$ 를 **접속형식(connection form)** 이라 한다. 여기서 1형식은 [미분형식](differential-forms.md)의 차수 1 인 것이다. 극좌표 틀에서는 $A^r_r=0$, $A^r_\theta=-r\thinspace d\theta$, $A^\theta_r=d\theta/r$, $A^\theta_\theta=dr/r$ 이다.
 
 ## 접속형식의 변환
 
-틀을 $e'\_a=\sum_b h^b\_a e_b$ 로 바꾸면 접속형식은 다음으로 바뀐다. 여기서 $h$ 는 가역행렬값 함수다.
+새 틀 $f_a$ 가 옛 틀의 결합으로 $h^b_a e_b$ 를 $b$ 에 대해 더한 것이라 하자. 여기서 $h$ 는 가역행렬값 함수다. 틀을 바꾸면 접속형식은 다음 식으로 바뀐다.
 
 $$
 A'=h^{-1}Ah+h^{-1}\thinspace dh
 $$
 
-평면에서 직교좌표 틀 $(\partial_x,\partial_y)$ 의 접속형식은 $A=0$ 이다. 극좌표 틀로 가는 행렬 $h$ 와 $h^{-1}dh$ 를 계산한 결과는 다음과 같다. 오른쪽이 위의 극좌표 접속형식이다.
+평면에서 직교좌표 틀 $(\partial_x,\partial_y)$ 의 접속형식은 $A=0$ 이다. 극좌표 틀로 가는 행렬 $h$ 와 $h^{-1}dh$ 를 계산하면 다음 두 식이 나온다. 아래쪽이 위의 극좌표 접속형식이다.
 
 $$
-h=\begin{pmatrix}\cos\theta&-r\sin\theta\cr \sin\theta&r\cos\theta\end{pmatrix},\qquad h^{-1}dh=\begin{pmatrix}0&-r\thinspace d\theta\cr d\theta/r&dr/r\end{pmatrix}
+\begin{gathered}
+h=\begin{pmatrix}\cos\theta&-r\sin\theta\cr \sin\theta&r\cos\theta\end{pmatrix}\cr
+h^{-1}dh=\begin{pmatrix}0&-r\thinspace d\theta\cr d\theta/r&dr/r\end{pmatrix}
+\end{gathered}
 $$
 
 ## 평행이동
 
-곡선 $\gamma\colon\lbrack 0,1\rbrack\to M$ 을 따르는 단면 $s$ 가 $\nabla_{\dot\gamma}s=0$ 을 만족하면 $\gamma$ 를 따라 **평행(parallel)** 하다고 한다. 좌표에서 이 조건은 성분에 대한 1계 선형 [상미분방정식](ordinary-differential-equations.md)이다.
+곡선 $\gamma\colon\lbrack 0,1\rbrack\to M$ 을 따르는 단면 $s$ 가 $\nabla_{\dot\gamma}s=0$ 을 만족하면 $\gamma$ 를 따라 **평행(parallel)** 하다고 한다. 좌표에서 이 조건은 성분에 대한 다음 1계 선형 [상미분방정식](ordinary-differential-equations.md)이다.
 
 $$
-\dot s^b(t)+\sum_{i,a}\Gamma^b\_{ia}(\gamma(t))\thinspace\dot\gamma^i(t)\thinspace s^a(t)=0
+\dot s^b(t)+\sum\Gamma^b_{ia}(\gamma(t))\thinspace\dot\gamma^i(t)\thinspace s^a(t)=0
 $$
 
-초깃값 $s(0)\in E_{\gamma(0)}$ 마다 해가 유일하게 있고 해가 초깃값에 선형으로 의존하므로, 선형동형 $P_\gamma\colon E_{\gamma(0)}\to E_{\gamma(1)}$ 이 정해진다. 이것이 $\gamma$ 를 따르는 **평행이동(parallel transport)** 이다.
+합은 $i$ 와 $a$ 에 걸친다. 초깃값 $s(0)\in E_{\gamma(0)}$ 마다 해가 유일하게 있고 해가 초깃값에 선형으로 의존하므로, 선형동형 $P_\gamma\colon E_{\gamma(0)}\to E_{\gamma(1)}$ 이 정해진다. 이것이 $\gamma$ 를 따르는 **평행이동(parallel transport)** 이다.
 
-평면의 단위원 $\gamma(t)=(r,\theta)=(1,2\pi t)$ 에서 $\dot\gamma=2\pi\thinspace\partial_\theta$ 다. $\partial_x$ 의 성분 $s^r=\cos 2\pi t$, $s^\theta=-\sin 2\pi t$ 를 넣으면 $r$ 성분과 $\theta$ 성분은 다음과 같다.
+평면의 단위원 $\gamma(t)=(r,\theta)=(1,2\pi t)$ 에서 $\dot\gamma=2\pi\thinspace\partial_\theta$ 다. $\partial_x$ 의 성분 $s^r=\cos 2\pi t$, $s^\theta=-\sin 2\pi t$ 를 넣으면 $r$ 성분과 $\theta$ 성분은 다음 두 식이 된다.
 
 $$
-\begin{aligned}\dot s^r+2\pi\Gamma^r\_{\theta\theta}s^\theta&=-2\pi\sin 2\pi t+2\pi\sin 2\pi t=0\cr \dot s^\theta+2\pi\Gamma^\theta\_{\theta r}s^r&=-2\pi\cos 2\pi t+2\pi\cos 2\pi t=0\end{aligned}
+\begin{gathered}
+\dot s^r+2\pi\Gamma^r_{\theta\theta}s^\theta=-2\pi\sin 2\pi t+2\pi\sin 2\pi t=0\cr
+\dot s^\theta+2\pi\Gamma^\theta_{\theta r}s^r=-2\pi\cos 2\pi t+2\pi\cos 2\pi t=0
+\end{gathered}
 $$
 
 따라서 $\partial_x$ 는 원을 따라 평행하다.
@@ -88,13 +94,13 @@ $$
 T(X,Y)=\nabla_X Y-\nabla_Y X-\lbrack X,Y\rbrack
 $$
 
-좌표에서 $T$ 의 성분은 $\Gamma^k\_{ij}-\Gamma^k\_{ji}$ 다. 평면의 접속을 극좌표로 적은 계수는 $\Gamma^\theta\_{r\theta}=\Gamma^\theta\_{\theta r}$ 이므로 비틀림이 $0$ 이다.
+좌표에서 $T$ 의 성분은 $\Gamma^k_{ij}-\Gamma^k_{ji}$ 다. 평면의 접속을 극좌표로 적은 계수는 $\Gamma^\theta_{r\theta}=\Gamma^\theta_{\theta r}$ 이므로 비틀림이 $0$ 이다.
 
 # 성질
 
 ## 공변미분의 국소성
 
-첫 조건으로 $\nabla_X s\vert_p$ 는 $X_p$ 에만 의존한다. $X_p=0$ 이면 $p$ 근방에서 $X=\sum_i f_iY_i$, $f_i(p)=0$ 으로 쓸 수 있으므로 $\nabla_X s\vert_p=\sum_i f_i(p)\thinspace\nabla_{Y_i}s\vert_p=0$ 이다. 셋째 조건 때문에 $s$ 에 대해서는 그렇지 않고, $\nabla_X s\vert_p$ 에는 $p$ 근방의 $s$ 의 값이 관여한다.
+첫 조건으로 점 $p$ 에서 $\nabla_X s$ 의 값은 $X_p$ 에만 의존한다. $X_p=0$ 이면 $p$ 근방에서 $X$ 를 $p$ 에서 $0$ 인 함수 $f_i$ 와 벡터장 $Y_i$ 의 곱의 합으로 쓸 수 있으므로, 첫 조건으로 점 $p$ 의 값이 $0$ 이다. 셋째 조건 때문에 $s$ 에 대해서는 그렇지 않고, $p$ 에서 $\nabla_X s$ 의 값에는 $p$ 근방의 $s$ 의 값이 관여한다.
 
 ## 접속형식과 비틀림의 변환
 
@@ -106,19 +112,19 @@ $$
 
 모든 벡터다발은 접속을 갖고, 접속 전체는 $\mathrm{End}(E)$ 값 1형식의 벡터 공간 위의 아핀 공간(affine space)이다.
 
-국소 자명화 $U_\alpha$ 마다 성분별 미분 $d$ 가 접속이고, [단위분할](partitions-of-unity.md) $\lbrace\rho_\alpha\rbrace$ 로 $\nabla=\sum_\alpha\rho_\alpha\nabla^\alpha$ 를 만들면 $\sum_\alpha\rho_\alpha=1$ 이므로 Leibniz 규칙이 보존된다. 두 접속의 차이 $\nabla-\nabla'$ 는 $(Xf)s$ 항이 상쇄되어 $s$ 에 대해 함수 계수로 선형이고, 따라서 $\mathrm{End}(E)$ 값 1형식이다.
+국소 자명화 $U_\alpha$ 마다 성분별 미분 $d$ 가 접속이다. [단위분할](partitions-of-unity.md) $\lbrace\rho_\alpha\rbrace$ 로 각 국소 접속에 $\rho_\alpha$ 를 곱해 더하면, $\rho_\alpha$ 의 합이 $1$ 이므로 Leibniz 규칙이 보존된다. 두 접속의 차이 $\nabla-\nabla'$ 는 $(Xf)s$ 항이 상쇄되어 $s$ 에 대해 함수 계수로 선형이고, 따라서 $\mathrm{End}(E)$ 값 1형식이다.
 
 ## 공변미분과 평행이동의 동등성
 
 접속은 평행이동 족으로 결정되고, 평행이동 족은 접속으로 결정된다.
 
-접속에서 평행이동은 위 상미분방정식의 해로 나온다. 거꾸로 평행이동이 주어지면, $X_p=\dot\gamma(0)$ 인 곡선 $\gamma$ 와 $\gamma$ 를 따르는 평행이동 $P_t\colon E_p\to E_{\gamma(t)}$ 에 대해 다음이 공변미분이다.
+접속에서 평행이동은 위 상미분방정식의 해로 나온다. 거꾸로 평행이동이 주어지면, $X_p=\dot\gamma(0)$ 인 곡선 $\gamma$ 와 $\gamma$ 를 따르는 평행이동 $P_t\colon E_p\to E_{\gamma(t)}$ 에 대해 다음 극한이 공변미분이다.
 
 $$
-\nabla_X s\vert_p=\lim_{t\to 0}\frac{P_t^{-1}s(\gamma(t))-s(p)}{t}
+\nabla_X s\vert_p=\lim\frac{P_t^{-1}s(\gamma(t))-s(p)}{t}
 $$
 
-평행이동이 선형동형이므로 우변은 $E_p$ 의 원소이고, $P_t$ 가 $t$ 에 매끄럽게 의존하므로 극한이 존재한다. Leibniz 규칙은 $P_t^{-1}(f(\gamma(t))s(\gamma(t)))$ 를 $f$ 와 $s$ 의 몫으로 쪼개면 나온다.
+극한은 $t\to 0$ 이다. 평행이동이 선형동형이므로 우변은 $E_p$ 의 원소이고, $P_t$ 가 $t$ 에 매끄럽게 의존하므로 극한이 존재한다. Leibniz 규칙은 $P_t^{-1}(f(\gamma(t))s(\gamma(t)))$ 를 $f$ 와 $s$ 의 몫으로 쪼개면 나온다.
 
 ## Levi-Civita 접속의 유일성
 
@@ -126,7 +132,7 @@ Riemann [다양체](manifolds.md) $(M,g)$ 에서 계량과 양립하고 비틀�
 
 여기서 계량과 양립한다는 것은 $Xg(Y,Z)=g(\nabla_X Y,Z)+g(Y,\nabla_X Z)$ 라는 뜻이다. 유일한 접속이 [Riemann 계량](riemannian-metrics.md) 문서의 Levi-Civita 접속(Levi-Civita connection)이고, 그 좌표 성분이 Christoffel 기호(Christoffel symbols)다. 평면의 접속은 표준 계량의 Levi-Civita 접속이고, 극좌표 계수 $1/r$ 과 $-r$ 이 계량 $dr^2+r^2d\theta^2$ 의 Christoffel 기호다.
 
-계량 양립 조건을 $Xg(Y,Z)$, $Yg(Z,X)$, $Zg(X,Y)$ 세 자리에 적고 앞의 둘을 더해 셋째를 빼면, 비틀림이 없다는 조건으로 $\nabla_Y Z-\nabla_Z Y$ 를 $\lbrack Y,Z\rbrack$ 로 바꿀 수 있어 좌변에 $g(\nabla_X Y,Z)$ 만 두 번 남는다.
+계량 양립 조건을 $Xg(Y,Z)$, $Yg(Z,X)$, $Zg(X,Y)$ 세 식으로 적고 앞의 둘을 더해 셋째를 빼면, 비틀림이 없다는 조건으로 $\nabla_Y Z-\nabla_Z Y$ 를 $\lbrack Y,Z\rbrack$ 로 바꿀 수 있어 좌변에 $g(\nabla_X Y,Z)$ 만 두 번 남는다. 그 결과가 다음 식이다.
 
 $$
 2g(\nabla_X Y,Z)=Xg(Y,Z)+Yg(X,Z)-Zg(X,Y)+g(\lbrack X,Y\rbrack,Z)-g(\lbrack X,Z\rbrack,Y)-g(\lbrack Y,Z\rbrack,X)
@@ -147,10 +153,10 @@ $$
 - [측지선](geodesics.md)은 속도장이 자기 자신을 따라 평행인 곡선, 곧 $\nabla_{\dot\gamma}\dot\gamma=0$ 인 곡선으로 정의된다. 좌표에서 접속계수가 들어간 2계 상미분방정식이 되고, 그 해의 유일성이 지수사상(exponential map)을 준다.
 - Riemann 곡률 텐서(Riemann curvature tensor)는 접다발 위 Levi-Civita 접속의 곡률이다. 계량이 접속을 하나 정하고 그 접속이 곡률을 정한다.
 - [특성류](characteristic-classes.md)를 Chern–Weil 이론(Chern–Weil theory)이 곡률 2형식의 불변 다항식으로 적는다. 접속을 바꾸면 그 형식이 완전형식만큼 달라지므로 [de Rham 코호몰로지](de-rham-cohomology.md)류는 접속의 선택에 의존하지 않는다.
-- [Chern–Simons 이론](chern-simons.md)의 작용은 접속형식 $A$ 의 다항식 $\mathrm{tr}(A\wedge dA+\tfrac{2}{3}A\wedge A\wedge A)$ 를 적분한 것이다. 틀을 바꾸면 적분값이 정수만큼 변하므로 계수를 정수로 잡는다.
-- [Hodge 이론](hodge-theory.md)과 [지표 정리](index-theorem.md)가 다발 위 타원 작용소를 접속으로 만든다. 공변미분을 외미분 자리에 넣어 꼬인 de Rham 복합체(twisted de Rham complex)와 [Dirac 작용소](dirac-operator.md)를 세운다.
+- [Chern–Simons 이론](chern-simons.md)의 작용은 접속형식 $A$ 의 다항식 $\mathrm{tr}(A\wedge dA+(2/3)A\wedge A\wedge A)$ 를 적분한 것이다. 틀을 바꾸면 적분값이 정수만큼 변하므로 계수를 정수로 잡는다.
+- [Hodge 이론](hodge-theory.md)과 [지표 정리](index-theorem.md)가 다발 위 타원 작용소를 접속으로 만든다. 외미분 대신 공변미분을 넣어 꼬인 de Rham 복합체(twisted de Rham complex)와 [Dirac 작용소](dirac-operator.md)를 세운다.
 
-[^1]: Shoshichi Kobayashi and Katsumi Nomizu, *Foundations of Differential Geometry*, Vol. 1, Wiley (1963), Ch. II–III. 접속의 공리, 평행이동과의 대응, 비틀림과 홀로노미가 이 두 장에 있다.
+[^1]: Shoshichi Kobayashi and Katsumi Nomizu, *Foundations of Differential Geometry*, Vol. 1, Wiley (1963), Ch. II–III. 접속의 공리, 접속과 평행이동이 서로를 정하는 관계, 비틀림과 홀로노미가 이 두 장에 있다.
 
 # 연관 문서
 

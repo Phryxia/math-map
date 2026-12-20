@@ -22,7 +22,7 @@ $$
 
 ## Schur 변환
 
-$p(z)=\sum_{k=0}^nb_kz^k$ 에 대해 $p^\ast(z)=\sum_{k=0}^n\overline{b_{n-k}}\thinspace z^k$ 로 둔다. **Schur 변환(Schur transform)** 은 다음 다항식이다.
+$z^k$ 의 계수가 $b_k$ 인 $n$ 차 다항식 $p$ 에 대해, $z^k$ 의 계수가 $\overline{b_{n-k}}$ 인 다항식을 $p^\ast$ 로 둔다. **Schur 변환(Schur transform)** 은 다음 다항식이다.
 
 $$
 Tp(z)=\overline{b_0}\thinspace p(z)-b_n\thinspace p^\ast(z)
@@ -43,13 +43,15 @@ $p$ 의 단위원판 검사는 $T^kp$ 의 상수항 $\gamma_k=T^kp(0)$ 을 $k=1,
 
 ## 원판 줄이기
 
-원판 $D(c,r)=\lbrace z:\lvert z-c\rvert\lt r\rbrace$ 에 근이 있다고 하자. Lehmer–Schur 알고리즘의 한 단계는 다음이다.[^1]
+원판 $D(c,r)=\lbrace z:\lvert z-c\rvert\lt r\rbrace$ 에 근이 있다고 하자. Lehmer–Schur 알고리즘의 한 단계는 다음 두 단계다[^1].
 
 1. $D(c,r/2)$ 를 검사한다. 근이 있으면 그 원판으로 간다.
 2. 없으면 근은 고리 $r/2\le\lvert z-c\rvert\lt r$ 에 있다. 고리를 아래의 원판 여덟 개로 덮고 차례로 검사해, 근이 있는 첫 원판으로 간다.
 
+$\rho=3/(4\cos(\pi/8))=0.8118$ 로 두면 덮개 원판은 $k=0,\dots,7$ 에 대해 다음 원판이다.
+
 $$
-D\left(c+\rho\thinspace r\thinspace e^{2\pi ik/8},\thinspace\tfrac{5}{12}r\right),\qquad\rho=\frac{3}{4\cos(\pi/8)}=0.8118,\qquad k=0,\dots,7
+D\left(c+\rho\thinspace r\thinspace e^{2\pi ik/8},\thinspace 5r/12\right)
 $$
 
 중심까지의 거리 $\rho r$ 은 덮개 원판의 중심에서 고리 조각의 네 모서리까지의 거리가 같아지도록 정한 것이다. 그 거리는 $0.399r$ 이고, 반지름 $5r/12=0.417r$ 이 이를 넘으므로 여덟 원판이 고리를 덮는다.
@@ -83,17 +85,15 @@ function lehmerSchur(hasRoot, c, r, steps) {
 
 ## 검사의 정당성
 
-정리. $\gamma_1\lt 0$ 이면 $p$ 는 단위원판 안에 근을 갖는다. $\gamma_1\gt 0$ 이면 $p$ 와 $Tp$ 는 단위원판 안의 근의 개수가 같다.[^2]
+$\gamma_1\lt 0$ 이면 $p$ 는 단위원판 안에 근을 갖는다. $\gamma_1\gt 0$ 이면 $p$ 와 $Tp$ 는 단위원판 안의 근의 개수가 같다[^2].
 
-증명의 요지. 근의 곱의 절댓값은 $\lvert b_0/b_n\rvert$ 이고, $\gamma_1\lt 0$ 이면 이것이 $1$ 보다 작으므로 절댓값이 $1$ 보다 작은 근이 있다. 단위원 위에서는 $\lvert p^\ast(z)\rvert=\lvert p(z)\rvert$ 이다. $\gamma_1\gt 0$ 이면 단위원 위에서 $\lvert b_np^\ast\rvert\lt\lvert\overline{b_0}p\rvert$ 이므로, [Rouché 정리](rouche-theorem.md)로 $\overline{b_0}p$ 와 $Tp$ 는 단위원판 안의 근의 개수가 같다.
+증명은 근의 곱에서 시작한다. 근의 곱의 절댓값은 $\lvert b_0/b_n\rvert$ 이고, $\gamma_1\lt 0$ 이면 이것이 $1$ 보다 작으므로 절댓값이 $1$ 보다 작은 근이 있다. 단위원 위에서는 $\lvert p^\ast(z)\rvert=\lvert p(z)\rvert$ 이다. $\gamma_1\gt 0$ 이면 단위원 위에서 $\lvert b_np^\ast\rvert\lt\lvert\overline{b_0}p\rvert$ 이므로, [Rouché 정리](rouche-theorem.md)로 $\overline{b_0}p$ 와 $Tp$ 는 단위원판 안의 근의 개수가 같다.
 
 $T^kp$ 가 $0$ 이 아닌 상수가 될 때까지 $\gamma$ 가 모두 양수이면, 근의 개수가 상수의 근의 개수 $0$ 과 같으므로 단위원판 안에 근이 없다. 실계수이고 모든 근이 안에 있는지 묻는 Jury 판정법은 같은 줄이기를 다른 물음에 쓴 것이다.
 
 ## 선형 수렴
 
-정리. $k$ 단계 뒤 근이 든 원판의 반지름은 $r_0/2^k$ 이하이고, 원판의 중심과 그 안의 근 사이의 거리도 그 이하다.
-
-증명의 요지. 한 단계는 반지름을 $1/2$ 배나 $5/12$ 배로 줄인다.
+$k$ 단계 뒤 근이 든 원판의 반지름은 $r_0/2^k$ 이하이고, 원판의 중심과 그 안의 근 사이의 거리도 그 이하다. 한 단계가 반지름을 $1/2$ 배나 $5/12$ 배로 줄이기 때문이다.
 
 수렴은 선형이다. 한 단계의 검사는 많아야 아홉 번이라 차수 $n$ 의 다항식에서 한 단계는 $O(n^2)$ 연산이다. 직관 절의 예에서 열네 단계의 반지름은 $2\cdot(5/12)^8(1/2)^6=3\times10^{-5}$ 이고, 중심과 실근의 거리는 $2.0\times10^{-5}$ 이다.
 
@@ -108,6 +108,7 @@ $T^kp$ 가 $0$ 이 아닌 상수가 될 때까지 $\gamma$ 가 모두 양수이�
 - 근 찾기의 분담. [Jenkins–Traub 알고리즘](jenkins-traub-algorithm.md)과 [Durand–Kerner 법](durand-kerner-method.md)은 근 근처에서 빠르지만 수렴을 보장하는 원판을 주지 않는다. 이 알고리즘은 느리지만 근이 든 원판을 단계마다 준다.
 
 [^1]: D. H. Lehmer, A machine method for solving polynomial equations, Journal of the ACM 8 (1961), 151–162.
+
 [^2]: P. Henrici, Applied and Computational Complex Analysis, Vol. 1, Wiley (1974), §6.10.
 
 # 연관 문서

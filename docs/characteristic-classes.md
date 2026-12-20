@@ -26,7 +26,7 @@
 - Whitney 합 공식(Whitney sum formula): $c(E \oplus F) = c(E)\thinspace c(F)$
 - 정규화: $\mathbb{CP}^1$ 위 동어반복 선다발(tautological line bundle) $\gamma$ 에 대해 $c_1(\gamma)$ 가 $H^2(\mathbb{CP}^1;\mathbb Z) \cong \mathbb Z$ 의 생성원의 음수
 
-$E$ 의 계수가 $r$ 이면 전 Chern 류를 다음과 같이 쓴다.
+$E$ 의 계수가 $r$ 이면 전 Chern 류를 다음 식으로 쓴다.
 
 $$
 c(E) = 1 + c_1(E) + \dots + c_r(E)
@@ -40,15 +40,15 @@ $\mathbb{CP}^1=S^2$ 의 접다발을 복소 선다발로 보면 $c_1(TS^2)$ 는 
 
 ## Chern–Weil 사상
 
-$E$ 에 [접속](connection.md) $\nabla$ 를 주고 [곡률](curvature.md) 2형식을 $F$ 라 한다. $\mathrm{GL}\_r$ 의 켤레 작용에서 불변인 다항식(invariant polynomial) $P$ 에 대해 $P(F)$ 는 $M$ 위의 [미분형식](differential-forms.md)이고, 그 [de Rham 코호몰로지](de-rham-cohomology.md)류를 대응시키는 사상을 **Chern–Weil 사상(Chern–Weil homomorphism)** 이라 한다.
+$E$ 에 [접속](connection.md) $\nabla$ 를 주고 [곡률](curvature.md) 2형식을 $F$ 라 한다. $\mathrm{GL}(r,\mathbb C)$ 의 켤레 작용에서 불변인 다항식(invariant polynomial) $P$ 에 대해 $P(F)$ 는 $M$ 위의 [미분형식](differential-forms.md)이고, 그 [de Rham 코호몰로지](de-rham-cohomology.md)류를 대응시키는 사상을 **Chern–Weil 사상(Chern–Weil homomorphism)** 이라 한다. 전 Chern 류는 이 사상으로 다음 류가 된다.
 
 $$
 c(E) \thinspace=\thinspace \left\lbrack \det\left(I + \frac{i}{2\pi}F\right)\right\rbrack
 $$
 
-$\det$ 를 차수별로 펼치면 $c_i(E)$ 가 곡률의 $i$ 차 불변 다항식으로 나온다. $c_1$ 은 $\frac{i}{2\pi}\mathrm{tr}(F)$ 의 류다.
+$\det$ 를 차수별로 펼치면 $c_i(E)$ 가 곡률의 $i$ 차 불변 다항식으로 나온다. $c_1$ 은 $(i/2\pi)\thinspace\mathrm{tr}(F)$ 의 류다.
 
-반지름 $1$ 인 구의 접다발을 복소 선다발로 보고 Levi-Civita 접속을 주면 $F=-iK\thinspace dA$ 이고 $K=1$ 이다. 그러면 $\frac{i}{2\pi}F=\frac{1}{2\pi}dA$ 이고 그 적분은 $4\pi/2\pi=2$ 로, 위의 $c_1(TS^2)$ 와 같다.
+반지름 $1$ 인 구의 접다발을 복소 선다발로 보고 Levi-Civita 접속을 주면 $F=-iK\thinspace dA$ 이고 $K=1$ 이다. 그러면 $(i/2\pi)F=dA/2\pi$ 이고 그 적분은 $4\pi/2\pi=2$ 로, 위의 $c_1(TS^2)$ 와 같다.
 
 # 성질
 
@@ -56,7 +56,7 @@ $\det$ 를 차수별로 펼치면 $c_i(E)$ 가 곡률의 $i$ 차 불변 다항�
 
 불변 다항식 $P$ 와 접속 $\nabla$ 에 대해 $P(F^{\nabla})$ 는 닫힌 형식이고, 그 코호몰로지류는 $\nabla$ 의 선택에 의존하지 않는다(Chern–Weil)[^2].
 
-닫힘은 Bianchi 항등식 $d_{\nabla}F = 0$ 과 $P$ 의 불변성에서 나온다. 두 접속 $\nabla_0, \nabla_1$ 의 차이는 다발 준동형이므로 $\nabla_t = (1-t)\nabla_0 + t\nabla_1$ 이 다시 접속이고, $\frac{d}{dt}P(F_t)$ 를 계산하면 완전형식이 된다. $t$ 에 대해 적분하면 두 류의 차가 완전형식의 류이므로 $0$ 이다.
+닫힘은 Bianchi 항등식 $d_{\nabla}F = 0$ 과 $P$ 의 불변성에서 나온다. 두 접속 $\nabla_0, \nabla_1$ 의 차이는 다발 준동형이므로 $\nabla_t = (1-t)\nabla_0 + t\nabla_1$ 이 다시 접속이고, $P(F_t)$ 를 $t$ 로 미분하면 완전형식이 된다. $t$ 에 대해 적분하면 두 류의 차가 완전형식의 류이므로 $0$ 이다.
 
 접속은 [단위분할](partitions-of-unity.md)로 언제나 존재하므로 이 정리로 특성류를 곡률에서 계산할 수 있다. 직관 절에서 구를 찌그러뜨려도 적분값이 그대로인 것이 이 정리의 예다.
 
@@ -80,7 +80,7 @@ Euler 류를 곡률로 쓴 것이 [Gauss–Bonnet 정리](gauss-bonnet.md)의 �
 
 # 활용
 
-- [지표 정리](index-theorem.md)의 우변이 특성류의 적분이다. [곱셈적 종수](multiplicative-genera.md)인 Todd 류와 $\hat A$ 류가 그 자리에 들어가고, 좌변의 해석적 지표와 같다는 것이 정리의 내용이다.
+- [지표 정리](index-theorem.md)의 우변이 특성류의 적분이다. [곱셈적 종수](multiplicative-genera.md)인 Todd 류와 $\hat A$ 류가 그 적분에 들어가고, 좌변의 해석적 지표와 같다는 것이 정리의 내용이다.
 - [Chern–Simons 이론](chern-simons.md)의 작용이 4차원 특성류 $\mathrm{tr}(F \wedge F)$ 의 원시함수다. 레벨의 양자화가 그 특성류의 적분이 정수라는 데서 나온다.
 - 게이지 이론에서 순간자 수가 $c_2$ 의 적분이다. 이 정수로 접속의 [모듈라이 공간](moduli-space.md)이 성분으로 나뉜다.
 - 복소 [대수다양체](algebraic-varieties.md)의 수치 불변량을 준다. Hirzebruch–Riemann–Roch 공식이 [층](sheaves.md) 코호몰로지의 교대합을 접다발과 층의 Chern 류로 계산한다.

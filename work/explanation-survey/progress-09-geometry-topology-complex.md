@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 231 / 347. 다음 문서는 232번 jury-criterion.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 241 / 347. 다음 문서는 242번 geodesic-comparison-theorems.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -239,6 +239,16 @@
 | root-locus | 전면 재작성: 첨자 표기, 다음과 같다 셋, qquad, 동치, 표시식 합 첨자, 다음이, 인라인 합, 각주 사이 빈 줄 |
 | routh-hurwitz-criterion | 전면 재작성: 첨자 표기 서른 넘게, qquad 셋, 다음이, 증명의 요지, 동치, 붙, 각주 사이 빈 줄 |
 | hermite-biehler-theorem | 다음이, 인라인 합, aligned 와 &, 정리 이름표, 동치, 증명의 요지, 인라인 곱, 에서의, 닿 |
+| jury-criterion | 전면 재작성: 첨자 표기, 동치 둘, 증명의 요지, qquad 를 gathered 로, 각주 사이 빈 줄 |
+| kharitonov-theorem | 전면 재작성: aligned 와 & 셋, qquad, 정리 이름표 셋, 증명의 요지 둘, 동치 둘, 닿, 각주 위치. 값 집합 진술에 ω>0 조건을 밝힘, 예의 근 0.075±1.472i 를 계산으로 확인 |
+| edge-theorem | aligned 를 gathered 로, 표시식 합의 첨자, 정리 이름표, 동치, 증명의 요지 둘, 닿, qquad. λ 불안정 구간 0.090~0.1825, 교차 ω=1.5246 과 1.7091, 근 0.003±1.548i 를 계산으로 확인 |
+| lehmer-schur-algorithm | 인라인 합을 말로, 각주 위치, tfrac 와 qquad 표시식을 다시 씀, 정리 이름표 둘, 증명의 요지 둘. 14단계, 판정 38번, 중심 2.09457, 반지름 2.84e-5 를 모의 실행으로 확인 |
+| vanishing-cycles | 전면 재작성: 자리, 붙는다, 표시식 도입, 정리 이름표, 증명의 요지 둘, 인라인 합. Picard–Lefschetz 부호가 문서 안에서 일관됨을 확인 |
+| vector-bundles | 에서의, 각주 위치, GL_r 을 GL(r,ℝ) 로, 다음을 둘, 인라인 bigsqcup 을 말로. Euler 지표 문장을 영점 없는 접다발의 Poincaré–Hopf 로 분명히 함 |
+| characteristic-classes | 다음과 같이, GL(r,ℂ) 와 표시식 도입 문장, 인라인 frac 셋, d/dt 를 말로, 자리 |
+| connection | 전면 재작성: 첨자 표기, 표시식 합과 극한의 첨자, 인라인 합, qquad 와 aligned 를 gathered 로, 다음과 같다 둘, 다음이, 자리 둘, tfrac, 각주 위치, 에서의, 과의 |
+| geodesics | 전면 재작성: 첨자 표기, qquad 둘, 표시식 변분의 첨자, 인라인 frac, 다음이 동치, 각주 위치 넷, 붙어 |
+| jacobi-fields | 전면 재작성: 표시식 지수사상 미분의 첨자, 동치, 각주 위치 셋과 빈 줄, 붙어. 2 차 변분을 에너지 범함수 기준으로 바로잡음, 켤레점 중복도가 n−1 이하인 이유를 보탬 |
 
 ## 남긴 문제
 

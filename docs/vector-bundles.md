@@ -6,7 +6,7 @@
 
 # 직관
 
-구면 위 각 점에 그 점에서의 접평면을 붙인다. 접평면은 모두 2차원이므로 전체를 $S^2 \times \mathbb R^2$ 로 볼 수 있을 것 같다. 그렇게 보려면 구면 위에서 연속으로 변하는 두 접벡터의 짝을 골라야 하고, 어디서도 $0$ 이 되지 않는 접벡터장이 하나는 있어야 한다. 구면 위 연속 [벡터장](vector-fields.md)은 반드시 어느 점에서 $0$ 이 되므로 구면의 [접다발](tangent-bundle.md)은 곱이 아니다.
+구면 위 각 점에 그 점의 접평면을 붙인다. 접평면은 모두 2차원이므로 전체를 $S^2 \times \mathbb R^2$ 로 볼 수 있을 것 같다. 그렇게 보려면 구면 위에서 연속으로 변하는 두 접벡터의 짝을 골라야 하고, 어디서도 $0$ 이 되지 않는 접벡터장이 하나는 있어야 한다. 구면 위 연속 [벡터장](vector-fields.md)은 반드시 어느 점에서 $0$ 이 되므로 구면의 [접다발](tangent-bundle.md)은 곱이 아니다.
 
 국소적으로는 사정이 다르다. 구면의 한 좌표 근방에서는 좌표축 방향의 접벡터 둘이 그 근방 전체에서 기저를 이루므로 근방 위에서 곱과 같다. 두 좌표 근방이 겹치는 곳에서는 두 기저가 가역행렬로 이어지고, 이 [행렬](matrices.md)들이 어떻게 얽히는지가 전체가 곱인지를 정한다.
 
@@ -14,12 +14,12 @@
 
 ## 벡터다발
 
-매끄러운 사상 $\pi\colon E \to M$ 이 다음 둘을 만족하면 **계수 $r$ 인 벡터다발(vector bundle of rank $r$)** 이라 한다.[^1]
+매끄러운 사상 $\pi\colon E \to M$ 이 다음 둘을 만족하면 **계수 $r$ 인 벡터다발(vector bundle of rank $r$)** 이라 한다[^1].
 
 - 각 $p \in M$ 에 대해 **섬유(fiber)** $E_p = \pi^{-1}(p)$ 가 $r$ 차원 실벡터 공간이다.
 - 각 점에 근방 $U$ 와 미분동형 $\varphi\colon \pi^{-1}(U) \to U \times \mathbb R^r$ 가 있어 섬유마다 선형동형을 준다.
 
-두 번째 조건의 $\varphi$ 를 **국소 자명화(local trivialization)** 라 한다. 국소 자명화 $\varphi_\alpha, \varphi_\beta$ 가 겹치는 곳에서 $\varphi_\alpha \circ \varphi_\beta^{-1}$ 는 각 점에서 가역선형사상이므로 사상 $g_{\alpha\beta}\colon U_\alpha \cap U_\beta \to \mathrm{GL}\_r(\mathbb R)$ 를 준다. 이것을 **전이함수(transition function)** 라 하고, 다음을 만족한다.
+두 번째 조건의 $\varphi$ 를 **국소 자명화(local trivialization)** 라 한다. 국소 자명화 $\varphi_\alpha, \varphi_\beta$ 가 겹치는 곳에서 $\varphi_\alpha \circ \varphi_\beta^{-1}$ 는 각 점에서 가역선형사상이므로 사상 $g_{\alpha\beta}\colon U_\alpha \cap U_\beta \to \mathrm{GL}(r,\mathbb R)$ 를 준다. 이것을 **전이함수(transition function)** 라 하고, 다음 식을 만족한다.
 
 $$
 g_{\alpha\beta}\thinspace g_{\beta\gamma} = g_{\alpha\gamma}
@@ -31,13 +31,13 @@ $M\times\mathbb R^r$ 자체가 자명한 다발이고 전이함수는 항등행�
 
 ## 접속
 
-**[접속](connection.md)(connection)** 은 단면을 벡터장 방향으로 미분하는 규칙 $\nabla$ 다. 벡터장 $X$ 와 단면 $s$ 에 대해 단면 $\nabla_X s$ 를 주고 다음을 만족한다.
+**[접속](connection.md)(connection)** 은 단면을 벡터장 방향으로 미분하는 규칙 $\nabla$ 다. 벡터장 $X$ 와 단면 $s$ 에 대해 단면 $\nabla_X s$ 를 주고 다음 세 성질을 만족한다.
 
 - $X$ 에 대해 함수 계수로 선형이다.
 - $s$ 에 대해 덧셈을 보존한다.
 - 함수 $f$ 에 대해 $\nabla_X(fs) = (Xf)\thinspace s + f\thinspace\nabla_X s$ 다.
 
-국소 자명화에서 접속은 $\nabla = d + A$ 꼴이고, $A$ 는 $\mathfrak{gl}\_r$ 값 1형식이다. 이 $A$ 를 **접속형식(connection form)** 이라 한다. 자명한 다발에서 성분별 미분 $\nabla=d$ 는 $A=0$ 인 접속이다.
+국소 자명화에서 접속은 $\nabla = d + A$ 꼴이고, $A$ 는 $\mathfrak{gl}(r,\mathbb R)$ 값 1형식이다. 이 $A$ 를 **접속형식(connection form)** 이라 한다. 자명한 다발에서 성분별 미분 $\nabla=d$ 는 $A=0$ 인 접속이다.
 
 ## 곡률
 
@@ -55,7 +55,7 @@ $$
 
 덮개 $\lbrace U_\alpha\rbrace$ 와 위 조건을 만족하는 전이함수 $\lbrace g_{\alpha\beta}\rbrace$ 가 주어지면 그것을 전이함수로 갖는 벡터다발이 존재하고, 동형을 빼고 유일하다.
 
-구성은 $\bigsqcup_\alpha U_\alpha \times \mathbb R^r$ 를 전이함수로 붙이는 것이다. 유일성은 두 다발 사이의 동형을 국소 자명화마다 정의하고 전이함수 조건으로 이어 붙이는 것이다. 따라서 벡터다발의 분류는 전이함수의 Čech 코호몰로지 분류와 같다.
+구성은 $U_\alpha \times \mathbb R^r$ 들의 서로소 합집합을 전이함수로 붙이는 것이다. 유일성은 두 다발 사이의 동형을 국소 자명화마다 정의하고 전이함수 조건으로 이어 붙이는 것이다. 따라서 벡터다발의 분류는 전이함수의 Čech 코호몰로지 분류와 같다.
 
 ## 곡률의 텐서성
 
@@ -67,11 +67,11 @@ $F(X,Y)$ 는 $s$ 에 대해 함수 계수로 선형이다. 곧 $F(X,Y)(fs) = f\t
 
 벡터다발이 자명하면 평탄한 접속, 곧 곡률이 $0$ 인 접속을 갖는다.
 
-역은 성립하지 않는다. 곡률이 $0$ 이면 국소적으로는 평행한 기저가 있지만, 그것을 전체로 이을 때 닫힌 고리를 따라 돈 평행이동, 곧 홀로노미(holonomy)가 남는다. 평탄 접속을 가진 다발은 [기본군](fundamental-group.md)의 표현 $\pi_1(M) \to \mathrm{GL}\_r(\mathbb R)$ 로 분류된다. Möbius 띠에는 홀로노미가 $-1$ 인 평탄 접속이 있지만 다발은 자명하지 않다.
+역은 성립하지 않는다. 곡률이 $0$ 이면 국소적으로는 평행한 기저가 있지만, 그것을 전체로 이을 때 닫힌 고리를 따라 돈 평행이동, 곧 홀로노미(holonomy)가 남는다. 평탄 접속을 가진 다발은 [기본군](fundamental-group.md)의 표현 $\pi_1(M) \to \mathrm{GL}(r,\mathbb R)$ 로 분류된다. Möbius 띠에는 홀로노미가 $-1$ 인 평탄 접속이 있지만 다발은 자명하지 않다.
 
 [털난 공 정리](hairy-ball-theorem.md)에 따르면 짝수 차원 구면의 접다발은 자명하지 않다.
 
-어디서도 $0$ 이 아닌 단면이 있으면 [Euler 지표](euler-characteristic.md)가 $0$ 이어야 하는데, $S^{2n}$ 의 Euler 지표는 $2$ 다. 자명한 다발은 그런 단면을 가지므로 접다발은 자명하지 않다.
+닫힌 다양체의 접다발에 어디서도 $0$ 이 아닌 단면, 곧 영점 없는 벡터장이 있으면 Poincaré–Hopf 정리로 [Euler 지표](euler-characteristic.md)가 $0$ 이어야 하는데, $S^{2n}$ 의 Euler 지표는 $2$ 다. 자명한 다발은 그런 단면을 가지므로 접다발은 자명하지 않다.
 
 # 활용
 
