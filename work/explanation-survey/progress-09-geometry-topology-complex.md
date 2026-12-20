@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 141 / 347. 다음 문서는 142번 nevanlinna-pick-interpolation.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 151 / 347. 다음 문서는 152번 symmetric-spaces.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -149,6 +149,16 @@
 | heat-kernel-asymptotics | 첨자 붙은 합 여섯, qquad 셋, 표시식 뒤 문장 아홉, 첨자 붙은 lim, 인라인 frac, 다음이 둘, 각주 빈 줄 |
 | isospectral-manifolds | 군 첨자 표기, 인라인 합, 동치 둘, 표현 차원 문장 바로잡음, Niemeier 격자를 16 차원이라 한 잘못 바로잡고 24 차원 예로 고침, 각주 빈 줄 |
 | makarov-theorem | 첨자 표기, 닿 여섯, 자리 다섯, 증명의 요지 제목, 다음과 같다, 첨자 붙은 limsup, tfrac 둘, 각주 위치 여섯과 빈 줄 |
+| nevanlinna-pick-interpolation | 첨자 표기, sup 과 qquad 표시식을 문장으로, 정리 꼬리표, 첨자 붙은 합 둘, 인라인 frac, 다음이, 에서의, 각주 대시 |
+| steiner-porism | 자리, 증명의 요지 둘, 동치 둘 |
+| soddy-hexlet | 닿 여덟, 자리, tfrac 과 quad 표시식을 문장으로, qquad 표시식 나눔, 다음과 같다 둘, 증명의 요지 둘, 다음이, 붙인다 |
+| dupin-cyclides | 닿 여섯, 자리 둘, 다음과 같다, 증명의 요지 |
+| lie-sphere-geometry | 닿 열, 첨자 표기, aligned 표시식, tfrac 둘, 다음을, 다음과 같다, 계산의 요지, 동치 하나, 각주 빈 줄, 사이클 표기 바로잡음 |
+| isoparametric-hypersurfaces | 첨자 표기, qquad 둘, aligned, 첨자 붙은 합, 다음을 둘, 동치 하나, 증명의 요지, 각주 빈 줄 |
+| laguerre-geometry | 닿 여섯, 첨자 표기, qquad 넷, tfrac 여섯, 다음과 같다, 증명의 요지, 동치 셋, 과의 제목과 문장 셋, 각주 빈 줄 |
+| surgery-theory | 표시식 뒤 문장과 아래첨자 붙은 합집합, 관다발을 관 근방으로, 다음이, 다음과 같다, 장애 정리 문장 정리 |
+| exotic-spheres | 표시식 뒤 문장, 한 줄 표시식, 다음을, 다음이, 각주 위치 넷, 되었다 둘, 에서의 |
+| nehari-theorem | 첨자 표기, 첨자 붙은 합 넷과 inf 둘, 표시식 뒤 문장, 다음이 둘, 다음과 같다, 증명의 요지 둘, 동치 셋, 인라인 frac 과 합, 로서의, 각주 빈 줄 |
 
 ## 남긴 문제
 

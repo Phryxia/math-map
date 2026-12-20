@@ -8,7 +8,7 @@
 
 $X$ 를 유한 복합체라 하고 $X$ 가 $n$ 차원 [Poincaré 쌍대성](poincare-duality.md)을 만족한다고 하자. $X$ 와 호모토피 동치인 닫힌 $n$ 다양체가 있는지 묻는다. 다양체부터 출발해 호모토피형을 맞추는 쪽이 다루기 쉽다. 기본류를 기본류로 보내는 사상 $f:M\to X$ 가 있을 때 핵 $K_\ast=\ker(f_\ast:H_\ast(M)\to H_\ast(X))$ 를 없애면, $X$ 가 단순연결인 경우 Whitehead 정리로 $f$ 가 [호모토피 동치](homotopy-equivalence.md)가 된다.
 
-핵의 원소 하나를 없애는 조작이 수술이다. $\alpha\in\pi_k(M)$ 을 매장된 구면 $S^k\subset M$ 으로 실현하고 그 관다발(tubular neighborhood) $S^k\times D^{n-k}$ 를 떼어낸 뒤, 경계 $S^k\times S^{n-k-1}$ 에 $D^{k+1}\times S^{n-k-1}$ 를 붙인다. 떼어낸 쪽의 $S^k$ 가 붙인 쪽에서 $D^{k+1}$ 의 경계가 되므로 $\alpha$ 가 영이 된다. $2k\lt n$ 이면 일반 위치(general position)로 구면의 매장을 잡을 수 있어 핵을 아래 차수부터 차례로 없앨 수 있다.
+핵의 원소 하나를 없애는 조작이 수술이다. $\alpha\in\pi_k(M)$ 을 매장된 구면 $S^k\subset M$ 으로 실현하고 그 관 근방(tubular neighborhood) $S^k\times D^{n-k}$ 를 떼어낸 뒤, 경계 $S^k\times S^{n-k-1}$ 에 $D^{k+1}\times S^{n-k-1}$ 를 붙인다. 떼어낸 쪽의 $S^k$ 가 붙인 쪽에서 $D^{k+1}$ 의 경계가 되므로 $\alpha$ 가 영이 된다. $2k\lt n$ 이면 일반 위치(general position)로 구면의 매장을 잡을 수 있어 핵을 아래 차수부터 차례로 없앨 수 있다.
 
 $n=2k$ 인 중간 차수에서 멈춘다. $K_k(M)$ 의 원소 두 개를 대표하는 $k$ 구면은 $2k=n$ 차원에서 일반 위치로 점에서 만나고, 그 교차수가 비특이 이차형식을 만든다. 수술로 원소 하나를 없애면 짝이 되는 원소도 함께 바뀌므로 아무 원소나 고를 수 없고, 자기교차가 영이고 다른 생성원과 교차수 $1$ 인 짝을 찾아야 한다. 그런 짝으로 형식 전체를 분해할 수 있는지가 수술의 가능 여부를 정하고, 그 판정을 담은 군이 수술 장애군이다.
 
@@ -16,13 +16,13 @@ $n=2k$ 인 중간 차수에서 멈춘다. $K_k(M)$ 의 원소 두 개를 대표�
 
 ## 수술
 
-$M$ 을 닫힌 $n$ 다양체, $\varphi:S^k\times D^{n-k}\hookrightarrow M$ 을 매장이라 한다. $\varphi$ 에 따른 **수술(surgery)** 의 결과는
+$M$ 을 닫힌 $n$ 다양체, $\varphi:S^k\times D^{n-k}\hookrightarrow M$ 을 매장이라 한다. $\varphi$ 에 따른 **수술(surgery)** 의 결과는 다음 다양체 $M'$ 이다. 두 조각은 공통 경계 $S^k\times S^{n-k-1}$ 을 따라 붙인다.
 
 $$
-M'=\big(M\setminus\varphi(S^k\times\mathrm{int}\thinspace D^{n-k})\big)\cup_{S^k\times S^{n-k-1}}\big(D^{k+1}\times S^{n-k-1}\big)
+M'=\big(M\setminus\varphi(S^k\times\mathrm{int}\thinspace D^{n-k})\big)\cup\big(D^{k+1}\times S^{n-k-1}\big)
 $$
 
-이다. 토러스 $M=T^2$ 에서 $n=2$, $k=1$ 로 원 하나의 띠 $S^1\times D^1$ 을 떼어내면 경계가 원 두 개 $S^1\times S^0$ 이고, $D^2\times S^0$, 곧 원판 두 개를 붙이면 $M'=S^2$ 이다. 거꾸로 $S^2$ 에서 $k=0$ 으로 원판 두 개 $S^0\times D^2$ 를 떼어내고 원기둥 $D^1\times S^1$ 을 붙이면 토러스가 된다.
+토러스 $M=T^2$ 에서 $n=2$, $k=1$ 로 원 하나의 띠 $S^1\times D^1$ 을 떼어내면 경계가 원 두 개 $S^1\times S^0$ 이고, $D^2\times S^0$, 곧 원판 두 개를 붙이면 $M'=S^2$ 이다. 거꾸로 $S^2$ 에서 $k=0$ 으로 원판 두 개 $S^0\times D^2$ 를 떼어내고 원기둥 $D^1\times S^1$ 을 붙이면 토러스가 된다.
 
 ## 차수 1 법사상
 
@@ -44,7 +44,7 @@ $\pi=\pi_1(X)$ 라 한다. **Wall 군(Wall group)** $L_n(\mathbb Z\pi)$ 는 짝�
 
 ## Wall 의 장애 정리
 
-$n\ge5$ 이고 $(M,f,b)$ 가 차수 1 법사상이면 장애 $\sigma(f,b)\in L_n(\mathbb Z\pi)$ 가 정의된다. $\sigma(f,b)=0$ 일 필요충분조건은 $(M,f,b)$ 가 $f$ 가 호모토피 동치인 차수 1 법사상과 정상 코보디즘인 것이다(Wall)[^1].
+$n\ge5$ 이고 $(M,f,b)$ 가 차수 1 법사상이면 장애 $\sigma(f,b)\in L_n(\mathbb Z\pi)$ 가 정의된다. $\sigma(f,b)=0$ 일 필요충분조건은 $(M,f,b)$ 가 $f$ 가 호모토피 동치인 차수 1 법사상과 정상 코보디즘이라는 것이다. C. T. C. Wall 이 증명했다[^1].
 
 $\sigma(f,b)$ 는 중간 차수 핵 $K_k(M)$ 위에서 교차수와 자기교차수로 정의한 이차형식의 류다. 직관 절의 짝 찾기가 쌍곡형식 분해이고, 그것이 가능한 것이 류의 영이다. 차원 조건 $n\ge5$ 는 짝을 찾은 뒤 교차점을 지우는 Whitney 트릭(Whitney trick)에서 온다.
 
@@ -54,7 +54,7 @@ $X$ 가 매끄러운 다양체이면 $\mathcal N(X)$ 는 호모토피류의 집�
 
 ## 수술 완전열
 
-$X$ 가 닫힌 $n$ 다양체이고 $n\ge5$ 이면 다음이 완전하다.
+$X$ 가 닫힌 $n$ 다양체이고 $n\ge5$ 이면 다음 열이 완전하다.
 
 $$
 \cdots\to L_{n+1}(\mathbb Z\pi)\to\mathcal S(X)\to\mathcal N(X)\xrightarrow{\sigma}L_n(\mathbb Z\pi)
@@ -66,7 +66,7 @@ $\mathcal S(X)$ 는 군이 아니라 집합이고 $L_{n+1}(\mathbb Z\pi)$ 가 �
 
 ## 단순연결 경우의 L 군
 
-$\pi$ 가 자명하면 $L$ 군은 다음과 같다.
+$\pi$ 가 자명하면 $L$ 군은 아래 표의 군이다.
 
 | n mod 4 | Lₙ(Z) | 불변량 |
 | --- | --- | --- |
