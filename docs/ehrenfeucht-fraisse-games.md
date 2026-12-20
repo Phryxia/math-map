@@ -73,5 +73,6 @@ Spoiler 와 Duplicator 가 판을 끝없이 이어 가는 게임 $G_\omega(\math
 ## 더 알아보기
 
 - [Gaifman 국소성 정리](gaifman-locality-theorem.md)
+- [Lindström 정리](lindstrom-theorem.md)
 
 #logic #foundations #computation #combinatorics

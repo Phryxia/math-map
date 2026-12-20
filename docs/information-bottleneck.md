@@ -78,7 +78,7 @@ function informationBottleneck(pxy, beta, cards, iters) {
 
 ## 상한
 
-데이터 처리 부등식(data processing inequality)으로 $I(T;Y)\le I(X;Y)$ 이고 $I(T;Y)\le I(X;T)$ 다. 앞의 것은 $T$ 를 $X$ 만 보고 만든다는 데서, 뒤의 것은 $T$ 가 담은 비트가 라벨 정보의 상한이라는 데서 나온다. 그래서 곡선은 직선 $I_Y=R$ 아래와 수평선 $I_Y=I(X;Y)$ 아래에 있다. 정의 절의 예에서는 이 두 직선이 곡선 자체다.
+[데이터 처리 부등식](data-processing-inequality.md)으로 $I(T;Y)\le I(X;Y)$ 이고 $I(T;Y)\le I(X;T)$ 다. 앞의 것은 $T$ 를 $X$ 만 보고 만든다는 데서, 뒤의 것은 $T$ 가 담은 비트가 라벨 정보의 상한이라는 데서 나온다. 그래서 곡선은 직선 $I_Y=R$ 아래와 수평선 $I_Y=I(X;Y)$ 아래에 있다. 정의 절의 예에서는 이 두 직선이 곡선 자체다.
 
 ## 충분통계량과 연결
 

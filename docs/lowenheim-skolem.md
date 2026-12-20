@@ -110,7 +110,7 @@ Tennenbaum 정리(Tennenbaum's theorem)에 따르면 덧셈과 곱셈이 계산 
 
 표준 모형의 유일성. [Peano 공리](peano-axioms.md)의 1차 이론은 비표준 모형을 가지고, 실수 순서체의 1차 이론은 초실수체를 모형으로 가진다. 무한 구조를 동형 차이까지 고정하는 1차 이론은 없다. 남는 것은 한 기수에서 모형이 동형 차이로 하나뿐이라는 범주성(categoricity)이고, [Morley 범주성 정리](morley-categoricity.md)에 따르면 가산 언어의 이론이 비가산 기수 하나에서 범주적이면 모든 비가산 기수에서 범주적이다.
 
-2차 논리(second-order logic)는 이 대상들을 정의할 수 있지만 완전성 정리와 콤팩트성 정리가 성립하지 않는다. Lindström 정리(Lindström's theorem)에 따르면 콤팩트성과 하향 Löwenheim–Skolem 성질을 함께 가지는 논리 가운데 표현력이 가장 큰 것은 1차 논리다.
+2차 논리(second-order logic)는 이 대상들을 정의할 수 있지만 완전성 정리와 콤팩트성 정리가 성립하지 않는다. [Lindström 정리](lindstrom-theorem.md)에 따르면 콤팩트성과 하향 Löwenheim–Skolem 성질을 함께 가지는 논리 가운데 표현력이 가장 큰 것은 1차 논리다.
 
 # 활용
 
@@ -144,5 +144,6 @@ Skolem 역설은 형식 집합론이 하나의 집합 우주를 지목하지 못
 ## 더 알아보기
 
 - [모형론](model-theory.md)
+- [Lindström 정리](lindstrom-theorem.md)
 
 #logic #set_theory #foundations #theorem

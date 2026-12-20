@@ -161,7 +161,7 @@ $$
 I(X; Y_1, \ldots, Y_n) = \sum I(X; Y_i \mid Y_1,\ldots,Y_{i-1})
 $$
 
-데이터 처리 부등식(data processing inequality)은 $X\to Y\to Z$ 가 [Markov 연쇄](markov-chains.md)일 때 다음 부등식이다.
+[데이터 처리 부등식](data-processing-inequality.md)은 $X\to Y\to Z$ 가 [Markov 연쇄](markov-chains.md)일 때 다음 부등식이다.
 
 $$
 I(X;Z) \le I(X;Y)
@@ -211,6 +211,7 @@ $$
 
 ### 부호화
 
+- [데이터 처리 부등식](data-processing-inequality.md)
 - [율왜곡 이론](rate-distortion-theory.md)
 
 ### 추정과 모형 비교
