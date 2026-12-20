@@ -2,7 +2,7 @@
 
 # 개요
 
-**Lagrangian 부분다양체(Lagrangian submanifold)** 는 위치와 운동량을 함께 좌표로 하는 공간 안에서, 보존량이 모두 일정한 점들이 이루는 곡면을 본뜬 부분다양체다. 공의 위치 $q$ 와 운동량 $p$ 를 좌표로 하는 평면에서 용수철에 매단 공의 에너지가 일정한 점들은 원 $q^2+p^2=1$ 을 이루고, 공의 운동은 이 원을 따라 돈다. 자유도가 둘이면 공간은 4 차원이고, 보존량 두 개가 모두 일정한 점들은 2 차원 곡면을 이루며 그 위에서 넓이를 재는 형식 $dq_1\wedge dp_1+dq_2\wedge dp_2$ 가 $0$ 이다. Lagrangian 부분다양체는 이 형식이 $0$ 인 가장 큰 차원의 부분다양체로 정의되고, 보존량의 준위집합과 좌표 변환을 같은 대상으로 다룬다.
+**Lagrangian 부분다양체(Lagrangian submanifold)** 는 위치와 운동량을 함께 좌표로 하는 공간 안에서, 보존량이 모두 일정한 점들이 이루는 곡면을 본뜬 부분다양체다. 공의 위치 $q$ 와 운동량 $p$ 를 좌표로 하는 평면에서 용수철에 매단 공의 에너지가 일정한 점들은 원 $q^2+p^2=1$ 을 이루고, 공의 운동은 이 원을 따라 돈다. 자유도가 둘이면 공간은 4 차원이고, 서로 Poisson 괄호가 $0$ 인 보존량 두 개가 모두 일정한 점들은 2 차원 곡면을 이루며 그 위에서 넓이를 재는 형식 $dq_1\wedge dp_1+dq_2\wedge dp_2$ 가 $0$ 이다. Lagrangian 부분다양체는 이 형식이 $0$ 인 가장 큰 차원의 부분다양체로 정의되고, 보존량의 준위집합과 좌표 변환을 같은 대상으로 다룬다.
 
 # 직관
 
@@ -64,7 +64,7 @@ $\alpha=df$ 인 경우가 닫힌 1형식의 가장 흔한 예이고, 그 그래�
 
 사상 $\iota(x)=(x,\varphi(x))$ 의 당김은 $\iota^\ast\lbrack\omega\_1\oplus(-\omega\_2)\rbrack=\omega\_1-\varphi^\ast\omega\_2$ 다. 이것이 $0$ 인 것이 조건과 같고, 차원은 $\dim M\_1=\tfrac12\dim(M\_1\times M\_2)$ 로 맞는다.
 
-$\varphi$ 가 미분동형이 아닌 Lagrangian 부분다양체도 같은 자리에 놓이므로, 사상이 아닌 대응까지 한 틀에서 다룰 수 있다.
+같은 형식 $\omega\_1\oplus(-\omega\_2)$ 에 대한 Lagrangian 부분다양체 가운데에는 미분동형의 그래프가 아닌 것도 있다. 이것을 사상의 일반화로 보면, 사상이 아닌 대응까지 한 틀에서 다룰 수 있다.
 
 ## Weinstein 근방 정리
 
@@ -77,7 +77,7 @@ $\varphi$ 가 미분동형이 아닌 Lagrangian 부분다양체도 같은 자리
 # 활용
 
 - 심플렉틱 다양체의 Darboux 정리가 주는 국소 표준형에서 Lagrangian 은 $\lbrace p=0\rbrace$ 으로 적힌다. Weinstein 근방 정리는 콤팩트 Lagrangian 의 근방을 여접다발의 영단면 근방으로 적는다.
-- 여접다발의 성질 절이 드는 정준변환을 생성함수로 만드는 방법이 심플렉틱 사상의 그래프 판정이다. 생성함수 $S$ 의 그래프가 Lagrangian 이고, 그 Lagrangian 이 사상의 그래프이면 그 사상이 정준변환이다.
+- 여접다발의 성질 절이 드는 정준변환을 생성함수로 만드는 방법이 심플렉틱 사상의 그래프 판정이다. 생성함수 $S$ 가 정하는 집합 $\lbrace(q,\partial\_qS,Q,-\partial\_QS)\rbrace$ 가 Lagrangian 이고, 이 집합이 사상의 그래프이면 그 사상이 정준변환이다.
 - [적분가능계](integrable-systems.md)의 보존량 사상 $F$ 의 올이 Lagrangian 이다. Arnold–Liouville 정리(Arnold–Liouville theorem)의 작용 변수는 그 올 위의 사이클에서 표준 1형식을 적분한 값이고, 적분이 사이클의 호모토피류에만 의존하는 것이 올의 Lagrangian 성질에서 나온다.
 - $2n$ 차원 콤팩트 심플렉틱 다양체에 $n$ 차원 [원환면](torus.md)이 효과적으로 작용할 때 [모멘트 사상](moment-map.md)의 상은 [볼록 다면체](convex-polytopes.md)이고, 다면체 내부 점의 올은 Lagrangian 원환면이다.
 - [Hamilton 역학](hamiltonian-mechanics.md)의 정준방정식을 좌표 바꾸기로 단순화할 때, 바꾸기를 직접 찾는 대신 생성함수 하나를 찾는다. [Hamilton–Jacobi 방정식](hamilton-jacobi-equation.md)이 그 생성함수를 정하는 방정식이다.

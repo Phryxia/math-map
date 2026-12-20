@@ -36,7 +36,7 @@ $$
 H=\frac12(p\_1^2+q\_1^2)+\frac12(p\_2^2+q\_2^2)
 $$
 
-그러면 $\lbrace F\_1,F\_2\rbrace=0$ 이고, $dF\_1,dF\_2$ 는 $q\_1,p\_1,q\_2,p\_2$ 가 모두 $0$ 이 아닌 곳에서 독립이다.
+그러면 $\lbrace F\_1,F\_2\rbrace=0$ 이고, $dF\_1=(q\_1,p\_1,q\_2,p\_2)$ 와 $dF\_2=(0,0,q\_2,p\_2)$ 는 $(q\_1,p\_1)\ne(0,0)$ 이고 $(q\_2,p\_2)\ne(0,0)$ 인 곳에서 독립이다.
 
 $F=(F\_1,\dots,F\_n)\colon M\to\mathbb R^n$ 의 정칙값 $c$ 에 대한 올 $M\_c=F^{-1}(c)$ 의 콤팩트 연결 성분을 **Liouville 원환면(Liouville torus)** 이라 한다. 두 진동자에서 $F=(c\_1,c\_2)$, $c\_1\gt c\_2\gt 0$ 의 올은 $(q\_1,p\_1)$ 평면의 반지름 $\sqrt{2(c\_1-c\_2)}$ 인 원과 $(q\_2,p\_2)$ 평면의 반지름 $\sqrt{2c\_2}$ 인 원의 곱이다.
 
@@ -76,7 +76,7 @@ $M\_c$ 는 [Lagrangian 부분다양체](lagrangian-submanifolds.md)다. 곧 $\di
 
 ## 준주기 운동
 
-$\dot\theta=\nu(I)$ 의 해는 $\theta(t)=\theta\_0+\nu t$ 다. 진동수 $\nu\_1,\dots,\nu\_n$ 이 $k\cdot\nu=0$ 을 만족하는 정수벡터 $k\ne0$ 을 갖지 않으면 궤도가 원환면에서 조밀하고 [등분포](equidistribution.md)한다. 정수관계가 있으면 궤도가 더 낮은 차원의 원환면에 갇히고, 관계가 $n-1$ 개면 궤도가 닫힌 곡선이다.
+$\dot\theta=\nu(I)$ 의 해는 $\theta(t)=\theta\_0+\nu t$ 다. 진동수 $\nu\_1,\dots,\nu\_n$ 이 $k\cdot\nu=0$ 을 만족하는 정수벡터 $k\ne0$ 을 갖지 않으면 궤도가 원환면에서 조밀하고 [등분포](equidistribution.md)한다. 선형독립인 정수관계가 $r$ 개 있으면 궤도의 닫힘이 $n-r$ 차원 원환면이고, $r=n-1$ 이면 궤도가 닫힌 곡선이다.
 
 ## 자유도 1
 
@@ -87,9 +87,9 @@ $n=1$ 이고 $F\_1=H$ 가 $dH\ne0$ 인 곳에서 독립성을 만족하며 대�
 # 활용
 
 - 작용-각 좌표에서 $H$ 가 $I$ 만의 함수이므로 $n$ 개의 각이 각자 등속으로 돌고, 초기조건을 넣는 것으로 해가 끝난다.
-- [모멘트 사상](moment-map.md)의 정의에서 $G=\mathbb T^n$ 인 경우가 적분가능계다. 대합성은 $\mathbb T^n$ 이 가환이라는 조건에 대응하고, 모멘트 사상의 상이 [볼록 다면체](convex-polytopes.md)라는 Atiyah–Guillemin–Sternberg 정리(Atiyah–Guillemin–Sternberg convexity theorem)가 이 경우에 적용된다.
+- $2n$ 차원 심플렉틱 다양체에 $\mathbb T^n$ 이 효과적으로 Hamilton 작용하면 [모멘트 사상](moment-map.md)의 $n$ 개 성분이 적분가능계를 이룬다. 대합성은 $\mathbb T^n$ 이 가환이라는 조건에 대응하고, 모멘트 사상의 상이 [볼록 다면체](convex-polytopes.md)라는 Atiyah–Guillemin–Sternberg 정리(Atiyah–Guillemin–Sternberg convexity theorem)가 이 경우에 적용된다.
 - [측지선](geodesics.md)의 흐름이 적분가능한 계량이 있다. 회전면과 삼축 타원체의 측지선 흐름에서는 에너지 말고 보존량이 하나 더 있고, 그 올 위에서 측지선이 준주기 운동을 한다.
-- 강체의 자유회전은 각운동량의 크기와 에너지를 보존량으로 갖는 적분가능계다. 올이 2차원 원환면이고 회전축이 그 위에서 준주기로 움직인다.
+- 강체의 자유회전은 위상공간 $T^\ast\mathrm{SO}(3)$ 위의 적분가능계다. 에너지, 각운동량의 크기, 공간에 고정한 한 축 방향의 각운동량 성분 셋이 서로 Poisson 괄호로 소멸하고, 올은 3차원 원환면이다.
 - 적분가능계에 작은 교란을 준 계에서 [Kolmogorov–Arnold–Moser 정리](kam-theorem.md)에 따르면 진동수의 정수관계가 약한 원환면들이 살아남는다.[^1]
 
 [^1]: V. I. Arnold, *Mathematical Methods of Classical Mechanics*, 2판, Springer Graduate Texts in Mathematics 60 (1989), 10 장과 부록 8. Arnold–Liouville 정리의 증명, 작용-각 좌표의 구성, 교란에서 원환면이 살아남는 조건이 여기 있다.

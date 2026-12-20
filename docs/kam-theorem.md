@@ -11,10 +11,10 @@
 남는지 보려면 교란을 없애는 좌표 바꾸기를 찾으면 된다. 생성함수를 $S=I'\cdot\theta+\varepsilon\sigma(I',\theta)$ 로 두고 $\sigma$ 와 $H\_1$ 을 [Fourier 급수](fourier-series.md)로 적으면, 새 Hamilton 함수에서 $\theta$ 에 의존하는 항이 사라지는 조건은 각 정수벡터 $k\ne0$ 마다
 
 $$
-\hat\sigma(k)=\frac{\hat H\_1(k)}{i\thinspace k\cdot\nu}
+\hat\sigma(k)=-\frac{\hat H\_1(k)}{i\thinspace k\cdot\nu}
 $$
 
-이다. 분모 $k\cdot\nu$ 가 $0$ 이면 이 계수가 정해지지 않고, $0$ 에 가까우면 계수가 커진다.
+이다. 옛 작용 변수가 $I=I'+\varepsilon\partial\_\theta\sigma$ 이므로 $H\_0(I)$ 를 전개하면 $\varepsilon\thinspace\nu\cdot\partial\_\theta\sigma$ 가 생기고, 이것이 $\varepsilon H\_1$ 의 $k\ne0$ 성분을 지우는 조건이 $i\thinspace(k\cdot\nu)\thinspace\hat\sigma(k)+\hat H\_1(k)=0$ 이다. 분모 $k\cdot\nu$ 가 $0$ 이면 이 계수가 정해지지 않고, $0$ 에 가까우면 계수가 커진다.
 
 진동수에 정수관계가 없어도 분모는 작아진다. $k$ 를 크게 잡으면 $k\cdot\nu$ 를 얼마든지 $0$ 에 가깝게 만들 수 있다. 그래서 분모가 작아지는 속도를 $\vert k\vert$ 의 거듭제곱으로 막는 조건을 건다.
 
@@ -58,7 +58,7 @@ $\tau\gt n-1$ 이면 유계집합 $B\subset\mathbb R^n$ 에서 $D(\gamma,\tau)$ 
 
 $k$ 를 고정하면 $\vert k\cdot\nu\vert\lt\gamma\vert k\vert^{-\tau}$ 인 $\nu$ 는 두께가 $\gamma\vert k\vert^{-\tau-1}$ 의 상수배인 평판이므로, $B$ 안에서 그 측도가 $\gamma\vert k\vert^{-\tau-1}$ 의 상수배다. $k$ 에 대해 더하면 $\vert k\vert=m$ 인 정수벡터가 $m^{n-1}$ 의 상수배 개이므로 합이 $\gamma\sum\_m m^{n-1-\tau-1}$ 의 상수배이고, $\tau\gt n-1$ 에서 이 급수가 수렴한다.
 
-$n=1$ 에서는 $\tau\gt 0$ 이고, 조건은 [무리수](irrational-numbers.md)의 연분수 전개가 유계 몫을 갖는다는 성질과 이어진다.
+$n=2$ 에서 $\nu=(1,\alpha)$ 로 두면 조건은 $\vert k\_1+k\_2\alpha\vert\ge\gamma/\vert k\vert^\tau$ 이고, [무리수](irrational-numbers.md) $\alpha$ 가 유리수로 얼마나 잘 근사되는지를 묻는다. 지수가 $\tau=1$ 인 이 꼴의 부등식이 성립하는 것은 $\alpha$ 의 연분수 전개의 몫이 유계인 것과 동치다.
 
 ## 자유도 2 의 작용 변수 유계성
 
@@ -71,8 +71,8 @@ $n=1$ 에서는 $\tau\gt 0$ 이고, 조건은 [무리수](irrational-numbers.md)
 # 활용
 
 - 적분가능계는 보존량이 자유도만큼 있어야 하므로 조건이 까다롭다. 이 정리에 따르면 그 조건을 약간 벗어난 계에서도 원환면 구조가 남는다.
-- Diophantine 근사의 조건이 역학계의 안정성 조건으로 쓰인다. 유리수로 잘 근사되는 진동수의 원환면이 먼저 깨지므로, 진동수가 유리수로 근사되는 정도에 따라 원환면이 남는지가 정해진다.
-- [연분수](continued-fractions.md)의 유계 몫 조건이 자유도 $2$ 의 황금비 진동수를 가장 견디는 경우로 만든다. 연분수 전개의 몫이 모두 $1$ 인 수가 Diophantine 조건을 가장 큰 $\gamma$ 로 만족한다.
+- Diophantine 근사의 조건이 역학계의 안정성 조건으로 쓰인다. 이 정리가 살아남는다고 보장하는 원환면은 진동수가 유리수로 잘 근사되지 않는 것들이다.
+- [연분수](continued-fractions.md)의 몫이 모두 $1$ 인 황금비는 유리수로 가장 근사하기 어려운 수다. 그래서 자유도 $2$ 에서 진동수 비가 황금비인 원환면이 Diophantine 조건을 가장 여유 있게 만족한다.
 - 교란 전개를 항별로 계산할 때 작은 분모는 공명 $k\cdot\nu=0$ 근방에서 나온다. 수치 적분에서 공명 근방을 따로 다룬다.
 
 [^1]: Jürgen Pöschel, "A lecture on the classical KAM theorem", *Proceedings of Symposia in Pure Mathematics* 69 (2001), 707-732. 정리의 진술, 되풀이 좌표변환의 수렴, 측도 추정을 다룬다.

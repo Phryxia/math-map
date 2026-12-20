@@ -269,6 +269,16 @@
 | seiberg-witten-theory | 선험적 추정을 max(0, max(−κ)) 로 바로잡고 최대점 논법을 풀어 씀, Thom 추측을 CP² 로 좁힘 |
 | stiefel-whitney-classes | 고칠 것 없음 |
 | synge-theorem | 고칠 것 없음 |
+| tangent-bundle | 구면 평행화 증명의 방향을 바로잡아 나눗셈 대수의 곱으로 n=1,3,7 을 보이고 불가능한 쪽은 각주로, 접속을 수평 부분다발의 선택으로 |
+| cotangent-bundle | TN 위에 1형식이 없다는 말을 추가 구조 없이 정해지는 1형식으로 좁힘 |
+| hamiltonian-mechanics | Darboux 를 국소로, 보존하지 않는 적분법은 에너지가 한쪽으로 변한다는 거짓 일반화를 명시적 Euler 의 1+h² 배 예로 |
+| integrable-systems | 진동자 둘의 독립 조건을 바로잡음, 공명 관계에 선형독립, 모멘트 사상에 2n 차원과 효과적 작용, 강체를 T*SO(3) 의 3차원 원환면으로 |
+| birkhoff-normal-form | 괄호 순서를 {χ,H₀} 로 바꾸고 괄호 규약을 적음, 발산에 일반적으로 |
+| kam-theorem | 생성함수 계수의 부호를 바로잡고 유도 한 줄, n=1 연분수 문장을 n=2 와 τ=1 로, 활용의 과장 둘을 좁힘 |
+| lagrangian-submanifolds | 보존량에 대합 조건, Lagrangian 대응 문장을 다시 씀, 생성함수의 그래프를 생성함수가 정하는 집합으로 |
+| hamilton-jacobi-equation | 특성곡선법을 한 점이 아니라 n−1 차원 초기 자료에서 흐르게 |
+| lax-pairs | 해의 유일성으로 L(t)=UL(0)U⁻¹ 을 닫음, Toda 와 QR 의 대응을 정확히 |
+| inverse-scattering-transform | 투과계수 보존의 근거를 a_t=0 으로, Lax 쌍 한정 문장을 다시 씀, 작은 u 에서 r(k) 가 파수 2k 의 û 에 비례 |
 
 ## 남긴 문제
 

@@ -21,10 +21,10 @@ $$
 상쇄를 계산으로 확인하는 대신 좌표를 바꿔 그 항을 없앤다. 생성함수(generating function) $\varepsilon\chi(I,\theta)$ 의 정준변환(canonical transformation)은 $H$ 를
 
 $$
-H\_0(I)+\varepsilon\bigl(H\_1+\lbrace H\_0,\chi\rbrace\bigr)+O(\varepsilon^2)
+H\_0(I)+\varepsilon\bigl(H\_1+\lbrace\chi,H\_0\rbrace\bigr)+O(\varepsilon^2)
 $$
 
-로 보낸다. 여기서 $\lbrace\cdot,\cdot\rbrace$ 는 Poisson 괄호(Poisson bracket)이고, $H\_0$ 이 $I$ 만의 함수이므로 $\lbrace H\_0,\chi\rbrace=\omega(I)\cdot\partial\_\theta\chi$ 다. $\chi=\sum\_kc\_k(I)e^{ik\cdot\theta}$ 로 두고 $k\ne0$ 인 항의 계수를 $0$ 으로 만들려면
+로 보낸다. 여기서 $\lbrace\cdot,\cdot\rbrace$ 는 $\theta$ 를 위치, $I$ 를 운동량 자리에 둔 Poisson 괄호(Poisson bracket) $\lbrace f,g\rbrace=\partial\_\theta f\cdot\partial\_Ig-\partial\_If\cdot\partial\_\theta g$ 이고, $H\_0$ 이 $I$ 만의 함수이므로 $\lbrace\chi,H\_0\rbrace=\omega(I)\cdot\partial\_\theta\chi$ 다. $\chi=\sum\_kc\_k(I)e^{ik\cdot\theta}$ 로 두고 $k\ne0$ 인 항의 계수를 $0$ 으로 만들려면
 
 $$
 h\_k+i\thinspace(k\cdot\omega)\thinspace c\_k=0,\qquad c\_k=\frac{ih\_k}{k\cdot\omega}
@@ -92,7 +92,7 @@ $$
 \lvert k\cdot\omega\rvert\ge\frac{\gamma}{\lvert k\rvert^{\tau}}\qquad(k\ne 0)
 $$
 
-을 만족하면 $\lvert c\_k\rvert\le\lvert h\_k\rvert\lvert k\rvert^{\tau}/\gamma$ 로 제한되지만, 단계마다 미분이 들어가 $\chi\_r$ 의 크기가 $r$ 에 대해 계승처럼 자란다. 그래서 급수가 수렴하지 않고 전개를 유한한 $r$ 에서 끊는다. 이 조건은 [Diophantine 근사](diophantine-approximation.md)에서 쓰는 조건과 같은 꼴이다.
+을 만족하면 $\lvert c\_k\rvert\le\lvert h\_k\rvert\lvert k\rvert^{\tau}/\gamma$ 로 제한되지만, 단계마다 미분이 들어가 $\chi\_r$ 의 크기가 $r$ 에 대해 계승처럼 자란다. 그래서 일반적으로 급수가 수렴하지 않고, 전개를 유한한 $r$ 에서 끊는다. 이 조건은 [Diophantine 근사](diophantine-approximation.md)에서 쓰는 조건과 같은 꼴이다.
 
 $H$ 가 해석적이고 $\omega$ 가 Diophantine 조건을 만족하면, $r$ 을 $\varepsilon^{-a}$ 꼴로 고르는 최적 절단에서 나머지 항이 $\exp(-c\thinspace\varepsilon^{-b})$ 로 작아진다[^1].
 

@@ -71,8 +71,8 @@ $L$ 이 $v$ 에서 강볼록이면 $H$ 도 $p$ 에서 볼록이고 $H$ 의 공�
 # 활용
 
 - [Riemann 계량](riemannian-metrics.md)이 있는 다양체의 여접다발에서 측지선 흐름(geodesic flow)은 $H(q,p)=\frac12g^{ij}p\_ip\_j$ 의 정준방정식이다. 그 해의 밑공간 투영이 [측지선](geodesics.md)이다.
-- 심플렉틱 다양체의 Darboux 정리(Darboux theorem)가 국소 좌표를 $(q,p)$ 로 고정해 주므로, 모든 심플렉틱 다양체 위의 흐름을 정준방정식으로 적을 수 있다.
-- 흐름이 $\omega$ 를 보존한다는 성질을 지키는 수치 적분법이 [심플렉틱 적분기](symplectic-integrators.md)다. 보존하지 않는 방법은 긴 시간 적분에서 에너지가 한쪽으로 변한다.
+- 심플렉틱 다양체의 Darboux 정리(Darboux theorem)가 점마다 근방에서 좌표를 $(q,p)$ 로 고정해 주므로, 모든 심플렉틱 다양체 위의 흐름을 국소적으로 정준방정식으로 적을 수 있다.
+- 흐름이 $\omega$ 를 보존한다는 성질을 지키는 수치 적분법이 [심플렉틱 적분기](symplectic-integrators.md)다. $m=k=1$ 인 용수철에 걸음 $h$ 의 명시적 Euler 법 $(q,p)\mapsto(q+hp,\thinspace p-hq)$ 를 쓰면 한 걸음마다 $q^2+p^2$ 이 $1+h^2$ 배가 되어 에너지가 계속 는다.
 - 볼록 공액의 쌍 $(L,H)$ 가 Lagrange 역학과 Hamilton 역학의 두 서술을 잇는다.[^1]
 
 [^1]: V. I. Arnold, *Mathematical Methods of Classical Mechanics*, 2nd ed., Springer Graduate Texts in Mathematics 60 (1989), 3 장과 8 장. Legendre 변환, 정준방정식, 심플렉틱 구조를 다룬다.

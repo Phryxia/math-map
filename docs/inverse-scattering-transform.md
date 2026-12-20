@@ -64,7 +64,7 @@ $\kappa\_n$ 이 상수인 것은 Lax 쌍의 등스펙트럼성(isospectrality)�
 
 $u\to0$ 인 먼 곳에서 $P\to-4\partial\_x^3$ 이고, 이것이 $e^{-ikx}$ 에 $-4ik^3$ 을, $e^{ikx}$ 에 $4ik^3$ 을 곱한다. 입사파 $e^{-ikx}$ 의 계수를 $1$ 로 고정하려면 $\lambda=4ik^3$ 이어야 하고, 그러면 $e^{ikx}$ 의 계수는 $8ik^3$ 배의 비율로 자란다. 묶인 상태에서는 $-4\partial\_x^3$ 이 $e^{-\kappa\_nx}$ 에 $4\kappa\_n^3$ 을 주고 $\lambda=0$ 이다.
 
-반사계수의 절댓값이 변하지 않으므로 투과계수도 보존량이다. $\log\vert a(k)\vert$ 를 $k$ 로 전개한 계수가 KdV 의 무한히 많은 보존량을 준다.[^1]
+같은 계산에서 $e^{-ikx}$ 의 계수 $a(k)$ 는 $(-4ik^3+4ik^3)a=0$ 으로 변하지 않으므로, 투과계수 $1/a(k)$ 가 모든 $k$ 에서 보존량이다. $\log\vert a(k)\vert$ 를 $k$ 로 전개한 계수가 KdV 의 무한히 많은 보존량을 준다.[^1]
 
 ## Gelfand–Levitan–Marchenko 방정식
 
@@ -114,14 +114,14 @@ $$
 
 ## 다른 방정식
 
-같은 구조가 $L$ 을 다른 연산자로 바꾸어 되풀이된다. [비선형 Schrödinger 방정식](nonlinear-schrodinger-equation.md)과 [sine-Gordon 방정식](sine-gordon-equation.md)은 $2\times2$ 일차 계의 산란 문제에 대응하고, 이 꼴을 Ablowitz–Kaup–Newell–Segur 체계(Ablowitz–Kaup–Newell–Segur scheme)라 한다.[^3] 산란 자료가 존재하려면 $L$ 의 스펙트럼 문제가 $u$ 에 대해 적분가능한 계를 이루어야 하므로, 역산란 변환이 적용되는 방정식은 Lax 쌍을 갖는 것에 한정된다.
+같은 구조가 $L$ 을 다른 연산자로 바꾸어 되풀이된다. [비선형 Schrödinger 방정식](nonlinear-schrodinger-equation.md)과 [sine-Gordon 방정식](sine-gordon-equation.md)은 $2\times2$ 일차 계의 산란 문제에 대응하고, 이 꼴을 Ablowitz–Kaup–Newell–Segur 체계(Ablowitz–Kaup–Newell–Segur scheme)라 한다.[^3] 산란 자료는 먼 곳에서 $0$ 으로 가는 어떤 $u$ 에도 정의되지만, 그 자료가 시간에 따라 위처럼 따로따로 움직이려면 $u$ 의 흐름이 $L$ 의 스펙트럼을 바꾸지 않아야 한다. 그래서 이 방법은 Lax 쌍으로 적히는 방정식에 쓴다.
 
 # 활용
 
 - Lax 쌍의 미분연산자 판본이 쓰이는 자리다. 유한 [행렬](matrices.md)에서는 $\mathrm{tr}(L^k)$ 가 보존량을 주지만 $L$ 이 미분연산자이면 대각합이 없고, 대신 산란 자료가 보존량과 선형으로 움직이는 좌표를 함께 준다.
 - Sturm–Liouville 이론의 스펙트럼 문제를 거꾸로 쓴다. 포텐셜에서 스펙트럼을 구하는 것이 순방향이고, 산란 자료에서 포텐셜을 정하는 Gelfand–Levitan–Marchenko 방정식이 역방향이다.
 - [적분가능계](integrable-systems.md)의 작용-각 좌표에 대응한다. 유한 자유도에서 작용 변수가 상수이고 각 변수가 선형으로 흐르는 것처럼, $\vert a(k)\vert$ 와 $\kappa\_n$ 이 상수이고 $r(k)$ 의 위상과 $\log c\_n$ 이 선형으로 흐른다.
-- Fourier 변환의 비선형 대응으로 쓰인다. $u$ 가 작으면 Gelfand–Levitan–Marchenko 방정식의 일차 항만 남아 $r(k)$ 가 $\hat u$ 에 비례하고, 자료의 시간 인자 $e^{8ik^3t}$ 는 선형화한 KdV $u\_t=-u\_{xxx}$ 의 분산 인자와 같다.
+- Fourier 변환의 비선형 대응으로 쓰인다. $u$ 가 작으면 Gelfand–Levitan–Marchenko 방정식의 일차 항만 남아 $r(k)$ 가 파수 $2k$ 에서의 $\hat u$ 에 비례한다. 선형화한 KdV $u\_t=-u\_{xxx}$ 에서 $\hat u(k,t)=\hat u(k,0)e^{ik^3t}$ 이므로 파수 $2k$ 의 인자는 $e^{i(2k)^3t}=e^{8ik^3t}$ 이고, 반사계수의 시간 인자와 같다.
 
 [^1]: Clifford S. Gardner, John M. Greene, Martin D. Kruskal, Robert M. Miura, "Method for solving the Korteweg-de Vries equation", *Physical Review Letters* 19 (1967), 1095-1097. 산란 자료로 KdV 를 푸는 방법이 처음 나온 논문이다.
 [^2]: Philip G. Drazin, Robin S. Johnson, *Solitons: an Introduction*, Cambridge University Press, 1989, 3 장과 4 장. 산란 자료의 정의, 시간 변화의 유도, Gelfand–Levitan–Marchenko 방정식의 부호 규약을 다룬다.
