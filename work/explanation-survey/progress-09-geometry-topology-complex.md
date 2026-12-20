@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 171 / 347. 다음 문서는 172번 schwarz-christoffel-formula.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 181 / 347. 다음 문서는 182번 chern-simons.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -179,6 +179,16 @@
 | fatou-components | 인용 블록 둘, 증명의 요지 둘, 첨자 표기, 각주 위치와 대시, 끌어당기는 순환이 임계점을 품는다는 서술과 성분 개수를 주기 순환 개수로 바로잡음 |
 | mandelbrot-set | 소개 없는 표시식과 그 뒤 문장, 첨자 붙은 sup, 증명의 요지 둘, 인라인 lim, 각주 위치 넷과 대시 둘, 동치 문장, 와의, 되었다, Φ 의 정의를 f_c^n(c) 의 2^n 제곱근으로 바로잡음 |
 | rodin-sullivan-theorem | 첨자 표기, 정리와 보조정리 꼬리표, 증명의 요지, 닿과 맞닿 여러 곳(그림 설명 포함), 각주 빈 줄 |
+| schwarz-christoffel-formula | 자리, 한 줄 표시식 여섯, 다음이 넷, 표시식 뒤 문장, 첨자 붙은 합과 곱 넷, tfrac, 인라인 합, 에서의, 각주 빈 줄, 정사각형의 k 를 √2-1 에서 (√2-1)^2=3-2√2 로 바로잡음 |
+| extremal-length | 한 줄 표시식 셋, qquad, 첨자 붙은 inf 와 sup, 다음이 셋, 증명의 요지 둘, 에서의 |
+| ahlfors-distortion-theorem | 첨자 표기 전부, 첨자 붙은 min 과 max, 증명의 요지 넷, 다음이 넷, 각주 위치와 빈 줄, 닿, 자리, 에서의, 극값 길이 증명의 무게를 a 와 b 사이로 제한 |
+| jacobi-elliptic-functions | 첨자 표기, 한 줄 표시식 여섯, qquad 셋, tfrac, 다음이 다섯, 표시식 뒤 문장, 자리, 에서의, 닿 |
+| arithmetic-geometric-mean | 첨자 표기, 한 줄 표시식 넷, qquad, 다음이 둘, 증명의 요지, 각주 빈 줄, Gauss–Legendre 세 번째 반복의 맞는 자릿수를 열넷에서 열여덟으로 바로잡고 배정밀도의 한계를 적음 |
+| siegel-linearization | 표시식 뒤 문장 넷, qquad, 인라인 합과 lim 과 liminf, 첨자 붙은 합, 증명의 요지, 정리 꼬리표 셋, 동치 문장 둘, 각주 위치 넷, 첨자 표기 |
+| teichmuller-space | 표시식 뒤 문장 셋, qquad 둘, 첨자 표기, text, PSL 과 SL 표기, tfrac, 각주 위치 둘, 동치 문장, 에서의, 여이차미분을 정칙 이차미분으로 바로잡음 |
+| teichmuller-theorem | 자리, 표시식 뒤 문장 셋, qquad, 다음이 셋, 증명의 요지 둘, 인라인 inf, 각주 위치 둘 |
+| differential-forms | 에서의 둘, 첨자 붙은 합, 인라인 합 둘, 다음과 같다, 다음이 둘, 첨자 표기, 소개 없는 표시식, 표시식 뒤 문장 둘, 동치 문장, 인라인 frac, 정리과 조사 |
+| de-rham-cohomology | 첨자 표기와 qquad 둘, 인라인 frac 과 직합, 증명의 요지, cases, 첨자 붙은 합, 소개 없는 표시식 |
 
 ## 남긴 문제
 

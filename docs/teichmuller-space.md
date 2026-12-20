@@ -33,44 +33,39 @@
 
 ## 표시된 쌍곡 구조와 Teichmüller 공간
 
-$S=S_g$ 를 종수 $g\ge2$ 의 닫힌 유향 곡면이라 한다. **표시된 쌍곡 곡면(marked hyperbolic surface)** 은 쌍곡 곡면 $X$ 와 향을 보존하는 미분동형 $f\colon S\to X$ 의 쌍 $(X,f)$ 다. 두 쌍 $(X_1,f_1)$ 과 $(X_2,f_2)$ 는 등거리 $h\colon X_1\to X_2$ 가 있어 $h\circ f_1$ 이 $f_2$ 와 호모토픽할 때 같다고 본다.
+$S=S_g$ 를 종수 $g\ge2$ 의 닫힌 유향 곡면이라 한다. **표시된 쌍곡 곡면(marked hyperbolic surface)** 은 쌍곡 곡면 $X$ 와 향을 보존하는 미분동형 $f\colon S\to X$ 의 쌍 $(X,f)$ 다. 두 쌍 $(X_1,f_1)$ 과 $(X_2,f_2)$ 는 등거리 $h\colon X_1\to X_2$ 가 있어 $h\circ f_1$ 이 $f_2$ 와 호모토픽할 때 같다고 본다. 표시된 쌍곡 곡면 전체를 이 관계로 나눈 다음 몫을 **Teichmüller 공간**이라 한다.
 
 $$
 \mathcal T_g=\lbrace(X,f)\rbrace/\sim
 $$
 
-를 **Teichmüller 공간**이라 한다.
-
 - $X$ 가 정팔각형으로 만든 곡면이고 $T_c$ 가 $S$ 의 곡선 $c$ 를 따른 Dehn 비틀림(Dehn twist)이면, $(X,f)$ 와 $(X,f\circ T_c)$ 는 곡면은 같고 표시만 다르다. $X$ 의 등거리 $h$ 로 $h\circ f\simeq f\circ T_c$ 가 되지 않는 한 두 쌍은 $\mathcal T_2$ 의 다른 점이다.
 
 ## Fenchel–Nielsen 좌표
 
-바지 분해 $\mathcal C=\lbrace c_1,\dots,c_{3g-3}\rbrace$ 를 고정한다. 표시된 곡면 $(X,f)$ 에서 $\ell_i$ 는 $f(c_i)$ 와 호모토픽한 유일한 닫힌 [측지선](geodesics.md)의 길이이고, $\tau_i$ 는 그 측지선을 따라 두 바지를 밀어 붙인 거리다. 사상
+바지 분해 $\mathcal C=\lbrace c_1,\dots,c_{3g-3}\rbrace$ 를 고정한다. 표시된 곡면 $(X,f)$ 에서 $\ell_i$ 는 $f(c_i)$ 와 호모토픽한 유일한 닫힌 [측지선](geodesics.md)의 길이이고, $\tau_i$ 는 그 측지선을 따라 두 바지를 밀어 붙인 거리다. $(X,f)$ 에 길이 $\ell_1,\dots,\ell_{3g-3}$ 과 비틀림 $\tau_1,\dots,\tau_{3g-3}$ 을 대응시키는 다음 사상 $\mathrm{FN}$ 을 **Fenchel–Nielsen 좌표(Fenchel–Nielsen coordinates)** 라 한다.
 
 $$
-\mathrm{FN}\_{\mathcal C}\colon\mathcal T_g\to(\mathbb R_{\gt 0})^{3g-3}\times\mathbb R^{3g-3},\qquad
-(X,f)\mapsto(\ell_1,\dots,\ell_{3g-3},\tau_1,\dots,\tau_{3g-3})
+\mathrm{FN}\colon\mathcal T_g\to(0,\infty)^{3g-3}\times\mathbb R^{3g-3}
 $$
-
-을 **Fenchel–Nielsen 좌표(Fenchel–Nielsen coordinates)** 라 한다.
 
 - 종수 $2$ 에서는 $3g-3=3$ 이므로 좌표가 $(\ell_1,\ell_2,\ell_3,\tau_1,\tau_2,\tau_3)$ 여섯 개다. 직관에서 고리마다 고른 두 수가 이것이다.
 
 ## 사상류군과 모듈라이 공간
 
-[사상류군](mapping-class-group.md) $\mathrm{Mod}(S_g)=\mathrm{Diff}^+(S_g)/\mathrm{Diff}\_0(S_g)$ 는 표시를 바꾸어 $\mathcal T_g$ 에 작용한다.
+[사상류군](mapping-class-group.md) $\mathrm{Mod}(S_g)$ 는 향을 보존하는 미분동형 전체의 군을 항등사상과 동위인 것들의 부분군으로 나눈 군이다. 이 군은 표시를 바꾸어 다음 식으로 $\mathcal T_g$ 에 작용한다.
 
 $$
 \lbrack\varphi\rbrack\cdot(X,f)=(X,f\circ\varphi^{-1})
 $$
 
-몫
+이 작용의 다음 몫을 종수 $g$ 곡면의 [모듈라이 공간](moduli-space.md)이라 한다.
 
 $$
 \mathcal M_g=\mathcal T_g/\mathrm{Mod}(S_g)
 $$
 
-을 종수 $g$ 곡면의 [모듈라이 공간](moduli-space.md)이라 한다. 점 하나가 쌍곡 곡면의 등거리류 하나다.
+$\mathcal M_g$ 의 점 하나가 쌍곡 곡면의 등거리류 하나다.
 
 - 정의의 예에서 $(X,f)$ 와 $(X,f\circ T_c)$ 는 $\mathcal T_2$ 의 두 점이지만 $\mathcal M_2$ 에서는 같은 점 $X$ 다.
 
@@ -84,21 +79,17 @@ $$
 
 ## Fenchel–Nielsen 정리
 
-$\mathrm{FN}\_{\mathcal C}$ 는 전단사이고 실해석적이다. 따라서
+$\mathrm{FN}$ 은 전단사이고 실해석적이다. 따라서 $\mathcal T_g$ 의 실차원은 $6g-6$ 이고, 다음 위상동형이 있다.
 
 $$
-\dim_{\mathbb R}\mathcal T_g=6g-6,\qquad \mathcal T_g\cong\mathbb R^{6g-6}
+\mathcal T_g\cong\mathbb R^{6g-6}
 $$
 
-이다. $\tau_i$ 가 $\mathbb R$ 전체를 움직이므로 좌표가 전역적이다. 표시를 버리면 $\tau_i$ 와 $\tau_i+\ell_i$ 가 같은 곡면을 주어 이 전역성이 깨진다.
+$\tau_i$ 가 $\mathbb R$ 전체를 움직이므로 좌표가 전역적이다. 표시를 버리면 $\tau_i$ 와 $\tau_i+\ell_i$ 가 같은 곡면을 주어 이 전역성이 깨진다.
 
 ## 표현에 의한 기술
 
-$\mathcal T_g$ 는 [기본군](fundamental-group.md) $\pi_1(S)$ 에서 $\mathrm{PSL}\_2(\mathbb R)$ 로 가는 이산 충실 표현을 켤레로 나눈 공간과 같다.
-
-$$
-\mathcal T_g\cong\lbrace\rho\colon\pi_1(S)\to\mathrm{PSL}\_2(\mathbb R)\mid\rho\ \text{이산 충실}\rbrace/\mathrm{PSL}\_2(\mathbb R)
-$$
+$\mathcal T_g$ 는 [기본군](fundamental-group.md) $\pi_1(S)$ 에서 $\mathrm{PSL}(2,\mathbb R)$ 로 가는 이산 충실 표현 $\rho$ 전체를 $\mathrm{PSL}(2,\mathbb R)$ 의 켤레로 나눈 공간과 같다.
 
 쌍곡 곡면 $X$ 는 상반평면을 [Fuchs 군](fuchsian-groups.md) $\rho(\pi_1(S))$ 로 나눈 것이고, 표시 $f$ 가 $\pi_1(S)$ 의 생성원을 어디로 보낼지 정한다. 이 기술에서 $\mathcal T_g$ 는 표현 다양체(representation variety)의 한 [연결성분](connectedness.md)이다.
 
@@ -108,19 +99,19 @@ $$
 | --- | --- | --- |
 | 실차원 | 2 | $6g-6$ |
 | Teichmüller 공간 | $\mathbb H$ | $\mathbb R^{6g-6}$ 과 위상동형 |
-| 사상류군 | $\mathrm{SL}\_2(\mathbb Z)$ | 유한생성, 무한 |
-| 모듈라이 공간 | [모듈러 곡선](modular-curves.md) $\mathbb H/\mathrm{SL}\_2(\mathbb Z)$ | 복소차원 $3g-3$ 오비폴드 |
+| 사상류군 | $\mathrm{SL}(2,\mathbb Z)$ | 유한생성, 무한 |
+| 모듈라이 공간 | [모듈러 곡선](modular-curves.md) $\mathbb H/\mathrm{SL}(2,\mathbb Z)$ | 복소차원 $3g-3$ 오비폴드 |
 
-종수 $1$ 에서는 곡률 $-1$ 대신 넓이 $1$ 인 평탄 계량을 센다. 이때 모듈라이 공간의 점은 [j 불변량](j-invariant.md)으로 정해지고, $\mathbb H$ 위의 $\mathrm{SL}\_2(\mathbb Z)$ 작용에 대해 변환 규칙을 만족하는 함수가 [모듈러 형식](modular-forms.md)이다.
+종수 $1$ 에서는 곡률 $-1$ 대신 넓이 $1$ 인 평탄 계량을 센다. 이때 모듈라이 공간의 점은 [j 불변량](j-invariant.md)으로 정해지고, $\mathbb H$ 위의 $\mathrm{SL}(2,\mathbb Z)$ 작용에 대해 변환 규칙을 만족하는 함수가 [모듈러 형식](modular-forms.md)이다.
 
 경계나 첨점이 $n$ 개 있으면 실차원은 $6g-6+2n$ 이다. $(g,n)=(0,3)$ 에서 $0$ 이 되어, 세 경계 길이를 고정한 바지가 강직하다는 앞의 사실과 맞는다.
 
 ## 두 계량
 
-- **Teichmüller 계량(Teichmüller metric)** 은 $d\big((X,f),(Y,g)\big)=\tfrac12\log K$ 로 정의되고, $K$ 는 $g\circ f^{-1}$ 과 호모토픽한 [준등각 사상](quasiconformal-maps.md)의 최소 팽창률이다. [완비](completeness.md)인 Finsler 계량이고, [Teichmüller 정리](teichmuller-theorem.md)로 측지선이 이차미분(quadratic differential)으로 기술된다.
-- **Weil–Petersson 계량(Weil–Petersson metric)** 은 여이차미분의 $L^2$ 내적에서 오는 [Kähler 다양체](kahler-manifolds.md)의 계량이다. 완비가 아니고 단면곡률이 음이며, 이 계량에 대한 $\mathcal M_g$ 의 부피가 유한하다.
+- **Teichmüller 계량(Teichmüller metric)** 은 두 점 $(X,f)$, $(Y,g)$ 사이의 거리를 $\log K/2$ 로 정의하고, $K$ 는 $g\circ f^{-1}$ 과 호모토픽한 [준등각 사상](quasiconformal-maps.md)의 최소 팽창률이다. [완비](completeness.md)인 Finsler 계량이고, [Teichmüller 정리](teichmuller-theorem.md)로 측지선이 이차미분(quadratic differential)으로 기술된다.
+- **Weil–Petersson 계량(Weil–Petersson metric)** 은 정칙 이차미분의 $L^2$ 내적에서 오는 [Kähler 다양체](kahler-manifolds.md)의 계량이다. 완비가 아니고 단면곡률이 음이며, 이 계량에 대한 $\mathcal M_g$ 의 부피가 유한하다.
 
-곡선 하나의 길이를 $0$ 으로 보내는 경로가 Weil–Petersson 거리로는 유한하므로 Weil–Petersson 계량은 완비가 아니다. 그 극한은 마디(node)가 생긴 곡면이고, 이런 곡면을 극한점으로 붙인 것이 Deligne–Mumford 콤팩트화(Deligne–Mumford compactification) $\overline{\mathcal M}\_g$ 다.
+곡선 하나의 길이를 $0$ 으로 보내는 경로가 Weil–Petersson 거리로는 유한하므로 Weil–Petersson 계량은 완비가 아니다. 그 극한은 마디(node)가 생긴 곡면이고, 이런 곡면을 극한점으로 붙인 것이 Deligne–Mumford 콤팩트화(Deligne–Mumford compactification) $\overline{\mathcal M_g}$ 다.
 
 ## 작용과 특이점
 
@@ -147,15 +138,15 @@ Thurston 은 Haken 다양체(Haken manifold)의 쌍곡화를 증명할 때 Teich
 
 ## 사상류군의 분류
 
-$\mathcal T_g$ 위의 작용으로 사상류군의 원소는 유한 위수, 어떤 곡선족을 보존하는 가약, 그리고 **유사 Anosov(pseudo-Anosov)** 셋 가운데 하나로 갈린다(Nielsen–Thurston 분류, Nielsen–Thurston classification). 유사 Anosov 사상은 늘이는 방향과 줄이는 방향의 [엽층](foliations.md) 두 장을 갖고, 그 팽창률은 대수적 정수다. Thurston 의 정리로 사상류 $\varphi$ 의 사상원환면(mapping torus)이 쌍곡 3 다양체인 것과 $\varphi$ 가 유사 Anosov 인 것은 동치다.
+$\mathcal T_g$ 위의 작용으로 사상류군의 원소는 유한 위수, 어떤 곡선족을 보존하는 가약, 그리고 **유사 Anosov(pseudo-Anosov)** 셋 가운데 하나로 갈린다(Nielsen–Thurston 분류, Nielsen–Thurston classification). 유사 Anosov 사상은 늘이는 방향과 줄이는 방향의 [엽층](foliations.md) 두 장을 갖고, 그 팽창률은 대수적 정수다. Thurston 의 정리에 따르면, 사상류 $\varphi$ 의 사상원환면(mapping torus)이 쌍곡 3 다양체일 필요충분조건은 $\varphi$ 가 유사 Anosov 라는 것이다.
 
 ## 모듈라이 공간의 교차수
 
-$\overline{\mathcal M}\_g$ 위의 교차수를 세는 문제가 [Witten 추측](witten-conjecture.md)이고, Kontsevich 가 [행렬](matrices.md) 적분으로 이를 증명했다. Mirzakhani 는 경계 길이를 변수로 한 Weil–Petersson 부피의 재귀식을 세워 같은 결과를 다시 증명했고, 쌍곡 곡면 위 단순 닫힌 측지선 개수의 점근식도 얻었다.[^1]
+$\overline{\mathcal M_g}$ 위의 교차수를 세는 문제가 [Witten 추측](witten-conjecture.md)이고, Kontsevich 가 [행렬](matrices.md) 적분으로 이를 증명했다. Mirzakhani 는 경계 길이를 변수로 한 Weil–Petersson 부피의 재귀식을 세워 같은 결과를 다시 증명했고, 쌍곡 곡면 위 단순 닫힌 측지선 개수의 점근식도 얻었다[^1].
 
-## 복소해석에서의 기술
+## 복소해석으로 보기
 
-$\mathcal T_g$ 는 $\mathbb C^{3g-3}$ 안의 유계영역으로 실현된다(Bers 매장, Bers embedding). 바탕은 균일화 정리(uniformization theorem)로, 종수 $g\ge 2$ 곡면에서 쌍곡 계량을 고르는 것과 [Riemann 곡면](riemann-surfaces.md)의 복소구조를 고르는 것이 같다. 이 동일시는 준등각 사상과 Beltrami 미분(Beltrami differential)으로 기술된다.[^2]
+$\mathcal T_g$ 는 $\mathbb C^{3g-3}$ 안의 유계영역으로 실현된다(Bers 매장, Bers embedding). 바탕은 균일화 정리(uniformization theorem)로, 종수 $g\ge 2$ 곡면에서 쌍곡 계량을 고르는 것과 [Riemann 곡면](riemann-surfaces.md)의 복소구조를 고르는 것이 같다. 이 동일시는 준등각 사상과 Beltrami 미분(Beltrami differential)으로 기술된다[^2].
 
 [^1]: M. Mirzakhani, *Simple geodesics and Weil–Petersson volumes of moduli spaces of bordered Riemann surfaces*, Invent. Math. **167** (2007), 179–222.
 

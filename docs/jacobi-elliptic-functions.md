@@ -8,13 +8,17 @@ Jacobi 타원함수는 이런 진자의 각도를 시간의 함수로 정확히 
 
 # 직관
 
-진자의 각도 $\theta(t)$ 는 $\theta''=-\Omega^2\sin\theta$, $\Omega^2=g/\ell$ 을 만족한다. 가장 큰 각도 $\theta\_0$ 에서 놓았으면 에너지 보존으로 다음이 성립한다.
+진자의 각도 $\theta(t)$ 는 $\theta''=-\Omega^2\sin\theta$, $\Omega^2=g/\ell$ 을 만족한다. 가장 큰 각도 $\theta_0$ 에서 놓았으면 에너지 보존으로 다음 등식이 성립한다.
 
-$$\tfrac12\theta'^2=\Omega^2(\cos\theta-\cos\theta_0)$$
+$$
+\frac12\theta'^2=\Omega^2(\cos\theta-\cos\theta_0)
+$$
 
-$k=\sin(\theta\_0/2)$ 로 두고 각도를 $\sin(\theta/2)=k\sin\varphi$ 로 바꿔 쓴다. 그러면 $\cos\theta-\cos\theta\_0=2k^2\cos^2\varphi$ 이고 $d\theta=2k\cos\varphi\thinspace d\varphi/\sqrt{1-k^2\sin^2\varphi}$ 이다. $\theta=0$ 에서 출발한 시각을 $0$ 으로 두면 다음이 나온다.
+$k=\sin(\theta_0/2)$ 로 두고 각도를 $\sin(\theta/2)=k\sin\varphi$ 로 바꿔 쓴다. 그러면 $\cos\theta-\cos\theta_0=2k^2\cos^2\varphi$ 이고 $d\theta=2k\cos\varphi\thinspace d\varphi/\sqrt{1-k^2\sin^2\varphi}$ 이다. $\theta=0$ 에서 출발한 시각을 $0$ 으로 두면 다음 식이 나온다.
 
-$$\Omega t=\int_0^{\varphi}\frac{d\psi}{\sqrt{1-k^2\sin^2\psi}}$$
+$$
+\Omega t=\int_0^{\varphi}\frac{d\psi}{\sqrt{1-k^2\sin^2\psi}}
+$$
 
 진자가 가장 높이 오르는 $\varphi=\pi/2$ 까지가 주기의 $1/4$ 이므로 주기는 이 적분에 $\varphi=\pi/2$ 를 넣은 값 $K(k)$ 의 $4/\Omega$ 배다. $k\to 0$ 이면 적분이 $\varphi$ 이고 $K=\pi/2$ 라 작은 진자의 주기 $2\pi/\Omega$ 가 나온다. 수평에서 놓으면 $k=1/\sqrt2$, $K\approx 1.8541$ 이고, 주기는 작은 진자의 $2K/\pi\approx 1.180$ 배다.
 
@@ -22,35 +26,56 @@ $$\Omega t=\int_0^{\varphi}\frac{d\psi}{\sqrt{1-k^2\sin^2\psi}}$$
 
 # 정의
 
-**Jacobi 타원함수** 는 제1종 [타원적분](elliptic-integrals.md)의 역함수로 정의되는 함수 $\mathrm{sn}$, $\mathrm{cn}$, $\mathrm{dn}$ 이다. $0\lt k\lt 1$ 이고
+**Jacobi 타원함수** 는 제1종 [타원적분](elliptic-integrals.md)의 역함수로 정의되는 함수 $\mathrm{sn}$, $\mathrm{cn}$, $\mathrm{dn}$ 이다. $0\lt k\lt 1$ 에 대해 다음 적분을 둔다.
 
-$$u=\int_0^{\varphi}\frac{d\psi}{\sqrt{1-k^2\sin^2\psi}}$$
+$$
+u=\int_0^{\varphi}\frac{d\psi}{\sqrt{1-k^2\sin^2\psi}}
+$$
 
-일 때 $\varphi$ 를 $u$ 의 진폭(amplitude)이라 하고 $\varphi=\mathrm{am}\thinspace u$ 라 쓴다. $k$ 를 **모듈러스(modulus)** 라 한다. 세 함수는 다음이다[^1].
+이 식에서 $\varphi$ 를 $u$ 의 진폭(amplitude)이라 하고 $\varphi=\mathrm{am}\thinspace u$ 라 쓴다. $k$ 를 **모듈러스(modulus)** 라 한다. 세 함수는 다음 식으로 정의된다[^1].
 
-$$\mathrm{sn}\thinspace u=\sin\varphi,\qquad\mathrm{cn}\thinspace u=\cos\varphi,\qquad\mathrm{dn}\thinspace u=\sqrt{1-k^2\sin^2\varphi}$$
+$$
+\begin{gathered}
+\mathrm{sn}\thinspace u=\sin\varphi \cr
+\mathrm{cn}\thinspace u=\cos\varphi \cr
+\mathrm{dn}\thinspace u=\sqrt{1-k^2\sin^2\varphi}
+\end{gathered}
+$$
 
-$x=\sin\psi$ 로 바꾸면 $u=\int_0^{\mathrm{sn}\thinspace u}dx/\sqrt{(1-x^2)(1-k^2x^2)}$ 다. $K=K(k)$ 는 $\varphi=\pi/2$ 에서의 $u$ 이고, $k'=\sqrt{1-k^2}$ 일 때 $K'=K(k')$ 라 쓴다.
+$x=\sin\psi$ 로 바꾸면 $u$ 는 $0$ 에서 $\mathrm{sn}\thinspace u$ 까지 $dx/\sqrt{(1-x^2)(1-k^2x^2)}$ 를 적분한 값이다. $K=K(k)$ 는 $\varphi=\pi/2$ 일 때의 $u$ 이고, $k'=\sqrt{1-k^2}$ 일 때 $K'=K(k')$ 라 쓴다.
 
-직관 절의 진자에서 $k=\sin(\theta\_0/2)$ 이고 $u=\Omega t$ 다. 진자가 바닥을 지날 때 $\mathrm{sn}=0$, $\mathrm{cn}=1$ 이고, 가장 높이 오른 $u=K$ 에서 $\mathrm{sn}=1$, $\mathrm{cn}=0$ 이다. $\mathrm{dn}(\Omega t)=\cos(\theta/2)$ 이고, 각속도는 $\theta'=2k\Omega\thinspace\mathrm{cn}(\Omega t)$ 다.
+직관 절의 진자에서 $k=\sin(\theta_0/2)$ 이고 $u=\Omega t$ 다. 진자가 바닥을 지날 때 $\mathrm{sn}=0$, $\mathrm{cn}=1$ 이고, 가장 높이 오른 $u=K$ 에서 $\mathrm{sn}=1$, $\mathrm{cn}=0$ 이다. $\mathrm{dn}(\Omega t)=\cos(\theta/2)$ 이고, 각속도는 $\theta'=2k\Omega\thinspace\mathrm{cn}(\Omega t)$ 다.
 
 # 성질
 
 ## 항등식과 도함수
 
-정의에서 바로 다음이 나온다.
+정의에서 바로 다음 두 항등식이 나온다.
 
-$$\mathrm{sn}^2u+\mathrm{cn}^2u=1,\qquad\mathrm{dn}^2u+k^2\mathrm{sn}^2u=1$$
+$$
+\begin{gathered}
+\mathrm{sn}^2u+\mathrm{cn}^2u=1 \cr
+\mathrm{dn}^2u+k^2\mathrm{sn}^2u=1
+\end{gathered}
+$$
 
-$du/d\varphi=1/\mathrm{dn}\thinspace u$ 이므로 $\varphi$ 로 미분한 것에 $\mathrm{dn}\thinspace u$ 를 곱하면 $u$ 에 대한 도함수다.
+$du/d\varphi=1/\mathrm{dn}\thinspace u$ 이므로 $\varphi$ 로 미분한 것에 $\mathrm{dn}\thinspace u$ 를 곱하면 $u$ 에 대한 도함수다. 그래서 다음 세 식이 나온다.
 
-$$\frac{d}{du}\mathrm{sn}\thinspace u=\mathrm{cn}\thinspace u\thinspace\mathrm{dn}\thinspace u,\qquad\frac{d}{du}\mathrm{cn}\thinspace u=-\mathrm{sn}\thinspace u\thinspace\mathrm{dn}\thinspace u,\qquad\frac{d}{du}\mathrm{dn}\thinspace u=-k^2\mathrm{sn}\thinspace u\thinspace\mathrm{cn}\thinspace u$$
+$$
+\begin{gathered}
+\frac{d}{du}\mathrm{sn}\thinspace u=\mathrm{cn}\thinspace u\thinspace\mathrm{dn}\thinspace u \cr
+\frac{d}{du}\mathrm{cn}\thinspace u=-\mathrm{sn}\thinspace u\thinspace\mathrm{dn}\thinspace u \cr
+\frac{d}{du}\mathrm{dn}\thinspace u=-k^2\mathrm{sn}\thinspace u\thinspace\mathrm{cn}\thinspace u
+\end{gathered}
+$$
 
 ## 덧셈 정리
 
-$\sin$ 의 덧셈 정리 자리에 다음이 성립한다[^1].
+$\sin$ 의 덧셈 정리에 해당하는 다음 등식이 성립한다[^1].
 
-$$\mathrm{sn}(u+v)=\frac{\mathrm{sn}\thinspace u\thinspace\mathrm{cn}\thinspace v\thinspace\mathrm{dn}\thinspace v+\mathrm{sn}\thinspace v\thinspace\mathrm{cn}\thinspace u\thinspace\mathrm{dn}\thinspace u}{1-k^2\mathrm{sn}^2u\thinspace\mathrm{sn}^2v}$$
+$$
+\mathrm{sn}(u+v)=\frac{\mathrm{sn}\thinspace u\thinspace\mathrm{cn}\thinspace v\thinspace\mathrm{dn}\thinspace v+\mathrm{sn}\thinspace v\thinspace\mathrm{cn}\thinspace u\thinspace\mathrm{dn}\thinspace u}{1-k^2\mathrm{sn}^2u\thinspace\mathrm{sn}^2v}
+$$
 
 $k=0$ 이면 $\mathrm{cn}=\cos$, $\mathrm{dn}=1$ 이라 $\sin$ 의 덧셈 정리다.
 
@@ -66,9 +91,11 @@ $k=0$ 이면 $\mathrm{cn}=\cos$, $\mathrm{dn}=1$ 이라 $\sin$ 의 덧셈 정리
 
 그래서 세 함수는 모두 [타원함수](elliptic-functions.md)이고, 기본 평행사변형에서 단순극 둘을 갖는 위수 $2$ 의 타원함수다. 실축에서는 주기 $4K$ 만 보이고, 이것이 직관 절의 진자의 주기다.
 
-Weierstrass 페 함수와는 다음으로 이어진다. $\wp$ 의 세 근 $e\_1\gt e\_2\gt e\_3$ 이 실수이면 $k^2=(e\_2-e\_3)/(e\_1-e\_3)$ 로 두고 다음이 성립한다.
+Weierstrass 페 함수 $\wp$ 의 세 근 $e_1\gt e_2\gt e_3$ 이 실수이면, $k^2=(e_2-e_3)/(e_1-e_3)$ 로 두어 $\wp$ 를 다음 식으로 쓸 수 있다.
 
-$$\wp(z)=e_3+\frac{e_1-e_3}{\mathrm{sn}^2\bigl(\sqrt{e_1-e_3}\thinspace z\bigr)}$$
+$$
+\wp(z)=e_3+\frac{e_1-e_3}{\mathrm{sn}^2\bigl(\sqrt{e_1-e_3}\thinspace z\bigr)}
+$$
 
 ## 직사각형 사상
 
@@ -76,7 +103,7 @@ $\mathrm{sn}$ 은 직사각형 $\lbrace -K\lt\mathrm{Re}\thinspace u\lt K,\thins
 
 ## 모듈러스의 두 끝
 
-$k\to 0$ 이면 $\mathrm{sn}\to\sin$, $\mathrm{cn}\to\cos$, $\mathrm{dn}\to 1$ 이다. $k\to 1$ 이면 적분이 $\int_0^{\varphi}d\psi/\cos\psi$ 가 되어 $\mathrm{sn}\to\tanh$, $\mathrm{cn}\to\mathrm{sech}$, $\mathrm{dn}\to\mathrm{sech}$ 이다. 이때 $K\to\infty$ 라 실축의 주기가 사라진다. 진자로는 꼭대기에 정확히 닿을 만큼의 에너지로 바닥을 지나, 무한히 오래 걸려 꼭대기로 다가가는 운동이다.
+$k\to 0$ 이면 $\mathrm{sn}\to\sin$, $\mathrm{cn}\to\cos$, $\mathrm{dn}\to 1$ 이다. $k\to 1$ 이면 적분의 피적분함수가 $1/\cos\psi$ 가 되어 $\mathrm{sn}\to\tanh$, $\mathrm{cn}\to\mathrm{sech}$, $\mathrm{dn}\to\mathrm{sech}$ 이다. 이때 $K\to\infty$ 라 실축의 주기가 사라진다. 진자로는 꼭대기에 정확히 이를 만큼의 에너지로 바닥을 지나, 무한히 오래 걸려 꼭대기로 다가가는 운동이다.
 
 # 활용
 

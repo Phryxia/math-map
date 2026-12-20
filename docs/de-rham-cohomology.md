@@ -30,13 +30,13 @@ $d\omega=0$ 인 $k$-형식 $\omega$ 를 **닫힘형식(closed form)** 이라 하
 
 ## de Rham 코호몰로지
 
-$k$ 번째 **de Rham 코호몰로지군(de Rham cohomology group)** 은 닫힘형식을 완전형식으로 나눈 실벡터공간이다.
+$k$ 번째 **de Rham 코호몰로지군(de Rham cohomology group)** 은 닫힘형식을 완전형식으로 나눈 실벡터공간이다. 닫힌 $k$ 형식 전체를 $Z^k$, $(k-1)$ 형식의 외미분 전체를 $B^k$ 라 쓰면 다음 식이 정의다.
 
 $$
-H^k_{\mathrm{dR}}(M)=\frac{Z^k}{B^k},\qquad Z^k=\ker d\vert\_{\Omega^k},\quad B^k=\mathrm{im}\thinspace d\vert\_{\Omega^{k-1}}
+H^k_{\mathrm{dR}}(M)=\frac{Z^k}{B^k}
 $$
 
-$\omega$ 의 동치류 $\lbrack\omega\rbrack$ 를 **코호몰로지류(cohomology class)** 라 한다. 직관 절의 계산은 $M=\mathbb R^2\setminus\lbrace 0\rbrace$ 에서 $H^1_{\mathrm{dR}}(M)=\mathbb R\lbrack\omega\rbrack$ 이라는 것이고, 동형사상은 $\lbrack\eta\rbrack\mapsto\frac{1}{2\pi}\oint_{S^1}\eta$ 다. $H^0_{\mathrm{dR}}(M)$ 은 $df=0$ 인 함수, 곧 연결 성분마다 상수인 함수의 공간이다. $M$ 은 연결이므로 $H^0_{\mathrm{dR}}(M)=\mathbb R$ 이다.
+$\omega$ 의 동치류 $\lbrack\omega\rbrack$ 를 **코호몰로지류(cohomology class)** 라 한다. 직관 절의 계산은 $M=\mathbb R^2\setminus\lbrace 0\rbrace$ 에서 $H^1_{\mathrm{dR}}(M)=\mathbb R\lbrack\omega\rbrack$ 이라는 것이고, 동형사상은 $\lbrack\eta\rbrack$ 에 단위원 위의 $\eta$ 의 적분을 $2\pi$ 로 나눈 값을 대응시킨다. $H^0_{\mathrm{dR}}(M)$ 은 $df=0$ 인 함수, 곧 연결 성분마다 상수인 함수의 공간이다. $M$ 은 연결이므로 $H^0_{\mathrm{dR}}(M)=\mathbb R$ 이다.
 
 ## 곱과 당김
 
@@ -48,21 +48,17 @@ $\omega$ 의 동치류 $\lbrack\omega\rbrack$ 를 **코호몰로지류(cohomolog
 
 ## 잘 정의됨과 함자성
 
-$\alpha$ 가 닫힘형식이면 $\alpha\wedge d\eta=\pm d(\alpha\wedge\eta)$ 이므로 곱은 대표원의 선택과 무관하다. 이 곱으로 $\bigoplus_k H^k_{\mathrm{dR}}(M)$ 은 등급 가환 대수(graded commutative algebra)다. $F^\ast$ 는 $d$ 와 교환하므로 코호몰로지에서 잘 정의되고, $(G\circ F)^\ast=F^\ast\circ G^\ast$ 이므로 $M\mapsto H^\ast_{\mathrm{dR}}(M)$ 은 반변 [함자](functors.md)다.
+$\alpha$ 가 닫힘형식이면 $\alpha\wedge d\eta=\pm d(\alpha\wedge\eta)$ 이므로 곱은 대표원의 선택과 무관하다. 이 곱으로 모든 차수의 $H^k_{\mathrm{dR}}(M)$ 의 직합 $H^\ast_{\mathrm{dR}}(M)$ 은 등급 가환 대수(graded commutative algebra)다. $F^\ast$ 는 $d$ 와 교환하므로 코호몰로지에서 잘 정의되고, $(G\circ F)^\ast=F^\ast\circ G^\ast$ 이므로 $M\mapsto H^\ast_{\mathrm{dR}}(M)$ 은 반변 [함자](functors.md)다.
 
 ## 호모토피 불변성
 
-$F,G\colon N\to M$ 이 매끄럽게 호모토픽하면 $F^\ast=G^\ast$ 다. 증명의 요지는 다음을 만족하는 호모토피 작용소(homotopy operator) $K\colon\Omega^k(M)\to\Omega^{k-1}(N)$ 의 구성이다.
+$F,G\colon N\to M$ 이 매끄럽게 호모토픽하면 $F^\ast=G^\ast$ 다. 증명은 호모토피 작용소(homotopy operator) $K\colon\Omega^k(M)\to\Omega^{k-1}(N)$ 를 만들어 다음 등식을 얻는 데서 시작한다.
 
 $$
 G^\ast\omega-F^\ast\omega=d(K\omega)+K(d\omega)
 $$
 
-$\omega$ 가 닫혀 있으면 둘째 항이 $0$ 이고 차이가 완전형식이다. 그러므로 호모토피 동치인 두 다양체의 코호몰로지는 동형이다. 수축가능한 다양체의 코호몰로지가 점의 것과 같다는 사실을 [Poincaré 보조정리](poincare-lemma.md)라 한다.
-
-$$
-H^k_{\mathrm{dR}}(\mathbb R^n)=\begin{cases}\mathbb R&k=0\cr 0&k\gt 0\end{cases}
-$$
+$\omega$ 가 닫혀 있으면 둘째 항이 $0$ 이고 차이가 완전형식이다. 그러므로 호모토피 동치인 두 다양체의 코호몰로지는 동형이다. 수축가능한 다양체의 코호몰로지가 점의 것과 같다는 사실을 [Poincaré 보조정리](poincare-lemma.md)라 한다. 그래서 $H^0_{\mathrm{dR}}(\mathbb R^n)=\mathbb R$ 이고, $k\gt 0$ 이면 $H^k_{\mathrm{dR}}(\mathbb R^n)=0$ 이다.
 
 ## Mayer–Vietoris 수열
 
@@ -86,7 +82,7 @@ $\mathbb R^2\setminus\lbrace 0\rbrace$ 은 $S^1$ 과 [호모토피 동치](homot
 
 ## de Rham 정리
 
-de Rham 정리(de Rham theorem)는 매끄러운 다양체 $M$ 에서 형식을 특이 사슬 위에서 적분하는 사상이 동형을 유도한다는 것이다.
+de Rham 정리(de Rham theorem)는 매끄러운 다양체 $M$ 에서 형식을 특이 사슬 위에서 적분하는 사상이 다음 동형을 유도한다는 것이다.
 
 $$
 H^k_{\mathrm{dR}}(M)\cong H^k(M;\mathbb R)
@@ -98,20 +94,22 @@ $$
 
 ## Euler 지표
 
-콤팩트 다양체에서 차원의 교대합은 [Euler 지표](euler-characteristic.md)다.
+콤팩트 다양체에서 다음 차원의 교대합은 [Euler 지표](euler-characteristic.md)다.
 
 $$
-\chi(M)=\sum_k(-1)^k\dim H^k_{\mathrm{dR}}(M)
+\chi(M)=\sum(-1)^k\dim H^k_{\mathrm{dR}}(M)
 $$
+
+합은 $k=0,\dots,n$ 에 걸친다.
 
 de Rham 정리와 특이 코호몰로지의 계산으로 이 값은 삼각분할의 꼭짓점, 변, 면 수의 교대합과 같다. 표에서 $\chi(S^2)=2$, $\chi(T^2)=0$ 이다.
 
 ## 조화형식
 
-$M$ 이 콤팩트이고 가향이며 [Riemann 계량](riemannian-metrics.md)을 가지면 코호몰로지류마다 조화형식(harmonic form) 대표원이 하나씩 있다.
+$M$ 이 콤팩트이고 가향이며 [Riemann 계량](riemannian-metrics.md)을 가지면 코호몰로지류마다 조화형식(harmonic form) 대표원이 하나씩 있다. $\Delta=d\delta+\delta d$ 가 $0$ 으로 보내는 $k$ 형식 전체를 $\mathcal H^k$ 라 하면 다음 동형이 있다.
 
 $$
-H^k_{\mathrm{dR}}(M)\cong\mathcal H^k=\ker\Delta\vert\_{\Omega^k},\qquad\Delta=d\delta+\delta d
+H^k_{\mathrm{dR}}(M)\cong\mathcal H^k
 $$
 
 $\Delta$ 가 타원형 작용소(elliptic operator)이므로 $\mathcal H^k$ 는 유한차원이고, 따라서 $H^k_{\mathrm{dR}}(M)$ 도 유한차원이다. Hodge 별작용소(Hodge star operator)는 $\mathcal H^k$ 와 $\mathcal H^{n-k}$ 사이의 동형이고, 이것으로 [Poincaré 쌍대성](poincare-duality.md) $H^k\cong H^{n-k}$ 이 증명된다. [Hodge 이론](hodge-theory.md)은 복소다양체에서 $\mathcal H^k$ 를 $(p,q)$ 형으로 쪼갠다.
