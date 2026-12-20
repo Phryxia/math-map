@@ -6,7 +6,7 @@
 
 # 직관
 
-겉넓이가 $4\pi$ 인 구면 위의 계량에서 Gauss 곡률을 $K$ 라 하면 [Gauss–Bonnet 정리](gauss-bonnet.md)로 $\int K\thinspace dA=4\pi$ 다. [Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 다음이 나온다.
+겉넓이가 $4\pi$ 인 구면 위의 계량에서 Gauss 곡률을 $K$ 라 하면 [Gauss–Bonnet 정리](gauss-bonnet.md)로 $\int K\thinspace dA=4\pi$ 다. [Cauchy–Schwarz 부등식](cauchy-schwarz.md)으로 다음 부등식이 나온다.
 
 $$
 \int K^2\thinspace dA\ \ge\ \frac{\bigl(\int K\thinspace dA\bigr)^2}{\int dA}=4\pi
@@ -30,19 +30,19 @@ $\Omega$ 안에서 $\mathrm{Cal}$ 의 임계점인 계량을 극값 Kähler 계�
 
 ## Euler–Lagrange 방정식
 
-$\omega$ 가 극값인 것은 다음 벡터장이 정칙인 것과 동치다[^1].
+$\omega$ 가 극값일 필요충분조건은 다음 벡터장이 정칙이라는 것이다[^1].
 
 $$
-\mathrm{grad}^{1,0}S=\sum_{j,k}g^{j\bar k}\thinspace\frac{\partial S}{\partial\bar z_k}\thinspace\frac{\partial}{\partial z_j}
+\mathrm{grad}^{1,0}S=\sum g^{j\bar k}\thinspace\frac{\partial S}{\partial\bar z_k}\thinspace\frac{\partial}{\partial z_j}
 $$
 
-$S$ 가 상수이면 이 벡터장은 $0$ 이므로 정칙이다. 스칼라 곡률이 상수인 계량을 **상수 스칼라 곡률 Kähler 계량(constant scalar curvature Kähler metric)**, 줄여서 cscK 계량이라 하고, cscK 계량은 극값 계량이다. [Kähler–Einstein 계량](kahler-einstein-metrics.md)은 Ricci 형식이 $\omega$ 의 상수배라 스칼라 곡률이 상수이므로 cscK 계량이다.
+합은 $j,k=1,\dots,n$ 에 걸치고, $g^{j\bar k}$ 는 계량 행렬의 역행렬 성분이다. $S$ 가 상수이면 이 벡터장은 $0$ 이므로 정칙이다. 스칼라 곡률이 상수인 계량을 **상수 스칼라 곡률 Kähler 계량(constant scalar curvature Kähler metric)**, 줄여서 cscK 계량이라 하고, cscK 계량은 극값 계량이다. [Kähler–Einstein 계량](kahler-einstein-metrics.md)은 Ricci 형식이 $\omega$ 의 상수배라 스칼라 곡률이 상수이므로 cscK 계량이다.
 
 # 성질
 
 ## 하한과 cscK
 
-$\int_MS\thinspace\omega^n=2\pi n\thinspace c_1(M)\cdot\Omega^{n-1}$ 은 $\Omega$ 와 $c_1(M)$ 만으로 정해진다. 이 값을 부피로 나눈 평균을 $\hat S$ 라 하면 Cauchy–Schwarz 부등식으로 다음이 성립한다.
+$\int_MS\thinspace\omega^n=2\pi n\thinspace c_1(M)\cdot\Omega^{n-1}$ 은 $\Omega$ 와 $c_1(M)$ 만으로 정해진다. 이 값을 부피로 나눈 평균을 $\hat S$ 라 하면 Cauchy–Schwarz 부등식으로 다음 부등식이 성립한다.
 
 $$
 \mathrm{Cal}(\omega)\ \ge\ \hat S^2\thinspace\mathrm{Vol}(\Omega)
@@ -62,15 +62,15 @@ $$
 
 ## Matsushima–Lichnerowicz 정리
 
-> **정리.** $\Omega$ 에 cscK 계량이 있으면 $M$ 의 정칙 벡터장의 [Lie 대수](lie-algebras.md)는 환원 가능(reductive)하다[^2].
+Matsushima–Lichnerowicz 정리에 따르면, $\Omega$ 에 cscK 계량이 있을 때 $M$ 의 정칙 벡터장의 [Lie 대수](lie-algebras.md)는 환원 가능(reductive)하다[^2].
 
 $\mathbb{CP}^2$ 를 한 점에서 부풀린 곡면의 정칙 벡터장의 Lie 대수는 환원 가능하지 않으므로, 어느 Kähler 류에도 cscK 계량이 없다. Calabi 는 이 곡면의 모든 Kähler 류에서 $\mathrm{U}(2)$ 대칭을 가진 극값 계량을 만들었다[^1]. 그 계량의 $\mathrm{grad}^{1,0}S$ 는 예외 곡선과 그 반대쪽 직선을 고정하고 곡면을 도는 벡터장이다.
 
 ## 유일성
 
-> **정리.** 한 Kähler 류 안의 극값 Kähler 계량은 정칙 벡터장이 생성하는 자기동형의 작용을 빼고 유일하다[^3].
+Chen–Tian 과 Berman–Berndtsson 의 결과에 따르면, 한 Kähler 류 안의 극값 Kähler 계량은 정칙 벡터장이 생성하는 자기동형의 작용을 빼고 유일하다[^3].
 
-## K-안정성과의 관계
+## K-안정성과 견주기
 
 Donaldson 은 $\mathrm{Cal}$ 의 하한이 시험 배치의 Donaldson–Futaki 불변량으로 주어진다는 것을 보였다[^4]. 극값 계량의 존재는 정칙 벡터장 방향을 뺀 상대 [K-안정성](k-stability.md)과 연결된다.
 
@@ -80,8 +80,11 @@ Donaldson 은 $\mathrm{Cal}$ 의 하한이 시험 배치의 Donaldson–Futaki �
 - [Kähler–Ricci 솔리톤](kahler-ricci-solitons.md). [Fano 다양체](fano-varieties.md)에서 Kähler–Einstein 계량이 없을 때 쓰는 Kähler–Ricci 솔리톤은 극값 계량과 같은 이유로, 곧 정칙 벡터장의 방해를 흡수하려고 도입된다.
 
 [^1]: E. Calabi, "Extremal Kähler metrics", *Seminar on Differential Geometry*, Annals of Mathematics Studies 102, Princeton University Press, 1982, 259–290.
+
 [^2]: G. Székelyhidi, *An Introduction to Extremal Kähler Metrics*, Graduate Studies in Mathematics 152, American Mathematical Society, 2014, 3 장과 4 장.
+
 [^3]: X. X. Chen, G. Tian, "Geometry of Kähler metrics and foliations by holomorphic discs", *Publications Mathématiques de l'IHÉS* 107 (2008), 1–107. 일반적인 경우는 R. Berman, B. Berndtsson, "Convexity of the K-energy on the space of Kähler metrics and uniqueness of extremal metrics", *Journal of the American Mathematical Society* 30 (2017), 1165–1196.
+
 [^4]: S. K. Donaldson, "Lower bounds on the Calabi functional", *Journal of Differential Geometry* 70 (2005), 453–472.
 
 # 연관 문서

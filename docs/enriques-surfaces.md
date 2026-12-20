@@ -10,10 +10,10 @@
 
 곡선에서는 정칙 $1$ 형식이 없으면 종수가 $0$ 이고 곡선은 사영직선이다. 곡면에서 같은 조건을 세운다. 정칙 $1$ 형식의 공간의 차원 $q=h^{0,1}$ 과 정칙 $2$ 형식의 공간의 차원 $p_g=h^{2,0}$ 이 모두 $0$ 이면 사영평면처럼 유리곡면인가. 사영평면은 $q=p_g=0$ 을 만족한다.
 
-$\mathbb{CP}^5$ 의 좌표를 $(x_0:x_1:x_2:y_0:y_1:y_2)$ 로 적고, 세 변수의 이차식 $Q_i$, $R_i$ 를 골라 다음 세 식의 교차 $X$ 를 잡는다.
+$\mathbb{CP}^5$ 의 좌표를 $(x_0:x_1:x_2:y_0:y_1:y_2)$ 로 적고, 세 변수의 이차식 $Q_i$, $R_i$ 를 $i=1,2,3$ 에 대해 골라 다음 세 식의 교차 $X$ 를 잡는다.
 
 $$
-Q_i(x_0,x_1,x_2)+R_i(y_0,y_1,y_2)=0,\qquad i=1,2,3
+Q_i(x_0,x_1,x_2)+R_i(y_0,y_1,y_2)=0
 $$
 
 이차식을 일반적으로 고르면 $X$ 는 매끄럽고, [K3 곡면](k3-surfaces.md) 문서의 예대로 K3 곡면이다. 사상 $\sigma(x:y)=(x:-y)$ 는 세 식을 바꾸지 않으므로 $X$ 를 $X$ 로 보낸다.
@@ -31,7 +31,11 @@ $Y$ 의 정칙 $1$ 형식은 $X$ 로 끌어올리면 $X$ 의 정칙 $1$ 형식�
 **Enriques 곡면** 은 연결된 콤팩트 복소곡면 $Y$ 로 다음 세 조건을 만족하는 것이다.
 
 $$
-H^1(Y,\mathcal O_Y)=0,\qquad K_Y\not\cong\mathcal O_Y,\qquad K_Y^{\otimes 2}\cong\mathcal O_Y
+\begin{gathered}
+H^1(Y,\mathcal O_Y)=0\cr
+K_Y\not\cong\mathcal O_Y\cr
+K_Y^{\otimes 2}\cong\mathcal O_Y
+\end{gathered}
 $$
 
 $K_Y$ 는 정칙 $2$ 형식의 선다발이고, $K_Y^{\otimes 2}$ 의 단면은 $2$ 형식 두 개의 곱으로 국소적으로 적히는 대상이다. 첫 조건은 $q=0$ 이다. 직관 절의 몫 $Y=X/\sigma$ 는 $q=0$ 이고, $\omega$ 가 내려가지 않으므로 $K_Y$ 는 자명하지 않고, $\omega\otimes\omega$ 가 내려가므로 $K_Y^{\otimes 2}$ 는 자명하다. 따라서 Enriques 곡면이다.
@@ -50,9 +54,9 @@ Enriques 곡면은 $p_g=0$ 이다. $K_Y$ 의 $0$ 이 아닌 단면 $s$ 가 있�
 
 $K_Y$ 는 제곱이 자명한 선다발이므로 $Y$ 의 두 겹 덮개 $\pi:X\to Y$ 를 정한다. $K_Y^{\otimes 2}$ 를 자명하게 하는 단면 $s$ 를 하나 고르고, $K_Y$ 의 원소 $v$ 가운데 $v\otimes v=s$ 인 것을 모은 곡면이 $X$ 다. $s$ 가 어디서도 $0$ 이 아니므로 분기점이 없다. 이것을 **K3 덮개(K3 cover)** 라 한다.
 
-정리. Enriques 곡면의 K3 덮개는 K3 곡면이고, $Y$ 의 [기본군](fundamental-group.md)은 $\mathbb Z/2$ 다.
+Enriques 곡면의 K3 덮개는 K3 곡면이고, $Y$ 의 [기본군](fundamental-group.md)은 $\mathbb Z/2$ 다.
 
-증명의 요지. $K_X=\pi^\ast K_Y$ 이고 $\pi^\ast K_Y$ 는 덮개 위에서 자명해지므로 $K_X\cong\mathcal O_X$ 다. Noether 공식의 두 항은 분기점 없는 두 겹 [덮개공간](covering-spaces.md)에서 모두 두 배가 되므로 $\chi(\mathcal O_X)=2\chi(\mathcal O_Y)=2(1-0+0)=2$ 다. $p_g(X)=1$ 이므로 $q(X)=0$ 이고, $X$ 는 K3 곡면이다. K3 곡면은 단순연결이므로 $X$ 가 $Y$ 의 보편 덮개이고 기본군은 덮개 변환군 $\mathbb Z/2$ 다.
+증명은 $K_X=\pi^\ast K_Y$ 에서 시작한다. $\pi^\ast K_Y$ 는 덮개 위에서 자명해지므로 $K_X\cong\mathcal O_X$ 다. Noether 공식의 두 항은 분기점 없는 두 겹 [덮개공간](covering-spaces.md)에서 모두 두 배가 되므로 $\chi(\mathcal O_X)=2\chi(\mathcal O_Y)=2(1-0+0)=2$ 다. $p_g(X)=1$ 이므로 $q(X)=0$ 이고, $X$ 는 K3 곡면이다. K3 곡면은 단순연결이므로 $X$ 가 $Y$ 의 보편 덮개이고 기본군은 덮개 변환군 $\mathbb Z/2$ 다.
 
 거꾸로 K3 곡면을 고정점 없는 대합으로 나눈 몫은 직관 절의 논법대로 Enriques 곡면이다. 그래서 Enriques 곡면은 고정점 없는 대합을 갖춘 K3 곡면과 같은 것이다.
 
@@ -66,7 +70,7 @@ $b_1=0$ 이므로 $b_2=12-2=10$ 이다. $p_g=0$ 이므로 $h^{1,1}=b_2=10$ 이�
 
 $H^2(Y,\mathbb Z)$ 는 $\mathbb Z^{10}\oplus\mathbb Z/2$ 이고, 꼬임 부분은 $K_Y$ 의 류가 생성한다. 꼬임을 나눈 격자 위의 [교차형식](intersection-form.md)은 단모듈러이고 부호수가 $(1,9)$ 이며 짝수다.
 
-부호수는 Hirzebruch 부호수 공식(Hirzebruch signature formula) $\tau=(c_1^2-2c_2)/3=(0-24)/3=-8$ 과 $b_2=10$ 에서 나온다. 짝수성은 Wu 공식(Wu formula) $x\cdot x\equiv x\cdot K_Y \pmod 2$ 에서 나온다. $K_Y$ 가 꼬임 원소라 우변이 $0$ 이다. 부정부호 짝수 단모듈러 형식은 계수와 부호수로 정해지므로 다음이 나온다[^1].
+부호수는 Hirzebruch 부호수 공식(Hirzebruch signature formula) $\tau=(c_1^2-2c_2)/3=(0-24)/3=-8$ 과 $b_2=10$ 에서 나온다. 짝수성은 Wu 공식(Wu formula) $x\cdot x\equiv x\cdot K_Y \pmod 2$ 에서 나온다. $K_Y$ 가 꼬임 원소라 우변이 $0$ 이다. 부정부호 짝수 단모듈러 형식은 계수와 부호수로 정해지므로 다음 동형이 나온다[^1].
 
 $$
 H^2(Y,\mathbb Z)/\mathrm{tors}\cong U\oplus E_8(-1)
@@ -78,14 +82,14 @@ $U$ 는 쌍곡형식, $E_8(-1)$ 은 [E₈ 격자](e8-lattice.md)의 형식에 $-
 
 모든 Enriques 곡면은 사영 대수곡면이다. $H^2(Y,\mathbb C)$ 의 모든 류가 $(1,1)$ 형이므로 [Lefschetz (1,1) 정리](lefschetz-1-1-theorem.md)로 모든 정수 류가 선다발의 류이고, 부호수 $(1,9)$ 의 양의 방향에서 자기교차수가 양인 선다발을 고를 수 있다. 그러므로 Picard 수는 $10$ 이다. K3 곡면은 Picard 수가 $0$ 인 것도 있어 사영이 아닐 수 있다는 점과 다르다.
 
-## 유리곡면과의 구별
+## 유리곡면과 구별하기
 
-[Castelnuovo 유리성 판정법](castelnuovo-rationality-criterion.md). 매끄러운 사영 대수곡면이 유리곡면일 필요충분조건은 $q=P_2=0$ 이다[^2]. Enriques 곡면은 $q=p_g=0$ 이지만 $P_2=1$ 이므로 유리곡면이 아니다. 직관 절의 물음에 대한 답이다.
+[Castelnuovo 유리성 판정법](castelnuovo-rationality-criterion.md)에 따르면, 매끄러운 사영 대수곡면이 유리곡면일 필요충분조건은 $q=P_2=0$ 이다[^2]. Enriques 곡면은 $q=p_g=0$ 이지만 $P_2=1$ 이므로 유리곡면이 아니다. 직관 절의 물음에 대한 답이다.
 
 # 활용
 
 - 곡면 분류. 극소 대수곡면 가운데 [Kodaira 차원](kodaira-dimension.md)이 $0$ 인 것은 K3 곡면, Enriques 곡면, 아벨 곡면, [쌍타원 곡면](bielliptic-surfaces.md)의 네 부류이고, $(b_1,p_g)$ 가 차례로 $(0,1)$, $(0,0)$, $(4,1)$, $(2,0)$ 이다[^2]. 넷 가운데 Enriques 곡면만 $b_1=p_g=0$ 이다.
-- 4 차원 위상. Enriques 곡면의 교차형식은 짝수인데 부호수가 $-8$ 이다. $w_2$ 는 $c_1=-K_Y$ 를 $2$ 로 줄인 것이고 $K_Y$ 의 류가 $0$ 이 아니므로 스핀 다양체가 아니다. [Rokhlin 정리](rokhlin-theorem.md)가 단순연결을 가정해야 하는 이유를 보이는 예다.
+- 4 차원 위상. Enriques 곡면의 교차형식은 짝수인데 부호수가 $-8$ 이다. $w_2$ 는 $c_1=-K_Y$ 를 $2$ 로 줄인 것이고 $K_Y$ 의 류가 $0$ 이 아니므로 스핀 다양체가 아니다. [Rokhlin 정리](rokhlin-theorem.md)의 스핀 가정을 짝수 교차형식으로 바꿔 말하려면 단순연결이 필요하다는 것을 보이는 예다.
 - 모듈라이. Enriques 곡면은 $\sigma^\ast$ 가 부호를 바꾸는 계수 $12$ 의 격자로 주기를 적어 $10$ 차원의 모듈라이 공간을 갖는다. 직관 절의 이차식 $Q_i$, $R_i$ 의 계수를 바꾸면 이 공간의 열린 부분이 나온다[^1].
 
 [^1]: W. Barth, K. Hulek, C. Peters and A. Van de Ven, *Compact Complex Surfaces*, 2nd ed., Springer, 2004, Chapter VIII.

@@ -8,29 +8,29 @@
 
 # 직관
 
-Lefschetz (1,1) 정리의 직관 절은 복소 원환면 안의 곡선 $C$ 위에서 정칙 좌표가 하나뿐이라 $dz\_1\wedge dz\_2$ 의 적분이 $0$ 이 된다는 데서 시작했다. 같은 셈을 높은 차원에서 한다.
+Lefschetz (1,1) 정리의 직관 절은 복소 원환면 안의 곡선 $C$ 위에서 정칙 좌표가 하나뿐이라 $dz_1\wedge dz_2$ 의 적분이 $0$ 이 된다는 데서 시작했다. 같은 셈을 높은 차원에서 한다.
 
 $X$ 를 복소 $n$ 차원 다양체, $Z$ 를 그 안의 복소 $n-k$ 차원 부분다양체라 하자. $Z$ 위에는 정칙 좌표가 $n-k$ 개뿐이다. $dz$ 꼴 $p$ 개와 $d\bar z$ 꼴 $q$ 개를 곱한 $(p,q)$ 형식을 $Z$ 위에서 적분할 때 $p+q=2(n-k)$ 이고 $p\gt n-k$ 이면, $dz$ 꼴이 $Z$ 의 정칙 좌표 수보다 많아 형식이 $Z$ 위에서 $0$ 이다. $q\gt n-k$ 일 때도 같으므로 $p=q=n-k$ 인 형식만 $Z$ 위의 적분이 $0$ 이 아닐 수 있다.
 
 [Poincaré 쌍대성](poincare-duality.md)으로 $Z$ 는 정수 코호몰로지류 $\lbrack Z\rbrack\in H^{2k}(X,\mathbb Z)$ 를 준다. 위의 적분 조건을 이 류로 옮기면, 복소계수 코호몰로지의 다음 분해에서 $\lbrack Z\rbrack$ 가 $H^{k,k}$ 성분에만 놓인다.
 
 $$
-H^{2k}(X,\mathbb C)=\bigoplus_{p+q=2k}H^{p,q}
+H^{2k}(X,\mathbb C)=\bigoplus H^{p,q}
 $$
 
-부분다양체의 류는 정수류이면서 $H^{k,k}$ 에 놓인다. Hodge 추측은 이 두 조건을 만족하는 류가, 유리수 계수를 허용하면, 모두 부분다양체에서 온다고 말한다. $k=1$ 이면 원환면의 곡선에 대해 Lefschetz (1,1) 정리가 보인 것과 같은 진술이다.
+직합은 $p+q=2k$ 인 쌍 전체에 걸친다. 부분다양체의 류는 정수류이면서 $H^{k,k}$ 에 놓인다. Hodge 추측은 이 두 조건을 만족하는 류가, 유리수 계수를 허용하면, 모두 부분다양체에서 온다고 말한다. $k=1$ 이면 원환면의 곡선에 대해 Lefschetz (1,1) 정리가 보인 것과 같은 진술이다.
 
 # 정의
 
 $X$ 를 복소수체 위의 매끄러운 사영 [대수다양체](algebraic-varieties.md)라 하고 복소 차원을 $n$ 이라 하자. 사영 다양체는 [Kähler 다양체](kahler-manifolds.md)이므로 직관 절의 분해가 [Hodge 이론](hodge-theory.md)으로 성립한다.
 
-**대수적 순환(algebraic cycle)** 은 여차원 $k$ 인 기약 부분다양체 $Z_i$ 들의 정수 계수 형식 합 $\sum_i n_iZ_i$ 다. 순환류 사상(cycle class map)은 순환에 류를 대응시킨다.
+**대수적 순환(algebraic cycle)** 은 여차원 $k$ 인 기약 부분다양체 $Z_i$ 들에 정수 계수 $n_i$ 를 매겨 형식적으로 더한 것이다. 순환류 사상(cycle class map)은 다음 식으로 순환에 류를 대응시킨다.
 
 $$
-\mathrm{cl}\Big(\sum_i n_iZ_i\Big)=\sum_i n_i\lbrack Z_i\rbrack\in H^{2k}(X,\mathbb Z)
+\mathrm{cl}\Big(\sum n_iZ_i\Big)=\sum n_i\lbrack Z_i\rbrack\in H^{2k}(X,\mathbb Z)
 $$
 
-**Hodge 류(Hodge class)** 는 유리 코호몰로지류 가운데 복소계수로 보았을 때 $H^{k,k}$ 에 놓이는 것이다. 그 전체를 다음과 같이 쓴다.
+두 합은 순환의 성분 전체에 걸친다. **Hodge 류(Hodge class)** 는 유리 코호몰로지류 가운데 복소계수로 보았을 때 $H^{k,k}$ 에 놓이는 것이다. 그 전체는 다음 군이다.
 
 $$
 \mathrm{Hdg}^k(X)=H^{2k}(X,\mathbb Q)\cap H^{k,k}
@@ -38,7 +38,7 @@ $$
 
 직관 절의 셈은 대수적 순환의 류가 Hodge 류라는 것이다. 두 타원곡선의 곱 $E_1\times E_2$ 에서 $E_1\times\lbrace q\rbrace$ 와 $\lbrace p\rbrace\times E_2$ 의 류가 $\mathrm{Hdg}^1$ 의 원소다.
 
-추측. 모든 $k$ 에서 $\mathrm{Hdg}^k(X)$ 의 원소는 대수적 순환의 류의 유리수 계수 결합이다. 곧 $\mathrm{cl}\otimes\mathbb Q$ 가 $\mathrm{Hdg}^k(X)$ 위로 가는 전사다.
+Hodge 추측은 모든 $k$ 에서 $\mathrm{Hdg}^k(X)$ 의 원소가 대수적 순환의 류의 유리수 계수 결합이라고 말한다. 곧 $\mathrm{cl}\otimes\mathbb Q$ 가 $\mathrm{Hdg}^k(X)$ 위로 가는 전사다.
 
 # 성질
 
@@ -60,7 +60,7 @@ $$
 
 $\mathrm{Hdg}^k$ 를 정수 계수로 바꾼 진술은 거짓이다. 꼬임 원소인 정수류는 복소계수로 보내면 $0$ 이므로 언제나 $H^{k,k}$ 조건을 만족한다. Atiyah 와 Hirzebruch 는 대수적 순환의 류가 아닌 꼬임 정수류를 가진 사영 다양체를 만들었다[^3]. 그래서 추측은 유리수 계수로 진술한다.
 
-## Kähler 다양체로의 확장
+## Kähler 다양체로 넓히기
 
 $X$ 를 사영이 아닌 콤팩트 Kähler 다양체로 바꾸면 대수적 순환 대신 연접 해석적 층(coherent analytic sheaf)의 Chern 류를 쓴다. Voisin 은 이 판본이 거짓인 $4$ 차원 복소 원환면을 만들었다[^4]. 이 예의 Hodge 류는 어떤 연접 층의 Chern 류의 유리수 결합도 아니다.
 

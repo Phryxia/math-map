@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 211 / 347. 다음 문서는 212번 hopf-surfaces.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 221 / 347. 다음 문서는 222번 kodaira-embedding-theorem.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -219,6 +219,16 @@
 | kahler-manifolds | 전면 재작성: 인라인 frac 넷, 인라인 합 넷, qquad 셋, 첨자 표기 둘, 다음이 둘, 다음과 같다, 자리, 인 것과, 표시식 합 첨자. Calabi 추측의 유일성을 Kähler 류마다로, Dolbeault 와 Betti 수 관계의 과장을 바로잡음 |
 | albanese-variety | 전면 재작성: 첨자 표기, 인라인 첨자 적분, 와의 제목, 로의. unipotent 를 단일값으로 옮긴 것, Pic^0 출처, Albanese 상이 원환면이라는 서술을 바로잡음 |
 | calabi-conjecture | 전면 재작성: 첨자 표기, 인라인 합, 인라인 frac, 자리, 정리 이름표, 로의 제목, qquad, 붙, 각주 위치 다섯, 각주 사이 빈 줄 |
+| hopf-surfaces | 첨자 표기 열둘. class VII 정의에 Kodaira 차원 −∞ 조건을 넣음 |
+| k3-surfaces | 첨자 표기, qquad, 다음과 같다, 정리 이름표, 인라인 frac. 주기 영역을 사영공간의 열린 집합에서 이차 초곡면의 열린 집합으로, Torelli 격자 동형에 교차형식 보존을 넣음 |
+| enriques-surfaces | qquad 둘, 정리 이름표, 증명의 요지, 다음이, 와의 제목, 이름표. Rokhlin 정리의 가정을 단순연결로 적은 것을 스핀과 짝수 형식의 관계로 바로잡음 |
+| kahler-einstein-metrics | 전면 재작성: 첨자 표기, qquad 둘, 다음이, 다음과 같다, 정리 이름표 여섯, 증명의 요지, 동치 둘, 각주 위치, 각주 사이 빈 줄. 유일성 논증의 결론(ψ=0)을 이어 씀 |
+| extremal-kahler-metrics | 다음이 둘, 동치, 표시식 합 첨자, 인용 블록 이름표 둘, 와의 제목, 각주 사이 빈 줄 |
+| kahler-ricci-flow | 전면 재작성: 자리, 닿 둘, 첨자 표기, qquad 셋, 다음과 같다, 표시식 text, 정리 이름표 넷, 증명의 요지, 붙, 각주 위치, 각주 사이 빈 줄 |
+| kahler-ricci-solitons | 전면 재작성: 첨자 표기, 인라인 합 둘, 다음이, 정리 이름표 넷, 각주 위치, 각주 사이 빈 줄 |
+| kodaira-vanishing-theorem | 다음이 둘, 첨자 표기 셋, 정리 이름표, qquad, 에서의 |
+| lefschetz-1-1-theorem | 인 것과, 첨자 표기 열, 에서의, 정리 이름표 |
+| hodge-conjecture | 첨자 표기, 표시식 직합과 합 첨자, 인라인 합, 다음과 같이, 추측 이름표, 로의 제목 |
 
 ## 남긴 문제
 

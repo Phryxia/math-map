@@ -8,7 +8,7 @@
 
 # 직관
 
-곡선 $C$ 위에서 차수 $d$ 인 선다발 $\mathcal O(D)$ 의 단면 수를 Riemann–Roch 정리로 구하면 다음이 나온다.
+곡선 $C$ 위에서 차수 $d$ 인 선다발 $\mathcal O(D)$ 의 단면 수를 Riemann–Roch 정리로 구하면 다음 등식이 나온다.
 
 $$
 h^0(D)-h^1(D)=d+1-g
@@ -20,12 +20,12 @@ $D=K+A$ 이고 $A$ 의 차수가 양이면, [Serre 쌍대성](serre-duality.md)�
 
 # 정의
 
-$X$ 를 $n$ 차원 콤팩트 Kähler 다양체, $L$ 을 정칙 선다발이라 한다. $L$ 에 Hermite 계량 $h$ 가 있어 그 곡률 형식 $i\Theta\_h$ 가 모든 점에서 양의 정부호 $(1,1)$ 형식이면 $L$ 을 **양의 선다발(positive line bundle)** 이라 한다. 사영 다양체에서는 양의 선다발과 풍부한(ample) 선다발이 같다.
+$X$ 를 $n$ 차원 콤팩트 Kähler 다양체, $L$ 을 정칙 선다발이라 한다. $L$ 에 Hermite 계량 $h$ 가 있어 그 곡률 형식 $i\Theta_h$ 가 모든 점에서 양의 정부호 $(1,1)$ 형식이면 $L$ 을 **양의 선다발(positive line bundle)** 이라 한다. 사영 다양체에서는 양의 선다발과 풍부한(ample) 선다발이 같다.
 
-정리. $L$ 이 양이면 다음이 성립한다[^1].
+Kodaira 소멸 정리에 따르면, $L$ 이 양일 때 $q\gt 0$ 인 모든 $q$ 에서 다음 등식이 성립한다[^1].
 
 $$
-H^q(X,K_X\otimes L)=0\qquad(q\gt 0)
+H^q(X,K_X\otimes L)=0
 $$
 
 Serre 쌍대성으로 바꾸면 $H^q(X,L^{-1})=0$ $(q\lt n)$ 과 동치다. 직관 절의 사영평면에서 $L^{-1}=\mathcal O(-1)$ 이고 $H^0$, $H^1$ 이 $0$ 이다.
@@ -40,13 +40,13 @@ $$
 \Delta_{\bar\partial}=\Delta_{\partial}+\lbrack i\Theta_h,\Lambda\rbrack
 $$
 
-조화형식 $\alpha$ 와 내적을 취하면 다음이 나온다.
+조화형식 $\alpha$ 와 내적을 취하면 다음 식이 나온다.
 
 $$
 0=\lVert\bar\partial\alpha\rVert^2+\lVert\bar\partial^\ast\alpha\rVert^2\ge\langle\lbrack i\Theta_h,\Lambda\rbrack\alpha,\alpha\rangle
 $$
 
-곡률이 양이면 $(n,q)$ 형식에서 $\lbrack i\Theta\_h,\Lambda\rbrack$ 은 $q\gt 0$ 일 때 양의 정부호이므로 $\alpha=0$ 이다[^1].
+곡률이 양이면 $(n,q)$ 형식에서 $\lbrack i\Theta_h,\Lambda\rbrack$ 은 $q\gt 0$ 일 때 양의 정부호이므로 $\alpha=0$ 이다[^1].
 
 ## 곡선과 사영공간
 
@@ -62,8 +62,8 @@ $L$ 이 양이 아니어도 크고 nef 이면 같은 결론이 성립한다(Kawa
 
 # 활용
 
-- 단면의 개수. [Kodaira 차원](kodaira-dimension.md)의 일반형 곡면에서 $m\ge 2$ 이면 $P\_m=h^0(mK)$ 를 Riemann–Roch 로 계산할 수 있는 것은 $mK=K+(m-1)K$ 에 이 정리를 쓴 결과다. 이때 $K$ 는 극소 모형에서 크고 nef 이므로 Kawamata–Viehweg 판본을 쓴다.
-- 사영 매장. [Kodaira 매장 정리](kodaira-embedding-theorem.md)는 양의 선다발의 높은 거듭제곱이 점을 가르고 접벡터를 가른다는 것을 부풀린 다양체에서의 $H^1$ 소멸로 증명한다. 그래서 정수 Kähler 류를 갖는 콤팩트 Kähler 다양체는 사영 다양체다.
+- 단면의 개수. [Kodaira 차원](kodaira-dimension.md)의 일반형 곡면에서 $m\ge 2$ 이면 $P_m=h^0(mK)$ 를 Riemann–Roch 로 계산할 수 있는 것은 $mK=K+(m-1)K$ 에 이 정리를 쓴 결과다. 이때 $K$ 는 극소 모형에서 크고 nef 이므로 Kawamata–Viehweg 판본을 쓴다.
+- 사영 매장. [Kodaira 매장 정리](kodaira-embedding-theorem.md)는 양의 선다발의 높은 거듭제곱이 점을 가르고 접벡터를 가른다는 것을 부풀린 다양체 위의 $H^1$ 소멸로 증명한다. 그래서 정수 Kähler 류를 갖는 콤팩트 Kähler 다양체는 사영 다양체다.
 - [Lefschetz 초평면 정리](lefschetz-hyperplane-theorem.md). 풍부한 초곡면 $Y\subset X$ 에서 $H^k(X)\to H^k(Y)$ 가 $k\lt n-1$ 이면 동형이라는 정리의 Hodge 이론적 증명이 Akizuki–Nakano 판본을 쓴다.
 - 곡선 위의 단면. 곡선에서 $\deg D\gt 2g-2$ 이면 $h^1(D)=0$ 이고 $h^0(D)=\deg D+1-g$ 다. [Clifford 정리](clifford-theorem.md)와 [Weierstrass 점](weierstrass-points.md)의 계산이 이 범위 밖의 특수한 인자를 다룬다.
 
