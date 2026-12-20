@@ -18,13 +18,12 @@ Freedman 은 교차점을 없애는 대신 다음 단계로 민다. 원판 하�
 
 ## Kirby–Siebenmann 불변량
 
-위상다양체가 조각마다 선형인 구조(piecewise linear structure)를 갖는 데 대한 장애를 **Kirby–Siebenmann 불변량(Kirby–Siebenmann invariant)** 이라 한다. 닫힌 $4$ 차원 다양체 $M$ 에서는
+위상다양체가 조각마다 선형인 구조(piecewise linear structure)를 갖는 데 대한 장애를 **Kirby–Siebenmann 불변량(Kirby–Siebenmann invariant)** 이라 한다. 닫힌 $4$ 차원 다양체 $M$ 에서 이 불변량은 다음 군의 원소다.
 
 $$
 \mathrm{ks}(M)\in H^4(M;\mathbb Z/2)\cong\mathbb Z/2
 $$
 
-의 원소다.
 
 - 매끄러운 다양체는 조각마다 선형인 구조를 가지므로 $\mathrm{ks}=0$ 이다. $S^4$, $S^2\times S^2$, $\mathbb{CP}^2$ 가 그렇다.
 - Freedman 정리의 실현 부분이 주는, 교차형식이 $\mathbb{CP}^2$ 와 같은 $(1)$ 이고 $\mathrm{ks}=1$ 인 다양체를 가짜 $\mathbb{CP}^2$(fake $\mathbb{CP}^2$, Chern 다양체)라 한다.
@@ -44,15 +43,15 @@ $D^2\times D^2$ 의 중심 원판 $D^2\times 0$ 에 횡단 자기교차점을 �
 
 짝수형에서는 두 값이 독립이 아니다. [Rokhlin 정리](rokhlin-theorem.md)가 매끄러운 경우의 부호수를 $16$ 으로 나누므로 $\mathrm{ks}(M)=\sigma(M)/8 \bmod 2$ 가 성립하고, 짝수형 하나마다 다양체가 위상동형까지 하나다. 홀수형에서는 $\mathrm{ks}$ 의 두 값이 모두 실현되어 다양체가 둘이다.
 
-## 증명의 요지
+## 증명
 
 Casson 손잡이가 $D^2\times\mathbb R^2$ 에 위상동형임을 보이는 것이 증명의 본체다. 무한탑에서 층마다 교차점을 다음 층으로 밀어내는 구성을 하고, 그 극한이 표준 손잡이가 되는 것을 Bing 수축 판정(Bing shrinking criterion)으로 확인한다. 이것을 쓰면 단연결 $4$ 차원 [코보디즘](cobordism.md)에서 위상적 손잡이 소거가 되고 s-코보디즘 정리의 증명이 그대로 옮겨간다.
 
 ## 4 차원 위상적 Poincaré 추측
 
-교차형식이 $0$ 인 경우가 호몰로지 $4$ 구다. 교차형식이 $0$ 이면 짝수형이므로 $\mathrm{ks}=0$ 이고, 정리로 그 다양체는 $S^4$ 와 위상동형이다. 따라서 $4$ 차원 위상적 Poincaré 추측이 성립한다.
+단연결이고 교차형식이 $0$ 인 닫힌 $4$ 차원 다양체는 호모토피 $4$ 구다. 교차형식이 $0$ 이면 짝수형이고 부호수가 $0$ 이므로 $\mathrm{ks}=0$ 이고, 정리로 그 다양체는 $S^4$ 와 위상동형이다. 따라서 $4$ 차원 위상적 Poincaré 추측이 성립한다.
 
-## 매끄러운 범주와의 차이
+## 매끄러운 범주와 다른 점
 
 실현 부분이 정부호 짝수형 $E_8$ 을 교차형식으로 갖는 위상다양체를 준다. [Donaldson 불변량](donaldson-invariants.md)을 정의하는 모듈라이 공간(moduli space)에서 Donaldson 대각화 정리(Donaldson's diagonalization theorem)가 나온다. 닫힌 단연결 매끄러운 $4$ 차원 다양체의 정부호 교차형식은 $\pm$ 항등행렬로 대각화된다. $E_8$ 은 정부호이면서 항등행렬과 동형이 아니므로 그 위상다양체에는 매끄러운 구조가 없다.
 

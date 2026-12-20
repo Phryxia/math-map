@@ -11,16 +11,16 @@
 이번에는 원환에서 음의 실축 근처의 부채꼴을 잘라 낸 집합을 $K'$ 로 둔다. $K'$ 의 바깥은 잘라 낸 틈을 통해 구멍과 무한히 먼 쪽이 이어진다. 극을 그 틈을 따라 조금씩 밖으로 옮길 수 있다. 극을 $a$ 에서 가까운 점 $b$ 로 옮기는 계산은 다음 등비급수다.
 
 $$
-\frac{1}{z-a}=\frac{1}{(z-b)-(a-b)}=\sum_{k\ge 0}\frac{(a-b)^k}{(z-b)^{k+1}}
+\frac{1}{z-a}=\frac{1}{(z-b)-(a-b)}=\sum\frac{(a-b)^k}{(z-b)^{k+1}}
 $$
 
-$\lvert a-b\rvert$ 가 $b$ 에서 $K'$ 까지의 거리보다 작으면 이 급수는 $K'$ 위에서 [균등수렴](uniform-convergence.md)하므로, 극이 $a$ 인 함수가 극이 $b$ 인 유리함수로 근사된다. 이것을 되풀이해 극을 $\lvert c\rvert\gt 2$ 인 점 $c$ 까지 옮기면 마지막 단계는 다음 멱급수다.
+합은 $k\ge 0$ 에 걸친다. $\lvert a-b\rvert$ 가 $b$ 에서 $K'$ 까지의 거리보다 작으면 이 급수는 $K'$ 위에서 [균등수렴](uniform-convergence.md)하므로, 극이 $a$ 인 함수가 극이 $b$ 인 유리함수로 근사된다. 이것을 되풀이해 극을 $\lvert c\rvert\gt 2$ 인 점 $c$ 까지 옮기면 마지막 단계는 다음 멱급수다.
 
 $$
-\frac{1}{z-c}=-\sum_{k\ge 0}\frac{z^k}{c^{k+1}}
+\frac{1}{z-c}=-\sum\frac{z^k}{c^{k+1}}
 $$
 
-$K'$ 위에서 $\lvert z/c\rvert\lt 1$ 이 한결같이 성립하므로 부분합인 다항식이 $1/(z-c)$ 를 균등하게 근사한다. 그래서 $1/z$ 는 $K'$ 위에서 다항식으로 근사된다.
+합은 $k\ge 0$ 에 걸친다. $K'$ 위에서 $\lvert z/c\rvert\lt 1$ 이 한결같이 성립하므로 부분합인 다항식이 $1/(z-c)$ 를 균등하게 근사한다. 그래서 $1/z$ 는 $K'$ 위에서 다항식으로 근사된다.
 
 # 정의
 
@@ -38,15 +38,15 @@ $\mathbb C\setminus K$ 는 열린집합이고 [연결성](connectedness.md)으�
 
 $K$ 가 콤팩트 집합이고 집합 $A$ 가 $\mathbb C\setminus K$ 의 유계 연결성분마다 점을 하나 이상 포함한다고 하자. $K$ 위의 정칙함수는 극이 모두 $A$ 에 있는 유리함수로 $K$ 위에서 균등근사된다. 특히 $\mathbb C\setminus K$ 가 연결이면 $K$ 위의 정칙함수는 다항식으로 균등근사된다[^1].
 
-원환 $K$ 에서는 $A=\lbrace 0\rbrace$ 로 잡을 수 있고, 극이 $0$ 에만 있는 유리함수는 $\sum_{k=-m}^{m}c_kz^k$ 꼴이다. $K'$ 에서는 $A$ 가 비어 있어도 되므로 다항식으로 근사된다.
+원환 $K$ 에서는 $A=\lbrace 0\rbrace$ 로 잡을 수 있고, 극이 $0$ 에만 있는 유리함수는 $c_{-m}z^{-m}+\cdots+c_mz^m$ 꼴이다. $K'$ 에서는 $A$ 가 비어 있어도 되므로 다항식으로 근사된다.
 
 # 성질
 
-## 증명의 요지
+## 증명
 
 증명은 세 단계다[^1].
 
-1. $f$ 가 정칙인 열린집합 $U$ 안에서 $K$ 를 감싸는 선분들의 합 $\Gamma$ 를 잡는다. 평면을 작은 정사각형 격자로 나누고 $K$ 와 만나는 정사각형들의 둘레 가운데 이웃과 겹치지 않는 변만 남기면 된다. Cauchy 적분 공식(Cauchy integral formula)으로 $K$ 위에서 $f(z)=\frac{1}{2\pi i}\int_\Gamma\frac{f(w)}{w-z}\thinspace dw$ 다.
+1. $f$ 가 정칙인 열린집합 $U$ 안에서 $K$ 를 감싸는 선분들의 합 $\Gamma$ 를 잡는다. 평면을 작은 정사각형 격자로 나누고 $K$ 와 만나는 정사각형들의 둘레 가운데 이웃과 겹치지 않는 변만 남기면 된다. Cauchy 적분 공식(Cauchy integral formula)에 따르면, $K$ 위의 점 $z$ 에서 $f(z)$ 는 $f(w)/(w-z)$ 를 $\Gamma$ 위에서 적분해 $2\pi i$ 로 나눈 값이다.
 2. 이 적분의 Riemann 합은 극이 $\Gamma$ 위에 있는 유리함수다. $\Gamma$ 와 $K$ 사이의 거리가 양수이므로 피적분함수가 $w$ 에 대해 $z\in K$ 와 상관없이 고르게 연속이고, Riemann 합이 $K$ 위에서 $f$ 로 균등수렴한다.
 3. 직관 절의 등비급수로 극을 옮긴다. $\mathbb C\setminus K$ 의 한 연결성분 안에서, 극을 $a$ 에 둔 함수가 극을 $b$ 에 둔 유리함수로 균등근사되는 점 $b$ 들의 집합은 열려 있고 닫혀 있다. 그래서 이 집합은 성분 전체이고, 극을 $A$ 의 점까지, 유계가 아닌 성분에서는 무한히 먼 쪽까지 옮길 수 있다.
 
@@ -62,11 +62,12 @@ Runge 정리는 $f$ 가 $K$ 를 포함하는 열린집합에서 정칙이라고 
 
 # 활용
 
-- [Stone–Weierstrass 정리](stone-weierstrass.md)와의 대비. 실구간 $\lbrack -1,1\rbrack$ 위의 연속함수는 모두 다항식으로 근사된다. 단위원 $\lbrace\lvert z\rvert=1\rbrace$ 위의 $\bar z$ 는 연속이지만 단위원 위에서 $\bar z=1/z$ 이므로 직관 절의 적분 논법으로 $z$ 의 다항식으로 근사되지 않는다. 단위원의 여집합은 연결이 아니다.
+- [Stone–Weierstrass 정리](stone-weierstrass.md)와 견주기. 실구간 $\lbrack -1,1\rbrack$ 위의 연속함수는 모두 다항식으로 근사된다. 단위원 $\lbrace\lvert z\rvert=1\rbrace$ 위의 $\bar z$ 는 연속이지만 단위원 위에서 $\bar z=1/z$ 이므로 직관 절의 적분 논법으로 $z$ 의 다항식으로 근사되지 않는다. 단위원의 여집합은 연결이 아니다.
 - [Bernstein–Walsh 정리](bernstein-walsh-theorem.md). 여집합이 연결인 콤팩트 집합에서 다항식 근사가 된다는 Runge 정리의 결론에, 근사 오차가 차수에 따라 줄어드는 빠르기를 더한다. 그 빠르기는 $f$ 를 정칙으로 연장할 수 있는 범위로 정해진다.
-- 일반 열린집합에서의 Mittag-Leffler 정리(Mittag-Leffler theorem). 지정한 극과 주부를 갖는 유리형함수를 만들 때, 평면 전체에서는 [Weierstrass 인수분해 정리](weierstrass-factorization.md) 문서처럼 Taylor 다항식을 빼서 급수를 수렴시킨다. 일반 열린집합에서는 Taylor 다항식 대신 Runge 정리가 주는 유리함수를 뺀다[^2].
+- 일반 열린집합의 Mittag-Leffler 정리(Mittag-Leffler theorem). 지정한 극과 주부를 갖는 유리형함수를 만들 때, 평면 전체에서는 [Weierstrass 인수분해 정리](weierstrass-factorization.md) 문서처럼 Taylor 다항식을 빼서 급수를 수렴시킨다. 일반 열린집합에서는 Taylor 다항식 대신 Runge 정리가 주는 유리함수를 뺀다[^2].
 
 [^1]: E. M. Stein, R. Shakarchi, Complex Analysis, Princeton University Press, 2003, 2장 5절.
+
 [^2]: W. Rudin, Real and Complex Analysis, 3rd ed., McGraw-Hill, 1987, 13장, 20장.
 
 # 연관 문서

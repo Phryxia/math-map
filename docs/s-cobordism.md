@@ -10,13 +10,13 @@ $\Sigma$ 를 구면 $S^n$ 과 호모토피 동치인 닫힌 [다양체](manifold
 
 [Morse 이론](morse-theory.md)의 함수로 $W$ 를 높이에 따라 자르면, 한쪽 경계의 원기둥에 손잡이(handle)들을 차례로 붙여 $W$ 를 얻는다. 지표가 하나 차이 나는 두 손잡이 $h^{k}$ 와 $h^{k+1}$ 의 붙임 구가 정확히 한 점에서 가로지르면 그 둘을 함께 지울 수 있다. 손잡이를 다 지우면 $W$ 는 원기둥이다. $W$ 가 양쪽 경계로 변형수축된다는 가정에서 [사슬 복합체](chain-complexes.md)의 교차수는 $\pm 1$ 이 되지만, 교차점이 세 개이고 부호가 $+,+,-$ 일 수도 있다.
 
-부호가 반대인 교차점 두 개는 둘을 잇는 Whitney 원판(Whitney disk)을 찾아 한쪽을 그 위로 밀어 없앤다. 원판은 2 차원이고, 일반위치에서 $n$ 차원 공간 안의 두 2 차원 조각이 만나지 않으려면 다음이 필요하다.
+부호가 반대인 교차점 두 개는 둘을 잇는 Whitney 원판(Whitney disk)을 찾아 한쪽을 그 위로 밀어 없앤다. 원판은 2 차원이고, 일반위치에서 $n$ 차원 공간 안의 두 2 차원 조각이 만나지 않으려면 다음 조건이 필요하다.
 
 $$
-2+2\lt n\quad\Longleftrightarrow\quad n\ge5
+2+2\lt n
 $$
 
-여기서 $n$ 은 손잡이가 붙는 높이의 단면, 곧 경계와 같은 차원의 다양체의 차원이다. 그래서 정리는 $\dim W\ge6$ 을 요구한다. 기본군이 자명하지 않으면 교차점에 기본군의 원소가 붙어 교차수가 $\mathbb Z\lbrack\pi_1\rbrack$ 의 원소가 되고, 지울 수 없는 교차가 남을 수 있다. 남는 것을 재는 양이 [Reidemeister 비틀림](reidemeister-torsion.md)과 같은 방식으로 정의되는 Whitehead 비틀림이다.
+이 조건은 $n\ge5$ 와 같다. 여기서 $n$ 은 손잡이가 붙는 높이의 단면, 곧 경계와 같은 차원의 다양체의 차원이다. 그래서 정리는 $\dim W\ge6$ 을 요구한다. 기본군이 자명하지 않으면 교차점마다 기본군의 원소가 매겨져 교차수가 $\mathbb Z\lbrack\pi_1\rbrack$ 의 원소가 되고, 지울 수 없는 교차가 남을 수 있다. 남는 것을 재는 양이 [Reidemeister 비틀림](reidemeister-torsion.md)과 같은 방식으로 정의되는 Whitehead 비틀림이다.
 
 # 정의
 
@@ -28,28 +28,30 @@ $$
 
 ## Whitehead 군
 
-군 $\pi$ 에 대해 $\mathrm{GL}(\mathbb Z\pi)=\varinjlim\mathrm{GL}\_n(\mathbb Z\pi)$ 라 하자. **Whitehead 군(Whitehead group)** 은
+군 $\pi$ 에 대해 $\mathrm{GL}(\mathbb Z\pi)=\varinjlim\mathrm{GL}(n,\mathbb Z\pi)$ 라 하자. 다음 두 식으로 정한 $\mathrm{Wh}(\pi)$ 를 **Whitehead 군(Whitehead group)** 이라 한다.
 
 $$
-K_1(\mathbb Z\pi)=\mathrm{GL}(\mathbb Z\pi)^{\mathrm{ab}},\qquad
+\begin{gathered}
+K_1(\mathbb Z\pi)=\mathrm{GL}(\mathbb Z\pi)^{\mathrm{ab}}\cr
 \mathrm{Wh}(\pi)=K_1(\mathbb Z\pi)\big/\lbrace\pm g:g\in\pi\rbrace
+\end{gathered}
 $$
 
-의 $\mathrm{Wh}(\pi)$ 다. $\pm g$ 는 손잡이의 방향을 뒤집거나 덮개에서 들림을 옮기는 변환에 해당하므로 나눈다.
+$\pm g$ 는 손잡이의 방향을 뒤집거나 덮개에서 들림을 옮기는 변환에 해당하므로 나눈다.
 
-$\pi=\mathbb Z/5$ 의 생성원을 $g$ 라 하고 $u=g+g^{-1}-1$, $v=g^2+g^{-2}-1$ 로 두자. $g^3=g^{-2}$ 이므로 다음이 성립하고, 여기서 $uv=1$ 이 나온다.
+$\pi=\mathbb Z/5$ 의 생성원을 $g$ 라 하고 $u=g+g^{-1}-1$, $v=g^2+g^{-2}-1$ 로 두자. $g^3=g^{-2}$ 이므로 다음 등식이 성립하고, 여기서 $uv=1$ 이 나온다.
 
 $$
 (g+g^{-1})(g^2+g^{-2})=(g+g^{-1})+(g^2+g^{-2})
 $$
 
-따라서 $1\times 1$ [행렬](matrices.md) $(u)$ 는 $\mathrm{GL}\_1(\mathbb Z\pi)$ 의 원소다. $g$ 를 $e^{2\pi i/5}$ 로 보내면 $u$ 는 $2\cos(2\pi/5)-1\approx -0.382$ 로 가고, 절댓값이 $1$ 이 아니므로 $u$ 의 거듭제곱은 어느 것도 $\pm g^k$ 가 아니다. $u$ 는 $\mathrm{Wh}(\mathbb Z/5)$ 에서 $0$ 이 아니다.
+따라서 $1\times 1$ [행렬](matrices.md) $(u)$ 는 $\mathrm{GL}(1,\mathbb Z\pi)$ 의 원소다. $g$ 를 $e^{2\pi i/5}$ 로 보내면 $u$ 는 $2\cos(2\pi/5)-1\approx -0.382$ 로 가고, 절댓값이 $1$ 이 아니므로 $u$ 의 거듭제곱은 어느 것도 $\pm g^k$ 가 아니다. $u$ 는 $\mathrm{Wh}(\mathbb Z/5)$ 에서 $0$ 이 아니다.
 
 ## Whitehead 비틀림
 
 호모토피 동치 $f:X\to Y$ 마다 $\mathrm{Wh}(\pi_1 Y)$ 의 원소 $\tau(f)$ 가 정해지고, 이것을 $f$ 의 **Whitehead 비틀림(Whitehead torsion)** 이라 한다. h-코보디즘 $W$ 에서는 포함 $M_0\hookrightarrow W$ 의 Whitehead 비틀림을 $\tau(W,M_0)$ 로 쓴다. $\tau(W,M_0)=0$ 인 h-코보디즘을 **s-코보디즘(s-cobordism)** 이라 한다.
 
-원기둥 $M\times\lbrack 0,1\rbrack$ 에서는 손잡이가 없으므로 $\tau=0$ 이다. 손잡이를 이웃한 두 지표 $k$, $k+1$ 에만 남긴 분해에서 두 지표의 손잡이 사이 교차수 행렬이 $\mathbb Z\pi$ 위의 가역행렬이 되고, 그 행렬의 $\mathrm{Wh}(\pi)$ 에서의 류가 $\tau(W,M_0)$ 다.
+원기둥 $M\times\lbrack 0,1\rbrack$ 에서는 손잡이가 없으므로 $\tau=0$ 이다. 손잡이를 이웃한 두 지표 $k$, $k+1$ 에만 남긴 분해에서 두 지표의 손잡이 사이 교차수 행렬이 $\mathbb Z\pi$ 위의 가역행렬이 되고, 그 행렬이 $\mathrm{Wh}(\pi)$ 안에서 정하는 류가 $\tau(W,M_0)$ 다.
 
 # 성질
 
@@ -68,7 +70,7 @@ $\mathbb Z$ 위의 가역행렬은 [행렬식](determinants.md)이 $\pm1$ 이고
 
 고차원 Poincaré 추측(generalized Poincaré conjecture)은 $n\ge5$ 에서 $S^n$ 과 호모토피 동치인 닫힌 $n$ 다양체가 $S^n$ 과 위상동형이라는 진술이다. $n\ge 6$ 이면 직관 절의 $W$ 가 $\dim W\ge 6$ 인 단순연결 h-코보디즘이므로 원기둥이고, 원판 두 개를 도로 붙이면 구면이 된다. $n=5$ 이면 $W$ 가 5 차원이라 정리를 바로 쓸 수 없고, $\Sigma^5$ 를 경계로 하는 6 차원 가축 다양체(contractible manifold)에서 공 하나를 파낸 h-코보디즘에 정리를 써서 같은 결론을 얻는다.
 
-결론은 위상동형이고 미분동형이 아니다. 위 논증은 $\Sigma^n$ 이 두 원판의 합집합임을 주는데, 두 원판을 붙이는 방식이 $S^{n-1}$ 의 미분동형사상 하나를 정하고 그것이 항등사상과 매끄럽게 이어지지 않을 수 있다. [이색 구면](exotic-spheres.md)이 이 자리에서 나온다. $S^7$ 에 서로 미분동형이 아닌 매끄러운 구조가 28 개 있다는 Kervaire–Milnor 의 결과가 그 예다.
+결론은 위상동형이고 미분동형이 아니다. 위 논증은 $\Sigma^n$ 이 두 원판의 합집합임을 주는데, 두 원판을 붙이는 방식이 $S^{n-1}$ 의 미분동형사상 하나를 정하고 그것이 항등사상과 매끄럽게 이어지지 않을 수 있다. [이색 구면](exotic-spheres.md)이 여기서 나온다. $S^7$ 에 서로 미분동형이 아닌 매끄러운 구조가 28 개 있다는 Kervaire–Milnor 의 결과가 그 예다.
 
 ## 차원별 상황
 
@@ -96,9 +98,9 @@ $\mathrm{Wh}(\mathbb Z/n)$ 은 자유아벨군이고 계수가 $\left\lfloor n/2
 
 [기본군](fundamental-group.md)이 $\mathbb Z/5$ 이고 차원이 5 이상인 닫힌 다양체, 예컨대 5 차원 [렌즈 공간](lens-spaces.md)을 $M_0$ 로 잡으면, 실현 정리에 따라 $\tau(W,M_0)=u$ 인 h-코보디즘 $W$ 가 존재하고 이것은 원기둥이 아니다. 렌즈 공간의 호모토피 동치와 위상동형이 갈리는 것도 $\mathrm{Wh}(\mathbb Z/p)$ 가 자명하지 않은 데서 나온다.
 
-## 수술 이론에서의 쓰임
+## 수술 이론의 쓰임
 
-s-코보디즘 정리는 호모토피 정보와 비틀림에서 미분동형으로 건너가는 단계에 쓰인다. 고차원 다양체의 [수술 이론](surgery-theory.md)의 논법은 다음과 같다.
+s-코보디즘 정리는 호모토피 정보와 비틀림에서 미분동형으로 건너가는 단계에 쓰인다. 고차원 다양체의 [수술 이론](surgery-theory.md)의 논법은 아래 네 단계다.
 
 1. 호모토피형이 원하는 것과 같은 다양체를 수술로 만든다.
 2. 만든 것과 목표 사이에 h-코보디즘을 구성한다.

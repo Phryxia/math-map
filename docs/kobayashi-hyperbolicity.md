@@ -14,7 +14,7 @@ $X$ 가 원판이면 같은 방법으로 만든 거리가 쌍곡 거리 그대�
 
 # 정의
 
-복소다양체 $X$ 의 두 점 $p,q$ 에 대해 다음을 생각한다. 점 $p=x_0,x_1,\dots,x_m=q$ 와 정칙사상 $\phi_i:\mathbb D\to X$, 원판의 점 $a_i,b_i$ 가 $\phi_i(a_i)=x_{i-1}$, $\phi_i(b_i)=x_i$ 를 만족한다. 이런 사슬 전체에 대해 $\sum_i d(a_i,b_i)$ 의 하한을 $d_X(p,q)$ 라 하고, 이것을 **Kobayashi 의사거리(Kobayashi pseudo-distance)** 라 한다. 사슬을 쓰는 것은 삼각부등식을 얻기 위해서다.
+복소다양체 $X$ 의 두 점 $p,q$ 를 잇는 사슬을 생각한다. 사슬은 점 $p=x_0,x_1,\dots,x_m=q$ 와 정칙사상 $\phi_i:\mathbb D\to X$, 원판의 점 $a_i,b_i$ 로 이루어지고 $\phi_i(a_i)=x_{i-1}$, $\phi_i(b_i)=x_i$ 를 만족한다. 이런 사슬 전체에 대해 $d(a_i,b_i)$ 를 모두 더한 값의 하한을 $d_X(p,q)$ 라 하고, 이것을 **Kobayashi 의사거리(Kobayashi pseudo-distance)** 라 한다. 사슬을 쓰는 것은 삼각부등식을 얻기 위해서다.
 
 $d_X$ 가 참거리, 곧 $p\ne q$ 이면 $d_X(p,q)\gt 0$ 일 때 $X$ 를 **Kobayashi 쌍곡적(Kobayashi hyperbolic)** 이라 한다. 직관 절에서 $d_{\mathbb D}$ 는 쌍곡 거리이고 $d_{\mathbb C}=0$ 이므로, 원판은 쌍곡적이고 평면은 쌍곡적이 아니다.
 
@@ -26,7 +26,7 @@ $d_X$ 가 참거리, 곧 $p\ne q$ 이면 $d_X(p,q)\gt 0$ 일 때 $X$ 를 **Kobay
 
 ## 평면에서 오는 사상
 
-$X$ 가 쌍곡적이면 $\mathbb C$ 에서 $X$ 로 가는 정칙사상 $f$ 는 상수다. 거리 축소에서 $d_X(f(p),f(q))\le d_{\mathbb C}(p,q)=0$ 이므로 $f(p)=f(q)$ 다. 원판에서 [Liouville 정리](liouville-theorem.md)가 이 경우다.
+$X$ 가 쌍곡적이면 $\mathbb C$ 에서 $X$ 로 가는 정칙사상 $f$ 는 상수다. 거리 축소에서 $d_X(f(p),f(q))\le d_{\mathbb C}(p,q)=0$ 이므로 $f(p)=f(q)$ 다. $X$ 가 원판이면 이 결론이 [Liouville 정리](liouville-theorem.md)다.
 
 ## 두 점을 뺀 평면
 
@@ -34,13 +34,13 @@ $\mathbb C\setminus\lbrace 0,1\rbrace$ 은 쌍곡적이다. 이 영역의 보편
 
 ## Brody 정리
 
-$X$ 가 콤팩트 복소다양체이면, $X$ 가 쌍곡적인 것은 상수가 아닌 정칙사상 $\mathbb C\to X$ 가 없는 것과 동치다.[^1] 이것이 **Brody 정리(Brody's theorem)** 다. 콤팩트가 아니면 동치가 깨지는 예가 있다.
+$X$ 가 콤팩트 복소다양체이면, $X$ 가 쌍곡적일 필요충분조건은 상수가 아닌 정칙사상 $\mathbb C\to X$ 가 없다는 것이다[^1]. 이것이 **Brody 정리(Brody's theorem)** 다. 콤팩트가 아니면 동치가 깨지는 예가 있다.
 
 # 활용
 
 - 고차원 Picard 정리. 복소 사영공간 $\mathbb P^n$ 에서 일반 위치의 초평면 $2n+1$ 개를 뺀 영역은 쌍곡적이고, 그래서 그 영역으로 가는 평면의 정칙사상은 상수다.
 - 대수다양체의 유리점. Lang 은 쌍곡적인 사영다양체가 수체 위에서 유리점을 유한개만 갖는다고 추측했다. 곡선에서는 종수 $2$ 이상인 곡선이 쌍곡적이고, 유리점이 유한개라는 것이 [Faltings 정리](faltings-theorem.md)다.
-- Kobayashi 추측(Kobayashi conjecture). $\mathbb P^n$ 의 차수가 충분히 큰 일반 초곡면은 쌍곡적이라는 추측이다.
+- Kobayashi 추측(Kobayashi conjecture). $\mathbb P^n$ 의 차수가 $2n-1$ 이상인 일반 초곡면은 쌍곡적이라는 추측이다. 차수가 충분히 큰 경우는 Siu 와 Brotbek 이 증명했다.
 
 [^1]: R. Brody, "Compact manifolds and hyperbolicity", Transactions of the American Mathematical Society 235 (1978).
 

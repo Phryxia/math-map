@@ -8,7 +8,7 @@
 
 [등각사상](conformal-mapping.md)의 Schwarz 보조정리는 원판 $\mathbb D=\lbrace z:\vert z\vert\lt 1\rbrace$ 을 자기 안으로 보내는 정칙함수 $f$ 가 $f(0)=0$ 이면 $\vert f(z)\vert\le\vert z\vert$ 라고 한다. $f(0)=1/2$ 이면 이 가정이 맞지 않아 바로 쓸 수 없다.
 
-원판의 자기동형 $\varphi_a(z)=(z-a)/(1-\bar az)$ 는 $a$ 를 $0$ 으로 보낸다. $g=\varphi_{1/2}\circ f$ 로 두면 $g$ 도 원판을 원판 안으로 보내고 $g(0)=\varphi_{1/2}(1/2)=0$ 이다. Schwarz 보조정리에서 $\vert g(1/2)\vert\le 1/2$ 이므로, $\zeta=f(1/2)$ 는 다음을 만족한다.
+원판의 자기동형 $\varphi_a(z)=(z-a)/(1-\bar az)$ 는 $a$ 를 $0$ 으로 보낸다. $g=\varphi_{1/2}\circ f$ 로 두면 $g$ 도 원판을 원판 안으로 보내고 $g(0)=\varphi_{1/2}(1/2)=0$ 이다. Schwarz 보조정리에서 $\vert g(1/2)\vert\le 1/2$ 이므로, $\zeta=f(1/2)$ 는 다음 부등식을 만족한다.
 
 $$
 \left\vert\frac{\zeta-1/2}{1-\zeta/2}\right\vert\le\frac12
@@ -46,10 +46,13 @@ $\rho(1/2,0)=1/2$ 이므로 $d(1/2,0)=\log 3$ 이다.
 
 ## Schwarz–Pick 보조정리
 
-$f:\mathbb D\to\mathbb D$ 가 정칙이면 모든 $z,w\in\mathbb D$ 에서 다음이 성립한다.[^1]
+$f:\mathbb D\to\mathbb D$ 가 정칙이면 모든 $z,w\in\mathbb D$ 에서 다음 두 부등식이 성립한다[^1].
 
 $$
-\rho(f(z),f(w))\le\rho(z,w),\qquad \frac{\vert f'(z)\vert}{1-\vert f(z)\vert^2}\le\frac{1}{1-\vert z\vert^2}
+\begin{gathered}
+\rho(f(z),f(w))\le\rho(z,w)\cr
+\frac{\vert f'(z)\vert}{1-\vert f(z)\vert^2}\le\frac{1}{1-\vert z\vert^2}
+\end{gathered}
 $$
 
 어느 한 쌍 $z\ne w$ 에서 첫째 부등식의 등호가 성립하거나, 어느 한 점에서 둘째 부등식의 등호가 성립하면 $f$ 는 원판의 자기동형이다.
@@ -66,7 +69,7 @@ $f(z)=z^2$ 은 $0$ 과 $1/2$ 을 $0$ 과 $1/4$ 로 보내고, 쌍곡 거리는 $
 
 ## Ahlfors–Schwarz 보조정리
 
-Ahlfors 는 상대편 계량을 곡률만으로 다루는 판을 증명했다.[^2] 원판 위의 계량 $\lambda(z)\vert dz\vert$ 의 Gauss [곡률](curvature.md)이 모든 점에서 $-1$ 이하이면, 모든 점에서 $\lambda(z)\le 2/(1-\vert z\vert^2)$ 이다. 이것을 **Ahlfors–Schwarz 보조정리(Ahlfors–Schwarz lemma)** 라 한다. 정칙함수 $f$ 로 곡률 $-1$ 이하의 계량을 원판으로 당겨 오면 이 판에서 Schwarz–Pick 보조정리의 둘째 부등식이 나온다.
+Ahlfors 는 상대편 계량을 곡률만으로 다루는 판을 증명했다[^2]. 원판 위의 계량 $\lambda(z)\vert dz\vert$ 의 Gauss [곡률](curvature.md)이 모든 점에서 $-1$ 이하이면, 모든 점에서 $\lambda(z)\le 2/(1-\vert z\vert^2)$ 이다. 이것을 **Ahlfors–Schwarz 보조정리(Ahlfors–Schwarz lemma)** 라 한다. 정칙함수 $f$ 로 곡률 $-1$ 이하의 계량을 원판으로 당겨 오면 이 판에서 Schwarz–Pick 보조정리의 둘째 부등식이 나온다.
 
 # 활용
 
@@ -76,6 +79,7 @@ Ahlfors 는 상대편 계량을 곡률만으로 다루는 판을 증명했다.[^
 - 여러 복소변수. 정칙사상이 늘리지 않는 거리를 원판의 쌍곡 거리로부터 정의한 것이 Kobayashi 의사거리(Kobayashi pseudo-distance)다. 이 거리가 참거리인 복소다양체는 [Kobayashi 쌍곡성](kobayashi-hyperbolicity.md)을 갖는다고 한다.
 
 [^1]: G. Pick, "Über die Beschränkungen analytischer Funktionen, welche durch vorgegebene Funktionswerte bewirkt werden", Mathematische Annalen 77 (1915).
+
 [^2]: L. V. Ahlfors, "An extension of Schwarz's lemma", Transactions of the American Mathematical Society 43 (1938).
 
 # 연관 문서

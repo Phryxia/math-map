@@ -22,22 +22,23 @@ $U\subset\mathbb R^n$ 이 열린집합이고 $f:U\to\mathbb R^m$ 이 미분가�
 
 직관 절의 $f(x,y)=x^2-y^2$ 에서는 $Df=(2x,-2y)$ 이므로 $\Sigma=\lbrace(0,0)\rbrace$ 이고 임계값은 $0$ 하나다. $f(x,y)=(x,y^3)$ 에서는 $\Sigma$ 가 직선 $y=0$ 이고 임계값 집합은 $x$ 축이다. 원상이 빈 값도 정의상 정칙값이다.
 
-다양체 사이의 매끄러운 사상 $f:M\to N$ 에서도 각 점의 미분 $df\_x:T\_xM\to T\_{f(x)}N$ 이 전사가 아닌 점을 임계점이라 하고, 임계값과 정칙값을 같은 방식으로 정의한다.
+다양체 사이의 매끄러운 사상 $f:M\to N$ 에서도 각 점의 미분 $df_x:T_xM\to T_{f(x)}N$ 이 전사가 아닌 점을 임계점이라 하고, 임계값과 정칙값을 같은 방식으로 정의한다.
 
 # 성질
 
 ## Sard 정리
 
-$f:U\to\mathbb R^m$ 이 $C^k$ 급이고
+$f:U\to\mathbb R^m$ 이 $C^k$ 급이고 $k$ 가 다음 부등식을 만족한다고 하자.
 
-$$k\ge\max(n-m+1,1)$$
+$$
+k\ge\max(n-m+1,1)
+$$
 
-이면 $f(\Sigma)$ 는 $\mathbb R^m$ 에서 Lebesgue 측도 $0$ 이다.[^1] $n\le m$ 에서는 $k=1$ 로 충분하다. $n$ 이 $m$ 보다 클 때만 더 높은 미분가능성이 필요하다.
+그러면 $f(\Sigma)$ 는 $\mathbb R^m$ 에서 Lebesgue 측도 $0$ 이다[^1]. $n\le m$ 에서는 $k=1$ 로 충분하다. $n$ 이 $m$ 보다 클 때만 더 높은 미분가능성이 필요하다.
 
 ## 다양체 사이의 사상
 
 $M$ 과 $N$ 이 가산 기저를 갖는 매끄러운 [다양체](manifolds.md)이고 $f:M\to N$ 이 매끄러우면 $f$ 의 임계값 집합은 $N$ 에서 측도 $0$ 이다. 측도 $0$ 이라는 성질은 좌표계를 바꿔도 보존되므로 $N$ 에 [측도](measure.md)를 따로 주지 않고도 뜻이 정해진다. $M$ 이 가산 기저를 가지므로 좌표근방 가산 개로 덮이고, 측도 $0$ 인 집합의 가산 합집합이 측도 $0$ 이라는 것에서 국소적인 진술이 전체로 올라간다.
-
 
 ## 정칙값의 조밀성
 
@@ -49,13 +50,13 @@ $y$ 가 $f$ 의 정칙값이고 $f^{-1}(y)$ 가 비지 않으면 $f^{-1}(y)$ 는
 
 ## 증명의 세 부분
 
-$\Sigma\_i$ 를 $f$ 의 $i$ 차 이하 편도함수가 모두 $0$ 인 점의 집합이라 하면 $\Sigma\supset\Sigma\_1\supset\Sigma\_2\supset\dots$ 다. 증명은 $n$ 에 대한 귀납이고 세 부분으로 갈라진다.
+$\Sigma_i$ 를 $f$ 의 $i$ 차 이하 편도함수가 모두 $0$ 인 점의 집합이라 하면 $\Sigma\supset\Sigma_1\supset\Sigma_2\supset\dots$ 다. 증명은 $n$ 에 대한 귀납이고 세 부분으로 갈라진다.
 
-$f(\Sigma\setminus\Sigma\_1)$ 에서는 어떤 편도함수가 $0$ 이 아니므로 좌표를 바꿔 $f$ 를 한 좌표에서 항등으로 만든다. 그러면 문제가 $n-1$ 차원 사상의 임계값으로 줄어 귀납가정이 적용된다. $f(\Sigma\_i\setminus\Sigma\_{i+1})$ 에서는 $i+1$ 차 편도함수 하나가 $0$ 이 아니므로 $\Sigma\_i$ 가 국소적으로 $n-1$ 차원 초곡면에 담기고, 그 초곡면으로 제한한 사상에 귀납가정을 쓴다. $f(\Sigma\_k)$ 에서는 [Taylor 정리](taylor-theorem.md)가 $\Sigma\_k$ 의 점 근방에서 $\Vert f(x+h)-f(x)\Vert\le c\Vert h\Vert^{k+1}$ 을 주고, 변의 길이 $1/r$ 인 정육면체 $r^n$ 개로 덮어 상의 부피 합을 $r^{n-m(k+1)}$ 꼴로 묶는다. $k\ge n/m$ 이면 이 값이 $r\to\infty$ 에서 $0$ 으로 간다.
+$f(\Sigma\setminus\Sigma_1)$ 에서는 어떤 편도함수가 $0$ 이 아니므로 좌표를 바꿔 $f$ 를 한 좌표에서 항등으로 만든다. 그러면 문제가 $n-1$ 차원 사상의 임계값으로 줄어 귀납가정이 적용된다. $f(\Sigma_i\setminus\Sigma_{i+1})$ 에서는 $i+1$ 차 편도함수 하나가 $0$ 이 아니므로 $\Sigma_i$ 가 국소적으로 $n-1$ 차원 초곡면에 담기고, 그 초곡면으로 제한한 사상에 귀납가정을 쓴다. $f(\Sigma_k)$ 에서는 [Taylor 정리](taylor-theorem.md)가 $\Sigma_k$ 의 점 근방에서 $\Vert f(x+h)-f(x)\Vert\le c\Vert h\Vert^{k+1}$ 을 주고, 변의 길이 $1/r$ 인 정육면체 $r^n$ 개로 덮어 상의 부피 합을 $r^{n-m(k+1)}$ 꼴로 묶는다. $k\ge n/m$ 이면 이 값이 $r\to\infty$ 에서 $0$ 으로 간다.
 
 ## 미분가능성 조건
 
-$C^k$ 조건은 버릴 수 없다. $n\gt m$ 에서 $C^1$ 이지만 임계값이 구간 하나를 채우는 사상이 있다.[^2] 반면 $n=m=1$ 에서는 $C^1$ 으로 충분하고, 이 경우 임계값 집합이 측도 $0$ 이라는 것은 도함수가 $0$ 인 점의 상을 재는 것으로 바로 나온다.
+$C^k$ 조건은 버릴 수 없다. $n\gt m$ 에서 $C^1$ 이지만 임계값이 구간 하나를 채우는 사상이 있다[^2]. 반면 $n=m=1$ 에서는 $C^1$ 으로 충분하고, 이 경우 임계값 집합이 측도 $0$ 이라는 것은 도함수가 $0$ 인 점의 상을 재는 것으로 바로 나온다.
 
 # 활용
 
@@ -65,6 +66,7 @@ $C^k$ 조건은 버릴 수 없다. $n\gt m$ 에서 $C^1$ 이지만 임계값이 
 - Morse 함수의 조밀성: 다양체 위의 함수에 좌표 함수의 선형결합을 더해 모든 임계점이 비퇴화가 되게 하는 계수를 정칙값으로 고른다.
 
 [^1]: Sard, *The measure of the critical values of differentiable maps*, Bulletin of the American Mathematical Society 48 (1942), 883–890. m = 1 인 경우는 A. P. Morse 가 1939 년에 다뤘다.
+
 [^2]: Whitney, *A function not constant on a connected set of critical points*, Duke Mathematical Journal 1 (1935), 514–517.
 
 # 연관 문서

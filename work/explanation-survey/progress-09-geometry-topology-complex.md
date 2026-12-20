@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 111 / 347. 다음 문서는 112번 ricci-solitons.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 121 / 347. 다음 문서는 122번 bianchi-groups.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -119,6 +119,16 @@
 | positive-mass-theorem | 첨자 붙은 극한과 합, qquad 표시식, 표시식 뒤 이어지는 문장 넷, 다음을, tfrac, 각주 대시와 빈 줄, Schwarzschild 계수를 2m 으로 고침 |
 | ricci-flow | qquad 표시식 셋, tfrac 둘, 표시식 뒤 이어지는 문장 넷, 증명의 요지 둘, 다음을, 닿 둘, 자리 셋, 인라인 sup 와 min, 각주 위치 다섯 |
 | geometrization | SL 표기 여섯, 표시식 뒤 이어지는 문장, 자리 둘, 다음을, 쌍곡 조각 조건에 Seifert 제외 보충, Poincaré 추측 논증 보충 |
+| ricci-solitons | 밑줄 이스케이프, qquad 표시식, tfrac, 다음이 둘, 다음을, 증명의 요지, 자리 넷, 와의, 확대 배율이 계량 기준임을 밝힘 |
+| homfly-polynomial | 한 줄 표시식 여섯, qquad 표시식, 정리 이름표, 다음과 같다, 다음이 셋, 인라인 frac, span 과 sl 첨자, 되었다 |
+| runge-theorem | 첨자 붙은 합 둘, 인라인 합과 적분 분수, 증명의 요지, 와의, 에서의, 각주 빈 줄 |
+| s-cobordism | quad 표시식, qquad 표시식, 표시식 뒤 이어지는 문장, GL 표기, 다음이, 다음과 같다, 붙어, 에서의 둘, 자리 |
+| freedman-theorem | 표시식 뒤 이어지는 문장, 증명의 요지, 와의, 호몰로지 4 구를 단연결 호모토피 4 구로 고침 |
+| sard-theorem | 한 줄 표시식, 표시식 뒤 이어지는 문장, 밑줄 이스케이프 다수, 각주 위치와 빈 줄 |
+| schwarz-pick-lemma | qquad 표시식, 다음이, 다음을, 각주 위치 둘과 빈 줄 |
+| borel-caratheodory-theorem | 첨자 붙은 max 둘, 증명의 요지, 에서의 둘, 다음이 둘, 직관 예의 A 극한 보충 |
+| julia-caratheodory-theorem | 첨자 붙은 하극한, qquad 표시식, 다음과 같다, 다음이 둘, 에서의 다섯, 각주 위치 둘 |
+| kobayashi-hyperbolicity | 인라인 합, 다음을, 동치 하나, 각주 위치, Kobayashi 추측의 차수 조건 바로잡음 |
 
 ## 남긴 문제
 
