@@ -32,7 +32,7 @@ $$
 \mathop{\Delta}\_{\gamma\lt\kappa}C\_\gamma=\lbrace\alpha\lt\kappa:\thinspace\gamma\lt\alpha\text{ 인 모든 }\gamma\text{ 에 대해 }\alpha\in C\_\gamma\rbrace
 $$
 
-$\alpha$ 는 자기보다 작은 첨자의 $C\_\gamma$ 에만 들면 된다. $C\_\gamma$ 가 모두 club 집합이면 대각 교집합도 club 집합이다.[^1] $\omega\_1$ 에서 $C\_\gamma$ 를 $\gamma$ 보다 큰 극한 서수 전체로 두면, 극한 서수 $\alpha$ 는 모든 $\gamma\lt\alpha$ 보다 크므로 대각 교집합은 $\mathrm{Lim}$ 이다.
+$\alpha$ 는 자기보다 작은 첨자의 $C\_\gamma$ 에만 들면 된다. $C\_\gamma$ 가 모두 club 집합이면 대각 교집합도 club 집합이다.[^1] $\omega\_1$ 에서 $C\_\gamma$ 를 $\gamma$ 보다 큰 극한 서수 전체로 두면, 극한 서수 $\alpha$ 는 모든 $\gamma\lt\alpha$ 보다 크므로 대각 교집합은 $\mathrm{Lim}$ 에 $0$ 을 더한 집합이다. $0$ 은 자기보다 작은 첨자가 없어 조건이 비어 있으므로 들어간다.
 
 ## 정리
 
@@ -60,7 +60,7 @@ $$
 
 $\mathrm{NS}\_\kappa$ 의 원소들의 대각 합집합이 늘 $\mathrm{NS}\_\kappa$ 에 들 때 $\mathrm{NS}\_\kappa$ 가 정규(normal) 아이디얼이라 한다. Fodor 보조정리를 오늘날에는 $\mathrm{NS}\_\kappa$ 가 정규 아이디얼이라는 진술로 적는다.[^1]
 
-두 진술이 같은 까닭은 이렇다. 퇴행 함수 $f\colon S\to\kappa$ 에서 $X\_\gamma=f^{-1}(\gamma)$ 로 두면, $\alpha\in S$ 마다 $\gamma=f(\alpha)\lt\alpha$ 이므로 $S=\nabla\_{\gamma\lt\kappa}X\_\gamma$ 다. $X\_\gamma$ 가 모두 $\mathrm{NS}\_\kappa$ 에 들고 $\mathrm{NS}\_\kappa$ 가 정규이면 $S$ 도 정상집합이 아니다. 대우를 취하면 $S$ 가 정상집합일 때 어떤 $X\_\gamma$ 가 정상집합이고, 이것이 Fodor 보조정리다.
+정규성에서 Fodor 보조정리가 나오는 까닭은 이렇다. 퇴행 함수 $f\colon S\to\kappa$ 에서 $X\_\gamma=f^{-1}(\gamma)$ 로 두면, $\alpha\in S$ 마다 $\gamma=f(\alpha)\lt\alpha$ 이므로 $S=\nabla\_{\gamma\lt\kappa}X\_\gamma$ 다. $X\_\gamma$ 가 모두 $\mathrm{NS}\_\kappa$ 에 들고 $\mathrm{NS}\_\kappa$ 가 정규이면 $S$ 도 정상집합이 아니다. 대우를 취하면 $S$ 가 정상집합일 때 어떤 $X\_\gamma$ 가 정상집합이고, 이것이 Fodor 보조정리다.
 
 # 활용
 

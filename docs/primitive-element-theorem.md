@@ -74,7 +74,7 @@ Steinitz 의 판정과 맞추어 보면 이 확대의 중간체는 무한개다.
 - [실폐체](real-closed-fields.md). [대수학의 기본정리](fundamental-theorem-of-algebra.md)의 대수적 증명에서, 홀수 차수 확대의 원시원소를 잡아 그 최소다항식이 실근을 갖는다는 것으로 확대가 자명함을 보인다.
 - 최소다항식의 계산. 여러 원소로 생성된 확대의 차수를 원시원소 하나의 최소다항식 차수로 구한다. $\mathbb Q(\sqrt2,\sqrt3)$ 의 차수 $4$ 는 $\sqrt2+\sqrt3$ 의 최소다항식 $x^4-10x^2+1$ 의 차수다.
 
-[^1]: S. Lang, *Algebra*, 3rd ed., Springer GTM 211, Chapter V §4, Theorem 4.6.
+[^1]: S. Lang, *Algebra*, 3rd ed., Springer GTM 211, ISBN 978-0-387-95385-4, Chapter V §4, Theorem 4.6.
 
 [^2]: E. Steinitz, "Algebraische Theorie der Körper", J. reine angew. Math. 137 (1910), 167–309. 현대적 서술은 Lang, 같은 책, Chapter V §4, Theorem 4.6 의 증명.
 

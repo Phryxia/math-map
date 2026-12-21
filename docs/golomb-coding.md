@@ -73,7 +73,7 @@ $$
 
 - 무손실 오디오. Shorten, FLAC, Apple Lossless, MPEG-4 ALS 는 선형 예측으로 표본을 예측한 뒤 그 잔차를 Rice 부호로 적는다.[^1]
 - 무손실 이미지. JPEG-LS 는 예측 잔차를 Golomb–Rice 부호로 적는다.[^1]
-- 연속 길이 부호화. Golomb 가 1966 년에 이 부호를 낸 논문의 주제는 같은 기호가 이어지는 길이를 적는 연속 길이 부호화(run-length encoding)다.[^1] Rice 부호는 Robert F. Rice 가 따로 고안했다.[^1]
+- 연속 길이 부호화. Golomb 가 1966 년에 이 부호를 낸 논문의 주제는 같은 기호가 이어지는 길이를 적는 연속 길이 부호화(run-length encoding)다.[^1] Robert F. Rice 는 실제 기하분포가 시간에 따라 바뀌거나 정확히 알려지지 않는 일이 많다는 이유로 $M$ 을 $2$ 의 거듭제곱으로 한정한 Rice 부호를 제안했다.[^1]
 
 [^1]: "Golomb coding", Wikipedia, https://en.wikipedia.org/wiki/Golomb_coding
 

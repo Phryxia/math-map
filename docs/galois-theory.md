@@ -56,10 +56,9 @@ $\zeta=e^{2\pi i/3}$ 은 $\zeta^3=1$ 이고 $(\sqrt[3]{2})^3=2$ 이므로 $\math
 
 ## Galois 확대의 동치 조건
 
-유한 확대 $K/k$ 에 대해 다음 네 조건은 서로 동치다.
+유한 확대 $K/k$ 에 대해 다음 세 조건은 서로 동치다.
 
-- $K/k$ 가 Galois 확대다.
-- $\mathrm{Aut}(K/k)$ 의 고정체가 $k$ 다.
+- $K/k$ 가 Galois 확대다. 곧 $\mathrm{Aut}(K/k)$ 의 고정체가 $k$ 다.
 - $\lvert\mathrm{Aut}(K/k)\rvert=[K:k]$ 다.
 - $K$ 가 $k$ 위 어떤 분리가능 다항식의 분해체다.
 
@@ -145,7 +144,7 @@ $n\ge 5$ 에서 $A_n$ 이 가환이 아닌 단순군이므로 [대칭군](symmet
 
 ## 대수적 수론
 
-$\mathbb{Q}$ 의 Galois 확대에서 Galois 군의 부분군이 [소수](primes.md)의 분해 양상을 기술한다. 각 소수에 Frobenius [켤레류](conjugacy-classes.md)가 대응한다. 유체론(class field theory)과 [Chebotarev 밀도 정리](chebotarev.md)가 이 대응을 쓴다.
+$\mathbb{Q}$ 의 Galois 확대에서 Galois 군의 부분군이 [소수](primes.md)의 분해 양상을 기술한다. 확대에서 분기하지 않는 소수마다 Frobenius [켤레류](conjugacy-classes.md)가 대응한다. 유체론(class field theory)과 [Chebotarev 밀도 정리](chebotarev.md)가 이 대응을 쓴다.
 
 ## 작은 차수의 판정
 
