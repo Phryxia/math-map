@@ -49,9 +49,9 @@ Hamilton 함수가 $H=T(p)+V(q)$ 로 나뉘면 둘째 조건 $b\_i=\hat b\_i$ �
 
 ## 양함수 심플렉틱 방법
 
-$H=T(p)+V(q)$ 이면 $f=\nabla T(p)$, $g=-\nabla V(q)$ 다. 그러면 $Q\_i$ 는 $P\_j$ 들로만, $P\_i$ 는 $Q\_j$ 들로만 정해지므로, 계수의 $0$ 의 배치가 단들을 한 줄로 세워 앞의 것만 쓰게 하면 연립방정식 없이 계산한다.
+$H=T(p)+V(q)$ 이면 $f=\nabla T(p)$, $g=-\nabla V(q)$ 다. 그러면 $Q\_i$ 는 $P\_j$ 들로만, $P\_i$ 는 $Q\_j$ 들로만 정해진다. 그래서 $A$ 와 $\hat A$ 의 $0$ 이 놓인 자리 덕분에 각 단을 앞서 구한 단만으로 계산할 수 있으면, 단을 차례로 구하므로 연립방정식을 풀 필요가 없다.
 
-Lobatto IIIA–IIIB 쌍은 $Q\_1,P\_1,P\_2,Q\_2$ 의 순서다. 이렇게 얻는 양함수 심플렉틱 방법이 [심플렉틱 적분기](symplectic-integrators.md)의 leapfrog 와 그 합성들이다. 한 묶음의 계수만 쓰는 [Runge–Kutta 방법](runge-kutta-methods.md)에서는 양함수 심플렉틱 방법이 없으므로, 분할이 양함수성을 얻는 방법이다.
+Lobatto IIIA–IIIB 쌍은 $Q\_1,P\_1,P\_2,Q\_2$ 의 순서다. 이렇게 얻는 양함수 심플렉틱 방법이 [심플렉틱 적분기](symplectic-integrators.md)의 leapfrog 와 그 합성들이다. 한 묶음의 계수만 쓰는 [Runge–Kutta 방법](runge-kutta-methods.md)에서는 양함수 심플렉틱 방법이 없으므로, 양함수이면서 심플렉틱인 방법을 얻으려면 미지수를 $q$ 와 $p$ 로 나눠야 한다.
 
 ## 차수
 
@@ -59,7 +59,7 @@ Lobatto IIIA–IIIB 쌍은 $Q\_1,P\_1,P\_2,Q\_2$ 의 순서다. 이렇게 얻는
 
 ## 수정 Hamilton 함수
 
-Störmer–Verlet 방법의 수치해는 원래 Hamilton 함수와 $O(h^2)$ 만큼 다른 수정 Hamilton 함수의 흐름에 지수적으로 긴 시간 동안 가깝다. 직관 절의 조화 진동자처럼 방정식이 선형이면 수치해가 수정 Hamilton 함수의 등위선 위에 정확히 있고, 걸음마다 보존되는 $p^2+(1-h^2/4)q^2$ 가 그 수정 Hamilton 함수의 상수배다. [수정 방정식](modified-equations.md)의 Hamilton 판이다.
+$H$ 가 해석적이고 $h$ 가 충분히 작으면, Störmer–Verlet 방법의 수치해는 원래 Hamilton 함수와 $O(h^2)$ 만큼 다른 수정 Hamilton 함수의 흐름 가까이에 머문다. 머무는 시간은 $h$ 가 작을수록 지수적으로 길어진다. 직관 절의 조화 진동자처럼 방정식이 선형이면 수치해가 수정 Hamilton 함수의 등위선 위에 정확히 있고, 걸음마다 보존되는 $p^2+(1-h^2/4)q^2$ 가 그 수정 Hamilton 함수의 상수배다. 이것은 [수정 방정식](modified-equations.md)을 Hamilton 계에 적용한 경우다.
 
 # 활용
 

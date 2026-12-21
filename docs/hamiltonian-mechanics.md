@@ -58,7 +58,7 @@ $X\_H$ 의 흐름 $\varphi\_t$ 는 $\omega$ 를 보존한다.
 
 Cartan 공식(Cartan's formula)으로 $\mathcal L\_{X\_H}\omega=d(\iota\_{X\_H}\omega)+\iota\_{X\_H}d\omega$ 이고, 오른쪽 첫 항은 $d(dH)=0$, 둘째 항은 $\omega$ 가 닫혀 있어 $0$ 이다. $m=k=1$ 인 용수철의 흐름은 $(q,p)$ 평면의 회전 $(q,p)\mapsto(q\cos t+p\sin t,-q\sin t+p\cos t)$ 이고 넓이를 보존한다.
 
-따라서 $\omega^n/n!$ 도 보존되고, 위상공간(phase space)의 부피가 흐름에 불변이다. 이 부피가 Liouville 측도(Liouville measure)이고, 그 불변성이 Liouville 정리(Liouville's theorem)다.
+위상공간의 차원을 $2n$ 이라 하면 $\omega$ 를 $n$ 번 쐐기곱한 $\omega^n/n!$ 도 보존되고, 위상공간(phase space)의 부피가 흐름에 불변이다. 이 부피가 Liouville 측도(Liouville measure)이고, 그 불변성이 Liouville 정리(Liouville's theorem)다.
 
 ## Poisson 괄호
 
@@ -66,16 +66,16 @@ Cartan 공식(Cartan's formula)으로 $\mathcal L\_{X\_H}\omega=d(\iota\_{X\_H}\
 
 ## Lagrange 쪽과의 대응
 
-$L$ 이 $v$ 에서 강볼록이면 $H$ 도 $p$ 에서 볼록이고 $H$ 의 공액이 다시 $L$ 이므로, Lagrange 쪽 해와 Hamilton 쪽 해가 서로 옮겨진다. $L$ 이 볼록이 아니면 공액이 정보를 잃고 대응이 끊긴다.
+$L$ 이 $v$ 에서 강볼록이면 $H$ 도 $p$ 에서 볼록이고 $H$ 의 공액이 다시 $L$ 이므로, Lagrange 쪽 해와 Hamilton 쪽 해가 서로 옮겨진다. $L$ 이 볼록이 아니면 공액의 공액이 $L$ 과 달라져, $H$ 에서 $L$ 을 되찾을 수 없다.
 
 # 활용
 
 - [Riemann 계량](riemannian-metrics.md)이 있는 다양체의 여접다발에서 측지선 흐름(geodesic flow)은 $H(q,p)=\frac12g^{ij}p\_ip\_j$ 의 정준방정식이다. 그 해의 밑공간 투영이 [측지선](geodesics.md)이다.
 - 심플렉틱 다양체의 Darboux 정리(Darboux theorem)가 점마다 근방에서 좌표를 $(q,p)$ 로 고정해 주므로, 모든 심플렉틱 다양체 위의 흐름을 국소적으로 정준방정식으로 적을 수 있다.
-- 흐름이 $\omega$ 를 보존한다는 성질을 지키는 수치 적분법이 [심플렉틱 적분기](symplectic-integrators.md)다. $m=k=1$ 인 용수철에 걸음 $h$ 의 명시적 Euler 법 $(q,p)\mapsto(q+hp,\thinspace p-hq)$ 를 쓰면 한 걸음마다 $q^2+p^2$ 이 $1+h^2$ 배가 되어 에너지가 계속 는다.
-- 볼록 공액의 쌍 $(L,H)$ 가 Lagrange 역학과 Hamilton 역학의 두 서술을 잇는다.[^1]
+- [심플렉틱 적분기](symplectic-integrators.md)는 한 걸음 옮기는 사상이 $\omega$ 를 보존하는 수치 적분법이다. $m=k=1$ 인 용수철에 걸음 $h$ 의 명시적 Euler 법 $(q,p)\mapsto(q+hp,\thinspace p-hq)$ 를 쓰면 한 걸음마다 $q^2+p^2$ 이 $1+h^2$ 배가 되어 에너지가 계속 는다.
+- $L$ 이 속도에서 볼록이면 Legendre 변환으로 $L$ 과 $H$ 를 서로 바꿀 수 있으므로, 같은 운동을 Lagrange 방정식으로도 정준방정식으로도 적을 수 있다.[^1]
 
-[^1]: V. I. Arnold, *Mathematical Methods of Classical Mechanics*, 2nd ed., Springer Graduate Texts in Mathematics 60 (1989), 3 장과 8 장. Legendre 변환, 정준방정식, 심플렉틱 구조를 다룬다.
+[^1]: V. I. Arnold, *Mathematical Methods of Classical Mechanics*, 2nd ed., Springer Graduate Texts in Mathematics 60 (1989), ISBN 978-0-387-96890-2, 3 장과 8 장. Legendre 변환, 정준방정식, 심플렉틱 구조를 다룬다.
 
 # 연관 문서
 

@@ -20,7 +20,7 @@ $M$ 을 $n$ 차원 매끄러운 다양체, $p\in M$ 이라 한다. 다음 세 �
 2. 곡선류. $\gamma(0)=p$ 인 매끄러운 곡선 $\gamma\colon(-\varepsilon,\varepsilon)\to M$ 전체에서, 어떤 좌표근방에서 $(\varphi\circ\gamma)'(0)$ 이 같은 것끼리 묶은 동치류.
 3. 좌표류. 좌표근방 $(U,\varphi)$ 와 $v\in\mathbb R^n$ 의 쌍 전체에서, $((U,\varphi),v)$ 와 $((V,\psi),w)$ 를 $w=D(\psi\circ\varphi^{-1})(\varphi(p))\thinspace v$ 일 때 같다고 본 동치류.
 
-2 에서 1 로는 $\gamma$ 에 $f\mapsto(f\circ\gamma)'(0)$ 을 대응시키고, 3 에서 1 로는 $v$ 에 좌표 기저 $\partial/\partial x^i$ 의 선형결합 $\sum\_i v^i\thinspace\partial/\partial x^i$ 를 대응시킨다. 이 공간을 $T\_pM$ 으로 쓰고 **접공간(tangent space)** 이라 한다. 단위원 위의 곡선 $\gamma(t)=(\cos t,\sin t)$ 는 $p=(1,0)$ 에서 derivation $f\mapsto(f\circ\gamma)'(0)=\partial\_yf(1,0)$ 을 주고, 각 좌표 $\theta$ 에서는 성분 $v=1$ 인 좌표류를 준다.
+2 에서 1 로는 $\gamma$ 에 $f\mapsto(f\circ\gamma)'(0)$ 을 대응시키고, 3 에서 1 로는 $v$ 에 좌표 기저 $\partial/\partial x^i$ 의 선형결합 $\sum\_i v^i\thinspace\partial/\partial x^i$ 를 대응시킨다. 이 공간을 $T\_pM$ 으로 쓰고 **접공간(tangent space)** 이라 한다. 단위원 위의 곡선 $\gamma(t)=(\cos t,\sin t)$ 는 $p=(1,0)$ 에서 derivation $f\mapsto(f\circ\gamma)'(0)=\partial\_yf(1,0)$ 을 주고, 각도 좌표 $\theta$ 에서는 성분 $v=1$ 인 좌표류를 준다.
 
 ## 접다발
 
@@ -40,7 +40,7 @@ $$
 (x,v)\mapsto\bigl(\tau(x),\thinspace D\tau(x)\thinspace v\bigr),\qquad \tau=\psi\circ\varphi^{-1}
 $$
 
-이고 $\tau$ 가 매끄러우므로 이 사상도 매끄럽다. 따라서 $\lbrace\tilde\varphi\rbrace$ 는 $TM$ 에 $2n$ 차원 매끄러운 다양체의 구조를 주고, $\pi$ 는 계수(rank) $n$ 인 [벡터다발](vector-bundles.md)이다. 이것을 $M$ 의 **접다발** 이라 한다. 단위원에서는 각 좌표 $\theta$ 두 장의 좌표변환이 $\theta\mapsto\theta+c$ 꼴이라 $D\tau=1$ 이고, $T S^1$ 은 원기둥 $S^1\times\mathbb R$ 과 같다.
+이고 $\tau$ 가 매끄러우므로 이 사상도 매끄럽다. 따라서 $\lbrace\tilde\varphi\rbrace$ 는 $TM$ 에 $2n$ 차원 매끄러운 다양체의 구조를 주고, $\pi$ 는 계수(rank) $n$ 인 [벡터다발](vector-bundles.md)이다. 이것을 $M$ 의 **접다발** 이라 한다. 단위원에서는 각도 좌표 $\theta$ 를 쓰는 두 좌표근방 사이의 좌표변환이 $\theta\mapsto\theta+c$ 꼴이라 $D\tau=1$ 이고, $T S^1$ 은 원기둥 $S^1\times\mathbb R$ 과 같다.
 
 ## 미분사상
 
@@ -70,11 +70,11 @@ $$
 
 ## 영단면
 
-$s(p)=0\in T\_pM$ 으로 정의되는 영단면은 $M$ 을 $TM$ 의 닫힌 부분다양체로 매장한다. 섬유마다 $(p,v)\mapsto(p,tv)$ 로 $t$ 를 $1$ 에서 $0$ 까지 줄이면 $TM$ 에서 영단면으로 가는 변형 수축이 되므로 $TM$ 과 $M$ 은 호모토피 동치다. 접다발의 호몰로지는 $M$ 의 호몰로지와 같고, 다발의 비자명성은 호모토피형에 나타나지 않는다.
+$s(p)=0\in T\_pM$ 으로 정의되는 영단면은 $M$ 을 $TM$ 의 닫힌 부분다양체로 매장한다. 섬유마다 $(p,v)\mapsto(p,tv)$ 로 $t$ 를 $1$ 에서 $0$ 까지 줄이면 $TM$ 에서 영단면으로 가는 변형 수축이 되므로 $TM$ 과 $M$ 은 호모토피 동치다. 접다발의 호몰로지는 $M$ 의 호몰로지와 같다. 그래서 $TM$ 의 호모토피형만 보고는 접다발이 자명한지 알 수 없다.
 
 ## 평행화 가능성
 
-$TM$ 이 자명한 다발, 곧 $TM\cong M\times\mathbb R^n$ 이면 $M$ 을 평행화 가능(parallelizable)하다고 한다. 단위원은 정의 절에서 본 대로 평행화 가능하다. 어디서도 선형독립인 벡터장 $n$ 개가 있다는 것과 같다.
+$TM$ 이 자명한 다발, 곧 $TM\cong M\times\mathbb R^n$ 이면 $M$ 을 평행화 가능(parallelizable)하다고 한다. 단위원은 정의 절에서 본 대로 평행화 가능하다. $M$ 이 평행화 가능하다는 것은 모든 점에서 선형독립인 벡터장 $n$ 개가 $M$ 위에 있다는 것과 같다.
 
 [Lie 군](lie-groups.md)은 평행화 가능하다.
 
@@ -82,7 +82,7 @@ $TM$ 이 자명한 다발, 곧 $TM\cong M\times\mathbb R^n$ 이면 $M$ 을 평�
 
 Bott–Milnor 와 Kervaire 의 정리에 따르면 $S^n$ 은 $n=1,3,7$ 에서만 평행화 가능하다.[^1]
 
-$n=1,3,7$ 에서 평행화 가능한 것은 복소수, 사원수, 팔원수의 곱으로 보인다. $S^n$ 을 이 대수 $\mathbb R^{n+1}$ 의 단위구면으로 두고, 단위원소 $e\_0$ 과 그에 수직인 기저 $e\_1,\dots,e\_n$ 을 잡는다. 이 세 대수에서는 $\lvert xy\rvert=\lvert x\rvert\lvert y\rvert$ 이므로 $x$ 를 왼쪽에 곱하는 사상이 수직을 보존한다. 그래서 $e\_i\perp e\_0$ 에서 $xe\_i\perp xe\_0=x$ 가 나오고, $xe\_1,\dots,xe\_n$ 은 점 $x$ 의 접공간의 기저가 된다. 나머지 $n$ 에서 평행화가 불가능하다는 쪽이 어려운 부분이고, 각주의 두 논문이 보였다. $n$ 이 짝수일 때는 [Euler 지표](euler-characteristic.md)가 $2$ 라서 영이 아닌 벡터장 하나도 없다.
+$n=1,3,7$ 에서 평행화 가능한 것은 복소수, 사원수, 팔원수의 곱으로 보인다. $S^n$ 을 이 대수 $\mathbb R^{n+1}$ 의 단위구면으로 두고, 단위원소 $e\_0$ 과 그에 수직인 기저 $e\_1,\dots,e\_n$ 을 잡는다. 이 세 대수에서는 $\lvert xy\rvert=\lvert x\rvert\lvert y\rvert$ 이므로 $x$ 를 왼쪽에 곱하는 사상이 수직을 보존한다. 그래서 $e\_i\perp e\_0$ 에서 $xe\_i\perp xe\_0=x$ 가 나오고, $xe\_1,\dots,xe\_n$ 은 점 $x$ 의 접공간의 기저가 된다. 나머지 $n$ 에서 평행화가 불가능하다는 쪽이 어려운 부분이고, 각주의 두 논문이 보였다. $S^n$ 이 평행화 가능하면 $\mathbb R^{n+1}$ 에 영인자가 없는 쌍선형 곱이 생기고, 특성류를 써서 그런 곱이 $n+1=2,4,8$ 에서만 있음을 보이는 것이 증명의 줄기다. $n$ 이 짝수일 때는 [Euler 지표](euler-characteristic.md)가 $2$ 라서 영이 아닌 벡터장 하나도 없다.
 
 ## 접다발의 접다발
 
