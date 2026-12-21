@@ -146,6 +146,7 @@ AC 의 약한 형태들은 강도가 다르다. 가산 선택, 종속 선택(dep
 
 - [선택공리의 약한 형태](weak-choice-principles.md)
 - [Szpilrajn 확장 정리](szpilrajn-extension-theorem.md)
+- [기수의 Kőnig 정리](konig-theorem-cardinals.md)
 
 ### 대수, 위상, 측도에서의 쓰임
 

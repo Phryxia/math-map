@@ -58,7 +58,7 @@ $$
 G(s)=\bigl(b(s),\thinspace b(f(s)),\thinspace b(f^2(s)),\thinspace\dots,\thinspace b(f^{\ell-1}(s))\bigr)
 $$
 
-이 출력을 뒤에서부터 읽으면 앞의 비트들은 모두 $f^j(s)$ 로부터 계산되고, 다음 비트는 $b(f^{j-1}(s))$ 다. 그래서 다음 비트를 맞히는 알고리즘은 $f(y)$ 에서 $b(y)$ 를 맞히는 알고리즘이 되어 하드코어 술어의 정의에 어긋난다. Blum, Blum, Shub 은 $f(x)=x^2 \bmod N$ 과 최하위 비트로 같은 구성을 했고, 그 안전성은 $N$ 의 소인수분해의 어려움으로 환원된다[^3].
+이 출력을 뒤에서부터 읽으면 앞의 비트들은 모두 $f^j(s)$ 로부터 계산되고, 다음 비트는 $b(f^{j-1}(s))$ 다. 그래서 다음 비트를 맞히는 알고리즘은 $f(y)$ 에서 $b(y)$ 를 맞히는 알고리즘이 되어 하드코어 술어의 정의에 어긋난다. Blum, Blum, Shub 은 $f(x)=x^2 \bmod N$ 과 최하위 비트로 같은 구성을 했고([Blum–Blum–Shub 생성기](blum-blum-shub.md)), 그 안전성은 $N$ 의 소인수분해의 어려움으로 환원된다[^3].
 
 ## 일방향 함수와의 동치
 
@@ -100,6 +100,7 @@ $$
 - [의미론적 안전성](semantic-security.md)
 - [메시지 인증 코드](message-authentication-codes.md)
 - [유사난수 순열](pseudorandom-permutations.md)
+- [Blum–Blum–Shub 생성기](blum-blum-shub.md)
 
 ### 복잡도 이론
 

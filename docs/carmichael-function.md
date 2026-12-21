@@ -73,6 +73,6 @@ $561=3\cdot 11\cdot 17$ 이면 $\lambda(561)=\mathrm{lcm}(2,10,16)=80$ 이고 $5
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Blum–Blum–Shub 생성기](blum-blum-shub.md)
 
 #number_theory #group_theory #cryptography

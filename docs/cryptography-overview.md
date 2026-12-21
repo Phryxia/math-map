@@ -58,6 +58,7 @@ graph TD
 - [완전 비밀성](perfect-secrecy.md) — 암호문을 보아도 평문의 확률이 바뀌지 않는다는 정의. 일회용 패드가 이것을 가지고, 키가 평문보다 적을 수 없다
 - [유사난수 생성기](pseudorandom-generators.md) — 짧은 씨를 균등 난수열과 구별되지 않는 긴 비트열로 늘린다. 일방향 함수의 존재와 동치다
   - [약속 방식](commitment-schemes.md) — 값을 감춘 채 맡겼다가 바꿀 수 없게 연다. Pedersen 약속과 Naor 약속
+  - [Blum–Blum–Shub 생성기](blum-blum-shub.md) — Blum 수로 나눈 나머지에서 거듭 제곱하며 최하위 비트를 내는 생성기. 이차 잉여 위의 순열, 인수를 알 때만 되는 건너뛰기와 역산, 이차 잉여 판정으로의 환원. Carmichael 함수(정수론 개관)를 먼저 읽는다
 - [유사난수 순열](pseudorandom-permutations.md) — 무작위 순열과 구별되지 않는 블록 암호의 정의. Feistel 구조, Luby–Rackoff 정리, 전환 보조정리
   - [선형 공격](linear-cryptanalysis.md) — 평문, 암호문, 키 비트 사이의 편향된 일차식으로 키 비트를 다수결로 찾는 공격. S-상자의 편향과 Walsh 계수, 쌓기 보조정리, 필요한 평문 수 ε⁻², DES 해독과 넓은 자취 전략. 굽은 함수(조합론 개관)를 먼저 읽는다
   - [차분 공격](differential-cryptanalysis.md) — 차가 정해진 평문 쌍에서 차의 번짐이 고르지 않은 점으로 키를 찾는 공격. 키가 지워지는 차, S-상자의 차분 균일성과 APN 함수, 차분 특성의 확률 곱, DES 해독과 AES 의 25 개 활성 S-상자. APN 함수(조합론 개관)를 먼저 읽는다

@@ -105,10 +105,16 @@ Cantor–Schröder–Bernstein 정리(Cantor–Schröder–Bernstein theorem)는
 
 ## 더 알아보기
 
+### 기수 산술과 집합론
+
+- [기수의 Kőnig 정리](konig-theorem-cardinals.md)
+- [연속체 가설](continuum-hypothesis.md)
+- [Δ 체계 보조정리](delta-system-lemma.md)
+
+### 다른 분야에서의 쓰임
+
 - [측도](measure.md)
 - [계산 가능성](computability.md)
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md)
-- [연속체 가설](continuum-hypothesis.md)
-- [Δ 체계 보조정리](delta-system-lemma.md)
 
 #set_theory #measure_theory #logic #computation

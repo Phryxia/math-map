@@ -134,6 +134,7 @@ graph TD
 - [선택공리](axiom-of-choice.md): 선택함수의 존재, Zorn 보조정리와 정렬 정리의 동치
   - [선택공리의 약한 형태](weak-choice-principles.md): 가산 선택, 종속 선택, 초필터 보조정리의 강도 차이
   - [Banach–Tarski 분해](banach-tarski.md): 자유 부분군의 역설적 분해를 구면으로 내린 결과, 조각은 비가측이다
+  - [기수의 Kőnig 정리](konig-theorem-cardinals.md): 더 작은 기수들의 합이 더 큰 기수들의 곱보다 작다는 정리, 공종도, 연속체의 공종도가 비가산이어서 연속체가 ℵω 일 수 없는 까닭
 - [구성가능 우주](constructible-universe.md): 정의 가능한 부분집합만 쌓은 내부 모형, 일반화 연속체 가설과 선택공리가 정리가 된다
 - [큰 기수](large-cardinals.md): 도달 불가능 기수부터 측도 가능 기수까지, 무모순성 강도의 순서
   - [Fodor 보조정리](fodor-lemma.md): 정칙 비가산 기수의 정상집합 위 퇴행 함수가 어떤 정상 부분집합에서 상수라는 정리, 대각 교집합과 비정상 아이디얼의 정규성

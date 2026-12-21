@@ -76,7 +76,7 @@ Cohen 은 1963년에 ZFC 가 무모순이면 ZFC + CH 의 부정도 무모순임
 
 ## 연속체 크기의 자유도
 
-Easton 정리(Easton's theorem)는 다음이다. 정칙 기수(regular cardinal)들 위에서 멱집합 함수는 단조성과 König 의 부등식(König's inequality)만 지키면 무엇이든 될 수 있다. König 의 부등식은 공종도(cofinality)에 대한 제약이다.
+Easton 정리(Easton's theorem)는 다음이다. 정칙 기수(regular cardinal)들 위에서 멱집합 함수는 단조성과 [기수의 Kőnig 정리](konig-theorem-cardinals.md)에서 나오는 부등식만 지키면 무엇이든 될 수 있다. 그 부등식 $\kappa\lt\mathrm{cf}(2^\kappa)$ 는 공종도(cofinality)에 대한 제약이다.
 
 $$
 \mathrm{cf}\big(2^{\kappa}\big) \gt\kappa
