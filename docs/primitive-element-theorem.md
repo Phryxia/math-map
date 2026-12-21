@@ -88,5 +88,6 @@ Steinitz 의 판정과 맞추어 보면 이 확대의 중간체는 무한개다.
 ## 더 알아보기
 
 - [Artin 의 고정체 정리](artin-fixed-field-theorem.md)
+- [정규 기저 정리](normal-basis-theorem.md)
 
 #field_theory #algebra #number_theory

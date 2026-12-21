@@ -76,7 +76,7 @@ $$
 
 ## 가법 판본
 
-$L^{+}$ 를 덧셈군으로 보면 $H^1(G,L^{+})=0$ 이다. 대각합 $\mathop{\mathrm{Tr}}\nolimits_{L/K}$ 가 전사라는 것에서 따라오고, 정규기저 정리를 쓰면 $L$ 이 $K\lbrack G\rbrack$ 위의 자유 가군이므로 모든 $n\ge 1$ 에서 $H^n(G,L^{+})=0$ 이다.
+$L^{+}$ 를 덧셈군으로 보면 $H^1(G,L^{+})=0$ 이다. 대각합 $\mathop{\mathrm{Tr}}\nolimits_{L/K}$ 가 전사라는 것에서 따라오고, [정규 기저 정리](normal-basis-theorem.md)를 쓰면 $L$ 이 $K\lbrack G\rbrack$ 위의 자유 가군이므로 모든 $n\ge 1$ 에서 $H^n(G,L^{+})=0$ 이다.
 
 ## 비가환 판본
 

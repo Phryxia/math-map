@@ -184,6 +184,7 @@ $\mathbb{Q}$ 의 Galois 확대에서 Galois 군의 부분군이 [소수](primes.
 - [Hilbert 정리 90](hilbert-theorem-90.md)
 - [Artin–Schreier 이론](artin-schreier-theory.md)
 - [실폐체](real-closed-fields.md)
+- [정규 기저 정리](normal-basis-theorem.md)
 
 ### 다른 분야의 쓰임
 

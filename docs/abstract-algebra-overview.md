@@ -156,6 +156,7 @@ graph TD
       - [Jacobson 근기](jacobson-radical.md): 모든 단순가군을 소멸시키는 원소의 아이디얼, 1−sr 의 가역성 판정, 멱영 아이디얼과 Artin 환의 멱영성, Artin 환이 반단순인 것과 근기가 0 인 것의 동치. 먼저 Nakayama 보조정리를 읽는다
         - [Artin 환](artinian-rings.md): 아이디얼의 내림사슬 조건, 소 아이디얼이 모두 극대라는 것, 극대 아이디얼의 유한성, 합성열과 길이, Hopkins–Levitzki 정리와 Akizuki 정리, 국소 Artin 환의 곱으로 나누는 분해. 먼저 Noether 환을 읽는다
           - [Krull–Schmidt 정리](krull-schmidt-theorem.md): 유한 길이 가군을 직기약 조각으로 나누는 방법의 유일성, Fitting 보조정리와 국소 자기준동형환, Dedekind 정역의 반례
+      - [Jacobson 밀도 정리](jacobson-density-theorem.md): 단순가군 위의 환의 작용이 유한 개의 일차독립인 원소에서 모든 선형사상을 흉내 낸다는 정리, 원시환의 특성화와 단순 Artin 환의 구조
   - [Witt 환](witt-ring.md): 이차형식을 쌍곡형식을 법으로 모은 환과 기본 아이디얼의 여과
   - [초월차수](transcendence-degree.md): 대수적으로 독립인 원소의 최대 개수, 교환 정리와 대수적으로 닫힌 체의 분류, 다양체의 차원
     - [Lüroth 정리](luroth-theorem.md): k 와 k(t) 사이의 체가 유리함수 하나로 생성된다는 정리, 유리함수의 차수와 확대 차수, k(t) 의 자기동형군 PGL₂(k), 유한군의 고정체, 두 변수와 세 변수의 차이
@@ -177,6 +178,7 @@ graph TD
   - [사차방정식](quartic-equation.md): 양변을 완전제곱으로 만드는 Ferrari 의 방법, 분해 삼차방정식, 근을 두 쌍으로 나누는 세 방법과 S₄/V₄
   - [Abel–Ruffini 정리](abel-ruffini-theorem.md): 근호 확대와 Galois 군의 가해성의 동치, 5차 이상 일반 다항식에 근의 공식이 없다는 정리와 x⁵−6x+3
   - [실폐체](real-closed-fields.md): 양수가 제곱이고 홀수 차수 다항식이 근을 갖는 순서체, [대수학의 기본정리](fundamental-theorem-of-algebra.md)의 대수적 증명과 Tarski–Seidenberg 양화사 소거
+  - [정규 기저 정리](normal-basis-theorem.md): 유한 Galois 확대가 원소 하나의 켤레로 된 기저를 갖는다는 정리, 정칙 표현과의 동형, 유한체와 무한체의 증명
 - [Hilbert 기약성 정리](hilbert-irreducibility-theorem.md): 매개변수 다항식에 유리수를 대입해도 기약성과 Galois 군이 남는 값이 얇은 집합 밖에 있다는 정리
   - [Noether 문제](noether-problem.md): 변수를 맞바꾸는 군의 고정체가 순수 초월 확대인지, 긍정이면 유리수체 위에서 실현된다는 것과 위수 47 의 반례
 - [작도 가능한 수](constructible-numbers.md): 자와 컴퍼스로 그리는 길이가 제곱근 탑의 수라는 판정, 세 고전 문제와 Gauss–Wantzel 정리
@@ -274,7 +276,6 @@ graph TD
     - [Lang–Steinberg 정리](lang-steinberg-theorem.md): 유한체 위 연결 대수군에서 g⁻¹F(g) 가 전사라는 정리, F 안정 켤레류의 유리점과 F 안정 Borel 부분군
       - [Deligne–Lusztig 이론](deligne-lusztig-theory.md): Frobenius 가 고정하지 않는 Borel 부분군에서 만든 다양체의 코호몰로지로 유한 Lie 형 군의 기약 지표를 얻는 구성
         - [멱단 지표](unipotent-characters.md): 자명한 지표의 Deligne–Lusztig 지표에 나타나는 기약 지표, GLₙ 에서 분할과 대응과 차원 공식, Lusztig 계열과 Jordan 분해
-        - [유한 Lie 형 군의 Green 함수](green-functions-finite-groups.md): 멱단 원소 위에서 θ 와 무관한 Deligne–Lusztig 지표의 값, 몫 다양체 위의 Lefschetz 수, 작은 환원군의 Green 함수로 쓰는 지표 공식, 직교 관계, GLₙ 에서 거듭제곱합을 Hall–Littlewood 다항식으로 전개한 계수인 Green 다항식과 Kostka–Foulkes 다항식. 조합론 개관의 Hall–Littlewood 다항식을 먼저 읽는다
         - [Drinfeld 곡선](drinfeld-curve.md): 방정식 xy^q−x^qy=1 의 곡선, SL₂(F_q) 와 원소 q+1 개의 순환군의 작용, 지표별로 가른 코호몰로지에서 나오는 첨점 표현
 - [최고무게 가군](highest-weight-modules.md): 최고무게 벡터 하나로 생성되는 가군, Verma 가군과 그 단순 몫, 유한차원이 되는 무게의 판정
 - [Harish-Chandra 동형](harish-chandra-isomorphism.md): 보편포락대수의 중심과 Weyl 군 불변 다항식환의 동형, 중심 지표가 같을 조건
@@ -290,6 +291,7 @@ graph TD
 - [Iwahori–Hecke 대수](iwahori-hecke-algebras.md): Coxeter 군의 군대수에서 생성원의 제곱 관계를 (T−q)(T+1)=0 으로 바꾼 대수, 땋임 관계와 원소마다의 기저, q=1 일 때의 군대수, 유한체 위 일반선형군의 G/B 위 교환 대수라는 Iwahori 정리
 - [Weyl 지표 공식](weyl-character-formula.md): 최고 가중치 표현의 지표를 교대합의 비로 적는 공식
   - [구면조화함수](spherical-harmonics.md): 구면 위 Laplace 작용소의 고유함수와 회전군의 기약분해
+- [유한 Lie 형 군의 Green 함수](green-functions-finite-groups.md): 멱단 원소 위에서 θ 와 무관한 Deligne–Lusztig 지표의 값, 몫 다양체 위의 Lefschetz 수, 작은 환원군의 Green 함수로 쓰는 지표 공식, 직교 관계, GLₙ 에서 거듭제곱합을 Hall–Littlewood 다항식으로 전개한 계수인 Green 다항식과 Kostka–Foulkes 다항식. 조합론 개관의 Hall–Littlewood 다항식을 먼저 읽는다
 - [깃발다양체](flag-varieties.md): 부분공간 사슬의 공간 G/B, Schubert 세포 분해와 유한체 위의 점 개수, Borel 표시
   - [Springer 대응](springer-correspondence.md): 멱영 원소가 속하는 Borel 부분대수의 다양체인 Springer 섬유, 그 꼭대기 코호몰로지에 나타나는 Weyl 군의 기약표현과 멱영 궤도의 짝, GLₙ 의 분할 대응과 Kostka–Foulkes 다항식, Springer 분해의 분해 정리, Green 함수의 대각합 공식. 위상 개관의 편향층을 먼저 읽는다
 - [Borel–Weil–Bott 정리](borel-weil-bott.md): 깃다양체 위 직선다발의 층 코호몰로지가 주는 기약표현
