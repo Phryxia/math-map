@@ -141,6 +141,7 @@ $$
 
 - [한정사 표준형](prenex-normal-form.md)
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md)
+- [Craig 보간 정리](craig-interpolation.md)
 - [Peano 공리](peano-axioms.md)
 - [2차 산술](second-order-arithmetic.md)
 - [Gödel 불완전성 정리](godel-incompleteness.md)

@@ -61,6 +61,7 @@ graph TD
   - [Herbrand 정리](herbrand-theorem.md): 전칭 한정된 식의 만족가능성을 닫힌 항 대입으로 명제 수준으로 내리는 정리
   - [Trakhtenbrot 정리](trakhtenbrot-theorem.md): 1차 문장의 유한 만족가능성이 결정 불가능하다는 정리, 정지 문제의 환원과 유한 구조에서의 완전성의 실패
   - [결의법](resolution.md): 절 집합에서 빈 절을 유도하는 단일 추론 규칙과 반박 완전성
+  - [Craig 보간 정리](craig-interpolation.md): 한 식이 다른 식을 함의하면 두 식이 함께 쓰는 기호만으로 적은 식이 그 사이에 낀다는 정리, 명제 논리의 구성적 증명과 Lyndon 의 부호 조건, Robinson 무모순성 정리와 동치
 - [Peano 공리](peano-axioms.md): 자연수의 공리계, 2차 형태의 범주성과 1차 형태의 비표준 모형
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md): 1차 논리가 무한 모형의 크기를 구별하지 못한다
 - [Gödel 불완전성 정리](godel-incompleteness.md): 산술을 담는 무모순 체계는 자기 무모순성을 증명하지 못한다

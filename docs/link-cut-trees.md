@@ -10,7 +10,7 @@
 
 트리를 경로 몇 개로 쪼개 두면 경로 하나는 정점이 깊이 순서로 늘어선 목록이다. 이 목록을 깊이를 키로 [균형 이진 탐색 트리](balanced-binary-search-trees.md)에 담으면 구간의 합이 로그 시간에 나온다. 위 트리를 $r\text{–}a\text{–}c\text{–}e$, $d$, $b\text{–}f$ 로 쪼개면 $e$ 에서 뿌리까지는 첫 경로 하나 안에 있고, $d$ 에서 뿌리까지는 $d$ 에서 $a$ 로 한 번 경로를 갈아탄다.
 
-갈아타는 횟수가 적어야 한다. 트리가 고정이면 정점마다 부분트리가 가장 큰 자식으로 경로를 잇는 heavy-light 분해(heavy-light decomposition)를 쓴다. 작은 쪽으로 내려갈 때마다 부분트리 크기가 절반 이하로 줄므로 갈아타기가 $O(\log n)$ 번이다. 간선이 바뀌면 크기를 다시 계산해야 하므로, Link-cut tree 는 마지막으로 접근한 자식으로 경로를 잇고 경로를 splay 트리에 담아, 정점에 접근할 때마다 뿌리에서 그 정점까지를 경로 하나로 다시 잇는다.
+갈아타는 횟수가 적어야 한다. 트리가 고정이면 정점마다 부분트리가 가장 큰 자식으로 경로를 잇는 [heavy-light 분해](heavy-light-decomposition.md)를 쓴다. 작은 쪽으로 내려갈 때마다 부분트리 크기가 절반 이하로 줄므로 갈아타기가 $O(\log n)$ 번이다. 간선이 바뀌면 크기를 다시 계산해야 하므로, Link-cut tree 는 마지막으로 접근한 자식으로 경로를 잇고 경로를 splay 트리에 담아, 정점에 접근할 때마다 뿌리에서 그 정점까지를 경로 하나로 다시 잇는다.
 
 ```mermaid
 graph TD
@@ -160,6 +160,7 @@ Sleator 와 Tarjan 은 최대유량 알고리즘을 위해 이 자료구조를 �
 
 - [Splay 트리](splay-trees.md)
 - [동적 연결성](dynamic-connectivity.md)
+- [Heavy-light 분해](heavy-light-decomposition.md)
 
 ## 더 알아보기
 

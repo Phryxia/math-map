@@ -298,6 +298,7 @@ graph TD
 - [세그먼트 트리](segment-trees.md): 배열을 반씩 나눈 구간마다 결합적 연산의 값을 저장해 구간 질의와 갱신을 $O(\log n)$ 에 한다. 지연 전파와 Fenwick 트리
   - [구간 최솟값 질의](range-minimum-query.md): 고정된 배열의 구간 최솟값 자리를 묻는 질의, 희소 표, Cartesian 트리와 LCA 의 동치, 선형 전처리와 상수 질의
   - [Wavelet 트리](wavelet-trees.md): 글자 범위를 반씩 나누는 트리의 마디마다 비트열을 두어 문자열을 저장하고, 비트열의 rank 와 select 로 글자 읽기, 세기, 찾기, 구간의 k 번째 값을 $O(\log\sigma)$ 에 답한다
+  - [Heavy-light 분해](heavy-light-decomposition.md): 부분트리가 큰 자식으로 가는 간선을 이어 트리를 경로로 쪼개고, 어떤 경로든 쪼갠 경로 $O(\log n)$ 개만 지나게 해 세그먼트 트리로 경로 질의를 $O(\log^2 n)$ 에 답한다
 - [트라이](tries.md): 간선마다 글자를 붙인 트리로 문자열을 그 길이만큼의 단계에 찾는다. 압축 트라이와 접미사 트리, 무작위 트라이의 깊이 $\log_2 n+O(1)$
   - [Aho–Corasick 알고리즘](aho-corasick.md): 트라이에 실패 링크를 두어 패턴 여러 개를 본문 한 번 읽기로 $O(L+n+z)$ 시간에 찾는다
 - [접미사 배열](suffix-arrays.md): 접미사를 사전순으로 정렬한 시작 위치의 배열, 접두사 배가로 만들기와 선형 시간 LCP(longest common prefix) 배열
@@ -317,7 +318,7 @@ graph TD
   - [일관 해싱](consistent-hashing.md): 키와 서버를 같은 원 위에 해시해 키를 시계 방향 다음 서버에 맡긴다. 서버를 더할 때 옮겨지는 키의 비율 1/(n+1), 가장 바쁜 서버의 몫 Hₙ/n 과 가상 노드
   - [몫 필터](quotient-filter.md): 지문의 앞부분을 칸 번호로 쓰고 뒷부분만 선형 탐사로 저장해 칸마다 세 비트로 런을 복원한다. 거짓 양성 상한 α2⁻ʳ, 지문을 꺼내 하는 합치기와 크기 늘리기
 - [동적 연결성](dynamic-connectivity.md): 간선 삽입과 삭제 아래에서 연결성 질의
-  - [Link-cut tree](link-cut-trees.md): splay 트리로 구현한 동적 숲, 경로 질의
+- [Link-cut tree](link-cut-trees.md): splay 트리로 구현한 동적 숲, 경로 질의
 
 ## 암호
 

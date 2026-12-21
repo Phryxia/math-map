@@ -94,6 +94,7 @@ class SegmentTree {
 
 - [구간 최솟값 질의](range-minimum-query.md)
 - [Wavelet 트리](wavelet-trees.md)
+- [Heavy-light 분해](heavy-light-decomposition.md)
 - [Bravyi–Kitaev 변환](bravyi-kitaev-transformation.md)
 
 #data_structures #algorithms
