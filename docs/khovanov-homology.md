@@ -2,7 +2,7 @@
 
 # 개요
 
-**Khovanov 호몰로지(Khovanov homology)** 는 매듭 도식에서 만든 [사슬 복합체](chain-complexes.md)의 호몰로지로 얻는 매듭 불변량이다. 끈으로 묶은 두 매듭이 같은지 가리려고 [Jones 다항식](knot-invariants.md)을 계산하면, 서로 다른 매듭이 같은 다항식을 주는 경우가 있다. Khovanov 호몰로지는 [Jones 다항식](jones-polynomial.md)을 이루는 각 항을 수 대신 벡터공간으로 바꿔 더 많은 정보를 남기고, 그 [Euler 지표](euler-characteristic.md)로 Jones 다항식을 다시 얻는다.
+**Khovanov 호몰로지(Khovanov homology)** 는 매듭 도식에서 만든 [사슬 복합체](chain-complexes.md)의 호몰로지로 얻는 매듭 불변량이다. 끈으로 묶은 두 매듭이 같은지 가리려고 [Jones 다항식](jones-polynomial.md)을 계산하면, 서로 다른 매듭이 같은 다항식을 주는 경우가 있다. Khovanov 호몰로지는 Jones 다항식을 이루는 각 항을 수 대신 벡터공간으로 바꿔 더 많은 정보를 남기고, 그 [Euler 지표](euler-characteristic.md)로 Jones 다항식을 다시 얻는다.
 
 # 직관
 
@@ -81,7 +81,7 @@ $$
 
 ## Frobenius 대수와 위상 양자장론
 
-$m$ 과 $\Delta$ 는 $A$ 를 가환 Frobenius 대수(Frobenius algebra)로 만들고, 이것이 정육면체의 정사각형 면이 가환인 근거다. 원 몇 개가 합쳐지고 갈라지는 것은 2 차원 cobordism 이므로 원의 모임에 벡터공간을, cobordism 에 사상을 붙이는 일은 1+1 차원 [TQFT](topological-quantum-field-theory.md)(topological quantum field theory)를 고르는 일이고, 1+1 차원 TQFT 는 가환 Frobenius 대수와 같다. $A$ 는 그중 가장 작은 비자명한 것이고 $H^\ast(S^2)$ 와 같은 꼴이다. 면에 해당하는 두 cobordism 이 동위이므로 두 합성이 같다.
+$m$ 과 $\Delta$ 는 $A$ 를 가환 Frobenius 대수(Frobenius algebra)로 만들고, 이것이 정육면체의 정사각형 면이 가환인 근거다. 원 몇 개가 합쳐지고 갈라지는 것은 2 차원 cobordism 이므로 원의 모임에 벡터공간을, cobordism 에 사상을 붙이는 일은 1+1 차원 [TQFT](topological-quantum-field-theory.md)(topological quantum field theory)를 고르는 일이고, 1+1 차원 TQFT 는 가환 Frobenius 대수와 같다. $A$ 는 곱의 구조가 $H^\ast(S^2)$ 와 같은 꼴이다. 면에 해당하는 두 cobordism 이 동위이므로 두 합성이 같다.
 
 
 ## Lee 정리
@@ -111,7 +111,7 @@ $\mathbb Z$ 계수 정육면체 복합체의 크기는 $\sum_\alpha 2^{k_\alpha}
 
 ## 변형과 다른 이론과의 관계
 
-- $\mathfrak{sl}\_2$ 를 $\mathfrak{sl}\_N$ 으로 바꾸면 Khovanov–Rozansky 호몰로지가 나오고 [HOMFLY](homfly-polynomial.md)(Hoste–Ocneanu–Millett–Freyd–Lickorish–Yetter) 다항식을 범주화한다. 재료는 [행렬](matrices.md) 인수분해다.
+- $\mathfrak{sl}\_2$ 를 $\mathfrak{sl}\_N$ 으로 바꾸면 Khovanov–Rozansky 호몰로지가 나오고, [HOMFLY](homfly-polynomial.md)(Hoste–Ocneanu–Millett–Freyd–Lickorish–Yetter) 다항식의 한 변수에 $N$ 에 따른 값을 넣은 $\mathfrak{sl}\_N$ 다항식을 범주화한다. HOMFLY 다항식 자체는 삼중 등급의 Khovanov–Rozansky 호몰로지가 범주화한다. 재료는 [행렬](matrices.md) 인수분해다.
 - 홀수 Khovanov 호몰로지는 같은 Euler 지표를 주면서 다른 꼬임을 갖는다. $\mathbb Z/2$ 계수에서 둘이 만난다.
 - Khovanov 호몰로지에서 [Heegaard Floer 호몰로지](heegaard-floer-homology.md) 계열의 불변량으로 가는 스펙트럼 열이 여럿 있고, 두 이론을 잇는 주된 수단이다.
 - 안정 호모토피 유형까지 들어 올린 Lipshitz–Sarkar 의 구성이 있다. [Steenrod 연산](steenrod-operations.md)이 실제로 새 정보를 주는 예가 있다.
@@ -134,7 +134,7 @@ $Kh^{3,7}=\mathbb Z/2$ 는 Euler 지표에 기여하지 않으므로 Jones 다�
 ## 4 차원 위상과 범주화
 
 - $s$ 가 슬라이스 종수의 하한을 조합적으로 주므로, 어떤 매듭이 $B^4$ 안에서 원판을 메우는지 판정할 때 먼저 쓴다.
-- $s$ 가 준동형이므로 콩코던스 군에서 무한 계수의 자유 부분군을 분리하는 데 쓰인다.
+- $s$ 가 준동형이므로 $s(K)\ne 0$ 인 매듭은 콩코던스 군에서 위수가 무한이다.
 - Bar-Natan 의 국소 알고리즘을 구현한 프로그램이 매듭표 전체의 $Kh$ 를 채워 두었다.
 - Khovanov 의 구성 뒤로 [양자군](quantum-groups.md)의 범주화, Heegaard Floer 호몰로지로 가는 스펙트럼 열, 안정 호모토피 유형으로의 확장이 이어졌다.
 

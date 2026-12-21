@@ -289,6 +289,16 @@
 | cobordism | RP^{2^r-1} 이 경계라서 생성원이 빠진다는 잘못된 이유를 바로잡음 |
 | hirzebruch-signature-theorem | 이색 구면 활용을 표준 구면 가정 아래의 판정으로 바로잡음 |
 | multiplicative-genera | 4 차원 다양체의 곱이라는 말을 닫힌 방향 다양체로 |
+| novikov-conjecture | 올의 부호수 계산에 빠진 4k+1 차원 조건과 L 류 제한 근거를 넣음 |
+| rokhlin-theorem | 8 의 홀수배 짝수형이 안 나온다는 말을 단연결로 좁혀 Enriques 곡면 예와 맞춤 |
+| furuta-10-8-theorem | 개요의 부호수를 절댓값으로, b₂ 가 0 이 아닐 조건을 넣음 |
+| topological-k-theory | 고칠 것 없음 |
+| adams-operations | 고칠 것 없음 |
+| topological-quantum-field-theory | 고칠 것 없음 |
+| khovanov-homology | Jones 다항식 첫 링크의 대상을 바로잡고, sl_N 판이 HOMFLY 를 범주화한다는 거짓 일반화와 무한 계수 주장을 좁힘 |
+| knot-concordance | Fox–Milnor 예에서 f 를 일차로 둘 근거를 넣고, s 를 유일한 매끄러운 불변량처럼 쓴 문장을 좁힘 |
+| toponogov-theorem | 각주를 활용 뒤로 옮기고 Grove–Shiohama 증명의 임계점 진술을 바로잡음 |
+| alexandrov-spaces | 안정성 정리에 곡률 하한과 수렴 조건을 넣음 |
 
 ## 남긴 문제
 

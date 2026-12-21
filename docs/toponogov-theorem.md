@@ -45,14 +45,14 @@ $M$ 이 완비이고 단면곡률이 $\mathrm{sec}\ge\kappa$ 이면 다음 두 �
 
 $\mathrm{sec}\le\kappa$ 인 쪽은 부등식이 뒤집혀 삼각형이 비교 삼각형보다 홀쭉하지만, 대역적으로는 단순연결 조건이 필요하다. 단순연결이고 완비이며 $\mathrm{sec}\le0$ 인 다양체에서 모든 측지선 삼각형이 평면 비교 삼각형보다 홀쭉하다는 것은 Cartan–Hadamard 정리의 상황에서 성립하고, 이 성질을 공리로 삼은 거리 공간이 [CAT(0) 공간](cat0-spaces.md)(Cartan–Alexandrov–Toponogov space)이다.
 
-[^1]: Jeff Cheeger, David G. Ebin, *Comparison Theorems in Riemannian Geometry*, North-Holland, 1975, 2 장.
-
 # 활용
 
-- 지름 구면 정리. $\mathrm{sec}\ge1$ 이고 지름이 $\pi/2$ 보다 큰 닫힌 다양체는 구면과 위상동형이라는 Grove–Shiohama 정리(Grove–Shiohama diameter sphere theorem)는, 가장 먼 두 점에서 나가는 거리함수에 임계점이 없음을 경첩 판본으로 보여 증명된다.
+- 지름 구면 정리. $\mathrm{sec}\ge1$ 이고 지름이 $\pi/2$ 보다 큰 닫힌 다양체는 구면과 위상동형이라는 Grove–Shiohama 정리(Grove–Shiohama diameter sphere theorem)는, 가장 먼 두 점 $p,q$ 를 잡고 $p$ 에서 잰 거리함수가 $p$ 와 $q$ 밖에서 임계점을 갖지 않음을 경첩 판본으로 보여 증명된다.
 - 분해 정리. $\mathrm{sec}\ge0$ 인 완비 다양체가 양쪽으로 끝없이 최단인 측지선을 가지면 $N\times\mathbb R$ 로 등거리 분해된다는 정리를 Toponogov 가 이 비교로 증명했고, Cheeger 와 Gromoll 이 조건을 $\mathrm{Ric}\ge0$ 으로 약하게 했다.
 - [영혼 정리](soul-theorem.md). $\mathrm{sec}\ge0$ 인 완비 비콤팩트 다양체가 닫힌 전측지 부분다양체 하나의 법다발과 미분동형이라는 Cheeger–Gromoll 의 정리 증명에서, 거리함수의 오목성을 경첩 판본으로 얻는다.
 - [Alexandrov 공간](alexandrov-spaces.md). 각 판본을 다양체가 아닌 거리 공간의 정의로 쓴 것이 곡률이 아래로 유계인 Alexandrov 공간이고, 곡률이 아래로 유계인 다양체 열의 Gromov–Hausdorff 극한이 이런 공간이다.
+
+[^1]: Jeff Cheeger, David G. Ebin, *Comparison Theorems in Riemannian Geometry*, North-Holland, 1975, 2 장.
 
 # 연관 문서
 

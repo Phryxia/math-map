@@ -47,7 +47,7 @@ Alexandrov 공간의 Hausdorff 차원은 정수이고 위상 차원과 같다. �
 
 ## Perelman 안정성 정리
 
-극한과 차원이 같은 Alexandrov 공간들은 극한에 충분히 가까우면 극한과 위상동형이다.[^1] 이것을 Perelman 안정성 정리(Perelman stability theorem)라 한다.
+곡률이 $\kappa$ 이상인 $n$ 차원 콤팩트 Alexandrov 공간 $X\_i$ 들이 Gromov–Hausdorff 거리로 $n$ 차원 Alexandrov 공간 $X$ 에 수렴하면, $i$ 가 충분히 클 때 $X\_i$ 는 $X$ 와 위상동형이다.[^1] 극한에서 차원이 줄지 않는다는 것이 조건이다. 이것을 Perelman 안정성 정리(Perelman stability theorem)라 한다.
 
 [^1]: Dmitri Burago, Yuri Burago, Sergei Ivanov, *A Course in Metric Geometry*, American Mathematical Society, 2001. 곡률이 유계인 공간의 정의는 4 장, 곡률이 아래로 유계인 공간과 대역화 정리는 10 장에 있다.
 

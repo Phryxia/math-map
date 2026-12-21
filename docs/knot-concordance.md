@@ -45,7 +45,7 @@ $$
 
 $K$ 가 슬라이스이면 정수 계수 다항식 $f$ 가 있어 $\pm t^k$ 배를 빼고 $\Delta_K(t)=f(t)f(t^{-1})$ 이다[^2].
 
-8 자 매듭의 Alexander 다항식은 $-t+3-t^{-1}$ 이다. $f=a+bt$ 이면 다음이 나온다.
+8 자 매듭의 Alexander 다항식은 $-t+3-t^{-1}$ 이다. $f$ 의 차수가 $d$ 이면 $f(t)f(t^{-1})$ 의 최고차와 최저차 사이가 $2d$ 이므로 $d=1$ 이고, $f=a+bt$ 로 두면 다음이 나온다.
 
 $$
 f(t)f(t^{-1})=a^2+b^2+ab(t+t^{-1})
@@ -57,7 +57,7 @@ $$
 
 정의에서 "매끄럽게" 를 "국소적으로 평평하게" 로 바꾸면 위상적 콩코던스 군 $\mathcal C\_{\mathrm{top}}$ 이 나오고 $\mathcal C\to\mathcal C\_{\mathrm{top}}$ 은 전사다. [Freedman 정리](freedman-theorem.md)의 방법으로 Alexander 다항식이 $1$ 인 매듭은 위상적으로 슬라이스다[^3]. 오른손 삼엽매듭의 양의 Whitehead 이중(Whitehead double)은 Alexander 다항식이 $1$ 이지만 매끄럽게 슬라이스가 아니다[^4]. 이 차이에서 $\mathbb R^4$ 와 위상동형이지만 미분동형이 아닌 매끄러운 구조가 존재한다는 것이 나온다.
 
-부호수와 Alexander 다항식은 위상적 콩코던스 불변량이므로 이 차이를 잡지 못한다. 매끄러운 쪽에만 있는 불변량이 [Khovanov 호몰로지](khovanov-homology.md)의 Rasmussen 불변량(Rasmussen invariant) $s$ 다. $s\colon\mathcal C\to 2\mathbb Z$ 는 군 준동형이고 $\vert s(K)\vert\le 2g_4(K)$ 이다.
+부호수와 Alexander 다항식은 위상적 콩코던스 불변량이므로 이 차이를 잡지 못한다. 매끄러운 쪽에만 있는 불변량 가운데 하나가 [Khovanov 호몰로지](khovanov-homology.md)의 Rasmussen 불변량(Rasmussen invariant) $s$ 다. $s\colon\mathcal C\to 2\mathbb Z$ 는 군 준동형이고 $\vert s(K)\vert\le 2g_4(K)$ 이다.
 
 # 활용
 
