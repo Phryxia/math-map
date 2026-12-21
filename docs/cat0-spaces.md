@@ -64,9 +64,7 @@ $$
 
 ## 국소에서 대역으로
 
-완비 거리 공간이 각 점 근방에서 CAT(0) 부등식을 만족하고 단순연결이면 전체가 CAT(0) 이다.[^1] 이것은 Riemann 기하의 Cartan–Hadamard 정리를 거리 공간으로 옮긴 것이다.
-
-[^1]: Martin R. Bridson, André Haefliger, *Metric Spaces of Non-Positive Curvature*, Springer, 1999. 정의와 기본 성질, 고정점 정리는 II 부 1 장과 2 장, 국소에서 대역으로의 정리는 II 부 4 장이다.
+완비 측지 거리 공간이 각 점 근방에서 CAT(0) 부등식을 만족하고 단순연결이면 전체가 CAT(0) 이다.[^1] 이것은 Riemann 기하의 Cartan–Hadamard 정리를 거리 공간으로 옮긴 것이다.
 
 # 활용
 
@@ -74,6 +72,8 @@ $$
 - 나무에 작용하는 군. 나무는 CAT(0) 이고 유한군의 궤도는 유계이므로, 유한군이 나무에 등거리로 작용하면 고정점이 있다. 군을 나무 위의 작용으로 분해하는 Bass–Serre 이론(Bass–Serre theory)이 이 사실을 쓴다.
 - [Coxeter 군](coxeter-groups.md). Coxeter 군마다 군이 진불연속이고 몫이 콤팩트하게 작용하는 CAT(0) 복합체가 있어, 유한 부분군의 켤레류가 유한 개라는 것 같은 성질이 고정점 정리에서 나온다.
 - 입방체 복합체. 입방체를 붙여 만든 복합체가 CAT(0) 인지는 각 꼭짓점 둘레의 조합적 조건으로 판정되며, 이런 복합체에 작용하는 군이 3차원 다양체의 기본군 연구에 쓰였다.
+
+[^1]: Martin R. Bridson, André Haefliger, *Metric Spaces of Non-Positive Curvature*, Springer, 1999. 정의와 기본 성질, 고정점 정리는 II 부 1 장과 2 장, 국소에서 대역으로의 정리는 II 부 4 장이다.
 
 # 연관 문서
 

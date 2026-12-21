@@ -74,14 +74,14 @@ $X,Y$ 가 $D$ 에 속하면 앞의 두 항이 $0$ 이므로, $D$ 가 대합적�
 
 대합적 분포의 극대 연결 적분다양체들은 $M$ 을 겹치지 않게 나눈다. 이 분할이 [엽층](foliations.md)이고, 각 극대 적분다양체를 잎(leaf)이라 한다.[^1] 잎은 단사로 몰입된 부분다양체이지만 닫힌 부분집합이 아닐 수 있다. 원환면 $\mathbb R^2/\mathbb Z^2$ 위에서 기울기가 무리수 $\alpha$ 인 벡터장 $\partial\_x+\alpha\thinspace\partial\_y$ 가 생성하는 1차원 분포의 잎은 원환면에서 조밀한 직선이다.
 
-[^1]: John M. Lee, *Introduction to Smooth Manifolds*, 2판, Springer, 2013, 19 장. 국소 정리, 미분형식으로 쓴 판정, 전역 정리(엽층)가 이 장에 있다.
-
 # 활용
 
 - Lie 부분군. [Lie 군](lie-groups.md)의 [Lie 대수](lie-algebras.md)의 부분대수 $\mathfrak h$ 에 대해, $\mathfrak h$ 의 원소를 왼쪽불변 벡터장으로 펼친 분포는 괄호로 닫혀 대합적이다. 항등원을 지나는 잎이 $\mathrm{Lie}(H)=\mathfrak h$ 인 연결 부분군 $H$ 이고, 이것이 부분대수와 연결 부분군의 대응이다.
 - 상태 선형화. [되먹임 선형화](feedback-linearization.md)에서 입력이 하나인 비선형계를 좌표변환과 되먹임으로 선형계로 바꿀 수 있는 조건 가운데 하나가 분포 $\mathrm{span}\lbrace g,\dots,\mathrm{ad}\_f^{n-2}g\rbrace$ 의 대합성이다. 정리로 이 분포의 적분다양체가 존재하고, 그 적분다양체를 등위집합으로 갖는 함수가 선형화하는 출력이다.
 - 편미분방정식의 연립계. $\partial u/\partial x^i=F\_i(x,u)$ ($i=1,\dots,k$) 꼴의 연립계는 그래프 $u=u(x)$ 가 분포에 접하는 문제다. 해가 모든 초기값에 대해 존재하는 것은 이 분포가 대합적인 것, 곧 혼합 편미분이 맞는 조건 $\partial F\_i/\partial x^j+F\_j\thinspace\partial F\_i/\partial u$ 가 $i,j$ 에 대해 대칭인 것과 동치다.
 - 접속의 평탄성. [벡터다발](vector-bundles.md)의 접속이 정하는 수평 분포가 대합적인 것은 곡률이 $0$ 인 것과 동치다. 그때 수평 적분다양체가 국소적으로 평행한 단면을 준다.
+
+[^1]: John M. Lee, *Introduction to Smooth Manifolds*, 2판, Springer, 2013, 19 장. 국소 정리, 미분형식으로 쓴 판정, 전역 정리(엽층)가 이 장에 있다.
 
 # 연관 문서
 

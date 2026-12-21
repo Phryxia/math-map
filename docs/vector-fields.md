@@ -68,14 +68,14 @@ $X$ 와 $Y$ 의 흐름이 서로 교환하는 것과 $\lbrack X,Y\rbrack=0$ 인 
 
 짝수 차원 구면 $S^{2n}$ 에는 영점이 없는 벡터장이 없다는 것이 [털난 공 정리](hairy-ball-theorem.md)다. 닫힌 연결 다양체 $M$ 에 영점이 없는 벡터장이 있는 것과 [Euler 지표](euler-characteristic.md) $\chi(M)=0$ 인 것이 동치이고, $\chi(S^{2n})=2$ 다. 영점이 유한 개인 벡터장에서 영점의 지수의 합이 $\chi(M)$ 이라는 것이 [Poincaré–Hopf 정리](poincare-hopf.md)다.
 
-[^1]: John M. Lee, *Introduction to Smooth Manifolds*, 2판, Springer, 2013. 벡터장과 미분의 대응은 8 장, 흐름과 흐름 상자 정리는 9 장, Lie 괄호와 흐름의 교환은 8 장과 9 장이다.
-
 # 활용
 
 - [Lie 군](lie-groups.md)의 [Lie 대수](lie-algebras.md). Lie 군의 좌불변 벡터장은 단위원에서의 값으로 정해지고, 그 공간이 Lie 괄호로 닫혀 Lie 대수가 된다. 흐름이 1 매개변수 부분군이다.
 - 미분형식과의 쌍대. [미분형식](differential-forms.md)은 벡터장에 함수를 주는 대상이고, 외미분의 공식이 형식에 벡터장을 넣은 값과 Lie 괄호로 적힌다.
 - 역학계. 벡터장의 흐름이 연속시간 역학계이고, 영점이 평형점이다. 평형점에서의 선형화가 국소적 거동을 정한다.
 - 측지선 흐름. 접다발 위의 벡터장으로 적은 측지선 방정식의 흐름이 [측지선](geodesics.md) 흐름이고, 그 궤도가 다양체의 측지선이다.
+
+[^1]: John M. Lee, *Introduction to Smooth Manifolds*, 2판, Springer, 2013. 벡터장과 미분의 대응은 8 장, 흐름과 흐름 상자 정리는 9 장, Lie 괄호와 흐름의 교환은 8 장과 9 장이다.
 
 # 연관 문서
 

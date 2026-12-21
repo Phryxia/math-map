@@ -42,14 +42,14 @@
 
 $M$ 에서 영혼 $S$ 로 가는 연속 수축 $M\to S$ 가 있어 거리를 늘리지 않는다. 이것을 Sharafutdinov 수축(Sharafutdinov retraction)이라 하고, Perelman 의 증명에 쓰였다. 따라서 $M$ 은 $S$ 와 호모토피 동치이고, $M$ 의 위상은 콤팩트 다양체 $S$ 와 그 위의 벡터다발로 정해진다.
 
-[^1]: Jeff Cheeger, Detlef Gromoll, "On the structure of complete manifolds of nonnegative curvature", *Annals of Mathematics* 96 (1972), 413–443.
-[^2]: Grigori Perelman, "Proof of the soul conjecture of Cheeger and Gromoll", *Journal of Differential Geometry* 40 (1994), 209–212.
-
 # 활용
 
 - 비콤팩트 다양체의 분류. 단면곡률이 $0$ 이상인 비콤팩트 다양체를 분류하는 문제가, 단면곡률이 $0$ 이상인 콤팩트 다양체와 그 위의 벡터다발을 분류하는 문제로 바뀐다.
 - 곡률 양수의 위상적 장애. 모든 단면곡률이 양수인 완비 비콤팩트 다양체는 영혼이 한 점이므로 $\mathbb R^n$ 과 미분동형이다. 원기둥처럼 위상이 자명하지 않은 비콤팩트 곡면에는 곡률이 양수인 완비 계량이 없다.
 - 법다발의 구별. 같은 영혼을 가져도 법다발이 다르면 다양체가 다르다. 원기둥과 무한 Möbius 띠는 영혼이 둘 다 원이지만 법다발의 방향 가능성이 달라 미분동형이 아니다.
+
+[^1]: Jeff Cheeger, Detlef Gromoll, "On the structure of complete manifolds of nonnegative curvature", *Annals of Mathematics* 96 (1972), 413–443.
+[^2]: Grigori Perelman, "Proof of the soul conjecture of Cheeger and Gromoll", *Journal of Differential Geometry* 40 (1994), 209–212.
 
 # 연관 문서
 

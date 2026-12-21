@@ -299,6 +299,16 @@
 | knot-concordance | Fox–Milnor 예에서 f 를 일차로 둘 근거를 넣고, s 를 유일한 매끄러운 불변량처럼 쓴 문장을 좁힘 |
 | toponogov-theorem | 각주를 활용 뒤로 옮기고 Grove–Shiohama 증명의 임계점 진술을 바로잡음 |
 | alexandrov-spaces | 안정성 정리에 곡률 하한과 수렴 조건을 넣음 |
+| cat0-spaces | 국소에서 대역으로 가는 정리에 측지 공간 조건을 넣고 각주를 활용 뒤로 옮김 |
+| soul-theorem | 각주를 활용 뒤로 옮김 |
+| transversality | 교차수의 불변성에 경계 없는 조건을 넣음 |
+| k-stability | 고칠 것 없음 |
+| horikawa-surfaces | 증명 요지에서 빠진 p_g=3 의 쌍유리 경우와 상이 곡선인 경우를 적음 |
+| tian-alpha-invariant | 고칠 것 없음 |
+| vector-fields | 각주를 활용 뒤로 옮김 |
+| ehresmann-theorem | g 의 역상이 콤팩트가 아닌 까닭을 바로잡고, 매끄러운 구조의 변형이라는 말을 복소구조의 변형으로 좁힘 |
+| frobenius-integrability-theorem | 각주를 활용 뒤로 옮김 |
+| chow-rashevskii-theorem | 고칠 것 없음 |
 
 ## 남긴 문제
 
