@@ -50,7 +50,7 @@ Killing 벡터장 둘의 Lie 괄호가 다시 Killing 벡터장이므로 전체�
 
 연결된 $n$ 차원 Riemann 다양체의 Killing 벡터장은 $n(n+1)/2$ 차원을 넘지 않는다.
 
-Killing 방정식과 그 한 번 미분한 식이 한 점에서 $X$ 와 $\nabla X$ 의 값을 정하면 $X$ 가 전체에서 정해진다. 그 점에서 $X$ 의 성분이 $n$ 개, $\nabla_iX_j$ 가 반대칭이라 $n(n-1)/2$ 개이므로 합이 상한이다.[^1] 상한을 달성하는 것이 상수곡률 공간이다. 평면은 $n=2$ 에서 상한 $3$ 을 달성한다.
+Killing 방정식을 한 번 더 미분하면 $\nabla\nabla X$ 가 곡률과 $X$ 로 적힌다. 그래서 연결 다양체에서는 한 점에서의 $X$ 와 $\nabla X$ 의 값이 $X$ 를 전체에서 정한다. 그 점에서 $X$ 의 성분이 $n$ 개, $\nabla_iX_j$ 가 반대칭이라 $n(n-1)/2$ 개이므로 합이 상한이다.[^1] 상한을 달성하면 단면곡률이 상수다. 평면은 $n=2$ 에서 상한 $3$ 을 달성한다. 거꾸로는 성립하지 않는다. 평탄 원환면 $\mathbb R^2/\mathbb Z^2$ 은 곡률이 $0$ 이지만 회전이 격자를 보존하지 않아 Killing 벡터장이 $\partial\_x$, $\partial\_y$ 가 펼치는 $2$ 차원뿐이다.
 
 ## Noether 전하와의 일치
 
@@ -59,7 +59,7 @@ Killing 방정식과 그 한 번 미분한 식이 한 점에서 $X$ 와 $\nabla 
 # 활용
 
 - 측지선 방정식의 1차 적분을 얻는다. 보존량 하나마다 풀어야 할 방정식이 하나 줄어든다.
-- 상수곡률 공간([공간형](space-forms.md))을 가려낸다. Killing 벡터장의 차원이 상한에 닿는 것이 상수곡률의 특징이다.
+- 상수곡률 공간([공간형](space-forms.md))을 가려낸다. Killing 벡터장의 차원이 상한에 닿으면 단면곡률이 상수다.
 - 등거리변환군의 차원을 계량에서 바로 읽는다. 일반적인 계량에서는 Killing 벡터장이 $0$ 뿐이다.
 
 [^1]: Shoshichi Kobayashi, Katsumi Nomizu, *Foundations of Differential Geometry*, vol. 1, Interscience (1963), 6 장. Killing 벡터장의 Lie 대수와 차원 상한을 다룬다.

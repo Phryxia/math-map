@@ -309,6 +309,16 @@
 | ehresmann-theorem | g 의 역상이 콤팩트가 아닌 까닭을 바로잡고, 매끄러운 구조의 변형이라는 말을 복소구조의 변형으로 좁힘 |
 | frobenius-integrability-theorem | 각주를 활용 뒤로 옮김 |
 | chow-rashevskii-theorem | 고칠 것 없음 |
+| contact-structures | 각주를 활용 뒤로 옮기고, 별모양 준위 곡면이 R^2n 안의 것임을 적음 |
+| foliations | 무리수 기울기 잎이 조밀함을 보이는 원을 x=0 으로 바로잡고, 여차원 1 엽층에서 Euler 지표가 0 인 논증의 두 겹 덮개 단계를 채움 |
+| hairy-ball-theorem | 고칠 것 없음 |
+| heisenberg-group | 고칠 것 없음 |
+| carnot-groups | 고칠 것 없음 |
+| lie-derivative | 각주가 가리키는 증명의 위치를 바로잡음 |
+| killing-vector-fields | 차원 상한과 상수곡률의 관계가 한 방향뿐임을 평탄 원환면 반례로 적고, 한 점에서의 결정 논증에 2계 방정식을 넣음 |
+| isometry-groups | 구면의 등거리변환에 회전과 반사의 합성을 넣음 |
+| poincare-hopf | 증명 요지에서 지표 합이 벡터장에 무관한 단계를 바로잡고, Gauss–Bonnet 과의 대응을 접속 형식으로 적고, 특이점 개수의 하한이라는 틀린 문장을 고침 |
+| volume-conjecture | Jones 다항식 링크가 매듭 불변량 문서로 간 것을 바로잡음 |
 
 ## 남긴 문제
 

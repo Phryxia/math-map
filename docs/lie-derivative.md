@@ -101,7 +101,7 @@ $t\mapsto\phi_t^{\ast}T$ 는 $\phi_{t+s}=\phi_t\circ\phi_s$ 에서 오는 한 �
 - [Poincaré 보조정리](poincare-lemma.md). 별모양 영역에서 방사 벡터장의 흐름으로 형식을 끌어오고 Cartan 공식을 $t$ 에 대해 적분하면 호모토피 공식이 나오고, 닫힌 형식이 완전형식임이 따라온다.
 - [Ricci 솔리톤](ricci-solitons.md)의 방정식 $\mathcal L_Xg+2\thinspace\mathrm{Ric}=2\lambda g$ 에서 왼쪽 첫 항이 계량의 Lie 미분이고, 이 항이 [Ricci 흐름](ricci-flow.md)의 자기유사해를 기술한다.
 
-[^1]: 공식과 아래 증명의 표준적 서술은 J. M. Lee, *Introduction to Smooth Manifolds*, 2nd ed. (2013) 14장에 있다.
+[^1]: 공식과 성질 절에 적은 증명의 표준적 서술은 J. M. Lee, *Introduction to Smooth Manifolds*, 2nd ed. (2013) 14장에 있다.
 
 # 연관 문서
 

@@ -74,20 +74,20 @@ $\xi$ 의 적분다양체의 차원은 $n$ 이하다. 적분다양체 $N$ 위에
 
 ## 심플렉틱화
 
-$(M,\theta)$ 가 접촉 다양체이면 $\mathbb R\times M$ 위의 2형식 $d(e^t\theta)$ 는 심플렉틱 형식이다. 이것을 $M$ 의 **심플렉틱화(symplectization)** 라 한다. 거꾸로 $\mathbb R^{2n+2}$ 의 단위구면 $S^{2n+1}$ 위에서 1형식 $\frac12\sum\_i(x\_i\thinspace dy\_i-y\_i\thinspace dx\_i)$ 를 제한한 것은 접촉 형식이고, 그 Reeb 벡터장의 흐름은 Hopf 사상(Hopf map) $S^{2n+1}\to\mathbb{CP}^n$ 의 올인 원을 따라 돈다.
+$(M,\theta)$ 가 접촉 다양체이면 $\mathbb R\times M$ 위의 2형식 $d(e^t\theta)$ 는 심플렉틱 형식이다. 이것을 $M$ 의 **심플렉틱화(symplectization)** 라 한다. 심플렉틱 공간 안의 초곡면에서도 접촉 형식이 나온다. $\mathbb R^{2n+2}$ 의 단위구면 $S^{2n+1}$ 위에서 1형식 $\frac12\sum\_i(x\_i\thinspace dy\_i-y\_i\thinspace dx\_i)$ 를 제한한 것은 접촉 형식이고, 그 Reeb 벡터장의 흐름은 Hopf 사상(Hopf map) $S^{2n+1}\to\mathbb{CP}^n$ 의 올인 원을 따라 돈다.
 
 ## Gray 안정성
 
 닫힌 다양체 위에서 매개변수 $t\in\lbrack 0,1\rbrack$ 에 매끄럽게 의존하는 접촉 구조의 모임 $\xi\_t$ 가 있으면, $\xi\_t$ 를 $\xi\_0$ 으로 보내는 미분동형의 모임이 존재한다.[^1] 이것을 Gray 안정성 정리(Gray stability theorem)라 한다. 변형으로 이어지는 두 접촉 구조는 미분동형으로 서로 옮겨진다.
 
-[^1]: Hansjörg Geiges, *An Introduction to Contact Topology*, Cambridge University Press, 2008. Darboux 정리와 Gray 안정성 정리는 2 장에 있다.
-
 # 활용
 
 - 1계 편미분방정식. 함수 $u(x)$ 와 그 기울기를 함께 적는 공간 $(x,p,u)$ 는 형식 $du-p\thinspace dx$ 로 표준 접촉 다양체이고, $F(x,u,u')=0$ 꼴 방정식의 해는 곡면 $F=0$ 안에 놓인 Legendre 곡선이다. [Hamilton–Jacobi 방정식](hamilton-jacobi-equation.md)을 푸는 특성곡선 방법은 접촉 구조를 보존하는 벡터장의 흐름으로 이 곡선을 이어 붙여 해를 만든다.
 - 파면. 기하광학에서 빛의 파면을 각 점의 법선 방향과 함께 적으면 접촉 다양체 안의 Legendre 부분다양체가 되고, 파면에 생기는 뾰족점은 그 부분다양체를 평면으로 사영할 때 생긴다.
-- 심플렉틱 다양체의 경계. [Hamilton 역학](hamiltonian-mechanics.md)의 에너지 준위 곡면이 원점에 대해 별모양이면 접촉 형식을 가지며, 준위 곡면 위 Hamilton 흐름의 궤도는 매개변수를 빼면 Reeb 벡터장의 궤도와 같다.
+- 심플렉틱 다양체의 경계. $\mathbb R^{2n}$ 위 [Hamilton 역학](hamiltonian-mechanics.md)의 에너지 준위 곡면이 원점에 대해 별모양이면 접촉 형식을 가지며, 준위 곡면 위 Hamilton 흐름의 궤도는 매개변수를 빼면 Reeb 벡터장의 궤도와 같다.
 - 비홀로노믹 계. 직관 절의 자동차처럼 속도에 제약이 걸린 계의 허용 방향이 접촉 구조이면, Lie 괄호로 빠진 방향이 채워지므로 연결된 상태 공간의 어느 점에서 어느 점으로든 허용 방향만 따라 움직일 수 있다.
+
+[^1]: Hansjörg Geiges, *An Introduction to Contact Topology*, Cambridge University Press, 2008. Darboux 정리와 Gray 안정성 정리는 2 장에 있다.
 
 # 연관 문서
 
