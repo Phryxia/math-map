@@ -69,12 +69,13 @@ graph TD
 
 ## Shannon 의 부호화 정리
 
-먼저 읽을 갈래: 부호의 구성. 먼저 읽을 것: [Voronoi 도형](voronoi-diagrams.md), [탐욕 알고리즘](greedy-algorithms.md)(계산 개관). 시작 문서: [무손실 부호화 정리](source-coding.md).
+먼저 읽을 갈래: 부호의 구성. 먼저 읽을 것: [Voronoi 도형](voronoi-diagrams.md), [탐욕 알고리즘](greedy-algorithms.md)(계산 개관), [기하분포](geometric-distribution.md)(확률 개관). 시작 문서: [무손실 부호화 정리](source-coding.md).
 
 - [무손실 부호화 정리](source-coding.md) — 평균 부호 길이의 하한이 엔트로피이고 그 하한에 임의로 가까이 갈 수 있다
   - [Huffman 부호](huffman-coding.md) — 확률이 가장 작은 두 기호를 합치기를 되풀이해 평균 길이가 최소인 접두부호를 만든다. 교환 논증에 의한 최적성과 정준 부호
   - [산술 부호화](arithmetic-coding.md) — 기호열을 확률만큼의 부분구간으로 보내고 그 안의 이진 소수를 부호어로 낸다. 손해는 기호열 전체에서 2 비트 미만이다
   - [Lempel–Ziv 압축](lempel-ziv.md) — 앞에 나온 조각을 가리키는 참조로 기호열을 줄이는 보편 부호, LZ78 의 부호 길이가 엔트로피율에 수렴한다
+  - [Golomb 부호](golomb-coding.md) — 몫을 단항으로, 나머지를 잘린 이진으로 적어 음이 아닌 정수를 표 없이 부호화한다. 기하분포에서 최적이고 매개변수는 중앙값 근처, 2 의 거듭제곱인 Rice 부호
 - [채널 부호화 정리](channel-coding.md) — 부호율이 채널 용량보다 작으면 오류 확률을 0 으로 보내는 부호가 있고, 크면 어떤 부호로도 보낼 수 없다
   - [Polar 부호](polar-codes.md) — 채널을 섞어 거의 완벽한 채널과 쓸모없는 채널로 갈라지게 하는 Kronecker 곱 부호. 소거 채널의 점화식, 양극화 정리, 연속 소거 복호로 용량 달성
 - [율왜곡 이론](rate-distortion-theory.md) — 평균 왜곡을 $D$ 이하로 두었을 때 부호율의 하한이 상호정보량의 제약 최소다

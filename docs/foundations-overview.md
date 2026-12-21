@@ -136,6 +136,7 @@ graph TD
   - [Banach–Tarski 분해](banach-tarski.md): 자유 부분군의 역설적 분해를 구면으로 내린 결과, 조각은 비가측이다
 - [구성가능 우주](constructible-universe.md): 정의 가능한 부분집합만 쌓은 내부 모형, 일반화 연속체 가설과 선택공리가 정리가 된다
 - [큰 기수](large-cardinals.md): 도달 불가능 기수부터 측도 가능 기수까지, 무모순성 강도의 순서
+  - [Fodor 보조정리](fodor-lemma.md): 정칙 비가산 기수의 정상집합 위 퇴행 함수가 어떤 정상 부분집합에서 상수라는 정리, 대각 교집합과 비정상 아이디얼의 정규성
   - [큰 기수의 층](large-cardinal-hierarchy.md): Mahlo 기수부터 초콤팩트 기수까지, 반사 조건과 기본 매장으로 정의하는 층
   - [결정성](determinacy.md): 무한 게임의 필승 전략, Gale–Stewart 정리와 큰 기수에서 오는 사영 결정성
 

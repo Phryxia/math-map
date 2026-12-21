@@ -102,10 +102,16 @@ $$
 
 ## 더 알아보기
 
+### 다른 부호화 정리
+
 - [채널 부호화 정리](channel-coding.md)
 - [율왜곡 이론](rate-distortion-theory.md)
+
+### 부호의 구성
+
 - [Huffman 부호](huffman-coding.md)
 - [산술 부호화](arithmetic-coding.md)
 - [Lempel–Ziv 압축](lempel-ziv.md)
+- [Golomb 부호](golomb-coding.md)
 
 #information_theory #probability #computation #theorem

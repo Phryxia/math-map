@@ -72,5 +72,6 @@ $$
 
 - [쿠폰 수집가 문제](coupon-collector.md)
 - [St. Petersburg 역설](st-petersburg-paradox.md)
+- [Golomb 부호](golomb-coding.md)
 
 #probability #combinatorics

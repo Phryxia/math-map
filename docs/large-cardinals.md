@@ -91,6 +91,7 @@ $\omega$ 위의 무한 게임에서 두 참가자 중 한쪽이 필승 전략을
 
 ## 더 알아보기
 
+- [Fodor 보조정리](fodor-lemma.md)
 - [큰 기수의 층](large-cardinal-hierarchy.md)
 - [결정성](determinacy.md)
 
