@@ -159,5 +159,6 @@ $2^5=32$ 개의 객체 부분집합 가운데 닫힌 것은 8 개다. $\lbrace\t
 - [추상해석](abstract-interpretation.md)
 - [영역 이론](domain-theory.md)
 - [양상 μ 계산](modal-mu-calculus.md)
+- [Dedekind–MacNeille 완비화](dedekind-macneille-completion.md)
 
 #order_theory #logic #computation

@@ -139,6 +139,7 @@ $$
 - [Schwartz–Zippel 보조정리](schwartz-zippel-lemma.md)
 - [Håstad 스위칭 보조정리](switching-lemma.md)
 - [범용 해시족](universal-hashing.md)
+- [완전 비밀성](perfect-secrecy.md)
 - [스킵 리스트](skip-lists.md)
 - [트립](treaps.md)
 - [비교 정렬](comparison-sorting.md)

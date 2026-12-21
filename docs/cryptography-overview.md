@@ -55,6 +55,7 @@ graph TD
 - [이산로그](discrete-logarithm.md) — 유한군에서 $g^x$ 로부터 $x$ 를 되찾는 문제. Pohlig–Hellman 환산과 지표 계산법이 안전한 군의 조건을 정한다
 - [RSA 암호](rsa-cryptosystem.md) — 소인수분해의 어려움. Euler 정리가 지수의 주기를 주고 중국인의 나머지 정리가 복호를 가속한다
 - [일방향 함수](one-way-functions.md) — 계산은 쉽고 무작위 입력의 역산은 무시할 만한 확률로만 성공하는 함수. 약속과 서명이 이것만으로 구성된다
+- [완전 비밀성](perfect-secrecy.md) — 암호문을 보아도 평문의 확률이 바뀌지 않는다는 정의. 일회용 패드가 이것을 가지고, 키가 평문보다 적을 수 없다
 - [유사난수 생성기](pseudorandom-generators.md) — 짧은 씨를 균등 난수열과 구별되지 않는 긴 비트열로 늘린다. 일방향 함수의 존재와 동치다
   - [약속 방식](commitment-schemes.md) — 값을 감춘 채 맡겼다가 바꿀 수 없게 연다. Pedersen 약속과 Naor 약속
 - [유사난수 순열](pseudorandom-permutations.md) — 무작위 순열과 구별되지 않는 블록 암호의 정의. Feistel 구조, Luby–Rackoff 정리, 전환 보조정리
@@ -111,5 +112,6 @@ graph TD
 
 - [이산로그](discrete-logarithm.md)
 - [RSA 암호](rsa-cryptosystem.md)
+- [완전 비밀성](perfect-secrecy.md)
 
 #cryptography #number_theory #computation #overview

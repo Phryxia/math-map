@@ -19,7 +19,7 @@
 $n$ 명에 대한 **$(t,n)$ 문턱 방식(threshold scheme)** 은 비밀 $s$ 와 난수로부터 조각 $\sigma\_1,\dots,\sigma\_n$ 을 만드는 분배 알고리즘으로서 다음 두 성질을 만족하는 것이다.
 
 - 복원. $t$ 개 이상의 조각으로부터 $s$ 를 계산하는 알고리즘이 존재한다.
-- 완전 비밀성(perfect secrecy). $t-1$ 개 이하의 조각의 분포는 $s$ 와 무관하다.
+- [완전 비밀성](perfect-secrecy.md)(perfect secrecy). $t-1$ 개 이하의 조각의 분포는 $s$ 와 무관하다.
 
 Shamir 와 Blakley 가 1979 년에 따로 제안했다[^1][^2].
 
