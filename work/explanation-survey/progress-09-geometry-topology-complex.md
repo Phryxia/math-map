@@ -279,6 +279,16 @@
 | hamilton-jacobi-equation | 특성곡선법을 한 점이 아니라 n−1 차원 초기 자료에서 흐르게 |
 | lax-pairs | 해의 유일성으로 L(t)=UL(0)U⁻¹ 을 닫음, Toda 와 QR 의 대응을 정확히 |
 | inverse-scattering-transform | 투과계수 보존의 근거를 a_t=0 으로, Lax 쌍 한정 문장을 다시 씀, 작은 u 에서 r(k) 가 파수 2k 의 û 에 비례 |
+| nekhoroshev-estimate | 해밀토니언의 준볼록을 최적화의 준볼록 함수 문서로 잘못 이은 링크를 빼고 두 개념이 다르다고 적음 |
+| standard-map | 고칠 것 없음 |
+| symplectic-integrators | 에너지 유계에 지수적 시간 조건, 대칭 방법의 국소 오차 전개 대신 짝수 차수, 심플렉틱이 아닌 방법 일반에 대한 거짓 일반화 둘을 명시적 Euler 예로 |
+| symplectic-runge-kutta-methods | (q,p) 순서에서 Hamilton 계를 y'=J∇H 로 부호를 바로잡음, 심플렉틱이 아닌 방법의 일반화를 RK4 예로 좁힘 |
+| partitioned-runge-kutta-methods | 수치해가 수정 Hamilton 함수의 흐름 위에 있다는 말을 지수적으로 긴 시간의 근사로, 선형일 때만 정확 |
+| rattle-method | 고칠 것 없음 |
+| thom-space | R 방향을 쓰기 전에 정의 |
+| cobordism | RP^{2^r-1} 이 경계라서 생성원이 빠진다는 잘못된 이유를 바로잡음 |
+| hirzebruch-signature-theorem | 이색 구면 활용을 표준 구면 가정 아래의 판정으로 바로잡음 |
+| multiplicative-genera | 4 차원 다양체의 곱이라는 말을 닫힌 방향 다양체로 |
 
 ## 남긴 문제
 

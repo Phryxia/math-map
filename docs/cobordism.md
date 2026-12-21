@@ -52,7 +52,7 @@ $$
 \mathfrak N\_\ast=\mathbb Z/2\lbrack x_2,x_4,x_5,x_6,x_8,\dots\rbrack
 $$
 
-차수가 짝수인 생성원은 $\lbrack\mathbb{RP}^i\rbrack$ 으로 잡을 수 있다. 차수 $1, 3, 7$ 등이 빠지는 것은 $\mathbb{RP}^{2^r-1}$ 이 경계가 되기 때문이다.
+차수가 짝수인 생성원은 $\lbrack\mathbb{RP}^i\rbrack$ 으로 잡을 수 있다. 홀수 차원 실사영공간은 모두 경계가 되므로 $x\_5$ 같은 홀수 차 생성원은 다른 다양체로 잡아야 한다. 차수 $1,3,7$ 처럼 $2^r-1$ 꼴인 차수에는 생성원이 없고, 그 차수의 원소는 모두 낮은 차수 생성원의 곱으로 적힌다.
 
 ## Stiefel–Whitney 수의 완전성
 

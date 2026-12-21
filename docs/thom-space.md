@@ -34,7 +34,7 @@ $X$ 가 한 점이면 $\mathrm{Th}(E)=S^r$ 다. 자명한 다발 $X\times\mathbb
 
 ## Thom 류
 
-가환환 $R$ 과 $R$ 방향(R-orientation)이 주어진 $E$ 에 대해, 각 섬유의 $\mathrm{Th}(E_x)=S^r$ 로 제한한 것이 $H^r(S^r;R)$ 의 생성원이 되는 류
+가환환 $R$ 에 대해 $E$ 의 $R$ 방향(R-orientation)은 섬유마다 $H^r(\mathrm{Th}(E\_x);R)=H^r(S^r;R)\cong R$ 의 생성원을 하나씩 고르되, 다발이 자명한 근방 안에서는 이웃한 섬유의 생성원이 서로 대응하도록 고른 것이다. $R$ 방향이 주어진 $E$ 에 대해, 각 섬유의 $\mathrm{Th}(E_x)=S^r$ 로 제한한 것이 $H^r(S^r;R)$ 의 생성원이 되는 류
 
 $$
 u\in H^r(\mathrm{Th}(E);R)

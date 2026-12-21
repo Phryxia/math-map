@@ -59,7 +59,7 @@ Lobatto IIIA–IIIB 쌍은 $Q\_1,P\_1,P\_2,Q\_2$ 의 순서다. 이렇게 얻는
 
 ## 수정 Hamilton 함수
 
-Störmer–Verlet 방법의 수치해는 수정 Hamilton 함수의 흐름 위에 있다. 직관 절의 조화 진동자에서 보존되는 $p^2+(1-h^2/4)q^2$ 가 그 수정 Hamilton 함수의 상수배다. [수정 방정식](modified-equations.md)의 Hamilton 판이다.
+Störmer–Verlet 방법의 수치해는 원래 Hamilton 함수와 $O(h^2)$ 만큼 다른 수정 Hamilton 함수의 흐름에 지수적으로 긴 시간 동안 가깝다. 직관 절의 조화 진동자처럼 방정식이 선형이면 수치해가 수정 Hamilton 함수의 등위선 위에 정확히 있고, 걸음마다 보존되는 $p^2+(1-h^2/4)q^2$ 가 그 수정 Hamilton 함수의 상수배다. [수정 방정식](modified-equations.md)의 Hamilton 판이다.
 
 # 활용
 

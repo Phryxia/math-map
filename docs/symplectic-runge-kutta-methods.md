@@ -34,7 +34,7 @@ $$
 J=\begin{pmatrix}0&I\cr -I&0\end{pmatrix}
 $$
 
-Hamilton 계 $y'=J^{-1}\nabla H(y)$ 의 흐름은 심플렉틱이다. $d=1$ 에서는 이 조건이 $\det D\Phi=1$, 곧 넓이 보존이다.
+$y=(q,p)$ 로 적은 Hamilton 계 $y'=J\nabla H(y)$, 곧 $q'=\partial H/\partial p$, $p'=-\partial H/\partial q$ 의 흐름은 심플렉틱이다. $d=1$ 에서는 이 조건이 $\det D\Phi=1$, 곧 넓이 보존이다.
 
 ## 심플렉틱 Runge–Kutta 방법
 
@@ -74,7 +74,7 @@ $c\_i$ 를 $\lbrack 0,1\rbrack$ 위 [Gauss 구적](gaussian-quadrature.md)의 �
 
 ## 에너지 오차의 장시간 거동
 
-심플렉틱 Runge–Kutta 방법의 수치해는 원래 Hamilton 함수와 $O(h^p)$ 만큼 다른 수정 Hamilton 함수의 흐름에 지수적으로 긴 시간 동안 가깝다. 그래서 에너지 오차가 $O(h^p)$ 에 머물고 시간에 따라 쌓이지 않는다.[^1] 수정 Hamilton 함수는 [수정 방정식](modified-equations.md)의 Hamilton 판이다. 직관 절의 고전 4 차 방법처럼 심플렉틱이 아닌 방법은 에너지 오차가 걸음 수에 비례해 쌓인다.
+심플렉틱 Runge–Kutta 방법의 수치해는 원래 Hamilton 함수와 $O(h^p)$ 만큼 다른 수정 Hamilton 함수의 흐름에 지수적으로 긴 시간 동안 가깝다. 그래서 에너지 오차가 $O(h^p)$ 에 머물고 시간에 따라 쌓이지 않는다.[^1] 수정 Hamilton 함수는 [수정 방정식](modified-equations.md)의 Hamilton 판이다. 심플렉틱이 아닌 방법에는 이 보장이 없고, 직관 절의 고전 4 차 방법에서는 에너지가 걸음마다 같은 비율로 줄어 오차가 쌓인다.
 
 # 활용
 
