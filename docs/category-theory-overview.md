@@ -68,6 +68,7 @@ graph TD
 
 - [모노이드 범주](monoidal-categories.md): 텐서곱과 단위 대상, 오각형 등식과 연접 정리
   - [Tannaka 쌍대성](tannaka-duality.md): 섬유함자를 가진 대칭 모노이드 범주에서 아핀 군 스킴을 복원하는 정리
+  - [Enriched 범주](enriched-categories.md): hom 집합을 모노이드 범주의 대상으로 바꾼 범주, 원순서와 거리공간과 2-범주가 한 틀에 드는 예, 닫힌 모노이드 범주 자신이 enriched 범주가 되는 것
 - [모듈러 텐서범주](modular-tensor-categories.md): 짜임과 모듈러 $S$ 행렬을 가진 범주
 - [애니온](anyons.md): 준입자의 교환 통계가 범주의 짜임으로 기술된다
 

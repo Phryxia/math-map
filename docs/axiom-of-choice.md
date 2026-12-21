@@ -142,7 +142,13 @@ AC 의 약한 형태들은 강도가 다르다. 가산 선택, 종속 선택(dep
 
 ## 더 알아보기
 
+### 선택 원리와 순서
+
 - [선택공리의 약한 형태](weak-choice-principles.md)
+- [Szpilrajn 확장 정리](szpilrajn-extension-theorem.md)
+
+### 대수, 위상, 측도에서의 쓰임
+
 - [Tychonoff 정리](tychonoff-theorem.md)
 - [대수적 폐포](algebraic-closure.md)
 - [Vitali 집합](vitali-set.md)
