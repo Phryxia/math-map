@@ -60,7 +60,7 @@ $$
 
 ## 오토마타에서 문장으로
 
-DFA(deterministic finite automaton) $M=(Q,\Sigma,\delta,q_0,F)$ 의 상태를 $q_0,\dots,q_{m-1}$ 이라 한다. 상태마다 집합 변수 $X_q$ 를 두고, $X_q$ 를 "읽은 뒤 상태가 $q$ 인 위치의 집합" 으로 고른다. 다음 문장이 $L(M)$ 의 공백이 아닌 문자열을 정의한다.
+DFA(deterministic finite automaton) $M=(Q,\Sigma,\delta,q_0,F)$ 의 상태를 $q_0,\dots,q_{m-1}$ 이라 한다. 상태마다 집합 변수 $X_q$ 를 두고, $X_q$ 를 "읽은 뒤 상태가 $q$ 인 위치의 집합" 으로 고른다. 다음 문장이 $L(M)$ 의 비어 있지 않은 문자열을 정의한다.
 
 $$
 \begin{aligned}
@@ -70,7 +70,7 @@ $$
 \end{aligned}
 $$
 
-$\mathrm{Part}$ 는 모든 위치가 $X_q$ 가운데 정확히 하나에 든다는 1차 논리식이다. 둘째 줄이 전이함수를 위치마다 확인하므로, 조건을 만족하는 집합의 조는 $M$ 의 실행 하나뿐이다. 빈 문자열은 $q_0\in F$ 일 때 논리합 $\neg\exists x\thinspace(x=x)$ 를 더해 받아들이고, 아니면 논리곱 $\exists x\thinspace(x=x)$ 를 더해 내친다. 직관 절의 문장은 $X_o$ 하나만 쓰고 $X_e$ 를 $X_o$ 의 여집합으로 대신한 것이다.
+$\mathrm{Part}$ 는 모든 위치가 $X_q$ 가운데 정확히 하나에 든다는 1차 논리식이다. 둘째 줄이 전이함수를 위치마다 확인하므로, 조건을 만족하는 집합의 조는 $M$ 의 실행 하나뿐이다. 빈 문자열은 $q_0\in F$ 일 때 논리합 $\neg\exists x\thinspace(x=x)$ 를 더해 받아들이고, 아니면 논리곱 $\exists x\thinspace(x=x)$ 를 더해 거부한다. 직관 절의 문장은 $X_o$ 하나만 쓰고 $X_e$ 를 $X_o$ 의 여집합으로 대신한 것이다.
 
 ## 문장에서 오토마타로
 

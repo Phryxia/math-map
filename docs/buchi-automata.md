@@ -6,7 +6,7 @@
 
 # 직관
 
-[유한 오토마타](finite-automata.md)는 입력을 다 읽은 뒤의 상태로 받아들임을 정한다. $a,b$ 의 끝없는 열 $w=w_0w_1w_2\cdots$ 에서 $b$ 가 무한히 자주 나오는지를 판정하려 한다. 상태를 $q_a$(방금 읽은 글자가 $a$)와 $q_b$(방금 읽은 글자가 $b$) 둘로 두면, 이 성질은 기계가 $q_b$ 를 무한히 자주 지난다는 것과 같다. $(ab)(ab)(ab)\cdots$ 은 $q_b$ 를 두 글자마다 지나므로 받아들여지고, $baaa\cdots$ 는 $q_b$ 를 한 번만 지나므로 내쳐진다.
+[유한 오토마타](finite-automata.md)는 입력을 다 읽은 뒤의 상태로 받아들임을 정한다. $a,b$ 의 끝없는 열 $w=w_0w_1w_2\cdots$ 에서 $b$ 가 무한히 자주 나오는지를 판정하려 한다. 상태를 $q_a$(방금 읽은 글자가 $a$)와 $q_b$(방금 읽은 글자가 $b$) 둘로 두면, 이 성질은 기계가 $q_b$ 를 무한히 자주 지난다는 것과 같다. $(ab)(ab)(ab)\cdots$ 은 $q_b$ 를 두 글자마다 지나므로 받아들여지고, $baaa\cdots$ 는 $q_b$ 를 한 번만 지나므로 거부된다.
 
 $a$ 가 유한 번만 나온다는 성질은 마지막 $a$ 가 언제인지 미리 알 수 없으므로 이렇게 판정되지 않는다. 상태 $p_0$ 에서 $a$, $b$ 를 읽으며 머물다가, 어느 $b$ 에서 "이제부터 $b$ 뿐이다" 를 추측해 상태 $p_1$ 로 가고, $p_1$ 에서는 $b$ 만 읽을 수 있게 하면 된다. 추측이 맞는 실행만 $p_1$ 을 무한히 자주 지난다.
 
@@ -62,7 +62,7 @@ $a$ 가 유한 번만 나오는 무한 문자열의 언어는 어떤 결정적 B
 
 - [선형 시제 논리](linear-temporal-logic.md)(linear temporal logic, LTL)의 모델 검사. 명세 $\varphi$ 의 부정을 상태 $2^{O(\vert\varphi\vert)}$ 개의 Büchi 오토마타로 바꾸고, 검사할 시스템의 상태 그래프와 곱을 만든 뒤 공백성을 판정한다.[^3] 공백이 아니면 공백성 판정이 찾은 경로와 순환이 명세를 어기는 실행의 예다.
 - 무한 나무로의 확장. Rabin 은 무한 나무를 읽는 오토마타로 같은 논법을 세워 두 후속자 함수에 대한 단항 2차 이론의 결정 가능성을 증명했다. 이것이 [Rabin 나무 정리](rabin-tree-theorem.md)다. 유한 나무 쪽은 [나무 오토마타](tree-automata.md)가 다룬다.
-- 반응형 시스템의 합성. 환경과 번갈아 글자를 고르는 게임에서 결과 문자열이 ω-정규언어에 들도록 하는 전략을 찾는 문제가, Büchi 오토마타를 결정적 판본으로 바꾸는 구성과 그 위의 게임 풀이로 풀린다. 이것이 [Büchi–Landweber 정리](buchi-landweber-theorem.md)다.
+- 반응형 시스템의 합성. 환경과 번갈아 글자를 고르는 게임에서 결과 문자열이 ω-정규언어에 들도록 하는 전략을 찾는 문제가, Büchi 오토마타를 결정적 Muller 오토마타로 바꾸는 [McNaughton 정리](mcnaughton-theorem.md)의 구성과 그 위의 게임 풀이로 풀린다. 결정적 Büchi 오토마타로는 바꿀 수 없다는 것은 앞의 결정적 판본의 약함 절에서 보았다. 이것이 [Büchi–Landweber 정리](buchi-landweber-theorem.md)다.
 
 [^1]: J. R. Büchi, "On a decision method in restricted second order arithmetic", in *Logic, Methodology and Philosophy of Science, Proceedings of the 1960 International Congress*, Stanford University Press (1962), 1–11.
 

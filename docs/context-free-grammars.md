@@ -40,7 +40,7 @@ $$
 
 결정적 푸시다운 오토마타가 인식하는 언어는 문맥 자유 언어의 진부분집합이다. $\lbrace ww^R : w\in\lbrace 0,1\rbrace^\ast\rbrace$ ($w^R$ 은 $w$ 를 뒤집은 것)는 문맥 자유이지만 결정적 기계로는 가운데가 어디인지 알 수 없어 인식되지 않는다.
 
-## Chomsky 정규형으로의 변환
+## Chomsky 정규형 변환
 
 모든 문맥 자유 문법은 같은 언어를 생성하는 Chomsky 정규형 문법으로 바꿀 수 있다.
 
@@ -99,7 +99,7 @@ function cyk(w: string[], unit: [string, string][], binary: [string, string, str
 # 활용
 
 - 컴파일러의 구문 분석. 프로그래밍 언어의 문법은 문맥 자유 문법으로 적고, 파서는 결정적 푸시다운 오토마타로 인식되는 LR(left-to-right, rightmost derivation) 문법이나 LL(left-to-right, leftmost derivation) 문법으로 제한해 입력 길이에 선형인 시간에 파스 트리를 만든다.
-- Chomsky 계층(Chomsky hierarchy). Chomsky 는 1956년에 규칙의 꼴로 문법을 네 층으로 나누었고, 문맥 자유 문법은 정규 문법 바로 위의 층이다[^2]. 각 층은 [유한 오토마타](finite-automata.md)의 계산 모델 계층과 같은 언어족을 준다.
+- Chomsky 계층(Chomsky hierarchy). Chomsky 는 1956년에 규칙의 꼴로 문법을 네 단계로 나누었고, 문맥 자유 문법은 정규 문법 바로 위의 단계다[^2]. 각 단계는 [유한 오토마타](finite-automata.md)의 계산 모델 계층과 같은 언어족을 준다.
 - [나무 오토마타](tree-automata.md). 문맥 자유 문법의 파스 트리 전체는 나무 오토마타가 인식하는 나무 언어이고, 파스 트리의 잎을 왼쪽부터 읽은 문자열 전체가 문맥 자유 언어다.
 - 확률적 문맥 자유 문법(stochastic context-free grammar). 규칙에 확률을 붙인 문법으로 RNA(ribonucleic acid) 이차 구조의 중첩된 염기쌍을 모형화하고, CYK 와 같은 구간 동적 계획법으로 가장 그럴듯한 파스 트리를 구한다.
 
