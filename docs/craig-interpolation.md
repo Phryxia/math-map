@@ -90,6 +90,6 @@ Roger Lyndon 은 1959 년에 보간식이 기호의 부호까지 지키게 고�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Beth 정의가능성 정리](beth-definability-theorem.md)
 
 #logic #foundations #theorem

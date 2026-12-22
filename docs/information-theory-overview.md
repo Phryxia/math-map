@@ -42,6 +42,7 @@ graph TD
 - [Shannon 엔트로피](entropy.md) — 연속성, 단조성, 가법성을 요구하면 각 확률 $p$ 의 $-p\log p$ 를 모두 더한 값이 상수배를 빼고 유일하다
   - [유한형 이동](shifts-of-finite-type.md) — 금지 낱말 목록으로 정한 기호열의 이동. 위상 엔트로피가 전이 행렬의 Perron 고윳값의 로그이고 제한 채널의 용량이다
   - [Rényi 엔트로피](renyi-entropy.md) — 확률을 차수 α 의 거듭제곱 평균으로 평균한 엔트로피, Hartley, Shannon, 충돌, 최소 엔트로피를 잇는 단조 모임, 충돌과 최소 엔트로피의 두 배 관계, Rényi 발산
+  - [미분 엔트로피](differential-entropy.md) — 밀도에 엔트로피의 식을 옮긴 양, 음수가 될 수 있고 척도를 바꾸면 로그만큼 바뀌며, 분산이 정해지면 정규분포에서 가장 크다
   - [Hill 수](hill-numbers.md) — 비율의 q 제곱합으로 낸 유효 종 수, 종 수와 Shannon 엔트로피의 지수와 Simpson 지수의 역수를 잇는 차수 q, 차수에 대한 단조성과 Rényi 엔트로피
 - [KL divergence](kl-divergence.md) — 두 분포의 차이와 두 변수가 공유하는 정보. 비음수성에서 정보이론의 부등식들이 나온다
   - [데이터 처리 부등식](data-processing-inequality.md) — Markov 연쇄로 가공한 자료는 원천에 대한 상호정보량이 늘지 않는다는 부등식, 등호 조건과 충분통계량, 상대 엔트로피 판본
