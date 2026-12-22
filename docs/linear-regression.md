@@ -188,7 +188,13 @@ $$
 \frac{\hat\beta_j - \beta_j}{\hat\sigma \sqrt{v_j}} \sim t_{n-p}
 $$
 
-이것으로 계수의 [신뢰구간](confidence-intervals.md)과 t 검정(t-test)을 만든다. 여러 계수를 동시에 검정하려면 [F 분포](f-distribution.md)를 따르는 F 통계량을 쓴다. 모형 비교의 F 검정은 두 사영의 잔차제곱합 차이를 자유도로 나눈 값을 쓴다.
+이것으로 계수의 [신뢰구간](confidence-intervals.md)과 t 검정(t-test)을 만든다. 여러 계수를 동시에 검정하려면 [F 분포](f-distribution.md)를 따르는 F 통계량을 쓴다. 모형 비교의 F 검정은 설명변수 $p_0$ 개인 작은 모형과 그것을 품는 설명변수 $p_1$ 개인 큰 모형을 견준다. 두 모형의 잔차제곱합을 $\mathrm{RSS}\_0$, $\mathrm{RSS}\_1$ 이라 하면 F 통계량은 다음 값이다.
+
+$$
+F=\frac{(\mathrm{RSS}\_0-\mathrm{RSS}\_1)/(p_1-p_0)}{\mathrm{RSS}\_1/(n-p_1)}
+$$
+
+분자는 큰 모형이 줄인 잔차제곱합을 늘어난 자유도로 나눈 값이고, 분모는 큰 모형의 오차분산 추정량이다.
 
 ## 분해와 결정계수
 
@@ -226,7 +232,7 @@ $$
 \mathrm{VIF_j} = \frac{1}{1 - R_j^{2}}
 $$
 
-$\mathrm{Var}(\hat\beta_j)$ 가 그만큼 커진다. 적합값 $\hat{y}$ 는 안정적이지만 개별 계수의 해석이 불안정해진다. 대응은 변수 제거, 주성분 사용([특이값 분해](singular-value-decomposition.md)), 능형회귀처럼 $X^\top X+\lambda I$ 로 대각을 키우는 정규화다.
+$\mathrm{Var}(\hat\beta_j)$ 는 $x_j$ 가 나머지 변수와 무상관일 때보다 $\mathrm{VIF}\_j$ 배 크다. 적합값 $\hat{y}$ 는 안정적이지만 개별 계수의 해석이 불안정해진다. 이를 줄이려면 변수를 빼거나, 주성분만 쓰거나([특이값 분해](singular-value-decomposition.md)), 능형회귀처럼 $X^\top X+\lambda I$ 로 대각을 키운다.
 
 # 활용
 
@@ -234,9 +240,7 @@ $\mathrm{Var}(\hat\beta_j)$ 가 그만큼 커진다. 적합값 $\hat{y}$ 는 안
 - 정규화와 Bayes 추정. 계수에 $N(0, \tau^2)$ 사전분포를 두면 MAP(maximum a posteriori) 추정이 능형회귀가 되고, Laplace 사전분포를 두면 lasso 가 된다([Bayes 추론](bayesian-inference.md)).
 - 일반화최소제곱(generalized least squares, GLS). 오차의 분산이 다르거나 상관이 있을 때 쓴다. $\mathrm{Var}(\varepsilon) = \sigma^2 \Sigma$ 로 두고 $\Sigma^{-1}$ 로 정한 내적에 대한 정사영을 한다.
 - [분산분석](analysis-of-variance.md)은 지시변수로 부호화한 선형회귀이고, 제곱합의 분해가 중첩된 부분공간들의 직교분해다.
-- 진단. 잔차 대 적합값 그림으로 비선형성과 이분산을, 레버리지와 Cook 거리(Cook's distance)로 영향점을, [분위수](quantiles.md)-분위수 그림(quantile-quantile plot, QQ 플롯)으로 정규성을 본다. 회귀계수는 다른 변수를 통제한 조건부 연관이고, 관측 자료에서 인과 효과로 해석하려면 설계에 대한 별도의 가정이 있어야 한다[^1].
-
-[^1]: T. Hastie, R. Tibshirani, J. Friedman, *The Elements of Statistical Learning*, 2nd ed., Springer, https://hastie.su.domains/ElemStatLearn/
+- 진단. 잔차 대 적합값 그림으로 비선형성과 이분산을, 레버리지와 Cook 거리(Cook's distance)로 영향점을, [분위수](quantiles.md)-분위수 그림(quantile-quantile plot, QQ 플롯)으로 정규성을 본다. 회귀계수는 다른 변수를 통제한 조건부 연관이고, 관측 자료에서 인과 효과로 해석하려면 설계에 대한 별도의 가정이 있어야 한다.
 
 # 연관 문서
 
