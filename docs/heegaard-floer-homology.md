@@ -83,7 +83,7 @@ $$
 
 ## d 불변량의 수술 부등식
 
-$K\subset S^3$ 의 $p/q\gt 0$ 수술에서 $d$ 불변량은 풀린 매듭 $O$ 의 같은 수술 값보다 크지 않다.[^2]
+$K\subset S^3$ 의 $p/q\gt 0$ 수술에서 $d$ 불변량은 풀린 매듭 $O$ 의 같은 수술 값보다 크지 않다.
 
 $$
 d\bigl(S^3_{p/q}(K),i\bigr)\le d\bigl(S^3_{p/q}(O),i\bigr)
@@ -103,7 +103,7 @@ $Y=S^3$ 이면 $d=0$ 이므로 모든 특성 벡터 $c$ 에서 $c^2+b_2\le 0$ �
 
 ## Seiberg–Witten Floer 호몰로지와의 관계
 
-Heegaard Floer 호몰로지는 [Seiberg–Witten 이론](seiberg-witten-theory.md)으로 정의되는 단조 Floer 호몰로지와 동형이다.[^3] 한쪽은 3 다양체 위의 Seiberg–Witten 방정식의 해를 세고 다른 쪽은 대칭곱 안의 원판을 세며, 동형은 양쪽을 매장 접촉 호몰로지(embedded contact homology, ECH)에 연결해 증명된다. 이 동형으로 $\mathrm{spin}^c$ 분해, $d$ 불변량, 수술 완전 삼각형이 양쪽에서 대응한다.
+Heegaard Floer 호몰로지는 [Seiberg–Witten 이론](seiberg-witten-theory.md)의 방정식으로 정의되는 monopole Floer 호몰로지와 동형이다.[^3] 한쪽은 3 다양체 위의 Seiberg–Witten 방정식의 해를 세고 다른 쪽은 대칭곱 안의 원판을 세며, 동형은 양쪽을 매장 접촉 호몰로지(embedded contact homology, ECH)에 연결해 증명된다. 이 동형으로 $\mathrm{spin}^c$ 분해, $d$ 불변량, 수술 완전 삼각형이 양쪽에서 대응한다.
 
 # 활용
 

@@ -339,6 +339,16 @@
 | bogomolny-schmit-conjecture | 고칠 것 없음 |
 | willmore-energy | 고칠 것 없음 |
 | wiman-minimum-modulus-theorem | 고칠 것 없음 |
+| winding-number | 고칠 것 없음 |
+| whitney-graustein-theorem | 고칠 것 없음 |
+| h-principle | 고칠 것 없음 |
+| witten-conjecture | 모듈라이 공간이 안정 곡선을 더한 콤팩트화라는 것을 적음 |
+| yamabe-problem | 고칠 것 없음 |
+| yang-mills-theory | 고칠 것 없음 |
+| donaldson-invariants | Donaldson 불변량과 Seiberg–Witten 불변량을 잇는 추측을 곡선 모듈라이의 Witten 추측과 구별함 |
+| instanton-floer-homology | 고칠 것 없음 |
+| heegaard-floer-homology | 수술 부등식에 맞지 않는 각주를 빼고, monopole Floer 호몰로지의 이름을 바로잡음 |
+| brown-representability | 벡터다발 함자가 정리의 범주에 드는 까닭을 바로 적음 |
 
 ## 남긴 문제
 
