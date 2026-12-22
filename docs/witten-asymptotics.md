@@ -33,7 +33,7 @@ $$
 \tau_k(M)\thickspace\sim\thickspace\sum_{\alpha\in\mathcal M(M)}e^{2\pi ik\thinspace\mathrm{CS}(\alpha)}\thickspace k^{(h^1_\alpha-h^0_\alpha)/2}\thickspace\sqrt{T_\alpha}\thickspace e^{i\pi I_\alpha/4}\cdot\big(c_\alpha+O(k^{-1})\big)
 $$
 
-가 성립한다는 추측이다. Witten 이 1989 년에 경로적분으로 예측했다.
+가 성립한다는 추측이다. Witten 이 경로적분으로 예측했다.
 
 - $S^3$ 에서는 합이 $\theta$ 한 항이고 $k$ 의 지수가 $(0-3)/2=-3/2$ 다. 직관 절의 $\sqrt2\thinspace\pi\thinspace(k+2)^{-3/2}$ 와 맞는다.
 
@@ -76,13 +76,13 @@ $L(p,1)$ 에서는 $C$ 가 $2(k+2)$ 이고 $A=p$ 이다. 왼쪽의 $k$ 에 비�
 |---|---|---|
 | 렌즈 공간 $L(p,q)$ | Jeffrey | Gauss 합 상호법칙, 오차 없는 등식 |
 | 원환면 다발 | Jeffrey | $\mathrm{SL}\_2(\mathbb Z)$ 표현의 명시적 대각화 |
-| Seifert 올다양체 | Rozansky, Lawrence–Rozansky, Hikami | 상호법칙과 Poisson 합 |
+| Seifert 올다양체 | Rozansky | 정확한 수술 공식을 큰 $k$ 에서 전개해 1 고리 공식과 견줌[^2] |
 
 세 경우 모두 $\pi_1(M)$ 의 $\mathrm{SU}(2)$ 표현을 명시적으로 셀 수 있고 $\tau_k$ 가 Gauss 합의 닫힌 꼴로 적힌다.[^1]
 
 ## 정상위상법의 정확성
 
-렌즈 공간에서는 점근전개가 유한 항에서 끝나고 오차가 $0$ 이다. Seifert 다양체 위의 Chern–Simons 이론에서는 $S^1$ 작용에 대한 국소화(localization)가 성립하고(Beasley–Witten), 이것은 Duistermaat–Heckman 정리(Duistermaat–Heckman theorem)의 무한차원 판본이다.
+렌즈 공간에서는 점근전개가 유한 항에서 끝나고 오차가 $0$ 이다. Seifert 다양체에서는 기약 접속의 기여가 점근 급수의 유한 개 항만 갖는다[^2]. Seifert 다양체의 Chern–Simons 분배함수는 평탄 접속에서 오는 국소 기여의 합으로 다시 적히고, Beasley 와 Witten 은 이것을 비가환 국소화(non-abelian localization)로 설명했다[^3].
 
 ## 볼륨 추측과의 비교
 
@@ -98,6 +98,8 @@ $L(p,1)$ 에서는 $C$ 가 $2(k+2)$ 이고 $A=p$ 이다. 왼쪽의 $k$ 에 비�
 - 점근식의 각 항은 Chern–Simons 이론의 고전해 하나에 대응하므로, RT 불변량의 대수적 정의와 경로적분의 예측이 같은 값을 주는지 확인하는 기준이 된다.
 
 [^1]: L. Jeffrey, *Chern–Simons–Witten invariants of lens spaces and torus bundles, and the semiclassical approximation*, Comm. Math. Phys. **147** (1992), 563–604. T. Ohtsuki, *A polynomial invariant of rational homology 3-spheres*, Invent. Math. **123** (1996), 241–257.
+[^2]: L. Rozansky, *A Large k Asymptotics of Witten's Invariant of Seifert Manifolds*, 1993, arXiv:hep-th/9303099. Seifert 다양체에서 Witten 의 SU(2) 불변량의 정확한 수술 공식을 큰 k 에서 전개하고, 1 고리 공식과 맞는지 확인하며, 기약 접속의 기여가 유한 개 항뿐임을 다룬다.
+[^3]: C. Beasley, E. Witten, *Non-Abelian Localization For Chern-Simons Theory*, 2005, arXiv:hep-th/0503126. Seifert 다양체의 분배함수가 평탄 접속의 국소 기여의 합으로 다시 적힌다는 사실을 비가환 국소화로 설명하고, 평탄 접속 모듈라이의 동변 코호몰로지로 해석한다.
 
 # 연관 문서
 

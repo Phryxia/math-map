@@ -2,7 +2,7 @@
 
 # 개요
 
-**제타 정규화 행렬식(zeta-regularized determinant)** 은 [고윳값](eigenvalues.md)이 무한히 많고 끝없이 커지는 작용소에 [행렬식](determinants.md)을 주는 방법이다. [행렬](matrices.md)의 행렬식은 고윳값의 곱이지만, 구간 $\lbrack 0,\pi\rbrack$ 에서 양 끝 값이 $0$ 인 함수에 $-d^2/dx^2$ 를 작용시키는 연산자의 고윳값은 $1,4,9,16,\dots$ 이어서 그 곱이 발산한다. 제타 정규화는 $\zeta_A(s)=\sum_k\lambda_k^{-s}$ 를 [해석적 연속](analytic-continuation.md)으로 $s=0$ 까지 늘려 $\exp(-\zeta_A^\prime(0))$ 을 행렬식으로 삼고, 위 예에서는 Riemann 제타 함수의 값으로부터 행렬식이 $2\pi$ 로 나온다.
+**제타 정규화 행렬식(zeta-regularized determinant)** 은 [고윳값](eigenvalues.md)이 무한히 많고 끝없이 커지는 작용소에 [행렬식](determinants.md)을 주는 방법이다. [행렬](matrices.md)의 행렬식은 고윳값의 곱이지만, 구간 $\lbrack 0,\pi\rbrack$ 에서 양 끝 값이 $0$ 인 함수에 $-d^2/dx^2$ 를 작용시키는 작용소의 고윳값은 $1,4,9,16,\dots$ 이어서 그 곱이 발산한다. 제타 정규화는 $\zeta_A(s)=\sum_k\lambda_k^{-s}$ 를 [해석적 연속](analytic-continuation.md)으로 $s=0$ 까지 늘려 $\exp(-\zeta_A^\prime(0))$ 을 행렬식으로 삼고, 위 예에서는 Riemann 제타 함수의 값으로부터 행렬식이 $2\pi$ 로 나온다.
 
 # 직관
 
@@ -58,7 +58,7 @@ $$
 
 # 성질
 
-## 원점에서의 정칙성
+## 원점의 정칙성
 
 Seeley 정리(Seeley's theorem)에 따르면 $\zeta\_\Delta$ 는 $\mathbb C$ 전체의 유리형 함수로 연속되고, $s=0$ 에서 정칙이다.
 
@@ -95,7 +95,7 @@ Ray 와 Singer 는 해석적 비틀림이 계량의 선택과 무관함을 보�
 # 활용
 
 - 곡면 위의 극값 문제. 닫힌 곡면에서 넓이를 고정하고 같은 등각류 안의 계량을 움직이면, ${\det}^\prime\_\zeta\Delta$ 는 곡률이 상수인 계량에서 최대가 된다. Osgood, Phillips, Sarnak 이 Polyakov 변분 공식(Polyakov formula)으로 증명했다[^3].
-- 쌍곡 곡면의 행렬식. 종수 $g\ge 2$ 의 쌍곡 곡면에서 ${\det}^\prime\_\zeta\Delta$ 는 Selberg zeta 함수(Selberg zeta function)의 $s=1$ 에서의 도함수에 $g$ 에만 의존하는 상수를 곱한 것이다. [Selberg 대각합 공식](selberg-trace-formula.md)으로 두 쪽의 로그 미분을 비교해 얻는다.
+- 쌍곡 곡면의 행렬식. 종수 $g\ge 2$ 의 쌍곡 곡면에서 ${\det}^\prime\_\zeta\Delta$ 는 Selberg zeta 함수(Selberg zeta function)를 $s=1$ 에서 미분한 값에 $g$ 에만 의존하는 상수를 곱한 것이다. [Selberg 대각합 공식](selberg-trace-formula.md)으로 두 쪽의 로그 미분을 비교해 얻는다.
 - Gauss 적분. 무한차원 Gauss 적분 $\int e^{-\langle\phi,A\phi\rangle/2}\thinspace d\phi$ 의 값을 $({\det}\_\zeta A)^{-1/2}$ 로 정한다. 양자장론의 일고리 보정(one-loop correction)이 이 정의를 쓴다.
 
 [^1]: D. B. Ray, I. M. Singer, *R-torsion and the Laplacian on Riemannian manifolds*, Adv. Math. 7 (1971), 145–210.

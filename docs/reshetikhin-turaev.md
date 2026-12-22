@@ -2,7 +2,7 @@
 
 # 개요
 
-**Reshetikhin–Turaev 구성(Reshetikhin–Turaev construction)** 은 3 차원 공간 안의 고리 그림에서 출발해 닫힌 3 차원 [다양체](manifolds.md)마다 수 하나를 붙이는 방법이다. 매듭 없는 고리 하나에 정수 $p$ 를 적은 그림은 [렌즈 공간](lens-spaces.md) $L(p,1)$ 을 나타내고, 같은 다양체를 나타내는 그림은 고리를 더하거나 미끄러뜨리는 이동으로 얼마든지 바뀐다. 그림에서 계산한 수가 다양체의 불변량이 되려면 이 이동에 따라 값이 바뀌지 않아야 한다. 구성은 [모듈러 텐서범주](modular-tensor-categories.md)의 단순대상들을 양자차원만큼의 무게로 섞어 고리마다 칠하고, 그 값이 이동에 불변임을 범주의 모듈러 조건으로 보인다.
+**Reshetikhin–Turaev 불변량(Reshetikhin–Turaev invariant)** 은 3 차원 공간 안의 고리 그림에서 출발해 닫힌 3 차원 [다양체](manifolds.md)마다 붙이는 수다. 매듭 없는 고리 하나에 정수 $p$ 를 적은 그림은 [렌즈 공간](lens-spaces.md) $L(p,1)$ 을 나타내고, 같은 다양체를 나타내는 그림은 고리를 더하거나 미끄러뜨리는 이동으로 얼마든지 바뀐다. 그림에서 계산한 수가 다양체의 불변량이 되려면 이 이동에 따라 값이 바뀌지 않아야 한다. 구성은 [모듈러 텐서범주](modular-tensor-categories.md)의 단순대상들을 양자차원만큼의 무게로 섞어 고리마다 칠하고, 그 값이 이동에 불변임을 범주의 모듈러 조건으로 보인다.
 
 # 직관
 
@@ -56,7 +56,7 @@ $$
 \tau(M_L)=F(L_\omega)\cdot\mathcal D^{-m-1}\cdot\Big(\frac{\Delta_+}{\mathcal D}\Big)^{-\sigma(L)}
 $$
 
-$\tau(M_L)$ 을 **Reshetikhin–Turaev 불변량(Reshetikhin–Turaev invariant)** 이라 한다. $\Delta_\pm=\sum_id_i^2\theta_i^{\pm1}$ 이다.
+$\tau(M_L)$ 을 Reshetikhin–Turaev 불변량이라 한다. $\Delta_\pm=\sum_id_i^2\theta_i^{\pm1}$ 이다.
 
 $\mathcal D=\sqrt{\sum_id_i^2}$ 는 MTC 의 전체 차원이다. 빈 링크 곧 $M=S^3$ 을 넣으면 $\tau(S^3)=\mathcal D^{-1}=S_{00}$ 이 나온다. $\tau(S^3)$ 이 1 이 아닌 것이 이 규약의 특징이고, 뒤의 곱셈 공식이 보정 인자 없이 성립하게 하는 대가다.
 
@@ -78,7 +78,7 @@ $$
 
 ## Kirby 이동에 대한 불변성
 
-$\tau(M_L)$ 은 $M_L$ 의 수술 표현에 의존하지 않으므로 닫힌 유향 3 차원 다양체의 불변량이다(Reshetikhin–Turaev, 1991). 증명은 Kirby 계산법의 두 이동에 대한 불변성 확인이다.
+$\tau(M_L)$ 은 $M_L$ 의 수술 표현에 의존하지 않으므로 닫힌 유향 3 차원 다양체의 불변량이다. 증명은 Kirby 계산법의 두 이동에 대한 불변성 확인이다.
 
 - Kirby I (안정화): 다른 성분과 떨어진 $\pm1$ 프레임 풀린 고리 하나를 더하거나 뺀다.
 - Kirby II (손잡이 미끄러짐): 한 성분을 다른 성분을 따라 미끄러뜨린다.
@@ -89,7 +89,7 @@ $$
 \sum_id_i\cdot\frac{S_{ij}}{S_{00}}=\frac{(S^2)\_{0j}}{S_{00}^2}=\mathcal D^2\thinspace\delta_{j0}
 $$
 
-이므로 $j\neq0$ 에서 $0$ 이다. 손잡이 미끄러짐이 만드는 차이가 이런 통과항으로 나타나고 그 항들이 전부 소멸한다. $(S^2)\_{0j}=\delta_{j0}$ 을 쓴 곳이 모듈러 조건이 들어가는 자리다.
+이므로 $j\neq0$ 에서 $0$ 이다. 손잡이 미끄러짐이 만드는 차이가 이런 통과항으로 나타나고 그 항들이 전부 소멸한다. 모듈러 조건은 $(S^2)\_{0j}=\delta_{j0}$ 을 쓸 때 들어간다.
 
 $S$ 가 가역이 아니면 $S^2$ 가 전하켤레 치환이 되지 못해 소멸이 일어나지 않는다. 모듈러 조건 없이도 매듭 불변량은 얻지만 3 차원 다양체 불변량으로는 올라가지 못한다. 라벨 하나를 고정하면 미끄러뜨릴 때 라벨이 섞이므로 $\omega$ 로 모든 라벨을 한꺼번에 쓴다.
 
@@ -109,13 +109,13 @@ $$
 \Delta_+\Delta_-=\mathcal D^2,\qquad \frac{\Delta_+}{\mathcal D}=e^{2\pi ic/8}
 $$
 
-첫 식은 $\Delta_+/\mathcal D$ 가 절댓값 1 임을 뜻하고, 둘째 식이 그 위상각을 $c$ 로 적는다. $c$ 는 순수하게 [범주](category.md)에서 정의되는 유리수인데, 그 범주가 [정점작용소대수](vertex-operator-algebras.md)(vertex operator algebra, VOA)에서 왔다면 $c$ 가 그 VOA 의 중심 전하와 일치한다. $\mathrm{SU}(2)\_k$ 라면
+첫 식은 $\Delta_+/\mathcal D$ 가 절댓값 1 임을 뜻하고, 둘째 식이 그 위상각을 $c$ 로 적는다. 둘째 식은 $c$ 를 $8$ 을 법으로만 정한다. $c$ 는 순수하게 [범주](category.md)에서 정의되는 유리수인데, 그 범주가 [정점작용소대수](vertex-operator-algebras.md)(vertex operator algebra, VOA)에서 왔다면 $c$ 가 그 VOA 의 중심 전하와 일치한다. $\mathrm{SU}(2)\_k$ 라면
 
 $$
 c=\frac{3k}{k+2}
 $$
 
-이다. $\Delta_\pm$ 는 링크를 안정화할 때 나오는 조합 자료이므로, 수술 표현의 정규화 인자가 중심 전하를 결정한다.
+이다. $\Delta_\pm$ 는 링크를 안정화할 때 나오는 인자이므로, 수술 공식의 정규화 인자 $\Delta_+/\mathcal D$ 에서 중심 전하를 $8$ 을 법으로 읽을 수 있다.
 
 ## SL₂(Z) 사영표현
 
@@ -143,7 +143,7 @@ $\tau$ 는 완전 불변량이 아니다. 한 레벨의 $\mathrm{SU}(2)\_k$ 만�
 
 [Witten 점근 추측](witten-asymptotics.md)은 다음 진술이다. $k\to\infty$ 에서 $\tau_k(M)$ 의 점근전개의 선행항이 $M$ 위의 평탄 $\mathrm{SU}(2)$ 접속들의 기여 합으로 주어지고, 각 기여의 위상이 Chern–Simons 작용값, 진폭이 [Reidemeister 비틀림](reidemeister-torsion.md)으로 나온다.
 
-이 추측은 여러 다양체족에서 증명되었고, 1 차 보정항에서 [Casson 불변량](casson-invariant.md)이 나온다.
+이 추측은 여러 다양체족에서 증명되었다. [Casson 불변량](casson-invariant.md)은 아래 Ohtsuki 급수의 1 차항으로 나온다.
 
 # 활용
 
@@ -163,7 +163,7 @@ $$
 
 $\tau$ 를 정확히 계산하는 것은 어렵다. $\mathrm{SU}(2)\_k$ 에서 $k=3$ 혹은 $k\ge5$ 이면 매듭의 Jones 값을 1 의 $(k+2)$ 제곱근에서 정확히 계산하는 문제가 $\char35{}\mathrm P$ 어려움이고, 반면 덧셈 오차 안에서 근사하는 문제는 $\mathrm{BQP}$ 완전이다. 후자가 위상적 양자계산이 설계되는 근거다. 애니온을 땋는 물리적 과정이 곧 $F$ 를 계산하는 회로이므로, 양자컴퓨터가 잘하는 일과 이 불변량의 근사가 같은 문제다.
 
-빠져 있는 $k=1,2,4$ 는 각각 자명하거나 자유 페르미온이거나 Clifford 군만 주어 고전적으로 계산된다. 고전적으로 계산되는 $k=2$ 가 Ising 범주이고, 보편 양자계산을 주는 $k=3$ 이 Fibonacci 범주다.
+빠져 있는 $k=1,2,4$ 는 각각 자명하거나 자유 페르미온이거나 Clifford 군만 주어 고전적으로 계산된다. 고전적으로 계산되는 $k=2$ 가 Ising 범주이고, 보편 양자계산을 주는 $k=3$ 은 Fibonacci 범주를 부분범주로 담는다.
 
 ## 다른 불변량과의 관계
 
