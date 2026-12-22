@@ -99,5 +99,6 @@ $\vert z_j\vert\le\lambda/2$ 인 좌표가 정확히 $0$ 이 된다. 같은 조�
 ## 더 알아보기
 
 - [Vovk–Azoury–Warmuth 예측자](vovk-azoury-warmuth.md)
+- [드롭아웃](dropout.md)
 
 #statistics #machine_learning #optimization #linear_algebra

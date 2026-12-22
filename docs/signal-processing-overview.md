@@ -47,6 +47,7 @@ graph TD
 - [FIR 필터](fir-filters.md) — 최근 입력 유한 개의 가중합. 항상 안정이고 대칭 계수이면 선형 위상이다
   - [정합 필터](matched-filter.md) — 뒤집은 파형을 가중치로 써서 잡음 속 파형의 위치에서 신호 대 잡음비를 가장 크게 한다
   - [Parks–McClellan 알고리즘](parks-mcclellan-algorithm.md) — 통과대역과 저지대역의 최대 오차가 가장 작은 대칭 FIR 필터를, 오차가 번갈아 같은 크기가 되는 주파수들을 바꿔 가며 찾는다
+  - [Savitzky–Golay 필터](savitzky-golay-filter.md) — 창 안의 점에 낮은 차수 다항식을 최소제곱으로 맞춰 가운데 값을 쓰는 매끄럽게 하는 필터. 고정된 합성곱 계수, 다항식의 보존, 이동평균보다 평평한 저주파 응답. 선형회귀(통계 개관)를 먼저 읽는다
 - [IIR 필터](iir-filters.md) — 앞선 출력을 되먹이는 점화식. 전달함수가 유리함수이고 극이 단위원 안에 있어야 안정이다
   - [Butterworth 필터](butterworth-filter.md) — 통과대역에서 크기 응답이 가장 평탄한 저역통과 원형. 쌍일차 변환으로 IIR 필터가 된다
   - [Kalman 필터](kalman-filter.md) — 측정 잡음이 있는 상태를 차례로 추정하는 재귀 필터. 무작위 보행 모형의 정상 상태에서 지수평활과 같은 1차 IIR 필터가 된다

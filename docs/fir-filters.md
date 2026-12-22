@@ -135,5 +135,6 @@ $$
 - [Parks–McClellan 알고리즘](parks-mcclellan-algorithm.md)
 - [다중률 신호처리](multirate-signal-processing.md)
 - [정합 필터](matched-filter.md)
+- [Savitzky–Golay 필터](savitzky-golay-filter.md)
 
 #signal_processing #analysis #algorithms

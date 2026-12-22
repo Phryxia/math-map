@@ -121,5 +121,6 @@ ReLU 다층 퍼셉트론은 연속인 조각별 일차함수다. $n_0=1$ 이고 
 
 - [합성곱 신경망](convolutional-neural-networks.md)
 - [Attention 메커니즘](attention-mechanism.md)
+- [드롭아웃](dropout.md)
 
 #machine_learning #optimization #analysis

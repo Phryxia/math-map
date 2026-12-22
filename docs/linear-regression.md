@@ -277,4 +277,8 @@ $\mathrm{Var}(\hat\beta_j)$ 가 그만큼 커진다. 적합값 $\hat{y}$ 는 안
 - [편향-분산 분해](bias-variance-decomposition.md)
 - [교차검증](cross-validation.md)
 
+### 신호처리에서의 쓰임
+
+- [Savitzky–Golay 필터](savitzky-golay-filter.md)
+
 #statistics #linear_algebra #optimization
