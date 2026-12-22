@@ -319,6 +319,16 @@
 | isometry-groups | 구면의 등거리변환에 회전과 반사의 합성을 넣음 |
 | poincare-hopf | 증명 요지에서 지표 합이 벡터장에 무관한 단계를 바로잡고, Gauss–Bonnet 과의 대응을 접속 형식으로 적고, 특이점 개수의 하한이라는 틀린 문장을 고침 |
 | volume-conjecture | Jones 다항식 링크가 매듭 불변량 문서로 간 것을 바로잡음 |
+| bloch-functions | 상수에서 0 이 되는 반노름을 노름이라 부른 것을 바로잡고, Koebe 함수에서 상한 6 에 다가가는 계산을 적음 |
+| weierstrass-enneper | 개요의 현수면 쌍을 예 절과 같은 유리함수 쌍으로 맞춤 |
+| scherk-surface | 출처 없는 발견 연도를 뺌 |
+| weierstrass-factorization | 고칠 것 없음 |
+| denjoy-carleman-ahlfors-theorem | 고칠 것 없음 |
+| picard-theorems | 유계인 것은 들어올린 F 가 아니라 원판으로 옮긴 합성임을 바로잡고, 큰 정리 증명에 무한히 자주 취한다는 마지막 단계를 넣음 |
+| nevanlinna-theory | 직관의 Jensen 평균이 해의 개수가 아니라 계수 함수 N 을 준다는 것을 적음 |
+| singularities-of-inverse-functions | 고칠 것 없음 |
+| eremenko-lyubich-class | 고칠 것 없음 |
+| weierstrass-points | 출처 없는 인명 귀속을 빼고 수학 내용만 남김 |
 
 ## 남긴 문제
 

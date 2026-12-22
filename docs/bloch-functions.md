@@ -20,7 +20,7 @@ $$
 
 # 정의
 
-단위원판 $\mathbb D$ 에서 정칙인 $f$ 의 **Bloch 노름(Bloch seminorm)** 은 다음 값이다.
+단위원판 $\mathbb D$ 에서 정칙인 $f$ 의 **Bloch 반노름(Bloch seminorm)** 은 다음 값이다. 상수함수에서 $0$ 이므로 노름이 아니라 반노름이다.
 
 $$
 \lVert f\rVert\_{\mathcal B}=\sup\_{z\in\mathbb D}(1-\lvert z\rvert^2)\lvert f'(z)\rvert
@@ -52,7 +52,7 @@ $$
 \Bigl\lvert(1-\lvert z\rvert^2)\frac{\varphi''(z)}{\varphi'(z)}-2\bar z\Bigr\rvert\le 4
 $$
 
-Koebe 함수 $k(z)=z/(1-z)^2$ 에서 $\log k'=\log(1+z)-3\log(1-z)$ 이고, $z\to 1$ 에서 Bloch 노름의 상한 $6$ 에 다가간다.
+Koebe 함수 $k(z)=z/(1-z)^2$ 에서 $\log k'=\log(1+z)-3\log(1-z)$ 이고, $(1-r^2)\lvert(\log k')'(r)\rvert=(1-r)+3(1+r)$ 이 $r\to 1$ 에서 상한 $6$ 에 다가가므로 $6$ 은 줄일 수 없다.
 
 ## 간격 급수
 

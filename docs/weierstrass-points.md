@@ -67,7 +67,7 @@ $g\ge 2$ 이면 한 점의 무게는 많아야 $g(g-1)/2$ 이고, 등호는 간�
 
 # 활용
 
-- 자기동형군의 유한성. 자기동형은 Weierstrass 점을 Weierstrass 점으로 보내므로 유한 집합 위의 순열을 준다. Hurwitz 는 이 순열과 고정점 수의 상계로 $g\ge 2$ 곡선의 자기동형군이 유한함을 증명했다.
+- 자기동형군의 유한성. 자기동형은 Weierstrass 점을 Weierstrass 점으로 보내므로 유한 집합 위의 순열을 준다. 이 순열과, 항등이 아닌 자기동형의 고정점 수의 상계를 함께 쓰면 $g\ge 2$ 곡선의 자기동형군이 유한함을 보일 수 있다.
 - Weierstrass 반군. 간극이 아닌 수는 덧셈으로 닫혀 $\mathbb Z\_{\ge 0}$ 의 부분반군을 이룬다. [곡선의 모듈라이 공간](moduli-of-curves.md)은 Weierstrass 점에서 나오는 반군의 종류로 나뉘고, 주어진 반군이 어느 곡선의 점에서 나오는지를 묻는다.
 - [Kummer 곡면](kummer-surfaces.md). 종수 $2$ 곡선의 Weierstrass 점 $6$ 개가 [Jacobi 다양체](jacobian-variety.md)의 theta divisor 위의 $2$ 등분점이 되고, Kummer 곡면의 $16_6$ 배치에서 trope 하나에 놓인 이중점 $6$ 개를 준다.
 

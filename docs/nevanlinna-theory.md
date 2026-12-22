@@ -10,7 +10,7 @@
 
 $f(z)=e^z$ 가 값 $a\neq 0$ 을 취하는 점은 $\log a+2\pi ik$ 들이다. 반지름 $r$ 인 원판에는 이런 점이 대략 $r/\pi$ 개 있고, $a$ 를 바꿔도 개수의 주항은 같다. 값 $0$ 만 원판 안에서 $0$ 번 취해진다.
 
-Jensen 공식은 원 $\vert z\vert=r$ 위에서 $\log\vert e^z-a\vert$ 의 평균으로 원판 안 해의 개수를 센다. 원 위의 오른쪽 절반에서는 $\vert e^z\vert=e^{r\cos\theta}$ 가 커서 $\log\vert e^z-a\vert$ 가 $r\cos\theta$ 에 가깝다. 왼쪽 절반에서는 $e^z$ 가 $0$ 에 가까워 $\log\vert e^z-a\vert$ 가 $\log\vert a\vert$ 에 가깝다. 평균은 대략 $r\cos\theta$ 를 오른쪽 절반에서 평균 낸 값, 곧 $r/\pi$ 이다.
+Jensen 공식은 원 $\vert z\vert=r$ 위에서 $\log\vert e^z-a\vert$ 의 평균으로 원판 안 해의 개수를 센다. 정확히는 반지름 $t\le r$ 마다의 개수를 $dt/t$ 로 쌓은 값, 곧 정의 절의 $N(r,a)$ 이고, 개수가 $t/\pi$ 정도이면 이 값도 $r/\pi$ 정도다. 원 위의 오른쪽 절반에서는 $\vert e^z\vert=e^{r\cos\theta}$ 가 커서 $\log\vert e^z-a\vert$ 가 $r\cos\theta$ 에 가깝다. 왼쪽 절반에서는 $e^z$ 가 $0$ 에 가까워 $\log\vert e^z-a\vert$ 가 $\log\vert a\vert$ 에 가깝다. 평균은 대략 $r\cos\theta$ 를 오른쪽 절반에서 평균 낸 값, 곧 $r/\pi$ 이다.
 
 $a=0$ 이면 $\log\vert e^z\vert=r\cos\theta$ 의 평균이 $0$ 이어서 해가 없다는 것과 맞는다. 대신 왼쪽 절반에서 $e^z$ 가 $0$ 에 매우 가깝다. $\log(1/\vert e^z\vert)=-r\cos\theta$ 를 왼쪽 절반에서 평균 내면 다시 $r/\pi$ 다.
 
