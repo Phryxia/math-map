@@ -61,7 +61,8 @@ graph TD
 먼저 읽을 갈래: z 변환과 필터. 먼저 읽을 것: [Hilbert 공간](hilbert-spaces.md)(함수해석 개관), [Fourier 급수](fourier-series.md), [Poisson 합 공식](poisson-summation.md)(해석학 개관), [Rayleigh 몫](rayleigh-quotient.md)(선형대수 개관), [Bessel 함수](bessel-functions.md)(해석학 개관), [4점 세분](four-point-subdivision.md)(해석학 개관). 시작 문서: [이산 Fourier 변환](fourier.md).
 
 - [이산 Fourier 변환](fourier.md) — 길이 $N$ 인 수열을 $N$ 개의 주기 성분으로 나누는 선형사상
-  - [고속 Fourier 변환](fft.md) — 길이를 반씩 나누어 이산 Fourier 변환을 $O(N\log N)$ 번의 연산으로 계산하는 알고리즘
+- [고속 Fourier 변환](fft.md) — 길이를 반씩 나누어 이산 Fourier 변환을 $O(N\log N)$ 번의 연산으로 계산하는 알고리즘
+  - [chirp z 변환](chirp-z-transform.md) — z 변환을 나선 위의 고른 점들에서 구하는 계산. 곱 nk 를 제곱으로 바꿔 합성곱 하나로 만들고 고속 Fourier 변환으로 푼다. 스펙트럼의 일부를 촘촘히 보거나 소수 길이 변환에 쓴다
   - [Goertzel 알고리즘](goertzel-algorithm.md) — 이산 Fourier 변환의 계수 하나를 실수 계수 2차 점화식으로 계산한다
   - [이산 코사인 변환](discrete-cosine-transform.md) — 수열 끝에 거울에 비친 모양을 이어 코사인으로 전개한다. 매끄러운 수열의 계수가 빨리 줄어 압축에 쓴다
   - [해석 신호](analytic-signal.md) — 음의 주파수를 지운 복소수 신호. 절댓값이 진폭의 포락선이다

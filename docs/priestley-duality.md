@@ -70,7 +70,7 @@ Priestley 공간의 위상을 열린 위로 닫힌 집합만 남겨 줄이면 �
 # 활용
 
 - 분배격자의 질문을 순서 위상 공간의 질문으로 옮긴다. 직관 절처럼 격자가 Boole 대수인지 아닌지가 공간의 순서가 자명한지로 바뀐다.
-- [Heyting 대수](heyting-algebras.md)도 유계 분배격자이므로 Priestley 공간을 가진다. 무한 Heyting 대수를 Kripke 프레임과 잇는 Esakia 쌍대성은 이 공간 가운데 함의 연산을 담을 수 있는 것들로 세운다.
+- [Heyting 대수](heyting-algebras.md)도 유계 분배격자이므로 Priestley 공간을 가진다. 무한 Heyting 대수를 Kripke 프레임과 잇는 [Esakia 쌍대성](esakia-duality.md)은 이 공간 가운데 함의 연산을 담을 수 있는 것들로 세운다.
 - 분배격자의 소 필터는 [소 아이디얼](prime-ideals.md)의 여집합이므로, 같은 공간을 소 아이디얼로 적을 수도 있다.
 
 [^1]: "Priestley space", Wikipedia, https://en.wikipedia.org/wiki/Priestley_space. 순서와 위상을 함께 가진 공간으로서의 정의, Priestley 분리 공리, Priestley 공간이 Stone 공간이라는 것, 유계 분배격자와의 쌍대성, 스펙트럼 공간과의 관계, Priestley 의 1970 년과 1972 년 논문을 다룬다.
@@ -85,6 +85,6 @@ Priestley 공간의 위상을 열린 위로 닫힌 집합만 남겨 줄이면 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Esakia 쌍대성](esakia-duality.md)
 
 #order_theory #topology #logic

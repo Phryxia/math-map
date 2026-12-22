@@ -225,5 +225,6 @@ $$
 
 - [FIR 필터](fir-filters.md)
 - [켑스트럼](cepstrum.md)
+- [chirp z 변환](chirp-z-transform.md)
 
 #signal_processing #analysis #complex_analysis

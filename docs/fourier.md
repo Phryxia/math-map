@@ -98,7 +98,7 @@ $$
 
 로 절반 크기의 문제 두 개로 환원한다. $T(N)=2T(N/2)+O(N)$ 이므로 $O(N\log N)$ 이다.
 
-$N$ 이 $2$ 의 거듭제곱이 아니면 소인수분해를 이용하거나 Bluestein 알고리즘(Bluestein's algorithm)으로 합성곱 문제로 바꾼다. DFT 는 변환의 정의이고 FFT 는 그 값을 계산하는 알고리즘 계열이다.
+$N$ 이 $2$ 의 거듭제곱이 아니면 소인수분해를 이용하거나 Bluestein 알고리즘(Bluestein's algorithm)으로 합성곱 문제로 바꾼다([chirp z 변환](chirp-z-transform.md)). DFT 는 변환의 정의이고 FFT 는 그 값을 계산하는 알고리즘 계열이다.
 
 ## 유한군 위의 변환
 

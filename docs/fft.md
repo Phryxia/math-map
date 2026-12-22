@@ -48,7 +48,7 @@ $$
 
 ## 임의 길이
 
-$N$ 이 2 의 거듭제곱이 아닐 때 쓰는 판은 다음과 같다. **혼합 기수(mixed radix)** 는 $N=N_1N_2$ 를 길이 $N_1$ 변환과 길이 $N_2$ 변환으로 나눈다. **Rader 알고리즘(Rader's algorithm)** 은 소수 길이 $N$ 의 변환을 곱셈군 $(\mathbb Z/N\mathbb Z)^\times$ 의 생성원으로 인덱스를 다시 매겨 길이 $N-1$ 의 순환 합성곱으로 바꾼다. **Bluestein 알고리즘(Bluestein's algorithm)** 은 항등식 $kt=(k^2+t^2-(k-t)^2)/2$ 로 $\omega^{kt}$ 를 쪼개 임의 길이의 변환을 합성곱으로 바꾼다.
+$N$ 이 2 의 거듭제곱이 아닐 때 쓰는 판은 다음과 같다. **혼합 기수(mixed radix)** 는 $N=N_1N_2$ 를 길이 $N_1$ 변환과 길이 $N_2$ 변환으로 나눈다. **Rader 알고리즘(Rader's algorithm)** 은 소수 길이 $N$ 의 변환을 곱셈군 $(\mathbb Z/N\mathbb Z)^\times$ 의 생성원으로 인덱스를 다시 매겨 길이 $N-1$ 의 순환 합성곱으로 바꾼다. **Bluestein 알고리즘(Bluestein's algorithm)** 은 항등식 $kt=(k^2+t^2-(k-t)^2)/2$ 로 $\omega^{kt}$ 를 쪼개 임의 길이의 변환을 합성곱으로 바꾼다. 같은 방법으로 z 변환을 나선 위의 점들에서 구하는 것이 [chirp z 변환](chirp-z-transform.md)이다.
 
 | 상황 | 방법 | 비용 |
 |---|---|---|
@@ -155,5 +155,6 @@ $n$ 자리 정수를 계수 배열로 보면 곱셈이 합성곱이고, 필산�
 
 - [Schönhage–Strassen 알고리즘](schonhage-strassen.md)
 - [Walsh–Hadamard 변환](walsh-hadamard-transform.md)
+- [chirp z 변환](chirp-z-transform.md)
 
 #algorithms #analysis #computation
