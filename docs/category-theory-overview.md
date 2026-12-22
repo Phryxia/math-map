@@ -61,6 +61,7 @@ graph TD
 
 - [Monad](monads.md): 수반이 남기는 자기함자와 두 자연변환
 - [Kleisli 범주와 Eilenberg–Moore 범주](kleisli-eilenberg-moore.md): monad 를 다시 수반으로 분해하는 두 방법
+- [Lawvere 이론](lawvere-theories.md): 등식 이론의 모든 항을 사상으로 모은 유한 곱 범주, 유한 곱을 보존하는 함자로서의 모형, 집합 위의 유한 monad 와의 대응
 
 ## 텐서범주와 응용
 

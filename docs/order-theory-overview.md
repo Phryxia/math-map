@@ -53,7 +53,8 @@ graph TD
 먼저 읽을 갈래: 순서의 기초. 시작 문서: [순서론의 격자](order-lattices.md). 분야 밖 선수지식은 [직관주의](intuitionism.md)다.
 
 - [순서론의 격자](order-lattices.md) — 순서 정의와 대수 정의의 동치, 분배격자와 모듈러 격자, Birkhoff 표현 정리
-  - [Boole 대수](boolean-algebras.md) — 보수를 가지는 분배 격자. Stone 표현 정리로 이 구조가 집합의 부분집합족으로 표현된다
+- [Boole 대수](boolean-algebras.md) — 보수를 가지는 분배 격자. Stone 표현 정리로 이 구조가 집합의 부분집합족으로 표현된다
+  - [Priestley 쌍대성](priestley-duality.md) — 유계 분배격자를 소 필터들의 순서 위상 공간으로 되찾는 쌍대 동치. 순서가 자명하면 Stone 쌍대성, 공간이 유한하면 Birkhoff 표현 정리
 - [직관주의 논리의 Kripke 의미론](kripke-semantics.md) — 부분순서를 시간이나 정보의 증가로 읽는 모형
 - [Heyting 대수](heyting-algebras.md) — 만남 연산의 오른쪽 수반으로 함의를 정의한 격자. 배중률이 성립하지 않는다
 

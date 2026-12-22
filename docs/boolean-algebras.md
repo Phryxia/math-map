@@ -152,5 +152,6 @@ Boole 대수는 격자 이론의 여러 계층 중 가장 강한 조건을 만�
 ## 더 알아보기
 
 - [Boolean 값 모형](boolean-valued-models.md)
+- [Priestley 쌍대성](priestley-duality.md)
 
 #order_theory #logic

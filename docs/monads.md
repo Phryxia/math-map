@@ -124,5 +124,6 @@ $T(f) = (\eta \circ f)^\ast$ 와 $\mu = (1_{T(X)})^\ast$ 를 정의하면 앞의
 ## 더 알아보기
 
 - [Kleisli 범주와 Eilenberg–Moore 범주](kleisli-eilenberg-moore.md)
+- [Lawvere 이론](lawvere-theories.md)
 
 #category_theory #computation #probability #construction
