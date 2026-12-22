@@ -6,7 +6,7 @@
 
 # 직관
 
-평면 영역에서 경계값 $0$ 인 Laplace [고윳값](eigenvalues.md) $\lambda_1\le\lambda_2\le\cdots$ 를 구한다. [Weyl 법칙](weyl-law.md)은 $\lambda$ 이하인 고윳값의 개수가 넓이에 비례해 $\vert\Omega\vert\lambda/4\pi$ 근처라고 정하지만, 이웃한 두 고윳값이 얼마나 떨어져 있는지는 정하지 않는다. 평균 간격이 $1$ 이 되도록 척도를 맞추고 이웃 간격의 분포를 본다.
+평면 영역에서 경계값 $0$ 인 Laplace [고윳값](eigenvalues.md) $\lambda_1\le\lambda_2\le\cdots$ 를 구한다. [Weyl 법칙](weyl-law.md)은 $\lambda$ 이하인 고윳값의 개수가 넓이에 비례해 $\vert\Omega\vert\lambda/(4\pi)$ 근처라고 정하지만, 이웃한 두 고윳값이 얼마나 떨어져 있는지는 정하지 않는다. 평균 간격이 $1$ 이 되도록 척도를 맞추고 이웃 간격의 분포를 본다.
 
 변의 길이가 $a,b$ 인 직사각형에서는 고윳값이 $\pi^2(m^2/a^2+n^2/b^2)$ 로 주어진다. $a^2/b^2$ 이 [무리수](irrational-numbers.md)이면 서로 다른 $(m,n)$ 의 값들이 서로 무관하게 흩어지고, 수치 계산에서 간격 분포가 독립인 점들의 간격 분포 $e^{-s}$ 에 가깝게 나온다. 간격이 $0$ 근처에 가장 많이 몰린다.
 
@@ -16,7 +16,7 @@
 
 ## 펼친 스펙트럼과 간격 분포
 
-$N(\lambda)$ 를 $\lambda$ 이하인 고윳값의 개수, $\bar N(\lambda)$ 를 Weyl 법칙이 주는 매끄러운 주항이라 한다. $x_k=\bar N(\lambda_k)$ 로 바꾼 열이 **펼친 스펙트럼(unfolded spectrum)** 이고 평균 간격이 $1$ 이다. 변이 $a,b$ 인 직사각형에서는 $\bar N(\lambda)=ab\lambda/4\pi$ 이므로 $x_k=ab\lambda_k/4\pi$ 다.
+$N(\lambda)$ 를 $\lambda$ 이하인 고윳값의 개수, $\bar N(\lambda)$ 를 Weyl 법칙이 주는 매끄러운 주항이라 한다. $x_k=\bar N(\lambda_k)$ 로 바꾼 열이 **펼친 스펙트럼(unfolded spectrum)** 이고 평균 간격이 $1$ 이다. 변이 $a,b$ 인 직사각형에서는 $\bar N(\lambda)=ab\lambda/(4\pi)$ 이므로 $x_k=ab\lambda_k/(4\pi)$ 다.
 
 $$
 P(s)=\lim_{K\to\infty}\frac1K\char35{}\bigl\lbrace k\le K:x_{k+1}-x_k\le s\bigr\rbrace
@@ -51,7 +51,7 @@ Shnirelman, Zelditch, Colin de Verdière 의 정리는 다음이다. 닫힌 Riem
 
 ## 산술 곡면
 
-$\Gamma\backslash\mathbb H$ 꼴의 산술 곡면은 측지선 흐름이 혼돈적인데도 수치 계산에서 고윳값 간격이 GOE 가 아니라 Poisson 에 가깝게 나온다. [Hecke 작용소](hecke-operators.md) 때문에 같은 길이의 닫힌 측지선이 매우 많아 대각합 공식의 기여가 상쇄되지 않는다. 고유함수 쪽에서는 [Maass 형식](maass-forms.md)의 Hecke 고유기저가 양자 유일 에르고딕함이 Lindenstrauss 와 Soundararajan 에 의해 증명되었다.
+$\Gamma\backslash\mathbb H$ 꼴의 산술 곡면은 측지선 흐름이 혼돈적인데도 수치 계산에서 고윳값 간격이 GOE 가 아니라 Poisson 에 가깝게 나온다. 산술군에서는 같은 길이의 닫힌 측지선이 매우 많아 대각합 공식에서 길이마다 모이는 기여가 커지고, 라플라시안과 교환하는 [Hecke 작용소](hecke-operators.md)들이 고유함수에 대칭을 더 준다. 고유함수 쪽에서는 [Maass 형식](maass-forms.md)의 Hecke 고유기저가 양자 유일 에르고딕함이 Lindenstrauss 와 Soundararajan 에 의해 증명되었다.
 
 ## zeta 함수의 영점
 

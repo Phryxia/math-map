@@ -329,6 +329,16 @@
 | singularities-of-inverse-functions | 고칠 것 없음 |
 | eremenko-lyubich-class | 고칠 것 없음 |
 | weierstrass-points | 출처 없는 인명 귀속을 빼고 수학 내용만 남김 |
+| wess-zumino-witten | 양자차원과 비가환 애니온의 관계를 바로 적고, 격자 정점작용소대수가 자기쌍대 격자에만 있다는 틀린 조건을 뺌 |
+| weyl-law | 고칠 것 없음 |
+| courant-nodal-domain-theorem | 둘째 고유함수의 마디 영역이 정확히 둘이라는 데 Courant 정리가 쓰인다는 것을 적음 |
+| polya-conjecture | 고칠 것 없음 |
+| whitney-embedding | 비콤팩트 경우에 유한 덮개 구성이 그대로 되지 않는다는 것과 고유 함수로 상을 닫는 단계를 적음 |
+| nash-embedding-theorem | 고칠 것 없음 |
+| quantum-chaos | 산술 곡면에서 측지선 길이의 겹침을 Hecke 작용소 탓으로 돌린 문장을 바로잡고, Weyl 주항의 분모 괄호를 넣음 |
+| bogomolny-schmit-conjecture | 고칠 것 없음 |
+| willmore-energy | 고칠 것 없음 |
+| wiman-minimum-modulus-theorem | 고칠 것 없음 |
 
 ## 남긴 문제
 

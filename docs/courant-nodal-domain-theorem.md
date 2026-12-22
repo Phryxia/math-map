@@ -32,7 +32,7 @@ $$
 
 ## 마디 영역 위의 고유함수
 
-$D$ 를 $\varphi$ 의 마디 영역이라 하면 $\varphi$ 를 $D$ 로 제한한 것은 $D$ 의 Dirichlet 고유함수이고 $D$ 에서 부호가 일정하다. 부호가 일정한 고유함수는 첫 고유함수뿐이므로 $\lambda_1(D)=\lambda_k(\Omega)$ 다. $\Omega$ 가 연결이면 $\lambda_1$ 은 단순하고 $\varphi_1$ 은 부호가 바뀌지 않으므로 $\nu(\varphi_1)=1$ 이다. $\varphi_2$ 는 $\varphi_1$ 과 직교하므로 부호가 바뀌고 마디 영역이 정확히 둘이다.
+$D$ 를 $\varphi$ 의 마디 영역이라 하면 $\varphi$ 를 $D$ 로 제한한 것은 $D$ 의 Dirichlet 고유함수이고 $D$ 에서 부호가 일정하다. 부호가 일정한 고유함수는 첫 고유함수뿐이므로 $\lambda_1(D)=\lambda_k(\Omega)$ 다. $\Omega$ 가 연결이면 $\lambda_1$ 은 단순하고 $\varphi_1$ 은 부호가 바뀌지 않으므로 $\nu(\varphi_1)=1$ 이다. $\varphi_2$ 는 $\varphi_1$ 과 직교하므로 부호가 바뀌어 마디 영역이 둘 이상이고, 아래의 Courant 정리로 많아야 둘이므로 정확히 둘이다.
 
 ## Courant 정리의 증명
 
