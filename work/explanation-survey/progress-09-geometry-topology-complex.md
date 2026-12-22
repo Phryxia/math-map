@@ -1,6 +1,6 @@
 # 진행 09-geometry-topology-complex
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 251 / 347. 다음 문서는 252번 postnikov-tower.
+상태: 끝남. 끝낸 문서 347 / 347.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-09 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 12-12 아이겐 지시로 돌리지 않는다.
 
@@ -349,6 +349,12 @@
 | instanton-floer-homology | 고칠 것 없음 |
 | heegaard-floer-homology | 수술 부등식에 맞지 않는 각주를 빼고, monopole Floer 호몰로지의 이름을 바로잡음 |
 | brown-representability | 벡터다발 함자가 정리의 범주에 드는 까닭을 바로 적음 |
+| zeta-regularized-determinant | 연산자와 작용소가 섞인 용어를 맞추고 에서의 두 곳을 고침. 2π, 4π², √(2π), ζ(0) 값은 맞음 |
+| milnor-fibration | 편각과 단위 복소수를 가름, 가약 특이점에서는 매듭이 아니라 고리가 나온다는 것을 더함, 호모토피 계수를 호몰로지 계수로 고침 |
+| tychonoff-theorem | 극대 필터 증명에서 선택공리가 쓰이는 곳을 문장으로 적고 끝의 겹친 괄호를 뺌 |
+| stone-cech-compactification | 에서의 두 곳, 초곱을 나눈다고 쓴 문장을 고침 |
+| reshetikhin-turaev | 개요 첫 문장이 제목 개념을 정의하게 고침, 출처 없는 연도를 뺌, 중심 전하가 8 을 법으로 정해진다는 것을 더함, 확인할 수 없는 Casson 문장과 k=3 이 Fibonacci 범주라는 문장을 고침 |
+| witten-asymptotics | 출처 없는 연도를 빼고 Seifert 행과 국소화 문장을 Rozansky 와 Beasley–Witten 의 arXiv 초록으로 확인해 각주를 닮, 초록에 없는 Duistermaat–Heckman 문장을 뺌 |
 
 ## 남긴 문제
 
