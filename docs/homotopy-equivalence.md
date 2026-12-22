@@ -87,7 +87,7 @@ $f\colon X\to Y$ 가 호모토피 동치이면 유도 준동형 $f_\ast\colon\pi
 - [호모토피 연장 성질](homotopy-extension-property.md). 축약 가능한 부분복합체를 한 점으로 오므리는 몫사상이 호모토피 동치라는 것을 증명하고, 계산 예의 그래프를 원들의 묶음으로 바꾸는 데 쓴다.
 - [신경 정리](nerve-theorem.md). 겹침이 모두 축약 가능한 덮개의 신경은 원래 공간과 호모토피 동치이고, 데이터에서 만든 단체복합체로 공간의 호몰로지를 계산하는 근거가 된다.
 - [de Rham 코호몰로지](de-rham-cohomology.md). 호모토피 동치인 다양체는 같은 de Rham 코호몰로지를 갖고, 축약 가능한 영역에서는 닫힌 형식이 완전 형식이다.
-- [분류공간](classifying-spaces.md). 파라콤팩트(paracompact) 공간 위의 [벡터다발](vector-bundles.md)은 분류사상의 호모토피류로 정해지므로, 호모토피 동치인 두 바탕공간 위의 다발 동형류는 일대일로 대응한다.
+- [분류공간](classifying-spaces.md). [파라콤팩트 공간](paracompact-spaces.md) 위의 [벡터다발](vector-bundles.md)은 분류사상의 호모토피류로 정해지므로, 호모토피 동치인 두 바탕공간 위의 다발 동형류는 일대일로 대응한다.
 
 # 연관 문서
 

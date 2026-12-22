@@ -88,7 +88,7 @@ $E\mapsto\mathrm{Fr}(E)$ 와 $P\mapsto P\times_\rho\mathbb R^r$ 가 서로 역�
 
 ## 호모토피 분류
 
-파라콤팩트(paracompact) 공간 위의 주 $G$ 다발의 동형류는 [분류공간](classifying-spaces.md)으로 가는 사상의 호모토피류 $\lbrack M,BG\rbrack$ 와 일대일로 대응한다.
+[파라콤팩트 공간](paracompact-spaces.md) 위의 주 $G$ 다발의 동형류는 [분류공간](classifying-spaces.md)으로 가는 사상의 호모토피류 $\lbrack M,BG\rbrack$ 와 일대일로 대응한다.
 
 보편 다발 $EG\to BG$ 의 당김이 대응을 주고, 전사성과 단사성이 $EG$ 의 수축가능성에서 나온다.
 

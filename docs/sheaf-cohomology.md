@@ -52,7 +52,7 @@ $$
 
 ## 비순환 분해
 
-연약층은 비순환층이다. 파라콤팩트 Hausdorff 공간 위의 세밀층도 비순환층이다.
+연약층은 비순환층이다. [파라콤팩트](paracompact-spaces.md) Hausdorff 공간 위의 세밀층도 비순환층이다.
 
 $\mathcal F$ 의 비순환 분해 $0 \to \mathcal F \to \mathcal A^0 \to \mathcal A^1 \to \cdots$ 를 쓰면 $H^i(X,\mathcal F) = H^i(\Gamma(X,\mathcal A^\bullet))$ 다. 증명은 단사 분해와 비순환 분해 사이의 사슬 사상을 만들고 긴 완전열로 귀납한다. 단사층을 직접 다루지 않고 계산할 수 있는 근거가 이 정리다.
 

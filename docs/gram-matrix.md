@@ -99,10 +99,16 @@ $$
 
 ## 더 알아보기
 
-- [유한 프레임](finite-frames.md)
+### 양의 반정부호 행렬
+
+- [Schur 곱 정리](schur-product-theorem.md)
 - [Schoenberg 정리](schoenberg-theorem.md)
-- [s 단계 공액기울기법](s-step-conjugate-gradient.md)
 - [Hilbert 행렬](hilbert-matrix.md)
+
+### 기하와 계산
+
+- [유한 프레임](finite-frames.md)
 - [등각 직선](equiangular-lines.md)
+- [s 단계 공액기울기법](s-step-conjugate-gradient.md)
 
 #linear_algebra #analysis #functional_analysis

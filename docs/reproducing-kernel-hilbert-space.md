@@ -116,7 +116,7 @@ $$
 | Gauss | $e^{-\Vert x-z\Vert^2/(2\sigma^2)}$ | 무한 |
 | Laplace | $e^{-\Vert x-z\Vert/\sigma}$ | 무한 |
 
-양의 준정부호 핵의 합, 양수배, 곱은 다시 양의 준정부호 핵이다. Gauss 핵의 공간은 콤팩트 집합 위의 [연속함수](continuity.md)를 균등하게 근사한다.
+양의 준정부호 핵의 합, 양수배, 곱은 다시 양의 준정부호 핵이다. 곱에 대한 부분은 [Schur 곱 정리](schur-product-theorem.md)다. Gauss 핵의 공간은 콤팩트 집합 위의 [연속함수](continuity.md)를 균등하게 근사한다.
 
 # 활용
 

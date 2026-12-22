@@ -26,7 +26,7 @@
 
 ## 정리의 진술
 
-$X$ 가 파라콤팩트(paracompact) 공간이고 $\mathcal U$ 가 $X$ 의 좋은 덮개이면 $X$ 와 신경의 다면체 $\vert N(\mathcal U)\vert$ 는 호모토피 동치다(Borsuk, 1948; Weil, 1952)[^1]. 거리 공간은 파라콤팩트이므로 Euclid 공간의 부분집합에 언제나 쓸 수 있다.
+$X$ 가 [파라콤팩트 공간](paracompact-spaces.md)이고 $\mathcal U$ 가 $X$ 의 좋은 덮개이면 $X$ 와 신경의 다면체 $\vert N(\mathcal U)\vert$ 는 호모토피 동치다(Borsuk, 1948; Weil, 1952)[^1]. 거리 공간은 파라콤팩트이므로 Euclid 공간의 부분집합에 언제나 쓸 수 있다.
 
 $\mathbb R^d$ 의 콤팩트 볼록 집합 유한 개의 족 $\mathcal C$ 에서도 같은 결론이 성립한다. 볼록 집합의 교집합은 공집합이거나 볼록이어서 축약 가능하고, $\mathcal C$ 에 속한 집합들의 합집합과 $\vert N(\mathcal C)\vert$ 가 호모토피 동치다.
 
