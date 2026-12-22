@@ -95,6 +95,7 @@ $X$ 를 [위상 공간](topology.md)이라 하고 $K \subseteq X$ 와 인덱스 
 
 - [Tychonoff 정리](tychonoff-theorem.md)
 - [분리공리](separation-axioms.md)
+- [한 점 콤팩트화](one-point-compactification.md)
 
 ### 다른 분야의 쓰임
 

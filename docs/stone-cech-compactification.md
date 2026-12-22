@@ -68,7 +68,7 @@ $K$ 가 콤팩트 Hausdorff 이고 $f\colon X\to K$ 가 연속이면, 연속함�
 
 $X$ 의 임의의 콤팩트화 $(K,i)$ 에 대해 전사 연속사상 $\pi\colon\beta X\to K$ 로 $\pi\circ e=i$ 인 것이 있다.
 
-보편성질을 $i$ 에 적용하면 $\pi=\beta i$ 다. $\pi$ 의 상은 콤팩트이므로 닫혀 있고 $i(X)$ 를 담으므로 $K$ 전체다. 콤팩트화들을 이런 사상의 존재로 순서 지으면 $\beta X$ 가 가장 크다. $X$ 가 국소콤팩트 Hausdorff 일 때 한 점을 붙이는 Alexandroff 콤팩트화가 가장 작다.
+보편성질을 $i$ 에 적용하면 $\pi=\beta i$ 다. $\pi$ 의 상은 콤팩트이므로 닫혀 있고 $i(X)$ 를 담으므로 $K$ 전체다. 콤팩트화들을 이런 사상의 존재로 순서 지으면 $\beta X$ 가 가장 크다. $X$ 가 국소콤팩트 Hausdorff 일 때 한 점을 붙이는 [Alexandroff 콤팩트화](one-point-compactification.md)가 가장 작다.
 
 ## 초필터와의 대응
 

@@ -118,6 +118,7 @@ graph TD
   - [Farey 사상](farey-map.md): 연분수의 첫 부분몫을 1 씩 줄이는 변환, 첫 부분몫만큼 되풀이하면 Gauss 사상이 되는 관계, 물음표 함수로 본 텐트 사상과의 켤레, 밀도 1/x 의 무한 불변 측도
 - [Diophantine 근사](diophantine-approximation.md): 근사 지수가 대수적 수와 초월수를 가른다
   - [Markov 수](markov-numbers.md): x² + y² + z² = 3xyz 의 해, Lagrange 스펙트럼의 3 아래 부분이 √(9 − 4/m²) 이라는 Markov 정리와 Hall 반직선
+- [Siegel 보조정리](siegel-lemma.md): 미지수가 식보다 많은 정수 계수 연립방정식의 작은 정수해, 비둘기집 원리로 얻는 상한 (nB)^(m/(n−m))
 - [Mahler 측도](mahler-measure.md): 최고차 계수와 단위원 밖 근의 절댓값의 곱, 단위근을 가르는 Kronecker 정리와 Lehmer 문제
   - [Pisot 수](pisot-numbers.md): 다른 켤레가 모두 단위원 안에 있는 대수적 정수, 거듭제곱이 정수로 다가가는 성질과 Salem 수
 - [초월수](transcendental-numbers.md): $e$ 와 $\pi$ 의 초월성, 로그의 일차형식

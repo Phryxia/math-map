@@ -138,10 +138,16 @@ $1$ 부터 $2n$ 까지에서 $n+1$ 개를 뽑으면 하나가 다른 하나를 �
 
 ## 더 알아보기
 
+### 조합론
+
 - [Ramsey 이론](ramsey-theory.md)
 - [그래프 색칠](graph-coloring.md)
-- [암호 해시 함수](cryptographic-hash-functions.md)
 - [해바라기 보조정리](sunflower-lemma.md)
+
+### 수론과 계산
+
 - [Davenport 상수](davenport-constant.md)
+- [Siegel 보조정리](siegel-lemma.md)
+- [암호 해시 함수](cryptographic-hash-functions.md)
 
 #combinatorics #graph_theory #number_theory
