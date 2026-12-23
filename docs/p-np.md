@@ -26,7 +26,7 @@ $$
 
 이다. 아니오인 입력에는 검증기를 통과하는 증명서가 없어야 한다. 검증기의 실행 시간은 $\lvert x\rvert+\lvert y\rvert$ 의 다항식으로 제한한다.
 
-직관의 논리식에서 $y$ 는 변수 값 $101$ 이고, $V$ 는 값을 넣어 괄호가 모두 참인지 보는 절차다. NP 는 nondeterministic polynomial time 의 약자이며 다항시간이 아니라는 뜻이 아니다.
+직관의 논리식에서 $y$ 는 변수 값 $101$ 이고, $V$ 는 값을 넣어 괄호가 모두 참인지 보는 절차다. NP 의 N 은 not 이 아니라 nondeterministic 의 머리글자다. 증명서를 추측해 고르는 비결정적 기계가 다항시간에 판정하는 문제라는 데서 온 이름이다.
 
 ## 환원과 NP-완전
 
@@ -41,7 +41,7 @@ $$
 | EXPTIME(exponential time) | 지수시간에 판정 가능 |
 | BPP(bounded-error probabilistic polynomial time) | 무작위 다항시간, 오답 확률 유계. [무작위 복잡도 부류](randomized-complexity-classes.md)의 하나 |
 
-알려진 포함 관계는 $\mathrm P\subseteq\mathrm{NP}\subseteq\mathrm{PSPACE}\subseteq\mathrm{EXPTIME}$ 이고, $\mathrm P\subsetneq\mathrm{EXPTIME}$ 은 [시간 계층 정리](time-hierarchy-theorem.md)로 증명되어 있다. 두 사실을 합치면 사슬의 세 포함 중 적어도 하나는 진포함이다. 어느 것인지는 판정되지 않았다[^1].
+알려진 포함 관계는 $\mathrm P\subseteq\mathrm{NP}\subseteq\mathrm{PSPACE}\subseteq\mathrm{EXPTIME}$ 이고, $\mathrm P\subsetneq\mathrm{EXPTIME}$ 은 [시간 계층 정리](time-hierarchy-theorem.md)로 증명되어 있다. 두 사실을 합치면 사슬의 세 포함 중 적어도 하나는 진포함이지만, 어느 것인지는 알려져 있지 않다. Cook 의 문제 설명도 사슬 $\mathrm{LOGSPACE}\subseteq\mathrm P\subseteq\mathrm{NP}\subseteq\mathrm{PSPACE}$ 의 이웃한 포함 가운데 진포함으로 증명된 것이 없다고 쓴다[^1].
 
 # 성질
 
@@ -53,7 +53,7 @@ $$
 \mathrm{P}\subseteq\mathrm{NP}
 $$
 
-이다. 이 포함이 등호인지 진포함인지가 문제이고, 어느 쪽도 증명되어 있지 않다[^2]. Clay Mathematics Institute 가 내건 일곱 문제 가운데 하나다[^1]. 연구자 대상 설문에서는 $\mathrm P\ne\mathrm{NP}$ 를 예상하는 응답이 다수였다[^3].
+이다. 이 포함이 등호인지 진포함인지가 문제이고, 어느 쪽도 증명되어 있지 않다. Clay Mathematics Institute 는 이 문제를 Millennium 문제의 하나로 걸고 미해결로 분류한다[^2]. 연구자 대상 설문에서는 $\mathrm P\ne\mathrm{NP}$ 를 예상하는 응답이 다수였다[^3].
 
 NP 문제는 모두 어떤 대상의 존재를 묻는 꼴로 쓸 수 있다. 충족하는 변수 값, 모든 도시를 도는 짧은 경로, 정리의 짧은 증명이 그런 대상이다. $\mathrm P=\mathrm{NP}$ 이면 이런 대상을 찾는 일이 검증만큼 싸져, 길이가 정해진 정리의 증명이 다항시간에 찾아지고 대부분의 공개키 암호가 깨진다.
 
@@ -67,9 +67,9 @@ NP-완전 문제 하나에 다항시간 알고리즘이 있으면 $\mathrm P=\ma
 
 ## 증명의 장벽
 
-증명을 막는 장벽 셋이 알려져 있다.
+P 와 NP 를 가르려는 흔한 논증 방식 가운데, 그 방식만으로는 두 부류를 가를 수 없다고 증명된 것들이 있다.
 
-- 상대화(relativization). 신탁 $A$ 에 대해 $\mathrm P^A=\mathrm{NP}^A$ 이고 다른 신탁 $B$ 에 대해 $\mathrm P^B\ne\mathrm{NP}^B$ 인 예가 있다. 신탁을 붙여도 그대로 통하는 논증, 곧 대각선 논법류로는 해결할 수 없다.
+- 상대화(relativization). 신탁(oracle)은 정해진 질문에 한 단계 만에 답하는 가상의 부품이고, $\mathrm P^A$ 는 신탁 $A$ 를 쓰는 다항시간 기계가 판정하는 부류다. 신탁 $A$ 에 대해 $\mathrm P^A=\mathrm{NP}^A$ 이고 다른 신탁 $B$ 에 대해 $\mathrm P^B\ne\mathrm{NP}^B$ 인 예가 있다. 신탁을 붙여도 그대로 통하는 논증, 곧 대각선 논법류로는 해결할 수 없다.
 - [자연 증명](natural-proofs.md). 회로 하한을 보이는 흔한 논증 방식은 충분히 강한 [유사난수 생성기](pseudorandom-generators.md)의 존재 가정과 충돌한다.
 - [대수화](algebrization.md). 산술화 기법으로 상대화를 우회한 결과들도 같은 종류의 장벽에 걸린다.
 
@@ -90,7 +90,7 @@ NP-완전 문제 하나에 다항시간 알고리즘이 있으면 $\mathrm P=\ma
 
 [^1]: Stephen Cook, *The P versus NP Problem*, Clay Mathematics Institute 공식 문제 설명. 계산 모델, NP 의 정의와 NP-완전성, 그리고 알려진 포함 관계 가운데 어느 것이 진포함인지 판정되지 않았다는 서술. https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf
 [^2]: Clay Mathematics Institute, Millennium Problems 의 P vs NP 항목. 2026-09-12 에 미해결로 분류되어 있음을 확인했다. https://www.claymath.org/millennium/p-vs-np/
-[^3]: William Gasarch, "The P=?NP poll", SIGACT News 33 (2002), 34–47 과 2012, 2019 의 후속 설문.
+[^3]: William Gasarch, "The P=?NP poll", SIGACT News 33 (2002), 34–47 과 2012 의 후속 설문. https://www.cs.umd.edu/users/gasarch/papers/poll.pdf
 
 # 연관 문서
 
