@@ -32,7 +32,7 @@ $$
 
 $\sigma,0\models\varphi$ 이면 $\sigma$ 가 $\varphi$ 를 만족한다고 한다. $\mathbf F\varphi$ 는 $\mathit{true}\thinspace\mathbf U\thinspace\varphi$ 의 줄임이고 어느 시점 $j\ge i$ 에서 $\varphi$ 가 참이라는 뜻이다. $\mathbf G\varphi$ 는 $\neg\mathbf F\neg\varphi$ 의 줄임이고 $i$ 이후 모든 시점에서 $\varphi$ 가 참이라는 뜻이다.
 
-직관 절의 $\sigma$ 에서 $\mathbf F\thinspace\mathit{ack}$ 는 시점 $0$ 과 $1$ 과 $2$ 에서 참이고, $\mathit{req}\to\mathbf F\thinspace\mathit{ack}$ 는 모든 시점에서 참이므로 $\sigma,0\models\mathbf G(\mathit{req}\to\mathbf F\thinspace\mathit{ack})$ 이다. $\neg\mathit{ack}\thinspace\mathbf U\thinspace\mathit{req}$ 는 시점 $0$ 에서 참이고, 첫 응답 전에 요청이 먼저 온다는 뜻이다.
+직관 절의 $\sigma$ 에는 응답이 끝없이 나오므로 $\mathbf F\thinspace\mathit{ack}$ 는 모든 시점에서 참이다. 그래서 $\mathit{req}\to\mathbf F\thinspace\mathit{ack}$ 도 모든 시점에서 참이고 $\sigma,0\models\mathbf G(\mathit{req}\to\mathbf F\thinspace\mathit{ack})$ 이다. $\neg\mathit{ack}\thinspace\mathbf U\thinspace\mathit{req}$ 는 시점 $0$ 에서 참이고, 첫 응답 전에 요청이 먼저 온다는 뜻이다.
 
 # 성질
 
@@ -44,7 +44,7 @@ $\sigma,0\models\varphi$ 이면 $\sigma$ 가 $\varphi$ 를 만족한다고 한�
 
 명제 $p$ 가 짝수 시점마다 참이라는 성질은 LTL 로 적히지 않는다.[^3] Kamp 정리로 이 성질이 1차 문장으로 적히지 않음을 보이면 된다. 1차 문장으로 적히는 언어는 [스타 없는 언어](star-free-languages.md)처럼 같은 낱말을 되풀이한 효과가 언젠가 멈추는데, 짝수 시점을 가리려면 홀짝을 끝없이 번갈아 세야 한다.
 
-## Büchi 오토마타로의 번역
+## Büchi 오토마타 번역
 
 각 LTL 식 $\varphi$ 에 대해, $\varphi$ 를 만족하는 실행만 받아들이는 [Büchi 오토마타](buchi-automata.md)가 상태 $2^{O(\vert\varphi\vert)}$ 개로 존재한다.[^4] 상태는 $\varphi$ 의 부분식 가운데 지금 시점에서 참이라고 추측한 것들의 집합이다. 전이는 다음 등식이 시점마다 맞게 추측을 이어 가도록 정한다.
 
@@ -52,15 +52,15 @@ $$
 \varphi\thinspace\mathbf U\thinspace\psi\equiv\psi\vee\bigl(\varphi\wedge\mathbf X(\varphi\thinspace\mathbf U\thinspace\psi)\bigr)
 $$
 
-이 등식만으로는 $\psi$ 를 끝없이 미루는 실행을 막지 못한다. 그래서 $\mathbf U$ 부분식마다 $\psi$ 가 참이거나 $\varphi\thinspace\mathbf U\thinspace\psi$ 를 추측하지 않은 상태를 수용 상태로 두어, 받아들이는 실행이 그런 상태를 무한히 자주 지나게 한다.
+이 등식만으로는 $\psi$ 를 끝없이 미루는 실행을 막지 못한다. 그래서 $\mathbf U$ 부분식마다 $\psi$ 가 참이거나 $\varphi\thinspace\mathbf U\thinspace\psi$ 를 추측하지 않은 상태들을 수용 집합으로 두고, 받아들이는 실행이 수용 집합 하나하나를 무한히 자주 지나게 한다. 이렇게 얻는 것은 수용 집합이 여럿인 일반화 Büchi 오토마타이고, 상태 수에 $\mathbf U$ 부분식의 수를 곱해 보통 Büchi 오토마타로 바꾼다.
 
 ## 모델 검사의 복잡도
 
-유한 상태 시스템의 모든 실행이 LTL 식을 만족하는지 판정하는 문제와 LTL 식을 만족하는 실행이 있는지 판정하는 문제는 둘 다 PSPACE(polynomial space)-완전이다.[^5] 번역한 오토마타는 지수 크기이지만 상태를 하나씩 만들며 공백성을 확인하면 다항 공간으로 충분하다.
+유한 상태 시스템의 모든 실행이 LTL 식을 만족하는지 판정하는 문제와 LTL 식을 만족하는 실행이 있는지 판정하는 문제는 둘 다 PSPACE(polynomial space)-완전이다.[^5] 번역한 오토마타는 지수 크기이지만 상태를 하나씩 만들며 언어가 비어 있는지 확인하면 다항 공간으로 충분하다.
 
 # 활용
 
-- 프로그램 검증. 명세 $\varphi$ 의 부정을 Büchi 오토마타로 바꾸고 시스템의 상태 그래프와 곱을 만든 뒤 공백성을 판정한다. 공백이 아니면 판정이 찾은 경로와 순환이 명세를 어기는 실행이고, 프로그래머에게 반례로 보여 준다.
+- 프로그램 검증. 명세 $\varphi$ 의 부정을 Büchi 오토마타로 바꾸고 시스템의 상태 그래프와 곱을 만든 뒤 언어가 비어 있는지 판정한다. 비어 있지 않으면 판정이 찾은 경로와 순환이 명세를 어기는 실행이고, 프로그래머에게 반례로 보여 준다.
 - 실행 감시. 실행 중인 프로그램의 기록을 앞에서부터 읽으며 $\mathbf G$ 꼴 안전 성질이 깨지는 첫 시점을 찾는 감시기를 LTL 식에서 자동으로 만든다.
 - 반응형 시스템의 합성. 환경이 고르는 입력과 시스템이 고르는 출력이 번갈아 나올 때 모든 입력에 대해 LTL 식을 지키는 시스템을 만드는 문제이고, 결정 문제로는 이중 지수 시간이 걸린다.[^6]
 

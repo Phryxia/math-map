@@ -61,7 +61,7 @@ $\mathrm P\ne\mathrm{NP}$ 이면 $(1-\varepsilon)\ln n$ 근사는 없으므로 �
 - 탐욕과 국소 탐색(local search). 집합 덮개, 최대 절단의 1/2 근사.
 - LP(linear programming) 완화와 반올림. 정수 제약을 풀어 [선형계획법](linear-programming.md)으로 푼 뒤 반올림하는 [LP 반올림](lp-rounding.md)이다. 최적 LP 값과 정수 최적값의 비인 적분성 간극(integrality gap)이 근사비의 한계를 준다.
 - 원시-쌍대. LP 쌍대해를 함께 키우며 해를 구성하는 [원시-쌍대 방법](primal-dual-method.md)이다. [Lagrange 쌍대성](lagrange-duality.md)의 조합적 판본이다.
-- 무작위화와 비무작위화. 각 변수를 확률로 정하면 기댓값 보장이 나오고, [조건부 기댓값](conditional-expectation.md)을 따라가면 결정적 알고리즘이 된다. 최대 절단(max-cut)의 0.878-근사는 M. X. Goemans 와 D. P. Williamson 이 [반정부호 계획법](semidefinite-programming.md)의 해를 반올림해 얻었다.
+- 무작위화와 비무작위화. 각 변수를 확률로 정하면 기댓값 보장이 나오고, [조건부 기댓값](conditional-expectation.md)을 따라가면 결정적 알고리즘이 된다. 최대 절단(max-cut)의 0.878-근사는 [반정부호 계획법](semidefinite-programming.md)의 해를 무작위 초평면으로 반올림해 얻는다.
 
 ## 근사 불가능성의 근거
 

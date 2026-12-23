@@ -2,7 +2,7 @@
 
 # 개요
 
-**Lambda calculus** 는 Alonzo Church 가 1930년대에 도입한 계산 모형(model of computation)이다. $f(x)=x+1$ 을 $3$ 에 적용하면 $x$ 자리에 $3$ 을 넣어 $3+1$ 을 얻는데, 이 "자리에 넣기" 규칙 하나만으로 덧셈, 조건 분기, 반복까지 적을 수 있는지 묻는 문제가 있다. Lambda calculus 는 수와 참거짓까지 함수로 부호화해, 이 규칙 하나로 계산할 수 있는 모든 함수를 적는다.
+**Lambda calculus** 는 Alonzo Church 가 도입한 계산 모형(model of computation)이다. $f(x)=x+1$ 을 $3$ 에 적용하면 $x$ 자리에 $3$ 을 넣어 $3+1$ 을 얻는데, 이 "자리에 넣기" 규칙 하나만으로 덧셈, 조건 분기, 반복까지 적을 수 있는지 묻는 문제가 있다. Lambda calculus 는 수와 참거짓까지 함수로 부호화해, 이 규칙 하나로 계산할 수 있는 모든 함수를 적는다.
 
 # 직관
 
@@ -71,7 +71,7 @@ $$
 
 진리값과 조건은 선택자로 정의한다. $\mathrm{true} = \lambda x.\lambda y.\thinspace x$ 와 $\mathrm{false} = \lambda x.\lambda y.\thinspace y$ 와 $\mathrm{ifelse} = \lambda b.\lambda t.\lambda e.\thinspace b\thinspace t\thinspace e$ 다. 그러면 $\mathrm{iszero} = \lambda n.\thinspace n\thinspace(\lambda z.\thinspace \mathrm{false})\thinspace\mathrm{true}$ 다.
 
-순서쌍은 $\mathrm{pair} = \lambda a.\lambda b.\lambda s.\thinspace s\thinspace a\thinspace b$ 와 $\mathrm{fst} = \lambda p.\thinspace p\thinspace\mathrm{true}$ 와 $\mathrm{snd} = \lambda p.\thinspace p\thinspace\mathrm{false}$ 다. 전자(predecessor) $\mathrm{pred}$ 는 쌍 $(n, n-1)$ 을 $(n+1, n)$ 으로 갱신하는 함수를 $n$ 번 적용해 얻는다. 이 구성은 Kleene 의 것이다.
+순서쌍은 $\mathrm{pair} = \lambda a.\lambda b.\lambda s.\thinspace s\thinspace a\thinspace b$ 와 $\mathrm{fst} = \lambda p.\thinspace p\thinspace\mathrm{true}$ 와 $\mathrm{snd} = \lambda p.\thinspace p\thinspace\mathrm{false}$ 다. 전자(predecessor) $\mathrm{pred}$ 는 쌍 $(n, n-1)$ 을 $(n+1, n)$ 으로 갱신하는 함수를 $n$ 번 적용해 얻는다.
 
 ## 고정점 combinator
 
@@ -155,11 +155,11 @@ Church, Kleene, Turing 에 따르면 함수 $f : \mathbb N^k \to \mathbb N$ 가 
 
 강한 정규화가 성립하는 대신 표현할 수 있는 함수가 줄어든다. $\lambda x.\thinspace x\thinspace x$ 는 타입을 붙일 수 없고(자기 적용은 $A = A \to B$ 를 요구한다), 따라서 $Y$ 도 타입을 갖지 못한다. STLC 에서 Church 수로 표현되는 수치 함수는 확장 다항식(extended polynomial)뿐이므로 STLC 는 Turing 완전(Turing complete)하지 않다. 실제 언어는 재귀를 원시 연산 `fix` 로 추가하거나 다형성, 의존 타입 같은 더 강한 체계를 쓴다.
 
-[Curry–Howard 대응](curry-howard.md)에 따르면, 타입을 명제에, 항을 증명에 대응시키면 STLC 는 [직관주의 논리](intuitionism.md)의 함의 단편과 정확히 대응한다. 함수 타입은 함의, 곱 타입은 논리곱, 합 타입은 논리합에 대응하고, $\beta$ -축약은 증명의 정규화(cut 제거)에 대응한다. 증명 보조 도구 Coq, Agda, Lean 이 이 대응을 써서 설계되었다[^2].
+[Curry–Howard 대응](curry-howard.md)에 따르면, 타입을 명제에, 항을 증명에 대응시키면 STLC 는 [직관주의 논리](intuitionism.md)의 함의 단편과 정확히 대응한다. 함수 타입은 함의, 곱 타입은 논리곱, 합 타입은 논리합에 대응하고, $\beta$ -축약은 증명의 정규화(cut 제거)에 대응한다. 증명 보조 도구 Coq, Agda, Lean 이 이 대응을 써서 설계되었다.
 
 # 활용
 
-## 언어와 시스템에서의 쓰임
+## 언어와 시스템
 
 - 함수형 언어. Haskell, OCaml, Scheme 의 의미론은 lambda calculus 에 상수, 자료형, 평가 전략을 더한 체계로 정의된다. 컴파일러의 중간 표현도 타입 있는 lambda calculus 이며, GHC(Glasgow Haskell Compiler)의 Core 가 그 예다.
 - 클로저와 고차함수. 클로저(closure)는 함수 본체와 그 자유변수의 값을 담은 환경의 쌍이고, $\lambda$ 추상을 값으로 구현한 것이다. 명령형 언어의 람다 표현식도 같은 구현을 쓴다.
@@ -171,10 +171,9 @@ Church, Kleene, Turing 에 따르면 함수 $f : \mathbb N^k \to \mathbb N$ 가 
 
 - combinator 논리(combinatory logic). 변수 속박을 없애고 $S = \lambda x.\lambda y.\lambda z.\thinspace x\thinspace z\thinspace(y\thinspace z)$ 와 $K = \lambda x.\lambda y.\thinspace x$ 두 combinator 만으로 같은 계산 능력을 얻는다. 변수 이름 처리를 피하려는 구현에서 쓴다.
 - 계산 복잡도. $\beta$ -축약 한 단계가 인자를 여러 번 복사할 수 있어서 축약 단계 수를 그대로 계산 시간으로 쓸 수 없다. 앞의 동치는 계산 가능성에 관한 것이고, [NP-완전성](np-completeness.md)(nondeterministic polynomial time) 같은 복잡도 결과는 Turing 기계로 정의한다.
-- 기초론. Church 는 lambda calculus 에 논리 연산자를 더한 체계를 수학의 기초로 제안했으나 Kleene–Rosser 역설(Kleene–Rosser paradox)로 모순이 드러났다. 계산 부분만 남긴 것이 지금의 체계이고, Church 는 1940년에 모순을 피하려고 단순 타입을 도입했다. 고정점 combinator 의 자기 적용은 [Gödel 불완전성 정리](godel-incompleteness.md)의 대각선 보조정리와 같은 꼴이다.
+- 기초론. Church 는 lambda calculus 에 논리 연산자를 더한 체계를 수학의 기초로 제안했으나 Kleene–Rosser 역설(Kleene–Rosser paradox)로 모순이 드러났다. 계산 부분만 남긴 것이 지금의 체계이고, Church 는 모순을 피하려고 단순 타입을 도입했다. 고정점 combinator 의 자기 적용은 [Gödel 불완전성 정리](godel-incompleteness.md)의 대각선 보조정리와 같은 꼴이다.
 
 [^1]: A. M. Turing, Computability and λ-Definability, Journal of Symbolic Logic 2(4), 1937, https://www.jstor.org/stable/2268280
-[^2]: H. Barendregt, The Lambda Calculus: Its Syntax and Semantics, North-Holland, 1984, https://archive.org/details/lambdacalculusit0000bare
 
 # 연관 문서
 

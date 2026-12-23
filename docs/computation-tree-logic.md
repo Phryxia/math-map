@@ -22,7 +22,7 @@ CTL 은 "실행 하나가 있어서" 를 $\mathbf E$, "모든 실행에서" 를 
 
 ## 문법과 의미
 
-CTL 식은 각 $p\in\mathit{AP}$ 에서 시작해 $\neg\varphi$, $\varphi\wedge\psi$, $\mathbf{EX}\varphi$, $\mathbf E\lbrack\varphi\thinspace\mathbf U\thinspace\psi\rbrack$, $\mathbf A\lbrack\varphi\thinspace\mathbf U\thinspace\psi\rbrack$ 로 만든다. 경로 한정사 $\mathbf E$, $\mathbf A$ 뒤에는 시제 연산자가 하나 바로 와야 한다. 상태 $s$ 에서의 참 $M,s\models\varphi$ 는 다음과 같다.
+CTL 식은 각 $p\in\mathit{AP}$ 에서 시작해 $\neg\varphi$, $\varphi\wedge\psi$, $\mathbf{EX}\varphi$, $\mathbf E\lbrack\varphi\thinspace\mathbf U\thinspace\psi\rbrack$, $\mathbf A\lbrack\varphi\thinspace\mathbf U\thinspace\psi\rbrack$ 로 만든다. 경로 한정사 $\mathbf E$, $\mathbf A$ 뒤에는 시제 연산자가 하나 바로 와야 한다. 상태 $s$ 에서 식이 참이라는 것 $M,s\models\varphi$ 는 다음과 같다.
 
 - $M,s\models p$ 는 $p\in L(s)$ 라는 뜻이고, $\neg$ 와 $\wedge$ 는 명제 논리와 같다.
 - $M,s\models\mathbf{EX}\varphi$ 는 $(s,t)\in R$ 이고 $M,t\models\varphi$ 인 $t$ 가 있다는 뜻이다.
