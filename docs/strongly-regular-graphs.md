@@ -137,5 +137,6 @@ $\mathbf 1_S^{\mathsf T}A\mathbf 1_S=0$ 을 넣어 풀면 위 부등식이 나�
 - [Paley 그래프](paley-graphs.md)
 - [거리 정칙 그래프](distance-regular-graphs.md)
 - [Shrikhande 그래프](shrikhande-graph.md)
+- [우정 정리](friendship-theorem.md)
 
 #graph_theory #combinatorics #linear_algebra

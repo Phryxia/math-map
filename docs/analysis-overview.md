@@ -113,6 +113,7 @@ graph TD
   - [최량 균등 근사](best-uniform-approximation.md): 차이의 최댓값이 가장 작은 다항식, n + 2 개 교대점으로 하는 Chebyshev 교대 정리와 유일성, de la Vallée Poussin 하한과 Remez 알고리즘
     - [Jackson 근사 정리](jackson-approximation-theorem.md): 차수 n 의 최량 오차가 연속률 ω(f, 1/n) 의 상수배 이하라는 정리, Jackson 핵의 합성곱, Bernstein 역정리와 |x| 의 Bernstein 상수
   - [Markov 형제 부등식](markov-brothers-inequality.md): 구간에서 크기 M 이하인 n 차 다항식의 도함수가 2n²M/(b−a) 이하라는 부등식, Chebyshev 다항식의 끝점에서 등호, 고차 도함수의 상수와 근사 차수 하한
+  - [Remez 부등식](remez-inequality.md): 구간의 측도 2 − s 이상에서 크기 1 이하인 n 차 다항식이 구간 전체에서 Tₙ((2+s)/(2−s)) 이하라는 부등식, 옮긴 Chebyshev 다항식의 등호, 구간인 경우의 유도
 
 ## Lipschitz 조건과 고정점
 

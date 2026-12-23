@@ -208,6 +208,7 @@ graph TD
 - [강정칙 그래프](strongly-regular-graphs.md): 공통 이웃 수가 이웃 여부로만 정해지는 그래프, 인접행렬의 세 고윳값과 중복도의 정수성, 지름 2 의 Moore 그래프가 차수 2, 3, 7, 57 에서만 가능하다는 Hoffman–Singleton 정리, 회의 그래프와 회의 행렬
   - [Paley 그래프](paley-graphs.md): 유한체에서 차가 제곱수인 원소를 이은 자기 여그래프, 17 정점에서 얻는 R(4,4) ≥ 18, 회의 그래프의 매개변수와 [Gauss 합](gauss-sums.md)으로 얻는 고윳값, 클릭 수의 √q 상한, 간선의 고른 분포
     - [Paley 토너먼트](paley-tournaments.md): q≡3 mod 4 인 유한체에서 차가 제곱수인 방향으로 승패를 정한 토너먼트, 화살표를 옮기는 아핀 대칭, 두 팀을 함께 이기는 팀이 (q−3)/4 개인 이중 정칙성, 모든 k 팀을 이기는 팀이 있다는 Graham–Spencer 정리, 반대칭 Hadamard 행렬. 먼저 토너먼트를 읽는다
+  - [우정 정리](friendship-theorem.md): 어느 두 정점에도 공통 이웃이 정확히 하나인 유한 그래프에 모든 정점과 인접한 정점이 있다는 정리, 풍차 그래프, 정칙성과 A² = (k−1)I + J 의 고윳값으로 하는 증명
   - [거리 정칙 그래프](distance-regular-graphs.md): 어느 정점에서 보아도 거리별 층과 층 사이 이웃 수가 같은 그래프, 교차 배열과 층의 크기, 거리 행렬의 점화식, 삼중대각 행렬로 얻는 d + 1 개의 고윳값과 Biggs 의 중복도 공식, 지름 3 이상의 Moore 그래프의 비존재
     - [Johnson 그래프](johnson-graphs.md): k 원소 부분집합을 원소 하나 바꾸기로 이은 그래프, 원소를 바꾸는 수로 정해지는 교차 배열, 고윳값 (k−j)(n−k−j)−j, [Kneser 그래프](kneser-graphs.md)와의 관계
       - [Grassmann 그래프](grassmann-graphs.md): 유한체 위 k 차원 부분공간을 교집합 차원으로 이은 그래프, Gauss 이항계수로 세는 정점, 1 차원 부분공간 수로 바꾼 교차 배열과 고윳값, q→1 에서 Johnson 그래프. 먼저 유한체를 읽는다

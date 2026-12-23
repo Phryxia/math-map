@@ -130,6 +130,7 @@ $n+1$ 개의 극값점에서 연속함수를 [다항식 보간](polynomial-inter
 ### 다항식 부등식
 
 - [Markov 형제 부등식](markov-brothers-inequality.md)
+- [Remez 부등식](remez-inequality.md)
 
 ### 신호처리
 
