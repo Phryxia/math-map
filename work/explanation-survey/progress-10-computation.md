@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 14 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 24 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -22,6 +22,16 @@
 | context-free-grammars | 절 이름의 으로의, Chomsky 계층의 층을 고침. 정규형 예와 PCP 환원은 맞음 |
 | halting-problem | 출처 없는 연도 둘을 뺌 |
 | kleene-recursion-theorem | 같은 수다, 와의, 자리 두 곳을 고침. 고정점 없는 함수의 예와 Rice 정리 증명은 맞음 |
+| knuth-morris-pratt | 그대로. 실패 함수 값, 검색 추적, 주기 m−π(m), 오토마타 최소성 논증이 맞음 |
+| boyer-moore | 직관 표가 나쁜 글자 규칙만 쓴 것임을 적고, 좋은 접미사 표를 두 경우로 나눠 어느 실패 함수로 구하는지 고침. 표의 비교 수 15 를 다시 셈 |
+| lambda-calculus | 증명 보조 도구 문장에 붙은 1984년 책 각주를 뺌(Agda, Lean 보다 앞선 책). 출처 없는 연도 둘과 pred 구성의 이름, 절 이름의 에서의를 뺌 |
+| linear-temporal-logic | F ack 가 참인 시점을 모든 시점으로 고치고, 번역의 수용 조건이 일반화 Büchi 임을 적고, 공백성을 비어 있는지로 고침 |
+| computation-tree-logic | 상태에서의 참을 고침. AF idle 계산과 EG 알고리즘은 맞음 |
+| mcnaughton-theorem | 같은 문서를 가리키던 문장을 Büchi 오토마타 문서로 바로 적음. Rabin, 패리티 조건의 예와 여집합 구성은 맞음 |
+| p-np | P=NP 를 두 비용의 차수가 같다는 주장으로 쓴 것을 고치고, 알고리즘 부재가 정지 문제의 것임을 적음 |
+| boolean-circuits | 그대로. 세기 논증, 깊이 3, 조언 문자열, Håstad 하한이 맞음 |
+| np-completeness | 각주가 받치지 않는 Levin 의 연도를 빼고, Tseitin 변환을 같은 방법이라 쓴 것을 부분식마다 새 변수로 고침. 3SAT 분해의 할당을 다시 확인함 |
+| approximation-algorithms | 출처 없는 이름 둘을 빼고 무작위 초평면 반올림을 적음 |
 
 ## 남긴 문제
 
