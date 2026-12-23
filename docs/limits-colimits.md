@@ -125,5 +125,6 @@ $$
 - [토포스](topos-theory.md)
 - [Kan 확장](kan-extensions.md)
 - [Lawvere 이론](lawvere-theories.md)
+- [End 와 coend](ends-coends.md)
 
 #category_theory #set_theory #algebra #construction

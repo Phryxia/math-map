@@ -100,6 +100,7 @@ $C$ 에서 $D$ 로 가는 함자들을 대상으로, 자연변환들을 사상�
 - [Yoneda lemma](yoneda-lemma.md)
 - [수반](adjunctions.md)
 - [극한과 쌍대극한](limits-colimits.md)
+- [End 와 coend](ends-coends.md)
 
 ### 구조와 응용
 

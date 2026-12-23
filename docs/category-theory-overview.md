@@ -49,6 +49,7 @@ graph TD
   - [표현 가능 함자](representable-functors.md): 보편 성질로 정의한 대상을 함자의 표현으로 읽는다
 - [극한과 쌍대극한](limits-colimits.md): 곱, 당김, 쌍대곱을 하나의 보편성질로 적는다
   - [아벨 범주](abelian-categories.md): 핵과 여핵으로 상을 지목해 완전열을 원소 없이 쓰는 범주, Freyd–Mitchell 매장정리
+  - [End 와 coend](ends-coends.md): 두 자리에 같은 대상을 넣은 함자의 극한과 쌍대극한, 자연변환의 집합과 함자의 텐서곱, co-Yoneda 와 Kan 확장의 공식
 - [유도 범주](derived-categories.md): 준동형 사상(quasi-isomorphism)에 역사상을 붙여 분해와 원래 가군을 같은 대상으로 보는 범주, 삼각 구조와 유도 함자
 - [수반](adjunctions.md): 자유 구성과 망각 함자의 쌍, 단위와 쌍대단위
   - [층](sheaves.md): 국소 데이터를 이어 하나로 만드는 조건을 만족하는 전층, 줄기와 층화
@@ -57,11 +58,12 @@ graph TD
 
 ## Monad 와 대수
 
-먼저 읽을 갈래: 보편성질. 시작 문서: [Monad](monads.md).
+먼저 읽을 갈래: 보편성질. 먼저 읽을 것: [대칭군](symmetric-groups.md)(대수 개관). 시작 문서: [Monad](monads.md).
 
 - [Monad](monads.md): 수반이 남기는 자기함자와 두 자연변환
 - [Kleisli 범주와 Eilenberg–Moore 범주](kleisli-eilenberg-moore.md): monad 를 다시 수반으로 분해하는 두 방법
 - [Lawvere 이론](lawvere-theories.md): 등식 이론의 모든 항을 사상으로 모은 유한 곱 범주, 유한 곱을 보존하는 함자로서의 모형, 집합 위의 유한 monad 와의 대응
+- [Operad](operads.md): 변수가 n 개인 연산의 집합과 끼워 넣는 합성, 자기사상 operad 로 가는 사상으로서의 대수, 작은 원판 operad 와 반복 고리 공간
 
 ## 텐서범주와 응용
 

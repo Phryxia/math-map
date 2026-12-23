@@ -101,9 +101,15 @@ $\tau(a_1\ \cdots\ a_k)\tau^{-1}=(\tau(a_1)\ \cdots\ \tau(a_k))$ 이다. 켤레�
 
 ## 더 알아보기
 
+### 대수와 표현
+
 - [켤레류](conjugacy-classes.md)
 - [행렬식](determinants.md)
 - [Specht 가군](specht-modules.md)
+- [Operad](operads.md)
+
+### 확률과 알고리즘
+
 - [Poisson–Dirichlet 분포](poisson-dirichlet-distribution.md)
 - [Fisher–Yates 셔플](fisher-yates-shuffle.md)
 
