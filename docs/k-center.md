@@ -47,7 +47,7 @@ $k$-중심 문제는 NP-난해(NP-hard, NP 는 nondeterministic polynomial time)
 # 활용
 
 - 시설과 응급 서비스. 소방서나 기지국처럼 가장 먼 사용자까지의 응답 거리를 보장해야 할 때 이 목적함수를 쓴다.
-- 군집과 자료 요약. 가장 먼 점 선택은 자료점 가운데 서로 멀리 떨어진 대표를 고르는 방법으로 쓰이고, [k 평균 군집화](k-means.md)의 초기 중심을 고르는 k-means++ 의 결정적 판본에 해당한다.
+- 군집과 자료 요약. 가장 먼 점 선택은 자료점 가운데 서로 멀리 떨어진 대표를 고르는 방법으로 쓰인다. [k 평균 군집화](k-means.md)의 초기 중심을 고르는 k-means++ 는 가장 먼 점 대신, 가장 가까운 중심까지 거리의 제곱에 비례하는 확률로 다음 중심을 고른다.
 - 핵심 집합(coreset). 가장 먼 점 선택으로 고른 점들은 전체를 반경 $2\cdot\mathrm{OPT}$ 로 덮으므로, 큰 자료를 작은 대표 집합으로 줄이는 데 쓴다.
 
 [^1]: T. F. Gonzalez, "Clustering to minimize the maximum intercluster distance", Theoretical Computer Science 38 (1985), 293–306.

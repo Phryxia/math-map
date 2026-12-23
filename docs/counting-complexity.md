@@ -42,7 +42,7 @@ $$
 
 L. G. Valiant 에 따르면 성분이 $0$ 과 $1$ 인 행렬의 영구식, 곧 이분 그래프의 완전 매칭의 수는 #P-완전이다[^1].
 
-이 환원은 해 보존 환원이 아니다. 해 보존 환원이면 판정 문제인 완전 매칭의 존재가 NP-완전이 되어 $\mathrm P=\mathrm{NP}$ 가 따라 나온다. 같은 꼴로 판정은 다항시간인데 세기가 #P-완전인 문제로 DNF(disjunctive normal form) 논리식의 충족 할당의 수, 그래프의 신장 부분 숲의 수, 부분 순서의 선형 확장의 수가 있다[^2].
+이 환원은 해 보존 환원이 아니다. 해 보존 환원이면 판정 문제인 완전 매칭의 존재가 NP-완전이 되어 $\mathrm P=\mathrm{NP}$ 가 따라 나온다. 같은 꼴로 판정은 다항시간인데 세기가 #P-완전인 문제로 DNF(disjunctive normal form) 논리식의 충족 할당의 수와 그래프의 신장 부분 숲의 수가 있다. 부분 순서의 선형 확장의 수도 그렇다[^2].
 
 [평면 그래프](planar-graphs.md)에서는 완전 매칭의 수가 다항시간에 계산된다. [Kasteleyn 정리](kasteleyn-theorem.md)가 평면 그래프의 간선에 부호를 붙여 영구식을 행렬식의 꼴로 바꾼다.
 
@@ -61,7 +61,7 @@ L. G. Valiant 에 따르면 성분이 $0$ 과 $1$ 인 행렬의 영구식, 곧 �
 
 - 영구식은 이분 그래프의 완전 매칭의 수이고, 이 수의 계산이 #P-완전이라는 것이 판정과 세기가 갈리는 표준 예다.
 - [부분순서](partial-orders.md)의 선형 확장의 수는 #P-완전이다. 그래서 선형 확장의 수를 쓰는 정렬 하한과 표본 추출은 근사 세기에 기댄다.
-- [매듭 불변량](knot-invariants.md)의 [Jones 다항식](jones-polynomial.md)을 임의의 점에서 계산하는 것은 #P-난해다.
+- [매듭 불변량](knot-invariants.md)의 [Jones 다항식](jones-polynomial.md)의 값을 계산하는 것은 몇몇 특수한 점을 빼면 #P-난해다.
 - [Littlewood–Richardson 규칙](littlewood-richardson.md)의 계수 계산은 #P-완전이다. 계수가 $0$ 이 아닌지의 판정은 다항시간에 된다.
 
 [^1]: L. G. Valiant, "The complexity of computing the permanent", Theoretical Computer Science 8 (1979), 189–201. #P 의 정의와 #SAT 의 완전성은 L. G. Valiant, "The complexity of enumeration and reliability problems", SIAM Journal on Computing 8 (1979), 410–421.
