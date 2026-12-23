@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 34 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 44 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -42,6 +42,16 @@
 | b-trees | 정의 절의 발표 연도 문장을 빼고 각주를 정의에 담음 |
 | binary-heaps | 최소 힙의 힙 정렬이 내림차순이 된다는 것과 오름차순의 최대 힙을 적음 |
 | binomial-heaps | 정의 절의 제안 연도 문장을 빼고 각주를 정의에 담음 |
+| fibonacci-heaps | 정의 절의 제안 연도 문장을 빼고, 키 감소의 퍼텐셜 변화를 새로 붙는 표시까지 넣어 4−c 로 셈 |
+| interval-trees | 고칠 곳 없음 |
+| k-d-trees | 정의 절의 제안 연도 문장을 뺌 |
+| barnes-hut-algorithm | 직관 절의 수치를 다시 계산해 맞음을 확인함, 고칠 곳 없음 |
+| leftist-heaps | 정의 절의 제안 연도 문장을 빼고, 자식을 바꾸는 이유를 부분 트리 크기에서 오른쪽 끝 경로 길이로 고침 |
+| modal-mu-calculus | 고칠 곳 없음 |
+| bisimulation | 고칠 곳 없음 |
+| pairing-heaps | 정의 절의 제안 연도 문장을 뺌 |
+| persistent-data-structures | 1989 년 논문이 합류 영속까지 정했다고 한 문장을 빼고 각주를 부분 영속과 완전 영속에만 담음 |
+| constraint-satisfaction-problems | 다수 연산이 다형사상일 때 판정하는 국소 일관성을 쌍과 셋째 변수의 검사로 고침 |
 
 ## 남긴 문제
 
