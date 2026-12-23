@@ -47,7 +47,7 @@ function mergeSort(a: number[]): number[] {
 
 ## 무작위 quicksort
 
-**무작위 quicksort(randomized quicksort)** 는 원소 하나를 균등한 확률로 골라 기준(pivot)으로 삼고, 나머지 원소를 기준과 한 번씩 비교해 기준보다 작은 것과 큰 것으로 가른 뒤 두 무리를 재귀로 정렬한다. Hoare 가 1962 년에 제안했다[^2]. $(3,1,2)$ 에서 기준으로 $2$ 가 뽑히면 $3$ 과 $1$ 을 기준과 한 번씩 비교해 $(1)$ 과 $(3)$ 으로 가르고, 비교 $2$ 번으로 끝난다.
+**무작위 quicksort(randomized quicksort)** 는 원소 하나를 균등한 확률로 골라 기준(pivot)으로 삼고, 나머지 원소를 기준과 한 번씩 비교해 기준보다 작은 것과 큰 것으로 가른 뒤 두 무리를 재귀로 정렬한다[^2]. $(3,1,2)$ 에서 기준으로 $2$ 가 뽑히면 $3$ 과 $1$ 을 기준과 한 번씩 비교해 $(1)$ 과 $(3)$ 으로 가르고, 비교 $2$ 번으로 끝난다.
 
 ```typescript
 function quicksort(a: number[]): number[] {
