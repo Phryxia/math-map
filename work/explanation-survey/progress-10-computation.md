@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 24 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 34 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -32,6 +32,16 @@
 | boolean-circuits | 그대로. 세기 논증, 깊이 3, 조언 문자열, Håstad 하한이 맞음 |
 | np-completeness | 각주가 받치지 않는 Levin 의 연도를 빼고, Tseitin 변환을 같은 방법이라 쓴 것을 부분식마다 새 변수로 고침. 3SAT 분해의 할당을 다시 확인함 |
 | approximation-algorithms | 출처 없는 이름 둘을 빼고 무작위 초평면 반올림을 적음 |
+| counting-complexity | 각주 하나가 세 예를 받치던 문장을 나누고, Jones 다항식 판정을 특수한 점을 뺀 #P-난해로 고침 |
+| fagin-theorem | 출처 없는 이분법 증명자 이름을 빼고 제약 만족 문제와의 관계만 남김 |
+| immerman-vardi-theorem | 너비 우선 탐색의 관계 R_i 가 가리키는 길이를 i-1 이하로 고침 |
+| k-center | k-means++ 를 가장 먼 점 선택의 결정적 판본이라 한 틀린 문장을 거리 제곱 비례 표집으로 고침 |
+| parameterized-complexity | 출처 없는 Nemhauser–Trotter 이름을 뺌 |
+| exponential-time-hypothesis | 고칠 곳 없음 |
+| balanced-binary-search-trees | 높이를 노드 수로 셀 때의 초기값을 N(1)=1, N(2)=2 와 F_(h+2)-1 로 맞추고, splay 분할상환의 시작 트리를 노드 n 개로 고침 |
+| b-trees | 정의 절의 발표 연도 문장을 빼고 각주를 정의에 담음 |
+| binary-heaps | 최소 힙의 힙 정렬이 내림차순이 된다는 것과 오름차순의 최대 힙을 적음 |
+| binomial-heaps | 정의 절의 제안 연도 문장을 빼고 각주를 정의에 담음 |
 
 ## 남긴 문제
 
