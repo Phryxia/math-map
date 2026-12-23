@@ -2,7 +2,7 @@
 
 # 개요
 
-**Immerman–Vardi 정리(Immerman–Vardi theorem)** 는 선형순서가 주어진 유한 구조에서, 다항 시간에 판정되는 성질이 [1차 논리](first-order-logic.md)에 "같은 규칙을 더 바뀌지 않을 때까지 되풀이한다" 는 연산을 더한 논리로 적히는 성질과 정확히 같다는 정리다. 그래프에서 점 $s$ 에서 점 $t$ 로 가는 길이 있는지는 너비 우선 탐색으로 다항 시간에 판정되지만 1차 문장으로는 적히지 않는다. 이 정리는 그 탐색의 한 단계를 1차 논리식으로 적고 되풀이 연산을 붙이면 다항 시간 계산이 모두 이렇게 적힘을 보여, 복잡도 부류 P 를 논리식의 꼴로 정한다.
+**Immerman–Vardi 정리(Immerman–Vardi theorem)** 는 선형순서가 주어진 유한 구조에서, 다항 시간에 판정되는 성질이 [1차 논리](first-order-logic.md)에 "같은 규칙을 더 바뀌지 않을 때까지 되풀이한다" 는 연산을 더한 논리로 적히는 성질과 정확히 같다는 정리다. 그래프에서 점 $s$ 에서 점 $t$ 로 가는 길이 있는지는 너비 우선 탐색으로 다항 시간에 판정되지만 1차 문장으로는 적히지 않는다. 너비 우선 탐색의 한 단계는 1차 논리식으로 적히고, 여기에 되풀이 연산을 붙이면 길 찾기가 적힌다. 이 정리는 다항 시간에 판정되는 성질이 모두 이렇게 적힌다는 것을 보여, 복잡도 부류 P 를 논리식의 꼴로 정한다.
 
 # 직관
 
@@ -20,13 +20,13 @@ $R_0=\varnothing$ 에서 시작하면 $R_1$ 은 $(x,x)$ 다섯 쌍, $R_2$ 는 �
 
 ## 최소 고정점
 
-관계 변수 $R$ 가 부정 기호 안에 나타나지 않는 1차 논리식 $\varphi(R,\bar x)$ 를 $R$ 에 대해 **양(positive)** 이라 한다. 유한 구조 $\mathcal A$ 에서 이런 $\varphi$ 는 관계에 관계를 대응시키는 사상
+직관 절의 되풀이가 멈춘 것은 $R_i$ 가 커지기만 했기 때문이다. 규칙이 관계를 줄이기도 하면 값이 오락가락해 멈추지 않을 수 있으므로, 커지기만 하게 하는 문법 조건을 둔다. 관계 변수 $R$ 가 부정 기호 안에 나타나지 않는 1차 논리식 $\varphi(R,\bar x)$ 를 $R$ 에 대해 **양(positive)** 이라 한다. 유한 구조 $\mathcal A$ 에서 이런 $\varphi$ 로 관계 $S$ 를 다음 관계로 보내는 사상을 정의한다.
 
 $$
 F_\varphi(S)=\bigl\lbrace\bar a:\mathcal A\models\varphi(S,\bar a)\bigr\rbrace
 $$
 
-을 주고, $S\subseteq S'$ 이면 $F_\varphi(S)\subseteq F_\varphi(S')$ 이다. 그래서 $\varnothing\subseteq F_\varphi(\varnothing)\subseteq F_\varphi^2(\varnothing)\subseteq\cdots$ 는 늘어나는 열이고, 원소가 $n$ 개이고 $\bar x$ 가 $k$ 개의 변수이면 $n^k$ 단계 안에 멈춘다. 멈춘 관계가 $F_\varphi$ 의 **최소 고정점(least fixed point)** 이다. 직관 절의 $R_i$ 는 $\varphi(R,x,y)=x=y\vee\exists z(R(x,z)\wedge Ezy)$ 에 대한 $F_\varphi^i(\varnothing)$ 이고 최소 고정점은 $R_4$ 다.
+$R$ 이 부정 안에 없으므로 $S\subseteq S'$ 이면 $F_\varphi(S)\subseteq F_\varphi(S')$ 이다. 그래서 $\varnothing\subseteq F_\varphi(\varnothing)\subseteq F_\varphi^2(\varnothing)\subseteq\cdots$ 는 늘어나는 열이다. 원소가 $n$ 개이고 $\bar x$ 가 $k$ 개의 변수이면 관계는 $k$ 순서쌍 $n^k$ 개의 부분집합이라, 커지기만 하는 열은 $n^k$ 단계 안에 멈춘다. 멈춘 관계가 $F_\varphi$ 의 **최소 고정점(least fixed point)** 이다. 직관 절의 $R_i$ 는 $\varphi(R,x,y)=x=y\vee\exists z(R(x,z)\wedge Ezy)$ 에 대한 $F_\varphi^i(\varnothing)$ 이고 최소 고정점은 $R_4$ 다.
 
 ## 최소 고정점 논리
 
@@ -34,7 +34,7 @@ $$
 
 ## 순서 있는 구조
 
-언어에 이항 관계 기호 $\lt$ 가 있고 모든 구조에서 $\lt$ 가 원소 전체의 선형순서로 해석되면 그 구조들을 **순서 있는 구조(ordered structure)** 라 한다. 구조를 Turing 기계에 입력으로 줄 때 원소를 적는 순서가 이 선형순서다.
+언어에 이항 관계 기호 $\lt$ 가 있고 모든 구조에서 $\lt$ 가 원소 전체의 선형순서로 해석되면 그 구조들을 **순서 있는 구조(ordered structure)** 라 한다. 구조를 Turing 기계에 입력으로 줄 때 원소를 적는 순서가 이 선형순서다. 아래 정리의 증명에서 기계의 계산을 시각 순으로 적으려면 "다음 시각" 을 논리식으로 정의해야 하고, 그 정의에 이 순서가 쓰인다.
 
 # 성질
 
@@ -58,13 +58,13 @@ $\mathrm{P}\subseteq\mathrm{FO}(\mathrm{LFP})$ 는 [Fagin 정리](fagin-theorem.
 
 ## P 와 NP
 
-순서 있는 유한 구조에서 Fagin 정리와 이 정리를 합치면 다음이 나온다.
+Fagin 정리는 NP 가 관계 존재 한정사를 앞에 둔 2차 논리, 곧 존재 2차 논리(existential second-order logic) $\exists\mathrm{SO}$ 로 적히는 성질과 같다는 정리다. 순서 있는 유한 구조에서 Fagin 정리와 이 정리를 합치면 다음이 나온다.
 
 $$
 \mathrm{P}=\mathrm{NP}\iff\mathrm{FO}(\mathrm{LFP})=\exists\mathrm{SO}
 $$
 
-[P 대 NP 문제](p-np.md)가 두 논리의 표현력이 같은지의 물음과 같아진다.
+그래서 [P 대 NP 문제](p-np.md)는 두 논리가 같은 성질을 적는지와 같은 물음이다.
 
 # 활용
 
@@ -78,7 +78,7 @@ $$
 
 [^3]: L. Libkin, *Elements of Finite Model Theory*, Springer (2004), 10 장과 11 장.
 
-[^4]: Y. Gurevich, *Logic and the challenge of computer science*, in E. Börger (ed.), *Current Trends in Theoretical Computer Science*, Computer Science Press (1988), 1–57. 열린 문제로서의 서술은 Libkin 의 책 11 장.
+[^4]: Y. Gurevich, *Logic and the challenge of computer science*, in E. Börger (ed.), *Current Trends in Theoretical Computer Science*, Computer Science Press (1988), 1–57. 열린 문제로서의 서술은 Libkin 의 책 10.7 절.
 
 # 연관 문서
 

@@ -55,7 +55,7 @@ graph TD
 - [유한 확률 공간](probability.md): 표본공간, 사건, 확률측도
   - [Bayes 정리](bayes.md): 조건부확률의 역전
     - [Monty Hall 문제](monty-hall-problem.md): 진행자가 염소 문을 연 뒤 바꾸면 2/3 로 이기는 문제, 진행자의 선호 q 와 승률 1/(1+q), 모르고 연 경우의 1/2, 문이 n 개인 경우
-    - [두 봉투 문제](two-envelope-problem.md): 두 배가 든 봉투로 바꾸면 5/4 배라는 논증이 틀리는 자리, 반반 가정의 불가능, 기댓값이 무한인 분포의 11/10 배와 무작위 문턱 전략
+    - [두 봉투 문제](two-envelope-problem.md): 두 배가 든 봉투로 바꾸면 5/4 배를 얻는다는 논증의 오류, 반반 가정의 불가능, 기댓값이 무한인 분포의 11/10 배와 무작위 문턱 전략
   - [Dutch book 정리](dutch-book-theorem.md): 사건마다 매긴 내기 값으로 반드시 잃는 내기 묶음이 없는 것과 그 값이 확률분포에서 오는 것의 동치, Farkas 논법, 조건부 값과 엄격한 정합성, 유한 가법성
     - [시점 간 Dutch book 정리](diachronic-dutch-book.md): 미리 밝힌 갱신 규칙이 조건화가 아니면 오늘과 내일의 거래로 반드시 잃게 하는 구성, 손실 P(E)(q−r), 조건화의 정합성과 반영 원리
   - [생일 문제](birthday-problem.md): 무작위로 뽑은 값이 처음 겹치는 시점, 약 √N 번에서 충돌 확률이 절반을 넘는 계산과 해시 충돌
@@ -83,7 +83,7 @@ graph TD
   - [감마분포](gamma-distribution.md): 지수 대기시간 여러 개의 합, 합의 가법성과 비의 베타분포
     - [베타분포](beta-distribution.md): 모르는 확률에 대한 분포, 이항 관측의 켤레 사전분포와 균등분포의 순서통계량
   - [Pareto 분포](pareto-distribution.md): 문턱의 두 배를 넘을 확률이 문턱과 무관한 거듭제곱 꼬리 분포, 로그가 지수분포를 따르는 것, 문턱 위의 분포, 꼬리 지수와 적률, 상위 비율의 몫과 80/20, 최댓값과 꼬리 지수의 추정
-    - [Zipf 법칙](zipf-law.md): n 번째로 큰 값이 n 에 반비례한다는 경험 법칙, 일반화 조화수로 정규화한 Zipf 분포, Pareto 꼬리에서 순위로 바꾸는 계산, 선호 연결과 무작위 타자 같은 설명 모형
+    - [Zipf 법칙](zipf-law.md): n 번째로 큰 값이 n 에 반비례한다는 경험 법칙, 일반화 조화수로 정규화한 Zipf 분포, Pareto 표본의 크기를 순위의 함수로 다시 써서 지수 s = 1/α 를 얻는 계산, 이 순위 법칙이 어디서 생기는지 설명하는 선호 연결 모형과 글자를 무작위로 쳐서 만든 글
 - [순서통계량](order-statistics.md): 표본을 늘어놓은 k 번째 값의 분포, 역변환에 의한 환원, 지수 간격, 표본 분위수의 정규 극한과 최댓값의 Gumbel 극한
   - [극값 분포](extreme-value-distributions.md): 최댓값의 극한으로 나오는 Gumbel, Fréchet, Weibull 세 꼴, 최대 안정성과 Poisson 근사, 끌림 영역
     - [일반화 Pareto 분포](generalized-pareto-distribution.md): 높은 문턱을 넘은 양의 극한분포, 문턱 안정성과 일차 평균 초과량, Pickands–Balkema–de Haan 정리와 문턱 초과 방법
