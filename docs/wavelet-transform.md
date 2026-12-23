@@ -110,5 +110,6 @@ $$
 ## 더 알아보기
 
 - [리프팅 구성](lifting-scheme.md)
+- [웨이블릿 패킷](wavelet-packets.md)
 
 #signal_processing #functional_analysis #analysis

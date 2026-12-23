@@ -167,4 +167,8 @@ Monte Carlo 추정의 표준오차는 표본표준편차를 $n$ 의 제곱근으
 - [Wigner 반원법칙](wigner-semicircle.md)
 - [Stein 방법](stein-method.md)
 
+### 다른 분야
+
+- [Erdős–Kac 정리](erdos-kac-theorem.md)
+
 #probability #statistics #measure_theory #theorem

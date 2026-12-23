@@ -103,5 +103,6 @@ $$
 ## 더 알아보기
 
 - [매끄러운 수](smooth-numbers.md)
+- [Erdős–Kac 정리](erdos-kac-theorem.md)
 
 #number_theory #analysis
