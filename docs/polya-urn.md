@@ -143,5 +143,6 @@ $$
 ## 더 알아보기
 
 - [Dirichlet 과정](dirichlet-process.md)
+- [Barabási–Albert 모형](barabasi-albert-model.md)
 
 #probability #statistics

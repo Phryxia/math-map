@@ -88,5 +88,6 @@ $p_k$ 가 $k^{-\gamma}$ 에 비례하고 $2\lt\gamma\le 3$ 이면 $\mathbb E\lbr
 ## 더 알아보기
 
 - [네트워크 위의 감염 모형](network-epidemics.md)
+- [Barabási–Albert 모형](barabasi-albert-model.md)
 
 #combinatorics #probability #graph_theory
