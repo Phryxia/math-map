@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 44 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 54 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -52,6 +52,16 @@
 | pairing-heaps | 정의 절의 제안 연도 문장을 뺌 |
 | persistent-data-structures | 1989 년 논문이 합류 영속까지 정했다고 한 문장을 빼고 각주를 부분 영속과 완전 영속에만 담음 |
 | constraint-satisfaction-problems | 다수 연산이 다형사상일 때 판정하는 국소 일관성을 쌍과 셋째 변수의 검사로 고침 |
+| counting-csp-dichotomy | 고칠 곳 없음 |
+| local-consistency | 고칠 곳 없음 |
+| polynomial-hierarchy | 정의 절의 도입 연도 문장을 빼고, 출처 없는 정리 이름 대신 BPP 가 둘째 층에 드는 이유를 적음 |
+| post-correspondence-problem | 예의 해와 첫 도미노 조건을 다시 확인함, 고칠 곳 없음 |
+| comparison-sorting | 정의 절의 제안 연도 문장을 뺌 |
+| binary-search | 예의 세 질의를 다시 따라가 맞음을 확인함, 고칠 곳 없음 |
+| kolmogorov-complexity | 대칭 정보가 상수 오차로 성립하는 조건을 바로잡고, 출처 없는 정리 이름을 빼고, 압축 논법의 예를 소수가 무한히 많다는 증명으로 바꿈 |
+| master-theorem | 고칠 곳 없음 |
+| closest-pair-of-points | 정의 절의 제안 연도 문장을 뺌 |
+| karatsuba-multiplication | 고칠 곳 없음 |
 
 ## 남긴 문제
 
