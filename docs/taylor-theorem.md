@@ -134,6 +134,7 @@ $$
 - [멱급수](power-series.md)
 - [Stirling 공식](stirling-formula.md)
 - [Budan–Fourier 정리](budan-fourier-theorem.md)
+- [Landau–Kolmogorov 부등식](landau-kolmogorov-inequality.md)
 - [듀레이션](bond-duration.md)
 
 #analysis #computation #optimization

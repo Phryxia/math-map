@@ -88,6 +88,7 @@ graph TD
   - [RSA 암호](rsa-cryptosystem.md)(Rivest–Shamir–Adleman): 두 소수의 곱을 공개하고 소인수를 비밀로 두는 공개키 암호와 서명
   - [격자](lattices.md): 실벡터공간의 이산 부분군과 그 기본 영역의 부피
     - [Hermite 표준형](hermite-normal-form.md): 정수 행렬에 행 연산만 해서 얻는 계단 꼴, 격자마다 하나로 정해지는 기저, 두 생성계가 같은 격자를 만드는지와 소속의 판정
+    - [Blichfeldt 정리](blichfeldt-theorem.md): 넓이 A 인 도형을 옮겨 격자점을 ⌈A⌉ 개 이상 담는 정리, 단위 정사각형으로 잘라 겹쳐 모으는 증명, Minkowski 정리의 유도
 - [타원곡선](elliptic-curves.md): 세제곱 곡선 위의 점이 이루는 아벨군과 그 군에서의 이산로그
 - [Pollard p − 1 방법](pollard-p-minus-1.md): 작은 소수들의 곱 k 로 aᵏ − 1 과 n 의 최대공약수를 구해 p − 1 이 매끄러운 소인수 p 를 찾는다. 둘째 단계와 강한 소수
   - [Williams p + 1 방법](williams-p-plus-1.md): 판별식이 비잉여인 Lucas 수열 Vₖ − 2 와 n 의 최대공약수로 p + 1 이 매끄러운 소인수 p 를 찾는다
