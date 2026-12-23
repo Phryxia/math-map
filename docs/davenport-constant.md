@@ -50,7 +50,7 @@ $$
 P_j(x_1,\dots,x_n)=\sum_{i=1}^{n}a_{ij}\thinspace x_i^{\thinspace p-1}
 $$
 
-차수의 합이 $r(p-1)\lt n$ 이고 $0$ 이 공통근이므로, [조합적 영점 정리](combinatorial-nullstellensatz.md) 문서의 Chevalley–Warning 정리(Chevalley–Warning theorem)로 $0$ 이 아닌 공통근 $x$ 가 있다. $x_i^{\thinspace p-1}$ 은 $x_i\ne 0$ 이면 $1$ 이고 $x_i=0$ 이면 $0$ 이다. 그래서 $x_i\ne 0$ 인 첨자의 집합을 $I$ 라 하면 $a_i$ 를 $i\in I$ 에 대해 더한 값이 $0$ 이다.
+차수의 합이 $r(p-1)\lt n$ 이고 $0$ 이 공통근이므로, [Chevalley–Warning 정리](chevalley-warning-theorem.md)로 $0$ 이 아닌 공통근 $x$ 가 있다. $x_i^{\thinspace p-1}$ 은 $x_i\ne 0$ 이면 $1$ 이고 $x_i=0$ 이면 $0$ 이다. 그래서 $x_i\ne 0$ 인 첨자의 집합을 $I$ 라 하면 $a_i$ 를 $i\in I$ 에 대해 더한 값이 $0$ 이다.
 
 Olson 은 모든 Abel $p$ 군과 계수(rank)가 $2$ 이하인 모든 Abel 군에서 $D(G)=D^\ast(G)$ 임을 보였다[^1]. 계수가 $4$ 이상인 군 가운데는 $D(G)\gt D^\ast(G)$ 인 것이 있다[^2].
 
@@ -58,7 +58,7 @@ Olson 은 모든 Abel $p$ 군과 계수(rank)가 $2$ 이하인 모든 Abel 군�
 
 원소들의 위수의 최소공배수를 $G$ 의 지수(exponent) $\exp(G)$ 라 한다. $G$ 의 원소 $\ell$ 개마다 길이가 정확히 $\exp(G)$ 인 영합 부분열이 있는 가장 작은 $\ell$ 을 $s(G)$ 라 한다.
 
-조합적 영점 정리 문서의 Erdős–Ginzburg–Ziv 정리(Erdős–Ginzburg–Ziv theorem)가 $s(\mathbb Z/n)=2n-1$ 이고, 이는 $D(\mathbb Z/n)+n-1$ 과 같다. Gao 는 길이가 정확히 $\lvert G\rvert$ 인 영합 부분열을 요구한 문턱이 모든 유한 Abel 군에서 $D(G)+\lvert G\rvert-1$ 과 같음을 보였다.
+[조합적 영점 정리](combinatorial-nullstellensatz.md) 문서의 Erdős–Ginzburg–Ziv 정리(Erdős–Ginzburg–Ziv theorem)가 $s(\mathbb Z/n)=2n-1$ 이고, 이는 $D(\mathbb Z/n)+n-1$ 과 같다. Gao 는 길이가 정확히 $\lvert G\rvert$ 인 영합 부분열을 요구한 문턱이 모든 유한 Abel 군에서 $D(G)+\lvert G\rvert-1$ 과 같음을 보였다.
 
 # 활용
 

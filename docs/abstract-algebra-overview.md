@@ -165,6 +165,7 @@ graph TD
 - [정규 확대](normal-extensions.md): 기약다항식의 근을 모두 포함하는 확대, 분해체 판정과 정규 폐포, 정규성이 탑에서 전이되지 않는 예
 - [원시원소 정리](primitive-element-theorem.md): 유한 분리 확대가 원소 하나로 생성된다는 정리, 중간체가 유한개라는 판정과 비분리 확대의 반례
 - [유한체](finite-fields.md): 원소 개수가 소수 거듭제곱인 체의 존재와 유일성, 곱셈군의 순환성
+  - [Chevalley–Warning 정리](chevalley-warning-theorem.md): 차수의 합이 변수 수보다 작은 유한체 위 연립방정식의 공통근 개수가 표수의 배수라는 정리, a^(q−1) 로 센 지시 다항식의 합, Warning 의 둘째 정리와 준대수적 닫힘
   - [대수적 폐포](algebraic-closure.md): 모든 다항식의 근을 담는 가장 작은 대수적 확대, Zorn 보조정리에 의한 존재와 동형을 빼고의 유일성
     - [Puiseux 급수](puiseux-series.md): 분수 지수 급수의 체가 표수 0 에서 k((t)) 의 대수적 폐포라는 Newton–Puiseux 정리, Newton 다각형으로 근의 첫 항을 고르는 알고리즘, 순환 Galois 군, 표수 p 의 Artin–Schreier 반례. 먼저 형식적 Laurent 급수와 Newton 다각형(정수론 개관)을 읽는다
       - [Hahn 급수](hahn-series.md): 지주가 정렬된 실수·유리수 지수 급수의 체, 곱셈 계수의 유한성, Neumann 보조정리로 만드는 역원, 대수적으로 닫힌 체와 나눗셈이 되는 값군일 때의 대수적 닫힘, 표수 p 의 Artin–Schreier 근, 실폐체가 되는 순서. 먼저 서수를 읽는다

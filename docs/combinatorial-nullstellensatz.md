@@ -82,7 +82,7 @@ $\lvert A\rvert+\lvert B\rvert\gt p$ 이면 모든 $c$ 에서 $A$ 와 $c-B$ 의 
 
 ## Chevalley 정리
 
-**Chevalley 정리(Chevalley's theorem)** 는 위수 $q$ 의 [유한체](finite-fields.md) $\mathbb F_q$ 위의 $n$ 변수 다항식 $P_1,\dots,P_m$ 의 차수의 합이 $n$ 보다 작고 $0$ 이 공통근이면, $0$ 이 아닌 공통근이 존재한다는 정리다[^3]. E. Warning 은 같은 조건에서 공통근의 개수가 표수의 배수라는 것을 증명했고, 둘을 합쳐 Chevalley–Warning 정리(Chevalley–Warning theorem)라 부른다.
+**Chevalley 정리(Chevalley's theorem)** 는 위수 $q$ 의 [유한체](finite-fields.md) $\mathbb F_q$ 위의 $n$ 변수 다항식 $P_1,\dots,P_m$ 의 차수의 합이 $n$ 보다 작고 $0$ 이 공통근이면, $0$ 이 아닌 공통근이 존재한다는 정리다[^3]. E. Warning 은 같은 조건에서 공통근의 개수가 표수의 배수라는 것을 증명했고, 둘을 합쳐 [Chevalley–Warning 정리](chevalley-warning-theorem.md)라 부른다.
 
 증명의 요지. 공통근이 $0$ 뿐이라 가정하고 다음 다항식 $f$ 를 둔다.
 
