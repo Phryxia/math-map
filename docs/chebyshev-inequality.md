@@ -58,6 +58,6 @@ $n\to\infty$ 이면 우변이 $0$ 으로 가므로 약한 [큰 수의 법칙](la
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Gauss 부등식](gauss-inequality.md)
 
 #probability #statistics #combinatorics

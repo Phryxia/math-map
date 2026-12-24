@@ -129,6 +129,7 @@ graph TD
 
 - [Markov 부등식](markov-inequality.md): 음이 아닌 확률변수가 평균의 t 배 이상일 확률이 1/t 이하, 등호 조건, 증가함수와의 합성으로 얻는 [Chebyshev 부등식](chebyshev-inequality.md)과 [Chernoff 한계](chernoff-bound.md), 첫째 적률 방법
   - [Chebyshev 부등식](chebyshev-inequality.md): 평균에서 표준편차의 k 배 이상 떨어질 확률이 1/k² 이하, 등호를 이루는 세 점 분포, 표본평균과 약한 큰 수의 법칙, 둘째 적률 방법
+    - [Gauss 부등식](gauss-inequality.md): 단봉 분포가 최빈값에서 λτ 이상 떨어질 확률이 4/(9λ²) 이하, 균등분포들의 섞음으로 쓰는 단봉 분포, 이차식으로 꼬리를 누르는 증명과 두 경우의 등호, Chebyshev 부등식의 4/9 배
   - [Chernoff 한계](chernoff-bound.md): 적률생성함수에 Markov 부등식을 써서 얻는 꼬리 상한, 독립합에서 지수적으로 줄어드는 확률, Bernoulli 합의 KL divergence 지수와 곱셈 꼴
 - [집중부등식](concentration-inequalities.md): 유한 표본에서 평균을 벗어날 확률의 지수적 상한
   - [Khintchine 부등식](khintchine-inequality.md): 무작위 부호 합의 $L^p$ 노름이 계수의 $\ell^2$ 노름과 동등, 최적 상수와 Gauss 비교

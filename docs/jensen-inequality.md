@@ -128,5 +128,6 @@ $$
 ## 더 알아보기
 
 - [기대효용](expected-utility.md)
+- [Hadwiger–Finsler 부등식](hadwiger-finsler-inequality.md)
 
 #probability #analysis #optimization #measure_theory
