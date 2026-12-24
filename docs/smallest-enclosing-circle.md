@@ -63,7 +63,7 @@ N. Megiddo 는 점의 일정 비율을 답에 영향이 없다고 판정해 버�
 
 - 시설 하나의 배치. 가장 먼 고객까지의 거리를 최소로 하는 자리를 찾는 1-중심 문제가 이 문제다.
 - 충돌 판정. 물체를 감싸는 원이나 구를 먼저 비교해 서로 먼 물체 쌍을 걸러 낸다.
-- 일반화. Welzl 의 논법은 $d$ 차원의 최소 외접구에서 받치는 점이 $d+1$ 개 이하라는 것만 쓰므로 그대로 확장된다. M. Sharir 와 Welzl 은 이 구조를 LP(linear programming) 형 문제(LP-type problem)로 묶어 같은 기대 선형 시간을 얻었다.
+- 일반화. Welzl 의 논법은 $d$ 차원의 최소 외접구에서 받치는 점이 $d+1$ 개 이하라는 것만 쓰므로 그대로 확장된다. 이 구조를 LP(linear programming) 형 문제(LP-type problem)로 묶으면 같은 논법으로 기대 선형 시간을 얻는다.
 
 [^1]: E. Welzl, "Smallest enclosing disks (balls and ellipsoids)", in New Results and New Trends in Computer Science, Lecture Notes in Computer Science 555 (1991), 359–370.
 [^2]: N. Megiddo, "Linear-time algorithms for linear programming in R³ and related problems", SIAM Journal on Computing 12 (1983), 759–776.

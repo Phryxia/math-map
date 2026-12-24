@@ -26,7 +26,7 @@ $$
 \min\ \sum_{S\in\mathcal S}c_Sx_S\quad\text{s.t.}\quad\sum_{S\ni e}x_S\ge 1\ \ \forall e\in U,\qquad x_S\in\lbrace 0,1\rbrace
 $$
 
-- 판정 판본은 "집합 $k$ 개 이하로 된 덮개가 있는가" 이고, R. M. Karp 가 [NP-완전](np-completeness.md)(NP 는 nondeterministic polynomial time)임을 보인 21 개 문제 가운데 하나다[^1].
+- 판정 판본은 "집합 $k$ 개 이하로 된 덮개가 있는가" 이고, [NP-완전](np-completeness.md)(NP 는 nondeterministic polynomial time)이다[^1].
 - 원소마다 그 원소를 포함하는 집합의 수를 빈도(frequency)라 하고, 그 최댓값을 $f$ 로 쓴다. 집합 크기의 최댓값은 $d$ 로 쓴다. 직관의 예에서 원소 $1$ 은 $A$ 와 $C$ 에 들어 빈도가 $2$ 이고 $f=2$, $d=4$ 다.
 - **적중 집합 문제(hitting set problem)** 는 모든 $S\in\mathcal S$ 와 만나는 가장 작은 $H\subseteq U$ 를 찾는 문제다. 원소와 집합의 역할을 바꾸면 집합 덮개 문제와 같다. 직관의 예에서 $\lbrace 1,4\rbrace$ 는 $A$, $B$, $C$ 와 모두 만나는 적중 집합이다.
 - **최대 덮기 문제(maximum coverage problem)** 는 집합 수를 $k$ 로 고정하고 덮이는 원소 수를 최대화하는 문제다. 직관의 예에서 $k=1$ 이면 원소 넷을 덮는 $C$ 가 답이다.
@@ -102,8 +102,8 @@ I. Dinur 와 D. Steurer 는 같은 하한을 $\mathrm P\ne\mathrm{NP}$ 가정만
 
 - 정점 덮개. $f=2$ 인 집합 덮개이므로 빈도 근사가 LP 반올림의 2-근사가 된다.
 - [정수계획법](integer-programming.md)의 모형화. 집합 덮개는 0-1 변수와 덮임 제약 하나로 쓰이는 정수계획의 기본 꼴이고, 승무원 배정과 시설 배치가 이 꼴로 모형화된다.
-- 기하적 집합 덮개. 집합들이 [VC 차원](vc-dimension.md)(Vapnik–Chervonenkis dimension)이 유한한 범위 공간(range space)을 이루면 $\varepsilon$-그물($\varepsilon$-net)을 써서 $O(\log\mathrm{OPT})$ 근사가 나온다(Brönnimann–Goodrich).
-- 부분모듈 덮개. 덮이는 원소 수를 일반 단조 부분모듈 함수로 바꾼 문제에서도 탐욕 알고리즘이 조화수 꼴의 근사비를 준다(Wolsey).
+- 기하적 집합 덮개. 집합들이 [VC 차원](vc-dimension.md)(Vapnik–Chervonenkis dimension)이 유한한 범위 공간(range space)을 이루면 $\varepsilon$-그물($\varepsilon$-net)을 써서 $O(\log\mathrm{OPT})$ 근사가 나온다.
+- 부분모듈 덮개. 덮이는 원소 수를 일반 단조 부분모듈 함수로 바꾼 문제에서도 탐욕 알고리즘이 조화수 꼴의 근사비를 준다.
 
 [^1]: R. M. Karp, "Reducibility among combinatorial problems", in *Complexity of Computer Computations* (1972), 85–103.
 [^2]: D. S. Johnson, "Approximation algorithms for combinatorial problems", Journal of Computer and System Sciences 9 (1974), 256–278.

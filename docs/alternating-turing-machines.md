@@ -46,7 +46,7 @@ $$
 \mathrm{ATIME}(t)\subseteq\mathrm{SPACE}(t)\subseteq\mathrm{ATIME}(t^2),\qquad \mathrm{ASPACE}(s)=\mathrm{TIME}(2^{O(s)})
 $$
 
-이다. A. K. Chandra, D. C. Kozen, L. J. Stockmeyer 가 1981 년에 교대 기계를 도입하며 증명했다[^1]. 따라서 $\mathrm{AL}=\mathrm P$, $\mathrm{AP}=\mathrm{PSPACE}$, $\mathrm{APSPACE}=\mathrm{EXPTIME}$ 이다. PSPACE 는 polynomial space, EXPTIME 은 exponential time 의 약어다.
+이다[^1]. 따라서 $\mathrm{AL}=\mathrm P$, $\mathrm{AP}=\mathrm{PSPACE}$, $\mathrm{APSPACE}=\mathrm{EXPTIME}$ 이다. PSPACE 는 polynomial space, EXPTIME 은 exponential time 의 약어다.
 
 네 포함을 따로 보인다.
 

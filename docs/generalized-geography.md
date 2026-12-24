@@ -32,7 +32,7 @@ $$
 
 ## PSPACE-완전성
 
-정리(Schaefer). $\mathrm{GG}$ 는 PSPACE-완전이다. T. J. Schaefer 가 1978 년에 증명했다[^1].
+정리(Schaefer). $\mathrm{GG}$ 는 PSPACE-완전이다[^1].
 
 증명의 요지. TQBF(true quantified Boolean formula)에서 환원한다. 논리식은 $\exists x_1\forall x_2\exists x_3\cdots\exists x_n\thinspace\varphi$ 꼴이고 $\varphi$ 는 절 $C_1,\dots,C_m$ 의 논리곱이라 해도 된다($n$ 은 홀수).
 
