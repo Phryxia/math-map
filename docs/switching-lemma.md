@@ -38,7 +38,7 @@ $\mathrm{AC}^0$(alternating circuit)은 AND 와 OR 게이트의 들어오는 변
 
 ## 스위칭 보조정리
 
-정리(Håstad). $f$ 가 폭 $w$ 이하의 DNF 이고 $\rho$ 가 $p$-무작위 제한이면 모든 $t\ge 0$ 에 대해 다음이 성립한다. J. Håstad 가 1986 년에 증명했다[^1][^2].
+정리(Håstad). $f$ 가 폭 $w$ 이하의 DNF 이고 $\rho$ 가 $p$-무작위 제한이면 모든 $t\ge 0$ 에 대해 다음이 성립한다[^1][^2].
 
 $$
 \Pr\lbrack D(f_\rho)\gt t\rbrack\le(5pw)^t
@@ -50,13 +50,13 @@ $f$ 를 CNF 로 바꾸어도 같은 부등식이 성립한다. $\neg f$ 가 폭 
 
 이 나무의 깊이가 $t$ 를 넘는 제한 $\rho$ 를 나쁜 제한이라 한다.
 
-A. Razborov 의 부호화 논증은 나쁜 제한 $\rho$ 를 자유 변수가 $t$ 개 적은 제한 $\rho'$ 와 길이 $O(t\log w)$ 비트의 보조 정보로 단사적으로 보낸다[^3]. $\rho'$ 는 깊은 경로에서 차례로 만난 항들을 참으로 만드는 값을 그 항의 자유 변수에 넣은 것이고, 보조 정보는 각 항 안에서 어느 변수를 고정했는지와 경로의 실제 답이다. 좌표 $t$ 개를 $\ast$ 에서 고정값으로 바꾸면 확률이 $\big((1-p)/(2p)\big)^t$ 배가 되므로, 나쁜 제한의 확률은 $\big(2p/(1-p)\big)^t$ 에 보조 정보의 가짓수 $(O(w))^t$ 를 곱한 값 이하다. 상수를 다듬으면 $(5pw)^t$ 가 나온다.
+부호화 논증은 나쁜 제한 $\rho$ 를 자유 변수가 $t$ 개 적은 제한 $\rho'$ 와 길이 $O(t\log w)$ 비트의 보조 정보로 단사적으로 보낸다[^3]. $\rho'$ 는 깊은 경로에서 차례로 만난 항들을 참으로 만드는 값을 그 항의 자유 변수에 넣은 것이고, 보조 정보는 각 항 안에서 어느 변수를 고정했는지와 경로의 실제 답이다. 좌표 $t$ 개를 $\ast$ 에서 고정값으로 바꾸면 확률이 $\big((1-p)/(2p)\big)^t$ 배가 되므로, 나쁜 제한의 확률은 $\big(2p/(1-p)\big)^t$ 에 보조 정보의 가짓수 $(O(w))^t$ 를 곱한 값 이하다. 상수를 다듬으면 $(5pw)^t$ 가 나온다.
 
 ## 홀짝 함수의 하한
 
 정리(Håstad). 깊이 $d$ 의 회로가 $n$ 비트 홀짝 함수를 계산하면 그 크기는 $2^{\Omega(n^{1/(d-1)})}$ 이상이다[^1]. 따라서 홀짝 함수는 $\mathrm{AC}^0$ 에 들지 않는다.
 
-$\mathrm{AC}^0$ 에 들지 않는다는 것은 M. Furst, J. Saxe, M. Sipser[^4] 와 M. Ajtai[^5] 가 먼저 각자 증명했고, 스위칭 보조정리로 크기의 지수 하한이 증명되었다.
+홀짝 함수가 $\mathrm{AC}^0$ 에 들지 않는다는 것만은 스위칭 보조정리 없이도 증명된다[^4][^5]. 스위칭 보조정리는 여기에 크기의 지수 하한을 더한다.
 
 증명의 요지. 크기 $S$ 의 회로에서 $w=\log_2 S$ 로 둔다. 먼저 $p=1/2$ 의 무작위 제한을 주면 폭이 $w$ 를 넘는 맨 아래 게이트는 높은 확률로 상수가 되어, 맨 아래 폭이 $w$ 이하가 된다.
 
@@ -75,7 +75,7 @@ $\mathrm{AC}^0$ 에 들지 않는다는 것은 M. Furst, J. Saxe, M. Sipser[^4] 
 - [NC 계층](nc-hierarchy.md)의 분리 $\mathrm{AC}^0\ne\mathrm{NC}^1$. 홀짝 함수가 $\mathrm{NC}^1$ 에 들고 $\mathrm{AC}^0$ 에는 들지 않는다는 것이 홀짝 하한에서 나온다.
 - [부울 함수의 Fourier 해석](boolean-fourier.md). Linial–Mansour–Nisan 정리로부터 $\mathrm{AC}^0$ 함수가 준다항 시간에 균등 분포 아래 학습된다는 것이 유도된다.
 - [자연 증명](natural-proofs.md). 홀짝 하한의 성질 "무작위 제한 뒤에도 상수가 되지 않는다" 는 구성적이고 넓은 성질이어서 자연 증명의 예가 된다.
-- [다항 계층](polynomial-hierarchy.md)의 신탁 분리. Furst–Saxe–Sipser 는 홀짝 함수의 상수 깊이 회로 하한이 지수 꼴이면 PSPACE(polynomial space)와 다항 계층을 분리하는 신탁(oracle)이 존재함을 보였고[^4], 홀짝 하한이 그 조건을 채운다.
+- [다항 계층](polynomial-hierarchy.md)의 신탁 분리. 홀짝 함수의 상수 깊이 회로 하한이 지수 꼴이면 PSPACE(polynomial space)와 다항 계층을 분리하는 신탁(oracle)이 존재하고[^4], 홀짝 하한이 그 조건을 채운다.
 
 [^1]: J. Håstad, "Almost optimal lower bounds for small depth circuits", Proceedings of the 18th ACM Symposium on Theory of Computing (1986), 6–20.
 [^2]: R. O'Donnell, *Analysis of Boolean Functions*, Cambridge University Press (2014), 4.4 절. 상수 5 의 꼴.

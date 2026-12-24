@@ -31,23 +31,23 @@ $$
 
 ## 대수화되는 결과
 
-S. Aaronson 과 A. Wigderson 에 따르면 모든 $A$ 와 $\tilde A$ 에 대해 $\mathrm{PSPACE}^A\subseteq\mathrm{IP}^{\tilde A}$ 이고 $\mathrm{NEXP}^A\subseteq\mathrm{MIP}^{\tilde A}$ 이다[^1]. 두 사람은 2008 년에 대수화를 정의했다.
+모든 $A$ 와 $\tilde A$ 에 대해 $\mathrm{PSPACE}^A\subseteq\mathrm{IP}^{\tilde A}$ 이고 $\mathrm{NEXP}^A\subseteq\mathrm{MIP}^{\tilde A}$ 이다[^1].
 
 직관 절대로 산술화한 다항식의 신탁 게이트 자리에 $\tilde A$ 를 넣는다. 합 검사의 마지막 단계에서 검증자가 계산하는 값은 $\tilde A$ 의 값 하나를 물어 얻는다. [MIP = NEXP 정리](mip-nexp.md)(multi-prover interactive proofs, nondeterministic exponential time)의 증명도 같은 자리에 $\tilde A$ 를 넣어 성립한다.
 
 ## P 대 NP 의 장벽
 
-S. Aaronson 과 A. Wigderson 에 따르면 신탁 $A$ 와 확장 $\tilde A$ 가 있어서 $\mathrm{NP}^{\tilde A}\subseteq\mathrm P^A$ 이다. 또 신탁 $B$ 와 확장 $\tilde B$ 가 있어서 $\mathrm{NP}^B\not\subseteq\mathrm P^{\tilde B}$ 이다[^1].
+신탁 $A$ 와 확장 $\tilde A$ 가 있어서 $\mathrm{NP}^{\tilde A}\subseteq\mathrm P^A$ 이다. 또 신탁 $B$ 와 확장 $\tilde B$ 가 있어서 $\mathrm{NP}^B\not\subseteq\mathrm P^{\tilde B}$ 이다[^1].
 
 첫째는 $A$ 를 PSPACE(polynomial space)-완전 언어로, $\tilde A$ 를 그 다중선형 확장으로 잡는다. 정의 절의 식은 $2^n$ 개 항의 합이고 항마다 다항식 공간에서 계산되므로 $\tilde A$ 는 PSPACE 에서 계산된다. 그러면 $\mathrm{NP}^{\tilde A}\subseteq\mathrm{PSPACE}\subseteq\mathrm P^A$ 다.
 
 둘째는 상대화되는 증명이 $\mathrm P$ 와 $\mathrm{NP}$ 를 가르지 못함을 보인 [Baker–Gill–Solovay 정리](baker-gill-solovay-theorem.md)의 $B$ 와 같은 언어 $L_B=\lbrace 1^n : B_n\ne 0\rbrace$ 를 쓴다. 다항시간 기계가 $\tilde B$ 의 다항식 개 점에서 값을 물어도, 그 값과 맞으면서 $B_n=0$ 인 확장과 $B_n\ne 0$ 인 확장이 함께 남도록 다항식 보간으로 $B$ 와 $\tilde B$ 를 정한다.
 
-따라서 대수화되는 증명은 $\mathrm P\ne\mathrm{NP}$ 도 $\mathrm P=\mathrm{NP}$ 도 증명하지 못한다. Aaronson 과 Wigderson 은 같은 방법으로 $\mathrm{NEXP}\not\subseteq\mathrm{P/poly}$ 와 $\mathrm{NP}\not\subseteq\mathrm{BPP}$ 의 증명도 대수화되지 않아야 함을 보였다[^1].
+따라서 대수화되는 증명은 $\mathrm P\ne\mathrm{NP}$ 도 $\mathrm P=\mathrm{NP}$ 도 증명하지 못한다. 같은 방법으로, $\mathrm{NEXP}\not\subseteq\mathrm{P/poly}$ 와 $\mathrm{NP}\not\subseteq\mathrm{BPP}$ 도 대수화되는 증명으로는 얻을 수 없다[^1].
 
 ## 통신 복잡도와의 연결
 
-$\mathrm{NP}^B\not\subseteq\mathrm{BPP}^{\tilde B}$ 꼴의 분리는 무작위 기계에 대한 것이라 보간 논법만으로는 부족하다. Aaronson 과 Wigderson 은 이것을 [통신 복잡도](communication-complexity.md)의 하한으로 바꾸었다. $B_n$ 을 두 사람이 나누어 가진 입력으로 보면, $\tilde B$ 의 값 하나는 두 사람이 각자 가진 부분의 항을 더한 두 값의 합이라 체의 원소 하나를 보내면 얻어진다. 그래서 $\tilde B$ 를 적게 묻는 알고리즘은 비용이 작은 통신 규칙이 되고, 서로소 함수(disjointness function)의 무작위 통신 하한 $\Omega(n)$ 이 질의 수의 하한으로 옮겨진다[^1].
+$\mathrm{NP}^B\not\subseteq\mathrm{BPP}^{\tilde B}$ 꼴의 분리는 무작위 기계에 대한 것이라 보간 논법만으로는 부족하고, [통신 복잡도](communication-complexity.md)의 하한으로 바꾸어 증명한다. $B_n$ 을 두 사람이 나누어 가진 입력으로 보면, $\tilde B$ 의 값 하나는 두 사람이 각자 가진 부분의 항을 더한 두 값의 합이라 체의 원소 하나를 보내면 얻어진다. 그래서 $\tilde B$ 를 적게 묻는 알고리즘은 비용이 작은 통신 규칙이 된다. 길이 $N$ 인 입력의 서로소 함수(disjointness function)는 무작위 통신이 $\Omega(N)$ 비트 들고, $B_n$ 의 길이가 $N=2^n$ 이므로 이 하한이 질의 수의 하한으로 옮겨진다[^1].
 
 # 활용
 

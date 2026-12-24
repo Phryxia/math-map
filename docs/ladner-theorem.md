@@ -2,7 +2,7 @@
 
 # 개요
 
-**Ladner 정리(Ladner's theorem)** 는 $\mathrm P\ne\mathrm{NP}$ 이면 쉽지도 않고 가장 어렵지도 않은 중간 난도의 문제가 존재한다는 정리다. 충족가능성 문제(satisfiability, SAT)는 비결정적 다항시간(nondeterministic polynomial time) 부류 $\mathrm{NP}$ 에서 가장 어려운 문제이고 다항시간에 풀리는 문제는 가장 쉬운 쪽인데, $\mathrm P\ne\mathrm{NP}$ 일 때 $\mathrm{NP}$ 의 모든 문제가 이 둘 가운데 하나인지가 문제다. Ladner 는 SAT 의 입력에 $1$ 을 덧붙여 길게 만드는 정도를 대각선 논법으로 조절해, 다항시간에 풀리지 않으면서 SAT 를 환원할 수도 없는 언어를 만든다.
+**Ladner 정리(Ladner's theorem)** 는 $\mathrm P\ne\mathrm{NP}$ 이면 쉽지도 않고 가장 어렵지도 않은 중간 난도의 문제가 존재한다는 정리다. 충족가능성 문제(satisfiability, SAT)는 비결정적 다항시간(nondeterministic polynomial time) 부류 $\mathrm{NP}$ 에서 가장 어려운 문제이고 다항시간에 풀리는 문제는 가장 쉬운 쪽인데, $\mathrm P\ne\mathrm{NP}$ 일 때 $\mathrm{NP}$ 의 모든 문제가 이 둘 가운데 하나인지가 문제다. 이 정리의 한 증명은 SAT 의 입력에 $1$ 을 덧붙여 길게 만드는 정도를 대각선 논법으로 조절해, 다항시간에 풀리지 않으면서 SAT 를 환원할 수도 없는 언어를 만든다.
 
 # 직관
 
@@ -36,14 +36,14 @@ $H(n)$ 은 $n$ 의 다항시간에 계산된다. 길이 $\log n$ 이하의 입�
 
 ## Ladner 정리
 
-정리(Ladner). $\mathrm P\ne\mathrm{NP}$ 이면 $\mathrm{SAT}\_H$ 는 $\mathrm{NP}\setminus\mathrm P$ 에 속하고 NP-완전이 아니다. 곧 NP-중간 언어가 존재한다. R. E. Ladner 가 1975 년에 증명했다[^1].
+정리(Ladner). $\mathrm P\ne\mathrm{NP}$ 이면 $\mathrm{SAT}\_H$ 는 $\mathrm{NP}\setminus\mathrm P$ 에 속하고 NP-완전이 아니다. 곧 NP-중간 언어가 존재한다[^1].
 
 증명의 요지. [시간 계층 정리](time-hierarchy-theorem.md)처럼 기계를 하나씩 흉내 내며 어긋나게 만드는 대각선 논법(diagonalization)이지만, 뒤집기를 미루어 두었다가 입력이 충분히 길어졌을 때 한다. 두 경우로 나눈다.
 
 - $\mathrm{SAT}\_H\in\mathrm P$ 라 하자. 어떤 $M_i$ 가 $\mathrm{SAT}\_H$ 를 판정하므로 충분히 큰 $n$ 에서 $H(n)\le i$ 다. 그러면 덧붙인 길이가 $n^i$ 이하인 다항식이고, $\varphi$ 에 $1$ 을 붙여 $M_i$ 에 넣으면 SAT 가 다항시간에 판정되어 $\mathrm P=\mathrm{NP}$ 다.
 - $\mathrm{SAT}\_H$ 가 NP-완전이라 하자. 앞의 경우의 대우로 $\mathrm{SAT}\_H\notin\mathrm P$ 이므로 모든 $M_i$ 가 어딘가에서 틀리고, $H(n)\to\infty$ 다. SAT 에서 $\mathrm{SAT}\_H$ 로 가는 시간 $n^c$ 의 환원이 있으므로, 긴 $\varphi$ 는 길이 $n^c$ 이하의 $\psi\thinspace 0\thinspace 1^{m^{H(m)}}$ 으로 간다. $H(m)\gt 2c$ 이면 $m^{H(m)}\le n^c$ 에서 $m\lt\sqrt n$ 이다. 그러므로 SAT 의 판정이 길이가 $\sqrt n$ 미만인 SAT 의 판정으로 줄어들고, 이를 되풀이하면 다항시간에 끝나 $\mathrm P=\mathrm{NP}$ 다.
 
-두 경우 모두 가정에 어긋나므로 $\mathrm{SAT}\_H$ 는 NP-중간이다. 이 증명은 R. Impagliazzo 의 덧붙이기 판본이다[^2].
+두 경우 모두 가정에 어긋나므로 $\mathrm{SAT}\_H$ 는 NP-중간이다. 이 증명은 덧붙이기(padding)를 쓴 판본이다[^2].
 
 ## 중간 차수의 조밀성
 

@@ -34,15 +34,15 @@ $mn\gt 1$ 이면 $\lbrack m\rbrack\times\lbrack n\rbrack$ 에서 $(1,1)$ 을 뺀
 
 ## 약수 게임
 
-Chomp 는 D. Gale 이 1974 년에 이 이름으로 소개했고, 같은 게임을 F. Schuh 가 1952 년에 약수 게임(game of divisors)으로 먼저 다루었다.[^1][^2] 자연수 $N$ 의 약수를 두 사람이 번갈아 부르되, 앞서 부른 수의 배수는 부를 수 없고 $1$ 을 부르는 사람이 진다. 이 게임은 $N$ 의 약수가 나눗셈에 대해 이루는 부분순서 집합에서 $1$ 을 뺀 집합 위의 부분순서 게임이다.
+Chomp 는 약수 게임(game of divisors)과 같은 게임이다[^1][^2]. 자연수 $N$ 의 약수를 두 사람이 번갈아 부르되, 앞서 부른 수의 배수는 부를 수 없고 $1$ 을 부르는 사람이 진다. 이 게임은 $N$ 의 약수가 나눗셈에 대해 이루는 부분순서 집합에서 $1$ 을 뺀 집합 위의 부분순서 게임이다.
 
 $N=p^{m-1}q^{n-1}$ 이고 $p,q$ 가 서로 다른 소수이면 약수 $p^iq^j$ 가 칸 $(i+1,j+1)$ 에 대응하여 $m\times n$ Chomp 와 같다. $N$ 자신이 가장 큰 원소이므로 $N\gt 1$ 이면 먼저 부르는 사람이 이긴다.
 
 ## Grundy 값과 계산
 
-Chomp 는 두 사람이 둘 수 있는 수가 같은 공평 게임(impartial game)이므로 [Sprague–Grundy 정리](sprague-grundy-theorem.md)로 국면마다 Grundy 값(Grundy value)이 정해진다. 남은 판은 왼쪽 아래로 닫힌 칸 집합이고 $m\times n$ 판에서 그런 집합은 $\binom{m+n}{m}$ 개이므로, 국면 전체를 훑어 이기는 첫 수를 계산할 수 있지만 그 수가 판의 크기에 지수적으로 는다. D. Zeilberger 는 3 줄 판의 국면을 이렇게 계산했다[^3].
+Chomp 는 두 사람이 둘 수 있는 수가 같은 공평 게임(impartial game)이므로 [Sprague–Grundy 정리](sprague-grundy-theorem.md)로 국면마다 Grundy 값(Grundy value)이 정해진다. 남은 판은 왼쪽 아래로 닫힌 칸 집합이고 $m\times n$ 판에서 그런 집합은 $\binom{m+n}{m}$ 개이므로, 국면 전체를 훑어 이기는 첫 수를 계산할 수 있지만 그 수가 판의 크기에 지수적으로 는다. 3 줄 판의 국면도 이렇게 계산한다[^3].
 
-D. Grier 는 임의의 유한 부분순서 집합 위의 부분순서 게임에서 승패를 판정하는 문제가 [공간 복잡도](space-complexity.md)의 PSPACE(polynomial space)-완전임을 증명했다[^4]. 증명은 [일반화 지리 게임](generalized-geography.md)과 같은 PSPACE-완전 게임에서의 환원이다.
+임의의 유한 부분순서 집합 위의 부분순서 게임에서 승패를 판정하는 문제는 [공간 복잡도](space-complexity.md)의 PSPACE(polynomial space)-완전이다[^4]. 증명은 [일반화 지리 게임](generalized-geography.md)과 같은 PSPACE-완전 게임에서의 환원이다.
 
 # 활용
 

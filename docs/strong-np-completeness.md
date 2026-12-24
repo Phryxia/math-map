@@ -34,7 +34,7 @@ $\mathrm P\ne\mathrm{NP}$ 이면 강한 NP-완전 문제에는 의사다항 시�
 
 ## 완전 다항 시간 근사 기법의 부재
 
-M. R. Garey 와 D. S. Johnson 의 정리는 다음이다[^1]. 정수 값을 갖는 최적화 문제가 강한 NP-어렵고, 최적값이 $\lvert I\rvert$ 와 $\mathrm{max}(I)$ 의 다항식 $p$ 이하이면, $\mathrm P\ne\mathrm{NP}$ 일 때 이 문제에는 완전 다항 시간 근사 기법(fully polynomial-time approximation scheme)이 없다.
+다음 정리가 성립한다[^1]. 정수 값을 갖는 최적화 문제가 강한 NP-어렵고, 최적값이 $\lvert I\rvert$ 와 $\mathrm{max}(I)$ 의 다항식 $p$ 이하이면, $\mathrm P\ne\mathrm{NP}$ 일 때 이 문제에는 완전 다항 시간 근사 기법(fully polynomial-time approximation scheme)이 없다.
 
 증명의 요지. 근사 기법을 $\varepsilon=1/(p+1)$ 로 돌리면 오차가 $1$ 보다 작아 정수 최적값이 정확히 나오고, 실행 시간은 $\lvert I\rvert$ 와 $1/\varepsilon$ 의 다항식이므로 의사다항 시간이다. 앞 절에 따라 이것은 $\mathrm P=\mathrm{NP}$ 를 함의한다.
 
@@ -47,7 +47,7 @@ M. R. Garey 와 D. S. Johnson 의 정리는 다음이다[^1]. 정수 값을 갖�
 # 활용
 
 - 근사 기법의 존재 판정. 배낭 문제처럼 약한 NP-완전인 문제에는 가치를 반올림하는 완전 다항 시간 근사 기법이 있고, 상자 채우기처럼 강한 NP-어려운 문제에는 그런 기법이 없다.
-- 일정 이론의 분류. 기계 수가 고정된 일정 문제는 약한 NP-어렵고 의사다항 시간 표로 풀리며, 기계 수가 입력이면 강한 NP-어렵다는 구분이 일정 문제의 복잡도 표를 이룬다.
+- 일정 이론의 분류. 동일 병렬 기계 일정 문제는 기계 수가 고정되면 약한 NP-어렵고 의사다항 시간 표로 풀리며, 기계 수가 입력이면 강한 NP-어렵다. 기계가 셋인 흐름 작업장 일정 문제처럼 기계 수가 고정돼도 강한 NP-어려운 문제가 있어서, 두 구분이 함께 일정 문제의 복잡도 표를 이룬다.
 
 [^1]: M. R. Garey, D. S. Johnson, "Strong NP-completeness results: motivation, examples, and implications", Journal of the ACM 25 (1978), 499–508.
 

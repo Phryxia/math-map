@@ -14,7 +14,7 @@
 
 # 정의
 
-길이 $n$ 인 배열 $a\lbrack 0\rbrack,\dots,a\lbrack n-1\rbrack$ 의 **Fisher–Yates 셔플** 은 $i=n-1,n-2,\dots,1$ 의 순서로 $\lbrace 0,1,\dots,i\rbrace$ 에서 $j$ 를 균등하게 뽑아 $a\lbrack i\rbrack$ 와 $a\lbrack j\rbrack$ 를 맞바꾸는 절차다. Fisher 와 Yates 가 1938 년에 손으로 하는 표 작업으로 처음 적었고[^1], Durstenfeld 가 1964 년에 배열 안에서 맞바꾸는 지금의 꼴로 적었다[^2]. 결과는 [대칭군](symmetric-groups.md) $S_n$ 의 원소 하나를 배열에 적용한 것이다.
+길이 $n$ 인 배열 $a\lbrack 0\rbrack,\dots,a\lbrack n-1\rbrack$ 의 **Fisher–Yates 셔플** 은 $i=n-1,n-2,\dots,1$ 의 순서로 $\lbrace 0,1,\dots,i\rbrace$ 에서 $j$ 를 균등하게 뽑아 $a\lbrack i\rbrack$ 와 $a\lbrack j\rbrack$ 를 맞바꾸는 절차다[^2]. 결과는 [대칭군](symmetric-groups.md) $S_n$ 의 원소 하나를 배열에 적용한 것이다.
 
 ```typescript
 function fisherYates(a: number[]): number[] {

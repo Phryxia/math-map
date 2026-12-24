@@ -18,7 +18,7 @@
 
 ## 시간 제한 부류
 
-$\mathrm{TIME}(f(n))$ 은 길이 $n$ 인 입력에서 $O(f(n))$ 단계 안에 멈추는 결정적 다중 테이프 Turing 기계로 판정되는 언어의 부류다. 비결정적 기계로 바꾼 것이 $\mathrm{NTIME}(f(n))$ 이다. 회문(palindrome)의 언어는 입력을 둘째 테이프에 복사한 뒤 두 헤드를 반대 방향으로 움직여 견주면 되므로 $\mathrm{TIME}(n)$ 에 든다. [계산 가능성](computability.md)의 Turing 기계와 계산 능력은 같고, 테이프 수는 시간을 다항식 배만큼 바꾼다.
+$\mathrm{TIME}(f(n))$ 은 길이 $n$ 인 입력에서 $O(f(n))$ 단계 안에 멈추는 결정적 다중 테이프 Turing 기계로 판정되는 언어의 부류다. 비결정적 기계로 바꾼 것이 $\mathrm{NTIME}(f(n))$ 이다. 회문(palindrome)의 언어는 입력을 둘째 테이프에 복사한 뒤 두 헤드를 반대 방향으로 움직여 견주면 되므로 $\mathrm{TIME}(n)$ 에 든다. [계산 가능성](computability.md)의 Turing 기계와 계산 능력은 같고, 테이프를 하나로 줄여도 시간은 많아야 제곱으로 는다.
 
 ## 시간 구성 가능
 
@@ -38,9 +38,9 @@ $$
 \mathrm{TIME}(g(n))\subsetneq\mathrm{TIME}(f(n))
 $$
 
-이다. J. Hartmanis 와 R. E. Stearns 가 1965 년에 증명했다[^1].
+이다[^1].
 
-증명의 요지. 직관 절의 $D$ 에서 $n^3$ 을 $f(n)/\log f(n)$ 으로, $n^2$ 을 $g$ 로 바꾼다. 대각선 기계는 먼저 $f(\lvert w\rvert)$ 를 재고, 그 한도 안에서 $M$ 을 흉내 내며 받아들임을 뒤집는다. $t$ 단계를 $O(t\log t)$ 에 흉내 내는 F. C. Hennie 와 R. E. Stearns 의 두 테이프 흉내가 $\log$ 인자의 출처다[^2].
+증명의 요지. 직관 절의 $D$ 에서 $n^3$ 을 $f(n)/\log f(n)$ 으로, $n^2$ 을 $g$ 로 바꾼다. 대각선 기계는 먼저 $f(\lvert w\rvert)$ 를 재고, 그 한도 안에서 $M$ 을 흉내 내며 받아들임을 뒤집는다. 다중 테이프 기계의 $t$ 단계를 두 테이프 기계로 $O(t\log t)$ 에 흉내 내는 방법[^2]이 $\log$ 인자의 출처다.
 
 따름정리. 모든 $k\ge 1$ 에 대해 $\mathrm{TIME}(n^k)\subsetneq\mathrm{TIME}(n^{k+1})$ 이다. [P 대 NP 문제](p-np.md)의 부류 $\mathrm P$ 와 지수 시간(exponential time) 부류 EXPTIME 에 대해 $\mathrm P\subseteq\mathrm{TIME}(2^n)\subsetneq\mathrm{TIME}(2^{2n})\subseteq\mathrm{EXPTIME}$ 이므로 $\mathrm P\subsetneq\mathrm{EXPTIME}$ 이다.
 
@@ -48,7 +48,7 @@ $$
 
 정리. $f$ 가 시간 구성 가능하고 $g(n+1)=o(f(n))$ 이면 $\mathrm{NTIME}(g(n))\subsetneq\mathrm{NTIME}(f(n))$ 이다[^3][^4]. 따라서 $\mathrm{NP}\subsetneq\mathrm{NEXPTIME}$ 이다.
 
-증명의 요지. 비결정적 기계의 답을 뒤집으려면 모든 계산 갈래가 거부하는지 확인해야 하고, 이것은 짧은 시간에 되지 않는다. S. Žák 의 게으른 대각선 논법(lazy diagonalization)은 입력 $1^n$ 만 보고, 길이의 구간 $a\lt n\le b$ 마다 기계 $M$ 하나를 맡긴다. $a\lt n\lt b$ 이면 $M$ 의 $1^{n+1}$ 에서의 답을 비결정적으로 그대로 따라 하고, $n=b$ 이면 $M$ 의 $1^{a+1}$ 에서의 답을 결정적으로 모두 따져 뒤집는다.
+증명의 요지. 비결정적 기계의 답을 뒤집으려면 모든 계산 갈래가 거부하는지 확인해야 하고, 이것은 짧은 시간에 되지 않는다. 게으른 대각선 논법(lazy diagonalization)[^4]은 입력 $1^n$ 만 보고, 길이의 구간 $a\lt n\le b$ 마다 기계 $M$ 하나를 맡긴다. $a\lt n\lt b$ 이면 $M$ 의 $1^{n+1}$ 에서의 답을 비결정적으로 그대로 따라 하고, $n=b$ 이면 $M$ 의 $1^{a+1}$ 에서의 답을 결정적으로 모두 따져 뒤집는다.
 
 $b$ 를 $a$ 보다 지수적으로 크게 잡으면 끝에서의 결정적 흉내도 시간 한도 안에 들어간다. $M$ 이 이 언어를 판정한다면 답이 $1^{a+1}$ 에서 $1^b$ 까지 그대로 전해져 $1^b$ 에서의 뒤집기와 모순된다.
 

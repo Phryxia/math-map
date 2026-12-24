@@ -24,7 +24,7 @@ $\mathrm{CLIQUE}\_{n,k}$ 는 꼭짓점이 $n$ 개인 그래프의 간선 비트 
 
 ## Razborov 정리
 
-정리(Razborov). $k=\lfloor\log_2 n\rfloor$ 이면 $\mathrm{CLIQUE}\_{n,k}$ 를 계산하는 단조 회로의 크기는 $n^{\Omega(\log n)}$ 이상이다. A. A. Razborov 가 1985 년에 증명했다[^1]. N. Alon 과 R. Boppana 는 $k$ 가 $n^{2/3}$ 정도일 때 하한을 $2^{\Omega((n/\log n)^{1/3})}$ 로 올렸다[^2].
+정리(Razborov). $k=\lfloor\log_2 n\rfloor$ 이면 $\mathrm{CLIQUE}\_{n,k}$ 를 계산하는 단조 회로의 크기는 $n^{\Omega(\log n)}$ 이상이다[^1]. $k$ 가 $n^{2/3}$ 정도이면 하한이 $2^{\Omega((n/\log n)^{1/3})}$ 로 오른다[^2].
 
 증명의 요지. 근사법(method of approximations)이다.
 
@@ -36,7 +36,7 @@ $\mathrm{CLIQUE}\_{n,k}$ 는 꼭짓점이 $n$ 개인 그래프의 간선 비트 
 
 ## 단조 크기와 일반 크기의 간격
 
-Razborov 는 같은 방법으로 이분그래프의 완전 [매칭](matchings.md) 판정이 크기 $n^{\Omega(\log n)}$ 의 단조 회로를 요구함을 증명했다[^3]. 완전 매칭은 다항시간에 판정되어 다항 크기 회로가 있으므로, 단조 회로가 일반 회로보다 초다항 배 클 수 있다. É. Tardos 는 다항시간에 계산되는 단조 함수 가운데 단조 회로 크기가 지수인 것이 있음을 보였다[^4].
+같은 방법으로 이분그래프의 완전 [매칭](matchings.md) 판정도 크기 $n^{\Omega(\log n)}$ 의 단조 회로를 요구한다[^3]. 완전 매칭은 다항시간에 판정되어 다항 크기 회로가 있으므로, 단조 회로가 일반 회로보다 초다항 배 클 수 있다. 다항시간에 계산되는 단조 함수 가운데에는 단조 회로 크기가 지수인 것도 있다[^4].
 
 ## 단조 회로의 깊이
 
@@ -44,7 +44,7 @@ Razborov 는 같은 방법으로 이분그래프의 완전 [매칭](matchings.md
 
 # 활용
 
-- [자연 증명](natural-proofs.md). Razborov 의 단조 하한은 Razborov–Rudich 가 든 자연 증명의 예다.
+- [자연 증명](natural-proofs.md). 클리크 함수의 단조 하한도 자연 증명으로 쓰이는 하한이다.
 - [P 대 NP 문제](p-np.md). 클리크 판정은 NP(nondeterministic polynomial time)-완전이므로 일반 회로에 대해 같은 하한이 증명되면 $\mathrm{NP}\not\subseteq\mathrm{P/poly}$ 이다. 근사법은 다항 크기 일반 회로가 있는 완전 매칭에도 초다항 하한을 내므로, 이 방법만으로는 일반 회로의 하한이 나오지 않는다.
 
 [^1]: A. A. Razborov, "Lower bounds for the monotone complexity of some Boolean functions", Soviet Mathematics Doklady 31 (1985), 354–357.
