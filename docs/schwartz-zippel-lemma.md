@@ -24,7 +24,7 @@ $$
 \Pr\big\lbrack f(r_1,\dots,r_n)=0\big\rbrack\le\frac{d}{\lvert S\rvert}
 $$
 
-이다. 확률은 [유한 확률 공간](probability.md) $S^n$ 위의 [균등분포](uniform-distribution.md)로 잰다. 세는 꼴로 쓰면 $S^n$ 안의 $f$ 의 근은 많아야 $d\lvert S\rvert^{n-1}$ 개다. J. T. Schwartz 와 R. Zippel 이 각각 발표했고[^1][^2], R. A. DeMillo 와 R. J. Lipton 이 그보다 앞서 같은 꼴의 상한을 증명했다[^3].
+이다. 확률은 [유한 확률 공간](probability.md) $S^n$ 위의 [균등분포](uniform-distribution.md)로 잰다. 세는 꼴로 쓰면 $S^n$ 안의 $f$ 의 근은 많아야 $d\lvert S\rvert^{n-1}$ 개다[^1][^2].
 
 $f=x_1-x_2$, $S=\lbrace 1,\dots,100\rbrace$ 이면 $d=1$ 이고, $f(r_1,r_2)=0$ 은 $r_1=r_2$ 일 때뿐이라 확률이 정확히 $1/100$ 이다. 직관의 $n=2$ 인 [Vandermonde 행렬](vandermonde-matrices.md)에서는 $\det V=x_2-x_1$ 이 오른쪽 곱과 같아 $f$ 가 영다항식이다.
 
@@ -53,7 +53,7 @@ $$
 f=\sum_{i=0}^{k}x_1^{\thinspace i}f_i(x_2,\dots,x_n),\qquad f_k\ne 0
 $$
 
-로 쓴다. $f_k$ 의 전체 차수는 $d-k$ 이하이므로 귀납 가정으로 $\Pr\lbrack f_k(r_2,\dots,r_n)=0\rbrack\le(d-k)/\lvert S\rvert$ 다. $f_k(r_2,\dots,r_n)\ne 0$ 이면 $f(x_1,r_2,\dots,r_n)$ 은 차수 $k$ 인 $0$ 이 아닌 일변수 다항식이므로 $r_1$ 이 그 근일 확률이 $k/\lvert S\rvert$ 이하다. 두 경우를 더하면 $d/\lvert S\rvert$ 이하다.
+로 쓴다. $f_k$ 의 전체 차수는 $d-k$ 이하이므로 귀납 가정으로 $\Pr\lbrack f_k(r_2,\dots,r_n)=0\rbrack\le(d-k)/\lvert S\rvert$ 다. $f_k(r_2,\dots,r_n)\ne 0$ 이면 $f(x_1,r_2,\dots,r_n)$ 은 차수 $k$ 인 $0$ 이 아닌 일변수 다항식이므로 $r_1$ 이 그 근일 확률이 $k/\lvert S\rvert$ 이하다. 두 경우를 더하면 $d/\lvert S\rvert$ 이하다. 같은 꼴의 상한은 DeMillo 와 Lipton 의 논문에도 있다[^3].
 
 ## 상한의 정확성
 

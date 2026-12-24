@@ -18,7 +18,7 @@
 
 프로그램 $e$ 가 계산하는 [계산 가능](computability.md) 부분함수를 $\varphi_e$ 라 한다. 어떤 입력에서 멈추지 않으면 그 입력의 함숫값은 정의되지 않는다.
 
-프로그램의 성질 $P$ 가 $\varphi_e = \varphi_{e'}$ 이면 $P(e)$ 와 $P(e')$ 가 같은 성질이면 **의미론적 성질(semantic property)** 이라 한다. 그렇지 않은 성질을 **구문적 성질(syntactic property)** 이라 한다. 의미론적 성질은 계산 가능 부분함수의 성질로 보아 $P(\varphi_e)$ 로 쓴다.
+프로그램의 성질 $P$ 에서 $\varphi_e = \varphi_{e'}$ 일 때 언제나 $P(e)$ 와 $P(e')$ 의 참거짓이 같으면, $P$ 를 **의미론적 성질(semantic property)** 이라 한다. 그렇지 않은 성질을 **구문적 성질(syntactic property)** 이라 한다. 의미론적 성질은 계산 가능 부분함수의 성질로 보아 $P(\varphi_e)$ 로 쓴다.
 
 직관 절의 "모든 입력에 $0$ 을 낸다" 와 "항등함수를 계산한다" 는 의미론적 성질이다. "코드에 `goto` 가 있다" 는 구문적 성질이다. `goto` 를 쓴 프로그램과 쓰지 않은 프로그램이 같은 함수를 계산할 수 있다.
 
@@ -47,8 +47,8 @@ $$
 $$
 \varphi_N=
 \begin{cases}
-g,&M(w)\text{ halts},\cr
-\bot,&M(w)\text{ does not halt}.
+g,&M(w)\text{ 가 멈출 때},\cr
+\bot,&M(w)\text{ 가 멈추지 않을 때}.
 \end{cases}
 $$
 

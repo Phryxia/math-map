@@ -20,7 +20,7 @@ $7,2,9,4,5$ 의 $3$ 번째 순서 통계량은 정렬한 $2,4,5,7,9$ 의 셋째�
 
 ## 무작위 quickselect
 
-**무작위 quickselect(randomized quickselect)** 는 기준을 균등한 확률로 골라 나머지를 기준과 비교해 가른 뒤, $k$ 번째 원소가 든 쪽에서만 재귀한다. C. A. R. Hoare 가 quicksort 와 함께 제안했다[^2]. $7,2,9,4,5$ 에서 $k=3$ 일 때 기준 $4$ 가 뽑히면 작은 쪽이 $\lbrace 2\rbrace$ 하나라 $k$ 번째 원소는 큰 쪽 $\lbrace 7,9,5\rbrace$ 의 첫째이고, 다음 기준 $7$ 에서 작은 쪽 $\lbrace 5\rbrace$ 의 첫째인 $5$ 가 답이다.
+**무작위 quickselect(randomized quickselect)** 는 기준을 균등한 확률로 골라 나머지를 기준과 비교해 가른 뒤, $k$ 번째 원소가 든 쪽에서만 재귀한다[^2]. $7,2,9,4,5$ 에서 $k=3$ 일 때 기준 $4$ 가 뽑히면 작은 쪽이 $\lbrace 2\rbrace$ 하나라 $k$ 번째 원소는 큰 쪽 $\lbrace 7,9,5\rbrace$ 의 첫째이고, 다음 기준 $7$ 에서 작은 쪽 $\lbrace 5\rbrace$ 의 첫째인 $5$ 가 답이다.
 
 ```typescript
 function quickselect(a: number[], k: number): number {
@@ -37,7 +37,7 @@ function quickselect(a: number[], k: number): number {
 
 ## 중앙값의 중앙값
 
-**중앙값의 중앙값(median of medians)** 알고리즘은 기준을 무작위로 고르는 대신 다음과 같이 정한다. M. Blum, R. W. Floyd, V. Pratt, R. L. Rivest, R. E. Tarjan 이 1973 년에 제안했다[^3]. 원소가 $5$ 개인 $7,2,9,4,5$ 는 무리가 하나이고 그 중앙값 $5$ 가 기준이 된다.
+**중앙값의 중앙값(median of medians)** 알고리즘은 기준을 무작위로 고르는 대신 다음과 같이 정한다[^3]. 원소가 $5$ 개인 $7,2,9,4,5$ 는 무리가 하나이고 그 중앙값 $5$ 가 기준이 된다.
 
 1. 원소를 $5$ 개씩 $\lceil n/5\rceil$ 개의 무리로 나누고 무리마다 중앙값을 구한다.
 2. 그 중앙값들의 중앙값 $x$ 를 이 알고리즘으로 재귀해 구한다.
