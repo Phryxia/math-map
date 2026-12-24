@@ -44,7 +44,7 @@ $k=1$ 이면 앞의 부등식이다. $\lbrack -1,1\rbrack$ 에서 $T_2''=4$ 이�
 
 두 부등식 모두 $\lbrack -1,1\rbrack$ 에서 Chebyshev 다항식 $T_n$ 의 끝점 $x=\pm 1$ 에서 등호가 된다[^2]. 그래서 상수 $n^2$ 과 V. A. Markov 의 상수는 더 줄일 수 없다.
 
-직관 절의 식에서 $\lvert\sin n\theta\rvert\le n\lvert\sin\theta\rvert$ 이므로 $T_n$ 자신은 구간 전체에서 $\lvert T_n'\rvert\le n^2$ 이다. 가운데 점 $x=0$, 곧 $\theta=\pi/2$ 에서는 $\lvert T_n'(0)\rvert=n\lvert\sin(n\pi/2)\rvert\le n$ 이어서, 큰 기울기가 끝점 근처에만 생긴다.
+직관 절의 식에서 $\lvert\sin n\theta\rvert\le n\lvert\sin\theta\rvert$ 이므로 $T_n$ 자신은 구간 전체에서 $\lvert T_n'\rvert\le n^2$ 이다. 가운데 점 $x=0$, 곧 $\theta=\pi/2$ 에서는 $\lvert T_n'(0)\rvert=n\lvert\sin(n\pi/2)\rvert\le n$ 이어서, 큰 기울기가 끝점 근처에만 생긴다. 구간 안쪽의 기울기는 [삼각다항식의 Bernstein 부등식](bernstein-trigonometric-inequality.md)에서 나오는 상한 $n\Vert p\Vert/\sqrt{1-x^2}$ 로 더 작게 막힌다.
 
 ## 명칭
 

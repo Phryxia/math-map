@@ -75,7 +75,7 @@ $$
 \int\_0^{L}f^2\le\Bigl(\frac{L}{\pi}\Bigr)^2\int\_0^{L}(f')^2
 $$
 
-증명은 $f$ 를 홀함수로 확장해 주기 $2L$ 의 경우로 옮기는 것이다. 홀함수의 평균이 $0$ 이라 주기 $2L$ 판본을 쓸 수 있고, 그 상수가 $(2L/2\pi)^2=(L/\pi)^2$ 이다. $\lbrack -L,L\rbrack$ 위의 두 적분은 각각 $\lbrack 0,L\rbrack$ 위 적분의 두 배라 비가 그대로다. 확장한 함수의 확장한 함수의 Fourier 급수에 사인 항만 남으므로, $n$ 차 항의 주파수가 $n\pi/L$ 이고 가장 작은 것이 $\pi/L$ 이다. 등호는 $f(t)=a\sin(\pi t/L)$ 에서 성립한다.
+증명은 $f$ 를 홀함수로 확장해 주기 $2L$ 의 경우로 옮기는 것이다. 홀함수의 평균이 $0$ 이라 주기 $2L$ 판본을 쓸 수 있고, 그 상수가 $(2L/2\pi)^2=(L/\pi)^2$ 이다. $\lbrack -L,L\rbrack$ 위의 두 적분은 각각 $\lbrack 0,L\rbrack$ 위 적분의 두 배라 비가 그대로다. 확장한 함수의 Fourier 급수에 사인 항만 남으므로, $n$ 차 항의 주파수가 $n\pi/L$ 이고 가장 작은 것이 $\pi/L$ 이다. 등호는 $f(t)=a\sin(\pi t/L)$ 에서 성립한다.
 
 ## 고차원 판본
 
@@ -98,5 +98,6 @@ $$
 ## 더 알아보기
 
 - [Poincaré 부등식](poincare-inequality.md)
+- [Opial 부등식](opial-inequality.md)
 
 #analysis #functional_analysis

@@ -179,6 +179,7 @@ $t\gt 0$ 이면 계수가 지수적으로 줄어들므로 해는 즉시 무한�
 - [Gibbs 현상](gibbs-phenomenon.md)
 - [Fejér 핵](fejer-kernel.md)
 - [Wirtinger 부등식](wirtinger-inequality.md)
+- [삼각다항식의 Bernstein 부등식](bernstein-trigonometric-inequality.md)
 
 ### 변환과 합공식
 
