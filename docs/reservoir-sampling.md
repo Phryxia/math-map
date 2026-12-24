@@ -16,7 +16,7 @@ $k=1$ 로 줄 하나만 고른다. 첫 줄은 무조건 들고, 둘째 줄이 �
 
 ## 저수지 표집
 
-길이 $n$ 을 미리 모르는 수열 $x_1,x_2,\dots$ 와 $k\ge 1$ 에 대해, 크기 $k$ 인 배열 $R$ 을 **저수지(reservoir)** 라 한다. **Algorithm R** 은 다음 절차다. $R$ 에 $x_1,\dots,x_k$ 를 넣는다. $t\gt k$ 인 각 $t$ 에 대해 $\lbrace 1,\dots,t\rbrace$ 에서 $j$ 를 균등하게 뽑고, $j\le k$ 이면 $R\lbrack j\rbrack$ 를 $x_t$ 로 바꾼다. Knuth 의 교재가 이 절차를 Waterman 의 것으로 소개했다[^1].
+길이 $n$ 을 미리 모르는 수열 $x_1,x_2,\dots$ 와 $k\ge 1$ 에 대해, 크기 $k$ 인 배열 $R$ 을 **저수지(reservoir)** 라 한다. **Algorithm R** 은 다음 절차다. $R$ 에 $x_1,\dots,x_k$ 를 넣는다. $t\gt k$ 인 각 $t$ 에 대해 $\lbrace 1,\dots,t\rbrace$ 에서 $j$ 를 균등하게 뽑고, $j\le k$ 이면 $R\lbrack j\rbrack$ 를 $x_t$ 로 바꾼다[^1].
 
 ```typescript
 function reservoirSample(stream: number[], k: number): number[] {
@@ -39,7 +39,7 @@ function reservoirSample(stream: number[], k: number): number[] {
 
 ## 가중 표집
 
-원소마다 양의 가중치 $w_t$ 가 있으면, 각 원소에 $\lbrack 0,1\rbrack$ 의 균등한 수 $u_t$ 를 뽑아 순위 값 $u_t^{1/w_t}$ 를 주고 그 값이 큰 $k$ 개를 들고 있는다. 이것이 Efraimidis 와 Spirakis 의 **가중 저수지 표집(weighted reservoir sampling)** 이다[^2].
+원소마다 양의 가중치 $w_t$ 가 있으면, 각 원소에 $\lbrack 0,1\rbrack$ 의 균등한 수 $u_t$ 를 뽑아 순위 값 $u_t^{1/w_t}$ 를 주고 그 값이 큰 $k$ 개를 들고 있는다. 이 방법을 **가중 저수지 표집(weighted reservoir sampling)** 이라 한다[^2]. 가중치가 클수록 $1/w_t$ 가 작아 순위 값이 $1$ 에 가까워지므로 뽑힐 확률이 커진다.
 
 예. $k=1$ 이고 가중치가 $1$ 과 $2$ 인 두 원소이면 둘째가 뽑힐 확률은 $2/3$ 이다.
 

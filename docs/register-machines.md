@@ -41,7 +41,7 @@ $r\_1$ 에 입력 $x$ 를 넣고 나머지 칸을 $0$ 으로 두고 실행한다
 
 ## 부분 재귀 함수와의 동치
 
-레지스터 기계가 계산하는 함수는 [재귀함수](recursive-functions.md)의 부분 재귀 함수와 정확히 같다(Shepherdson–Sturgis 1963, Minsky 1961)[^1].
+레지스터 기계가 계산하는 함수는 [재귀함수](recursive-functions.md)의 부분 재귀 함수와 정확히 같다[^1].
 
 증명의 요지. 기본 함수는 한두 줄의 프로그램이다. 합성은 프로그램을 이어 붙이고, 원시 재귀는 재귀 변수의 칸을 $\mathrm{DEC}$ 로 줄여 가는 반복이며, 최소화는 $y=0,1,2,\dots$ 를 차례로 시험하는 반복이다. 거꾸로 구성을 수 하나로 부호화하면 한 단계의 전이가 원시 재귀 함수이고, 멈추는 단계 수를 최소화로 찾는다.
 
@@ -67,12 +67,12 @@ $b$ 에서 $1$ 을 빼는 일과 $b=0$ 인지 묻는 일은 $N$ 을 $3$ 으로 �
 
 ## 영 검사가 없는 기계
 
-$\mathrm{DEC}$ 에서 " $0$ 이면 명령 $k$ 로" 를 없애고 칸이 $0$ 이면 그 분기를 쓰지 못하게 하면, 기계는 칸이 $0$ 인지 확인할 수 없다. 이런 기계는 [벡터 덧셈 계](vector-addition-systems.md)(vector addition system)와 같고, 주어진 구성에 도달하는지가 판정 가능하다(Mayr 1981, Kosaraju 1982). 직관 절의 곱셈에서 $D$ 를 $B$ 로 되옮길 때 $D=0$ 을 확인하는 것처럼, 영 검사가 결정 불가능성을 만든다.
+$\mathrm{DEC}$ 에서 " $0$ 이면 명령 $k$ 로" 를 없애고 칸이 $0$ 이면 그 분기를 쓰지 못하게 하면, 기계는 칸이 $0$ 인지 확인할 수 없다. 이런 기계는 [벡터 덧셈 계](vector-addition-systems.md)(vector addition system)와 같고, 주어진 구성에 도달하는지가 판정 가능하다. 직관 절의 곱셈에서 $D$ 를 $B$ 로 되옮길 때 $D=0$ 을 확인하는 것처럼, 영 검사가 결정 불가능성을 만든다.
 
 # 활용
 
 - [FRACTRAN](fractran.md)의 보편성. 칸의 값을 소수의 지수로, 명령을 분수로 적어 모든 레지스터 기계를 FRACTRAN 프로그램으로 옮긴다. 일반화된 Collatz 함수의 궤도 문제가 판정 불가능하다는 Conway 의 증명이 이 대응을 쓴다.
-- [Hilbert 의 10번 문제](hilberts-tenth-problem.md). MRDP 정리(Matiyasevich–Robinson–Davis–Putnam theorem)의 Jones–Matiyasevich 증명(1984)은 레지스터 기계의 실행을 지수 Diophantus 방정식으로 적는다. 명령마다 칸의 값을 이진 자리로 늘어놓고 자리별 조건을 방정식으로 쓴다.
+- [Hilbert 의 10번 문제](hilberts-tenth-problem.md). MRDP 정리(Matiyasevich–Robinson–Davis–Putnam theorem)의 증명 가운데 하나는 레지스터 기계의 실행을 지수 Diophantus 방정식으로 적는다. 명령마다 칸의 값을 이진 자리로 늘어놓고 자리별 조건을 방정식으로 쓴다.
 - [Church–Turing 논제](church-turing-thesis.md)의 근거가 되는 모형 동치의 하나다. 같은 함수를 계산하면서 명령이 두 가지뿐이라 결정 불가능성을 다른 문제로 옮기는 출발 모형으로 쓰인다.
 - 알고리즘의 비용 모형. 칸에 임의의 정수를 담고 덧셈, 비교, 간접 주소를 한 단계로 세는 랜덤 접근 기계(random-access machine, RAM)가 레지스터 기계를 넓힌 것이고, 알고리즘의 실행 시간을 이 모형으로 센다.
 

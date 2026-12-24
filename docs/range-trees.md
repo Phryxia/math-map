@@ -16,7 +16,7 @@ $x$ 로 정렬한 점들을 잎에 두고 반씩 묶은 트리를 만들면, 뿌
 
 ## 범위 트리
 
-평면의 점 집합 $P$ 의 **범위 트리** 는 $P$ 의 점을 $x$ 좌표 순으로 잎에 둔 [균형 이진 탐색 트리](balanced-binary-search-trees.md)이며, 각 마디 $v$ 에 $v$ 아래의 잎에 있는 점 집합 $P(v)$ 를 $y$ 좌표 순으로 정렬한 배열을 붙인 것이다. $P(v)$ 를 $v$ 의 **표준 부분집합(canonical subset)** 이라 한다. $x$ 로 정렬한 트리를 **주 구조(primary structure)**, 마디에 붙인 배열을 **연결 구조(associated structure)** 라 한다. Bentley 가 1979 년에 제안했다[^1].
+평면의 점 집합 $P$ 의 **범위 트리** 는 $P$ 의 점을 $x$ 좌표 순으로 잎에 둔 [균형 이진 탐색 트리](balanced-binary-search-trees.md)이며, 각 마디 $v$ 에 $v$ 아래의 잎에 있는 점 집합 $P(v)$ 를 $y$ 좌표 순으로 정렬한 배열을 붙인 것이다[^1]. $P(v)$ 를 $v$ 의 **표준 부분집합(canonical subset)** 이라 한다. $x$ 로 정렬한 트리를 **주 구조(primary structure)**, 마디에 붙인 배열을 **연결 구조(associated structure)** 라 한다.
 
 예. 직관 절의 점으로 뿌리가 $\lbrace A,B,C,D\rbrace$ 와 $\lbrace E,F,G\rbrace$ 를 가르는 트리를 만들면, 뿌리의 오른쪽 자식 $v$ 의 표준 부분집합은 $\lbrace E,F,G\rbrace$ 이고 연결 구조는 $y$ 순 배열 $(E,G,F)$ 다.
 

@@ -36,10 +36,10 @@ Hilbert 가 1900년에 낸 23 문제의 열 번째가 이 문제이고, Matiyase
 
 Diophantine 집합이 계산 가능하게 열거 가능한 것은 직관 절의 대입 절차로 나온다. 반대 방향은 두 단계로 증명된다.
 
-1. Davis, Putnam, Robinson(1961). 계산 가능하게 열거 가능한 집합은 지수 Diophantine 이다. 계산의 각 단계를 유계 한정사(bounded quantifier)로 적고, 유계 한정사를 이항계수와 계승으로 없앤 뒤 그 둘을 지수로 표현한다.
-2. Matiyasevich(1970). 관계 $c=a^b$ 는 Diophantine 이다. Pell 방정식 $x^2-(a^2-1)y^2=1$ 의 $n$ 번째 해 $(x_n,y_n)$ 에서 $y_n\equiv n\pmod{a-1}$ 같은 합동 성질과 $(2a-1)^n\le y_{n+1}\le(2a)^n$ 같은 증가 범위를 다항방정식으로 적는다. Matiyasevich 의 원래 증명은 [Fibonacci 수](fibonacci-numbers.md)를 썼고, Pell 방정식을 쓰는 판본은 Davis(1973)가 정리했다.
+1. Davis, Putnam, Robinson 의 단계. 계산 가능하게 열거 가능한 집합은 지수 Diophantine 이다. 계산의 각 단계를 유계 한정사(bounded quantifier)로 적고, 유계 한정사를 이항계수와 계승으로 없앤 뒤 그 둘을 지수로 표현한다.
+2. Matiyasevich 의 단계. 관계 $c=a^b$ 는 Diophantine 이다. Pell 방정식 $x^2-(a^2-1)y^2=1$ 의 $n$ 번째 해 $(x_n,y_n)$ 에서 $y_n\equiv n\pmod{a-1}$ 같은 합동 성질과 $(2a-1)^n\le y_{n+1}\le(2a)^n$ 같은 증가 범위를 다항방정식으로 적는다. [Fibonacci 수](fibonacci-numbers.md)의 같은 성질을 써도 증명이 된다.
 
-2단계에서 필요한 것은 지수적으로 자라는 Diophantine 관계 하나가 존재한다는 것이었고, 이것을 Robinson 가설(Julia Robinson hypothesis)이라 한다. Robinson 이 1952년에 이 가설로 지수가 Diophantine 임이 따름을 보였고, Matiyasevich 가 그런 관계를 구성했다.
+2단계에서 필요한 것은 지수적으로 자라는 Diophantine 관계 하나가 존재한다는 것이었고, 이것을 Robinson 가설(Julia Robinson hypothesis)이라 한다. 이 가설에서 지수가 Diophantine 임이 따르고, 2단계는 그런 관계를 Pell 방정식의 해로 구성한 것이다[^1].
 
 ## 판정 알고리즘의 부재
 
@@ -65,7 +65,7 @@ $$
 
 - [Gödel 불완전성 정리](godel-incompleteness.md). MRDP 정리로 "이 다항방정식은 해가 없다" 꼴의 문장이 [산술적 계층](arithmetical-hierarchy.md)의 $\Pi^0_1$ 문장 전부를 표현한다. 그래서 증명 가능한 문장의 집합이 계산 가능하게 열거 가능하고 산술을 담는 무모순 체계마다, 해가 없지만 해가 없다는 것이 그 체계에서 증명되지 않는 다항방정식이 존재한다.
 - 산술적 계층. MRDP 정리로 $\Sigma^0_1$ 집합은 유계 한정사 없이 존재 한정사 하나와 다항식의 영점 조건만으로 정의된다.
-- 다른 환에서의 판정 문제. 같은 물음을 [대수적 수체](algebraic-number-fields.md)의 정수환에서 물을 수 있고, Denef 는 이차 수체의 정수환에서 판정 알고리즘이 없음을 Pell 방정식을 쓰는 같은 방법으로 증명했다.
+- 다른 환에서의 판정 문제. 같은 물음을 [대수적 수체](algebraic-number-fields.md)의 정수환에서 물을 수 있다. 정수환 안에서 $\mathbb Z$ 를 다항방정식으로 정의할 수 있으면 $\mathbb Z$ 의 결과가 그 환으로 옮겨 가므로, Pell 방정식의 해로 $\mathbb Z$ 를 정의하는 것이 이 물음의 주된 도구다.
 
 [^1]: Y. V. Matiyasevich, *Hilbert's Tenth Problem*, MIT Press (1993). 1장이 정리의 진술과 역사, 2장과 3장이 지수의 Diophantine 표현과 Davis–Putnam–Robinson 정리다.
 [^2]: J. P. Jones, Universal Diophantine equation, *Journal of Symbolic Logic* 47 (1982), 549–571.

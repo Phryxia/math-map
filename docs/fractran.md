@@ -35,7 +35,10 @@ FRACTRAN 프로그램의 한 단계는 일반화된 Collatz 함수다. 분모들
 다음 열네 개의 분수로 된 프로그램을 $2$ 에서 시작하면, 실행 중에 나오는 $2$ 의 거듭제곱이 차례로 $2^2,2^3,2^5,2^7,2^{11},\dots$ 이고 지수가 소수를 크기순으로 빠짐없이 나열한다.[^1] Conway 는 이것을 PRIMEGAME 이라 불렀다.
 
 $$
-\frac{17}{91},\ \frac{78}{85},\ \frac{19}{51},\ \frac{23}{38},\ \frac{29}{33},\ \frac{77}{29},\ \frac{95}{23},\ \frac{77}{19},\ \frac{1}{17},\ \frac{11}{13},\ \frac{13}{11},\ \frac{15}{2},\ \frac{1}{7},\ \frac{55}{1}
+\begin{aligned}
+&\frac{17}{91},\thinspace\frac{78}{85},\thinspace\frac{19}{51},\thinspace\frac{23}{38},\thinspace\frac{29}{33},\thinspace\frac{77}{29},\thinspace\frac{95}{23},\cr
+&\frac{77}{19},\thinspace\frac{1}{17},\thinspace\frac{11}{13},\thinspace\frac{13}{11},\thinspace\frac{15}{2},\thinspace\frac{1}{7},\thinspace\frac{55}{1}
+\end{aligned}
 $$
 
 $2$ 에서 $2^2$ 까지 $19$ 단계, $2^3$ 까지 $69$ 단계가 걸린다. 프로그램은 $n$ 마다 $n$ 보다 작은 수로 나누어 보는 소수 판정을 레지스터 기계로 적은 것이다.
