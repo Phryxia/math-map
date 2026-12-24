@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 64 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 74 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -72,6 +72,16 @@
 | register-machines | 출처 없는 연도와 이름 셋을 뺌 |
 | fractran | PRIMEGAME 단계 수를 다시 돌려 확인하고, 분수 목록을 두 줄로 나눔 |
 | reservoir-sampling | 정의 절의 제안자 문장 둘을 빼고 가중치와 순위 값의 관계를 더함 |
+| rice-theorem | 의미론적 성질 정의의 문장을 풀고 식 안의 영어 문구를 한국어로 바꿈 |
+| rice-shapiro-theorem | 고칠 곳 없음 |
+| graeffe-method | 출처 없는 역사 항목을 사실 서술로 바꿈 |
+| horner-method | 고칠 곳 없음 |
+| polynomial-deflation | 개요의 오차 수치를 다시 계산해 고침 |
+| schwartz-zippel-lemma | 정의 절의 제안자 문장을 빼고 앞선 상한의 각주를 증명 뒤로 옮김 |
+| isolation-lemma | 고칠 곳 없음 |
+| seese-theorem | 목록과 각주 사이 빈 줄만 더함 |
+| segment-trees | 고칠 곳 없음 |
+| selection-algorithm | 정의 절의 제안자 문장 둘을 뺌 |
 
 ## 남긴 문제
 
