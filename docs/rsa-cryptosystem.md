@@ -142,5 +142,6 @@ $\bmod n$ 에서 $1$ 의 제곱근은 넷이고, 이것이 여러 공격의 근�
 
 - [전자서명](digital-signatures.md)
 - [의미론적 안전성](semantic-security.md)
+- [Paillier 암호](paillier-cryptosystem.md)
 
 #cryptography #number_theory #computation
