@@ -357,6 +357,7 @@ graph TD
   - [Gibbs 현상](gibbs-phenomenon.md): 도약 옆에서 부분합이 도약 크기의 약 9 퍼센트만큼 넘치는 것, 사인 적분으로 정해지는 극한 모양, 부분합 평균과 Lanczos 시그마 인자
   - [Fejér 핵](fejer-kernel.md): 부분합의 Cesàro 평균이 쓰는 음이 아닌 핵, Fejér 정리와 Gibbs 현상의 부재
   - [삼각다항식의 Bernstein 부등식](bernstein-trigonometric-inequality.md): 차수 n 이하 삼각다항식의 도함수가 최댓값의 n 배 이하라는 부등식, Riesz 보간 공식의 증명, 구간 안쪽에서 대수 다항식의 기울기 상한
+  - [Nikolskii 부등식](nikolskii-inequality.md): 차수 n 이하 삼각다항식의 큰 지수 노름이 작은 지수 노름의 n^(1/p − 1/q) 상수배 이하라는 부등식, 제곱 노름에서 최댓값으로 가는 √(2n+1) 과 Dirichlet 핵의 등호
   - [Lobachevsky 함수](lobachevsky-function.md): Fourier 급수가 쌍곡 부피를 계산한다
 - [Wirtinger 부등식](wirtinger-inequality.md): 평균이 $0$ 인 주기함수를 도함수의 $L^2$ 노름으로 누르는 부등식, 최적 상수와 등호 조건
   - [Poincaré 부등식](poincare-inequality.md): 경계에서 $0$ 이거나 평균이 $0$ 인 함수를 기울기의 $L^p$ 노름으로 누르는 부등식, 최적 상수가 첫 고윳값의 역수라는 것, 볼록 영역과 Gauss 측도의 판본

@@ -125,6 +125,7 @@ $$
 - [범용 해시족](universal-hashing.md)
 - [Lucas 정리](lucas-theorem.md)
 - [LTE 보조정리](lifting-the-exponent-lemma.md)
+- [Thue 보조정리](thue-lemma.md)
 
 ### 대수 구조 확장
 

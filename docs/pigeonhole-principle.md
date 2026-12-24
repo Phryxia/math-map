@@ -148,6 +148,7 @@ $1$ 부터 $2n$ 까지에서 $n+1$ 개를 뽑으면 하나가 다른 하나를 �
 
 - [Davenport 상수](davenport-constant.md)
 - [Siegel 보조정리](siegel-lemma.md)
+- [Thue 보조정리](thue-lemma.md)
 - [암호 해시 함수](cryptographic-hash-functions.md)
 
 #combinatorics #graph_theory #number_theory

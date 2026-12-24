@@ -127,7 +127,7 @@ $$
 
 ## 수의 기하학
 
-$p\equiv1\pmod4$ 인 소수는 두 제곱수의 합이라는 Fermat 두 제곱수 정리(Fermat's theorem on sums of two squares)는 Minkowski 정리로 증명된다. $x^2\equiv-1\pmod p$ 인 $x$ 가 있고, $(1,x),(0,p)$ 가 생성하는 격자는 행렬식이 $p$ 이며 모든 격자점 $(a,b)$ 가 $a^2+b^2\equiv0\pmod p$ 를 만족한다. 반지름 $\sqrt{2p}$ 인 열린 원의 넓이가 $2\pi p\gt 4p$ 이므로 그 안에 $0$ 이 아닌 격자점이 있고, $0\lt a^2+b^2\lt 2p$ 이면서 $p$ 의 배수이므로 $a^2+b^2=p$ 다.
+$p\equiv1\pmod4$ 인 소수는 두 제곱수의 합이라는 Fermat 두 제곱수 정리(Fermat's theorem on sums of two squares)는 Minkowski 정리로 증명된다. $x^2\equiv-1\pmod p$ 인 $x$ 가 있고, $(1,x),(0,p)$ 가 생성하는 격자는 행렬식이 $p$ 이며 모든 격자점 $(a,b)$ 가 $a^2+b^2\equiv0\pmod p$ 를 만족한다. 반지름 $\sqrt{2p}$ 인 열린 원의 넓이가 $2\pi p\gt 4p$ 이므로 그 안에 $0$ 이 아닌 격자점이 있고, $0\lt a^2+b^2\lt 2p$ 이면서 $p$ 의 배수이므로 $a^2+b^2=p$ 다. 넓이 대신 정수 짝의 개수를 세는 [Thue 보조정리](thue-lemma.md)로도 같은 격자점을 찾는다.
 
 [대수적 수체](algebraic-number-fields.md)의 정수환과 단원군의 로그 상을 격자로 보고 Minkowski 정리를 적용하면 류수의 유한성과 [Dirichlet 단수 정리](dirichlet-unit-theorem.md)가 증명된다. 격자와 볼록체로 정수 문제를 다루는 분야를 수의 기하학(geometry of numbers)이라 한다.
 
