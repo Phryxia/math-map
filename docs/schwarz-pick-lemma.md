@@ -14,7 +14,7 @@ $$
 \left\vert\frac{\zeta-1/2}{1-\zeta/2}\right\vert\le\frac12
 $$
 
-실수축 위에서 등호를 풀면 $\zeta=0$ 과 $\zeta=4/5$ 가 나오고, 이 부등식이 정하는 영역은 지름이 $\lbrack 0,4/5\rbrack$ 인 원판이다. 그래서 $f(1/2)$ 는 중심 $2/5$, 반지름 $2/5$ 인 원판에 있고, 특히 $\vert f(1/2)\vert\le 4/5$ 다. $f(z)=(z+1/2)/(1+z/2)$ 는 $0$ 을 $1/2$ 로, $1/2$ 을 $4/5$ 로 보내므로 이 범위는 더 좁힐 수 없다.
+$\vert 1-\zeta/2\vert=\vert 2-\zeta\vert/2$ 이므로 이 부등식은 $\zeta$ 에서 $1/2$ 까지의 거리가 $2$ 까지의 거리의 $1/4$ 이하라는 뜻이다. 두 점까지의 거리의 비가 $1$ 보다 작은 상수 이하인 점의 모임은 원판이고, 두 점이 실수축 위에 있으므로 그 원판은 실수축에 대해 대칭이다. 실수축 위에서 등호를 풀면 $\zeta=0$ 과 $\zeta=4/5$ 가 나오므로 영역은 지름이 $\lbrack 0,4/5\rbrack$ 인 원판이다. 그래서 $f(1/2)$ 는 중심 $2/5$, 반지름 $2/5$ 인 원판에 있고, 특히 $\vert f(1/2)\vert\le 4/5$ 다. $f(z)=(z+1/2)/(1+z/2)$ 는 $0$ 을 $1/2$ 로, $1/2$ 을 $4/5$ 로 보내므로 이 범위는 더 좁힐 수 없다.
 
 부등식의 왼쪽은 $\zeta$ 와 $1/2$ 의 어긋남을, 오른쪽은 $1/2$ 과 $0$ 의 어긋남을 같은 식으로 잰 값이다. 원판의 두 점에 이 값을 주는 함수가 아래의 의사쌍곡 거리이고, 정리는 $f$ 가 이 값을 줄인다는 것이다.
 
@@ -46,7 +46,7 @@ $\rho(1/2,0)=1/2$ 이므로 $d(1/2,0)=\log 3$ 이다.
 
 ## Schwarz–Pick 보조정리
 
-$f:\mathbb D\to\mathbb D$ 가 정칙이면 모든 $z,w\in\mathbb D$ 에서 다음 두 부등식이 성립한다[^1].
+$f:\mathbb D\to\mathbb D$ 가 정칙이면 모든 $z,w\in\mathbb D$ 에서 다음 두 부등식이 성립한다[^1]. 첫째는 두 점 사이의 의사쌍곡 거리에 대한 것이고, 둘째는 $w$ 를 $z$ 에 붙인 극한으로 한 점에서의 도함수에 대한 것이다.
 
 $$
 \begin{gathered}
@@ -69,17 +69,17 @@ $f(z)=z^2$ 은 $0$ 과 $1/2$ 을 $0$ 과 $1/4$ 로 보내고, 쌍곡 거리는 $
 
 ## Ahlfors–Schwarz 보조정리
 
-Ahlfors 는 상대편 계량을 곡률만으로 다루는 판을 증명했다[^2]. 원판 위의 계량 $\lambda(z)\vert dz\vert$ 의 Gauss [곡률](curvature.md)이 모든 점에서 $-1$ 이하이면, 모든 점에서 $\lambda(z)\le 2/(1-\vert z\vert^2)$ 이다. 이것을 **Ahlfors–Schwarz 보조정리(Ahlfors–Schwarz lemma)** 라 한다. 정칙함수 $f$ 로 곡률 $-1$ 이하의 계량을 원판으로 당겨 오면 이 판에서 Schwarz–Pick 보조정리의 둘째 부등식이 나온다.
+둘째 부등식은 $f$ 가 Poincaré 계량을 늘리지 않는다는 것이고, 이 꼴은 함수가 가는 쪽의 계량을 Poincaré 계량에서 곡률이 $-1$ 이하인 아무 계량으로 넓혀도 성립한다[^2]. 정의 절에서 Poincaré 계량의 곡률을 적어 둔 것이 이 일반화 때문이다. 원판 위의 계량 $\lambda(z)\vert dz\vert$ 의 Gauss [곡률](curvature.md)이 모든 점에서 $-1$ 이하이면, 모든 점에서 $\lambda(z)\le 2/(1-\vert z\vert^2)$ 이다. 이것을 **Ahlfors–Schwarz 보조정리(Ahlfors–Schwarz lemma)** 라 한다. 정칙함수 $f$ 로 곡률 $-1$ 이하의 계량을 원판으로 당겨 오면 이 판에서 Schwarz–Pick 보조정리의 둘째 부등식이 나온다.
 
 # 활용
 
 - [Nevanlinna–Pick 보간](nevanlinna-pick-interpolation.md). 원판을 원판 안으로 보내고 두 점 $z_1,z_2$ 에서 값 $w_1,w_2$ 를 갖는 정칙함수는 $\rho(w_1,w_2)\le\rho(z_1,z_2)$ 일 때만 존재한다. 점이 둘일 때 Pick 행렬의 양의 준정부호 조건이 이 부등식이다.
-- [Picard 정리](picard-theorems.md). 두 점을 뺀 평면 $\mathbb C\setminus\lbrace 0,1\rbrace$ 은 곡률이 $-1$ 이하인 계량을 갖는다. Ahlfors–Schwarz 보조정리를 이 계량에 쓰면, $0$ 과 $1$ 을 값으로 갖지 않는 정칙함수의 도함수가 원점에서 얼마나 클 수 있는지 상계가 나오고, 반지름을 무한대로 보내면 Picard 의 작은 정리가 나온다.
-- [Bohr 반지름](bohr-radius.md). 원점에서의 도함수 상한을 $n$ 제곱근 평균으로 모든 계수에 옮기면 $\lvert a_n\rvert\le 1-\lvert a_0\rvert^2$ 이 되고, 이것으로 반지름 $1/3$ 안에서 계수 절댓값의 합이 $1$ 이하임을 증명한다.
+- [Picard 정리](picard-theorems.md). 두 점을 뺀 평면 $\mathbb C\setminus\lbrace 0,1\rbrace$ 은 곡률이 $-1$ 이하인 계량을 갖는다. Ahlfors–Schwarz 보조정리를 이 계량에 쓰면, 반지름 $R$ 인 원판에서 $0$ 과 $1$ 을 값으로 갖지 않는 정칙함수의 $\vert f'(0)\vert$ 에 $R$ 에 따른 상계가 나온다. 전해석함수는 모든 $R$ 에서 이 상계를 지켜야 하므로 $R\to\infty$ 로 보내면 $f'(0)=0$ 이고, 같은 논법을 모든 점에 쓰면 Picard 의 작은 정리가 나온다.
+- [Bohr 반지름](bohr-radius.md). $f(z)=\sum a_nz^n$ 을 $1$ 의 $n$ 제곱근만큼 돌린 값들로 평균하면 $a_0+a_nz^n+\cdots$ 꼴의 함수가 되고, 여기에 원점에서의 둘째 부등식을 쓰면 $\lvert a_n\rvert\le 1-\lvert a_0\rvert^2$ 이 나온다. 이것으로 $\lvert z\rvert\le 1/3$ 에서 $\sum\lvert a_n\rvert\lvert z\rvert^n\le 1$ 임을 증명한다.
 - 원판의 자기사상의 반복. 자기동형이 아닌 정칙함수 $f:\mathbb D\to\mathbb D$ 가 원판 안에 고정점을 가지면, 쌍곡 거리를 줄이므로 고정점은 하나뿐이고 반복 $f^{\circ n}$ 은 그 고정점으로 수렴한다. 고정점이 없을 때 반복이 경계의 한 점으로 수렴한다는 것이 [Denjoy–Wolff 정리](denjoy-wolff-theorem.md)다.
 - 여러 복소변수. 정칙사상이 늘리지 않는 거리를 원판의 쌍곡 거리로부터 정의한 것이 Kobayashi 의사거리(Kobayashi pseudo-distance)다. 이 거리가 참거리인 복소다양체는 [Kobayashi 쌍곡성](kobayashi-hyperbolicity.md)을 갖는다고 한다.
 
-[^1]: G. Pick, "Über die Beschränkungen analytischer Funktionen, welche durch vorgegebene Funktionswerte bewirkt werden", Mathematische Annalen 77 (1915).
+[^1]: G. Pick, "Über eine Eigenschaft der konformen Abbildung kreisförmiger Bereiche", Mathematische Annalen 77 (1916), 1–6.
 
 [^2]: L. V. Ahlfors, "An extension of Schwarz's lemma", Transactions of the American Mathematical Society 43 (1938).
 

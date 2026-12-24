@@ -18,7 +18,7 @@ $x=\pi/2$ 에서 $f=\pi^2/4\approx 2.467$ 이고, 첫 항까지의 합은 $2.546
 
 ## 삼각함수계와 직교성
 
-구간에서의 내적을 [Riemann 적분](riemann-integral.md)(또는 더 일반적으로 [Lebesgue 적분](lebesgue-integral.md))으로 정의한다.
+직관 절의 sin 급수는 $\lbrack 0,\pi\rbrack$ 의 함수를 홀함수로 $\lbrack -\pi,\pi\rbrack$ 에 늘인 것의 급수다. 그래서 일반적인 경우는 주기 $2\pi$ 인 함수를 한 주기 $\lbrack -\pi,\pi\rbrack$ 에서 다루고, sin 과 cos 를 한꺼번에 적는 복소 지수 $e^{inx}$ 를 쓴다. 이 구간에서의 내적을 [Riemann 적분](riemann-integral.md)(또는 더 일반적으로 [Lebesgue 적분](lebesgue-integral.md))으로 정의한다.
 
 $$
 \langle f, g\rangle = \frac{1}{2\pi}\int_{-\pi}^{\pi} f(x)\thinspace\overline{g(x)}\thinspace dx .
@@ -56,17 +56,17 @@ $(-\pi,\pi)$ 에서 $f(x)=x$ 이면 홀함수이므로 $a_n=0$ 이고, [부분�
 
 ## Dirichlet 핵
 
-부분합은 [합성곱](convolution.md)으로 쓰이고, 그 핵 $D_N$ 을 **Dirichlet 핵(Dirichlet kernel)** 이라 한다.
+부분합이 $f$ 로 수렴하는지 보려면 부분합을 $f$ 의 값들의 가중평균으로 적는 것이 편하다. 계수의 정의를 부분합에 넣으면 부분합은 [합성곱](convolution.md)이 되고, 그 핵 $D_N$ 을 **Dirichlet 핵(Dirichlet kernel)** 이라 한다.
 
 $$
 S_N f(x) = \frac{1}{2\pi}\int_{-\pi}^{\pi} f(x-t)\thinspace D_N(t)\thinspace dt,\qquad D_N(t) = \sum_{n=-N}^{N} e^{int} = \frac{\sin\big((N+\tfrac12)t\big)}{\sin(t/2)} .
 $$
 
-$N=1$ 이면 $D_1(t)=1+2\cos t$ 이고 $t=\pi$ 에서 $-1$ 이다. $D_N$ 의 적분은 항상 $2\pi$ 지만, 절댓값 적분을 $2\pi$ 로 나눈 값인 Lebesgue 상수(Lebesgue constant)는 $\log N$ 정도로 발산한다.
+$N=1$ 이면 $D_1(t)=1+2\cos t$ 이고 $t=\pi$ 에서 $-1$ 이다. $D_N$ 의 적분은 항상 $2\pi$ 지만, 절댓값 적분을 $2\pi$ 로 나눈 값인 Lebesgue 상수(Lebesgue constant)는 $\log N$ 정도로 발산한다. Lebesgue 상수는 $\lvert f\rvert\le 1$ 인 연속함수에서 $\lvert S_Nf(0)\rvert$ 가 가질 수 있는 상한이므로, 이것이 발산한다는 것은 부분합이 연속함수 전체에서 고르게 유계가 아니라는 뜻이다. 아래 점별 수렴 절에서 연속함수만으로는 수렴이 보장되지 않는 까닭이 이것이다.
 
 ## Cesàro 평균과 Fejér 핵
 
-부분합의 산술평균을 쓰면 핵이 음이 아닌 근사항등원이 된다. 그 핵이 [Fejér 핵](fejer-kernel.md)이다.
+핵이 음이 아니고 적분이 $2\pi$ 이며 $N$ 이 커질수록 질량이 $0$ 근처로 모이면, 그 핵과의 합성곱은 연속함수 $f$ 를 균등하게 $f$ 로 보낸다. 이런 핵의 열을 근사항등원(approximate identity)이라 한다. Dirichlet 핵은 음의 값 때문에 이 성질이 없고, 부분합의 산술평균을 쓰면 핵이 음이 아닌 근사항등원이 된다. 그 핵이 [Fejér 핵](fejer-kernel.md)이다.
 
 $$
 \sigma_N f = \frac{1}{N+1}\sum_{k=0}^{N} S_k f,\qquad F_N(t) = \frac{1}{N+1}\left(\frac{\sin\big(\tfrac{(N+1)t}{2}\big)}{\sin(t/2)}\right)^2 \ge 0 .
@@ -82,7 +82,7 @@ $$
 \Vert S_N f - f\Vert \xrightarrow[N\to\infty]{} 0,\qquad \sum_{n\in\mathbb{Z}} \vert\hat{f}(n)\vert^2 = \frac{1}{2\pi}\int_{-\pi}^{\pi} \vert f(x)\vert^2\thinspace dx .
 $$
 
-완비성 증명의 표준 경로는 Fejér 정리다. 연속 주기함수에 대해 Cesàro 평균이 균등수렴하므로 삼각다항식이 [연속함수](continuity.md) 공간에서 조밀하고, 연속함수가 $L^2$ 에서 조밀하므로 삼각함수계에 직교하는 벡터는 0뿐이다. 따라서 Parseval 등식은 Hilbert 공간의 일반론에서 유도된다.
+삼각함수계가 완비라는 사실은 보통 Fejér 정리로 증명한다. Fejér 정리는 연속 주기함수 $f$ 의 Cesàro 평균 $\sigma_Nf$ 가 $f$ 로 균등수렴한다는 정리다. 그러므로 삼각다항식이 [연속함수](continuity.md) 공간에서 조밀하고, 연속함수가 $L^2$ 에서 조밀하므로 삼각함수계에 직교하는 벡터는 0뿐이다. 따라서 Parseval 등식은 Hilbert 공간의 일반론에서 유도된다.
 
 편극(polarization)하면 다음 형태도 얻는다.
 
@@ -102,7 +102,13 @@ $$
 
 ## 점별 수렴
 
-부분합에서 $x$ 에서의 값 $s$ 를 빼면 Dirichlet 핵이 짝함수이므로 국소적인 적분만 남고, 다음 두 판정법이 나온다.
+점 $x$ 에서 부분합이 수렴할 후보 값을 $s$ 라 한다. 연속점이면 $s=f(x)$ 이고, 도약점이면 좌우극한의 평균이다. Dirichlet 핵은 짝함수이고 적분이 $2\pi$ 이므로 다음이 성립한다.
+
+$$
+S_Nf(x)-s=\frac{1}{2\pi}\int_0^{\pi}\bigl(f(x+t)+f(x-t)-2s\bigr)D_N(t)\thinspace dt
+$$
+
+$0$ 에서 떨어진 $t$ 에서는 Riemann–Lebesgue 보조정리로 적분이 $0$ 으로 가므로 $t=0$ 근처의 적분만 남고, 다음 두 판정법이 나온다.
 
 - Dini 판정(Dini test). 어떤 양수 $\delta$ 에 대해
 
@@ -118,7 +124,7 @@ $$
 S_N f(x) \longrightarrow \frac{f(x^+) + f(x^-)}{2}.
 $$
 
-일반적으로는 연속성만으로 부족하다. du Bois-Reymond 의 예처럼 어떤 점에서 부분합이 발산하는 연속 주기함수가 존재한다([균등유계성 원리](uniform-boundedness.md)로 존재만 보이는 것이 표준이다). 반면 Carleson 정리(Carleson's theorem)로 제곱적분가능한 함수의 Fourier 급수는 거의 어디서나 수렴한다[^1]. 적분가능하기만 한 함수에서는 이것조차 거짓이며, 어디서나 발산하는 Kolmogorov 의 예가 있다.
+일반적으로는 연속성만으로 부족하다. du Bois-Reymond 의 예처럼 어떤 점에서 부분합이 발산하는 연속 주기함수가 존재한다(보통은 [균등유계성 원리](uniform-boundedness.md)로 이런 함수가 있다는 것만 보인다). 반면 Carleson 정리(Carleson's theorem)로 제곱적분가능한 함수의 Fourier 급수는 거의 어디서나 수렴한다[^1]. 적분가능하기만 한 함수에서는 이것조차 거짓이며, 어디서나 발산하는 Kolmogorov 의 예가 있다.
 
 ## Gibbs 현상
 
@@ -152,11 +158,11 @@ $$
 u(x,t) = \sum_{n=1}^{\infty} b_n\thinspace e^{-\kappa n^2 t} \sin(nx),\qquad b_n = \frac{2}{\pi}\int_{0}^{\pi} f(x)\sin(nx)\thinspace dx .
 $$
 
-$t\gt 0$ 이면 계수가 지수적으로 줄어들므로 해는 즉시 무한히 매끄러워진다. 열방정식의 평활화 성질이 계수 감쇠로 나타난다. [파동방정식](wave-equation.md)에서는 지수 대신 $\cos(nct)$ , $\sin(nct)$ 가 나오며 감쇠가 없어 초기 불연속이 그대로 전파된다.
+$t\gt 0$ 이면 계수가 지수적으로 줄어들므로 해는 즉시 무한히 매끄러워진다. 열방정식이 처음 온도를 매끄럽게 만드는 성질은 계수가 지수적으로 줄어드는 것으로 드러난다. [파동방정식](wave-equation.md)에서는 지수 대신 $\cos(nct)$ , $\sin(nct)$ 가 나오며 감쇠가 없어 초기 불연속이 그대로 전파된다.
 
 ## 이산 변환과의 관계
 
-표본을 유한개만 쓰면 적분이 유한합이 되고, 그것이 [이산 Fourier 변환](fourier.md)이다. 실제 계산은 이 유한 버전과 [고속 Fourier 변환](fft.md)(fast Fourier transform, FFT)으로 한다. 주기함수를 [멱급수](power-series.md)로 전개하는 경우와는 다르다. 멱급수는 해석적 함수에만 쓸 수 있고 수렴 반경 안에서만 유효하지만, Fourier 급수는 매끄럽지 않은 함수, 불연속 함수에도 적용되며 전 구간에서 평균적으로 수렴한다.
+표본을 유한개만 쓰면 적분이 유한합이 되고, 그것이 [이산 Fourier 변환](fourier.md)이다. 실제 계산은 이 유한 버전과 [고속 Fourier 변환](fft.md)(fast Fourier transform, FFT)으로 한다. 함수를 기저 함수의 합으로 펼친다는 점에서 Fourier 급수는 [멱급수](power-series.md)와 견줄 만하지만 쓰이는 범위가 다르다. 멱급수는 해석적 함수에만 쓸 수 있고 수렴 반경 안에서만 유효하지만, Fourier 급수는 매끄럽지 않은 함수, 불연속 함수에도 적용되며 전 구간에서 평균적으로 수렴한다.
 
 ## 다른 방향의 확장
 
