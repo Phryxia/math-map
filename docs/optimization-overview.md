@@ -47,6 +47,8 @@ graph TD
   - [기하 중앙값](geometric-median.md): 점까지의 거리 합을 최소화하는 점, 단위벡터 합이 0 인 최적성 조건과 Fermat 점, Weiszfeld 반복의 단조 감소, 붕괴점 1/2
   - [John 타원체](john-ellipsoid.md): 볼록체에 포함되는 부피 최대의 타원체, 존재와 유일성, 볼록체를 n 배 안에 가두는 John 정리와 대칭일 때의 √n, 접점 분해 조건, Löwner 타원체와의 쌍대, log det 최대화로 하는 계산
 - [Helly 정리](helly-theorem.md): 볼록집합 모임의 공통점을 $d+1$ 개씩의 교집합으로 판정하는 정리, Radon 분할과 Carathéodory 정리
+  - [Kirchberger 정리](kirchberger-theorem.md): 빨간 점과 파란 점이 어느 d + 2 개씩 초평면으로 갈리면 전체가 갈린다는 정리, 매개변수 공간의 Helly 증명과 Radon 분할로 만든 등호 예
+  - [Jung 정리](jung-theorem.md): 지름이 D 인 집합을 반지름 D√(n/(2(n+1))) 의 공 하나로 덮는다는 정리, 점 n + 1 개의 계산과 정단체의 등호
   - [시나리오 방법](scenario-approach.md): 불확실한 제약의 표본을 모두 만족하는 볼록 최적화의 해, 지지 제약이 결정 변수의 수 이하라는 Helly 정리의 증명, 분포와 상관없는 이항분포 꼴의 위반 확률 상계, 59 개 표본의 예, 제약 버리기
   - [Shapley–Folkman 보조정리](shapley-folkman-lemma.md): 볼록하지 않은 집합의 Minkowski 합이 볼록 껍질에 가까워진다는 정리, 집합 밖의 점을 고르는 항이 차원 수 이하인 분해, Starr 의 거리 상계, 쌍대 간극과 비볼록 시장
 - [다색 Carathéodory 정리](colorful-caratheodory.md): 색마다 원점을 둘러싸는 점 집합에서 하나씩 골라 원점을 둘러싸는 단체, 첫째 선택 보조정리
