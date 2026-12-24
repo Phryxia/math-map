@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 84 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 94 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -92,6 +92,16 @@
 | alternating-automata | 여집합 구성의 상태 수 표현을 고침 |
 | generalized-geography | 정리 뒤의 제안자 문장을 빼고 각주를 진술에 붙임 |
 | interactive-proofs | 정의 절의 제안자 문장 둘을 빼고 각주를 진술에 붙임 |
+| gkr-protocol | 정리 뒤의 제안자 문장을 빼고 각주를 진술에 붙임 |
+| mip-nexp | 정의 절과 정리 뒤의 제안자 문장을 빼고 각주를 진술에 붙임 |
+| nc-hierarchy | 정의 절의 이름 유래 문장을 약어 풀이로 줄임 |
+| barrington-theorem | 정리 뒤의 제안자 문장을 빼고 각주를 진술에 붙임. 교환자 예는 계산으로 맞춤 |
+| parallel-prefix-sum | 빼기의 예 값 -7 을 -8 로 고치고 각주 정의의 순서를 맞춤 |
+| splay-trees | 정의 절의 제안자 문장을 빼고 각주를 진술에 붙임. 높이 514 는 계산으로 맞춤 |
+| sprague-grundy-theorem | octal game 의 번역을 misère Nim 문서와 같은 팔진 게임으로 맞춤 |
+| misere-nim | 고칠 곳 없음 |
+| star-free-languages | 고칠 곳 없음. 문법 모노이드 다섯 원소는 손으로 맞춤 |
+| strategy-stealing | 고칠 곳 없음 |
 
 ## 남긴 문제
 
