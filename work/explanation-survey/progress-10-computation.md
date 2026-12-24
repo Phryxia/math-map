@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 74 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 84 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -82,6 +82,16 @@
 | seese-theorem | 목록과 각주 사이 빈 줄만 더함 |
 | segment-trees | 고칠 곳 없음 |
 | selection-algorithm | 정의 절의 제안자 문장 둘을 뺌 |
+| set-cover | 정의 절의 제안자 문장과 출처 없는 이름 둘을 뺌 |
+| dominating-set | 고칠 곳 없음 |
+| skip-lists | 정의 절의 제안자 문장을 빼고 각주를 진술에 붙임 |
+| smallest-enclosing-circle | 출처 없는 이름을 뺌 |
+| solomonoff-induction | 고칠 곳 없음 |
+| space-complexity | 고칠 곳 없음 |
+| alternating-turing-machines | 정리 뒤의 제안자 문장을 빼고 각주를 진술에 붙임 |
+| alternating-automata | 여집합 구성의 상태 수 표현을 고침 |
+| generalized-geography | 정리 뒤의 제안자 문장을 빼고 각주를 진술에 붙임 |
+| interactive-proofs | 정의 절의 제안자 문장 둘을 빼고 각주를 진술에 붙임 |
 
 ## 남긴 문제
 
