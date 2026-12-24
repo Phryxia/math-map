@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 54 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 64 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -62,6 +62,16 @@
 | master-theorem | 고칠 곳 없음 |
 | closest-pair-of-points | 정의 절의 제안 연도 문장을 뺌 |
 | karatsuba-multiplication | 고칠 곳 없음 |
+| natural-proofs | 넓음을 보이는 합집합 상한을 한 줄 더함 |
+| radix-sort | 고칠 곳 없음 |
+| range-trees | 정의 절의 제안 연도 문장을 뺌 |
+| rank-pairing-heaps | 2형 순위 규칙의 0,i 경우를 원문대로 i 가 2 이상으로 고치고, 순위 상한과 키 감소 하한을 원문 조건대로 적음 |
+| hilberts-tenth-problem | 출처 없는 연도와 이름을 빼고 Robinson 가설 문장에 각주를 담 |
+| recursive-functions | 정의 절의 연도 문장을 뺌 |
+| church-turing-thesis | 동치 증명을 Turing 논문의 부록으로 각주하고 출처 없는 연도를 뺌 |
+| register-machines | 출처 없는 연도와 이름 셋을 뺌 |
+| fractran | PRIMEGAME 단계 수를 다시 돌려 확인하고, 분수 목록을 두 줄로 나눔 |
+| reservoir-sampling | 정의 절의 제안자 문장 둘을 빼고 가중치와 순위 값의 관계를 더함 |
 
 ## 남긴 문제
 
