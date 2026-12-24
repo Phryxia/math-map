@@ -57,7 +57,7 @@ $$
 \frac{1}{n}\sum_{i=1}^na_ib_i\ge\Big(\frac{1}{n}\sum_{i=1}^na_i\Big)\Big(\frac{1}{n}\sum_{i=1}^nb_i\Big)
 $$
 
-$b$ 의 첨자를 $k$ 칸씩 돌린 $n$ 개의 순열 $\sigma_k(i)=i+k$ (법 $n$) 의 합을 모두 더하면 $\bigl(\sum_ia_i\bigr)\bigl(\sum_ib_i\bigr)$ 이다. 각 합이 같은 순서의 합 이하이므로 양변을 $n^2$ 으로 나누면 된다. 직관 절의 값에서는 $22/3\approx 7.33$ 이 $3\cdot 2=6$ 이상이다.
+$b$ 의 첨자를 $k$ 칸씩 돌린 $n$ 개의 순열 $\sigma_k(i)=i+k$ (법 $n$) 의 합을 모두 더하면 $\bigl(\sum_ia_i\bigr)\bigl(\sum_ib_i\bigr)$ 이다. 각 합이 같은 순서의 합 이하이므로 양변을 $n^2$ 으로 나누면 된다. 직관 절의 값에서는 $22/3\approx 7.33$ 이 $3\cdot 2=6$ 이상이다. 두 변의 차가 얼마나 클 수 있는지는 [Grüss 부등식](gruss-inequality.md)이 $a$ 와 $b$ 의 값의 범위로 누른다.
 
 ## 산술-기하 평균 부등식의 증명
 
