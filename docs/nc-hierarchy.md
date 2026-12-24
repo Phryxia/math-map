@@ -29,7 +29,7 @@ $$
 \mathrm{NC}=\bigcup_{i\ge 0}\mathrm{NC}^i=\bigcup_{i\ge 0}\mathrm{AC}^i
 $$
 
-이다. 출력이 여러 비트인 함수도 출력 비트마다 회로를 두어 같은 부류에 넣는다. 직관의 덧셈은 입력 수에 제한이 없는 게이트로 깊이 $3$ 이므로 $\mathrm{AC}^0$ 에 들고, 입력이 둘인 게이트로 깊이 $O(\log n)$ 이므로 $\mathrm{NC}^1$ 에 든다. 이름 NC 는 S. A. Cook 이 N. Pippenger 의 이름을 따서 Nick's Class 로 붙였다[^1][^2].
+이다. 출력이 여러 비트인 함수도 출력 비트마다 회로를 두어 같은 부류에 넣는다. 직관의 덧셈은 입력 수에 제한이 없는 게이트로 깊이 $3$ 이므로 $\mathrm{AC}^0$ 에 들고, 입력이 둘인 게이트로 깊이 $O(\log n)$ 이므로 $\mathrm{NC}^1$ 에 든다. NC 는 Nick's Class 의 약어이고, Nick 은 N. Pippenger 를 가리킨다[^1][^2].
 
 ## P-완전
 

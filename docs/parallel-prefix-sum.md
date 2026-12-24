@@ -78,7 +78,7 @@ $d=2^j$ 단계가 끝난 뒤 $y_i=x_{\max(0,\thinspace i-2^{j+1}+1)}\oplus\cdots
 
 ## 결합법칙이 필요한 까닭
 
-두 알고리즘 모두 $(x_0\oplus x_1)\oplus(x_2\oplus x_3)$ 처럼 괄호를 바꾸어 계산한다. 결합법칙만 쓰고 교환법칙은 쓰지 않으므로 원소의 순서는 지킨다. 빼기는 결합법칙을 만족하지 않아 $(3-1)-(7-2)=-3$ 과 $((3-1)-7)-2=-7$ 이 다르므로, 이 방법으로 앞에서부터 빼 나간 값을 구할 수 없다.
+두 알고리즘 모두 $(x_0\oplus x_1)\oplus(x_2\oplus x_3)$ 처럼 괄호를 바꾸어 계산한다. 결합법칙만 쓰고 교환법칙은 쓰지 않으므로 원소의 순서는 지킨다. 빼기는 결합법칙을 만족하지 않아 $(3-1)-(7-2)=-3$ 과 $((3-1)-7)-2=-8$ 이 다르므로, 이 방법으로 앞에서부터 빼 나간 값을 구할 수 없다.
 
 ## Brent 정리
 
@@ -94,8 +94,8 @@ $d=2^j$ 단계가 끝난 뒤 $y_i=x_{\max(0,\thinspace i-2^{j+1}+1)}\oplus\cdots
 [^1]: P. M. Kogge, H. S. Stone, "A parallel algorithm for the efficient solution of a general class of recurrence equations", *IEEE Transactions on Computers* C-22 (1973), 786–793.
 [^2]: G. E. Blelloch, "Prefix sums and their applications", Technical Report CMU-CS-90-190, Carnegie Mellon University (1990).
 [^3]: R. P. Brent, "The parallel evaluation of general arithmetic expressions", *Journal of the ACM* 21 (1974), 201–206.
-[^5]: W. D. Hillis, G. L. Steele Jr., "Data parallel algorithms", *Communications of the ACM* 29 (1986), 1170–1183.
 [^4]: R. E. Ladner, M. J. Fischer, "Parallel prefix computation", *Journal of the ACM* 27 (1980), 831–838.
+[^5]: W. D. Hillis, G. L. Steele Jr., "Data parallel algorithms", *Communications of the ACM* 29 (1986), 1170–1183.
 
 # 연관 문서
 

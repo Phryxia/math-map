@@ -48,7 +48,7 @@ Grundy 값은 국면의 그래프에서 역방향으로 계산되므로 국면 �
 
 # 활용
 
-- 뺄셈 게임(subtraction game)과 팔각 게임(octal game). 한 번에 가져갈 수 있는 돌의 수를 제한한 게임에서 Grundy 값의 수열이 주기적이 되는지를 정리로 계산한다.
+- 뺄셈 게임(subtraction game)과 팔진 게임(octal game). 한 번에 가져갈 수 있는 돌의 수를 제한한 게임에서 Grundy 값의 수열이 주기적이 되는지를 정리로 계산한다.
 - 그래프 위의 게임. 유향 비순환 그래프에서 말 여러 개를 옮기는 게임은 말 하나짜리 게임의 합이고, 정점마다 Grundy 값을 위상순 역순으로 매겨 판정한다.
 
 [^1]: R. Sprague, "Über mathematische Kampfspiele", Tôhoku Mathematical Journal 41 (1935), 438–444.
