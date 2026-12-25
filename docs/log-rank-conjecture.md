@@ -22,7 +22,7 @@ $$
 D(f)\le\left(\log_2\mathrm{rank}(f)\right)^{c}+c
 $$
 
-를 만족하는 상수 $c$ 가 존재한다는 진술이다. 뒤의 $+c$ 는 계수가 $1$ 인 함수를 위한 것이다. L. Lovász 와 M. Saks 가 1988 년에 내놓았다[^1].
+를 만족하는 상수 $c$ 가 존재한다는 진술이다[^1]. 뒤의 $+c$ 는 계수가 $1$ 인 함수를 위한 것이다.
 
 $n=1$ 의 동등 함수는 $M_f$ 가 $2\times 2$ 단위행렬이라 $\mathrm{rank}(f)=2$ 이고, Alice 가 $x$ 를 1 비트로 보내고 Bob 이 답을 1 비트로 알려 $D(f)=2$ 다. 부등식의 오른쪽은 $1+c$ 이므로 $c\ge 1$ 이면 성립한다. 직관의 상한 $r+1$ 은 $\log_2 r$ 의 지수 함수이므로 이 진술을 주지 못한다.
 
@@ -32,7 +32,7 @@ $n=1$ 의 동등 함수는 $M_f$ 가 $2\times 2$ 단위행렬이라 $\mathrm{ran
 
 ## 단색 직사각형과의 동치
 
-정리(Nisan–Wigderson). 로그 계수 추측은 다음과 동치다. 상수 $c$ 가 존재해, 계수가 $r$ 인 모든 0-1 행렬에 성분 수가 전체의 $2^{-(\log_2 r)^c}$ 배 이상인 단색 직사각형이 존재한다[^2].
+정리. 로그 계수 추측은 다음과 동치다. 상수 $c$ 가 존재해, 계수가 $r$ 인 모든 0-1 행렬에 성분 수가 전체의 $2^{-(\log_2 r)^c}$ 배 이상인 단색 직사각형이 존재한다[^2].
 
 증명의 요지. 비용 $D$ 인 규칙은 $M_f$ 를 $2^D$ 개 이하의 단색 직사각형으로 나누므로 가장 큰 것이 전체의 $2^{-D}$ 배 이상이다. 거꾸로, 단색 직사각형 $A\times B$ 를 왼쪽 위에 놓고 $M_f$ 를 왼쪽 위 $R$, 오른쪽 위 $P$, 왼쪽 아래 $Q$, 오른쪽 아래 $S$ 의 네 블록으로 나눈다. $R$ 이 $0$ 으로 차 있으면 $\mathrm{rank}\thinspace P+\mathrm{rank}\thinspace Q\le r$ 이고, $1$ 로 차 있으면 모든 성분이 $1$ 인 행렬을 빼서 같은 논법으로 $r+3$ 이하다.
 
@@ -43,12 +43,12 @@ $P$ 의 계수가 작으면 Alice 가 $x\in A$ 인지 1 비트로 알린다. 그
 ## 알려진 상한
 
 - 직관 절의 규칙으로 $D(f)\le\mathrm{rank}(f)+1$ 이다.
-- S. Lovett 가 $D(f)=O\left(\sqrt{\mathrm{rank}(f)}\thinspace\log\mathrm{rank}(f)\right)$ 를 증명했다[^3].
-- B. Sudakov 와 I. Tomon 이 로그 인수를 없애 $D(f)=O\left(\sqrt{\mathrm{rank}(f)}\right)$ 를 증명했다[^4].
+- $D(f)=O\left(\sqrt{\mathrm{rank}(f)}\thinspace\log\mathrm{rank}(f)\right)$ 다[^3].
+- 로그 인수를 없애 $D(f)=O\left(\sqrt{\mathrm{rank}(f)}\right)$ 로 줄일 수 있다[^4].
 
 ## 지수의 하한
 
-정리(Kushilevitz, Nisan–Wigderson). 함수족 $f_n$ 이 존재해 $D(f_n)=\Omega(n)$ 이고 $\log_2\mathrm{rank}(f_n)=O(n^{\log_6 3}\log n)$ 이다[^2]. 따라서 추측의 지수 $c$ 는 $\log_3 6\approx 1.63$ 보다 작을 수 없다.
+정리. 함수족 $f_n$ 이 존재해 $D(f_n)=\Omega(n)$ 이고 $\log_2\mathrm{rank}(f_n)=O(n^{\log_6 3}\log n)$ 이다[^2]. 따라서 추측의 지수 $c$ 는 $\log_3 6\approx 1.63$ 보다 작을 수 없다.
 
 구성의 요지. 불 함수 $g:\lbrace 0,1\rbrace^n\to\lbrace 0,1\rbrace$ 를 실수 계수 다중선형 다항식 $g(z)=\sum_S c_S\prod_{i\in S}z_i$ 로 쓰고, 좌표별 논리곱 $x\wedge y$ 로 $f(x,y)=g(x\wedge y)$ 를 놓는다. 그러면
 
@@ -56,11 +56,11 @@ $$
 f(x,y)=\sum_S c_S\Bigl(\prod_{i\in S}x_i\Bigr)\Bigl(\prod_{i\in S}y_i\Bigr)
 $$
 
-이고 항마다 계수가 $1$ 인 행렬이므로 $\mathrm{rank}(f)$ 는 $g$ 의 항의 수 이하다. E. Kushilevitz 의 함수는 차수가 $3$ 인 6 변수 함수를 $k$ 번 거듭 합성한 것이다. $n=6^k$ 변수에서 차수가 $3^k=n^{\log_6 3}$ 이므로 항의 수는 $n^{n^{\log_6 3}}$ 이하다.
+이고 항마다 계수가 $1$ 인 행렬이므로 $\mathrm{rank}(f)$ 는 $g$ 의 항의 수 이하다. 정리의 함수족은 차수가 $3$ 인 6 변수 함수를 $k$ 번 거듭 합성한 것이다. $n=6^k$ 변수에서 차수가 $3^k=n^{\log_6 3}$ 이므로 항의 수는 $n^{n^{\log_6 3}}$ 이하다.
 
 ## 근사 계수 추측의 반례
 
-행렬 $M$ 의 [근사 계수](approximate-rank.md)(approximate rank)는 모든 성분이 $M$ 의 성분과 $1/3$ 이하로 차이 나는 실행렬 가운데 가장 작은 계수다. 무작위 통신 복잡도 $R(f)$ 가 근사 계수의 로그의 다항식 이하라는 진술을 로그 근사 계수 추측(log-approximate-rank conjecture)이라 한다. A. Chattopadhyay, N. S. Mande, S. Sherif 가 이 진술을 만족하지 않는 함수족을 구성했다[^5].
+행렬 $M$ 의 [근사 계수](approximate-rank.md)(approximate rank)는 모든 성분이 $M$ 의 성분과 $1/3$ 이하로 차이 나는 실행렬 가운데 가장 작은 계수다. 무작위 통신 복잡도 $R(f)$ 가 근사 계수의 로그의 다항식 이하라는 진술을 로그 근사 계수 추측(log-approximate-rank conjecture)이라 한다. 이 진술을 만족하지 않는 함수족이 있어, 로그 근사 계수 추측은 거짓이다[^5].
 
 # 활용
 

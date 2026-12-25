@@ -86,9 +86,9 @@ $$
 
 정점 $n$ 개인 그래프의 변마다 비트 하나를 두고, 두 정점 $s,t$ 가 경로로 이어지는지 판정하는 함수 $\mathrm{STCON}$ (s–t connectivity) 은 단조다. 길이 $2^k$ 이하의 경로를 중간 정점 $w$ 에서 둘로 자르는 OR 과 AND 를 $k=\log_2 n$ 번 쌓으면 $\mathrm{depth}^+(\mathrm{STCON})=O(\log^2 n)$ 이다.
 
-$\mathrm{mKW}\_{\mathrm{STCON}}$ 를 Alice 가 $s$ 에서 $t$ 로 가는 경로 하나만 받고, Bob 이 정점을 $s$ 쪽과 $t$ 쪽으로 나눈 분할에서 같은 쪽끼리의 변을 모두 받는 입력으로 좁히면, 두 사람은 경로에서 분할을 가로지르는 변을 찾아야 한다. M. Karchmer 와 A. Wigderson 은 이 게임에 $\Omega(\log^2 n)$ 비트가 필요함을 보여 $\mathrm{depth}^+(\mathrm{STCON})=\Theta(\log^2 n)$ 을 증명했다[^1].
+$\mathrm{mKW}\_{\mathrm{STCON}}$ 를 Alice 가 $s$ 에서 $t$ 로 가는 경로 하나만 받고, Bob 이 정점을 $s$ 쪽과 $t$ 쪽으로 나눈 분할에서 같은 쪽끼리의 변을 모두 받는 입력으로 좁히면, 두 사람은 경로에서 분할을 가로지르는 변을 찾아야 한다. 이 게임에는 $\Omega(\log^2 n)$ 비트가 필요하고, 그래서 $\mathrm{depth}^+(\mathrm{STCON})=\Theta(\log^2 n)$ 이다[^1].
 
-R. Raz 와 A. Wigderson 은 그래프에 완전 [매칭](matchings.md)이 있는지 판정하는 단조 회로가 깊이 $\Omega(n)$ 을 요구함을 같은 방법으로 증명했다[^3]. $\mathrm{mKW}$ 게임을 무작위 규칙의 서로소 판정 하한 $\Omega(n)$ 으로 환원한다.
+같은 방법으로, 그래프에 완전 [매칭](matchings.md)이 있는지 판정하는 단조 회로는 깊이 $\Omega(n)$ 을 요구한다[^3]. 증명은 $\mathrm{mKW}$ 게임을 무작위 규칙의 서로소 판정 하한 $\Omega(n)$ 으로 환원한다.
 
 ## Karchmer–Raz–Wigderson 추측
 

@@ -48,11 +48,11 @@ GapP 는 덧셈, 뺄셈, 다항식 개 인수의 곱에 닫혀 있다. $P(\pm f_
 
 ## 진리표 환원
 
-교집합의 닫힘을 상수 번 되풀이하면 상수 개의 PP 언어의 논리곱이 PP 에 속한다. L. Fortnow 와 N. Reingold 는 유리함수 근사를 더 써서, PP 질문을 다항식 개 한꺼번에 묻고 그 답으로 판정하는 진리표 환원(truth-table reduction)에도 PP 가 닫혀 있음을 보였다[^2].
+교집합의 닫힘을 상수 번 되풀이하면 상수 개의 PP 언어의 논리곱이 PP 에 속한다. 유리함수 근사를 더 쓰면, PP 질문을 다항식 개 한꺼번에 묻고 그 답으로 판정하는 진리표 환원(truth-table reduction)에도 PP 가 닫혀 있다[^2].
 
 # 활용
 
-- [후선택 양자 계산](postselected-quantum-computation.md). S. Aaronson 은 $\mathrm{PostBQP}=\mathrm{PP}$ 를 보이고, 후선택 회로 둘을 나란히 돌리는 것으로 교집합 닫힘의 다른 증명을 주었다[^3].
+- [후선택 양자 계산](postselected-quantum-computation.md). $\mathrm{PostBQP}=\mathrm{PP}$ 이므로, 후선택 회로 둘을 나란히 돌리는 것이 교집합 닫힘의 다른 증명이 된다[^3].
 
 [^1]: R. Beigel, N. Reingold, D. Spielman, "PP is closed under intersection", Journal of Computer and System Sciences 50 (1995), 191–202.
 [^2]: L. Fortnow, N. Reingold, "PP is closed under truth-table reductions", Information and Computation 124 (1996), 1–6.

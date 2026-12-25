@@ -66,9 +66,9 @@ $n=2^k$ 이면 이 하한에 등호가 성립한다. $n$ 비트를 반씩 나눈
 
 # 활용
 
-- 공식 크기 하한. 패리티 하한 $n^2$ 은 같은 함수의 상한과 맞는다. J. Håstad 는 Andreev 함수(Andreev's function)의 De Morgan 공식 크기가 $n^{3-o(1)}$ 이상임을, 변수 일부를 무작위로 고정할 때 공식이 줄어드는 비율인 [공식의 수축 지수](formula-shrinkage.md)로 증명했다[^2].
-- [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)의 공식 크기 판본. 대화 나무의 잎 수 하한을 단색 직사각형 분할의 하한으로 바꾸어 세는 방법의 첫 예다.
-- 양자 적대자 측도. S. Laplante, T. Lee, M. Szegedy 는 이 측도를 양자 질의 하한의 적대자 측도로 넓히고, 같은 직사각형 분할 논법으로 그 제곱이 공식 크기의 하한임을 증명했다[^3].
+- 공식 크기 하한. 패리티 하한 $n^2$ 은 같은 함수의 상한과 맞는다. 변수 일부를 무작위로 고정할 때 공식이 줄어드는 비율인 [공식의 수축 지수](formula-shrinkage.md)로 Andreev 함수(Andreev's function)의 De Morgan 공식 크기가 $n^{3-o(1)}$ 이상임을 증명한다[^2].
+- [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)의 공식 크기 판본. 대화 나무의 잎 수 하한을 단색 직사각형 분할의 하한으로 바꾸어 세는 방법의 예다.
+- 양자 적대자 측도. 이 측도를 양자 질의 하한의 적대자 측도로 넓히면, 같은 직사각형 분할 논법으로 그 제곱이 공식 크기의 하한이 된다[^3].
 
 [^1]: V. M. Khrapchenko, "Complexity of the realization of a linear function in the class of Π-circuits", Mathematical Notes of the Academy of Sciences of the USSR 9 (1971), 21–23.
 [^2]: J. Håstad, "The shrinkage exponent of de Morgan formulas is 2", SIAM Journal on Computing 27 (1998), 48–64.

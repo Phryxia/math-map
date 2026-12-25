@@ -46,7 +46,7 @@ $$
 
 ## 단위행렬의 근사 계수
 
-직관 절의 무작위 벡터 구성은 [Johnson–Lindenstrauss 보조정리](johnson-lindenstrauss-lemma.md)의 증명과 같은 집중 부등식을 쓴다. 이것으로 $\mathrm{rank}\_\varepsilon(I_N)=O(\log N/\varepsilon^2)$ 이다. Alon 은 $1/(2\sqrt N)\le\varepsilon\lt 1/2$ 에서 하한도 거의 같은 꼴임을 보였다[^1].
+직관 절의 무작위 벡터 구성은 [Johnson–Lindenstrauss 보조정리](johnson-lindenstrauss-lemma.md)의 증명과 같은 집중 부등식을 쓴다. 이것으로 $\mathrm{rank}\_\varepsilon(I_N)=O(\log N/\varepsilon^2)$ 이다. $1/(2\sqrt N)\le\varepsilon\lt 1/2$ 에서는 하한도 거의 같은 꼴이다[^1].
 
 $$
 \mathrm{rank}\_\varepsilon(I_N)\ge\frac{c\log N}{\varepsilon^2\log(1/\varepsilon)}
@@ -56,7 +56,7 @@ $c$ 는 절대상수다. 같음 판정 함수에서 $N=2^n$ 이면 $\log\mathrm{
 
 ## 로그 근사 계수 추측의 반례
 
-확률 통신 복잡도가 $\log\mathrm{rank}\_{1/3}(M_f)$ 의 다항식 이하라는 진술을 로그 근사 계수 추측이라 한다. Chattopadhyay, Mande, Sherif 는 이 진술을 만족하지 않는 함수족을 구성했다[^2]. 그래서 위 부등식의 반대 방향은 다항식 관계로 성립하지 않는다.
+확률 통신 복잡도가 $\log\mathrm{rank}\_{1/3}(M_f)$ 의 다항식 이하라는 진술을 로그 근사 계수 추측이라 한다. 이 진술을 만족하지 않는 함수족이 있다[^2]. 그래서 위 부등식의 반대 방향은 다항식 관계로 성립하지 않는다.
 
 # 활용
 
