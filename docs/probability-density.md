@@ -142,5 +142,6 @@ $X$ 가 $\mathbb R^n$ 의 $\lambda$ 측도 $0$ 인 집합에 값을 가지면 $\
 - [미분 엔트로피](differential-entropy.md)
 - [중요도 표집](importance-sampling.md)
 - [핵밀도추정](kernel-density-estimation.md)
+- [Ziggurat 알고리즘](ziggurat-algorithm.md)
 
 #probability #measure_theory #statistics

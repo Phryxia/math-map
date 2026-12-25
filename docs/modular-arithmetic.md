@@ -128,6 +128,7 @@ $$
 - [Thue 보조정리](thue-lemma.md)
 - [Vigenère 암호](vigenere-cipher.md)
 - [Hill 암호](hill-cipher.md)
+- [Playfair 암호](playfair-cipher.md)
 
 ### 대수 구조 확장
 
