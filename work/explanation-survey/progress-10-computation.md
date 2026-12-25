@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 104 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 114 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -112,6 +112,16 @@
 | baker-gill-solovay-theorem | B 의 구성에서 길이를 앞 단계가 물은 문자열보다 길게 고르도록 고침. 출처 없는 증명 방법 문장 두 개를 뺌 |
 | algebrization | 제안자와 연도 문장을 빼고 각주를 진술에 붙임. 서로소 하한의 길이를 N = 2ⁿ 으로 밝힘 |
 | ladner-theorem | 정리 뒤의 제안자 문장을 뺌. 덧붙이기 증명을 Ladner 의 것으로 쓴 개요 문장을 고침 |
+| todd-coxeter | 출처 없는 중간 폭발 사례 문장을 뺌. 예시 표의 관계자 순회는 손으로 맞춤 |
+| dynamic-programming | 탐욕이 통하면 동적 계획법으로도 풀린다는 근거 없는 포함 문장을 거스름돈 반례로 바꿈. Hirschberg 알고리즘을 본문 링크로 바꿈 |
+| edit-distance | 정의 절의 연도 문장과 정리 뒤의 제안자 문장을 빼고 각주를 진술에 붙임 |
+| greedy-algorithms | 맞지 않는 문제에서도 근사해를 준다는 개요 문장을 고침. 제안자 문장 둘을 빼고 각주를 진술에 붙임 |
+| hirschberg-algorithm | 정의 절의 제안자 문장과 활용의 제안자 문장을 빼고 각주를 진술에 붙임. 직관 표는 계산으로 맞춤 |
+| knapsack-problem | 정리 뒤의 제안자 문장을 뺌. 가치 표의 B 값은 손으로 맞춤 |
+| matrix-chain-multiplication | 제안자 문장 둘을 빼고 각주를 진술에 붙임 |
+| optimal-binary-search-trees | 제안자 문장 둘을 빼고 각주를 진술에 붙임. e 표는 손으로 맞춤 |
+| shortest-paths | 고칠 곳 없음. 반복 완화의 값은 손으로 맞춤 |
+| a-star-search | 고칠 곳 없음. 어림값과 재가중 길이는 손으로 맞춤 |
 
 ## 남긴 문제
 
