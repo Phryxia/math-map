@@ -20,7 +20,7 @@
 
 ## 가설
 
-OMv 가설은 임의의 $\varepsilon\gt 0$ 에 대해, $M$ 의 다항시간 전처리를 허용해도 OMv 문제를 전체 $O(n^{3-\varepsilon})$ 시간에 푸는 무작위 알고리즘이 없다는 가설이다. M. Henzinger, S. Krinninger, D. Nanongkai, T. Saranurak 가 2015 년에 내놓았다[^1]. [세분 복잡도](fine-grained-complexity.md)의 다른 가설과 달리 입력이 하나씩 들어오는 상황을 다룬다.
+OMv 가설은 임의의 $\varepsilon\gt 0$ 에 대해, $M$ 의 다항시간 전처리를 허용해도 OMv 문제를 전체 $O(n^{3-\varepsilon})$ 시간에 푸는 무작위 알고리즘이 없다는 가설이다[^1]. [세분 복잡도](fine-grained-complexity.md)의 다른 가설과 달리 입력이 하나씩 들어오는 상황을 다룬다.
 
 ## OuMv 문제
 
@@ -32,21 +32,21 @@ OMv 가설은 임의의 $\varepsilon\gt 0$ 에 대해, $M$ 의 다항시간 전�
 
 벡터마다 $M$ 의 $n^2$ 성분을 훑으면 전체 $O(n^3)$ 이다. 벡터를 모두 미리 알면 행렬곱 한 번으로 $O(n^\omega)$ 에 끝나지만, 벡터가 하나씩 오므로 빠른 행렬곱을 쓸 수 없다.
 
-정리(Larsen–Williams). OMv 문제는 전체 $n^3/2^{\Omega(\sqrt{\log n})}$ 시간에 풀린다[^2].
+정리. OMv 문제는 전체 $n^3/2^{\Omega(\sqrt{\log n})}$ 시간에 풀린다[^2].
 
 이 개선은 지수를 줄이지 않으므로 가설과 어긋나지 않는다.
 
 ## OuMv 로의 환원
 
-정리(Henzinger–Krinninger–Nanongkai–Saranurak). OMv 가설이 참이면 OuMv 문제도 전체 $O(n^{3-\varepsilon})$ 시간에 풀 수 없다[^1].
+정리. OMv 가설이 참이면 OuMv 문제도 전체 $O(n^{3-\varepsilon})$ 시간에 풀 수 없다[^1].
 
 증명의 요지. $Mv$ 의 성분 $(Mv)\_j$ 하나는 $e_j^{\mathsf T}Mv$ 이므로 OuMv 질의 $n$ 번으로 나온다. 이것만으로는 $n^2$ 배가 들어 시간이 맞지 않으므로, $M$ 을 작은 블록으로 나누고 각 블록에서 $1$ 인 성분을 이분 탐색으로 찾아 질의 횟수를 답의 $1$ 의 개수에 비례하게 줄인다.
 
 ## 동적 문제의 하한
 
-정리(Henzinger–Krinninger–Nanongkai–Saranurak). OMv 가설이 참이면, 간선 삽입과 삭제를 받고 두 고정 정점 $s,t$ 의 거리를 답하는 자료구조는 다항시간 전처리를 허용해도 갱신 시간 $O(n^{1-\varepsilon})$ 과 질의 시간 $O(n^{2-\varepsilon})$ 을 함께 달성하지 못한다[^1].
+정리. OMv 가설이 참이면, 간선 삽입과 삭제를 받고 두 고정 정점 $s,t$ 의 거리를 답하는 자료구조는 다항시간 전처리를 허용해도 갱신 시간 $O(n^{1-\varepsilon})$ 과 질의 시간 $O(n^{2-\varepsilon})$ 을 함께 달성하지 못한다[^1].
 
-직관 절의 환원이 증명이다. 같은 방식으로 Henzinger 등은 켜고 끌 수 있는 정점들 사이의 연결 질의(subgraph connectivity)와 동적 $s\text{-}t$ [최단경로](shortest-paths.md) 같은 문제에 하한을 얻었고, 여러 문제에서 그 하한이 알려진 알고리즘의 시간과 일치한다[^1].
+직관 절의 환원이 증명이다. 같은 방식으로 켜고 끌 수 있는 정점들 사이의 연결 질의(subgraph connectivity)와 동적 $s\text{-}t$ [최단경로](shortest-paths.md) 같은 문제에도 하한이 나오고, 여러 문제에서 그 하한이 알려진 알고리즘의 시간과 일치한다[^1].
 
 # 활용
 

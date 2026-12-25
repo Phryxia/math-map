@@ -50,14 +50,14 @@ $$
 
 ## First Fit 과 First Fit Decreasing 의 보장
 
-D. S. Johnson 이 1973 년에 두 규칙의 비율을 처음 분석했고[^1], 가산 상수까지 정확한 판본은 다음이다.
+두 규칙이 쓰는 상자 수는 다음을 넘지 않는다[^2][^3].
 
 $$
 \mathrm{FF}(I)\le\left\lfloor\tfrac{17}{10}\mathrm{OPT}(I)\right\rfloor,\qquad
 \mathrm{FFD}(I)\le\tfrac{11}{9}\mathrm{OPT}(I)+\tfrac{6}{9}
 $$
 
-첫째는 G. Dósa 와 J. Sgall 이[^2], 둘째는 G. Dósa 가[^3] 증명했고 두 부등식 모두 등호가 되는 입력이 있다. First Fit 에서 크기 합이 $C/2$ 이하인 상자는 많아야 하나다. 그런 상자가 둘이면 나중 상자의 물건이 앞 상자에 들어가므로 First Fit 은 그것을 앞 상자에 넣었다.
+두 부등식 모두 등호가 되는 입력이 있어, 상수를 더 줄일 수 없다. First Fit 에서 크기 합이 $C/2$ 이하인 상자는 많아야 하나다. 그런 상자가 둘이면 나중 상자의 물건이 앞 상자에 들어가므로 First Fit 은 그것을 앞 상자에 넣었다.
 
 ## 계산 복잡도
 
@@ -65,17 +65,16 @@ $\mathrm{OPT}(I)\le 2$ 인지 판정하는 것은 크기들을 합이 같은 두
 
 ## 점근적 근사
 
-$3/2$ 의 한계는 $\mathrm{OPT}$ 가 작은 입력에서만 생긴다. W. Fernandez de la Vega 와 G. S. Lueker 는 모든 $\varepsilon\gt 0$ 에 대해 $(1+\varepsilon)\mathrm{OPT}(I)+1$ 상자 이하를 쓰는 다항 시간 알고리즘을 주었다[^4]. 크기가 $\varepsilon C$ 이상인 물건만 남기고 크기를 몇 종류로 올려 맞추면 한 상자에 담을 수 있는 조합의 종류가 유한해져 [선형계획법](linear-programming.md)으로 풀리고, 작은 물건은 마지막에 First Fit 으로 채운다.
+$3/2$ 의 한계는 $\mathrm{OPT}$ 가 작은 입력에서만 생긴다. 모든 $\varepsilon\gt 0$ 에 대해 $(1+\varepsilon)\mathrm{OPT}(I)+1$ 상자 이하를 쓰는 다항 시간 알고리즘이 있다[^4]. 크기가 $\varepsilon C$ 이상인 물건만 남기고 크기를 몇 종류로 올려 맞추면 한 상자에 담을 수 있는 조합의 종류가 유한해져 [선형계획법](linear-programming.md)으로 풀리고, 작은 물건은 마지막에 First Fit 으로 채운다.
 
-상자 하나에 담는 물건 조합마다 변수를 두는 선형계획을 배치 선형계획(configuration linear program)이라 한다. N. Karmarkar 와 R. M. Karp 는 이것으로 $\mathrm{OPT}(I)+O(\log^2\mathrm{OPT}(I))$ 를[^5], R. Hoberg 와 T. Rothvoss 는 $\mathrm{OPT}(I)+O(\log\mathrm{OPT}(I))$ 를 보장하는 알고리즘을 주었다[^6].
+상자 하나에 담는 물건 조합마다 변수를 두는 선형계획을 배치 선형계획(configuration linear program)이라 한다. 이 선형계획으로 $\mathrm{OPT}(I)+O(\log^2\mathrm{OPT}(I))$ 를 보장하는 알고리즘이 있고[^5], 더하는 항을 $O(\log\mathrm{OPT}(I))$ 로 줄인 알고리즘도 있다[^6].
 
 # 활용
 
-- 재단 문제(cutting stock problem). 길이가 같은 원자재에서 주문받은 길이의 조각들을 잘라 낼 때 원자재 수를 줄이는 문제다. 같은 길이의 주문이 많으면 P. C. Gilmore 와 R. E. Gomory 의 배치 선형계획과 [열 생성](column-generation.md)으로 푼다[^7].
+- 재단 문제(cutting stock problem). 길이가 같은 원자재에서 주문받은 길이의 조각들을 잘라 낼 때 원자재 수를 줄이는 문제다. 같은 길이의 주문이 많으면 배치 선형계획과 [열 생성](column-generation.md)으로 푼다[^7].
 - 서버와 메모리 배치. 가상 기계를 용량이 같은 서버에 나눠 올리거나 메모리 조각을 같은 크기의 페이지에 나눠 담을 때 First Fit 류 규칙을 쓴다.
 - [동일 병렬 기계 일정 문제](identical-machine-scheduling.md). 일을 같은 기계 여러 대에 나눠 모든 일이 시각 $T$ 까지 끝나게 할 때 기계 수의 최솟값은 용량 $T$ 인 상자 채우기의 값이다.
 
-[^1]: D. S. Johnson, "Near-optimal bin packing algorithms", PhD thesis, MIT (1973).
 [^2]: G. Dósa, J. Sgall, "First Fit bin packing: A tight analysis", STACS 2013, LIPIcs 20 (2013), 538–549.
 [^3]: G. Dósa, "The tight bound of First Fit Decreasing bin-packing algorithm is FFD(I) ≤ 11/9 OPT(I) + 6/9", ESCAPE 2007, Lecture Notes in Computer Science 4614 (2007), 1–11.
 [^4]: W. Fernandez de la Vega, G. S. Lueker, "Bin packing can be solved within 1+ε in linear time", Combinatorica 1 (1981), 349–355.

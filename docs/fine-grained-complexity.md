@@ -24,19 +24,19 @@ $$
 - **모든 쌍 최단경로 가설(all-pairs shortest paths hypothesis, APSP hypothesis)** 은 간선 가중치가 $n^{O(1)}$ 이하인 정수인 정점 $n$ 개 그래프의 모든 쌍 [최단경로](shortest-paths.md)를 $n^{3-\varepsilon}$ 시간에 구하는 알고리즘이 없다는 가설이다. Floyd–Warshall 알고리즘(Floyd–Warshall algorithm)이 정점 $k$ 를 거치는 경로를 $n^2$ 쌍마다 보는 $n^3$ 시간이 지수에서 최선이라는 진술이다.
 - **직교 벡터 가설(orthogonal vectors hypothesis)** 은 $\lbrace 0,1\rbrace^{c\log n}$ 의 벡터 $n$ 개 두 묶음에서 내적이 $0$ 인 쌍을 찾는 문제를 모든 $c$ 에 대해 $n^{2-\varepsilon}$ 시간에 풀 수 없다는 가설이다. 두 묶음의 쌍 $n^2$ 개를 모두 보는 방법이 지수에서 최선이라는 진술이다. 강한 [지수 시간 가설](exponential-time-hypothesis.md)(strong exponential time hypothesis, SETH)이 이 가설을 함의한다.
 
-로그 인자를 줄이는 개선은 가설과 어긋나지 않는다. 3SUM 은 $n^2/(\log n/\log\log n)^{2/3}$ 시간에(Grønlund–Pettie)[^1], 모든 쌍 최단경로는 $n^3/2^{\Omega(\sqrt{\log n})}$ 시간에 풀린다(Williams)[^2].
+로그 인자를 줄이는 개선은 가설과 어긋나지 않는다. 3SUM 은 $n^2/(\log n/\log\log n)^{2/3}$ 시간에 풀리고[^1], 모든 쌍 최단경로는 $n^3/2^{\Omega(\sqrt{\log n})}$ 시간에 풀린다[^2].
 
 # 성질
 
 ## 3SUM 어려운 문제
 
-정리(Gajentaan–Overmars). 평면의 세 점 공선 판정, 선분 장애물 사이에서 선분 하나를 옮기는 운동 계획, 삼각형들의 합집합이 주어진 삼각형을 덮는지의 판정은 3SUM 에서 세분 환원을 받는다[^3].
+정리. 평면의 세 점 공선 판정, 선분 장애물 사이에서 선분 하나를 옮기는 운동 계획, 삼각형들의 합집합이 주어진 삼각형을 덮는지의 판정은 3SUM 에서 세분 환원을 받는다[^3].
 
-M. Pătraşcu 는 3SUM 에서 그래프의 삼각형 나열로 가는 환원을 만들고, 이를 거쳐 동적 그래프 문제의 갱신 시간과 질의 시간에 다항식 하한을 주었다[^4].
+3SUM 에서 그래프의 삼각형 나열로 가는 환원이 있고, 이 환원을 거쳐 동적 그래프 문제의 갱신 시간과 질의 시간에 다항식 하한이 나온다[^4].
 
 ## 모든 쌍 최단경로의 3제곱 아래 동치
 
-정리(Vassilevska Williams–Williams). 다음 문제들은 서로 세분 환원으로 이어져, 하나가 $n^{3-\varepsilon}$ 시간에 풀리면 모두 $n^{3-\delta}$ 시간에 풀린다[^5].
+정리. 다음 문제들은 서로 세분 환원으로 이어져, 하나가 $n^{3-\varepsilon}$ 시간에 풀리면 모두 $n^{3-\delta}$ 시간에 풀린다[^5].
 
 - 모든 쌍 최단경로.
 - 최소-합 [행렬](matrices.md)곱 $(A\star B)\_{ij}=\min_k(A_{ik}+B_{kj})$.
@@ -57,7 +57,7 @@ M. Pătraşcu 는 3SUM 에서 그래프의 삼각형 나열로 가는 환원을 
 
 - 알고리즘 설계의 한계 판정. [동적 계획법](dynamic-programming.md)으로 $O(n^2)$ 에 푸는 문자열 문제와 기하 문제들이 지수에서 개선되지 않는다는 근거가 이 하한들이다.
 - 동적 자료구조. 간선이 더해지고 지워지는 그래프에서 도달 가능성과 최단경로를 유지하는 비용의 하한이 3SUM 가설과 [OMv 가설](omv-hypothesis.md)에서 유도된다.
-- [근사 알고리즘](approximation-algorithms.md). 하한이 막는 정확한 계산 대신 근사값을 빠르게 구한다. 편집 거리는 상수 배 근사가 거의 선형 시간에 계산되고(Andoni–Nosatzki, 2020), 희소 그래프의 지름은 $3/2$ 근사가 $\tilde O(m\sqrt n)$ 시간에 계산된다(Roditty–Vassilevska Williams, 2013).
+- [근사 알고리즘](approximation-algorithms.md). 하한이 막는 정확한 계산 대신 근사값을 빠르게 구한다. 편집 거리는 상수 배 근사를 거의 선형 시간에 계산할 수 있고, 간선이 $m$ 개인 희소 그래프의 지름은 $3/2$ 배 근사를 $\tilde O(m\sqrt n)$ 시간에 계산할 수 있다.
 
 [^1]: A. Grønlund, S. Pettie, "Threesomes, degenerates, and love triangles", Journal of the ACM 65 (2018), Article 22.
 [^2]: R. Williams, "Faster all-pairs shortest paths via circuit complexity", SIAM Journal on Computing 47 (2018), 1965–1985.
