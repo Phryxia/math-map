@@ -172,6 +172,7 @@ Kirchhoff 의 [행렬-트리 정리](matrix-tree-theorem.md)로 연결 [그래�
 - [혼합 판별식](mixed-discriminants.md)
 - [종결식](resultant.md)
 - [Cauchy–Binet 공식](cauchy-binet-formula.md)
+- [Hill 암호](hill-cipher.md)
 - [Gram 행렬](gram-matrix.md)
 - [Vandermonde 행렬](vandermonde-matrices.md)
 - [Cauchy 행렬](cauchy-matrices.md)

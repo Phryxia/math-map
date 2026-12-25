@@ -92,6 +92,7 @@ $x=1$ 에서 오른쪽 급수가 수렴하므로 멱급수의 Abel 정리로 $\p
 
 - [원뿔곡선](conic-sections.md)
 - [극좌표](polar-coordinates.md)
+- [Bretschneider 공식](bretschneider-formula.md)
 - [조화 진동자](harmonic-oscillator.md)
 - [Morley 삼등분선 정리](morley-trisector-theorem.md)
 - [Basel 문제](basel-problem.md)

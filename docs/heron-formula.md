@@ -98,5 +98,6 @@ $$
 - [쌍심 사각형](bicentric-quadrilateral.md)
 - [Viviani 정리](viviani-theorem.md)
 - [Hadwiger–Finsler 부등식](hadwiger-finsler-inequality.md)
+- [Bretschneider 공식](bretschneider-formula.md)
 
 #algebra #linear_algebra #combinatorics
