@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 124 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 134 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -132,6 +132,16 @@
 | subset-sum | 제안자 문장과 연도를 빼고 각주를 진술에 붙임. 배낭 암호를 이름 대신 초증가 수열의 성질로 설명 |
 | bin-packing | 제안자 문장을 진술로 바꾸고 쓰지 않게 된 각주를 지움. 세 규칙의 상자 수는 손으로 맞춤 |
 | identical-machine-scheduling | 제안자 문장을 진술로 바꿈. 목록 일정과 LPT 의 예는 손으로 맞춤 |
+| flow-shop-scheduling | 제안자 문장 둘을 정리와 증명 문장으로 바꿈. 두 순서의 완료 시각과 하한은 손으로 맞춤 |
+| job-shop-scheduling | 제안자 문장과 출처 없는 이름, 연도를 뺌. 두 일정의 완료 시각은 손으로 맞춤 |
+| partition-problem | 제안자 문장과 21 개 문제 문장을 뺌. 탐욕 규칙과 차분법의 차는 손으로 맞춤 |
+| three-partition-problem | 제안자 문장을 정리로 바꿈 |
+| bourgain-embedding-theorem | 개요와 직관의 제안자 문장, 정리 이름의 제안자를 뺌. 네 점 고리의 좌표와 왜곡은 손으로 맞춤 |
+| probabilistic-tree-embedding | 제안자 문장과 "처음" 이라는 역사 서술을 뺌 |
+| point-location | 제안자 문장 셋을 진술로 바꿈. 질의점 둘의 판정은 손으로 맞춤 |
+| randomized-complexity-classes | 제안자 문장과 연도를 빼고, 행렬곱 검증 절차를 이름과 비용으로 적음 |
+| communication-complexity | 제안자 문장 다섯과 연도를 뺌. 지문 규칙의 오류 확률은 손으로 맞춤 |
+| information-complexity | 제안자 문장 일곱을 진술로 바꾸고, 외부 정보 비용의 각주를 정의에 붙임 |
 
 ## 남긴 문제
 
