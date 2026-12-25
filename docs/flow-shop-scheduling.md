@@ -48,7 +48,7 @@ $r$ 번째 일이 세탁기를 마칠 때까지 $\sum\_{i\le r}a\_{\pi(i)}$ 가 
 
 ## Johnson 정리
 
-S. M. Johnson 은 기계가 둘이면 Johnson 규칙의 순서가 완료 시각을 최소화함을 증명했다[^1]. 기계가 둘일 때는 최적 일정 가운데 순열 일정이 있으므로 순서만 정하면 된다.
+정리. 기계가 둘이면 Johnson 규칙의 순서가 완료 시각을 최소화한다[^1]. 기계가 둘일 때는 최적 일정 가운데 순열 일정이 있으므로 순서만 정하면 된다.
 
 증명의 요지. 이웃한 두 일 $i,j$ 에서 $\min(a\_i,b\_j)\le\min(a\_j,b\_i)$ 이면 $i$ 를 $j$ 앞에 두어도 완료 시각 공식의 두 항 $r=i$, $r=j$ 가운데 큰 것이 늘지 않는다. Johnson 규칙의 순서는 모든 이웃한 쌍에서 이 조건을 만족하고, 아무 순서에서 이 조건을 어기는 이웃 쌍을 바꾸기를 되풀이하면 완료 시각이 늘지 않은 채 Johnson 규칙의 순서에 이른다.
 
@@ -64,7 +64,7 @@ $M\_2$ 는 첫 일의 $a$ 가 끝나야 시작하고 마지막 일의 $b$ 는 $M
 
 ## 기계가 셋 이상인 경우
 
-기계가 셋이면 완료 시각 최소화가 [강한 NP(nondeterministic polynomial time)-어려움](strong-np-completeness.md)이다. M. R. Garey, D. S. Johnson, R. Sethi 가 [3-분할 문제](three-partition-problem.md)에서 환원해 증명했다[^2]. 기계가 셋이면 순열 일정만으로도 최적이 나오지만, 넷 이상이면 순열 일정이 아닌 일정이 더 나을 수 있다.
+기계가 셋이면 완료 시각 최소화가 [강한 NP(nondeterministic polynomial time)-어려움](strong-np-completeness.md)이다. 증명은 [3-분할 문제](three-partition-problem.md)에서 환원한다[^2]. 기계가 셋이면 순열 일정만으로도 최적이 나오지만, 넷 이상이면 순열 일정이 아닌 일정이 더 나을 수 있다.
 
 # 활용
 

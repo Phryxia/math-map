@@ -61,25 +61,25 @@ $AB=C$ 이면 두 값은 항상 같다. $AB\ne C$ 이면 $D=AB-C$ 에 $0$ 이 �
 
 ## Adleman 정리
 
-정리(Adleman). BPP 의 언어는 다항 크기 [불 회로](boolean-circuits.md)의 족으로 판정된다[^1].
+정리. BPP 의 언어는 다항 크기 [불 회로](boolean-circuits.md)의 족으로 판정된다[^1].
 
 증명의 요지. 오류 확률을 $2^{-(n+1)}$ 이하로 줄인다. 길이 $n$ 인 입력 $2^n$ 개 가운데 어느 하나에서라도 틀리게 하는 $r$ 의 비율은 합집합 한계로 $1/2$ 이하이므로, 모든 길이 $n$ 입력에서 옳은 $r_n$ 이 존재한다. $r_n$ 을 회로에 상수로 박아 넣는다.
 
 ## 다항 계층과의 관계
 
-정리. BPP 의 언어 $L$ 은 " $\exists y\thinspace\forall z$" 꼴과 " $\forall y\thinspace\exists z$" 꼴의 다항시간 술어로 모두 쓰인다. M. Sipser 와 P. Gács 가 증명했고 C. Lautemann 이 간단히 했다[^2].
+정리. BPP 의 언어 $L$ 은 " $\exists y\thinspace\forall z$" 꼴과 " $\forall y\thinspace\exists z$" 꼴의 다항시간 술어로 모두 쓰인다[^2].
 
 증명의 요지는 오류 확률을 충분히 줄인 뒤, $x\in L$ 이면 받아들이게 하는 $r$ 의 집합을 다항 개의 평행이동으로 비트열 전체를 덮을 수 있고 $x\notin L$ 이면 덮을 수 없다는 것이다.
 
 ## 비무작위화
 
-R. Impagliazzo 와 A. Wigderson 은 지수 시간 $\mathrm E=\mathrm{DTIME}(2^{O(n)})$ 의 어떤 언어가 크기 $2^{\Omega(n)}$ 미만의 회로로 계산되지 않으면 $\mathrm P=\mathrm{BPP}$ 라는 것을 증명했다[^3]. 회로 하한에서 [유사난수 생성기](pseudorandom-generators.md)를 만들고 그 출력으로 무작위 비트를 대신한다. 생성기의 구성은 [Nisan–Wigderson 생성기](nisan-wigderson-generator.md)다.
+지수 시간 $\mathrm E=\mathrm{DTIME}(2^{O(n)})$ 의 어떤 언어가 크기 $2^{\Omega(n)}$ 미만의 회로로 계산되지 않으면 $\mathrm P=\mathrm{BPP}$ 다[^3]. 회로 하한에서 [유사난수 생성기](pseudorandom-generators.md)를 만들고 그 출력으로 무작위 비트를 대신한다. 생성기의 구성은 [Nisan–Wigderson 생성기](nisan-wigderson-generator.md)다.
 
 # 활용
 
-- 소수 판정. [Miller–Rabin 판정](miller-rabin-test.md)은 합성수를 판정하는 RP 알고리즘이므로 소수 집합은 coRP 에 든다. [AKS 소수 판정법](aks-primality-test.md)은 소수 집합이 P 에 든다는 것을 보였다.
+- 소수 판정. [Miller–Rabin 판정](miller-rabin-test.md)은 합성수를 판정하는 RP 알고리즘이므로 소수 집합은 coRP 에 든다. [AKS 소수 판정법](aks-primality-test.md)은 결정적 다항시간 알고리즘이므로 소수 집합은 P 에 든다.
 - 다항식 항등 판정. [Schwartz–Zippel 보조정리](schwartz-zippel-lemma.md)에 따라 산술회로로 주어진 다항식이 영다항식인지 판정하는 문제는 coRP 에 든다. 이 문제의 결정적 다항시간 알고리즘은 알려져 있지 않다[^4].
-- 행렬곱 검증. 직관 절의 절차는 R. Freivalds 가 1977 년에 제시했다[^5].
+- 행렬곱 검증. 직관 절의 절차를 Freivalds 알고리즘(Freivalds' algorithm)이라 한다[^5]. 곱셈 $n^3$ 번의 계산 대신 $O(kn^2)$ 번으로 오류 확률 $2^{-k}$ 의 검증을 한다.
 - 양자 계산. [양자 회로](quantum-circuits.md)의 부류 BQP(bounded-error quantum polynomial time)는 BPP 를 포함한다. 고전 무작위 비트를 Hadamard 게이트와 측정으로 만든다.
 
 [^1]: L. Adleman, "Two theorems on random polynomial time", Proceedings of the 19th IEEE Symposium on Foundations of Computer Science (1978), 75–83.

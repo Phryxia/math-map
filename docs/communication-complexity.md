@@ -22,7 +22,7 @@ Alice 는 $\mathbb F_p$ 의 무작위 점 $r$ 과 $X(r)\bmod p$ 를 보내고, B
 
 **규칙(protocol)** 은 내부 정점마다 Alice 나 Bob 가운데 말할 사람과 그 사람이 보낼 비트를 정하는 함수가 붙은 이진 나무다. Alice 의 정점에는 $x$ 의 함수가, Bob 의 정점에는 $y$ 의 함수가 붙고, 보낸 비트에 따라 왼쪽이나 오른쪽 자식으로 간다. 잎에는 출력이 붙는다.
 
-규칙의 비용은 나무의 깊이이고, 모든 입력에서 $f(x,y)$ 를 출력하는 규칙의 최소 비용을 **결정적 통신 복잡도(deterministic communication complexity)** $D(f)$ 라 한다. A. C.-C. Yao 가 1979 년에 이 모형을 도입했다[^1].
+규칙의 비용은 나무의 깊이이고, 모든 입력에서 $f(x,y)$ 를 출력하는 규칙의 최소 비용을 **결정적 통신 복잡도(deterministic communication complexity)** $D(f)$ 라 한다[^1].
 
 $n=1$ 인 EQ 에서 Alice 가 $x$ 를 보내고 Bob 이 답을 보내는 규칙은 깊이가 $2$ 인 나무이고 비용이 $2=n+1$ 이다.
 
@@ -52,15 +52,15 @@ $$
 
 ## 계수 하한
 
-K. Mehlhorn 과 E. M. Schmidt 에 따르면 [실수](real-numbers.md) 위의 행렬 계수로 $D(f)\ge\log_2\mathrm{rank}\thinspace M_f$ 다[^2].
+[실수](real-numbers.md) 위의 행렬 계수로 $D(f)\ge\log_2\mathrm{rank}\thinspace M_f$ 다[^2].
 
-$1$ 의 값을 갖는 단색 직사각형은 계수가 $1$ 인 행렬이고, $M_f$ 는 이런 행렬 $2^{D(f)}$ 개 이하의 합이다. EQ 의 통신 행렬은 단위행렬이어서 계수가 $2^n$ 이다. $D(f)$ 가 $\log_2\mathrm{rank}\thinspace M_f$ 의 다항식으로 위에서 묶이는지 묻는 것이 L. Lovász 와 M. Saks 의 [로그 계수 추측](log-rank-conjecture.md)(log-rank conjecture)이다[^3].
+$1$ 의 값을 갖는 단색 직사각형은 계수가 $1$ 인 행렬이고, $M_f$ 는 이런 행렬 $2^{D(f)}$ 개 이하의 합이다. EQ 의 통신 행렬은 단위행렬이어서 계수가 $2^n$ 이다. $D(f)$ 가 $\log_2\mathrm{rank}\thinspace M_f$ 의 다항식으로 위에서 묶이는지 묻는 것이 [로그 계수 추측](log-rank-conjecture.md)(log-rank conjecture)이다[^3].
 
 ## 무작위성과 집합의 서로소
 
 - 직관 절의 규칙으로 $R(\mathrm{EQ})=O(\log n)$ 이다. 공개 동전으로는 무작위 비트열 $r$ 과의 내적 $\langle x,r\rangle$ 을 몇 번 비교해 $O(1)$ 비트로 된다.
-- I. Newman 의 정리로 공개 동전 규칙은 비용을 $O(\log n)$ 만큼 더 들여 사적 동전 규칙으로 바뀐다[^4].
-- $x$ 와 $y$ 를 $\lbrace 1,\dots,n\rbrace$ 의 부분집합의 특성 벡터로 보고 두 집합이 겹치지 않는지 묻는 서로소 함수(disjointness) $\mathrm{DISJ}$ 는 $R(\mathrm{DISJ})=\Theta(n)$ 이다. B. Kalyanasundaram 과 G. Schnitger 가 증명했고 A. A. Razborov 가 간단한 증명을 주었다[^5][^6]. Razborov 의 증명은 [Yao 최소최대 원리](yao-minimax-principle.md)로 입력 분포 하나를 정해 결정적 규칙의 오류를 센다. 무작위성을 써도 줄지 않는 대표적인 함수이고, 많은 하한이 이 함수로의 환원으로 증명된다.
+- 공개 동전 규칙은 비용을 $O(\log n)$ 만큼 더 들여 사적 동전 규칙으로 바뀐다[^4].
+- $x$ 와 $y$ 를 $\lbrace 1,\dots,n\rbrace$ 의 부분집합의 특성 벡터로 보고 두 집합이 겹치지 않는지 묻는 서로소 함수(disjointness) $\mathrm{DISJ}$ 는 $R(\mathrm{DISJ})=\Theta(n)$ 이다[^5][^6]. 한 증명은 [Yao 최소최대 원리](yao-minimax-principle.md)로 입력 분포 하나를 정해 결정적 규칙의 오류를 센다. 무작위성을 써도 줄지 않는 대표적인 함수이고, 많은 하한이 이 함수로의 환원으로 증명된다.
 
 ## Karchmer–Wigderson 정리
 
