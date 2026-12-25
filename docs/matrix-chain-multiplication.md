@@ -70,7 +70,7 @@ function matrixChainOrder(p: number[]): { m: number[][]; s: number[][] } {
 
 점화식의 표는 칸이 $n(n+1)/2$ 개이고 칸마다 $k$ 를 많아야 $n-1$ 번 본다. 그래서 시간은 $O(n^3)$, 공간은 $O(n^2)$ 이다[^1].
 
-Hu 와 Shing 은 행렬 연쇄를 볼록 $(n+1)$ 각형의 삼각분할로 바꾸어 $O(n\log n)$ 시간 알고리즘을 주었다[^2]. 다각형의 꼭짓점에 $p_0,\dots,p_n$ 을 붙이고, 삼각형 하나의 비용을 세 꼭짓점의 값의 곱으로 두면, 삼각분할의 비용의 합이 괄호 묶기의 비용과 같다.
+행렬 연쇄를 볼록 $(n+1)$ 각형의 삼각분할로 바꾸면 $O(n\log n)$ 시간 알고리즘이 나온다[^2]. 다각형의 꼭짓점에 $p_0,\dots,p_n$ 을 붙이고, 삼각형 하나의 비용을 세 꼭짓점의 값의 곱으로 두면, 삼각분할의 비용의 합이 괄호 묶기의 비용과 같다.
 
 ## 괄호 묶기의 개수
 
@@ -84,7 +84,7 @@ $$
 
 # 활용
 
-연속한 구간을 마지막으로 나누는 자리로 쪼개는 같은 꼴의 점화식이 다른 문제에도 쓰인다. 키마다 찾는 빈도가 주어질 때 평균 비교 횟수가 가장 작은 [최적 이진 탐색 트리](optimal-binary-search-trees.md)는 뿌리 $k$ 로 키의 구간을 나누는 점화식으로 $O(n^3)$ 에 구하고, Knuth 는 최적 뿌리가 구간에 대해 단조라는 성질로 이를 $O(n^2)$ 로 줄였다[^3].
+연속한 구간을 마지막으로 나누는 자리로 쪼개는 같은 꼴의 점화식이 다른 문제에도 쓰인다. 키마다 찾는 빈도가 주어질 때 평균 비교 횟수가 가장 작은 [최적 이진 탐색 트리](optimal-binary-search-trees.md)는 뿌리 $k$ 로 키의 구간을 나누는 점화식으로 $O(n^3)$ 에 구하고, 최적 뿌리가 구간에 대해 단조라는 성질로 이를 $O(n^2)$ 로 줄인다[^3].
 
 [^1]: T. H. Cormen, C. E. Leiserson, R. L. Rivest, C. Stein, *Introduction to Algorithms*, 3rd ed., MIT Press (2009), 15.2 절.
 [^2]: T. C. Hu, M. T. Shing, "Computation of matrix chain products. Part I", SIAM Journal on Computing 11 (1982), 362–373; "Part II", SIAM Journal on Computing 13 (1984), 228–251.

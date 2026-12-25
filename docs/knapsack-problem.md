@@ -52,7 +52,7 @@ $O(nW)$ 는 수 $W$ 의 크기에 대한 다항식이고, $W$ 를 이진수로 �
 
 ## 완전 다항 시간 근사 방식
 
-임의의 $\varepsilon\gt 0$ 에 대해, 가치가 최적값의 $(1-\varepsilon)$ 배 이상인 해를 $O(n^3/\varepsilon)$ 시간에 구하는 [근사 알고리즘](approximation-algorithms.md)이 있다. 이런 알고리즘을 FPTAS(fully polynomial-time approximation scheme)라 한다. Ibarra 와 Kim 이 1975 년에 보였다[^2].
+임의의 $\varepsilon\gt 0$ 에 대해, 가치가 최적값의 $(1-\varepsilon)$ 배 이상인 해를 $O(n^3/\varepsilon)$ 시간에 구하는 [근사 알고리즘](approximation-algorithms.md)이 있다. 이런 알고리즘을 FPTAS(fully polynomial-time approximation scheme)라 한다[^2].
 
 무게가 $W$ 를 넘는 물건은 버리고, $K=\varepsilon v_{\max}/n$ 으로 두어 가치를 $v'\_i=\lfloor v_i/K\rfloor$ 로 바꾼다. $v'\_i\le n/\varepsilon$ 이므로 가치에 대한 표가 $O(n^3/\varepsilon)$ 시간에 바뀐 문제의 최적해 $S$ 를 준다. 원래 문제의 최적해를 $S^\ast$ 라 하면 반올림의 손실이 물건마다 $K$ 이하이므로 다음이 성립한다.
 

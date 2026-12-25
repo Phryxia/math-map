@@ -31,7 +31,7 @@ B(j) &= D(s_{h+1}\cdots s_m,\thinspace t_{j+1}\cdots t_n)
 \end{aligned}
 $$
 
-Hirschberg 알고리즘은 $m\le 1$ 이면 정렬을 바로 만들고, 아니면 $F(j)+B(j)$ 가 가장 작은 $j$ 를 찾아 $(s_1\cdots s_h,\thinspace t_1\cdots t_j)$ 와 $(s_{h+1}\cdots s_m,\thinspace t_{j+1}\cdots t_n)$ 을 재귀로 정렬한 뒤 이어 붙인다. Hirschberg 가 1975 년에 최장 공통 부분수열에 대해 제안했다[^1].
+Hirschberg 알고리즘은 $m\le 1$ 이면 정렬을 바로 만들고, 아니면 $F(j)+B(j)$ 가 가장 작은 $j$ 를 찾아 $(s_1\cdots s_h,\thinspace t_1\cdots t_j)$ 와 $(s_{h+1}\cdots s_m,\thinspace t_{j+1}\cdots t_n)$ 을 재귀로 정렬한 뒤 이어 붙인다[^1].
 
 ```typescript
 function hirschberg(s: string, t: string): string[] {
@@ -70,7 +70,7 @@ function hirschberg(s: string, t: string): string[] {
 
 # 활용
 
-생물정보학의 서열 정렬에 쓴다. Myers 와 Miller 는 간격(gap)을 여는 비용과 늘리는 비용을 따로 두는 정렬에 같은 분할정복을 적용해 선형 공간에 최적 정렬을 구했다[^2].
+생물정보학의 서열 정렬에 쓴다. 간격(gap)을 여는 비용과 늘리는 비용을 따로 두는 정렬에도 같은 분할정복을 적용하면 선형 공간에 최적 정렬을 구한다[^2].
 
 [^1]: D. S. Hirschberg, "A linear space algorithm for computing maximal common subsequences", Communications of the ACM 18 (1975), 341–343.
 [^2]: E. W. Myers, W. Miller, "Optimal alignments in linear space", Computer Applications in the Biosciences 4 (1988), 11–17.

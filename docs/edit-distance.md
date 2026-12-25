@@ -14,7 +14,7 @@ $\mathtt{kitten}$ 을 $\mathtt{sitting}$ 으로 바꾼다. 첫 글자 $\mathtt k
 
 ## 편집 연산과 거리
 
-알파벳 $\Sigma$ 위의 문자열에서 글자 하나를 넣는 것, 지우는 것, 다른 글자로 바꾸는 것을 편집 연산(edit operation)이라 한다. $s$ 에 편집 연산을 $k$ 번 해 $t$ 가 되는 최소의 $k$ 를 $d(s,t)$ 로 쓰고 $s$ 와 $t$ 의 **편집 거리** 라 한다. Levenshtein 이 1965 년에 정의해 Levenshtein 거리(Levenshtein distance)라고도 한다[^1]. 직관 절에서 $d(\mathtt{kitten},\mathtt{sitting})=3$ 이고, $d(\mathtt{recieve},\mathtt{receive})=2$ 다. $\mathtt{ie}$ 를 $\mathtt{ei}$ 로 바꾸는 데 교체 두 번이 든다.
+알파벳 $\Sigma$ 위의 문자열에서 글자 하나를 넣는 것, 지우는 것, 다른 글자로 바꾸는 것을 편집 연산(edit operation)이라 한다. $s$ 에 편집 연산을 $k$ 번 해 $t$ 가 되는 최소의 $k$ 를 $d(s,t)$ 로 쓰고 $s$ 와 $t$ 의 **편집 거리** 라 한다. Levenshtein 거리(Levenshtein distance)라고도 한다[^1]. 직관 절에서 $d(\mathtt{kitten},\mathtt{sitting})=3$ 이고, $d(\mathtt{recieve},\mathtt{receive})=2$ 다. $\mathtt{ie}$ 를 $\mathtt{ei}$ 로 바꾸는 데 교체 두 번이 든다.
 
 ## 점화식
 
@@ -70,7 +70,7 @@ $d$ 는 문자열 집합을 [거리 공간](metric-spaces.md)으로 만드는 �
 
 ## 이차 시간의 하한
 
-강한 [지수 시간 가설](exponential-time-hypothesis.md)(strong exponential time hypothesis)이 참이면, 어떤 $\varepsilon\gt 0$ 에 대해서도 길이 $n$ 인 두 문자열의 편집 거리를 $O(n^{2-\varepsilon})$ 시간에 계산하는 알고리즘은 없다. Backurs 와 Indyk 가 2015 년에 증명했다[^4].
+강한 [지수 시간 가설](exponential-time-hypothesis.md)(strong exponential time hypothesis)이 참이면, 어떤 $\varepsilon\gt 0$ 에 대해서도 길이 $n$ 인 두 문자열의 편집 거리를 $O(n^{2-\varepsilon})$ 시간에 계산하는 알고리즘은 없다[^4].
 
 # 활용
 
