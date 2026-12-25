@@ -91,7 +91,7 @@ $$
 # 활용
 
 - 검사 숫자. 사람이 옮겨 적는 번호에서 숫자 하나의 실수와 이웃한 두 숫자가 바뀐 실수를 모두 잡아야 할 때 쓴다.
-- 군의 곱셈이 교환되지 않는 성질의 쓰임. 같은 일을 준군(quasigroup)의 연산으로 하는 Damm 알고리즘은 비슷한 성질을 갖는다[^1].
+- 군의 곱셈이 교환되지 않는 성질의 쓰임. 같은 일을 준군(quasigroup)의 연산으로 하는 [Damm 알고리즘](damm-algorithm.md)은 비슷한 성질을 갖는다[^1].
 
 [^1]: Wikipedia, "Verhoeff algorithm", https://en.wikipedia.org/wiki/Verhoeff_algorithm
 
@@ -104,6 +104,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Damm 알고리즘](damm-algorithm.md)
 
 #algorithms #group_theory
