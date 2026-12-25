@@ -129,6 +129,7 @@ $$
 - [Vigenère 암호](vigenere-cipher.md)
 - [Hill 암호](hill-cipher.md)
 - [Playfair 암호](playfair-cipher.md)
+- [Luhn 알고리즘](luhn-algorithm.md)
 
 ### 대수 구조 확장
 

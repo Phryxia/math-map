@@ -173,6 +173,7 @@ $$
 
 - [Fermat 소정리와 Euler 정리](fermat-euler-theorem.md)
 - [이산로그](discrete-logarithm.md)
+- [Verhoeff 알고리즘](verhoeff-algorithm.md)
 
 ### 위상과 그래프
 
