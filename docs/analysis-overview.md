@@ -64,10 +64,10 @@ graph TD
 먼저 읽을 것: [함수](functions.md)(기초 개관). 시작 문서: [실수](real-numbers.md).
 
 - [실수](real-numbers.md): 상한 공리를 만족하는 순서체, Dedekind 절단 구성과 Archimedes 성질
-  - [재배열 부등식](rearrangement-inequality.md): 같은 순서로 짝지은 곱의 합이 가장 크다는 부등식, 맞바꾸기 증명과 Chebyshev 합 부등식, Hardy–Littlewood 의 함수 판본
-- [수열의 극한](limits.md): 수렴의 정의와 극한의 사칙연산
+  - [재배열 부등식](rearrangement-inequality.md): 같은 순서로 짝지은 곱의 합이 가장 크다는 부등식, 맞바꾸기 증명과 Chebyshev 합 부등식, Hardy–Littlewood 의 함수 판본- [수열의 극한](limits.md): 수렴의 정의와 극한의 사칙연산
   - [산술-기하 평균 부등식](am-gm-inequality.md): 합을 개수로 나눈 값이 곱의 거듭제곱근 이상이라는 부등식, Cauchy 의 귀납 증명과 로그의 오목성, 조화·기하·산술·제곱 평균의 순서와 곱에 대한 Young 부등식
     - [Maclaurin 부등식](maclaurin-inequality.md): 기본 대칭다항식의 평균을 차수만큼 제곱근한 값이 차수에 따라 줄어든다는 부등식, Newton 부등식과 그 Rolle 증명
+    - [Nesbitt 부등식](nesbitt-inequality.md): 각 수를 나머지 두 수의 합으로 나눈 세 분수의 합이 3/2 이상이라는 부등식, Cauchy–Schwarz 와 재배열과 조화평균의 세 증명, Shapiro 부등식의 n = 3 인 경우. Cauchy–Schwarz 부등식(선형대수 개관)을 먼저 읽는다
   - [Fekete 보조정리](fekete-lemma.md): 부분가법 수열을 n 으로 나눈 극한의 존재와 그 값이 하한이라는 것, 엔트로피와 증가율
   - [Stolz–Cesàro 정리](stolz-cesaro-theorem.md): 두 수열의 비의 극한을 이웃한 항의 차의 비의 극한으로 구하는 정리, Cesàro 평균과 n 제곱근 판본
     - [Silverman–Toeplitz 정리](silverman-toeplitz-theorem.md): 가중평균 행렬이 수렴하는 수열의 극한을 보존할 세 조건, 선형범함수의 노름으로 보이는 필요성과 Stolz–Cesàro 정리의 유도

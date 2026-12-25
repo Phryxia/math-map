@@ -97,6 +97,6 @@ $f$ 와 $g$ 가 계단함수이면 높이마다 집합의 부피를 나누어 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Nesbitt 부등식](nesbitt-inequality.md)
 
 #analysis #combinatorics #optimization

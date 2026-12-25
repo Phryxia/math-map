@@ -89,5 +89,6 @@ $$
 - [Hilbert 부등식](hilbert-inequality.md)
 - [Paley–Zygmund 부등식](paley-zygmund-inequality.md)
 - [Samuelson 부등식](samuelson-inequality.md)
+- [Nesbitt 부등식](nesbitt-inequality.md)
 
 #linear_algebra #analysis #functional_analysis #probability

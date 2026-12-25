@@ -126,6 +126,7 @@ $$
 - [Lucas 정리](lucas-theorem.md)
 - [LTE 보조정리](lifting-the-exponent-lemma.md)
 - [Thue 보조정리](thue-lemma.md)
+- [Vigenère 암호](vigenere-cipher.md)
 
 ### 대수 구조 확장
 
