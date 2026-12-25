@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 134 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 144 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -142,6 +142,16 @@
 | randomized-complexity-classes | 제안자 문장과 연도를 빼고, 행렬곱 검증 절차를 이름과 비용으로 적음 |
 | communication-complexity | 제안자 문장 다섯과 연도를 뺌. 지문 규칙의 오류 확률은 손으로 맞춤 |
 | information-complexity | 제안자 문장 일곱을 진술로 바꾸고, 외부 정보 비용의 각주를 정의에 붙임 |
+| karchmer-wigderson-theorem | 제안자 문장 둘을 진술로 바꿈. 직관 절의 대화는 손으로 맞춤 |
+| khrapchenko-bound | 제안자 문장 둘과 "첫 예" 라는 역사 서술을 뺌 |
+| formula-shrinkage | 제안자 문장을 진술로 바꿈. 직관 절의 잎 수는 손으로 맞춤 |
+| log-rank-conjecture | 제안자 문장과 연도, 정리 이름의 제안자를 뺌 |
+| approximate-rank | 제안자 문장 둘을 진술로 바꿈 |
+| nisan-wigderson-generator | 제안자 문장과 연도, 출처 없는 이름을 뺌. 설계와 생성기 예는 손으로 맞춤 |
+| easy-witness-lemma | 제안자 문장과 연도, 출처 없는 이름을 뺌. 증거 길이 예의 문장을 고침 |
+| number-on-forehead | 제안자 문장 다섯을 진술로 바꾸고, 길이 n+1 규칙의 문장을 고침 |
+| probabilistic-polynomial-time | 제안자 문장과 출처 없는 정리 이름을 뺌. NP 포함의 확률은 손으로 맞춤 |
+| beigel-reingold-spielman-theorem | 제안자 문장 둘을 진술로 바꿈. P 와 R 의 값과 부호 근사는 손으로 맞춤 |
 
 ## 남긴 문제
 
