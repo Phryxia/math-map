@@ -16,6 +16,8 @@
 
 길이 $n$ 인 배열 $a\lbrack 0\rbrack,\dots,a\lbrack n-1\rbrack$ 의 **Fisher–Yates 셔플** 은 $i=n-1,n-2,\dots,1$ 의 순서로 $\lbrace 0,1,\dots,i\rbrace$ 에서 $j$ 를 균등하게 뽑아 $a\lbrack i\rbrack$ 와 $a\lbrack j\rbrack$ 를 맞바꾸는 절차다[^2]. 결과는 [대칭군](symmetric-groups.md) $S_n$ 의 원소 하나를 배열에 적용한 것이다.
 
+처음 판은 손으로 하는 작업이었다. $1$ 부터 $N$ 까지 적어 두고, 아직 지우지 않은 수의 개수 안에서 난수 $k$ 를 골라 남은 수 가운데 $k$ 번째를 지우고 다른 목록에 옮겨 적기를 되풀이한다[^1]. 이것을 그대로 프로그램으로 옮기면 남은 수를 세는 데 시간이 든다. 위의 정의는 고른 원소를 지우는 대신 아직 정하지 않은 마지막 원소와 맞바꾸어, 배열 안에서 원소 수에 비례하는 시간에 끝난다[^1].
+
 ```typescript
 function fisherYates(a: number[]): number[] {
   for (let i = a.length - 1; i >= 1; i--) {
@@ -36,32 +38,34 @@ function fisherYates(a: number[]): number[] {
 
 증명의 요지. 뽑는 방법은 $n(n-1)\cdots 2=n!$ 가지이고 각각 확률이 $1/n!$ 이다. 단계 $i$ 가 끝나면 $a\lbrack i\rbrack$ 는 다시 바뀌지 않으므로, 두 방법이 처음 다른 $j$ 를 뽑은 단계 $i$ 에서 $a\lbrack i\rbrack$ 에 놓이는 원소가 다르다. 그래서 서로 다른 방법은 서로 다른 순열을 내고, $n!$ 가지 방법이 $n!$ 개의 순열에 하나씩 대응한다.
 
-## 모든 자리에서 고르는 판
+## 모든 자리에서 고르는 변형
 
-정리. 자리 $i=0,\dots,n-1$ 마다 $\lbrace 0,\dots,n-1\rbrace$ 전체에서 $j$ 를 뽑아 맞바꾸는 판은 $n\ge 3$ 이면 균등하지 않다.
+정리. 자리 $i=0,\dots,n-1$ 마다 $\lbrace 0,\dots,n-1\rbrace$ 전체에서 $j$ 를 뽑아 맞바꾸는 방법은 $n\ge 3$ 이면 균등하지 않다.
 
 증명의 요지. 순열 하나의 확률은 $k/n^n$ 꼴이다. $1/n!=k/n^n$ 이려면 $n!$ 이 $n^n$ 을 나눠야 한다. $n-1\ge 2$ 는 $n!$ 을 나누지만 $n$ 과 서로소라서 $n^n$ 을 나누지 않는다.
 
 ## Sattolo 알고리즘
 
-단계 $i$ 에서 $j$ 를 $\lbrace 0,\dots,i-1\rbrace$ 에서 뽑으면, 결과는 길이 $n$ 인 순환 하나로 된 순열이고 그런 순열 $(n-1)!$ 개 위에서 균등하다[^4]. 자기 자신과 맞바꾸는 경우를 빼면 뽑는 방법이 $(n-1)!$ 가지로 줄고, 매 단계가 순환을 하나로 이어 붙인다.
+모든 원소가 제자리를 떠나 한 바퀴로 도는 순열, 곧 길이 $n$ 인 순환 하나로 된 순열을 무작위로 고르고 싶을 때가 있다. 원소를 차례로 한 번씩 거쳐 처음으로 돌아오는 방문 순서가 그런 예다.
+
+단계 $i$ 에서 $j$ 를 $\lbrace 0,\dots,i-1\rbrace$ 에서 뽑으면, 결과는 길이 $n$ 인 순환 하나로 된 순열이고 그런 순열 $(n-1)!$ 개 위에서 균등하다[^4][^1]. 자기 자신과 맞바꾸는 경우를 빼면 뽑는 방법이 $(n-1)!$ 가지로 준다. 단계마다 맞바꾼 두 자리 $i,j$ 를 간선으로 이으면 $i$ 마다 더 작은 자리로 가는 간선이 하나씩 있어서, 간선 $n-1$ 개가 자리 $n$ 개를 모두 잇는 나무가 된다. 나무를 이루는 호환들의 곱은 길이 $n$ 인 순환이다.
 
 예. $n=3$ 이면 결과는 $A,B,C$ 를 $B,C,A$ 나 $C,A,B$ 로 옮기는 두 순열이고 각각 확률 $1/2$ 이다.
 
-## 앞에서부터 채우는 판
+## 앞에서부터 채우는 변형
 
-$i=0,1,\dots,n-1$ 의 순서로 원소 $x_i$ 를 받을 때 $\lbrace 0,\dots,i\rbrace$ 에서 $j$ 를 뽑아, $a\lbrack i\rbrack$ 에 $a\lbrack j\rbrack$ 를 옮기고 $a\lbrack j\rbrack$ 에 $x_i$ 를 둔다. 이 판도 균등한 순열을 내고, 원소의 개수를 미리 몰라도 된다[^3]. $i$ 번째 원소가 확률 $1/(i+1)$ 로 자리 $j\le i$ 하나를 차지하는 계산은 [저수지 표집](reservoir-sampling.md)에서 $t$ 번째 원소를 확률 $k/t$ 로 받아들이는 계산과 같다.
+원소가 하나씩 들어오고 모두 몇 개인지 미리 모르는 경우에도 섞을 수 있다. $i=0,1,\dots$ 의 순서로 원소 $x_i$ 를 받을 때 $\lbrace 0,\dots,i\rbrace$ 에서 $j$ 를 뽑아, $a\lbrack i\rbrack$ 에 $a\lbrack j\rbrack$ 를 옮기고 $a\lbrack j\rbrack$ 에 $x_i$ 를 둔다. 원소 $i+1$ 개를 받은 뒤의 배열은 그때까지 받은 원소들의 균등한 순열이다[^3]. 원소 $x_i$ 는 확률 $1/(i+1)$ 로 자리 하나를 차지하는데, [저수지 표집](reservoir-sampling.md)이 $t$ 번째 원소를 확률 $k/t$ 로 받아들일 때와 같은 계산이다.
 
 ## 난수의 비트 수
 
-뽑는 방법이 $n!$ 가지이므로, 상태가 $b$ 비트인 의사난수 생성기 하나로 섞으면 $2^b\lt n!$ 일 때 나올 수 없는 순열이 생긴다. 카드 $52$ 장은 $\log_2 52!\approx 225.6$ 이므로 상태가 $226$ 비트보다 작은 생성기로는 모든 순서를 낼 수 없다.
+앞의 절들은 $j$ 를 완전히 균등하게 뽑는다고 두었다. 실제 프로그램은 상태가 유한한 의사난수 생성기로 $j$ 를 뽑는다. 뽑는 방법이 $n!$ 가지이므로, 상태가 $b$ 비트인 의사난수 생성기 하나로 섞으면 $2^b\lt n!$ 일 때 나올 수 없는 순열이 생긴다. 카드 $52$ 장은 $\log_2 52!\approx 225.6$ 이므로 상태가 $226$ 비트보다 작은 생성기로는 모든 순서를 낼 수 없다.
 
 # 활용
 
 - 무작위 점진 알고리즘. [사다리꼴 분할](trapezoidal-maps.md)의 구성은 선분을 무작위 순서로 넣고, 그 순서를 Fisher–Yates 셔플로 만든다.
-- 실험 설계. Fisher 와 Yates 의 원래 목적은 실험 단위를 처리에 무작위로 배정하는 순서를 난수표로 만드는 것이었다[^1].
+- 손으로 하는 무작위 배열. 난수표만 있으면 정의 절의 손 작업으로 종이 위에서 순열을 만든다[^1].
 
-[^1]: R. A. Fisher, F. Yates, *Statistical Tables for Biological, Agricultural and Medical Research*, Oliver & Boyd (1938).
+[^1]: Wikipedia, "Fisher–Yates shuffle", https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle
 [^2]: R. Durstenfeld, "Algorithm 235: Random permutation", Communications of the ACM 7 (1964), 420.
 [^3]: D. E. Knuth, *The Art of Computer Programming*, Vol. 2, 3rd ed., Addison-Wesley (1997), 3.4.2 절.
 [^4]: S. Sattolo, "An algorithm to generate a random cyclic permutation", Information Processing Letters 22 (1986), 315–317.

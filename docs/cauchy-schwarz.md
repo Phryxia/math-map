@@ -8,13 +8,13 @@
 
 평면에서 두 벡터의 점곱은 $\lVert u\rVert\lVert v\rVert\cos\theta$ 이므로 점곱을 노름의 곱으로 나누면 $-1$ 과 $1$ 사이의 값이 나온다. 개요의 $(1,2)$, $(3,4)$ 에서 이 값은 $11/(5\sqrt5)\approx 0.98$ 이고 끼인각의 코사인이다. [내적 공간](inner-product-spaces.md)에는 각도가 따로 정의되어 있지 않으므로, 각도를 이 비로 정의하려면 비가 그 범위에 들어간다는 것을 내적의 공리만으로 확인해야 한다.
 
-확인에 쓰는 것은 양의 정부호성 하나다. [실수](real-numbers.md) $t$ 마다 $\lVert u-tv\rVert^2\ge 0$ 이고, 좌변을 내적의 선형성으로 펼치면 $t$ 의 다음 이차식이 된다.
+확인에는 내적의 선형성과, 자기 자신과의 내적이 음이 아니라는 공리를 쓴다. [실수](real-numbers.md) $t$ 마다 $\lVert u-tv\rVert^2\ge 0$ 이고, 좌변을 내적의 선형성으로 펼치면 $t$ 의 다음 이차식이 된다.
 
 $$
 \lVert v\rVert^2t^2-2\langle u,v\rangle t+\lVert u\rVert^2
 $$
 
-이 이차식이 모든 실수에서 음이 아니므로 판별식이 $0$ 이하이고, 그것을 정리하면 $\langle u,v\rangle^2\le\lVert u\rVert^2\lVert v\rVert^2$ 이다. $t$ 는 $v$ 방향으로 $u$ 를 얼마나 덜어낼지를 정하는 값이고, 가장 많이 덜어낸 지점에서 남는 길이가 부등식의 여유다.
+이 이차식이 모든 실수에서 음이 아니므로 판별식이 $0$ 이하이고, 그것을 정리하면 $\langle u,v\rangle^2\le\lVert u\rVert^2\lVert v\rVert^2$ 이다. $t$ 는 $u$ 에서 빼는 $v$ 의 배수다. $\lVert u-tv\rVert^2$ 는 $t=\langle u,v\rangle/\lVert v\rVert^2$ 에서 가장 작고, 그 최솟값에 $\lVert v\rVert^2$ 를 곱하면 $\lVert u\rVert^2\lVert v\rVert^2-\langle u,v\rangle^2$ 이 된다. 이 논증은 실수 내적에서 $v\ne 0$ 일 때의 것이고, 복소 내적과 등호 조건은 성질 절의 사영 증명이 다룬다.
 
 # 정의
 
@@ -49,7 +49,7 @@ $\lVert w\rVert^2\ge 0$ 이므로 부등식이 나오고, 등호는 $w=0$, 곧 $
 
 ## 삼각부등식
 
-노름이 거리의 공리를 만족하는 것이 이 부등식에서 유도된다. 두 벡터의 합의 노름을 펼치면 교차항에 실수부가 나오고, 그 실수부가 절댓값을 넘지 않으므로 부등식을 적용할 수 있다.
+이 부등식에서 노름의 삼각부등식이 나온다. 노름으로 정한 거리 $\lVert u-v\rVert$ 가 거리의 공리를 만족하려면 이 삼각부등식이 필요하다. 두 벡터의 합의 노름을 펼치면 교차항에 실수부가 나오고, 그 실수부가 절댓값을 넘지 않으므로 부등식을 적용할 수 있다.
 
 $$
 \lVert u+v\rVert^2=\lVert u\rVert^2+2\thinspace\mathrm{Re}\langle u,v\rangle+\lVert v\rVert^2
@@ -68,14 +68,16 @@ $$
 
 ## 반정부호 내적에서도 성립함
 
-양의 정부호성 대신 $\langle v,v\rangle\ge 0$ 만 가정해도 부등식은 성립한다. 위 사영 증명이 $\lVert v\rVert=0$ 인 경우를 따로 다루면 되기 때문이다. 이때 등호 조건은 선형종속성과 동치가 아니다.
+양의 정부호성 대신 $\langle v,v\rangle\ge 0$ 만 가정해도 부등식은 성립한다. $\lVert v\rVert\ne 0$ 이면 위 사영 증명이 그대로 통한다. $\lVert v\rVert=0$ 이면 실수 $t$ 마다 $0\le\lVert u-tv\rVert^2=\lVert u\rVert^2-2t\thinspace\mathrm{Re}\langle u,v\rangle$ 이고, 이 일차식이 모든 $t$ 에서 음이 아니려면 $\mathrm{Re}\langle u,v\rangle=0$ 이어야 한다. $v$ 대신 $iv$ 로 같은 계산을 하면 허수부도 $0$ 이어서 $\langle u,v\rangle=0$ 이고, 부등식은 $0\le 0$ 이 된다.
+
+이때 등호 조건은 선형종속성과 동치가 아니다. $\mathbb R^2$ 에서 $\langle u,v\rangle=u\_1v\_1$ 로 두면 반정부호 내적이고, $u=(0,1)$, $v=(1,0)$ 은 선형독립이지만 $\langle u,v\rangle=0$, $\lVert u\rVert=0$ 이라 양쪽이 모두 $0$ 이다.
 
 # 활용
 
 - 내적 공간에서 두 벡터가 이루는 각을 $\cos\theta=\langle u,v\rangle/(\lVert u\rVert\lVert v\rVert)$ 로 정의하는 근거다. 우변이 $-1$ 과 $1$ 사이에 있다는 것이 이 부등식이다.
-- [Hilbert 공간](hilbert-spaces.md)에서 내적이 두 변수에 대해 연속임을 보이는 데 쓴다. 한 변수를 고정한 내적이 유계 선형범함수라는 사실이 Riesz 표현정리(Riesz representation theorem)의 출발점이다.
+- [Hilbert 공간](hilbert-spaces.md)에서 내적이 두 변수에 대해 연속임을 보이는 데 쓴다. $v$ 를 고정하면 이 부등식이 $u\mapsto\langle u,v\rangle$ 의 크기가 $\lVert v\rVert\lVert u\rVert$ 이하라는 것을 주어, 이 함수가 유계 선형범함수가 된다. 모든 유계 선형범함수가 이런 꼴이라는 것이 Riesz 표현정리(Riesz representation theorem)다.
 - 확률변수의 [공분산](covariance.md)을 내적으로 보면 상관계수가 $-1$ 과 $1$ 사이에 있다는 것이 이 부등식이다. 분산이 유한한 두 [확률변수](random-variables.md)의 곱의 기댓값이 유한하다는 것도 같은 식에서 나온다.
-- [행렬 분해](matrix-factorizations.md)가 주는 조건수를 비롯해, 수치해석의 오차 상한에서 잔차와 오차를 잇는 데 쓴다.
+- 행렬과 벡터의 곱의 크기. $Ax$ 의 각 성분은 $A$ 의 한 행과 $x$ 의 점곱이므로, 행마다 이 부등식을 써서 더하면 $\lVert Ax\rVert$ 가 $A$ 의 성분 제곱합의 제곱근과 $\lVert x\rVert$ 의 곱 이하다. [행렬 분해](matrix-factorizations.md)로 연립방정식을 풀 때 잔차 $Ax-b$ 로 오차를 위에서 재는 계산이 이런 꼴의 상한을 쓴다.
 
 # 연관 문서
 
