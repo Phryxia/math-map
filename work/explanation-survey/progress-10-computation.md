@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 154 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 164 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -162,6 +162,16 @@
 | courcelle-theorem | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
 | tries | 제안자와 연도를 빼고 이름의 유래만 각주와 함께 남김 |
 | aho-corasick | 발표 문장을 빼고 각주를 시간 진술에 붙임. 서지 검색 줄을 쓰임으로 바꿈 |
+| suffix-arrays | 제안자와 연도 문장을 빼고 각주를 정의에 붙임. 선형 시간 구성의 제안자 문장을 진술로 바꿈 |
+| burrows-wheeler-transform | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| suffix-automaton | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| clique-problem | NP-완전, Moon–Moser 한계, 축 정점 시간, 근사 하한 둘, 탐욕 클릭 물음의 제안자 문장을 진술로 바꾸고 각주를 각 진술에 붙임 |
+| bron-kerbosch-algorithm | 발표 문장과 두 정리의 제안자 문구를 뺌. 각주는 진술에 남김 |
+| planted-clique | 희소 주성분 분석 하한의 제안자 문장을 진술과 증명 방법으로 나눔 |
+| turing-degrees | Post 문제 증명 앞의 출처 없는 연도와 이름 문장을 뺌 |
+| arithmetical-hierarchy | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| analytical-hierarchy | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| arslanov-completeness-criterion | 정리와 동치 진술의 증명자와 연도를 뺌 |
 
 ## 남긴 문제
 
