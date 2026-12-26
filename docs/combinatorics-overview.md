@@ -55,6 +55,7 @@ graph TD
   - [Catalan 수](catalan-numbers.md): 괄호 배열, 이진트리, 다각형의 삼각분할을 한꺼번에 세는 수열
   - [Lagrange 반전 공식](lagrange-inversion.md): $w=z\varphi(w)$ 의 해의 계수를 $\varphi$ 의 거듭제곱에서 읽는 공식
   - [Laplace 방법](laplace-method.md): 적분의 점근을 최대점 근처의 Gauss 근사로 구하는 방법
+  - [Sicherman 주사위](sicherman-dice.md): 면이 1, 2, 2, 3, 3, 4 와 1, 3, 4, 5, 6, 8 인 주사위 한 쌍이 보통 주사위와 같은 합의 분포를 내는 까닭, 생성다항식 x(1 + x)(1 + x + x²)(1 − x + x²) 의 인수를 두 주사위에 나누는 방법이 둘뿐인 것
 - [선형 점화식](linear-recurrences.md): 앞 몇 항의 상수배 합으로 정한 수열, 특성다항식의 근으로 쓴 일반항 3ⁿ − 2ⁿ, 중근, 동반행렬의 거듭제곱, 유리 생성함수, Skolem–Mahler–Lech 정리
 - [Fibonacci 수](fibonacci-numbers.md): 두 앞 항의 합으로 정해지는 수열, Binet 공식과 Cassini 항등식, Zeckendorf 정리와 최대공약수 성질
   - [Lucas 수열](lucas-sequences.md): 앞 두 항의 일차결합으로 다음 항을 만드는 두 수열 U, V, 배수 공식과 최대공약수 성질, 소수 법의 합동, [Lucas–Lehmer 판정](lucas-lehmer-test.md)과 [Pell 방정식](pell-equation.md)

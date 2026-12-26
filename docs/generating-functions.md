@@ -172,6 +172,7 @@ $$
 - [Lagrange 반전 공식](lagrange-inversion.md)
 - [Ehrhart 다항식](ehrhart-polynomial.md)
 - [Pólya 빈도 수열](polya-frequency-sequences.md)
+- [Sicherman 주사위](sicherman-dice.md)
 
 ### 확률 과정과 구조 이론
 
