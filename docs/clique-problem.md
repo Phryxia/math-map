@@ -15,14 +15,14 @@
 그래프 $G=(V,E)$ 에서 $K\subseteq V$ 의 어느 두 정점 $u\ne v$ 에 대해 $uv\in E$ 이면 $K$ 를 클릭이라 한다. 가장 큰 클릭의 크기를 **클릭수(clique number)** $\omega(G)$ 라 하고, 더 큰 클릭에 포함되지 않는 클릭을 **극대 클릭(maximal clique)** 이라 한다. 간선이 $12,13,23,34$ 인 그래프에서 $\lbrace 1,2,3\rbrace$ 은 클릭이라 $\omega=3$ 이고, $\lbrace 3,4\rbrace$ 는 정점 $1$ 이나 $2$ 를 더하면 클릭이 아니게 되므로 크기 $2$ 인 극대 클릭이다.
 
 - $G$ 의 보그래프(complement graph) $\overline G$ 에서 클릭은 $G$ 의 [독립집합](independent-set.md)이므로 $\omega(\overline G)=\alpha(G)$ 다.
-- 독립집합의 여집합은 [정점 덮개](vertex-cover.md)이므로 $\alpha(G)=\lvert V\rvert-\tau(G)$ 다. 세 문제의 판정 판본은 다항시간 환원으로 서로 옮겨진다. 클릭 문제의 판정 판본은 R. M. Karp 가 NP-완전임을 보인 21 개 문제 가운데 하나다[^1].
+- 독립집합의 여집합은 [정점 덮개](vertex-cover.md)이므로 $\alpha(G)=\lvert V\rvert-\tau(G)$ 다. 세 문제의 판정 판본은 다항시간 환원으로 서로 옮겨진다. 클릭 문제의 판정 판본은 NP-완전이다[^1].
 - 매개변수 판본은 $(G,k)$ 에서 크기 $k$ 의 클릭이 있는지 판정하는 문제다.
 
 # 성질
 
 ## 정확한 알고리즘
 
-J. W. Moon 과 L. Moser 는 정점 $n$ 개 그래프의 극대 클릭이 $3^{n/3}$ 개 이하이고 이 수가 달성됨을 증명했다[^2]. 극대 클릭을 모두 나열하는 [Bron–Kerbosch 알고리즘](bron-kerbosch-algorithm.md)에 축 정점(pivot)을 고르는 규칙을 붙이면 최악 시간이 $O(3^{n/3})$ 이 된다(Tomita–Tanaka–Takahashi)[^3].
+정점 $n$ 개 그래프의 극대 클릭은 $3^{n/3}$ 개 이하이고, 이 수가 달성된다[^2]. 극대 클릭을 모두 나열하는 [Bron–Kerbosch 알고리즘](bron-kerbosch-algorithm.md)에 축 정점(pivot)을 고르는 규칙을 붙이면 최악 시간이 $O(3^{n/3})$ 이 된다[^3].
 
 크기 $k$ 의 클릭은 [행렬](matrices.md)곱으로 찾을 수 있다. 크기 $k/3$ 의 클릭을 정점으로 하는 그래프를 만들면 그 그래프의 삼각형이 크기 $k$ 의 클릭이고, 삼각형 판정은 인접 행렬의 곱으로 한다. 시간은 $O(n^{\omega k/3})$ 이다(Nešetřil–Poljak)[^4]. 여기서 $\omega$ 는 행렬곱 지수다.
 
@@ -32,13 +32,13 @@ J. W. Moon 과 L. Moser 는 정점 $n$ 개 그래프의 극대 클릭이 $3^{n/3
 
 ## 근사 하한
 
-J. Håstad 와 D. Zuckerman 에 따르면 임의의 $\varepsilon\gt 0$ 에 대해 클릭수를 $n^{1-\varepsilon}$ 배 이내로 근사하는 다항시간 알고리즘이 있으면 $\mathrm P=\mathrm{NP}$ 이다[^5][^6].
+임의의 $\varepsilon\gt 0$ 에 대해 클릭수를 $n^{1-\varepsilon}$ 배 이내로 근사하는 다항시간 알고리즘이 있으면 $\mathrm P=\mathrm{NP}$ 이다[^5][^6].
 
-J. Håstad 는 [PCP 정리](pcp-theorem.md)(probabilistically checkable proof)의 검증자에서 질의 결과가 일관된 경우를 정점으로 하는 그래프를 만들어 $\mathrm{NP}\ne\mathrm{ZPP}$ 가정 아래 이 하한을 얻었다. ZPP 는 zero-error probabilistic polynomial time 의 약어다. D. Zuckerman 은 그 구성의 무작위성을 결정적 추출기(deterministic extractor)로 바꾸어 가정을 $\mathrm P\ne\mathrm{NP}$ 로 낮췄다. 정점을 모두 하나씩 고르는 자명한 알고리즘의 근사비가 $n$ 이므로 이 하한은 거의 최선이다.
+[PCP 정리](pcp-theorem.md)(probabilistically checkable proof)의 검증자에서 질의 결과가 일관된 경우를 정점으로 하는 그래프를 만들면 $\mathrm{NP}\ne\mathrm{ZPP}$ 가정 아래 이 하한이 나온다[^5]. ZPP 는 zero-error probabilistic polynomial time 의 약어다. 그 구성의 무작위성을 결정적 추출기(deterministic extractor)로 바꾸면 가정이 $\mathrm P\ne\mathrm{NP}$ 로 낮아진다[^6]. 정점을 모두 하나씩 고르는 자명한 알고리즘의 근사비가 $n$ 이므로 이 하한은 거의 최선이다.
 
 ## 무작위 그래프와 숨긴 클릭
 
-[Erdős–Rényi 랜덤 그래프](erdos-renyi-graphs.md) $G(n,1/2)$ 에서 $\omega(G)=(2-o(1))\log_2n$ 이 거의 확실하고, 직관 절의 탐욕 방법은 $(1-o(1))\log_2n$ 을 찾는다. R. M. Karp 는 $(1+\varepsilon)\log_2n$ 크기의 클릭을 다항시간에 찾는 알고리즘을 묻는 문제를 내놓았다[^7].
+[Erdős–Rényi 랜덤 그래프](erdos-renyi-graphs.md) $G(n,1/2)$ 에서 $\omega(G)=(2-o(1))\log_2n$ 이 거의 확실하고, 직관 절의 탐욕 방법은 $(1-o(1))\log_2n$ 을 찾는다. $(1+\varepsilon)\log_2n$ 크기의 클릭을 다항시간에 찾는 알고리즘이 있는지는 열린 문제로 제기되었다[^7].
 
 $G(n,1/2)$ 에 크기 $k$ 의 클릭을 심은 그래프에서 그 클릭을 찾는 문제를 [숨긴 클릭 문제](planted-clique.md)(planted clique problem)라 한다. $k\ge c\sqrt n$ 이면 인접 행렬의 둘째 고유벡터로 클릭을 찾는다(Alon–Krivelevich–Sudakov)[^8].
 

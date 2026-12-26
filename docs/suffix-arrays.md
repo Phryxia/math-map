@@ -20,7 +20,7 @@ $\mathtt{ana}$ 로 시작하는 접미사들은 이 목록에서 붙어 있는 �
 
 본문 $T=t_0t_1\cdots t_{n-1}$ 의 끝에 다른 어느 글자보다 작은 글자 $\char36{}$ 를 붙인다. 위치 $i$ 에서 시작하는 접미사를 $T_i=t_i\cdots t_{n-1}\char36{}$ 라 한다. **접미사 배열** $\mathrm{SA}$ 는 $T_{\mathrm{SA}\lbrack 0\rbrack}\lt T_{\mathrm{SA}\lbrack 1\rbrack}\lt\cdots\lt T_{\mathrm{SA}\lbrack n\rbrack}$ 이 되는 $0,\dots,n$ 의 순열이다. 부등호는 사전순이다.
 
-역순열 $\mathrm{rank}$ 는 $\mathrm{rank}\lbrack\mathrm{SA}\lbrack r\rbrack\rbrack=r$ 로 정의한다. Manber 와 Myers 가 1990 년에 제안했다[^1].
+역순열 $\mathrm{rank}$ 는 $\mathrm{rank}\lbrack\mathrm{SA}\lbrack r\rbrack\rbrack=r$ 로 정의한다[^1].
 
 예. $T=\mathtt{banana}$ 이면 직관 절의 목록 맨 앞에 $T\_6=\char36{}$ 가 오고 $\mathrm{SA}=(6,5,3,1,0,4,2)$ 다. $\mathtt{ana}\char36{}$ 로 시작하는 $T\_3$ 이 셋째이므로 $\mathrm{rank}\lbrack 3\rbrack=2$ 이고, 전체로는 $\mathrm{rank}=(4,3,6,2,5,1,0)$ 이다.
 
@@ -38,7 +38,7 @@ $\mathtt{ana}$ 로 시작하는 접미사들은 이 목록에서 붙어 있는 �
 
 증명의 요지. 단계 $j$ 에서 각 접미사의 처음 $2^j$ 글자로 정한 순위를 가진다. 접미사 $T_i$ 의 처음 $2^{j+1}$ 글자는 $T_i$ 의 처음 $2^j$ 글자와 $T_{i+2^j}$ 의 처음 $2^j$ 글자를 이은 것이므로, 순위의 쌍으로 비교된다. 쌍들은 $0$ 부터 $n$ 까지의 정수 쌍이어서 자릿수별로 세어 정렬하는 [기수 정렬](radix-sort.md)이 $O(n)$ 시간에 정렬한다. 순위가 모두 달라지면 멈추고, 그때까지 단계는 $\lceil\log_2(n+1)\rceil$ 개 이하다.
 
-Kärkkäinen 과 Sanders 는 위치를 $3$ 으로 나눈 나머지로 접미사를 나눠 재귀하는 방법으로 $O(n)$ 시간에 만들었다[^2].
+위치를 $3$ 으로 나눈 나머지로 접미사를 나눠 재귀하면 $O(n)$ 시간에 만들 수 있다[^2].
 
 ## 패턴 검색
 
