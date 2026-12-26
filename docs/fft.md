@@ -40,7 +40,7 @@ $$
 
 직관의 예에서 $k=1$ 의 나비 연산은 $E[1]=-2$, $O[1]=-2$ 에서 $X[1]=-2+2i$ 와 $X[3]=-2-2i$ 를 만든다.
 
-입력을 짝수 번째와 홀수 번째로 나누는 위 판이 **시간 솎음(decimation in time)** 이고, 출력을 짝수 번째와 홀수 번째로 나누는 판이 **주파수 솎음(decimation in frequency)** 이다.
+입력을 짝수 번째와 홀수 번째로 나누는 위 판이 **시간 솎음(decimation in time)** 이고, 출력을 짝수 번째와 홀수 번째로 나누는 판이 **주파수 솎음(decimation in frequency)** 이다. 주파수 솎음에서는 입력의 앞 절반과 뒤 절반을 $x[t]+x[t+N/2]$ 와 $(x[t]-x[t+N/2])\omega^t$ 로 먼저 묶고, 두 묶음의 길이 $N/2$ 변환이 각각 짝수 번째 출력과 홀수 번째 출력을 준다.
 
 ## 비트 반전 순열
 
@@ -119,9 +119,9 @@ $p = 998244353 = 119\cdot2^{23}+1$ 처럼 $p-1$ 이 큰 2 의 거듭제곱을 �
 
 ## 복잡도의 하한
 
-지금까지 알려진 알고리즘의 최선은 $O(N\log N)$ 이다. 계수의 크기를 제한한 선형 산술회로(arithmetic circuit) 모형에서는 Morgenstern 이 $\Omega(N\log N)$ 하한을 증명했다[^1]. 제한을 풀면 이 논법의 근거인 [행렬식](determinants.md) 증가율 논증이 통하지 않는다.
+지금까지 알려진 알고리즘의 최선은 $O(N\log N)$ 이다. 계수의 크기를 제한한 선형 산술회로(arithmetic circuit) 모형에서는 $\Omega(N\log N)$ 하한이 성립한다[^1]. 제한을 풀면 이 논법의 근거인 [행렬식](determinants.md) 증가율 논증이 통하지 않는다.
 
-정수 곱셈에서는 [Schönhage–Strassen 알고리즘](schonhage-strassen.md)의 $O(n\log n\log\log n)$ 을 거쳐 Harvey 와 van der Hoeven 이 $O(n\log n)$ 을 달성했다. 이 알고리즘들은 임계 크기가 커서 실무에서는 단순한 FFT 기반 곱셈을 쓴다.
+정수 곱셈에서는 [Schönhage–Strassen 알고리즘](schonhage-strassen.md)의 $O(n\log n\log\log n)$ 보다 빠른 $O(n\log n)$ 알고리즘도 있다. 이 알고리즘들은 임계 크기가 커서 실무에서는 단순한 FFT 기반 곱셈을 쓴다.
 
 # 활용
 

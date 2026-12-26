@@ -22,7 +22,7 @@
 
 ## Toda 정리
 
-정리(Toda). 다항 계층 PH(polynomial hierarchy)에 대해 $\mathrm{PH}\subseteq\mathrm{BP}\cdot\oplus\mathrm P\subseteq\mathrm P^{\char35{}\mathrm P}$ 이다. 곧 PH 의 모든 언어가 #P 함수 하나를 신탁으로 쓰는 결정적 다항시간 기계로 판정된다. S. Toda 가 1991 년에 증명했다[^1]. 아래 두 단계로 증명된다.
+정리(Toda). 다항 계층 PH(polynomial hierarchy)에 대해 $\mathrm{PH}\subseteq\mathrm{BP}\cdot\oplus\mathrm P\subseteq\mathrm P^{\char35{}\mathrm P}$ 이다. 곧 PH 의 모든 언어가 #P 함수 하나를 신탁으로 쓰는 결정적 다항시간 기계로 판정된다[^1]. 아래 두 단계로 증명된다.
 
 ## 첫 단계
 
@@ -34,12 +34,18 @@
 
 정리. $\mathrm{BP}\cdot\oplus\mathrm P\subseteq\mathrm P^{\char35{}\mathrm P}$ 다.
 
-증명의 요지. 다항식 $p(m)=3m^4+4m^3$ 을 $j$ 번 합성한 $p_j$ 는 $m$ 이 홀수이면 $p_j(m)\equiv -1$, 짝수이면 $p_j(m)\equiv 0\pmod{2^{2^j}}$ 을 만족한다. $m$ 이 #P 함수의 값이면 $p_j(m)$ 도 #P 함수의 값으로 만들 수 있다. 무작위 비트열 $r$ 마다 이 값을 더한 $\sum_rp_j(m(x,r))$ 는 하나의 #P 함수이고, $2^{2^j}$ 를 무작위 비트열의 수보다 크게 잡으면 이 합을 법으로 줄인 값에서 홀수인 $r$ 의 수가 그대로 읽힌다. 그 수가 전체의 $2/3$ 이상인지로 답을 정한다.
+증명의 요지. 다항식 $p(m)=3m^4+4m^3$ 은 법을 제곱으로 키운다. $m\equiv 0\pmod{2^k}$ 이면 $p(m)=m^3(3m+4)$ 이 $2^{3k}$ 로 나뉘고, $m\equiv -1\pmod{2^k}$ 이면 다음 인수분해에서 $p(m)+1$ 이 $2^{2k}$ 로 나뉜다.
+
+$$
+3m^4+4m^3+1=(m+1)^2(3m^2-2m+1)
+$$
+
+그래서 $p$ 를 $j$ 번 합성한 $p_j$ 는 $m$ 이 홀수이면 $p_j(m)\equiv -1$, 짝수이면 $p_j(m)\equiv 0\pmod{2^{2^j}}$ 을 만족한다. #P 함수는 더하기와 곱하기에 닫혀 있으므로, $m$ 이 #P 함수의 값이면 $p_j(m)$ 도 #P 함수의 값으로 만들 수 있다. 무작위 비트열 $r$ 마다 이 값을 더한 $\sum_rp_j(m(x,r))$ 는 하나의 #P 함수이고, 법 $2^{2^j}$ 에서 그 값은 $m(x,r)$ 이 홀수인 $r$ 의 수에 $-1$ 을 곱한 것과 같다. $2^{2^j}$ 를 무작위 비트열의 수보다 크게 잡으면 그 수가 그대로 읽히고, 그 수가 전체의 $2/3$ 이상인지로 답을 정한다.
 
 ## 귀결
 
 - [영구식](permanent.md)의 계산이 #P-완전이므로, 영구식을 신탁으로 쓰는 다항시간 기계가 PH 전체를 판정한다.
-- 증명의 첫 단계에 따라 $\oplus\mathrm P$ 의 언어가 모두 [무작위 복잡도 부류](randomized-complexity-classes.md)의 BPP(bounded-error probabilistic polynomial time)에 들면 PH 가 BPP 에 포함된다.
+- 증명의 첫 단계에 따라 $\oplus\mathrm P$ 의 언어가 모두 [무작위 복잡도 부류](randomized-complexity-classes.md)의 BPP 에 들면 PH 가 BPP 에 포함된다. 그때 $\mathrm{BP}\cdot\oplus\mathrm P\subseteq\mathrm{BP}\cdot\mathrm{BPP}=\mathrm{BPP}$ 이기 때문이다.
 
 # 활용
 

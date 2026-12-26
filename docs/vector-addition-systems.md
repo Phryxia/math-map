@@ -67,9 +67,9 @@ Petri 그물의 발화 조건 $m\ge\mathrm{pre}(t)$ 는 벡터 덧셈 계의 조
 
 ## Karp–Miller 나무
 
-**Karp–Miller 나무(Karp–Miller tree)** 는 성분에 $\omega$ 를 허용한 구성을 마디로 하는 나무다. $\omega$ 는 모든 자연수보다 크고 $\omega\pm n=\omega$ 다.
+**Karp–Miller 나무(Karp–Miller tree)** 는 성분에 $\omega$ 를 허용한 구성을 마디로 하는 나무다[^1]. $\omega$ 는 모든 자연수보다 크고 $\omega\pm n=\omega$ 다.
 
-뿌리는 시작 구성 $x$ 이고, 마디 $u$ 에서 $u+v\ge 0$ 인 $v\in V$ 마다 자식을 둔다. 자식 $w=u+v$ 의 조상 가운데 $w$ 이하인 마디 $u'$ 가 있으면, $u'$ 보다 큰 $w$ 의 성분을 모두 $\omega$ 로 바꾼다. 조상 가운데 $w$ 와 같은 마디가 있으면 $w$ 를 잎으로 두고 더 펼치지 않는다. Karp 와 Miller 가 1969 년에 도입했다[^1].
+뿌리는 시작 구성 $x$ 이고, 마디 $u$ 에서 $u+v\ge 0$ 인 $v\in V$ 마다 자식을 둔다. 자식 $w=u+v$ 의 조상 가운데 $w$ 이하인 마디 $u'$ 가 있으면, $u'$ 보다 큰 $w$ 의 성분을 모두 $\omega$ 로 바꾼다. 조상 가운데 $w$ 와 같은 마디가 있으면 $w$ 를 잎으로 두고 더 펼치지 않는다.
 
 창고에서 뿌리 $(1,0)$ 의 자식은 $(0,2)$ 이고, 그 자식 $(1,1)$ 은 조상 $(1,0)$ 보다 둘째 성분이 크므로 $(1,\omega)$ 가 된다. 단조성으로 $(1,1)$ 에서 같은 두 단계를 되풀이할 수 있으므로 $\omega$ 는 "얼마든지 크게 만들 수 있다" 는 뜻이다.
 
@@ -81,13 +81,13 @@ Petri 그물의 발화 조건 $m\ge\mathrm{pre}(t)$ 는 벡터 덧셈 계의 조
 
 ## 판정의 복잡도
 
-- 덮개 가능성은 [공간 복잡도](space-complexity.md)의 클래스 EXPSPACE(exponential space)에 대해 완전하다. 하한은 Lipton 이 1976 년에, 상한은 Rackoff 가 1978 년에 증명했다[^2]. Karp–Miller 나무는 이보다 훨씬 클 수 있다.
-- 도달 가능성은 판정 가능하다. Mayr 가 1981 년에, Kosaraju 가 1982 년에 증명했고, Leroux 는 도달하지 못할 때마다 그것을 확인하는 반선형 불변 집합이 있음을 보였다[^3].
-- 도달 가능성의 복잡도는 [Ackermann 함수](recursive-functions.md)의 증가에 맞먹는다. 상한은 Leroux 와 Schmitz 가 2019 년에, 하한은 Czerwiński 와 Orlikowski, Leroux 가 2021 년에 따로 증명했다[^4].
+- 덮개 가능성은 [공간 복잡도](space-complexity.md)의 클래스 EXPSPACE(exponential space)에 대해 완전하다. 지수 공간이면 판정할 수 있다는 상한은 덮개에 이르는 짧은 실행이 있다는 것을 보여 얻는다[^2]. Karp–Miller 나무는 이보다 훨씬 클 수 있다.
+- 도달 가능성은 판정 가능하다. $y$ 에 도달하지 못할 때마다, $x$ 에서 도달하는 구성은 모두 담고 $y$ 는 담지 않으며 화살표로 닫힌 반선형 집합이 있어서, 그 집합이 도달하지 못한다는 증거가 된다[^3].
+- 도달 가능성의 복잡도는 [Ackermann 함수](recursive-functions.md)의 증가에 맞먹는다. 원시 재귀 함수로 시간이나 공간을 누를 수 없다는 하한이 있다[^4].
 
 ## 영 검사와 결정 불가능성
 
-레지스터 기계에서 칸이 $0$ 인지에 따라 갈라지는 명령을 칸 두 개에 허용하면 Minsky 정리(Minsky's theorem)로 [정지 문제](halting-problem.md)를 흉내 내므로 도달 가능성이 결정 불가능하다. 영 검사가 없는 레지스터 기계는 명령 번호를 상태로 둔 벡터 덧셈 계, 곧 상태가 있는 벡터 덧셈 계(vector addition system with states, VASS)와 같다. Hopcroft 와 Pansiot 는 $d$ 차원 VASS 가 $d+3$ 차원 벡터 덧셈 계로 옮겨짐을 보였다[^5].
+레지스터 기계에서 칸이 $0$ 인지에 따라 갈라지는 명령을 칸 두 개에 허용하면 Minsky 정리(Minsky's theorem)로 [정지 문제](halting-problem.md)를 흉내 내므로 도달 가능성이 결정 불가능하다. 영 검사가 없는 레지스터 기계는 명령 번호를 상태로 둔 벡터 덧셈 계, 곧 상태가 있는 벡터 덧셈 계(vector addition system with states, VASS)와 같다. $d$ 차원 VASS 는 $d+3$ 차원 벡터 덧셈 계로 옮겨진다[^5].
 
 ## 반선형성
 
@@ -97,7 +97,7 @@ $$
 \lbrace b+n\_1p\_1+\dots+n\_rp\_r : n\_1,\dots,n\_r\in\mathbb N\rbrace
 $$
 
-선형 집합의 유한 합집합을 **반선형 집합(semilinear set)** 이라 한다. Hopcroft 와 Pansiot 는 5 차원 이하 벡터 덧셈 계의 도달 집합이 반선형이고, 6 차원에서는 반선형이 아닌 도달 집합이 있음을 보였다[^5].
+선형 집합의 유한 합집합을 **반선형 집합(semilinear set)** 이라 한다. 5 차원 이하 벡터 덧셈 계의 도달 집합은 반선형이고, 6 차원에서는 반선형이 아닌 도달 집합이 있다[^5].
 
 창고는 2 차원이므로 $(1,0)$ 에서의 도달 집합은 반선형이다.
 

@@ -14,7 +14,7 @@ $0$ 이상 $2^{16}$ 미만의 정수 집합에서 $x$ 다음으로 큰 원소를
 
 ## 묶음과 요약
 
-$u=2^{2^k}$ 라 하고 $\sqrt u$ 미만의 정수로 $x=\mathrm{high}(x)\sqrt u+\mathrm{low}(x)$ 라 쓴다. 범위 $u$ 의 van Emde Boas 트리 $V$ 는 다음을 가진 자료구조다. van Emde Boas 가 1975 년에 발표했다[^1].
+$u=2^{2^k}$ 라 하고 $\sqrt u$ 미만의 정수로 $x=\mathrm{high}(x)\sqrt u+\mathrm{low}(x)$ 라 쓴다. 범위 $u$ 의 van Emde Boas 트리 $V$ 는 다음을 가진 자료구조다[^1].
 
 - 원소 가운데 최솟값 $V.\mathrm{min}$ 과 최댓값 $V.\mathrm{max}$. 비어 있으면 둘 다 없음으로 둔다.
 - 범위 $\sqrt u$ 의 van Emde Boas 트리 $\sqrt u$ 개 $V.\mathrm{cluster}\lbrack 0\rbrack,\dots,V.\mathrm{cluster}\lbrack\sqrt u-1\rbrack$. $V.\mathrm{cluster}\lbrack i\rbrack$ 는 최솟값을 뺀 원소들 가운데 $\mathrm{high}(x)=i$ 인 것들의 $\mathrm{low}(x)$ 를 저장한다.
@@ -71,7 +71,7 @@ $u=2^{2^k}$ 이면 재귀 한 번에 $k$ 가 $1$ 줄므로 $T(u)=O(k)=O(\log\log
 
 정리. 범위 $u$ 의 van Emde Boas 트리는 저장한 원소 수와 관계없이 $\Theta(u)$ 공간을 쓴다. 비어 있지 않은 묶음만 [해시 테이블](hash-tables.md)에 두면 원소 $n$ 개에 $O(n\log\log u)$ 공간이고, 시간은 기댓값으로 $O(\log\log u)$ 다.
 
-증명의 요지. 공간 $S(u)$ 는 $S(u)=(\sqrt u+1)S(\sqrt u)+O(\sqrt u)$ 를 만족하고 그 해가 $\Theta(u)$ 다. 묶음을 해시 테이블에 두면 비어 있지 않은 구조만 공간을 쓴다. 삽입 하나는 재귀 단계마다 빈 묶음 많아야 하나를 비어 있지 않게 만들고 단계는 $O(\log\log u)$ 개이므로, 원소 $n$ 개가 만드는 구조는 $O(n\log\log u)$ 개다.
+증명의 요지. 범위 $u$ 의 트리는 범위 $\sqrt u$ 의 트리를 묶음 $\sqrt u$ 개와 요약 하나, 모두 $\sqrt u+1$ 개 가지고, 묶음을 가리키는 배열에 $O(\sqrt u)$ 칸을 쓴다. 그래서 공간 $S(u)$ 는 $S(u)=(\sqrt u+1)S(\sqrt u)+O(\sqrt u)$ 를 만족하고 그 해가 $\Theta(u)$ 다. 원소가 하나도 없어도 배열은 모두 만들어 두므로 원소 수와 관계가 없다. 묶음을 해시 테이블에 두면 비어 있지 않은 구조만 공간을 쓴다. 삽입 하나는 재귀 단계마다 빈 묶음 많아야 하나를 비어 있지 않게 만들고 단계는 $O(\log\log u)$ 개이므로, 원소 $n$ 개가 만드는 구조는 $O(n\log\log u)$ 개다.
 
 ## 비교 모형과의 차이
 
