@@ -55,7 +55,7 @@ function search(root: ACNode, t: string, report: (pos: number, p: number) => voi
 
 ## 검색 시간
 
-패턴 길이의 합을 $L$, 본문 길이를 $n$, 나타난 횟수를 $z$ 라 하자. 고정된 알파벳에서 검색은 $O(n+z)$ 시간이 든다. Aho 와 Corasick 이 1975 년에 발표했다[^1].
+패턴 길이의 합을 $L$, 본문 길이를 $n$, 나타난 횟수를 $z$ 라 하자. 고정된 알파벳에서 검색은 $O(n+z)$ 시간이 든다[^1].
 
 증명의 요지. 마디의 깊이는 글자를 하나 읽을 때 많아야 $1$ 늘고, 실패 링크를 한 번 따라갈 때마다 $1$ 이상 준다. 깊이는 음수가 되지 않으므로 실패 링크를 따라가는 횟수의 합은 $n$ 이하다. 출력 링크의 사슬은 만나는 마디마다 보고가 하나씩 나오므로 그 길이의 합이 $z$ 다.
 
@@ -73,7 +73,7 @@ function search(root: ACNode, t: string, report: (pos: number, p: number) => voi
 
 - 사전 검색. 금지어 거르기, 바이러스 서명 검사, 네트워크 침입 탐지처럼 고정된 패턴 사전으로 긴 입력을 훑는 일에 쓴다.
 - 생물 서열. 유전체 서열에서 짧은 염기 서열 여러 개의 위치를 한 번에 찾는다.
-- 서지 검색. Aho 와 Corasick 은 서지 목록에서 검색어 여러 개를 한 번에 찾으려고 이 알고리즘을 만들었다[^1].
+- 서지 검색. 서지 목록에서 검색어 여러 개를 한 번에 찾는 데 쓴다[^1].
 
 [^1]: A. V. Aho, M. J. Corasick, "Efficient string matching: an aid to bibliographic search", Communications of the ACM 18 (1975), 333–340.
 

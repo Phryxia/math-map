@@ -85,17 +85,17 @@ $\mathrm P\ne\mathrm{NP}$ 이면 어떤 상수 $\rho\ge 1$ 에 대해서도 일�
 
 ## Christofides 알고리즘
 
-N. Christofides 의 알고리즘은 거리 외판원 문제에서 길이가 $\tfrac32\mathrm{OPT}$ 이하인 순회를 다항시간에 찾는다[^3].
+Christofides 알고리즘(Christofides algorithm)은 거리 외판원 문제에서 길이가 $\tfrac32\mathrm{OPT}$ 이하인 순회를 다항시간에 찾는다[^3].
 
 절차는 최소 신장트리 $T$ 를 구하고, $T$ 에서 차수가 홀수인 정점 집합 $O$ 위에서 가중치가 최소인 완전 [매칭](matchings.md) $M$ 을 구하고, $T\cup M$ 의 [Euler 회로](eulerian-circuits.md)를 따라가며 방문한 도시를 건너뛰는 것이다. $T\cup M$ 의 모든 정점은 차수가 짝수이므로 Euler 회로가 있다.
 
 최적 순회에서 $O$ 의 정점만 남기고 건너뛰면 삼각부등식으로 길이가 $\mathrm{OPT}$ 이하인 $O$ 위의 순환이 된다. $\lvert O\rvert$ 가 짝수이므로 이 순환의 변을 번갈아 고르면 완전 매칭 두 개로 나뉘고, 그중 가벼운 것은 $\mathrm{OPT}/2$ 이하다. 따라서 $w(M)\le\mathrm{OPT}/2$ 이고, $w(T)+w(M)\le\tfrac32\mathrm{OPT}$ 이다.
 
-A. R. Karlin, N. Klein, S. Oveis Gharan 이 2021 년에 어떤 상수 $\varepsilon\gt 10^{-36}$ 에 대해 $(\tfrac32-\varepsilon)$ 근사를 주는 무작위 알고리즘을 발표했다[^4].
+$\tfrac32$ 보다 조금 나은 근사도 있다. 어떤 상수 $\varepsilon\gt 10^{-36}$ 에 대해 $(\tfrac32-\varepsilon)$ 근사를 주는 무작위 알고리즘이 있다[^4].
 
 ## 유클리드 외판원 문제의 근사 방식
 
-S. Arora 는 고정 차원의, J. S. B. Mitchell 은 평면의 유클리드 외판원 문제에 모든 $\varepsilon\gt 0$ 에 대해 $(1+\varepsilon)$ 근사를 주는 다항시간 근사 방식(polynomial-time approximation scheme, PTAS)을 각각 제시했다[^5]. 평면을 사분 트리(quadtree)로 나누고, 순회가 각 칸의 경계를 정해 둔 소수의 점에서만 지나도록 고친 뒤 칸마다 동적 계획법으로 푼다.
+고정 차원의 유클리드 외판원 문제에는 모든 $\varepsilon\gt 0$ 에 대해 $(1+\varepsilon)$ 근사를 주는 다항시간 근사 방식(polynomial-time approximation scheme, PTAS)이 있다[^5]. 평면을 사분 트리(quadtree)로 나누고, 순회가 각 칸의 경계를 정해 둔 소수의 점에서만 지나도록 고친 뒤 칸마다 동적 계획법으로 푼다.
 
 # 활용
 
@@ -105,7 +105,7 @@ S. Arora 는 고정 차원의, J. S. B. Mitchell 은 평면의 유클리드 외�
 
 [^1]: M. Held, R. M. Karp, "A dynamic programming approach to sequencing problems", Journal of the Society for Industrial and Applied Mathematics 10(1) (1962), 196–210. R. Bellman, "Dynamic programming treatment of the travelling salesman problem", Journal of the ACM 9(1) (1962), 61–63.
 [^2]: S. Sahni, T. Gonzalez, "P-complete approximation problems", Journal of the ACM 23(3) (1976), 555–565.
-[^3]: N. Christofides, "Worst-case analysis of a new heuristic for the travelling salesman problem", Report 388, Graduate School of Industrial Administration, Carnegie Mellon University (1976). A. I. Serdyukov 가 1978 년에 같은 알고리즘을 독립적으로 발표했다.
+[^3]: N. Christofides, "Worst-case analysis of a new heuristic for the travelling salesman problem", Report 388, Graduate School of Industrial Administration, Carnegie Mellon University (1976).
 [^4]: A. R. Karlin, N. Klein, S. Oveis Gharan, "A (slightly) improved approximation algorithm for metric TSP", Proceedings of the 53rd ACM Symposium on Theory of Computing (2021), 32–45.
 [^5]: S. Arora, "Polynomial time approximation schemes for Euclidean traveling salesman and other geometric problems", Journal of the ACM 45(5) (1998), 753–782. J. S. B. Mitchell, "Guillotine subdivisions approximate polygonal subdivisions", SIAM Journal on Computing 28(4) (1999), 1298–1309.
 

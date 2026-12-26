@@ -62,12 +62,12 @@ $$
 
 ## 탐색 문제로의 들어올림
 
-R. Raz 와 P. McKenzie 는 같은 꼴의 정리를 답이 여럿일 수 있는 탐색 문제에 대해 먼저 증명했다[^1]. 결정 나무 깊이가 $d$ 인 탐색 문제를 합성한 통신 문제는 비용이 $\Omega(d\log m)$ 이다.
+같은 꼴의 정리는 답이 여럿일 수 있는 탐색 문제에서도 성립한다[^1]. 결정 나무 깊이가 $d$ 인 탐색 문제를 합성한 통신 문제는 비용이 $\Omega(d\log m)$ 이다.
 
 # 활용
 
-- 단조 회로의 깊이 계층. [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)로 단조 회로의 깊이는 단조 KW(Karchmer–Wigderson) 게임의 통신 비용과 같다. Raz 와 McKenzie 는 탐색 문제의 들어올림으로 단조 회로에서 깊이 $O(\log^{i+1}n)$ 이 깊이 $O(\log^i n)$ 보다 진짜로 많은 함수를 계산함을 보였다[^1].
-- 통신 비용과 분할 수. M. Göös, T. Pitassi, T. Watson 은 결정 나무의 깊이와 인증서 크기(certificate complexity) 사이의 간격을 들어올려, 결정적 통신 비용이 단색 직사각형 분할 수의 로그보다 거듭제곱 배로 클 수 있음을 보였다[^2].
+- 단조 회로의 깊이 계층. [Karchmer–Wigderson 정리](karchmer-wigderson-theorem.md)로 단조 회로의 깊이는 단조 KW(Karchmer–Wigderson) 게임의 통신 비용과 같다. 탐색 문제의 들어올림을 쓰면, 단조 회로에서 깊이 $O(\log^{i+1}n)$ 이 깊이 $O(\log^i n)$ 보다 진짜로 많은 함수를 계산한다는 것이 증명된다[^1].
+- 통신 비용과 분할 수. 결정 나무의 깊이와 인증서 크기(certificate complexity) 사이의 간격을 들어올리면, 결정적 통신 비용이 단색 직사각형 분할 수의 로그보다 거듭제곱 배로 클 수 있다[^2].
 
 [^1]: R. Raz, P. McKenzie, "Separation of the monotone NC hierarchy", Combinatorica 19 (1999), 403–435.
 [^2]: M. Göös, T. Pitassi, T. Watson, "Deterministic communication vs. partition number", Proceedings of the 56th IEEE Symposium on Foundations of Computer Science (2015).
