@@ -55,6 +55,7 @@ graph TD
 - [유한 확률 공간](probability.md): 표본공간, 사건, 확률측도
   - [Bayes 정리](bayes.md): 조건부확률의 역전
     - [Monty Hall 문제](monty-hall-problem.md): 진행자가 염소 문을 연 뒤 바꾸면 2/3 로 이기는 문제, 진행자의 선호 q 와 승률 1/(1+q), 모르고 연 경우의 1/2, 문이 n 개인 경우
+    - [Bertrand 상자 역설](bertrand-box-paradox.md): 금화를 꺼낸 상자의 다른 동전도 금화일 확률 2/3, 동전을 하나씩 세는 방법과 1/2 이 모순을 낳는 까닭, 관찰 규칙에 따라 바뀌는 답
     - [두 봉투 문제](two-envelope-problem.md): 두 배가 든 봉투로 바꾸면 5/4 배를 얻는다는 논증의 오류, 반반 가정의 불가능, 기댓값이 무한인 분포의 11/10 배와 무작위 문턱 전략
   - [Dutch book 정리](dutch-book-theorem.md): 사건마다 매긴 내기 값으로 반드시 잃는 내기 묶음이 없는 것과 그 값이 확률분포에서 오는 것의 동치, Farkas 논법, 조건부 값과 엄격한 정합성, 유한 가법성
     - [시점 간 Dutch book 정리](diachronic-dutch-book.md): 미리 밝힌 갱신 규칙이 조건화가 아니면 오늘과 내일의 거래로 반드시 잃게 하는 구성, 손실 P(E)(q−r), 조건화의 정합성과 반영 원리
@@ -71,6 +72,7 @@ graph TD
     - [쿠폰 수집가 문제](coupon-collector.md): n 종류를 모두 모으는 데 걸리는 평균 n Hₙ 번의 뽑기, 꼬리 확률과 Gumbel 극한
   - [다항분포](multinomial-distribution.md): 결과가 여러 가지인 독립 시행의 결과별 횟수, 음의 공분산과 Poisson 표현, Pearson 카이제곱 통계량의 극한
   - [초기하분포](hypergeometric-distribution.md): 되돌려 넣지 않고 뽑을 때 표시된 것의 개수, 유한 모집단 수정과 이항분포 근사
+  - [Banach 성냥갑 문제](banach-matchbox-problem.md): 두 갑 가운데 하나가 비었음을 알 때 다른 갑에 남은 성냥 수의 분포, 빈 갑을 N + 1 번째 고르는 순간으로 세는 이항계수와 음이항분포, 0 과 1 의 확률이 같은 까닭
 - [Poisson 분포](poisson-distribution.md): 희귀 사건의 개수 분포, 이항분포의 극한과 Le Cam 오차 한계
 - [확률밀도](probability-density.md): 분포를 기준측도로 적분해 쓴 함수와 밀도가 없는 분포
   - [균등분포](uniform-distribution.md): 범위 안의 값이 똑같이 나오기 쉬운 분포, 역변환 표본추출과 확률 적분 변환, 순서통계량
