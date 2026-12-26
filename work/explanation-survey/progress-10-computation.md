@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 164 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 174 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -172,6 +172,16 @@
 | arithmetical-hierarchy | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
 | analytical-hierarchy | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
 | arslanov-completeness-criterion | 정리와 동치 진술의 증명자와 연도를 뺌 |
+| one-generic-sequences | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| two-satisfiability | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| union-find | 출처 없던 최적성 문장을 Wikipedia 로 다시 읽어 셀 탐색 모형의 하한으로 고치고 각주를 더함 |
+| dynamic-connectivity | 출처 없던 하한 문장을 Pătraşcu–Demaine arXiv 로 다시 읽어 분할 상환 무작위 하한으로 고치고, 출처 없는 무작위 개선 문장을 뺌 |
+| link-cut-trees | 정의 절의 고안자 문장을 빼고 활용의 제작 경위를 쓰임으로 바꿈 |
+| universal-hashing | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| bloom-filters | 제안자와 연도를 빼고 각주를 정의에 붙임 |
+| count-min-sketch | 제안자와 연도를 빼고 각주를 정의에 붙임 |
+| ams-sketch | 정의와 높은 차수 모멘트 상하한의 제안자 문장을 진술로 바꿈 |
+| hash-tables | 선형 탐사 기댓값의 계산자와 연도를 뺌 |
 
 ## 남긴 문제
 
