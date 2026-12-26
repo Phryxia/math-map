@@ -2,13 +2,13 @@
 
 # 개요
 
-**PP(probabilistic polynomial time)** 는 다항시간 무작위 알고리즘이 답이 예인 입력에서만 $1/2$ 보다 큰 확률로 받아들이면 풀린다고 보는 문제의 부류다. 논리식 $x\_1\vee x\_2$ 는 할당 넷 가운데 셋에서 참이고 $x\_1\wedge x\_2$ 는 하나에서만 참이다. 할당의 과반에서 참인지 묻는 문제는 할당 하나를 무작위로 골라 확인하면, 답이 예일 때 받아들일 확률이 $1/2$ 을 넘고 아니오일 때 $1/2$ 이하다. 두 확률의 차이가 $2^{-n}$ 처럼 작을 수 있으므로 PP 에 든다고 빨리 풀리는 것은 아니다. PP 는 해의 수를 세는 문제가 얼마나 어려운지를 예/아니오 문제로 나타낼 때 쓴다.
+**PP(probabilistic polynomial time)** 는 다항시간 무작위 알고리즘이 답이 예인 입력에서만 $1/2$ 보다 큰 확률로 받아들이면 풀린다고 보는 문제의 부류다. 논리식 $x\_1\vee x\_2$ 는 할당 넷 가운데 셋에서 참이고 $x\_1\wedge x\_2$ 는 하나에서만 참이다. 할당의 과반에서 참인지 묻는 문제는 할당 하나를 무작위로 골라 확인하면, 답이 예일 때 받아들일 확률이 $1/2$ 을 넘고 아니오일 때 $1/2$ 이하다. 변수가 $n$ 개이면 두 확률의 차이가 $2^{-n}$ 처럼 작을 수 있으므로 PP 에 든다고 빨리 풀리는 것은 아니다. PP 는 해의 수를 세는 문제가 얼마나 어려운지를 예/아니오 문제로 나타낼 때 쓴다.
 
 # 직관
 
 변수 $n$ 개의 논리식 $\varphi$ 에서 참인 할당의 수를 $s$ 라 하고, $s\gt 2^{n-1}$ 인지 묻는다. 할당 $x$ 를 균등하게 골라 $\varphi(x)$ 가 참이면 받아들이는 알고리즘은 확률 $s/2^n$ 으로 받아들인다. 그래서 답이 예이면 받아들일 확률이 $1/2$ 보다 크고, 아니오이면 $1/2$ 이하다.
 
-[무작위 복잡도 부류](randomized-complexity-classes.md)의 BPP(bounded-error probabilistic polynomial time)는 이 확률이 $2/3$ 이상과 $1/3$ 이하로 떨어져 있기를 요구한다. 그러면 알고리즘을 여러 번 돌려 다수결을 내면 오류가 빠르게 줄어든다. 위 알고리즘은 $s=2^{n-1}+1$ 일 때 받아들일 확률이 $1/2+2^{-n}$ 이어서, 다수결로 가려내려면 $4^n$ 번 규모로 돌려야 한다.
+[무작위 복잡도 부류](randomized-complexity-classes.md)의 BPP(bounded-error probabilistic polynomial time)는 이 확률이 $2/3$ 이상과 $1/3$ 이하로 떨어져 있기를 요구한다. 그러면 알고리즘을 여러 번 돌려 다수결을 내면 오류가 빠르게 줄어든다. 위 알고리즘은 $s=2^{n-1}+1$ 일 때 받아들일 확률이 $1/2+2^{-n}$ 이어서, 다수결로 가려내려면 $4^n$ 번 규모로 돌려야 한다. 다수결이 틀릴 확률을 줄이는 데 드는 반복 횟수는 두 확률의 차이의 제곱에 반비례하기 때문이다.
 
 # 정의
 
@@ -50,9 +50,9 @@ $$
 
 ## 닫힘 성질
 
-PP 는 여집합에 닫혀 있다. $M$ 이 동전을 $p$ 번 던진다면 받아들일 확률은 $2^{-p}$ 의 배수이므로, $x\in L$ 이면 $\tfrac12+2^{-p}$ 이상이고 $x\notin L$ 이면 $\tfrac12$ 이하다. 확률 $\delta=2^{-p-2}$ 로 곧바로 거부하고 나머지 경우에 $M$ 을 돌리는 알고리즘 $M'$ 의 받아들일 확률은 $x\in L$ 이면 $(1-\delta)(\tfrac12+2^{-p})\gt\tfrac12$, $x\notin L$ 이면 $(1-\delta)/2\lt\tfrac12$ 이다. 이제 받아들일 확률이 정확히 $\tfrac12$ 인 입력이 없으므로, $M'$ 의 받아들임과 거부를 맞바꾸면 $L$ 의 여집합을 계산하는 PP 알고리즘이 된다.
+PP 는 여집합에 닫혀 있다. $L$ 을 계산하는 $M$ 의 받아들임과 거부를 그냥 맞바꾸면, $x\notin L$ 에서 받아들일 확률이 $1/2$ 이상일 뿐 $1/2$ 보다 크다는 보장이 없다. 그래서 먼저 확률이 정확히 $1/2$ 인 입력이 없게 만든다. $M$ 이 동전을 $p$ 번 던진다면 받아들일 확률은 $2^{-p}$ 의 배수이므로, $x\in L$ 이면 $\tfrac12+2^{-p}$ 이상이고 $x\notin L$ 이면 $\tfrac12$ 이하다. 확률 $\delta=2^{-p-2}$ 로 곧바로 거부하고 나머지 경우에 $M$ 을 돌리는 알고리즘 $M'$ 의 받아들일 확률은 $x\in L$ 이면 $(1-\delta)(\tfrac12+2^{-p})$ 이상이라 $\tfrac12$ 보다 크고, $x\notin L$ 이면 $(1-\delta)/2$ 이하라 $\tfrac12$ 보다 작다. 이제 받아들일 확률이 정확히 $\tfrac12$ 인 입력이 없으므로, $M'$ 의 받아들임과 거부를 맞바꾸면 $L$ 의 여집합을 계산하는 PP 알고리즘이 된다.
 
-PP 는 교집합과 합집합에도 닫혀 있다. 이것이 [Beigel–Reingold–Spielman 정리](beigel-reingold-spielman-theorem.md)다[^2]. 증명은 두 차이 함수의 부호를 유리함수로 근사해 하나의 차이 함수의 부호로 합친다. [후선택 양자 계산](postselected-quantum-computation.md)의 등식 $\mathrm{PostBQP}=\mathrm{PP}$ 를 쓰면 두 후선택 회로를 나란히 돌리는 것으로 같은 결론이 나온다[^3].
+PP 는 교집합과 합집합에도 닫혀 있다. 이것이 [Beigel–Reingold–Spielman 정리](beigel-reingold-spielman-theorem.md)다[^2]. 증명은 두 차이 함수 $g\_1,g\_2$ 의 부호를 함께 나타내는 유리함수를 만들어, $g\_1\gt 0$ 이고 $g\_2\gt 0$ 인지를 하나의 차이 함수의 부호로 합친다. 양자 계산을 거쳐 가는 짧은 증명도 있다. 측정 결과가 원하는 값일 때만 남기는 것을 허락한 양자 회로의 부류를 PostBQP 라 한다. [후선택 양자 계산](postselected-quantum-computation.md)의 등식 $\mathrm{PostBQP}=\mathrm{PP}$ 를 쓰면 두 후선택 회로를 나란히 돌리는 것으로 같은 결론이 나온다[^3].
 
 ## 셈 신탁과의 관계
 
@@ -62,8 +62,8 @@ $\mathrm P^{\mathrm{PP}}=\mathrm P^{\char35{}\mathrm P}$ 다. #P 함수 $f(x)$ �
 
 # 활용
 
-- 양자 계산의 위치. 후선택을 허락한 양자 회로의 부류가 PP 와 같다[^3]. BQP(bounded-error quantum polynomial time) 는 PP 에 든다[^4]. 양자 회로 표본추출의 고전적 어려움을 보이는 논증이 이 관계를 쓴다.
-- 다항 계층의 붕괴 논증. PP 가 다항 계층의 $k$ 번째 층 $\Sigma\_k^{\mathrm p}$ 에 들면 Toda 정리로 다항 계층 전체가 $\mathrm P^{\Sigma\_k^{\mathrm p}}$ 에 들어 무너진다. [보손 표본추출](boson-sampling.md)과 [IQP 회로](iqp-circuits.md)의 고전적 어려움의 증명이 이 단계를 쓴다.
+- 양자 계산과 PP 의 관계. 후선택을 허락한 양자 회로의 부류가 PP 와 같다[^3]. BQP(bounded-error quantum polynomial time) 는 PP 에 든다[^4]. 양자 회로 표본추출의 고전적 어려움을 보이는 논증이 이 관계를 쓴다.
+- 다항 계층의 붕괴 논증. PP 가 다항 계층의 $k$ 번째 층 $\Sigma\_k^{\mathrm p}$ 에 들면 Toda 정리로 다항 계층 전체가 $\mathrm P^{\Sigma\_k^{\mathrm p}}$ 에 들어, 다항 계층이 유한한 층에서 붕괴한다. [보손 표본추출](boson-sampling.md)과 [IQP 회로](iqp-circuits.md)의 고전적 어려움의 증명이 이 단계를 쓴다.
 
 [^1]: J. Gill, Computational complexity of probabilistic Turing machines, *SIAM Journal on Computing* 6 (1977), 675–695.
 [^2]: R. Beigel, N. Reingold, D. Spielman, PP is closed under intersection, *Journal of Computer and System Sciences* 50 (1995), 191–202.

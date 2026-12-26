@@ -15,16 +15,16 @@
 그래프 $G=(V,E)$ 에서 $K\subseteq V$ 의 어느 두 정점 $u\ne v$ 에 대해 $uv\in E$ 이면 $K$ 를 클릭이라 한다. 가장 큰 클릭의 크기를 **클릭수(clique number)** $\omega(G)$ 라 하고, 더 큰 클릭에 포함되지 않는 클릭을 **극대 클릭(maximal clique)** 이라 한다. 간선이 $12,13,23,34$ 인 그래프에서 $\lbrace 1,2,3\rbrace$ 은 클릭이라 $\omega=3$ 이고, $\lbrace 3,4\rbrace$ 는 정점 $1$ 이나 $2$ 를 더하면 클릭이 아니게 되므로 크기 $2$ 인 극대 클릭이다.
 
 - $G$ 의 보그래프(complement graph) $\overline G$ 에서 클릭은 $G$ 의 [독립집합](independent-set.md)이므로 $\omega(\overline G)=\alpha(G)$ 다.
-- 독립집합의 여집합은 [정점 덮개](vertex-cover.md)이므로 $\alpha(G)=\lvert V\rvert-\tau(G)$ 다. 세 문제의 판정 판본은 다항시간 환원으로 서로 옮겨진다. 클릭 문제의 판정 판본은 NP-완전이다[^1].
+- 독립집합의 여집합은 [정점 덮개](vertex-cover.md)이므로 $\alpha(G)=\lvert V\rvert-\tau(G)$ 다. 세 판정 문제는 다항시간 환원으로 서로 바꿀 수 있다. 클릭 문제의 판정 판본은 NP-완전이다[^1].
 - 매개변수 판본은 $(G,k)$ 에서 크기 $k$ 의 클릭이 있는지 판정하는 문제다.
 
 # 성질
 
 ## 정확한 알고리즘
 
-정점 $n$ 개 그래프의 극대 클릭은 $3^{n/3}$ 개 이하이고, 이 수가 달성된다[^2]. 극대 클릭을 모두 나열하는 [Bron–Kerbosch 알고리즘](bron-kerbosch-algorithm.md)에 축 정점(pivot)을 고르는 규칙을 붙이면 최악 시간이 $O(3^{n/3})$ 이 된다[^3].
+정점 $n$ 개 그래프의 극대 클릭은 $3^{n/3}$ 개를 넘지 않는다. $n$ 이 $3$ 의 배수이면 이 수가 달성되고, 그 밖의 $n$ 에서는 최댓값이 $4\cdot 3^{\lfloor n/3\rfloor-1}$ 이나 $2\cdot 3^{\lfloor n/3\rfloor}$ 로 이보다 조금 작다[^2]. 극대 클릭을 모두 나열하는 [Bron–Kerbosch 알고리즘](bron-kerbosch-algorithm.md)에 축 정점(pivot)을 고르는 규칙을 붙이면 최악 시간이 $O(3^{n/3})$ 이 된다[^3].
 
-크기 $k$ 의 클릭은 [행렬](matrices.md)곱으로 찾을 수 있다. 크기 $k/3$ 의 클릭을 정점으로 하는 그래프를 만들면 그 그래프의 삼각형이 크기 $k$ 의 클릭이고, 삼각형 판정은 인접 행렬의 곱으로 한다. 시간은 $O(n^{\omega k/3})$ 이다(Nešetřil–Poljak)[^4]. 여기서 $\omega$ 는 행렬곱 지수다.
+크기 $k$ 의 클릭은 [행렬](matrices.md)곱으로 찾을 수 있다. 크기 $k/3$ 의 클릭을 정점으로 하는 그래프를 만들면 그 그래프의 삼각형이 크기 $k$ 의 클릭이고, 삼각형 판정은 인접 행렬의 곱으로 한다. 시간은 $O(n^{\omega k/3})$ 이다[^4]. 여기서 $\omega$ 는 행렬곱 지수다.
 
 ## 매개변수 하한
 
@@ -34,17 +34,17 @@
 
 임의의 $\varepsilon\gt 0$ 에 대해 클릭수를 $n^{1-\varepsilon}$ 배 이내로 근사하는 다항시간 알고리즘이 있으면 $\mathrm P=\mathrm{NP}$ 이다[^5][^6].
 
-[PCP 정리](pcp-theorem.md)(probabilistically checkable proof)의 검증자에서 질의 결과가 일관된 경우를 정점으로 하는 그래프를 만들면 $\mathrm{NP}\ne\mathrm{ZPP}$ 가정 아래 이 하한이 나온다[^5]. ZPP 는 zero-error probabilistic polynomial time 의 약어다. 그 구성의 무작위성을 결정적 추출기(deterministic extractor)로 바꾸면 가정이 $\mathrm P\ne\mathrm{NP}$ 로 낮아진다[^6]. 정점을 모두 하나씩 고르는 자명한 알고리즘의 근사비가 $n$ 이므로 이 하한은 거의 최선이다.
+먼저 [PCP 정리](pcp-theorem.md)(probabilistically checkable proof)의 강한 판본을 쓰면 $\mathrm{NP}\ne\mathrm{ZPP}$ 가정 아래 이 하한이 나온다[^5]. ZPP 는 zero-error probabilistic polynomial time 의 약어다. 그 증명이 쓰는 무작위성을 결정적 추출기(deterministic extractor)로 바꾸면 가정이 $\mathrm P\ne\mathrm{NP}$ 로 낮아진다[^6]. 정점을 모두 하나씩 고르는 자명한 알고리즘의 근사비가 $n$ 이므로 이 하한은 거의 최선이다.
 
 ## 무작위 그래프와 숨긴 클릭
 
-[Erdős–Rényi 랜덤 그래프](erdos-renyi-graphs.md) $G(n,1/2)$ 에서 $\omega(G)=(2-o(1))\log_2n$ 이 거의 확실하고, 직관 절의 탐욕 방법은 $(1-o(1))\log_2n$ 을 찾는다. $(1+\varepsilon)\log_2n$ 크기의 클릭을 다항시간에 찾는 알고리즘이 있는지는 열린 문제로 제기되었다[^7].
+[Erdős–Rényi 랜덤 그래프](erdos-renyi-graphs.md) $G(n,1/2)$ 에서 $\omega(G)=(2-o(1))\log_2n$ 이 거의 확실하고, 직관 절의 탐욕 방법은 $(1-o(1))\log_2n$ 을 찾는다.
 
-$G(n,1/2)$ 에 크기 $k$ 의 클릭을 심은 그래프에서 그 클릭을 찾는 문제를 [숨긴 클릭 문제](planted-clique.md)(planted clique problem)라 한다. $k\ge c\sqrt n$ 이면 인접 행렬의 둘째 고유벡터로 클릭을 찾는다(Alon–Krivelevich–Sudakov)[^8].
+$G(n,1/2)$ 에 크기 $k$ 의 클릭을 심은 그래프에서 그 클릭을 찾는 문제를 [숨긴 클릭 문제](planted-clique.md)(planted clique problem)라 한다. $k\ge c\sqrt n$ 이면 인접 행렬의 둘째 고유벡터로 클릭을 찾는다[^7].
 
 ## 완벽 그래프
 
-[완벽그래프](perfect-graphs.md)에서는 클릭수가 채색수와 같고 [Lovász 세타 함수](lovasz-theta.md)가 그 사이에 끼므로, [반정부호 계획법](semidefinite-programming.md)으로 $\omega(G)$ 를 다항시간에 계산한다(Grötschel–Lovász–Schrijver).
+[완벽그래프](perfect-graphs.md)에서는 클릭수가 채색수와 같고 [Lovász 세타 함수](lovasz-theta.md)가 그 사이에 끼므로, [반정부호 계획법](semidefinite-programming.md)으로 $\omega(G)$ 를 다항시간에 계산한다.
 
 # 활용
 
@@ -58,8 +58,7 @@ $G(n,1/2)$ 에 크기 $k$ 의 클릭을 심은 그래프에서 그 클릭을 찾
 [^4]: J. Nešetřil, S. Poljak, "On the complexity of the subgraph problem", Commentationes Mathematicae Universitatis Carolinae 26 (1985), 415–419.
 [^5]: J. Håstad, "Clique is hard to approximate within n^{1−ε}", Acta Mathematica 182 (1999), 105–142.
 [^6]: D. Zuckerman, "Linear degree extractors and the inapproximability of max clique and chromatic number", Theory of Computing 3 (2007), 103–128.
-[^7]: R. M. Karp, "The probabilistic analysis of some combinatorial search algorithms", in *Algorithms and Complexity: New Directions and Recent Results* (1976), 1–19.
-[^8]: N. Alon, M. Krivelevich, B. Sudakov, "Finding a large hidden clique in a random graph", Random Structures & Algorithms 13 (1998), 457–466.
+[^7]: N. Alon, M. Krivelevich, B. Sudakov, "Finding a large hidden clique in a random graph", Random Structures & Algorithms 13 (1998), 457–466.
 
 # 연관 문서
 
