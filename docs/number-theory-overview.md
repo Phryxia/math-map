@@ -40,6 +40,7 @@ graph TD
 - [정수의 합동](modular-arithmetic.md): 정수를 나머지로 분류하는 첫 도구
   - [Collatz 추측](collatz-conjecture.md): 짝수는 반으로, 홀수는 3n + 1 로 보내기를 되풀이하면 언제나 1 이 된다는 추측, 처음 k 단계의 짝홀을 정하는 법 2ᵏ 의 나머지와 Terras 밀도 정리
   - [구거법](casting-out-nines.md): 숫자 합이 법 9 의 나머지를 보존하는 것으로 곱셈과 덧셈을 검산하고, 자리 바뀜과 9 의 배수만큼의 실수는 놓친다. 번갈아 합으로 하는 법 11 의 검산
+- [Kaprekar 과정](kaprekar-routine.md): 숫자를 큰 순서와 작은 순서로 놓은 두 수의 차를 되풀이하면 네 자리는 일곱 번 안에 6174 에, 세 자리는 여섯 번 안에 495 에 이른다. 차가 9 의 배수이고 999(a − e) + 90(b − c) 꼴이라는 셈
 - [유클리드 알고리즘](euclidean-algorithm.md): 최대공약수와 Bézout 항등식
   - [Frobenius 동전 문제](frobenius-coin-problem.md): 두 액면으로 낼 수 없는 가장 큰 금액 ab − a − b, 틈의 대칭성과 수치 반군
   - [이집트 분수](egyptian-fractions.md): 서로 다른 단위분수의 합으로 쓴 분수, 분자가 줄어 끝나는 [탐욕 알고리즘](greedy-algorithms.md), Sylvester 수열과 Erdős–Straus 추측
