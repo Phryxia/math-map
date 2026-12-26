@@ -36,9 +36,9 @@ $$
 \Pr\big\lbrack\thinspace\psi\text{ 의 충족 할당이 정확히 하나다}\thinspace\big\rbrack\ge\frac{1}{8n}
 $$
 
-이다. L. G. Valiant 와 V. V. Vazirani 가 1986 년에 증명했다[^1]. 곧 해가 하나뿐임이 약속된 입력에서도 SAT 가 무작위 환원 아래에서 어렵다.
+이다[^1]. 곧 해가 하나뿐임이 약속된 입력에서도 SAT 가 무작위 환원 아래에서 어렵다.
 
-증명의 요지. $h(x)=Ax+b$ 는 $\lbrace 0,1\rbrace^n$ 에서 $\lbrace 0,1\rbrace^k$ 로 가는 쌍마다 독립인 해시족이다. $\varphi$ 의 충족 할당 집합을 $S$, $\lvert S\rvert=s$ 라 하고 $p=2^{-k}$ 로 둔다. $x\in S$ 가 유일하게 남을 확률은 $h(x)=0$ 일 확률에서 다른 $y\in S$ 와 함께 $0$ 이 될 확률들을 뺀 것 이상이다. 쌍마다 독립이므로
+증명의 요지. $h(x)=Ax+b$ 는 $\lbrace 0,1\rbrace^n$ 에서 $\lbrace 0,1\rbrace^k$ 로 가는 쌍마다 독립인 해시족이다. $\varphi$ 의 충족 할당 집합을 $S$, $\lvert S\rvert=s$ 라 하고 $p=2^{-k}$ 로 둔다. 서로 다른 $x$ 가 유일하게 남는 사건들은 서로 배반이므로, 정확히 하나가 남을 확률은 그 확률들의 합이다. $x\in S$ 가 유일하게 남을 확률은 $h(x)=0$ 일 확률에서 다른 $y\in S$ 와 함께 $0$ 이 될 확률들을 뺀 것 이상이고, 쌍마다 독립이므로 그 하나하나가 $p^2$ 이다.
 
 $$
 \Pr\lbrack\text{정확히 하나가 남는다}\rbrack\ge\sum_{x\in S}\Big(p-\sum_{y\in S,\ y\ne x}p^2\Big)\ge sp(1-sp)
@@ -50,14 +50,14 @@ $$
 
 ## 귀결
 
-- 유일 충족가능성 문제에 다항시간 알고리즘이 있으면 $\mathrm{NP}=\mathrm{RP}$ 다. $\mathrm{RP}$ 는 단측 오류 무작위 다항시간(randomized polynomial time) 부류다. 위 환원을 $8n$ 번 되풀이하면 충족 가능한 $\varphi$ 에서 한 번 이상 유일 해 입력을 얻을 확률이 상수 이상이기 때문이다.
+- 유일 충족가능성 문제에 다항시간 알고리즘이 있으면 $\mathrm{NP}=\mathrm{RP}$ 다. $\mathrm{RP}$ 는 단측 오류 무작위 다항시간(randomized polynomial time) 부류다. 위 환원을 $8n$ 번 따로 되풀이하면 충족 가능한 $\varphi$ 에서 한 번도 유일 해 입력을 얻지 못할 확률이 $(1-1/(8n))^{8n}\le 1/e$ 이기 때문이다. 만든 $\psi$ 마다 그 알고리즘을 돌려 한 번이라도 예이면 예라고 답한다. $\varphi$ 가 충족 불가능하면 $\psi$ 가 모두 충족 불가능해 약속 안에 있으므로 알고리즘은 늘 아니오를 낸다. 그래서 틀리는 것은 충족 가능한 $\varphi$ 에서뿐이다.
 - 충족 할당의 수의 홀짝을 판정하는 문제 $\oplus\mathrm{SAT}$ 에서 유일 해 입력의 답은 홀수이고 충족 불가능 입력의 답은 짝수다. 그래서 $\mathrm{NP}\subseteq\mathrm{RP}^{\oplus\mathrm P}$ 이다.
 
 # 활용
 
-- [Toda 정리](toda-theorem.md). [다항 계층](polynomial-hierarchy.md)(polynomial hierarchy, PH) 전체가 해의 수를 세는 신탁 하나로 다항시간에 풀린다는 정리 $\mathrm{PH}\subseteq\mathrm P^{\char35{}\mathrm P}$ 의 첫 단계가 이 환원을 계층의 각 층에 적용한 것이다[^2]. $\mathrm{PH}$ 는 다항 계층(polynomial hierarchy)이다.
+- [Toda 정리](toda-theorem.md). [다항 계층](polynomial-hierarchy.md)(polynomial hierarchy, PH) 전체가 해의 수를 세는 신탁 하나로 다항시간에 풀린다는 정리 $\mathrm{PH}\subseteq\mathrm P^{\char35{}\mathrm P}$ 의 첫 단계가 이 환원을 계층의 각 층에 적용한 것이다[^2].
 - [고립 보조정리](isolation-lemma.md). 무작위 무게로 최소 해를 하나만 남기는 같은 목표를 해시 대신 무게 합으로 이룬다. 두 방법 모두 해가 여럿인 문제에서 해 하나를 골라내는 데 쓰인다.
-- [근사 세기](approximate-counting.md). 칸 수 $2^k$ 를 바꿔 가며 $0$ 번 칸에 할당이 남는지를 보면 충족 할당의 수를 상수배 안에서 추정한다. L. Stockmeyer 의 근사 세기와 SAT 풀이기를 쓰는 해시 기반 모형 세기가 이 방식이다.
+- [근사 세기](approximate-counting.md). 칸 수 $2^k$ 를 바꿔 가며 $0$ 번 칸에 할당이 남는지를 보면 충족 할당의 수를 상수배 안에서 추정한다. NP 신탁으로 하는 근사 세기와 SAT 풀이기를 쓰는 해시 기반 모형 세기가 이 방식이다.
 
 [^1]: L. G. Valiant, V. V. Vazirani, "NP is as easy as detecting unique solutions", Theoretical Computer Science 47 (1986), 85–93.
 [^2]: S. Toda, "PP is as hard as the polynomial-time hierarchy", SIAM Journal on Computing 20(5) (1991), 865–877.

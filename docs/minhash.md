@@ -26,7 +26,7 @@ $$
 
 ## MinHash 요약
 
-전체집합 $U$ 위의 순열 $\pi$ 에 대해 $h\_\pi(A)=\min\_{a\in A}\pi(a)$ 를 $A$ 의 **MinHash 값** 이라 한다. 순열 $\pi\_1,\dots,\pi\_k$ 를 독립으로 균등하게 뽑아 만든 벡터 $(h\_{\pi\_1}(A),\dots,h\_{\pi\_k}(A))$ 를 $A$ 의 **MinHash 요약(MinHash signature)** 이라 한다. 두 요약에서 같은 자리의 값이 일치하는 비율이 $J(A,B)$ 의 추정값이다. Broder 가 1997 년에 웹 문서의 중복 판정에 썼다[^1].
+전체집합 $U$ 위의 순열 $\pi$ 에 대해 $h\_\pi(A)=\min\_{a\in A}\pi(a)$ 를 $A$ 의 **MinHash 값** 이라 한다. 순열 $\pi\_1,\dots,\pi\_k$ 를 독립으로 균등하게 뽑아 만든 벡터 $(h\_{\pi\_1}(A),\dots,h\_{\pi\_k}(A))$ 를 $A$ 의 **MinHash 요약(MinHash signature)** 이라 한다. 두 요약에서 같은 자리의 값이 일치하는 비율이 $J(A,B)$ 의 추정값이다[^1].
 
 예. $\pi$ 가 $1,\dots,6$ 을 $5,3,6,1,4,2$ 로 보내면 $h\_\pi(A)=\min(5,3,6,1)=1$ 이고 $h\_\pi(B)=\min(6,1,4,2)=1$ 이라 일치한다. 두 값 모두 원소 $4$ 에서 나왔다.
 
@@ -52,11 +52,11 @@ $$
 \Pr\bigl\lbrack\vert\hat J-J\vert\ge\varepsilon\bigr\rbrack\le 2e^{-2k\varepsilon^2}
 $$
 
-$k=O(\varepsilon^{-2}\log(1/\delta))$ 이면 오차가 $\varepsilon$ 이하일 확률이 $1-\delta$ 이상이다. 요약 길이는 집합의 크기와 상관없다.
+오른쪽이 $\delta$ 이하가 되게 $k\ge\ln(2/\delta)/(2\varepsilon^2)$ 으로 잡으면 오차가 $\varepsilon$ 보다 작을 확률이 $1-\delta$ 이상이다. 예를 들어 $\varepsilon=0.05$, $\delta=0.01$ 이면 $k=1060$ 이면 된다. 요약 길이는 집합의 크기와 상관없다.
 
 ## 최소 독립 해시족
 
-균등한 순열 대신 쓰는 함수족 $\mathcal F$ 가 모든 $X\subseteq U$ 와 $x\in X$ 에 대해 $\Pr\_{\pi\in\mathcal F}\lbrack\min\pi(X)=\pi(x)\rbrack=1/\vert X\vert$ 를 만족하면 **최소 독립(min-wise independent)** 이라 한다. 일치 확률의 증명은 이 성질만 쓴다. 정확히 최소 독립인 순열족은 크기가 $e^{n-o(n)}$ 이상이어야 하므로, 실제로는 이 확률이 $1/\vert X\vert$ 에 가까운 근사 족을 쓴다[^2].
+균등한 순열 대신 쓰는 함수족 $\mathcal F$ 가 모든 $X\subseteq U$ 와 $x\in X$ 에 대해 $\Pr\_{\pi\in\mathcal F}\lbrack\min\pi(X)=\pi(x)\rbrack=1/\vert X\vert$ 를 만족하면 **최소 독립(min-wise independent)** 이라 한다. 일치 확률의 증명은 이 성질만 쓴다. $U$ 의 원소가 $n$ 개일 때 정확히 최소 독립인 순열족은 크기가 $e^{n-o(n)}$ 이상이어야 하므로, 실제로는 이 확률이 $1/\vert X\vert$ 에 가까운 근사 족을 쓴다[^2].
 
 ## 띠 나누기
 
