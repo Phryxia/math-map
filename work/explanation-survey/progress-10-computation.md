@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 144 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 154 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -152,6 +152,16 @@
 | number-on-forehead | 제안자 문장 다섯을 진술로 바꾸고, 길이 n+1 규칙의 문장을 고침 |
 | probabilistic-polynomial-time | 제안자 문장과 출처 없는 정리 이름을 뺌. NP 포함의 확률은 손으로 맞춤 |
 | beigel-reingold-spielman-theorem | 제안자 문장 둘을 진술로 바꿈. P 와 R 의 값과 부호 근사는 손으로 맞춤 |
+| query-to-communication-lifting | 탐색 문제 판본과 활용 두 줄의 제안자 문장을 진술로 바꿈 |
+| trapezoidal-maps | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| traveling-salesman-problem | Christofides 알고리즘의 원어를 붙이고, 개선 근사와 PTAS 의 제안자 문장을 진술로, 각주 [^3] 의 출처 없는 1978 년 문장을 뺌 |
+| treaps | 제안자와 연도 문장을 뺌. 각주는 다른 세 곳이 그대로 받침 |
+| range-minimum-query | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| tree-automata | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| rabin-tree-theorem | 게임 증명과 선형순서 이론의 제안자 문장을 진술로 바꿈 |
+| courcelle-theorem | 출처 없는 이름과 연도 없음. 고칠 것 없음 |
+| tries | 제안자와 연도를 빼고 이름의 유래만 각주와 함께 남김 |
+| aho-corasick | 발표 문장을 빼고 각주를 시간 진술에 붙임. 서지 검색 줄을 쓰임으로 바꿈 |
 
 ## 남긴 문제
 
