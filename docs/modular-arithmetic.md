@@ -100,7 +100,7 @@ $$
 # 활용
 
 - 주기와 인덱스. 원형 버퍼, [해시 테이블](hash-tables.md)의 버킷 선택, 요일 계산, 유한한 각도 표현이 나머지 연산이다. 음수의 나머지 부호는 언어마다 다르다. Python 의 `%` 는 법과 같은 부호를 주고 C 계열은 피제수의 부호를 따르므로 `((x % m) + m) % m` 으로 정규화한다.
-- 검산과 오류 검출. 큰 수의 계산을 작은 법으로 줄여 확인하는 구거법이 체크섬, [ISBN 검사 숫자](isbn-check-digit.md)와 [Luhn 알고리즘](luhn-algorithm.md) 같은 번호의 검사숫자, CRC(cyclic redundancy check) 로 확장된다. 나머지가 다르면 틀렸고 같다고 맞는 것은 아니므로 모두 필요조건 검사다.
+- 검산과 오류 검출. 큰 수의 계산을 작은 법으로 줄여 확인하는 [구거법](casting-out-nines.md)이 체크섬, [ISBN 검사 숫자](isbn-check-digit.md)와 [Luhn 알고리즘](luhn-algorithm.md) 같은 번호의 검사숫자, CRC(cyclic redundancy check) 로 확장된다. 나머지가 다르면 틀렸고 같다고 맞는 것은 아니므로 모두 필요조건 검사다.
 - 암호. 법 $m$ 에서의 곱셈은 쉽고 이산로그와 큰 수의 소인수분해는 어렵다고 믿어진다. RSA 와 Diffie–Hellman 키 교환(Diffie–Hellman key exchange)이 이 차이를 쓰며, 지수 연산의 정확성은 Euler 정리가, 실행 가능성은 빠른 거듭제곱이 보장한다.
 - 법의 명시. 서로 다른 법에서 얻은 결과를 섞어 쓸 수 없고, 역원의 존재 여부도 법에 따라 달라진다. 그래서 합동식에는 법을 항상 함께 적는다.[^1]
 
@@ -129,6 +129,7 @@ $$
 - [Vigenère 암호](vigenere-cipher.md)
 - [Hill 암호](hill-cipher.md)
 - [Playfair 암호](playfair-cipher.md)
+- [구거법](casting-out-nines.md)
 - [Luhn 알고리즘](luhn-algorithm.md)
 - [ISBN 검사 숫자](isbn-check-digit.md)
 

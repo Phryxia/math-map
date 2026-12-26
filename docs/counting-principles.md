@@ -154,6 +154,7 @@ $$
 ### 존재와 구조
 
 - [비둘기집 원리](pigeonhole-principle.md)
+- [마방진](magic-squares.md)
 - [매칭](matchings.md)
 - [조합적 설계](block-designs.md)
 

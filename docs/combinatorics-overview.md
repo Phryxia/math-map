@@ -45,6 +45,7 @@ graph TD
   - [Lyndon 단어](lyndon-words.md): 모든 진짜 순환 이동보다 사전순으로 작은 문자열, Möbius 반전으로 얻는 개수와 Chen–Fox–Lyndon 분해, Duval 알고리즘
 - [Thue–Morse 수열](thue-morse-sequence.md): 이진 숫자 합의 짝홀로 정한 0 과 1 의 수열, 겹침과 세제곱이 없다는 Thue 정리, 세 글자의 제곱 없는 수열, 거듭제곱 합을 맞추는 Prouhet 분할, 2-자동 수열과 Mahler 의 초월성
 - [비둘기집 원리](pigeonhole-principle.md): 상자보다 물건이 많으면 두 개가 같은 상자에 들어간다
+- [마방진](magic-squares.md): 행, 열, 대각선의 합이 같은 배열, 마방진 상수 n(n² + 1)/2, 크기 2 가 없는 까닭과 크기 3 의 가운데 5, 홀수 크기를 대각선 방향으로 채우는 방법
 - [Josephus 문제](josephus-problem.md): 원에서 k 번째 사람을 차례로 뺄 때 남는 자리, 절반 크기 원으로 줄이는 점화식과 이진법 한 자리 회전
 - [하노이의 탑](tower-of-hanoi.md): 기둥 세 개로 원판 탑을 옮기는 최소 횟수 2ⁿ − 1, 가장 큰 원판이 움직이는 순간으로 쪼개는 점화식, 수마다 움직이는 원판과 Gray 부호, 네 기둥의 Frame–Stewart 알고리즘
 - [Nicomachus 정리](nicomachus-theorem.md): 1 부터 n 까지의 세제곱의 합이 삼각수 Tₙ 의 제곱이라는 정리, 이웃한 삼각수의 제곱의 차로 하는 귀납 증명, 세제곱을 연속한 홀수의 묶음으로 쓰는 셈, 격자의 직사각형 Tₙ² 개

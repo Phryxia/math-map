@@ -16,7 +16,7 @@ B 와 C($3,3,5,5,7,7$)를 맞붙이면 B 의 $1$ 은 하나도 못 이기고, $6
 
 같은 공간 위의 [확률변수](random-variables.md) $X$ 와 $Y$ 가 독립일 때 $P(X\gt Y)\gt P(Y\gt X)$ 이면 $X$ 가 $Y$ 를 **이긴다** 고 한다. 주사위는 각 면이 같은 확률로 나오는 확률변수다. 확률변수 $X_1,\dots,X_n$ 이 서로 독립이고 $X_1$ 이 $X_2$ 를, $X_2$ 가 $X_3$ 를, $\dots$, $X_n$ 이 $X_1$ 을 이기면 이들을 **비추이적(nontransitive)** 이라 한다.
 
-직관 절의 세 주사위는 $n=3$ 인 비추이적 주사위다. 면 값 $\lbrace 2,4,9\rbrace$, $\lbrace 1,6,8\rbrace$, $\lbrace 3,5,7\rbrace$ 은 가로, 세로, 대각선의 합이 모두 $15$ 인 $3\times 3$ 마방진의 세 행이다.
+직관 절의 세 주사위는 $n=3$ 인 비추이적 주사위다. 면 값 $\lbrace 2,4,9\rbrace$, $\lbrace 1,6,8\rbrace$, $\lbrace 3,5,7\rbrace$ 은 가로, 세로, 대각선의 합이 모두 $15$ 인 $3\times 3$ [마방진](magic-squares.md)의 세 행이다.
 
 $$
 \begin{pmatrix}4&9&2\cr 3&5&7\cr 8&1&6\end{pmatrix}
