@@ -112,5 +112,6 @@ $\tau(a_1\ \cdots\ a_k)\tau^{-1}=(\tau(a_1)\ \cdots\ \tau(a_k))$ 이다. 켤레�
 
 - [Poisson–Dirichlet 분포](poisson-dirichlet-distribution.md)
 - [Fisher–Yates 셔플](fisher-yates-shuffle.md)
+- [완전 셔플](faro-shuffle.md)
 
 #group_theory #algebra #combinatorics

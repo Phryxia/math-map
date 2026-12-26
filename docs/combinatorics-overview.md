@@ -48,6 +48,7 @@ graph TD
 - [Josephus 문제](josephus-problem.md): 원에서 k 번째 사람을 차례로 뺄 때 남는 자리, 절반 크기 원으로 줄이는 점화식과 이진법 한 자리 회전
 - [하노이의 탑](tower-of-hanoi.md): 기둥 세 개로 원판 탑을 옮기는 최소 횟수 2ⁿ − 1, 가장 큰 원판이 움직이는 순간으로 쪼개는 점화식, 수마다 움직이는 원판과 Gray 부호, 네 기둥의 Frame–Stewart 알고리즘
 - [Nicomachus 정리](nicomachus-theorem.md): 1 부터 n 까지의 세제곱의 합이 삼각수 Tₙ 의 제곱이라는 정리, 이웃한 삼각수의 제곱의 차로 하는 귀납 증명, 세제곱을 연속한 홀수의 묶음으로 쓰는 셈, 격자의 직사각형 Tₙ² 개
+- [완전 셔플](faro-shuffle.md): 카드를 반으로 나눠 번갈아 끼우면 자리가 두 배의 나머지로 옮겨 가서, 처음 순서로 돌아오는 횟수가 2 의 위수다. 52 장은 바깥 셔플 8 번, 안쪽 셔플 52 번, 이진수로 맨 위 카드 옮기기. 대칭군(추상대수 개관)과 Fermat 소정리와 Euler 정리(정수론 개관)를 먼저 읽는다
 - [생성함수](generating-functions.md): 수열을 멱급수의 계수로 두어 점화식을 함수의 식으로 바꾼다
   - [Catalan 수](catalan-numbers.md): 괄호 배열, 이진트리, 다각형의 삼각분할을 한꺼번에 세는 수열
   - [Lagrange 반전 공식](lagrange-inversion.md): $w=z\varphi(w)$ 의 해의 계수를 $\varphi$ 의 거듭제곱에서 읽는 공식

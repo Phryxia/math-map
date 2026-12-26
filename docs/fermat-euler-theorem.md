@@ -150,6 +150,7 @@ Fermat 판정(Fermat test)은 무작위 $a$ 에 대해 $a^{n-1}$ 을 계산하�
 ### 정수론
 
 - [원시근](primitive-roots.md)
+- [완전 셔플](faro-shuffle.md)
 - [Wilson 정리](wilson-theorem.md)
 - [Wolstenholme 정리](wolstenholme-theorem.md)
 - [Wieferich 소수](wieferich-primes.md)
