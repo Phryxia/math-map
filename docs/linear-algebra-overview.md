@@ -52,6 +52,7 @@ graph TD
     - [완전 음 아닌 행렬](totally-nonnegative-matrices.md): 소행렬식이 모두 0 이상인 행렬, 평면 그래프의 경로 행렬과 기본 이중대각 행렬의 곱으로 쓰는 Loewner–Whitney 정리, n² 개 소행렬식의 판정, 서로 다른 양의 고윳값과 부호 변화의 Gantmacher–Krein 정리, 변동 감소. 조합론 개관의 Lindström–Gessel–Viennot 보조정리를 먼저 읽는다
   - [Cauchy 행렬](cauchy-matrices.md): 성분이 1/(xᵢ−yⱼ) 인 행렬, 극을 정한 분수식의 보간, 차의 곱으로 적히는 Cauchy 행렬식과 역행렬, 계수 1 의 변위 구조와 O(n²) 풀이, 1/(xᵢ+xⱼ) 의 양의 정부호성, 최대 거리 분리 부호. 추상대수 개관의 부분분수 분해를 먼저 읽는다
   - [원뿔곡선](conic-sections.md): 원뿔의 단면인 타원, 포물선, 쌍곡선, 초점과 준선, 판별식 b²−4ac 와 축 회전에 의한 분류, 사영평면에서 셋이 동치임
+    - [Dandelin 구](dandelin-spheres.md): 원뿔과 자르는 평면에 함께 접하는 구, 접점이 초점이고 접선의 길이가 같아 두 초점까지의 거리의 합이 일정함, 접원의 평면이 주는 준선과 이심률 sin β / cos α
 - [고윳값](eigenvalues.md): 방향을 바꾸지 않는 벡터와 그 배율, 대각화 가능성
   - [최소다항식](minimal-polynomial.md): 선형사상을 소멸시키는 최소 차수 다항식, 중근 없음과 대각화의 동치
     - [Jordan 표준형](jordan-canonical-form.md): 대각화되지 않는 행렬의 유사 불변량

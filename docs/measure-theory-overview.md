@@ -66,6 +66,7 @@ graph TD
 - [곱측도](product-measure.md): 직사각형의 규칙을 단면의 적분으로 넓힌 측도, 완비화와 무한 곱
 - [Fubini–Tonelli 정리](fubini-tonelli.md): 곱측도 적분과 반복적분이 일치하는 조건
   - [Cavalieri 원리](cavalieri-principle.md): 높이마다 단면 넓이가 같은 두 입체의 부피가 같다는 원리, 단면 넓이의 적분으로 쓴 부피, 뿔의 Sh/3, 원기둥에서 원뿔을 뺀 입체와 비교한 구의 부피, n 차원 공의 부피 점화식
+    - [Steinmetz 입체](steinmetz-solid.md): 수직으로 겹친 원기둥 둘이나 셋의 공통 부분, 정사각형 단면으로 구한 부피 16r³/3 과 겉넓이 16r², 원 단면과의 비 π/4 로 얻는 구의 부피, 세 원기둥의 8(2 − √2)r³
 - [균등적분가능성](uniform-integrability.md): $L^1$ 수렴을 개별 수렴에서 끌어내는 조건, Vitali 수렴정리
 
 ## 측도 사이의 비교
