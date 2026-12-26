@@ -22,7 +22,7 @@
 
 ## 스케치
 
-정확도 $\varepsilon$ 과 실패 확률 $\delta$ 에 대해 $w=\lceil e/\varepsilon\rceil$, $d=\lceil\ln(1/\delta)\rceil$ 로 둔다. $U\to\lbrace 0,\dots,w-1\rbrace$ 의 범용 해시족에서 함수 $h\_1,\dots,h\_d$ 를 독립으로 고르고, $d\times w$ 표 $C$ 를 $0$ 으로 채운다. 이 표와 아래 두 연산이 Count-Min 스케치이고, Cormode 와 Muthukrishnan 이 2005 년에 제안했다[^1].
+정확도 $\varepsilon$ 과 실패 확률 $\delta$ 에 대해 $w=\lceil e/\varepsilon\rceil$, $d=\lceil\ln(1/\delta)\rceil$ 로 둔다. $U\to\lbrace 0,\dots,w-1\rbrace$ 의 범용 해시족에서 함수 $h\_1,\dots,h\_d$ 를 독립으로 고르고, $d\times w$ 표 $C$ 를 $0$ 으로 채운다. 이 표와 아래 두 연산이 Count-Min 스케치다[^1].
 
 - 갱신. 항목 $x$ 가 오면 모든 $j$ 에 대해 $C\lbrack j,h\_j(x)\rbrack$ 에 $1$ 을 더한다.
 - 질의. $a$ 의 추정값은 다음이다.

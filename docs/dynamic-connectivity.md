@@ -82,7 +82,7 @@ Holm, de Lichtenberg, Thorup 의 해법은 각 간선에 레벨을 붙여 비용
 
 ## 하한
 
-Pătraşcu 와 Demaine 은 셀 탐색 모형(cell-probe model)에서 갱신과 질의 비용의 최댓값이 $\Omega(\log n)$ 임을 보였다. $O(\log^2 n)$ 은 최적에서 로그 하나 차이 안에 있다. 무작위화를 허용하면 갱신 $O(\log^2 n)$ 에 질의 $O(\log n / \log\log n)$ 같은 개선이 알려져 있다.
+셀 탐색 모형(cell-probe model)에서 동적 연결성은 무작위 알고리즘이라도 연산마다 분할 상환 $\Omega(\log n)$ 시간이 든다[^3]. 그래서 연산마다 $O(\log^2 n)$ 인 위의 자료구조는 최적에서 로그 하나 차이 안에 있다.
 
 # 활용
 
@@ -92,6 +92,7 @@ Pătraşcu 와 Demaine 은 셀 탐색 모형(cell-probe model)에서 갱신과 �
 
 [^1]: MIT 6.851 Advanced Data Structures, Lecture 19, https://courses.csail.mit.edu/6.851/spring12/lectures/L19.html. link-cut tree 의 `LINK` 와 `CUT` 과 amortized O(log n) 을 다룬다.
 [^2]: Holm, de Lichtenberg, Thorup, *Poly-logarithmic deterministic fully-dynamic algorithms for connectivity, minimum spanning tree, 2-edge, and biconnectivity* (JACM 2001). 레벨 기법과 O(log² n) 상환 분석.
+[^3]: M. Patrascu, E. D. Demaine, "Logarithmic lower bounds in the cell-probe model", arXiv:cs/0502041.
 
 # 연관 문서
 

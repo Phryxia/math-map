@@ -14,7 +14,7 @@
 
 # 정의
 
-Bloom 필터는 $0$ 으로 채운 $m$ 비트 배열 $A$ 와 함수 $h\_1,\dots,h\_k:U\to\lbrace 0,\dots,m-1\rbrace$ 에 다음 두 연산을 둔 것이다. Bloom 이 1970 년에 제안했다[^1]. 함수는 보통 [범용 해시족](universal-hashing.md)에서 고른다.
+Bloom 필터는 $0$ 으로 채운 $m$ 비트 배열 $A$ 와 함수 $h\_1,\dots,h\_k:U\to\lbrace 0,\dots,m-1\rbrace$ 에 다음 두 연산을 둔 것이다[^1]. 함수는 보통 [범용 해시족](universal-hashing.md)에서 고른다.
 
 - 삽입. $x$ 를 넣으면 모든 $i$ 에 대해 $A\lbrack h\_i(x)\rbrack=1$ 로 둔다.
 - 질의. 모든 $i$ 에 대해 $A\lbrack h\_i(y)\rbrack=1$ 이면 "있다", 아니면 "없다" 고 답한다.

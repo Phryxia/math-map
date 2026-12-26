@@ -66,7 +66,7 @@ $$
 O\bigl(m\thinspace\alpha(n)\bigr)
 $$
 
-이다. $\alpha$ 는 역 Ackermann 함수(inverse Ackermann function)이며 실용적인 모든 $n$ 에서 $4$ 이하다. Tarjan 과 van Leeuwen 은 이 한계가 이 부류의 알고리즘에 대해 최적임을 보였다.
+이다. $\alpha$ 는 역 Ackermann 함수(inverse Ackermann function)이며 실용적인 모든 $n$ 에서 $4$ 이하다. 셀 탐색 모형(cell-probe model)에서는 모든 서로소 집합 자료구조가 연산마다 이만큼의 분할 상환 시간을 써야 하므로, 이 한계는 점근적으로 최적이다[^2].
 
 $\alpha(n)$ 은 긴 연산열의 평균 비용이고, 개별 `FIND` 가 항상 상수 시간이라는 뜻이 아니다. 최악의 단일 연산은 $O(\log n)$ 이 걸리므로 실시간 보장이 필요한 곳에서는 이 차이가 문제가 된다.
 
@@ -97,6 +97,7 @@ $\alpha(n)$ 은 긴 연산열의 평균 비용이고, 개별 `FIND` 가 항상 �
 임의의 관계에서 반사, 대칭, 추이 폐포를 취하면 가장 작은 동치관계가 된다. 이 자료구조는 그 폐포를 점진적으로 계산하며 동치류의 정규형으로 대표원을 쓴다. 동치관계의 몫 구성을 계산으로 구현한다[^1].
 
 [^1]: Robert Sedgewick and Kevin Wayne, *Algorithms*, §1.5 Union-Find. quick-union, weighted union, path compression 과 비용 분석. https://algs4.cs.princeton.edu/15uf/
+[^2]: Wikipedia, "Disjoint-set data structure", https://en.wikipedia.org/wiki/Disjoint-set_data_structure
 
 # 연관 문서
 

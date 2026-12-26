@@ -43,7 +43,7 @@ $$
 Z=\sum\_{i=1}^{n}\sigma(x\_i)=\sum\_{a\in U}\sigma(a)f(a)
 $$
 
-$Z^2$ 이 $F\_2$ 의 **AMS 추정량** 이다. 직관 절의 표가 $Z$ 와 $Z^2$ 의 예다. Alon, Matias, Szegedy 가 1996 년에 제안했다[^1].
+$Z^2$ 이 $F\_2$ 의 **AMS 추정량** 이다. 직관 절의 표가 $Z$ 와 $Z^2$ 의 예다[^1].
 
 # 성질
 
@@ -84,7 +84,7 @@ $Z$ 는 빈도 벡터 $(f(a))\_{a\in U}$ 의 선형 함수다. 그래서 항목�
 ## 다른 차수의 모멘트
 
 - $F\_0$ 은 해시값의 처음 $1$ 의 자리를 쓰는 [HyperLogLog](hyperloglog.md) 같은 방법으로 추정한다.
-- $k\ge 3$ 이면 $F\_k$ 를 상수 배 오차로 추정하는 데 $\lvert U\rvert^{1-2/k}$ 에 로그 인자를 곱한 공간이면 충분하다는 것을 Indyk 와 Woodruff 가 증명했다[^3]. Bar-Yossef, Jayram, Kumar, Sivakumar 는 통신 복잡도로 지수가 $1-2/k$ 에 얼마든지 가까운 공간 하한을 증명했다[^2].
+- $k\ge 3$ 이면 $F\_k$ 를 상수 배 오차로 추정하는 데 $\lvert U\rvert^{1-2/k}$ 에 로그 인자를 곱한 공간이면 충분하다[^3]. 통신 복잡도로 지수가 $1-2/k$ 에 얼마든지 가까운 공간 하한이 증명된다[^2].
 - 항목마다 빈도를 추정하는 Count 스케치(Count sketch)는 AMS 부호에 해시 칸을 더한 것이다. 칸마다 부호를 더해 두고 항목의 칸 값에 그 부호를 곱해 읽으면 오차가 $\varepsilon\sqrt{F\_2}$ 이하다. [Count-Min 스케치](count-min-sketch.md)의 오차 $\varepsilon F\_1$ 보다 작은 경우가 많지만 계수기가 $\varepsilon^{-2}$ 에 비례한다[^4].
 
 # 활용
