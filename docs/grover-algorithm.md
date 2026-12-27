@@ -64,13 +64,13 @@ $$
 
 ## 질의 하한
 
-$f$ 에 질의로만 접근하는 양자 알고리즘이 정답 하나를 상수 확률로 찾으려면 $\Omega(\sqrt N)$ 번 질의해야 한다(Bennett–Bernstein–Brassard–Vazirani)[^2]. 증명은 질의 하나가 정답 후보 $x$ 의 진폭을 바꾸는 양을 모든 $x$ 에 대해 더해, $T$ 번 질의한 상태와 $f\equiv 0$ 일 때의 상태의 거리가 $O(T/\sqrt N)$ 를 넘지 못함을 보인다. 따라서 Grover 알고리즘의 질의 수는 상수배를 빼면 줄어들지 않는다. 같은 논법으로 어떤 오라클에 대해 NP(nondeterministic polynomial time)가 BQP(bounded-error quantum polynomial time)에 포함되지 않는다.
+$f$ 에 질의로만 접근하는 양자 알고리즘이 정답 하나를 상수 확률로 찾으려면 $\Omega(\sqrt N)$ 번 질의해야 한다[^2]. 증명은 질의 하나가 정답 후보 $x$ 의 진폭을 바꾸는 양을 모든 $x$ 에 대해 더해, $T$ 번 질의한 상태와 $f\equiv 0$ 일 때의 상태의 거리가 $O(T/\sqrt N)$ 를 넘지 못함을 보인다. 따라서 Grover 알고리즘의 질의 수는 상수배를 빼면 줄어들지 않는다. 같은 논법으로 어떤 오라클에 대해 NP(nondeterministic polynomial time)가 BQP(bounded-error quantum polynomial time)에 포함되지 않는다.
 
 주기처럼 함수의 구조를 쓰는 [Shor 알고리즘](shor-algorithm.md)은 지수 배로 빨라지지만, 구조 없이 확인만 하는 탐색에서 양자 회로가 얻는 이득은 제곱근뿐이다.
 
 ## 미지의 정답 수
 
-$M$ 을 모르면 $k$ 를 정할 수 없다. 반복 횟수의 상한 $m$ 을 $1$ 에서 시작해 $6/5$ 배씩 늘리며, 매번 $0\le k\lt m$ 에서 $k$ 를 무작위로 골라 $G^k\vert s\rangle$ 을 측정한다. 이 방법은 기댓값 $O(\sqrt{N/M})$ 번의 질의로 정답을 찾는다(Boyer–Brassard–Høyer–Tapp)[^3].
+$M$ 을 모르면 $k$ 를 정할 수 없다. 반복 횟수의 상한 $m$ 을 $1$ 에서 시작해 $6/5$ 배씩 늘리며, 매번 $0\le k\lt m$ 에서 $k$ 를 무작위로 골라 $G^k\vert s\rangle$ 을 측정한다. 이 방법은 기댓값 $O(\sqrt{N/M})$ 번의 질의로 정답을 찾는다[^3].
 
 ## 진폭 증폭
 
@@ -80,7 +80,7 @@ $\vert s\rangle$ 대신 성공 확률 $p$ 인 임의의 양자 알고리즘 $A$ 
 
 - 대칭키 암호의 전수 탐색. 키가 $k$ 비트인 블록 암호의 키를 평문과 암호문 한 쌍으로 찾는 탐색이 $2^{k/2}$ 번의 질의로 줄어든다. 그래서 양자 컴퓨터를 고려하는 대칭키 암호는 키 길이를 두 배로 늘린다. 공개키 쪽의 대비는 [격자 기반 후양자 암호](post-quantum-cryptography.md)다.
 - 충족 가능성 판정. 변수 $n$ 개인 논리식의 할당 $2^n$ 개를 전수 탐색하는 대신 $2^{n/2}$ 번의 질의로 충족 할당을 찾는다. SAT(satisfiability)가 [NP-완전](np-completeness.md)이므로 NP 의 모든 문제에서 전수 탐색이 같은 비율로 빨라지지만, 지수 시간은 그대로다.
-- 최솟값 찾기. 표의 값 $N$ 개의 최솟값을 진폭 증폭과 임계값 갱신으로 $O(\sqrt N)$ 번의 질의에 찾는다(Dürr–Høyer)[^5].
+- 최솟값 찾기. 표의 값 $N$ 개의 최솟값을 진폭 증폭과 임계값 갱신으로 $O(\sqrt N)$ 번의 질의에 찾는다[^5].
 
 [^1]: L. K. Grover, A fast quantum mechanical algorithm for database search, *Proceedings of the 28th Annual Symposium on Theory of Computing* (1996), 212–219.
 [^2]: C. H. Bennett, E. Bernstein, G. Brassard, U. Vazirani, Strengths and weaknesses of quantum computing, *SIAM Journal on Computing* 26 (1997), 1510–1523.

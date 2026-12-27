@@ -14,7 +14,7 @@ $$
 
 이다. 측정 결과의 확률은 가운데 괄호의 행렬로만 정해진다.
 
-개요의 첫 준비에서 이 행렬은 $\tfrac12\vert 0\rangle\langle 0\vert+\tfrac12\vert 1\rangle\langle 1\vert=\tfrac12 I$ 이다. 둘째 준비에서는 다음 두 행렬의 평균이므로 역시 $\tfrac12 I$ 이다.
+개요의 첫 준비에서 이 행렬은 $\tfrac12\vert 0\rangle\langle 0\vert+\tfrac12\vert 1\rangle\langle 1\vert=\tfrac12 I$ 이다. 둘째 준비의 두 상태는 $\vert\pm\rangle=\tfrac1{\sqrt 2}(\vert 0\rangle\pm\vert 1\rangle)$ 이고, 행렬은 다음 두 행렬의 평균이므로 역시 $\tfrac12 I$ 이다.
 
 $$
 \vert +\rangle\langle +\vert=\tfrac12\begin{pmatrix}1&1\cr 1&1\end{pmatrix},\qquad \vert -\rangle\langle -\vert=\tfrac12\begin{pmatrix}1&-1\cr -1&1\end{pmatrix}
@@ -70,7 +70,7 @@ $$
 \sum_ip\_i\vert\psi\_i\rangle\langle\psi\_i\vert=\sum_jq\_j\vert\phi\_j\rangle\langle\phi\_j\vert,\qquad \sqrt{p\_i}\vert\psi\_i\rangle=\sum_ju\_{ij}\sqrt{q\_j}\vert\phi\_j\rangle
 $$
 
-둘째 조건은 이런 유니터리 행렬 $(u\_{ij})$ 가 있다는 뜻이다. 개요의 두 섞음은 $\vert\pm\rangle=\tfrac1{\sqrt 2}(\vert 0\rangle\pm\vert 1\rangle)$ 이 $H$ 로 이어지는 경우다.
+둘째 조건은 이런 유니터리 행렬 $(u\_{ij})$ 가 있다는 뜻이다. 개요의 두 섞음은 $p\_i=q\_j=\tfrac12$ 이고 $(u\_{ij})$ 가 양자 회로 문서의 행렬 $H$ 인 경우다. $\tfrac1{\sqrt 2}\vert\pm\rangle=\tfrac12(\vert 0\rangle\pm\vert 1\rangle)$ 이 그 식이다.
 
 ## 정화
 
@@ -90,7 +90,7 @@ $S(\rho)=-\mathrm{tr}\thinspace\rho\log_2\rho$ 를 **von Neumann 엔트로피(vo
 
 - 양자 순간이동. [양자 순간이동](quantum-teleportation.md)에서 고전 비트를 받기 전 밥의 큐비트는 밀도 행렬 $\tfrac12 I$ 이고, 이 행렬이 보내려는 상태와 무관하므로 고전 통신 없이는 정보가 전해지지 않는다.
 - 양자 키 분배. [양자 키 분배](quantum-key-distribution.md)에서 도청자가 얻는 정보는 도청자 쪽 축소 밀도 행렬로 적히고, 비밀성 증폭의 안전성도 그 행렬로 진술된다.
-- 잡음과 오류정정. 잡음은 $\rho\mapsto\sum_kE\_k\rho E\_k^\dagger$, $\sum_kE\_k^\dagger E\_k=I$ 꼴의 [양자 채널](quantum-channels.md)로 적힌다. 확률 $p$ 로 $X$ 가 걸리는 잡음은 $E\_0=\sqrt{1-p}\thinspace I$, $E\_1=\sqrt p\thinspace X$ 이고, [양자 오류정정부호](quantum-error-correction.md)는 이런 사상이 적힌 상태에 미친 영향을 증후 측정과 보정으로 없애는 부호다.
+- 잡음과 오류정정. 잡음은 $\rho\mapsto\sum_kE\_k\rho E\_k^\dagger$, $\sum_kE\_k^\dagger E\_k=I$ 꼴의 [양자 채널](quantum-channels.md)로 적힌다. 확률 $p$ 로 $X$ 가 걸리는 잡음은 $E\_0=\sqrt{1-p}\thinspace I$, $E\_1=\sqrt p\thinspace X$ 이고, [양자 오류정정부호](quantum-error-correction.md)는 이런 사상이 부호화된 상태에 미친 영향을 증후 측정과 보정으로 없애는 부호다.
 
 [^1]: L. P. Hughston, R. Jozsa, W. K. Wootters, A complete classification of quantum ensembles having a given density matrix, *Physics Letters A* 183 (1993), 14–18.
 [^2]: J. von Neumann, Wahrscheinlichkeitstheoretischer Aufbau der Quantenmechanik, *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen* (1927), 245–272.

@@ -64,7 +64,7 @@ $a\_j^\dagger a\_{j+1}$ 에서 두 끈이 $Z\_1\cdots Z\_{j-1}$ 을 지우고 $Z
 
 ## 끈의 길이
 
-모드 $j$ 와 $k$ 사이의 항 $a\_j^\dagger a\_k$ 는 큐비트 $\vert j-k\vert+1$ 개에 작용한다. 분자의 전자 해밀토니언처럼 모든 모드 쌍이 상호작용하면 항의 무게가 $O(N)$ 이다. [Bravyi–Kitaev 변환](bravyi-kitaev-transformation.md)은 큐비트에 각 모드의 점유수 대신 점유수의 부분합을 저장해 무게를 $O(\log N)$ 으로 줄였다[^2].
+모드 $j$ 와 $k$ 사이의 항 $a\_j^\dagger a\_k$ 는 큐비트 $\vert j-k\vert+1$ 개에 작용한다. 분자의 전자 해밀토니언처럼 모든 모드 쌍이 상호작용하면 항의 무게가 $O(N)$ 이다. [Bravyi–Kitaev 변환](bravyi-kitaev-transformation.md)은 큐비트에 각 모드의 점유수 대신 점유수의 부분합을 저장해 무게를 $O(\log N)$ 으로 줄인다[^2].
 
 ## Majorana 연산자와 Clifford 대수
 
@@ -85,7 +85,7 @@ $$
 $$
 
 - 양자 화학 시뮬레이션. 분자 궤도를 모드로 둔 전자 해밀토니언을 이 변환으로 Pauli 행렬의 합으로 옮긴 뒤 [해밀토니언 시뮬레이션](hamiltonian-simulation.md)이나 [변분 양자 고유값 풀이](variational-quantum-eigensolver.md)에 넣는다.
-- 한 줄 스핀 사슬. XY 사슬을 자유 페르미온으로 옮겨 바닥 상태와 상관함수를 정확히 계산한 것이 Lieb, Schultz, Mattis 의 풀이다[^5].
+- 한 줄 스핀 사슬. XY 사슬은 이 변환으로 자유 페르미온의 계가 되어, 바닥 상태와 상관함수를 정확히 계산할 수 있다[^5].
 
 [^1]: P. Jordan, E. Wigner, Über das Paulische Äquivalenzverbot, *Zeitschrift für Physik* 47 (1928), 631–651.
 [^2]: S. B. Bravyi, A. Yu. Kitaev, Fermionic quantum computation, *Annals of Physics* 298 (2002), 210–226.

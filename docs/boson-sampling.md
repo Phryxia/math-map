@@ -66,7 +66,7 @@ $$
 
 고전 무작위 알고리즘이 보손 표본추출의 분포를 다항시간에 정확히 따른다면 $\mathrm P^{\char35{}\mathrm P}=\mathrm{BPP}^{\mathrm{NP}}$ 이고, [다항 계층](polynomial-hierarchy.md)(polynomial hierarchy, PH)이 셋째 층으로 무너진다[^1]. 여기서 BPP(bounded-error probabilistic polynomial time)는 무작위 다항시간 부류이고, NP(nondeterministic polynomial time)는 신탁으로 쓴 비결정적 다항시간 부류다. 이것이 Aaronson–Arkhipov 정리(Aaronson–Arkhipov theorem)다.
 
-증명의 요지. 크기를 줄인 임의의 $n\times n$ 행렬은 충분히 큰 유니터리 행렬의 왼쪽 위 부분행렬로 넣을 수 있다. 그 유니터리로 표본추출기를 돌리면 출력 $(1,\dots,1,0,\dots,0)$ 의 확률이 그 행렬의 영구식의 절댓값 제곱이다. 표본추출기가 고전 알고리즘이면 이 확률은 무작위 비트열을 세는 문제이므로, Stockmeyer 의 [근사 세기](approximate-counting.md)로 $\mathrm{BPP}^{\mathrm{NP}}$ 에서 상수배 안으로 어림된다.
+증명의 요지. 크기를 줄인 임의의 $n\times n$ 행렬은 충분히 큰 유니터리 행렬의 왼쪽 위 부분행렬로 넣을 수 있다. 그 유니터리로 표본추출기를 돌리면 출력 $(1,\dots,1,0,\dots,0)$ 의 확률이 그 행렬의 영구식의 절댓값 제곱이다. 표본추출기가 고전 알고리즘이면 이 확률은 무작위 비트열을 세는 문제이므로, [근사 세기](approximate-counting.md)로 $\mathrm{BPP}^{\mathrm{NP}}$ 에서 상수배 안으로 어림된다.
 
 영구식 계산이 #P-완전이라는 Valiant 정리(Valiant theorem)를 써서, 실수 행렬의 영구식 제곱을 상수배 안으로 어림하는 일도 #P-어렵다는 것이 증명된다. 그러므로 $\mathrm P^{\char35{}\mathrm P}\subseteq\mathrm{BPP}^{\mathrm{NP}}\subseteq\Sigma\_3^{\mathrm p}$ 이고, [Toda 정리](toda-theorem.md)의 $\mathrm{PH}\subseteq\mathrm P^{\char35{}\mathrm P}$ 와 합치면 $\mathrm{PH}=\Sigma\_3^{\mathrm p}$ 다.
 
@@ -81,13 +81,13 @@ $$
 
 ## 고전 알고리즘
 
-영구식의 Ryser 공식(Ryser formula)은 $n\times n$ 영구식을 $O(n2^n)$ 번의 연산으로 계산한다. P. Clifford 와 R. Clifford 는 같은 규모의 시간 $O(n2^n)+\mathrm{poly}(m,n)$ 에 보손 표본추출의 분포에서 정확히 표본을 뽑는 고전 알고리즘인 [Clifford–Clifford 알고리즘](clifford-clifford-algorithm.md)을 주었다[^3]. 그래서 광자 수가 수십 개를 넘어야 고전 계산과의 차이가 실험으로 드러난다.
+영구식의 Ryser 공식(Ryser formula)은 $n\times n$ 영구식을 $O(n2^n)$ 번의 연산으로 계산한다. [Clifford–Clifford 알고리즘](clifford-clifford-algorithm.md)은 같은 규모의 시간 $O(n2^n)+\mathrm{poly}(m,n)$ 에 보손 표본추출의 분포에서 정확히 표본을 뽑는 고전 알고리즘이다[^3]. 그래서 광자 수가 수십 개를 넘어야 고전 계산과의 차이가 실험으로 드러난다.
 
-L. Gurvits 는 작용소 노름이 $\Vert A\Vert$ 인 $n\times n$ 행렬의 영구식을 덧셈 오차 $\varepsilon\Vert A\Vert^n$ 안에서 시간 $O(n^2/\varepsilon^2)$ 에 어림하는 무작위 알고리즘을 주었다[^4]. 유니터리의 부분행렬은 노름이 $1$ 이하이므로 진폭 하나를 덧셈 오차 $\varepsilon$ 안으로 어림하는 일은 쉽다. 어려움의 근거는 출력 확률이 대부분 $n!/m^n$ 처럼 작아서 덧셈 오차로는 아무것도 알 수 없다는 데 있다.
+작용소 노름이 $\Vert A\Vert$ 인 $n\times n$ 행렬의 영구식을 덧셈 오차 $\varepsilon\Vert A\Vert^n$ 안에서 시간 $O(n^2/\varepsilon^2)$ 에 어림하는 무작위 알고리즘이 있다[^4]. 유니터리의 부분행렬은 노름이 $1$ 이하이므로 진폭 하나를 덧셈 오차 $\varepsilon$ 안으로 어림하는 일은 쉽다. 어려움의 근거는 출력 확률이 대부분 $n!/m^n$ 처럼 작아서 덧셈 오차로는 아무것도 알 수 없다는 데 있다.
 
 # 활용
 
-- 양자 우위 실험. 범용 양자 컴퓨터 없이 광학 회로만으로 고전 컴퓨터가 흉내 내기 어려운 분포를 만드는 실험의 이론적 근거다. 2020 년 실험은 [Gauss 보손 표본추출](gaussian-boson-sampling.md)로 광자를 최대 76 개까지 검출했다[^5].
+- 양자 우위 실험. 범용 양자 컴퓨터 없이 광학 회로만으로 고전 컴퓨터가 흉내 내기 어려운 분포를 만드는 실험의 이론적 근거다. 광학 실험 하나는 [Gauss 보손 표본추출](gaussian-boson-sampling.md)로 광자를 최대 76 개까지 검출했다[^5].
 - Gauss 보손 표본추출. 광자 하나씩 대신 압착된 빛을 넣는 변형이다. 출력 확률은 영구식 대신 대칭 행렬의 [hafnian](hafnian.md)으로 적힌다[^6]. 회로를 그래프의 인접 행렬로 맞추면 [매칭](matchings.md)의 수가 많은 부분그래프가 자주 표본으로 나온다.
 - 영구식의 성질에 대한 물음. 반집중 추측과 Gauss 행렬의 영구식 분포는 표본추출과 무관하게 무작위 행렬(random matrix) 이론의 물음이기도 하다.
 
