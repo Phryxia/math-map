@@ -28,7 +28,7 @@ $U$ 의 $(j,i)$ 성분이 입구 $i$ 에서 출구 $j$ 로 가는 진폭이다.
 
 ## 선형 광학 회로
 
-모드 $m$ 개의 **선형 광학 회로(linear optical network)** 는 $m\times m$ 유니터리 행렬 $U$ 다. 광자 $n$ 개의 상태를 변수 $y\_1,\dots,y\_m$ 의 $n$ 차 동차다항식으로 적고, 단항식 $y\_1^{s\_1}\cdots y\_m^{s\_m}/\sqrt{s\_1!\cdots s\_m!}$ 들이 정규직교기저가 되게 내적을 준다. 이 단항식이 출력 배치 $s$ 의 상태다. 회로는 각 변수를 다음과 같이 바꾼다.
+모드 $m$ 개의 **선형 광학 회로(linear optical network)** 는 $m\times m$ 유니터리 행렬 $U$ 다. 모드마다 변수 하나를 두고 광자 하나를 그 변수로 적으면, 광자 여러 개의 상태는 변수들의 곱이 되고 그 곱을 전개하는 일이 길마다 진폭을 곱해 더하는 일과 같다. 그래서 광자 $n$ 개의 상태를 변수 $y\_1,\dots,y\_m$ 의 $n$ 차 동차다항식으로 적고, 단항식 $y\_1^{s\_1}\cdots y\_m^{s\_m}/\sqrt{s\_1!\cdots s\_m!}$ 들이 정규직교기저가 되게 내적을 준다. 이 단항식이 출력 배치 $s$ 의 상태다. 회로는 각 변수를 다음과 같이 바꾼다.
 
 $$
 y\_i\mapsto\sum\_{j=1}^{m}U\_{ji}\thinspace y\_j
@@ -60,11 +60,11 @@ $$
 
 ## 구별 가능한 입자
 
-광자 대신 서로 구별되는 입자를 넣으면 입자마다 따로 입구 $i$ 에서 출구 $j$ 로 확률 $\vert U\_{ji}\vert^2$ 로 간다. 그러면 성분이 $\vert U\_{ji}\vert^2$ 인 음 아닌 행렬 $V$ 로 $\Pr\lbrack s\rbrack=\mathrm{perm}\thinspace V\_s/(s\_1!\cdots s\_m!)$ 이다. 이 분포는 입자마다 출구를 따로 뽑아 고전적으로 바로 흉내 낸다. 음 아닌 행렬의 영구식은 Jerrum–Sinclair–Vigoda 알고리즘으로 $1\pm\varepsilon$ 배 안에서 다항시간에 어림된다.
+광자 대신 서로 구별되는 입자를 넣으면 입자마다 따로 입구 $i$ 에서 출구 $j$ 로 확률 $\vert U\_{ji}\vert^2$ 로 간다. 그러면 성분이 $\vert U\_{ji}\vert^2$ 인 음 아닌 행렬 $V$ 로 $\Pr\lbrack s\rbrack=\mathrm{perm}\thinspace V\_s/(s\_1!\cdots s\_m!)$ 이다. 이 분포는 입자마다 출구를 따로 뽑아 고전적으로 바로 흉내 낸다.
 
 ## 정확한 표본추출의 고전적 어려움
 
-고전 무작위 알고리즘이 보손 표본추출의 분포를 다항시간에 정확히 따른다면 $\mathrm P^{\char35{}\mathrm P}=\mathrm{BPP}^{\mathrm{NP}}$ 이고, [다항 계층](polynomial-hierarchy.md)(polynomial hierarchy, PH)이 셋째 층으로 무너진다[^1]. 여기서 BPP(bounded-error probabilistic polynomial time)는 무작위 다항시간 부류이고, NP(nondeterministic polynomial time)는 신탁으로 쓴 비결정적 다항시간 부류다. 이것이 Aaronson–Arkhipov 정리(Aaronson–Arkhipov theorem)다.
+고전 무작위 알고리즘이 보손 표본추출의 분포를 다항시간에 정확히 따른다면 $\mathrm P^{\char35{}\mathrm P}=\mathrm{BPP}^{\mathrm{NP}}$ 이고, [다항 계층](polynomial-hierarchy.md)(polynomial hierarchy, PH)이 셋째 층으로 무너진다[^1]. 여기서 BPP(bounded-error probabilistic polynomial time)는 무작위 다항시간 부류이고, $\mathrm{BPP}^{\mathrm{NP}}$ 는 NP(nondeterministic polynomial time) 문제를 한 단계에 푸는 신탁을 쓰는 BPP 알고리즘의 부류다. 이것이 Aaronson–Arkhipov 정리(Aaronson–Arkhipov theorem)다.
 
 증명의 요지. 크기를 줄인 임의의 $n\times n$ 행렬은 충분히 큰 유니터리 행렬의 왼쪽 위 부분행렬로 넣을 수 있다. 그 유니터리로 표본추출기를 돌리면 출력 $(1,\dots,1,0,\dots,0)$ 의 확률이 그 행렬의 영구식의 절댓값 제곱이다. 표본추출기가 고전 알고리즘이면 이 확률은 무작위 비트열을 세는 문제이므로, [근사 세기](approximate-counting.md)로 $\mathrm{BPP}^{\mathrm{NP}}$ 에서 상수배 안으로 어림된다.
 
@@ -72,22 +72,22 @@ $$
 
 ## 근사 표본추출과 두 추측
 
-근사 표본추출에 대해서는 같은 결론이 다음 두 추측 아래에서 증명된다[^1]. 모드 수 $m$ 이 $n$ 의 충분히 큰 다항식이면 무작위 유니터리의 $n\times n$ 부분행렬에 $\sqrt m$ 을 곱한 것은 성분이 독립인 복소 Gauss 행렬에 가깝다.
+근사 표본추출이나 잡음 섞인 표본추출에 대해서도, 고전 알고리즘이 그것을 하면 다항 계층이 무너진다는 같은 결론이 다음 두 추측 아래에서 증명된다[^1].
 
-- 영구식 Gauss 추측(permanent-of-Gaussians conjecture). 성분이 독립인 표준 복소 Gauss 행렬 $X$ 의 $\vert\mathrm{perm}\thinspace X\vert^2$ 을 대부분의 $X$ 에서 상수배 안으로 어림하는 일은 #P-어렵다.
-- 영구식 반집중 추측(permanent anti-concentration conjecture). 다항식 $p$ 가 있어서 $\Pr\lbrack\vert\mathrm{perm}\thinspace X\vert^2\lt n!/p(n,1/\delta)\rbrack\lt\delta$ 이다.
+- 영구식 Gauss 추측(permanent-of-Gaussians conjecture). 성분이 독립인 표준 Gauss 행렬 $X$ 의 영구식을, $X$ 에 대해 높은 확률로 어림하는 일은 #P-어렵다.
+- 영구식 반집중 추측(permanent anti-concentration conjecture). $X$ 에 대해 높은 확률로 $\vert\mathrm{perm}\thinspace X\vert\ge\sqrt{n!}/\mathrm{poly}(n)$ 이다.
 
-두 번째 추측은 출력 확률이 대부분 평균 $n!/m^n$ 규모라는 것이고, 근사 표본추출기의 오차가 한 출력에 몰리지 않게 하는 데 쓴다.
+모드 수 $m$ 이 $n$ 보다 충분히 크면 무작위 유니터리의 $n\times n$ 부분행렬에 $\sqrt m$ 을 곱한 것이 성분이 독립인 복소 Gauss 행렬에 가까우므로, 출력 확률이 Gauss 행렬의 영구식으로 바뀐다[^1]. 첫째 추측은 그 영구식을 자기 크기에 비례하는 오차 안으로 어림하기 어렵다는 것이다. 근사 표본추출기에서 얻는 것은 정해진 크기의 오차 안의 어림이므로, 둘째 추측으로 영구식이 대부분 너무 작지 않음을 써서 두 종류의 어림을 잇는다.
 
 ## 고전 알고리즘
 
 영구식의 Ryser 공식(Ryser formula)은 $n\times n$ 영구식을 $O(n2^n)$ 번의 연산으로 계산한다. [Clifford–Clifford 알고리즘](clifford-clifford-algorithm.md)은 같은 규모의 시간 $O(n2^n)+\mathrm{poly}(m,n)$ 에 보손 표본추출의 분포에서 정확히 표본을 뽑는 고전 알고리즘이다[^3]. 그래서 광자 수가 수십 개를 넘어야 고전 계산과의 차이가 실험으로 드러난다.
 
-작용소 노름이 $\Vert A\Vert$ 인 $n\times n$ 행렬의 영구식을 덧셈 오차 $\varepsilon\Vert A\Vert^n$ 안에서 시간 $O(n^2/\varepsilon^2)$ 에 어림하는 무작위 알고리즘이 있다[^4]. 유니터리의 부분행렬은 노름이 $1$ 이하이므로 진폭 하나를 덧셈 오차 $\varepsilon$ 안으로 어림하는 일은 쉽다. 어려움의 근거는 출력 확률이 대부분 $n!/m^n$ 처럼 작아서 덧셈 오차로는 아무것도 알 수 없다는 데 있다.
+작용소 노름이 $\Vert A\Vert$ 인 $n\times n$ 행렬의 영구식을 덧셈 오차 $\varepsilon\Vert A\Vert^n$ 안에서 시간 $O(n^2/\varepsilon^2)$ 에 어림하는 무작위 알고리즘이 있다[^4]. 유니터리의 부분행렬은 노름이 $1$ 이하이므로 진폭 하나를 덧셈 오차 $\varepsilon$ 안으로 어림하는 일은 쉽다. 출력 확률은 대부분 $n!/m^n$ 처럼 작으므로, 덧셈 오차 $\varepsilon$ 로 어림해서는 그 확률을 알 수 없다.
 
 # 활용
 
-- 양자 우위 실험. 범용 양자 컴퓨터 없이 광학 회로만으로 고전 컴퓨터가 흉내 내기 어려운 분포를 만드는 실험의 이론적 근거다. 광학 실험 하나는 [Gauss 보손 표본추출](gaussian-boson-sampling.md)로 광자를 최대 76 개까지 검출했다[^5].
+- 양자 우위 실험. 범용 양자 컴퓨터 없이 광학 회로만으로 고전 컴퓨터가 흉내 내기 어려운 분포를 만드는 실험의 이론적 근거다. 광학 회로로 한 실험에서 [Gauss 보손 표본추출](gaussian-boson-sampling.md)로 광자를 최대 76 개까지 검출했다[^5].
 - Gauss 보손 표본추출. 광자 하나씩 대신 압착된 빛을 넣는 변형이다. 출력 확률은 영구식 대신 대칭 행렬의 [hafnian](hafnian.md)으로 적힌다[^6]. 회로를 그래프의 인접 행렬로 맞추면 [매칭](matchings.md)의 수가 많은 부분그래프가 자주 표본으로 나온다.
 - 영구식의 성질에 대한 물음. 반집중 추측과 Gauss 행렬의 영구식 분포는 표본추출과 무관하게 무작위 행렬(random matrix) 이론의 물음이기도 하다.
 
