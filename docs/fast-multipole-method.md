@@ -58,7 +58,7 @@ $$
 \Bigl\vert\phi(z)-Q\log(z-z_0)-\sum_{k=1}^p\frac{a_k}{(z-z_0)^k}\Bigr\vert\le\frac{A}{p+1}\cdot\frac{\rho^{p+1}}{1-\rho},\qquad\rho=\frac{r}{\vert z-z_0\vert}
 $$
 
-증명의 요지. $\log(1-w)=-\sum_{k\ge 1}w^k/k$ 에 $w=(z_j-z_0)/(z-z_0)$ 를 넣으면 다중극 전개가 나오고, 남은 항의 절댓값을 $\vert w\vert\le\rho$ 로 누르면 등비급수의 합이 된다. 직관 절에서 $A=3$, $\rho=0.15$ 이고, 넷째 항까지의 오차 $0.00016$ 에 대한 상한은 $0.00045$ 다. 상호작용 목록의 상자 사이에서는 $\rho$ 가 $1/2$ 보다 작아서, 정밀도 $\varepsilon$ 에 $p\approx\log_2(1/\varepsilon)$ 항이면 된다.
+증명의 요지. $\log(1-w)=-\sum_{k\ge 1}w^k/k$ 에 $w=(z_j-z_0)/(z-z_0)$ 를 넣으면 다중극 전개가 나오고, 남은 항의 절댓값을 $\vert w\vert\le\rho$ 로 누르면 등비급수의 합이 된다. 직관 절에서 $A=3$, $\rho=0.15$ 이고, 넷째 항까지, 곧 $p=3$ 에서의 오차 $0.00016$ 에 대한 상한은 $\tfrac34\cdot 0.15^4/0.85\approx 0.00045$ 다. 상호작용 목록의 상자 사이에서는 $\rho$ 가 $1/2$ 보다 작아서, 정밀도 $\varepsilon$ 에 $p\approx\log_2(1/\varepsilon)$ 항이면 된다.
 
 ## 전개의 이동
 

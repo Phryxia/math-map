@@ -36,7 +36,7 @@ $R=\mathbb Z/(2^K+1)\mathbb Z$ 이고 $L$ 이 $2K$ 를 나누는 $2$ 의 거듭�
 
 ## 실행 시간
 
-Schönhage–Strassen 알고리즘은 $N$ 비트 정수 두 개를 $O(N\log N\log\log N)$ 번의 비트 연산으로 곱한다[^1][^2]. A. Schönhage 와 V. Strassen 이 1971 년에 발표했다[^1].
+Schönhage–Strassen 알고리즘은 $N$ 비트 정수 두 개를 $O(N\log N\log\log N)$ 번의 비트 연산으로 곱한다[^1][^2].
 
 3 단계와 5 단계의 변환은 $\mathbb Z/(2^K+1)\mathbb Z$ 의 덧셈과 단위근 곱셈 $O(D\log D)$ 번이고, 각각이 비트 이동과 덧셈이라 $O(K)$ 다. $DK=O(N)$ 이므로 변환 전체가 $O(N\log N)$ 이다. 4 단계는 크기 $K\approx 2\sqrt N$ 인 곱 $D\approx\sqrt N$ 번이다.
 
@@ -50,7 +50,7 @@ $T(N)=N\log N\cdot s(N)$ 으로 두면 $\sqrt N\cdot 2\sqrt N\log(2\sqrt N)\appr
 
 ## 이후의 개선
 
-M. Fürer 는 $\mathbb Z/(2^K+1)\mathbb Z$ 대신 단위근이 더 많은 환을 써서 실행 시간을 $N\log N\cdot 2^{O(\log^\ast N)}$ 으로 줄였다[^3]. D. Harvey 와 J. van der Hoeven 은 다차원 변환을 써서 $O(N\log N)$ 을 증명했다[^4]. $\log^\ast N$ 은 $\log$ 를 몇 번 거듭 써야 $1$ 이하가 되는지를 센 수다.
+$\mathbb Z/(2^K+1)\mathbb Z$ 대신 단위근이 더 많은 환을 쓰면 실행 시간이 $N\log N\cdot 2^{O(\log^\ast N)}$ 으로 준다[^3]. 다차원 변환을 쓰면 $O(N\log N)$ 이 된다[^4]. $\log^\ast N$ 은 $\log$ 를 몇 번 거듭 써야 $1$ 이하가 되는지를 센 수다.
 
 ## 다항식의 곱셈
 

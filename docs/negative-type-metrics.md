@@ -32,7 +32,7 @@ $$
 
 ## Schoenberg 판정
 
-$d$ 가 $\ell\_2^2$ 거리일 필요충분조건은 합이 $0$ 인 모든 실수 $b\_x$ 에 대해 다음이 성립하는 것이다(Schoenberg).
+$d$ 가 $\ell\_2^2$ 거리일 필요충분조건은 합이 $0$ 인 모든 실수 $b\_x$ 에 대해 다음이 성립하는 것이다.
 
 $$
 \sum\_{x,y\in X}b\_xb\_y\thinspace d(x,y)\le 0
@@ -48,7 +48,7 @@ $\ell\_1$ 거리, 곧 점을 $\ell\_1$ 노름 공간에 놓은 거리는 모두 
 
 ## Goemans–Linial 추측과 그 반례
 
-Goemans–Linial 추측(Goemans–Linial conjecture)은 모든 음형 거리가 왜곡이 상수인 $\ell\_1$ 매장을 갖는다는 진술이다. Khot 과 Vishnoi 는 점 $n$ 개의 음형 거리 가운데 $\ell\_1$ 매장의 왜곡이 $(\log\log n)^c$ 이상인 것을 만들어 이 추측을 부정했다[^1].
+Goemans–Linial 추측(Goemans–Linial conjecture)은 모든 음형 거리가 왜곡이 상수인 $\ell\_1$ 매장을 갖는다는 진술이다. 점 $n$ 개의 음형 거리 가운데 $\ell\_1$ 매장의 왜곡이 $(\log\log n)^c$ 이상인 것이 있으므로 이 추측은 성립하지 않는다[^1].
 
 ## Arora–Lee–Naor 정리
 
@@ -65,7 +65,7 @@ Goemans–Linial 추측(Goemans–Linial conjecture)은 모든 음형 거리가 
 # 활용
 
 - 절단 문제의 반정부호 완화. 가장 희소한 절단, 균형 분리, [최소 이등분](minimum-bisection.md)의 반정부호 완화에 $\ell\_2^2$ 삼각부등식을 더하고, 이 문서의 매장과 구조 정리로 반올림한다.
-- [유일게임 추측](unique-games.md)의 정수성 간격. Khot–Vishnoi 의 반례는 유일게임 문제의 반정부호 완화가 정수해와 크게 어긋나는 예에서 나왔다.
+- [유일게임 추측](unique-games.md)의 정수성 간격. 위 추측의 반례는 유일게임 문제의 반정부호 완화가 정수해와 크게 어긋나는 예에서 나온다[^1].
 
 [^1]: S. Khot, N. K. Vishnoi, "The unique games conjecture, integrality gap for cut problems and embeddability of negative-type metrics into ℓ1", *Journal of the ACM* 62 (2015), Article 8.
 [^2]: S. Arora, J. R. Lee, A. Naor, "Euclidean distortion and the sparsest cut", *Journal of the American Mathematical Society* 21 (2008), 1–21.
