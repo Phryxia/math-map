@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 214 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 224 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -222,6 +222,16 @@
 | facility-location | 증명자 문장 다섯을 진술로 바꿈, 비용 계산을 문장으로 풀어 씀 |
 | k-median | 증명자 문장 여섯과 처음으로 라는 연혁을 뺌, 5 배가 국소 탐색 정리의 p=1 경우임을 밝힘 |
 | razborov-smolensky | 이름 괄호와 연혁 문장 둘을 진술로 바꿈 |
+| reingold-theorem | 정리 이름 괄호와 발표 연혁을 빼고 진술에 각주를 붙임 |
+| rotating-calipers | 제안자 문장을 쓰임 진술로 바꿈 |
+| schonhage-strassen | 발표 연혁 세 문장을 진술로 바꿈 |
+| shortest-vector-problem | 실수 계수에서 문제가 사라지는 이유를 밝히고 각주 자리를 고침 |
+| negative-type-metrics | 판정과 반례의 인명을 빼고 활용 절에 근거 각주를 붙임 |
+| sensitivity-theorem | 출처 없는 관계 표를 수식으로 바꾸고 인명과 연도를 뺌 |
+| strassen-algorithm | 발표 연혁과 논문 제목 문장을 진술로 바꿈 |
+| fast-multipole-method | 오차 상한 계산을 p 와 함께 적음 |
+| quantum-circuits | 개요에서 직관 절과 겹치는 행렬 식을 뺌 |
+| bell-inequality | 각도, 이길 확률, Tsirelson 전개를 확인함, 고칠 것 없음 |
 
 ## 남긴 문제
 
