@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 224 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 234 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -232,6 +232,16 @@
 | fast-multipole-method | 오차 상한 계산을 p 와 함께 적음 |
 | quantum-circuits | 개요에서 직관 절과 겹치는 행렬 식을 뺌 |
 | bell-inequality | 각도, 이길 확률, Tsirelson 전개를 확인함, 고칠 것 없음 |
+| boson-sampling | 알고리즘 제안자 문장 둘과 실험 연도를 진술로 바꿈 |
+| clifford-clifford-algorithm | 출력 배치 수와 무게 계산을 확인함, 고칠 것 없음 |
+| density-matrix | 쓰기 전에 정의되지 않던 두 상태를 직관 절에서 정의하고 같은 섞음의 예를 식으로 밝힘 |
+| deutsch-jozsa-algorithm | 오류 확률 1/1024 를 바로잡고 "첫 예" 연혁 표현을 뺌 |
+| gaussian-boson-sampling | 실험 연도를 뺌, 압착 진공과 출력 확률 표는 다시 계산해 맞음 |
+| grover-algorithm | 정리 뒤의 인명 괄호 셋을 뺌 |
+| holevo-bound | 상호정보량과 고윳값을 확인함, 고칠 것 없음 |
+| jordan-wigner-transformation | 풀이 제안자 문장을 진술로 바꿈 |
+| bravyi-kitaev-transformation | 세 집합과 수 연산자 식을 확인함, 고칠 것 없음 |
+| kitaev-chain | 바닥 상태를 바꾸는 연산의 위상을 밝힘, 두 모드 해밀토니언은 행렬로 계산해 맞음 |
 
 ## 남긴 문제
 
