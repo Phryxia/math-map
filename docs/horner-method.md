@@ -113,5 +113,6 @@ $$
 - [Bairstow 법](bairstow-method.md)
 - [다항식 수축](polynomial-deflation.md)
 - [Goertzel 알고리즘](goertzel-algorithm.md)
+- [Lill 법](lills-method.md)
 
 #algorithms #algebra #analysis
