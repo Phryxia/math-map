@@ -285,6 +285,7 @@ graph TD
     - [Lévy 등주부등식](levy-isoperimetric-inequality.md): 구면 위에서 넓이가 같은 집합 가운데 모자의 확대가 가장 작다는 정리, 두 점 대칭화, 모자 넓이의 상한 e^(-nε²/2) 과 측도 집중
     - [Faber–Krahn 부등식](faber-krahn.md): 부피가 같은 영역 가운데 Dirichlet 첫 고윳값이 가장 작은 것은 공이다, 대칭 감소 재배열과 Pólya–Szegő 부등식, Krahn–Szegő 정리
       - [Szegő–Weinberger 부등식](szego-weinberger.md): 부피가 같은 영역 가운데 Neumann 첫 양의 고윳값이 가장 큰 것은 공이다, Brouwer 고정점으로 중심을 맞춘 Weinberger 의 시험함수와 구면의 Hersch 부등식
+    - [소파 옮기기 문제](moving-sofa-problem.md): 폭 1 인 복도의 직각 모퉁이를 도는 가장 넓은 도형, 반원판의 π/2 와 직사각형을 끼우고 홈을 판 도형의 π/2 + 2/π, 곡선 18 조각인 Gerver 소파의 2.2195…, 소파의 좌표에서 본 복도들의 교집합과 위 한계 2.37
   - [너비가 일정한 곡선](curves-of-constant-width.md): 모든 방향의 폭이 같은 볼록 곡선, Reuleaux 삼각형과 둘레 πw 의 Barbier 정리, 넓이의 Blaschke–Lebesgue 하한
   - [Crofton 공식](crofton-formula.md): 곡선과 만나는 직선을 교차 횟수만큼 센 측도가 길이의 두 배라는 공식, 직선의 불변 측도, Cauchy 공식과 Poincaré 공식
 - [혼합부피](mixed-volumes.md): Minkowski 합의 부피를 계수별로 분해한 양, Steiner 공식과 Minkowski 1차 부등식

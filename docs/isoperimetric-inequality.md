@@ -98,5 +98,6 @@ $$
 - [Cheeger 부등식](cheeger-inequality.md)
 - [Lévy 등주부등식](levy-isoperimetric-inequality.md)
 - [Bonnesen 부등식](bonnesen-inequality.md)
+- [소파 옮기기 문제](moving-sofa-problem.md)
 
 #analysis #differential_geometry #measure_theory #optimization

@@ -106,9 +106,15 @@ Dirichlet 근사 정리(Dirichlet's approximation theorem)는 실수 $\alpha_1,\
 
 ## 더 알아보기
 
+### 수의 근사
+
 - [Markov 수](markov-numbers.md)
 - [Roth 정리](roth-theorem.md)
 - [초월수](transcendental-numbers.md)
+- [외로운 주자 추측](lonely-runner-conjecture.md)
+
+### 동역학
+
 - [Kolmogorov–Arnold–Moser 정리](kam-theorem.md)
 - [Siegel 선형화 정리](siegel-linearization.md)
 
