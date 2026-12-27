@@ -139,6 +139,10 @@ $d=4$ 이면 $C(n,4)$ 는 모든 꼭짓점 쌍이 모서리로 이어져 $f\_1=\
 - [Dehn 불변량](dehn-invariant.md)
 - [Ehrhart 다항식](ehrhart-polynomial.md)
 
+### 그림자와 통과
+
+- [Rupert 정육면체](prince-ruperts-cube.md)
+
 ### 표현의 크기
 
 - [확장 복잡도](extension-complexity.md)

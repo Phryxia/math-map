@@ -73,6 +73,7 @@ graph TD
   - [FRACTRAN](fractran.md): 분수 목록을 프로그램으로 삼아 정수에 차례로 곱하는 Conway 의 계산 모형, 레지스터 기계의 모사와 보편성, 소수를 나열하는 PRIMEGAME
   - [벡터 덧셈 계](vector-addition-systems.md): 성분이 음수가 되지 않게 정수 벡터를 더하는 계산 모형과 Petri 그물, 단조성과 Dickson 보조정리, Karp–Miller 나무로 하는 덮개 가능성 판정, 도달 가능성의 판정 가능성과 Ackermann 완전성
 - [세포 자동자](cellular-automata.md): 모든 칸이 이웃만 보고 같은 규칙으로 동시에 바뀌는 계산 모형, 기본 세포 자동자의 규칙 번호와 생명 게임, Curtis–Hedlund–Lyndon 정리, 에덴 동산 정리, 규칙 110 의 계산 보편성
+  - [Langton 개미](langtons-ant.md): 칸의 색을 보고 돌고 그 색을 뒤집는 개미 한 마리, 9977 걸음 뒤 104 걸음 주기의 고속도로, 경로가 유계가 아니라는 정리와 그 홀짝 증명, 상태를 되돌릴 수 있음, 여러 색 개미
 - [Kleene 재귀 정리](kleene-recursion-theorem.md): 계산 가능한 전함수마다 같은 부분함수를 계산하는 고정점 번호가 있다는 정리, 자기 번호를 쓰는 프로그램
 - [Rice 정리](rice-theorem.md): 자명하지 않은 의미론적 성질은 모두 결정 불가능
   - [Rice–Shapiro 정리](rice-shapiro-theorem.md): 인식 가능한 의미론적 성질은 유한 조각으로 확인되는 것뿐

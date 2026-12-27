@@ -65,6 +65,7 @@ graph TD
     - [Cauchy 강성 정리](cauchy-rigidity-theorem.md): 대응하는 면이 합동인 두 볼록 다면체가 합동이라는 정리, 이면각의 부호와 팔 보조정리, Euler 공식으로 부호 변화를 세는 증명, Dehn 의 무한소 강성, 볼록하지 않은 다면체의 반례. 그래프 개관의 강성 이론을 먼저 읽는다
       - [움직이는 다면체](flexible-polyhedra.md): 면 모양을 지킨 채 연속으로 모양이 바뀌는 닫힌 다면체, 모서리 3V−6 개의 자유도 계산과 Gluck 의 일반 강성, 자기 자신과 만나는 Bricard 팔면체, 매장인 Connelly 다면체와 꼭짓점 9 개의 Steffen 다면체, 부피가 바뀌지 않는다는 풀무 정리와 Sabitov 다항식, Dehn 불변량의 보존
       - [Alexandrov 다면체 정리](alexandrov-polyhedron-theorem.md): 다각형을 붙인 구면 꼴 곡면이 모든 점에서 각 결손이 0 이상이면 하나뿐인 볼록 다면체의 겉면이라는 정리, 정육면체 꼭짓점의 결손 π/2, 합이 4π 인 Descartes 결손 정리, Cauchy 강성 정리에서 나오는 유일성
+  - [Rupert 정육면체](prince-ruperts-cube.md): 단위 정육면체에 뚫은 굴로 한 변 3√2/4 보다 작은 정육면체가 지나간다는 사실, 모서리 위 네 점으로 만드는 정사각형 단면과 (2,2,−1) 방향 그림자, 대각선 방향 육각형 그림자, 다섯 정다면체의 Rupert 성질과 그 성질이 없는 볼록 다면체
   - [자산 가격 결정의 기본 정리](fundamental-theorem-of-asset-pricing.md): 한 기간 시장에서 차익 거래가 없는 것과 모든 성분이 양수인 상태 가격 벡터가 있는 것의 동치, Stiemke 보조정리, 위험 중립 확률과 완비 시장의 가격 유일성
   - [Fourier–Motzkin 소거법](fourier-motzkin-elimination.md): 변수 하나의 위 한계와 아래 한계를 짝지어 지우는 부등식 연립의 사영, 모든 변수를 지워 얻는 Farkas 보조정리, 부등식 수의 증가와 정수해의 Omega 검사
 - [Gordan 보조정리](gordan-lemma.md): 유리 다면 원뿔의 정수점이 유한 개의 Hilbert 기저로 생성된다는 정리, 기약 원소의 최소 기저
