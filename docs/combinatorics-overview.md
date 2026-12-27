@@ -51,8 +51,10 @@ graph TD
 - [Nicomachus 정리](nicomachus-theorem.md): 1 부터 n 까지의 세제곱의 합이 삼각수 Tₙ 의 제곱이라는 정리, 이웃한 삼각수의 제곱의 차로 하는 귀납 증명, 세제곱을 연속한 홀수의 묶음으로 쓰는 셈, 격자의 직사각형 Tₙ² 개
 - [완전 셔플](faro-shuffle.md): 카드를 반으로 나눠 번갈아 끼우면 자리가 두 배의 나머지로 옮겨 가서, 처음 순서로 돌아오는 횟수가 2 의 위수다. 52 장은 바깥 셔플 8 번, 안쪽 셔플 52 번, 이진수로 맨 위 카드 옮기기. 대칭군(추상대수 개관)과 Fermat 소정리와 Euler 정리(정수론 개관)를 먼저 읽는다
 - [Gilbreath 섞기](gilbreath-shuffle.md): 위의 몇 장을 내려놓아 뒤집은 더미와 남은 묶음을 riffle 섞기로 합치면, 번갈아 놓인 두 색이 두 장씩 짝을 이룬다. 앞부분이 모두 연이은 수인 순열 2ⁿ⁻¹ 개. 대칭군(추상대수 개관)을 먼저 읽는다
+- [읽고 말하기 수열](look-and-say-sequence.md): 앞 항의 숫자를 "몇 개의 무엇" 으로 읽어 다음 항을 만드는 수열, 1 에서 시작하면 숫자가 1, 2, 3 뿐인 까닭, 92 원소로 갈라지는 우주론 정리, 길이 증가율인 Conway 상수 1.3035…. Perron–Frobenius 정리(선형대수 개관)를 먼저 읽는다
 - [생성함수](generating-functions.md): 수열을 멱급수의 계수로 두어 점화식을 함수의 식으로 바꾼다
   - [Catalan 수](catalan-numbers.md): 괄호 배열, 이진트리, 다각형의 삼각분할을 한꺼번에 세는 수열
+    - [Conway–Coxeter 프리즈](conway-coxeter-friezes.md): 끝 줄이 1 이고 마름모마다 ad − bc = 1 인 양의 정수 띠, 다각형 삼각분할의 꼭짓점별 삼각형 수로 시작한 띠만 닫힌다는 Conway–Coxeter 정리, quiddity 수열의 합 3n − 6, 주기와 미끄럼 대칭
   - [Lagrange 반전 공식](lagrange-inversion.md): $w=z\varphi(w)$ 의 해의 계수를 $\varphi$ 의 거듭제곱에서 읽는 공식
   - [Laplace 방법](laplace-method.md): 적분의 점근을 최대점 근처의 Gauss 근사로 구하는 방법
   - [Sicherman 주사위](sicherman-dice.md): 면이 1, 2, 2, 3, 3, 4 와 1, 3, 4, 5, 6, 8 인 주사위 한 쌍이 보통 주사위와 같은 합의 분포를 내는 까닭, 생성다항식 x(1 + x)(1 + x + x²)(1 − x + x²) 의 인수를 두 주사위에 나누는 방법이 둘뿐인 것

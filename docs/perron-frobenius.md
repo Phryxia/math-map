@@ -121,5 +121,6 @@ $x$ 를 전부 1 인 벡터로 두면 $Ax$ 의 $i$ 번째 성분이 $r_i$ 이므
 - [고정 각의 등각 직선](equiangular-lines-fixed-angle.md)
 - [Leslie 행렬](leslie-matrices.md)
 - [다형 분지과정](multitype-branching-processes.md)
+- [읽고 말하기 수열](look-and-say-sequence.md)
 
 #linear_algebra #graph_theory #probability
