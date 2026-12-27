@@ -89,6 +89,6 @@ $\lambda$ 는 차수 $71$ 인 대수적 수이고, 정수 계수 $71$ 차 다항
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Kolakoski 수열](kolakoski-sequence.md)
 
 #combinatorics #linear_algebra
