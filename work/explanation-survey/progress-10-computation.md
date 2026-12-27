@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 204 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 214 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -212,6 +212,16 @@
 | johnson-lindenstrauss-lemma | 수치와 합집합 상한을 다시 계산해 맞음, 고칠 것 없음 |
 | pcp-theorem | 증명자 이름과 연도를 빼고 진술로 바꿈, 겹친 문장을 뺌, 조합적 증명의 반복 횟수를 넣음 |
 | holant-problems | 저자 이름 문장 둘을 진술로 바꿈 |
+| polygon-triangulation | 이름 괄호와 제안자 문장을 진술로 바꾸고 각주 위치를 맞춤, 쌍대 그래프가 트리인 까닭을 넣음 |
+| art-gallery-theorem | 이름 괄호와 증명자 문장을 뺌, 하한이 3 의 배수가 아닌 n 에서도 나오는 방법을 넣음 |
+| orthogonal-art-gallery-theorem | 이름 괄호를 뺌, 사각형 쌍대 그래프가 트리인 까닭을 넣음 |
+| gaussian-quadrature | 두 번째 본문 링크를 뺌, 각주 위치와 목록의 빈 줄을 맞춤, 수치는 다시 확인해 맞음 |
+| jenkins-traub-algorithm | 저자 이름 문장 셋을 진술로 바꾸고 각주 위치를 맞춤, 추정값과 오차 수치는 다시 계산해 맞음 |
+| pratt-certificate | 증명자와 연도 문장, 표의 이름과 연도를 빼고 부류와 방법만 남김 |
+| primal-dual-method | 저자 이름 문장 넷을 진술로 바꿈, 쉼표 앞 공백을 고침 |
+| facility-location | 증명자 문장 다섯을 진술로 바꿈, 비용 계산을 문장으로 풀어 씀 |
+| k-median | 증명자 문장 여섯과 처음으로 라는 연혁을 뺌, 5 배가 국소 탐색 정리의 p=1 경우임을 밝힘 |
+| razborov-smolensky | 이름 괄호와 연혁 문장 둘을 진술로 바꿈 |
 
 ## 남긴 문제
 
