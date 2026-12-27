@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 194 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 204 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -202,6 +202,16 @@
 | lp-rounding | 증명자 문장 둘을 뺌, 반정수성의 증명을 극점의 정의로 풀어 씀, 집합 덮개 실패 확률의 합집합 상한을 넣음 |
 | lp-type-problems | 제안자와 증명자 문장 셋을 진술로 바꾸고 각주 위치를 맞춤 |
 | clarkson-algorithm | 저자 이름 문장 넷을 진술로 바꾸고 각주 위치를 맞춤, 두 번째 본문 링크를 뺌 |
+| barvinok-algorithm | 각주 위치를 맞춤, 짧은 벡터를 평행체 안에서 찾는다고 고치고 연분수는 평면의 경우로 옮김 |
+| interval-scheduling | 최적성 증명에 끝 시각 부등식을 넣음 |
+| bairstow-method | 각주 위치를 맞춤, 수치는 다시 계산해 맞음 |
+| durand-kerner-method | 수렴 거리 수치를 다시 계산해 고침, Newton 걸음과 같아지는 선형계를 풀어 씀 |
+| aberth-method | 각주 위치를 맞춤, 도함수를 1 로 놓아도 되는 까닭을 넣음 |
+| interval-arithmetic | 컴퓨터 증명 줄의 사람 이름을 뺌 |
+| laguerre-method | 각주 위치를 맞춤, 삼차 수렴의 증명 요지를 흩어진 정도의 양으로 풀어 씀 |
+| johnson-lindenstrauss-lemma | 수치와 합집합 상한을 다시 계산해 맞음, 고칠 것 없음 |
+| pcp-theorem | 증명자 이름과 연도를 빼고 진술로 바꿈, 겹친 문장을 뺌, 조합적 증명의 반복 횟수를 넣음 |
+| holant-problems | 저자 이름 문장 둘을 진술로 바꿈 |
 
 ## 남긴 문제
 
