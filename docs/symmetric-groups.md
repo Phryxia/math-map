@@ -114,5 +114,6 @@ $\tau(a_1\ \cdots\ a_k)\tau^{-1}=(\tau(a_1)\ \cdots\ \tau(a_k))$ 이다. 켤레�
 - [Fisher–Yates 셔플](fisher-yates-shuffle.md)
 - [완전 셔플](faro-shuffle.md)
 - [Gilbreath 섞기](gilbreath-shuffle.md)
+- [100 죄수 문제](hundred-prisoners-problem.md)
 
 #group_theory #algebra #combinatorics
