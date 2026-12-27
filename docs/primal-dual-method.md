@@ -2,7 +2,7 @@
 
 # 개요
 
-**원시-쌍대 방법(primal-dual method)** 은 최적값의 하한을 만들면서 그 하한에 가까운 해를 함께 만드는 [근사 알고리즘](approximation-algorithms.md)의 설계 방법이다. 원소 $1$ 부터 $6$ 까지를 집합 $A=\lbrace 1,2,3\rbrace$ , $B=\lbrace 4,5,6\rbrace$ , $C=\lbrace 1,2,4,5\rbrace$ 로 덮을 때, 원소마다 값을 키우다가 어느 집합에 든 원소들의 값의 합이 그 집합의 비용에 닿으면 그 집합을 덮개에 넣는다. 원소들에 준 값의 합은 어떤 덮개의 비용보다도 크지 않으므로 최적값의 하한이고, 고른 덮개의 비용을 이 하한과 비교해 근사비를 증명한다.
+**원시-쌍대 방법(primal-dual method)** 은 최적값의 하한을 만들면서 그 하한에 가까운 해를 함께 만드는 [근사 알고리즘](approximation-algorithms.md)의 설계 방법이다. 원소 $1$ 부터 $6$ 까지를 집합 $A=\lbrace 1,2,3\rbrace$, $B=\lbrace 4,5,6\rbrace$, $C=\lbrace 1,2,4,5\rbrace$ 로 덮을 때, 원소마다 값을 키우다가 어느 집합에 든 원소들의 값의 합이 그 집합의 비용에 닿으면 그 집합을 덮개에 넣는다. 원소들에 준 값의 합은 어떤 덮개의 비용보다도 크지 않으므로 최적값의 하한이고, 고른 덮개의 비용을 이 하한과 비교해 근사비를 증명한다.
 
 # 직관
 
@@ -49,7 +49,7 @@ $x$ 가 정수 원시 가능해, $y$ 가 쌍대 가능해이고 다음 두 조�
 
 ## 집합 덮개의 빈도 근사
 
-R. Bar-Yehuda 와 S. Even 에 따르면, 원소마다 그 원소를 포함하는 집합의 수인 빈도(frequency)가 $f$ 이하이면 원시-쌍대 알고리즘의 덮개 비용은 $f\cdot\mathrm{OPT}$ 이하다[^1].
+원소마다 그 원소를 포함하는 집합의 수인 빈도(frequency)가 $f$ 이하이면 원시-쌍대 알고리즘의 덮개 비용은 $f\cdot\mathrm{OPT}$ 이하다[^1].
 
 원소 $e$ 의 원시 제약 $(Ax)\_e$ 는 $e$ 를 덮는 고른 집합의 수이고 $f$ 이하다. 완화된 상보 여유에 $\alpha=f$ 를 넣는다. $f=2$ 인 정점 덮개에서는 가중 2-근사가 되고, 간선을 하나씩 보며 두 끝점의 남은 비용 가운데 작은 쪽만큼 양쪽에서 빼는 선형 시간 알고리즘이 된다.
 
@@ -57,13 +57,13 @@ R. Bar-Yehuda 와 S. Even 에 따르면, 원소마다 그 원소를 포함하는
 
 그래프의 정점 쌍 $(s_i,t_i)$ 들이 주어지고, 각 쌍을 잇는 간선 집합 가운데 비용이 가장 작은 것을 찾는 문제가 **Steiner 숲 문제(Steiner forest problem)** 다. 원시 제약은 $s_i$ 와 $t_i$ 를 가르는 정점 집합 $S$ 마다 $S$ 를 떠나는 간선을 하나 이상 고르라는 것이다.
 
-A. Agrawal, P. Klein, R. Ravi 와 M. X. Goemans, D. P. Williamson 에 따르면, 아직 쌍이 이어지지 않은 연결 성분의 쌍대 변수를 모두 같은 속도로 키우고, 끝에 불필요한 간선을 넣은 순서의 역순으로 지우는 역삭제(reverse delete)를 하면 비용이 $2\cdot\mathrm{OPT}$ 이하다[^2][^3].
+아직 쌍이 이어지지 않은 연결 성분의 쌍대 변수를 모두 같은 속도로 키우고, 끝에 불필요한 간선을 넣은 순서의 역순으로 지우는 역삭제(reverse delete)를 하면 비용이 $2\cdot\mathrm{OPT}$ 이하다[^2][^3].
 
 역순으로 지운 뒤에는 각 단계의 활성 성분들이 고른 간선을 평균 2 개 미만 가로지른다. 쌍대 변수를 함께 키우므로 이 평균이 단계마다의 $\alpha$ 로 들어간다. 지우는 단계가 없으면 하나의 성분이 고른 간선을 많이 가로질러 $\alpha$ 가 커진다.
 
 ## 시설 배치
 
-시설을 열 비용과 고객을 시설에 잇는 비용의 합을 최소화하는 [시설 배치 문제](facility-location.md)에서 연결 비용이 [거리 공간](metric-spaces.md)을 이루면, 원시-쌍대 방법이 3-근사를 준다(Jain–Vazirani)[^4]. 고객마다 쌍대 변수를 키우되 시설 하나에 대한 기여를 합해 그 시설의 개설 비용에 닿으면 연다.
+시설을 열 비용과 고객을 시설에 잇는 비용의 합을 최소화하는 [시설 배치 문제](facility-location.md)에서 연결 비용이 [거리 공간](metric-spaces.md)을 이루면, 원시-쌍대 방법이 3-근사를 준다[^4]. 고객마다 쌍대 변수를 키우되 시설 하나에 대한 기여를 합해 그 시설의 개설 비용에 닿으면 연다.
 
 ## 정확한 원시-쌍대 알고리즘
 
@@ -73,7 +73,7 @@ A. Agrawal, P. Klein, R. Ravi 와 M. X. Goemans, D. P. Williamson 에 따르면,
 
 - 집합 덮개 문제와 정점 덮개의 가중 근사. 빈도 근사가 선형계획을 풀지 않는 선형 시간 알고리즘이 된다.
 - 네트워크 설계. Steiner 숲, [Steiner 나무](steiner-tree-problem.md), 일반화 Steiner 망, 최소 비용 연결 문제의 2-근사와 그 변형이 쌍대 변수의 동시 증가와 역삭제로 증명된다.
-- [Lagrange 쌍대성](lagrange-duality.md)과의 결합. Jain–Vazirani 는 시설 배치의 원시-쌍대 알고리즘을 Lagrange 완화 안에서 써서 [k-중앙값 문제](k-median.md)의 상수 근사를 얻었다[^4].
+- [Lagrange 쌍대성](lagrange-duality.md)과의 결합. 시설 배치의 원시-쌍대 알고리즘을 Lagrange 완화 안에서 쓰면 [k-중앙값 문제](k-median.md)의 상수 근사가 나온다[^4].
 
 [^1]: R. Bar-Yehuda, S. Even, "A linear-time approximation algorithm for the weighted vertex cover problem", Journal of Algorithms 2 (1981), 198–203.
 [^2]: A. Agrawal, P. Klein, R. Ravi, "When trees collide: an approximation algorithm for the generalized Steiner problem on networks", SIAM Journal on Computing 24 (1995), 440–456.

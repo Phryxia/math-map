@@ -42,7 +42,7 @@ $$
 
 ## 세 단계
 
-Jenkins–Traub 알고리즘은 이동을 정하는 방법이 다른 세 단계로 근 하나를 찾는다.[^1]
+Jenkins–Traub 알고리즘은 이동을 정하는 방법이 다른 세 단계로 근 하나를 찾는다[^1].
 
 1. **이동 없는 단계(no-shift stage).** $s_\lambda=0$ 으로 $H$ 다항식을 $M$ 번 만든다. 보통 $M=5$ 다.
 2. **고정 이동 단계(fixed-shift stage).** 절댓값이 $\beta$ 인 점 $s$ 를 하나 골라 $s_\lambda=s$ 로 고정하고, 걸음마다 근의 추정값 $t_\lambda=s-p(s)/\bar H^{(\lambda+1)}(s)$ 을 계산한다. $p(z)=\sum_ka_kz^k$ 일 때 $\beta$ 는 다음 다항식의 양근이다.
@@ -139,7 +139,7 @@ $c_1$ 만 남으면 오른쪽은 $\alpha_1$ 이다.
 
 차수가 $n$ 보다 작은 다항식의 공간에서, 다항식에 $z$ 를 곱하고 $p$ 로 나눈 나머지를 취하는 사상을 $A$ 라 한다. 이 사상을 단항식 기저로 적은 행렬은 [유리 표준형](rational-canonical-form.md)에서 정의하는 $p$ 의 동반행렬이다. $zP_i=\alpha_iP_i+p$ 이므로 $P_i$ 는 $A$ 의 고윳값 $\alpha_i$ 에 대한 고유벡터다.
 
-점화식의 결과에 $z-s$ 를 곱하면 $H$ 와 $p$ 의 상수배만큼 다르므로, $p$ 로 나눈 나머지로는 $(A-sI)H^{(\lambda+1)}=H^{(\lambda)}$ 이다. 그래서 고정 이동 단계는 동반행렬에 대한 이동 역반복이고([거듭제곱법](power-iteration.md)), 이동 없는 단계는 이동 $0$ 의 역반복이다. 가변 이동 단계는 이동을 걸음마다 고윳값의 추정값으로 바꾸므로 [Rayleigh 몫](rayleigh-quotient.md) 반복과 같은 꼴이다. Jenkins 와 Traub 은 이것을 일반화된 Rayleigh 반복(generalized Rayleigh iteration)이라 불렀다.[^1]
+점화식의 결과에 $z-s$ 를 곱하면 $H$ 와 $p$ 의 상수배만큼 다르므로, $p$ 로 나눈 나머지로는 $(A-sI)H^{(\lambda+1)}=H^{(\lambda)}$ 이다. 그래서 고정 이동 단계는 동반행렬에 대한 이동 역반복이고([거듭제곱법](power-iteration.md)), 이동 없는 단계는 이동 $0$ 의 역반복이다. 가변 이동 단계는 이동을 걸음마다 고윳값의 추정값으로 바꾸므로 [Rayleigh 몫](rayleigh-quotient.md) 반복과 같은 꼴이다. 이 반복을 일반화된 Rayleigh 반복(generalized Rayleigh iteration)이라 부른다[^1].
 
 ## 고정 이동 단계의 수렴
 
@@ -155,7 +155,7 @@ $$
 
 ## 가변 이동 단계의 수렴
 
-정리. 고정 이동 단계가 위 정리의 조건 아래 충분히 오래 계속되었으면, 가변 이동 단계의 $s_\lambda$ 는 $\alpha_1$ 로 수렴하고 그 차수는 $1+\varphi\approx2.62$ 이상이다. $\varphi=(1+\sqrt5)/2$ 다.[^1]
+정리. 고정 이동 단계가 위 정리의 조건 아래 충분히 오래 계속되었으면, 가변 이동 단계의 $s_\lambda$ 는 $\alpha_1$ 로 수렴하고 그 차수는 $1+\varphi\approx2.62$ 이상이다. $\varphi=(1+\sqrt5)/2$ 다[^1].
 
 정의 절의 예에서 오차 $5.5\times10^{-4}$ 이 한 걸음 뒤 $4.5\times10^{-10}$ 이다. 차수 $2$ 이면 $10^{-7}$ 크기여야 하므로 이차 수렴보다 빠르다.
 
@@ -165,9 +165,9 @@ $$
 
 # 활용
 
-- 범용 다항식 근 찾기. Jenkins 와 Traub 의 복소 계수 구현 CPOLY 와 Jenkins 의 실수 계수 구현 RPOLY 가 ACM(Association for Computing Machinery) 알고리즘으로 발표되었다.[^2] Numerical Recipes 는 이것을 블랙박스 다항식 근 찾기의 사실상 표준으로 소개한다.[^3]
+- 범용 다항식 근 찾기. 복소 계수 구현 CPOLY 와 실수 계수 구현 RPOLY 가 ACM(Association for Computing Machinery) 알고리즘으로 나와 있다[^2]. Numerical Recipes 는 이것을 블랙박스 다항식 근 찾기의 사실상 표준으로 소개한다[^3].
 - 실수 계수 다항식. RPOLY 는 복소수 근의 켤레 쌍을 실수 이차 인수로 찾는다. 셋째 단계에서 이동 하나 대신 이차식 $z^2+uz+v$ 를 이동으로 쓰고, $u$, $v$ 를 실수 계산만으로 고친다. 같은 목적의 [Bairstow 법](bairstow-method.md)과 달리 초깃값을 따로 정하지 않는다.
-- 다른 근 찾기 방법과의 분담. 한 걸음이 조립제법 몇 번이라 $O(n)$ 연산이다. 동반행렬에 [QR 알고리즘](qr-algorithm.md)을 쓰면 모든 근을 $O(n^3)$ 연산으로 함께 얻는다. [Laguerre 법](laguerre-method.md)도 근을 하나씩 찾고 수축하지만 초깃값에 따라 어느 근으로 갈지 정해지고, [Durand–Kerner 법](durand-kerner-method.md)은 수축 없이 모든 근을 동시에 고친다.
+- 다른 근 찾기 방법과의 차이. 이 알고리즘은 한 걸음이 조립제법 몇 번이라 $O(n)$ 연산이다. 동반행렬에 [QR 알고리즘](qr-algorithm.md)을 쓰면 모든 근을 $O(n^3)$ 연산으로 함께 얻는다. [Laguerre 법](laguerre-method.md)도 근을 하나씩 찾고 수축하지만 초깃값에 따라 어느 근으로 갈지 정해지고, [Durand–Kerner 법](durand-kerner-method.md)은 수축 없이 모든 근을 동시에 고친다.
 
 [^1]: M. A. Jenkins, J. F. Traub, A three-stage variable-shift iteration for polynomial zeros and its relation to generalized Rayleigh iteration, Numerische Mathematik 14 (1970), 252–263.
 [^2]: M. A. Jenkins, J. F. Traub, Algorithm 419: Zeros of a complex polynomial, Communications of the ACM 15 (1972), 97–99. M. A. Jenkins, Algorithm 493: Zeros of a real polynomial, ACM Transactions on Mathematical Software 1 (1975), 178–189.

@@ -42,7 +42,7 @@ function verifyPratt(cert) {
 
 ## Lucas 판정
 
-정리(Lucas). 정수 $n\ge 3$ 이 소수인 것은 다음을 만족하는 $a$ 가 있는 것과 동치다.
+정리. 정수 $n\ge 3$ 이 소수인 것은 다음을 만족하는 $a$ 가 있는 것과 동치다.
 
 $$
 a^{n-1}\equiv 1\pmod n,\qquad a^{(n-1)/q}\not\equiv 1\pmod n\quad(q\mid n-1\text{ 인 모든 소수 }q)
@@ -66,14 +66,14 @@ $$
 
 ## 소수 판정의 복잡도
 
-합성수는 약수 하나가 짧은 증거이므로 소수 판정은 처음부터 coNP(complement of NP)에 속한다. V. Pratt 는 1975 년 이 증명서로 소수 판정이 NP(nondeterministic polynomial time)에도 속해 $\mathrm{NP}\cap\mathrm{coNP}$ 에 든다는 것을 보였다[^1]. [P 대 NP 문제](p-np.md)의 부류로 소수 판정의 위치를 정한 첫 결과다.
+합성수는 약수 하나가 짧은 증거이므로 소수 판정은 처음부터 coNP(complement of NP)에 속한다. 이 증명서가 있으므로 소수 판정은 NP(nondeterministic polynomial time)에도 속해 $\mathrm{NP}\cap\mathrm{coNP}$ 에 든다[^1]. [P 대 NP 문제](p-np.md)의 부류로 소수 판정의 위치를 적으면 다음과 같다.
 
-| 결과 | 부류 | 방법 |
-| --- | --- | --- |
-| Pratt (1975) | $\mathrm{NP}\cap\mathrm{coNP}$ | [원시근](primitive-roots.md)과 $p-1$ 의 인수분해 |
-| Solovay–Strassen, Rabin (1977–1980) | $\mathrm{coRP}$ | 무작위 밑의 판정 |
-| Adleman–Huang (1992) | $\mathrm{ZPP}$ | 초타원곡선 위의 소수 증명 |
-| Agrawal–Kayal–Saxena (2002) | $\mathrm{P}$ | 다항식 합동 |
+| 부류 | 방법 |
+| --- | --- |
+| $\mathrm{NP}\cap\mathrm{coNP}$ | [원시근](primitive-roots.md)과 $p-1$ 의 인수분해로 만든 이 증명서 |
+| $\mathrm{coRP}$ | 무작위 밑의 판정 |
+| $\mathrm{ZPP}$ | 초타원곡선 위의 소수 증명 |
+| $\mathrm{P}$ | 다항식 합동 |
 
 [Miller–Rabin 판정](miller-rabin-test.md)이 합성수 판정을 무작위 다항식 시간 부류 RP(randomized polynomial time)에 넣어 소수 판정이 그 여집합 부류 coRP 에 들고, [타원곡선](elliptic-curves.md)을 쓴 방법이 오류 없는 기대 다항시간 부류 ZPP(zero-error probabilistic polynomial time)에 넣고, [AKS 소수 판정법](aks-primality-test.md)(Agrawal–Kayal–Saxena)이 결정론적 다항식 시간 부류 P 에 넣었다.
 
@@ -83,8 +83,8 @@ $$
 
 # 활용
 
-- 복잡도 부류의 예. $\mathrm{NP}\cap\mathrm{coNP}$ 에 속하지만 P 에 속하는지 오랫동안 알려지지 않은 문제의 대표였고, 2002 년 AKS 판정으로 P 에 든다는 것이 증명되었다.
-- 소수 생성과 증명. 소수 $q$ 에서 시작해 $n=2kq+1$ 꼴의 수를 시험하면 $n-1$ 의 큰 소인수 $q$ 를 아는 채로 Pocklington 판정을 쓸 수 있다. 이것을 되풀이해 증명서와 함께 큰 소수를 만드는 방법이 Maurer 의 소수 생성 알고리즘이다.[^2]
+- 복잡도 부류의 예. 소수 판정은 이 증명서만으로 $\mathrm{NP}\cap\mathrm{coNP}$ 에 들고, P 에 든다는 것은 AKS 판정이 보인다. $\mathrm{NP}\cap\mathrm{coNP}$ 의 문제가 P 에 드는지를 묻는 예로 쓰인다.
+- 소수 생성과 증명. 소수 $q$ 에서 시작해 $n=2kq+1$ 꼴의 수를 시험하면 $n-1$ 의 큰 소인수 $q$ 를 아는 채로 Pocklington 판정을 쓸 수 있다. 이것을 되풀이하면 증명서와 함께 큰 소수를 만든다[^2].
 
 [^1]: V. R. Pratt, "Every prime has a succinct certificate", *SIAM Journal on Computing* 4 (1975), 214–220.
 [^2]: U. M. Maurer, "Fast generation of prime numbers and secure public-key cryptographic parameters", *Journal of Cryptology* 8 (1995), 123–155.

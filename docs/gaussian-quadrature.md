@@ -16,7 +16,7 @@ $$
 
 에서 $w=1$ 과 $t=1/\sqrt3$ 이다. 홀수 거듭제곱은 대칭성으로 양변이 모두 $0$ 이므로 $x^3$ 까지 정확하다.
 
-미지수는 노드 $n$ 개와 가중치 $n$ 개로 $2n$ 개이고, 차수 $2n-1$ 이하의 다항식 공간도 $2n$ 차원이다. 그래서 노드 $n$ 개로 차수 $2n-1$ 까지 맞추는 공식을 찾는다. 위의 $t=1/\sqrt3$ 은 [직교다항식](orthogonal-polynomials.md)의 하나인 [Legendre 다항식](legendre-polynomials.md) $p_2(x)=x^2-\tfrac13$ 의 영점이고, 노드 $n$ 개의 공식도 $n$ 차 직교다항식의 영점에 노드를 둔다.
+미지수는 노드 $n$ 개와 가중치 $n$ 개로 $2n$ 개이고, 차수 $2n-1$ 이하의 다항식 공간도 $2n$ 차원이다. 그래서 노드 $n$ 개로 차수 $2n-1$ 까지 맞추는 공식을 찾는다. 위의 $t=1/\sqrt3$ 은 직교다항식의 하나인 [Legendre 다항식](legendre-polynomials.md) $p_2(x)=x^2-\tfrac13$ 의 영점이고, 노드 $n$ 개의 공식도 $n$ 차 직교다항식의 영점에 노드를 둔다.
 
 # 정의
 
@@ -68,7 +68,7 @@ $f=\ell_i^2$ 는 차수 $2n-2$ 이므로 공식이 정확하고, 좌변이 양�
 
 ## Gauss–Radau 구적과 Gauss–Lobatto 구적
 
-$\lbrack -1,1\rbrack$, $w=1$ 에서 노드 하나를 끝점 $1$ 에 고정하고 나머지 $n-1$ 개를 고르면 정확도 차수 $2n-2$ 까지 얻는다. 이 공식을 **Gauss–Radau 구적(Gauss–Radau quadrature)** 이라 하고, $P_k$ 를 $P_k(1)=1$ 로 맞춘 Legendre 다항식이라 하면 노드는 $P_n-P\_{n-1}$ 의 영점이다. 두 끝점 $\pm 1$ 을 모두 고정하고 나머지 $n-2$ 개를 $P'\_{n-1}$ 의 영점에 두면 정확도 차수 $2n-3$ 이고, 이 공식을 **Gauss–Lobatto 구적(Gauss–Lobatto quadrature)** 이라 한다.[^2]
+$\lbrack -1,1\rbrack$, $w=1$ 에서 노드 하나를 끝점 $1$ 에 고정하고 나머지 $n-1$ 개를 고르면 정확도 차수 $2n-2$ 까지 얻는다. 이 공식을 **Gauss–Radau 구적(Gauss–Radau quadrature)** 이라 하고, $P_k$ 를 $P_k(1)=1$ 로 맞춘 Legendre 다항식이라 하면 노드는 $P_n-P\_{n-1}$ 의 영점이다. 두 끝점 $\pm 1$ 을 모두 고정하고 나머지 $n-2$ 개를 $P'\_{n-1}$ 의 영점에 두면 정확도 차수 $2n-3$ 이고, 이 공식을 **Gauss–Lobatto 구적(Gauss–Lobatto quadrature)** 이라 한다[^2].
 
 $n=2$ 인 Gauss–Radau 구적은 노드가 $-\tfrac13$, $1$ 이고 가중치가 $\tfrac32$, $\tfrac12$ 다. $1$, $x$, $x^2$ 를 넣으면 양변이 각각 $2$, $0$, $\tfrac23$ 으로 같다. $n=3$ 인 Gauss–Lobatto 구적은 노드가 $-1$, $0$, $1$ 이고 가중치가 $\tfrac13$, $\tfrac43$, $\tfrac13$ 이라 Simpson 공식과 같다.
 
@@ -108,7 +108,6 @@ $$
 - [유한요소법](finite-element-method.md)의 요소 적분. 기저함수의 곱이 다항식이라 차수를 알고 있으므로, 그 차수를 정확히 적분하는 최소 노드 수를 Gauss 구적으로 고른다.
 - 가중함수에 특이성이 있는 적분. $(1-x^2)^{-1/2}$ 나 $x^\alpha e^{-x}$ 를 가중함수로 흡수하면 특이점이 노드 선택에 들어가므로 변수변환 없이 적분한다.
 - [확률변수](random-variables.md)의 모멘트 계산. 분포의 가중함수에 딸린 직교다항식을 쓰면 적은 노드로 기댓값 적분을 대신하고, 노드와 가중치가 모멘트를 정해진 차수까지 보존한다.
-
 - [상미분방정식](ordinary-differential-equations.md)의 [배치 Runge–Kutta 방법](collocation-runge-kutta-methods.md). 배치점을 Gauss, Gauss–Radau, Gauss–Lobatto 구적의 노드에 두면 각각 Gauss 방법, Radau IIA 방법, Lobatto IIIA 방법이고, 방법의 차수가 구적의 정확도 차수보다 $1$ 크다.
 
 [^1]: G. Golub, J. Welsch, "Calculation of Gauss quadrature rules", Math. Comp. 23 (1969), 221–230.
