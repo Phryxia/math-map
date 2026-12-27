@@ -52,7 +52,7 @@ $$
 f(P;z) = \sum\_{v\in V} f(K_v;z)
 $$
 
-이다. $K_v=v+\mathrm{cone}(P-v)$ 는 $v$ 에서 $P$ 를 본 접뿔(tangent cone)이다.[^1] 구간 $\lbrack 0,N\rbrack$ 에서는 $K\_0=\lbrack 0,\infty)$ 와 $K\_N=(-\infty,N\rbrack$ 이고
+이다. $K_v=v+\mathrm{cone}(P-v)$ 는 $v$ 에서 $P$ 를 본 접뿔(tangent cone)이다[^1]. 구간 $\lbrack 0,N\rbrack$ 에서는 $K\_0=\lbrack 0,\infty)$ 와 $K\_N=(-\infty,N\rbrack$ 이고
 
 $$
 \frac{1}{1-z}+\frac{z^N}{1-z^{-1}}=\frac{1}{1-z}-\frac{z^{N+1}}{1-z}=\frac{1-z^{N+1}}{1-z}
@@ -75,9 +75,9 @@ $$
 
 ## 뿔 분해의 깊이
 
-Barvinok 의 정리에 따르면 차원 $n$ 이 고정될 때 유리 뿔 $C$ 를 단일모듈 뿔들의 부호 있는 합으로 분해하는 알고리즘이 있고, 생성되는 뿔의 개수가 $C$ 의 생성벡터를 적는 비트 수의 다항식 이하다.[^2]
+Barvinok 의 정리에 따르면 차원 $n$ 이 고정될 때 유리 뿔 $C$ 를 단일모듈 뿔들의 부호 있는 합으로 분해하는 알고리즘이 있고, 생성되는 뿔의 개수가 $C$ 의 생성벡터를 적는 비트 수의 다항식 이하다[^2].
 
-증명의 요지는 행렬식의 크기를 줄이는 재귀다. 생성벡터 [행렬](matrices.md)의 행렬식 절댓값이 $D$ 인 뿔에서, [연분수](continued-fractions.md)로 짧은 격자벡터 $w$ 를 하나 찾아 그것을 생성벡터 하나와 바꾼 뿔 $n$ 개를 만들면 각 행렬식이 $D^{1-1/n}$ 규모로 떨어진다. 재귀의 깊이가 $\log\log D$ 규모이고 각 단계가 $n$ 갈래이므로 뿔의 총 개수는 $n^{O(\log\log D)}=(\log D)^{O(\log n)}$ 이고, $n$ 이 고정되면 $\log D$ 의 다항식이다. 짧은 벡터를 찾는 데 LLL(Lenstra–Lenstra–Lovász) 축소를 쓰며, 고정 차원에서는 [최단벡터 문제](shortest-vector-problem.md)를 정확히 푸는 것도 다항시간이다.
+증명의 요지는 행렬식의 크기를 줄이는 재귀다. 생성벡터 [행렬](matrices.md)의 행렬식 절댓값이 $D$ 인 뿔에서, 뿔의 생성벡터들로 만든 평행체 안의 짧은 격자벡터 $w$ 를 하나 찾아 그것을 생성벡터 하나와 바꾼 뿔 $n$ 개를 만들면 각 행렬식이 $D^{1-1/n}$ 규모로 떨어진다. 재귀의 깊이가 $\log\log D$ 규모이고 각 단계가 $n$ 갈래이므로 뿔의 총 개수는 $n^{O(\log\log D)}=(\log D)^{O(\log n)}$ 이고, $n$ 이 고정되면 $\log D$ 의 다항식이다. 짧은 벡터를 찾는 데 LLL(Lenstra–Lenstra–Lovász) 축소를 쓰며, 평면에서는 [연분수](continued-fractions.md)가 같은 일을 한다. 또 고정 차원에서는 [최단벡터 문제](shortest-vector-problem.md)를 정확히 푸는 것도 다항시간이다.
 
 ## 시간 복잡도
 

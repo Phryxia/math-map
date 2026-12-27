@@ -54,7 +54,7 @@ $$
 
 ## Holant 정리
 
-$T$ 를 가역 $2\times 2$ 행렬이라 한다. 왼쪽 signature $f$ 를 길이 $2^k$ 인 행벡터로 보아 $fT^{\otimes k}$ 로, 오른쪽 signature $g$ 를 열벡터로 보아 $(T^{-1})^{\otimes k}g$ 로 바꾸어도 Holant 값은 같다. 이를 Valiant 의 **Holant 정리(Holant theorem)** 라 한다[^1].
+$T$ 를 가역 $2\times 2$ 행렬이라 한다. 왼쪽 signature $f$ 를 길이 $2^k$ 인 행벡터로 보아 $fT^{\otimes k}$ 로, 오른쪽 signature $g$ 를 열벡터로 보아 $(T^{-1})^{\otimes k}g$ 로 바꾸어도 Holant 값은 같다. 이를 **Holant 정리(Holant theorem)** 라 한다[^1].
 
 증명의 요지. 이분 그래프의 Holant 값은 변마다 왼쪽 끝의 첨자와 오른쪽 끝의 첨자를 맞추어 더한 텐서 축약이다. 변마다 $TT^{-1}=I$ 를 끼워 넣으면 값이 바뀌지 않고, $T$ 를 왼쪽 signature 에, $T^{-1}$ 을 오른쪽 signature 에 묶으면 위의 두 signature 가 된다.
 
@@ -84,7 +84,7 @@ $$
 
 ## 홀로그래픽 알고리즘
 
-Holant 정리의 $T$ 를 잘 골라 모든 signature 를 matchgate 의 signature 로 바꾼 뒤 평면 그래프의 완전 매칭 수를 세는 방법을 **홀로그래픽 알고리즘(holographic algorithm)** 이라 한다[^1]. Valiant 는 이 방법으로, 평면이고 각 변수가 부정 없이 두 번씩 나타나는 3CNF(conjunctive normal form) 식, 곧 리터럴 세 개짜리 절들의 논리곱의 만족 배정 수를 $7$ 로 나눈 나머지가 다항시간에 계산됨을 보였다. 같은 수를 $2$ 로 나눈 나머지를 구하는 문제는 ⊕P-완전이다[^1].
+Holant 정리의 $T$ 를 잘 골라 모든 signature 를 matchgate 의 signature 로 바꾼 뒤 평면 그래프의 완전 매칭 수를 세는 방법을 **홀로그래픽 알고리즘(holographic algorithm)** 이라 한다[^1]. 이 방법으로, 평면이고 각 변수가 부정 없이 두 번씩 나타나는 3CNF(conjunctive normal form) 식, 곧 리터럴 세 개짜리 절들의 논리곱의 만족 배정 수를 $7$ 로 나눈 나머지가 다항시간에 계산된다[^1]. 같은 수를 $2$ 로 나눈 나머지를 구하는 문제는 ⊕P-완전이다[^1].
 
 ## 이분법
 

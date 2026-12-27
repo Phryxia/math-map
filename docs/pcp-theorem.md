@@ -8,7 +8,7 @@
 
 # 직관
 
-절 $m$ 개로 된 3CNF 논리식에 변수 값을 동전 던지기로 주면, 한 절은 세 리터럴이 모두 거짓일 때만 거짓이므로 확률 $7/8$ 로 참이다. 그래서 평균 $\frac78 m$ 개의 절이 참이 된다. 이보다 나은 비율을 보장하는 다항시간 [근사 알고리즘](approximation-algorithms.md)이 있는지는 알고리즘을 설계해 보는 것만으로 알 수 없다. 없음을 보이려면 $\frac78$ 보다 나은 근사가 어떤 NP 문제를 정확히 푼다는 것을 보여야 한다.
+절 $m$ 개로 된 3CNF 논리식에 변수 값을 동전 던지기로 주면, 한 절은 세 리터럴이 모두 거짓일 때만 거짓이므로 확률 $7/8$ 로 참이다. 그래서 평균 $\frac78 m$ 개의 절이 참이 된다. 이보다 나은 비율을 보장하는 다항시간 [근사 알고리즘](approximation-algorithms.md)이 없음을 보이려면 $\frac78$ 보다 나은 근사가 어떤 NP 문제를 정확히 푼다는 것을 보여야 한다.
 
 보통의 NP 증명은 한 글자만 틀려도 무효이고, 그 한 글자를 찾으려면 전체를 읽어야 한다. 증명을 [오류정정부호](error-correcting-codes.md)로 다시 쓰면 달라진다. 두 부호어는 대부분의 자리에서 다르므로 증명이 조금이라도 틀리면 부호화된 증명은 아주 많은 자리에서 틀리고, 무작위로 몇 자리만 찍어도 드러난다.
 
@@ -41,7 +41,7 @@ $\mathrm{PCP}(R(n),Q(n))$ 은 이런 검증자가 있는 언어의 부류다. �
 
 ## PCP 정리
 
-정리(Arora–Safra, Arora–Lund–Motwani–Sudan–Szegedy). 다음이 성립한다. 1992 년에 증명되었다[^1].
+정리. 다음이 성립한다[^1].
 
 $$
 \mathrm{NP}=\mathrm{PCP}(\log n,\thinspace 1)
@@ -49,11 +49,11 @@ $$
 
 포함 $\supseteq$ 는 쉽다. 무작위 문자열이 $O(\log n)$ 비트뿐이라 가능한 $r$ 이 다항식 개이고 전부 돌리면 결정적 다항시간 검증이 된다. 정리의 내용은 반대 방향 $\subseteq$ 다. 이 정리는 $\mathrm{Gap}\text{-}\mathrm{CSP}\lbrack 1,\frac12\rbrack$ 가 NP-어렵다는 진술과 동치다.
 
-원래 증명은 대수적이다. 산술화로 3SAT 을 다항식 항등식 검사로 바꾸고, 저차 검사와 합 검사를 조합한 뒤 질의 수를 줄이는 합성 정리를 되풀이한다. 2007 년 I. Dinur 의 조합적 증명은 제약 그래프의 간극을 한 번에 두 배씩 키우는 연산을 $O(\log n)$ 번 되풀이해 상수 간극에 도달한다[^2].
+원래 증명은 대수적이다. 산술화로 3SAT 을 다항식 항등식 검사로 바꾸고, 저차 검사와 합 검사를 조합한 뒤 질의 수를 줄이는 합성 정리를 되풀이한다. 조합적 증명도 있다. 그 증명은 제약 그래프의 간극을 한 번에 두 배씩 키우는 연산을 $O(\log n)$ 번 되풀이해 상수 간극에 도달한다[^2]. 처음 간극이 $1/m$ 정도이므로, 두 배를 $O(\log m)$ 번 하면 상수가 된다.
 
-## Håstad 의 3 비트 검증자
+## 3 비트 검증자
 
-J. Håstad 는 완전성을 $1$ 에서 $1-\varepsilon$ 로 조금 양보하는 대신 건전성을 $\frac12+\varepsilon$ 까지 밀어 내리는 3 질의 검증자를 만들었다[^3]. 검사 형태는 배타적 논리합이다.
+완전성을 $1$ 에서 $1-\varepsilon$ 로 조금 양보하면 건전성을 $\frac12+\varepsilon$ 까지 내리는 3 질의 검증자가 있다[^3]. 검사 형태는 배타적 논리합이다.
 
 $$
 \pi\lbrack i\rbrack\oplus\pi\lbrack j\rbrack\oplus\pi\lbrack k\rbrack=b
@@ -65,10 +65,9 @@ MAX-3LIN(법 $2$ 선형방정식 최대 만족)에서 $\frac12+\varepsilon$ 근�
 
 PCP 정리만으로 최적 상수가 나오지 않는 문제가 있다. [최대 절단](max-cut.md) 문제(MAX-CUT)는 [반정부호 계획법](semidefinite-programming.md)의 Goemans–Williamson 알고리즘이 $\alpha_{GW}\approx0.878$ 을 주는데, PCP 만으로는 $16/17\approx0.941$ 아래로 하한을 내리지 못한다.
 
-S. Khot 의 [유일게임 추측](unique-games.md)(unique games conjecture)은 한 변수의 값이 다른 변수의 값을 유일하게 정하는 2 변수 제약으로 된 간극 문제가 임의의 $\varepsilon,\delta$ 에 대해 $\mathrm{Gap}[1-\varepsilon,\delta]$ 수준에서 NP-어렵다고 주장한다. 이 추측 아래에서 Goemans–Williamson 의 $0.878$ 이 최적이 되고, 넓은 종류의 제약충족 문제에서 기본 SDP(semidefinite programming) 완화가 최적 근사 알고리즘이 된다.
+[유일게임 추측](unique-games.md)(unique games conjecture)은 한 변수의 값이 다른 변수의 값을 유일하게 정하는 2 변수 제약으로 된 간극 문제가 임의의 $\varepsilon,\delta$ 에 대해 $\mathrm{Gap}\lbrack 1-\varepsilon,\delta\rbrack$ 수준에서 NP-어렵다고 주장한다. 이 추측 아래에서 Goemans–Williamson 의 $0.878$ 이 최적이 되고, 넓은 종류의 제약충족 문제에서 기본 SDP(semidefinite programming) 완화가 최적 근사 알고리즘이 된다.
 
-한 변수의 값이 다른 변수의 값을 두 가지로 제한하는 2 변수 제약의 간극 문제가 완전성을 $1$ 보다 작게 두면 NP-어렵다는 2-to-2 게임 정리(2-to-2 games theorem)는 S. Khot, D. Minzer, M. Safra 가 증명했다[^4].
-
+한 변수의 값이 다른 변수의 값을 두 가지로 제한하는 2 변수 제약의 간극 문제가 완전성을 $1$ 보다 작게 두면 NP-어렵다는 것이 2-to-2 게임 정리(2-to-2 games theorem)다[^4]. 유일게임 추측의 제약을 두 가지 값 허용으로 느슨하게 한 판본이 증명된 셈이다.
 
 ## 근사 가능성의 계층
 
@@ -93,7 +92,7 @@ PCP 정리 이후 NP-어려운 최적화 문제들이 근사 가능성에 따라
 
 ## 간극 증폭과 expander
 
-Dinur 증명[^2]의 주된 연산은 제약 그래프 $G$ 를 $t$ 거듭제곱해 길이 $t$ 경로를 제약 하나로 묶는 것이다. 그래프의 연결성이 나쁘면 간극이 증폭되지 않으므로 먼저 그래프를 [Expander 그래프](expander-graphs.md)(expander graph)로 만들어 [무작위 걷기](random-walks.md)가 빠르게 섞이게 한 뒤 거듭제곱한다. 알파벳이 커지므로 합성으로 다시 줄인다. 세 연산을 한 라운드로 묶어 $O(\log n)$ 번 돌리면 간극이 상수가 된다.
+조합적 증명[^2]의 주된 연산은 제약 그래프 $G$ 를 $t$ 거듭제곱해 길이 $t$ 경로를 제약 하나로 묶는 것이다. 그래프의 연결성이 나쁘면 간극이 증폭되지 않으므로 먼저 그래프를 [Expander 그래프](expander-graphs.md)(expander graph)로 만들어 [무작위 걷기](random-walks.md)가 빠르게 섞이게 한 뒤 거듭제곱한다. 알파벳이 커지므로 합성으로 다시 줄인다. 세 연산을 한 라운드로 묶어 $O(\log n)$ 번 돌리면 간극이 상수가 된다.
 
 이 증명에는 다항식이 등장하지 않고 expander 의 스펙트럼 간극이 그 자리를 대신한다.
 
