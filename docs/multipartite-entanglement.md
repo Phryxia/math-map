@@ -91,7 +91,7 @@ $$
 
 - 비국소성. 세 사람이 $\vert\mathrm{GHZ}\rangle$ 을 $X$ 나 $Y$ 로 측정하면 $XXX$, $XYY$, $YXY$, $YYX$ 의 측정값의 곱이 각각 $+1,-1,-1,-1$ 로 확률 $1$ 로 정해진다. 미리 정한 답 $x\_A,y\_A,\dots$ 로 이 넷을 맞추려면 네 곱을 모두 곱한 값이 $+1$ 이어야 하는데 요구된 값의 곱은 $-1$ 이다. [Bell 부등식](bell-inequality.md)과 달리 확률이 아닌 한 번의 결과로 국소 숨은 변수 모형이 배제된다[^3].
 - 비밀 분산. 딜러가 $\vert\mathrm{GHZ}\rangle$ 의 나머지 두 큐비트를 두 사람에게 나눠 주고 세 사람이 같은 무작위 기저로 측정하면, 두 사람이 측정 결과를 합쳐야만 딜러의 결과를 알 수 있다. [비밀 분산](secret-sharing.md)의 두 사람 판을 양자 상태로 한 것이다.
-- 안정자 상태. $n$ 큐비트 GHZ 상태는 $X^{\otimes n}$ 과 $Z\_iZ\_{i+1}$ 로 생성되는 안정자의 안정자 상태이고, [Gottesman–Knill 정리](gottesman-knill.md)에 따라 이 상태를 만드는 회로는 고전적으로 흉내 낼 수 있다. W 상태는 안정자 상태가 아니다.
+- 안정자 상태. $n$ 큐비트 GHZ 상태는 $X^{\otimes n}$ 과 $Z\_iZ\_{i+1}$ 들이 생성하는 안정자군이 고정하는 안정자 상태이고, [Gottesman–Knill 정리](gottesman-knill.md)에 따라 이 상태를 만드는 회로는 고전적으로 흉내 낼 수 있다. W 상태는 안정자 상태가 아니다.
 - 행렬 곱셈의 복잡도. [Strassen 알고리즘](strassen-algorithm.md)의 지수 상한 $\omega\le\log\_nr$ 은 텐서 계수 $r$ 대신 경계 계수로 바꿔도 성립한다. Coppersmith–Winograd 의 방법은 $\vert W\rangle$ 처럼 경계 계수가 계수보다 작은 텐서를 쓴다.
 
 [^1]: V. Coffman, J. Kundu, W. K. Wootters, Distributed entanglement, *Physical Review A* 61 (2000), 052306.

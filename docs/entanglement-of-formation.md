@@ -63,13 +63,13 @@ $$
 
 ## 가법성
 
-$E_F(\rho\otimes\sigma)=E_F(\rho)+E_F(\sigma)$ 가 모든 상태에서 성립하면 $E_C=E_F$ 다. Shor 는 이 가법성이 양자 통로의 Holevo 용량(Holevo capacity)의 가법성과 동치임을 보였고, Hastings 가 Holevo 용량의 가법성이 성립하지 않는 통로를 만들었다. 따라서 $E_F$ 는 일반적으로 가법적이지 않다[^4].
+$E_F(\rho\otimes\sigma)=E_F(\rho)+E_F(\sigma)$ 가 모든 상태에서 성립하면 $E_C=E_F$ 다. 이 가법성은 [양자 채널](quantum-channels.md)의 Holevo 용량(Holevo capacity)의 가법성과 동치이고, Holevo 용량의 가법성이 성립하지 않는 채널이 있다. 따라서 $E_F$ 는 일반적으로 가법적이지 않다[^4].
 
 # 활용
 
 - 얽힘의 일부일처성. 세 큐비트에서 공존도의 제곱에 대한 Coffman–Kundu–Wootters 부등식(Coffman–Kundu–Wootters inequality)과 공존도의 단조성으로, 한 큐비트가 다른 큐비트와 얽힘 형성량이 $1$ 이면 셋째 큐비트와의 얽힘 형성량은 $0$ 이다.
 - 얽힘의 비교. 실험에서 얻은 두 큐비트 상태의 밀도 행렬로 공존도를 계산하고, 얽힘 형성량으로 그 상태를 벨 상태 몇 분의 일 쌍에 해당하는지로 적는다.
-- 양자 통로의 용량. 가법성 문제의 동치를 통해 얽힘 형성량의 계산이 양자 통로로 보낼 수 있는 고전 정보량의 계산과 같은 문제가 된다.
+- 양자 채널의 용량. 가법성 문제의 동치를 통해 얽힘 형성량의 계산이 양자 채널로 보낼 수 있는 고전 정보량의 계산과 같은 문제가 된다.
 
 [^1]: C. H. Bennett, D. P. DiVincenzo, J. A. Smolin, W. K. Wootters, "Mixed-state entanglement and quantum error correction", *Physical Review A* 54 (1996), 3824–3851.
 [^2]: W. K. Wootters, "Entanglement of formation of an arbitrary state of two qubits", *Physical Review Letters* 80 (1998), 2245–2248.

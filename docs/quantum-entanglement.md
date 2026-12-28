@@ -124,11 +124,11 @@ $$
 
 ## 분리 가능성 판정의 계산 복잡도
 
-차원이 커지면 부분 전치로는 판정이 끝나지 않고, 부분 전치가 잡지 못하는 상태는 [얽힘 증인](entanglement-witness.md)으로 검출한다. 밀도 행렬이 주어질 때 그것이 분리 가능한지 다항식 역수의 정밀도로 판정하는 문제는 NP(nondeterministic polynomial time)-어려움(NP-hard)이다[^5]. NP-어려움은 [NP-완전성](np-completeness.md)의 모든 문제가 다항 시간에 그 문제로 환산된다는 뜻이다.
+차원이 커지면 부분 전치로는 판정이 끝나지 않고, 부분 전치가 잡지 못하는 상태는 [얽힘 증인](entanglement-witness.md)으로 검출한다. 밀도 행렬이 주어질 때 그것이 분리 가능한지 다항식 역수의 정밀도로 판정하는 문제는 NP(nondeterministic polynomial time)-어려움(NP-hard)이다[^5]. NP-어려움은 NP 의 모든 문제가 다항 시간에 그 문제로 환산된다는 뜻이고, 환산의 정의는 [NP-완전성](np-completeness.md)에서 다룬다.
 
 # 활용
 
-- 비국소 상관. 분리 가능한 상태는 국소 숨은 변수 모형이므로 [Bell 부등식](bell-inequality.md)의 CHSH(Clauser–Horne–Shimony–Holt) 값이 $2$ 이하다. $2$ 를 넘는 값을 내려면 얽힌 상태가 있어야 하고, $\vert\Phi^+\rangle$ 이 $2\sqrt 2$ 를 낸다.
+- 비국소 상관. 분리 가능한 상태의 측정 결과는 국소 숨은 변수 모형으로 설명되므로 [Bell 부등식](bell-inequality.md)의 CHSH(Clauser–Horne–Shimony–Holt) 값이 $2$ 이하다. $2$ 를 넘는 값을 내려면 얽힌 상태가 있어야 하고, $\vert\Phi^+\rangle$ 이 $2\sqrt 2$ 를 낸다.
 - 양자 순간이동. [양자 순간이동](quantum-teleportation.md)은 ebit 하나와 고전 비트 두 개로 큐비트 하나를 옮기고, 그 과정에서 ebit 이 소모된다.
 - 초고밀도 부호화. ebit 하나를 나눠 가지면 큐비트 하나를 보내 고전 비트 두 개를 전한다. [Holevo 한계](holevo-bound.md)가 얽힘 없이 큐비트 하나로 보낼 수 있는 양을 $1$ 비트로 제한한다.
 - 양자 키 분배. [양자 키 분배](quantum-key-distribution.md)의 얽힘 기반 규약은 나눠 가진 $\vert\Phi^+\rangle$ 을 같은 기저로 측정한 결과를 키로 쓴다.

@@ -26,7 +26,7 @@ $$
 \mathrm{tr}(W\rho)=\tfrac14\big(1-\langle X\otimes X\rangle+\langle Y\otimes Y\rangle-\langle Z\otimes Z\rangle\big)
 $$
 
-이다. 두 큐비트를 같은 축으로 재는 측정 세 가지의 결과만으로 값이 나오고, 이 값이 음수이면 [양자 얽힘](quantum-entanglement.md)이 있다.
+두 큐비트를 같은 축으로 재는 측정 세 가지의 결과만으로 값이 나오고, 이 값이 음수이면 [양자 얽힘](quantum-entanglement.md)이 있다.
 
 # 정의
 

@@ -44,7 +44,7 @@ $$
 
 ## 거리
 
-$S$ 의 모든 원소와 가환인 Pauli 원소의 집합을 $\mathcal N(S)$ 라 한다. $\mathcal N(S)$ 의 원소 가운데 $\pm 1,\pm i$ 배를 빼고 $S$ 에 들지 않는 것의 최소 무게를 부호의 **거리(distance)** $d$ 라 하고, 그 부호를 $\lbrack\lbrack n,k,d\rbrack\rbrack$ 부호라 한다. 이런 원소는 부호 공간을 보존하면서 그 위에서 항등이 아니므로, 증후에 나타나지 않고 적힌 상태를 바꾼다. 비트 뒤집기 부호에서 $Z\_1$ 이 그런 원소이므로 $d=1$ 이고 $\lbrack\lbrack 3,1,1\rbrack\rbrack$ 부호다.
+$S$ 의 모든 원소와 가환인 Pauli 원소의 집합을 $\mathcal N(S)$ 라 한다. $\mathcal N(S)$ 의 원소 가운데 $S$ 의 원소에 $\pm 1,\pm i$ 를 곱한 꼴이 아닌 것의 최소 무게를 부호의 **거리(distance)** $d$ 라 하고, 그 부호를 $\lbrack\lbrack n,k,d\rbrack\rbrack$ 부호라 한다. 이런 원소는 부호 공간을 보존하면서 그 위에서 항등이 아니므로, 증후에 나타나지 않고 적힌 상태를 바꾼다. 비트 뒤집기 부호에서 $Z\_1$ 이 그런 원소이므로 $d=1$ 이고 $\lbrack\lbrack 3,1,1\rbrack\rbrack$ 부호다.
 
 ## Shor 부호
 
@@ -60,7 +60,7 @@ $$
 
 ## 정정 능력
 
-거리 $d$ 인 안정자 부호는 무게 $\lfloor(d-1)/2\rfloor$ 이하의 Pauli 오류를 모두 고친다. 무게 $t$ 이하의 두 오류 $E\_a$, $E\_b$ 에 대해 $E\_a^\dagger E\_b$ 의 무게는 $2t\lt d$ 이하이므로, $E\_a^\dagger E\_b$ 는 $S$ 에 들거나(두 오류가 상태에 같은 일을 한다) 어떤 생성원과 반가환이다(두 오류의 증후가 다르다). 어느 경우든 증후로 고르는 복구 연산이 상태를 되찾는다. Shor 부호는 $d=3$ 이므로 큐비트 하나의 Pauli 오류를 모두 고친다.
+거리 $d$ 인 안정자 부호는 무게 $\lfloor(d-1)/2\rfloor$ 이하의 Pauli 오류를 모두 고친다. 무게 $t$ 이하의 두 오류 $E\_a$, $E\_b$ 에 대해 $E\_a^\dagger E\_b$ 의 무게는 $2t$ 이하이고 $2t\lt d$ 이므로, $E\_a^\dagger E\_b$ 는 $S$ 에 들거나(두 오류가 상태에 같은 일을 한다) 어떤 생성원과 반가환이다(두 오류의 증후가 다르다). 어느 경우든 증후로 고르는 복구 연산이 상태를 되찾는다. Shor 부호는 $d=3$ 이므로 큐비트 하나의 Pauli 오류를 모두 고친다.
 
 ## 오류의 이산화
 
@@ -80,7 +80,7 @@ $$
 PE\_a^\dagger E\_bP=c\_{ab}P
 $$
 
-가 모든 $a,b$ 에서 성립하는 것과 동치다(Knill–Laflamme 조건, Knill–Laflamme conditions)[^2]. 부호 공간 안에서 $E\_a$ 와 $E\_b$ 가 만드는 두 상태의 내적이 적힌 상태에 의존하지 않는다는 조건이다. 같은 논문은 $k\ge 1$ 인 $\lbrack\lbrack n,k,d\rbrack\rbrack$ 부호가 $n-k\ge 2(d-1)$ 을 만족함을 보였다(양자 Singleton 한계, quantum Singleton bound).
+가 모든 $a,b$ 에서 성립하는 것과 동치다(Knill–Laflamme 조건, Knill–Laflamme conditions)[^2]. 부호 공간 안에서 $E\_a$ 와 $E\_b$ 가 만드는 두 상태의 내적이 적힌 상태에 의존하지 않는다는 조건이다. $k\ge 1$ 인 $\lbrack\lbrack n,k,d\rbrack\rbrack$ 부호는 $n-k\ge 2(d-1)$ 을 만족한다(양자 Singleton 한계, quantum Singleton bound)[^2].
 
 ## CSS 부호
 
@@ -100,7 +100,7 @@ $C\_2\subseteq C\_1$ 이 $\mathbb F\_2^n$ 의 선형부호이고 차원이 각�
 
 - 결함 허용 양자 계산. Steane 부호에서 Clifford 군의 게이트는 큐비트마다 같은 게이트를 거는 꼴(transversal)로 구현되어 오류가 한 묶음 안에서 퍼지지 않는다. 어떤 부호도 이런 꼴의 게이트만으로 보편 게이트 집합을 이루지 못하므로(Eastin–Knill 정리, Eastin–Knill theorem)[^6], $T$ 게이트는 따로 준비한 상태를 써서 구현한다.
 - 고전 시뮬레이션에 의한 검증. 안정자 부호의 부호화와 증후 측정 회로는 Clifford 회로이므로, [Gottesman–Knill 정리](gottesman-knill.md)로 고전 컴퓨터에서 다항 시간에 시뮬레이션해 검사한다.
-- 위상 부호. Kitaev 의 [토러스 부호](toric-code.md)는 토러스 위 격자의 꼭짓점과 면마다 $X$ 네 개, $Z$ 네 개의 곱을 생성원으로 두는 안정자 부호이고, 거리가 격자의 한 변 길이와 같다. 증후가 $-1$ 인 자리는 [애니온](anyons.md)인 들뜸(excitation)이고, 꼭짓점 쪽 들뜸을 면 쪽 들뜸 둘레로 한 바퀴 돌리면 상태에 $-1$ 이 곱해진다[^7].
+- 위상 부호. [토러스 부호](toric-code.md)는 토러스 위 격자의 꼭짓점과 면마다 $X$ 네 개, $Z$ 네 개의 곱을 생성원으로 두는 안정자 부호이고, 거리가 격자의 한 변 길이와 같다. 증후가 $-1$ 인 자리는 [애니온](anyons.md)인 들뜸(excitation)이고, 꼭짓점 쪽 들뜸을 면 쪽 들뜸 둘레로 한 바퀴 돌리면 상태에 $-1$ 이 곱해진다[^7].
 - 큰 규모의 양자 알고리즘. [Shor 알고리즘](shor-algorithm.md)과 [Grover 알고리즘](grover-algorithm.md)을 실제 하드웨어의 오류율에서 실행하려면 문턱 정리의 부호화가 필요하다.
 
 [^1]: P. W. Shor, Scheme for reducing decoherence in quantum computer memory, *Physical Review A* 52 (1995), R2493–R2496.
