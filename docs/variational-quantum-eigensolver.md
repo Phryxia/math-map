@@ -55,7 +55,7 @@ $$
 
 ## 매개변수 이동 규칙
 
-$U(\boldsymbol\theta)$ 의 각 매개변수가 $e^{-i\theta\_kP/2}$ ($P$ 는 Pauli 행렬의 텐서곱) 꼴의 게이트에만 들어 있으면
+$U(\boldsymbol\theta)$ 의 각 매개변수 $\theta\_k$ 가 $e^{-i\theta\_kP/2}$ ($P$ 는 Pauli 행렬의 텐서곱) 꼴의 게이트 하나에만 들어 있으면
 
 $$
 \frac{\partial E}{\partial\theta_k}=\frac12\Big(E\big(\boldsymbol\theta+\tfrac\pi2\boldsymbol e_k\big)-E\big(\boldsymbol\theta-\tfrac\pi2\boldsymbol e_k\big)\Big)
@@ -65,11 +65,11 @@ $$
 
 ## 측정 횟수
 
-$\langle P\_j\rangle$ 을 오차 $\varepsilon$ 안으로 어림하려면 측정이 $O(1/\varepsilon^2)$ 번 든다. [양자 위상 추정](quantum-phase-estimation.md)은 같은 오차의 고윳값을 $U$ 의 사용 $O(1/\varepsilon)$ 번으로 얻지만 조건부 유니터리를 길게 이어야 한다. 변분 방법은 회로를 얕게 두는 대신 측정을 많이 한다.
+$\langle P\_j\rangle$ 을 오차 $\varepsilon$ 안으로 어림하려면 측정이 $O(1/\varepsilon^2)$ 번 든다. [양자 위상 추정](quantum-phase-estimation.md)은 같은 오차의 고윳값을 시간 발전 $e^{-iHt}$ 를 $O(1/\varepsilon)$ 번 써서 얻지만 조건부 유니터리를 길게 이어야 한다. 변분 방법은 회로를 얕게 두는 대신 측정을 많이 한다.
 
 ## 보장의 부재
 
-결과는 매개변수 회로가 만들 수 있는 상태 가운데 최솟값의 위쪽 어림이다. 회로가 바닥 상태를 만들지 못하면 $E\_0$ 에 닿지 않고, 고전 최적화가 국소 최솟값에서 멈출 수도 있다. 무작위로 고른 깊은 회로에서는 기울기의 분산이 큐비트 수에 대해 지수적으로 작아져 최적화가 진행되지 않는다(barren plateau)[^3].
+정확한 에너지 $E(\boldsymbol\theta)$ 는 언제나 $E\_0$ 이상이므로, 찾은 최솟값은 $E\_0$ 의 위쪽 어림이다. 측정으로 얻은 어림값은 표본 오차 때문에 $E\_0$ 보다 작게 나올 수도 있다. 회로가 바닥 상태를 만들지 못하면 $E\_0$ 에 닿지 않고, 고전 최적화가 국소 최솟값에서 멈출 수도 있다. 무작위로 고른 깊은 회로에서는 기울기의 분산이 큐비트 수에 대해 지수적으로 작아져 최적화가 진행되지 않는다(barren plateau)[^3].
 
 # 활용
 

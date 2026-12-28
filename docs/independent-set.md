@@ -44,7 +44,7 @@ $$
 
 증명의 요지. 정점을 무작위 순서로 늘어놓고, 자기 이웃 모두보다 앞에 오는 정점을 고른다. 고른 두 정점이 이웃이면 서로가 서로보다 앞이어야 하므로 고른 집합은 독립집합이다. 정점 $v$ 와 그 이웃 $d(v)$ 개 가운데 $v$ 가 맨 앞일 확률이 $1/(d(v)+1)$ 이므로 고른 집합의 크기의 기댓값이 오른쪽 합이고, 기댓값 이상의 독립집합을 주는 순서가 존재한다. 이 논증은 [확률적 방법](probabilistic-method.md)의 기댓값 논법이다.
 
-직관 절의 탐욕 방법도 이 합 이상을 고른다. 차수가 가장 작은 정점 $v$ 와 그 이웃은 차수가 모두 $d(v)$ 이상이므로 지워지는 정점들의 항의 합이 $1$ 이하이고, 남은 정점의 차수는 줄기만 하므로 남은 항은 커진다. 귀납법으로 결론이 나온다.
+직관 절의 탐욕 방법도 이 합 이상을 고른다. 차수가 가장 작은 정점 $v$ 와 그 이웃은 차수가 모두 $d(v)$ 이상이므로 지워지는 정점들의 항의 합이 $1$ 이하이고, 남은 정점의 차수는 줄거나 그대로이므로 남은 항은 작아지지 않는다. 귀납법으로 결론이 나온다.
 
 $1/(x+1)$ 이 볼록 함수이므로 [Jensen 부등식](jensen-inequality.md)으로 평균 차수 $\bar d$ 에 대해 $\alpha(G)\ge n/(\bar d+1)$ 을 얻는다. 이 부등식을 보그래프로 옮기면 [Turán 정리](turan-theorem.md)의 간선 수 상한과 동치다.
 
@@ -54,7 +54,7 @@ $1/(x+1)$ 이 볼록 함수이므로 [Jensen 부등식](jensen-inequality.md)으
 
 ## 근사의 한계
 
-$\overline G$ 는 $G$ 와 정점 수가 같으므로, 독립수를 $n^{1-\varepsilon}$ 배 이내로 근사하는 알고리즘은 클릭수를 같은 비율로 근사한다. 그래서 클릭 문제의 Håstad–Zuckerman 하한이 그대로 옮겨진다. 임의의 $\varepsilon\gt 0$ 에 대해 독립수를 $n^{1-\varepsilon}$ 배 이내로 근사하는 다항시간 알고리즘이 있으면 $\mathrm P=\mathrm{NP}$ 이다.
+$\overline G$ 는 $G$ 와 정점 수가 같으므로, 독립수를 $n^{1-\varepsilon}$ 배 이내로 근사하는 알고리즘은 클릭수를 같은 비율로 근사한다. 그래서 클릭 문제의 근사 하한이 그대로 옮겨진다. 임의의 $\varepsilon\gt 0$ 에 대해 독립수를 $n^{1-\varepsilon}$ 배 이내로 근사하는 다항시간 알고리즘이 있으면 $\mathrm P=\mathrm{NP}$ 이다.
 
 정점 덮개의 2-근사는 여집합으로 옮겨지지 않는다. 정점 $n$ 개의 완전 이분 그래프 $K_{n/2,n/2}$ 에서 $\tau=n/2$ 이므로 2-근사는 정점 전부를 덮개로 내놓을 수 있고, 그 여집합은 공집합이다.
 
@@ -98,10 +98,10 @@ R. E. Tarjan 과 A. E. Trojanowski 는 경우를 더 잘게 나누어 $O(2^{n/3}
 
 - [그래프 색칠](graph-coloring.md). 같은 색의 정점들이 독립집합을 이루므로 $\chi(G)\ge n/\alpha(G)$ 이다.
 - [k-중심 문제](k-center.md). Hochbaum–Shmoys 알고리즘은 거리 $r$ 이하인 점을 이은 그래프의 제곱에서 극대 독립집합을 구해 2-근사를 얻는다.
-- [Kneser 그래프](kneser-graphs.md). $K(n,k)$ 의 독립집합이 교차족이므로 독립수가 [Erdős–Ko–Rado 정리](erdos-ko-rado.md)의 $\binom{n-1}{k-1}$ 이다.
+- [Kneser 그래프](kneser-graphs.md). $n\ge 2k$ 이면 $K(n,k)$ 의 독립집합이 교차족이므로 독립수가 [Erdős–Ko–Rado 정리](erdos-ko-rado.md)의 $\binom{n-1}{k-1}$ 이다.
 - [오류정정부호](error-correcting-codes.md). 길이 $n$ 의 이진 낱말을 정점으로 두고 Hamming 거리가 $d$ 미만인 두 낱말을 이으면, 최소거리가 $d$ 이상인 부호는 이 그래프의 독립집합이다. 모든 정점의 차수가 $\sum_{i=1}^{d-1}\binom ni$ 이므로 직관 절의 하한에서 Gilbert–Varshamov 한계(Gilbert–Varshamov bound) $2^n/\sum_{i=0}^{d-1}\binom ni$ 가 나온다.
 - 일정 계획. 서로 겹치지 않는 구간을 가장 많이 고르는 문제는 구간 그래프의 독립집합 문제이고, 끝나는 시각이 가장 이른 구간부터 고르는 탐욕 방법이 최적해를 준다.
-- [Ramsey 이론](ramsey-theory.md). Ramsey 수 $R(s,t)$ 는 크기 $s$ 의 클릭이나 크기 $t$ 의 독립집합을 반드시 포함하는 그래프의 최소 정점 수다.
+- [Ramsey 이론](ramsey-theory.md). Ramsey 수 $R(s,t)$ 는 정점이 $N$ 개인 모든 그래프가 크기 $s$ 의 클릭이나 크기 $t$ 의 독립집합을 포함하게 되는 가장 작은 $N$ 이다.
 
 [^1]: Y. Caro, "New results on the independence number", Technical Report, Tel Aviv University (1979).
 [^2]: V. K. Wei, "A lower bound on the stability number of a simple graph", Bell Laboratories Technical Memorandum 81-11217-9 (1981).

@@ -2,7 +2,7 @@
 
 # 개요
 
-**Apollonius 도형(Apollonius diagram)** 은 평면에 원들이 놓였을 때, 각 점을 원의 둘레까지의 거리가 가장 짧은 원에 배정해 평면을 나눈 그림이다. 종이에 잉크 방울 두 개가 같은 빠르기로 번지는데 한 방울이 먼저 떨어져 이미 반지름 $2$ 만큼 번져 있으면, 두 얼룩이 만나는 선은 두 방울의 한가운데가 아니다. 점에서 같은 거리인 곳을 잇는 [Voronoi 도형](voronoi-diagrams.md)의 수직이등분선으로는 이 선을 그릴 수 없다.
+**Apollonius 도형(Apollonius diagram)** 은 평면에 원들이 놓였을 때, 각 점을 원의 둘레까지의 가중 거리, 곧 중심까지의 거리에서 반지름을 뺀 값이 가장 작은 원에 배정해 평면을 나눈 그림이다. 원 밖의 점에서는 이 값이 둘레까지의 거리다. 종이에 잉크 방울 두 개가 같은 빠르기로 번지는데 한 방울이 먼저 떨어져 이미 반지름 $2$ 만큼 번져 있으면, 두 얼룩이 만나는 선은 두 방울의 한가운데가 아니다. 두 중심에서 같은 거리인 점을 잇는 [Voronoi 도형](voronoi-diagrams.md)의 수직이등분선은 이 선이 아니다.
 
 Apollonius 도형은 점마다 반지름을 주고 중심까지의 거리에서 반지름을 뺀 값으로 구역을 나눈다. 두 구역의 경계는 쌍곡선의 한 가지이고, 경계들이 만나는 점은 세 원에 동시에 접하는 원의 중심이다.
 
@@ -42,7 +42,7 @@ Apollonius 영역들로 평면을 나눈 것을 **Apollonius 도형(Apollonius d
 
 ## 쌍곡선 경계
 
-$w\_i\gt w\_j$ 이고 두 원이 서로 포함하지 않으면, $A\_i$ 와 $A\_j$ 의 경계는 다음 식을 만족하는 점들이다.
+$w\_i\gt w\_j$ 이고 두 원이 서로 포함하지 않으면, $A\_i$ 와 $A\_j$ 의 경계는 다음 식을 만족하는 점들 위에 있다. 사이트가 둘뿐이면 경계가 이 곡선 전체이고, 셋 이상이면 그 일부다.
 
 $$
 \lvert x-p_i\rvert-\lvert x-p_j\rvert=w_i-w_j
@@ -62,19 +62,19 @@ $$
 
 ## 꼭짓점과 Apollonius 문제
 
-세 영역이 만나는 점 $v$ 에서는 세 원까지의 가중 거리가 같은 값 $r$ 이다. 그러므로 $v$ 를 중심으로 반지름 $r$ 인 원은 세 원에 모두 바깥에서 접한다. 주어진 세 원에 접하는 원을 찾는 고대의 [Apollonius 문제](apollonius-problem.md)의 답 하나이고, 도형의 이름이 여기서 왔다.
+세 영역이 만나는 점 $v$ 에서는 세 원까지의 가중 거리가 같은 값 $r$ 이다. $r\gt 0$ 이면, 곧 $v$ 가 세 원 밖에 있으면, $v$ 를 중심으로 반지름 $r$ 인 원은 세 원에 모두 바깥에서 접한다. 이 원은 주어진 세 원에 접하는 원을 찾는 [Apollonius 문제](apollonius-problem.md)의 답 하나다.
 
 ## 원뿔로 올리기와 계산
 
-가중 사이트 $(p,w)$ 를 원뿔 $z=\lvert x-p\rvert-w$ 로 올리면, 모든 원뿔의 기울기가 같다. 원뿔들의 아래쪽 포락면을 평면에 내린 것이 Apollonius 도형이다. Voronoi 도형은 꼭짓점의 높이가 모두 $0$ 인 같은 원뿔들에서 나온다.
+가중 사이트 $(p,w)$ 를 원뿔 $z=\lvert x-p\rvert-w$ 로 올리면, 모든 원뿔의 기울기가 같다. 원뿔들의 아래쪽 포락면을 평면에 내린 것이 Apollonius 도형이다. Voronoi 도형은 원뿔의 꼭지점 높이가 모두 같은 경우다.
 
-Apollonius 도형의 꼭짓점과 변은 $O(n)$ 개다(Sharir).[^1] Voronoi 도형 문서의 Fortune 쓸기는 해변선의 포물선을 쌍곡선 호로 바꾸면 Apollonius 도형을 $O(n\log n)$ 시간에 계산한다.[^2]
+Apollonius 도형의 꼭짓점과 변은 $O(n)$ 개다.[^1] Voronoi 도형 문서의 Fortune 쓸기에서 해변선의 호를 사이트마다 준선을 $w$ 만큼 내린 포물선으로 바꾸면, 호가 만나는 점이 쌍곡선 변을 그리고 Apollonius 도형을 $O(n\log n)$ 시간에 계산한다.[^2]
 
 # 활용
 
 - 결정의 성장. 결정 핵이 서로 다른 시각에 생겨 같은 빠르기로 자라면, 다 자란 결정립의 경계가 Apollonius 도형이다. 일찍 생긴 핵일수록 반지름이 큰 사이트에 해당하고, 이 모형을 Johnson–Mehl 모형(Johnson–Mehl model)이라 한다.[^3]
 - 원 모양 장애물 사이의 길. 원판 장애물들 사이에서 로봇이 장애물과 가장 멀리 떨어져 움직이는 길은 Apollonius 도형의 변을 따라간다.
-- 가장 가까운 원 찾기. 원 $n$ 개의 Apollonius 도형에 [점 위치 찾기](point-location.md) 구조를 더하면, 질의점에서 둘레가 가장 가까운 원을 $O(\log n)$ 시간에 찾는다.
+- 가장 가까운 원 찾기. 원 $n$ 개의 Apollonius 도형에 [점 위치 찾기](point-location.md) 구조를 더하면, 질의점에서 가중 거리가 가장 작은 원, 곧 질의점이 원 밖에 있으면 둘레가 가장 가까운 원을 $O(\log n)$ 시간에 찾는다.
 
 [^1]: M. Sharir, "Intersection and closest-pair problems for a set of planar discs", *SIAM Journal on Computing* **14** (1985), 448–468.
 [^2]: S. Fortune, "A sweepline algorithm for Voronoi diagrams", *Algorithmica* **2** (1987), 153–174.

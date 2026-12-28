@@ -40,7 +40,7 @@ $$
 
 $F(p)$ 는 반평면 $\lbrace x:\lvert x-p\rvert\ge\lvert x-q\rvert\rbrace$ 들의 교집합이므로 볼록이다. $F(p)$ 가 비어 있지 않은 것과 $p$ 가 $S$ 의 [볼록 껍질](convex-hull-algorithms.md)의 꼭짓점인 것은 동치다.
 
-증명의 요지. $p$ 가 꼭짓점이면 $p$ 만 닿고 나머지 점은 한쪽에 두는 직선이 있다. 그 직선에 수직으로 $p$ 의 반대쪽 멀리 간 점에서는 $p$ 가 가장 멀다. $p$ 가 꼭짓점이 아니면 $p$ 는 다른 점들의 볼록 결합이고, 어느 $x$ 에서든 $\lvert x-\cdot\rvert$ 가 볼록함수이므로 $p$ 보다 먼 점이 있다.
+증명의 요지. $p$ 가 꼭짓점이면 $p$ 만 닿고 나머지 점은 한쪽에 두는 직선이 있다. 그 직선에 수직으로, 나머지 점들이 있는 쪽으로 멀리 간 점에서는 $p$ 가 가장 멀다. $p$ 가 꼭짓점이 아니면 $p$ 는 다른 점들의 볼록 결합이다. 어느 $x$ 에서든 $\lvert x-\cdot\rvert^2$ 이 순볼록함수이므로 $\lvert x-p\rvert^2$ 은 다른 점들까지의 거리 제곱의 볼록 결합보다 작고, 그래서 $p$ 보다 먼 점이 있다.
 
 ## 트리 구조
 
@@ -64,7 +64,7 @@ $F(p)$ 는 반평면 $\lbrace x:\lvert x-p\rvert\ge\lvert x-q\rvert\rbrace$ 들�
 
 # 활용
 
-- 최소 외접원. 위 정리로 1-중심 문제를 푼다. 기대 선형 시간의 Welzl 알고리즘과 결정적 선형 시간의 Megiddo 알고리즘이 나오기 전의 방법이다.[^2]
+- 최소 외접원. 모든 점까지의 가장 먼 거리를 가장 작게 하는 점을 찾는 1-중심 문제(1-center problem)를 위 정리로 푼다.[^2]
 - 원형도 검사. 가공한 원형 부품의 윤곽을 측정한 점들에 대해, 모든 점을 포함하는 폭이 가장 좁은 고리를 찾아 원에서 벗어난 정도를 잰다. 고리의 중심은 Voronoi 도형의 꼭짓점이거나, 가장 먼 점 Voronoi 도형의 꼭짓점이거나, 두 도형의 변이 만나는 점이다.[^3]
 
 [^1]: A. Aggarwal, L. J. Guibas, J. Saxe, P. W. Shor, "A linear-time algorithm for computing the Voronoi diagram of a convex polygon", *Discrete & Computational Geometry* **4** (1989), 591–604.
