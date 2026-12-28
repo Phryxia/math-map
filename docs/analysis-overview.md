@@ -340,7 +340,7 @@ graph TD
 - [Euler–Maclaurin 공식](euler-maclaurin.md): 합과 적분의 차이를 도함수 값의 급수로 전개
   - [Richardson 외삽](richardson-extrapolation.md): 오차 전개의 첫 항을 두 간격의 근삿값의 선형결합으로 지우는 방법, Romberg 적분표
 - [감마 함수](gamma-function.md): 계승의 해석적 연속
-  - [2학년의 꿈](sophomores-dream.md): x^x 와 x^(−x) 의 0 에서 1 까지의 적분이 급수 Σ(−1)ⁿ⁺¹n⁻ⁿ 과 Σn⁻ⁿ 이라는 등식, 멱급수를 균등수렴으로 항마다 적분하고 감마 적분으로 n!/(n + 1)ⁿ⁺¹ 을 얻는 증명, 급수의 빠른 수렴
+  - [2학년의 꿈](sophomores-dream.md): x^x 와 x^(−x) 를 0 부터 1 까지 적분한 값이 각각 Σ(−1)ⁿ⁺¹n⁻ⁿ 과 Σn⁻ⁿ 이라는 등식, 멱급수로 펼쳐 균등수렴을 근거로 항마다 적분하고 각 항을 감마 함수로 (−1)ⁿn!/(n + 1)ⁿ⁺¹ 로 구하는 증명, 급수의 빠른 수렴
 - [Wallis 곱](wallis-product.md): 사인 거듭제곱 적분의 점화식과 비교로 얻는 π/2 의 무한곱, 중심 이항계수의 범위
 - [Stirling 공식](stirling-formula.md): 큰 n 에서 계승을 √(2πn)(n/e)ⁿ 으로 근사하는 식, 합과 적분의 비교와 Wallis 적분, 오차 1/(12n), 중심 이항계수의 점근
 - [Laplace 방법](laplace-method.md): 지수적으로 집중된 적분의 주항

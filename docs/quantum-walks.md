@@ -8,19 +8,21 @@
 
 정수 직선 위의 위치 $x$ 와 동전 큐비트 $c\in\lbrace L,R\rbrace$ 를 함께 둔다. 한 걸음은 동전에 $H$ 를 걸어 $\vert L\rangle\mapsto\tfrac1{\sqrt 2}(\vert L\rangle+\vert R\rangle)$, $\vert R\rangle\mapsto\tfrac1{\sqrt 2}(\vert L\rangle-\vert R\rangle)$ 로 바꾸고, 동전이 $L$ 이면 왼쪽, $R$ 이면 오른쪽으로 한 칸 옮기는 것이다. $\vert 0,L\rangle$ 에서 시작하면
 
+한 걸음 뒤와 두 걸음 뒤의 상태는 다음과 같다.
+
 $$
 \tfrac1{\sqrt 2}\big(\vert -1,L\rangle+\vert 1,R\rangle\big),\qquad\tfrac12\big(\vert -2,L\rangle+\vert 0,L\rangle+\vert 0,R\rangle-\vert 2,R\rangle\big)
 $$
 
-이 한 걸음과 두 걸음 뒤의 상태다. 두 걸음까지는 위치의 확률이 $\tfrac14,\tfrac12,\tfrac14$ 로 동전 던지기와 같다.
+두 걸음까지는 위치의 확률이 $\tfrac14,\tfrac12,\tfrac14$ 로 동전 던지기와 같다.
 
-셋째 걸음에서 위치 $1$ 로 가는 경로는 $\vert 0,L\rangle$ 에서 오는 것과 $\vert 0,R\rangle$ 에서 오는 것 둘이다. 동전 $H$ 를 거친 $\vert R\rangle$ 성분은 앞의 것이 $+\tfrac1{2\sqrt 2}$, 뒤의 것이 $-\tfrac1{2\sqrt 2}$ 라 지워진다. 결과는
+셋째 걸음에서 위치 $1$ 에 동전 $R$ 로 닿는 진폭은 $\vert 0,L\rangle$ 에서 $+\tfrac1{2\sqrt 2}$, $\vert 0,R\rangle$ 에서 $-\tfrac1{2\sqrt 2}$ 이 와서 서로 지워지고, $\vert 2,R\rangle$ 에서 동전 $L$ 로 오는 $-\tfrac1{2\sqrt 2}$ 만 남는다. 반대로 위치 $-1$ 에서는 $\vert 0,L\rangle$ 과 $\vert 0,R\rangle$ 에서 동전 $L$ 로 오는 두 진폭이 같은 부호라 보태진다. 결과는
 
 $$
 \tfrac1{2\sqrt 2}\big(\vert -3,L\rangle+2\vert -1,L\rangle+\vert -1,R\rangle-\vert 1,L\rangle+\vert 3,R\rangle\big)
 $$
 
-이고, 위치 $-3,-1,1,3$ 의 확률이 $\tfrac18,\tfrac58,\tfrac18,\tfrac18$ 이다. 동전 던지기의 $\tfrac18,\tfrac38,\tfrac38,\tfrac18$ 과 달리 가운데 두 자리의 확률이 고르지 않다. 걸음이 늘면 이런 상쇄가 가운데의 확률을 줄이고 양 끝 쪽의 확률을 키운다.
+이고, 위치 $-3,-1,1,3$ 의 확률이 $\tfrac18,\tfrac58,\tfrac18,\tfrac18$ 이다. 동전 던지기의 $\tfrac18,\tfrac38,\tfrac38,\tfrac18$ 과 달리 진폭이 보태진 왼쪽에 확률이 몰리고, 지워진 오른쪽은 줄었다. 걸음이 늘면 이런 상쇄와 보탬이 쌓여 확률이 출발점 근처보다 멀리 떨어진 쪽에 몰린다.
 
 # 정의
 
@@ -30,7 +32,7 @@ $$
 
 ## 연속 시간 양자 걸음
 
-그래프의 인접 행렬 $A$ 에 대해 $\mathbb C^V$ 위의 유니터리 $e^{-iAt}$ 로 상태를 바꾸는 과정을 **연속 시간 양자 걸음(continuous-time quantum walk)** 이라 한다. 동전이 없고, [Markov 연쇄](markov-chains.md)의 연속 시간 걷기 $e^{(A-D)t}$ 에서 지수의 실수 계수를 허수로 바꾼 꼴이다. $D$ 는 차수 대각행렬이다.
+그래프의 인접 행렬 $A$ 에 대해 $\mathbb C^V$ 위의 유니터리 $e^{-iAt}$ 로 상태를 바꾸는 과정을 **연속 시간 양자 걸음(continuous-time quantum walk)** 이라 한다. 동전이 없다. 정점의 차수를 대각에 놓은 행렬을 $D$ 라 하면 [Markov 연쇄](markov-chains.md)의 연속 시간 걷기는 $e^{(A-D)t}$ 이고, 지수에 $-i$ 를 곱해 $e^{-i(A-D)t}$ 로 두어도 양자 걸음이 된다. 모든 정점의 차수가 같은 그래프에서는 $D$ 가 단위행렬의 상수배라 전체 위상만 바꾸므로 $A$ 만 남긴다.
 
 # 성질
 
@@ -40,7 +42,7 @@ Hadamard 걸음을 $t$ 걸음 하면 위치 분포가 대부분 구간 $\lbrack 
 
 ## 혼합과 도달
 
-양자 걸음은 유니터리의 반복이어서 분포가 하나의 극한으로 수렴하지 않는다. 그래서 시간 $0$ 에서 $T$ 까지 고르게 뽑은 시각의 분포를 보고 $T\to\infty$ 의 극한을 쓴다. 반면 출발점에서 표시된 정점에 도달하는 시간은 줄어든다. [가역 Markov 연쇄](reversible-markov-chains.md) $P$ 마다 그 연쇄의 전이 확률로 만든 양자 걸음(Szegedy walk)은 표시된 정점을 찾는 시간을 고전 도달 시간의 제곱근 규모로 줄인다[^2].
+양자 걸음은 유니터리의 반복이어서 분포가 하나의 극한으로 수렴하지 않는다. 그래서 시간 $0$ 에서 $T$ 까지 고르게 뽑은 시각의 분포를 보고 $T\to\infty$ 의 극한을 쓴다. 이렇게 혼합을 다루는 것과 달리 표시된 정점을 다루는 시간은 고전 걷기보다 짧아진다. [가역 Markov 연쇄](reversible-markov-chains.md) 가운데 전이 행렬이 대칭인 에르고딕 연쇄 $P$ 마다, 그 연쇄의 전이 확률로 만든 양자 걸음(Szegedy walk)은 표시된 정점이 있는지 검출하는 시간을 고전 도달 시간의 제곱근 규모로 줄인다[^2]. 검출이 아니라 표시된 정점을 실제로 찾는 일은 이 결과에 들지 않는다.
 
 ## 접착된 나무
 
