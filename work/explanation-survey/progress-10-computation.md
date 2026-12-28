@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 264 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 274 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -272,6 +272,16 @@
 | torontonian | 이름으로 시작하는 두 문장을 진술로 바꿈, Tor B = 1/3 과 클릭 확률 1/4 확인 |
 | uhlmann-theorem | "행렬식으로 바꿔" 를 제곱근과 대각합으로 바로잡음 |
 | hamiltonian-simulation | 제안자 문장 넷을 진술로 바꿈, Trotter 표와 2차 공식 오차는 node 로 다시 계산해 맞음 |
+| adiabatic-quantum-computation | 질의 수를 같은 차수의 시간으로, QAOA 를 각도를 특정하게 고른 경우로 고침, 출처 초록에 없는 정확 덮개 문제를 뺌, 표의 확률은 맞음 |
+| harrow-hassidim-lloyd | 고윳값 오차를 절대 오차 ε/κ 로 고침(내용 오류), 공액기울기법 비교를 일반 Hermite 행렬의 κ 로 고치고 조건수 정의를 정함, 각주 없던 인명 문장과 제안 경위 문장을 고침 |
+| local-hamiltonian-problem | 2-국소 분류를 출처대로 MA 대신 P, NP 완전, 횡자기장 Ising 동치, QMA 완전으로 고침(내용 오류), NLTS 조건을 바닥 에너지 기준으로, 위상 추정과 변분 풀이의 가정을 가름, 각주 없는 경위 문장을 뺌 |
+| quantum-signal-processing | Jacobi–Anger 근사를 cos(αtx) 와 차수 O(αt) 로 고침(내용 오류), qubitization 의 2 차원 불변 부분공간을 밝힘, 필요충분조건에 STOC 2019 각주를 더함 |
+| unique-games | Majority is Stablest 진술에 평균 0 과 영향력 조건과 한계식을 넣음, 간극 차이를 비율로, 최대 절단 간극을 Khot 2002 의 결과로 적은 문장을 고침(내용 오류 셋), 각주 없는 인명과 연도와 경위 문장 여섯을 고침 |
+| raghavendra-theorem | 첫 문장에 유일게임 추측 조건을 넣음, 벡터를 변수와 값의 쌍마다 두도록 고침, 계산 시간이 Λ 에도 의존함을 밝힘 |
+| unrelated-machine-scheduling | 3/2 하한에 기계 수가 입력이고 P≠NP 라는 조건을 넣음, 이분 탐색을 정수 T 위로 고침 |
+| berlekamp-massey | 길이 하한에 쌍이 s_N 에서 틀린다는 조건을 넣음, 증명 요지의 C 로 s_N 을 쓴다는 오류와 생성함수 x/(1−x−x²) 를 고침, 확장 유클리드와의 일치 조건을 밝힘 |
+| bernoulli-method | 점화식이 계수의 부호를 바꾼 것임을 고침, 정리에 근이 서로 다르다는 가정, 작은 근의 a₀ 나눗셈, 선형 수렴의 비를 밝힘. 예시 수열과 몫은 맞음 |
+| linear-feedback-shift-registers | Gold 부호가 위성을 가르는 것은 상호상관이라고 고침(내용 오류), 주기 6 의 근거를 위수로 적음, "닿는다" 와 피동을 고침 |
 
 ## 남긴 문제
 
