@@ -132,6 +132,7 @@ $$
 - [구거법](casting-out-nines.md)
 - [Luhn 알고리즘](luhn-algorithm.md)
 - [ISBN 검사 숫자](isbn-check-digit.md)
+- [Langford 짝짓기](langford-pairing.md)
 
 ### 대수 구조 확장
 

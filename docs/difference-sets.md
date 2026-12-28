@@ -90,6 +90,6 @@ $D$ 가 가환군의 $(v,k,\lambda)$ 차분집합이고 소수 $p$ 가 $n=k-\lam
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Golomb 자](golomb-ruler.md)
 
 #combinatorics #group_theory #number_theory
