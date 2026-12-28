@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 254 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 264 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -262,6 +262,16 @@
 | quantum-teleportation | Bell 측정 대응과 11 결과의 보정을 확인함, 고칠 것 없음 |
 | magic-state-distillation | 15 대 1 절차 앞의 이름을 뺌, 35ε³ 와 두 단계 오류율 확인 |
 | measurement-based-quantum-computation | 한 비트 순간이동과 부산물 교환 관계를 확인함, 고칠 것 없음 |
+| local-complementation | 정리 뒤의 "같은 논문은 보였다" 와 정점 부분 그래프의 도입자 문장을 진술로 바꿈, 직관 절의 Clifford 변환 확인 |
+| quantum-walks | Szegedy 걸음 앞의 이름을 뺌, 세 걸음 진폭은 node 로 다시 계산해 맞음 |
+| random-circuit-sampling | 실험 연도와 "제안되었다" 를 뺌, Σp² = 0.365 확인 |
+| shor-algorithm | Q = 4 변환과 N = 15 측정값을 확인함, 고칠 것 없음 |
+| simon-algorithm | 오라클 분리와 Shor 알고리즘 문장의 이름을 진술로 바꿈 |
+| hidden-subgroup-problem | 유일 최단벡터 문제의 환원 문장을 진술로 바꿈 |
+| toric-code | 검사 연산자와 [[2L², 2, L]] 매개변수를 확인함, 고칠 것 없음 |
+| torontonian | 이름으로 시작하는 두 문장을 진술로 바꿈, Tor B = 1/3 과 클릭 확률 1/4 확인 |
+| uhlmann-theorem | "행렬식으로 바꿔" 를 제곱근과 대각합으로 바로잡음 |
+| hamiltonian-simulation | 제안자 문장 넷을 진술로 바꿈, Trotter 표와 2차 공식 오차는 node 로 다시 계산해 맞음 |
 
 ## 남긴 문제
 
