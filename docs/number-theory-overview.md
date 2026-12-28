@@ -41,6 +41,7 @@ graph TD
   - [Collatz 추측](collatz-conjecture.md): 짝수는 반으로, 홀수는 3n + 1 로 보내기를 되풀이하면 언제나 1 이 된다는 추측, 처음 k 단계의 짝홀을 정하는 법 2ᵏ 의 나머지와 Terras 밀도 정리
   - [구거법](casting-out-nines.md): 숫자 합이 법 9 의 나머지를 보존하는 것으로 곱셈과 덧셈을 검산하고, 자리 바뀜과 9 의 배수만큼의 실수는 놓친다. 번갈아 합으로 하는 법 11 의 검산
 - [Kaprekar 과정](kaprekar-routine.md): 숫자를 큰 순서와 작은 순서로 놓은 두 수의 차를 되풀이하면 네 자리는 일곱 번 안에 6174 에, 세 자리는 여섯 번 안에 495 에 이른다. 차가 9 의 배수이고 999(a − e) + 90(b − c) 꼴이라는 셈
+- [행복수](happy-numbers.md): 숫자 제곱의 합을 되풀이해 1 에 이르는 수, 네 자리 이상에서 값이 줄어 243 이하로 내려온다는 논증, 4 에서 도는 길이 8 의 순환과 밀도가 수렴하지 않는다는 것
 - [유클리드 알고리즘](euclidean-algorithm.md): 최대공약수와 Bézout 항등식
   - [Frobenius 동전 문제](frobenius-coin-problem.md): 두 액면으로 낼 수 없는 가장 큰 금액 ab − a − b, 틈의 대칭성과 수치 반군
   - [이집트 분수](egyptian-fractions.md): 서로 다른 단위분수의 합으로 쓴 분수, 분자가 줄어 끝나는 [탐욕 알고리즘](greedy-algorithms.md), Sylvester 수열과 Erdős–Straus 추측
@@ -94,6 +95,7 @@ graph TD
     - [Hermite 표준형](hermite-normal-form.md): 정수 행렬에 행 연산만 해서 얻는 계단 꼴, 격자마다 하나로 정해지는 기저, 두 생성계가 같은 격자를 만드는지와 소속의 판정
     - [Blichfeldt 정리](blichfeldt-theorem.md): 넓이 A 인 도형을 옮겨 격자점을 ⌈A⌉ 개 이상 담는 정리, 단위 정사각형으로 잘라 겹쳐 모으는 증명, Minkowski 정리의 유도
 - [타원곡선](elliptic-curves.md): 세제곱 곡선 위의 점이 이루는 아벨군과 그 군에서의 이산로그
+  - [택시 수](taxicab-numbers.md): 세제곱 두 개의 합으로 n 가지로 쓰이는 가장 작은 수 1729 와 87539319, 곡선 x³ + y³ = A 의 유리점을 통분해 모든 n 에서 있음을 보이는 논증, 가장 작다는 증명이 없는 Ta(6)
 - [Pollard p − 1 방법](pollard-p-minus-1.md): 작은 소수들의 곱 k 로 aᵏ − 1 과 n 의 최대공약수를 구해 p − 1 이 매끄러운 소인수 p 를 찾는다. 둘째 단계와 강한 소수
   - [Williams p + 1 방법](williams-p-plus-1.md): 판별식이 비잉여인 Lucas 수열 Vₖ − 2 와 n 의 최대공약수로 p + 1 이 매끄러운 소인수 p 를 찾는다
 - [타원곡선 인수분해](elliptic-curve-factorization.md): 법 n 의 곡선에서 스칼라 곱을 계산하다 법 n 의 역원이 없어 나눗셈이 실패하면 그 분모와 n 의 최대공약수로 인수를 찾는다. 시간이 가장 작은 소인수의 크기로 정해진다

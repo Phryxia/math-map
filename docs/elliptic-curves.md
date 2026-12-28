@@ -141,6 +141,7 @@ $E[n]$ 은 $nP=O$ 인 점 $P$ 들의 군이고, $\mu_n$ 은 $1$ 의 $n$ 제곱�
 - [Selmer 군과 Tate–Shafarevich 군](selmer-tate-shafarevich.md)
 - [Siegel 의 정수점 정리](siegel-integral-points.md)
 - [Szpiro 추측](szpiro-conjecture.md)
+- [택시 수](taxicab-numbers.md)
 
 ### 국소적 구조
 

@@ -69,5 +69,6 @@ $2\cdot 2=4$ 와 맞는다. 법 $11$ 의 검산은 이웃한 두 숫자가 바�
 ## 더 알아보기
 
 - [Kaprekar 과정](kaprekar-routine.md)
+- [행복수](happy-numbers.md)
 
 #number_theory #algorithms
