@@ -46,6 +46,7 @@ graph TD
   - [이집트 분수](egyptian-fractions.md): 서로 다른 단위분수의 합으로 쓴 분수, 분자가 줄어 끝나는 [탐욕 알고리즘](greedy-algorithms.md), Sylvester 수열과 Erdős–Straus 추측
 - [소수](primes.md): 산술의 기본 정리
   - [Möbius 반전 공식](mobius-inversion.md): 약수 합성곱이 주는 산술함수의 환과 그 환에서의 역원
+  - [Ulam 나선](ulam-spiral.md): 정수를 정사각형 나선으로 놓으면 소수가 대각선에 몰리는 그림, 대각선이 4x² + bx + c 꼴 이차식의 값이라는 계산, 41 에서 시작한 나선의 소수 40 개와 Hardy–Littlewood 추측 F
 - [abc 추측](abc-conjecture.md): 서로소 $a+b=c$ 에서 $c$ 가 $\mathrm{rad}(abc)^{1+\varepsilon}$ 을 넘는 경우가 유한개라는 추측, 다항식의 Mason–Stothers 정리
   - [Brocard 문제](brocard-problem.md): n! + 1 이 제곱수인 n 은 4, 5, 7 밖에 알려지지 않았다, 제곱잉여로 거른 10⁹ 까지의 탐색과 abc 추측에서 나오는 유한성
 - [완전수](perfect-numbers.md): 약수의 합이 자기 자신의 두 배인 수, 짝수 완전수와 Mersenne 소수의 Euclid–Euler 대응

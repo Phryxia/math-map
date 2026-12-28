@@ -145,6 +145,7 @@ Diophantus 방정식의 해 존재, 제곱수 판정, 약수 함수의 계산이
 - [체 방법](sieve-methods.md)
 - [Riemann zeta 함수](riemann-zeta.md)
 - [소수 정리](prime-number-theorem.md)
+- [Ulam 나선](ulam-spiral.md)
 
 ### 약수와 Diophantine 문제
 

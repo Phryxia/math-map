@@ -94,10 +94,16 @@ $$
 
 ## 더 알아보기
 
+### 되풀이로 정한 수열
+
 - [Collatz 추측](collatz-conjecture.md)
+- [Van Eck 수열](van-eck-sequence.md)
+- [Recamán 수열](recaman-sequence.md)
+
+### 퍼즐과 항등식
+
 - [Josephus 문제](josephus-problem.md)
 - [하노이의 탑](tower-of-hanoi.md)
 - [Nicomachus 정리](nicomachus-theorem.md)
-- [Van Eck 수열](van-eck-sequence.md)
 
 #logic #foundations #combinatorics
