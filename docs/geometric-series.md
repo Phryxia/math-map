@@ -89,5 +89,6 @@ $$
 - [급수의 수렴판정](series-convergence.md)
 - [기하분포](geometric-distribution.md)
 - [Aitken Δ² 과정](aitken-delta-squared.md)
+- [Conway 병사 놀이](conways-soldiers.md)
 
 #analysis #combinatorics
