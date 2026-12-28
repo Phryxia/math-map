@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 244 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 254 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -252,6 +252,16 @@
 | monogamy-of-entanglement | X 상태 공존도와 W 상태 등호를 확인함, 고칠 것 없음 |
 | entanglement-of-formation | 가법성 문단의 이름 문장을 진술로 바꾸고 통로를 양자 채널로 맞춤, C=p 확인 |
 | quantum-error-correction | 거리 정의 문장, 정정 능력의 무게 문장, Singleton 한계의 출처, 토러스 부호 앞 이름을 고침 |
+| gottesman-knill | CNOT 이 표의 네 열에 걸린다는 것을 밝힘, SXS† 와 TXT† 확인 |
+| quantum-key-distribution | BB84 와 얽힘 기반 규약 앞의 제안자 이름과 연도를 뺌 |
+| mutually-unbiased-bases | ⟨+i\|+⟩ 를 (1−i)/2 로 바로잡음, Gauss 합 문장을 합의 절댓값으로 고침 |
+| entropic-uncertainty | 약한 하한 문장의 이름을 빼고, 키 비율을 1 − 2h(e) 로 바로잡음 |
+| quantum-phase-estimation | 반복형 방법 앞의 이름을 뺌, φ = 1/3 확률 0.70 과 성공 확률 하한 확인 |
+| quantum-query-complexity | 충돌 문제 문장을 진술로 바꿈 |
+| quantum-state-discrimination | 최적 측정의 고유벡터가 ρ − σ 의 것임을 밝힘, 대각합 거리와 π/8 기저 확인 |
+| quantum-teleportation | Bell 측정 대응과 11 결과의 보정을 확인함, 고칠 것 없음 |
+| magic-state-distillation | 15 대 1 절차 앞의 이름을 뺌, 35ε³ 와 두 단계 오류율 확인 |
+| measurement-based-quantum-computation | 한 비트 순간이동과 부산물 교환 관계를 확인함, 고칠 것 없음 |
 
 ## 남긴 문제
 
