@@ -52,7 +52,7 @@ $\tau\_a(G)$ 에서 $b$ 의 이웃은 $N(b)$ 와 $N(a)\setminus b$ 의 대칭차
 
 ## Van den Nest–Dehaene–De Moor 정리
 
-두 그래프 상태 $\vert G\rangle,\vert H\rangle$ 가 국소 Clifford 동치인 것과, $G$ 에서 국소 보완을 몇 번 해서 $H$ 를 얻는 것은 동치다[^1]. 이것이 Van den Nest–Dehaene–De Moor 정리(Van den Nest–Dehaene–De Moor theorem)다. 국소 보완 규칙이 한쪽 방향이다. 반대 방향은 Gottesman–Knill 정리의 이진 표현으로 국소 Clifford 동치를 $\mathbb F\_2$ 위의 방정식으로 적고, 그 해가 국소 보완의 열에서 나온다는 것을 보여 증명한다. 같은 논문은 모든 안정자 상태가 어떤 그래프 상태와 국소 Clifford 동치라는 것도 보였다.
+두 그래프 상태 $\vert G\rangle,\vert H\rangle$ 가 국소 Clifford 동치인 것과, $G$ 에서 국소 보완을 몇 번 해서 $H$ 를 얻는 것은 동치다[^1]. 이것이 Van den Nest–Dehaene–De Moor 정리(Van den Nest–Dehaene–De Moor theorem)다. 국소 보완 규칙이 한쪽 방향이다. 반대 방향은 Gottesman–Knill 정리의 이진 표현으로 국소 Clifford 동치를 $\mathbb F\_2$ 위의 방정식으로 적고, 그 해가 국소 보완의 열에서 나온다는 것을 보여 증명한다. 모든 안정자 상태는 어떤 그래프 상태와 국소 Clifford 동치이기도 하다[^1].
 
 정점 $a$ 를 가운데에 둔 별 그래프에서 $a$ 에서 국소 보완하면 이웃끼리 모두 이어져 완전 그래프가 된다. 그래서 별 그래프와 완전 그래프의 그래프 상태는 국소 Clifford 동치이고, 둘 다 GHZ(Greenberger–Horne–Zeilinger) 상태 $\tfrac1{\sqrt 2}(\vert 0\cdots 0\rangle+\vert 1\cdots 1\rangle)$ 와 국소 Clifford 동치다.
 
@@ -64,7 +64,7 @@ $X$ 측정도 국소 보완 세 번과 정점 지우기로 적힌다[^2]. 그래
 
 # 활용
 
-- 정점 부분 그래프. 국소 보완과 정점 지우기를 되풀이해 얻는 그래프를 **정점 부분 그래프(vertex-minor)** 라 한다. A. Bouchet 가 등방 체계(isotropic system)를 연구하며 도입했다[^3]. 그래프 상태에서는 Pauli 측정과 한 큐비트 Clifford 게이트로 얻을 수 있는 그래프 상태가 정점 부분 그래프다.
+- 정점 부분 그래프. 국소 보완과 정점 지우기를 되풀이해 얻는 그래프를 **정점 부분 그래프(vertex-minor)** 라 하고, 이 개념은 등방 체계(isotropic system)를 그래프로 나타내는 데서 나온다[^3]. 그래프 상태에서는 Pauli 측정과 한 큐비트 Clifford 게이트로 얻을 수 있는 그래프 상태가 정점 부분 그래프다.
 - 계수 폭. 그래프의 계수 폭(rank-width)은 국소 보완으로 바뀌지 않고, 정점 부분 그래프에서 커지지 않는다[^4]. 계수 폭이 유계인 그래프 족의 그래프 상태에서는 측정 기반 계산이 고전적으로 흉내 내진다[^5]. 정사각형 격자는 계수 폭이 한 변의 길이와 함께 커지므로 이 결과에 걸리지 않는다.
 - 회로 간소화. 양자 회로를 그래프 꼴의 도형으로 적고 국소 보완과 그 변형으로 Clifford 부분의 정점을 지워 게이트 수를 줄이는 방법이 있다[^6].
 

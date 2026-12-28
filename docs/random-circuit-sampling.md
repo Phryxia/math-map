@@ -48,9 +48,9 @@ $$
 
 # 활용
 
-- 양자 우위 실험. 2019 년 실험은 큐비트 $53$ 개와 깊이 $20$ 의 회로로 $F\_{\mathrm{XEB}}\approx 0.002$ 인 표본 백만 개를 약 $200$ 초에 얻었다[^1]. 이후 텐서망 축약으로 같은 회로의 표본을 고전 컴퓨터로 수 시간 만에 얻었다[^3].
+- 양자 우위 실험. 큐비트 $53$ 개와 깊이 $20$ 의 회로로 한 실험은 $F\_{\mathrm{XEB}}\approx 0.002$ 인 표본 백만 개를 약 $200$ 초에 얻었다[^1]. 이후 텐서망 축약으로 같은 회로의 표본을 고전 컴퓨터로 수 시간 만에 얻었다[^3].
 - 장치 검증. 회로를 바꿔 가며 $F\_{\mathrm{XEB}}$ 를 재면 게이트 오류율의 곱으로 장치 전체의 충실도를 어림한다.
-- 인증된 무작위 비트. 표본의 $F\_{\mathrm{XEB}}$ 가 문턱을 넘으면 표본에 일정한 양의 무작위성이 있다는 것을 계산적 가정 아래 보이는 규약이 제안되었다.
+- 인증된 무작위 비트. 표본의 $F\_{\mathrm{XEB}}$ 가 문턱을 넘으면 표본에 일정한 양의 무작위성이 있다는 것을 계산적 가정 아래 보이는 규약이 있다.
 
 [^1]: F. Arute et al., Quantum supremacy using a programmable superconducting processor, *Nature* 574 (2019), 505–510.
 [^2]: A. Bouland, B. Fefferman, C. Nirkhe, U. Vazirani, On the complexity and verification of quantum random circuit sampling, *Nature Physics* 15 (2019), 159–163.

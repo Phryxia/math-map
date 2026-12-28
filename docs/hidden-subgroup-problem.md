@@ -74,7 +74,7 @@ $G$ 가 유한 아벨군이면 Fourier 표본추출의 결과는 $H^\perp$ 에�
 
 비아벨군에서 Fourier 변환은 [군 표현](group-representations.md)의 기약표현과 그 행렬 성분으로 정의된다. 질의 수만 보면 어느 유한군에서나 $\log\vert G\vert$ 의 다항식 번의 질의로 $H$ 를 정할 수 있다[^3]. 그 질의 결과에서 $H$ 를 다항 시간에 계산하는 방법은 군마다 따로 찾아야 한다.
 
-- 이면체군 $D_N$. Kuperberg 의 알고리즘이 시간 $2^{O(\sqrt{\log N})}$ 에 푼다[^4]. Regev 는 격자의 유일 최단벡터 문제(unique shortest vector problem)를 잉여류 상태를 쓰는 이면체군 문제로 환원했다[^5].
+- 이면체군 $D_N$. Kuperberg 알고리즘이 시간 $2^{O(\sqrt{\log N})}$ 에 푼다[^4]. 격자의 유일 최단벡터 문제(unique shortest vector problem)는 잉여류 상태를 쓰는 이면체군 문제로 환원된다[^5].
 - [대칭군](symmetric-groups.md) $S_n$. [그래프 동형 문제](graph-isomorphism.md)는 $S_{2n}$ 의 숨은 부분군 문제로 적힌다. 연결된 두 그래프 $X,Y$ 의 정점을 $2n$ 개로 모은 합 $X\sqcup Y$ 에 순열 $\pi$ 를 적용한 그래프를 $f(\pi)$ 로 두면, $f$ 가 숨기는 부분군은 $X\sqcup Y$ 의 자기동형군이고, $X\cong Y$ 일 때만 두 부분을 맞바꾸는 원소가 들어 있다. 잉여류 상태를 하나씩 따로 측정하는 방법으로는 이 부분군을 구별하지 못하고, $\Omega(n\log n)$ 개의 잉여류 상태를 함께 측정해야 한다[^6].
 
 # 활용
