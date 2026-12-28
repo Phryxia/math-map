@@ -122,6 +122,7 @@ $$
 - [Newton 법](newton-method.md)
 - [Aitken Δ² 과정](aitken-delta-squared.md)
 - [Anderson 가속](anderson-acceleration.md)
+- [Dottie 수](dottie-number.md)
 
 ### 다른 분야에서의 쓰임
 

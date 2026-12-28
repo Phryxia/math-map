@@ -92,5 +92,6 @@ $\int_{-\infty}^\infty x\thinspace dx$ 는 $\int_0^\infty x\thinspace dx$ 가 �
 
 - [Jordan 보조정리](jordan-lemma.md)
 - [Barbalat 보조정리](barbalat-lemma.md)
+- [Gabriel 의 뿔](gabriels-horn.md)
 
 #analysis #probability

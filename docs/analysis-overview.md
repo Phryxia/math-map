@@ -122,6 +122,7 @@ graph TD
 - [Lipschitz 사상](lipschitz-maps.md): 거리를 상수배 이내로 옮기는 조건, McShane 확장
 - [축약사상 고정점 정리](banach-fixed-point.md): 완비성이 해의 존재와 유일성을 주는 첫 사례
   - [Aitken Δ² 과정](aitken-delta-squared.md): 연속한 세 항에서 오차의 공비와 극한을 함께 푸는 가속, 기하수열에서의 정확성, 이차 수렴하는 Steffensen 법
+  - [Dottie 수](dottie-number.md): cos x = x 의 하나뿐인 실근 0.739085…, 두 번 반복한 뒤 [cos 1, 1] 위의 축약으로 보이는 모든 출발점에서의 수렴, Newton 법과의 비교, 초월성, Kepler 방정식과 베타분포 중앙값으로 쓴 꼴
 - [Ekeland 변분 원리](ekeland-variational-principle.md): 아래로 유계인 하반연속 함수에 거의 최소이고 기울기 ε 보다 빨리 떨어지지 않는 점이 있다는 정리, Palais–Smale 열, Caristi 고정점 정리, 완비성과의 동치
   - [산길 정리](mountain-pass-theorem.md): 두 골짜기를 잇는 길들의 최고 높이 가운데 가장 낮은 값이 임계값이라는 정리, Palais–Smale 조건, 조건이 없을 때의 반례, 반선형 타원 방정식의 해
 - [Hölder 공간](holder-spaces.md): 거리의 $\alpha$ 제곱으로 차를 통제하는 함수의 Banach 공간, Morrey 부등식과 지수의 포함관계
@@ -178,6 +179,7 @@ graph TD
   - [치환적분](integration-by-substitution.md): 적분변수를 바꾸는 공식, 여러 변수에서 Jacobi 행렬식의 절댓값으로 주는 부피 배율, 극좌표와 Gauss 적분
   - [이상적분](improper-integral.md): 무한 구간과 끝점에서 유계가 아닌 함수의 적분을 극한으로 정한 것, 거듭제곱 함수와 비교 판정, 절대수렴과 조건수렴, 적분판정과 Cauchy 주값
     - [Barbalat 보조정리](barbalat-lemma.md): 수렴하는 함수의 도함수가 균등연속이면 0 으로 간다는 정리, 좁아지는 삼각형 반례, 감소하고 아래로 유계인 Lyapunov 함수의 미분이 0 으로 가는 따름정리
+    - [Gabriel 의 뿔](gabriels-horn.md): y = 1/x 를 돌린 뿔의 부피 π 와 2π ln a 이상으로 커지는 겉넓이, 칠장이의 역설과 물감의 두께, y = x^(−p) 에서 1/2 < p ≤ 1 인 경우, 겉넓이가 유한하면 부피도 유한한 회전체
   - [부분적분](integration-by-parts.md): 곱의 미분법을 적분한 공식, 경계항이 사라질 때의 약한 도함수, 발산 정리로 쓴 다변수판과 합의 부분적분, Fourier 계수의 감소
   - [Leibniz 적분 규칙](leibniz-integral-rule.md): 매개변수로 미분할 때 미분을 적분 안으로 넣는 조건, 움직이는 적분 구간, 연속성이 없는 반례와 Lebesgue 적분판
   - [곡선의 길이](arc-length.md): 꺾은선 길이의 상한, 속력의 적분 공식과 호길이 매개화, 길이가 무한인 연속 곡선
