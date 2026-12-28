@@ -104,6 +104,7 @@ $$
 ## 더 알아보기
 
 - [Fibonacci 수](fibonacci-numbers.md)
+- [Perrin 수](perrin-numbers.md)
 - [Bernoulli 법](bernoulli-method.md)
 - [선형 되먹임 자리이동 레지스터](linear-feedback-shift-registers.md)
 - [Berlekamp–Massey 알고리즘](berlekamp-massey.md)

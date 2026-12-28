@@ -160,6 +160,7 @@ Fermat 판정(Fermat test)은 무작위 $a$ 에 대해 $a^{n-1}$ 을 계산하�
 ### 소수 판정과 암호
 
 - [Miller–Rabin 판정](miller-rabin-test.md)
+- [Perrin 수](perrin-numbers.md)
 - [AKS 소수 판정법](aks-primality-test.md)
 - [Pollard p − 1 방법](pollard-p-minus-1.md)
 - [RSA 암호](rsa-cryptosystem.md)

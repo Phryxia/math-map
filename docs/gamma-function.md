@@ -183,5 +183,6 @@ $$
 - [Laplace 방법](laplace-method.md)
 - [Mellin 변환](mellin-transform.md)
 - [Dirichlet 분포](dirichlet-distribution.md)
+- [2학년의 꿈](sophomores-dream.md)
 
 #analysis #complex_analysis #computation

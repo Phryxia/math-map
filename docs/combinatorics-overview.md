@@ -66,6 +66,7 @@ graph TD
 - [Fibonacci 수](fibonacci-numbers.md): 두 앞 항의 합으로 정해지는 수열, Binet 공식과 Cassini 항등식, Zeckendorf 정리와 최대공약수 성질
   - [Lucas 수열](lucas-sequences.md): 앞 두 항의 일차결합으로 다음 항을 만드는 두 수열 U, V, 배수 공식과 최대공약수 성질, 소수 법의 합동, [Lucas–Lehmer 판정](lucas-lehmer-test.md)과 [Pell 방정식](pell-equation.md)
   - [Pisano 주기](pisano-period.md): Fibonacci 수를 n 으로 나눈 나머지의 주기, 첫 영점과의 비 1·2·4, 소수 법에서 p − 1 과 2(p + 1) 을 나누는 성질, π(n) ≤ 6n
+- [Perrin 수](perrin-numbers.md): 3, 0, 2 에서 시작해 P(n) = P(n − 2) + P(n − 3) 으로 이어지는 수열, 세 근의 거듭제곱 합으로 보이는 소수 p 의 P(p) 나누어떨어짐, 가장 작은 Perrin 유사소수 271441 = 521², 행렬 거듭제곱으로 P(n) mod n 을 구하는 판정, 순환 그래프의 극대 독립집합. 정수론 개관의 Fermat 소정리를 먼저 읽는다
 
 ## 분할과 조합적 종
 
