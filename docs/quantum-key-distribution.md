@@ -14,7 +14,7 @@
 
 ## BB84 규약
 
-**BB84 규약(BB84 protocol)** 은 Bennett 과 Brassard 가 1984 년에 제시한 다음 절차다[^1].
+**BB84 규약(BB84 protocol)** 은 다음 절차다[^1].
 
 1. 앨리스가 비트 $a\_i$ 와 기저 $\theta\_i\in\lbrace Z,X\rbrace$ 를 $i=1,\dots,N$ 마다 독립으로 고르게 뽑고, 기저 $\theta\_i$ 로 $a\_i$ 를 적은 큐비트를 보낸다.
 2. 밥이 기저 $\theta'\_i$ 를 독립으로 고르게 뽑아 측정하고 결과 $b\_i$ 를 얻는다.
@@ -64,7 +64,7 @@ $$
 # 활용
 
 - 정보이론적 안전성. 최종 키를 일회용 패드(one-time pad)로 쓰면, 안전성이 계산 난이도 가정에 기대지 않는다. [Shor 알고리즘](shor-algorithm.md)이 깨는 RSA(Rivest–Shamir–Adleman)나 Diffie–Hellman 키 교환과 달리, 양자 컴퓨터가 생겨도 이미 만든 키의 안전성이 바뀌지 않는다.
-- 얽힘 기반 규약. Ekert 의 규약은 앨리스가 큐비트를 보내는 대신 얽힌 쌍을 나눠 측정하고, [Bell 부등식](bell-inequality.md)의 값으로 도청을 검사한다. 장치 내부를 믿지 않는 장치 무관 양자 키 분배가 이 방향의 규약이다.
+- 얽힘 기반 규약. 앨리스가 큐비트를 보내는 대신 두 사람이 얽힌 쌍을 나눠 측정하고, [Bell 부등식](bell-inequality.md)의 값으로 도청을 검사한다. 장치 내부를 믿지 않는 장치 무관 양자 키 분배가 이 방향의 규약이다.
 - 실제 구현. 광자 하나의 편광이나 위상에 비트를 싣는다. 약한 레이저 펄스에는 광자가 둘 이상 들어 있을 수 있어, 펄스 세기를 무작위로 바꾸는 미끼 상태(decoy state) 방법으로 그 공격을 검출한다.
 
 [^1]: C. H. Bennett, G. Brassard, Quantum cryptography: Public key distribution and coin tossing, *Proceedings of the IEEE International Conference on Computers, Systems and Signal Processing*, Bangalore (1984), 175–179. 재수록 *Theoretical Computer Science* 560 (2014), 7–11.

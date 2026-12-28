@@ -12,13 +12,13 @@
 
 $$
 \begin{aligned}
-Z&:\ \vert 0\rangle,\ \vert 1\rangle\cr
-X&:\ \vert\pm\rangle=\tfrac1{\sqrt2}(\vert 0\rangle\pm\vert 1\rangle)\cr
-Y&:\ \vert\pm i\rangle=\tfrac1{\sqrt2}(\vert 0\rangle\pm i\vert 1\rangle)
+Z&:\quad\vert 0\rangle,\quad\vert 1\rangle\cr
+X&:\quad\vert\pm\rangle=\tfrac1{\sqrt2}(\vert 0\rangle\pm\vert 1\rangle)\cr
+Y&:\quad\vert\pm i\rangle=\tfrac1{\sqrt2}(\vert 0\rangle\pm i\vert 1\rangle)
 \end{aligned}
 $$
 
-$\vert\langle +\vert 0\rangle\vert^2=\tfrac12$ 이고, $\langle +i\vert +\rangle=\tfrac{1+i}2$ 이라 그 절댓값의 제곱도 $\tfrac12$ 이다. 세 기저 가운데 어느 둘을 골라도, 한 기저의 상태를 다른 기저로 측정한 확률이 모두 $\tfrac12$ 이다.
+$\vert\langle +\vert 0\rangle\vert^2=\tfrac12$ 이고, $\langle +i\vert +\rangle=\tfrac{1-i}2$ 이라 그 절댓값의 제곱도 $\tfrac12$ 이다. 세 기저 가운데 어느 둘을 골라도, 한 기저의 상태를 다른 기저로 측정한 확률이 모두 $\tfrac12$ 이다.
 
 네 번째 기저는 더할 수 없다. [밀도 행렬](density-matrix.md)의 Bloch 공에서 순수 상태는 구면 위의 점이고, 두 순수 상태의 겹침은 두 점의 위치 벡터 $r,s$ 로 $\tfrac12(1+r\cdot s)$ 다. 겹침이 $\tfrac12$ 인 것은 $r\perp s$ 와 같다. 기저 하나는 구면의 마주 보는 두 점, 곧 축 하나이므로, 서로 편향 없는 기저는 서로 수직인 축이고 3 차원에는 수직인 축이 셋뿐이다.
 
@@ -56,7 +56,7 @@ $$
 
 표준 기저와, $a$ 마다 $\lbrace v\_{a,b}:b\in\mathbb F\_p\rbrace$ 로 된 기저 $p$ 개를 합친 $p+1$ 개가 완전한 모임이다[^2].
 
-같은 $a$ 의 두 벡터는 내적이 $\tfrac1p\sum_x\omega^{(b'-b)x}$ 라 $b\ne b'$ 이면 $0$ 이다. 표준 기저의 벡터와의 내적은 절댓값이 $\tfrac1{\sqrt p}$ 다. $a\ne a'$ 이면 내적이 $\tfrac1p\sum_x\omega^{cx^2+ex}$ ($c=a'-a\ne0$) 꼴이고, 제곱을 완성하면 [Gauss 합](gauss-sums.md)이 되어 절댓값이 $\sqrt p$ 다. 그래서 내적의 절댓값의 제곱은 $\tfrac1p$ 다.
+같은 $a$ 의 두 벡터는 내적이 $\tfrac1p\sum_x\omega^{(b'-b)x}$ 라 $b\ne b'$ 이면 $0$ 이다. 표준 기저의 벡터와의 내적은 절댓값이 $\tfrac1{\sqrt p}$ 다. $a\ne a'$ 이면 내적이 $\tfrac1p\sum_x\omega^{cx^2+ex}$ ($c=a'-a\ne0$) 꼴이고, 제곱을 완성하면 합이 [Gauss 합](gauss-sums.md)에 절댓값 $1$ 인 수를 곱한 꼴이 되어 합의 절댓값이 $\sqrt p$ 다. 그래서 내적의 절댓값의 제곱은 $\tfrac1p$ 다.
 
 $d$ 가 소수의 거듭제곱이면 유한체 $\mathbb F\_d$ 로 같은 구성이 되어 완전한 모임이 있다[^1]. $d=6$ 에서는 서로 편향 없는 기저 셋이 알려져 있고, 넷이 있는지는 알려져 있지 않다[^3].
 

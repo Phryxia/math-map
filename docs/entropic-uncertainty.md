@@ -66,7 +66,7 @@ $\vert x\_i\vert^2=p\_i$, $\vert y\_j\vert^2=q\_j$ 이므로 양변의 로그를
 
 $c=\tfrac1{\sqrt d}$ 이면 하한은 $\log\_2d$ 다. $\rho$ 가 $A$ 의 기저 벡터이면 $H(A)=0$ 이고 $B$ 의 결과가 고르게 나와 $H(B)=\log\_2d$ 이므로 등호다. 직관 절에서 합이 $1$ 비트인 네 점이 이 경우다.
 
-Deutsch 가 처음 얻은 하한은 $-2\log\_2\tfrac{1+c}2$ 였다[^2]. $c=\tfrac1{\sqrt2}$ 에서 이 값은 $0.46$ 비트이고, 상호 편향 없는 기저에서 등호에 이르지 못한다.
+이보다 약한 하한 $-2\log\_2\tfrac{1+c}2$ 도 성립한다[^2]. $c=\tfrac1{\sqrt2}$ 에서 이 값은 $0.46$ 비트이고, 상호 편향 없는 기저에서 등호에 이르지 못한다.
 
 ## 여러 기저의 합
 
@@ -90,7 +90,7 @@ $$
 
 # 활용
 
-- [양자 키 분배](quantum-key-distribution.md). 같은 논문의 다른 꼴 $H(X\vert E)+H(Z\vert R)\ge 1$ 에서 받는 사람 $R$ 의 불확실성 $H(Z\vert R)$ 는 오류율 $e$ 로 $h(e)$ 이하다. 그래서 엿듣는 사람의 불확실성이 $1-h(e)$ 이상이고, 이것이 키 비율의 하한이다[^4].
+- [양자 키 분배](quantum-key-distribution.md). 같은 논문의 다른 꼴 $H(X\vert E)+H(Z\vert R)\ge 1$ 에서 받는 사람 $R$ 의 불확실성 $H(Z\vert R)$ 는 오류율 $e$ 로 $h(e)$ 이하다. 그래서 엿듣는 사람의 불확실성이 $1-h(e)$ 이상이고, 여기서 정보 조정에 드는 $h(e)$ 를 빼면 키 비율의 하한 $1-2h(e)$ 가 나온다[^4].
 - 연속 변수. [불확정성 원리](uncertainty-principle.md)의 [Fourier 변환](fourier-transform.md) 쌍에서 $\vert f\vert^2$ 와 $\vert\hat f\vert^2$ 의 미분 엔트로피의 합이 $\ln\tfrac e2$ nat 이상이라는 Hirschman–Beckner 부등식(Hirschman–Beckner inequality)이 같은 꼴이다[^5]. 이 부등식에서 Heisenberg 부등식이 유도된다.
 
 [^1]: H. Maassen, J. B. M. Uffink, "Generalized entropic uncertainty relations", *Physical Review Letters* 60 (1988), 1103–1106.

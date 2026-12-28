@@ -52,7 +52,7 @@ $$
 P_{\max}=\tfrac12\big(1+\Vert p\rho-(1-p)\sigma\Vert_1\big)
 $$
 
-이다(Helstrom 한계, Helstrom bound)[^1]. $p=\tfrac12$ 이면 $\tfrac12(1+T(\rho,\sigma))$ 이다. 최적 측정은 $p\rho-(1-p)\sigma$ 의 양의 고윳값의 고유공간으로의 사영과 그 여공간으로의 사영이다. 개요의 두 상태는 $\tfrac12(1+\tfrac1{\sqrt 2})=\cos^2\tfrac\pi8$ 이고, 고윳값 $\tfrac1{\sqrt 2}$ 의 고유벡터가 직관 절의 $\vert v\_0\rangle$ 이다.
+이다(Helstrom 한계, Helstrom bound)[^1]. $p=\tfrac12$ 이면 $\tfrac12(1+T(\rho,\sigma))$ 이다. 최적 측정은 $p\rho-(1-p)\sigma$ 의 양의 고윳값의 고유공간으로의 사영과 그 여공간으로의 사영이다. 개요의 두 상태는 $\tfrac12(1+\tfrac1{\sqrt 2})=\cos^2\tfrac\pi8$ 이고, $\rho-\sigma$ 의 고윳값 $\tfrac1{\sqrt 2}$ 의 고유벡터가 직관 절의 $\vert v\_0\rangle$ 이다.
 
 $p\rho-(1-p)\sigma=A\_+-A\_-$ 를 양의 부분과 음의 부분으로 나누면 다음이 성립한다.
 

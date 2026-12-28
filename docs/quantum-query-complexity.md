@@ -63,7 +63,7 @@ $\mathrm{OR}\_N(x)=x\_1\vee\cdots\vee x\_N$ 은 $\widetilde{\deg}(\mathrm{OR}\_N
 # 활용
 
 - 알고리즘의 최적성. Grover 알고리즘의 $O(\sqrt N)$ 이 최적이라는 것과, 구조 없는 탐색에서 양자 계산의 이득이 제곱근에 그친다는 것을 다항식 방법으로 보인다.
-- 충돌 문제. 2 대 1 함수에서 같은 값을 갖는 두 입력을 찾는 문제의 양자 질의 복잡도가 $\Theta(N^{1/3})$ 이라는 것이 근사 차수 하한으로 증명되었다[^6]. 같은 값을 갖는 입력의 쌍이 부분군의 잉여류를 이루지 않으면 [숨은 부분군 문제](hidden-subgroup-problem.md)의 다항 로그 질의가 통하지 않는다.
+- 충돌 문제. 2 대 1 함수에서 같은 값을 갖는 두 입력을 찾는 문제의 양자 질의 복잡도는 $\Theta(N^{1/3})$ 이고, 하한은 근사 차수로 얻는다[^6]. 같은 값을 갖는 입력의 쌍이 부분군의 잉여류를 이루지 않으면 [숨은 부분군 문제](hidden-subgroup-problem.md)의 다항 로그 질의가 통하지 않는다.
 
 [^1]: R. Beals, H. Buhrman, R. Cleve, M. Mosca, R. de Wolf, Quantum lower bounds by polynomials, *Journal of the ACM* 48 (2001), 778–797.
 [^2]: N. Nisan, M. Szegedy, On the degree of Boolean functions as real polynomials, *Computational Complexity* 4 (1994), 301–313.
