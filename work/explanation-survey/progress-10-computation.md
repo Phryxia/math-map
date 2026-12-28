@@ -1,6 +1,6 @@
 # 진행 10-computation
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 234 / 314.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 244 / 314.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-10 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -242,6 +242,16 @@
 | jordan-wigner-transformation | 풀이 제안자 문장을 진술로 바꿈 |
 | bravyi-kitaev-transformation | 세 집합과 수 연산자 식을 확인함, 고칠 것 없음 |
 | kitaev-chain | 바닥 상태를 바꾸는 연산의 위상을 밝힘, 두 모드 해밀토니언은 행렬로 계산해 맞음 |
+| postselected-quantum-computation | Beigel–Reingold–Spielman 정리 문장의 제안자 이름을 빼고 출처를 증명 방법에 붙임 |
+| iqp-circuits | 진폭 3/4 와 Clifford 경우를 확인함, 고칠 것 없음 |
+| quantum-channels | Choi 행렬, Stinespring 확장, Bloch 벡터 변환을 확인함, 고칠 것 없음 |
+| quantum-entanglement | NP-어려움의 정의 문장과 분리 가능 상태의 숨은 변수 설명을 고침, 등방 상태 고윳값 확인 |
+| entanglement-distillation | 반복 규약 충실도 9/10, 0.988 과 해싱 하한 0.189 를 확인함, 고칠 것 없음 |
+| entanglement-witness | Pauli 전개 뒤 겹친 "이다" 를 뺌, 부분 전치 증인 식 확인 |
+| multipartite-entanglement | GHZ 안정자 문장을 고침, W 축소 상태의 부분 전치 고윳값 확인 |
+| monogamy-of-entanglement | X 상태 공존도와 W 상태 등호를 확인함, 고칠 것 없음 |
+| entanglement-of-formation | 가법성 문단의 이름 문장을 진술로 바꾸고 통로를 양자 채널로 맞춤, C=p 확인 |
+| quantum-error-correction | 거리 정의 문장, 정정 능력의 무게 문장, Singleton 한계의 출처, 토러스 부호 앞 이름을 고침 |
 
 ## 남긴 문제
 
