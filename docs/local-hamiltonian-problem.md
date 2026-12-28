@@ -6,7 +6,7 @@
 
 # 직관
 
-비트 둘의 제약 "두 비트가 다르다" 는 비용 $Z\_1Z\_2$ 로 적힌다. $z\_1\ne z\_2$ 이면 $-1$, 같으면 $+1$ 이고, 가장 작은 값 $-1$ 은 비트열 $01$ 이 증명서다. 검사하는 쪽은 $01$ 을 넣어 비용을 계산하면 된다.
+비트 둘의 제약 "두 비트가 다르다" 는 비용 $Z\_1Z\_2$ 로 적힌다. $z\_1\ne z\_2$ 이면 $-1$, 같으면 $+1$ 이고, 가장 작은 값 $-1$ 은 비트열 $01$ 에서 나오고, $01$ 이 증명서다. 검사하는 쪽은 $01$ 을 넣어 비용을 계산하면 된다.
 
 항 $X\_1X\_2$ 를 더해 $H=X\_1X\_2+Z\_1Z\_2$ 로 둔다. 두 항은 교환하므로 공통 고유벡터인 네 Bell 상태에서 고윳값을 읽는다.
 
@@ -57,7 +57,7 @@ $$
 
 해밀토니언은 네 항의 합이다. 입력 항은 시각 $0$ 에서 보조 큐비트가 $0$ 이 아니면 벌점을, 전파 항은 시각 $t$ 와 $t+1$ 의 성분이 $U\_{t+1}$ 로 이어지지 않으면 벌점을, 출력 항은 시각 $T$ 에서 거부하면 벌점을, 시계 항은 시계 레지스터가 올바른 꼴이 아니면 벌점을 준다.
 
-받아들일 확률이 크면 $\vert\eta\rangle$ 의 에너지가 작다. 받아들일 확률이 작으면 전파 항의 간격 $\Omega(1/T^2)$ 를 써서 모든 상태의 에너지가 $\Omega(1/T^3)$ 이상임을 보인다. 이 구성은 Feynman 의 시계 구성에서 나왔다.
+받아들일 확률이 크면 $\vert\eta\rangle$ 의 에너지가 작다. 받아들일 확률이 작으면 전파 항의 간격 $\Omega(1/T^2)$ 를 써서 모든 상태의 에너지가 $\Omega(1/T^3)$ 이상임을 보인다.
 
 ## 국소성의 축소
 
@@ -69,13 +69,13 @@ $H$ 의 항이 모두 대각 행렬이면 고유벡터가 계산 기저이고, �
 
 ## 양자 PCP 추측
 
-[PCP 정리](pcp-theorem.md)(probabilistically checkable proof)는 제약 충족 문제의 근사가 $b-a$ 를 항 수의 상수배로 둘 때에도 NP 난해하다는 정리다. 양자 PCP 추측(quantum PCP conjecture)은 $b-a\ge cL$ 인 국소 해밀토니언 문제가 상수 $c\gt 0$ 에서도 QMA 난해하다는 진술이다. 이 추측의 필요조건으로, 에너지가 $cL$ 이하인 모든 상태를 만드는 데 깊이가 커지는 회로가 필요한 해밀토니언의 족이 있다는 NLTS(no low-energy trivial states) 정리가 증명되었다[^4].
+[PCP 정리](pcp-theorem.md)(probabilistically checkable proof)는 제약 충족 문제의 근사가 $b-a$ 를 항 수의 상수배로 둘 때에도 NP 난해하다는 정리다. 양자 PCP 추측(quantum PCP conjecture)은 $b-a\ge cL$ 인 국소 해밀토니언 문제가 상수 $c\gt 0$ 에서도 QMA 난해하다는 진술이다. 양자 PCP 추측이 참이면 NLTS(no low-energy trivial states) 정리도 참이어야 한다. NLTS 정리는 에너지가 바닥 에너지보다 $cL$ 이내인 상태를 만드는 회로의 깊이가 $n$ 과 함께 한없이 커져야 하는 해밀토니언의 족이 있다는 정리이고, 증명되어 있다[^4].
 
 # 활용
 
-- 바닥 에너지 계산의 한계. 분자와 물질의 바닥 에너지를 구하는 문제를 일반적인 경우에 효율적으로 푸는 양자 알고리즘이 있다면 QMA 가 BQP(bounded-error quantum polynomial time)에 들어간다. 따라서 [변분 양자 고유값 풀이](variational-quantum-eigensolver.md)와 [양자 위상 추정](quantum-phase-estimation.md)으로 바닥 에너지를 구할 때는 바닥 상태와 겹침이 큰 초기 상태를 가정한다.
+- 바닥 에너지 계산의 한계. 분자와 물질의 바닥 에너지를 구하는 문제를 일반적인 경우에 효율적으로 푸는 양자 알고리즘이 있다면 QMA 가 BQP(bounded-error quantum polynomial time)에 들어간다. 따라서 [양자 위상 추정](quantum-phase-estimation.md)으로 바닥 에너지를 구할 때는 바닥 상태와 겹침이 큰 초기 상태를 가정하고, [변분 양자 고유값 풀이](variational-quantum-eigensolver.md)는 바닥 상태를 잘 근사하는 매개변수 회로의 꼴(ansatz)을 가정한다.
 - [단열 양자 계산](adiabatic-quantum-computation.md)과 회로 모형의 동치 증명은 같은 이력 상태 구성을 쓴다.
-- 해밀토니언 복잡도. 국소 해밀토니언의 분류(교환하는 항, 확률적 해밀토니언)에 따라 문제가 NP, MA, QMA 가운데 어디에 완전한지를 정하는 연구가 이어졌다[^5].
+- 해밀토니언 복잡도. 2-국소 상호작용의 집합마다, 그 상호작용으로 만든 국소 해밀토니언 문제가 P 에 속하는지, NP 완전인지, 횡자기장 Ising 모형 문제와 동치인지, QMA 완전인지가 정해져 있다[^5].
 
 [^1]: A. Yu. Kitaev, A. H. Shen, M. N. Vyalyi, *Classical and Quantum Computation*, Graduate Studies in Mathematics 47, American Mathematical Society, 2002, 14 장.
 [^2]: J. Kempe, A. Kitaev, O. Regev, The complexity of the local Hamiltonian problem, *SIAM Journal on Computing* 35 (2006), 1070–1097.

@@ -40,7 +40,7 @@ $x\_{ij}$ 는 일 $j$ 가운데 기계 $i$ 에 맡긴 몫이다. 직관 절에�
 
 ## 하한
 
-$\mathrm{OPT}\le T$ 이면 최적 일정이 $\mathrm{LP}(T)$ 의 해다. 그래서 $\mathrm{LP}(T)$ 가 해를 갖는 가장 작은 $T^\ast$ 가 $\mathrm{OPT}$ 의 하한이고, $T^\ast$ 는 이분 탐색으로 구한다. 직관 절에서 $T^\ast=2$ 이다.
+$\mathrm{OPT}\le T$ 이면 최적 일정이 $\mathrm{LP}(T)$ 의 해다. 그래서 $\mathrm{LP}(T)$ 가 해를 갖는 가장 작은 $T^\ast$ 가 $\mathrm{OPT}$ 의 하한이고, 처리 시간이 정수이면 $\mathrm{OPT}$ 도 정수이므로, $\mathrm{LP}(T)$ 가 해를 갖는 가장 작은 정수 $T$ 를 이분 탐색으로 구해 $T^\ast$ 로 쓴다. 직관 절에서 $T^\ast=2$ 이다.
 
 ## Lenstra–Shmoys–Tardos 정리
 
@@ -54,7 +54,7 @@ J. K. Lenstra, D. B. Shmoys, É. Tardos 는 완료 시각이 $2\thinspace\mathrm
 
 ## 균일 기계
 
-균일 기계에서는 D. S. Hochbaum 과 D. B. Shmoys 가 모든 $\varepsilon\gt 0$ 에 대해 완료 시각이 $(1+\varepsilon)\mathrm{OPT}$ 이하인 일정을 다항 시간에 찾는 근사 기법을 주었다[^2]. 비관련 기계에서는 $3/2$ 의 하한이 있어 그런 기법이 없다.
+균일 기계에서는 D. S. Hochbaum 과 D. B. Shmoys 가 모든 $\varepsilon\gt 0$ 에 대해 완료 시각이 $(1+\varepsilon)\mathrm{OPT}$ 이하인 일정을 다항 시간에 찾는 근사 기법을 주었다[^2]. 기계 수가 입력에 포함되는 비관련 기계에서는, P≠NP 이면 $3/2$ 의 하한 때문에 그런 기법이 없다.
 
 # 활용
 

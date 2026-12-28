@@ -22,7 +22,7 @@ $T$ 가 $0$ 에 가까우면 상태가 바뀔 시간이 없어 끝에서도 $\ve
 | 10     | 0.997          |
 | 30     | 0.9999         |
 
-$T$ 가 커지면 확률이 $1$ 로 간다. 이 경우 $T$ 가 몇이면 충분한지는 $H(s)$ 의 두 고윳값 $\pm\sqrt{(1-s)^2+s^2}$ 의 간격이 정한다. 간격은 $s=1/2$ 에서 가장 작은 $\sqrt2$ 이고, 간격이 작은 자리를 지날 때 바닥 상태에서 들뜬 상태로 넘어가는 진폭이 생긴다. 큐비트가 많아지면 이 최소 간격이 문제마다 다르고, 필요한 시간이 최소 간격의 제곱에 반비례해 늘어난다.
+$T$ 가 커지면 확률이 $1$ 로 간다. 이 경우 $T$ 가 몇이면 충분한지는 $H(s)$ 의 두 고윳값 $\pm\sqrt{(1-s)^2+s^2}$ 의 간격이 정한다. 간격은 $s=1/2$ 에서 가장 작은 $\sqrt2$ 이고, $s$ 가 간격이 작은 구간을 지날 때 바닥 상태에서 들뜬 상태로 넘어가는 진폭이 생긴다. 큐비트가 많아지면 이 최소 간격이 문제마다 다르고, 필요한 시간이 최소 간격의 제곱에 반비례해 늘어난다.
 
 # 정의
 
@@ -38,7 +38,7 @@ $$
 H(s)=(1-s)H_0+sH_1,\qquad 0\le s\le 1
 $$
 
-$H\_0=-\sum\_jX\_j$ 로 두면 바닥 상태는 모든 비트열의 균등한 중첩이다. $H\_1=\sum\_zf(z)\vert z\rangle\langle z\vert$ 로 두면 바닥 상태는 $f$ 를 최소화하는 비트열이다. 직관 절은 $n=1$, $f(0)=-1$, $f(1)=1$ 인 경우다. $H(s)$ 의 경로는 선형이 아니어도 되며, $s$ 를 시간의 함수 $s(t)$ 로 바꾼 것을 **스케줄(schedule)** 이라 한다.
+$H\_0=-\sum\_jX\_j$ 로 두면 바닥 상태는 모든 비트열의 균등한 중첩이다. $H\_1=\sum\_zf(z)\vert z\rangle\langle z\vert$ 로 두면 바닥 상태는 $f$ 를 최소화하는 비트열이다. 직관 절은 $n=1$, $f(0)=-1$, $f(1)=1$ 인 경우다. $s$ 를 $t/T$ 대신 시간의 함수 $s(t)$ 로 바꿀 수 있고, 이 함수를 **스케줄(schedule)** 이라 한다.
 
 # 성질
 
@@ -50,7 +50,7 @@ $$
 T\gg\frac{\max\_s\Vert H'(s)\Vert}{g_{\min}^2}
 $$
 
-이 조건은 단열 정리(adiabatic theorem)의 표준 판본이다. 엄밀한 판본은 오차 $\varepsilon$ 에 대해 $T$ 를 $\Vert H'\Vert^2/(\varepsilon g\_{\min}^3)$ 과 $\Vert H''\Vert/(\varepsilon g\_{\min}^2)$ 의 상수배 이상으로 잡으면 충분하다는 것이다[^2]. 직관 절에서는 $\Vert H'(s)\Vert=\Vert X-Z\Vert=\sqrt2$, $g\_{\min}=\sqrt2$ 이므로 $T$ 가 $1$ 보다 충분히 크면 된다. 표에서 $T=10$ 의 실패 확률은 $0.003$ 이다.
+이 조건은 단열 정리(adiabatic theorem)를 흔히 쓰는 꼴이다. 엄밀한 꼴은 오차 $\varepsilon$ 에 대해 $T$ 를 $\Vert H'\Vert^2/(\varepsilon g\_{\min}^3)$ 과 $\Vert H''\Vert/(\varepsilon g\_{\min}^2)$ 의 상수배 이상으로 잡으면 충분하다는 것이다[^2]. 직관 절에서는 $\Vert H'(s)\Vert=\Vert X-Z\Vert=\sqrt2$, $g\_{\min}=\sqrt2$ 이므로 $T$ 가 $1$ 보다 충분히 크면 된다. 표에서 $T=10$ 의 실패 확률은 $0.003$ 이다.
 
 ## 구조 없는 탐색
 
@@ -60,7 +60,7 @@ $$
 g(s)=\sqrt{1-4\Big(1-\frac1N\Big)s(1-s)}
 $$
 
-최솟값은 $s=1/2$ 에서 $1/\sqrt N$ 이다. 선형 스케줄은 단열 조건에서 $T=O(N)$ 이 필요해 고전 탐색과 다르지 않다. 간격이 작은 자리에서만 천천히 가도록 $ds/dt$ 를 $g(s)^2$ 에 비례하게 잡으면 $T=O(\sqrt N)$ 이고, [Grover 알고리즘](grover-algorithm.md)과 같은 질의 수가 나온다[^3].
+최솟값은 $s=1/2$ 에서 $1/\sqrt N$ 이다. 선형 스케줄은 단열 조건에서 $T=O(N)$ 이 필요해 고전 탐색과 다르지 않다. 간격이 작은 구간에서만 천천히 가도록 $ds/dt$ 를 $g(s)^2$ 에 비례하게 잡으면 $T=O(\sqrt N)$ 이고, [Grover 알고리즘](grover-algorithm.md)과 같은 차수의 시간이 나온다[^3].
 
 ## 회로 모형과의 동치
 
@@ -74,9 +74,9 @@ $$
 
 # 활용
 
-- 양자 담금질(quantum annealing). 비용 함수를 [Ising 모형](ising-model.md) 꼴의 대각 해밀토니언으로 적고 단열 경로를 빠르게 지나가며 측정해 낮은 비용의 비트열을 얻는 장치가 있다. 단열 조건을 만족하는지는 보장하지 않는다.
-- 조합 최적화. 충족 가능성 문제(satisfiability problem)와 정확 덮개 문제(exact cover problem)를 비용 함수로 적어 단열 알고리즘을 시험한 것이 이 모형의 출발이다[^1].
-- 회로의 이산화. 단열 경로를 $p$ 토막으로 잘라 $H\_0$ 과 $H\_1$ 의 발전을 번갈아 적용한 회로가 [양자 근사 최적화 알고리즘](quantum-approximate-optimization.md)이고, $p\to\infty$ 에서 단열 계산을 근사한다.
+- 양자 담금질(quantum annealing). 비용 함수를 [Ising 모형](ising-model.md) 꼴의 대각 해밀토니언으로 적고 단열 경로를 빠르게 지나가며 측정해 낮은 비용의 비트열을 얻는 장치가 있다. 이 장치는 단열 조건을 지키는지 보장하지 않는다.
+- 조합 최적화. 충족 가능성 문제(satisfiability problem)를 비용 함수로 적고 그 대칭인 사례에서 단열 알고리즘을 시험할 수 있다[^1].
+- 회로의 이산화. 단열 경로를 $p$ 토막으로 잘라 $H\_0$ 과 $H\_1$ 의 발전을 번갈아 적용한 회로는 [양자 근사 최적화 알고리즘](quantum-approximate-optimization.md)에서 각도를 특정하게 고른 경우이고, $p\to\infty$ 에서 단열 계산을 근사한다.
 
 [^1]: E. Farhi, J. Goldstone, S. Gutmann, M. Sipser, Quantum computation by adiabatic evolution, arXiv:quant-ph/0001106 (2000).
 [^2]: S. Jansen, M.-B. Ruskai, R. Seiler, Bounds for the adiabatic approximation with applications to quantum computation, *Journal of Mathematical Physics* 48 (2007), 102111.

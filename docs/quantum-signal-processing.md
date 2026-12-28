@@ -48,7 +48,7 @@ $U$ 를 행렬로 쓰면 왼쪽 위 블록이 $A/\alpha$ 다. $a=1$, $A=x$ 인 $
 
 ## 도달 가능한 다항식
 
-정리. 복소계수 다항식 $P$ 에 대해 $\langle 0\vert U\_\Phi(x)\vert 0\rangle=P(x)$ 인 차수 $d$ 의 위상 열 $\Phi$ 가 있을 필요충분조건은, 다음을 만족하는 다항식 $Q$ 가 있는 것이다[^1].
+정리. 복소계수 다항식 $P$ 에 대해 $\langle 0\vert U\_\Phi(x)\vert 0\rangle=P(x)$ 인 차수 $d$ 의 위상 열 $\Phi$ 가 있을 필요충분조건은, 다음을 만족하는 다항식 $Q$ 가 있는 것이다[^1][^2].
 
 1. $\deg P\le d$, $\deg Q\le d-1$.
 2. $P$ 의 홀짝성은 $d$ 의 홀짝성과 같고, $Q$ 의 홀짝성은 $d-1$ 의 홀짝성과 같다.
@@ -64,17 +64,17 @@ $U$ 를 행렬로 쓰면 왼쪽 위 블록이 $A/\alpha$ 다. $a=1$, $A=x$ 인 $
 
 정리. 실계수 다항식 $f$ 의 차수가 $d$ 이하이고 홀짝성이 $d$ 와 같으며 $\lbrack -1,1\rbrack$ 에서 $\vert f\vert\le 1$ 이면, $\mathrm{Re}\thinspace\langle 0\vert U\_\Phi(x)\vert 0\rangle=f(x)$ 인 위상 열이 있다[^2].
 
-$f$ 만 정하면 나머지 허수부와 $Q$ 는 3 의 항등식을 만족하도록 보충된다. 실수부만 남기는 것은 양자 신호 처리 회로 두 개의 평균을 블록 인코딩으로 만들어 얻는다. 위상 열은 고전 컴퓨터로 계산하고, 차수가 수천인 다항식에서도 수치적으로 안정된 계산법이 있다[^3].
+$f$ 를 정하면 $\vert P\vert^2+(1-x^2)\vert Q\vert^2=1$ 이 되도록 허수부와 $Q$ 를 고를 수 있다. 실수부만 남기는 것은 양자 신호 처리 회로 두 개의 평균을 블록 인코딩으로 만들어 얻는다. 위상 열은 고전 컴퓨터로 계산하고, 차수가 수천인 다항식에서도 수치적으로 안정된 계산법이 있다[^3].
 
 ## 고윳값 변환
 
 정리. Hermite 행렬 $A$ 의 블록 인코딩 $U$ 가 있으면, 위 정리의 조건을 만족하는 차수 $d$ 의 다항식 $P$ 에 대해 $P(A/\alpha)$ 의 블록 인코딩을 $U$ 와 $U^\dagger$ 를 합쳐 $d$ 번 쓰고 보조 큐비트 하나를 더해 만든다[^2][^4].
 
-$A/\alpha$ 의 고유벡터마다 $U$ 가 그 고윳값 $x$ 를 원소로 갖는 $2\times 2$ 회전처럼 작용하므로, 큐비트 하나의 $W(x)$ 에서 성립한 것이 모든 고윳값에서 동시에 성립한다. 이 구성을 **qubitization** 이라 한다. Hermitian 이 아닌 행렬에서는 같은 구성이 특이값에 다항식을 적용하고, 이것을 양자 특이값 변환(quantum singular value transformation)이라 한다[^2].
+$U$ 와 그 블록을 가리키는 사영에 대한 반사를 번갈아 걸면, $A/\alpha$ 의 고유벡터마다 2 차원 불변 부분공간이 생기고 그 위에서 두 연산의 곱이 고윳값 $x$ 를 원소로 갖는 $2\times 2$ 회전처럼 작용한다. 그래서 큐비트 하나의 $W(x)$ 에서 성립한 것이 모든 고윳값에서 동시에 성립한다. 이 구성을 **qubitization** 이라 한다. Hermite 행렬이 아닌 행렬에서는 같은 구성으로 특이값마다 다항식을 적용할 수 있고, 이것을 양자 특이값 변환(quantum singular value transformation)이라 한다[^2].
 
 # 활용
 
-- 해밀토니언 시뮬레이션. Jacobi–Anger 전개(Jacobi–Anger expansion)로 $\cos(tx)$ 와 $\sin(tx)$ 를 차수 $O\big(t+\log(1/\varepsilon)/\log\log(1/\varepsilon)\big)$ 의 짝다항식과 홀다항식으로 근사하고 둘을 합쳐 $e^{-iHt}$ 의 블록 인코딩을 만든다. 질의 수 $O\big(\alpha t+\log(1/\varepsilon)/\log\log(1/\varepsilon)\big)$ 는 알려진 하한과 맞는다[^4].
+- 해밀토니언 시뮬레이션. Jacobi–Anger 전개(Jacobi–Anger expansion)로 $x=A/\alpha$ 의 고윳값에 대해 $\cos(\alpha tx)$ 와 $\sin(\alpha tx)$ 를 차수 $O\big(\alpha t+\log(1/\varepsilon)/\log\log(1/\varepsilon)\big)$ 의 짝다항식과 홀다항식으로 근사하고 둘을 합쳐 $e^{-iHt}$ 의 블록 인코딩을 만든다. 질의 수 $O\big(\alpha t+\log(1/\varepsilon)/\log\log(1/\varepsilon)\big)$ 는 알려진 하한과 맞는다[^4].
 - 선형 연립방정식. $\lbrack 1/\kappa,1\rbrack$ 에서 $1/(\kappa x)$ 를 차수 $O(\kappa\log(\kappa/\varepsilon))$ 의 홀다항식으로 근사해 $A^{-1}$ 의 블록 인코딩을 만든다. [Harrow–Hassidim–Lloyd 알고리즘](harrow-hassidim-lloyd.md)의 위상 추정과 회전 단계를 이 다항식 하나로 바꾼다[^2].
 - 탐색. [Grover 알고리즘](grover-algorithm.md)의 반복은 각도를 고정한 양자 신호 처리 회로이고, 각도를 고르면 성공 확률을 $1$ 에 가깝게 고정하는 고정점 탐색이 나온다[^2].
 - 위상 추정. 고윳값이 기준값보다 큰지 작은지를 가르는 계단 함수를 다항식으로 근사하면 [양자 위상 추정](quantum-phase-estimation.md)의 역 양자 Fourier 변환 없이 고윳값의 비트를 하나씩 읽는다[^5].

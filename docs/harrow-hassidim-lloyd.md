@@ -2,7 +2,7 @@
 
 # 개요
 
-**Harrow–Hassidim–Lloyd 알고리즘(Harrow–Hassidim–Lloyd algorithm, HHL)** 은 연립일차방정식 $Ax=b$ 의 해 $x$ 를 양자 상태의 진폭으로 만드는 양자 알고리즘이다. 미지수가 $2$ 개인 방정식 $\tfrac32x\_1+\tfrac12x\_2=1$, $\tfrac12x\_1+\tfrac32x\_2=0$ 의 해는 $(3/4,-1/4)$ 인데, 미지수가 $N$ 개이면 해를 고전적으로 구하는 데 적어도 $N$ 에 비례하는 시간이 든다. 이 알고리즘은 큐비트 $\log\_2N$ 개의 상태로 해의 비 $3:-1$ 을 진폭으로 담고, 행렬의 [고윳값](eigenvalues.md)으로 나누는 일을 고윳값을 읽어 회전하는 회로로 한다.
+**Harrow–Hassidim–Lloyd 알고리즘(Harrow–Hassidim–Lloyd algorithm, HHL)** 은 연립일차방정식 $Ax=b$ 의 해 $x$ 를 양자 상태의 진폭으로 만드는 양자 알고리즘이다. 미지수가 $2$ 개인 방정식 $\tfrac32x\_1+\tfrac12x\_2=1$, $\tfrac12x\_1+\tfrac32x\_2=0$ 의 해는 $(3/4,-1/4)$ 인데, 미지수가 $N$ 개이면 해를 고전적으로 구하는 데 적어도 $N$ 에 비례하는 시간이 든다. 이 알고리즘은 큐비트 $\log\_2N$ 개의 상태로 해의 비 $3:-1$ 을 진폭으로 담고, 위상 추정으로 행렬의 [고윳값](eigenvalues.md)을 레지스터에 적고, 그 값에 따라 보조 큐비트를 돌려 각 고유벡터 성분을 고윳값으로 나눈다.
 
 # 직관
 
@@ -26,7 +26,7 @@ $1$ 이 나오면 남은 상태는 $\tfrac1{\sqrt2}\big(\tfrac12\vert +\rangle+1
 
 ## 양자 선형계 문제
 
-$N=2^n$ 이라 한다. Hermite 행렬 $A\in\mathbb C^{N\times N}$ 의 고윳값의 절댓값이 모두 $\lbrack 1/\kappa,1\rbrack$ 안에 있을 때 $\kappa$ 를 $A$ 의 **조건수(condition number)** 라 한다. 행마다 $0$ 이 아닌 원소가 $s$ 개 이하이면 $A$ 를 **$s$-성긴 행렬($s$-sparse matrix)** 이라 한다.
+$N=2^n$ 이라 한다. Hermite 행렬 $A\in\mathbb C^{N\times N}$ 을 가장 큰 고윳값의 절댓값이 $1$ 이하가 되도록 정규화하고, 가장 큰 고윳값 절댓값과 가장 작은 고윳값 절댓값의 비를 $A$ 의 **조건수(condition number)** $\kappa$ 라 한다. 이때 고윳값의 절댓값은 모두 $\lbrack 1/\kappa,1\rbrack$ 안에 있다. 행마다 $0$ 이 아닌 원소가 $s$ 개 이하이면 $A$ 를 **$s$-성긴 행렬($s$-sparse matrix)** 이라 한다.
 
 $A$, 상태 $\vert b\rangle$, 허용 오차 $\varepsilon$ 이 주어졌을 때 다음 상태에서 거리 $\varepsilon$ 안의 상태를 만드는 문제를 **양자 선형계 문제(quantum linear systems problem)** 라 한다.
 
@@ -68,9 +68,9 @@ $$
 \tilde O\big(\log(N)\thinspace s^2\kappa^2/\varepsilon+\kappa T_b\big)
 $$
 
-증명의 요지. 고윳값을 상대 오차 $\varepsilon/\kappa$ 로 읽으려면 위상 추정의 발전 시간이 $t\_0=O(\kappa/\varepsilon)$ 이고, 성긴 해밀토니언 시뮬레이션이 그 발전을 $\tilde O(\log(N)s^2t\_0)$ 시간에 만든다. 진폭 증폭이 여기에 $\kappa$ 배를 곱한다.
+증명의 요지. 고윳값을 절대 오차 $\varepsilon/\kappa$ 로, 곧 가장 작은 고윳값 $1/\kappa$ 에서도 상대 오차 $\varepsilon$ 으로 읽으려면 위상 추정의 발전 시간이 $t\_0=O(\kappa/\varepsilon)$ 이고, 성긴 해밀토니언 시뮬레이션이 그 발전을 $\tilde O(\log(N)s^2t\_0)$ 시간에 만든다. 진폭 증폭이 여기에 $\kappa$ 배를 곱한다.
 
-$N$ 에 대한 의존이 $\log N$ 이므로, $\kappa$ 와 $s$ 가 $\log N$ 의 다항식이면 [Gauss 소거법](gaussian-elimination.md)의 $O(N^3)$ 나 [공액기울기법](conjugate-gradient.md)의 $O(Ns\sqrt\kappa\log(1/\varepsilon))$ 보다 지수적으로 빠르다. 비교 대상은 해의 성분 전체가 아니라 $\vert x\rangle$ 한 개다.
+$N$ 에 대한 의존이 $\log N$ 이므로, $\kappa$ 와 $s$ 가 $\log N$ 의 다항식이면 [Gauss 소거법](gaussian-elimination.md)의 $O(N^3)$ 나 [공액기울기법](conjugate-gradient.md)의 $O(Ns\kappa\log(1/\varepsilon))$ 보다 지수적으로 빠르다. 공액기울기법을 양의 정부호 행렬에 쓰면 $\kappa$ 대신 $\sqrt\kappa$ 가 들어가지만, 여기의 $A$ 는 일반 Hermite 행렬이다. 고전 알고리즘은 해의 성분 $N$ 개를 모두 내지만, 이 알고리즘은 상태 $\vert x\rangle$ 하나만 낸다.
 
 ## 개선된 판본
 
@@ -78,17 +78,17 @@ Ambainis 는 고윳값마다 위상 추정의 정밀도를 다르게 두는 변�
 
 ## 하한과 BQP 완전성
 
-Harrow, Hassidim, Lloyd 는 다항식 크기의 양자 회로를 조건수가 회로 크기의 다항식인 행렬의 역행렬 문제로 바꾸었다. 따라서 이 문제는 BQP(bounded-error quantum polynomial time) 완전이다. 같은 구성에서, $\kappa$ 에 대한 의존을 $\kappa^{1-\delta}$ 로 줄이면서 $\log N$ 의 다항식 시간을 유지하는 알고리즘이 있으면 BQP 와 PSPACE(polynomial space)가 같다[^1].
+다항식 크기의 양자 회로를 조건수가 회로 크기의 다항식인 행렬의 역행렬 문제로 바꿀 수 있다[^1]. 따라서 $\vert x\rangle$ 에 대한 측정값의 기댓값을 판정하는 이 문제는 BQP(bounded-error quantum polynomial time) 완전이다. 같은 구성에서, $\kappa$ 에 대한 의존을 $\kappa^{1-\delta}$ 로 줄이면서 $\log N$ 의 다항식 시간을 유지하는 알고리즘이 있으면 BQP 와 PSPACE(polynomial space)가 같다[^1].
 
 ## 출력의 제약
 
-결과는 상태 $\vert x\rangle$ 이고 성분의 목록이 아니다. 성분 $N$ 개를 측정으로 어림하려면 상태를 $N$ 에 비례하는 횟수만큼 만들어야 하므로 지수적 속도 향상이 사라진다. 지수적 차이가 남는 경우는 $\langle x\vert M\vert x\rangle$ 처럼 $\vert x\rangle$ 에 대한 기댓값 하나를 원할 때다. 또 $\vert b\rangle$ 을 빠르게 만드는 회로와 $A$ 의 원소를 읽는 질의가 있다는 가정이 필요하다[^4].
+결과는 상태 $\vert x\rangle$ 이고 성분의 목록이 아니다. 성분 $N$ 개를 측정으로 어림하려면 상태를 $N$ 에 비례하는 횟수만큼 만들어야 하므로 지수적 속도 향상이 사라진다[^4]. $\vert x\rangle$ 에 대한 기댓값 $\langle x\vert M\vert x\rangle$ 하나만 원하면 지수적 차이가 남는다. 또 $\vert b\rangle$ 을 빠르게 만드는 회로와 $A$ 의 원소를 읽는 질의가 있다는 가정이 필요하다[^4].
 
 # 활용
 
 - 최소제곱 문제. 정규방정식 $A^\dagger Ax=A^\dagger b$ 나, 비대각 블록이 $A$ 와 $A^\dagger$ 이고 대각 블록이 $0$ 인 Hermite 행렬로 바꾸어 같은 알고리즘을 쓴다.
 - 선형 미분방정식. $\dot x=Mx+f$ 를 시간 간격으로 이산화한 큰 연립방정식을 풀어 해의 시각별 값을 하나의 상태로 만든다[^5].
-- 양자 기계학습. 추천 시스템과 주성분 분석 같은 선형대수 기반 학습을 이 알고리즘으로 가속하는 제안이 있었다. Tang 은 행렬의 계수가 낮고 성분 크기에 비례해 표본을 뽑는 고전적 접근이 주어지면 추천 시스템 문제를 $N$ 의 다항로그 시간에 푸는 고전 알고리즘을 만들었다[^6]. 이 가정 아래에서는 지수적 속도 향상이 사라진다.
+- 양자 기계학습. 추천 시스템과 주성분 분석 같은 선형대수 기반 학습을 양자 선형대수 기법으로 빠르게 하려는 알고리즘들이 있다. Tang 은 행렬의 계수가 낮고 성분 크기에 비례해 표본을 뽑는 고전적 접근이 주어지면 추천 시스템 문제를 $N$ 의 다항로그 시간에 푸는 고전 알고리즘을 만들었다[^6]. 이 가정 아래에서는 지수적 속도 향상이 사라진다.
 
 [^1]: A. W. Harrow, A. Hassidim, S. Lloyd, Quantum algorithm for linear systems of equations, *Physical Review Letters* 103 (2009), 150502.
 [^2]: A. Ambainis, Variable time amplitude amplification and quantum algorithms for linear algebra problems, *STACS 2012*, LIPIcs 14 (2012), 636–647.
