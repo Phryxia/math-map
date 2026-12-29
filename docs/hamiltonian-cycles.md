@@ -80,7 +80,7 @@ $\mathrm{cl}(G)$ 가 완전그래프(complete graph)이면 $G$ 는 Hamilton 그�
 
 - [외판원 문제](traveling-salesman-problem.md)는 간선에 가중치가 있는 완전그래프에서 가중치 합이 최소인 Hamilton 순환을 찾는 문제다. 가중치가 삼각부등식을 만족하면 [근사 알고리즘](approximation-algorithms.md)의 Christofides 알고리즘(Christofides algorithm)이 최적의 $3/2$ 배 안에 드는 순환을 준다.
 - Gray 코드(Gray code)는 다음 Hamilton 순환이다. 길이 $n$ 인 이진 문자열을 정점으로 하고 한 자리만 다른 두 문자열을 간선으로 이으면 $n$ 차원 하이퍼큐브(hypercube)가 된다. 이 그래프의 Hamilton 순환이 연속한 두 문자열이 한 자리만 다른 나열이고, 반사 이진 코드(reflected binary code)가 그 예다.
-- 기사 여행(knight's tour)은 체스판의 칸을 정점으로 하고 기사의 한 수로 오갈 수 있는 두 칸을 간선으로 이은 그래프에서 Hamilton 경로를 찾는 문제다. $8\times 8$ 판에서는 순환도 존재한다.
+- [기사 여행](knights-tour.md)은 체스판의 칸을 정점으로 하고 기사의 한 수로 오갈 수 있는 두 칸을 간선으로 이은 그래프에서 Hamilton 경로를 찾는 문제다. $8\times 8$ 판에서는 순환도 존재한다.
 
 [^1]: Petersen 그래프가 Hamilton 그래프가 아니라는 증명은 J. A. Bondy, U. S. R. Murty, *Graph Theory* (Springer Graduate Texts in Mathematics 244, 2008) 1 장 연습문제에 있다.
 
@@ -103,6 +103,7 @@ $\mathrm{cl}(G)$ 가 완전그래프(complete graph)이면 $G$ 는 Hamilton 그�
 - [Chvátal–Erdős 정리](chvatal-erdos-theorem.md)
 - [외판원 문제](traveling-salesman-problem.md)
 - [그래프 강인성](graph-toughness.md)
+- [기사 여행](knights-tour.md)
 - [토너먼트](tournaments.md)
 
 #graph_theory #combinatorics #algorithms #complexity
