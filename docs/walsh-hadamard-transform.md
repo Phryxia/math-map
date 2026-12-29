@@ -2,7 +2,7 @@
 
 # 개요
 
-**Walsh–Hadamard 변환(Walsh–Hadamard transform)** 은 길이 $2^n$ 인 수열에 성분이 $\pm 1$ 인 [Hadamard 행렬](hadamard-matrices.md) $H\_{2^n}$ 을 곱하는 변환이다. 비트 두 개를 받아 참 거짓을 내는 함수를 비트 하나짜리 함수들의 곱으로 나누어 보려면, 입력 네 개에서의 값에 $4\times 4$ 부호 행렬을 곱해야 한다. 이 곱을 [고속 Fourier 변환](fft.md)처럼 둘씩 짝지어 더하고 빼는 단계로 쪼개면, 길이 $N=2^n$ 에서 곱셈 없이 $N\log\_2N$ 번의 덧셈과 뺄셈으로 끝난다.
+**Walsh–Hadamard 변환(Walsh–Hadamard transform)** 은 길이 $2^n$ 인 수열에 성분이 $\pm 1$ 인 [Hadamard 행렬](hadamard-matrices.md) $H\_{2^n}$ 을 곱하는 변환이다. 비트 두 개를 받아 참 거짓을 내는 함수를 비트 하나짜리 함수들의 곱의 일차결합으로 나타내려면, 네 입력에서 낸 값을 늘어놓은 벡터에 $4\times 4$ 부호 행렬을 곱해야 한다. 이 곱을 [고속 Fourier 변환](fft.md)처럼 둘씩 짝지어 더하고 빼는 단계로 쪼개면, 길이 $N=2^n$ 에서 곱셈 없이 $N\log\_2N$ 번의 덧셈과 뺄셈으로 끝난다.
 
 # 직관
 
@@ -14,17 +14,17 @@ $$
 H\_4=\begin{pmatrix}1&1&1&1\cr 1&-1&1&-1\cr 1&1&-1&-1\cr 1&-1&-1&1\end{pmatrix}
 $$
 
-$H\_4(1,1,1,-1)^{\mathsf T}=(2,2,2,-2)$ 이고 $4$ 로 나누면 AND 는 다음과 같다.
+$H\_4(1,1,1,-1)^{\mathsf T}=(2,2,2,-2)$ 이다. 네 함수의 값 벡터는 $H\_4$ 의 행이고 서로 직교하며, 각자 자기 자신과의 내적이 $4$ 다. 그래서 내적을 $4$ 로 나눈 값이 계수이고, AND 는 다음과 같다.
 
 $$
 \mathrm{AND}(x\_1,x\_2)=\tfrac12+\tfrac12(-1)^{x\_2}+\tfrac12(-1)^{x\_1}-\tfrac12(-1)^{x\_1+x\_2}
 $$
 
-행렬 곱을 바로 하면 덧셈이 $4\times 3=12$ 번이다. 대신 먼저 이웃한 두 값끼리 더하고 빼면 $(1,1)\to(2,0)$, $(1,-1)\to(0,2)$ 로 $(2,0,0,2)$ 가 되고, 두 칸 떨어진 값끼리 더하고 빼면 $(2,0)\to(2,2)$, $(0,2)\to(2,-2)$ 로 $(2,2,2,-2)$ 가 된다. 덧셈과 뺄셈이 $8$ 번이다.
+행렬 곱을 바로 하면 덧셈과 뺄셈이 $4\times 3=12$ 번이다. 대신 먼저 이웃한 두 값끼리 더하고 빼면 $(1,1)\to(2,0)$, $(1,-1)\to(0,2)$ 로 $(2,0,0,2)$ 가 되고, 두 칸 떨어진 값끼리 더하고 빼면 $(2,0)\to(2,2)$, $(0,2)\to(2,-2)$ 로 $(2,2,2,-2)$ 가 된다. 덧셈과 뺄셈이 $8$ 번이다.
 
 # 정의
 
-$H\_1=(1)$ 이고 $H\_{2N}=H\_2\otimes H\_N$ 으로 정한 $2^n\times 2^n$ 행렬을 **Sylvester–Hadamard 행렬** 이라 한다. $H\_2$ 는 첫 행이 $1,1$, 둘째 행이 $1,-1$ 이다. 성분은 $j$ 와 $k$ 를 $n$ 비트로 적었을 때 다음과 같다.
+$\otimes$ 를 [Kronecker 곱](kronecker-product.md)이라 하자. $H\_1=(1)$ 이고 $H\_{2N}=H\_2\otimes H\_N$ 으로 정한 $2^n\times 2^n$ 행렬을 **Sylvester–Hadamard 행렬** 이라 한다. $H\_2$ 는 첫 행이 $1,1$, 둘째 행이 $1,-1$ 이다. 행과 열의 번호 $j,k$ 를 $0$ 부터 $2^n-1$ 까지 세고 $n$ 비트로 적어 $j\_i$ 를 $j$ 의 $i$ 번째 비트라 하면, 성분은 다음과 같다.
 
 $$
 (H\_{2^n})\_{jk}=(-1)^{j\cdot k},\qquad j\cdot k=\sum\_{i=1}^nj\_ik\_i
@@ -56,13 +56,13 @@ $H\_{2^n}H\_{2^n}^{\mathsf T}=2^nI$ 이고 $H\_{2^n}$ 은 대칭이므로 $H\_{2
 
 정리. 고속 Walsh–Hadamard 변환은 $H\_{2^n}x$ 를 덧셈과 뺄셈 $n2^n$ 번으로 계산한다.
 
-증명의 요지. [Kronecker 곱](kronecker-product.md)의 곱셈 규칙에서 다음이 성립한다.
+증명의 요지. Kronecker 곱의 곱셈 규칙 $(A\otimes B)(C\otimes D)=AC\otimes BD$ 에서 다음이 성립한다.
 
 $$
 H\_{2^n}=\prod\_{i=1}^{n}\bigl(I\_{2^{n-i}}\otimes H\_2\otimes I\_{2^{i-1}}\bigr)
 $$
 
-각 인수는 $h=2^{i-1}$ 칸 떨어진 두 성분을 더하고 빼는 단계이고 덧셈과 뺄셈이 $2^n$ 번이다. 단계가 $n$ 개다.
+각 인수를 곱하는 것은 $h=2^{i-1}$ 칸 떨어진 두 성분을 더하고 빼는 일이고, 덧셈과 뺄셈이 $2^n$ 번 든다. 인수가 $n$ 개이므로 모두 $n2^n$ 번이다.
 
 ## 군 위의 Fourier 변환
 
@@ -88,9 +88,9 @@ $H\_{2^n}$ 의 한 행을 길이 $2^n$ 의 수열로 보고, 이웃한 두 성�
 
 - [부울 함수의 Fourier 해석](boolean-fourier.md). 진리표의 Walsh–Hadamard 변환이 Fourier 계수이고, 직관 절의 AND 계산이 그 예다.
 - 양자 회로. 큐비트 $n$ 개에 Hadamard 게이트를 하나씩 거는 연산은 $2^{-n/2}H\_{2^n}$ 이다. 균등한 중첩 상태를 만드는 첫 단계로 쓴다.
-- 무작위 차원 축소. 부호를 무작위로 바꾼 뒤 Walsh–Hadamard 변환을 하고 성분 몇 개를 고르는 사상([부분표본 무작위 Hadamard 변환](subsampled-randomized-hadamard-transform.md))이 $O(N\log N)$ 시간에 [Johnson–Lindenstrauss 보조정리](johnson-lindenstrauss-lemma.md)의 사상을 준다[^1].
-- 신호 압축. 천천히 변하는 신호는 Walsh 순서로 늘어놓은 계수가 sequency 가 낮은 쪽에 모이므로, sequency 가 높은 계수를 버려 압축한다. 곱셈 없이 덧셈과 뺄셈만 쓰므로 초기 영상 부호화에 쓰였다.
-- 부호. 길이 $2^n$ 의 Hadamard 부호는 $H\_{2^n}$ 의 행과 그 부호를 바꾼 것을 부호어로 쓰고, 받은 단어의 변환에서 절댓값이 가장 큰 성분을 골라 복호한다.
+- 무작위 차원 축소. 부호를 무작위로 바꾼 뒤 Walsh–Hadamard 변환을 하고 희소한 무작위 행렬로 사영하는 사상이 [Johnson–Lindenstrauss 보조정리](johnson-lindenstrauss-lemma.md)의 사상을 빠르게 준다[^1]. 사영 대신 성분 몇 개를 고르는 판본이 [부분표본 무작위 Hadamard 변환](subsampled-randomized-hadamard-transform.md)이고, $O(N\log N)$ 시간에 계산된다.
+- 신호 압축. 천천히 변하는 신호는 Walsh 순서로 늘어놓은 계수가 sequency 가 낮은 쪽에 모이므로, sequency 가 높은 계수를 버려 압축한다. 곱셈 없이 덧셈과 뺄셈만 쓴다.
+- 부호. 길이 $2^n$ 의 Hadamard 부호는 $H\_{2^n}$ 의 행과 그 행에 $-1$ 을 곱한 것을 부호어(codeword)로 쓰고, 받은 단어의 변환에서 절댓값이 가장 큰 성분을 골라 복호한다.
 
 [^1]: N. Ailon, B. Chazelle, "The fast Johnson–Lindenstrauss transform and approximate nearest neighbors", *SIAM Journal on Computing* 39 (2009), 302–322.
 
