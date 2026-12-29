@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-27T23:31:00.616Z",
-  "nextSeq": 3804,
+  "savedAt": "2026-12-29T07:30:51.152Z",
+  "nextSeq": 3808,
   "items": [
     {
       "id": "ca47a1a3",
@@ -178,6 +178,38 @@
       "note": "검수 2026-12-28 boson-sampling 과 같은 커밋. clifford-clifford-algorithm density-matrix deutsch-jozsa-algorithm gaussian-boson-sampling grover-algorithm holevo-bound bravyi-kitaev-transformation kitaev-chain",
       "createdAt": "2026-12-27T23:30:50.462Z",
       "seq": 3803
+    },
+    {
+      "id": "6cf5bf8f",
+      "title": "인용 재확인: hamiltonian-simulation hidden-subgroup-problem local-complementation simon-algorithm torontonian uhlmann-theorem",
+      "priority": 100,
+      "note": "검수 2026-12-29 quantum-walks, random-circuit-sampling 과 같은 커밋 166b3f55. 각주가 문장 내용을 실제로 말하는지 WebFetch 로 대조",
+      "createdAt": "2026-12-29T07:30:50.668Z",
+      "seq": 3804
+    },
+    {
+      "id": "8fcf2913",
+      "title": "인용 재확인: entanglement-of-formation entanglement-witness multipartite-entanglement postselected-quantum-computation quantum-entanglement",
+      "priority": 100,
+      "note": "검수 2026-12-29 quantum-error-correction 과 같은 커밋 78d985a7",
+      "createdAt": "2026-12-29T07:30:50.787Z",
+      "seq": 3805
+    },
+    {
+      "id": "930797a3",
+      "title": "인용 재확인: edmonds-problem martin-lof-randomness operator-scaling pi01-classes power-diagrams schnorr-randomness walsh-hadamard-transform wang-tiles",
+      "priority": 100,
+      "note": "검수 2026-12-29 pa-degrees, straight-skeleton 과 같은 커밋 088b9418",
+      "createdAt": "2026-12-29T07:30:50.910Z",
+      "seq": 3806
+    },
+    {
+      "id": "7b5481a3",
+      "title": "인용 재확인: pi01-classes weak-konig-lemma 의 Jockusch–Soare 1972 각주",
+      "priority": 100,
+      "note": "검수 2026-12-29 pa-degrees 와 같은 출처. TAMS 173 (1972) 33-56 이 받치지 않는 진술(PA 차수 최소 원소 부재, c.e. PA 차수)이 있었음",
+      "createdAt": "2026-12-29T07:30:51.031Z",
+      "seq": 3807
     },
     {
       "id": "c4f40bdb",
