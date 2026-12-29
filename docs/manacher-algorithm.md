@@ -8,9 +8,9 @@
 
 $S=\mathtt{abacabax}$ 의 자리를 $0$ 부터 센다. 자리 $3$ 의 $\mathtt{c}$ 를 가운데로 양쪽을 한 글자씩 넓히면 $\mathtt{aca}$, $\mathtt{bacab}$, $\mathtt{abacaba}$ 까지 맞고, 자리 $0$ 의 왼쪽에는 글자가 없어 멈춘다. 이 회문은 자리 $0$ 부터 $6$ 까지다.
 
-이 회문을 자리 $3$ 에서 접으면 자리 $4,5,6$ 은 자리 $2,1,0$ 과 겹친다. 자리 $2$ 를 가운데로 하는 가장 긴 회문은 $\mathtt{a}$ 한 글자이고, 이것은 큰 회문 안에 들어 있다. 거울에 비춘 자리 $4$ 의 회문도 큰 회문 안에서 똑같이 생겼으므로, 자리 $4$ 의 답은 비교 없이 한 글자다.
+이 회문을 자리 $3$ 에서 접으면 자리 $4,5,6$ 은 자리 $2,1,0$ 과 겹친다. 자리 $2$ 를 가운데로 하는 가장 긴 회문은 $\mathtt{a}$ 한 글자이고, 이 회문 양옆의 글자 $s_1$, $s_3$ 까지 큰 회문 안에 있다. 자리 $4$ 주변의 글자는 자리 $2$ 주변의 글자를 뒤집은 것이므로, 자리 $4$ 의 답도 한 글자이고 이를 확인하는 비교 한 번으로 끝난다.
 
-자리 $1$ 의 가장 긴 회문은 $\mathtt{aba}$ 이고 왼쪽 끝이 큰 회문의 왼쪽 끝 자리 $0$ 에 닿는다. 그래서 자리 $5$ 에는 $\mathtt{aba}$ 까지만 확실하고, 큰 회문 바깥인 자리 $7$ 부터는 새로 비교한다. 자리 $3$ 의 $\mathtt{c}$ 와 자리 $7$ 의 $\mathtt{x}$ 가 달라 자리 $5$ 의 답은 $\mathtt{aba}$ 다.
+자리 $1$ 의 가장 긴 회문은 $\mathtt{aba}$ 이고 왼쪽 끝이 큰 회문의 왼쪽 끝인 자리 $0$ 과 같다. 그래서 자리 $5$ 에는 $\mathtt{aba}$ 까지만 확실하고, 큰 회문 바깥인 자리 $7$ 부터는 새로 비교한다. 자리 $3$ 의 $\mathtt{c}$ 와 자리 $7$ 의 $\mathtt{x}$ 가 달라 자리 $5$ 의 답은 $\mathtt{aba}$ 다.
 
 새로 비교해 맞는 글자는 큰 회문의 오른쪽 끝을 한 칸씩 밀고, 그 끝은 왼쪽으로 돌아오지 않는다. 그래서 비교 횟수는 문자열 길이에 비례한다.
 
@@ -26,7 +26,7 @@ $S=\mathtt{abacabax}$ 의 자리를 $0$ 부터 센다. 자리 $3$ 의 $\mathtt{c
 
 ## 알고리즘
 
-Manacher 알고리즘은 지금까지 찾은 회문 가운데 오른쪽 끝 $r$ 이 가장 큰 것의 범위 $\lbrack l,r\rbrack$ 를 들고, $i=0,\dots,n-1$ 의 순서로 다음을 한다. Manacher 가 1975 년에 문자열의 가장 짧은 회문 접두사를 찾는 데 이 방법을 썼고[^1], 모든 자리의 회문 반지름을 구하는 꼴은 Apostolico, Breslauer, Galil 이 정리했다[^2].
+Manacher 알고리즘은 지금까지 찾은 회문 가운데 오른쪽 끝 $r$ 이 가장 큰 것의 범위 $\lbrack l,r\rbrack$ 를 기억해 두고, $i=0,\dots,n-1$ 의 순서로 다음을 한다. Manacher 가 1975 년에 문자열의 가장 짧은 회문 접두사를 찾는 데 이 방법을 썼고[^1], 모든 자리의 회문 반지름을 구하는 꼴은 Apostolico, Breslauer, Galil 이 정리했다[^2].
 
 - $i\le r$ 이면 거울 자리 $j=l+r-i$ 를 써서 $d\lbrack i\rbrack$ 를 $\min(d\lbrack j\rbrack,\thinspace r-i)$ 로 시작하고, $i\gt r$ 이면 $0$ 으로 시작한다.
 - $s_{i-d\lbrack i\rbrack-1}$ 와 $s_{i+d\lbrack i\rbrack+1}$ 가 있고 같은 동안 $d\lbrack i\rbrack$ 를 늘린다.
@@ -65,13 +65,13 @@ function palindromeRadii(s: string): number[] {
 
 정리. 길이 $n$ 인 문자열의 비어 있지 않은 회문 부분 문자열은 서로 다른 것이 $n$ 개 이하다[^3].
 
-증명의 요지. 문자열에 글자를 하나 덧붙일 때 새로 생기는 회문은 끝을 포함하는 회문, 곧 회문 접미사다. 가장 긴 회문 접미사 $w$ 보다 짧은 회문 접미사 $u$ 는 회문 $w$ 의 접두사이기도 하므로 이미 앞에 나타나 있다. 그래서 새 회문은 $w$ 하나뿐이고, 글자 $n$ 개에서 많아야 $n$ 개가 생긴다.
+증명의 요지. 문자열에 글자를 하나 덧붙일 때 새로 생기는 회문은 끝을 포함하는 회문, 곧 회문 접미사다. 가장 긴 회문 접미사 $w$ 보다 짧은 회문 접미사 $u$ 는 회문 $w$ 의 접두사이기도 하므로 이미 앞에 나타나 있다. 그래서 새 회문은 많아야 $w$ 하나이고, 글자 $n$ 개에서 많아야 $n$ 개가 생긴다.
 
 예. $\mathtt{abacabax}$ 의 서로 다른 회문은 한 글자짜리 넷과 $\mathtt{aba}$, $\mathtt{aca}$, $\mathtt{bacab}$, $\mathtt{abacaba}$ 의 $8$ 개다.
 
 # 활용
 
-가장 긴 회문 부분 문자열은 $2d\lbrack i\rbrack+1$ 이 가장 큰 자리 $i$ 에서 읽는다. 짝수 길이 회문까지 보려면 정의 절의 끼운 글자를 쓴 문자열에 적용한다. 회문 접두사와 회문 접미사의 길이도 $i-d\lbrack i\rbrack=0$ 이나 $i+d\lbrack i\rbrack=n-1$ 인 자리에서 읽으므로, 문자열의 앞이나 뒤에 글자를 가장 적게 붙여 회문으로 만드는 문제를 선형 시간에 푼다.
+가장 긴 회문 부분 문자열은 $2d\lbrack i\rbrack+1$ 이 가장 큰 자리 $i$ 에서 읽는다. 짝수 길이 회문까지 보려면 정의 절의 글자를 끼운 문자열에 적용한다. 양 끝에도 글자를 끼워 $c\thinspace s_0\thinspace c\cdots c\thinspace s_{n-1}\thinspace c$ 로 두면, 끼운 문자열의 회문 반지름이 그 자리를 가운데로 하는 원래 회문의 길이와 같다. $\mathtt{aab}$ 이면 $c\mathtt{a}c\mathtt{a}c\mathtt{b}c$ 의 두 $\mathtt{a}$ 사이 $c$ 에서 반지름이 $2$ 이고, 원래 회문 $\mathtt{aa}$ 의 길이가 $2$ 다. 회문 접두사와 회문 접미사의 길이도 끼운 문자열에서 회문이 왼쪽 끝이나 오른쪽 끝에 닿는 자리에서 읽으므로, 문자열의 앞이나 뒤에 글자를 가장 적게 붙여 회문으로 만드는 문제를 선형 시간에 푼다.
 
 [^1]: G. Manacher, "A new linear-time 'on-line' algorithm for finding the smallest initial palindrome of a string", Journal of the ACM 22 (1975), 346–351.
 [^2]: A. Apostolico, D. Breslauer, Z. Galil, "Parallel detection of all palindromes in a string", Theoretical Computer Science 141 (1995), 163–173.

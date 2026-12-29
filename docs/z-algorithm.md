@@ -6,11 +6,11 @@
 
 # 직관
 
-$S=\mathtt{aab.xaabaab}$ 의 자리를 $0$ 부터 센다. 자리 $i$ 마다 $S$ 의 맨 앞과 자리 $i$ 부터를 한 글자씩 비교해 같은 글자 수를 센다. 자리 $5$ 에서는 $\mathtt{aab}$ 세 글자가 같고 넷째에서 문자열이 끝나지 않았지만 $\mathtt{.}$ 와 $\mathtt{a}$ 가 달라 멈춘다. 값이 $3$ 인 자리는 $5$ 와 $8$ 이고, 본문에서는 자리 $1$ 과 $4$ 다.
+$S=\mathtt{aab.xaabaab}$ 의 자리를 $0$ 부터 센다. 자리 $i$ 마다 $S$ 의 맨 앞과 자리 $i$ 부터를 한 글자씩 비교해 같은 글자 수를 센다. 자리 $5$ 에서는 $\mathtt{aab}$ 세 글자가 같고, 넷째 글자에서 $\mathtt{.}$ 와 $\mathtt{a}$ 가 달라 멈춘다. 값이 $3$ 인 자리는 $5$ 와 $8$ 이고, 본문에서는 자리 $1$ 과 $4$ 다.
 
-자리마다 처음부터 비교하면 $S=\mathtt{aaaaaaaa}$ 같은 문자열에서 자리 $i$ 마다 $8-i$ 번씩, 모두 $28$ 번 비교한다. 길이의 제곱에 비례한다.
+자리마다 처음부터 비교하면 $S=\mathtt{aaaaaaaa}$ 같은 문자열에서 자리 $i=1,\dots,7$ 마다 $8-i$ 번씩, 모두 $28$ 번 비교한다. 길이의 제곱에 비례한다.
 
-자리 $5$ 에서 세 글자가 같았으므로 $S$ 의 자리 $5,6,7$ 은 자리 $0,1,2$ 와 같다. 그래서 자리 $6$ 에서 시작하는 비교는 구간 안에서는 자리 $1$ 에서 시작하는 비교와 같다. 자리 $1$ 의 값은 $1$ 이고 구간의 끝 $8$ 을 넘지 않으므로, 자리 $6$ 의 값도 비교 없이 $1$ 이다. 같은 이유로 자리 $7$ 의 값은 자리 $2$ 의 값 $0$ 이다.
+자리 $5$ 에서 세 글자가 같았으므로 $S$ 의 자리 $5,6,7$ 은 자리 $0,1,2$ 와 같다. 그래서 자리 $6$ 에서 시작하는 비교는 구간 안에서는 자리 $1$ 에서 시작하는 비교와 같다. 자리 $1$ 의 값은 $1$ 이고 $6+1=7$ 이 구간의 끝 $8$ 보다 작으므로, 자리 $6$ 의 값도 비교 없이 $1$ 이다. 같은 이유로 자리 $7$ 의 값은 자리 $2$ 의 값 $0$ 이다.
 
 구간의 끝까지 맞는다고 나올 때만 끝 너머의 글자를 새로 비교한다. 새로 맞는 글자마다 구간의 끝이 오른쪽으로 한 칸 가고 끝은 왼쪽으로 돌아오지 않으므로, 비교는 문자열 길이에 비례하는 횟수로 끝난다.
 
@@ -24,10 +24,10 @@ $S=\mathtt{aab.xaabaab}$ 의 자리를 $0$ 부터 센다. 자리 $i$ 마다 $S$ 
 
 ## Z 상자
 
-$Z\lbrack i\rbrack\gt 0$ 인 자리 $i$ 의 구간 $\lbrack i,\thinspace i+Z\lbrack i\rbrack)$ 를 Z 상자(Z-box)라 한다. Z 알고리즘은 지금까지 찾은 Z 상자 가운데 오른쪽 끝 $r$ 이 가장 큰 것 $\lbrack l,r)$ 을 들고, $i=1,\dots,n-1$ 의 순서로 다음을 한다. Gusfield 의 교재가 이 꼴로 정리했다[^1].
+$Z\lbrack i\rbrack\gt 0$ 인 자리 $i$ 의 구간 $\lbrack i,\thinspace i+Z\lbrack i\rbrack)$, 곧 자리 $i$ 부터 $i+Z\lbrack i\rbrack-1$ 까지를 Z 상자(Z-box)라 한다. Z 알고리즘은 지금까지 찾은 Z 상자 가운데 오른쪽 끝 $r$ 이 가장 큰 것 $\lbrack l,r)$ 을 기억해 두고, $i=1,\dots,n-1$ 의 순서로 다음을 한다. Gusfield 의 교재가 이 꼴로 정리했다[^1].
 
 - $i\lt r$ 이면 $Z\lbrack i\rbrack$ 를 $\min(Z\lbrack i-l\rbrack,\thinspace r-i)$ 로 시작하고, $i\ge r$ 이면 $0$ 으로 시작한다.
-- $i+Z\lbrack i\rbrack\ge r$ 이면 $s_{Z\lbrack i\rbrack}$ 와 $s_{i+Z\lbrack i\rbrack}$ 를 비교해 같은 동안 $Z\lbrack i\rbrack$ 를 늘린다.
+- $i+Z\lbrack i\rbrack\ge r$ 이면, $i+Z\lbrack i\rbrack\lt n$ 이고 $s_{Z\lbrack i\rbrack}$ 와 $s_{i+Z\lbrack i\rbrack}$ 가 같은 동안 $Z\lbrack i\rbrack$ 를 늘린다.
 - $i+Z\lbrack i\rbrack\gt r$ 이면 $l=i$, $r=i+Z\lbrack i\rbrack$ 로 바꾼다.
 
 ```typescript
@@ -58,7 +58,7 @@ function zArray(s: string): number[] {
 
 정리. Z 알고리즘은 글자 비교를 $2n$ 번 이하로 하고 Z 배열을 $O(n)$ 시간에 구한다[^1].
 
-증명의 요지. $i\lt r$ 이면 $s_i\cdots s_{r-1}=s_{i-l}\cdots s_{r-l-1}$ 이므로 $Z\lbrack i\rbrack\ge\min(Z\lbrack i-l\rbrack,\thinspace r-i)$ 다. $Z\lbrack i-l\rbrack\lt r-i$ 이면 자리 $i-l+Z\lbrack i-l\rbrack$ 의 어긋남이 상자 안에서 그대로 옮겨지므로 등호가 성립한다. 비교가 같다고 나올 때마다 $r$ 이 하나 늘고 $r\le n$ 이므로 같다는 비교는 $n$ 번 이하다. 다르다는 비교는 자리마다 많아야 한 번이다.
+증명의 요지. $i\lt r$ 이면 $s_i\cdots s_{r-1}=s_{i-l}\cdots s_{r-l-1}$ 이므로 $Z\lbrack i\rbrack\ge\min(Z\lbrack i-l\rbrack,\thinspace r-i)$ 다. $Z\lbrack i-l\rbrack\lt r-i$ 이면, 자리 $i-l+Z\lbrack i-l\rbrack$ 에서 어긋난 글자가 상자 안의 자리 $i+Z\lbrack i-l\rbrack$ 에도 그대로 있으므로 등호가 성립한다. 같다는 비교는 $r$ 이상인 자리의 글자에서만 일어나고, 그 수만큼 새 $r$ 이 옛 $r$ 보다 커진다. $r$ 은 줄지 않고 $r\le n$ 이므로 같다는 비교는 $n$ 번 이하다. 다르다는 비교는 자리마다 많아야 한 번이다.
 
 ## 문자열 검색
 
@@ -76,7 +76,7 @@ $S$ 의 가장 짧은 주기는 $i+Z\lbrack i\rbrack=n$ 인 가장 작은 $i$ �
 
 # 활용
 
-[Boyer–Moore 알고리즘](boyer-moore.md)의 좋은 접미사 표를 만드는 데 쓴다. 패턴을 거꾸로 쓴 문자열의 Z 배열에서 패턴의 각 접미사가 패턴 안에 다시 나오는 가장 오른쪽 자리를 읽어, 표를 $O(m)$ 시간에 만든다[^1].
+[Boyer–Moore 알고리즘](boyer-moore.md)의 좋은 접미사 표를 만드는 데 쓴다. 패턴을 거꾸로 쓴 문자열의 Z 배열에서 패턴의 각 접미사가 패턴 안에 다시 나오는 가장 오른쪽 자리를 읽어, 표를 패턴 길이 $m$ 에 대해 $O(m)$ 시간에 만든다[^1].
 
 [^1]: D. Gusfield, *Algorithms on Strings, Trees, and Sequences: Computer Science and Computational Biology*, Cambridge University Press (1997), 1 장과 2 장.
 

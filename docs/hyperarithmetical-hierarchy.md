@@ -22,7 +22,9 @@ $$
 
 - $1\in\mathcal O$ 이고 $\vert 1\vert=0$ 이다.
 - $a\in\mathcal O$ 이면 $2^a\in\mathcal O$ 이고 $\vert 2^a\vert=\vert a\vert+1$ 이다.
-- $\varphi_e$ 가 전역함수이고 모든 $n$ 에 대해 $\varphi_e(n)\in\mathcal O$ 이며 $\vert\varphi_e(n)\vert\lt \vert\varphi_e(n+1)\vert$ 이면, $3\cdot 5^e\in\mathcal O$ 이고 $\vert 3\cdot 5^e\vert=\sup_n\vert\varphi_e(n)\vert$ 이다.
+- $e$ 번째 부분 계산가능 함수 $\varphi_e$ 가 전역함수이고 모든 $n$ 에 대해 $\varphi_e(n)\in\mathcal O$ 이며 $\varphi_e(n)\lt_{\mathcal O}\varphi_e(n+1)$ 이면, $3\cdot 5^e\in\mathcal O$ 이고 $\vert 3\cdot 5^e\vert=\sup_n\vert\varphi_e(n)\vert$ 이다.
+
+여기서 $\lt_{\mathcal O}$ 는 같은 귀납으로 정하는 표기 사이의 순서다. $a$ 는 $2^a$ 의 앞에 있고, $\varphi_e(n)$ 들은 $3\cdot 5^e$ 의 앞에 있으며, 앞에 있는 것의 앞에 있는 표기도 앞에 있다. 그래서 $b\lt_{\mathcal O}a$ 이면 $\vert b\vert\lt\vert a\vert$ 이고, 셋째 조항은 증가열이 한 줄기의 표기들로 이어지기를 요구한다.
 
 $\mathcal O$ 의 원소가 표기하는 서수 전체는 $\omega_1^{\mathrm{CK}}$ 미만의 서수 전체와 같다. 이 $\omega_1^{\mathrm{CK}}$ 를 **Church–Kleene 서수(Church–Kleene ordinal)** 라 하고, 자연수 위의 계산가능한 정렬순서의 순서형이 되지 못하는 최소 서수이기도 하다.
 
@@ -40,7 +42,7 @@ $$
 
 여기서 $(H_a)'$ 은 $H_a$ 를 신탁으로 한 정지 문제다. 위의 표기에서 $H\_2=\varnothing'$, $H\_4=\varnothing''$, $H\_{16}=\varnothing'''$ 이고, $\omega$ 의 표기 $3\cdot 5^e$ 에서 $H\_{3\cdot 5^e}$ 는 직관 절의 $\varnothing^{(\omega)}$ 와 같은 꼴이다.
 
-자연수 집합 $A$ 가 **초산술적(hyperarithmetical)** 이라는 것은 어떤 $a\in\mathcal O$ 에 대해 $A\le_T H_a$ 인 것이다. 초산술적 집합 전체를 $\mathrm{HYP}$ 라 쓴다. 표기 $a$ 가 매기는 서수 $\vert a\vert$ 가 그 집합이 놓이는 층이다.
+자연수 집합 $A$ 가 **초산술적(hyperarithmetical)** 이라는 것은 어떤 $a\in\mathcal O$ 에 대해 $A\le_T H_a$ 인 것이다. 초산술적 집합 전체를 $\mathrm{HYP}$ 라 쓴다. $A\le_T H_a$ 인 $a$ 가운데 $\vert a\vert$ 가 가장 작은 것의 서수가 그 집합이 놓이는 층이다.
 
 # 성질
 
