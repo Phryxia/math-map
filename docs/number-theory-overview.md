@@ -40,10 +40,10 @@ graph TD
 - [정수의 합동](modular-arithmetic.md): 정수를 나머지로 분류하는 첫 도구
   - [Collatz 추측](collatz-conjecture.md): 짝수는 반으로, 홀수는 3n + 1 로 보내기를 되풀이하면 언제나 1 이 된다는 추측, 처음 k 단계의 짝홀을 정하는 법 2ᵏ 의 나머지와 Terras 밀도 정리
   - [구거법](casting-out-nines.md): 숫자 합이 법 9 의 나머지를 보존하는 것으로 곱셈과 덧셈을 검산하고, 자리 바뀜과 9 의 배수만큼의 실수는 놓친다. 번갈아 합으로 하는 법 11 의 검산
+    - [Harshad 수](harshad-numbers.md): 숫자 합으로 나누어떨어지는 수, 숫자 합이 3 이나 9 이면 저절로 된다는 것, 연속 20 개는 있고 21 개는 없다는 결과, Harshad 수가 아닌 첫 계승 432!
 - [Kaprekar 과정](kaprekar-routine.md): 숫자를 큰 순서와 작은 순서로 놓은 두 수의 차를 되풀이하면 네 자리는 일곱 번 안에 6174 에, 세 자리는 여섯 번 안에 495 에 이른다. 차가 9 의 배수이고 999(a − e) + 90(b − c) 꼴이라는 셈
 - [행복수](happy-numbers.md): 숫자 제곱의 합을 되풀이해 1 에 이르는 수, 네 자리 이상에서 값이 줄어 243 이하로 내려온다는 논증, 4 에서 도는 길이 8 의 순환과 밀도가 수렴하지 않는다는 것
   - [나르시시스트 수](narcissistic-numbers.md): k 자리 숫자의 k 제곱 합이 자기 자신인 153 과 1634, k · 9ᵏ < 10ᵏ⁻¹ 로 61 자리부터 없다는 셈, 모두 88 개이고 가장 큰 것이 39 자리라는 목록
-- [Harshad 수](harshad-numbers.md): 숫자 합으로 나누어떨어지는 수, 숫자 합이 3 이나 9 이면 저절로 된다는 것, 연속 20 개는 있고 21 개는 없다는 결과, 432! 이 처음 벗어나는 계승
 - [유클리드 알고리즘](euclidean-algorithm.md): 최대공약수와 Bézout 항등식
   - [Frobenius 동전 문제](frobenius-coin-problem.md): 두 액면으로 낼 수 없는 가장 큰 금액 ab − a − b, 틈의 대칭성과 수치 반군
   - [이집트 분수](egyptian-fractions.md): 서로 다른 단위분수의 합으로 쓴 분수, 분자가 줄어 끝나는 [탐욕 알고리즘](greedy-algorithms.md), Sylvester 수열과 Erdős–Straus 추측
@@ -51,10 +51,10 @@ graph TD
   - [Möbius 반전 공식](mobius-inversion.md): 약수 합성곱이 주는 산술함수의 환과 그 환에서의 역원
   - [Ulam 나선](ulam-spiral.md): 정수를 정사각형 나선으로 놓으면 소수가 대각선에 몰리는 그림, 대각선이 4x² + bx + c 꼴 이차식의 값이라는 계산, 41 에서 시작한 나선의 소수 40 개와 Hardy–Littlewood 추측 F
 - [abc 추측](abc-conjecture.md): 서로소 $a+b=c$ 에서 $c$ 가 $\mathrm{rad}(abc)^{1+\varepsilon}$ 을 넘는 경우가 유한개라는 추측, 다항식의 Mason–Stothers 정리
-  - [Brocard 문제](brocard-problem.md): n! + 1 이 제곱수인 n 은 4, 5, 7 밖에 알려지지 않았다, 제곱잉여로 거른 10⁹ 까지의 탐색과 abc 추측에서 나오는 유한성
+  - [Brocard 문제](brocard-problem.md): n! + 1 이 제곱수인 n 으로 알려진 것은 4, 5, 7 뿐이라는 문제, 제곱잉여로 거른 10⁹ 까지의 탐색과 abc 추측에서 나오는 유한성
 - [완전수](perfect-numbers.md): 약수의 합이 자기 자신의 두 배인 수, 짝수 완전수와 Mersenne 소수의 Euclid–Euler 대응
   - [친화수](amicable-numbers.md): 자기 자신을 뺀 약수의 합이 서로를 가리키는 두 수 220 과 284, 약수 합 수열의 순환과 사교수, Thābit 의 규칙과 친화수의 밀도
-  - [기묘수](weird-numbers.md): 약수의 합은 넘치지만 약수 몇 개로 자기 자신을 만들 수 없는 수 70 과 836, 넘친 양으로 하는 판정, 큰 소수를 곱해도 기묘수로 남는 정리와 70p, 원시 기묘수, 알려지지 않은 홀수 기묘수
+  - [기묘수](weird-numbers.md): 진약수의 합이 자기 자신보다 크지만 진약수 몇 개를 더해 자기 자신을 만들 수 없는 수 70 과 836, 진약수의 합에서 자기 자신을 뺀 값으로 하는 판정, 약수 전체의 합 σ(n) 보다 큰 소수 p 를 곱해도 기묘수로 남는 정리와 70p, 원시 기묘수, 알려지지 않은 홀수 기묘수
 - [Lucas 정리](lucas-theorem.md): 이항계수를 소수로 나눈 나머지를 자릿수로 계산하는 정리, Legendre 공식과 Kummer 정리
 - [LTE 보조정리](lifting-the-exponent-lemma.md)(lifting the exponent lemma): aⁿ − bⁿ 을 나누는 소수 p 의 지수가 a − b 와 n 의 지수의 합이라는 공식, p = 2 의 보정과 합의 꼴
 - [Pythagoras 세 쌍](pythagorean-triples.md): a² + b² = c² 의 정수해, Euclid 의 공식과 원 위의 유리점
