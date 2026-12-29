@@ -302,6 +302,16 @@
 | martin-lof-randomness | Schnorr 정리 증명을 Kraft 부등식으로 고침(내용 오류), 무작위 수열의 복잡도를 n−c 하한으로 고침(내용 오류), 계산 가능한 수열의 검정, 보편 검정의 자르기, Ω 증명 단계, 압축 한계 문장을 고침 |
 | pa-degrees | Scott 집합에 비어 있지 않다는 조건을 넣음(내용 오류), 기저 정리가 옮겨지는 성질을 아래로 닫힌 것으로 좁힘, 저차 원소의 단계, 기호 정의, 나무 기호 겹침을 고침 |
 | schnorr-randomness | 개요의 측도론 정리 범위를 좁힘(내용 오류), Ville 부등식과 둘째 포함의 근거, Schnorr 와 Wang 구성의 각주를 나눔, 계산 가능한 원소 고르기 단계, martingale 예를 고침 |
+| kurtz-randomness | Schnorr 검정의 측도 계산 조건을 넣음, 측도 계산 단계와 측도의 연속성 단계, 원기둥과 균등측도 정의, 1-일반 수열을 근거로 붙임, martingale 특징의 비유를 식으로 바꿈 |
+| van-lambalgen-theorem | Schnorr 판에서 실패하는 방향을 첫째에서 둘째로 바로잡음(내용 오류, Miyabe–Rute 논문으로 확인), 읽지 않은 Yu 각주를 Miyabe–Rute 로 바꿈, Solovay 검정 단계, 중복 링크 제거 |
+| ville-theorem | 비율이 위에서 1/2 로 다가감(내용 오류), 집단 정의에 부분열이 무한하다는 조건, 출처 없는 von Mises, Wald, Church 경위 삭제, martingale 기호와 예, 제1종 오류 |
+| sic-povm | 정의에 대칭 조건을 넣음, Pauli 행렬과 겹침, 켤레 전치, 플러스 상태 정의, 복원식의 합이 0 인 단계, Gram 행렬 고윳값과 마지막 단계 |
+| complex-projective-designs | Pauli X, 내적, 켤레 전치 정의, x 제곱 평균의 근거, 틀 퍼텐셜 항 계산을 풀어 씀, 부분 대각합 식에 대각합 1 조건과 SWAP 단계, 통로를 양자 채널로 |
+| randomized-benchmarking | 충실도 식은 오류 채널이 탈분극일 때만 맞음(내용 오류), A, B 는 m 에 의존하지 않는다로 고침, D_j 로 다시 쓰는 증명 단계, X 게이트와 제곱 누적 근사, 비틀기 원어, d=2ⁿ 과 Clifford 군 정의 |
+| wiedemann-algorithm | 이산로그 선형대수를 소수 ℓ 의 체 위로 고침(내용 오류), 행렬식 계산의 D 나누기, 출처 없는 RSA-768 문장 삭제, 본문과 의사코드 어긋남, w 와 수열 최소다항식 정의, 최소다항식 근거 |
+| williams-theorem | 법이 서로 다른 두 소수로 나누어떨어질 때로 고침(내용 오류), 시간 계층 모순의 가정, 무제한 팬인, 출처 없는 Yao 삭제, 직관과 정리의 시간 맞춤, 간결한 환원과 대칭 함수 정의 |
+| wythoff-game | Zeckendorf 조건을 이웃하지 않는 Fibonacci 수로(내용 오류), 직관의 틀린 두 문장(내용 오류), 최선의 수 조건, mex 정의, 분할 단계와 무리수 조건 |
+| generalized-wythoff-game | 가법적 주기를 t=1 로 범위를 밝힘, 한 무더기만 줄이는 경우와 분할 단계, 차가 2 씩 커지는 이유, mex 와 주기 p 정의, 활용 문장 |
 
 ## 남긴 문제
 

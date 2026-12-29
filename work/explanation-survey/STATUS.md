@@ -13,6 +13,6 @@
 | 07-linear-functional | 272 / 272 |
 | 08-algebra | 296 / 296 |
 | 09-geometry-topology-complex | 347 / 347 |
-| 10-computation | 294 / 314 |
+| 10-computation | 304 / 314 |
 | 11-foundations | 0 / 101 |
-| 합계 | 2991 / 3112 |
+| 합계 | 3001 / 3112 |
