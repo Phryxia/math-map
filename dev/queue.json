@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-29T07:30:51.152Z",
-  "nextSeq": 3808,
+  "savedAt": "2026-12-29T23:33:23.132Z",
+  "nextSeq": 3810,
   "items": [
     {
       "id": "ca47a1a3",
@@ -210,6 +210,22 @@
       "note": "검수 2026-12-29 pa-degrees 와 같은 출처. TAMS 173 (1972) 33-56 이 받치지 않는 진술(PA 차수 최소 원소 부재, c.e. PA 차수)이 있었음",
       "createdAt": "2026-12-29T07:30:51.031Z",
       "seq": 3807
+    },
+    {
+      "id": "0c43da29",
+      "title": "검수 출처 재확인: spherical-designs, sic-povm, entropic-uncertainty",
+      "priority": 100,
+      "note": "검수 2026-12-30 complex-projective-designs 와 같은 출처. Seymour–Zaslavsky 1984 는 경로 연결 공간의 평균 집합 존재만 말하고 구면이나 사영 공간은 따름정리다. Renes 외 2004 SIC-POVM 논문의 각주가 붙은 문장을 원문과 대조하고 arXiv 번호(quant-ph/0310075)와 DOI 를 붙인다.",
+      "createdAt": "2026-12-29T23:33:11.270Z",
+      "seq": 3808
+    },
+    {
+      "id": "e59171ae",
+      "title": "검수 출처 재확인: d43edc2a 의 나머지 문서 8개",
+      "priority": 100,
+      "note": "검수 2026-12-30 randomized-benchmarking, complex-projective-designs 와 같은 커밋. 두 문서는 각주에 arXiv 나 DOI 가 없었고 하나는 조건이 원문과 달랐다. generalized-wythoff-game kurtz-randomness sic-povm van-lambalgen-theorem ville-theorem wiedemann-algorithm williams-theorem wythoff-game 의 각주를 원문과 대조하고 식별자를 붙인다.",
+      "createdAt": "2026-12-29T23:33:11.418Z",
+      "seq": 3809
     },
     {
       "id": "c4f40bdb",
