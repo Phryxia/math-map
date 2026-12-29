@@ -2,15 +2,21 @@
 
 # 개요
 
-**대칭 정보 완전 측정(symmetric informationally complete positive operator-valued measure, SIC-POVM)** 은 결과가 $d^2$ 개인 측정 하나로 $d$ 차원 양자 상태를 정하는 측정이다. 똑같이 준비된 큐비트가 여럿 있고 그 상태를 모를 때, 측정 장치 하나로는 결과가 두 가지라 상태를 정하는 세 수 가운데 하나만 얻는다. 그래서 보통은 장치를 세 기저로 바꿔 가며 측정한다.
+**대칭 정보 완전 측정(symmetric informationally complete positive operator-valued measure, SIC-POVM)** 은 결과가 $d^2$ 개이고 어느 두 결과도 서로 같은 관계에 있는 측정으로, 이 측정 하나로 $d$ 차원 양자 상태를 정한다. 똑같이 준비된 큐비트가 여럿 있고 그 상태를 모를 때, 측정 장치 하나로는 결과가 두 가지라 상태를 정하는 세 수 가운데 하나만 얻는다. 그래서 보통은 장치를 세 기저로 바꿔 가며 측정한다.
 
 대칭 정보 완전 측정은 결과가 넷인 장치 하나를 그대로 두고 되풀이해, 네 결과의 빈도에서 상태를 계산한다.
 
 # 직관
 
-큐비트 상태를 [밀도 행렬](density-matrix.md)의 Bloch 공의 점 $r=(x,y,z)$ 로 적는다. 밀도 행렬은 $\rho=\tfrac12(I+r\cdot\sigma)$ 이고, $r\cdot\sigma$ 는 Pauli [행렬](matrices.md)로 $xX+yY+zZ$ 를 줄여 쓴 것이다. 기저 $\lbrace\vert 0\rangle,\vert 1\rangle\rbrace$ 로 측정하면 $\vert 0\rangle$ 이 확률 $\tfrac12(1+z)$ 로 나오므로, 같은 측정을 되풀이해 얻는 것은 $z$ 하나다. $x$ 와 $y$ 를 얻으려면 장치를 [상호 편향 없는 기저](mutually-unbiased-bases.md)의 $X$ 기저와 $Y$ 기저로 바꿔야 한다.
+큐비트 상태를 Bloch 공 안의 점 $r=(x,y,z)$ 로 나타낸다. 세 Pauli [행렬](matrices.md)은 다음과 같다.
 
-결과가 둘이면 두 확률의 합이 $1$ 이라 독립인 수가 하나뿐이어서 막혔다. 그러니 결과를 넷으로 늘린다. [양자 상태 구별](quantum-state-discrimination.md)의 POVM 은 양의 준정부호 행렬 몇 개의 합이 $I$ 이기만 하면 측정이 되므로 결과의 수가 차원에 묶이지 않는다. 구면 위의 네 점을 골라, 점 $r_k$ 마다 다음 행렬을 둔다.
+$$
+X=\begin{pmatrix}0&1\cr 1&0\end{pmatrix},\qquad Y=\begin{pmatrix}0&-i\cr i&0\end{pmatrix},\qquad Z=\begin{pmatrix}1&0\cr 0&-1\end{pmatrix}
+$$
+
+$\sigma=(X,Y,Z)$ 로 두고 $r\cdot\sigma=xX+yY+zZ$ 로 적으면, 상태 $r$ 의 [밀도 행렬](density-matrix.md)은 $\rho=\tfrac12(I+r\cdot\sigma)$ 이다. 기저 $\lbrace\vert 0\rangle,\vert 1\rangle\rbrace$ 로 측정하면 $\vert 0\rangle$ 이 확률 $\tfrac12(1+z)$ 로 나오므로, 같은 측정을 되풀이해 얻는 것은 $z$ 하나다. $x$ 와 $y$ 를 얻으려면 장치를 [상호 편향 없는 기저](mutually-unbiased-bases.md)의 $X$ 기저와 $Y$ 기저로 바꿔야 한다.
+
+결과가 둘이면 두 확률의 합이 $1$ 이므로 측정에서 얻는 독립인 수는 하나뿐이다. 그러니 결과를 넷으로 늘린다. [양자 상태 구별](quantum-state-discrimination.md)의 POVM 은 양의 준정부호 행렬 몇 개의 합이 $I$ 이기만 하면 측정이 되므로 결과의 수가 차원에 묶이지 않는다. 구면 위의 네 점을 골라, 점 $r_k$ 마다 다음 행렬을 둔다.
 
 $$
 E_k=\frac14\bigl(I+r_k\cdot\sigma\bigr)
@@ -35,7 +41,13 @@ $$
 
 ![회색 원으로 그린 구면 안에 정사면체가 내접해 있고 네 꼭짓점에 r₁, r₂, r₃, r₄ 가 붙은 그림](figures/sic-povm-tetrahedron.svg)
 
-상태 $r$ 에서 결과 $k$ 의 확률은 $p_k=\mathrm{tr}(E_k\rho)=\tfrac14(1+r\cdot r_k)$ 다. 네 점은 각 좌표의 제곱의 합이 $\tfrac43$ 이고 서로 다른 두 좌표의 곱의 합이 $0$ 이라, $\sum_k(r\cdot r_k)r_k=\tfrac43r$ 다. 그래서 상태는 네 확률에서 다음과 같이 나온다.
+상태 $r$ 에서 결과 $k$ 의 확률은 $p_k=\mathrm{tr}(E_k\rho)=\tfrac14(1+r\cdot r_k)$ 다. 네 점은 각 좌표의 제곱의 합이 $\tfrac43$ 이고 서로 다른 두 좌표의 곱의 합이 $0$ 이라, $\sum_k(r\cdot r_k)r_k=\tfrac43r$ 다. $\sum_kr_k=0$ 이므로 다음이 나온다.
+
+$$
+\sum_kp_kr_k=\frac14\sum_kr_k+\frac14\sum_k(r\cdot r_k)r_k=\frac13r
+$$
+
+그래서 상태는 네 확률에서 다음과 같이 나온다.
 
 $$
 r=3\bigl(p_1r_1+p_2r_2+p_3r_3+p_4r_4\bigr)
@@ -47,7 +59,7 @@ $\vert 0\rangle$ 이면 $p_1=p_4=\tfrac14(1+\tfrac1{\sqrt3})$, $p_2=p_3=\tfrac14
 
 ## 정보 완전성
 
-POVM $\lbrace E\_1,\dots,E\_n\rbrace$ 의 확률 $\mathrm{tr}(E\_k\rho)$ 들이 밀도 행렬 $\rho$ 를 하나로 정하면 그 POVM 을 **정보 완전(informationally complete)** 하다고 한다. 기저 $\lbrace\vert 0\rangle,\vert 1\rangle\rbrace$ 의 측정은 정보 완전하지 않다. $\tfrac12I$ 와 $\vert +\rangle\langle +\vert$ 가 둘 다 확률 $\tfrac12,\tfrac12$ 를 낸다. 직관 절의 네 결과 측정은 정보 완전하다.
+POVM $\lbrace E\_1,\dots,E\_n\rbrace$ 의 확률 $\mathrm{tr}(E\_k\rho)$ 들이 밀도 행렬 $\rho$ 를 하나로 정하면 그 POVM 을 **정보 완전(informationally complete)** 하다고 한다. 기저 $\lbrace\vert 0\rangle,\vert 1\rangle\rbrace$ 의 측정은 정보 완전하지 않다. $\vert +\rangle=(\vert 0\rangle+\vert 1\rangle)/\sqrt2$ 로 두면 $\tfrac12I$ 와 $\vert +\rangle\langle +\vert$ 가 둘 다 확률 $\tfrac12,\tfrac12$ 를 낸다. 직관 절의 네 결과 측정은 정보 완전하다.
 
 ## 대칭 정보 완전 측정
 
@@ -57,13 +69,13 @@ $$
 \vert\langle\psi_j,\psi_k\rangle\vert^2=\frac1{d+1}
 $$
 
-이때 $\Pi\_k=\psi\_k\psi\_k^\ast$ 로 두고 $E\_k=\tfrac1d\Pi\_k$ 로 정한 $d^2$ 개의 행렬을 대칭 정보 완전 측정이라 한다. 직관 절에서 $\Pi\_k=\tfrac12(I+r\_k\cdot\sigma)$ 이고, 두 순수 상태의 겹침은 $\tfrac12(1+r\_j\cdot r\_k)=\tfrac12(1-\tfrac13)=\tfrac13$ 이다.
+좌변을 두 벡터의 겹침(overlap)이라 한다. $\psi^\ast$ 는 $\psi$ 의 켤레 전치이고, $\Pi\_k=\psi\_k\psi\_k^\ast$ 는 $\psi\_k$ 위로의 정사영이다. 겹침은 $\mathrm{tr}(\Pi\_j\Pi\_k)$ 와 같다. 이때 $E\_k=\tfrac1d\Pi\_k$ 로 정한 $d^2$ 개의 행렬을 대칭 정보 완전 측정이라 한다. 직관 절에서 $\Pi\_k=\tfrac12(I+r\_k\cdot\sigma)$ 이고, 두 순수 상태의 겹침은 $\tfrac12(1+r\_j\cdot r\_k)=\tfrac12(1-\tfrac13)=\tfrac13$ 이다.
 
 ## Weyl–Heisenberg 궤도
 
 $\omega=e^{2\pi i/d}$ 이고 $x\in\mathbb Z/d$ 일 때, $\mathbb C^d$ 의 표준 기저 $\lbrace\vert x\rangle\rbrace$ 위에서 **이동 연산자(shift operator)** $S\vert x\rangle=\vert x+1\rangle$ 와 **시계 연산자(clock operator)** $C\vert x\rangle=\omega^x\vert x\rangle$ 를 정한다. $a,b\in\mathbb Z/d$ 에 대한 $d^2$ 개의 유니터리 $D\_{a,b}=S^aC^b$ 가 위상을 무시하고 이루는 [군](groups.md)을 **Weyl–Heisenberg 군(Weyl–Heisenberg group)** 이라 한다.
 
-단위 벡터 $\psi$ 에 대해 $\lbrace D\_{a,b}\psi\rbrace$ 가 대칭 정보 완전 측정의 벡터이면 $\psi$ 를 **기준 벡터(fiducial vector)** 라 한다. $d=2$ 에서 $S=X$, $C=Z$ 이고 $D\_{1,1}$ 은 위상을 빼면 $Y$ 다. $X$ 로 상태를 옮기면 Bloch 벡터의 $y,z$ 부호가 바뀌고, $Z$ 는 $x,y$ 부호를, $Y$ 는 $x,z$ 부호를 바꾼다. 그래서 $r\_1$ 에서 시작하면 네 연산자가 $r\_1,r\_2,r\_4,r\_3$ 을 내고, $r\_1$ 의 상태가 기준 벡터다.
+단위 벡터 $\psi$ 에 대해 $\lbrace D\_{a,b}\psi\rbrace$ 가 대칭 정보 완전 측정의 벡터이면 $\psi$ 를 **기준 벡터(fiducial vector)** 라 한다. $d=2$ 에서 $S=X$, $C=Z$ 이고 $D\_{1,1}$ 은 위상을 빼면 $Y$ 다. 상태 $\rho$ 를 $X\rho X$ 로 바꾸면 Bloch 벡터의 $y,z$ 성분의 부호가 바뀌고, $Z$ 는 $x,y$ 부호를, $Y$ 는 $x,z$ 부호를 바꾼다. 그래서 $r\_1$ 에서 시작하면 네 연산자가 $r\_1,r\_2,r\_4,r\_3$ 을 내고, $r\_1$ 의 상태가 기준 벡터다.
 
 # 성질
 
@@ -71,7 +83,7 @@ $\omega=e^{2\pi i/d}$ 이고 $x\in\mathbb Z/d$ 일 때, $\mathbb C^d$ 의 표준
 
 정리. $\mathbb C^d$ 의 단위 벡터들이 서로 다른 쌍마다 같은 겹침 $\alpha\lt 1$ 을 가지면 벡터는 $d^2$ 개 이하다.
 
-증명의 요지. $\Pi\_k$ 는 실수 차원이 $d^2$ 인 Hermite 행렬(Hermitian matrix)의 공간에 있다. 내적 $\mathrm{tr}(AB)$ 로 잰 $\Pi\_k$ 들의 [Gram 행렬](gram-matrix.md)은 대각이 $1$, 나머지가 $\alpha$ 인 행렬 $(1-\alpha)I+\alpha J$ 이고 양의 정부호다. 그래서 $\Pi\_k$ 들은 일차독립이다.
+증명의 요지. $\Pi\_k$ 는 실수 차원이 $d^2$ 인 Hermite 행렬(Hermitian matrix)의 공간에 있다. 내적 $\mathrm{tr}(AB)$ 로 잰 $\Pi\_k$ 들의 [Gram 행렬](gram-matrix.md)은 대각이 $1$, 나머지가 $\alpha$ 인 행렬 $(1-\alpha)I+\alpha J$ 다. 여기서 $J$ 는 성분이 모두 $1$ 인 행렬이다. 벡터가 $n$ 개이면 이 행렬의 고윳값은 $1-\alpha$ 와 $1+(n-1)\alpha$ 이고 둘 다 양수이므로 양의 정부호다. 그래서 $\Pi\_k$ 들은 일차독립이고, 차원이 $d^2$ 인 공간에 들어가므로 $d^2$ 개 이하다.
 
 이 상한은 [등각 직선](equiangular-lines.md)의 Gerzon 상한(Gerzon bound)의 복소판이고, 대칭 정보 완전 측정은 상한에 이르는 직선족이다.
 

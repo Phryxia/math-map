@@ -2,17 +2,17 @@
 
 # 개요
 
-**복소 사영 t-설계(complex projective t-design)** 는 모든 순수 상태에 대해 평균을 내야 하는 양을 유한 개의 상태에 대한 평균으로 바꿔 주는 상태들의 모임이다. 큐비트를 잡음이 있는 통로로 보낼 때 입력 상태가 얼마나 보존되는지를 모든 입력 상태에 대해 평균 내려면 Bloch 구면 위에서 적분해야 한다. 2-설계를 이루는 상태 몇 개만 보내 평균을 내면 그 적분값이 그대로 나온다.
+**복소 사영 t-설계(complex projective t-design)** 는 모든 순수 상태에 대해 평균을 내야 하는 양을 유한 개의 상태에 대한 평균으로 바꿔 주는 상태들의 모임이다. 큐비트를 잡음이 있는 [양자 채널](quantum-channels.md)로 보낼 때 입력 상태가 얼마나 보존되는지를 모든 입력 상태에 대해 평균 내려면 Bloch 구면 위에서 적분해야 한다. 2-설계를 이루는 상태 몇 개만 보내 평균을 내면 그 적분값이 그대로 나온다.
 
 # 직관
 
-큐비트를 확률 $p$ 로 $X$ 가 걸리는 통로로 보낸다. 입력이 Bloch 벡터 $(x,y,z)$ 인 순수 상태 $\psi$ 이면 출력은 $(1-p)\psi\psi^\ast+pX\psi\psi^\ast X$ 이고, 출력이 입력과 같다고 판정될 확률은 다음과 같다.
+$X$ 는 두 기저 벡터 $\vert 0\rangle,\vert 1\rangle$ 을 맞바꾸는 Pauli 행렬이고, $\psi^\ast$ 는 $\psi$ 의 켤레 전치, $\langle\varphi,\psi\rangle=\varphi^\ast\psi$ 는 내적이다. 큐비트를 확률 $p$ 로 $X$ 를 작용하는 채널에 보낸다. 입력이 Bloch 벡터 $(x,y,z)$ 인 순수 상태 $\psi$ 이면 Bloch 벡터의 정의에서 $\langle\psi,X\psi\rangle=x$ 이고, 출력은 $(1-p)\psi\psi^\ast+pX\psi\psi^\ast X$ 이고, 출력이 입력과 같다고 판정될 확률은 다음과 같다.
 
 $$
 F(\psi)=(1-p)+p\thinspace\vert\langle\psi,X\psi\rangle\vert^2=(1-p)+px^2
 $$
 
-구면 위의 고른 평균에서 $x^2$ 의 평균은 $\tfrac13$ 이므로 이 확률의 평균, 곧 평균 충실도(average fidelity)는 $1-\tfrac23p$ 다. 이 값을 실험으로 얻으려 할 때 입력을 $\vert 0\rangle,\vert 1\rangle$ 두 개로만 고르면 둘 다 $x=0$ 이라 평균이 $1$ 로 나와 틀린다.
+구면 위에서 $x^2+y^2+z^2=1$ 이고 고른 평균은 세 좌표를 똑같이 다루므로, $x^2$ 의 평균은 $\tfrac13$ 이다. 그래서 이 확률의 평균, 곧 평균 충실도(average fidelity)는 $1-\tfrac23p$ 다. 이 값을 실험으로 얻으려 할 때 입력을 $\vert 0\rangle,\vert 1\rangle$ 두 개로만 고르면 둘 다 $x=0$ 이라 평균이 $1$ 로 나와 틀린다.
 
 입력을 [대칭 정보 완전 측정](sic-povm.md)의 정사면체 네 상태로 고르면 네 점 모두 $x^2=\tfrac13$ 이라 평균이 맞는다. 상호 편향 없는 세 기저의 여섯 상태로 고르면 $x^2$ 가 $1,1,0,0,0,0$ 이라 평균이 역시 $\tfrac13$ 이다. 두 경우 모두 Bloch 좌표의 이차식의 평균이 구면 평균과 같다. 이런 상태 모임을 2-설계라 한다.
 
@@ -50,17 +50,17 @@ $$
 
 ## 대칭 정보 완전 측정과 상호 편향 없는 기저
 
-대칭 정보 완전 측정의 벡터 $d^2$ 개는 2-설계다[^2]. 틀 퍼텐셜은 대각항 $d^2$ 과 나머지 $d^2(d^2-1)$ 항의 $(d+1)^{-2}$ 을 더해 다음과 같고, 이것이 $N^2/D\_2=d^4\cdot\tfrac2{d(d+1)}$ 과 같다.
+대칭 정보 완전 측정의 벡터 $d^2$ 개는 2-설계다[^2]. 서로 다른 두 벡터의 겹침이 $\vert\langle\psi_j,\psi_k\rangle\vert^2=\tfrac1{d+1}$ 이므로, 틀 퍼텐셜의 대각항 $d^2$ 개는 각각 $1$ 이고 나머지 $d^2(d^2-1)$ 개 항은 각각 $(d+1)^{-2}$ 이다. 그래서 틀 퍼텐셜은 다음과 같고, 이것이 $N^2/D\_2=d^4\cdot\tfrac2{d(d+1)}$ 과 같다.
 
 $$
 d^2+\frac{d^2(d^2-1)}{(d+1)^2}=\frac{2d^3}{d+1}
 $$
 
-[상호 편향 없는 기저](mutually-unbiased-bases.md)의 완전한 모임의 벡터 $d(d+1)$ 개도 2-설계다[^3]. 벡터 하나마다 자기 자신이 $1$, 같은 기저의 다른 벡터가 $0$, 다른 기저 $d$ 개의 벡터 $d^2$ 개가 각각 $d^{-2}$ 를 더해 $2$ 이므로 틀 퍼텐셜은 $2d(d+1)$ 이고 $N^2/D\_2$ 와 같다.
+[상호 편향 없는 기저](mutually-unbiased-bases.md)의 완전한 모임의 벡터 $d(d+1)$ 개도 2-설계다[^3]. 벡터 하나를 고정하면 자기 자신과의 항이 $1$, 같은 기저의 다른 벡터와의 항이 $0$ 이다. 다른 기저 $d$ 개의 벡터 $d^2$ 개와의 항은 각각 $d^{-2}$ 이다. 그래서 벡터 하나의 몫은 $1+d^2\cdot d^{-2}=2$ 이고, 틀 퍼텐셜은 $2d(d+1)$ 이며 $N^2/D\_2$ 와 같다.
 
 ## 2-설계의 크기
 
-2-설계는 정보 완전하다. 대칭 부분공간 위로의 정사영의 부분 대각합 공식으로 다음이 나오고, 확률 $\mathrm{tr}(\psi\_k\psi\_k^\ast\rho)$ 들에서 $\rho$ 가 정해진다.
+2-설계는 정보 완전하다. $\Pi\_{\mathrm{sym}}^{(2)}=\tfrac12(I+\mathrm{SWAP})$ 이고, 여기서 SWAP 은 두 텐서 인자를 맞바꾸는 연산자다. 대각합이 $1$ 인 밀도 행렬 $\rho$ 에 대해 2-설계 조건의 양변에 $I\otimes\rho$ 를 곱하고 둘째 인자로 부분 대각합을 취하면 다음이 나오고, 확률 $\mathrm{tr}(\psi\_k\psi\_k^\ast\rho)$ 들에서 $\rho$ 가 정해진다.
 
 $$
 \sum_{k=1}^N\mathrm{tr}(\psi_k\psi_k^\ast\rho)\thinspace\psi_k\psi_k^\ast=\frac N{d(d+1)}\bigl(\rho+I\bigr)
@@ -74,9 +74,9 @@ $$
 
 # 활용
 
-- 평균 충실도. [양자 채널](quantum-channels.md)의 입력 상태 평균 충실도는 입력에 대해 이차식이므로 2-설계의 상태만 보내 계산한다. 직관 절의 계산이 이 경우다.
+- 평균 충실도. 양자 채널의 입력 상태 평균 충실도는 입력에 대해 이차식이므로 2-설계의 상태만 보내 계산한다. 직관 절의 계산이 이 경우다.
 - 상태 단층 촬영(quantum state tomography). 2-설계의 상태들로 측정하면 위의 부분 대각합 공식을 풀어 밀도 행렬을 얻는다.
-- 유니터리 설계(unitary design). 상태 대신 유니터리 행렬의 유한 모임으로 [Haar 측도](haar-measure.md) 평균을 바꾸는 것이다. Clifford 군은 유니터리 2-설계이고, 게이트 오류율을 재는 [무작위 벤치마킹](randomized-benchmarking.md)이 이것을 쓴다.
+- 유니터리 설계(unitary design). 상태 대신 유니터리 행렬의 유한 모임으로 [Haar 측도](haar-measure.md) 평균을 대신하는 것이다. Clifford 군은 유니터리 2-설계이고, 게이트 오류율을 재는 [무작위 벤치마킹](randomized-benchmarking.md)이 이것을 쓴다.
 
 [^1]: A. J. Scott, "Tight informationally complete quantum measurements", *Journal of Physics A* 39 (2006), 13507–13530.
 [^2]: J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves, "Symmetric informationally complete quantum measurements", *Journal of Mathematical Physics* 45 (2004), 2171–2180.

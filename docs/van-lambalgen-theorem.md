@@ -2,7 +2,7 @@
 
 # 개요
 
-**van Lambalgen 정리(van Lambalgen's theorem)** 는 두 무한 이진 수열을 한 자리씩 번갈아 섞은 수열이 무작위인 것과, 한 수열이 무작위이고 다른 수열이 첫 수열을 알고도 예측할 수 없는 것이 같다는 정리다. 동전 두 개를 따로 던진 기록 $A$ 와 $B$ 를 $A_0B_0A_1B_1\cdots$ 로 섞을 때, $B$ 가 $A$ 를 그대로 베낀 것이면 $A$ 와 $B$ 가 각각 무작위여도 섞은 수열은 짝을 이룬 자리마다 같은 글자가 와서 무작위가 아니다. 이 정리는 그런 의존을 $B$ 가 $A$ 를 신탁으로 쓰는 검정에 걸린다는 조건으로 잡아, 섞은 수열의 무작위성을 두 수열의 무작위성으로 나눈다.
+**van Lambalgen 정리(van Lambalgen's theorem)** 는 두 무한 이진 수열을 한 자리씩 번갈아 섞은 수열이 무작위인 것과, 한 수열이 무작위이고 다른 수열이 첫 수열을 알고도 예측할 수 없는 것이 같다는 정리다. 동전 던지기 기록 $A$ 와 $B$ 를 $A_0B_0A_1B_1\cdots$ 로 섞을 때, $B$ 가 $A$ 를 그대로 베낀 것이면 $A$ 와 $B$ 가 각각 무작위여도 섞은 수열은 짝을 이룬 자리마다 같은 글자가 와서 무작위가 아니다. 이 정리는 그런 의존을 $B$ 가 $A$ 를 신탁으로 쓰는 검정에 걸린다는 조건으로 나타내고, 섞은 수열이 무작위인지를 두 수열 각각의 무작위성으로 판정한다.
 
 # 직관
 
@@ -39,7 +39,7 @@ $A=000\cdots$, $B=111\cdots$ 이면 $A\oplus B=0101\cdots$ 이다.
 
 증명의 요지. 둘째에서 첫째로 가는 방향의 대우를 본다. $A\oplus B$ 가 검정 $(U_n)$ 에 걸린다고 하자. 수열 $X$ 마다 단면 $S_n(X)=\lbrace Y:X\oplus Y\in U_{2n}\rbrace$ 을 둔다. 단면의 측도가 $2^{-n}$ 보다 큰 $X$ 를 모은 집합 $W_n$ 은 계산 가능하게 열거되고, [Fubini–Tonelli 정리](fubini-tonelli.md)로 $\mu(W_n)\le 2^{-n}$ 이다.
 
-$A$ 가 무한히 많은 $W_n$ 에 들면 $A$ 가 무작위가 아니다. 유한히 많은 $W_n$ 에만 들면 큰 $n$ 의 단면 $S_n(A)$ 이 $B$ 를 거르는 $A$ 에 대한 검정이 된다.
+$\sum_n\mu(W_n)\le\sum_n 2^{-n}$ 이 유한하므로, $A$ 가 무한히 많은 $W_n$ 에 들면 $A$ 가 무작위가 아니다. 유한히 많은 $W_n$ 에만 들면 큰 $n$ 의 단면 $S_n(A)$ 이 $B$ 를 거르는 $A$ 에 대한 검정이 된다.
 
 첫째에서 둘째로 가는 방향도 대우로 본다. $A$ 가 검정 $(V_n)$ 에 걸리면 $\lbrace X\oplus Y:X\in V_n\rbrace$ 이 $A\oplus B$ 를 거르는 검정이다. $B$ 가 $A$ 에 대한 검정 $(V_n^A)$ 에 걸리면, 모든 신탁 $X$ 에서 측도가 $2^{-n}$ 이하가 되도록 검정을 자른 뒤 $\lbrace X\oplus Y:Y\in V_n^X\rbrace$ 를 모은다. Fubini–Tonelli 정리로 그 측도가 $2^{-n}$ 이하이고 $A\oplus B$ 가 모든 단계에 든다.
 
@@ -49,16 +49,15 @@ $A$ 가 무한히 많은 $W_n$ 에 들면 $A$ 가 무작위가 아니다. 유한
 
 ## Schnorr 무작위성
 
-[Schnorr 무작위성](schnorr-randomness.md)에서는 신탁을 붙이는 방법을 위와 같이 하면 둘째에서 첫째로 가는 방향이 성립하지 않는다.[^2] 신탁마다 검정의 측도를 계산하는 프로그램이 신탁에 균등하게 하나로 주어지도록 상대화를 바꾸면 정리가 다시 성립한다.[^3]
+[Schnorr 무작위성](schnorr-randomness.md)에서는 신탁을 붙이는 방법을 위와 같이 하면 첫째에서 둘째로 가는 방향이 성립하지 않는다. $A\oplus B$ 가 Schnorr 무작위여도 $B$ 가 $A$ 에 대해 Schnorr 무작위가 아닐 수 있다. 둘째에서 첫째로 가는 방향은 성립한다. 모든 신탁에서 검정의 측도를 계산하는 프로그램 하나를 공통으로 쓰도록 상대화를 바꾸면 두 방향이 모두 성립한다.[^2]
 
 # 활용
 
 - 무작위 수열의 부분열. $A\oplus B$ 가 무작위이면 정리로 $A$ 와 $B$ 가 각각 무작위다. 무작위 수열의 짝수 자리만 뽑은 수열과 홀수 자리만 뽑은 수열은 무작위이고, 서로에 대해서도 무작위다. Martin-Löf 무작위성 문서의 Chaitin 상수 $\Omega$ 의 짝수 자리와 홀수 자리가 그 예다.
-- 무작위 수열의 계산 능력. 무작위 $A\oplus B$ 에서 $A$ 와 $B$ 는 서로를 계산하지 못한다. $B$ 가 $A$ 를 계산하면 $A$ 가 $B$ 에 대해 계산 가능해져 $B$ 에 대해 무작위일 수 없기 때문이다. 이로부터 [Turing 차수](turing-degrees.md)가 서로 비교되지 않는 무작위 수열 쌍이 나온다.
+- 무작위 수열의 계산 능력. 무작위 $A\oplus B$ 에서 $A$ 와 $B$ 는 서로를 계산하지 못한다. $B$ 가 $A$ 를 계산하면 $A$ 가 $B$ 에 대해 계산 가능해져 $B$ 에 대해 무작위일 수 없기 때문이다. 이로부터 Turing 차수가 서로 비교되지 않는 무작위 수열 쌍이 나온다.
 
 [^1]: Michiel van Lambalgen, *Random Sequences*, PhD thesis, University of Amsterdam, 1987.
-[^2]: Liang Yu, "When van Lambalgen's theorem fails", *Proceedings of the American Mathematical Society* 135 (2007), 861–864.
-[^3]: Kenshi Miyabe and Jason Rute, "Van Lambalgen's theorem for uniformly relative Schnorr and computable randomness", *Proceedings of the 12th Asian Logic Conference*, World Scientific, 2013, 251–270.
+[^2]: Kenshi Miyabe and Jason Rute, "Van Lambalgen's theorem for uniformly relative Schnorr and computable randomness", *Proceedings of the 12th Asian Logic Conference*, World Scientific, 2013, 251–270. arXiv:1209.5478.
 
 # 연관 문서
 
