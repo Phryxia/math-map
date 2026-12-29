@@ -2,7 +2,7 @@
 
 # 개요
 
-**PA**(Peano arithmetic) **차수(PA degree)** 는 산술 문장마다 참이나 거짓을 모순 없이 골라 주는 계산 장치가 갖는 계산 능력이다. Peano 산술의 문장을 차례로 받아, 앞에서 고른 것과 함께 모순이 증명되지 않도록 참이나 거짓을 고르는 절차를 생각한다. $0=1$ 은 거짓, $1+1=2$ 는 참으로 고르면 되지만, 증명도 반증도 되지 않는 문장에서는 고를 근거가 없고 계산가능한 절차로는 이 선택을 끝까지 이어 갈 수 없다. PA 차수는 이 선택을 해 주는 오라클(oracle)의 [Turing 차수](turing-degrees.md)로 정의하고, 어떤 계산 문제가 이 오라클로 풀리는지를 차수의 비교로 다룬다.
+**PA**(Peano arithmetic) **차수(PA degree)** 는 산술 문장마다 참이나 거짓을 모순 없이 골라 주는 오라클(oracle)이 가질 수 있는 [Turing 차수](turing-degrees.md)다. Peano 산술의 문장을 차례로 받아, 앞에서 고른 것과 함께 모순이 증명되지 않도록 참이나 거짓을 고르는 절차를 생각한다. $0=1$ 은 거짓, $1+1=2$ 는 참으로 고르면 되지만, 증명도 반증도 되지 않는 문장에서는 고를 근거가 없고 계산가능한 절차로는 이 선택을 끝까지 이어 갈 수 없다. PA 차수는 이 선택을 해 주는 오라클의 Turing 차수로 정의하고, 어떤 계산 문제가 이 오라클로 풀리는지를 차수의 비교로 다룬다.
 
 # 직관
 
@@ -50,19 +50,21 @@ Peano 산술의 모형 $M$ 이 자연수 $\mathbb N$ 과 동형이 아니면 **�
 
 $\mathbf a$ 가 PA 차수이고 $\mathbf a\le\mathbf b$ 이면 $\mathbf b$ 도 PA 차수다. $\mathbf a$ 가 계산하는 완전 확장은 $\mathbf b$ 도 계산한다.
 
-$\mathbf 0'$ 보다 진짜 낮은 PA 차수가 있다. 완전하고 일관된 확장 전체는 비어 있지 않은 $\Pi^0\_1$ 부류이므로 저차 기저 정리(low basis theorem)에 따라 $A'\equiv\_T\mathbf 0'$ 인 원소 $A$ 를 갖는다. 여기서 $A'$ 은 $A$ 를 오라클로 쓴 정지 문제다. $A\le\_T A'\equiv\_T\mathbf 0'$ 이므로 $A\le\_T\mathbf 0'$ 이다. $A\equiv\_T\mathbf 0'$ 이면 $A'\equiv\_T\mathbf 0''$ 이 되어 $A'\equiv\_T\mathbf 0'$ 과 어긋나므로, $A$ 의 차수는 $\mathbf 0'$ 보다 진짜 낮다.
+## 0′ 보다 낮은 PA 차수
+
+$\mathbf 0'$ 보다 낮고 $\mathbf 0'$ 과 같지 않은 PA 차수가 있다. 완전하고 일관된 확장 전체는 비어 있지 않은 $\Pi^0\_1$ 부류이므로 저차 기저 정리(low basis theorem)에 따라 $A'\equiv\_T\mathbf 0'$ 인 원소 $A$ 를 갖는다. 여기서 $A'$ 은 $A$ 를 오라클로 쓴 정지 문제다. $A\le\_T A'\equiv\_T\mathbf 0'$ 이므로 $A\le\_T\mathbf 0'$ 이다. $A\equiv\_T\mathbf 0'$ 이면 $A'\equiv\_T\mathbf 0''$ 이 되어 $A'\equiv\_T\mathbf 0'$ 과 어긋나므로, $A$ 의 차수는 $\mathbf 0'$ 보다 낮고 $\mathbf 0'$ 과 같지 않다.
 
 ## 최소 원소의 부재
 
-PA 차수의 모임에 최소 원소가 없다. $\mathbf a$ 가 PA 차수이면 $\mathbf b\lt \mathbf a$ 인 PA 차수 $\mathbf b$ 가 있다.[^2]
+PA 차수의 모임에 최소 원소가 없다. $\mathbf a$ 가 PA 차수이면 $\mathbf b\lt \mathbf a$ 인 PA 차수 $\mathbf b$ 가 있다.
 
-증명의 요지. Peano 산술에 술어 기호 하나와 그 술어가 $X$ 를 나타낸다는 문장들을 더한 이론을 $X$ 에 상대화한 Peano 산술이라 한다. $X$ 가 완전하고 일관된 확장이고 $Y$ 가 $X$ 에 상대화한 Peano 산술의 완전하고 일관된 확장인 쌍 $X\oplus Y$ 전체는 비어 있지 않은 $\Pi^0\_1$ 부류이고, $\mathbf a$ 는 그 원소 하나를 계산한다. $\mathbf 0$ 이 PA 차수가 아니라는 사실을 $X$ 에 상대화하면 $Y\not\le\_T X$ 다. $\mathbf a\le\_T X$ 이면 $Y\le\_T X$ 가 되므로 $X\lt\_T\mathbf a$ 이고, $X$ 의 차수가 $\mathbf a$ 보다 진짜 낮은 PA 차수다.
+증명의 요지. Peano 산술에 술어 기호 하나와 그 술어가 $X$ 를 나타낸다는 문장들을 더한 이론을 $X$ 에 상대화한 Peano 산술이라 한다. $X$ 가 완전하고 일관된 확장이고 $Y$ 가 $X$ 에 상대화한 Peano 산술의 완전하고 일관된 확장인 쌍 $X\oplus Y$ 전체는 비어 있지 않은 $\Pi^0\_1$ 부류이고, $\mathbf a$ 는 그 원소 하나 $X\oplus Y$ 를 계산하므로 $X\le\_T\mathbf a$ 이고 $Y\le\_T\mathbf a$ 다. $\mathbf 0$ 이 PA 차수가 아니라는 사실을 $X$ 에 상대화하면 $Y\not\le\_T X$ 다. $\mathbf a\le\_T X$ 이면 $Y\le\_T X$ 가 되어 어긋나므로 $X\lt\_T\mathbf a$ 이고, $X$ 의 차수가 $\mathbf a$ 보다 낮고 $\mathbf a$ 와 같지 않은 PA 차수다.
 
 PA 차수는 Turing 차수의 순서에서 위로 닫힌 모임이면서 아래 끝이 없다.
 
 ## 계산가능 열거 차수와의 관계
 
-계산가능 열거(computably enumerable) 집합의 차수 가운데 PA 차수인 것은 $\mathbf 0'$ 뿐이다.[^2]
+계산가능 열거(computably enumerable) 집합의 차수 가운데 PA 차수인 것은 $\mathbf 0'$ 뿐이다.
 
 $A$ 가 계산가능 열거이고 PA 차수이면, 정의 절의 예 $\psi(e)=\varphi\_e(e)$ 에서 $1-\psi$ 의 전확장 $f$ 를 $A$ 가 계산한다. 이 $f$ 는 $\varphi\_e(e)$ 가 정의되는 모든 $e$ 에서 $f(e)\ne\varphi\_e(e)$ 이다. $W\_e$ 를 $e$ 번 프로그램이 멈추는 입력 전체라 하자. $f$ 를 계산가능한 인덱스 변환과 합성하면, $W\_{g(e)}\ne W\_e$ 가 모든 $e$ 에서 성립하는 $A$-계산가능 함수 $g$ 가 나온다. [Arslanov 완비성 판정법](arslanov-completeness-criterion.md)에 따라 그런 $g$ 를 계산하는 계산가능 열거 집합은 $A\equiv\_T\mathbf 0'$ 이다.
 
@@ -72,7 +74,7 @@ $A$ 가 계산가능 열거이고 PA 차수이면, 정의 절의 예 $\psi(e)=\v
 
 모든 Scott 집합은 PA 차수의 원소를 포함한다. 완전하고 일관된 확장을 가지로 갖는 계산가능 무한 이진 나무를 $R$ 이라 하자. $\mathcal S$ 는 비어 있지 않고 첫 조건에 따라 계산가능한 집합을 모두 포함하므로 $R\in\mathcal S$ 이고, 셋째 조건에서 $R$ 의 경로 하나가 $\mathcal S$ 에 있다. 그 경로가 완전하고 일관된 확장이다.
 
-가산 Scott 집합은 정확히 Peano 산술의 가산 비표준 모형의 표준 체계다.[^3] 표준 체계가 세 조건을 만족하는 것은 $M$ 안에서 귀납법과 코딩이 성립하는 데서 나오고, 거꾸로 가산 Scott 집합마다 그것을 표준 체계로 갖는 모형이 구성된다.
+가산 Scott 집합은 정확히 Peano 산술의 가산 비표준 모형의 표준 체계다.[^2] 표준 체계가 세 조건을 만족하는 것은 $M$ 안에서 귀납법과 코딩이 성립하는 데서 나오고, 거꾸로 가산 Scott 집합마다 그것을 표준 체계로 갖는 모형이 구성된다.
 
 앞 문단의 첫 방향은 가산이 아닌 모형에서도 성립해, 비표준 모형의 표준 체계는 모두 Scott 집합이다. 그래서 두 정리에 따라 Peano 산술의 비표준 모형은 모두 PA 차수의 집합을 코딩한다.
 
@@ -83,8 +85,7 @@ $A$ 가 계산가능 열거이고 PA 차수이면, 정의 절의 예 $\psi(e)=\v
 - [약한 König 보조정리](weak-konig-lemma.md)의 [모형론](model-theory.md)에서 쓰인다. Scott 집합의 셋째 조건이 이 보조정리를 집합족으로 적은 것이고, 가산 Scott 집합이 Peano 산술의 모형의 표준 체계라는 정리가 약한 König 보조정리와 Peano 산술의 비표준 모형을 잇는다.
 
 [^1]: C. G. Jockusch, "Degrees of functions with no fixed points", Logic, Methodology and Philosophy of Science VIII (1989), 191-201. 전확장으로 적은 특성화와 세 조건의 동치가 여기 있다.
-[^2]: C. G. Jockusch, R. I. Soare, "Π⁰₁ classes and degrees of theories", *Transactions of the American Mathematical Society* 173 (1972), 33-56. 최소 원소의 부재와 계산가능 열거 차수에 대한 결과를 다룬다.
-[^3]: Dana Scott, "Algebras of sets binumerable in complete extensions of arithmetic", Recursive Function Theory, *Proceedings of Symposia in Pure Mathematics* 5 (1962), 117-121. 가산 Scott 집합과 비표준 모형의 표준 체계가 같다는 정리가 여기 있다.
+[^2]: Dana Scott, "Algebras of sets binumerable in complete extensions of arithmetic", Recursive Function Theory, *Proceedings of Symposia in Pure Mathematics* 5 (1962), 117-121. 가산 Scott 집합과 비표준 모형의 표준 체계가 같다는 정리가 여기 있다.
 
 # 연관 문서
 
