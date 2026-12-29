@@ -137,6 +137,7 @@ $$
 ## 더 알아보기
 
 - [큰 체](large-sieve.md)
+- [행운수](lucky-numbers.md)
 - [Green–Tao 정리](green-tao-theorem.md)
 
 #number_theory #combinatorics

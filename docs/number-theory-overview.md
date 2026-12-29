@@ -208,6 +208,7 @@ graph TD
   - [Kubota–Leopoldt p 진 zeta 함수](kubota-leopoldt-zeta.md): Bernoulli 수의 Kummer 합동으로 $\mathbb Z_p$ 위에 이은 zeta 함수, [Iwasawa 대수](iwasawa-algebra.md)의 멱급수 표현과 Leopoldt 의 $s=1$ 공식
 - [체 방법](sieve-methods.md): 작은 소수의 배수를 걸러 남는 개수를 재는 Brun 의 절단과 Selberg 의 가중
   - [큰 체](large-sieve.md): 소수마다 절반을 거르는 문제의 지수합 부등식과 Bombieri–Vinogradov 정리
+  - [행운수](lucky-numbers.md): 값이 아니라 목록의 자리로 지우는 체에서 남는 수, k 번째 행운수가 k 번째 단계에서 정해지는 까닭, 소수 정리 꼴의 개수와 행운 소수
   - [Vaughan 항등식](vaughan-identity.md): von Mangoldt 함수를 쌍선형합으로 가르는 항등식, Type I 과 Type II 합의 추정
   - [Heath-Brown 항등식](heath-brown-identity.md): von Mangoldt 함수를 Möbius 함수와 1, log 의 합성곱 교대합으로 쓰는 항등식, 변수 길이를 고르는 분류
   - [Chen 정리](chen-theorem.md): 짝수가 소수와 거의 소수의 합이라는 결론, 가중 체와 전환 원리

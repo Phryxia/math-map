@@ -130,6 +130,7 @@ graph TD
 - [NP-완전성과 Cook–Levin 정리](np-completeness.md): 환원과 완전성, SAT(satisfiability) 의 보편성
   - [제약 만족 문제](constraint-satisfaction-problems.md): 변수마다 허용된 값의 조합만 쓰는 판정 문제, 해를 자리마다 섞는 다형사상, Schaefer 의 불 이분법과 Hell–Nešetřil 정리, WNU 다형사상으로 가르는 Bulatov–Zhuk 이분법. 그래프 개관의 그래프 준동형을 먼저 읽는다
     - [국소 일관성](local-consistency.md): 변수 두세 개씩 보며 함께 쓸 수 없는 값의 조합을 지우는 검사, 경로 일관성과 (k, l)-일관성, 다수 연산과 폭 (2, 3), WNU 로 하는 Barto–Kozik 정리, 법 2 일차방정식이 유계 폭이 아닌 것
+    - [N 퀸 문제](n-queens-problem.md): 서로 공격하지 않는 퀸 n 개의 배치, 열부터 놓는 되추적, n 을 6 으로 나눈 나머지로 적는 해와 그 증명, (0.143n)ⁿ 꼴의 개수, NP-완전인 완성 문제
   - [Fagin 정리](fagin-theorem.md): NP 가 존재 2차 문장으로 적히는 유한 구조의 성질과 같다는 정리, 증거를 관계로 고르고 1차 조건으로 확인
     - [Immerman–Vardi 정리](immerman-vardi-theorem.md): 순서 있는 유한 구조에서 P 가 최소 고정점 논리와 같다는 정리, 너비 우선 탐색의 되풀이와 선형순서의 필요
   - [다항 계층](polynomial-hierarchy.md): 다항 길이 한정사를 번갈아 쓴 술어의 층 Σₖ 와 Πₖ, 한정 불 논리식의 완전성, 붕괴 정리와 Karp–Lipton 정리
