@@ -90,6 +90,13 @@ $C_n$ 이 홀수인 것은 $n+1$ 이 $2$ 의 거듭제곱일 때뿐이다[^1]. K
 
 ## 더 알아보기
 
+### 걸음을 더한 경로의 수
+
+- [Motzkin 수](motzkin-numbers.md)
+- [Schröder 수](schroder-numbers.md)
+
+### 같은 수가 세는 대상
+
 - [비교차 분할](noncrossing-partitions.md)
 - [투표 정리](ballot-theorem.md)
 - [Temperley–Lieb 대수](temperley-lieb-algebras.md)

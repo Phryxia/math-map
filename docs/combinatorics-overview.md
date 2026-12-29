@@ -61,6 +61,8 @@ graph TD
 - [생성함수](generating-functions.md): 수열을 멱급수의 계수로 두어 점화식을 함수의 식으로 바꾼다
   - [Catalan 수](catalan-numbers.md): 괄호 배열, 이진트리, 다각형의 삼각분할을 한꺼번에 세는 수열
     - [Conway–Coxeter 프리즈](conway-coxeter-friezes.md): 끝 줄이 1 이고 마름모마다 ad − bc = 1 인 양의 정수 띠, 다각형 삼각분할의 꼭짓점별 삼각형 수로 시작한 띠만 닫힌다는 Conway–Coxeter 정리, quiddity 수열의 합 3n − 6, 주기와 미끄럼 대칭
+    - [Motzkin 수](motzkin-numbers.md): 원 위의 점을 교차하지 않는 현으로 잇는 방법의 수, 제자리 걸음을 더한 Motzkin 경로와의 일대일 대응, 첫 걸음으로 나눈 점화식과 생성함수, Catalan 수와의 두 합 공식, 3ⁿ 정도의 증가
+    - [Schröder 수](schroder-numbers.md): 북동쪽 걸음을 더해 대각선을 넘지 않는 격자 경로의 수, 생성함수 (1 − x − √(1 − 6x + x²))/(2x), D 를 지워 얻는 Catalan 수와의 합 공식, 작은 Schröder 수, 분리 가능 순열
   - [Lagrange 반전 공식](lagrange-inversion.md): $w=z\varphi(w)$ 의 해의 계수를 $\varphi$ 의 거듭제곱에서 읽는 공식
   - [Laplace 방법](laplace-method.md): 적분의 점근을 최대점 근처의 Gauss 근사로 구하는 방법
   - [Sicherman 주사위](sicherman-dice.md): 면이 1, 2, 2, 3, 3, 4 와 1, 3, 4, 5, 6, 8 인 주사위 한 쌍이 보통 주사위와 같은 합의 분포를 내는 까닭, 생성다항식 x(1 + x)(1 + x + x²)(1 − x + x²) 의 인수를 두 주사위에 나누는 방법이 둘뿐인 것
