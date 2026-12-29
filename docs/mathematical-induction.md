@@ -99,6 +99,7 @@ $$
 - [Collatz 추측](collatz-conjecture.md)
 - [Van Eck 수열](van-eck-sequence.md)
 - [Recamán 수열](recaman-sequence.md)
+- [Ulam 수](ulam-numbers.md)
 
 ### 퍼즐과 항등식
 

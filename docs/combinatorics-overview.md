@@ -57,6 +57,7 @@ graph TD
 - [Langford 짝짓기](langford-pairing.md): 두 k 사이에 수 k 개가 오게 1, 1, …, n, n 을 늘어놓는 배열, 자리 번호의 합으로 보이는 n ≡ 0, 3 (mod 4) 조건, 배열의 수 표, 정확 덮개 문제로 바꾼 꼴, Skolem 수열. 정수론 개관의 정수의 합동을 먼저 읽는다
 - [Van Eck 수열](van-eck-sequence.md): 다음 항에 지금 항이 지난번에 나온 자리까지의 거리를 적는 수열, 0 이 새 값의 표시인 까닭, 0 이 무한히 많아 유계가 아니라는 것, 이웃한 두 항으로 (1,1) 과 (v,v+1) 이 나오지 않는 귀납 증명
 - [Recamán 수열](recaman-sequence.md): 뒤로 갈 수 있으면 n 만큼 뒤로, 아니면 앞으로 가는 수열, 항의 크기가 n(n + 1)/2 이하라는 귀납 증명, 처음 반복되는 42 와 아직 나오지 않은 852655
+- [Ulam 수](ulam-numbers.md): 앞의 서로 다른 두 항의 합으로 쓰는 방법이 하나뿐인 다음 수를 덧붙이는 수열, 마지막 두 항의 합으로 보이는 다음 항의 존재와 U(n) ≤ U(n−1) + U(n−3), 밀도 0.074 정도로 보이는 것과 0 이라는 추측, 가장 큰 쪽을 고르면 나오는 Fibonacci 수
 - [생성함수](generating-functions.md): 수열을 멱급수의 계수로 두어 점화식을 함수의 식으로 바꾼다
   - [Catalan 수](catalan-numbers.md): 괄호 배열, 이진트리, 다각형의 삼각분할을 한꺼번에 세는 수열
     - [Conway–Coxeter 프리즈](conway-coxeter-friezes.md): 끝 줄이 1 이고 마름모마다 ad − bc = 1 인 양의 정수 띠, 다각형 삼각분할의 꼭짓점별 삼각형 수로 시작한 띠만 닫힌다는 Conway–Coxeter 정리, quiddity 수열의 합 3n − 6, 주기와 미끄럼 대칭
@@ -69,6 +70,7 @@ graph TD
   - [Pisano 주기](pisano-period.md): Fibonacci 수를 n 으로 나눈 나머지의 주기, 첫 영점과의 비 1·2·4, 소수 법에서 p − 1 과 2(p + 1) 을 나누는 성질, π(n) ≤ 6n
   - [Hofstadter Q 수열](hofstadter-q-sequence.md): 앞 두 항의 값만큼 거슬러 올라간 두 항을 더하는 수열, 모든 항이 정해지는지 알려지지 않은 것과 계산으로 확인한 범위, 항상 정해지는 Hofstadter–Conway 수열의 귀납 증명과 a(n)/n → 1/2
 - [Perrin 수](perrin-numbers.md): 3, 0, 2 에서 시작해 P(n) = P(n − 2) + P(n − 3) 으로 이어지는 수열, 세 근의 거듭제곱 합으로 보이는 소수 p 의 P(p) 나누어떨어짐, 가장 작은 Perrin 유사소수 271441 = 521², 행렬 거듭제곱으로 P(n) mod n 을 구하는 판정, 순환 그래프의 극대 독립집합. 정수론 개관의 Fermat 소정리를 먼저 읽는다
+  - [Padovan 수열](padovan-sequence.md): 1, 1, 1 에서 시작하는 같은 점화식의 수열, 길이 2 와 3 인 조각으로 띠를 채우는 방법의 수, P(n) = P(n − 1) + P(n − 5) 와 합 공식 P(n + 5) − 2, 플라스틱 비, 경로 그래프의 극대 독립집합
 
 ## 분할과 조합적 종
 

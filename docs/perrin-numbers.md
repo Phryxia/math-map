@@ -110,6 +110,6 @@ $n\ge 3$ 에서 이 함수는 $X^{n-2}$ 를 처음 벡터 $(P(2),P(1),P(0))=(2,0
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Padovan 수열](padovan-sequence.md)
 
 #combinatorics #number_theory
