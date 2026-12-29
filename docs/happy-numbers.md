@@ -56,6 +56,6 @@ $1$ 부터 $N$ 까지의 행복수 비율은 $N\to\infty$ 에서 수렴하지 �
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [나르시시스트 수](narcissistic-numbers.md)
 
 #number_theory #combinatorics

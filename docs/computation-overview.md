@@ -182,6 +182,7 @@ graph TD
   - [Wythoff 놀이](wythoff-game.md): 한 무더기나 두 무더기에서 같은 수를 가져가는 두 무더기 Nim, mex 점화식과 황금비 Beatty 수열로 적히는 지는 배치
     - [일반화된 Wythoff 놀이](generalized-wythoff-game.md): 두 무더기에서 가져가는 양의 차를 t 미만으로 허용한 놀이, P 배치의 점화식과 (2 − t + √(t² + 4))/2 의 Beatty 수열, Grundy 값의 가법적 주기
   - [Misère Nim](misere-nim.md): 마지막 돌을 가져가는 사람이 지는 Nim, 큰 더미가 없는 국면에서만 갈리는 Bouton 의 판정, 합에서 Grundy 값이 쓰이지 않는 예와 misère 몫
+  - [Sprouts](sprouts.md): 점을 잇고 선 위에 새 점을 찍는 평면 위의 게임, 수마다 수명이 하나 줄어 3n − 1 수 안에 끝난다는 셈, 영역마다의 Grundy 값으로 구한 승패와 여섯 주기의 꼴. 그래프 이론 개관의 평면 그래프를 먼저 읽는다
 - [통신 복잡도](communication-complexity.md): 입력을 나눠 가진 두 사람이 주고받는 비트 수, 단색 직사각형과 계수 하한, 동등 판정의 무작위 규칙과 서로소 판정의 선형 하한, Karchmer–Wigderson 정리
   - [로그 계수 추측](log-rank-conjecture.md): 결정적 통신 비용이 통신 행렬 계수의 로그의 다항식 이하라는 추측, 큰 단색 직사각형과의 동치, 제곱근 계수 상한과 지수 log₃6 의 하한
     - [근사 계수](approximate-rank.md): 성분마다 정해 둔 오차 안에서 행렬을 맞추는 행렬의 가장 작은 계수, 같음 판정의 단위행렬과 2×2 행렬식 계산, 사적 동전 규약 비용의 하한, 무작위 단위벡터로 얻는 O(log N/ε²) 상한과 Alon 의 하한, 로그 근사 계수 추측의 반례

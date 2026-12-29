@@ -42,6 +42,7 @@ graph TD
   - [구거법](casting-out-nines.md): 숫자 합이 법 9 의 나머지를 보존하는 것으로 곱셈과 덧셈을 검산하고, 자리 바뀜과 9 의 배수만큼의 실수는 놓친다. 번갈아 합으로 하는 법 11 의 검산
 - [Kaprekar 과정](kaprekar-routine.md): 숫자를 큰 순서와 작은 순서로 놓은 두 수의 차를 되풀이하면 네 자리는 일곱 번 안에 6174 에, 세 자리는 여섯 번 안에 495 에 이른다. 차가 9 의 배수이고 999(a − e) + 90(b − c) 꼴이라는 셈
 - [행복수](happy-numbers.md): 숫자 제곱의 합을 되풀이해 1 에 이르는 수, 네 자리 이상에서 값이 줄어 243 이하로 내려온다는 논증, 4 에서 도는 길이 8 의 순환과 밀도가 수렴하지 않는다는 것
+  - [나르시시스트 수](narcissistic-numbers.md): k 자리 숫자의 k 제곱 합이 자기 자신인 153 과 1634, k · 9ᵏ < 10ᵏ⁻¹ 로 61 자리부터 없다는 셈, 모두 88 개이고 가장 큰 것이 39 자리라는 목록
 - [유클리드 알고리즘](euclidean-algorithm.md): 최대공약수와 Bézout 항등식
   - [Frobenius 동전 문제](frobenius-coin-problem.md): 두 액면으로 낼 수 없는 가장 큰 금액 ab − a − b, 틈의 대칭성과 수치 반군
   - [이집트 분수](egyptian-fractions.md): 서로 다른 단위분수의 합으로 쓴 분수, 분자가 줄어 끝나는 [탐욕 알고리즘](greedy-algorithms.md), Sylvester 수열과 Erdős–Straus 추측
