@@ -2,7 +2,7 @@
 
 # 개요
 
-수학기초론(foundations of mathematics)은 수학 자체를 대상으로 삼아 증명이 무엇이고 무엇 위에 서는지를 묻는 분야다. "자기 자신을 원소로 갖지 않는 집합 전체의 집합" 은 자신을 원소로 가지면 갖지 않아야 하고 갖지 않으면 가져야 해서, 아무 조건으로나 집합을 만들면 모순이 생긴다. 증명에 쓸 수 있는 규칙과 공리를 목록으로 정하고, 그 목록에서 무엇이 증명되고 무엇이 증명되지 않는지를 수학적으로 따진다.
+수학기초론(foundations of mathematics)은 수학 자체를 대상으로 삼아 증명이 무엇이고 어떤 공리와 규칙에 기대는지를 묻는 분야다. "자기 자신을 원소로 갖지 않는 집합 전체의 집합" 은 자신을 원소로 가지면 갖지 않아야 하고 갖지 않으면 가져야 해서, 아무 조건으로나 집합을 만들면 모순이 생긴다. 증명에 쓸 수 있는 규칙과 공리를 목록으로 정하고, 그 목록에서 무엇이 증명되고 무엇이 증명되지 않는지를 수학적으로 따진다.
 
 처음 읽는 사람은 [집합](sets.md)에서 시작한다.
 
@@ -58,16 +58,16 @@ graph TD
 
 - [1차 논리](first-order-logic.md): 구문과 의미, 건전성과 완전성
   - [한정사 표준형](prenex-normal-form.md): 한정사를 식 앞으로 모으는 변환, 접두부의 교대 횟수와 Skolem 함수
-  - [Herbrand 정리](herbrand-theorem.md): 전칭 한정된 식의 만족가능성을 닫힌 항 대입으로 명제 수준으로 내리는 정리
+  - [Herbrand 정리](herbrand-theorem.md): 전칭 한정된 식이 만족 불가능한지를, 닫힌 항을 대입한 유한 개의 사례가 명제 논리에서 모순인지로 판정하는 정리
   - [Trakhtenbrot 정리](trakhtenbrot-theorem.md): 1차 문장의 유한 만족가능성이 결정 불가능하다는 정리, 정지 문제의 환원과 유한 구조에서의 완전성의 실패
   - [결의법](resolution.md): 절 집합에서 빈 절을 유도하는 단일 추론 규칙과 반박 완전성
   - [Craig 보간 정리](craig-interpolation.md): 한 식이 다른 식을 함의하면 두 식이 함께 쓰는 기호만으로 적은 식이 그 사이에 낀다는 정리, 명제 논리의 구성적 증명과 Lyndon 의 부호 조건, Robinson 무모순성 정리와 동치
     - [Beth 정의가능성 정리](beth-definability-theorem.md): 이론이 기호의 해석을 하나로 정하면 그 기호를 나머지 기호로 정의하는 식이 있다는 정리, Craig 보간과 콤팩트성으로 하는 증명, 유한 구조에서의 실패
 - [Peano 공리](peano-axioms.md): 자연수의 공리계, 2차 형태의 범주성과 1차 형태의 비표준 모형
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md): 1차 논리가 무한 모형의 크기를 구별하지 못한다
-- [Gödel 불완전성 정리](godel-incompleteness.md): 산술을 담는 무모순 체계는 자기 무모순성을 증명하지 못한다
+- [Gödel 불완전성 정리](godel-incompleteness.md): 공리를 기계로 확인할 수 있고 산술을 담는 무모순 체계에는 증명도 반증도 되지 않는 문장이 있고, 그 체계는 자기 무모순성을 증명하지 못한다
   - [Paris–Harrington 정리](paris-harrington.md): 유한 Ramsey 정리를 강화한 조합론 명제가 Peano 산술에서 독립이라는 정리
-- [2차 산술](second-order-arithmetic.md): 수 변수와 집합 변수를 함께 쓰는 언어, 내포를 제한해 얻는 다섯 부분체계
+- [2차 산술](second-order-arithmetic.md): 수 변수와 집합 변수를 함께 쓰는 언어, 역수학이 쓰는 다섯 부분체계
 
 ## 모형론
 
@@ -81,14 +81,14 @@ graph TD
   - [Fraïssé 극한](fraisse-limits.md): 유한 구조의 족에서 얻는 가산 균질 구조, 확장 성질과 Rado 그래프
     - [1차 논리의 0-1 법칙](first-order-zero-one-law.md): 무작위 그래프에서 1차 문장의 성립 확률이 0 이나 1 로 간다는 정리, 확장 공리와 Rado 그래프의 완전한 이론
   - [구성가능 집합](constructible-sets.md): 대수적 집합의 Boole 조합, Chevalley 정리와 양화사 소거의 동치
-  - [Ax–Grothendieck 정리](ax-grothendieck.md): 단사 다항식 사상은 전사, 유한체에서 표수 $0$ 으로의 이전
-  - [o-최소성](o-minimality.md): 정의 가능 집합이 구간과 점의 유한 합집합이라는 조건, 셀 분해와 차원
-  - [Pila–Wilkie 정리](pila-wilkie-theorem.md): 정의 가능 집합의 초월적 부분에 놓인 유리점의 셈
+  - [Ax–Grothendieck 정리](ax-grothendieck.md): 복소수 공간에서 자기 자신으로 가는 단사 다항식 사상은 전사, 유한체에서 표수 $0$ 으로의 이전
+  - [o-최소성](o-minimality.md): 직선의 정의 가능 부분집합이 구간과 점의 유한 합집합이라는 조건, 셀 분해와 차원
+  - [Pila–Wilkie 정리](pila-wilkie-theorem.md): 정의 가능 집합의 초월적 부분에 있는 유리점이 몇 개인지 높이로 세는 정리
 - [안정 이론](stable-theories.md): 매개변수 위의 타입 개수로 매긴 조건, 순서 성질의 부재와 갈래짓기 독립
-- [Morley 범주성 정리](morley-categoricity.md): 비가산 기수 하나에서의 범주성이 모든 비가산 기수로 옮겨간다
-- [Zilber 삼분법](zilber-trichotomy.md): 강최소 집합의 프리기하가 자명, 벡터공간, 대수적으로 닫힌 체 셋으로 갈린다는 진술과 Hrushovski 의 반례
+- [Morley 범주성 정리](morley-categoricity.md): 가산 언어의 이론에서 비가산 기수 하나에서의 범주성이 모든 비가산 기수로 옮겨간다
+- [Zilber 삼분법](zilber-trichotomy.md): 강최소 집합의 프리기하가 자명, 벡터공간, 대수적으로 닫힌 체 셋으로 갈린다는 진술과 이 진술이 성립하지 않는 강최소 집합의 예
   - [미분적으로 닫힌 체](differentially-closed-fields.md): 미분 방정식의 해를 모두 갖는 체, 미분 닫힘의 유일성
-  - [Mordell–Lang 추측](mordell-lang.md): 삼분법을 미분체와 차분체에 적용해 아벨 다양체의 유리점을 결정한다
+  - [Mordell–Lang 추측](mordell-lang.md): 아벨 다양체의 부분다양체와 유한생성 부분군의 교집합이 아벨 부분다양체의 평행이동 유한 개로 덮인다는 진술, 함수체의 경우에 미분적으로 닫힌 체와 Zilber 삼분법으로 하는 증명
 - [군 배치 정리](group-configuration.md): 여섯 원소의 독립성 패턴에서 정의 가능한 군을 해석한다
 - [강최소 군](strongly-minimal-groups.md): 정의 가능한 진부분군이 유한하다는 관찰과 Reineke 의 아벨성 정리
 - [유한 Morley 위수 군](groups-of-finite-morley-rank.md): 위수가 유한한 정의 가능 군, 부분군의 사슬 조건과 연결 성분
@@ -121,7 +121,7 @@ graph TD
 먼저 읽을 갈래: 논리의 체계. 시작 문서: [역수학](reverse-mathematics.md).
 
 - [역수학](reverse-mathematics.md): 정리마다 그 증명에 필요한 공리를 찾는다
-- [약한 König 보조정리](weak-konig-lemma.md): 무한 이진 나무의 가지, $\mathrm{WKL}\_0$ 과 동치인 정리와 원시재귀 산술 보존성
+- [약한 König 보조정리](weak-konig-lemma.md): 무한 이진 나무의 가지, 이 보조정리를 공리로 더한 체계 $\mathrm{WKL}\_0$ 과 동치인 정리와 원시재귀 산술 보존성
 
 ## 집합론의 공리계
 
@@ -131,11 +131,11 @@ graph TD
 - [서수](ordinals.md): 정렬순서의 유형, 초한 귀납법과 초한 재귀
   - [Goodstein 정리](goodstein-theorem.md): 밑을 올리고 1 을 빼는 수열이 언제나 0 에서 끝난다는 정리, 증명에 초한 귀납법을 쓴다
   - [빠르게 자라는 계층](fast-growing-hierarchy.md): 서수마다 자연수 함수를 붙여 만든 증가 속도의 순서, 체계가 전역성을 증명하는 함수의 한계
-  - [초현실수](surreal-numbers.md): 이미 만든 수의 두 집합 사이에 끼워 넣어 만드는 수, 실수와 서수를 함께 포함하는 실폐체 No 와 단순성 정리
+  - [초현실수](surreal-numbers.md): 이미 만든 수의 두 집합 사이에 끼워 넣어 만드는 수, 실수와 서수를 함께 포함하는 초현실수 전체의 실폐체와 단순성 정리
 - [선택공리](axiom-of-choice.md): 선택함수의 존재, Zorn 보조정리와 정렬 정리의 동치
   - [선택공리의 약한 형태](weak-choice-principles.md): 가산 선택, 종속 선택, 초필터 보조정리의 강도 차이
   - [Banach–Tarski 분해](banach-tarski.md): 자유 부분군의 역설적 분해를 구면으로 내린 결과, 조각은 비가측이다
-  - [기수의 Kőnig 정리](konig-theorem-cardinals.md): 더 작은 기수들의 합이 더 큰 기수들의 곱보다 작다는 정리, 공종도, 연속체의 공종도가 비가산이어서 연속체가 ℵω 일 수 없는 까닭
+  - [기수의 Kőnig 정리](konig-theorem-cardinals.md): 첨자마다 $\kappa_i\lt \lambda_i$ 이면 $\kappa_i$ 들의 합이 $\lambda_i$ 들의 곱보다 작다는 정리, 공종도, 연속체의 공종도가 비가산이어서 연속체가 ℵω 일 수 없는 까닭
 - [구성가능 우주](constructible-universe.md): 정의 가능한 부분집합만 쌓은 내부 모형, 일반화 연속체 가설과 선택공리가 정리가 된다
 - [큰 기수](large-cardinals.md): 도달 불가능 기수부터 측도 가능 기수까지, 무모순성 강도의 순서
   - [Fodor 보조정리](fodor-lemma.md): 정칙 비가산 기수의 정상집합 위 퇴행 함수가 어떤 정상 부분집합에서 상수라는 정리, 대각 교집합과 비정상 아이디얼의 정규성
@@ -149,11 +149,11 @@ graph TD
 - [연속체 가설](continuum-hypothesis.md): 가산 무한 다음 기수가 연속체인가, ZFC 공리계에서의 독립성
 - [강제법](forcing.md): 일반 필터로 모형을 확장해 독립성을 증명하는 방법
   - [Δ 체계 보조정리](delta-system-lemma.md): 유한집합의 비가산 족이 비가산 Δ 체계를 포함한다는 정리, Cohen 강제와 유한지지 반복의 가산 반사슬 조건
-- [반복 강제법](iterated-forcing.md): 두 단계 반복과 지지 조건, 유한지지 반복의 ccc 와 가산지지 반복의 properness
+- [반복 강제법](iterated-forcing.md): 두 단계 반복과 지지 조건, 유한지지 반복에서 보존되는 가산 반사슬 조건(countable chain condition, ccc)과 가산지지 반복에서 보존되는 properness
   - [Proper 강제법](proper-forcing.md): 가산 기본 부분모형에 대한 일반 조건, 가산지지 반복에서의 보존
 - [Laver 강제법](laver-forcing.md): 나무 조건으로 지배 실수를 더하는 강제법, 순수 결정과 Laver 성질
-  - [Martin 의 공리](martins-axiom.md): ccc 강제법에 대한 일반 필터의 존재, 연속체 가설보다 약한 공리
-  - [Suslin 문제](suslin-problem.md): 조건을 만족하는 선형순서가 실직선뿐인가, Martin 의 공리 아래의 답
+  - [Martin 의 공리](martins-axiom.md): ccc 부분순서에서 연속체 개수 미만의 조밀집합을 모두 만나는 필터의 존재, 연속체 가설보다 약한 공리
+  - [Suslin 문제](suslin-problem.md): 조건을 만족하는 선형순서가 실직선뿐인가, Martin 의 공리와 연속체 가설의 부정 아래의 답
 - [Boolean 값 모형](boolean-valued-models.md): 강제법을 완비 Boole 대수 위의 진리값으로 다시 쓴 판본
 - [무작위 실수 강제법](random-real-forcing.md): 측도 대수를 조건으로 쓰는 강제법, Cohen 실수와의 대비
 
