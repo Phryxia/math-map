@@ -14,5 +14,5 @@
 | 08-algebra | 296 / 296 |
 | 09-geometry-topology-complex | 347 / 347 |
 | 10-computation | 314 / 314 |
-| 11-foundations | 0 / 101 |
-| 합계 | 3011 / 3112 |
+| 11-foundations | 10 / 101 |
+| 합계 | 3021 / 3112 |
