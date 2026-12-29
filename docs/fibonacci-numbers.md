@@ -145,5 +145,6 @@ function fib(n: number): [bigint, bigint] {
 
 - [Lucas 수열](lucas-sequences.md)
 - [Pisano 주기](pisano-period.md)
+- [Hofstadter Q 수열](hofstadter-q-sequence.md)
 
 #combinatorics #number_theory #algorithms

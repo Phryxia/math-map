@@ -54,6 +54,7 @@ graph TD
   - [Brocard 문제](brocard-problem.md): n! + 1 이 제곱수인 n 은 4, 5, 7 밖에 알려지지 않았다, 제곱잉여로 거른 10⁹ 까지의 탐색과 abc 추측에서 나오는 유한성
 - [완전수](perfect-numbers.md): 약수의 합이 자기 자신의 두 배인 수, 짝수 완전수와 Mersenne 소수의 Euclid–Euler 대응
   - [친화수](amicable-numbers.md): 자기 자신을 뺀 약수의 합이 서로를 가리키는 두 수 220 과 284, 약수 합 수열의 순환과 사교수, Thābit 의 규칙과 친화수의 밀도
+  - [기묘수](weird-numbers.md): 약수의 합은 넘치지만 약수 몇 개로 자기 자신을 만들 수 없는 수 70 과 836, 넘친 양으로 하는 판정, 큰 소수를 곱해도 기묘수로 남는 정리와 70p, 원시 기묘수, 알려지지 않은 홀수 기묘수
 - [Lucas 정리](lucas-theorem.md): 이항계수를 소수로 나눈 나머지를 자릿수로 계산하는 정리, Legendre 공식과 Kummer 정리
 - [LTE 보조정리](lifting-the-exponent-lemma.md)(lifting the exponent lemma): aⁿ − bⁿ 을 나누는 소수 p 의 지수가 a − b 와 n 의 지수의 합이라는 공식, p = 2 의 보정과 합의 꼴
 - [Pythagoras 세 쌍](pythagorean-triples.md): a² + b² = c² 의 정수해, Euclid 의 공식과 원 위의 유리점

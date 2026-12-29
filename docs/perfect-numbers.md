@@ -91,5 +91,6 @@ Euler 의 꼴은 $\sigma(n)=2n$ 이 법 $4$ 로 $2$ 라는 데서 나온다. 홀
 ## 더 알아보기
 
 - [친화수](amicable-numbers.md)
+- [기묘수](weird-numbers.md)
 
 #number_theory #combinatorics
