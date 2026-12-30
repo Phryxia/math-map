@@ -20,7 +20,7 @@
 - $T$ 는 무모순이다.
 - $T$ 는 충분히 강하다. 구체적으로는 Robinson 산술(Robinson arithmetic) Q 하나만 해석할 수 있으면 된다. Q 는 $0$, $S$, $+$, $\cdot$ 에 대한 일곱 개의 공리로 된 유한 공리 이론이고 귀납 공리가 없다. [Peano 산술](peano-axioms.md)(Peano arithmetic, PA), [ZFC](zfc-axioms.md)(Zermelo–Fraenkel 집합론에 선택공리를 더한 것), Q 자신 모두 해당한다.
 
-덧셈만 있고 곱셈이 없는 Presburger 산술(Presburger arithmetic)은 Q 를 해석하지 못하고, 실제로 완전하다[^2]. 표준 모델 $\mathbb N$ 에서 참인 산술 문장 전체는 완전하고 무모순이지만 공리 집합을 알고리즘으로 나열할 수 없다[^2]. 두 이론은 가설이 하나씩 빠진 경우다.
+덧셈만 있고 곱셈이 없는 [Presburger 산술](presburger-arithmetic.md)(Presburger arithmetic)은 Q 를 해석하지 못하고, 실제로 완전하다[^2]. 표준 모델 $\mathbb N$ 에서 참인 산술 문장 전체는 완전하고 무모순이지만 공리 집합을 알고리즘으로 나열할 수 없다[^2]. 두 이론은 가설이 하나씩 빠진 경우다.
 
 ## 산술화
 

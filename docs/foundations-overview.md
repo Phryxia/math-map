@@ -61,9 +61,11 @@ graph TD
   - [Herbrand 정리](herbrand-theorem.md): 전칭 한정된 식이 만족 불가능한지를, 닫힌 항을 대입한 유한 개의 사례가 명제 논리에서 모순인지로 판정하는 정리
   - [Trakhtenbrot 정리](trakhtenbrot-theorem.md): 1차 문장의 유한 만족가능성이 결정 불가능하다는 정리, 정지 문제의 환원과 유한 구조에서의 완전성의 실패
   - [결의법](resolution.md): 절 집합에서 빈 절을 유도하는 단일 추론 규칙과 반박 완전성
+  - [시퀀트 계산](sequent-calculus.md): 가정과 결론을 한 줄에 적고 기호마다 왼쪽 규칙과 오른쪽 규칙을 두는 체계 LK 와 LJ, 절단 제거와 부분식 성질
   - [Craig 보간 정리](craig-interpolation.md): 한 식이 다른 식을 함의하면 두 식이 함께 쓰는 기호만으로 적은 식이 그 사이에 낀다는 정리, 명제 논리의 구성적 증명과 Lyndon 의 부호 조건, Robinson 무모순성 정리와 동치
     - [Beth 정의가능성 정리](beth-definability-theorem.md): 이론이 기호의 해석을 하나로 정하면 그 기호를 나머지 기호로 정의하는 식이 있다는 정리, Craig 보간과 콤팩트성으로 하는 증명, 유한 구조에서의 실패
 - [Peano 공리](peano-axioms.md): 자연수의 공리계, 2차 형태의 범주성과 1차 형태의 비표준 모형
+  - [Presburger 산술](presburger-arithmetic.md): 곱셈 없이 덧셈만 쓰는 자연수의 이론, 나누어떨어짐 술어를 더한 한정사 소거, 결정 가능성과 반선형 집합
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md): 1차 논리가 무한 모형의 크기를 구별하지 못한다
 - [Gödel 불완전성 정리](godel-incompleteness.md): 공리를 기계로 확인할 수 있고 산술을 담는 무모순 체계에는 증명도 반증도 되지 않는 문장이 있고, 그 체계는 자기 무모순성을 증명하지 못한다
   - [Tarski 정의 불가능성 정리](tarski-undefinability-theorem.md): 참인 산술 문장의 부호 집합은 산술의 논리식으로 정의되지 않는다, 대각선 보조정리로 만든 거짓말쟁이 문장, 더 강한 언어에서의 정의

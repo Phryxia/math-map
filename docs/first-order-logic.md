@@ -61,7 +61,7 @@ $$
 T\models\varphi \iff T \text{ 의 모든 모델이 } \varphi \text{ 를 만족},\qquad T\vdash\varphi \iff T \text{ 에서 } \varphi \text{ 의 형식적 증명이 존재}
 $$
 
-증명 체계는 Hilbert 체계, 자연추론(natural deduction), 시퀀트 계산(sequent calculus) 가운데 무엇을 써도 아래 정리들이 같은 형태로 성립한다.
+증명 체계는 Hilbert 체계, 자연추론(natural deduction), [시퀀트 계산](sequent-calculus.md)(sequent calculus) 가운데 무엇을 써도 아래 정리들이 같은 형태로 성립한다.
 
 # 성질
 
@@ -145,6 +145,7 @@ $$
 ### 형식 체계와 모형
 
 - [한정사 표준형](prenex-normal-form.md)
+- [시퀀트 계산](sequent-calculus.md)
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md)
 - [Craig 보간 정리](craig-interpolation.md)
 - [Peano 공리](peano-axioms.md)

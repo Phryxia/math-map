@@ -49,7 +49,7 @@ $$
 
 ## 절단과 β 축약
 
-$\to$ 도입 바로 뒤에 $\to$ 제거가 오는 자리를 우회(detour)라 하고, 시퀀트 계산(sequent calculus)에서는 같은 자리가 절단(cut)이다. 이 문서에서는 절단이라 부른다. 절단을 없애는 변환을 β 축약(β-reduction)이라 한다.
+$\to$ 도입 바로 뒤에 $\to$ 제거가 오는 자리를 우회(detour)라 하고, [시퀀트 계산](sequent-calculus.md)(sequent calculus)에서는 같은 자리가 절단(cut)이다. 이 문서에서는 절단이라 부른다. 절단을 없애는 변환을 β 축약(β-reduction)이라 한다.
 
 $$
 (\lambda x.t)\thinspace u\ \rightsquigarrow\ t\lbrack x:=u\rbrack

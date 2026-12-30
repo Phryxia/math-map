@@ -72,7 +72,7 @@ Roger Lyndon 은 1959 년에 보간식이 기호의 부호까지 지키게 고�
 1차 논리의 보간 정리에는 성격이 다른 증명이 여럿 있다.[^1]
 
 - [모형론](model-theory.md). Robinson 무모순성 정리를 거쳐 증명한다. 이런 증명은 보간식을 만들어 주지 않는다.
-- 증명론. 논리에 cut 제거(cut elimination)가 되어 부분식 성질(subformula property)이 성립하면, 유도에 대한 귀납법으로 보간식을 만든다.
+- 증명론. 논리의 [시퀀트 계산](sequent-calculus.md)에 cut 제거(cut elimination)가 되어 부분식 성질(subformula property)이 성립하면, 유도에 대한 귀납법으로 보간식을 만든다.
 - 대수. 논리에 대응하는 대수의 다양체가 융합(amalgamation) 성질을 가지면 보간 정리가 나온다.
 
 # 활용
