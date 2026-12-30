@@ -64,7 +64,7 @@ $$
 
 Peano 산술은 표준 모형 $\mathbb N$ 과 동형이 아닌 모형을 가진다.
 
-$m\lt n$ 을 $\exists k\thinspace(m+S(k)=n)$ 의 줄임으로 쓴다. 언어에 새 상수 $c$ 를 더하고 무한히 많은 문장 $c \gt 0$ , $c \gt S(0)$ , $c \gt S(S(0))$ 을 이어 공리로 추가한다. 이 집합의 유한 부분집합은 $\mathbb N$ 에서 $c$ 를 충분히 큰 수로 해석하면 만족되므로, 1차 논리의 콤팩트성 정리(compactness theorem)로 전체가 모형을 가진다. 그 모형에서 $c$ 는 모든 표준 자연수보다 크다. $0$ 에 $S$ 를 $k$ 번 쓴 것을 $S^k(0)$ 으로 쓰면 표준 모형 $\mathbb N$ 의 원소는 모두 어떤 $S^k(0)$ 이므로, 이 모형에서 $\mathbb N$ 으로 가는 동형사상이 있다면 $c$ 의 상이 어떤 $S^k(0)$ 이 되어 $c\gt S^k(0)$ 과 어긋난다.
+$m\lt n$ 을 $\exists k\thinspace(m+S(k)=n)$ 의 줄임으로 쓴다. 언어에 새 상수 $c$ 를 더하고 무한히 많은 문장 $c \gt 0$ , $c \gt S(0)$ , $c \gt S(S(0))$ 을 이어 공리로 추가한다. 이 집합의 유한 부분집합은 $\mathbb N$ 에서 $c$ 를 충분히 큰 수로 해석하면 만족되므로, 1차 논리의 콤팩트성 정리(compactness theorem)로 전체가 모형을 가진다. 그 모형에서 $c$ 는 모든 표준 자연수보다 크다. 이런 가산 모형의 덧셈과 곱셈은 계산 가능하지 않다는 것이 [Tennenbaum 정리](tennenbaum-theorem.md)다. $0$ 에 $S$ 를 $k$ 번 쓴 것을 $S^k(0)$ 으로 쓰면 표준 모형 $\mathbb N$ 의 원소는 모두 어떤 $S^k(0)$ 이므로, 이 모형에서 $\mathbb N$ 으로 가는 동형사상이 있다면 $c$ 의 상이 어떤 $S^k(0)$ 이 되어 $c\gt S^k(0)$ 과 어긋난다.
 
 2차 논리에서는 콤팩트성 정리가 성립하지 않으므로 2차 형태에서 이 논법이 막힌다. 1차 논리에서는 콤팩트성 정리와 [Löwenheim–Skolem 정리](lowenheim-skolem.md) 때문에 무한 모형을 갖는 이론이 범주적일 수 없다.
 
@@ -102,5 +102,6 @@ Gentzen 은 $\varepsilon_0$ 까지의 [초한귀납법](ordinals.md)을 한정�
 - [Gödel 불완전성 정리](godel-incompleteness.md)
 - [2차 산술](second-order-arithmetic.md)
 - [Goodstein 정리](goodstein-theorem.md)
+- [Tennenbaum 정리](tennenbaum-theorem.md)
 
 #logic #foundations #set_theory

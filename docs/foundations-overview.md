@@ -66,6 +66,7 @@ graph TD
     - [Beth 정의가능성 정리](beth-definability-theorem.md): 이론이 기호의 해석을 하나로 정하면 그 기호를 나머지 기호로 정의하는 식이 있다는 정리, Craig 보간과 콤팩트성으로 하는 증명, 유한 구조에서의 실패
 - [Peano 공리](peano-axioms.md): 자연수의 공리계, 2차 형태의 범주성과 1차 형태의 비표준 모형
   - [Presburger 산술](presburger-arithmetic.md): 곱셈 없이 덧셈만 쓰는 자연수의 이론, 나누어떨어짐 술어를 더한 한정사 소거, 결정 가능성과 반선형 집합
+  - [Tennenbaum 정리](tennenbaum-theorem.md): Peano 산술의 가산 비표준 모형에서 덧셈도 곱셈도 계산 가능하지 않다는 정리, 재귀적으로 분리할 수 없는 집합과 넘침 논법
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md): 1차 논리가 무한 모형의 크기를 구별하지 못한다
 - [Gödel 불완전성 정리](godel-incompleteness.md): 공리를 기계로 확인할 수 있고 산술을 담는 무모순 체계에는 증명도 반증도 되지 않는 문장이 있고, 그 체계는 자기 무모순성을 증명하지 못한다
   - [Tarski 정의 불가능성 정리](tarski-undefinability-theorem.md): 참인 산술 문장의 부호 집합은 산술의 논리식으로 정의되지 않는다, 대각선 보조정리로 만든 거짓말쟁이 문장, 더 강한 언어에서의 정의
@@ -112,6 +113,7 @@ graph TD
 먼저 읽을 갈래: 계산 가능성. 시작 문서: [직관주의](intuitionism.md).
 
 - [직관주의](intuitionism.md): 대상은 정신의 구성이고 참은 증명을 가졌다는 뜻이다
+  - [Kleene 실현성](kleene-realizability.md): 산술 문장을 실현하는 프로그램 번호로 BHK 해석을 형식화, Heyting 산술의 건전성과 배중률 사례의 실패
 - [직관주의 논리의 Kripke 의미론](kripke-semantics.md): 부분순서로 놓은 세계에서 직관주의 논리의 타당성을 정한다
   - [Heyting 대수](heyting-algebras.md): 직관주의 논리의 대수 모형, 상대 여원과 이중부정의 비자명성
   - [Peirce 법칙](peirce-law.md): 함의만으로 적은 고전 논리의 식 ((A→B)→A)→A, 두 세계 Kripke 반례와 배중률과의 동치, call/cc 의 타입

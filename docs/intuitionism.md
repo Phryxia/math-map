@@ -41,7 +41,7 @@ $\exists n\in\mathbb N.\thinspace(n\gt 3\land n \text{ 은 소수})$ 의 증명�
 
 각 줄은 타입에 대응한다([Curry–Howard 대응](curry-howard.md)). $\land$ 는 곱타입, $\lor$ 는 합타입, $\to$ 는 함수타입, $\lnot A$ 는 $A\to\bot$ 함수타입, $\exists$ 는 의존합, $\forall$ 는 의존곱에 대응하고, 증명이 그 타입의 값이다.
 
-이 해석은 구성이라는 말을 형식적으로 정의하지 않으므로 완결된 의미론이 아니다. 반례 제시 도구는 [Kripke 의미론](kripke-semantics.md)이 제공한다.
+이 해석은 구성이라는 말을 형식적으로 정의하지 않으므로 완결된 의미론이 아니다. 구성을 프로그램 번호로 정한 형식화가 [Kleene 실현성](kleene-realizability.md)이다. 반례 제시 도구는 [Kripke 의미론](kripke-semantics.md)이 제공한다.
 
 ## 부정과 채택하지 않는 규칙
 
@@ -178,5 +178,6 @@ $$
 
 - [직관주의 논리의 Kripke 의미론](kripke-semantics.md)
 - [Curry–Howard 대응](curry-howard.md)
+- [Kleene 실현성](kleene-realizability.md)
 
 #logic #philosophy_of_math #foundations

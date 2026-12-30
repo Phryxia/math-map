@@ -100,6 +100,8 @@ $A$ 의 입력을 $B$ 의 입력으로 바꾸는 계산 가능한 함수 $f$ 가
 - [Rice 정리](rice-theorem.md)
 - [Gödel 불완전성 정리](godel-incompleteness.md)
 - [역수학](reverse-mathematics.md)
+- [Tennenbaum 정리](tennenbaum-theorem.md)
+- [Kleene 실현성](kleene-realizability.md)
 
 ### 계산 모형
 

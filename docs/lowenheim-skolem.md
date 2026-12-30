@@ -90,7 +90,7 @@ $$
 \mathbb{N} \thickspace+\thickspace \mathbb{Z} \cdot \mathbb{Q}
 $$
 
-이렇게 콤팩트성으로 얻은 모형은 존재만 보장될 뿐 구체적으로 계산할 수 있는 꼴로 주어지지 않는다. Tennenbaum 정리(Tennenbaum's theorem)에 따르면 Peano 산술의 가산 비표준 모형에서는 덧셈도 곱셈도 계산 가능하지 않다.
+이렇게 콤팩트성으로 얻은 모형은 존재만 보장될 뿐 구체적으로 계산할 수 있는 꼴로 주어지지 않는다. [Tennenbaum 정리](tennenbaum-theorem.md)에 따르면 Peano 산술의 가산 비표준 모형에서는 덧셈도 곱셈도 계산 가능하지 않다.
 
 같은 방법을 실수 순서체 $(\mathbb R,+,\cdot,0,1,\lt)$ 의 1차 이론에 적용하면 모든 실수보다 큰 원소 $c$ 를 가진, 실수체의 기본 확대인 비표준 순서체를 얻는다. $1/c$ 는 $0$ 이 아니면서 모든 양의 실수보다 작은 무한소다. Robinson 의 [비표준 해석학](nonstandard-analysis.md)은 실수체의 기본 확대 가운데 부분 포화된(partially saturated) 것을 쓴다[^1]. 부분 포화는 가산 개의 매개변수로 쓴 논리식들의 묶음이 유한 개씩은 늘 함께 만족되면 묶음 전체를 만족하는 원소가 있다는 성질이다. 비표준 해석학의 초실수체(hyperreal field)는 실수의 함수와 관계를 모두 기호로 담은 구조의 기본 확대다. Archimedes 성질은 1차 문장이 아니므로 초실수체로 옮겨 가지 않는다.
 
