@@ -6,7 +6,7 @@
 
 # 직관
 
-거짓말쟁이 문장 "이 문장은 거짓이다" 는 참도 거짓도 될 수 없다. Gödel 은 "거짓" 을 "증명될 수 없다" 로 바꾸었다. 산술 문장의 참과 거짓은 산술의 논리식으로 정의할 수 없지만(Tarski 의 정의 불가능성 정리, Tarski's undefinability theorem), 증명 가능성은 정의할 수 있기 때문이다. "이 문장은 증명될 수 없다" 는 모순이 아니라 참이면서 증명되지 않는 문장이 된다.
+거짓말쟁이 문장 "이 문장은 거짓이다" 는 참도 거짓도 될 수 없다. Gödel 은 "거짓" 을 "증명될 수 없다" 로 바꾸었다. 산술 문장의 참과 거짓은 산술의 논리식으로 정의할 수 없지만([Tarski 정의 불가능성 정리](tarski-undefinability-theorem.md)), 증명 가능성은 정의할 수 있기 때문이다. "이 문장은 증명될 수 없다" 는 모순이 아니라 참이면서 증명되지 않는 문장이 된다.
 
 문장이 자기에 대해 말하려면 문장을 수로 바꿔야 한다. 기호 $0$, $=$, $S$ 에 $1$, $2$, $3$ 을 주고 기호열 $s_1s_2s_3$ 을 $2^{s_1}3^{s_2}5^{s_3}$ 으로 보내면, 기호열 " $0=0$" 은 $2^1\cdot 3^2\cdot 5^1=90$ 이 된다. 증명은 문장의 유한 열이므로 같은 방식으로 수 하나가 되고, "이 수는 저 문장의 증명이다" 를 확인하는 일은 수에 대한 계산이 된다. 그래서 "증명될 수 있다" 가 자연수에 대한 성질이 된다.
 
@@ -100,7 +100,7 @@ $$
 
 셋째 파생 조건으로 $\mathrm{Pr}\_T(\ulcorner G\urcorner)\to\mathrm{Pr}\_T(\ulcorner\mathrm{Pr}\_T(\ulcorner G\urcorner)\urcorner)$ 이고, $G$ 의 동치에 첫째와 둘째 조건을 쓰면 $\mathrm{Pr}\_T(\ulcorner\mathrm{Pr}\_T(\ulcorner G\urcorner)\urcorner)\to\mathrm{Pr}\_T(\ulcorner\neg G\urcorner)$ 이다. 두 식을 이으면 $\mathrm{Pr}\_T(\ulcorner G\urcorner)\to\mathrm{Pr}\_T(\ulcorner\neg G\urcorner)$ 다. 항진식 $G\to(\neg G\to 0=1)$ 에 첫째와 둘째 조건을 쓰면 $\mathrm{Pr}\_T(\ulcorner G\urcorner)$ 와 $\mathrm{Pr}\_T(\ulcorner\neg G\urcorner)$ 에서 $\mathrm{Pr}\_T(\ulcorner 0=1\urcorner)$ 가 나오므로, $\mathrm{Pr}\_T(\ulcorner G\urcorner)\to\mathrm{Pr}\_T(\ulcorner 0=1\urcorner)$ 가 $T$ 에서 증명된다. 대우를 취하면 $\mathrm{Con}(T)\to\neg\thinspace\mathrm{Pr}\_T(\ulcorner G\urcorner)$ 이고, $G$ 의 동치로 $\mathrm{Con}(T)\to G$ 다.
 
-만약 $T$ 가 $\mathrm{Con}(T)$ 를 증명하면 $G$ 도 증명하게 되어 제1정리에 모순이다. 세 파생 조건만으로 이 결론이 나오므로, 증명에는 증명 가능성 술어의 형식적 성질만 쓰인다. 이 결과로 유한적 수단만으로 수학 전체의 무모순성을 증명하려던 Hilbert 프로그램(Hilbert's program)의 원래 형태는 실현될 수 없다([형식주의와 Hilbert 프로그램](formalism-hilbert-program.md)). 같은 조건에서 Löb 정리(Löb's theorem)가 따라 나온다.
+만약 $T$ 가 $\mathrm{Con}(T)$ 를 증명하면 $G$ 도 증명하게 되어 제1정리에 모순이다. 세 파생 조건만으로 이 결론이 나오므로, 증명에는 증명 가능성 술어의 형식적 성질만 쓰인다. 이 결과로 유한적 수단만으로 수학 전체의 무모순성을 증명하려던 Hilbert 프로그램(Hilbert's program)의 원래 형태는 실현될 수 없다([형식주의와 Hilbert 프로그램](formalism-hilbert-program.md)). 같은 조건에서 [Löb 정리](lobs-theorem.md)가 따라 나온다.
 
 $$
 T\vdash \mathrm{Pr}\_T(\ulcorner\varphi\urcorner)\to\varphi\quad \Longrightarrow\quad T\vdash\varphi
@@ -159,6 +159,8 @@ $$
 
 ## 더 알아보기
 
+- [Tarski 정의 불가능성 정리](tarski-undefinability-theorem.md)
+- [Löb 정리](lobs-theorem.md)
 - [Paris–Harrington 정리](paris-harrington.md)
 - [형식주의와 Hilbert 프로그램](formalism-hilbert-program.md)
 

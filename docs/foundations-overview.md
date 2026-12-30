@@ -66,6 +66,8 @@ graph TD
 - [Peano 공리](peano-axioms.md): 자연수의 공리계, 2차 형태의 범주성과 1차 형태의 비표준 모형
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md): 1차 논리가 무한 모형의 크기를 구별하지 못한다
 - [Gödel 불완전성 정리](godel-incompleteness.md): 공리를 기계로 확인할 수 있고 산술을 담는 무모순 체계에는 증명도 반증도 되지 않는 문장이 있고, 그 체계는 자기 무모순성을 증명하지 못한다
+  - [Tarski 정의 불가능성 정리](tarski-undefinability-theorem.md): 참인 산술 문장의 부호 집합은 산술의 논리식으로 정의되지 않는다, 대각선 보조정리로 만든 거짓말쟁이 문장, 더 강한 언어에서의 정의
+  - [Löb 정리](lobs-theorem.md): 증명되면 참이라는 것을 PA 가 증명하는 문장은 이미 증명된 문장뿐이다, 자기 주장 문장, 제2불완전성 정리의 짧은 증명, Gödel–Löb 공리
   - [Paris–Harrington 정리](paris-harrington.md): 유한 Ramsey 정리를 강화한 조합론 명제가 Peano 산술에서 독립이라는 정리
 - [2차 산술](second-order-arithmetic.md): 수 변수와 집합 변수를 함께 쓰는 언어, 역수학이 쓰는 다섯 부분체계
 
