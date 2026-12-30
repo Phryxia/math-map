@@ -8,9 +8,9 @@
 
 유리수 전체의 순서와 무리수 전체의 순서는 다른 집합이다. 순서 기호 $\lt$ 만 쓰는 [1차 논리](first-order-logic.md)의 문장으로 둘을 구별할 수 있는가. 두 순서 모두 조밀하고 끝점이 없으므로, 매개변수 $a, b$ 를 쓴 논리식 $\exists x\thinspace (a \lt x \land x \lt b)$ 는 $a \lt b$ 와 같은 값을 갖는다. 한정사(quantifier, 양화사)가 사라지고 매개변수 사이의 순서 비교만 남았다.
 
-한정사 하나에 부등식이 여러 개 걸려도 $\exists x\thinspace \bigl(\bigwedge_i a_i \lt x \land \bigwedge_j x \lt b_j\bigr)$ 가 성립할 필요충분조건은 모든 $i, j$ 에 대해 $a_i \lt b_j$ 인 것이고, 오른쪽에는 한정사가 없다. 등식이 섞여 있으면 그 등식으로 변수를 대입해 없앤다. 안쪽 한정사부터 이 치환을 반복하면 어떤 논리식도 매개변수 사이의 부등식과 등식만으로 쓰인다.
+한정사 하나에 부등식이 여러 개 걸려도 $\exists x\thinspace \bigl(\bigwedge_i a_i \lt x \land \bigwedge_j x \lt b_j\bigr)$ 가 성립할 필요충분조건은 모든 $i, j$ 에 대해 $a_i \lt b_j$ 인 것이고, 오른쪽에는 한정사가 없다. $\neg(x\lt a)$ 는 $x=a\lor a\lt x$ 로 바꾸고 선언에는 존재 한정사를 나눠 걸며, $x\ne a$ 는 조밀하고 끝점이 없는 순서에서 언제나 함께 만족시킬 수 있으므로 지운다. 등식이 섞여 있으면 그 등식으로 변수를 대입해 없앤다. 안쪽 한정사부터 이 치환을 반복하면 어떤 논리식도 매개변수 사이의 부등식과 등식만으로 쓰인다.
 
-매개변수가 없는 문장은 그러면 항상 참이거나 항상 거짓이 된다. 두 순서는 같은 문장을 만족하고, 1차 문장으로는 유리수의 순서와 무리수의 순서를 구별할 수 없다.
+언어에 상수가 없으므로 매개변수가 없는 문장은 이 소거 끝에 참 또는 거짓 상수만 남고, 그 계산은 조밀하고 끝점이 없는 모든 순서에서 같다. 두 순서는 같은 문장을 만족하고, 1차 문장으로는 유리수의 순서와 무리수의 순서를 구별할 수 없다.
 
 # 정의
 
@@ -18,7 +18,7 @@
 
 언어 $L$ 은 상수, 함수, 관계 기호의 모임이다. $L$ 위의 **구조(structure)** $\mathcal M$ 은 공집합이 아닌 정의역 $M$ 과 각 기호의 해석으로 이루어진다. 직관 절의 두 구조는 언어 $\lbrace\lt\rbrace$ 위의 $(\mathbb Q,\lt)$ 와 $(\mathbb R\setminus\mathbb Q,\lt)$ 다.
 
-논리식 $\varphi(x_1,\dots,x_n)$ 과 $a_1,\dots,a_n \in M$ 에 대해 **만족 관계(satisfaction relation)** $\mathcal M \models \varphi(a_1,\dots,a_n)$ 을 논리식의 구조에 대한 재귀로 정의한다. 원자식은 해석으로, 접속사는 진리표로, 한정사는 정의역 전체를 훑는 것으로 정한다. $(\mathbb Q,\lt)\models\exists x\thinspace(0\lt x\land x\lt 1)$ 이고 증인은 $1/2$ 이다.
+논리식 $\varphi(x_1,\dots,x_n)$ 과 $a_1,\dots,a_n \in M$ 에 대해 **만족 관계(satisfaction relation)** $\mathcal M \models \varphi(a_1,\dots,a_n)$ 을 논리식의 구조에 대한 재귀로 정의한다. 원자식은 해석으로, 접속사는 진리표로, 한정사는 정의역 전체를 훑는 것으로 정한다. $(\mathbb Q,\lt)\models\exists x\thinspace(0\lt x\land x\lt 1)$ 이고 증인은 $1/2$ 이다. 두 $L$ 구조 사이의 전단사가 모든 상수, 함수, 관계 기호의 해석을 보존하면 **동형사상(isomorphism)** 이라 한다.
 
 ## 기본 동치와 기본 확대
 
@@ -54,33 +54,36 @@ Tarski–Vaught 판정(Tarski–Vaught test). $\mathcal M$ 이 $\mathcal N$ 의 
 
 ## 한정사 소거를 갖는 이론
 
-조밀 선형 순서 이론, 표수 $p$ 가 고정된 대수적 폐체(algebraically closed field)의 이론 $\mathrm{ACF}\_p$, [실폐체](real-closed-fields.md)의 이론, 무한 집합의 이론이 한정사 소거를 갖는다.[^1]
+표수 $p$ 가 고정된 대수적 폐체(algebraically closed field)의 이론 $\mathrm{ACF}\_p$ 와, 순서 기호 $\lt$ 를 넣은 언어에서 [실폐체](real-closed-fields.md)의 이론이 한정사 소거를 갖는다.[^1] 직관 절의 계산대로 조밀 선형 순서 이론도 한정사 소거를 갖는다.
 
 모든 원자식이나 그 부정 $\theta_i$ 와 매개변수에 대해 $\exists x\thinspace \bigwedge_i \theta_i$ 꼴을 한정사 없이 쓸 수 있으면 $T$ 가 한정사 소거를 갖는다. 일반 논리식을 선언 표준형(disjunctive normal form)으로 바꾸면 존재 한정사가 각 논리곱 항에 분배되므로 이 꼴만 처리하면 된다.
 
-대수적 폐체에서 이 단계는 [종결식](resultant.md) 계산이다. 다항식 $f, g$ 가 공통근을 가질 필요충분조건이 종결식이 $0$ 이라는 것이고, 종결식은 계수의 다항식이므로 한정사가 사라진다.
+대수적 폐체에서 이 단계의 핵심 도구는 [종결식](resultant.md)이다. 최고차 계수가 $0$ 인지 아닌지로 경우를 나누면, 최고차 계수가 $0$ 이 아닌 다항식 $f, g$ 가 공통근을 가질 필요충분조건이 종결식이 $0$ 이라는 것이고, 종결식은 계수의 다항식이므로 한정사가 사라진다.
+
+구조 $\mathcal M$ 의 부분집합 가운데 매개변수를 쓴 논리식 하나를 만족하는 원소 전체로 쓰이는 것을 **정의 가능 집합(definable set)** 이라 한다.
 
 Chevalley 정리(Chevalley's theorem). 대수적 폐체에서 [구성가능 집합](constructible-sets.md)의 사영은 구성가능하다. 존재 한정사가 사영에 대응하고 한정사 없는 논리식이 구성가능 집합에 대응하므로, 이 정리는 $\mathrm{ACF}\_p$ 의 한정사 소거를 정의 가능 집합으로 옮긴 진술이다.
 
 ## 완전성 판정
 
-Łoś–Vaught 판정(Łoś–Vaught test). $T$ 에 유한 모형이 없고 어떤 무한 기수 $\kappa$ 에서 $T$ 가 $\kappa$ 범주적이면 $T$ 는 완전하다.
+Łoś–Vaught 판정(Łoś–Vaught test). $T$ 에 유한 모형이 없고 $\kappa\ge\vert L\vert$ 인 어떤 무한 기수 $\kappa$ 에서 $T$ 가 $\kappa$ 범주적이면 $T$ 는 완전하다.
 
 $T$ 가 완전하지 않으면 $\sigma$ 와 $\neg\sigma$ 의 모형이 따로 있다. 유한 모형이 없으므로 Löwenheim–Skolem 정리로 두 모형을 크기 $\kappa$ 로 맞출 수 있고, 범주성으로 둘이 동형이 되어 모순이다.
 
-조밀 선형 순서 이론은 Cantor 의 왕복 논법(back-and-forth argument)으로 $\aleph\_0$ 범주적이므로 완전하다. 대수적 폐체는 표수와 초월 차수(transcendence degree)로 동형을 빼고 정해지고, 비가산 기수 $\kappa$ 인 대수적 폐체의 초월 차수는 $\kappa$ 이므로 $\mathrm{ACF}\_p$ 는 비가산 기수에서 범주적이고 완전하다.
+조밀 선형 순서 이론은 왕복 논법(back-and-forth argument)으로 $\aleph\_0$ 범주적임이 증명되고[^1], 따라서 완전하다. 대수적 폐체는 표수와, 소체 위에서 대수적으로 독립인 원소의 최대 개수인 초월 차수(transcendence degree)로 동형을 빼고 정해지고, 비가산 기수 $\kappa$ 인 대수적 폐체의 초월 차수는 $\kappa$ 이므로 $\mathrm{ACF}\_p$ 는 비가산 기수에서 범주적이고 완전하다.
 
-[Morley 범주성 정리](morley-categoricity.md). 가산 언어의 이론이 어떤 비가산 기수에서 범주적이면 모든 비가산 기수에서 범주적이다.[^2] 이 정리 뒤로 모형의 개수를 기수마다 세는 분류 이론(classification theory)이 전개되었다.
+[Morley 범주성 정리](morley-categoricity.md). 가산 언어의 이론이 어떤 비가산 기수에서 범주적이면 모든 비가산 기수에서 범주적이다.[^2]
 
 # 활용
 
-- 대수적 폐체의 한정사 소거에서 Chevalley 정리와 [Ax–Grothendieck 정리](ax-grothendieck.md)가 나온다. 뒤의 것은 복소 아핀 공간의 단사 다항식 사상이 전사라는 진술이고, 증명은 [유한체](finite-fields.md) 위에서 성립함을 보인 뒤 $\mathrm{ACF}\_0$ 로 옮기는 것이다.
-- 실폐체의 한정사 소거가 Tarski 의 결정 절차(decision procedure)를 준다. [실수](real-numbers.md)의 순서체 이론은 결정 가능하다. 정의 가능한 실수 부분집합이 유한 개의 점과 구간의 합집합이라는 실폐체의 성질을 정의로 삼은 것이 [o-최소성](o-minimality.md)이고, 제한된 실해석적 함수를 더한 구조도 이 성질을 가진다.
+- 대수적 폐체의 한정사 소거에서 Chevalley 정리가, 대수적 폐체 이론의 완전성에서 [Ax–Grothendieck 정리](ax-grothendieck.md)가 나온다[^1]. 뒤의 것은 복소 아핀 공간의 단사 다항식 사상이 전사라는 진술이다. [유한체](finite-fields.md)에서는 단사 사상이 곧 전사이고, 유한체들의 합집합인 $\mathbb F_p$ 의 대수적 폐포에서도 성립한다. 차수를 고정한 진술은 1차 문장이므로 $\mathrm{ACF}\_p$ 의 완전성으로 모든 표수 $p$ 의 대수적 폐체에 옮겨지고, 콤팩트성으로 $\mathrm{ACF}\_0$ 로 옮겨진다.
+- 실폐체의 한정사 소거는 알고리즘으로 수행할 수 있고, 한정사 없는 문장의 참거짓은 $0,1$ 의 계산으로 정해지므로 Tarski 의 결정 절차(decision procedure)가 된다. [실수](real-numbers.md)의 순서체 이론은 결정 가능하다. 정의 가능한 실수 부분집합이 유한 개의 점과 구간의 합집합이라는 실폐체의 성질을 정의로 삼은 것이 [o-최소성](o-minimality.md)이고, 제한된 실해석적 함수를 더한 구조도 이 성질을 가진다.
 - 실수체의 [초곱](ultraproducts.md)으로 초실수체를 기본 확대로 얻어 [비표준 해석학](nonstandard-analysis.md)의 이전 원리를 세운다.
-- [안정 이론](stable-theories.md)이 정의 가능 집합의 조합적 성질로 이론을 분류한다. Hrushovski 는 이 이론으로 함수체 위의 [Mordell–Lang 추측](mordell-lang.md)을 증명했다.
+- [안정 이론](stable-theories.md)이 정의 가능 집합의 조합적 성질로 이론을 분류한다. Hrushovski 는 모형론적 방법으로 모든 표수의 함수체 위에서 [Mordell–Lang 추측](mordell-lang.md)을 증명했다[^3].
 
-[^1]: David Marker, *Model Theory: An Introduction*, Springer, Graduate Texts in Mathematics 217 (2002), Ch. 3. 한정사 소거의 판정과 대수적 폐체, 실폐체의 예가 이 장에 있다.
-[^2]: Michael Morley, "Categoricity in power", Transactions of the American Mathematical Society 114 (1965), 514–538.
+[^1]: David Marker, *Model Theory: An Introduction*, Springer, Graduate Texts in Mathematics 217 (2002), ISBN 978-0-387-98760-6, Ch. 2–3. 한정사 소거의 판정과 대수적 폐체, 실폐체의 예가 3장에, 조밀 선형 순서의 왕복 논법과 완전성 판정, Ax 의 정리가 2장에 있다.
+[^2]: Michael Morley, "Categoricity in power", Transactions of the American Mathematical Society 114 (1965), 514–538, DOI 10.2307/1994188.
+[^3]: Ehud Hrushovski, "The Mordell-Lang conjecture for function fields", Journal of the American Mathematical Society 9 (1996), 667–690, DOI 10.1090/S0894-0347-96-00202-0.
 
 # 연관 문서
 
