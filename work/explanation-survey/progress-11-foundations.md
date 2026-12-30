@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 20 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 30 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -28,6 +28,16 @@
 | model-theory | Łoś–Vaught 의 κ ≥ 언어 크기 조건, Ax–Grothendieck 은 완전성에서, 실폐체는 순서 언어, 종결식의 최고차 계수, 동형사상과 정의 가능 집합 정의, 부정 소거 단계, Tarski 결정 절차 단계, Marker ISBN, Morley·Hrushovski DOI |
 | ehrenfeucht-fraisse-games | 선형순서 전략에 가상 끝점, G_ω 에서 Q 와 R 의 결론, 첫 판 경우 나누기, ∀ 깊이, 귀납의 강화 진술, 연결성은 환원, 골린→고른, 각주를 연 Libkin 하나로 |
 | fraisse-limits | 비동형 예가 틀림(연결 그래프로 바꿈), 유도 부분그래프, A∪B 밖의 점, 매장 정의, 결합식, 존재 증명의 나이, 한정사 소거 근거는 균질성, 유한체 위 벡터공간, 극단적 순종성은 Ramsey 성질, 0-1 법칙 서술, DOI·arXiv |
+| gaifman-locality-theorem | 전단사 짝 진술은 Hanf 국소성, 한정사 깊이, 경로 없으면 무한 거리, 기본 국소 문장은 m ≥ s(2r+1) 일 때, 관계 언어 조건, 확인 못 한 반지름 상한과 Libkin 각주 삭제, Fagin 증명 서술, 오타, DOI |
+| order-theory-overview | Heyting 대수의 배중률, 범주와 준순서, 서수 정의, 비교 가능성 그래프 인식, 시작 문서, 분야 밖 선수지식, cpo 와 ATR₀ 풀이, Arrow 후보 수, 중위 투표자 홀수, Ehrhart 한 칸 밀기 |
+| partial-orders | DAG 대응은 추이적 폐포, Hasse 도형은 유한일 때, Szpilrajn 과 Zorn, 선형 확장 정의, #P 완전 각주, 정보 순서의 비교 불가능성, 명제 동치류, 스케줄링 가정, Pareto 정의, 예시 확인 |
+| arrow-impossibility-theorem | 약순서는 부분순서가 아님, 비독재 조건, 2판 형태는 SEP 각주, 2 후보 반례의 유권자 수, 증명 3단계의 a–c 순서 유지, d′=d 근거, 초필터 정의, 승인 투표, Kalai 판본 조건과 arXiv 각주 |
+| dilworth-theorem | 귀납 증명의 경우 나누기, 이어 붙이기 근거, Mirsky 역할 맞바꿈, König 로 너비, Greene–Kleitman 은 반사슬 판본, 처리기 수, 서로소 경로 덮개는 매칭, 유량은 정점 덮개 |
+| comparability-graphs | 선형 시간은 방향 주기 구성만, 부분순서의 비교 가능성 그래프 정의, 역 방향 근거, C₅ 반례, 클릭과 독립집합 정의, Gilmore–Hoffman 은 C₄ 없음, 순열 그래프 역 서술, DOI |
+| galois-connections | 왕복 방향, 반변 예시 확인, 폐포 세 조건 확인, 동치의 역방향, 반변 멱등성 단계, 완비 격자의 공집합, 최소 고정점, Kleene 대비, 왼쪽 짝 유일성, 하한 보존 반례, Galois 확대 방향, 개념 표 추가, 지지도와 안정성, 각주 장 번호와 ISBN |
+| domain-theory | 정의되지 않는 경우, 반복값 예시, 부분함수 cpo 근거, 연속성 근거, 유한 근사원과 대수적 정의, Kleene 각주는 Abramsky–Jung, 단조 반례, Cantor 정리와 [D→D], 높이 유한 조건, 정지 문제, Hausdorff 조건, widening, μ 계산은 Knaster–Tarski, Scott 1972 각주 삭제 |
+| gibbard-satterthwaite-theorem | 개요 예시 프로필, Borda 원어, 최다득표 규칙과 조작 조건, 정리 조건, 전사성 원어와 예시, 2 후보 반례, 단조성 증명, Pareto 보조정리, 추이성, 독재자 1위, 단봉 홀수, VCG, NP-완전 각주, 약우월 전략, DOI |
+| kemeny-ranking | 최소화 대상, 나머지 순위 값, N 정의와 예, Condorcet 승자 증명, Pareto 근거, 독립성 위반 프로필, Mallows 정규화, 세 유권자 NP-어려움 arXiv, Slater 순서, DOI |
 
 ## 남긴 문제
 
