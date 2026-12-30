@@ -75,7 +75,7 @@ $A \vee \neg A$ 의 증명은 왼쪽 또는 오른쪽이라는 답을 내놓아�
 
 ## 범주론적 판본
 
-곱 타입과 단위 타입을 더한 단순 타입 lambda calculus 는 데카르트 닫힌 범주(cartesian closed category)의 내부 언어(internal language)다. 데카르트 닫힌 범주는 유한 곱과, 사상 $C\times A\to B$ 와 사상 $C\to B^A$ 가 일대일로 대응하는 지수 대상(exponential object) $B^A$ 를 갖는 범주이고, 곱 타입은 곱, 함수 타입은 지수 대상에 해당한다. 논리·계산·범주의 삼각 대응을 Curry–Howard–Lambek 대응이라 부른다.
+곱 타입과 단위 타입을 더한 단순 타입 lambda calculus 는 [데카르트 닫힌 범주](cartesian-closed-categories.md)의 내부 언어(internal language)다. 데카르트 닫힌 범주는 유한 곱과, 사상 $C\times A\to B$ 와 사상 $C\to B^A$ 가 일대일로 대응하는 지수 대상(exponential object) $B^A$ 를 갖는 범주이고, 곱 타입은 곱, 함수 타입은 지수 대상에 해당한다. 논리·계산·범주의 삼각 대응을 Curry–Howard–Lambek 대응이라 부른다.
 
 ## 조합자와 공리
 

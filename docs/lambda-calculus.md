@@ -165,7 +165,7 @@ Church, Kleene, Turing 에 따르면 함수 $f : \mathbb N^k \to \mathbb N$ 가 
 - 클로저와 고차함수. 클로저(closure)는 함수 본체와 그 자유변수의 값을 담은 환경의 쌍이고, $\lambda$ 추상을 값으로 구현한 것이다. 명령형 언어의 람다 표현식도 같은 구현을 쓴다.
 - 평가 전략. 지연 평가는 정규 순서를 그래프 축약과 thunk 로 구현한 것이고, 엄격 평가는 적용 순서를 구현한 것이다.
 - 증명 보조 도구. 구성 계산(Calculus of Constructions) 같은 의존 타입 체계는 STLC 를 확장한 것이며, 정리를 증명하는 것은 그 타입을 갖는 항을 구성하는 것이다. 강한 정규화로부터 빈 타입을 갖는 닫힌 항이 없다는 것, 곧 체계의 무모순성이 유도된다.
-- 범주론적 해석. 타입 있는 lambda calculus 는 데카르트 닫힌 [범주](category.md)(cartesian closed category)의 내부 언어(internal language)로 해석된다. 타입은 대상, 항은 사상, 함수 타입은 지수 대상에 대응한다.
+- 범주론적 해석. 타입 있는 lambda calculus 는 [데카르트 닫힌 범주](cartesian-closed-categories.md)의 내부 언어(internal language)로 해석된다. 타입은 대상, 항은 사상, 함수 타입은 지수 대상에 대응한다.
 
 ## 관련 체계
 

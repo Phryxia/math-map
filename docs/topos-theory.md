@@ -65,7 +65,7 @@ Grothendieck 위상(Grothendieck topology)을 준 작은 범주 위의 층 범�
 - 집합론의 대안 기초를 준다. Lawvere 의 집합 범주 공리는 원소 대신 사상으로 집합론을 세우고, [구조적 집합론](structural-set-theory.md)이 그 틀이다.
 - 대수기하에서 층 토포스가 공간을 대신한다. 에탈 토포스는 점집합이 없는 상황에서도 [코호몰로지](cohomology.md)를 정의하고, 그 코호몰로지가 [Galois 표현](galois-representations.md)을 만든다.
 - 직관주의 논리의 의미론을 준다. [Kripke 의미론](kripke-semantics.md)은 부분순서 집합 위의 함자 범주가 토포스인 특수한 경우다.
-- 프로그래밍 언어 의미론에서 데카르트 닫힌 구조가 타입과 함수를 해석한다. [Curry–Howard 대응](curry-howard.md)에서 함수 타입에 대응하는 범주 구조가 지수 대상이다.
+- 프로그래밍 언어 의미론에서 토포스가 가진 [데카르트 닫힌 범주](cartesian-closed-categories.md)의 구조가 타입과 함수를 해석한다. [Curry–Howard 대응](curry-howard.md)에서 함수 타입에 대응하는 범주 구조가 지수 대상이다.
 
 [^1]: Saunders Mac Lane and Ieke Moerdijk, *Sheaves in Geometry and Logic: A First Introduction to Topos Theory*, Springer (1992), Ch. IV. 초등 토포스의 정의, 쌍대극한의 존재, 조각 범주의 성질이 이 장에 있다.
 

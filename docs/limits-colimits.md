@@ -121,8 +121,14 @@ $$
 
 ## 더 알아보기
 
+### 극한으로 정의하는 범주
+
+- [데카르트 닫힌 범주](cartesian-closed-categories.md)
 - [아벨 범주](abelian-categories.md)
 - [토포스](topos-theory.md)
+
+### 극한을 쓰는 구성
+
 - [Kan 확장](kan-extensions.md)
 - [Lawvere 이론](lawvere-theories.md)
 - [End 와 coend](ends-coends.md)

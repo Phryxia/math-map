@@ -56,6 +56,8 @@ graph TD
   - [Grothendieck 위상](grothendieck-topologies.md): 대상마다 덮개 체를 정하는 세 공리, 준위상의 덮개족, 사이트 위의 층, 비이산 위상과 표준 위상, Zariski 사이트와 étale 사이트
   - [토포스](topos-theory.md): 집합의 범주를 공리로 뽑아낸 범주, 부분대상 분류자와 내부 논리
   - [Kan 확장](kan-extensions.md): 한 함자를 다른 함자를 따라 더 큰 정의역으로 늘리는 구성 가운데 보편성질로 정해지는 것, 쌍대극한으로 값을 적는 점별 공식, 극한과 수반이 그 특수한 경우
+- [데카르트 닫힌 범주](cartesian-closed-categories.md): 유한 곱과 지수 대상, 곱하기 함자의 오른쪽 수반으로 적은 커링, 단순 타입 lambda calculus 의 해석
+  - [Lawvere 고정점 정리](lawvere-fixed-point-theorem.md): 약한 점 전사 사상이 있으면 모든 자기사상이 고정점을 가진다, Cantor 정리와 Russell 역설과 정지 문제를 한 대각선 논법으로 묶는다
 
 ## Monad 와 대수
 

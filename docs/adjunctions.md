@@ -269,6 +269,7 @@ $$
 ## 더 알아보기
 
 - [Monad](monads.md)
+- [데카르트 닫힌 범주](cartesian-closed-categories.md)
 - [토포스](topos-theory.md)
 - [Kan 확장](kan-extensions.md)
 
