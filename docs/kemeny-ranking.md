@@ -2,7 +2,7 @@
 
 # 개요
 
-**Kemeny 순위(Kemeny ranking)** 는 여러 사람이 낸 순위들과 어긋나는 쌍의 수를 모두 더한 값이 가장 작은 순위다. 일곱 사람이 a, b, c 에 순위를 매겼는데 두 후보씩 다수결을 하면 a 가 b 를, b 가 c 를, c 가 a 를 이기는 순환이 생길 때, 사회의 순위 하나를 정하려면 순환의 어느 한 대결을 뒤집어야 한다. Kemeny 순위는 사람마다 후보 쌍마다 그 사람의 순서와 어긋나는지를 세어, 그 합이 가장 작은 순위를 고른다.
+**Kemeny 순위(Kemeny ranking)** 는 여러 사람이 낸 순위들과 어긋나는 쌍의 수를 모두 더한 값이 가장 작은 순위다. 일곱 사람이 a, b, c 에 순위를 매겼는데 두 후보씩 다수결을 하면 a 가 b 를, b 가 c 를, c 가 a 를 이기는 순환이 생길 때, 사회의 순위 하나를 정하려면 순환의 어느 한 대결을 뒤집어야 한다. Kemeny 순위는 모든 사람과 모든 후보 쌍에 대해 후보 순위가 그 사람의 순서와 어긋나는 경우를 세고, 그 수가 가장 작은 순위를 고른다. 그러면 표 차이가 작은 대결부터 뒤집힌다.
 
 # 직관
 
@@ -24,7 +24,7 @@ $$
 \sum_{i=1}^{n}d(\pi,\sigma_i)
 $$
 
-서로 다른 두 후보 $x,y$ 에 대해 $x$ 를 $y$ 앞에 둔 유권자 수를 $N(x,y)$ 라 하면, 위의 합은 $\pi$ 가 $y$ 를 $x$ 보다 앞에 둔 모든 쌍에서 $N(x,y)$ 를 더한 값이다. 직관 절에서 $N(a,b)=5$, $N(b,a)=2$ 이고, 순위 a, b, c 의 합은 다음과 같다.
+서로 다른 두 후보 $x,y$ 에 대해 $x$ 를 $y$ 앞에 둔 유권자 수를 $N(x,y)$ 라 하면, 위의 합은 $\pi$ 가 $y$ 를 $x$ 보다 앞에 둔 모든 쌍에서 $N(x,y)$ 를 더한 값이다. 이렇게 쓰면 합이 후보 쌍마다의 값으로 나뉘어, 성질 절에서 쌍을 하나씩 따질 수 있다. 쌍 $\lbrace x,y\rbrace$ 가 합에 보태는 값, 곧 $\pi$ 의 그 쌍의 순서와 어긋나는 유권자 수를 그 쌍의 몫이라 하자. 직관 절에서 $N(a,b)=5$, $N(b,a)=2$ 이고, 순위 a, b, c 의 합은 다음과 같다.
 
 $$
 N(b,a)+N(c,b)+N(c,a)=2+2+4=8
@@ -40,17 +40,23 @@ $$
 
 ## Arrow 조건과의 관계
 
-모든 유권자가 $x$ 를 $y$ 앞에 두면 Kemeny 순위도 $x$ 를 $y$ 앞에 두므로 Pareto 조건을 만족한다. $\pi$ 가 $y$ 를 $x$ 앞에 두면, $x$ 를 $y$ 바로 앞으로 옮기는 것과 $y$ 를 $x$ 바로 뒤로 옮기는 것 가운데 하나는 합을 줄이므로 그런 $\pi$ 는 Kemeny 순위가 아니다. 독재가 아니므로 [Arrow 불가능성 정리](arrow-impossibility-theorem.md)에 따라 무관한 대안으로부터의 독립성을 어긴다.
+모든 유권자가 $x$ 를 $y$ 앞에 두면 Kemeny 순위도 $x$ 를 $y$ 앞에 두므로 Pareto 조건을 만족한다. $\pi$ 가 $y$, $z_1,\dots,z_k$, $x$ 순으로 $y$ 를 $x$ 앞에 둔다고 하자. 유권자 수를 $n$ 이라 하면, $x$ 를 $y$ 바로 앞으로 옮길 때와 $y$ 를 $x$ 바로 뒤로 옮길 때 합의 변화량을 더한 값은 다음과 같다.
+
+$$
+\sum_{j=1}^{k}2\bigl(N(y,z_j)-N(x,z_j)\bigr)-2n
+$$
+
+모든 유권자가 $x$ 를 $y$ 앞에 두므로, $y$ 를 $z_j$ 앞에 둔 유권자는 $x$ 도 $z_j$ 앞에 둔다. 그래서 $N(y,z_j)\le N(x,z_j)$ 이고 위 값은 음수다. 두 변화량 가운데 하나는 음수이므로 그런 $\pi$ 는 Kemeny 순위가 아니다. 독재가 아니므로 [Arrow 불가능성 정리](arrow-impossibility-theorem.md)에 따라 무관한 대안으로부터의 독립성을 어긴다.
 
 네 사람이 a, b, c / c, a, b / b, c, a / b, c, a 를 내면 Kemeny 순위는 b, c, a 다(불일치 $4$, 다른 순위는 $6$ 이상). 각 사람의 a 와 b 의 순서를 그대로 두고 c 만 옮겨 a, c, b / a, c, b / b, a, c / c, b, a 로 바꾸면 Kemeny 순위는 a, c, b 다(불일치 $4$, 다른 순위는 $6$ 이상). a 와 b 의 사회적 순서가 c 의 위치에 따라 뒤집혔다.
 
 ## 최대가능도 해석
 
-참된 순위 $\pi$ 가 있고 각 유권자가 서로 독립으로 $\pi$ 에서 Kendall 거리가 $k$ 인 순위를 $\phi^k$ 에 비례하는 확률로 낸다고 하자($0\lt\phi\lt 1$). 이 모형을 Mallows 모형(Mallows model)이라 한다. 후보 이름을 바꾸는 치환이 Kendall 거리를 보존하므로 정규화 상수 $\sum_\sigma\phi^{d(\pi,\sigma)}$ 는 $\pi$ 에 의존하지 않는다. 그래서 가능도가 $\phi^{\sum_i d(\pi,\sigma_i)}$ 에 비례하고 $0\lt\phi\lt 1$ 이므로, 관측된 순위들에서 $\pi$ 의 [최대가능도 추정](maximum-likelihood.md)은 Kemeny 순위다.
+Kemeny 순위는 공정성 조건이 아니라 통계 추정으로도 나온다. 유권자들의 순위를 참된 순위에 잡음이 섞인 관측으로 보는 것이다. 참된 순위 $\pi$ 가 있고 각 유권자가 서로 독립으로 $\pi$ 에서 Kendall 거리가 $k$ 인 순위를 $\phi^k$ 에 비례하는 확률로 낸다고 하자($0\lt\phi\lt 1$). 이 모형을 Mallows 모형(Mallows model)이라 한다. 후보 이름을 바꾸는 치환이 Kendall 거리를 보존하므로 정규화 상수 $\sum_\sigma\phi^{d(\pi,\sigma)}$ 는 $\pi$ 에 의존하지 않는다. 그래서 가능도가 $\phi^{\sum_i d(\pi,\sigma_i)}$ 에 비례하고 $0\lt\phi\lt 1$ 이므로, 관측된 순위들에서 $\pi$ 의 [최대가능도 추정](maximum-likelihood.md)은 Kemeny 순위다.
 
 ## 계산의 어려움
 
-후보 수 $m$ 에 대해 순위는 $m!$ 개다. Kemeny 순위를 구하는 문제는 NP-어려움(NP-hard, NP 는 nondeterministic polynomial time)이다([NP-완전성](np-completeness.md)). 유권자 수가 짝수 $4$ 이상이면 어렵고[^1], 세 명이어도 어렵다[^3]. 유권자가 한두 명이면 그중 한 사람의 순위가 Kemeny 순위다. 후보마다 꼭짓점을 두고 $N(x,y)\gt N(y,x)$ 이면 $x$ 에서 $y$ 로 무게 $N(x,y)-N(y,x)$ 의 화살표를 그은 방향 그래프를 생각한다. 순위의 불일치 합은 쌍마다의 $\min(N(x,y),N(y,x))$ 를 더한 상수에 거꾸로 가는 화살표의 무게 합을 더한 값이므로, Kemeny 순위는 거꾸로 가는 화살표의 무게 합이 가장 작은 꼭짓점 순서다. 무게를 모두 $1$ 로 두면 [Slater 집합](slater-set.md)의 Slater 순서다. 이 문제는 가중 최소 되먹임 호 집합(minimum feedback arc set) 문제와 같다.
+후보 수 $m$ 에 대해 순위는 $m!$ 개다. Kemeny 순위를 구하는 문제는 NP-어려움(NP-hard, NP 는 nondeterministic polynomial time)이다([NP-완전성](np-completeness.md)). 유권자 수가 짝수 $4$ 이상이면 어렵고[^1], 세 명이어도 어렵다[^3]. 유권자가 한 명이면 그 사람의 순위가 Kemeny 순위다. 두 명이면 두 사람이 같게 놓은 쌍은 그 순서로 두어야 몫이 $0$ 이고, 다르게 놓은 쌍은 어느 순서로 두든 몫이 $1$ 이므로, 둘 가운데 한 사람의 순위가 Kemeny 순위다. 어려움이 어디서 오는지는 문제를 그래프로 바꾸면 보인다. 후보마다 꼭짓점을 두고 $N(x,y)\gt N(y,x)$ 이면 $x$ 에서 $y$ 로 무게 $N(x,y)-N(y,x)$ 의 화살표를 그은 방향 그래프를 생각한다. 순위의 불일치 합은 쌍마다의 $\min(N(x,y),N(y,x))$ 를 더한 상수에 거꾸로 가는 화살표의 무게 합을 더한 값이므로, Kemeny 순위는 거꾸로 가는 화살표의 무게 합이 가장 작은 꼭짓점 순서다. 무게를 모두 $1$ 로 두면 [Slater 집합](slater-set.md)의 Slater 순서다. 이 문제는 가중 최소 되먹임 호 집합(minimum feedback arc set) 문제와 같다.
 
 # 활용
 
@@ -58,8 +64,8 @@ $$
 - 선거 제도. Kemeny 순위를 선거 규칙으로 쓴 것을 Kemeny–Young 방법(Kemeny–Young method)이라 하고, 후보 전체의 순위를 내며 Condorcet 조건을 만족한다.
 - 쌍대 비교 자료. 순환하는 쌍대 비교 결과를 하나의 순서로 정리할 때, 뒤집는 비교의 수를 최소로 하는 순서로 쓴다. 승패를 확률 모형으로 다루는 [Bradley–Terry 모형](bradley-terry-model.md)과 달리 모형 없이 셈만으로 순서를 정한다.
 
-[^1]: C. Dwork, R. Kumar, M. Naor, D. Sivakumar, "Rank aggregation methods for the web", Proceedings of the 10th International World Wide Web Conference (2001), https://archives.iw3c2.org/www10/cdrom/papers/577/. 유권자 수에 제한이 없을 때의 NP-어려움을 J. Bartholdi, C. A. Tovey, M. A. Trick, "Voting schemes for which it can be difficult to tell who won the election", Social Choice and Welfare 6 (1989), DOI 10.1007/BF00303169 에 돌린다.
-[^2]: N. Ailon, M. Charikar, A. Newman, "Aggregating inconsistent information: ranking and clustering", Journal of the Association for Computing Machinery 55 (2008), DOI 10.1145/1411509.1411513.
+[^1]: C. Dwork, R. Kumar, M. Naor, D. Sivakumar, "Rank aggregation methods for the web", Proceedings of the 10th International World Wide Web Conference (2001), https://archives.iw3c2.org/www10/cdrom/papers/577/. 이 논문은 유권자 수에 제한이 없을 때의 NP-어려움을 J. Bartholdi, C. A. Tovey, M. A. Trick, "Voting schemes for which it can be difficult to tell who won the election", Social Choice and Welfare 6 (1989), DOI 10.1007/BF00303169 의 결과로 소개한다.
+[^2]: N. Ailon, M. Charikar, A. Newman, "Aggregating inconsistent information: ranking and clustering", Journal of the ACM 55 (2008), DOI 10.1145/1411509.1411513.
 [^3]: D. Peters, "Kemeny rank aggregation is NP-hard for three voters", arXiv:2607.25540.
 
 # 연관 문서

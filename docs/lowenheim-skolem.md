@@ -16,7 +16,7 @@
 
 문장 하나는 원소를 유한 개만 언급하고 증인을 유한 개만 요구한다. 문장이 셀 수 있게 많으면 증인도 셀 수 있게 많다. 모은 증인을 매개변수로 쓰는 문장은 또 새 증인을 요구하지만, 모으기를 셀 수 있는 번 되풀이해도 셀 수 있게 많은 원소만 생기므로 그 합집합이 셀 수 있는 구조다. $\mathbb Q$ 가 그런 구조다.
 
-같은 일이 어느 무한 구조에서나 일어난다. 언어의 기호가 셀 수 있게 많은 이론이 무한 모형을 하나 가지면 셀 수 있는 모형도, 그보다 큰 어떤 크기의 모형도 가진다. 이것이 Löwenheim–Skolem 정리다.
+같은 일이 어느 무한 구조에서나 일어난다. 반대 방향으로 키울 수도 있다. $(\mathbb Q,\lt)$ 에 새 원소의 이름을 원하는 만큼 붙이고 "이 이름들은 서로 다르다" 는 문장을 더해도, 그 가운데 유한 개만 보면 $\mathbb Q$ 의 서로 다른 원소로 채울 수 있으므로 모순이 생기지 않는다. 그래서 원소가 더 많은 모형이 생긴다. 언어의 기호가 셀 수 있게 많은 이론이 무한 모형을 하나 가지면 셀 수 있는 모형도, 그보다 큰 어떤 크기의 모형도 가진다. 이것이 Löwenheim–Skolem 정리다.
 
 # 정의
 
@@ -36,7 +36,7 @@ $$
 N \models \varphi(\bar{a}) \iff M \models \varphi(\bar{a})
 $$
 
-$(\mathbb N,\lt)$ 는 $(\mathbb Z,\lt)$ 의 기본 부분구조가 아니다. 문장 $\exists x\thinspace(x\lt 0)$ 은 $\mathbb Z$ 에서 증인 $-1$ 로 참이고, $\mathbb N$ 에는 증인이 없어 거짓이다. 반면 $(\mathbb Q,\lt)\preccurlyeq(\mathbb R,\lt)$ 이다. 직관 절의 세 문장이 이루는 이론에서는 매개변수를 쓴 모든 논리식이 매개변수 사이의 $\lt$ 와 $=$ 만으로 된 한정사 없는 논리식과 동치다. 이 성질을 한정사 소거(quantifier elimination)라 한다. 그래서 유리수 매개변수를 쓴 논리식의 참거짓은 매개변수 사이의 순서만으로 정해지고 $\mathbb Q$ 에서와 $\mathbb R$ 에서 같다.
+$(\mathbb N,\lt)$ 는 $(\mathbb Z,\lt)$ 의 기본 부분구조가 아니다. 문장 $\exists x\thinspace(x\lt 0)$ 은 $\mathbb Z$ 에서 증인 $-1$ 로 참이고, $\mathbb N$ 에는 증인이 없어 거짓이다. 반면 $(\mathbb Q,\lt)\preccurlyeq(\mathbb R,\lt)$ 이다. 논리식마다 증인을 찾는 대신 다음 사실을 쓰면 한 번에 보인다. 직관 절의 세 문장이 이루는 이론에서는 매개변수를 쓴 모든 논리식이 매개변수 사이의 $\lt$ 와 $=$ 만으로 된 한정사 없는 논리식과 동치다. 이 성질을 한정사 소거(quantifier elimination)라 한다. 그래서 유리수 매개변수를 쓴 논리식의 참거짓은 매개변수 사이의 순서만으로 정해지고 $\mathbb Q$ 에서와 $\mathbb R$ 에서 같다.
 
 ## 정리의 진술
 
@@ -62,7 +62,7 @@ Tarski–Vaught 판정(Tarski–Vaught test)을 쓴다. 부분구조 $N$ 이 기
 
 ## 콤팩트성 정리
 
-콤팩트성 정리(compactness theorem). 1차 이론 $T$ 의 모든 유한 부분집합이 만족 가능하면 $T$ 도 만족 가능하다. 동치로, $T$ 가 문장 $\varphi$ 를 논리적으로 함의하면 $T$ 의 어떤 유한 부분집합이 이미 $\varphi$ 를 함의한다.
+상향 정리는 하향 정리처럼 원소를 직접 고르지 않고, 다음 정리로 모형의 존재를 얻는다. 콤팩트성 정리(compactness theorem). 1차 이론 $T$ 의 모든 유한 부분집합이 만족 가능하면 $T$ 도 만족 가능하다. 동치로, $T$ 가 문장 $\varphi$ 를 논리적으로 함의하면 $T$ 의 어떤 유한 부분집합이 이미 $\varphi$ 를 함의한다.
 
 Gödel 의 완전성 정리(completeness theorem)로 함의와 도출 가능성이 일치한다.
 
@@ -90,9 +90,9 @@ $$
 \mathbb{N} \thickspace+\thickspace \mathbb{Z} \cdot \mathbb{Q}
 $$
 
-Tennenbaum 정리(Tennenbaum's theorem)에 따르면 Peano 산술의 가산 비표준 모형에서는 덧셈도 곱셈도 계산 가능하지 않다.
+이렇게 콤팩트성으로 얻은 모형은 존재만 보장될 뿐 구체적으로 계산할 수 있는 꼴로 주어지지 않는다. Tennenbaum 정리(Tennenbaum's theorem)에 따르면 Peano 산술의 가산 비표준 모형에서는 덧셈도 곱셈도 계산 가능하지 않다.
 
-같은 방법을 실수 순서체 $(\mathbb R,+,\cdot,0,1,\lt)$ 의 1차 이론에 적용하면 모든 실수보다 큰 원소 $c$ 를 가진, 실수체의 기본 확대인 비표준 순서체를 얻는다. $1/c$ 는 $0$ 이 아니면서 모든 양의 실수보다 작은 무한소다. 실수체의 이런 기본 확대 가운데 부분 포화된 것이 Robinson 의 [비표준 해석학](nonstandard-analysis.md)의 기술적 바탕이다[^1]. 비표준 해석학의 초실수체(hyperreal field)는 실수의 함수와 관계를 모두 기호로 담은 구조의 기본 확대다. Archimedes 성질은 1차 문장이 아니므로 초실수체로 옮겨 가지 않는다.
+같은 방법을 실수 순서체 $(\mathbb R,+,\cdot,0,1,\lt)$ 의 1차 이론에 적용하면 모든 실수보다 큰 원소 $c$ 를 가진, 실수체의 기본 확대인 비표준 순서체를 얻는다. $1/c$ 는 $0$ 이 아니면서 모든 양의 실수보다 작은 무한소다. Robinson 의 [비표준 해석학](nonstandard-analysis.md)은 실수체의 기본 확대 가운데 부분 포화된(partially saturated) 것을 쓴다[^1]. 부분 포화는 가산 개의 매개변수로 쓴 논리식들의 묶음이 유한 개씩은 늘 함께 만족되면 묶음 전체를 만족하는 원소가 있다는 성질이다. 비표준 해석학의 초실수체(hyperreal field)는 실수의 함수와 관계를 모두 기호로 담은 구조의 기본 확대다. Archimedes 성질은 1차 문장이 아니므로 초실수체로 옮겨 가지 않는다.
 
 ## Skolem 역설
 
@@ -120,15 +120,15 @@ Tennenbaum 정리(Tennenbaum's theorem)에 따르면 Peano 산술의 가산 비�
 
 ## 대수에서의 이전 원리
 
-"표수 $0$ 의 대수적으로 닫힌 체에서 성립하는 1차 문장은 충분히 큰 소수 $p$ 마다 표수 $p$ 의 대수적으로 닫힌 체에서도 성립한다" 는 Lefschetz 원리(Lefschetz principle)는 표수를 고정한 대수적으로 닫힌 체의 이론이 완비라는 사실과 콤팩트성 정리로 증명된다. 유한 그래프의 색칠을 무한 그래프로 옮기는 [de Bruijn–Erdős 정리](de-bruijn-erdos-theorem.md)도 콤팩트성 정리로 증명된다.
+"표수 $0$ 의 대수적으로 닫힌 체에서 성립하는 1차 문장은 충분히 큰 소수 $p$ 마다 표수 $p$ 의 대수적으로 닫힌 체에서도 성립한다" 는 Lefschetz 원리(Lefschetz principle)는 표수를 고정한 대수적으로 닫힌 체의 이론이 완비라는 사실과 콤팩트성 정리로 증명된다. 그 완비성은 이 정리로 보인다. 그 이론은 비가산 기수마다 모형이 동형 차이로 하나뿐이고, 두 모형의 이론이 다르다면 Löwenheim–Skolem 정리로 둘 다 같은 비가산 크기의 모형을 가지게 되어 어긋나기 때문이다. 유한 그래프의 색칠을 무한 그래프로 옮기는 [de Bruijn–Erdős 정리](de-bruijn-erdos-theorem.md)도 콤팩트성 정리로 증명된다.
 
 ## 비표준 해석학
 
-초실수체 위에서 극한 논증이 무한소의 곱셈과 나눗셈으로 바뀐다. 옮겨 가는 명제는 1차 문장뿐이므로, 어떤 논증이 옮겨 가는지는 그 명제가 1차 문장인지로 판별한다.
+초실수체 위에서 극한 논증이 무한소의 곱셈과 나눗셈으로 바뀐다. 실수체와 초실수체 사이에 옮겨 가는 명제는 1차 문장뿐이다. 그래서 논증에 쓰는 명제가 1차 문장인지 먼저 확인한다.
 
 ## 집합론의 독립성 증명
 
-Skolem 역설은 형식 집합론이 하나의 집합 우주를 지목하지 못함을 보인다. [강제법](forcing.md)으로 [연속체 가설](continuum-hypothesis.md)의 독립성을 증명할 때 ZFC 의 가산 전이 모형에서 출발하고, 그 모형이 가산이라는 점이 새 집합을 더할 수 있게 한다.
+Skolem 역설은 형식 집합론이 하나의 집합 우주를 지목하지 못함을 보인다. [강제법](forcing.md)으로 [연속체 가설](continuum-hypothesis.md)의 독립성을 증명할 때 ZFC 의 가산 전이 모형에서 출발한다. 모형이 가산이어서 모형 바깥에서 생성 필터(generic filter)를 고를 수 있고, 그 필터로 모형에 새 집합을 더한다.
 
 [^1]: Stanford Encyclopedia of Philosophy, "First-order Model Theory", https://plato.stanford.edu/entries/modeltheory-fo/
 [^2]: Stanford Encyclopedia of Philosophy, "Skolem's Paradox", https://plato.stanford.edu/entries/paradox-skolem/
