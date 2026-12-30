@@ -18,7 +18,7 @@ $$g,\quad h,\quad gh,\quad x,\quad hx,\quad ghx$$
 
 ## 군 배치
 
-[안정 이론](stable-theories.md)의 모형 안의 여섯 원소 $a_1,a_2,a_3,b_1,b_2,b_3$ 이 다음 셋을 만족하면 **군 배치(group configuration)** 라 한다. 차원은 Morley 위수(Morley rank)이고 독립은 갈래짓기 독립(forking independence)이다.
+[안정 이론](stable-theories.md)의 모형 안의 여섯 원소 $a_1,a_2,a_3,b_1,b_2,b_3$ 이 다음 셋을 만족하면 **군 배치(group configuration)** 라 한다. 차원은 Morley 위수(Morley rank)이고 독립은 forking 독립(forking independence)이다.
 
 - 여섯 원소 각각의 위수가 $1$ 이고 여섯 원소 전체의 위수가 $3$ 이다.
 - 다음 네 삼중집합의 위수가 각각 $2$ 다.

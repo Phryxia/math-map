@@ -88,7 +88,7 @@ graph TD
   - [Ax–Grothendieck 정리](ax-grothendieck.md): 복소수 공간에서 자기 자신으로 가는 단사 다항식 사상은 전사, 유한체에서 표수 $0$ 으로의 이전
   - [o-최소성](o-minimality.md): 직선의 정의 가능 부분집합이 구간과 점의 유한 합집합이라는 조건, 셀 분해와 차원
   - [Pila–Wilkie 정리](pila-wilkie-theorem.md): 정의 가능 집합의 초월적 부분에 있는 유리점이 몇 개인지 높이로 세는 정리
-- [안정 이론](stable-theories.md): 매개변수 위의 타입 개수로 매긴 조건, 순서 성질의 부재와 갈래짓기 독립
+- [안정 이론](stable-theories.md): 매개변수 위의 타입 개수로 매긴 조건, 순서 성질의 부재와 forking 독립
 - [Morley 범주성 정리](morley-categoricity.md): 가산 언어의 이론에서 비가산 기수 하나에서의 범주성이 모든 비가산 기수로 옮겨간다
 - [Zilber 삼분법](zilber-trichotomy.md): 강최소 집합의 프리기하가 자명, 벡터공간, 대수적으로 닫힌 체 셋으로 갈린다는 진술과 이 진술이 성립하지 않는 강최소 집합의 예
   - [미분적으로 닫힌 체](differentially-closed-fields.md): 미분 방정식의 해를 모두 갖는 체, 미분 닫힘의 유일성

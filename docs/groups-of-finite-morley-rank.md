@@ -97,7 +97,7 @@ Sylow $2$ 부분군이 무한이고 지수가 유계인 단순 무한 유한 Mor
 
 ## 안정군 이론의 기준 사례
 
-갈래짓기 독립과 연결 성분을 쓰는 안정군의 논증은 유한 Morley 위수에서 먼저 정리되었다. 유한 Morley 위수 군의 사슬 조건은 안정군에서 타입으로 정의 가능한 부분군의 사슬 조건으로 약해지고, 연결 성분도 타입으로 정의 가능한 $G^{00}$ 으로 바뀐다.
+forking 독립(forking independence)과 연결 성분을 쓰는 안정군의 논증은 유한 Morley 위수에서 먼저 정리되었다. 유한 Morley 위수 군의 사슬 조건은 안정군에서 타입으로 정의 가능한 부분군의 사슬 조건으로 약해지고, 연결 성분도 타입으로 정의 가능한 $G^{00}$ 으로 바뀐다.
 
 [^1]: A. Borovik, B. Poizat, *Simple groups of finite Morley rank without nonnilpotent connected subgroups*, 1990. 공리계의 서술은 A. Borovik, A. Nesin, *Groups of Finite Morley Rank*, Oxford Logic Guides **26**, Oxford University Press (1994), 4 장.
 [^2]: A. Macintyre, *On ω₁-categorical theories of fields*, Fund. Math. **71** (1971), 1–25.
