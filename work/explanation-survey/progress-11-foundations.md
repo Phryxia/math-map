@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 10 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 20 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -18,6 +18,16 @@
 | functions | 함수를 정의역·공역과 그래프의 묶음으로, 전사 오른쪽 역은 선택공리와 동치, 역함수와 항등함수 정의와 증명, 상의 교집합 예, 역상의 여집합 식, 연속함수와 가측함수, 특성함수와 2^A |
 | cardinality | 무한 수열 비가산은 원소 둘 이상, 유한 경우 재번호, [0,1] 길이 1, LS 와 Skolem 역설 조건, 정의 가능 실수는 바깥 논증, 실수 = 2^ℵ0 증명, < 정의, 각주를 유리수 나열로 |
 | intuitionism | Curry–Howard 대응 순서(∃ 의존합, ∀ 의존곱), Harrop 문장 삭제, 네 입장, 선택수열 정의, 귀류법 범위, 이중부정 번역 방향, 반례 모형, SEP 에 없는 Brouwer 진단과 Bishop·Markov 문장 뺌, 각주 절 번호 고침 |
+| curry-howard | ∃ 는 의존 쌍 타입, 곱·합·단위·빈 타입 정의, 배중률 부재는 정규형 논증으로, ⊥ 와 fix 항, 우회와 절단, K·S 의 타입과 SKK, 출처 없는 Griffin·기계 검증 문장 뺌 |
+| homotopy-type-theory | Π·Σ 정의, J 의 계산 규칙, isContr 식과 맞바꿈 섬유, idtoeqv 는 항등 동치에서, 일가성은 isequiv, n-타입 층위 출발점, 집합 모형 서술, 원의 기본군은 부호화-복호화, 열지 못한 책 각주 뺌, 표준성 |
+| higher-inductive-types | 자기모순 문장, ap 와 경로 합성 정의, 상수족 예, R 은 명제값, 짝수 관계 a+b, 구면은 정의, 함수 외연성 단계, 실수는 고차 귀납-귀납 타입(nLab), π_n 은 n ≥ 1 |
+| lowenheim-skolem | 정리의 범위, 증인 반복, 언어 크기 정의, 한정사 소거 풀이, Skolem 닫기 반복, ⊥ 와 완전성 단계, Tennenbaum 은 PA, 비표준 해석학 각주를 출처 문장으로, Lindström 진술, 분류 이론 각주를 SEP 1차 모형론으로, 독립성 문장 |
+| mathematical-platonism | 유명론과 대상 실재론 정의를 SEP 대로, 필수불가결성 결론은 개입의 당위, Field 보수성 정의, 출처에 없는 인덱스 반론과 agnostic platonism 뺌, CH 독립에 무모순 조건, 각주 절 번호 |
+| logicism | 수 정의를 외연의 외연으로, Hume 원리는 유한 모형 없음, 역설은 논리주의보다 뒤, Russell 역설 유도, 출처 없는 연도·Quine 인용·Boolos–Heck 상호 해석 뺌, 2차 논리가 잃는 셋, 불완전성 조건, 추상화 기준은 열린 문제 |
+| mathematical-structuralism | 2 는 셋째 위치, ℝ 과 ℝ² 는 덧셈군으로는 동형, 집합론적 구조주의 해석, 대표 셋, 위상구조, 자기동형사상 정의와 자연수의 항등성, 일가성 공리, SEP 절 번호 |
+| model-theory | Łoś–Vaught 의 κ ≥ 언어 크기 조건, Ax–Grothendieck 은 완전성에서, 실폐체는 순서 언어, 종결식의 최고차 계수, 동형사상과 정의 가능 집합 정의, 부정 소거 단계, Tarski 결정 절차 단계, Marker ISBN, Morley·Hrushovski DOI |
+| ehrenfeucht-fraisse-games | 선형순서 전략에 가상 끝점, G_ω 에서 Q 와 R 의 결론, 첫 판 경우 나누기, ∀ 깊이, 귀납의 강화 진술, 연결성은 환원, 골린→고른, 각주를 연 Libkin 하나로 |
+| fraisse-limits | 비동형 예가 틀림(연결 그래프로 바꿈), 유도 부분그래프, A∪B 밖의 점, 매장 정의, 결합식, 존재 증명의 나이, 한정사 소거 근거는 균질성, 유한체 위 벡터공간, 극단적 순종성은 Ramsey 성질, 0-1 법칙 서술, DOI·arXiv |
 
 ## 남긴 문제
 
