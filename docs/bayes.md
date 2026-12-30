@@ -126,6 +126,7 @@ $$
 - [Monty Hall 문제](monty-hall-problem.md)
 - [Bertrand 상자 역설](bertrand-box-paradox.md)
 - [두 봉투 문제](two-envelope-problem.md)
+- [잠자는 숲속의 공주 문제](sleeping-beauty-problem.md)
 - [Simpson 역설](simpson-paradox.md)
 
 #probability #statistics #machine_learning #theorem

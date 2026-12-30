@@ -72,5 +72,6 @@ $P$ 를 원을 따라 $A$ 로 보내면 직선 $PA$ 는 $A$ 에서 그은 접선
 ## 더 알아보기
 
 - [Simson 직선](simson-line.md)
+- [나비 정리](butterfly-theorem.md)
 
 #algebra #linear_algebra
