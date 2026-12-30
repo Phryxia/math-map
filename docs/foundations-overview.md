@@ -113,6 +113,8 @@ graph TD
   - [Peirce 법칙](peirce-law.md): 함의만으로 적은 고전 논리의 식 ((A→B)→A)→A, 두 세계 Kripke 반례와 배중률과의 동치, call/cc 의 타입
 - [Boole 대수](boolean-algebras.md): 고전 논리의 대수 모형, Stone 표현 정리
 - [Curry–Howard 대응](curry-howard.md): 증명이 프로그램이고 명제가 타입이다
+  - [System F](system-f.md): 타입을 인자로 받는 다형 lambda calculus, 항등함수의 타입 ∀X. X → X, Church 수, 닫힌 정규형을 세어 얻는 일관성, 2차 명제 논리와의 대응
+- [Martin-Löf 타입 이론](martin-lof-type-theory.md): 타입이 항에 의존하는 타입 이론, Π 와 Σ 로 적는 전칭과 존재, 등식 타입과 우주, 증명되는 선택 원리, 내포판과 외연판
 - [호모토피 타입 이론](homotopy-type-theory.md): 등식의 증명을 경로로 읽고, 일가성 공리로 동치를 등식과 같은 것으로 삼는다
 - [고차 귀납 타입](higher-inductive-types.md): 점과 함께 경로를 생성자로 지정해 원과 구면, 절단, 집합 몫을 짓는다
 

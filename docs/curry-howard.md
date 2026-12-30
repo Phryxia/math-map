@@ -102,7 +102,7 @@ $S\thinspace K\thinspace K\thinspace z\rightsquigarrow K\thinspace z\thinspace(K
 
 - Coq, Lean, Agda 는 정리를 타입으로 쓰고 증명을 그 타입의 항으로 만든다. 타입 검사기가 증명 검사기이므로 신뢰 기반이 작은 핵심부로 좁혀진다.
 - 구성적 증명에서 프로그램을 추출할 수 있다. $\forall x\thinspace\exists y\thinspace P(x,y)$ 를 구성적으로 증명하면, 그 증명이 $x$ 를 받아 $P(x,y)$ 를 만족하는 $y$ 를 내는 알고리즘이고 명세의 충족은 이미 보장된다.
-- 프로그래밍 언어의 타입 기능은 논리 쪽 대응물을 가진다. 다형성은 2 차 논리의 전칭 한정, 의존 타입은 술어논리의 한정기호, 선형 타입은 선형논리에 대응한다.
+- 프로그래밍 언어의 타입 기능은 논리 쪽 대응물을 가진다. [System F](system-f.md)의 다형성은 2 차 논리의 전칭 한정, [Martin-Löf 타입 이론](martin-lof-type-theory.md)의 의존 타입은 술어논리의 한정기호, 선형 타입은 선형논리에 대응한다.
 
 # 연관 문서
 
@@ -113,6 +113,7 @@ $S\thinspace K\thinspace K\thinspace z\rightsquigarrow K\thinspace z\thinspace(K
 
 ## 더 알아보기
 
-- [호모토피 타입 이론](homotopy-type-theory.md)
+- [Martin-Löf 타입 이론](martin-lof-type-theory.md)
+- [System F](system-f.md)
 
 #logic #computation
