@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 40 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 50 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -48,6 +48,16 @@
 | peano-axioms | S 설명, 서로 다른 원소 단계, ℕ 확인, 매개변수 있는 귀납 도식, 0+n=n 증명을 재귀 등식 뒤로, 재귀 정리를 범주성 앞으로, 1차 PA 의 비범주성, 부등호 정의, 비동형 단계, 콤팩트성과 Löwenheim–Skolem, 재귀적 공리화 풀이, Goodstein 은 Kirby–Paris, 강화된 유한 Ramsey, 한정사 없는 귀납과 PRA, 증명론적 서수 정의, 귀납적 집합 교집합, 보존적 확장 정의, ISBN 과 DOI, Gentzen 1943 각주 |
 | godel-incompleteness | 개요에 두 정리, Tarski 순서 문장 정정, 가설 문구, Q 정의, Presburger 와 참인 산술 각주, 표현 가능성 정의, 파생 조건의 강도, 대각선 구성, ω 무모순성 정의, 제2정리 가설과 유도, Hilbert 프로그램 링크 문구, 완전성에서 결정 가능성 방향 정정, 마음 논증 문구, Gentzen 과 Kirby–Paris 각주, CH 와 AC 독립성은 L 과 강제법, K4 와 GL 구분, 증명 가능성 논리 각주 |
 | formalism-hilbert-program | 이상적 원소 각주, PA 정의 예와 약어, Tait 와 PRA, 실재 명제 설명, 상한 예 정정, 보존성 증명, 완전성 목표 각주, Bernays 와 Detlefsen, 서수 링크, 증명론적 서수 정의, 서수 분석 각주와 Γ₀, 상대화 프로그램과 역수학 링크, 근거 없는 해석 문장 삭제, 큰 기수와 Con(ZFC) 정정, 결정 문제와 정지 문제, 각주 절 번호 |
+| peirce-law | Bernays–Tarski 귀속 정정, Griffin 서술을 논문대로, ⊥ 와 ¬ 정의, 전건 긍정과 공리 도식, A→A 증명 예, Kripke 함의 조건, 건전성 정리, 이중부정 제거 두 방향, 함의 공리화 문장, call/cc 타입, Gödel–Gentzen 번역 정의, DOI |
+| prenex-normal-form | Σₙ 은 블록 n 개, 빠진 ∧∃·∨∀ 규칙, 고전 논리와 비지 않은 정의역 조건, 이중부정 지우기, 교대 횟수가 달라지는 예, Skolem 함수 인자, 선택공리와 만족가능성, ∀∃ 예, 해석적 계층 링크, 원어, Enderton 절 번호 |
+| herbrand-theorem | 등호 없는 언어 조건과 반례, 한정사 없는 몸체, 상수 해석, 증명 세 단계, 콤팩트성 진술, 반결정 가능성, 결정 불가능성은 Church 정리, Skolem 예, Henkin 구성과의 차이, Fitting 절 번호와 ISBN |
+| paris-harrington | Peano 공리계를 1차 Peano 산술로, {5,9} 예 정정, 동질 집합과 m≥n, 반례 색칠 제한 단계, 무한 Ramsey 진술, 유한 Ramsey 논증 문장, 확인 못 한 8색 F_ε0 진술을 Wikipedia 서술로, 고정 n, 비표준 모형 단계, 보존적 확장과 ACA₀′ 각주 |
+| first-order-zero-one-law | 역방향 아님(연결성), Łoś–Vaught 조건 셋, 희박 그래프 예를 K₄ 와 α=2/3 로, 완전성에서 극한 확률 단계, 그래프 공리 정의, 확장 공리 첨자, 확률 계산 단계, Codd 정리, Fagin 언어 조건, DOI |
+| resolution | 인자화 없는 이항 결의는 완전하지 않음(반례), Robinson 규칙과 mgu, 건전성 경우 나누기, 명제 수준 귀납 증명, 들어 올림, 귀결 비완전 예, 전처리 예, 비둘기집 절, 반박 완전성은 짧음을 보장하지 않음, CDCL, SLD, Church 정리, DOI |
+| abstract-interpretation | 지연 위드닝 예 정정(node 계산)과 임계값 위드닝, 팔면체를 팔각형으로, 구간 끝점 ±∞ 와 Galois 삽입, x−y 범위, 하강 반복과 내로잉 정의 위치, 완전성 정의, 건전성 식, 고정점 전달 증명, α 공식, Astrée 서술, 근거 없는 활용 삭제, DOI |
+| constructible-sets | 여집합 서술 정정과 (x,xy) 예, 대수적 폐체 조건과 실수 반례, 무한체 조건, Zariski 위상 근거, Boole 대수 근거, 증명을 h^d 나머지로(g=t(t−x) 반례), ACF 매개변수, ACF_p 완전성, 조밀성, o-최소, 점 세기, 확인 못 한 Eisenbud 각주 삭제 |
+| scott-d-infinity | 적용에 e_{n,∞}, 합성의 수렴은 D∞ 위에서, D₁ 을 D₂ 에 넣는 사상, ⊤ 는 두 원소 D₀ 에서, Scott 정리 조건, 이진 트리, Cantor 부등식, 1969 년은 Scott 1980, 단조와 Scott 연속, 연속성 증명, 표준 사상 정의, 의미 함수, Böhm 나무, DOI |
+| second-order-arithmetic | 계층은 덩어리 수, Δ⁰₁ 내포는 조건부 공리, ATR₀ 는 가산 정렬순서, 아래 첨자 0 의 뜻, Cantor–Bendixson 과 비교 정리, 실수 부호화, Σ⁰ₖ 내포는 ACA₀, 초산술적 집합, 보존성 정의와 PRA, 두 종류 1차 이론, ISBN |
 
 ## 남긴 문제
 
