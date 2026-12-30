@@ -53,6 +53,7 @@ graph TD
 - [유도 범주](derived-categories.md): 준동형 사상(quasi-isomorphism)에 역사상을 붙여 분해와 원래 가군을 같은 대상으로 보는 범주, 삼각 구조와 유도 함자
 - [수반](adjunctions.md): 자유 구성과 망각 함자의 쌍, 단위와 쌍대단위
   - [층](sheaves.md): 국소 데이터를 이어 하나로 만드는 조건을 만족하는 전층, 줄기와 층화
+  - [Grothendieck 위상](grothendieck-topologies.md): 대상마다 덮개 체를 정하는 세 공리, 준위상의 덮개족, 사이트 위의 층, 비이산 위상과 표준 위상, Zariski 사이트와 étale 사이트
   - [토포스](topos-theory.md): 집합의 범주를 공리로 뽑아낸 범주, 부분대상 분류자와 내부 논리
   - [Kan 확장](kan-extensions.md): 한 함자를 다른 함자를 따라 더 큰 정의역으로 늘리는 구성 가운데 보편성질로 정해지는 것, 쌍대극한으로 값을 적는 점별 공식, 극한과 수반이 그 특수한 경우
 

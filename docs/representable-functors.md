@@ -93,6 +93,7 @@ $$
 ## 더 알아보기
 
 - [Brown 표현 정리](brown-representability.md)
+- [Grothendieck 위상](grothendieck-topologies.md)
 - [대수적 스택](algebraic-stacks.md)
 
 #category_theory #algebra #algebraic_topology

@@ -175,6 +175,7 @@ $7$ 은 $\omega\cdot 2$ 에 흡수되어 지워진다. $1+\omega=\omega$ 도 같
 ### 기수와 우주
 
 - [선택공리](axiom-of-choice.md)
+- [Bourbaki–Witt 정리](bourbaki-witt-theorem.md)
 - [연속체 가설](continuum-hypothesis.md)
 - [구성가능 우주](constructible-universe.md)
 - [큰 기수](large-cardinals.md)

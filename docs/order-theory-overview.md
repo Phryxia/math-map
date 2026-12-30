@@ -90,6 +90,7 @@ graph TD
 먼저 읽을 갈래: 순서의 기초. 분야 밖 선수지식은 [ZFC 공리계](zfc-axioms.md)다. 시작 문서: [서수](ordinals.md).
 
 - [서수](ordinals.md) — 원소 관계로 정렬된 추이적 집합. 모든 정렬순서는 서수 하나와 동형이다
+  - [Bourbaki–Witt 정리](bourbaki-witt-theorem.md) — 사슬 완비 부분순서집합의 팽창적 사상이 고정점을 갖는다는 정리, Hartogs 수까지의 초한 반복, 선택공리에서 Zorn 보조정리와 Hausdorff 극대 원리를 얻는 길
 - [선택공리](axiom-of-choice.md) — 사슬마다 상계가 있으면 극대원소가 있다는 형태로 순서를 쓴다
   - [Szpilrajn 확장 정리](szpilrajn-extension-theorem.md) — 모든 부분순서가 선형 확장을 가진다는 정리, 비교되지 않는 한 쌍을 비교되게 하는 보조정리와 Zorn 보조정리, 선형 확장들의 교집합과 순서 차원
 

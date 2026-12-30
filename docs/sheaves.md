@@ -96,6 +96,7 @@ $$
 ## 더 알아보기
 
 - [층 코호몰로지](sheaf-cohomology.md)
+- [Grothendieck 위상](grothendieck-topologies.md)
 - [토포스](topos-theory.md)
 - [강체해석공간](rigid-analytic-spaces.md)
 
