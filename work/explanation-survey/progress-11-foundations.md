@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 30 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 40 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -38,6 +38,16 @@
 | domain-theory | 정의되지 않는 경우, 반복값 예시, 부분함수 cpo 근거, 연속성 근거, 유한 근사원과 대수적 정의, Kleene 각주는 Abramsky–Jung, 단조 반례, Cantor 정리와 [D→D], 높이 유한 조건, 정지 문제, Hausdorff 조건, widening, μ 계산은 Knaster–Tarski, Scott 1972 각주 삭제 |
 | gibbard-satterthwaite-theorem | 개요 예시 프로필, Borda 원어, 최다득표 규칙과 조작 조건, 정리 조건, 전사성 원어와 예시, 2 후보 반례, 단조성 증명, Pareto 보조정리, 추이성, 독재자 1위, 단봉 홀수, VCG, NP-완전 각주, 약우월 전략, DOI |
 | kemeny-ranking | 최소화 대상, 나머지 순위 값, N 정의와 예, Condorcet 승자 증명, Pareto 근거, 독립성 위반 프로필, Mallows 정규화, 세 유권자 NP-어려움 arXiv, Slater 순서, DOI |
+| kripke-semantics | 원자 절과 부치 정의, Kripke 틀 용어, 같거나 더 많은 정보, 지속성 증명, Glivenko 정리, 소 이론 정준 모형, PSPACE-완전 각주와 coNP 비교 정정, 위상 함의 식, 상대 의사보수, 근거 없는 응용 문장 삭제 |
+| may-theorem | 찬성 둘과 하나 기권 단계, 결정성 조건, -D 정의, 성분 부등식, 위원장 규칙의 양의 반응성 위반, 다수결의 양의 반응성 확인, Arrow 조건 이름, 중위 투표자 조건, JSTOR 와 강의 자료 각주 |
+| median-voter-theorem | 홀수 조건, 일대일 다수결과 중앙값 정의, 21.8 평균, 전순서 선호, 약한 Condorcet 승자, 과반 단계, 추이성 증명, Condorcet 역설, 전략 저항성 정의, Moulin 의 ±∞ 와 홀수, McKelvey 각주, Hotelling 가정, DOI |
+| one-third-two-thirds-conjecture | 로그 오목성은 Kahn–Saks, 위치 차 기댓값 조건, 폭 정의, 균형 쌍 예, 열린 문제 출처 Chan–Pak, 배율 2.14, DOI |
+| order-lattices | 부분공간 포함 순서와 첫 링크, 보수와 상대 의사보수 정의, 모듈러 예 확인, 부분격자 정의, 근거 없는 인명 삭제, M₃ 는 한 평면, 이음기약과 하향닫힌 집합 정의를 앞으로, 이음 보존과 전사 증명, Stone 은 특수 경우가 아님, Jordan–Dedekind 조건과 유한 길이, Lindenbaum 동치류, ISBN |
+| boolean-algebras | 배중률 문구, 열린집합 보수 반례, 멱집합 기호, Boole 환 이름, 2^(2^n) 개수와 근거, 초필터 예, 소 아이디얼 링크 문구, 원자 증명, 무원자, Stone 1936 각주, BPI 문장 정리, 콤팩트성 대응, 완전성 식 한국어와 초필터 단계, 측도 대수와 포함배제, 초곱과 강제법 링크, 계층 문장 정정 |
+| heyting-algebras | 만남, 이음, 0, 1 정의, 배중률을 증명하지 않음, 함의 예 확인, frame 과 Kripke 틀 구분, 상향닫힌 집합과 IPC 정의, 유일성 증명, 다양체 설명, 1⇒2⇒3 증명, 정칙 원소 이음 반례, Glivenko 각주, 결정 가능성 나열 논증, 이음기약과 소 필터 정의, 근거 없는 인명 삭제, Tarski 1938 각주, 중간논리 역순 동형, locale 문장 정리, 단순 타입 함의 조각, 토포스 링크, 근거 없는 절 삭제 |
+| peano-axioms | S 설명, 서로 다른 원소 단계, ℕ 확인, 매개변수 있는 귀납 도식, 0+n=n 증명을 재귀 등식 뒤로, 재귀 정리를 범주성 앞으로, 1차 PA 의 비범주성, 부등호 정의, 비동형 단계, 콤팩트성과 Löwenheim–Skolem, 재귀적 공리화 풀이, Goodstein 은 Kirby–Paris, 강화된 유한 Ramsey, 한정사 없는 귀납과 PRA, 증명론적 서수 정의, 귀납적 집합 교집합, 보존적 확장 정의, ISBN 과 DOI, Gentzen 1943 각주 |
+| godel-incompleteness | 개요에 두 정리, Tarski 순서 문장 정정, 가설 문구, Q 정의, Presburger 와 참인 산술 각주, 표현 가능성 정의, 파생 조건의 강도, 대각선 구성, ω 무모순성 정의, 제2정리 가설과 유도, Hilbert 프로그램 링크 문구, 완전성에서 결정 가능성 방향 정정, 마음 논증 문구, Gentzen 과 Kirby–Paris 각주, CH 와 AC 독립성은 L 과 강제법, K4 와 GL 구분, 증명 가능성 논리 각주 |
+| formalism-hilbert-program | 이상적 원소 각주, PA 정의 예와 약어, Tait 와 PRA, 실재 명제 설명, 상한 예 정정, 보존성 증명, 완전성 목표 각주, Bernays 와 Detlefsen, 서수 링크, 증명론적 서수 정의, 서수 분석 각주와 Γ₀, 상대화 프로그램과 역수학 링크, 근거 없는 해석 문장 삭제, 큰 기수와 Con(ZFC) 정정, 결정 문제와 정지 문제, 각주 절 번호 |
 
 ## 남긴 문제
 
