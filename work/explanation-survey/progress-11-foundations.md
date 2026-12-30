@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 50 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 60 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -58,6 +58,16 @@
 | constructible-sets | 여집합 서술 정정과 (x,xy) 예, 대수적 폐체 조건과 실수 반례, 무한체 조건, Zariski 위상 근거, Boole 대수 근거, 증명을 h^d 나머지로(g=t(t−x) 반례), ACF 매개변수, ACF_p 완전성, 조밀성, o-최소, 점 세기, 확인 못 한 Eisenbud 각주 삭제 |
 | scott-d-infinity | 적용에 e_{n,∞}, 합성의 수렴은 D∞ 위에서, D₁ 을 D₂ 에 넣는 사상, ⊤ 는 두 원소 D₀ 에서, Scott 정리 조건, 이진 트리, Cantor 부등식, 1969 년은 Scott 1980, 단조와 Scott 연속, 연속성 증명, 표준 사상 정의, 의미 함수, Böhm 나무, DOI |
 | second-order-arithmetic | 계층은 덩어리 수, Δ⁰₁ 내포는 조건부 공리, ATR₀ 는 가산 정렬순서, 아래 첨자 0 의 뜻, Cantor–Bendixson 과 비교 정리, 실수 부호화, Σ⁰ₖ 내포는 ACA₀, 초산술적 집합, 보존성 정의와 PRA, 두 종류 1차 이론, ISBN |
+| reverse-mathematics | 치역 역방향 논증을 수렴 속도로, 내포 도식의 자유변수 조건, 빠른 Cauchy 수열, 아래 첨자 0, 유계 한정사와 Δ⁰₁, 나무 정의, WKL 역방향의 분리 집합, 저차 기저, RT²₂, PRA 보존성 출처 |
+| stable-theories | 안정과 ω 안정 구분, 완비 타입 정의, 순서 성질에서 불안정으로 가는 단계, 정의 가능 타입, Morley 위수 정의, forking 용어와 정의, 반그래프 정리, Hrushovski 출처 |
+| morley-categoricity | π, e 를 π, e^π 로(Nesterenko), 증명 둘째와 셋째 단계, Vaughtian 쌍 정의, 가산 모형 차원 d₀, Baldwin–Lachlan 의 무한 모형 조건, acl 정의, 교환 성질, DOI |
+| delta-system-lemma | 유한 μ 에서 μ^{<ℵ₀}, Cohen 강제의 같은 정의역 단계, 유한지지 반복의 귀납 가정, 정칙 기수와 μ^{<λ} 정의, 뿌리 밖 부분의 계산, Kunen 정리 번호와 ISBN |
+| trakhtenbrot-theorem | 유한 선형순서로 한정, 콤팩트성 실패 예, 함수 기호 조건, 열거 방법, 유한 모형이 실제 계산인 이유, 데이터베이스와 BS 부류 출처, 러시아어 원제 |
+| ultraproducts | 개요의 체 예, 초필터 세 조건, Fréchet 필터, 동치관계와 함수기호 해석, 번호 3 자리, Łoś 증명, 콤팩트성 증명, Ax–Grothendieck 예, 포화, Hewitt 출처 |
+| internal-set-theory | 표준 자연수 비집합 논증을 귀납으로, 표준부분 증명의 집합 표기, Powell 과 초멱, 공리 순서, 전이 쌍대꼴, 불법 집합 형성, Loeb 측도 서술, 섭동 문장 삭제 |
+| ax-grothendieck | F̄₅ 의 계승 지수 사슬, 표수 p 는 F̄_p 에서 보이고 완전성으로 넓힘, 특성 0 이전 원리 증명, Jacobian 추측과 Rudin, Chevalley 정리 관계, 차수 2 이상 비단사 증명, 계수 개수 |
+| order-polytope | 꼭짓점 증명의 값 범위와 볼록 껍질, 단체 덮기, 순서 다항식이 다항식인 이유, 사슬 다면체와 Stanley 전단사, #P 근사 출처, 혼합부피 진술, DOI |
+| o-minimality | 준해석적 집합을 대역적으로(Denef–van den Dries), 셀 분해 정의와 증명 개요, 정의 가능 연결, 끝점 없는 조밀 순서, 차원 4장, Pila–Wilkie 와 Pillay 서술과 출처 |
 
 ## 남긴 문제
 
