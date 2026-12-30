@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-29T23:33:23.132Z",
-  "nextSeq": 3810,
+  "savedAt": "2026-12-30T15:32:29.232Z",
+  "nextSeq": 3812,
   "items": [
     {
       "id": "ca47a1a3",
@@ -226,6 +226,22 @@
       "note": "검수 2026-12-30 randomized-benchmarking, complex-projective-designs 와 같은 커밋. 두 문서는 각주에 arXiv 나 DOI 가 없었고 하나는 조건이 원문과 달랐다. generalized-wythoff-game kurtz-randomness sic-povm van-lambalgen-theorem ville-theorem wiedemann-algorithm williams-theorem wythoff-game 의 각주를 원문과 대조하고 식별자를 붙인다.",
       "createdAt": "2026-12-29T23:33:11.418Z",
       "seq": 3809
+    },
+    {
+      "id": "e9d43da5",
+      "title": "같은 커밋 문서 인용 재대조: comparability-graphs dilworth-theorem domain-theory gaifman-locality-theorem",
+      "priority": 100,
+      "note": "검수 12-31 arrow-impossibility-theorem 와 같은 커밋 2ce6705. 새로 단 각주가 그 문장을 실제로 말하는지 출처를 열어 대조",
+      "createdAt": "2026-12-30T15:32:12.003Z",
+      "seq": 3810
+    },
+    {
+      "id": "81e041cf",
+      "title": "같은 커밋 문서 인용 재대조: galois-connections gibbard-satterthwaite-theorem order-theory-overview partial-orders",
+      "priority": 100,
+      "note": "검수 12-31 arrow-impossibility-theorem 와 같은 커밋 2ce6705. 새로 단 각주가 그 문장을 실제로 말하는지 출처를 열어 대조",
+      "createdAt": "2026-12-30T15:32:12.089Z",
+      "seq": 3811
     },
     {
       "id": "c4f40bdb",
