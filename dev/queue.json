@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T19:33:27.782Z",
+  "savedAt": "2026-12-31T21:40:53.728Z",
   "nextSeq": 3820,
   "items": [
     {
@@ -162,14 +162,6 @@
       "note": "검수 2026-12-28 moving-sofa-problem 과 같은 커밋 acb2d95. 각주마다 출처가 그 문장을 실제로 말하는지 본다",
       "createdAt": "2026-12-27T23:30:50.223Z",
       "seq": 3801
-    },
-    {
-      "id": "b0a64d92",
-      "title": "인용 재확인: 20358ea 의 나머지 9개",
-      "priority": 100,
-      "note": "검수 2026-12-28 gaussian-quadrature 와 같은 커밋. polygon-triangulation art-gallery-theorem orthogonal-art-gallery-theorem jenkins-traub-algorithm pratt-certificate primal-dual-method facility-location k-median razborov-smolensky",
-      "createdAt": "2026-12-27T23:30:50.341Z",
-      "seq": 3802
     },
     {
       "id": "469b037c",
