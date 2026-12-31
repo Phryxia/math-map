@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T21:40:53.728Z",
-  "nextSeq": 3820,
+  "savedAt": "2026-12-31T23:37:53.687Z",
+  "nextSeq": 3822,
   "items": [
     {
       "id": "ca47a1a3",
@@ -3972,14 +3972,6 @@
       "seq": 3796
     },
     {
-      "id": "67300239",
-      "title": "Kakeya 극대함수의 남은 후속: Wolff 머리빗 논법",
-      "priority": 10,
-      "note": "옛 15985606, f0520397, dc0f60c9(id 가 multilinear-kakeya, decoupling-inequality 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-12 회차에 decoupling-inequality 와 multilinear-kakeya(부모 kakeya-maximal-function, brascamp-lieb-inequality)를 썼다. 남은 후보: Wolff 머리빗 논법(부모 kakeya-maximal-function, 차원 (n+2)/2 하한). kakeya-maximal-function 본문에 머리빗이 이미 언급되어 있으니 절로 충분한지 먼저 판정한다.",
-      "createdAt": "2026-12-12T09:00:33.354Z",
-      "seq": 3800
-    },
-    {
       "id": "8497a389",
       "title": "cubical-type-theory 의 후속 간선",
       "priority": 10,
@@ -3996,20 +3988,28 @@
       "seq": 3817
     },
     {
-      "id": "38778e13",
-      "title": "slaloms 의 후속 간선",
-      "priority": 10,
-      "note": "135칸에 cardinal-characteristics 아래 새 리프로 썼다(커밋 70d9b474). 자식 후보: Sacks 강제법(활용 절이 Sacks 성질만 정의하고 강제법 문서는 없다), 피하기 쪽 cov(N) 과 non(N) 의 특징짓기(Cardona–Mejía 6 절), 일반화된 Baire 공간의 국소화 기수.",
-      "createdAt": "2026-12-31T19:33:27.523Z",
-      "seq": 3818
-    },
-    {
       "id": "a0b7fd4e",
       "title": "synthetic-homotopy-theory 의 후속 간선",
       "priority": 10,
       "note": "135칸에 higher-inductive-types 와 homotopy-groups 아래 새 리프로 썼다(커밋 70d9b474). 자식 후보: Blakers–Massey 정리(저장소에 문서 없음, freudenthal-suspension 이 이름만 쓴다), Hopf 섬유다발의 합성 구성, Brunerie 수. 앞의 둘은 topology 쪽 주 분야일 수 있어 먼저 정한다.",
       "createdAt": "2026-12-31T19:33:27.649Z",
       "seq": 3819
+    },
+    {
+      "id": "bf965f6b",
+      "title": "slaloms 의 남은 후속 간선",
+      "priority": 10,
+      "note": "137칸에 Sacks 강제법(sacks-forcing)을 slaloms 와 laver-forcing 아래 썼다(커밋 24752a02). 남은 자식 후보: 피하기 쪽 cov(N) 과 non(N) 의 특징짓기(Cardona–Mejía 6 절), 일반화된 Baire 공간의 국소화 기수.",
+      "createdAt": "2026-12-31T23:37:53.369Z",
+      "seq": 3820
+    },
+    {
+      "id": "fa51d478",
+      "title": "sacks-forcing 과 hairbrush-argument 의 후속 간선",
+      "priority": 10,
+      "note": "137칸 신설. sacks-forcing 후속 후보: Sacks 모형의 기수 불변량(Hrušák 의 Life in the Sacks model), 선택 초필터 보존, 균일 나무 강제법(Gaspar–Geschke arXiv:2208.06914). hairbrush-argument 후속 후보: 평면 솔 방법(arXiv:2507.09605), Katz–Łaba–Tao 의 끈적임과 평면성(DOI 10.2307/2661389). 기존 문서의 절로 있는지 먼저 본다.",
+      "createdAt": "2026-12-31T23:37:53.532Z",
+      "seq": 3821
     },
     {
       "id": "dfb3e493",
