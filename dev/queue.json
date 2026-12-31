@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T09:50:03.146Z",
-  "nextSeq": 3816,
+  "savedAt": "2026-12-31T15:29:56.167Z",
+  "nextSeq": 3818,
   "items": [
     {
       "id": "ca47a1a3",
@@ -3986,6 +3986,22 @@
       "note": "옛 15985606, f0520397, dc0f60c9(id 가 multilinear-kakeya, decoupling-inequality 커밋 메시지에 남아 새 id 로 다시 넣는다). 2026-12-12 회차에 decoupling-inequality 와 multilinear-kakeya(부모 kakeya-maximal-function, brascamp-lieb-inequality)를 썼다. 남은 후보: Wolff 머리빗 논법(부모 kakeya-maximal-function, 차원 (n+2)/2 하한). kakeya-maximal-function 본문에 머리빗이 이미 언급되어 있으니 절로 충분한지 먼저 판정한다.",
       "createdAt": "2026-12-12T09:00:33.354Z",
       "seq": 3800
+    },
+    {
+      "id": "8497a389",
+      "title": "cubical-type-theory 의 후속 간선",
+      "priority": 10,
+      "note": "133칸에 새로 씀. 부모 homotopy-type-theory, 기초론 개관 구성적 논리 갈래에서 고차 귀납 타입 아래 곁가지. 후속 후보: 입방체 집합 모형(cubical sets), Cubical Agda. 표준성(canonicity) 결과는 이번에 출처를 읽지 못해 넣지 않았다.",
+      "createdAt": "2026-12-31T15:29:55.959Z",
+      "seq": 3816
+    },
+    {
+      "id": "471c8b10",
+      "title": "tukey-order 의 후속 간선",
+      "priority": 10,
+      "note": "133칸에 새로 씀. 부모 filters-and-nets, cardinal-characteristics. 순서 이론 개관 집합론과의 접점 갈래 끝. 후속 후보: 초필터의 Tukey 유형(Dobrinen 개관), 측도와 범주 아이디얼 사이의 Tukey 환원으로 Cichoń 도표의 화살표를 얻는 증명.",
+      "createdAt": "2026-12-31T15:29:56.063Z",
+      "seq": 3817
     },
     {
       "id": "dfb3e493",
