@@ -152,5 +152,6 @@ $$
 - [유도 함자](derived-functors.md)
 - [아벨 범주](abelian-categories.md)
 - [Koszul 복합체](koszul-complex.md)
+- [Dold–Kan 대응](dold-kan-correspondence.md)
 
 #algebra #ring_theory #category_theory #algebraic_topology

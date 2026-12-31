@@ -110,7 +110,7 @@ $N$ 은 범주의 범주에서 단순 집합의 범주로 가는 충실충만한
 - [무한 범주](infinity-categories.md)는 안쪽 뿔 $\Lambda^n_i\to X$ 가 모두 $\Delta^n\to X$ 로 확장되는 단순 집합으로 정의한다. 확장의 유일성까지 요구하면 범주의 신경만 남는다.
 - 모든 뿔에서 확장이 되는 단순 집합을 [Kan 복합체](kan-complexes.md)라 하고, 그 호모토피군을 단체 사상의 호모토피류로 정의한다. 기하적 실현이 공간의 호모토피군과 이것을 맞춘다.
 - 군 $G$ 를 대상 하나의 범주로 보고 신경을 취해 실현한 것이 [분류공간](classifying-spaces.md) $BG$ 다. 같은 방법이 [위상군](topological-groups.md)과 범주에도 적용된다.
-- $\Delta^{\mathrm{op}}$ 에서 집합이 아닌 범주로 가는 함자를 단체 대상(simplicial object)이라 한다. 단체 아벨군은 Dold–Kan 대응(Dold–Kan correspondence)으로 차수가 $0$ 이상인 사슬 복합체와 대응하고, 단체 가환환은 유도 대수기하에서 기본 대상으로 쓰인다.
+- $\Delta^{\mathrm{op}}$ 에서 집합이 아닌 범주로 가는 함자를 단체 대상(simplicial object)이라 한다. 단체 아벨군은 [Dold–Kan 대응](dold-kan-correspondence.md)으로 차수가 $0$ 이상인 사슬 복합체와 대응하고, 단체 가환환은 유도 대수기하에서 기본 대상으로 쓰인다.
 
 [^1]: P. G. Goerss and J. F. Jardine, *Simplicial Homotopy Theory*, Progress in Mathematics **174**, Birkhäuser, 1999. 실현과 수반은 1 장 2 절, 약호모토피 동치는 3 장 6 절이다.
 

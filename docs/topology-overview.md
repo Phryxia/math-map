@@ -147,6 +147,7 @@ graph TD
   - [Milnor 올화](milnor-fibration.md): 고립 특이점의 매듭 여집합을 함숫값의 편각으로 가른 올다발, Milnor 올과 모노드로미, 구 μ 개의 한 점 합과 호모토피 동치라는 것, 모노드로미의 특성다항식인 Alexander 다항식, Brieskorn 구면. 먼저 평면 곡선 특이점(대수 개관)을 읽는다
 - [단순 집합](simplicial-sets.md): 차수마다 단체의 집합과 면 사상을 적은 조합적 자료
   - [Kan 복합체](kan-complexes.md): 모든 뿔이 채워지는 단순 집합, 호모토피를 자료 안에서 끝낸다
+  - [Dold–Kan 대응](dold-kan-correspondence.md): 단체 아벨군과 차수 0 이상의 사슬 복합체의 동치, 정규화 Moore 복합체, 단체 호모토피군을 호몰로지로 계산한다. 먼저 사슬 복합체(대수 개관)를 읽는다
 - [Steenrod 연산](steenrod-operations.md): 현수를 지나도 남는 코호몰로지 연산, Adem 관계
 - [분류공간](classifying-spaces.md): 다발을 세는 문제를 사상의 호모토피류를 세는 문제로 바꾸는 공간
 - [위상 K 이론](topological-k-theory.md): 벡터다발의 동형류로 만든 Grothendieck 군, 원 위의 Möbius 띠가 주는 위수 2 원소, 구면의 K 군과 Swan 정리
