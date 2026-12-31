@@ -77,4 +77,8 @@ $K$ 는 계산 가능하게 열거 가능하고, [계산 가능성](computabilit
 - [레지스터 기계](register-machines.md)
 - [FRACTRAN](fractran.md)
 
+### 환원의 구조
+
+- [Myhill 동형 정리](myhill-isomorphism-theorem.md)
+
 #computation #logic #theorem

@@ -117,5 +117,6 @@ Cantor–Schröder–Bernstein 정리(Cantor–Schröder–Bernstein theorem)는
 - [계산 가능성](computability.md)
 - [Löwenheim–Skolem 정리](lowenheim-skolem.md)
 - [Lawvere 고정점 정리](lawvere-fixed-point-theorem.md)
+- [Myhill 동형 정리](myhill-isomorphism-theorem.md)
 
 #set_theory #measure_theory #logic #computation

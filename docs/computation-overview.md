@@ -69,6 +69,7 @@ graph TD
   - [Post 대응 문제](post-correspondence-problem.md): 도미노를 늘어놓아 위아래 문자열을 같게 만드는 문제의 결정 불가능성, 문맥 자유 문법과 행렬 곱으로의 환원
   - [Hilbert 의 10번 문제](hilberts-tenth-problem.md): 계산 가능하게 열거 가능한 집합이 다항방정식의 해 존재로 정의된다는 MRDP 정리와 정수해 판정 알고리즘의 부재
   - [Wang 타일](wang-tiles.md): 색칠한 정사각형으로 평면을 덮는 도미노 문제의 결정 불가능성(Berger 정리)과 비주기 타일 집합
+  - [Myhill 동형 정리](myhill-isomorphism-theorem.md): 서로에게 일대일 환원되는 두 집합 사이에 소속을 지키는 계산 가능한 전단사가 있다, Cantor–Schröder–Bernstein 정리의 계산 가능한 판
 - [레지스터 기계](register-machines.md): 칸에 1 을 더하는 명령과 0 이 아니면 1 을 빼는 명령만 쓰는 계산 모형, 부분 재귀 함수와의 동치, 두 칸으로 Turing 기계를 흉내 내는 Minsky 정리, 한 칸 기계와 영 검사 없는 기계의 판정 가능성
   - [FRACTRAN](fractran.md): 분수 목록을 프로그램으로 삼아 정수에 차례로 곱하는 Conway 의 계산 모형, 레지스터 기계의 모사와 보편성, 소수를 나열하는 PRIMEGAME
   - [벡터 덧셈 계](vector-addition-systems.md): 성분이 음수가 되지 않게 정수 벡터를 더하는 계산 모형과 Petri 그물, 단조성과 Dickson 보조정리, Karp–Miller 나무로 하는 덮개 가능성 판정, 도달 가능성의 판정 가능성과 Ackermann 완전성

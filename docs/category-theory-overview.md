@@ -47,6 +47,7 @@ graph TD
 
 - [Yoneda lemma](yoneda-lemma.md): 대상이 그것이 받는 사상 전체로 결정된다
   - [표현 가능 함자](representable-functors.md): 보편 성질로 정의한 대상을 함자의 표현으로 읽는다
+- [Grothendieck 구성](grothendieck-construction.md): 함자가 주는 집합이나 범주를 한 범주와 사영 함자로 모은다, 원소의 범주와 표현 가능성, 이산 쌍대올화, 밀도 정리
 - [극한과 쌍대극한](limits-colimits.md): 곱, 당김, 쌍대곱을 하나의 보편성질로 적는다
   - [아벨 범주](abelian-categories.md): 핵과 여핵으로 상을 지목해 완전열을 원소 없이 쓰는 범주, Freyd–Mitchell 매장정리
   - [End 와 coend](ends-coends.md): 두 자리에 같은 대상을 넣은 함자의 극한과 쌍대극한, 자연변환의 집합과 함자의 텐서곱, co-Yoneda 와 Kan 확장의 공식
