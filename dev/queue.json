@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-30T15:32:29.232Z",
-  "nextSeq": 3812,
+  "savedAt": "2026-12-31T05:34:02.170Z",
+  "nextSeq": 3815,
   "items": [
     {
       "id": "ca47a1a3",
@@ -242,6 +242,30 @@
       "note": "검수 12-31 arrow-impossibility-theorem 와 같은 커밋 2ce6705. 새로 단 각주가 그 문장을 실제로 말하는지 출처를 열어 대조",
       "createdAt": "2026-12-30T15:32:12.089Z",
       "seq": 3811
+    },
+    {
+      "id": "8488d103",
+      "title": "graph-minors, planar-graphs 의 Robertson–Seymour 인용 대조",
+      "priority": 100,
+      "note": "검수 12-31 kruskal-tree-theorem 와 같은 출처. GM IV 와 GM XX 를 Kruskal 정리의 강화나 일반화로 단 문장이 출처와 맞는지",
+      "createdAt": "2026-12-31T05:33:55.719Z",
+      "seq": 3812
+    },
+    {
+      "id": "3cbc7e74",
+      "title": "커밋 20856050 의 나머지 문서 8개 인용 대조",
+      "priority": 100,
+      "note": "검수 12-31 kruskal-tree-theorem, well-quasi-orders 와 같은 커밋. pila-wilkie, stanley, weak-konig, banach-tarski, zfc-axioms, ordinals, axiom-of-choice, borel-hierarchy",
+      "createdAt": "2026-12-31T05:33:55.840Z",
+      "seq": 3813
+    },
+    {
+      "id": "ec4cb676",
+      "title": "커밋 a9de499 의 나머지 문서 13개 인용 대조",
+      "priority": 100,
+      "note": "검수 12-31 morley-categoricity 와 같은 커밋. Bays 강의록 각주가 강최소 조건을 빼고 쓰인 곳이 없는지(stable-theories, group-configuration, groups-of-finite-morley-rank 먼저)",
+      "createdAt": "2026-12-31T05:34:02.056Z",
+      "seq": 3814
     },
     {
       "id": "c4f40bdb",
