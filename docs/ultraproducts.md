@@ -94,6 +94,7 @@ Keisler–Shelah 정리(Keisler–Shelah theorem).[^2] 두 구조가 기본 동�
 
 ## 더 알아보기
 
+- [Feferman–Vaught 정리](feferman-vaught-theorem.md)
 - [비표준 해석학](nonstandard-analysis.md)
 
 #logic #set_theory #foundations

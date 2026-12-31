@@ -83,6 +83,7 @@ graph TD
     - [Gaifman 국소성 정리](gaifman-locality-theorem.md): 1차 문장이 원소 주변 근방의 성질과 서로 먼 원소들에 대한 문장의 조합으로 적힌다는 정리, Hanf 국소성과 연결성의 비표현성
     - [Lindström 정리](lindstrom-theorem.md): 콤팩트성과 하향 Löwenheim–Skolem 성질을 함께 지키는 정규 논리 가운데 1차 논리가 표현력이 가장 크다는 정리, 둘째 정리의 열거 가능성 조건
 - [초곱](ultraproducts.md): 초필터로 묶은 구조, Łoś 정리와 콤팩트성의 모형 구성
+  - [Feferman–Vaught 정리](feferman-vaught-theorem.md): 곱에서 논리식의 참거짓을 성분에서 참인 자리의 집합에 관한 Boole 대수의 논리식으로 바꾸는 정리, 기본 동치를 지키는 곱과 Skolem 산술의 결정 가능성
   - [Fraïssé 극한](fraisse-limits.md): 유한 구조의 족에서 얻는 가산 균질 구조, 확장 성질과 Rado 그래프
     - [1차 논리의 0-1 법칙](first-order-zero-one-law.md): 무작위 그래프에서 1차 문장의 성립 확률이 0 이나 1 로 간다는 정리, 확장 공리와 Rado 그래프의 완전한 이론
   - [구성가능 집합](constructible-sets.md): 대수적 집합의 Boole 조합, Chevalley 정리와 양화사 소거의 동치

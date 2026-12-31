@@ -103,10 +103,16 @@ $$
 
 ## 더 알아보기
 
+### 범주 이론 안의 구성
+
+- [Enriched 범주](enriched-categories.md)
+- [Day 합성곱](day-convolution.md)
+
+### 대수와 물리에서의 쓰임
+
 - [Tannaka 쌍대성](tannaka-duality.md)
 - [위상 양자장론](topological-quantum-field-theory.md)
 - [모듈러 텐서범주](modular-tensor-categories.md)
 - [양자군](quantum-groups.md)
-- [Enriched 범주](enriched-categories.md)
 
 #category_theory #algebra #topology

@@ -114,6 +114,6 @@ Coend 도 같다[^1]. 그래서 end 와 coend 가 겹친 식은 적분처럼 순
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Day 합성곱](day-convolution.md)
 
 #category_theory #algebra #algebraic_topology
