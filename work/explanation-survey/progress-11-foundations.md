@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 80 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 90 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -88,6 +88,16 @@
 | large-cardinals | 무모순성 강도 방향, 측도 가능 비가산과 κ 가법, 기본 매장 정의, Vκ 공리 확인 보완, Scott 와 Kunen 증명, Woodin 가정은 초콤팩트, Kunen ZF 미해결 |
 | determinacy | 열린 게임 환원 주장 바로잡음, Baire 공간 기저, 전략 정의역, 좋은 위치 증명 완성, Borel 결정성 절, 비결정 집합 구성, 귀결 출처 |
 | large-cardinal-hierarchy | 무모순성 비교를 불완전성으로, 초콤팩트 정의 바로잡음, 정상집합 예, 약콤팩트에서 Mahlo 반사, γ-강 논증, Silver 와 0♯, SCH 정의와 Gitik |
+| laver-forcing | Cohen 실수 주장 삭제, 기호 정의, Laver 성질 한계식, 지배 논증, 순수 결정의 범위, Cohen 배제 논증, 출처 DOI |
+| borel-conjecture | Cantor 논증, CH 구성을 제1범주 F_σ 열거로, Laver 모형 논증, 틀린 동치를 cov(M) ≤ non(SN) ≤ non(N) 으로 교체 |
+| martins-axiom | 필터 정의, ccc 이유, Solovay–Tennenbaum 증명, 측도와 범주 진술 바로잡음, Suslin 문제, Whitehead 와 Shelah |
+| projective-hierarchy | Suslin 귀속 삭제, 사영과 경계 정리, 나무 계수 분해, 균등화 정의, PD 귀결 출처, Kechris 절 번호 |
+| proper-forcing | 개요 범위, 초등 부분모형과 일반 조건, 미리조밀 정의, 덮개 성질 바로잡음, Namba 비고유 논증, PFA |
+| random-real-forcing | 측도 대수와 Borel 부호, 특징짓기, 지배하지 않음 진술, Cohen 과의 방향, B_κ 의 cov, Solovay 모형 |
+| cardinal-characteristics | 네 불변량 정의 보완, 셀 수 있는 아이디얼 계산, 유계와 지배 정의, 평행이동 논증, 무모순성 문장을 Cichoń's maximum 으로, 대칭 서술 바로잡음 |
+| erdos-sierpinski-duality | 조밀한 곳 없는 집합 용어 통일, 분해의 Baire 단계, 증명 흐름 세 단계, 쌍대성 원리 범위 제한, Oxtoby 19장과 20장 |
+| luzin-sierpinski-sets | 열거를 제1범주 F_σ 집합으로, 서로 다른 점 고르기, Sierpiński 집합은 비가측으로 바로잡음, 쌍대 사상 정의, Sierpiński 1928 귀속 |
+| structural-set-theory | 불합격 판정으로 다시 씀, von Neumann 과 Zermelo 예, ETCS 열 공리, 일가성 정의와 2 의 맞바꿈, BZC 세기, 배중률과 입방체 타입 이론 출처 |
 
 ## 남긴 문제
 
