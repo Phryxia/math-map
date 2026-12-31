@@ -14,7 +14,7 @@
 
 공리를 넣으면 등식 타입의 항이 여럿이 된다. 두 원소 타입 $\mathbf 2$ 에서 $\mathbf 2\simeq\mathbf 2$ 의 항은 항등사상과 두 원소를 맞바꾸는 사상 둘이므로, $\mathbf 2=\mathbf 2$ 의 항도 둘이다. 등식의 증명이 하나뿐이라는 성질은 더 이상 쓸 수 없다.
 
-항이 여럿인 등식을 경로로 읽으면 위상공간의 셈과 같아진다. $a=\_A b$ 의 항이 경로이고, 두 경로 $p,q$ 사이의 등식 $p=q$ 의 항은 경로를 경로로 옮기는 [호모토피](fundamental-group.md)다. 이 탑은 끝나지 않고, 한 타입은 점과 경로와 고차 호모토피를 모두 갖춘 대상이 된다.
+항이 여럿인 등식을 경로로 읽으면 위상공간의 셈과 같아진다. $a=\_A b$ 의 항이 경로이고, 두 경로 $p,q$ 사이의 등식 $p=q$ 의 항은 경로를 경로로 옮기는 호모토피(homotopy)다. 경로의 호모토피는 [기본군](fundamental-group.md)에서 정의한다. 이 탑은 끝나지 않고, 한 타입은 점과 경로와 고차 호모토피를 모두 갖춘 대상이 된다.
 
 # 정의
 
@@ -102,8 +102,8 @@ $S^1$ 은 점 $\mathrm{base}$ 와 경로 $\mathrm{loop}\colon \mathrm{base}=\mat
 
 - **구조의 불변성.** 동형인 두 구조는 일가성으로 같아지므로 한쪽에서 증명한 성질이 다른 쪽으로 그대로 옮겨 간다. 집합론 안에서 동형 사상을 따라 성질을 옮기는 작업을 생략한다.
 - **증명 보조기.** Agda 와 Coq 의 일가성 라이브러리가 이 체계로 수학을 형식화한다. 군, 환, 위상공간의 정의를 동형까지만 지정하고도 등식을 쓸 수 있다.
-- **합성 호모토피론.** [호모토피 군](homotopy-groups.md)의 계산을 공간 없이 타입 이론 안에서 한다. [Freudenthal 매달기 정리](freudenthal-suspension.md)와 $\pi\_{n}(S^n)\cong\mathbb Z$ 도 이 방식으로 증명된다.
-- **계산 규칙으로서의 일가성.** 입방체 타입 이론은 구간 대상을 원시로 넣어 일가성을 공리가 아니라 계산되는 항으로 만든다. 공리로 둔 항은 계산 규칙이 없어, 자연수 타입의 닫힌 항이 수 하나로 계산된다는 표준성(canonicity)이 깨진다.
+- **합성 호모토피론.** [호모토피군](homotopy-groups.md)의 계산을 공간 없이 타입 이론 안에서 한다. [Freudenthal 매달기 정리](freudenthal-suspension.md)와 $\pi\_{n}(S^n)\cong\mathbb Z$ 도 이 방식으로 증명된다.
+- **계산 규칙으로서의 일가성.** [입방체 타입 이론](cubical-type-theory.md)은 구간 대상을 원시로 넣어 일가성을 공리가 아니라 계산되는 항으로 만든다. 공리로 둔 항은 계산 규칙이 없어, 자연수 타입의 닫힌 항이 수 하나로 계산된다는 표준성(canonicity)이 깨진다.
 
 [^2]: C. Kapulkin, P. L. Lumsdaine, "The simplicial model of univalent foundations (after Voevodsky)", Journal of the European Mathematical Society 23 (2021) — 단순집합 Kan 복합체 모형에서 일가성의 성립. https://arxiv.org/abs/1211.2851
 [^3]: D. R. Licata, M. Shulman, "Calculating the fundamental group of the circle in homotopy type theory", arXiv:1301.3443 (2013) — 부호화-복호화 논법으로 π₁(S¹) ≅ Z 를 증명한다. https://arxiv.org/abs/1301.3443
@@ -117,5 +117,6 @@ $S^1$ 은 점 $\mathrm{base}$ 와 경로 $\mathrm{loop}\colon \mathrm{base}=\mat
 ## 더 알아보기
 
 - [고차 귀납 타입](higher-inductive-types.md)
+- [입방체 타입 이론](cubical-type-theory.md)
 
 #foundations #logic #algebraic_topology #category_theory

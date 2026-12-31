@@ -91,5 +91,6 @@ $\mathrm{cov}(\mathcal N)$ 과 $\mathrm{non}(\mathcal N)$ 사이에는 도표의
 ## 더 알아보기
 
 - [Erdős–Sierpiński 쌍대성](erdos-sierpinski-duality.md)
+- [Tukey 순서](tukey-order.md)
 
 #set_theory #measure_theory #logic

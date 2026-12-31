@@ -93,6 +93,7 @@ graph TD
   - [Bourbaki–Witt 정리](bourbaki-witt-theorem.md) — 사슬 완비 부분순서집합의 팽창적 사상이 고정점을 갖는다는 정리, Hartogs 수까지의 초한 반복, 선택공리에서 Zorn 보조정리와 Hausdorff 극대 원리를 얻는 길
 - [선택공리](axiom-of-choice.md) — 사슬마다 상계가 있으면 극대원소가 있다는 형태로 순서를 쓴다
   - [Szpilrajn 확장 정리](szpilrajn-extension-theorem.md) — 모든 부분순서가 선형 확장을 가진다는 정리, 비교되지 않는 한 쌍을 비교되게 하는 보조정리와 Zorn 보조정리, 선형 확장들의 교집합과 순서 차원
+- [Tukey 순서](tukey-order.md) — 유향집합을 공종 사상과 비유계 사상으로 견주는 준순서, 공종도와 가법성의 보존, ω 와 ω₁ 의 비교 불가능, 기수 불변량 부등식의 틀
 
 ## 범주론과의 접점
 

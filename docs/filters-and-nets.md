@@ -123,5 +123,6 @@ $X$ 위의 모든 필터는 어떤 초필터에 포함된다. 이것이 초필�
 ## 더 알아보기
 
 - [초곱](ultraproducts.md)
+- [Tukey 순서](tukey-order.md)
 
 #topology #set_theory #order_theory #logic
