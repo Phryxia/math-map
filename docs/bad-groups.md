@@ -72,7 +72,7 @@ Wiscons 는 위수 $4$ 의 단순군이, 정의 가능한 진부분군의 위수
 [^3]: O. Frécon, *Simple groups of Morley rank 3 are algebraic*, J. Amer. Math. Soc. **31** (2018), 643–659, DOI 10.1090/jams/892.
 [^4]: T. Altınel, A. Borovik, G. Cherlin, *Simple Groups of Finite Morley Rank*, Math. Surveys Monogr. **145**, AMS(American Mathematical Society) (2008), ISBN 978-0-8218-4305-5.
 [^5]: A. Deloro, J. Wiscons, *Simple groups of Morley rank 5 are bad*, J. Symbolic Logic (2018), arXiv:1707.02057.
-[^6]: F. O. Wagner, arXiv:1703.01764, 초록과 서론.
+[^6]: Wagner, arXiv:1703.01764, 초록과 서론.
 [^7]: O. Frécon, "Bad groups in the sense of Cherlin", arXiv:1607.02994, 보조정리 3.3, 정리 4.14.
 [^8]: A. Deloro, J. Wiscons, arXiv:1707.02057, 서론.
 
