@@ -48,15 +48,15 @@ $\mathrm{acl}$ 은 강최소 집합 위에서 교환 성질과 유한성을 만�
 
 첫째, $\kappa$ 범주적이면 $T$ 가 $\omega$ 안정($\omega$-stable)이다. [안정 이론](stable-theories.md)에서 $\omega$ 안정은 가산 매개변수 집합 위의 타입(type)이 가산 개뿐이라는 조건이다. 이 조건이 깨지면 어떤 가산 집합 위의 타입을 비가산 개 실현하는 크기 $\kappa$ 모형이 생긴다. 한편 식별 불가능한 원소열로 만든 Ehrenfeucht–Mostowski 모형(Ehrenfeucht–Mostowski model)은 가산 부분집합마다 타입을 가산 개만 실현한다. 두 모형은 동형이 아니다.[^4]
 
-둘째, $\omega$ 안정 이론의 모든 모형에는 최소인 정의 가능 집합이 있다.[^5]
+둘째, $\omega$ 안정 이론의 모든 모형에는 최소인 정의 가능 집합이 있다.[^5] Morley 위수(Morley rank)와 Morley 정도(Morley degree)로 말하면, 무한 정의 가능 집합 가운데 Morley 위수가 가장 작고 Morley 정도가 $1$ 인 것을 고르면 그것이 최소 집합이다.
 
-셋째, $\kappa$ 범주적이면 Vaughtian 쌍이 없고, Vaughtian 쌍이 없으면 최소 집합은 모두 강최소다.[^5] Vaughtian 쌍이 있으면 첫째 단계의 $\omega$ 안정성을 써서, 크기가 $\kappa$ 이고 $\varphi$ 가 정의하는 집합은 가산인 모형을 만들 수 있다.[^4] 이 모형은 $\varphi$ 가 정의하는 집합의 크기도 $\kappa$ 인 모형과 동형이 아니므로 $\kappa$ 범주성에 어긋난다. $\kappa=\aleph_1$ 일 때는 Vaught 의 두 기수 정리(two-cardinal theorem)만으로 충분하다. 마지막으로 차원이 같은 두 강최소 집합 사이에는 전단사 부분 기본 사상이 있고,[^5] 이 사상이 두 모형의 동형으로 늘어난다. 비가산 $\lambda$ 에서 그 차원은 $\lambda$ 로 강제되므로 크기 $\lambda$ 인 모형은 하나다.
+셋째, $\kappa$ 범주적이면 Vaughtian 쌍이 없고, Vaughtian 쌍이 없으면 최소 집합은 모두 강최소다.[^5] Vaughtian 쌍이 있으면 첫째 단계의 $\omega$ 안정성을 써서, 크기가 $\kappa$ 이고 $\varphi$ 가 정의하는 집합은 가산인 모형을 만들 수 있다.[^4] 이 모형은 $\varphi$ 가 정의하는 집합의 크기도 $\kappa$ 인 모형과 동형이 아니므로 $\kappa$ 범주성에 어긋난다. $\kappa=\aleph_1$ 일 때는 Vaught 의 두 기수 정리(two-cardinal theorem)만으로 충분하다. 마지막으로 두 모형이 같은 매개변수 집합을 품고, 같은 강최소 논리식이 두 모형 안에 정의하는 집합의 차원이 같으면 두 집합 사이에 전단사 부분 기본 사상이 있다.[^5] Vaughtian 쌍이 없으므로 이 사상을 두 모형 사이의 동형사상으로 확장할 수 있다. 비가산 $\lambda$ 에서 그 차원은 $\lambda$ 로 강제되므로 크기 $\lambda$ 인 모형은 하나다.
 
 ## Baldwin–Lachlan 판정
 
 Baldwin–Lachlan 정리(Baldwin–Lachlan theorem)는 무한 모형을 갖는 가산 언어의 완전 이론 $T$ 가 비가산 범주적인 것과, $T$ 가 $\omega$ 안정이고 Vaughtian 쌍이 없는 것이 같다는 정리다.[^2]
 
-이로부터 $T$ 가 비가산 범주적이면 $T$ 의 가산 모형은 동형을 빼고 $1$ 개이거나 $\aleph_0$ 개다. 가산 모형은 강최소 집합 위의 차원으로 갈린다. 가능한 차원은 어떤 $d_0$ ($0\le d_0\le\aleph_0$) 이상 $\aleph_0$ 이하의 값 전부다.[^4] 그래서 $d_0$ 가 유한이면 가산 모형이 $\aleph_0$ 개, $d_0=\aleph_0$ 이면 $1$ 개다. $\mathrm{ACF}\_0$ 는 $\aleph_0$ 개, 무한 집합의 이론은 $1$ 개다.
+이로부터 $T$ 가 비가산 범주적이면 $T$ 의 가산 모형은 동형을 빼고 $1$ 개이거나 $\aleph_0$ 개다.[^4] 가산 모형은 강최소 집합 위의 차원으로 갈린다. $T$ 자체가 강최소인 경우에는 모형의 차원으로 나오는 값이 어떤 $d_0$ ($0\le d_0\le\aleph_0$) 이상의 기수 전부이고,[^4] 가산 모형의 차원은 $d_0$ 이상 $\aleph_0$ 이하의 값 전부다. 그래서 $d_0$ 가 유한이면 가산 모형이 $\aleph_0$ 개, $d_0=\aleph_0$ 이면 $1$ 개다. $\mathrm{ACF}\_0$ 는 $\aleph_0$ 개, 무한 집합의 이론은 $1$ 개다.
 
 ## Vaught 추측
 
@@ -66,7 +66,7 @@ Baldwin–Lachlan 정리(Baldwin–Lachlan theorem)는 무한 모형을 갖는 �
 
 - 비가산 범주적 이론의 예. 표수가 고정된 대수적으로 닫힌 체, 가산 체 위의 무한 차원 벡터공간, 나누어지는 꼬임 없는 아벨군(divisible torsion-free abelian group), 상등만 갖춘 무한 집합이 비가산 범주적이다. 넷 모두 모형이 강최소 집합 위의 차원으로 정해진다. 그 차원은 체에서는 초월차수, 벡터공간과 나누어지는 꼬임 없는 아벨군에서는 선형 차원, 무한 집합에서는 집합의 크기다.
 - $\mathrm{ACF}\_p$ 의 모형 판정. 소수 $p$ 에 대해 두 대수적으로 닫힌 체는 표수와 초월차수가 같으면 동형이다. 그래서 $\mathrm{ACF}\_p$ 는 비가산 범주적이다. [Ax–Grothendieck 정리](ax-grothendieck.md)의 증명은 $\mathrm{ACF}\_p$ 와 $\mathrm{ACF}\_0$ 의 완전성과 콤팩트성 정리로 [유한체](finite-fields.md)의 대수적 폐포에서 [복소수체](complex-numbers.md)로 진술을 옮긴다.
-- 안정성 스펙트럼. 증명 첫 단계는 타입 개수로 이론을 가르고, 그 기준을 모든 기수로 넓힌 것이 안정 이론의 안정성 스펙트럼(stability spectrum)이다.
+- 안정성 스펙트럼. 안정 이론의 안정성 스펙트럼(stability spectrum)은 증명 첫 단계가 쓴 타입 개수의 기준을 가산 집합에서 모든 기수의 집합으로 넓힌 것이다.
 - 강최소 집합의 조합기하. 강최소 집합 위의 대수적 폐포는 프리기하(pregeometry)를 이룬다. 자명한 기하, 벡터공간의 기하, 대수적으로 닫힌 체의 기하가 기본 예이고, 이 셋이 전부인지를 묻는 것이 [Zilber 삼분법](zilber-trichotomy.md)이다.
 
 [^1]: M. Morley, "Categoricity in power", *Trans. Amer. Math. Soc.* **114** (1965), 514–538, DOI 10.1090/S0002-9947-1965-0175782-0. 교재 서술은 D. Marker, *Model Theory: An Introduction*, Springer (2002), ISBN 978-0-387-98760-6, 6.1절 "Uncountably Categorical Theories".

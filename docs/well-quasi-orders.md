@@ -46,13 +46,13 @@ $Q$ 의 유한 수열이나 무한 수열 $x\_1,x\_2,\dots$ 에 $i\lt j$ 이고 
 
 증명의 요지. 무한 수열 $(a\_i,b\_i)$ 에서 동치 조건 3 으로 $a$ 가 줄지 않는 무한 부분수열을 고르고, 그 안에서 $b$ 가 줄지 않는 무한 부분수열을 다시 고른다. 고른 부분수열에서는 앞 항이 뒤 항보다 두 성분 모두 작거나 같으므로, 그 첫 두 항이 좋은 쌍을 이룬다.
 
-$\mathbb N$ 에 이 정리를 $d-1$ 번 쓰면 $\mathbb N^d$ 가 정렬 준순서라는 Dickson 보조정리(Dickson's lemma)가 나온다.[^5] [벡터 덧셈 계](vector-addition-systems.md)의 도달 가능한 상태를 덮는 Karp–Miller 나무(Karp–Miller tree)는 Karp 와 Miller 가 도입했다.[^6]
+$\mathbb N$ 에 이 정리를 $d-1$ 번 쓰면 $\mathbb N^d$ 가 정렬 준순서라는 Dickson 보조정리(Dickson's lemma)가 나온다.[^5] [벡터 덧셈 계](vector-addition-systems.md)의 도달 가능한 상태를 덮는 Karp–Miller 나무(Karp–Miller tree)는 Karp 와 Miller 가 도입했다.[^6] 이 나무의 가지에서 앞 상태 이상인 상태가 나오면 늘어난 좌표를 $\omega$ 로 바꾸고 그 가지를 멈추는데, 무한한 가지에는 Dickson 보조정리에 따라 그런 쌍이 반드시 나오므로 [König 보조정리](konig-lemma.md)와 함께 나무가 유한하다.
 
 ## Higman 보조정리
 
 유한 집합 $\Sigma$ 의 글자로 된 유한 단어 전체를 $\Sigma^\ast$ 라 한다. 단어 $u$ 의 각 글자를 $v$ 의 같은 글자에 하나씩, 서로 다른 자리로, 왼쪽에서 오른쪽 순서를 지키며 대응시킬 수 있으면, $u$ 를 $v$ 의 부분열(subsequence)이라 하고 $u\preceq v$ 로 적는다. 곧 $u$ 는 $v$ 에서 글자 몇 개를 지워 얻는 단어다. $\Sigma=\lbrace a,b\rbrace$ 에서 $ab\preceq bab$ 이고 $ba\not\preceq aab$ 다.
 
-정리. $(\Sigma^\ast,\preceq)$ 는 정렬 준순서다. 이것이 **Higman 보조정리(Higman's lemma)** 다. $\Sigma$ 에 정렬 준순서 $\le$ 가 있으면, $u$ 의 각 글자를 순서를 지키며 $v$ 의 서로 다른 자리에 있는 그 글자 이상인 글자에 대응시킬 수 있을 때 $u\preceq v$ 로 정한다. 이 순서로도 $\Sigma^\ast$ 는 정렬 준순서다[^1].
+정리. $(\Sigma^\ast,\preceq)$ 는 정렬 준순서다. 이것이 **Higman 보조정리(Higman's lemma)** 다. $\Sigma$ 가 유한 집합이 아니어도 정렬 준순서 $\le$ 를 가지면, $u$ 의 각 글자를 순서를 지키며 $v$ 의 서로 다른 자리에 있는 그 글자 이상인 글자에 대응시킬 수 있을 때 $u\preceq v$ 로 정한다. 이 순서로도 $\Sigma^\ast$ 는 정렬 준순서다[^1].
 
 증명의 요지. Nash-Williams 의 최소 나쁜 수열(minimal bad sequence) 논증을 쓴다[^2]. 무한 나쁜 수열이 있다고 하자. $w\_1$ 은 무한 나쁜 수열의 첫 항이 될 수 있는 가장 짧은 단어이고, $w\_2$ 는 $w\_1,w\_2$ 로 시작하는 무한 나쁜 수열이 있는 가장 짧은 단어다. 이렇게 차례로 고른다. 이 $w\_1,w\_2,\dots$ 는 어느 앞부분도 나쁜 수열로 이어지므로 그 자체가 나쁜 수열이다. 빈 단어는 모든 단어의 부분열이라 무한 나쁜 수열의 항이 될 수 없다. 그래서 $w\_i$ 를 첫 글자 $a\_i$ 와 나머지 $v\_i$ 로 나눈다. 글자는 유한 개이므로 $i\_1\lt i\_2\lt\cdots$ 이고 $a\_{i\_1}=a\_{i\_2}=\cdots$ 인 무한 부분수열이 있다.
 
@@ -70,14 +70,14 @@ $x\in U$ 가 $U$ 의 극소 원소(minimal element)라는 것은, $y\in U$ 이�
 
 ## Kruskal 나무 정리
 
-뿌리 있는 유한 나무 사이에, 두 마디의 가장 가까운 공통 조상(least common ancestor)을 그 상들의 가장 가까운 공통 조상으로 보내는 단사 사상(injective map)이 있으면, 앞 나무가 뒤 나무에 매장된다(embeds)고 한다. 유한 나무 전체가 이 매장 관계에 대해 정렬 준순서라는 정리가 [Kruskal 나무 정리](kruskal-tree-theorem.md)(Kruskal's tree theorem)다[^3]. Nash-Williams 는 Higman 보조정리와 최소 나쁜 수열 논증을 함께 써서 더 짧은 증명을 냈다[^2]. 유한 그래프 전체가 [그래프 마이너](graph-minors.md) 관계에 대해 정렬 준순서라는 Robertson–Seymour 정리(Robertson–Seymour theorem)는, Kruskal 나무 정리의 결론을 나무에서 그래프로 넓힌 결과다[^7].
+뿌리 있는 유한 나무 사이에, 두 마디의 가장 가까운 공통 조상(least common ancestor)을 그 상들의 가장 가까운 공통 조상으로 보내는 단사 사상(injective map)이 있으면, 앞 나무가 뒤 나무에 매장된다(embeds)고 한다. 유한 나무 전체가 이 매장 관계에 대해 정렬 준순서라는 정리가 [Kruskal 나무 정리](kruskal-tree-theorem.md)(Kruskal's tree theorem)다[^3]. Nash-Williams 는 정렬 준순서의 곱과 유한 부분집합에 관한 보조정리에 최소 나쁜 수열 논증을 더해 더 짧은 증명을 냈다[^2]. Robertson–Seymour 정리(Robertson–Seymour theorem)는 유한 그래프 전체가 [그래프 마이너](graph-minors.md) 관계에 대해 정렬 준순서라는 정리다[^7]. 매장 관계와 마이너 관계는 다른 순서여서, 두 정리는 서로를 포함하지 않는다.
 
 # 활용
 
-- 전이 시스템의 덮개 가능성(coverability). 상태 집합에 정렬 준순서 $\le$ 가 있다고 하자. $s\le s'$ 이고 $s$ 에서 한 번에 $t$ 로 갈 수 있으면 $s'$ 에서 몇 번 만에 $t\le t'$ 인 $t'$ 로 갈 수 있을 때, 이 시스템을 잘 구조화된 전이 시스템(well-structured transition system)이라 한다. 목표 상태들의 위 닫힘에서 시작해, 한 번에 그 집합으로 들어오는 상태를 거듭 더한다. 각 단계의 집합은 위로 닫혀 있으므로 이 증가열은 유한 번 뒤에 멈춘다. 위로 닫힌 집합으로 한 번에 들어오는 상태들의 극소 원소를 계산할 수 있으면, 이 계산이 덮개 가능성을 판정한다[^4]. 벡터 덧셈 계와, 메시지를 잃을 수 있는 통신 채널 시스템(lossy channel system)이 이 꼴이다.
+- 전이 시스템의 덮개 가능성(coverability). 상태 집합에 정렬 준순서 $\le$ 가 있다고 하자. $s\le s'$ 이고 $s$ 에서 한 번에 $t$ 로 갈 수 있으면 $s'$ 에서 몇 번 만에 $t\le t'$ 인 $t'$ 로 갈 수 있을 때, 이 시스템을 잘 구조화된 전이 시스템(well-structured transition system)이라 한다. 목표 상태들의 위 닫힘에서 시작해, 한 번에 그 집합으로 들어오는 상태를 거듭 더한다. 각 단계의 집합은 위로 닫혀 있으므로 이 증가열은 유한 번 뒤에 멈춘다. 순서 $\le$ 가 판정 가능하고 위로 닫힌 집합으로 한 번에 들어오는 상태들의 극소 원소를 계산할 수 있으면, 이 계산이 덮개 가능성을 판정한다[^4]. 벡터 덧셈 계와, 메시지를 잃을 수 있는 통신 채널 시스템(lossy channel system)이 이 꼴이다.
 - 금지 마이너(forbidden minor). 마이너에 대해 닫힌 그래프 성질은 위로 닫힌 집합의 여집합이므로, 유한 기저 정리와 Robertson–Seymour 정리에 따라 금지 마이너 유한 개로 정의된다.
 - 종료 증명. 항 다시 쓰기(term rewriting)에서, 문맥과 대입에 대해 닫힌 순서로 보아 규칙마다 왼쪽 항이 오른쪽 항보다 크면 다시 쓰기는 무한히 이어지지 않는다. 그런 순서 가운데 부분항 관계를 포함하는 것을 단순화 순서(simplification ordering)라 한다. 함수 기호가 유한 개이면 단순화 순서에 무한 감소열이 없다는 것이 Kruskal 나무 정리로 증명된다[^8].
-- 증명론적 강도(proof-theoretic strength). Kruskal 나무 정리는 라벨 없는 나무에 대해서도 [역수학](reverse-mathematics.md)의 체계 ATR₀(arithmetical transfinite recursion)에서 증명되지 않는다는 것을 Friedman 이 보였다. 증명은 Simpson 이 정리했다.
+- 증명론적 강도(proof-theoretic strength). Kruskal 나무 정리는 라벨 없는 나무에 대해서도 [역수학](reverse-mathematics.md)의 체계 ATR₀(arithmetical transfinite recursion)에서 증명되지 않는다는 것을 Friedman 이 보였고, S. G. Simpson 이 그 증명을 논문으로 출판했다[^9].
 
 [^1]: G. Higman, "Ordering by divisibility in abstract algebras", Proceedings of the London Mathematical Society (3) 2 (1952), 326–336, doi:10.1112/plms/s3-2.1.326.
 [^2]: C. St. J. A. Nash-Williams, "On well-quasi-ordering finite trees", Proceedings of the Cambridge Philosophical Society 59 (1963), 833–835, doi:10.1017/S0305004100003844.
@@ -87,6 +87,7 @@ $x\in U$ 가 $U$ 의 극소 원소(minimal element)라는 것은, $y\in U$ 이�
 [^6]: R. M. Karp, R. E. Miller, "Parallel program schemata", Journal of Computer and System Sciences 3 (1969), 147–195, doi:10.1016/S0022-0000(69)80011-5.
 [^7]: N. Robertson, P. D. Seymour, "Graph Minors. XX. Wagner's conjecture", Journal of Combinatorial Theory, Series B 92 (2004), 325–357, doi:10.1016/j.jctb.2004.08.001.
 [^8]: N. Dershowitz, "Orderings for term-rewriting systems", Theoretical Computer Science 17 (1982), 279–301, doi:10.1016/0304-3975(82)90026-3.
+[^9]: S. G. Simpson, "Nonprovability of certain combinatorial properties of finite trees", in L. A. Harrington 외 엮음, Harvey Friedman's Research on the Foundations of Mathematics, Studies in Logic and the Foundations of Mathematics, North-Holland (1985), 87–117.
 
 # 연관 문서
 

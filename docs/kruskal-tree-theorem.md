@@ -68,13 +68,13 @@ $\mathrm{TREE}(1)=1$ 이다. 첫 나무가 마디 하나뿐이고 그 마디는 
 
 # 활용
 
-- 항 다시 쓰기(term rewriting)의 종료. 함수 기호가 유한 개이면, 부분항보다 크고 문맥 안에서 순서가 보존되는 단순화 순서(simplification ordering)에는 Kruskal 정리로 무한 감소열이 없다.[^5] 그래서 규칙마다 왼쪽 항이 오른쪽 항보다 큰 단순화 순서가 있으면 다시 쓰기가 끝난다.
-- [그래프 마이너](graph-minors.md). Robertson–Seymour 정리는 유한 그래프가 마이너 관계로 정렬 준순서라는 정리다. 그 증명의 한 단계는 [나무폭](treewidth.md)이 유계인 그래프들이 마이너 관계로 정렬 준순서라는 것이고, 이는 Kruskal 정리를 강화한 것이다.[^6]
-- 역수학. [Paris–Harrington 정리](paris-harrington.md)는 증명론적 서수가 $\varepsilon_0$ 인 Peano 산술(Peano arithmetic, PA)에서 증명되지 않는 유한 조합론 진술이다. Kruskal 정리의 유한판은 증명론적 서수가 $\Gamma_0$ 이어서 PA 보다 강한 $\mathrm{ATR}\_0$ 에서도 증명되지 않는다.
+- 항 다시 쓰기(term rewriting)의 종료. 함수 기호가 유한 개이면, 부분항보다 크고 문맥 안에서 순서가 보존되는 단순화 순서(simplification ordering)에는 Kruskal 정리로 무한 감소열이 없다.[^5] 항을 함수 기호가 이름인 나무로 보면, 단순화 순서는 한 항이 다른 항에 매장되면 매장된 쪽을 작게 두는 순서여서 Kruskal 정리가 그대로 쓰인다. 그래서 규칙마다 왼쪽 항이 오른쪽 항보다 큰 단순화 순서가 있으면 다시 쓰기가 끝난다. 재귀 경로 순서(recursive path ordering)가 이런 순서의 예다.
+- [그래프 마이너](graph-minors.md). Robertson–Seymour 정리는 유한 그래프가 마이너 관계로 정렬 준순서라는 정리다. 그 증명의 한 단계로 Robertson 과 Seymour 는 [나무폭](treewidth.md)이 유계인 그래프들이 마이너 관계로 정렬 준순서임을 보이고, 이것으로 첫 그래프가 평면 그래프인 열에서 Wagner 추측을 얻는다. 두 저자는 이 결과를 Kruskal 의 결과를 강화한 것이라 적는다.[^6] 마이너 관계는 Kruskal 정리의 매장보다 약한 순서여서, 마이너의 정렬 준순서가 Kruskal 정리를 포함하지는 않는다.
+- 역수학. [Paris–Harrington 정리](paris-harrington.md)는 증명론적 서수가 $\varepsilon_0$ 인 Peano 산술(Peano arithmetic, PA)에서 증명되지 않는 유한 조합론 진술이다. $\mathrm{ATR}\_0$ 은 증명론적 서수가 $\Gamma_0$ 이어서 PA 보다 강한데, Kruskal 정리의 유한판은 $\mathrm{ATR}\_0$ 에서도 증명되지 않는다.
 
 [^1]: J. B. Kruskal, "Well-quasi-ordering, the tree theorem, and Vazsonyi's conjecture", Transactions of the American Mathematical Society 95 (1960), 210–225, DOI 10.1090/S0002-9947-1960-0111704-1.
 [^2]: C. St. J. A. Nash-Williams, "On well-quasi-ordering finite trees", Proceedings of the Cambridge Philosophical Society 59 (1963), 833–835, DOI 10.1017/S0305004100003844.
-[^3]: S. G. Simpson, "Nonprovability of certain combinatorial properties of finite trees", in L. A. Harrington 외 엮음, Harvey Friedman's Research on the Foundations of Mathematics, Studies in Logic and the Foundations of Mathematics, North-Holland (1985), 87–117, Theorem 1.8.
+[^3]: S. G. Simpson, "Nonprovability of certain combinatorial properties of finite trees", in L. A. Harrington 외 엮음, Harvey Friedman's Research on the Foundations of Mathematics, Studies in Logic and the Foundations of Mathematics, North-Holland (1985), 87–117.
 [^4]: TREE Function, Wolfram MathWorld, https://mathworld.wolfram.com/TREEFunction.html
 [^5]: N. Dershowitz, "Orderings for term-rewriting systems", Theoretical Computer Science 17 (1982), 279–301, DOI 10.1016/0304-3975(82)90026-3.
 [^6]: N. Robertson, P. D. Seymour, "Graph minors. IV. Tree-width and well-quasi-ordering", Journal of Combinatorial Theory, Series B 48 (1990), 227–254, DOI 10.1016/0095-8956(90)90120-O.
