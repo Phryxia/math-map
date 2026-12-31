@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 70 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 80 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -78,6 +78,16 @@
 | ordinals | 서수 정의의 반사 관계, α+β 왼쪽 단조성 반례, 정칙성 동치 조건, Burali-Forti 모순 근거, Gentzen 체계, 기수 정의 |
 | axiom-of-choice | 약한 형태 관계 바로잡음, 대수적 폐포는 AC 보다 약함, 정의 가능 정렬순서, 직관주의 서술(Diaconescu), 부분열 예 교체, Zorn 증명 극한 단계 |
 | borel-hierarchy | Polish 정의, Π⁰₁ 정의, 수렴점 집합 닫힌 안쪽, 가산 공간 예외, 사영 정의, 연속점 집합, Lusin 분리로 Suslin, Moschovakis 7B |
+| constructible-universe | Def(X) 식, 응축 보조정리 논증, 일반화 연속체 가설 증명, Scott 증명(가장 작은 측도 가능 기수), Jensen DOI |
+| continuum-hypothesis | 무모순성 조건, 강제 용어 정의, Gödel 1938 단락, ccc 와 Δ 체계, Easton 과 Silver, Woodin 두 논문 쪽수, 구조주의 문장 삭제 |
+| fast-growing-hierarchy | ε₀ 와 기본열, 단조성 단계, 증명 가능 전역 함수 정의, 증명론적 서수 바로잡음, Goodstein 과 PH 응용 |
+| forcing | 추이 모형 정의, 필터 세 조건, 표준 이름, 정의 가능성 증명, ctm 존재는 가정, A_ξ 논증, Coll 은 ccc 아님 |
+| boolean-valued-models | 완비 Boole 대수 절, 한정사 값, RO(P) 와 e(p) 귀납, 몫 모형 바로잡음, Bell 판과 ISBN |
+| goodstein-theorem | 밑 올리기 설명, 계수 오른쪽, α_n 정의, 단조성 논증, Cichon 독립성, PA 무모순성 문장을 ε₀ 초한귀납 동치로 교체 |
+| iterated-forcing | 이름과 확대 모형 원어, dom 조건, 극한 단계 조건과 순서, 두 단계 분해, ccc 귀납 증명, 2^ℵ1 = ℵ2 조건과 부기 함수, Shelah 판, Laver 논문 |
+| large-cardinals | 무모순성 강도 방향, 측도 가능 비가산과 κ 가법, 기본 매장 정의, Vκ 공리 확인 보완, Scott 와 Kunen 증명, Woodin 가정은 초콤팩트, Kunen ZF 미해결 |
+| determinacy | 열린 게임 환원 주장 바로잡음, Baire 공간 기저, 전략 정의역, 좋은 위치 증명 완성, Borel 결정성 절, 비결정 집합 구성, 귀결 출처 |
+| large-cardinal-hierarchy | 무모순성 비교를 불완전성으로, 초콤팩트 정의 바로잡음, 정상집합 예, 약콤팩트에서 Mahlo 반사, γ-강 논증, Silver 와 0♯, SCH 정의와 Gitik |
 
 ## 남긴 문제
 
