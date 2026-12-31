@@ -73,7 +73,7 @@ $f(n)\in S(n)$ 인 $n$ 이 유한 개뿐이면 $S$ 가 $f$ 를 **피한다(anti-
 
 [강제법](forcing.md)의 확장 모형이 **Sacks 성질(Sacks property)** 을 갖는다는 것은 새로 생긴 함수 $x\in\omega^\omega$ 마다 바닥 모형의 슬랄롬 $y$ 가 있어 모든 $n$ 에서 $x(n)\in y(n)$ 이고 $\lvert y(n)\rvert\le n$ 이라는 것이다[^4]. 크기 상한 $n$ 은 바닥 모형에 있는 무한대로 가는 함수 아무것으로 바꿔도 된다[^4].
 
-Laver 성질(Laver property)은 같은 결론을 바닥 모형의 함수 하나에 $\le^\ast$ 로 눌린 새 함수에만 요구한다. Laver 성질에 새 함수가 모두 바닥 모형 함수에 눌린다는 조건을 더하면 Sacks 성질과 동치다[^4]. Sacks 강제법의 확장에서는 새 실수가 모두 바닥 모형의 슬랄롬에 잡힌다[^4].
+Laver 성질(Laver property)은 같은 결론을 바닥 모형의 함수 하나에 $\le^\ast$ 로 눌린 새 함수에만 요구한다. Laver 성질에 새 함수가 모두 바닥 모형 함수에 눌린다는 조건을 더하면 Sacks 성질과 동치다[^4]. [Sacks 강제법](sacks-forcing.md)의 확장에서는 새 실수가 모두 바닥 모형의 슬랄롬에 잡힌다[^4].
 
 ## 일반화된 Baire 공간
 
@@ -93,6 +93,6 @@ $\omega$ 대신 셀 수 없는 기수 $\kappa$ 위의 함수 공간 $\kappa^\kap
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Sacks 강제법](sacks-forcing.md)
 
 #set_theory #measure_theory #logic

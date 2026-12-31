@@ -409,6 +409,7 @@ graph TD
 - [Marcinkiewicz 보간 정리](marcinkiewicz-interpolation.md): 약한 유형 추정 둘에서 그 사이 지수의 강한 추정
 - [Hardy–Littlewood 극대함수](hardy-littlewood-maximal-function.md): 공 평균의 상한, 약한 추정과 Lebesgue 미분 정리
   - [Kakeya 극대함수](kakeya-maximal-function.md): 방향마다 폭 δ 인 관 위의 평균의 최댓값, Kakeya 추측을 함의하는 극대 부등식과 평면의 Córdoba 정리, 제한 추측과의 관계
+    - [Wolff 의 머리빗 논법](hairbrush-argument.md): 한 관과 만나는 관들이 그 관을 품은 평면별로 나뉘어 평면 안에서 거의 겹치지 않는다는 셈, Besicovitch 집합의 차원 하한 (n+2)/2 와 덤불 논법의 (n+1)/2, 유한체판의 q^((n+2)/2) 하한
     - [Bochner–Riesz 평균](bochner-riesz-means.md): 공 밖의 주파수를 (1−|ξ|²)^δ 로 깎아 되돌리는 평균, 임계 지수 (n−1)/2, 공 곱셈자에 대한 Fefferman 정리, Bochner–Riesz 추측과 제한 추측
     - [다중선형 Kakeya 부등식](multilinear-kakeya.md): 방향이 서로 다른 관의 묶음 n 개가 함께 겹치는 양을 관의 개수의 1/(n−1) 제곱의 곱으로 누르는 부등식, 축에 평행한 경우의 Loomis–Whitney 부등식, Bennett–Carbery–Tao 의 Rᵋ 손실과 Guth 의 끝점, 이음점 문제, 분리 부등식과 다중선형 제한 추정. 해석학 개관의 Brascamp–Lieb 부등식을 먼저 읽는다
   - [Hardy–Littlewood–Sobolev 부등식](hardy-littlewood-sobolev-inequality.md): Riesz 퍼텐셜이 Lᵖ 에서 Lᵠ 로 유계라는 부등식, 핵을 가까운 조각과 먼 조각으로 가르는 Hedberg 증명과 Sobolev 매장

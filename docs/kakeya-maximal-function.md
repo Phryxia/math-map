@@ -58,7 +58,7 @@ $$
 
 ## 고차원의 부분 결과
 
-$n\ge 3$ 에서 Wolff 는 $p=(n+2)/2$ 인 $L^p$ 에서 추측의 부등식을 증명했고, 그 결과로 $\mathbb R^n$ 의 Besicovitch 집합의 Hausdorff 차원이 $(n+2)/2$ 이상이다.[^3] 증명은 한 관과 만나는 관들을 모은 머리빗 꼴(hairbrush)의 배치를 센다. $\mathbb R^3$ 의 Kakeya 집합의 Hausdorff 차원이 $3$ 이라는 것은 Wang 과 Zahl 이 증명했다.[^4]
+$n\ge 3$ 에서 Wolff 는 $p=(n+2)/2$ 인 $L^p$ 에서 추측의 부등식을 증명했고, 그 결과로 $\mathbb R^n$ 의 Besicovitch 집합의 Hausdorff 차원이 $(n+2)/2$ 이상이다.[^3] 증명은 [Wolff 의 머리빗 논법](hairbrush-argument.md)으로, 한 관과 만나는 관들을 모은 머리빗(hairbrush)의 배치를 센다. $\mathbb R^3$ 의 Kakeya 집합의 Hausdorff 차원이 $3$ 이라는 것은 Wang 과 Zahl 이 증명했다.[^4]
 
 # 활용
 
@@ -68,7 +68,7 @@ $n\ge 3$ 에서 Wolff 는 $p=(n+2)/2$ 인 $L^p$ 에서 추측의 부등식을 �
 
 [^1]: J. Bourgain, "Besicovitch type maximal operators and applications to Fourier analysis", *Geometric and Functional Analysis* 1 (1991), 147–187.
 [^2]: A. Córdoba, "The Kakeya maximal function and the spherical summation multipliers", *American Journal of Mathematics* 99 (1977), 1–22.
-[^3]: T. Wolff, "An improved bound for Kakeya type maximal functions", *Revista Matemática Iberoamericana* 11 (1995), 651–674.
+[^3]: T. Wolff, "An improved bound for Kakeya type maximal functions", *Revista Matemática Iberoamericana* 11 (1995), no. 3, 651–674, DOI 10.4171/RMI/188.
 [^4]: H. Wang, J. Zahl, "Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions", arXiv:2502.17655 (2025).
 [^5]: T. Tao, "The Bochner–Riesz conjecture implies the restriction conjecture", *Duke Mathematical Journal* 96 (1999), 363–375.
 
@@ -81,6 +81,7 @@ $n\ge 3$ 에서 Wolff 는 $p=(n+2)/2$ 인 $L^p$ 에서 추측의 부등식을 �
 
 ## 더 알아보기
 
+- [Wolff 의 머리빗 논법](hairbrush-argument.md)
 - [Bochner–Riesz 평균](bochner-riesz-means.md)
 - [다중선형 Kakeya 부등식](multilinear-kakeya.md)
 

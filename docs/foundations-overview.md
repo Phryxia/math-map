@@ -177,6 +177,7 @@ graph TD
 - [기수 불변량](cardinal-characteristics.md): 영집합과 제1범주 아이디얼의 네 기수, Cichoń 도표
   - [Borel 추측](borel-conjecture.md): 강 측도 영집합이 모두 가산인가, Laver 모형에서의 무모순성
   - [슬랄롬](slaloms.md): 영집합 아이디얼의 덧셈수와 공종수를 함수 잡기의 최소 크기로 다시 쓴다
+    - [Sacks 강제법](sacks-forcing.md): 완전 나무를 조건으로 실수 하나를 더하되 중간 모형이 없고, Sacks 성질로 Cohen 실수와 무작위 실수를 더하지 않으며, ω₂ 번 반복하면 연속체가 ℵ₂ 인데 Cichoń 도표의 기수가 모두 ℵ₁ 이다. 독립성과 강제법 갈래의 Laver 강제법을 먼저 읽는다
 - [Erdős–Sierpiński 쌍대성](erdos-sierpinski-duality.md): 연속체 가설 아래에서 두 아이디얼을 맞바꾸는 대합
 - [Luzin 집합과 Sierpiński 집합](luzin-sierpinski-sets.md): 한쪽 뜻으로만 작은 비가산 집합, 연속체 가설 아래의 구성
 

@@ -72,7 +72,7 @@ Laver 의 정리로, $X\subseteq\mathbb R$ 가 $V$ 의 비가산 집합이면 $V
 
 - Borel 추측의 무모순성: [연속체 가설](continuum-hypothesis.md)이 성립하는 모형에서 $\mathbb L$ 을 가산지지로 $\omega\_2$ 번 반복하면 모든 강 측도 영집합이 가산인 모형이 나온다. Borel 추측의 Laver 모형이 그 구성이다.
 - 기수 불변량: Laver 모형에서는 지배 실수가 단계마다 더해지는데 Laver 성질 때문에 Cohen 실수는 더해지지 않는다. 그래서 유계 수 쪽 불변량과 제1범주에 관한 불변량을 서로 다른 값으로 떼어 놓는 데 쓰인다.
-- 나무 강제법(tree forcing)의 본보기: 조건을 나무로 두고 분기 조건을 바꾸면 Sacks 강제법(Sacks forcing) 같은 다른 나무 강제법이 된다. 융합 논법은 그 모두에서 쓰인다.
+- 나무 강제법(tree forcing)의 본보기: 조건을 나무로 두고 분기 조건을 바꾸면 [Sacks 강제법](sacks-forcing.md) 같은 다른 나무 강제법이 된다. 융합 논법은 그 모두에서 쓰인다.
 
 [^1]: R. Laver, *On the consistency of Borel's conjecture*, Acta Math. **137** (1976), 151–169, DOI 10.1007/BF02392416.
 [^2]: T. Bartoszyński, H. Judah, *Set Theory: On the Structure of the Real Line*, A K Peters, 1995, ISBN 978-1-56881-044-7, 7 장.
@@ -88,5 +88,6 @@ Laver 의 정리로, $X\subseteq\mathbb R$ 가 $V$ 의 비가산 집합이면 $V
 ## 더 알아보기
 
 - [Borel 추측](borel-conjecture.md)
+- [Sacks 강제법](sacks-forcing.md)
 
 #set_theory #logic #foundations #measure_theory
