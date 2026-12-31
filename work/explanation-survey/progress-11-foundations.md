@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 60 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 70 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -68,6 +68,16 @@
 | ax-grothendieck | F̄₅ 의 계승 지수 사슬, 표수 p 는 F̄_p 에서 보이고 완전성으로 넓힘, 특성 0 이전 원리 증명, Jacobian 추측과 Rudin, Chevalley 정리 관계, 차수 2 이상 비단사 증명, 계수 개수 |
 | order-polytope | 꼭짓점 증명의 값 범위와 볼록 껍질, 단체 덮기, 순서 다항식이 다항식인 이유, 사슬 다면체와 Stanley 전단사, #P 근사 출처, 혼합부피 진술, DOI |
 | o-minimality | 준해석적 집합을 대역적으로(Denef–van den Dries), 셀 분해 정의와 증명 개요, 정의 가능 연결, 끝점 없는 조밀 순서, 차원 4장, Pila–Wilkie 와 Pillay 서술과 출처 |
+| pila-wilkie-theorem | 직선 담기 오류(무리 기울기), 매개변수화 조건, 초곡면 교차 귀납 고침, Masser 하한, 2^(p/q) 무리성, 39개, DOI 넷 |
+| stanley-inequality | 반대 포함 증명을 직접 적음, 단봉성 서술, Alexandrov–Fenchel 대입, 계수 비교 근거, 순서 다면체 정의, Ma–Shenfeld |
+| weak-konig-lemma | 앞부분 정의, 저차 모형 구성, 보존성 정의와 Friedman/Harrington 귀속, Hilbert 프로그램(Tait, Simpson 1988), RCA0/ACA0 풀이 |
+| well-quasi-orders | 무한 수열로 정의, 부분열 같은 글자 조건, 최소 나쁜 수열 단계, 유한 기저 증명, WSTS 정의, 단순화 순서 조건, DOI 여덟 |
+| kruskal-tree-theorem | 놀이 길이 다섯과 천, 최소 나쁜 수열 첨자, Higman 곱, TREE 같음 비교와 TREE(2), ATR0 서수 Γ0, 나무폭 링크 |
+| banach-tarski | 회전 귀납을 점의 상으로, 빈 낱말 분할, D 흡수 회전 조건, 적어도 하나 비가측, Tarski 와 Banach 측도 조건, Hahn–Banach 로 충분 |
+| zfc-axioms | 순서쌍 짝 세 번, 곱집합에 합집합, 분리를 치환에서, 독립성 조건, 분리/치환 공리꼴 용어, 공리식 묶인 변수, 귀납적 집합 정의 |
+| ordinals | 서수 정의의 반사 관계, α+β 왼쪽 단조성 반례, 정칙성 동치 조건, Burali-Forti 모순 근거, Gentzen 체계, 기수 정의 |
+| axiom-of-choice | 약한 형태 관계 바로잡음, 대수적 폐포는 AC 보다 약함, 정의 가능 정렬순서, 직관주의 서술(Diaconescu), 부분열 예 교체, Zorn 증명 극한 단계 |
+| borel-hierarchy | Polish 정의, Π⁰₁ 정의, 수렴점 집합 닫힌 안쪽, 가산 공간 예외, 사영 정의, 연속점 집합, Lusin 분리로 Suslin, Moschovakis 7B |
 
 ## 남긴 문제
 
