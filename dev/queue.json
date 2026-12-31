@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T05:34:02.170Z",
-  "nextSeq": 3815,
+  "savedAt": "2026-12-31T09:50:03.146Z",
+  "nextSeq": 3816,
   "items": [
     {
       "id": "ca47a1a3",
@@ -530,6 +530,14 @@
       "note": "2026-12-12 확인: 분수 Brown 운동(fractional Brownian motion)이 문서 10 개에서 언급되고 self-similar-processes:27 의 절로만 있다. hermite-processes, breuer-major-theorem, fourth-moment-theorem, rosenblatt-process, semimartingales 가 그 성질(Mandelbrot–Van Ness 표현, 증분 공분산, H 에 따른 2차 변동, semimartingale 이 아닌 것)을 쓴다. 별도 문서로 떼면 이 문서들의 부모로 둘 수 있고, 거친 변동성 모형(rough volatility, Gatheral–Jaisson–Rosenbaum 2018)의 부모가 된다.",
       "createdAt": "2026-12-12T05:00:33.597Z",
       "seq": 3795
+    },
+    {
+      "id": "4774f79e",
+      "title": "projective-hierarchy 와 determinacy 의 결정성 귀결 표현 맞추기",
+      "priority": 50,
+      "note": "130칸 보수에서 determinacy 의 사영 결정성 귀결을 Wikipedia PD 항목대로 고쳤다. projective-hierarchy 의 같은 서술과 Martin 1975 각주가 이와 맞는지 확인",
+      "createdAt": "2026-12-31T09:50:03.051Z",
+      "seq": 3815
     },
     {
       "id": "49cf7fa3",
