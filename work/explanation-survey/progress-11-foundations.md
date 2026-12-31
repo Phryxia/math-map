@@ -1,6 +1,6 @@
 # 진행 11-foundations
 
-상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 90 / 101.
+상태: 진행 중(코디네이터 신호마다 10개씩). 끝낸 문서 100 / 101.
 
 순서는 `node dev/graph.mjs topo` 에서 이 묶음 문서만 뽑은 순서다. batch-11 목록 파일은 가나다순이라 그대로 쓰지 않는다. GitHub 렌더 검사는 돌리지 않는다.
 
@@ -98,6 +98,16 @@
 | erdos-sierpinski-duality | 조밀한 곳 없는 집합 용어 통일, 분해의 Baire 단계, 증명 흐름 세 단계, 쌍대성 원리 범위 제한, Oxtoby 19장과 20장 |
 | luzin-sierpinski-sets | 열거를 제1범주 F_σ 집합으로, 서로 다른 점 고르기, Sierpiński 집합은 비가측으로 바로잡음, 쌍대 사상 정의, Sierpiński 1928 귀속 |
 | structural-set-theory | 불합격 판정으로 다시 씀, von Neumann 과 Zermelo 예, ETCS 열 공리, 일가성 정의와 2 의 맞바꿈, BZC 세기, 배중률과 입방체 타입 이론 출처 |
+| surreal-numbers | 1+½ 단계, ≤ 정의를 예 앞으로, 0≤0 과 {−1∣1}=0 확인, 진모임 매장 단서, 탄생일 ω 에 ω 와 ε, ⅓ 근사열, 1+ω 와 ω+1 대비, 게임 절 바로잡음 |
+| suslin-problem | 상한 조건, 나무 용어 정의, 선과 나무의 왕복 구성 바로잡음, ◇ 와 MA(ℵ₁) 정의, 독립성과 CH 관계 바로잡음, Whitehead 와 Aronszajn 귀속 |
+| weak-choice-principles | 원어 병기, DC 예를 관계로, DC 에서 가산 선택 유도, 함의 절 출처, DC 가 UL 을 함의하지 않음, Banach–Tarski 를 UL 행으로 |
+| zilber-trichotomy | 강최소와 acl 정의, 잘못된 교차 증명 삭제, 삼분 진술을 출처대로, Hrushovski 반례와 Zariski 기하 바로잡음, 활용 다시 씀 |
+| differentially-closed-fields | 정의를 해 하나로, 공리 출처, 미분 폐포와 소모형, 최소성 귀속, 삼분과 비직교 정의, Painlevé 바로잡음, 안 쓰는 각주 삭제 |
+| group-configuration | acl 과 해석 가능으로, 독립 정의, 범위를 유한 Morley 위수로, 군의 해석 귀속, 증명 다시 씀, 체 배치의 위수 바로잡음 |
+| strongly-minimal-groups | Reineke 귀속과 증명 개요, 켤레류 지표 논증 바로잡음, acl 과 독립 정의, Hrushovski–Pillay 진술, 예의 위수 구분 |
+| groups-of-finite-morley-rank | 위수와 지표 정의, 정도 공식, 내림 사슬 조건 출처, 불가분 원어, 대수적 닫힘 다섯 단계, 작은 위수 분류와 네 유형 바로잡음 |
+| bad-groups | 정의가 문헌마다 다름을 밝힘, PSL₂ 정의, B 가 멱영 아님 단계, 잘못된 덮개 논증 삭제, 대합과 유형 바로잡음, 2n+1 결과를 Wagner 로, Frécon 증명 개요, 위수 4 |
+| zilber-indecomposability | 회전 예를 틀 밖 비유로, 원어 병기, 정도 주장 바로잡음, 진술에 역원 넣음, 안정자 단계 출처로 넘김, K=H, 교환자 규약, 나쁜 군 활용 바로잡음 |
 
 ## 남긴 문제
 
