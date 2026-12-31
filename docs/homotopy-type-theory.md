@@ -102,7 +102,7 @@ $S^1$ 은 점 $\mathrm{base}$ 와 경로 $\mathrm{loop}\colon \mathrm{base}=\mat
 
 - **구조의 불변성.** 동형인 두 구조는 일가성으로 같아지므로 한쪽에서 증명한 성질이 다른 쪽으로 그대로 옮겨 간다. 집합론 안에서 동형 사상을 따라 성질을 옮기는 작업을 생략한다.
 - **증명 보조기.** Agda 와 Coq 의 일가성 라이브러리가 이 체계로 수학을 형식화한다. 군, 환, 위상공간의 정의를 동형까지만 지정하고도 등식을 쓸 수 있다.
-- **합성 호모토피론.** [호모토피군](homotopy-groups.md)의 계산을 공간 없이 타입 이론 안에서 한다. [Freudenthal 매달기 정리](freudenthal-suspension.md)와 $\pi\_{n}(S^n)\cong\mathbb Z$ 도 이 방식으로 증명된다.
+- **[합성 호모토피론](synthetic-homotopy-theory.md).** [호모토피군](homotopy-groups.md)의 계산을 공간 없이 타입 이론 안에서 한다. [Freudenthal 매달기 정리](freudenthal-suspension.md)와 $\pi\_{n}(S^n)\cong\mathbb Z$ 도 이 방식으로 증명된다.
 - **계산 규칙으로서의 일가성.** [입방체 타입 이론](cubical-type-theory.md)은 구간 대상을 원시로 넣어 일가성을 공리가 아니라 계산되는 항으로 만든다. 공리로 둔 항은 계산 규칙이 없어, 자연수 타입의 닫힌 항이 수 하나로 계산된다는 표준성(canonicity)이 깨진다.
 
 [^2]: C. Kapulkin, P. L. Lumsdaine, "The simplicial model of univalent foundations (after Voevodsky)", Journal of the European Mathematical Society 23 (2021) — 단순집합 Kan 복합체 모형에서 일가성의 성립. https://arxiv.org/abs/1211.2851

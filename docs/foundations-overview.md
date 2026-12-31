@@ -125,6 +125,7 @@ graph TD
 - [호모토피 타입 이론](homotopy-type-theory.md): 등식의 증명을 경로로 읽고, 일가성 공리로 동치를 등식과 같은 것으로 삼는다
 - [고차 귀납 타입](higher-inductive-types.md): 점과 함께 경로를 생성자로 지정해 원과 구면, 절단, 집합 몫을 짓는다
   - [입방체 타입 이론](cubical-type-theory.md): 구간을 원시로 넣어 경로를 함수로 적고, 함수 외연성과 일가성을 정리로 얻는다
+  - [합성 호모토피론](synthetic-homotopy-theory.md): 타입을 공간으로 삼아 구면의 호모토피군, 매달기 정리, Blakers–Massey 정리를 증명한다
 
 ## 역수학
 
@@ -175,6 +176,7 @@ graph TD
 - [사영 계층](projective-hierarchy.md): 사영과 여집합을 번갈아 붙인 단계, 나무 표현과 유계 정리
 - [기수 불변량](cardinal-characteristics.md): 영집합과 제1범주 아이디얼의 네 기수, Cichoń 도표
   - [Borel 추측](borel-conjecture.md): 강 측도 영집합이 모두 가산인가, Laver 모형에서의 무모순성
+  - [슬랄롬](slaloms.md): 영집합 아이디얼의 덧셈수와 공종수를 함수 잡기의 최소 크기로 다시 쓴다
 - [Erdős–Sierpiński 쌍대성](erdos-sierpinski-duality.md): 연속체 가설 아래에서 두 아이디얼을 맞바꾸는 대합
 - [Luzin 집합과 Sierpiński 집합](luzin-sierpinski-sets.md): 한쪽 뜻으로만 작은 비가산 집합, 연속체 가설 아래의 구성
 

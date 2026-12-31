@@ -92,6 +92,7 @@ Whitehead 정리(Whitehead theorem)는 연결 [CW 복합체](cw-complexes.md)(CW
 
 - [Hurewicz 정리](hurewicz-theorem.md)
 - [Freudenthal 매달기 정리](freudenthal-suspension.md)
+- [합성 호모토피론](synthetic-homotopy-theory.md)
 
 ### 고차 범주
 

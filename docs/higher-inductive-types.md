@@ -85,7 +85,7 @@ $A$ 가 원소 둘인 타입 $\mathbf 2$ 이면 $\Sigma\mathbf 2$ 는 점 둘과
 # 활용
 
 - **수 체계의 구성.** 정수를 자연수 쌍의 집합 몫으로, 유리수를 정수 쌍의 집합 몫으로 짓는다. [실수](real-numbers.md)는 유리수와 Cauchy 근사의 극한을 생성자로 두는 고차 귀납-귀납 타입(higher inductive-inductive type)으로 짓는다. Cauchy 수열의 몫으로 지으면 완비성을 보이는 데 가산 선택이 필요한데, 이 구성은 그 가정 없이 Cauchy 완비성을 얻는다[^1].
-- **호모토피 군 계산.** 구면을 매달기로 짓고 [호모토피 군](homotopy-groups.md)을 $n$ 겹 루프 공간을 집합으로 절단한 것으로 정의하면, [Freudenthal 매달기 정리](freudenthal-suspension.md)를 타입 이론 안에서 증명한다. $n\ge 1$ 에서 $\pi\_{n}(S^n)\cong\mathbb Z$ 가 그 결과다.
+- **호모토피 군 계산.** 구면을 매달기로 짓고 [호모토피군](homotopy-groups.md)을 $n$ 겹 루프 공간을 집합으로 절단한 것으로 정의하면, [Freudenthal 매달기 정리](freudenthal-suspension.md)를 타입 이론 안에서 증명한다. 이런 계산을 모은 분야가 [합성 호모토피론](synthetic-homotopy-theory.md)이다. $n\ge 1$ 에서 $\pi\_{n}(S^n)\cong\mathbb Z$ 가 그 결과다.
 - **논리의 층위 분리.** 절단으로 명제 층위를 만들면 증거를 쥔 존재와 증거를 감춘 존재를 구별한다. 선택 공리와 배중률을 절단 층위에서만 가정하는 체계를 세울 수 있다.
 - **기하 대상의 정의.** 꼭짓점과 간선을 생성자로 주면 그래프의 기하적 실현이, 세포와 붙임 경로를 주면 [CW 복합체](cw-complexes.md)(CW complex, closure-finite weak topology)에 대응하는 타입이 나온다.
 
@@ -99,6 +99,6 @@ $A$ 가 원소 둘인 타입 $\mathbf 2$ 이면 $\Sigma\mathbf 2$ 는 점 둘과
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [합성 호모토피론](synthetic-homotopy-theory.md)
 
 #foundations #logic #algebraic_topology
