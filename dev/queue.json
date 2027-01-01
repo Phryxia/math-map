@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T01:36:18.473Z",
-  "nextSeq": 3823,
+  "savedAt": "2027-01-01T03:36:16.188Z",
+  "nextSeq": 3824,
   "items": [
     {
       "id": "ca47a1a3",
@@ -3948,14 +3948,6 @@
       "seq": 3720
     },
     {
-      "id": "a0081866",
-      "title": "Gritsenko–Nikulin 승강",
-      "priority": 10,
-      "note": "71a2d754 의 남은 후보 (c). jacobi-forms 활용 절 셋째가 가리키는 경로(약한 Jacobi 형식 -> theta 분해 -> 벡터값 형식 -> 파라모듈러 형식). 부모 후보는 jacobi-forms 와 orthogonal-modular-forms(2026-12-09 신설). 출력이 서명 (2,3) 직교 모듈러 형식이므로 orthogonal-modular-forms 의 작은 n 대응 표와 이어진다.",
-      "createdAt": "2026-12-09T04:41:47.914Z",
-      "seq": 3743
-    },
-    {
       "id": "fdce4af6",
       "title": "breakdown-point 의 남은 후속 간선",
       "priority": 10,
@@ -4002,6 +3994,14 @@
       "note": "137칸 신설. sacks-forcing 후속 후보: Sacks 모형의 기수 불변량(Hrušák 의 Life in the Sacks model), 선택 초필터 보존, 균일 나무 강제법(Gaspar–Geschke arXiv:2208.06914). hairbrush-argument 후속 후보: 평면 솔 방법(arXiv:2507.09605), Katz–Łaba–Tao 의 끈적임과 평면성(DOI 10.2307/2661389). 기존 문서의 절로 있는지 먼저 본다.",
       "createdAt": "2026-12-31T23:37:53.532Z",
       "seq": 3821
+    },
+    {
+      "id": "52cab2e7",
+      "title": "ransac 과 paramodular-forms 의 후속 간선",
+      "priority": 10,
+      "note": "139칸 신설. ransac 후속 후보: Hough 변환(저장소에 문서가 있는지 먼저), 기본 행렬과 7점 알고리즘, 호모그래피 추정. paramodular-forms 후속 후보: 국소 신형식 이론(Roberts–Schmidt LNM 1918), 스피너 L 함수, 파라모듈러 theta 블록(Gritsenko–Poor–Yuen). 원 논문 Fischler–Bolles 의 DOI 와 Gritsenko 1995 본문은 이번에 읽지 못했다.",
+      "createdAt": "2027-01-01T03:36:16.066Z",
+      "seq": 3823
     },
     {
       "id": "dfb3e493",
