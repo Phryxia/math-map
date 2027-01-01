@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T09:31:19.022Z",
-  "nextSeq": 3827,
+  "savedAt": "2027-01-01T11:39:06.053Z",
+  "nextSeq": 3828,
   "items": [
     {
       "id": "ca47a1a3",
@@ -3978,6 +3978,14 @@
       "note": "141칸 신설. radon-transform 후속 후보: 사영 단면 정리를 쓰는 X선 변환, Funk 변환, 감쇠 Radon 변환, 사영 단면 정리로 본 CT 의 표본화. Helgason 책의 나머지와 Natterer 본문은 읽지 못했다. fundamental-matrix 후속 후보: 삼초점 텐서, 5점 알고리즘(본질 행렬), 호모그래피 추정, 영상 정렬(rectification). Longuet-Higgins 본문은 초록만 읽었다.",
       "createdAt": "2027-01-01T07:33:55.975Z",
       "seq": 3825
+    },
+    {
+      "id": "45654d0d",
+      "title": "funk-transform 과 trifocal-tensor 의 후속",
+      "priority": 10,
+      "note": "143칸 신설. funk-transform 후속 후보: 구면 여현 변환, Minkowski 폭 정리의 고차원판, Tuch 2004 본문(못 읽음). trifocal-tensor 후속 후보: 사초점 텐서, 텐서의 내부 조건 8개(Heinrich–Snyder arXiv:1103.6052), 묶음 조정. Hartley–Zisserman 15장 본문은 읽지 못했다.",
+      "createdAt": "2027-01-01T11:39:05.926Z",
+      "seq": 3827
     },
     {
       "id": "dfb3e493",
