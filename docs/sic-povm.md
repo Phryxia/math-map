@@ -115,7 +115,7 @@ $$
 
 ## Zauner 추측
 
-**Zauner 추측(Zauner's conjecture)** 은 모든 차원 $d$ 에 Zauner 의 3차 Clifford 유니터리 $Z$ 의 고유벡터이기도 한 Weyl–Heisenberg 군의 기준 벡터가 있다는 진술이다[^2]. 기준 벡터가 있다는 약한 꼴은 Renes, Blume-Kohout, Scott, Caves 도 추측했다[^1]. 이들은 $d\le 4$ 에서 해석해로, $5\le d\le 45$ 에서 수치로 기준 벡터를 찾았고[^1], Scott 과 Grassl 은 이를 $d\le 67$ 로 늘렸다[^3]. 모든 $d$ 에서 대칭 정보 완전 측정이 있는지는 알려져 있지 않다[^4].
+기준 벡터가 있으면 대칭 정보 완전 측정을 찾는 일이 벡터 하나를 찾는 일로 줄어든다. 그래서 존재 문제는 기준 벡터에 대한 추측으로 적힌다. **Zauner 추측(Zauner's conjecture)** 은 $d\gt 2$ 인 모든 차원에 어떤 3차 Clifford 유니터리의 고유벡터이기도 한 Weyl–Heisenberg 군의 기준 벡터가 있다는 진술이다[^2][^4]. 고유벡터 조건을 뺀 진술, 곧 모든 차원에 Weyl–Heisenberg 군의 기준 벡터가 있다는 진술은 Renes, Blume-Kohout, Scott, Caves 도 추측했다[^1]. 해석해는 $d=2,3,8$ 에서 알려져 있었고 이들이 $d=4$ 를 더했으며, $5\le d\le 45$ 에서는 수치로 기준 벡터를 찾았고[^1], Scott 과 Grassl 은 이를 $d\le 67$ 로 늘렸다[^3]. 모든 $d$ 에서 대칭 정보 완전 측정이 있는지는 알려져 있지 않다[^4].
 
 # 활용
 

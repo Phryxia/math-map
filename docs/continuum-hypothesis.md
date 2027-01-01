@@ -20,11 +20,13 @@ $$
 \vert\mathbb{R}\vert \thickspace=\thickspace 2^{\aleph_0}
 $$
 
-연속체 가설은 다음 등식이다. Hilbert 는 이 문제를 매우 중요하게 여겨 유명한 미해결 문제 목록(Hilbert's problems)의 첫째로 두었다[^3].
+연속체 가설은 다음 등식이다.
 
 $$
 2^{\aleph_0} = \aleph_1
 $$
+
+Cantor 는 실수의 무한 부분집합 가운데 크기가 중간인 것이 있는지 바로 물었고, Hilbert 는 20세기가 풀어야 할 미해결 문제 목록(Hilbert's problems)의 첫 문제로 이것을 두었다[^3].
 
 개요의 두 예에서 $\lbrack 0,1\rbrack$ 의 유리수 전체는 크기 $\aleph_0$, Cantor 집합은 크기 $2^{\aleph_0}$ 이다. CH 가 참이면 실수의 셀 수 없는 부분집합은 전부 Cantor 집합과 크기가 같다.
 
@@ -76,7 +78,7 @@ Cohen 은 1963년에 ZFC 가 무모순이면 ZFC + CH 의 부정도 무모순임
 
 ## 연속체 크기의 자유도
 
-기수 $\mu$ 의 공종도(cofinality) $\mathrm{cf}(\mu)$ 는 상한이 $\mu$ 인 $\mu$ 미만 서수 집합의 가장 작은 크기이고, $\mathrm{cf}(\mu)=\mu$ 인 기수를 정칙 기수(regular cardinal)라 한다. Easton 정리(Easton's theorem)는 다음이다. GCH 가 성립하는 모형에서 시작하면, 정칙 기수들 위에서 멱집합 함수는 단조성과 [기수의 Kőnig 정리](konig-theorem-cardinals.md)에서 나오는 아래 부등식만 지키면 무엇이든 될 수 있다[^3].
+기수 $\mu$ 의 공종도(cofinality) $\mathrm{cf}(\mu)$ 는 상한이 $\mu$ 인 $\mu$ 미만 서수 집합의 가장 작은 크기이고, $\mathrm{cf}(\mu)=\mu$ 인 기수를 정칙 기수(regular cardinal)라 한다. Easton 정리(Easton's theorem)는 다음이다. ZFC 가 무모순이고 $F$ 가 무한 정칙 기수 위의 정의 가능한 함수로서 단조이고 $F(\kappa)\gt\kappa$ 이며 [기수의 Kőnig 정리](konig-theorem-cardinals.md)에서 나오는 아래 부등식을 $2^\kappa$ 대신 $F(\kappa)$ 로 지키면, 모든 정칙 기수 $\kappa$ 에서 $2^\kappa=F(\kappa)$ 인 ZFC 모형이 있다[^3]. 곧 정칙 기수들 위에서 멱집합 함수는 이 조건만 지키면 무엇이든 될 수 있다.
 
 $$
 \mathrm{cf}\big(2^{\kappa}\big) \gt\kappa
@@ -84,7 +86,7 @@ $$
 
 연속체의 크기가 $\aleph_\omega$ 가 되는 것은 그 기수의 공종도가 $\aleph_0$ 이므로 불가능하다. $\aleph_2$, $\aleph_{17}$, $\aleph_{\omega+1}$ 은 모두 가능하다.
 
-정칙이 아닌 기수를 특이 기수(singular cardinal)라 한다. 특이 기수에서는 정칙 기수처럼 자유롭지 않다. Silver 정리(Silver's theorem)로 GCH 는 $\aleph_{\omega_1}$ 처럼 공종도가 비가산인 특이 기수에서 처음 깨질 수 없다[^3]. 모든 $\lambda\lt\aleph_\omega$ 에서 $2^\lambda\lt\aleph_\omega$ 일 때 $\aleph_\omega$ 를 강극한 기수(strong limit cardinal)라 한다. Shelah 의 pcf 이론(possible cofinalities theory)은 $\aleph_\omega$ 가 강극한 기수이면 $2^{\aleph_\omega}\lt\aleph_{\omega_4}$ 임을 ZFC 에서 증명한다[^3].
+정칙이 아닌 기수를 특이 기수(singular cardinal)라 한다. 특이 기수에서는 멱집합의 크기를 정칙 기수에서처럼 마음대로 정할 수 없다. Silver 정리(Silver's theorem)로 GCH 는 $\aleph_{\omega_1}$ 처럼 공종도가 비가산인 특이 기수에서 처음 깨질 수 없다[^3]. 모든 $\lambda\lt\aleph_\omega$ 에서 $2^\lambda\lt\aleph_\omega$ 일 때 $\aleph_\omega$ 를 강극한 기수(strong limit cardinal)라 한다. Shelah 의 pcf 이론(possible cofinalities theory)은 $\aleph_\omega$ 가 강극한 기수이면 $2^{\aleph_\omega}\lt\aleph_{\omega_4}$ 임을 ZFC 에서 증명한다[^3].
 
 ## 큰 기수 공리의 한계
 
@@ -100,15 +102,16 @@ Gödel 은 [큰 기수](large-cardinals.md) 공리가 CH 를 결정하리라고 
 
 유일 우주 관점(universe view)에서 집합 개념은 하나의 우주를 의도하며 아직 옳은 공리를 못 찾았을 뿐이다. [수학적 플라톤주의](mathematical-platonism.md)가 여기에 해당한다.
 
-Woodin 은 2001년에 $\Omega$-논리($\Omega$-logic)의 틀에서 CH 가 거짓이라는 논거를 제시했다[^5]. 이후 CH 를 함의하는 내부 모형을 찾는 쪽으로 방향을 바꾸었다[^3]. Martin 의 최대 원리(Martin's maximum)는 강한 강제 공리(forcing axiom)이고, Foreman, Magidor, Shelah 의 정리로 이 공리가 성립하면 $2^{\aleph_0}=\aleph_2$ 다[^2].
+Woodin 은 2001년에 $\Omega$-논리($\Omega$-logic)의 틀에서 CH 가 거짓이라는 논거를 제시했다[^5]. 그 뒤 내부 모형 이론에서 후보 모형 $L\_\Omega$ 가 나왔고, 공리 $V=L\_\Omega$ 에 큰 기수 공리를 더한 이론은 CH 를 함의한다. 그 경쟁 공리 $V=L\_\Omega(\ast)$ 는 CH 의 부정을 함의한다[^3]. Martin 의 최대 원리(Martin's maximum)는 강한 강제 공리(forcing axiom)이고, Foreman, Magidor, Shelah 의 정리로 이 공리가 성립하면 $2^{\aleph_0}=\aleph_2$ 다[^2].
 
-합의에 이른 쪽은 없다. 논쟁의 성격이 수학적 증명이 아니라 공리 선택의 정당화다[^3].
+합의에 이른 쪽은 없다. 이 논쟁은 무엇을 증명하느냐보다 어떤 공리를 왜 받아들이느냐를 다툰다[^3].
 
 # 활용
 
 - 강제법은 [Suslin 문제](suslin-problem.md), Whitehead 문제(Whitehead problem), 모든 사영 집합이 Lebesgue 가측인가 같은 여러 명제가 ZFC 와 독립임을 보이는 데 쓰인다.
 - CH 를 가정하면 모든 측도 0 집합과 가산 개의 점에서만 만나는 비가산 집합인 [Sierpiński 집합](luzin-sierpinski-sets.md)을 만들 수 있다. [Martin 의 공리](martins-axiom.md)에 CH 의 부정을 더하면 이런 집합은 없다.
 - [Gödel 불완전성 정리](godel-incompleteness.md)는 충분히 강한 체계에 결정 불가능한 문장이 있다는 일반적 사실이고 그 문장은 대각화로 만든 인위적인 것이다. CH 는 수학자가 실제로 물은 질문이 결정되지 않는 사례이며, [형식주의와 Hilbert 프로그램](formalism-hilbert-program.md)이 기대한 완결된 공리화의 어려움을 보인다.
+
 [^1]: Paul J. Cohen, "The Independence of the Continuum Hypothesis", PNAS 50 (1963), 1143–1148, https://www.pnas.org/doi/10.1073/pnas.50.6.1143
 [^2]: W. Hugh Woodin, "The Continuum Hypothesis, Part I", Notices of the AMS 48 (2001), 567–576, https://www.ams.org/notices/200106/fea-woodin.pdf. Foreman–Magidor–Shelah 의 정리가 575쪽에 있다.
 [^3]: Stanford Encyclopedia of Philosophy, "The Continuum Hypothesis", https://plato.stanford.edu/entries/continuum-hypothesis/

@@ -95,7 +95,7 @@ Sylow $2$ 부분군이 무한이고 지수가 유계인 단순 무한 유한 Mor
 
 ## Zilber 삼분법의 군 단계
 
-[군 배치 정리](group-configuration.md)는 유한 Morley 위수 이론의 배치에서 위수 $1$ 인 군을 해석한다. 그 군을 강최소 군으로 다루는 논증이 여기의 연결 성분과 사슬 조건 위에서 돈다.
+[군 배치 정리](group-configuration.md)는 유한 Morley 위수 이론의 배치에서 위수 $1$ 인 정의 가능 군을 해석한다. 그 군을 강최소 군으로 다루는 논증은 이 문서의 연결 성분과 내림 사슬 조건을 쓴다.
 
 [Zilber 삼분법](zilber-trichotomy.md)의 셋째 경우에서 나오는 체는 해석된 유한 Morley 위수 체이므로, 위의 체의 대수적 닫힘(Macintyre)으로 대수적으로 닫혀 있다.
 
@@ -103,12 +103,12 @@ Sylow $2$ 부분군이 무한이고 지수가 유계인 단순 무한 유한 Mor
 
 연결 성분을 쓰는 안정군의 논증은 유한 Morley 위수에서 먼저 정리되었다. 안정군에서는 사슬 조건이 같은 논리식 $\varphi$ 로 균등하게 정의되는 부분군에 대한 Baldwin–Saxl 조건으로 약해진다. 그런 부분군들의 교집합은 크기가 유계인 부분교집합과 같다[^10]. 연결 성분도 지표가 유한한 정의 가능 부분군 전체의 교집합 $G^0$ 이 되고, 이것은 정의 가능하지 않을 수 있으나 타입으로 정의 가능(type-definable)하다[^10].
 
-[^1]: A. Borovik, A. Nesin, *Groups of Finite Morley Rank*, Oxford University Press (1994).
+[^1]: A. Borovik, A. Nesin, *Groups of Finite Morley Rank*, Oxford Logic Guides **26**, Oxford University Press (1994), 4 장(공리계의 서술). 공리계는 A. Borovik, B. Poizat, *Simple groups of finite Morley rank without nonnilpotent connected subgroups*(1990)에서 나왔다.
 [^2]: A. Macintyre, *On ω₁-categorical theories of fields*, Fund. Math. **71** (1971), 1–25.
 [^3]: B. Zilber, *Groups and rings whose theory is categorical*, Fund. Math. **95** (1977), 173–188.
 [^4]: G. Cherlin, *Groups of small Morley rank*, Ann. Math. Logic **17** (1979), 1–28.
 [^5]: O. Frécon, *Simple groups of Morley rank 3 are algebraic*, J. Amer. Math. Soc. **31** (2018), 643–659, DOI 10.1090/jams/892.
-[^6]: T. Altınel, A. Borovik, G. Cherlin, *Simple Groups of Finite Morley Rank*, Math. Surveys Monogr. **145**, AMS(American Mathematical Society) (2008), ISBN 978-0-8218-4305-5.
+[^6]: T. Altınel, A. Borovik, G. Cherlin, *Simple Groups of Finite Morley Rank*, Math. Surveys Monogr. **145**, AMS(American Mathematical Society) (2008), ISBN 978-0-8218-4305-5. 추측의 진술과 짝수형 정리가 서론에 있고, 나쁜 군의 존재가 미해결이라는 것도 같은 자리에 있다.
 [^7]: Ziegler 의 안정군 강의록, https://home.mathematik.uni-freiburg.de/ziegler/skripte/stabgrup.pdf
 [^8]: Deloro 의 유한 Morley 위수 군 강의 자료, https://personalpages.manchester.ac.uk/staff/mike.prest/DeloroTutorial.pdf
 [^9]: Cherlin 의 짝수형 정리 페이지, https://sites.math.rutgers.edu/~cherlin/Eventype

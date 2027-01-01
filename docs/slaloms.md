@@ -2,7 +2,7 @@
 
 # 개요
 
-**슬랄롬(slalom)** 은 자연수 $n$ 마다 원소가 정해진 개수 이하인 유한집합 $S(n)$ 을 대응시킨 함수다. [기수 불변량](cardinal-characteristics.md) 가운데 측도 영 아이디얼의 덧셈수 $\mathrm{add}(\mathcal N)$ 과 공종수 $\mathrm{cof}(\mathcal N)$ 은 실수의 영집합 족에 대한 물음이라, 영집합을 하나씩 다루어서는 값을 견주기 어렵다. Bartoszyński 는 이 두 기수가 "함수 여러 개를 슬랄롬 하나로 거의 다 맞힐 수 있는가" 라는 자연수 함수의 물음과 같은 답을 낸다는 것을 보였다[^1][^3]. 그래서 측도에 관한 부등식이 함수와 유한집합을 다루는 조합론의 부등식으로 바뀐다.
+**슬랄롬(slalom)** 은 자연수 $n$ 마다 원소가 정해진 개수 이하인 유한집합 $S(n)$ 을 대응시킨 함수다. [기수 불변량](cardinal-characteristics.md) 가운데 측도 영 아이디얼의 덧셈수 $\mathrm{add}(\mathcal N)$ 과 공종수 $\mathrm{cof}(\mathcal N)$ 은 실수의 영집합 족에 대한 물음이라, 영집합을 하나씩 다루어서는 값을 견주기 어렵다. Bartoszyński 는 $\mathrm{add}(\mathcal N)$ 이 "함수 여러 개를 슬랄롬 하나로 거의 다 맞힐 수 있는가" 라는 자연수 함수의 물음과 같은 답을 낸다는 것을 보였고[^1], $\mathrm{cof}(\mathcal N)$ 도 같은 꼴로 특징지어진다[^3]. 그래서 측도에 관한 부등식이 함수와 유한집합을 다루는 조합론의 부등식으로 바뀐다.
 
 # 직관
 
@@ -45,7 +45,7 @@ $h$ 가 무한대로 가지 않으면 사정이 다르다. $h$ 가 늘 $1$ 이�
 
 ## Bartoszyński 의 특징짓기
 
-$h$ 가 무한대로 가면 다음이 ZFC 에서 성립한다[^3][^4].
+$h$ 가 무한대로 가면 다음이 ZFC 에서 성립한다[^3]. Switzer 는 $h(n)=n$ 인 경우를 적는다[^4].
 
 $$
 \mathrm{add}(\mathcal N)=\mathfrak b^h(\in^\ast),\qquad \mathrm{cof}(\mathcal N)=\mathfrak d^h(\in^\ast)
@@ -65,7 +65,7 @@ $h(n)=n$ 으로 두고 $F\subseteq\omega^\omega$ 를 슬랄롬 $S$ 가 모두 �
 
 ## 피하기
 
-$f(n)\in S(n)$ 인 $n$ 이 유한 개뿐이면 $S$ 가 $f$ 를 **피한다(anti-localize)** 고 한다[^3]. 잡기를 피하기로 바꾸면 제1범주 아이디얼 $\mathcal M$ 의 두 기수가 나온다. $h$ 가 유한 개를 뺀 모든 $n$ 에서 $1$ 이상이면, 어느 슬랄롬 하나로도 피할 수 없는 함수족의 최소 크기가 $\mathrm{non}(\mathcal M)$ 이고, 모든 함수를 피하는 슬랄롬이 그 안에 있는 함수족의 최소 크기가 $\mathrm{cov}(\mathcal M)$ 이다[^3]. 측도 쪽 $\mathrm{cov}(\mathcal N)$ 과 $\mathrm{non}(\mathcal N)$ 은 값의 범위까지 제한한 피하기 기수와 부등식으로 이어진다[^3].
+$f(n)\in S(n)$ 인 $n$ 이 유한 개뿐이면 $S$ 가 $f$ 를 **피한다(anti-localize)** 고 한다[^3]. 잡기를 피하기로 바꾸면 제1범주 아이디얼 $\mathcal M$ 의 두 기수가 나온다. $h$ 가 유한 개를 뺀 모든 $n$ 에서 $1$ 이상이면, 어느 슬랄롬 하나로도 피할 수 없는 함수족의 최소 크기가 $\mathrm{non}(\mathcal M)$ 이고, 함수 $f$ 마다 $f$ 를 피하는 슬랄롬이 그 안에 있는 슬랄롬 족의 최소 크기가 $\mathrm{cov}(\mathcal M)$ 이다[^3]. 함수의 값을 $b(n)$ 미만으로 제한한 두 피하기 기수를 앞의 순서대로 $\mathfrak b^{\mathrm{aLc}}\_{b,h}$, $\mathfrak d^{\mathrm{aLc}}\_{b,h}$ 라 하자. $\sum\_nh(n)/b(n)$ 이 유한하면 $\mathrm{cov}(\mathcal N)\le\mathfrak b^{\mathrm{aLc}}\_{b,h}$ 이고 $\mathrm{non}(\mathcal N)\ge\mathfrak d^{\mathrm{aLc}}\_{b,h}$ 이다[^3].
 
 # 활용
 
@@ -80,8 +80,8 @@ Laver 성질(Laver property)은 같은 결론을 바닥 모형의 함수 하나�
 $\omega$ 대신 셀 수 없는 기수 $\kappa$ 위의 함수 공간 $\kappa^\kappa$ 에서도 슬랄롬과 잡기를 똑같이 정의한다. 거기서는 $\omega$ 의 경우와 달리 크기 함수 $h$ 에 따라 $\mathfrak d^h\_\kappa(\in^\ast)$ 가 달라질 수 있다[^5].
 
 [^1]: T. Bartoszyński, "Additivity of measure implies additivity of category", Trans. Amer. Math. Soc. **281** (1984), 209–213, DOI 10.1090/S0002-9947-1984-0719666-7.
-[^2]: T. Bartoszyński, "Invariants of Measure and Category", arXiv:math/9910015, 정리 3.12, 보조정리 3.13, 정리 4.11.
-[^3]: M. A. Cardona, D. A. Mejía, "Localization and anti-localization cardinals", arXiv:2305.03248, 정의 3.1, 정리 3.12, 정리 3.16, 정리 4.2, 정리 5.1, 6 절.
+[^2]: T. Bartoszyński, "Invariants of Measure and Category", arXiv:math/9910015, 정리 3.12, 보조정리 3.13, 정리 3.17, 정리 4.11, 4 절의 사슬 b ≥ add(M) ≥ add(N).
+[^3]: M. A. Cardona, D. A. Mejía, "Localization and anti-localization cardinals", arXiv:2305.03248, 정의 3.1, 정리 3.12, 정리 3.16, 정리 4.2, 정리 5.1, 6 절(정리 6.1, 보조정리 6.2).
 [^4]: C. B. Switzer, "Alternative Cichoń Diagrams and Forcing Axioms Compatible with CH", 박사학위논문, CUNY (2020), arXiv:2008.04900, 정의 1.1.1, Fact 1.1.2, 정의 1.1.5, 정의 1.1.7, 정리 1.3.2.
 [^5]: T. van der Vlugt, "Separating many localisation cardinals on the generalised Baire space", arXiv:2203.03256, 서론.
 

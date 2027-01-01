@@ -10,7 +10,7 @@
 
 그런데 단체복합체의 변은 서로 다른 꼭짓점 두 개의 집합이어야 하고, 두 단체가 만나면 공통 면에서 만나야 한다. 양 끝이 같은 $v$ 인 변은 꼭짓점 집합이 $\lbrace v\rbrace$ 한 개뿐이어서 변이 아니고, 자기 자신과 두 점에서 만난다. 붙인 결과를 단체복합체로 적으려면 원을 다시 세 꼭짓점과 세 변으로 잘라야 한다.
 
-막힌 곳은 단체를 꼭짓점의 부분집합으로 적은 데 있다. 부분집합을 버리고, 차수마다 단체의 집합 $X_0, X_1, X_2, \dots$ 과 $n$ 단체에서 그 면인 $n-1$ 단체를 집어내는 함수만 적는다. 그러면 $X_0=\lbrace v\rbrace$, $X_1=\lbrace e\rbrace$ 로 두고 $e$ 의 두 면을 모두 $v$ 로 보내면 되고, 원의 자료는 꼭짓점 하나와 변 하나다.
+단체를 꼭짓점의 부분집합으로 적었기 때문에 막혔다. 부분집합을 버리고, 차수마다 단체의 집합 $X_0, X_1, X_2, \dots$ 과 $n$ 단체에서 그 면인 $n-1$ 단체를 집어내는 함수만 적는다. 그러면 $X_0=\lbrace v\rbrace$, $X_1=\lbrace e\rbrace$ 로 두고 $e$ 의 두 면을 모두 $v$ 로 보내면 되고, 원의 자료는 꼭짓점 하나와 변 하나다.
 
 면만 집어내면 꼭짓점 $v$ 를 한 점에 머무는 변으로 보는 함수가 빠진다. 그 변은 $v$ 에서 $v$ 로 가고 면이 둘 다 $v$ 이지만 $e$ 와는 다른 것이어야 하므로, 낮은 차수의 단체를 상수로 늘려 높은 차수로 보내는 함수도 함께 적는다. 차수마다 단체의 집합을 두고 집어내는 함수와 늘리는 함수를 모두 담은 자료가 단순 집합이다.
 
@@ -93,7 +93,7 @@ $\vert\cdot\vert$ 는 $\mathrm{Sing}$ 의 왼쪽 [수반](adjunctions.md)이고,
 
 수반은 실현의 몫 관계가 $\mathrm{Hom}(\vert X\vert,T)$ 를 자연변환 $X\to\mathrm{Sing}\thinspace T$ 와 짝지우는 데서 나온다. 약호모토피 동치는 두 공간의 [호모토피군](homotopy-groups.md)을 단체 사상으로 계산해 비교하는 것으로 얻는다.
 
-$\mathrm{Sing}\thinspace T$ 의 비퇴화 단체는 차수마다 무한히 많고, 실현은 $T$ 보다 훨씬 큰 CW 복합체다. 자료의 크기는 늘지만 호모토피형은 보존된다.
+$\mathrm{Sing}\thinspace T$ 의 비퇴화 단체는 차수마다 무한히 많고, 실현은 $T$ 보다 훨씬 큰 CW 복합체다. 그래도 이 실현은 $T$ 와 약호모토피 동치이고, $T$ 가 CW 복합체의 호모토피형을 가질 때는 호모토피 동치다.
 
 ## 사슬 복합체
 
@@ -108,11 +108,11 @@ $N$ 은 범주의 범주에서 단순 집합의 범주로 가는 충실충만한
 # 활용
 
 - [무한 범주](infinity-categories.md)는 안쪽 뿔 $\Lambda^n_i\to X$ 가 모두 $\Delta^n\to X$ 로 확장되는 단순 집합으로 정의한다. 확장의 유일성까지 요구하면 범주의 신경만 남는다.
-- 모든 뿔에서 확장이 되는 단순 집합을 [Kan 복합체](kan-complexes.md)라 하고, 그 호모토피군을 단체 사상의 호모토피류로 정의한다. 기하적 실현이 공간의 호모토피군과 이것을 맞춘다.
+- 모든 뿔에서 확장이 되는 단순 집합을 [Kan 복합체](kan-complexes.md)라 하고, 그 호모토피군을 단체 사상의 호모토피류로 정의한다. 이 호모토피군은 기하적 실현 $\vert X\vert$ 의 호모토피군과 같다.
 - 군 $G$ 를 대상 하나의 범주로 보고 신경을 취해 실현한 것이 [분류공간](classifying-spaces.md) $BG$ 다. 같은 방법이 [위상군](topological-groups.md)과 범주에도 적용된다.
 - $\Delta^{\mathrm{op}}$ 에서 집합이 아닌 범주로 가는 함자를 단체 대상(simplicial object)이라 한다. 단체 아벨군은 [Dold–Kan 대응](dold-kan-correspondence.md)으로 차수가 $0$ 이상인 사슬 복합체와 대응하고, 단체 가환환은 유도 대수기하에서 기본 대상으로 쓰인다.
 
-[^1]: P. G. Goerss and J. F. Jardine, *Simplicial Homotopy Theory*, Progress in Mathematics **174**, Birkhäuser, 1999. 실현과 수반은 1 장 2 절, 약호모토피 동치는 3 장 6 절이다.
+[^1]: P. G. Goerss and J. F. Jardine, *Simplicial Homotopy Theory*, Progress in Mathematics **174**, Birkhäuser, 1999. 실현이 CW 복합체라는 것과 수반은 1 장 2 절(명제 2.3, 2.2), 약호모토피 동치는 1 장 11 절(정리 11.4)이다, https://www.uio.no/studier/emner/matnat/math/MAT9580/v23/documents/goerss-jardine.pdf
 
 # 연관 문서
 
