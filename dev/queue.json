@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2026-12-31T23:37:53.687Z",
-  "nextSeq": 3822,
+  "savedAt": "2027-01-01T01:36:18.473Z",
+  "nextSeq": 3823,
   "items": [
     {
       "id": "ca47a1a3",
@@ -164,14 +164,6 @@
       "seq": 3801
     },
     {
-      "id": "469b037c",
-      "title": "인용 재확인: 0b8d11d 의 나머지 8개",
-      "priority": 100,
-      "note": "검수 2026-12-28 boson-sampling 과 같은 커밋. clifford-clifford-algorithm density-matrix deutsch-jozsa-algorithm gaussian-boson-sampling grover-algorithm holevo-bound bravyi-kitaev-transformation kitaev-chain",
-      "createdAt": "2026-12-27T23:30:50.462Z",
-      "seq": 3803
-    },
-    {
       "id": "6cf5bf8f",
       "title": "인용 재확인: hamiltonian-simulation hidden-subgroup-problem local-complementation simon-algorithm torontonian uhlmann-theorem",
       "priority": 100,
@@ -194,14 +186,6 @@
       "note": "검수 2026-12-29 pa-degrees, straight-skeleton 과 같은 커밋 088b9418",
       "createdAt": "2026-12-29T07:30:50.910Z",
       "seq": 3806
-    },
-    {
-      "id": "7b5481a3",
-      "title": "인용 재확인: pi01-classes weak-konig-lemma 의 Jockusch–Soare 1972 각주",
-      "priority": 100,
-      "note": "검수 2026-12-29 pa-degrees 와 같은 출처. TAMS 173 (1972) 33-56 이 받치지 않는 진술(PA 차수 최소 원소 부재, c.e. PA 차수)이 있었음",
-      "createdAt": "2026-12-29T07:30:51.031Z",
-      "seq": 3807
     },
     {
       "id": "0c43da29",
@@ -258,6 +242,14 @@
       "note": "검수 12-31 morley-categoricity 와 같은 커밋. Bays 강의록 각주가 강최소 조건을 빼고 쓰인 곳이 없는지(stable-theories, group-configuration, groups-of-finite-morley-rank 먼저)",
       "createdAt": "2026-12-31T05:34:02.056Z",
       "seq": 3814
+    },
+    {
+      "id": "476816a0",
+      "title": "인용 재확인: pa-degrees 의 63, 84 줄",
+      "priority": 100,
+      "note": "138칸 검토가 찾음. PA 차수의 최소 원소가 없다는 문장과 c.e. PA 차수 문장의 각주가 Jockusch 1989, Scott 1962 인데 그 출처가 받치는지 본다. Jockusch–Soare 1972 따름정리 4.4 는 PA 차수가 극소 차수가 아니라는 진술이고 최소 원소 부재와 다르다.",
+      "createdAt": "2027-01-01T01:36:18.353Z",
+      "seq": 3822
     },
     {
       "id": "c4f40bdb",
