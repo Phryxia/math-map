@@ -14,7 +14,7 @@ $$
 \tfrac1{\sqrt 2}\big((-1)^{f(0)}\vert 0\rangle+(-1)^{f(1)}\vert 1\rangle\big)
 $$
 
-여기에 $H$ 를 걸면 $\vert 0\rangle$ 의 진폭은 $\tfrac12\big((-1)^{f(0)}+(-1)^{f(1)}\big)$ 이다. $f(0)=f(1)$ 이면 이 값이 $\pm 1$ 이라 측정값이 확률 $1$ 로 $0$ 이고, $f(0)\ne f(1)$ 이면 두 부호가 지워져 측정값이 확률 $1$ 로 $1$ 이다.
+여기에 Hadamard 게이트(Hadamard gate) $H$ 를 걸면 $\vert 0\rangle$ 의 진폭은 $\tfrac12\big((-1)^{f(0)}+(-1)^{f(1)}\big)$ 이다. $f(0)=f(1)$ 이면 이 값이 $\pm 1$ 이라 측정값이 확률 $1$ 로 $0$ 이고, $f(0)\ne f(1)$ 이면 두 부호가 지워져 측정값이 확률 $1$ 로 $1$ 이다.
 
 함수값 두 개를 따로 알아낸 것은 아니다. 두 값이 같은지 하나만 측정으로 나왔고, 그것을 알아내는 데 $f$ 를 한 번 계산했다.
 
@@ -27,7 +27,7 @@ $f:\lbrace 0,1\rbrace^n\to\lbrace 0,1\rbrace$ 가 다음 둘 가운데 하나라
 - **상수(constant)**: 모든 $x$ 에서 $f(x)$ 가 같다.
 - **균형(balanced)**: $f(x)=0$ 인 $x$ 가 정확히 $2^{n-1}$ 개다.
 
-$f$ 에 질의만 할 수 있을 때 어느 쪽인지 가리는 문제를 **Deutsch–Jozsa 문제(Deutsch–Jozsa problem)** 라 한다. 직관 절은 $n=1$ 이고, $n=1$ 에서는 $f(0)\ne f(1)$ 이 균형이다. $n=2$ 에서 $f(x\_1x\_2)=x\_1$ 은 $00,01$ 에서 $0$, $10,11$ 에서 $1$ 이므로 균형이다.
+$f$ 에 질의(query)만 할 수 있을 때 어느 쪽인지 가리는 문제를 **Deutsch–Jozsa 문제(Deutsch–Jozsa problem)** 라 한다. 직관 절은 $n=1$ 이고, $n=1$ 에서는 $f(0)\ne f(1)$ 이 균형이다. $n=2$ 에서 $f(x\_1x\_2)=x\_1$ 은 $00,01$ 에서 $0$, $10,11$ 에서 $1$ 이므로 균형이다.
 
 ## 질의
 
@@ -37,15 +37,15 @@ $$
 \vert x\rangle\vert -\rangle\mapsto(-1)^{f(x)}\vert x\rangle\vert -\rangle
 $$
 
-이다. 둘째 큐비트는 그대로이고 첫 레지스터에 부호만 남는다. 이 연산을 **위상 질의(phase query)** 라 한다. 직관 절에서 $(-1)^{f(x)}$ 를 곱한 연산이 이것이다.
+이다. 둘째 큐비트는 그대로이고 첫 레지스터에 부호만 남는다. 이 연산을 **위상 오라클(phase oracle)** 이라 한다. 직관 절에서 $(-1)^{f(x)}$ 를 곱한 연산이 이것이다.
 
 ## 회로
 
 1. 큐비트 $n$ 개에 $H^{\otimes n}$ 을 걸어 $2^{-n/2}\sum_x\vert x\rangle$ 을 만든다.
-2. 위상 질의를 한 번 걸어 $2^{-n/2}\sum_x(-1)^{f(x)}\vert x\rangle$ 을 만든다.
+2. 위상 오라클을 한 번 걸어 $2^{-n/2}\sum_x(-1)^{f(x)}\vert x\rangle$ 을 만든다.
 3. $H^{\otimes n}$ 을 걸고 측정한다. 측정값이 $0\cdots 0$ 이면 상수, 그 밖이면 균형이라 답한다.
 
-$H^{\otimes n}\vert x\rangle=2^{-n/2}\sum_y(-1)^{x\cdot y}\vert y\rangle$ 이므로 3단계 측정 직전의 $\vert 0\cdots 0\rangle$ 의 진폭은
+비트열 $x,y$ 의 비트 내적을 $x\cdot y=x\_1y\_1+\dots+x\_ny\_n\bmod 2$ 로 두면 $H^{\otimes n}\vert x\rangle=2^{-n/2}\sum_y(-1)^{x\cdot y}\vert y\rangle$ 이므로 3단계 측정 직전의 $\vert 0\cdots 0\rangle$ 의 진폭은
 
 $$
 \frac1{2^n}\sum_{x\in\lbrace 0,1\rbrace^n}(-1)^{f(x)}
@@ -57,7 +57,7 @@ $$
 \tfrac12(\vert 00\rangle+\vert 01\rangle-\vert 10\rangle-\vert 11\rangle)=\vert -\rangle\otimes\vert +\rangle
 $$
 
-그리고 3단계 뒤 $\vert 10\rangle$ 이 되어 측정값 $10$ 이 나온다. $f\equiv 0$ 이면 2단계에서 상태가 바뀌지 않고 3단계 뒤 $\vert 00\rangle$ 으로 돌아온다.
+여기서 $\vert +\rangle=\tfrac1{\sqrt 2}(\vert 0\rangle+\vert 1\rangle)$ 이다. $H\vert -\rangle=\vert 1\rangle$ 이고 $H\vert +\rangle=\vert 0\rangle$ 이므로 3단계 뒤 상태는 $\vert 10\rangle$ 이고 측정값 $10$ 이 나온다. $f\equiv 0$ 이면 2단계에서 상태가 바뀌지 않고 3단계 뒤 $\vert 00\rangle$ 으로 돌아온다.
 
 # 성질
 
@@ -73,20 +73,20 @@ $$
 
 ## 측정값의 분포
 
-3단계에서 $y$ 가 나올 진폭은 $2^{-n}\sum_x(-1)^{f(x)+x\cdot y}$ 다. $F(x)=(-1)^{f(x)}$ 로 두면 이것은 [부울 함수의 Fourier 해석](boolean-fourier.md)의 Fourier 계수 $\hat F(y)$ 이고, $y$ 가 확률 $\hat F(y)^2$ 로 나온다. Parseval 등식 $\sum_y\hat F(y)^2=1$ 이 확률의 합이 $1$ 인 것과 같다. 상수 함수는 Fourier 무게가 모두 $y=0\cdots 0$ 에 있고, 균형 함수는 그 자리의 무게가 $0$ 이다.
+3단계에서 $y$ 가 나올 진폭은 $2^{-n}\sum_x(-1)^{f(x)+x\cdot y}$ 다. $F(x)=(-1)^{f(x)}$ 로 두고 $y$ 를 좌표 집합 $S=\lbrace i: y\_i=1\rbrace$ 로 옮기면 $(-1)^{x\cdot y}=\prod\_{i\in S}(-1)^{x\_i}$ 는 [부울 함수의 Fourier 해석](boolean-fourier.md)의 $\chi\_S$ 이다. 그래서 이 진폭은 Fourier 계수 $\hat F(S)$ 이고, $y$ 는 확률 $\hat F(S)^2$ 로 나온다. Parseval 항등식 $\sum\_S\hat F(S)^2=1$ 이 확률의 합이 $1$ 인 것과 같다. 상수 함수는 Fourier 무게가 모두 $y=0\cdots 0$ 에 있고, 균형 함수는 그 자리의 무게가 $0$ 이다.
 
 ## Bernstein–Vazirani 문제
 
-$f(x)=a\cdot x\bmod 2$ 인 숨은 비트열 $a$ 를 찾는 문제를 **Bernstein–Vazirani 문제(Bernstein–Vazirani problem)** 라 한다[^1]. 같은 회로에서 2단계의 상태가 $H^{\otimes n}\vert a\rangle$ 이므로 3단계 뒤 측정값이 확률 $1$ 로 $a$ 다. 고전 질의 한 번은 $a$ 에 대한 일차식 하나의 값을 주므로 고전적으로는 질의가 $n$ 번 든다. 정의 절의 $f(x\_1x\_2)=x\_1$ 은 $a=10$ 인 경우이고, 측정값 $10$ 이 $a$ 다.
+$f(x)=a\cdot x\bmod 2$ 인 숨은 비트열 $a$ 를 찾는 문제를 **Bernstein–Vazirani 문제(Bernstein–Vazirani problem)** 라 한다[^1]. 같은 회로에서 2단계의 상태가 $H^{\otimes n}\vert a\rangle$ 이므로 3단계 뒤 측정값이 확률 $1$ 로 $a$ 다. 고전적으로는 $i$ 번째 자리만 $1$ 인 비트열로 물으면 $a\_i$ 가 나오므로 질의 $n$ 번이면 충분하다. 질의 한 번의 답은 한 비트이고, $x\ne 0$ 이면 $a$ 의 후보 가운데 절반이 $a\cdot x=0$ 을 만족하므로 한 번에 후보가 많아야 절반으로 준다. 그래서 $n$ 번보다 적게 물어서는 $a$ 가 정해지지 않는다. 정의 절의 $f(x\_1x\_2)=x\_1$ 은 $a=10$ 인 경우이고, 측정값 $10$ 이 $a$ 다.
 
 # 활용
 
-- 복잡도 분리. 오류 없는 양자 다항 시간(EQP, exact quantum polynomial time)과 결정적 고전 계산 사이에 질의 함수(oracle)를 기준으로 지수 차이가 있는 예다[^2].
-- 위상 질의. 보조 큐비트를 $\vert -\rangle$ 로 두어 함수값을 진폭의 부호로 옮기는 방법을 [Grover 알고리즘](grover-algorithm.md)의 정답 표시가 그대로 쓴다.
+- 복잡도 분리. 확실하게 답하는 양자 계산이 어떤 결정적 고전 계산보다도 지수적으로 적은 시간에 푸는 문제의 예다[^2]. 오류를 허용하는 고전 무작위 계산은 이 문제를 빠르게 풀므로, BPP(bounded-error probabilistic polynomial time)와의 분리는 아니다[^1].
+- 위상 오라클. 보조 큐비트를 $\vert -\rangle$ 로 두어 함수값을 진폭의 부호로 옮기는 방법을 [Grover 알고리즘](grover-algorithm.md)의 정답 표시가 그대로 쓴다.
 - [고윳값](eigenvalues.md)의 위상 읽기. $\vert 0\rangle$ 과 $\vert 1\rangle$ 을 맞바꾸는 게이트를 $X$ 라 하면, 직관 절의 회로는 전체 위상을 빼고 고유벡터 $\vert -\rangle$ 과 $U=X^{f(0)\oplus f(1)}$ 에 대한 정밀도 비트 하나의 [양자 위상 추정](quantum-phase-estimation.md)이다. 위상이 $0$ 이나 $1/2$ 이고, 측정값이 그 이진 전개의 첫 자리다.
 
-[^1]: E. Bernstein, U. Vazirani, Quantum complexity theory, *SIAM Journal on Computing* 26 (1997), 1411–1473.
-[^2]: D. Deutsch, R. Jozsa, Rapid solution of problems by quantum computation, *Proceedings of the Royal Society of London A* 439 (1992), 553–558. 질의를 한 번으로 줄인 판본은 R. Cleve, A. Ekert, C. Macchiavello, M. Mosca, Quantum algorithms revisited, *Proceedings of the Royal Society A* 454 (1998), 339–354.
+[^1]: E. Bernstein, U. Vazirani, Quantum complexity theory, *SIAM Journal on Computing* 26 (1997), no. 5, 1411–1473, DOI 10.1137/S0097539796300921.
+[^2]: D. Deutsch, R. Jozsa, Rapid solution of problems by quantum computation, *Proceedings of the Royal Society of London A* 439 (1992), no. 1907, 553–558, DOI 10.1098/rspa.1992.0167. 질의를 한 번으로 줄인 판본은 R. Cleve, A. Ekert, C. Macchiavello, M. Mosca, Quantum algorithms revisited, *Proceedings of the Royal Society of London A* 454 (1998), no. 1969, 339–354, DOI 10.1098/rspa.1998.0164, arXiv:quant-ph/9708016.
 
 # 연관 문서
 

@@ -10,7 +10,7 @@
 
 배치 전체를 한 번에 뽑는 대신 광자를 하나씩 출구에 놓는다. 첫 광자의 출구를 뽑고, 그 출구가 정해진 조건에서 둘째 광자의 출구를 뽑는다. 첫 광자가 출구 $i$ 로 갈 확률을 얻으려면 나머지 광자의 출구를 전부 더해야 하므로 다시 모든 배치를 더하는 문제처럼 보인다.
 
-회로 행렬의 열은 서로 직교하고 길이가 $1$ 이어서 이 합이 줄어든다. 첫 광자가 출구 $i$ 로 갈 확률은 입구 $n$ 개 각각에서 출구 $i$ 로 가는 확률 $\vert U_{ic}\vert^2$ 의 평균이다. 그래서 입구 하나를 무작위로 고르고 그 입구의 광자가 어느 출구로 가는지 뽑으면 이 분포가 나온다.
+회로 행렬의 열은 서로 직교하고 길이가 $1$ 이어서 이 합이 줄어든다. 입구 $c=1,\dots,n$ 에 광자가 하나씩 있으면, 첫 광자가 출구 $i$ 로 갈 확률은 입구 $c$ 에서 출구 $i$ 로 가는 확률 $\vert U_{ic}\vert^2$ 을 $c$ 에 대해 평균한 것이다. 그래서 입구 하나를 무작위로 고르고 그 입구의 광자가 어느 출구로 가는지 뽑으면 이 분포가 나온다.
 
 반투명 거울에서 입구 1 을 골랐다고 하자. 첫 광자는 출구 1 과 2 로 확률 $\tfrac12$ 씩 가고, 출구 1 이 나왔다고 하자. 둘째 광자는 두 입구를 모두 쓴다. 출구 $i$ 의 무게는 행이 (출구 1, 출구 $i$), 열이 (입구 1, 입구 2) 인 $2\times 2$ 행렬의 영구식의 절댓값 제곱이다.
 
@@ -25,7 +25,7 @@ $$
 
 ## 순서 있는 출력
 
-모드 $m$ 개, 광자 $n$ 개의 회로 $U$ 에서 처음 $n$ 개 열로 된 $m\times n$ 행렬을 $A$ 라 한다. 행 번호의 열 $R=(r_1,\dots,r_k)$ 와 열 번호의 열 $C=(c_1,\dots,c_k)$ 에 대해, $(a,b)$ 성분이 $A_{r_a c_b}$ 인 $k\times k$ 행렬을 $A\lbrack R,C\rbrack$ 로 적는다. 행 번호는 되풀이될 수 있다.
+모드 $m$ 개의 회로 $U$ 의 입구 $1,\dots,n$ 에 광자를 하나씩 넣는다. $U$ 의 처음 $n$ 개 열로 된 $m\times n$ 행렬을 $A$ 라 한다. 행 번호의 열 $R=(r_1,\dots,r_k)$ 와 열 번호의 열 $C=(c_1,\dots,c_k)$ 에 대해, $(a,b)$ 성분이 $A_{r_a c_b}$ 인 $k\times k$ 행렬을 $A\lbrack R,C\rbrack$ 로 적는다. 행 번호는 되풀이될 수 있다.
 
 길이 $n$ 인 열 $r=(r_1,\dots,r_n)\in\lbrace 1,\dots,m\rbrace^n$ 을 **순서 있는 출력(ordered output)** 이라 하고, 그 확률을 다음으로 둔다.
 
@@ -97,28 +97,28 @@ $$
 
 Clifford–Clifford 알고리즘이 내는 출력 배치 $s$ 의 분포는 보손 표본추출의 분포 $\vert\mathrm{perm}\thinspace U_s\vert^2/(s_1!\cdots s_m!)$ 과 같다[^1].
 
-증명의 요지. 열 집합 $S_k=\lbrace\alpha_1,\dots,\alpha_k\rbrace$ 에 대해 $W_k=\vert\mathrm{perm}\thinspace A\lbrack(r_1,\dots,r_k),S_k\rbrack\vert^2$ 이라 한다. 단계 $k$ 의 무게 합 $Z_k=\sum_iw_i$ 는 주변확률 공식과 같은 직교성으로 $S_k$ 에서 열 하나를 뺀 $k$ 개 집합에 대한 $\vert\mathrm{perm}\vert^2$ 의 합이 되고, 집합 $S_k$ 에만 의존한다. 그러므로 $\alpha$ 가 주어졌을 때 순서 있는 출력 $r$ 이 나올 확률은 $\prod_kW_k/Z_k$ 다.
+증명의 요지. 열 집합 $S_k=\lbrace\alpha_1,\dots,\alpha_k\rbrace$ 에 대해 $W_k=\vert\mathrm{perm}\thinspace A\lbrack(r_1,\dots,r_k),S_k\rbrack\vert^2$ 이라 한다. 단계 $k$ 의 무게 합 $Z_k=\sum_iw_i$ 는 열의 직교성으로 $\sum_l\vert P_l\vert^2$ 이 된다. 곧 $S_k$ 에서 열 하나를 뺀 크기 $k-1$ 인 부분집합 $T$ 가 $k$ 개 있고, $Z_k$ 는 그것들에 대한 $\vert\mathrm{perm}\thinspace A\lbrack(r_1,\dots,r_{k-1}),T\rbrack\vert^2$ 의 합이다. 이 값은 $r_1,\dots,r_{k-1}$ 과 집합 $S_k$ 로 정해지고, $S_k$ 안의 순서와는 무관하다. 그러므로 $\alpha$ 가 주어졌을 때 순서 있는 출력 $r$ 이 나올 확률은 $\prod_kW_k/Z_k$ 다.
 
-$S_k$ 가 정해지면 $S_{k-1}$ 은 그 안의 크기 $k-1$ 인 부분집합 가운데 고르게 무작위이므로 $W_{k-1}$ 의 조건부 기댓값은 $Z_k/k$ 다. $k=2$ 부터 차례로 이 기댓값을 취하면 $\alpha$ 에 대한 평균이 $W_n/n!=q(r)$ 이 된다. 마지막으로 출력 배치 $s$ 를 주는 순서 있는 출력은 $n!/(s_1!\cdots s_m!)$ 개이고 모두 $\mathrm{perm}\thinspace A\lbrack r,(1,\dots,n)\rbrack=\mathrm{perm}\thinspace U_s$ 이므로, 이들의 $q(r)$ 을 더하면 보손 표본추출의 확률이 나온다.
+$S_k$ 가 정해지면 $S_{k-1}$ 은 그 안의 크기 $k-1$ 인 부분집합 가운데 고르게 무작위이므로 $W_{k-1}$ 의 조건부 기댓값은 $Z_k/k$ 다. $Z_1=\sum_i\vert A_{i\alpha_1}\vert^2=1$ 이므로 곱은 $W_n\prod_{k=2}^{n}W_{k-1}/Z_k$ 로 묶인다. $W_n$ 은 $S_n=\lbrace 1,\dots,n\rbrace$ 으로 정해지고, $S_k$ 가 주어지면 $W_{k-1}/Z_k$ 의 조건부 기댓값은 $1/k$ 다. $k=2,\dots,n$ 순으로 기댓값을 취하면 $\alpha$ 에 대한 평균은 $W_n/n!=q(r)$ 이다. 마지막으로 출력 배치 $s$ 를 주는 순서 있는 출력은 $n!/(s_1!\cdots s_m!)$ 개이고 모두 $\mathrm{perm}\thinspace A\lbrack r,(1,\dots,n)\rbrack=\mathrm{perm}\thinspace U_s$ 이므로, 이들의 $q(r)$ 을 더하면 보손 표본추출의 확률이 나온다.
 
 ## 계산 시간
 
-단계 $k$ 에서 $P_1,\dots,P_k$ 를 모두 계산하는 데 Ryser 공식(Ryser formula)과 같은 [Gray 부호](gray-code.md) 순서의 갱신으로 $O(k2^k)$ 번의 연산이 든다[^1]. 무게 $w_1,\dots,w_m$ 은 $O(mk)$ 번에 나온다. 단계를 모두 더하면 표본 하나의 비용은 다음과 같다.
+단계 $k$ 에서 $P_1,\dots,P_k$ 는 Glynn 공식(Glynn's formula)의 합을 [Gray 부호](gray-code.md) 순서로 돌며 앞뒤 누적곱을 함께 쓰면 한꺼번에 $O(k2^k)$ 번의 연산으로 계산된다[^1]. 무게 $w_1,\dots,w_m$ 은 $O(mk)$ 번에 나온다. 단계를 모두 더하면 표본 하나의 비용은 다음과 같다.
 
 $$
 \sum_{k=1}^{n}O(k2^k+mk)=O(n2^n+mn^2)
 $$
 
-$\sum_kk2^k$ 은 $2n2^n$ 보다 작으므로, 표본 하나를 뽑는 비용은 $n\times n$ 영구식 두 개를 Ryser 공식으로 계산하는 비용과 같은 규모다.
+$\sum_kk2^k$ 은 $2n2^n$ 보다 작으므로, 표본 하나를 뽑는 비용은 $n\times n$ 영구식 두 개를 계산하는 비용과 같은 규모다[^1].
 
 # 활용
 
-- 양자 우위 실험의 기준. 보손 표본추출 실험이 고전 계산보다 빠르다고 하려면, 광자 수 $n$ 에서 $n2^n$ 번의 연산이 고전 컴퓨터로 감당하기 어려운 규모여야 한다. 광자 수가 수십 개를 넘어야 고전 계산과의 차이가 실험으로 드러나는 것이 이 비용 때문이다.
+- 양자 우위 실험의 기준. 보손 표본추출 실험이 고전 계산보다 빠르다는 양자 우위(quantum supremacy)를 보이려면 $n2^n$ 번의 연산이 고전 컴퓨터로 감당하기 어려운 규모여야 한다. Clifford 와 Clifford 는 이 비용을 근거로 정확한 보손 표본추출의 문턱을 광자 $50$ 개 정도로 보았다[^1].
 - 표본추출과 확률 계산의 비교. 보손 표본추출의 정확한 표본 하나는 출력 확률 하나를 계산하는 것과 같은 규모의 시간에 나온다. 정확한 표본추출이 어렵다는 Aaronson–Arkhipov 정리(Aaronson–Arkhipov theorem)의 근거가 영구식 계산의 어려움인 것과 맞는다.
-- 모드 수가 광자 수에 비례하는 경우. 출력에 같은 모드가 되풀이되면 영구식의 같은 행이 겹치는 것을 써서, $m=n$ 일 때 평균 시간을 $O(n\thinspace 1.69^n)$ 으로 줄인 판본이 있다[^2].
+- 모드 수가 광자 수에 비례하는 경우. 출력에 같은 모드가 되풀이되면 영구식의 같은 행이 겹치는 것을 써서, $m=n$ 일 때 평균 시간을 대략 $O(n\thinspace 1.69^n)$ 으로 줄인 판본이 있다[^2].
 
-[^1]: P. Clifford, R. Clifford, The classical complexity of boson sampling, *Proceedings of the 29th Annual ACM-SIAM Symposium on Discrete Algorithms* (2018), 146–155.
-[^2]: P. Clifford, R. Clifford, Faster classical boson sampling, arXiv:2005.04214 (2020).
+[^1]: P. Clifford, R. Clifford, The classical complexity of boson sampling, *Proceedings of the 29th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2018)*, SIAM (2018), 146–155, ISBN 978-1-61197-503-1, DOI 10.1137/1.9781611975031.10, arXiv:1706.01260.
+[^2]: P. Clifford, R. Clifford, Faster classical Boson Sampling, arXiv:2005.04214 (2020).
 
 # 연관 문서
 

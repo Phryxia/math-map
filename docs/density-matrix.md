@@ -6,7 +6,7 @@
 
 # 직관
 
-[양자 회로](quantum-circuits.md)의 큐비트를 확률 $p\_j$ 로 상태 $\vert\psi\_j\rangle$ 에 준비한다. 단위벡터 $\vert u\rangle$ 쪽 결과가 나올 확률은 상태마다의 확률을 평균한
+[양자 회로](quantum-circuits.md)의 큐비트를 확률 $p\_j$ 로 상태 $\vert\psi\_j\rangle$ 에 준비한다. $\vert u\rangle$ 를 한 원소로 갖는 정규직교기저로 측정할 때 결과 $\vert u\rangle$ 가 나올 확률을 본다. 여기서 $\langle u\vert$ 는 $\vert u\rangle$ 의 켤레전치인 행벡터이고, $\langle u\vert\psi\rangle$ 은 내적이다. 그 확률은 상태마다의 확률을 평균한
 
 $$
 \sum_jp\_j\vert\langle u\vert\psi\_j\rangle\vert^2=\sum_jp\_j\langle u\vert\psi\_j\rangle\langle\psi\_j\vert u\rangle=\langle u\vert\Big(\sum_jp\_j\vert\psi\_j\rangle\langle\psi\_j\vert\Big)\vert u\rangle
@@ -26,9 +26,9 @@ $$
 
 ## 밀도 행렬
 
-$\mathbb C^d$ 위의 행렬 $\rho$ 가 Hermitian 이고 [고윳값](eigenvalues.md)이 모두 $0$ 이상이며 대각합이 $1$ 일 때 $\rho$ 를 **밀도 행렬** 이라 한다. 확률 $p\_j$ 와 단위벡터 $\vert\psi\_j\rangle$ 에 대해 $\rho=\sum_jp\_j\vert\psi\_j\rangle\langle\psi\_j\vert$ 는 밀도 행렬이고, 거꾸로 모든 밀도 행렬은 [스펙트럼 정리](spectral-theorem.md)로 고유벡터에 대해 이 꼴로 쓰인다. 직관 절의 $\tfrac12 I$ 는 $d=2$ 의 밀도 행렬이다.
+행렬 $\rho$ 의 켤레전치 $\rho^\dagger$ 는 $\rho$ 를 전치하고 성분마다 복소켤레를 취한 행렬이다. $\mathbb C^d$ 위의 행렬 $\rho$ 가 $\rho^\dagger=\rho$ 인 Hermitian 행렬(Hermitian matrix)이고, [고윳값](eigenvalues.md)이 모두 $0$ 이상이며, 대각합(trace) $\mathrm{tr}\thinspace\rho$ 가 $1$ 일 때 $\rho$ 를 **밀도 행렬** 이라 한다. 확률 $p\_j$ 와 단위벡터 $\vert\psi\_j\rangle$ 에 대해 $\rho=\sum_jp\_j\vert\psi\_j\rangle\langle\psi\_j\vert$ 는 밀도 행렬이고, 거꾸로 모든 밀도 행렬은 [스펙트럼 정리](spectral-theorem.md)로 고유벡터에 대해 이 꼴로 쓰인다. 직관 절의 $\tfrac12 I$ 는 $d=2$ 의 밀도 행렬이다.
 
-$\rho=\vert\psi\rangle\langle\psi\vert$ 꼴이면 **순수 상태(pure state)**, 아니면 **혼합 상태(mixed state)** 라 한다. $\rho$ 가 순수 상태인 것은 $\mathrm{tr}\thinspace\rho^2=1$ 인 것과 동치다. $\tfrac12 I$ 는 $\mathrm{tr}(\tfrac12 I)^2=\tfrac12$ 이므로 혼합 상태다.
+$\rho=\vert\psi\rangle\langle\psi\vert$ 꼴이면 **순수 상태(pure state)**, 아니면 **혼합 상태(mixed state)** 라 한다. $\rho$ 의 고윳값을 $\lambda\_k$ 라 하면 $\mathrm{tr}\thinspace\rho^2=\sum_k\lambda\_k^2\le(\sum_k\lambda\_k)^2=1$ 이다. 등호는 고윳값 하나가 $1$ 일 때만 성립하므로 $\rho$ 가 순수 상태인 것은 $\mathrm{tr}\thinspace\rho^2=1$ 인 것과 동치다. $\tfrac12 I$ 는 $\mathrm{tr}\big((\tfrac12 I)^2\big)=\tfrac12$ 이므로 혼합 상태다.
 
 ## 측정과 시간 변화
 
@@ -48,23 +48,23 @@ $$
 
 ## Bloch 공
 
-Pauli 행렬을 다음과 같이 둔다.
+Pauli 행렬(Pauli matrices)을 다음과 같이 둔다.
 
 $$
 X=\begin{pmatrix}0&1\cr 1&0\end{pmatrix},\qquad Y=\begin{pmatrix}0&-i\cr i&0\end{pmatrix},\qquad Z=\begin{pmatrix}1&0\cr 0&-1\end{pmatrix}
 $$
 
-큐비트의 밀도 행렬은 이 세 행렬로
+큐비트의 밀도 행렬은 이 세 행렬과 실수 $x,y,z$ 로
 
 $$
 \rho=\tfrac12\big(I+xX+yY+zZ\big),\qquad x^2+y^2+z^2\le 1
 $$
 
-로 하나씩 쓰인다. 고윳값이 $\tfrac12(1\pm\sqrt{x^2+y^2+z^2})$ 이므로 고윳값이 $0$ 이상인 조건이 공 안에 드는 것이고, 순수 상태는 구면 위의 점이다. 이 공을 **Bloch 공(Bloch ball)** 이라 한다. $\vert 0\rangle$ 은 $(0,0,1)$, $\vert +\rangle$ 은 $(1,0,0)$, $\tfrac12 I$ 는 중심이다.
+꼴로 하나씩 쓰인다. $(xX+yY+zZ)^2=(x^2+y^2+z^2)I$ 이므로 $xX+yY+zZ$ 의 고윳값은 $\pm\sqrt{x^2+y^2+z^2}$ 이고, $\rho$ 의 고윳값은 $\tfrac12(1\pm\sqrt{x^2+y^2+z^2})$ 이다. 그래서 고윳값이 $0$ 이상인 조건이 공 안에 드는 것이고, 순수 상태는 구면 위의 점이다. 이 공을 **Bloch 공(Bloch ball)** 이라 한다. $\vert 0\rangle$ 은 $(0,0,1)$, $\vert +\rangle$ 은 $(1,0,0)$, $\tfrac12 I$ 는 중심이다.
 
 ## 같은 행렬을 주는 섞음
 
-직관 절처럼 서로 다른 섞음이 같은 밀도 행렬을 줄 수 있다. 다음 두 조건은 동치다(짧은 쪽에 $0$ 을 채워 길이를 맞춘다)[^1].
+직관 절처럼 서로 다른 섞음이 같은 밀도 행렬을 줄 수 있다. 다음 두 조건은 동치다. 이를 Hughston–Jozsa–Wootters 정리(HJW theorem)라 한다. 짧은 쪽에는 $0$ 을 채워 길이를 맞춘다[^1].
 
 $$
 \sum_ip\_i\vert\psi\_i\rangle\langle\psi\_i\vert=\sum_jq\_j\vert\phi\_j\rangle\langle\phi\_j\vert,\qquad \sqrt{p\_i}\vert\psi\_i\rangle=\sum_ju\_{ij}\sqrt{q\_j}\vert\phi\_j\rangle
@@ -84,16 +84,16 @@ $$
 
 ## von Neumann 엔트로피
 
-$S(\rho)=-\mathrm{tr}\thinspace\rho\log_2\rho$ 를 **von Neumann 엔트로피(von Neumann entropy)** 라 한다[^2]. $\rho$ 의 고윳값 $\lambda\_k$ 로 쓰면 $S(\rho)=-\sum_k\lambda\_k\log_2\lambda\_k$ 이고, 고윳값 분포의 [Shannon 엔트로피](entropy.md)다. 순수 상태에서 $0$, $\mathbb C^d$ 의 $\tfrac1dI$ 에서 최댓값 $\log_2d$ 다. $\vert\Phi^+\rangle$ 의 축소 밀도 행렬은 $S=1$ 이고, 이 값이 두 큐비트 사이의 [양자 얽힘](quantum-entanglement.md)을 잰다.
+$S(\rho)=-\mathrm{tr}\thinspace\rho\log_2\rho$ 를 **von Neumann 엔트로피(von Neumann entropy)** 라 한다. von Neumann 은 양자 앙상블의 열역학 엔트로피로 같은 꼴의 식을 냈다. 그 식은 자연로그에 Boltzmann 상수를 곱한 꼴이었고[^2], 정보 이론에서는 로그의 밑을 $2$ 로 둔다. $\rho$ 의 고윳값 $\lambda\_k$ 로 쓰면 $S(\rho)=-\sum_k\lambda\_k\log_2\lambda\_k$ 이고, 고윳값 분포의 [Shannon 엔트로피](entropy.md)다. 순수 상태에서 $0$, $\mathbb C^d$ 의 $\tfrac1dI$ 에서 최댓값 $\log_2d$ 다. $\vert\Phi^+\rangle$ 의 축소 밀도 행렬은 $S=1$ 이다. 두 큐비트 전체가 순수 상태 $\vert\Phi^+\rangle$ 이므로 이 값이 둘 사이의 [양자 얽힘](quantum-entanglement.md)을 잰다. 전체가 혼합 상태이면 축소 밀도 행렬의 엔트로피는 얽힘을 재지 않는다. 얽힘이 없는 곱 상태 $\tfrac14 I=\tfrac12 I\otimes\tfrac12 I$ 도 $\rho\_A=\tfrac12 I$, $S=1$ 을 준다.
 
 # 활용
 
 - 양자 순간이동. [양자 순간이동](quantum-teleportation.md)에서 고전 비트를 받기 전 밥의 큐비트는 밀도 행렬 $\tfrac12 I$ 이고, 이 행렬이 보내려는 상태와 무관하므로 고전 통신 없이는 정보가 전해지지 않는다.
-- 양자 키 분배. [양자 키 분배](quantum-key-distribution.md)에서 도청자가 얻는 정보는 도청자 쪽 축소 밀도 행렬로 적히고, 비밀성 증폭의 안전성도 그 행렬로 진술된다.
-- 잡음과 오류정정. 잡음은 $\rho\mapsto\sum_kE\_k\rho E\_k^\dagger$, $\sum_kE\_k^\dagger E\_k=I$ 꼴의 [양자 채널](quantum-channels.md)로 적힌다. 확률 $p$ 로 $X$ 가 걸리는 잡음은 $E\_0=\sqrt{1-p}\thinspace I$, $E\_1=\sqrt p\thinspace X$ 이고, [양자 오류정정부호](quantum-error-correction.md)는 이런 사상이 부호화된 상태에 미친 영향을 증후 측정과 보정으로 없애는 부호다.
+- 양자 키 분배. [양자 키 분배](quantum-key-distribution.md)에서 도청자가 얻는 정보는 도청자 쪽 축소 밀도 행렬로 적히고, 비밀성 증폭(privacy amplification)의 안전성도 그 행렬로 진술된다.
+- 잡음과 오류정정. 잡음은 $\rho\mapsto\sum_kE\_k\rho E\_k^\dagger$, $\sum_kE\_k^\dagger E\_k=I$ 꼴의 [양자 채널](quantum-channels.md)로 적히고, $E\_k$ 를 Kraus 연산자(Kraus operators)라 한다. 확률 $p$ 로 $X$ 가 걸리는 잡음은 $E\_0=\sqrt{1-p}\thinspace I$, $E\_1=\sqrt p\thinspace X$ 이고, [양자 오류정정부호](quantum-error-correction.md)는 이런 사상이 부호화된 상태에 미친 영향을 증후(syndrome) 측정과 보정으로 없애는 부호다.
 
-[^1]: L. P. Hughston, R. Jozsa, W. K. Wootters, A complete classification of quantum ensembles having a given density matrix, *Physics Letters A* 183 (1993), 14–18.
-[^2]: J. von Neumann, Wahrscheinlichkeitstheoretischer Aufbau der Quantenmechanik, *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen* (1927), 245–272.
+[^1]: L. P. Hughston, R. Jozsa, W. K. Wootters, A complete classification of quantum ensembles having a given density matrix, *Physics Letters A* 183 (1993), no. 1, 14–18, DOI 10.1016/0375-9601(93)90880-9.
+[^2]: J. von Neumann, Thermodynamik quantenmechanischer Gesamtheiten, *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse* (1927), 273–291, http://eudml.org/doc/59231.
 
 # 연관 문서
 
