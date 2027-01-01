@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T03:36:16.188Z",
-  "nextSeq": 3824,
+  "savedAt": "2027-01-01T05:39:07.090Z",
+  "nextSeq": 3825,
   "items": [
     {
       "id": "ca47a1a3",
@@ -156,22 +156,6 @@
       "seq": 3724
     },
     {
-      "id": "4e652c41",
-      "title": "인용 재확인: lonely-runner-conjecture",
-      "priority": 100,
-      "note": "검수 2026-12-28 moving-sofa-problem 과 같은 커밋 acb2d95. 각주마다 출처가 그 문장을 실제로 말하는지 본다",
-      "createdAt": "2026-12-27T23:30:50.223Z",
-      "seq": 3801
-    },
-    {
-      "id": "6cf5bf8f",
-      "title": "인용 재확인: hamiltonian-simulation hidden-subgroup-problem local-complementation simon-algorithm torontonian uhlmann-theorem",
-      "priority": 100,
-      "note": "검수 2026-12-29 quantum-walks, random-circuit-sampling 과 같은 커밋 166b3f55. 각주가 문장 내용을 실제로 말하는지 WebFetch 로 대조",
-      "createdAt": "2026-12-29T07:30:50.668Z",
-      "seq": 3804
-    },
-    {
       "id": "8fcf2913",
       "title": "인용 재확인: entanglement-of-formation entanglement-witness multipartite-entanglement postselected-quantum-computation quantum-entanglement",
       "priority": 100,
@@ -186,14 +170,6 @@
       "note": "검수 2026-12-29 pa-degrees, straight-skeleton 과 같은 커밋 088b9418",
       "createdAt": "2026-12-29T07:30:50.910Z",
       "seq": 3806
-    },
-    {
-      "id": "0c43da29",
-      "title": "검수 출처 재확인: spherical-designs, sic-povm, entropic-uncertainty",
-      "priority": 100,
-      "note": "검수 2026-12-30 complex-projective-designs 와 같은 출처. Seymour–Zaslavsky 1984 는 경로 연결 공간의 평균 집합 존재만 말하고 구면이나 사영 공간은 따름정리다. Renes 외 2004 SIC-POVM 논문의 각주가 붙은 문장을 원문과 대조하고 arXiv 번호(quant-ph/0310075)와 DOI 를 붙인다.",
-      "createdAt": "2026-12-29T23:33:11.270Z",
-      "seq": 3808
     },
     {
       "id": "e59171ae",
@@ -522,6 +498,14 @@
       "note": "130칸 보수에서 determinacy 의 사영 결정성 귀결을 Wikipedia PD 항목대로 고쳤다. projective-hierarchy 의 같은 서술과 Martin 1975 각주가 이와 맞는지 확인",
       "createdAt": "2026-12-31T09:50:03.051Z",
       "seq": 3815
+    },
+    {
+      "id": "088b1002",
+      "title": "인용 재확인 남은 것: 140칸 보수가 원문을 못 연 각주",
+      "priority": 50,
+      "note": "140칸. entropic-uncertainty 의 Maassen–Uffink 원문(혼합 상태 포함 여부)과 Ivanovic 1992 원문을 열지 못했다. hamiltonian-simulation 의 Feynman 1985 Optics News 원문도 못 열었다. spherical-designs 의 Bannai–Damerell II DOI 미확인. local-complementation 의 Oum 2005 DOI 미확인.",
+      "createdAt": "2027-01-01T05:39:06.974Z",
+      "seq": 3824
     },
     {
       "id": "49cf7fa3",
