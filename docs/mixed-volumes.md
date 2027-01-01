@@ -136,5 +136,6 @@ $L=B$ 로 두면 좌변이 겉면적의 $n$ 제곱에 비례하고 우변이 부
 - [Bernstein–Kushnirenko 정리](bernstein-kushnirenko.md)
 - [내재부피](intrinsic-volumes.md)
 - [Ehrhart 다항식](ehrhart-polynomial.md)
+- [구면 코사인 변환](spherical-cosine-transform.md)
 
 #analysis #combinatorics #measure_theory

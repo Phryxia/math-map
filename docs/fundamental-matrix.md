@@ -97,5 +97,6 @@ $$
 ## 더 알아보기
 
 - [삼초점 텐서](trifocal-tensor.md)
+- [번들 조정](bundle-adjustment.md)
 
 #linear_algebra #algorithms #optimization

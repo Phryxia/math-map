@@ -466,6 +466,7 @@ graph TD
 - [Fredholm 행렬식](fredholm-determinant.md): [핵 작용소](nuclear-operators.md)의 행렬식과 적분방정식
 - [Peter–Weyl 정리](peter-weyl.md): 콤팩트군 위 $L^2$ 의 기약표현 분해
   - [Funk 변환](funk-transform.md): 구면의 대원마다의 평균, 홀함수를 지우는 핵과 짝함수 위의 단사성, 차수 n 구면조화함수에 곱하는 P_n(0), 역변환 공식, 폭과 둘레가 같은 볼록체, Q-ball 확산 영상. Fourier 해석 갈래의 Radon 변환과 대수 개관의 구면조화함수를 먼저 읽는다
+    - [구면 코사인 변환](spherical-cosine-transform.md): 핵 |u·v| 로 구면 위의 함수를 적분하는 변환, 짝함수 위의 단사성, 차수마다 곱하는 수, S² 에서 Funk 변환과 잇는 식 (Δ+2)C = 4πF, 조노이드의 지지함수, Cauchy 사영 공식과 사영체, Shephard 문제. 기하 부등식 갈래의 혼합부피를 먼저 읽는다
 
 # 연관 문서
 
