@@ -115,6 +115,6 @@ Radon 변환은 빨리 감소하는 매끄러운 함수의 Schwartz 공간 위�
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [Funk 변환](funk-transform.md)
 
 #analysis #signal_processing #measure_theory

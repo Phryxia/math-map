@@ -96,6 +96,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [삼초점 텐서](trifocal-tensor.md)
 
 #linear_algebra #algorithms #optimization

@@ -150,5 +150,6 @@ Legendre 다항식 대신 Gegenbauer 다항식이 들어간다. $n=3$ 에서 위
 ## 더 알아보기
 
 - [구면 설계](spherical-designs.md)
+- [Funk 변환](funk-transform.md)
 
 #group_theory #analysis #functional_analysis
