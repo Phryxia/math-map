@@ -142,7 +142,7 @@ $$
 J_{k,1}\thinspace\cong\thinspace M_{k-1/2}^+(\Gamma_0(4))\thinspace\cong\thinspace M_{2k-2}(\mathrm{SL_2}(\mathbb Z))
 $$
 
-차수 $2$ 의 Siegel 형식을 직관 절처럼 $\phi_m$ 들로 적었을 때, $\phi_1$ 이 나머지 전부를 정하는 형식들이 Maass 승강(Maass lift)의 상이다. 이 사슬과 Maass 승강을 이어 가중치 $2k-2$ 의 타원 첨점형식에서 가중치 $k$ 의 Siegel 첨점형식을 만드는 사상을 Saito–Kurokawa 승강(Saito–Kurokawa lift)이라 한다.
+차수 $2$ 의 Siegel 형식을 직관 절처럼 $\phi_m$ 들로 적었을 때, $\phi_1$ 이 나머지 전부를 정하는 형식들이 Maass 승강(Maass lift)의 상이다. 이 사슬과 Maass 승강을 이어 가중치 $2k-2$ 의 타원 첨점형식에서 가중치 $k$ 의 Siegel 첨점형식을 만드는 사상을 Saito–Kurokawa 승강(Saito–Kurokawa lift)이라 한다. 지수 $N$ 의 Jacobi 형식에서 수준 $N$ 의 [파라모듈러 형식](paramodular-forms.md)을 만드는 Gritsenko 승강이 그 변형이다.
 
 ## 약한 Jacobi 형식의 환
 
@@ -179,6 +179,6 @@ $$
 
 ## 더 알아보기
 
-아직 연결한 문서가 없다.
+- [파라모듈러 형식](paramodular-forms.md)
 
 #number_theory #complex_analysis #algebra

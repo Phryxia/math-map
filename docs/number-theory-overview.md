@@ -258,6 +258,7 @@ graph TD
 - [Siegel 모듈라이 다양체](siegel-modular-variety.md): 주편극을 갖춘 복소 토러스를 분류하는 Siegel 상반공간의 몫
   - [Siegel 모듈러 형식](siegel-modular-forms.md): 그 몫 위 선다발의 절단으로 얻는 여러 변수의 모듈러 형식
     - [Jacobi 형식](jacobi-forms.md): 차수 2 Siegel 형식을 한 변수로 전개한 계수. 지표 1 의 공간이 반정수 가중치 형식과 동형이다
+      - [파라모듈러 형식](paramodular-forms.md): 수준 N 의 파라모듈러 군 K(N) 에 대한 차수 2 형식, 지수 N 의 Jacobi 형식에서 만드는 Gritsenko 승강, 가중치 2 소수 수준에서 처음 승강이 아닌 형식이 나오는 277, 아벨 곡면과 짝짓는 파라모듈러 추측
     - [Igusa 불변량](igusa-invariants.md): 종수 2 곡선을 정의하는 이진 6차형식의 불변량 $J_2,J_4,J_6,J_{10}$ 과 그 비로 얻는 모듈라이 공간의 좌표
   - [Shimura 다양체](shimura-varieties.md): 환원군과 Hermite 대칭영역의 쌍으로 모듈러 곡선과 Siegel 모듈라이 다양체를 한 구성으로 묶은 것. 수체 위의 모형과 코호몰로지 위의 Hecke 작용
     - [André–Oort 추측](andre-oort-conjecture.md): 부분다양체 위의 특수점이 특별 부분다양체 유한 개로 설명된다는 진술, 특이 모듈러스와 Pila 의 o-최소 증명

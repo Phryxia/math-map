@@ -61,7 +61,7 @@ LMS 와 LTS 의 목적함수는 볼록이 아니다. 관측값 $p$ 개를 지나
 
 - 이상치 탐지. 높은 붕괴점의 회귀로 구한 잔차는 이상치가 섞여도 크게 바뀌지 않으므로, 잔차가 큰 관측값을 이상치 후보로 표시한다.
 - 강건 척도 추정. 중앙값에서 잰 절대편차의 중앙값(median absolute deviation, MAD)은 붕괴점이 $1/2$ 이고, 이 값을 M-추정량의 척도로 쓴다.
-- 컴퓨터 비전의 모형 맞춤. 대응점의 절반 가까이가 틀린 자료에서 기하 변환을 추정할 때 LMS 와 같은 원리의 무작위 표본 합의(random sample consensus)를 쓴다.
+- 컴퓨터 비전의 모형 맞춤. 대응점의 절반 가까이가 틀린 자료에서 기하 변환을 추정할 때 LMS 와 같은 원리의 [RANSAC](ransac.md)(random sample consensus)을 쓴다.
 
 [^1]: F. R. Hampel, "A general qualitative definition of robustness", Annals of Mathematical Statistics 42 (1971), 1887–1896.
 [^2]: D. L. Donoho, P. J. Huber, "The notion of breakdown point", in *A Festschrift for Erich L. Lehmann*, Wadsworth (1983), 157–184.
@@ -79,5 +79,6 @@ LMS 와 LTS 의 목적함수는 볼록이 아니다. 관측값 $p$ 개를 지나
 
 - [절사평균](trimmed-mean.md)
 - [최소 공분산 행렬식 추정량](minimum-covariance-determinant.md)
+- [RANSAC](ransac.md)
 
 #statistics #optimization
