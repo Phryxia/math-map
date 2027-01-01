@@ -125,6 +125,7 @@ $f(x)=e^{-\pi x^2}$ 의 변환은 $\hat f(\xi)=e^{-\pi\xi^2}$ 로 자기 자신�
 - [불확정성 원리](uncertainty-principle.md)
 - [표본화 정리](sampling-theorem.md)
 - [Paley–Wiener 정리](paley-wiener-theorem.md)
+- [Radon 변환](radon-transform.md)
 
 ### 미분방정식과 분포
 

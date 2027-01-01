@@ -58,7 +58,7 @@ $w=0.5$, $n=4$ 이면 $b=1/16$ 이고 $E(k)=16$ 이다. $z=0.9$ 로 두면 $k=\l
 # 활용
 
 - 카메라 위치 결정. Fischler 와 Bolles 는 위치를 아는 표지가 찍힌 영상에서 촬영 지점을 구하는 위치 결정 문제(location determination problem)에 RANSAC 을 적용했다[^1].
-- 두 영상의 기하. 두 영상 사이의 대응점에서 기본 행렬(fundamental matrix)을 구할 때 점 $7$ 개로 된 표본으로 7점 알고리즘을 돌리고 Sampson 오차로 합의 집합을 센다[^2]. 같은 틀로 호모그래피(homography)도 추정한다[^6].
+- 두 영상의 기하. 두 영상 사이의 대응점에서 [기본 행렬](fundamental-matrix.md)(fundamental matrix)을 구할 때 점 $7$ 개로 된 표본으로 7점 알고리즘을 돌리고 Sampson 오차로 합의 집합을 센다[^2]. 같은 틀로 호모그래피(homography)도 추정한다[^6].
 - 파노라마 영상 합성. 특징점을 찾아 짝짓고, RANSAC 으로 두 영상 사이의 호모그래피와 맞는 짝들을 고른 뒤 영상을 이어 붙인다[^3][^9].
 
 [^1]: M. A. Fischler, R. C. Bolles, "Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography", *Communications of the ACM* 24 (1981), no. 6, 381–395, https://www.sri.com/wp-content/uploads/2021/12/ransac-publication.pdf

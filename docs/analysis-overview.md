@@ -371,6 +371,7 @@ graph TD
   - [불확정성 원리](uncertainty-principle.md): 함수와 변환의 분산의 곱에 대한 하한
   - [이산 Fourier 변환](fourier.md): 유한 순환군 위의 Fourier 해석
   - [합성곱](convolution.md): 평행이동의 가중평균, Young 부등식과 합성곱 정리, 평활화와 근사 항등원
+  - [Radon 변환](radon-transform.md): 직선이나 초평면마다의 적분, 사영 단면 정리, 걸러낸 역사영과 Riesz 퍼텐셜 꼴 역변환, 홀수 차원의 국소성, 지지 정리, 컴퓨터 단층 촬영
   - [파동방정식](wave-equation.md): 두 방향으로 이동하는 해와 d'Alembert 공식, 유한 전파 속도와 에너지 보존, Huygens 원리
     - [Klein–Gordon 방정식](klein-gordon-equation.md): 파동방정식에 되돌리는 힘 m²u 를 더한 방정식, 분산 관계 ω²=k²+m², 에너지 보존과 유한 전파 속도, Bessel 기본해, 비상대론 극한
   - [열방정식](heat-equation.md): 열핵과의 합성곱으로 쓴 해, 평활화와 최대값 원리, 고유함수 전개, 역방향 불량설정
