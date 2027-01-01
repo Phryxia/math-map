@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "savedAt": "2027-01-01T11:39:06.053Z",
-  "nextSeq": 3828,
+  "savedAt": "2027-01-01T13:29:03.496Z",
+  "nextSeq": 3833,
   "items": [
     {
       "id": "ca47a1a3",
@@ -202,6 +202,46 @@
       "note": "검수 12-31 morley-categoricity 와 같은 커밋. Bays 강의록 각주가 강최소 조건을 빼고 쓰인 곳이 없는지(stable-theories, group-configuration, groups-of-finite-morley-rank 먼저)",
       "createdAt": "2026-12-31T05:34:02.056Z",
       "seq": 3814
+    },
+    {
+      "id": "975ecf24",
+      "title": "검수 출처 재확인: mathematical-platonism, kan-complexes",
+      "priority": 100,
+      "note": "검수 2027-01-01 continuum-hypothesis(SEP 항목, Easton 가정과 Woodin 서술이 출처와 달랐음)와 simplicial-sets(Goerss–Jardine 절 번호가 틀렸음)와 같은 출처. 각주가 그 문장을 실제로 말하는지, 절 번호가 맞는지 본다.",
+      "createdAt": "2027-01-01T13:29:02.926Z",
+      "seq": 3828
+    },
+    {
+      "id": "fc30366e",
+      "title": "같은 커밋 문서 인용 대조: 1b9c6df 의 나머지 9개",
+      "priority": 100,
+      "note": "검수 2027-01-01 continuum-hypothesis 와 같은 커밋. boolean-valued-models constructible-universe determinacy fast-growing-hierarchy forcing goodstein-theorem iterated-forcing large-cardinal-hierarchy large-cardinals. 각주 대조와 지운 내용의 손실.",
+      "createdAt": "2027-01-01T13:29:03.037Z",
+      "seq": 3829
+    },
+    {
+      "id": "26711571",
+      "title": "같은 커밋 문서 인용 대조: 70d9b47 의 나머지 6개",
+      "priority": 100,
+      "note": "검수 2027-01-01 slaloms 와 같은 커밋. cardinal-characteristics foundations-overview higher-inductive-types homotopy-groups homotopy-type-theory synthetic-homotopy-theory.",
+      "createdAt": "2027-01-01T13:29:03.149Z",
+      "seq": 3830
+    },
+    {
+      "id": "fa41a377",
+      "title": "같은 커밋 문서 인용 대조: dbe25f2 의 나머지 9개",
+      "priority": 100,
+      "note": "검수 2027-01-01 groups-of-finite-morley-rank(손실) 와 같은 커밋. bad-groups differentially-closed-fields group-configuration strongly-minimal-groups surreal-numbers suslin-problem weak-choice-principles zilber-indecomposability zilber-trichotomy. 지운 줄에서 조건과 출처가 사라졌는지 본다.",
+      "createdAt": "2027-01-01T13:29:03.264Z",
+      "seq": 3831
+    },
+    {
+      "id": "54190c46",
+      "title": "검수 고칠 것: 144칸 표본 다섯의 흐름",
+      "priority": 100,
+      "note": "continuum-hypothesis 의 GCH 정의 동기, L 과 강제법이 독립성 증명의 두 도구라는 연결, MM 지지자, 지운 활용 항목(Banach 공간 반례, 공리 선택 기준)은 출처를 찾으면 되살림. simplicial-sets 의 퇴화 사상 동기, Δ 로 넘어가는 다리, 뿔과 신경의 예고, α_top 정의. sic-povm 의 정사면체를 고르는 까닭, 최소 다중항 정의. slaloms 의 h 가 무한대로 가는지의 중요성 예고, 서로 환원된다는 말의 정의, Sacks 성질의 쓰임. groups-of-finite-morley-rank 의 위수 공리 동기, 짝수형 등 정의, G^0 와 G° 표기, 연결 위수 3 군 분류 손실.",
+      "createdAt": "2027-01-01T13:29:03.377Z",
+      "seq": 3832
     },
     {
       "id": "c4f40bdb",
