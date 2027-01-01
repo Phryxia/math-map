@@ -57,7 +57,7 @@ $$
 
 ## 고전 하한
 
-고전 무작위 알고리즘이 Simon 문제를 상수 확률로 풀려면 $\Omega(2^{n/2})$ 번 질의해야 한다[^1]. 질의한 입력들 사이에 $x\oplus x'=s$ 인 쌍이 없으면 답한 값이 모두 다르고, 이 값들은 $s$ 에 대해 남은 후보들을 구별하지 못한다. 질의 $q$ 개가 만드는 쌍은 $\binom q2$ 개이고 쌍 하나가 $s$ 를 맞힐 확률이 약 $2^{-n}$ 이므로, [생일 문제](birthday-problem.md)와 같은 셈으로 $q$ 가 $2^{n/2}$ 규모여야 한다. 이 차이로, 어떤 오라클에 대해서는 BQP(bounded-error quantum polynomial time)가 BPP(bounded-error probabilistic polynomial time)에 포함되지 않는다[^1].
+고전 확률 알고리즘이 질의를 $2^{n/4}$ 번 이하로 하면, Simon 문제의 답을 맞힐 확률이 $1/2+2^{-n/2}$ 을 넘지 못한다[^1]. 질의한 입력들 사이에 $x\oplus x'=s$ 인 쌍이 없으면 답한 값이 모두 다르고, 이 값들은 $s$ 에 대해 남은 후보들을 구별하지 못한다. 질의 $q$ 개가 만드는 쌍은 $\binom q2$ 개이고 쌍 하나가 $s$ 를 맞힐 확률이 약 $2^{-n}$ 이므로, [생일 문제](birthday-problem.md)와 같은 셈으로 $q$ 가 $2^{n/2}$ 규모여야 한다. 이 차이로, 어떤 오라클에 대해서는 BQP(bounded-error quantum polynomial time)가 BPP(bounded-error probabilistic polynomial time)에 포함되지 않는다[^1].
 
 ## 숨은 부분군 문제
 
@@ -66,10 +66,10 @@ $f$ 는 $\mathbb F\_2^n$ 의 부분군 $H=\lbrace 0,s\rbrace$ 의 각 잉여류�
 # 활용
 
 - Shor 알고리즘. Shor 알고리즘의 위수 찾기는 이 회로 구조(균등 중첩, 질의, 둘째 레지스터 측정, Fourier 변환)를 그대로 쓰고 군만 바꾼 것이다.
-- 대칭키 암호의 양자 공격. 블록 암호의 구성 가운데 비밀값 $s$ 에 대해 $f(x)=f(x\oplus s)$ 꼴의 함수가 나오는 것이 있고, 그 함수에 중첩 상태로 질의할 수 있으면 Simon 알고리즘으로 $s$ 가 다항 시간에 나온다. Even–Mansour 구성과 3 라운드 Feistel 구성이 이렇게 깨진다[^2].
+- 대칭키 암호의 양자 공격. 블록 암호의 구성 가운데 비밀값 $s$ 에 대해 $f(x)=f(x\oplus s)$ 꼴의 함수가 나오는 것이 있고, 그 함수에 중첩 상태로 질의할 수 있으면 Simon 알고리즘으로 $s$ 가 다항 시간에 나온다. 이렇게 Even–Mansour 구성은 키가 다항 시간에 나오고, 3 라운드 Feistel 구성은 무작위 순열과 구별된다[^2].
 
-[^1]: D. R. Simon, On the power of quantum computation, *SIAM Journal on Computing* 26 (1997), 1474–1483.
-[^2]: H. Kuwakado, M. Morii, Security on the quantum-type Even-Mansour cipher, *Proceedings of the International Symposium on Information Theory and its Applications* (2012), 312–316; H. Kuwakado, M. Morii, Quantum distinguisher between the 3-round Feistel cipher and the random permutation, *Proceedings of the IEEE International Symposium on Information Theory* (2010), 2682–2685.
+[^1]: D. R. Simon, On the power of quantum computation, *SIAM Journal on Computing* 26 (1997), 1474–1483, DOI 10.1137/S0097539796298637.
+[^2]: H. Kuwakado, M. Morii, Security on the quantum-type Even-Mansour cipher, *Proceedings of the International Symposium on Information Theory and its Applications* (2012), 312–316; H. Kuwakado, M. Morii, Quantum distinguisher between the 3-round Feistel cipher and the random permutation, *Proceedings of the IEEE International Symposium on Information Theory* (2010), 2682–2685, DOI 10.1109/ISIT.2010.5513654.
 
 # 연관 문서
 

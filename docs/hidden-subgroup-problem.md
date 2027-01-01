@@ -56,7 +56,7 @@ $\mathbb Z/6\mathbb Z$ 의 지표는 $\chi_y(x)=e^{2\pi ixy/6}$ 이고, $H=\lbra
 
 ## 아벨군의 경우
 
-$G$ 가 유한 아벨군이면 Fourier 표본추출의 결과는 $H^\perp$ 에서 균등하다. $\vert gH\rangle$ 을 변환한 상태에서 $\chi$ 의 진폭은 $\chi(g)\sqrt{\vert H\vert/\vert G\vert}$ 에 $\tfrac1{\vert H\vert}\sum_{h\in H}\chi(h)$ 를 곱한 것이고, 이 평균은 $\chi\in H^\perp$ 이면 $1$, 아니면 $0$ 이다. 측정값들이 생성하는 부분군 $K$ 가 $H^\perp$ 보다 작으면 다음 측정값이 $K$ 에 들 확률은 $1/2$ 이하다. $H^\perp$ 의 진부분군 사슬은 길이가 $\log_2\vert G\vert$ 이하이므로 $O(\log\vert G\vert)$ 번 되풀이하면 높은 확률로 $H^\perp$ 의 생성원이 나오고, $H=\bigcap_{\chi\in H^\perp}\ker\chi$ 를 고전적으로 계산한다[^1]. 유한 아벨군의 양자 Fourier 변환은 $\log\vert G\vert$ 의 다항 크기 회로로 구현되므로 전체가 다항 시간이다.
+$G$ 가 유한 아벨군이면 Fourier 표본추출의 결과는 $H^\perp$ 에서 균등하고, $O(\log\vert G\vert)$ 번이면 $H$ 를 정할 수 있다[^1]. $\vert gH\rangle$ 을 변환한 상태에서 $\chi$ 의 진폭은 $\chi(g)\sqrt{\vert H\vert/\vert G\vert}$ 에 $\tfrac1{\vert H\vert}\sum_{h\in H}\chi(h)$ 를 곱한 것이고, 이 평균은 $\chi\in H^\perp$ 이면 $1$, 아니면 $0$ 이다. 측정값들이 생성하는 부분군 $K$ 가 $H^\perp$ 보다 작으면 다음 측정값이 $K$ 에 들 확률은 $1/2$ 이하다. $H^\perp$ 의 진부분군 사슬은 길이가 $\log_2\vert G\vert$ 이하이므로 $O(\log\vert G\vert)$ 번 되풀이하면 높은 확률로 $H^\perp$ 의 생성원이 나오고, $H=\bigcap_{\chi\in H^\perp}\ker\chi$ 를 고전적으로 계산한다. 유한 아벨군의 양자 Fourier 변환은 $\log\vert G\vert$ 의 다항 크기 회로로 구현되므로 전체가 다항 시간이다.
 
 ## 특수한 경우
 
@@ -68,7 +68,7 @@ $G$ 가 유한 아벨군이면 Fourier 표본추출의 결과는 $H^\perp$ 에�
 | 그래프 동형 | $S_{2n}$ | 두 그래프의 합의 자기동형군 |
 | 이면체군 문제 | $D_N$ | 반사 하나가 생성하는 부분군 |
 
-위수 찾기와 이산로그는 [Shor 알고리즘](shor-algorithm.md)이 푼다. 위수 찾기의 군 $\mathbb Z$ 는 무한군이어서 $\mathbb Z/Q\mathbb Z$ 로 잘라 근사하고, 그 오차를 [연분수](continued-fractions.md)로 처리한다. 실수 $\mathbb R$ 처럼 연속인 군에서 주기를 찾는 방법으로 [Pell 방정식](pell-equation.md)의 기본해와 수체의 단원군 조정자도 다항 시간에 구한다[^2].
+위수 찾기와 이산로그는 [Shor 알고리즘](shor-algorithm.md)이 푼다. 위수 찾기의 군 $\mathbb Z$ 는 무한군이어서 $\mathbb Z/Q\mathbb Z$ 로 잘라 근사하고, 그 오차를 [연분수](continued-fractions.md)로 처리한다. 실수 $\mathbb R$ 처럼 연속인 군에서 주기를 찾는 방법으로 [Pell 방정식](pell-equation.md)의 기본해와 실이차 수체의 조정자(regulator)도 다항 시간에 구한다[^2].
 
 ## 비아벨군의 경우
 
@@ -80,15 +80,15 @@ $G$ 가 유한 아벨군이면 Fourier 표본추출의 결과는 $H^\perp$ 에�
 # 활용
 
 - 소인수분해와 이산로그. [이산로그](discrete-logarithm.md)와 소인수분해가 아벨 숨은 부분군 문제이므로 RSA(Rivest–Shamir–Adleman)와 [타원곡선](elliptic-curves.md) 암호가 [양자 회로](quantum-circuits.md)에 대해 안전하지 않다.
-- 양자 내성 암호의 근거. [양자 내성 암호](post-quantum-cryptography.md)의 격자 기반 체계는 [최단벡터 문제](shortest-vector-problem.md)를 쓰고, 이 문제가 환원되는 이면체군 문제에 다항 시간 양자 알고리즘이 알려져 있지 않다는 것을 근거로 든다[^5].
+- 양자 내성 암호의 근거. [양자 내성 암호](post-quantum-cryptography.md)의 격자 기반 체계 일부는 [최단벡터 문제](shortest-vector-problem.md)의 한 꼴인 유일 최단벡터 문제의 어려움에 기대고, 이 문제가 환원되는 이면체군 문제에는 효율적인 양자 알고리즘이 알려져 있지 않다[^5].
 - 수체의 불변량. [대수적 수체](algebraic-number-fields.md)의 단원군과 류군을 실수와 정수 격자가 섞인 아벨군 위의 숨은 부분군 문제로 놓고 양자 다항 시간에 계산한다.
 
-[^1]: A. Yu. Kitaev, Quantum measurements and the Abelian stabilizer problem, arXiv:quant-ph/9511026 (1995). R. Jozsa, Quantum factoring, discrete logarithms, and the hidden subgroup problem, *Computing in Science & Engineering* 3 (2001), 34–43.
-[^2]: S. Hallgren, Polynomial-time quantum algorithms for Pell's equation and the principal ideal problem, *Journal of the ACM* 54 (2007), 1–19.
-[^3]: M. Ettinger, P. Høyer, E. Knill, The quantum query complexity of the hidden subgroup problem is polynomial, *Information Processing Letters* 91 (2004), 43–48.
-[^4]: G. Kuperberg, A subexponential-time quantum algorithm for the dihedral hidden subgroup problem, *SIAM Journal on Computing* 35 (2005), 170–188.
-[^5]: O. Regev, Quantum computation and lattice problems, *SIAM Journal on Computing* 33 (2004), 738–760.
-[^6]: S. Hallgren, C. Moore, M. Rötteler, A. Russell, P. Sen, Limitations of quantum coset states for graph isomorphism, *Journal of the ACM* 57 (2010), 34.
+[^1]: A. Yu. Kitaev, Quantum measurements and the Abelian Stabilizer Problem, arXiv:quant-ph/9511026 (1995). R. Jozsa, Quantum factoring, discrete logarithms, and the hidden subgroup problem, *Computing in Science & Engineering* 3 (2001), 34–43, DOI 10.1109/5992.909000, arXiv:quant-ph/0012084.
+[^2]: S. Hallgren, Polynomial-time quantum algorithms for Pell's equation and the principal ideal problem, *Journal of the ACM* 54 (2007), 1–19, DOI 10.1145/1206035.1206039.
+[^3]: M. Ettinger, P. Høyer, E. Knill, The quantum query complexity of the hidden subgroup problem is polynomial, *Information Processing Letters* 91 (2004), 43–48, DOI 10.1016/j.ipl.2004.01.024, arXiv:quant-ph/0401083.
+[^4]: G. Kuperberg, A subexponential-time quantum algorithm for the dihedral hidden subgroup problem, *SIAM Journal on Computing* 35 (2005), 170–188, arXiv:quant-ph/0302112.
+[^5]: O. Regev, Quantum computation and lattice problems, *SIAM Journal on Computing* 33 (2004), 738–760, DOI 10.1137/S0097539703440678, arXiv:cs/0304005.
+[^6]: S. Hallgren, C. Moore, M. Rötteler, A. Russell, P. Sen, Limitations of quantum coset states for graph isomorphism, *Journal of the ACM* 57 (2010), 34, DOI 10.1145/1857914.1857918, arXiv:quant-ph/0511148.
 
 # 연관 문서
 

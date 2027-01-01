@@ -90,14 +90,14 @@ $$
 
 # 활용
 
-- [양자 키 분배](quantum-key-distribution.md). 같은 논문의 다른 꼴 $H(X\vert E)+H(Z\vert R)\ge 1$ 에서 받는 사람 $R$ 의 불확실성 $H(Z\vert R)$ 는 오류율 $e$ 로 $h(e)$ 이하다. 그래서 엿듣는 사람의 불확실성이 $1-h(e)$ 이상이고, 여기서 정보 조정에 드는 $h(e)$ 를 빼면 키 비율의 하한 $1-2h(e)$ 가 나온다[^4].
-- 연속 변수. [불확정성 원리](uncertainty-principle.md)의 [Fourier 변환](fourier-transform.md) 쌍에서 $\vert f\vert^2$ 와 $\vert\hat f\vert^2$ 의 미분 엔트로피의 합이 $\ln\tfrac e2$ nat 이상이라는 Hirschman–Beckner 부등식(Hirschman–Beckner inequality)이 같은 꼴이다[^5]. 이 부등식에서 Heisenberg 부등식이 유도된다.
+- [양자 키 분배](quantum-key-distribution.md). 같은 논문은 키 비율의 하한 $\log\_2(1/c^2)-H(X\vert R)-H(Z\vert R)$ 를 주고, 큐비트의 켤레 관측량에서 이것이 Shor–Preskill 의 결과가 된다고 적는다[^4]. 켤레 관측량이면 $\log\_2(1/c^2)=1$ 이고, 오류율 $e$ 에서 두 조건부 엔트로피가 각각 $h(e)$ 이하이므로 $1-2h(e)$ 가 나온다.
+- 연속 변수. [불확정성 원리](uncertainty-principle.md)의 [Fourier 변환](fourier-transform.md)을 $\hat f(\xi)=\int f(x)e^{-2\pi ix\xi}dx$ 로 두면, $\vert f\vert^2$ 와 $\vert\hat f\vert^2$ 의 미분 엔트로피의 합이 $\ln\tfrac e2$ nat 이상이라는 Hirschman–Beckner 부등식(Hirschman–Beckner inequality)이 같은 꼴이다. Hirschman 이 약한 꼴을 보이고, Białynicki-Birula 와 Mycielski 가 Beckner 와 따로 위치와 운동량의 꼴로 증명했으며, 이 부등식에서 Heisenberg 부등식이 나온다[^5].
 
-[^1]: H. Maassen, J. B. M. Uffink, "Generalized entropic uncertainty relations", *Physical Review Letters* 60 (1988), 1103–1106.
-[^2]: D. Deutsch, "Uncertainty in quantum measurements", *Physical Review Letters* 50 (1983), 631–633.
+[^1]: H. Maassen, J. B. M. Uffink, "Generalized entropic uncertainty relations", *Physical Review Letters* 60 (1988), 1103–1106, DOI 10.1103/PhysRevLett.60.1103.
+[^2]: D. Deutsch, "Uncertainty in quantum measurements", *Physical Review Letters* 50 (1983), 631–633, DOI 10.1103/PhysRevLett.50.631.
 [^3]: I. D. Ivanovic, "An inequality for the sum of entropies of unbiased quantum measurements", *Journal of Physics A* 25 (1992), L363–L364.
-[^4]: M. Berta, M. Christandl, R. Colbeck, J. M. Renes, R. Renner, "The uncertainty principle in the presence of quantum memory", *Nature Physics* 6 (2010), 659–662.
-[^5]: I. Białynicki-Birula, J. Mycielski, "Uncertainty relations for information entropy in wave mechanics", *Communications in Mathematical Physics* 44 (1975), 129–132.
+[^4]: M. Berta, M. Christandl, R. Colbeck, J. M. Renes, R. Renner, "The uncertainty principle in the presence of quantum memory", *Nature Physics* 6 (2010), 659–662, DOI 10.1038/nphys1734, arXiv:0909.0950.
+[^5]: I. Białynicki-Birula, J. Mycielski, "Uncertainty relations for information entropy in wave mechanics", *Communications in Mathematical Physics* 44 (1975), 129–132, DOI 10.1007/BF01608825.
 
 # 연관 문서
 

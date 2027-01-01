@@ -24,7 +24,7 @@ $$
 
 ## 토론토니안
 
-$N\times N$ 복소 대칭행렬 $C$ 의 특이값이 모두 $1$ 보다 작다고 하자. 행과 열을 $Z\subseteq\lbrace 1,\dots,N\rbrace$ 로 제한한 부분행렬을 $C_Z$ 로 적는다. 다음 값을 $C$ 의 토론토니안이라 한다[^1].
+토론토니안을 처음 정의한 논문[^1]은 공분산 행렬 $\Sigma$ 로 만든 $2N\times 2N$ 행렬 $O=I-\Sigma^{-1}$ 의 부분행렬 행렬식을 부분집합마다 더한 합으로 정의한다. 이 문서는 순수 상태에서 이 합이 줄어든 $N\times N$ 꼴로 적는다. $N\times N$ 복소 대칭행렬 $C$ 의 특이값이 모두 $1$ 보다 작다고 하자. 행과 열을 $Z\subseteq\lbrace 1,\dots,N\rbrace$ 로 제한한 부분행렬을 $C_Z$ 로 적는다. 다음 값을 $C$ 의 토론토니안이라 한다.
 
 $$
 \mathrm{Tor}\thinspace C=\sum_{Z\subseteq\lbrace 1,\dots,N\rbrace}(-1)^{N-\vert Z\vert}\det\big(I-C_Z\overline{C_Z}\big)^{-1/2}
@@ -36,7 +36,7 @@ $$
 \mathrm{Tor}\thinspace B=1-1-1+\Big(\frac34\Big)^{-1}=\frac13
 $$
 
-혼합 상태까지 다룰 때는 공분산 행렬로 만든 $2N\times 2N$ 행렬의 행렬식으로 같은 합을 적는다[^1]. 이 문서는 순수 상태의 꼴로 적는다.
+혼합 상태까지 다룰 때는 위의 $2N\times 2N$ 행렬 $O$ 의 꼴을 그대로 쓴다[^1].
 
 # 성질
 
@@ -54,7 +54,7 @@ $Z$ 가 모드 전체이면 $B\overline B=U\thinspace\mathrm{diag}(t_j^2)\thinsp
 
 ## 클릭 확률 공식
 
-클릭 배치 $S$ 의 확률은 다음과 같다[^1].
+논문[^1]은 클릭 배치 $S$ 의 확률을 $\mathrm{Tor}(O\_S)/\sqrt{\det\Sigma}$ 로 적는다. 순수 압착 상태에서는 $\sqrt{\det\Sigma}$ 의 역수가 $\prod\_j(1-t\_j^2)^{1/2}$ 이라 다음과 같다.
 
 $$
 \Pr\lbrack S\rbrack=\prod_{j=1}^{m}(1-t_j^2)^{1/2}\cdot\mathrm{Tor}\thinspace B_S
@@ -74,7 +74,7 @@ $$
 
 ## 계산
 
-정의대로 계산하면 크기 $N$ 이하의 행렬식 $2^N$ 개가 들어 $O(N^32^N)$ 번의 연산이다. 토론토니안 계산은 #P-난해이고, 문턱 검출기를 쓴 Gauss 보손 표본추출도 광자 수를 세는 경우와 같은 꼴의 고전적 어려움을 갖는다는 논증이 있다[^1].
+정의대로 계산하면 크기 $N$ 이하의 행렬식 $2^N$ 개가 들어 $O(N^32^N)$ 번의 연산이다[^1]. 한 모드에 광자가 둘 이상 올 확률이 충분히 작으면, 표준 복잡도 추측 아래 문턱 검출기를 쓴 Gauss 보손 표본추출도 고전적으로 흉내 내기 어렵다는 논증이 있다[^1].
 
 # 활용
 
@@ -82,7 +82,7 @@ $$
 - 고전 흉내의 비용. 문턱 검출기 실험을 고전 컴퓨터로 정확히 흉내 내는 알고리즘은 클릭 배치마다 토론토니안을 계산하므로, 울린 검출기 수 $N$ 에 대해 $2^N$ 규모의 비용이 기준이 된다.
 - 그래프의 부호화. Gauss 보손 표본추출 문서처럼 $B=cA$ 로 그래프를 넣으면, 문턱 검출기의 클릭 배치는 정점 부분집합이고 그 확률이 $\mathrm{Tor}(cA_S)$ 다.
 
-[^1]: N. Quesada, J. M. Arrazola, N. Killoran, Gaussian boson sampling using threshold detectors, *Physical Review A* 98 (2018), 062322.
+[^1]: N. Quesada, J. M. Arrazola, N. Killoran, Gaussian boson sampling using threshold detectors, *Physical Review A* 98 (2018), 062322, DOI 10.1103/PhysRevA.98.062322, arXiv:1807.01639.
 
 # 연관 문서
 

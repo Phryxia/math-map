@@ -40,7 +40,7 @@ $$
 
 ## 국소 보완 규칙
 
-그래프 $G$ 와 정점 $a$ 에 대해 다음이 전체 위상을 빼고 성립한다[^1].
+그래프 $G$ 와 정점 $a$ 에 대해 다음이 전체 위상을 빼고 성립한다[^2]. 이 규칙은 Van den Nest, Dehaene, De Moor 가 이진 행렬의 꼴로 따로 찾았다[^1].
 
 $$
 \vert\tau\_a(G)\rangle=e^{-i\pi X\_a/4}\prod\_{b\in N(a)}e^{i\pi Z\_b/4}\thinspace\vert G\rangle
@@ -52,7 +52,7 @@ $\tau\_a(G)$ 에서 $b$ 의 이웃은 $N(b)$ 와 $N(a)\setminus b$ 의 대칭차
 
 ## Van den Nest–Dehaene–De Moor 정리
 
-두 그래프 상태 $\vert G\rangle,\vert H\rangle$ 가 국소 Clifford 동치인 것과, $G$ 에서 국소 보완을 몇 번 해서 $H$ 를 얻는 것은 동치다[^1]. 이것이 Van den Nest–Dehaene–De Moor 정리(Van den Nest–Dehaene–De Moor theorem)다. 국소 보완 규칙이 한쪽 방향이다. 반대 방향은 Gottesman–Knill 정리의 이진 표현으로 국소 Clifford 동치를 $\mathbb F\_2$ 위의 방정식으로 적고, 그 해가 국소 보완의 열에서 나온다는 것을 보여 증명한다. 모든 안정자 상태는 어떤 그래프 상태와 국소 Clifford 동치이기도 하다[^1].
+두 그래프 상태 $\vert G\rangle,\vert H\rangle$ 가 국소 Clifford 동치인 것과, $G$ 에서 국소 보완을 몇 번 해서 $H$ 를 얻는 것은 동치다[^1]. 이것이 Van den Nest–Dehaene–De Moor 정리(Van den Nest–Dehaene–De Moor theorem)다. 국소 보완 규칙이 한쪽 방향이다. 반대 방향은 안정자를 $\mathbb F\_2$ 위의 이진 심플렉틱 표현으로 적어 국소 Clifford 동치를 $\mathbb F\_2$ 위의 방정식으로 적고, 그 해가 국소 보완의 열에서 나온다는 것을 보여 증명한다. 모든 안정자 상태는 어떤 그래프 상태와 국소 Clifford 동치이기도 하다[^1].
 
 정점 $a$ 를 가운데에 둔 별 그래프에서 $a$ 에서 국소 보완하면 이웃끼리 모두 이어져 완전 그래프가 된다. 그래서 별 그래프와 완전 그래프의 그래프 상태는 국소 Clifford 동치이고, 둘 다 GHZ(Greenberger–Horne–Zeilinger) 상태 $\tfrac1{\sqrt 2}(\vert 0\cdots 0\rangle+\vert 1\cdots 1\rangle)$ 와 국소 Clifford 동치다.
 
@@ -68,12 +68,12 @@ $X$ 측정도 국소 보완 세 번과 정점 지우기로 적힌다[^2]. 그래
 - 계수 폭. 그래프의 계수 폭(rank-width)은 국소 보완으로 바뀌지 않고, 정점 부분 그래프에서 커지지 않는다[^4]. 계수 폭이 유계인 그래프 족의 그래프 상태에서는 측정 기반 계산이 고전적으로 흉내 내진다[^5]. 정사각형 격자는 계수 폭이 한 변의 길이와 함께 커지므로 이 결과에 걸리지 않는다.
 - 회로 간소화. 양자 회로를 그래프 꼴의 도형으로 적고 국소 보완과 그 변형으로 Clifford 부분의 정점을 지워 게이트 수를 줄이는 방법이 있다[^6].
 
-[^1]: M. Van den Nest, J. Dehaene, B. De Moor, Graphical description of the action of local Clifford transformations on graph states, *Physical Review A* 69 (2004), 022316.
-[^2]: M. Hein, J. Eisert, H. J. Briegel, Multiparty entanglement in graph states, *Physical Review A* 69 (2004), 062311.
-[^3]: A. Bouchet, Graphic presentations of isotropic systems, *Journal of Combinatorial Theory, Series B* 45 (1988), 58–76.
+[^1]: M. Van den Nest, J. Dehaene, B. De Moor, Graphical description of the action of local Clifford transformations on graph states, *Physical Review A* 69 (2004), 022316, DOI 10.1103/PhysRevA.69.022316, arXiv:quant-ph/0308151.
+[^2]: M. Hein, J. Eisert, H. J. Briegel, Multi-party entanglement in graph states, *Physical Review A* 69 (2004), 062311, DOI 10.1103/PhysRevA.69.062311, arXiv:quant-ph/0307130.
+[^3]: A. Bouchet, Graphic presentations of isotropic systems, *Journal of Combinatorial Theory, Series B* 45 (1988), 58–76, DOI 10.1016/0095-8956(88)90055-X.
 [^4]: S. Oum, Rank-width and vertex-minors, *Journal of Combinatorial Theory, Series B* 95 (2005), 79–100.
-[^5]: M. Van den Nest, W. Dür, G. Vidal, H. J. Briegel, Classical simulation versus universality in measurement-based quantum computation, *Physical Review A* 75 (2007), 012337.
-[^6]: R. Duncan, A. Kissinger, S. Perdrix, J. van de Wetering, Graph-theoretic simplification of quantum circuits with the ZX-calculus, *Quantum* 4 (2020), 279.
+[^5]: M. Van den Nest, W. Dür, G. Vidal, H. J. Briegel, Classical simulation versus universality in measurement-based quantum computation, *Physical Review A* 75 (2007), 012337, DOI 10.1103/PhysRevA.75.012337, arXiv:quant-ph/0608060.
+[^6]: R. Duncan, A. Kissinger, S. Perdrix, J. van de Wetering, Graph-theoretic simplification of quantum circuits with the ZX-calculus, *Quantum* 4 (2020), 279, DOI 10.22331/q-2020-06-04-279, arXiv:1902.03178.
 
 # 연관 문서
 

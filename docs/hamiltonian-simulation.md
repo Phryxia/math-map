@@ -94,7 +94,7 @@ $$
 
 ## 게이트 수
 
-$\Vert H\_j\Vert\le 1$ 이면 $\Vert\lbrack H\_j,H\_k\rbrack\Vert\le 2$ 이고, 오차를 $\varepsilon$ 이하로 두는 토막 수는 $r=O(L^2t^2/\varepsilon)$ 이다. 따라서 1차 곱 공식의 게이트 수는 $O(L^3t^2/\varepsilon)$ 이고, $n$, $t$, $1/\varepsilon$ 의 다항식이다[^2].
+$\Vert H\_j\Vert\le 1$ 이면 $\Vert\lbrack H\_j,H\_k\rbrack\Vert\le 2$ 이고, 오차를 $\varepsilon$ 이하로 두는 토막 수는 $r=O(L^2t^2/\varepsilon)$ 이다. 따라서 1차 곱 공식의 게이트 수는 $O(L^3t^2/\varepsilon)$ 이다[^1]. 토막 수가 $t^2/\varepsilon$ 에 비례하고 비용이 $n$, $t$, $1/\varepsilon$ 의 다항식이라는 것이 Lloyd 의 결과다[^2].
 
 교환하는 항의 쌍은 상한에 들어가지 않는다. 횡자기장 Ising 모형에서 $Z\_jZ\_{j+1}$ 은 $X\_j$, $X\_{j+1}$ 하고만 교환하지 않으므로 교환자의 합이 $O(n)$ 이고, 게이트 수가 $O(n^2t^2/\varepsilon)$ 로 준다.
 
@@ -108,7 +108,13 @@ $$
 V_{2k}(s)=V_{2k-2}(p_ks)^2\thinspace V_{2k-2}\big((1-4p_k)s\big)\thinspace V_{2k-2}(p_ks)^2,\qquad p_k=\frac1{4-4^{1/(2k-1)}}
 $$
 
-$V\_{2k}$ 의 한 토막은 지수 $O(5^kL)$ 개로 되고 $r$ 토막의 오차가 $O\big((Lt)^{2k+1}/r^{2k}\big)$ 이므로, 게이트 수가 $O\big(5^kL(Lt)^{1+1/(2k)}\varepsilon^{-1/(2k)}\big)$ 이다[^4]. $k$ 를 키우면 $t$ 에 대한 지수가 $1$ 에 다가간다.
+$V\_{2k}$ 의 한 토막은 지수 $O(5^kL)$ 개로 되고 $r$ 토막의 오차가 $O\big((Lt)^{2k+1}/r^{2k}\big)$ 이다. 토막 수 $r$ 에도 $5^k$ 꼴의 인자가 붙어서, $\tau=\Vert H\Vert t$ 로 두면 게이트 수는 다음과 같다[^4].
+
+$$
+O\big(5^{2k}L(L\tau)^{1+1/(2k)}\varepsilon^{-1/(2k)}\big)
+$$
+
+$k$ 를 키우면 $t$ 에 대한 지수가 $1$ 에 다가간다.
 
 ## 빨리 감기 불가능성
 
@@ -118,11 +124,13 @@ $V\_{2k}$ 의 한 토막은 지수 $O(5^kL)$ 개로 되고 $r$ 토막의 오차�
 
 ## 곱 공식 밖의 방법
 
-해밀토니언을 유니터리의 선형결합으로 쓰고 $e^{-iHt}$ 의 Taylor 급수를 자른 방법은 오차에 대한 의존을 $\log(1/\varepsilon)$ 로 줄인다[^5]. [양자 신호 처리](quantum-signal-processing.md)는 왼쪽 위 블록이 $H/\alpha$ 인 유니터리를 질의로 받아 다음 질의 수로 $e^{-iHt}$ 를 만든다[^6]. 이 수는 빨리 감기 불가능성의 하한 $\Omega(\alpha t)$ 와 오차에 대한 하한을 함께 만족한다.
+해밀토니언을 유니터리의 선형결합으로 쓰고 $e^{-iHt}$ 의 Taylor 급수를 자른 방법은 오차에 대한 의존을 $\log(1/\varepsilon)$ 로 줄인다[^5]. [양자 신호 처리](quantum-signal-processing.md)는 원소의 크기가 $\Vert H\Vert\_{\max}$ 이하인 $d$-성긴 해밀토니언에서 다음 질의 수로 $e^{-iHt}$ 를 만들고, 이 수는 모든 모수에서 알려진 하한과 맞는다[^6].
 
 $$
-O\Big(\alpha t+\frac{\log(1/\varepsilon)}{\log\log(1/\varepsilon)}\Big)
+O\Big(td\Vert H\Vert\_{\max}+\frac{\log(1/\varepsilon)}{\log\log(1/\varepsilon)}\Big)
 $$
+
+같은 저자들의 큐비트화(qubitization)는 왼쪽 위 블록이 $H/\alpha$ 인 유니터리를 질의로 받아 질의 $O(\alpha t+\log(1/\varepsilon))$ 번으로 $e^{-iHt}$ 를 만든다[^6].
 
 ## BQP 완전성
 
@@ -135,15 +143,15 @@ $$
 - 선형 연립방정식. [Harrow–Hassidim–Lloyd 알고리즘](harrow-hassidim-lloyd.md)은 $e^{-iAt}$ 를 양자 위상 추정에 넣어 $A$ 의 고윳값을 얻고 $A^{-1}\vert b\rangle$ 에 비례하는 상태를 만든다[^9].
 - 연속 시간 [양자 걸음](quantum-walks.md). 그래프의 인접행렬 $A$ 에 대한 $e^{-iAt}$ 가 연속 시간 양자 걸음이고, 성긴 해밀토니언의 시뮬레이션으로 회로가 된다.
 
-[^1]: A. M. Childs, Y. Su, M. C. Tran, N. Wiebe, S. Zhu, Theory of Trotter error with commutator scaling, *Physical Review X* 11 (2021), 011020.
-[^2]: S. Lloyd, Universal quantum simulators, *Science* 273 (1996), 1073–1078.
-[^3]: M. Suzuki, General theory of fractal path integrals with applications to many-body theories and statistical physics, *Journal of Mathematical Physics* 32 (1991), 400–407.
-[^4]: D. W. Berry, G. Ahokas, R. Cleve, B. C. Sanders, Efficient quantum algorithms for simulating sparse Hamiltonians, *Communications in Mathematical Physics* 270 (2007), 359–371.
-[^5]: D. W. Berry, A. M. Childs, R. Cleve, R. Kothari, R. D. Somma, Simulating Hamiltonian dynamics with a truncated Taylor series, *Physical Review Letters* 114 (2015), 090502.
-[^6]: G. H. Low, I. L. Chuang, Optimal Hamiltonian simulation by quantum signal processing, *Physical Review Letters* 118 (2017), 010501; G. H. Low, I. L. Chuang, Hamiltonian simulation by qubitization, *Quantum* 3 (2019), 163.
-[^7]: R. P. Feynman, Quantum mechanical computers, *Optics News* 11 (1985), 11–20.
-[^8]: R. P. Feynman, Simulating physics with computers, *International Journal of Theoretical Physics* 21 (1982), 467–488.
-[^9]: A. W. Harrow, A. Hassidim, S. Lloyd, Quantum algorithm for linear systems of equations, *Physical Review Letters* 103 (2009), 150502.
+[^1]: A. M. Childs, Y. Su, M. C. Tran, N. Wiebe, S. Zhu, Theory of Trotter error with commutator scaling, *Physical Review X* 11 (2021), 011020, DOI 10.1103/PhysRevX.11.011020, arXiv:1912.08854.
+[^2]: S. Lloyd, Universal quantum simulators, *Science* 273 (1996), 1073–1078, DOI 10.1126/science.273.5278.1073.
+[^3]: M. Suzuki, General theory of fractal path integrals with applications to many-body theories and statistical physics, *Journal of Mathematical Physics* 32 (1991), 400–407, DOI 10.1063/1.529425.
+[^4]: D. W. Berry, G. Ahokas, R. Cleve, B. C. Sanders, Efficient quantum algorithms for simulating sparse Hamiltonians, *Communications in Mathematical Physics* 270 (2007), 359–371, DOI 10.1007/s00220-006-0150-x, arXiv:quant-ph/0508139.
+[^5]: D. W. Berry, A. M. Childs, R. Cleve, R. Kothari, R. D. Somma, Simulating Hamiltonian dynamics with a truncated Taylor series, *Physical Review Letters* 114 (2015), 090502, DOI 10.1103/PhysRevLett.114.090502, arXiv:1412.4687.
+[^6]: G. H. Low, I. L. Chuang, Optimal Hamiltonian simulation by quantum signal processing, *Physical Review Letters* 118 (2017), 010501, DOI 10.1103/PhysRevLett.118.010501, arXiv:1606.02685; G. H. Low, I. L. Chuang, Hamiltonian simulation by qubitization, *Quantum* 3 (2019), 163, DOI 10.22331/q-2019-07-12-163, arXiv:1610.06546.
+[^7]: R. P. Feynman, Quantum mechanical computers, *Optics News* 11 (1985), 11–20. 재수록 *Foundations of Physics* 16 (1986), 507–531, DOI 10.1007/BF01886518.
+[^8]: R. P. Feynman, Simulating physics with computers, *International Journal of Theoretical Physics* 21 (1982), 467–488, DOI 10.1007/BF02650179.
+[^9]: A. W. Harrow, A. Hassidim, S. Lloyd, Quantum algorithm for linear systems of equations, *Physical Review Letters* 103 (2009), 150502, DOI 10.1103/PhysRevLett.103.150502, arXiv:0811.3171.
 
 # 연관 문서
 

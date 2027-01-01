@@ -101,7 +101,7 @@ $$
 
 ## 상태 복원 공식
 
-정리. 대칭 정보 완전 측정의 확률을 $p\_k=\mathrm{tr}(E\_k\rho)$ 라 하면 다음이 성립한다[^1].
+정리. 대칭 정보 완전 측정의 확률을 $p\_k=\mathrm{tr}(E\_k\rho)$ 라 하면 다음이 성립한다.
 
 $$
 \rho=\sum_{k=1}^{d^2}\Bigl((d+1)p_k-\frac1d\Bigr)\Pi_k
@@ -115,19 +115,19 @@ $$
 
 ## Zauner 추측
 
-**Zauner 추측(Zauner's conjecture)** 은 모든 차원 $d$ 에 Weyl–Heisenberg 군의 기준 벡터가 있다는 진술이다[^2]. Renes, Blume-Kohout, Scott, Caves 는 $d\le 45$ 에서 기준 벡터를 수치로 찾았고[^1], Scott 과 Grassl 은 이를 $d\le 67$ 로 늘렸다[^3]. 모든 $d$ 에서 대칭 정보 완전 측정이 있는지는 알려져 있지 않다[^4].
+**Zauner 추측(Zauner's conjecture)** 은 모든 차원 $d$ 에 Zauner 의 3차 Clifford 유니터리 $Z$ 의 고유벡터이기도 한 Weyl–Heisenberg 군의 기준 벡터가 있다는 진술이다[^2]. 기준 벡터가 있다는 약한 꼴은 Renes, Blume-Kohout, Scott, Caves 도 추측했다[^1]. 이들은 $d\le 4$ 에서 해석해로, $5\le d\le 45$ 에서 수치로 기준 벡터를 찾았고[^1], Scott 과 Grassl 은 이를 $d\le 67$ 로 늘렸다[^3]. 모든 $d$ 에서 대칭 정보 완전 측정이 있는지는 알려져 있지 않다[^4].
 
 # 활용
 
-- 양자 상태 단층 촬영(quantum state tomography). 장치 하나의 결과 빈도에서 상태 복원 공식으로 밀도 행렬을 계산한다[^1].
+- 양자 상태 단층 촬영(quantum state tomography). Renes 외[^1]는 대칭 정보 완전 측정이 단층 촬영에 쓰일 수 있다고 적었다. 장치 하나의 결과 빈도를 상태 복원 공식에 넣으면 밀도 행렬이 나온다.
 - 신호 설계. $\mathbb C^d$ 에서 벡터 $d^2$ 개로 Welch 상한의 등호를 만족하는 배치이므로, [압축 센싱](compressed-sensing.md)의 측정 행렬과 확산 수열의 후보다.
-- 대수적 수론. Appleby, Flammia, McConnell, Yard 는 알려진 기준 벡터의 성분이 실이차체(real quadratic field) $\mathbb Q(\sqrt{(d-3)(d+1)})$ 위의 광선유체(ray class field)에 들어 있음을 관찰했다[^5]. 광선유체는 [유체론](class-field-theory.md)에서 정의된다.
+- 대수적 수론. Appleby, Flammia, McConnell, Yard 는 알려진 모든 경우에서 기준 벡터로 만든 최소 다중항이 생성하는 체가 실이차체(real quadratic field) $\mathbb Q(\sqrt{(d-3)(d+1)})$ 위의 광선유체(ray class field)임을 관찰했다[^5]. 광선유체는 [유체론](class-field-theory.md)에서 정의된다.
 
-[^1]: J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves, "Symmetric informationally complete quantum measurements", *Journal of Mathematical Physics* 45 (2004), 2171–2180.
+[^1]: J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves, "Symmetric informationally complete quantum measurements", *Journal of Mathematical Physics* 45 (2004), 2171–2180, DOI 10.1063/1.1737053, arXiv:quant-ph/0310075.
 [^2]: G. Zauner, *Quantendesigns: Grundzüge einer nichtkommutativen Designtheorie*, Dissertation, Universität Wien (1999).
-[^3]: A. J. Scott, M. Grassl, "Symmetric informationally complete positive-operator-valued measures: A new computer study", *Journal of Mathematical Physics* 51 (2010), 042203.
-[^4]: C. A. Fuchs, M. C. Hoang, B. C. Stacey, "The SIC question: history and state of play", *Axioms* 6 (2017), 21.
-[^5]: M. Appleby, S. Flammia, G. McConnell, J. Yard, "SICs and algebraic number theory", *Foundations of Physics* 47 (2017), 1042–1059.
+[^3]: A. J. Scott, M. Grassl, "Symmetric informationally complete positive-operator-valued measures: A new computer study", *Journal of Mathematical Physics* 51 (2010), 042203, DOI 10.1063/1.3374022, arXiv:0910.5784.
+[^4]: C. A. Fuchs, M. C. Hoang, B. C. Stacey, "The SIC question: history and state of play", *Axioms* 6 (2017), 21, DOI 10.3390/axioms6030021, arXiv:1703.07901.
+[^5]: M. Appleby, S. Flammia, G. McConnell, J. Yard, "SICs and algebraic number theory", *Foundations of Physics* 47 (2017), 1042–1059, DOI 10.1007/s10701-017-0090-7, arXiv:1701.05200.
 
 # 연관 문서
 

@@ -48,7 +48,7 @@ $S^2$ 에서 하한은 $t=2,3,5$ 일 때 $4,6,12$ 이고, 정사면체, 정팔�
 
 ## 존재
 
-모든 $n$ 과 $t$ 에서 $t$-설계가 있다[^3]. Bondarenko, Radchenko, Viazovska 는 $N\ge c_n t^{n-1}$ 인 모든 $N$ 에서 점 $N$ 개의 $t$-설계가 있음을 보였다[^4]. 하한이 $t^{n-1}$ 규모이므로 이 점 개수의 차수는 더 줄일 수 없다.
+Seymour 와 Zaslavsky 는 경로 연결 공간에 평균 집합(averaging set)이 있음을 보였고, 그 따름정리로 모든 $n$ 과 $t$ 에서 점이 충분히 많은 $t$-설계가 있다[^3]. Bondarenko, Radchenko, Viazovska 는 $N\ge c_n t^{n-1}$ 인 모든 $N$ 에서 점 $N$ 개의 $t$-설계가 있음을 보였다[^4]. 하한이 $t^{n-1}$ 규모이므로 이 점 개수의 차수는 더 줄일 수 없다.
 
 # 활용
 
@@ -56,10 +56,10 @@ $S^2$ 에서 하한은 $t=2,3,5$ 일 때 $4,6,12$ 이고, 정사면체, 정팔�
 - 접촉 배치와 선형계획 상한. [Delsarte 선형계획 상한](delsarte-lp-bound.md)의 구면판은 차원 8 과 24 의 접촉수에서 240 과 196560 으로 등호가 되고, 등호를 만족하는 배치가 E₈ 와 Leech 격자의 단단한 설계다.
 - 양자 상태. 큐비트 상태의 Bloch 구면에서 구면 t-설계는 [복소 사영 설계](complex-projective-designs.md)와 같다.
 
-[^1]: P. Delsarte, J. M. Goethals, J. J. Seidel, "Spherical codes and designs", *Geometriae Dedicata* 6 (1977), 363–388.
-[^2]: E. Bannai, R. M. Damerell, "Tight spherical designs I", *Journal of the Mathematical Society of Japan* 31 (1979), 199–207.
-[^3]: P. D. Seymour, T. Zaslavsky, "Averaging sets: a generalization of mean values and spherical designs", *Advances in Mathematics* 52 (1984), 213–240.
-[^4]: A. Bondarenko, D. Radchenko, M. Viazovska, "Optimal asymptotic bounds for spherical designs", *Annals of Mathematics* 178 (2013), 443–452.
+[^1]: P. Delsarte, J. M. Goethals, J. J. Seidel, "Spherical codes and designs", *Geometriae Dedicata* 6 (1977), 363–388, DOI 10.1007/BF03187604.
+[^2]: E. Bannai, R. M. Damerell, "Tight spherical designs I", *Journal of the Mathematical Society of Japan* 31 (1979), 199–207, DOI 10.2969/jmsj/03110199; E. Bannai, R. M. Damerell, "Tight spherical designs. II", *Journal of the London Mathematical Society* (2) 21 (1980), 13–30.
+[^3]: P. D. Seymour, T. Zaslavsky, "Averaging sets: a generalization of mean values and spherical designs", *Advances in Mathematics* 52 (1984), 213–240, DOI 10.1016/0001-8708(84)90022-7.
+[^4]: A. Bondarenko, D. Radchenko, M. Viazovska, "Optimal asymptotic bounds for spherical designs", *Annals of Mathematics* 178 (2013), 443–452, DOI 10.4007/annals.2013.178.2.2, arXiv:1009.4407.
 
 # 연관 문서
 
