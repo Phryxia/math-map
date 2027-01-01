@@ -56,7 +56,7 @@ $\mathbf 0'$ 보다 낮고 $\mathbf 0'$ 과 같지 않은 PA 차수가 있다. �
 
 ## 최소 원소의 부재
 
-PA 차수의 모임에 최소 원소가 없다. $\mathbf a$ 가 PA 차수이면 $\mathbf b\lt \mathbf a$ 인 PA 차수 $\mathbf b$ 가 있다.
+PA 차수의 모임에 최소 원소가 없다. $\mathbf a$ 가 PA 차수이면 $\mathbf b\lt \mathbf a$ 인 PA 차수 $\mathbf b$ 가 있다. Kučera 와 Slaman 이 인용하는 Simpson 의 조밀성 정리에서도 이 사실이 따라 나온다[^1].
 
 증명의 요지. Peano 산술에 술어 기호 하나와 그 술어가 $X$ 를 나타낸다는 문장들을 더한 이론을 $X$ 에 상대화한 Peano 산술이라 한다. $X$ 가 완전하고 일관된 확장이고 $Y$ 가 $X$ 에 상대화한 Peano 산술의 완전하고 일관된 확장인 쌍 $X\oplus Y$ 전체는 비어 있지 않은 $\Pi^0\_1$ 부류이고, $\mathbf a$ 는 그 원소 하나 $X\oplus Y$ 를 계산하므로 $X\le\_T\mathbf a$ 이고 $Y\le\_T\mathbf a$ 다. $\mathbf 0$ 이 PA 차수가 아니라는 사실을 $X$ 에 상대화하면 $Y\not\le\_T X$ 다. $\mathbf a\le\_T X$ 이면 $Y\le\_T X$ 가 되어 어긋나므로 $X\lt\_T\mathbf a$ 이고, $X$ 의 차수가 $\mathbf a$ 보다 낮고 $\mathbf a$ 와 같지 않은 PA 차수다.
 
@@ -64,7 +64,7 @@ PA 차수는 Turing 차수의 순서에서 위로 닫힌 모임이면서 아래 
 
 ## 계산가능 열거 차수와의 관계
 
-계산가능 열거(computably enumerable) 집합의 차수 가운데 PA 차수인 것은 $\mathbf 0'$ 뿐이다.
+계산가능 열거(computably enumerable) 집합의 차수 가운데 PA 차수인 것은 $\mathbf 0'$ 뿐이다. Jockusch 와 Soare 는 PA 차수 이상인 계산가능 열거 차수가 $\mathbf 0'$ 뿐임을 보였다[^2].
 
 $A$ 가 계산가능 열거이고 PA 차수이면, 정의 절의 예 $\psi(e)=\varphi\_e(e)$ 에서 $1-\psi$ 의 전확장 $f$ 를 $A$ 가 계산한다. 이 $f$ 는 $\varphi\_e(e)$ 가 정의되는 모든 $e$ 에서 $f(e)\ne\varphi\_e(e)$ 이다. $W\_e$ 를 $e$ 번 프로그램이 멈추는 입력 전체라 하자. $f$ 를 계산가능한 인덱스 변환과 합성하면, $W\_{g(e)}\ne W\_e$ 가 모든 $e$ 에서 성립하는 $A$-계산가능 함수 $g$ 가 나온다. [Arslanov 완비성 판정법](arslanov-completeness-criterion.md)에 따라 그런 $g$ 를 계산하는 계산가능 열거 집합은 $A\equiv\_T\mathbf 0'$ 이다.
 
@@ -74,7 +74,7 @@ $A$ 가 계산가능 열거이고 PA 차수이면, 정의 절의 예 $\psi(e)=\v
 
 모든 Scott 집합은 PA 차수의 원소를 포함한다. 완전하고 일관된 확장을 가지로 갖는 계산가능 무한 이진 나무를 $R$ 이라 하자. $\mathcal S$ 는 비어 있지 않고 첫 조건에 따라 계산가능한 집합을 모두 포함하므로 $R\in\mathcal S$ 이고, 셋째 조건에서 $R$ 의 경로 하나가 $\mathcal S$ 에 있다. 그 경로가 완전하고 일관된 확장이다.
 
-가산 Scott 집합은 정확히 Peano 산술의 가산 비표준 모형의 표준 체계다.[^2] 표준 체계가 세 조건을 만족하는 것은 $M$ 안에서 귀납법과 코딩이 성립하는 데서 나오고, 거꾸로 가산 Scott 집합마다 그것을 표준 체계로 갖는 모형이 구성된다.
+가산 Scott 집합은 정확히 Peano 산술의 가산 비표준 모형의 표준 체계다.[^3] 표준 체계가 세 조건을 만족하는 것은 $M$ 안에서 귀납법과 코딩이 성립하는 데서 나오고, 거꾸로 가산 Scott 집합마다 그것을 표준 체계로 갖는 모형이 구성된다.
 
 앞 문단의 첫 방향은 가산이 아닌 모형에서도 성립해, 비표준 모형의 표준 체계는 모두 Scott 집합이다. 그래서 두 정리에 따라 Peano 산술의 비표준 모형은 모두 PA 차수의 집합을 코딩한다.
 
@@ -84,8 +84,9 @@ $A$ 가 계산가능 열거이고 PA 차수이면, 정의 절의 예 $\psi(e)=\v
 - Turing 차수의 순서에서 위로 닫혀 있으면서 최소 원소가 없는 모임의 예다. 계산가능 열거 차수 가운데 $\mathbf 0'$ 하나만 들어 있다.
 - [약한 König 보조정리](weak-konig-lemma.md)의 [모형론](model-theory.md)에서 쓰인다. Scott 집합의 셋째 조건이 이 보조정리를 집합족으로 적은 것이고, 가산 Scott 집합이 Peano 산술의 모형의 표준 체계라는 정리가 약한 König 보조정리와 Peano 산술의 비표준 모형을 잇는다.
 
-[^1]: C. G. Jockusch, "Degrees of functions with no fixed points", Logic, Methodology and Philosophy of Science VIII (1989), 191-201. 전확장으로 적은 특성화와 세 조건의 동치가 여기 있다.
-[^2]: Dana Scott, "Algebras of sets binumerable in complete extensions of arithmetic", Recursive Function Theory, *Proceedings of Symposia in Pure Mathematics* 5 (1962), 117-121. 가산 Scott 집합과 비표준 모형의 표준 체계가 같다는 정리가 여기 있다.
+[^1]: A. Kučera, T. A. Slaman, "Low upper bounds of ideals", arXiv:0708.3793. 정리 2.5 가 세 조건의 동치를 Scott 과 Solovay 의 결과로 적고, b 가 a 에 대해 PA 차수라는 관계 a ≪ b 가 조밀하고 a ≪ b 이면 a < b 라는 것을 Simpson 의 결과로 인용한다.
+[^2]: C. G. Jockusch, R. I. Soare, "Degrees of members of Π⁰₁ classes", *Pacific Journal of Mathematics* 40 (1972), 605–616, DOI 10.2140/pjm.1972.40.605. 따름정리 4.3.
+[^3]: Dana Scott, "Algebras of sets binumerable in complete extensions of arithmetic", Recursive Function Theory, *Proceedings of Symposia in Pure Mathematics* 5 (1962), 117-121. 가산 Scott 집합과 비표준 모형의 표준 체계가 같다는 정리가 여기 있다.
 
 # 연관 문서
 

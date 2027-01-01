@@ -50,9 +50,9 @@ $\mathrm{PP}\subseteq\mathrm{PostBQP}$ 의 요지. 직관 절의 큐비트 $(2^n
 - 고전 복잡도의 증명. PP 의 교집합 닫힘처럼 고전 부류의 성질을 양자 부류의 성질로 바꿔 증명한다[^1].
 - 양자 계산 모형의 비교. 측정 뒤 결과를 골라 남기는 다른 모형도 후선택을 허락하면 같은 부류가 되는지를 물어, 모형의 고전적 흉내 가능성을 판정한다.
 
-[^1]: S. Aaronson, Quantum computing, postselection, and probabilistic polynomial-time, *Proceedings of the Royal Society A* 461 (2005), 3473–3482.
-[^2]: R. Beigel, N. Reingold, D. Spielman, PP is closed under intersection, *Journal of Computer and System Sciences* 50 (1995), 191–202.
-[^3]: M. J. Bremner, R. Jozsa, D. J. Shepherd, Classical simulation of commuting quantum computations implies collapse of the polynomial hierarchy, *Proceedings of the Royal Society A* 467 (2011), 459–472.
+[^1]: S. Aaronson, Quantum computing, postselection, and probabilistic polynomial-time, *Proceedings of the Royal Society A* 461 (2005), 3473–3482, DOI 10.1098/rspa.2005.1546, arXiv:quant-ph/0412187.
+[^2]: R. Beigel, N. Reingold, D. Spielman, PP is closed under intersection, *Journal of Computer and System Sciences* 50 (1995), 191–202, DOI 10.1006/jcss.1995.1017.
+[^3]: M. J. Bremner, R. Jozsa, D. J. Shepherd, Classical simulation of commuting quantum computations implies collapse of the polynomial hierarchy, *Proceedings of the Royal Society A* 467 (2011), 459–472, DOI 10.1098/rspa.2010.0301, arXiv:1005.1407.
 
 # 연관 문서
 

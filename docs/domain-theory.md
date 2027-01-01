@@ -44,7 +44,7 @@ $$
 
 ## 영역
 
-원소 $k$ 가 어떤 방향집합의 상한 아래 있을 때마다 그 집합의 한 원소 아래 있으면 $k$ 를 **유한 근사원(compact element)** 이라 한다. 모든 원소가 자기 아래 유한 근사원들의 방향 상한이면 **대수적(algebraic)** 이라 하고, 이를 근사의 기저로 넓힌 연속적(continuous) dcpo 를 **영역(domain)** 이라 한다[^2]. 유한 근사원이 유한 시간에 관측되는 정보 조각에 해당하므로 영역은 계산 가능한 대상의 위상적 모형이 된다. 위로 닫혀 있고, 방향 상한이 안에 들면 이미 그 방향집합의 원소가 안에 드는 부분집합을 열린집합으로 삼은 것이 Scott 위상(Scott topology)이다. 여기서 열린집합이 관측 가능한 성질이고 연속사상이 Scott 연속 사상이다. 부분함수의 cpo 에서 유한 근사원은 유한 개의 입력에서만 정의된 부분함수이고, 모든 부분함수는 그런 것들의 상한이다.
+원소 $k$ 가 어떤 방향집합의 상한 아래 있을 때마다 그 집합의 한 원소 아래 있으면 $k$ 를 **유한 근사원(compact element)** 이라 한다. 모든 원소가 자기 아래 유한 근사원들의 방향 상한이면 **대수적(algebraic)** 이라 하고, 이를 근사의 기저로 넓힌 연속적(continuous) dcpo 를 **영역(domain)** 이라 한다[^1]. 유한 근사원이 유한 시간에 관측되는 정보 조각에 해당하므로 영역은 계산 가능한 대상의 위상적 모형이 된다. 위로 닫혀 있고, 방향 상한이 안에 들면 이미 그 방향집합의 원소가 안에 드는 부분집합을 열린집합으로 삼은 것이 Scott 위상(Scott topology)이다. 여기서 열린집합이 관측 가능한 성질이고 연속사상이 Scott 연속 사상이다. 부분함수의 cpo 에서 유한 근사원은 유한 개의 입력에서만 정의된 부분함수이고, 모든 부분함수는 그런 것들의 상한이다.
 
 # 성질
 
@@ -56,7 +56,7 @@ $$
 \mathrm{lfp}(F)=\bigsqcup_{n\ge0}F^n(\bot)
 $$
 
-이다[^2]. 나아가 $F(x)\sqsubseteq x$ 인 모든 $x$ 에 대해 $\mathrm{lfp}(F)\sqsubseteq x$ 다.
+이다[^1]. 나아가 $F(x)\sqsubseteq x$ 인 모든 $x$ 에 대해 $\mathrm{lfp}(F)\sqsubseteq x$ 다.
 
 *증명.* $\bot\sqsubseteq F(\bot)$ 이고 단조성으로 $F^n(\bot)$ 이 사슬이므로 상한 $x^\ast$ 이 존재한다. 연속성으로 $F(x^\ast)=\bigsqcup_n F^{n+1}(\bot)$ 이고, 이 사슬은 원래 사슬에서 $\bot$ 하나만 빠진 것이어서 상한이 같으므로 $x^\ast$ 다. 최소성은 $F(x)\sqsubseteq x$ 에서 귀납으로 $F^n(\bot)\sqsubseteq x$ 를 얻어 나온다.
 
@@ -103,14 +103,14 @@ $\mathrm{loop}$ 의 방정식은 모든 함수를 해로 받아들이므로 해�
 
 ## 프로그램 의미론과 정적 분석
 
-- 표시적 의미론(denotational semantics).[^3] 각 구문에 영역의 원소를 대응시키고 재귀와 반복은 최소 고정점으로 해석한다. `while` 루프도 $F$ 하나로 적히므로 같은 정리가 적용된다.
+- 표시적 의미론(denotational semantics).[^2] 각 구문에 영역의 원소를 대응시키고 재귀와 반복은 최소 고정점으로 해석한다. `while` 루프도 $F$ 하나로 적히므로 같은 정리가 적용된다.
 - 추상해석. 정적 분석은 추상 영역 위 단조 사상의 최소 고정점을 구하는 일이며, 영역의 높이가 무한하면 widening(확대 연산)으로 반복을 멈추고, 최소 고정점 대신 그 위의 고정점 근사를 얻는다.
 - 양상논리와 $\mu$ 계산. 최소·최대 고정점 연산자를 갖는 논리의 의미론은 Knaster–Tarski 정리로 주어지고, 유한 모형에서는 반복이 유한 단계에 멈추므로 모형 검사 알고리즘이 고정점 반복이다.
 - 재귀적 자료형. 리스트나 트리처럼 자기참조적으로 정의된 타입도 영역 방정식의 해로 구성된다.
 
-[^2]: S. Abramsky, A. Jung, *Domain Theory*, Handbook of Logic in Computer Science, vol. 3, Oxford University Press (1994), 1–168. dcpo, 연속영역, 고정점 정리(정리 2.1.19)의 표준 정리본. 최소원을 가진 dcpo 를 pointed dcpo 라 부른다.
+[^1]: S. Abramsky, A. Jung, *Domain Theory*, Handbook of Logic in Computer Science, vol. 3, Oxford University Press (1994), 1–168, ISBN 978-0-19-853762-5. dcpo, 연속영역, 고정점 정리(정리 2.1.19)의 표준 정리본. 최소원을 가진 dcpo 를 pointed dcpo 라 부른다.
 
-[^3]: G. Winskel, *The Formal Semantics of Programming Languages*, MIT Press (1993), ISBN 978-0-262-23169-5, 5 장과 8 장. 최소 고정점으로 재귀와 `while` 을 해석하는 절차.
+[^2]: G. Winskel, *The Formal Semantics of Programming Languages*, MIT Press (1993), ISBN 978-0-262-23169-5, 5 장과 8 장. 최소 고정점으로 재귀와 `while` 을 해석하는 절차.
 
 # 연관 문서
 

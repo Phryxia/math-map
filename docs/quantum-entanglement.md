@@ -124,7 +124,7 @@ $$
 
 ## 분리 가능성 판정의 계산 복잡도
 
-차원이 커지면 부분 전치로는 판정이 끝나지 않고, 부분 전치가 잡지 못하는 상태는 [얽힘 증인](entanglement-witness.md)으로 검출한다. 밀도 행렬이 주어질 때 그것이 분리 가능한지 다항식 역수의 정밀도로 판정하는 문제는 NP(nondeterministic polynomial time)-어려움(NP-hard)이다[^5]. NP-어려움은 NP 의 모든 문제가 다항 시간에 그 문제로 환산된다는 뜻이고, 환산의 정의는 [NP-완전성](np-completeness.md)에서 다룬다.
+차원이 커지면 부분 전치로는 판정이 끝나지 않고, 부분 전치가 잡지 못하는 상태는 [얽힘 증인](entanglement-witness.md)으로 검출한다. 밀도 행렬이 주어질 때 그것이 분리 가능한지 판정하는 문제는 정밀도가 차원에 지수적으로 작을 때 NP(nondeterministic polynomial time)-어려움(NP-hard)이고[^5], 다항식 역수의 정밀도에서도 NP-어려움이다[^6]. NP-어려움은 NP 의 모든 문제가 다항 시간에 그 문제로 환산된다는 뜻이고, 환산의 정의는 [NP-완전성](np-completeness.md)에서 다룬다.
 
 # 활용
 
@@ -135,11 +135,12 @@ $$
 - 텐서의 계수. 진폭 행렬의 계수는 [텐서곱](tensor-products.md)의 원소를 단순텐서의 합으로 쓸 때 필요한 항의 최소 개수다. 세 계 이상의 [다자간 얽힘](multipartite-entanglement.md)은 3 차 이상 텐서의 계수로 분류된다.
 - 위상적 상. [애니온](anyons.md)을 갖는 2 차원 계의 바닥 상태는 영역 하나의 얽힘 엔트로피에 총 양자 차원으로 정해지는 보정항이 붙는다.
 
-[^1]: M. A. Nielsen, Conditions for a class of entanglement transformations, *Physical Review Letters* 83 (1999), 436–439.
-[^2]: C. H. Bennett, H. J. Bernstein, S. Popescu, B. Schumacher, Concentrating partial entanglement by local operations, *Physical Review A* 53 (1996), 2046–2052.
-[^3]: A. Peres, Separability criterion for density matrices, *Physical Review Letters* 77 (1996), 1413–1415.
-[^4]: M. Horodecki, P. Horodecki, R. Horodecki, Separability of mixed states: necessary and sufficient conditions, *Physics Letters A* 223 (1996), 1–8.
-[^5]: L. Gurvits, Classical deterministic complexity of Edmonds' problem and quantum entanglement, *Proceedings of the 35th ACM Symposium on Theory of Computing* (2003), 10–19.
+[^1]: M. A. Nielsen, Conditions for a class of entanglement transformations, *Physical Review Letters* 83 (1999), 436–439, DOI 10.1103/PhysRevLett.83.436, arXiv:quant-ph/9811053.
+[^2]: C. H. Bennett, H. J. Bernstein, S. Popescu, B. Schumacher, Concentrating partial entanglement by local operations, *Physical Review A* 53 (1996), 2046–2052, DOI 10.1103/PhysRevA.53.2046, arXiv:quant-ph/9511030.
+[^3]: A. Peres, Separability criterion for density matrices, *Physical Review Letters* 77 (1996), 1413–1415, DOI 10.1103/PhysRevLett.77.1413, arXiv:quant-ph/9604005.
+[^4]: M. Horodecki, P. Horodecki, R. Horodecki, Separability of mixed states: necessary and sufficient conditions, *Physics Letters A* 223 (1996), 1–8, DOI 10.1016/S0375-9601(96)00706-2, arXiv:quant-ph/9605038.
+[^5]: L. Gurvits, Classical deterministic complexity of Edmonds' problem and quantum entanglement, *Proceedings of the 35th ACM Symposium on Theory of Computing* (2003), 10–19, DOI 10.1145/780542.780545, arXiv:quant-ph/0303055.
+[^6]: S. Gharibian, Strong NP-hardness of the quantum separability problem, *Quantum Information and Computation* 10 (2010), 343–360, arXiv:0810.4507.
 
 # 연관 문서
 

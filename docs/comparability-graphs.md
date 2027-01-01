@@ -47,7 +47,7 @@ Gallai 는 비교 가능성 그래프를 금지 유도 부분그래프의 목록
 - [순열 그래프](permutation-graphs.md). 순열에서 순서가 뒤바뀐 두 수를 이은 그래프는 비교 가능성 그래프이면서 여그래프도 비교 가능성 그래프다. 그 역은 순열 그래프 문서에서 다룬다.
 
 [^1]: T. Gallai, "Transitiv orientierbare Graphen", *Acta Mathematica Academiae Scientiarum Hungaricae* **18** (1967), 25–66, DOI 10.1007/BF02020961.
-[^2]: R. M. McConnell, J. P. Spinrad, "Modular decomposition and transitive orientation", *Discrete Mathematics* **201** (1999), 189–241.
+[^2]: R. M. McConnell, J. P. Spinrad, "Modular decomposition and transitive orientation", *Discrete Mathematics* **201** (1999), 189–241, DOI 10.1016/S0012-365X(98)00319-7.
 [^3]: P. C. Gilmore, A. J. Hoffman, "A characterization of comparability graphs and of interval graphs", *Canadian Journal of Mathematics* **16** (1964), 539–548, DOI 10.4153/CJM-1964-055-5.
 
 # 연관 문서

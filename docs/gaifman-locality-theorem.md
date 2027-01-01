@@ -64,13 +64,13 @@ $$
 
 - 유한 모형론(finite model theory)의 표현력 증명. 근방의 모양만 비교하면 되므로, 구조마다 게임의 전략을 새로 짜지 않고 1차 문장으로 적히지 않는 성질을 보인다. 관계 대수(relational algebra)의 질의가 그래프의 도달 가능성을 계산하지 못한다는 것이 이것으로 증명된다.
 - 단항 존재 2차 논리의 분리. [Fagin 정리](fagin-theorem.md)의 존재 2차 문장에서 고르는 관계를 단항으로 제한한 논리에서, 그래프가 연결되지 않았다는 성질은 적히지만 연결되었다는 성질은 적히지 않는다. Fagin, Stockmeyer, Vardi 는 Hanf 의 기법과 단항 2차 논리의 Ehrenfeucht–Fraïssé 게임으로 이 분리의 간단한 증명을 주었다.[^2]
-- 1차 문장의 판정 알고리즘. 정점의 차수가 상수 $\Delta$ 이하인 구조에서는 반지름 $r$ 근방의 모양이 유한 가지이므로, 원소마다 근방의 모양을 세면 고정된 1차 문장의 참 거짓이 구조의 크기에 선형인 시간에 정해진다([Seese 정리](seese-theorem.md)).[^4]
+- 1차 문장의 판정 알고리즘. 정점의 차수가 상수 $\Delta$ 이하인 구조에서는 반지름 $r$ 근방의 모양이 유한 가지이므로, 원소마다 근방의 모양을 세면 고정된 1차 문장의 참 거짓이 구조의 크기에 선형인 시간에 정해진다([Seese 정리](seese-theorem.md)).[^3]
 
 [^1]: H. Gaifman, "On local and non-local properties", in J. Stern (ed.), *Proceedings of the Herbrand Symposium, Logic Colloquium '81*, North-Holland (1982), 105–135, DOI 10.1016/S0049-237X(08)71879-2.
 
 [^2]: R. Fagin, L. J. Stockmeyer, M. Y. Vardi, "On monadic NP vs monadic co-NP", Information and Computation 120 (1995), 78–92, DOI 10.1006/inco.1995.1100.
 
-[^4]: D. Seese, "Linear time computable problems and first-order descriptions", Mathematical Structures in Computer Science 6 (1996), 505–526, DOI 10.1017/S0960129500070079.
+[^3]: D. Seese, "Linear time computable problems and first-order descriptions", Mathematical Structures in Computer Science 6 (1996), 505–526, DOI 10.1017/S0960129500070079.
 
 # 연관 문서
 

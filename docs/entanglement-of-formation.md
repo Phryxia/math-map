@@ -71,10 +71,10 @@ $E_F(\rho\otimes\sigma)=E_F(\rho)+E_F(\sigma)$ 가 모든 상태에서 성립하
 - 얽힘의 비교. 실험에서 얻은 두 큐비트 상태의 밀도 행렬로 공존도를 계산하고, 얽힘 형성량으로 그 상태를 벨 상태 몇 분의 일 쌍에 해당하는지로 적는다.
 - 양자 채널의 용량. 가법성 문제의 동치를 통해 얽힘 형성량의 계산이 양자 채널로 보낼 수 있는 고전 정보량의 계산과 같은 문제가 된다.
 
-[^1]: C. H. Bennett, D. P. DiVincenzo, J. A. Smolin, W. K. Wootters, "Mixed-state entanglement and quantum error correction", *Physical Review A* 54 (1996), 3824–3851.
-[^2]: W. K. Wootters, "Entanglement of formation of an arbitrary state of two qubits", *Physical Review Letters* 80 (1998), 2245–2248.
-[^3]: P. M. Hayden, M. Horodecki, B. M. Terhal, "The asymptotic entanglement cost of preparing a quantum state", *Journal of Physics A* 34 (2001), 6891–6898.
-[^4]: P. W. Shor, "Equivalence of additivity questions in quantum information theory", *Communications in Mathematical Physics* 246 (2004), 453–472; M. B. Hastings, "Superadditivity of communication capacity using entangled inputs", *Nature Physics* 5 (2009), 255–257.
+[^1]: C. H. Bennett, D. P. DiVincenzo, J. A. Smolin, W. K. Wootters, "Mixed-state entanglement and quantum error correction", *Physical Review A* 54 (1996), 3824–3851, DOI 10.1103/PhysRevA.54.3824, arXiv:quant-ph/9604024.
+[^2]: W. K. Wootters, "Entanglement of formation of an arbitrary state of two qubits", *Physical Review Letters* 80 (1998), 2245–2248, DOI 10.1103/PhysRevLett.80.2245, arXiv:quant-ph/9709029.
+[^3]: P. M. Hayden, M. Horodecki, B. M. Terhal, "The asymptotic entanglement cost of preparing a quantum state", *Journal of Physics A* 34 (2001), 6891–6898, DOI 10.1088/0305-4470/34/35/314, arXiv:quant-ph/0008134.
+[^4]: P. W. Shor, "Equivalence of additivity questions in quantum information theory", *Communications in Mathematical Physics* 246 (2004), 453–472, DOI 10.1007/s00220-003-0981-7, arXiv:quant-ph/0305035; M. B. Hastings, "Superadditivity of communication capacity using entangled inputs", *Nature Physics* 5 (2009), 255–257, DOI 10.1038/nphys1224, arXiv:0809.3972.
 
 # 연관 문서
 

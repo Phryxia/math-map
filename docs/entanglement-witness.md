@@ -52,7 +52,7 @@ $$
 
 ## 속박 얽힘
 
-얽혀 있으면서 부분 전치의 고윳값이 모두 $0$ 이상인 상태를 **PPT 얽힌 상태**(positive partial transpose)라 한다. 이런 상태는 $\mathbb C^2\otimes\mathbb C^2$ 와 $\mathbb C^2\otimes\mathbb C^3$ 에는 없고, $\mathbb C^3\otimes\mathbb C^3$ 과 $\mathbb C^2\otimes\mathbb C^4$ 에는 있다[^1]. PPT 얽힌 상태의 사본을 아무리 많이 모아도 국소 연산과 고전 통신으로 $\vert\Phi^+\rangle$ 을 얻을 수 없어서, 이 얽힘을 **속박 얽힘(bound entanglement)** 이라 한다[^2]. 이 성질은 [얽힘 정제](entanglement-distillation.md)의 정제 가능 얽힘이 $0$ 이라는 것이다.
+얽혀 있으면서 부분 전치의 고윳값이 모두 $0$ 이상인 상태를 **PPT 얽힌 상태**(positive partial transpose)라 한다. 이런 상태는 $\mathbb C^2\otimes\mathbb C^2$ 와 $\mathbb C^2\otimes\mathbb C^3$ 에는 없고[^3], $\mathbb C^3\otimes\mathbb C^3$ 과 $\mathbb C^2\otimes\mathbb C^4$ 에는 있다[^1]. PPT 얽힌 상태의 사본을 아무리 많이 모아도 국소 연산과 고전 통신으로 $\vert\Phi^+\rangle$ 을 얻을 수 없어서, 이 얽힘을 **속박 얽힘(bound entanglement)** 이라 한다[^2]. 이 성질은 [얽힘 정제](entanglement-distillation.md)의 정제 가능 얽힘이 $0$ 이라는 것이다.
 
 # 성질
 
@@ -62,7 +62,7 @@ $$
 
 ## 양성 사상 판정법
 
-$\rho$ 가 분리 가능한 것은 [양자 채널](quantum-channels.md)의 정의에 나오는 모든 양성 사상 $\Lambda$ 에 대해 $(\mathrm{id}\otimes\Lambda)(\rho)$ 의 고윳값이 모두 $0$ 이상인 것과 동치다[^3]. 분리 가능한 상태에서는 $\Lambda$ 가 각 $\rho\_k^B$ 를 양의 준정부호 행렬로 보내므로 한 방향이 바로 나온다. $\Lambda$ 를 전치로 잡은 것이 부분 전치 판정법이다. 양성이지만 완전 양성이 아닌 사상 가운데 전치와 완전 양성 사상의 합으로 쓰이지 않는 것을 쓰면 분해 가능하지 않은 증인이 나오고, 이 증인만이 PPT 얽힌 상태를 검출한다.
+$\rho$ 가 분리 가능한 것은 [양자 채널](quantum-channels.md)의 정의에 나오는 모든 양성 사상 $\Lambda$ 에 대해 $(\mathrm{id}\otimes\Lambda)(\rho)$ 의 고윳값이 모두 $0$ 이상인 것과 동치다[^3]. 분리 가능한 상태에서는 $\Lambda$ 가 각 $\rho\_k^B$ 를 양의 준정부호 행렬로 보내므로 한 방향이 바로 나온다. $\Lambda$ 를 전치로 잡은 것이 부분 전치 판정법이다. 완전 양성 사상 $\Lambda\_1$ 과, 완전 양성 사상 $\Lambda\_2$ 에 전치를 합성한 사상의 합 $\Lambda\_1+\Lambda\_2\circ T$ 로 쓰이는 양성 사상을 분해 가능하다고 한다. 분해 가능한 사상에서 나오는 증인은 $P+Q^{T\_B}$ 꼴이고($P,Q$ 는 양의 준정부호, $T\_B$ 는 부분 전치), PPT 상태 $\rho$ 에서 $\mathrm{tr}(P\rho)+\mathrm{tr}(Q\rho^{T\_B})\ge 0$ 이다. 그래서 PPT 얽힌 상태를 검출하는 증인은 분해 가능하지 않은 사상에서만 나온다.
 
 ## 분해 가능한 증인의 한계
 
@@ -84,9 +84,9 @@ $$
 - 양자 키 분배. [양자 키 분배](quantum-key-distribution.md)에서 두 사람이 나눠 가진 상태가 분리 가능하면 비밀 키를 만들 수 없다. 측정 결과의 상관으로 증인의 기댓값이 음수임을 보이는 것이 안전성의 필요조건이다.
 - [Bell 부등식](bell-inequality.md). Bell 부등식의 CHSH(Clauser–Horne–Shimony–Holt) 연산자 $B$ 에서 $2I-B$ 는 기댓값이 국소 숨은 변수 모형에서 $0$ 이상인 관측량이고, 측정 장치를 믿지 않아도 쓰이는 증인이다. 장치를 믿으면 같은 측정으로 더 넓은 범위의 얽힌 상태를 검출하는 증인이 있다.
 
-[^1]: P. Horodecki, Separability criterion and inseparable mixed states with positive partial transposition, *Physics Letters A* 232 (1997), 333–339.
-[^2]: M. Horodecki, P. Horodecki, R. Horodecki, Mixed-state entanglement and distillation: is there a "bound" entanglement in nature?, *Physical Review Letters* 80 (1998), 5239–5242.
-[^3]: M. Horodecki, P. Horodecki, R. Horodecki, Separability of mixed states: necessary and sufficient conditions, *Physics Letters A* 223 (1996), 1–8.
+[^1]: P. Horodecki, Separability criterion and inseparable mixed states with positive partial transposition, *Physics Letters A* 232 (1997), 333–339, DOI 10.1016/S0375-9601(97)00416-7, arXiv:quant-ph/9703004.
+[^2]: M. Horodecki, P. Horodecki, R. Horodecki, Mixed-state entanglement and distillation: is there a "bound" entanglement in nature?, *Physical Review Letters* 80 (1998), 5239–5242, DOI 10.1103/PhysRevLett.80.5239, arXiv:quant-ph/9801069.
+[^3]: M. Horodecki, P. Horodecki, R. Horodecki, Separability of mixed states: necessary and sufficient conditions, *Physics Letters A* 223 (1996), 1–8, DOI 10.1016/S0375-9601(96)00706-2, arXiv:quant-ph/9605038.
 
 # 연관 문서
 

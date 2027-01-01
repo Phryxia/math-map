@@ -54,7 +54,7 @@ Erdős–Szekeres 정리(Erdős–Szekeres theorem). 길이가 $mn + 1$ 인 서�
 
 ## Greene–Kleitman 정리
 
-Dilworth 정리는 반사슬 $k$ 개의 합집합에 대한 Greene–Kleitman 정리(Greene–Kleitman theorem)의 $k=1$ 인 경우다. $P$ 의 반사슬 $k$ 개의 합집합의 최대 크기는, $P$ 를 사슬 $C_1,\dots,C_m$ 으로 분할할 때 $\sum_i\min(|C_i|,k)$ 의 최솟값과 같다.[^1] $k=1$ 이면 이 합은 사슬의 개수이므로 Dilworth 정리가 된다. 사슬과 반사슬의 역할을 바꾼 같은 등식도 성립하고, 그 $k=1$ 인 경우가 Mirsky 정리다.[^2]
+Dilworth 정리는 반사슬 $k$ 개의 합집합에 대한 Greene–Kleitman 정리(Greene–Kleitman theorem)의 $k=1$ 인 경우다. $P$ 의 반사슬 $k$ 개의 합집합의 최대 크기는, $P$ 를 사슬 $C_1,\dots,C_m$ 으로 분할할 때 $\sum_i\min(|C_i|,k)$ 의 최솟값과 같다.[^1] $k=1$ 이면 이 합은 사슬의 개수이므로 Dilworth 정리가 된다. 사슬과 반사슬의 역할을 바꾼 같은 등식도 성립한다.[^2] 그 $k=1$ 인 경우는 가장 긴 사슬의 길이가 반사슬 분할의 최소 개수와 같다는 Mirsky 정리다.
 
 # 활용
 
@@ -63,7 +63,7 @@ Dilworth 정리는 반사슬 $k$ 개의 합집합에 대한 Greene–Kleitman �
 - 완벽그래프. [비교 가능성 그래프](comparability-graphs.md)는 [완벽그래프](perfect-graphs.md)이고, Dilworth 정리는 그 여그래프에서 색칠수와 클릭수가 같다는 진술에 해당한다.
 - 최대유량 최소절단. 사슬 덮개 문제를 [네트워크 흐름](network-flow.md)으로 옮기면 최소절단이 최소 정점 덮개를 주고, 그 덮개 밖의 원소가 최대 반사슬을 이룬다. 최소최대 쌍대성이 유량 문제의 쌍대성과 같은 근원임을 보여 주는 대응이다.
 
-[^1]: Greene and Kleitman, "The structure of Sperner k-families", *Journal of Combinatorial Theory, Series A* 20 (1976), 41–68.
+[^1]: Greene and Kleitman, "The structure of Sperner k-families", *Journal of Combinatorial Theory, Series A* 20 (1976), 41–68, DOI 10.1016/0097-3165(76)90077-7.
 [^2]: Encyclopedia of Mathematics, "Greene–Kleitman theorem", https://encyclopediaofmath.org/wiki/Greene–Kleitman_theorem
 
 # 연관 문서

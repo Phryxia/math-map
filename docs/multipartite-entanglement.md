@@ -55,7 +55,7 @@ $$
 
 ## 세 큐비트의 분류
 
-세 큐비트의 순수 상태는 SLOCC 동치로 여섯 부류로 나뉜다. 곱 상태, 쌍분리 가능한 상태 세 부류(떨어진 큐비트가 $A$, $B$, $C$ 인 것), 그리고 완전히 얽힌 상태의 두 부류다. 완전히 얽힌 상태는 $\tau\gt 0$ 이면 $\vert\mathrm{GHZ}\rangle$ 과, $\tau=0$ 이면 $\vert W\rangle$ 과 SLOCC 동치다(Dür–Vidal–Cirac 정리, Dür–Vidal–Cirac theorem)[^2].
+세 큐비트의 순수 상태는 SLOCC 동치로 여섯 부류로 나뉜다[^2]. 곱 상태, 쌍분리 가능한 상태 세 부류(떨어진 큐비트가 $A$, $B$, $C$ 인 것), 그리고 완전히 얽힌 상태의 두 부류다. 완전히 얽힌 두 부류의 대표는 $\vert\mathrm{GHZ}\rangle$ 과 $\vert W\rangle$ 이고, 두 부류는 $\tau$ 로 갈린다(Dür–Vidal–Cirac 정리, Dür–Vidal–Cirac theorem)[^2]. $\vert\mathrm{GHZ}\rangle$ 은 $\tau=1$, $\vert W\rangle$ 은 $\tau=0$ 이므로, 완전히 얽힌 상태는 $\tau\gt 0$ 이면 $\vert\mathrm{GHZ}\rangle$ 과, $\tau=0$ 이면 $\vert W\rangle$ 과 SLOCC 동치다.
 
 ## GHZ 부류와 W 부류의 구별
 
@@ -94,9 +94,9 @@ $$
 - 안정자 상태. $n$ 큐비트 GHZ 상태는 $X^{\otimes n}$ 과 $Z\_iZ\_{i+1}$ 들이 생성하는 안정자군이 고정하는 안정자 상태이고, [Gottesman–Knill 정리](gottesman-knill.md)에 따라 이 상태를 만드는 회로는 고전적으로 흉내 낼 수 있다. W 상태는 안정자 상태가 아니다.
 - 행렬 곱셈의 복잡도. [Strassen 알고리즘](strassen-algorithm.md)의 지수 상한 $\omega\le\log\_nr$ 은 텐서 계수 $r$ 대신 경계 계수로 바꿔도 성립한다. Coppersmith–Winograd 의 방법은 $\vert W\rangle$ 처럼 경계 계수가 계수보다 작은 텐서를 쓴다.
 
-[^1]: V. Coffman, J. Kundu, W. K. Wootters, Distributed entanglement, *Physical Review A* 61 (2000), 052306.
-[^2]: W. Dür, G. Vidal, J. I. Cirac, Three qubits can be entangled in two inequivalent ways, *Physical Review A* 62 (2000), 062314.
-[^3]: D. M. Greenberger, M. A. Horne, A. Shimony, A. Zeilinger, Bell's theorem without inequalities, *American Journal of Physics* 58 (1990), 1131–1143.
+[^1]: V. Coffman, J. Kundu, W. K. Wootters, Distributed entanglement, *Physical Review A* 61 (2000), 052306, DOI 10.1103/PhysRevA.61.052306, arXiv:quant-ph/9907047.
+[^2]: W. Dür, G. Vidal, J. I. Cirac, Three qubits can be entangled in two inequivalent ways, *Physical Review A* 62 (2000), 062314, DOI 10.1103/PhysRevA.62.062314, arXiv:quant-ph/0005115.
+[^3]: D. M. Greenberger, M. A. Horne, A. Shimony, A. Zeilinger, Bell's theorem without inequalities, *American Journal of Physics* 58 (1990), 1131–1143, DOI 10.1119/1.16243.
 
 # 연관 문서
 
