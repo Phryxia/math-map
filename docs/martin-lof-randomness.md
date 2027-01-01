@@ -81,8 +81,8 @@ $\Pi^0_1$ 부류의 기저 정리는 공집합이 아닌 부류에서 성질이 
 
 자료 압축의 한계는 분포의 엔트로피로 정해진다. 접두사 복잡도는 분포 없이 문자열 하나를 가장 짧게 적는 길이이고 계산 불가능하며, 무작위 수열은 접두사가 상수보다 많이 압축되지 않는 경우다. [무손실 부호화 정리](source-coding.md)가 분포에 대해 주는 하한을 개별 수열에 대해 다시 쓴 것이 Schnorr 정리의 조건이다.
 
-[^1]: Schnorr, C. P. "Process complexity and effective random tests", *Journal of Computer and System Sciences* 7 (1973), 376–388.
-[^2]: Nies, A. *Computability and Randomness*, Oxford University Press, 2009, 3.3절.
+[^1]: Schnorr, C. P. "Process complexity and effective random tests", *Journal of Computer and System Sciences* 7 (1973), 376–388, DOI 10.1016/S0022-0000(73)80030-3.
+[^2]: Nies, A. *Computability and Randomness*, Oxford Logic Guides 51, Oxford University Press, 2009, ISBN 978-0-19-923076-1, 3.3절.
 
 # 연관 문서
 

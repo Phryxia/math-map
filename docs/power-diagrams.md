@@ -72,15 +72,17 @@ $\lvert x\rvert^2$ 은 모든 사이트에 공통이므로, 멱이 가장 작은
 
 평면 대신 점을 올릴 수도 있다. 사이트 $(p,w)$ 를 점 $(p,\lvert p\rvert^2-w)$ 로 올리고, 이 점들의 3 차원 볼록 껍질에서 아래쪽(높이가 작은 쪽)에 있는 면들을 평면에 내리면 **정규 삼각분할(regular triangulation)** 이 나온다. 멱 영역이 이웃한 두 사이트가 정규 삼각분할에서 변으로 이어진다. 가중치가 모두 $0$ 이면 [Delaunay 삼각분할](delaunay-triangulation.md) 문서의 포물면 올리기다. 멱 영역이 빈 사이트는 아래쪽 껍질의 꼭짓점이 아니다. 앞 절의 $C$ 는 $(1,0,1)$ 로 올라가고, $A$ 와 $B$ 를 올린 $(0,0,-5)$ 와 $(3,0,7)$ 을 잇는 선분은 $x_1=1$ 에서 높이 $-1$ 이므로 $C$ 가 그 위에 있다.
 
-이 대응으로 3 차원 [볼록 껍질 알고리즘](convex-hull-algorithms.md)이 멱 도형을 $O(n\log n)$ 시간에 계산한다. 평면을 볼록 다각형으로 나눈 분할은 3 차원 볼록 다면체 곡면을 평면에 내린 것일 때, 그리고 그때만 멱 도형이다.[^1]
+이 대응으로 3 차원 [볼록 껍질 알고리즘](convex-hull-algorithms.md)이 멱 도형을 $O(n\log n)$ 시간에 계산한다. 평면을 볼록 다각형으로 나눈 분할은 3 차원 볼록 다면체 곡면을 평면에 내린 것일 때, 그리고 그때만 멱 도형이다[^1]. Aurenhammer 는 이것을 $d$ 차원 일반으로 보이고, 평면은 $d=2$ 인 경우다[^1].
 
 ## 영역의 넓이를 정하는 가중치
 
-평면 영역 $\Omega$ 위의 확률밀도 $\rho$, 서로 다른 점 $p_1,\dots,p_n$, 합이 $1$ 인 양수 $\lambda_1,\dots,\lambda_n$ 이 주어진다. 멱 영역 $P_i$ 는 가중치 $w=(w_1,\dots,w_n)$ 에 따라 바뀌고, $P_i\cap\Omega$ 위에서 $\rho$ 를 적분한 값을 $P_i$ 의 **질량(mass)** $\rho(P_i\cap\Omega)$ 라 한다. 그러면 각 멱 영역의 질량이 다음과 같아지는 가중치 $w$ 가 존재한다.[^2] $\Omega$ 가 연결이고 그 위에서 $\rho$ 가 양수이면, 모든 가중치에 같은 수를 더하는 것을 빼면 그 가중치는 하나뿐이다.
+평면 영역 $\Omega$ 위의 확률밀도 $\rho$, 서로 다른 점 $p_1,\dots,p_n$, 합이 $1$ 인 양수 $\lambda_1,\dots,\lambda_n$ 이 주어진다. 멱 영역 $P_i$ 는 가중치 $w=(w_1,\dots,w_n)$ 에 따라 바뀌고, $P_i\cap\Omega$ 위에서 $\rho$ 를 적분한 값을 $P_i$ 의 **질량(mass)** $\rho(P_i\cap\Omega)$ 라 한다. 그러면 각 멱 영역의 질량이 다음과 같아지는 가중치 $w$ 가 존재한다[^2].
 
 $$
 \int_{P_i\cap\Omega}\rho(x)\thinspace dx=\lambda_i\qquad(i=1,\dots,n)
 $$
+
+$\Omega$ 가 연결이고 그 위에서 $\rho$ 가 양수이면, 모든 가중치에 같은 수를 더하는 것을 빼면 그 가중치는 하나뿐이다. 아래의 $\Phi$ 가 그 방향을 빼면 강오목하기 때문이다.
 
 증명의 요지. 다음 함수 $\Phi$ 는 $w$ 에 대해 오목하다.
 
@@ -94,14 +96,15 @@ $\Phi$ 를 $w_i$ 로 미분하면 $\lambda_i-\rho(P_i\cap\Omega)$ 이므로 $\Ph
 
 # 활용
 
-- [반이산 최적 수송](semi-discrete-optimal-transport.md). 연속 분포를 유한 개의 점으로 옮기는 최적 수송이 앞 절의 가중치 계산으로 풀린다. 이 계산을 거친 해상도에서 고운 해상도로 옮겨 가며 빠르게 하는 방법이 있고, 우주론의 초기 밀도 복원이 이 계산을 쓴다.[^3]
+- [반이산 최적 수송](semi-discrete-optimal-transport.md). 연속 분포를 유한 개의 점으로 옮기는 최적 수송이 앞 절의 가중치 계산으로 풀린다. 이 계산을 거친 해상도에서 고운 해상도로 옮겨 가며 빠르게 하는 방법이 있다[^3]. 우주론의 초기 밀도 복원이 이 계산을 쓴다[^4].
 - 공의 합집합. 같은 정의를 3 차원 공간에서 쓰면 멱 영역은 볼록 다면체다. 원자를 반지름이 다른 공으로 나타낸 분자 모형에서, 각 공을 그 공의 멱 영역으로 잘라 붙이면 겹침 없이 합집합이 나뉜다. 분자의 부피와 겉넓이를 이 조각들로 계산한다.
 - 미세 조직 모형. 크기가 다른 결정립이나 거품 방울로 된 재료 단면을 멱 도형으로 근사한다. 결정립마다 가중치를 주어 큰 결정립의 영역을 넓힌다.
 - 용량 제한 배정. 시설마다 받을 수 있는 수요가 정해져 있을 때, 앞 절의 정리로 수요 밀도를 정해진 비율로 나누는 직선 경계의 구역을 얻는다.
 
-[^1]: F. Aurenhammer, "Power diagrams: properties, algorithms and applications", *SIAM Journal on Computing* **16** (1987), 78–96.
-[^2]: F. Aurenhammer, F. Hoffmann, B. Aronov, "Minkowski-type theorems and least-squares clustering", *Algorithmica* **20** (1998), 61–76.
-[^3]: Q. Mérigot, "A multiscale approach to optimal transport", *Computer Graphics Forum* **30** (2011), 1583–1592. B. Lévy, R. Mohayaee, S. von Hausegger, "A fast semidiscrete optimal transport algorithm for a unique reconstruction of the early Universe", *Monthly Notices of the Royal Astronomical Society* **506** (2021), 1165–1185.
+[^1]: F. Aurenhammer, "Power diagrams: properties, algorithms and applications", *SIAM Journal on Computing* **16** (1987), 78–96, DOI 10.1137/0216006. 특성화는 4.2 절의 따름정리 2, 계산은 정리 7.
+[^2]: F. Aurenhammer, F. Hoffmann, B. Aronov, "Minkowski-type theorems and least-squares clustering", *Algorithmica* **20** (1998), 61–76, DOI 10.1007/PL00009187.
+[^3]: Q. Mérigot, "A multiscale approach to optimal transport", *Computer Graphics Forum* **30** (2011), 1583–1592, DOI 10.1111/j.1467-8659.2011.02032.x.
+[^4]: B. Lévy, R. Mohayaee, S. von Hausegger, "A fast semidiscrete optimal transport algorithm for a unique reconstruction of the early Universe", *Monthly Notices of the Royal Astronomical Society* **506** (2021), 1165–1185, DOI 10.1093/mnras/stab1676, arXiv:2012.09074.
 
 # 연관 문서
 

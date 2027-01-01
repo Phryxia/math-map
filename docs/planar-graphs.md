@@ -97,7 +97,7 @@ Wagner 정리(Wagner's theorem, 1937)는 그래프 $G$ 가 평면일 필요충�
 
 최대차수가 3 이하인 $K_{3,3}$ 은 마이너인 것과 세분이 부분그래프인 것이 같고, $K_5$ 마이너가 있는데 $K_5$ 세분이 없으면 $K_{3,3}$ 세분이 있음을 보여 두 정리가 동치가 된다. 충분성의 표준 증명은 최소 반례를 3-연결 그래프로 환원한 뒤, 3-연결 그래프가 볼록 그리기를 갖는다는 Tutte 의 스프링 정리(Tutte's spring theorem)를 쓴다.
 
-Wagner 정리는 금지 마이너로 그래프 성질을 특징짓는 첫 예다. Robertson–Seymour 정리(Robertson–Seymour theorem)로 마이너에 대해 닫힌 모든 그래프 성질이 유한 개의 금지 마이너로 특징지어지고[^1], 평면성은 그 목록이 $\lbrace K_5,K_{3,3}\rbrace$ 인 경우다.
+Wagner 정리는 금지 마이너로 그래프 성질을 특징짓는 첫 예다. 유한 그래프가 마이너 관계에 대해 정렬 준순서라는 Robertson–Seymour 정리(Robertson–Seymour theorem)[^1]에서, 마이너에 대해 닫힌 모든 그래프 성질이 유한 개의 금지 마이너로 특징지어진다는 것이 따라 나온다. 평면성은 그 목록이 $\lbrace K_5,K_{3,3}\rbrace$ 인 경우다.
 
 평면성 판정은 Hopcroft–Tarjan 알고리즘(Hopcroft–Tarjan algorithm)이 $O(V)$ 시간에 처리해 평면 그리기를 찾거나 Kuratowski 부분그래프를 출력한다. [그래프 동형](graph-isomorphism.md) 문제도 평면 그래프로 제한하면 선형 시간에 풀린다.
 
@@ -111,7 +111,7 @@ Wagner 정리는 금지 마이너로 그래프 성질을 특징짓는 첫 예다
 
 만약 $v_3$ 이 같은 성분에 속한다면 $v_1$ 에서 $v_3$ 으로 가는 1-3 경로가 존재하고, 이 경로와 $v$ 가 만드는 닫힌 곡선이 $v_2$ 와 $v_4$ 를 갈라놓는다. 평면성 때문에 $v_2$ 에서 $v_4$ 로 가는 2-4 경로는 이 곡선을 넘을 수 없으므로 존재하지 않는다. 그러면 $v_2$ 쪽 2-4 사슬을 뒤집어 색 2를 비운다. ∎
 
-Kempe 는 1879 년 같은 논법으로 [4색 정리](four-color-theorem.md)를 증명했다고 발표했으나 차수 5 정점에서 두 사슬을 동시에 뒤집는 단계에 오류가 있었고(Heawood, 1890), 논증의 남은 부분이 5 색 정리다. 4색 정리는 불가피 집합(unavoidable set)과 축약 가능 배치(reducible configuration)를 컴퓨터로 검사하는 방식으로 1976 년에 증명되었다[^2].
+Kempe 는 1879 년 같은 논법으로 [4색 정리](four-color-theorem.md)를 증명했다고 발표했으나 차수 5 정점에서 두 사슬을 동시에 뒤집는 단계에 오류가 있었고(Heawood, 1890), 논증의 남은 부분이 5 색 정리다. 4색 정리는 불가피 집합(unavoidable set)과 축약 가능 배치(reducible configuration)를 컴퓨터로 검사하는 방식으로 증명되었고, Appel 과 Haken 이 1976 년에 발표했다[^2].
 
 ## 그리기의 유일성과 쌍대
 
@@ -169,8 +169,8 @@ $1/p+1/q-1/2=0$ 인 해 $(3,6)$, $(4,4)$, $(6,3)$ 은 정삼각형, 정사각형
 - 색칠. 4 색 정리로 평면 그래프의 채색수는 4 이하다.
 - 스펙트럼. 평면 그래프의 [그래프 Laplacian](graph-laplacian.md) 고윳값으로 분리자의 크기를 어림하고, Tutte 의 스프링 그리기는 바깥 면을 고정한 뒤 Laplacian 에 대한 [조화함수](harmonic-functions.md)로 안쪽 정점의 위치를 정해 볼록 그리기를 만든다.
 
-[^1]: N. Robertson, P. Seymour, "Graph Minors. XX. Wagner's conjecture", Journal of Combinatorial Theory Series B 92 (2004), https://doi.org/10.1016/j.jctb.2004.08.001
-[^2]: K. Appel, W. Haken, "Every planar map is four colorable", Bulletin of the American Mathematical Society 82 (1976), https://www.ams.org/journals/bull/1976-82-05/S0002-9904-1976-14122-5/
+[^1]: N. Robertson, P. Seymour, "Graph Minors. XX. Wagner's conjecture", Journal of Combinatorial Theory Series B 92 (2004), 325–357, https://doi.org/10.1016/j.jctb.2004.08.001
+[^2]: K. Appel, W. Haken, "Every planar map is four colorable", Bulletin of the American Mathematical Society 82 (1976), 711–712, DOI 10.1090/S0002-9904-1976-14122-5.
 
 # 연관 문서
 

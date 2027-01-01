@@ -92,7 +92,7 @@ $H\_{2^n}$ 의 한 행을 길이 $2^n$ 의 수열로 보고, 이웃한 두 성�
 - 신호 압축. 천천히 변하는 신호는 Walsh 순서로 늘어놓은 계수가 sequency 가 낮은 쪽에 모이므로, sequency 가 높은 계수를 버려 압축한다. 곱셈 없이 덧셈과 뺄셈만 쓴다.
 - 부호. 길이 $2^n$ 의 Hadamard 부호는 $H\_{2^n}$ 의 행과 그 행에 $-1$ 을 곱한 것을 부호어(codeword)로 쓰고, 받은 단어의 변환에서 절댓값이 가장 큰 성분을 골라 복호한다.
 
-[^1]: N. Ailon, B. Chazelle, "The fast Johnson–Lindenstrauss transform and approximate nearest neighbors", *SIAM Journal on Computing* 39 (2009), 302–322.
+[^1]: N. Ailon, B. Chazelle, "The fast Johnson–Lindenstrauss transform and approximate nearest neighbors", *SIAM Journal on Computing* 39 (2009), 302–322, DOI 10.1137/060673096.
 
 # 연관 문서
 

@@ -46,7 +46,7 @@ $H$ 의 세분이 $G$ 의 부분그래프이면 $H\preceq G$ 다. 세분으로 �
 
 ## Robertson–Seymour 정리
 
-**Robertson–Seymour 정리(Robertson–Seymour theorem, graph minor theorem)** 는 유한 그래프들이 마이너 관계에 대해 [정렬 준순서](well-quasi-orders.md)(well-quasi-order)라는 정리다. 곧 무한 수열 $G_1,G_2,\dots$ 에는 $i\lt j$ 이면서 $G_i\preceq G_j$ 인 쌍이 반드시 있다.[^1] 증명은 1983 년부터 2004 년까지 20 편이 넘는 논문에 걸쳐 있고, 나무 분해와 그래프의 구조 정리가 주된 도구다.
+**Robertson–Seymour 정리(Robertson–Seymour theorem, graph minor theorem)** 는 유한 그래프들이 마이너 관계에 대해 [정렬 준순서](well-quasi-orders.md)(well-quasi-order)라는 정리다. 곧 무한 수열 $G_1,G_2,\dots$ 에는 $i\lt j$ 이면서 $G_i\preceq G_j$ 인 쌍이 반드시 있다[^1]. 이 정리를 마무리한 논문은 Graph Minors 연작의 20 번째 논문이다[^1]. 증명은 1983 년부터 2004 년까지 이 연작에 걸쳐 있고, 나무 분해와 그래프의 구조 정리가 주된 도구다.
 
 따름정리로 마이너에 대해 닫힌 모든 성질을 유한 개의 금지 마이너가 판정한다. 금지 마이너 집합은 서로 마이너 관계가 아닌 그래프들의 모임이고, 위 정리로 그런 모임이 유한하다.
 
@@ -87,9 +87,9 @@ Robertson–Seymour 정리와 합치면 마이너에 대해 닫힌 모든 성질
 - 금지 마이너가 정해진 그래프족은 곡면 위의 그래프를 작은 조각으로 붙여 만든 것에 가깝다는 구조 정리가 있고, Robertson–Seymour 정리의 증명이 이 구조 정리를 사용한다.
 - 3 차원 공간에 어느 두 순환도 서로 엮이지 않게 넣는 엮임 없는 매장(linkless embedding)의 금지 마이너가 Petersen 족(Petersen family) 일곱 개이므로 그래프 판정과 [매듭 불변량](knot-invariants.md)이 함께 쓰인다.
 
-[^1]: N. Robertson, P. Seymour, "Graph Minors. XX. Wagner's conjecture", Journal of Combinatorial Theory Series B 92 (2004), https://doi.org/10.1016/j.jctb.2004.08.001
+[^1]: N. Robertson, P. Seymour, "Graph Minors. XX. Wagner's conjecture", Journal of Combinatorial Theory Series B 92 (2004), 325–357, https://doi.org/10.1016/j.jctb.2004.08.001
 
-[^2]: W. Myrvold, J. Woodcock, "A large set of torus obstructions and how they were discovered", Electronic Journal of Combinatorics 25 (2018), P1.16.
+[^2]: W. Myrvold, J. Woodcock, "A large set of torus obstructions and how they were discovered", Electronic Journal of Combinatorics 25 (2018), P1.16, DOI 10.37236/3797.
 
 # 연관 문서
 

@@ -40,7 +40,7 @@ $$
 
 ## 비가환 계수
 
-미지수를 서로 가환하지 않는 변수로 보고 자유 비가환체(free skew field) 위에서 잰 $A(x)$ 의 계수를 **비가환 계수(non-commutative rank)** $\mathrm{ncrk}\thinspace A$ 라 한다. [연산자 척도화](operator-scaling.md)의 줄어드는 부분공간으로 다음과 같이 적힌다[^2].
+미지수를 서로 가환하지 않는 변수로 보고 자유 비가환체(free skew field) 위에서 잰 $A(x)$ 의 계수를 **비가환 계수(non-commutative rank)** $\mathrm{ncrk}\thinspace A$ 라 한다. $\mathrm{ncrk}\thinspace A=n$ 인 것은 $\dim W\lt\dim U$ 이고 모든 $i$ 에서 $A\_iU\subseteq W$ 인 부분공간 $U,W$, 곧 [연산자 척도화](operator-scaling.md)의 줄어드는 부분공간이 없는 것과 같다[^2]. 일반 계수는 다음 식으로 적히고, Garg, Gurvits, Oliveira, Wigderson 은 이 계열의 특징짓기를 Cohn 과 Fortin–Reutenauer 의 결과로 인용한다[^2].
 
 $$
 \mathrm{ncrk}\thinspace A=n-\max_{V\subseteq\mathbb F^n}\Bigl(\dim V-\dim\sum_iA_iV\Bigr)
@@ -64,18 +64,18 @@ $\det A(x)$ 는 차수 $n$ 의 다항식이다. 유한 집합 $S\subseteq\mathbb
 
 ## 결정적 알고리즘
 
-가환 계수를 결정적 다항시간에 판정하는 알고리즘은 알려져 있지 않다[^2]. V. Kabanets 와 R. Impagliazzo 는 그런 알고리즘이 있으면 영구식이 다항식 크기의 산술 회로를 갖지 않거나 $\mathsf{NEXP}\not\subseteq\mathsf{P/poly}$ 임을 보였다[^3]. 비가환 계수는 A. Garg, L. Gurvits, R. Oliveira, A. Wigderson 이 유리수체 위에서 연산자 척도화로 결정적 다항시간에 판정했고[^2], G. Ivanyos, Y. Qiao, K. V. Subrahmanyam 이 임의의 체에서 대수적 알고리즘을 주었다[^4].
+가환 계수를 결정적 다항시간에 판정하는 알고리즘은 알려져 있지 않다[^2]. V. Kabanets 와 R. Impagliazzo 는 그런 알고리즘이 있으면 영구식이 나눗셈 없는 다항식 크기의 산술 공식(arithmetic formula)을 갖지 않거나 $\mathsf{NEXP}\not\subseteq\mathsf{P/poly}$ 임을 보였다[^3]. 비가환 계수는 A. Garg, L. Gurvits, R. Oliveira, A. Wigderson 이 유리수체 위에서 연산자 척도화로 결정적 다항시간에 판정했고[^2], G. Ivanyos, Y. Qiao, K. V. Subrahmanyam 이 임의의 체에서 비가환 계수를 구성적으로 구하는 결정적 다항시간 알고리즘을 주었다[^4]. 이 알고리즘은 Derksen 과 Makam 의 결과를 알고리즘으로 바꾼 것이다[^4].
 
 # 활용
 
 - 완전 매칭의 판정. 일반 그래프의 Tutte 행렬(Tutte matrix)은 반대칭 일차 행렬이고, 행렬식이 $0$ 이 아닌 것과 완전 매칭이 있는 것이 동치다. Schwartz–Zippel 보조정리 문서의 무작위 매칭 판정이 이 경우다.
-- 다항식 항등 판정. 산술 공식으로 주어진 다항식은 크기가 공식 크기에 비례하는 일차 행렬의 행렬식으로 적힌다. 상수항이 필요한 자리에는 미지수 $x_0$ 를 하나 더 두고 나중에 $x_0=1$ 을 넣는다. 그래서 Edmonds 문제의 결정적 알고리즘은 공식의 항등 판정의 결정적 알고리즘을 준다[^2].
+- 다항식 항등 판정. Valiant 의 구성은 산술 공식 $\varphi$ 를 일차 행렬 $L\_\varphi$ 로 바꾸고, $\varphi$ 가 $0$ 인지를 $L\_\varphi$ 가 특이한지로 바꾼다[^2]. 그래서 Edmonds 문제의 결정적 알고리즘은 공식의 항등 판정의 결정적 알고리즘을 준다.
 - [Brascamp–Lieb 부등식](brascamp-lieb-inequality.md). 상수가 유한한지의 판정이 연산자 척도화의 용량 문제로 바뀐다. 그 용량이 양수인지는 대응하는 일차 행렬의 비가환 계수가 $n$ 인지와 같다.
 
-[^1]: J. Edmonds, "Systems of distinct representatives and linear algebra", Journal of Research of the National Bureau of Standards 71B (1967), 241–245.
-[^2]: A. Garg, L. Gurvits, R. Oliveira, A. Wigderson, "Operator scaling: theory and applications", Foundations of Computational Mathematics 20 (2020), 223–290.
-[^3]: V. Kabanets, R. Impagliazzo, "Derandomizing polynomial identity tests means proving circuit lower bounds", Computational Complexity 13 (2004), 1–46.
-[^4]: G. Ivanyos, Y. Qiao, K. V. Subrahmanyam, "Constructive non-commutative rank computation is in deterministic polynomial time", Computational Complexity 27 (2018), 561–593.
+[^1]: J. Edmonds, "Systems of distinct representatives and linear algebra", Journal of Research of the National Bureau of Standards 71B (1967), 241–245, https://nvlpubs.nist.gov/nistpubs/jres/71B/jresv71Bn4p241_A1b.pdf
+[^2]: A. Garg, L. Gurvits, R. Oliveira, A. Wigderson, "Operator scaling: theory and applications", Foundations of Computational Mathematics 20 (2020), 223–290, DOI 10.1007/s10208-019-09417-z, arXiv:1511.03730. 꽉 찬 계수와 줄어드는 부분공간은 정리 1.4, 일반 계수의 특징짓기는 정리 1.17, Valiant 의 환원은 정리 1.8.
+[^3]: V. Kabanets, R. Impagliazzo, "Derandomizing polynomial identity tests means proving circuit lower bounds", Computational Complexity 13 (2004), 1–46, DOI 10.1007/s00037-004-0182-6. 행렬식 항등 판정의 결과는 학회판(STOC 2003)의 정리 25.
+[^4]: G. Ivanyos, Y. Qiao, K. V. Subrahmanyam, "Constructive non-commutative rank computation is in deterministic polynomial time", Computational Complexity 27 (2018), 561–593, DOI 10.1007/s00037-018-0165-7, arXiv:1512.03531.
 
 # 연관 문서
 

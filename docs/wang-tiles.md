@@ -55,12 +55,12 @@ Berger 정리에서 비주기 집합의 존재가 따라 나온다.
 - [1차 논리](first-order-logic.md)의 결정 문제. 도미노 문제의 변형을 써서, 한정사(quantifier) 접두사가 $\forall\exists\forall$ 인 문장의 충족 가능성이 결정 불가능함을 보인다.
 - [유한형 이동](shifts-of-finite-type.md). 타일 집합의 타일링 전체는 $\mathbb Z^2$ 위의 유한형 이동이고, Berger 정리로 2차원 유한형 이동이 비어 있는지는 결정 불가능하다.
 - [Π⁰₁ 부류](pi01-classes.md). 타일 집합의 타일링 전체는 Π⁰₁ 부류로 부호화된다. 타일링은 존재하지만 계산 가능한 타일링은 존재하지 않는 타일 집합이 있다.
-- 비주기 쪽매. 회전을 허용한 다각형 타일에서도 비주기 집합이 존재하고, [Penrose 쪽매](penrose-tiling.md)는 두 종의 타일로 된 비주기 집합이다. Robinson 의 $56$ 종도 다각형 타일 $6$ 종에서 나왔다.[^3]
+- 비주기 쪽매. 회전을 허용한 다각형 타일에서도 비주기 집합이 존재하고, [Penrose 쪽매](penrose-tiling.md)는 두 종의 타일로 된 비주기 집합이다.
 
-[^1]: H. Wang, Proving theorems by pattern recognition II, *Bell System Technical Journal* **40** (1961), 1–41.
-[^2]: R. Berger, The undecidability of the domino problem, *Memoirs of the American Mathematical Society* **66** (1966).
-[^3]: R. M. Robinson, Undecidability and nonperiodicity for tilings of the plane, *Inventiones Mathematicae* **12** (1971), 177–209.
-[^4]: E. Jeandel, M. Rao, An aperiodic set of 11 Wang tiles, *Advances in Combinatorics* (2021), 1.
+[^1]: H. Wang, Proving theorems by pattern recognition II, *Bell System Technical Journal* **40** (1961), 1–41, DOI 10.1002/j.1538-7305.1961.tb03975.x.
+[^2]: R. Berger, The undecidability of the domino problem, *Memoirs of the American Mathematical Society* **66** (1966), ISBN 978-1-4704-0013-2(전자책), https://bookstore.ams.org/MEMO/1/66
+[^3]: R. M. Robinson, Undecidability and nonperiodicity for tilings of the plane, *Inventiones Mathematicae* **12** (1971), 177–209, DOI 10.1007/BF01418780.
+[^4]: E. Jeandel, M. Rao, An aperiodic set of 11 Wang tiles, *Advances in Combinatorics* (2021), DOI 10.19086/aic.18614, arXiv:1506.06492.
 
 # 연관 문서
 

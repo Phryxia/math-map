@@ -68,17 +68,17 @@ Peano 공리에서 증명되는 문장의 번호 집합과 반증되는 문장�
 
 비어 있지 않으면 그것을 $P_{e+1}$ 로, 비어 있으면 $P_e$ 를 그대로 $P_{e+1}$ 로 둔다. $P_e$ 들은 비어 있지 않은 닫힌 집합의 감소열이므로 콤팩트성으로 교집합이 비어 있지 않고, 그 원소 $A$ 를 잡는다. $e\in A'$ 인지는 단계 $e$ 에서 어느 쪽을 골랐는지로 정해지고, 이 선택의 열 전체를 $\mathbf 0'$ 이 계산하므로 $A'\le_T\mathbf 0'$ 이다. $\mathbf 0'\le_T A'$ 은 모든 $A$ 에서 성립하므로 $A'\equiv_T\mathbf 0'$ 이다.
 
-$C$ 가 계산가능하지 않으면, 비어 있지 않은 $\Pi^0_1$ 부류마다 $C\le_T A$ 가 성립하지 않는 원소 $A$ 가 있다. 부류에 계산가능한 원소가 있으면 그것이 $A$ 이고, 없으면 $C$ 와 Turing 비교가 불가능한 원소가 있다.[^1] 이것을 원뿔 회피 기저 정리(cone avoidance basis theorem)라 한다. 비어 있지 않은 부류의 원소가 모두 계산하는 계산 불가능 집합은 없다.
+$C$ 가 계산가능하지 않으면, 비어 있지 않은 $\Pi^0_1$ 부류마다 $C\le_T A$ 가 성립하지 않는 원소 $A$ 가 있다. 부류에 계산가능한 원소가 있으면 그것이 $A$ 이고, 없으면 $C$ 와 Turing 비교가 불가능한 원소가 있다[^1]. 이것을 원뿔 회피 기저 정리(cone avoidance basis theorem)라 한다. 비어 있지 않은 부류의 원소가 모두 계산하는 계산 불가능 집합은 없다.
 
 # 활용
 
 - [역수학](reverse-mathematics.md)의 기본 체계 $\mathrm{RCA}\_0$ 에 약한 König 보조정리(weak König's lemma, WKL)를 공리로 더한 체계가 $\mathrm{WKL}\_0$ 다. 비어 있지 않은 $\Pi^0_1$ 부류에 원소가 있다는 진술이 이 공리와 같은 내용이고, 저차 기저 정리를 되풀이 적용해 차수가 낮은 집합만 모은 $\mathrm{WKL}\_0$ 의 모형을 짓는다.
-- PA 차수는 계산가능한 차수를 포함하지 않는다. 저차 기저 정리를 직관 절의 부류에 적용하면 도약이 $\mathbf 0'$ 인 PA 차수가 나온다.[^1]
-- 계산가능한 가환환의 [소 아이디얼](prime-ideals.md) 전체와 계산가능한 형식적 실체(formally real field)의 순서 전체는 $\Pi^0_1$ 부류를 이루고, 콤팩트성으로 원소가 존재한다. 가산 가환환이 소 아이디얼을 갖는다는 진술은 $\mathrm{WKL}\_0$ 와 동치다.[^2]
+- PA 차수는 계산가능한 차수를 포함하지 않는다. 저차 기저 정리를 직관 절의 부류에 적용하면 도약이 $\mathbf 0'$ 인 PA 차수가 나온다[^1].
+- 계산가능한 가환환의 [소 아이디얼](prime-ideals.md) 전체와 계산가능한 형식적 실체(formally real field)의 순서 전체는 $\Pi^0_1$ 부류를 이루고, 콤팩트성으로 원소가 존재한다. 가산 가환환이 소 아이디얼을 갖는다는 진술은 $\mathrm{RCA}\_0$ 위에서 $\mathrm{WKL}\_0$ 와 동치다[^2].
 
-[^1]: C. G. Jockusch, R. I. Soare, *Π⁰₁ classes and degrees of theories*, Trans. Amer. Math. Soc. **173** (1972), 33–56, DOI 10.2307/1996261. 저차 기저 정리는 정리 2.1, 도약이 0′ 인 완전 확장은 따름정리 2.2, 비교 불가능한 원소는 정리 2.5.
+[^1]: C. G. Jockusch, R. I. Soare, *Π⁰₁ classes and degrees of theories*, Trans. Amer. Math. Soc. **173** (1972), 33–56, DOI 10.2307/1996261. 저차 기저 정리는 정리 2.1, 도약이 0′ 인 완전 확장은 따름정리 2.2, 비교 불가능한 원소는 정리 2.5, 회피 꼴 그대로의 진술은 따름정리 2.11.
 
-[^2]: S. G. Simpson, *Partial realizations of Hilbert's program*, J. Symbolic Logic **53** (1988), 349–363, DOI 10.2307/2274508, 정리 4.5 와 6.8 절.
+[^2]: S. G. Simpson, *Partial realizations of Hilbert's program*, J. Symbolic Logic **53** (1988), 349–363, DOI 10.2307/2274508, 3 절의 3.5 항과 5.8. 소 아이디얼의 존재는 Friedman, Simpson, Smith 의 결과로 인용된다.
 
 # 연관 문서
 

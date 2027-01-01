@@ -38,7 +38,7 @@ $d(\sigma)$ 는 $\sigma$ 를 본 뒤 가진 돈이고, 다음 자리가 $0$ 일�
 
 ## 세 무작위성의 포함
 
-다음 포함이 성립하고 두 포함 모두 진부분집합이다.[^2]
+다음 포함이 성립하고 두 포함 모두 진부분집합이다[^2][^3].
 
 $$
 \text{Martin-Löf 무작위}\subsetneq\text{계산가능 무작위}\subsetneq\text{Schnorr 무작위}
@@ -46,7 +46,7 @@ $$
 
 첫째 포함은 [신뢰열](confidence-sequences.md) 문서의 Ville 부등식에서 나온다. martingale 이 어느 접두사에서 $c$ 를 넘는 수열 전체의 측도는 $d(\text{빈 문자열})/c$ 이하다. $d(\text{빈 문자열})\le 1$ 로 맞춘 계산 가능한 martingale $d$ 에서 $d(\sigma)\gt 2^n$ 인 $\sigma$ 를 모으면, 이 집합은 계산가능하게 열거되고 측도가 $2^{-n}$ 이하인 Martin-Löf 검정이 된다. 둘째 포함은 Schnorr 검정마다 그 교집합 위에서 성공하는 계산 가능한 martingale 을 지을 수 있다는 데서 나온다. 측도가 계산되므로 각 $U_n$ 에 거는 돈을 계산할 수 있다.
 
-계산가능 무작위이지만 Martin-Löf 무작위가 아닌 수열은 Schnorr 가 구성했다.[^2] Schnorr 무작위이지만 계산가능 무작위가 아닌 수열은 Wang 이 구성했다.[^3]
+계산가능 무작위이지만 Martin-Löf 무작위가 아닌 수열은 Schnorr 가 구성했다[^2]. Schnorr 무작위이지만 계산가능 무작위가 아닌 수열은 Wang 이 구성했다[^3].
 
 ## 보편 Schnorr 검정의 부재
 
@@ -69,17 +69,17 @@ $K_M$ 은 $M$ 으로 잰 [Kolmogorov 복잡도](kolmogorov-complexity.md)다. Ma
 # 활용
 
 - Lebesgue 미분정리. $\lbrack 0,1\rbrack$ 위에서 적분 노름으로 계산 가능하게 근사되는 함수 $f$ 에 대해, 점 $x$ 를 중심으로 한 구간에서 $f$ 의 평균이 $f(x)$ 로 수렴하는 것이 모든 그런 $f$ 에서 성립하는 점은 정확히 Schnorr 무작위인 점이다.[^6] 여기서 $f(x)$ 는 $f$ 를 근사하는 계산가능 함수열의 극한으로 정한 값이다.
-- [에르고딕 정리](ergodic-theorem.md). 계산 가능한 확률공간 위의 계산 가능한 에르고딕 변환에서, 계산 가능한 유계 함수의 Birkhoff 평균이 Schnorr 무작위인 점마다 수렴한다.[^7]
+- [에르고딕 정리](ergodic-theorem.md). 원자 없는 계산 가능한 확률공간에서, 점이 Schnorr 무작위인 것은 그 점이 모든 계산 가능한 혼합(mixing) 변환에 대해 전형적(typical)인 것, 곧 계산 가능한 유계 함수의 Birkhoff 평균이 적분값으로 수렴하는 것과 같다[^7]. 혼합보다 약한 에르고딕 조건만으로는 이 동치를 얻지 못한다고 저자들은 적는다[^7].
 - 계산가능 해석학의 미분가능성. $\lbrack 0,1\rbrack$ 위의 계산 가능한 단조 함수가 모두 미분 가능한 점은 정확히 계산가능 무작위인 점이다.[^8]
 
-[^1]: Rod G. Downey and Denis R. Hirschfeldt, *Algorithmic Randomness and Complexity*, Springer, 2010, 7.1절.
-[^2]: Claus-Peter Schnorr, *Zufälligkeit und Wahrscheinlichkeit*, Lecture Notes in Mathematics 218, Springer, 1971.
-[^3]: Yongge Wang, *Randomness and Complexity*, PhD thesis, Universität Heidelberg, 1996.
-[^4]: Rod G. Downey and Evan J. Griffiths, "Schnorr randomness", *Journal of Symbolic Logic* 69 (2004), 533–554.
-[^5]: André Nies, Frank Stephan, and Sebastiaan A. Terwijn, "Randomness, relativization and Turing degrees", *Journal of Symbolic Logic* 70 (2005), 515–535.
-[^6]: Noopur Pathak, Cristóbal Rojas, and Stephen G. Simpson, "Schnorr randomness and the Lebesgue differentiation theorem", *Proceedings of the American Mathematical Society* 142 (2014), 335–349.
-[^7]: Péter Gács, Mathieu Hoyrup, and Cristóbal Rojas, "Randomness on computable probability spaces—a dynamical point of view", *Theory of Computing Systems* 48 (2011), 465–485.
-[^8]: Vasco Brattka, Joseph S. Miller, and André Nies, "Randomness and differentiability", *Transactions of the American Mathematical Society* 368 (2016), 581–605.
+[^1]: Rod G. Downey and Denis R. Hirschfeldt, *Algorithmic Randomness and Complexity*, Springer, 2010, ISBN 978-0-387-95567-4, 7.1절.
+[^2]: Claus-Peter Schnorr, *Zufälligkeit und Wahrscheinlichkeit*, Lecture Notes in Mathematics 218, Springer, 1971, ISBN 978-3-540-05566-2, DOI 10.1007/BFb0112458.
+[^3]: Yongge Wang, *Randomness and Complexity*, PhD thesis, Universität Heidelberg, 1996, 정리 3.2.2, https://webpages.charlotte.edu/yonwang/papers/thesis.pdf
+[^4]: Rod G. Downey and Evan J. Griffiths, "Schnorr randomness", *Journal of Symbolic Logic* 69 (2004), 533–554, DOI 10.2178/jsl/1082418542.
+[^5]: André Nies, Frank Stephan, and Sebastiaan A. Terwijn, "Randomness, relativization and Turing degrees", *Journal of Symbolic Logic* 70 (2005), 515–535, DOI 10.2178/jsl/1120224726. 명제 4.1 과 정리 4.2.
+[^6]: Noopur Pathak, Cristóbal Rojas, and Stephen G. Simpson, "Schnorr randomness and the Lebesgue differentiation theorem", *Proceedings of the American Mathematical Society* 142 (2014), 335–349, DOI 10.1090/S0002-9939-2013-11710-7.
+[^7]: Péter Gács, Mathieu Hoyrup, and Cristóbal Rojas, "Randomness on computable probability spaces—a dynamical point of view", *Theory of Computing Systems* 48 (2011), 465–485, DOI 10.1007/s00224-010-9263-x, arXiv:0902.1939.
+[^8]: Vasco Brattka, Joseph S. Miller, and André Nies, "Randomness and differentiability", *Transactions of the American Mathematical Society* 368 (2016), 581–605, DOI 10.1090/tran/6484, arXiv:1104.4465.
 
 # 연관 문서
 
